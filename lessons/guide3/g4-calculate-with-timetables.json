@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 09:50 + 20 minutes?",
    "look_for": {
-    "right": "A: 10:10 · B: 6 · C: a) 5 pm",
+    "right": "5: 10:10 · 6: 6 · 7: a) 5 pm",
     "mistake": "Writes 09:70: does not change 60 minutes to 1 hour."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 09:50 + 20 minutes?",
    "look_for": {
-    "right": "A: 10:10 · B: 6 · C: a) 5 pm",
+    "right": "5: 10:10 · 6: 6 · 7: a) 5 pm",
     "mistake": "Writes 09:70: does not change 60 minutes to 1 hour."
    }
   },
@@ -52,7 +52,7 @@
    "ask": "How do we find a duration?",
    "look_for": {
     "right": "Count on to the next o'clock, then add the extra minutes.",
-    "mistake": "Subtracts the times like whole numbers."
+    "mistake": "Writes 1 h 58 min for 09:54 to 11:12: subtracts 1112 − 954."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "When does Bus B get to the Park?",
    "look_for": {
     "right": "08:37",
-    "mistake": "Reads the time from the wrong row or column."
+    "mistake": "Writes 08:12: reads the Park time for Bus A, not Bus B."
    }
   },
   {
@@ -79,12 +79,12 @@
    "ask": "How long does Bus B take?",
    "look_for": {
     "right": "27 minutes",
-    "mistake": "Reads the times for the wrong bus."
+    "mistake": "Writes 08:37: gives the time it gets there, not how long it takes."
    }
   },
   {
    "n": 10,
-   "say": "Count on 4 minutes to 12:00, then 25 more.",
+   "say": "Count on to 12:00 first, then count the extra minutes.",
    "ask": "What is the duration from 11:56 to 12:25?",
    "look_for": {
     "right": "4 + 25 = 29 minutes",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "A gray box means the bus does not stop there.",
+   "say": "Look at the gray box and read both choices.",
    "ask": "Why is the Souq box for Bus C gray?",
    "look_for": {
     "right": "Bus C does not stop at the Souq.",
@@ -106,7 +106,7 @@
    "ask": "When does the next bus get to the Library?",
    "look_for": {
     "right": "Bus B; 08:55",
-    "mistake": "Picks a bus that leaves before 08:00."
+    "mistake": "Writes 08:30: picks Bus A, which leaves School at 07:45, before Laila is there."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 15 + 10 = 25 minutes · 2: 09:50 to 10:35: 10 + 35 = 45 minutes · 3: Train 2 (gets there at 11:05). 10:20 to 11:05 is 45 minutes.",
-    "mistake": "Subtracts the times like whole numbers."
+    "mistake": "Writes 65 minutes for 10:45 to 11:10: subtracts 1110 − 1045."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 15 + 10 = 25 minutes · 2: 09:50 to 10:35: 10 + 35 = 45 minutes · 3: Train 2 (gets there at 11:05). 10:20 to 11:05 is 45 minutes.",
-    "mistake": "Subtracts the times like whole numbers."
+    "mistake": "Writes 65 minutes for 10:45 to 11:10: subtracts 1110 − 1045."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "When does Train 2 get to the Museum?",
    "look_for": {
     "right": "10:48",
-    "mistake": "Reads the time for the wrong train."
+    "mistake": "Writes 10:18: reads the Museum time for Train 1."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "A gray box means the train does not stop.",
+   "say": "Look at each train in the Airport row.",
    "ask": "Which train does not stop at the Airport?",
    "look_for": {
     "right": "c) Train 3",
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "Bridge the hour each time.",
+   "say": "Count on 25 minutes each time and cross the hour.",
    "ask": "What are the next 3 bus times?",
    "look_for": {
     "right": "08:15, 08:40, 09:05",

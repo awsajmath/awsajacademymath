@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "The 4 times-table",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_The_4_times_table-exit-1",
+   "n": 1,
+   "prompt": "Here is an array: 4 rows of 7. Write a × fact and a ÷ fact.",
+   "kind": "text",
+   "answer_line": "___ × ___ = ___\n___ ÷ ___ = ___",
+   "read_aloud": "Say: \"Here is an array: 4 rows of 7. Write a × fact and a ÷ fact.\" Point to the picture.",
+   "ccss": "2.OA.C.4, 3.OA.C.7",
+   "source_lesson": {
+    "title": "The 4 times-table",
+    "url": "lessons/g2-the-4-times-table/",
+    "problem": "Exit 1"
+   },
+   "answer": "4 × 7 = 28 (or 7 × 4 = 28) · 28 ÷ 4 = 7 (or 28 ÷ 7 = 4)",
+   "answer_full": "4 × 7 = 28 (or 7 × 4 = 28) · 28 ÷ 4 = 7 (or 28 ÷ 7 = 4)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 208 121\" width=\"208\" height=\"121\"><circle cx=\"17\" cy=\"17\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"46\" cy=\"17\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"75\" cy=\"17\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"104\" cy=\"17\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"133\" cy=\"17\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"162\" cy=\"17\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"191\" cy=\"17\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"17\" cy=\"46\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"46\" cy=\"46\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"75\" cy=\"46\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"104\" cy=\"46\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"133\" cy=\"46\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"162\" cy=\"46\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"191\" cy=\"46\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"17\" cy=\"75\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"46\" cy=\"75\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"75\" cy=\"75\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"104\" cy=\"75\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"133\" cy=\"75\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"162\" cy=\"75\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"191\" cy=\"75\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"17\" cy=\"104\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"46\" cy=\"104\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"75\" cy=\"104\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"104\" cy=\"104\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"133\" cy=\"104\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"162\" cy=\"104\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"191\" cy=\"104\" r=\"11\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> ÷ <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write a × fact and a ÷ fact from an array.",
+    "ell": "Read the prompt aloud and point to a row. Frame: “4 rows of 7 is ___.”",
+    "tier2": "Allow a fact family triangle with 28, 4, 7."
+   }
+  },
+  {
+   "id": "G2_The_4_times_table-exit-2",
+   "n": 2,
+   "prompt": "Use doubling to find 8 × 4.",
+   "kind": "text",
+   "answer_line": "8 × 2 = ___\nDouble it: 8 × 4 = ___",
+   "read_aloud": "Say: \"Use doubling to find 8 × 4.\"",
+   "ccss": "2.OA.C.4, 3.OA.C.7",
+   "source_lesson": {
+    "title": "The 4 times-table",
+    "url": "lessons/g2-the-4-times-table/",
+    "problem": "Exit 2"
+   },
+   "answer": "8 × 2 = 16, so 8 × 4 = 32",
+   "answer_full": "8 × 2 = 16, so 8 × 4 = 32",
+   "work": "<p class=\"frame\">8 × 2 = <span class=\"box\"></span></p><p class=\"frame\">Double it: 8 × 4 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we double to find 8 × 4.",
+    "ell": "Point to “Double it”. Frame: “Double 16 is ___.”",
+    "tier2": "Allow the 2s and 4s tracks."
+   }
+  }
+ ]
+}

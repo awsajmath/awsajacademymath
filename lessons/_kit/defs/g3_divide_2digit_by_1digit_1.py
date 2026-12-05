@@ -80,7 +80,7 @@ L = dict(
              work=frame(f'92 ÷ 4 = {BOX}'), a="23: 2 tens and 3 ones in each row (exchange 1 ten for 10 ones)"),
         dict(stars=2, prompt="Kim has 84 beads. Kim shares them equally between 6 friends. How many beads does each friend get?",
              svg=pwd(84, [None, None], 6), work=frame(f'{BOX} beads'), a="14 beads (60 and 24: 10 + 4)"),
-        dict(stars=3, prompt="Write <, > or =.", work=frame(f'90 ÷ 6 = {BOX}') + frame(f'64 ÷ 4 = {BOX}') + big('90 ÷ 6 ◯ 64 ÷ 4'), a="15 and 16. 15 < 16, so 90 ÷ 6 < 64 ÷ 4."),
+        dict(stars=3, prompt="Write &lt;, &gt; or =.", work=frame(f'90 ÷ 6 = {BOX}') + frame(f'64 ÷ 4 = {BOX}') + big('90 ÷ 6 ◯ 64 ÷ 4'), a="15 and 16. 15 < 16, so 90 ÷ 6 < 64 ÷ 4."),
         dict(stars=3, prompt="Which partition makes 78 ÷ 6 easier? Circle it.", work=choices(["70 and 8", "60 and 18"]) + frame(f'78 ÷ 6 = {BOX}'),
              a="60 and 18 (both in the 6 times table). 10 + 3 = 13"),
     ],

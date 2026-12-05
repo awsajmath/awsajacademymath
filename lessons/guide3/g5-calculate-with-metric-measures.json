@@ -16,7 +16,7 @@
    "ask": "What is 1 fourth of 1,000?",
    "look_for": {
     "right": "1: 63 · 2: 5,213 · 3: 250 · 4: 426",
-    "mistake": "Writing 25 or 400."
+    "mistake": "Writes 4,000 for 3: multiplies 1,000 by 4 instead of dividing."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 1,704 ÷ 4?",
    "look_for": {
     "right": "1: 63 · 2: 5,213 · 3: 250 · 4: 426",
-    "mistake": "Writing 416 or 46."
+    "mistake": "Writes 401 for 4: drops the remainder 1 after 17 ÷ 4."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many meters are in 1.5 km?",
    "look_for": {
-    "right": "A: 1,500 · B: 2.4 · C: 500",
-    "mistake": "Writing 150 m or 15 m."
+    "right": "5: 1,500 · 6: 2.4 · 7: 500",
+    "mistake": "Writes 150 for 5: thinks 1 km is 100 m."
    }
   },
   {
@@ -42,17 +42,17 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How many mL are in half a liter?",
    "look_for": {
-    "right": "A: 1,500 · B: 2.4 · C: 500",
-    "mistake": "Writing 50 mL."
+    "right": "5: 1,500 · 6: 2.4 · 7: 500",
+    "mistake": "Writes 50 for 7: thinks 1 L is 100 mL."
    }
   },
   {
    "n": 6,
    "say": "Use the same unit before you calculate, then answer in the unit asked for.",
-   "ask": "How many mL are in 2 L?",
+   "ask": "How much is left when we take 200 mL from 2 L?",
    "look_for": {
-    "right": "2,000 mL",
-    "mistake": "Writing 200 mL."
+    "right": "2 L = 2,000 mL, so 2,000 − 200 = 1,800 mL.",
+    "mistake": "Takes 200 from 2: does not change 2 L to 2,000 mL first."
    }
   },
   {
@@ -61,16 +61,16 @@
    "ask": "How far does Jack run in km?",
    "look_for": {
     "right": "3 × 400 = 1,200 m = 1.2 km.",
-    "mistake": "Writing 12 km."
+    "mistake": "Writes 12 km: divides 1,200 by 100, not 1,000."
    }
   },
   {
    "n": 8,
-   "say": "4 parcels of 426 g each.",
+   "say": "Find the mass of 4 parcels, then change grams to kilograms.",
    "ask": "What is 1,704 g in kg?",
    "look_for": {
     "right": "1,704 g = 1.704 kg.",
-    "mistake": "Writing 17.04 kg."
+    "mistake": "Writes 17.04 kg: divides 1,704 by 100, not 1,000."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Change 0.5 L to 500 mL.",
+   "say": "Change both amounts into mL first.",
    "ask": "How much water is left?",
    "look_for": {
     "right": "0.5 L = 500 mL. 1,000 − 250 − 500 = 250 mL.",
@@ -97,7 +97,7 @@
    "ask": "How long is the lion in meters?",
    "look_for": {
     "right": "228 cm = 2.28 m.",
-    "mistake": "Writing 22.8 m."
+    "mistake": "Writes 22.8 m: divides 228 by 10, not 100."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is 3 L + 200 mL equal to 203 mL?",
    "look_for": {
     "right": "True. True. False (3,200 mL).",
-    "mistake": "Saying true for 203 mL."
+    "mistake": "Circles True for 203 mL: adds 3 + 200 without changing 3 L to 3,000 mL."
    }
   },
   {
@@ -114,80 +114,107 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "How many grams are in 3 kg?",
    "look_for": {
-    "right": "1: 3 kg = 3,000 g. 3,000 − 500 = 2,500 g. · 2: 1.5 L = 1,500 mL. 3 × 1,500 = 4,500 mL. · 3: 12 × 350 = 4,200 g = 4.2 kg. · 4: 47.2 − 34.5 = 12.7 kg.",
-    "mistake": "Taking 500 from 3: wrong units."
+    "right": "3 kg = 3,000 g. 3,000 − 500 = 2,500 g.",
+    "mistake": "Takes 500 from 3 in 1: does not change 3 kg to 3,000 g."
    }
   },
   {
    "n": 14,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the mass of the suitcase?",
+   "say": "Answer in the unit asked for.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 3 kg = 3,000 g. 3,000 − 500 = 2,500 g. · 2: 1.5 L = 1,500 mL. 3 × 1,500 = 4,500 mL. · 3: 12 × 350 = 4,200 g = 4.2 kg. · 4: 47.2 − 34.5 = 12.7 kg.",
-    "mistake": "Adding the masses: 81.7 kg."
+    "right": "12 × 350 = 4,200 g = 4.2 kg.",
+    "mistake": "Writing 4,200 kg."
    }
   },
   {
    "n": 15,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 1,320 g in kg?",
+   "say": "The scale shows the total.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 3 × 440 = 1,320 g = 1.32 kg. · 2: 1.75 m = 175 cm. 296 − 175 = 121 cm.",
-    "mistake": "Writing 13.2 kg."
+    "right": "47.2 − 34.5 = 12.7 kg.",
+    "mistake": "Answers without counting or checking."
    }
   },
   {
    "n": 16,
-   "say": "The lion is 3 times as long as the cat.",
-   "ask": "How long is the lion in meters?",
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is the mass of the suitcase?",
    "look_for": {
-    "right": "228 cm = 2.28 m.",
-    "mistake": "Writing 22.8 m."
+    "right": "1: 3 kg = 3,000 g. 3,000 − 500 = 2,500 g. · 2: 12 × 350 = 4,200 g = 4.2 kg. · 3: 47.2 − 34.5 = 12.7 kg.",
+    "mistake": "Adding the masses: 81.7 kg."
    }
   },
   {
    "n": 17,
-   "say": "Change to the same unit first.",
-   "ask": "Is 3 L + 200 mL equal to 203 mL?",
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 1,320 g in kg?",
    "look_for": {
-    "right": "True. True. False (3,200 mL).",
-    "mistake": "Saying true for 203 mL."
+    "right": "1: 3 × 440 = 1,320 g = 1.32 kg. · 2: 1.75 m = 175 cm. 296 − 175 = 121 cm.",
+    "mistake": "Writes 13.2 kg for 1: divides 1,320 by 100, not 1,000."
    }
   },
   {
    "n": 18,
-   "say": "Sara swims 8 lengths of 25 m.",
-   "ask": "What is 8 × 25?",
+   "say": "The lion is 3 times as long as the cat.",
+   "ask": "How long is the lion in meters?",
    "look_for": {
-    "right": "8 × 25 = 200 m.",
-    "mistake": "Writing 33 m by adding."
+    "right": "228 cm = 2.28 m.",
+    "mistake": "Writes 22.8 m: divides 228 by 10, not 100."
    }
   },
   {
    "n": 19,
-   "say": "1 fourth of a liter is 250 mL.",
-   "ask": "How much in all?",
+   "say": "Change to the same unit first.",
+   "ask": "Is 3 L + 200 mL equal to 203 mL?",
    "look_for": {
-    "right": "1 fourth of a liter = 250 mL. 220 + 250 = 470 mL.",
-    "mistake": "Writing 220.25 mL."
+    "right": "True. True. False (3,200 mL).",
+    "mistake": "Circles True for 203 mL: adds 3 + 200 without changing 3 L to 3,000 mL."
    }
   },
   {
    "n": 20,
-   "say": "Change 1.2 kg to 1,200 g.",
-   "ask": "What is the total?",
+   "say": "Answer in mL.",
+   "ask": "How much water is that in mL?",
    "look_for": {
-    "right": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
-    "mistake": "Choosing 1,208 g."
+    "right": "1.5 L = 1,500 mL. 3 × 1,500 = 4,500 mL.",
+    "mistake": "Writing 4.5 mL."
    }
   },
   {
    "n": 21,
+   "say": "Sara swims 8 lengths of 25 m.",
+   "ask": "What is 8 × 25?",
+   "look_for": {
+    "right": "8 × 25 = 200 m.",
+    "mistake": "Writes 33 m: adds 25 + 8 instead of multiplying."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Change 1 fourth of a liter into mL first.",
+   "ask": "How much in all?",
+   "look_for": {
+    "right": "1 fourth of a liter = 250 mL. 220 + 250 = 470 mL.",
+    "mistake": "Writes 220.25 mL: adds 0.25 without changing 1 fourth of a liter to 250 mL."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Change 1.2 kg to 1,200 g.",
+   "ask": "What is the total?",
+   "look_for": {
+    "right": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
+    "mistake": "Chooses c) 9.2 kg: adds 1.2 + 8 without changing 800 g to 0.8 kg."
+   }
+  },
+  {
+   "n": 24,
    "say": "24 cupcakes is 3 times 8 cupcakes.",
    "ask": "How much flour in kg?",
    "look_for": {
     "right": "24 is 3 × 8. 3 × 120 = 360 g = 0.36 kg.",
-    "mistake": "Writing 3.6 kg."
+    "mistake": "Writes 3.6 kg: divides 360 g by 100, not 1,000."
    }
   }
  ]

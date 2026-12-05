@@ -1,0 +1,45 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Represent 9 and 10",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Represent_9_and_10-exit-1",
+   "n": 1,
+   "prompt": "Draw 9 counters on the ten frame.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Draw 9 counters on the ten frame.\" Point to the picture.",
+   "ccss": "K.CC.A.3, K.CC.B.5",
+   "source_lesson": {
+    "title": "Represent 9 and 10",
+    "url": "lessons/pk-represent-9-and-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "9 counters: the top row full (5) and 4 below; 1 box is empty. Then with real counters: fill it (10), take 1 off (9)",
+   "answer_full": "9 counters: the top row full (5) and 4 below; 1 box is empty. Then with real counters: fill it (10), take 1 off (9)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 408 168\" width=\"408\" height=\"168\"><rect x=\"2\" y=\"2\" width=\"404\" height=\"164\" rx=\"6\" fill=\"#fff8e6\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"4\" y=\"4\" width=\"80\" height=\"80\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"84\" y=\"4\" width=\"80\" height=\"80\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"164\" y=\"4\" width=\"80\" height=\"80\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"244\" y=\"4\" width=\"80\" height=\"80\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"324\" y=\"4\" width=\"80\" height=\"80\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"4\" y=\"84\" width=\"80\" height=\"80\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"84\" y=\"84\" width=\"80\" height=\"80\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"164\" y=\"84\" width=\"80\" height=\"80\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"244\" y=\"84\" width=\"80\" height=\"80\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"324\" y=\"84\" width=\"80\" height=\"80\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "teacher": {
+    "introduce": "Draw 9 counters on the ten frame.",
+    "say": "“Draw 9 counters on the ten frame.” Then: “Show me 10. Now make it 9.”",
+    "ell": "Frame: “There are ___.”",
+    "tier2": "Allow real counters."
+   }
+  }
+ ]
+}

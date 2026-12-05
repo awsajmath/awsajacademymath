@@ -3,6 +3,19 @@ Sources: WRM Y2 Aut B1 Step 3 (Recognise tens and ones) and WRM Y5 Aut B3 Step 1
 their Guide D teaching guides, TA worksheets and teaching slides."""
 import svg
 
+def _tj(o):
+    """tool data as JSON for a data-* attribute: a story or label typed with an entity ("45&nbsp;cm", "&lt;") is plain
+    text in the tool, so its strings are unescaped first; the attribute escape then happens once (no "&amp;nbsp;")."""
+    import json as _j2, html as _h2
+    def un(x):
+        if isinstance(x, str): return _h2.unescape(x).replace("\u00a0", " ")
+        if isinstance(x, list): return [un(v) for v in x]
+        if isinstance(x, tuple): return [un(v) for v in x]
+        if isinstance(x, dict): return {k: un(v) for k, v in x.items()}
+        return x
+    return _j2.dumps(un(o))
+
+
 BOX = '<span class="box"></span>'
 SBOX = '<span class="box sm"></span>'
 
@@ -391,7 +404,7 @@ def _gd(**k):
         if isinstance(v, (list, tuple)): return '<ol>' + ''.join(f'<li>{i}</li>' for i in v) + '</ol>'
         return f'<p>{v}</p>'
     tools = k.get('tools')
-    top = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>' if tools else ''
+    top = f'<div class="gtools" data-tools="{_h.escape(_tj(tools))}"></div>' if tools else ''
     # best: the problem's 2-3 best tools, ranked best first (same dicts as tools; planned keys allowed; keys checked
     # against tools_catalog.py). The player shows them as the "Best tools" row at the TOP of the guide
     # (handoff/team/BESTTOOLS.md). The div goes LAST in the note so defs that read a note's leading gtools div still work.
@@ -401,15 +414,15 @@ def _gd(**k):
     if best is not None:
         best = _tc.validate_best(best)
         bm = {t['k']: _tc.meta(t['k']) for t in best if _tc.is_planned(t['k'])}
-        tail = (f'<div class="gbest" data-src="best" data-best="{_h.escape(_j.dumps(best))}"'
-                + (f' data-meta="{_h.escape(_j.dumps(bm))}"' if bm else '') + '></div>')
+        tail = (f'<div class="gbest" data-src="best" data-best="{_h.escape(_tj(best))}"'
+                + (f' data-meta="{_h.escape(_tj(bm))}"' if bm else '') + '></div>')
     sup = k.get('support')                        # Visual / concrete support card (opened only if needed)
     card = ''
     if sup:
         if not isinstance(sup, dict): sup = {'concrete': sup}
         parts = [('concrete', 'Concrete (hands-on)'), ('visual', 'Visual'), ('say', 'Teacher words'), ('ideas', 'More ideas')]
         stools = sup.get('tools')
-        st = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(stools))}"></div>' if stools else ''
+        st = f'<div class="gtools" data-tools="{_h.escape(_tj(stools))}"></div>' if stools else ''
         # concrete_tool / visual_tool: the tool that matches the hands-on way and the picture way (a virtual twin of
         # the materials, pre-loaded; planned keys show as "coming soon"), right under that part of the card
         inner = ''.join(f'<h5>{t}</h5>{body2(sup[x])}' + (support_tool_div(x, sup[x + "_tool"]) if sup.get(x + '_tool') else '')
@@ -512,10 +525,11 @@ def _np_pics(e):
         if t.get('card') in ('picture', 'word'): names += [str(x) for x in t['choices']]
     for x, y in e.get('pairs') or []: names += [str(x), str(y)]
     for items in (e.get('groups') or {}).values(): names += [str(x) for x in items]
-    pics = {}
+    pics = dict(e.get('pics') or {})                  # a def may give its own picture for a name (picture fixes, 4 Dec): it wins
     if e.get('card') in ('word', 'picture'):           # G2: clocks, fraction bars, coins, tick / cross (nopencil_pics.py)
         import nopencil_pics as _npp
         for w in [str(x) for x in e.get('choices') or []] + [str(x) for t in e.get('steps') or [] for x in t['choices']]:
+            if w in pics: continue
             svg = _npp.pic(w)
             if svg: pics[w] = svg
         names = [w for w in names if w not in pics]
@@ -530,14 +544,58 @@ def _np_pics(e):
             if w in pics: continue
             p = wordpics.wordpic(w)
             if p: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{p}</svg>'
+    for w in names:                                   # picture fixes (4 Dec): a cube card is a 3D cube, never a flat square
+        if w in pics or str(w).strip().lower() not in ('cube', 'cuboid'): continue
+        try:
+            from defs._g1_shapes import solid as _solid
+            pics[w] = _solid(str(w).strip().lower(), size=84, color='red', hidden=False)
+        except Exception:
+            pass
+    # picture fixes (4 Dec): "3 dots" / "2 fish" draw that many (dots in dice patterns), and "brown leaf" / "red leaf"
+    # draw the leaf in that color; before, every such card showed ONE picture in its own color.
+    import re as _re
+    _COL = {'red': '#e5484d', 'brown': '#9a6a3a', 'green': '#3f9b3a', 'yellow': '#f2c300', 'blue': '#2f6fd1',
+            'orange': '#f08a24', 'purple': '#7b4bb7', 'pink': '#e85d9a', 'white': '#ffffff', 'black': '#222222', 'gray': '#9aa0a6'}
+    _DICE = {1: [(50, 50)], 2: [(27, 27), (73, 73)], 3: [(24, 24), (50, 50), (76, 76)], 4: [(28, 28), (72, 28), (28, 72), (72, 72)],
+             5: [(24, 24), (76, 24), (50, 50), (24, 76), (76, 76)], 6: [(28, 20), (72, 20), (28, 50), (72, 50), (28, 80), (72, 80)]}
+
+    def _grid(n):
+        rows = {2: [1, 1], 3: [2, 1], 4: [2, 2], 5: [3, 2], 6: [3, 3], 7: [4, 3], 8: [4, 4], 9: [5, 4], 10: [5, 5]}[n]
+        out, cols, dy = [], max(rows), 100 / len(rows)
+        for r, m in enumerate(rows):
+            x0 = (100 - m * 100 / cols) / 2
+            out += [(x0 + (c + 0.5) * 100 / cols, dy * (r + 0.5)) for c in range(m)]
+        return out, 0.88 * 100 / max(cols, len(rows))
     for w in names:
         if w in pics or not str(w).strip(): continue
-        for k in (w.split()[-1], w.split()[-1].rstrip('s'), w.replace(' ', '')):
+        words = str(w).split()
+        n, col = 1, None
+        if len(words) > 1 and _re.fullmatch(r'\d+', words[0]) and 2 <= int(words[0]) <= 10:
+            n, words = int(words[0]), words[1:]
+        if len(words) > 1 and words[0].lower() in _COL:
+            col, words = _COL[words[0].lower()], words[1:]
+        w2 = ' '.join(words)
+        sz = 0.5 if set(w2.lower().split()) & {'small', 'little', 'tiny'} else 1.0   # "small bear" drawn smaller than "big bear"
+        for k in (w2.split()[-1], w2.split()[-1].rstrip('s'), w2.replace(' ', '')):
             try:
-                svg = pkpic(k, 50, 50, 84)
+                y1, s1 = 50 + (84 - 84 * sz) / 2, 84 * sz
+                svg = pkpic(k, 50, y1, s1, col) if col else pkpic(k, 50, y1, s1)
             except Exception:
                 continue
+            if svg and n > 1:
+                if k == 'dot' and n <= 6:
+                    pos, s = _DICE[n], 32
+                else:
+                    pos, s = _grid(n)
+                svg = ''.join((pkpic(k, x, y, s, col) if col else pkpic(k, x, y, s)) for x, y in pos)
             if svg: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{svg}</svg>'; break
+    for w in names:                                   # a 3D shape name with no picture yet: the solid (picture fixes, 4 Dec)
+        if w in pics or str(w).strip().lower() not in ('sphere', 'cylinder', 'cone', 'pyramid', 'square pyramid'): continue
+        try:
+            from defs._g1_shapes import solid as _solid
+            pics[w] = _solid(str(w).strip().lower(), size=84, color='blue', hidden=False)
+        except Exception:
+            pass
     if pics: e['pics'] = pics
     return e
 
@@ -554,7 +612,7 @@ def set_nopencil(L, ways):
     out = {}
     def put(g, e):
         g0 = g or ''
-        ng = _re.sub(r'<div class="gnopencil"[^>]*></div>', '', str(g0)) + f'<div class="gnopencil" data-np="{_h.escape(_j.dumps(e))}"></div>'
+        ng = _re.sub(r'<div class="gnopencil"[^>]*></div>', '', str(g0)) + f'<div class="gnopencil" data-np="{_h.escape(_tj(e))}"></div>'
         if hasattr(g0, 'kw'):
             n2 = type(g0)(ng); n2.kw = dict(g0.kw); return n2
         return ng
@@ -589,8 +647,8 @@ def support_tool_div(role, tools):
     import json as _j, html as _h, tools_catalog as _tc
     tl = _tc.validate_tools(tools, f'support {role}_tool')
     bm = {t['k']: _tc.meta(t['k']) for t in tl if _tc.is_planned(t['k'])}
-    return (f'<div class="gstool" data-role="{role}" data-best="{_h.escape(_j.dumps(tl))}"'
-            + (f' data-meta="{_h.escape(_j.dumps(bm))}"' if bm else '') + '></div>')
+    return (f'<div class="gstool" data-role="{role}" data-best="{_h.escape(_tj(tl))}"'
+            + (f' data-meta="{_h.escape(_tj(bm))}"' if bm else '') + '></div>')
 
 
 def set_support_tools(L, tools):

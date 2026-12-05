@@ -13,7 +13,7 @@
   {
    "n": 2,
    "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
-   "ask": "Perimeter of a 7 cm square?",
+   "ask": "What is the perimeter of a 7 cm square?",
    "look_for": {
     "right": "1: 48 · 2: 360 · 3: 28 · 4: 6",
     "mistake": "Writes 14: adds only 2 sides."
@@ -22,7 +22,7 @@
   {
    "n": 3,
    "say": "Check each box and fix any mistake in that box.",
-   "ask": "Perimeter of a 7 cm square?",
+   "ask": "What is the perimeter of a 7 cm square?",
    "look_for": {
     "right": "1: 48 · 2: 360 · 3: 28 · 4: 6",
     "mistake": "Writes 14: adds only 2 sides."
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 1 straight line = ___ °?",
    "look_for": {
-    "right": "A: 90 · B: 180 · C: 120",
+    "right": "5: 90 · 6: 180 · 7: 120",
     "mistake": "Says 360: mixes up a straight line and a full turn."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 1 straight line = ___ °?",
    "look_for": {
-    "right": "A: 90 · B: 180 · C: 120",
+    "right": "5: 90 · 6: 180 · 7: 120",
     "mistake": "Says 360: mixes up a straight line and a full turn."
    }
   },
@@ -88,7 +88,7 @@
    "ask": "What is angle a?",
    "look_for": {
     "right": "45",
-    "mistake": "Writes 55: makes a mistake when subtracting."
+    "mistake": "Writes 55: takes 0 from 5 in the ones instead of exchanging."
    }
   },
   {

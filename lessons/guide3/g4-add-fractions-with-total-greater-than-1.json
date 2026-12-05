@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 3/4 + 1/12?",
    "look_for": {
-    "right": "A: 10/12 · B: 1 3/6 · C: 4/6",
+    "right": "5: 10/12 · 6: 1 3/6 · 7: 4/6",
     "mistake": "Writes 4/16: adds the tops and the bottoms."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 3/4 + 1/12?",
    "look_for": {
-    "right": "A: 10/12 · B: 1 3/6 · C: 4/6",
+    "right": "5: 10/12 · 6: 1 3/6 · 7: 4/6",
     "mistake": "Writes 4/16: adds the tops and the bottoms."
    }
   },
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "1/2 is 2/4, so we add quarters.",
+   "say": "1/2 is 2/4, so we add fourths.",
    "ask": "What is 1/2 + 3/4?",
    "look_for": {
     "right": "2/4 + 3/4 = 5/4 = 1 1/4",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "1/2 is 4/8, so we add eighths.",
+   "say": "Let's change 1/2 into eighths first.",
    "ask": "What is 7/8 + 1/2?",
    "look_for": {
     "right": "1/2 = 4/8; 7/8 + 4/8 = 11/8 = 1 3/8",

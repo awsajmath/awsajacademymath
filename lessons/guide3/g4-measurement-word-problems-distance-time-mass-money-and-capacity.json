@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many minutes are in 1 hour?",
    "look_for": {
-    "right": "A: 1,000 · B: 60 · C: 825",
+    "right": "5: 1,000 · 6: 60 · 7: 825",
     "mistake": "Picks 100: thinks time goes in 100s."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How many minutes are in 1 hour?",
    "look_for": {
-    "right": "A: 1,000 · B: 60 · C: 825",
+    "right": "5: 1,000 · 6: 60 · 7: 825",
     "mistake": "Picks 100: thinks time goes in 100s."
    }
   },
@@ -70,7 +70,7 @@
    "ask": "When does the film end?",
    "look_for": {
     "right": "5:45 p.m.",
-    "mistake": "Writes 5:45 a.m. or 4:45 p.m."
+    "mistake": "Writes 4:45 p.m.: adds the 30 minutes but forgets the 1 hour."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is the total cost?",
    "look_for": {
     "right": "QR 6.75",
-    "mistake": "Writes QR 6.70: does not line up the points."
+    "mistake": "Writes QR 6.57: puts the 7 tenths and 5 hundredths in the wrong places."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is Ali's change?",
    "look_for": {
     "right": "QR 6.25",
-    "mistake": "Writes QR 7.35: does not exchange."
+    "mistake": "Writes QR 7.75: takes the smaller digit from the bigger in each place."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 50 km · 2: 35 minutes (20 + 15) · 3: 2 pounds · 32 ounces (12 ÷ 6 = 2, 2 × 16 = 32)",
-    "mistake": "Forgets to make the units match, or forgets the unit."
+    "mistake": "2: Writes 75 minutes: subtracts 1140 from 1215 as if 1 hour is 100 minutes."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 50 km · 2: 35 minutes (20 + 15) · 3: 2 pounds · 32 ounces (12 ÷ 6 = 2, 2 × 16 = 32)",
-    "mistake": "Forgets to make the units match, or forgets the unit."
+    "mistake": "2: Writes 75 minutes: subtracts 1140 from 1215 as if 1 hour is 100 minutes."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How much water is left?",
    "look_for": {
     "right": "600 mL (1 L = 1,000 mL)",
-    "mistake": "Takes 1 from 400: mixes L and mL."
+    "mistake": "Writes 399: takes 1 from 400, mixes up L and mL."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is the cost of 3 notebooks?",
    "look_for": {
     "right": "QR 7.50",
-    "mistake": "Writes QR 6.50: adds the ones only."
+    "mistake": "Writes QR 6.50: multiplies the 2 by 3 but not the 0.50."
    }
   },
   {

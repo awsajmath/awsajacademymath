@@ -59,7 +59,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="Read the rulers. Find the perimeter.", svg=rect_rulers(4, 2), work=fr("Perimeter = {B} cm"), a="12 cm (4 + 2 + 4 + 2)"),
-        dict(stars=1, prompt="All the sides are equal. Read the ruler. Find the perimeter.", svg=rect_rulers(3, 3, square=True),
+        dict(wide=True, stars=1, prompt="All the sides are equal. Read the ruler. Find the perimeter.", svg=rect_rulers(3, 3, square=True),
              work=fr("Perimeter = {B} cm"), a="12 cm (3 + 3 + 3 + 3)"),
         dict(stars=1, prompt="Add the sides.", work=big("7 + 3 + 7 + 3 ="), a="20", calc=True),
         dict(stars=2, prompt="A rectangle is 8 cm long and 5 cm wide. Find the perimeter.", work=True, a="8 + 5 + 8 + 5 = 26 cm"),

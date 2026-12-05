@@ -96,6 +96,8 @@
         "K.MD.B.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
        "form_prompt": "Count each group. Find the total.",
        "form": "as on paper",
@@ -137,6 +139,8 @@
         "K.MD.B.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
        "form_prompt": "Count each group. Find the total.",
        "form": "as on paper",
@@ -177,8 +181,10 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "prompt": "Circle all the words for the butterfly.",
-       "form_prompt": "Circle all the words for the butterfly. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
+       "prompt": "Circle all the words for the butterfly. Look at the elephant next to it.",
+       "form_prompt": "Circle all the words for the butterfly. Look at the elephant next to it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -189,8 +195,8 @@
        "paper_answer": "light, small, short",
        "answer_full": "light, small, short",
        "points": 1,
-       "help": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle all the words for the butterfly. Look at the elephant next to it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the words for the butterfly. Look at the elephant next to it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "short long heavy light large small",
        "scoring": "auto",
@@ -202,7 +208,7 @@
         "url": "/lessons/k-compare-lengths-and-heights/",
         "week": "W21",
         "problem": "Exit ticket 1",
-        "helper": "butterfly"
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -214,6 +220,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "The crayon is ___ than the pencil. Circle the word.",
        "form_prompt": "The crayon is ___ than the pencil. Circle the word.",
        "form": "as on paper",
@@ -263,6 +271,8 @@
         "K.MD.B.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
        "form_prompt": "Count each group. Find the total.",
        "form": "as on paper",
@@ -303,6 +313,8 @@
         "K.MD.B.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
        "form_prompt": "Count each group. Find the total.",
        "form": "as on paper",
@@ -344,6 +356,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle the taller flower.",
        "form_prompt": "Circle the taller flower.",
        "form": "as on paper",
@@ -385,6 +399,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle the shorter tree.",
        "form_prompt": "Circle the shorter tree.",
        "form": "as on paper",
@@ -495,6 +511,8 @@
         "K.MD.B.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
        "form_prompt": "Count each group. Find the total.",
        "form": "as on paper",
@@ -536,6 +554,8 @@
         "K.MD.B.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
        "form_prompt": "Count each group. Find the total.",
        "form": "as on paper",
@@ -576,8 +596,10 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "prompt": "Circle all the words for the butterfly.",
-       "form_prompt": "Circle all the words for the butterfly. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
+       "prompt": "Circle all the words for the butterfly. Look at the elephant next to it.",
+       "form_prompt": "Circle all the words for the butterfly. Look at the elephant next to it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -588,8 +610,8 @@
        "paper_answer": "light, small, short",
        "answer_full": "light, small, short",
        "points": 1,
-       "help": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle all the words for the butterfly. Look at the elephant next to it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the words for the butterfly. Look at the elephant next to it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "short long heavy light large small",
        "scoring": "auto",
@@ -601,7 +623,7 @@
         "url": "/lessons/k-compare-lengths-and-heights/",
         "week": "W21",
         "problem": "Exit ticket 1",
-        "helper": "butterfly"
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -613,6 +635,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "The crayon is ___ than the pencil. Circle the word.",
        "form_prompt": "The crayon is ___ than the pencil. Circle the word.",
        "form": "as on paper",
@@ -662,6 +686,8 @@
         "K.MD.B.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
        "form_prompt": "Count each group. Find the total.",
        "form": "as on paper",
@@ -702,6 +728,8 @@
         "K.MD.B.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
        "form_prompt": "Count each group. Find the total.",
        "form": "as on paper",
@@ -743,6 +771,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle the taller flower.",
        "form_prompt": "Circle the taller flower.",
        "form": "as on paper",
@@ -784,6 +814,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle the shorter tree.",
        "form_prompt": "Circle the shorter tree.",
        "form": "as on paper",
@@ -894,6 +926,8 @@
         "K.MD.B.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
        "form_prompt": "Count each group. Find the total.",
        "form": "as on paper",
@@ -935,6 +969,8 @@
         "K.MD.B.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
        "form_prompt": "Count each group. Find the total.",
        "form": "as on paper",
@@ -975,8 +1011,10 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "prompt": "Circle all the words for the butterfly.",
-       "form_prompt": "Circle all the words for the butterfly. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
+       "prompt": "Circle all the words for the butterfly. Look at the elephant next to it.",
+       "form_prompt": "Circle all the words for the butterfly. Look at the elephant next to it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -987,8 +1025,8 @@
        "paper_answer": "light, small, short",
        "answer_full": "light, small, short",
        "points": 1,
-       "help": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle all the words for the butterfly. Look at the elephant next to it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the words for the butterfly. Look at the elephant next to it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "short long heavy light large small",
        "scoring": "auto",
@@ -1000,7 +1038,7 @@
         "url": "/lessons/k-compare-lengths-and-heights/",
         "week": "W21",
         "problem": "Exit ticket 1",
-        "helper": "butterfly"
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1012,6 +1050,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "The crayon is ___ than the pencil. Circle the word.",
        "form_prompt": "The crayon is ___ than the pencil. Circle the word.",
        "form": "as on paper",
@@ -1061,6 +1101,8 @@
         "K.MD.B.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
        "form_prompt": "Count each group. Find the total.",
        "form": "as on paper",
@@ -1101,6 +1143,8 @@
         "K.MD.B.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
        "form_prompt": "Count each group. Find the total.",
        "form": "as on paper",
@@ -1142,6 +1186,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle the taller flower.",
        "form_prompt": "Circle the taller flower.",
        "form": "as on paper",
@@ -1183,6 +1229,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle the shorter tree.",
        "form_prompt": "Circle the shorter tree.",
        "form": "as on paper",

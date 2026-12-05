@@ -7,7 +7,7 @@
    "ask": "How can we find 30%?",
    "look_for": {
     "right": "Find 10%, then multiply by 3.",
-    "mistake": "Dividing by 30."
+    "mistake": "Divides by 30: thinks 30% means ÷ 30."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 10% of 620?",
    "look_for": {
-    "right": "A: 310 · B: 62 · C: 100",
-    "mistake": "Writing 6.2."
+    "right": "5: 310 · 6: 62 · 7: 100",
+    "mistake": "Writes 6.2: divides by 10 twice, so finds 1%, not 10%."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "If 10% of 500 is 50, what is 20%?",
    "look_for": {
-    "right": "A: 310 · B: 62 · C: 100",
-    "mistake": "Writing 25 by halving."
+    "right": "5: 310 · 6: 62 · 7: 100",
+    "mistake": "Writes 25 for 7: halves 50 instead of doubling it."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 30% of 500?",
    "look_for": {
     "right": "150",
-    "mistake": "Writing 15 by using 1%."
+    "mistake": "Writes 15: finds 1% of 500, not 10%, then multiplies by 3."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 30% of 500?",
    "look_for": {
     "right": "50; 150",
-    "mistake": "Writing 15 by using 1%."
+    "mistake": "Writes 15: finds 1% of 500, not 10%, then multiplies by 3."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 75% of 340?",
    "look_for": {
     "right": "85; 255",
-    "mistake": "Stopping at 85."
+    "mistake": "Writes 85: finds 25% and stops, not 3 lots of 25%."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 45% of QR 500?",
    "look_for": {
     "right": "QR 250; QR 25; QR 225",
-    "mistake": "Adding: QR 275."
+    "mistake": "Writes QR 275: adds the 5% instead of taking it away."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Each way must add up to 90%.",
+   "say": "Each way must make 90% of 400.",
    "ask": "Which ways find 90% of 400?",
    "look_for": {
     "right": "100% − 10%, 9 × 10%, 50% + 40% (all give 360)",
-    "mistake": "Circling 90 × 400."
+    "mistake": "Circles 90 × 400: thinks 90% means times 90."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Each way must add up to 90%.",
+   "say": "Each way must make 90% of 400.",
    "ask": "Which ways find 90% of 400?",
    "look_for": {
     "right": "100% − 10%, 9 × 10%, 50% + 40% (all give 360)",
-    "mistake": "Circling 90 × 400."
+    "mistake": "Circles 90 × 400: thinks 90% means times 90."
    }
   },
   {
@@ -187,12 +187,12 @@
    "ask": "What is 55% of 1,000?",
    "look_for": {
     "right": "b) 550",
-    "mistake": "Choosing 55."
+    "mistake": "Chooses 55: thinks 55% of 1,000 is just 55, as if the whole were 100."
    }
   },
   {
    "n": 22,
-   "say": "2 lots of 5% make 10%.",
+   "say": "Think about how 5% and 10% are linked.",
    "ask": "Why is Dora right?",
    "look_for": {
     "right": "5% is half of 10%: 2 lots of 5% make 10%.",

@@ -16,7 +16,7 @@
    "ask": "What is 5,280 to the nearest 100?",
    "look_for": {
     "right": "1: 72 · 2: 5,300 · 3: 15 · 4: 3,657",
-    "mistake": "Writing 5,200."
+    "mistake": "Writes 5,200: rounds down, but the 8 tens means round up."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 0 − 4?",
    "look_for": {
-    "right": "A: −3 · B: −4 · C: (−2, 1)",
-    "mistake": "Writing 4."
+    "right": "5: −3 · 6: −4 · 7: (−2, 1)",
+    "mistake": "Writes 4: takes 0 from 4 instead and does not go left of 0."
    }
   },
   {
@@ -42,17 +42,17 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What are the coordinates of B?",
    "look_for": {
-    "right": "A: −3 · B: −4 · C: (−2, 1)",
-    "mistake": "Writing (1, −2)."
+    "right": "5: −3 · 6: −4 · 7: (−2, 1)",
+    "mistake": "Writes (1, −2) for 7: writes the y-coordinate first."
    }
   },
   {
    "n": 6,
    "say": "Each vertex stays the same distance from the mirror line.",
-   "ask": "What is (3, 2) reflected in the y-axis?",
+   "ask": "What is (4, 1) reflected in the y-axis?",
    "look_for": {
-    "right": "(−3, 2)",
-    "mistake": "Writing (3, −2)."
+    "right": "(−4, 1)",
+    "mistake": "Writes (4, −1): changes the sign of y, not x."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What are the coordinates of B?",
    "look_for": {
     "right": "(−3, 2)",
-    "mistake": "Writing (3, −2)."
+    "mistake": "Writes (3, −2): reflects in the x-axis, not the y-axis."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What are the new vertices?",
    "look_for": {
     "right": "(−1, 1) (−4, 1) (−3, 4)",
-    "mistake": "Changing the y-coordinates."
+    "mistake": "Writes (1, −1) (4, −1) (3, −4): changes y, not x."
    }
   },
   {
@@ -79,16 +79,16 @@
    "ask": "What are the new vertices?",
    "look_for": {
     "right": "(−4, −1) (−1, −1) (−1, −3) (−4, −3)",
-    "mistake": "Changing the x-coordinates."
+    "mistake": "Draws it from (4, 1) to (1, 3): reflects in the y-axis instead."
    }
   },
   {
    "n": 10,
-   "say": "C is 4 above the x-axis, so the image is 4 below.",
+   "say": "Count how far C is from the x-axis.",
    "ask": "What are the new coordinates?",
    "look_for": {
     "right": "(−2, −4)",
-    "mistake": "Writing (2, 4)."
+    "mistake": "Writes (2, 4): changes the sign of x, not y."
    }
   },
   {
@@ -97,16 +97,16 @@
    "ask": "What are the new vertices?",
    "look_for": {
     "right": "(−3, −2) (1, −2) (0, −4) (−2, −4)",
-    "mistake": "Changing the x-coordinates."
+    "mistake": "Changes the x-coordinates: reflects in the y-axis instead."
    }
   },
   {
    "n": 12,
-   "say": "In the y-axis, only x changes.",
+   "say": "Look at both coordinates in Tiny's answer.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. In the y-axis only x changes: (−4, −1).",
-    "mistake": "Agreeing with (−4, 1)."
+    "mistake": "Says yes: thinks both signs change in a reflection."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What are the new vertices?",
    "look_for": {
     "right": "(−2, 1), (−5, 1), (−5, 4), (−2, 4)",
-    "mistake": "Changing the y-coordinates."
+    "mistake": "Writes (2, −1), (5, −1), (5, −4), (2, −4): changes y, not x."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is D reflected in the y-axis?",
    "look_for": {
     "right": "1: (−4, 3) · 2: (2, −5) · 3: (−1, 2) (−4, 2) (−1, 5) · 4: b) (−3, −5) · 5: True. True. False (it is (6, 1)).",
-    "mistake": "Writing (4, −3)."
+    "mistake": "Writes (4, −3) for 1: changes y, not x."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Where is (−3, 5) after a reflection in the x-axis?",
    "look_for": {
     "right": "1: (−4, 3) · 2: (2, −5) · 3: (−1, 2) (−4, 2) (−1, 5) · 4: b) (−3, −5) · 5: True. True. False (it is (6, 1)).",
-    "mistake": "Choosing (3, 5)."
+    "mistake": "Chooses a) (3, 5) for 4: changes x, not y."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is (−3, 2) reflected in the y-axis?",
    "look_for": {
     "right": "1: (1, −1) (3, −1) (1, −4) · 2: (3, 2). Only x changes sign.",
-    "mistake": "Writing (−3, −2)."
+    "mistake": "Writes (−3, −2) for 2: changes y, not x."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What are the new vertices?",
    "look_for": {
     "right": "(1, −1) (2, −1) (2, −3) (4, −3) (4, −4) (1, −4)",
-    "mistake": "Changing the x-coordinates."
+    "mistake": "Changes the x-coordinates: reflects in the y-axis instead."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Where can (2, 3) move to?",
    "look_for": {
     "right": "(−2, 3) and (2, −3)",
-    "mistake": "Circling (−2, −3)."
+    "mistake": "Circles (−2, −3): changes both signs in one reflection."
    }
   },
   {

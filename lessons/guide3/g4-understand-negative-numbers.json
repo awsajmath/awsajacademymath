@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What comes after 3, 2, 1?",
    "look_for": {
-    "right": "A: 0 · B: 6 °C · C: 0",
-    "mistake": "Writes −1 in box A: skips 0."
+    "right": "5: 0 · 6: 6 °C · 7: 0",
+    "mistake": "Writes −1 in box 5: skips 0."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "What comes after 3, 2, 1?",
    "look_for": {
-    "right": "A: 0 · B: 6 °C · C: 0",
-    "mistake": "Writes −1 in box A: skips 0."
+    "right": "5: 0 · 6: 6 °C · 7: 0",
+    "mistake": "Writes −1 in box 5: skips 0."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Count 1 step down from 0.",
+   "say": "Let's check Tiny's count on the number line.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. After 0 comes −1.",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Count back 4 to 0, then 2 more.",
+   "say": "Count back 6 degrees from 4, past 0.",
    "ask": "What is the new temperature?",
    "look_for": {
     "right": "−2 °C",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "The further below 0, the smaller the number.",
+   "say": "Find −10 and −1 on the number line.",
    "ask": "Is Sam right?",
    "look_for": {
     "right": "False. −1 is greater.",

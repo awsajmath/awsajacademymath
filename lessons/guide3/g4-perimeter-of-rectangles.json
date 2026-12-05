@@ -16,7 +16,7 @@
    "ask": "What is 530 − 147?",
    "look_for": {
     "right": "1: 54 · 2: 90 · 3: 750 · 4: 383",
-    "mistake": "Writes 427 in box 4: takes the small digit from the big one."
+    "mistake": "Writes 417 in box 4: takes the small digit from the big one in each place."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 530 − 147?",
    "look_for": {
     "right": "1: 54 · 2: 90 · 3: 750 · 4: 383",
-    "mistake": "Writes 427 in box 4: takes the small digit from the big one."
+    "mistake": "Writes 417 in box 4: takes the small digit from the big one in each place."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How long is the blue line?",
    "look_for": {
-    "right": "A: 5 · B: 22 · C: 14",
-    "mistake": "Writes 6 in box A: counts the marks, not the spaces."
+    "right": "5: 5 · 6: 22 · 7: 14",
+    "mistake": "Writes 6 in box 5: counts the marks, not the spaces."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "How long is the blue line?",
    "look_for": {
-    "right": "A: 5 · B: 22 · C: 14",
-    "mistake": "Writes 6 in box A: counts the marks, not the spaces."
+    "right": "5: 5 · 6: 22 · 7: 14",
+    "mistake": "Writes 6 in box 5: counts the marks, not the spaces."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which sides of a rectangle are equal?",
    "look_for": {
     "right": "The opposite sides are equal, so I add all 4.",
-    "mistake": "Adds only the 2 labeled sides: 6 + 4 = 10."
+    "mistake": "Adds only 2 sides: writes 6 + 4 = 10 cm."
    }
   },
   {

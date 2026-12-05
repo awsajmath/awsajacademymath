@@ -16,7 +16,7 @@
    "ask": "What is the volume of a 2 by 2 by 2 cube?",
    "look_for": {
     "right": "1: 56 · 2: 8 · 3: 50 · 4: 6,350",
-    "mistake": "Writing 6 by adding."
+    "mistake": "Writes 6 for 2: adds 2 + 2 + 2, not 2 × 2 × 2."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many grams are in 1 kg?",
    "look_for": {
-    "right": "A: 1,000 · B: 3.25 · C: 16",
-    "mistake": "Saying 100."
+    "right": "5: 1,000 · 6: 3.25 · 7: 16",
+    "mistake": "Says 100: mixes up kilo (1,000) with centi (100)."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is the perimeter of a 5 cm by 3 cm rectangle?",
    "look_for": {
-    "right": "A: 1,000 · B: 3.25 · C: 16",
-    "mistake": "Writing 15 cm, the area."
+    "right": "5: 1,000 · 6: 3.25 · 7: 16",
+    "mistake": "Writes 15 for 7: finds the area, 5 × 3, not the perimeter."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 50 − 37.50?",
    "look_for": {
     "right": "12.50",
-    "mistake": "Writing 13.50 by forgetting to exchange."
+    "mistake": "Writes QR 13.50: regroups but does not take 1 from the 50."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What are the area and the perimeter?",
    "look_for": {
     "right": "40 m²; 26 m",
-    "mistake": "Writing 13 m for the perimeter."
+    "mistake": "Writes 13 m: adds 8 + 5 once, not all 4 sides."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "How many cups can be filled?",
    "look_for": {
     "right": "8 (2 liters = 2,000 ml; 2,000 ÷ 250 = 8)",
-    "mistake": "Dividing 2 by 250."
+    "mistake": "Divides 2 by 250: does not change 2 liters to 2,000 ml."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "When does the bus arrive?",
    "look_for": {
     "right": "10:10 (8:45 + 1 hour = 9:45; + 25 minutes = 10:10)",
-    "mistake": "Writing 9:70."
+    "mistake": "Writes 9:70: adds 25 to 45 minutes and does not make a new hour."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is the volume of the box?",
    "look_for": {
     "right": "b) 60 cm³",
-    "mistake": "Choosing 12 cm³ by adding."
+    "mistake": "Circles a) 12 cm³: adds 5 + 4 + 3 instead of multiplying."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How much does Ali have left?",
    "look_for": {
     "right": "1: QR 15.25 · 2: 50 cm (3 m = 300 cm; 300 ÷ 6 = 50) · 3: 8 (24 ÷ 3) · 4: QR 12.50 · 5: 28 cm (width 48 ÷ 8 = 6; 8 + 6 + 8 + 6 = 28) · 6: 2.55 liters (3.5 − 1.75 = 1.75; 1.75 + 0.8 = 2.55)",
-    "mistake": "Writing QR 16.25."
+    "mistake": "Writes QR 16.25 for 1: regroups but does not take 1 from the 20."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How long is each piece in cm?",
    "look_for": {
     "right": "1: QR 15.25 · 2: 50 cm (3 m = 300 cm; 300 ÷ 6 = 50) · 3: 8 (24 ÷ 3) · 4: QR 12.50 · 5: 28 cm (width 48 ÷ 8 = 6; 8 + 6 + 8 + 6 = 28) · 6: 2.55 liters (3.5 − 1.75 = 1.75; 1.75 + 0.8 = 2.55)",
-    "mistake": "Writing 0.5 and not changing to cm."
+    "mistake": "Writes 0.5 for 2: divides 3 m by 6 and does not change to cm."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is the total cost?",
    "look_for": {
     "right": "1: QR 22.50 · 2: 165 cm (200 − 35)",
-    "mistake": "Writing QR 21.50."
+    "mistake": "Writes QR 21.50 for 1: does not regroup the 1 from 3 × 0.50 = 1.50."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How many play football?",
    "look_for": {
     "right": "20 ( 1/4 of 240 = 60; 1/3 of 60 = 20)",
-    "mistake": "Stopping at 60."
+    "mistake": "Writes 60: finds the Grade 5 students and stops."
    }
   }
  ]

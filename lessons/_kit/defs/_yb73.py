@@ -109,6 +109,20 @@ def frames(a, add=0, cell=56, gap=36, c1=RED, c2=BLU, full=0, cross1=(), cross2=
     return nc(svg._svg(round(x - gap + 4), 8 + 2 * cell, b))
 
 
+def frames_start(a, add, cell=56, gap=36, c1=RED, c2=BLU):
+    """the START of "fill the ten frame first": `a` counters (c1) in the first frame, the second frame empty, and the
+    `add` counters (c2) loose in a row under the frames, so the child moves them (picture audit G1: the frames were
+    already filled, which drew the split for the child)."""
+    fw = 5 * cell
+    b = _frame(4, 4, cell, ([c1] * a + [None] * 10)[:10], ()) + _frame(4 + fw + gap, 4, cell, [None] * 10, ())
+    r = cell * 0.36
+    y = 4 + 2 * cell + 22 + r
+    x0 = 4 + (2 * fw + gap) / 2 - (add - 1) * (2 * r + 10) / 2
+    for i in range(add):
+        b += f'<circle cx="{x0 + i * (2 * r + 10):.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c2}" stroke="{INK}" stroke-width="2"/>'
+    return nc(svg._svg(round(2 * fw + gap + 8), round(y + r + 6), b))
+
+
 # ---------------------------------------------------------------- base 10 and counting pictures
 def rods(t, o, s=30, gap=10, add=0, c_add=BLU):
     """t tens rods (10 cubes standing up) then o ones cubes in a column of 5s; `add` more cubes in c_add."""
@@ -166,6 +180,8 @@ def dchart(cols, vals, mode="counters", cw=150, r=19, rh=None, fs=52, short=Fals
     """a place value chart with columns from T, O, t, h, th. vals: one per column: a count of counters (counters mode)
     or a digit / '' / None (a write-in box) in digits mode. The decimal point sits on the line after Ones."""
     hh = 46
+    # Tim, 4 Dec: decimal counters (0.1, 0.01, 0.001) are big enough to read: a larger counter, a larger label
+    if mode == "counters" and any(v and len(DH[k][3]) >= 4 for k, v in zip(cols, vals)): r = max(r, 23)
     per = max(1, min(5, int((cw - 10) // (2 * r + 6))))
     mx = max([v or 0 for v in vals if isinstance(v, int)] + [0]) if mode == "counters" else 0
     nr = max(1, (mx + per - 1) // per)
@@ -173,7 +189,7 @@ def dchart(cols, vals, mode="counters", cw=150, r=19, rh=None, fs=52, short=Fals
     b, write = "", False
     for j, (k, v) in enumerate(zip(cols, vals)):
         name, head, cc, lab = DH[k]
-        if short:
+        if short and (cw - 10) / (len(name) * 0.56) < 16:     # Tim, 4 Dec: the whole word whenever it fits
             name = {"Tenths": "Tth", "Hundredths": "Hth", "Thousandths": "Thth"}.get(name, name)
         x = 4 + j * cw
         b += (f'<rect x="{x}" y="2" width="{cw}" height="{hh}" fill="{head}" stroke="{INK}" stroke-width="2" data-cell="0"/>'
@@ -185,7 +201,7 @@ def dchart(cols, vals, mode="counters", cw=150, r=19, rh=None, fs=52, short=Fals
                 m = min(per, v - rr * per)
                 cx = x + cw / 2 + (c2 - (m - 1) / 2) * (2 * r + 6)
                 cy = 2 + hh + rh / 2 + (rr - (nr - 1) / 2) * (2 * r + 6)
-                f2 = r * (0.9 if len(lab) <= 2 else 0.68 if len(lab) <= 3 else 0.56 if len(lab) <= 4 else 0.47)
+                f2 = r * (0.9 if len(lab) <= 2 else 0.72 if len(lab) <= 3 else 0.62 if len(lab) <= 4 else 0.53)
                 b += (f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" fill="{cc}" stroke="{INK}" stroke-width="1.5" data-cell="0"/>'
                       + T(cx, cy + f2 * 0.36, lab, f2, fill="white"))
         elif mode == "digits":
@@ -196,7 +212,7 @@ def dchart(cols, vals, mode="counters", cw=150, r=19, rh=None, fs=52, short=Fals
                 b += T(x + cw / 2, 2 + hh + rh / 2 + fs * 0.36, str(v), fs, w="400")
     if "O" in cols and cols.index("O") + 1 < len(cols):
         px = 4 + (cols.index("O") + 1) * cw
-        b += f'<circle cx="{px}" cy="{2 + hh + rh - 12}" r="8" fill="{INK}"/>'
+        b += f'<circle cx="{px}" cy="{2 + hh + rh - 16}" r="14" fill="{INK}"/>'   # the decimal point: about 3x (Tim, 4 Dec)
     out = svg._svg(round(8 + len(cols) * cw), round(4 + hh + rh), b)
     return WR(out) if write else nc(out)
 

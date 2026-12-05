@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 2,
+   "levels": {
+    "core": "lessons/papers/pk-double-to-8-make-a-double/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 10,

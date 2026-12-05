@@ -16,7 +16,7 @@
    "ask": "What is 3 °C after it gets 5 °C colder?",
    "look_for": {
     "right": "1: 56 · 2: −2 °C · 3: 60° · 4: 15",
-    "mistake": "Writing 2 °C."
+    "mistake": "Writes 2 °C: takes 3 from 5 and drops the minus sign."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is the third angle?",
    "look_for": {
     "right": "1: 56 · 2: −2 °C · 3: 60° · 4: 15",
-    "mistake": "Writing 240° by adding to 360."
+    "mistake": "Writes 240°: takes from 360°, but the angles in a triangle add to 180°."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "For every 2 red beads, how many blue?",
    "look_for": {
-    "right": "A: 3 · B: 5 · C: 35",
-    "mistake": "Counting all the blue beads."
+    "right": "5: 3 · 6: 5 · 7: 35",
+    "mistake": "Writes 5 for 5: counts all the beads, not just the blue ones."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 20 ÷ 4?",
    "look_for": {
-    "right": "A: 3 · B: 5 · C: 35",
-    "mistake": "Writing 4 or 80."
+    "right": "5: 3 · 6: 5 · 7: 35",
+    "mistake": "Writes 16: subtracts 20 − 4 instead of finding how many groups of 4."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "How many red counters?",
    "look_for": {
     "right": "6",
-    "mistake": "Writing 8 by dividing by 3."
+    "mistake": "Writes 8: divides 24 by 3, not by the 4 parts."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 30 oranges.",
-    "mistake": "Agreeing with 13 oranges."
+    "mistake": "Says true: adds 10 to 3 instead of multiplying by 10."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Which ratios are the same as 1 : 4?",
    "look_for": {
     "right": "2 : 8, 5 : 20 and 10 : 40",
-    "mistake": "Circling 3 : 7."
+    "mistake": "Circles 3 : 7: does not check that 1 × 3 = 3 but 4 × 3 = 12."
    }
   },
   {
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Adding does not keep a ratio the same.",
+   "say": "Let's check if adding keeps a ratio the same.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. multiply",

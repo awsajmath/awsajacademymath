@@ -55,7 +55,7 @@ L = dict(
              notes="30 + 70 = 100, so 300 + 700 = 1,000: the same bond, ten times bigger."),
     ],
     wedo=[
-        dict(prompt="Find how many more mL make 1 L.", svg=jug(350, n=20, labels=[2, 4, 6, 8, 10, 12, 14, 16, 18, 20], lab=L_lab, fs=36), work=fr("{B} mL more"), a="650 mL"),
+        dict(prompt="Find how many more mL make 1 L.", svg=jug(350, n=20, labels=[2, 4, 6, 8, 10, 12, 14, 16, 18, 20], lab=L_lab, fs=34, h=560, w=170), work=fr("{B} mL more"), a="650 mL"),
         dict(prompt="Complete.", svg=bar1000([250, 250, 250, 250], whole=LW), work=big("1/4 L = {B} mL"), a="250"),
         dict(prompt="Circle all that make 1 L.", svg=None, work=mc(["500 mL + 500 mL", "600 mL + 300 mL", "200 mL + 800 mL", "450 mL + 450 mL"]),
              a="a) and c)"),
@@ -66,7 +66,7 @@ L = dict(
         dict(stars=1, prompt="Complete.", svg=bar1000([500, 500], whole=LW), work=big("1/2 L = {B} mL"), a="500"),
         dict(stars=1, prompt="Complete.", svg=bottles(["500 mL"] * 2), work=big("2 × 500 mL = {B} mL"), a="1,000"),
         dict(stars=2, prompt="Complete.", svg=None, work=fr("600 mL + {B} mL = 1 L"), a="400"),
-        dict(stars=2, prompt="Find how many more mL make 1 L.", svg=jug(450, n=20, labels=[2, 4, 6, 8, 10, 12, 14, 16, 18, 20], lab=L_lab, fs=36), work=fr("{B} mL more"), a="550 mL"),
+        dict(stars=2, prompt="Find how many more mL make 1 L.", svg=jug(450, n=20, labels=[2, 4, 6, 8, 10, 12, 14, 16, 18, 20], lab=L_lab, fs=34, h=560, w=170), work=fr("{B} mL more"), a="550 mL"),
         dict(stars=2, wide=True, prompt="Circle all that make 1 L.", svg=None, work=mc(["250 mL + 750 mL", "400 mL + 500 mL", "800 mL + 200 mL", "1,000 mL"]),
              a="a), c) and d)"),
         dict(stars=3, prompt="A bottle has 1 L of water. Sara pours out 200 mL. Then Sara pours out 300 mL. Find how much water is left.", svg=None,

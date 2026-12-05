@@ -330,7 +330,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the shortest tower.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the red tower (right)', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'blue', 'len': 4, 'color': 'blue'}, {'name': 'yellow', 'len': 5, 'color': 'yellow'}, {'name': 'red', 'len': 2, 'color': 'red'}]}),
     ],
     "prereq": [
-        dict(mode='tap', card='number', prompt='Point to the number that shows how many stars.', choices=[7, 8, 9], answer=8, correct_when='Points to or taps 8: 8', tool={'k': 'countmat', 'n': 8, 'kind': 'star', 'layout': 'scatter'}),
+        dict(mode='tap', card='number', prompt='Point to the number that shows how many stars.', choices=[6, 7, 8], answer=8, correct_when='Points to or taps 8: 8', tool={'k': 'countmat', 'n': 8, 'kind': 'star', 'layout': 'scatter'}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many counters.', choices=[6, 7, 8], answer=7, correct_when='Points to or taps 7: 7', tool={'k': 'tenframe', 'count': 7}),
     ],
     "ido": [
@@ -345,7 +345,7 @@ set_nopencil(L, {
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the ten frame that shows 9.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the middle ten frame', tool={'k': 'tenframe', 'count': 9}),
-        dict(mode='tap', card='number', prompt='Point to the number that shows how many cookies.', choices=[9, 10, 11], answer=10, correct_when='Points to or taps 10: 10', tool={'k': 'countmat', 'n': 10, 'kind': 'cookie', 'layout': 'scatter'}),
+        dict(mode='tap', card='number', prompt='Point to the number that shows how many cookies.', choices=[8, 9, 10], answer=10, correct_when='Points to or taps 10: 10', tool={'k': 'countmat', 'n': 10, 'kind': 'cookie', 'layout': 'scatter'}),
         dict(mode='point', prompt='Point to every card that shows 10.', correct_when='Points to the hands and the ten frame', tool={'k': 'fingers', 'n': 10}),
         dict(mode='build', prompt='Put a counter on 9 circles.', correct_when='Builds it: 9 circles colored, 1 left white', tool={'k': 'counters', 'n': 9, 'color': 'red', 'rows': 5}),
     ],

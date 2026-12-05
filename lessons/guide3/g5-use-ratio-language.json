@@ -25,7 +25,7 @@
    "ask": "Which is greater, 0.8 or 0.75?",
    "look_for": {
     "right": "1: 9 · 2: 180 · 3: 7,000 · 4: 0.8",
-    "mistake": "Writing 6,000 for box 3."
+    "mistake": "Writes 6,000 for 3: rounds down, though the hundreds digit is 7."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many times as many as 4 is 12?",
    "look_for": {
-    "right": "A: 3 · B: 4 · C: 5",
-    "mistake": "Writing 8 for A: does 12 − 4."
+    "right": "5: 3 · 6: 4 · 7: 5",
+    "mistake": "Writing 8 for problem 5: does 12 − 4."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Which number divides both 10 and 15?",
    "look_for": {
-    "right": "A: 3 · B: 4 · C: 5",
-    "mistake": "Writing 2 for C: 2 does not divide 15."
+    "right": "5: 3 · 6: 4 · 7: 5",
+    "mistake": "Writing 2 for problem 7: 2 does not divide 15."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How many orange go with each blue?",
    "look_for": {
     "right": "For every 1 blue, there are 2 orange.",
-    "mistake": "Writes the totals, not one group."
+    "mistake": "Writes 4 and 8: gives the totals, not the count in one ring."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Ratio compares by multiplying, not by adding.",
+   "say": "Kamal compares the red and blue counters.",
    "ask": "How many blue for every 1 red?",
    "look_for": {
     "right": "For every 1 red, there are 2 blue.",
-    "mistake": "Agreeing with Kamal: 1 more blue."
+    "mistake": "Agrees with Kamal: compares by adding, not by multiplying."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How many circles go with each star?",
    "look_for": {
     "right": "For every 1 star, there are 2 circles.",
-    "mistake": "Writes the totals, not one group."
+    "mistake": "Writes 3 and 6: gives the totals, not the count in one ring."
    }
   },
   {

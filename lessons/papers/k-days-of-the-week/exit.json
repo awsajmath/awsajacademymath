@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Days of the week",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Days_of_the_week-exit-1",
+   "n": 1,
+   "prompt": "Today is Monday. Circle tomorrow.",
+   "kind": "text",
+   "answer_line": "Sunday Tuesday",
+   "read_aloud": "Say: \"Today is Monday. Circle tomorrow.\" Point to the picture.",
+   "ccss": "K.MD (readiness: time words)",
+   "source_lesson": {
+    "title": "Days of the week",
+    "url": "lessons/k-days-of-the-week/",
+    "problem": "Exit 1"
+   },
+   "answer": "Tuesday",
+   "answer_full": "Tuesday",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 408 108\" width=\"408\" height=\"108\"><rect x=\"4\" y=\"4\" width=\"100\" height=\"66\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"54.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Sun</text><rect x=\"104\" y=\"4\" width=\"100\" height=\"66\" fill=\"#fff3a8\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"154.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Mon</text><text x=\"154.0\" y=\"100.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">today</text><rect x=\"204\" y=\"4\" width=\"100\" height=\"66\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tue</text><rect x=\"304\" y=\"4\" width=\"100\" height=\"66\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"354.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Wed</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">Sunday</span><span class=\"ch\">Tuesday</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find tomorrow.",
+    "ell": "Read it aloud.",
+    "tier2": "Read aloud; allow the strip."
+   }
+  },
+  {
+   "id": "K_Days_of_the_week-exit-2",
+   "n": 2,
+   "prompt": "Circle the 2 weekend days.",
+   "kind": "text",
+   "answer_line": "Sunday Friday Monday Saturday",
+   "read_aloud": "Say: \"Circle the 2 weekend days.\"",
+   "ccss": "K.MD (readiness: time words)",
+   "source_lesson": {
+    "title": "Days of the week",
+    "url": "lessons/k-days-of-the-week/",
+    "problem": "Exit 2"
+   },
+   "answer": "Friday and Saturday",
+   "answer_full": "Friday and Saturday",
+   "work": "<p class=\"choices\"><span class=\"ch\">Sunday</span><span class=\"ch\">Friday</span><span class=\"ch\">Monday</span><span class=\"ch\">Saturday</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the weekend.",
+    "ell": "Read each day aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

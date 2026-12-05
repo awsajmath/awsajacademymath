@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add fractions",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Add_fractions-exit-1",
+   "n": 1,
+   "prompt": "Add.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Add.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 4.NF.B.3.A",
+   "source_lesson": {
+    "title": "Add fractions",
+    "url": "lessons/g2-add-fractions/",
+    "problem": "Exit 1"
+   },
+   "answer": "7 eighths",
+   "answer_full": "7 eighths",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 294 114\" width=\"294\" height=\"114\"><line x1=\"18.0\" y1=\"56.0\" x2=\"52.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"35.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"35.0\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">8</text><text x=\"90.0\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"128.0\" y1=\"56.0\" x2=\"162.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"145.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"145.0\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">8</text><text x=\"200.0\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"228.0\" y1=\"56.0\" x2=\"286.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"232.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"232.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we add 5 eighths and 2 eighths.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting. A strip may be used."
+   }
+  },
+  {
+   "id": "G2_Add_fractions-exit-2",
+   "n": 2,
+   "prompt": "True or false? Circle. Explain why.",
+   "kind": "text",
+   "answer_line": "True False\nThe total is ___ ___",
+   "read_aloud": "Say: \"True or false? Circle. Explain why.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 4.NF.B.3.A",
+   "source_lesson": {
+    "title": "Add fractions",
+    "url": "lessons/g2-add-fractions/",
+    "problem": "Exit 2"
+   },
+   "answer": "False. The total is 3 fifths: add the numerators, keep the denominator.",
+   "answer_full": "False. The total is 3 fifths: add the numerators, keep the denominator.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 294 114\" width=\"294\" height=\"114\"><line x1=\"18.0\" y1=\"56.0\" x2=\"52.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"35.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"35.0\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"90.0\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"128.0\" y1=\"56.0\" x2=\"162.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"145.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"145.0\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"200.0\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"228.0\" y1=\"56.0\" x2=\"286.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"257.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"257.0\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">10</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">The total is <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box sm\"></span></span><span class=\"fd\"><span class=\"box sm\"></span></span></span></p>",
+   "teacher": {
+    "introduce": "In this problem we decide true or false and explain.",
+    "ell": "Frame: “False, because ___.”",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

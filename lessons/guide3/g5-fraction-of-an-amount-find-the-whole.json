@@ -16,7 +16,7 @@
    "ask": "What is 7,205 − 3,468?",
    "look_for": {
     "right": "1: 72 · 2: 3,737 · 3: 35 · 4: 6,750",
-    "mistake": "Writing 4,263."
+    "mistake": "Writes 4,263: takes the smaller digit from the bigger one in each column."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 6,749 to the nearest 10?",
    "look_for": {
     "right": "1: 72 · 2: 3,737 · 3: 35 · 4: 6,750",
-    "mistake": "Writing 6,740."
+    "mistake": "Writes 6,740: rounds down, but the 9 ones means round up."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 1/3 of 18?",
    "look_for": {
-    "right": "A: 6 · B: 250 · C: No: 30 is one part. The whole is 6 parts.",
-    "mistake": "Choosing 54."
+    "right": "5: 6 · 6: 250 · 7: No: 30 is one part. The whole is 6 parts.",
+    "mistake": "Circles 54 for 5: multiplies 18 by 3 instead of dividing."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Is 30 the whole?",
    "look_for": {
-    "right": "A: 6 · B: 250 · C: No: 30 is one part. The whole is 6 parts.",
-    "mistake": "Saying yes."
+    "right": "5: 6 · 6: 250 · 7: No: 30 is one part. The whole is 6 parts.",
+    "mistake": "Says yes for 7: thinks the labeled part is the whole bar."
    }
   },
   {
@@ -52,16 +52,16 @@
    "ask": "If 2/5 is 100, what is one part?",
    "look_for": {
     "right": "50",
-    "mistake": "Multiplying 100 by 2."
+    "mistake": "Says 200: multiplies 100 by 2 instead of dividing."
    }
   },
   {
    "n": 7,
    "say": "Compare the two bars.",
-   "ask": "What is 1/3 of what number makes 18?",
+   "ask": "1/3 of what number is 18?",
    "look_for": {
     "right": "6 and 54",
-    "mistake": "Writing 6 for both."
+    "mistake": "Writes 6 for both: divides by 3 even when 18 is the part."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is the whole?",
    "look_for": {
     "right": "30 × 6 = 180",
-    "mistake": "Writing 5 by dividing."
+    "mistake": "Writes 5: divides 30 by 6, but 30 is one part, not the whole."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is the whole?",
    "look_for": {
     "right": "15 and 120",
-    "mistake": "Writing 47 by finding 5/8 of 75."
+    "mistake": "Writes 75 for the whole: multiplies 15 by 5, not by 8."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How many people are in the town?",
    "look_for": {
     "right": "125 × 4 = 500",
-    "mistake": "Writing 31 by dividing."
+    "mistake": "Writes 31.25: divides 125 by 4, but 125 is one part."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "Disagree. 24 ÷ 3 = 8, 8 × 4 = 32. Tiny found 3/4 of 24.",
-    "mistake": "Agreeing with 18."
+    "mistake": "Agrees: finds 3/4 of 24, but 24 is the part, not the whole."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "If 1/4 is 9, what is the number?",
    "look_for": {
     "right": "1: 36 · 2: 60 · 3: 56 (32 ÷ 4 = 8, 8 × 7 = 56) · 4: QR 40 is 5/8 . 40 ÷ 5 = 8 in one part. The book is 3 parts: 3 × 8 = QR 24.",
-    "mistake": "Writing 2 by dividing 9 by 4."
+    "mistake": "Writes 2.25 for 1: divides 9 by 4, but 9 is one part."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "If 1/3 is 20, what is the whole?",
    "look_for": {
     "right": "60",
-    "mistake": "Writing 7 by dividing."
+    "mistake": "Writes about 7: divides 20 by 3, but 20 is one part."
    }
   },
   {
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "The part is always 30.",
-   "ask": "What is 3/5 of what makes 30?",
+   "ask": "3/5 of what number is 30?",
    "look_for": {
     "right": "60, 150, 50",
     "mistake": "Writing 18 by finding 3/5 of 30."
@@ -169,7 +169,7 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "a) 60 (45 ÷ 3 = 15, 15 × 4 = 60)",
-    "mistake": "Choosing 33.75."
+    "mistake": "Circles c) 33.75: finds 3/4 of 45, but 45 is the part, not the whole."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is 2/5 of 40?",
    "look_for": {
     "right": "True. False ( 2/5 of 40 = 16; 2/5 of 50 = 20).",
-    "mistake": "Saying true for 20."
+    "mistake": "Says true for the second: thinks 2/5 of 40 is 20, half of 40."
    }
   },
   {

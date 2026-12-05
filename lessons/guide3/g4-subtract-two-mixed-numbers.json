@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 7/8 − 1/4?",
    "look_for": {
-    "right": "A: 3 · B: 5/8 ( 1/4 = 2/8 ) · C: 1 7/6",
-    "mistake": "Writes 5 in box A: adds instead of subtracting."
+    "right": "5: 3 · 6: 5/8 ( 1/4 = 2/8 ) · 7: 1 7/6",
+    "mistake": "6: Writes 6/4: subtracts the tops and the bottoms, 7 − 1 and 8 − 4."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 7/8 − 1/4?",
    "look_for": {
-    "right": "A: 3 · B: 5/8 ( 1/4 = 2/8 ) · C: 1 7/6",
-    "mistake": "Writes 5 in box A: adds instead of subtracting."
+    "right": "5: 3 · 6: 5/8 ( 1/4 = 2/8 ) · 7: 1 7/6",
+    "mistake": "6: Writes 6/4: subtracts the tops and the bottoms, 7 − 1 and 8 − 4."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 4 2/3 − 1 4/9?",
    "look_for": {
     "right": "3 2/9",
-    "mistake": "Writes 2/0: subtracts the denominators."
+    "mistake": "Writes 3 2/6: subtracts the tops and the bottoms without renaming 2/3."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 5 9/14 − 3 2/7?",
    "look_for": {
     "right": "2 5/14",
-    "mistake": "Writes 5/0: subtracts the denominators."
+    "mistake": "Writes 2 7/7: subtracts the tops and the bottoms without renaming 2/7."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 4 5/6 − 2 1/6?",
    "look_for": {
     "right": "2 4/6",
-    "mistake": "Writes 4/0: subtracts the denominators."
+    "mistake": "Writes 2 4/0: subtracts the bottoms too, 6 − 6."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 2 1/2 − 1 1/6?",
    "look_for": {
     "right": "1 2/6",
-    "mistake": "Writes 2/0: subtracts the denominators."
+    "mistake": "Writes 1 0/4: subtracts the tops and the bottoms without renaming 1/2."
    }
   },
   {
@@ -123,39 +123,66 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What is 5 7/8 − 2 3/8?",
    "look_for": {
-    "right": "1: 3 4/8 · 2: 4 5/8 · 3: 2 m",
-    "mistake": "Writes 4/0: subtracts the denominators."
+    "right": "5 − 2 = 3; 7/8 − 3/8 = 4/8 ; 3 4/8",
+    "mistake": "Writes 3 4/0: subtracts the bottoms too, 8 − 8."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 5 7/8 − 2 3/8?",
+   "say": "Subtract the wholes, then the fifths.",
+   "ask": "What is 4 4/5 − 1 1/5?",
    "look_for": {
-    "right": "1: 3 4/8 · 2: 4 5/8 · 3: 2 m",
-    "mistake": "Writes 4/0: subtracts the denominators."
+    "right": "4 − 1 = 3; 4/5 − 1/5 = 3/5 ; 3 3/5",
+    "mistake": "Writes 3 3/0: subtracts the bottoms too, 5 − 5."
    }
   },
   {
    "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is 3 3/5 − 1 8/15?",
+   "say": "Change 3/4 into eighths first.",
+   "ask": "What is 6 3/4 − 2 1/8?",
    "look_for": {
-    "right": "1: 2 1/15 · 2: 2/4",
-    "mistake": "Writes 1/0: subtracts the denominators."
+    "right": "3/4 = 6/8 ; 6 − 2 = 4; 6/8 − 1/8 = 5/8 ; 4 5/8",
+    "mistake": "Writes 4 2/4: subtracts the tops and the bottoms without renaming 3/4."
    }
   },
   {
    "n": 17,
-   "say": "Subtract the wholes, then the fifths.",
-   "ask": "What is 4 4/5 − 1 1/5?",
+   "say": "Take away the first cut, then the second cut.",
+   "ask": "How much ribbon is left?",
    "look_for": {
-    "right": "3 3/5",
-    "mistake": "Writes 3/0: subtracts the denominators."
+    "right": "6 1/4 − 2 3/4 = 3 2/4 ; 3 2/4 − 1 2/4 = 2 m",
+    "mistake": "Writes 3 m: takes 1/4 from 3/4 instead of breaking a whole."
    }
   },
   {
    "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5 7/8 − 2 3/8?",
+   "look_for": {
+    "right": "1: 5 − 2 = 3; 7/8 − 3/8 = 4/8 ; 3 4/8 · 2: 4 − 1 = 3; 4/5 − 1/5 = 3/5 ; 3 3/5 · 3: 3/4 = 6/8 ; 6 − 2 = 4; 6/8 − 1/8 = 5/8 ; 4 5/8 · 4: 6 1/4 − 2 3/4 = 3 2/4 ; 3 2/4 − 1 2/4 = 2 m",
+    "mistake": "1: Writes 3 4/0: subtracts the bottoms too, 8 − 8."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 3 3/5 − 1 8/15?",
+   "look_for": {
+    "right": "1: 3/5 = 9/15 ; 3 − 1 = 2; 9/15 − 8/15 = 1/15 ; 2 1/15 · 2: 3 1/4 = 2 5/4 ; 2 − 2 = 0; 5/4 − 3/4 = 2/4 ; 2/4",
+    "mistake": "2: Writes 1 2/4: takes 1/4 from 3/4 instead of breaking a whole."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check if 6/14 is enough to take 11/14.",
+   "ask": "Is Kim right?",
+   "look_for": {
+    "right": "No. 1 9/14",
+    "mistake": "Agrees with Kim: takes 6 from 11."
+   }
+  },
+  {
+   "n": 21,
    "say": "Look at the sign: take away.",
    "ask": "What is 3 5/6 − 1 1/6?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Change 1/4 into eighths, then break a whole.",
    "ask": "What is 2 1/4 − 1 5/8?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "1/3 is not enough to take 2/3, so break a whole.",
    "ask": "How much dog food is left?",
    "look_for": {
@@ -182,12 +209,21 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Compare the parts in each one.",
    "ask": "Which subtractions break a whole?",
    "look_for": {
     "right": "A and C",
-    "mistake": "Circles only one."
+    "mistake": "Circles only A: does not rename 1/2 as 2/4 in C."
+   }
+  },
+  {
+   "n": 25,
+   "say": "1/3 is not enough to take 2/3, so break a whole.",
+   "ask": "What is 3 1/3 − 1 2/3?",
+   "look_for": {
+    "right": "1 2/3",
+    "mistake": "Takes 1 from 2: writes 2 1/3."
    }
   }
  ]

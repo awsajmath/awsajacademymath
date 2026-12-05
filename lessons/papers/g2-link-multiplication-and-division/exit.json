@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Link multiplication and division",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Link_multiplication_and_division-exit-1",
+   "n": 1,
+   "prompt": "Use 8 ÷ 2 = 4.",
+   "kind": "text",
+   "answer_line": "80 ÷ 2 = ___\n80 ÷ 4 = ___",
+   "read_aloud": "Say: \"Use 8 ÷ 2 = 4.\"",
+   "ccss": "3.OA.B.6, 3.OA.C.7",
+   "source_lesson": {
+    "title": "Link multiplication and division",
+    "url": "lessons/g2-link-multiplication-and-division/",
+    "problem": "Exit 1"
+   },
+   "answer": "40; 20",
+   "answer_full": "40; 20",
+   "work": "<p class=\"frame\">80 ÷ 2 = <span class=\"box\"></span></p><p class=\"frame\">80 ÷ 4 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we use 8 ÷ 2 = 4.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Link_multiplication_and_division-exit-2",
+   "n": 2,
+   "prompt": "Circle True or False.",
+   "kind": "text",
+   "answer_line": "240 ÷ 80 = 30   True False",
+   "read_aloud": "Say: \"Circle True or False.\"",
+   "ccss": "3.OA.B.6, 3.OA.C.7",
+   "source_lesson": {
+    "title": "Link multiplication and division",
+    "url": "lessons/g2-link-multiplication-and-division/",
+    "problem": "Exit 2"
+   },
+   "answer": "False. 240 ÷ 80 = 3.",
+   "answer_full": "False. 240 ÷ 80 = 3.",
+   "work": "<p class=\"frame\">240 ÷ 80 = 30&nbsp;&nbsp; <span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check a fact.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

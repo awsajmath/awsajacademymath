@@ -16,7 +16,7 @@
    "ask": "What is 3/4 of 28?",
    "look_for": {
     "right": "1: 72 · 2: 6 · 3: 40 square cm · 4: 21",
-    "mistake": "Writing 7, only 1 fourth."
+    "mistake": "Writes 7: finds 1/4 of 28 and stops."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 180 − 98?",
    "look_for": {
-    "right": "A: 82 · B: 85 · C: b) 180°",
-    "mistake": "Writing 92 or 118."
+    "right": "5: 82 · 6: 85 · 7: b) 180°",
+    "mistake": "Writes 92 for 5: counts on 2 to 100, then 90 (not 80) to 180."
    }
   },
   {
@@ -42,17 +42,17 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What do angles on a straight line add to?",
    "look_for": {
-    "right": "A: 82 · B: 85 · C: b) 180°",
-    "mistake": "Choosing 360°."
+    "right": "5: 82 · 6: 85 · 7: b) 180°",
+    "mistake": "Circles 360° for 7: mixes up a straight line and a full turn."
    }
   },
   {
    "n": 6,
    "say": "Name the fact: 90°, 180° or 360°.",
-   "ask": "What do angles around a point add to?",
+   "ask": "What is angle a?",
    "look_for": {
-    "right": "They add to 360°.",
-    "mistake": "Saying 180°."
+    "right": "a = 180° − 65° = 115°, because the angles are on a straight line.",
+    "mistake": "Says 295°: takes 65 from 360, not 180."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 180 − 98?",
    "look_for": {
     "right": "a = 180° − 98° = 82°",
-    "mistake": "Taking from 90° or 360°."
+    "mistake": "Writes 262°: takes 98 from 360, not 180."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 360 − 275?",
    "look_for": {
     "right": "162 + 113 = 275; a = 360° − 275° = 85°",
-    "mistake": "Taking from 180°."
+    "mistake": "Writes 275°: adds the 2 angles but does not take them from 360."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "Which fact do we use?",
    "look_for": {
     "right": "360°",
-    "mistake": "Choosing 180°."
+    "mistake": "Circles 180°: uses the straight-line fact, but the angles go all the way around."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "The angles are on a straight line.",
+   "say": "Look at where the 2 angles sit.",
    "ask": "Which fact do you use?",
    "look_for": {
     "right": "180° (a = 120°)",
-    "mistake": "Choosing 360°."
+    "mistake": "Circles 360°: uses the full-turn fact, but the angles sit on a straight line."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What is a?",
    "look_for": {
     "right": "150 + 115 = 265; a = 360° − 265° = 95°",
-    "mistake": "Taking from 180°."
+    "mistake": "Writes 265°: adds the 2 angles but does not take them from 360."
    }
   }
  ]

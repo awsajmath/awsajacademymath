@@ -16,7 +16,7 @@
    "ask": "How many meters are in 5 km?",
    "look_for": {
     "right": "1: 72 · 2: 4/5 · 3: 5,000 · 4: 8,423",
-    "mistake": "Writing 500 m."
+    "mistake": "Writes 500 m for 3: thinks 1 km is 100 m."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "For every 1 yellow, how many red?",
    "look_for": {
-    "right": "A: 2 · B: 2 · C: 3",
-    "mistake": "Counting all the red."
+    "right": "5: 2 · 6: 2 · 7: 3",
+    "mistake": "Writes 4 for 5: counts all the red, not the red for each yellow."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "8 is how many times as many as 4?",
    "look_for": {
-    "right": "A: 2 · B: 2 · C: 3",
-    "mistake": "Saying 4 by subtracting."
+    "right": "5: 2 · 6: 2 · 7: 3",
+    "mistake": "Says 4 for 6: finds 8 − 4, not how many 4s make 8."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is carrots to apples to bananas?",
    "look_for": {
     "right": "3 : 5 : 2",
-    "mistake": "Writing them in a different order."
+    "mistake": "Writes 5 : 3 : 2: puts the longest bar first, not carrots."
    }
   },
   {
@@ -79,16 +79,16 @@
    "ask": "What is circles to triangles?",
    "look_for": {
     "right": "4 : 5",
-    "mistake": "Writing 5 : 4."
+    "mistake": "Writes 5 : 4: puts the triangles first."
    }
   },
   {
    "n": 10,
    "say": "Each step adds 4 red and 5 blue.",
-   "ask": "What comes after 8 red?",
+   "ask": "How many blue go with 8 red and with 12 red?",
    "look_for": {
     "right": "10, 15",
-    "mistake": "Adding 4 to the blue line too."
+    "mistake": "Writes 9 and 13: adds 4 on the blue line, not 5."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "Is 2 : 3 the same as 3 : 2?",
    "look_for": {
     "right": "False. The first number is the first amount named; 2 : 3 and 3 : 2 compare different things.",
-    "mistake": "Saying true."
+    "mistake": "Says true: thinks a ratio, like a sum, can be read in any order."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is green to purple?",
    "look_for": {
     "right": "b) 2 : 6",
-    "mistake": "Choosing 6 : 2."
+    "mistake": "Circles a) 6 : 2: writes purple first."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is red to blue?",
    "look_for": {
     "right": "1: 5 : 3 · 2: 2 : 7 · 3: 1 : 4 · 4: 2 : 4 : 1 · 5: True · False (4 : 6) · True",
-    "mistake": "Writing the ratio backwards."
+    "mistake": "Writes 3 : 5 for 1: puts blue before red."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is yellow to red?",
    "look_for": {
     "right": "1: 4 : 5 and 5 : 4 · 2: False. The order shows which amount comes first.",
-    "mistake": "Writing 4 : 5 for both."
+    "mistake": "Writes 4 : 5 for both: does not swap the order for yellow to red."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many cars go with 12 boats?",
    "look_for": {
     "right": "boats 9, 12 · cars 8, 16",
-    "mistake": "Writing 13 by adding 1."
+    "mistake": "Writes 13 cars for 12 boats: adds 1, not 4 cars each step."
    }
   },
   {
@@ -151,16 +151,16 @@
    "ask": "Which ratios are the same as 1 : 2?",
    "look_for": {
     "right": "a) 2 : 4 and c) 5 : 10",
-    "mistake": "Choosing 2 : 1."
+    "mistake": "Circles b) 2 : 1: thinks the order does not matter."
    }
   },
   {
    "n": 18,
-   "say": "15 red pens is 5 groups of 3.",
+   "say": "The 3 in the ratio stands for the red pens.",
    "ask": "How many blue pens are there?",
    "look_for": {
     "right": "15 ÷ 3 = 5 groups. 5 × 5 = 25 blue pens.",
-    "mistake": "Writing 17 by adding 2."
+    "mistake": "Writes 17: adds 2 to 15 because 5 is 2 more than 3."
    }
   }
  ]

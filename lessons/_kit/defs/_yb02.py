@@ -144,6 +144,32 @@ def plates(n, per, r=12, per_row=5, gap=16, color=BLUE, shape="plate", labels=Fa
     return svg._svg(8 + cols * S + (cols - 1) * gap, 8 + rows * (S + lab) + (rows - 1) * gap, body)
 
 
+def share_start(total, n, r=12, per_row=5, gap=16, color=BLUE, shape="plate", row=10):
+    """the start of a sharing problem: `total` loose counters in rows of `row` on top, then `n` EMPTY plates (or boxes)
+    below to share them onto, so the picture does not give the answer (picture audit G1: "already shared")."""
+    per = max(1, -(-total // n))
+    S = 4.6 * r + 14 if per <= 4 else 5 * r + 18
+    cols = min(n, per_row); prow = (n + per_row - 1) // per_row
+    Wp = cols * S + (cols - 1) * gap
+    step = 2 * r + 8
+    cw = min(row, total) * step - 8
+    W = max(Wp, cw)
+    body = ""
+    x0c = 4 + (W - cw) / 2
+    for i in range(total):
+        body += (f'<circle cx="{x0c + r + (i % row) * step:.1f}" cy="{4 + r + (i // row) * step:.1f}" r="{r}" fill="{color}" '
+                 f'stroke="#222" stroke-width="1.3"/>')
+    top = 4 + (-(-total // row)) * step + 18
+    x0p = 4 + (W - Wp) / 2
+    for g in range(n):
+        x, y = x0p + (g % per_row) * (S + gap), top + (g // per_row) * (S + gap)
+        if shape == "plate":
+            body += f'<circle cx="{x + S / 2:.1f}" cy="{y + S / 2:.1f}" r="{S / 2:.1f}" fill="#fff8e1" stroke="#222" stroke-width="2"/>'
+        else:
+            body += f'<rect x="{x:.1f}" y="{y:.1f}" width="{S:.1f}" height="{S:.1f}" rx="10" fill="#fff8e1" stroke="#222" stroke-width="2"/>'
+    return svg._svg(8 + W, top + prow * S + (prow - 1) * gap + 4, body)
+
+
 def array(rows, cols, r=13, gap=36, color=BLUE):
     """an array: `rows` rows across, `cols` columns down."""
     body = ""

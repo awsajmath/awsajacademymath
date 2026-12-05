@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "The 2, 4 and 8 times-tables",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_The_2_4_and_8_times_tables-exit-1",
+   "n": 1,
+   "prompt": "Use 6 × 2 = 12.",
+   "kind": "text",
+   "answer_line": "6 × 4 = ___    6 × 8 = ___",
+   "read_aloud": "Say: \"Use 6 × 2 = 12.\"",
+   "ccss": "3.OA.B.5, 3.OA.C.7",
+   "source_lesson": {
+    "title": "The 2, 4 and 8 times-tables",
+    "url": "lessons/g2-the-2-4-and-8-times-tables/",
+    "problem": "Exit 1"
+   },
+   "answer": "24; 48",
+   "answer_full": "24; 48",
+   "work": "<p class=\"frame\">6 × 4 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;6 × 8 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we double 6 × 2 = 12.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_The_2_4_and_8_times_tables-exit-2",
+   "n": 2,
+   "prompt": "Find 5 × 8. Double 3 times.",
+   "kind": "text",
+   "answer_line": "5 × 2 = ___    5 × 4 = ___    5 × 8 = ___",
+   "read_aloud": "Say: \"Find 5 × 8. Double 3 times.\"",
+   "ccss": "3.OA.B.5, 3.OA.C.7",
+   "source_lesson": {
+    "title": "The 2, 4 and 8 times-tables",
+    "url": "lessons/g2-the-2-4-and-8-times-tables/",
+    "problem": "Exit 2"
+   },
+   "answer": "10; 20; 40",
+   "answer_full": "10; 20; 40",
+   "work": "<p class=\"frame\">5 × 2 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;5 × 4 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;5 × 8 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 5 × 8.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

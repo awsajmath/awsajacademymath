@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What comes after 1, 4, 7?",
    "look_for": {
-    "right": "A: Even (ends in 6) · B: 4 · C: 10",
+    "right": "5: Even (ends in 6) · 6: 4 · 7: 10",
     "mistake": "Writes 8: adds 1, not 3."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What comes after 1, 4, 7?",
    "look_for": {
-    "right": "A: Even (ends in 6) · B: 4 · C: 10",
+    "right": "5: Even (ends in 6) · 6: 4 · 7: 10",
     "mistake": "Writes 8: adds 1, not 3."
    }
   },
@@ -52,7 +52,7 @@
    "ask": "What do we look at after we extend the pattern?",
    "look_for": {
     "right": "The units digits, and odd or even: say what repeats.",
-    "mistake": "Looks only at the rule, add 3."
+    "mistake": "Says only \"add 3\": does not see that odd and even take turns."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What do the units digits do?",
    "look_for": {
     "right": "2, 6, 0, 4, 8, 2, 6: the units digits repeat every 5 numbers",
-    "mistake": "Writes 10 after 8: does not add 4."
+    "mistake": "Writes 10 under 10: writes the whole number, not the units digit."
    }
   },
   {
@@ -79,12 +79,12 @@
    "ask": "What units digits do we get?",
    "look_for": {
     "right": "5, 0, 5, 0, 5, 0: the units digit is always 5 or 0",
-    "mistake": "Thinks other units digits will come."
+    "mistake": "Writes 1, 1, 2, 2, 3: writes the tens digits, not the units digits."
    }
   },
   {
    "n": 10,
-   "say": "Adding 2 to an odd number gives an odd number.",
+   "say": "Write O or E under each number, then choose.",
    "ask": "Are the numbers odd or even?",
    "look_for": {
     "right": "9, 11, 13. All odd.",
@@ -97,21 +97,21 @@
    "ask": "What are the units digits?",
    "look_for": {
     "right": "22, 28, 34. Units: 4, 0, 6, 2, 8, 4. All even; the units digits repeat.",
-    "mistake": "Writes 10 for 4 + 6: adds the tens wrong."
+    "mistake": "Writes 1 for 10 and 16: reads the tens digit, not the units digit."
    }
   },
   {
    "n": 12,
-   "say": "Adding 5 changes odd to even each time.",
+   "say": "Keep adding 5 and look at the units digits.",
    "ask": "What units digits repeat?",
    "look_for": {
     "right": "22, 27, 32. Units 7, 2, 7, 2: odd and even alternate.",
-    "mistake": "Writes 7, 2, 7, 3: adds the tens wrong."
+    "mistake": "Writes 23 after 17: counts on 5 from 17 and lands 1 too far."
    }
   },
   {
    "n": 13,
-   "say": "Odd and even take turns, so the 8th number is even.",
+   "say": "Write O or E for each number up to the 8th.",
    "ask": "Is Ann right?",
    "look_for": {
     "right": "Yes. 22 is even: the 2nd, 4th, 6th, 8th numbers are even.",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 6, 8, 10: all even · 2: 13, 18, 23 · 3: 13, 17, 21: all odd · 4: No. Every number is even, and 47 is odd.",
-    "mistake": "Looks only at the rule and does not see what repeats."
+    "mistake": "Circles 15 and 20: thinks every number with 5 or 0 in it is in the pattern."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 6, 8, 10: all even · 2: 13, 18, 23 · 3: 13, 17, 21: all odd · 4: No. Every number is even, and 47 is odd.",
-    "mistake": "Looks only at the rule and does not see what repeats."
+    "mistake": "Circles 15 and 20: thinks every number with 5 or 0 in it is in the pattern."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Adding 10 does not change the units digit.",
+   "say": "Look at the units digit of each number on the line.",
    "ask": "What is the units digit of every number?",
    "look_for": {
     "right": "b) 4 (4, 14, 24, 34, 44)",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Adding an odd number changes odd to even.",
+   "say": "Write O or E under each number, then choose.",
    "ask": "Are the numbers odd or even?",
    "look_for": {
     "right": "12, 15, 18. Odd, even, odd, even.",
@@ -165,20 +165,20 @@
   },
   {
    "n": 19,
-   "say": "After 26 comes 30.",
+   "say": "Keep adding 4 and watch the units digits.",
    "ask": "What units digit comes next?",
    "look_for": {
     "right": "18, 22, 26. Units 6, 0, 4, 8, 2, 6. Next: 0 (30).",
-    "mistake": "Writes 8: thinks the cycle starts again too early."
+    "mistake": "Writes 3 for 30: reads the tens digit, not the units digit."
    }
   },
   {
    "n": 20,
-   "say": "Adding 10 never changes the ones.",
+   "say": "Look at the units digit of each number on the line.",
    "ask": "Will you ever get an even number?",
    "look_for": {
     "right": "No. The units digit is always 5, so every number is odd.",
-    "mistake": "Says yes: thinks it will change one day."
+    "mistake": "Says yes: mixes up adding 10 with adding 5, which gives 5, 10, 15."
    }
   }
  ]

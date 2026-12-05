@@ -16,7 +16,7 @@
    "ask": "What is 1 tenth of 250?",
    "look_for": {
     "right": "1: 9 · 2: 25 · 3: 50 · 4: 24",
-    "mistake": "Writing 2.5 or 2,500."
+    "mistake": "Writes 2.5 for 2: divides 250 by 100, not by 10."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 130° + what = 180°?",
    "look_for": {
     "right": "1: 9 · 2: 25 · 3: 50 · 4: 24",
-    "mistake": "Writing 60."
+    "mistake": "Writes 60: counts on to 140, then adds 50, not 40."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 3/8 of 56?",
    "look_for": {
-    "right": "A: 21 · B: 2/5 · C: less than half ( 3/8 )",
-    "mistake": "Writing 7, only 1 eighth."
+    "right": "5: 21 · 6: 2/5 · 7: less than half ( 3/8 )",
+    "mistake": "Writes 7 for 5: finds 1/8 of 56 but does not multiply by 3."
    }
   },
   {
@@ -42,17 +42,17 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Is the blue part more or less than half?",
    "look_for": {
-    "right": "A: 21 · B: 2/5 · C: less than half ( 3/8 )",
-    "mistake": "Saying more because 3 and 8 look big."
+    "right": "5: 21 · 6: 2/5 · 7: less than half ( 3/8 )",
+    "mistake": "Says more for 7: thinks 3/8 is more than 1/2 because 8 is bigger."
    }
   },
   {
    "n": 6,
    "say": "Find the fraction of the circle, then the fraction of the total.",
-   "ask": "What is 3/5 of 30?",
+   "ask": "What fraction of the circle is blue?",
    "look_for": {
-    "right": "18",
-    "mistake": "Writing 6, only 1 fifth."
+    "right": "3/5: 3 of the 5 equal sectors are blue.",
+    "mistake": "Says 3/2: compares the blue sectors with the other sectors, not the whole."
    }
   },
   {
@@ -88,21 +88,21 @@
    "ask": "How many trees are there altogether?",
    "look_for": {
     "right": "30",
-    "mistake": "Writing 5 or 10."
+    "mistake": "Writes 5: gives the palm part, not all 6 parts (6 × 5)."
    }
   },
   {
    "n": 11,
-   "say": "Lemon is 1/8, so the rest is 7/8.",
+   "say": "Count the parts that are not lemon.",
    "ask": "What fraction did not choose lemon?",
    "look_for": {
     "right": "7/8",
-    "mistake": "Writing 1/8."
+    "mistake": "Writes 1/8: gives the lemon part, not the parts that did not choose lemon."
    }
   },
   {
    "n": 12,
-   "say": "The same fraction of a bigger total is more.",
+   "say": "Find 3/8 of each school's total.",
    "ask": "Is the statement true?",
    "look_for": {
     "right": "False. A: 3/8 of 64 = 24. B: 3/8 of 96 = 36.",
@@ -124,7 +124,7 @@
    "ask": "What fraction chose grapes?",
    "look_for": {
     "right": "1: a) banana · 2: 2/8 = 1/4 · 3: less than a quarter ( 1/8 ) · 4: 360 · 5: School A 10, School B 20. No: the totals are different, so 1/4 is a different number.",
-    "mistake": "Writing 2/6."
+    "mistake": "Writes 2: counts the grape parts but does not write them out of 8 parts."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Which sentences are true?",
    "look_for": {
     "right": "a), b) and d)",
-    "mistake": "Circling c) without checking."
+    "mistake": "Circles c): but car and bike are each 1/8, the same."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What fraction have fewer than 3 TVs?",
    "look_for": {
     "right": "5/10 = 1/2",
-    "mistake": "Including 3 TVs."
+    "mistake": "Writes 9/10: counts the 3 TVs sector too."
    }
   },
   {

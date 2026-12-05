@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "1 more",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_1_more-exit-1",
+   "n": 1,
+   "prompt": "Put 1 more counter. Point to how many now on the track.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture.",
+   "ccss": "K.CC.B.4",
+   "source_lesson": {
+    "title": "1 more",
+    "url": "lessons/pk-1-more/",
+    "problem": "Exit 1"
+   },
+   "answer": "4 (“1 more than 3 is 4”), points to 4; then 1 more than 4 is 5",
+   "answer_full": "4 (“1 more than 3 is 4”), points to 4; then 1 more than 4 is 5",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 976.0 104.0\" width=\"976.0\" height=\"104.0\"><svg x=\"0\" y=\"0.0\" width=\"488.0\" height=\"104.0\" viewBox=\"0 0 488 104\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"96\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"52.0\" cy=\"52.0\" r=\"29.2032\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"100\" y=\"4\" width=\"96\" height=\"96\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"148.0\" cy=\"52.0\" r=\"29.2032\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"196\" y=\"4\" width=\"96\" height=\"96\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"244.0\" cy=\"52.0\" r=\"29.2032\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"292\" y=\"4\" width=\"96\" height=\"96\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"388\" y=\"4\" width=\"96\" height=\"96\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/></svg><svg x=\"548.0\" y=\"6.0\" width=\"428.0\" height=\"92.0\" viewBox=\"0 0 428 92\"><rect x=\"4\" y=\"4\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"46.0\" y=\"64.47999999999999\" font-family=\"Andika, sans-serif\" font-size=\"50.4\" font-weight=\"700\" text-anchor=\"middle\">1</text><rect x=\"88\" y=\"4\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"130.0\" y=\"64.47999999999999\" font-family=\"Andika, sans-serif\" font-size=\"50.4\" font-weight=\"700\" text-anchor=\"middle\">2</text><rect x=\"172\" y=\"4\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"214.0\" y=\"64.47999999999999\" font-family=\"Andika, sans-serif\" font-size=\"50.4\" font-weight=\"700\" text-anchor=\"middle\">3</text><rect x=\"256\" y=\"4\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"298.0\" y=\"64.47999999999999\" font-family=\"Andika, sans-serif\" font-size=\"50.4\" font-weight=\"700\" text-anchor=\"middle\">4</text><rect x=\"340\" y=\"4\" width=\"84\" height=\"84\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"382.0\" y=\"64.47999999999999\" font-family=\"Andika, sans-serif\" font-size=\"50.4\" font-weight=\"700\" text-anchor=\"middle\">5</text></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we put 1 more counter. There are 3.",
+    "say": "“Put 1 more counter. How many now? Point to it on the track.”",
+    "ell": "Frame: “1 more than ___ is ___.”",
+    "tier2": "Allow the child to add a real counter.",
+    "if_stuck": "Reteach the prerequisite: say the next number: point to a number on a 1 to 5 track and step 1 box along."
+   }
+  }
+ ]
+}

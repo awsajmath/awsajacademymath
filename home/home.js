@@ -24,7 +24,16 @@
   // ---------- the setup: read, clean, save
   function blank() {
     return { grade: "", pace: paceOf(get(PACE_KEY, "Standard")), iv: { strand: "", rung: "", pace: "Standard", start: "" },
-      assess: { strand: true, unit: true, intervention: true, quiz: true, ccss: true }, groups: [], taught: { grade: null, iv: null } };
+      assess: { strand: true, unit: true, intervention: true, quiz: true, ccss: true }, groups: [], taught: { grade: null, iv: null }, teach: "grade", ivg: {} };
+  }
+  // the intervention group of a grade level class (Tim, 4 Dec, "Intervention tracker look", B2): per strand, the start level
+  // (from the pre-assessment), prerequisite lessons on or off, the level it is at now, and its days done in the current unit
+  var TEACH = [["grade", "Grade level", "the whole class on grade level"], ["group", "Grade level with an intervention group", "a line on Today shows the group's plan"], ["iv", "Intervention only", "an intervention class"]];
+  function cleanG(g) {
+    if (!g || GRADE_IDS.indexOf(g.lv) < 0) return null;
+    var o = { lv: g.lv, pre: !!g.pre, now: GRADE_IDS.indexOf(g.now) >= 0 ? g.now : "", unit: /^[A-Z0-9.]{3,20}$/.test(g.unit || "") ? g.unit : "", done: g.done == null || g.done === "" ? null : Math.max(0, parseInt(g.done, 10) || 0),
+      skip: Array.isArray(g.skip) ? g.skip.filter(function (x) { return /^[a-z0-9-]{3,80}$/.test(x); }).slice(0, 20) : [] };
+    return o;
   }
   // the last lesson this teacher taught on a pathway (Tim, 4 Dec, "When a class falls behind"): its week, its place in the
   // week's list (j of n) and its lesson folder; the next lesson in the class's pathway and pacing is Today
@@ -46,6 +55,8 @@
     if (Array.isArray(x.groups)) c.groups = GROUPS.map(function (g) { return g[0]; }).filter(function (g) { return x.groups.indexOf(g) >= 0; });
     if (x.assess) ASSESS.forEach(function (a) { if (a[0] in x.assess) c.assess[a[0]] = !!x.assess[a[0]]; });
     if (x.taught) { c.taught.grade = cleanT(x.taught.grade); c.taught.iv = cleanT(x.taught.iv); }
+    if (TEACH.some(function (t) { return t[0] === x.teach; })) c.teach = x.teach;
+    if (x.ivg) Object.keys(x.ivg).forEach(function (k) { var g = /^[a-z-]{3,60}$/.test(k) ? cleanG(x.ivg[k]) : null; if (g) c.ivg[k] = g; });
     return c;
   }
   function load() { try { var v = JSON.parse(get(KEY, "null")); return v && v.grade ? clean(v) : null; } catch (e) { return null; } }
@@ -61,6 +72,8 @@
     var q = ["grade=" + c.grade, "pace=" + c.pace];
     if (c.iv.strand) q.push("strand=" + c.iv.strand, "level=" + c.iv.rung, "ivpace=" + c.iv.pace, "start=" + c.iv.start);
     q.push("groups=" + c.groups.join(","));
+    if (c.teach !== "grade") q.push("teach=" + c.teach);
+    var gk = Object.keys(c.ivg); if (gk.length) q.push("ivg=" + gk.map(function (k) { return k + ":" + c.ivg[k].lv + ":" + (c.ivg[k].pre ? 1 : 0); }).join(","));
     if (c.taught.grade) q.push("tg=" + tStr(c.taught.grade));
     if (c.taught.iv) q.push("ti=" + tStr(c.taught.iv));
     q.push("assess=" + ASSESS.filter(function (a) { return c.assess[a[0]]; }).map(function (a) { return a[0]; }).join(","));
@@ -73,7 +86,8 @@
     var on = String(p.assess || "").split(",");
     var as = {}; ASSESS.forEach(function (a) { as[a[0]] = p.assess == null ? true : on.indexOf(a[0]) >= 0; });
     var groups = String(p.groups || "").split(",").filter(Boolean);
-    return clean({ grade: p.grade, pace: p.pace, groups: groups, taught: { grade: tParse(p.tg), iv: tParse(p.ti) }, iv: { strand: p.strand, rung: p.level || p.rung, pace: p.ivpace, start: p.start }, assess: as });
+    var ivg = {}; String(p.ivg || "").split(",").forEach(function (x) { var a = x.split(":"); if (a.length >= 2) ivg[a[0]] = { lv: a[1], pre: a[2] === "1" }; });
+    return clean({ grade: p.grade, pace: p.pace, groups: groups, teach: p.teach, ivg: ivg, taught: { grade: tParse(p.tg), iv: tParse(p.ti) }, iv: { strand: p.strand, rung: p.level || p.rung, pace: p.ivpace, start: p.start }, assess: as });
   }
   function link(c) { return location.href.split("#")[0] + toHash(c); }
   // a setup link opened on this device: used at once when there is no setup yet, otherwise the home page asks first
@@ -167,6 +181,17 @@
                 wks.map(function (w) { return h("option", { key: w, value: w }, w + (w === curWeek() ? " (this week)" : "")); })))) : null),
           c.iv.strand ? h(Seg, { label: "Intervention pacing", value: c.iv.pace, items: PACES.map(function (p) { return [p, p, PACE_HELP[p]]; }), onChange: function (v) { upd(function (n) { n.iv.pace = v; }); },
             attr: function (v) { return { "data-iv-pace": v }; } }) : null)),
+        sec("I teach", null, h(Seg, { label: "I teach", value: c.teach, items: TEACH, onChange: function (v) { upd(function (n) { n.teach = v; }); }, attr: function (v) { return { "data-teach": v }; } })),
+        c.teach === "group" ? sec("Intervention group: where it starts", "For each strand, the level the group starts at (from the pre-assessment). Grade level: the group is with the class for that strand.",
+          h("div", { className: "hm-ivg" }, strands.map(function (S2) {
+            var g = c.ivg[S2.id] || null, lvls = GRADE_IDS.slice(0, Math.max(0, GRADE_IDS.indexOf(c.grade)));
+            return h("div", { key: S2.id, className: "hm-ivgrow", "data-ivg": S2.id },
+              h("b", null, S2.name),
+              h("select", { "aria-label": S2.name + ": start level", "data-ivg-lv": S2.id, value: g ? g.lv : "", onChange: function (e) { var v = e.target.value; upd(function (n) { if (v) n.ivg[S2.id] = { lv: v, pre: g ? g.pre : false }; else delete n.ivg[S2.id]; }); } },
+                h("option", { value: "" }, "Grade level"), lvls.map(function (l) { return h("option", { key: l, value: l }, gradeOf(l).name + " Intervention"); })),
+              g ? h("button", { type: "button", role: "switch", "aria-checked": !!g.pre, "data-ivg-pre": S2.id, className: "hm-mini", onClick: function () { upd(function (n) { n.ivg[S2.id].pre = !g.pre; n.ivg[S2.id].unit = ""; }); } },
+                h("i", { "aria-hidden": "true" }, g.pre ? "✓" : ""), "Include prerequisite lessons") : h("span", { className: "hm-sub2", style: { margin: 0 } }, "with the class"));
+          }))) : null,
         sec("Groups in my class", "The lesson Guide shows the support lines for the groups you choose. Choose none to see them all.",
           h("div", { className: "hm-checks" }, GROUPS.map(function (g) {
             var on = c.groups.indexOf(g[0]) >= 0;
@@ -251,7 +276,7 @@
         if (r.wk !== w.wk) return;
         var st = r.st, cl = typeof customLesson === "function" ? customLesson(st.g || c.grade, st.n, u.kind ? (st.b == null ? undefined : st.b) : b, st.s, st.wk) : null;
         var bits = []; if (r.id) bits.push("Unit: " + ((UN[r.id] || {}).name || r.id)); (st.c || []).forEach(function (x) { bits.push(x); }); if (st.rv) bits.push("Review"); if (u.n) bits.push(u.n);
-        out.push({ wk: w.wk, kind: "grade", grade: c.grade, title: st.n, sub: bits, unitName: r.id ? (UN[r.id] || {}).name || "" : "", path: cl ? cl.path : "", sheet: cl ? cl.sheet : "", extra: cl ? cl.extra : "", why: r.other ? r.why : st.rv ? "Review" : "", unit: r.id || "", block: b });
+        out.push({ st: st, kind: "grade", wk: w.wk, grade: c.grade, title: st.n, sub: bits, unitName: r.id ? (UN[r.id] || {}).name || "" : "", path: cl ? cl.path : "", sheet: cl ? cl.sheet : "", extra: cl ? cl.extra : "", why: r.other ? r.why : st.rv ? "Review" : "", other: !!r.other, unit: r.id || "", block: b });
       });
     });
     return out;
@@ -335,7 +360,8 @@
         h("div", { className: "hm-pills" }, props.pills.map(function (x, j) { return h("span", { key: j, className: "hm-pill" + (/pacing$/.test(x) ? " pace" : /^Intervention week/.test(x) ? " now" : "") }, x); }),
           L ? h("span", { className: "hm-pill now" }, "Week " + parseInt(w.wk.slice(1), 10) + " · lesson " + (i + 1) + " of " + list.length) : null),
         L ? h(React.Fragment, null,
-          h("h2", { className: "hm-title", "data-today-title": 1 }, L.title),
+          h("h2", { className: "hm-title" }, h("span", { "data-today-title": 1 }, L.title), L.st && typeof ResBadge === "function" ? h("span", { className: "hm-clip", "data-clip": 1 },
+            h(ResBadge, { gradeId: L.st.g || L.grade, block: L.st.f === "committee" || L.st.b == null ? undefined : L.st.b, unitName: L.st.b == null && L.st.f !== "committee" ? " " : undefined, step: L.st.s, title: L.st.n, flag: L.st.f === "committee" ? "committee" : undefined })) : null),
           h("p", { className: "hm-sub2" }, L.sub.map(function (x, j) { return h(React.Fragment, { key: j }, j ? " · " : "", j === 0 && /^Unit: /.test(x) ? h("b", null, x) : x); })),
           h("div", { className: "hm-acts" },
             h("div", { className: "hm-teachcol" },
@@ -426,6 +452,82 @@
       if (at > cur) setTaught(t.key, cleanT(t));     // never moves the mark back
     });
   }
+  // ---------- the intervention group's line (Tim, 4 Dec, B2): one plain line and a dot per day of the grade level unit.
+  // The plan: from the group's level, each level's lessons (core; optional too with prerequisite lessons on; one a day),
+  // then that level's assessment day, then the next level, until the unit's days run out (the rest carries into the
+  // strand's next unit) or the group reaches the class's grade (back with the class).
+  var SHORT_MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function dayStr(d) { var x = new Date(d + "T00:00:00"); return SHORT_DAY[x.getDay()] + " " + x.getDate() + " " + SHORT_MON[x.getMonth()]; }
+  function nextSchoolDay(d) { var x = new Date(d + "T00:00:00"); do { x.setDate(x.getDate() + 1); } while (x.getDay() === 5 || x.getDay() === 6); return iso(x); }
+  function lessonDate(e) { var W = weekInfo(e.wk); if (!W.start) return ""; var x = new Date(W.start + "T00:00:00"); x.setDate(x.getDate() + posDay(e.j, e.n, W.days)); return iso(x); }
+  // each lesson takes days_per_step days (intervention_units.json, 2); when a level would end exactly on the unit's last
+  // day, its last lesson gives up a day so the level's assessment still fits in the unit
+  function groupPlan(c, U, g, N, dps) {
+    dps = dps || 2;
+    var top = GRADE_IDS.indexOf(c.grade), lv = GRADE_IDS.indexOf(g.now || g.lv), slots = [], carry = 0, back = false;
+    for (; lv >= 0 && lv < top; lv++) {
+      var R = (U.rungs || []).find(function (r) { return r.grade === GRADE_IDS[lv]; }); if (!R) continue;
+      var st = R.steps.filter(function (x) { return (x.kind === "core" || (g.pre && x.kind !== "core")) && g.skip.indexOf(x.step) < 0; });
+      for (var i = 0; i < st.length; i++) {
+        if (slots.length >= N) { carry += st.length - i; break; }
+        var nd = dps; if (i === st.length - 1 && slots.length + nd === N && nd > 1) nd--;
+        for (var dd = 0; dd < nd && slots.length < N; dd++) slots.push({ k: "l", lv: GRADE_IDS[lv], title: st[i].title + (nd > 1 ? " (day " + (dd + 1) + ")" : ""), step: st[i].step, opt: st[i].kind !== "core", path: st[i].path, first: dd === 0 });
+      }
+      if (carry) break;
+      if (slots.length >= N) { carry = 1; break; }      // the level's assessment goes to the next unit
+      slots.push({ k: "a", lv: GRADE_IDS[lv], title: gradeOf(GRADE_IDS[lv]).name + " Intervention assessment" });
+    }
+    if (!carry && lv >= top) back = true;
+    return { slots: slots, carry: carry, back: back };
+  }
+  function GroupLine(props) {
+    var c = props.c, as = props.as, L = props.L, seq = props.seq, IU = (as && as.IU) || {}, UN = IU.units || {};
+    var o = React.useState(false), open = o[0], setOpen = o[1];
+    if (!L || !seq) return null;
+    var uid = L.unit || ""; if (!uid) { var k0 = seq.indexOf(L); for (var q = k0; q >= 0 && !uid; q--) uid = seq[q].unit || ""; }
+    var U = UN[uid], slug = U && U.strand_slug, g = slug ? c.ivg[slug] : null;
+    if (!U || !g) return null;
+    if (g.unit === uid && g.now === c.grade) return h("div", { className: "hm-group", id: "maGroup", "data-group-strand": slug, "data-group-unit": uid, "data-lag": 0 },
+      h("div", { className: "hm-gline" }, h("span", null, "Intervention group \u00b7 back with the class for this unit."),
+        h("button", { type: "button", className: "hm-link-btn", "data-act": "groupundo", onClick: function () { var x = load(); if (x && x.ivg[slug]) { x.ivg[slug].now = ""; save(x); } } }, "Undo")));
+    // the group's days in this unit (intervention_units.json "days"), spread over the unit's lesson dates on the class's
+    // pacing, the last one on the unit's last day
+    var ud = seq.filter(function (e) { return e.unit === uid && !e.other; }).map(lessonDate).filter(Boolean); if (!ud.length) return null;
+    var N = Math.max(1, U.days || ud.length), dates = []; for (var di = 0; di < N; di++) dates.push(ud[Math.min(ud.length - 1, Math.ceil((di + 1) * ud.length / N) - 1)]);
+    g = Object.assign({}, g); if (g.unit !== uid) { g.done = null; g.skip = []; g.now = ""; }
+    var P = groupPlan(c, U, g, N, IU.days_per_step), Ld = lessonDate(L) || iso(new Date());
+    var t = dates.findIndex(function (d) { return d >= Ld; }); if (t < 0) t = N - 1;
+    var pos = g.done == null ? t : Math.min(N, g.done), lag = t - pos, S = P.slots[Math.min(pos, P.slots.length - 1)] || {};
+    var aIdx = P.slots.findIndex(function (x, i) { return x.k === "a" && i >= pos; });
+    var lvName = function (lv) { return gradeOf(lv).name + " Intervention"; };
+    var back = P.back ? (P.slots.length ? nextSchoolDay(P.slots.length >= N ? ud[ud.length - 1] : dates[P.slots.length - 1]) : Ld) : "";
+    var done = P.back && pos >= P.slots.length;       // the group finished its levels in this unit: back with the class
+    var nextU = U.next_unit_name || "";
+    var save1 = function (f) { var x = load(); if (!x) return; var gg = Object.assign({ skip: [] }, x.ivg[slug]); if (gg.unit !== uid) { gg.unit = uid; gg.done = null; gg.skip = []; gg.now = ""; } f(gg); x.ivg[slug] = gg; save(x); };
+    var line = done ? ["Back with the class since ", h("b", { key: "b" }, dayStr(back)), "."] : [h("b", { key: "l" }, S.lv ? lvName(S.lv) : "Intervention group"), ": ", h("b", { key: "d" }, "day " + Math.min(pos + 1, N) + " of " + N), ". ",
+      aIdx >= 0 ? ["Assessment ", h("b", { key: "a" }, dayStr(dates[aIdx])), ". "] : "Assessment in the next unit. ",
+      P.back ? ["Back with the class ", h("b", { key: "b" }, back ? dayStr(back) : "after this unit"), "."] : "Continues in the next " + (U.strand || "strand") + " unit."];
+    // one suggestion when behind: leave out an optional lesson ahead, else teach two lessons in one day
+    var rest = P.slots.slice(pos).filter(function (x) { return x.k === "l" && x.first; }), opt = rest.find(function (x) { return x.opt; });
+    rest = rest.map(function (x) { return Object.assign({}, x, { title: x.title.replace(/ \(day \d\)$/, "") }); }); if (opt) opt = Object.assign({}, opt, { title: opt.title.replace(/ \(day \d\)$/, "") });
+    var sug = opt ? { text: "Leave out \u201c" + opt.title + "\u201d (an optional lesson)" + (aIdx >= 0 ? ", so the assessment stays on " + dayStr(dates[aIdx]) : "") + ".", act: function () { save1(function (gg) { gg.skip = gg.skip.concat(opt.step); }); } }
+      : rest.length > 1 ? { text: "Teach \u201c" + rest[0].title + "\u201d and \u201c" + rest[1].title + "\u201d in one day" + (aIdx >= 0 ? ", so the assessment stays on " + dayStr(dates[aIdx]) : "") + ".", act: function () { save1(function (gg) { gg.done = pos + 1; }); } } : null;
+    var lvs = []; for (var li = GRADE_IDS.indexOf(g.lv); li < GRADE_IDS.indexOf(c.grade); li++) lvs.push(GRADE_IDS[li]);
+    var upTo = GRADE_IDS[GRADE_IDS.indexOf(S.lv || g.lv) + 1];
+    return h("div", { className: "hm-group", id: "maGroup", "data-group-strand": slug, "data-group-unit": uid, "data-lag": lag },
+      h("div", { className: "hm-gline" }, h("span", null, "Intervention group \u00b7 ", line),
+        lag > 0 ? h("button", { type: "button", className: "hm-track behind", "data-act": "groupbehind", "aria-expanded": open, onClick: function () { setOpen(!open); } }, lag + (lag === 1 ? " day" : " days") + " behind", Ic(open ? "down" : "right", 18))
+          : h("button", { type: "button", className: "hm-link-btn", "data-act": "groupdone", title: "The group's lesson today is done", onClick: function () { save1(function (gg) { gg.done = pos + 1; }); } }, "Group lesson done")),
+      h("div", { className: "hm-dots", "aria-label": "The group's days in this unit" }, P.slots.slice(0, N).map(function (x, i) {
+        return h("i", { key: i, title: (dates[i] ? dayStr(dates[i]) + ": " : "") + x.title, "data-dot": x.k, className: (x.k === "a" ? "a" : i < pos ? "d" : "") + (i === t ? " c" : "") + (i && P.slots[i - 1].lv !== x.lv ? " gap" : "") });
+      }), h("span", null, pos + (pos === 1 ? " day" : " days") + " done \u00b7 " + (P.carry ? P.carry + " more in the next unit" : P.back ? "then back with the class" : ""))),
+      open && lag > 0 ? h("div", { className: "sb-open hm-gopen", "data-group-catchup": 1 },
+        sug ? h("p", null, h("b", null, "To catch up: "), sug.text) : h("p", null, "The group is " + lag + " behind. Teach the next lessons in order; the plan moves its dates."),
+        h("div", { className: "btns" }, sug ? h("button", { type: "button", className: "hm-btn pri", "data-act": "groupdo", onClick: function () { sug.act(); setOpen(false); } }, "Do that") : null,
+          upTo && GRADE_IDS.indexOf(upTo) <= GRADE_IDS.indexOf(c.grade) ? h("button", { type: "button", className: "hm-btn", "data-act": "moveup", onClick: function () { save1(function (gg) { gg.now = upTo; }); setOpen(false); } }, upTo === c.grade ? "Back with the class now" : "Move up to " + lvName(upTo)) : null,
+          h("button", { type: "button", className: "hm-btn", "data-act": "groupontrack", onClick: function () { save1(function (gg) { gg.done = null; }); setOpen(false); } }, "We are on day " + (t + 1))),
+        h("small", null, "Levels: ", lvs.map(function (l, i) { return h(React.Fragment, { key: l }, i ? " \u203a " : "", l === S.lv ? h("b", null, lvName(l)) : lvName(l)); }), " \u203a back with the class")) : null);
+  }
   function Today(props) {
     var c = props.c, w = when(), as = useIU(), pw = usePathways(), ix = useLessonIndex(), year = useYear(c);
     var g = gradeOf(c.grade), hr = new Date().getHours();
@@ -449,7 +551,8 @@
         h("div", null, h("p", { className: "hm-k" }, hr < 12 ? "Good morning" : hr < 17 ? "Good afternoon" : "Good evening"), h("h2", { className: "serif" }, "Today")),
         h("p", { className: "hm-classline" }, h("span", null, w.head + " · Week " + parseInt(w.wk.slice(1), 10) + " · My class: ", h("b", null, g.name), " · " + c.pace + " pacing"),
           h("button", { type: "button", className: "hm-link-btn", "data-act": "setup", onClick: openSetup }, "change"))),
-      gl == null ? h("p", { className: "hm-sub2" }, "Loading today's lesson…")
+      c.teach === "group" && gW && gS ? h(GroupLine, { c: c, as: as, seq: gS, L: gS[gP.next] || null }) : null,
+      c.teach === "iv" ? null : gl == null ? h("p", { className: "hm-sub2" }, "Loading today's lesson…")
         : h(TodayCard, { id: "grade", w: gW || w, marked: !!(gP && gP.marked), idx: gW ? gW.idx : null, calJ: gW ? gW.calJ : null, year: year, list: gl,
           track: gP ? h(Track, { id: "grade", P: gP, pace: c.pace, seqFor: function (p) { return gradeSeq(c, as, p); }, onPace: function (v) { setPace("grade", v); }, onJump: function () { jump("grade", gP); } }) : null,
           onTaught: function (L) { setTaught("grade", tOf(L)); }, onTeach: function (L) { noteTeach("grade", L); }, big: short(c.grade), bigSub: "My class", color: g.color, tone: g.tone, kicker: "Grade level pathway", pills: [g.name, c.pace + " pacing"],
@@ -674,6 +777,7 @@
     });
     return h("div", { id: "maParts", ref: ref, role: "dialog", "aria-modal": "true", "aria-label": "Parts: " + L.title, className: "hm-parts" },
       h("div", { className: "hm-ph" }, Ic("sheet", 22), h("span", { className: "hm-pt" }, h("b", null, "Parts"), h("small", null, L.title)),
+        window.AwsajStations ? h("button", { type: "button", className: "hm-btn", "data-act": "stations", onClick: function () { props.onClose(); AwsajStations.open(L); } }, Ic("group", 20), "Stations") : null,
         h("button", { type: "button", onClick: props.onClose, "aria-label": "Close", "data-close": 1, className: "hm-x" }, Ic("x"))),
       h("ul", { className: "hm-plist" }, rows.map(function (r) {
         return h("li", { key: r.k, "data-part-row": r.k },
@@ -686,11 +790,11 @@
       })),
       pj == null ? h("p", { className: "hm-sub2", style: { padding: "0 20px" } }, "Checking the papers…") : null);
   }
-  var partsHost = null, partsRoot = null;
+  var partsHost = null, partsRoot = null, partsL = null;      // partsL: the lesson whose Parts are open (home/fulllink.js)
   function openParts(L) {
     if (!partsHost) { partsHost = document.createElement("div"); partsHost.id = "maPartsHost"; document.body.appendChild(partsHost); partsRoot = ReactDOM.createRoot(partsHost); }
-    var back = document.activeElement;
-    var close = function () { partsRoot.render(null); try { if (back && back.focus) back.focus(); } catch (e) { } };
+    var back = document.activeElement; partsL = L;
+    var close = function () { partsL = null; partsRoot.render(null); try { if (back && back.focus) back.focus(); } catch (e) { } };
     partsRoot.render(h(React.Fragment, null, h("div", { className: "hm-scrim", onClick: close }), h(PartsDialog, { key: L.path + "|" + Date.now(), L: L, onClose: close })));
   }
   // Teach + Parts for one lesson; big on the Today card, normal in lists (class ll-b, the lesson rows' buttons)
@@ -699,8 +803,9 @@
     if (!L.path) return h("span", { className: big ? "hm-none" : "ll-none" }, "Not built yet");
     return h(React.Fragment, null,
       h("a", { className: big ? "hm-teach" : "ll-b pri", href: L.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": L.path, "data-act": "teach", onClick: props.onTeach ? function () { props.onTeach(L); } : undefined, title: "Teach: the lesson slides, with pens, tools and teacher notes" }, Ic("play", big ? 26 : 18), "Teach"),
-      h("button", { type: "button", className: big ? "hm-btn hm-partsbig" : "ll-b", "data-parts": L.path, "aria-haspopup": "dialog", title: "Parts: warm-up, lesson, exit ticket, homework, practice, assessment", onClick: function () { openParts(L); } }, Ic("sheet", big ? 22 : 18), "Parts"));
+      h("button", { type: "button", className: big ? "hm-btn hm-partsbig" : "ll-b", "data-parts": L.path, "aria-haspopup": "dialog", title: "Parts: warm-up, lesson, exit ticket, homework, practice, assessment", onClick: function () { openParts(L); } }, Ic("sheet", big ? 22 : 18), "Parts"),
+      big && window.AwsajStations ? h("button", { type: "button", className: "hm-btn hm-stations", "data-act": "stations", "aria-haspopup": "dialog", title: "Stations: lesson, small group instruction, independent practice, with the rotation and a timer", onClick: function () { AwsajStations.open(L); } }, Ic("group", 22), "Stations") : null);
   }
 
-  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, TeachParts: TeachParts, gradeSeq: gradeSeq, ivSeq: ivSeq, place: place, taughtAt: taughtAt, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
+  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, partsLesson: function () { return partsL; }, TeachParts: TeachParts, gradeSeq: gradeSeq, ivSeq: ivSeq, place: place, taughtAt: taughtAt, groupPlan: groupPlan, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
 })();

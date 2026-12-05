@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare capacity",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Compare_capacity_spring-exit-1",
+   "n": 1,
+   "prompt": "Count the cups. Circle the one that holds the most.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Count the cups. Circle the one that holds the most.\" Point to the picture.",
+   "ccss": "K.MD.A.2",
+   "source_lesson": {
+    "title": "Compare capacity",
+    "url": "lessons/pk-compare-capacity-spring/",
+    "problem": "Exit 1"
+   },
+   "answer": "The jug holds the most (4 cupfuls). The glass holds 2, the bottle 3.",
+   "answer_full": "The jug holds the most (4 cupfuls). The glass holds 2, the bottle 3.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 465.0 363.20000000000005\" width=\"465.0\" height=\"363.20000000000005\"><svg x=\"0\" y=\"119.60000000000002\" width=\"103.00000000000001\" height=\"243.60000000000002\" viewBox=\"0 0 103.00000000000001 243.60000000000002\"><svg x=\"0.0\" y=\"0\" width=\"103.00000000000001\" height=\"132.0\" viewBox=\"0 0 103.00000000000001 132.0\"><clipPath id=\"vglass10099132\"><path d=\"M6,16.560000000000002 L93.00000000000001,16.560000000000002 L81.12000000000002,126.0 L17.880000000000003,126.0 Z\"/></clipPath><path d=\"M6,16.560000000000002 L93.00000000000001,16.560000000000002 L81.12000000000002,126.0 L17.880000000000003,126.0 Z\" fill=\"#eef7fd\"/><rect x=\"0\" y=\"16.560000000000002\" width=\"99.00000000000001\" height=\"132.0\" fill=\"#7cc4f0\" clip-path=\"url(#vglass10099132)\"/><line x1=\"0\" y1=\"16.560000000000002\" x2=\"99.00000000000001\" y2=\"16.560000000000002\" stroke=\"#3b8fc7\" stroke-width=\"2.4\" clip-path=\"url(#vglass10099132)\"/><path d=\"M6,16.560000000000002 L93.00000000000001,16.560000000000002 L81.12000000000002,126.0 L17.880000000000003,126.0 Z\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg><svg x=\"25.900000000000006\" y=\"148.0\" width=\"51.2\" height=\"95.60000000000001\" viewBox=\"0 0 51.2 95.60000000000001\"><svg x=\"0.0\" y=\"0\" width=\"51.2\" height=\"44.800000000000004\" viewBox=\"0 0 51.2 44.800000000000004\"><path d=\"M4,6 L47.2,6 L41.6,40.800000000000004 L9.600000000000001,40.800000000000004 Z\" fill=\"#a9d3f2\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg><svg x=\"0.0\" y=\"50.800000000000004\" width=\"51.2\" height=\"44.800000000000004\" viewBox=\"0 0 51.2 44.800000000000004\"><path d=\"M4,6 L47.2,6 L41.6,40.800000000000004 L9.600000000000001,40.800000000000004 Z\" fill=\"#a9d3f2\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg></svg></svg><svg x=\"173.0\" y=\"0.0\" width=\"154.0\" height=\"363.20000000000005\" viewBox=\"0 0 154.0 363.20000000000005\"><svg x=\"0.0\" y=\"0\" width=\"154.0\" height=\"150.0\" viewBox=\"0 0 154.0 150.0\"><clipPath id=\"vjug100120150\"><path d=\"M6,15.0 L114.0,15.0 L114.0,144.0 L6,144.0 Z\"/></clipPath><path d=\"M6,15.0 L114.0,15.0 L114.0,144.0 L6,144.0 Z\" fill=\"#eef7fd\"/><rect x=\"0\" y=\"18.0\" width=\"120.0\" height=\"150.0\" fill=\"#7cc4f0\" clip-path=\"url(#vjug100120150)\"/><line x1=\"0\" y1=\"18.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#3b8fc7\" stroke-width=\"2.4\" clip-path=\"url(#vjug100120150)\"/><path d=\"M6,15.0 L114.0,15.0 L114.0,144.0 L6,144.0 Z\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M114.0,33.0 Q144.0,33.0 142.0,72.0 Q140.0,108.0 114.0,108.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"5\"/></svg><svg x=\"51.4\" y=\"166.0\" width=\"51.2\" height=\"197.20000000000002\" viewBox=\"0 0 51.2 197.20000000000002\"><svg x=\"0.0\" y=\"0\" width=\"51.2\" height=\"44.800000000000004\" viewBox=\"0 0 51.2 44.800000000000004\"><path d=\"M4,6 L47.2,6 L41.6,40.800000000000004 L9.600000000000001,40.800000000000004 Z\" fill=\"#a9d3f2\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg><svg x=\"0.0\" y=\"50.800000000000004\" width=\"51.2\" height=\"44.800000000000004\" viewBox=\"0 0 51.2 44.800000000000004\"><path d=\"M4,6 L47.2,6 L41.6,40.800000000000004 L9.600000000000001,40.800000000000004 Z\" fill=\"#a9d3f2\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg><svg x=\"0.0\" y=\"101.60000000000001\" width=\"51.2\" height=\"44.800000000000004\" viewBox=\"0 0 51.2 44.800000000000004\"><path d=\"M4,6 L47.2,6 L41.6,40.800000000000004 L9.600000000000001,40.800000000000004 Z\" fill=\"#a9d3f2\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg><svg x=\"0.0\" y=\"152.4\" width=\"51.2\" height=\"44.800000000000004\" viewBox=\"0 0 51.2 44.800000000000004\"><path d=\"M4,6 L47.2,6 L41.6,40.800000000000004 L9.600000000000001,40.800000000000004 Z\" fill=\"#a9d3f2\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg></svg></svg><svg x=\"397.0\" y=\"56.80000000000007\" width=\"68.0\" height=\"306.4\" viewBox=\"0 0 68.0 306.4\"><svg x=\"0.0\" y=\"0\" width=\"68.0\" height=\"144.0\" viewBox=\"0 0 68.0 144.0\"><clipPath id=\"vbottle10064144\"><path d=\"M20.48,6 L43.519999999999996,6 L43.519999999999996,28.8 Q58.0,37.44 58.0,51.839999999999996 L58.0,138.0 L6,138.0 L6,51.839999999999996 Q6,37.44 20.48,28.8 Z\"/></clipPath><path d=\"M20.48,6 L43.519999999999996,6 L43.519999999999996,28.8 Q58.0,37.44 58.0,51.839999999999996 L58.0,138.0 L6,138.0 L6,51.839999999999996 Q6,37.44 20.48,28.8 Z\" fill=\"#eef7fd\"/><rect x=\"0\" y=\"6.0\" width=\"64.0\" height=\"144.0\" fill=\"#7cc4f0\" clip-path=\"url(#vbottle10064144)\"/><line x1=\"0\" y1=\"6.0\" x2=\"64.0\" y2=\"6.0\" stroke=\"#3b8fc7\" stroke-width=\"2.4\" clip-path=\"url(#vbottle10064144)\"/><path d=\"M20.48,6 L43.519999999999996,6 L43.519999999999996,28.8 Q58.0,37.44 58.0,51.839999999999996 L58.0,138.0 L6,138.0 L6,51.839999999999996 Q6,37.44 20.48,28.8 Z\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg><svg x=\"8.399999999999999\" y=\"160.0\" width=\"51.2\" height=\"146.4\" viewBox=\"0 0 51.2 146.4\"><svg x=\"0.0\" y=\"0\" width=\"51.2\" height=\"44.800000000000004\" viewBox=\"0 0 51.2 44.800000000000004\"><path d=\"M4,6 L47.2,6 L41.6,40.800000000000004 L9.600000000000001,40.800000000000004 Z\" fill=\"#a9d3f2\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg><svg x=\"0.0\" y=\"50.800000000000004\" width=\"51.2\" height=\"44.800000000000004\" viewBox=\"0 0 51.2 44.800000000000004\"><path d=\"M4,6 L47.2,6 L41.6,40.800000000000004 L9.600000000000001,40.800000000000004 Z\" fill=\"#a9d3f2\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg><svg x=\"0.0\" y=\"101.60000000000001\" width=\"51.2\" height=\"44.800000000000004\" viewBox=\"0 0 51.2 44.800000000000004\"><path d=\"M4,6 L47.2,6 L41.6,40.800000000000004 L9.600000000000001,40.800000000000004 Z\" fill=\"#a9d3f2\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg></svg></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we count the cups and find the most.",
+    "ell": "Frame: “The ___ holds the most.”",
+    "tier2": "Allow pointing instead of saying."
+   }
+  }
+ ]
+}

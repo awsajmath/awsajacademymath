@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Equivalent lengths (meters and centimeters)",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Equivalent_lengths_m_and_cm-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "number",
+   "answer_line": "9 m = ___ cm",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "2.MD.A.1, 4.MD.A.1",
+   "source_lesson": {
+    "title": "Equivalent lengths (meters and centimeters)",
+    "url": "lessons/g2-equivalent-lengths-metres-and-centimetres/",
+    "problem": "Exit 1"
+   },
+   "answer": "900 cm",
+   "answer_full": "900 cm",
+   "work": "<p class=\"frame\">9&nbsp;m = <span class=\"box\"></span> cm</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we write 9 m in cm.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "No help: this is the check."
+   }
+  },
+  {
+   "id": "G2_Equivalent_lengths_m_and_cm-exit-2",
+   "n": 2,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "265 cm = ___ m ___ cm",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "2.MD.A.1, 4.MD.A.1",
+   "source_lesson": {
+    "title": "Equivalent lengths (meters and centimeters)",
+    "url": "lessons/g2-equivalent-lengths-metres-and-centimetres/",
+    "problem": "Exit 2"
+   },
+   "answer": "2 m 65 cm",
+   "answer_full": "2 m 65 cm",
+   "work": "<p class=\"frame\">265&nbsp;cm = <span class=\"box\"></span> m <span class=\"box\"></span> cm</p>",
+   "teacher": {
+    "introduce": "In this problem we write 265 cm in m and cm.",
+    "ell": "Frame: “265 cm is ___ m and ___ cm.”",
+    "tier2": "Part-whole mat allowed."
+   }
+  }
+ ]
+}

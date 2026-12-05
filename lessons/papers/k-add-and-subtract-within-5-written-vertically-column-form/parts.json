@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/k-add-and-subtract-within-5-written-vertically-column-form/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 10,

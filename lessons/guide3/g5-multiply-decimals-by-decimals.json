@@ -7,7 +7,7 @@
    "ask": "What is 0.1 × 0.1?",
    "look_for": {
     "right": "0.01, one hundredth.",
-    "mistake": "Writing 0.1 or 0.2."
+    "mistake": "Writes 0.1: thinks tenths × tenths gives tenths, not hundredths."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 2,345 × 6?",
    "look_for": {
     "right": "1: 42 · 2: > · 3: 14,070 · 4: 48 m²",
-    "mistake": "Forgetting to add the carried digits."
+    "mistake": "Writes 12,840 for 3: writes each product's ones digit and drops the carried digits."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 0.3 × 4?",
    "look_for": {
-    "right": "A: 12 · B: 0.12 · C: 1.2",
-    "mistake": "Writing 0.12."
+    "right": "5: 12 · 6: 0.12 · 7: 1.2",
+    "mistake": "Writes 0.12: thinks tenths × a whole number gives hundredths, not 12 tenths."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 12 hundredths as a decimal?",
    "look_for": {
-    "right": "A: 12 · B: 0.12 · C: 1.2",
-    "mistake": "Writing 1.2 or 0.012."
+    "right": "5: 12 · 6: 0.12 · 7: 1.2",
+    "mistake": "Writes 1.2: reads 12 hundredths as 12 tenths."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 3 tenths × 4 tenths?",
    "look_for": {
     "right": "12 hundredths = 0.12.",
-    "mistake": "Writing 1.2."
+    "mistake": "Writes 1.2: thinks tenths × tenths gives tenths, not hundredths."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 0.3 × 0.4?",
    "look_for": {
     "right": "12 hundredths. 0.3 × 0.4 = 0.12.",
-    "mistake": "Writing 1.2."
+    "mistake": "Writes 1.2: thinks tenths × tenths gives tenths, not hundredths."
    }
   },
   {
@@ -70,25 +70,25 @@
    "ask": "What is 1.2 × 0.3?",
    "look_for": {
     "right": "36. 1.2 × 0.3 = 0.36.",
-    "mistake": "Writing 3.6."
+    "mistake": "Writes 3.6: uses 12 × 3 = 36 but puts 1 decimal place, not 2."
    }
   },
   {
    "n": 9,
-   "say": "Estimate first: 2 × 0.2 = 0.4.",
+   "say": "Estimate first, then use a whole-number fact.",
    "ask": "What is 2.4 × 0.2?",
    "look_for": {
     "right": "0.4. 48. 0.48.",
-    "mistake": "Writing 4.8."
+    "mistake": "Writes 4.8: puts 1 decimal place, not 2; the estimate 0.4 shows it is too big."
    }
   },
   {
    "n": 10,
-   "say": "Use 12 × 25 = 300.",
+   "say": "Use the whole-number fact 12 × 25 first.",
    "ask": "How much does Max pay?",
    "look_for": {
     "right": "300. QR 3.00",
-    "mistake": "Writing QR 30."
+    "mistake": "Writes QR 30: uses 12 × 25 = 300 but puts 1 decimal place, not 2."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 1.3 × 0.2?",
    "look_for": {
     "right": "1: False (0.09), True, True (20 hundredths = 0.2) · 2: 26. 0.26. · 3: No. 3 tenths × 2 tenths = 6 hundredths = 0.06. The answer must be smaller than 0.2.",
-    "mistake": "Writing 2.6."
+    "mistake": "Writes 2.6: uses 13 × 2 = 26 but puts 1 decimal place, not 2."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is 0.3 × 0.2 equal to 0.6?",
    "look_for": {
     "right": "1: False (0.09), True, True (20 hundredths = 0.2) · 2: 26. 0.26. · 3: No. 3 tenths × 2 tenths = 6 hundredths = 0.06. The answer must be smaller than 0.2.",
-    "mistake": "Agreeing with Kim."
+    "mistake": "Says yes for 3: thinks tenths × tenths gives tenths, so 0.6."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 0.6 × 0.3?",
    "look_for": {
     "right": "1: 0.18 · 2: 28. 0.28.",
-    "mistake": "Writing 1.8."
+    "mistake": "Writes 1.8: thinks tenths × tenths gives tenths, not hundredths."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 0.2 × 0.3?",
    "look_for": {
     "right": "0.06",
-    "mistake": "Writing 0.6."
+    "mistake": "Writes 0.6: counts 6 squares but calls them tenths, not hundredths."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 3.5 × 0.4?",
    "look_for": {
     "right": "b) 1.4 (35 × 4 = 140, 1.40)",
-    "mistake": "Choosing 14."
+    "mistake": "Chooses 14: uses 35 × 4 = 140 but moves the point 1 place, not 2."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How much change does Ella get?",
    "look_for": {
     "right": "2.40 × 1.5 = QR 3.60. 5 − 3.60 = QR 1.40 change",
-    "mistake": "Stopping at QR 3.60."
+    "mistake": "Says QR 3.60: finds the cost but does not subtract it from QR 5."
    }
   }
  ]

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 1 less than 1 is ___?",
    "look_for": {
-    "right": "A: 1 · B: 2 · C: 0",
+    "right": "5: 1 · 6: 2 · 7: 0",
     "mistake": "Writes −1: counts one step too far."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 1 less than 1 is ___?",
    "look_for": {
-    "right": "A: 1 · B: 2 · C: 0",
+    "right": "5: 1 · 6: 2 · 7: 0",
     "mistake": "Writes −1: counts one step too far."
    }
   },
@@ -79,12 +79,12 @@
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "0, −1",
-    "mistake": "Skips 0."
+    "mistake": "Writes 0, 1: thinks the numbers go back up after 0."
    }
   },
   {
    "n": 10,
-   "say": "Counting on, the numbers go up: −4, −3, −2.",
+   "say": "Counting on, each number is 1 more than the one before.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "−3, −1, 1",
@@ -115,7 +115,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 0, −1 · 2: −1 and −4 · 3: −10, −11 · 4: True · False (−4) · True",
-    "mistake": "Skips 0 when counting back."
+    "mistake": "Circles True for \"1 less than −3 is −2\": counts up, not down."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 0, −1 · 2: −1 and −4 · 3: −10, −11 · 4: True · False (−4) · True",
-    "mistake": "Skips 0 when counting back."
+    "mistake": "Circles True for \"1 less than −3 is −2\": counts up, not down."
    }
   },
   {
@@ -138,7 +138,7 @@
   },
   {
    "n": 16,
-   "say": "Counting on, −3 comes after −4.",
+   "say": "Counting on, each number is 1 more than the one before.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "−3, −1",

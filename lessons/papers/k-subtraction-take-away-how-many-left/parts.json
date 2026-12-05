@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/k-subtraction-take-away-how-many-left/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 10,

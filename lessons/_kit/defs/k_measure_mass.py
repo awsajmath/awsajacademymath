@@ -9,6 +9,7 @@ from defs._yb45 import fr, big_boxes, N, attach, finish_warm, guide, gd, wq, Wm,
 from defs._yb01 import group, domino
 from defs._yb18 import towers
 from defs._k_w09 import trk
+from defs._k_picfix import kbalance as balance  # picture fixes (4 Dec): objects rest in the pans
 
 C = lambda n: ["cube"] * n
 YN = choices(["Yes", "No"])
@@ -58,7 +59,7 @@ L = dict(
         dict(prompt="The scale is level. Count the cubes.", svg=lv("book", 6), work=fr("{B} cubes"), a="6"),
         dict(prompt="The apple side is down. Is the mass 2 cubes?", svg=balance("apple", C(2), "left"), work=YN,
              a="No. The apple is heavier than 2 cubes. Add more cubes until it is level."),
-        dict(prompt="The mass of the car is 5 cubes. Draw 5 cubes on the scale.", svg=W(balance("car", [], "level")), work="",
+        dict(prompt="The mass of the car is 5 cubes. Draw 5 cubes on the scale.", svg=W(balance("car", [], "left")), work="",
              a="5 cubes drawn on the empty side."),
         dict(wide=True, prompt="Circle the heavier one.", svg=labeled([lv("pencil", 2, s=70, Wd=300), lv("book", 7, s=70, Wd=300)], gap=30),
              work=choices(["pencil", "book"]), a="the book (7 cubes is more than 2 cubes)"),
@@ -67,7 +68,7 @@ L = dict(
         dict(stars=1, prompt="Count the cubes.", svg=lv("bottle", 4), work=fr("{B} cubes"), a="4"),
         dict(stars=1, prompt="Count the cubes.", svg=lv("ball", 2), work=fr("{B} cubes"), a="2"),
         dict(stars=1, prompt="Count the cubes.", svg=lv("melon", 8), work=fr("{B} cubes"), a="8"),
-        dict(stars=2, prompt="The mass of the pencil is 3 cubes. Draw 3 cubes on the scale.", svg=W(balance("pencil", [], "level")), work="",
+        dict(stars=2, prompt="The mass of the pencil is 3 cubes. Draw 3 cubes on the scale.", svg=W(balance("pencil", [], "left")), work="",
              a="3 cubes drawn on the empty side."),
         dict(stars=2, prompt="Tiny says: “The mass of the bag is 5 cubes.” Circle True or False.", svg=balance("bag", C(5), "left"), work=TF,
              a="False. The bag side is down: the bag is heavier."),

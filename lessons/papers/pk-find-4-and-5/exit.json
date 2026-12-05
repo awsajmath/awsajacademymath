@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find 4 and 5",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Find_4_and_5-exit-1",
+   "n": 1,
+   "prompt": "Count the cookies out loud. How many?",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture.",
+   "ccss": "K.CC.B.4, K.CC.B.5",
+   "source_lesson": {
+    "title": "Find 4 and 5",
+    "url": "lessons/pk-find-4-and-5/",
+    "problem": "Exit 1"
+   },
+   "answer": "5 (touches each cookie once and says “5 in all”)",
+   "answer_full": "5 (touches each cookie once and says “5 in all”)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 592 104\" width=\"592\" height=\"104\"><circle cx=\"52.0\" cy=\"52.0\" r=\"39.1\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"35.900000000000006\" cy=\"38.2\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"65.8\" cy=\"40.5\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"52.0\" cy=\"56.6\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"38.2\" cy=\"70.4\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"68.1\" cy=\"68.1\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"174.0\" cy=\"52.0\" r=\"39.1\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"157.9\" cy=\"38.2\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"187.8\" cy=\"40.5\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"174.0\" cy=\"56.6\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"160.2\" cy=\"70.4\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"190.1\" cy=\"68.1\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"296.0\" cy=\"52.0\" r=\"39.1\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"279.9\" cy=\"38.2\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"309.8\" cy=\"40.5\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"296.0\" cy=\"56.6\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"282.2\" cy=\"70.4\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"312.1\" cy=\"68.1\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"418.0\" cy=\"52.0\" r=\"39.1\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"401.9\" cy=\"38.2\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"431.8\" cy=\"40.5\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"418.0\" cy=\"56.6\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"404.2\" cy=\"70.4\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"434.1\" cy=\"68.1\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"540.0\" cy=\"52.0\" r=\"39.1\" fill=\"#c8904a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"523.9\" cy=\"38.2\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"553.8\" cy=\"40.5\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"540.0\" cy=\"56.6\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"526.2\" cy=\"70.4\" r=\"5.06\" fill=\"#4a2a10\"/><circle cx=\"556.1\" cy=\"68.1\" r=\"5.06\" fill=\"#4a2a10\"/></svg>",
+   "teacher": {
+    "introduce": "Here are some cookies. Count them out loud.",
+    "say": "“Count the cookies out loud. Touch each one. How many?”",
+    "ell": "Frame: “There are 5 cookies.”",
+    "tier2": "Allow the child to move each cookie card as they count.",
+    "if_stuck": "Reteach the prerequisite: one touch, one number. Move 5 real counters into a line as you count them."
+   }
+  }
+ ]
+}

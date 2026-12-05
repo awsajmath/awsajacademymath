@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Match pictures and objects",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Match_pictures_and_objects-exit-1",
+   "n": 1,
+   "prompt": "Find the card that matches. Say: “The ball matches the picture.”",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find the card that matches. Say: “The ball matches the picture.”\" Point to the picture.",
+   "ccss": "K.MD.B.3 (readiness)",
+   "source_lesson": {
+    "title": "Match pictures and objects",
+    "url": "lessons/pk-match-pictures-and-objects/",
+    "problem": "Exit 1"
+   },
+   "answer": "the ball card (last). “The ball matches the picture.”",
+   "answer_full": "the ball card (last). “The ball matches the picture.”",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 374.0 280.0\" width=\"374.0\" height=\"280.0\"><svg x=\"115.0\" y=\"0\" width=\"144.0\" height=\"144.0\" viewBox=\"0 0 144.0 144.0\"><rect x=\"3\" y=\"3\" width=\"138.0\" height=\"138.0\" rx=\"14\" fill=\"#fff7d6\" stroke=\"#c9a400\" stroke-width=\"2.4\"/><svg x=\"13\" y=\"13\" width=\"118.0\" height=\"118.0\" viewBox=\"0 0 118 118\"><circle cx=\"59.0\" cy=\"59.0\" r=\"44.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M15.0,59.0 Q59.0,31.5 103.0,59.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"/></svg></svg><svg x=\"0.0\" y=\"170.0\" width=\"374.0\" height=\"110.0\" viewBox=\"0 0 374.0 110.0\"><svg x=\"0\" y=\"0.0\" width=\"110.0\" height=\"110.0\" viewBox=\"0 0 110 110\"><rect x=\"3\" y=\"3\" width=\"104\" height=\"104\" rx=\"14\" fill=\"white\" stroke=\"#777\" stroke-width=\"2.4\"/><svg x=\"13.0\" y=\"13.0\" width=\"84.0\" height=\"84.0\" viewBox=\"0 0 84 84\"><polygon points=\"15.400000000000002,32.5 21.099999999999998,5.899999999999999 36.3,19.2\" fill=\"#9a9a9a\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"68.6,32.5 62.900000000000006,5.899999999999999 47.7,19.2\" fill=\"#9a9a9a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"42.0\" cy=\"43.9\" r=\"27.36\" fill=\"#9a9a9a\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"32.5\" cy=\"40.1\" r=\"3.42\" fill=\"#222\"/><circle cx=\"51.5\" cy=\"40.1\" r=\"3.42\" fill=\"#222\"/><polygon points=\"38.2,49.6 45.8,49.6 42.0,54.16\" fill=\"#e85d9a\"/></svg></svg><svg x=\"132.0\" y=\"0.0\" width=\"110.0\" height=\"110.0\" viewBox=\"0 0 110 110\"><rect x=\"3\" y=\"3\" width=\"104\" height=\"104\" rx=\"14\" fill=\"white\" stroke=\"#777\" stroke-width=\"2.4\"/><svg x=\"13.0\" y=\"13.0\" width=\"84.0\" height=\"84.0\" viewBox=\"0 0 84 84\"><ellipse cx=\"34.134\" cy=\"52.488\" rx=\"29.716\" ry=\"17.48\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"53.362\" cy=\"29.764000000000003\" r=\"13.2848\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"70.842\" cy=\"32.2112\" rx=\"8.74\" ry=\"4.1952\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"56.858000000000004\" cy=\"26.268\" r=\"2.7968\" fill=\"#222\"/><path d=\"M18.402,48.992000000000004 Q32.386,61.228 44.622,49.6912\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"/></svg></svg><svg x=\"264.0\" y=\"0.0\" width=\"110.0\" height=\"110.0\" viewBox=\"0 0 110 110\"><rect x=\"3\" y=\"3\" width=\"104\" height=\"104\" rx=\"14\" fill=\"white\" stroke=\"#777\" stroke-width=\"2.4\"/><svg x=\"13.0\" y=\"13.0\" width=\"84.0\" height=\"84.0\" viewBox=\"0 0 84 84\"><circle cx=\"42.0\" cy=\"42.0\" r=\"30.400000000000002\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M11.599999999999998,42.0 Q42.0,23.0 72.4,42.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"/></svg></svg></svg></svg>",
+   "teacher": {
+    "introduce": "Here is a ball. Find its picture card.",
+    "say": "“Find the card that matches. Say: The ball matches the picture.”",
+    "ell": "Frame: “The ___ matches the picture.”",
+    "tier2": "Allow the child to hold a real ball next to each card.",
+    "if_stuck": "Reteach the prerequisite: match 2 real objects first. Put a spoon next to a spoon: “Same.”"
+   }
+  }
+ ]
+}

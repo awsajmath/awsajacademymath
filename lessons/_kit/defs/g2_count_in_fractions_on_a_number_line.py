@@ -45,7 +45,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Count on in sixths. Write the missing fractions.", svg=NL(6, labels={1, 2}, boxes={3, 4, 5}), work="", a="3/6, 4/6, 5/6"),
-        dict(prompt="Count back in sevenths. Write the missing fractions.", svg=NL(7, w=420, labels={5, 6}, boxes={2, 3, 4}), work="", a="4/7, 3/7, 2/7"),
+        dict(prompt="Count back in sevenths. Write the missing fractions.", svg=NL(7, w=420, labels={1, 5, 6}, boxes={2, 3, 4}), work="", a="4/7, 3/7, 2/7"),
         dict(prompt="Write the fraction the arrow points to.", svg=NL(10, w=420, labels="ends", arrow=7), work=FR(), a="7/10"),
         dict(prompt="The line is in quarters. Each jump is 1/4. Circle True or False.", svg=NL(4, labels="ends", hops=[(0, 1), (1, 2), (2, 3), (3, 4)]),
              work=choices(["True", "False"]), a="True"),
@@ -53,7 +53,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count on in fifths. Write the missing fractions.", svg=NL(5, labels={1, 2}, boxes={3, 4}), work="", a="3/5, 4/5"),
         dict(stars=1, prompt="Write the fraction the arrow points to.", svg=NL(4, labels="ends", arrow=3), work=FR(), a="3/4"),
-        dict(stars=1, prompt="Count back in eighths. Write the missing fractions.", svg=NL(8, w=420, labels={6, 7}, boxes={3, 4, 5}), work="", a="5/8, 4/8, 3/8"),
+        dict(stars=1, prompt="Count back in eighths. Write the missing fractions.", svg=NL(8, w=420, labels={1, 2, 6, 7}, boxes={3, 4, 5}), work="", a="5/8, 4/8, 3/8"),
         dict(stars=2, prompt="Circle where 5/6 is: left or right of halfway.", svg=NL(6, half=True), work=choices(["Left", "Right"]), a="Right"),
         dict(stars=2, prompt="Write the fraction the arrow points to.", svg=NL(9, w=420, labels="ends", arrow=5), work=FR(), a="5/9"),
         dict(stars=2, prompt="Draw a number line that counts in thirds to 1. Label it.", svg=NL(3, blank=True, guides=3), work="",

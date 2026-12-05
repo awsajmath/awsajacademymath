@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Read and write numbers to 1,000 in words, numerals and expanded form",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Read_write_numbers_to_1000-exit-1",
+   "n": 1,
+   "prompt": "325 = 300 + 20 + 5. Complete the sentences.",
+   "kind": "text",
+   "answer_line": "325 has ___ hundreds, ___ tens and ___ ones.\n3 hundreds = ___ . 2 tens = ___ . 5 ones = ___ .",
+   "read_aloud": "Say: \"325 = 300 + 20 + 5. Complete the sentences.\"",
+   "ccss": "2.NBT.A.3",
+   "source_lesson": {
+    "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+    "url": "lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+    "problem": "Exit 1"
+   },
+   "answer": "325 has 3 hundreds, 2 tens and 5 ones. 3 hundreds = 300. 2 tens = 20. 5 ones = 5.",
+   "answer_full": "325 has 3 hundreds, 2 tens and 5 ones. 3 hundreds = 300. 2 tens = 20. 5 ones = 5.",
+   "work": "<p class=\"frame\">325 has <span class=\"box sm\"></span> hundreds, <span class=\"box sm\"></span> tens and <span class=\"box sm\"></span> ones.</p><p class=\"frame\">3 hundreds = <span class=\"box sm\"></span>. 2 tens = <span class=\"box sm\"></span>. 5 ones = <span class=\"box sm\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we explain expanded form in words: 325 = 300 + 20 + 5.",
+    "say": "“Read it yourself. Say each value.”",
+    "ell": "Read the frame aloud first. Point to each digit in a place value chart.",
+    "tier2": "Read aloud; allow base 10 blocks.",
+    "if_stuck": "Reteach the prerequisite: the value of each digit. Build the number with blocks and say each value."
+   }
+  },
+  {
+   "id": "G2_Read_write_numbers_to_1000-exit-2",
+   "n": 2,
+   "prompt": "1. Write 359 in expanded form. 2. Write it in words.",
+   "kind": "text",
+   "answer_line": "___ + ___ + ___",
+   "read_aloud": "Say: \"1. Write 359 in expanded form. 2. Write it in words.\"",
+   "ccss": "2.NBT.A.3",
+   "source_lesson": {
+    "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+    "url": "lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+    "problem": "Exit 2"
+   },
+   "answer": "300 + 50 + 9 · three hundred fifty-nine",
+   "answer_full": "300 + 50 + 9 · three hundred fifty-nine",
+   "work": "<p class=\"frame\"><span class=\"box sm\"></span> + <span class=\"box sm\"></span> + <span class=\"box sm\"></span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we write 359 two ways.",
+    "say": "“Read it yourself.”",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow word cards.",
+    "if_stuck": "Reteach the prerequisite: the value of each digit. Build the number with blocks and say each value."
+   }
+  }
+ ]
+}

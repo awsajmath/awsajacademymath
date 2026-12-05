@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the y-coordinate of (5, 7)?",
    "look_for": {
-    "right": "A: (0, 0) · B: 7 · C: (6, 8)",
-    "mistake": "Writes 5 in box B: reads x, not y."
+    "right": "5: (0, 0) · 6: 7 · 7: (6, 8)",
+    "mistake": "Writes 5 in box 6: reads x, not y."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the y-coordinate of (5, 7)?",
    "look_for": {
-    "right": "A: (0, 0) · B: 7 · C: (6, 8)",
-    "mistake": "Writes 5 in box B: reads x, not y."
+    "right": "5: (0, 0) · 6: 7 · 7: (6, 8)",
+    "mistake": "Writes 5 in box 6: reads x, not y."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "A and B are both 2 across.",
+   "say": "For each point, go across first, then up.",
    "ask": "What are the coordinates of A and B?",
    "look_for": {
     "right": "A (2, 4), B (2, 8)",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "D is above A and level with C.",
+   "say": "Look at the sides of the rectangle to find where D goes.",
    "ask": "What are the coordinates of D?",
    "look_for": {
     "right": "D (2, 7)",
@@ -124,7 +124,7 @@
    "ask": "What are the coordinates of A, B and C?",
    "look_for": {
     "right": "1: A (1, 7), B (6, 9), C (8, 2) · 2: D (3, 8), E (6, 2), F (0, 4) on the y-axis. · 3: Q · 4: Any (x, 5), for example (6, 5) and (9, 5). · 5: A straight line. Next: (7, 8). · 6: D (1, 5) · 7: (2, 6)",
-    "mistake": "Swaps the order: writes (y, x)."
+    "mistake": "1: writes A (7, 1): goes up first, then across."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What are the coordinates of A, B and C?",
    "look_for": {
     "right": "1: A (1, 7), B (6, 9), C (8, 2) · 2: D (3, 8), E (6, 2), F (0, 4) on the y-axis. · 3: Q · 4: Any (x, 5), for example (6, 5) and (9, 5). · 5: A straight line. Next: (7, 8). · 6: D (1, 5) · 7: (2, 6)",
-    "mistake": "Swaps the order: writes (y, x)."
+    "mistake": "1: writes A (7, 1): goes up first, then across."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "0 across means we stay on the y-axis.",
+   "say": "Start at the origin: go across first, then up.",
    "ask": "Where is B?",
    "look_for": {
     "right": "B on the y-axis at 7.",

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 34 hundredths as a decimal?",
    "look_for": {
-    "right": "A: 0.1 · B: 0.34 · C: 0.01",
+    "right": "5: 0.1 · 6: 0.34 · 7: 0.01",
     "mistake": "Writes 3.4: puts the point in the wrong place."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 34 hundredths as a decimal?",
    "look_for": {
-    "right": "A: 0.1 · B: 0.34 · C: 0.01",
+    "right": "5: 0.1 · 6: 0.34 · 7: 0.01",
     "mistake": "Writes 3.4: puts the point in the wrong place."
    }
   },
@@ -61,7 +61,7 @@
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "10%. 30%. 0.5.",
-    "mistake": "Writes 0.05 for 50%."
+    "mistake": "Writes 0.05 for 50%: puts the 5 in the hundredths."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "0.67 is 67 hundredths.",
+   "say": "Let's read the chart in hundredths.",
    "ask": "What is 0.67 as a percent?",
    "look_for": {
     "right": "67. 67%.",
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "5% is 5 hundredths.",
+   "say": "Percent means out of 100.",
    "ask": "Which decimal is equal to 5%?",
    "look_for": {
     "right": "b) 0.05 (5 hundredths)",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "6 tenths is 60 hundredths.",
+   "say": "Let's count how many hundredths are in 0.6.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 0.6 = 6 tenths = 60 hundredths = 60%.",
@@ -112,23 +112,59 @@
   {
    "n": 13,
    "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "ask": "What is 0.4 as a percent, and 90% as a decimal?",
    "look_for": {
-    "right": "1: 40%, 0.9 · 2: 23% = 0.23 · 3: 0.2 = 20%, 0.01 < 10%, 0.56 > 51% · 4: 0.08",
-    "mistake": "Mixes up tenths and hundredths."
+    "right": "40% and 0.9",
+    "mistake": "Writes 4% for 0.4: forgets 4 tenths is 40 hundredths."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the columns first.",
+   "ask": "How many hundredths are shaded?",
    "look_for": {
-    "right": "1: 40%, 0.9 · 2: 23% = 0.23 · 3: 0.2 = 20%, 0.01 < 10%, 0.56 > 51% · 4: 0.08",
-    "mistake": "Mixes up tenths and hundredths."
+    "right": "23% = 0.23",
+    "mistake": "Writes 2.3: puts the point in the wrong place."
    }
   },
   {
    "n": 15,
+   "say": "Change the percent to a decimal and the decimal to a percent.",
+   "ask": "What are 7% as a decimal and 0.81 as a percent?",
+   "look_for": {
+    "right": "0.07 and 81%",
+    "mistake": "Writes 0.7 for 7%: puts the 7 in the tenths place."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Change each decimal to a percent first.",
+   "ask": "Which sign goes in each box?",
+   "look_for": {
+    "right": "0.2 = 20%. 0.01 < 10%. 0.56 > 51%.",
+    "mistake": "Writes = for 0.01 and 10%: thinks 0.01 is 1 tenth."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change everything to one form first.",
+   "ask": "What is the missing part as a decimal?",
+   "look_for": {
+    "right": "0.08 (8%). 0.32 + 0.6 = 0.92. 1 − 0.92 = 0.08.",
+    "mistake": "Writes 0.62: adds 0.32 + 0.6 as 0.38, with the 6 in the hundredths."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 40%. 0.9. · 2: 23% = 0.23 · 3: 0.07. 81%. · 4: 0.2 = 20%. 0.01 < 10%. 0.56 > 51%. · 5: 0.08 (8%). 0.32 + 0.6 = 0.92. 1 − 0.92 = 0.08.",
+    "mistake": "Writes 0.7 for 7% in problem 3: puts the 7 in the tenths."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What are 30% and 7% as decimals?",
    "look_for": {
@@ -137,8 +173,8 @@
    }
   },
   {
-   "n": 16,
-   "say": "6 tenths is 60 hundredths.",
+   "n": 20,
+   "say": "Let's count how many hundredths are in 0.6.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 0.6 = 6 tenths = 60 hundredths = 60%.",
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Change each decimal to a percent first.",
    "ask": "Which sign goes in each box?",
    "look_for": {
@@ -155,25 +191,16 @@
    }
   },
   {
-   "n": 18,
-   "say": "The 0 holds the tenths place.",
-   "ask": "What are 7% and 0.81 changed?",
-   "look_for": {
-    "right": "0.07. 81%.",
-    "mistake": "Writes 0.7 for 7%."
-   }
-  },
-  {
-   "n": 19,
+   "n": 22,
    "say": "Change every card to a percent.",
    "ask": "What is the order from smallest?",
    "look_for": {
     "right": "0.03 (3%), 13%, 30%, 0.33 (33%).",
-    "mistake": "Puts 0.33 first: thinks fewer digits is smaller."
+    "mistake": "Puts 0.03 and 0.33 first: thinks a decimal is always less than a percent."
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Equal is not greater.",
    "ask": "Which decimals are greater than 50%?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Show it on a hundred square.",
    "ask": "Is Sam right?",
    "look_for": {

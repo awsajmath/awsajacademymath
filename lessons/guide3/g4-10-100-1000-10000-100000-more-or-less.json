@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 10 more than 3,684 is ___?",
    "look_for": {
-    "right": "A: 3,694 · B: 4,210 · C: 8,240",
+    "right": "5: 3,694 · 6: 4,210 · 7: 8,240",
     "mistake": "Writes 3,685: adds 1 to the ones, not the tens."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 10 more than 3,684 is ___?",
    "look_for": {
-    "right": "A: 3,694 · B: 4,210 · C: 8,240",
+    "right": "5: 3,694 · 6: 4,210 · 7: 8,240",
     "mistake": "Writes 3,685: adds 1 to the ones, not the tens."
    }
   },
@@ -79,12 +79,12 @@
    "ask": "What is 10 more than 2,090?",
    "look_for": {
     "right": "2,100",
-    "mistake": "Writes 3,000 or 2,0100."
+    "mistake": "Writes 2,0100: puts 10 tens in the tens place and does not exchange."
    }
   },
   {
    "n": 10,
-   "say": "The tens digit is now 7, and the other digits stay the same.",
+   "say": "Find the tens digit and add 1 to it.",
    "ask": "What is 10 more than 245,163?",
    "look_for": {
     "right": "245,173",
@@ -115,7 +115,7 @@
    "ask": "What is 100 less than 2,062?",
    "look_for": {
     "right": "False. 1,962",
-    "mistake": "Agrees with Tiny: writes 2,962."
+    "mistake": "Agrees with Tiny: writes 9 hundreds but does not take 1 from the thousands."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 100 less than 2,062?",
    "look_for": {
     "right": "False. 1,962",
-    "mistake": "Agrees with Tiny: writes 2,962."
+    "mistake": "Agrees with Tiny: writes 9 hundreds but does not take 1 from the thousands."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "Which numbers change the thousands digit?",
    "look_for": {
     "right": "3,950, 6,920 and 12,980",
-    "mistake": "Circles only one number, or circles 5,450."
+    "mistake": "Circles 5,450 too: thinks 100 more always changes the thousands."
    }
   },
   {

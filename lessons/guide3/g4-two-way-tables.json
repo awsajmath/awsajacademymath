@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many blue pencils are there?",
    "look_for": {
-    "right": "A: 9 · B: 34 · C: 19",
-    "mistake": "Writes 8 in box A: reads the pens row."
+    "right": "5: 9 · 6: 34 · 7: 19",
+    "mistake": "Writes 8 in box 5: reads the pens row."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "How many blue pencils are there?",
    "look_for": {
-    "right": "A: 9 · B: 34 · C: 19",
-    "mistake": "Writes 8 in box A: reads the pens row."
+    "right": "5: 9 · 6: 34 · 7: 19",
+    "mistake": "Writes 8 in box 5: reads the pens row."
    }
   },
   {
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "How many more means subtract.",
-   "ask": "How many more Grade 4 children like bananas?",
+   "ask": "How many more Grade 4 children like bananas than apples?",
    "look_for": {
     "right": "b) 13",
     "mistake": "Circles c) 29: does not subtract."

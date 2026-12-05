@@ -16,7 +16,7 @@
    "ask": "What is 400 − 136?",
    "look_for": {
     "right": "1: 56 · 2: 0.03 · 3: 6 · 4: 264",
-    "mistake": "Writes 54 in box 1: uses the wrong fact."
+    "mistake": "Writes 336: takes the smaller digit from the bigger in each column."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 400 − 136?",
    "look_for": {
     "right": "1: 56 · 2: 0.03 · 3: 6 · 4: 264",
-    "mistake": "Writes 54 in box 1: uses the wrong fact."
+    "mistake": "Writes 336: takes the smaller digit from the bigger in each column."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What number is on the chart?",
    "look_for": {
-    "right": "A: 0.42 · B: 10 · C: 0.07",
-    "mistake": "Writes 42 in box A: leaves out the 0 ones and the point."
+    "right": "5: 0.42 · 6: 10 · 7: 0.07",
+    "mistake": "Writes 42 in box 5: leaves out the 0 ones and the point."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "What number is on the chart?",
    "look_for": {
-    "right": "A: 0.42 · B: 10 · C: 0.07",
-    "mistake": "Writes 42 in box A: leaves out the 0 ones and the point."
+    "right": "5: 0.42 · 6: 10 · 7: 0.07",
+    "mistake": "Writes 42 in box 5: leaves out the 0 ones and the point."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "10 thousandths exchange for 1 hundredth.",
+   "say": "Count the thousandths, then think about the next column.",
    "ask": "How many hundredths, and what is the number?",
    "look_for": {
     "right": "1; 0.01",
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "6 thousandths is 0.006.",
+   "say": "Let's split 0.016 into hundredths and thousandths.",
    "ask": "What is the missing part?",
    "look_for": {
     "right": "0.006; 16 thousandths",
@@ -160,7 +160,7 @@
    "ask": "Which numbers have 4 thousandths?",
    "look_for": {
     "right": "0.004, 1.024 and 3.104",
-    "mistake": "Circles 0.040: that 4 is in the hundredths."
+    "mistake": "Circles 0.040: sees a 4 and does not check its column."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which sentence is true?",
    "look_for": {
     "right": "True. False: 0.004 is only 4 thousandths.",
-    "mistake": "Says 0.4 = 0.004."
+    "mistake": "Circles True for 0.4 = 0.004: thinks zeros after the point do not matter."
    }
   }
  ]

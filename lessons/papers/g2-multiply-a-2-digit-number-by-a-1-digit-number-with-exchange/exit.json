@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply a 2-digit number by a 1-digit number - with exchange",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Multiply_a_2digit_number_by_a_1digit_number_with_exchange-exit-1",
+   "n": 1,
+   "prompt": "Work out 27 × 3.",
+   "kind": "text",
+   "answer_line": "7 × 3 = ___       20 × 3 = ___\n27 × 3 = ___",
+   "read_aloud": "Say: \"Work out 27 × 3.\"",
+   "ccss": "3.OA.B.5, 4.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply a 2-digit number by a 1-digit number - with exchange",
+    "url": "lessons/g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange/",
+    "problem": "Exit 1"
+   },
+   "answer": "21 · 60 · 81",
+   "answer_full": "21 · 60 · 81",
+   "work": "<p class=\"frame\">7 × 3 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;20 × 3 = <span class=\"box\"></span></p><p class=\"frame\">27 × 3 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we work out 27 × 3.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow counters."
+   }
+  },
+  {
+   "id": "G2_Multiply_a_2digit_number_by_a_1digit_number_with_exchange-exit-2",
+   "n": 2,
+   "prompt": "Work out.",
+   "kind": "text",
+   "answer_line": "45 × 3 =",
+   "read_aloud": "Say: \"Work out.\"",
+   "ccss": "3.OA.B.5, 4.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply a 2-digit number by a 1-digit number - with exchange",
+    "url": "lessons/g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange/",
+    "problem": "Exit 2"
+   },
+   "answer": "135",
+   "answer_full": "135",
+   "work": "<p class=\"big\">45 × 3 =</p>",
+   "teacher": {
+    "introduce": "In this problem we work out 45 × 3.",
+    "ell": "Frame: “45 × 3 is ___.”",
+    "tier2": "Allow a partition tree."
+   }
+  }
+ ]
+}

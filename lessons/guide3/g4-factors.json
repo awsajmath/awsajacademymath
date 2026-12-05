@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Which is a factor pair of 14?",
    "look_for": {
-    "right": "A: 27 · B: a) 2 × 7 · C: Yes: 18 ÷ 4 = 4 r 2",
-    "mistake": "Picks 3 × 5: 3 + 5 is 8, and 3 × 5 is 15."
+    "right": "5: 27 · 6: a) 2 × 7 · 7: Yes: 18 ÷ 4 = 4 r 2",
+    "mistake": "Picks 3 × 5: thinks 3 × 5 makes 14, not 15."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "Which is a factor pair of 14?",
    "look_for": {
-    "right": "A: 27 · B: a) 2 × 7 · C: Yes: 18 ÷ 4 = 4 r 2",
-    "mistake": "Picks 3 × 5: 3 + 5 is 8, and 3 × 5 is 15."
+    "right": "5: 27 · 6: a) 2 × 7 · 7: Yes: 18 ÷ 4 = 4 r 2",
+    "mistake": "Picks 3 × 5: thinks 3 × 5 makes 14, not 15."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What are the factors of 21?",
    "look_for": {
     "right": "1, 3, 7 and 21",
-    "mistake": "Forgets 1 and 21."
+    "mistake": "Forgets 1 and 21: does not count the array with 1 row of 21."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What are the factor pairs of 28?",
    "look_for": {
     "right": "1 × 28, 2 × 14, 4 × 7. Factors: 1, 2, 4, 7, 14, 28",
-    "mistake": "Misses 4 × 7."
+    "mistake": "Misses 4 × 7: stops trying after 3 does not work."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What are the factors of 22?",
    "look_for": {
     "right": "1 × 22, 2 × 11. Factors: 1, 2, 11, 22",
-    "mistake": "Forgets 1 and 22."
+    "mistake": "Forgets 1 and 22: starts the factor bug at 2."
    }
   },
   {
@@ -106,12 +106,12 @@
    "ask": "What are all the factors of 45?",
    "look_for": {
     "right": "1, 3, 5, 9, 15, 45",
-    "mistake": "Misses 3 × 15."
+    "mistake": "Misses 3 and 15: tries only 5 and 9."
    }
   },
   {
    "n": 13,
-   "say": "Factors divide 9 exactly, so they are not bigger than 9.",
+   "say": "Let's find the numbers that divide 9 exactly.",
    "ask": "Is Mo right?",
    "look_for": {
     "right": "No. 18, 27 and 36 are multiples of 9. The factors of 9 are 1, 3 and 9",
@@ -124,7 +124,7 @@
    "ask": "What are the factors of 15 in the array?",
    "look_for": {
     "right": "1: 3 × 5 = 15, so 3 and 5 are factors of 15 · 2: 1 × 26, 2 × 13. Factors: 1, 2, 13, 26 · 3: 1, 5, 7 and 35 · 4: 1, 2, 5, 10, 25, 50 · 5: 31 or 37",
-    "mistake": "Mixes up factors and multiples, or misses a factor pair."
+    "mistake": "Circles 70 in problem 3: mixes up factors and multiples."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 3 × 5 = 15, so 3 and 5 are factors of 15 · 2: 1 × 26, 2 × 13. Factors: 1, 2, 13, 26 · 3: 1, 5, 7 and 35 · 4: 1, 2, 5, 10, 25, 50 · 5: 31 or 37",
-    "mistake": "Mixes up factors and multiples, or misses a factor pair."
+    "mistake": "Circles 70 in problem 3: mixes up factors and multiples."
    }
   },
   {
@@ -156,16 +156,16 @@
   },
   {
    "n": 18,
-   "say": "No fact means false.",
+   "say": "Look for a times table fact for each one.",
    "ask": "Which sentences are true?",
    "look_for": {
     "right": "True (3 × 9), False (32 ÷ 5 = 6 r 2), True (8 × 6)",
-    "mistake": "Says 5 is a factor of 32."
+    "mistake": "Circles True for 5 and 32: does not check for a remainder."
    }
   },
   {
    "n": 19,
-   "say": "2 × 3 × 7 is 42, so try 42 and its doubles.",
+   "say": "Multiply 2 × 3 × 7 first.",
    "ask": "Which 2-digit numbers work?",
    "look_for": {
     "right": "42 or 84",

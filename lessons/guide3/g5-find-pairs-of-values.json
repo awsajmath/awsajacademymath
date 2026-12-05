@@ -16,7 +16,7 @@
    "ask": "What is 12 × 12?",
    "look_for": {
     "right": "1: 144 · 2: 7,000 · 3: 2,000 · 4: 55°",
-    "mistake": "Writing 124 or 142."
+    "mistake": "Writes 124 for 1: does 10 × 12 = 120, then adds 2 × 2, not 2 × 12."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 7,350 to the nearest thousand?",
    "look_for": {
     "right": "1: 144 · 2: 7,000 · 3: 2,000 · 4: 55°",
-    "mistake": "Writing 8,000."
+    "mistake": "Writes 8,000: looks at the 5 tens, not the 3 hundreds."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "If a + 3 = 10, what is a?",
    "look_for": {
-    "right": "A: 6 · B: 7 · C: a) 3 × 4",
+    "right": "5: 6 · 6: 7 · 7: a) 3 × 4",
     "mistake": "Writing 13 by adding."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Which is a factor pair of 12?",
    "look_for": {
-    "right": "A: 6 · B: 7 · C: a) 3 × 4",
+    "right": "5: 6 · 6: 7 · 7: a) 3 × 4",
     "mistake": "Choosing 6 + 6, which is adding."
    }
   },
@@ -61,7 +61,7 @@
    "ask": "If a = 1, what is b?",
    "look_for": {
     "right": "5, 4, 3, 2, 1, 0",
-    "mistake": "Missing the pair with 0."
+    "mistake": "Misses a = 0, b = 5: starts at 1, not 0."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "Which pair makes 2a + b = 10?",
    "look_for": {
     "right": "b) 6 + 4 = 10",
-    "mistake": "Choosing a) by reading 2a as 2 + a."
+    "mistake": "Chooses d) by reading 2a as 2 + a: 2 + 1 + 7 = 10."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What pairs make a + b = 4?",
    "look_for": {
     "right": "1: 4, 3, 2, 1, 0 · 2: 12; 6; 4 (and 4 × 3, 6 × 2, 12 × 1) · 3: 7; 3 · 4: a), b) and d) · 5: True, False (9), True · 6: 5, 3, 1 (2 × 1 + 5 = 7; 2 × 2 + 3 = 7; 2 × 3 + 1 = 7)",
-    "mistake": "Leaving out 0 and 4."
+    "mistake": "Leaves out a = 0 and a = 4 in 1: does not start at 0 and go in order."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What pairs make a + b = 8?",
    "look_for": {
     "right": "1: 8, 7, 6, 5, 4, 3, 2, 1, 0 · 2: e.g. 1 × 24, 2 × 12, 3 × 8, 4 × 6",
-    "mistake": "Missing the pair 0 and 8."
+    "mistake": "Misses a = 0, b = 8 in 1: starts at 1, not 0."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "If a = 2, what is b?",
    "look_for": {
     "right": "12, 9, 6, 3, 0",
-    "mistake": "Reading 3a as 3 + a."
+    "mistake": "Writes b = 7 for a = 2: reads 3a as 3 + a."
    }
   },
   {

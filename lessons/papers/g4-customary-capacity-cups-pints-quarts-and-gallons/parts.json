@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g4-customary-capacity-cups-pints-quarts-and-gallons/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 15,

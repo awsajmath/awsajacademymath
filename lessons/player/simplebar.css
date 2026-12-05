@@ -1,0 +1,83 @@
+/* Simple toolbar (simplebar.js; Tim, 4 Dec, Simplify item 3): 7 big labeled buttons + More, over the old bar's room */
+html.sb #bar{visibility:hidden}
+html.sb #bar #mgFb{visibility:visible}
+html.sb #apbar{visibility:hidden}
+html.sb #apbar .ap-pop, html.sb #apbar [role=dialog]{visibility:visible}
+#sbar{--sb-bg:#1d1d1d;--sb-fg:#f3f3f3;--sb-btn:#2c2c2c;--sb-line:#4a4a4a;--sb-on:#1F5FA8;--sb-go:#1F5FA8;--sb-ans:#2E7D32;
+  position:fixed;left:0;right:0;bottom:0;height:var(--sb-h,64px);z-index:60;display:flex;align-items:center;justify-content:center;
+  background:var(--sb-bg);color:var(--sb-fg);font:600 17px 'Segoe UI',Andika,system-ui,sans-serif;padding:0 10px;box-sizing:border-box}
+html.aplus #sbar{--sb-bg:var(--c-panel,#fff);--sb-fg:var(--c-ink,#1b1b1f);--sb-btn:var(--c-panel,#fff);--sb-line:var(--c-line,#c9ccd3);border-top:1px solid var(--c-line,#d4d6dc);z-index:41}
+#sbar .sb-in{display:flex;align-items:center;gap:10px;max-width:100%}
+#sbar .sb-b{display:inline-flex;align-items:center;gap:8px;height:52px;min-width:52px;padding:0 18px;border-radius:12px;border:2px solid var(--sb-line);
+  background:var(--sb-btn);color:inherit;font:inherit;cursor:pointer;white-space:nowrap;touch-action:manipulation}
+#sbar .sb-b .lu{width:24px;height:24px;flex:none}
+#sbar .sb-b:hover{border-color:#8aa4c8}
+#sbar .sb-b.on{background:var(--sb-on);border-color:var(--sb-on);color:#fff}
+#sbar .sb-b.go{background:var(--sb-go);border-color:var(--sb-go);color:#fff}
+#sbar .sb-b.ans{background:var(--sb-ans);border-color:var(--sb-ans);color:#fff}
+#sbar .sb-b.ans.on{background:#1B5E20}
+#sbar .sb-b.off, #sbar .sb-b:disabled{opacity:.38;cursor:default}
+#sbar .sb-b.pinned{border-style:dashed}
+#sbar .sb-more{font-weight:700}
+#sbar .sb-more.on{background:var(--sb-fg);color:var(--sb-bg);border-color:var(--sb-fg)}
+#sbar .sb-count{min-width:64px;text-align:center;font-size:16px;line-height:1.15;display:flex;flex-direction:column;align-items:center}
+#sbar .sb-count b, #sbar .sb-count span{display:block;font-size:15px}
+#sbar .sb-count small, #sbar .sb-count i{font-size:12px;opacity:.8;font-style:normal}
+#sbar .sb-gap{width:14px}
+#sbar.tight .sb-b{padding:0 12px}
+#sbar.tight .sb-in{gap:6px}
+#sbar.tighter .sb-b.pinned .sb-w{display:none}
+/* More: one grouped menu above the More button */
+#sbMore{position:fixed;z-index:70;width:min(720px,calc(100vw - 16px));overflow:auto;background:#fff;color:#1b1b1f;border-radius:14px;
+  box-shadow:0 12px 40px rgba(0,0,0,.35);padding:12px 14px;font:16px 'Segoe UI',Andika,system-ui,sans-serif;box-sizing:border-box}
+#sbMore[hidden]{display:none}
+#sbMore .sb-g + .sb-g{margin-top:8px}
+#sbMore .sb-gh{font:700 13px/1 'Segoe UI',system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#5b6170;margin:2px 4px 6px}
+#sbMore .sb-gl{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+#sbMore .sb-mi[hidden]{display:none}
+#sbMore .sb-mi{display:flex;align-items:stretch;border:1px solid #e1e3e8;border-radius:10px;background:#f6f7f9;min-height:44px}
+#sbMore .sb-mb{flex:1;display:flex;align-items:center;gap:10px;padding:6px 10px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;border-radius:10px 0 0 10px}
+#sbMore .sb-mb .lu{width:22px;height:22px;flex:none}
+#sbMore .sb-mb:hover:not(:disabled){background:#e9eef7}
+#sbMore .sb-mb.on{background:#dfe9f8;color:#1F5FA8;font-weight:700}
+#sbMore .sb-mb:disabled{opacity:.4;cursor:default}
+#sbMore .sb-pin{width:42px;flex:none;border:0;border-left:1px solid #e1e3e8;background:none;color:#9aa0ab;cursor:pointer;border-radius:0 10px 10px 0;display:flex;align-items:center;justify-content:center}
+#sbMore .sb-pin .lu{width:18px;height:18px}
+#sbMore .sb-pin.on{color:#fff;background:#1F5FA8}
+#sbMore .sb-colors{grid-column:1 / -1;display:flex;align-items:center;gap:8px;padding:2px 6px 4px}
+#sbMore .sb-sw{width:36px;height:36px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px #aaa;cursor:pointer}
+#sbMore .sb-sw.on{box-shadow:0 0 0 3px #1F5FA8}
+#sbMore .sb-sep{width:1px;height:28px;background:#d4d6dc;margin:0 4px}
+#sbMore .sb-sz{width:40px;height:40px;border-radius:10px;border:1px solid #d4d6dc;background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+#sbMore .sb-sz i{display:block;border-radius:50%;background:#111}
+#sbMore .sb-sz.on{border:2px solid #1F5FA8;background:#eaf1fb}
+#sbMore .sb-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;padding-top:10px;border-top:1px solid #e1e3e8;color:#5b6170;font-size:14px}
+#sbMore .sb-foot .lu{width:16px;height:16px;vertical-align:-3px}
+#sbMore .sb-reset{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:10px;border:1px solid #c9ccd3;background:#fff;font:600 15px 'Segoe UI',system-ui,sans-serif;cursor:pointer;color:#1b1b1f}
+#sbMore .sb-reset .lu{width:18px;height:18px}
+@media (prefers-reduced-motion:no-preference){#sbMore{animation:sbIn .12s ease-out}@keyframes sbIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+/* A+ top bar (coordinator, 4 Dec): Back, the lesson title, Print. Answer, Extra, Full screen, No writing access, Lesson and
+   Settings are all in More (No writing access comes back up here when a teacher pins it) */
+html.sb.aplus #aphdr #apHdrAns, html.sb.aplus #aphdr #apHdrXp, html.sb.aplus #aphdr #apHdrFs, html.sb.aplus #aphdr #apLesson, html.sb.aplus #aphdr #apSetB{display:none!important}
+html.sb.aplus:not(.sb-pin-np) #aphdr #apNp{display:none!important}
+/* Slides | PDF (Tim, 5 Dec): a two-way switch, always on the bar */
+#sbar .sb-seg{display:inline-flex;align-items:stretch;height:52px;border:2px solid var(--sb-line);border-radius:12px;overflow:hidden;flex:none}
+#sbar .sb-seg button{display:inline-flex;align-items:center;gap:6px;padding:0 14px;border:0;background:var(--sb-btn);color:inherit;font:inherit;cursor:pointer}
+#sbar .sb-seg button + button{border-left:2px solid var(--sb-line)}
+#sbar .sb-seg button .lu{width:22px;height:22px}
+#sbar .sb-seg button.on{background:#FFC400;color:#1b1b1f}
+#sbar .sb-seg button:disabled{opacity:.38;cursor:default}
+#sbar.tight .sb-seg button{padding:0 10px}
+#sbar.tighter .sb-b[data-sb=fs] .sb-w, #sbar.tighter .sb-seg .lu{display:none}
+/* a tab opened by Full screen: one tap goes full screen */
+#sbFsGo{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;border:0;background:rgba(10,20,40,.78);color:#fff;font:600 20px Lexend,'Segoe UI',sans-serif;cursor:pointer}
+#sbFsGo .lu{width:72px;height:72px}
+#sbFsGo b{font-size:40px}
+#sbFsGo small{font-size:18px;opacity:.85}
+/* the buttons keep their size; a narrow screen first trims spacing, then the Full screen word and the switch icons */
+#sbar .sb-b{flex:none}
+#sbar.tight .sb-b{padding:0 10px;gap:6px}
+#sbar.tight .sb-in{gap:5px}
+#sbar.tight .sb-gap{width:6px}
+#sbar.tighter .sb-b[data-sb=fs]{padding:0 12px}
+#sbar.tighter{font-size:16px}

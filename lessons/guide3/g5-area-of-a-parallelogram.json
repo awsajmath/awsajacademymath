@@ -25,7 +25,7 @@
    "ask": "How many inches are in 3 feet?",
    "look_for": {
     "right": "1: 56 · 2: 36 · 3: 4,023 · 4: 4",
-    "mistake": "Writing 30 inches."
+    "mistake": "Writes 30 for 2: uses 10 inches in a foot, not 12."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the area of a 6 cm by 4 cm rectangle?",
    "look_for": {
-    "right": "A: 24 cm² · B: 36 · C: 4",
+    "right": "5: 24 cm² · 6: 36 · 7: 4",
     "mistake": "Adding the sides: 20 cm."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What times 6 makes 24?",
    "look_for": {
-    "right": "A: 24 cm² · B: 36 · C: 4",
+    "right": "5: 24 cm² · 6: 36 · 7: 4",
     "mistake": "Writing 18 (24 − 6)."
    }
   },
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Tiny used the slant side.",
+   "say": "Look at which length Tiny used for the height.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 6 cm is the slant side. Use the perpendicular height: 9 × 5 = 45 cm².",
@@ -178,7 +178,7 @@
    "ask": "Which flag is greater, and by how much?",
    "look_for": {
     "right": "Parallelogram: 8 × 5 = 40 cm². Square: 6 × 6 = 36 cm². The parallelogram flag is 4 cm² greater.",
-    "mistake": "Using 8 × 6 and the wrong height."
+    "mistake": "Writes 8 × 6 = 48 for the flag: uses the square's 6 cm as the height."
    }
   }
  ]

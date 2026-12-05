@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Equivalent capacities and volumes (liters and milliliters)",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Equivalent_capacities_and_volumes_litres_and_millilitres-exit-1",
+   "n": 1,
+   "prompt": "A bottle holds 350 mL. Find how many more mL make 1 L.",
+   "kind": "number",
+   "answer_line": "___ mL",
+   "read_aloud": "Say: \"A bottle holds 350 mL. Find how many more mL make 1 L.\"",
+   "ccss": "2.NBT.B.7, 3.MD.A.2",
+   "source_lesson": {
+    "title": "Equivalent capacities and volumes (liters and milliliters)",
+    "url": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/",
+    "problem": "Exit 1"
+   },
+   "answer": "650 mL",
+   "answer_full": "650 mL",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> mL</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we use a bond to 1,000.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Equivalent_capacities_and_volumes_litres_and_millilitres-exit-2",
+   "n": 2,
+   "prompt": "Circle all that make 1 L.",
+   "kind": "text",
+   "answer_line": "a) 300 mL + 700 mL b) 550 mL + 550 mL c) 100 mL + 900 mL",
+   "read_aloud": "Say: \"Circle all that make 1 L.\"",
+   "ccss": "2.NBT.B.7, 3.MD.A.2",
+   "source_lesson": {
+    "title": "Equivalent capacities and volumes (liters and milliliters)",
+    "url": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/",
+    "problem": "Exit 2"
+   },
+   "answer": "a) and c)",
+   "answer_full": "a) and c)",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) 300 mL + 700 mL</span><span class=\"ch\">b) 550 mL + 550 mL</span><span class=\"ch\">c) 100 mL + 900 mL</span></p>",
+   "teacher": {
+    "introduce": "In this problem we circle all that make 1 L.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

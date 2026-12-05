@@ -35,12 +35,12 @@ const shown = p => p.evaluate(() => document.body.innerText);
 
 (async () => {
   const b = await chromium.launch();
-  const ITEMS = formItems('lessons/tests/g5-algebra/items.json', 'standard', 'pre');
+  const ITEMS = formItems('lessons/tests/g5-operations-and-algebra/items.json', 'standard', 'pre');
   const N = ITEMS.length;
 
   for (const layout of ['aplus', 'classic']) {
     const L = `unit assessment, student view (${layout})`;
-    const p = await open(b, `lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre.pdf&layout=${layout}`);
+    const p = await open(b, `lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre.pdf&layout=${layout}`);
     ok(layout !== 'aplus' || await p.evaluate(() => document.documentElement.classList.contains('aplus')), `${L}: A+ layout is on`);
     const info = await p.evaluate(() => ({ slides: document.querySelectorAll('#stage section').length, q: document.querySelectorAll('#stage section[data-sec="Question"]').length,
       title: document.title, toc: ((window.AwsajNav || {}).toc || []).map(pt => pt.items.map(i => i.label)).flat() }));
@@ -74,7 +74,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
 
   { // key view (DESIGN_RULES 4b): Show steps one at a time (Next, Back, Start over, "Step k of n"); Show answer = the final answer only
     const L = 'unit assessment, key view';
-    const p = await open(b, 'lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre-key.pdf&layout=aplus');
+    const p = await open(b, 'lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre-key.pdf&layout=aplus');
     ok(await p.evaluate(() => window.AwsajPaper.key && document.querySelectorAll('#stage .pp-kp').length), `${L}: the key view has Show steps`);
     await p.keyboard.press('ArrowRight'); await p.waitForTimeout(200);
     for (const [i, it] of ITEMS.entries()) {
@@ -186,6 +186,91 @@ const shown = p => p.evaluate(() => document.body.innerText);
     await q.goto(BASE + C + '&print=sheet.html'); await q.waitForFunction(() => window.__report, null, { timeout: 10000 }).catch(() => { });
     const w = await q.evaluate(() => [...document.querySelectorAll('.page svg.aclock')].map(x => Math.round(x.getBoundingClientRect().width * 25.4 / 96)));
     ok(w.length === 2 && w.every(x => x >= 45), `print: clocks at 4.5 cm or more ${JSON.stringify(w)} mm`);
+    await ctx.close();
+  }
+  { // small grids, graphs and charts (Tim, 4 Dec, mockup C, question left): question and boxes left, drawing right at
+    // the card's height; x axis blue, y axis red; coordinate boxes blue (x across) and red (y up); labels big, not touching
+    const G = 'lessons/paper/?src=lessons/paper/samples/g5-grids-and-charts.json';
+    for (const key of [false, true]) {
+      const p = await open(b, G + (key ? '&view=key' : '') + '&layout=aplus');
+      await p.keyboard.press('ArrowRight'); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(700);
+      const r = await p.evaluate(() => { const S = document.querySelector('#stage section.on'), c = S.querySelector('.pp-card.pp-side'); if (!c) return null;
+        const f = c.querySelector('.pp-fig').getBoundingClientRect(), q = c.querySelector('.pp-ch').getBoundingClientRect(), a = c.querySelector('.pp-aline').getBoundingClientRect(), cr = c.getBoundingClientRect();
+        const ax = [...c.querySelectorAll('.pp-fig line')].map(l => l.getAttribute('stroke'));
+        const L = [...c.querySelectorAll('text.pp-axl')].filter(t => /^\d+$/.test(t.textContent.trim())).map(t => { const b = t.getBoundingClientRect(), k = 0.22 * b.height;      // the glyphs, not the line box
+          return { left: b.left, right: b.right, top: b.top + k, bottom: b.bottom - k, height: b.height }; });
+        const touch = L.some((x, i) => L.some((y, j) => j > i && x.left < y.right - 1 && y.left < x.right - 1 && x.top < y.bottom - 1 && y.top < x.bottom - 1));
+        const d = c.querySelector('.pp-box i'), dpx = parseFloat(getComputedStyle(d).fontSize) * document.getElementById('stage').getBoundingClientRect().width / 1600;
+        return { left: q.right <= f.left + 2 && a.right <= f.left + 2, tall: f.height > 0.7 * cr.height, blue: ax.includes('#1565C0'), red: ax.includes('#D32F2F'),
+          x: !!c.querySelector('.pp-x .pp-box') && /x across/.test(c.textContent), y: !!c.querySelector('.pp-y .pp-box') && /y up/.test(c.textContent),
+          oneLine: c.querySelector('.pp-x').getBoundingClientRect().top === c.querySelector('.pp-y').getBoundingClientRect().top, touch,
+          big: Math.min(...L.map(x => x.height)) >= 0.75 * dpx || key }; });
+      ok(r && r.left && r.tall && r.blue && r.red && r.x && r.y && r.oneLine && !r.touch && r.big, `grid card ${key ? 'key' : 'student'} slide: question left, grid right and tall, x blue / y red, boxes "x across" / "y up" on one line, labels big and apart ${JSON.stringify(r)}`);
+      if (!key) { await p.keyboard.press('ArrowRight'); await p.waitForTimeout(500);
+        ok(await p.evaluate(() => !!document.querySelector('#stage section.on .pp-card.pp-side')), 'a tally chart card is laid out question-left too'); }
+      ok(!p.errs.length, `grid card: no console errors ${JSON.stringify(p.errs.slice(0, 3))}`);
+      await p.context().close();
+    }
+    { // a long addition (both numbers 3 digits or more, Grade 2 up, not a quick fact): a column problem (Tim, 4 Dec)
+      const p = await open(b, G + '&view=key&layout=aplus');
+      for (let i = 0; i < 4; i++) await p.keyboard.press('ArrowRight'); await p.waitForTimeout(600);
+      for (let i = 0; i < 6; i++) await p.click('#stage section.on [data-step="next"]', { timeout: 800 }).catch(() => { });
+      const r = await p.evaluate(() => { const c = document.querySelector('#stage section.on .pp-column'); if (!c) return null;
+        const head = [...c.querySelectorAll('.pp-chead i')].map(x => x.textContent).join(' '), rows = [...c.querySelectorAll('.pp-crow:not(.pp-chead):not(.pp-cans)')].map(r => r.textContent.replace(/\s/g, ''));
+        const ans = [...c.querySelectorAll('.pp-cans .pp-box i')], cols = [...c.querySelectorAll('.pp-chead i')];
+        const lined = ans.every((a, i) => Math.abs((a.getBoundingClientRect().left + a.getBoundingClientRect().right) / 2 - (cols[i].getBoundingClientRect().left + cols[i].getBoundingClientRect().right) / 2) < 6);
+        return { head, rows, n: ans.length, key: ans.map(a => a.textContent).join(''), lined, prompt: c.closest('.pp-card').querySelector('.pp-pr').textContent }; });
+      ok(r && r.head === 'Th H T O' && r.rows.join('|') === '4527|+1386' && r.n === 4 && r.key === '5913' && r.lined && r.prompt === 'Add.',
+        `a long addition is a column problem: headings, the numbers in their columns, the answer spaces under the columns (key 5913) ${JSON.stringify(r)}`);
+      await p.context().close();
+    }
+    const ctx = await b.newContext({ viewport: { width: 1000, height: 1200 } }), q = await ctx.newPage();
+    await q.goto(BASE + G + '&print=sheet.html'); await q.waitForFunction(() => window.__report, null, { timeout: 10000 }).catch(() => { });
+    const pr = await q.evaluate(() => ({ side: document.querySelectorAll('.page .pp-card.pp-side').length, pages: document.querySelectorAll('.page').length,
+      xy: !!document.querySelector('.page .pp-x') && !!document.querySelector('.page .pp-y'), col: !!document.querySelector('.page .pp-column') }));
+    ok(pr.side === 2 && pr.pages <= 2 && pr.xy && pr.col, `grid card print: question-left cards, coordinate boxes, the column problem ${JSON.stringify(pr)}`);
+    await ctx.close();
+  }
+  { // the text step (Tim, 4 Dec): a paper that needs 2 pages at full text size fits one with its text a little smaller
+    const ctx = await b.newContext({ viewport: { width: 1000, height: 1300 } }), p = await ctx.newPage();
+    await p.goto(BASE + 'lessons/paper/?src=lessons/papers/g2-unit-fractions-of-a-set-of-objects/homework-support.json&print=sheet.html');
+    await p.waitForFunction(() => window.__done, null, { timeout: 15000 }).catch(() => { });
+    const r = await p.evaluate(() => ({ pages: document.querySelectorAll('.page').length, text: (window.__fit || [{}])[0].text, pt: parseFloat(getComputedStyle(document.querySelector('.pp-pr')).fontSize) * 72 / 96 }));
+    ok(r.pages === 1 && r.text < 1 && r.text >= 0.85 && r.pt >= 11, `text step: one page with the text at ${r.text} (${r.pt.toFixed(1)} pt) ${JSON.stringify(r)}`);
+    await ctx.close();
+  }
+  { // the fluency level switch (Tim, 4 Dec): Easier / Same / Harder change the fluency row only, one level a press,
+    // remembered (localStorage, per grade and class), Same back to the lesson's level; the print view follows
+    const U = 'lessons/paper/?src=lessons/paper/samples/g2-warmup-fluency.json';
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await ctx.newPage(), errs = [];
+    p.on('pageerror', e => errs.push(String(e)));
+    const read = () => p.evaluate(() => { const qs = [...document.querySelectorAll('#stage section[data-sec="Question"]')];
+      return { lv: +(document.querySelector('.pp-flu') || {}).dataset.level, row: qs.slice(0, 6).map(s => s.querySelector('.pp-pr').textContent).join('|'), rest: qs.slice(6).map(s => s.querySelector('.pp-pr').textContent).join('|') }; });
+    await p.goto(BASE + U + '&layout=aplus'); await p.waitForTimeout(2500); const a = await read();
+    await p.click('.pp-flu [data-flu="1"]'); await p.waitForTimeout(2500); await p.click('.pp-flu [data-flu="1"]'); await p.waitForTimeout(2500); const c = await read();
+    ok(c.lv === a.lv + 2 && c.row !== a.row && c.rest === a.rest, `fluency switch: Harder twice moves 2 levels and changes the fluency row only ${JSON.stringify([a.lv, c.lv])}`);
+    await p.click('.pp-flu [data-flu="0"]'); await p.waitForTimeout(2500); const d = await read();
+    ok(d.lv === a.lv && d.row === a.row, 'fluency switch: Same goes back to the lesson\'s level');
+    await p.click('.pp-flu [data-flu="-1"]'); await p.waitForTimeout(2500);
+    await p.goto(BASE + U + '&print=sheet.html'); await p.waitForFunction(() => window.__report, null, { timeout: 10000 }).catch(() => { });
+    const pr = await p.evaluate(() => ({ lv: +document.querySelector('.ptools .pp-flu').dataset.level, pages: document.querySelectorAll('.page').length, flu: !!document.querySelector('.page .pp-flu') }));
+    ok(pr.lv === a.lv - 1 && pr.pages === 1 && !pr.flu, `fluency switch: remembered in the print view (one level easier), the buttons not on the paper ${JSON.stringify(pr)}`);
+    // a landed paper (no paper.fluency): the grade's ladder lessons/papers/fluency/<grade>.json and its lessons map; the switch
+    // on each fluency-row slide too, staying on that slide; Support keeps the Support pool
+    const lad = await p.evaluate(B => fetch(B + 'lessons/papers/fluency/G2.json').then(r => r.ok ? r.json() : null).catch(() => null), BASE);
+    if (lad) {
+      await p.evaluate(() => localStorage.clear());
+      await p.goto(BASE + 'lessons/paper/?src=lessons/papers/g2-compare-numbers-to-1000/warmup-support.json&back=lessons/g2-compare-numbers-to-1000/'); await p.waitForTimeout(2500);
+      const s0 = await p.evaluate(() => ({ lv: +document.querySelector('.pp-flu').dataset.level, n: document.querySelectorAll('#stage .pp-flu-s').length }));
+      await p.keyboard.press('ArrowRight'); await p.waitForTimeout(600);
+      await p.click('#stage section.on .pp-flu-s [data-flu="1"]'); await p.waitForTimeout(2500);
+      const s1 = await p.evaluate(() => ({ lv: +document.querySelector('.pp-flu').dataset.level, sec: document.querySelector('#stage section.on').dataset.sec, q1: document.querySelector('#stage section[data-sec="Question"] .pp-pr').textContent }));
+      const pool = lad.levels[s0.lv].items_support.map(it => it.prompt);
+      ok(s0.lv === lad.lessons['g2-compare-numbers-to-1000'] && s0.n === 4 && s1.lv === s0.lv + 1 && s1.sec === 'Question' && pool.includes(s1.q1),
+        `fluency switch on a landed paper: the ladder's level, on each fluency slide, stays on the slide, Support pool ${JSON.stringify([s0, s1])}`);
+      await p.click('#stage section.on .pp-flu-s [data-flu="0"]'); await p.waitForTimeout(2000);
+    } else console.log('  (no lessons/papers/fluency/G2.json here yet: landed-paper fluency check skipped)');
+    ok(!errs.length, `fluency switch: no errors ${JSON.stringify(errs.slice(0, 3))}`);
     await ctx.close();
   }
   { // homework (Tim, 4 Dec, decision 7): the answers upside down in a strip at the bottom of the student paper, not on the key

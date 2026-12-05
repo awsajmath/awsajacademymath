@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 30% as a decimal?",
    "look_for": {
-    "right": "A: 0.3 · B: 20/100 · C: 30%",
+    "right": "5: 0.3 · 6: 20/100 · 7: 30%",
     "mistake": "Writes 0.03: puts the 3 in the hundredths."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 30% as a decimal?",
    "look_for": {
-    "right": "A: 0.3 · B: 20/100 · C: 30%",
+    "right": "5: 0.3 · 6: 20/100 · 7: 30%",
     "mistake": "Writes 0.03: puts the 3 in the hundredths."
    }
   },
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "The denominator is times 20, so the numerator is times 20 too.",
+   "say": "We multiply the denominator by 20, so we multiply the numerator by 20 too.",
    "ask": "What is 3/5 as a percentage?",
    "look_for": {
     "right": "60/100 = 0.6 = 60%.",
@@ -88,7 +88,7 @@
    "ask": "Which is larger, 1/5 or 25%?",
    "look_for": {
     "right": "1/5 = 20%. 25% is larger, because 25% is more than 20%.",
-    "mistake": "Compares 5 and 25 only, without changing the form."
+    "mistake": "Says they are equal: mixes up 1/5 with 1/4, which is 25%."
    }
   },
   {
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Make it out of 100 first.",
-   "ask": "What is 1/4 as a decimal?",
+   "ask": "Is Tiny right that 1/4 = 0.4?",
    "look_for": {
     "right": "No. 1/4 = 25/100 = 0.25. 0.4 is 4 tenths, which is 2/5.",
     "mistake": "Agrees with Tiny: writes 0.4."

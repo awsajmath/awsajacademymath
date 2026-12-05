@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "30 is how many times the size of 5?",
    "look_for": {
-    "right": "A: 6 · B: ÷ 4 · C: 16 (+ 4)",
+    "right": "5: 6 · 6: ÷ 4 · 7: 16 (+ 4)",
     "mistake": "Choosing 25 (30 − 5)."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is the inverse of × 4?",
    "look_for": {
-    "right": "A: 6 · B: ÷ 4 · C: 16 (+ 4)",
+    "right": "5: 6 · 6: ÷ 4 · 7: 16 (+ 4)",
     "mistake": "Saying − 4."
    }
   },
@@ -61,7 +61,7 @@
    "ask": "8 is how many more than 2?",
    "look_for": {
     "right": "6",
-    "mistake": "Saying 4."
+    "mistake": "Says 4: links 2 and 8 by multiplying (2 × 4 = 8), not adding."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Tiny added the two numbers, not the step.",
+   "say": "Tiny says the next number after 4, 12 is 16.",
    "ask": "Do you agree with Tiny?",
    "look_for": {
     "right": "Disagree. + 8 gives 20; × 3 gives 36.",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Every top number is 3 times the bottom number.",
+   "say": "Each bottom number is 3 times the top number above it.",
    "ask": "What is 6 × 3?",
    "look_for": {
     "right": "12, 18, 24",
@@ -133,7 +133,7 @@
    "ask": "20 is how many times the size of 4?",
    "look_for": {
     "right": "1: + 10 and − 10 · 2: × 3 and ÷ 3 · 3: 15, 20 and 20, 40 · 4: True. False (20 is 16 more than 4; 5 times the size).",
-    "mistake": "Saying 16 times."
+    "mistake": "Says 16 times: finds the difference 20 − 4, not the times link."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "B has 4 bars of 3, and A has 1.",
+   "say": "Count how many copies of A fit in B.",
    "ask": "How many times the size of A is B?",
    "look_for": {
     "right": "4",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Every top number is 4 times the bottom number.",
+   "say": "Each bottom number is 4 times the top number above it.",
    "ask": "What is 12 × 4?",
    "look_for": {
     "right": "24, 36, 48",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "6 × 4 = 24.",
+   "say": "Check each sentence about 6 and 24 with a calculation.",
    "ask": "Which sentence is true?",
    "look_for": {
     "right": "a)",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Both rules can make a pattern.",
+   "say": "Mo and Amir each find a next number for 2, 6.",
    "ask": "Who is right, Mo or Amir?",
    "look_for": {
     "right": "Both. Mo adds 4. Amir multiplies by 3.",

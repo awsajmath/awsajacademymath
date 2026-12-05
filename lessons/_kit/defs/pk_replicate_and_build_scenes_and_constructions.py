@@ -100,8 +100,11 @@ L = dict(
              a="the cat (it is on the bench, then under the bench)"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Show the same scene with toys. 2. Explain where the cat is.", svg=scene([("cat", 178, 165, 60), ("tree", 120, 195, 160), ("house", 290, 190, 120)], 420, 240), work="",
-             a="copies the scene: the cat behind the tree, the house next to the tree; says “The cat is behind the tree.”"),
+        # picture fixes (4 Dec): one paper task to circle; the toy build and "where is the cat?" stay in the teacher note
+        dict(wide=True, prompt="Circle the cat behind the tree.",
+             svg=side(F(scene([("tree", 120, 195, 160), ("cat", 126, 200, 60), ("house", 290, 190, 120)], 420, 240)),
+                      F(scene([("cat", 178, 165, 60), ("tree", 120, 195, 160), ("house", 290, 190, 120)], 420, 240)), gap=40), work="",
+             a="the second picture (the cat is behind the tree). Then with toys: copies the scene and says “The cat is behind the tree.”"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -127,7 +130,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Places things randomly:</b> build one thing at a time from the model; keep the model on show.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Check every child's first ★ problem within 2 minutes. Real toys and cubes on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: copy one thing in the same place and say where it is. Leave the spot the difference (★★★) until copying is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, with real toys)</h4><ul><li>Child copies the scene: a tree, a cat behind the tree, a house next to it.</li><li>Child says: “The cat is behind the tree.”</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, with real toys)</h4><ul><li>On paper: circle the cat behind the tree (the second picture).</li><li>Then with real toys: the child copies the scene (a tree, a cat behind the tree, a house next to it) and says: “The cat is behind the tree.”</li></ul>
 <h4>Show call</h4><p>Show two built scenes. “What is the same? What is different?” Praise a position word used well.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“The ___ is ___ the ___.” “It is the same because ___.” “It is different because ___.”</p><h4>Support</h4><p>A photo of the model scene to copy from; real cubes before coloring.</p>
@@ -214,7 +217,7 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we copy the scene with toys. We say where the cat is.",
-        steps=["Look at the scene.", "Put the tree, the house and the cat in the same places.", "Say: “The cat is behind the tree.”"],
+        steps=["Look at both pictures.", "Find the cat behind the tree: we see only part of it.", "Circle it.", "Then with toys: copy the scene and say “The cat is behind the tree.”"],
         tools=[{"k": "position", "obj": "teddy"}, {"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "pink"}, {"kind": "car", "n": 1, "color": "blue"}, {"kind": "leaf", "n": 1, "color": "green"}]}], point="Copy the positions and say one position word.",
         reveals="Copies the places, not just the toys, and says “behind”. Note who needs the model next to them.",
         ell="Frame: “The ___ is behind the ___.”", tier2="Allow the child to copy one toy at a time.",
@@ -386,6 +389,6 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to what is different.', correct_when='Points to the cat (it is on the bench, then under the bench)', tool={'k': 'position', 'obj': 'teddy'}),
     ],
     "exit": [
-        dict(mode='say', prompt='Tell me where the cat is.', frame='The cat is ___ the tree.', correct_when='Says it (or points while the adult says it): copies the scene: the cat behind the tree, the house next to the tree; says “The cat is ...', tool={'k': 'position', 'obj': 'teddy'}),
+        dict(mode='point', prompt='Point to the cat behind the tree.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the second picture (the cat is behind the tree), then says “The cat is behind the tree.”', tool={'k': 'position', 'obj': 'teddy'}),
     ],
 })

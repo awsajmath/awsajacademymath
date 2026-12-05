@@ -391,11 +391,14 @@ def turn(start="up", amount=0.25, cw=True, s=200, show_end=True, label=True):
     R = s * 0.44
     b = f'<circle cx="{c}" cy="{c}" r="{s*0.48}" fill="white" stroke="{GREY}" stroke-width="2" data-cell="0"/>'
     b += f'<circle cx="{c}" cy="{c}" r="6" fill="{INK}" data-cell="0"/>'
-    # arc from a0 to a1 just outside the arrows
-    steps = max(8, int(abs(a1 - a0) / 6))
+    ae = a1                          # the arc stops one head length early, so the arrow TIP lands on the end (picture audit
+    if amount != 1:                  # G1: a half turn's head reached about 7 o'clock)
+        ae = a1 - math.degrees(16 / R) * (1 if cw else -1)
+    # arc from a0 to ae just outside the arrows
+    steps = max(8, int(abs(ae - a0) / 6))
     pts = []
     for i in range(steps + 1):
-        t = math.radians(a0 + (a1 - a0) * i / steps - (2 if amount == 1 else 0) * i / steps)
+        t = math.radians(a0 + (ae - a0) * i / steps - (2 if amount == 1 else 0) * i / steps)
         pts.append((c + R * math.sin(t), c - R * math.cos(t)))
     if amount == 1:
         pts = pts[:-2]

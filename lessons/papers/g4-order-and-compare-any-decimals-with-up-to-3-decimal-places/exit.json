@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Order and compare any decimals with up to 3 decimal places",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places-exit-1",
+   "n": 1,
+   "prompt": "Write >, < or =.",
+   "kind": "text",
+   "answer_line": "2.7 ___ 2.55\n46.30 ___ 46.3",
+   "read_aloud": "Say: \"Write >, < or =.\"",
+   "ccss": "4.NF.C.7, 5.NBT.A.3",
+   "source_lesson": {
+    "title": "Order and compare any decimals with up to 3 decimal places",
+    "url": "lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/",
+    "problem": "Exit 1"
+   },
+   "answer": ">. =.",
+   "answer_full": ">. =.",
+   "work": "<p class=\"frame\">2.7 <span class=\"box\"></span> 2.55</p><p class=\"frame\">46.30 <span class=\"box\"></span> 46.3</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 2 pairs.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a chart."
+   }
+  },
+  {
+   "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places-exit-2",
+   "n": 2,
+   "prompt": "Order from smallest to greatest: 0.45, 0.654, 0.546, 0.405",
+   "kind": "text",
+   "answer_line": "___ , ___ , ___ , ___",
+   "read_aloud": "Say: \"Order from smallest to greatest: 0.45, 0.654, 0.546, 0.405\"",
+   "ccss": "4.NF.C.7, 5.NBT.A.3",
+   "source_lesson": {
+    "title": "Order and compare any decimals with up to 3 decimal places",
+    "url": "lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/",
+    "problem": "Exit 2"
+   },
+   "answer": "0.405, 0.45, 0.546, 0.654",
+   "answer_full": "0.405, 0.45, 0.546, 0.654",
+   "work": "<p class=\"big\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order 4 decimals.",
+    "ell": "Read it aloud. Point to the boxes.",
+    "tier2": "Allow a chart."
+   }
+  }
+ ]
+}

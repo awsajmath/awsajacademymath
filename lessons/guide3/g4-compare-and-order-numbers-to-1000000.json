@@ -31,18 +31,18 @@
   {
    "n": 4,
    "say": "Answer the 3 checks on your own.",
-   "ask": "What is the missing number in 1,003 ___ 978?",
+   "ask": "Which sign goes between 1,003 and 978?",
    "look_for": {
-    "right": "A: > · B: 40,000 · C: 15,120",
+    "right": "5: > · 6: 40,000 · 7: 15,120",
     "mistake": "Writes <: thinks 978 is greater because 9 is greater than 1."
    }
   },
   {
    "n": 5,
    "say": "Tick each answer you got right.",
-   "ask": "What is the missing number in 1,003 ___ 978?",
+   "ask": "Which sign goes between 1,003 and 978?",
    "look_for": {
-    "right": "A: > · B: 40,000 · C: 15,120",
+    "right": "5: > · 6: 40,000 · 7: 15,120",
     "mistake": "Writes <: thinks 978 is greater because 9 is greater than 1."
    }
   },
@@ -88,7 +88,7 @@
    "ask": "Which sign goes between 477,380 and 477,308?",
    "look_for": {
     "right": ">",
-    "mistake": "Writes =: sees the same digits and stops."
+    "mistake": "Writes <: looks at the ones, 0 and 8, not the tens."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: > · 2: >; < · 3: >; =",
-    "mistake": "Compares the ones digits first, or turns the sign round."
+    "mistake": "1: Writes <: compares the thousands, 5 and 6, not the ten thousands."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: > · 2: >; < · 3: >; =",
-    "mistake": "Compares the ones digits first, or turns the sign round."
+    "mistake": "1: Writes <: compares the thousands, 5 and 6, not the ten thousands."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is the order from smallest to greatest?",
    "look_for": {
     "right": "7,069, 7,096, 7,906, 7,960",
-    "mistake": "Mixes up 7,096 and 7,069."
+    "mistake": "Puts 7,096 before 7,069: compares the ones, 6 and 9, first."
    }
   },
   {

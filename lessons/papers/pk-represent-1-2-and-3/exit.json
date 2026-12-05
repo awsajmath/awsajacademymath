@@ -1,0 +1,45 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Represent 1, 2 and 3",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Represent_1_2_and_3-exit-1",
+   "n": 1,
+   "prompt": "Put 3 counters on the five frame.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Put 3 counters on the five frame.\" Point to the picture.",
+   "ccss": "K.CC.A.3, K.CC.B.5",
+   "source_lesson": {
+    "title": "Represent 1, 2 and 3",
+    "url": "lessons/pk-represent-1-2-and-3/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 counters; touch-counts: “There are 3 in all.”",
+   "answer_full": "3 counters; touch-counts: “There are 3 in all.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 108\" width=\"508\" height=\"108\"><rect x=\"4\" y=\"4\" width=\"100\" height=\"100\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"104\" y=\"4\" width=\"100\" height=\"100\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"204\" y=\"4\" width=\"100\" height=\"100\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"304\" y=\"4\" width=\"100\" height=\"100\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"404\" y=\"4\" width=\"100\" height=\"100\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/></svg>",
+   "teacher": {
+    "introduce": "Put 3 counters on the five frame.",
+    "say": "“Show me 3. Count them for me.”",
+    "ell": "Frame: “There are 3 in all.”",
+    "tier2": "Allow real counters."
+   }
+  }
+ ]
+}

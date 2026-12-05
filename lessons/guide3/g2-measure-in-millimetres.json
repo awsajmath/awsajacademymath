@@ -1,203 +1,28 @@
-{
- "slug": "g2-measure-in-millimetres",
+{"slug": "g2-measure-in-millimetres",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we measure and draw lines in millimeters.",
-   "ask": "How many mm are in 1 cm?",
-   "look_for": {
-    "right": "10 mm",
-    "mistake": "Calling each small mark 1 cm."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 36 + 47?",
-   "look_for": {
-    "right": "1: 55 · 2: 20 · 3: 6 · 4: 83",
-    "mistake": "Writing 713 or 73."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "How many sides does a hexagon have?",
-   "look_for": {
-    "right": "1: 55 · 2: 20 · 3: 6 · 4: 83",
-    "mistake": "Counting a side twice."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How long is the line?",
-   "look_for": {
-    "right": "A: 9 cm · B: 15 cm · C: 70",
-    "mistake": "Reading 10: the last number."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What comes after 60 when we count in 10s?",
-   "look_for": {
-    "right": "A: 9 cm · B: 15 cm · C: 70",
-    "mistake": "Writing 61."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Count the 10s of mm, then count on the 1s.",
-   "ask": "How many small intervals are in 1 cm?",
-   "look_for": {
-    "right": "10",
-    "mistake": "Calling each small mark 1 cm."
-   }
-  },
-  {
-   "n": 7,
-   "say": "4 cm is 40 mm.",
-   "ask": "How long is the green line in mm?",
-   "look_for": {
-    "right": "40 mm",
-    "mistake": "Writing 4."
-   }
-  },
-  {
-   "n": 8,
-   "say": "60 mm, then 4 more.",
-   "ask": "How long is the blue line in mm?",
-   "look_for": {
-    "right": "64 mm (60 mm and 4 more)",
-    "mistake": "Writing 6 or 6.4."
-   }
-  },
-  {
-   "n": 9,
-   "say": "1 cm is 10 mm, then 5 more.",
-   "ask": "What length does arrow A point to?",
-   "look_for": {
-    "right": "15 mm",
-    "mistake": "Writing 1 cm 5 or 1.5."
-   }
-  },
-  {
-   "n": 10,
-   "say": "50 mm, then 5 more.",
-   "ask": "How long is the crayon in mm?",
-   "look_for": {
-    "right": "55 mm",
-    "mistake": "Writing 60."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Count the 10s, then count on the small marks.",
-   "ask": "What do arrows B and C point to?",
-   "look_for": {
-    "right": "B = 4 mm · C = 19 mm",
-    "mistake": "Writing 21 for C."
-   }
-  },
-  {
-   "n": 12,
-   "say": "The line starts at 10 mm, not 0.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No. It starts at 10 mm, not 0. It is 52 mm long.",
-    "mistake": "Agreeing with Tiny."
-   }
-  },
-  {
-   "n": 13,
-   "say": "6 cm, then 8 small marks.",
-   "ask": "How long is your line in mm?",
-   "look_for": {
-    "right": "a line from 0 to 68 mm (6 cm and 8 small marks)",
-    "mistake": "Stopping at 8 cm."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "How long is the red line in mm?",
-   "look_for": {
-    "right": "1: 30 mm · 2: 50 mm · 3: 46 mm (40 mm and 6 more) · 4: 90 mm (9 tens of mm)",
-    "mistake": "Writing 3 for 30 mm."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "How many mm is 9 cm?",
-   "look_for": {
-    "right": "1: 30 mm · 2: 50 mm · 3: 46 mm (40 mm and 6 more) · 4: 90 mm (9 tens of mm)",
-    "mistake": "Writing 9 mm."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "How many mm are in 1 cm?",
-   "look_for": {
-    "right": "1: 10 mm · 2: 75 mm",
-    "mistake": "Writing 100 mm in 1 cm."
-   }
-  },
-  {
-   "n": 17,
-   "say": "The line starts at 10 mm, not 0.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No. It starts at 10 mm, not 0. It is 52 mm long.",
-    "mistake": "Agreeing with Tiny."
-   }
-  },
-  {
-   "n": 18,
-   "say": "6 cm, then 8 small marks.",
-   "ask": "How long is your line in mm?",
-   "look_for": {
-    "right": "a line from 0 to 68 mm (6 cm and 8 small marks)",
-    "mistake": "Stopping at 8 cm."
-   }
-  },
-  {
-   "n": 19,
-   "say": "1 cm is 10 mm.",
-   "ask": "Which is longer, 1 mm or 1 cm?",
-   "look_for": {
-    "right": "1 cm",
-    "mistake": "Circling 1 mm."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Count the 10s, then count on the small marks.",
-   "ask": "What do arrows A and B point to?",
-   "look_for": {
-    "right": "A = 8 mm · B = 13 mm",
-    "mistake": "Writing 12 for A: counting back from 20."
-   }
-  },
-  {
-   "n": 21,
-   "say": "3 cm, then 9 small marks.",
-   "ask": "How long is your line in mm?",
-   "look_for": {
-    "right": "a line from 0 to 39 mm",
-    "mistake": "Drawing a line 3 cm or 9 cm long."
-   }
-  },
-  {
-   "n": 22,
-   "say": "4 cm is 40 mm.",
-   "ask": "Which line is longer?",
-   "look_for": {
-    "right": "They are the same (4 cm = 40 mm)",
-    "mistake": "Circling A because 40 is bigger than 4."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we measure and draw lines in millimeters.", "ask": "How many mm are in 1 cm?", "look_for": {"right": "10 mm", "mistake": "Says 100 mm: mixes up mm in a cm with cm in a meter."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 36 + 47?", "look_for": {"right": "1: 55 · 2: 20 · 3: 6 · 4: 83", "mistake": "Writes 73 for box 4: does not regroup the 13 ones."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many sides does a hexagon have?", "look_for": {"right": "1: 55 · 2: 20 · 3: 6 · 4: 83", "mistake": "Says 7: counts the first side again at the end."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How long is the line?", "look_for": {"right": "5: 9 cm · 6: 15 cm · 7: 70", "mistake": "5: writes 10: reads the last number on the ruler, not the line's end."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What comes after 60 when we count in 10s?", "look_for": {"right": "5: 9 cm · 6: 15 cm · 7: 70", "mistake": "Writes 61 for 7: counts on in 1s, not 10s."}},
+  {"n": 6, "say": "Count the 10s of mm, then count on the 1s.", "ask": "How many small intervals are in 1 cm?", "look_for": {"right": "10", "mistake": "Calling each small mark 1 cm."}},
+  {"n": 7, "say": "Each cm is 10 mm, so I count in 10s.", "ask": "How long is the green line in mm?", "look_for": {"right": "40 mm", "mistake": "Writes 4: reads the cm number, not the mm."}},
+  {"n": 8, "say": "I count the 10s of mm, then the small marks.", "ask": "How long is the blue line in mm?", "look_for": {"right": "64 mm (60 mm and 4 more)", "mistake": "Writes 6: reads the cm number and skips the 4 small mm."}},
+  {"n": 9, "say": "I count to the 10 mark, then count the small marks.", "ask": "What length does arrow A point to?", "look_for": {"right": "15 mm", "mistake": "Writing 1 cm 5 or 1.5."}},
+  {"n": 10, "say": "Find the last 10 mark, then count the small marks.", "ask": "How long is the crayon in mm?", "look_for": {"right": "55 mm", "mistake": "Writes 60: reads the next 10 mark, not the crayon's end."}},
+  {"n": 11, "say": "Count the 10s, then count on the small marks.", "ask": "What do arrows B and C point to?", "look_for": {"right": "B = 4 mm · C = 19 mm", "mistake": "Writes 21 for C: counts one mark past 20, not one back."}},
+  {"n": 12, "say": "Look at where the line starts on the ruler.", "ask": "Is Tiny right?", "look_for": {"right": "No. It starts at 10 mm, not 0. It is 52 mm long.", "mistake": "Says yes: reads the end, 62, and forgets the line starts at 10."}},
+  {"n": 13, "say": "6 cm, then 8 small marks.", "ask": "How long is your line in mm?", "look_for": {"right": "a line from 0 to 68 mm (6 cm and 8 small marks)", "mistake": "Stopping at 8 cm."}},
+  {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "How long is the red line in mm?", "look_for": {"right": "30 mm", "mistake": "writes 3: reads the cm number, not the mm."}},
+  {"n": 15, "say": "Each cm is 10 mm, so count in 10s.", "ask": "How long is the pencil in mm?", "look_for": {"right": "50 mm", "mistake": "Writes 5: gives the cm, not the mm."}},
+  {"n": 16, "say": "Count the cm in 10s, then add the small marks.", "ask": "How long is the orange line in mm?", "look_for": {"right": "46 mm (40 mm and 6 more)", "mistake": "Writes 40: forgets the 6 small marks."}},
+  {"n": 17, "say": "Each cm is 10 mm, so 9 cm is 9 tens of mm.", "ask": "How many mm is 9 cm?", "look_for": {"right": "90 mm (9 tens of mm)", "mistake": "Writes 9 mm: forgets 1 cm is 10 mm."}},
+  {"n": 18, "say": "Let's check your You Do answers.", "ask": "How many mm is 9 cm?", "look_for": {"right": "1: 30 mm · 2: 50 mm · 3: 46 mm (40 mm and 6 more) · 4: 90 mm (9 tens of mm)", "mistake": "4: writes 9 mm: forgets 1 cm is 10 mm."}},
+  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "How many mm are in 1 cm?", "look_for": {"right": "1: 10 mm · 2: 75 mm", "mistake": "Writing 100 mm in 1 cm."}},
+  {"n": 20, "say": "Look at where the line starts on the ruler.", "ask": "Is Tiny right?", "look_for": {"right": "No. It starts at 10 mm, not 0. It is 52 mm long.", "mistake": "Says yes: reads the end, 62, and forgets the line starts at 10."}},
+  {"n": 21, "say": "6 cm, then 8 small marks.", "ask": "How long is your line in mm?", "look_for": {"right": "a line from 0 to 68 mm (6 cm and 8 small marks)", "mistake": "Stopping at 8 cm."}},
+  {"n": 22, "say": "Look at the small marks and the cm marks on a ruler.", "ask": "Which is longer, 1 mm or 1 cm?", "look_for": {"right": "1 cm", "mistake": "Circles 1 mm: mixes up mm and cm."}},
+  {"n": 23, "say": "Count the 10s, then count on the small marks.", "ask": "What do arrows A and B point to?", "look_for": {"right": "A = 8 mm · B = 13 mm", "mistake": "Writing 12 for A: counting back from 20."}},
+  {"n": 24, "say": "3 cm, then 9 small marks.", "ask": "How long is your line in mm?", "look_for": {"right": "a line from 0 to 39 mm", "mistake": "Drawing a line 3 cm or 9 cm long."}},
+  {"n": 25, "say": "Change 4 cm to mm, then compare.", "ask": "Which line is longer?", "look_for": {"right": "They are the same (4 cm = 40 mm)", "mistake": "Circling A because 40 is bigger than 4."}}
+ ]}

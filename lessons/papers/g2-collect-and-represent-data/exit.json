@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Collect and represent data",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Collect_and_represent_data-exit-1",
+   "n": 1,
+   "prompt": "Show 13 with tally marks.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Show 13 with tally marks.\" Point to the picture.",
+   "ccss": "2.MD.D.10",
+   "source_lesson": {
+    "title": "Collect and represent data",
+    "url": "lessons/g2-collect-and-represent-data/",
+    "problem": "Exit 1"
+   },
+   "answer": "2 groups of 5 and 3 more",
+   "answer_full": "2 groups of 5 and 3 more",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 484 164\" width=\"484\" height=\"164\"><rect x=\"2\" y=\"2\" width=\"360\" height=\"80\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"182.0\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">Tally</text><rect x=\"362\" y=\"2\" width=\"120\" height=\"80\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"422.0\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">Total</text><rect x=\"2\" y=\"82\" width=\"360\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"8\" y=\"88\" width=\"348\" height=\"68\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" data-cell=\"1\"/><rect x=\"362\" y=\"82\" width=\"120\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"422.0\" y=\"132.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">13</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we show 13 in tally marks.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Collect_and_represent_data-exit-2",
+   "n": 2,
+   "prompt": "In a picture graph, 1 circle = 1 child. How many circles show 5 children?",
+   "kind": "number",
+   "answer_line": "___ circles",
+   "read_aloud": "Say: \"In a picture graph, 1 circle = 1 child. How many circles show 5 children?\"",
+   "ccss": "2.MD.D.10",
+   "source_lesson": {
+    "title": "Collect and represent data",
+    "url": "lessons/g2-collect-and-represent-data/",
+    "problem": "Exit 2"
+   },
+   "answer": "5",
+   "answer_full": "5",
+   "work": "<p class=\"big\"><span class=\"box sm\"></span> circles</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we use the key.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

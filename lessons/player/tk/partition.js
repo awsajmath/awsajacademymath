@@ -6,13 +6,16 @@
    rectangles. With no shape and no parts (only a label): halves, an unequal one beside an equal one. free: true lines never snap.
    Equal parts are exact: strips, grids, corner-to-corner cuts, sectors, and fans from the centre of a regular shape (or the
    inside centre of a triangle) at equal steps round the edge all give parts of exactly the same area.
-   Gestures: drag a cut line (it snaps to equal parts unless free cut is on); drag across parts to shade; tap a part -> bubble
-   (shade, colour, cut it another way, make the parts equal); tap a cut line -> bubble; tap "Equal?" under a shape to check it. */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a part = shade it (again: rub it out); tap Equal? under a
+   shape = check it (again: hide the check); tap a cut line = pick its shape; drag a cut line (it snaps to equal parts unless
+   free cut is on); drag across parts to shade them. Under the picture: Shaded (a "?" to show), Parts − / +, Make the
+   parts equal (the picked shape, when they are not). Behind the gear: Cut it another way, Snap | Free cut, Fraction
+   labels Off | On, Rub out the shading. Show steps: count the parts, check each shape, then the shaded fraction. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PC = window.AwsajPC; if (!TK || !W1 || !W2 || !PC) return;
   const { clamp, int, NS, P2S, R2S, HELPBTN, size, fracHTML, esc } = TK.util;
-  const BW = 460, CY = 200, BY = 410, MAXN = 12, SNAP = 0.03;
+  const CY = 186, MAXN = 12, SNAP = 0.03;
   const PAT = [0.55, 1.45, 0.8, 1.2, 0.65, 1.35, 0.9, 1.1, 0.7, 1.3, 0.95, 1.05];
   const REG = { pentagon: 5, hexagon: 6, octagon: 8 };
   const shapeOf = v => { const t = String(v || '').toLowerCase(); return /circ|pizza|cake|round/.test(t) ? 'circle' : /squ/.test(t) ? 'square' : /tri/.test(t) ? 'triangle' : /pent/.test(t) ? 'pentagon' : /hex/.test(t) ? 'hexagon' : /oct/.test(t) ? 'octagon' : 'rectangle'; };
@@ -33,6 +36,12 @@
     if (sh === 'triangle') { const [A, B, C] = pts, a = Math.hypot(B[0] - C[0], B[1] - C[1]), b = Math.hypot(A[0] - C[0], A[1] - C[1]), cc = Math.hypot(A[0] - B[0], A[1] - B[1]); c = [(a * A[0] + b * B[0] + cc * C[0]) / (a + b + cc), (a * A[1] + b * B[1] + cc * C[1]) / (a + b + cc)]; }
     const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
     return { sh, pts, cum, at, c, x0: Math.min(...xs), y0: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) };
+  }
+  /* each shape's box: as wide as the shape (or its Equal? check), the check close under it, the view tight round them (no
+     wide empty margins: the shape draws as big as the room allows) */
+  function box(s) {
+    const g = geo(s.sh, 0), bw = Math.max(g.w, 290) + 10, by = g.y0 + g.h + 48;
+    return { bw, by, bar: Math.min(360, g.w), y0: g.y0 - 6, H: by + 86 + 4 - (g.y0 - 6) };
   }
   // the ways to cut a shape into n equal parts
   function ways(sh, n, cut) {
@@ -88,32 +97,64 @@
       const P = [];
       if (uq) P.push({ w: W[0].t === 'f' && W[0].d ? 1 : 0, uq: true });
       for (let i = 0; i < nw && P.length < 3; i++) P.push({ w: i, uq: false });
-      const s = { sh, n, cut, P, free: cfg.free === true, lab: false, cur: 0, rev: {} };
+      const s = { sh, n, cut, P, free: cfg.free === true, lab: false, cur: 0, rev: cfg.hideParts ? {} : { n: true } };
       P.forEach((p, i) => { const g = geo(sh, this.cx(s, i)); p.c = cutsFor(g, W[p.w], n, p.uq); p.on = '1'.repeat(sh0) + '0'.repeat(this.nParts(s, p) - sh0); });
       return s;
     },
     fix(ctx) { const s = ctx.s; s.P.forEach(p => { const k = this.nParts(s, p); if (typeof p.on !== 'string' || p.on.length !== k) p.on = '0'.repeat(k); }); },
-    cx: (s, i) => 20 + i * BW + BW / 2,
+    cx: (s, i) => 4 + (i + 0.5) * box(s).bw,
     way(s, p) { const W = ways(s.sh, s.n, s.cut); return W[p.w % W.length]; },
     nParts(s, p) { const w = this.way(s, p); return w.t === 'g' ? w.a * w.b : s.n; },
     info(s, i) { const p = s.P[i], g = geo(s.sh, this.cx(s, i)), way = this.way(s, p), polys = partsOf(g, way, p.c, s.n), A = areas(polys); return { p, g, way, polys, A, eq: isEq(A) }; },
+    // the parts are the stepper under the picture; the shaded fraction is the one reading (a "?" to show)
     read(ctx) {
       const s = ctx.s, I = this.info(s, clamp(s.cur, 0, s.P.length - 1)), k = [...I.p.on].filter(x => x === '1').length, n = I.polys.length;
-      return [{ k: 'f', label: 'Shaded', val: I.eq ? PC.fracWords(k, n) : `${k} of ${n} parts`, html: I.eq ? fracHTML(k, n) : `${k} of ${n} parts`, big: true },
-        { k: 'n', label: 'Parts', val: String(s.n) }, { k: 'w', label: 'In words', val: I.eq ? PC.fracWords(k, n) : 'not equal parts', small: true }];
+      return [{ k: 'f', label: 'Shaded', val: I.eq ? `${k}/${n}` : `${k} of ${n} parts`, html: I.eq ? fracHTML(k, n) : `${k} of ${n} parts`, big: true }];
     },
-    edit: { n: ctx => ({ title: `Cut into how many parts? (2 to ${MAXN})`, value: ctx.s.n, ok: v => Number.isInteger(v) && v >= 2 && v <= MAXN ? def.setN(ctx, v) : false }) },
     setN(ctx, v) { const s = ctx.s; s.n = v; s.P.forEach((p, i) => { const W = ways(s.sh, v, s.cut); p.w = p.w % W.length; if (p.uq && W[p.w].d) p.w = (p.w + 1) % W.length; p.c = cutsFor(geo(s.sh, this.cx(s, i)), W[p.w], v, p.uq); p.on = '0'.repeat(this.nParts(s, p)); Object.keys(s.col).forEach(id => { if (id.startsWith('p' + i + '_')) delete s.col[id]; }); }); },
-    extras(ctx) { return `<div class="wy-seg" role="group" aria-label="Free cut"><button type="button" data-free="1" aria-pressed="${!!ctx.s.free}" title="Free cut: the lines do not snap to equal parts" aria-label="Free cut">${TK.util.icon('scissors')}Free cut</button></div>`; },
-    headClick(ctx, b) { if (b.dataset.free) ctx.act(() => { ctx.s.free = !ctx.s.free; }); },
-    note(ctx) {
-      const s = ctx.s, I = this.info(s, clamp(s.cur, 0, s.P.length - 1));
-      if (!ctx.shown('q' + s.cur)) return s.P.length > 1 ? 'Which shape has equal parts? Tap Equal? to check.' : 'Are the parts equal? Tap Equal? to check.';
-      return I.eq ? `Each part is ${fracHTML(1, I.polys.length)}. ${fracHTML(I.polys.length, I.polys.length)} = 1 whole.` : `These parts are not equal: they are not ${esc(PC.denWord(I.polys.length, true))}.`;
+    controls(ctx) {
+      const s = ctx.s, i = clamp(s.cur, 0, s.P.length - 1), I = this.info(s, i), W = ways(s.sh, s.n, s.cut), nm = s.P.length > 1 ? ` (shape ${i + 1})` : '';
+      return [
+        { t: 'step', k: 'n', label: 'Parts', val: s.n, html: ctx.shown('n') ? String(s.n) : '?', min: 2, max: MAXN,
+          inc: () => { if (s.n >= MAXN) return false; this.setN(ctx, s.n + 1); }, dec: () => { if (s.n <= 2) return false; this.setN(ctx, s.n - 1); } },
+        { t: 'btn', k: 'way', label: 'Cut it another way' + nm, html: 'Another way', ic: 'split', opt: true, dis: W.length < 2, why: 'This shape cuts only one way here', run: () => this.another(ctx, i) },
+        { t: 'btn', k: 'equal', label: 'Make the parts equal' + nm, html: 'Make equal', ic: 'check', pri: !I.eq, opt: I.eq, dis: I.eq, why: 'The parts are already equal', run: () => this.makeEqual(ctx, i) },
+        { t: 'seg', k: 'free', label: 'Cut lines', val: s.free ? 1 : 0, opt: true, opts: [[0, 'Snap to equal'], [1, 'Free cut']], pick: v => { s.free = !!+v; } },
+        { t: 'seg', k: 'lab', label: 'Fraction labels', val: s.lab ? 1 : 0, opt: true, opts: [[0, 'Off'], [1, 'On']], pick: v => { s.lab = !!+v; } },
+        { t: 'btn', k: 'rub', label: 'Rub out the shading', ic: 'eraser', opt: true, dis: s.P.every(p => !/1/.test(p.on)), why: 'Nothing is shaded', run: () => { s.P.forEach((p, j) => { p.on = p.on.replace(/1/g, '0'); Object.keys(s.col).forEach(id => { if (id.startsWith('p' + j + '_')) delete s.col[id]; }); }); } },
+      ];
+    },
+    // what the model shows (tools_touch_test): the parts on show, each check on show, the shaded fraction on show
+    shows(ctx) {
+      const s = ctx.s, out = []; if (ctx.shown('n')) out.push(String(s.n));
+      s.P.forEach((p, i) => { if (ctx.shown('q' + i)) out.push(this.info(s, i).eq ? 'Equal parts' : 'Not equal'); });
+      if (ctx.shown('f')) { const r = this.read(ctx)[0]; out.push(r.val); }
+      if (s.lab || s.all) s.P.forEach((p, i) => { const I = this.info(s, i); if (I.eq) out.push('1/' + I.polys.length); });
+      return out;
+    },
+    // the number of parts, when it is the problem's answer (not a number it gives), is a "?" until shown
+    hideAnswer(cfg, A) { if (cfg.parts != null && A.hit(Number(cfg.parts))) cfg.hideParts = true; return cfg; },
+    // Show steps: count the parts (lit), check each shape (its Equal? lit), then the shaded parts one a step (lit) with the
+    // fraction so far
+    steps(ctx) {
+      const s = ctx.s, i = clamp(s.cur, 0, s.P.length - 1), I0 = this.info(s, i);
+      const out = [{ say: `Count the parts: ${s.n}`, hi: I0.polys.map((_, j) => `[data-part="p${i}_${j}"]`), run: S => { S.rev.n = true; } }];
+      s.P.forEach((p, k) => { const I = this.info(s, k); out.push({ say: `${s.P.length > 1 ? `Shape ${k + 1}: ` : ''}${I.eq ? `the parts are the same size. Each part is 1/${I.polys.length}` : 'the parts are not the same size'}`, hi: `[data-q="q${k}"] > rect`, run: S => { S.cur = k; S.rev['q' + k] = true; } }); });
+      const d = I0.polys.length, on = [...I0.p.on].map((x, j) => x === '1' ? j : -1).filter(j => j >= 0), c = on.length;
+      if (c && I0.eq) {
+        const per = Math.max(1, Math.ceil(c / Math.max(1, 10 - out.length)));
+        for (let a = 0; a < c; a += per) {
+          const b = Math.min(c, a + per), m = b - a, last = b === c;
+          let say = a ? `${m}/${d}. ${a}/${d} + ${m}/${d} = ${b}/${d}` : `${m}/${d}`;
+          if (last) say += `. ${c} of ${d} equal parts are shaded: ${c}/${d}`;
+          out.push({ say, hi: on.slice(a, b).map(j => `[data-part="p${i}_${j}"]`), run: last ? S => { S.cur = i; S.rev.f = true; } : S => { S.cur = i; } });
+        }
+      }
+      return out;
     },
     summary(ctx) { const s = ctx.s; return { shape: s.sh, n: s.n, free: s.free, pieces: s.P.map((p, i) => { const I = this.info(s, i); return { way: I.way.t + (I.way.d ? 'd' : ''), parts: I.polys.length, equal: I.eq, unequal: !!p.uq, on: p.on, areas: I.A.map(a => Math.round(a)) }; }), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx, W = 40 + s.P.length * BW - 20, H = 540, sel = ctx.sel || {};
+      const { s, v } = ctx, B = box(s), BY = B.by, W = s.P.length * B.bw + 8, H = B.H, sel = ctx.sel || {};
       let g = '';
       s.P.forEach((p, i) => {
         const I = this.info(s, i), cx = this.cx(s, i), on = [...p.on], shown = ctx.shown('q' + i);
@@ -127,11 +168,11 @@
         if ((s.lab || s.all) && I.eq) I.polys.forEach((poly, j) => { const m = poly.reduce((a, q) => [a[0] + q[0] / poly.length, a[1] + q[1] / poly.length], [0, 0]), A = Math.abs(PC.area(poly)); if (A > 2600) g += `<g${on[j] === '1' || s.col[`p${i}_${j}`] ? ' class="pc-onsh"' : ''}>${PC.fracSVG(m[0], m[1], 1, I.polys.length, A > 9000 ? 30 : 24)}</g>`; });
         // the check under the shape: Equal? (tap to show) and, once shown, the parts' areas as one bar
         g += W2.qbox(cx, BY, 290, 64, 'q' + i, shown, I.eq ? 'Equal parts ✓' : 'Not equal ✗', 30, shown ? (I.eq ? 'pt-yes' : 'pt-no') : '').replace('>?</text>', '>Equal?</text>');
-        if (shown) { const tot = I.A.reduce((a, b) => a + b, 0); let x = cx - 180;
-          I.A.forEach((a, j) => { const w = 360 * a / tot; g += `<rect class="pt-bar" x="${x}" y="${BY + 50}" width="${w}" height="36" style="fill:${s.col[`p${i}_${j}`] || (on[j] === '1' ? '#f6c17a' : '')}"/>`; x += w; }); }
+        if (shown) { const tot = I.A.reduce((a, b) => a + b, 0); let x = cx - B.bar / 2;
+          I.A.forEach((a, j) => { const w = B.bar * a / tot; g += `<rect class="pt-bar" x="${x}" y="${BY + 50}" width="${w}" height="36" style="fill:${s.col[`p${i}_${j}`] || (on[j] === '1' ? '#f6c17a' : '')}"/>`; x += w; }); }
         g += '</g>';
       });
-      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="${esc(s.sh)} cut into ${s.n} parts">${g}</svg>`;
+      v.box.innerHTML = `<svg viewBox="0 ${B.y0} ${W} ${H}" xmlns="${NS}" role="img" aria-label="${esc(s.sh)} cut into ${s.n} parts">${g}</svg>`;
       size(ctx, W, H);
     },
     // ------------------------------------------------------------- moves
@@ -159,35 +200,20 @@
       if (!s.free) { const near = eql.find(e => Math.abs(e - t) < SNAP); if (near != null) t = near; }
       t = clamp(t, lo + 0.02, hi - 0.02); list[ref.ci] = t;
     },
-    // ------------------------------------------------------------- parts, bubbles
+    // ------------------------------------------------------------- parts, taps
     parts: '[data-part], [data-cut], [data-q]',
     partLabel(ctx, el) { if (el.dataset.cut) return 'A cut line'; if (el.dataset.q) return 'Equal? Tap to check'; const [i, j] = el.dataset.part.slice(1).split('_'); return `Shape ${+i + 1}, part ${+j + 1}`; },
     part(ctx, el) { const c = el.closest && el.closest('.wyt [data-part]'); return c ? c.dataset.part : null; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { const m = /^p(\d+)_(\d+)$/.exec(id); if (!m || !ctx.s.P[+m[1]] || +m[2] >= ctx.s.P[+m[1]].on.length) return; if (c) { ctx.s.col[id] = c; this.shade(ctx, +m[1], +m[2], true); ctx.s.col[id] = c; } else { delete ctx.s.col[id]; this.shade(ctx, +m[1], +m[2], false); } },
-    partActs(ctx, id) {
-      const s = ctx.s, [i, j] = id.slice(1).split('_').map(Number), I = this.info(s, i); if (!I.p || j >= I.polys.length) return null; ctx.sel = { part: id };
-      const on = I.p.on[j] === '1', W = ways(s.sh, s.n, s.cut);
-      return { title: I.eq ? `1 ${PC.denWord(I.polys.length)}` : `Part ${j + 1} of ${I.polys.length}`, acts: [
-        { id: 'shade', ic: 'tap', label: on ? 'Rub out this part' : 'Shade this part', hint: 'Or drag across parts to shade them', pri: true, run: () => this.shade(ctx, i, j) },
-        W2.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), 'Shade it in a color'),
-        { id: 'way', ic: 'split', label: 'Cut it another way', hint: `Still ${s.n} equal parts`, dis: W.length < 2, why: 'This shape cuts only one way here', run: () => this.another(ctx, i) },
-        { id: 'equal', ic: 'check', label: 'Make the parts equal', hint: 'Moves the cut lines to equal places', dis: I.eq, why: 'The parts are already equal', run: () => this.makeEqual(ctx, i) }] };
-    },
-    cutActs(ctx, ref) {
-      const s = ctx.s, I = this.info(s, ref.i); ctx.sel = { cut: ref.id };
-      return { title: 'A cut line', acts: [
-        { id: 'equal', ic: 'check', label: 'Make the parts equal', hint: 'Or drag the line until it snaps', pri: true, dis: I.eq, why: 'The parts are already equal', run: () => this.makeEqual(ctx, ref.i) },
-        { id: 'more', ic: 'plus', label: 'One more part', hint: `Cut every shape into ${s.n + 1}`, dis: s.n >= MAXN, why: `Up to ${MAXN} parts`, close: true, run: () => this.setN(ctx, s.n + 1) },
-        { id: 'fewer', ic: 'minus', label: 'One part fewer', hint: `Cut every shape into ${s.n - 1}`, dis: s.n <= 2, why: 'At least 2 parts', close: true, run: () => this.setN(ctx, s.n - 1) },
-        { id: 'free', ic: 'split', label: s.free ? 'Snap to equal parts' : 'Free cut', hint: s.free ? 'Lines snap to equal places' : 'Lines stop where you let go', run: () => { s.free = !s.free; } }] };
-    },
-    tap(ctx, el, at) {
+    // a tap acts at once (no pop-up): Equal? checks the shape (again: hides the check); a part is shaded (again: rubbed
+    // out); a cut line picks its shape (its buttons under the picture)
+    tap(ctx, el) {
       TK.closePops();
       const s = ctx.s, q = el.closest && el.closest('[data-q]'), c = el.closest && el.closest('[data-cut]'), p = el.closest && el.closest('[data-part]');
-      if (q) { const i = +q.dataset.q.slice(1); return ctx.act(() => { s.cur = i; if (ctx.shown(q.dataset.q)) return false; s.rev[q.dataset.q] = true; }); }
-      if (c) { const [i, ax, ci] = c.dataset.cut.split(':').map(Number), ref = { id: c.dataset.cut, i, ax, ci }; s.cur = i; ctx.sel = { cut: ref.id }; ctx.draw(); return ctx.bubble(at, () => this.cutActs(ctx, ref)); }
-      if (p) { const id = p.dataset.part; s.cur = +id.slice(1).split('_')[0]; ctx.sel = { part: id }; ctx.draw(); return ctx.bubble(at, () => this.partActs(ctx, id)); }
+      if (q) { const i = +q.dataset.q.slice(1), on = ctx.shown(q.dataset.q); return ctx.act(() => { s.cur = i; s.rev[q.dataset.q] = !on; if (on) s.all = false; }); }
+      if (c) { const id = c.dataset.cut; s.cur = +id.split(':')[0]; ctx.sel = ctx.sel && ctx.sel.cut === id ? null : { cut: id }; return ctx.draw(); }
+      if (p) { const [i, j] = p.dataset.part.slice(1).split('_').map(Number); return ctx.act(() => { s.cur = i; this.shade(ctx, i, j); ctx.sel = null; }); }
     },
     mount(ctx) {
       W1.gestures(ctx, {
@@ -203,18 +229,19 @@
     partC(ctx, i, j) { const I = this.info(ctx.s, i || 0), poly = I.polys[clamp(j || 0, 0, I.polys.length - 1)], m = poly.reduce((a, q) => [a[0] + q[0] / poly.length, a[1] + q[1] / poly.length], [0, 0]); return P2S(ctx, m[0], m[1]); },
     help: [
       { demo: 'drag', say: 'Drag a cut line. Watch the parts change.', show: ctx => { const a = def.cutC(ctx, 0, 0); return { pts: [a, [a[0] + 40, a[1]]] }; } },
-      { demo: 'tap', say: 'Tap Equal? under a shape to check the parts.', show: ctx => ({ tap: true, pts: [P2S(ctx, def.cx(ctx.s, 0), BY)] }) },
+      { demo: 'tap', say: 'Tap Equal? under a shape to check the parts.', show: ctx => ({ tap: true, pts: [P2S(ctx, def.cx(ctx.s, 0), box(ctx.s).by)] }) },
       { demo: 'paint', say: 'Drag across parts to shade them.', show: ctx => ({ pts: [def.partC(ctx, 0, 0), def.partC(ctx, 0, 1)] }) },
-      { demo: 'tap', say: 'Tap a part to shade it or cut the shape another way.', show: ctx => ({ tap: true, pts: [def.partC(ctx, 0, 0)] }) },
-      { demo: 'field', say: 'Tap the number of parts to cut it again.', show: ctx => ({ tap: true, pts: [TK.util.elC(ctx, '.wy-f [data-k="n"]')] }) },
+      { demo: 'tap', say: 'Tap a part to shade it. Tap it again to rub it out.', show: ctx => ({ tap: true, pts: [def.partC(ctx, 0, 0)] }) },
+      { demo: 'step', say: 'Use Parts − and + under the picture to cut it into more or fewer parts.', show: ctx => ({ tap: true, pts: [TK.util.elC(ctx, '[data-cc="n"][data-cd="1"]')] }) },
+      { demo: 'tap', say: 'The gear has Cut it another way: still equal parts.', show: ctx => ({ tap: true, pts: [TK.util.elC(ctx, '[data-t="gear"]')] }) },
     ],
     tips: ['"Are these parts equal? Are they quarters?" Any 4 pieces are not quarters: they must be the same size.',
-      'Drag a cut line: the parts stop being equal. It snaps back to equal near the right place (Free cut turns this off).',
-      'Cut it another way: a diagonal cut still makes halves. The parts look different but are the same size.',
+      'Drag a cut line: the parts stop being equal. It snaps back to equal near the right place (Free cut, in the gear, turns this off).',
+      'Cut it another way (in the gear): a diagonal cut still makes halves. The parts look different but are the same size.',
       'The bar under a checked shape shows the size of each part.'],
     coach: [
       { at: ctx => { const p = def.cutC(ctx, 0, 0); return p && { left: p[0] - 34, top: p[1] - 34, right: p[0] + 34, bottom: p[1] + 34, width: 68, height: 68 }; }, say: 'Drag a cut line to move it.', side: 'below' },
-      { at: ctx => R2S(ctx, def.cx(ctx.s, 0) - 145, BY - 32, 290, 64), say: 'Tap Equal? to check the parts.', side: 'right' },
+      { at: ctx => R2S(ctx, def.cx(ctx.s, 0) - 145, box(ctx.s).by - 32, 290, 64), say: 'Tap Equal? to check the parts.', side: 'right' },
       HELPBTN],
     geo, ways, partsOf, isEq,
   };

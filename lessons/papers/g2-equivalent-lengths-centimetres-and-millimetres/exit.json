@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Equivalent lengths (centimeters and millimeters)",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Equivalent_lengths_cm_and_mm-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "number",
+   "answer_line": "7 cm = ___ mm",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "2.MD.A.1, 4.MD.A.1",
+   "source_lesson": {
+    "title": "Equivalent lengths (centimeters and millimeters)",
+    "url": "lessons/g2-equivalent-lengths-centimetres-and-millimetres/",
+    "problem": "Exit 1"
+   },
+   "answer": "70 mm",
+   "answer_full": "70 mm",
+   "work": "<p class=\"frame\">7&nbsp;cm = <span class=\"box\"></span> mm</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we write 7 cm in mm.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "No help: this is the check."
+   }
+  },
+  {
+   "id": "G2_Equivalent_lengths_cm_and_mm-exit-2",
+   "n": 2,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "64 mm = ___ cm ___ mm",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "2.MD.A.1, 4.MD.A.1",
+   "source_lesson": {
+    "title": "Equivalent lengths (centimeters and millimeters)",
+    "url": "lessons/g2-equivalent-lengths-centimetres-and-millimetres/",
+    "problem": "Exit 2"
+   },
+   "answer": "6 cm 4 mm",
+   "answer_full": "6 cm 4 mm",
+   "work": "<p class=\"frame\">64&nbsp;mm = <span class=\"box\"></span> cm <span class=\"box\"></span> mm</p>",
+   "teacher": {
+    "introduce": "In this problem we write 64 mm in cm and mm.",
+    "ell": "Frame: “64 mm is ___ cm and ___ mm.”",
+    "tier2": "Part-whole mat allowed."
+   }
+  }
+ ]
+}

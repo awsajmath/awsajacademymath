@@ -7,7 +7,7 @@
    "ask": "What do the 4 angles in a quadrilateral add to?",
    "look_for": {
     "right": "They add to 360°.",
-    "mistake": "Saying 180°."
+    "mistake": "Says 180°: uses the triangle sum for a 4-sided shape."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What angle is vertically opposite 40°?",
    "look_for": {
     "right": "1: 96 · 2: 40 · 3: 30 · 4: 15",
-    "mistake": "Writing 140°."
+    "mistake": "Writes 140° for 2: finds the angle next to 40°, not across from it."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 360 − 285?",
    "look_for": {
-    "right": "A: 180 · B: 60 · C: 75",
-    "mistake": "Writing 85 or 125."
+    "right": "5: 180 · 6: 60 · 7: 75",
+    "mistake": "Writes 125 for 7: takes the smaller digit from the larger in each column."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is x when the triangle has 70° and 50°?",
    "look_for": {
-    "right": "A: 180 · B: 60 · C: 75",
+    "right": "5: 180 · 6: 60 · 7: 75",
     "mistake": "Taking from 360: 240°."
    }
   },
@@ -52,7 +52,7 @@
    "ask": "What do the angles add to?",
    "look_for": {
     "right": "360°, because 2 × 180° = 360°.",
-    "mistake": "Saying 180°."
+    "mistake": "Says 180°: uses one triangle, not the 2 triangles."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 4 × 90°?",
    "look_for": {
     "right": "360",
-    "mistake": "Saying 180°."
+    "mistake": "Says 180°: counts 2 right angles, not 4."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 2 × 180°?",
    "look_for": {
     "right": "360",
-    "mistake": "Counting 4 triangles from the center."
+    "mistake": "Says 720°: draws both diagonals and counts 4 triangles."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is x?",
    "look_for": {
     "right": "75 (90 + 90 + 105 = 285; 360 − 285 = 75)",
-    "mistake": "Taking from 180°."
+    "mistake": "Writes 165: forgets one 90° angle when adding."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is x?",
    "look_for": {
     "right": "80 (opposite angles are equal; 360 − 280 = 80)",
-    "mistake": "Writing x = 100°."
+    "mistake": "Writes 100: copies the 100° next to x, not the 80° across from it."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is the 4th angle?",
    "look_for": {
     "right": "False. 3 right angles are 270°. 360 − 270 = 90, so the 4th angle is a right angle too.",
-    "mistake": "Saying true, the shape can have exactly 3."
+    "mistake": "Circles True: does not work out the 4th angle."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is a?",
    "look_for": {
     "right": "1: 97 · 2: 50",
-    "mistake": "Adding wrong: 156 + 64 + 43 = 253."
+    "mistake": "Writes 107 for 1: adds 156 + 64 + 43 as 253."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is x?",
    "look_for": {
     "right": "85 + 95 + 120 = 300; 360 − 300 = 60",
-    "mistake": "Taking from 180°."
+    "mistake": "Writes 300: adds the 3 angles but does not take them from 360."
    }
   },
   {

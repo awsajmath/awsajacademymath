@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 5 wholes of 6 parts: 5 × 6?",
    "look_for": {
-    "right": "A: 6 · B: 30 · C: 7/2",
+    "right": "5: 6 · 6: 30 · 7: 7/2",
     "mistake": "Writes 11: adds 5 + 6."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 5 wholes of 6 parts: 5 × 6?",
    "look_for": {
-    "right": "A: 6 · B: 30 · C: 7/2",
+    "right": "5: 6 · 6: 30 · 7: 7/2",
     "mistake": "Writes 11: adds 5 + 6."
    }
   },
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Each whole is 4 quarters, and the denominator stays 4.",
+   "say": "Each whole is 4 fourths, and the denominator stays 4.",
    "ask": "What is 3 1/4 as an improper fraction?",
    "look_for": {
     "right": "13/4",

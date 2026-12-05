@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Hours and minutes - use durations",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Hours_and_minutes_use_durations-exit-1",
+   "n": 1,
+   "prompt": "Football starts at 3:40 p.m. It lasts 45 minutes. Find the end time.",
+   "kind": "text",
+   "answer_line": "___ p.m.",
+   "read_aloud": "Say: \"Football starts at 3:40 p.m. It lasts 45 minutes. Find the end time.\"",
+   "ccss": "2.MD.C.7, 3.MD.A.1",
+   "source_lesson": {
+    "title": "Hours and minutes - use durations",
+    "url": "lessons/g2-hours-and-minutes-use-durations/",
+    "problem": "Exit 1"
+   },
+   "answer": "4:25 p.m. (20 + 25)",
+   "answer_full": "4:25 p.m. (20 + 25)",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> p.m.</p>",
+   "teacher": {
+    "introduce": "In this problem we count on across the hour.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Hours_and_minutes_use_durations-exit-2",
+   "n": 2,
+   "prompt": "A game lasts 1 hour and 20 minutes. It ends at 5:50 p.m. Find the start time.",
+   "kind": "text",
+   "answer_line": "___ p.m.",
+   "read_aloud": "Say: \"A game lasts 1 hour and 20 minutes. It ends at 5:50 p.m. Find the start time.\"",
+   "ccss": "2.MD.C.7, 3.MD.A.1",
+   "source_lesson": {
+    "title": "Hours and minutes - use durations",
+    "url": "lessons/g2-hours-and-minutes-use-durations/",
+    "problem": "Exit 2"
+   },
+   "answer": "4:30 p.m.",
+   "answer_full": "4:30 p.m.",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> p.m.</p>",
+   "teacher": {
+    "introduce": "In this problem we count back.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

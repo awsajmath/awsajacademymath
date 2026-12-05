@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the y-coordinate of (6, 8)?",
    "look_for": {
-    "right": "A: 8 · B: x · C: 8",
-    "mistake": "Writes 6 in box A: reads x, not y."
+    "right": "5: 8 · 6: x · 7: 8",
+    "mistake": "Writes 6 in box 5: reads x, not y."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the y-coordinate of (6, 8)?",
    "look_for": {
-    "right": "A: 8 · B: x · C: 8",
-    "mistake": "Writes 6 in box A: reads x, not y."
+    "right": "5: 8 · 6: x · 7: 8",
+    "mistake": "Writes 6 in box 5: reads x, not y."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "B is right below (2, 8).",
+   "say": "Look at where B is, compared with (2, 8).",
    "ask": "Which card could be B?",
    "look_for": {
     "right": "B (2, 1)",
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "M is below (2, 4) and level with (6, 1).",
+   "say": "Look at which vertex M is below and which vertex it is level with.",
    "ask": "What are the coordinates of M?",
    "look_for": {
     "right": "M (2, 1)",
-    "mistake": "Writes (6, 4): that is not a corner of this triangle."
+    "mistake": "Writes (6, 4): takes x from (6, 1) and y from (2, 4), the wrong way round."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What are the other 3 vertices in problem 1?",
    "look_for": {
     "right": "1: (2, 4), (2, 2), (9, 2) · 2: (6, 7) and (2, 3) · 3: P (12, 3), Q (5, 5) · 4: A (2, 14), B (12, 2), C (7, 5) · 5: M (6, 4) · 6: 6 by 4: (7, 1), (7, 5), (1, 5)",
-    "mistake": "Swaps x and y."
+    "mistake": "Writes (4, 2) for (2, 4) in problem 1: swaps x and y."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What are the other 3 vertices in problem 1?",
    "look_for": {
     "right": "1: (2, 4), (2, 2), (9, 2) · 2: (6, 7) and (2, 3) · 3: P (12, 3), Q (5, 5) · 4: A (2, 14), B (12, 2), C (7, 5) · 5: M (6, 4) · 6: 6 by 4: (7, 1), (7, 5), (1, 5)",
-    "mistake": "Swaps x and y."
+    "mistake": "Writes (4, 2) for (2, 4) in problem 1: swaps x and y."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "C is level with (2, 8).",
+   "say": "Look at where C is, compared with (2, 8).",
    "ask": "Which card could be C?",
    "look_for": {
     "right": "(8, 8)",

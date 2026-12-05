@@ -16,7 +16,7 @@
    "ask": "What is the 4 worth in 3,460,821?",
    "look_for": {
     "right": "1: 3,500 · 2: 400,000 · 3: 5,000 · 4: 100,000",
-    "mistake": "Saying 4,000 or just 4."
+    "mistake": "Says 4,000 for 2: reads the 4 as thousands, not hundred thousands."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 623 + 358?",
    "look_for": {
-    "right": "A: 981 · B: 1 · C: M",
+    "right": "5: 981 · 6: 1 · 7: M",
     "mistake": "Forgetting to carry: 971."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How many ones make 1 ten?",
    "look_for": {
-    "right": "A: 981 · B: 1 · C: M",
+    "right": "5: 981 · 6: 1 · 7: M",
     "mistake": "Not carrying the 1 ten in 3 + 8 = 11."
    }
   },
@@ -61,7 +61,7 @@
    "ask": "What is 40,367 + 23,412?",
    "look_for": {
     "right": "63,779",
-    "mistake": "Misaligning the columns."
+    "mistake": "Writes 16,955: subtracts instead of adding."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. Ones under ones: 438,742.",
-    "mistake": "Lining up the left digits."
+    "mistake": "Circles True: lines up the left digits, not the ones."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 703,450 − 268,125?",
    "look_for": {
     "right": "435,325",
-    "mistake": "Forgetting to exchange across the 0 in the hundreds and the hundred thousands."
+    "mistake": "Writes 565,335: takes the smaller digit from the bigger in the ones and ten thousands."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 56,307 + 21,452?",
    "look_for": {
     "right": "77,759",
-    "mistake": "Misaligning the columns."
+    "mistake": "Writes 77,709: thinks 0 + 5 = 0 in the tens."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is 1,245,630 + 368,452?",
    "look_for": {
     "right": "1,614,082",
-    "mistake": "Forgetting to carry: 1,513,082."
+    "mistake": "Forgetting to carry: 1,503,082."
    }
   },
   {

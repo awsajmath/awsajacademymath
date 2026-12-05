@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Measure mass in kilograms and grams",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Measure_mass_in_kilograms_and_grams-exit-1",
+   "n": 1,
+   "prompt": "Write the mass.",
+   "kind": "text",
+   "answer_line": "Each interval is ___ g.\n___ kg ___ g",
+   "read_aloud": "Say: \"Write the mass.\" Point to the picture.",
+   "ccss": "2.MD.B.6, 3.MD.A.2",
+   "source_lesson": {
+    "title": "Measure mass in kilograms and grams",
+    "url": "lessons/g2-measure-mass-in-kilograms-and-grams/",
+    "problem": "Exit 1"
+   },
+   "answer": "100 g; 1 kg 500 g",
+   "answer_full": "100 g; 1 kg 500 g",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 160\" width=\"472\" height=\"160\"><line x1=\"46\" y1=\"86\" x2=\"426\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.4\"/><line x1=\"46.0\" y1=\"66\" x2=\"46.0\" y2=\"106\" stroke=\"#222\" stroke-width=\"3.4\"/><text x=\"46.0\" y=\"150.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1 kg</text><line x1=\"84.0\" y1=\"72\" x2=\"84.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"122.0\" y1=\"72\" x2=\"122.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"160.0\" y1=\"72\" x2=\"160.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"198.0\" y1=\"72\" x2=\"198.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"236.0\" y1=\"72\" x2=\"236.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"274.0\" y1=\"72\" x2=\"274.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"312.0\" y1=\"72\" x2=\"312.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"350.0\" y1=\"72\" x2=\"350.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"388.0\" y1=\"72\" x2=\"388.0\" y2=\"100\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"426.0\" y1=\"66\" x2=\"426.0\" y2=\"106\" stroke=\"#222\" stroke-width=\"3.4\"/><text x=\"426.0\" y=\"150.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2 kg</text><line x1=\"236.0\" y1=\"22\" x2=\"236.0\" y2=\"62\" stroke=\"#d62828\" stroke-width=\"4.5\"/><polygon points=\"236.0,70 226.0,54 246.0,54\" fill=\"#d62828\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">Each interval is <span class=\"box\"></span> g.</p><p class=\"frame\"><span class=\"box\"></span> kg <span class=\"box\"></span> g</p>",
+   "teacher": {
+    "introduce": "In this problem we read a kg scale.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Measure_mass_in_kilograms_and_grams-exit-2",
+   "n": 2,
+   "prompt": "Circle the heavier mass. Explain.",
+   "kind": "text",
+   "answer_line": "900 g 1 kg\n1 kg = ___ g",
+   "read_aloud": "Say: \"Circle the heavier mass. Explain.\"",
+   "ccss": "2.MD.B.6, 3.MD.A.2",
+   "source_lesson": {
+    "title": "Measure mass in kilograms and grams",
+    "url": "lessons/g2-measure-mass-in-kilograms-and-grams/",
+    "problem": "Exit 2"
+   },
+   "answer": "1 kg; 1,000",
+   "answer_full": "1 kg; 1,000",
+   "work": "<p class=\"choices\"><span class=\"ch\">900 g</span><span class=\"ch\">1 kg</span></p><p class=\"frame\">1 kg = <span class=\"box\"></span> g</p>",
+   "teacher": {
+    "introduce": "In this problem we compare masses.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

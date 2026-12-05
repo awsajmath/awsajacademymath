@@ -31,18 +31,18 @@
   {
    "n": 4,
    "say": "Answer the 3 checks on your own.",
-   "ask": "What is the missing number in 3 rows of 5 is ___?",
+   "ask": "What is 3 rows of 5?",
    "look_for": {
-    "right": "A: 8 · B: 24 · C: 15",
+    "right": "5: 8 · 6: 24 · 7: 15",
     "mistake": "Writes 8: adds 3 + 5."
    }
   },
   {
    "n": 5,
    "say": "Tick each answer you got right.",
-   "ask": "What is the missing number in 3 rows of 5 is ___?",
+   "ask": "What is 3 rows of 5?",
    "look_for": {
-    "right": "A: 8 · B: 24 · C: 15",
+    "right": "5: 8 · 6: 24 · 7: 15",
     "mistake": "Writes 8: adds 3 + 5."
    }
   },
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Area is length times width, not length plus width.",
+   "say": "Read what Tiny says, then find the area yourself.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. Tiny added. 4 × 3 = 12 square cm.",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Area is length times width, not length plus width.",
+   "say": "Read what Tiny says, then find the area yourself.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. Tiny added. 4 × 3 = 12 square cm.",

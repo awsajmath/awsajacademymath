@@ -1,185 +1,26 @@
-{
- "slug": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
+{"slug": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we line up the digits to subtract a 2-digit from a 3-digit number.",
-   "ask": "Where do the ones go?",
-   "look_for": {
-    "right": "Under the ones.",
-    "mistake": "Lining up the 2-digit number under the hundreds."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 4 hundreds, 0 tens and 7 ones?",
-   "look_for": {
-    "right": "1: 8 · 2: 85 dirhams · 3: 407 · 4: 77",
-    "mistake": "Writing 47."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What is 45 + 32?",
-   "look_for": {
-    "right": "1: 8 · 2: 85 dirhams · 3: 407 · 4: 77",
-    "mistake": "Writing 7 + 7 = 14."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What comes next: 150, 140, 130?",
-   "look_for": {
-    "right": "A: 8 tens · B: 120 · C: 227",
-    "mistake": "Writing 129: counting back 1."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is 372 − 145?",
-   "look_for": {
-    "right": "A: 8 tens · B: 120 · C: 227",
-    "mistake": "Writing 233: doing 5 − 2."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Subtract the ones, then the tens, then the hundreds; exchange if needed.",
-   "ask": "What do we do if the ones are not enough?",
-   "look_for": {
-    "right": "Exchange 1 ten for 10 ones.",
-    "mistake": "Lining up the 2-digit number under the hundreds."
-   }
-  },
-  {
-   "n": 7,
-   "say": "1 − 6 is not enough, so exchange a ten.",
-   "ask": "What is 351 − 26?",
-   "look_for": {
-    "right": "325",
-    "mistake": "Writing 25: no hundreds digit."
-   }
-  },
-  {
-   "n": 8,
-   "say": "No tens, so exchange a hundred, then a ten.",
-   "ask": "What is 201 − 37?",
-   "look_for": {
-    "right": "164",
-    "mistake": "Writing 236: taking smaller from bigger."
-   }
-  },
-  {
-   "n": 9,
-   "say": "3 − 7 is not enough, so exchange a ten.",
-   "ask": "What is 253 − 27?",
-   "look_for": {
-    "right": "226",
-    "mistake": "Writing 234: doing 7 − 3."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Line up 31 under the tens and ones.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No. Tiny put 31 under the hundreds and tens. 526 − 31 = 495",
-    "mistake": "Agreeing with 216."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Exchange twice: once for the ones, once for the tens.",
-   "ask": "Is 531 − 42 = 489 true?",
-   "look_for": {
-    "right": "True: it is 489, with 2 exchanges.",
-    "mistake": "Circling False because 1 − 2 looks impossible."
-   }
-  },
-  {
-   "n": 12,
-   "say": "No tens and no ones, so exchange a hundred, then a ten.",
-   "ask": "What is 400 − 26?",
-   "look_for": {
-    "right": "374",
-    "mistake": "Writing 426: doing 6 − 0 and 2 − 0."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is the answer in problem 1?",
-   "look_for": {
-    "right": "1: 6 − 2 = 4 · 12 − 8 = 4 · 3 · 344 · 2: 5 tens 15 ones · 227 · 3: 170 cm · 4: Fatima did 9 − 7 in the ones, not an exchange. 357 − 29 = 328",
-    "mistake": "Writing 464: doing 8 − 2."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "How long is the rope now?",
-   "look_for": {
-    "right": "1: 6 − 2 = 4 · 12 − 8 = 4 · 3 · 344 · 2: 5 tens 15 ones · 227 · 3: 170 cm · 4: Fatima did 9 − 7 in the ones, not an exchange. 357 − 29 = 328",
-    "mistake": "Writing 17: dropping the 0."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 463 − 38?",
-   "look_for": {
-    "right": "425",
-    "mistake": "Writing 435: doing 8 − 3."
-   }
-  },
-  {
-   "n": 16,
-   "say": "0 − 2 is not enough, so exchange a ten.",
-   "ask": "How many more stickers does Layla have?",
-   "look_for": {
-    "right": "108",
-    "mistake": "Writing 18: missing the 0 tens."
-   }
-  },
-  {
-   "n": 17,
-   "say": "No tens and no ones, so exchange a hundred, then a ten.",
-   "ask": "What is 300 − 47?",
-   "look_for": {
-    "right": "253 chairs",
-    "mistake": "Writing 347: doing 7 − 0 and 4 − 0."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Exchange a ten, then exchange a hundred.",
-   "ask": "What is 605 − 48?",
-   "look_for": {
-    "right": "557",
-    "mistake": "Circling 643."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Work back from the answer to find each digit.",
-   "ask": "What are the missing digits?",
-   "look_for": {
-    "right": "455 − 79 = 376 (5 and 9)",
-    "mistake": "Doing 6 − 5 in the ones."
-   }
-  },
-  {
-   "n": 20,
-   "say": "No tens, so exchange a hundred, then a ten.",
-   "ask": "What is 302 − 45?",
-   "look_for": {
-    "right": "257",
-    "mistake": "Writing 343: doing 5 − 2 and 4 − 0."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we line up the digits to subtract a 2-digit from a 3-digit number.", "ask": "Where do the ones go?", "look_for": {"right": "Under the ones.", "mistake": "Lining up the 2-digit number under the hundreds."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 4 hundreds, 0 tens and 7 ones?", "look_for": {"right": "1: 8 · 2: 85 dirhams · 3: 407 · 4: 77", "mistake": "Writes 47 for box 3: leaves out the 0 that holds the tens place."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 45 + 32?", "look_for": {"right": "1: 8 · 2: 85 dirhams · 3: 407 · 4: 77", "mistake": "Writes 7 for box 4: adds only the ones, 5 + 2."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What comes next: 150, 140, 130?", "look_for": {"right": "5: 8 tens · 6: 120 · 7: 227", "mistake": "Writing 129: counting back 1."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 372 − 145?", "look_for": {"right": "5: 8 tens · 6: 120 · 7: 227", "mistake": "Writing 233: doing 5 − 2."}},
+  {"n": 6, "say": "Subtract the ones, then the tens, then the hundreds; exchange if needed.", "ask": "What do we do if the ones are not enough?", "look_for": {"right": "Exchange 1 ten for 10 ones.", "mistake": "Takes the smaller digit from the bigger one, not exchanges."}},
+  {"n": 7, "say": "1 − 6 is not enough, so exchange a ten.", "ask": "What is 351 − 26?", "look_for": {"right": "325", "mistake": "Writes 335: does 6 − 1 in the ones, not exchanges."}},
+  {"n": 8, "say": "No tens, so exchange a hundred, then a ten.", "ask": "What is 201 − 37?", "look_for": {"right": "164", "mistake": "Writing 236: taking smaller from bigger."}},
+  {"n": 9, "say": "3 − 7 is not enough, so exchange a ten.", "ask": "What is 253 − 27?", "look_for": {"right": "226", "mistake": "Writing 234: doing 7 − 3."}},
+  {"n": 10, "say": "Line up 31 under the tens and ones.", "ask": "Is Tiny right?", "look_for": {"right": "No. Tiny put 31 under the hundreds and tens. 526 − 31 = 495", "mistake": "Says yes: lines up 31 under the hundreds and tens, like Tiny."}},
+  {"n": 11, "say": "Exchange twice: once for the ones, once for the tens.", "ask": "Is 531 − 42 = 489 true?", "look_for": {"right": "True: it is 489, with 2 exchanges.", "mistake": "Circling False because 1 − 2 looks impossible."}},
+  {"n": 12, "say": "No tens and no ones, so exchange a hundred, then a ten.", "ask": "What is 400 − 26?", "look_for": {"right": "374", "mistake": "Writing 426: doing 6 − 0 and 2 − 0."}},
+  {"n": 13, "say": "Exchange a ten when the ones are not enough.", "ask": "What is 426 − 82?", "look_for": {"right": "6 − 2 = 4 · 12 − 8 = 4 · 3 · 344", "mistake": "Writes 464: does 8 − 2 in the tens."}},
+  {"n": 14, "say": "Take 42 from 212 in columns.", "ask": "How long is the rope now?", "look_for": {"right": "170 cm", "mistake": "Writes 230: does 4 − 1 in the tens, not exchanging."}},
+  {"n": 15, "say": "Check the ones column in Fatima's work.", "ask": "What is 357 − 29?", "look_for": {"right": "Fatima did 9 − 7 in the ones, not an exchange. 357 − 29 = 328", "mistake": "Writes 332 like Fatima: does 9 − 7, not exchanging."}},
+  {"n": 16, "say": "Let's check your You Do answers.", "ask": "How long is the rope now?", "look_for": {"right": "1: 6 − 2 = 4 · 12 − 8 = 4 · 3 · 344 · 2: 170 cm · 3: Fatima did 9 − 7 in the ones, not an exchange. 357 − 29 = 328", "mistake": "Writes 230 for 2: does 4 − 1 in the tens."}},
+  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "What is 463 − 38?", "look_for": {"right": "425", "mistake": "Writing 435: doing 8 − 3."}},
+  {"n": 18, "say": "Exchange a ten for 10 ones first.", "ask": "What is 265 − 38?", "look_for": {"right": "5 tens 15 ones · 227", "mistake": "Writes 233: does 8 − 5 in the ones."}},
+  {"n": 19, "say": "0 − 2 is not enough, so exchange a ten.", "ask": "How many more stickers does Layla have?", "look_for": {"right": "108", "mistake": "Writing 18: missing the 0 tens."}},
+  {"n": 20, "say": "No tens and no ones, so exchange a hundred, then a ten.", "ask": "What is 300 − 47?", "look_for": {"right": "253 chairs", "mistake": "Writing 347: doing 7 − 0 and 4 − 0."}},
+  {"n": 21, "say": "Exchange a ten, then exchange a hundred.", "ask": "What is 605 − 48?", "look_for": {"right": "557", "mistake": "Circles 643: takes the smaller digit from the bigger in each column."}},
+  {"n": 22, "say": "Work back from the answer to find each digit.", "ask": "What are the missing digits?", "look_for": {"right": "455 − 79 = 376 (5 and 9)", "mistake": "Writes 1 in the ones: does 6 − 5, not exchanges a ten."}},
+  {"n": 23, "say": "No tens, so exchange a hundred, then a ten.", "ask": "What is 302 − 45?", "look_for": {"right": "257", "mistake": "Writing 343: doing 5 − 2 and 4 − 0."}}
+ ]}

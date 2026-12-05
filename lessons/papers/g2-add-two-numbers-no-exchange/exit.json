@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add two numbers (no exchange)",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Add_two_numbers_no_exchange-exit-1",
+   "n": 1,
+   "prompt": "Work out 345 + 432.",
+   "kind": "number",
+   "answer_line": "345 + 432 = ___",
+   "read_aloud": "Say: \"Work out 345 + 432.\"",
+   "ccss": "2.NBT.B.7",
+   "source_lesson": {
+    "title": "Add two numbers (no exchange)",
+    "url": "lessons/g2-add-two-numbers-no-exchange/",
+    "problem": "Exit 1"
+   },
+   "answer": "777",
+   "answer_full": "777",
+   "work": "<p class=\"frame\">345 + 432 = <span class=\"box\"></span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we add 345 and 432 on our own.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Place value chart on the desk; no adult prompting."
+   }
+  },
+  {
+   "id": "G2_Add_two_numbers_no_exchange-exit-2",
+   "n": 2,
+   "prompt": "Work out 524 + 373. Do you need to exchange?",
+   "kind": "number",
+   "answer_line": "524 + 373 = ___\nExchange? Yes / No",
+   "read_aloud": "Say: \"Work out 524 + 373. Do you need to exchange?\"",
+   "ccss": "2.NBT.B.7",
+   "source_lesson": {
+    "title": "Add two numbers (no exchange)",
+    "url": "lessons/g2-add-two-numbers-no-exchange/",
+    "problem": "Exit 2"
+   },
+   "answer": "897 · No: every column is less than 10",
+   "answer_full": "897 · No: every column is less than 10",
+   "work": "<p class=\"frame\">524 + 373 = <span class=\"box\"></span></p><p class=\"frame\">Exchange? <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">Yes</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">No</span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we add 524 and 373 and decide about an exchange.",
+    "ell": "Read the question aloud. Students circle Yes or No.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

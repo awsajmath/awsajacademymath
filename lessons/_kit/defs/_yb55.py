@@ -77,6 +77,11 @@ def bar_graph(cats, vals, top, step=1, every=None, uh=None, cw=104, gap=36, fs=2
     return svgw(x0 + n * (cw + gap) + gap + 8, y0 + Hg + fs + 20, b, wr)
 
 
+# a row named for a color is drawn in that color (audit G2: the "Yellow" row was orange and the "Red" row yellow)
+_NAMED = {"red": "#e8574f", "blue": "#5aa9e6", "green": "#8fd18b", "yellow": "#f7d84a", "orange": "#f5a142", "purple": "#a98bd9",
+          "pink": "#f2a0c4", "white": "#ffffff", "black": "#444444", "brown": "#a9744f"}
+
+
 def pic_graph(cats, vals, key="1 child", r=20, gap=8, lab_w=120, fs=26, per=10, col=None):
     """a picture graph: one row per category, one circle per child; None = an empty row to draw in. The key under it."""
     n = len(cats)
@@ -95,7 +100,7 @@ def pic_graph(cats, vals, key="1 child", r=20, gap=8, lab_w=120, fs=26, per=10, 
             continue
         for k in range(v):
             cx = lab_w + 12 + r + k * (2 * r + gap)
-            b += f'<circle cx="{cx}" cy="{y + rh / 2}" r="{r}" fill="{col or BARS[i % 6]}" stroke="{INK}" stroke-width="2" data-cell="0"/>'
+            b += f'<circle cx="{cx}" cy="{y + rh / 2}" r="{r}" fill="{col or _NAMED.get(str(c).lower(), BARS[i % 6])}" stroke="{INK}" stroke-width="2" data-cell="0"/>'
     ky = 6 + n * rh + 34
     b += (f'<circle cx="{lab_w + 12 + r}" cy="{ky - 8}" r="{r}" fill="{col or BARS[0]}" stroke="{INK}" stroke-width="2" data-cell="0"/>'
           + T(lab_w + 22 + 2 * r, ky, f"= {key}", fs, w="700", anchor="start") + T(lab_w - 10, ky, "Key:", fs, anchor="end"))

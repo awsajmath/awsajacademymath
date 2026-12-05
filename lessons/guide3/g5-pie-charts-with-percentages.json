@@ -25,7 +25,7 @@
    "ask": "What type of angle is 120°?",
    "look_for": {
     "right": "1: 63 · 2: 24 · 3: 8 · 4: obtuse",
-    "mistake": "Saying acute."
+    "mistake": "Says acute: does not check that 120° is more than a right angle."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What percent is the whole circle?",
    "look_for": {
-    "right": "A: 100 · B: 20 · C: 20",
-    "mistake": "Saying 360."
+    "right": "5: 100 · 6: 20 · 7: 20",
+    "mistake": "Says 360: gives the degrees in a circle, not the percent."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 25% of 80?",
    "look_for": {
-    "right": "A: 100 · B: 20 · C: 20",
+    "right": "5: 100 · 6: 20 · 7: 20",
     "mistake": "Writing 3.2 by dividing by 25."
    }
   },
@@ -52,7 +52,7 @@
    "ask": "If 150 children chose, what is 10%?",
    "look_for": {
     "right": "15",
-    "mistake": "Writing 1.5."
+    "mistake": "Writes 1.5: divides 150 by 100, not 10, so finds 1%."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is the total?",
    "look_for": {
     "right": "120",
-    "mistake": "Writing 7.5 by dividing."
+    "mistake": "Writes 7.5: divides 30 by 4 instead of multiplying."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "How many chose apple and banana?",
    "look_for": {
     "right": "20; 10 (orange is also 10)",
-    "mistake": "Writing 50 and 25."
+    "mistake": "Writes 50 and 25: gives the percents, not the number of children."
    }
   },
   {
@@ -97,12 +97,12 @@
    "ask": "What is the total?",
    "look_for": {
     "right": "90 (10 × 9)",
-    "mistake": "Writing 0.9."
+    "mistake": "Writes 0.9: divides 9 by 10 instead of multiplying by 10."
    }
   },
   {
    "n": 12,
-   "say": "50% of different totals gives different amounts.",
+   "say": "Look at the total for each class.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 50% of 20 is 10. 50% of 40 is 20. The totals are different.",
@@ -115,7 +115,7 @@
    "ask": "How many chose red?",
    "look_for": {
     "right": "b) 60",
-    "mistake": "Choosing 20."
+    "mistake": "Chooses 20: thinks 20% means 20 people, not 20% of 300."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How many chose chess?",
    "look_for": {
     "right": "1: 40 · 2: 20; 32 (tennis is 28) · 3: 32 (40% is 8 × 5%: 8 × 4)",
-    "mistake": "Reading the wrong part of the chart."
+    "mistake": "Writes 25 and 40 for 2: gives the percents, not the number of people."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is the total?",
    "look_for": {
     "right": "80 (5 × 16)",
-    "mistake": "Writing 3.2 by dividing."
+    "mistake": "Writes 3.2: divides 16 by 5 instead of multiplying."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which snacks have more than 50 children?",
    "look_for": {
     "right": "A (60) and C (70)",
-    "mistake": "Circling only C."
+    "mistake": "Circles only C: picks the biggest part and does not work out A."
    }
   },
   {

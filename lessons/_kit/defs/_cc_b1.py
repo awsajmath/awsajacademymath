@@ -415,7 +415,7 @@ def wline(w=150):
 def ruler(inches=6, unit=60, obj_len=None, kind="pencil", start=0, label="inches", write=False, rule=True):
     """an inch ruler 0..inches with an object above it lined up at `start`. obj_len in inches (may be x.5 for 'about')."""
     m = 16
-    Wd = inches * unit + 2 * m + 10
+    Wd = inches * unit + 2 * m + (10 if inches < 10 else 18)
     oy = 10
     body = ""
     if obj_len:
@@ -447,7 +447,8 @@ def ruler(inches=6, unit=60, obj_len=None, kind="pencil", start=0, label="inches
         body = body.replace('stroke-dasharray="4 3"', 'stroke-dasharray="4 3" opacity="0"')
         return svg._svg(round(Wd), round(oy + 46), body)
     ry = oy + 60
-    body += f'<rect x="{m-8}" y="{ry}" width="{inches*unit+16}" height="66" rx="4" fill="#fff4c9" stroke="{INK}" stroke-width="2.4"/>'
+    ext = 8 if inches < 10 else 16                     # room past the end mark for a 2-digit number ("12" was cut off)
+    body += f'<rect x="{m-8}" y="{ry}" width="{inches*unit+8+ext}" height="66" rx="4" fill="#fff4c9" stroke="{INK}" stroke-width="2.4"/>'
     for i in range(inches * 4 + 1):
         x = m + i * unit / 4
         L = 26 if i % 4 == 0 else (16 if i % 2 == 0 else 10)

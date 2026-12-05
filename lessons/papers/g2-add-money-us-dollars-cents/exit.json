@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add money (riyals and dirhams)",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Add_money-exit-1",
+   "n": 1,
+   "prompt": "Add the money.",
+   "kind": "text",
+   "answer_line": "QR 4 and 25 dh +\nQR 2 and 30 dh =\nQR  ___ and ___  dh",
+   "read_aloud": "Say: \"Add the money.\"",
+   "ccss": "2.MD.C.8",
+   "source_lesson": {
+    "title": "Add money (riyals and dirhams)",
+    "url": "lessons/g2-add-money-us-dollars-cents/",
+    "problem": "Exit 1"
+   },
+   "answer": "QR 6 and 55 dh",
+   "answer_full": "QR 6 and 55 dh",
+   "work": "<p class=\"frame\">QR&nbsp;4&nbsp;and&nbsp;25&nbsp;dh +</p><p class=\"frame\">QR&nbsp;2&nbsp;and&nbsp;30&nbsp;dh =</p><p class=\"frame\">QR&nbsp;<span class=\"box sm\"></span> and <span class=\"box sm\"></span>&nbsp;dh</p>",
+   "teacher": {
+    "introduce": "In this problem we add 2 amounts.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G2_Add_money-exit-2",
+   "n": 2,
+   "prompt": "How much money?",
+   "kind": "text",
+   "answer_line": "QR  ___ and ___  dh",
+   "read_aloud": "Say: \"How much money?\" Point to the picture.",
+   "ccss": "2.MD.C.8",
+   "source_lesson": {
+    "title": "Add money (riyals and dirhams)",
+    "url": "lessons/g2-add-money-us-dollars-cents/",
+    "problem": "Exit 2"
+   },
+   "answer": "QR 5 and 85 dh",
+   "answer_full": "QR 5 and 85 dh",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 326 70\" width=\"326\" height=\"70\" style=\"min-height:14mm\"><rect x=\"6\" y=\"10.0\" width=\"92\" height=\"50\" rx=\"5\" fill=\"#f4f4f4\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"52.0\" y=\"42.56\" font-size=\"21\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">QR 5</text><circle cx=\"144\" cy=\"35.0\" r=\"32\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"144\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">50 dh</text><circle cx=\"220\" cy=\"35.0\" r=\"30\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"220\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">25 dh</text><circle cx=\"292\" cy=\"35.0\" r=\"28\" fill=\"#efefef\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"292\" y=\"40.5\" font-size=\"15\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">10 dh</text></svg>",
+   "work": "<p class=\"frame\">QR&nbsp;<span class=\"box sm\"></span> and <span class=\"box sm\"></span>&nbsp;dh</p>",
+   "teacher": {
+    "introduce": "In this problem we count notes and coins.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

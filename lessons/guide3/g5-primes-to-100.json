@@ -16,7 +16,7 @@
    "ask": "What time does break end?",
    "look_for": {
     "right": "1: 48 · 2: 10:15 · 3: b) 0.45 · 4: 7,511",
-    "mistake": "Writing 9:75."
+    "mistake": "Writes 9:75: adds 25 to 50 as if an hour had 100 minutes."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What are the factors of 8?",
    "look_for": {
-    "right": "A: 1, 2, 4, 8 · B: Yes: 12 ÷ 3 = 4 · C: Yes: 5 + 1 = 6",
+    "right": "5: 1, 2, 4, 8 · 6: Yes: 12 ÷ 3 = 4 · 7: Yes: 5 + 1 = 6",
     "mistake": "Leaving out 1 or 8."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Is 51 divisible by 3?",
    "look_for": {
-    "right": "A: 1, 2, 4, 8 · B: Yes: 12 ÷ 3 = 4 · C: Yes: 5 + 1 = 6",
+    "right": "5: 1, 2, 4, 8 · 6: Yes: 12 ÷ 3 = 4 · 7: Yes: 5 + 1 = 6",
     "mistake": "Saying no because 51 looks prime."
    }
   },
@@ -61,7 +61,7 @@
    "ask": "Is 7 prime or composite?",
    "look_for": {
     "right": "7: 1, 7 (prime). 8: 1, 2, 4, 8 (composite).",
-    "mistake": "Saying composite."
+    "mistake": "Says composite: thinks 7 has more factors, but only 1 × 7 makes a rectangle."
    }
   },
   {
@@ -79,12 +79,12 @@
    "ask": "What are the primes to 30?",
    "look_for": {
     "right": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29",
-    "mistake": "Leaving 9, 15, 21 or 27."
+    "mistake": "Leaves 9, 15, 21 or 27: forgets to cross out the multiples of 3."
    }
   },
   {
    "n": 10,
-   "say": "3 × 3 = 9.",
+   "say": "Try to make 9 counters into a rectangle.",
    "ask": "Is 9 prime?",
    "look_for": {
     "right": "No. 9 = 3 × 3: factors 1, 3, 9. Composite.",
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "2 is even and prime.",
+   "say": "Check the even numbers on the sieve too.",
    "ask": "Are all prime numbers odd?",
    "look_for": {
     "right": "False. 2 is prime and even: its factors are 1 and 2.",
-    "mistake": "Saying true."
+    "mistake": "Says true: forgets 2 is even and has only the factors 1 and 2."
    }
   },
   {
@@ -106,12 +106,12 @@
    "ask": "What is 24 as a product of primes?",
    "look_for": {
     "right": "24 → 4 × 6 → 2 × 2 × 2 × 3. 24 = 2 × 2 × 2 × 3.",
-    "mistake": "Stopping at 4 × 6."
+    "mistake": "Writes 4 × 6: stops before every number is prime."
    }
   },
   {
    "n": 13,
-   "say": "5 + 7 = 12, and 12 divides by 3.",
+   "say": "Use the divisibility rule for 3.",
    "ask": "Is 57 prime?",
    "look_for": {
     "right": "5 + 7 = 12, so 57 ÷ 3. 57 = 3 × 19. Not prime.",
@@ -124,7 +124,7 @@
    "ask": "Which numbers are prime?",
    "look_for": {
     "right": "1: 2, 3, 5, 7 · 2: 17, 23 · 3: Prime: any 5 of 2, 3, 5, 7, 11, 13 ... Composite: any 5 of 4, 6, 8, 9, 10, 12 ... · 4: No. 8 + 7 = 15, so 87 ÷ 3. 87 = 3 × 29.",
-    "mistake": "Circling 1 or 9."
+    "mistake": "Circles 1: thinks 1 is prime, but 1 has only 1 factor."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Is 87 prime?",
    "look_for": {
     "right": "1: 2, 3, 5, 7 · 2: 17, 23 · 3: Prime: any 5 of 2, 3, 5, 7, 11, 13 ... Composite: any 5 of 4, 6, 8, 9, 10, 12 ... · 4: No. 8 + 7 = 15, so 87 ÷ 3. 87 = 3 × 29.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Item 4: circles Yes: thinks every odd number is prime."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "5 + 7 = 12, and 12 divides by 3.",
+   "say": "Use the divisibility rule for 3.",
    "ask": "Is 57 prime?",
    "look_for": {
     "right": "5 + 7 = 12, so 57 ÷ 3. 57 = 3 × 19. Not prime.",
@@ -160,7 +160,7 @@
    "ask": "Is 13 prime?",
    "look_for": {
     "right": "1, 13. Yes, 13 is prime.",
-    "mistake": "Listing 3 as a factor."
+    "mistake": "Says 13 is not prime: thinks 3 is a factor because 13 ends in 3."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What are the primes from 31 to 50?",
    "look_for": {
     "right": "31, 37, 41, 43, 47",
-    "mistake": "Leaving 39 or 49."
+    "mistake": "Leaves 39 or 49: misses 3 × 13 and 7 × 7."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is 45 as a product of primes?",
    "look_for": {
     "right": "45 → 9 × 5 → 3 × 3 × 5.",
-    "mistake": "Stopping at 9 × 5."
+    "mistake": "Writes 9 × 5: does not split 9 into 3 × 3."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What are the prime factors of 30?",
    "look_for": {
     "right": "30 = 2 × 3 × 5",
-    "mistake": "Writing 6 × 5."
+    "mistake": "Writes 6 × 5: does not split 6 into 2 × 3."
    }
   }
  ]

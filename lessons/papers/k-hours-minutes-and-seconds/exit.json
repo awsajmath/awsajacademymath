@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Hours, minutes and seconds",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Hours_minutes_and_seconds-exit-1",
+   "n": 1,
+   "prompt": "Wash your hands. Circle the unit.",
+   "kind": "text",
+   "answer_line": "seconds minutes hours",
+   "read_aloud": "Say: \"Wash your hands. Circle the unit.\"",
+   "ccss": "1.MD.B.3",
+   "source_lesson": {
+    "title": "Hours, minutes and seconds",
+    "url": "lessons/k-hours-minutes-and-seconds/",
+    "problem": "Exit 1"
+   },
+   "answer": "seconds",
+   "answer_full": "seconds",
+   "work": "<p class=\"choices\"><span class=\"ch\">seconds</span><span class=\"ch\">minutes</span><span class=\"ch\">hours</span></p>",
+   "teacher": {
+    "introduce": "In this problem we pick a unit.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "K_Hours_minutes_and_seconds-exit-2",
+   "n": 2,
+   "prompt": "1 minute is 60 seconds. Circle True or False.",
+   "kind": "text",
+   "answer_line": "True False",
+   "read_aloud": "Say: \"1 minute is 60 seconds. Circle True or False.\"",
+   "ccss": "1.MD.B.3",
+   "source_lesson": {
+    "title": "Hours, minutes and seconds",
+    "url": "lessons/k-hours-minutes-and-seconds/",
+    "problem": "Exit 2"
+   },
+   "answer": "True",
+   "answer_full": "True",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check a fact.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

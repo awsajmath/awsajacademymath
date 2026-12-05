@@ -293,7 +293,7 @@ set_nopencil(L, {
     "prereq": [
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['20 dh', '30 dh', '40 dh'], answer='30 dh', correct_when='Points to or taps 30 dh: 30 dh', tool={'k': 'coins', 'coins': [10, 10, 10], 'bills': []}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[56, 65], answer=65, correct_when='Points to or taps 65: 65', tool={'k': 'compare', 'a': 56, 'b': 65}),
-        dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 4', 'QR 5', 'QR 6'], answer='QR 5', correct_when='Points to or taps QR 5: QR 5', tool={'k': 'coins', 'coins': [5], 'bills': [5]}),
+        dict(mode='tap', card='word', prompt='Point to the riyal note.', choices=['QR 5', '5 dh'], answer='QR 5', correct_when='Points to or taps QR 5: QR 5', tool={'k': 'coins', 'coins': [5], 'bills': [5]}),
     ],
     "ido": [
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'A: ___ dh B: ... dh.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}, {'prompt': 'A: 25 dh B: ___ dh.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}], correct_when='Says 25 and 50 (or holds up the cards): 25 dh; 50 dh; B', tool={'k': 'coins', 'coins': [10, 10, 5], 'bills': []}),
@@ -317,7 +317,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No: A is 20 dh, B is 35 dh', tool={'k': 'coins', 'coins': [5, 5, 5, 5], 'bills': []}),
     ],
     "exit": [
-        dict(mode='say', prompt='Say greater than, less than or equal to for each one.', frame='QR 4 and 15 dh is ___ QR 7 and 15 dh.', correct_when='Says it (or shows the sign cards): <; >', tool={'k': 'coins', 'coins': [], 'bills': [4]}),
+        dict(mode='say', prompt='Say greater than, less than or equal to: QR 4 and 15 dh, QR 7 and 15 dh; then QR 8 and 30 dh, QR 8 and 3 dh.', frame='QR 4 and 15 dh is ___ QR 7 and 15 dh.', correct_when='Says it (or shows the sign cards): <; >', tool={'k': 'coins', 'coins': [], 'bills': [4]}),
         dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Sara', 'Ali'], answer='Ali', correct_when='Points to or taps Ali: Ali (a riyal is worth more than a dirham)', tool={'k': 'coins', 'coins': [], 'bills': [1, 1, 1]}),
     ],
 })

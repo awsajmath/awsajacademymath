@@ -48,7 +48,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Circle the missing month.", svg=CARDS("January", "", "March"), work=choices(["February", "April"]), a="February"),
-        dict(prompt="Circle the month before July.", svg=None, work=choices(["June", "August"]), a="June"),
+        dict(wide=True, prompt="Circle the month before July.", svg=CARDS("?", "July", "August"), work=choices(["June", "August"]), a="June"),
         dict(wide=True, prompt="Look at 14 June. Circle the day.", svg=week_row("June", 14, mark=14),
              work=choices(["Sunday", "Monday", "Tuesday"]), a="Sunday"),
         dict(prompt="Tiny says: “A year has 10 months.” Circle True or False.", svg=None, work=TF + fr("{B} months"), a="False. 12 months."),

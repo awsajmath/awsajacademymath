@@ -55,6 +55,9 @@ def place(s, x, y, w=None):
 
 def thing(kind, cx, by, s):
     """an everyday object about s wide standing on the line y = by, centered on cx."""
+    if kind == "parcel":                         # Fluent Emoji package (G2 picture fixes: "the box" was drawn as a book)
+        import pictures as _pics
+        return _pics.draw("parcel", cx, by - s * 0.45, s * 0.9)
     if kind == "cube":
         c = s * 0.6
         return f'<rect x="{cx-c/2:.1f}" y="{by-c:.1f}" width="{c:.1f}" height="{c:.1f}" fill="{RED}" stroke="{INK}" stroke-width="2" data-cell="0"/>'
@@ -434,8 +437,17 @@ def boxes_on_balance(tip="left"):
     return balance(["book"], ["can"], tip)
 
 
-def dial2(value, maxv=1000, major=100, minor=50, unit="g", r=120, label_every=None, fs=22):
-    """a kitchen scale with a round dial: 0 at the top, clockwise; a red pointer at value; numbers inside the marks."""
+def dial2(value, maxv=1000, major=100, minor=50, unit="g", r=120, label_every=None, fs=22, item=None):
+    """a kitchen scale with a round dial: 0 at the top, clockwise; a red pointer at value; numbers inside the marks.
+    item: a picture kind (defs/_pk_a.pkpic, e.g. "apple") drawn on the pan, so the scale shows what it weighs."""
+    if item:
+        from defs._pk_a import pkpic
+        top = r * 0.9
+        inner = dial2(value, maxv, major, minor, unit, r, label_every, fs)
+        w = float(re.search(r'width="([0-9.]+)"', inner).group(1)); h = float(re.search(r'height="([0-9.]+)"', inner).group(1))
+        body = inner[inner.index('>') + 1:inner.rindex('</svg>')]
+        pic = pkpic(item, w / 2, top / 2 + 4, top * 0.95)
+        return nc(svg._svg(w, h + top, f'{pic}<g transform="translate(0,{top:.1f})">{body}</g>'))
     cx, cy = r + 24, r + 44
     b = (f'<rect x="{cx-r*.8:.1f}" y="4" width="{r*1.6:.1f}" height="16" rx="8" fill="#c9d3de" stroke="{INK}" stroke-width="2.5" data-cell="0"/>'
          f'<rect x="{cx-12}" y="20" width="24" height="{cy-r-30}" fill="#c9d3de" stroke="{INK}" stroke-width="2" data-cell="0"/>'

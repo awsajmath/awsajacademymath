@@ -16,7 +16,7 @@
    "ask": "What is 8 × 7?",
    "look_for": {
     "right": "1: 56 · 2: 350 · 3: 26 cm · 4: 834",
-    "mistake": "Writes 54 or 63 in box 1: uses the wrong fact."
+    "mistake": "Writes 63: mixes up 8 × 7 and 9 × 7."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 8 × 7?",
    "look_for": {
     "right": "1: 56 · 2: 350 · 3: 26 cm · 4: 834",
-    "mistake": "Writes 54 or 63 in box 1: uses the wrong fact."
+    "mistake": "Writes 63: mixes up 8 × 7 and 9 × 7."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the 3 worth in 0.34?",
    "look_for": {
-    "right": "A: b) 3 tenths · B: 10 · C: 49",
-    "mistake": "Circles 3 hundredths in box A."
+    "right": "5: b) 3 tenths · 6: 10 · 7: 49",
+    "mistake": "Circles 3 hundredths: thinks the first digit after the point is hundredths."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the 3 worth in 0.34?",
    "look_for": {
-    "right": "A: b) 3 tenths · B: 10 · C: 49",
-    "mistake": "Circles 3 hundredths in box A."
+    "right": "5: b) 3 tenths · 6: 10 · 7: 49",
+    "mistake": "Circles 3 hundredths: thinks the first digit after the point is hundredths."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 0.34 + 0.15?",
    "look_for": {
     "right": "0.49",
-    "mistake": "Writes 4.9 or 0.409."
+    "mistake": "Writes 4.9: puts the point after the 4, not before it."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "0.4 is 4 tenths, or 40 hundredths.",
+   "say": "Let's check Tiny's sum in hundredths.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "0.55 · False: 0.4 is 40 hundredths.",
@@ -142,7 +142,7 @@
    "ask": "What is 0.56 + 0.12?",
    "look_for": {
     "right": "0.68",
-    "mistake": "Writes 6.8 or 0.068."
+    "mistake": "Writes 6.8: puts the point after the 6, not before it."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "5 hundredths, not 5 tenths.",
+   "say": "Hundredths stay hundredths.",
    "ask": "What is 0.09 − 0.04?",
    "look_for": {
     "right": "5; 0.05",
@@ -178,12 +178,12 @@
    "ask": "Which sums equal 0.6?",
    "look_for": {
     "right": "0.2 + 0.4 and 0.25 + 0.35",
-    "mistake": "Circles 0.3 + 0.03: 0.03 is 3 hundredths."
+    "mistake": "Circles 0.3 + 0.03: adds the 3s without checking their places."
    }
   },
   {
    "n": 21,
-   "say": "0.1 is 1 tenth, not 1 hundredth.",
+   "say": "Check what 0.1 is worth before you subtract.",
    "ask": "Is Ron right?",
    "look_for": {
     "right": "0.53 · False: 0.1 is 1 tenth.",

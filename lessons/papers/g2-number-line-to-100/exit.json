@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Number line to 100",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Number_line_to_100-exit-1",
+   "n": 1,
+   "prompt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth?",
+   "kind": "text",
+   "answer_line": "Each interval is worth ___\nIt counts up in ___ s.",
+   "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture.",
+   "ccss": "2.MD.B.6, 2.NBT.A.1",
+   "source_lesson": {
+    "title": "Number line to 100",
+    "url": "lessons/g2-number-line-to-100/",
+    "problem": "Exit 1"
+   },
+   "answer": "10. The line counts up in 10s: 10, 20, 30, 40",
+   "answer_full": "10. The line counts up in 10s: 10, 20, 30, 40",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 88\" width=\"420\" height=\"88\"><line x1=\"18.0\" y1=\"22\" x2=\"402.0\" y2=\"22\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"9\" x2=\"34.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"104.4\" y1=\"9\" x2=\"104.4\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"174.8\" y1=\"9\" x2=\"174.8\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"245.2\" y1=\"9\" x2=\"245.2\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"315.6\" y1=\"9\" x2=\"315.6\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"386.0\" y1=\"9\" x2=\"386.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"386.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">50</text><rect x=\"73.4\" y=\"42\" width=\"62.0\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"143.8\" y=\"42\" width=\"62.0\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"214.2\" y=\"42\" width=\"62.0\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"284.6\" y=\"42\" width=\"62.0\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/></svg>",
+   "work": "<p class=\"frame\">Each interval is worth <span class=\"box\"></span></p><p class=\"frame\">It counts up in <span class=\"box\"></span>s.</p>",
+   "teacher": {
+    "introduce": "In this problem we find what each interval is worth.",
+    "say": "“Read it yourself. How many intervals?”",
+    "ell": "Read the prompt aloud; point to the 5 spaces.",
+    "tier2": "Allow a 5-part paper strip.",
+    "if_stuck": "Reteach the prerequisite: count the intervals (the spaces, not the marks), then share the whole: 100 ÷ 10 = 10."
+   }
+  },
+  {
+   "id": "G2_Number_line_to_100-exit-2",
+   "n": 2,
+   "prompt": "Draw an arrow to estimate where 75 belongs.",
+   "kind": "text",
+   "answer_line": "75 is between ___ and ___",
+   "read_aloud": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture.",
+   "ccss": "2.MD.B.6, 2.NBT.A.1",
+   "source_lesson": {
+    "title": "Number line to 100",
+    "url": "lessons/g2-number-line-to-100/",
+    "problem": "Exit 2"
+   },
+   "answer": "Halfway between 70 and 80. It is an estimate because 75 is not on a mark.",
+   "answer_full": "Halfway between 70 and 80. It is an estimate because 75 is not on a mark.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 106\" width=\"420\" height=\"106\"><line x1=\"18.0\" y1=\"54\" x2=\"402.0\" y2=\"54\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"41\" x2=\"34.0\" y2=\"67\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"69.2\" y1=\"41\" x2=\"69.2\" y2=\"67\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"104.4\" y1=\"41\" x2=\"104.4\" y2=\"67\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"139.6\" y1=\"41\" x2=\"139.6\" y2=\"67\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"174.8\" y1=\"41\" x2=\"174.8\" y2=\"67\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"210.0\" y1=\"41\" x2=\"210.0\" y2=\"67\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"245.2\" y1=\"41\" x2=\"245.2\" y2=\"67\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"280.4\" y1=\"41\" x2=\"280.4\" y2=\"67\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"315.6\" y1=\"41\" x2=\"315.6\" y2=\"67\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"350.8\" y1=\"41\" x2=\"350.8\" y2=\"67\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"386.0\" y1=\"41\" x2=\"386.0\" y2=\"67\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"93.4\" font-family=\"Andika, sans-serif\" font-size=\"20\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"104.4\" y=\"93.4\" font-family=\"Andika, sans-serif\" font-size=\"20\" fill=\"#222\" text-anchor=\"middle\">20</text><text x=\"174.8\" y=\"93.4\" font-family=\"Andika, sans-serif\" font-size=\"20\" fill=\"#222\" text-anchor=\"middle\">40</text><text x=\"245.2\" y=\"93.4\" font-family=\"Andika, sans-serif\" font-size=\"20\" fill=\"#222\" text-anchor=\"middle\">60</text><text x=\"315.6\" y=\"93.4\" font-family=\"Andika, sans-serif\" font-size=\"20\" fill=\"#222\" text-anchor=\"middle\">80</text><text x=\"386.0\" y=\"93.4\" font-family=\"Andika, sans-serif\" font-size=\"20\" fill=\"#222\" text-anchor=\"middle\">100</text></svg>",
+   "work": "<p class=\"frame\">75 is between <span class=\"box\"></span> and <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we estimate where 75 belongs.",
+    "say": "“Read it yourself. Between which marks?”",
+    "ell": "Frame: “75 is between 70 and 80.”",
+    "tier2": "Forced choice: “Is it on 70, on 80, or between?”",
+    "if_stuck": "Reteach the prerequisite: find halfway between 2 marks. Fold a paper strip in half."
+   }
+  }
+ ]
+}

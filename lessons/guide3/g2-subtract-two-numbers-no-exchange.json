@@ -1,194 +1,26 @@
-{
- "slug": "g2-subtract-two-numbers-no-exchange",
+{"slug": "g2-subtract-two-numbers-no-exchange",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we subtract in columns, starting with the ones.",
-   "ask": "Which column do we start with?",
-   "look_for": {
-    "right": "The ones.",
-    "mistake": "Starts with the hundreds."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 9 − 4?",
-   "look_for": {
-    "right": "1: 5 · 2: 77 · 3: 61 dirhams · 4: 306",
-    "mistake": "Writes 36 for box 4: leaves out the 0 tens."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What is 41 + 36?",
-   "look_for": {
-    "right": "1: 5 · 2: 77 · 3: 61 dirhams · 4: 306",
-    "mistake": "Writes 47 for 41 + 36: adds only the 6."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How many tens does 769 have?",
-   "look_for": {
-    "right": "A: 6 tens · B: 4 · C: 55",
-    "mistake": "Says 9 tens: reads the digits from the right."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is 79 − 24?",
-   "look_for": {
-    "right": "A: 6 tens · B: 4 · C: 55",
-    "mistake": "Writes 103 for 79 − 24: adds."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Make only the first number, then take away ones, tens, hundreds.",
-   "ask": "Do we make both numbers?",
-   "look_for": {
-    "right": "No, we make only the first number.",
-    "mistake": "Builds both numbers with base 10."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Make only 438, then take away 325.",
-   "ask": "What is 438 − 325?",
-   "look_for": {
-    "right": "Ones: 3 · Tens: 1 · Hundreds: 1 · 113",
-    "mistake": "Builds 325 too and gets mixed up."
-   }
-  },
-  {
-   "n": 8,
-   "say": "There are 0 ones to take away, so the 2 ones stay.",
-   "ask": "What is 652 − 340?",
-   "look_for": {
-    "right": "Ones: 2 · Tens: 1 · Hundreds: 3 · 312",
-    "mistake": "Writes 310: thinks 2 − 0 = 0."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Start with the ones, then the tens, then the hundreds.",
-   "ask": "What is 586 − 243?",
-   "look_for": {
-    "right": "343",
-    "mistake": "Starts with the hundreds and mixes up the columns."
-   }
-  },
-  {
-   "n": 10,
-   "say": "52 goes under the tens and ones.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No. 476 − 52 = 424",
-    "mistake": "Says yes: puts 5 under the hundreds."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Work back from the answer to find each digit.",
-   "ask": "What are the missing digits?",
-   "look_for": {
-    "right": "3 and 5 · 758 − 433 = 325",
-    "mistake": "Writes 13 in one box: a digit is 0 to 9."
-   }
-  },
-  {
-   "n": 12,
-   "say": "The difference is the gap, so we subtract.",
-   "ask": "What is the difference between 365 and 142?",
-   "look_for": {
-    "right": "223",
-    "mistake": "Adds: writes 507."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "Is 849 − 36 = 813 true?",
-   "look_for": {
-    "right": "1: 533 · 2: True · 3: 867 − 324 = 543",
-    "mistake": "Circles False: lines up 36 under 84."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "What are the missing digits in problem 3?",
-   "look_for": {
-    "right": "1: 533 · 2: True · 3: 867 − 324 = 543",
-    "mistake": "Writes 10 for a digit: adds 7 + 3."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 678 − 345?",
-   "look_for": {
-    "right": "333",
-    "mistake": "Starts with the hundreds and mixes up the columns."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Do the ones first in each one.",
-   "ask": "What is 697 − 254?",
-   "look_for": {
-    "right": "35 · 443",
-    "mistake": "Writes 453: does 6 − 5 for the tens."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Write a 0 when no ones are left.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "370",
-    "mistake": "Leaves the ones place blank: writes 37."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Check if each top digit is big enough.",
-   "ask": "Which calculations need no exchange?",
-   "look_for": {
-    "right": "685 − 432 and 394 − 160",
-    "mistake": "Circles 571 − 238: misses 1 − 8."
-   }
-  },
-  {
-   "n": 19,
-   "say": "The rope gets shorter, so subtract.",
-   "ask": "How long is the rope now?",
-   "look_for": {
-    "right": "232 cm",
-    "mistake": "Adds: writes 540 cm."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Take away Sunday's books, then Monday's books.",
-   "ask": "How many books are left?",
-   "look_for": {
-    "right": "486 − 125 = 361 · 361 − 140 = 221 books",
-    "mistake": "Stops at 361 and forgets Monday."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Look at each top digit and the digit under it.",
-   "ask": "Why does 579 − 236 need no exchange?",
-   "look_for": {
-    "right": "343. Each top digit is bigger: 9 > 6, 7 > 3, 5 > 2.",
-    "mistake": "Writes only 343 with no reason."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we subtract in columns, starting with the ones.", "ask": "Which column do we start with?", "look_for": {"right": "The ones.", "mistake": "Starts with the hundreds."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 9 − 4?", "look_for": {"right": "1: 5 · 2: 77 · 3: 61 dirhams · 4: 306", "mistake": "Writes 36 for box 4: leaves out the 0 tens."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 41 + 36?", "look_for": {"right": "1: 5 · 2: 77 · 3: 61 dirhams · 4: 306", "mistake": "Writes 47 for 41 + 36: adds only the 6."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many tens does 769 have?", "look_for": {"right": "5: 6 tens · 6: 4 · 7: 55", "mistake": "Says 9 tens: reads the digits from the right."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 79 − 24?", "look_for": {"right": "5: 6 tens · 6: 4 · 7: 55", "mistake": "Writes 103 for 79 − 24: adds."}},
+  {"n": 6, "say": "Make only the first number, then take away ones, tens, hundreds.", "ask": "Do we make both numbers?", "look_for": {"right": "No, we make only the first number.", "mistake": "Builds both numbers with base 10."}},
+  {"n": 7, "say": "Make only 438, then take away 325.", "ask": "What is 438 − 325?", "look_for": {"right": "Ones: 3 · Tens: 1 · Hundreds: 1 · 113", "mistake": "Writes 763: builds 325 too and adds the two numbers."}},
+  {"n": 8, "say": "Take away the ones first, then the tens, then the hundreds.", "ask": "What is 652 − 340?", "look_for": {"right": "Ones: 2 · Tens: 1 · Hundreds: 3 · 312", "mistake": "Writes 310: thinks 2 − 0 = 0."}},
+  {"n": 9, "say": "Start with the ones, then the tens, then the hundreds.", "ask": "What is 586 − 243?", "look_for": {"right": "343", "mistake": "Writes 829: adds the columns instead of taking away."}},
+  {"n": 10, "say": "Check where Tiny put the 5 and the 2.", "ask": "Is Tiny right?", "look_for": {"right": "No. 476 − 52 = 424", "mistake": "Says yes: puts 5 under the hundreds."}},
+  {"n": 11, "say": "Work back from the answer to find each digit.", "ask": "What are the missing digits?", "look_for": {"right": "3 and 5 · 758 − 433 = 325", "mistake": "Writes 13 in one box: a digit is 0 to 9."}},
+  {"n": 12, "say": "The difference is the gap, so we subtract.", "ask": "What is the difference between 365 and 142?", "look_for": {"right": "223", "mistake": "Adds: writes 507."}},
+  {"n": 13, "say": "Take away the ones, then the tens, then the hundreds.", "ask": "What is 764 − 231?", "look_for": {"right": "533", "mistake": "Writes 995: adds in every column."}},
+  {"n": 14, "say": "Line up the ones under the ones.", "ask": "Is 849 − 36 = 813 true?", "look_for": {"right": "True: 9 − 6 = 3, 4 − 3 = 1, 8 hundreds stay", "mistake": "Circles False: lines up 36 under 84."}},
+  {"n": 15, "say": "Find each missing digit, then add to check.", "ask": "What are the missing digits?", "look_for": {"right": "4 and 6 · 867 − 324 = 543 · 543 + 324 = 867", "mistake": "Writes 10 for a digit: adds 7 + 3, not subtracts."}},
+  {"n": 16, "say": "Let's check your You Do answers.", "ask": "What are the missing digits in problem 3?", "look_for": {"right": "1: 533 · 2: True · 3: 867 − 324 = 543", "mistake": "Writes 10 for a digit: adds 7 + 3."}},
+  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "What is 678 − 345?", "look_for": {"right": "333", "mistake": "Writes 1,023: adds 678 and 345 instead of taking away."}},
+  {"n": 18, "say": "Do the ones first in each one.", "ask": "What is 697 − 254?", "look_for": {"right": "35 · 443", "mistake": "Writes 951 for 697 − 254: adds in every column."}},
+  {"n": 19, "say": "Take away the ones first, then the tens, then the hundreds.", "ask": "What is the answer?", "look_for": {"right": "370", "mistake": "Leaves the ones place blank: writes 37."}},
+  {"n": 20, "say": "Check if each top digit is big enough.", "ask": "Which calculations need no exchange?", "look_for": {"right": "685 − 432 and 394 − 160", "mistake": "Circles 571 − 238: misses 1 − 8."}},
+  {"n": 21, "say": "The rope gets shorter, so subtract.", "ask": "How long is the rope now?", "look_for": {"right": "232 cm", "mistake": "Adds: writes 540 cm."}},
+  {"n": 22, "say": "Take away Sunday's books, then Monday's books.", "ask": "How many books are left?", "look_for": {"right": "486 − 125 = 361 · 361 − 140 = 221 books", "mistake": "Stops at 361 and forgets Monday."}},
+  {"n": 23, "say": "Look at each top digit and the digit under it.", "ask": "Why does 579 − 236 need no exchange?", "look_for": {"right": "343. Each top digit is bigger: 9 > 6, 7 > 3, 5 > 2.", "mistake": "Writes only 343 with no reason."}}
+ ]}

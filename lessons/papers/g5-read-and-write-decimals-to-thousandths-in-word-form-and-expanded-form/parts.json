@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 15,

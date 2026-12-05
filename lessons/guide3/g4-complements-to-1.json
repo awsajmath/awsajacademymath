@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 21 + ___ = 100?",
    "look_for": {
-    "right": "A: 3 · B: 79 · C: 20",
+    "right": "5: 3 · 6: 79 · 7: 20",
     "mistake": "Writes 89: makes each digit add to 10."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 21 + ___ = 100?",
    "look_for": {
-    "right": "A: 3 · B: 79 · C: 20",
+    "right": "5: 3 · 6: 79 · 7: 20",
     "mistake": "Writes 89: makes each digit add to 10."
    }
   },
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "Use the bond 43 + 57 = 100.",
+   "say": "Find the bond to 100 first, then use it for 0.43.",
    "ask": "What do we add to 0.43 to make 1?",
    "look_for": {
     "right": "57; 0.57",
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "Use the bond 744 + 256 = 1,000.",
+   "say": "Find the bond to 1,000 first, then use it for 0.744.",
    "ask": "What do we add to 0.744 to make 1?",
    "look_for": {
     "right": "256; 0.256",
@@ -102,8 +102,8 @@
   },
   {
    "n": 12,
-   "say": "22 hundredths and 88 hundredths make more than 100 hundredths.",
-   "ask": "What do we add to 0.22 to make 1?",
+   "say": "Write both numbers as hundredths and add them.",
+   "ask": "Is Tiny right, and what do we add to 0.22 to make 1?",
    "look_for": {
     "right": "False. 22 + 88 = 110 hundredths, more than 1. 0.22 + 0.78 = 1.",
     "mistake": "Agrees with Tiny: makes each digit add to 10."
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "6 tenths and 4 tenths make 10 tenths.",
+   "say": "Think in tenths: 0.6 is 6 tenths.",
    "ask": "What is the complement of 0.6 to 1?",
    "look_for": {
     "right": "a) 0.4",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 0.3 · 2: 0.12 + 0.88 and 0.21 + 0.79 · 3: 0.444 m; D = 0.556 m",
-    "mistake": "Makes each digit add to 10: writes 0.88 for 0.12."
+    "mistake": "Circles 0.45 + 0.65: makes each digit add to 10."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 0.3 · 2: 0.12 + 0.88 and 0.21 + 0.79 · 3: 0.444 m; D = 0.556 m",
-    "mistake": "Makes each digit add to 10: writes 0.88 for 0.12."
+    "mistake": "Circles 0.45 + 0.65: makes each digit add to 10."
    }
   },
   {

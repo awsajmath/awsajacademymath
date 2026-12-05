@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare lengths",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Compare_lengths-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "170 cm ___ 2 m",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "2.MD.A.4",
+   "source_lesson": {
+    "title": "Compare lengths",
+    "url": "lessons/g2-compare-lengths/",
+    "problem": "Exit 1"
+   },
+   "answer": "< (2 m = 200 cm)",
+   "answer_full": "< (2 m = 200 cm)",
+   "work": "<p class=\"big\">170&nbsp;cm <span class=\"box\"></span> 2&nbsp;m</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 170 cm and 2 m.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "No help: this is the check."
+   }
+  },
+  {
+   "id": "G2_Compare_lengths-exit-2",
+   "n": 2,
+   "prompt": "Order the lengths. Start with the longest.",
+   "kind": "text",
+   "answer_line": "60 mm · 8 cm · 7 cm\n___ , ___ , ___",
+   "read_aloud": "Say: \"Order the lengths. Start with the longest.\"",
+   "ccss": "2.MD.A.4",
+   "source_lesson": {
+    "title": "Compare lengths",
+    "url": "lessons/g2-compare-lengths/",
+    "problem": "Exit 2"
+   },
+   "answer": "8 cm, 7 cm, 60 mm",
+   "answer_full": "8 cm, 7 cm, 60 mm",
+   "work": "<p class=\"big\">60&nbsp;mm · 8&nbsp;cm · 7&nbsp;cm</p><p class=\"frame\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order 3 lengths, longest first.",
+    "ell": "Frame: “The longest is ___.”",
+    "tier2": "Ruler allowed."
+   }
+  }
+ ]
+}

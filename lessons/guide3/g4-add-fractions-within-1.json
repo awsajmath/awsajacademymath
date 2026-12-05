@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 1/3 = ___ /6?",
    "look_for": {
-    "right": "A: 2/6 · B: 3/6 · C: 4",
+    "right": "5: 2/6 · 6: 3/6 · 7: 4",
     "mistake": "Writes 1/6: changes only the denominator."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 1/3 = ___ /6?",
    "look_for": {
-    "right": "A: 2/6 · B: 3/6 · C: 4",
+    "right": "5: 2/6 · 6: 3/6 · 7: 4",
     "mistake": "Writes 1/6: changes only the denominator."
    }
   },
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "1/3 is 3/9, so we add ninths.",
+   "say": "Let's change 1/3 into ninths first.",
    "ask": "What is 1/3 + 1/9?",
    "look_for": {
     "right": "1/3 = 3/9; 3/9 + 1/9 = 4/9",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "1/2 is 2/4, so we add quarters.",
+   "say": "1/2 is 2/4, so we add fourths.",
    "ask": "What is 1/2 + 1/4?",
    "look_for": {
     "right": "No. 2/4 + 1/4 = 3/4.",
@@ -123,21 +123,48 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 2/4 + 1/4 = 3/4 · 2: 2/10 + 2/10 = 4/10 · 3: 3/8 + 2/8 = 5/8 · 4: 7 (1/3 = 4/12; 4/12 + 7/12 = 11/12)",
+    "right": "2/4 + 1/4 = 3/4",
     "mistake": "Adds the tops and the bottoms: writes 2/6 for 1/2 + 1/4."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Make the denominators the same first.",
+   "ask": "What is 1/5 + 2/10 ?",
    "look_for": {
-    "right": "1: 2/4 + 1/4 = 3/4 · 2: 2/10 + 2/10 = 4/10 · 3: 3/8 + 2/8 = 5/8 · 4: 7 (1/3 = 4/12; 4/12 + 7/12 = 11/12)",
-    "mistake": "Adds the tops and the bottoms: writes 2/6 for 1/2 + 1/4."
+    "right": "2/10 + 2/10 = 4/10",
+    "mistake": "Adding the denominators ( 3/15 )."
    }
   },
   {
    "n": 16,
+   "say": "We find 3/8 + 1/4 .",
+   "ask": "What is 3/8 + 1/4 ?",
+   "look_for": {
+    "right": "3/8 + 2/8 = 5/8",
+    "mistake": "Adding the denominators ( 4/12 )."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change 1/3 to twelfths first.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "7 ( 1/3 = 4/12 ; 4/12 + 7/12 = 11/12 )",
+    "mistake": "Writing 10 (11 − 1)."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 2/4 + 1/4 = 3/4 · 2: 2/10 + 2/10 = 4/10 · 3: 3/8 + 2/8 = 5/8 · 4: 7 ( 1/3 = 4/12 ; 4/12 + 7/12 = 11/12 )",
+    "mistake": "Adds the tops and the bottoms: writes 2/6 for 1/2 + 1/4."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 1/4 + 1/8?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "2/3 is 4/6, so we add sixths.",
    "ask": "What is 2/3 + 1/6?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "1/2 is 3/6, so change it first.",
    "ask": "What is 1/6 + 1/2?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Add the two amounts and write liter.",
    "ask": "How much is in the jug now?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Find the total, then compare it with 1/2.",
    "ask": "Is Mo right?",
    "look_for": {

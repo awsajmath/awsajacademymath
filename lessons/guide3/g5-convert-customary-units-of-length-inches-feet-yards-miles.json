@@ -7,7 +7,7 @@
    "ask": "How many inches are in 1 foot?",
    "look_for": {
     "right": "12 inches",
-    "mistake": "Saying 10 inches."
+    "mistake": "Says 10 inches: thinks every unit works in 10s, like metric."
    }
   },
   {
@@ -16,7 +16,7 @@
    "ask": "What is 3/4 of 20?",
    "look_for": {
     "right": "1: 96 · 2: 15 · 3: 2,232 · 4: 30°",
-    "mistake": "Writing 5."
+    "mistake": "Writes 5 for 2: finds 1/4 of 20 and stops, not taking 3 parts."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 3,508 − 1,276?",
    "look_for": {
     "right": "1: 96 · 2: 15 · 3: 2,232 · 4: 30°",
-    "mistake": "Writing 2,372."
+    "mistake": "Writes 2,372 for 3: takes 0 from 7 in the tens instead of exchanging."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many feet are in 1 yard?",
    "look_for": {
-    "right": "A: 12 · B: 3 · C: 48",
-    "mistake": "Saying 12."
+    "right": "5: 12 · 6: 3 · 7: 48",
+    "mistake": "Says 12 for 6: gives the inches in a foot, not the feet in a yard."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 4 × 12?",
    "look_for": {
-    "right": "A: 12 · B: 3 · C: 48",
-    "mistake": "Writing 44."
+    "right": "5: 12 · 6: 3 · 7: 48",
+    "mistake": "Writes 16 for 7: does 4 × 4 instead of 4 × 12."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many feet are in 1 yard?",
    "look_for": {
     "right": "3 feet",
-    "mistake": "Saying 12 feet."
+    "mistake": "Says 12 feet: mixes up the inches in a foot with the feet in a yard."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 3 × 12?",
    "look_for": {
     "right": "36",
-    "mistake": "Writing 32."
+    "mistake": "Writes 15: adds 3 + 12 instead of multiplying."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 6 × 3?",
    "look_for": {
     "right": "18",
-    "mistake": "Writing 2 by dividing."
+    "mistake": "Writes 2: divides 6 by 3 instead of multiplying."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 5 × 12?",
    "look_for": {
     "right": "60",
-    "mistake": "Writing 17."
+    "mistake": "Writes 17: adds 5 + 12 instead of multiplying."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 4 × 3?",
    "look_for": {
     "right": "12",
-    "mistake": "Writing 7."
+    "mistake": "Writes 7: adds 4 + 3 instead of multiplying."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 2 × 5,280?",
    "look_for": {
     "right": "10,560",
-    "mistake": "Writing 5,282."
+    "mistake": "Writes 5,282: adds 2 instead of multiplying by 2."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is 1,760 ÷ 440?",
    "look_for": {
     "right": "4 laps (1,760 ÷ 440 = 4)",
-    "mistake": "Writing 40."
+    "mistake": "Writes 40: does 176 ÷ 44 = 4, then adds back a zero."
    }
   }
  ]

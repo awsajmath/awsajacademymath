@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find a half of a quantity",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Find_a_half_of_a_quantity-exit-1",
+   "n": 1,
+   "prompt": "Find half of 20 counters.",
+   "kind": "text",
+   "answer_line": "Half of 20 is ___ .",
+   "read_aloud": "Say: \"Find half of 20 counters.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Find a half of a quantity",
+    "url": "lessons/k-find-a-half-of-a-quantity/",
+    "problem": "Exit 1"
+   },
+   "answer": "Half of 20 is 10.",
+   "answer_full": "Half of 20 is 10.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 424 88\" width=\"424\" height=\"88\"><circle cx=\"23.0\" cy=\"23.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"65.0\" cy=\"23.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"107.0\" cy=\"23.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"149.0\" cy=\"23.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"191.0\" cy=\"23.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"233.0\" cy=\"23.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"275.0\" cy=\"23.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"317.0\" cy=\"23.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"359.0\" cy=\"23.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"401.0\" cy=\"23.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"23.0\" cy=\"65.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"65.0\" cy=\"65.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"107.0\" cy=\"65.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"149.0\" cy=\"65.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"191.0\" cy=\"65.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"233.0\" cy=\"65.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"275.0\" cy=\"65.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"317.0\" cy=\"65.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"359.0\" cy=\"65.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"401.0\" cy=\"65.0\" r=\"12.6\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "work": "<p class=\"frame\">Half of 20 is <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we find half of 20.",
+    "ell": "Read the sentence aloud.",
+    "tier2": "Allow counters; no prompting."
+   }
+  },
+  {
+   "id": "K_Find_a_half_of_a_quantity-exit-2",
+   "n": 2,
+   "prompt": "Find the missing number.",
+   "kind": "number",
+   "answer_line": "4 is half of ___ .",
+   "read_aloud": "Say: \"Find the missing number.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Find a half of a quantity",
+    "url": "lessons/k-find-a-half-of-a-quantity/",
+    "problem": "Exit 2"
+   },
+   "answer": "8",
+   "answer_full": "8",
+   "work": "<p class=\"frame\">4 is half of <span class=\"box\"></span>.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem 4 is half of what?",
+    "ell": "Read the sentence aloud.",
+    "tier2": "Allow counters; no prompting."
+   }
+  }
+ ]
+}

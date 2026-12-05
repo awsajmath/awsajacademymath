@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 2,
+   "levels": {
+    "core": "lessons/papers/pk-continue-patterns-beyond-10-14-20/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 10,

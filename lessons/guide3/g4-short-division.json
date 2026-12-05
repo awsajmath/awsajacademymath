@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 93 ÷ 3?",
    "look_for": {
-    "right": "A: 8 · B: 10 · C: 31 (90 ÷ 3 = 30 and 3 ÷ 3 = 1)",
-    "mistake": "Writes 21 in box A: subtracts instead of dividing."
+    "right": "5: 8 · 6: 10 · 7: 31 (90 ÷ 3 = 30 and 3 ÷ 3 = 1)",
+    "mistake": "7: Writes 30: divides the 9 tens but forgets the 3 ones."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 93 ÷ 3?",
    "look_for": {
-    "right": "A: 8 · B: 10 · C: 31 (90 ÷ 3 = 30 and 3 ÷ 3 = 1)",
-    "mistake": "Writes 21 in box A: subtracts instead of dividing."
+    "right": "5: 8 · 6: 10 · 7: 31 (90 ÷ 3 = 30 and 3 ÷ 3 = 1)",
+    "mistake": "7: Writes 30: divides the 9 tens but forgets the 3 ones."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 756 ÷ 6?",
    "look_for": {
     "right": "756 ÷ 6 = 126",
-    "mistake": "Forgets the 3 left after 15 ÷ 6."
+    "mistake": "Writes 121: forgets the 3 left after 15 ÷ 6."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 296 ÷ 4?",
    "look_for": {
     "right": "296 ÷ 4 = 74",
-    "mistake": "Writes 2 ÷ 4 = 2, or stops at 0."
+    "mistake": "Writes 224: writes 2 for 2 ÷ 4 and does not exchange."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Which divisions equal 104?",
    "look_for": {
     "right": "312 ÷ 3, 624 ÷ 6 and 832 ÷ 8",
-    "mistake": "Stops after the first one."
+    "mistake": "Circles only 624 ÷ 6: does not check every card."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "There are no 6s in 5 hundreds.",
+   "say": "Start with the 5 hundreds and see if you can make a group of 6.",
    "ask": "What digit goes in the hundreds place?",
    "look_for": {
     "right": "0; 552 ÷ 6 = 92",

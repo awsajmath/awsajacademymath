@@ -16,7 +16,7 @@
    "ask": "What is 723 − 458?",
    "look_for": {
     "right": "1: 54 · 2: Yes (7 × 6 = 42) · 3: 20 · 4: 265",
-    "mistake": "Writes 56 or 45 in box 1: uses the wrong fact."
+    "mistake": "Writes 335 in box 4: takes the small digit from the big one in each place."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 723 − 458?",
    "look_for": {
     "right": "1: 54 · 2: Yes (7 × 6 = 42) · 3: 20 · 4: 265",
-    "mistake": "Writes 56 or 45 in box 1: uses the wrong fact."
+    "mistake": "Writes 335 in box 4: takes the small digit from the big one in each place."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 3 4/5 as a whole and a fraction?",
    "look_for": {
-    "right": "A: 3 + 4/5 · B: 3/5 · C: 2/8",
-    "mistake": "Writes 3 + 4 in box A: forgets the fifths."
+    "right": "5: 3 + 4/5 · 6: 3/5 · 7: 2/8",
+    "mistake": "Writes 3 + 4 in box 5: forgets the fifths."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 3 4/5 as a whole and a fraction?",
    "look_for": {
-    "right": "A: 3 + 4/5 · B: 3/5 · C: 2/8",
-    "mistake": "Writes 3 + 4 in box A: forgets the fifths."
+    "right": "5: 3 + 4/5 · 6: 3/5 · 7: 2/8",
+    "mistake": "Writes 3 + 4 in box 5: forgets the fifths."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Only the fraction part changes here.",
+   "say": "Read what Tiny says, then look at the fractions.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 5/14 − 4/14 = 1/14, so 2 1/14.",

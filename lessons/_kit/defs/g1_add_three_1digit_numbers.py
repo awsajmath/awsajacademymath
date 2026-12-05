@@ -74,7 +74,7 @@ L = dict(
         dict(stars=1, prompt="Find the total.", svg=dots3(2, 5, 8), work=fr("2 + 5 + 8 = {S}"), a="15"),
         dict(stars=1, prompt="", **cq("9 + 2 + 1 =", "12")),
         dict(stars=1, prompt="", **cq("6 + 4 + 7 =", "17")),
-        dict(stars=2, prompt="", **cq("9 + 2 + 3 =", "14")),
+        dict(stars=2, prompt="Work it out.", **cq("9 + 2 + 3 =", "14")),
         dict(stars=2, prompt="Find the missing number.", svg=tf_row(tf2(9, cell=34), tf2(0, cell=34), gap=24), work=fr("9 + {S} = 14"), a="5"),
         dict(stars=2, prompt="Ali has 6 red crayons, 6 blue crayons and 5 green crayons. How many crayons does Ali have?", multistep=True,
              work=fr("{S} crayons"), a="6 + 6 + 5 = 17 crayons"),

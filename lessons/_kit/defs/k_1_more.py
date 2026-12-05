@@ -51,7 +51,7 @@ L = dict(
         dict(prompt="Draw 1 more counter.", svg=TEN(7, cell=62, write=True), work=fr("1 more than 7 is {B}."), a="Draw 1 counter. 1 more than 7 is 8."),
         dict(wide=True, prompt="Circle 1 more than 6.", svg=TRK([1, 2, 3, 4, 5, 6, 7, 8]), a="Circle 7."),
         dict(prompt="Tiny says: “1 more than 5 is 4.” Circle True or False.", svg=TEN(5, cell=56), work=TF, a="False. 1 more than 5 is 6."),
-        dict(prompt="Write the missing number.", svg=TRK([3, 4, 5, 6], ring=(5,)), work=fr("1 more than {B} is 5."), a="4"),
+        dict(prompt="Use the track. Write the missing number in the box.", svg=TRK([3, 4, 5, 6], ring=(5,)), work=fr("1 more than {B} is 5."), a="4"),
     ],
     youdo=[
         dict(stars=1, prompt="Draw 1 more counter.", svg=TEN(3, cell=62, write=True), work=fr("1 more than 3 is {B}."), a="Draw 1 counter. 4"),
@@ -60,7 +60,7 @@ L = dict(
         dict(stars=2, prompt="Which is 1 more than 7? Circle it.", svg=TEN(7, cell=50), work=choices([6, 8, 9]), a="8"),
         dict(stars=2, prompt="Use the track. Find 1 more than 9.", svg=TRK([6, 7, 8, 9, 10], ring=(9,)), work=fr("1 more than 9 is {B}."), a="10"),
         dict(stars=2, prompt="Use the track. Find 1 more than 0.", svg=TRK([0, 1, 2, 3, 4], ring=(0,)), work=fr("1 more than 0 is {B}."), a="1"),
-        dict(stars=3, prompt="Write the missing number.", svg=TRK([6, 7, 8, 9, 10]), work=fr("1 more than {B} is 9."), a="8"),
+        dict(stars=3, prompt="Use the track. Write the missing number in the box.", svg=TRK([6, 7, 8, 9, 10]), work=fr("1 more than {B} is 9."), a="8"),
         dict(stars=3, wide=True, prompt="Color the number that is 1 more than 8.", svg=TRK([10, 9, 8, 7, 6, 5, 4, 3, 2, 1], cell=62),
              a="Color 9 (the track goes backwards)."),
     ],

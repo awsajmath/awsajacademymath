@@ -1,194 +1,27 @@
-{
- "slug": "g2-understand-the-denominators-of-unit-fractions",
+{"slug": "g2-understand-the-denominators-of-unit-fractions",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we count the equal parts to find the denominator.",
-   "ask": "What does the denominator tell us?",
-   "look_for": {
-    "right": "How many equal parts the whole is split into.",
-    "mistake": "Counts only the white parts."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 300 + 40 + 6?",
-   "look_for": {
-    "right": "1: 346 · 2: 41 · 3: 85 dirhams · 4: 4:15",
-    "mistake": "Writes 30046 for box 1: writes each part in full."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What time does the clock show?",
-   "look_for": {
-    "right": "1: 346 · 2: 41 · 3: 85 dirhams · 4: 4:15",
-    "mistake": "Writes 3:20 for box 4: mixes up the hands."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "Which shape has 1 half shaded?",
-   "look_for": {
-    "right": "A: A · B: No · C: 4",
-    "mistake": "Circles C: the 2 parts are not equal."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "How many equal parts are in the bar?",
-   "look_for": {
-    "right": "A: A · B: No · C: 4",
-    "mistake": "Writes 5 for C: counts the lines, not the parts."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check the parts are equal, then count all of them.",
-   "ask": "What is the denominator if there are 5 equal parts?",
-   "look_for": {
-    "right": "5",
-    "mistake": "Counts only the white parts: says 4."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Count all the equal parts, shaded and white.",
-   "ask": "What is the denominator?",
-   "look_for": {
-    "right": "3 equal parts. Denominator 3. 1 third",
-    "mistake": "Writes 2: counts only the white parts."
-   }
-  },
-  {
-   "n": 8,
-   "say": "The bottom number is all the equal parts.",
-   "ask": "What fraction is shaded?",
-   "look_for": {
-    "right": "6 equal parts. Denominator 6. 1 sixth",
-    "mistake": "Says the shaded part is 6: mixes up the numbers."
-   }
-  },
-  {
-   "n": 9,
-   "say": "The parts are the same size, so they are equal.",
-   "ask": "What is the denominator?",
-   "look_for": {
-    "right": "4 equal parts. Denominator 4. 1 fourth",
-    "mistake": "Says it is not fourths because the lines slant."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Count the parts, not the lines.",
-   "ask": "Is the shape split into halves, thirds or fourths?",
-   "look_for": {
-    "right": "thirds (3 equal parts)",
-    "mistake": "Circles fourths: counts the lines."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Check that the 4 parts are the same size.",
-   "ask": "Which shapes have 4 equal parts?",
-   "look_for": {
-    "right": "A, C and D (B: parts not equal)",
-    "mistake": "Circles B: it has 4 parts, but not equal."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Look at the size of each part.",
-   "ask": "Do you agree with Tiny?",
-   "look_for": {
-    "right": "No. The parts are not equal.",
-    "mistake": "Agrees with Tiny: counts 3 parts."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "Is the circle split into halves, thirds or fourths?",
-   "look_for": {
-    "right": "1: fourths · 2: A and C (B: parts not equal) · 3: No. 4 equal parts, so 1 fourth",
-    "mistake": "Circles halves for problem 1: counts the lines."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "Do you agree with Tiny in problem 3?",
-   "look_for": {
-    "right": "1: fourths · 2: A and C (B: parts not equal) · 3: No. 4 equal parts, so 1 fourth",
-    "mistake": "Agrees with Tiny: misses the middle triangle."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "How do you split a circle into 4 equal parts?",
-   "look_for": {
-    "right": "A circle cut by 2 lines through the middle into 4 equal parts.",
-    "mistake": "Draws 4 parts that are not the same size."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Count all the parts, shaded and white.",
-   "ask": "What is the denominator?",
-   "look_for": {
-    "right": "Denominator 5",
-    "mistake": "Writes 4: counts only the white parts."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Count all the parts to find the bottom number.",
-   "ask": "What fraction is shaded?",
-   "look_for": {
-    "right": "1 half (1 over 2)",
-    "mistake": "Writes 1: counts only the shaded part."
-   }
-  },
-  {
-   "n": 18,
-   "say": "The denominator is all the equal parts.",
-   "ask": "What is the denominator?",
-   "look_for": {
-    "right": "c) 6",
-    "mistake": "Circles b) 5: counts only the white parts."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Count the parts: 1, 2.",
-   "ask": "Is the square split into halves, thirds or fourths?",
-   "look_for": {
-    "right": "halves (2 equal parts)",
-    "mistake": "Circles thirds: counts the lines too."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Make 4 parts that are all the same size.",
-   "ask": "What is 1 part called?",
-   "look_for": {
-    "right": "Any 4 equal parts. 1 part is 1 fourth.",
-    "mistake": "Draws 4 parts that are not equal."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Count all the equal parts, shaded and white.",
-   "ask": "What fraction is shaded?",
-   "look_for": {
-    "right": "Denominator 6. 1 sixth",
-    "mistake": "Writes 5: counts only the white parts."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we count the equal parts to find the denominator.", "ask": "What does the denominator tell us?", "look_for": {"right": "How many equal parts the whole is split into.", "mistake": "Counts only the white parts."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 300 + 40 + 6?", "look_for": {"right": "1: 346 · 2: 41 · 3: 85 dirhams · 4: 4:15", "mistake": "Writes 30046 for box 1: writes each part in full."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What time does the clock show?", "look_for": {"right": "1: 346 · 2: 41 · 3: 85 dirhams · 4: 4:15", "mistake": "Writes 3:20 for box 4: mixes up the hands."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "Which shape has 1 half shaded?", "look_for": {"right": "5: A · 6: No · 7: 4", "mistake": "Circles C: the 2 parts are not equal."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "How many equal parts are in the bar?", "look_for": {"right": "5: A · 6: No · 7: 4", "mistake": "Writes 5 for 7: counts the lines, not the parts."}},
+  {"n": 6, "say": "Check the parts are equal, then count all of them.", "ask": "How many equal parts is this bar split into?", "look_for": {"right": "4 equal parts. The denominator is 4.", "mistake": "Says 3: counts only the white parts."}},
+  {"n": 7, "say": "Count all the equal parts, shaded and white.", "ask": "What is the denominator?", "look_for": {"right": "3 equal parts. Denominator 3. 1 third", "mistake": "Writes 2: counts only the white parts."}},
+  {"n": 8, "say": "The bottom number is all the equal parts.", "ask": "What fraction is shaded?", "look_for": {"right": "6 equal parts. Denominator 6. 1 sixth", "mistake": "Writes 1 for the denominator: counts only the shaded part."}},
+  {"n": 9, "say": "The parts are the same size, so they are equal.", "ask": "What is the denominator?", "look_for": {"right": "4 equal parts. Denominator 4. 1 fourth", "mistake": "Says it is not fourths because the lines slant."}},
+  {"n": 10, "say": "Count the parts, not the lines.", "ask": "Is the shape split into halves, thirds or fourths?", "look_for": {"right": "thirds (3 equal parts)", "mistake": "Circles fourths: counts the lines."}},
+  {"n": 11, "say": "Check that the 4 parts are the same size.", "ask": "Which shapes have 4 equal parts?", "look_for": {"right": "A, C and D (B: parts not equal)", "mistake": "Circles B: it has 4 parts, but not equal."}},
+  {"n": 12, "say": "Look at the size of each part.", "ask": "Do you agree with Tiny?", "look_for": {"right": "No. The parts are not equal.", "mistake": "Agrees with Tiny: counts 3 parts."}},
+  {"n": 13, "say": "Count the equal parts, not the lines.", "ask": "How many equal parts does the circle have?", "look_for": {"right": "fourths (4 equal parts)", "mistake": "Circles halves: counts the lines."}},
+  {"n": 14, "say": "Count all the parts, shaded and white.", "ask": "What is the denominator?", "look_for": {"right": "Denominator 5", "mistake": "Writes 4: counts only the white parts."}},
+  {"n": 15, "say": "Check the parts are equal, then count them.", "ask": "Which shapes have 1 third shaded?", "look_for": {"right": "A and C (B: parts not equal. D: 1 fourth)", "mistake": "Circles B: counts 3 parts that are not equal."}},
+  {"n": 16, "say": "Count all the equal parts in the whole.", "ask": "Do you agree with Tiny?", "look_for": {"right": "No. The whole is split into 4 equal parts, so 1 fourth is shaded.", "mistake": "Agrees with Tiny: misses one of the 4 parts."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "Do you agree with Tiny in problem 4?", "look_for": {"right": "1: fourths (4 equal parts) · 2: Denominator 5 · 3: A and C (B: parts not equal. D: 1 fourth) · 4: No. The whole is split into 4 equal parts, so 1 fourth is shaded.", "mistake": "Agrees with Tiny for 4: misses one of the 4 parts."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "How do you split a circle into 4 equal parts?", "look_for": {"right": "A circle cut by 2 lines through the middle into 4 equal parts.", "mistake": "Draws 4 parts that are not the same size."}},
+  {"n": 19, "say": "Look at the size of each part.", "ask": "Do you agree with Tiny?", "look_for": {"right": "No. The parts are not equal, so it is not 1 third.", "mistake": "Agrees with Tiny: counts 3 parts."}},
+  {"n": 20, "say": "Count all the parts to find the bottom number.", "ask": "What fraction is shaded?", "look_for": {"right": "1 half (1 over 2)", "mistake": "Writes 1: counts only the shaded part."}},
+  {"n": 21, "say": "The denominator is all the equal parts.", "ask": "What is the denominator?", "look_for": {"right": "c) 6", "mistake": "Circles b) 5: counts only the white parts."}},
+  {"n": 22, "say": "Count the equal parts, not the lines.", "ask": "Is the square split into halves, thirds or fourths?", "look_for": {"right": "halves (2 equal parts)", "mistake": "Circles thirds: counts the lines too."}},
+  {"n": 23, "say": "Make 4 parts that are all the same size.", "ask": "What is 1 part called?", "look_for": {"right": "Any 4 equal parts. 1 part is 1 fourth.", "mistake": "Draws 4 parts that are not equal."}},
+  {"n": 24, "say": "Count all the equal parts, shaded and white.", "ask": "What fraction is shaded?", "look_for": {"right": "Denominator 6. 1 sixth", "mistake": "Writes 5: counts only the white parts."}}
+ ]}

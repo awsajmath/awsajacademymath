@@ -1,167 +1,27 @@
-{
- "slug": "g2-show-measurement-data-on-a-line-plot",
+{"slug": "g2-show-measurement-data-on-a-line-plot",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we show lengths on a line plot and read it.",
-   "ask": "What does each X stand for?",
-   "look_for": {
-    "right": "One object.",
-    "mistake": "Putting Xs side by side, not stacked."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 63 + 29?",
-   "look_for": {
-    "right": "1: 40 dirhams · 2: 66 · 3: 18 · 4: 92",
-    "mistake": "Writing 812 or 82."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What is 10 more than 56?",
-   "look_for": {
-    "right": "1: 40 dirhams · 2: 66 · 3: 18 · 4: 92",
-    "mistake": "Writing 57: 1 more."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How long is the pencil?",
-   "look_for": {
-    "right": "A: 6 inches · B: 5 · C: 3",
-    "mistake": "Writing 3: reading the crayon."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "How many 4s are in 4, 6, 4, 5, 4?",
-   "look_for": {
-    "right": "A: 6 inches · B: 5 · C: 3",
-    "mistake": "Writing 5: all the numbers."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Find the length, then stack one X above it for each object.",
-   "ask": "Where do the Xs go?",
-   "look_for": {
-    "right": "Stacked above the length.",
-    "mistake": "Putting Xs side by side, not stacked."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Count the Xs above 6.",
-   "ask": "How many pencils are 6 inches long?",
-   "look_for": {
-    "right": "3 pencils",
-    "mistake": "Writing 6: the length."
-   }
-  },
-  {
-   "n": 8,
-   "say": "One X for each crayon, stacked up.",
-   "ask": "How many Xs go above 4?",
-   "look_for": {
-    "right": "3: 1 X · 4: 3 Xs · 5: 1 X",
-    "mistake": "Drawing one X for all the 4s."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Find the tallest stack of Xs.",
-   "ask": "Which length has the most Xs?",
-   "look_for": {
-    "right": "8 inches (4 ribbons)",
-    "mistake": "Writing 4: the count."
-   }
-  },
-  {
-   "n": 10,
-   "say": "One X for each straw, stacked up.",
-   "ask": "How many Xs go above 6?",
-   "look_for": {
-    "right": "5: 1 X · 6: 3 Xs · 7: 1 X",
-    "mistake": "Putting the Xs side by side."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Count the Xs above 5.",
-   "ask": "How many ribbons are 5 inches long?",
-   "look_for": {
-    "right": "2 ribbons",
-    "mistake": "Counting the Xs above 4."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Count every X on the plot.",
-   "ask": "How many leaves are there?",
-   "look_for": {
-    "right": "7 leaves",
-    "mistake": "Writing 4: the stacks."
-   }
-  },
-  {
-   "n": 13,
-   "say": "One X for each pencil in the table.",
-   "ask": "How many Xs go above 6?",
-   "look_for": {
-    "right": "6: 2 Xs · 8: 1 X",
-    "mistake": "Drawing an X above 7 too."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "How many crayons are 5 inches long?",
-   "look_for": {
-    "right": "1: 3 crayons · 2: 1 X at 2, 2 Xs at 3, 1 X at 4 · 3: 2 sticks · 4: 2 Xs at 6, 1 X at 7, 3 Xs at 8 · 5: 4 inches · 6: 2 more",
-    "mistake": "Writing 5: the length."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "How many more pencils are 7 inches than 5 inches?",
-   "look_for": {
-    "right": "1: 3 crayons · 2: 1 X at 2, 2 Xs at 3, 1 X at 4 · 3: 2 sticks · 4: 2 Xs at 6, 1 X at 7, 3 Xs at 8 · 5: 4 inches · 6: 2 more",
-    "mistake": "Missing a length."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "How many Xs go above 5?",
-   "look_for": {
-    "right": "1: 3: 1 X · 4: 1 X · 5: 3 Xs · 2: 2 spoons",
-    "mistake": "Drawing one X for all the 5s."
-   }
-  },
-  {
-   "n": 17,
-   "say": "One X for each pencil in the table.",
-   "ask": "How many Xs go above 5?",
-   "look_for": {
-    "right": "5: 2 Xs · 6: 1 X · 7: 1 X",
-    "mistake": "Skipping Fatima."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Longer than 5 means 6 or more.",
-   "ask": "How many objects are longer than 5 inches?",
-   "look_for": {
-    "right": "4 objects (6, 7, 7, 8)",
-    "mistake": "Counting the 5s too."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we show lengths on a line plot and read it.", "ask": "What does each X stand for?", "look_for": {"right": "One object.", "mistake": "Says each X is 1 inch, not 1 object."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 63 + 29?", "look_for": {"right": "1: 40 dirhams · 2: 66 · 3: 18 · 4: 92", "mistake": "Writes 82: forgets the ten from 3 + 9."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 10 more than 56?", "look_for": {"right": "1: 40 dirhams · 2: 66 · 3: 18 · 4: 92", "mistake": "Writing 57: 1 more."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How long is the pencil?", "look_for": {"right": "5: 6 inches · 6: 5 · 7: 3", "mistake": "Writing 3: reading the crayon."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "How many 4s are in 4, 6, 4, 5, 4?", "look_for": {"right": "5: 6 inches · 6: 5 · 7: 3", "mistake": "Writing 5: all the numbers."}},
+  {"n": 6, "say": "Find the length, then stack one X above it for each object.", "ask": "Where do the Xs go?", "look_for": {"right": "Stacked above the length.", "mistake": "Putting Xs side by side, not stacked."}},
+  {"n": 7, "say": "Count the Xs above 6.", "ask": "How many pencils are 6 inches long?", "look_for": {"right": "3 pencils", "mistake": "Writing 6: the length."}},
+  {"n": 8, "say": "One X for each crayon, stacked up.", "ask": "How many Xs go above 4?", "look_for": {"right": "3: 1 X · 4: 3 Xs · 5: 1 X", "mistake": "Drawing one X for all the 4s."}},
+  {"n": 9, "say": "Find the tallest stack of Xs.", "ask": "Which length has the most Xs?", "look_for": {"right": "8 inches (4 ribbons)", "mistake": "Writing 4: the count."}},
+  {"n": 10, "say": "One X for each straw, stacked up.", "ask": "How many Xs go above 6?", "look_for": {"right": "5: 1 X · 6: 3 Xs · 7: 1 X", "mistake": "Putting the Xs side by side."}},
+  {"n": 11, "say": "Count the Xs above 5.", "ask": "How many ribbons are 5 inches long?", "look_for": {"right": "2 ribbons", "mistake": "Counting the Xs above 4."}},
+  {"n": 12, "say": "Count every X on the plot.", "ask": "How many leaves are there?", "look_for": {"right": "7 leaves", "mistake": "Writing 4: the stacks."}},
+  {"n": 13, "say": "One X for each pencil in the table.", "ask": "How many Xs go above 6?", "look_for": {"right": "6: 2 Xs · 8: 1 X", "mistake": "Draws only 1 X above 6: misses that Omar and Ali are both 6."}},
+  {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "How many crayons are 5 inches long?", "look_for": {"right": "3 crayons", "mistake": "Writes 5: gives the length, not the number of crayons."}},
+  {"n": 15, "say": "Draw one X for each eraser.", "ask": "How many Xs go above 3?", "look_for": {"right": "1 X at 2, 2 Xs at 3, 1 X at 4", "mistake": "Draws 1 X above 3: misses that two erasers are 3 inches."}},
+  {"n": 16, "say": "Draw one X for each marker.", "ask": "How many Xs go above 8?", "look_for": {"right": "2 Xs at 6, 1 X at 7, 3 Xs at 8", "mistake": "Draws 2 Xs above 8: misses one of the three 8s."}},
+  {"n": 17, "say": "Count the 7s, then count the 5s.", "ask": "How many more pencils are 7 inches than 5 inches?", "look_for": {"right": "2 more (3 − 1)", "mistake": "Writes 3: gives the 7s, not how many more."}},
+  {"n": 18, "say": "Let's check your You Do answers.", "ask": "How many more pencils are 7 inches than 5 inches?", "look_for": {"right": "1: 3 crayons · 2: 1 X at 2, 2 Xs at 3, 1 X at 4 · 3: 2 Xs at 6, 1 X at 7, 3 Xs at 8 · 4: 2 more (3 − 1)", "mistake": "Writes 3 for 4: gives the 7s, not how many more."}},
+  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "How many Xs go above 5?", "look_for": {"right": "1: 3: 1 X · 4: 1 X · 5: 3 Xs · 2: 2 spoons", "mistake": "Draws one X for all the 5s."}},
+  {"n": 20, "say": "One X for each pencil in the table.", "ask": "How many Xs go above 6?", "look_for": {"right": "6: 2 Xs · 8: 1 X", "mistake": "Draws only 1 X above 6: misses that Omar and Ali are both 6."}},
+  {"n": 21, "say": "Find 6 on the line, then count the Xs.", "ask": "How many sticks are 6 inches long?", "look_for": {"right": "2 sticks", "mistake": "Writes 6: gives the length, not the number of sticks."}},
+  {"n": 22, "say": "Find the tallest column of Xs.", "ask": "Which length has the most Xs?", "look_for": {"right": "4 inches", "mistake": "Writes the number of Xs, not the length."}},
+  {"n": 23, "say": "One X for each pencil in the table.", "ask": "How many Xs go above 5?", "look_for": {"right": "5: 2 Xs · 6: 1 X · 7: 1 X", "mistake": "Skipping Fatima."}},
+  {"n": 24, "say": "Longer than 5 means 6 or more.", "ask": "How many objects are longer than 5 inches?", "look_for": {"right": "4 objects (6, 7, 7, 8)", "mistake": "Counting the 5s too."}}
+ ]}

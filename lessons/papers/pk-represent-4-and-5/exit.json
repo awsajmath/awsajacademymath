@@ -1,0 +1,45 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Represent 4 and 5",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Represent_4_and_5-exit-1",
+   "n": 1,
+   "prompt": "How many counters? Circle the number.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"How many counters? Circle the number.\" Point to the picture.",
+   "ccss": "K.CC.A.3, K.CC.B.5",
+   "source_lesson": {
+    "title": "Represent 4 and 5",
+    "url": "lessons/pk-represent-4-and-5/",
+    "problem": "Exit 1"
+   },
+   "answer": "5 (the five frame is full). Then: shows 5 fingers",
+   "answer_full": "5 (the five frame is full). Then: shows 5 fingers",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 558.0 246.0\" width=\"558.0\" height=\"246.0\"><svg x=\"0.0\" y=\"0\" width=\"558.0\" height=\"118.0\" viewBox=\"0 0 558 118\"><rect x=\"4\" y=\"4\" width=\"110\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"59.0\" cy=\"59.0\" r=\"33.462\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"114\" y=\"4\" width=\"110\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"169.0\" cy=\"59.0\" r=\"33.462\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"224\" y=\"4\" width=\"110\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"279.0\" cy=\"59.0\" r=\"33.462\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"334\" y=\"4\" width=\"110\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"389.0\" cy=\"59.0\" r=\"33.462\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"444\" y=\"4\" width=\"110\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"499.0\" cy=\"59.0\" r=\"33.462\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/></svg><svg x=\"97.0\" y=\"142.0\" width=\"364.0\" height=\"104.0\" viewBox=\"0 0 364.0 104.0\"><svg x=\"0\" y=\"0.0\" width=\"88.0\" height=\"104.0\" viewBox=\"0 0 88 104\"><rect x=\"4\" y=\"4\" width=\"80\" height=\"96\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"44.0\" y=\"73.6\" font-family=\"Andika, sans-serif\" font-size=\"60\" font-weight=\"700\" text-anchor=\"middle\">4</text></svg><svg x=\"138.0\" y=\"0.0\" width=\"88.0\" height=\"104.0\" viewBox=\"0 0 88 104\"><rect x=\"4\" y=\"4\" width=\"80\" height=\"96\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"44.0\" y=\"73.6\" font-family=\"Andika, sans-serif\" font-size=\"60\" font-weight=\"700\" text-anchor=\"middle\">5</text></svg><svg x=\"276.0\" y=\"0.0\" width=\"88.0\" height=\"104.0\" viewBox=\"0 0 88 104\"><rect x=\"4\" y=\"4\" width=\"80\" height=\"96\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"44.0\" y=\"73.6\" font-family=\"Andika, sans-serif\" font-size=\"60\" font-weight=\"700\" text-anchor=\"middle\">6</text></svg></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we say how many counters and show it on our fingers.",
+    "say": "“How many counters? Circle the number. Then show me on your fingers.”",
+    "ell": "Frame: “There are 5.”",
+    "tier2": "Allow the child to touch each counter."
+   }
+  }
+ ]
+}

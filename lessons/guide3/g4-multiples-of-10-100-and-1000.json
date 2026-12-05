@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 480 ÷ 10?",
    "look_for": {
-    "right": "A: 240 · B: 48 · C: 24",
+    "right": "5: 240 · 6: 48 · 7: 24",
     "mistake": "Writes 4,800: multiplies instead of dividing."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 480 ÷ 10?",
    "look_for": {
-    "right": "A: 240 · B: 48 · C: 24",
+    "right": "5: 240 · 6: 48 · 7: 24",
     "mistake": "Writes 4,800: multiplies instead of dividing."
    }
   },
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Times 2, then times 10.",
+   "say": "Multiply by 2, then multiply by 10.",
    "ask": "What is 12 × 20?",
    "look_for": {
     "right": "24, then 240",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 14, then 140 · 2: 10 · 2 and 100 · 1,000 · 3: b) 7 × 5 × 100 = 3,500 · 4: 48,000 · 27,000 · 5: 30 · 300",
-    "mistake": "Multiplies in one of the division steps."
+    "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 14, then 140 · 2: 10 · 2 and 100 · 1,000 · 3: b) 7 × 5 × 100 = 3,500 · 4: 48,000 · 27,000 · 5: 30 · 300",
-    "mistake": "Multiplies in one of the division steps."
+    "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What are the 2 steps for 4,200 ÷ 70?",
    "look_for": {
     "right": "1: 1,300, then 3,900 · 2: 420, then 60",
-    "mistake": "Divides by 10, then multiplies by 7."
+    "mistake": "Writes 2,940 for 4,200 ÷ 70: divides by 10, then multiplies by 7."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "60 × 30 is 6 × 3 × 100.",
+   "say": "Check each one with a fact, then count the zeros.",
    "ask": "Which sentences are true?",
    "look_for": {
     "right": "False (1,800). True. True.",
@@ -169,7 +169,7 @@
    "ask": "Which answer goes with each calculation?",
    "look_for": {
     "right": "8 × 40 = 320 · 3,200 ÷ 80 = 40 · 4 × 800 = 3,200 · 32,000 ÷ 40 = 800",
-    "mistake": "Matches 3,200 ÷ 80 to 400."
+    "mistake": "Matches 3,200 ÷ 80 to 400: divides by 8 and forgets to divide by 10."
    }
   }
  ]

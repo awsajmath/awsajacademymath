@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we read and write Roman numerals to 100.", "ask": "What is X worth?", "look_for": {"right": "X is 10.", "mistake": "Reads X as a times sign."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 48 ÷ 6?", "look_for": {"right": "1: 8 · 2: 6 vertices · 3: 65 dh · 4: 6/9", "mistake": "Circles 2/9: thinks the smaller number is greater."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 50 dh + 10 dh + 5 dh?", "look_for": {"right": "1: 8 · 2: 6 vertices · 3: 65 dh · 4: 6/9", "mistake": "Writes 5 vertices: misses a corner."}},
-  {"n": 4, "say": "Show me what you already know.", "ask": "Is IV 4 or 6?", "look_for": {"right": "A: 4 · B: 9 · C: 2", "mistake": "Says IX is 11: adds the I."}},
-  {"n": 5, "say": "Let's check what we know.", "ask": "Why is IX 9?", "look_for": {"right": "A: 4 · B: 9 · C: 2", "mistake": "Says IV is 6: adds the I instead of subtracting."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "Is IV 4 or 6?", "look_for": {"right": "5: 4 · 6: 9 · 7: 2", "mistake": "Says IX is 11: adds the I."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "Why is IX 9?", "look_for": {"right": "5: 4 · 6: 9 · 7: 2", "mistake": "Says IV is 6: adds the I instead of subtracting."}},
   {"n": 6, "say": "Read left to right and add, but a smaller value before a bigger one subtracts.", "ask": "What is XL?", "look_for": {"right": "XL is 50 − 10 = 40.", "mistake": "Says XL is 60: adds the X."}},
   {"n": 7, "say": "I add each letter: 50 + 10 + 10 + 5 + 1.", "ask": "What is LXXVI?", "look_for": {"right": "76", "mistake": "Writes 74: reads VI as 4."}},
   {"n": 8, "say": "X before L means 50 − 10.", "ask": "What is XL?", "look_for": {"right": "XL = 40 · VI = 6 · XLVI = 46", "mistake": "Writes 66: adds the X instead of subtracting."}},
@@ -17,8 +17,8 @@
   {"n": 15, "say": "Let's check your answers.", "ask": "How do we write 49?", "look_for": {"right": "1: VII · XII · XXIII · 2: 24 · 3: LV · LXXII · XLI · 4: False, 49 = XLIX", "mistake": "Says true for 4: thinks 4 of a letter is allowed."}},
   {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is XC?", "look_for": {"right": "1: LXIV · XCIX · 2: XC = 90, VII = 7, so XCVII = 97", "mistake": "Writes IC for 99: subtracts I from C."}},
   {"n": 17, "say": "Tiny says VI + IV = X.", "ask": "Is Tiny correct?", "look_for": {"right": "Yes: VI = 6, IV = 4, and 6 + 4 = 10 = X.", "mistake": "Says no: reads IV as 6."}},
-  {"n": 18, "say": "Add the letters from left to right.", "ask": "What is XVIII?", "look_for": {"right": "71 · 18", "mistake": "Writes 13 for XVIII: counts only one I."}},
+  {"n": 18, "say": "Add the letters from left to right.", "ask": "What is XVIII?", "look_for": {"right": "71 · 18", "mistake": "Writes 16 for XVIII: counts only one I."}},
   {"n": 19, "say": "Change each number to digits first.", "ask": "What is LXI + 10?", "look_for": {"right": "LXXI (71) · LXXIV (74)", "mistake": "Writes LXXIIII for 74: does not use IV."}},
   {"n": 20, "say": "Split each number into tens and ones.", "ask": "What is XIII?", "look_for": {"right": "XXVI · 13, thirteen", "mistake": "Writes XXIV for 26: mixes up IV and VI."}},
-  {"n": 21, "say": "Jack rolls V and II, which make 7.", "ask": "What else makes 7?", "look_for": {"right": "For example VI and I, or IV and III (the total is 7).", "mistake": "Picks numbers that make a different total."}}
+  {"n": 21, "say": "Jack rolls V and II, which make 7.", "ask": "What else makes 7?", "look_for": {"right": "For example VI and I, or IV and III (the total is 7).", "mistake": "Picks IV and II: reads IV as 5, so the total looks like 7."}}
  ]}

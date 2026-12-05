@@ -71,7 +71,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Read the jug.", svg=jug(400, maxv=500, major=100, minor=50, h=280, w=190), work=fr("{B} mL"), a="400 mL"),
         dict(stars=1, wide=True, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("200 mL", "500 mL"), a="200 mL < 500 mL"),
-        dict(stars=1, prompt="Read the jug.", svg=jug(300, maxv=500, major=100, minor=50, h=280, w=190), work=fr("The capacity is {B} mL."), a="500 mL"),
+        dict(stars=1, prompt="Find the capacity of the jug: the top mark.", svg=jug(300, maxv=500, major=100, minor=50, h=280, w=190), work=fr("The capacity is {B} mL."), a="500 mL"),
         dict(stars=2, prompt="Circle the jug with more water.", svg=jugs((700, 1000, 200, 100), (300, 500, 100, 50)), work=choices(["A", "B"]),
              a="A (700 mL > 300 mL)"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("1 L", "900 mL"), a="1 L > 900 mL (1,000 mL > 900 mL)"),
@@ -303,7 +303,7 @@ set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 5 × 3 with your number cards.', choices=[14, 15, 16], answer=15, correct_when='Shows 15 (the number cards): 15', tool={'k': 'array', 'rows': 3, 'cols': 5}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 56 + 32 with your number cards.', choices=[87, 88, 89], answer=88, correct_when='Shows 88 (the number cards): 88'),
-        dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[15, 16, 17], answer=16, correct_when='Shows 16 cm (the number cards): 16 cm', tool={'k': 'grid', 'cols': 7, 'rows': 5}),
+        dict(mode='hold_up', card='number', prompt='Show the perimeter of a 5 cm by 3 cm rectangle with your number cards.', choices=[15, 16, 17], answer=16, correct_when='Shows 16 cm (the number cards): 16 cm', tool={'k': 'grid', 'cols': 7, 'rows': 5}),
         dict(mode='hold_up', card='word', prompt='Show the card: 10 inches or 12 inches?', choices=['10 inches', '12 inches'], answer='12 inches', correct_when='Shows 12 inches: 12 inches', tool={'k': 'ruler', 'unit': 'in', 'length': 12, 'start': 0, 'end': 12}),
     ],
     "prereq": [
@@ -320,13 +320,13 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[240, 250, 260], answer=250, correct_when='Shows 250 mL (number cards, arrow cards or base ten): 250 mL', tool={'k': 'jug', 'value': 250, 'max': 500, 'step': 50, 'unit': 'ml'}),
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='>', correct_when='Shows > (greater than): A > B (600 mL > 400 mL)', tool={'k': 'jug', 'value': 600, 'max': 1000, 'step': 100, 'unit': 'ml'}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 1 L = 1,000 mL, so 1 L is more.', tool={'k': 'compare', 'a': 500, 'b': 1000, 'towers': False}),
-        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': 'then ___.', 'choices': [749, 750, 751], 'answer': 750, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [299, 300, 301], 'answer': 300, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 1 L, 750 mL, 300 mL', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 250, 'marks': [300, 750, 1000]}),
+        dict(mode='tap', card='word', prompt='Order 300 mL, 1 L and 750 mL from the greatest, one at a time.', steps=[{'prompt': 'The greatest is ___.', 'choices': ['300 mL', '1 L', '750 mL'], 'answer': '1 L', 'card': 'word'}, {'prompt': 'Then ___.', 'choices': ['300 mL', '1 L', '750 mL'], 'answer': '750 mL', 'card': 'word'}, {'prompt': 'Then ___.', 'choices': ['300 mL', '1 L', '750 mL'], 'answer': '300 mL', 'card': 'word'}], correct_when='Points to 1 L, then 750 mL, then 300 mL (1 L = 1,000 mL)', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 250, 'marks': [300, 750, 1000]}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[300, 400, 500], answer=400, correct_when='Shows 400 mL (number cards, arrow cards or base ten): 400 mL', tool={'k': 'jug', 'value': 400, 'max': 500, 'step': 100, 'unit': 'ml'}),
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows < (less than): 200 mL < 500 mL', tool={'k': 'compare', 'a': 200, 'b': 500, 'towers': False}),
-        dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[400, 500, 600], answer=500, correct_when='Shows 500 mL (number cards, arrow cards or base ten): 500 mL', tool={'k': 'jug', 'value': 300, 'max': 500, 'step': 100, 'unit': 'ml'}),
-        dict(mode='point', prompt='Point to the jug with more water.', correct_when='Points to A (700 mL > 300 mL)', tool={'k': 'jug', 'value': 700, 'max': 1000, 'step': 100, 'unit': 'ml'}),
+        dict(mode='hold_up', card='number', prompt='Show the capacity of the jug, the top mark, with your number cards.', choices=[400, 500, 600], answer=500, correct_when='Shows 500 mL (number cards, arrow cards or base ten): 500 mL', tool={'k': 'jug', 'value': 300, 'max': 500, 'step': 100, 'unit': 'ml'}),
+        dict(mode='tap', card='word', prompt='Jug A shows 700 mL and jug B shows 300 mL, so point to the jug with more water.', choices=['A', 'B'], answer='A', correct_when='Points to A (700 mL > 300 mL)', tool={'k': 'jug', 'value': 700, 'max': 1000, 'step': 100, 'unit': 'ml'}),
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='>', correct_when='Shows > (greater than): 1 L > 900 mL (1,000 mL > 900 mL)', tool={'k': 'compare', 'a': 1000, 'b': 900, 'towers': False}),
         dict(mode='tap', card='word', prompt='Point to the right answer.', choices=['450 mL', '1 L', '800 mL'], answer='1 L', correct_when='Points to or taps 1 L: b) 1 L', tool={'k': 'compare', 'a': 800, 'b': 1000, 'towers': False}),
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows < (less than): half a liter < 600 mL, because half a liter is 500 mL', tool={'k': 'jug', 'value': 500, 'max': 1000, 'step': 100, 'unit': 'ml'}),

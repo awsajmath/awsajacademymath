@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtract 1s across a 10",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Subtract_1s_across_a_10-exit-1",
+   "n": 1,
+   "prompt": "Use 2 jumps: 452 − 6.",
+   "kind": "text",
+   "answer_line": "452 − 6 = ___",
+   "read_aloud": "Say: \"Use 2 jumps: 452 − 6.\" Point to the picture.",
+   "ccss": "2.NBT.B.5",
+   "source_lesson": {
+    "title": "Subtract 1s across a 10",
+    "url": "lessons/g2-subtract-1s-across-a-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "−2 to 450, −4 to 446. 446.",
+   "answer_full": "−2 to 450, −4 to 446. 446.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 247\" width=\"640\" height=\"247\"><line x1=\"12\" y1=\"179\" x2=\"628\" y2=\"179\" stroke=\"#222\" stroke-width=\"3.2\"/><line x1=\"34.0\" y1=\"167\" x2=\"34.0\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"-1.0\" y=\"197.0\" width=\"70.1\" height=\"40.6\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><line x1=\"129.3\" y1=\"167\" x2=\"129.3\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"224.7\" y1=\"167\" x2=\"224.7\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"224.7\" y=\"229.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">448</text><line x1=\"320.0\" y1=\"167\" x2=\"320.0\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"415.3\" y1=\"167\" x2=\"415.3\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"380.3\" y=\"197.0\" width=\"70.1\" height=\"40.6\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><line x1=\"510.7\" y1=\"167\" x2=\"510.7\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"606.0\" y1=\"167\" x2=\"606.0\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"606.0\" y=\"229.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">452</text><path d=\"M606.0,173 Q510.7,-11.0 415.3,173\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"3.4\"/><polygon points=\"415.3,175 428.3,164 418.3,160\" fill=\"#e07b00\"/><rect x=\"474.7\" y=\"32.0\" width=\"72.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><path d=\"M415.3,173 Q224.7,-11.0 34.0,173\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"3.4\"/><polygon points=\"34.0,175 47.0,164 37.0,160\" fill=\"#e07b00\"/><rect x=\"188.7\" y=\"32.0\" width=\"72.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/></svg>",
+   "work": "<p class=\"frame\">452 − 6 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we subtract with 2 jumps.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Subtract_1s_across_a_10-exit-2",
+   "n": 2,
+   "prompt": "Does 561 − 3 cross a 10? Circle Yes or No.",
+   "kind": "text",
+   "answer_line": "Yes No\n561 − 3 = ___",
+   "read_aloud": "Say: \"Does 561 − 3 cross a 10? Circle Yes or No.\"",
+   "ccss": "2.NBT.B.5",
+   "source_lesson": {
+    "title": "Subtract 1s across a 10",
+    "url": "lessons/g2-subtract-1s-across-a-10/",
+    "problem": "Exit 2"
+   },
+   "answer": "Yes: there is only 1 one. 561 − 1 = 560, 560 − 2 = 558.",
+   "answer_full": "Yes: there is only 1 one. 561 − 1 = 560, 560 − 2 = 558.",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">561 − 3 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we decide if it crosses a 10.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

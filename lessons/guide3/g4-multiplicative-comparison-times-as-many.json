@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 5 + 5 + 5 as a multiplication?",
    "look_for": {
-    "right": "A: 3 × 5 = 15 · B: 24 · C: 16",
+    "right": "5: 3 × 5 = 15 · 6: 24 · 7: 16",
     "mistake": "Writes 5 × 5: counts the 5s wrong."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 5 + 5 + 5 as a multiplication?",
    "look_for": {
-    "right": "A: 3 × 5 = 15 · B: 24 · C: 16",
+    "right": "5: 3 × 5 = 15 · 6: 24 · 7: 16",
     "mistake": "Writes 5 × 5: counts the 5s wrong."
    }
   },
@@ -70,7 +70,7 @@
    "ask": "What are the two sentences for 35 = 5 × 7?",
    "look_for": {
     "right": "35 is 5 times as many as 7. 35 is 7 times as many as 5.",
-    "mistake": "Writes 35 is 5 times as many as 5."
+    "mistake": "Writes 35 is 5 times as many as 5: uses the same number twice."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What are the two sentences for 18 = 3 × 6?",
    "look_for": {
     "right": "18 is 3 times as many as 6. 18 is 6 times as many as 3.",
-    "mistake": "Uses the same number twice."
+    "mistake": "Writes 18 is 3 times as many as 3: uses the same number twice."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "The number after is tells how many copies.",
+   "say": "Count the 5s in the long bar.",
    "ask": "How many times as many as 5 is 20?",
    "look_for": {
     "right": "20 is 4 times as many as 5.",
@@ -196,7 +196,7 @@
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "7 and 8, because 56 = 7 × 8.",
-    "mistake": "Writes 8 and 8."
+    "mistake": "Writes 8 and 8: copies the 8 and does not find 56 ÷ 8."
    }
   }
  ]

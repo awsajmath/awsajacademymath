@@ -57,15 +57,26 @@ def rline(lo, hi, n=10, value=None, labels="all", end_boxes=False, half=True, ha
             b += f'<text x="{x:.1f}" y="{y+48}" {F} font-size="{f2}" font-weight="{wt}" fill="{col}" text-anchor="middle">{t}</text>'
             H = max(H, y + 56)
     bw = 92
+    # write-in boxes: one joined box with a space per digit of the number that goes there (Tim, 4 Dec; DESIGN_RULES 1):
+    # a thick outer border, light gray dashed dividers, a comma on the divider before the last 3 digits
+    def jrect(xc, yt, v, stroke="#111", maxw=None):
+        t = f"{v:,}"; nd = sum(c.isdigit() for c in t)
+        cw = 28 if maxw is None else max(18, min(28, (maxw - 6) / nd)); w = cw * nd; x0 = xc - w / 2; h = 38
+        out = f'<rect x="{x0:.1f}" y="{yt}" width="{w:.1f}" height="{h}" rx="6" fill="white" stroke="{stroke}" stroke-width="2.6"/>'
+        k = 0
+        for i, c in enumerate(t):
+            if not c.isdigit():
+                out += f'<text x="{x0 + k * cw:.1f}" y="{yt + h + 2}" {F} font-size="22" font-weight="900" fill="#111" text-anchor="middle">,</text>'
+                continue
+            if k: out += f'<line x1="{x0 + k * cw:.1f}" y1="{yt + 4}" x2="{x0 + k * cw:.1f}" y2="{yt + h - 4}" stroke="#888" stroke-width="2" stroke-dasharray="4 3"/>'
+            k += 1
+        return out
     if end_boxes:
-        ew = max(60, min(bw, 2 * (R - L) / n - 52))
         for v in (lo, hi):
-            x = X(v)
-            b += f'<rect x="{x-ew/2:.1f}" y="{y+26}" width="{ew:.0f}" height="36" rx="5" fill="white" stroke="#333" stroke-width="2"/>'
+            b += jrect(X(v), y + 24, v, maxw=2 * (R - L) / n + 40)
         H = max(H, y + 66)
     if half and half_box:
-        x = X(mid)
-        b += f'<rect x="{x-bw/2:.1f}" y="{y+30}" width="{bw}" height="36" rx="5" fill="white" stroke="{RED}" stroke-width="2.4"/>'
+        b += jrect(X(mid), y + 28, mid, stroke=RED)
         H = max(H, y + 70)
     if half and show_half_word:
         x = X(mid)

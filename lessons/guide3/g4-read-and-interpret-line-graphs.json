@@ -16,7 +16,7 @@
    "ask": "What is 72 ÷ 8?",
    "look_for": {
     "right": "1: 9 · 2: b) 10s · 3: 324 · 4: 26",
-    "mistake": "Writes 8 or 7 in box 1: uses the wrong fact."
+    "mistake": "Writes 8: thinks 8 × 8 = 72."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 72 ÷ 8?",
    "look_for": {
     "right": "1: 9 · 2: b) 10s · 3: 324 · 4: 26",
-    "mistake": "Writes 8 or 7 in box 1: uses the wrong fact."
+    "mistake": "Writes 8: thinks 8 × 8 = 72."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What comes next after 0, 500, 1,000?",
    "look_for": {
-    "right": "A: 1,500, 2,000 · B: 1,500 · C: 60 cm",
-    "mistake": "Writes 1,100 in box A: counts on in 100s."
+    "right": "5: 1,500, 2,000 · 6: 1,500 · 7: 60 cm",
+    "mistake": "Writes 1,100 in box 5: counts on in 100s."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "What comes next after 0, 500, 1,000?",
    "look_for": {
-    "right": "A: 1,500, 2,000 · B: 1,500 · C: 60 cm",
-    "mistake": "Writes 1,100 in box A: counts on in 100s."
+    "right": "5: 1,500, 2,000 · 6: 1,500 · 7: 60 cm",
+    "mistake": "Writes 1,100 in box 5: counts on in 100s."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is the heart rate at 2 and a half minutes?",
    "look_for": {
     "right": "about 80",
-    "mistake": "Says it is exactly 80."
+    "mistake": "Writes 75: reads the point at minute 2, not 2 and a half."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "How much warmer is Doha than London in April?",
    "look_for": {
     "right": "20 °C",
-    "mistake": "Reads the wrong line."
+    "mistake": "Writes 30: reads the Doha line but does not subtract London."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Which sentences are true?",
    "look_for": {
     "right": "a), b) and d)",
-    "mistake": "Circles only one: stops after the first true one."
+    "mistake": "Circles c): reads the last point as 90 cm, not 85 cm."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Which sentences are true?",
    "look_for": {
     "right": "a), b) and d)",
-    "mistake": "Circles only one: stops after the first true one."
+    "mistake": "Circles c): reads the last point as 90 cm, not 85 cm."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How many months is Doha above 25 °C?",
    "look_for": {
     "right": "3 months (Apr, May, Jun)",
-    "mistake": "Counts the London line."
+    "mistake": "Writes 4 months: counts March, which is 25 °C, not above it."
    }
   },
   {

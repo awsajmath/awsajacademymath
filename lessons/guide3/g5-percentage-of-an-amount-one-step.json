@@ -7,7 +7,7 @@
    "ask": "How do we find 10%?",
    "look_for": {
     "right": "Divide by 10.",
-    "mistake": "Dividing by 100."
+    "mistake": "Divides by 100: finds 1%, not 10%."
    }
   },
   {
@@ -16,7 +16,7 @@
    "ask": "What is 480 ÷ 4?",
    "look_for": {
     "right": "1: 120 · 2: 4,000 · 3: 25 · 4: 8",
-    "mistake": "Writing 12 or 1,200."
+    "mistake": "Writes 12 for 1: finds 48 ÷ 4 and drops the 0."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 1 quarter of 20?",
    "look_for": {
-    "right": "A: 312 · B: 5 · C: 1 tenth (1 over 10)",
-    "mistake": "Writing 4 by dividing by 5."
+    "right": "5: 312 · 6: 5 · 7: 1 tenth (1 over 10)",
+    "mistake": "Writes 4 for 6: divides 20 by 5, not by 4."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 10% as a fraction?",
    "look_for": {
-    "right": "A: 312 · B: 5 · C: 1 tenth (1 over 10)",
-    "mistake": "Writing 1/100."
+    "right": "5: 312 · 6: 5 · 7: 1 tenth (1 over 10)",
+    "mistake": "Writes 1/100: mixes up 10% with 1%."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 10% of 120?",
    "look_for": {
     "right": "12",
-    "mistake": "Writing 1.2."
+    "mistake": "Writes 1.2: divides 120 by 100, not 10, so finds 1%."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 50% of 120?",
    "look_for": {
     "right": "60",
-    "mistake": "Dividing by 50."
+    "mistake": "Writes 2.4: divides 120 by 50 instead of by 2."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 25% of 120?",
    "look_for": {
     "right": "30",
-    "mistake": "Dividing by 25."
+    "mistake": "Writes 4.8: divides 120 by 25 instead of by 4."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 20% of 120?",
    "look_for": {
     "right": "12; 24",
-    "mistake": "Dividing by 20."
+    "mistake": "Writes 6 for 20%: divides 120 by 20."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 10% of QR 380?",
    "look_for": {
     "right": "QR 38",
-    "mistake": "Writing QR 3.80."
+    "mistake": "Writes QR 3.80: divides by 100, not 10, so finds 1%."
    }
   },
   {
@@ -97,25 +97,25 @@
    "ask": "What is 1% of 4,000?",
    "look_for": {
     "right": "40",
-    "mistake": "Writing 400."
+    "mistake": "Writes 400: divides 4,000 by 10, not 100, so finds 10%."
    }
   },
   {
    "n": 12,
-   "say": "50% is half.",
+   "say": "Let's check Tiny's idea with 50% of 100.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. Divide by 2.",
-    "mistake": "Agreeing to divide by 50."
+    "mistake": "Circles True: thinks we divide by the percent number."
    }
   },
   {
    "n": 13,
-   "say": "25% is one quarter.",
+   "say": "Think how many lots of 25% make 100%.",
    "ask": "Which finds 25% of 640?",
    "look_for": {
     "right": "b) 640 ÷ 4 = 160",
-    "mistake": "Choosing 640 ÷ 25."
+    "mistake": "Chooses a) 640 ÷ 25: divides by the percent number."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 50% of 624?",
    "look_for": {
     "right": "1: 312 · 2: 156 · 3: 342 · 4: 1,500; 750; 250 · 5: 1,280; 256; 1,024 books",
-    "mistake": "Writing 312 for 25%."
+    "mistake": "Writes 312 for 2: finds 50%, not 25%."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many books are left?",
    "look_for": {
     "right": "1: 312 · 2: 156 · 3: 342 · 4: 1,500; 750; 250 · 5: 1,280; 256; 1,024 books",
-    "mistake": "Stopping at 1,280."
+    "mistake": "Writes 1,280 for 5: finds the books labeled on Sunday and stops."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 25% of 240?",
    "look_for": {
     "right": "1: 60; 24 · 2: 38; 76",
-    "mistake": "Writing 24 by dividing by 10."
+    "mistake": "Writes 24 for 25% of 240: divides by 10, not by 4."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Which equal 10% of 250?",
    "look_for": {
     "right": "250 ÷ 10, 25, half of 50",
-    "mistake": "Circling 250 ÷ 100."
+    "mistake": "Circles 250 ÷ 100: finds 1%, not 10%."
    }
   },
   {
@@ -160,12 +160,12 @@
    "ask": "Is 25% of 80 equal to 4?",
    "look_for": {
     "right": "True. False (20). True.",
-    "mistake": "Saying true by dividing by 20."
+    "mistake": "Circles True for 25% of 80 = 4: divides 80 by 20, not by 4."
    }
   },
   {
    "n": 19,
-   "say": "20% is 2 lots of 10%.",
+   "say": "Find 10% of 150 first.",
    "ask": "What is 20% of 150?",
    "look_for": {
     "right": "15; 30. 20% is 2 lots of 10%, so 15 × 2 = 30. 150 ÷ 20 = 7.5 is only 5%.",

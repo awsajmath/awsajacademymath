@@ -16,7 +16,7 @@
    "ask": "Which of 3, 5, 6 and 8 are factors of 12?",
    "look_for": {
     "right": "1: 63 · 2: 3 and 6 · 3: 1,725 · 4: 2,080",
-    "mistake": "Circling 8."
+    "mistake": "Circles 8: 8 is in the 4 times table, but 12 ÷ 8 is not exact."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "How many meters is 2 km 80 m?",
    "look_for": {
     "right": "1: 63 · 2: 3 and 6 · 3: 1,725 · 4: 2,080",
-    "mistake": "Writing 280 m."
+    "mistake": "Writes 280: thinks 2 km is 200 m."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 5 × 4 + 4?",
    "look_for": {
-    "right": "A: 2 × 4 (2 rows of 4 = 8) · B: 24 · C: 7",
+    "right": "5: 2 × 4 (2 rows of 4 = 8) · 6: 24 · 7: 7",
     "mistake": "Writing 40 by adding first."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 8 − 3 + 2?",
    "look_for": {
-    "right": "A: 2 × 4 (2 rows of 4 = 8) · B: 24 · C: 7",
+    "right": "5: 2 × 4 (2 rows of 4 = 8) · 6: 24 · 7: 7",
     "mistake": "Writing 3 by adding first."
    }
   },
@@ -79,7 +79,7 @@
    "ask": "What is 8 − 2 × 3?",
    "look_for": {
     "right": "8 − 2 × 3 = 8 − 6 = 2 · (8 − 2) × 3 = 6 × 3 = 18",
-    "mistake": "Writing 18 for both."
+    "mistake": "Writes 18 for both: does 8 − 2 first even with no brackets."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Multiply before you add.",
+   "say": "Use the pyramid to check Tiny's order.",
    "ask": "Is Tiny correct?",
    "look_for": {
     "right": "No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32.",
-    "mistake": "Agreeing with 32."
+    "mistake": "Circles Yes: works left to right, so 16 × 2 = 32."
    }
   },
   {
@@ -123,12 +123,30 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 4 + 3 × 5?",
    "look_for": {
-    "right": "1: 3 × 5 = 15, 4 + 15 = 19 · 2: (35 − 27) ÷ 2 = 4 · (3 + 2) × 4 = 20 · 3: 35 − 3 × 7 = 35 − 21 = 14",
+    "right": "3 × 5 = 15, 4 + 15 = 19",
     "mistake": "Writing 35 by adding first."
    }
   },
   {
    "n": 15,
+   "say": "Try, then check.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "(35 − 27) ÷ 2 = 4 · (3 + 2) × 4 = 20",
+    "mistake": "Brackets round 27 ÷ 2 (not a whole number)."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Find the start number and the groups.",
+   "ask": "How many stickers are left?",
+   "look_for": {
+    "right": "35 − 3 × 7 = 35 − 21 = 14",
+    "mistake": "Writing 35 − 3 × 7 but working it left to right (224)."
+   }
+  },
+  {
+   "n": 17,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many stickers are left?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 25 + 9 × 13?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "+ and − are on the same level.",
    "ask": "What is 10 − 3 + 4?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Do the brackets first.",
    "ask": "What is 45 ÷ (17 − 8)?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Do the brackets first.",
    "ask": "What is (4 + 3) × 5?",
    "look_for": {
@@ -173,8 +191,8 @@
    }
   },
   {
-   "n": 20,
-   "say": "Multiply before you subtract.",
+   "n": 22,
+   "say": "Use the pyramid to check the order.",
    "ask": "Is 18 − 2 × 6 equal to 96?",
    "look_for": {
     "right": "False. × first: 2 × 6 = 12, 18 − 12 = 6.",
@@ -182,17 +200,17 @@
    }
   },
   {
-   "n": 21,
-   "say": "4 groups of 1 + 2.",
+   "n": 23,
+   "say": "Look at what is in each row of counters.",
    "ask": "Which calculation matches the counters?",
    "look_for": {
     "right": "b) 4 × (1 + 2) = 12",
-    "mistake": "Choosing 4 × 1 + 2."
+    "mistake": "Picks a): does 4 × 1 first and gets 6, not 12."
    }
   },
   {
-   "n": 22,
-   "say": "Add, then take away 7 × 5.",
+   "n": 24,
+   "say": "Find the money Dora has, then the cost of the books.",
    "ask": "How much money is left?",
    "look_for": {
     "right": "100 + 25 − 7 × 5 = 125 − 35 = QR 90",

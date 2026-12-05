@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the perimeter of an 8 cm by 3 cm rectangle?",
    "look_for": {
-    "right": "A: 22 · B: regular · C: 18",
+    "right": "5: 22 · 6: regular · 7: 18",
     "mistake": "Writes 11: adds only 2 sides."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the perimeter of an 8 cm by 3 cm rectangle?",
    "look_for": {
-    "right": "A: 22 · B: regular · C: 18",
+    "right": "5: 22 · 6: regular · 7: 18",
     "mistake": "Writes 11: adds only 2 sides."
    }
   },
@@ -52,7 +52,7 @@
    "ask": "How do we find the perimeter of a regular polygon?",
    "look_for": {
     "right": "Multiply 1 side by the number of sides.",
-    "mistake": "Mixes up perimeter and area."
+    "mistake": "Writes 11 cm for the pentagon: adds 6 + 5 instead of 6 × 5."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is the perimeter of the triangle in problem 1?",
    "look_for": {
     "right": "1: 18 · 2: 24 · 3: 24 · 4: 7 · 5: A, C, E and F (all sides equal: the square, hexagon, pentagon and rhombus) · 6: False. 2 sides are inside now. 10 + 5 + 10 + 5 = 30 cm.",
-    "mistake": "Misses a side or multiplies an irregular shape."
+    "mistake": "6: circles True: counts the 2 sides that are now inside the shape."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is the perimeter of the triangle in problem 1?",
    "look_for": {
     "right": "1: 18 · 2: 24 · 3: 24 · 4: 7 · 5: A, C, E and F (all sides equal: the square, hexagon, pentagon and rhombus) · 6: False. 2 sides are inside now. 10 + 5 + 10 + 5 = 30 cm.",
-    "mistake": "Misses a side or multiplies an irregular shape."
+    "mistake": "6: circles True: counts the 2 sides that are now inside the shape."
    }
   },
   {

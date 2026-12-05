@@ -54,7 +54,7 @@ L = dict(
         dict(prompt="Which decimal is equal to 5%? Circle it.", work=mc(["0.5", "0.05", "5.0", "0.005"]), a="b) 0.05 (5 hundredths)"),
         dict(prompt="Tiny says: “0.6 is 6%.” Is Tiny right?", svg=hsq(60, cell=30),
              work=yes_no() + fr("0.6 = {B}%"), a="No. 0.6 = 6 tenths = 60 hundredths = 60%."),
-        dict(prompt="Write <, > or = in each box.", wide=True, work=CMP("0.34", "87%") + CMP("0.24", "42%") + CMP("60%", "0.6"),
+        dict(prompt="Write &lt;, &gt; or = in each box.", wide=True, work=CMP("0.34", "87%") + CMP("0.24", "42%") + CMP("60%", "0.6"),
              a="0.34 < 87% (34%). 0.24 < 42% (24%). 60% = 0.6."),
     ],
     youdo=[
@@ -62,7 +62,7 @@ L = dict(
         dict(stars=1, prompt="Write the shaded part as a percent and as a decimal.", svg=hsq(23, cell=30),
              work=fr("{B}% = {B}"), a="23% = 0.23"),
         dict(stars=1, prompt="Complete.", work=frs("7% = {B}", "0.81 = {B}%"), a="0.07. 81%."),
-        dict(stars=2, prompt="Write <, > or = in each box.", wide=True, work=CMP("0.2", "20%") + CMP("0.01", "10%") + CMP("0.56", "51%"),
+        dict(stars=2, prompt="Write &lt;, &gt; or = in each box.", wide=True, work=CMP("0.2", "20%") + CMP("0.01", "10%") + CMP("0.56", "51%"),
              a="0.2 = 20%. 0.01 < 10%. 0.56 > 51%."),
         dict(stars=2, prompt="Order from smallest to greatest. Change each to a percent first.",
              svg=pcards(["13%", "0.03", "30%", "0.33"], w=130, h=86, fs=40, gap=22), work=fr("{B}, {B}, {B}, {B}"),
@@ -77,7 +77,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write each percent as a decimal.", work=fr("30% = {B}&nbsp;&nbsp;&nbsp; 7% = {B}"), a="0.3 (or 0.30). 0.07."),
-        dict(wide=True, prompt="Write <, > or = in each box.", work=CMP("0.6", "60%") + CMP("0.05", "5%"), a="= and ="),
+        dict(wide=True, prompt="Write &lt;, &gt; or = in each box.", work=CMP("0.6", "60%") + CMP("0.05", "5%"), a="= and ="),
     ],
 )
 L["student_intro"] = "In this lesson we will write percents as decimals and decimals as percents."
@@ -149,7 +149,7 @@ attach(L, {
           "1. Shade 0.6: 6 columns. 2. Count the squares: 60. 3. Write 60%.", "Frame: “Tiny is not right because 0.6 is ___%.”",
           "Shade 6 columns and 6 squares side by side.", "Agreeing with Tiny. Response: “How many squares are in 6 columns?”", tools=[DG(60)]),
         N("In this problem we compare a decimal and a percent.", "Make both percents: 0.34 = 34% < 87%; 0.24 = 24% < 42%; 60% = 0.6.",
-          "1. Change the decimal to a percent. 2. Compare. 3. Write <, > or =.", "Frame: “I make them the same form first.”",
+          "1. Change the decimal to a percent. 2. Compare. 3. Write &lt;, &gt; or =.", "Frame: “I make them the same form first.”",
           "Shade both on hundred squares.", "Writing 0.24 > 42% (looks at digits). Response: “Change 0.24 to a percent first.”", tools=[DG(24)]),
     ],
     "youdo": [

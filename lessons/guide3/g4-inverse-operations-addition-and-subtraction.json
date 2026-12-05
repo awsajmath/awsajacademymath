@@ -3,10 +3,10 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today we learn to use the inverse to find a missing number and to check my answer.",
+   "say": "Today we learn to use the inverse to find a missing number and to check our answer.",
    "ask": "What will we learn today?",
    "look_for": {
-    "right": "We learn to use the inverse to find a missing number and to check my answer.",
+    "right": "We learn to use the inverse to find a missing number and to check our answer.",
     "mistake": "Subtracts in the wrong order to check: writes 320 − 1,039."
    }
   },
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is your estimate for 5,993 + 4,011?",
    "look_for": {
-    "right": "A: 6,200 · B: 6,000 + 4,000 = 10,000 · C: 300",
-    "mistake": "Rounds to the nearest 10, not the nearest 1,000."
+    "right": "5: 6,200 · 6: 6,000 + 4,000 = 10,000 · 7: 300",
+    "mistake": "Writes 9,000: rounds 5,993 down to 5,000."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is your estimate for 5,993 + 4,011?",
    "look_for": {
-    "right": "A: 6,200 · B: 6,000 + 4,000 = 10,000 · C: 300",
+    "right": "5: 6,200 · 6: 6,000 + 4,000 = 10,000 · 7: 300",
     "mistake": "Rounds to the nearest 10, not the nearest 1,000."
    }
   },
@@ -52,7 +52,7 @@
    "ask": "How do we check an addition?",
    "look_for": {
     "right": "Subtract one part from the whole: we should get the other part.",
-    "mistake": "Adds again instead of subtracting."
+    "mistake": "Adds 9,251 + 2,417 to check: adds again instead of subtracting."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "The subtraction starts with the whole, 1,039.",
+   "say": "Find the whole first, then look at each subtraction.",
    "ask": "Which 2 subtractions check it?",
    "look_for": {
     "right": "1,039 − 719 and 1,039 − 320",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "The check did not give back 2,350.",
+   "say": "Do the subtraction, then compare the answer with 2,350.",
    "ask": "What is the correct total?",
    "look_for": {
     "right": "1,350, not 2,350. Correct total: 4,253.",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "The whole is 1,210 + 1,210.",
+   "say": "Draw the bar and decide if the whole or a part is missing.",
    "ask": "What is Dora's number?",
    "look_for": {
     "right": "2,420",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 1,740 + 2,356 · 2: 3,000 · 1,800 · 3: 4,835 (check: 4,835 − 763 = 4,072) · 4: 2,910",
-    "mistake": "Starts the subtraction with a part, not the whole."
+    "mistake": "Circles 4,096 + 2,356 for problem 1: adds the whole and a part."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 1,740 + 2,356 · 2: 3,000 · 1,800 · 3: 4,835 (check: 4,835 − 763 = 4,072) · 4: 2,910",
-    "mistake": "Starts the subtraction with a part, not the whole."
+    "mistake": "Circles 4,096 + 2,356 for problem 1: adds the whole and a part."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "The check did not give back 2,350.",
+   "say": "Do the subtraction, then compare the answer with 2,350.",
    "ask": "What is the correct total?",
    "look_for": {
     "right": "1,350, not 2,350. Correct total: 4,253.",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "The whole is 1,210 + 1,210.",
+   "say": "Draw the bar and decide if the whole or a part is missing.",
    "ask": "What is Dora's number?",
    "look_for": {
     "right": "2,420",
@@ -169,7 +169,7 @@
    "ask": "What is the missing part?",
    "look_for": {
     "right": "3,500",
-    "mistake": "Adds the part and the whole."
+    "mistake": "Writes 8,500: adds 6,000 + 2,500 instead of subtracting."
    }
   },
   {

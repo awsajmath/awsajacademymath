@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 1 foot = ___ inches?",
    "look_for": {
-    "right": "A: 5 · B: 100 · C: 12",
+    "right": "5: 5 · 6: 100 · 7: 12",
     "mistake": "Writes 10: thinks 1 foot is 10 inches."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 1 foot = ___ inches?",
    "look_for": {
-    "right": "A: 5 · B: 100 · C: 12",
+    "right": "5: 5 · 6: 100 · 7: 12",
     "mistake": "Writes 10: thinks 1 foot is 10 inches."
    }
   },
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "10 lots of 2.2 is 22.",
+   "say": "Use the fact: 1 kg is about 2.2 lb.",
    "ask": "About how many pounds is 10 kg?",
    "look_for": {
     "right": "22 lb",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 5 cm · 2: 11 lb · 3: 36 inches · 4: 8 inches · 5: c) 8.8 lb · 6: 20 kg ≈ 44 lb and 5 kg ≈ 11 lb, so 25 kg ≈ 55 lb.",
-    "mistake": "Thinks 1 inch is about 1 cm, or 1 kg is about 1 lb."
+    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 5 cm · 2: 11 lb · 3: 36 inches · 4: 8 inches · 5: c) 8.8 lb · 6: 20 kg ≈ 44 lb and 5 kg ≈ 11 lb, so 25 kg ≈ 55 lb.",
-    "mistake": "Thinks 1 inch is about 1 cm, or 1 kg is about 1 lb."
+    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Use the fact cards for each one.",
+   "say": "Use the right fact for each one, like 1 mile ≈ 1.6 km.",
    "ask": "Is 3 inches about 3 cm?",
    "look_for": {
     "right": "True · True · False (3 inches ≈ 7.5 cm)",

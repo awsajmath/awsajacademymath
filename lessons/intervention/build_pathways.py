@@ -3,10 +3,10 @@
 
     python3 lessons/intervention/build_pathways.py
 
-Writes lessons/intervention/pathways.json and the static pages lessons/intervention/index.html (all 7 strands) and
+Writes lessons/intervention/pathways.json and the static pages lessons/intervention/index.html (all 8 strands) and
 lessons/intervention/<strand-slug>/index.html (one ladder). The site's home page reads the same JSON.
 
-The 7 strands are final (Tim). Each strand is a ladder of rungs, one per grade PK..G5, built from the prerequisite
+The 8 strands are final (Tim; the 8th, Operations and Algebra, added 4 Dec). Each strand is a ladder of rungs, one per grade PK..G5, built from the prerequisite
 chains (lessons/_kit/strands/prereq.json) and the Sheet units (strands/units.json): see build() for the rules.
 lessons/_kit/strands/build_intervention_units.py reads pathways.json to build intervention units.
 """
@@ -20,11 +20,13 @@ GNAME = {'PK': 'PK4', 'K': 'Kindergarten', 'G1': 'Grade 1', 'G2': 'Grade 2', 'G3
 STRANDS = [
     ('counting-place-value', 'Counting and Place Value', 'dots', 'Counting, number names and how many; tens and ones up to millions: read, write, compare, round.'),
     ('addition-subtraction', 'Addition and Subtraction', 'plusminus', 'Joining and separating, number bonds, mental and written methods.'),
-    ('multiplication-division-operations', 'Multiplication, Division, Operations', 'times', 'Equal groups, arrays, times tables, factors, written methods, expressions and patterns.'),
+    ('multiplication-division-operations', 'Multiplication and Division', 'times', 'Equal groups, arrays, times tables, factors, multiples and written methods.'),
     ('fractions-decimals-percentages', 'Fractions, Decimals and Percentages', 'bars', 'Equal parts, unit and non-unit fractions, equivalence, operations, decimals and percentages.'),
     ('measurement', 'Measurement', 'ruler', 'Length, mass, capacity, money, time, perimeter, area and volume.'),
     ('geometry', 'Geometry', 'shape', 'Shapes, angles, position and the coordinate plane.'),
     ('statistics-data', 'Statistics and Data', 'chart', 'Sorting and classifying, tally charts, tables, pictograms, bar charts and line plots.'),
+    # 8th and final strand (Tim, 4 Dec): split from strand 3, which keeps its slug
+    ('operations-algebra', 'Operations and Algebra', 'algebra', 'Patterns and rules, properties, order of operations, expressions, and problems with more than one step.'),
 ]
 PAGE = '''<!doctype html>
 <html lang="en">
@@ -36,6 +38,7 @@ PAGE = '''<!doctype html>
 </head>
 <body data-strand="{slug}" data-up="{up}">
 <main id="pw"><p class="pw-load">Loading the Intervention pathway…</p></main>
+<script src="{up}../player/fullscreen-link.js"></script>
 <script src="{up}pathway.js"></script>
 </body>
 </html>
@@ -126,7 +129,7 @@ def main():
         out.append({'id': sid, 'name': name, 'icon': icon, 'about': about, 'rungs': rr})
     doc = {
         'draft': False,
-        'about': 'Intervention pathway: 7 strands (final). Each strand is a ladder of rungs by grade, PK to Grade 5. Every published '
+        'about': 'Intervention pathway: 8 strands (final). Each strand is a ladder of rungs by grade, PK to Grade 5. Every published '
                  'small step sits on the rung of its own grade in its unit\'s strand (strands/units.json; steps with no CCSS code are '
                  'placed by their unit). Core steps first (on the grade\'s Essential pacing), then optional steps (Standard or Priority '
                  'pacing only, or on no pacing); within each, prerequisite order from strands/prereq.json. Lesson ids are from '

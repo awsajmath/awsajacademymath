@@ -1,203 +1,26 @@
-{
- "slug": "g2-solve-longer-by-problems-using-bar-models",
+{"slug": "g2-solve-longer-by-problems-using-bar-models",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we use a bar model to find how much longer.",
-   "ask": "How do we find how much longer?",
-   "look_for": {
-    "right": "Longer − shorter.",
-    "mistake": "Adding every time we read \"longer\"."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "Is 17 odd or even?",
-   "look_for": {
-    "right": "1: 13 · 2: 3 · 3: odd · 4: <",
-    "mistake": "Circling even."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "Which sign goes between 67 and 76?",
-   "look_for": {
-    "right": "1: 13 · 2: 3 · 3: odd · 4: <",
-    "mistake": "Circling > because 7 is bigger than 6 in the ones."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is 45 − 20?",
-   "look_for": {
-    "right": "A: 25 · B: 12 cm · C: 8",
-    "mistake": "Writing 43."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What part goes with 12 to make 20?",
-   "look_for": {
-    "right": "A: 25 · B: 12 cm · C: 8",
-    "mistake": "Writing 32: adding."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Draw a bar for each length; the gap is the difference.",
-   "ask": "What is the gap between the bars?",
-   "look_for": {
-    "right": "The difference.",
-    "mistake": "Adding every time we read \"longer\"."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Find the gap: 45 − 28.",
-   "ask": "How much longer is the red ribbon?",
-   "look_for": {
-    "right": "45 − 28 = ? · ? = 17 cm",
-    "mistake": "Writing 73: adding."
-   }
-  },
-  {
-   "n": 8,
-   "say": "The blue rope is 30 and 15 more.",
-   "ask": "How long is the blue rope?",
-   "look_for": {
-    "right": "30 + 15 = ? · ? = 45 inches",
-    "mistake": "Writing 15."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Find the gap: 9 − 5.",
-   "ask": "How much longer is the pencil?",
-   "look_for": {
-    "right": "9 − 5 = ? · ? = 4 inches",
-    "mistake": "Writing 9: the pencil's length."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Find the gap: 52 − 36.",
-   "ask": "How much longer is Omar's stick?",
-   "look_for": {
-    "right": "52 − 36 = ? · ? = 16 cm",
-    "mistake": "Writing 88: adding."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Find the gap: 7 − 2.",
-   "ask": "How much longer is the straw?",
-   "look_for": {
-    "right": "7 − 2 = ? · ? = 5 inches",
-    "mistake": "Writing 7."
-   }
-  },
-  {
-   "n": 12,
-   "say": "The yellow ribbon is 24 and 18 more.",
-   "ask": "How long is the yellow ribbon?",
-   "look_for": {
-    "right": "24 + 18 = ? · ? = 42 cm",
-    "mistake": "Writing 6: 24 − 18."
-   }
-  },
-  {
-   "n": 13,
-   "say": "The longer bar is the table, 60.",
-   "ask": "How much longer is the table?",
-   "look_for": {
-    "right": "Bars: desk 48, table 60 · 60 − 48 = ? · ? = 12 inches",
-    "mistake": "Putting 60 in the short bar."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "How much longer is the pencil?",
-   "look_for": {
-    "right": "1: 15 − 8 = ? · ? = 7 cm · 2: 6 − 2 = ? · ? = 4 inches · 3: 17 + ? = 54 · 54 − 17 = 37 · Ali runs 37 m · 4: 47 − 9 = ? · ? = 38 cm",
-    "mistake": "Writing 23: adding."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "How long is Yusuf's ribbon?",
-   "look_for": {
-    "right": "1: 15 − 8 = ? · ? = 7 cm · 2: 6 − 2 = ? · ? = 4 inches · 3: 17 + ? = 54 · 54 − 17 = 37 · Ali runs 37 m · 4: 47 − 9 = ? · ? = 38 cm",
-    "mistake": "Writing 56: adding."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "How much longer is the black ribbon?",
-   "look_for": {
-    "right": "64 − 29 = ? · ? = 35 cm",
-    "mistake": "Writing 93: adding."
-   }
-  },
-  {
-   "n": 17,
-   "say": "The yellow ribbon is 24 and 18 more.",
-   "ask": "How long is the yellow ribbon?",
-   "look_for": {
-    "right": "24 + 18 = ? · ? = 42 cm",
-    "mistake": "Writing 6: 24 − 18."
-   }
-  },
-  {
-   "n": 18,
-   "say": "The longer bar is the table, 60.",
-   "ask": "How much longer is the table?",
-   "look_for": {
-    "right": "Bars: desk 48, table 60 · 60 − 48 = ? · ? = 12 inches",
-    "mistake": "Putting 60 in the short bar."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Find the gap: 50 − 20.",
-   "ask": "How much longer is the red ribbon?",
-   "look_for": {
-    "right": "50 − 20 = ? · ? = 30 cm",
-    "mistake": "Writing 70: adding."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Find the gap: 61 − 34.",
-   "ask": "How much longer is Noor's rope?",
-   "look_for": {
-    "right": "61 − 34 = ? · ? = 27 inches",
-    "mistake": "Writing 33: taking the smaller digit each time."
-   }
-  },
-  {
-   "n": 21,
-   "say": "The red rope is 56 and 17 more.",
-   "ask": "How long is the red rope?",
-   "look_for": {
-    "right": "56 + 17 = ? · ? = 73 inches",
-    "mistake": "Writing 39: subtracting."
-   }
-  },
-  {
-   "n": 22,
-   "say": "The rug is 40 and 26 more.",
-   "ask": "How long is the rug?",
-   "look_for": {
-    "right": "40 + 26 = ? · ? = 66 inches",
-    "mistake": "Writing 14: subtracting."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we use a bar model to find how much longer.", "ask": "How do we find how much longer?", "look_for": {"right": "Longer − shorter.", "mistake": "Adding every time we read \"longer\"."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "Is 17 odd or even?", "look_for": {"right": "1: 13 · 2: 3 · 3: odd · 4: <", "mistake": "Says even for box 3: looks at the 1 ten, not the 7 ones."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Which sign goes between 67 and 76?", "look_for": {"right": "1: 13 · 2: 3 · 3: odd · 4: <", "mistake": "Circling > because 7 is bigger than 6 in the ones."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 45 − 20?", "look_for": {"right": "5: 25 · 6: 12 cm · 7: 8", "mistake": "Writes 43 for 5: takes away 2 ones, not 2 tens."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What part goes with 12 to make 20?", "look_for": {"right": "5: 25 · 6: 12 cm · 7: 8", "mistake": "Writing 32: adding."}},
+  {"n": 6, "say": "Draw a bar for each length; the gap is the difference.", "ask": "What is the gap between the bars?", "look_for": {"right": "The difference.", "mistake": "Adding every time we read \"longer\"."}},
+  {"n": 7, "say": "Find the gap: 45 − 28.", "ask": "How much longer is the red ribbon?", "look_for": {"right": "45 − 28 = ? · ? = 17 cm", "mistake": "Writing 73: adding."}},
+  {"n": 8, "say": "The blue rope is 30 and 15 more.", "ask": "How long is the blue rope?", "look_for": {"right": "30 + 15 = ? · ? = 45 inches", "mistake": "Writes 15: gives how much longer, not the whole blue rope."}},
+  {"n": 9, "say": "Find the gap: 9 − 5.", "ask": "How much longer is the pencil?", "look_for": {"right": "9 − 5 = ? · ? = 4 inches", "mistake": "Writing 9: the pencil's length."}},
+  {"n": 10, "say": "Find the gap: 52 − 36.", "ask": "How much longer is Omar's stick?", "look_for": {"right": "52 − 36 = ? · ? = 16 cm", "mistake": "Writing 88: adding."}},
+  {"n": 11, "say": "Find the gap: 7 − 2.", "ask": "How much longer is the straw?", "look_for": {"right": "7 − 2 = ? · ? = 5 inches", "mistake": "Writes 7: gives the straw's length, not the difference."}},
+  {"n": 12, "say": "The yellow ribbon is 24 and 18 more.", "ask": "How long is the yellow ribbon?", "look_for": {"right": "24 + 18 = ? · ? = 42 cm", "mistake": "Writes 6: subtracts, but the yellow ribbon is the longer one."}},
+  {"n": 13, "say": "The longer bar is the table, 60.", "ask": "How much longer is the table?", "look_for": {"right": "Bars: desk 48, table 60 · 60 − 48 = ? · ? = 12 inches", "mistake": "Puts 60 in the short bar: mixes up the table and the desk."}},
+  {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "How much longer is the pencil?", "look_for": {"right": "15 − 8 = ? · ? = 7 cm", "mistake": "Writes 23: adds 15 + 8, not finding the gap."}},
+  {"n": 15, "say": "Read each length on the ruler, then find the gap.", "ask": "How much longer is the marker?", "look_for": {"right": "6 − 2 = ? · ? = 4 inches", "mistake": "Writes 8: adds 6 + 2, not finding the gap."}},
+  {"n": 16, "say": "Count on from 17 to 54 on the line.", "ask": "How far does Ali run?", "look_for": {"right": "17 + ? = 54 · 54 − 17 = 37 · Ali runs 37 m", "mistake": "Writes 71 m: adds 17 + 54, not finding the gap."}},
+  {"n": 17, "say": "Fatima's ribbon is longer, so Yusuf's is 9 cm less.", "ask": "How long is Yusuf's ribbon?", "look_for": {"right": "47 − 9 = ? · ? = 38 cm", "mistake": "Writes 56 cm: adds 9 because of the word longer."}},
+  {"n": 18, "say": "Let's check your You Do answers.", "ask": "How long is Yusuf's ribbon?", "look_for": {"right": "1: 15 − 8 = ? · ? = 7 cm · 2: 6 − 2 = ? · ? = 4 inches · 3: 17 + ? = 54 · 54 − 17 = 37 · Ali runs 37 m · 4: 47 − 9 = ? · ? = 38 cm", "mistake": "Writing 56: adding."}},
+  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "How much longer is the black ribbon?", "look_for": {"right": "64 − 29 = ? · ? = 35 cm", "mistake": "Writing 93: adding."}},
+  {"n": 20, "say": "Find the gap: 50 − 20.", "ask": "How much longer is the red ribbon?", "look_for": {"right": "50 − 20 = ? · ? = 30 cm", "mistake": "Writing 70: adding."}},
+  {"n": 21, "say": "Find the gap: 61 − 34.", "ask": "How much longer is Noor's rope?", "look_for": {"right": "61 − 34 = ? · ? = 27 inches", "mistake": "Writing 33: taking the smaller digit each time."}},
+  {"n": 22, "say": "The red rope is 56 and 17 more.", "ask": "How long is the red rope?", "look_for": {"right": "56 + 17 = ? · ? = 73 inches", "mistake": "Writing 39: subtracting."}},
+  {"n": 23, "say": "The rug is 40 and 26 more.", "ask": "How long is the rug?", "look_for": {"right": "40 + 26 = ? · ? = 66 inches", "mistake": "Writing 14: subtracting."}}
+ ]}

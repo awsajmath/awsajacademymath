@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Meters, centimeters and millimeters",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Metres_centimetres_and_millimetres-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "50 cm ___ 1 m",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "2.MD.A.1, 4.MD.A.1",
+   "source_lesson": {
+    "title": "Meters, centimeters and millimeters",
+    "url": "lessons/g2-metres-centimetres-and-millimetres/",
+    "problem": "Exit 1"
+   },
+   "answer": "< (1 m = 100 cm)",
+   "answer_full": "< (1 m = 100 cm)",
+   "work": "<p class=\"big\">50 cm <span class=\"box\"></span> 1 m</p>",
+   "teacher": {
+    "introduce": "Compare 50 cm and 1 m.",
+    "ell": "Read aloud. Frame: “1 m is ___ cm, so 50 cm is ___ than 1 m.”",
+    "tier2": "Allow a meter stick."
+   }
+  },
+  {
+   "id": "G2_Metres_centimetres_and_millimetres-exit-2",
+   "n": 2,
+   "prompt": "1. Write 8 cm in mm. 2. Circle the longer length.",
+   "kind": "text",
+   "answer_line": "8 cm = ___ mm\n94 mm 8 cm",
+   "read_aloud": "Say: \"1. Write 8 cm in mm. 2. Circle the longer length.\"",
+   "ccss": "2.MD.A.1, 4.MD.A.1",
+   "source_lesson": {
+    "title": "Meters, centimeters and millimeters",
+    "url": "lessons/g2-metres-centimetres-and-millimetres/",
+    "problem": "Exit 2"
+   },
+   "answer": "80 mm, so 94 mm is longer",
+   "answer_full": "80 mm, so 94 mm is longer",
+   "work": "<p class=\"frame\">8 cm = <span class=\"box\"></span> mm</p><p class=\"choices\"><span class=\"ch\">94 mm</span><span class=\"ch\">8 cm</span></p>",
+   "teacher": {
+    "introduce": "Compare 94 mm and 8 cm.",
+    "ell": "Frame: “8 cm is ___ mm, so ___ is longer.”",
+    "tier2": "Allow a ruler."
+   }
+  }
+ ]
+}

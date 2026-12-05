@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Order numbers to 20",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Order_numbers_to_20-exit-1",
+   "n": 1,
+   "prompt": "Write in order, smallest first: 16, 18, 17.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture.",
+   "ccss": "K.CC.C.7, 1.NBT.B.3",
+   "source_lesson": {
+    "title": "Order numbers to 20",
+    "url": "lessons/k-order-numbers-to-20/",
+    "problem": "Exit 1"
+   },
+   "answer": "16, 17, 18",
+   "answer_full": "16, 17, 18",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 246 70\" width=\"246\" height=\"70\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"39.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">16</text><rect x=\"88\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"123.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">18</text><rect x=\"172\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"207.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">17</text></svg>",
+   "work": "<div class=\"vis\"></div>",
+   "teacher": {
+    "introduce": "In this problem we order 16, 18 and 17.",
+    "say": "“Read it yourself. Smallest first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; allow the number line.",
+    "if_stuck": "Reteach the prerequisite: compare 2 numbers on the 0 to 20 line. Ring both: the one further along is greater."
+   }
+  },
+  {
+   "id": "K_Order_numbers_to_20-exit-2",
+   "n": 2,
+   "prompt": "Write in order, greatest first: 9, 20, 19.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture.",
+   "ccss": "K.CC.C.7, 1.NBT.B.3",
+   "source_lesson": {
+    "title": "Order numbers to 20",
+    "url": "lessons/k-order-numbers-to-20/",
+    "problem": "Exit 2"
+   },
+   "answer": "20, 19, 9",
+   "answer_full": "20, 19, 9",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 246 70\" width=\"246\" height=\"70\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"39.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">9</text><rect x=\"88\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"123.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">20</text><rect x=\"172\" y=\"4\" width=\"70\" height=\"62\" rx=\"8\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"207.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" text-anchor=\"middle\">19</text></svg>",
+   "work": "<div class=\"vis\"></div>",
+   "teacher": {
+    "introduce": "In this problem we order 9, 20 and 19.",
+    "say": "“Read it yourself. Greatest first.”",
+    "ell": "Read “greatest first” aloud.",
+    "tier2": "Read aloud; point to the line.",
+    "if_stuck": "Reteach the prerequisite: a number with no ten is less than a teen number. Build both on ten frames: one has a full frame."
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Order numbers to 1,000",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Order_numbers_to_1000-exit-1",
+   "n": 1,
+   "prompt": "Order from smallest to greatest.",
+   "kind": "text",
+   "answer_line": "412 718 429 405\n___ , ___ , ___ , ___",
+   "read_aloud": "Say: \"Order from smallest to greatest.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Order numbers to 1,000",
+    "url": "lessons/g2-order-numbers-to-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "405, 412, 429, 718",
+   "answer_full": "405, 412, 429, 718",
+   "work": "<p class=\"choices\"><span class=\"ch\">412</span><span class=\"ch\">718</span><span class=\"ch\">429</span><span class=\"ch\">405</span></p><p class=\"frame\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order 4 numbers.",
+    "say": "“Read it yourself. Hundreds first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: compare 2 numbers by hundreds, then tens, then ones. Build both with base 10."
+   }
+  },
+  {
+   "id": "G2_Order_numbers_to_1000-exit-2",
+   "n": 2,
+   "prompt": "Order the prices from most to least.",
+   "kind": "text",
+   "answer_line": "195 dirhams 179 dirhams 279 dirhams 199 dirhams\n___ , ___ , ___ , ___",
+   "read_aloud": "Say: \"Order the prices from most to least.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Order numbers to 1,000",
+    "url": "lessons/g2-order-numbers-to-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "279, 199, 195, 179 dirhams",
+   "answer_full": "279, 199, 195, 179 dirhams",
+   "work": "<p class=\"choices\"><span class=\"ch\">195 dirhams</span><span class=\"ch\">179 dirhams</span><span class=\"ch\">279 dirhams</span><span class=\"ch\">199 dirhams</span></p><p class=\"frame\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order prices.",
+    "say": "“Read it yourself. Most first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: compare 2 numbers by hundreds, then tens, then ones. Build both with base 10."
+   }
+  }
+ ]
+}

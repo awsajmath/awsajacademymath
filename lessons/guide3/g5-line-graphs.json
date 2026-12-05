@@ -25,7 +25,7 @@
    "ask": "What is 11 × 7?",
    "look_for": {
     "right": "1: 77 · 2: 140 · 3: 20 · 4: 6,335",
-    "mistake": "Writing 71 or 18."
+    "mistake": "Writes 70: does 10 × 7 and forgets the extra group of 7."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What are the coordinates of P?",
    "look_for": {
-    "right": "A: (2, 5) · B: 4 · C: 14",
-    "mistake": "Writing (5, 2)."
+    "right": "5: (2, 5) · 6: 4 · 7: 14",
+    "mistake": "Writes (5, 2) for 5: reads up first, then across."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 32 − 18?",
    "look_for": {
-    "right": "A: (2, 5) · B: 4 · C: 14",
+    "right": "5: (2, 5) · 6: 4 · 7: 14",
     "mistake": "Writing 26 by taking the smaller digit from the bigger."
    }
   },
@@ -79,7 +79,7 @@
    "ask": "How tall is the plant?",
    "look_for": {
     "right": "9",
-    "mistake": "Reading the wrong week."
+    "mistake": "Writes 8: reads the nearest labeled line, not the point at 9."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The line is flat from 2 to 3 minutes.",
+   "say": "Go up from 3 minutes to the line, then across.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "True. The line is flat at 30 from 2 to 3 minutes.",
-    "mistake": "Saying false without reading the graph."
+    "mistake": "Circles False: reads the line at 4 minutes, which is 20 liters."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "How far has the bike gone after 1 hour?",
    "look_for": {
     "right": "1: 4 · 2: 14 · 3: 27 · 4: 9 − 4 = 5 · 5: Points at 20, 24, 30, 32, 28 joined in order. x axis: Time. y axis: Temperature (°C).",
-    "mistake": "Counting squares: 1 km."
+    "mistake": "Writes 1 for 1: counts 1 square, but one square is worth 4 km."
    }
   },
   {
@@ -133,16 +133,16 @@
    "ask": "How far has the bike gone after 5 hours?",
    "look_for": {
     "right": "16",
-    "mistake": "Counting squares: 4 km."
+    "mistake": "Writes 4: counts 4 squares up, but one square is worth 4 km."
    }
   },
   {
    "n": 16,
-   "say": "A flat line means no change.",
+   "say": "Look at how the line moves in each minute.",
    "ask": "When does the tank stop losing water?",
    "look_for": {
     "right": "b) from 2 to 3 minutes",
-    "mistake": "Choosing the steepest part."
+    "mistake": "Chooses a): thinks the line going down means the water stops."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "One square is worth 4 km.",
+   "say": "Find what one square is worth on the distance axis.",
    "ask": "Why is Mo wrong?",
    "look_for": {
     "right": "4; 12",
-    "mistake": "Agreeing with 3 km."
+    "mistake": "Writes 3: counts 3 squares up, as if one square is 1 km."
    }
   },
   {

@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare numbers to 1,000",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Compare_numbers_to_1000-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "538 ___ 583",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "2.NBT.A.4",
+   "source_lesson": {
+    "title": "Compare numbers to 1,000",
+    "url": "lessons/g2-compare-numbers-to-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "538 < 583",
+   "answer_full": "538 < 583",
+   "work": "<p class=\"big\">538 <span class=\"box sm\"></span> 583</p>",
+   "teacher": {
+    "introduce": "In this problem we write a sign.",
+    "say": "“Read it yourself. Hundreds first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: compare 2-digit numbers by the tens first, with rods."
+   }
+  },
+  {
+   "id": "G2_Compare_numbers_to_1000-exit-2",
+   "n": 2,
+   "prompt": "Circle all the numbers greater than 450.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Circle all the numbers greater than 450.\" Point to the picture.",
+   "ccss": "2.NBT.A.4",
+   "source_lesson": {
+    "title": "Compare numbers to 1,000",
+    "url": "lessons/g2-compare-numbers-to-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "540 and 454",
+   "answer_full": "540 and 454",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480.96000000000004 66\" width=\"480.96000000000004\" height=\"66\"><text x=\"49.620000000000005\" y=\"46\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">405</text><text x=\"176.86\" y=\"46\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">540</text><text x=\"304.1\" y=\"46\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">454</text><text x=\"431.34000000000003\" y=\"46\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">445</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we circle all the greater numbers.",
+    "say": "“Read it yourself. Check the hundreds, then the tens.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: compare by the greatest place first. Build both numbers with base 10 and compare the flats."
+   }
+  }
+ ]
+}

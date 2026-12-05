@@ -16,7 +16,7 @@
    "ask": "What is 2/3 of 12?",
    "look_for": {
     "right": "1: 56 · 2: 16 cubes · 3: 8 · 4: 7,000",
-    "mistake": "Writing 4, only 1 third."
+    "mistake": "Writes 4 for 3: finds 1/3 of 12 but does not multiply by 2."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 6,750 to the nearest thousand?",
    "look_for": {
     "right": "1: 56 · 2: 16 cubes · 3: 8 · 4: 7,000",
-    "mistake": "Writing 6,000."
+    "mistake": "Writes 6,000 for 4: rounds down, but 750 is more than 500."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 1/4 + 1/4 + 1/4?",
    "look_for": {
-    "right": "A: 3/4 inch · B: 3/4 · C: 4 (4 eighths)",
-    "mistake": "Writing 3/12."
+    "right": "5: 3/4 inch · 6: 3/4 · 7: 4 (4 eighths)",
+    "mistake": "Writes 3/12 for 6: adds the tops and adds the bottoms."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How many eighths make 1/2?",
    "look_for": {
-    "right": "A: 3/4 inch · B: 3/4 · C: 4 (4 eighths)",
-    "mistake": "Saying 2 eighths."
+    "right": "5: 3/4 inch · 6: 3/4 · 7: 4 (4 eighths)",
+    "mistake": "Writes 2 for 7: thinks the 2 in 1/2 means 2 eighths."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How many crayons are 2 inches?",
    "look_for": {
     "right": "3 crayons",
-    "mistake": "Counting all the X's."
+    "mistake": "Writes 9: counts all the X's, not just the ones above 2."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 3 × 1/2?",
    "look_for": {
     "right": "3 × 1/2 = 1 1/2 liters",
-    "mistake": "Writing 3/6."
+    "mistake": "Writes 3/6: multiplies the top and the bottom by 3."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "How many ribbons are 5/8 inch?",
    "look_for": {
     "right": "3 ribbons",
-    "mistake": "Counting the X's at 5 on the line."
+    "mistake": "Writes 9: counts all the X's, not just the ones above 5/8."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How many X's go above 1 1/2?",
    "look_for": {
     "right": "1/2 : 1 X · 1: 2 X · 1 1/2 : 3 X · 2: 1 X",
-    "mistake": "Drawing X's in the wrong place for 1 1/2."
+    "mistake": "Draws the 1 1/2 X's above 1/2: reads only the fraction part."
    }
   },
   {
@@ -106,16 +106,16 @@
    "ask": "What is 1 1/2 − 1/2?",
    "look_for": {
     "right": "1 1/2 − 1/2 = 1 kg",
-    "mistake": "Using the bags with the most X's."
+    "mistake": "Writes 1/2: uses the columns with the most X's, 3/4 and 1 1/4."
    }
   },
   {
    "n": 13,
-   "say": "4 bottles each hold 1/4 liter.",
+   "say": "Count the X's above 1/4, then multiply.",
    "ask": "What is 4 × 1/4?",
    "look_for": {
     "right": "4 × 1/4 = 1 liter",
-    "mistake": "Writing 4/16."
+    "mistake": "Writes 4/16: multiplies the top and the bottom by 4."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How many strips are 1 inch?",
    "look_for": {
     "right": "1: 3 strips · 2: 1 3/4 − 3/4 = 1 inch · 3: 1/4 + 1/4 + 1/2 + 1/2 + 1/2 + 1 = 3 liters",
-    "mistake": "Counting all the X's."
+    "mistake": "Counts all the X's in 1, not just the ones above 1 inch."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many strings are 3/4 inch?",
    "look_for": {
     "right": "3 strings",
-    "mistake": "Reading the wrong column."
+    "mistake": "Writes 7: counts all the X's, not just the ones above 3/4."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "4 bags each hold 1/2 kg.",
+   "say": "Count the X's above 1/2, then multiply.",
    "ask": "What is 4 × 1/2?",
    "look_for": {
     "right": "4 × 1/2 = 2 kg",
-    "mistake": "Writing 4/8 kg."
+    "mistake": "Writes 4/8 kg: multiplies the top and the bottom by 4."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "How many more are 3/8 inch?",
    "look_for": {
     "right": "4 − 2 = 2 more",
-    "mistake": "Adding: 6."
+    "mistake": "Writes 6: adds 4 + 2 instead of subtracting."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What is 1 3/4 − 1/4?",
    "look_for": {
     "right": "1 3/4 − 1/4 = 1 1/2 feet",
-    "mistake": "Writing 1 3/4 feet."
+    "mistake": "Writes 1 3/4 feet: gives the longest lace, not the difference."
    }
   }
  ]

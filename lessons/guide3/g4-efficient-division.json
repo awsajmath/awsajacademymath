@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 852 ÷ 4?",
    "look_for": {
-    "right": "A: 20 · B: 4 · C: 213",
+    "right": "5: 20 · 6: 4 · 7: 213",
     "mistake": "Forgets to exchange the remainder ten."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 852 ÷ 4?",
    "look_for": {
-    "right": "A: 20 · B: 4 · C: 213",
+    "right": "5: 20 · 6: 4 · 7: 213",
     "mistake": "Forgets to exchange the remainder ten."
    }
   },
@@ -97,7 +97,7 @@
    "ask": "Who is right?",
    "look_for": {
     "right": "Both: Mo gets 84, then 21. Rosie gets 84, 42, then 21. 8 = 2 × 4 = 2 × 2 × 2",
-    "mistake": "Thinks only one way can be right."
+    "mistake": "Circles Mo only: thinks there is only one way to split 8."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Which digits divide 2,436 with no remainder?",
    "look_for": {
     "right": "2, 3, 4, 6 and 7",
-    "mistake": "Circles 5: 2,436 does not end in 0 or 5."
+    "mistake": "Circles 8: thinks every number that works for 4 also works for 8."
    }
   }
  ]

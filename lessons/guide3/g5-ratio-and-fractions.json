@@ -16,7 +16,7 @@
    "ask": "How many edges does a cube have?",
    "look_for": {
     "right": "1: 8 · 2: 600 · 3: 12 · 4: 6,403",
-    "mistake": "Saying 6 or 8."
+    "mistake": "Says 6: counts the faces, not the edges where faces meet."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is red to blue?",
    "look_for": {
-    "right": "A: a) 3/4 · B: 2 : 5 · C: 5",
-    "mistake": "Writing 5 : 2."
+    "right": "5: a) 3/4 · 6: 2 : 5 · 7: 5",
+    "mistake": "Writes 5 : 2 for 6: writes blue before red."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How many parts does 2 : 3 have altogether?",
    "look_for": {
-    "right": "A: a) 3/4 · B: 2 : 5 · C: 5",
-    "mistake": "Saying 3."
+    "right": "5: a) 3/4 · 6: 2 : 5 · 7: 5",
+    "mistake": "Says 3: gives only the second part instead of adding 2 + 3."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "If red : yellow is 3 : 4, what fraction is red?",
    "look_for": {
     "right": "3/7",
-    "mistake": "Writing 3/4."
+    "mistake": "Writes 3/4: uses the yellow part as the whole, not 3 + 4 = 7."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What fraction is red?",
    "look_for": {
     "right": "3 : 4; 7 parts; red is 3/7 , yellow is 4/7",
-    "mistake": "Writing 3/4."
+    "mistake": "Writes 3/4: uses the yellow part as the whole, not 3 + 4 = 7."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "Is blue 1/2 of the bar?",
    "look_for": {
     "right": "No. 3 parts altogether, so blue is 1/3 .",
-    "mistake": "Saying yes."
+    "mistake": "Says yes: reads 1 : 2 as 1 out of 2, not 1 out of 3 parts."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is apples to pears?",
    "look_for": {
     "right": "4 : 5",
-    "mistake": "Writing 4 : 9."
+    "mistake": "Writes 4 : 9: uses the whole 9 instead of the 5 pears."
    }
   },
   {
@@ -88,34 +88,34 @@
    "ask": "What fraction is green?",
    "look_for": {
     "right": "5 parts; 2/5",
-    "mistake": "Writing 2/3."
+    "mistake": "Writes 2/3: uses the other part as the whole, not all 5 parts."
    }
   },
   {
    "n": 11,
-   "say": "1 + 2 + 4 = 7 parts.",
+   "say": "Add all the parts to find the whole.",
    "ask": "What fraction is C?",
    "look_for": {
     "right": "1/7 , 2/7 , 4/7",
-    "mistake": "Writing 4/3 or 4/1."
+    "mistake": "Writes 4/3: uses the other parts as the bottom, not all 7 parts."
    }
   },
   {
    "n": 12,
-   "say": "1 : 2 has 3 parts.",
+   "say": "Count all the parts in 1 : 2.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 1 : 2 has 3 parts, so the first part is 1/3 .",
-    "mistake": "Agreeing that 1 : 2 is 1/2."
+    "mistake": "Circles True: reads 1 : 2 as 1 out of 2, not 1 out of 3 parts."
    }
   },
   {
    "n": 13,
-   "say": "The rest is 3 quarters.",
+   "say": "Find what fraction is white first.",
    "ask": "What is blue to white?",
    "look_for": {
     "right": "b) 1 : 3",
-    "mistake": "Choosing 1 : 4."
+    "mistake": "Circles a) 1 : 4: uses the whole 4 instead of the 3 white parts."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What fraction is girls?",
    "look_for": {
     "right": "1: 1 : 3; red is 1/4 · 2: 5 parts; 3/5 · 3: 5/9 · 4: True · True · False ( 3/6 )",
-    "mistake": "Writing 5/4."
+    "mistake": "Writes 5/4: uses the boys as the whole, not 4 + 5 = 9."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What fraction is blue?",
    "look_for": {
     "right": "5; 2/5",
-    "mistake": "Writing 2/3."
+    "mistake": "Writes 2/3: uses green as the whole, not 2 + 3 = 5."
    }
   },
   {
@@ -151,30 +151,30 @@
    "ask": "How many parts are there altogether?",
    "look_for": {
     "right": "7",
-    "mistake": "Saying 5."
+    "mistake": "Says 5: gives only the purple part instead of adding 2 + 5."
    }
   },
   {
    "n": 18,
-   "say": "The rest is 7 − 2 = 5.",
+   "say": "Find how many cars are white first.",
    "ask": "What is red to white?",
    "look_for": {
     "right": "2 : 5",
-    "mistake": "Writing 2 : 7."
+    "mistake": "Writes 2 : 7: uses all 7 cars instead of the 5 white cars."
    }
   },
   {
    "n": 19,
-   "say": "3 : 5 has 8 parts.",
+   "say": "Count all the parts in 3 : 5 first.",
    "ask": "Which are true?",
    "look_for": {
     "right": "a), c) and d)",
-    "mistake": "Circling b) 3/5."
+    "mistake": "Circles b) 3/5: uses the second part as the whole, not all 8 parts."
    }
   },
   {
    "n": 20,
-   "say": "1 : 3 has 4 parts.",
+   "say": "Find the fraction that is juice first.",
    "ask": "How much juice is there?",
    "look_for": {
     "right": "1/4 is juice. 400 ÷ 4 = 100 ml of juice.",
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "1 : 2 has 3 parts.",
+   "say": "Count all the parts in 1 : 2.",
    "ask": "Is 1 : 2 the same as 1/2?",
    "look_for": {
     "right": "False. There are 3 parts, so it is 1/3 .",
-    "mistake": "Saying true."
+    "mistake": "Says true: reads 1 : 2 as 1 out of 2, not 1 out of 3 parts."
    }
   }
  ]

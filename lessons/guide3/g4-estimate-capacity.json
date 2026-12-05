@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many mL are in 1 L?",
    "look_for": {
-    "right": "A: c) 1,000 · B: 500 · C: 1,000",
-    "mistake": "Picks 100: mixes up mL and cL."
+    "right": "5: c) 1,000 · 6: 500 · 7: 1,000",
+    "mistake": "Picks 100: thinks 1 L is 100 mL, like 100 cm in 1 m."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "How many mL are in 1 L?",
    "look_for": {
-    "right": "A: c) 1,000 · B: 500 · C: 1,000",
-    "mistake": "Picks 100: mixes up mL and cL."
+    "right": "5: c) 1,000 · 6: 500 · 7: 1,000",
+    "mistake": "Picks 100: thinks 1 L is 100 mL, like 100 cm in 1 m."
    }
   },
   {
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "4 cups of 250 mL each.",
+   "say": "The bottle holds 4 cups, and each cup holds 250 mL.",
    "ask": "What is the capacity of the bottle?",
    "look_for": {
     "right": "1,000 mL = 1 L",
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Same water, but B is less full.",
+   "say": "Look at how full A and B are.",
    "ask": "Does B have the greater capacity?",
    "look_for": {
     "right": "True. A is nearly full; B is less than half full.",
@@ -106,7 +106,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 600 mL · 2: 600 mL; 1,000 mL · 3: d) 10 L · 4: 1,000 mL = 1 L · 5: 600 mL; 400 mL",
-    "mistake": "Gives the volume inside, not the full capacity."
+    "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 600 mL · 2: 600 mL; 1,000 mL · 3: d) 10 L · 4: 1,000 mL = 1 L · 5: 600 mL; 400 mL",
-    "mistake": "Gives the volume inside, not the full capacity."
+    "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
    }
   },
   {
@@ -129,7 +129,7 @@
   },
   {
    "n": 15,
-   "say": "Capacity is how much it holds when full.",
+   "say": "Read each sentence, then circle True or False.",
    "ask": "Which statements are true?",
    "look_for": {
     "right": "False, True, True",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "200 mL is the water inside now.",
+   "say": "Read what Tiny says, then look at how full the jug is.",
    "ask": "Why is Tiny wrong?",
    "look_for": {
     "right": "200 mL is the volume. The capacity is about 400 mL.",

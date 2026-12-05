@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiplication - equal groups",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Multiplication_equal_groups-exit-1",
+   "n": 1,
+   "prompt": "Make 4 equal groups of 3. Draw them.",
+   "kind": "number",
+   "answer_line": "There are ___ altogether.",
+   "read_aloud": "Say: \"Make 4 equal groups of 3. Draw them.\" Point to the picture.",
+   "ccss": "2.OA.C.4, 3.OA.A.1",
+   "source_lesson": {
+    "title": "Multiplication - equal groups",
+    "url": "lessons/g2-multiplication-equal-groups/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 in each circle · 12 altogether",
+   "answer_full": "3 in each circle · 12 altogether",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 406 94\" width=\"406\" height=\"94\"><circle cx=\"47.0\" cy=\"47.0\" r=\"43.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"151.0\" cy=\"47.0\" r=\"43.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"255.0\" cy=\"47.0\" r=\"43.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"359.0\" cy=\"47.0\" r=\"43.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
+   "work": "<p class=\"frame\">There are <span class=\"box\"></span> altogether.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we make 4 equal groups of 3.",
+    "ell": "Read the prompt aloud. Point to “groups” and “altogether”.",
+    "tier2": "Allow 12 counters and 4 paper plates."
+   }
+  },
+  {
+   "id": "G2_Multiplication_equal_groups-exit-2",
+   "n": 2,
+   "prompt": "Circle equal or not equal. Explain why.",
+   "kind": "text",
+   "answer_line": "A: equal not equal\nB: equal not equal\nB is not equal because",
+   "read_aloud": "Say: \"Circle equal or not equal. Explain why.\" Point to the picture.",
+   "ccss": "2.OA.C.4, 3.OA.A.1",
+   "source_lesson": {
+    "title": "Multiplication - equal groups",
+    "url": "lessons/g2-multiplication-equal-groups/",
+    "problem": "Exit 2"
+   },
+   "answer": "A equal (5, 5, 5). B not equal (4, 5, 4): each group needs the same number",
+   "answer_full": "A equal (5, 5, 5). B not equal (4, 5, 4): each group needs the same number",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 486.0 115.0\" width=\"486.0\" height=\"115.0\"><svg x=\"0\" y=\"0\" width=\"223.0\" height=\"115.0\" viewBox=\"0 0 223.0 115.0\"><svg x=\"0\" y=\"0\" width=\"223.0\" height=\"69.0\" viewBox=\"0 0 223.0 69.0\"><svg x=\"0.0\" y=\"0\" width=\"223.0\" height=\"69.0\" viewBox=\"0 0 223 69\"><circle cx=\"34.5\" cy=\"34.5\" r=\"30.5\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"20.470000000000002\" cy=\"20.470000000000002\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"48.53\" cy=\"20.470000000000002\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"34.5\" cy=\"34.5\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"20.470000000000002\" cy=\"48.53\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"48.53\" cy=\"48.53\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"111.5\" cy=\"34.5\" r=\"30.5\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"97.47\" cy=\"20.470000000000002\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"125.53\" cy=\"20.470000000000002\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"111.5\" cy=\"34.5\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"97.47\" cy=\"48.53\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"125.53\" cy=\"48.53\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"188.5\" cy=\"34.5\" r=\"30.5\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"174.47\" cy=\"20.470000000000002\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"202.53\" cy=\"20.470000000000002\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"188.5\" cy=\"34.5\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"174.47\" cy=\"48.53\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"202.53\" cy=\"48.53\" r=\"9\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.3\"/></svg></svg><svg x=\"0\" y=\"77.0\" width=\"223.0\" height=\"38.0\" viewBox=\"0 0 223.0 38\"><text x=\"111.5\" y=\"30\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">A</text></svg></svg><svg x=\"263.0\" y=\"0\" width=\"223.0\" height=\"115.0\" viewBox=\"0 0 223.0 115.0\"><svg x=\"0\" y=\"0\" width=\"223.0\" height=\"69.0\" viewBox=\"0 0 223.0 69.0\"><svg x=\"0.0\" y=\"0\" width=\"223.0\" height=\"69.0\" viewBox=\"0 0 223 69\"><circle cx=\"34.5\" cy=\"34.5\" r=\"30.5\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"22.91\" cy=\"22.91\" r=\"9\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"46.089999999999996\" cy=\"22.91\" r=\"9\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"22.91\" cy=\"46.089999999999996\" r=\"9\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"46.089999999999996\" cy=\"46.089999999999996\" r=\"9\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"111.5\" cy=\"34.5\" r=\"30.5\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"97.47\" cy=\"20.470000000000002\" r=\"9\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"125.53\" cy=\"20.470000000000002\" r=\"9\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"111.5\" cy=\"34.5\" r=\"9\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"97.47\" cy=\"48.53\" r=\"9\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"125.53\" cy=\"48.53\" r=\"9\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"188.5\" cy=\"34.5\" r=\"30.5\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"176.91\" cy=\"22.91\" r=\"9\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"200.09\" cy=\"22.91\" r=\"9\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"176.91\" cy=\"46.089999999999996\" r=\"9\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/><circle cx=\"200.09\" cy=\"46.089999999999996\" r=\"9\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.3\"/></svg></svg><svg x=\"0\" y=\"77.0\" width=\"223.0\" height=\"38.0\" viewBox=\"0 0 223.0 38\"><text x=\"111.5\" y=\"30\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">B</text></svg></svg></svg>",
+   "work": "<p class=\"frame\">A: <span class=\"pick\">equal</span> <span class=\"pick\">not equal</span></p><p class=\"frame\">B: <span class=\"pick\">equal</span> <span class=\"pick\">not equal</span></p><p class=\"frame\">B is not equal because</p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we decide equal or not equal and explain why.",
+    "ell": "Frame: “B is not equal because ___.”",
+    "tier2": "Allow students to write the count under each plate."
+   }
+  }
+ ]
+}

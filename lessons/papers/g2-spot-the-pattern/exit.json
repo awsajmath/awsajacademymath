@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Spot the pattern",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Spot_the_pattern-exit-1",
+   "n": 1,
+   "prompt": "452 + 30 = 482. Which digit changed? Circle it.",
+   "kind": "text",
+   "answer_line": "hundreds tens ones",
+   "read_aloud": "Say: \"452 + 30 = 482. Which digit changed? Circle it.\"",
+   "ccss": "2.NBT.B.5, 2.NBT.B.8",
+   "source_lesson": {
+    "title": "Spot the pattern",
+    "url": "lessons/g2-spot-the-pattern/",
+    "problem": "Exit 1"
+   },
+   "answer": "tens",
+   "answer_full": "tens",
+   "work": "<p class=\"choices\"><span class=\"ch\">hundreds</span><span class=\"ch\">tens</span><span class=\"ch\">ones</span></p>",
+   "teacher": {
+    "introduce": "In this problem we name the digit that changed.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Spot_the_pattern-exit-2",
+   "n": 2,
+   "prompt": "495 comes out of the machine. What number went in?",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"495 comes out of the machine. What number went in?\" Point to the picture.",
+   "ccss": "2.NBT.B.5, 2.NBT.B.8",
+   "source_lesson": {
+    "title": "Spot the pattern",
+    "url": "lessons/g2-spot-the-pattern/",
+    "problem": "Exit 2"
+   },
+   "answer": "445 (495 − 50)",
+   "answer_full": "445 (495 − 50)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 451 136\" width=\"451\" height=\"136\"><text x=\"60.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">IN</text><rect data-cell=\"0\" x=\"8.0\" y=\"42.0\" width=\"104.0\" height=\"84.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/><line x1=\"120\" y1=\"84.0\" x2=\"148\" y2=\"84.0\" stroke=\"#d62828\" stroke-width=\"5\"/><polygon points=\"159,84.0 144,73.0 144,95.0\" fill=\"#d62828\"/><rect data-cell=\"0\" x=\"162\" y=\"38\" width=\"127.35999999999999\" height=\"92\" rx=\"10\" fill=\"#cfe6fa\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"225.7\" y=\"101.3\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+ 50</text><line x1=\"293.36\" y1=\"84.0\" x2=\"321.36\" y2=\"84.0\" stroke=\"#d62828\" stroke-width=\"5\"/><polygon points=\"332.36,84.0 317.36,73.0 317.36,95.0\" fill=\"#d62828\"/><text x=\"391.4\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">OUT</text><rect data-cell=\"0\" x=\"335.36\" y=\"38\" width=\"112\" height=\"92\" rx=\"8\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"391.4\" y=\"101.3\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">495</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we find the input.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

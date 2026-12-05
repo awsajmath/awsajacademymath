@@ -97,6 +97,9 @@ def apples_halves(n, s=50, gap=14):
 def _item(kind, cx, cy, s):
     """a plain picture of a shop item centered at cx, cy."""
     h = s / 2
+    import pictures as _pics
+    if kind in ("icecream", "parcel") and _pics.has(kind):         # Fluent Emoji pictures (G2 picture fixes)
+        return _pics.draw(kind, cx, cy, s)
     if kind == "book":
         return (f'<rect x="{cx-h*0.75}" y="{cy-h}" width="{s*0.75}" height="{s}" rx="4" fill="{BLU}" stroke="{INK}" stroke-width="2.2"/>'
                 f'<rect x="{cx-h*0.45}" y="{cy-h*0.55}" width="{s*0.45}" height="{s*0.2}" fill="white" stroke="{INK}" stroke-width="1.4"/>')

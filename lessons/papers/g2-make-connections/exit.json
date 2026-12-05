@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Make connections",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Make_connections-exit-1",
+   "n": 1,
+   "prompt": "I know 6 + 4 = 10. Complete.",
+   "kind": "text",
+   "answer_line": "60 + 40 = ___\n600 + 400 = ___",
+   "read_aloud": "Say: \"I know 6 + 4 = 10. Complete.\"",
+   "ccss": "2.NBT.B.5, 2.NBT.B.9",
+   "source_lesson": {
+    "title": "Make connections",
+    "url": "lessons/g2-make-connections/",
+    "problem": "Exit 1"
+   },
+   "answer": "100. 1,000.",
+   "answer_full": "100. 1,000.",
+   "work": "<p class=\"frame\">60 + 40 = <span class=\"box\"></span></p><p class=\"frame\">600 + 400 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we scale 6 + 4 = 10.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow base 10."
+   }
+  },
+  {
+   "id": "G2_Make_connections-exit-2",
+   "n": 2,
+   "prompt": "Use 13 − 6 = 7. Find 130 − 60.",
+   "kind": "text",
+   "answer_line": "130 − 60 = ___\nI know because 13 tens − 6 tens = ___ tens.",
+   "read_aloud": "Say: \"Use 13 − 6 = 7. Find 130 − 60.\"",
+   "ccss": "2.NBT.B.5, 2.NBT.B.9",
+   "source_lesson": {
+    "title": "Make connections",
+    "url": "lessons/g2-make-connections/",
+    "problem": "Exit 2"
+   },
+   "answer": "70. 7 tens.",
+   "answer_full": "70. 7 tens.",
+   "work": "<p class=\"frame\">130 − 60 = <span class=\"box\"></span></p><p class=\"frame\">I know because 13 tens − 6 tens = <span class=\"box\"></span> tens.</p>",
+   "teacher": {
+    "introduce": "In this problem we use 13 − 6 = 7 and explain.",
+    "ell": "Read the frame aloud.",
+    "tier2": "Allow a place value chart."
+   }
+  }
+ ]
+}

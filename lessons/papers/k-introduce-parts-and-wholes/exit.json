@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Introduce parts and wholes",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Introduce_parts_and_wholes-exit-1",
+   "n": 1,
+   "prompt": "Birds in the sky and in the tree. Find the parts and the whole.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Birds in the sky and in the tree. Find the parts and the whole.\" Point to the picture.",
+   "ccss": "K.OA.A.1",
+   "source_lesson": {
+    "title": "Introduce parts and wholes",
+    "url": "lessons/k-introduce-parts-and-wholes/",
+    "problem": "Exit 1"
+   },
+   "answer": "2 in the sky, 4 in the tree. 2 is a part. 4 is a part. The whole is 6.",
+   "answer_full": "2 in the sky, 4 in the tree. 2 is a part. 4 is a part. The whole is 6.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 318 314\" width=\"318\" height=\"314\"><g transform=\"translate(17.6,0.0) scale(0.8571)\"><rect x=\"2\" y=\"2\" width=\"326\" height=\"64\" rx=\"10\" fill=\"#fbfbfb\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"14\" y=\"43.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"bold\">sky</text><ellipse cx=\"132.0\" cy=\"36.024\" rx=\"16.192000000000004\" ry=\"11.132000000000001\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"143.132\" cy=\"26.916\" r=\"7.0840000000000005\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"149.204,24.892 154.264,27.928 149.204,29.951999999999998\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle cx=\"144.5488\" cy=\"25.499200000000002\" r=\"1.6192000000000002\" fill=\"#222\"/><ellipse cx=\"184.0\" cy=\"36.024\" rx=\"16.192000000000004\" ry=\"11.132000000000001\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"195.132\" cy=\"26.916\" r=\"7.0840000000000005\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"201.204,24.892 206.264,27.928 201.204,29.951999999999998\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle cx=\"196.5488\" cy=\"25.499200000000002\" r=\"1.6192000000000002\" fill=\"#222\"/><rect x=\"2\" y=\"74\" width=\"326\" height=\"64\" rx=\"10\" fill=\"#fbfbfb\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"14\" y=\"115.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"bold\">tree</text><ellipse cx=\"132.0\" cy=\"108.024\" rx=\"16.192000000000004\" ry=\"11.132000000000001\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"143.132\" cy=\"98.916\" r=\"7.0840000000000005\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"149.204,96.892 154.264,99.928 149.204,101.952\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle cx=\"144.5488\" cy=\"97.4992\" r=\"1.6192000000000002\" fill=\"#222\"/><ellipse cx=\"184.0\" cy=\"108.024\" rx=\"16.192000000000004\" ry=\"11.132000000000001\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"195.132\" cy=\"98.916\" r=\"7.0840000000000005\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"201.204,96.892 206.264,99.928 201.204,101.952\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle cx=\"196.5488\" cy=\"97.4992\" r=\"1.6192000000000002\" fill=\"#222\"/><ellipse cx=\"236.0\" cy=\"108.024\" rx=\"16.192000000000004\" ry=\"11.132000000000001\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"247.132\" cy=\"98.916\" r=\"7.0840000000000005\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"253.204,96.892 258.264,99.928 253.204,101.952\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle cx=\"248.5488\" cy=\"97.4992\" r=\"1.6192000000000002\" fill=\"#222\"/><ellipse cx=\"288.0\" cy=\"108.024\" rx=\"16.192000000000004\" ry=\"11.132000000000001\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"299.132\" cy=\"98.916\" r=\"7.0840000000000005\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"305.204,96.892 310.264,99.928 305.204,101.952\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"/><circle cx=\"300.5488\" cy=\"97.4992\" r=\"1.6192000000000002\" fill=\"#222\"/></g><g transform=\"translate(0.0,142.0) scale(1.0000)\"><rect x=\"4\" y=\"4\" width=\"105\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"159\" y=\"53.0\" font-family=\"Andika, sans-serif\" font-size=\"46\" text-anchor=\"middle\">and</text><rect x=\"209\" y=\"4\" width=\"105\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"151\" y=\"149.0\" font-family=\"Andika, sans-serif\" font-size=\"46\" text-anchor=\"end\">whole</text><rect x=\"159\" y=\"100\" width=\"105\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/></g></svg>",
+   "teacher": {
+    "introduce": "In this problem we find the birds in the sky and in the tree.",
+    "ell": "Read the sentences aloud. Point to sky and tree.",
+    "tier2": "Read aloud; allow counters."
+   }
+  },
+  {
+   "id": "K_Introduce_parts_and_wholes-exit-2",
+   "n": 2,
+   "prompt": "7 apples. 0 pears. Can 0 be a part?",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"7 apples. 0 pears. Can 0 be a part?\" Point to the picture.",
+   "ccss": "K.OA.A.1",
+   "source_lesson": {
+    "title": "Introduce parts and wholes",
+    "url": "lessons/k-introduce-parts-and-wholes/",
+    "problem": "Exit 2"
+   },
+   "answer": "Yes. 7 is a part. 0 is a part. The whole is 7.",
+   "answer_full": "Yes. 7 is a part. 0 is a part. The whole is 7.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 307\" width=\"330\" height=\"307\"><g transform=\"translate(0.0,0.0) scale(0.6322)\"><ellipse cx=\"125.0\" cy=\"72.0\" rx=\"121.0\" ry=\"68.0\" fill=\"white\" stroke=\"#2e8b3a\" stroke-width=\"6\"/><circle cx=\"50.0\" cy=\"48.932\" r=\"15.069600000000001\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"50.0\" y1=\"35.408\" x2=\"51.932\" y2=\"28.646\" stroke=\"#5a3b1a\" stroke-width=\"2.5\"/><ellipse cx=\"56.1824\" cy=\"31.157600000000002\" rx=\"4.83\" ry=\"2.3184\" fill=\"#3f9b3a\"/><circle cx=\"100.0\" cy=\"48.932\" r=\"15.069600000000001\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"100.0\" y1=\"35.408\" x2=\"101.932\" y2=\"28.646\" stroke=\"#5a3b1a\" stroke-width=\"2.5\"/><ellipse cx=\"106.1824\" cy=\"31.157600000000002\" rx=\"4.83\" ry=\"2.3184\" fill=\"#3f9b3a\"/><circle cx=\"150.0\" cy=\"48.932\" r=\"15.069600000000001\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"150.0\" y1=\"35.408\" x2=\"151.932\" y2=\"28.646\" stroke=\"#5a3b1a\" stroke-width=\"2.5\"/><ellipse cx=\"156.1824\" cy=\"31.157600000000002\" rx=\"4.83\" ry=\"2.3184\" fill=\"#3f9b3a\"/><circle cx=\"200.0\" cy=\"48.932\" r=\"15.069600000000001\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"200.0\" y1=\"35.408\" x2=\"201.932\" y2=\"28.646\" stroke=\"#5a3b1a\" stroke-width=\"2.5\"/><ellipse cx=\"206.1824\" cy=\"31.157600000000002\" rx=\"4.83\" ry=\"2.3184\" fill=\"#3f9b3a\"/><circle cx=\"50.0\" cy=\"98.932\" r=\"15.069600000000001\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"50.0\" y1=\"85.408\" x2=\"51.932\" y2=\"78.646\" stroke=\"#5a3b1a\" stroke-width=\"2.5\"/><ellipse cx=\"56.1824\" cy=\"81.1576\" rx=\"4.83\" ry=\"2.3184\" fill=\"#3f9b3a\"/><circle cx=\"100.0\" cy=\"98.932\" r=\"15.069600000000001\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"100.0\" y1=\"85.408\" x2=\"101.932\" y2=\"78.646\" stroke=\"#5a3b1a\" stroke-width=\"2.5\"/><ellipse cx=\"106.1824\" cy=\"81.1576\" rx=\"4.83\" ry=\"2.3184\" fill=\"#3f9b3a\"/><circle cx=\"150.0\" cy=\"98.932\" r=\"15.069600000000001\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"150.0\" y1=\"85.408\" x2=\"151.932\" y2=\"78.646\" stroke=\"#5a3b1a\" stroke-width=\"2.5\"/><ellipse cx=\"156.1824\" cy=\"81.1576\" rx=\"4.83\" ry=\"2.3184\" fill=\"#3f9b3a\"/><text x=\"125.0\" y=\"170\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"bold\" text-anchor=\"middle\">apples</text><ellipse cx=\"397.0\" cy=\"72.0\" rx=\"121.0\" ry=\"68.0\" fill=\"white\" stroke=\"#2e8b3a\" stroke-width=\"6\"/><text x=\"397.0\" y=\"170\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"bold\" text-anchor=\"middle\">pears</text></g><g transform=\"translate(6.0,134.5) scale(1.0000)\"><rect x=\"4\" y=\"4\" width=\"105\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"159\" y=\"53.0\" font-family=\"Andika, sans-serif\" font-size=\"46\" text-anchor=\"middle\">and</text><rect x=\"209\" y=\"4\" width=\"105\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"151\" y=\"149.0\" font-family=\"Andika, sans-serif\" font-size=\"46\" text-anchor=\"end\">whole</text><rect x=\"159\" y=\"100\" width=\"105\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/></g></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check: can 0 be a part?",
+    "ell": "Read the question aloud. Teach “zero” with an empty hand before they start.",
+    "tier2": "Read aloud; let them point to the empty hoop."
+   }
+  }
+ ]
+}

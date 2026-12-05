@@ -103,8 +103,7 @@
        "choices": [],
        "answer": "220, 240, 250",
        "accept": [
-        "220, 240, 250",
-        "220; 240; 250"
+        "220, 240, 250"
        ],
        "paper_answer": "220, 240, 250",
        "answer_full": "220, 240, 250",
@@ -356,13 +355,13 @@
        "review": false,
        "ccss_label": "2.NBT.A.2",
        "prompt": "Circle the multiples of 10.",
-       "form_prompt": "Circle the multiples of 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "50, 700, 120, 510",
        "accept": [
-        "1"
+        "50, 700, 120, 510"
        ],
        "paper_answer": "50, 700, 120, 510",
        "answer_full": "50, 700, 120, 510",
@@ -680,8 +679,7 @@
        "choices": [],
        "answer": "220, 240, 250",
        "accept": [
-        "220, 240, 250",
-        "220; 240; 250"
+        "220, 240, 250"
        ],
        "paper_answer": "220, 240, 250",
        "answer_full": "220, 240, 250",
@@ -933,13 +931,13 @@
        "review": false,
        "ccss_label": "2.NBT.A.2",
        "prompt": "Circle the multiples of 10.",
-       "form_prompt": "Circle the multiples of 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "50, 700, 120, 510",
        "accept": [
-        "1"
+        "50, 700, 120, 510"
        ],
        "paper_answer": "50, 700, 120, 510",
        "answer_full": "50, 700, 120, 510",
@@ -1250,6 +1248,8 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Count in 10s. Fill the track.",
        "form_prompt": "Count in 10s. Fill the track.",
        "form": "as on paper",
@@ -1257,8 +1257,7 @@
        "choices": [],
        "answer": "220, 240, 250",
        "accept": [
-        "220, 240, 250",
-        "220; 240; 250"
+        "220, 240, 250"
        ],
        "paper_answer": "220, 240, 250",
        "answer_full": "220, 240, 250",
@@ -1287,6 +1286,8 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "How much money?",
        "form_prompt": "How much money? 6 × 10 = ___ dh",
        "form": "as on paper",
@@ -1323,14 +1324,16 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Circle the multiples of 10.",
-       "form_prompt": "Circle the multiples of 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "50, 700, 120, 510",
        "accept": [
-        "1"
+        "50, 700, 120, 510"
        ],
        "paper_answer": "50, 700, 120, 510",
        "answer_full": "50, 700, 120, 510",
@@ -1368,6 +1371,8 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Use the ten frames. Complete.",
        "form_prompt": "Use the ten frames. Complete. 24 × 10 = (a) ___ 24 tens is (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1405,14 +1410,16 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Circle the multiples of 10. How do you know?",
-       "form_prompt": "Circle the multiples of 10. How do you know? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Circle the multiples of 10. How do you know? I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "70 and 300",
        "accept": [
-        "1"
+        "70 and 300"
        ],
        "paper_answer": "70 and 300",
        "answer_full": "70 and 300. They end in 0 (they are made of only tens)",
@@ -1441,6 +1448,8 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "27 × 10. Use the ten frames.",
        "form_prompt": "27 × 10. Use the ten frames. 10 × 10 = (a) ___ 10 × 10 = (b) ___ 7 × 10 = (c) ___ 27 × 10 = (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",

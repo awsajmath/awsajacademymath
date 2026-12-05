@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "What is perimeter?",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_What_is_perimeter-exit-1",
+   "n": 1,
+   "prompt": "Each side is 4 cm. Find the perimeter.",
+   "kind": "number",
+   "answer_line": "Perimeter = ___ cm",
+   "read_aloud": "Say: \"Each side is 4 cm. Find the perimeter.\" Point to the picture.",
+   "ccss": "2.MD.A.1, 3.MD.D.8",
+   "source_lesson": {
+    "title": "What is perimeter?",
+    "url": "lessons/g2-what-is-perimeter/",
+    "problem": "Exit 1"
+   },
+   "answer": "16 cm (4 + 4 + 4 + 4)",
+   "answer_full": "16 cm (4 + 4 + 4 + 4)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 268 206\" width=\"268\" height=\"206\"><g transform=\"translate(74.2,44.0)\"><path d=\"M0.0,0.0 L120.0,0.0 L120.0,120.0 L0.0,120.0 Z\" fill=\"#cfe3f5\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"-9.0\" x2=\"60.0\" y2=\"9.0\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"60.0\" y=\"-14.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text><line x1=\"129.0\" y1=\"60.0\" x2=\"111.0\" y2=\"60.0\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"132.0\" y=\"69.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">4 cm</text><line x1=\"60.0\" y1=\"129.0\" x2=\"60.0\" y2=\"111.0\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"60.0\" y=\"154.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text><line x1=\"-9.0\" y1=\"60.0\" x2=\"9.0\" y2=\"60.0\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"-12.0\" y=\"69.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">4 cm</text></g></svg>",
+   "work": "<p class=\"frame\">Perimeter = <span class=\"box\"></span> cm</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find the perimeter of a square.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow tick marks on each side."
+   }
+  },
+  {
+   "id": "G2_What_is_perimeter-exit-2",
+   "n": 2,
+   "prompt": "Why does an open shape have no perimeter? Complete.",
+   "kind": "text",
+   "answer_line": "An open shape has a ___ .\nYou cannot go all the way ___ .",
+   "read_aloud": "Say: \"Why does an open shape have no perimeter? Complete.\"",
+   "ccss": "2.MD.A.1, 3.MD.D.8",
+   "source_lesson": {
+    "title": "What is perimeter?",
+    "url": "lessons/g2-what-is-perimeter/",
+    "problem": "Exit 2"
+   },
+   "answer": "gap. around.",
+   "answer_full": "gap. around.",
+   "work": "<p class=\"frame\">An open shape has a <span class=\"box\"></span>.</p><p class=\"frame\">You cannot go all the way <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we explain why an open shape has no perimeter.",
+    "ell": "Read the frames aloud.",
+    "tier2": "Show an open shape to trace."
+   }
+  }
+ ]
+}

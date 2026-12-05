@@ -42,9 +42,13 @@ def tfn(n, cell=26, per=5, add=0, take=0, frames=None, write=False, col=RED):
     return _w(out) if write else out
 
 
-def b10(n, s=13, add=0, take=0, take_ten=False):
+def b10(n, s=13, add=0, take=0, take_ten=False, flat=False):
     """base 10 for n: vertical tens rods side by side, then ones in a column of pairs.
-    add = extra ones drawn yellow (new); take = the last ones crossed out; take_ten = the last rod crossed out."""
+    add = extra ones drawn yellow (new); take = the last ones crossed out; take_ten = the last rod crossed out.
+    flat=True (picture fixes, 4 Dec): the tens rods lie flat, one under the other, with a gap between rods, and the
+    ones sit to the right in pairs. The picture is wide and short, so a half-width sheet cell draws it big enough to count."""
+    if flat:
+        return _b10_flat(n, s, add)
     tens, ones = n // 10, n % 10
     body, x = "", 4
     for t in range(tens):
@@ -63,6 +67,24 @@ def b10(n, s=13, add=0, take=0, take_ten=False):
                      f'<line x1="{cx+s+3}" y1="{cy-3}" x2="{cx-3}" y2="{cy+s+3}" stroke="{BLUE}" stroke-width="2.6"/>')
     w = x + (2 * (s + 4) if ones + add else 0)
     return svg._svg(w + 4, 10 * s + 12, body)
+
+
+def _b10_flat(n, s, add=0):
+    tens, ones = n // 10, n % 10
+    g = max(6, s * 0.45)
+    body = ""
+    for t in range(tens):
+        y = 4 + t * (s + g)
+        body += f'<rect x="4" y="{y}" width="{10*s}" height="{s}" fill="{ROD}" stroke="#222" stroke-width="1.6"/>'
+        body += "".join(f'<line x1="{4+i*s}" y1="{y}" x2="{4+i*s}" y2="{y+s}" stroke="#8a6d00" stroke-width="0.9"/>' for i in range(1, 10))
+    x0 = 4 + (10 * s + s * 0.9 if tens else 0)
+    for i in range(ones + add):
+        cx, cy = x0 + (i % 2) * (s + g), 4 + (i // 2) * (s + g)
+        fill = "#ffe680" if i >= ones else RED
+        body += f'<rect x="{cx}" y="{cy}" width="{s}" height="{s}" fill="{fill}" stroke="#222" stroke-width="1.5"/>'
+    w = x0 + (2 * s + g if ones + add else 0)
+    h = max(tens * (s + g) - g, ((ones + add + 1) // 2) * (s + g) - g, s)
+    return svg._svg(w + 4, h + 8, body)
 
 
 def trk(vals, cell=52, h=52, ring=(), shade=(), fs=24, write=None):

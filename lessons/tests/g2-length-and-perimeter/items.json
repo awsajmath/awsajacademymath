@@ -295,6 +295,8 @@
         "2.MD.B.6",
         "2.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
        "prompt": "Find 43 + 25. Draw the jumps.",
        "form_prompt": "Find 43 + 25. Draw the jumps. 43 + 25 = ___",
        "form": "as on paper",
@@ -331,6 +333,8 @@
        "ccss": [
         "2.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
        "prompt": "Find the length of the line in millimeters.",
        "form_prompt": "Find the length of the line in millimeters. ___ mm",
        "form": "as on paper",
@@ -370,6 +374,8 @@
        "ccss": [
         "2.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
        "prompt": "Circle the best unit to measure the door.",
        "form_prompt": "Circle the best unit to measure the door.",
        "form": "as on paper",
@@ -410,14 +416,16 @@
        "ccss": [
         "2.MD.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.4",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =. 170 cm ___ 2 m",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "<",
+       "answer": "200",
        "accept": [
-        "<"
+        "200"
        ],
        "paper_answer": "<",
        "answer_full": "< (2 m = 200 cm)",
@@ -446,6 +454,8 @@
        "ccss": [
         "2.MD.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
        "prompt": "Subtract.",
        "form_prompt": "Subtract.",
        "form": "as on paper",
@@ -488,15 +498,17 @@
         "2.MD.A.2",
         "2.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.2 · 2.MD.A.3",
        "prompt": "Find the length of the eraser in inches and in centimeters.",
        "form_prompt": "Find the length of the eraser in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 5",
+       "answer": "2; · about 5",
        "accept": [
-        "2; 5",
-        "2, 5"
+        "2; · about 5",
+        "2, · about 5"
        ],
        "paper_answer": "2 inches",
        "answer_full": "2 inches · about 5 cm",
@@ -525,14 +537,15 @@
        "ccss": [
         "2.MD.D.9"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
        "prompt": "Find the length of the ribbon to the nearest inch.",
        "form_prompt": "Find the length of the ribbon to the nearest inch. ___ inches",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "about 6",
        "accept": [
-        "6",
         "about 6"
        ],
        "paper_answer": "about 6 inches",
@@ -562,6 +575,8 @@
        "ccss": [
         "2.MD.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
        "prompt": "The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug.",
        "form_prompt": "The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug. 60 + / − 16 = ? ? = ___ in",
        "form": "as on paper",
@@ -612,6 +627,8 @@
         "2.MD.B.6",
         "2.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
        "prompt": "Find 86 − 34. Draw the jumps back.",
        "form_prompt": "Find 86 − 34. Draw the jumps back. 86 − 34 = ___",
        "form": "as on paper",
@@ -648,6 +665,8 @@
        "ccss": [
         "2.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
        "prompt": "Find the length of the line in millimeters.",
        "form_prompt": "Find the length of the line in millimeters. ___ mm",
        "form": "as on paper",
@@ -687,6 +706,8 @@
        "ccss": [
         "2.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
        "prompt": "Circle the best unit to measure the eraser.",
        "form_prompt": "Circle the best unit to measure the eraser.",
        "form": "as on paper",
@@ -727,6 +748,8 @@
        "ccss": [
         "2.MD.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.4",
        "prompt": "Order the lengths. Start with the longest.",
        "form_prompt": "Order the lengths. Start with the longest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -763,6 +786,8 @@
        "ccss": [
         "2.MD.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
        "prompt": "Subtract.",
        "form_prompt": "Subtract.",
        "form": "as on paper",
@@ -805,15 +830,17 @@
         "2.MD.A.2",
         "2.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.2 · 2.MD.A.3",
        "prompt": "Find the length of the glue stick in inches and in centimeters.",
        "form_prompt": "Find the length of the glue stick in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 8",
+       "answer": "3; · about 8",
        "accept": [
-        "3; 8",
-        "3, 8"
+        "3; · about 8",
+        "3, · about 8"
        ],
        "paper_answer": "3 inches",
        "answer_full": "3 inches · about 8 cm",
@@ -842,14 +869,15 @@
        "ccss": [
         "2.MD.D.9"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
        "prompt": "Find the length of the crayon to the nearest centimeter.",
        "form_prompt": "Find the length of the crayon to the nearest centimeter. ___ cm",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9",
+       "answer": "about 9",
        "accept": [
-        "9",
         "about 9"
        ],
        "paper_answer": "about 9 cm",
@@ -879,6 +907,8 @@
        "ccss": [
         "2.MD.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
        "prompt": "The mat is 50 inches. The rug is 16 inches longer. Find the length of the rug.",
        "form_prompt": "The mat is 50 inches. The rug is 16 inches longer. Find the length of the rug. 50 + / − 16 = ? ? = ___ in",
        "form": "as on paper",
@@ -1171,6 +1201,8 @@
         "2.MD.B.6",
         "2.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
        "prompt": "Find 43 + 25. Draw the jumps.",
        "form_prompt": "Find 43 + 25. Draw the jumps. 43 + 25 = ___",
        "form": "as on paper",
@@ -1207,6 +1239,8 @@
        "ccss": [
         "2.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
        "prompt": "Find the length of the line in millimeters.",
        "form_prompt": "Find the length of the line in millimeters. ___ mm",
        "form": "as on paper",
@@ -1247,6 +1281,8 @@
         "2.MD.A.1",
         "2.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1 · 2.MD.A.2",
        "prompt": "Find the length of the straw.",
        "form_prompt": "Find the length of the straw. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1284,14 +1320,16 @@
        "ccss": [
         "2.MD.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.4",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =. 170 cm ___ 2 m",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "<",
+       "answer": "200",
        "accept": [
-        "<"
+        "200"
        ],
        "paper_answer": "<",
        "answer_full": "< (2 m = 200 cm)",
@@ -1320,6 +1358,8 @@
        "ccss": [
         "2.MD.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
        "prompt": "Subtract.",
        "form_prompt": "Subtract.",
        "form": "as on paper",
@@ -1362,15 +1402,17 @@
         "2.MD.A.2",
         "2.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.2 · 2.MD.A.3",
        "prompt": "Find the length of the eraser in inches and in centimeters.",
        "form_prompt": "Find the length of the eraser in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 5",
+       "answer": "2; · about 5",
        "accept": [
-        "2; 5",
-        "2, 5"
+        "2; · about 5",
+        "2, · about 5"
        ],
        "paper_answer": "2 inches",
        "answer_full": "2 inches · about 5 cm",
@@ -1399,14 +1441,15 @@
        "ccss": [
         "2.MD.D.9"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
        "prompt": "Find the length of the ribbon to the nearest inch.",
        "form_prompt": "Find the length of the ribbon to the nearest inch. ___ inches",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "about 6",
        "accept": [
-        "6",
         "about 6"
        ],
        "paper_answer": "about 6 inches",
@@ -1436,6 +1479,8 @@
        "ccss": [
         "2.MD.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
        "prompt": "The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug.",
        "form_prompt": "The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug. 60 + / − 16 = ? ? = ___ in",
        "form": "as on paper",
@@ -1486,6 +1531,8 @@
         "2.MD.B.6",
         "2.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
        "prompt": "Find 86 − 34. Draw the jumps back.",
        "form_prompt": "Find 86 − 34. Draw the jumps back. 86 − 34 = ___",
        "form": "as on paper",
@@ -1522,6 +1569,8 @@
        "ccss": [
         "2.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
        "prompt": "Find the length of the line in millimeters.",
        "form_prompt": "Find the length of the line in millimeters. ___ mm",
        "form": "as on paper",
@@ -1562,6 +1611,8 @@
         "2.MD.A.1",
         "2.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1 · 2.MD.A.2",
        "prompt": "Find the length of the pencil.",
        "form_prompt": "Find the length of the pencil. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1599,6 +1650,8 @@
        "ccss": [
         "2.MD.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.4",
        "prompt": "Order the lengths. Start with the longest.",
        "form_prompt": "Order the lengths. Start with the longest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1635,6 +1688,8 @@
        "ccss": [
         "2.MD.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
        "prompt": "Subtract.",
        "form_prompt": "Subtract.",
        "form": "as on paper",
@@ -1677,15 +1732,17 @@
         "2.MD.A.2",
         "2.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.2 · 2.MD.A.3",
        "prompt": "Find the length of the glue stick in inches and in centimeters.",
        "form_prompt": "Find the length of the glue stick in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 8",
+       "answer": "3; · about 8",
        "accept": [
-        "3; 8",
-        "3, 8"
+        "3; · about 8",
+        "3, · about 8"
        ],
        "paper_answer": "3 inches",
        "answer_full": "3 inches · about 8 cm",
@@ -1714,14 +1771,15 @@
        "ccss": [
         "2.MD.D.9"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
        "prompt": "Find the length of the crayon to the nearest centimeter.",
        "form_prompt": "Find the length of the crayon to the nearest centimeter. ___ cm",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9",
+       "answer": "about 9",
        "accept": [
-        "9",
         "about 9"
        ],
        "paper_answer": "about 9 cm",
@@ -1751,6 +1809,8 @@
        "ccss": [
         "2.MD.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
        "prompt": "The mat is 50 inches. The rug is 16 inches longer. Find the length of the rug.",
        "form_prompt": "The mat is 50 inches. The rug is 16 inches longer. Find the length of the rug. 50 + / − 16 = ? ? = ___ in",
        "form": "as on paper",
@@ -2043,6 +2103,8 @@
         "2.MD.B.6",
         "2.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
        "prompt": "Find 43 + 25. Draw the jumps.",
        "form_prompt": "Find 43 + 25. Draw the jumps. 43 + 25 = ___",
        "form": "as on paper",
@@ -2079,6 +2141,8 @@
        "ccss": [
         "2.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
        "prompt": "Find the length of the line in millimeters.",
        "form_prompt": "Find the length of the line in millimeters. ___ mm",
        "form": "as on paper",
@@ -2119,6 +2183,8 @@
         "2.MD.A.1",
         "2.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1 · 2.MD.A.2",
        "prompt": "Find the length of the straw.",
        "form_prompt": "Find the length of the straw. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2156,14 +2222,16 @@
        "ccss": [
         "2.MD.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.4",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =. 170 cm ___ 2 m",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "<",
+       "answer": "200",
        "accept": [
-        "<"
+        "200"
        ],
        "paper_answer": "<",
        "answer_full": "< (2 m = 200 cm)",
@@ -2192,6 +2260,8 @@
        "ccss": [
         "2.MD.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
        "prompt": "Subtract.",
        "form_prompt": "Subtract.",
        "form": "as on paper",
@@ -2234,15 +2304,17 @@
         "2.MD.A.2",
         "2.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.2 · 2.MD.A.3",
        "prompt": "Find the length of the eraser in inches and in centimeters.",
        "form_prompt": "Find the length of the eraser in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 5",
+       "answer": "2; · about 5",
        "accept": [
-        "2; 5",
-        "2, 5"
+        "2; · about 5",
+        "2, · about 5"
        ],
        "paper_answer": "2 inches",
        "answer_full": "2 inches · about 5 cm",
@@ -2271,14 +2343,15 @@
        "ccss": [
         "2.MD.D.9"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
        "prompt": "Find the length of the ribbon to the nearest inch.",
        "form_prompt": "Find the length of the ribbon to the nearest inch. ___ inches",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "about 6",
        "accept": [
-        "6",
         "about 6"
        ],
        "paper_answer": "about 6 inches",
@@ -2308,6 +2381,8 @@
        "ccss": [
         "2.MD.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
        "prompt": "The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug.",
        "form_prompt": "The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug. 60 + / − 16 = ? ? = ___ in",
        "form": "as on paper",
@@ -2358,6 +2433,8 @@
         "2.MD.B.6",
         "2.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
        "prompt": "Find 86 − 34. Draw the jumps back.",
        "form_prompt": "Find 86 − 34. Draw the jumps back. 86 − 34 = ___",
        "form": "as on paper",
@@ -2394,6 +2471,8 @@
        "ccss": [
         "2.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
        "prompt": "Find the length of the line in millimeters.",
        "form_prompt": "Find the length of the line in millimeters. ___ mm",
        "form": "as on paper",
@@ -2434,6 +2513,8 @@
         "2.MD.A.1",
         "2.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1 · 2.MD.A.2",
        "prompt": "Find the length of the pencil.",
        "form_prompt": "Find the length of the pencil. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2471,6 +2552,8 @@
        "ccss": [
         "2.MD.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.4",
        "prompt": "Order the lengths. Start with the longest.",
        "form_prompt": "Order the lengths. Start with the longest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2507,6 +2590,8 @@
        "ccss": [
         "2.MD.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
        "prompt": "Subtract.",
        "form_prompt": "Subtract.",
        "form": "as on paper",
@@ -2549,15 +2634,17 @@
         "2.MD.A.2",
         "2.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.2 · 2.MD.A.3",
        "prompt": "Find the length of the glue stick in inches and in centimeters.",
        "form_prompt": "Find the length of the glue stick in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 8",
+       "answer": "3; · about 8",
        "accept": [
-        "3; 8",
-        "3, 8"
+        "3; · about 8",
+        "3, · about 8"
        ],
        "paper_answer": "3 inches",
        "answer_full": "3 inches · about 8 cm",
@@ -2586,14 +2673,15 @@
        "ccss": [
         "2.MD.D.9"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
        "prompt": "Find the length of the crayon to the nearest centimeter.",
        "form_prompt": "Find the length of the crayon to the nearest centimeter. ___ cm",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9",
+       "answer": "about 9",
        "accept": [
-        "9",
         "about 9"
        ],
        "paper_answer": "about 9 cm",
@@ -2623,6 +2711,8 @@
        "ccss": [
         "2.MD.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
        "prompt": "The mat is 50 inches. The rug is 16 inches longer. Find the length of the rug.",
        "form_prompt": "The mat is 50 inches. The rug is 16 inches longer. Find the length of the rug. 50 + / − 16 = ? ? = ___ in",
        "form": "as on paper",

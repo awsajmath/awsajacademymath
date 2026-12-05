@@ -16,7 +16,7 @@
    "ask": "How many lines of symmetry does a square have?",
    "look_for": {
     "right": "1: 48 · 2: 7.5 · 3: 3,550 · 4: c) 4",
-    "mistake": "Saying 2."
+    "mistake": "Says 2 for 4: counts the up and across lines but not the diagonals."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 7.46 to 1 decimal place?",
    "look_for": {
     "right": "1: 48 · 2: 7.5 · 3: 3,550 · 4: c) 4",
-    "mistake": "Writing 7.4."
+    "mistake": "Writes 7.4 for 2: drops the 6 hundredths instead of rounding up."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What are the factors of 11?",
    "look_for": {
-    "right": "A: 2, 4, 8 · B: Yes: 7 × 3 = 21 · C: 1, 11",
-    "mistake": "Writing 1 only, or 1, 11, 22."
+    "right": "5: 2, 4, 8 · 6: Yes: 7 × 3 = 21 · 7: 1, 11",
+    "mistake": "Writes 1, 11, 22 for 7: lists a multiple of 11 as a factor."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Is 7 a factor of 21?",
    "look_for": {
-    "right": "A: 2, 4, 8 · B: Yes: 7 × 3 = 21 · C: 1, 11",
+    "right": "5: 2, 4, 8 · 6: Yes: 7 × 3 = 21 · 7: 1, 11",
     "mistake": "Saying no because 7 is odd."
    }
   },
@@ -97,7 +97,7 @@
    "ask": "What are the common factors?",
    "look_for": {
     "right": "12: 1, 2, 3, 4, 6, 12. 20: 1, 2, 4, 5, 10, 20. Common: 1, 2, 4.",
-    "mistake": "Missing 4."
+    "mistake": "Writes only 1 and 2: misses 4, from 4 × 3 and 4 × 5."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "1 times any number is that number.",
+   "say": "Try 1 with a few pairs of numbers.",
    "ask": "Is 1 a common factor of every pair?",
    "look_for": {
     "right": "Yes. 1 is a factor of every number (1 × n = n).",
@@ -133,7 +133,7 @@
    "ask": "What is the greatest common factor of 24 and 36?",
    "look_for": {
     "right": "1: 1 and 3 · 2: 8 only: 4, 8. Both: 1, 2. 10 only: 5, 10. · 3: Common: 1, 2, 5, 10. · 4: Greatest common factor: 12.",
-    "mistake": "Choosing 6."
+    "mistake": "Says 6 for 4: stops at a common factor, not the greatest one, 12."
    }
   },
   {
@@ -142,12 +142,12 @@
    "ask": "What are all the factors of 24?",
    "look_for": {
     "right": "1: 1, 2, 3, 4, 6, 8, 12, 24 · 2: 30: 1, 2, 3, 5, 6, 10, 15, 30. Common: 1, 2, 3, 6.",
-    "mistake": "Missing 3 and 8."
+    "mistake": "Writes 1, 2, 4, 6, 12, 24 for 1: misses the pair 3 × 8."
    }
   },
   {
    "n": 17,
-   "say": "1 times any number is that number.",
+   "say": "Try 1 with a few pairs of numbers.",
    "ask": "Is 1 a common factor of every pair?",
    "look_for": {
     "right": "Yes. 1 is a factor of every number (1 × n = n).",
@@ -169,7 +169,7 @@
    "ask": "Which number is not a common factor?",
    "look_for": {
     "right": "c) 6 (6 is not a factor of 20)",
-    "mistake": "Choosing 4."
+    "mistake": "Circles 4: thinks 4 does not go into 60, but 4 × 15 = 60."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What is the greatest number of bags?",
    "look_for": {
     "right": "6 bags (the greatest common factor of 24 and 18). Each has 4 pencils and 3 erasers.",
-    "mistake": "Choosing 3 bags."
+    "mistake": "Says 3 bags: finds a common factor, not the greatest one."
    }
   }
  ]

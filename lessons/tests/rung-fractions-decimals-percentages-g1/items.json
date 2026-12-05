@@ -160,7 +160,7 @@
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G1 Rung post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Introduction_to_parts_and_whole as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Introduction_to_parts_and_whole as the lesson has it"
      },
      {
       "level": "WARN",
@@ -220,8 +220,10 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. The whole is ___ .",
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "Which number is the whole?",
+       "form_prompt": "Which number is the whole? The whole is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -232,9 +234,11 @@
        "paper_answer": "The whole is 7",
        "answer_full": "The whole is 7. The parts are 4 and 3.",
        "points": 1,
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which number is the whole?\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which number is the whole?\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The whole is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-pre-1.png",
        "source_lesson": {
@@ -254,6 +258,8 @@
        "ccss": [
         "1.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
        "prompt": "Count the equal parts.",
        "form_prompt": "Count the equal parts. ___ parts",
        "form": "as on paper",
@@ -269,6 +275,8 @@
        "help": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-pre-2.png",
        "source_lesson": {
@@ -290,6 +298,8 @@
        "ccss": [
         "1.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
        "prompt": "Split the square in half. Shade 1 part. Write the fraction.",
        "form_prompt": "Split the square in half. Shade 1 part. Write the fraction.",
        "form": "as on paper",
@@ -305,6 +315,8 @@
        "help": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-pre-3.png",
        "source_lesson": {
@@ -324,14 +336,16 @@
        "ccss": [
         "1.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
        "prompt": "Color 1 quarter. Write the fraction.",
-       "form_prompt": "Color 1 quarter. Write the fraction. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Color 1 quarter. Write the fraction. 1/",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "1 part colored",
        "accept": [
-        "1"
+        "1 part colored"
        ],
        "paper_answer": "1 part colored",
        "answer_full": "1 part colored. 1 quarter.",
@@ -339,6 +353,8 @@
        "help": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1/",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-pre-4.png",
        "source_lesson": {
@@ -358,6 +374,8 @@
        "ccss": [
         "1.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
        "prompt": "Share 16 into 4 equal groups. Find a quarter of 16.",
        "form_prompt": "Share 16 into 4 equal groups. Find a quarter of 16. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -373,6 +391,8 @@
        "help": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture. Read the answer line: \"1/4 of 16 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture. Read the answer line: \"1/4 of 16 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1/4 of 16 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-pre-5.png",
        "source_lesson": {
@@ -392,6 +412,8 @@
        "ccss": [
         "1.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
        "prompt": "Find the whole.",
        "form_prompt": "Find the whole. 1/3 of ___ = 5",
        "form": "as on paper",
@@ -407,6 +429,8 @@
        "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"1/3 of blank = 5\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"1/3 of blank = 5\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1/3 of ___ = 5",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-pre-6.png",
        "source_lesson": {
@@ -426,15 +450,16 @@
        "ccss": [
         "1.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
        "prompt": "3 equal parts. 1 part is shaded. Write the fraction.",
        "form_prompt": "3 equal parts. 1 part is shaded. Write the fraction. 1 ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/3",
+       "answer": "/3",
        "accept": [
-        "1/3",
-        "3"
+        "/3"
        ],
        "paper_answer": "1/3",
        "answer_full": "1/3 (3 equal parts, 1 shaded)",
@@ -442,6 +467,8 @@
        "help": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1 ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-pre-7.png",
        "source_lesson": {
@@ -461,6 +488,8 @@
        "ccss": [
         "1.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
        "prompt": "1. Color three quarters of the circle. 2. Write the fraction.",
        "form_prompt": "1. Color three quarters of the circle. 2. Write the fraction. (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -470,12 +499,14 @@
        "accept": [
         "3/4"
        ],
-       "paper_answer": "any 3 parts colored; 3/4",
+       "paper_answer": "3/4",
        "answer_full": "any 3 parts colored; 3/4",
        "points": 1,
        "help": "Say: \"1. Color three quarters of the circle. 2. Write the fraction.\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1. Color three quarters of the circle. 2. Write the fraction.\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-pre-8.png",
        "source_lesson": {
@@ -504,25 +535,30 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Circle the whole.",
-       "form_prompt": "Circle the whole.",
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "The house is the whole. Circle the parts.",
+       "form_prompt": "The house is the whole. Circle the parts.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "9",
-        "4",
-        "5"
+        "door",
+        "window",
+        "roof",
+        "ball"
        ],
-       "answer": "9",
+       "answer": "roof, door, window",
        "accept": [
-        "9"
+        "roof, door, window"
        ],
-       "paper_answer": "9",
-       "answer_full": "9",
+       "paper_answer": "roof, door, window",
+       "answer_full": "roof, door, window",
        "points": 1,
-       "help": "Say: \"Circle the whole.\" Point to the picture. Read the choices: \"9\", \"4\", \"5\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the whole.\" Point to the picture. Read the choices: \"9\", \"4\", \"5\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The house is the whole. Circle the parts.\" Point to the picture. Read the choices: \"door\", \"window\", \"roof\", \"ball\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The house is the whole. Circle the parts.\" Point to the picture. Read the choices: \"door\", \"window\", \"roof\", \"ball\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "door window roof ball",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-post-1.png",
        "source_lesson": {
@@ -530,8 +566,8 @@
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
         "week": "W16",
-        "problem": "You Do 2",
-        "helper": "part_whole"
+        "problem": "Exit ticket 2",
+        "helper": "house"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
@@ -542,6 +578,8 @@
        "ccss": [
         "1.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
        "prompt": "Count the equal parts.",
        "form_prompt": "Count the equal parts. ___ parts",
        "form": "as on paper",
@@ -557,6 +595,8 @@
        "help": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-post-2.png",
        "source_lesson": {
@@ -578,6 +618,8 @@
        "ccss": [
         "1.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
        "prompt": "Is one half shaded? Circle yes or no.",
        "form_prompt": "Is one half shaded? Circle yes or no.",
        "form": "as on paper",
@@ -597,6 +639,8 @@
        "help": "Say: \"Is one half shaded? Circle yes or no.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is one half shaded? Circle yes or no.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-post-3.png",
        "source_lesson": {
@@ -616,6 +660,8 @@
        "ccss": [
         "1.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
        "prompt": "Does this show a quarter? Circle.",
        "form_prompt": "Does this show a quarter? Circle.",
        "form": "as on paper",
@@ -632,6 +678,8 @@
        "help": "Say: \"Does this show a quarter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Does this show a quarter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-post-4.png",
        "source_lesson": {
@@ -651,6 +699,8 @@
        "ccss": [
         "1.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
        "prompt": "A quarter of a number is 3. Find the number.",
        "form_prompt": "A quarter of a number is 3. Find the number.",
        "form": "as on paper",
@@ -666,6 +716,8 @@
        "help": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-post-5.png",
        "source_lesson": {
@@ -685,6 +737,8 @@
        "ccss": [
         "1.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
        "prompt": "Kay runs 10 m. That is 1/2 of the race. Find the length of the race.",
        "form_prompt": "Kay runs 10 m. That is 1/2 of the race. Find the length of the race. The race is ___ m.",
        "form": "as on paper",
@@ -700,6 +754,8 @@
        "help": "Say: \"Kay runs 10 m. That is 1/2 of the race. Find the length of the race.\" Point to the picture. Read the answer line: \"The race is blank m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Kay runs 10 m. That is 1/2 of the race. Find the length of the race.\" Point to the picture. Read the answer line: \"The race is blank m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The race is ___ m.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-post-6.png",
        "source_lesson": {
@@ -719,6 +775,8 @@
        "ccss": [
         "1.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
        "prompt": "Circle the unit fractions.",
        "form_prompt": "Circle the unit fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -734,6 +792,8 @@
        "help": "Say: \"Circle the unit fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the unit fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-post-7.png",
        "source_lesson": {
@@ -753,6 +813,8 @@
        "ccss": [
         "1.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
        "prompt": "3 parts are shaded. How much is not shaded? Circle it.",
        "form_prompt": "3 parts are shaded. How much is not shaded? Circle it.",
        "form": "as on paper",
@@ -774,6 +836,8 @@
        "help": "Say: \"3 parts are shaded. How much is not shaded? Circle it.\" Point to the picture. Read the choices: \"a) one quarter\", \"b) three quarters\", \"c) one whole\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"3 parts are shaded. How much is not shaded? Circle it.\" Point to the picture. Read the choices: \"a) one quarter\", \"b) three quarters\", \"c) one whole\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) one quarter b) three quarters c) one whole",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g1/paper/RUNG_fractions-decimals-percentages_G1-rung-post-8.png",
        "source_lesson": {

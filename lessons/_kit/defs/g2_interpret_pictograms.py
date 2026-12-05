@@ -70,7 +70,7 @@ L = dict(
         dict(stars=2, prompt="Max says: “Blue and yellow together are the same as white.” Is Max right? Explain why.", svg=CARS,
              work=yes_no() + fr("7 + 3 = {S}"), a="No. 7 + 3 = 10, but white is 12."),
         dict(stars=3, prompt="Find how many cars there are in total.", svg=CARS_S, work=True, a="10 + 7 + 12 + 3 = 32 cars"),
-        dict(stars=3, prompt="Jo says: “Both classes got the same number of stickers on Wednesday.” Is Jo right? Explain why.",
+        dict(stars=3, wide=True, prompt="Jo says: “Both classes got the same number of stickers on Wednesday.” Is Jo right? Explain why.",
              svg=labeled([CL3, CL4], gap=40), work=yes_no() + fr("Class 3: {S}") + fr("Class 4: {S}"), a="No. Class 3: 20. Class 4: 40."),
     ],
     exit=[

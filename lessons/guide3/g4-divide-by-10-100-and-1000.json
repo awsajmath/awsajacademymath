@@ -3,7 +3,7 @@
  "slides": [
   {
    "n": 1,
-   "say": "Let us read our I can sentence together.",
+   "say": "Let's read our I can sentence together.",
    "ask": "What will we learn today?",
    "look_for": {
     "right": "We learn to divide by 10, 100 and 1,000: every digit moves 1, 2 or 3 places to the right.",
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the value of the 5 in 2,050?",
    "look_for": {
-    "right": "A: 6 · B: 10 · C: 50 (5 tens)",
+    "right": "5: 6 · 6: 10 · 7: 50 (5 tens)",
     "mistake": "Writes 5: gives the digit, not its value."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the value of the 5 in 2,050?",
    "look_for": {
-    "right": "A: 6 · B: 10 · C: 50 (5 tens)",
+    "right": "5: 6 · 6: 10 · 7: 50 (5 tens)",
     "mistake": "Writes 5: gives the digit, not its value."
    }
   },
@@ -115,7 +115,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 26 · 2: 500, 50 and 5 · 3: 32, 32 and 32 · 4: 8 kg",
-    "mistake": "Moves the digits the wrong number of places."
+    "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 26 · 2: 500, 50 and 5 · 3: 32, 32 and 32 · 4: 8 kg",
-    "mistake": "Moves the digits the wrong number of places."
+    "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
    }
   },
   {

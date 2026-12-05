@@ -1,0 +1,73 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count objects",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Count_objects-exit-1",
+   "n": 1,
+   "prompt": "Count the crayons.",
+   "kind": "text",
+   "answer_line": "The last number I said was ___ .\nThere are ___ in total.",
+   "read_aloud": "Say: \"Count the crayons.\" Point to the picture.",
+   "ccss": "K.CC.B.4, K.CC.B.5",
+   "source_lesson": {
+    "title": "Count objects",
+    "url": "lessons/k-count-objects/",
+    "problem": "Exit 1"
+   },
+   "answer": "7; 7",
+   "answer_full": "7; 7",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 194\" width=\"390\" height=\"194\"><rect data-cell=\"0\" x=\"40.4\" y=\"19.6\" width=\"15.1\" height=\"45.4\" rx=\"1.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"40.4\" y=\"27.2\" width=\"15.1\" height=\"27.2\" fill=\"#e88989\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"40.4\" y=\"29.9\" width=\"15.1\" height=\"3.0\" fill=\"#9a1d1d\"/><rect data-cell=\"0\" x=\"40.4\" y=\"48.8\" width=\"15.1\" height=\"3.0\" fill=\"#9a1d1d\"/><path d=\"M43.5,40.4 q2.3,-3.0 4.5,0 t4.5,0\" fill=\"none\" stroke=\"#9a1d1d\" stroke-width=\"1.5\"/><polygon points=\"40.4,65.0 55.6,65.0 50.4,81.3 45.6,81.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"138.4\" y=\"19.6\" width=\"15.1\" height=\"45.4\" rx=\"1.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"138.4\" y=\"27.2\" width=\"15.1\" height=\"27.2\" fill=\"#e88989\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"138.4\" y=\"29.9\" width=\"15.1\" height=\"3.0\" fill=\"#9a1d1d\"/><rect data-cell=\"0\" x=\"138.4\" y=\"48.8\" width=\"15.1\" height=\"3.0\" fill=\"#9a1d1d\"/><path d=\"M141.5,40.4 q2.3,-3.0 4.5,0 t4.5,0\" fill=\"none\" stroke=\"#9a1d1d\" stroke-width=\"1.5\"/><polygon points=\"138.4,65.0 153.6,65.0 148.4,81.3 143.6,81.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"236.4\" y=\"19.6\" width=\"15.1\" height=\"45.4\" rx=\"1.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"236.4\" y=\"27.2\" width=\"15.1\" height=\"27.2\" fill=\"#e88989\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"236.4\" y=\"29.9\" width=\"15.1\" height=\"3.0\" fill=\"#9a1d1d\"/><rect data-cell=\"0\" x=\"236.4\" y=\"48.8\" width=\"15.1\" height=\"3.0\" fill=\"#9a1d1d\"/><path d=\"M239.5,40.4 q2.3,-3.0 4.5,0 t4.5,0\" fill=\"none\" stroke=\"#9a1d1d\" stroke-width=\"1.5\"/><polygon points=\"236.4,65.0 251.6,65.0 246.4,81.3 241.6,81.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"334.4\" y=\"19.6\" width=\"15.1\" height=\"45.4\" rx=\"1.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"334.4\" y=\"27.2\" width=\"15.1\" height=\"27.2\" fill=\"#e88989\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"334.4\" y=\"29.9\" width=\"15.1\" height=\"3.0\" fill=\"#9a1d1d\"/><rect data-cell=\"0\" x=\"334.4\" y=\"48.8\" width=\"15.1\" height=\"3.0\" fill=\"#9a1d1d\"/><path d=\"M337.5,40.4 q2.3,-3.0 4.5,0 t4.5,0\" fill=\"none\" stroke=\"#9a1d1d\" stroke-width=\"1.5\"/><polygon points=\"334.4,65.0 349.6,65.0 344.4,81.3 339.6,81.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"40.4\" y=\"117.7\" width=\"15.1\" height=\"45.4\" rx=\"1.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"40.4\" y=\"125.2\" width=\"15.1\" height=\"27.2\" fill=\"#e88989\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"40.4\" y=\"127.9\" width=\"15.1\" height=\"3.0\" fill=\"#9a1d1d\"/><rect data-cell=\"0\" x=\"40.4\" y=\"146.8\" width=\"15.1\" height=\"3.0\" fill=\"#9a1d1d\"/><path d=\"M43.5,138.4 q2.3,-3.0 4.5,0 t4.5,0\" fill=\"none\" stroke=\"#9a1d1d\" stroke-width=\"1.5\"/><polygon points=\"40.4,163.0 55.6,163.0 50.4,179.3 45.6,179.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"138.4\" y=\"117.7\" width=\"15.1\" height=\"45.4\" rx=\"1.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"138.4\" y=\"125.2\" width=\"15.1\" height=\"27.2\" fill=\"#e88989\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"138.4\" y=\"127.9\" width=\"15.1\" height=\"3.0\" fill=\"#9a1d1d\"/><rect data-cell=\"0\" x=\"138.4\" y=\"146.8\" width=\"15.1\" height=\"3.0\" fill=\"#9a1d1d\"/><path d=\"M141.5,138.4 q2.3,-3.0 4.5,0 t4.5,0\" fill=\"none\" stroke=\"#9a1d1d\" stroke-width=\"1.5\"/><polygon points=\"138.4,163.0 153.6,163.0 148.4,179.3 143.6,179.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"236.4\" y=\"117.7\" width=\"15.1\" height=\"45.4\" rx=\"1.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"236.4\" y=\"125.2\" width=\"15.1\" height=\"27.2\" fill=\"#e88989\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect data-cell=\"0\" x=\"236.4\" y=\"127.9\" width=\"15.1\" height=\"3.0\" fill=\"#9a1d1d\"/><rect data-cell=\"0\" x=\"236.4\" y=\"146.8\" width=\"15.1\" height=\"3.0\" fill=\"#9a1d1d\"/><path d=\"M239.5,138.4 q2.3,-3.0 4.5,0 t4.5,0\" fill=\"none\" stroke=\"#9a1d1d\" stroke-width=\"1.5\"/><polygon points=\"236.4,163.0 251.6,163.0 246.4,179.3 241.6,179.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>",
+   "work": "<p class=\"frame\">The last number I said was <span class=\"box\"></span>.</p><p class=\"frame\">There are <span class=\"box\"></span> in total.</p>",
+   "teacher": {
+    "introduce": "In this problem we count 7 crayons and say the total.",
+    "say": "“Read it yourself. Touch each crayon.”",
+    "ell": "Read the stem aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: one touch, one number. Count 5 counters in a line: touch and move each one."
+   }
+  },
+  {
+   "id": "K_Count_objects-exit-2",
+   "n": 2,
+   "prompt": "1 space is empty. How many counters?",
+   "kind": "number",
+   "answer_line": "There are ___ counters.",
+   "read_aloud": "Say: \"1 space is empty. How many counters?\" Point to the picture.",
+   "ccss": "K.CC.B.4, K.CC.B.5",
+   "source_lesson": {
+    "title": "Count objects",
+    "url": "lessons/k-count-objects/",
+    "problem": "Exit 2"
+   },
+   "answer": "9",
+   "answer_full": "9",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 288 120\" width=\"288\" height=\"120\"><rect x=\"4\" y=\"4\" width=\"56\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"32.0\" cy=\"32.0\" r=\"20.72\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"60\" y=\"4\" width=\"56\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"88.0\" cy=\"32.0\" r=\"20.72\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"116\" y=\"4\" width=\"56\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"144.0\" cy=\"32.0\" r=\"20.72\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"172\" y=\"4\" width=\"56\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"200.0\" cy=\"32.0\" r=\"20.72\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"228\" y=\"4\" width=\"56\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"256.0\" cy=\"32.0\" r=\"20.72\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"4\" y=\"60\" width=\"56\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"32.0\" cy=\"88.0\" r=\"20.72\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"60\" y=\"60\" width=\"56\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"88.0\" cy=\"88.0\" r=\"20.72\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"116\" y=\"60\" width=\"56\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"144.0\" cy=\"88.0\" r=\"20.72\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"172\" y=\"60\" width=\"56\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><circle cx=\"200.0\" cy=\"88.0\" r=\"20.72\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"/><rect x=\"228\" y=\"60\" width=\"56\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">There are <span class=\"box\"></span> counters.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we count a ten frame with 1 empty space.",
+    "say": "“Read it yourself. Count the counters.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: count a ten frame row by row. Top row 1 to 5, then go on 6 to 10."
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Identify and name circles and triangles",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Identify_and_name_circles_and_triangles-exit-1",
+   "n": 1,
+   "prompt": "Find the triangle. Say how you know.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find the triangle. Say how you know.\" Point to the picture.",
+   "ccss": "K.G.A.2",
+   "source_lesson": {
+    "title": "Identify and name circles and triangles",
+    "url": "lessons/pk-identify-and-name-circles-and-triangles/",
+    "problem": "Exit 1"
+   },
+   "answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+   "answer_full": "the middle shape: “It has 3 straight sides and 3 corners.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 586.0 182.0\" width=\"586.0\" height=\"182.0\"><g transform=\"translate(0.00,5.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><circle cx=\"86.0\" cy=\"86.0\" r=\"80.0\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"3\"/></g><g transform=\"translate(222.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><polygon points=\"91.0,6.0 176.0,162.4 6.0,162.4\" fill=\"#7cc45a\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" transform=\"rotate(180 91.0 91.0)\"/></g><g transform=\"translate(454.00,25.00) scale(1.0000,1.0000) translate(-0.0,-0.0)\"><circle cx=\"66.0\" cy=\"66.0\" r=\"60.0\" fill=\"#ffd84a\" stroke=\"#222\" stroke-width=\"3\"/></g></svg>",
+   "teacher": {
+    "introduce": "Look at the shapes. Find the triangle.",
+    "ell": "Frame: “I know because ___.”",
+    "tier2": "Allow a real tile."
+   }
+  }
+ ]
+}

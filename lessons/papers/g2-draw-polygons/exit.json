@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Draw polygons",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Draw_polygons-exit-1",
+   "n": 1,
+   "prompt": "Draw a rectangle that is not a square.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture.",
+   "ccss": "2.G.A.1",
+   "source_lesson": {
+    "title": "Draw polygons",
+    "url": "lessons/g2-draw-polygons/",
+    "problem": "Exit 1"
+   },
+   "answer": "Any rectangle with 2 long and 2 short sides.",
+   "answer_full": "Any rectangle with 2 long and 2 short sides.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 174\" width=\"358\" height=\"174\"><circle cx=\"18\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"18\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"18\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"18\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"64\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"64\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"64\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"64\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"110\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"110\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"110\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"110\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"156\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"156\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"156\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"156\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"202\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"202\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"202\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"202\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"248\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"248\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"248\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"248\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"294\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"294\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"294\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"294\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"340\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"340\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"340\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"340\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we draw a rectangle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Draw_polygons-exit-2",
+   "n": 2,
+   "prompt": "Write the name of the shape.",
+   "kind": "text",
+   "answer_line": "It is a ___ .",
+   "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture.",
+   "ccss": "2.G.A.1",
+   "source_lesson": {
+    "title": "Draw polygons",
+    "url": "lessons/g2-draw-polygons/",
+    "problem": "Exit 2"
+   },
+   "answer": "hexagon",
+   "answer_full": "hexagon",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 132 132\" width=\"132\" height=\"132\"><polygon points=\"66.0,6.0 118.0,36.0 118.0,96.0 66.0,126.0 14.0,96.0 14.0,36.0\" fill=\"#fff3b0\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">It is a <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we name a shape.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

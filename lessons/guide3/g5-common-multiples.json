@@ -16,7 +16,7 @@
    "ask": "Which fraction is equal to 1 half?",
    "look_for": {
     "right": "1: 63 · 2: a) 0.6 · 3: 7,125 · 4: b) 3 sixths",
-    "mistake": "Choosing 2 thirds."
+    "mistake": "Chooses 3 fifths for 4: 3 is close to half of 5, but not equal."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Is 24 a multiple of 6?",
    "look_for": {
-    "right": "A: 21 · B: Yes: 6 × 4 = 24 · C: multiple",
-    "mistake": "Saying no."
+    "right": "5: 21 · 6: Yes: 6 × 4 = 24 · 7: multiple",
+    "mistake": "Says no for 6: thinks 24 must be 6 × 6 to be a multiple of 6."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Is 12 a factor or a multiple of 3?",
    "look_for": {
-    "right": "A: 21 · B: Yes: 6 × 4 = 24 · C: multiple",
-    "mistake": "Saying factor."
+    "right": "5: 21 · 6: Yes: 6 × 4 = 24 · 7: multiple",
+    "mistake": "Says factor for 7: mixes up the words because 3 goes into 12."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "Which numbers are both?",
    "look_for": {
     "right": "30 and 60",
-    "mistake": "Choosing 11 (5 + 6)."
+    "mistake": "Says 36: it is ringed, but 36 is not shaded (not in the 5s)."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is the first common multiple?",
    "look_for": {
     "right": "12 and 24. First: 12.",
-    "mistake": "Saying 24."
+    "mistake": "Says 24: multiplies 4 × 6 instead of finding the first match, 12."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "Which numbers are multiples of 4 and 7?",
    "look_for": {
     "right": "4 only: 12, 20. Both: 28, 56. 7 only: 35, 70.",
-    "mistake": "Putting 70 in the middle."
+    "mistake": "Puts 70 in the middle: 70 is in the 7s but not in the 4s."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Adding 24 each time skips some common multiples.",
+   "say": "Jack adds on 24 each time to find common multiples.",
    "ask": "Who is right?",
    "look_for": {
     "right": "Rosie. 12 and 36 are common multiples too.",
-    "mistake": "Choosing Jack."
+    "mistake": "Circles Jack: thinks 4 × 6 is the first common multiple, so misses 12 and 36."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What are the first five common multiples of 3 and 12?",
    "look_for": {
     "right": "1: 6 and 12 · 2: Yes. 4 × 9 = 36 and 9 × 4 = 36. · 3: 12, 24, 36, 48, 60 · 4: 72 cm or 96 cm (common multiples of 3 and 8 are 24, 48, 72, 96).",
-    "mistake": "Listing 3, 6, 9, 12, 15."
+    "mistake": "Writes 3, 6, 9, 12, 15 for 3: lists the 3s, not numbers in both lists."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Which numbers are multiples of 5 and 4?",
    "look_for": {
     "right": "5 only: 25, 30, 75. Both: 20, 40, 60. 4 only: 16, 24.",
-    "mistake": "Putting 30 in the middle."
+    "mistake": "Puts 30 in the middle: 30 is in the 5s but not in the 4s."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Which are common multiples of 6 and 9?",
    "look_for": {
     "right": "18, 36, 54",
-    "mistake": "Circling 27."
+    "mistake": "Circles 27: sees 27 in the 9 list, but 27 is not in the 6 list."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "How many packs of each?",
    "look_for": {
     "right": "40: 4 packs of hot dogs and 5 packs of buns.",
-    "mistake": "Buying 8 packs of hot dogs and 10 packs of buns."
+    "mistake": "Says 8 and 10 packs: uses 80 (10 × 8), not the first match, 40."
    }
   }
  ]

@@ -25,7 +25,7 @@
    "ask": "What are the coordinates of point B?",
    "look_for": {
     "right": "1: 84 · 2: 24 · 3: (5, 1) · 4: 4.7",
-    "mistake": "Writing (1, 5)."
+    "mistake": "Writes (1, 5): reads up before across."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 2/5 in twentieths?",
    "look_for": {
-    "right": "A: 8/20 · B: 12 · C: 3/8 &lt; 5/8",
-    "mistake": "Writing 2/20."
+    "right": "5: 8/20 · 6: 12 · 7: 3/8 < 5/8",
+    "mistake": "Item 5: writes 2/20: changes the denominator but not the numerator."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Which is greater, 3/8 or 5/8?",
    "look_for": {
-    "right": "A: 8/20 · B: 12 · C: 3/8 &lt; 5/8",
-    "mistake": "Thinking 3/8 is greater."
+    "right": "5: 8/20 · 6: 12 · 7: 3/8 < 5/8",
+    "mistake": "Writes 3/8 > 5/8: thinks the smaller numerator is greater."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 2/3 in twelfths?",
    "look_for": {
     "right": "8/12",
-    "mistake": "Writing 2/12."
+    "mistake": "Writes 2/12: changes the denominator but not the numerator."
    }
   },
   {
@@ -60,7 +60,7 @@
    "say": "Change 2/3 into eighteenths.",
    "ask": "Which is greater, 12/18 or 11/18?",
    "look_for": {
-    "right": "2/3 = 12/18 , so 2/3 &gt; 11/18",
+    "right": "2/3 = 12/18 , so 2/3 > 11/18",
     "mistake": "Saying 11/18 is greater because 11 > 2."
    }
   },
@@ -69,8 +69,8 @@
    "say": "Change both into twelfths.",
    "ask": "Which is greater, 8/12 or 9/12?",
    "look_for": {
-    "right": "8/12 &lt; 9/12 , so 2/3 &lt; 3/4",
-    "mistake": "Saying 2/3 > 3/4."
+    "right": "8/12 < 9/12 , so 2/3 < 3/4",
+    "mistake": "Writes 2/3 > 3/4: thinks thirds are bigger parts, so 2/3 is greater."
    }
   },
   {
@@ -87,7 +87,7 @@
    "say": "Change 3/5 into tenths.",
    "ask": "Is 6/10 less than 7/10?",
    "look_for": {
-    "right": "6/10 &lt; 7/10 , so 3/5 &lt; 7/10",
+    "right": "6/10 < 7/10 , so 3/5 < 7/10",
     "mistake": "Writing > because 5 < 10."
    }
   },
@@ -96,7 +96,7 @@
    "say": "Change 5/6 into twelfths.",
    "ask": "Which is greater, 10/12 or 7/12?",
    "look_for": {
-    "right": "10/12 &gt; 7/12 , so 5/6 &gt; 7/12",
+    "right": "10/12 > 7/12 , so 5/6 > 7/12",
     "mistake": "Writing < because 7 > 5."
    }
   },
@@ -105,16 +105,16 @@
    "say": "Change both into fifteenths.",
    "ask": "Which is greater, 10/15 or 12/15?",
    "look_for": {
-    "right": "10/15 &lt; 12/15 , so 2/3 &lt; 4/5",
+    "right": "10/15 < 12/15 , so 2/3 < 4/5",
     "mistake": "Writing > by comparing denominators."
    }
   },
   {
    "n": 13,
-   "say": "Tiny compared only the numerators.",
+   "say": "Let's check Tiny's reason with the same denominator.",
    "ask": "Is Tiny right?",
    "look_for": {
-    "right": "No. 2/3 = 8/12 and 7/12 &lt; 8/12 .",
+    "right": "No. 2/3 = 8/12 and 7/12 < 8/12 .",
     "mistake": "Agreeing because 7 > 2."
    }
   },
@@ -123,25 +123,88 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 1/2 in eighths?",
    "look_for": {
-    "right": "1: 4/8 &gt; 3/8 , so 1/2 &gt; 3/8 · 2: 4/10 &gt; 3/10 , so 2/5 &gt; 3/10 · 3: 6/8 &lt; 7/8 , so 3/4 &lt; 7/8 · 4: 5/6 &gt; 4/6 , so 5/6 &gt; 2/3 · 5: 9/12 &lt; 10/12 , so 3/4 &lt; 5/6 · 6: 6/9 , 5/9 , 7/9 : 5/9 , 2/3 , 7/9 · 7: 25/30 &gt; 24/30 . Amir eats more. · 8: 18/24 , 15/24 , 14/24 : 7/12 , 5/8 , 3/4",
-    "mistake": "Comparing numerators only."
+    "right": "4/8 > 3/8 , so 1/2 > 3/8",
+    "mistake": "Item 2: writes 2/5 < 3/10: compares only the numerators 2 and 3."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Who eats more cake, Amir or Rosie?",
+   "say": "Same denominator first.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 4/8 &gt; 3/8 , so 1/2 &gt; 3/8 · 2: 4/10 &gt; 3/10 , so 2/5 &gt; 3/10 · 3: 6/8 &lt; 7/8 , so 3/4 &lt; 7/8 · 4: 5/6 &gt; 4/6 , so 5/6 &gt; 2/3 · 5: 9/12 &lt; 10/12 , so 3/4 &lt; 5/6 · 6: 6/9 , 5/9 , 7/9 : 5/9 , 2/3 , 7/9 · 7: 25/30 &gt; 24/30 . Amir eats more. · 8: 18/24 , 15/24 , 14/24 : 7/12 , 5/8 , 3/4",
-    "mistake": "Choosing Rosie by comparing numerators."
+    "right": "4/10 > 3/10 , so 2/5 > 3/10",
+    "mistake": "Comparing 2 and 3 before changing."
    }
   },
   {
    "n": 16,
+   "say": "Same denominator first.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "6/8 < 7/8 , so 3/4 < 7/8",
+    "mistake": "Comparing 3 and 7 before changing."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Same denominator first.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "5/6 > 4/6 , so 5/6 > 2/3",
+    "mistake": "Comparing 5 and 2 before changing."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find a common multiple of 4 and 6.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "9/12 < 10/12 , so 3/4 < 5/6",
+    "mistake": "Comparing 3 and 5 before changing."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Change them all to the same denominator first.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "6/9 , 5/9 , 7/9 : 5/9 , 2/3 , 7/9",
+    "mistake": "Ordering by the denominators."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find a common multiple of 6 and 5.",
+   "ask": "Who eats more?",
+   "look_for": {
+    "right": "25/30 > 24/30 . Amir eats more.",
+    "mistake": "Comparing 5 and 4 before changing."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find a common multiple of 4, 8 and 12: 24.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "18/24 , 15/24 , 14/24 : 7/12 , 5/8 , 3/4",
+    "mistake": "Ordering by the denominators."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Who eats more cake, Amir or Rosie?",
+   "look_for": {
+    "right": "1: 4/8 > 3/8 , so 1/2 > 3/8 · 2: 4/10 > 3/10 , so 2/5 > 3/10 · 3: 6/8 < 7/8 , so 3/4 < 7/8 · 4: 5/6 > 4/6 , so 5/6 > 2/3 · 5: 9/12 < 10/12 , so 3/4 < 5/6 · 6: 6/9 , 5/9 , 7/9 : 5/9 , 2/3 , 7/9 · 7: 25/30 > 24/30 . Amir eats more. · 8: 18/24 , 15/24 , 14/24 : 7/12 , 5/8 , 3/4",
+    "mistake": "Choosing Rosie by comparing numerators."
+   }
+  },
+  {
+   "n": 23,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "Which is greater, 9/15 or 10/15?",
    "look_for": {
-    "right": "1: 9/15 &lt; 10/15 , so 3/5 &lt; 2/3 · 2: True (for example 3/5 &gt; 2/5 )",
+    "right": "1: 9/15 < 10/15 , so 3/5 < 2/3 · 2: True (for example 3/5 > 2/5 )",
     "mistake": "Writing 3/5 > 2/3 because 3 > 2."
    }
   }

@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Make decisions",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Make_decisions-exit-1",
+   "n": 1,
+   "prompt": "A machine packs 46 boxes, then 37 more. Complete the bar. Then complete the number sentence.",
+   "kind": "text",
+   "answer_line": "I need to add / subtract\n___ ___ ___ = ___",
+   "read_aloud": "Say: \"A machine packs 46 boxes, then 37 more. Complete the bar. Then complete the number sentence.\" Point to the picture.",
+   "ccss": "2.NBT.B.5, 2.NBT.B.7",
+   "source_lesson": {
+    "title": "Make decisions",
+    "url": "lessons/g2-make-decisions/",
+    "problem": "Exit 1"
+   },
+   "answer": "Bar: whole ?, parts 46 and 37. Add: 46 + 37 = 83",
+   "answer_full": "Bar: whole ?, parts 46 and 37. Add: 46 + 37 = 83",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 100\" width=\"308\" height=\"100\"><rect x=\"4.0\" y=\"4\" width=\"300.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"4.0\" y=\"50\" width=\"150.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"154.0\" y=\"50\" width=\"150.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
+   "work": "<div class=\"vis\"></div><p class=\"frame\">I need to <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">add</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">subtract</span></p><p class=\"frame\"><span class=\"box\"></span> <span class=\"box sm\"></span> <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem a machine packs boxes.",
+    "ell": "Read aloud. Point to “altogether”.",
+    "tier2": "Give the bar with the parts already labeled."
+   }
+  },
+  {
+   "id": "G2_Make_decisions-exit-2",
+   "n": 2,
+   "prompt": "65 − 19. Use a quick way.",
+   "kind": "text",
+   "answer_line": "65 − 20 = ___\n___ + 1 = ___",
+   "read_aloud": "Say: \"65 − 19. Use a quick way.\"",
+   "ccss": "2.NBT.B.5, 2.NBT.B.7",
+   "source_lesson": {
+    "title": "Make decisions",
+    "url": "lessons/g2-make-decisions/",
+    "problem": "Exit 2"
+   },
+   "answer": "45 · 45 + 1 = 46",
+   "answer_full": "45 · 45 + 1 = 46",
+   "work": "<p class=\"frame\">65 − 20 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> + 1 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we subtract 19 a quick way.",
+    "ell": "Frame: “19 is nearly 20.”",
+    "tier2": "Allow a number line."
+   }
+  }
+ ]
+}

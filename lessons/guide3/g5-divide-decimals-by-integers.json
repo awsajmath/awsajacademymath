@@ -16,7 +16,7 @@
    "ask": "How many minutes from 3:45 to 4:20?",
    "look_for": {
     "right": "1: 48 · 2: 3/5 · 3: 35 minutes · 4: 28 cm",
-    "mistake": "Writing 75 minutes."
+    "mistake": "Writes 75 for 3: subtracts 345 from 420 like whole numbers."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many tenths are in 1 one?",
    "look_for": {
-    "right": "A: 12 · B: 10 · C: 32",
-    "mistake": "Saying 100."
+    "right": "5: 12 · 6: 10 · 7: 32",
+    "mistake": "Says 100 for 6: mixes up tenths with hundredths."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 96 ÷ 3?",
    "look_for": {
-    "right": "A: 12 · B: 10 · C: 32",
-    "mistake": "Writing 3.2 or 302."
+    "right": "5: 12 · 6: 10 · 7: 32",
+    "mistake": "Writes 23 for 7: shares the ones first and writes the digits backward."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 2.4 ÷ 2?",
    "look_for": {
     "right": "1.2 and 0.12",
-    "mistake": "Writing 12."
+    "mistake": "Writes 12: uses 24 ÷ 2 but forgets 2.4 is 10 times smaller."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How long is each piece?",
    "look_for": {
     "right": "1.32 m",
-    "mistake": "Writing 132 m."
+    "mistake": "Writes 132 m: leaves out the decimal point."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 5.28 ÷ 4?",
    "look_for": {
     "right": "1.32",
-    "mistake": "Writing 1.2 and dropping the remainder."
+    "mistake": "Writes 1.02: drops each leftover instead of exchanging it."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 6.45 ÷ 3?",
    "look_for": {
     "right": "2.15",
-    "mistake": "Writing 21.5."
+    "mistake": "Writes 21.5: puts the point in the wrong place, not straight up."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 4.2 ÷ 4?",
    "look_for": {
     "right": "1.05",
-    "mistake": "Writing 1.5 or 1.2."
+    "mistake": "Writes 1.5: misses the 0 tenths, since 2 tenths ÷ 4 is 0."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 0.36 ÷ 6?",
    "look_for": {
     "right": "0.6 and 0.06",
-    "mistake": "Writing 0.6."
+    "mistake": "Writes 0.6 for 0.36 ÷ 6: treats 0.36 like 3.6."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 3.9 ÷ 3?",
    "look_for": {
     "right": "1: 1.3 · 2: 2.2 · 3: No. 4.12 ÷ 2 = 2.06. 1 tenth ÷ 2 = 0 tenths with 1 left, so a 0 holds the tenths place.",
-    "mistake": "Writing 13."
+    "mistake": "Writes 13 for 1: leaves out the decimal point after the 1 one."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 7.32 ÷ 3?",
    "look_for": {
     "right": "1: 2.44 · 2: 20.6. 82.4 is 10 times bigger than 8.24, so the answer is 10 times bigger.",
-    "mistake": "Writing 2.4 and dropping the remainder."
+    "mistake": "Writes 2.1 for 1: drops the 1 one left over instead of exchanging it."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Is 0.72 ÷ 9 equal to 0.8?",
    "look_for": {
     "right": "True (54 ÷ 6 = 9), False (0.72 ÷ 9 = 0.08), True (36 ÷ 4 = 9)",
-    "mistake": "Saying true."
+    "mistake": "Says true for 0.72 ÷ 9 = 0.8: reads 72 hundredths as 72 tenths."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 8.4 ÷ 4?",
    "look_for": {
     "right": "2.1",
-    "mistake": "Writing 2.4."
+    "mistake": "Writes 2.4: shares the 8 ones but not the 4 tenths."
    }
   },
   {
@@ -169,16 +169,16 @@
    "ask": "What is 25.6 ÷ 8?",
    "look_for": {
     "right": "3.2",
-    "mistake": "Writing 32."
+    "mistake": "Writes 32: leaves out the decimal point after the 3 ones."
    }
   },
   {
    "n": 20,
-   "say": "There is a 0 in the tenths.",
+   "say": "Share each column, and watch the tenths.",
    "ask": "What is 18.48 ÷ 6?",
    "look_for": {
     "right": "b) 3.08",
-    "mistake": "Choosing 3.8."
+    "mistake": "Circles a) 3.8: misses the 0 tenths, since 4 tenths ÷ 6 is 0."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "How much does each friend have left?",
    "look_for": {
     "right": "9.75 ÷ 5 = QR 1.95. 1.95 − 0.80 = QR 1.15 left",
-    "mistake": "Subtracting before dividing."
+    "mistake": "Writes QR 1.79: subtracts 0.80 before dividing."
    }
   }
  ]

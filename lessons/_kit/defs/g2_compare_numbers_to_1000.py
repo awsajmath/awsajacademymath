@@ -323,28 +323,28 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows < (less than): <', tool={'k': 'pvchart', 'digits': 38}),
     ],
     "ido": [
-        dict(mode='hold_up', card='word', prompt='Show the card: A or B?', choices=['A', 'B'], answer='A', correct_when='Shows A: A. 324 is greater than 267: 3 hundreds is more than 2 hundreds.', tool={'k': 'pvchart', 'digits': 324}),
+        dict(mode='hold_up', card='word', prompt='A is 3 hundreds, 2 tens and 4 ones, and B is 2 hundreds, 6 tens and 7 ones: show the greater number, A or B.', choices=['A', 'B'], answer='A', correct_when='Shows A: A. 324 is greater than 267: 3 hundreds is more than 2 hundreds.', tool={'k': 'pvchart', 'digits': 324}),
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows < (less than): 401 < 426', tool={'k': 'pvchart', 'digits': 401}),
     ],
     "wedo": [
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='>', correct_when='Shows > (greater than): 476 > 467', tool={'k': 'pvchart', 'digits': 476}),
-        dict(mode='point', prompt='Point to all the numbers greater than 350.', correct_when='Points to 700, 396 and 400', tool={'k': 'pvchart', 'digits': 350}),
-        dict(mode='point', prompt='Point to the missing words.', correct_when='Points to 328 is less than 344', tool={'k': 'pvchart', 'digits': 328}),
+        dict(mode='tap', card='number', prompt='Point to all the numbers greater than 350.', choices=[700, 396, 299, 167, 342, 400], answers=[700, 396, 400], correct_when='Points to 700, 396 and 400', tool={'k': 'pvchart', 'digits': 350}),
+        dict(mode='tap', card='word', prompt='328 ___ 344: point to the missing words.', choices=['is less than', 'is greater than'], answer='is less than', correct_when='Points to is less than: 328 is less than 344', tool={'k': 'pvchart', 'digits': 328}),
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows < (less than): 153 < 160', tool={'k': 'pvchart', 'digits': 153}),
     ],
     "youdo": [
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows < (less than): 295 < 372', tool={'k': 'pvchart', 'digits': 295}),
-        dict(mode='hold_up', card='word', prompt='Show the card: A or B?', choices=['A', 'B'], answer='A', correct_when='Shows A: A (203 > 198)', tool={'k': 'pvchart', 'digits': 203}),
+        dict(mode='hold_up', card='word', prompt='A is 2 hundreds, 0 tens and 3 ones, and B is 1 hundred, 9 tens and 8 ones: show the greater number, A or B.', choices=['A', 'B'], answer='A', correct_when='Shows A: A (203 > 198)', tool={'k': 'pvchart', 'digits': 203}),
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='>', correct_when='Shows > (greater than): 757 > 747', tool={'k': 'pvchart', 'digits': 757}),
-        dict(mode='point', prompt='Point to all the numbers less than 718.', correct_when='Points to 634, 715 and 66', tool={'k': 'pvchart', 'digits': 718}),
+        dict(mode='tap', card='number', prompt='Point to all the numbers less than 718.', choices=[634, 800, 715, 720, 66, 1000], answers=[634, 715, 66], correct_when='Points to 634, 715 and 66', tool={'k': 'pvchart', 'digits': 718}),
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='=', correct_when='Shows = (equal to): = (300 + 90 + 2 = 392)', tool={'k': 'pvchart', 'digits': 392}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[848, 849, 850], answer=849, correct_when='Points to or taps 849: 849', tool={'k': 'pvchart', 'digits': 849}),
-        dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): Film A. 200 has 2 hundreds; 185 has 1 hundred.', tool={'k': 'pvchart', 'digits': 185}),
-        dict(mode='say', prompt='Tell me your answer.', frame='0 or 1 (the tens must be less than ___).', correct_when='Says it (or points while the adult says it): 0 or 1 (the tens must be less than 2)', tool={'k': 'pvchart', 'digits': 621}),
+        dict(mode='say', prompt='Film A is 200 minutes and film B is 185 minutes, so tell me which film is longer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): Film A. 200 has 2 hundreds; 185 has 1 hundred.', tool={'k': 'pvchart', 'digits': 185}),
+        dict(mode='tap', card='number', prompt='621 > 6___4: point to the digits that make it true.', choices=[0, 1, 2, 3], answers=[0, 1], correct_when='Points to 0 and 1 (the tens must be less than 2)', tool={'k': 'pvchart', 'digits': 621}),
     ],
     "exit": [
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows < (less than): 538 < 583', tool={'k': 'pvchart', 'digits': 538}),
-        dict(mode='point', prompt='Point to all the numbers greater than 450.', correct_when='Points to 540 and 454', tool={'k': 'pvchart', 'digits': 450}),
+        dict(mode='tap', card='number', prompt='Point to all the numbers greater than 450.', choices=[405, 540, 454, 445], answers=[540, 454], correct_when='Points to 540 and 454', tool={'k': 'pvchart', 'digits': 450}),
     ],
 })
 

@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Solve problems with time",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Solve_problems_with_time-exit-1",
+   "n": 1,
+   "prompt": "A lesson starts at 9:45 a.m. It lasts 30 minutes. Find the end time.",
+   "kind": "text",
+   "answer_line": "___ a.m.",
+   "read_aloud": "Say: \"A lesson starts at 9:45 a.m. It lasts 30 minutes. Find the end time.\"",
+   "ccss": "2.MD.C.7, 3.MD.A.1",
+   "source_lesson": {
+    "title": "Solve problems with time",
+    "url": "lessons/g2-solve-problems-with-time/",
+    "problem": "Exit 1"
+   },
+   "answer": "10:15 a.m.",
+   "answer_full": "10:15 a.m.",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> a.m.</p>",
+   "teacher": {
+    "introduce": "In this problem we find an end time.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G2_Solve_problems_with_time-exit-2",
+   "n": 2,
+   "prompt": "Find the minutes from 1:30 p.m. to 2:45 p.m.",
+   "kind": "number",
+   "answer_line": "___ minutes",
+   "read_aloud": "Say: \"Find the minutes from 1:30 p.m. to 2:45 p.m.\"",
+   "ccss": "2.MD.C.7, 3.MD.A.1",
+   "source_lesson": {
+    "title": "Solve problems with time",
+    "url": "lessons/g2-solve-problems-with-time/",
+    "problem": "Exit 2"
+   },
+   "answer": "75 minutes",
+   "answer_full": "75 minutes",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> minutes</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find a duration.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Represent maps with models",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Represent_maps_with_models-exit-1",
+   "n": 1,
+   "prompt": "Circle the house on the map and the model.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Circle the house on the map and the model.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Represent maps with models",
+    "url": "lessons/pk-represent-maps-with-models/",
+    "problem": "Exit 1"
+   },
+   "answer": "the house on the map and the house on the model; “The house is next to the tree.”",
+   "answer_full": "the house on the map and the house on the model; “The house is next to the tree.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560.0 196.2\" width=\"560.0\" height=\"196.2\"><svg x=\"0\" y=\"0.0\" width=\"260.0\" height=\"196.2\" viewBox=\"0 0 260.0 196.2\"><svg x=\"0.0\" y=\"0\" width=\"260.0\" height=\"160.0\" viewBox=\"0 0 260 160\"><rect x=\"3\" y=\"3\" width=\"254\" height=\"154\" rx=\"6\" fill=\"#fffdf3\" stroke=\"#8a8f96\" stroke-width=\"2.6\"/><rect x=\"12\" y=\"12\" width=\"236\" height=\"136\" rx=\"4\" fill=\"#e6f4d9\"/><rect x=\"56.23771428571429\" y=\"52.8\" width=\"5.9245714285714275\" height=\"23.45142857142857\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"59.2\" cy=\"46.628571428571426\" r=\"17.279999999999998\" fill=\"#4caf50\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><rect x=\"104.54400000000001\" y=\"48.35657142857143\" width=\"41.471999999999994\" height=\"28.141714285714283\" fill=\"#f4b183\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polygon points=\"98.61942857142857,49.837714285714284 125.28,26.139428571428567 151.94057142857145,49.837714285714284\" fill=\"#d9534f\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><rect x=\"120.83657142857143\" y=\"61.686857142857136\" width=\"9.479314285714286\" height=\"14.811428571428571\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><rect x=\"108.98742857142857\" y=\"54.281142857142854\" width=\"8.294400000000001\" height=\"7.405714285714286\" fill=\"#cfe8ff\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><rect x=\"133.5744\" y=\"54.281142857142854\" width=\"8.294400000000001\" height=\"7.405714285714286\" fill=\"#cfe8ff\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><ellipse cx=\"186.64\" cy=\"112.64\" rx=\"37.028571428571425\" ry=\"20.365714285714287\" fill=\"#7cc4f0\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><ellipse cx=\"173.6152\" cy=\"113.34354285714286\" rx=\"7.2390857142857135\" ry=\"4.258285714285714\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"178.29931428571427\" cy=\"107.80777142857143\" r=\"3.2362971428571425\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"182.55759999999998\" cy=\"108.40393142857143\" rx=\"2.129142857142857\" ry=\"1.0219885714285712\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"179.1509714285714\" cy=\"106.95611428571429\" r=\"0.6813257142857142\" fill=\"#222\"/><path d=\"M169.78274285714284,112.49188571428571 Q173.1893714285714,115.47268571428572 176.17017142857142,112.66221714285714\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"/><ellipse cx=\"195.83234285714283\" cy=\"113.34354285714286\" rx=\"7.2390857142857135\" ry=\"4.258285714285714\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"200.51645714285712\" cy=\"107.80777142857143\" r=\"3.2362971428571425\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"204.77474285714283\" cy=\"108.40393142857143\" rx=\"2.129142857142857\" ry=\"1.0219885714285712\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"201.36811428571426\" cy=\"106.95611428571429\" r=\"0.6813257142857142\" fill=\"#222\"/><path d=\"M191.99988571428568,112.49188571428571 Q195.40651428571425,115.47268571428572 198.38731428571427,112.66221714285714\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"/></svg><text x=\"130.0\" y=\"189.6\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">map</text></svg><svg x=\"300.0\" y=\"0.0\" width=\"260.0\" height=\"196.2\" viewBox=\"0 0 260.0 196.2\"><svg x=\"0.0\" y=\"0\" width=\"260.0\" height=\"160.0\" viewBox=\"0 0 260 160\"><rect x=\"7\" y=\"9\" width=\"250\" height=\"148\" rx=\"16\" fill=\"#8a5a2b\"/><rect x=\"3\" y=\"3\" width=\"250\" height=\"150\" rx=\"16\" fill=\"#c98f52\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"22\" y=\"22\" width=\"208\" height=\"108\" rx=\"8\" fill=\"#bfe3a5\" stroke=\"#7a5230\" stroke-width=\"2\"/><rect x=\"60.63771428571429\" y=\"54.4\" width=\"5.9245714285714275\" height=\"23.45142857142857\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"63.6\" cy=\"48.22857142857143\" r=\"17.279999999999998\" fill=\"#4caf50\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><rect x=\"101.10400000000001\" y=\"49.95657142857143\" width=\"41.471999999999994\" height=\"28.141714285714283\" fill=\"#f4b183\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polygon points=\"95.17942857142857,51.437714285714286 121.84,27.73942857142857 148.50057142857145,51.437714285714286\" fill=\"#d9534f\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><rect x=\"117.39657142857143\" y=\"63.286857142857144\" width=\"9.479314285714286\" height=\"14.811428571428571\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><rect x=\"105.54742857142857\" y=\"55.881142857142855\" width=\"8.294400000000001\" height=\"7.405714285714286\" fill=\"#cfe8ff\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><rect x=\"130.1344\" y=\"55.881142857142855\" width=\"8.294400000000001\" height=\"7.405714285714286\" fill=\"#cfe8ff\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><ellipse cx=\"175.92\" cy=\"101.92\" rx=\"37.028571428571425\" ry=\"20.365714285714287\" fill=\"#7cc4f0\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><ellipse cx=\"162.8952\" cy=\"102.62354285714287\" rx=\"7.2390857142857135\" ry=\"4.258285714285714\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"167.57931428571428\" cy=\"97.08777142857143\" r=\"3.2362971428571425\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"171.83759999999998\" cy=\"97.68393142857143\" rx=\"2.129142857142857\" ry=\"1.0219885714285712\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"168.4309714285714\" cy=\"96.2361142857143\" r=\"0.6813257142857142\" fill=\"#222\"/><path d=\"M159.06274285714284,101.77188571428572 Q162.4693714285714,104.75268571428572 165.45017142857142,101.94221714285715\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"/><ellipse cx=\"185.11234285714283\" cy=\"102.62354285714287\" rx=\"7.2390857142857135\" ry=\"4.258285714285714\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"189.79645714285712\" cy=\"97.08777142857143\" r=\"3.2362971428571425\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"194.05474285714283\" cy=\"97.68393142857143\" rx=\"2.129142857142857\" ry=\"1.0219885714285712\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"190.64811428571426\" cy=\"96.2361142857143\" r=\"0.6813257142857142\" fill=\"#222\"/><path d=\"M181.27988571428568,101.77188571428572 Q184.68651428571425,104.75268571428572 187.66731428571427,101.94221714285715\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"/></svg><text x=\"130.0\" y=\"189.6\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">model</text></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we find the house on the map and on the model.",
+    "ell": "Frame: “The ___ is next to the ___.”",
+    "tier2": "Allow pointing first, then the stem with the teacher."
+   }
+  }
+ ]
+}

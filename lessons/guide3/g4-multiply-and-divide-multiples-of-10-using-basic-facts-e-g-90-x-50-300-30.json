@@ -16,7 +16,7 @@
    "ask": "Which sign goes between the two numbers?",
    "look_for": {
     "right": "1: 7 · 2: 45,099 < 45,909 · 3: 326 · 4: 7/8",
-    "mistake": "Writes >: compares the last digits."
+    "mistake": "Writes >: sees more 9s in 45,099."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "Which sign goes between the two numbers?",
    "look_for": {
     "right": "1: 7 · 2: 45,099 < 45,909 · 3: 326 · 4: 7/8",
-    "mistake": "Writes >: compares the last digits."
+    "mistake": "Writes >: sees more 9s in 45,099."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 10 × 45?",
    "look_for": {
-    "right": "A: 42 · B: 450 · C: 9",
+    "right": "5: 42 · 6: 450 · 7: 9",
     "mistake": "Writes 45 or 4,500: moves the digits the wrong number of places."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 10 × 45?",
    "look_for": {
-    "right": "A: 42 · B: 450 · C: 9",
+    "right": "5: 42 · 6: 450 · 7: 9",
     "mistake": "Writes 45 or 4,500: moves the digits the wrong number of places."
    }
   },
@@ -79,12 +79,12 @@
    "ask": "What is 300 ÷ 30?",
    "look_for": {
     "right": "10; 10",
-    "mistake": "Writes 100 or 1."
+    "mistake": "Writes 100: does 300 ÷ 3 and forgets that 30 is 3 tens."
    }
   },
   {
    "n": 10,
-   "say": "15 tens is 150.",
+   "say": "The fact is done: 3 × 5 tens = 15 tens.",
    "ask": "What is 3 × 50?",
    "look_for": {
     "right": "150",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "7 × 8 is 56, and tens times tens is hundreds.",
+   "say": "Use the basic fact first, then think about the place.",
    "ask": "What is 70 × 80?",
    "look_for": {
     "right": "56; 56 hundreds; 5,600",
@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "The fact ends in 0, so keep it.",
+   "say": "Find 5 × 4 first, then think about the place.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 20 hundreds = 2,000.",
@@ -151,7 +151,7 @@
    "ask": "What is 70 × 60?",
    "look_for": {
     "right": "42; 42 hundreds; 4,200",
-    "mistake": "Writes 420: tens times tens is hundreds."
+    "mistake": "Writes 420: says tens, not hundreds."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Two tens make the answer hundreds.",
+   "say": "Tens times tens makes hundreds.",
    "ask": "What is 40 × 30?",
    "look_for": {
     "right": "12; 12 hundreds; 1,200",
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "The fact ends in 0, so keep it.",
+   "say": "Find 5 × 6 first, then think about the place.",
    "ask": "What is 50 × 60?",
    "look_for": {
     "right": "30; 30 hundreds; 3,000",
@@ -205,7 +205,7 @@
    "ask": "What is 4,800 ÷ 80?",
    "look_for": {
     "right": "6; 60; 60",
-    "mistake": "Writes 6 or 600."
+    "mistake": "Writes 600: divides 4,800 by 8, not by 80."
    }
   },
   {
@@ -223,12 +223,12 @@
    "ask": "What is 5,400 ÷ 90?",
    "look_for": {
     "right": "6; 60; 60",
-    "mistake": "Writes 6 or 600."
+    "mistake": "Writes 600: divides 5,400 by 9, not by 90."
    }
   },
   {
    "n": 26,
-   "say": "The fact ends in 0, so keep it.",
+   "say": "Find 5 × 4 first, then think about the place.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 20 hundreds = 2,000.",

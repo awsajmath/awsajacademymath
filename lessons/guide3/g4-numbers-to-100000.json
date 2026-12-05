@@ -34,7 +34,7 @@
    "ask": "Which place is empty in 2,050?",
    "look_for": {
     "right": "A: 2,571 · B: 5,000 · C: hundreds",
-    "mistake": "Says tens: reads the wrong place."
+    "mistake": "Says tens: thinks the last 0 is in the tens place."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Which place is empty in 2,050?",
    "look_for": {
     "right": "A: 2,571 · B: 5,000 · C: hundreds",
-    "mistake": "Says tens: reads the wrong place."
+    "mistake": "Says tens: thinks the last 0 is in the tens place."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How do we read 36,847?",
    "look_for": {
     "right": "Read the part before the comma, say thousand, then read the rest.",
-    "mistake": "Reads the digits one by one."
+    "mistake": "Reads 36,847 digit by digit: three, six, eight, four, seven."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is the number in words?",
    "look_for": {
     "right": "36,847; thirty-six thousand, eight hundred forty-seven",
-    "mistake": "Reads the digits one by one."
+    "mistake": "Reads 36,847 digit by digit: three, six, eight, four, seven."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "The 5 is in the thousands.",
+   "say": "Look at the place of each digit in 65,048.",
    "ask": "What is the missing number?",
    "look_for": {
     "right": "5,000",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "The 4 is worth 40,000.",
+   "say": "Find the value of the 4 in 40,020.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 40,020 = 40,000 + 20: the 0s hold the thousands and hundreds.",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 24,153 · 2: 31,205 · 3: 42,163",
-    "mistake": "Leaves out a 0 placeholder."
+    "mistake": "Writes 3,125 for problem 2: leaves out the 0 in the tens place."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 24,153 · 2: 31,205 · 3: 42,163",
-    "mistake": "Leaves out a 0 placeholder."
+    "mistake": "Writes 3,125 for problem 2: leaves out the 0 in the tens place."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "The 4 is worth 40,000.",
+   "say": "Find the value of the 4 in 40,020.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 40,020 = 40,000 + 20: the 0s hold the thousands and hundreds.",

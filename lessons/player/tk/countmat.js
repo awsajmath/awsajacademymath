@@ -10,20 +10,22 @@
      done_side  true: a "Counted" tray at the side; an object dragged there is counted
      speak      false: no spoken numbers (default on: the browser's own English voice, no network); track (true: a number
                 track under the mat lights up as you count); start_from (count on from this number); answer; label.
-   Gestures: tap an object -> it is counted (it lights up, its number shows above it and is spoken); it cannot be counted twice:
-   a second tap wiggles it, says its number and opens its bubble (take back the count, colour, take it away, to the tray);
-   tap the mat -> bubble (count again, mix them up, add 1 more, hide them); drag an object to move it, onto the tray / plate,
-   or off the mat (take it away); ring objects -> group bubble. The last number counted grows into the big "How many?" box. */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap an object = it is counted (it lights up, its number shows
+   above it and is spoken; a second tap says its number again); with a plate (target), tap = onto the plate or back to the pile.
+   Drag an object to move it, onto the tray / plate, or off the mat (take it away). Tap the cover of hidden objects to look.
+   Under the picture: "How many?" (a ? until shown), Count again, Mix them up, Hide them (Give me − / + with a plate).
+   Behind the gear: Objects − / +, Put them in: A line | Rows | A ring | Scattered, Speak, Number track.
+   Show steps: count one at a time (or in small groups), then the last number tells how many. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, P1 = window.AwsajP1; if (!TK || !W1 || !W2 || !P1) return;
-  const { esc, clamp, int, T, NS, P2S, R2S, elC, ellipse, HELPBTN, pt, size } = TK.util;
-  const S = 104, P = 140, M = 30, BADGE = 52, HM = 190;
+  const { esc, clamp, int, T, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
+  const S = 106, P = 118, M = 16, BADGE = 50;
   const LAYS = ['line', 'array', 'ring', 'scatter'];
   // a small seeded random (Mix gives a new seed)
   const rnd = seed => () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
   // slot centres for n objects in a layout, in the pile area (0, 0 at its top left)
-  function slots(n, lay, seed) {
+  function slots(n, lay, seed, fitPer) {
     const o = [];
     if (lay === 'ring') {
       const R = Math.max(P * Math.max(n, 3) / (2 * Math.PI), 150);
@@ -36,7 +38,7 @@
       cells.forEach(c => o.push([(c % cols) * P + P / 2 + (r() - 0.5) * 18, Math.floor(c / cols) * (P + BADGE / 2) + P / 2 + BADGE + (r() - 0.5) * 14]));
       return { o, w: cols * P, h: rows * (P + BADGE / 2) + BADGE / 2 };
     }
-    const per = lay === 'array' ? (n <= 10 ? Math.max(1, Math.ceil(n / 2)) : 5) : 10;
+    const per = lay === 'array' ? (n <= 10 ? Math.max(1, Math.ceil(n / 2)) : 5) : (fitPer || 10);
     for (let i = 0; i < n; i++) o.push([(i % per) * P + P / 2, Math.floor(i / per) * (P + BADGE) + P / 2 + BADGE]);
     return { o, w: Math.max(1, Math.min(n, per)) * P, h: Math.max(1, Math.ceil(n / per)) * (P + BADGE) };
   }
@@ -44,28 +46,28 @@
   const onPile = s => s.it.filter(x => !x.side);
   const side = s => s.it.filter(x => x.side);
   function geo(s) {
-    const pile = onPile(s), L = slots(pile.length, s.lay, s.seed);
-    // the mat on the left; the plate / Counted tray (when there is one) and the big "How many?" box in a column at the right
-    const hasSide = s.target != null || s.done, sideW = 3 * P + 2 * M, two = (s.target != null ? Math.max(side(s).length, s.target) : s.it.length + s.from) > 10 ? 2 : 1;
+    // the mat fits its objects (no wide empty margins: the objects draw big); the plate / Counted tray at the right
+    const pile = onPile(s), L = slots(pile.length, s.lay, s.seed, s._per);
+    const hasSide = s.target != null || s.done, sideW = 3 * P + 2 * M;
     const sideH = hasSide ? Math.max(2, Math.ceil(Math.max(side(s).length, s.target || 0) / 3)) * (P + BADGE) + 2 * M : 0;
-    // with no side column the "How many?" box is a low strip under the mat (the picture stays wide and short: big objects)
-    const row = !hasSide, hmH = row ? 150 : HM + 30 + two * 92;
-    const matW = Math.max(L.w + 2 * M, row ? 640 + two * 236 : 520), matH = Math.max(L.h + 2 * M, row ? 240 : 300, hasSide ? sideH + 24 + hmH + 4 : 0);
-    const sideX = matW + 24, trackY = matH + 24, trackH = s.track ? 90 : 0;
-    const hmY = hasSide ? sideH + 24 : trackY + (trackH ? trackH + 10 : 0), hx = hasSide ? sideX : 4;
-    const W = hasSide ? matW + sideW + 24 + 8 : matW + 8, H = hasSide ? matH + (trackH ? trackH + 30 : 0) + 8 : hmY + hmH + 8;
+    let matW = Math.max(L.w + 2 * M, 3 * P + 2 * M), matH = Math.max(L.h + 2 * M, P + BADGE + 2 * M, sideH);
+    const trackH = s.track ? 90 : 0, ex = (hasSide ? sideW + 24 : 0) + 8, ey = (trackH ? trackH + 16 : 0) + 8, ra = s._ra || 0;
+    // the mat takes the room's shape (Tim, 4 Dec: the picture fills the tool area), the objects centered on it
+    if (ra > 0) { if ((matW + ex) / (matH + ey) < ra) matW = (matH + ey) * ra - ex; else matH = (matW + ex) / ra - ey; }
+    const sideX = matW + 24, trackY = matH + 16;
+    const W = matW + ex, H = matH + ey;
     const sideAt = i => [sideX + M + (i % 3) * P + P / 2, M + Math.floor(i / 3) * (P + BADGE) + P / 2 + BADGE];
-    return { L, matW, matH, hasSide, sideW, sideX, sideH, trackY, trackH, hmY, hmH, hx, two, row, W, H, sideAt, ox: (matW - L.w) / 2, oy: (matH - L.h) / 2 };
+    return { L, matW, matH, hasSide, sideW, sideX, sideH, trackY, trackH, W, H, sideAt, ox: (matW - L.w) / 2, oy: (matH - L.h) / 2 };
   }
   // where each object is drawn (its own place on the mat when it was dragged; its slot otherwise)
   function posOf(s, G) {
     const m = {}; let k = 0, j = 0;
-    s.it.forEach(it => { if (it.side) { m[it.id] = G.sideAt(j++); return; } const sl = G.L.o[k++]; m[it.id] = it.x != null ? [it.x, it.y] : [G.ox + sl[0], G.oy + sl[1]]; });
+    s.it.forEach(it => { if (it.side) { m[it.id] = G.sideAt(j++); return; } const sl = G.L.o[k++]; m[it.id] = it.x != null ? [clamp(it.x, S / 2 + 8, G.matW - S / 2 - 8), clamp(it.y, S / 2 + BADGE, G.matH - S / 2 - 8)] : [G.ox + sl[0], G.oy + sl[1]]; });
     return m;
   }
   const label = (s, n) => P1.kindWord(s.kraw, n);
   const def = {
-    key: 'countmat', title: 'Counting mat', icon: '🍎', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-countmat',
+    key: 'countmat', title: 'Counting mat', icon: '🍎', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-countmat', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.82, Math.max(760, geo(ctx.s).W * 1.1 + 60)),
     swatches: [['#e53935', 'Red'], ['#fdd835', 'Yellow']].concat(TK.util.COLORS.filter(c => !/E53935|FDD835/i.test(c[0]))),
     init(cfg) {
@@ -73,54 +75,82 @@
       const it = Array.from({ length: n }, (_, i) => ({ id: i, n: 0 }));
       const tg = cfg.target != null ? clamp(int(cfg.target, 0), 0, 30) : null;
       return { it, nid: n, kraw: String(cfg.kind || 'counter'), kind: P1.kindOf(cfg.kind), lay, seed: 7, from: clamp(int(cfg.start_from, 0), 0, 100), target: tg,
-        done: cfg.done_side === true, speak: cfg.speak !== false, track: cfg.track === true, hide: false, rev: { c: true, tg: true, p: true } };
+        done: cfg.done_side === true, speak: cfg.speak !== false, track: cfg.track === true, hide: false, rev: {} };
     },
     fix(ctx) { const s = ctx.s; if (!Array.isArray(s.it)) s.it = []; s.nid = Math.max(s.nid || 0, ...s.it.map(x => x.id + 1), 0); },
-    read(ctx) {
-      const s = ctx.s;
-      if (s.target != null) return [{ k: 'p', label: 'On the plate', val: String(side(s).length), big: true }, { k: 'tg', label: 'Give me', val: String(s.target) }];
-      return [{ k: 'n', label: 'How many?', val: String(s.it.length + s.from), big: true }, { k: 'c', label: 'Counted', val: String(cnt(s)) }];
+    // "How many?" is the one reading (a ? until shown); the counted numbers are on the objects
+    read(ctx) { const s = ctx.s; return s.target != null ? [] : [{ k: 'n', label: 'How many?', val: String(s.it.length + s.from), big: true }]; },
+    controls(ctx) {
+      const s = ctx.s, n = s.it.length, T = s.target != null;
+      return [
+        T ? { t: 'step', k: 'tg', label: 'Give me', val: s.target, min: 0, max: 30, inc: () => { s.target++; }, dec: () => { if (side(s).length >= s.target) { ctx.toast('Take one off the plate first'); return false; } s.target--; } } : null,
+        { t: 'btn', k: 'again', label: 'Count again', ic: 'reset', pri: true, dis: !cnt(s) && !side(s).length, why: 'Nothing is counted yet', run: () => { this.clear(s); s.it.reverse(); s.rev.n = false; s.all = false; } },
+        { t: 'btn', k: 'mix', label: 'Mix them up', ic: 'split', dis: n < 2, why: 'Mix needs 2 or more', run: () => this.mix(ctx) },
+        T ? null : { t: 'btn', k: 'hide', label: s.hide ? 'Show them' : 'Hide them', ic: s.hide ? 'eye' : 'eyeoff', on: s.hide, run: () => { s.hide = !s.hide; } },
+        { t: 'step', k: 'n', label: 'Objects', val: n, min: 0, max: 30, opt: true, inc: () => { this.setN(ctx, n + 1); s.rev.n = false; }, dec: () => { this.setN(ctx, n - 1); } },
+        { t: 'seg', k: 'lay', label: 'Put them in', val: s.lay, opt: true, opts: [['line', 'A line'], ['array', 'Rows'], ['ring', 'A ring'], ['scatter', 'Scattered']], pick: v => { s.lay = v; this.clear(s); s.it.forEach(x => { delete x.x; delete x.y; }); s.rev.n = false; } },
+        { t: 'btn', k: 'spk', label: 'Speak the numbers', html: s.speak ? 'Speak' : 'Quiet', ic: s.speak ? 'speak' : 'mute', opt: true, on: s.speak, run: () => { s.speak = !s.speak; } },
+        T ? null : { t: 'btn', k: 'trk', label: 'Number track', ic: 'next', opt: true, on: !!s.track, run: () => { s.track = !s.track; } },
+      ];
     },
-    edit: {
-      n: ctx => ({ title: 'How many objects? (0 to 30)', value: ctx.s.it.length, ok: v => Number.isInteger(v) && v >= 0 && v <= 30 ? def.setN(ctx, v) : false, bad: 'Up to 30 objects' }),
-      tg: ctx => ({ title: 'Give me how many? (0 to 30)', value: ctx.s.target, ok: v => Number.isInteger(v) && v >= 0 && v <= 30 ? void (ctx.s.target = v) : false }),
+    // what the model shows (tools_touch_test): the counted numbers, the plate's target, "How many?" once shown
+    shows(ctx) {
+      const s = ctx.s, out = []; if (!s.hide) s.it.forEach(it => { if (it.n) out.push(String(it.n + s.from)); });
+      if (s.target != null) out.push(String(s.target)); else if (ctx.shown('n')) out.push(String(s.it.length + s.from));
+      if (s.from) out.push(String(s.from)); return out;
     },
-    settings: { lay: ctx => ({ title: 'Put them in', value: ctx.s.lay, choice: [['line', 'A line'], ['array', 'Rows (an array)'], ['ring', 'A ring'], ['scatter', 'Scattered']], ok: v => { ctx.s.lay = v; def.clear(ctx.s); ctx.s.it.forEach(x => { delete x.x; delete x.y; }); } }) },
-    extras(ctx) {
-      const s = ctx.s;
-      return `<span class="wy-set small">In <button type="button" data-f="lay" title="How the objects are laid out" aria-label="Layout: ${esc(s.lay)}">${esc({ line: 'a line', array: 'rows', ring: 'a ring', scatter: 'a scatter' }[s.lay])}</button></span>` +
-        `<button type="button" class="wy-tb" data-spk="1" aria-pressed="${s.speak}" title="${s.speak ? 'Numbers are spoken: tap to turn off' : 'Speech is off: tap to turn on'}" aria-label="Speak the numbers">${TK.util.icon(s.speak ? 'speak' : 'mute')}<span>${s.speak ? 'Speak' : 'Quiet'}</span></button>`;
+    // Show steps: touch and count one at a time (in small groups past 9), each lit with its number, then the last number
+    // tells how many (written only: the steps never speak)
+    steps(ctx) {
+      const s = ctx.s, T = s.target != null, n = T ? s.target : s.it.length, f = T ? 0 : s.from; if (!n) return [];
+      const per = Math.ceil(n / 9), out = [];
+      // the objects in counting order: on the mat in order (with a plate: those not on it yet, in order, after those on it)
+      const order = T ? s.it.filter(x => x.side).concat(s.it.filter(x => !x.side)).map(x => x.id) : s.it.map(x => x.id);
+      for (let m = per; m - per < n; m += per) {
+        const hi = Math.min(m, n), lo = m - per, nums = [], ids = order.slice(lo, hi); for (let k = lo + 1; k <= hi; k++) nums.push(k + f);
+        const tot = `${hi + f} ${label(s, hi + f)}`;
+        const say = (lo ? `${nums.join(', ')}: ` : f ? `Start at ${f}, count on: ${nums.join(', ')}: ` : nums.length > 1 ? `${nums.join(', ')}: ` : '') + tot + (T ? ' on the plate' : '');
+        out.push({ say, hi: ids.map(id => `[data-o="${id}"]`),
+          run: X => { X.hide = false; if (T) { let have = X.it.filter(x => x.side).length; X.it.forEach(x => { if (have < hi && !x.side) { x.side = true; x.n = ++have; } }); } else X.it.forEach((x, j) => { if (j < hi) x.n = j + 1; }); } });
+      }
+      out.push({ say: T ? `That is ${n}: ${n} ${label(s, n)} on the plate.` : `The last number is ${n + f}. There are ${n + f} ${label(s, n + f)}.`, hi: order.slice(0, n).map(id => `[data-o="${id}"]`), run: X => { X.hide = false; X.rev.n = true; } });
+      return out;
     },
-    headClick(ctx, b) { if (b.dataset.spk) { ctx.s.speak = !ctx.s.speak; ctx.draw(); } },
-    setN(ctx, v) { const s = ctx.s; while (s.it.length < v) s.it.push({ id: s.nid++, n: 0 }); while (s.it.length > v) { const x = s.it.pop(); delete s.col[x.id]; } },
-    clear(s) { s.it.forEach(x => { x.n = 0; }); if (s.target == null) s.it.forEach(x => { if (!s.done) x.side = false; }); },
+    setN(ctx, v) { const s = ctx.s; while (s.it.length < v) s.it.push({ id: s.nid++, n: 0 }); if (s.it.length > v) this.take(ctx, s.it.slice(v).map(x => x.id)); },
+    clear(s) { s.it.forEach(x => { x.n = 0; x.side = false; }); },
     note(ctx) {
+      if (ctx.stp) return '';   // the steps say it
       const s = ctx.s, c = cnt(s), n = s.it.length;
-      if (s.target != null) { const p = side(s).length; return p >= s.target && s.target ? `<b>Is that ${s.target}? Count to check.</b>` : `Drag ${W2.plural(s.target, label(s, 1), label(s, 2))} onto the plate, one at a time.`; }
+      if (s.target != null) { const p = side(s).length; return p >= s.target && s.target ? `<b>Is that ${s.target}? Count to check.</b>` : `Drag or tap ${W2.plural(s.target, label(s, 1), label(s, 2))} onto the plate, one at a time.`; }
       if (n && c === n) return `<b>The last number is ${c + s.from}: there are ${c + s.from} ${esc(label(s, c + s.from))}.</b>`;
       return c ? `${c} counted. ${n - c} more to count.` : `Tap each ${esc(label(s, 1))} once to count it.`;
     },
     summary: ctx => { const s = ctx.s; return { n: s.it.length, kind: s.kind, lay: s.lay, counted: cnt(s), order: s.it.filter(x => x.n).sort((a, b) => a.n - b.n).map(x => x.id), side: side(s).length, target: s.target, hide: s.hide, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
+    // a line of objects takes as many rows as draw them biggest in the tool's room (fluid); kept off the saved state
+    fit(ctx) {
+      const s = ctx.s, rm = ctx.room(), n = onPile(s).length, set = p => Object.defineProperty(s, '_per', { value: p, writable: true, configurable: true, enumerable: false });
+      let best = Math.max(1, Math.min(n, 10)); set(best);
+      Object.defineProperty(s, '_ra', { value: 0, writable: true, configurable: true, enumerable: false });
+      if (s.lay !== 'line' || !(rm.w > 0 && rm.h > 0) || n < 2) return this.ra(s, rm);
+      const k = p => { set(p); const G = geo(s); return Math.min(rm.w / G.W, rm.h / G.H); }, k0 = k(best); let kb = k0;
+      [Math.ceil(n / 2), Math.ceil(n / 3), 5, 4].filter(p => p >= 2 && p < best).forEach(p => { const kp = k(p); if (kp > kb * 1.03) { best = p; kb = kp; } });
+      set(best); this.ra(s, rm);
+    },
+    ra(s, rm) { Object.defineProperty(s, '_ra', { value: rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0, writable: true, configurable: true, enumerable: false }); },
     draw(ctx) {
+      this.fit(ctx);
       const { s, v } = ctx, G = geo(s), pos = posOf(s, G), sel = new Set(ctx.sel && ctx.sel.ids || []), wig = ctx.wig; ctx.wig = null;
-      let g = `<rect class="cm-mat${ctx.sel && ctx.sel.mat ? ' hi' : ''}" data-mat="1" x="4" y="4" width="${G.matW - 8}" height="${G.matH - 8}" rx="22"/>`;
+      let g = `<rect class="cm-mat" data-mat="1" x="4" y="4" width="${G.matW - 8}" height="${G.matH - 8}" rx="22"/>`;
       if (G.hasSide) g += `<rect class="cm-tray" data-side="1" x="${G.sideX}" y="4" width="${G.sideW}" height="${G.sideH}" rx="${s.target != null ? 60 : 22}"/>` + T(G.sideX + G.sideW / 2, 30, s.target != null ? 'Plate' : 'Counted', 24, 't-muted');
-      const left = ctx.left ? new Set(ctx.left) : null; ctx.left = null;
       s.it.forEach(it => {
         const [x, y] = pos[it.id], fill = s.col[it.id] || P1.kindCol(s.kraw);
-        g += `<g class="cm-o${it.n ? ' on' : ''}${sel.has(it.id) ? ' sel' : ''}${wig === it.id ? ' wig' : ''}${left && left.has(it.id) ? ' left' : ''}" data-o="${it.id}">` +
-          `<circle class="cm-glow" cx="${x}" cy="${y}" r="${S / 2 + 10}"/>${P1.pic(s.kraw, fill, x - S / 2, y - S / 2, S)}<rect class="w2-hit" x="${x - P / 2 + 8}" y="${y - P / 2 + 8}" width="${P - 16}" height="${P - 16}" rx="16"/>`;
+        g += `<g class="cm-o${it.n ? ' on' : ''}${sel.has(it.id) ? ' sel' : ''}${wig === it.id ? ' wig' : ''}" data-o="${it.id}">` +
+          `<circle class="cm-glow" cx="${x}" cy="${y}" r="${S / 2 + 4}"/>${P1.pic(s.kraw, fill, x - S / 2, y - S / 2, S)}<rect class="w2-hit" x="${x - P / 2 + 8}" y="${y - P / 2 + 8}" width="${P - 16}" height="${P - 16}" rx="16"/>`;
         if (it.n) g += `<g class="cm-badge"><circle cx="${x}" cy="${y - S / 2 - 22}" r="23"/>${T(x, y - S / 2 - 21, String(it.n + s.from), 26, '')}</g>`;
         g += '</g>';
       });
-      if (s.hide) g += `<g data-cover="1"><rect class="cm-cover" x="4" y="4" width="${G.matW - 8}" height="${G.matH - 8}" rx="22"/>${T(G.matW / 2, G.matH / 2, 'How many were there? Tap to look', 30, 'cm-cover-t')}</g>`;
+      if (s.hide) g += `<g data-cover="1"><rect class="cm-cover" x="4" y="4" width="${G.matW - 8}" height="${G.matH - 8}" rx="22"/>${T(G.matW / 2, G.matH / 2, 'How many were there? Tap to look', Math.min(30, G.matW / 20), 'cm-cover-t')}</g>`;
       if (s.track) { const m = Math.max(10, s.it.length), w = Math.min(70, (G.W - 16) / m); for (let i = 0; i < m; i++) g += `<rect class="cm-tk${i < cnt(s) ? ' on' : ''}" x="${8 + i * w}" y="${G.trackY}" width="${w}" height="${G.trackH - 20}"/>` + T(8 + i * w + w / 2, G.trackY + (G.trackH - 20) / 2, String(i + 1 + s.from), Math.min(28, w * 0.5), 't-ink'); }
-      // the big "How many?" box: the count, the numeral and the amount (ten-frame dots) side by side
-      const total = s.target != null ? side(s).length : s.it.length + s.from, k = s.target != null ? 'p' : 'n', shw = ctx.shown(k), y0 = G.hmY;
-      const hx = G.hx, hw = G.row ? G.matW - 8 : G.sideW, R = G.row;      // a strip under the mat (R) or a box in the right column
-      g += `<g data-hm="1"><rect class="cm-hm" x="${hx}" y="${y0}" width="${hw}" height="${G.hmH}" rx="24"/>` + T(hx + 130, R ? y0 + G.hmH / 2 : y0 + 50, s.target != null ? 'On the plate' : 'How many?', 32, 't-ink') + '</g>';
-      g += W2.qbox(R ? hx + 340 : hx + hw - 100, R ? y0 + G.hmH / 2 : y0 + 96, 150, R ? 126 : 150, k, shw, String(total), R ? 84 : 96, 'cm-big');
-      if (shw && total <= 20) for (let f = 0; f < G.two; f++) for (let i = 0; i < 10; i++) { const fx = R ? hx + 450 + f * 236 + (i % 5) * 44 : hx + 30 + (i % 5) * 44, fy = R ? y0 + G.hmH / 2 - 44 + Math.floor(i / 5) * 44 : y0 + HM + f * 92 + Math.floor(i / 5) * 44; g += `<rect class="cm-tf" x="${fx}" y="${fy}" width="44" height="44"/>` + (f * 10 + i < total ? `<circle class="cm-tfd" cx="${fx + 22}" cy="${fy + 22}" r="15"/>` : ''); }
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${s.it.length} ${esc(label(s, s.it.length))}">${g}</svg>`;
       size(ctx, G.W, G.H);
     },
@@ -150,48 +180,16 @@
     partLabel(ctx, el) { const s = ctx.s, it = s.it.find(x => x.id === +el.dataset.o); return it && it.n ? `${label(s, 1)}, counted: ${it.n + s.from}` : `${label(s, 1)}, not counted yet`; },
     getCol: (ctx, id) => ctx.s.col[+id.slice(1)] || null,
     setCol(ctx, id, c) { const i = +id.slice(1); if (!ctx.s.it.some(x => x.id === i)) return; if (c) ctx.s.col[i] = c; else delete ctx.s.col[i]; },
-    objActs(ctx, ref) {
-      const s = ctx.s, it = s.it.find(x => x.id === ref.id); if (!it) return null; ctx.sel = { ids: [it.id] };
-      const acts = [];
-      if (s.target != null) acts.push(it.side ? { id: 'back', ic: 'back', label: 'Back to the pile', hint: 'The plate counts again', pri: true, close: true, run: () => this.back(ctx, it.id) }
-        : { id: 'plate', ic: 'next', label: 'Put it on the plate', hint: 'Or drag it onto the plate', pri: true, close: true, run: () => this.toSide(ctx, it.id) });
-      else if (it.n) acts.push({ id: 'uncount', ic: 'undo', label: `Take back ${it.n + s.from}`, hint: 'Takes back this count and every one after it', pri: true, close: true, run: () => this.uncount(ctx, it.id) });
-      else acts.push({ id: 'count', ic: 'tap', label: 'Count it', hint: 'Or just tap it', pri: true, close: true, run: () => this.count(ctx, it.id) });
-      acts.push(W2.colAct(() => s.col[it.id] || null, x => this.setCol(ctx, 'o' + it.id, x), 'Pick any color for this one'));
-      if (s.done && !it.side && s.target == null) acts.push({ id: 'side', ic: 'next', label: 'Move it to Counted', hint: 'Counted ones go to the side, so none are missed', close: true, run: () => this.toSide(ctx, it.id) });
-      acts.push({ id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it off the mat', close: true, run: () => this.take(ctx, [it.id]) });
-      return { title: it.n ? `${label(s, 1)}: ${it.n + s.from}` : label(s, 1), acts: acts.slice(0, 4) };
-    },
-    matActs(ctx) {
-      const s = ctx.s; ctx.sel = { mat: true };
-      return { title: W2.plural(s.it.length, label(s, 1), label(s, 2)), acts: [
-        { id: 'again', ic: 'reset', label: 'Count again', hint: 'Clears the counts: start from the other end', pri: true, dis: !cnt(s) && !side(s).length, why: 'Nothing is counted yet', run: () => { this.clear(s); s.it.reverse(); s.rev.n = false; } },
-        { id: 'mix', ic: 'split', label: 'Mix them up', hint: 'Same objects, new places: are there more now?', dis: s.it.length < 2, why: 'Mix needs 2 or more', run: () => this.mix(ctx) },
-        { id: 'add', ic: 'plus', label: `Add 1 more ${label(s, 1)}`, hint: '1 more: the next number', dis: s.it.length >= 30, why: 'Up to 30 objects', run: () => { s.it.push({ id: s.nid++, n: 0 }); s.rev.n = false; } },
-        { id: 'hide', ic: 'eyeoff', label: s.hide ? 'Show them again' : 'Hide them', hint: '"How many were there?"', run: () => { s.hide = !s.hide; } }] };
-    },
-    groupActs(ctx, ref) {
-      const s = ctx.s; ref.ids = ref.ids.filter(i => s.it.some(x => x.id === i)); if (!ref.ids.length || ref.gone) return null; ctx.sel = { ids: ref.ids };
-      return { title: `${W2.plural(ref.ids.length, label(s, 1), label(s, 2))} circled`, acts: [
-        { id: 'count', ic: 'tap', label: 'Count them', hint: 'One number each, in order', pri: true, dis: ref.ids.every(i => s.it.find(x => x.id === i).n), why: 'They are all counted', run: () => ref.ids.forEach(i => this.count(ctx, i)) },
-        W2.colAct(() => s.col[ref.ids[0]] || null, x => ref.ids.forEach(i => this.setCol(ctx, 'o' + i, x)), 'Show this group in one color', 'Color them'),
-        { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes away the circled ones', close: true, run: () => { this.take(ctx, ref.ids); ref.gone = true; } }] };
-    },
-    tap(ctx, el, at) {
+    // a tap acts at once (no pop-up): an object is counted (a counted one says its number again); with a plate, it goes
+    // onto the plate or back to the pile; the cover over hidden objects comes off
+    tap(ctx, el) {
       TK.closePops(); const s = ctx.s;
       if (el.closest && el.closest('[data-cover]')) return ctx.act(() => { s.hide = false; });
-      const q = el.closest && el.closest('[data-q], [data-hm]');
-      if (q) { const k = s.target != null ? 'p' : 'n', left = s.target == null ? s.it.filter(x => !x.n).map(x => x.id) : [];
-        if (left.length && !ctx.shown(k)) { ctx.left = left; ctx.draw(); return ctx.toast(`${left.length} more to count`); }
-        s.rev[k] = !ctx.shown(k); if (s.all && !s.rev[k]) s.all = false; return ctx.draw(); }
-      const o = el.closest && el.closest('[data-o]');
-      if (o) {
-        const id = +o.dataset.o, it = s.it.find(x => x.id === id);
-        if (it && !it.n && s.target == null) return ctx.act(() => this.count(ctx, id));
-        if (it && it.n) { this.say(ctx, it.n + (it.side && s.target != null ? 0 : s.from)); ctx.wig = id; }
-        ctx.sel = { ids: [id] }; ctx.draw(); return ctx.bubble(at, () => this.objActs(ctx, { id }));
-      }
-      if (el.closest && el.closest('svg')) { ctx.sel = { mat: true }; ctx.draw(); return ctx.bubble(at, () => this.matActs(ctx)); }
+      const o = el.closest && el.closest('[data-o]'); if (!o) return;
+      const id = +o.dataset.o, it = s.it.find(x => x.id === id); if (!it) return;
+      if (s.target != null) return ctx.act(() => it.side ? this.back(ctx, id) : this.toSide(ctx, id));
+      if (!it.n) return ctx.act(() => this.count(ctx, id));
+      this.say(ctx, it.n + s.from); ctx.wig = id; ctx.sel = { ids: [id] }; ctx.draw();
     },
     mount(ctx) {
       const { v } = ctx;
@@ -210,27 +208,24 @@
           if (inMat(G, p)) return ctx.act(() => { if (it.side) this.back(ctx, it.id); it.x = clamp(p[0], S / 2 + 8, G.matW - S / 2 - 8); it.y = clamp(p[1], S / 2 + BADGE, G.matH - S / 2 - 8); });
           return ctx.act(() => this.take(ctx, [it.id]));
         },
-        ring: (ids, r, e) => { const ref = { ids }; ctx.sel = { ids }; ctx.draw(); ctx.bubble(pt(e), () => this.groupActs(ctx, ref)); },
-        inside: rr => { const s = ctx.s, G = geo(s), pos = posOf(s, G), ids = []; s.it.forEach(it => { const [x, y] = pos[it.id], inn = W1.inRect(rr, x, y); const el = v.box.querySelector(`[data-o="${it.id}"]`); if (el) el.classList.toggle('sel', inn); if (inn) ids.push(it.id); }); return ids; },
-        good: ids => ids.length > 0,
-        noRing: el => !!(el.closest && el.closest('[data-q], [data-hm], [data-cover]')),
+        noRing: () => true,
       });
     },
     objC(ctx, i) { const s = ctx.s, G = geo(s), pos = posOf(s, G), it = s.it[clamp(i, 0, s.it.length - 1)]; return it ? P2S(ctx, pos[it.id][0], pos[it.id][1]) : P2S(ctx, G.matW / 2, G.matH / 2); },
     help: [
       { demo: 'tap', say: 'Tap each one once to count it. It lights up and its number is said. It cannot be counted twice.', show: ctx => ({ tap: true, pts: [def.objC(ctx, 0)] }) },
-      { demo: 'field', say: 'The last number tells how many. Tap the ? in the big box to check.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-svg [data-q]') || def.objC(ctx, 0)] }) },
+      { demo: 'field', say: 'The last number tells how many. Tap the ? under How many? to check.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="n"]') || def.objC(ctx, 0)] }) },
       { demo: 'drag', say: 'Drag one to move it, onto the plate or the Counted side, or off the mat to take it away.', show: ctx => { const G = geo(ctx.s); return { pts: [def.objC(ctx, 0), P2S(ctx, G.hasSide ? G.sideX + G.sideW / 2 : G.matW - 60, 120)] }; } },
-      { demo: 'circle', say: 'Draw a ring around some to count them, color them or take them away.', show: ctx => { const p = def.objC(ctx, 0), G = geo(ctx.s), pos = posOf(ctx.s, G), f = ctx.s.it[0]; const c = f ? pos[f.id] : [G.matW / 2, G.matH / 2]; void p; return { pts: ellipse(ctx, c[0] + P / 2, c[1], P * 1.2, P * 0.6) }; } },
-      { demo: 'tap', say: 'Tap the mat to count again, mix them up, add 1 more or hide them.', show: ctx => { const G = geo(ctx.s); return { tap: true, pts: [P2S(ctx, 20, G.matH - 20)] }; } },
+      { demo: 'tap', say: 'Count again, Mix them up and Hide them are under the mat.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="mix"]') || def.objC(ctx, 0)] }) },
+      { demo: 'tap', say: 'The gear has more or fewer objects, how they are laid out, and speech on or off.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-t="gear"]')] }) },
     ],
     tips: ['Model first: "I touch each one and say a number." Tap slowly: the last number tells how many.',
-      'Mix them up (tap the mat): "Are there more now? Let\'s count." The count stays the same.',
-      '"Did you miss any?" Tap the big ? before everything is counted: the ones left are outlined.',
-      'Hide them (tap the mat): "How many were there?" Then tap to look.'],
+      'Mix them up: "Are there more now? Let\'s count." The count stays the same.',
+      'Keep "How many?" hidden until every one is counted, then tap the ? to check.',
+      'Hide them: "How many were there?" Then tap the cover to look.'],
     coach: [
       { at: ctx => { const p = def.objC(ctx, 0); return p ? { left: p[0] - 50, top: p[1] - 50, right: p[0] + 50, bottom: p[1] + 50, width: 100, height: 100 } : null; }, say: 'Tap each one once to count it.', side: 'below' },
-      { at: ctx => { const G = geo(ctx.s); return R2S(ctx, G.hx, G.hmY, G.sideW, G.hmH); }, say: 'The last number tells how many.', side: 'above' },
+      { at: ctx => { const G = geo(ctx.s); return R2S(ctx, 4, 4, G.matW - 8, G.matH - 8); }, say: 'The last number tells how many. Count again or mix them up under the mat.', side: 'below' },
       HELPBTN],
     geo, slots, cnt,
   };

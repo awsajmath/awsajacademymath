@@ -31,19 +31,19 @@
   {
    "n": 4,
    "say": "Answer the 3 checks on your own.",
-   "ask": "Which is the multiples of 6: 12, 16, 24, 32, 36?",
+   "ask": "Which numbers are multiples of 6?",
    "look_for": {
-    "right": "A: 27, 36, 45 · B: 12, 24 and 36 · C: 4, 8, 12, 16, 20",
-    "mistake": "Circles 16 or 32: they are not in the 6 times table."
+    "right": "5: 27, 36, 45 · 6: 12, 24 and 36 · 7: 4, 8, 12, 16, 20",
+    "mistake": "Circles 16 and 32: thinks every even number is a multiple of 6."
    }
   },
   {
    "n": 5,
    "say": "Tick each answer you got right.",
-   "ask": "Which is the multiples of 6: 12, 16, 24, 32, 36?",
+   "ask": "Which numbers are multiples of 6?",
    "look_for": {
-    "right": "A: 27, 36, 45 · B: 12, 24 and 36 · C: 4, 8, 12, 16, 20",
-    "mistake": "Circles 16 or 32: they are not in the 6 times table."
+    "right": "5: 27, 36, 45 · 6: 12, 24 and 36 · 7: 4, 8, 12, 16, 20",
+    "mistake": "Circles 16 and 32: thinks every even number is a multiple of 6."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What are the common multiples of 4 and 10?",
    "look_for": {
     "right": "20, 40, 60, 80 and 100",
-    "mistake": "Writes 10 and 30: they are not multiples of 4."
+    "mistake": "Writes 10 and 30 too: takes every ringed number, not only shaded and ringed."
    }
   },
   {
@@ -102,8 +102,8 @@
   },
   {
    "n": 12,
-   "say": "Look for a common multiple smaller than 60.",
-   "ask": "What is the first common multiple of 6 and 10?",
+   "say": "Check Tiny's idea: list the multiples of 6 and 10.",
+   "ask": "Is Tiny right, and what is the first common multiple?",
    "look_for": {
     "right": "No. 60 is a common multiple, but 30 comes first (6 × 5 and 10 × 3)",
     "mistake": "Agrees with Tiny: multiplies 6 × 10."
@@ -187,7 +187,7 @@
    "ask": "Which common multiple of 5 and 9 is between 60 and 100?",
    "look_for": {
     "right": "90 (45 is too small, 135 is too big)",
-    "mistake": "Writes 45: it is not between 60 and 100."
+    "mistake": "Writes 45: stops at the first common multiple and does not check 60 to 100."
    }
   }
  ]

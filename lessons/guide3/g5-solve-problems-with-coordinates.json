@@ -25,7 +25,7 @@
    "ask": "How do you write 3 and 5 tenths?",
    "look_for": {
     "right": "1: 91 · 2: 9 · 3: 40 · 4: 3.5",
-    "mistake": "Writing 3.05 for box 4."
+    "mistake": "Writes 3.05 for 4: puts the 5 in the hundredths place."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many steps from −1 to 4?",
    "look_for": {
-    "right": "A: (−3, 2) · B: equal · C: 5",
+    "right": "5: (−3, 2) · 6: equal · 7: 5",
     "mistake": "Writing (2, −3) for P: swaps x and y."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Which number comes first in a coordinate?",
    "look_for": {
-    "right": "A: (−3, 2) · B: equal · C: 5",
-    "mistake": "Writing 3 for C: does 4 − 1."
+    "right": "5: (−3, 2) · 6: equal · 7: 5",
+    "mistake": "Writing 3 for problem 7: does 4 − 1."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What stays the same on a vertical line?",
    "look_for": {
     "right": "The x-coordinate.",
-    "mistake": "Mixes up horizontal and vertical."
+    "mistake": "Says the y-coordinate: mixes up vertical (up and down) with horizontal."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What stays the same on a horizontal line?",
    "look_for": {
     "right": "False. On a horizontal line the y-coordinate stays the same.",
-    "mistake": "Saying True."
+    "mistake": "Says True: mixes up x and y; moving across changes x, so y stays the same."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Every point on this line has y = 4.",
+   "say": "Look at the 2 points the line goes through.",
    "ask": "Which points have a y-coordinate of 4?",
    "look_for": {
     "right": "(0, 4) and (−2, 4)",
@@ -169,7 +169,7 @@
    "ask": "Which corner has the same x as D?",
    "look_for": {
     "right": "A: D has the x of A, so D = (−5, −1).",
-    "mistake": "Agreeing with Mo: swaps x and y."
+    "mistake": "Writes D = (−1, −5) like Mo: swaps x and y."
    }
   }
  ]

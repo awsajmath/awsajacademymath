@@ -10,7 +10,7 @@ from defs.k_number_bonds_to_10 import wlines
 from defs._g1_shapes import pics, hoops, pic, SQUARE, TRI, RECT, THIN, HOUSE, TRI_R, SCALENE
 from defs.k_recognise_and_name_2d_shapes import mh, row, one, sh, DIA, TRI_D, SQ_T, RECT_T, TF, YN
 
-RED, BLUE, YEL = "#f4a3a3", "#a9cdf2", "#fff0a8"
+RED, BLUE, YEL = "#e23b3b", "#2f74d6", "#f5c518"   # picture fixes (4 Dec): clearly red, blue and yellow when the rule is color
 
 
 def sortpic(items, labels, mm=56, wide=False, stacked=False):
@@ -109,7 +109,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Sort the shapes. Write the letters.", svg=sortpic([(TRI, "blue"), (DIA, "pink"), (SQUARE, "yellow"), (TRI_R, "green"), (SQ_T, "orange")], ["triangles", "squares"], stacked=True),
              a="triangles: A, D · squares: B, C, E"),
-        dict(wide=True, prompt="Circle the label for this group.", svg=hp(["?"], [[(DIA, "green"), (SQUARE, "pink"), (SQ_T, "yellow")]], mm=30), work=choices(["squares", "rectangles"]),
+        dict(wide=True, prompt="Circle the label for this group.", svg=hp(["?"], [[(DIA, "green"), (SQUARE, "pink"), (SQ_T, "yellow")]], mm=30), work=choices(["squares", "triangles"]),
              a="squares (some are turned: 4 sides, all the same)"),
     ],
 )
@@ -220,7 +220,7 @@ for p, g in zip(L["exit"], [
         tier2="Read aloud; no other help.", watch="Leaving out the turned squares. Note it; do not correct during the exit ticket."),
     _gd(intro="In this problem we name a group of squares. Some are turned.", steps=["Count the sides of each shape: 4.", "Are all 4 sides the same? Yes.", "Circle squares."], tools=[{"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}], "show": ["sides"]}],
         point="Turning does not change a shape, so the turned squares belong in the squares group.", reveals="squares. Knows a turned square is still a square.", ell="Read the task aloud once.",
-        tier2="Read aloud; no other help.", watch="Circling rectangles. Note it for tomorrow's warm-up."),
+        tier2="Read aloud; no other help.", watch="Circling triangles (a turned square looks pointy). Note it for tomorrow's warm-up."),
 ]): p["guide"] = g
 
 # ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw7)

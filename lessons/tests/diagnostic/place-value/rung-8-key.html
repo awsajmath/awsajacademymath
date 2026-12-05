@@ -282,9 +282,9 @@ div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4)
 /* multi-step problems: the problem on the left (40%), grid paper to work on at the right (60%), edge to edge */
 .cell.mstep { display: flex !important; flex-direction: row !important; padding-right: 0 !important; padding-bottom: 0 !important; overflow: hidden; }
 .cell.mstep > .mleft { flex: none; width: 40%; display: flex; flex-direction: column; justify-content: center; padding-bottom: 2.5mm; box-sizing: border-box; position: relative; }
-.cell.mstep > .mgrid { flex: none; width: calc(60% - 3.5mm); margin: -2.5mm 0 0 3mm; align-self: stretch; border-left: 1px solid #9fb6cf; background-color: #fff;
-  background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
-  background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.cell.mstep > .mgrid { flex: none; width: calc(60% - 3.2mm); margin: -2.5mm -0.3mm -0.3mm 3mm; align-self: stretch; border-left: 1px solid #9fb6cf; background-color: #fff;
+  background-image: linear-gradient(to top, #b9cde2 0.3mm, transparent 0.3mm), linear-gradient(to left, #b9cde2 0.3mm, transparent 0.3mm);
+  background-size: var(--csq) var(--csq); background-repeat: round; background-position: 0 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.mstep > .mleft > .num { position: absolute; left: 0; top: 0; } .cell.mstep > .mleft > .dtag { position: absolute; left: 8mm; top: 0.5mm; float: none; }
 .cell.mstep > .mleft { padding-top: 7mm; } .cell.mstep > .mleft > p.ans { justify-content: center; text-align: center; width: 100%; margin-left: 0; margin-right: 0; } .warmrow.w4 .cell.mstep { padding-top: 2.5mm !important; }
 body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top: 1mm !important; margin-bottom: 1mm !important; }
@@ -305,9 +305,9 @@ body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top
 /* a stacked fraction in a calculation band: digits have no descenders, so its two lines sit closer (same type size) */
 .cell.calcA .cq .sfrac { line-height: .9; } .cell.calcA .cband:has(.sfrac) { padding-top: 0.8mm; padding-bottom: 0.3mm; } .cell.calcA .cband:has(.sfrac) .cq { margin-top: 0; }
 .cell.calcA .cq { margin: 0.5mm 0 0; line-height: 1.2; white-space: nowrap; font-weight: 400; letter-spacing: 0.3px; }
-.cell.calcA .cgrid { flex: 1 1 auto; min-height: calc(2 * var(--csq)); background-color: #fff;
-  background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
-  background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.cell.calcA .cgrid { flex: 1 1 auto; min-height: calc(2 * var(--csq)); background-color: #fff; margin: 0 -0.3mm -0.3mm 0;
+  background-image: linear-gradient(to top, #b9cde2 0.3mm, transparent 0.3mm), linear-gradient(to left, #b9cde2 0.3mm, transparent 0.3mm);
+  background-size: var(--csq) var(--csq); background-repeat: round; background-position: 0 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .checkrow .cell.calcA { min-height: 0; }
 /* Q4: answer boxes are tall: at least the grade's box height (ANS_H), width fitted to the answer */
 .box, .box.sm { height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); flex: none; }
@@ -344,7 +344,7 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 .chip .arw { display: block; margin-top: 0.6mm; font-weight: 400; color: #1E6F66; font-size: .92em; }
 .chip .arw .ar { font-family: 'DejaVu Sans', 'Noto Naskh Arabic', sans-serif; font-size: 1.05em; }
 .chip .arw i { color: #555; font-size: .85em; }
-.sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.07em solid currentColor}.sfrac.fbox>.fn,.sfrac.fbox>.fd{padding:.06em .1em}.mixw{margin-right:.06em}.sfrac.fbox > .fn .box, .sfrac.fbox > .fd .box { margin: 0.4mm 0; } p.ans .sfrac { vertical-align: middle; } .sfrac .box { display: inline-block; } .cell:not(.calcA) .sfrac > .fd { padding-bottom: 0.2em; }
+.sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.07em solid currentColor}.sfrac.fbox>.fn,.sfrac.fbox>.fd{padding:.06em .1em}.mixw{margin-right:.06em}.sfrac.fbox > .fn .box, .sfrac.fbox > .fd .box { margin: 0.4mm 0; } p.ans .sfrac { vertical-align: middle; } .sfrac .box { display: inline-block; } .cell:not(.calcA) .sfrac > .fd { padding-bottom: 0.2em; } /* joined answer box (Option 2, Tim, 4 Dec): one box per number, dashed lines between the digit spaces */ .box.dstrip, body.fillg p.ans .box.dstrip { --jbw: 2.5px; border: var(--jbw) solid #111 !important; border-radius: 1.4mm; background: #fff; box-sizing: border-box; width: auto !important; overflow: visible; } .box.dstrip .dc { width: calc(var(--dsq) - 0.3mm); height: calc(var(--dsq) - 5px); border: 0; border-radius: 0; background: none; margin: 0; box-sizing: border-box; } .box.dstrip .dc + .dc, .box.dstrip .dsep + .dc { border-left: 2px dashed #888; margin-left: 0; } .box.dstrip .dsep { position: relative; z-index: 1; width: calc(var(--dsq) * .4); margin: 0 calc(var(--dsq) * -.2 - 1px) 0 calc(var(--dsq) * -.2 + 1px); height: calc(var(--dsq) - 5px); font-size: calc(var(--dsq) * .7); line-height: calc(var(--dsq) * 1.06); color: #111; } .box.dstrip .dc .kd { line-height: calc(var(--dsq) - 5px); }
 .bar.sec-ready { background: #6b7480; border-color: #6b7480; color: #fff; }
 .bar.sec-new { background: #1f5fa8; border-color: #1f5fa8; color: #fff; }
 .bar.sec-exam { background: #c0392b; border-color: #c0392b; color: #fff; }

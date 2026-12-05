@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the order from smallest: 52, 25, 205?",
    "look_for": {
-    "right": "A: < · B: 6 · C: 25, 52, 205",
+    "right": "5: < · 6: 6 · 7: 25, 52, 205",
     "mistake": "Puts 205 before 52: reads the first digit only."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the order from smallest: 52, 25, 205?",
    "look_for": {
-    "right": "A: < · B: 6 · C: 25, 52, 205",
+    "right": "5: < · 6: 6 · 7: 25, 52, 205",
     "mistake": "Puts 205 before 52: reads the first digit only."
    }
   },
@@ -88,7 +88,7 @@
    "ask": "What is the order from smallest?",
    "look_for": {
     "right": "0.358, 0.385, 0.538, 0.853",
-    "mistake": "Puts the numbers greatest first."
+    "mistake": "Puts 0.385 before 0.358: looks at the thousandths first."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is the order from greatest?",
    "look_for": {
     "right": "3.639, 3.631, 3.628, 3.624",
-    "mistake": "Puts the numbers smallest first."
+    "mistake": "Puts 3.628 before 3.631: looks at the 8 in the thousandths first."
    }
   },
   {
@@ -114,39 +114,66 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: >, > · 2: 0.458 · 3: <, =, > · 4: <, >, < · 5: 1.237, 1.238, 1.239 or 1.240",
-    "mistake": "Starts with the last digit, not the greatest column."
+    "right": ">. >.",
+    "mistake": "3: Writes 0.63 > 0.7: thinks 63 is more than 7."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Use the chart.",
+   "ask": "Which number is greater?",
    "look_for": {
-    "right": "1: >, > · 2: 0.458 · 3: <, =, > · 4: <, >, < · 5: 1.237, 1.238, 1.239 or 1.240",
-    "mistake": "Starts with the last digit, not the greatest column."
+    "right": "0.458 (5 hundredths are more than 0 hundredths)",
+    "mistake": "Circling 0.406 for the 6."
    }
   },
   {
    "n": 15,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is the order from smallest?",
+   "say": "A 0 at the end does not change the value.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: >. =. · 2: 0.172, 0.209, 0.379, 0.693",
-    "mistake": "Starts with the last digit: puts 0.209 first."
+    "right": "<. =. >.",
+    "mistake": "0.63 &gt; 0.7 because 63 &gt; 7."
    }
   },
   {
    "n": 16,
-   "say": "Descending means greatest first.",
-   "ask": "What is the order from greatest?",
+   "say": "Start with the ones when there are ones.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "3.639, 3.631, 3.628, 3.624",
-    "mistake": "Puts the numbers smallest first."
+    "right": "<. >. <.",
+    "mistake": "208 &lt; 1.198 because 9 &gt; 0."
    }
   },
   {
    "n": 17,
+   "say": "Count on in thousandths.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "1.237, 1.238, 1.239 or 1.240",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: >. >. · 2: 0.458 (5 hundredths are more than 0 hundredths) · 3: <. =. >. · 4: <. >. <. · 5: 1.237, 1.238, 1.239 or 1.240",
+    "mistake": "3: Writes 0.63 > 0.7: thinks 63 is more than 7."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the order from smallest?",
+   "look_for": {
+    "right": "1: >. =. · 2: 0.172, 0.209, 0.379, 0.693",
+    "mistake": "1: Writes < for 0.4 and 0.40: thinks more digits make a bigger number."
+   }
+  },
+  {
+   "n": 20,
    "say": "The shortest is the smallest number.",
    "ask": "What is the order from shortest?",
    "look_for": {
@@ -155,16 +182,16 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Find where the 9 is.",
    "ask": "Which number is the greatest?",
    "look_for": {
     "right": "c) 0.917",
-    "mistake": "Picks b) 0.791: looks at the last digit."
+    "mistake": "Picks a) 0.719: looks at the last digit, 9."
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Use the column name in your reason.",
    "ask": "Which is greater, 0.565 or 0.556?",
    "look_for": {

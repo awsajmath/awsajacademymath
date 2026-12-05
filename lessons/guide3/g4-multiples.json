@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What are the next 2 numbers in 0, 5, 10?",
    "look_for": {
-    "right": "A: 15, 20 · B: 30 · C: Yes",
+    "right": "5: 15, 20 · 6: 30 · 7: Yes",
     "mistake": "Writes 11, 12: counts in 1s."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What are the next 2 numbers in 0, 5, 10?",
    "look_for": {
-    "right": "A: 15, 20 · B: 30 · C: Yes",
+    "right": "5: 15, 20 · 6: 30 · 7: Yes",
     "mistake": "Writes 11, 12: counts in 1s."
    }
   },
@@ -115,7 +115,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 4, 8, 12, 16, 20 · 2: 25, 40, 70, 85 · 3: 105, 120, 135, 150",
-    "mistake": "Thinks a number with that digit in it is a multiple."
+    "mistake": "2: circles 53: thinks a number with a 5 in it is a multiple of 5."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 4, 8, 12, 16, 20 · 2: 25, 40, 70, 85 · 3: 105, 120, 135, 150",
-    "mistake": "Thinks a number with that digit in it is a multiple."
+    "mistake": "2: circles 53: thinks a number with a 5 in it is a multiple of 5."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Multiples of 4 are even.",
+   "say": "Count in 4s near 47 and check.",
    "ask": "Is 47 a multiple of 4?",
    "look_for": {
     "right": "No. Multiples of 4 are even. 47 is odd.",
@@ -178,7 +178,7 @@
    "ask": "What number could they both think of?",
    "look_for": {
     "right": "Yes, 30 (or 60, 90...)",
-    "mistake": "Picks 15: checks only one clue."
+    "mistake": "Writes 15: it fits Rosie, but 15 is not a multiple of 2 or 10."
    }
   }
  ]

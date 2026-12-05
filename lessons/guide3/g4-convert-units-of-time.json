@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 1 hour = ___ minutes?",
    "look_for": {
-    "right": "A: 60 · B: 60 · C: 7",
+    "right": "5: 60 · 6: 60 · 7: 7",
     "mistake": "Says 100: thinks time uses tens."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 1 hour = ___ minutes?",
    "look_for": {
-    "right": "A: 60 · B: 60 · C: 7",
+    "right": "5: 60 · 6: 60 · 7: 7",
     "mistake": "Says 100: thinks time uses tens."
    }
   },
@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Time does not use tens: 24, 12, 52 and 365.",
+   "say": "Time does not count in tens, so let's learn each fact.",
    "ask": "How many hours are in 1 day?",
    "look_for": {
     "right": "24 hours. 12 months. 52 weeks. 365 days (366 in a leap year).",
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "Weeks to days is a smaller unit, so multiply by 7.",
+   "say": "Days are a smaller unit than weeks, so multiply by 7.",
    "ask": "How many days are in 3 weeks?",
    "look_for": {
     "right": "21. 3 × 7 = 21 days.",
@@ -151,7 +151,7 @@
    "ask": "Who is faster?",
    "look_for": {
     "right": "5 × 60 = 300. 300 + 6 = 306 seconds. 298 is less than 306, so Eva is faster.",
-    "mistake": "Chooses Mo: thinks the bigger number is faster."
+    "mistake": "Chooses Mo: compares 5 and 6 with 298 without changing to seconds."
    }
   }
  ]

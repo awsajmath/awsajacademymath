@@ -33,6 +33,16 @@ def P(pts, fill="blue", cell=C):
     return piece(pts, cell=cell, fill=fill)
 
 
+def plus_eq(a, b, c):
+    """a + b = c (plus() draws a + b + c)"""
+    import re
+    s = plus(a, b, c)
+    idx = [m.start() for m in re.finditer(r'>\+</text>', s)]
+    if len(idx) == 2:
+        s = s[:idx[1]] + '>=</text>' + s[idx[1] + len('>+</text>'):]
+    return s
+
+
 def join(a, b):
     """a + b = ?"""
     import re
@@ -70,7 +80,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("compose", "join shapes to make a new shape"), ("composite shape", "a shape made of smaller shapes"), ("half circle", "1 of 2 equal parts of a circle")],
-        svg=plus(P(SEMI, "orange", 50), P(SEMI_D, "orange", 50), tiles([(SEMI, "orange"), (SEMI_D, "orange")], cell=50)),
+        svg=plus_eq(P(SEMI, "orange", 50), P(SEMI_D, "orange", 50), tiles([(SEMI, "orange"), (SEMI_D, "orange")], cell=50)),
         rule="Join shapes side to side to compose a new shape. Join composite shapes to make a bigger shape.",
         stem="I joined ___ and ___. I made a ___.",
     ),
@@ -79,7 +89,7 @@ L = dict(
              notes="DO: Hold 2 paper half circles. Join the straight sides. SAY: “I joined a half circle and a half circle. I made a circle.”"),
         dict(prompt="Count the cubes.", svg=cubes([(0, 0, 0), (1, 0, 0), (2, 0, 0), (0, 0, 1)], s=46), work=fr("{S}"), a="4 cubes",
              notes="DO: Build it with 4 real cubes. Touch each cube: 3 on the bottom, 1 on top. SAY: “I composed a new solid from 4 cubes.”"),
-        dict(prompt="2 squares make a rectangle. Circle the shape the 2 rectangles make.", svg=tiles([(sq(0, 0), "blue"), (sq(1, 0), "blue"), (sq(0, 1), "pink"), (sq(1, 1), "pink")], cell=C),
+        dict(prompt="2 squares make a rectangle. Circle the shape the 2 rectangles make.", svg=join(tiles([(sq(0, 0), "blue"), (sq(1, 0), "blue")], cell=C), tiles([(sq(0, 0), "pink"), (sq(1, 0), "pink")], cell=C)),
              work=choices(["square", "triangle"]), a="a larger square",
              notes="THINK ALOUD: “Blue squares make a rectangle. Pink squares make a rectangle. I join the 2 rectangles: a big square.” This is recompose: a shape made from composite shapes."),
     ],
@@ -104,7 +114,7 @@ L = dict(
              a="1 line across the middle (or 1 line from top to bottom): 2 half circles."),
         dict(stars=2, prompt="Draw lines on the dashed lines. Show 1 trapezoid and 3 triangles.", svg=tiles(HEX6, cell=62, mode="dash", out=H),
              a="1 line across the middle (the trapezoid). 2 lines from the center in the other half (3 triangles)."),
-        dict(stars=3, prompt="2 triangles make a square. Circle the shape the 2 squares make.", svg=tiles([(tri(0, 0, "bl"), "yellow"), (tri(0, 0, "tr"), "yellow"), (tri(1, 0, "bl"), "orange"), (tri(1, 0, "tr"), "orange")], cell=C),
+        dict(stars=3, prompt="2 triangles make a square. Circle the shape the 2 squares make.", svg=join(tiles([(tri(0, 0, "bl"), "yellow"), (tri(0, 0, "tr"), "yellow")], cell=C), tiles([(tri(0, 0, "bl"), "orange"), (tri(0, 0, "tr"), "orange")], cell=C)),
              work=choices(["rectangle", "triangle"]), a="rectangle"),
         dict(stars=3, prompt="Circle True or False. Tiny says: “2 triangles always make a square.” Look at Tiny's shape.",
              svg=tiles([([(0, 1), (1, 0), (1, 1)], "green"), ([(1, 0), (2, 1), (1, 1)], "green")], cell=70), work=TF, a="False. These 2 triangles make a larger triangle."),

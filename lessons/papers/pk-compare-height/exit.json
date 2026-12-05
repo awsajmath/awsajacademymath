@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare height",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Compare_height-exit-1",
+   "n": 1,
+   "prompt": "Find the taller one. Explain: “The ___ is taller.”",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find the taller one. Explain: “The ___ is taller.”\" Point to the picture.",
+   "ccss": "K.MD.A.2",
+   "source_lesson": {
+    "title": "Compare height",
+    "url": "lessons/pk-compare-height/",
+    "problem": "Exit 1"
+   },
+   "answer": "the child in green. “The girl is taller than the boy.”",
+   "answer_full": "the child in green. “The girl is taller than the boy.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 296.2 280\" width=\"296.2\" height=\"280\"><rect x=\"29.85\" y=\"208.69999999999996\" width=\"15.299999999999999\" height=\"55.100000000000044\" rx=\"5.1\" fill=\"#2f3f66\" stroke=\"#222\" stroke-width=\"1.6\"/><ellipse cx=\"34.1\" cy=\"268.9\" rx=\"11.9\" ry=\"6.12\" fill=\"#3a3a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"50.24999999999999\" y=\"208.69999999999996\" width=\"15.299999999999999\" height=\"55.100000000000044\" rx=\"5.1\" fill=\"#2f3f66\" stroke=\"#222\" stroke-width=\"1.6\"/><ellipse cx=\"61.29999999999999\" cy=\"268.9\" rx=\"11.9\" ry=\"6.12\" fill=\"#3a3a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><path d=\"M28.999999999999996,159.39999999999998 Q15.399999999999999,181.49999999999997 18.799999999999997,205.29999999999998\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"13.6\" stroke-linecap=\"round\"/><circle cx=\"18.799999999999997\" cy=\"206.99999999999997\" r=\"7.14\" fill=\"#c68b5e\" stroke=\"#222\" stroke-width=\"1.4\"/><path d=\"M66.39999999999999,159.39999999999998 Q80.0,181.49999999999997 76.6,205.29999999999998\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"13.6\" stroke-linecap=\"round\"/><circle cx=\"76.6\" cy=\"206.99999999999997\" r=\"7.14\" fill=\"#c68b5e\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"27.299999999999997\" y=\"154.29999999999998\" width=\"40.8\" height=\"61.19999999999998\" rx=\"10.2\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M39.199999999999996,154.29999999999998 Q47.699999999999996,162.79999999999998 56.199999999999996,154.29999999999998\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"47.699999999999996\" cy=\"127.1\" r=\"22.099999999999998\" fill=\"#c68b5e\" stroke=\"#222\" stroke-width=\"1.8\"/><ellipse cx=\"26.041999999999998\" cy=\"129.31\" rx=\"3.5359999999999996\" ry=\"5.303999999999999\" fill=\"#c68b5e\" stroke=\"#222\" stroke-width=\"1.2\"/><ellipse cx=\"69.35799999999999\" cy=\"129.31\" rx=\"3.5359999999999996\" ry=\"5.303999999999999\" fill=\"#c68b5e\" stroke=\"#222\" stroke-width=\"1.2\"/><path d=\"M25.157999999999998,125.99499999999999 Q27.81,99.475 47.699999999999996,103.232 Q67.58999999999999,99.475 70.24199999999999,125.99499999999999 Q56.53999999999999,113.84 43.279999999999994,117.155 Q32.23,118.25999999999999 25.157999999999998,125.99499999999999 Z\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.2\"/><circle cx=\"39.744\" cy=\"128.20499999999998\" r=\"2.4309999999999996\" fill=\"#222\"/><circle cx=\"55.65599999999999\" cy=\"128.20499999999998\" r=\"2.4309999999999996\" fill=\"#222\"/><circle cx=\"40.628\" cy=\"127.321\" r=\"0.7735\" fill=\"white\"/><circle cx=\"56.53999999999999\" cy=\"127.321\" r=\"0.7735\" fill=\"white\"/><circle cx=\"34.44\" cy=\"136.382\" r=\"3.094\" fill=\"#f28aa0\" opacity=\".55\"/><circle cx=\"60.959999999999994\" cy=\"136.382\" r=\"3.094\" fill=\"#f28aa0\" opacity=\".55\"/><path d=\"M40.628,137.045 Q47.699999999999996,143.012 54.77199999999999,137.045\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"208.59999999999997\" y=\"181.39999999999998\" width=\"21.599999999999998\" height=\"78.20000000000003\" rx=\"7.199999999999999\" fill=\"#e9b98f\" stroke=\"#222\" stroke-width=\"1.6\"/><ellipse cx=\"214.59999999999997\" cy=\"266.8\" rx=\"16.8\" ry=\"8.64\" fill=\"#3a3a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"237.39999999999998\" y=\"181.39999999999998\" width=\"21.599999999999998\" height=\"78.20000000000003\" rx=\"7.199999999999999\" fill=\"#e9b98f\" stroke=\"#222\" stroke-width=\"1.6\"/><ellipse cx=\"253.0\" cy=\"266.8\" rx=\"16.8\" ry=\"8.64\" fill=\"#3a3a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><path d=\"M207.39999999999998,111.80000000000001 Q188.2,143.0 193.0,176.60000000000002\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"19.2\" stroke-linecap=\"round\"/><circle cx=\"193.0\" cy=\"179.0\" r=\"10.08\" fill=\"#e9b98f\" stroke=\"#222\" stroke-width=\"1.4\"/><path d=\"M260.2,111.80000000000001 Q279.4,143.0 274.59999999999997,176.60000000000002\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"19.2\" stroke-linecap=\"round\"/><circle cx=\"274.59999999999997\" cy=\"179.0\" r=\"10.08\" fill=\"#e9b98f\" stroke=\"#222\" stroke-width=\"1.4\"/><path d=\"M207.39999999999998,104.60000000000001 L260.2,104.60000000000001 L274.59999999999997,210.2 L193.0,210.2 Z\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M221.79999999999998,104.60000000000001 Q233.79999999999998,116.60000000000001 245.79999999999998,104.60000000000001\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.4\"/><path d=\"M194.79999999999998,116.12 Q188.56,20.960000000000008 233.79999999999998,24.08 Q279.03999999999996,20.960000000000008 272.79999999999995,116.12 Z\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"233.79999999999998\" cy=\"66.2\" r=\"31.2\" fill=\"#e9b98f\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M204.16,63.080000000000005 Q233.79999999999998,42.800000000000004 263.44,63.080000000000005\" fill=\"none\" stroke=\"#b8406f\" stroke-width=\"1.2\" opacity=\".5\"/><circle cx=\"222.56799999999998\" cy=\"67.76\" r=\"3.432\" fill=\"#222\"/><circle cx=\"245.03199999999998\" cy=\"67.76\" r=\"3.432\" fill=\"#222\"/><circle cx=\"223.81599999999997\" cy=\"66.512\" r=\"1.092\" fill=\"white\"/><circle cx=\"246.27999999999997\" cy=\"66.512\" r=\"1.092\" fill=\"white\"/><circle cx=\"215.07999999999998\" cy=\"79.304\" r=\"4.368\" fill=\"#f28aa0\" opacity=\".55\"/><circle cx=\"252.51999999999998\" cy=\"79.304\" r=\"4.368\" fill=\"#f28aa0\" opacity=\".55\"/><path d=\"M223.81599999999997,80.24000000000001 Q233.79999999999998,88.664 243.784,80.24000000000001\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"2\" y1=\"274\" x2=\"294.2\" y2=\"274\" stroke=\"#8a8f96\" stroke-width=\"4\"/></svg>",
+   "teacher": {
+    "introduce": "Two children stand side by side. Who is taller?",
+    "ell": "Frame: “The ___ is taller than the ___.”",
+    "tier2": "Allow pointing first, then the stem."
+   }
+  }
+ ]
+}

@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 12 ÷ 3?",
    "look_for": {
-    "right": "A: 4 · B: 2 · C: 6/5",
-    "mistake": "Writes 9 in box A: takes away instead of sharing."
+    "right": "5: 4 · 6: 2 · 7: 6/5",
+    "mistake": "Writes 9 in box 5: takes away instead of sharing."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 12 ÷ 3?",
    "look_for": {
-    "right": "A: 4 · B: 2 · C: 6/5",
-    "mistake": "Writes 9 in box A: takes away instead of sharing."
+    "right": "5: 4 · 6: 2 · 7: 6/5",
+    "mistake": "Writes 9 in box 5: takes away instead of sharing."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "7 ÷ 5 is not a whole number.",
+   "say": "Try both ways and see which one is easier.",
    "ask": "Which way is easier?",
    "look_for": {
     "right": "1/5 × 7 = 7/5 = 1 2/5: multiplying is easier.",
@@ -142,12 +142,12 @@
    "ask": "Which ones are true?",
    "look_for": {
     "right": "True. False (6). True.",
-    "mistake": "Says 3/4 of 8 = 8 is true."
+    "mistake": "Circles False for 4 × 3/10 = 12/10: thinks the denominator is multiplied too."
    }
   },
   {
    "n": 17,
-   "say": "15 tenths is the same as 1 and a half.",
+   "say": "Work out 3/10 × 5, then look at every choice.",
    "ask": "What is 3/10 of 5?",
    "look_for": {
     "right": "c) both: 15/10 = 1 1/2",
@@ -160,7 +160,7 @@
    "ask": "How many boxes are left?",
    "look_for": {
     "right": "45 boxes",
-    "mistake": "Adds the fractions first and gets lost."
+    "mistake": "Writes 75: finds the boxes sold, not the boxes left."
    }
   },
   {

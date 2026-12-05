@@ -1,9 +1,9 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G5.OA.3",
  "name": "Projects & Taskmaster",
  "grade": "G5",
- "strand": "Multiplication, Division, Operations",
+ "strand": "Operations and Algebra",
  "slug": "g5-projects-taskmaster",
  "ways": [
   "Student online",
@@ -120,7 +120,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g5-projects-taskmaster/standard-pre.pdf",
      "key": "g5-projects-taskmaster/standard-pre-key.pdf",
      "pages": 2,
@@ -189,10 +189,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "27.50",
+       "answer": "27",
        "accept": [
-        "27.50",
-        "27.5"
+        "27"
        ],
        "paper_answer": "QR 27.50",
        "answer_full": "QR 27.50",
@@ -233,9 +232,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "35.55",
+       "answer": "35",
        "accept": [
-        "35.55"
+        "35"
        ],
        "paper_answer": "QR 35.55",
        "answer_full": "QR 35.55",
@@ -433,7 +432,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g5-projects-taskmaster/standard-post.pdf",
      "key": "g5-projects-taskmaster/standard-post-key.pdf",
      "pages": 2,
@@ -502,10 +501,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "42.50",
+       "answer": "42",
        "accept": [
-        "42.50",
-        "42.5"
+        "42"
        ],
        "paper_answer": "QR 42.50",
        "answer_full": "QR 42.50",
@@ -546,9 +544,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "38.25",
+       "answer": "38",
        "accept": [
-        "38.25"
+        "38"
        ],
        "paper_answer": "QR 38.25",
        "answer_full": "QR 38.25",

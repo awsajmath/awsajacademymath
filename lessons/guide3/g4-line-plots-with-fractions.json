@@ -16,7 +16,7 @@
    "ask": "What is 3/10 as a decimal?",
    "look_for": {
     "right": "1: 9 · 2: 0.3 · 3: 246 · 4: 7",
-    "mistake": "Writes 3.10 or 0.03."
+    "mistake": "Writes 0.03 for box 2: reads 3 tenths as 3 hundredths."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 3/10 as a decimal?",
    "look_for": {
     "right": "1: 9 · 2: 0.3 · 3: 246 · 4: 7",
-    "mistake": "Writes 3.10 or 0.03."
+    "mistake": "Writes 0.03 for box 2: reads 3 tenths as 3 hundredths."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many X marks are above 2/4?",
    "look_for": {
-    "right": "A: 5/8 · B: 3 · C: 4/8",
-    "mistake": "Counts the X marks above another value."
+    "right": "5: 5/8 · 6: 3 · 7: 4/8",
+    "mistake": "6: writes 5: counts all the X marks, not just the ones above 2/4."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "How many X marks are above 2/4?",
    "look_for": {
-    "right": "A: 5/8 · B: 3 · C: 4/8",
-    "mistake": "Counts the X marks above another value."
+    "right": "5: 5/8 · 6: 3 · 7: 4/8",
+    "mistake": "6: writes 5: counts all the X marks, not just the ones above 2/4."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 3 shells · 2: 2/8: 1 X, 4/8: 3 X, 5/8: 1 X, 7/8: 1 X · 3: 24/8 = 3 laps",
-    "mistake": "Adds each column once, not each X."
+    "mistake": "3: writes 21/8: adds 3/8 only once, not once for each X."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 3 shells · 2: 2/8: 1 X, 4/8: 3 X, 5/8: 1 X, 7/8: 1 X · 3: 24/8 = 3 laps",
-    "mistake": "Adds each column once, not each X."
+    "mistake": "3: writes 21/8: adds 3/8 only once, not once for each X."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "How much longer is the longest than 4/8 inch?",
    "look_for": {
     "right": "1. 7/8 inch 2. 7/8 − 4/8 = 3/8 inch",
-    "mistake": "Uses 5/8 as the longest."
+    "mistake": "Picks 5/8 as the longest: looks for the tallest stack of X marks."
    }
   }
  ]

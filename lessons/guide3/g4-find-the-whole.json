@@ -3,10 +3,10 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today we learn to find the whole when I know a fraction of it.",
+   "say": "Today we learn to find the whole when we know a fraction of it.",
    "ask": "What will we learn today?",
    "look_for": {
-    "right": "We learn to find the whole when I know a fraction of it.",
+    "right": "We learn to find the whole when we know a fraction of it.",
     "mistake": "Divides the part by the denominator: says if 2/7 is 20, the whole is 20 ÷ 7."
    }
   },
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 1/4 of 20?",
    "look_for": {
-    "right": "A: 30 · B: 10 · C: 5",
+    "right": "5: 30 · 6: 10 · 7: 5",
     "mistake": "Writes 80: multiplies instead of dividing."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 1/4 of 20?",
    "look_for": {
-    "right": "A: 30 · B: 10 · C: 5",
+    "right": "5: 30 · 6: 10 · 7: 5",
     "mistake": "Writes 80: multiplies instead of dividing."
    }
   },
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "3 parts are 30, so 1 part is 10.",
+   "say": "Let's find 1 part first, then the whole.",
    "ask": "What is the whole?",
    "look_for": {
     "right": "10. 40.",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "The 100 ml left is 1 quarter.",
+   "say": "The 100 ml left is 1 fourth of the bottle.",
    "ask": "How much juice was in the full bottle?",
    "look_for": {
     "right": "100 ml is 1/4. Whole: 100 × 4 = 400 ml.",

@@ -16,7 +16,7 @@
    "ask": "What is 48 ÷ 6?",
    "look_for": {
     "right": "1: 8 · 2: 24 · 3: 48 · 4: 6,175",
-    "mistake": "Writing 7 or 9."
+    "mistake": "Writes 7 for 1: stops one step short in the 6 times table (6 × 7 = 42)."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many children chose apples?",
    "look_for": {
-    "right": "A: 8 · B: 8 · C: 5",
+    "right": "5: 8 · 6: 8 · 7: 5",
     "mistake": "Counting the lines, not reading the scale."
    }
   },
@@ -42,17 +42,17 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How many more is 13 than 8?",
    "look_for": {
-    "right": "A: 8 · B: 8 · C: 5",
+    "right": "5: 8 · 6: 8 · 7: 5",
     "mistake": "Writing 21 by adding."
    }
   },
   {
    "n": 6,
    "say": "Read the key, read the scale, then read across from the top of the bar.",
-   "ask": "What is each line worth?",
+   "ask": "What do the numbers on the scale go up in?",
    "look_for": {
-    "right": "Each line is worth 2.",
-    "mistake": "Thinking each line is worth 1."
+    "right": "They go up in 2s, so each light line between them is worth 1.",
+    "mistake": "Counts in 1s on the labeled lines, so reads the 16 line as 8."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How many children had school lunch on Tuesday?",
    "look_for": {
     "right": "13",
-    "mistake": "Reading the home lunch bar."
+    "mistake": "Says 7: reads the home lunch bar, not the school lunch bar."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "How many more had school lunch?",
    "look_for": {
     "right": "6",
-    "mistake": "Adding the two bars."
+    "mistake": "Says 20: adds 13 and 7 instead of subtracting."
    }
   },
   {
@@ -106,12 +106,12 @@
    "ask": "Is each line worth 1?",
    "look_for": {
     "right": "False. The labeled lines go up in 200s; the light lines are worth 100.",
-    "mistake": "Saying true."
+    "mistake": "Says true: reads the lines without checking the numbers on the scale."
    }
   },
   {
    "n": 13,
-   "say": "Each line is worth 2.",
+   "say": "The numbers on the scale go up in 2s.",
    "ask": "Where does the bar for 9 end?",
    "look_for": {
     "right": "Bars to 6, 9 (halfway between 8 and 10), 10 and 7 (halfway between 6 and 8).",
@@ -124,7 +124,7 @@
    "ask": "How many Grade 4 students chose football?",
    "look_for": {
     "right": "1: 14 · 2: 4 (10 − 6) · 3: Football 14 + 10 = 24. Swimming 10 + 6 = 16. 24 − 16 = 8 more.",
-    "mistake": "Reading the Grade 5 bar."
+    "mistake": "Says 10 for 1: reads the Grade 5 bar, not the Grade 4 bar."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many chose football in all?",
    "look_for": {
     "right": "1: 14 · 2: 4 (10 − 6) · 3: Football 14 + 10 = 24. Swimming 10 + 6 = 16. 24 − 16 = 8 more.",
-    "mistake": "Using only one grade."
+    "mistake": "Says 14 for football: uses only the Grade 4 bar, not both grades."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How many students is that?",
    "look_for": {
     "right": "12",
-    "mistake": "Reading the Grade 4 bar."
+    "mistake": "Says 8: reads the Grade 4 bar, not the Grade 5 bar."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Which sport has a difference of 3?",
    "look_for": {
     "right": "d) Running (9 − 6)",
-    "mistake": "Choosing a sport with a difference of 4."
+    "mistake": "Circles b) Basketball: reads the Grade 5 bar as 11, so 11 − 8 = 3."
    }
   },
   {

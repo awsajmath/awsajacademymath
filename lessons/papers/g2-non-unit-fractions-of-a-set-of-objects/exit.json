@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Non-unit fractions of a set of objects",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Non_unit_fractions_of_a_set_of_objects-exit-1",
+   "n": 1,
+   "prompt": "Find 3/4 of 16. Use the bar.",
+   "kind": "text",
+   "answer_line": "3/4 of 16 = ___",
+   "read_aloud": "Say: \"Find 3/4 of 16. Use the bar.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 3.OA.A.2",
+   "source_lesson": {
+    "title": "Non-unit fractions of a set of objects",
+    "url": "lessons/g2-non-unit-fractions-of-a-set-of-objects/",
+    "problem": "Exit 1"
+   },
+   "answer": "16 ÷ 4 = 4. 3 × 4 = 12.",
+   "answer_full": "16 ÷ 4 = 4. 3 × 4 = 12.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 159\" width=\"472\" height=\"159\"><rect x=\"6.0\" y=\"79.0\" width=\"115.0\" height=\"74\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"24.5\" y=\"92.0\" width=\"78.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"121.0\" y=\"79.0\" width=\"115.0\" height=\"74\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"139.5\" y=\"92.0\" width=\"78.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"236.0\" y=\"79.0\" width=\"115.0\" height=\"74\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"254.5\" y=\"92.0\" width=\"78.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"351.0\" y=\"79.0\" width=\"115.0\" height=\"74\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"369.5\" y=\"92.0\" width=\"78.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><path d=\"M6.0,75.0 Q6.0,67.0 18.0,67.0 L226.0,67.0 Q236.0,67.0 236.0,59.0 Q236.0,67.0 246.0,67.0 L454.0,67.0 Q466.0,67.0 466.0,75.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"236.0\" y=\"51.3\" font-family=\"Andika, sans-serif\" font-size=\"30.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">16</text></svg>",
+   "work": "<p class=\"frame\">3/4 of 16 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 3 quarters of 16.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Counters allowed. No prompting."
+   }
+  },
+  {
+   "id": "G2_Non_unit_fractions_of_a_set_of_objects-exit-2",
+   "n": 2,
+   "prompt": "Find the answer.",
+   "kind": "text",
+   "answer_line": "2/5 of 25 =",
+   "read_aloud": "Say: \"Find the answer.\"",
+   "ccss": "3.NF.A.1, 3.OA.A.2",
+   "source_lesson": {
+    "title": "Non-unit fractions of a set of objects",
+    "url": "lessons/g2-non-unit-fractions-of-a-set-of-objects/",
+    "problem": "Exit 2"
+   },
+   "answer": "10 (25 ÷ 5 = 5, 2 × 5 = 10)",
+   "answer_full": "10 (25 ÷ 5 = 5, 2 × 5 = 10)",
+   "work": "<p class=\"big\">2/5 of 25 =</p>",
+   "teacher": {
+    "introduce": "In this problem we find 2 fifths of 25.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Grid paper to draw a bar."
+   }
+  }
+ ]
+}

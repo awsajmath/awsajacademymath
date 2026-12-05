@@ -76,7 +76,7 @@ def read_slides(slug):
         bar = re.search(r'class="bar"[^>]*><span>(.*?)</span>', body)
         bar = html.unescape(re.sub(r"<[^>]+>", "", bar.group(1))) if bar else ""
         answers, multi = [], False
-        m = re.search(r'class="answer"[^>]*>(.*?)</div>', body, re.S)
+        m = re.search(r'class="answer(?: [a-z]+)*"[^>]*>(.*?)</div>', body, re.S)
         if m:
             t = re.sub(r"^\s*Answer:\s*", "", frac_text(m.group(1)))
             ncell = body.count('class="ecell"')
@@ -97,7 +97,7 @@ def read_slides(slug):
                     answers.append((lab.group(1).strip(), re.sub(r"^=\s*", "", frac_text(av.group(1)))))
             multi = True
         elif 'class="ylist ans"' in body:
-            for li in re.findall(r"<li>(.*?)</li>", body, re.S):
+            for li in re.findall(r"<li[^>]*>(.*?)</li>", body, re.S):
                 lab = re.search(r'class="badge">([^<]*)</b>', li)
                 a = re.search(r'<span class="a">(.*?)</span>(?=</li>|$)', li, re.S)
                 if lab and a:

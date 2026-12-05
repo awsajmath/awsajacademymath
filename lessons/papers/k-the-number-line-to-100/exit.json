@@ -1,0 +1,73 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "The number line to 100",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_The_number_line_to_100-exit-1",
+   "n": 1,
+   "prompt": "What number is at the arrow?",
+   "kind": "number",
+   "answer_line": "The arrow is at ___ .",
+   "read_aloud": "Say: \"What number is at the arrow?\" Point to the picture.",
+   "ccss": "K.CC.A.2, 1.NBT.A.1",
+   "source_lesson": {
+    "title": "The number line to 100",
+    "url": "lessons/k-the-number-line-to-100/",
+    "problem": "Exit 1"
+   },
+   "answer": "75",
+   "answer_full": "75",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 146\" width=\"600\" height=\"146\"><line x1=\"18.0\" y1=\"88\" x2=\"582.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"75\" x2=\"34.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"87.2\" y1=\"75\" x2=\"87.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"140.4\" y1=\"75\" x2=\"140.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"193.6\" y1=\"75\" x2=\"193.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"246.8\" y1=\"75\" x2=\"246.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"75\" x2=\"300.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"353.2\" y1=\"75\" x2=\"353.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"406.4\" y1=\"75\" x2=\"406.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"459.6\" y1=\"75\" x2=\"459.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"512.8\" y1=\"75\" x2=\"512.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"566.0\" y1=\"75\" x2=\"566.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">70</text><text x=\"566.0\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">80</text><line x1=\"300.0\" y1=\"12\" x2=\"300.0\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"292.0,66 308.0,66 300.0,80\" fill=\"#e07b00\"/></svg>",
+   "work": "<p class=\"frame\">The arrow is at <span class=\"box\"></span>.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we read an arrow.",
+    "say": "“Read it yourself. Count on from 70.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; let them touch the marks.",
+    "if_stuck": "Reteach the prerequisite: count on in 1s from a number. Count beads on a bead string and say each number."
+   }
+  },
+  {
+   "id": "K_The_number_line_to_100-exit-2",
+   "n": 2,
+   "prompt": "On a 0 to 100 line, is 39 before or after the middle?",
+   "kind": "text",
+   "answer_line": "before after",
+   "read_aloud": "Say: \"On a 0 to 100 line, is 39 before or after the middle?\" Point to the picture.",
+   "ccss": "K.CC.A.2, 1.NBT.A.1",
+   "source_lesson": {
+    "title": "The number line to 100",
+    "url": "lessons/k-the-number-line-to-100/",
+    "problem": "Exit 2"
+   },
+   "answer": "Before. 39 is less than 50 (left of the midpoint).",
+   "answer_full": "Before. 39 is less than 50 (left of the midpoint).",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 78\" width=\"600\" height=\"78\"><line x1=\"18.0\" y1=\"22\" x2=\"582.0\" y2=\"22\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"9\" x2=\"34.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"87.2\" y1=\"9\" x2=\"87.2\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"140.4\" y1=\"9\" x2=\"140.4\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"193.6\" y1=\"9\" x2=\"193.6\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"246.8\" y1=\"9\" x2=\"246.8\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"9\" x2=\"300.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"353.2\" y1=\"9\" x2=\"353.2\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"406.4\" y1=\"9\" x2=\"406.4\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"459.6\" y1=\"9\" x2=\"459.6\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"512.8\" y1=\"9\" x2=\"512.8\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"566.0\" y1=\"9\" x2=\"566.0\" y2=\"35\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"300.0\" y1=\"5\" x2=\"300.0\" y2=\"39\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><text x=\"34.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"300.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">50</text><text x=\"566.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">100</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">before</span> <span class=\"pick\">after</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find if 39 is before or after the middle.",
+    "say": "“Read it yourself. Where is 50, the middle?”",
+    "ell": "Teach “before” as “left” on the line, “after” as “right”.",
+    "tier2": "Read aloud; point to 50 first.",
+    "if_stuck": "Reteach the prerequisite: less than 50 and more than 50. Put a cone on 50 on a floor line: less is left, more is right."
+   }
+  }
+ ]
+}

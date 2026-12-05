@@ -195,7 +195,8 @@ def _btn(shape, holes, cx, cy, h, col):
         b = f'<circle cx="{cx}" cy="{cy}" r="{h*0.82}" fill="{c}" {K}/><circle cx="{cx}" cy="{cy}" r="{h*0.6}" fill="none" stroke="{INK}" stroke-width="1.2" opacity="0.5"/>'
     pts = [(-0.2, 0), (0.2, 0)] if holes == 2 else [(-0.2, -0.2), (0.2, -0.2), (-0.2, 0.2), (0.2, 0.2)]
     if shape == "heart": pts = [(x, y - 0.05) for x, y in pts]
-    return b + "".join(f'<circle cx="{cx+dx*h:.1f}" cy="{cy+dy*h:.1f}" r="{h*0.1:.1f}" fill="white" stroke="{INK}" stroke-width="1.2"/>' for dx, dy in pts)
+    # picture fixes (4 Dec): bigger holes with a firm edge, so "2 holes" and "4 holes" can be counted on paper
+    return b + "".join(f'<circle cx="{cx+dx*h:.1f}" cy="{cy+dy*h:.1f}" r="{h*0.13:.1f}" fill="white" stroke="{INK}" stroke-width="1.8"/>' for dx, dy in pts)
 
 
 def _shadow(kind):
@@ -354,8 +355,10 @@ def scarf(pat=None, w=360, h=90, stripes_done=0):
     guides = ""
     if stripes_done:
         u = 40
-        for i in range(int(w / (2 * u)) + 1):
-            x = 4 + 14 + i * 2 * u
+        n = max(stripes_done + 1, int((w + u) / (2 * u)))          # only whole stripes (picture fixes, Dec: no cut-off last slot)
+        m = (w - (2 * n - 1) * u) / 2                                 # centered, so the white edges match the white gaps
+        for i in range(n):
+            x = 4 + m + i * 2 * u
             if i < stripes_done:
                 guides += f'<rect x="{x}" y="4" width="{u}" height="{h}" fill="{RED}"/>'
             else:
@@ -430,3 +433,61 @@ def choose_grid(kinds, per=2, s=80, gap=22, cols=None, write=True):
     rows = [side(*[frame(one(k, s, c), pad=8) for k, c in zip(kinds[i:i + per], cols[i:i + per])], gap=gap) for i in range(0, len(kinds), per)]
     out = stack(*rows, gap=gap)
     return _w(out) if write else out
+
+
+# ---------- picture fixes (4 Dec): heavier and lighter by hand ----------
+SKIN = ("#f2c9a0", "#c68a5a", "#8d5a3b")          # light, brown, dark brown (mixed, as the hands set)
+
+
+def _applebucket(cx, cy, h, col):
+    """a bucket of apples (the apples show over the rim, so it reads as full and heavy)."""
+    app = "".join(f'<circle cx="{cx+dx*h}" cy="{cy-h*0.55}" r="{h*0.24}" fill="{RED}" {K}/>'
+                  f'<line x1="{cx+dx*h}" y1="{cy-h*0.78}" x2="{cx+dx*h+h*0.05}" y2="{cy-h*0.9}" stroke="#6b3f17" stroke-width="2"/>'
+                  for dx in (-0.36, 0.0, 0.36))
+    return (f'<path d="M{cx-h*0.6},{cy-h*0.45} Q{cx},{cy-h*1.15} {cx+h*0.6},{cy-h*0.45}" fill="none" stroke="{INK}" stroke-width="2.4"/>'
+            + app +
+            f'<path d="M{cx-h*0.7},{cy-h*0.45} L{cx+h*0.7},{cy-h*0.45} L{cx+h*0.55},{cy+h*0.85} L{cx-h*0.55},{cy+h*0.85} Z" fill="{col or "#9aa3ad"}" {K}/>')
+
+
+MORE["applebucket"] = _applebucket
+
+
+def held(left, right, heavy="left", s=110, skin=0, shirt=None):
+    """a child holding one object in each hand, arms out (a human balance): the heavier object pulls its hand down.
+    The objects hang from the child's hands, so the child is never read as a third choice (Tim, 4 Dec)."""
+    W = s * 4.2
+    cx = W / 2
+    top = 8
+    hr = s * 0.32                                   # head radius
+    hy = top + hr
+    sy = hy + hr + s * 0.12                         # shoulders
+    drop = s * 0.42
+    ly = sy + (drop if heavy == "left" else -s * 0.05)
+    ry = sy + (drop if heavy == "right" else -s * 0.05)
+    lx, rx = cx - s * 1.25, cx + s * 1.25
+    sk = SKIN[skin % 3]
+    sh = shirt or "#2f6fd1"
+    body = (f'<line x1="{cx-s*0.3}" y1="{sy+8}" x2="{lx}" y2="{ly}" stroke="{INK}" stroke-width="{s*0.16+3}" stroke-linecap="round"/>'
+            f'<line x1="{cx-s*0.3}" y1="{sy+8}" x2="{lx}" y2="{ly}" stroke="{sk}" stroke-width="{s*0.16}" stroke-linecap="round"/>'
+            f'<line x1="{cx+s*0.3}" y1="{sy+8}" x2="{rx}" y2="{ry}" stroke="{INK}" stroke-width="{s*0.16+3}" stroke-linecap="round"/>'
+            f'<line x1="{cx+s*0.3}" y1="{sy+8}" x2="{rx}" y2="{ry}" stroke="{sk}" stroke-width="{s*0.16}" stroke-linecap="round"/>'
+            f'<rect x="{cx-s*0.22}" y="{sy+s*0.9}" width="{s*0.16}" height="{s*0.55}" fill="#3b3f46" {K}/>'
+            f'<rect x="{cx+s*0.06}" y="{sy+s*0.9}" width="{s*0.16}" height="{s*0.55}" fill="#3b3f46" {K}/>'
+            f'<path d="M{cx-s*0.36},{sy} L{cx+s*0.36},{sy} L{cx+s*0.3},{sy+s*0.95} L{cx-s*0.3},{sy+s*0.95} Z" fill="{sh}" {K}/>'
+            f'<circle cx="{cx}" cy="{hy}" r="{hr}" fill="{sk}" {K}/>'
+            f'<path d="M{cx-hr},{hy-hr*0.1} Q{cx-hr*0.9},{hy-hr*1.25} {cx},{hy-hr} Q{cx+hr*0.9},{hy-hr*1.25} {cx+hr},{hy-hr*0.1} '
+            f'Q{cx+hr*0.6},{hy-hr*0.6} {cx},{hy-hr*0.62} Q{cx-hr*0.6},{hy-hr*0.6} {cx-hr},{hy-hr*0.1} Z" fill="#2a1d14"/>'
+            f'<circle cx="{cx-hr*0.36}" cy="{hy+hr*0.05}" r="{hr*0.1}" fill="{INK}"/>'
+            f'<circle cx="{cx+hr*0.36}" cy="{hy+hr*0.05}" r="{hr*0.1}" fill="{INK}"/>'
+            f'<path d="M{cx-hr*0.35},{hy+hr*0.45} Q{cx},{hy+hr*0.7} {cx+hr*0.35},{hy+hr*0.45}" fill="none" stroke="{INK}" stroke-width="2"/>')
+    # the objects: each one hangs under (and covers) the hand that holds it
+    for x, y, k in ((lx, ly, left), (rx, ry, right)):
+        body += pkpic(k, x, y + s * 0.42, s * 0.95)
+    # a down arrow beside the heavier hand
+    ax = (lx - s * 0.72) if heavy == "left" else (rx + s * 0.72)
+    ay = (ly if heavy == "left" else ry) + s * 0.05
+    body += (f'<line x1="{ax}" y1="{ay}" x2="{ax}" y2="{ay+s*0.55}" stroke="{RED}" stroke-width="5" stroke-linecap="round"/>'
+             f'<polygon points="{ax-11},{ay+s*0.5} {ax+11},{ay+s*0.5} {ax},{ay+s*0.72}" fill="{RED}"/>')
+    H = max(ly, ry) + s * 0.95 + 8
+    H = max(H, sy + s * 1.5 + 6)
+    return svg._svg(W, H, body)

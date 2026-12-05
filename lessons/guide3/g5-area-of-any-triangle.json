@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 9 × 4 ÷ 2?",
    "look_for": {
-    "right": "A: 6 · B: 18 · C: 21",
+    "right": "5: 6 · 6: 18 · 7: 21",
     "mistake": "Writing 36, forgetting to halve."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is half of 42?",
    "look_for": {
-    "right": "A: 6 · B: 18 · C: 21",
-    "mistake": "Writing 84 or 22."
+    "right": "5: 6 · 6: 18 · 7: 21",
+    "mistake": "Item 7: writes 84: doubles 42 instead of halving it."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 6 × 3 ÷ 2?",
    "look_for": {
     "right": "6 × 3 ÷ 2 = 9 square cm",
-    "mistake": "Writing 18."
+    "mistake": "Writes 18: multiplies 6 × 3 but forgets to divide by 2."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 8 × 5 ÷ 2?",
    "look_for": {
     "right": "8 × 5 ÷ 2 = 20 square cm",
-    "mistake": "Writing 40."
+    "mistake": "Writes 40: multiplies 8 × 5 but forgets to divide by 2."
    }
   },
   {
@@ -97,12 +97,12 @@
    "ask": "What is 10 × 6 ÷ 2?",
    "look_for": {
     "right": "10 × 6 ÷ 2 = 30 square m",
-    "mistake": "Writing 60 square m."
+    "mistake": "Writes 60: multiplies 10 × 6 but forgets to divide by 2."
    }
   },
   {
    "n": 12,
-   "say": "The height is 4 cm, not the slanted 5 cm.",
+   "say": "Find the base and the height before you choose.",
    "ask": "Which calculation is right?",
    "look_for": {
     "right": "a) 9 × 4 ÷ 2 = 18 square cm",
@@ -124,7 +124,7 @@
    "ask": "What is 6 × 4 ÷ 2?",
    "look_for": {
     "right": "1: 6 × 4 ÷ 2 = 12 square cm · 2: 12 × 5 ÷ 2 = 30 square cm · 3: The rectangle is 48 square cm. 12 × 4 = 48, so the height is 4 cm.",
-    "mistake": "Forgetting to halve."
+    "mistake": "Item 1: writes 24: multiplies 6 × 4 but forgets to divide by 2."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 10 × 3 ÷ 2?",
    "look_for": {
     "right": "10 × 3 ÷ 2 = 15 square cm",
-    "mistake": "Writing 30."
+    "mistake": "Writes 30: multiplies 10 × 3 but forgets to divide by 2."
    }
   },
   {
@@ -169,16 +169,16 @@
    "ask": "What is 9 × 8 ÷ 2?",
    "look_for": {
     "right": "9 × 8 ÷ 2 = 36 square m",
-    "mistake": "Writing 72."
+    "mistake": "Writes 72: multiplies 9 × 8 but forgets to divide by 2."
    }
   },
   {
    "n": 20,
-   "say": "Base 6 and height 4 make a rectangle of 24.",
+   "say": "Find the area first, then check each sentence.",
    "ask": "Is the area 24?",
    "look_for": {
     "right": "False · True",
-    "mistake": "Saying true for 24."
+    "mistake": "Circles True for 24: forgets to divide by 2."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What is 5 × 4 ÷ 2?",
    "look_for": {
     "right": "5 × 4 ÷ 2 = 10 square cm",
-    "mistake": "Writing 20."
+    "mistake": "Writes 20: multiplies 5 × 4 but forgets to divide by 2."
    }
   }
  ]

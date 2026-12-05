@@ -272,3 +272,75 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Every lesson on the pacing guides (Weekly Pacing, lesson lists) keeps its paperclip: the hover panel with the original White Rose papers and the other resources (Twinkl, IXL, MW4K, prerequisites). New pages (Today, This week, Parts) must not replace it.
 - Any change that moves lessons (the Operations and Algebra move, review lessons going last in the week) must keep each lesson's own paperclip: it follows the lesson, not the slot.
 - Checked on main 4 Dec: G3 Weekly Pacing shows the clips. Each branch that touches the pacing guides adds a test: every lesson row on Weekly Pacing has its clip, and a moved lesson's clip still opens its own files.
+
+## Small grids, graphs and charts on cards (Tim, 4 Dec)
+- Picked **C with the question on the left** (mockup: `handoff/mockups/coord-grid/C-question-left.png`).
+- The question sits in a left column with the answer boxes under it; the grid takes the full card height on the right.
+- The grid is big: labels at least as big as the answer-box digits, a big point, thick axes.
+- The **x axis is blue, the y axis red** (as in the Grid map tool), and the answer boxes match: blue box for x, red box for y, with "x across" and "y up" under them.
+- Applies to every coordinate grid, graph and chart on warm-ups, homework, slides and papers: no small picture in a big card.
+- **Picked (Tim, 4 Dec): B2**, the one plain line plus 6 small day dots (today ringed, the assessment day red). Mockup: branch simplify-home, `handoff/simplify-home/intervention-tracker/simple/B2-line-and-dots.png`. Build it, with the paperclip on Today's lesson.
+
+## Practice engine (regen-strands round 3 questions, Tim, 4 Dec)
+1. G5 factor pairs: keep the fixed rows with "Some rows may be empty." (no "write 0").
+2. PK "First 4 ducks. Now 1." change problems: regenerate them with counters (`addsub_change`).
+3. Two-part problems ("Find 10 less and 10 more than 32"): **C, one card with one number line**, the start number in the middle, a -10 hop and a +10 hop, the answer boxes where each hop lands (mockup `handoff/mockups/coord-grid/two-part-problems.png`). Use the same idea for other two-part problems where one picture shows both parts.
+4. Long number sentences on small cards: an addition or subtraction with big numbers (like 4,527 + 1,386) is **written as column addition or subtraction** (in grades that have learned the column method); other long lines **wrap** onto a second line, only between boxes, never splitting a number.
+
+## Fluency level switch on warm-ups and homework (Tim, 4 Dec)
+- Each warm-up and homework paper in the player has three buttons for its fluency row: **Easier, Same, Harder**.
+- Each press moves one more level: press Easier twice for 2 levels back, three times for 3, and so on (Harder the same way, forward). Same goes back to the lesson's own level.
+- The fluency progression must have **at least 15 levels** per grade, and each level is a **mix** of facts and skills (interleaved, as decided), not one fact family.
+- Only the fluency row changes; the rest of the page stays. The choice is remembered for that class.
+- The same buttons work in the player too (the warm-up or homework shown on the board), not only before printing.
+
+## Step by step (Tim, 4 Dec)
+- **In the tools:** Show steps highlights one part at a time and says the running result (money: first coin "25", then "+10, 35", ...). All tools work this way.
+- **On the problem itself (slide card and PDF):** picked **C** (mockups `handoff/mockups/step-by-step/`): each Next highlights the next part on the card and a number line under it grows hop by hop, with the spoken/written line ("10 more. 35 and 10 is 45.") and Back / Step N of M / Next. Use the number line where the problem is about counting on, adding or money; other problems highlight their parts with the running result.
+- **Tools follow the problem:** with a tool open, choosing a new problem switches the tool to that problem's first best tool and loads it; a small "next tool" button cycles through that problem's best tools.
+- **Tap a picture to see it big** (lightbox, pen still works); tap the problem card to make the problem big.
+- **No sound button:** written notes for each step only.
+- **All problems (Tim, 4 Dec, later):** "step by step demonstration (atomisation of steps) done with visuals and explanation for all problems". Each step is one small idea with a visual (hop, highlighted digit or box, column step, bar model, circled group, clock hand, coin total) and a written note. Owner: simplify-player (`lessons/player/probsteps.js`).
+- **Fast facts and small problems:** step by step works there too; when the problem area is too small, Steps opens that problem full screen to play the steps, and closing returns to the same spot.
+- **Fit rule:** steps play on the problem if they fit, otherwise in a full screen pop-up; if they are still too tall, the view scrolls, and each Next auto-scrolls the current step into view.
+- **Always visual and color-coded:** every step has a visual (no text-only steps). Colors keep the same meaning everywhere (current part, running result, regrouping, given numbers), match between the problem, the visual and the note, and show the central idea (rods, groups, shaded parts, labeled hops). Earlier steps stay muted. AA contrast, never color alone.
+- **On the student sheet:** Steps on a sheet problem opens its matching slide in a pop-up to play the steps; closing returns to the sheet in the same spot (one engine, the sheet keeps its look). Printed steps key: not decided.
+- **Pen on the steps:** the full pen toolbar (pen, highlighter, colors, Magic color, eraser, Clear) works on the steps view and pop-up; ink is kept per step through Next/Back.
+- **Guide follows the steps:** the teacher guide panel SAY / ASK / LOOK changes with each step (SAY every step, ASK at the start of each part, LOOK once per part); without step lines it shows the slide lines. Multi-part look (Tim picked): B, one number line per part with the result carried down, plus A's part tabs at the top showing where you are (Part 1 done, current part, Check). Mockups in `handoff/mockups/multistep/`. Guide panel: own arrows and part-grouped bubbles, linked to the stage by default with a link toggle.
+
+## Help pages (Tim, 4 Dec, later)
+- Build a help page for each tool and for each page of the site, once things are close to final. Not started.
+
+## Station rotation (Tim, 4 Dec, idea, not built)
+- Mixed classes rotate three groups (15 to 20 minutes each): teacher, instructional assistant, on their own.
+- **New learning only at the teacher table.** The instructional assistant station practices what the teacher taught most recently (yesterday's lesson, guided, using the guide SAY lines). The on-their-own station is spaced review and fluency on older lessons (review-last, fluency ladders). No group meets new content without the teacher.
+- Next: 3 mockups of a lesson "Stations" view for Tim to pick.
+
+## Domain page look (Tim, 4 Dec, end)
+- Tim prefers the OLD domain pacing page look (header card with strand pill, Standard/Priority/Essential tabs, "This domain at a glance" week strip, week timeline, unit cards with Checklist, lesson rows with Sheet/Slides/Print/Group, red Last day post-assessment row). Restore it as it was and just add a HW (homework) button to each lesson row. The warm-up stays part of the lesson (Slides opens on it, Print includes it); no Warm-Up button. Owner: simplify-home.
+
+## Full-screen link (Tim, 5 Dec)
+- A small full-screen link, icon only, on every page and in the lesson player. It opens the exact current page in a new tab: same lesson, same slide or PDF page, same view (Slides/PDF, guide panel, tool). Done in the player; still to add on every other page.
+
+## Stations timing (Tim, 5 Dec)
+- The whole station rotation fits about 45 minutes (3 groups x 15 minutes, or 2 groups x about 22 minutes).
+- The independent station's FLOW is quite simple (Tim corrected: not the task itself): few steps, always in the same order, so students run it alone without an adult. The work can still be real practice.
+- The independent flow is three steps (Tim, 5 Dec): get your sheet, answer, check (with the answer card). Same three steps every day.
+- What students work on there can vary (Tim, 5 Dec): the lesson sheet, the warm-up, the homework, or IXL. The flow stays the same: get it, answer, check.
+- Default independent work (Tim, 5 Dec): the warm-up (students already know how to try it), then fluency practice on the back of the same paper. Sheet, homework or IXL stay as teacher options.
+- Independent paper (Tim, 5 Dec): warm-up on the front, a full page of fluency on the back, sized so the two together fill the whole 15-minute station.
+- Keep the minutes-per-station buttons (15 / 18 / 20) as in the mockups (Tim, 5 Dec); 3 x 15 = 45 is the default.
+- A working timer is on (Tim, 5 Dec): Start counts down each round from the chosen minutes, shows clearly when time is up, then moves to the next round of the rotation table.
+- Layout picked (Tim, 5 Dec): mockup A, the three station cards side by side with the rotation table under them. Apply the decisions above (45 minutes, working timer, simple 3-step independent flow, warm-up front and fluency back).
+- The station timer must also be in the lesson player itself (slides, sheets, papers), because the teacher teaches from there during the rotation (Tim, 5 Dec). Same timer as the Stations page: chosen minutes, counts down, clear time-up, shows which group rotates where; small, never covering content, and it keeps running when the teacher changes slide, page or view.
+
+## Slides fit, pictures big, steps use the picture (Tim, 5 Dec: "I had said this before")
+Tim's screenshots: a multiplication warm-up "8 x 7 =" with the 8 past the card's left edge; G5 equivalent fractions warm-up 2 "Write the coordinates of point A" with a small plane under the text (topic label under the Steps button); its Steps showing plain boxes (0, 3, 2, = (3, 2)) instead of moving on the plane.
+These break rules ALREADY decided; they were not applied everywhere:
+- Nothing cut off at 1366 x 768 (4 Dec, "Answer boxes" section above) and scale-to-fit (4 Dec).
+- "Small grids, graphs and charts on cards" (4 Dec): question on the left, grid the full card height on the right, for EVERY grid, graph and chart on warm-ups, homework, slides and papers. The grids job only did the lesson slides of 11 coordinate lessons; warm-ups and items in other lessons were missed.
+- "Step by step" (4 Dec): every step has a visual, no text-only steps, for all problems.
+New (5 Dec):
+- **Audit, not one-offs:** check every card in every grade (PK4 to G5) against these rules, with a measured list, so they stop coming back.
+- **Coordinates in Steps:** start at 0 on the plane, hop across (labeled, blue), hop up (labeled, red), the point lights up, then write the pair.
+- **PK4, K, G1, G2: Concrete/visual access directions always on** in the teaching script (guide panel and teacher wording) with each problem, not behind a toggle. The teacher can still close them. (Like "No writing access" always on view for PK4 to G2, 4 Dec.)

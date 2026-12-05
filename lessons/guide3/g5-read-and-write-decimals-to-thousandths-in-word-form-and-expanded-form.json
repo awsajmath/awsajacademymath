@@ -7,7 +7,7 @@
    "ask": "What is 0.456 in words?",
    "look_for": {
     "right": "456 thousandths.",
-    "mistake": "Saying 456."
+    "mistake": "Says 456: reads the digits and forgets the place name, thousandths."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 7/10 as a decimal?",
    "look_for": {
-    "right": "A: 0.7 · B: 0.4 · C: 0.06",
-    "mistake": "Writing 7.10 or 0.07."
+    "right": "5: 0.7 · 6: 0.4 · 7: 0.06",
+    "mistake": "Writes 0.07: puts the 7 in the hundredths, not the tenths."
    }
   },
   {
@@ -42,17 +42,17 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Which is 6 hundredths?",
    "look_for": {
-    "right": "A: 0.7 · B: 0.4 · C: 0.06",
-    "mistake": "Choosing 0.6."
+    "right": "5: 0.7 · 6: 0.4 · 7: 0.06",
+    "mistake": "Chooses 0.6: puts the 6 in the tenths, not the hundredths."
    }
   },
   {
    "n": 6,
    "say": "Read the last place to name the decimal.",
-   "ask": "What is 0.456 in expanded form?",
+   "ask": "What is 2.345 in expanded form?",
    "look_for": {
-    "right": "0.4 + 0.05 + 0.006",
-    "mistake": "Writing 4 + 5 + 6."
+    "right": "2 + 0.3 + 0.04 + 0.005",
+    "mistake": "Writes 2 + 3 + 4 + 5: drops the place value of each digit."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 0.456 in word form?",
    "look_for": {
     "right": "456 thousandths (four hundred fifty-six thousandths) · 0.4 + 0.05 + 0.006",
-    "mistake": "Saying 456 hundredths."
+    "mistake": "Says 456 hundredths: names the wrong last place."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 3.27 in word form?",
    "look_for": {
     "right": "3 and 27 hundredths (three and twenty-seven hundredths) · 3 + 0.2 + 0.07",
-    "mistake": "Saying 3 and 27 tenths."
+    "mistake": "Says 3 and 27 tenths: names the first decimal place, not the last."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 5 + 0.3 + 0.008?",
    "look_for": {
     "right": "5.308 (0 in the hundredths place)",
-    "mistake": "Writing 5.38."
+    "mistake": "Writes 5.38: leaves out the 0 hundredths, so the 8 moves into the hundredths."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 0.384 in word form?",
    "look_for": {
     "right": "384 thousandths (three hundred eighty-four thousandths)",
-    "mistake": "Saying 384 hundredths."
+    "mistake": "Says 384 hundredths: names the wrong last place."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 4.62 in expanded form?",
    "look_for": {
     "right": "4 + 0.6 + 0.02",
-    "mistake": "Writing 4 + 6 + 2."
+    "mistake": "Writes 4 + 6 + 2: drops the place value of each digit."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is two and fifteen hundredths?",
    "look_for": {
     "right": "2.15",
-    "mistake": "Writing 2.015."
+    "mistake": "Writes 2.015: puts 15 in the thousandths, but hundredths need only 2 places."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 6 + 0.04 + 0.009?",
    "look_for": {
     "right": "6.049 (0 in the tenths place)",
-    "mistake": "Writing 6.49."
+    "mistake": "Writes 6.49: leaves out the 0 tenths, so the 4 moves into the tenths."
    }
   },
   {
@@ -123,107 +123,134 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 0.7 in word form?",
    "look_for": {
-    "right": "1: 7 tenths · 2: 637 thousandths (six hundred thirty-seven thousandths) · 3: 2, 1, 5 · six and two hundred fifteen thousandths",
-    "mistake": "Saying 7 hundredths."
+    "right": "7 tenths",
+    "mistake": "Circles 7 hundredths for 1: mixes up tenths and hundredths."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 0.637 in word form?",
+   "say": "Count the places after the point: 3, so thousandths.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 7 tenths · 2: 637 thousandths (six hundred thirty-seven thousandths) · 3: 2, 1, 5 · six and two hundred fifteen thousandths",
-    "mistake": "Saying 637 hundredths."
+    "right": "637 thousandths (six hundred thirty-seven thousandths)",
+    "mistake": "Writing 637 hundredths."
    }
   },
   {
    "n": 16,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 5.093 in expanded form?",
+   "say": "Match each digit to its place.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "5 × 1 + 9 × 1/100 + 3 × 1/1 ,000 (0 tenths)",
-    "mistake": "Writing 9 × 1/10 and missing the 0 tenths."
+    "right": "2, 1, 5 · six and two hundred fifteen thousandths",
+    "mistake": "Writing 215 in one box, or “six point two one five”."
    }
   },
   {
    "n": 17,
-   "say": "Write one part for each digit.",
-   "ask": "What is 0.25 in expanded form?",
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 0.637 in word form?",
    "look_for": {
-    "right": "0.2 + 0.05",
-    "mistake": "Writing 0.2 + 0.5."
+    "right": "1: 7 tenths · 2: 637 thousandths (six hundred thirty-seven thousandths) · 3: 2, 1, 5 · six and two hundred fifteen thousandths",
+    "mistake": "Says 637 hundredths for 2: names the wrong last place."
    }
   },
   {
    "n": 18,
-   "say": "Write one part for each digit.",
-   "ask": "How many thousandths is 0.462?",
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 5.093 in expanded form?",
    "look_for": {
-    "right": "7 × 1 + 4 × 1/10 + 6 × 1/100 + 2 × 1/1 ,000 · seven and four hundred sixty-two thousandths",
-    "mistake": "Writing 4 × 1/100 for the tenths."
+    "right": "5 × 1 + 9 × 1/100 + 3 × 1/1,000 (0 tenths)",
+    "mistake": "Writing 9 × 1/10 and missing the 0 tenths."
    }
   },
   {
    "n": 19,
-   "say": "Six hundredths is 0.06.",
-   "ask": "Is Ali right?",
+   "say": "Write one part for each digit.",
+   "ask": "What is 0.25 in expanded form?",
    "look_for": {
-    "right": "Ali is wrong. 5.06 (5.6 is five and six tenths).",
-    "mistake": "Agreeing with 5.6."
+    "right": "0.2 + 0.05",
+    "mistake": "Writes 0.2 + 0.5: puts the 5 in the tenths."
    }
   },
   {
    "n": 20,
-   "say": "Write each digit by its place.",
-   "ask": "What are the missing digits?",
+   "say": "Write one part for each digit.",
+   "ask": "How many thousandths is 0.462?",
    "look_for": {
-    "right": "3, 7, 5 (2 × 1 + 3 × 1/10 + 7 × 1/100 + 5 × 1/1000 )",
-    "mistake": "Swapping the tenths and hundredths."
+    "right": "7 × 1 + 4 × 1/10 + 6 × 1/100 + 2 × 1/1,000 · seven and four hundred sixty-two thousandths",
+    "mistake": "Writing 4 × 1/100 for the tenths."
    }
   },
   {
    "n": 21,
-   "say": "There are 0 tenths.",
-   "ask": "What is 6 + 0.04 + 0.009?",
+   "say": "Put each digit of the number in the place value chart.",
+   "ask": "Is Ali right?",
    "look_for": {
-    "right": "6.049 (0 in the tenths place)",
-    "mistake": "Writing 6.49."
+    "right": "Ali is wrong. 5.06 (5.6 is five and six tenths).",
+    "mistake": "Agrees with 5.6: puts the 6 in the tenths, not the hundredths."
    }
   },
   {
    "n": 22,
-   "say": "The 9 is in the hundredths.",
-   "ask": "What is 4.09 in words?",
+   "say": "Write each digit by its place.",
+   "ask": "What are the missing digits?",
    "look_for": {
-    "right": "four and nine hundredths",
-    "mistake": "Saying four and nine tenths."
+    "right": "3, 7, 5 (2 × 1 + 3 × 1/10 + 7 × 1/100 + 5 × 1/1000)",
+    "mistake": "Swapping the tenths and hundredths."
    }
   },
   {
    "n": 23,
-   "say": "Forty-two thousandths ends in the thousandths.",
-   "ask": "What is nine and forty-two thousandths?",
+   "say": "There are 0 tenths.",
+   "ask": "What is 6 + 0.04 + 0.009?",
    "look_for": {
-    "right": "9.042",
-    "mistake": "Writing 9.42."
+    "right": "6.049 (0 in the tenths place)",
+    "mistake": "Writes 6.49: leaves out the 0 tenths, so the 4 moves into the tenths."
    }
   },
   {
    "n": 24,
-   "say": "There are 0 hundredths.",
-   "ask": "What is 8.502 in expanded form?",
+   "say": "Write the ones, the point, then 15 hundredths.",
+   "ask": "What is two and fifteen hundredths as a number?",
    "look_for": {
-    "right": "8 + 0.5 + 0.002",
-    "mistake": "Writing 8 + 0.5 + 0.2."
+    "right": "2.15",
+    "mistake": "Writes 2.015: puts 15 in the thousandths."
    }
   },
   {
    "n": 25,
+   "say": "Find the place of the last digit.",
+   "ask": "What is 4.09 in words?",
+   "look_for": {
+    "right": "four and nine hundredths",
+    "mistake": "Says four and nine tenths: skips the 0 in the tenths."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Forty-two thousandths ends in the thousandths.",
+   "ask": "What is nine and forty-two thousandths?",
+   "look_for": {
+    "right": "9.042",
+    "mistake": "Writes 9.42: leaves out the 0 tenths, but thousandths need 3 places."
+   }
+  },
+  {
+   "n": 27,
+   "say": "There are 0 hundredths.",
+   "ask": "What is 8.502 in expanded form?",
+   "look_for": {
+    "right": "8 + 0.5 + 0.002",
+    "mistake": "Writes 8 + 0.5 + 0.2: skips the 0 hundredths, so the 2 moves to the tenths."
+   }
+  },
+  {
+   "n": 28,
    "say": "Put each part in its place.",
    "ask": "What is 3 + 0.4 + 0.06?",
    "look_for": {
     "right": "3.46",
-    "mistake": "Writing 3.406."
+    "mistake": "Writes 3.406: puts the 6 in the thousandths, but 0.06 is hundredths."
    }
   }
  ]

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 2,313 × 30?",
    "look_for": {
-    "right": "A: 4,626 · B: 69,390 · C: 60,000",
+    "right": "5: 4,626 · 6: 69,390 · 7: 60,000",
     "mistake": "Writes 6,939: forgets the 0."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 2,313 × 30?",
    "look_for": {
-    "right": "A: 4,626 · B: 69,390 · C: 60,000",
+    "right": "5: 4,626 · 6: 69,390 · 7: 60,000",
     "mistake": "Writes 6,939: forgets the 0."
    }
   },
@@ -79,7 +79,7 @@
    "ask": "What is 6,324 × 33?",
    "look_for": {
     "right": "18,972 + 189,720 = 208,692",
-    "mistake": "Forgets to exchange in the ones row."
+    "mistake": "Writes 37,944: forgets the 0 placeholder in the tens row."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "The 4 is 4 tens.",
+   "say": "Read Tiny's tens line and check it.",
    "ask": "Is Tiny's tens line right?",
    "look_for": {
     "right": "False. The 4 is 4 tens: 2,541 × 40 = 101,640 (0 placeholder).",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Round to 5,000 × 30.",
+   "say": "Round each number first, then multiply.",
    "ask": "Which estimate is closest?",
    "look_for": {
     "right": "b) 150,000 (5,000 × 30)",
@@ -115,7 +115,7 @@
    "ask": "What is 4,958 × 26?",
    "look_for": {
     "right": "128,908 (29,748 + 99,160)",
-    "mistake": "Forgets to exchange, or forgets the 0."
+    "mistake": "Writes 39,664: forgets the 0 placeholder in the tens row."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "The 2 is 2 tens.",
+   "say": "Read Kim's tens line and check it.",
    "ask": "Is Kim's tens line right?",
    "look_for": {
     "right": "False. Kim forgot the 0 placeholder: 5,402 × 20 = 108,040.",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "The 3 in 34 is 3 tens.",
+   "say": "Read Tiny's tens line and check it.",
    "ask": "What is the mistake?",
    "look_for": {
     "right": "a) it should be × 30",

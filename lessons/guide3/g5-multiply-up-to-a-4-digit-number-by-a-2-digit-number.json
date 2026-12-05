@@ -16,7 +16,7 @@
    "ask": "What is the value of the 6 in 365,021?",
    "look_for": {
     "right": "1: 63 · 2: 60,000 · 3: 34 · 4: 8,381",
-    "mistake": "Saying 6,000."
+    "mistake": "Says 6,000 for 2: misses one place when counting the columns."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 147 × 6?",
    "look_for": {
-    "right": "A: 882 · B: 720 · C: 43,452",
+    "right": "5: 882 · 6: 720 · 7: 43,452",
     "mistake": "Writing 642 by forgetting to carry."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 12 × 60?",
    "look_for": {
-    "right": "A: 882 · B: 720 · C: 43,452",
-    "mistake": "Writing 72."
+    "right": "5: 882 · 6: 720 · 7: 43,452",
+    "mistake": "Writes 72: does 12 × 6 and forgets 12 × 60 is 10 times as much."
    }
   },
   {
@@ -88,16 +88,16 @@
    "ask": "What is 1,235 × 53?",
    "look_for": {
     "right": "3,705; 61,750; 65,455",
-    "mistake": "Missing the placeholder 0."
+    "mistake": "Writes 6,175 for 1,235 × 50: misses the placeholder 0."
    }
   },
   {
    "n": 11,
-   "say": "7 × 4 = 28.",
+   "say": "Let's check the ones digit, as Eva says.",
    "ask": "Is Eva correct?",
    "look_for": {
     "right": "True. 7 × 4 = 28, so the ones digit is 8 (3,257 × 4 = 13,028).",
-    "mistake": "Saying false without checking the ones."
+    "mistake": "Says False: 13,024 looks close, so does not check 7 × 4."
    }
   },
   {
@@ -105,21 +105,57 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 4,036 × 24?",
    "look_for": {
-    "right": "1: 16,144; 80,720; 96,864 · 2: 7,239; 48,260; 55,499 · 3: 128,908 (29,748 + 99,160) · 4: c) 60,000 (2,000 × 30) · 5: 625; QR 11,250",
-    "mistake": "Missing the placeholder 0."
+    "right": "16,144; 80,720; 96,864",
+    "mistake": "Writes 8,072 for 4,036 × 20: misses the placeholder 0."
    }
   },
   {
    "n": 13,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the best estimate for 2,031 × 29?",
+   "say": "The tens row needs a 0.",
+   "ask": "What is 2,413 × 23?",
    "look_for": {
-    "right": "1: 16,144; 80,720; 96,864 · 2: 7,239; 48,260; 55,499 · 3: 128,908 (29,748 + 99,160) · 4: c) 60,000 (2,000 × 30) · 5: 625; QR 11,250",
-    "mistake": "Rounding 29 down to 20."
+    "right": "7,239; 48,260; 55,499",
+    "mistake": "Writing 4,826 in the tens row."
    }
   },
   {
    "n": 14,
+   "say": "Estimate first: 5,000 × 30.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "128,908 (29,748 + 99,160)",
+    "mistake": "Lost carries (8 × 6 = 48)."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Round first.",
+   "ask": "Which is the best estimate for 2,031 × 29?",
+   "look_for": {
+    "right": "c) 60,000 (2,000 × 30)",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 16,
+   "say": "2 steps: how many tiles, then the cost.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "625; QR 11,250",
+    "mistake": "Stopping at 625."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is the best estimate for 2,031 × 29?",
+   "look_for": {
+    "right": "1: 16,144; 80,720; 96,864 · 2: 7,239; 48,260; 55,499 · 3: 128,908 (29,748 + 99,160) · 4: c) 60,000 (2,000 × 30) · 5: 625; QR 11,250",
+    "mistake": "Circles b) 6,000 for 4: loses a zero in 2,000 × 30."
+   }
+  },
+  {
+   "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 312 × 23?",
    "look_for": {
@@ -128,7 +164,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 19,
    "say": "Work out both products.",
    "ask": "Which sign goes in the box?",
    "look_for": {
@@ -137,7 +173,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 20,
    "say": "Find all the spaces, then subtract the cars.",
    "ask": "How many empty spaces are there?",
    "look_for": {
@@ -146,12 +182,12 @@
    }
   },
   {
-   "n": 17,
-   "say": "1,000 × 10 = 10,000.",
+   "n": 21,
+   "say": "Try the smallest 4-digit and 2-digit numbers.",
    "ask": "Is Dexter right?",
    "look_for": {
     "right": "False; 10,000",
-    "mistake": "Saying true."
+    "mistake": "Says true: tries one big example and does not check 1,000 × 10."
    }
   }
  ]

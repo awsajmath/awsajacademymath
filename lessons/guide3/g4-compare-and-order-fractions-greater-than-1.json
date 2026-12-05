@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many wholes in 9/4?",
    "look_for": {
-    "right": "A: 14/10 · B: 2 (9/4 = 2 1/4) · C: 9/7 < 11/7",
+    "right": "5: 14/10 · 6: 2 (9/4 = 2 1/4) · 7: 9/7 < 11/7",
     "mistake": "Says 1: stops after the first 4 quarters."
    }
   },
@@ -42,17 +42,17 @@
    "say": "Tick each answer you got right.",
    "ask": "How many wholes in 9/4?",
    "look_for": {
-    "right": "A: 14/10 · B: 2 (9/4 = 2 1/4) · C: 9/7 < 11/7",
+    "right": "5: 14/10 · 6: 2 (9/4 = 2 1/4) · 7: 9/7 < 11/7",
     "mistake": "Says 1: stops after the first 4 quarters."
    }
   },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",
-   "ask": "Which is greater, 2 1/5 or 1 7/8?",
+   "ask": "Which is greater, 11/7 or 9/7?",
    "look_for": {
-    "right": "2 1/5, because 2 wholes is more than 1 whole.",
-    "mistake": "Picks 1 7/8 because 7/8 is bigger than 1/5."
+    "right": "11/7 is greater than 9/7, because 11 sevenths is more than 9 sevenths.",
+    "mistake": "Says 9/7: thinks the smaller top number makes the greater fraction."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Make ninths: 5/3 is 15/9.",
+   "say": "Let's change 5/3 into ninths first.",
    "ask": "Which sign goes between 5/3 and 15/9?",
    "look_for": {
     "right": "5/3 = 15/9, so 5/3 = 15/9",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 5/3 = 10/6, so 5/3 > 9/6 · 2: 7/4 = 21/12, so 7/4 < 22/12. 9/5 = 18/10, so 18/10 = 9/5 · 3: Quarters are bigger than eighths. 7/4 = 14/8, so 7/4 m > 7/8 m.",
-    "mistake": "Compares only the numerators."
+    "mistake": "1: writes 5/3 < 9/6: compares only the numerators, 5 and 9."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 5/3 = 10/6, so 5/3 > 9/6 · 2: 7/4 = 21/12, so 7/4 < 22/12. 9/5 = 18/10, so 18/10 = 9/5 · 3: Quarters are bigger than eighths. 7/4 = 14/8, so 7/4 m > 7/8 m.",
-    "mistake": "Compares only the numerators."
+    "mistake": "1: writes 5/3 < 9/6: compares only the numerators, 5 and 9."
    }
   },
   {

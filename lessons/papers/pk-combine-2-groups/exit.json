@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Combine 2 groups",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Combine_2_groups-exit-1",
+   "n": 1,
+   "prompt": "2 here and 5 here. Circle how many in all.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"2 here and 5 here. Circle how many in all.\" Point to the picture.",
+   "ccss": "K.OA.A.1, K.OA.A.2",
+   "source_lesson": {
+    "title": "Combine 2 groups",
+    "url": "lessons/pk-combine-2-groups/",
+    "problem": "Exit 1"
+   },
+   "answer": "“2 and 5 make 7.” “There are 7 in all.”",
+   "answer_full": "“2 and 5 make 7.” “There are 7 in all.”",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 790.0 178.0\" width=\"790.0\" height=\"178.0\"><svg x=\"0\" y=\"0.0\" width=\"486.0\" height=\"178.0\" viewBox=\"0 0 486.0 178.0\"><svg x=\"0\" y=\"0.0\" width=\"228.0\" height=\"178.0\" viewBox=\"0 0 228 178\"><rect x=\"4\" y=\"4\" width=\"220\" height=\"170\" rx=\"16\" fill=\"#fff7d6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"74.32\" cy=\"49.32\" r=\"20.4672\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"153.68\" cy=\"128.68\" r=\"20.4672\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/></svg><svg x=\"258.0\" y=\"0.0\" width=\"228.0\" height=\"178.0\" viewBox=\"0 0 228 178\"><rect x=\"4\" y=\"4\" width=\"220\" height=\"170\" rx=\"16\" fill=\"#fff7d6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"74.32\" cy=\"49.32\" r=\"20.4672\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"153.68\" cy=\"49.32\" r=\"20.4672\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"114.0\" cy=\"89.0\" r=\"20.4672\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"74.32\" cy=\"128.68\" r=\"20.4672\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"153.68\" cy=\"128.68\" r=\"20.4672\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/></svg></svg><svg x=\"526.0\" y=\"47.0\" width=\"264.0\" height=\"84.0\" viewBox=\"0 0 264.0 84.0\"><svg x=\"0\" y=\"0.0\" width=\"72.0\" height=\"84.0\" viewBox=\"0 0 72 84\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"76\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"36.0\" y=\"60.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">6</text></svg><svg x=\"96.0\" y=\"0.0\" width=\"72.0\" height=\"84.0\" viewBox=\"0 0 72 84\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"76\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"36.0\" y=\"60.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">7</text></svg><svg x=\"192.0\" y=\"0.0\" width=\"72.0\" height=\"84.0\" viewBox=\"0 0 72 84\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"76\" rx=\"12\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"36.0\" y=\"60.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">8</text></svg></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we count 2 groups.",
+    "say": "“How many here? How many here? How many in all?”",
+    "ell": "Frame: “___ and ___ make ___.”",
+    "tier2": "Allow real counters.",
+    "if_stuck": "Reteach the prerequisite: count a group to 8: touch each one once and say one number for each. The last number is how many."
+   }
+  }
+ ]
+}

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the size and direction of the turn?",
    "look_for": {
-    "right": "A: quarter turn clockwise · B: 180 · C: C",
+    "right": "5: quarter turn clockwise · 6: 180 · 7: C",
     "mistake": "Gives only the size, not the direction."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the size and direction of the turn?",
    "look_for": {
-    "right": "A: quarter turn clockwise · B: 180 · C: C",
+    "right": "5: quarter turn clockwise · 6: 180 · 7: C",
     "mistake": "Gives only the size, not the direction."
    }
   },
@@ -61,7 +61,7 @@
    "ask": "How many degrees are in a full turn?",
    "look_for": {
     "right": "360°",
-    "mistake": "Writes 100."
+    "mistake": "Writes 100: thinks a full turn is 100 degrees, like 100%."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "A half turn is half of 360°.",
+   "say": "A half turn goes halfway around.",
    "ask": "How many degrees is a half turn?",
    "look_for": {
     "right": "180°",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "From 12 to 3 is a quarter turn.",
+   "say": "Show the turn from 12 to 3 with your arm.",
    "ask": "How many degrees does the hand turn?",
    "look_for": {
     "right": "90°",
@@ -115,7 +115,7 @@
    "ask": "Which angle is between 90° and 180°?",
    "look_for": {
     "right": "c) 135°",
-    "mistake": "Circles d) 200°: it is more than 180°."
+    "mistake": "Circles d) 200°: picks the biggest angle and does not check 180°."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "From 12 to 6 is a half turn.",
+   "say": "Think about what part of a full turn 12 to 6 is.",
    "ask": "How many degrees does the hand turn?",
    "look_for": {
     "right": "180°",

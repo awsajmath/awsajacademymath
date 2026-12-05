@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Make 3D shapes",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Make_3D_shapes-exit-1",
+   "n": 1,
+   "prompt": "How many straws and clay balls make a square-based pyramid?",
+   "kind": "text",
+   "answer_line": "___ straws\n___ clay balls",
+   "read_aloud": "Say: \"How many straws and clay balls make a square-based pyramid?\" Point to the picture.",
+   "ccss": "2.G.A.1",
+   "source_lesson": {
+    "title": "Make 3D shapes",
+    "url": "lessons/g2-make-3d-shapes/",
+    "problem": "Exit 1"
+   },
+   "answer": "8 straws; 5 clay balls",
+   "answer_full": "8 straws; 5 clay balls",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 138 126\" width=\"138\" height=\"126\"><polygon points=\"124.0,90.8 92.3,112.4 69.0,14.0\" fill=\"#3f78af\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polygon points=\"92.3,112.4 14.0,103.7 69.0,14.0\" fill=\"#8dbbe9\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"45.7\" y1=\"82.1\" x2=\"124.0\" y2=\"90.8\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/><line x1=\"45.7\" y1=\"82.1\" x2=\"14.0\" y2=\"103.7\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/><line x1=\"45.7\" y1=\"82.1\" x2=\"69.0\" y2=\"14.0\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> straws</p><p class=\"frame\"><span class=\"box\"></span> clay balls</p>",
+   "teacher": {
+    "introduce": "In this problem we find a kit.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Make_3D_shapes-exit-2",
+   "n": 2,
+   "prompt": "Circle True or False. A rectangular prism needs 12 straws.",
+   "kind": "text",
+   "answer_line": "True False",
+   "read_aloud": "Say: \"Circle True or False. A rectangular prism needs 12 straws.\"",
+   "ccss": "2.G.A.1",
+   "source_lesson": {
+    "title": "Make 3D shapes",
+    "url": "lessons/g2-make-3d-shapes/",
+    "problem": "Exit 2"
+   },
+   "answer": "True. It has 12 edges.",
+   "answer_full": "True. It has 12 edges.",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check a statement.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

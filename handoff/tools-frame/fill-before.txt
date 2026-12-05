@@ -1,0 +1,67 @@
+fractionbar        area  16%  w  97%  h  16%  room 639x344
+angle              area  27%  w  32%  h  87%  room 642x234
+pvchart            area  28%  w  39%  h  72%  room 639x276
+barmodel           area  31%  w  92%  h  34%  room 639x358
+rekenrek           area  33%  w  92%  h  36%  room 639x358
+partwhole          area  36%  w  60%  h  60%  room 428x355
+functionmachine    area  36%  w  95%  h  37%  room 639x344
+decimalgrid        area  37%  w  43%  h  86%  room 639x324
+patternmaker       area  38%  w  96%  h  40%  room 428x268
+factorpairs        area  41%  w  90%  h  45%  room 428x235
+array              area  44%  w  90%  h  49%  room 378x512 (controls beside)
+lineplot           area  44%  w  93%  h  47%  room 639x358
+countingstick      area  46%  w  94%  h  49%  room 428x252
+compare            area  46%  w  94%  h  48%  room 428x280
+partition          area  49%  w  73%  h  67%  room 378x512 (controls beside)
+bundles            area  51%  w  99%  h  51%  room 639x324
+shapes3d           area  56%  w  78%  h  72%  room 378x512 (controls beside)
+numbertrack        area  59%  w  70%  h  84%  room 639x344
+paperfold          area  59%  w  97%  h  60%  room 639x324
+barbuilder         area  59%  w  98%  h  60%  room 639x325
+timer              area  60%  w  62%  h  98%  room 428x272
+equalgroups        area  61%  w  95%  h  64%  room 639x248
+multchart          area  61%  w  62%  h  98%  room 639x401
+arrowcards         area  61%  w  67%  h  92%  room 639x344
+sorter             area  62%  w  97%  h  65%  room 639x358
+numberline         area  63%  w  96%  h  65%  room 639x290
+cube               area  65%  w  66%  h  98%  room 428x268
+countmat           area  65%  w  98%  h  66%  room 639x262
+partmat            area  65%  w  66%  h  98%  room 639x358
+column             area  66%  w  91%  h  73%  room 378x512 (controls beside)
+shapes2d           area  66%  w  92%  h  72%  room 639x290
+datatable          area  67%  w  68%  h  98%  room 639x358
+gridmap            area  68%  w  96%  h  71%  room 378x512 (controls beside)
+unitmeasure        area  68%  w  91%  h  75%  room 639x358
+tenframe           area  69%  w  76%  h  90%  room 428x188
+numcards           area  69%  w  76%  h  91%  room 639x358
+scale              area  70%  w  96%  h  73%  room 378x512 (controls beside)
+dice               area  70%  w  98%  h  72%  room 428x268
+calendar           area  70%  w  71%  h  98%  room 639x324
+areatiles          area  71%  w  89%  h  79%  room 639x344
+geoboard           area  71%  w  98%  h  73%  room 378x512 (controls beside)
+convert            area  71%  w  86%  h  83%  room 639x344
+zoomline           area  71%  w  76%  h  93%  room 639x276
+hundred            area  73%  w  96%  h  76%  room 639x324
+mixedfrac          area  73%  w  97%  h  75%  room 639x256
+areamodel          area  73%  w  91%  h  80%  room 639x276
+ruler              area  73%  w  92%  h  79%  room 642x224
+dotcards           area  74%  w  77%  h  96%  room 428x272
+fractionlines      area  74%  w  90%  h  82%  room 639x344
+fingers            area  74%  w  96%  h  77%  room 428x272
+turns              area  75%  w  76%  h  99%  room 428x286
+volume             area  75%  w  76%  h  98%  room 639x344
+clock              area  76%  w  79%  h  97%  room 428x252
+jug                area  77%  w  84%  h  92%  room 378x512 (controls beside)
+ruletable          area  80%  w  98%  h  82%  room 428x286
+coins              area  82%  w  99%  h  83%  room 639x358
+matchline          area  82%  w  99%  h  83%  room 428x240
+barchart           area  84%  w  90%  h  92%  room 639x324
+counters           area  85%  w  88%  h  96%  room 428x168
+tally              area  86%  w  91%  h  94%  room 639x344
+objects            area  87%  w  90%  h  96%  room 639x276
+sharemat           area  87%  w  91%  h  96%  room 639x325
+doublenumberline   area  89%  w  93%  h  95%  room 639x358
+patternblocks      area  93%  w  93%  h 100%  room 639x429
+base10             area  94%  w  96%  h  97%  room 378x512 (controls beside)
+fractionstrips     area  94%  w  97%  h  96%  room 639x344
+position           area  94%  w  94%  h 100%  room 428x268

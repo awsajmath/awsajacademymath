@@ -70,7 +70,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Find 12 + 23 + 31.", svg=plus(b10(12), b10(23), b10(31)),
              work=TOT(), a="Tens 60, ones 6. 66"),
-        dict(stars=1, prompt="Circle True or False. 20 + 30 + 10 + 20 = 80", svg=plus(b10(20, 9), b10(30, 9), b10(10, 9), b10(20, 9)),
+        dict(wide=True, stars=1, prompt="Circle True or False. 20 + 30 + 10 + 20 = 80", svg=plus(b10(20, 9), b10(30, 9), b10(10, 9), b10(20, 9)),
              work=TF, a="True: 8 tens = 80"),
         dict(stars=1, prompt="Add in columns.", svg=nc(digit_chart([(4, 1), (1, 5), (2, 2), (None, None)], sign=["+", "+", "="])),
              work="", a="Ones 1 + 5 + 2 = 8. Tens 4 + 1 + 2 = 7. 78"),
@@ -506,9 +506,9 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True: 8 tens = 80', tool={'k': 'bundles', 'tens': 8, 'ones': 0}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[77, 78, 79], answer=78, correct_when='Shows 78 after the steps: Ones 1 + 5 + 2 = 8. Tens 4 + 1 + 2 = 7. 78', tool={'k': 'bundles', 'tens': 7, 'ones': 8}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 17 + 13 + 25 with your number cards.', choices=[54, 55, 56], answer=55, correct_when='Shows 55 (the number cards): Tens 40. Ones 7 + 3 = 10, + 5 = 15. 40 + 15 = 55', tool={'k': 'bundles', 'tens': 1, 'ones': 7}),
-        dict(mode='tap', card='number', prompt='Point to the answer.', choices=[73, 74, 75], answer=74, correct_when='Points to or taps 74: 74 (ones 3 + 4 + 6 + 1 = 14: write 4, move 1 ten. Tens 1 + 2 + 1 + 2 + 1 = 7)', tool={'k': 'bundles', 'tens': 1, 'ones': 3}),
+        dict(mode='tap', card='number', prompt='Point to the answer to 13 + 24 + 16 + 21.', choices=[64, 74, 614, 84], answer=74, correct_when='Points to or taps 74: 74 (ones 3 + 4 + 6 + 1 = 14: write 4, move 1 ten. Tens 1 + 2 + 1 + 2 + 1 = 7)', tool={'k': 'bundles', 'tens': 1, 'ones': 3}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[75, 76, 77], answer=76, correct_when='Shows 76 flowers after the steps: Tens 20 + 30 + 10 = 60. Ones 5 + 2 + 9 = 16. 60 + 16 = 76 flowers', tool={'k': 'bundles', 'tens': 7, 'ones': 6}),
-        dict(mode='point', prompt='Point to all the sums that are equal to 60.', correct_when='Points to 20 + 25 + 15, 30 + 14 + 16 and 11 + 19 + 30 (25 + 25 + 5 = 55)', tool={'k': 'bundles', 'tens': 6, 'ones': 0}),
+        dict(mode='tap', card='word', prompt='Point to all the sums that are equal to 60.', choices=['20 + 25 + 15', '30 + 14 + 16', '25 + 25 + 5', '11 + 19 + 30'], answers=['20 + 25 + 15', '30 + 14 + 16', '11 + 19 + 30'], correct_when='Points to 20 + 25 + 15, 30 + 14 + 16 and 11 + 19 + 30 (25 + 25 + 5 = 55)', tool={'k': 'bundles', 'tens': 6, 'ones': 0}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ray right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Tens 60, ones 6 + 4 + 5 = 15. 75. Ray forgot the ten made by the ones', tool={'k': 'bundles', 'tens': 2, 'ones': 6}),
     ],
     "exit": [

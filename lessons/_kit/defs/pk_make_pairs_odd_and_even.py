@@ -79,8 +79,8 @@ L = dict(
              a="4 pairs: even"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.", svg=side(tenframe(6, "cube", s=70, order="pair"), _oe(), gap=60), work="",
-             a="6 is even (3 pairs, everyone has a partner); 7 is odd (one left over)"),
+        dict(wide=True, prompt="Make pairs. Circle odd or even.", svg=side(tenframe(6, "cube", s=70, order="pair"), _oe(), gap=60), work="",
+             a="even (6: 3 pairs, everyone has a partner). Then, with real cubes: add 1 more: 7 is odd (one left over)"),
     ],
 )
 L["warm4"] = [
@@ -116,7 +116,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Groups of 3:</b> “Groups of 2 only. Move one.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Cubes and a ten frame on each table.</p>
 <h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (draw a loop around each pair). Leave the sock with no partner and the odd or even words (Extra Practice) until pairing is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes, with real cubes)</h4><ul><li>Pair 6 cubes: “6 is even. Everyone has a partner.”</li><li>Add 1 more: 7. Pair again: “7 is odd. One is left over.”</li></ul>
+    "Exit": """<h4>Exit ticket (about 3 minutes, with real cubes)</h4><ul><li>Pair 6 cubes: “6 is even. Everyone has a partner.”</li><li>On paper: loop the pairs and circle <b>even</b>.</li><li>Then with real cubes (not on paper): add 1 more: 7. Pair again: “7 is odd. One is left over.”</li></ul>
 <h4>Show call</h4><p>Hold up 2 socks: a pair. Then 3 socks: “Is it a pair? What is left over?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“___ is even. Everyone has a partner.” “___ is odd. One is left over.” “This is a pair because there are 2.”</p>
@@ -196,7 +196,7 @@ attach(L,
             watch="Joining an apple twice. Response: “Each apple has one partner. Put a counter on it, then move it into a pair.”", reveals="Pairs a scattered group and names even. Skip if overloaded."),
     ],
     exit=[
-        _gd(intro="In this problem we pair 6 cubes, then 7.", steps=["Pair 6 cubes: 3 pairs.", "Say: “6 is even.”", "Add 1 more and pair again.", "Say: “7 is odd.”"],
+        _gd(intro="In this problem we pair 6 cubes, then 7.", steps=["Pair 6 cubes: 3 pairs.", "Circle even: “6 is even.”", "With real cubes: add 1 more and pair again.", "Say: “7 is odd.”"],
             tools=[{"k": "tenframe", "count": 6}],
             point="Pair up and name even; spot the one left over and name odd.", reveals="Says even for 6 and odd for 7, pointing to the one left over.",
             ell="Frame: “___ is odd. One is left over.”", tier2="Allow pointing to the word cards.",
@@ -347,7 +347,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the odd card or the even card.', choices=['odd', 'even'], answer='even', correct_when='Shows even: 4 pairs: even', tool={'k': 'counters', 'n': 8, 'color': 'red', 'rows': 2}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 is even (3 pairs, everyone has a partner); 7 is odd (one left over)', tool={'k': 'counters', 'n': 6, 'color': 'red', 'rows': 2}),
+        dict(mode='tap', card='word', prompt='Point to odd or even.', choices=['odd', 'even'], answer='even', correct_when='Points to or taps even: 6 is even (3 pairs, everyone has a partner)', tool={'k': 'counters', 'n': 6, 'color': 'red', 'rows': 2}),
     ],
 })
 

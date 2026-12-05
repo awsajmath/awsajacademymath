@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Recognize a half of a quantity",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Recognise_a_half_of_a_quantity-exit-1",
+   "n": 1,
+   "prompt": "12 grapes are split into 2 groups of 6. Is each group half?",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"12 grapes are split into 2 groups of 6. Is each group half?\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Recognize a half of a quantity",
+    "url": "lessons/k-recognise-a-half-of-a-quantity/",
+    "problem": "Exit 1"
+   },
+   "answer": "Yes. 2 equal groups of 6.",
+   "answer_full": "Yes. 2 equal groups of 6.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 580 70\" width=\"580\" height=\"70\"><circle cx=\"28.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"74.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"120.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"166.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"212.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"258.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"4.0\" y=\"8\" width=\"278.0\" height=\"52\" rx=\"26.0\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><circle cx=\"322.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"368.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"414.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"460.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"506.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"552.0\" cy=\"34.0\" r=\"15.1\" fill=\"#7cc16b\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"298.0\" y=\"8\" width=\"278.0\" height=\"52\" rx=\"26.0\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem 12 grapes in 2 groups of 6.",
+    "ell": "Read the problem aloud.",
+    "tier2": "No prompting."
+   }
+  },
+  {
+   "id": "K_Recognise_a_half_of_a_quantity-exit-2",
+   "n": 2,
+   "prompt": "One group has 5. One group has 2. Are they halves?",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"One group has 5. One group has 2. Are they halves?\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Recognize a half of a quantity",
+    "url": "lessons/k-recognise-a-half-of-a-quantity/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. The groups are not equal.",
+   "answer_full": "No. The groups are not equal.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 80\" width=\"420\" height=\"80\"><circle cx=\"33.0\" cy=\"39.0\" r=\"19.3\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"89.0\" cy=\"39.0\" r=\"19.3\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"145.0\" cy=\"39.0\" r=\"19.3\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"201.0\" cy=\"39.0\" r=\"19.3\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"257.0\" cy=\"39.0\" r=\"19.3\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"4.0\" y=\"8\" width=\"282.0\" height=\"62\" rx=\"31.0\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><circle cx=\"331.0\" cy=\"39.0\" r=\"19.3\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"387.0\" cy=\"39.0\" r=\"19.3\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"302.0\" y=\"8\" width=\"114.0\" height=\"62\" rx=\"31.0\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem groups of 5 and 2.",
+    "ell": "Read the problem aloud.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

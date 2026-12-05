@@ -23,7 +23,7 @@ L = dict(
     tools=["numberline", "pvchart", "rod", "flat", "partwhole"],
     grade="Grade 2",
     title="Add 10s across a 100",
-    ican="I can add 10s across a 100. I jump to the next hundred first.",
+    ican="I can add 10s across a 100. I jump past the next hundred first.",
     ccss="2.NBT.B.7",
     wrm="WRM Year 3 · Autumn Block 2 · Step 7",
     warm_domains=["Add facts", "Fractions", "Time", "Multiply"],
@@ -36,14 +36,14 @@ L = dict(
     intro=dict(
         vocab=[("multiple", "100, 200, 300 are multiples of 100"), ("partition", "split a number: 60 = 30 + 30"), ("count on", "start at a number and keep going: 270, 280, 290")],
         svg=enl([270, 300, 330], jumps=[(270, 300, "+30"), (300, 330, "+30")], Wd=520),
-        rule="Jump to the next hundred first. Then add the rest of the tens. 10 tens make 1 hundred, so the hundreds digit changes too.",
+        rule="Jump in tens to the next hundred, or just past it. Then add the rest of the tens. 10 tens make 1 hundred, so the hundreds digit changes too.",
         stem="I add ___ to get to ___. Then I add ___ more.",
     ),
     ido=[
         dict(wide=True, prompt="Count on 6 tens from 270.", svg=track(["270", "280", "290", "300", "310", "320", "330"], **TRACK),
              work=fr("270 + 60 = {B}"), a="270 + 60 = 330",
              notes="DO: Finger on 270. Count on 6 tens: 280, 290, 300, 310, 320, 330. Hold up a finger for each ten. SAY: “We went past 300. The hundreds digit changed from 2 to 3.” ASK: “Which digits changed?” (hundreds and tens)."),
-        dict(wide=True, prompt="Jump to the next hundred. Work out 583 + 50.", svg=enl([583, 603, 633], jumps=[(583, 603, "+20"), (603, 633, "+30")], Wd=560),
+        dict(wide=True, prompt="Jump past the next hundred. Work out 583 + 50.", svg=enl([583, 603, 633], jumps=[(583, 603, "+20"), (603, 633, "+30")], Wd=560),
              work=fr("583 + 50 = {B}"), a="50 = 20 + 30 · 583 + 20 = 603 · 603 + 30 = 633",
              notes="THINK ALOUD: “I want to jump past the hundred. 583 needs 2 tens to get past 600: 603. 50 is 20 and 30, so 30 is left. 603 + 30 = 633.” Point to the two jumps. ASK: “Why did I split 50 into 20 and 30?”"),
     ],
@@ -81,13 +81,13 @@ L = dict(
              a="638 · the tens and the hundreds"),
     ],
 )
-L["student_intro"] = "In this lesson we will add 10s across a 100. We will jump to the next hundred first."
+L["student_intro"] = "In this lesson we will add 10s across a 100. We will jump past the next hundred first."
 
 # ---------- Guide D (Y3 Aut B2 Step 7), keyed to problem types ----------
 L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 2 · Step 7 · Add 10s across a 100"
 L["guide_url"] = "https://drive.google.com/file/d/1dkJPxm3XCGeXgXKjQbk5dxkH7QKumy2s/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>Adding tens can cross a hundred, so the hundreds digit changes too; jump to the next hundred first, then add the rest: “I add ___ to get to ___. Then I add ___ more.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>Adding tens can cross a hundred, so the hundreds digit changes too; jump to the next hundred (or just past it) first, then add the rest: “I add ___ to get to ___. Then I add ___ more.”</p>
 <div class="dnm"><b>Do not miss:</b> 10 tens make 1 hundred. Partition the tens so the first jump lands just past the hundred (60 = 30 + 30: 270 to 300 to 330). Keep the ones (278 + 60 = 338).</div>
 <h4>Key model</h4><p>A number line with two jumps, backed by base 10 (10 rods swap for 1 flat).</p>
 <h4>Avoid</h4><p>The column method. Thinking “adding tens only changes the tens”.</p>""",
@@ -146,7 +146,7 @@ for p, g in zip(L["ido"], [
         ell="Hold up a finger for each ten. Frame: “After 290 comes ___.”",
         tier2="Count rods aloud. At 300, swap 10 rods for a flat.",
         watch="Stopping at 300. Response: “That is 3 tens. We add 6 tens. Keep counting.”"),
-    _gd(intro="In this problem we jump to the next hundred to work out 583 + 50.",
+    _gd(intro="In this problem we jump past the next hundred to work out 583 + 50.",
         steps=["The next hundred is 600.", "Partition 50: 20 and 30.", "Jump + 20: 603.", "Jump + 30: 633."],
         tools=[nl_tool(580, 640, [(583, 603), (603, 633)], labels=[583, 603, 633]), {"k": "partwhole", "whole": 50, "parts": [20, 30]}],
         point="Partition the tens so the first jump goes just past the hundred.", say="“How many tens to get past 600? How many are left?”",
@@ -439,11 +439,11 @@ set_nopencil(L, {
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 261 + 50 with your number cards.', choices=[310, 311, 312], answer=311, correct_when='Shows 311 (number cards, arrow cards or base ten): 11 tens · 311', tool={'k': 'base10', 'a': 261, 'b': 50, 'op': '+'}),
-        dict(mode='tap', card='number', prompt='Point to the missing number.', choices=[499, 500, 501], answer=500, correct_when='Points to or taps 500: 500', tool={'k': 'numberline', 'from': 470, 'to': 510, 'step': 1, 'labels': 'all', 'marks': [500]}),
-        dict(mode='tap', card='number', prompt='Point to the answer.', choices=[640, 650, 660], answer=650, correct_when='Points to or taps 650: +50 · 650', tool={'k': 'numberline', 'from': 560, 'to': 660, 'step': 10, 'labels': [560, 600, 650, 660], 'jumps': [[560, 600, '+40'], [600, 650, '+50']]}),
-        dict(mode='tap', card='number', prompt='Point to the answer.', choices=[443, 444, 445], answer=444, correct_when='Points to or taps 444: +20 to 404 · +40 to 444 · 444', tool={'k': 'numberline', 'from': 380, 'to': 450, 'step': 10, 'labels': [384, 404, 444], 'jumps': [[384, 404, '+20'], [404, 444, '+40']]}),
+        dict(mode='tap', card='number', prompt='Count in 10s: 470, 480, 490, and point to the next number.', choices=[499, 500, 501], answer=500, correct_when='Points to or taps 500: 500', tool={'k': 'numberline', 'from': 470, 'to': 510, 'step': 1, 'labels': 'all', 'marks': [500]}),
+        dict(mode='tap', card='number', prompt='Point to the answer to 560 + 90.', choices=[640, 650, 660], answer=650, correct_when='Points to or taps 650: +50 · 650', tool={'k': 'numberline', 'from': 560, 'to': 660, 'step': 10, 'labels': [560, 600, 650, 660], 'jumps': [[560, 600, '+40'], [600, 650, '+50']]}),
+        dict(mode='tap', card='number', prompt='Point to the answer to 384 + 60.', choices=[443, 444, 445], answer=444, correct_when='Points to or taps 444: +20 to 404 · +40 to 444 · 444', tool={'k': 'numberline', 'from': 380, 'to': 450, 'step': 10, 'labels': [384, 404, 444], 'jumps': [[384, 404, '+20'], [404, 444, '+40']]}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 452 + 70 with your number cards.', choices=[521, 522, 523], answer=522, correct_when='Shows 522 (number cards, arrow cards or base ten): 12 tens · 522', tool={'k': 'pvchart', 'digits': 452, 'show': 'hidden'}),
-        dict(mode='tap', card='number', prompt='Point to the missing number.', choices=[80, 90, 100], answer=90, correct_when='Points to or taps 90: 90', tool={'k': 'base10', 'a': 610, 'b': 90, 'op': '+'}),
+        dict(mode='tap', card='number', prompt='Point to the missing number: 610 + ___ = 700.', choices=[80, 90, 100], answer=90, correct_when='Points to or taps 90: 90', tool={'k': 'base10', 'a': 610, 'b': 90, 'op': '+'}),
         dict(mode='say', prompt='Tell me the missing digit.', frame='The missing digit is ___.', correct_when='Says them (or holds up the digit cards): 4 (772 + 40 = 812)', tool={'k': 'base10', 'a': 772, 'b': 40, 'op': '+'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to part 1 with your number cards.', choices=[214, 215, 216], answer=215, correct_when='Shows 215 (number cards, arrow cards or base ten): 215 · 215 + 50 = 265 liters', tool={'k': 'base10', 'a': 175, 'b': 90, 'op': '+'}),
     ],

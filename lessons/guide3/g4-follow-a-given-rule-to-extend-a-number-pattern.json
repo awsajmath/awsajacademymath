@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What are the next 2 numbers?",
    "look_for": {
-    "right": "A: 25, 30 · B: 53 · C: 52",
+    "right": "5: 25, 30 · 6: 53 · 7: 52",
     "mistake": "Writes 21, 22: counts in 1s."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What are the next 2 numbers?",
    "look_for": {
-    "right": "A: 25, 30 · B: 53 · C: 52",
+    "right": "5: 25, 30 · 6: 53 · 7: 52",
     "mistake": "Writes 21, 22: counts in 1s."
    }
   },
@@ -61,7 +61,7 @@
    "ask": "What are the next numbers?",
    "look_for": {
     "right": "6, 8, 10, 12, 14, 16",
-    "mistake": "Writes 7, 8: adds 1."
+    "mistake": "Writes 11, 12, 13 after 10: adds 1, not 2."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What are the next numbers?",
    "look_for": {
     "right": "71, 67, 63, 59, 55",
-    "mistake": "Adds 4 instead of subtracting."
+    "mistake": "Writes 75, 79: adds 4 instead of subtracting."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What are the next numbers?",
    "look_for": {
     "right": "30, 20",
-    "mistake": "Writes 49 or 59: subtracts 1, not 10."
+    "mistake": "Writes 39 after 40: subtracts 1, not 10."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 15, 20, 25 · 2: a) 34 (40, 38, 36, 34) · 3: 14, 16, 18, 20 · 4: 63, 56, 49 · 5: Rule: add 3. 15, 18 · 6: True. False (30, 27, 24, 21). True. · 7: Rule: subtract 3. 42 and 36 · 8: No: 7, 11, 15, 19, 23, 27, 31 (it jumps from 27 to 31).",
-    "mistake": "Changes the jump part way through the pattern."
+    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 15, 20, 25 · 2: a) 34 (40, 38, 36, 34) · 3: 14, 16, 18, 20 · 4: 63, 56, 49 · 5: Rule: add 3. 15, 18 · 6: True. False (30, 27, 24, 21). True. · 7: Rule: subtract 3. 42 and 36 · 8: No: 7, 11, 15, 19, 23, 27, 31 (it jumps from 27 to 31).",
-    "mistake": "Changes the jump part way through the pattern."
+    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
    }
   },
   {

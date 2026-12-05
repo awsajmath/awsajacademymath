@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Is the angle less than or greater than a right angle?",
    "look_for": {
-    "right": "A: 90° · B: 180° · C: less than",
+    "right": "5: 90° · 6: 180° · 7: less than",
     "mistake": "Says greater than: looks at the length of the arms."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Is the angle less than or greater than a right angle?",
    "look_for": {
-    "right": "A: 90° · B: 180° · C: less than",
+    "right": "5: 90° · 6: 180° · 7: less than",
     "mistake": "Says greater than: looks at the length of the arms."
    }
   },
@@ -97,7 +97,7 @@
    "ask": "What is the name of each angle?",
    "look_for": {
     "right": "A obtuse, B right, C acute, D reflex",
-    "mistake": "Mixes up acute and obtuse."
+    "mistake": "Says D is acute: names the small angle, not the marked reflex angle."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: A and C · 2: B · 3: 45° acute, 120° obtuse, 300° reflex · 4: 3 labeled angles, for example 45° acute, 90° right and 135° obtuse · 5: 1. a triangle with 45°, 45° and 90°; 2. a hexagon",
-    "mistake": "Mixes up acute and obtuse."
+    "mistake": "Circles obtuse for 300°: thinks every big angle is obtuse, not reflex."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: A and C · 2: B · 3: 45° acute, 120° obtuse, 300° reflex · 4: 3 labeled angles, for example 45° acute, 90° right and 135° obtuse · 5: 1. a triangle with 45°, 45° and 90°; 2. a hexagon",
-    "mistake": "Mixes up acute and obtuse."
+    "mistake": "Circles obtuse for 300°: thinks every big angle is obtuse, not reflex."
    }
   },
   {

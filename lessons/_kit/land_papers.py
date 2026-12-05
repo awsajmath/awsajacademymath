@@ -50,7 +50,7 @@ def main(argv):
         bad, n, L = [], 0, 0
         for slug in sorted(os.listdir(OUT)):
             d = os.path.join(OUT, slug)
-            if not os.path.isdir(d): continue
+            if not os.path.isdir(d) or slug == 'fluency': continue      # fluency/: the level ladders, not a lesson
             L += 1
             if not os.path.isfile(os.path.join(ROOT, 'lessons', slug, 'index.html')): bad.append(f'{slug}: no lesson folder')
             for f in sorted(os.listdir(d)):

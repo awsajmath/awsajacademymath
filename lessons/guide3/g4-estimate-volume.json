@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "About how many students are in a class?",
    "look_for": {
-    "right": "A: 6 · B: 24 · C: 25",
+    "right": "5: 6 · 6: 24 · 7: 25",
     "mistake": "Picks 500: does not picture the size."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "About how many students are in a class?",
    "look_for": {
-    "right": "A: 6 · B: 24 · C: 25",
+    "right": "5: 6 · 6: 24 · 7: 25",
     "mistake": "Picks 500: does not picture the size."
    }
   },
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Cubes leave gaps in the curved part.",
+   "say": "Think about how cubes fit in the curved part of the cone.",
    "ask": "Is the real volume greater or less?",
    "look_for": {
     "right": "greater: the cubes leave gaps in the curved part.",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Cubes cannot fill a sphere exactly.",
+   "say": "Think about how cubes fit inside a round shape.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. Cubes cannot fill a sphere exactly. We can only estimate: about 30 cm³.",
@@ -160,7 +160,7 @@
    "ask": "Which solid has the greater volume?",
    "look_for": {
     "right": "A (18 cm³ is more than 16 cm³)",
-    "mistake": "Picks the taller solid without counting."
+    "mistake": "Circles B: it looks longer, so does not count the cubes in each layer."
    }
   },
   {

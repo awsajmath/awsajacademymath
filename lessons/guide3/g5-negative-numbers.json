@@ -16,7 +16,7 @@
    "ask": "What is 4,762 to the nearest 100?",
    "look_for": {
     "right": "1: 56 · 2: 4,800 · 3: 2,830 · 4: 4,750",
-    "mistake": "Writing 4,700."
+    "mistake": "Writes 4,700 for 2: rounds down, but 62 is more than 50."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 6,000 − 1,250?",
    "look_for": {
     "right": "1: 56 · 2: 4,800 · 3: 2,830 · 4: 4,750",
-    "mistake": "Writing 5,250."
+    "mistake": "Writes 5,250 for 4: takes the smaller digit from the bigger in each column."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 5 − 8?",
    "look_for": {
-    "right": "A: −2 · B: −3 · C: −3 °C",
-    "mistake": "Writing 3."
+    "right": "5: −2 · 6: −3 · 7: −3 °C",
+    "mistake": "Writes 3: does 8 − 5 instead and does not go past 0."
    }
   },
   {
@@ -42,17 +42,17 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What number comes between −3 and −1?",
    "look_for": {
-    "right": "A: −2 · B: −3 · C: −3 °C",
+    "right": "5: −2 · 6: −3 · 7: −3 °C",
     "mistake": "Writing 2 without the minus sign."
    }
   },
   {
    "n": 6,
    "say": "Numbers to the left of 0 are negative.",
-   "ask": "What is 1 − 4?",
+   "ask": "What is 6 − 9?",
    "look_for": {
-    "right": "−3",
-    "mistake": "Writing 3."
+    "right": "−3: jump 6 back to 0, then 3 more past 0.",
+    "mistake": "Writes 3: does 9 − 6 instead and does not go past 0."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 1 − 4?",
    "look_for": {
     "right": "−3",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3: does 4 − 1 instead and does not go past 0."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is −3 + 5?",
    "look_for": {
     "right": "2. 0.",
-    "mistake": "Writing −8."
+    "mistake": "Writes −8: counts 5 to the left, but adding moves right."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is −3 + 5?",
    "look_for": {
     "right": "2",
-    "mistake": "Writing −8 or 8."
+    "mistake": "Writes −8: counts 5 to the left, but adding moves right."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Add the part below and the part above.",
+   "say": "Mark sea level as 0, then look below and above it.",
    "ask": "How tall is the ship?",
    "look_for": {
     "right": "16 m (5 + 11)",
@@ -115,7 +115,7 @@
    "ask": "Which is the smallest?",
    "look_for": {
     "right": "−7, −4, −2, 0, 3",
-    "mistake": "Putting −2 before −7."
+    "mistake": "Writes −2, −4, −7 first: orders by the digits, not by the number line."
    }
   },
   {
@@ -123,30 +123,75 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "Which is warmer, −5 °C or −2 °C?",
    "look_for": {
-    "right": "1: −5, −3, −1, 2 · 2: −2. 2. · 3: b) −2 °C · 4: −4. 3. · 5: floor −2 · 6: False (−5 is less than −3). True. True.",
+    "right": "−5, −3, −1, 2",
     "mistake": "Choosing −5 °C because 5 > 2."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Which floor is the lift on now?",
+   "say": "2 jumps: to 0, then past.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: −5, −3, −1, 2 · 2: −2. 2. · 3: b) −2 °C · 4: −4. 3. · 5: floor −2 · 6: False (−5 is less than −3). True. True.",
-    "mistake": "Writing floor 2."
+    "right": "−2. 2.",
+    "mistake": "Writing 2 for 3 − 5."
    }
   },
   {
    "n": 16,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 2 − 6?",
+   "say": "Higher is warmer.",
+   "ask": "Which is warmer?",
    "look_for": {
-    "right": "1: −4. 3. · 2: 10 degrees. 7 to 0 is 7, 0 to −3 is 3.",
-    "mistake": "Writing 4."
+    "right": "b) −2 °C",
+    "mistake": "Answers without counting or checking."
    }
   },
   {
    "n": 17,
+   "say": "Add: right.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "−4. 3.",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Floors below 0 are negative.",
+   "ask": "Which floor is it on now?",
+   "look_for": {
+    "right": "floor −2",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Use the number line.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "False (−5 is less than −3). True. True.",
+    "mistake": "Calling −5 &gt; −3 true."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Which floor is the lift on now?",
+   "look_for": {
+    "right": "1: −5, −3, −1, 2 · 2: −2. 2. · 3: b) −2 °C · 4: −4. 3. · 5: floor −2 · 6: False (−5 is less than −3). True. True.",
+    "mistake": "Writes floor 2: finds 5 − 3 instead of counting down past 0."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 2 − 6?",
+   "look_for": {
+    "right": "1: −4. 3. · 2: 10 degrees. 7 to 0 is 7, 0 to −3 is 3.",
+    "mistake": "Writes 4: does 6 − 2 instead and does not go past 0."
+   }
+  },
+  {
+   "n": 22,
    "say": "Count from −6 to 0, then to 8.",
    "ask": "What is the difference?",
    "look_for": {
@@ -155,12 +200,12 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Add 9, then take away 6.",
    "ask": "What is the temperature at 8 pm?",
    "look_for": {
     "right": "−4 + 9 = 5 °C; 5 − 6 = −1 °C",
-    "mistake": "Writing 1 °C."
+    "mistake": "Writes 1 °C: does 6 − 5, not 5 − 6."
    }
   }
  ]

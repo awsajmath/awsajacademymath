@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare mass",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Compare_mass-exit-1",
+   "n": 1,
+   "prompt": "The ball is ___ than the book. Circle the word.",
+   "kind": "text",
+   "answer_line": "heavier lighter",
+   "read_aloud": "Say: \"The ball is ___ than the book. Circle the word.\" Point to the picture.",
+   "ccss": "K.MD.A.2",
+   "source_lesson": {
+    "title": "Compare mass",
+    "url": "lessons/k-compare-mass/",
+    "problem": "Exit 1"
+   },
+   "answer": "lighter",
+   "answer_full": "lighter",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 538.0 302.0\" width=\"538.0\" height=\"302.0\"><g transform=\"translate(4.0,26.0)\"><circle data-cell=\"0\" cx=\"60.0\" cy=\"86.0\" r=\"28.8\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M31.2,86.0 Q60.0,68.0 88.8,86.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"172.0\" y=\"96.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"172.0\" y=\"70.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"172.0\" y=\"44.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"172.0\" y=\"18.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"8\" y=\"122\" width=\"234\" height=\"12\" rx=\"4\" fill=\"#c98b4a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><polygon points=\"125.0,134 91.0,186 159.0,186\" fill=\"#9aa3ad\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"185.0\" y=\"219.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cubes</text></g><text x=\"129.0\" y=\"296.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">A</text><g transform=\"translate(284.0,0.0)\"><svg x=\"20.0\" y=\"74.4\" width=\"80.0\" height=\"80.0\" viewBox=\"0 0 100.0 100.0\"><g transform=\"scale(1.000)\"><rect data-cell=\"0\" x=\"20\" y=\"18\" width=\"62\" height=\"74\" rx=\"4\" fill=\"#5b8fd6\" stroke=\"#222\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"20\" y=\"18\" width=\"12\" height=\"74\" fill=\"#3f6fb5\" stroke=\"#222\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"42\" y=\"34\" width=\"30\" height=\"12\" fill=\"white\"/></g></svg><rect x=\"159.0\" y=\"122.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"159.0\" y=\"96.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"159.0\" y=\"70.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"159.0\" y=\"44.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"159.0\" y=\"18.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"185.0\" y=\"122.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"185.0\" y=\"96.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"185.0\" y=\"70.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"8\" y=\"148\" width=\"234\" height=\"12\" rx=\"4\" fill=\"#c98b4a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><polygon points=\"125.0,160 91.0,212 159.0,212\" fill=\"#9aa3ad\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"185.0\" y=\"245.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8 cubes</text></g><text x=\"409.0\" y=\"296.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">B</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">heavier</span><span class=\"ch\">lighter</span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare the ball and the book.",
+    "ell": "Read the sentence aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "K_Compare_mass-exit-2",
+   "n": 2,
+   "prompt": "How much heavier is the book?",
+   "kind": "number",
+   "answer_line": "8 − 4 = ___ cubes",
+   "read_aloud": "Say: \"How much heavier is the book?\" Point to the picture.",
+   "ccss": "K.MD.A.2",
+   "source_lesson": {
+    "title": "Compare mass",
+    "url": "lessons/k-compare-mass/",
+    "problem": "Exit 2"
+   },
+   "answer": "4",
+   "answer_full": "4",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 538.0 302.0\" width=\"538.0\" height=\"302.0\"><g transform=\"translate(4.0,26.0)\"><circle data-cell=\"0\" cx=\"60.0\" cy=\"86.0\" r=\"28.8\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M31.2,86.0 Q60.0,68.0 88.8,86.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"172.0\" y=\"96.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"172.0\" y=\"70.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"172.0\" y=\"44.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"172.0\" y=\"18.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"8\" y=\"122\" width=\"234\" height=\"12\" rx=\"4\" fill=\"#c98b4a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><polygon points=\"125.0,134 91.0,186 159.0,186\" fill=\"#9aa3ad\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"185.0\" y=\"219.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cubes</text></g><text x=\"129.0\" y=\"296.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">A</text><g transform=\"translate(284.0,0.0)\"><svg x=\"20.0\" y=\"74.4\" width=\"80.0\" height=\"80.0\" viewBox=\"0 0 100.0 100.0\"><g transform=\"scale(1.000)\"><rect data-cell=\"0\" x=\"20\" y=\"18\" width=\"62\" height=\"74\" rx=\"4\" fill=\"#5b8fd6\" stroke=\"#222\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"20\" y=\"18\" width=\"12\" height=\"74\" fill=\"#3f6fb5\" stroke=\"#222\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"42\" y=\"34\" width=\"30\" height=\"12\" fill=\"white\"/></g></svg><rect x=\"159.0\" y=\"122.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"159.0\" y=\"96.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"159.0\" y=\"70.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"159.0\" y=\"44.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"159.0\" y=\"18.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"185.0\" y=\"122.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"185.0\" y=\"96.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"185.0\" y=\"70.0\" width=\"26\" height=\"26\" fill=\"#e04f4f\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"8\" y=\"148\" width=\"234\" height=\"12\" rx=\"4\" fill=\"#c98b4a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><polygon points=\"125.0,160 91.0,212 159.0,212\" fill=\"#9aa3ad\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"185.0\" y=\"245.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8 cubes</text></g><text x=\"409.0\" y=\"296.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">B</text></svg>",
+   "work": "<p class=\"big\">8 − 4 = <span class=\"box sm\"></span> cubes</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find how much heavier the book is.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -416,6 +416,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 348 + 7 with your number cards.', choices=[354, 355, 356], answer=355, correct_when='Shows 355 (number cards, arrow cards or base ten): +2 to 350, +5 to 355. 355.', tool={'k': 'numberline', 'from': 348, 'to': 355, 'step': 1}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. False: 254 + 6 = 260.', tool={'k': 'numberline', 'from': 250, 'to': 262, 'step': 1}),
+        dict(mode='hold_up', card='word', prompt='Show true or false for each sum, one at a time.', steps=[{'prompt': '367 + 5 = 372', 'choices': ['true', 'false'], 'answer': 'true', 'card': 'word'}, {'prompt': '254 + 6 = 250', 'choices': ['true', 'false'], 'answer': 'false', 'card': 'word'}], correct_when='Shows true, then false: True. False: 254 + 6 = 260.', tool={'k': 'numberline', 'from': 250, 'to': 262, 'step': 1}),
     ],
 })

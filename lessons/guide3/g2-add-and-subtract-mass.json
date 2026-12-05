@@ -1,185 +1,25 @@
-{
- "slug": "g2-add-and-subtract-mass",
+{"slug": "g2-add-and-subtract-mass",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we add and subtract masses in kilograms and grams.",
-   "ask": "How many grams are in 1 kg?",
-   "look_for": {
-    "right": "1,000 g",
-    "mistake": "Saying 100 g in 1 kg."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 5 × 3?",
-   "look_for": {
-    "right": "1: 70 · 2: 600 g · 3: 60 · 4: 15",
-    "mistake": "Writing 8 for 5 × 3: adding."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "How many minutes are in 1 hour?",
-   "look_for": {
-    "right": "1: 70 · 2: 600 g · 3: 60 · 4: 15",
-    "mistake": "Writing 100 minutes in 1 hour."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is 100 + 900?",
-   "look_for": {
-    "right": "A: 1,000 · B: 300 · C: 1,000 g",
-    "mistake": "Writing 1,100 or 910 for 100 + 900."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is the difference between 400 and 700?",
-   "look_for": {
-    "right": "A: 1,000 · B: 300 · C: 1,000 g",
-    "mistake": "Adding to get 1,100 for the difference."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Add kilograms with kilograms and grams with grams.",
-   "ask": "What is 1 kg + 2 kg?",
-   "look_for": {
-    "right": "3 kg",
-    "mistake": "Adding grams to kilograms."
-   }
-  },
-  {
-   "n": 7,
-   "say": "I add the kilograms, then I add the grams.",
-   "ask": "What is the total mass?",
-   "look_for": {
-    "right": "3 kg 800 g",
-    "mistake": "Writing 3 kg 8 g or 1,800 g."
-   }
-  },
-  {
-   "n": 8,
-   "say": "The difference is how much heavier one is, so I subtract.",
-   "ask": "What is the difference in mass?",
-   "look_for": {
-    "right": "300 g",
-    "mistake": "Writing 1,100 g: adding."
-   }
-  },
-  {
-   "n": 9,
-   "say": "The juice is the whole mass take away the glass.",
-   "ask": "What is the mass of the juice?",
-   "look_for": {
-    "right": "300 g",
-    "mistake": "Writing 700 g: adding."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Let's add the two masses.",
-   "ask": "What is the total mass?",
-   "look_for": {
-    "right": "750 g",
-    "mistake": "Writing 480: adding 3 to the tens."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Take kilograms from kilograms and grams from grams.",
-   "ask": "What is the difference?",
-   "look_for": {
-    "right": "1 kg 600 g",
-    "mistake": "Adding and writing 3 kg 1,200 g."
-   }
-  },
-  {
-   "n": 12,
-   "say": "1,000 g is the same as 1 kg.",
-   "ask": "Who is correct, Tommy or Rosie?",
-   "look_for": {
-    "right": "Both. 1,000 g = 1 kg, so 5 kg 1,000 g = 6 kg.",
-    "mistake": "Choosing only Rosie."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What mass does Huda carry now?",
-   "look_for": {
-    "right": "1: 800 g · 2: 6 kg 550 g · 3: 3 kg 200 g",
-    "mistake": "Stopping after step 1 in problem 3."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "What is the total mass in problem 1?",
-   "look_for": {
-    "right": "1: 800 g · 2: 6 kg 550 g · 3: 3 kg 200 g",
-    "mistake": "Writing 8 g for 800 g."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is the total mass of the book and the bag?",
-   "look_for": {
-    "right": "1: 3 kg 800 g · 2: 300 g",
-    "mistake": "Writing 3 kg 8 g, or 700 g for the difference."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Add the mass of every bag.",
-   "ask": "What is the total mass?",
-   "look_for": {
-    "right": "7 kg",
-    "mistake": "Writing 6 kg and missing one bag."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Subtract in columns and exchange when you need to.",
-   "ask": "How many grams are left?",
-   "look_for": {
-    "right": "68 g",
-    "mistake": "Writing 132: taking the smaller digit from the bigger."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Take kilograms from kilograms and grams from grams.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "4 kg 700 g",
-    "mistake": "Writing 26 kg: adding."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Total means add.",
-   "ask": "What is the total mass of the flour and sugar?",
-   "look_for": {
-    "right": "4 kg 800 g",
-    "mistake": "Circling 2 kg 400 g: subtracting."
-   }
-  },
-  {
-   "n": 20,
-   "say": "1 kg is 1,000 g, so take 400 from 1,000.",
-   "ask": "Is 1 kg − 400 g = 600 g true or false?",
-   "look_for": {
-    "right": "True. 1 kg = 1,000 g. 1,000 − 400 = 600.",
-    "mistake": "Circling false because 1 − 400 looks impossible."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we add and subtract masses in kilograms and grams.", "ask": "How many grams are in 1 kg?", "look_for": {"right": "1,000 g", "mistake": "Saying 100 g in 1 kg."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 5 × 3?", "look_for": {"right": "1: 70 · 2: 600 g · 3: 60 · 4: 15", "mistake": "Writing 8 for 5 × 3: adding."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many minutes are in 1 hour?", "look_for": {"right": "1: 70 · 2: 600 g · 3: 60 · 4: 15", "mistake": "Writing 100 minutes in 1 hour."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 100 + 900?", "look_for": {"right": "5: 1,000 · 6: 300 · 7: 1,000 g", "mistake": "Writing 1,100 or 910 for 100 + 900."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is the difference between 400 and 700?", "look_for": {"right": "5: 1,000 · 6: 300 · 7: 1,000 g", "mistake": "Adding to get 1,100 for the difference."}},
+  {"n": 6, "say": "Add kilograms with kilograms and grams with grams.", "ask": "What is 1 kg + 2 kg?", "look_for": {"right": "3 kg", "mistake": "Adding grams to kilograms."}},
+  {"n": 7, "say": "I add the kilograms, then I add the grams.", "ask": "What is the total mass?", "look_for": {"right": "3 kg 800 g", "mistake": "Writing 3 kg 8 g or 1,800 g."}},
+  {"n": 8, "say": "The difference is how much heavier one is, so I subtract.", "ask": "What is the difference in mass?", "look_for": {"right": "300 g", "mistake": "Writing 1,100 g: adding."}},
+  {"n": 9, "say": "The juice is the whole mass take away the glass.", "ask": "What is the mass of the juice?", "look_for": {"right": "300 g", "mistake": "Writing 700 g: adding."}},
+  {"n": 10, "say": "Let's add the two masses.", "ask": "What is the total mass?", "look_for": {"right": "750 g", "mistake": "Writing 480: adding 3 to the tens."}},
+  {"n": 11, "say": "Take kilograms from kilograms and grams from grams.", "ask": "What is the difference?", "look_for": {"right": "1 kg 600 g", "mistake": "Adding and writing 3 kg 1,200 g."}},
+  {"n": 12, "say": "Let's add the box and the bag, then check both answers.", "ask": "Who is correct, Tommy or Rosie?", "look_for": {"right": "Both. 1,000 g = 1 kg, so 5 kg 1,000 g = 6 kg.", "mistake": "Choosing only Rosie."}},
+  {"n": 13, "say": "Add 300 g and 500 g.", "ask": "What is 300 g + 500 g?", "look_for": {"right": "800 g", "mistake": "Writing 8 g for 800 g."}},
+  {"n": 14, "say": "Add the mass of every bag.", "ask": "What is the total mass?", "look_for": {"right": "7 kg", "mistake": "Writing 6 kg and missing one bag."}},
+  {"n": 15, "say": "Add the kilograms, then add the grams.", "ask": "What is 1 kg 250 g + 5 kg 300 g?", "look_for": {"right": "6 kg 550 g", "mistake": "Writes 4 kg 50 g: subtracts instead of adding."}},
+  {"n": 16, "say": "Add the two boxes, then take away 500 g.", "ask": "What mass does Huda carry now?", "look_for": {"right": "3 kg 200 g", "mistake": "Writes 3 kg 700 g: adds the boxes but forgets the 500 g."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "What is the total mass in problem 1?", "look_for": {"right": "1: 800 g · 2: 7 kg · 3: 6 kg 550 g · 4: 3 kg 200 g", "mistake": "4: writes 3 kg 700 g: forgets to take away the 500 g."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is the total mass of the book and the bag?", "look_for": {"right": "1: 3 kg 800 g · 2: 300 g", "mistake": "2: writes 700 g: adds 200 g and 500 g instead of subtracting."}},
+  {"n": 19, "say": "Subtract in columns and exchange when you need to.", "ask": "How many grams are left?", "look_for": {"right": "68 g", "mistake": "Writing 132: taking the smaller digit from the bigger."}},
+  {"n": 20, "say": "Take kilograms from kilograms and grams from grams.", "ask": "What is the answer?", "look_for": {"right": "4 kg 700 g", "mistake": "Writes 26 kg 1,220 g: adds instead of subtracting."}},
+  {"n": 21, "say": "Total means add.", "ask": "What is the total mass of the flour and sugar?", "look_for": {"right": "4 kg 800 g", "mistake": "Circles 2 kg 400 g: subtracts, and takes 200 g from 600 g."}},
+  {"n": 22, "say": "Change 1 kg into grams first.", "ask": "Is 1 kg − 400 g = 600 g true or false?", "look_for": {"right": "True. 1 kg = 1,000 g. 1,000 − 400 = 600.", "mistake": "Circling false because 1 − 400 looks impossible."}}
+ ]}

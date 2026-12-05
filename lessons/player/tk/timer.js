@@ -1,60 +1,115 @@
-/* Kit tool: classroom timer. Key as before: { k: 'timer', label } (no other set-up keys; minutes / seconds are optional new keys).
-   Gestures: drag the dial's handle round to set the minutes; tap the dial -> bubble (start / pause, start again, 1 more minute,
-   colour). Header: minutes · seconds (tap to change). The time left is drawn on the dial and in the middle. */
+/* Kit tool: classroom timer. Key as before: { k: 'timer', label } (no other set-up keys needed; minutes / seconds are
+   optional, and left: 2 | "1:30" sets a timer part way: "How much time has passed?").
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap the dial = Start / Pause; drag the dial's handle round to
+   set the minutes; tap "Used ?" on the dial to see the time used. Under the picture: Start / Pause and Minutes − / +
+   (while it runs, − / + take away or add a minute). Behind the gear: Seconds − / + (10 seconds), Back to the start time.
+   The time left is drawn on the dial and in the middle; "Used ?" (the time used) shows on the dial once some time has gone.
+   Show steps: the time it was set to, the time left, then the time used one minute (a wedge of the dial lit) a step. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, W4 = window.AwsajW4; if (!TK || !W1 || !W2 || !W4) return;
-  const { clamp, int, NS, P2S, elC, HELPBTN, size } = TK.util;
-  const W = 600, H = 560, CX = 300, CY = 290, R = 230;
+  const { clamp, int, num, NS, P2S, elC, HELPBTN, size } = TK.util;
+  // the dial's numbers sit on the red time: dark with a white edge, readable on both
+  if (!document.getElementById('tk-css-timer')) {
+    const st = document.createElement('style'); st.id = 'tk-css-timer';
+    st.textContent = `.wyt .tm-num { fill: var(--ink, #1f2937); stroke: #fff; stroke-width: 6px; paint-order: stroke; stroke-linejoin: round; }`;
+    document.head.appendChild(st);
+  }
+  const R = 240, W = 2 * R + 12, H = W, CX = W / 2, CY = H / 2;
   const left = s => s.run ? Math.max(0, Math.ceil((s.endAt - Date.now()) / 1000)) : s.left;
   const mmss = t => Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0');
   const pt = (deg, r) => [CX + r * Math.sin(deg * Math.PI / 180), CY - r * Math.cos(deg * Math.PI / 180)];
+  // "1:30" or 1.5 (minutes) -> seconds
+  const secs = v => { const m = String(v == null ? '' : v).match(/^\s*(\d+):(\d{1,2})\s*$/); if (m) return +m[1] * 60 + +m[2]; const x = num(v, NaN); return Number.isFinite(x) ? Math.round(x * 60) : NaN; };
   const def = {
-    key: 'timer', title: 'Timer', icon: '⏱', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-timer',
+    key: 'timer', title: 'Timer', icon: '⏱', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-timer', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.45, 560),
     init(cfg) {
-      const lm = String(cfg.label || '').match(/(\d+)\s*min/i), m = clamp(int(cfg.minutes, lm ? +lm[1] : 1), 0, 60), sec = clamp(int(cfg.seconds, 0), 0, 59), t = Math.max(1, m * 60 + sec);
-      return { total: t, left: t, run: false, endAt: 0, rev: { m: true, sec: true, left: true } };
+      const lm = String(cfg.label || '').match(/(\d+)\s*min/i), m = clamp(int(cfg.minutes, lm ? +lm[1] : 1), 0, 60), sec = clamp(int(cfg.seconds, 0), 0, 59), t = clamp(m * 60 + sec, 1, 3600);
+      const l = secs(cfg.left);
+      return { total: t, left: Number.isFinite(l) ? clamp(l, 0, t) : t, run: false, endAt: 0, rev: {} };
     },
     fix(ctx) { const s = ctx.s; if (s.run && left(s) <= 0) { s.run = false; s.left = 0; } },
-    read(ctx) { const s = ctx.s; return [{ k: 'm', label: 'Minutes', val: String(Math.floor(s.total / 60)) }, { k: 'sec', label: 'Seconds', val: String(s.total % 60) }, { k: 'left', label: 'Time left', val: mmss(left(s)), big: true }]; },
-    edit: {
-      m: ctx => ({ title: 'Minutes (0 to 60)', value: '', ok: v => def.set(ctx, v * 60 + ctx.s.total % 60, v >= 0 && v <= 60) }),
-      sec: ctx => ({ title: 'Seconds (0 to 59)', value: '', ok: v => def.set(ctx, Math.floor(ctx.s.total / 60) * 60 + v, v >= 0 && v <= 59) }),
+    // the time left is on the dial, the minutes on their stepper, the time used (a "?") on the dial once some has gone
+    read: () => [],
+    used: s => left(s) < s.total,
+    controls(ctx) {
+      const s = ctx.s, m = Math.floor(s.total / 60);
+      return [
+        { t: 'btn', k: 'go', label: s.run ? 'Pause' : left(s) <= 0 ? 'Start again' : 'Start', ic: s.run ? 'pause' : 'play', pri: !s.run, noUndo: true, run: () => this.start(ctx) },
+        { t: 'step', k: 'm', label: 'Minutes', val: m, min: 0, max: 60, inc: () => this.more(ctx, 60), dec: () => this.more(ctx, -60) },
+        { t: 'step', k: 'sec', label: 'Seconds', val: s.total % 60, min: 0, max: 50, opt: true, inc: () => this.more(ctx, 10), dec: () => this.more(ctx, -10) },
+        { t: 'btn', k: 'again', label: 'Back to ' + mmss(s.total), ic: 'reset', opt: true, dis: !s.run && s.left === s.total, why: 'It is at the start time', run: () => { s.run = false; s.left = s.total; } },
+      ];
     },
-    set(ctx, t, good = true) { const s = ctx.s; if (!good || !Number.isInteger(t) || t < 1 || t > 3600) return false; s.total = t; s.left = t; s.run = false; },
-    note(ctx) { const s = ctx.s; return !s.run && left(s) === 0 ? '<span class="w2-big">Time is up!</span>' : s.run ? '<span>Running…</span>' : ''; },
+    // add (or take away) time: the time left moves with it, a running timer keeps running
+    more(ctx, d) {
+      const s = ctx.s, t = s.total + d;
+      if (t < 10 || t > 3600) { ctx.toast(t < 10 ? 'At least 10 seconds' : 'Up to 60 minutes'); return false; }
+      const l = left(s); s.total = t;
+      if (s.run) { s.endAt += d * 1000; if (left(s) <= 0) { s.run = false; s.left = 0; } } else s.left = clamp(l + d, 0, t);
+    },
+    set(ctx, t) { const s = ctx.s; if (!Number.isInteger(t) || t < 1 || t > 3600) return false; s.total = t; s.left = t; s.run = false; },
+    // what the model shows (tools_touch_test): the minutes, the time left, the time used on show
+    shows(ctx) { const s = ctx.s, out = [String(Math.floor(s.total / 60)), mmss(left(s))]; if (s.total % 60) out.push(mmss(s.total)); if (this.used(s) && ctx.shown('used')) out.push(mmss(s.total - left(s))); return out; },
+    // Show steps (Tim, 4 Dec): the time it was set to (its mark lit), the time left (the red part lit), then the time used one
+    // minute a step, each minute's wedge of the dial lit with the time used so far ("1 + 1 = 2 minutes used"; more than 8:
+    // a few minutes a step); the last step gives the time used
+    steps(ctx) {
+      const s = ctx.s, t = left(s); if (t >= s.total) return [];
+      const big = s.total > 600, whole = !(t % 60) && !(s.total % 60), N = x => whole ? String(x / 60) : mmss(x), M = x => whole ? x / 60 + (x === 60 ? ' minute' : ' minutes') : mmss(x);
+      const cuts = this.usedCuts(s, t), k = Math.ceil(cuts.length / 8), out = [];
+      const mk = s.total % (big ? 300 : 60) ? '[data-dial] .w4-face' : `[data-num="${s.total / 60}"]`;
+      out.push({ say: `The timer was set to ${mmss(s.total)}`, run: () => { }, hi: mk });
+      out.push({ say: `It shows ${mmss(t)} left`, run: () => { }, hi: '.w4-sec' });
+      for (let i = 0; i < cuts.length; i += k) {
+        const j = Math.min(cuts.length, i + k), a = cuts[i][0], b = cuts[j - 1][1], last = j === cuts.length, u0 = a - t, u1 = b - t;
+        out.push({ say: `${M(b - a)}. ${u0 ? `${N(u0)} + ${N(b - a)} = ` : ''}${M(u1)} used${last ? `. ${mmss(s.total)} − ${mmss(t)} = ${mmss(s.total - t)}` : ''}`,
+          run: S => { if (last) S.rev.used = true; }, hi: cuts.slice(i, j).map((_, q) => `[data-um="${i + q}"]`) });
+      }
+      return out;
+    },
+    // the time used split at the whole minutes: [from, to] in seconds (from the time left up to the time it was set to)
+    usedCuts(s, t) { const out = []; let a = t; while (a < s.total) { const b = Math.min(s.total, (Math.floor(a / 60) + 1) * 60); out.push([a, b]); a = b; } return out; },
+    note(ctx) { const s = ctx.s; return !s.run && left(s) === 0 ? '<span class="w2-big">Time is up!</span>' : ''; },
     summary: ctx => { const s = ctx.s; return { total: s.total, left: left(s), run: s.run, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
+    ang(s, t) { return Math.min(360, t / 3600 * 360 * (s.total > 600 ? 1 : 6)); },
     draw(ctx) {
-      const { s, v } = ctx, t = left(s), sel = ctx.sel || {}, c = s.col.d || '#e5484d', a = Math.min(360, t / 3600 * 360 * (s.total > 600 ? 1 : 6));
+      const { s, v } = ctx, t = left(s), c = s.col.d || '#e5484d', a = this.ang(s, t);
+      // laid out for the room's shape (Tim, 4 Dec: the picture fills the tool area): a wide room has the time left (and the
+      // time used) in big digits beside the dial, a square or tall room has them on the dial
+      const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, ra = rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 1;
+      const SW = ra > 1.3 ? Math.round(Math.min(H * ra, H * 2) - W) : 0, side = SW >= 160, VW = side ? W + SW : W;
+      const SX = W + SW / 2 - 6, FS = Math.round(Math.min(150, SW / 2.3));
       // the dial: up to 10 minutes (0-10 round the face) or up to 60 minutes; the red sector is the time left
       const big = s.total > 600, max = big ? 60 : 10;
-      let g = `<g data-dial="1"><circle class="w4-face${sel.dial ? ' hi' : ''}" cx="${CX}" cy="${CY}" r="${R}"/>`;
+      let g = `<g data-dial="1"><circle class="w4-face${s.run ? ' hi' : ''}" cx="${CX}" cy="${CY}" r="${R}"/>`;
       if (t > 0) { const [x, y] = pt(a, R - 18), lg = a > 180 ? 1 : 0;
         g += a >= 359.9 ? `<circle cx="${CX}" cy="${CY}" r="${R - 18}" style="fill:${c}" class="w4-sec"/>` : `<path class="w4-sec" d="M${CX} ${CY} L${CX} ${CY - R + 18} A${R - 18} ${R - 18} 0 ${lg} 1 ${x.toFixed(1)} ${y.toFixed(1)} Z" style="fill:${c}"/>`; }
       for (let i = 0; i < max; i++) { const [x1, y1] = pt(i * 360 / max, R - 4), [x2, y2] = pt(i * 360 / max, R - 24); g += `<line class="w4-tk" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`; }
-      for (let i = 0; i < max; i += big ? 5 : 1) { const [x, y] = pt(i * 360 / max, R + 26); g += W4.txt(x, y, String(i), 22, 'w4-lab'); }
-      g += `<circle class="w4-mid" cx="${CX}" cy="${CY}" r="96"/>` + W4.txt(CX, CY + 4, mmss(t), 64, 'w4-t') + '</g>';
+      for (let i = 0; i < max; i += big ? 5 : 1) { const [x, y] = pt(i * 360 / max, R - 62); g += `<g data-num="${i || max}">` + W4.txt(x, y, String(i), 40, 'w4-lab tm-num') + '</g>'; }
+      // the time used, a see-through wedge a minute (Show steps lights them)
+      if (!s.run && t < s.total) this.usedCuts(s, t).forEach(([u0, u1], i) => { const a0 = this.ang(s, u0), a1 = this.ang(s, u1), [x0, y0] = pt(a0, R - 18), [x1, y1] = pt(a1, R - 18);
+        g += `<path data-um="${i}" d="M${CX} ${CY} L${x0.toFixed(1)} ${y0.toFixed(1)} A${R - 18} ${R - 18} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${x1.toFixed(1)} ${y1.toFixed(1)} Z" fill="none" stroke="none" pointer-events="none"/>`; });
+      g += side ? `<circle class="w4-mid" cx="${CX}" cy="${CY}" r="34"/></g>` + W4.txt(SX, this.used(s) ? CY - FS * 0.3 : CY + 4, mmss(t), FS, 'w4-t')
+        : `<circle class="w4-mid" cx="${CX}" cy="${CY}" r="104"/>` + W4.txt(CX, CY + 4, mmss(t), 70, 'w4-t') + '</g>';
+      // the time used: a "?" on the dial (tap to show), once some time has gone
+      if (this.used(s)) { const on = ctx.shown('used');
+        const k = side ? Math.min(1.6, SW / 200) : 1, ux = side ? SX : CX, uy = side ? CY + FS * 0.25 : CY + 106, uw = 180 * k, uh = 50 * k;
+        g += `<g class="w2-q${on ? ' on' : ''}" data-q="used"><rect x="${ux - uw / 2}" y="${uy}" width="${uw}" height="${uh}" rx="${12 * k}"/><text x="${ux}" y="${uy + uh / 2 + 1}" font-size="${Math.round(34 * k)}" text-anchor="middle" dominant-baseline="middle" font-weight="700">Used ${on ? mmss(s.total - t) : '?'}</text></g>`; }
       const [hx, hy] = pt(a, R - 18);
-      g += `<g data-handle="1"><circle class="w4-grip" cx="${hx}" cy="${hy}" r="24"/></g>`;
-      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Timer: ${mmss(t)} left">${g}</svg>`;
-      size(ctx, W, H);
+      g += `<g data-handle="1"><circle class="w4-grip" cx="${hx}" cy="${hy}" r="26"/></g>`;
+      v.box.innerHTML = `<svg viewBox="0 0 ${VW} ${H}" xmlns="${NS}" role="img" aria-label="Timer: ${mmss(t)} left">${g}</svg>`;
+      size(ctx, VW, H);
     },
     start(ctx) { const s = ctx.s; if (s.run) { s.left = left(s); s.run = false; return; } if (left(s) <= 0) s.left = s.total; s.endAt = Date.now() + s.left * 1000; s.run = true; },
-    parts: '[data-dial], [data-handle]',
-    partLabel: (ctx, el) => el.dataset.handle ? 'The handle: drag to set the time' : 'The timer',
+    parts: '[data-dial], [data-handle], [data-q]',
+    partLabel: (ctx, el) => el.dataset.q ? 'The time used' : el.dataset.handle ? 'The handle: drag to set the time' : ctx.s.run ? 'The timer: tap to pause' : 'The timer: tap to start',
     part(ctx, el) { return el.closest && el.closest('.wyt [data-dial]') ? 'd' : null; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { if (id !== 'd') return; if (c) ctx.s.col.d = c; else delete ctx.s.col.d; },
-    dialActs(ctx) {
-      const s = ctx.s; ctx.sel = { dial: true };
-      return { title: 'Timer: ' + mmss(left(s)), acts: [
-        { id: 'go', ic: s.run ? 'minus' : 'next', label: s.run ? 'Pause' : 'Start', hint: s.run ? 'Stop the clock for now' : 'Count down to 0', pri: true, close: true, run: () => this.start(ctx) },
-        { id: 'again', ic: 'reset', label: 'Back to ' + mmss(s.total), hint: 'Start the time again', run: () => { s.run = false; s.left = s.total; } },
-        { id: 'more', ic: 'plus', label: '1 more minute', hint: 'Or drag the handle round', dis: s.total + 60 > 3600, why: 'Up to 60 minutes', run: () => { const l = left(s); s.total += 60; if (s.run) s.endAt += 60000; else s.left = l + 60; } },
-        W2.colAct(() => s.col.d || null, c => this.setCol(ctx, 'd', c), 'Color the time')] };
-    },
-    tap(ctx, el, at) { TK.closePops(); if (el.closest && el.closest('[data-dial], [data-handle]')) { ctx.sel = { dial: true }; ctx.draw(); return ctx.bubble(at, () => this.dialActs(ctx)); } },
+    // a tap acts at once (no pop-up): the time used shows (again: hides); the dial starts or pauses the timer
+    tap(ctx, el) { TK.closePops(); const q = el.closest && el.closest('[data-q]'); if (q) { const on = ctx.shown('used'); return ctx.act(() => { ctx.s.rev.used = !on; if (on) ctx.s.all = false; }); } if (el.closest && el.closest('[data-dial], [data-handle]')) { this.start(ctx); ctx.draw(); } },
     mount(ctx) {
       W1.gestures(ctx, {
         grab: el => el.closest && el.closest('[data-handle]') ? {} : null,
@@ -65,15 +120,16 @@
       const iv = setInterval(() => { if (!ctx.root.isConnected) return clearInterval(iv); const s = ctx.s; if (!s.run) return; if (left(s) <= 0) { s.run = false; s.left = 0; ctx.toast('Time is up!'); } ctx.draw(); }, 500);
     },
     angT(ctx, p) { let a = Math.atan2(p[0] - CX, CY - p[1]) * 180 / Math.PI; if (a < 0) a += 360; const big = ctx.s.total > 600, max = big ? 3600 : 600, t = Math.round(a / 360 * max / (big ? 60 : 30)) * (big ? 60 : 30); return clamp(t || max, 30, max); },
-    handC(ctx, da = 0) { const s = ctx.s, a = Math.min(360, left(s) / 3600 * 360 * (s.total > 600 ? 1 : 6)) + da, [x, y] = pt(a, R - 18); return P2S(ctx, x, y); },
+    handC(ctx, da = 0) { const s = ctx.s, a = this.ang(s, left(s)) + da, [x, y] = pt(a, R - 18); return P2S(ctx, x, y); },
     help: [
       { demo: 'drag', say: 'Drag the handle round to set the time.', show: ctx => ({ pts: [def.handC(ctx), def.handC(ctx, 40), def.handC(ctx, 80)] }) },
-      { demo: 'tap', say: 'Tap the timer, then Start. Tap again to pause.', show: ctx => ({ tap: true, pts: [P2S(ctx, CX, CY)] }) },
-      { demo: 'field', say: 'Tap Minutes at the top to type the time.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="m"]')] }) },
+      { demo: 'tap', say: 'Tap the timer to start it. Tap again to pause.', show: ctx => ({ tap: true, pts: [P2S(ctx, CX, CY)] }) },
+      { demo: 'step', say: 'Use Minutes − and + to set the time, even while it runs.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="m"][data-cd="1"]')] }) },
     ],
     tips: ['The red part is the time left: students see time shrink, even before they read 2:30.',
-      'Set it with the handle (half minutes up to 10 minutes, whole minutes beyond).',
-      'Use 1 more minute instead of stopping when a task runs long.'],
+      'Set it with the handle (half minutes up to 10 minutes, whole minutes beyond) or Minutes − / +.',
+      'Use Minutes + instead of stopping when a task runs long.',
+      'Pause it and ask "How much time has passed?"; tap Used ? to check.'],
     coach: [
       { at: ctx => { const p = def.handC(ctx); return p && { left: p[0] - 30, top: p[1] - 30, right: p[0] + 30, bottom: p[1] + 30, width: 60, height: 60 }; }, say: 'Drag the handle to set the time.', side: 'right' },
       { at: ctx => { const p = P2S(ctx, CX, CY); return { left: p[0] - 50, top: p[1] - 50, right: p[0] + 50, bottom: p[1] + 50, width: 100, height: 100 }; }, say: 'Tap the timer to start it.', side: 'right' },

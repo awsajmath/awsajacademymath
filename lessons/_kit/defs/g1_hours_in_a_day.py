@@ -65,7 +65,7 @@ L = dict(
         dict(stars=1, prompt="Circle noon.", svg=None, work=mc(["12 in the day", "12 at night"]), a="a) 12 in the day"),
         dict(stars=1, prompt="Circle the unit.", svg=None, work=fr("Clap 1 time: " + '<span class="pick">seconds</span> <span class="pick">minutes</span> <span class="pick">hours</span>'),
              a="seconds"),
-        dict(stars=2, prompt="", svg=None, work='<p class="big">12 + 12</p>', calc=True, a="24"),
+        dict(stars=2, prompt="Work it out.", svg=None, work=frs("12 + 12 = {B} hours"), calc=True, a="24"),
         dict(stars=2, prompt="Circle the times you could be asleep.", svg=labeled([clock(2, 0, r=90), clock(10, 30, r=90)], gap=40),
              work=mc(["2 at night", "2 in the day", "half past 10 at night", "half past 10 in the morning"]), a="a) and c)"),
         dict(stars=2, prompt="Circle the unit.", svg=None, work=fr("A school day: " + '<span class="pick">seconds</span> <span class="pick">minutes</span> <span class="pick">hours</span>'),

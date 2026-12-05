@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 1/2 = ___ hundredths?",
    "look_for": {
-    "right": "A: 0.25 · B: 50/100 · C: 4",
+    "right": "5: 0.25 · 6: 50/100 · 7: 4",
     "mistake": "Writes 12/100: copies the digits."
    }
   },
@@ -42,17 +42,17 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 1/2 = ___ hundredths?",
    "look_for": {
-    "right": "A: 0.25 · B: 50/100 · C: 4",
+    "right": "5: 0.25 · 6: 50/100 · 7: 4",
     "mistake": "Writes 12/100: copies the digits."
    }
   },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",
-   "ask": "How do we write 1/4 as a decimal?",
+   "ask": "How do we write 1/2 as a decimal?",
    "look_for": {
-    "right": "Make hundredths: 1/4 = 25/100 = 0.25.",
-    "mistake": "Writes 0.4: copies the denominator."
+    "right": "Make hundredths: 1/2 = 50/100 = 0.5.",
+    "mistake": "Writes 0.2 or 0.12: copies the digits."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "4 times 25 makes 100, so the top is 3 times 25.",
+   "say": "4 times 25 makes 100, so multiply the top by 25 too.",
    "ask": "What is 3/4 as a decimal?",
    "look_for": {
     "right": "75/100 = 0.75",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "5 equal intervals means each one is 1/5, or 0.2.",
+   "say": "The line from 0 to 1 has 5 equal intervals.",
    "ask": "What are the fraction and decimal for the first mark?",
    "look_for": {
     "right": "1/5 and 0.2",
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "0.34 just copies the digits.",
+   "say": "Change 3/4 into hundredths first.",
    "ask": "Which decimal is equal to 3/4?",
    "look_for": {
     "right": "b) 0.75",
-    "mistake": "Picks a) 0.34."
+    "mistake": "Picks a) 0.34: copies the 3 and the 4."
    }
   },
   {
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Kim used the 4 as the decimal.",
+   "say": "Let's make 1/4 into hundredths.",
    "ask": "What is 1/4 as a decimal?",
    "look_for": {
     "right": "1/4 = 25/100 = 0.25. Kim read the denominator as the decimal.",
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "Each interval is 1/5.",
+   "say": "Count the equal intervals from 0 to 1.",
    "ask": "What are the fraction and decimal for the first mark?",
    "look_for": {
     "right": "1/5 = 0.2",

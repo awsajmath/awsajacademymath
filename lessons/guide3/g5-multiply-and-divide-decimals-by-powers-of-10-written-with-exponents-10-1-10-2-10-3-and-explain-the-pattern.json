@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 10 × 10 × 10?",
    "look_for": {
-    "right": "A: 1,000 · B: 390 · C: 0.73",
-    "mistake": "Writing 30."
+    "right": "5: 1,000 · 6: 390 · 7: 0.73",
+    "mistake": "Writes 30: adds 10 + 10 + 10 instead of multiplying."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 7.3 ÷ 10?",
    "look_for": {
-    "right": "A: 1,000 · B: 390 · C: 0.73",
+    "right": "5: 1,000 · 6: 390 · 7: 0.73",
     "mistake": "Writing 73 by multiplying."
    }
   },
@@ -52,7 +52,7 @@
    "ask": "How many places do the digits move for × 10²?",
    "look_for": {
     "right": "2 places to the left.",
-    "mistake": "Adding 2 zeros after the decimal point: 4.600."
+    "mistake": "Says 2 places to the right: mixes up × and ÷."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 4.6 × 10²?",
    "look_for": {
     "right": "4.6 × 100 = 460",
-    "mistake": "Writing 4.600."
+    "mistake": "Writes 4.600: adds zeros after the point instead of moving the digits 2 places."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Each time, the digits move 1 more place to the left.",
+   "say": "Watch how far the digits move each time.",
    "ask": "What is 7.25 × 10³?",
    "look_for": {
     "right": "72.5, 725, 7,250. Each time the exponent goes up by 1, the digits move 1 more place left.",
-    "mistake": "Writing 7.250."
+    "mistake": "Writes 7.250: adds a zero on the end instead of moving the digits 3 places."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Each time, the digits move 1 more place to the right.",
+   "say": "Watch how far the digits move each time.",
    "ask": "What is 450 ÷ 10³?",
    "look_for": {
     "right": "45, 4.5, 0.45. Each time the exponent goes up by 1, the digits move 1 more place right.",
@@ -123,12 +123,30 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "Which is equal to 10³?",
    "look_for": {
-    "right": "1: c) 1,000 (10 × 10 × 10) · 2: 750, 0.091, 20.6 · 3: True. False (149.3 ÷ 10¹ = 14.93). True.",
-    "mistake": "Choosing 30."
+    "right": "c) 1,000 (10 × 10 × 10)",
+    "mistake": "Chooses 30: reads 10³ as 10 × 3, not 10 × 10 × 10."
    }
   },
   {
    "n": 15,
+   "say": "Say the number of places and the way before you write.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "750, 0.091, 20.6",
+    "mistake": "Writing 0.91 for 9.1 ÷ 10²."
+   }
+  },
+  {
+   "n": 16,
+   "say": "In this problem we check if each equation is true.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "True. False (149.3 ÷ 10¹ = 14.93). True.",
+    "mistake": "Calling 149.3 ÷ 10¹ = 1,493 true (moved the wrong way)."
+   }
+  },
+  {
+   "n": 17,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 149.3 ÷ 10¹?",
    "look_for": {
@@ -137,34 +155,52 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 6.3 × 10²?",
    "look_for": {
     "right": "1: 630 · 2: 0.045. 3 places to the right.",
-    "mistake": "Writing 6.300."
-   }
-  },
-  {
-   "n": 17,
-   "say": "10² is 100.",
-   "ask": "What is 3.4 × 10²?",
-   "look_for": {
-    "right": "340",
-    "mistake": "Writing 3.400."
-   }
-  },
-  {
-   "n": 18,
-   "say": "10¹ is 10.",
-   "ask": "What is 68 ÷ 10¹?",
-   "look_for": {
-    "right": "6.8",
-    "mistake": "Writing 680 by multiplying."
+    "mistake": "Writes 6.300: adds zeros after the point instead of moving the digits 2 places."
    }
   },
   {
    "n": 19,
+   "say": "Exponent 2: the digits move 2 places right.",
+   "ask": "What is 380 ÷ 10²?",
+   "look_for": {
+    "right": "3.8",
+    "mistake": "Writing 38: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 20,
+   "say": "In this problem we divide 450 by 10¹, 10² and 10³ and explain.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "45, 4.5, 0.45. Each time the exponent goes up by 1, the digits move 1 more place right.",
+    "mistake": "Writing 0.045 for ÷ 10³."
+   }
+  },
+  {
+   "n": 21,
+   "say": "10² is 100.",
+   "ask": "What is 3.4 × 10²?",
+   "look_for": {
+    "right": "340",
+    "mistake": "Writes 34: moves the digits only 1 place, not 2."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Exponent 1: just 1 place.",
+   "ask": "What is 68 ÷ 10¹?",
+   "look_for": {
+    "right": "6.8",
+    "mistake": "Writing 0.68 (2 places)."
+   }
+  },
+  {
+   "n": 23,
    "say": "Count the places the digits move.",
    "ask": "What exponent turns 2.5 into 2,500?",
    "look_for": {
@@ -173,16 +209,16 @@
    }
   },
   {
-   "n": 20,
+   "n": 24,
    "say": "Work out each one, then order them.",
    "ask": "Which is the smallest?",
    "look_for": {
     "right": "A = 650, B = 65, C = 6.5. Order: C, B, A.",
-    "mistake": "Ordering by the first digit only."
+    "mistake": "Orders B, A, C: judges by the starting numbers, not the answers."
    }
   },
   {
-   "n": 21,
+   "n": 25,
    "say": "10³ is 1,000.",
    "ask": "What is 640 ÷ 10³?",
    "look_for": {

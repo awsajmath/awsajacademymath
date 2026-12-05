@@ -220,8 +220,8 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "prompt": "Point to the long one. Point to the short one.",
-       "form_prompt": "Point to the long one. Point to the short one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the long one. Cross out the short one.",
+       "form_prompt": "Circle the long one. Cross out the short one.",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -229,11 +229,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "“The scarf is long",
-       "answer_full": "“The scarf is long. The clip is short.” Then makes a dough worm long.",
+       "paper_answer": "the long scarf circled, the short scarf crossed out",
+       "answer_full": "long scarf circled, short scarf crossed out",
        "points": 1,
-       "help": "Say: \"Point to the long one. Point to the short one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Point to the long one. Point to the short one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the long one. Cross out the short one.\" Point to the picture. Record what they show. Then, not scored: \"The scarf is long.\" The child makes a dough worm long.",
+       "read_aloud": "Say: \"Circle the long one. Cross out the short one.\" Point to the picture. Record what they show. Then, not scored: \"The scarf is long.\" The child makes a dough worm long.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -639,7 +639,7 @@
         "1"
        ],
        "paper_answer": "the flower",
-       "answer_full": "the flower (bottom right)",
+       "answer_full": "the flower (bottom right): seed, then sprout, next the flower",
        "points": 1,
        "help": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1026,7 +1026,7 @@
         "1"
        ],
        "paper_answer": "the flower",
-       "answer_full": "the flower (bottom right)",
+       "answer_full": "the flower (bottom right): seed, then sprout, next the flower",
        "points": 1,
        "help": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",

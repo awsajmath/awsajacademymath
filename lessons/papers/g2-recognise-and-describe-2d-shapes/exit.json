@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Recognize and describe 2D shapes",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Recognise_and_describe_2D_shapes-exit-1",
+   "n": 1,
+   "prompt": "Name the shape. How do you know?",
+   "kind": "text",
+   "answer_line": "It is a ___ . It has ___ straight sides.",
+   "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Recognize and describe 2D shapes",
+    "url": "lessons/g2-recognise-and-describe-2d-shapes/",
+    "problem": "Exit 1"
+   },
+   "answer": "hexagon, 6",
+   "answer_full": "hexagon, 6",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 138 126\" width=\"138\" height=\"126\"><g transform=\"translate(4.0,4.0)\"><polygon points=\"14.0,14.0 62.0,14.0 62.0,62.0 116.0,62.0 116.0,104.0 14.0,104.0\" fill=\"#cfe0f5\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+   "work": "<p class=\"frame\">It is a <span class=\"box\"></span>. It has <span class=\"box\"></span> straight sides.</p>",
+   "teacher": {
+    "introduce": "In this problem we name an L-shaped hexagon.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Recognise_and_describe_2D_shapes-exit-2",
+   "n": 2,
+   "prompt": "Is this shape a triangle? Circle.",
+   "kind": "text",
+   "answer_line": "Yes No\nA triangle has 3 straight curved sides.",
+   "read_aloud": "Say: \"Is this shape a triangle? Circle.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Recognize and describe 2D shapes",
+    "url": "lessons/g2-recognise-and-describe-2d-shapes/",
+    "problem": "Exit 2"
+   },
+   "answer": "Yes. Straight.",
+   "answer_full": "Yes. Straight.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 171 144\" width=\"171\" height=\"144\"><g transform=\"translate(4.0,4.0)\"><polygon points=\"14.0,14.0 14.0,122.0 149.0,122.0\" fill=\"#cfe0f5\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">A triangle has 3 <span class=\"pick\">straight</span> <span class=\"pick\">curved</span> sides.</p>",
+   "teacher": {
+    "introduce": "In this problem we check a triangle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

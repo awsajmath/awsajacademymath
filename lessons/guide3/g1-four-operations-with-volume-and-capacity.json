@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we add, subtract, multiply and divide volumes in mL and L.", "ask": "What do we do to find the total volume?", "look_for": {"right": "Add the volumes.", "mistake": "Takes away to find the total."}},
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 60 − 30?", "look_for": {"right": "1: 15 · 2: 30 °C · 3: 30 · 4: 20", "mistake": "Box 2: reads the thermometer one mark off."}},
   {"n": 3, "say": "Let's check each box together.", "ask": "What comes after 15 in 5s?", "look_for": {"right": "1: 15 · 2: 30 °C · 3: 30 · 4: 20", "mistake": "Box 1: writes 14 for 8 + 7, counting 8 again."}},
-  {"n": 4, "say": "Show me what you already know about volume.", "ask": "How much water is in the beaker?", "look_for": {"right": "A: 40 mL · B: 85 · C: 15", "mistake": "C: writes 28, taking away 2."}},
-  {"n": 5, "say": "Tick each answer that matches.", "ask": "What is 70 + 15?", "look_for": {"right": "A: 40 mL · B: 85 · C: 15", "mistake": "A: reads the scale one mark off."}},
+  {"n": 4, "say": "Show me what you already know about volume.", "ask": "How much water is in the beaker?", "look_for": {"right": "5: 40 mL · 6: 85 · 7: 15", "mistake": "7: writes 28, taking away 2."}},
+  {"n": 5, "say": "Tick each answer that matches.", "ask": "What is 70 + 15?", "look_for": {"right": "5: 40 mL · 6: 85 · 7: 15", "mistake": "5: reads the scale one mark off."}},
   {"n": 6, "say": "Total means add, and difference means subtract.", "ask": "What is the difference of 40 mL and 25 mL?", "look_for": {"right": "15 mL. 40 − 25 = 15.", "mistake": "Adds and writes 65 mL."}},
   {"n": 7, "say": "Read each scale first.", "ask": "What is 40 + 25?", "look_for": {"right": "65 mL", "mistake": "Writes 15 mL, taking away."}},
   {"n": 8, "say": "How much more means subtract.", "ask": "What is 40 − 25?", "look_for": {"right": "15 mL", "mistake": "Writes 65 mL, adding."}},
@@ -19,8 +19,8 @@
   {"n": 17, "say": "Do one step at a time.", "ask": "What is 70 + 15?", "look_for": {"right": "85 mL; 85 − 50 = 35 mL", "mistake": "Stops at 85 mL and forgets he drinks 50 mL."}},
   {"n": 18, "say": "How much more means subtract.", "ask": "What is 70 − 20?", "look_for": {"right": "50 mL", "mistake": "Writes 90 mL, adding."}},
   {"n": 19, "say": "Each bottle has 2 L, so count in 2s.", "ask": "What is 10 × 2?", "look_for": {"right": "20 L", "mistake": "Writes 12 L, adding 10 and 2."}},
-  {"n": 20, "say": "25 is halfway between 20 and 30.", "ask": "What is 5 × 5?", "look_for": {"right": "25 mL: a line at 25 mL", "mistake": "Draws the line at 20 or 30."}},
+  {"n": 20, "say": "Count in 5s for the 5 spoons, then find that line.", "ask": "What is 5 × 5?", "look_for": {"right": "25 mL: a line at 25 mL", "mistake": "Draws the line at 20 or 30."}},
   {"n": 21, "say": "Check every card.", "ask": "What is 30 − 5?", "look_for": {"right": "4 × 5 L, 10 × 2 L and 15 L + 5 L, not 30 L − 5 L.", "mistake": "Circles 30 L − 5 L too."}},
-  {"n": 22, "say": "Do one step at a time.", "ask": "What is 12 − 7?", "look_for": {"right": "False. 12 − 7 = 5, 5 + 6 = 11 L.", "mistake": "Agrees with Tiny, adding 7 instead of taking it away."}},
+  {"n": 22, "say": "Do one step at a time.", "ask": "What is 12 − 7?", "look_for": {"right": "False. 12 − 7 = 5, 5 + 6 = 11 L.", "mistake": "Agrees with Tiny: adds 7 + 6 and forgets the 12 L."}},
   {"n": 23, "say": "Share equally means divide.", "ask": "What is 30 ÷ 2?", "look_for": {"right": "a) 15 mL (30 ÷ 2)", "mistake": "Circles 60 mL, doubling."}}
  ]}

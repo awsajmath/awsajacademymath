@@ -53,7 +53,7 @@ L = dict(
         dict(prompt="Tiny says: “5³ = 5 × 3 = 15.” Circle True or False. Explain.", work=TF + fr("5³ = {B}"),
              a="False. The small 3 means 3 fives multiplied: 5 × 5 × 5 = 125."),
         dict(prompt="Which is the same as 2³? Circle it.", work=mc(["2 × 3", "2 × 2", "2 × 2 × 2", "3 × 3"]), a="c) 2 × 2 × 2"),
-        dict(prompt="Compare. Write <, > or =.", work=big("3² {B} 2³"), a="> (9 > 8)"),
+        dict(prompt="Compare. Write &lt;, &gt; or =.", work=big("3² {B} 2³"), a="> (9 > 8)"),
     ],
     youdo=[
         dict(stars=1, prompt="Count 1 layer. Then count all 3 layers.", svg=solid(3, s=48), work=frs("1 layer: {B} cubes", "3 layers: {B} cubes"),

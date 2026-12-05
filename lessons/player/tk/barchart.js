@@ -1,9 +1,12 @@
 /* Kit tool: bar graph and picture graph (keys barchart, bargraph, pictogram, picturegraph). Set-up keys as before:
    { cats (or categories, labels), vals (or values; "?" = a bar to find), vals2 (or values2: double bars), series: [2 names],
    step, max, axis (the y-axis title), xlabel, title, showValues, mode: 'picture', key (each picture =), unit, icon, hideKey,
-   answers: [values of the ? bars in order] }. Gestures: drag a bar's top (a picture row's end) to its number; tap 2 bars ->
-   compare (the difference in the header); tap a ? bar to show it; tap a bar -> bubble (compare, show its number, colour);
-   tap the graph -> bubble (show all numbers, all to 0, bars / pictures). Header: total · difference · scale step · key. */
+   answers: [values of the ? bars in order] }.
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Drag a bar's top (a picture row's end) to its number; tap a
+   ? bar to show it; tap a bar to pick it (its − / + under the picture; tap 2 bars to compare: "How many more?" a ?); tap
+   the key's ? to show it; tap the graph to stop comparing. Under the picture: the picked bar − / +, Bars | Pictures.
+   Behind the gear: Show the numbers, Scale step − / + (bars), Each picture − / + (pictures), All to 0, Stop comparing.
+   Readings: Total and How many more? (a ? until shown). Show steps: read the scale, each ? bar, then the total. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, W4 = window.AwsajW4; if (!TK || !W1 || !W2 || !W4) return;
@@ -37,7 +40,7 @@
       const key = (ctx && ctx.key) || cfg.k;
       let cats = W4.list(st.cats || ['A', 'B', 'C', 'D']).slice(0, 10).map(String); if (!cats.length) cats = ['A', 'B', 'C'];
       const n = cats.length, arr = v => Array.from({ length: n }, (_, i) => numOrQ(W4.list(v)[i]));
-      const A = arr(st.vals), B = st.vals2 != null && W4.list(st.vals2).length ? arr(st.vals2) : null;
+      const A = arr(st.vals != null ? st.vals : (st.cats ? [] : [3, 5, 2, 4])), B = st.vals2 != null && W4.list(st.vals2).length ? arr(st.vals2) : null;
       const al = Array.isArray(st.answers) ? st.answers : []; let k = 0;
       const ans = A.map(v => v === '?' ? num(al[k++], NaN) : null), ans2 = B ? B.map(v => v === '?' ? num(al[k++], NaN) : null) : null;
       const s = { cats, A, B, ans, ans2, series: W4.list(st.series).map(String), title: st.title ? String(st.title) : '', axis: st.axis ? String(st.axis) : '', xlabel: st.xlabel ? String(st.xlabel) : '',
@@ -52,19 +55,85 @@
       return s;
     },
     fix(ctx) { const s = ctx.s; s.sel = s.sel || []; s.lab = s.lab || {}; },
+    // readings: the total and (2 bars picked) the difference, each a "?" to show; the scale and the key are on the picture
     read(ctx) {
-      const s = ctx.s, f = [{ k: 'tot', label: 'Total', val: String(total(s)) }];
-      if (s.sel.length === 2) { const [p, q] = s.sel, a = val(s, p[0], p[1]), b = val(s, q[0], q[1]); f.push({ k: 'diff', label: 'How many more?', val: fin(a) && fin(b) ? String(Math.abs(a - b)) : '?', big: true }); }
-      if (s.mode === 'bar') f.push({ k: 'step', label: 'Scale step', val: String(s.step), small: true });
-      else f.push({ k: 'key', label: 'Each picture', val: s.key + (s.unit ? ' ' + s.unit : ''), small: !s.hideKey });
+      const s = ctx.s, f = [{ k: 'tot', label: 'Total', val: String(+total(s).toFixed(3)) }];
+      if (s.sel.length === 2) { const [p, q] = s.sel, a = val(s, p[0], p[1]), b = val(s, q[0], q[1]); f.push({ k: 'diff', label: 'How many more?', val: fin(a) && fin(b) ? String(+Math.abs(a - b).toFixed(3)) : '?', big: true }); }
       return f;
     },
-    edit: {
-      step: ctx => ({ title: 'Scale goes up in', value: String(ctx.s.step), choice: [1, 2, 5, 10, 20, 25, 50, 100].map(x => [String(x), String(x)]), ok: v => { const s = ctx.s; s.step = +v; s.max = Math.max(s.step * 2, Math.ceil(s.max / s.step) * s.step); if (s.max / s.step > 20) { ctx.toast('Too many lines for that scale'); return false; } } }),
-      key: ctx => ({ title: 'Each picture is worth', value: String(ctx.s.key), choice: [1, 2, 4, 5, 10].map(x => [String(x), String(x)]), ok: v => { ctx.s.key = +v; } }),
+    // the bar the − / + change: the last one tapped, else the first bar that is not a "?"
+    target(ctx) {
+      const s = ctx.s, l = s.sel[s.sel.length - 1];
+      if (l && !isQb(s, l[0], l[1]) && (!l[0] || dual(s)) && l[1] < s.cats.length) return l;
+      const i = s.A.findIndex(x => x !== '?'); if (i >= 0) return [0, i];
+      const j = dual(s) ? s.B.findIndex(x => x !== '?') : -1; return j >= 0 ? [1, j] : null;
     },
-    extras(ctx) { return `<div class="wy-seg" role="group" aria-label="Show as">` + [['bar', 'Bars'], ['pic', 'Pictures']].map(([m, l]) => `<button type="button" data-mode="${m}" aria-pressed="${ctx.s.mode === m}" title="${l}" aria-label="Show as ${l}">${l}</button>`).join('') + '</div>'; },
-    headClick(ctx, b) { if (b.dataset.mode) ctx.act(() => { if (ctx.s.mode === b.dataset.mode) return false; ctx.s.mode = b.dataset.mode; ctx.s.sel = []; }); },
+    controls(ctx) {
+      const s = ctx.s, T = this.target(ctx), pic = s.mode === 'pic', u = pic ? picUnit(s) : snapB(s);
+      const KEYS = [1, 2, 4, 5, 10, 20, 50, 100], STEPS = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000];
+      const out = [];
+      if (T) {
+        const [k, i] = T, a = k ? s.B : s.A, v = fin(val(s, k, i)) ? val(s, k, i) : 0;
+        out.push({ t: 'step', k: 'bar', label: bname(s, k, i), val: v, min: 0, max: s.max,
+          inc: () => { if (v + u > s.max + 1e-9) { ctx.toast('The scale goes up to ' + s.max); return false; } a[i] = +(v + u).toFixed(3); s.sel = s.sel.filter(q => q[0] !== k || q[1] !== i).concat([[k, i]]).slice(-2); s.rev.tot = false; s.rev.diff = false; },
+          dec: () => { if (v - u < -1e-9) return false; a[i] = +Math.max(0, v - u).toFixed(3); s.sel = s.sel.filter(q => q[0] !== k || q[1] !== i).concat([[k, i]]).slice(-2); s.rev.tot = false; s.rev.diff = false; } });
+      }
+      if (!dual(s)) out.push({ t: 'seg', k: 'mode', label: 'Show as', val: s.mode, opts: [['bar', 'Bars'], ['pic', 'Pictures']], pick: m => { if (s.mode === m) return false; s.mode = m; s.sel = []; } });
+      out.push({ t: 'btn', k: 'nums', label: s.showV ? 'Hide the numbers' : 'Show the numbers', ic: s.showV ? 'eyeoff' : 'eye', opt: true, on: s.showV, run: () => { s.showV = !s.showV; } });
+      if (!pic) out.push({ t: 'step', k: 'step', label: 'Scale step', val: s.step, min: 0, max: 1e5, opt: true,
+        inc: () => { const n = STEPS.find(x => x > s.step); if (!n) return false; s.step = n; s.max = Math.max(n * 2, Math.ceil(s.max / n) * n); },
+        dec: () => { const n = STEPS.filter(x => x < s.step).pop(); if (!n || Math.ceil(s.max / n) > 20) { ctx.toast('Too many lines for that scale'); return false; } s.step = n; s.max = Math.max(n * 2, Math.ceil(s.max / n) * n); } });
+      else out.push({ t: 'step', k: 'key', label: 'Each picture is worth', val: s.key, min: 1, max: 100, opt: true,
+        inc: () => { const n = KEYS.find(x => x > s.key); if (!n) return false; s.key = n; },
+        dec: () => { const n = KEYS.filter(x => x < s.key).pop(); if (!n) return false; s.key = n; } });
+      out.push({ t: 'btn', k: 'zero', label: 'All to 0', ic: 'reset', opt: true, run: () => { s.A = s.A.map(x => x === '?' ? x : 0); if (s.B) s.B = s.B.map(x => x === '?' ? x : 0); s.sel = []; s.rev.tot = false; } });
+      out.push({ t: 'btn', k: 'stop', label: 'Stop comparing', ic: 'close', opt: true, dis: !s.sel.length, why: 'No bars are picked', run: () => { s.sel = []; } });
+      return out;
+    },
+    // what the model shows (tools_touch_test): the scale (or the key once shown), the names, the bars that are not a "?",
+    // the total and the difference once shown
+    shows(ctx) {
+      const s = ctx.s, out = s.cats.concat(s.series.slice(0, dual(s) ? 2 : 0));
+      if (s.title) out.push(s.title); if (s.axis) out.push(s.axis); if (s.xlabel) out.push(s.xlabel);
+      if (s.mode === 'bar') for (let v = 0; v <= s.max + 1e-9; v += s.step) out.push(String(+v.toFixed(2)));
+      else if (ctx.shown('key')) out.push(String(s.key));
+      s.cats.forEach((_, i) => (dual(s) ? [0, 1] : [0]).forEach(k => { const v = val(s, k, i); if (fin(v) && !this.hidden(ctx, k, i)) out.push(String(v)); }));
+      this.read(ctx).forEach(r => { if (ctx.shown(r.k)) out.push(r.val); });
+      return out;
+    },
+    // a bar whose value is the problem's answer (not a number it gives) becomes a "?" bar (answers keeps their order)
+    hideAnswer(cfg, A) {
+      const kA = cfg.vals != null ? 'vals' : cfg.values != null ? 'values' : null, kB = cfg.vals2 != null ? 'vals2' : cfg.values2 != null ? 'values2' : null;
+      if (!kA) return cfg;
+      const al = Array.isArray(cfg.answers) ? cfg.answers.slice() : [], ans = []; let j = 0, hit = false;
+      const walk = list => W4.list(list).map(v => { if (W4.isQ(v)) { ans.push(al[j++]); return v; } const n = num(v, NaN); if (fin(n) && A.hit(n)) { hit = true; ans.push(n); return '?'; } return v; });
+      const a2 = walk(cfg[kA]), b2 = kB ? walk(cfg[kB]) : null;
+      if (!hit) return cfg;
+      cfg[kA] = a2; if (kB) cfg[kB] = b2; cfg.answers = ans; return cfg;
+    },
+    // Show steps: read the scale, then each "?" bar (or the two picked bars), then the total
+    // Show steps (Tim, 4 Dec): one bar (or picture row) a step, lit, with its value and the running total (the scale or
+    // the key read with the first); a ? bar shows its value on its step; then the difference of 2 picked bars
+    steps(ctx) {
+      const s = ctx.s, out = [], pic = s.mode === 'pic', ser = dual(s) ? [0, 1] : [0];
+      const bar = (k, i) => [`[data-b="${k}_${i}"] .w4-bar`, `[data-b="${k}_${i}"] .w4-qbar`, `[data-b="${k}_${i}"] .w4-prow`];
+      const lead = pic ? `Each picture is ${s.key}${s.unit ? ' ' + s.unit : ''}. ` : `Each line on the scale is ${s.step}. `;
+      const its = []; s.cats.forEach((_, i) => ser.forEach(k => { if (fin(val(s, k, i))) its.push([k, i]); }));
+      const g = Math.max(1, Math.ceil(its.length / 8)), nice = v => +v.toFixed(3);
+      let run = 0;
+      for (let j = 0; j < its.length; j += g) {
+        const grp = its.slice(j, j + g), add = grp.reduce((t, [k, i]) => t + val(s, k, i), 0), was = run; run = nice(run + add);
+        const one = grp.map(([k, i]) => `${bname(s, k, i)}: ${val(s, k, i)}`).join(', ');
+        out.push({ say: (j ? '' : lead) + `${one}. ` + (j ? `${nice(was)} + ${nice(add)} = ${run}.` : `So far: ${run}.`),
+          run: S => { S.rev.key = true; grp.forEach(([k, i]) => { if (isQb(s, k, i)) S.rev[`v${k}_${i}`] = true; }); }, hi: grp.map(([k, i]) => bar(k, i)).flat() });
+      }
+      if (s.sel.length === 2) {
+        const [p, q] = s.sel, a = val(s, p[0], p[1]), b = val(s, q[0], q[1]);
+        if (fin(a) && fin(b)) out.push({ say: `${Math.max(a, b)} − ${Math.min(a, b)} = ${nice(Math.abs(a - b))}.`, run: S => { S.rev.diff = true; }, hi: bar(...p).concat(bar(...q)) });
+      }
+      if (out.length) { const L = out[out.length - 1], r0 = L.run; out[out.length - 1] = Object.assign({}, L, { say: L.say + (s.sel.length === 2 ? '' : ` The total is ${nice(total(s))}.`), run: S => { r0(S); S.rev.tot = true; } }); }
+      return out;
+    },
     note(ctx) {
       const s = ctx.s;
       if (s.sel.length === 2) { const [p, q] = s.sel, a = val(s, p[0], p[1]), b = val(s, q[0], q[1]), big = a >= b ? [p, a, q, b] : [q, b, p, a]; return `<span>${esc(bname(s, big[0][0], big[0][1]))} <b>${big[1]}</b>, ${esc(bname(s, big[2][0], big[2][1]))} <b>${big[3]}</b>: how many more?</span>`; }
@@ -148,26 +217,14 @@
     part(ctx, el) { const b = el.closest && el.closest('.wyt [data-b]'); return b ? 'b' + b.dataset.b : null; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { const m = id.match(/^b([01])_(\d+)$/); if (!m || +m[2] >= ctx.s.cats.length || (+m[1] && !dual(ctx.s))) return; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
-    barActs(ctx, k, i) {
-      const s = ctx.s, id = k + '_' + i, v = val(s, k, i), on = s.sel.some(q => q[0] === k && q[1] === i), q = isQb(s, k, i); ctx.sel = { b: id };
-      return { title: bname(s, k, i) + (this.labOn(ctx, k, i) && fin(v) ? ': ' + v : ''), acts: [
-        { id: 'cmp', ic: 'split', label: on ? 'Stop comparing' : s.sel.length === 1 ? 'Compare with this' : 'Compare', hint: s.sel.length === 1 && !on ? 'The difference shows at the top' : 'Then tap another ' + (s.mode === 'pic' ? 'row' : 'bar'), pri: true, close: true, run: () => this.pick(ctx, k, i) },
-        q ? { id: 'hide', ic: 'eyeoff', label: 'Hide it', hint: 'It shows ? again', run: () => { s.rev[`v${id}`] = false; s.all = false; } }
-          : { id: 'num', ic: s.lab[id] ? 'eyeoff' : 'eye', label: s.lab[id] ? 'Hide its number' : 'Show its number', hint: 'Or drag its top to read the scale', run: () => { if (s.lab[id]) delete s.lab[id]; else s.lab[id] = 1; } },
-        W2.colAct(() => s.col['b' + id] || null, c => this.setCol(ctx, 'b' + id, c), 'Color this ' + (s.mode === 'pic' ? 'row' : 'bar'))] };
-    },
-    graphActs(ctx) {
-      const s = ctx.s; ctx.sel = { bg: true };
-      return { title: s.mode === 'pic' ? 'The picture graph' : 'The bar graph', acts: [
-        { id: 'nums', ic: s.showV ? 'eyeoff' : 'eye', label: s.showV ? 'Hide the numbers' : 'Show the numbers', hint: 'A number on every ' + (s.mode === 'pic' ? 'row' : 'bar'), pri: true, run: () => { s.showV = !s.showV; } },
-        { id: 'zero', ic: 'reset', label: 'All to 0', hint: 'Then drag each one to its number', run: () => { s.A = s.A.map(x => x === '?' ? x : 0); if (s.B) s.B = s.B.map(x => x === '?' ? x : 0); s.sel = []; s.rev.tot = false; } },
-        { id: 'mode', ic: 'split', label: s.mode === 'pic' ? 'Show as bars' : 'Show as pictures', hint: 'Or tap Bars / Pictures at the top', dis: dual(s) && s.mode === 'bar', why: 'Double bars stay a bar graph', run: () => { s.mode = s.mode === 'pic' ? 'bar' : 'pic'; s.sel = []; } }] };
-    },
-    tap(ctx, el, at) {
+    // a tap acts at once (no pop-up): a ? bar shows; a bar is picked (its − / + under the picture; 2 picked = compare);
+    // the key's ? shows; the graph stops comparing
+    tap(ctx, el) {
       TK.closePops(); const s = ctx.s;
-      const b = el.closest && el.closest('[data-b]'), bg = el.closest && el.closest('[data-bg], [data-keybox]');
-      if (b) { const k = +b.dataset.b[0], i = +b.dataset.b.slice(2); if (this.hidden(ctx, k, i)) return ctx.act(() => { s.rev[`v${k}_${i}`] = true; }); ctx.sel = { b: k + '_' + i }; ctx.draw(); return ctx.bubble(at, () => this.barActs(ctx, k, i)); }
-      if (bg) { if (el.closest('[data-keybox]') && !ctx.shown('key')) return ctx.act(() => { s.rev.key = true; }); ctx.sel = { bg: true }; ctx.draw(); return ctx.bubble(at, () => this.graphActs(ctx)); }
+      const b = el.closest && el.closest('[data-b]'), kb = el.closest && el.closest('[data-keybox]'), bg = el.closest && el.closest('[data-bg]');
+      if (b) { const k = +b.dataset.b[0], i = +b.dataset.b.slice(2); if (this.hidden(ctx, k, i)) return ctx.act(() => { s.rev[`v${k}_${i}`] = true; }); return ctx.act(() => this.pick(ctx, k, i)); }
+      if (kb) { if (!ctx.shown('key')) return ctx.act(() => { s.rev.key = true; }); return; }
+      if (bg && s.sel.length) return ctx.act(() => { s.sel = []; });
     },
     mount(ctx) {
       W1.gestures(ctx, {
@@ -186,17 +243,18 @@
     firstBar: s => Math.max(0, s.A.findIndex(x => x !== '?')),
     help: [
       { demo: 'drag', say: 'Drag the top of a bar to its number.', show: ctx => { const s = ctx.s, i = def.firstBar(s), v = fin(val(s, 0, i)) ? val(s, 0, i) : 0; return { pts: [def.barC(ctx, 0, i, v), def.barC(ctx, 0, i, Math.min(s.max, v + (s.mode === 'pic' ? 2 * s.key : 2 * s.step)))] }; } },
-      { demo: 'tap', say: 'Tap two bars to compare them. The difference shows at the top.', show: ctx => ({ tap: true, pts: [def.barC(ctx, 0, def.firstBar(ctx.s), (fin(val(ctx.s, 0, def.firstBar(ctx.s))) ? val(ctx.s, 0, def.firstBar(ctx.s)) : 0) / 2)] }) },
-      { demo: 'tap', say: 'Tap a ? bar to show it. Tap the graph to show every number.', show: ctx => ({ tap: true, pts: [ctx.s.mode === 'pic' ? P2S(ctx, PW(ctx.s) - 40, 30) : P2S(ctx, X1 - 20, Y0(ctx.s) + 10)] }) },
+      { demo: 'tap', say: 'Tap a bar to pick it. Its − and + are under the graph.', show: ctx => ({ tap: true, pts: [def.barC(ctx, 0, def.firstBar(ctx.s), (fin(val(ctx.s, 0, def.firstBar(ctx.s))) ? val(ctx.s, 0, def.firstBar(ctx.s)) : 0) / 2)] }) },
+      { demo: 'tap', say: 'Tap two bars to compare them. Tap the ? to see how many more.', show: ctx => ({ tap: true, pts: [def.barC(ctx, 0, Math.min(def.firstBar(ctx.s) + 1, ctx.s.cats.length - 1), 0)] }) },
       { demo: 'field', say: 'Work out the total. Tap the ? to check.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="tot"]')] }) },
     ],
     tips: ['Read the scale first: "What does each line stand for?" Half-way marks help between the lines.',
       'Tap 2 bars to compare: "How many more?" stays ? until students answer.',
-      'All to 0 (tap the graph), then students drag each bar to its number from the data.',
+      'All to 0 (behind the gear), then students drag each bar to its number from the data.',
       'Pictures shows the same data as a picture graph; each picture is worth the key.'],
     coach: [
       { at: ctx => { const p = def.barC(ctx, 0, def.firstBar(ctx.s)); return p && { left: p[0] - 34, top: p[1] - 24, right: p[0] + 34, bottom: p[1] + 24, width: 68, height: 48 }; }, say: 'Drag the top of a bar to its number.', side: 'right' },
       { at: ctx => { const p = def.barC(ctx, 0, def.firstBar(ctx.s), 0); return p && { left: p[0] - 34, top: p[1] - 80, right: p[0] + 34, bottom: p[1] - 10, width: 68, height: 70 }; }, say: 'Tap two bars to compare them.', side: 'right' },
+      { at: ctx => TK.util.elR(ctx, '[data-ck="bar"]'), say: 'Use − and + to change the picked bar.', side: 'above' },
       HELPBTN],
     val, total,
   };

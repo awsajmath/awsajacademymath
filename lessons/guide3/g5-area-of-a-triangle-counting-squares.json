@@ -16,7 +16,7 @@
    "ask": "What is 3,650 to the nearest thousand?",
    "look_for": {
     "right": "1: 72 · 2: 18 · 3: 4,000 · 4: 312",
-    "mistake": "Writing 3,000."
+    "mistake": "Writes 3,000: does not see that 650 is more than half of 1,000."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many squares are in the rectangle?",
    "look_for": {
-    "right": "A: 12 · B: 1 · C: 8",
+    "right": "5: 12 · 6: 1 · 7: 8",
     "mistake": "Counting the lines, not the squares."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is half of 16?",
    "look_for": {
-    "right": "A: 12 · B: 1 · C: 8",
-    "mistake": "Writing 32."
+    "right": "5: 12 · 6: 1 · 7: 8",
+    "mistake": "Writes 32 for 7: doubles 16 instead of halving it."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count 1 full and 2 half squares.",
+   "say": "Count the full squares, then the half squares.",
    "ask": "What is the area?",
    "look_for": {
     "right": "1 full and 2 half squares. 1 + 1 = 2 square cm.",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3: counts the 2 half squares as 2 whole squares."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "The triangle is half of a 6 by 5 rectangle.",
+   "say": "Draw a rectangle around the triangle to help you check.",
    "ask": "Is Eva right?",
    "look_for": {
     "right": "Yes. The triangle is half of a 6 by 5 rectangle (30): about 15 square cm.",
@@ -147,29 +147,29 @@
   },
   {
    "n": 17,
-   "say": "Count 2 full and 4 half squares.",
+   "say": "Count the full squares, then the half squares.",
    "ask": "What is the area?",
    "look_for": {
     "right": "2 full and 4 half squares. 4 square cm.",
-    "mistake": "Writing 6."
+    "mistake": "Writes 6: counts the 4 half squares as 4 whole squares."
    }
   },
   {
    "n": 18,
-   "say": "4 half squares make 2 full squares.",
-   "ask": "What is 3 + 2?",
+   "say": "Change the half squares into full squares first.",
+   "ask": "How many full squares do 4 half squares make?",
    "look_for": {
     "right": "3 + 2 = 5 square cm",
-    "mistake": "Writing 7."
+    "mistake": "Writes 7: counts the 4 half squares as 4 whole squares."
    }
   },
   {
    "n": 19,
-   "say": "Count 12 full and 8 half squares.",
+   "say": "Count the full squares row by row, then the half squares.",
    "ask": "What is the area?",
    "look_for": {
     "right": "12 full and 8 half squares. 16 square cm.",
-    "mistake": "Writing 20."
+    "mistake": "Writes 20: counts the 8 half squares as 8 whole squares."
    }
   },
   {
@@ -183,25 +183,25 @@
   },
   {
    "n": 21,
-   "say": "Some squares are not cut in half.",
+   "say": "Look at how the sides cut the squares.",
    "ask": "About how big is the area?",
    "look_for": {
     "right": "About 15 square cm. Some squares are cut into parts that are not halves.",
-    "mistake": "Saying it is exact."
+    "mistake": "Says the area is exact: counts every cut part as a half square."
    }
   },
   {
    "n": 22,
-   "say": "Count 6 full and 6 half squares.",
+   "say": "Count the full squares, then the half squares.",
    "ask": "What is the area?",
    "look_for": {
     "right": "6 full and 6 half squares. 9 square cm.",
-    "mistake": "Writing 12."
+    "mistake": "Writes 12: counts the 6 half squares as 6 whole squares."
    }
   },
   {
    "n": 23,
-   "say": "The triangle is half of a 6 by 5 rectangle.",
+   "say": "Draw a rectangle around the triangle to help you check.",
    "ask": "Is Eva right?",
    "look_for": {
     "right": "Yes. The triangle is half of a 6 by 5 rectangle (30): about 15 square cm.",

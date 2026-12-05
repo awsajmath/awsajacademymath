@@ -357,6 +357,9 @@ import re as _re
 
 def clock(h, m, r=62, label=False):
     """A plain analog clock face showing h:m (12 numbers, minute ticks, short hour hand, long minute hand)."""
+    if not label:                                         # the one shared clock (Tim, 4 Dec)
+        from clock import clock_svg
+        return (clock_svg(h, m, size=max(200, 2 * r + 16)).replace('px" height=', '" height=', 1).replace('px" role=', '" role=', 1))
     c = r + 6
     b = f'<circle cx="{c}" cy="{c}" r="{r}" fill="white" stroke="#222" stroke-width="3"/>'
     for i in range(60):

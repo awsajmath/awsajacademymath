@@ -16,7 +16,7 @@
    "ask": "How many meters are in 2 km?",
    "look_for": {
     "right": "1: 56 · 2: 2,000 · 3: < · 4: 36",
-    "mistake": "Writing 200 m."
+    "mistake": "Writes 200 for 2: uses 100 m in a km, not 1,000."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 8 × 4?",
    "look_for": {
-    "right": "A: 20 · B: 32 · C: approximately equal to",
-    "mistake": "Writing 24 or 36."
+    "right": "5: 20 · 6: 32 · 7: approximately equal to",
+    "mistake": "Writes 12: adds 8 + 4 instead of multiplying."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What does ≈ mean?",
    "look_for": {
-    "right": "A: 20 · B: 32 · C: approximately equal to",
-    "mistake": "Saying exactly equal."
+    "right": "5: 20 · 6: 32 · 7: approximately equal to",
+    "mistake": "Says exactly equal to for 7: mixes up ≈ with =."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Never add to convert.",
+   "say": "Look at what Huda did to both numbers.",
    "ask": "Is Huda right?",
    "look_for": {
     "right": "False: she added 5; double both: 16 km",
-    "mistake": "Agreeing with 13 km."
+    "mistake": "Agrees with 13 km: thinks adding 5 to both numbers keeps them equal."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 5 miles in km?",
    "look_for": {
     "right": "1: 8 · 2: 400 · 3: 56 km (15 miles ≈ 24 km; 24 + 32 = 56)",
-    "mistake": "Writing 5 km."
+    "mistake": "Writes 5 for 1: thinks 1 mile is the same as 1 km."
    }
   },
   {
@@ -151,16 +151,16 @@
    "ask": "What is 20 miles in km?",
    "look_for": {
     "right": "32",
-    "mistake": "Writing 28."
+    "mistake": "Writes 28: adds 4 to 24 instead of 8 for the next 5 miles."
    }
   },
   {
    "n": 18,
-   "say": "A mile is longer than a km.",
+   "say": "Think about the bars: 5 miles is about 8 km.",
    "ask": "Which sentence is true?",
    "look_for": {
     "right": "b) 1 mile is longer than 1 km.",
-    "mistake": "Choosing a)."
+    "mistake": "Chooses a): sees 8 km for 5 miles and thinks the bigger number means longer."
    }
   },
   {

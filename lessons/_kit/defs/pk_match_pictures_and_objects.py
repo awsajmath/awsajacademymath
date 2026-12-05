@@ -43,7 +43,8 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Circle the one that is the same.{V(find_side("spoon", ["mug", "spoon", "key"]))}', a="the spoon (middle)", slide="Circle the one that is the same."),
-        dict(q=f'What is this? Say: “I can see a ___.”{V(one("pear", 150))}', a="“I can see a pear.”", slide="What is this? Say: “I can see a ___.”"),
+        # picture fixes (4 Dec): a paper task to circle (it was oral: nothing to mark); the naming stays in the teacher note
+        dict(q=f'Circle the pear.{V(choose(["apple", "pear", "banana"], s=110, write=False))}', a="the pear (middle). Then say: “I can see a pear.”", slide="Circle the pear."),
     ],
     intro=dict(
         vocab=[("match", "goes with the one that is the same"), ("picture", "a drawing or photo of a thing"), ("same", "alike, looks the same")],
@@ -104,7 +105,7 @@ L["guide"] = {
 <h4>Key model</h4><p>A real object on the mat above a row of picture cards: hold the object next to each card, “Same?”</p>
 <h4>Avoid</h4><p>Counting and number words. Sorting into groups.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes: match objects (last week) and colors (before school). Read each prompt aloud. Children point first, then circle.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Find one the same: a spoon.</li><li>Name a pear: “I can see a pear.”</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Find one the same: a spoon.</li><li>Circle the pear, then name it: “I can see a pear.”</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot match object to object, pair real objects (two spoons) before using cards.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>match</b> = goes with the one that is the same</li><li><b>picture</b> = a drawing or photo of a thing</li><li><b>same</b> = alike</li></ul>
 <h4>Teacher words</h4><ul><li>“Which object matches the picture?”</li><li>“How do you know?”</li><li>“Why is the picture different from the object?”</li></ul>
@@ -129,7 +130,7 @@ for p, g in zip(L["prereq"], [
         point="Match object to object (last lesson): the same shape and the same color.", say="“Find one the same as this. How do you know?”", ell="Frame: “The spoon matches the spoon.”",
         tier2="Use 2 real spoons and a cup.", watch="Touching the key (also metal). Response: “Same shape? Look again.”",
         stuck="Gate: pair real objects (two spoons) before using cards."),
-    _gd(intro="Look. What is this?", steps=["Look at the picture.", "Say: “I can see a pear.”"],
+    _gd(intro="Look. Which one is the pear?", steps=["Look at the 3 fruits.", "Circle the pear.", "Say: “I can see a pear.”"],
         point="Name the object first. The name helps us find its picture.", say="“What is this?”", ell="Frame: “I can see a ___.”", tier2="Show a real pear to touch.",
         watch="Calling it an apple. Response: “It is a pear. Say: pear.”"),
 ]): p["guide"] = g
@@ -315,7 +316,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='point', prompt='Point to the one that is the same.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the spoon (middle)', tool={'k': 'objects', 'label': 'Picture counters: find the match', 'items': [{'kind': 'cup', 'n': 1, 'color': 'blue'}, {'kind': 'spoon', 'n': 2, 'color': 'green'}, {'kind': 'cube', 'n': 1, 'color': 'yellow'}]}),
-        dict(mode='say', prompt='Tell me your answer.', frame='I can see a ___.', correct_when='Says it (or points while the adult says it): “I can see a pear.”', tool={'k': 'objects', 'label': 'Picture counters: name it', 'items': [{'kind': 'apple', 'n': 1, 'color': 'green'}]}),
+        dict(mode='point', prompt='Point to the pear.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the pear (middle), then says: “I can see a pear.”', tool={'k': 'objects', 'label': 'Picture counters: name it', 'items': [{'kind': 'apple', 'n': 1, 'color': 'green'}]}),
     ],
     "ido": [
         dict(mode='point', prompt='Point to show your answer.', answer=2, at=2, correct_when='Points to the pear card (second). “The pear matches the picture.”', tool={'k': 'matchline', 'a': 1, 'b': 1, 'kind_a': 'pear', 'kind_b': 'pear card'}),

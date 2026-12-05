@@ -1,194 +1,27 @@
-{
- "slug": "g2-multiply-by-8",
+{"slug": "g2-multiply-by-8",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we multiply by 8 using equal groups of 8.",
-   "ask": "What is 3 × 8?",
-   "look_for": {
-    "right": "24",
-    "mistake": "Adding 3 + 8 instead of multiplying."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 47 + 35?",
-   "look_for": {
-    "right": "1: 20 · 2: 60, 70 · 3: 12 · 4: 82",
-    "mistake": "Writing 712: not exchanging."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What is double 6?",
-   "look_for": {
-    "right": "1: 20 · 2: 60, 70 · 3: 12 · 4: 82",
-    "mistake": "Writing 8: adding 2."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is 3 × 4?",
-   "look_for": {
-    "right": "A: 8 · B: 12 · C: 10",
-    "mistake": "Writing 7: adding."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is 5 × 2?",
-   "look_for": {
-    "right": "A: 8 · B: 12 · C: 10",
-    "mistake": "Writing 7: adding."
-   }
-  },
-  {
-   "n": 6,
-   "say": "8 is double 4, so × 8 is double × 4.",
-   "ask": "If 3 × 4 = 12, what is 3 × 8?",
-   "look_for": {
-    "right": "24",
-    "mistake": "Adding 3 + 8 instead of multiplying."
-   }
-  },
-  {
-   "n": 7,
-   "say": "4 bags with 8 in each.",
-   "ask": "How many apples are there?",
-   "look_for": {
-    "right": "4; 4 × 8 = 32",
-    "mistake": "Writing 8 groups."
-   }
-  },
-  {
-   "n": 8,
-   "say": "5 parts of 8.",
-   "ask": "What is 5 × 8?",
-   "look_for": {
-    "right": "40",
-    "mistake": "Adding 5 + 8."
-   }
-  },
-  {
-   "n": 9,
-   "say": "3 × 4 is 12, so 3 × 8 is double 12.",
-   "ask": "What is 3 × 8?",
-   "look_for": {
-    "right": "12. 24.",
-    "mistake": "Doubling the wrong number."
-   }
-  },
-  {
-   "n": 10,
-   "say": "2 rows of 8.",
-   "ask": "What is 2 × 8?",
-   "look_for": {
-    "right": "16",
-    "mistake": "Counting columns as rows."
-   }
-  },
-  {
-   "n": 11,
-   "say": "6 groups of 8.",
-   "ask": "What is 6 × 8?",
-   "look_for": {
-    "right": "48",
-    "mistake": "Writing 46."
-   }
-  },
-  {
-   "n": 12,
-   "say": "6 × 4 is 24, and double 24 is 48.",
-   "ask": "Is Jack right?",
-   "look_for": {
-    "right": "Yes. 6 × 4 = 24. Double 24 is 48. 6 × 8 = 48.",
-    "mistake": "Saying no."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Ron has 10 − 4 = 6 packets.",
-   "ask": "How many seeds does Ron have?",
-   "look_for": {
-    "right": "10 − 4 = 6 packets; 6 × 8 = 48 seeds",
-    "mistake": "Answering 80 or 76."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "How many counters are in problem 1?",
-   "look_for": {
-    "right": "1: 16 · 2: 24 · 3: 16. 32. · 4: True. True. False (6 × 8 = 48).",
-    "mistake": "Writing 10."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "Is 6 × 8 = 42 true?",
-   "look_for": {
-    "right": "1: 16 · 2: 24 · 3: 16. 32. · 4: True. True. False (6 × 8 = 48).",
-    "mistake": "Calling 6 × 8 = 42 true."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "How many dates are there?",
-   "look_for": {
-    "right": "56 dates; 7 × 8 = 56",
-    "mistake": "Writing 15: adding."
-   }
-  },
-  {
-   "n": 17,
-   "say": "5 groups of 8.",
-   "ask": "What is 5 × 8?",
-   "look_for": {
-    "right": "40",
-    "mistake": "Writing 13: adding."
-   }
-  },
-  {
-   "n": 18,
-   "say": "3 spiders with 8 legs each.",
-   "ask": "How many legs are there?",
-   "look_for": {
-    "right": "24 legs; 3 × 8 = 24",
-    "mistake": "Writing 11: adding."
-   }
-  },
-  {
-   "n": 19,
-   "say": "7 × 8 and 8 × 7 give the same answer.",
-   "ask": "Which is the same as 7 × 8?",
-   "look_for": {
-    "right": "b) 8 × 7",
-    "mistake": "Circling a: 7 + 8."
-   }
-  },
-  {
-   "n": 20,
-   "say": "3 × 8 is 24, then take away 5.",
-   "ask": "How many pens are left?",
-   "look_for": {
-    "right": "3 × 8 = 24; 24 − 5 = 19 pens",
-    "mistake": "Stopping at 24."
-   }
-  },
-  {
-   "n": 21,
-   "say": "9 × 8 is double 9 × 4.",
-   "ask": "What is 9 × 8?",
-   "look_for": {
-    "right": "72",
-    "mistake": "Writing 36."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we multiply by 8 using equal groups of 8.", "ask": "What is 3 × 8?", "look_for": {"right": "24", "mistake": "Says 11: adds 3 + 8, not 3 groups of 8."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 47 + 35?", "look_for": {"right": "1: 20 · 2: 60, 70 · 3: 12 · 4: 82", "mistake": "Writing 712: not exchanging."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is double 6?", "look_for": {"right": "1: 20 · 2: 60, 70 · 3: 12 · 4: 82", "mistake": "Writes 8 for 3: adds 2 to 6, not 6 + 6."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 3 × 4?", "look_for": {"right": "5: 8 · 6: 12 · 7: 10", "mistake": "Writes 7 for 6: adds 3 + 4, not 3 groups of 4."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 5 × 2?", "look_for": {"right": "5: 8 · 6: 12 · 7: 10", "mistake": "Writes 7 for 7: adds 5 + 2, not 5 groups of 2."}},
+  {"n": 6, "say": "8 is double 4, so × 8 is double × 4.", "ask": "If 3 × 4 = 12, what is 3 × 8?", "look_for": {"right": "24", "mistake": "Says 12: uses 3 × 4 and forgets to double it."}},
+  {"n": 7, "say": "4 bags with 8 in each.", "ask": "How many apples are there?", "look_for": {"right": "4; 4 × 8 = 32", "mistake": "Writes 8 groups: mixes up the groups with the number in each."}},
+  {"n": 8, "say": "5 parts of 8.", "ask": "What is 5 × 8?", "look_for": {"right": "40", "mistake": "Writes 13: adds 5 + 8, not 5 groups of 8."}},
+  {"n": 9, "say": "3 × 4 is 12, so 3 × 8 is double 12.", "ask": "What is 3 × 8?", "look_for": {"right": "12. 24.", "mistake": "Writes 6: doubles the 3, not the 12."}},
+  {"n": 10, "say": "2 rows of 8.", "ask": "What is 2 × 8?", "look_for": {"right": "16", "mistake": "Writes 10: adds 2 + 8, not 2 rows of 8."}},
+  {"n": 11, "say": "6 groups of 8.", "ask": "What is 6 × 8?", "look_for": {"right": "48", "mistake": "Writes 24: finds 6 × 4 and forgets to double."}},
+  {"n": 12, "say": "Let's try Jack's way with 6 × 8.", "ask": "Is Jack right?", "look_for": {"right": "Yes. 6 × 4 = 24. Double 24 is 48. 6 × 8 = 48.", "mistake": "Says no: thinks × 8 needs counting in 8s, not doubling the 4s."}},
+  {"n": 13, "say": "Find Ron's packets first, then his seeds.", "ask": "How many seeds does Ron have?", "look_for": {"right": "10 − 4 = 6 packets; 6 × 8 = 48 seeds", "mistake": "Writes 80: finds Ali's seeds, not Ron's 6 packets."}},
+  {"n": 14, "say": "2 rows of 8.", "ask": "What is 2 × 8?", "look_for": {"right": "16", "mistake": "Writes 10: adds 2 + 8, not 2 rows of 8."}},
+  {"n": 15, "say": "Each part of the bar is 8.", "ask": "What is 3 × 8?", "look_for": {"right": "24", "mistake": "Says 11: adds 3 + 8, not 3 groups of 8."}},
+  {"n": 16, "say": "Double each 4s fact to get the 8s fact.", "ask": "What is 4 × 8?", "look_for": {"right": "16. 32.", "mistake": "Writes 16 for 4 × 8: forgets to double."}},
+  {"n": 17, "say": "Check each fact, then circle True or False.", "ask": "Is 6 × 8 = 42 true?", "look_for": {"right": "True. True. False (6 × 8 = 48).", "mistake": "Circles True for 6 × 8 = 42: mixes it up with 6 × 7."}},
+  {"n": 18, "say": "Let's check your You Do answers.", "ask": "Is 6 × 8 = 42 true?", "look_for": {"right": "1: 16 · 2: 24 · 3: 16. 32. · 4: True. True. False (6 × 8 = 48).", "mistake": "Circles True for 6 × 8 = 42: mixes it up with 6 × 7 = 42."}},
+  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "How many dates are there?", "look_for": {"right": "56 dates; 7 × 8 = 56", "mistake": "Writes 15: adds 7 + 8, not 7 groups of 8."}},
+  {"n": 20, "say": "5 groups of 8.", "ask": "What is 5 × 8?", "look_for": {"right": "40", "mistake": "Writes 13: adds 5 + 8, not 5 groups of 8."}},
+  {"n": 21, "say": "3 spiders with 8 legs each.", "ask": "How many legs are there?", "look_for": {"right": "24 legs; 3 × 8 = 24", "mistake": "Writes 11: adds 3 + 8, not 3 groups of 8."}},
+  {"n": 22, "say": "7 × 8 and 8 × 7 give the same answer.", "ask": "Which is the same as 7 × 8?", "look_for": {"right": "b) 8 × 7", "mistake": "Circles a) 7 + 8: mixes up times and plus."}},
+  {"n": 23, "say": "Find all the pens first, then take some away.", "ask": "How many pens are left?", "look_for": {"right": "3 × 8 = 24; 24 − 5 = 19 pens", "mistake": "Writes 24: finds all the pens but forgets to take away 5."}},
+  {"n": 24, "say": "9 × 8 is double 9 × 4.", "ask": "What is 9 × 8?", "look_for": {"right": "72", "mistake": "Writes 36: copies 9 × 4 and forgets to double."}}
+ ]}

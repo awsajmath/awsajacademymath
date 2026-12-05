@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Explore even and odd",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Explore_even_and_odd-exit-1",
+   "n": 1,
+   "prompt": "Pair each group. Circle odd or even for each group.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Pair each group. Circle odd or even for each group.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Explore even and odd",
+    "url": "lessons/pk-explore-even-and-odd/",
+    "problem": "Exit 1"
+   },
+   "answer": "4 is even (everyone has a partner); 5 is odd (one left over)",
+   "answer_full": "4 is even (everyone has a partner); 5 is odd (one left over)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 682.0 208.0\" width=\"682.0\" height=\"208.0\"><svg x=\"0\" y=\"0.0\" width=\"284.0\" height=\"208.0\" viewBox=\"0 0 284.0 208.0\"><svg x=\"0.0\" y=\"0\" width=\"284.0\" height=\"92.0\" viewBox=\"0 0 284.0 92.0\"><rect x=\"3\" y=\"3\" width=\"278.0\" height=\"86.0\" rx=\"14\" fill=\"white\" stroke=\"#777\" stroke-width=\"2.4\"/><svg x=\"15\" y=\"15\" width=\"254.0\" height=\"62.0\" viewBox=\"0 0 254 62\"><circle cx=\"31.0\" cy=\"31.0\" r=\"19.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"95.0\" cy=\"31.0\" r=\"19.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"159.0\" cy=\"31.0\" r=\"19.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"223.0\" cy=\"31.0\" r=\"19.5\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/></svg></svg><svg x=\"2.0\" y=\"110.0\" width=\"280.0\" height=\"98.0\" viewBox=\"0 0 280.0 98.0\"><svg x=\"0\" y=\"0.0\" width=\"128.0\" height=\"98.0\" viewBox=\"0 0 128 98\"><rect x=\"4\" y=\"4\" width=\"120\" height=\"90\" rx=\"14\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"64.0\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\">even</text><circle cx=\"46.0\" cy=\"55.8\" r=\"9\" fill=\"#222\"/><circle cx=\"74.0\" cy=\"55.8\" r=\"9\" fill=\"#222\"/><circle cx=\"46.0\" cy=\"79.8\" r=\"9\" fill=\"#222\"/><circle cx=\"74.0\" cy=\"79.8\" r=\"9\" fill=\"#222\"/></svg><svg x=\"152.0\" y=\"0.0\" width=\"128.0\" height=\"98.0\" viewBox=\"0 0 128 98\"><rect x=\"4\" y=\"4\" width=\"120\" height=\"90\" rx=\"14\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"64.0\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\">odd</text><circle cx=\"46.0\" cy=\"55.8\" r=\"9\" fill=\"#222\"/><circle cx=\"74.0\" cy=\"55.8\" r=\"9\" fill=\"#222\"/><circle cx=\"46.0\" cy=\"79.8\" r=\"9\" fill=\"#222\"/></svg></svg></svg><svg x=\"334.0\" y=\"0.0\" width=\"348.0\" height=\"208.0\" viewBox=\"0 0 348.0 208.0\"><svg x=\"0.0\" y=\"0\" width=\"348.0\" height=\"92.0\" viewBox=\"0 0 348.0 92.0\"><rect x=\"3\" y=\"3\" width=\"342.0\" height=\"86.0\" rx=\"14\" fill=\"white\" stroke=\"#777\" stroke-width=\"2.4\"/><svg x=\"15\" y=\"15\" width=\"318.0\" height=\"62.0\" viewBox=\"0 0 318 62\"><circle cx=\"31.0\" cy=\"31.0\" r=\"19.5\" fill=\"#2f8fd8\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"95.0\" cy=\"31.0\" r=\"19.5\" fill=\"#2f8fd8\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"159.0\" cy=\"31.0\" r=\"19.5\" fill=\"#2f8fd8\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"223.0\" cy=\"31.0\" r=\"19.5\" fill=\"#2f8fd8\" stroke=\"#222\" stroke-width=\"1.8\"/><circle cx=\"287.0\" cy=\"31.0\" r=\"19.5\" fill=\"#2f8fd8\" stroke=\"#222\" stroke-width=\"1.8\"/></svg></svg><svg x=\"34.0\" y=\"110.0\" width=\"280.0\" height=\"98.0\" viewBox=\"0 0 280.0 98.0\"><svg x=\"0\" y=\"0.0\" width=\"128.0\" height=\"98.0\" viewBox=\"0 0 128 98\"><rect x=\"4\" y=\"4\" width=\"120\" height=\"90\" rx=\"14\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"64.0\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\">even</text><circle cx=\"46.0\" cy=\"55.8\" r=\"9\" fill=\"#222\"/><circle cx=\"74.0\" cy=\"55.8\" r=\"9\" fill=\"#222\"/><circle cx=\"46.0\" cy=\"79.8\" r=\"9\" fill=\"#222\"/><circle cx=\"74.0\" cy=\"79.8\" r=\"9\" fill=\"#222\"/></svg><svg x=\"152.0\" y=\"0.0\" width=\"128.0\" height=\"98.0\" viewBox=\"0 0 128 98\"><rect x=\"4\" y=\"4\" width=\"120\" height=\"90\" rx=\"14\" fill=\"#fde2ef\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"64.0\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\">odd</text><circle cx=\"46.0\" cy=\"55.8\" r=\"9\" fill=\"#222\"/><circle cx=\"74.0\" cy=\"55.8\" r=\"9\" fill=\"#222\"/><circle cx=\"46.0\" cy=\"79.8\" r=\"9\" fill=\"#222\"/></svg></svg></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we pair up 4 counters and 5 counters.",
+    "say": "“Put the counters in pairs. Is one left over? Odd or even?”",
+    "ell": "Frame: “___ is odd / even because ___.”",
+    "tier2": "Allow real cubes to pair.",
+    "if_stuck": "Reteach the prerequisite: make pairs: 2 children hold hands. Then put cubes 2 by 2, side by side. Is anyone left with no partner?"
+   }
+  }
+ ]
+}

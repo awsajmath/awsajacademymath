@@ -14,14 +14,17 @@ def _svg(body): return f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/200
 
 
 def clock(h, m):
+    from clock import clock_svg                         # the one shared clock (Tim, 4 Dec)
+    return clock_svg(h, m, size=100).replace('width="100px" height="100px"', '')
     b = '<circle cx="50" cy="50" r="45" fill="white" stroke="#111" stroke-width="4"/>'
     for i in range(12):
         a = math.radians(i * 30); r1 = 38 if i % 3 else 33
         b += (f'<line x1="{50 + r1 * math.sin(a):.1f}" y1="{50 - r1 * math.cos(a):.1f}" x2="{50 + 42 * math.sin(a):.1f}" '
               f'y2="{50 - 42 * math.cos(a):.1f}" stroke="#111" stroke-width="{3 if i % 3 == 0 else 1.6}"/>')
     am = math.radians(m * 6); ah = math.radians((h % 12) * 30 + m * 0.5)
-    b += f'<line x1="50" y1="50" x2="{50 + 34 * math.sin(am):.1f}" y2="{50 - 34 * math.cos(am):.1f}" stroke="#111" stroke-width="4" stroke-linecap="round"/>'
-    b += f'<line x1="50" y1="50" x2="{50 + 22 * math.sin(ah):.1f}" y2="{50 - 22 * math.cos(ah):.1f}" stroke="#111" stroke-width="7" stroke-linecap="round"/>'
+    # hour hand clearly shorter and thicker than the minute hand (audit G2: the two hands read as the same length)
+    b += f'<line x1="50" y1="50" x2="{50 + 37 * math.sin(am):.1f}" y2="{50 - 37 * math.cos(am):.1f}" stroke="#111" stroke-width="3.5" stroke-linecap="round"/>'
+    b += f'<line x1="50" y1="50" x2="{50 + 19 * math.sin(ah):.1f}" y2="{50 - 19 * math.cos(ah):.1f}" stroke="#111" stroke-width="8" stroke-linecap="round"/>'
     return _svg(b + '<circle cx="50" cy="50" r="4" fill="#111"/>')
 
 
@@ -45,6 +48,22 @@ def money(qr):
                 '<text x="50" y="59" font-size="26" font-weight="700" text-anchor="middle" font-family="sans-serif">dh</text>')
 
 
+def circles(n, half=False):
+    """n pictogram circles in rows (up to 5 a row when small, 8 a row when many), then a half circle when half."""
+    k = n + (1 if half else 0)
+    per = 5 if k <= 10 else 8
+    rows = -(-k // per); r = min(8.0, 40 / per, 40 / max(rows, 1))
+    gap = 2 * r + 2; x0 = 50 - (min(k, per) - 1) * gap / 2; y0 = 50 - (rows - 1) * gap / 2
+    b = ''
+    for i in range(k):
+        cx, cy = x0 + (i % per) * gap, y0 + (i // per) * gap
+        if half and i == k - 1:
+            b += f'<path d="M{cx:.1f} {cy - r:.1f} A{r:.1f} {r:.1f} 0 0 0 {cx:.1f} {cy + r:.1f} Z" fill="#2f6fd1" stroke="#111" stroke-width="1.5"/>'
+        else:
+            b += f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="#2f6fd1" stroke="#111" stroke-width="1.5"/>'
+    return _svg(b)
+
+
 def tick(ok):
     if ok: return _svg('<path d="M18 52 L42 76 L84 26" fill="none" stroke="#111" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>')
     return _svg('<path d="M24 24 L76 76 M76 24 L24 76" fill="none" stroke="#111" stroke-width="12" stroke-linecap="round"/>')
@@ -65,6 +84,20 @@ def pic(word):
     if m and m.group(2) in DEN:
         n = 1 if m.group(1) in ('a', 'an', 'one') else int(m.group(1)); d = DEN[m.group(2)]
         if 0 <= n <= d: return bar(n, d)
-    if re.fullmatch(r'qr \d+( and \d+ dh)?', lw): return money(True)
-    if re.fullmatch(r'\d+ (dh|dirhams?)', lw): return money(False)
+    if lw in ('cube', 'cubes'):                                              # a 3D cube, not a flat square (picture audit G1)
+        return _svg('<path d="M22 36 L50 22 L78 36 L50 50 Z" fill="#f28c8c" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>'
+                    '<path d="M22 36 L50 50 L50 84 L22 70 Z" fill="#d62828" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>'
+                    '<path d="M50 50 L78 36 L78 70 L50 84 Z" fill="#a61e1e" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>')
+    if lw in ('half circle', 'half circles', 'semicircle'):                 # not a whole circle (picture audit G1)
+        return _svg('<path d="M8 66 A42 42 0 0 1 92 66 Z" fill="#f08a24" stroke="#111" stroke-width="4"/>')
+    if lw in ('quarter circle', 'quarter circles'):
+        return _svg('<path d="M20 84 L20 20 A64 64 0 0 1 84 84 Z" fill="#7b4bb7" stroke="#111" stroke-width="4"/>')
+    m = re.fullmatch(r'(\d+)( and a half)? circles?', lw)        # pictogram symbols: that many circles (a half is a half circle)
+    if m and 0 < int(m.group(1)) <= 40: return circles(int(m.group(1)), bool(m.group(2)))
+    # a note or coin only when the amount IS one note or coin: one plain coin beside "52 dirhams" or "QR 4 and 35 dh"
+    # does not show the amount (audit G2 complements-to-100 cards), so those stay words only
+    m = re.fullmatch(r'qr (\d+)', lw)
+    if m and int(m.group(1)) in (1, 5, 10, 50, 100, 200, 500): return money(True)
+    m = re.fullmatch(r'(\d+) (dh|dirhams?)', lw)
+    if m and int(m.group(1)) in (1, 5, 10, 25, 50): return money(False)
     return None

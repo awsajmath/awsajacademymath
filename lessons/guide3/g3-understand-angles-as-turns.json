@@ -3,9 +3,9 @@
   {"n": 1, "say": "Today we describe a turn by its size and its direction.", "ask": "Which way do clock hands turn?", "look_for": {"right": "Clockwise.", "mistake": "Mixes up clockwise and counterclockwise."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 7 × 4?", "look_for": {"right": "1: 28 · 2: 20 square cm · 3: 120 · 4: 500", "mistake": "Rounds 481 to 400: keeps the hundreds digit."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 30 × 4?", "look_for": {"right": "1: 28 · 2: 20 square cm · 3: 120 · 4: 500", "mistake": "Writes 12 for 30 × 4: forgets the answer is tens."}},
-  {"n": 4, "say": "Show me what you already know.", "ask": "Which angle is a square corner?", "look_for": {"right": "A: right · B: B · C: 4", "mistake": "Writes 2 for C: mixes up quarters and halves."}},
-  {"n": 5, "say": "Let's check what we know.", "ask": "How many quarters make 1 whole?", "look_for": {"right": "A: right · B: B · C: 4", "mistake": "Says left for A: mixes up left and right."}},
-  {"n": 6, "say": "Say the size of the turn, then say the direction.", "ask": "How many quarter turns make a full turn?", "look_for": {"right": "4 quarter turns make a full turn.", "mistake": "Says the size but not the direction."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "Which angle is a square corner?", "look_for": {"right": "5: right · 6: B · 7: 4", "mistake": "Writes 2 for problem 7: mixes up quarters and halves."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many quarters make 1 whole?", "look_for": {"right": "5: right · 6: B · 7: 4", "mistake": "Says left for problem 5: mixes up left and right."}},
+  {"n": 6, "say": "Say the size of the turn, then say the direction.", "ask": "What turn does the arrow make?", "look_for": {"right": "The arrow makes a quarter turn clockwise.", "mistake": "Says a quarter turn right: names left or right, not clockwise."}},
   {"n": 7, "say": "I say the size first, then the direction.", "ask": "Which way did the arrow turn?", "look_for": {"right": "A quarter turn clockwise", "mistake": "Says counterclockwise: mixes up the directions."}},
   {"n": 8, "say": "The arrow ends facing the opposite way.", "ask": "How big is the turn?", "look_for": {"right": "A half turn counterclockwise", "mistake": "Says a quarter turn: counts only the first part."}},
   {"n": 9, "say": "Mo faces north and turns a quarter turn clockwise.", "ask": "Which way does Mo face now?", "look_for": {"right": "East", "mistake": "Says west: turns counterclockwise."}},
@@ -19,7 +19,7 @@
   {"n": 17, "say": "Tiny says both half turns end in the same place.", "ask": "Is Tiny right?", "look_for": {"right": "True: both end facing the opposite way.", "mistake": "Says false: thinks different directions must end in different places."}},
   {"n": 18, "say": "Follow the arrow.", "ask": "Does it turn like clock hands?", "look_for": {"right": "Clockwise (a quarter turn)", "mistake": "Circles counterclockwise: mixes up the directions."}},
   {"n": 19, "say": "Start pointing up and turn a quarter turn clockwise.", "ask": "Which way does the arrow point now?", "look_for": {"right": "An arrow pointing right", "mistake": "Draws it pointing left: turns counterclockwise."}},
-  {"n": 20, "say": "The arrow points up.", "ask": "Which turns end pointing down?", "look_for": {"right": "a) and c)", "mistake": "Circles b): a quarter turn ends pointing right."}},
+  {"n": 20, "say": "The arrow points up.", "ask": "Which turns end pointing down?", "look_for": {"right": "a) and c)", "mistake": "Circles d): thinks a full turn ends facing the other way."}},
   {"n": 21, "say": "The minute hand turns from 12 to 9, clockwise.", "ask": "How many quarter turns is that?", "look_for": {"right": "c) three-quarter turn", "mistake": "Picks a) quarter turn: goes from 12 to 9 counterclockwise."}},
   {"n": 22, "say": "Try both turns from pointing up.", "ask": "Where does each turn end?", "look_for": {"right": "True: both end pointing left.", "mistake": "Says false: thinks different turns cannot end the same."}}
  ]}

@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 32 × 100?",
    "look_for": {
-    "right": "A: 3,200 · B: 0.4 (4 tenths) · C: 10",
-    "mistake": "Writing 320."
+    "right": "5: 3,200 · 6: 0.4 (4 tenths) · 7: 10",
+    "mistake": "Writes 320: moves the digits 1 place, but × 100 is 2 places."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is the 4 worth in 2.41?",
    "look_for": {
-    "right": "A: 3,200 · B: 0.4 (4 tenths) · C: 10",
-    "mistake": "Saying 4 or 40."
+    "right": "5: 3,200 · 6: 0.4 (4 tenths) · 7: 10",
+    "mistake": "Says 4: reads the digit, not its value in the tenths place."
    }
   },
   {
@@ -58,10 +58,10 @@
   {
    "n": 7,
    "say": "Use the Gattegno chart.",
-   "ask": "What is 0.5 × 100?",
+   "ask": "What are 0.3 × 10 and 0.5 × 100?",
    "look_for": {
     "right": "3 and 50",
-    "mistake": "Writing 5."
+    "mistake": "Writes 5: jumps up only 1 row on the chart, which is × 10."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 3.12 × 100?",
    "look_for": {
     "right": "312",
-    "mistake": "Writing 3.1200."
+    "mistake": "Writes 3.1200: adds two zeros on the end instead of moving the digits."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 2.3 × 100?",
    "look_for": {
     "right": "230",
-    "mistake": "Writing 23 or 2.300."
+    "mistake": "Writes 23: moves the digits only 1 place, not 2."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 4.4 × 1,000?",
    "look_for": {
     "right": "4.4, 44, 440, 4,400",
-    "mistake": "Writing 4.4000."
+    "mistake": "Writes 4.4000: adds zeros on the end instead of moving the digits 3 places."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "10 × 10 is only 100.",
+   "say": "Work out each side first, then compare.",
    "ask": "Which sign goes in the box?",
    "look_for": {
     "right": "< (720 is less than 7,200)",
@@ -123,44 +123,89 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 5.7 × 10?",
    "look_for": {
-    "right": "1: 57 · 2: b) 360 · 3: 86 · 4: 265.3, 607, 382 · 5: 1,000. 103. 3.044. · 6: No. 14.3 × 2 = 28.6, then × 100 = 2,860.",
-    "mistake": "Writing 5.70."
+    "right": "57",
+    "mistake": "Writes 5.70: adds a zero on the end instead of moving the digits."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is 28.600 right for 14.3 × 200?",
+   "say": "Look out: 3.600 has the same value as 3.6.",
+   "ask": "Which is equal to 3.6 × 100?",
    "look_for": {
-    "right": "1: 57 · 2: b) 360 · 3: 86 · 4: 265.3, 607, 382 · 5: 1,000. 103. 3.044. · 6: No. 14.3 × 2 = 28.6, then × 100 = 2,860.",
-    "mistake": "Saying yes."
+    "right": "b) 360 (the digits move 2 places to the left)",
+    "mistake": "Circling 3.600 (adds zeros) or 3,600 (3 places)."
    }
   },
   {
    "n": 16,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 4.7 × 100?",
+   "say": "The gray 0 only holds a place.",
+   "ask": "0.86 × 100 = ?",
    "look_for": {
-    "right": "1: 470. 2 places. · 2: 629. No: the same digits move 3 places to the left.",
-    "mistake": "Writing 4.700."
+    "right": "86",
+    "mistake": "Writing 8.6 (1 place) or 860 (3 places)."
    }
   },
   {
    "n": 17,
-   "say": "Each × 10 moves the digits 1 place to the left.",
-   "ask": "What is 6.058 × 1,000?",
+   "say": "Say how many places before you write.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "60.58, 605.8, 6,058. 6.058 × 1,000 = 6,058 (× 10 × 10 × 10 = × 1,000).",
-    "mistake": "Writing 6.058000."
+    "right": "265.3, 607, 382",
+    "mistake": "Writing 2,653 for 26.53 × 10."
    }
   },
   {
    "n": 18,
+   "say": "In this problem we check Kim's answer and explain.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "Kim is not correct. 14.3 × 2 = 28.6, and × 100 moves the digits 2 places left: 2,860.",
+    "mistake": "Agreeing with Kim."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 28.600 right for 14.3 × 200?",
+   "look_for": {
+    "right": "1: 57 · 2: b) 360 (the digits move 2 places to the left) · 3: 86 · 4: 265.3, 607, 382 · 5: Kim is not correct. 14.3 × 2 = 28.6, and × 100 moves the digits 2 places left: 2,860.",
+    "mistake": "Says yes: thinks adding 2 zeros after the point multiplies by 100."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 4.7 × 100?",
+   "look_for": {
+    "right": "1: 470. 2 places. · 2: 629. No: the same digits move 3 places to the left.",
+    "mistake": "Writes 4.700: adds zeros after the point instead of moving the digits 2 places."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Use the inverse to find each missing number.",
+   "ask": "What times 1,000 makes 5,500?",
+   "look_for": {
+    "right": "1,000. 103. 3.044.",
+    "mistake": "Writing 304.4 for □ × 10 = 30.44."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Each × 10 moves the digits 1 place to the left.",
+   "ask": "What is 6.058 × 1,000?",
+   "look_for": {
+    "right": "60.58, 605.8, 6,058. 6.058 × 1,000 = 6,058 (× 10 × 10 × 10 = × 1,000).",
+    "mistake": "Writes 6.058000: adds 3 zeros on the end instead of moving the digits 3 places."
+   }
+  },
+  {
+   "n": 23,
    "say": "Check each one.",
    "ask": "What is 0.4 × 100?",
    "look_for": {
     "right": "True. False (0.4 × 100 = 40). True.",
-    "mistake": "Saying true for 4."
+    "mistake": "Says true for 0.4 × 100 = 4: moves the digits only 1 place."
    }
   }
  ]

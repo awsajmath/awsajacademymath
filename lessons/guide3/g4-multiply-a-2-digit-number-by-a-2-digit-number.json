@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 47 × 3?",
    "look_for": {
-    "right": "A: 210 · B: 141 · C: 644",
+    "right": "5: 210 · 6: 141 · 7: 644",
     "mistake": "Writes 121: forgets the exchanged 2 tens."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 47 × 3?",
    "look_for": {
-    "right": "A: 210 · B: 141 · C: 644",
+    "right": "5: 210 · 6: 141 · 7: 644",
     "mistake": "Writes 121: forgets the exchanged 2 tens."
    }
   },
@@ -88,7 +88,7 @@
    "ask": "What are the missing digits?",
    "look_for": {
     "right": "312, 520, 832: the missing digits are 1, 2 and 3",
-    "mistake": "Forgets the 0 in the tens row."
+    "mistake": "Writes 302 for 52 × 6: forgets the exchanged 1 ten."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 45 × 32?",
    "look_for": {
     "right": "1: 56 · 560 · 69 · 690 · 2: 90 + 1,350 = 1,440 · 3: 1,456 students",
-    "mistake": "Forgets the 0 placeholder in the tens row."
+    "mistake": "Writes 225 for 45 × 32: forgets the 0 placeholder."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 56 · 560 · 69 · 690 · 2: 90 + 1,350 = 1,440 · 3: 1,456 students",
-    "mistake": "Forgets the 0 placeholder in the tens row."
+    "mistake": "Writes 225 for 45 × 32: forgets the 0 placeholder."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 31 × 12?",
    "look_for": {
     "right": "300 + 10 + 60 + 2 = 372",
-    "mistake": "Leaves out 2 of the 4 parts."
+    "mistake": "Writes 302: multiplies only tens by tens and ones by ones."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 67 × 24?",
    "look_for": {
     "right": "268 + 1,340 = 1,608",
-    "mistake": "Forgets to exchange in the ones row."
+    "mistake": "Writes 248 for 67 × 4: forgets to exchange in the ones row."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is Tiny's mistake?",
    "look_for": {
     "right": "Tiny forgot to exchange: 36 × 4 = 144, not 124. 144 + 720 = 864",
-    "mistake": "Does not see the missing exchange."
+    "mistake": "Says the mistake is in 720: does not check 36 × 4."
    }
   },
   {

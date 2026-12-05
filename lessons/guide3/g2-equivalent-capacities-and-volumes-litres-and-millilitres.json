@@ -1,212 +1,28 @@
-{
- "slug": "g2-equivalent-capacities-and-volumes-litres-and-millilitres",
+{"slug": "g2-equivalent-capacities-and-volumes-litres-and-millilitres",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we make 1 liter with milliliters.",
-   "ask": "How many mL make 1 L?",
-   "look_for": {
-    "right": "1,000 mL",
-    "mistake": "Saying 100 mL make 1 L."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What mass does the scale show?",
-   "look_for": {
-    "right": "1: 13 · 2: 1 kg 400 g · 3: 45 · 4: 1:35",
-    "mistake": "Writing 1 kg 4 g for 1 kg 400 g."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What is 93 − 48?",
-   "look_for": {
-    "right": "1: 13 · 2: 1 kg 400 g · 3: 45 · 4: 1:35",
-    "mistake": "Writing 55: working out 8 − 3."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is 100 − 30?",
-   "look_for": {
-    "right": "A: 70 · B: 1,000 · C: 250",
-    "mistake": "Writing 7, not 70."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is 1,000 ÷ 4?",
-   "look_for": {
-    "right": "A: 70 · B: 1,000 · C: 250",
-    "mistake": "Writing 400 for 1,000 ÷ 4."
-   }
-  },
-  {
-   "n": 6,
-   "say": "1 L is the same as 1,000 mL.",
-   "ask": "What do we add to 750 mL to make 1 L?",
-   "look_for": {
-    "right": "250 mL",
-    "mistake": "Saying 100 mL = 1 L."
-   }
-  },
-  {
-   "n": 7,
-   "say": "I count 200 five times: 200, 400, 600, 800, 1,000.",
-   "ask": "What is 5 × 200 mL?",
-   "look_for": {
-    "right": "1,000 mL",
-    "mistake": "Writes 205: adds 5 + 200, not 5 groups of 200."
-   }
-  },
-  {
-   "n": 8,
-   "say": "I count on from 750 to 1,000.",
-   "ask": "What is 750 mL + ___ = 1 L?",
-   "look_for": {
-    "right": "250",
-    "mistake": "Writes 350: thinks 7 + 3 = 10, so 750 + 350 = 1,000."
-   }
-  },
-  {
-   "n": 9,
-   "say": "30 + 70 = 100, so 300 + 700 = 1,000.",
-   "ask": "What is 300 + ___ = 1,000?",
-   "look_for": {
-    "right": "700",
-    "mistake": "Writing 70, not 700."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Count on from what is in the bottle to 1,000 mL.",
-   "ask": "How many more mL make 1 L?",
-   "look_for": {
-    "right": "650 mL",
-    "mistake": "Writing 350: the amount in the bottle."
-   }
-  },
-  {
-   "n": 11,
-   "say": "1 L splits into 4 equal parts of 250 mL.",
-   "ask": "How many mL is 1 quarter of a liter?",
-   "look_for": {
-    "right": "250",
-    "mistake": "Writes 25: splits 100, not 1,000, into 4 parts."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Add each pair and check if it makes 1,000 mL.",
-   "ask": "Which pairs make 1 L?",
-   "look_for": {
-    "right": "a) and c)",
-    "mistake": "Circles d): thinks 450 + 450 makes 1,000."
-   }
-  },
-  {
-   "n": 13,
-   "say": "1 L is 1,000 mL.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "False; 1,000",
-    "mistake": "Circles True: thinks 100 mL makes 1 L."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What makes 1 L in problem 1?",
-   "look_for": {
-    "right": "1: 500 · 2: 400 · 3: 500 mL (200 + 300 = 500; 1,000 − 500 = 500)",
-    "mistake": "Writing 1,500: adding instead."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "How much water is left in the bottle?",
-   "look_for": {
-    "right": "1: 500 · 2: 400 · 3: 500 mL (200 + 300 = 500; 1,000 − 500 = 500)",
-    "mistake": "Stopping after the first pour."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "How many more mL make 1 L?",
-   "look_for": {
-    "right": "1: 650 mL · 2: a) and c)",
-    "mistake": "Circling 550 + 550 because 5 + 5 = 10."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Add each pair and check if it makes 1,000 mL.",
-   "ask": "Which pairs make 1 L?",
-   "look_for": {
-    "right": "a) and c)",
-    "mistake": "Circles d): thinks 450 + 450 makes 1,000."
-   }
-  },
-  {
-   "n": 18,
-   "say": "1 L is 1,000 mL.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "False; 1,000",
-    "mistake": "Circles True: thinks 100 mL makes 1 L."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Half of 1,000 mL is 500 mL.",
-   "ask": "How many mL is half a liter?",
-   "look_for": {
-    "right": "500",
-    "mistake": "Writes 50: takes half of 100, not half of 1,000."
-   }
-  },
-  {
-   "n": 20,
-   "say": "500 mL and 500 mL make 1,000 mL.",
-   "ask": "What is 2 × 500 mL?",
-   "look_for": {
-    "right": "1,000",
-    "mistake": "Writes 502: adds 2 + 500, not 2 groups of 500."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Count on from what is in the jug to 1,000 mL.",
-   "ask": "How many more mL make 1 L?",
-   "look_for": {
-    "right": "550 mL",
-    "mistake": "Writing 450: the amount in the jug."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Add each one and check if it makes 1,000 mL.",
-   "ask": "Which make 1 L?",
-   "look_for": {
-    "right": "a), c) and d)",
-    "mistake": "Missing 1,000 mL on its own."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Split 1,000 mL into 4 equal parts.",
-   "ask": "Is 1 quarter of a liter the same as 250 mL?",
-   "look_for": {
-    "right": "True; 250",
-    "mistake": "Circles False: splits 100, not 1,000, into 4 and gets 25."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we make 1 liter with milliliters.", "ask": "How many mL make 1 L?", "look_for": {"right": "1,000 mL", "mistake": "Saying 100 mL make 1 L."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What mass does the scale show?", "look_for": {"right": "1: 13 · 2: 1 kg 400 g · 3: 45 · 4: 1:35", "mistake": "Writing 1 kg 4 g for 1 kg 400 g."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 93 − 48?", "look_for": {"right": "1: 13 · 2: 1 kg 400 g · 3: 45 · 4: 1:35", "mistake": "Writing 55: working out 8 − 3."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 100 − 30?", "look_for": {"right": "5: 70 · 6: 1,000 · 7: 250", "mistake": "Writing 7, not 70."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 1,000 ÷ 4?", "look_for": {"right": "5: 70 · 6: 1,000 · 7: 250", "mistake": "Writing 400 for 1,000 ÷ 4."}},
+  {"n": 6, "say": "1 L is the same as 1,000 mL.", "ask": "What do we add to 750 mL to make 1 L?", "look_for": {"right": "250 mL", "mistake": "Saying 100 mL = 1 L."}},
+  {"n": 7, "say": "I count 200 five times: 200, 400, 600, 800, 1,000.", "ask": "What is 5 × 200 mL?", "look_for": {"right": "1,000 mL", "mistake": "Writes 205: adds 5 + 200, not 5 groups of 200."}},
+  {"n": 8, "say": "I count on from 750 to 1,000.", "ask": "What is 750 mL + ___ = 1 L?", "look_for": {"right": "250", "mistake": "Writes 350: thinks 7 + 3 = 10, so 750 + 350 = 1,000."}},
+  {"n": 9, "say": "30 + 70 = 100, so 300 + 700 = 1,000.", "ask": "What is 300 + ___ = 1,000?", "look_for": {"right": "700", "mistake": "Writing 70, not 700."}},
+  {"n": 10, "say": "Count on from what is in the bottle to 1,000 mL.", "ask": "How many more mL make 1 L?", "look_for": {"right": "650 mL", "mistake": "Writing 350: the amount in the bottle."}},
+  {"n": 11, "say": "1 L splits into 4 equal parts of 250 mL.", "ask": "How many mL is 1 quarter of a liter?", "look_for": {"right": "250", "mistake": "Writes 25: splits 100, not 1,000, into 4 parts."}},
+  {"n": 12, "say": "Add each pair and check if it makes 1,000 mL.", "ask": "Which pairs make 1 L?", "look_for": {"right": "a) and c)", "mistake": "Circles d): thinks 450 + 450 makes 1,000."}},
+  {"n": 13, "say": "1 L is 1,000 mL.", "ask": "Is Tiny right?", "look_for": {"right": "False; 1,000", "mistake": "Circles True: thinks 100 mL makes 1 L."}},
+  {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "What goes with 500 mL to make 1 L?", "look_for": {"right": "500", "mistake": "Writing 1,500: adding instead."}},
+  {"n": 15, "say": "Count on from 600 mL to 1,000 mL.", "ask": "What goes with 600 mL to make 1 L?", "look_for": {"right": "400", "mistake": "Writes 4: forgets that 1 L is 1,000 mL, not 10."}},
+  {"n": 16, "say": "Add the two pours, then take them from 1,000 mL.", "ask": "How much water is left in the bottle?", "look_for": {"right": "500 mL (200 + 300 = 500; 1,000 − 500 = 500)", "mistake": "Writes 800 mL: takes away only the first pour."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "How much water is left in the bottle?", "look_for": {"right": "1: 500 · 2: 400 · 3: 500 mL (200 + 300 = 500; 1,000 − 500 = 500)", "mistake": "Stopping after the first pour."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "How many more mL make 1 L?", "look_for": {"right": "1: 650 mL · 2: a) and c)", "mistake": "Circling 550 + 550 because 5 + 5 = 10."}},
+  {"n": 19, "say": "Add each pair and check if it makes 1,000 mL.", "ask": "Which pairs make 1 L?", "look_for": {"right": "a) and c)", "mistake": "Circles d): thinks 450 + 450 makes 1,000."}},
+  {"n": 20, "say": "Half of 1,000 mL is 500 mL.", "ask": "How many mL is half a liter?", "look_for": {"right": "500", "mistake": "Writes 50: takes half of 100, not half of 1,000."}},
+  {"n": 21, "say": "Add 500 mL two times.", "ask": "What is 2 × 500 mL?", "look_for": {"right": "1,000", "mistake": "Writes 502: adds 2 + 500, not 2 groups of 500."}},
+  {"n": 22, "say": "Count on from what is in the jug to 1,000 mL.", "ask": "How many more mL make 1 L?", "look_for": {"right": "550 mL", "mistake": "Writing 450: the amount in the jug."}},
+  {"n": 23, "say": "Add each one and check if it makes 1,000 mL.", "ask": "Which make 1 L?", "look_for": {"right": "a), c) and d)", "mistake": "Missing 1,000 mL on its own."}},
+  {"n": 24, "say": "Split 1,000 mL into 4 equal parts.", "ask": "Is 1 quarter of a liter the same as 250 mL?", "look_for": {"right": "True; 250", "mistake": "Circles False: splits 100, not 1,000, into 4 and gets 25."}},
+  {"n": 25, "say": "1 L is 1,000 mL.", "ask": "Is Tiny right?", "look_for": {"right": "False; 1,000", "mistake": "Circles True: thinks 100 mL makes 1 L."}}
+ ]}

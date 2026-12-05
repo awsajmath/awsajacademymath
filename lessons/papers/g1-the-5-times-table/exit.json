@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "The 5 times-table",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_The_5_times_table-exit-1",
+   "n": 1,
+   "prompt": "Find the missing numbers.",
+   "kind": "text",
+   "answer_line": "10 × 5 = ___\n___ × 5 = 15",
+   "read_aloud": "Say: \"Find the missing numbers.\"",
+   "ccss": "2.NBT.A.2, 2.OA.C.4",
+   "source_lesson": {
+    "title": "The 5 times-table",
+    "url": "lessons/g1-the-5-times-table/",
+    "problem": "Exit 1"
+   },
+   "answer": "50 · 3",
+   "answer_full": "50 · 3",
+   "work": "<p class=\"frame\">10 × 5 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> × 5 = 15</p>",
+   "teacher": {
+    "introduce": "In this problem we find missing numbers.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; allow a 5s number line."
+   }
+  },
+  {
+   "id": "G1_The_5_times_table-exit-2",
+   "n": 2,
+   "prompt": "How much money?",
+   "kind": "number",
+   "answer_line": "5 × 5 = ___",
+   "read_aloud": "Say: \"How much money?\" Point to the picture.",
+   "ccss": "2.NBT.A.2, 2.OA.C.4",
+   "source_lesson": {
+    "title": "The 5 times-table",
+    "url": "lessons/g1-the-5-times-table/",
+    "problem": "Exit 2"
+   },
+   "answer": "25 (25 dirhams)",
+   "answer_full": "25 (25 dirhams)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 68\" width=\"340\" height=\"68\"><circle cx=\"34\" cy=\"34\" r=\"28\" fill=\"#d9d9d9\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"34\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5 dh</text><circle cx=\"102\" cy=\"34\" r=\"28\" fill=\"#d9d9d9\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"102\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5 dh</text><circle cx=\"170\" cy=\"34\" r=\"28\" fill=\"#d9d9d9\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"170\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5 dh</text><circle cx=\"238\" cy=\"34\" r=\"28\" fill=\"#d9d9d9\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"238\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5 dh</text><circle cx=\"306\" cy=\"34\" r=\"28\" fill=\"#d9d9d9\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"306\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5 dh</text></svg>",
+   "work": "<p class=\"frame\">5 × 5 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we count 5 dh coins.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; allow coins."
+   }
+  }
+ ]
+}

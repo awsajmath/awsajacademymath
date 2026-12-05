@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Explore length",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Explore_length-exit-1",
+   "n": 1,
+   "prompt": "Point to the long one. Point to the short one.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Point to the long one. Point to the short one.\" Point to the picture.",
+   "ccss": "K.MD.A.1",
+   "source_lesson": {
+    "title": "Explore length",
+    "url": "lessons/pk-explore-length/",
+    "problem": "Exit 1"
+   },
+   "answer": "“The scarf is long. The clip is short.” Then makes a dough worm long.",
+   "answer_full": "“The scarf is long. The clip is short.” Then makes a dough worm long.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480.0 128.0\" width=\"480.0\" height=\"128.0\"><svg x=\"0\" y=\"0\" width=\"480.0\" height=\"50.0\" viewBox=\"0 0 480 50\"><rect x=\"12\" y=\"8.0\" width=\"456\" height=\"34\" rx=\"4\" fill=\"#7b4bb7\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"12\" y1=\"12.0\" x2=\"2\" y2=\"12.0\" stroke=\"#7b4bb7\" stroke-width=\"3\"/><line x1=\"468\" y1=\"12.0\" x2=\"478\" y2=\"12.0\" stroke=\"#7b4bb7\" stroke-width=\"3\"/><line x1=\"12\" y1=\"18.5\" x2=\"2\" y2=\"18.5\" stroke=\"#7b4bb7\" stroke-width=\"3\"/><line x1=\"468\" y1=\"18.5\" x2=\"478\" y2=\"18.5\" stroke=\"#7b4bb7\" stroke-width=\"3\"/><line x1=\"12\" y1=\"25.0\" x2=\"2\" y2=\"25.0\" stroke=\"#7b4bb7\" stroke-width=\"3\"/><line x1=\"468\" y1=\"25.0\" x2=\"478\" y2=\"25.0\" stroke=\"#7b4bb7\" stroke-width=\"3\"/><line x1=\"12\" y1=\"31.5\" x2=\"2\" y2=\"31.5\" stroke=\"#7b4bb7\" stroke-width=\"3\"/><line x1=\"468\" y1=\"31.5\" x2=\"478\" y2=\"31.5\" stroke=\"#7b4bb7\" stroke-width=\"3\"/><line x1=\"12\" y1=\"38.0\" x2=\"2\" y2=\"38.0\" stroke=\"#7b4bb7\" stroke-width=\"3\"/><line x1=\"468\" y1=\"38.0\" x2=\"478\" y2=\"38.0\" stroke=\"#7b4bb7\" stroke-width=\"3\"/><rect x=\"12.0\" y=\"8.0\" width=\"38.0\" height=\"34\" fill=\"white\" opacity=\"0.45\"/><rect x=\"88.0\" y=\"8.0\" width=\"38.0\" height=\"34\" fill=\"white\" opacity=\"0.45\"/><rect x=\"164.0\" y=\"8.0\" width=\"38.0\" height=\"34\" fill=\"white\" opacity=\"0.45\"/><rect x=\"240.0\" y=\"8.0\" width=\"38.0\" height=\"34\" fill=\"white\" opacity=\"0.45\"/><rect x=\"316.0\" y=\"8.0\" width=\"38.0\" height=\"34\" fill=\"white\" opacity=\"0.45\"/><rect x=\"392.0\" y=\"8.0\" width=\"38.0\" height=\"34\" fill=\"white\" opacity=\"0.45\"/></svg><svg x=\"0\" y=\"90.0\" width=\"100.0\" height=\"38.0\" viewBox=\"0 0 100 38\"><path d=\"M94,25.6 L10,25.6 Q4,25.6 4,19.0 Q4,12.4 10,12.4 L90,12.4 Q96,12.4 96,17.9 Q96,22.3 90,22.3 L18,22.3\" fill=\"none\" stroke=\"#888\" stroke-width=\"3\"/></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we point to the long one and the short one.",
+    "ell": "Frame: “The ___ is long. The ___ is short.”",
+    "tier2": "Allow pointing only."
+   }
+  }
+ ]
+}

@@ -10,7 +10,8 @@ from defs._yb73 import (N, attach, finish_warm, guide, gd, big, fr, frs, Wm, cal
 C4 = ["O", "t", "h", "th"]
 ch = lambda *v: dchart(C4, list(v), cw=118, r=23, short=True)
 dg = lambda *v: dchart(C4, list(v), mode="digits", cw=130)
-READ = ("{B} ones, {B} tenths, {B} hundredths, {B} thousandths", "The number is {B}.")
+# Tim, 4 Dec: "Tens: [ ]" (never "1 tens"); short lines that never break in the middle of a phrase
+READ = ('Ones: {B} &nbsp; Tenths: {B}', 'Hundredths: {B} &nbsp; Thousandths: {B}', "The number is {B}.")
 DG = lambda d: {"k": "decimalgrid", "shaded": d}
 PVD = lambda d: PV_T(d, ["O", "t", "h", "th"])
 
@@ -42,7 +43,7 @@ L = dict(
         stem="There are ___ ones, ___ tenths, ___ hundredths and ___ thousandths. The number is ___.",
     ),
     ido=[
-        dict(wide=True, prompt="Complete the sentences.", svg=ch(0, 3, 5, 2), work=frs(*READ), a="0, 3, 5, 2. 0.352.",
+        dict(wide=True, prompt="Complete the sentences.", svg=ch(0, 3, 5, 2), work=frs(*READ), a="0 ones, 3 tenths, 5 hundredths, 2 thousandths; 0.352",
              notes="No ones: 0. Then 3 tenths, 5 hundredths, 2 thousandths: 0.352."),
         dict(wide=True, prompt="Complete. 10 counters make 1 counter to the left.",
              work=frs("10 thousandths = {B} hundredth", "10 hundredths = {B} tenth", "10 tenths = {B} one"), a="1; 1; 1",

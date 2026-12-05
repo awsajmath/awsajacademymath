@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many hundreds are in 10 tens?",
    "look_for": {
-    "right": "A: 729 · B: 1 · C: 800",
+    "right": "5: 729 · 6: 1 · 7: 800",
     "mistake": "Writes 10: mixes up tens and hundreds."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How many hundreds are in 10 tens?",
    "look_for": {
-    "right": "A: 729 · B: 1 · C: 800",
+    "right": "5: 729 · 6: 1 · 7: 800",
     "mistake": "Writes 10: mixes up tens and hundreds."
    }
   },
@@ -61,7 +61,7 @@
    "ask": "What is 4,232 × 2?",
    "look_for": {
     "right": "8,464",
-    "mistake": "Starts with the thousands and mixes up the columns."
+    "mistake": "Writes 4,234: adds 2 instead of multiplying by 2."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 2,213 × 3?",
    "look_for": {
     "right": "9 ones, 3 tens, 6 hundreds, 6 thousands; 6,639",
-    "mistake": "Mixes up the columns."
+    "mistake": "Writes 6,693: swaps the tens and ones counts."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 5,193 × 4?",
    "look_for": {
     "right": "20,772",
-    "mistake": "Forgets to exchange in the tens and the hundreds."
+    "mistake": "Writes 20,462: forgets the exchanged 1 ten and 3 hundreds."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 9,378 · 2: 7,510 · 3: 5,232 · 4: QR 1,205 (1,265 × 3 = 3,795; 5,000 − 3,795 = 1,205)",
-    "mistake": "Forgets to exchange."
+    "mistake": "Writes 9,368 for problem 1: forgets the exchanged 1 ten."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 9,378 · 2: 7,510 · 3: 5,232 · 4: QR 1,205 (1,265 × 3 = 3,795; 5,000 − 3,795 = 1,205)",
-    "mistake": "Forgets to exchange."
+    "mistake": "Writes 9,368 for problem 1: forgets the exchanged 1 ten."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 4,132 × 6?",
    "look_for": {
     "right": "24,792",
-    "mistake": "Forgets an exchange."
+    "mistake": "Writes 24,682: forgets the exchanged 1 ten and 1 hundred."
    }
   },
   {
@@ -169,12 +169,12 @@
    "ask": "How many people come in all?",
    "look_for": {
     "right": "8,856 people (2,214 × 4)",
-    "mistake": "Adds 2,214 + 4."
+    "mistake": "Writes 2,218: adds 4 instead of multiplying by 4."
    }
   },
   {
    "n": 20,
-   "say": "0 groups of any number is 0.",
+   "say": "Think about what 0 groups of a number means.",
    "ask": "Is Ron right?",
    "look_for": {
     "right": "False. 0 groups of 7,423 is 0.",

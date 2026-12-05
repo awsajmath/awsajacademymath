@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Flexible partitioning of numbers to 1,000",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Flexible_partitioning_of_numbers_to_1000-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "number",
+   "answer_line": "345 = 100 + ___ + 5",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "2.NBT.A.3",
+   "source_lesson": {
+    "title": "Flexible partitioning of numbers to 1,000",
+    "url": "lessons/g2-flexible-partitioning-of-numbers-to-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "240",
+   "answer_full": "240",
+   "work": "<p class=\"frame\">345 = 100 + <span class=\"box\"></span> + 5</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem the hundreds part is 100.",
+    "say": "“Read it yourself. Move 100 into the tens.”",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow blocks.",
+    "if_stuck": "Reteach the prerequisite: 1 hundred is 10 tens. Lay 10 rods on a flat, then swap."
+   }
+  },
+  {
+   "id": "G2_Flexible_partitioning_of_numbers_to_1000-exit-2",
+   "n": 2,
+   "prompt": "Circle True or False. 400 + 50 + 4 = 300 + 150 + 4",
+   "kind": "text",
+   "answer_line": "True False",
+   "read_aloud": "Say: \"Circle True or False. 400 + 50 + 4 = 300 + 150 + 4\"",
+   "ccss": "2.NBT.A.3",
+   "source_lesson": {
+    "title": "Flexible partitioning of numbers to 1,000",
+    "url": "lessons/g2-flexible-partitioning-of-numbers-to-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "True. Both make 454.",
+   "answer_full": "True. Both make 454.",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check if two partitions are equal.",
+    "say": "“Read it yourself. Add each side.”",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow blocks.",
+    "if_stuck": "Reteach the prerequisite: add the parts back. Build each part with base 10 and count the whole."
+   }
+  }
+ ]
+}

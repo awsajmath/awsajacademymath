@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tool window placement</title>
+<!-- Mockup only (Tim, 4 Dec: "show me, because I don't want it to cover the problem if at all possible").
+     ?v=a: the slide shrinks and moves left, the tool docks on the right, the teacher wording is hidden.
+     ?v=b: the tool docks under the problem; the problem card moves up and gets smaller.
+     ?v=c: a floating window in the slide's empty space, snapped away from the problem's box.
+     The tool is the real base-ten blocks (lessons/player/tk/) with problem A loaded: 100 − 70. -->
+<link rel="stylesheet" href="../../mockups/toolbar/mock.css">
+<style>
+#tb{position:fixed;right:12px;top:72px;height:64px;display:flex;align-items:center;gap:4px;padding:4px 6px;background:var(--c-panel);border:1.5px solid var(--c-line);border-radius:16px;box-shadow:var(--shadow);z-index:15}
+#tb .ti{position:relative;width:62px;height:54px;border:none;border-radius:12px;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:700 10.5px Lexend}
+#tb .ti.best{background:var(--c-star-soft)} #tb .ti.on{outline:3px solid var(--c-acc)}
+#tb .ti .lu{width:24px;height:24px}
+#tb .sep{width:1px;height:40px;background:var(--c-line);margin:0 4px}
+#tb .lbl{font:700 11px Lexend;color:var(--c-star);writing-mode:vertical-rl;transform:rotate(180deg);margin-right:2px}
+#tw{position:fixed;right:12px;top:148px;bottom:calc(var(--bar) + 12px);width:364px;background:var(--c-panel);border:1.5px solid var(--c-line);border-radius:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;z-index:14;overflow:hidden}
+#tw .th{display:flex;align-items:center;white-space:nowrap;gap:6px;padding:8px 10px;border-bottom:1px solid var(--c-line);font-weight:700}
+#tw .th .sp{flex:1}
+#tw .tabs{display:flex;gap:6px;align-items:flex-end}
+#tw .tab{min-height:56px;display:inline-flex;align-items:center;gap:8px;padding:0 14px;border:2px solid var(--c-line);border-radius:14px;background:var(--c-panel2);font:700 15px Lexend;color:var(--c-mute)}
+#tw .tab.on{background:var(--c-acc-soft);border-color:var(--c-acc);color:var(--c-acc)}
+#tw .tab .x{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;margin-right:-6px}
+#host{position:absolute;inset:0} #host > .wyt{position:absolute;inset:0} #tw .tbody{padding:8px 10px;overflow:auto}
+#twClosed{position:fixed;right:12px;top:148px;width:56px;height:250px;writing-mode:vertical-rl;padding:12px 0;z-index:14;box-shadow:var(--shadow)}
+/* the tool's box (the real kit tool mounts inside) */
+#win{position:fixed;z-index:16;background:var(--c-panel);border:1.5px solid var(--c-line);border-radius:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden}
+#win .wh{height:52px;flex:none;display:flex;align-items:center;gap:8px;padding:0 6px 0 14px;border-bottom:1px solid var(--c-line);font:700 16px Lexend}
+#win .wh .sp{flex:1} #win .wh button{width:52px;height:44px;border:none;background:none;border-radius:10px}
+#win .wb{flex:1;min-height:0;position:relative}
+#win .wb > .wyt{position:absolute;inset:0}
+/* the problem's box, outlined (what must never be covered) */
+#pbox{position:fixed;z-index:17;border:3px dashed #c62828;border-radius:10px;pointer-events:none}
+#pbox span{position:absolute;left:6px;top:-24px;font:700 12px Lexend;color:#c62828;background:#fff;padding:1px 6px;border-radius:6px;white-space:nowrap}
+/* (b) the problem card, smaller, at the top of the stage */
+#card{position:fixed;z-index:3;background:#fff;border:3px solid #6a4c93;border-radius:14px;display:flex;align-items:center;gap:22px;padding:0 22px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+#card .badge{width:44px;height:44px;border-radius:50%;background:#6a4c93;color:#fff;font:700 22px Lexend;display:grid;place-items:center;flex:none}
+#card .eq{font:700 40px Lexend;color:#111;display:flex;align-items:center;gap:14px}
+#card .ab{display:inline-block;width:76px;height:50px;border:3px solid #111;border-radius:4px}
+#card .hd{font:700 15px Lexend;color:#6a4c93}
+</style></head>
+<body>
+<div id="tb" class="obst" role="toolbar" aria-label="Math tools"><span class="lbl">&#9733; Best</span><span id="best" style="display:contents"></span><span class="sep"></span>
+  <button class="ti" id="all"></button><span class="sep"></span><button class="ctl" id="hideTb" style="height:52px"></button></div>
+<aside id="tw" class="obst" aria-label="Teacher wording"><div class="th" id="twh"></div><div class="tbody" id="twBody"></div></aside>
+<button id="twClosed" class="ctl solid obst" hidden></button>
+<div id="mlabel"></div>
+<div id="win"><div class="wh"><span id="wt"></span><span class="sp"></span><button aria-label="Dock"></button><button aria-label="Close"></button></div><div class="wb" id="host"></div></div>
+<div id="pbox"><span>Problem A: never covered</span></div>
+<script src="../../../lessons/player/vendor/lucide.js"></script>
+<script src="../../mockups/toolbar/mock.js"></script>
+<script src="../../../lessons/player/tk/tk.js"></script>
+<script src="../../../lessons/player/tk/w1a.js"></script>
+<script src="../../../lessons/player/tk/w2.js"></script>
+<script src="../../../lessons/player/tk/p1.js"></script>
+<script src="../../../lessons/player/tk/base10.js"></script>
+<script>
+const I = M.I, V = (new URLSearchParams(location.search).get('v') || 'a');
+const TAB = V === 't1' || V === 't2';
+const LBL = { t1: 'Tabs 1 · the tool is a tab in the Guide panel (Tool tab on)', t2: 'Tabs 2 · the Guide tab on, the tool tab still there', a: 'Mockup A · the slide moves left, the tool docks on the right', b: 'Mockup B · the tool docks under the problem', c: 'Mockup C · a floating window beside the problem' };
+document.getElementById('mlabel').textContent = LBL[V];
+document.getElementById('best').innerHTML = M.tools.map((t, i) => `<button class="ti best${i ? '' : ' on'}" title="${t[1]}"><span class="kbd">${i + 1}</span>${I(t[0])}${t[2]}</button>`).join('');
+document.getElementById('all').innerHTML = I('toolbox') + 'All tools';
+document.getElementById('hideTb').innerHTML = I('chevron-up') + ' Hide';
+// Tim, 4 Dec: one Hide only. The panel keeps its Hide (it gives the slide its room back); the tool strip loses its own
+if (TAB) { document.getElementById('hideTb').remove(); document.querySelectorAll('#tb .sep')[1].remove(); }
+document.getElementById('twh').innerHTML = I('notebook-text') + ' Teacher wording <span class="tag">CHECK A</span><span class="sp"></span><button class="ctl">' + I('chevron-right') + ' Hide</button>';
+document.getElementById('twBody').innerHTML = M.say + M.point + M.steps + M.watch + M.ell + M.tier + M.stuck;
+document.getElementById('twClosed').innerHTML = I('notebook-text') + ' Teacher wording ' + I('chevron-left');
+document.getElementById('wt').innerHTML = '🧱 Base-ten blocks';
+document.querySelectorAll('#win .wh button')[0].innerHTML = I('minimize-2'); document.querySelectorAll('#win .wh button')[1].innerHTML = I('x');
+document.querySelector('#slide img').src = '../../mockups/toolbar/slide.png';
+if (V !== 'a') document.getElementById('twClosed').style.display = 'none';
+try { localStorage.setItem('awsajPlayer:toolTips', '0'); } catch (e) { }
+M.start();
+const W = innerWidth, H = innerHeight, HDR = 64, BAR = 92, RAIL = 84, G = 12;
+const win = document.getElementById('win'), pbox = document.getElementById('pbox'), slide = document.getElementById('slide');
+const put = (el, l, t, w, h) => Object.assign(el.style, { left: l + 'px', top: t + 'px', width: w + 'px', height: h + 'px' });
+// problem A on the slide image (fractions of the slide: card A)
+const A = { l: 0.031, t: 0.154, r: 0.332, b: 0.93 };
+const boxOf = () => { const r = slide.getBoundingClientRect(); return { l: r.left + A.l * r.width, t: r.top + A.t * r.height, w: (A.r - A.l) * r.width, h: (A.b - A.t) * r.height }; };
+function tabs() {
+  // Tim, 4 Dec: layout A, but the tool docks INTO the teacher wording (Guide) panel as a tab. The panel widens only when
+  // the tool needs more room (its own tab), and the slide shrinks to match
+  const tw = document.getElementById('tw'), on = V === 't1', w = on ? 560 : 364;
+  document.getElementById('twClosed').style.display = 'none';
+  tw.style.width = w + 'px';
+  document.getElementById('twh').innerHTML = `<div class="tabs" role="tablist"><button role="tab" class="tab${on ? '' : ' on'}" aria-selected="${!on}">${I('notebook-text')} Guide${on ? ' <span class="tag">CHECK A</span>' : ''}</button>` +
+    `<button role="tab" class="tab${on ? ' on' : ''}" aria-selected="${on}">🧱 Base-ten <span class="x" aria-label="Close the tool">${I('x')}</span></button></div><span class="sp"></span><button class="ctl" aria-label="Hide the panel" title="Hide the panel">${I('chevron-right')}${on ? ' Hide' : ''}</button>`;
+  const body = document.getElementById('twBody');
+  if (on) { body.innerHTML = ''; body.id = 'twTool'; body.style.cssText = 'flex:1;min-height:0;position:relative;padding:0;overflow:hidden'; body.appendChild(document.getElementById('host')); document.getElementById('win').style.display = 'none'; }
+  else document.getElementById('win').style.display = 'none';
+  M.fit();
+  const b = boxOf(); put(pbox, b.l - 3, b.t - 3, b.w + 6, b.h + 6);
+}
+function layout() {
+  if (TAB) return tabs();
+  const tw = document.getElementById('tw'), twc = document.getElementById('twClosed');
+  if (V === 'a') {
+    // the wording is hidden (its tab on the right edge); the tool docks on the right under the tool bar; the slide moves left
+    tw.style.display = 'none'; twc.hidden = false; twc.classList.remove('obst');
+    const tl = W - 12 - 56 - G - 560; put(win, tl, 148, 560, H - BAR - 12 - 148);
+    win.classList.add('obst'); M.fit();          // the slide takes the biggest free space left of the tool
+  } else if (V === 'b') {
+    // the problem card at the top of the stage (smaller), the tool under it; the slide itself steps aside
+    slide.style.display = 'none';
+    const L = RAIL + G, R = W - 12 - 364 - G, card = document.getElementById('card'), tbl = document.getElementById('tb').getBoundingClientRect().left - G;
+    put(card, L, HDR + G, tbl - L, 92);
+    put(win, L, HDR + G + 92 + G, R - L, H - BAR - G - (HDR + G + 92 + G));
+    const c = card.getBoundingClientRect(); put(pbox, c.left - 4, c.top - 4, c.width + 8, c.height + 8);
+    return;
+  } else {
+    // the slide stays as in Option 1; the window takes the biggest free space next to problem A (here over B and C)
+    const b = boxOf(), s = slide.getBoundingClientRect(), l = b.l + b.w + G, t = Math.max(HDR + G, s.top);
+    put(win, l, t, W - 12 - 364 - G - l, H - BAR - G - t);
+  }
+  const b = boxOf(); put(pbox, b.l - 3, b.t - 3, b.w + 6, b.h + 6);
+}
+if (V === 'b') document.body.insertAdjacentHTML('beforeend', '<div id="card"><span class="badge">A</span><span class="hd">Check A</span><span class="eq">100 − 70 = <span class="ab"></span></span></div>');
+layout();
+window.LESSON = window.LESSON || { id: 'mock', grade: '1' };
+window.ctx = AwsajTK.mount('base10', document.getElementById('host'), { k: 'base10', a: 100, b: 70, op: '-', cols: ['H', 'T', 'O'] }, { problem: 'mock', store: 'mock', offer: { k: 'base10', a: 100, b: 70, op: '-', cols: ['H', 'T', 'O'] } });
+if (document.fonts) document.fonts.ready.then(() => setTimeout(() => { if (TAB) { M.fit(); const b = boxOf(); put(pbox, b.l - 3, b.t - 3, b.w + 6, b.h + 6); } else layout(); window.ctx.draw(); }, 120));
+</script>
+</body></html>

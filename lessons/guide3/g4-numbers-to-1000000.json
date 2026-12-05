@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What place comes after ten thousands?",
    "look_for": {
-    "right": "A: 42,305 · B: hundred thousands · C: 60,020",
+    "right": "5: 42,305 · 6: hundred thousands · 7: 60,020",
     "mistake": "Says millions: skips a place."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What place comes after ten thousands?",
    "look_for": {
-    "right": "A: 42,305 · B: hundred thousands · C: 60,020",
+    "right": "5: 42,305 · 6: hundred thousands · 7: 60,020",
     "mistake": "Says millions: skips a place."
    }
   },
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "The ten thousands place is empty, so write 0.",
+   "say": "Look at each column and find any empty place.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False: 403,210. The ten thousands place is empty, so write 0.",
@@ -97,7 +97,7 @@
    "ask": "What is the value of the 7 in each number?",
    "look_for": {
     "right": "70,000; 7,000; 70",
-    "mistake": "Writes 7 every time."
+    "mistake": "Writes 7 every time: gives the digit, not its value."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "The 2 is in the ten thousands.",
+   "say": "Find the 2 and say its place.",
    "ask": "What is the missing number?",
    "look_for": {
     "right": "20,000",
@@ -169,7 +169,7 @@
    "ask": "Which numbers have a 5 in the hundred thousands?",
    "look_for": {
     "right": "512,064 and 500,300",
-    "mistake": "Circles 50,300: it has only 5 digits."
+    "mistake": "Circles 50,300: sees the 5 first and does not count the places."
    }
   },
   {

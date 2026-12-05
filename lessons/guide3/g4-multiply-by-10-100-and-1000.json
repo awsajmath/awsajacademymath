@@ -3,7 +3,7 @@
  "slides": [
   {
    "n": 1,
-   "say": "Let us read our I can sentence together.",
+   "say": "Let's read our I can sentence together.",
    "ask": "What will we learn today?",
    "look_for": {
     "right": "We learn to multiply by 10, 100 and 1,000: every digit moves 1, 2 or 3 places to the left.",
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the value of the 4 in 3,470?",
    "look_for": {
-    "right": "A: 60 · B: 10 · C: 400 (4 hundreds)",
+    "right": "5: 60 · 6: 10 · 7: 400 (4 hundreds)",
     "mistake": "Writes 4: gives the digit, not its value."
    }
   },
@@ -42,17 +42,17 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the value of the 4 in 3,470?",
    "look_for": {
-    "right": "A: 60 · B: 10 · C: 400 (4 hundreds)",
+    "right": "5: 60 · 6: 10 · 7: 400 (4 hundreds)",
     "mistake": "Writes 4: gives the digit, not its value."
    }
   },
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",
-   "ask": "What happens when we multiply by 100?",
+   "ask": "What happens to the digits of 37 when we multiply by 10?",
    "look_for": {
-    "right": "Every digit moves 2 places to the left.",
-    "mistake": "Moves the digits only 1 place."
+    "right": "Every digit moves 1 place to the left: 37 × 10 = 370.",
+    "mistake": "Writes 3,700: moves the digits 2 places, not 1."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Times 1,000 is 3 places, not 2.",
+   "say": "Put 38 in the chart and move the digits for × 1,000.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. Tiny moved the digits only 2 places (that is × 100). 38 × 1,000 = 38,000",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "The digits moved 2 places to the left.",
+   "say": "Find the 2 in each number and count the places it moves.",
    "ask": "What is the missing number?",
    "look_for": {
     "right": "100: the digits moved 2 places",
@@ -115,7 +115,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 250 · 2: 470, 4,700 and 47,000 · 3: 1,300 cm",
-    "mistake": "Moves the digits the wrong number of places."
+    "mistake": "Writes 4,700 for 47 × 1,000: moves the digits only 2 places."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 250 · 2: 470, 4,700 and 47,000 · 3: 1,300 cm",
-    "mistake": "Moves the digits the wrong number of places."
+    "mistake": "Writes 4,700 for 47 × 1,000: moves the digits only 2 places."
    }
   },
   {
@@ -138,7 +138,7 @@
   },
   {
    "n": 16,
-   "say": "Times 1,000 is 3 places, not 2.",
+   "say": "Put 38 in the chart and move the digits for × 1,000.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. Tiny moved the digits only 2 places (that is × 100). 38 × 1,000 = 38,000",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "The digits moved 2 places to the left.",
+   "say": "Find the 2 in each number and count the places it moves.",
    "ask": "What is the missing number?",
    "look_for": {
     "right": "100: the digits moved 2 places",
@@ -160,7 +160,7 @@
    "ask": "What are 7 × 10, 7 × 100 and 7 × 1,000?",
    "look_for": {
     "right": "70, 700 and 7,000",
-    "mistake": "Writes 7,000 for 7 × 100."
+    "mistake": "Writes 7,000 for 7 × 100: moves the digit 3 places, not 2."
    }
   },
   {

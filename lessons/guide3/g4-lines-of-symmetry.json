@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Is the dashed line a line of symmetry?",
    "look_for": {
-    "right": "A: Yes · B: B · C: 6",
+    "right": "5: Yes · 6: B · 7: 6",
     "mistake": "Says no: does not try to fold."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Is the dashed line a line of symmetry?",
    "look_for": {
-    "right": "A: Yes · B: B · C: 6",
+    "right": "5: Yes · 6: B · 7: 6",
     "mistake": "Says no: does not try to fold."
    }
   },
@@ -70,7 +70,7 @@
    "ask": "Is Tiny's line a line of symmetry?",
    "look_for": {
     "right": "No",
-    "mistake": "Says yes: thinks equal parts are enough."
+    "mistake": "Says yes: thinks any line in the middle is a line of symmetry."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "Which squares do you shade?",
    "look_for": {
     "right": "The mirror image on the right: each shaded square has a partner the same distance from the line (7 squares shaded).",
-    "mistake": "Shades the squares at the wrong distance from the line."
+    "mistake": "Copies the shape without flipping it, so the squares do not mirror the line."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "Which shapes have a line of symmetry?",
    "look_for": {
     "right": "B, C and E",
-    "mistake": "Circles a shape with no matching halves."
+    "mistake": "Circles D: thinks the parallelogram folds into matching halves."
    }
   },
   {
@@ -106,12 +106,12 @@
    "ask": "Where is a line of symmetry on each shape?",
    "look_for": {
     "right": "A: any line through the center. B: vertical. C: any of 8 lines. D: vertical or horizontal.",
-    "mistake": "Draws a diagonal on a rectangle."
+    "mistake": "Draws a horizontal line on B: the top and bottom of the trapezoid do not match."
    }
   },
   {
    "n": 13,
-   "say": "Fold on the diagonal: the halves do not match.",
+   "say": "Picture folding the rectangle on the dashed line.",
    "ask": "Is the diagonal a line of symmetry?",
    "look_for": {
     "right": "No. A diagonal of a rectangle is not a line of symmetry: the halves do not match when we fold.",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 1 vertical line · 2: Yes · 3: the mirror image below the line (8 squares shaded) · 4: 6 · 5: d) 5 · 6: for example a kite, with its 1 line",
-    "mistake": "Draws a diagonal line on a rectangle."
+    "mistake": "Writes 3 for the hexagon in problem 4: counts only the lines through the corners."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 1 vertical line · 2: Yes · 3: the mirror image below the line (8 squares shaded) · 4: 6 · 5: d) 5 · 6: for example a kite, with its 1 line",
-    "mistake": "Draws a diagonal line on a rectangle."
+    "mistake": "Writes 3 for the hexagon in problem 4: counts only the lines through the corners."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many lines of symmetry are there?",
    "look_for": {
     "right": "1",
-    "mistake": "Draws a diagonal that does not fold to match."
+    "mistake": "Writes 2: adds a horizontal line, but the roof and the base do not match."
    }
   },
   {
@@ -151,12 +151,12 @@
    "ask": "Which shapes have more than 1 line of symmetry?",
    "look_for": {
     "right": "B and D",
-    "mistake": "Circles a shape with only 1 line."
+    "mistake": "Circles A: the kite has only 1 line of symmetry."
    }
   },
   {
    "n": 18,
-   "say": "Equal parts must also match when we fold.",
+   "say": "Picture folding the parallelogram on the dashed line.",
    "ask": "Why is Tiny wrong?",
    "look_for": {
     "right": "match",

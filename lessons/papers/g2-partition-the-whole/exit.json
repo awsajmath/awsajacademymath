@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Partition the whole",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Partition_the_whole-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Complete.\" Point to the picture.",
+   "ccss": "4.NF.B.3",
+   "source_lesson": {
+    "title": "Partition the whole",
+    "url": "lessons/g2-partition-the-whole/",
+    "problem": "Exit 1"
+   },
+   "answer": "4/9",
+   "answer_full": "4/9",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 276 124\" width=\"276\" height=\"124\"><line x1=\"19.3\" y1=\"61.2\" x2=\"55.7\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"37.5\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"37.5\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">9</text><text x=\"94.1\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"121.19999999999999\" y1=\"61.2\" x2=\"184.0\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"125.1\" y=\"10.0\" width=\"55.0\" height=\"46.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"125.1\" y=\"66.2\" width=\"55.0\" height=\"46.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"211.1\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"253.29999999999998\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">1</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we find the missing part to 1.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No adult prompting."
+   }
+  },
+  {
+   "id": "G2_Partition_the_whole-exit-2",
+   "n": 2,
+   "prompt": "True or false? When the numerator and the denominator are the same, the fraction is 1.",
+   "kind": "text",
+   "answer_line": "True False",
+   "read_aloud": "Say: \"True or false? When the numerator and the denominator are the same, the fraction is 1.\"",
+   "ccss": "4.NF.B.3",
+   "source_lesson": {
+    "title": "Partition the whole",
+    "url": "lessons/g2-partition-the-whole/",
+    "problem": "Exit 2"
+   },
+   "answer": "True: all the equal parts are 1 whole.",
+   "answer_full": "True: all the equal parts are 1 whole.",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check a rule about 1 whole.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

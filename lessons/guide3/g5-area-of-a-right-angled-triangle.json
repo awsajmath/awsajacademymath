@@ -16,7 +16,7 @@
    "ask": "What is 6,482 to the nearest hundred?",
    "look_for": {
     "right": "1: 66 · 2: 6,500 · 3: 6,311 · 4: 9",
-    "mistake": "Writing 6,400."
+    "mistake": "Writes 6,400 for 2: rounds down, though the tens digit is 8."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is half of 18?",
    "look_for": {
     "right": "1: 66 · 2: 6,500 · 3: 6,311 · 4: 9",
-    "mistake": "Writing 8 or 36."
+    "mistake": "Writes 36 for 4: doubles 18 instead of halving it."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is half of 24?",
    "look_for": {
-    "right": "A: 24 · B: 12 · C: 15",
+    "right": "5: 24 · 6: 12 · 7: 15",
     "mistake": "Writing 48 by doubling."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 30 ÷ 2?",
    "look_for": {
-    "right": "A: 24 · B: 12 · C: 15",
-    "mistake": "Writing 60 or 16."
+    "right": "5: 24 · 6: 12 · 7: 15",
+    "mistake": "Writes 60 for 7: multiplies 30 by 2 instead of dividing."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "5 cm is the slanted side.",
+   "say": "Huda finds the area without the 5 cm side.",
    "ask": "Is Huda right?",
    "look_for": {
     "right": "Yes. 4 cm and 3 cm meet at the right angle. 5 cm is the slanted side. Area = 6 square cm.",
@@ -124,7 +124,7 @@
    "ask": "What is the area of the first triangle?",
    "look_for": {
     "right": "1: 8. 4 square cm. · 2: 9 × 6 ÷ 2 = 27 square cm · 3: 3, 6 and 9 square cm. When the base goes up by 1 cm, the area goes up by 3 square cm.",
-    "mistake": "Forgetting to halve."
+    "mistake": "Writes 8 for 1: gives the rectangle and forgets to halve."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 6 × 4 ÷ 2?",
    "look_for": {
     "right": "6 × 4 ÷ 2 = 12 square cm",
-    "mistake": "Writing 24."
+    "mistake": "Writes 24: multiplies 6 × 4 but forgets to divide by 2."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is 7 × 4 ÷ 2?",
    "look_for": {
     "right": "7 × 4 ÷ 2 = 14 square m",
-    "mistake": "Writing 28 square m."
+    "mistake": "Writes 28 square m: multiplies 7 × 4 and forgets to divide by 2."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What is 5 × 4 ÷ 2?",
    "look_for": {
     "right": "5 × 4 ÷ 2 = 10 square cm",
-    "mistake": "Writing 20."
+    "mistake": "Writes 20: multiplies 5 × 4 but forgets to divide by 2."
    }
   }
  ]

@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Measure lengths of a set of objects to the nearest whole unit",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Measure_set_of_objects_nearest_unit-exit-1",
+   "n": 1,
+   "prompt": "Find the length of the ribbon to the nearest inch.",
+   "kind": "text",
+   "answer_line": "___ inches",
+   "read_aloud": "Say: \"Find the length of the ribbon to the nearest inch.\" Point to the picture.",
+   "ccss": "2.MD.D.9",
+   "source_lesson": {
+    "title": "Measure lengths of a set of objects to the nearest whole unit",
+    "url": "lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
+    "problem": "Exit 1"
+   },
+   "answer": "about 6 inches",
+   "answer_full": "about 6 inches",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 404 102\" width=\"404\" height=\"102\"><rect x=\"18\" y=\"8\" width=\"285.2\" height=\"30\" rx=\"3\" fill=\"#4f8fd6\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"18.0\" y1=\"23.0\" x2=\"18.0\" y2=\"50\" stroke=\"#d12f2f\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"303.2\" y1=\"23.0\" x2=\"303.2\" y2=\"50\" stroke=\"#d12f2f\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><rect x=\"6\" y=\"50\" width=\"392.0\" height=\"50\" rx=\"3\" fill=\"#fdf3c4\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"18.0\" y1=\"50\" x2=\"18.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"18.0\" y=\"95.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" text-anchor=\"middle\">0</text><line x1=\"64.0\" y1=\"50\" x2=\"64.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"64.0\" y=\"95.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" text-anchor=\"middle\">1</text><line x1=\"110.0\" y1=\"50\" x2=\"110.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"110.0\" y=\"95.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" text-anchor=\"middle\">2</text><line x1=\"156.0\" y1=\"50\" x2=\"156.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"156.0\" y=\"95.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" text-anchor=\"middle\">3</text><line x1=\"202.0\" y1=\"50\" x2=\"202.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"202.0\" y=\"95.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" text-anchor=\"middle\">4</text><line x1=\"248.0\" y1=\"50\" x2=\"248.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"248.0\" y=\"95.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" text-anchor=\"middle\">5</text><line x1=\"294.0\" y1=\"50\" x2=\"294.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"294.0\" y=\"95.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" text-anchor=\"middle\">6</text><line x1=\"340.0\" y1=\"50\" x2=\"340.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"340.0\" y=\"95.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" text-anchor=\"middle\">7</text><line x1=\"386.0\" y1=\"50\" x2=\"386.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"386.0\" y=\"95.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" text-anchor=\"middle\">8</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> inches</p>",
+   "teacher": {
+    "introduce": "Find the length of the ribbon to the nearest inch.",
+    "ell": "Read aloud. Frame: “It is about ___ inches.”",
+    "tier2": "Allow a real ruler."
+   }
+  },
+  {
+   "id": "G2_Measure_set_of_objects_nearest_unit-exit-2",
+   "n": 2,
+   "prompt": "Find the length of the crayon to the nearest centimeter.",
+   "kind": "text",
+   "answer_line": "___ cm",
+   "read_aloud": "Say: \"Find the length of the crayon to the nearest centimeter.\" Point to the picture.",
+   "ccss": "2.MD.D.9",
+   "source_lesson": {
+    "title": "Measure lengths of a set of objects to the nearest whole unit",
+    "url": "lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
+    "problem": "Exit 2"
+   },
+   "answer": "about 9 cm",
+   "answer_full": "about 9 cm",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 388 102\" width=\"388\" height=\"102\"><rect x=\"18\" y=\"8\" width=\"263.6\" height=\"30\" rx=\"3\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"74.3\" y=\"12\" width=\"126.7\" height=\"22\" fill=\"white\" opacity=\"0.6\"/><polygon points=\"281.6,11 299.6,23.0 281.6,35\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"18.0\" y1=\"23.0\" x2=\"18.0\" y2=\"50\" stroke=\"#d12f2f\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"299.6\" y1=\"23.0\" x2=\"299.6\" y2=\"50\" stroke=\"#d12f2f\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><rect x=\"6\" y=\"50\" width=\"376.0\" height=\"50\" rx=\"3\" fill=\"#fdf3c4\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"18.0\" y1=\"50\" x2=\"18.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"18.0\" y=\"92.1\" font-family=\"Andika, sans-serif\" font-size=\"21.12\" text-anchor=\"middle\">0</text><line x1=\"50.0\" y1=\"50\" x2=\"50.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"50.0\" y=\"92.1\" font-family=\"Andika, sans-serif\" font-size=\"21.12\" text-anchor=\"middle\">1</text><line x1=\"82.0\" y1=\"50\" x2=\"82.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"82.0\" y=\"92.1\" font-family=\"Andika, sans-serif\" font-size=\"21.12\" text-anchor=\"middle\">2</text><line x1=\"114.0\" y1=\"50\" x2=\"114.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"114.0\" y=\"92.1\" font-family=\"Andika, sans-serif\" font-size=\"21.12\" text-anchor=\"middle\">3</text><line x1=\"146.0\" y1=\"50\" x2=\"146.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"146.0\" y=\"92.1\" font-family=\"Andika, sans-serif\" font-size=\"21.12\" text-anchor=\"middle\">4</text><line x1=\"178.0\" y1=\"50\" x2=\"178.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"178.0\" y=\"92.1\" font-family=\"Andika, sans-serif\" font-size=\"21.12\" text-anchor=\"middle\">5</text><line x1=\"210.0\" y1=\"50\" x2=\"210.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"210.0\" y=\"92.1\" font-family=\"Andika, sans-serif\" font-size=\"21.12\" text-anchor=\"middle\">6</text><line x1=\"242.0\" y1=\"50\" x2=\"242.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"242.0\" y=\"92.1\" font-family=\"Andika, sans-serif\" font-size=\"21.12\" text-anchor=\"middle\">7</text><line x1=\"274.0\" y1=\"50\" x2=\"274.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"274.0\" y=\"92.1\" font-family=\"Andika, sans-serif\" font-size=\"21.12\" text-anchor=\"middle\">8</text><line x1=\"306.0\" y1=\"50\" x2=\"306.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"306.0\" y=\"92.1\" font-family=\"Andika, sans-serif\" font-size=\"21.12\" text-anchor=\"middle\">9</text><line x1=\"338.0\" y1=\"50\" x2=\"338.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"338.0\" y=\"92.1\" font-family=\"Andika, sans-serif\" font-size=\"21.12\" text-anchor=\"middle\">10</text><line x1=\"370.0\" y1=\"50\" x2=\"370.0\" y2=\"71.0\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"370.0\" y=\"92.1\" font-family=\"Andika, sans-serif\" font-size=\"21.12\" text-anchor=\"middle\">11</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cm</p>",
+   "teacher": {
+    "introduce": "Find the length of the crayon to the nearest centimeter.",
+    "ell": "Frame: “It is about ___ centimeters.”",
+    "tier2": "Forced choice: “8 or 9?”"
+   }
+  }
+ ]
+}

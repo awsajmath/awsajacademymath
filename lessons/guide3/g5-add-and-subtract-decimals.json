@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Which is greater, 0.5 or 0.45?",
    "look_for": {
-    "right": "A: 31 · B: tenth · C: 0.5 (5 tenths is more than 4 tenths)",
+    "right": "5: 31 · 6: tenth · 7: 0.5 (5 tenths is more than 4 tenths)",
     "mistake": "Choosing 0.45 because 45 is more than 5."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How many tenths are in 3.1?",
    "look_for": {
-    "right": "A: 31 · B: tenth · C: 0.5 (5 tenths is more than 4 tenths)",
+    "right": "5: 31 · 6: tenth · 7: 0.5 (5 tenths is more than 4 tenths)",
     "mistake": "Writing 1 tenth, looking only at the tenths digit."
    }
   },
@@ -97,7 +97,7 @@
    "ask": "How much water is left?",
    "look_for": {
     "right": "0.85 L",
-    "mistake": "Writing 1.15 L or 0.65 L."
+    "mistake": "Writes 1.15 L: takes the smaller digit from the bigger in each column."
    }
   },
   {

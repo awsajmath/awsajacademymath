@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What are the coordinates of A?",
    "look_for": {
-    "right": "A: (3, 2) · B: 3 · C: Yes",
-    "mistake": "Writes (2, 3) in box A: goes up first."
+    "right": "5: (3, 2) · 6: 3 · 7: Yes",
+    "mistake": "Writes (2, 3) in box 5: goes up first."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Tick each answer you got right.",
    "ask": "What are the coordinates of A?",
    "look_for": {
-    "right": "A: (3, 2) · B: 3 · C: Yes",
-    "mistake": "Writes (2, 3) in box A: goes up first."
+    "right": "5: (3, 2) · 6: 3 · 7: Yes",
+    "mistake": "Writes (2, 3) in box 5: goes up first."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What are the coordinates of the image?",
    "look_for": {
     "right": "(8, 6)",
-    "mistake": "Counts from the edge of the grid: writes (5, 6)."
+    "mistake": "Writes (5, 6): stops on the line, not 3 squares past it."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Where are the image vertices?",
    "look_for": {
     "right": "Image vertices (2, 3), (6, 3), (2, 1).",
-    "mistake": "Counts from the bottom of the grid, not the line."
+    "mistake": "Puts the image of (2, 7) at (2, 3): counts 1 square, not 3."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What are the coordinates of the image of B?",
    "look_for": {
     "right": "1: (7, 3) · 2: Image vertices (9, 3), (7, 3), (7, 7), (9, 7). · 3: a) (8, 3) · 4: x = 5 (each vertex and its image are the same distance from x = 5)",
-    "mistake": "Writes (4, 3): does not go past the line."
+    "mistake": "3: Picks d) (3, 2): swaps the coordinates instead of reflecting."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What are the coordinates of the image of B?",
    "look_for": {
     "right": "1: (7, 3) · 2: Image vertices (9, 3), (7, 3), (7, 7), (9, 7). · 3: a) (8, 3) · 4: x = 5 (each vertex and its image are the same distance from x = 5)",
-    "mistake": "Writes (4, 3): does not go past the line."
+    "mistake": "3: Picks d) (3, 2): swaps the coordinates instead of reflecting."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Where are the image vertices?",
    "look_for": {
     "right": "Image vertices (3, 3), (7, 3), (5, 1).",
-    "mistake": "Puts the image in the wrong place: does not count."
+    "mistake": "Puts the image of (5, 7) at (5, 3): counts 1 square, not 3."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Why is Mo wrong?",
    "look_for": {
     "right": "4; 9. Mo slid the shape: it is not flipped.",
-    "mistake": "Writes 6: counts from the edge."
+    "mistake": "Writes 6: uses Mo's slid vertex, not 4 squares past the line."
    }
   }
  ]

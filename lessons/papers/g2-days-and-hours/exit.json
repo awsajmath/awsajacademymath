@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Days and hours",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Days_and_hours-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "1 day = ___ hours\n1 week = ___ days",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "2.MD.C.7",
+   "source_lesson": {
+    "title": "Days and hours",
+    "url": "lessons/g2-days-and-hours/",
+    "problem": "Exit 1"
+   },
+   "answer": "24; 7",
+   "answer_full": "24; 7",
+   "work": "<p class=\"frame\">1 day = <span class=\"box\"></span> hours</p><p class=\"frame\">1 week = <span class=\"box\"></span> days</p>",
+   "teacher": {
+    "introduce": "In this problem we write 2 facts.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Days_and_hours-exit-2",
+   "n": 2,
+   "prompt": "Find the hours in 4 days. Add 24 for each day.",
+   "kind": "number",
+   "answer_line": "4 days = ___ hours",
+   "read_aloud": "Say: \"Find the hours in 4 days. Add 24 for each day.\"",
+   "ccss": "2.MD.C.7",
+   "source_lesson": {
+    "title": "Days and hours",
+    "url": "lessons/g2-days-and-hours/",
+    "problem": "Exit 2"
+   },
+   "answer": "96",
+   "answer_full": "96",
+   "work": "<p class=\"frame\">4 days = <span class=\"box\"></span> hours</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we change 4 days to hours.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

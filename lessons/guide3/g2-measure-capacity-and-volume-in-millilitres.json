@@ -1,203 +1,28 @@
-{
- "slug": "g2-measure-capacity-and-volume-in-millilitres",
+{"slug": "g2-measure-capacity-and-volume-in-millilitres",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we read a scale in milliliters and find what 1 interval is worth.",
-   "ask": "If 1,000 mL has 10 parts, what is each worth?",
-   "look_for": {
-    "right": "100 mL",
-    "mistake": "Calling the volume the capacity."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 20 ÷ 2?",
-   "look_for": {
-    "right": "1: 40 · 2: 10 · 3: 651 · 4: 71",
-    "mistake": "Writing 40 for 20 ÷ 2: doubling."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "Which is greatest: 615, 651 or 156?",
-   "look_for": {
-    "right": "1: 40 · 2: 10 · 3: 651 · 4: 71",
-    "mistake": "Circling 615."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How many milliliters are in 1 liter?",
-   "look_for": {
-    "right": "A: 1,000 · B: 100 · C: b) 200",
-    "mistake": "Writing 100."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is 1,000 ÷ 10?",
-   "look_for": {
-    "right": "A: 1,000 · B: 100 · C: b) 200",
-    "mistake": "Writing 10 for 1,000 ÷ 10."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Share the number by the parts, then count up to the liquid.",
-   "ask": "What is the difference between volume and capacity?",
-   "look_for": {
-    "right": "Volume is what is in it; capacity is the most it holds.",
-    "mistake": "Calling the volume the capacity."
-   }
-  },
-  {
-   "n": 7,
-   "say": "10 parts make 1,000 mL, so each is 100 mL.",
-   "ask": "What is the volume?",
-   "look_for": {
-    "right": "100 mL; 700 mL",
-    "mistake": "Writing 7: counting the marks."
-   }
-  },
-  {
-   "n": 8,
-   "say": "4 parts make 1,000 mL, so each is 250 mL.",
-   "ask": "What is the volume?",
-   "look_for": {
-    "right": "250 mL; 750 mL",
-    "mistake": "Reading 300: counting each mark as 100."
-   }
-  },
-  {
-   "n": 9,
-   "say": "The liquid is halfway between two marks.",
-   "ask": "What is the volume?",
-   "look_for": {
-    "right": "650 mL",
-    "mistake": "Reading 600 or 700."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Find what each interval is worth first.",
-   "ask": "What is the volume?",
-   "look_for": {
-    "right": "600 mL",
-    "mistake": "Reading 300: counting the marks."
-   }
-  },
-  {
-   "n": 11,
-   "say": "This scale goes up in small steps.",
-   "ask": "What is the volume?",
-   "look_for": {
-    "right": "80 mL",
-    "mistake": "Reading 400 or 8."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Each mark is 100 mL, so 300 mL is the 3rd mark.",
-   "ask": "Where do you shade to?",
-   "look_for": {
-    "right": "Shade up to the 3rd mark (300 mL).",
-    "mistake": "Shading from the top."
-   }
-  },
-  {
-   "n": 13,
-   "say": "4 parts make 1,000 mL, so each is 250 mL.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "250 · False: each interval is 250 mL, so the volume is 500 mL",
-    "mistake": "Circling True."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is the volume in problem 1?",
-   "look_for": {
-    "right": "1: 300 mL · 2: 800 mL · 3: 500 mL · 4: 500 mL (halfway between 400 and 600)",
-    "mistake": "Writing 3 for 300 mL."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "What is the volume in problem 4?",
-   "look_for": {
-    "right": "1: 300 mL · 2: 800 mL · 3: 500 mL · 4: 500 mL (halfway between 400 and 600)",
-    "mistake": "Writing 400 or 450 for halfway."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is the volume?",
-   "look_for": {
-    "right": "400 mL",
-    "mistake": "Writing 4 for 400 mL."
-   }
-  },
-  {
-   "n": 17,
-   "say": "4 parts make 1,000 mL, so each is 250 mL.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "250 · False: each interval is 250 mL, so the volume is 500 mL",
-    "mistake": "Circling True."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Share 1,000 mL into 5 equal parts.",
-   "ask": "What is each interval worth?",
-   "look_for": {
-    "right": "200 mL",
-    "mistake": "Writing 5 or 100."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Find what each interval is worth first.",
-   "ask": "What is the volume?",
-   "look_for": {
-    "right": "140 mL",
-    "mistake": "Writing 700."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Share 1,000 mL into 4 equal parts.",
-   "ask": "What is each interval worth?",
-   "look_for": {
-    "right": "b) 250 mL",
-    "mistake": "Circling 100 mL."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Take away 300 mL, then 200 mL.",
-   "ask": "How much water is left?",
-   "look_for": {
-    "right": "500 mL (1,000 take away 300 is 700; 700 take away 200 is 500)",
-    "mistake": "Writing 1,500: adding."
-   }
-  },
-  {
-   "n": 22,
-   "say": "The liquid is halfway between 60 and 80.",
-   "ask": "What is the volume?",
-   "look_for": {
-    "right": "70 mL (halfway between 60 and 80)",
-    "mistake": "Writing 700 or 60."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we read a scale in milliliters and find what 1 interval is worth.", "ask": "If 1,000 mL has 10 parts, what is each worth?", "look_for": {"right": "100 mL", "mistake": "Says 10: gives the number of parts, not the mL in each."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 20 ÷ 2?", "look_for": {"right": "1: 40 · 2: 10 · 3: 651 · 4: 71", "mistake": "Writing 40 for 20 ÷ 2: doubling."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Which is greatest: 615, 651 or 156?", "look_for": {"right": "1: 40 · 2: 10 · 3: 651 · 4: 71", "mistake": "Circles 615: sees the same hundreds and stops before the tens."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many milliliters are in 1 liter?", "look_for": {"right": "5: 1,000 · 6: 100 · 7: b) 200", "mistake": "Writes 100 for 5: thinks 1 liter is 100 mL, like 1 m = 100 cm."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 1,000 ÷ 10?", "look_for": {"right": "5: 1,000 · 6: 100 · 7: b) 200", "mistake": "Writes 10 for 6: takes off two zeros, not one."}},
+  {"n": 6, "say": "Share the number by the parts, then count up to the liquid.", "ask": "What is the difference between volume and capacity?", "look_for": {"right": "Volume is what is in it; capacity is the most it holds.", "mistake": "Calling the volume the capacity."}},
+  {"n": 7, "say": "Count the equal parts, then share 1,000 mL between them.", "ask": "What is the volume?", "look_for": {"right": "100 mL; 700 mL", "mistake": "Writes 7 mL: counts the marks, not 100 mL for each."}},
+  {"n": 8, "say": "Count the 4 parts, then share 1,000 mL between them.", "ask": "What is the volume?", "look_for": {"right": "250 mL; 750 mL", "mistake": "Reading 300: counting each mark as 100."}},
+  {"n": 9, "say": "The liquid is halfway between two marks.", "ask": "What is the volume?", "look_for": {"right": "650 mL", "mistake": "Writes 600: reads the mark below, not halfway to 700."}},
+  {"n": 10, "say": "Find what each interval is worth first.", "ask": "What is the volume?", "look_for": {"right": "600 mL", "mistake": "Writes 300: counts each mark as 100 mL, not 200 mL."}},
+  {"n": 11, "say": "This scale goes up in small steps.", "ask": "What is the volume?", "look_for": {"right": "80 mL", "mistake": "Writes 90: counts each small mark as 10 mL, not 20 mL."}},
+  {"n": 12, "say": "Each mark is 100 mL, so 300 mL is the 3rd mark.", "ask": "Where do you shade to?", "look_for": {"right": "Shade up to the 3rd mark (300 mL).", "mistake": "Shades from the top down, not up from the bottom."}},
+  {"n": 13, "say": "Count the parts first, then check Tiny's 100 mL.", "ask": "Is Tiny right?", "look_for": {"right": "250 · False: each interval is 250 mL, so the volume is 500 mL", "mistake": "Circles True: counts each mark as 100 mL without sharing 1,000."}},
+  {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "What is the volume in problem 1?", "look_for": {"right": "300 mL", "mistake": "Writes 3 for 1: counts the marks, not 100 mL for each."}},
+  {"n": 15, "say": "Find what each interval is worth first.", "ask": "What is the volume?", "look_for": {"right": "800 mL", "mistake": "Writes 8 mL: counts the marks, not the mL they show."}},
+  {"n": 16, "say": "Find what each interval is worth, then count up.", "ask": "What is the volume?", "look_for": {"right": "500 mL", "mistake": "Writes 5 mL: counts the marks, not the mL they show."}},
+  {"n": 17, "say": "The liquid is halfway between 400 and 600.", "ask": "What number is halfway between 400 and 600?", "look_for": {"right": "500 mL (halfway between 400 and 600)", "mistake": "Writes 450: thinks halfway is 50 more, not 100 more."}},
+  {"n": 18, "say": "Let's check your You Do answers.", "ask": "What is the volume in problem 4?", "look_for": {"right": "1: 300 mL · 2: 800 mL · 3: 500 mL · 4: 500 mL (halfway between 400 and 600)", "mistake": "Writes 450 for 4: thinks halfway is 50 more, not 100 more."}},
+  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is the volume?", "look_for": {"right": "400 mL", "mistake": "Writes 4: counts the marks, not 100 mL for each."}},
+  {"n": 20, "say": "Count the parts first, then check Tiny's 100 mL.", "ask": "Is Tiny right?", "look_for": {"right": "250 · False: each interval is 250 mL, so the volume is 500 mL", "mistake": "Circles True: counts each mark as 100 mL without sharing 1,000."}},
+  {"n": 21, "say": "Share 1,000 mL into 5 equal parts.", "ask": "What is each interval worth?", "look_for": {"right": "200 mL", "mistake": "Writes 5: gives the number of parts, not the mL in each."}},
+  {"n": 22, "say": "Find what each interval is worth first.", "ask": "What is the volume?", "look_for": {"right": "140 mL", "mistake": "Writes 120: counts each mark as 10 mL, not 20 mL."}},
+  {"n": 23, "say": "Share 1,000 mL into 4 equal parts.", "ask": "What is each interval worth?", "look_for": {"right": "b) 250 mL", "mistake": "Circles a) 100 mL: thinks every mark is 100 mL."}},
+  {"n": 24, "say": "Take away 300 mL, then 200 mL.", "ask": "How much water is left?", "look_for": {"right": "500 mL (1,000 take away 300 is 700; 700 take away 200 is 500)", "mistake": "Writing 1,500: adding."}},
+  {"n": 25, "say": "The liquid is halfway between 60 and 80.", "ask": "What is the volume?", "look_for": {"right": "70 mL (halfway between 60 and 80)", "mistake": "Writes 60: reads the mark below, not halfway to 80."}}
+ ]}

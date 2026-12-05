@@ -1,194 +1,27 @@
-{
- "slug": "g2-partition-numbers-to-1000",
+{"slug": "g2-partition-numbers-to-1000",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we partition a 3-digit number into hundreds, tens and ones.",
-   "ask": "What is 343 split into parts?",
-   "look_for": {
-    "right": "300 + 40 + 3",
-    "mistake": "Writing 3 + 4 + 3."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 46 − 20?",
-   "look_for": {
-    "right": "1: 13 · 2: half past 3 · 3: 40 dirhams · 4: 26",
-    "mistake": "Writing 44."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "How many dirhams is 25, 10 and 5?",
-   "look_for": {
-    "right": "1: 13 · 2: half past 3 · 3: 40 dirhams · 4: 26",
-    "mistake": "Writing 3: counting the coins."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is the 3 in 38 worth?",
-   "look_for": {
-    "right": "A: 4 · B: 30 · C: 125",
-    "mistake": "Circling 3."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What number is 1 hundred, 2 tens and 5 ones?",
-   "look_for": {
-    "right": "A: 4 · B: 30 · C: 125",
-    "mistake": "Circling 521."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Find the value of each digit, then write the parts with +.",
-   "ask": "What is the 4 in 343 worth?",
-   "look_for": {
-    "right": "40",
-    "mistake": "Writing 3 + 4 + 3."
-   }
-  },
-  {
-   "n": 7,
-   "say": "3 hundreds, 4 tens and 3 ones.",
-   "ask": "What is 343 split into parts?",
-   "look_for": {
-    "right": "3 hundreds, 4 tens and 3 ones · 343 = 300 + 40 + 3",
-    "mistake": "Writing 3 + 4 + 3."
-   }
-  },
-  {
-   "n": 8,
-   "say": "257 is 2 hundreds, 5 tens and 7 ones.",
-   "ask": "What are the three parts?",
-   "look_for": {
-    "right": "200, 50, 7 · 257 = 200 + 50 + 7",
-    "mistake": "Writing 257 in a part circle."
-   }
-  },
-  {
-   "n": 9,
-   "say": "406 has 0 tens, so it is 400 and 6.",
-   "ask": "What is 406 split into parts?",
-   "look_for": {
-    "right": "406 = 400 + 6",
-    "mistake": "Reading 406 as 46."
-   }
-  },
-  {
-   "n": 10,
-   "say": "425 is 400, 20 and 5.",
-   "ask": "What is the missing part?",
-   "look_for": {
-    "right": "5 · 425 = 400 + 20 + 5",
-    "mistake": "Writing 2 and 5."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Put the hundreds, tens and ones back together.",
-   "ask": "What is the number?",
-   "look_for": {
-    "right": "261 · 261 = 200 + 60 + 1",
-    "mistake": "Writing 216."
-   }
-  },
-  {
-   "n": 12,
-   "say": "The 6 is in the tens place.",
-   "ask": "What is the 6 in 462 worth?",
-   "look_for": {
-    "right": "60",
-    "mistake": "Circling 6."
-   }
-  },
-  {
-   "n": 13,
-   "say": "The 3 in 738 is in the tens place.",
-   "ask": "What is 738 = 700 + what + 8?",
-   "look_for": {
-    "right": "30",
-    "mistake": "Writing 3."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What are the parts in problem 1?",
-   "look_for": {
-    "right": "1: 50 and 7 · 2: 315 · 300, 10 and 5 · 3: 200, 30 and 4",
-    "mistake": "Writing 5 and 7."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "What are the parts of 234?",
-   "look_for": {
-    "right": "1: 50 and 7 · 2: 315 · 300, 10 and 5 · 3: 200, 30 and 4",
-    "mistake": "Writing 3 + 4."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 518 split into parts?",
-   "look_for": {
-    "right": "1: 518 = 500 + 10 + 8 · 2: 300",
-    "mistake": "Writing 500 + 1 + 8."
-   }
-  },
-  {
-   "n": 17,
-   "say": "The 7 in 673 is in the tens place.",
-   "ask": "What is 673 = 600 + what + 3?",
-   "look_for": {
-    "right": "70",
-    "mistake": "Writing 7."
-   }
-  },
-  {
-   "n": 18,
-   "say": "206 has 0 tens, so it is 200 and 6.",
-   "ask": "What is 206 split into parts?",
-   "look_for": {
-    "right": "200 and 6",
-    "mistake": "Writing 20 + 6."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Look at the place of the 3 each time.",
-   "ask": "What is the 3 in 390 worth?",
-   "look_for": {
-    "right": "30 · 300",
-    "mistake": "Writing 3 for both."
-   }
-  },
-  {
-   "n": 20,
-   "say": "The 3 in 538 is worth 30.",
-   "ask": "Is 538 = 500 + 3 + 8 true?",
-   "look_for": {
-    "right": "False · 538 = 500 + 30 + 8",
-    "mistake": "Circling True."
-   }
-  },
-  {
-   "n": 21,
-   "say": "700 and 5 make 705; there are 0 tens.",
-   "ask": "What is 700 + 5?",
-   "look_for": {
-    "right": "705 · 462",
-    "mistake": "Writing 75."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we partition a 3-digit number into hundreds, tens and ones.", "ask": "What is 343 split into parts?", "look_for": {"right": "300 + 40 + 3", "mistake": "Writes 3 + 4 + 3: gives the digits, not their values."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 46 − 20?", "look_for": {"right": "1: 13 · 2: half past 3 · 3: 40 dirhams · 4: 26", "mistake": "Writes 44 for box 4: takes 2 from the ones, not 2 tens."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many dirhams is 25, 10 and 5?", "look_for": {"right": "1: 13 · 2: half past 3 · 3: 40 dirhams · 4: 26", "mistake": "Writing 3: counting the coins."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is the 3 in 38 worth?", "look_for": {"right": "5: 4 · 6: 30 · 7: 125", "mistake": "Circles 3 for 6: reads the digit, not its value in the tens place."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What number is 1 hundred, 2 tens and 5 ones?", "look_for": {"right": "5: 4 · 6: 30 · 7: 125", "mistake": "Circles 521 for 7: writes the parts in reverse order."}},
+  {"n": 6, "say": "Find the value of each digit, then write the parts with +.", "ask": "What is the 4 in 343 worth?", "look_for": {"right": "40", "mistake": "Says 4: gives the digit, not its value, 4 tens."}},
+  {"n": 7, "say": "Let's count the hundreds, the tens and the ones.", "ask": "What is 343 split into parts?", "look_for": {"right": "3 hundreds, 4 tens and 3 ones · 343 = 300 + 40 + 3", "mistake": "Writes 3 + 4 + 3: gives the digits, not their values."}},
+  {"n": 8, "say": "Let's put the whole on top and find each part.", "ask": "What are the three parts?", "look_for": {"right": "200, 50, 7 · 257 = 200 + 50 + 7", "mistake": "Writes 257 in a part circle: mixes up the whole and the parts."}},
+  {"n": 9, "say": "Let's count the hundreds, tens and ones in the chart.", "ask": "What is 406 split into parts?", "look_for": {"right": "406 = 400 + 6", "mistake": "Writes 40 + 6: puts the 4 in the tens and misses the 0 tens."}},
+  {"n": 10, "say": "Two parts are done, so find the last one by value.", "ask": "What is the missing part?", "look_for": {"right": "5 · 425 = 400 + 20 + 5", "mistake": "Writes 2 and 5: gives the digits, not 20 and 5."}},
+  {"n": 11, "say": "Put the hundreds, tens and ones back together.", "ask": "What is the number?", "look_for": {"right": "261 · 261 = 200 + 60 + 1", "mistake": "Writes 216: puts the ones before the tens."}},
+  {"n": 12, "say": "Find the place of the 6 first.", "ask": "What is the 6 in 462 worth?", "look_for": {"right": "60", "mistake": "Circles 6: reads the digit, not its value."}},
+  {"n": 13, "say": "Find the place of the 3 first.", "ask": "What is 738 = 700 + what + 8?", "look_for": {"right": "30", "mistake": "Writes 3: gives the digit, not 3 tens."}},
+  {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "What are the other parts of 157?", "look_for": {"right": "50 and 7", "mistake": "Writes 5 and 7: gives the digits, not 50 and 7."}},
+  {"n": 15, "say": "Count the hundreds, the tens and the ones.", "ask": "What number do the blocks show?", "look_for": {"right": "315 · 300, 10 and 5", "mistake": "Writes 9: counts the blocks, not their values."}},
+  {"n": 16, "say": "Look at each digit and its place in 234.", "ask": "What are the parts of 234?", "look_for": {"right": "200, 30 and 4", "mistake": "Writes 2, 3 and 4: gives the digits, not 200, 30 and 4."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "What are the parts of 234?", "look_for": {"right": "1: 50 and 7 · 2: 315 · 300, 10 and 5 · 3: 200, 30 and 4", "mistake": "Writes 2, 3 and 4 for 3: gives the digits, not 200, 30 and 4."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 518 split into parts?", "look_for": {"right": "518 = 500 + 10 + 8", "mistake": "Writes 500 + 1 + 8: gives the digit 1, not 1 ten."}},
+  {"n": 19, "say": "Find the place of the 7 first.", "ask": "What is 673 = 600 + what + 3?", "look_for": {"right": "70", "mistake": "Writes 7: gives the digit, not 7 tens."}},
+  {"n": 20, "say": "Look at each digit and its place in 206.", "ask": "What is 206 split into parts?", "look_for": {"right": "200 and 6", "mistake": "Writes 20 + 6: drops a 0 and reads 206 as 26."}},
+  {"n": 21, "say": "Look at the place of the 3 each time.", "ask": "What is the 3 in 390 worth?", "look_for": {"right": "30 · 300", "mistake": "Writes 3 for both: gives the digit, not its value."}},
+  {"n": 22, "say": "Add 500 + 3 + 8 and check.", "ask": "Is 538 = 500 + 3 + 8 true?", "look_for": {"right": "False · 538 = 500 + 30 + 8", "mistake": "Circles True: sees the digits 5, 3 and 8 but not their values."}},
+  {"n": 23, "say": "Put each part in its place, hundreds first.", "ask": "What is 700 + 5?", "look_for": {"right": "705 · 462", "mistake": "Writes 75: forgets the 0 that holds the tens place."}},
+  {"n": 24, "say": "Look at the place of the 3 in 390.", "ask": "What is the 3 in 390 worth?", "look_for": {"right": "300", "mistake": "Circles 3: gives the digit, not its value."}}
+ ]}
