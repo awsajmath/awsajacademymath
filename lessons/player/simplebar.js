@@ -58,6 +58,7 @@
   // Full screen (Tim, 5 Dec): the lesson opens full screen in a NEW tab (the tab asks for one tap: browsers only go
   // full screen on a tap); always on the bar. The F key still makes this tab full screen.
   function fullTab() {
+    if (window.AwsajFullLink) return window.AwsajFullLink.open();     // the shared full-screen link (fullscreen-link.js): the exact state
     const u = new URL(location.href); u.searchParams.set('fs', '1');
     try { const c = P().nav; if (c && c.mode() === 'slides') u.hash = 'slide=' + (c.cur() + 1); } catch (e) { }
     window.open(u.href, '_blank');
