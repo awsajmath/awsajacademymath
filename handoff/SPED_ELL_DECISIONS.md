@@ -321,3 +321,14 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Full-screen link (Tim, 5 Dec)
 - A small full-screen link, icon only, on every page and in the lesson player. It opens the exact current page in a new tab: same lesson, same slide or PDF page, same view (Slides/PDF, guide panel, tool). Done in the player; still to add on every other page.
+
+## Stations timing (Tim, 5 Dec)
+- The whole station rotation fits about 45 minutes (3 groups x 15 minutes, or 2 groups x about 22 minutes).
+- The independent station's FLOW is quite simple (Tim corrected: not the task itself): few steps, always in the same order, so students run it alone without an adult. The work can still be real practice.
+- The independent flow is three steps (Tim, 5 Dec): get your sheet, answer, check (with the answer card). Same three steps every day.
+- What students work on there can vary (Tim, 5 Dec): the lesson sheet, the warm-up, the homework, or IXL. The flow stays the same: get it, answer, check.
+- Default independent work (Tim, 5 Dec): the warm-up (students already know how to try it), then fluency practice on the back of the same paper. Sheet, homework or IXL stay as teacher options.
+- Independent paper (Tim, 5 Dec): warm-up on the front, a full page of fluency on the back, sized so the two together fill the whole 15-minute station.
+- Keep the minutes-per-station buttons (15 / 18 / 20) as in the mockups (Tim, 5 Dec); 3 x 15 = 45 is the default.
+- A working timer is on (Tim, 5 Dec): Start counts down each round from the chosen minutes, shows clearly when time is up, then moves to the next round of the rotation table.
+- Layout picked (Tim, 5 Dec): mockup A, the three station cards side by side with the rotation table under them. Apply the decisions above (45 minutes, working timer, simple 3-step independent flow, warm-up front and fluency back).

@@ -30,7 +30,7 @@ Main is the source of truth. Merge rule: merge a branch only after its tests pas
 2. Corner buttons (regenerate Easier/Same/Harder, Practice, Feedback) on slides and PDF.
 3. Calc grid fix on lesson sheets: done on lesson-errors-4 (whole equal squares, no line on the divider, calc_grid_test, 1,027 pages re-printed).
 4. Restore the OLD domain page look (Tim prefers it; simplify-home).
-5. Stations / group rotation view for every lesson (pick a mockup first).
+5. Stations / group rotation view for every lesson: Tim picked A (5 Dec); simplify-home building it with the 5 Dec decisions.
 5b. Full-screen link (Tim, 5 Dec): a small icon-only link on every page and in the lesson player. It opens the exact current page in a new tab (same lesson, same slide or PDF page, same view). The player session already has it in the player; every other page still needs it.
 5. Help pages for each tool and page (later, when things are final).
 6. Printed steps key: not decided.
