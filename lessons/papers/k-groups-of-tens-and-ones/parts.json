@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/k-groups-of-tens-and-ones/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 11,

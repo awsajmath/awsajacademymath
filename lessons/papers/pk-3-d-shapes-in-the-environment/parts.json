@@ -1,0 +1,14 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-3-d-shapes-in-the-environment",
+ "parts": [
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 2,
+   "levels": {
+    "core": "lessons/papers/pk-3-d-shapes-in-the-environment/exit.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-sort-into-categories-count-each-group-and-find-the-total",
+ "parts": [
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/k-sort-into-categories-count-each-group-and-find-the-total/exit.json"
+   }
+  }
+ ]
+}
