@@ -159,16 +159,49 @@ def for_each(text, grade):
     return None
 
 
+# One-step multiply or divide word problems (multdiv_story, G2 to G5): two numbers in the story, one question, and the
+# question says the kind. Only for lesson problems no other rule takes (read last), and only in the strand with the type.
+STORY_NOT = re.compile(r"QR|\bleft\b|more|fewer|remainder|Draw|Explain|Which|times as|cost|minutes|hours|\b(?:km|cm|kg|ml|m)\b|\bof\b|"
+                       r"Show|Write|\br\b|menu|combination|sandwich|meals|edges|Estimate|Round|\?.*\?|[×÷+−=]", re.I)
+STORY_KINDS = [  # (kind, the story must say, the question)
+    ("needed", r"", r"How many \w+(?: \w+)? (?:are|is) needed\?|How many \w+ do (?:we|you|they) need\?|How many \w+ does \w+ need"),
+    ("full", r"", r"How many full \w+"),
+    ("share", r"\b(?:shares?|equally|equal)\b", r"(?:in|on|at) each \w+\?$|does each \w+ get\?$|How many each\?$"),
+    ("group", r"\b(?:(?:in|on|at) each|holds|takes|seats)\b", r"^How many \w+(?: can \w+ fill| does \w+ fill| are there)?\?$"),
+    ("mul", r"\beach\b|\b(?:has|holds|seats) \d|\d \w+ in a \w+", r"in all\?$|altogether\?$|can go\?$|are in \d+ \w+\?$|do \d+ \w+ have\?$"),
+]
+
+
+def story_kind(text, grade):
+    story = text.split(" | ")[0].strip()
+    if grade not in ("G3", "G4", "G5") or STORY_NOT.search(story) or not story.endswith("?") or re.search(r"himself|herself", story):
+        return None
+    ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", story)]
+    if len(ns) != 2 or min(ns) < 2:
+        return None
+    big, small = max(ns), min(ns)
+    q = re.split(r"(?<=[.!?])\s+", story)[-1]
+    for kind, need, qrx in STORY_KINDS:
+        if re.search(need, story) and re.search(qrx, q):
+            if kind == "group" and big % small:
+                kind = "full" if re.search(r"fill\?$", q) else None  # How many bags can Ron fill? (615 candies, 4 in each)
+            if kind == "share" and big % small or kind in ("needed", "full") and not big % small:
+                return None
+            return kind
+    return None
+
+
 def classify(text, grade, nyet, rules):
     fe = for_each(text, grade)
     if fe:
         return fe
+    story = "multdiv_story" if any(t == "multdiv_story" for t, rx, g in rules) and story_kind(text, grade) else None
     if nyet and nyet.search(text):
-        return None
+        return story
     for t, rx, grades in rules:
-        if rx.search(text) and grade in grades:
+        if t != "multdiv_story" and rx.search(text) and grade in grades:
             return t
-    return None
+    return story
 
 
 # ---------------------------------------------------------------- level rules (like coverage.py params_for / tiers_for)
@@ -268,6 +301,8 @@ def wording_params(t, text):
                     P["k"] = "place"
                 else:
                     P["k"] = f"{len(str(max(max(a, b) for a, b in ss)))}dx"
+    elif t == "multdiv_story":
+        P["kind"] = story_kind(text, "G3")
     elif t == "fractions_dec_shaded":
         if re.search(r"as a fraction", text, re.I):
             P["as"] = "fraction"

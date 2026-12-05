@@ -97,6 +97,26 @@ const raw = {
     if (p.picture) check(counters(p.picture, RED) === w, 'multdiv_double: the picture shows the whole');
     return { answer: [String(w / 2)], score: [cls(w / 2)] };
   },
+  multdiv_story(p) {
+    // the two numbers in the story, the question says what to do with them (never the engine's values)
+    const text = p.story + ' ' + p.prompt, ns = (p.story.match(/\d[\d,]*/g) || []).map(num);
+    check(ns.length === 2 && !/\d/.test(p.prompt), 'multdiv_story: two numbers in the story, none in the question');
+    check(NAMES.test(p.story) || / (Omar|Noor|Mariam|Ali|Fatima|Hamad|Aisha|Yousef|Sara|Khalid|Maha|Saad) /.test(p.story), 'multdiv_story: a checked Qatar name');
+    const [x, y] = ns;
+    let ans, q, b;
+    if (/in all\?$/.test(p.prompt)) { ans = x * y; q = x; b = y; }
+    else if (/are in each \w+\?$/.test(p.prompt) || /does \w+ fill\?$|How many \w+ are there\?$/.test(p.prompt)) {
+      check(x % y === 0, 'multdiv_story: equal groups, no remainder'); ans = x / y; q = ans; b = y;
+    } else if (/needed for all|need for all/.test(p.prompt)) {
+      check(x % y !== 0, 'multdiv_story: a remainder, so one more is needed'); q = Math.floor(x / y); ans = q + 1; b = y;
+    } else {
+      check(/How many full \w+ can|are full\?$/.test(p.prompt), 'multdiv_story: the question is one of the kinds (' + p.prompt + ')');
+      check(x % y !== 0, 'multdiv_story: a remainder'); q = Math.floor(x / y); ans = q; b = y;
+    }
+    check(p.frame.indexOf('[] ') === 0 && text.indexOf(p.frame.slice(3)) >= 0, 'multdiv_story: the answer box carries the unit from the story');
+    const k = [2, 5, 10].includes(b) && q <= 10 ? 0 : q <= 12 && b <= 12 ? 1 : b <= 9 && q <= 99 ? 2 : b <= 9 ? 3 : 4;
+    return { answer: [fmt(ans)], score: [k] };
+  },
   multdiv_fact(p) {
     let m = /^Find (\d+) (×|÷) (\d+)\.$/.exec(p.prompt), a = +m[1], b = +m[3];
     const ans = m[2] === '×' ? a * b : a / b, other = m[2] === '×' ? a : ans;
@@ -265,7 +285,8 @@ const tables = (op) => [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((t) => (op ? { t
 const PARAMS = {
   multdiv_groups: [{}], multdiv_array: [{}], multdiv_share: [{ kind: 'share' }, { kind: 'group' }], multdiv_double: [{ op: 'double' }, { op: 'half' }],
   multdiv_fact: tables('×').concat(tables('÷')), multdiv_missing: tables(), multdiv_compare: [{}], multdiv_tens: [{ op: '×' }, { op: '÷' }],
-  multdiv_column: [{}], multdiv_area: [{}], multdiv_divide: [{}], multdiv_remainder: [{}], multdiv_factors: [{}], multdiv_orderops: [{}], multdiv_machine: [{}], multdiv_three: [{}], multdiv_primefactors: [{}]
+  multdiv_column: [{}], multdiv_area: [{}], multdiv_divide: [{}], multdiv_remainder: [{}], multdiv_factors: [{}], multdiv_orderops: [{}], multdiv_machine: [{}], multdiv_three: [{}], multdiv_primefactors: [{}],
+  multdiv_story: [{ kind: 'mul' }, { kind: 'share' }, { kind: 'group' }, { kind: 'needed' }, { kind: 'full' }]
 };
 // practice pages to check (also run by the shared runner)
 const pages = [
@@ -278,7 +299,7 @@ const pages = [
 const BOX_CM = { PK: 2.0, K: 2.0, G1: 1.5, G2: 1.5, G3: 1.2, G4: 1.2, G5: 1.2 };
 const BANNED = /\btest\b|\bTA\b|—|colour|favourite|centre|metre|litre|grey|behaviour|neighbour/i;
 const NAMES = /^(Omar|Noor|Mariam|Ali|Fatima|Hamad|Aisha|Yousef|Sara|Khalid|Maha|Saad) /;
-const PICTURE = { multdiv_groups: 'always', multdiv_array: 'always', multdiv_share: 'always', multdiv_column: 'always', multdiv_area: 'always', multdiv_divide: 'always', multdiv_machine: 'always', multdiv_tens: 'never', multdiv_missing: 'never', multdiv_compare: 'never', multdiv_factors: 'never', multdiv_orderops: 'never', multdiv_primefactors: 'never' };
+const PICTURE = { multdiv_groups: 'always', multdiv_array: 'always', multdiv_share: 'always', multdiv_column: 'always', multdiv_area: 'always', multdiv_divide: 'always', multdiv_machine: 'always', multdiv_tens: 'never', multdiv_story: 'never', multdiv_missing: 'never', multdiv_compare: 'never', multdiv_factors: 'never', multdiv_orderops: 'never', multdiv_primefactors: 'never' };
 
 function lt(a, b) { for (let i = 0; i < Math.max(a.length, b.length); i++) { if ((a[i] || 0) < (b[i] || 0)) return true; if ((a[i] || 0) > (b[i] || 0)) return false; } return false; }
 

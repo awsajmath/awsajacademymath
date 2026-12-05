@@ -24,6 +24,7 @@
  *   multdiv_machine   function machines (1 and 2 steps, forward and back)    G4 to G5
  *   multdiv_three     multiply three numbers (easiest pair first)            G3 to G4
  *   multdiv_primefactors  a number as a product of primes (factor trees)     G5
+ *   multdiv_story     one-step word problems: multiply, share, group, how many needed  G2 to G5
  * × and ÷ by 10, 100, 1,000 use the CPV type times10 (hops); counting in steps uses sequence.
  *
  * Pictures follow the lessons' own models (lessons/_kit/defs/_g2_mult.py groups and plates,
@@ -994,6 +995,97 @@
   demo('multdiv_three', 'G3, 3 × 6 × 10', 'G3', 3, { f: [3, 6, 10], pic: false }, 'Grade 3 · Multiply three numbers · You Do 4');
   demo('multdiv_primefactors', 'G5, 30', 'G5', 1, { n: 30 }, 'Grade 5 · Primes to 100 · Exit ticket 2 (factor tree)');
   demo('multdiv_primefactors', 'G5, 24', 'G5', 2, { n: 24 }, 'Grade 5 · Primes to 100 · We Do 3 (factor tree)');
+
+
+  // ---- 16. one-step word problems: multiply, share, group, how many needed (params.kind: mul, share, group, needed, full)
+  // Hand-written story frames in Qatar settings (US spelling), with the numbers from the tier, so a practice page never
+  // runs out of stories: 16 settings x 2 frames per kind. The answer box carries the unit (box: "[] dates").
+  //   mul     Noor has 6 boxes. Each box has 4 dates. How many dates does Noor have in all?
+  //   share   Noor shares 24 dates equally into 4 boxes. How many dates are in each box?
+  //   group   Noor has 24 dates. Noor puts 4 dates in each box. How many boxes does Noor fill?
+  //   needed  Noor has 26 dates. Each box holds 4 dates. How many boxes are needed for all the dates?   (rounds up)
+  //   full    Noor has 26 dates. Each box holds 4 dates. How many full boxes can Noor make?             (rounds down)
+  var SET = [
+    ['box', 'boxes', 'date', 'dates'], ['bag', 'bags', 'orange', 'oranges'], ['pack', 'packs', 'pencil', 'pencils'],
+    ['tray', 'trays', 'cookie', 'cookies'], ['basket', 'baskets', 'mango', 'mangoes'], ['jar', 'jars', 'candy', 'candies'],
+    ['shelf', 'shelves', 'book', 'books'], ['crate', 'crates', 'melon', 'melons'], ['net', 'nets', 'ball', 'balls'],
+    ['cup', 'cups', 'straw', 'straws'], ['row', 'rows', 'chair', 'chairs'], ['plate', 'plates', 'samosa', 'samosas'],
+    ['carton', 'cartons', 'egg', 'eggs'], ['case', 'cases', 'bottle', 'bottles'], ['tin', 'tins', 'crayon', 'crayons'], ['bag', 'bags', 'marble', 'marbles']];
+  var PLACE_AT = ['at the souq', 'at school', 'at the park', 'at the Corniche', 'at Katara', 'at the desert camp', 'at the market', 'at the club'];
+  // every story starts with the name (the strand checker's rule); 2 frames per kind
+  var FRAMES = {
+    mul: [
+      function (s, n, a, b) { return n + ' has ' + a + ' ' + s[1] + '. Each ' + s[0] + ' has ' + b + ' ' + s[3] + '. How many ' + s[3] + ' does ' + n + ' have in all?'; },
+      function (s, n, a, b, at) { return n + ' sees ' + a + ' ' + s[1] + ' ' + at + '. Each ' + s[0] + ' has ' + b + ' ' + s[3] + '. How many ' + s[3] + ' are there in all?'; }],
+    share: [
+      function (s, n, a, b) { return n + ' shares ' + a + ' ' + s[3] + ' equally into ' + b + ' ' + s[1] + '. How many ' + s[3] + ' are in each ' + s[0] + '?'; },
+      function (s, n, a, b, at) { return n + ' has ' + a + ' ' + s[3] + ' ' + at + '. ' + n + ' puts them equally into ' + b + ' ' + s[1] + '. How many ' + s[3] + ' are in each ' + s[0] + '?'; }],
+    group: [
+      function (s, n, a, b) { return n + ' has ' + a + ' ' + s[3] + '. ' + n + ' puts ' + b + ' ' + s[3] + ' in each ' + s[0] + '. How many ' + s[1] + ' does ' + n + ' fill?'; },
+      function (s, n, a, b, at) { return n + ' sees ' + a + ' ' + s[3] + ' ' + at + '. Each ' + s[0] + ' has ' + b + ' ' + s[3] + '. How many ' + s[1] + ' are there?'; }],
+    needed: [
+      function (s, n, a, b) { return n + ' has ' + a + ' ' + s[3] + '. Each ' + s[0] + ' holds ' + b + ' ' + s[3] + '. How many ' + s[1] + ' are needed for all the ' + s[3] + '?'; },
+      function (s, n, a, b, at) { return n + ' has ' + a + ' ' + s[3] + ' ' + at + '. ' + n + ' puts ' + b + ' ' + s[3] + ' in each ' + s[0] + '. How many ' + s[1] + ' does ' + n + ' need for all the ' + s[3] + '?'; }],
+    full: [
+      function (s, n, a, b) { return n + ' has ' + a + ' ' + s[3] + '. Each ' + s[0] + ' holds ' + b + ' ' + s[3] + '. How many full ' + s[1] + ' can ' + n + ' make?'; },
+      function (s, n, a, b, at) { return n + ' has ' + a + ' ' + s[3] + ' ' + at + '. ' + n + ' puts ' + b + ' ' + s[3] + ' in each ' + s[0] + '. How many ' + s[1] + ' are full?'; }]
+  };
+  // tiers: q is the number of groups (or the share), b the group size; f = tables 2, 5 and 10 only
+  var STORY_TIERS = [
+    { k: 'f25', qlo: 2, qhi: 10, blo: 2, bhi: 10, f: 1, g: ['G2', 'G3'] }, { k: 'fact', qlo: 3, qhi: 12, blo: 3, bhi: 12, g: ['G2', 'G3', 'G4', 'G5'] },
+    { k: '2d1d', qlo: 13, qhi: 99, blo: 3, bhi: 9, g: ['G2', 'G3', 'G4', 'G5'] }, { k: '3d1d', qlo: 100, qhi: 999, blo: 3, bhi: 9, g: ['G3', 'G4', 'G5'] },
+    { k: '2d2d', qlo: 13, qhi: 60, blo: 13, bhi: 40, g: ['G4', 'G5'] }];
+  D.multdiv_story = {
+    label: 'Word problem: multiply or divide (one step)', grades: ['G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) {
+      return STORY_TIERS.filter(function (t) { return t.g.indexOf(P.grade) >= 0; });
+    },
+    defaultTier: function () { return 1; },
+    pick: function (r, t, P) {
+      var kind = P.kind || 'mul';
+      for (var tries = 0; tries < 400; tries++) {
+        var q = ri(r, t.qlo, t.qhi), b = ri(r, t.blo, t.bhi);
+        if (t.f && [2, 5, 10].indexOf(b) < 0) continue;
+        if (!t.f && t.k === 'fact' && ([2, 5, 10].indexOf(b) >= 0 || [2, 5, 10].indexOf(q) >= 0)) continue;
+        if (q === b || (kind === 'needed' && q + 1 === b)) continue;
+        var rem = kind === 'needed' || kind === 'full' ? ri(r, 1, b - 1) : 0;
+        return { kind: kind, q: q, b: b, rem: rem, set: ri(r, 0, SET.length - 1), fr: ri(r, 0, 1), at: ri(r, 0, PLACE_AT.length - 1), name: storyName(r) };
+      }
+      throw new Error('multdiv_story: no numbers');
+    },
+    build: function (v) {
+      var s = SET[v.set], n = v.name, q = v.q, b = v.b, tot = q * b + v.rem, text, ans, steps, unit, mistake;
+      var swap = v.kind === 'mul' && v.fr === 0;
+      if (v.kind === 'mul') {
+        text = FRAMES.mul[v.fr](s, n, fmt(q), fmt(b), PLACE_AT[v.at]); ans = q * b; unit = s[3];
+        steps = [{ text: fmt(q) + ' groups of ' + fmt(b) + '. Multiply.', change: fmt(q) + ' × ' + fmt(b), say: 'Equal groups: we multiply.' },
+          { text: 'Work it out.', change: fmt(q) + ' × ' + fmt(b) + ' = ' + fmt(ans), say: 'Multiply the numbers.' },
+          { text: 'Write the answer with its unit.', change: fmt(ans) + ' ' + unit, say: 'There are ' + fmt(ans) + ' ' + unit + '.' }];
+        mistake = fmt(q + b) + ' = added, not multiplied.';
+      } else if (v.kind === 'share' || v.kind === 'group') {
+        var size = v.kind === 'share' ? q : b, parts = v.kind === 'share' ? b : q;
+        text = FRAMES[v.kind][v.fr](s, n, fmt(tot), fmt(v.kind === 'share' ? b : b), PLACE_AT[v.at]);
+        ans = v.kind === 'share' ? q : q; unit = v.kind === 'share' ? s[3] : s[1];
+        steps = [{ text: v.kind === 'share' ? 'Share ' + fmt(tot) + ' into ' + fmt(b) + ' equal groups.' : 'How many groups of ' + fmt(b) + ' in ' + fmt(tot) + '?', change: fmt(tot) + ' ÷ ' + fmt(b), say: 'Equal groups: we divide.' },
+          { text: 'Work it out.', change: fmt(tot) + ' ÷ ' + fmt(b) + ' = ' + fmt(ans), say: 'Check: ' + fmt(ans) + ' × ' + fmt(b) + ' = ' + fmt(tot) + '.' },
+          { text: 'Write the answer with its unit.', change: fmt(ans) + ' ' + unit, say: 'The answer is ' + fmt(ans) + ' ' + unit + '.' }];
+        mistake = fmt(tot - b) + ' = subtracted, not divided.';
+        void size; void parts; void swap;
+      } else {
+        var up = v.kind === 'needed';
+        text = FRAMES[v.kind][v.fr](s, n, fmt(tot), fmt(b), PLACE_AT[v.at]); ans = up ? q + 1 : q; unit = s[1];
+        steps = [{ text: 'How many groups of ' + fmt(b) + ' in ' + fmt(tot) + '?', change: fmt(tot) + ' ÷ ' + fmt(b) + ' = ' + fmt(q) + ' r ' + v.rem, say: 'Divide. There is a remainder.' },
+          { text: up ? 'The ' + v.rem + ' left need one more ' + s[0] + '.' : 'The ' + v.rem + ' left do not fill a ' + s[0] + '.', change: up ? fmt(q) + ' + 1 = ' + fmt(ans) : fmt(q) + ' full ' + s[1], say: up ? 'Every one needs a place, so add 1.' : 'Only count the full ones.' },
+          { text: 'Write the answer with its unit.', change: fmt(ans) + ' ' + unit, say: 'The answer is ' + fmt(ans) + ' ' + unit + '.' }];
+        mistake = up ? fmt(q) + ' = forgot the ' + v.rem + ' left over.' : fmt(q + 1) + ' = counted the part-full ' + s[0] + ' too.';
+      }
+      var sent = text.match(/[^.?]+[.?]/g).map(function (x) { return x.trim(); });
+      return {
+        story: sent.slice(0, -1).join(' '), prompt: sent[sent.length - 1], frame: '[] ' + unit, picture: '', ans: [fmt(ans)], steps: steps,
+        mistake: mistake, meta: { kind: v.kind, q: q, b: b, rem: v.rem }
+      };
+    }
+  };
 
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });
   var api = { strand: 'multdiv', strandId: 'multiplication-division-operations', types: Object.keys(D), defs: D };
