@@ -1,4 +1,17 @@
-# Coordinator progress (5 Dec)
+# Coordinator progress (5 Dec, end)
+
+## Start here (next coordinator)
+- Jobs for later this week, one session each, in priority order with ready prompts: `handoff/NEXT_JOBS.md`.
+- simplify-home was told to HOLD the Stations build (usage low); branch `stations` exists at 29479cb3f with no work.
+- Main passes every merge-rule test (5 Dec, after 63820fb06): menus 110/0, lessonlist 3057/0, paper_player 134/0, papers_land 3939/0, home 144/0, guide_tabs 660/0, probsteps 172/0, check_guide3 0, escape_scan 0, publish --check OK. cards_test has 32 old PK fails (also on main).
+- Old sessions cannot attach awsajmath (same repo name). Some push through the old timjmills URL redirect, some get 403. Start ALL new work in new sessions with awsajmath/awsajacademymath as the source.
+- Everything from these sessions is in main: lesson-errors-4, tools-frame, player-requests, paper-pilot, cpv-lesson-fixes (+ scripts), cards-complete, domain-old-look, assessment-player, regen-engine-2, regen-strands, guide3, ops-algebra-strand, us-titles-wording, audit-assessments, warmups-ladder, stations-mockups.
+- picture-fixes (session_013pHDnMiwiQbcm1jsfV6TfC): G2 work SAVED on branch picture-fixes (bd85449be, pushed via the old URL redirect) but not ready: G2 re-render in progress. It will merge main, run the full test list and report. G3/G4/G5 branches conflict heavily with main; same route after G2.
+- Running: grids (session_013pHDnNh1edutCukjuzFMkP), slide grid hook + even calc grids. Merge after its tests.
+- Waiting: warmups-all (Tim's own session), then warmups-fitloop-2 on top.
+- Stations: Tim picked A with the 5 Dec decisions (SPED_ELL_DECISIONS.md "Stations timing"). Not built: start a new session for it.
+- Next jobs, not started (Tim said hold, low usage): full-screen link on every page (player already has it); K/PK4 warm-up overflow (paper-pilot measured 107 cells in ~95 lessons, mostly counter rows and number lines wider than the card; it has a check script); G3-G5 picture fixes; wording-2 (Unit test/Pre-test/Post-test wording, needs generators + re-render); render_site should call land_papers.write_parts; help pages later.
+
 
 Repo moved: awsajmath/awsajacademymath (site https://awsajmath.github.io/awsajacademymath/). Main was e600d3a9b at the start of 5 Dec.
 
@@ -18,6 +31,7 @@ Main is the source of truth. Merge rule: merge a branch only after its tests pas
 | lesson-errors-4 | session_013pHDnLrgmr4XPgYEuqJJep | Ready: main merged (G1 picture fixes), all merge-rule tests pass (check_guide3 0, escape_scan 0, calc_grid 0, menus, lessonlist, paper_player, papers_land, home, guide_tabs, publish --check). G5/G2 fixes, double-escape fix, decimal-circle fix, calc grid fix (1,027 pages re-printed), brackets kept. Details: `handoff/lesson-errors/STATUS.md`. |
 | tools-frame | session_013pHDnPdFhyC1iDqyqTzWJi | All 67 tools: Clear, icons, tool follows problem + Next tool, Show steps rewrite. Full six-suite run in progress. Its aplus_test update fixes main's tool-placement failures. |
 | player-requests | session_013pHDnMoPbyPu11Bj1SGELn | Ready to merge: probsteps parts 1-3 done (Steps on every problem with steps data; from the PDF view; pen on the steps; the Guide panel follows the steps with its own arrows, dots per step grouped by part and a link toggle), corner buttons, aplus_test player-side fixes. Tests (each alone): probsteps 172/0, probsteps2 74/0, probsteps3 64/0, guide_tabs 660/0, simplify_guide 96/0, paper_player 134/0, simplify_bar 408/0, regen_buttons 110/0, player_requests 54/0, menus 106/0. aplus_test: one left ('tabs and width remembered', not in --quick) fails on main too: tools-frame. |
+| fullscreen-link | session_013pHDnMoPbyPu11Bj1SGELn | Ready to merge (from origin/main): lessons/player/fullscreen-link.js opens the exact page, slide, view and PDF page in a new tab full screen (toolbar button in the player, small corner icon elsewhere). Tests: fullscreen_link 23/0, simplify_bar 408/0, player_requests 54/0, paper_player 134/0, menus 110/0. Home app: simplify-home asked to add the script tag to index.html. Status: handoff/fullscreen-link/STATUS.md. |
 | picture-fixes | session_013pHDnMiwiQbcm1jsfV6TfC | G1 merged; G2 next. Left: ~60 hold-up boards need nopencil.js fix; 31 small paper clocks. |
 | paper-pilot | session_013pHDnLusWSzzEaBohieenV | Joined digit boxes on warm-up slides: G2 done, G1 next, then G3-G5; K/PK4 after cpv lands. |
 | cpv-lesson-fixes | session_013pHDnMav1wtUnoFcyYNhhK | Merge main, re-render K/PK4, revert strand-measurement, guide3 0. |

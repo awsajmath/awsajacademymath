@@ -1,0 +1,54 @@
+# Next jobs (written 5 Dec, for later this week)
+
+Run one session at a time, in this order. Start each as a NEW session with **awsajmath/awsajacademymath** as its source (old sessions cannot attach it). Paste the "Prompt" block as the first message.
+
+**Using another Claude account:** that account must have GitHub access to the awsajmath organization (connect GitHub in that account, and the Claude GitHub App must be allowed on awsajmath/awsajacademymath). Sessions on another account cannot message this account's sessions, so every job reports by pushing its branch and writing `handoff/<job>/STATUS.md` (head, test counts, screenshot paths, questions for Tim). The coordinator reads those files. Session ids below are from the 5 Dec account and are for reference only.
+
+Every job uses the same rules and tests:
+
+**Rules (all jobs):** work on your own branch from origin/main; never push to main (the coordinator merges). Never commit lessons/index.json. Never touch lessons/tests/strand-measurement. Use "assessment" and "instructional assistant". No em dashes. After any render run `python3 lessons/_kit/land_papers.py --parts-only`.
+
+**Tests (all jobs, before reporting ready):** merge origin/main, serve the repo root with `python3 -m http.server <port>`, then with `NODE_PATH=$(npm root -g)`:
+`node lessons/_kit/handoff/team/tests/<name>_test.js <port>` for menus, lessonlist, paper_player, papers_land, home, guide_tabs, probsteps (all 0 failed);
+`python3 lessons/guide3/check_guide3.py` (0 failures); `python3 lessons/_kit/handoff/team/tests/escape_scan_test.py` (0 failed); `python3 lessons/_kit/publish.py --check` (OK). Then `git checkout -- lessons/_kit/handoff/team/qa`.
+Main passed all of these on 5 Dec (menus 110, lessonlist 3057, paper_player 134, papers_land 3939, home 144, guide_tabs 660, probsteps 172). cards_test has 32 old PK fails that are also on main.
+
+Each job writes `handoff/<job>/STATUS.md` and saves screenshots there.
+
+---
+
+## 0. Coordinator (run first, or alongside any job)
+Prompt:
+> You are the coordinator for the Awsaj Academy K-5 math site (repo awsajmath/awsajacademymath, main is the source of truth; site https://awsajmath.github.io/awsajacademymath/). Read handoff/COORD_PROGRESS.md, handoff/SPED_ELL_DECISIONS.md and handoff/NEXT_JOBS.md. Then: (1) read each job's handoff/<job>/STATUS.md; merge `grids` and `picture-fixes` (G2) only after the full test list in NEXT_JOBS.md passes on the merge (picture-fixes ran only check_guide3 and menus); (2) merge warmups-all when it passes the tests, then warmups-fitloop-2. Ask Tim one question at a time with a recommendation, show screenshots, keep replies short.
+
+## 1. Stations view (mockup A): branch `stations`
+Why first: Tim picked it on 5 Dec; it is a new teacher feature. Branch `stations` already exists at 29479cb3f (no work on it yet).
+Prompt:
+> Build the Stations view for every lesson, from mockup A (handoff/mockups/stations/A.png, build.js there injects it into the home page). Follow handoff/SPED_ELL_DECISIONS.md sections "Station rotation", "Stations timing" exactly: three cards side by side (Lesson with the teacher; Small group instruction with the instructional assistant = the previous lesson on Standard pacing, its guide SAY lines; Independent practice) with the rotation table under them. Groups 2 or 3; minutes buttons 15 / 18 / 20, 15 default (3 x 15 = 45). A working round timer: Start counts down from the chosen minutes, shows clearly when time is up, then moves the rotation table to the next round. Independent station: the same 3 steps every day (get it, answer, check), replacing the 7-picture checklist; default work is the warm-up on the front and a full page of fluency on the back, sized to fill the station; the teacher can switch to the lesson sheet, the homework or IXL. Reach it from each lesson (a Stations button on the lesson row and in the player). Push a first screenshot to handoff/stations/ early so Tim can check the look. Use branch `stations`. [Then the shared Rules and Tests from handoff/NEXT_JOBS.md; report in STATUS.md.]
+
+## 2. Full-screen link on every page: branch `fullscreen-link-2`
+DONE in the player and paper player (merged 5 Dec: lessons/player/fullscreen-link.js, window.AwsajFullLink, test fullscreen_link_test.js 23/0). LEFT: the home app (index.html) and the other non-player pages (domain/pacing, tools, tracker, pd, guides) need the same file loaded (`<script src="lessons/player/fullscreen-link.js">`) plus their own state in the URL. Use the prompt below for those pages only.
+Prompt:
+> Add a small full-screen link, icon only (aria-label and tooltip "Open full screen in a new tab"), to EVERY page and in the lesson player. It opens the exact current page in a new tab: same lesson, same slide or PDF page, same view (Slides/PDF, guide panel, open tool). The player already has one (find it in lessons/player/, grep for fullscreen / target=_blank) and reuse its icon and state-to-URL logic so all pages match. Where a page keeps state only in memory, put it in the URL so the new tab restores it. Same corner everywhere, never covering content, AA contrast, touch friendly. Cover every HTML entry page (home app, domain/pacing pages, lesson pages, paper player, tools, tracker, pd, guides); for generated pages change the template and re-render. Add lessons/_kit/handoff/team/tests/fullscreen_link_test.js (open a sample of each page type, click the icon, check the new tab is on the same slide/page/view). Screenshots: home, a slide, the PDF view, a tool. [Shared Rules and Tests in handoff/NEXT_JOBS.md; report in STATUS.md.]
+
+## 3. K and PK4 warm-up pictures that overflow: branch `kpk-warmup-overflow`
+Known: paper-pilot measured 107 cells in about 95 lessons (e.g. k-1-less, k-count-objects, k-doubles, k-number-bonds-to-10, pk-compare-amounts, pk-composition): counter rows and number lines wider than the warm-up card, crossing its left edge.
+Prompt:
+> Fix the K and PK4 warm-up pictures that overflow their card. Measure every K and PK4 warm-up slide in Chromium at 1366x768 (picture/svg box vs its card); list them in handoff/kpk-warmup-overflow/LIST.md (expect about 107 cells in about 95 lessons). Fix at the source (generator, defs or CSS, never hand-edit output) so pictures scale to fit with all content visible; keep paper-pilot's joined answer boxes intact (k-order-numbers-to-20 and k-subtraction-on-a-number-line put the box under the picture). Re-render K and PK4, re-measure to 0. Before/after screenshots. [Shared Rules and Tests in handoff/NEXT_JOBS.md; report in STATUS.md.]
+
+## 4. Picture fixes G3, G4, G5: one session per grade, branches `picture-fixes-g3`, `-g4`, `-g5`
+The old branches conflict with main on 400 to 1,700 generated files each. Do not hand-merge PDFs.
+Prompt (change the grade):
+> Finish the G3 picture fixes. Start from origin/main. The old work is on branch picture-fixes-g3 (also see picture-fixes for G1/G2 and the shared clock in lessons/_kit/clock.py); the faults list is handoff/picture-audit/G3.md and handoff/picture-audit/SUMMARY.md (fix the "wrong" rows first, then "misleading"). Take the SOURCE changes (defs, helpers, guide3 files) from the old branch onto a fresh branch from main, keep main's version of every generated file, then re-render all G3 lessons and realign guide3 (check_guide3 must be 0). Before/after crops for 5 fixes. [Shared Rules and Tests in handoff/NEXT_JOBS.md; report in STATUS.md.]
+
+## 5. Small leftovers (one session): branch `leftovers-1`
+Prompt:
+> Do these small items, one commit each: (a) lessons/_kit/render_site.py: after writing exit.json, call land_papers.write_parts(slug) so parts.json never goes stale (papers_land failed 123 on 5 Dec for this reason). (b) G4 Multiplication and Division level post-assessment item 3 (area model 31 x 12): the five-part joined answer runs past the page; fix in paper-pilot's renderer and rebuild that assessment. (c) PD guides still say "7 strands": fix in lessons/pd/build_pd.py, build_quick_guides.py, streams.html (there are 8 strands now, with Operations and Algebra), rebuild. (d) Wording: assessment papers still say "Unit test", "Pre-test", "Post-test"; change the generators to Tim's wording (see handoff/us-titles-wording/STATUS.md and handoff/audit-assessments/STATUS.md) and re-render the assessments. [Shared Rules and Tests in handoff/NEXT_JOBS.md; report in STATUS.md.]
+
+## 6. Needs Tim (no session until he decides)
+- Ops-algebra: review handoff/ops-algebra-strand/review/review.pdf (30 new strand items + 2 G3 replacements), then a session runs strand_items_build.py and render_strand_test.py; Record Sheet changes (SHEET_CHANGES.md); Google Forms for new/renamed assessments.
+- Printed steps key: not decided.
+- Drive upload at the end; Cloudflare deploy needs a token.
+
+## 7. Later: help pages
+> Build a help page for each tool and each page of the site (SPED_ELL_DECISIONS.md "Help pages"). Only when the pages above are final.
