@@ -366,3 +366,8 @@ New (5 Dec):
 - **G1 chart homework still over one page (tally charts, block diagrams, pictograms):** 1 Before card.
 - **G4 guide:** write lesson-specific SAY / ASK / LOOK lines for the 35 slides left with neutral lines after the G4 re-render.
 - **G2 sheet pictures (Tim, 5 Dec, night):** bigger pictures on paper come first; when that fills Extra Practice, the lowest-priority Extra We Do moves to slides only. G2 millimetres Exit 2 uses a shorter ruler (0 to 8 cm) drawn larger. Other grades opt in picture by picture (one line per def), not by raising the 80 mm cap for everyone.
+
+## Interactive at-a-glance strips and buttons on the problem (Tim, 5 Dec, night)
+- **Domain "at a glance" strip** (domain/pacing page: Standard, Priority and Essential pacing; lessons row, units row, other lessons, legend): every square, unit bar and dashed "other lesson" box opens a pop-up for what it stands for: the lesson (title, date or week, Slides / PDF / Print, Teach and Parts) or the unit (its lessons and its assessments). **Show the assessments on the strip too** (pre-assessment and post-assessment, and any rung or strand assessment, marked in place) for each pacing, also with pop-ups (open, print, Google Form).
+- **Intervention pathway:** the same for its similar strip (critical path and full chain): each rung and lesson opens a pop-up with the lesson or assessment.
+- **Buttons on the problem:** the Steps button and the Regenerate (Easier / Same / Harder) and Practice buttons sit inside the problem box they belong to, in every view (slides, PDF view, sheets, papers). Not in a side column beside the page where they line up with the wrong problem (Tim's screenshot: "Warm 1" and "Warm 2" Steps buttons both beside problem 2 in the PDF view).
