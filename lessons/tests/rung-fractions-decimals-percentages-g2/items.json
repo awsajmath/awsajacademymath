@@ -1,7 +1,7 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.fractions-decimals-percentages.G2",
- "name": "Fractions, Decimals and Percentages, Grade 2",
+ "name": "Fractions, Decimals and Percentages",
  "grade": "G2",
  "strand": "Fractions, Decimals and Percentages",
  "slug": "rung-fractions-decimals-percentages-g2",
@@ -31,7 +31,7 @@
     {
      "id": "G2_Partition_rectangle_rows_columns_squares",
      "title": "Partition a rectangle into rows and columns of squares",
-     "week": "W26",
+     "week": "W25",
      "codes": [
       "2.G.A.2"
      ],
@@ -40,7 +40,7 @@
     {
      "id": "G2_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W27",
+     "week": "W26",
      "codes": [
       "2.G.A.3"
      ],
@@ -103,7 +103,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-fractions-decimals-percentages-g2/rung-pre.pdf",
      "key": "rung-fractions-decimals-percentages-g2/rung-pre-key.pdf",
      "pages": 2,
@@ -115,6 +115,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
        "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -131,13 +133,15 @@
        "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ rows ___ in each row ___ squares",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-pre-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "rect_grid"
        },
@@ -150,6 +154,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
        "form_prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares. ___ squares",
        "form": "as on paper",
@@ -165,13 +171,15 @@
        "help": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ squares",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "rect_grid"
        },
@@ -184,6 +192,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "All 3 parts are shaded. Complete.",
        "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -199,13 +209,15 @@
        "help": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ thirds = 1 whole",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-pre-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "BAR"
        },
@@ -218,6 +230,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "1 half is shaded. How much more makes 1 whole?",
        "form_prompt": "1 half is shaded. How much more makes 1 whole?",
        "form": "as on paper",
@@ -237,13 +251,15 @@
        "help": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"2 halves\", \"1 half\", \"1 third\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"2 halves\", \"1 half\", \"1 third\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "2 halves 1 half 1 third",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-pre-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": "BAR"
        },
@@ -253,7 +269,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-fractions-decimals-percentages-g2/rung-post.pdf",
      "key": "rung-fractions-decimals-percentages-g2/rung-post-key.pdf",
      "pages": 2,
@@ -265,6 +281,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
        "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -281,13 +299,15 @@
        "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ rows ___ in each row ___ squares",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-post-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W25",
         "problem": "You Do 3",
         "helper": "rect_grid"
        },
@@ -300,6 +320,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.",
        "form_prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares. ___ squares",
        "form": "as on paper",
@@ -315,13 +337,15 @@
        "help": "Say: \"1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ squares",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -334,6 +358,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "All the parts are shaded. Complete.",
        "form_prompt": "All the parts are shaded. Complete. ___ halves = 1 whole",
        "form": "as on paper",
@@ -349,13 +375,15 @@
        "help": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank halves = 1 whole\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank halves = 1 whole\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ halves = 1 whole",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-post-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "PIE"
        },
@@ -368,14 +396,16 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "Shade more parts to make 1 whole.",
-       "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "form_prompt": "Shade more parts to make 1 whole. I shade ___ more thirds.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
        "paper_answer": "Shade 2 more",
        "answer_full": "Shade 2 more. 1 third and 2 thirds make 1 whole.",
@@ -383,13 +413,15 @@
        "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"I shade blank more thirds.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"I shade blank more thirds.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "I shade ___ more thirds.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-post-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "BAR"
        },

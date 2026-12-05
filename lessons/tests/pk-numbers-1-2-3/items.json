@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.CC.2",
  "name": "Numbers 1, 2 & 3",
  "grade": "PK",
@@ -118,7 +118,7 @@
       "level": "WARN",
       "where": "PK.CC.2 Standard pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_1_less as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
@@ -130,13 +130,13 @@
       "level": "WARN",
       "where": "PK.CC.2 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Find_1_2_and_3 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Find_1_2_and_3 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.2 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Subitise_1_2_and_3 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Subitise_1_2_and_3 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -154,22 +154,22 @@
       "level": "WARN",
       "where": "PK.CC.2 Standard post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_1_less as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.2 Standard post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Composition_of_1_2_and_3 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Composition_of_1_2_and_3 as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-1-2-3/standard-pre.pdf",
      "key": "pk-numbers-1-2-3/standard-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 7,
      "items": [
       {
@@ -179,6 +179,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Circle the cards that show 2.",
        "form_prompt": "Circle the cards that show 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -215,20 +217,22 @@
        "ccss": [
         "K.CC.B.5"
        ],
-       "prompt": "Look at the dots. Show how many on your fingers.",
-       "form_prompt": "Look at the dots. Show how many on your fingers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Look at the dots. Circle how many.",
+       "form_prompt": "Look at the dots. Circle how many.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "3, shows 3 fingers without counting each dot",
-       "answer_full": "3, shows 3 fingers without counting each dot",
+       "paper_answer": "3",
+       "answer_full": "3 (the last card), seen without counting each dot. Then shows 3 fingers",
        "points": 1,
-       "help": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Look at the dots. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Look at the dots. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -240,7 +244,7 @@
         "url": "/lessons/pk-subitise-1-2-and-3/",
         "week": "W04",
         "problem": "Exit ticket 1",
-        "helper": "P"
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -252,6 +256,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Put 3 counters on the five frame.",
        "form_prompt": "Put 3 counters on the five frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -261,8 +267,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "3 counters; touch-counts: “There are 3 altogether.”",
-       "answer_full": "3 counters; touch-counts: “There are 3 altogether.”",
+       "paper_answer": "3 counters; touch-counts: “There are 3 in all.”",
+       "answer_full": "3 counters; touch-counts: “There are 3 in all.”",
        "points": 1,
        "help": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -288,8 +294,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -324,20 +332,22 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Cross out 1 balloon.",
+       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "left",
        "accept": [
-        "4"
+        "left"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (“1 less than 5 is 4”)",
+       "paper_answer": "1 balloon crossed out; 2 balloons left",
+       "answer_full": "1 balloon crossed out; 2 balloons left",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -348,8 +358,8 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W05",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -360,8 +370,10 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Put 3 cubes in the 2 hoops.",
-       "form_prompt": "Put 3 cubes in the 2 hoops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Draw 3 dots in the 2 hoops.",
+       "form_prompt": "Draw 3 dots in the 2 hoops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -369,11 +381,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "any split, e.g. “3 is made up of 1 and 2.”",
-       "answer_full": "any split, e.g. “3 is made up of 1 and 2.”",
+       "paper_answer": "any split, e.g",
+       "answer_full": "any split, e.g. 1 dot and 2 dots: “3 is made up of 1 and 2.”",
        "points": 1,
-       "help": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 3 dots in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 3 dots in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -393,10 +405,10 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-1-2-3/standard-post.pdf",
      "key": "pk-numbers-1-2-3/standard-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 7,
      "items": [
       {
@@ -406,6 +418,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Circle the cards that show 3.",
        "form_prompt": "Circle the cards that show 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -430,7 +444,7 @@
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
         "week": "W04",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
@@ -442,6 +456,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Circle the plates with 2 dots.",
        "form_prompt": "Circle the plates with 2 dots. Which one? Type first, second or third.",
        "form": "rephrased",
@@ -466,7 +482,7 @@
         "title": "Subitize 1, 2 and 3",
         "url": "/lessons/pk-subitise-1-2-and-3/",
         "week": "W04",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
@@ -479,6 +495,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Count the apples. Circle the number.",
        "form_prompt": "Count the apples. Circle the number.",
        "form": "as on paper",
@@ -515,8 +533,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "2 balls, 1 more. Circle how many.",
-       "form_prompt": "2 balls, 1 more. Circle how many.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "2 balls. 1 more. How many now? Circle the number.",
+       "form_prompt": "2 balls. 1 more. How many now? Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -527,8 +547,8 @@
        "paper_answer": "3",
        "answer_full": "3",
        "points": 1,
-       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -551,20 +571,22 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form_prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "1 balloon crossed out; 2 balloons left",
-       "answer_full": "1 balloon crossed out; 2 balloons left",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -575,7 +597,7 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W05",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -587,6 +609,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
        "prompt": "Draw 3 sheep in the 2 fields.",
        "form_prompt": "Draw 3 sheep in the 2 fields. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -611,7 +635,7 @@
         "title": "Composition of 1, 2 and 3",
         "url": "/lessons/pk-composition-of-1-2-and-3/",
         "week": "W06",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "fields"
        },
        "how": "as in the lesson, no number to change",
@@ -715,7 +739,7 @@
       "level": "WARN",
       "where": "PK.CC.2 Priority pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_1_less as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
@@ -727,13 +751,13 @@
       "level": "WARN",
       "where": "PK.CC.2 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Find_1_2_and_3 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Find_1_2_and_3 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.2 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Subitise_1_2_and_3 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Subitise_1_2_and_3 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -751,22 +775,22 @@
       "level": "WARN",
       "where": "PK.CC.2 Priority post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_1_less as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.2 Priority post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Composition_of_1_2_and_3 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Composition_of_1_2_and_3 as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-1-2-3/priority-pre.pdf",
      "key": "pk-numbers-1-2-3/priority-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 7,
      "items": [
       {
@@ -776,6 +800,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Circle the cards that show 2.",
        "form_prompt": "Circle the cards that show 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -812,20 +838,22 @@
        "ccss": [
         "K.CC.B.5"
        ],
-       "prompt": "Look at the dots. Show how many on your fingers.",
-       "form_prompt": "Look at the dots. Show how many on your fingers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Look at the dots. Circle how many.",
+       "form_prompt": "Look at the dots. Circle how many.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "3, shows 3 fingers without counting each dot",
-       "answer_full": "3, shows 3 fingers without counting each dot",
+       "paper_answer": "3",
+       "answer_full": "3 (the last card), seen without counting each dot. Then shows 3 fingers",
        "points": 1,
-       "help": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Look at the dots. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Look at the dots. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -837,7 +865,7 @@
         "url": "/lessons/pk-subitise-1-2-and-3/",
         "week": "W04",
         "problem": "Exit ticket 1",
-        "helper": "P"
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -849,6 +877,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Put 3 counters on the five frame.",
        "form_prompt": "Put 3 counters on the five frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -858,8 +888,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "3 counters; touch-counts: “There are 3 altogether.”",
-       "answer_full": "3 counters; touch-counts: “There are 3 altogether.”",
+       "paper_answer": "3 counters; touch-counts: “There are 3 in all.”",
+       "answer_full": "3 counters; touch-counts: “There are 3 in all.”",
        "points": 1,
        "help": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -885,8 +915,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -921,20 +953,22 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Cross out 1 balloon.",
+       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "left",
        "accept": [
-        "4"
+        "left"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (“1 less than 5 is 4”)",
+       "paper_answer": "1 balloon crossed out; 2 balloons left",
+       "answer_full": "1 balloon crossed out; 2 balloons left",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -945,8 +979,8 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -957,8 +991,10 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Put 3 cubes in the 2 hoops.",
-       "form_prompt": "Put 3 cubes in the 2 hoops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Draw 3 dots in the 2 hoops.",
+       "form_prompt": "Draw 3 dots in the 2 hoops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -966,11 +1002,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "any split, e.g. “3 is made up of 1 and 2.”",
-       "answer_full": "any split, e.g. “3 is made up of 1 and 2.”",
+       "paper_answer": "any split, e.g",
+       "answer_full": "any split, e.g. 1 dot and 2 dots: “3 is made up of 1 and 2.”",
        "points": 1,
-       "help": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 3 dots in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 3 dots in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -990,10 +1026,10 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-1-2-3/priority-post.pdf",
      "key": "pk-numbers-1-2-3/priority-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 7,
      "items": [
       {
@@ -1003,6 +1039,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Circle the cards that show 3.",
        "form_prompt": "Circle the cards that show 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1027,7 +1065,7 @@
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
         "week": "W04",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
@@ -1039,6 +1077,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Circle the plates with 2 dots.",
        "form_prompt": "Circle the plates with 2 dots. Which one? Type first, second or third.",
        "form": "rephrased",
@@ -1063,7 +1103,7 @@
         "title": "Subitize 1, 2 and 3",
         "url": "/lessons/pk-subitise-1-2-and-3/",
         "week": "W04",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
@@ -1076,6 +1116,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Count the apples. Circle the number.",
        "form_prompt": "Count the apples. Circle the number.",
        "form": "as on paper",
@@ -1112,8 +1154,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "2 balls, 1 more. Circle how many.",
-       "form_prompt": "2 balls, 1 more. Circle how many.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "2 balls. 1 more. How many now? Circle the number.",
+       "form_prompt": "2 balls. 1 more. How many now? Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1124,8 +1168,8 @@
        "paper_answer": "3",
        "answer_full": "3",
        "points": 1,
-       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1148,20 +1192,22 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form_prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "1 balloon crossed out; 2 balloons left",
-       "answer_full": "1 balloon crossed out; 2 balloons left",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1172,7 +1218,7 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W06",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1184,6 +1230,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
        "prompt": "Draw 3 sheep in the 2 fields.",
        "form_prompt": "Draw 3 sheep in the 2 fields. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1208,7 +1256,7 @@
         "title": "Composition of 1, 2 and 3",
         "url": "/lessons/pk-composition-of-1-2-and-3/",
         "week": "W06",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "fields"
        },
        "how": "as in the lesson, no number to change",
@@ -1312,7 +1360,7 @@
       "level": "WARN",
       "where": "PK.CC.2 Essential pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_1_less as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1324,13 +1372,13 @@
       "level": "WARN",
       "where": "PK.CC.2 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Find_1_2_and_3 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Find_1_2_and_3 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.2 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Subitise_1_2_and_3 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Subitise_1_2_and_3 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1348,22 +1396,22 @@
       "level": "WARN",
       "where": "PK.CC.2 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_1_less as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.2 Essential post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Composition_of_1_2_and_3 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Composition_of_1_2_and_3 as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-1-2-3/essential-pre.pdf",
      "key": "pk-numbers-1-2-3/essential-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 7,
      "items": [
       {
@@ -1373,6 +1421,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Circle the cards that show 2.",
        "form_prompt": "Circle the cards that show 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1409,20 +1459,22 @@
        "ccss": [
         "K.CC.B.5"
        ],
-       "prompt": "Look at the dots. Show how many on your fingers.",
-       "form_prompt": "Look at the dots. Show how many on your fingers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Look at the dots. Circle how many.",
+       "form_prompt": "Look at the dots. Circle how many.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "3, shows 3 fingers without counting each dot",
-       "answer_full": "3, shows 3 fingers without counting each dot",
+       "paper_answer": "3",
+       "answer_full": "3 (the last card), seen without counting each dot. Then shows 3 fingers",
        "points": 1,
-       "help": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Look at the dots. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Look at the dots. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1434,7 +1486,7 @@
         "url": "/lessons/pk-subitise-1-2-and-3/",
         "week": "W04",
         "problem": "Exit ticket 1",
-        "helper": "P"
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1446,6 +1498,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Put 3 counters on the five frame.",
        "form_prompt": "Put 3 counters on the five frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1455,8 +1509,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "3 counters; touch-counts: “There are 3 altogether.”",
-       "answer_full": "3 counters; touch-counts: “There are 3 altogether.”",
+       "paper_answer": "3 counters; touch-counts: “There are 3 in all.”",
+       "answer_full": "3 counters; touch-counts: “There are 3 in all.”",
        "points": 1,
        "help": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1482,8 +1536,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1518,20 +1574,22 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Cross out 1 balloon.",
+       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "left",
        "accept": [
-        "4"
+        "left"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (“1 less than 5 is 4”)",
+       "paper_answer": "1 balloon crossed out; 2 balloons left",
+       "answer_full": "1 balloon crossed out; 2 balloons left",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1542,8 +1600,8 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1554,8 +1612,10 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Put 3 cubes in the 2 hoops.",
-       "form_prompt": "Put 3 cubes in the 2 hoops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Draw 3 dots in the 2 hoops.",
+       "form_prompt": "Draw 3 dots in the 2 hoops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1563,11 +1623,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "any split, e.g. “3 is made up of 1 and 2.”",
-       "answer_full": "any split, e.g. “3 is made up of 1 and 2.”",
+       "paper_answer": "any split, e.g",
+       "answer_full": "any split, e.g. 1 dot and 2 dots: “3 is made up of 1 and 2.”",
        "points": 1,
-       "help": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 3 dots in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 3 dots in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1587,10 +1647,10 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-1-2-3/essential-post.pdf",
      "key": "pk-numbers-1-2-3/essential-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 7,
      "items": [
       {
@@ -1600,6 +1660,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Circle the cards that show 3.",
        "form_prompt": "Circle the cards that show 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1624,7 +1686,7 @@
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
         "week": "W04",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
@@ -1636,6 +1698,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Circle the plates with 2 dots.",
        "form_prompt": "Circle the plates with 2 dots. Which one? Type first, second or third.",
        "form": "rephrased",
@@ -1660,7 +1724,7 @@
         "title": "Subitize 1, 2 and 3",
         "url": "/lessons/pk-subitise-1-2-and-3/",
         "week": "W04",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
@@ -1673,6 +1737,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Count the apples. Circle the number.",
        "form_prompt": "Count the apples. Circle the number.",
        "form": "as on paper",
@@ -1709,8 +1775,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "2 balls, 1 more. Circle how many.",
-       "form_prompt": "2 balls, 1 more. Circle how many.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "2 balls. 1 more. How many now? Circle the number.",
+       "form_prompt": "2 balls. 1 more. How many now? Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1721,8 +1789,8 @@
        "paper_answer": "3",
        "answer_full": "3",
        "points": 1,
-       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1745,20 +1813,22 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form_prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "1 balloon crossed out; 2 balloons left",
-       "answer_full": "1 balloon crossed out; 2 balloons left",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1769,7 +1839,7 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W06",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1781,6 +1851,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
        "prompt": "Draw 3 sheep in the 2 fields.",
        "form_prompt": "Draw 3 sheep in the 2 fields. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1805,7 +1877,7 @@
         "title": "Composition of 1, 2 and 3",
         "url": "/lessons/pk-composition-of-1-2-and-3/",
         "week": "W06",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "fields"
        },
        "how": "as in the lesson, no number to change",

@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.OA.1",
  "name": "Addition & Subtraction",
  "grade": "PK",
@@ -150,7 +150,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-addition-subtraction/standard-pre.pdf",
      "key": "pk-addition-subtraction/standard-pre-key.pdf",
      "pages": 2,
@@ -163,17 +163,20 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Start with 4. Add 3 more. Circle how many now.",
        "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "7",
+       "answer": "7: “First there were 4",
        "accept": [
-        "7"
+        "7: “First there were 4",
+        "7: “first there were 4"
        ],
        "paper_answer": "7: “First there were 4",
-       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 altogether.”",
+       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
        "points": 1,
        "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -200,6 +203,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count all the counters. Circle how many.",
        "form_prompt": "Count all the counters. Circle how many.",
        "form": "as on paper",
@@ -237,6 +242,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
@@ -274,6 +281,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form": "as on paper",
@@ -311,6 +320,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 7 buns. Take away 3. Circle how many are left.",
        "form_prompt": "First 7 buns. Take away 3. Circle how many are left.",
        "form": "as on paper",
@@ -348,6 +359,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 5. Now 2. Circle how many were taken away.",
        "form_prompt": "First 5. Now 2. Circle how many were taken away.",
        "form": "as on paper",
@@ -381,7 +394,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-addition-subtraction/standard-post.pdf",
      "key": "pk-addition-subtraction/standard-post-key.pdf",
      "pages": 2,
@@ -394,14 +407,16 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "There are 4 apples. Draw 2 more.",
-       "form_prompt": "There are 4 apples. Draw 2 more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "There are 4 apples. Draw 2 more.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "2 apples drawn: now there are 6",
        "accept": [
-        "1"
+        "2 apples drawn: now there are 6"
        ],
        "paper_answer": "2 apples drawn: now there are 6",
        "answer_full": "2 apples drawn: now there are 6",
@@ -431,6 +446,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "7 balls. Then 2 more. Circle how many now.",
        "form_prompt": "7 balls. Then 2 more. Circle how many now.",
        "form": "as on paper",
@@ -468,6 +485,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
@@ -505,6 +524,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form": "as on paper",
@@ -542,14 +563,16 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Draw an X on 1 apple. Circle how many are left.",
-       "form_prompt": "Draw an X on 1 apple. Circle how many are left. How many are left? Type the number.",
+       "form_prompt": "Draw an X on 1 apple. Circle how many are left. Which one? Type left, middle or right.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "left",
        "accept": [
-        "3"
+        "left"
        ],
        "paper_answer": "X on 1 apple; 3 are left",
        "answer_full": "X on 1 apple; 3 are left (on the left)",
@@ -579,6 +602,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the empty circles. Circle how many were taken away.",
        "form_prompt": "Count the empty circles. Circle how many were taken away.",
        "form": "as on paper",
@@ -739,7 +764,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-addition-subtraction/priority-pre.pdf",
      "key": "pk-addition-subtraction/priority-pre-key.pdf",
      "pages": 2,
@@ -752,17 +777,20 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Start with 4. Add 3 more. Circle how many now.",
        "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "7",
+       "answer": "7: “First there were 4",
        "accept": [
-        "7"
+        "7: “First there were 4",
+        "7: “first there were 4"
        ],
        "paper_answer": "7: “First there were 4",
-       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 altogether.”",
+       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
        "points": 1,
        "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -789,6 +817,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count all the counters. Circle how many.",
        "form_prompt": "Count all the counters. Circle how many.",
        "form": "as on paper",
@@ -826,6 +856,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
@@ -863,6 +895,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form": "as on paper",
@@ -900,6 +934,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 7 buns. Take away 3. Circle how many are left.",
        "form_prompt": "First 7 buns. Take away 3. Circle how many are left.",
        "form": "as on paper",
@@ -937,6 +973,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 5. Now 2. Circle how many were taken away.",
        "form_prompt": "First 5. Now 2. Circle how many were taken away.",
        "form": "as on paper",
@@ -970,7 +1008,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-addition-subtraction/priority-post.pdf",
      "key": "pk-addition-subtraction/priority-post-key.pdf",
      "pages": 2,
@@ -983,14 +1021,16 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "There are 4 apples. Draw 2 more.",
-       "form_prompt": "There are 4 apples. Draw 2 more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "There are 4 apples. Draw 2 more.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "2 apples drawn: now there are 6",
        "accept": [
-        "1"
+        "2 apples drawn: now there are 6"
        ],
        "paper_answer": "2 apples drawn: now there are 6",
        "answer_full": "2 apples drawn: now there are 6",
@@ -1020,6 +1060,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "7 balls. Then 2 more. Circle how many now.",
        "form_prompt": "7 balls. Then 2 more. Circle how many now.",
        "form": "as on paper",
@@ -1057,6 +1099,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
@@ -1094,6 +1138,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form": "as on paper",
@@ -1131,14 +1177,16 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Draw an X on 1 apple. Circle how many are left.",
-       "form_prompt": "Draw an X on 1 apple. Circle how many are left. How many are left? Type the number.",
+       "form_prompt": "Draw an X on 1 apple. Circle how many are left. Which one? Type left, middle or right.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "left",
        "accept": [
-        "3"
+        "left"
        ],
        "paper_answer": "X on 1 apple; 3 are left",
        "answer_full": "X on 1 apple; 3 are left (on the left)",
@@ -1168,6 +1216,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the empty circles. Circle how many were taken away.",
        "form_prompt": "Count the empty circles. Circle how many were taken away.",
        "form": "as on paper",
@@ -1318,7 +1368,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-addition-subtraction/essential-pre.pdf",
      "key": "pk-addition-subtraction/essential-pre-key.pdf",
      "pages": 3,
@@ -1331,17 +1381,20 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Start with 4. Add 3 more. Circle how many now.",
        "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "7",
+       "answer": "7: “First there were 4",
        "accept": [
-        "7"
+        "7: “First there were 4",
+        "7: “first there were 4"
        ],
        "paper_answer": "7: “First there were 4",
-       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 altogether.”",
+       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
        "points": 1,
        "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1368,6 +1421,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count all the counters. Circle how many.",
        "form_prompt": "Count all the counters. Circle how many.",
        "form": "as on paper",
@@ -1405,6 +1460,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
@@ -1442,6 +1499,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form": "as on paper",
@@ -1479,6 +1538,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 5. Now 2. Circle how many were taken away.",
        "form_prompt": "First 5. Now 2. Circle how many were taken away.",
        "form": "as on paper",
@@ -1516,6 +1577,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the empty circles. Circle how many were taken away.",
        "form_prompt": "Count the empty circles. Circle how many were taken away.",
        "form": "as on paper",
@@ -1549,7 +1612,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-addition-subtraction/essential-post.pdf",
      "key": "pk-addition-subtraction/essential-post-key.pdf",
      "pages": 2,
@@ -1562,14 +1625,16 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "There are 4 apples. Draw 2 more.",
-       "form_prompt": "There are 4 apples. Draw 2 more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "There are 4 apples. Draw 2 more.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "2 apples drawn: now there are 6",
        "accept": [
-        "1"
+        "2 apples drawn: now there are 6"
        ],
        "paper_answer": "2 apples drawn: now there are 6",
        "answer_full": "2 apples drawn: now there are 6",
@@ -1599,6 +1664,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "7 balls. Then 2 more. Circle how many now.",
        "form_prompt": "7 balls. Then 2 more. Circle how many now.",
        "form": "as on paper",
@@ -1636,6 +1703,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
@@ -1673,6 +1742,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form": "as on paper",
@@ -1710,6 +1781,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 5 apples. Now 3. Circle how many were taken away.",
        "form_prompt": "First 5 apples. Now 3. Circle how many were taken away.",
        "form": "as on paper",
@@ -1747,6 +1820,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the empty circles. Circle how many were taken away.",
        "form_prompt": "Count the empty circles. Circle how many were taken away.",
        "form": "as on paper",

@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.CC.4",
  "name": "Numbers 0 to 5",
  "grade": "PK",
@@ -162,7 +162,7 @@
       "level": "WARN",
       "where": "PK.CC.4 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Represent_0_to_5 as the lesson has it"
+      "msg": "no number to change: You Do 5 of PK_Represent_0_to_5 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -186,7 +186,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-0-to-5/standard-pre.pdf",
      "key": "pk-numbers-0-to-5/standard-pre-key.pdf",
      "pages": 3,
@@ -198,8 +198,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -235,6 +237,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "Circle the picture that shows zero.",
        "form_prompt": "Circle the picture that shows zero. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -272,6 +276,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Circle the card that shows zero.",
        "form_prompt": "Circle the card that shows zero. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -309,6 +315,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Count the apples. Circle the number.",
        "form_prompt": "Count the apples. Circle the number.",
        "form": "as on paper",
@@ -345,6 +353,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
        "prompt": "Color 1 red. Color 3 yellow.",
        "form_prompt": "Color 1 red. Color 3 yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -369,7 +379,7 @@
         "title": "Composition",
         "url": "/lessons/pk-composition/",
         "week": "W12",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "_rings"
        },
        "how": "numbers changed",
@@ -385,20 +395,23 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "prompt": "How many dots? Circle the number.",
-       "form_prompt": "How many dots? Type the number.",
+       "review": false,
+       "ccss_label": "K.CC.B.5 · K.OA.A.3",
+       "prompt": "Look at the plate. Say: “I see ___ and ___. There are ___.”",
+       "form_prompt": "Look at the plate. Say: “I see ___ and ___. There are ___.”",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "5",
+       "answer": "“I see 1 and 4",
        "accept": [
-        "5"
+        "“I see 1 and 4",
+        "“i see 1 and 4"
        ],
-       "paper_answer": "5",
-       "answer_full": "5 (“I see 1 and 4. There are 5 altogether.”)",
+       "paper_answer": "“I see 1 and 4",
+       "answer_full": "“I see 1 and 4. There are 5 in all.” Moved: still 5.",
        "points": 1,
-       "help": "Say: \"How many dots? Circle the number.\" Point to the picture. The child circles or points. Record what they show. Ask: \"What do you see?\" (1 and 4)",
-       "read_aloud": "Say: \"How many dots? Circle the number.\" Point to the picture. The child circles or points. Record what they show. Ask: \"What do you see?\" (1 and 4)",
+       "help": "Say: \"Look at the plate. Say: “I see ___ and ___. There are ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Look at the plate. Say: “I see ___ and ___. There are ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -418,10 +431,10 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-0-to-5/standard-post.pdf",
      "key": "pk-numbers-0-to-5/standard-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 7,
      "items": [
       {
@@ -430,8 +443,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "2 balls, 1 more. Circle how many.",
-       "form_prompt": "2 balls, 1 more. Circle how many.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "2 balls. 1 more. How many now? Circle the number.",
+       "form_prompt": "2 balls. 1 more. How many now? Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -442,8 +457,8 @@
        "paper_answer": "3",
        "answer_full": "3",
        "points": 1,
-       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -467,6 +482,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "Circle the bowl with zero fish.",
        "form_prompt": "Circle the bowl with zero fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -504,6 +521,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Count the balls. Circle the number.",
        "form_prompt": "Count the balls. Circle the number.",
        "form": "as on paper",
@@ -541,6 +560,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Match the same number.",
        "form_prompt": "Match the same number. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -565,7 +586,7 @@
         "title": "Represent 0 to 5",
         "url": "/lessons/pk-represent-0-to-5/",
         "week": "W11",
-        "problem": "You Do 2",
+        "problem": "You Do 5",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -577,6 +598,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
        "prompt": "Color 1 red. Color 2 yellow.",
        "form_prompt": "Color 1 red. Color 2 yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -601,7 +624,7 @@
         "title": "Composition",
         "url": "/lessons/pk-composition/",
         "week": "W12",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "_rings"
        },
        "how": "numbers changed",
@@ -617,8 +640,10 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "prompt": "Circle how many altogether.",
-       "form_prompt": "Circle how many altogether. How many do you circle? Type the number.",
+       "review": false,
+       "ccss_label": "K.CC.B.5 · K.OA.A.3",
+       "prompt": "Circle how many in all.",
+       "form_prompt": "Circle how many in all. How many do you circle? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -629,8 +654,8 @@
        "paper_answer": "3",
        "answer_full": "3 (2 red and 1 yellow)",
        "points": 1,
-       "help": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -789,7 +814,7 @@
       "level": "WARN",
       "where": "PK.CC.4 Priority post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Represent_0_to_5 as the lesson has it"
+      "msg": "no number to change: You Do 5 of PK_Represent_0_to_5 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -813,7 +838,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-0-to-5/priority-pre.pdf",
      "key": "pk-numbers-0-to-5/priority-pre-key.pdf",
      "pages": 3,
@@ -825,8 +850,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -862,6 +889,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "Circle the picture that shows zero.",
        "form_prompt": "Circle the picture that shows zero. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -899,6 +928,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Circle the card that shows zero.",
        "form_prompt": "Circle the card that shows zero. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -936,6 +967,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Count the apples. Circle the number.",
        "form_prompt": "Count the apples. Circle the number.",
        "form": "as on paper",
@@ -972,6 +1005,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
        "prompt": "Color 1 red. Color 3 yellow.",
        "form_prompt": "Color 1 red. Color 3 yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -996,7 +1031,7 @@
         "title": "Composition",
         "url": "/lessons/pk-composition/",
         "week": "W12",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "_rings"
        },
        "how": "numbers changed",
@@ -1012,20 +1047,23 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "prompt": "How many dots? Circle the number.",
-       "form_prompt": "How many dots? Type the number.",
+       "review": false,
+       "ccss_label": "K.CC.B.5 · K.OA.A.3",
+       "prompt": "Look at the plate. Say: “I see ___ and ___. There are ___.”",
+       "form_prompt": "Look at the plate. Say: “I see ___ and ___. There are ___.”",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "5",
+       "answer": "“I see 1 and 4",
        "accept": [
-        "5"
+        "“I see 1 and 4",
+        "“i see 1 and 4"
        ],
-       "paper_answer": "5",
-       "answer_full": "5 (“I see 1 and 4. There are 5 altogether.”)",
+       "paper_answer": "“I see 1 and 4",
+       "answer_full": "“I see 1 and 4. There are 5 in all.” Moved: still 5.",
        "points": 1,
-       "help": "Say: \"How many dots? Circle the number.\" Point to the picture. The child circles or points. Record what they show. Ask: \"What do you see?\" (1 and 4)",
-       "read_aloud": "Say: \"How many dots? Circle the number.\" Point to the picture. The child circles or points. Record what they show. Ask: \"What do you see?\" (1 and 4)",
+       "help": "Say: \"Look at the plate. Say: “I see ___ and ___. There are ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Look at the plate. Say: “I see ___ and ___. There are ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1045,10 +1083,10 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-0-to-5/priority-post.pdf",
      "key": "pk-numbers-0-to-5/priority-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 7,
      "items": [
       {
@@ -1057,8 +1095,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "2 balls, 1 more. Circle how many.",
-       "form_prompt": "2 balls, 1 more. Circle how many.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "2 balls. 1 more. How many now? Circle the number.",
+       "form_prompt": "2 balls. 1 more. How many now? Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1069,8 +1109,8 @@
        "paper_answer": "3",
        "answer_full": "3",
        "points": 1,
-       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1094,6 +1134,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "Circle the bowl with zero fish.",
        "form_prompt": "Circle the bowl with zero fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1131,6 +1173,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Count the balls. Circle the number.",
        "form_prompt": "Count the balls. Circle the number.",
        "form": "as on paper",
@@ -1168,6 +1212,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Match the same number.",
        "form_prompt": "Match the same number. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1192,7 +1238,7 @@
         "title": "Represent 0 to 5",
         "url": "/lessons/pk-represent-0-to-5/",
         "week": "W11",
-        "problem": "You Do 2",
+        "problem": "You Do 5",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -1204,6 +1250,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
        "prompt": "Color 1 red. Color 2 yellow.",
        "form_prompt": "Color 1 red. Color 2 yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1228,7 +1276,7 @@
         "title": "Composition",
         "url": "/lessons/pk-composition/",
         "week": "W12",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "_rings"
        },
        "how": "numbers changed",
@@ -1244,8 +1292,10 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "prompt": "Circle how many altogether.",
-       "form_prompt": "Circle how many altogether. How many do you circle? Type the number.",
+       "review": false,
+       "ccss_label": "K.CC.B.5 · K.OA.A.3",
+       "prompt": "Circle how many in all.",
+       "form_prompt": "Circle how many in all. How many do you circle? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1256,8 +1306,8 @@
        "paper_answer": "3",
        "answer_full": "3 (2 red and 1 yellow)",
        "points": 1,
-       "help": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1416,7 +1466,7 @@
       "level": "WARN",
       "where": "PK.CC.4 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Represent_0_to_5 as the lesson has it"
+      "msg": "no number to change: You Do 5 of PK_Represent_0_to_5 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1440,7 +1490,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-0-to-5/essential-pre.pdf",
      "key": "pk-numbers-0-to-5/essential-pre-key.pdf",
      "pages": 3,
@@ -1452,8 +1502,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1489,6 +1541,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "Circle the picture that shows zero.",
        "form_prompt": "Circle the picture that shows zero. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1526,6 +1580,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Circle the card that shows zero.",
        "form_prompt": "Circle the card that shows zero. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1563,6 +1619,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Count the apples. Circle the number.",
        "form_prompt": "Count the apples. Circle the number.",
        "form": "as on paper",
@@ -1599,6 +1657,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
        "prompt": "Color 1 red. Color 3 yellow.",
        "form_prompt": "Color 1 red. Color 3 yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1623,7 +1683,7 @@
         "title": "Composition",
         "url": "/lessons/pk-composition/",
         "week": "W12",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "_rings"
        },
        "how": "numbers changed",
@@ -1639,20 +1699,23 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "prompt": "How many dots? Circle the number.",
-       "form_prompt": "How many dots? Type the number.",
+       "review": false,
+       "ccss_label": "K.CC.B.5 · K.OA.A.3",
+       "prompt": "Look at the plate. Say: “I see ___ and ___. There are ___.”",
+       "form_prompt": "Look at the plate. Say: “I see ___ and ___. There are ___.”",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "5",
+       "answer": "“I see 1 and 4",
        "accept": [
-        "5"
+        "“I see 1 and 4",
+        "“i see 1 and 4"
        ],
-       "paper_answer": "5",
-       "answer_full": "5 (“I see 1 and 4. There are 5 altogether.”)",
+       "paper_answer": "“I see 1 and 4",
+       "answer_full": "“I see 1 and 4. There are 5 in all.” Moved: still 5.",
        "points": 1,
-       "help": "Say: \"How many dots? Circle the number.\" Point to the picture. The child circles or points. Record what they show. Ask: \"What do you see?\" (1 and 4)",
-       "read_aloud": "Say: \"How many dots? Circle the number.\" Point to the picture. The child circles or points. Record what they show. Ask: \"What do you see?\" (1 and 4)",
+       "help": "Say: \"Look at the plate. Say: “I see ___ and ___. There are ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Look at the plate. Say: “I see ___ and ___. There are ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1672,10 +1735,10 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-0-to-5/essential-post.pdf",
      "key": "pk-numbers-0-to-5/essential-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 7,
      "items": [
       {
@@ -1684,8 +1747,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "2 balls, 1 more. Circle how many.",
-       "form_prompt": "2 balls, 1 more. Circle how many.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "2 balls. 1 more. How many now? Circle the number.",
+       "form_prompt": "2 balls. 1 more. How many now? Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1696,8 +1761,8 @@
        "paper_answer": "3",
        "answer_full": "3",
        "points": 1,
-       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1721,6 +1786,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "Circle the bowl with zero fish.",
        "form_prompt": "Circle the bowl with zero fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1758,6 +1825,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Count the balls. Circle the number.",
        "form_prompt": "Count the balls. Circle the number.",
        "form": "as on paper",
@@ -1795,6 +1864,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Match the same number.",
        "form_prompt": "Match the same number. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1819,7 +1890,7 @@
         "title": "Represent 0 to 5",
         "url": "/lessons/pk-represent-0-to-5/",
         "week": "W11",
-        "problem": "You Do 2",
+        "problem": "You Do 5",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -1831,6 +1902,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
        "prompt": "Color 1 red. Color 2 yellow.",
        "form_prompt": "Color 1 red. Color 2 yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1855,7 +1928,7 @@
         "title": "Composition",
         "url": "/lessons/pk-composition/",
         "week": "W12",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "_rings"
        },
        "how": "numbers changed",
@@ -1871,8 +1944,10 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "prompt": "Circle how many altogether.",
-       "form_prompt": "Circle how many altogether. How many do you circle? Type the number.",
+       "review": false,
+       "ccss_label": "K.CC.B.5 · K.OA.A.3",
+       "prompt": "Circle how many in all.",
+       "form_prompt": "Circle how many in all. How many do you circle? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1883,8 +1958,8 @@
        "paper_answer": "3",
        "answer_full": "3 (2 red and 1 yellow)",
        "points": 1,
-       "help": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",

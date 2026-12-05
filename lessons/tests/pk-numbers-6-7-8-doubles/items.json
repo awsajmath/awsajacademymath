@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.CC.5",
  "name": "Numbers 6, 7 & 8; Doubles",
  "grade": "PK",
@@ -130,7 +130,7 @@
       "level": "WARN",
       "where": "PK.CC.5 Standard pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_1_less as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
@@ -172,13 +172,13 @@
       "level": "WARN",
       "where": "PK.CC.5 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_1_less as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.5 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Represent_6_7_and_8 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Represent_6_7_and_8 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -196,13 +196,13 @@
       "level": "WARN",
       "where": "PK.CC.5 Standard post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Make_pairs_odd_and_even as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Make_pairs_odd_and_even as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.5 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Double_to_8_find_a_double as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Double_to_8_find_a_double as the lesson has it"
      },
      {
       "level": "WARN",
@@ -238,7 +238,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-6-7-8-doubles/standard-pre.pdf",
      "key": "pk-numbers-6-7-8-doubles/standard-pre-key.pdf",
      "pages": 3,
@@ -250,20 +250,22 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Cross out 1 balloon.",
+       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "left",
        "accept": [
-        "4"
+        "left"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (“1 less than 5 is 4”)",
+       "paper_answer": "1 balloon crossed out; 2 balloons left",
+       "answer_full": "1 balloon crossed out; 2 balloons left",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -274,8 +276,8 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W05",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -287,20 +289,22 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row.",
-       "form_prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row. How many are in the top row? Type the number.",
-       "form": "rephrased",
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
+       "prompt": "Draw 7 counters on the ten frame. Fill the top row first.",
+       "form_prompt": "Draw 7 counters on the ten frame. Fill the top row first. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
-       "paper_answer": "7: top row 5 and 2 below; the full top row is 5",
-       "answer_full": "7: top row 5 and 2 below; the full top row is 5",
+       "paper_answer": "7: the top row full",
+       "answer_full": "7: the top row full (5) and 2 below. Then ask: “The top row is full. How many is that?” (5)",
        "points": 1,
-       "help": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 7 counters on the ten frame. Fill the top row first.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 7 counters on the ten frame. Fill the top row first.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -324,6 +328,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "Make pairs. Circle odd or even.",
        "form_prompt": "Make pairs. Circle odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -334,10 +340,10 @@
         "1"
        ],
        "paper_answer": "even",
-       "answer_full": "even (6: 3 pairs, everyone has a partner)",
+       "answer_full": "even (6: 3 pairs, everyone has a partner). Then, with real cubes: add 1 more: 7 is odd (one left over)",
        "points": 1,
-       "help": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child circles a card. Record what they show. Then, not scored: add 1 more counter. \"Odd or even?\" (7 is odd: one left over)",
-       "read_aloud": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child circles a card. Record what they show. Then, not scored: add 1 more counter. \"Odd or even?\" (7 is odd: one left over)",
+       "help": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -360,14 +366,17 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Point to the double.",
-       "form_prompt": "Point to the double. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Point to the double.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the 3 and 3 domino; double 4 is 8",
        "accept": [
-        "1"
+        "the 3 and 3 domino; double 4 is 8",
+        "the 3 and 3 domino, double 4 is 8"
        ],
        "paper_answer": "the 3 and 3 domino; double 4 is 8",
        "answer_full": "the 3 and 3 domino; double 4 is 8 (two hands of 4)",
@@ -397,20 +406,22 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "2 here and 3 here. How many altogether?",
-       "form_prompt": "2 here and 3 here. How many altogether?",
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "2 here and 1 here. Circle how many in all.",
+       "form_prompt": "2 here and 1 here. Circle how many in all.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "3",
        "accept": [
-        "5"
+        "3"
        ],
-       "paper_answer": "“2 and 3 make 5.” “There are 5 altogether.”",
-       "answer_full": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -421,13 +432,14 @@
         "title": "Combine 2 groups",
         "url": "/lessons/pk-combine-2-groups/",
         "week": "W18",
-        "problem": "Exit ticket 1",
-        "helper": "two_mats"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "numbers changed",
        "numbers_changed": {
+        "4": "2",
         "5": "3",
-        "7": "5"
+        "6": "4"
        }
       },
       {
@@ -437,14 +449,16 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5 · K.OA.A.3",
        "prompt": "Say the parts and the whole. Then show 7 a different way.",
-       "form_prompt": "Say the parts and the whole. Then show 7 a different way. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Say the parts and the whole. Then show 7 a different way.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "“6 is a part and 1 is a part",
        "accept": [
-        "1"
+        "“6 is a part and 1 is a part"
        ],
        "paper_answer": "“6 is a part and 1 is a part",
        "answer_full": "“6 is a part and 1 is a part. The whole is 7.” A different way: for example 4 and 3, or 5 and 2",
@@ -470,7 +484,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-6-7-8-doubles/standard-post.pdf",
      "key": "pk-numbers-6-7-8-doubles/standard-post-key.pdf",
      "pages": 2,
@@ -482,20 +496,22 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form_prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "1 balloon crossed out; 2 balloons left",
-       "answer_full": "1 balloon crossed out; 2 balloons left",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -506,7 +522,7 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W05",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -519,6 +535,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Count the counters. Circle the number.",
        "form_prompt": "Count the counters. Circle the number.",
        "form": "as on paper",
@@ -543,7 +561,7 @@
         "title": "Represent 6, 7 and 8",
         "url": "/lessons/pk-represent-6-7-and-8/",
         "week": "W16",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -556,6 +574,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "Draw a loop around each pair.",
        "form_prompt": "Draw a loop around each pair. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -580,7 +600,7 @@
         "title": "Make pairs-odd and even",
         "url": "/lessons/pk-make-pairs-odd-and-even/",
         "week": "W17",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -592,6 +612,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Circle the double.",
        "form_prompt": "Circle the double. Which one? Type top or bottom.",
        "form": "rephrased",
@@ -616,7 +638,7 @@
         "title": "Double to 8 (find a double)",
         "url": "/lessons/pk-double-to-8-find-a-double/",
         "week": "W17",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -629,20 +651,22 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "2 here and 4 here. How many altogether?",
-       "form_prompt": "2 here and 4 here. How many altogether?",
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "3 here and 1 here. Circle how many in all.",
+       "form_prompt": "3 here and 1 here. Circle how many in all.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "4",
        "accept": [
-        "6"
+        "4"
        ],
-       "paper_answer": "“2 and 4 make 6.” “There are 6 altogether.”",
-       "answer_full": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"3 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"3 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -653,13 +677,14 @@
         "title": "Combine 2 groups",
         "url": "/lessons/pk-combine-2-groups/",
         "week": "W18",
-        "problem": "Exit ticket 1",
-        "helper": "two_mats"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "numbers changed",
        "numbers_changed": {
+        "4": "3",
         "5": "4",
-        "7": "6"
+        "6": "5"
        }
       },
       {
@@ -669,6 +694,8 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5 · K.OA.A.3",
        "prompt": "Find the parts. Circle the whole.",
        "form_prompt": "Find the parts. Circle the whole.",
        "form": "as on paper",
@@ -809,7 +836,7 @@
       "level": "WARN",
       "where": "PK.CC.5 Priority pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_1_less as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
@@ -851,13 +878,13 @@
       "level": "WARN",
       "where": "PK.CC.5 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_1_less as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.5 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Represent_6_7_and_8 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Represent_6_7_and_8 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -875,13 +902,13 @@
       "level": "WARN",
       "where": "PK.CC.5 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Make_pairs_odd_and_even as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Make_pairs_odd_and_even as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.5 Priority post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Double_to_8_find_a_double as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Double_to_8_find_a_double as the lesson has it"
      },
      {
       "level": "WARN",
@@ -917,7 +944,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-6-7-8-doubles/priority-pre.pdf",
      "key": "pk-numbers-6-7-8-doubles/priority-pre-key.pdf",
      "pages": 3,
@@ -929,20 +956,22 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Cross out 1 balloon.",
+       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "left",
        "accept": [
-        "4"
+        "left"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (“1 less than 5 is 4”)",
+       "paper_answer": "1 balloon crossed out; 2 balloons left",
+       "answer_full": "1 balloon crossed out; 2 balloons left",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -953,8 +982,8 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -966,20 +995,22 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row.",
-       "form_prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row. How many are in the top row? Type the number.",
-       "form": "rephrased",
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
+       "prompt": "Draw 7 counters on the ten frame. Fill the top row first.",
+       "form_prompt": "Draw 7 counters on the ten frame. Fill the top row first. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
-       "paper_answer": "7: top row 5 and 2 below; the full top row is 5",
-       "answer_full": "7: top row 5 and 2 below; the full top row is 5",
+       "paper_answer": "7: the top row full",
+       "answer_full": "7: the top row full (5) and 2 below. Then ask: “The top row is full. How many is that?” (5)",
        "points": 1,
-       "help": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 7 counters on the ten frame. Fill the top row first.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 7 counters on the ten frame. Fill the top row first.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1003,6 +1034,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "Make pairs. Circle odd or even.",
        "form_prompt": "Make pairs. Circle odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1013,10 +1046,10 @@
         "1"
        ],
        "paper_answer": "even",
-       "answer_full": "even (6: 3 pairs, everyone has a partner)",
+       "answer_full": "even (6: 3 pairs, everyone has a partner). Then, with real cubes: add 1 more: 7 is odd (one left over)",
        "points": 1,
-       "help": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child circles a card. Record what they show. Then, not scored: add 1 more counter. \"Odd or even?\" (7 is odd: one left over)",
-       "read_aloud": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child circles a card. Record what they show. Then, not scored: add 1 more counter. \"Odd or even?\" (7 is odd: one left over)",
+       "help": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1039,14 +1072,17 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Point to the double.",
-       "form_prompt": "Point to the double. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Point to the double.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the 3 and 3 domino; double 4 is 8",
        "accept": [
-        "1"
+        "the 3 and 3 domino; double 4 is 8",
+        "the 3 and 3 domino, double 4 is 8"
        ],
        "paper_answer": "the 3 and 3 domino; double 4 is 8",
        "answer_full": "the 3 and 3 domino; double 4 is 8 (two hands of 4)",
@@ -1076,20 +1112,22 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "2 here and 3 here. How many altogether?",
-       "form_prompt": "2 here and 3 here. How many altogether?",
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "2 here and 1 here. Circle how many in all.",
+       "form_prompt": "2 here and 1 here. Circle how many in all.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "3",
        "accept": [
-        "5"
+        "3"
        ],
-       "paper_answer": "“2 and 3 make 5.” “There are 5 altogether.”",
-       "answer_full": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1100,13 +1138,14 @@
         "title": "Combine 2 groups",
         "url": "/lessons/pk-combine-2-groups/",
         "week": "W18",
-        "problem": "Exit ticket 1",
-        "helper": "two_mats"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "numbers changed",
        "numbers_changed": {
+        "4": "2",
         "5": "3",
-        "7": "5"
+        "6": "4"
        }
       },
       {
@@ -1116,14 +1155,16 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5 · K.OA.A.3",
        "prompt": "Say the parts and the whole. Then show 7 a different way.",
-       "form_prompt": "Say the parts and the whole. Then show 7 a different way. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Say the parts and the whole. Then show 7 a different way.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "“6 is a part and 1 is a part",
        "accept": [
-        "1"
+        "“6 is a part and 1 is a part"
        ],
        "paper_answer": "“6 is a part and 1 is a part",
        "answer_full": "“6 is a part and 1 is a part. The whole is 7.” A different way: for example 4 and 3, or 5 and 2",
@@ -1149,7 +1190,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-6-7-8-doubles/priority-post.pdf",
      "key": "pk-numbers-6-7-8-doubles/priority-post-key.pdf",
      "pages": 2,
@@ -1161,20 +1202,22 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form_prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "1 balloon crossed out; 2 balloons left",
-       "answer_full": "1 balloon crossed out; 2 balloons left",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1185,7 +1228,7 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W06",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1198,6 +1241,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Count the counters. Circle the number.",
        "form_prompt": "Count the counters. Circle the number.",
        "form": "as on paper",
@@ -1222,7 +1267,7 @@
         "title": "Represent 6, 7 and 8",
         "url": "/lessons/pk-represent-6-7-and-8/",
         "week": "W13",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1235,6 +1280,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "Draw a loop around each pair.",
        "form_prompt": "Draw a loop around each pair. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1259,7 +1306,7 @@
         "title": "Make pairs-odd and even",
         "url": "/lessons/pk-make-pairs-odd-and-even/",
         "week": "W17",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1271,6 +1318,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Circle the double.",
        "form_prompt": "Circle the double. Which one? Type top or bottom.",
        "form": "rephrased",
@@ -1295,7 +1344,7 @@
         "title": "Double to 8 (find a double)",
         "url": "/lessons/pk-double-to-8-find-a-double/",
         "week": "W17",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1308,20 +1357,22 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "2 here and 4 here. How many altogether?",
-       "form_prompt": "2 here and 4 here. How many altogether?",
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "3 here and 1 here. Circle how many in all.",
+       "form_prompt": "3 here and 1 here. Circle how many in all.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "4",
        "accept": [
-        "6"
+        "4"
        ],
-       "paper_answer": "“2 and 4 make 6.” “There are 6 altogether.”",
-       "answer_full": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"3 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"3 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1332,13 +1383,14 @@
         "title": "Combine 2 groups",
         "url": "/lessons/pk-combine-2-groups/",
         "week": "W18",
-        "problem": "Exit ticket 1",
-        "helper": "two_mats"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "numbers changed",
        "numbers_changed": {
+        "4": "3",
         "5": "4",
-        "7": "6"
+        "6": "5"
        }
       },
       {
@@ -1348,6 +1400,8 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5 · K.OA.A.3",
        "prompt": "Find the parts. Circle the whole.",
        "form_prompt": "Find the parts. Circle the whole.",
        "form": "as on paper",
@@ -1469,7 +1523,7 @@
       "level": "WARN",
       "where": "PK.CC.5 Essential pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_1_less as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1511,13 +1565,13 @@
       "level": "WARN",
       "where": "PK.CC.5 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_1_less as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.5 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Represent_6_7_and_8 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Represent_6_7_and_8 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1541,13 +1595,13 @@
       "level": "WARN",
       "where": "PK.CC.5 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Make_pairs_odd_and_even as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Make_pairs_odd_and_even as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.5 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Double_to_8_find_a_double as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Double_to_8_find_a_double as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1565,7 +1619,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-6-7-8-doubles/essential-pre.pdf",
      "key": "pk-numbers-6-7-8-doubles/essential-pre-key.pdf",
      "pages": 3,
@@ -1577,20 +1631,22 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Cross out 1 balloon.",
+       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "left",
        "accept": [
-        "4"
+        "left"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (“1 less than 5 is 4”)",
+       "paper_answer": "1 balloon crossed out; 2 balloons left",
+       "answer_full": "1 balloon crossed out; 2 balloons left",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1601,8 +1657,8 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1614,20 +1670,22 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row.",
-       "form_prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row. How many are in the top row? Type the number.",
-       "form": "rephrased",
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
+       "prompt": "Draw 7 counters on the ten frame. Fill the top row first.",
+       "form_prompt": "Draw 7 counters on the ten frame. Fill the top row first. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
-       "paper_answer": "7: top row 5 and 2 below; the full top row is 5",
-       "answer_full": "7: top row 5 and 2 below; the full top row is 5",
+       "paper_answer": "7: the top row full",
+       "answer_full": "7: the top row full (5) and 2 below. Then ask: “The top row is full. How many is that?” (5)",
        "points": 1,
-       "help": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 7 counters on the ten frame. Fill the top row first.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 7 counters on the ten frame. Fill the top row first.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1650,6 +1708,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
        "prompt": "The whole is 6. How many spots on the other wing?",
        "form_prompt": "The whole is 6. How many spots on the other wing?",
        "form": "as on paper",
@@ -1687,6 +1747,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "Make pairs. Circle odd or even.",
        "form_prompt": "Make pairs. Circle odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1697,10 +1759,10 @@
         "1"
        ],
        "paper_answer": "even",
-       "answer_full": "even (6: 3 pairs, everyone has a partner)",
+       "answer_full": "even (6: 3 pairs, everyone has a partner). Then, with real cubes: add 1 more: 7 is odd (one left over)",
        "points": 1,
-       "help": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child circles a card. Record what they show. Then, not scored: add 1 more counter. \"Odd or even?\" (7 is odd: one left over)",
-       "read_aloud": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child circles a card. Record what they show. Then, not scored: add 1 more counter. \"Odd or even?\" (7 is odd: one left over)",
+       "help": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Make pairs. Circle odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1723,14 +1785,17 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Point to the double.",
-       "form_prompt": "Point to the double. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Point to the double.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the 3 and 3 domino; double 4 is 8",
        "accept": [
-        "1"
+        "the 3 and 3 domino; double 4 is 8",
+        "the 3 and 3 domino, double 4 is 8"
        ],
        "paper_answer": "the 3 and 3 domino; double 4 is 8",
        "answer_full": "the 3 and 3 domino; double 4 is 8 (two hands of 4)",
@@ -1760,20 +1825,22 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "2 here and 3 here. How many altogether?",
-       "form_prompt": "2 here and 3 here. How many altogether?",
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "2 here and 1 here. Circle how many in all.",
+       "form_prompt": "2 here and 1 here. Circle how many in all.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "3",
        "accept": [
-        "5"
+        "3"
        ],
-       "paper_answer": "“2 and 3 make 5.” “There are 5 altogether.”",
-       "answer_full": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1784,19 +1851,20 @@
         "title": "Combine 2 groups",
         "url": "/lessons/pk-combine-2-groups/",
         "week": "W18",
-        "problem": "Exit ticket 1",
-        "helper": "two_mats"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "numbers changed",
        "numbers_changed": {
+        "4": "2",
         "5": "3",
-        "7": "5"
+        "6": "4"
        }
       }
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-6-7-8-doubles/essential-post.pdf",
      "key": "pk-numbers-6-7-8-doubles/essential-post-key.pdf",
      "pages": 2,
@@ -1808,20 +1876,22 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form_prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "1 balloon crossed out; 2 balloons left",
-       "answer_full": "1 balloon crossed out; 2 balloons left",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1832,7 +1902,7 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W06",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1845,6 +1915,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Count the counters. Circle the number.",
        "form_prompt": "Count the counters. Circle the number.",
        "form": "as on paper",
@@ -1869,7 +1941,7 @@
         "title": "Represent 6, 7 and 8",
         "url": "/lessons/pk-represent-6-7-and-8/",
         "week": "W16",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1881,6 +1953,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
        "prompt": "Count the spots. Circle the whole.",
        "form_prompt": "Count the spots. Circle the whole.",
        "form": "as on paper",
@@ -1918,6 +1992,8 @@
         "K.CC.A.3",
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.4",
        "prompt": "Draw a loop around each pair.",
        "form_prompt": "Draw a loop around each pair. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1942,7 +2018,7 @@
         "title": "Make pairs-odd and even",
         "url": "/lessons/pk-make-pairs-odd-and-even/",
         "week": "W17",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1954,6 +2030,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Circle the double.",
        "form_prompt": "Circle the double. Which one? Type top or bottom.",
        "form": "rephrased",
@@ -1978,7 +2056,7 @@
         "title": "Double to 8 (find a double)",
         "url": "/lessons/pk-double-to-8-find-a-double/",
         "week": "W18",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1991,20 +2069,22 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "2 here and 4 here. How many altogether?",
-       "form_prompt": "2 here and 4 here. How many altogether?",
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "3 here and 1 here. Circle how many in all.",
+       "form_prompt": "3 here and 1 here. Circle how many in all.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "4",
        "accept": [
-        "6"
+        "4"
        ],
-       "paper_answer": "“2 and 4 make 6.” “There are 6 altogether.”",
-       "answer_full": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"3 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"3 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2015,13 +2095,14 @@
         "title": "Combine 2 groups",
         "url": "/lessons/pk-combine-2-groups/",
         "week": "W18",
-        "problem": "Exit ticket 1",
-        "helper": "two_mats"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "numbers changed",
        "numbers_changed": {
+        "4": "3",
         "5": "4",
-        "7": "6"
+        "6": "5"
        }
       }
      ]

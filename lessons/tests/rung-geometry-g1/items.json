@@ -1,7 +1,7 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.geometry.G1",
- "name": "Geometry, Grade 1",
+ "name": "Geometry",
  "grade": "G1",
  "strand": "Geometry",
  "slug": "rung-geometry-g1",
@@ -269,7 +269,7 @@
       "level": "WARN",
       "where": "RUNG.geometry.G1 Rung",
       "rule": "sampled",
-      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W15) has no problem that makes a test item"
+      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W15) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
@@ -287,7 +287,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-geometry-g1/rung-pre.pdf",
      "key": "rung-geometry-g1/rung-pre-key.pdf",
      "pages": 3,
@@ -299,8 +299,10 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Mark each side. Count the sides. Write the name.",
-       "form_prompt": "Mark each side. Count the sides. Write the name. It has ___ sides. It is a",
+       "form_prompt": "Mark each side. Count the sides. Write the name. It has ___ sides. It is a ________.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -311,9 +313,11 @@
        "paper_answer": "It has 5 sides",
        "answer_full": "It has 5 sides. It is a pentagon.",
        "points": 1,
-       "help": "Say: \"Mark each side. Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Mark each side. Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Mark each side. Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Mark each side. Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It has ___ sides. It is a ________.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-1.png",
        "source_lesson": {
@@ -333,6 +337,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Draw a shape with 5 straight sides. Name it.",
        "form_prompt": "Draw a shape with 5 straight sides. Name it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -345,9 +351,11 @@
        "paper_answer": "pentagon",
        "answer_full": "pentagon (5 sides and 5 vertices)",
        "points": 1,
-       "help": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Read the answer line: \"It is a blankblank__\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Read the answer line: \"It is a blankblank__\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is a ________",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-2.png",
        "source_lesson": {
@@ -367,22 +375,25 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "How many faces on each?",
        "form_prompt": "How many faces on each? A (a) ___ faces B (b) ___ faces Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; cylinder",
+       "answer": "rectangular prism 6 faces",
        "accept": [
-        "6; cylinder",
-        "6, cylinder"
+        "rectangular prism 6 faces"
        ],
-       "paper_answer": "cuboid 6 faces",
-       "answer_full": "cuboid 6 faces · cylinder 2 faces (and 1 curved surface)",
+       "paper_answer": "rectangular prism 6 faces",
+       "answer_full": "rectangular prism 6 faces · cylinder 2 faces (and 1 curved surface)",
        "points": 1,
        "help": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "A ___ faces B ___ faces",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-3.png",
        "source_lesson": {
@@ -402,6 +413,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "How many edges?",
        "form_prompt": "How many edges? A triangular prism has ___ edges.",
        "form": "as on paper",
@@ -417,6 +430,8 @@
        "help": "Say: \"How many edges?\" Point to the picture. Read the answer line: \"A triangular prism has blank edges.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many edges?\" Point to the picture. Read the answer line: \"A triangular prism has blank edges.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "A triangular prism has ___ edges.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-4.png",
        "source_lesson": {
@@ -436,14 +451,17 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "How many vertices?",
        "form_prompt": "How many vertices? ___ vertices",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5",
+       "answer": "A square-based pyramid has 5",
        "accept": [
-        "5"
+        "A square-based pyramid has 5",
+        "a square-based pyramid has 5"
        ],
        "paper_answer": "A square-based pyramid has 5 vertices",
        "answer_full": "A square-based pyramid has 5 vertices.",
@@ -451,6 +469,8 @@
        "help": "Say: \"How many vertices?\" Point to the picture. Read the answer line: \"blank vertices\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many vertices?\" Point to the picture. Read the answer line: \"blank vertices\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ vertices",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-5.png",
        "source_lesson": {
@@ -470,6 +490,8 @@
        "ccss": [
         "1.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
        "form": "as on paper",
@@ -485,6 +507,8 @@
        "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-6.png",
        "source_lesson": {
@@ -506,6 +530,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
        "form_prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
        "form": "as on paper",
@@ -527,6 +553,8 @@
        "help": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "A B C D",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-7.png",
        "source_lesson": {
@@ -546,17 +574,16 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Draw the next shape. Complete the sentence.",
        "form_prompt": "Draw the next shape. Complete the sentence. The shape makes a ___ turn counterclockwise each time.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "quarter",
+       "answer": "2",
        "accept": [
-        "quarter",
-        "quarter turn",
-        "a quarter turn",
-        "a quarter"
+        "2"
        ],
        "paper_answer": "quarter; the next half circle turned once more",
        "answer_full": "quarter; the next half circle turned once more (like the 2nd turned upside down)",
@@ -564,6 +591,8 @@
        "help": "Say: \"Draw the next shape. Complete the sentence.\" Point to the picture. Read the answer line: \"The shape makes a blank turn counterclockwise each time.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw the next shape. Complete the sentence.\" Point to the picture. Read the answer line: \"The shape makes a blank turn counterclockwise each time.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The shape makes a ___ turn counterclockwise each time.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-8.png",
        "source_lesson": {
@@ -580,7 +609,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-geometry-g1/rung-post.pdf",
      "key": "rung-geometry-g1/rung-post-key.pdf",
      "pages": 3,
@@ -592,8 +621,10 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Kim says it is a square. Circle Yes or No.",
-       "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a",
+       "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a ________.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -604,9 +635,11 @@
        "paper_answer": "No",
        "answer_full": "No. It has 6 sides. It is a hexagon.",
        "points": 1,
-       "help": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No It has ___ sides. It is a ________.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-1.png",
        "source_lesson": {
@@ -626,6 +659,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Can you draw 2 rectangles that are the same?",
        "form_prompt": "Can you draw 2 rectangles that are the same?",
        "form": "as on paper",
@@ -642,6 +677,8 @@
        "help": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-2.png",
        "source_lesson": {
@@ -661,6 +698,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "True or false? A square-based pyramid has 4 faces.",
        "form_prompt": "True or false? A square-based pyramid has 4 faces.",
        "form": "as on paper",
@@ -680,6 +719,8 @@
        "help": "Say: \"True or false? A square-based pyramid has 4 faces.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? A square-based pyramid has 4 faces.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "False True",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-3.png",
        "source_lesson": {
@@ -699,6 +740,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "True or false? All 3D shapes have an even number of edges.",
        "form_prompt": "True or false? All 3D shapes have an even number of edges.",
        "form": "as on paper",
@@ -718,6 +761,8 @@
        "help": "Say: \"True or false? All 3D shapes have an even number of edges.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? All 3D shapes have an even number of edges.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "False True",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-4.png",
        "source_lesson": {
@@ -737,6 +782,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Choose a word. Complete the sentence.",
        "form_prompt": "Choose a word. Complete the sentence.",
        "form": "as on paper",
@@ -755,6 +802,8 @@
        "help": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "A more B fewer A cylinder has ________ vertices than a cube.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-5.png",
        "source_lesson": {
@@ -777,6 +826,8 @@
        "ccss": [
         "1.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
        "form": "as on paper",
@@ -792,6 +843,8 @@
        "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-6.png",
        "source_lesson": {
@@ -813,6 +866,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Circle the turn.",
        "form_prompt": "Circle the turn.",
        "form": "as on paper",
@@ -832,6 +887,8 @@
        "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is a ___ turn. full half quarter",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-7.png",
        "source_lesson": {
@@ -851,6 +908,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Draw the next shape.",
        "form_prompt": "Draw the next shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -866,6 +925,8 @@
        "help": "Say: \"Draw the next shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw the next shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-8.png",
        "source_lesson": {

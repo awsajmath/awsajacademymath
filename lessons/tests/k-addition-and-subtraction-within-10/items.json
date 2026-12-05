@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "K.OA.1",
  "name": "Addition and Subtraction within 10",
  "grade": "K",
@@ -261,7 +261,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-addition-and-subtraction-within-10/standard-pre.pdf",
      "key": "k-addition-and-subtraction-within-10/standard-pre-key.pdf",
      "pages": 4,
@@ -601,7 +601,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-addition-and-subtraction-within-10/standard-post.pdf",
      "key": "k-addition-and-subtraction-within-10/standard-post-key.pdf",
      "pages": 4,
@@ -1180,7 +1180,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-addition-and-subtraction-within-10/priority-pre.pdf",
      "key": "k-addition-and-subtraction-within-10/priority-pre-key.pdf",
      "pages": 4,
@@ -1520,7 +1520,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-addition-and-subtraction-within-10/priority-post.pdf",
      "key": "k-addition-and-subtraction-within-10/priority-post-key.pdf",
      "pages": 4,
@@ -2022,7 +2022,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-addition-and-subtraction-within-10/essential-pre.pdf",
      "key": "k-addition-and-subtraction-within-10/essential-pre-key.pdf",
      "pages": 4,
@@ -2360,7 +2360,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-addition-and-subtraction-within-10/essential-post.pdf",
      "key": "k-addition-and-subtraction-within-10/essential-post-key.pdf",
      "pages": 4,

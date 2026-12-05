@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.G.5",
  "name": "Compose & Decompose Shapes",
  "grade": "PK",
@@ -135,7 +135,7 @@
       "level": "WARN",
       "where": "PK.G.5 Standard pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Compose_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -171,7 +171,7 @@
       "level": "WARN",
       "where": "PK.G.5 Standard post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Compose_shapes as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -195,7 +195,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-compose-decompose-shapes/standard-pre.pdf",
      "key": "pk-compose-decompose-shapes/standard-pre-key.pdf",
      "pages": 3,
@@ -249,13 +249,14 @@
        "review": false,
        "ccss_label": "K.G.B.4",
        "prompt": "Compare the 2 shapes. Circle yes if they are the same shape.",
-       "form_prompt": "Compare the 2 shapes. Circle yes if they are the same shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Compare the 2 shapes. Circle yes if they are the same shape.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "yes: both are squares; one is turned",
        "accept": [
-        "1"
+        "yes: both are squares; one is turned",
+        "yes: both are squares, one is turned"
        ],
        "paper_answer": "yes: both are squares; one is turned",
        "answer_full": "yes: both are squares; one is turned",
@@ -286,8 +287,8 @@
        ],
        "review": false,
        "ccss_label": "K.G.A.2",
-       "prompt": "Circle the shape that fits the door. You may turn it.",
-       "form_prompt": "Circle the shape that fits the door. You may turn it.",
+       "prompt": "Circle the shape that fits the door.",
+       "form_prompt": "Circle the shape that fits the door. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -298,8 +299,8 @@
        "paper_answer": "the rectangle",
        "answer_full": "the rectangle (turn it so it stands up)",
        "points": 1,
-       "help": "Say: \"Circle the shape that fits the door. You may turn it.\" Point to the picture. The child circles or points. Record what they show. Ask: \"How does it fit?\" (I turned it.)",
-       "read_aloud": "Say: \"Circle the shape that fits the door. You may turn it.\" Point to the picture. The child circles or points. Record what they show. Ask: \"How does it fit?\" (I turned it.)",
+       "help": "Say: \"Circle the shape that fits the door.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shape that fits the door.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -362,20 +363,20 @@
        ],
        "review": false,
        "ccss_label": "K.G.B.6",
-       "prompt": "Show the triangle with shapes. Count the pieces.",
-       "form_prompt": "Show the triangle with shapes. Count the pieces. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the pieces. Circle the number.",
+       "form_prompt": "Count the pieces. Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "any build with no gaps: 2 pieces",
-       "answer_full": "any build with no gaps: 2 pieces (red and green), 3 pieces or 4 triangles; the child counts the pieces",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Show the triangle with shapes. Count the pieces.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Show the triangle with shapes. Count the pieces.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -386,8 +387,8 @@
         "title": "Compose shapes",
         "url": "/lessons/pk-compose-shapes/",
         "week": "W31",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -401,13 +402,15 @@
        "review": false,
        "ccss_label": "K.G.B.6",
        "prompt": "Copy the house. Draw the 2 missing shapes.",
-       "form_prompt": "Copy the house. Draw the 2 missing shapes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Copy the house. Draw the 2 missing shapes.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”",
        "accept": [
-        "1"
+        "a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”",
+        "a triangle roof on top of the square and a circle window, the child says “I can see a triangle on top of the square.”",
+        "a triangle roof on top of the square and a circle window; the child says “i can see a triangle on top of the square.”"
        ],
        "paper_answer": "a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”",
        "answer_full": "a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”",
@@ -433,10 +436,10 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-compose-decompose-shapes/standard-post.pdf",
      "key": "pk-compose-decompose-shapes/standard-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 7,
      "items": [
       {
@@ -605,12 +608,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "6",
        "accept": [
-        "3"
+        "6"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
        "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -624,7 +627,7 @@
         "title": "Compose shapes",
         "url": "/lessons/pk-compose-shapes/",
         "week": "W31",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -765,7 +768,7 @@
       "level": "WARN",
       "where": "PK.G.5 Priority pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Compose_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -801,7 +804,7 @@
       "level": "WARN",
       "where": "PK.G.5 Priority post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Compose_shapes as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -813,7 +816,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-compose-decompose-shapes/priority-pre.pdf",
      "key": "pk-compose-decompose-shapes/priority-pre-key.pdf",
      "pages": 3,
@@ -867,13 +870,14 @@
        "review": false,
        "ccss_label": "K.G.B.4",
        "prompt": "Compare the 2 shapes. Circle yes if they are the same shape.",
-       "form_prompt": "Compare the 2 shapes. Circle yes if they are the same shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Compare the 2 shapes. Circle yes if they are the same shape.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "yes: both are squares; one is turned",
        "accept": [
-        "1"
+        "yes: both are squares; one is turned",
+        "yes: both are squares, one is turned"
        ],
        "paper_answer": "yes: both are squares; one is turned",
        "answer_full": "yes: both are squares; one is turned",
@@ -904,8 +908,8 @@
        ],
        "review": false,
        "ccss_label": "K.G.A.2",
-       "prompt": "Circle the shape that fits the door. You may turn it.",
-       "form_prompt": "Circle the shape that fits the door. You may turn it.",
+       "prompt": "Circle the shape that fits the door.",
+       "form_prompt": "Circle the shape that fits the door. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -916,8 +920,8 @@
        "paper_answer": "the rectangle",
        "answer_full": "the rectangle (turn it so it stands up)",
        "points": 1,
-       "help": "Say: \"Circle the shape that fits the door. You may turn it.\" Point to the picture. The child circles or points. Record what they show. Ask: \"How does it fit?\" (I turned it.)",
-       "read_aloud": "Say: \"Circle the shape that fits the door. You may turn it.\" Point to the picture. The child circles or points. Record what they show. Ask: \"How does it fit?\" (I turned it.)",
+       "help": "Say: \"Circle the shape that fits the door.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shape that fits the door.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -980,20 +984,20 @@
        ],
        "review": false,
        "ccss_label": "K.G.B.6",
-       "prompt": "Show the triangle with shapes. Count the pieces.",
-       "form_prompt": "Show the triangle with shapes. Count the pieces. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the pieces. Circle the number.",
+       "form_prompt": "Count the pieces. Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "any build with no gaps: 2 pieces",
-       "answer_full": "any build with no gaps: 2 pieces (red and green), 3 pieces or 4 triangles; the child counts the pieces",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Show the triangle with shapes. Count the pieces.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Show the triangle with shapes. Count the pieces.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1004,8 +1008,8 @@
         "title": "Compose shapes",
         "url": "/lessons/pk-compose-shapes/",
         "week": "W31",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1019,13 +1023,13 @@
        "review": false,
        "ccss_label": "K.G.B.6",
        "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-       "form_prompt": "Cut the rectangle on the line. Circle the shapes you make. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the 2 triangles",
        "accept": [
-        "1"
+        "the 2 triangles"
        ],
        "paper_answer": "the 2 triangles",
        "answer_full": "the 2 triangles (in the middle); then the child puts them together to make a new shape",
@@ -1051,7 +1055,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-compose-decompose-shapes/priority-post.pdf",
      "key": "pk-compose-decompose-shapes/priority-post-key.pdf",
      "pages": 2,
@@ -1223,12 +1227,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "6",
        "accept": [
-        "3"
+        "6"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
        "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1242,7 +1246,7 @@
         "title": "Compose shapes",
         "url": "/lessons/pk-compose-shapes/",
         "week": "W31",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -1257,13 +1261,13 @@
        "review": false,
        "ccss_label": "K.G.B.6",
        "prompt": "Cut on the line. Circle the shapes you make.",
-       "form_prompt": "Cut on the line. Circle the shapes you make. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Cut on the line. Circle the shapes you make.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the 2 triangles",
        "accept": [
-        "1"
+        "the 2 triangles"
        ],
        "paper_answer": "the 2 triangles",
        "answer_full": "the 2 triangles (on the left)",
@@ -1322,13 +1326,13 @@
       "level": "WARN",
       "where": "PK.G.5 Essential pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Compose_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.G.5 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Compose_shapes as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1346,13 +1350,13 @@
       "level": "WARN",
       "where": "PK.G.5 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Compose_shapes as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.G.5 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Compose_shapes as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1370,7 +1374,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-compose-decompose-shapes/essential-pre.pdf",
      "key": "pk-compose-decompose-shapes/essential-pre-key.pdf",
      "pages": 2,
@@ -1379,44 +1383,6 @@
       {
        "id": "PK_G_5-essential-pre-1",
        "n": 1,
-       "ccss": [
-        "K.G.B.6"
-       ],
-       "review": false,
-       "ccss_label": "K.G.B.6",
-       "prompt": "Show the triangle with shapes. Count the pieces.",
-       "form_prompt": "Show the triangle with shapes. Count the pieces. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "any build with no gaps: 2 pieces",
-       "answer_full": "any build with no gaps: 2 pieces (red and green), 3 pieces or 4 triangles; the child counts the pieces",
-       "points": 1,
-       "help": "Say: \"Show the triangle with shapes. Count the pieces.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Show the triangle with shapes. Count the pieces.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/pk-compose-decompose-shapes/paper/PK_G_5-essential-pre-1.png",
-       "source_lesson": {
-        "id": "PK_Compose_shapes",
-        "title": "Compose shapes",
-        "url": "/lessons/pk-compose-shapes/",
-        "week": "W30",
-        "problem": "Exit ticket 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "PK_G_5-essential-pre-2",
-       "n": 2,
        "ccss": [
         "K.G.B.6"
        ],
@@ -1440,13 +1406,51 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compose-decompose-shapes/paper/PK_G_5-essential-pre-2.png",
+       "image": "/lessons/tests/pk-compose-decompose-shapes/paper/PK_G_5-essential-pre-1.png",
        "source_lesson": {
         "id": "PK_Compose_shapes",
         "title": "Compose shapes",
         "url": "/lessons/pk-compose-shapes/",
         "week": "W30",
         "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_5-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Count the pieces. Circle the number.",
+       "form_prompt": "Count the pieces. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-compose-decompose-shapes/paper/PK_G_5-essential-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
+        "week": "W30",
+        "problem": "You Do 2",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -1461,13 +1465,13 @@
        "review": false,
        "ccss_label": "K.G.B.6",
        "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-       "form_prompt": "Cut the rectangle on the line. Circle the shapes you make. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the 2 triangles",
        "accept": [
-        "1"
+        "the 2 triangles"
        ],
        "paper_answer": "the 2 triangles",
        "answer_full": "the 2 triangles (in the middle); then the child puts them together to make a new shape",
@@ -1499,13 +1503,13 @@
        "review": false,
        "ccss_label": "K.G.B.6",
        "prompt": "Cut on the line. Circle the shapes you make.",
-       "form_prompt": "Cut on the line. Circle the shapes you make. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Cut on the line. Circle the shapes you make.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the 2 triangles",
        "accept": [
-        "1"
+        "the 2 triangles"
        ],
        "paper_answer": "the 2 triangles",
        "answer_full": "the 2 triangles (on the left)",
@@ -1531,7 +1535,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-compose-decompose-shapes/essential-post.pdf",
      "key": "pk-compose-decompose-shapes/essential-post-key.pdf",
      "pages": 1,
@@ -1540,44 +1544,6 @@
       {
        "id": "PK_G_5-essential-post-1",
        "n": 1,
-       "ccss": [
-        "K.G.B.6"
-       ],
-       "review": false,
-       "ccss_label": "K.G.B.6",
-       "prompt": "Count the pieces. Circle the number.",
-       "form_prompt": "Count the pieces. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6",
-       "answer_full": "6",
-       "points": 1,
-       "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/pk-compose-decompose-shapes/paper/PK_G_5-essential-post-1.png",
-       "source_lesson": {
-        "id": "PK_Compose_shapes",
-        "title": "Compose shapes",
-        "url": "/lessons/pk-compose-shapes/",
-        "week": "W30",
-        "problem": "You Do 2",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "PK_G_5-essential-post-2",
-       "n": 2,
        "ccss": [
         "K.G.B.6"
        ],
@@ -1601,13 +1567,51 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compose-decompose-shapes/paper/PK_G_5-essential-post-2.png",
+       "image": "/lessons/tests/pk-compose-decompose-shapes/paper/PK_G_5-essential-post-1.png",
        "source_lesson": {
         "id": "PK_Compose_shapes",
         "title": "Compose shapes",
         "url": "/lessons/pk-compose-shapes/",
         "week": "W30",
         "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_5-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Count the pieces. Circle the number.",
+       "form_prompt": "Count the pieces. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-compose-decompose-shapes/paper/PK_G_5-essential-post-2.png",
+       "source_lesson": {
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
+        "week": "W30",
+        "problem": "You Do 2",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -1622,13 +1626,13 @@
        "review": false,
        "ccss_label": "K.G.B.6",
        "prompt": "Cut on the line. Circle the shapes you make.",
-       "form_prompt": "Cut on the line. Circle the shapes you make. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Cut on the line. Circle the shapes you make.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the 2 rectangles",
        "accept": [
-        "1"
+        "the 2 rectangles"
        ],
        "paper_answer": "the 2 rectangles",
        "answer_full": "the 2 rectangles (in the middle)",

@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G1.NBT.1",
  "name": "Place Value",
  "grade": "G1",
@@ -253,7 +253,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g1-place-value/standard-pre.pdf",
      "key": "g1-place-value/standard-pre-key.pdf",
      "pages": 3,
@@ -266,6 +266,8 @@
         "1.NBT.A.1",
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
        "prompt": "Count the cubes. Write how many.",
        "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
        "form": "as on paper",
@@ -304,6 +306,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
        "prompt": "Complete the sentences.",
        "form_prompt": "Complete the sentences. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -329,7 +333,7 @@
         "title": "Use a place value chart",
         "url": "/lessons/g1-use-a-place-value-chart/",
         "week": "W05",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "digits"
        },
        "how": "numbers changed",
@@ -343,6 +347,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Count the cubes. Write how many.",
        "form_prompt": "Count the cubes. Write how many. ___ cubes",
        "form": "as on paper",
@@ -367,7 +373,7 @@
         "title": "Write numbers to 100 in words",
         "url": "/lessons/g1-write-numbers-to-100-in-words/",
         "week": "W06",
-        "problem": "You Do 4",
+        "problem": "You Do 5",
         "helper": "cubes"
        },
        "how": "numbers changed",
@@ -381,6 +387,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
        "prompt": "Is 9 + 50 = 76? Circle True or False.",
        "form_prompt": "Is 9 + 50 = 76? Circle True or False.",
        "form": "as on paper",
@@ -422,6 +430,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Write the number the arrow points to.",
        "form_prompt": "Write the number the arrow points to. The arrow is on ___ .",
        "form": "as on paper",
@@ -462,14 +472,16 @@
        "ccss": [
         "1.NBT.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =. 5 tens 3 ones ___ 4 tens 7 ones",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": ">",
+       "answer": "23 > 17",
        "accept": [
-        ">"
+        "23 > 17"
        ],
        "paper_answer": "23 > 17",
        "answer_full": "23 > 17",
@@ -501,14 +513,16 @@
        "ccss": [
         "1.NBT.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Write <, > or =. 83 (a) ___ 29 72 (b) ___ 79 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "83 > 29",
        "accept": [
-        "1"
+        "83 > 29"
        ],
        "paper_answer": "83 > 29",
        "answer_full": "83 > 29 · 72 < 79",
@@ -542,6 +556,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Count in 5s. Fill in the missing numbers.",
        "form_prompt": "Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -583,7 +599,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g1-place-value/standard-post.pdf",
      "key": "g1-place-value/standard-post-key.pdf",
      "pages": 3,
@@ -596,6 +612,8 @@
         "1.NBT.A.1",
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
        "prompt": "Count the cubes. Write how many.",
        "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
        "form": "as on paper",
@@ -634,6 +652,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
        "prompt": "Complete the sentences.",
        "form_prompt": "Complete the sentences. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -659,7 +679,7 @@
         "title": "Use a place value chart",
         "url": "/lessons/g1-use-a-place-value-chart/",
         "week": "W05",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "digits"
        },
        "how": "numbers changed",
@@ -673,6 +693,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Count the cubes. Write how many.",
        "form_prompt": "Count the cubes. Write how many. ___ cubes",
        "form": "as on paper",
@@ -697,7 +719,7 @@
         "title": "Write numbers to 100 in words",
         "url": "/lessons/g1-write-numbers-to-100-in-words/",
         "week": "W06",
-        "problem": "You Do 4",
+        "problem": "You Do 5",
         "helper": "cubes"
        },
        "how": "numbers changed",
@@ -711,6 +733,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
        "prompt": "Is 8 + 50 = 76? Circle True or False.",
        "form_prompt": "Is 8 + 50 = 76? Circle True or False.",
        "form": "as on paper",
@@ -752,6 +776,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Write the number the arrow points to.",
        "form_prompt": "Write the number the arrow points to. The arrow is on ___ .",
        "form": "as on paper",
@@ -792,14 +818,16 @@
        "ccss": [
         "1.NBT.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =. 5 tens 3 ones ___ 4 tens 7 ones",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": ">",
+       "answer": "63 > 17",
        "accept": [
-        ">"
+        "63 > 17"
        ],
        "paper_answer": "63 > 17",
        "answer_full": "63 > 17",
@@ -831,14 +859,16 @@
        "ccss": [
         "1.NBT.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Write <, > or =. 73 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "73 > 49",
        "accept": [
-        "1"
+        "73 > 49"
        ],
        "paper_answer": "73 > 49",
        "answer_full": "73 > 49 · 52 < 59",
@@ -872,6 +902,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Count in 5s. Fill in the missing numbers.",
        "form_prompt": "Count in 5s. Fill in the missing numbers. 50, 55, 60, (a) ___ , (b) ___ , 75 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1128,7 +1160,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g1-place-value/priority-pre.pdf",
      "key": "g1-place-value/priority-pre-key.pdf",
      "pages": 3,
@@ -1141,6 +1173,8 @@
         "1.NBT.A.1",
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
        "prompt": "Count the cubes. Write how many.",
        "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
        "form": "as on paper",
@@ -1179,6 +1213,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
        "prompt": "Complete the sentences.",
        "form_prompt": "Complete the sentences. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1204,7 +1240,7 @@
         "title": "Use a place value chart",
         "url": "/lessons/g1-use-a-place-value-chart/",
         "week": "W05",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "digits"
        },
        "how": "numbers changed",
@@ -1218,6 +1254,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Count the cubes. Write how many.",
        "form_prompt": "Count the cubes. Write how many. ___ cubes",
        "form": "as on paper",
@@ -1242,7 +1280,7 @@
         "title": "Write numbers to 100 in words",
         "url": "/lessons/g1-write-numbers-to-100-in-words/",
         "week": "W06",
-        "problem": "You Do 4",
+        "problem": "You Do 5",
         "helper": "cubes"
        },
        "how": "numbers changed",
@@ -1256,6 +1294,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
        "prompt": "Is 9 + 50 = 76? Circle True or False.",
        "form_prompt": "Is 9 + 50 = 76? Circle True or False.",
        "form": "as on paper",
@@ -1297,6 +1337,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Write the number the arrow points to.",
        "form_prompt": "Write the number the arrow points to. The arrow is on ___ .",
        "form": "as on paper",
@@ -1337,14 +1379,16 @@
        "ccss": [
         "1.NBT.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Write <, > or =. 83 (a) ___ 29 72 (b) ___ 79 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "83 > 29",
        "accept": [
-        "1"
+        "83 > 29"
        ],
        "paper_answer": "83 > 29",
        "answer_full": "83 > 29 · 72 < 79",
@@ -1378,6 +1422,8 @@
        "ccss": [
         "1.NBT.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
        "prompt": "Write from greatest to smallest: 93, 67, 90",
        "form_prompt": "Write from greatest to smallest: 93, 67, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1419,6 +1465,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Count in 3s. Fill in the missing numbers.",
        "form_prompt": "Count in 3s. Fill in the missing numbers. 73, 76, 79, (a) ___ , (b) ___ , 88 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1460,7 +1508,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g1-place-value/priority-post.pdf",
      "key": "g1-place-value/priority-post-key.pdf",
      "pages": 3,
@@ -1473,6 +1521,8 @@
         "1.NBT.A.1",
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
        "prompt": "Count the cubes. Write how many.",
        "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
        "form": "as on paper",
@@ -1511,6 +1561,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
        "prompt": "Complete the sentences.",
        "form_prompt": "Complete the sentences. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1536,7 +1588,7 @@
         "title": "Use a place value chart",
         "url": "/lessons/g1-use-a-place-value-chart/",
         "week": "W05",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "digits"
        },
        "how": "numbers changed",
@@ -1550,6 +1602,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Count the cubes. Write how many.",
        "form_prompt": "Count the cubes. Write how many. ___ cubes",
        "form": "as on paper",
@@ -1574,7 +1628,7 @@
         "title": "Write numbers to 100 in words",
         "url": "/lessons/g1-write-numbers-to-100-in-words/",
         "week": "W06",
-        "problem": "You Do 4",
+        "problem": "You Do 5",
         "helper": "cubes"
        },
        "how": "numbers changed",
@@ -1588,6 +1642,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
        "prompt": "Is 8 + 50 = 76? Circle True or False.",
        "form_prompt": "Is 8 + 50 = 76? Circle True or False.",
        "form": "as on paper",
@@ -1629,6 +1685,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Write the number the arrow points to.",
        "form_prompt": "Write the number the arrow points to. The arrow is on ___ .",
        "form": "as on paper",
@@ -1669,14 +1727,16 @@
        "ccss": [
         "1.NBT.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Write <, > or =. 73 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "73 > 49",
        "accept": [
-        "1"
+        "73 > 49"
        ],
        "paper_answer": "73 > 49",
        "answer_full": "73 > 49 · 52 < 59",
@@ -1710,6 +1770,8 @@
        "ccss": [
         "1.NBT.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
        "prompt": "Write from greatest to smallest: 93, 27, 90",
        "form_prompt": "Write from greatest to smallest: 93, 27, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1751,6 +1813,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Count in 3s. Fill in the missing numbers.",
        "form_prompt": "Count in 3s. Fill in the missing numbers. 83, 86, 89, (a) ___ , (b) ___ , 98 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1944,7 +2008,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g1-place-value/essential-pre.pdf",
      "key": "g1-place-value/essential-pre-key.pdf",
      "pages": 3,
@@ -1956,6 +2020,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
        "prompt": "Subtract. Write the answer in the column.",
        "form_prompt": "Subtract. Write the answer in the column.",
        "form": "as on paper",
@@ -1980,7 +2046,7 @@
         "title": "Numbers to 20",
         "url": "/lessons/g1-numbers-to-20/",
         "week": "W04",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "colsum"
        },
        "how": "numbers changed",
@@ -1996,6 +2062,8 @@
         "1.NBT.A.1",
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
        "prompt": "Count the cubes. Write how many.",
        "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
        "form": "as on paper",
@@ -2034,6 +2102,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
        "prompt": "Find the whole.",
        "form_prompt": "Find the whole. 70 + 8 = ___",
        "form": "as on paper",
@@ -2058,7 +2128,7 @@
         "title": "Partition numbers to 100",
         "url": "/lessons/g1-partition-numbers-to-100/",
         "week": "W06",
-        "problem": "You Do 5",
+        "problem": "You Do 7",
         "helper": "PW"
        },
        "how": "numbers changed",
@@ -2074,6 +2144,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
        "prompt": "Tiny says: “94 = 20 + 70.” Circle True or False.",
        "form_prompt": "Tiny says: “94 = 20 + 70.” Circle True or False.",
        "form": "as on paper",
@@ -2116,6 +2188,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Write the number the arrow points to.",
        "form_prompt": "Write the number the arrow points to. The arrow is pointing to ___ .",
        "form": "as on paper",
@@ -2154,14 +2228,16 @@
        "ccss": [
         "1.NBT.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Write <, > or =. 83 (a) ___ 29 72 (b) ___ 79 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "83 > 29",
        "accept": [
-        "1"
+        "83 > 29"
        ],
        "paper_answer": "83 > 29",
        "answer_full": "83 > 29 · 72 < 79",
@@ -2195,6 +2271,8 @@
        "ccss": [
         "1.NBT.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
        "prompt": "Write from greatest to smallest: 93, 67, 90",
        "form_prompt": "Write from greatest to smallest: 93, 67, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2236,6 +2314,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Count in 5s. Fill in the missing numbers.",
        "form_prompt": "Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2277,7 +2357,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g1-place-value/essential-post.pdf",
      "key": "g1-place-value/essential-post-key.pdf",
      "pages": 3,
@@ -2289,6 +2369,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
        "prompt": "Subtract. Write the answer in the column.",
        "form_prompt": "Subtract. Write the answer in the column.",
        "form": "as on paper",
@@ -2313,7 +2395,7 @@
         "title": "Numbers to 20",
         "url": "/lessons/g1-numbers-to-20/",
         "week": "W04",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "colsum"
        },
        "how": "numbers changed",
@@ -2329,6 +2411,8 @@
         "1.NBT.A.1",
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
        "prompt": "Count the cubes. Write how many.",
        "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
        "form": "as on paper",
@@ -2367,6 +2451,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
        "prompt": "Find the whole.",
        "form_prompt": "Find the whole. 60 + 8 = ___",
        "form": "as on paper",
@@ -2391,7 +2477,7 @@
         "title": "Partition numbers to 100",
         "url": "/lessons/g1-partition-numbers-to-100/",
         "week": "W06",
-        "problem": "You Do 5",
+        "problem": "You Do 7",
         "helper": "PW"
        },
        "how": "numbers changed",
@@ -2407,6 +2493,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
        "prompt": "Tiny says: “94 = 40 + 50.” Circle True or False.",
        "form_prompt": "Tiny says: “94 = 40 + 50.” Circle True or False.",
        "form": "as on paper",
@@ -2449,6 +2537,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Write the number the arrow points to.",
        "form_prompt": "Write the number the arrow points to. The arrow is pointing to ___ .",
        "form": "as on paper",
@@ -2487,14 +2577,16 @@
        "ccss": [
         "1.NBT.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Write <, > or =. 73 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "73 > 49",
        "accept": [
-        "1"
+        "73 > 49"
        ],
        "paper_answer": "73 > 49",
        "answer_full": "73 > 49 · 52 < 59",
@@ -2528,6 +2620,8 @@
        "ccss": [
         "1.NBT.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
        "prompt": "Write from greatest to smallest: 93, 27, 90",
        "form_prompt": "Write from greatest to smallest: 93, 27, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2569,6 +2663,8 @@
        "ccss": [
         "1.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
        "prompt": "Count in 5s. Fill in the missing numbers.",
        "form_prompt": "Count in 5s. Fill in the missing numbers. 50, 55, 60, (a) ___ , (b) ___ , 75 Type the answers in order, with a ; between them.",
        "form": "rephrased",

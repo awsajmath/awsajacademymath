@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.G.1",
  "name": "Compare Size, Mass & Capacity; Patterns",
  "grade": "PK",
@@ -196,7 +196,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-compare-size-mass-capacity-patterns/standard-pre.pdf",
      "key": "pk-compare-size-mass-capacity-patterns/standard-pre-key.pdf",
      "pages": 3,
@@ -208,6 +208,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
        "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right.",
        "form": "rephrased",
@@ -244,8 +246,10 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
-       "form_prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -254,10 +258,10 @@
         "1"
        ],
        "paper_answer": "the book",
-       "answer_full": "the book (its side is down)",
+       "answer_full": "the book (its side is down). “The book is heavier than the pencil.”",
        "points": 1,
-       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
-       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -269,7 +273,7 @@
         "url": "/lessons/pk-compare-mass/",
         "week": "W03",
         "problem": "Exit ticket 1",
-        "helper": "hands"
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -280,6 +284,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Show the cup that holds more. Say: “The ___ holds more.”",
        "form_prompt": "Show the cup that holds more. Say: “The ___ holds more.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -316,6 +322,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Show a pattern. Say: “This is a ___ pattern.”",
        "form_prompt": "Show a pattern. Say: “This is a ___ pattern.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -352,14 +360,17 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Copy the train. Add the next cube.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "accept": [
-        "1"
+        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
@@ -388,6 +399,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Color a pattern. Use these 2 colors.",
        "form_prompt": "Color a pattern. Use these 2 colors. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -421,7 +434,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-compare-size-mass-capacity-patterns/standard-post.pdf",
      "key": "pk-compare-size-mass-capacity-patterns/standard-post-key.pdf",
      "pages": 2,
@@ -433,6 +446,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the big ball.",
        "form_prompt": "Circle the big ball. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -469,6 +484,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
        "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -505,6 +522,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the one that holds more.",
        "form_prompt": "Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -541,6 +560,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the spotted T-shirt.",
        "form_prompt": "Circle the spotted T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -577,6 +598,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Color the next cube.",
        "form_prompt": "Color the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -613,6 +636,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Color a pattern. Use 2 colors.",
        "form_prompt": "Color a pattern. Use 2 colors. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -791,7 +816,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-compare-size-mass-capacity-patterns/priority-pre.pdf",
      "key": "pk-compare-size-mass-capacity-patterns/priority-pre-key.pdf",
      "pages": 3,
@@ -803,6 +828,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
        "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right.",
        "form": "rephrased",
@@ -839,6 +866,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the big ball.",
        "form_prompt": "Circle the big ball. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -875,8 +904,10 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
-       "form_prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -885,10 +916,10 @@
         "1"
        ],
        "paper_answer": "the book",
-       "answer_full": "the book (its side is down)",
+       "answer_full": "the book (its side is down). “The book is heavier than the pencil.”",
        "points": 1,
-       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
-       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -900,7 +931,7 @@
         "url": "/lessons/pk-compare-mass/",
         "week": "W03",
         "problem": "Exit ticket 1",
-        "helper": "hands"
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -911,6 +942,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
        "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -947,6 +980,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Show a pattern. Say: “This is a ___ pattern.”",
        "form_prompt": "Show a pattern. Say: “This is a ___ pattern.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -983,14 +1018,17 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Copy the train. Add the next cube.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "accept": [
-        "1"
+        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
@@ -1016,7 +1054,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-compare-size-mass-capacity-patterns/priority-post.pdf",
      "key": "pk-compare-size-mass-capacity-patterns/priority-post-key.pdf",
      "pages": 3,
@@ -1028,6 +1066,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the small camel.",
        "form_prompt": "Circle the small camel. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1064,6 +1104,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Match each bear to its cup. Draw a line.",
        "form_prompt": "Match each bear to its cup. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1100,6 +1142,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the lighter one.",
        "form_prompt": "Circle the lighter one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1136,6 +1180,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
        "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1172,6 +1218,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the spotted T-shirt.",
        "form_prompt": "Circle the spotted T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1208,6 +1256,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Color the next cube.",
        "form_prompt": "Color the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1401,7 +1451,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-compare-size-mass-capacity-patterns/essential-pre.pdf",
      "key": "pk-compare-size-mass-capacity-patterns/essential-pre-key.pdf",
      "pages": 3,
@@ -1413,6 +1463,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
        "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right.",
        "form": "rephrased",
@@ -1449,6 +1501,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the big ball.",
        "form_prompt": "Circle the big ball. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1485,6 +1539,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Show a pattern. Say: “This is a ___ pattern.”",
        "form_prompt": "Show a pattern. Say: “This is a ___ pattern.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1521,6 +1577,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the spotted T-shirt.",
        "form_prompt": "Circle the spotted T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1557,14 +1615,17 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Copy the train. Add the next cube.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "accept": [
-        "1"
+        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
@@ -1593,6 +1654,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Color the next cube.",
        "form_prompt": "Color the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1626,7 +1689,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-compare-size-mass-capacity-patterns/essential-post.pdf",
      "key": "pk-compare-size-mass-capacity-patterns/essential-post-key.pdf",
      "pages": 3,
@@ -1638,6 +1701,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the small camel.",
        "form_prompt": "Circle the small camel. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1674,6 +1739,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Match each bear to its cup. Draw a line.",
        "form_prompt": "Match each bear to its cup. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1710,6 +1777,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Match the same patterns. Draw a line.",
        "form_prompt": "Match the same patterns. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1746,6 +1815,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the check pattern.",
        "form_prompt": "Circle the check pattern. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1782,6 +1853,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle what comes next.",
        "form_prompt": "Circle what comes next. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1818,6 +1891,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Color to copy the pattern.",
        "form_prompt": "Color to copy the pattern. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",

@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.CC.3",
  "name": "Numbers 4 & 5",
  "grade": "PK",
@@ -121,7 +121,7 @@
       "level": "WARN",
       "where": "PK.CC.3 Standard pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Composition_of_4_and_5 as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Composition_of_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -139,19 +139,19 @@
       "level": "WARN",
       "where": "PK.CC.3 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Find_4_and_5 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Find_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.3 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Represent_4_and_5 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Represent_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.3 Standard post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Composition_of_4_and_5 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Composition_of_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -169,7 +169,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-4-5/standard-pre.pdf",
      "key": "pk-numbers-4-5/standard-pre-key.pdf",
      "pages": 3,
@@ -181,8 +181,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -218,6 +220,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Count the cookies out loud. How many?",
        "form_prompt": "Count the cookies out loud. How many?",
        "form": "as on paper",
@@ -228,7 +232,7 @@
         "5"
        ],
        "paper_answer": "5",
-       "answer_full": "5 (touches each cookie once and says “5 altogether”)",
+       "answer_full": "5 (touches each cookie once and says “5 in all”)",
        "points": 1,
        "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -254,6 +258,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Match each plate to a hand.",
        "form_prompt": "Match each plate to a hand. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -278,7 +284,7 @@
         "title": "Subitize 4 and 5",
         "url": "/lessons/pk-subitise-4-and-5/",
         "week": "W08",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "match"
        },
        "how": "numbers changed",
@@ -293,8 +299,10 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "How many counters? Show me the same number on your fingers.",
-       "form_prompt": "How many counters? Show me the same number on your fingers.",
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
+       "prompt": "How many counters? Circle the number.",
+       "form_prompt": "How many counters? Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -303,10 +311,10 @@
         "5"
        ],
        "paper_answer": "5",
-       "answer_full": "5 (the five frame is full); shows 5 fingers",
+       "answer_full": "5 (the five frame is full). Then: shows 5 fingers",
        "points": 1,
-       "help": "Say: \"How many counters? Show me the same number on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many counters? Show me the same number on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many counters? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many counters? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -318,7 +326,7 @@
         "url": "/lessons/pk-represent-4-and-5/",
         "week": "W08",
         "problem": "Exit ticket 1",
-        "helper": "fiveframe"
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -329,8 +337,10 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "There are 5 frogs. 2 are on the log. How many are in the pool?",
-       "form_prompt": "There are 5 frogs. 2 are on the log. How many are in the pool?",
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Count the frogs in the pool. Circle the number.",
+       "form_prompt": "Count the frogs in the pool. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -338,11 +348,11 @@
        "accept": [
         "3"
        ],
-       "paper_answer": "3. “2 is a part and 3 is a part",
-       "answer_full": "3. “2 is a part and 3 is a part. The whole is 5.”",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"There are 5 frogs. 2 are on the log. How many are in the pool?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"There are 5 frogs. 2 are on the log. How many are in the pool?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -353,7 +363,7 @@
         "title": "Composition of 4 and 5",
         "url": "/lessons/pk-composition-of-4-and-5/",
         "week": "W09",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
@@ -365,20 +375,22 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "5 beanbags. 1 is inside. How many are outside?",
-       "form_prompt": "5 beanbags. 1 is inside. How many are outside?",
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
+       "form_prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "4. “1 is a part and 4 is a part",
        "accept": [
-        "4"
+        "4. “1 is a part and 4 is a part"
        ],
        "paper_answer": "4. “1 is a part and 4 is a part",
        "answer_full": "4. “1 is a part and 4 is a part. The whole is 5.”",
        "points": 1,
-       "help": "Say: \"5 beanbags. 1 is inside. How many are outside?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"5 beanbags. 1 is inside. How many are outside?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"5 beanbags. 1 is inside. How many are outside? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"5 beanbags. 1 is inside. How many are outside? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -390,7 +402,7 @@
         "url": "/lessons/pk-composition-of-1-5/",
         "week": "W09",
         "problem": "Exit ticket 1",
-        "helper": "hoop"
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -398,7 +410,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-4-5/standard-post.pdf",
      "key": "pk-numbers-4-5/standard-post-key.pdf",
      "pages": 2,
@@ -410,8 +422,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "2 balls, 1 more. Circle how many.",
-       "form_prompt": "2 balls, 1 more. Circle how many.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "2 balls. 1 more. How many now? Circle the number.",
+       "form_prompt": "2 balls. 1 more. How many now? Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -422,8 +436,8 @@
        "paper_answer": "3",
        "answer_full": "3",
        "points": 1,
-       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -447,6 +461,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "How many ducks? Circle the number.",
        "form_prompt": "How many ducks? Circle the number.",
        "form": "as on paper",
@@ -471,7 +487,7 @@
         "title": "Find 4 and 5",
         "url": "/lessons/pk-find-4-and-5/",
         "week": "W07",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -483,6 +499,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Match each plate to a hand.",
        "form_prompt": "Match each plate to a hand. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -507,7 +525,7 @@
         "title": "Subitize 4 and 5",
         "url": "/lessons/pk-subitise-4-and-5/",
         "week": "W08",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "match"
        },
        "how": "numbers changed",
@@ -522,6 +540,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Draw 5 candles on the cake.",
        "form_prompt": "Draw 5 candles on the cake. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -546,7 +566,7 @@
         "title": "Represent 4 and 5",
         "url": "/lessons/pk-represent-4-and-5/",
         "week": "W08",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -558,20 +578,22 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Count the frogs in the pool. Circle the number.",
-       "form_prompt": "Count the frogs in the pool. Circle the number.",
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "The whole is 4. Draw the frogs in the pool.",
+       "form_prompt": "The whole is 4. Draw the frogs in the pool.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "2 frogs drawn in the pool",
        "accept": [
-        "3"
+        "2 frogs drawn in the pool"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "2 frogs drawn in the pool",
+       "answer_full": "2 frogs drawn in the pool (2 and 2 make 4)",
        "points": 1,
-       "help": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The whole is 4. Draw the frogs in the pool.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 4. Draw the frogs in the pool.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -582,8 +604,8 @@
         "title": "Composition of 4 and 5",
         "url": "/lessons/pk-composition-of-4-and-5/",
         "week": "W09",
-        "problem": "You Do 1",
-        "helper": "side"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -594,6 +616,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
        "prompt": "Count the beanbags outside. Circle the number.",
        "form_prompt": "Count the beanbags outside. Circle the number.",
        "form": "as on paper",
@@ -725,7 +749,7 @@
       "level": "WARN",
       "where": "PK.CC.3 Priority pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Composition_of_4_and_5 as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Composition_of_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -743,19 +767,19 @@
       "level": "WARN",
       "where": "PK.CC.3 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Find_4_and_5 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Find_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.3 Priority post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Represent_4_and_5 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Represent_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.3 Priority post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Composition_of_4_and_5 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Composition_of_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -773,7 +797,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-4-5/priority-pre.pdf",
      "key": "pk-numbers-4-5/priority-pre-key.pdf",
      "pages": 3,
@@ -785,8 +809,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -822,6 +848,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Count the cookies out loud. How many?",
        "form_prompt": "Count the cookies out loud. How many?",
        "form": "as on paper",
@@ -832,7 +860,7 @@
         "5"
        ],
        "paper_answer": "5",
-       "answer_full": "5 (touches each cookie once and says “5 altogether”)",
+       "answer_full": "5 (touches each cookie once and says “5 in all”)",
        "points": 1,
        "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -858,6 +886,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Match each plate to a hand.",
        "form_prompt": "Match each plate to a hand. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -882,7 +912,7 @@
         "title": "Subitize 4 and 5",
         "url": "/lessons/pk-subitise-4-and-5/",
         "week": "W08",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "match"
        },
        "how": "numbers changed",
@@ -897,8 +927,10 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "How many counters? Show me the same number on your fingers.",
-       "form_prompt": "How many counters? Show me the same number on your fingers.",
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
+       "prompt": "How many counters? Circle the number.",
+       "form_prompt": "How many counters? Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -907,10 +939,10 @@
         "5"
        ],
        "paper_answer": "5",
-       "answer_full": "5 (the five frame is full); shows 5 fingers",
+       "answer_full": "5 (the five frame is full). Then: shows 5 fingers",
        "points": 1,
-       "help": "Say: \"How many counters? Show me the same number on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many counters? Show me the same number on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many counters? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many counters? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -922,7 +954,7 @@
         "url": "/lessons/pk-represent-4-and-5/",
         "week": "W08",
         "problem": "Exit ticket 1",
-        "helper": "fiveframe"
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -933,8 +965,10 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "There are 5 frogs. 2 are on the log. How many are in the pool?",
-       "form_prompt": "There are 5 frogs. 2 are on the log. How many are in the pool?",
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Count the frogs in the pool. Circle the number.",
+       "form_prompt": "Count the frogs in the pool. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -942,11 +976,11 @@
        "accept": [
         "3"
        ],
-       "paper_answer": "3. “2 is a part and 3 is a part",
-       "answer_full": "3. “2 is a part and 3 is a part. The whole is 5.”",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"There are 5 frogs. 2 are on the log. How many are in the pool?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"There are 5 frogs. 2 are on the log. How many are in the pool?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -957,7 +991,7 @@
         "title": "Composition of 4 and 5",
         "url": "/lessons/pk-composition-of-4-and-5/",
         "week": "W09",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
@@ -969,20 +1003,22 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "5 beanbags. 1 is inside. How many are outside?",
-       "form_prompt": "5 beanbags. 1 is inside. How many are outside?",
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
+       "form_prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "4. “1 is a part and 4 is a part",
        "accept": [
-        "4"
+        "4. “1 is a part and 4 is a part"
        ],
        "paper_answer": "4. “1 is a part and 4 is a part",
        "answer_full": "4. “1 is a part and 4 is a part. The whole is 5.”",
        "points": 1,
-       "help": "Say: \"5 beanbags. 1 is inside. How many are outside?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"5 beanbags. 1 is inside. How many are outside?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"5 beanbags. 1 is inside. How many are outside? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"5 beanbags. 1 is inside. How many are outside? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -994,7 +1030,7 @@
         "url": "/lessons/pk-composition-of-1-5/",
         "week": "W09",
         "problem": "Exit ticket 1",
-        "helper": "hoop"
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1002,7 +1038,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-4-5/priority-post.pdf",
      "key": "pk-numbers-4-5/priority-post-key.pdf",
      "pages": 2,
@@ -1014,8 +1050,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "2 balls, 1 more. Circle how many.",
-       "form_prompt": "2 balls, 1 more. Circle how many.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "2 balls. 1 more. How many now? Circle the number.",
+       "form_prompt": "2 balls. 1 more. How many now? Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1026,8 +1064,8 @@
        "paper_answer": "3",
        "answer_full": "3",
        "points": 1,
-       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1051,6 +1089,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "How many ducks? Circle the number.",
        "form_prompt": "How many ducks? Circle the number.",
        "form": "as on paper",
@@ -1075,7 +1115,7 @@
         "title": "Find 4 and 5",
         "url": "/lessons/pk-find-4-and-5/",
         "week": "W07",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -1087,6 +1127,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Match each plate to a hand.",
        "form_prompt": "Match each plate to a hand. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1111,7 +1153,7 @@
         "title": "Subitize 4 and 5",
         "url": "/lessons/pk-subitise-4-and-5/",
         "week": "W08",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "match"
        },
        "how": "numbers changed",
@@ -1126,6 +1168,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Draw 5 candles on the cake.",
        "form_prompt": "Draw 5 candles on the cake. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1150,7 +1194,7 @@
         "title": "Represent 4 and 5",
         "url": "/lessons/pk-represent-4-and-5/",
         "week": "W08",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1162,20 +1206,22 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Count the frogs in the pool. Circle the number.",
-       "form_prompt": "Count the frogs in the pool. Circle the number.",
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "The whole is 4. Draw the frogs in the pool.",
+       "form_prompt": "The whole is 4. Draw the frogs in the pool.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "2 frogs drawn in the pool",
        "accept": [
-        "3"
+        "2 frogs drawn in the pool"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "2 frogs drawn in the pool",
+       "answer_full": "2 frogs drawn in the pool (2 and 2 make 4)",
        "points": 1,
-       "help": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The whole is 4. Draw the frogs in the pool.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 4. Draw the frogs in the pool.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1186,8 +1232,8 @@
         "title": "Composition of 4 and 5",
         "url": "/lessons/pk-composition-of-4-and-5/",
         "week": "W09",
-        "problem": "You Do 1",
-        "helper": "side"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1198,6 +1244,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
        "prompt": "Count the beanbags outside. Circle the number.",
        "form_prompt": "Count the beanbags outside. Circle the number.",
        "form": "as on paper",
@@ -1329,7 +1377,7 @@
       "level": "WARN",
       "where": "PK.CC.3 Essential pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Composition_of_4_and_5 as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Composition_of_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1347,19 +1395,19 @@
       "level": "WARN",
       "where": "PK.CC.3 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Find_4_and_5 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Find_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.3 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Represent_4_and_5 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Represent_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "PK.CC.3 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Composition_of_4_and_5 as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Composition_of_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1377,7 +1425,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-4-5/essential-pre.pdf",
      "key": "pk-numbers-4-5/essential-pre-key.pdf",
      "pages": 3,
@@ -1389,8 +1437,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1426,6 +1476,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Count the cookies out loud. How many?",
        "form_prompt": "Count the cookies out loud. How many?",
        "form": "as on paper",
@@ -1436,7 +1488,7 @@
         "5"
        ],
        "paper_answer": "5",
-       "answer_full": "5 (touches each cookie once and says “5 altogether”)",
+       "answer_full": "5 (touches each cookie once and says “5 in all”)",
        "points": 1,
        "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1462,6 +1514,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Match each plate to a hand.",
        "form_prompt": "Match each plate to a hand. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1486,7 +1540,7 @@
         "title": "Subitize 4 and 5",
         "url": "/lessons/pk-subitise-4-and-5/",
         "week": "W07",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "match"
        },
        "how": "numbers changed",
@@ -1501,8 +1555,10 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "How many counters? Show me the same number on your fingers.",
-       "form_prompt": "How many counters? Show me the same number on your fingers.",
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
+       "prompt": "How many counters? Circle the number.",
+       "form_prompt": "How many counters? Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1511,10 +1567,10 @@
         "5"
        ],
        "paper_answer": "5",
-       "answer_full": "5 (the five frame is full); shows 5 fingers",
+       "answer_full": "5 (the five frame is full). Then: shows 5 fingers",
        "points": 1,
-       "help": "Say: \"How many counters? Show me the same number on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many counters? Show me the same number on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many counters? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many counters? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1526,7 +1582,7 @@
         "url": "/lessons/pk-represent-4-and-5/",
         "week": "W08",
         "problem": "Exit ticket 1",
-        "helper": "fiveframe"
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1537,8 +1593,10 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "There are 5 frogs. 2 are on the log. How many are in the pool?",
-       "form_prompt": "There are 5 frogs. 2 are on the log. How many are in the pool?",
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Count the frogs in the pool. Circle the number.",
+       "form_prompt": "Count the frogs in the pool. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1546,11 +1604,11 @@
        "accept": [
         "3"
        ],
-       "paper_answer": "3. “2 is a part and 3 is a part",
-       "answer_full": "3. “2 is a part and 3 is a part. The whole is 5.”",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"There are 5 frogs. 2 are on the log. How many are in the pool?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"There are 5 frogs. 2 are on the log. How many are in the pool?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1561,7 +1619,7 @@
         "title": "Composition of 4 and 5",
         "url": "/lessons/pk-composition-of-4-and-5/",
         "week": "W09",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
@@ -1573,20 +1631,22 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "5 beanbags. 1 is inside. How many are outside?",
-       "form_prompt": "5 beanbags. 1 is inside. How many are outside?",
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
+       "form_prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "4. “1 is a part and 4 is a part",
        "accept": [
-        "4"
+        "4. “1 is a part and 4 is a part"
        ],
        "paper_answer": "4. “1 is a part and 4 is a part",
        "answer_full": "4. “1 is a part and 4 is a part. The whole is 5.”",
        "points": 1,
-       "help": "Say: \"5 beanbags. 1 is inside. How many are outside?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"5 beanbags. 1 is inside. How many are outside?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"5 beanbags. 1 is inside. How many are outside? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"5 beanbags. 1 is inside. How many are outside? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1598,7 +1658,7 @@
         "url": "/lessons/pk-composition-of-1-5/",
         "week": "W09",
         "problem": "Exit ticket 1",
-        "helper": "hoop"
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1606,7 +1666,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-4-5/essential-post.pdf",
      "key": "pk-numbers-4-5/essential-post-key.pdf",
      "pages": 2,
@@ -1618,8 +1678,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "2 balls, 1 more. Circle how many.",
-       "form_prompt": "2 balls, 1 more. Circle how many.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "2 balls. 1 more. How many now? Circle the number.",
+       "form_prompt": "2 balls. 1 more. How many now? Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1630,8 +1692,8 @@
        "paper_answer": "3",
        "answer_full": "3",
        "points": 1,
-       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1655,6 +1717,8 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "How many ducks? Circle the number.",
        "form_prompt": "How many ducks? Circle the number.",
        "form": "as on paper",
@@ -1679,7 +1743,7 @@
         "title": "Find 4 and 5",
         "url": "/lessons/pk-find-4-and-5/",
         "week": "W07",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -1691,6 +1755,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Match each plate to a hand.",
        "form_prompt": "Match each plate to a hand. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1715,7 +1781,7 @@
         "title": "Subitize 4 and 5",
         "url": "/lessons/pk-subitise-4-and-5/",
         "week": "W07",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "match"
        },
        "how": "numbers changed",
@@ -1730,6 +1796,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.CC.B.5",
        "prompt": "Draw 5 candles on the cake.",
        "form_prompt": "Draw 5 candles on the cake. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1754,7 +1822,7 @@
         "title": "Represent 4 and 5",
         "url": "/lessons/pk-represent-4-and-5/",
         "week": "W08",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1766,20 +1834,22 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Count the frogs in the pool. Circle the number.",
-       "form_prompt": "Count the frogs in the pool. Circle the number.",
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "The whole is 4. Draw the frogs in the pool.",
+       "form_prompt": "The whole is 4. Draw the frogs in the pool.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "2 frogs drawn in the pool",
        "accept": [
-        "3"
+        "2 frogs drawn in the pool"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "2 frogs drawn in the pool",
+       "answer_full": "2 frogs drawn in the pool (2 and 2 make 4)",
        "points": 1,
-       "help": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The whole is 4. Draw the frogs in the pool.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 4. Draw the frogs in the pool.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1790,8 +1860,8 @@
         "title": "Composition of 4 and 5",
         "url": "/lessons/pk-composition-of-4-and-5/",
         "week": "W09",
-        "problem": "You Do 1",
-        "helper": "side"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1802,6 +1872,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
        "prompt": "Count the beanbags outside. Circle the number.",
        "form_prompt": "Count the beanbags outside. Circle the number.",
        "form": "as on paper",
