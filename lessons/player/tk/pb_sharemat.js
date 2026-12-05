@@ -13,8 +13,8 @@
    pile; group: ring some = make them a group. The numbers ("12 to share, 4 plates") are written over the pile; the share
    ("Each", "Groups", "Total") is the "?" reading. Under the picture: share: Deal one, One to each; group: Make a group,
    Make all the groups; fair: Is it fair?, Even them out. Behind the gear: Mode (Share, Group, Fair), Total − / +,
-   Plates (or In each group) − / +, Deal them all, Put them all back. Show steps: deal one round at a time (or one group,
-   or one move), then the share. */
+   Plates (or In each group) − / +, Deal them all, Put them all back. Show steps: one round lit a step (or one group, or
+   one move) with the count so far; the last step gives the share. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PB = window.AwsajPB; if (!TK || !W1 || !W2 || !PB) return;
@@ -171,30 +171,39 @@
       if (s.mode !== 'build') out.push({ t: 'btn', k: 'back', label: 'Put them all back', ic: 'reset', opt: true, dis: !onPlates(s), why: 'They are all in the pile', run: () => { s.it.forEach(x => { x.loc = -1; }); s.hoops = 0; s.turn = 0; } });
       return out;
     },
-    // Show steps: one round of dealing a step (one group, one move), then the share
+    // Show steps (Tim, 4 Dec): one round (or group, or move) a step, the ones just dealt lit, with the count so far ("2 each,
+    // 6 given out"); the last step gives the answer. At most 10 steps (the last one deals the rest)
     steps(ctx) {
       const s = JSON.parse(JSON.stringify(ctx.s)), out = [], P = PLN[s.plate];
+      const lit = f => c => c.s.it.filter(f).map(x => `[data-it="${x.id}"] > :not(.w2-hit)`);
+      const lastN = n => lit((x, i, a) => x.loc >= 0 && a.filter(o => o.loc >= 0).indexOf(x) >= a.filter(o => o.loc >= 0).length - n);
       if (s.mode === 'group') {
-        const k = Math.floor(pileN(s) / s.E);
-        for (let i = 1; i <= Math.min(k, 9); i++) out.push({ say: `Make a group of ${s.E}: ${s.hoops + i} ${s.hoops + i === 1 ? 'group' : 'groups'}`, run: S => { this.makeGroup(S); } });
-        out.push({ say: `${s.T} makes ${s.hoops + k} groups of ${s.E}` + (s.T % s.E ? `, ${s.T % s.E} left over` : ''), run: S => { while (this.makeGroup(S)); S.rev.n = true; } });
+        const h0 = s.hoops, k = Math.floor(pileN(s) / s.E), n = Math.min(k, 9);
+        const fin = `${s.T} makes ${h0 + k} groups of ${s.E}` + (s.T % s.E ? `, ${s.T % s.E} left over` : '');
+        for (let i = 1; i <= n; i++) { const h = h0 + i - 1, last = i === n;
+          out.push({ say: `Group ${h + 1}: ${s.E}. ${h + 1} × ${s.E} = ${(h + 1) * s.E}${last ? '. ' + fin : ''}`, run: S => { if (last) { while (this.makeGroup(S)); S.rev.n = true; } else this.makeGroup(S); }, hi: last && k > n ? lit(x => x.loc >= h) : lit(x => x.loc === h) }); }
+        if (!n) out.push({ say: fin, run: S => { S.rev.n = true; } });
         return out;
       }
       if (s.mode === 'fair') {
-        let i = 0; while (i < 9 && this.evenOne(s)) { i++; out.push({ say: `Move one to the smallest share: ${counts(s).join(' and ')}`, run: S => { this.evenOne(S); } }); }
+        let i = 0; while (i < 9 && this.evenOne(s)) { i++; out.push({ say: `Move one to the smallest share: ${counts(s).join(' and ')}`, run: S => { this.evenOne(S); }, hi: lastN(1) }); }
         while (this.evenOne(s));
-        const c = counts(s); out.push({ say: c.every(x => x === c[0]) ? `Fair: ${c[0]} each` : `As fair as it can be: ${c.join(', ')}`, run: S => { while (this.evenOne(S)); S.rev.e = true; } });
+        const c = counts(s); out.push({ say: c.every(x => x === c[0]) ? `Fair: ${c[0]} each` : `As fair as it can be: ${c.join(', ')}`, run: S => { while (this.evenOne(S)); S.rev.e = true; }, hi: '.pb-plate' });
         return out;
       }
       if (s.mode === 'build') {
-        const e = s.ans != null ? s.ans : 3, have = s.it.length, need = Math.max(0, Math.ceil((e * s.G - have) / s.G));
-        for (let i = 1; i <= Math.min(need, 9); i++) out.push({ say: `One to each ${P[0]}`, run: S => { this.round(S); } });
-        out.push({ say: `${s.G} ${P[1]} of ${e}: ${e * s.G} in all`, run: S => { while (S.it.length < e * S.G && this.dealOne(S)); S.rev.T = true; } });
+        const e = s.ans != null ? s.ans : 3, have = s.it.length, need = Math.max(0, Math.ceil((e * s.G - have) / s.G)), n = Math.min(need, 9);
+        const fin = `${s.G} ${P[1]} of ${e}: ${e * s.G} in all`;
+        for (let i = 1; i <= n; i++) { const last = i === n, k = Math.floor(have / s.G) + i;
+          out.push({ say: `One to each ${P[0]}: ${k} each. ${s.G} × ${k} = ${s.G * k}${last ? '. ' + fin : ''}`, run: S => { if (last) { while (S.it.length < e * S.G && this.dealOne(S)); S.rev.T = true; } else this.round(S); }, hi: lastN(s.G) }); }
+        if (!n) out.push({ say: fin, run: S => { S.rev.T = true; } });
         return out;
       }
-      const e = Math.floor(s.T / s.G), done = Math.min(...counts(s)), rounds = Math.max(0, e - done);
-      for (let i = 1; i <= Math.min(rounds, 9); i++) out.push({ say: `One to each ${P[0]}: ${done + i} each`, run: S => { this.round(S); } });
-      out.push({ say: `${s.T} shared between ${s.G} is ${e} each` + (s.T % s.G ? `, ${s.T % s.G} left over` : ''), run: S => { while (this.dealOne(S)); S.rev.e = true; S.rev.r = true; } });
+      const e = Math.floor(s.T / s.G), done = Math.min(...counts(s)), rounds = Math.max(0, e - done), n = Math.min(rounds, 9);
+      const fin = `${s.T} shared between ${s.G} is ${e} each` + (s.T % s.G ? `, ${s.T % s.G} left over` : '');
+      for (let i = 1; i <= n; i++) { const last = i === n, k = done + i;
+        out.push({ say: `One to each ${P[0]}: ${k} each. ${s.G} × ${k} = ${s.G * k} given out${last ? '. ' + fin : ''}`, run: S => { if (last) { while (this.dealOne(S)); S.rev.e = true; S.rev.r = true; } else this.round(S); }, hi: last && rounds > n ? lastN(s.G * (rounds - n + 1)) : lastN(s.G) }); }
+      if (!n) out.push({ say: fin, run: S => { while (this.dealOne(S)); S.rev.e = true; S.rev.r = true; }, hi: '.pb-plate' });
       return out;
     },
     answer(ctx, on) {

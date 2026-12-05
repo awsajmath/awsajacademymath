@@ -94,19 +94,26 @@
         { t: 'btn', k: 'clear', label: 'Take the lines off', ic: 'trash', opt: true, dis: O ? !s.links.length : !s.match, why: 'There are no lines', run: () => { s.links = []; s.match = false; } }];
     },
     // Show steps: match one pair at a time (towers, lengths: line them up, then match), then which has more
+    // Show steps (Tim, 4 Dec): one pair a step (a group of pairs when there are many), both lit, with the pairs so far;
+    // then what is left over, lit, and which has more
     steps(ctx) {
-      const s = ctx.s, out = [], v = this.verdict(s).txt;
-      if (s.bq && !s.B.length && s.bans) out.push({ say: `Make the bottom row: ${plural(s.bans, s.kb)}`, run: S => { this.setN(S, 'B', S.bans); } });
+      const s = ctx.s, out = [], v = this.verdict(s).txt, build = s.bq && !s.B.length && s.bans;
+      const A = s.A.slice(), B = build ? Array.from({ length: s.bans }, (_, i) => s.nid + i) : s.B.slice();
+      const it = k => [`[data-it="${k}"] .w2-hit`, `rect[data-it="${k}"]`], n = Math.min(A.length, B.length);
+      const kA = s.mode === 'towers' ? 'cube' : s.ka, kB = s.mode === 'towers' ? 'cube' : s.kb;
+      if (build) out.push({ say: `Make the bottom row: ${plural(s.bans, s.kb)}.`, run: S => { this.setN(S, 'B', S.bans); }, hi: B.map(id => it('b' + id)).flat() });
       if (s.mode === 'objects') {
-        const n = Math.min(s.A.length, s.bq && !s.B.length ? s.bans || 0 : s.B.length);
-        if (n <= 8) for (let i = 0; i < n; i++) out.push({ say: `Match one to one: ${i + 1} ${i ? 'pairs' : 'pair'}`, run: S => { if (S.A[i] != null && S.B[i] != null) this.link(S, S.A[i], S.B[i]); } });
-        else out.push({ say: 'Match each one to a partner', run: S => this.matchAll(S) });
+        const g = Math.max(1, Math.ceil(n / 8));
+        for (let i = 0; i < n; i += g) { const j = Math.min(n, i + g), ps = Array.from({ length: j - i }, (_, k) => i + k);
+          out.push({ say: (j - i === 1 ? `1 ${kA} on top matches 1 ${kB} below.` : `${j - i} on top match ${j - i} below.`) + ` ${W2.plural(j, 'pair')} so far.`,
+            run: S => { ps.forEach(k => { if (S.A[k] != null && S.B[k] != null) this.link(S, S.A[k], S.B[k]); }); }, hi: ps.map(k => it('a' + A[k]).concat(it('b' + B[k]))).flat() }); }
       } else {
-        if (s.offA || s.offB) out.push({ say: s.mode === 'towers' ? 'Line up the bottoms' : 'Line up the ends', run: S => { S.offA = S.offB = 0; } });
-        out.push({ say: s.mode === 'towers' ? 'Match the cubes across' : 'Match them across', run: S => this.matchAll(S) });
+        if (s.offA || s.offB) out.push({ say: s.mode === 'towers' ? 'Line up the bottoms.' : 'Line up the ends.', run: S => { S.offA = S.offB = 0; }, hi: ['[data-row] .w2-hit', '.ml-row'] });
+        out.push({ say: `${s.mode === 'towers' ? 'Match the cubes across' : 'Match them across'}: ${W2.plural(n, 'pair')}.`, run: S => this.matchAll(S), hi: A.slice(0, n).map(id => it('a' + id)).concat(B.slice(0, n).map(id => it('b' + id))).flat() });
       }
-      out.push({ say: s.bq && !s.B.length ? 'The same: every one has a partner' : v, run: S => { this.matchAll(S); S.rev.a = S.rev.b = S.rev.m = true; } });
-      return out.slice(-10);
+      const left = A.length > n ? A.slice(n).map(id => 'a' + id) : B.slice(n).map(id => 'b' + id);
+      out.push({ say: build ? 'The same: every one has a partner.' : (left.length ? `${left.length} left over. ` : '') + v, run: S => { this.matchAll(S); S.rev.a = S.rev.b = S.rev.m = true; }, hi: left.length ? left.map(it).flat() : ['[data-q] rect.w2-hit'] });
+      return out.length > 10 ? out.slice(0, 9).concat(out.slice(-1)) : out;
     },
     answer(ctx, on) {
       const s = ctx.s;

@@ -7,7 +7,7 @@
    counter; drag a counter to another place (off the mat = take it away); draw a ring around counters = flip them.
    Under the picture: Counters − / + (one colour), or Red − / + and Yellow − / + (two colours), and the "How many?" "?"
    when the total is hidden. Behind the gear: New counters Red | Yellow, In a row − / +, Flip them all, Put the colors
-   together, Clear. Show steps: count the red, count on the yellow (or count in rows), then how many. */
+   together, Clear. Show steps: one counter (or row) lit a step with the count so far, the red first, then how many. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2; if (!TK || !W1 || !W2) return;
@@ -87,22 +87,24 @@
       if (!Number.isFinite(num(cfg.red, NaN)) && !Number.isFinite(num(cfg.yellow, NaN)) && Number.isFinite(n) && A.hit(n)) cfg.hide = true;
       return cfg;
     },
-    // Show steps: two colours: count the red, count on the yellow, then how many; one colour: count the rows, then how many
+    // Show steps (Tim, 4 Dec): one counter lit a step with the count so far (two colors: the red first, then count on the
+    // yellow: "5 + 2 = 7"); more than 10: a row (or a color's part of one) a step, at most 10 steps
     steps(ctx) {
       const s = ctx.s, n = s.it.length, r = NC(s, 1), y = NC(s, 2); if (!n) return [];
-      const list = (a, b, d) => { const l = []; for (let v = a + d; v <= b && l.length < 10; v += d) l.push(v); return l.join(', ') + (b - a > 10 * d ? ' …' : ''); };
-      const fin = { say: `There ${n === 1 ? 'is 1 counter' : `are ${n} counters`}`, run: S => { S.rev.n = true; } };
-      if (two(s) && r && y) {
-        const red1 = s.it.slice(0, r).every(x => x.c === 1);
-        return [{ say: `Count the red: ${list(0, r, 1)}`, run: () => { } },
-          { say: `Count on the yellow: ${list(r, r + y, 1)}`, run: S => { if (!red1) S.it.sort((a, b) => a.c - b.c); } },
-          { say: `${r} red and ${y} yellow make ${n}`, run: S => { S.rev.n = true; } }];
-      }
-      if (s.per > 1 && n > s.per) {
-        const full = Math.floor(n / s.per) * s.per, more = n - full;
-        return [{ say: `Count in rows of ${s.per}: ${list(0, full, s.per)}${more ? `, then ${list(full, n, 1)}` : ''}`, run: () => { } }, fin];
-      }
-      return [{ say: `Count the counters: ${list(0, n, 1)}`, run: () => { } }, fin];
+      const tw = two(s) && r && y, ord = tw ? s.it.slice().sort((a, b) => a.c - b.c) : s.it.slice();
+      // the parts: one counter each (up to 10), else rows (split where the color changes), merged to 10 at most
+      let units = n <= 10 ? ord.map(x => [x]) : [];
+      if (!units.length) ord.forEach((x, i) => { const u = units[units.length - 1]; if (u && u.length < s.per && i % s.per && u[0].c === x.c) u.push(x); else units.push([x]); });
+      if (units.length > 10) { const k = Math.ceil(units.length / 10), u2 = []; for (let i = 0; i < units.length; i += k) u2.push([].concat(...units.slice(i, i + k))); units = u2; }
+      let a = 0;
+      return units.map((u, i) => {
+        const b = a, last = i === units.length - 1, c = u[0].c, cw = tw ? (u.every(x => x.c === c) ? word(c) + ' ' : '') : '';
+        a += u.length;
+        const head = u.length === 1 ? (tw ? `${word(c)[0].toUpperCase() + word(c).slice(1)}: ` : '') : `${u.length} ${cw}counters. `;
+        const body = u.length === 1 ? (tw && c === 2 ? `${r} + ${a - r} = ${a}` : String(a)) : b ? `${b} + ${u.length} = ${a}` : String(a);
+        const end = last ? (tw ? `. ${r} red and ${y} yellow make ${n}` : `. There ${n === 1 ? 'is 1 counter' : `are ${n} counters`}`) : '';
+        return { say: head + body + end, run: S => { if (tw) S.it.sort((p, q) => p.c - q.c); if (last) S.rev.n = true; }, hi: u.map(x => `[data-ctr="${x.id}"] > circle`) };
+      });
     },
     note(ctx) { const s = ctx.s, r = NC(s, 1), y = NC(s, 2); return (r && y && ctx.shown('n')) ? `<span class="w2-big">${r} red and ${y} yellow make ${r + y}</span>` : ''; },
     summary: ctx => { const s = ctx.s; return { n: s.it.length, red: NC(s, 1), yellow: NC(s, 2), per: s.per, order: s.it.map(x => x.c).join(''), coloured: Object.keys(s.col).length, ink: s.ink.length }; },

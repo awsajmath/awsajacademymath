@@ -60,13 +60,20 @@
     shows(ctx) { const s = ctx.s, out = []; if (ctx.shown('n')) out.push(String(s.pc.length)); for (let i = 0; i < Math.min(s.cnt, s.pc.length); i++) out.push(String(i + 1)); return out; },
     // how many blocks is the problem's answer (not a number it gives): it is a "?" until shown
     hideAnswer(cfg, A) { if (Array.isArray(cfg.pieces) && A.hit(cfg.pieces.length)) cfg.hideCount = true; return cfg; },
-    // Show steps: a number on each block as it is counted, then how many
+    // Show steps: a number on each block as it is counted (a block a step, a few when there are many), each lit, with the
+    // count so far; the last step is how many
     steps(ctx) {
       const s = ctx.s, n = s.pc.length;
       if (!n) return [{ say: 'There are no blocks on the mat', run: S => { S.rev.n = true; } }];
-      const per = Math.ceil(n / 8), L = [], kinds = [...new Set(s.pc.map(p => nameOf(p.k)))];
-      for (let a = 1; a <= n; a += per) { const b = Math.min(n, a + per - 1); L.push({ say: (a === 1 ? 'Count each block: ' : '') + Array.from({ length: b - a + 1 }, (_, j) => a + j).join(', '), run: S => { S.cnt = b; } }); }
-      L.push({ say: (kinds.length === 1 ? many(n, kinds[0]) : many(n, s.set === 'tangram' ? 'piece' : 'block')) + (s.outline && kinds.length === 1 ? ' on the mat' : ''), run: S => { S.cnt = n; S.rev.n = true; } });
+      const per = Math.ceil(n / 10), L = [], kinds = [...new Set(s.pc.map(p => nameOf(p.k)))], w = s.set === 'tangram' ? 'piece' : 'block';
+      for (let a = 0; a < n; a += per) {
+        const b = Math.min(n, a + per), m = b - a, nm = m === 1 ? `${w[0].toUpperCase() + w.slice(1)} ${b}: ${nameOf(s.pc[a].k)}` : `${w[0].toUpperCase() + w.slice(1)}s ${a + 1} to ${b}`;
+        const hi = []; for (let i = a; i < b; i++) hi.push(`[data-pc="${i}"] > polygon`);
+        L.push({ say: `${nm}. ` + (a ? `${a} + ${m} = ${b}` : `${b}`), hi, run: S => { S.cnt = b; } });
+      }
+      const last = L[L.length - 1];
+      last.say += `. ` + (kinds.length === 1 ? many(n, kinds[0]) : many(n, w)) + (s.outline && kinds.length === 1 ? ' on the mat' : '');
+      last.run = S => { S.cnt = n; S.rev.n = true; };
       return L;
     },
     summary: ctx => { const s = ctx.s, n = {}; s.pc.forEach(p => { n[nameOf(p.k)] = (n[nameOf(p.k)] || 0) + 1; }); return { set: s.set, outline: s.outline, count: s.pc.length, kinds: n, pieces: s.pc.map(p => ({ k: p.k, x: Math.round(p.x), y: Math.round(p.y), rot: p.rot, flip: p.flip })), coloured: Object.keys(s.col).length, ink: s.ink.length }; },

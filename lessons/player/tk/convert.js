@@ -63,11 +63,16 @@
           run: () => { Object.keys(s.rev).forEach(k => { if (/^r/.test(k)) delete s.rev[k]; }); s.all = false; keep(); } },
       ];
     },
-    // Show steps: the factor (when it is the "?"), then each row times the factor
+    // Show steps (Tim, 4 Dec): the factor (when it is the "?"), then one row a step: the row lit, its number times the
+    // factor, and how much more than the row before
     steps(ctx) {
-      const s = ctx.s, L = [];
-      if (!ctx.shown('f')) L.push({ say: `1 ${one(s.big)} = ${W3.nice(s.f)} ${s.small}`, run: S => { S.rev.f = true; } });
-      s.rows.forEach((r, i) => L.push({ say: `${W3.nice(num(r))} × ${W3.nice(s.f)} = ${W3.nice(out(s, i))} ${s.small}`, run: S => { S.rev['r' + i] = true; } }));
+      const s = ctx.s, L = [], u = (n, w) => n === 1 ? one(w) : w;
+      if (!ctx.shown('f')) L.push({ say: `1 ${one(s.big)} = ${W3.nice(s.f)} ${s.small}. So times ${W3.nice(s.f)}.`, hi: '[data-q="f"]', run: S => { S.rev.f = true; } });
+      s.rows.forEach((r, i) => {
+        const n = num(r), o = out(s, i), pv = i ? out(s, i - 1) : null, d = pv != null ? Math.round((o - pv) * 1000) / 1000 : 0;
+        L.push({ say: `${W3.nice(n)} ${u(n, s.big)}: ${W3.nice(n)} × ${W3.nice(s.f)} = ${W3.nice(o)} ${u(o, s.small)}.${pv != null && d > 0 ? ` ${W3.nice(d)} more than ${W3.nice(pv)}.` : ''}`,
+          hi: [`[data-cell="l${i}"] rect`, `[data-cell="r${i}"] rect`], run: S => { S.rev['r' + i] = true; } });
+      });
       return L.slice(0, 10);
     },
     summary: ctx => { const s = ctx.s; return { pair: s.pair, big: s.big, small: s.small, factor: s.f, rows: s.rows.slice(), shown: s.rows.map((x, i) => ctx.shown('r' + i)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },

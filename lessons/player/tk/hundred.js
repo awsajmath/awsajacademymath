@@ -72,15 +72,20 @@
       if (hid.length) cfg.hide = hid;
       return cfg;
     },
-    // Show steps: each hidden number from the number before it (or 10 more than the number above it)
+    // Show steps: each hidden number found from a number we can see (the one before it, or the one above it): a few
+    // hidden numbers light that number first, then the hidden one (19 + 1 = 20); many: one step each
     steps(ctx) {
-      const s = ctx.s, hs = s.hid.filter(v => onChart(s, v)).sort((a, b) => a - b).slice(0, 10);
-      return hs.map(v => {
-        const before = v - 1, above = v - 10;
-        const say = onChart(s, before) && !s.hid.includes(before) && (v - s.start) % 10 ? `1 more than ${before} is ${v}`
-          : onChart(s, above) && !s.hid.includes(above) ? `10 more than ${above} is ${v}` : `Count on to ${v}`;
-        return { say, run: S => { S.rev['q' + v] = true; } };
+      const s = ctx.s, hs = s.hid.filter(v => onChart(s, v)).sort((a, b) => a - b).slice(0, 10), two = hs.length <= 4, out = [];
+      hs.forEach(v => {
+        const before = v - 1, above = v - 10, cell = x => `[data-v="${x}"]`;
+        const from = onChart(s, before) && !s.hid.includes(before) && (v - s.start) % 10 ? [before, 1] : onChart(s, above) && !s.hid.includes(above) ? [above, 10] : null;
+        const show = S => { S.rev['q' + v] = true; };
+        if (!from) { out.push({ say: `Count on to ${v}`, hi: cell(v), run: show }); return; }
+        const [a, d] = from, say = `${a} + ${d} = ${v}. ${d === 1 ? '1 more' : '10 more'} than ${a} is ${v}`;
+        if (two) out.push({ say: d === 1 ? `Start at ${a}, the number before the ?` : `Start at ${a}, the number above the ?`, hi: cell(a), run: () => { } }, { say, hi: cell(v), run: show });
+        else out.push({ say, hi: [cell(a), cell(v)], run: show });
       });
+      return out;
     },
     summary: ctx => { const s = ctx.s; return { start: s.start, rows: s.rows, window: [s.r0, s.r1], shaded: Object.keys(s.sh).map(Number).sort((a, b) => a - b), mult: s.mult, hidden: s.hid.filter(v => !ctx.shown('q' + v)), jumps: s.jumps.map(j => j.slice(0, 2)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {

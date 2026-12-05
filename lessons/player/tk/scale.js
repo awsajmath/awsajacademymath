@@ -89,18 +89,26 @@
     },
     // the reading is the problem's answer: it becomes a "?" (the needle stays where it is)
     hideAnswer(cfg, A) { const v = num(cfg.value, NaN); if (cfg.mode !== 'balance' && Number.isFinite(v) && A.hit(v)) cfg.hide = true; return cfg; },
-    // Show steps: Dial: what each number and each small mark is worth, then the reading; Balance: each pan, then which is heavier
+    // Show steps (Tim, 4 Dec): Dial: what the numbers and the small marks are worth, then the count up to the needle (one
+    // jump of a number a step, then one small mark a step, a few a step when there are many), each lit, with the reading
+    // so far; the last step lights the needle. Balance: each pan lit, then the side that goes down
     steps(ctx) {
       const s = ctx.s;
       if (s.bal) {
-        const d = tot(s.R) - tot(s.L);
-        return [{ say: `Left: ${W3.plural(s.L.length, 'thing')}. Right: ${W3.plural(s.R.length, 'thing')}`, run: () => { } },
-          { say: d === 0 ? 'The beam is level' : `The ${d > 0 ? 'right' : 'left'} side goes down`, run: () => { } },
-          { say: res(s), run: S => { S.rev.r = true; } }];
+        const d = tot(s.R) - tot(s.L), P = i => `[data-pan="${i}"] .sc-pan`;
+        return [{ say: `Left: ${W3.plural(s.L.length, 'thing')}.`, hi: P(0), run: null },
+          { say: `Right: ${W3.plural(s.R.length, 'thing')}.`, hi: P(1), run: null },
+          { say: d === 0 ? 'The beam is level. They balance.' : `The ${d > 0 ? 'right' : 'left'} side goes down. ${res(s)}.`, hi: d === 0 ? [P(0), P(1), '.sc-beam'] : P(d > 0 ? 1 : 0), run: S => { S.rev.r = true; } }];
       }
-      const un = s.unit ? ' ' + s.unit : '', out = [{ say: `The numbers go up in ${W3.nice(s.step)}s`, run: () => { } }];
-      if (s.minor > 1) out.push({ say: `Each small mark is ${W3.nice(fix3(sub(s)))}${un}`, run: () => { } });
-      out.push({ say: `The needle points to ${rdg(s)}`, run: S => { S.rev.v = true; } });
+      const un = s.unit ? ' ' + s.unit : '', u = sub(s), N = v => W3.nice(fix3(v)), MK = k => `[data-mark="${k}"] circle`, TI = k => `[data-tick="${k}"]`;
+      const out = [{ say: `The numbers go up in ${N(s.step)}s.`, hi: [MK(0), MK(s.minor)], run: null }];
+      if (s.minor > 1) { const t = []; for (let k = 1; k < s.minor; k++) t.push(TI(k)); out.push({ say: `Each small mark is ${N(u)}${un}.`, hi: t, run: null }); }
+      const kv = Math.round(s.v / u), big = Math.floor(kv / s.minor), small = kv - big * s.minor;
+      const pb = Math.max(1, Math.ceil(big / 4)), ps = Math.max(1, Math.ceil(small / 3));
+      let at = 0;
+      for (let j = 0; j < big; j += pb) { const n = Math.min(pb, big - j), was = at; at = (j + n) * s.minor; out.push({ say: j ? `${N(was * u)} + ${N(n * s.step)} = ${N(at * u)}${un}.` : `${N(at * u)}${un}.`, hi: MK(at), run: null }); }
+      for (let j = 0; j < small; j += ps) { const n = Math.min(ps, small - j), was = at; at += n; const t = []; for (let k = was + 1; k <= at; k++) t.push(TI(k)); out.push({ say: at - n ? `${N(was * u)} + ${N(n * u)} = ${N(at * u)}${un}.` : `${N(at * u)}${un}.`, hi: t, run: null }); }
+      out.push({ say: `The needle points to ${rdg(s)}.`, hi: '[data-needle] .sc-needle', run: S => { S.rev.v = true; } });
       return out;
     },
     summary: ctx => { const s = ctx.s; return { mode: s.bal ? 'balance' : 'dial', value: s.v, max: s.max, step: s.step, minor: s.minor, unit: s.unit, left: s.L.slice(), right: s.R.slice(), result: s.bal ? res(s) : null, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
@@ -130,7 +138,7 @@
       let g = `<rect class="sc-body" x="${CX - 250}" y="16" width="500" height="512" rx="40"/><rect class="sc-plate" x="${CX - 170}" y="30" width="340" height="24" rx="8"/><circle class="sc-dial" cx="${CX}" cy="${CY}" r="${R0 + 14}"/>`;
       for (let k = 0; k <= n; k++) {
         const v = k * sub(s), a = ang(s, v), maj = k % s.minor === 0, r1 = R0 - (maj ? 30 : 16);
-        g += `<line class="sc-tick" x1="${CX + R0 * Math.cos(a)}" y1="${CY + R0 * Math.sin(a)}" x2="${CX + r1 * Math.cos(a)}" y2="${CY + r1 * Math.sin(a)}" stroke-width="${maj ? 4 : 2.2}"/>`;
+        g += `<line class="sc-tick" data-tick="${k}" x1="${CX + R0 * Math.cos(a)}" y1="${CY + R0 * Math.sin(a)}" x2="${CX + r1 * Math.cos(a)}" y2="${CY + r1 * Math.sin(a)}" stroke-width="${maj ? 4 : 2.2}"/>`;
         if (maj) { const x = CX + (R0 - 60) * Math.cos(a), y = CY + (R0 - 60) * Math.sin(a); g += `<g data-mark="${k}"><circle class="w3-hit${sel.mark === k ? ' sel' : ''}" cx="${x}" cy="${y}" r="28"/><text class="sc-num" x="${x}" y="${y + 1}" font-size="${String(W3.nice(v)).length > 3 ? 22 : 26}" text-anchor="middle" dominant-baseline="middle">${esc(W3.nice(v))}</text></g>`; }
       }
       const a = ang(s, s.v), c = s.col.needle, tx = CX + (R0 - 22) * Math.cos(a), ty = CY + (R0 - 22) * Math.sin(a);

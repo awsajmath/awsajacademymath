@@ -90,17 +90,23 @@
       let hit = false; cfg.outputs = cfg.outputs.map(v => { if (!hit && v != null && v !== '' && !W4.isQ(v) && A.hit(num(v))) { hit = true; return '?'; } return v; });
       return cfg;
     },
-    // Show steps: each "?" box worked out with the rule (backwards for a "?" In), then the rule when it is hidden
+    // Show steps: a column a step, left to right, the column lit: a given column checks the rule, a "?" box is worked out
+    // with it (backwards for a "?" In); then the rule when it is hidden. Many columns: only the ones with a "?" box
     steps(ctx) {
-      const s = ctx.s, C = cells(s), ops = W4.parseRule(s.rule), out = [];
+      const s = ctx.s, C = cells(s), ops = W4.parseRule(s.rule), out = [], rs = ctx.shown('rule');
+      const box = (i, io) => `[data-cell="${io}${i}"] > rect`, qs = i => this.hidden(ctx, 'i' + i) || this.hidden(ctx, 'o' + i);
+      const all = C.length + (rs ? 0 : 1) <= 10;
       C.forEach((c, i) => {
         if (out.length >= 9) return;
-        const ii = this.hidden(ctx, 'i' + i), oi = this.hidden(ctx, 'o' + i);
-        if (ii && ops.length && Number.isFinite(num(c.ov, NaN))) out.push({ say: `Work back from ${c.ov}: ${chain(W4.inverse(ops), num(c.ov))}`, run: S => { S.rev['i' + i] = true; } });
-        else if (ii) out.push({ say: `In ${i + 1} is ${c.iv}`, run: S => { S.rev['i' + i] = true; } });
-        if (oi && out.length < 9) out.push({ say: ops.length && Number.isFinite(num(c.iv, NaN)) ? chain(ops, num(c.iv)) : `Out ${i + 1} is ${c.ov}`, run: S => { S.rev['o' + i] = true; } });
+        const ii = this.hidden(ctx, 'i' + i), oi = this.hidden(ctx, 'o' + i), hi = [box(i, 'i'), box(i, 'o')];
+        if (!qs(i)) { if (all) out.push({ say: rs && ops.length && Number.isFinite(num(c.iv, NaN)) ? `In ${c.iv}: ${chain(ops, num(c.iv))}` : `In ${c.iv}, Out ${c.ov}`, hi }); return; }
+        if (ii && ops.length && Number.isFinite(num(c.ov, NaN))) out.push({ say: `Work back from ${c.ov}: ${chain(W4.inverse(ops), num(c.ov))}`, hi, run: S => { S.rev['i' + i] = true; } });
+        else if (ii) out.push({ say: `In ${i + 1} is ${c.iv}`, hi, run: S => { S.rev['i' + i] = true; } });
+        if (oi) { const so = ops.length && Number.isFinite(num(c.iv, NaN)) ? `In ${c.iv}: ${chain(ops, num(c.iv))}` : `Out ${i + 1} is ${c.ov}`;
+          if (ii) { const L = out[out.length - 1], r0 = L.run; L.say += `. ${so}`; L.run = S => { r0(S); S.rev['o' + i] = true; }; }
+          else out.push({ say: so, hi, run: S => { S.rev['o' + i] = true; } }); }
       });
-      if (!ctx.shown('rule')) out.push({ say: `The rule is ${ruleTxt(s)}`, run: S => { S.rev.rule = true; } });
+      if (!rs) out.push({ say: `The rule is ${ruleTxt(s)}`, hi: '[data-rule] > rect', run: S => { S.rev.rule = true; } });
       return out;
     },
     summary: ctx => { const s = ctx.s, C = cells(s); return { rule: s.rule, ins: C.map(c => c.iv), outs: C.map(c => c.ov), shown: Object.keys(s.rev).filter(k => s.rev[k]).sort(), hidden: s.hid.slice(), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
