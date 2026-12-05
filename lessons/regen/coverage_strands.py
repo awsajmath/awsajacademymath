@@ -80,7 +80,39 @@ def load_rules(f):
     return d["strand"], nyet, rules
 
 
+# "Circle True or False for each one." with 2 to 4 number sentences a op b = c of one kind: the checkall_* types
+# (3 sentences on one card, each with its own True and False). Read before the strands' "not yet" rules, which leave
+# out True or False problems.
+_N = r"\d{1,3}(?:,\d{3})*"
+_D = r"\d{1,3}(?:,\d{3})*(?:\.\d+)?"
+_F = r"\d+/\d+"
+FOR_EACH = [
+    ("checkall_addsub", rf"{_N} [+−] {_N} = {_N}", "K G1 G2 G3 G4"),
+    ("checkall_multdiv", rf"{_N} [×÷] {_N} = {_N}", "G2 G3 G4 G5"),
+    ("checkall_decimal", rf"(?:{_D}) [+−×÷] (?:{_D}) = (?:{_D})", "G3 G4 G5"),
+    ("checkall_fraction", rf"{_F} [+−] {_F} = {_F}|{_F} × \d+ = {_F}", "G4 G5"),
+]
+
+
+def for_each(text, grade):
+    m = re.match(r"\s*Circle True or False for each one\. \| (.*)$", text)
+    if not m:
+        return None
+    lines = [x.strip() for x in m.group(1).split("True False") if x.strip()]
+    if not 2 <= len(lines) <= 4 or m.group(1).count("True False") != len(lines):
+        return None
+    for t, rx, grades in FOR_EACH:
+        if t == "checkall_decimal" and not re.search(r"\d\.\d", m.group(1)):
+            continue  # decimal sentences: at least one decimal
+        if grade in grades.split() and all(re.fullmatch(rx, x) for x in lines):
+            return t
+    return None
+
+
 def classify(text, grade, nyet, rules):
+    fe = for_each(text, grade)
+    if fe:
+        return fe
     if nyet and nyet.search(text):
         return None
     for t, rx, grades in rules:
@@ -166,10 +198,20 @@ def wording_params(t, text):
     elif t == "fractions_dec_convert":
         if re.search(r"as a fraction|to a fraction|fraction form", text, re.I):
             P["dir"] = "tofrac"
-    elif t.startswith("check_"):
+    elif t.startswith("check_") or t.startswith("checkall_"):
         # the lesson's own words (Tim, 5 Dec): "Is Tiny right?" regenerates as Yes / No, otherwise True or False
         if re.search(r"\bIs \w+ (right|correct)\?", text) and not re.search(r"True or False", text, re.I):
             P["ask"] = "yesno"
+        if t.endswith("_fraction") and re.search(r"\d/\d+ × \d|\d × \d+/\d", text):
+            P["k"] = "times"  # a fraction times a whole number (the tier field k)
+        if t.endswith("_addsub"):
+            # big sentences: place (add or take a ones, tens or hundreds number) or an exchange with D digits (tier field k)
+            ss = [(int(a.replace(",", "")), int(b.replace(",", ""))) for a, b in re.findall(r"([\d,]+) [+\u2212] ([\d,]+) =", text)]
+            if ss and max(max(a, b) for a, b in ss) >= 100:
+                if all(len(str(b).strip("0")) == 1 for a, b in ss):
+                    P["k"] = "place"
+                else:
+                    P["k"] = f"{len(str(max(max(a, b) for a, b in ss)))}dx"
     elif t == "fractions_dec_shaded":
         if re.search(r"as a fraction", text, re.I):
             P["as"] = "fraction"

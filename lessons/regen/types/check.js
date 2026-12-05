@@ -12,6 +12,7 @@
  *   check_multdiv   a x b = c, a / b = c      G2 to G5 (x2 and x5 facts ... division with a 0 in the answer)
  *   check_decimal   decimal sentences         G3 to G5 (tenths, mixed places, x and / by 10, 100, 1,000, decimal x decimal)
  *   check_fraction  fraction sentences        G4, G5   (same denominator, x a whole number, related denominators)
+ *   checkall_*      the same, 3 sentences on one card, True or False for each one (choices.style 'rows')
  *
  * The solver (check_solve.js) works out True or False from the sentence alone and sorts its kind.
  */
@@ -247,5 +248,47 @@
     },
     demo: [{ label: 'G4, 1/2 + 1/4 = 2/6', params: { grade: 'G4', tier: 2 }, values: { e: '1/2 + 1/4', C: '3/4', shown: '2/6', why: '2/6 = added the tops and the bottoms.', ctx: 1 },
       src: 'Grade 4 · Add fractions · "Tiny says 1/2 + 1/4 = 2/6. Is Tiny right?" (exact)' }]
+  });
+
+  // ======================================================================== checkall_* (several sentences on one card)
+  // "Circle True or False for each one." (about 40 lesson problems): 3 sentences of one kind on one card, each with its
+  // own True and False to circle (choices.style 'rows'); at least one is true and at least one is false; the key gives
+  // each line's answer and names the mistake in every false one.
+  ['check_addsub', 'check_multdiv', 'check_decimal', 'check_fraction'].forEach(function (base) {
+    var B = Regen.TYPES[base], N = 3;
+    Regen.register(base.replace('check_', 'checkall_'), {
+      label: B.label.replace(/^True or False: an? /, 'True or False for each one: 3 ').replace(/ sentence$/, ' sentences'),
+      grades: B.grades, defaults: B.defaults, tiers: B.tiers, defaultTier: B.defaultTier,
+      pick: function (r, t, P) {
+        for (var tries = 0; tries < 200; tries++) {
+          var vs = [], seen = {}, trues = 0;
+          for (var k = 0; k < 40 && vs.length < N; k++) {
+            var v = B.pick(K.mulberry(Math.floor(r() * 1e9) + 1), t, P), c = B.build(v, { grade: P.grade });
+            if (seen[c.frame]) continue;
+            seen[c.frame] = 1; vs.push(v); if (c.choices.right === 0) trues++;
+          }
+          if (vs.length === N && trues >= 1 && trues < N) return { items: vs };
+        }
+        throw new Error(base + ': no 3 different sentences');
+      },
+      build: function (v, P) {
+        var cores = v.items.map(function (x) { return B.build(x, { grade: P.grade }); });
+        var rows = cores.map(function (c) { return { text: c.frame, right: c.choices.right, why: c.choices.why[1 - c.choices.right] }; });
+        var right = cores.map(function (c) { return c.steps[0].change; });
+        var ans = rows.map(function (x) { return ITEMS[x.right]; });
+        var steps = cores.map(function (c, i) {
+          return { text: 'Work out line ' + (i + 1) + '. Compare.', change: right[i] + ': ' + ans[i], say: rows[i].right ? 'The numbers do not match.' : 'The numbers match.' };
+        });
+        steps.push({ text: 'Circle True or False on each line.', change: ans.map(function (a, i) { return (i + 1) + ' ' + a; }).join(', '), say: 'Check each line on its own.' });
+        var mistake = rows.map(function (x, i) {
+          return (i + 1) + ': ' + (x.right ? 'False. ' + x.why + ' ' + right[i] + '.' : 'True, ' + right[i] + '.');
+        }).join(' ');
+        return {
+          prompt: 'Circle True or False for each one.', frame: rows.map(function (x) { return x.text; }).join('\n'), picture: '',
+          ans: [ans[0]], choices: { style: 'rows', items: ITEMS.slice(), rows: rows }, steps: steps, mistake: mistake,
+          meta: { lines: N, max: Math.max.apply(null, cores.map(function (c) { return (c.meta && c.meta.max) || 0; })) }
+        };
+      }
+    });
   });
 })(typeof window !== 'undefined' ? window : this);

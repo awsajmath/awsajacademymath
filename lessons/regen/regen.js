@@ -1193,6 +1193,19 @@
   }
   var LETTERS = ['A', 'B', 'C', 'D'];
   function choiceAnswer(p, ch) {
+    // style 'rows' (True or False for each one): several lines, each with the same items to circle (choices.items, e.g.
+    // True and False) and its own right one; ch.rows = [{ text, right, why }]. The answer is each line's item in order.
+    if (ch.style === 'rows') {
+      if (!ch.rows || ch.rows.length < 2 || ch.rows.length > 4) throw new Error('rows choices need 2 to 4 lines');
+      var its = ch.items.map(String), rs = ch.rows.map(function (x) { return { text: String(x.text), right: x.right, why: x.why || '' }; });
+      if (rs.some(function (x) { return !(x.right >= 0 && x.right < its.length) || (x.right > 0 && !x.why); })) throw new Error('rows: a right item per line, a mistake per wrong line');
+      var parts = rs.map(function (x) { return its[x.right]; });
+      p.choices = { style: 'rows', items: its, letters: [], rows: rs };
+      p.answer = parts.map(function (x, i) { return (i + 1) + ' ' + x; }).join(', '); p.answerParts = parts; p.answerDigits = []; p.boxes = [];
+      p.key = { answer: p.answer, parts: parts, mistake: p.key.mistake };
+      p.readAloud = [p.prompt].concat(rs.map(function (x, i) { return (i + 1) + ': ' + x.text; })).join(' ');
+      return;
+    }
     if (!ch.items || ch.items.length < 2 || ch.items.length > 4) throw new Error('choices need 2 to 4 items');
     if (!(ch.right >= 0 && ch.right < ch.items.length)) throw new Error('choices.right is out of range');
     if (ch.style === 'circle') {

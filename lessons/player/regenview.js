@@ -86,7 +86,22 @@
     return '<div class="rg-frame">' + esc(p.frame) + '</div>';
   }
   function inFrame(p) { return ['partition', 'compare', 'times10'].indexOf(kindOf(p)) >= 0; }
+  // True or False for each one (choices.style 'rows'): one table, a line per sentence with its own items to circle
+  // (tap one per line on screen, pencil on paper); the key circles each line's answer in red and names every mistake
+  function rowsHTML(p, opts) {
+    var c = p.choices, key = opts.key, tap = !opts.paper && !key;
+    var cells = c.rows.map(function (r, i) {
+      return '<span class="rg-tfn">' + (i + 1) + '</span><span class="rg-tfs">' + esc(r.text.replace(/\.$/, '')) + '</span>' +
+        c.items.map(function (it, j) {
+          return '<span class="rg-ci' + (key && j === r.right ? ' key' : '') + '" data-row="' + i + '"' + (tap ? ' tabindex="0" role="button" aria-pressed="false"' : '') + '>' + esc(it) + LOOP + '</span>';
+        }).join('');
+    }).join('');
+    return (p.story ? '<div class="rg-story">' + esc(p.story) + '</div>' : '') + '<div class="rg-prompt">' + esc(p.prompt) + '</div>' +
+      '<div class="rg-pic rg-focus" style="--fs:1.6"><div class="rg-frame rg-tf' + (tap ? ' rg-tftap' : '') + '" role="group" aria-label="Circle one on each line">' + cells + '</div></div>' +
+      (key && p.key.mistake ? '<div class="rg-keynote">Key: ' + esc(p.key.mistake) + '</div>' : '');
+  }
   function problemHTML(p, opts) {
+    if (p.choices && p.choices.style === 'rows') return rowsHTML(p, opts || {});
     if (STRAND[p.type]) return S.problemHTML(p, opts);
     opts = opts || {};
     var cm = opts.scale || 1;
@@ -278,10 +293,11 @@
   // tap (or Enter / Space) to circle an item; tap it again to clear. One circle at a time, like a pencil answer (demo.html)
   function tapCircle(el) {
     var on = !el.classList.contains('on');
-    el.parentNode.querySelectorAll('.rg-ci').forEach(function (x) { x.classList.remove('on'); x.setAttribute('aria-pressed', 'false'); });
+    // one circle per line: a True or False table (.rg-tf) has a line per data-row
+    el.parentNode.querySelectorAll('.rg-ci' + (el.dataset.row != null ? '[data-row="' + el.dataset.row + '"]' : '')).forEach(function (x) { x.classList.remove('on'); x.setAttribute('aria-pressed', 'false'); });
     if (on) { el.classList.add('on'); el.setAttribute('aria-pressed', 'true'); }
   }
-  document.addEventListener('click', function (e) { var el = e.target.closest && e.target.closest('.rg-circ.tap .rg-ci'); if (el) tapCircle(el); });
+  document.addEventListener('click', function (e) { var el = e.target.closest && e.target.closest('.rg-circ.tap .rg-ci, .rg-tftap .rg-ci'); if (el) tapCircle(el); });
   window.AwsajRegenView = {
     problemHTML: problemHTML, pageHTML: pageHTML,
     strand: function (t, on) { if (on !== undefined) STRAND[t] = !!on; return !!STRAND[t]; },
