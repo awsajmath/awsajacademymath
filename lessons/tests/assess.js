@@ -209,5 +209,5 @@
   })();
 
   window.AwsajAssess = { load, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
-    pick, strip, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, slidesHref, setPrefix: p => { PREFIX = p || ''; } };
+    pick, strip, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, setPrefix: p => { PREFIX = p || ''; } };
 })();

@@ -1,0 +1,119 @@
+/* The Intervention ladder (lessons/intervention/pathway.js), on the strand pages and in the home app (index.html, MaStrand).
+   Tim, 5 Dec: "look like the grade level pathway as much as possible". The cards, side bars, assessment blocks and lesson
+   rows are the grade level's own classes (home/lessonlist.css: ll-wk, ll-ub, ll-ue, ll-ls, ll-lb, ll-b); this file only
+   adds the grade colours, the Before block, the closed rungs, the paperclip and its pop-up, and the Parts pop-up. */
+.pwl{--pwl-green:#2E7D32;--pwl-green-ink:#2A732E;--pwl-green-bg:#EAF2EA}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pwl{--pwl-green-ink:#96BE98;--pwl-green-bg:#1B3125}}
+/* each grade its own colour (the grade colours of the site); --u-ink on --u-bg >= 4.5:1 in light and dark */
+.pwl-gPK{--u:#E0A26A;--u-bg:#FBF1E8;--u-ink:#86470E;--u-line:#EFD3BA}
+.pwl-gK{--u:#E3B04A;--u-bg:#FDF5E1;--u-ink:#735100;--u-line:#F0DCA8}
+.pwl-gG1{--u:#E86A5C;--u-bg:#FCEBE9;--u-ink:#A8342A;--u-line:#F2C4BE}
+.pwl-gG2{--u:#7FA56E;--u-bg:#EEF4EB;--u-ink:#3C6630;--u-line:#CADDC1}
+.pwl-gG3{--u:#5F86B8;--u-bg:#EAF0F7;--u-ink:#2D5789;--u-line:#C3D3E8}
+.pwl-gG4{--u:#B47BA9;--u-bg:#F7EEF5;--u-ink:#803D76;--u-line:#E4CCDF}
+.pwl-gG5{--u:#8B7FC0;--u-bg:#F0EEF8;--u-ink:#5745A0;--u-line:#D3CDEA}
+.pwl-strand{--u:#6B4FBB;--u-bg:#F1EDFB;--u-ink:#5A3FA8;--u-line:#D6CCF0}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .pwl-gPK{--u-bg:#33271D;--u-ink:#E9BE95;--u-line:#5C4127}
+  :root:not([data-theme="light"]) .pwl-gK{--u-bg:#322A16;--u-ink:#EBCB82;--u-line:#5B4A1E}
+  :root:not([data-theme="light"]) .pwl-gG1{--u-bg:#36201E;--u-ink:#F0A39A;--u-line:#663029}
+  :root:not([data-theme="light"]) .pwl-gG2{--u-bg:#1E2D1C;--u-ink:#A9CB9A;--u-line:#37552F}
+  :root:not([data-theme="light"]) .pwl-gG3{--u-bg:#1A2636;--u-ink:#A2BEE0;--u-line:#2F4A6E}
+  :root:not([data-theme="light"]) .pwl-gG4{--u-bg:#2F2030;--u-ink:#DAABD0;--u-line:#5A3554}
+  :root:not([data-theme="light"]) .pwl-gG5{--u-bg:#25213A;--u-ink:#BDB3EA;--u-line:#463E78}
+  :root:not([data-theme="light"]) .pwl-strand{--u-bg:#2A2244;--u-ink:#C3B3F5;--u-line:#4A3B86}}
+/* the controls: Critical path | Full chain, Open all | Close all (as before) */
+.pwl-ctl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:4px 0 12px}
+.pwl .pw-views{display:inline-flex;border:2px solid var(--ink);border-radius:14px;overflow:hidden;margin:0}
+.pwl .pw-views button{font:inherit;border:0;background:var(--paper);color:var(--ink);padding:8px 16px;min-height:56px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.pwl .pw-views button+button{border-left:2px solid var(--ink)}
+.pwl .pw-views button b{font-size:16px}.pwl .pw-views button span{font-size:13px;opacity:.85}
+.pwl .pw-views button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.pwl .pw-oc{display:inline-flex;gap:8px}
+.pwl .pw-oc button{display:inline-flex;align-items:center;gap:6px;min-height:50px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);font:inherit;font-size:15.5px;font-weight:600;cursor:pointer}
+/* Critical path: only the critical steps and their connections; the counts follow the view */
+.pwl[data-view="crit"] .pw-step:not(.crit){display:none}
+.pwl[data-view="crit"] .pwl-nf,.pwl[data-view="full"] .pwl-nc{display:none}
+/* the timeline: a grade marker on the left of each grade, like the week markers */
+.pwl .ll-wk .rail b.pwl-mk{background:var(--u-bg);color:var(--u-ink);border-color:var(--u)}
+.pwl .ll-wk .rail::after{background:var(--u-line,var(--line-2))}
+.pwl .ll-items{padding:8px 0 22px}
+/* the grade card (like a unit card): tint, top bar, kicker with the Checklist, the name, the First day block */
+.pwl-card .k{justify-content:space-between}
+.pwl-card .k .as-ck{margin-left:auto}
+.pwl .pw-rh{display:flex;align-items:center;gap:12px;width:100%;margin:0 0 2px;padding:0;border:0;background:none;font:inherit;color:inherit;cursor:pointer;text-align:left;min-height:50px}
+.pwl .pw-rh .pwl-h{flex:1;min-width:0;margin:0;font-size:30px;font-weight:700;line-height:1.1;color:var(--ll-card-ink)}
+.pwl .pw-rh .pwl-h span{color:var(--u-ink)}
+.pwl .pw-chev{display:grid;place-items:center;flex:none;width:48px;height:48px;border-radius:12px;border:1px solid var(--u-line,var(--line));background:var(--paper);color:var(--ink);transition:transform .15s}
+.pwl .pw-rung[data-open="1"] .pw-chev{transform:rotate(180deg)}
+.pwl-card,.pwl-before,.pwl .ll-ue{--as-t:var(--pwl-green);--as-t-bg:var(--pwl-green-bg)}
+.pwl .ll-ue{border-radius:14px}
+.pwl-card .as-unit .as-when{color:var(--pwl-green-ink)}
+.pwl-card .as-unit .as-b.as-key,.pwl-card .as-unit .as-b.as-sl{color:var(--pwl-green-ink) !important}
+.pwl-card .as-ck b{background:var(--pwl-green-bg);color:var(--pwl-green-ink)}
+.pwl .ll-ub .as-strip{grid-template-columns:1fr}
+.pwl .as-more{margin:0 0 8px}
+.pwl-before .n{margin:0 0 8px}
+/* closed rung: the lessons fold away; a bar says how many, between First day and Last day */
+.pwl .pw-rung[data-open="0"] .pw-body{display:none}
+.pwl .pw-rung[data-open="1"] .pwl-fold{display:none}
+.pwl-fold{display:flex;align-items:center;gap:10px;width:100%;min-height:54px;padding:8px 14px;border:1px dashed var(--u,var(--line-2));border-left:6px solid var(--u);border-radius:12px;background:var(--paper);color:var(--ink);font:inherit;font-size:16px;font-weight:600;cursor:pointer;text-align:left}
+.pwl-fold small{font-weight:400;color:var(--ink-2);font-size:14px}
+.pwl-fold:hover{border-style:solid}
+.pwl .pw-body{display:grid;gap:8px}
+.pwl .pw-ls{display:grid;gap:8px}
+.pwl .pw-step{display:grid;gap:8px}
+.pwl .pw-step:target .ll-ls{outline:3px solid var(--yellow);outline-offset:2px}
+/* a lesson row: the grade level row; the "Builds on" line under the title */
+.pwl .ll-ls .t{flex-basis:220px}
+.pwl .ll-ls .t small{display:block}
+.pwl .ll-ls .t small i{color:var(--u-ink)}
+.pwl .ll-lb .ll-b{padding:0 12px}
+.pwl .ll-ls .t .pwl-bo{font-size:13.5px;color:var(--ink-2);margin-top:1px}
+.pwl .ll-ls .t .pwl-bo a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:2px}
+.pwl .ll-ls .t .pwl-bo a:hover{text-decoration-color:currentColor}
+.pwl-tag{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:0 8px;margin-left:2px;vertical-align:1px}
+.pwl-tag.c{background:#F6C96A;color:#1A1614}
+.pwl-tag.x{border:1px dashed var(--ink-2);color:var(--ink)}
+.pwl .ll-lb{flex-wrap:wrap}
+.pwl .ll-b{font:inherit;font-size:17px;font-weight:600;cursor:pointer}
+/* the paperclip (the Weekly Pacing's clip: coral) */
+.pwl .ll-b.pwl-clip{color:#B83A22;border-color:rgba(232,69,44,.6);background:#FFF4F1;padding:0 12px;gap:6px}
+.pwl .ll-b.pwl-clip b{font-size:14px;font-weight:700}
+.pwl .ll-b.pwl-clip[aria-expanded="true"]{background:#B83A22;color:#fff}
+.pwl .ll-b.pwl-clip.ll-off{color:var(--ink-2);border-color:var(--line-2);background:var(--paper)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pwl .ll-b.pwl-clip:not(.ll-off){background:#3A1D17;color:#F4A08C;border-color:#8A3B2A}}
+@media (max-width:760px){.pwl .ll-lb{grid-template-columns:repeat(4,1fr)}.pwl .pw-rh .pwl-h{font-size:24px}}
+/* the paperclip pop-up and the Parts pop-up: anchored to the button (the site can sit in a Google Site frame) */
+.pwl-pop{position:absolute;z-index:1000;width:min(420px,calc(100vw - 16px));max-height:min(78vh,640px);overflow:auto;background:var(--paper,#fff);color:var(--ink,#1A1614);border:1px solid var(--line,#E0D8CC);border-top:6px solid #E8452C;border-radius:14px;box-shadow:0 14px 36px rgba(0,0,0,.22);font:15px/1.35 "Segoe UI",system-ui,sans-serif}
+.pwl-pop.parts{border-top-color:var(--ink,#1A1614)}
+.pwl-ph{position:sticky;top:0;z-index:1;display:flex;gap:8px;align-items:flex-start;padding:10px 12px 8px;background:var(--paper,#fff);border-bottom:1px solid var(--line,#E0D8CC)}
+.pwl-ph div{flex:1;min-width:0}
+.pwl-ph small{display:block;font:700 11px/1.3 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;color:var(--ink-2,#4F473F);text-transform:uppercase}
+.pwl-ph b{display:block;font-size:16px;margin-top:2px}
+.pwl-x{flex:none;display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line,#E0D8CC);border-radius:10px;background:var(--paper,#fff);color:var(--ink,#1A1614);cursor:pointer;font:inherit;font-size:20px;line-height:1}
+.pwl-pb{padding:4px 12px 12px}
+.pwl-note{font-size:13.5px;color:var(--ink-2,#4F473F);background:var(--bg,#F7F3EC);border-radius:8px;padding:6px 8px;margin:8px 0 0}
+.pwl-sec{margin-top:10px}
+.pwl-sh{font:700 11px/1.3 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--tone,var(--ink-2))}
+.pwl-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
+.pwl-c{display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:0 10px;border-radius:8px;border:1px solid var(--line-2,#D6CDBD);background:var(--paper,#fff);color:var(--ink,#1A1614);font:600 12.5px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.03em;text-decoration:none;white-space:nowrap}
+.pwl-c:hover{border-color:var(--tone,var(--ink));color:var(--tone,var(--ink))}
+.pwl-c.star{background:var(--tone);border-color:var(--tone);color:#fff}
+.pwl-c.fill{background:var(--tone);border-color:var(--tone);color:#fff}
+.pwl-c.std{cursor:default;font-weight:600}
+.pwl-ws{display:flex;align-items:center;gap:8px;margin-top:6px}
+.pwl-ws a.w{flex:1;min-width:0;color:var(--ink,#1A1614);font-size:14px;text-decoration:underline;text-decoration-color:var(--line-2,#D6CDBD);text-underline-offset:2px;min-height:32px;display:flex;align-items:center}
+.pwl-ws a.w small{margin-left:6px;font:600 11px "JetBrains Mono",ui-monospace,monospace;color:var(--ink-2,#4F473F)}
+.pwl-ws .pwl-c{min-height:32px}
+.pwl-pn{margin:12px 0 0;font-size:13px;color:var(--ink-2,#4F473F)}
+.pwl-prow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 0;border-top:1px solid var(--line,#E0D8CC)}
+.pwl-prow:first-child{border-top:0}
+.pwl-prow span{flex:1 1 150px;min-width:0}.pwl-prow span b{display:block}.pwl-prow span small{color:var(--ink-2,#4F473F);font-size:13px}
+.pwl-prow a,.pwl-prow i{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line-2,#D6CDBD);color:var(--ink,#1A1614);text-decoration:none;font-weight:600;font-style:normal}
+.pwl-prow a.pri{background:var(--ink,#1A1614);color:var(--paper,#fff);border-color:var(--ink,#1A1614)}
+.pwl-prow i{color:var(--ink-2,#4F473F);border-style:dashed;font-weight:400}
+@media print{.pwl-pop,.pwl-ctl,.pwl .ll-lb,.pwl-fold{display:none !important}.pwl .pw-rung .pw-body{display:grid !important}}
+/* when to give the assessments (lessons/tests/assess.js), at the top of the ladder */
+.pwl .pw-when{border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);padding:12px 14px;margin:0 0 12px}
+.pwl .pw-when h2{display:flex;align-items:center;gap:8px;font-size:20px;margin:0 0 6px}.pwl .pw-when p{margin:4px 0;font-size:15.5px}
