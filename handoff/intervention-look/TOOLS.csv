@@ -314,6 +314,10 @@ G1_Compare_objects,G1,Compare objects,PV CHART,White Rose,https://assets.whitero
 G1_Compare_numbers,G1,Compare numbers,COUNTERS,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/double-sided-counters/index.html
 G1_Compare_numbers,G1,Compare numbers,TEN FRAME +,Toy Theater,https://toytheater.com/ten-frame-equation/
 G1_Compare_numbers,G1,Compare numbers,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G1_Count_on_to_120,G1,Count on to 120,TEN FRAME,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/ten-frame/index.html
+G1_Count_on_to_120,G1,Count on to 120,NUMBER PATH,Toy Theater,https://toytheater.com/number-path/
+G1_Count_on_to_120,G1,Count on to 120,REKENREK,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/rekenrek/index.html
+G1_Count_on_to_120,G1,Count on to 120,DOT PATTERNS,Polypad,https://polypad.amplify.com/p#number-dots
 G1_Order_objects_and_numbers,G1,Order objects and numbers,COUNTERS,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/double-sided-counters/index.html
 G1_Order_objects_and_numbers,G1,Order objects and numbers,TEN FRAME +,Toy Theater,https://toytheater.com/ten-frame-equation/
 G1_Order_objects_and_numbers,G1,Order objects and numbers,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
@@ -335,6 +339,9 @@ G2_Hundreds,G2,Hundreds,PV DISCS,Toy Theater,https://toytheater.com/place-value-
 G2_Represent_numbers_to_1000,G2,"Represent numbers to 1,000",PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
 G2_Represent_numbers_to_1000,G2,"Represent numbers to 1,000",BASE 10,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/base-ten/index.html
 G2_Represent_numbers_to_1000,G2,"Represent numbers to 1,000",PV COUNTERS,MathsBot,https://mathsbot.com/manipulatives/placeValueCounters
+G2_Read_write_numbers_to_1000,G2,"Read and write numbers to 1,000 in words, numerals and expanded form",PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G2_Read_write_numbers_to_1000,G2,"Read and write numbers to 1,000 in words, numerals and expanded form",BASE 10,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/base-ten/index.html
+G2_Read_write_numbers_to_1000,G2,"Read and write numbers to 1,000 in words, numerals and expanded form",PV COUNTERS,MathsBot,https://mathsbot.com/manipulatives/placeValueCounters
 G2_Partition_numbers_to_1000,G2,"Partition numbers to 1,000",PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
 G2_Partition_numbers_to_1000,G2,"Partition numbers to 1,000",BASE 10,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/base-ten/index.html
 G2_Partition_numbers_to_1000,G2,"Partition numbers to 1,000",PV COUNTERS,MathsBot,https://mathsbot.com/manipulatives/placeValueCounters
@@ -422,6 +429,12 @@ G4_Round_within_100000,G4,"Round within 100,000",NUMBER LINE,Polypad,https://pol
 G4_Round_within_1000000,G4,"Round within 1,000,000",NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G4_Round_within_1000000,G4,"Round within 1,000,000",NL JUMPS,Toy Theater,https://toytheater.com/number-line-jump/
 G4_Round_within_1000000,G4,"Round within 1,000,000",NUMBER LINE,Polypad,https://polypad.amplify.com/p#number-line
+G4_Place_value_10_times_and_one_tenth,G4,Place value: 10 times and one tenth of a digit's value,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G4_Place_value_10_times_and_one_tenth,G4,Place value: 10 times and one tenth of a digit's value,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G4_Place_value_10_times_and_one_tenth,G4,Place value: 10 times and one tenth of a digit's value,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G4_Multiply_divide_multiples_of_10_basic_facts,G4,"Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",ARRAY,Toy Theater,https://toytheater.com/array/
+G4_Multiply_divide_multiples_of_10_basic_facts,G4,"Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",PRIME CIRCLES,Polypad,https://polypad.amplify.com/p#primes
+G4_Multiply_divide_multiples_of_10_basic_facts,G4,"Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",TIMES TABLE,Toy Theater,https://toytheater.com/times-table/
 G5_Numbers_to_1000000,G5,"Numbers to 1,000,000",PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
 G5_Numbers_to_1000000,G5,"Numbers to 1,000,000",BASE 10,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/base-ten/index.html
 G5_Numbers_to_1000000,G5,"Numbers to 1,000,000",PV COUNTERS,MathsBot,https://mathsbot.com/manipulatives/placeValueCounters
@@ -513,6 +526,9 @@ K_Subtraction_take_away_How_many_left,K,Subtraction - take away (How many left )
 K_Subtraction_on_a_number_line,K,Subtraction on a number line,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 K_Subtraction_on_a_number_line,K,Subtraction on a number line,NL JUMPS,Toy Theater,https://toytheater.com/number-line-jump/
 K_Subtraction_on_a_number_line,K,Subtraction on a number line,NUMBER LINE,Polypad,https://polypad.amplify.com/p#number-line
+K_Add_subtract_within_5_column,K,Add and subtract within 5 written vertically (column form),TEN FRAME,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/ten-frame/index.html
+K_Add_subtract_within_5_column,K,Add and subtract within 5 written vertically (column form),TEN FRAME +,Toy Theater,https://toytheater.com/ten-frame-equation/
+K_Add_subtract_within_5_column,K,Add and subtract within 5 written vertically (column form),REKENREK,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/rekenrek/index.html
 K_Add_or_subtract_1_or_2,K,Add or subtract 1 or 2,TEN FRAME,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/ten-frame/index.html
 K_Add_or_subtract_1_or_2,K,Add or subtract 1 or 2,TEN FRAME +,Toy Theater,https://toytheater.com/ten-frame-equation/
 K_Add_or_subtract_1_or_2,K,Add or subtract 1 or 2,REKENREK,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/rekenrek/index.html
@@ -651,13 +667,28 @@ G2_Inverse_operations,G2,Inverse operations,NUMBER BARS,Polypad,https://polypad.
 G2_Make_decisions,G2,Make decisions,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
 G2_Make_decisions,G2,Make decisions,BASE 10,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/base-ten/index.html
 G2_Make_decisions,G2,Make decisions,PV DISCS,Toy Theater,https://toytheater.com/place-value-disks/
+G2_Add_up_to_four_two_digit_numbers,G2,Add up to four two-digit numbers,BASE 10,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/base-ten/index.html
+G2_Add_up_to_four_two_digit_numbers,G2,Add up to four two-digit numbers,NL JUMPS,Toy Theater,https://toytheater.com/number-line-jump/
+G2_Add_up_to_four_two_digit_numbers,G2,Add up to four two-digit numbers,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
 G2_Apply_number_bonds_within_10,G2,Apply number bonds within 10,COUNTERS,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/double-sided-counters/index.html
 G2_Apply_number_bonds_within_10,G2,Apply number bonds within 10,NUMBER BARS,Polypad,https://polypad.amplify.com/p#number-bars
 G2_Apply_number_bonds_within_10,G2,Apply number bonds within 10,NUMBER BALANCE,Didax,https://www.didax.com/apps/math-balance/
 G2_Apply_number_bonds_within_10,G2,Apply number bonds within 10,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
+G3_Add_two_4digit_numbers_one_exchange,G3,Add two 4-digit numbers - one exchange,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G3_Add_two_4digit_numbers_one_exchange,G3,Add two 4-digit numbers - one exchange,BASE 10,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/base-ten/index.html
+G3_Add_two_4digit_numbers_one_exchange,G3,Add two 4-digit numbers - one exchange,PV COUNTERS,MathsBot,https://mathsbot.com/manipulatives/placeValueCounters
+G3_Add_two_4digit_numbers_more_than_one_exchange,G3,Add two 4-digit numbers - more than one exchange,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G3_Add_two_4digit_numbers_more_than_one_exchange,G3,Add two 4-digit numbers - more than one exchange,BASE 10,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/base-ten/index.html
+G3_Add_two_4digit_numbers_more_than_one_exchange,G3,Add two 4-digit numbers - more than one exchange,PV COUNTERS,MathsBot,https://mathsbot.com/manipulatives/placeValueCounters
+G3_Subtract_two_4digit_numbers_one_exchange,G3,Subtract two 4-digit numbers - one exchange,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G3_Subtract_two_4digit_numbers_one_exchange,G3,Subtract two 4-digit numbers - one exchange,BASE 10,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/base-ten/index.html
+G3_Subtract_two_4digit_numbers_one_exchange,G3,Subtract two 4-digit numbers - one exchange,PV COUNTERS,MathsBot,https://mathsbot.com/manipulatives/placeValueCounters
 G3_Subtract_two_4_digit_numbers_more_than_one_exchange,G3,Subtract two 3-digit numbers - more than one exchange,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
 G3_Subtract_two_4_digit_numbers_more_than_one_exchange,G3,Subtract two 3-digit numbers - more than one exchange,BASE 10,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/base-ten/index.html
 G3_Subtract_two_4_digit_numbers_more_than_one_exchange,G3,Subtract two 3-digit numbers - more than one exchange,PV COUNTERS,MathsBot,https://mathsbot.com/manipulatives/placeValueCounters
+G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models,G3,"Solve addition and subtraction word problems within 1,000 using bar models",PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models,G3,"Solve addition and subtraction word problems within 1,000 using bar models",BASE 10,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/base-ten/index.html
+G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models,G3,"Solve addition and subtraction word problems within 1,000 using bar models",PV COUNTERS,MathsBot,https://mathsbot.com/manipulatives/placeValueCounters
 G4_Mental_strategies,G4,Mental strategies,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
 G4_Mental_strategies,G4,Mental strategies,BASE 10,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/base-ten/index.html
 G4_Mental_strategies,G4,Mental strategies,PV DISCS,Toy Theater,https://toytheater.com/place-value-disks/
@@ -736,9 +767,15 @@ G2_Multiply_by_4,G2,Multiply by 4,NUMBER CHART,Math Learning Center,https://apps
 G2_The_4_times_table,G2,The 4 times-table,BAR GRAPH,Toy Theater,https://toytheater.com/bar-graph/
 G2_The_4_times_table,G2,The 4 times-table,CHARTS & STATS,Polypad,https://polypad.amplify.com/p#charts
 G2_The_4_times_table,G2,The 4 times-table,TALLY,Toy Theater,https://toytheater.com/tally/
+G2_Odd_and_even_numbers,G2,Odd and even numbers,TEN FRAME,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/ten-frame/index.html
+G2_Odd_and_even_numbers,G2,Odd and even numbers,DOT PATTERNS,Polypad,https://polypad.amplify.com/p#number-dots
+G2_Odd_and_even_numbers,G2,Odd and even numbers,NUMBER CHART,Math Learning Center,https://apps.mathlearningcenter.org/number-chart/
 G2_Reasoning_about_multiplication,G2,Reasoning about multiplication,ARRAY,Toy Theater,https://toytheater.com/array/
 G2_Reasoning_about_multiplication,G2,Reasoning about multiplication,COUNTERS,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/double-sided-counters/index.html
 G2_Reasoning_about_multiplication,G2,Reasoning about multiplication,TIMES TABLE,Toy Theater,https://toytheater.com/times-table/
+G2_Doubling_and_halving,G2,Doubling and halving,TEN FRAME,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/ten-frame/index.html
+G2_Doubling_and_halving,G2,Doubling and halving,UNIFIX CUBES,Didax,https://www.didax.com/apps/unifix/
+G2_Doubling_and_halving,G2,Doubling and halving,ARRAY,Toy Theater,https://toytheater.com/array/
 G3_Multiples_of_3,G3,Multiples of 3,ARRAY,Toy Theater,https://toytheater.com/array/
 G3_Multiples_of_3,G3,Multiples of 3,PRIME CIRCLES,Polypad,https://polypad.amplify.com/p#primes
 G3_Multiples_of_3,G3,Multiples of 3,TIMES TABLE,Toy Theater,https://toytheater.com/times-table/
@@ -834,6 +871,9 @@ G4_Factors,G4,Factors,PRIME CIRCLES,Polypad,https://polypad.amplify.com/p#primes
 G4_Factors,G4,Factors,TIMES TABLE,Toy Theater,https://toytheater.com/times-table/
 G4_Prime_numbers,G4,Prime numbers,PRIME TILES,Toy Theater,https://toytheater.com/prime-number-tiles/
 G4_Prime_numbers,G4,Prime numbers,PRIME CIRCLES,Polypad,https://polypad.amplify.com/p#primes
+G4_Multiplicative_comparison_word_problems,G4,Multiplicative comparison word problems: how many times as many? (unknown multiplier),ALGEBRA TILES,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/algebra-tiles/index.html
+G4_Multiplicative_comparison_word_problems,G4,Multiplicative comparison word problems: how many times as many? (unknown multiplier),BALANCE SCALE,Polypad,https://polypad.amplify.com/p#balance
+G4_Multiplicative_comparison_word_problems,G4,Multiplicative comparison word problems: how many times as many? (unknown multiplier),ALGEBRA TILES,Polypad,https://polypad.amplify.com/p#algebra-tiles
 G4_Multiples_of_10_100_and_1000,G4,"Multiples of 10, 100 and 1,000",ARRAY,Toy Theater,https://toytheater.com/array/
 G4_Multiples_of_10_100_and_1000,G4,"Multiples of 10, 100 and 1,000",PRIME CIRCLES,Polypad,https://polypad.amplify.com/p#primes
 G4_Multiples_of_10_100_and_1000,G4,"Multiples of 10, 100 and 1,000",TIMES TABLE,Toy Theater,https://toytheater.com/times-table/
@@ -886,6 +926,9 @@ G5_Rules_of_divisibility,G5,Rules of divisibility,PRIME CIRCLES,Polypad,https://
 G5_Rules_of_divisibility,G5,Rules of divisibility,TIMES TABLE,Toy Theater,https://toytheater.com/times-table/
 G5_Primes_to_100,G5,Primes to 100,PRIME TILES,Toy Theater,https://toytheater.com/prime-number-tiles/
 G5_Primes_to_100,G5,Primes to 100,PRIME CIRCLES,Polypad,https://polypad.amplify.com/p#primes
+G5_Factors,G5,Factors,ARRAY,Toy Theater,https://toytheater.com/array/
+G5_Factors,G5,Factors,PRIME CIRCLES,Polypad,https://polypad.amplify.com/p#primes
+G5_Factors,G5,Factors,TIMES TABLE,Toy Theater,https://toytheater.com/times-table/
 G1_Introduction_to_parts_and_whole,G1,Introduction to parts and whole,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
 G1_Introduction_to_parts_and_whole,G1,Introduction to parts and whole,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
 G1_Equal_and_unequal_parts,G1,Equal and unequal parts,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
@@ -916,6 +959,9 @@ G1_Recognise_three_quarters,G1,Recognise three quarters,BAR MODEL,White Rose,htt
 G1_Recognise_three_quarters,G1,Recognise three quarters,FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
 G1_Recognise_three_quarters,G1,Recognise three quarters,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
 G1_Recognise_three_quarters,G1,Recognise three quarters,FRACTION CIRCLES,Toy Theater,https://toytheater.com/fraction-circles/
+G2_Partition_rectangle_rows_columns_squares,G2,Partition a rectangle into rows and columns of squares,POLYGONS,Polypad,https://polypad.amplify.com/p#polygons
+G2_Partition_rectangle_rows_columns_squares,G2,Partition a rectangle into rows and columns of squares,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
+G2_Partition_rectangle_rows_columns_squares,G2,Partition a rectangle into rows and columns of squares,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
 G2_Understand_the_whole,G2,Understand the whole,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
 G2_Understand_the_whole,G2,Understand the whole,FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
 G2_Understand_the_whole,G2,Understand the whole,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
@@ -934,6 +980,17 @@ G3_Equivalent_fraction_families,G3,Equivalent fraction families,BAR MODEL,White 
 G3_Equivalent_fraction_families,G3,Equivalent fraction families,FRACTION WALL,MathsBot,https://mathsbot.com/manipulatives/fractionWall
 G3_Equivalent_fraction_families,G3,Equivalent fraction families,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
 G3_Equivalent_fraction_families,G3,Equivalent fraction families,FRACTIONS APP,Math Learning Center,https://apps.mathlearningcenter.org/fractions/
+G3_Understand_the_numerators_of_non_unit_fractions,G3,Understand the numerators of non-unit fractions,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
+G3_Understand_the_numerators_of_non_unit_fractions,G3,Understand the numerators of non-unit fractions,FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
+G3_Understand_the_numerators_of_non_unit_fractions,G3,Understand the numerators of non-unit fractions,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
+G3_Understand_the_numerators_of_non_unit_fractions,G3,Understand the numerators of non-unit fractions,FRACTIONS APP,Math Learning Center,https://apps.mathlearningcenter.org/fractions/
+G3_Compare_and_order_non_unit_fractions,G3,Compare and order non-unit fractions,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
+G3_Compare_and_order_non_unit_fractions,G3,Compare and order non-unit fractions,FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
+G3_Compare_and_order_non_unit_fractions,G3,Compare and order non-unit fractions,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
+G3_Compare_and_order_non_unit_fractions,G3,Compare and order non-unit fractions,FRACTIONS APP,Math Learning Center,https://apps.mathlearningcenter.org/fractions/
+G3_Fractions_on_a_number_line,G3,Fractions on a number line,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G3_Fractions_on_a_number_line,G3,Fractions on a number line,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
+G3_Fractions_on_a_number_line,G3,Fractions on a number line,FRACTIONS APP,Math Learning Center,https://apps.mathlearningcenter.org/fractions/
 G3_Tenths_as_fractions,G3,Tenths as fractions,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
 G3_Tenths_as_fractions,G3,Tenths as fractions,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
 G3_Tenths_as_fractions,G3,Tenths as fractions,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
@@ -946,6 +1003,12 @@ G3_Tenths_on_a_place_value_chart,G3,Tenths on a place value chart,PV CHART,White
 G3_Tenths_on_a_number_line,G3,Tenths on a number line,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G3_Tenths_on_a_number_line,G3,Tenths on a number line,NL JUMPS,Toy Theater,https://toytheater.com/number-line-jump/
 G3_Tenths_on_a_number_line,G3,Tenths on a number line,NUMBER LINE,Polypad,https://polypad.amplify.com/p#number-line
+G3_Divide_a_1digit_number_by_10,G3,Divide a 1-digit number by 10,ARRAY,Toy Theater,https://toytheater.com/array/
+G3_Divide_a_1digit_number_by_10,G3,Divide a 1-digit number by 10,COUNTERS,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/double-sided-counters/index.html
+G3_Divide_a_1digit_number_by_10,G3,Divide a 1-digit number by 10,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
+G3_Divide_a_2digit_number_by_10,G3,Divide a 2-digit number by 10,ARRAY,Toy Theater,https://toytheater.com/array/
+G3_Divide_a_2digit_number_by_10,G3,Divide a 2-digit number by 10,COUNTERS,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/double-sided-counters/index.html
+G3_Divide_a_2digit_number_by_10,G3,Divide a 2-digit number by 10,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
 G3_Hundredths_as_fractions,G3,Hundredths as fractions,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
 G3_Hundredths_as_fractions,G3,Hundredths as fractions,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
 G3_Hundredths_as_fractions,G3,Hundredths as fractions,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
@@ -955,12 +1018,30 @@ G3_Hundredths_as_decimals,G3,Hundredths as decimals,PV CHART,White Rose,https://
 G3_Hundredths_on_a_place_value_chart,G3,Hundredths on a place value chart,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
 G3_Hundredths_on_a_place_value_chart,G3,Hundredths on a place value chart,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
 G3_Hundredths_on_a_place_value_chart,G3,Hundredths on a place value chart,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G3_Divide_a_1_or_2digit_number_by_100,G3,Divide a 1- or 2-digit number by 100,ARRAY,Toy Theater,https://toytheater.com/array/
+G3_Divide_a_1_or_2digit_number_by_100,G3,Divide a 1- or 2-digit number by 100,COUNTERS,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/double-sided-counters/index.html
+G3_Divide_a_1_or_2digit_number_by_100,G3,Divide a 1- or 2-digit number by 100,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
+G3_Make_a_whole_with_tenths,G3,Make a whole with tenths,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G3_Make_a_whole_with_tenths,G3,Make a whole with tenths,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G3_Make_a_whole_with_tenths,G3,Make a whole with tenths,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G3_Make_a_whole_with_hundredths,G3,Make a whole with hundredths,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G3_Make_a_whole_with_hundredths,G3,Make a whole with hundredths,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G3_Make_a_whole_with_hundredths,G3,Make a whole with hundredths,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G3_Partition_decimals,G3,Partition decimals,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G3_Partition_decimals,G3,Partition decimals,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G3_Partition_decimals,G3,Partition decimals,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G3_Flexibly_partition_decimals,G3,Flexibly partition decimals,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G3_Flexibly_partition_decimals,G3,Flexibly partition decimals,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G3_Flexibly_partition_decimals,G3,Flexibly partition decimals,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
 G3_Compare_decimals,G3,Compare decimals,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
 G3_Compare_decimals,G3,Compare decimals,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
 G3_Compare_decimals,G3,Compare decimals,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
 G3_Order_decimals,G3,Order decimals,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
 G3_Order_decimals,G3,Order decimals,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
 G3_Order_decimals,G3,Order decimals,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G3_Round_to_the_nearest_whole_number,G3,Round to the nearest whole number,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G3_Round_to_the_nearest_whole_number,G3,Round to the nearest whole number,NL JUMPS,Toy Theater,https://toytheater.com/number-line-jump/
+G3_Round_to_the_nearest_whole_number,G3,Round to the nearest whole number,NUMBER LINE,Polypad,https://polypad.amplify.com/p#number-line
 G3_Halves_and_quarters_as_decimals,G3,Halves and quarters as decimals,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
 G3_Halves_and_quarters_as_decimals,G3,Halves and quarters as decimals,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
 G3_Halves_and_quarters_as_decimals,G3,Halves and quarters as decimals,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
@@ -988,6 +1069,10 @@ G4_Compare_fractions_less_than_1,G4,Compare fractions less than 1,BAR MODEL,Whit
 G4_Compare_fractions_less_than_1,G4,Compare fractions less than 1,FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
 G4_Compare_fractions_less_than_1,G4,Compare fractions less than 1,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
 G4_Compare_fractions_less_than_1,G4,Compare fractions less than 1,FRACTIONS APP,Math Learning Center,https://apps.mathlearningcenter.org/fractions/
+G4_Decompose_a_fraction,G4,Decompose a fraction into a sum of fractions (equations and drawings),BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
+G4_Decompose_a_fraction,G4,Decompose a fraction into a sum of fractions (equations and drawings),FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
+G4_Decompose_a_fraction,G4,Decompose a fraction into a sum of fractions (equations and drawings),FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
+G4_Decompose_a_fraction,G4,Decompose a fraction into a sum of fractions (equations and drawings),FRACTIONS APP,Math Learning Center,https://apps.mathlearningcenter.org/fractions/
 G4_Order_fractions_less_than_1,G4,Order fractions less than 1,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
 G4_Order_fractions_less_than_1,G4,Order fractions less than 1,FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
 G4_Order_fractions_less_than_1,G4,Order fractions less than 1,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
@@ -1065,12 +1150,33 @@ G4_Equivalent_fractions_and_decimals_tenths,G4,Equivalent fractions and decimals
 G4_Equivalent_fractions_and_decimals_hundredths,G4,Equivalent fractions and decimals (hundredths),DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
 G4_Equivalent_fractions_and_decimals_hundredths,G4,Equivalent fractions and decimals (hundredths),PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
 G4_Equivalent_fractions_and_decimals_hundredths,G4,Equivalent fractions and decimals (hundredths),PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G4_Add_tenths_and_hundredths,G4,Add tenths and hundredths (rename tenths as hundredths),DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G4_Add_tenths_and_hundredths,G4,Add tenths and hundredths (rename tenths as hundredths),PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G4_Add_tenths_and_hundredths,G4,Add tenths and hundredths (rename tenths as hundredths),PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
 G4_Equivalent_fractions_and_decimals,G4,Equivalent fractions and decimals,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
 G4_Equivalent_fractions_and_decimals,G4,Equivalent fractions and decimals,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
 G4_Equivalent_fractions_and_decimals,G4,Equivalent fractions and decimals,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G4_Thousandths_as_fractions,G4,Thousandths as fractions,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G4_Thousandths_as_fractions,G4,Thousandths as fractions,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G4_Thousandths_as_fractions,G4,Thousandths as fractions,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G4_Thousandths_as_decimals,G4,Thousandths as decimals,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G4_Thousandths_as_decimals,G4,Thousandths as decimals,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G4_Thousandths_as_decimals,G4,Thousandths as decimals,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G4_Thousandths_on_a_place_value_chart,G4,Thousandths on a place value chart,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G4_Thousandths_on_a_place_value_chart,G4,Thousandths on a place value chart,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G4_Thousandths_on_a_place_value_chart,G4,Thousandths on a place value chart,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G4_Order_and_compare_decimals_same_number_of_decimal_places,G4,Order and compare decimals (same number of decimal places),DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G4_Order_and_compare_decimals_same_number_of_decimal_places,G4,Order and compare decimals (same number of decimal places),PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G4_Order_and_compare_decimals_same_number_of_decimal_places,G4,Order and compare decimals (same number of decimal places),PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
 G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places,G4,Order and compare any decimals with up to 3 decimal places,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
 G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places,G4,Order and compare any decimals with up to 3 decimal places,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
 G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places,G4,Order and compare any decimals with up to 3 decimal places,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G4_Round_to_the_nearest_whole_number,G4,Round to the nearest whole number,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G4_Round_to_the_nearest_whole_number,G4,Round to the nearest whole number,NL JUMPS,Toy Theater,https://toytheater.com/number-line-jump/
+G4_Round_to_the_nearest_whole_number,G4,Round to the nearest whole number,NUMBER LINE,Polypad,https://polypad.amplify.com/p#number-line
+G4_Round_to_1_decimal_place,G4,Round to 1 decimal place,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G4_Round_to_1_decimal_place,G4,Round to 1 decimal place,NL JUMPS,Toy Theater,https://toytheater.com/number-line-jump/
+G4_Round_to_1_decimal_place,G4,Round to 1 decimal place,NUMBER LINE,Polypad,https://polypad.amplify.com/p#number-line
 G4_Use_known_facts_to_add_and_subtract_decimals_within_1,G4,Use known facts to add and subtract decimals within 1,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
 G4_Use_known_facts_to_add_and_subtract_decimals_within_1,G4,Use known facts to add and subtract decimals within 1,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
 G4_Use_known_facts_to_add_and_subtract_decimals_within_1,G4,Use known facts to add and subtract decimals within 1,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
@@ -1081,6 +1187,12 @@ G4_Complements_to_1,G4,Complements to 1,GEOBOARD,Toy Theater,https://toytheater.
 G4_Add_and_subtract_decimals_across_1,G4,Add and subtract decimals across 1,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
 G4_Add_and_subtract_decimals_across_1,G4,Add and subtract decimals across 1,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
 G4_Add_and_subtract_decimals_across_1,G4,Add and subtract decimals across 1,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G4_Add_decimals_with_the_same_number_of_decimal_places,G4,Add decimals with the same number of decimal places,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G4_Add_decimals_with_the_same_number_of_decimal_places,G4,Add decimals with the same number of decimal places,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G4_Add_decimals_with_the_same_number_of_decimal_places,G4,Add decimals with the same number of decimal places,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G4_Subtract_decimals_with_the_same_number_of_decimal_places,G4,Subtract decimals with the same number of decimal places,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G4_Subtract_decimals_with_the_same_number_of_decimal_places,G4,Subtract decimals with the same number of decimal places,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G4_Subtract_decimals_with_the_same_number_of_decimal_places,G4,Subtract decimals with the same number of decimal places,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
 G4_Add_decimals_with_different_numbers_of_decimal_places,G4,Add decimals with different numbers of decimal places,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
 G4_Add_decimals_with_different_numbers_of_decimal_places,G4,Add decimals with different numbers of decimal places,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
 G4_Add_decimals_with_different_numbers_of_decimal_places,G4,Add decimals with different numbers of decimal places,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
@@ -1102,12 +1214,27 @@ G5_Place_value_within_1,G5,Place value within 1,PV COUNTERS,MathsBot,https://mat
 G5_Place_value_integers_and_decimals,G5,Place value - integers and decimals,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G5_Place_value_integers_and_decimals,G5,Place value - integers and decimals,+/− COUNTERS,MathsBot,https://mathsbot.com/manipulatives/directedCounters
 G5_Place_value_integers_and_decimals,G5,Place value - integers and decimals,NUMBER LINE,Polypad,https://polypad.amplify.com/p#number-line
+G5_Compare_digit_values,G5,Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G5_Compare_digit_values,G5,Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left,ARROW CARDS,Toy Theater,https://toytheater.com/place-value-cards/
+G5_Compare_digit_values,G5,Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G5_Read_write_decimals_thousandths,G5,Read and write decimals to thousandths in word form and expanded form,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G5_Read_write_decimals_thousandths,G5,Read and write decimals to thousandths in word form and expanded form,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G5_Read_write_decimals_thousandths,G5,Read and write decimals to thousandths in word form and expanded form,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
 G5_Round_decimals,G5,Round decimals,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G5_Round_decimals,G5,Round decimals,NL JUMPS,Toy Theater,https://toytheater.com/number-line-jump/
 G5_Round_decimals,G5,Round decimals,NUMBER LINE,Polypad,https://polypad.amplify.com/p#number-line
+G5_Powers_of_10_with_exponents,G5,"Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
+G5_Powers_of_10_with_exponents,G5,"Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",UNIFIX CUBES,Didax,https://www.didax.com/apps/unifix/
+G5_Powers_of_10_with_exponents,G5,"Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",PATTERNS & ART,Polypad,https://polypad.amplify.com/p#patterns
 G5_Add_and_subtract_decimals,G5,Add and subtract decimals,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
 G5_Add_and_subtract_decimals,G5,Add and subtract decimals,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
 G5_Add_and_subtract_decimals,G5,Add and subtract decimals,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G5_Divide_by_a_decimal,G5,Divide by a decimal,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G5_Divide_by_a_decimal,G5,Divide by a decimal,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G5_Divide_by_a_decimal,G5,Divide by a decimal,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G5_Multiply_decimals_by_decimals,G5,Multiply decimals by decimals,DECIMAL STRIPS,Toy Theater,https://toytheater.com/decimal-strips/
+G5_Multiply_decimals_by_decimals,G5,Multiply decimals by decimals,PV DISCS (DEC),Toy Theater,https://toytheater.com/place-value-disks-decimals/
+G5_Multiply_decimals_by_decimals,G5,Multiply decimals by decimals,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
 G5_Multiply_decimals_by_integers,G5,Multiply decimals by integers,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G5_Multiply_decimals_by_integers,G5,Multiply decimals by integers,+/− COUNTERS,MathsBot,https://mathsbot.com/manipulatives/directedCounters
 G5_Multiply_decimals_by_integers,G5,Multiply decimals by integers,NUMBER LINE,Polypad,https://polypad.amplify.com/p#number-line
@@ -1148,6 +1275,9 @@ G5_Subtract_mixed_numbers,G5,Subtract mixed numbers,BAR MODEL,White Rose,https:/
 G5_Subtract_mixed_numbers,G5,Subtract mixed numbers,FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
 G5_Subtract_mixed_numbers,G5,Subtract mixed numbers,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
 G5_Subtract_mixed_numbers,G5,Subtract mixed numbers,FRACTIONS APP,Math Learning Center,https://apps.mathlearningcenter.org/fractions/
+G5_Multiplication_as_scaling,G5,Multiplication as scaling,ARRAY,Toy Theater,https://toytheater.com/array/
+G5_Multiplication_as_scaling,G5,Multiplication as scaling,AREA MODEL,Math Learning Center,https://apps.mathlearningcenter.org/partial-product-finder/
+G5_Multiplication_as_scaling,G5,Multiplication as scaling,BASE 10,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/base-ten/index.html
 G5_Multi_step_problems,G5,Multi-step problems,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
 G5_Multi_step_problems,G5,Multi-step problems,FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
 G5_Multi_step_problems,G5,Multi-step problems,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
@@ -1158,6 +1288,9 @@ G5_Multiply_fractions_by_fractions,G5,Multiply fractions by fractions,BAR MODEL,
 G5_Multiply_fractions_by_fractions,G5,Multiply fractions by fractions,FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
 G5_Multiply_fractions_by_fractions,G5,Multiply fractions by fractions,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
 G5_Multiply_fractions_by_fractions,G5,Multiply fractions by fractions,FRACTIONS APP,Math Learning Center,https://apps.mathlearningcenter.org/fractions/
+G5_Area_rectangle_fractional_sides,G5,Find the area of a rectangle with fractional side lengths,AREA & PERIMETER,Toy Theater,https://toytheater.com/area-perimeter-explorer/
+G5_Area_rectangle_fractional_sides,G5,Find the area of a rectangle with fractional side lengths,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
+G5_Area_rectangle_fractional_sides,G5,Find the area of a rectangle with fractional side lengths,POLYGONS,Polypad,https://polypad.amplify.com/p#polygons
 G5_Divide_a_fraction_by_an_integer,G5,Divide a fraction by an integer,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G5_Divide_a_fraction_by_an_integer,G5,Divide a fraction by an integer,+/− COUNTERS,MathsBot,https://mathsbot.com/manipulatives/directedCounters
 G5_Divide_a_fraction_by_an_integer,G5,Divide a fraction by an integer,NUMBER LINE,Polypad,https://polypad.amplify.com/p#number-line
@@ -1168,6 +1301,10 @@ G5_Mixed_questions_with_fractions,G5,Mixed questions with fractions,BAR MODEL,Wh
 G5_Mixed_questions_with_fractions,G5,Mixed questions with fractions,FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
 G5_Mixed_questions_with_fractions,G5,Mixed questions with fractions,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
 G5_Mixed_questions_with_fractions,G5,Mixed questions with fractions,FRACTIONS APP,Math Learning Center,https://apps.mathlearningcenter.org/fractions/
+G5_Divide_whole_by_unit_fraction,G5,Divide a whole number by a unit fraction,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
+G5_Divide_whole_by_unit_fraction,G5,Divide a whole number by a unit fraction,FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
+G5_Divide_whole_by_unit_fraction,G5,Divide a whole number by a unit fraction,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
+G5_Divide_whole_by_unit_fraction,G5,Divide a whole number by a unit fraction,FRACTIONS APP,Math Learning Center,https://apps.mathlearningcenter.org/fractions/
 G5_Fraction_of_an_amount,G5,Fraction of an amount,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
 G5_Fraction_of_an_amount,G5,Fraction of an amount,FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
 G5_Fraction_of_an_amount,G5,Fraction of an amount,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
@@ -1216,6 +1353,8 @@ PK_Talk_about_time,PK,Talk about time,CLOCK,Toy Theater,https://toytheater.com/c
 PK_Talk_about_time,PK,Talk about time,TIME LINE,Toy Theater,https://toytheater.com/number-line-time/
 PK_Order_and_sequence_time,PK,Order and sequence time,CLOCK,Toy Theater,https://toytheater.com/clock/
 PK_Order_and_sequence_time,PK,Order and sequence time,TIME LINE,Toy Theater,https://toytheater.com/number-line-time/
+K_Sort_count_find_total,K,"Sort into categories, count each group and find the total",NUMBER TILES,Polypad,https://polypad.amplify.com/p#number-tiles
+K_Sort_count_find_total,K,"Sort into categories, count each group and find the total",COUNTERS,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/double-sided-counters/index.html
 K_Compare_lengths_and_heights,K,Compare lengths and heights,RULER (CM),Toy Theater,https://toytheater.com/ruler-centimeter/
 K_Compare_lengths_and_heights,K,Compare lengths and heights,MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
 K_Compare_lengths_and_heights,K,Compare lengths and heights,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
@@ -1262,6 +1401,9 @@ G1_Minutes_in_an_hour,G1,Minutes in an hour,GEARED CLOCK,Math Learning Center,ht
 G1_Minutes_in_an_hour,G1,Minutes in an hour,TIME LINE,Toy Theater,https://toytheater.com/number-line-time/
 G1_Temperature,G1,Temperature,THERMOMETER,Toy Theater,https://toytheater.com/thermometer/
 G1_Temperature,G1,Temperature,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G2_Add_and_subtract_on_a_number_line,G2,Add and subtract within 100 on a number line (jumps of tens and ones),NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G2_Add_and_subtract_on_a_number_line,G2,Add and subtract within 100 on a number line (jumps of tens and ones),NL JUMPS,Toy Theater,https://toytheater.com/number-line-jump/
+G2_Add_and_subtract_on_a_number_line,G2,Add and subtract within 100 on a number line (jumps of tens and ones),NUMBER LINE,Polypad,https://polypad.amplify.com/p#number-line
 G2_Measure_in_metres_and_centimetres,G2,Measure in meters and centimeters,RULER (CM),Toy Theater,https://toytheater.com/ruler-centimeter/
 G2_Measure_in_metres_and_centimetres,G2,Measure in meters and centimeters,MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
 G2_Measure_in_metres_and_centimetres,G2,Measure in meters and centimeters,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
@@ -1282,6 +1424,27 @@ G2_Add_lengths,G2,Add lengths,NUMBER LINE,White Rose,https://assets.whiteroseedu
 G2_Subtract_lengths,G2,Subtract lengths,RULER (CM),Toy Theater,https://toytheater.com/ruler-centimeter/
 G2_Subtract_lengths,G2,Subtract lengths,MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
 G2_Subtract_lengths,G2,Subtract lengths,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G2_Compare_units_inches_feet_yards_cm,G2,"Compare units: inches, feet, yards and centimeters",RULER (CM),Toy Theater,https://toytheater.com/ruler-centimeter/
+G2_Compare_units_inches_feet_yards_cm,G2,"Compare units: inches, feet, yards and centimeters",MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
+G2_Compare_units_inches_feet_yards_cm,G2,"Compare units: inches, feet, yards and centimeters",NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G2_Measure_estimate_inches_feet,G2,Measure and estimate in inches and feet,RULER (CM),Toy Theater,https://toytheater.com/ruler-centimeter/
+G2_Measure_estimate_inches_feet,G2,Measure and estimate in inches and feet,MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
+G2_Measure_estimate_inches_feet,G2,Measure and estimate in inches and feet,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G2_Measure_set_of_objects_nearest_unit,G2,Measure lengths of a set of objects to the nearest whole unit,RULER (CM),Toy Theater,https://toytheater.com/ruler-centimeter/
+G2_Measure_set_of_objects_nearest_unit,G2,Measure lengths of a set of objects to the nearest whole unit,MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
+G2_Measure_set_of_objects_nearest_unit,G2,Measure lengths of a set of objects to the nearest whole unit,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G2_Record_measurement_data_in_a_table,G2,Record the measurement data in a table,BAR GRAPH,Toy Theater,https://toytheater.com/bar-graph/
+G2_Record_measurement_data_in_a_table,G2,Record the measurement data in a table,CHARTS & STATS,Polypad,https://polypad.amplify.com/p#charts
+G2_Record_measurement_data_in_a_table,G2,Record the measurement data in a table,TALLY,Toy Theater,https://toytheater.com/tally/
+G2_Show_measurement_data_on_a_line_plot,G2,Show measurement data on a line plot,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G2_Show_measurement_data_on_a_line_plot,G2,Show measurement data on a line plot,NL JUMPS,Toy Theater,https://toytheater.com/number-line-jump/
+G2_Show_measurement_data_on_a_line_plot,G2,Show measurement data on a line plot,NUMBER LINE,Polypad,https://polypad.amplify.com/p#number-line
+G2_Solve_longer_by_problems_bar_models,G2,Solve 'longer by' problems using bar models,RULER (CM),Toy Theater,https://toytheater.com/ruler-centimeter/
+G2_Solve_longer_by_problems_bar_models,G2,Solve 'longer by' problems using bar models,MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
+G2_Solve_longer_by_problems_bar_models,G2,Solve 'longer by' problems using bar models,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G2_Solve_shorter_by_problems_bar_models,G2,Solve 'shorter by' problems using bar models,RULER (CM),Toy Theater,https://toytheater.com/ruler-centimeter/
+G2_Solve_shorter_by_problems_bar_models,G2,Solve 'shorter by' problems using bar models,MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
+G2_Solve_shorter_by_problems_bar_models,G2,Solve 'shorter by' problems using bar models,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G2_Pounds_and_pence,G2,Riyals and dirhams,US COINS,Toy Theater,https://toytheater.com/coins-united-states/
 G2_Pounds_and_pence,G2,Riyals and dirhams,MONEY PIECES,Math Learning Center,https://apps.mathlearningcenter.org/money-pieces/
 G2_Pounds_and_pence,G2,Riyals and dirhams,MONEY STRIPS,Toy Theater,https://toytheater.com/money-strips/
@@ -1315,6 +1478,9 @@ G2_Minutes_and_seconds,G2,Minutes and seconds,GEARED CLOCK,Math Learning Center,
 G2_Minutes_and_seconds,G2,Minutes and seconds,TIME LINE,Toy Theater,https://toytheater.com/number-line-time/
 G2_Units_of_time,G2,Units of time,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G2_Units_of_time,G2,Units of time,BAR GRAPH,Toy Theater,https://toytheater.com/bar-graph/
+G3_Partition_shapes_into_equal_areas,G3,Partition shapes into equal areas,POLYGONS,Polypad,https://polypad.amplify.com/p#polygons
+G3_Partition_shapes_into_equal_areas,G3,Partition shapes into equal areas,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
+G3_Partition_shapes_into_equal_areas,G3,Partition shapes into equal areas,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
 G3_What_is_area,G3,What is area?,COUNTERS,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/double-sided-counters/index.html
 G3_What_is_area,G3,What is area?,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
 G3_What_is_area,G3,What is area?,ARRAY,Toy Theater,https://toytheater.com/array/
@@ -1327,6 +1493,12 @@ G3_Make_shapes,G3,Make shapes,PATTERN BLOCKS,Toy Theater,https://toytheater.com/
 G3_Compare_areas,G3,Compare areas,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
 G3_Compare_areas,G3,Compare areas,ARROW CARDS,Toy Theater,https://toytheater.com/place-value-cards/
 G3_Compare_areas,G3,Compare areas,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G3_Area_as_multiplication,G3,Area as multiplication,AREA & PERIMETER,Toy Theater,https://toytheater.com/area-perimeter-explorer/
+G3_Area_as_multiplication,G3,Area as multiplication,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
+G3_Area_as_multiplication,G3,Area as multiplication,POLYGONS,Polypad,https://polypad.amplify.com/p#polygons
+G3_Distributive_and_additive_area,G3,Distributive and additive area,AREA & PERIMETER,Toy Theater,https://toytheater.com/area-perimeter-explorer/
+G3_Distributive_and_additive_area,G3,Distributive and additive area,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
+G3_Distributive_and_additive_area,G3,Distributive and additive area,POLYGONS,Polypad,https://polypad.amplify.com/p#polygons
 G3_Perimeter_on_a_grid,G3,Perimeter on a grid,AREA & PERIMETER,Toy Theater,https://toytheater.com/area-perimeter-explorer/
 G3_Perimeter_on_a_grid,G3,Perimeter on a grid,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
 G3_Perimeter_on_a_grid,G3,Perimeter on a grid,POLYGONS,Polypad,https://polypad.amplify.com/p#polygons
@@ -1345,6 +1517,8 @@ G3_Calculate_the_perimeter_of_rectilinear_shapes,G3,Calculate the perimeter of r
 G3_Perimeter_of_regular_polygons,G3,Perimeter of regular polygons,AREA & PERIMETER,Toy Theater,https://toytheater.com/area-perimeter-explorer/
 G3_Perimeter_of_regular_polygons,G3,Perimeter of regular polygons,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
 G3_Perimeter_of_regular_polygons,G3,Perimeter of regular polygons,POLYGONS,Polypad,https://polypad.amplify.com/p#polygons
+G3_Measure_and_estimate_mass_and_liquid_volume,G3,"Measure and estimate mass and liquid volume (g, kg, ml, l)",MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
+G3_Measure_and_estimate_mass_and_liquid_volume,G3,"Measure and estimate mass and liquid volume (g, kg, ml, l)",BALANCE SCALE,Toy Theater,https://toytheater.com/scale/
 G3_Perimeter_of_polygons,G3,Perimeter of polygons,AREA & PERIMETER,Toy Theater,https://toytheater.com/area-perimeter-explorer/
 G3_Perimeter_of_polygons,G3,Perimeter of polygons,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
 G3_Perimeter_of_polygons,G3,Perimeter of polygons,POLYGONS,Polypad,https://polypad.amplify.com/p#polygons
@@ -1364,9 +1538,30 @@ G3_Convert_to_the_24_hour_clock,G3,Convert to the 24 hour clock,TIME LINE,Toy Th
 G3_Convert_from_the_24_hour_clock,G3,Convert from the 24 hour clock,CLOCK,Toy Theater,https://toytheater.com/clock/
 G3_Convert_from_the_24_hour_clock,G3,Convert from the 24 hour clock,GEARED CLOCK,Math Learning Center,https://apps.mathlearningcenter.org/math-clock/
 G3_Convert_from_the_24_hour_clock,G3,Convert from the 24 hour clock,TIME LINE,Toy Theater,https://toytheater.com/number-line-time/
+G3_Measure_to_the_half_and_quarter_inch,G3,Measure to the half and quarter inch,RULER (CM),Toy Theater,https://toytheater.com/ruler-centimeter/
+G3_Measure_to_the_half_and_quarter_inch,G3,Measure to the half and quarter inch,MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
+G3_Measure_to_the_half_and_quarter_inch,G3,Measure to the half and quarter inch,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G3_Build_a_line_plot_from_inch_measurements,G3,Build a line plot from inch measurements,RULER (CM),Toy Theater,https://toytheater.com/ruler-centimeter/
+G3_Build_a_line_plot_from_inch_measurements,G3,Build a line plot from inch measurements,MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
+G3_Build_a_line_plot_from_inch_measurements,G3,Build a line plot from inch measurements,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G3_Pounds_tens_ones_and_pence,G3,"Pounds, tens, ones and pence (US: dollars & cents)",US COINS,Toy Theater,https://toytheater.com/coins-united-states/
+G3_Pounds_tens_ones_and_pence,G3,"Pounds, tens, ones and pence (US: dollars & cents)",MONEY PIECES,Math Learning Center,https://apps.mathlearningcenter.org/money-pieces/
+G3_Pounds_tens_ones_and_pence,G3,"Pounds, tens, ones and pence (US: dollars & cents)",MONEY STRIPS,Toy Theater,https://toytheater.com/money-strips/
 G3_Write_money_using_decimals,G3,Write money using decimals,US COINS,Toy Theater,https://toytheater.com/coins-united-states/
 G3_Write_money_using_decimals,G3,Write money using decimals,MONEY PIECES,Math Learning Center,https://apps.mathlearningcenter.org/money-pieces/
 G3_Write_money_using_decimals,G3,Write money using decimals,MONEY STRIPS,Toy Theater,https://toytheater.com/money-strips/
+G3_Convert_between_pounds_and_pence,G3,Convert between pounds and pence,US COINS,Toy Theater,https://toytheater.com/coins-united-states/
+G3_Convert_between_pounds_and_pence,G3,Convert between pounds and pence,MONEY PIECES,Math Learning Center,https://apps.mathlearningcenter.org/money-pieces/
+G3_Convert_between_pounds_and_pence,G3,Convert between pounds and pence,MONEY STRIPS,Toy Theater,https://toytheater.com/money-strips/
+G3_Estimate_with_money,G3,Estimate with money (US: dollars & cents),US COINS,Toy Theater,https://toytheater.com/coins-united-states/
+G3_Estimate_with_money,G3,Estimate with money (US: dollars & cents),MONEY PIECES,Math Learning Center,https://apps.mathlearningcenter.org/money-pieces/
+G3_Estimate_with_money,G3,Estimate with money (US: dollars & cents),MONEY STRIPS,Toy Theater,https://toytheater.com/money-strips/
+G3_Calculate_with_money,G3,Calculate with money (US: dollars & cents),US COINS,Toy Theater,https://toytheater.com/coins-united-states/
+G3_Calculate_with_money,G3,Calculate with money (US: dollars & cents),MONEY PIECES,Math Learning Center,https://apps.mathlearningcenter.org/money-pieces/
+G3_Calculate_with_money,G3,Calculate with money (US: dollars & cents),MONEY STRIPS,Toy Theater,https://toytheater.com/money-strips/
+G3_Solve_problems_with_money,G3,Solve problems with money (US: dollars & cents),US COINS,Toy Theater,https://toytheater.com/coins-united-states/
+G3_Solve_problems_with_money,G3,Solve problems with money (US: dollars & cents),MONEY PIECES,Math Learning Center,https://apps.mathlearningcenter.org/money-pieces/
+G3_Solve_problems_with_money,G3,Solve problems with money (US: dollars & cents),MONEY STRIPS,Toy Theater,https://toytheater.com/money-strips/
 G4_Perimeter_of_rectangles,G4,Perimeter of rectangles,AREA & PERIMETER,Toy Theater,https://toytheater.com/area-perimeter-explorer/
 G4_Perimeter_of_rectangles,G4,Perimeter of rectangles,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
 G4_Perimeter_of_rectangles,G4,Perimeter of rectangles,POLYGONS,Polypad,https://polypad.amplify.com/p#polygons
@@ -1385,15 +1580,27 @@ G4_Area_of_compound_shapes,G4,Area of compound shapes,POLYGONS,Polypad,https://p
 G4_Estimate_area,G4,Estimate area,AREA & PERIMETER,Toy Theater,https://toytheater.com/area-perimeter-explorer/
 G4_Estimate_area,G4,Estimate area,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
 G4_Estimate_area,G4,Estimate area,POLYGONS,Polypad,https://polypad.amplify.com/p#polygons
+G4_Line_plots_with_fractions,G4,Line plots with fractions,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
+G4_Line_plots_with_fractions,G4,Line plots with fractions,FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
+G4_Line_plots_with_fractions,G4,Line plots with fractions,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
+G4_Line_plots_with_fractions,G4,Line plots with fractions,FRACTIONS APP,Math Learning Center,https://apps.mathlearningcenter.org/fractions/
 G4_Kilograms_and_kilometres,G4,Kilograms and kilometres,BALANCE SCALE,Toy Theater,https://toytheater.com/scale/
 G4_Kilograms_and_kilometres,G4,Kilograms and kilometres,BALANCE SCALE,Polypad,https://polypad.amplify.com/p#balance
 G4_Millimetres_and_millilitres,G4,Millimetres and millilitres,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G4_Millimetres_and_millilitres,G4,Millimetres and millilitres,BAR GRAPH,Toy Theater,https://toytheater.com/bar-graph/
+G4_Customary_capacity,G4,"Customary capacity: cups, pints, quarts and gallons",MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
+G4_Customary_capacity,G4,"Customary capacity: cups, pints, quarts and gallons",BALANCE SCALE,Toy Theater,https://toytheater.com/scale/
 G4_Convert_units_of_length,G4,Convert units of length,RULER (CM),Toy Theater,https://toytheater.com/ruler-centimeter/
 G4_Convert_units_of_length,G4,Convert units of length,MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
 G4_Convert_units_of_length,G4,Convert units of length,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G4_Convert_units_of_time,G4,Convert units of time,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G4_Convert_units_of_time,G4,Convert units of time,BAR GRAPH,Toy Theater,https://toytheater.com/bar-graph/
+G4_Customary_length_and_weight,G4,"Customary length and weight - inches, feet, yards, ounces and pounds",US COINS,Toy Theater,https://toytheater.com/coins-united-states/
+G4_Customary_length_and_weight,G4,"Customary length and weight - inches, feet, yards, ounces and pounds",MONEY PIECES,Math Learning Center,https://apps.mathlearningcenter.org/money-pieces/
+G4_Customary_length_and_weight,G4,"Customary length and weight - inches, feet, yards, ounces and pounds",MONEY STRIPS,Toy Theater,https://toytheater.com/money-strips/
+G4_Measurement_word_problems,G4,"Measurement word problems: distance, time, mass, money and capacity",US COINS,Toy Theater,https://toytheater.com/coins-united-states/
+G4_Measurement_word_problems,G4,"Measurement word problems: distance, time, mass, money and capacity",MONEY PIECES,Math Learning Center,https://apps.mathlearningcenter.org/money-pieces/
+G4_Measurement_word_problems,G4,"Measurement word problems: distance, time, mass, money and capacity",MONEY STRIPS,Toy Theater,https://toytheater.com/money-strips/
 G4_Convert_between_metric_and_imperial_units,G4,Convert between metric and imperial units,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G4_Convert_between_metric_and_imperial_units,G4,Convert between metric and imperial units,BAR GRAPH,Toy Theater,https://toytheater.com/bar-graph/
 G4_Calculate_with_timetables,G4,Calculate with timetables,TIME LINE,Toy Theater,https://toytheater.com/number-line-time/
@@ -1407,6 +1614,9 @@ G5_Convert_metric_measures,G5,Convert metric measures,NUMBER LINE,White Rose,htt
 G5_Convert_metric_measures,G5,Convert metric measures,BAR GRAPH,Toy Theater,https://toytheater.com/bar-graph/
 G5_Calculate_with_metric_measures,G5,Calculate with metric measures,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G5_Calculate_with_metric_measures,G5,Calculate with metric measures,BAR GRAPH,Toy Theater,https://toytheater.com/bar-graph/
+G5_Convert_customary_units_of_length,G5,"Convert customary units of length (inches, feet, yards, miles)",RULER (CM),Toy Theater,https://toytheater.com/ruler-centimeter/
+G5_Convert_customary_units_of_length,G5,"Convert customary units of length (inches, feet, yards, miles)",MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
+G5_Convert_customary_units_of_length,G5,"Convert customary units of length (inches, feet, yards, miles)",NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G5_Miles_and_kilometres,G5,Miles and kilometres,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
 G5_Miles_and_kilometres,G5,Miles and kilometres,BAR GRAPH,Toy Theater,https://toytheater.com/bar-graph/
 G5_Imperial_measures,G5,Imperial measures,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
@@ -1424,6 +1634,12 @@ G5_Volume_counting_cubes,G5,Volume - counting cubes,3-D SOLIDS,Polypad,https://p
 G5_Volume_counting_cubes,G5,Volume - counting cubes,BALANCE SCALE,Toy Theater,https://toytheater.com/scale/
 G5_Volume_of_a_cuboid,G5,Volume of a cuboid,MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
 G5_Volume_of_a_cuboid,G5,Volume of a cuboid,BALANCE SCALE,Toy Theater,https://toytheater.com/scale/
+G5_Volume_of_composite_solids,G5,Volume of composite solids,MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
+G5_Volume_of_composite_solids,G5,Volume of composite solids,BALANCE SCALE,Toy Theater,https://toytheater.com/scale/
+G5_Fraction_line_plots,G5,Fraction line plots,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
+G5_Fraction_line_plots,G5,Fraction line plots,FRACTION STRIPS,Toy Theater,https://toytheater.com/fraction-strips/
+G5_Fraction_line_plots,G5,Fraction line plots,FRACTION BARS,Polypad,https://polypad.amplify.com/p#fraction-bars
+G5_Fraction_line_plots,G5,Fraction line plots,FRACTIONS APP,Math Learning Center,https://apps.mathlearningcenter.org/fractions/
 PK_Explore_simple_patterns,PK,Explore simple patterns,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
 PK_Explore_simple_patterns,PK,Explore simple patterns,UNIFIX CUBES,Didax,https://www.didax.com/apps/unifix/
 PK_Explore_simple_patterns,PK,Explore simple patterns,PATTERNS & ART,Polypad,https://polypad.amplify.com/p#patterns
@@ -1519,9 +1735,17 @@ K_Ordinal_numbers,K,Ordinal numbers,NUMBER PATH,Toy Theater,https://toytheater.c
 K_Ordinal_numbers,K,Ordinal numbers,NUMBER CARDS,Toy Theater,https://toytheater.com/number-cards/
 K_Recognise_and_name_3D_shapes,K,Recognise and name 3D shapes,3-D SOLIDS,Polypad,https://polypad.amplify.com/p#solids
 K_Recognise_and_name_3D_shapes,K,Recognise and name 3D shapes,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
+K_Sort_3D_shapes,K,Sort 3D shapes,3-D SOLIDS,Polypad,https://polypad.amplify.com/p#solids
+K_Sort_3D_shapes,K,Sort 3D shapes,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
 K_Recognise_and_name_2D_shapes,K,Recognize and name 2D shapes,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
 K_Recognise_and_name_2D_shapes,K,Recognize and name 2D shapes,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
 K_Recognise_and_name_2D_shapes,K,Recognize and name 2D shapes,TANGRAM,Toy Theater,https://toytheater.com/tangram/
+K_Build_and_draw_shapes,K,Build and draw shapes,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
+K_Build_and_draw_shapes,K,Build and draw shapes,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
+K_Build_and_draw_shapes,K,Build and draw shapes,TANGRAM,Toy Theater,https://toytheater.com/tangram/
+K_Compose_shapes,K,Compose shapes from smaller shapes,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
+K_Compose_shapes,K,Compose shapes from smaller shapes,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
+K_Compose_shapes,K,Compose shapes from smaller shapes,TANGRAM,Toy Theater,https://toytheater.com/tangram/
 K_Sort_2D_shapes,K,Sort 2D shapes,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
 K_Sort_2D_shapes,K,Sort 2D shapes,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
 K_Sort_2D_shapes,K,Sort 2D shapes,TANGRAM,Toy Theater,https://toytheater.com/tangram/
@@ -1552,6 +1776,9 @@ G1_Sort_3D_shapes,G1,Sort 3D shapes,3-D SOLIDS,Polypad,https://polypad.amplify.c
 G1_Sort_3D_shapes,G1,Sort 3D shapes,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
 G1_Make_patterns_with_2D_and_3D_shapes,G1,Make patterns with 2D and 3D shapes,3-D SOLIDS,Polypad,https://polypad.amplify.com/p#solids
 G1_Make_patterns_with_2D_and_3D_shapes,G1,Make patterns with 2D and 3D shapes,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
+G1_Compose_and_recompose_shapes,G1,Compose and recompose shapes,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
+G1_Compose_and_recompose_shapes,G1,Compose and recompose shapes,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
+G1_Compose_and_recompose_shapes,G1,Compose and recompose shapes,TANGRAM,Toy Theater,https://toytheater.com/tangram/
 G1_Language_of_position,G1,Language of position,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
 G1_Language_of_position,G1,Language of position,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
 G1_Describe_movement,G1,Describe movement,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
@@ -1612,6 +1839,9 @@ G4_3D_shapes,G4,3D shapes,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
 G4_Lines_of_symmetry,G4,Lines of symmetry,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
 G4_Lines_of_symmetry,G4,Lines of symmetry,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
 G4_Lines_of_symmetry,G4,Lines of symmetry,POLYGONS,Polypad,https://polypad.amplify.com/p#polygons
+G4_Angles_are_additive,G4,Angles are additive: find an unknown angle in a decomposed angle,ANGLE,Toy Theater,https://toytheater.com/angle/
+G4_Angles_are_additive,G4,Angles are additive: find an unknown angle in a decomposed angle,PROTRACTOR,Toy Theater,https://toytheater.com/protractor/
+G4_Angles_are_additive,G4,Angles are additive: find an unknown angle in a decomposed angle,MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
 G4_Estimate_angles,G4,Estimate angles,ANGLE,Toy Theater,https://toytheater.com/angle/
 G4_Estimate_angles,G4,Estimate angles,PROTRACTOR,Toy Theater,https://toytheater.com/protractor/
 G4_Estimate_angles,G4,Estimate angles,MEASURING KIT,Polypad,https://polypad.amplify.com/p#measuring
@@ -1636,6 +1866,8 @@ G5_Calculate_angles,G5,Calculate angles,MEASURING KIT,Polypad,https://polypad.am
 G5_Draw_shapes_accurately,G5,Draw shapes accurately,POLYGONS,Polypad,https://polypad.amplify.com/p#polygons
 G5_Draw_shapes_accurately,G5,Draw shapes accurately,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
 G5_Draw_shapes_accurately,G5,Draw shapes accurately,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
+G5_Classify_two_dimensional_figures_in_a_hierarchy,G5,Classify two-dimensional figures in a hierarchy,NUMBER TILES,Polypad,https://polypad.amplify.com/p#number-tiles
+G5_Classify_two_dimensional_figures_in_a_hierarchy,G5,Classify two-dimensional figures in a hierarchy,COUNTERS,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/double-sided-counters/index.html
 G1_Make_tally_charts,G1,Make tally charts,BAR GRAPH,Toy Theater,https://toytheater.com/bar-graph/
 G1_Make_tally_charts,G1,Make tally charts,CHARTS & STATS,Polypad,https://polypad.amplify.com/p#charts
 G1_Make_tally_charts,G1,Make tally charts,TALLY,Toy Theater,https://toytheater.com/tally/
@@ -1693,18 +1925,54 @@ G5_Line_graphs,G5,Line graphs,TALLY,Toy Theater,https://toytheater.com/tally/
 PK_Patterns_and_relationships,PK,Patterns and relationships,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
 PK_Patterns_and_relationships,PK,Patterns and relationships,UNIFIX CUBES,Didax,https://www.didax.com/apps/unifix/
 PK_Patterns_and_relationships,PK,Patterns and relationships,PATTERNS & ART,Polypad,https://polypad.amplify.com/p#patterns
+G2_Two_step_word_problems,G2,Solve two-step word problems identifying both operations,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
+G2_Two_step_word_problems,G2,Solve two-step word problems identifying both operations,BAR PROBLEMS,MathsBot,https://mathsbot.com/manipulatives/bar
+G2_Two_step_word_problems,G2,Solve two-step word problems identifying both operations,NUMBER BARS,Polypad,https://polypad.amplify.com/p#number-bars
+G3_Find_the_rule_in_an_input_output_table,G3,Find the rule in an input-output table,BAR GRAPH,Toy Theater,https://toytheater.com/bar-graph/
+G3_Find_the_rule_in_an_input_output_table,G3,Find the rule in an input-output table,CHARTS & STATS,Polypad,https://polypad.amplify.com/p#charts
+G3_Find_the_rule_in_an_input_output_table,G3,Find the rule in an input-output table,TALLY,Toy Theater,https://toytheater.com/tally/
+G3_Patterns_on_the_multiplication_table,G3,Patterns on the multiplication table,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
+G3_Patterns_on_the_multiplication_table,G3,Patterns on the multiplication table,UNIFIX CUBES,Didax,https://www.didax.com/apps/unifix/
+G3_Patterns_on_the_multiplication_table,G3,Patterns on the multiplication table,PATTERNS & ART,Polypad,https://polypad.amplify.com/p#patterns
+G3_Properties_of_multiplication,G3,"Properties of multiplication: commutative, identity and distributive",ARRAY,Toy Theater,https://toytheater.com/array/
+G3_Properties_of_multiplication,G3,"Properties of multiplication: commutative, identity and distributive",COUNTERS,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/double-sided-counters/index.html
+G3_Properties_of_multiplication,G3,"Properties of multiplication: commutative, identity and distributive",TIMES TABLE,Toy Theater,https://toytheater.com/times-table/
+G3_Two_step_word_problems_with_the_four_operations,G3,Two-step word problems with the four operations,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
+G3_Two_step_word_problems_with_the_four_operations,G3,Two-step word problems with the four operations,BAR PROBLEMS,MathsBot,https://mathsbot.com/manipulatives/bar
+G3_Two_step_word_problems_with_the_four_operations,G3,Two-step word problems with the four operations,NUMBER BARS,Polypad,https://polypad.amplify.com/p#number-bars
+G4_Extend_growing_shape_patterns,G4,Extend growing shape patterns,POLYGONS,Polypad,https://polypad.amplify.com/p#polygons
+G4_Extend_growing_shape_patterns,G4,Extend growing shape patterns,GEOBOARD,Toy Theater,https://toytheater.com/geoboard/
+G4_Extend_growing_shape_patterns,G4,Extend growing shape patterns,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
+G4_Follow_a_given_rule_to_extend_a_number_pattern,G4,Follow a given rule to extend a number pattern,PATTERN BLOCKS,Toy Theater,https://toytheater.com/pattern-blocks/
+G4_Follow_a_given_rule_to_extend_a_number_pattern,G4,Follow a given rule to extend a number pattern,UNIFIX CUBES,Didax,https://www.didax.com/apps/unifix/
+G4_Follow_a_given_rule_to_extend_a_number_pattern,G4,Follow a given rule to extend a number pattern,PATTERNS & ART,Polypad,https://polypad.amplify.com/p#patterns
+G4_Divide_and_interpret_the_remainder,G4,Multi-step word problems: divide and interpret the remainder,ARRAY,Toy Theater,https://toytheater.com/array/
+G4_Divide_and_interpret_the_remainder,G4,Multi-step word problems: divide and interpret the remainder,COUNTERS,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/double-sided-counters/index.html
+G4_Divide_and_interpret_the_remainder,G4,Multi-step word problems: divide and interpret the remainder,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
+G5_Evaluate_expressions_with_brackets,G5,"Evaluate expressions with parentheses, brackets and braces",ALGEBRA TILES,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/algebra-tiles/index.html
+G5_Evaluate_expressions_with_brackets,G5,"Evaluate expressions with parentheses, brackets and braces",BALANCE SCALE,Polypad,https://polypad.amplify.com/p#balance
+G5_Evaluate_expressions_with_brackets,G5,"Evaluate expressions with parentheses, brackets and braces",ALGEBRA TILES,Polypad,https://polypad.amplify.com/p#algebra-tiles
 G5_Solve_multi_step_problems,G5,Solve multi-step problems,COUNTERS,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/double-sided-counters/index.html
 G5_Solve_multi_step_problems,G5,Solve multi-step problems,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
 G5_Solve_multi_step_problems,G5,Solve multi-step problems,ARRAY,Toy Theater,https://toytheater.com/array/
 G5_Order_of_operations,G5,Order of operations,BAR MODEL,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/bar-model/index.html
 G5_Order_of_operations,G5,Order of operations,BAR PROBLEMS,MathsBot,https://mathsbot.com/manipulatives/bar
 G5_Order_of_operations,G5,Order of operations,NUMBER BARS,Polypad,https://polypad.amplify.com/p#number-bars
+G5_Write_and_interpret_numerical_expressions,G5,"Write and interpret numerical expressions (words to expressions, expressions to words)",ALGEBRA TILES,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/algebra-tiles/index.html
+G5_Write_and_interpret_numerical_expressions,G5,"Write and interpret numerical expressions (words to expressions, expressions to words)",BALANCE SCALE,Polypad,https://polypad.amplify.com/p#balance
+G5_Write_and_interpret_numerical_expressions,G5,"Write and interpret numerical expressions (words to expressions, expressions to words)",ALGEBRA TILES,Polypad,https://polypad.amplify.com/p#algebra-tiles
 G5_Add_or_multiply,G5,Add or multiply?,ARRAY,Toy Theater,https://toytheater.com/array/
 G5_Add_or_multiply,G5,Add or multiply?,AREA MODEL,Math Learning Center,https://apps.mathlearningcenter.org/partial-product-finder/
 G5_Add_or_multiply,G5,Add or multiply?,BASE 10,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/base-ten/index.html
 G5_1_step_function_machines,G5,1-step function machines,ALGEBRA TILES,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/algebra-tiles/index.html
 G5_1_step_function_machines,G5,1-step function machines,BALANCE SCALE,Polypad,https://polypad.amplify.com/p#balance
 G5_1_step_function_machines,G5,1-step function machines,ALGEBRA TILES,Polypad,https://polypad.amplify.com/p#algebra-tiles
+G5_Form_ordered_pairs,G5,Form ordered pairs from corresponding terms,PV CHART,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/pv-chart/index.html
+G5_Form_ordered_pairs,G5,Form ordered pairs from corresponding terms,ARROW CARDS,Toy Theater,https://toytheater.com/place-value-cards/
+G5_Form_ordered_pairs,G5,Form ordered pairs from corresponding terms,NUMBER LINE,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/number-line/index.html
+G5_Generate_two_sequences,G5,Generate two sequences using two different rules,ALGEBRA TILES,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/algebra-tiles/index.html
+G5_Generate_two_sequences,G5,Generate two sequences using two different rules,BALANCE SCALE,Polypad,https://polypad.amplify.com/p#balance
+G5_Generate_two_sequences,G5,Generate two sequences using two different rules,ALGEBRA TILES,Polypad,https://polypad.amplify.com/p#algebra-tiles
 G5_2_step_function_machines,G5,2-step function machines,ALGEBRA TILES,White Rose,https://assets.whiteroseeducation.com/fixed/wre/digital-tools/algebra-tiles/index.html
 G5_2_step_function_machines,G5,2-step function machines,BALANCE SCALE,Polypad,https://polypad.amplify.com/p#balance
 G5_2_step_function_machines,G5,2-step function machines,ALGEBRA TILES,Polypad,https://polypad.amplify.com/p#algebra-tiles

@@ -342,6 +342,7 @@
      their tools) show with each problem, not under More help. The teacher can close them (✕ on the card, remembered on this
      device); Settings brings them back. G3 to G5: as before (under More help). */
   const CV_KEY = 'awsajPlayer:cvGuide';
+  let cvFull = false;                                                     // the full card (tools, Teacher words) open
   const cvOn = () => EARLY && LS.get(CV_KEY, 'on') !== 'off';
   const cvCards = host => host ? [...host.querySelectorAll('details.gsupport')].filter(x => !host.matches('.gq') || x.closest('.gq') === host) : [];
   function setCv(on) { LS.set(CV_KEY, on ? null : 'off'); clearTimeout(cvNote); cvNote = 0; syncSettings(); render(); }
@@ -350,7 +351,8 @@
   function cvRestore() {
     document.querySelectorAll('#guide .g3cvx').forEach(x => x.remove());
     document.querySelectorAll('#guide .g3cv').forEach(x => { x.classList.remove('g3cv'); if (x._g3ph && x._g3ph.isConnected) x._g3ph.replaceWith(x); x._g3ph = null; });
-    document.querySelectorAll('#guide .g3cvph').forEach(x => x.remove());
+    document.querySelectorAll('#guide .g3cvph, #guide .g3cvfb').forEach(x => x.remove());
+    document.querySelectorAll('#guide .g3cvshort').forEach(x => x.classList.remove('g3cvshort'));
   }
   function cvDecorate(gb, h) {
     if (!cvOn() || !h || moreOpen) return;
@@ -363,6 +365,20 @@
       x.setAttribute('aria-label', 'Close Concrete/visual access (Settings brings it back)'); x.title = 'Close (Settings brings it back)'; x.textContent = '✕';
       x.onclick = e => { e.preventDefault(); e.stopPropagation(); LS.set(CV_KEY, 'off'); syncSettings(); cvNote = setTimeout(() => { cvNote = 0; render(); }, 5000); render(); };
       sm.appendChild(x);
+      // only its Concrete and Visual lines (Tim, 5 Dec, night), so the card fits without scrolling; the tools and Teacher
+      // words are one tap away ("Full card"; the choice holds while the lesson is open)
+      let keepOn = false;
+      [...d.children].forEach(c => {
+        if (c === sm || c.matches('.g3cvfb')) return;
+        if (c.tagName === 'H5') keepOn = /^\s*(concrete|visual)\b/i.test(c.textContent);
+        c.classList.toggle('g3cvmore', !keepOn || c.matches('.gtools, .gstool'));
+      });
+      if (!d.querySelector('.g3cvmore')) return;
+      d.classList.toggle('g3cvshort', !cvFull);
+      const fb = document.createElement('button'); fb.type = 'button'; fb.className = 'g3cvfb';
+      fb.setAttribute('aria-expanded', String(cvFull)); fb.textContent = cvFull ? 'Show less' : 'Full card'; fb.title = cvFull ? 'Only the Concrete and Visual lines' : 'The whole card: its tools and Teacher words';
+      fb.onclick = e => { e.preventDefault(); e.stopPropagation(); cvFull = !cvFull; render(); };
+      d.appendChild(fb);
     });
   }
   function supLines(h, k) {             // the problem's ELL or Tier 2-3 line (nav.js .gsi items, or plain .gblk.k-acc)
