@@ -1,158 +1,25 @@
-{
- "slug": "g2-measure-perimeter",
+{"slug": "g2-measure-perimeter",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we measure each side of a shape and add the sides.",
-   "ask": "What is the perimeter?",
-   "look_for": {
-    "right": "All the sides added together.",
-    "mistake": "Adding only 2 sides."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "Is 63 odd or even?",
-   "look_for": {
-    "right": "1: 14 · 2: 56 cm · 3: 20 · 4: odd",
-    "mistake": "Circling even: looking at the 6."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What is 36 cm + 20 cm?",
-   "look_for": {
-    "right": "1: 14 · 2: 56 cm · 3: 20 · 4: odd",
-    "mistake": "Writing 38: adding 2 ones."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How many sides does a square have?",
-   "look_for": {
-    "right": "A: 4 sides · B: 44 · C: 0",
-    "mistake": "Writes 2 for A: counts only the sides it can see at the top and side."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "Where do you start measuring on a ruler?",
-   "look_for": {
-    "right": "A: 4 sides · B: 44 · C: 0",
-    "mistake": "Says 1 for C: starts at the first number printed on the ruler."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Measure every side, then add all the sides.",
-   "ask": "What is the perimeter of the rectangle?",
-   "look_for": {
-    "right": "6 + 4 + 6 + 4 = 20 cm",
-    "mistake": "Says 10 cm: adds only the 2 sides that have rulers."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Let's read each side, then add all 4 sides.",
-   "ask": "What is the perimeter of the rectangle?",
-   "look_for": {
-    "right": "20 cm",
-    "mistake": "Reading the end of the ruler strip, not the corner."
-   }
-  },
-  {
-   "n": 8,
-   "say": "4 sides of 6 m: 6 + 6 + 6 + 6.",
-   "ask": "What is the perimeter of the square?",
-   "look_for": {
-    "right": "24 m",
-    "mistake": "Writes 6 m: gives one side, not all 4."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Read both rulers, then add all 4 sides.",
-   "ask": "What is the perimeter?",
-   "look_for": {
-    "right": "16 cm (5 + 3 + 5 + 3)",
-    "mistake": "Writes 8 cm: adds only the 2 sides that have rulers."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Measure each side from 0, then add all 4.",
-   "ask": "What is the perimeter of your sticky note?",
-   "look_for": {
-    "right": "A small sticky note: about 8 cm each side, 8 + 8 + 8 + 8 = 32 cm.",
-    "mistake": "Gets each side 1 cm short: starts the ruler at 1, not 0."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Think about the opposite sides of a rectangle.",
-   "ask": "Can Tiny be right?",
-   "look_for": {
-    "right": "No. Opposite sides of a rectangle are equal. Measure again.",
-    "mistake": "Says yes: thinks a rectangle's top and bottom can differ."
-   }
-  },
-  {
-   "n": 12,
-   "say": "A square has 4 equal sides, so add all 4.",
-   "ask": "What is the perimeter of the square?",
-   "look_for": {
-    "right": "c) 16 cm",
-    "mistake": "Circling 8 cm: only 2 sides."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is the perimeter in problem 1?",
-   "look_for": {
-    "right": "1: 12 cm (4 + 2 + 4 + 2) · 2: 12 cm (3 + 3 + 3 + 3) · 3: 20 · 4: 8 + 5 + 8 + 5 = 26 cm · 5: Answers vary: length + width + length + width. · 6: 3 cm",
-    "mistake": "Adding 2 sides and writing 6."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "What is the perimeter of the 8 cm by 5 cm rectangle?",
-   "look_for": {
-    "right": "1: 12 cm (4 + 2 + 4 + 2) · 2: 12 cm (3 + 3 + 3 + 3) · 3: 20 · 4: 8 + 5 + 8 + 5 = 26 cm · 5: Answers vary: length + width + length + width. · 6: 3 cm",
-    "mistake": "Adding 8 + 5 = 13."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is the perimeter?",
-   "look_for": {
-    "right": "1: 14 cm (5 + 2 + 5 + 2) · 2: 4 cm (4 + 4 + 4 + 4 = 16)",
-    "mistake": "Writing 7: only 2 sides."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Add all 4 sides of each shape.",
-   "ask": "Is each one true or false?",
-   "look_for": {
-    "right": "True. False (6 + 2 + 6 + 2 = 16 cm).",
-    "mistake": "Says the second is true: adds only 6 + 2 = 8."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Length + width + length + width must make 12.",
-   "ask": "What 2 rectangles did you draw?",
-   "look_for": {
-    "right": "For example 1 by 5, 2 by 4 (or a 3 by 3 square).",
-    "mistake": "Draws a shape with 12 squares inside: mixes up area and perimeter."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we measure each side of a shape and add the sides.", "ask": "What is the perimeter?", "look_for": {"right": "All the sides added together.", "mistake": "Adding only 2 sides."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "Is 63 odd or even?", "look_for": {"right": "1: 14 · 2: 56 cm · 3: 20 · 4: odd", "mistake": "Circling even: looking at the 6."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 36 cm + 20 cm?", "look_for": {"right": "1: 14 · 2: 56 cm · 3: 20 · 4: odd", "mistake": "Writing 38: adding 2 ones."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many sides does a square have?", "look_for": {"right": "5: 4 sides · 6: 44 · 7: 0", "mistake": "Writes 2 for 5: counts only the sides it can see at the top and side."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "Where do you start measuring on a ruler?", "look_for": {"right": "5: 4 sides · 6: 44 · 7: 0", "mistake": "Says 1 for 7: starts at the first number printed on the ruler."}},
+  {"n": 6, "say": "Measure every side, then add all the sides.", "ask": "What is the perimeter of the rectangle?", "look_for": {"right": "6 + 4 + 6 + 4 = 20 cm", "mistake": "Says 10 cm: adds only the 2 sides that have rulers."}},
+  {"n": 7, "say": "Let's read each side, then add all 4 sides.", "ask": "What is the perimeter of the rectangle?", "look_for": {"right": "20 cm", "mistake": "Reading the end of the ruler strip, not the corner."}},
+  {"n": 8, "say": "4 sides of 6 m: 6 + 6 + 6 + 6.", "ask": "What is the perimeter of the square?", "look_for": {"right": "24 m", "mistake": "Writes 6 m: gives one side, not all 4."}},
+  {"n": 9, "say": "Read both rulers, then add all 4 sides.", "ask": "What is the perimeter?", "look_for": {"right": "16 cm (5 + 3 + 5 + 3)", "mistake": "Writes 8 cm: adds only the 2 sides that have rulers."}},
+  {"n": 10, "say": "Measure each side from 0, then add all 4.", "ask": "What is the perimeter of your sticky note?", "look_for": {"right": "About 8 cm each side: 8 + 8 + 8 + 8 = 32 cm (answers vary).", "mistake": "Gets each side 1 cm short: starts the ruler at 1, not 0."}},
+  {"n": 11, "say": "Think about the opposite sides of a rectangle.", "ask": "Can Tiny be right?", "look_for": {"right": "No. Opposite sides of a rectangle are equal. Measure again.", "mistake": "Says yes: thinks a rectangle's top and bottom can differ."}},
+  {"n": 12, "say": "A square has 4 equal sides, so add all 4.", "ask": "What is the perimeter of the square?", "look_for": {"right": "c) 16 cm", "mistake": "Circling 8 cm: only 2 sides."}},
+  {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "What is the perimeter in problem 1?", "look_for": {"right": "12 cm (4 + 2 + 4 + 2)", "mistake": "Adding 2 sides and writing 6."}},
+  {"n": 14, "say": "A rectangle has 2 long sides and 2 short sides.", "ask": "What is the perimeter of the rectangle?", "look_for": {"right": "8 + 5 + 8 + 5 = 26 cm", "mistake": "Writes 13: adds 8 + 5, only 2 sides."}},
+  {"n": 15, "say": "A square has 4 equal sides that add to 12 cm.", "ask": "How long is each side of the square?", "look_for": {"right": "3 cm", "mistake": "Draws sides of 6 cm: shares 12 by 2, not by 4."}},
+  {"n": 16, "say": "Let's check your You Do answers.", "ask": "What is the perimeter of the 8 cm by 5 cm rectangle?", "look_for": {"right": "1: 12 cm (4 + 2 + 4 + 2) · 2: 8 + 5 + 8 + 5 = 26 cm · 3: 3 cm", "mistake": "Adding 8 + 5 = 13."}},
+  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "What is the perimeter?", "look_for": {"right": "1: 14 cm (5 + 2 + 5 + 2) · 2: 4 cm (4 + 4 + 4 + 4 = 16)", "mistake": "Writing 7: only 2 sides."}},
+  {"n": 18, "say": "All 4 sides are the same, so add 4 equal sides.", "ask": "What is the perimeter?", "look_for": {"right": "12 cm (3 + 3 + 3 + 3)", "mistake": "Writes 3 cm: gives one side, not all 4."}},
+  {"n": 19, "say": "Add the 4 sides.", "ask": "What is 7 + 3 + 7 + 3?", "look_for": {"right": "20", "mistake": "Writes 10: adds only 7 + 3."}},
+  {"n": 20, "say": "Measure the length and the width from 0.", "ask": "What is the perimeter of your eraser?", "look_for": {"right": "Answers vary: length + width + length + width.", "mistake": "Adds only the length and the width, not all 4 sides."}},
+  {"n": 21, "say": "Add all 4 sides of each shape.", "ask": "Is each one true or false?", "look_for": {"right": "True. False (6 + 2 + 6 + 2 = 16 cm).", "mistake": "Says the second is true: adds only 6 + 2 = 8."}},
+  {"n": 22, "say": "Length + width + length + width must make 12.", "ask": "What 2 rectangles did you draw?", "look_for": {"right": "For example 1 by 5, 2 by 4 (or a 3 by 3 square).", "mistake": "Draws a shape with 12 squares inside: mixes up area and perimeter."}}
+ ]}

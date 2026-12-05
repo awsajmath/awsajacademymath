@@ -1,203 +1,27 @@
-{
- "slug": "g2-flexible-partitioning-of-numbers-to-1000",
+{"slug": "g2-flexible-partitioning-of-numbers-to-1000",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we split a 3-digit number in more than one way.",
-   "ask": "How many tens are in 1 hundred?",
-   "look_for": {
-    "right": "10 tens",
-    "mistake": "Says 100: mixes up 10 tens with 100 ones."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "How many sides does the shape have?",
-   "look_for": {
-    "right": "1: 14 · 2: 6 sides · 3: 27 dirhams · 4: 35",
-    "mistake": "Says 7: counts the first side again at the end."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What is 75 − 40?",
-   "look_for": {
-    "right": "1: 14 · 2: 6 sides · 3: 27 dirhams · 4: 35",
-    "mistake": "Writing 71: taking 4 ones."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How many tens are in 1 hundred?",
-   "look_for": {
-    "right": "A: 10 · B: 30 · C: 10 ones",
-    "mistake": "Writes 100 for A: mixes up 10 tens with 100 ones."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is the 3 in 234 worth?",
-   "look_for": {
-    "right": "A: 10 · B: 30 · C: 10 ones",
-    "mistake": "Says 3 for B: gives the digit, not what the 3 is worth."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Exchange 1 hundred for 10 tens; the whole stays the same.",
-   "ask": "What is 234 as 100 + ___ + 4?",
-   "look_for": {
-    "right": "130",
-    "mistake": "Writes 30: forgets the 10 tens from the exchanged hundred."
-   }
-  },
-  {
-   "n": 7,
-   "say": "I exchange 1 hundred for 10 tens, so 3 tens become 13 tens.",
-   "ask": "What is 234 = 100 + ___ + 4?",
-   "look_for": {
-    "right": "234 = 100 + 130 + 4",
-    "mistake": "Writes 100 + 30 + 4: takes away a hundred but adds no tens."
-   }
-  },
-  {
-   "n": 8,
-   "say": "I exchange 1 ten for 10 ones, so 6 ones become 16 ones.",
-   "ask": "What is the missing part?",
-   "look_for": {
-    "right": "16 · 226 = 200 + 10 + 16",
-    "mistake": "Writes 6: forgets the 10 ones from the exchanged ten."
-   }
-  },
-  {
-   "n": 9,
-   "say": "18 tens is 10 tens and 8 tens: 100 + 80.",
-   "ask": "What is 18 tens worth?",
-   "look_for": {
-    "right": "180",
-    "mistake": "Circles 18: reads 18 tens as 18 ones."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Exchange 1 hundred for 10 tens.",
-   "ask": "What is 461 = 300 + ___ + 1?",
-   "look_for": {
-    "right": "160",
-    "mistake": "Writes 60: does not exchange; 300 + 60 + 1 is only 361."
-   }
-  },
-  {
-   "n": 11,
-   "say": "The parts must add up to the whole.",
-   "ask": "What is the missing part?",
-   "look_for": {
-    "right": "150",
-    "mistake": "Writes 50: 200 + 50 + 2 is only 252, not 352."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Add the values of the hundreds, tens and ones.",
-   "ask": "What is the number?",
-   "look_for": {
-    "right": "223",
-    "mistake": "Writing 1123: writing the counts side by side."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Add each one to check if it makes 315.",
-   "ask": "Which two make 315?",
-   "look_for": {
-    "right": "300 + 10 + 5 and 200 + 110 + 5",
-    "mistake": "Circles 200 + 10 + 5: does not add to check (it makes 215)."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is the missing part in problem 1?",
-   "look_for": {
-    "right": "1: 170 · 2: 130 · 3: 160",
-    "mistake": "Writes 70 for 1: forgets the 10 tens from the exchange."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "What is the missing part in problem 3?",
-   "look_for": {
-    "right": "1: 170 · 2: 130 · 3: 160",
-    "mistake": "Writes 60 for 3: forgets the 10 tens from the exchange."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 345 = 100 + ___ + 5?",
-   "look_for": {
-    "right": "1: 240 · 2: True. Both make 454.",
-    "mistake": "Writes 140 for 1: exchanges only 1 hundred, not 2."
-   }
-  },
-  {
-   "n": 17,
-   "say": "The parts must add up to the whole.",
-   "ask": "What is the missing part?",
-   "look_for": {
-    "right": "140",
-    "mistake": "Writes 40: 100 + 40 + 3 is only 143, not 243."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Add the values of the hundreds, tens and ones.",
-   "ask": "What is the number?",
-   "look_for": {
-    "right": "257",
-    "mistake": "Writes 1157: writes 1 hundred, 15 tens and 7 ones side by side."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Exchange 1 ten for 10 ones.",
-   "ask": "What is 427 = 400 + 10 + ___?",
-   "look_for": {
-    "right": "17",
-    "mistake": "Writes 7: does not exchange; 400 + 10 + 7 is only 417."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Each ten is worth 10, so count the tens in 10s.",
-   "ask": "What is 25 tens worth?",
-   "look_for": {
-    "right": "250",
-    "mistake": "Circles 25: reads 25 tens as 25 ones."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Think about what 18 ones and 18 tens are worth.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No · 180 = 18 tens",
-    "mistake": "Circles Yes: mixes up 18 ones and 18 tens."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Exchange a hundred or a ten, and check the parts make 352.",
-   "ask": "What is one new way to split 352?",
-   "look_for": {
-    "right": "For example 200 + 150 + 2 · 300 + 40 + 12",
-    "mistake": "Writes 200 + 50 + 2: takes away a hundred but adds no tens."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we split a 3-digit number in more than one way.", "ask": "How many tens are in 1 hundred?", "look_for": {"right": "10 tens", "mistake": "Says 100: mixes up 10 tens with 100 ones."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "How many sides does the shape have?", "look_for": {"right": "1: 14 · 2: 6 sides · 3: 27 dirhams · 4: 35", "mistake": "Says 7: counts the first side again at the end."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 75 − 40?", "look_for": {"right": "1: 14 · 2: 6 sides · 3: 27 dirhams · 4: 35", "mistake": "Writing 71: taking 4 ones."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many tens are in 1 hundred?", "look_for": {"right": "5: 10 · 6: 30 · 7: 10 ones", "mistake": "Writes 100 for 5: mixes up 10 tens with 100 ones."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is the 3 in 234 worth?", "look_for": {"right": "5: 10 · 6: 30 · 7: 10 ones", "mistake": "Says 3 for 6: gives the digit, not what the 3 is worth."}},
+  {"n": 6, "say": "Exchange 1 hundred for 10 tens; the whole stays the same.", "ask": "What is 234 as 100 + ___ + 4?", "look_for": {"right": "130", "mistake": "Writes 30: forgets the 10 tens from the exchanged hundred."}},
+  {"n": 7, "say": "I exchange 1 hundred for 10 tens, so 3 tens become 13 tens.", "ask": "What is 234 = 100 + ___ + 4?", "look_for": {"right": "234 = 100 + 130 + 4", "mistake": "Writes 100 + 30 + 4: takes away a hundred but adds no tens."}},
+  {"n": 8, "say": "I exchange 1 ten for 10 ones, so 6 ones become 16 ones.", "ask": "What is the missing part?", "look_for": {"right": "16 · 226 = 200 + 10 + 16", "mistake": "Writes 6: forgets the 10 ones from the exchanged ten."}},
+  {"n": 9, "say": "18 tens is 10 tens and 8 tens: 100 + 80.", "ask": "What is 18 tens worth?", "look_for": {"right": "180", "mistake": "Circles 18: reads 18 tens as 18 ones."}},
+  {"n": 10, "say": "Exchange 1 hundred for 10 tens.", "ask": "What is 461 = 300 + ___ + 1?", "look_for": {"right": "160", "mistake": "Writes 60: does not exchange; 300 + 60 + 1 is only 361."}},
+  {"n": 11, "say": "The parts must add up to the whole.", "ask": "What is the missing part?", "look_for": {"right": "150", "mistake": "Writes 50: 200 + 50 + 2 is only 252, not 352."}},
+  {"n": 12, "say": "Add the values of the hundreds, tens and ones.", "ask": "What is the number?", "look_for": {"right": "223", "mistake": "Writing 1123: writing the counts side by side."}},
+  {"n": 13, "say": "Add each one to check if it makes 315.", "ask": "Which two make 315?", "look_for": {"right": "300 + 10 + 5 and 200 + 110 + 5", "mistake": "Circles 200 + 10 + 5: does not add to check (it makes 215)."}},
+  {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "What is the missing part in 274 = 100 + ___ + 4?", "look_for": {"right": "170", "mistake": "Writes 70: forgets the 10 tens from the exchange."}},
+  {"n": 15, "say": "Exchange 1 hundred for 10 tens.", "ask": "What is 538 = 400 + ___ + 8?", "look_for": {"right": "130", "mistake": "Writes 30: forgets the 10 tens from the exchange."}},
+  {"n": 16, "say": "Exchange 1 hundred for 10 tens.", "ask": "What is 365 = 200 + ___ + 5?", "look_for": {"right": "160", "mistake": "Writes 60: forgets the 10 tens from the exchange."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "What is the missing part in problem 3?", "look_for": {"right": "1: 170 · 2: 130 · 3: 160", "mistake": "Writes 60 for 3: forgets the 10 tens from the exchange."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 345 = 100 + ___ + 5?", "look_for": {"right": "1: 240 · 2: True. Both make 454.", "mistake": "Writes 140 for 1: exchanges only 1 hundred, not 2."}},
+  {"n": 19, "say": "The parts must add up to the whole.", "ask": "What is the missing part?", "look_for": {"right": "140", "mistake": "Writes 40: 100 + 40 + 3 is only 143, not 243."}},
+  {"n": 20, "say": "Add the values of the hundreds, tens and ones.", "ask": "What is the number?", "look_for": {"right": "257", "mistake": "Writes 1157: writes 1 hundred, 15 tens and 7 ones side by side."}},
+  {"n": 21, "say": "Exchange 1 ten for 10 ones.", "ask": "What is 427 = 400 + 10 + ___?", "look_for": {"right": "17", "mistake": "Writes 7: does not exchange; 400 + 10 + 7 is only 417."}},
+  {"n": 22, "say": "Each ten is worth 10, so count the tens in 10s.", "ask": "What is 25 tens worth?", "look_for": {"right": "250", "mistake": "Circles 25: reads 25 tens as 25 ones."}},
+  {"n": 23, "say": "Think about what 18 ones and 18 tens are worth.", "ask": "Is Tiny right?", "look_for": {"right": "No · 180 = 18 tens", "mistake": "Circles Yes: mixes up 18 ones and 18 tens."}},
+  {"n": 24, "say": "Exchange a hundred or a ten, and check the parts make 352.", "ask": "What is one new way to split 352?", "look_for": {"right": "For example 200 + 150 + 2 · 300 + 40 + 12", "mistake": "Writes 200 + 50 + 2: takes away a hundred but adds no tens."}}
+ ]}

@@ -1,194 +1,27 @@
-{
- "slug": "g2-what-is-perimeter",
+{"slug": "g2-what-is-perimeter",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we find the perimeter by adding all the sides.",
-   "ask": "What is perimeter?",
-   "look_for": {
-    "right": "The total length all the way around the edge.",
-    "mistake": "Counts the squares inside the shape."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 5 + 5 + 5 + 5?",
-   "look_for": {
-    "right": "1: 20 · 2: 60 · 3: odd · 4: 42 cm",
-    "mistake": "Writes 25 for box 1: counts 5 fives."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "Is 47 odd or even?",
-   "look_for": {
-    "right": "1: 20 · 2: 60 · 3: odd · 4: 42 cm",
-    "mistake": "Writes 78 cm for box 4: takes away 4 ones."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is 6 + 6?",
-   "look_for": {
-    "right": "A: 12 · B: 4 sides · C: 5 sides",
-    "mistake": "Writes 8 for B: counts the corners and sides."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "How many sides does a pentagon have?",
-   "look_for": {
-    "right": "A: 12 · B: 4 sides · C: 5 sides",
-    "mistake": "Writes 6 for C: counts the first side again at the end."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Perimeter is the length around a closed shape, so trace and add.",
-   "ask": "What is the perimeter of this rectangle?",
-   "look_for": {
-    "right": "12 cm: 4 + 2 + 4 + 2 = 12.",
-    "mistake": "Writes 6 cm: adds only 2 sides, 4 + 2."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Trace each edge and look for a gap.",
-   "ask": "Which shape has a perimeter?",
-   "look_for": {
-    "right": "B. It is closed.",
-    "mistake": "Circles A: misses the gap."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Go all the way around: 4 sides of 2 cm.",
-   "ask": "What is the perimeter?",
-   "look_for": {
-    "right": "8 cm",
-    "mistake": "Writes 4 cm: adds only 2 sides."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Count only the sides on the edge.",
-   "ask": "What is the perimeter?",
-   "look_for": {
-    "right": "10 cm (3 + 2 + 3 + 2)",
-    "mistake": "Writes 6: counts the squares inside."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Trace all the way around: 4 sides.",
-   "ask": "What is the perimeter?",
-   "look_for": {
-    "right": "16 cm",
-    "mistake": "Writes 8 cm: adds only 5 + 3."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Count the sides on the thick line.",
-   "ask": "What is the perimeter?",
-   "look_for": {
-    "right": "10 cm",
-    "mistake": "Writes 4: counts the squares."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Circle every closed shape.",
-   "ask": "Which shapes have a perimeter?",
-   "look_for": {
-    "right": "A and C (they are closed)",
-    "mistake": "Circles D too: misses the gap in the triangle."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is the perimeter in problem 1?",
-   "look_for": {
-    "right": "1: 12 cm · 2: 12 cm · 3: 20 m",
-    "mistake": "Writes 6 cm for problem 1: adds 2 sides."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "How far does Sara walk in problem 3?",
-   "look_for": {
-    "right": "1: 12 cm · 2: 12 cm · 3: 20 m",
-    "mistake": "Writes 10 m for problem 3: adds 6 + 4 only."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is the perimeter?",
-   "look_for": {
-    "right": "16 cm (4 + 4 + 4 + 4)",
-    "mistake": "Writes 8 cm: adds 2 sides."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Count the edge, not the squares.",
-   "ask": "What is the perimeter?",
-   "look_for": {
-    "right": "8 cm",
-    "mistake": "Writes 4: counts the squares."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Look for a gap in each shape.",
-   "ask": "Which shape is closed?",
-   "look_for": {
-    "right": "B",
-    "mistake": "Circles A: misses the gap."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Count the sides on the edge.",
-   "ask": "What is the perimeter?",
-   "look_for": {
-    "right": "12 cm (4 + 2 + 4 + 2)",
-    "mistake": "Writes 8: counts the squares."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Let's check Max: count the edge of the shape.",
-   "ask": "Is Max right?",
-   "look_for": {
-    "right": "No. Count the edge: 10 cm.",
-    "mistake": "Agrees with Max: counts the 6 squares."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Make 8 cm on the edge, not 8 squares.",
-   "ask": "What shape has a perimeter of 8 cm?",
-   "look_for": {
-    "right": "A 2 by 2 square: 2 + 2 + 2 + 2 = 8 cm.",
-    "mistake": "Draws 8 squares: makes the area 8."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Think about tracing all the way around an open shape.",
-   "ask": "Why does an open shape have no perimeter?",
-   "look_for": {
-    "right": "gap. around.",
-    "mistake": "Says it is too small: does not see the gap in the edge."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we find the perimeter by adding all the sides.", "ask": "What is perimeter?", "look_for": {"right": "The total length all the way around the edge.", "mistake": "Counts the squares inside the shape."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 5 + 5 + 5 + 5?", "look_for": {"right": "1: 20 · 2: 60 · 3: odd · 4: 42 cm", "mistake": "Writes 25 for box 1: counts 5 fives."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Is 47 odd or even?", "look_for": {"right": "1: 20 · 2: 60 · 3: odd · 4: 42 cm", "mistake": "Writes 78 cm for box 4: takes away 4 ones."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 6 + 6?", "look_for": {"right": "5: 12 · 6: 4 sides · 7: 5 sides", "mistake": "Writes 8 for 6: counts the corners and sides."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "How many sides does a pentagon have?", "look_for": {"right": "5: 12 · 6: 4 sides · 7: 5 sides", "mistake": "Writes 6 for 7: counts the first side again at the end."}},
+  {"n": 6, "say": "Perimeter is the length around a closed shape, so trace and add.", "ask": "What is the perimeter of this rectangle?", "look_for": {"right": "12 cm: 4 + 2 + 4 + 2 = 12.", "mistake": "Writes 6 cm: adds only 2 sides, 4 + 2."}},
+  {"n": 7, "say": "Trace each edge and look for a gap.", "ask": "Which shape has a perimeter?", "look_for": {"right": "B. It is closed.", "mistake": "Circles A: misses the gap."}},
+  {"n": 8, "say": "Go all the way around: 4 sides of 2 cm.", "ask": "What is the perimeter?", "look_for": {"right": "8 cm", "mistake": "Writes 4 cm: adds only 2 sides."}},
+  {"n": 9, "say": "Count only the sides on the edge.", "ask": "What is the perimeter?", "look_for": {"right": "10 cm (3 + 2 + 3 + 2)", "mistake": "Writes 6: counts the squares inside."}},
+  {"n": 10, "say": "Trace all the way around: 4 sides.", "ask": "What is the perimeter?", "look_for": {"right": "16 cm", "mistake": "Writes 8 cm: adds only 5 + 3."}},
+  {"n": 11, "say": "Count the sides on the thick line.", "ask": "What is the perimeter?", "look_for": {"right": "10 cm", "mistake": "Writes 4: counts the squares."}},
+  {"n": 12, "say": "Circle every closed shape.", "ask": "Which shapes have a perimeter?", "look_for": {"right": "A and C (they are closed)", "mistake": "Circles D too: misses the gap in the triangle."}},
+  {"n": 13, "say": "Perimeter is the distance all the way around.", "ask": "What is the perimeter?", "look_for": {"right": "12 cm", "mistake": "Writes 6 cm: adds only 2 sides."}},
+  {"n": 14, "say": "Add all 3 sides.", "ask": "What is 4 + 3 + 5?", "look_for": {"right": "12 cm (4 + 3 + 5)", "mistake": "Writes 7 cm: adds only 2 sides."}},
+  {"n": 15, "say": "A rectangle has 2 long sides and 2 short sides.", "ask": "How far does Sara walk?", "look_for": {"right": "6 + 4 + 6 + 4 = 20 m", "mistake": "Writes 10 m: adds 6 + 4 only."}},
+  {"n": 16, "say": "Let's check your You Do answers.", "ask": "How far does Sara walk in problem 3?", "look_for": {"right": "1: 12 cm · 2: 12 cm · 3: 20 m", "mistake": "Writes 10 m for problem 3: adds 6 + 4 only."}},
+  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "What is the perimeter?", "look_for": {"right": "16 cm (4 + 4 + 4 + 4)", "mistake": "Writes 8 cm: adds 2 sides."}},
+  {"n": 18, "say": "Count the edge, not the squares.", "ask": "What is the perimeter?", "look_for": {"right": "8 cm", "mistake": "Writes 4: counts the squares."}},
+  {"n": 19, "say": "Look for a gap in each shape.", "ask": "Which shape is closed?", "look_for": {"right": "B", "mistake": "Circles A: misses the gap."}},
+  {"n": 20, "say": "Count the sides on the edge.", "ask": "What is the perimeter?", "look_for": {"right": "12 cm (4 + 2 + 4 + 2)", "mistake": "Writes 8: counts the squares."}},
+  {"n": 21, "say": "Let's check Max: count the edge of the shape.", "ask": "Is Max right?", "look_for": {"right": "No. Count the edge: 10 cm.", "mistake": "Agrees with Max: counts the 6 squares."}},
+  {"n": 22, "say": "Make 8 cm on the edge, not 8 squares.", "ask": "What shape has a perimeter of 8 cm?", "look_for": {"right": "A 2 by 2 square: 2 + 2 + 2 + 2 = 8 cm.", "mistake": "Draws 8 squares: makes the area 8."}},
+  {"n": 23, "say": "Think about tracing all the way around an open shape.", "ask": "Why does an open shape have no perimeter?", "look_for": {"right": "gap. around.", "mistake": "Says it is too small: does not see the gap in the edge."}},
+  {"n": 24, "say": "Circle every closed shape.", "ask": "Which shapes have a perimeter?", "look_for": {"right": "A and C (they are closed)", "mistake": "Circles D too: misses the gap in the shape."}}
+ ]}

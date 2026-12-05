@@ -1,167 +1,27 @@
-{
- "slug": "g2-compare-units-inches-feet-yards-and-centimetres",
+{"slug": "g2-compare-units-inches-feet-yards-and-centimetres",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we measure one object in two units and compare the numbers.",
-   "ask": "Which unit gives the bigger number, inches or centimeters?",
-   "look_for": {
-    "right": "Centimeters, because they are smaller units.",
-    "mistake": "Thinking the object changed length."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "How many sides does a hexagon have?",
-   "look_for": {
-    "right": "1: 6 sides · 2: 20 · 3: 346 · 4: 73",
-    "mistake": "Says 7 sides: counts the first side twice."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What is 46 + 27?",
-   "look_for": {
-    "right": "1: 6 sides · 2: 20 · 3: 346 · 4: 73",
-    "mistake": "Writing 63: forgetting the exchange."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How long is the crayon?",
-   "look_for": {
-    "right": "A: 4 cm · B: 5 inches · C: 1 foot",
-    "mistake": "Counting the marks from 1 and writing 5."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "Is 12 inches 1 foot or 1 yard?",
-   "look_for": {
-    "right": "A: 4 cm · B: 5 inches · C: 1 foot",
-    "mistake": "Circles yard for C: does not know 12 inches make 1 foot."
-   }
-  },
-  {
-   "n": 6,
-   "say": "A small unit gives a big number; a big unit gives a small number.",
-   "ask": "How long is the pencil in inches and in centimeters?",
-   "look_for": {
-    "right": "4 inches and about 10 cm. Centimeters give the bigger number.",
-    "mistake": "Thinks the pencil is longer in cm because 10 is more than 4."
-   }
-  },
-  {
-   "n": 7,
-   "say": "I measure the same ribbon with small cubes, then big cubes.",
-   "ask": "How many small cubes long is the ribbon?",
-   "look_for": {
-    "right": "8 small cubes · 4 big cubes",
-    "mistake": "Saying the ribbon with 8 cubes is longer."
-   }
-  },
-  {
-   "n": 8,
-   "say": "I measure the pencil with the inch side, then the cm side.",
-   "ask": "How long is the pencil in inches?",
-   "look_for": {
-    "right": "4 inches · about 10 cm",
-    "mistake": "Reading the cm number on the inch ruler."
-   }
-  },
-  {
-   "n": 9,
-   "say": "A centimeter is the smallest and a yard is the longest.",
-   "ask": "Which unit is the shortest?",
-   "look_for": {
-    "right": "centimeter, inch, foot, yard",
-    "mistake": "Putting inch before centimeter."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Line up the cubes with no gaps.",
-   "ask": "How many big cubes long is the straw?",
-   "look_for": {
-    "right": "10 small cubes · 5 big cubes",
-    "mistake": "Says 6 big cubes: counts one big cube twice."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Measure from 0 on each side of the ruler.",
-   "ask": "How long is the marker in centimeters?",
-   "look_for": {
-    "right": "6 inches · about 15 cm",
-    "mistake": "Writing 16 cm: the next number."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Lay foot rulers along a yardstick and count them.",
-   "ask": "How many feet are in 1 yard?",
-   "look_for": {
-    "right": "3",
-    "mistake": "Writes 12: mixes up inches in a foot with feet in a yard."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Think about which unit is smaller, an inch or a centimeter.",
-   "ask": "Is Sara's number bigger or smaller?",
-   "look_for": {
-    "right": "bigger (centimeters are smaller units, so there are more of them)",
-    "mistake": "Circles smaller: thinks a smaller unit gives a smaller number."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "How long is the eraser in inches?",
-   "look_for": {
-    "right": "1: 2 inches · about 5 cm · 2: 6 small cubes · 3 big cubes · 3: 12 · 4: 3 inches · about 8 cm · 5: 24 · 6: 1 foot",
-    "mistake": "Writing 3 inches: reading the next mark."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "How long is Mariam's ribbon in feet?",
-   "look_for": {
-    "right": "1: 2 inches · about 5 cm · 2: 6 small cubes · 3 big cubes · 3: 12 · 4: 3 inches · about 8 cm · 5: 24 · 6: 1 foot",
-    "mistake": "Writing 3 small cubes and 6 big cubes."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "Which unit gives the bigger number?",
-   "look_for": {
-    "right": "1: 5 inches · about 13 cm · 2: centimeters",
-    "mistake": "Circles inches for 2: thinks the bigger unit gives the bigger number."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Think about how many feet fit in 1 yard.",
-   "ask": "Is the number in feet bigger or smaller?",
-   "look_for": {
-    "right": "bigger (2 yards = 6 feet)",
-    "mistake": "Circles smaller: thinks a smaller unit gives a smaller number."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Change 1 yard into feet, then compare.",
-   "ask": "Which length is longer?",
-   "look_for": {
-    "right": "the same (3 feet = 1 yard)",
-    "mistake": "Circling 3 feet because 3 is bigger than 1."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we measure one object in two units and compare the numbers.", "ask": "Which unit gives the bigger number, inches or centimeters?", "look_for": {"right": "Centimeters, because they are smaller units.", "mistake": "Thinking the object changed length."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "How many sides does a hexagon have?", "look_for": {"right": "1: 6 sides · 2: 20 · 3: 346 · 4: 73", "mistake": "Says 7 sides: counts the first side twice."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 46 + 27?", "look_for": {"right": "1: 6 sides · 2: 20 · 3: 346 · 4: 73", "mistake": "Writing 63: forgetting the exchange."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How long is the crayon?", "look_for": {"right": "5: 4 cm · 6: 5 inches · 7: 1 foot", "mistake": "Counting the marks from 1 and writing 5."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "Is 12 inches 1 foot or 1 yard?", "look_for": {"right": "5: 4 cm · 6: 5 inches · 7: 1 foot", "mistake": "Circles yard for 7: does not know 12 inches make 1 foot."}},
+  {"n": 6, "say": "A small unit gives a big number; a big unit gives a small number.", "ask": "How long is the pencil in inches and in centimeters?", "look_for": {"right": "4 inches and about 10 cm. Centimeters give the bigger number.", "mistake": "Thinks the pencil is longer in cm because 10 is more than 4."}},
+  {"n": 7, "say": "I measure the same ribbon with small cubes, then big cubes.", "ask": "How many small cubes long is the ribbon?", "look_for": {"right": "8 small cubes · 4 big cubes", "mistake": "Saying the ribbon with 8 cubes is longer."}},
+  {"n": 8, "say": "I measure the pencil with the inch side, then the cm side.", "ask": "How long is the pencil in inches?", "look_for": {"right": "4 inches · about 10 cm", "mistake": "Reading the cm number on the inch ruler."}},
+  {"n": 9, "say": "A centimeter is the smallest and a yard is the longest.", "ask": "Which unit is the shortest?", "look_for": {"right": "centimeter, inch, foot, yard", "mistake": "Putting inch before centimeter."}},
+  {"n": 10, "say": "Line up the cubes with no gaps.", "ask": "How many big cubes long is the straw?", "look_for": {"right": "10 small cubes · 5 big cubes", "mistake": "Says 6 big cubes: counts one big cube twice."}},
+  {"n": 11, "say": "Measure from 0 on each side of the ruler.", "ask": "How long is the marker in centimeters?", "look_for": {"right": "6 inches · about 15 cm", "mistake": "Writing 16 cm: the next number."}},
+  {"n": 12, "say": "Lay foot rulers along a yardstick and count them.", "ask": "How many feet are in 1 yard?", "look_for": {"right": "3", "mistake": "Writes 12: mixes up inches in a foot with feet in a yard."}},
+  {"n": 13, "say": "Think about which unit is smaller, an inch or a centimeter.", "ask": "Is Sara's number bigger or smaller?", "look_for": {"right": "bigger (centimeters are smaller units, so there are more of them)", "mistake": "Circles smaller: thinks a smaller unit gives a smaller number."}},
+  {"n": 14, "say": "Start at 0 on each ruler.", "ask": "How long is the eraser in inches?", "look_for": {"right": "2 inches · about 5 cm", "mistake": "Writing 3 inches: reading the next mark."}},
+  {"n": 15, "say": "Count the cubes along the crayon.", "ask": "How many small cubes long is the crayon?", "look_for": {"right": "6 small cubes · 3 big cubes", "mistake": "Writes 3 small cubes and 6 big cubes: mixes them up."}},
+  {"n": 16, "say": "Start at 0 on each ruler.", "ask": "How long is the glue stick in inches?", "look_for": {"right": "3 inches · about 8 cm", "mistake": "Writes 8 inches: reads the cm ruler for inches."}},
+  {"n": 17, "say": "12 inches make 1 foot.", "ask": "How long is Mariam's ribbon in feet?", "look_for": {"right": "1 foot", "mistake": "Writes 12 feet: keeps the number but changes the unit."}},
+  {"n": 18, "say": "Let's check your You Do answers.", "ask": "How long is Mariam's ribbon in feet?", "look_for": {"right": "1: 2 inches · about 5 cm · 2: 6 small cubes · 3 big cubes · 3: 3 inches · about 8 cm · 4: 1 foot", "mistake": "2: writes 3 small cubes and 6 big cubes."}},
+  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "How long is the brush in inches?", "look_for": {"right": "5 inches · about 13 cm", "mistake": "Writes 13 inches: reads the cm ruler for inches."}},
+  {"n": 20, "say": "A ruler is 1 foot long.", "ask": "How many inches make 1 foot?", "look_for": {"right": "12", "mistake": "Writes 10: thinks 1 foot is 10 inches."}},
+  {"n": 21, "say": "Each foot is 12 inches.", "ask": "How many inches are 2 feet?", "look_for": {"right": "24", "mistake": "Writes 12: counts only 1 foot."}},
+  {"n": 22, "say": "Think about how many feet fit in 1 yard.", "ask": "Is the number in feet bigger or smaller?", "look_for": {"right": "bigger (2 yards = 6 feet)", "mistake": "Circles smaller: thinks a smaller unit gives a smaller number."}},
+  {"n": 23, "say": "Change 1 yard into feet, then compare.", "ask": "Which length is longer?", "look_for": {"right": "the same (3 feet = 1 yard)", "mistake": "Circling 3 feet because 3 is bigger than 1."}},
+  {"n": 24, "say": "Smaller units give a bigger number.", "ask": "Which unit gives the bigger number?", "look_for": {"right": "centimeters", "mistake": "Circles inches: thinks the bigger unit gives the bigger number."}}
+ ]}

@@ -1,230 +1,30 @@
-{
- "slug": "g2-add-2-digit-and-3-digit-numbers",
+{"slug": "g2-add-2-digit-and-3-digit-numbers",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we line up the digits and add 2-digit and 3-digit numbers.",
-   "ask": "Where do the ones go?",
-   "look_for": {
-    "right": "The ones go under the ones.",
-    "mistake": "Lining up the digits from the left."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 5 × 4?",
-   "look_for": {
-    "right": "1: 90 · 2: 20 · 3: > · 4: 9",
-    "mistake": "Writing 9 for 5 × 4: adding."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "Which is greater, 476 or 467?",
-   "look_for": {
-    "right": "1: 90 · 2: 20 · 3: > · 4: 9",
-    "mistake": "Looking at the ones first in 476 and 467."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is the value of the 5 in 252?",
-   "look_for": {
-    "right": "A: 50 (5 tens) · B: 65 · C: 419",
-    "mistake": "Writing 5 for the value of the 5 in 252."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is 45 + 20?",
-   "look_for": {
-    "right": "A: 50 (5 tens) · B: 65 · C: 419",
-    "mistake": "Writing 47: adding 2 ones, not 2 tens."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Line up the digits: ones under ones, tens under tens.",
-   "ask": "Which column does the 2 in 23 go in?",
-   "look_for": {
-    "right": "The tens column.",
-    "mistake": "Putting the 2-digit number under the hundreds and tens."
-   }
-  },
-  {
-   "n": 7,
-   "say": "I put 23 under the tens and ones, then add ones, tens, hundreds.",
-   "ask": "What is 252 + 23?",
-   "look_for": {
-    "right": "275",
-    "mistake": "Writing 23 under the 2 and 5."
-   }
-  },
-  {
-   "n": 8,
-   "say": "5 + 7 = 12 ones, so I write 2 and exchange 10 ones.",
-   "ask": "How much do Sara and Ali save altogether?",
-   "look_for": {
-    "right": "QR 192",
-    "mistake": "Writing QR 1812: writing 12 in full."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Tiny says 341 + 52 = 861, so let's check Tiny's columns.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No. 341 + 52 = 393",
-    "mistake": "Says yes: lines up 52 under the 3 and 4."
-   }
-  },
-  {
-   "n": 10,
-   "say": "8 + 6 = 14 ones, so exchange 10 ones for 1 ten.",
-   "ask": "What is 328 + 36?",
-   "look_for": {
-    "right": "364",
-    "mistake": "Writing 3514: writing 14 in full."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Add the ones, then the tens, and count the exchanges.",
-   "ask": "What is 754 + 66?",
-   "look_for": {
-    "right": "820 (2 exchanges)",
-    "mistake": "Writes 720: forgets to exchange the 12 tens."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Add the tens first, then the ones.",
-   "ask": "What is 234 + 57?",
-   "look_for": {
-    "right": "291",
-    "mistake": "Jumping +5 instead of +50."
-   }
-  },
-  {
-   "n": 13,
-   "say": "8 + 2 = 10 ones, so we exchange.",
-   "ask": "How many dates does the shop have now?",
-   "look_for": {
-    "right": "210 dates",
-    "mistake": "Writing 200: forgetting the exchanged ten."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is 436 + 85?",
-   "look_for": {
-    "right": "1: 2 + 5 = 7 · 7 + 4 = 11 · 5 + 1 = 6 · 617 · 2: 521 (2 exchanges) · 3: 241 + 83 = 324 or 241 + 85 = 326 (either is correct)",
-    "mistake": "Writing 511: not adding the exchanged ten."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "How many exchanges in 436 + 85?",
-   "look_for": {
-    "right": "1: 2 + 5 = 7 · 7 + 4 = 11 · 5 + 1 = 6 · 617 · 2: 521 (2 exchanges) · 3: 241 + 83 = 324 or 241 + 85 = 326 (either is correct)",
-    "mistake": "Says 1 exchange: misses the exchange in the tens."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 156 + 63?",
-   "look_for": {
-    "right": "219",
-    "mistake": "Writing 1119: writing 11 tens in full."
-   }
-  },
-  {
-   "n": 17,
-   "say": "7 + 8 = 15 ones, so exchange 10 ones for 1 ten.",
-   "ask": "What is 147 + 38?",
-   "look_for": {
-    "right": "185",
-    "mistake": "Writing 175: not adding the exchanged ten."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Line up 72 under the tens and ones.",
-   "ask": "What is 845 + 72?",
-   "look_for": {
-    "right": "917",
-    "mistake": "Writing 1565: 72 under the 8 and 4."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Add the ones, then the tens, then the hundreds.",
-   "ask": "How much do the bike and helmet cost altogether?",
-   "look_for": {
-    "right": "QR 807",
-    "mistake": "Writes QR 707: forgets to exchange the 10 tens."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Remember the exchanged ten when you find the digits.",
-   "ask": "What are the missing digits?",
-   "look_for": {
-    "right": "357 + 49 = 406 (7 and 4)",
-    "mistake": "Writing 5 in the tens: forgetting the exchange."
-   }
-  },
-  {
-   "n": 21,
-   "say": "The 8 in 84 is worth 80.",
-   "ask": "Which column does the 8 go in?",
-   "look_for": {
-    "right": "tens (value 80) · 391",
-    "mistake": "Putting the 8 in the hundreds column."
-   }
-  },
-  {
-   "n": 22,
-   "say": "8 + 2 = 10 ones, so we exchange.",
-   "ask": "How many dates does the shop have now?",
-   "look_for": {
-    "right": "210 dates",
-    "mistake": "Writing 200: forgetting the exchanged ten."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Add the tens first, then the ones.",
-   "ask": "What is 234 + 57?",
-   "look_for": {
-    "right": "291",
-    "mistake": "Jumping +5 instead of +50."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Add the ones, then the tens, and count the exchanges.",
-   "ask": "What is 754 + 66?",
-   "look_for": {
-    "right": "820 (2 exchanges)",
-    "mistake": "Writing 82 with no 0 ones."
-   }
-  },
-  {
-   "n": 25,
-   "say": "6 + 9 = 15 ones, so exchange 10 ones for 1 ten.",
-   "ask": "How many beads does Mona have now?",
-   "look_for": {
-    "right": "355 beads",
-    "mistake": "Writing 345: not adding the exchanged ten."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we line up the digits and add 2-digit and 3-digit numbers.", "ask": "Where do the ones go?", "look_for": {"right": "The ones go under the ones.", "mistake": "Lining up the digits from the left."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 5 × 4?", "look_for": {"right": "1: 90 · 2: 20 · 3: > · 4: 9", "mistake": "Writing 9 for 5 × 4: adding."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Which is greater, 476 or 467?", "look_for": {"right": "1: 90 · 2: 20 · 3: > · 4: 9", "mistake": "Looking at the ones first in 476 and 467."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is the value of the 5 in 252?", "look_for": {"right": "5: 50 (5 tens) · 6: 65 · 7: 419", "mistake": "Writing 5 for the value of the 5 in 252."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 45 + 20?", "look_for": {"right": "5: 50 (5 tens) · 6: 65 · 7: 419", "mistake": "Writing 47: adding 2 ones, not 2 tens."}},
+  {"n": 6, "say": "Line up the digits: ones under ones, tens under tens.", "ask": "Which column does the 2 in 23 go in?", "look_for": {"right": "The tens column.", "mistake": "Putting the 2-digit number under the hundreds and tens."}},
+  {"n": 7, "say": "I put 23 under the tens and ones, then add ones, tens, hundreds.", "ask": "What is 252 + 23?", "look_for": {"right": "275", "mistake": "Writing 23 under the 2 and 5."}},
+  {"n": 8, "say": "5 + 7 = 12 ones, so I write 2 and exchange 10 ones.", "ask": "How much do Sara and Ali save altogether?", "look_for": {"right": "QR 192", "mistake": "Writing QR 1812: writing 12 in full."}},
+  {"n": 9, "say": "Tiny says 341 + 52 = 861, so let's check Tiny's columns.", "ask": "Is Tiny right?", "look_for": {"right": "No. 341 + 52 = 393", "mistake": "Says yes: lines up 52 under the 3 and 4."}},
+  {"n": 10, "say": "8 + 6 = 14 ones, so exchange 10 ones for 1 ten.", "ask": "What is 328 + 36?", "look_for": {"right": "364", "mistake": "Writing 3514: writing 14 in full."}},
+  {"n": 11, "say": "Add the ones, then the tens, and count the exchanges.", "ask": "What is 754 + 66?", "look_for": {"right": "820 (2 exchanges)", "mistake": "Writes 720: forgets to exchange the 12 tens."}},
+  {"n": 12, "say": "Add the tens first, then the ones.", "ask": "What is 234 + 57?", "look_for": {"right": "291", "mistake": "Jumping +5 instead of +50."}},
+  {"n": 13, "say": "8 + 2 = 10 ones, so we exchange.", "ask": "How many dates does the shop have now?", "look_for": {"right": "210 dates", "mistake": "Writing 200: forgetting the exchanged ten."}},
+  {"n": 14, "say": "Add the ones, then the tens, then the hundreds.", "ask": "What is 572 + 45?", "look_for": {"right": "2 + 5 = 7 · 7 + 4 = 11 · 5 + 1 = 6 · 617", "mistake": "Writes 517: forgets to add the exchanged ten."}},
+  {"n": 15, "say": "Add the columns and count each exchange.", "ask": "What is 436 + 85?", "look_for": {"right": "521 (2 exchanges)", "mistake": "Writing 511: not adding the exchanged ten."}},
+  {"n": 16, "say": "Pick two cards so the tens make a new hundred.", "ask": "Which 2-digit number needs exactly 1 exchange?", "look_for": {"right": "241 + 83 = 324 or 241 + 85 = 326 (either is correct)", "mistake": "Picks 35: 241 + 35 = 276 has no exchange."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "How many exchanges in 436 + 85?", "look_for": {"right": "1: 2 + 5 = 7 · 7 + 4 = 11 · 5 + 1 = 6 · 617 · 2: 521 (2 exchanges) · 3: 241 + 83 = 324 or 241 + 85 = 326 (either is correct)", "mistake": "Says 1 exchange: misses the exchange in the tens."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 156 + 63?", "look_for": {"right": "9 ones · 11 tens: exchange · 219", "mistake": "Writing 1119: writing 11 tens in full."}},
+  {"n": 19, "say": "7 + 8 = 15 ones, so exchange 10 ones for 1 ten.", "ask": "What is 147 + 38?", "look_for": {"right": "15 ones: exchange · 185", "mistake": "Writing 175: not adding the exchanged ten."}},
+  {"n": 20, "say": "Line up 72 under the tens and ones.", "ask": "What is 845 + 72?", "look_for": {"right": "917", "mistake": "Writing 1565: 72 under the 8 and 4."}},
+  {"n": 21, "say": "Add the ones, then the tens, then the hundreds.", "ask": "How much do the bike and helmet cost altogether?", "look_for": {"right": "QR 807", "mistake": "Writes QR 707: forgets to exchange the 10 tens."}},
+  {"n": 22, "say": "6 + 9 = 15 ones, so exchange 10 ones for 1 ten.", "ask": "How many beads does Mona have now?", "look_for": {"right": "355 beads", "mistake": "Writing 345: not adding the exchanged ten."}},
+  {"n": 23, "say": "Remember the exchanged ten when you find the digits.", "ask": "What are the missing digits?", "look_for": {"right": "357 + 49 = 406 (7 and 4)", "mistake": "Writing 5 in the tens: forgetting the exchange."}},
+  {"n": 24, "say": "The 8 in 84 is worth 80.", "ask": "Which column does the 8 go in?", "look_for": {"right": "tens (value 80) · 391", "mistake": "Putting the 8 in the hundreds column."}},
+  {"n": 25, "say": "8 + 2 = 10 ones, so we exchange.", "ask": "How many dates does the shop have now?", "look_for": {"right": "8 + 2 = 10 · 6 + 4 + 1 = 11 · 1 + 1 = 2 · 210 dates", "mistake": "Writing 200: forgetting the exchanged ten."}},
+  {"n": 26, "say": "Add the tens first, then the ones.", "ask": "What is 234 + 57?", "look_for": {"right": "234 + 50 = 284 · 284 + 7 = 291", "mistake": "Jumping +5 instead of +50."}},
+  {"n": 27, "say": "Add the ones, then the tens, and count the exchanges.", "ask": "What is 754 + 66?", "look_for": {"right": "820 (2 exchanges)", "mistake": "Writing 82 with no 0 ones."}}
+ ]}

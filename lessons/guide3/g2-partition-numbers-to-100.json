@@ -1,230 +1,30 @@
-{
- "slug": "g2-partition-numbers-to-100",
+{"slug": "g2-partition-numbers-to-100",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we partition a number to 100 in more than one way.",
-   "ask": "What is 53 split into tens and ones?",
-   "look_for": {
-    "right": "50 + 3",
-    "mistake": "Writing 5 and 3 instead of 50 and 3."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 15 − 7?",
-   "look_for": {
-    "right": "1: 70 · 2: 8 · 3: 25 dh · 4: 60",
-    "mistake": "Writing 22: adding."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What comes next: 30, 40, 50?",
-   "look_for": {
-    "right": "1: 70 · 2: 8 · 3: 25 dh · 4: 60",
-    "mistake": "Writes 51 for box 4: counts on in 1s, not 10s."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How many tens are in 47?",
-   "look_for": {
-    "right": "A: 4 tens · B: 15 · C: 60",
-    "mistake": "Says 7 tens: reads the ones digit, not the tens digit."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What are 6 tens worth?",
-   "look_for": {
-    "right": "A: 4 tens · B: 15 · C: 60",
-    "mistake": "Writes 6 for C: counts the rods, not their value."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Let's split 53 into tens and ones.",
-   "ask": "What is the 5 in 53 worth?",
-   "look_for": {
-    "right": "50",
-    "mistake": "Says 5: reads the digit, not its value."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Let's count the rods and the cubes.",
-   "ask": "What is 32 split into tens and ones?",
-   "look_for": {
-    "right": "30 and 2; 32 = 30 + 2",
-    "mistake": "Writes 3 and 2: gives the digits, not 30 and 2."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Let's break 1 ten into 10 ones and count again.",
-   "ask": "What is 53 = 40 + what?",
-   "look_for": {
-    "right": "13",
-    "mistake": "Writing 3: the old ones."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Let's count the tens, then the ones.",
-   "ask": "What is 57 = 50 + what?",
-   "look_for": {
-    "right": "7 (57 = 50 + 7)",
-    "mistake": "Writes 5: copies the tens digit, not the 7 ones."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Let's count the tens, then the ones.",
-   "ask": "What are the two parts?",
-   "look_for": {
-    "right": "60 and 5",
-    "mistake": "Writes 6 and 5: gives the digits, not 60 and 5."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Let's split 78 into tens and ones.",
-   "ask": "What is the missing tens part?",
-   "look_for": {
-    "right": "70; 8",
-    "mistake": "Writes 7: gives the tens digit, not 70."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Break 1 ten into 10 ones, then count the cubes.",
-   "ask": "What is 34 = 20 + what?",
-   "look_for": {
-    "right": "14",
-    "mistake": "Writes 4: forgets the 10 ones from the broken ten."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Let's add 4 + 3 and check.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No. 43 = 40 + 3. The 4 is worth 40.",
-    "mistake": "Circles Yes: reads the digits 4 and 3, not 40 and 3."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What are the parts in problem 1?",
-   "look_for": {
-    "right": "1: 40 and 6 · 2: 70 and 2 · 3: 30 and 9",
-    "mistake": "Writes 4 and 6 for 1: gives the digits, not 40 and 6."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "What are the parts in problem 3?",
-   "look_for": {
-    "right": "1: 40 and 6 · 2: 70 and 2 · 3: 30 and 9",
-    "mistake": "Writes 3 and 9 for 3: gives the digits, not 30 and 9."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 67 = 50 + what?",
-   "look_for": {
-    "right": "1: 6 tens 7 ones; 60 + 7 · 2: 17",
-    "mistake": "Writes 7: keeps the old ones, but 50 + 7 is 57."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Let's look at the tens and the ones in 91.",
-   "ask": "What is 91 = 90 + what?",
-   "look_for": {
-    "right": "1",
-    "mistake": "Writes 9: copies the tens digit, not the 1 one left."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Let's put the tens and the ones together.",
-   "ask": "What is 70 + 4?",
-   "look_for": {
-    "right": "74",
-    "mistake": "Writes 11: adds 7 + 4 as ones."
-   }
-  },
-  {
-   "n": 19,
-   "say": "58 is 5 tens and 8 ones.",
-   "ask": "Which is the same as 58?",
-   "look_for": {
-    "right": "b) 50 + 8",
-    "mistake": "Circles a) 5 + 8: reads the digits, not 50 and 8."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Break 1 ten into 10 ones to start.",
-   "ask": "What is 62 = 50 + what?",
-   "look_for": {
-    "right": "12; 30",
-    "mistake": "Writes 2: keeps the old ones, but 50 + 2 is 52."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Each time the tens part goes down 10, the ones go up 10.",
-   "ask": "What is 45 = 30 + what?",
-   "look_for": {
-    "right": "5; 15; 25",
-    "mistake": "Writes 5 every time: copies the ones digit and does not regroup."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Let's add 4 + 3 and check.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No. 43 = 40 + 3. The 4 is worth 40.",
-    "mistake": "Circles Yes: reads the digits 4 and 3, not 40 and 3."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Break 1 ten into 10 ones, then count the cubes.",
-   "ask": "What is 34 = 20 + what?",
-   "look_for": {
-    "right": "14",
-    "mistake": "Writes 4: forgets the 10 ones from the broken ten."
-   }
-  },
-  {
-   "n": 24,
-   "say": "16 ones is 1 ten and 6 ones.",
-   "ask": "What do 1 ten and 16 ones make?",
-   "look_for": {
-    "right": "1 ten and 16 ones make 26: 16 ones is 1 ten and 6 ones",
-    "mistake": "Says 17: counts the ten as 1 one."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Add the two parts and check they make 45.",
-   "ask": "Is 45 = 20 + 15 true?",
-   "look_for": {
-    "right": "True; False (35); True",
-    "mistake": "Circles True for 45 = 20 + 15: sees the 5s match and does not add."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we partition a number to 100 in more than one way.", "ask": "What is 53 split into tens and ones?", "look_for": {"right": "50 + 3", "mistake": "Writing 5 and 3 instead of 50 and 3."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 15 − 7?", "look_for": {"right": "1: 70 · 2: 8 · 3: 25 dh · 4: 60", "mistake": "Writing 22: adding."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What comes next: 30, 40, 50?", "look_for": {"right": "1: 70 · 2: 8 · 3: 25 dh · 4: 60", "mistake": "Writes 51 for box 4: counts on in 1s, not 10s."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many tens are in 47?", "look_for": {"right": "5: 4 tens · 6: 15 · 7: 60", "mistake": "Says 7 tens: reads the ones digit, not the tens digit."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What are 6 tens worth?", "look_for": {"right": "5: 4 tens · 6: 15 · 7: 60", "mistake": "Writes 6 for 7: counts the rods, not their value."}},
+  {"n": 6, "say": "Let's split 53 into tens and ones.", "ask": "What is the 5 in 53 worth?", "look_for": {"right": "50", "mistake": "Says 5: reads the digit, not its value."}},
+  {"n": 7, "say": "Let's count the rods and the cubes.", "ask": "What is 32 split into tens and ones?", "look_for": {"right": "30 and 2; 32 = 30 + 2", "mistake": "Writes 3 and 2: gives the digits, not 30 and 2."}},
+  {"n": 8, "say": "Let's break 1 ten into 10 ones and count again.", "ask": "What is 53 = 40 + what?", "look_for": {"right": "13", "mistake": "Writing 3: the old ones."}},
+  {"n": 9, "say": "Let's count the tens, then the ones.", "ask": "What is 57 = 50 + what?", "look_for": {"right": "7 (57 = 50 + 7)", "mistake": "Writes 5: copies the tens digit, not the 7 ones."}},
+  {"n": 10, "say": "Let's count the tens, then the ones.", "ask": "What are the two parts?", "look_for": {"right": "60 and 5", "mistake": "Writes 6 and 5: gives the digits, not 60 and 5."}},
+  {"n": 11, "say": "Let's split 78 into tens and ones.", "ask": "What is the missing tens part?", "look_for": {"right": "70; 8", "mistake": "Writes 7: gives the tens digit, not 70."}},
+  {"n": 12, "say": "Break 1 ten into 10 ones, then count the cubes.", "ask": "What is 34 = 20 + what?", "look_for": {"right": "14", "mistake": "Writes 4: forgets the 10 ones from the broken ten."}},
+  {"n": 13, "say": "Let's add 4 + 3 and check.", "ask": "Is Tiny right?", "look_for": {"right": "No. 43 = 40 + 3. The 4 is worth 40.", "mistake": "Circles Yes: reads the digits 4 and 3, not 40 and 3."}},
+  {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "What are the parts of 46?", "look_for": {"right": "40 and 6", "mistake": "Writes 4 and 6: gives the digits, not 40 and 6."}},
+  {"n": 15, "say": "72 is 7 tens and 2 ones.", "ask": "What are the parts of 72?", "look_for": {"right": "70 and 2", "mistake": "Writes 7 and 2: gives the digits, not 70 and 2."}},
+  {"n": 16, "say": "Find the tens and the ones in 39.", "ask": "What are the parts of 39?", "look_for": {"right": "30 and 9", "mistake": "Writes 3 and 9: gives the digits, not 30 and 9."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "What are the parts in problem 3?", "look_for": {"right": "1: 40 and 6 · 2: 70 and 2 · 3: 30 and 9", "mistake": "Writes 3 and 9 for 3: gives the digits, not 30 and 9."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 67 = 50 + what?", "look_for": {"right": "1: 6 tens 7 ones; 60 + 7 · 2: 17", "mistake": "Writes 7: keeps the old ones, but 50 + 7 is 57."}},
+  {"n": 19, "say": "Let's look at the tens and the ones in 91.", "ask": "What is 91 = 90 + what?", "look_for": {"right": "1", "mistake": "Writes 9: copies the tens digit, not the 1 one left."}},
+  {"n": 20, "say": "Let's put the tens and the ones together.", "ask": "What is 70 + 4?", "look_for": {"right": "74", "mistake": "Writes 11: adds 7 + 4 as ones."}},
+  {"n": 21, "say": "58 is 5 tens and 8 ones.", "ask": "Which is the same as 58?", "look_for": {"right": "b) 50 + 8", "mistake": "Circles a) 5 + 8: reads the digits, not 50 and 8."}},
+  {"n": 22, "say": "Break 1 ten into 10 ones to start.", "ask": "What is 62 = 50 + what?", "look_for": {"right": "12; 30", "mistake": "Writes 2: keeps the old ones, but 50 + 2 is 52."}},
+  {"n": 23, "say": "Each time the tens part goes down 10, the ones go up 10.", "ask": "What is 45 = 30 + what?", "look_for": {"right": "5; 15; 25", "mistake": "Writes 5 every time: copies the ones digit and does not regroup."}},
+  {"n": 24, "say": "Let's add 4 + 3 and check.", "ask": "Is Tiny right?", "look_for": {"right": "No. 43 = 40 + 3. The 4 is worth 40.", "mistake": "Circles Yes: reads the digits 4 and 3, not 40 and 3."}},
+  {"n": 25, "say": "Break 1 ten into 10 ones, then count the cubes.", "ask": "What is 34 = 20 + what?", "look_for": {"right": "14", "mistake": "Writes 4: forgets the 10 ones from the broken ten."}},
+  {"n": 26, "say": "16 ones is 1 ten and 6 ones.", "ask": "What do 1 ten and 16 ones make?", "look_for": {"right": "1 ten and 16 ones make 26: 16 ones is 1 ten and 6 ones", "mistake": "Says 17: counts the ten as 1 one."}},
+  {"n": 27, "say": "Add the two parts and check they make 45.", "ask": "Is 45 = 20 + 15 true?", "look_for": {"right": "True; False (35); True", "mistake": "Circles True for 45 = 20 + 15: sees the 5s match and does not add."}}
+ ]}

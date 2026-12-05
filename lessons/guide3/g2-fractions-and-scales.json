@@ -1,194 +1,26 @@
-{
- "slug": "g2-fractions-and-scales",
+{"slug": "g2-fractions-and-scales",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we read a scale as a fraction of 1.",
-   "ask": "What do we count to find the denominator?",
-   "look_for": {
-    "right": "The equal parts from 0 to 1.",
-    "mistake": "Counting the lines, not the parts."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 5 × 4?",
-   "look_for": {
-    "right": "1: 20 · 2: 20 · 3: 1/4 · 4: 45",
-    "mistake": "Writing 9 for 5 × 4: adding."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What fraction is shaded?",
-   "look_for": {
-    "right": "1: 20 · 2: 20 · 3: 1/4 · 4: 45",
-    "mistake": "Writing 1 over 3: counting the white parts."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How many equal parts are there?",
-   "look_for": {
-    "right": "A: 4 · B: 2/3 · C: 3",
-    "mistake": "Writing 3: counting the lines."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What number is the arrow pointing to?",
-   "look_for": {
-    "right": "A: 4 · B: 2/3 · C: 3",
-    "mistake": "Says 4 for C: counts the 0 mark as 1."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Count the equal parts, then count the parts to the arrow.",
-   "ask": "What is the top number of a fraction called?",
-   "look_for": {
-    "right": "The numerator.",
-    "mistake": "Counting the lines, not the parts."
-   }
-  },
-  {
-   "n": 7,
-   "say": "I count 4 equal parts, and the arrow is at the third.",
-   "ask": "What fraction is the arrow pointing to?",
-   "look_for": {
-    "right": "3/4",
-    "mistake": "Writes 3/5: counts the 5 marks, not the 4 parts."
-   }
-  },
-  {
-   "n": 8,
-   "say": "The meter is split into 2 equal parts.",
-   "ask": "How long is the ribbon?",
-   "look_for": {
-    "right": "1/2",
-    "mistake": "Writes 1/3: counts the 3 marks, not the 2 parts."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Count the equal parts from 0 to 1.",
-   "ask": "What fraction is the arrow pointing to?",
-   "look_for": {
-    "right": "1/3",
-    "mistake": "Writes 1/4: counts the 4 marks, not the 3 parts."
-   }
-  },
-  {
-   "n": 10,
-   "say": "The jug is split into 4 equal parts.",
-   "ask": "How much water is in the jug?",
-   "look_for": {
-    "right": "3/4",
-    "mistake": "Writes 3 liters: counts the parts but forgets the whole is 1 liter."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Count the parts from 0, not from 1 kg.",
-   "ask": "How heavy is the bag?",
-   "look_for": {
-    "right": "1/4",
-    "mistake": "Writes 3/4: counts back from 1 kg, not on from 0."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Count on one quarter each mark.",
-   "ask": "What are the missing fractions?",
-   "look_for": {
-    "right": "1/4, 2/4, 3/4",
-    "mistake": "Writes 1/3, 2/3, 3/3: counts the 3 boxes, not the 4 parts."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What fraction is the arrow pointing to in problem 1?",
-   "look_for": {
-    "right": "1: 1/2 · 2: 3/4 · 3: False. Both have 1/2 liter. Choose liter.",
-    "mistake": "Writes 2/1: swaps the numerator and the denominator."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "Which jug has more water?",
-   "look_for": {
-    "right": "1: 1/2 · 2: 3/4 · 3: False. Both have 1/2 liter. Choose liter.",
-    "mistake": "Agreeing because jug A is taller."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "How heavy is the bag?",
-   "look_for": {
-    "right": "3/4",
-    "mistake": "Writes 3 kg: counts the parts but forgets the whole is 1 kg."
-   }
-  },
-  {
-   "n": 16,
-   "say": "The meter is split into 4 equal parts.",
-   "ask": "How long is the ribbon?",
-   "look_for": {
-    "right": "1/4",
-    "mistake": "Writes 1/5: counts the 5 marks, not the 4 parts."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Count the full parts from the bottom.",
-   "ask": "How much water is in the jug?",
-   "look_for": {
-    "right": "2/3",
-    "mistake": "Writing 1 third: the empty part."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Count the parts from 0 to the arrow.",
-   "ask": "Where is the arrow?",
-   "look_for": {
-    "right": "b) 2/3",
-    "mistake": "Circles 1/3: counts the part after the arrow."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Count the equal parts, then find 1 quarter.",
-   "ask": "Where does the arrow go?",
-   "look_for": {
-    "right": "An arrow at the first mark after 0.",
-    "mistake": "Puts the arrow at the 4th mark: thinks quarter means 4."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Read each bag as a fraction, then compare.",
-   "ask": "Which bag is the heaviest?",
-   "look_for": {
-    "right": "b) B (3/4 kg)",
-    "mistake": "Circles C: does not read each needle; C is only 2/4 kg."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Read each jug as a fraction of 1 liter.",
-   "ask": "Which jug has more water?",
-   "look_for": {
-    "right": "the same (both 1/2 liter)",
-    "mistake": "Circling the taller jug."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we read a scale as a fraction of 1.", "ask": "What do we count to find the denominator?", "look_for": {"right": "The equal parts from 0 to 1.", "mistake": "Counting the lines, not the parts."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 5 × 4?", "look_for": {"right": "1: 20 · 2: 20 · 3: 1/4 · 4: 45", "mistake": "Writing 9 for 5 × 4: adding."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What fraction is shaded?", "look_for": {"right": "1: 20 · 2: 20 · 3: 1/4 · 4: 45", "mistake": "Writing 1 over 3: counting the white parts."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many equal parts are there?", "look_for": {"right": "5: 4 · 6: 2/3 · 7: 3", "mistake": "Writing 3: counting the lines."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What number is the arrow pointing to?", "look_for": {"right": "5: 4 · 6: 2/3 · 7: 3", "mistake": "Says 4 for 7: counts the 0 mark as 1."}},
+  {"n": 6, "say": "Count the equal parts, then count the parts to the arrow.", "ask": "What is the top number of a fraction called?", "look_for": {"right": "The numerator.", "mistake": "Counting the lines, not the parts."}},
+  {"n": 7, "say": "I count 4 equal parts, and the arrow is at the third.", "ask": "What fraction is the arrow pointing to?", "look_for": {"right": "3/4", "mistake": "Writes 3/5: counts the 5 marks, not the 4 parts."}},
+  {"n": 8, "say": "The meter is split into 2 equal parts.", "ask": "How long is the ribbon?", "look_for": {"right": "1/2", "mistake": "Writes 1/3: counts the 3 marks, not the 2 parts."}},
+  {"n": 9, "say": "Count the equal parts from 0 to 1.", "ask": "What fraction is the arrow pointing to?", "look_for": {"right": "1/3", "mistake": "Writes 1/4: counts the 4 marks, not the 3 parts."}},
+  {"n": 10, "say": "The jug is split into 4 equal parts.", "ask": "How much water is in the jug?", "look_for": {"right": "3/4", "mistake": "Writes 3 liters: counts the parts but forgets the whole is 1 liter."}},
+  {"n": 11, "say": "Count the parts from 0, not from 1 kg.", "ask": "How heavy is the bag?", "look_for": {"right": "1/4", "mistake": "Writes 3/4: counts back from 1 kg, not on from 0."}},
+  {"n": 12, "say": "Count on one quarter each mark.", "ask": "What are the missing fractions?", "look_for": {"right": "1/4, 2/4, 3/4", "mistake": "Writes 1/3, 2/3, 3/3: counts the 3 boxes, not the 4 parts."}},
+  {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "What fraction is the arrow pointing to?", "look_for": {"right": "1/2", "mistake": "Writes 2/1: swaps the numerator and the denominator."}},
+  {"n": 14, "say": "Count the equal parts from 0 to 1 kg.", "ask": "How heavy is the box?", "look_for": {"right": "3/4", "mistake": "Writes 3 kg: counts the parts but forgets the whole is 1 kg."}},
+  {"n": 15, "say": "Read each jug as a fraction of 1 liter.", "ask": "Is Tiny right that jug A has more water?", "look_for": {"right": "False. Both have 1/2 liter.", "mistake": "Circles True: jug A looks taller, so thinks it has more."}},
+  {"n": 16, "say": "Let's check your You Do answers.", "ask": "Which jug has more water?", "look_for": {"right": "1: 1/2 · 2: 3/4 · 3: False. Both have 1/2 liter.", "mistake": "Agreeing because jug A is taller."}},
+  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "How heavy is the bag?", "look_for": {"right": "3/4", "mistake": "Writes 3 kg: counts the parts but forgets the whole is 1 kg."}},
+  {"n": 18, "say": "The meter is split into 4 equal parts.", "ask": "How long is the ribbon?", "look_for": {"right": "1/4", "mistake": "Writes 1/5: counts the 5 marks, not the 4 parts."}},
+  {"n": 19, "say": "Count the full parts from the bottom.", "ask": "How much water is in the jug?", "look_for": {"right": "2/3", "mistake": "Writing 1 third: the empty part."}},
+  {"n": 20, "say": "Count the parts from 0 to the arrow.", "ask": "Where is the arrow?", "look_for": {"right": "b) 2/3", "mistake": "Circles 1/3: counts the part after the arrow."}},
+  {"n": 21, "say": "Count the equal parts, then find 1 quarter.", "ask": "Where does the arrow go?", "look_for": {"right": "An arrow at the first mark after 0.", "mistake": "Puts the arrow at the 4th mark: thinks quarter means 4."}},
+  {"n": 22, "say": "Read each bag as a fraction, then compare.", "ask": "Which bag is the heaviest?", "look_for": {"right": "b) B (3/4 kg)", "mistake": "Circles C: does not read each needle; C is only 2/4 kg."}},
+  {"n": 23, "say": "Read each jug as a fraction of 1 liter.", "ask": "Which jug has more water?", "look_for": {"right": "the same (both 1/2 liter)", "mistake": "Circling the taller jug."}}
+ ]}

@@ -1,212 +1,29 @@
-{
- "slug": "g2-multiples-of-2",
+{"slug": "g2-multiples-of-2",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we find multiples of 2 and tell if a number is even.",
-   "ask": "Which ones digits do multiples of 2 have?",
-   "look_for": {
-    "right": "0, 2, 4, 6 or 8.",
-    "mistake": "Looking at the tens digit, not the ones digit."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 60 + what = 100?",
-   "look_for": {
-    "right": "1: 15 · 2: 30 and 70 · 3: 40 · 4: 60 dirhams",
-    "mistake": "Writes 4 for box 3: counts 4 tens but writes 4, not 40."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "Which are multiples of 10: 30, 45 or 70?",
-   "look_for": {
-    "right": "1: 15 · 2: 30 and 70 · 3: 40 · 4: 60 dirhams",
-    "mistake": "Circles 45: thinks any number with a 5 or 0 is a multiple of 10."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What comes next: 24, 26, 28?",
-   "look_for": {
-    "right": "A: 6 · B: 30 · C: 4",
-    "mistake": "Writing 29: adding 1."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "How many groups of 2 are there?",
-   "look_for": {
-    "right": "A: 6 · B: 30 · C: 4",
-    "mistake": "Answering 8: the total."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Multiples of 2 are even and end in 0, 2, 4, 6 or 8.",
-   "ask": "Is 38 a multiple of 2?",
-   "look_for": {
-    "right": "Yes, it ends in 8.",
-    "mistake": "Says no: looks at the 3 in the tens, not the 8."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Count in 2s: each jump is 2.",
-   "ask": "What comes after 10?",
-   "look_for": {
-    "right": "12, 14, 16, 18, 20",
-    "mistake": "Writing 11: counting in 1s."
-   }
-  },
-  {
-   "n": 8,
-   "say": "I put the counters in groups of 2 and count the groups.",
-   "ask": "How many groups of 2 are in 16?",
-   "look_for": {
-    "right": "8 groups of 2. 8 × 2 = 16. 16 is a multiple of 2",
-    "mistake": "Answering 16 for the number of groups."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Look only at the ones digit: it is 4.",
-   "ask": "Is 194 a multiple of 2?",
-   "look_for": {
-    "right": "The ones digit is 4. Yes, 194 is a multiple of 2",
-    "mistake": "Says no: looks at the 9, not the ones digit 4."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Count on in 2s, then back in 2s.",
-   "ask": "What comes after 102 when we count back in 2s?",
-   "look_for": {
-    "right": "74, 76, 78, 80 · 104, 102, 100",
-    "mistake": "Writes 101: counts back in 1s, not 2s."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Shade every number we land on when we count in 2s.",
-   "ask": "What do the shaded numbers end in?",
-   "look_for": {
-    "right": "2, 4, 6 … 30. They end in 0, 2, 4, 6 or 8",
-    "mistake": "Shades 1, 3, 5: starts counting in 2s from 1, not 0."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Count on 2 and back 2.",
-   "ask": "What is the next multiple of 2?",
-   "look_for": {
-    "right": "200 · 196",
-    "mistake": "Writing 199: adding 1."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Look only at the ones digit.",
-   "ask": "Is 261 even or odd?",
-   "look_for": {
-    "right": "Even: 52, 772, 200 · Odd: 9, 39, 261",
-    "mistake": "Sorting 261 as even because of the 2."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What comes after 6 when counting in 2s?",
-   "look_for": {
-    "right": "1: 8, 10, 14, 16 · 2: 14, 10, 8, 4 · 3: 38, 102, 636 · 4: 8 · 16 · Yes, both answers are even",
-    "mistake": "1: writes 7 after 6: counts in 1s, not 2s."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "Is odd + odd a multiple of 2?",
-   "look_for": {
-    "right": "1: 8, 10, 14, 16 · 2: 14, 10, 8, 4 · 3: 38, 102, 636 · 4: 8 · 16 · Yes, both answers are even",
-    "mistake": "4: says no: thinks odd + odd is odd, without trying 3 + 5."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is the next multiple of 2 after 30?",
-   "look_for": {
-    "right": "32 · 28",
-    "mistake": "Writes 31 and 29: counts in 1s, not 2s."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Count on 2 and back 2.",
-   "ask": "What is the next multiple of 2?",
-   "look_for": {
-    "right": "200 · 196",
-    "mistake": "Writing 199: adding 1."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Look only at the ones digit.",
-   "ask": "Is 261 even or odd?",
-   "look_for": {
-    "right": "Even: 52, 772, 200 · Odd: 9, 39, 261",
-    "mistake": "Sorting 261 as even because of the 2."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Count the groups, then the total.",
-   "ask": "How many groups of 2 are there?",
-   "look_for": {
-    "right": "6 × 2 = 12",
-    "mistake": "Writing 6 as the total."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Pick even numbers, not 80 or 100.",
-   "ask": "What are three multiples of 2 between 80 and 100?",
-   "look_for": {
-    "right": "Any three even numbers from 82 to 98, e.g. 82, 84, 86",
-    "mistake": "Writing 80 or 100, or an odd number."
-   }
-  },
-  {
-   "n": 21,
-   "say": "2 × 6 is 1 more 2 than 2 × 5.",
-   "ask": "What is 2 × 6?",
-   "look_for": {
-    "right": "2 × 6 = 10 + 2 = 12 · 2 × 15 = 20 + 10 = 30",
-    "mistake": "Writes 11 for 2 × 6: adds 1 to 10, not one more 2."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Check each fact, then look at the ones digit of 19.",
-   "ask": "Is 2 × 9 = 19 true?",
-   "look_for": {
-    "right": "True · False (2 × 9 = 18) · 19 is odd, so it is not a multiple of 2",
-    "mistake": "Circling True for 2 × 9 = 19."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Look at the ones digit of 354.",
-   "ask": "Is 354 a multiple of 2?",
-   "look_for": {
-    "right": "Yes. The ones digit is 4, so it is even",
-    "mistake": "Says no: looks at the 3 or 5, not the ones digit."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we find multiples of 2 and tell if a number is even.", "ask": "Which ones digits do multiples of 2 have?", "look_for": {"right": "0, 2, 4, 6 or 8.", "mistake": "Looking at the tens digit, not the ones digit."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 60 + what = 100?", "look_for": {"right": "1: 15 · 2: 30 and 70 · 3: 40 · 4: 60 dirhams", "mistake": "Writes 4 for box 3: counts 4 tens but writes 4, not 40."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Which are multiples of 10: 30, 45 or 70?", "look_for": {"right": "1: 15 · 2: 30 and 70 · 3: 40 · 4: 60 dirhams", "mistake": "Circles 45: thinks any number with a 5 or 0 is a multiple of 10."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What comes next: 24, 26, 28?", "look_for": {"right": "5: 6 · 6: 30 · 7: 4", "mistake": "Writing 29: adding 1."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "How many groups of 2 are there?", "look_for": {"right": "5: 6 · 6: 30 · 7: 4", "mistake": "Answering 8: the total."}},
+  {"n": 6, "say": "Multiples of 2 are even and end in 0, 2, 4, 6 or 8.", "ask": "Is 38 a multiple of 2?", "look_for": {"right": "Yes, it ends in 8.", "mistake": "Says no: looks at the 3 in the tens, not the 8."}},
+  {"n": 7, "say": "Count in 2s: each jump is 2.", "ask": "What comes after 10?", "look_for": {"right": "12, 14, 16, 18, 20", "mistake": "Writing 11: counting in 1s."}},
+  {"n": 8, "say": "I put the counters in groups of 2 and count the groups.", "ask": "How many groups of 2 are in 16?", "look_for": {"right": "8 groups of 2. 8 × 2 = 16. 16 is a multiple of 2", "mistake": "Answering 16 for the number of groups."}},
+  {"n": 9, "say": "Look only at the ones digit: it is 4.", "ask": "Is 194 a multiple of 2?", "look_for": {"right": "The ones digit is 4. Yes, 194 is a multiple of 2", "mistake": "Says no: looks at the 9, not the ones digit 4."}},
+  {"n": 10, "say": "Count on in 2s, then back in 2s.", "ask": "What comes after 102 when we count back in 2s?", "look_for": {"right": "74, 76, 78, 80 · 104, 102, 100", "mistake": "Writes 101: counts back in 1s, not 2s."}},
+  {"n": 11, "say": "Shade every number we land on when we count in 2s.", "ask": "What do the shaded numbers end in?", "look_for": {"right": "2, 4, 6 … 30. They end in 0, 2, 4, 6 or 8", "mistake": "Shades 1, 3, 5: starts counting in 2s from 1, not 0."}},
+  {"n": 12, "say": "Count on 2 and back 2.", "ask": "What is the next multiple of 2?", "look_for": {"right": "200 · 196", "mistake": "Writing 199: adding 1."}},
+  {"n": 13, "say": "Look only at the ones digit.", "ask": "Is 261 even or odd?", "look_for": {"right": "Even: 52, 772, 200 · Odd: 9, 39, 261", "mistake": "Sorting 261 as even because of the 2."}},
+  {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "What comes after 6 when counting in 2s?", "look_for": {"right": "8, 10, 14, 16", "mistake": "Writes 7 after 6: counts in 1s, not 2s."}},
+  {"n": 15, "say": "Count back in 2s: each jump takes away 2.", "ask": "What are the missing numbers when counting back?", "look_for": {"right": "14, 10, 8, 4", "mistake": "Counts back in 1s, not 2s."}},
+  {"n": 16, "say": "A multiple of 2 has an even ones digit.", "ask": "Which numbers are multiples of 2?", "look_for": {"right": "38, 102, 636", "mistake": "Circles an odd number: looks at the first digit, not the ones."}},
+  {"n": 17, "say": "Add the two odd numbers, then check the ones digit.", "ask": "Is Ron correct?", "look_for": {"right": "8 · 16 · Yes, both answers are even", "mistake": "Says No: thinks odd + odd is odd, without trying 3 + 5."}},
+  {"n": 18, "say": "Let's check your You Do answers.", "ask": "Is odd + odd a multiple of 2?", "look_for": {"right": "1: 8, 10, 14, 16 · 2: 14, 10, 8, 4 · 3: 38, 102, 636 · 4: 8 · 16 · Yes, both answers are even", "mistake": "4: says no: thinks odd + odd is odd, without trying 3 + 5."}},
+  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is the next multiple of 2 after 30?", "look_for": {"right": "32 · 28", "mistake": "Writes 31 and 29: counts in 1s, not 2s."}},
+  {"n": 20, "say": "Count on 2 and back 2.", "ask": "What is the next multiple of 2?", "look_for": {"right": "200 · 196", "mistake": "Writing 199: adding 1."}},
+  {"n": 21, "say": "Look only at the ones digit.", "ask": "Is 261 even or odd?", "look_for": {"right": "Even: 52, 772, 200 · Odd: 9, 39, 261", "mistake": "Sorting 261 as even because of the 2."}},
+  {"n": 22, "say": "Count the groups, then the total.", "ask": "How many groups of 2 are there?", "look_for": {"right": "6 × 2 = 12", "mistake": "Writing 6 as the total."}},
+  {"n": 23, "say": "Pick even numbers, not 80 or 100.", "ask": "What are three multiples of 2 between 80 and 100?", "look_for": {"right": "Any three even numbers from 82 to 98, e.g. 82, 84, 86", "mistake": "Writing 80 or 100, or an odd number."}},
+  {"n": 24, "say": "2 × 6 is 1 more 2 than 2 × 5.", "ask": "What is 2 × 6?", "look_for": {"right": "2 × 6 = 10 + 2 = 12 · 2 × 15 = 20 + 10 = 30", "mistake": "Writes 11 for 2 × 6: adds 1 to 10, not one more 2."}},
+  {"n": 25, "say": "Check each fact, then look at the ones digit of 19.", "ask": "Is 2 × 9 = 19 true?", "look_for": {"right": "True · False (2 × 9 = 18) · 19 is odd, so it is not a multiple of 2", "mistake": "Circling True for 2 × 9 = 19."}},
+  {"n": 26, "say": "Look at the ones digit of 354.", "ask": "Is 354 a multiple of 2?", "look_for": {"right": "Yes. The ones digit is 4, so it is even", "mistake": "Says no: looks at the 3 or 5, not the ones digit."}}
+ ]}

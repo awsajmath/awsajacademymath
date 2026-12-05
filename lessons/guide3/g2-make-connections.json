@@ -1,194 +1,26 @@
-{
- "slug": "g2-make-connections",
+{"slug": "g2-make-connections",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we use a fact we know to find facts with tens and hundreds.",
-   "ask": "If 5 + 3 = 8, what is 50 + 30?",
-   "look_for": {
-    "right": "80",
-    "mistake": "Writing 8 for 50 + 30."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 17 − 9?",
-   "look_for": {
-    "right": "1: 15 · 2: 8 · 3: 2 m (200 cm) · 4: 200",
-    "mistake": "Writing 26 for 17 − 9: adding."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "Which is longer, 2 m or 150 cm?",
-   "look_for": {
-    "right": "1: 15 · 2: 8 · 3: 2 m (200 cm) · 4: 200",
-    "mistake": "Circling 150 cm because 150 is bigger than 2."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is 8 − 3?",
-   "look_for": {
-    "right": "A: 5 · B: 10 tens · C: 20",
-    "mistake": "Writing 11 for 8 − 3: adding."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is the missing number in 120 = 100 + ___?",
-   "look_for": {
-    "right": "A: 5 · B: 10 tens · C: 20",
-    "mistake": "C: writes 2: forgets that the 2 in 120 means 2 tens."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Same digits, bigger unit: 5 tens + 3 tens = 8 tens.",
-   "ask": "What is 5 tens + 3 tens?",
-   "look_for": {
-    "right": "8 tens, which is 80.",
-    "mistake": "Writing 8, not 80."
-   }
-  },
-  {
-   "n": 7,
-   "say": "I use 5 + 3 = 8 for the tens and the hundreds.",
-   "ask": "What is 500 + 300?",
-   "look_for": {
-    "right": "80 (8 tens). 800 (8 hundreds).",
-    "mistake": "Writes 8 for 50 + 30: forgets the answer is 8 tens."
-   }
-  },
-  {
-   "n": 8,
-   "say": "The bar model shows the whole and the two parts.",
-   "ask": "What is 900 − 500?",
-   "look_for": {
-    "right": "900. 400. (Also 400 + 500 = 900 and 900 − 400 = 500.)",
-    "mistake": "Writes 900 − 500 = 1,400: adds instead of taking away."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Use 83 − 5 = 78 to help with the tens.",
-   "ask": "What is 830 − 50?",
-   "look_for": {
-    "right": "780",
-    "mistake": "Writes 825: takes away 5 ones, not 5 tens."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Use 7 + 2 = 9 to help with the tens and hundreds.",
-   "ask": "What is 70 + 20?",
-   "look_for": {
-    "right": "90. 900.",
-    "mistake": "Writing 9, not 90."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Count the tens in each fact before you circle.",
-   "ask": "Is 50 + 60 = 111 true?",
-   "look_for": {
-    "right": "False (5 tens + 6 tens = 11 tens = 110). True. True.",
-    "mistake": "Circles True for 50 + 60 = 111: thinks 11 tens is 111."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Use 35 + 24 = 59 to help you add in columns.",
-   "ask": "What is 350 + 240?",
-   "look_for": {
-    "right": "590",
-    "mistake": "Lining up 240 under the wrong columns."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is 20 + 70?",
-   "look_for": {
-    "right": "1: 90. 900. · 2: 70. 7 tens. · 3: 3 hundreds, 2 tens, 5 ones. The same number (the same value).",
-    "mistake": "Writing 9 or 99 for 20 + 70."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "What is 150 − 80?",
-   "look_for": {
-    "right": "1: 90. 900. · 2: 70. 7 tens. · 3: 3 hundreds, 2 tens, 5 ones. The same number (the same value).",
-    "mistake": "Writing 3, 2, 5 without the values."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 60 + 40?",
-   "look_for": {
-    "right": "100. 1,000.",
-    "mistake": "Writes 1,000 for 60 + 40: mixes it up with 600 + 400."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Use 35 + 24 = 59 to help you add in columns.",
-   "ask": "What is 350 + 240?",
-   "look_for": {
-    "right": "590",
-    "mistake": "Lining up 240 under the wrong columns."
-   }
-  },
-  {
-   "n": 17,
-   "say": "The whole is 70, and the parts are 40 and 30.",
-   "ask": "What is 70 − 40?",
-   "look_for": {
-    "right": "30. 40.",
-    "mistake": "Writing 110: adding."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Add the tens, then say what they are worth.",
-   "ask": "What is 8 tens + 5 tens?",
-   "look_for": {
-    "right": "b) 130 (13 tens)",
-    "mistake": "Circles 13: forgets that 13 tens is worth 130."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Think of the ones fact first, then use hundreds.",
-   "ask": "What is 500 + ___ = 900?",
-   "look_for": {
-    "right": "400. 700.",
-    "mistake": "Writes 1,400 for 500 + ___ = 900: adds 500 and 900."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Count the tens in 60 and in 50.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No. 6 tens + 5 tens = 11 tens = 110.",
-    "mistake": "Circles Yes: writes 11 tens as 1,100."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Use 13 − 6 = 7 to help you.",
-   "ask": "What is 130 − 60?",
-   "look_for": {
-    "right": "70. 7 tens.",
-    "mistake": "Writes 124: takes away 6 ones, not 6 tens."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we use a fact we know to find facts with tens and hundreds.", "ask": "If 5 + 3 = 8, what is 50 + 30?", "look_for": {"right": "80", "mistake": "Writing 8 for 50 + 30."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 17 − 9?", "look_for": {"right": "1: 15 · 2: 8 · 3: 2 m (200 cm) · 4: 200", "mistake": "Writing 26 for 17 − 9: adding."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Which is longer, 2 m or 150 cm?", "look_for": {"right": "1: 15 · 2: 8 · 3: 2 m (200 cm) · 4: 200", "mistake": "Circling 150 cm because 150 is bigger than 2."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 8 − 3?", "look_for": {"right": "5: 5 · 6: 10 tens · 7: 20", "mistake": "Writing 11 for 8 − 3: adding."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is the missing number in 120 = 100 + ___?", "look_for": {"right": "5: 5 · 6: 10 tens · 7: 20", "mistake": "7: writes 2: forgets that the 2 in 120 means 2 tens."}},
+  {"n": 6, "say": "Same digits, bigger unit: 5 tens + 3 tens = 8 tens.", "ask": "What is 5 tens + 3 tens?", "look_for": {"right": "8 tens, which is 80.", "mistake": "Writing 8, not 80."}},
+  {"n": 7, "say": "I use 5 + 3 = 8 for the tens and the hundreds.", "ask": "What is 500 + 300?", "look_for": {"right": "80 (8 tens). 800 (8 hundreds).", "mistake": "Writes 8 for 50 + 30: forgets the answer is 8 tens."}},
+  {"n": 8, "say": "The bar model shows the whole and the two parts.", "ask": "What is 900 − 500?", "look_for": {"right": "900. 400. (Also 400 + 500 = 900 and 900 − 400 = 500.)", "mistake": "Writes 900 − 500 = 1,400: adds instead of taking away."}},
+  {"n": 9, "say": "Use 83 − 5 = 78 to help with the tens.", "ask": "What is 830 − 50?", "look_for": {"right": "780", "mistake": "Writes 825: takes away 5 ones, not 5 tens."}},
+  {"n": 10, "say": "Use 7 + 2 = 9 to help with the tens and hundreds.", "ask": "What is 70 + 20?", "look_for": {"right": "90. 900.", "mistake": "Writing 9, not 90."}},
+  {"n": 11, "say": "Count the tens in each fact before you circle.", "ask": "Is 50 + 60 = 111 true?", "look_for": {"right": "False (5 tens + 6 tens = 11 tens = 110). True. True.", "mistake": "Circles True for 50 + 60 = 111: thinks 11 tens is 111."}},
+  {"n": 12, "say": "Use 35 + 24 = 59 to help you add in columns.", "ask": "What is 350 + 240?", "look_for": {"right": "590", "mistake": "Lining up 240 under the wrong columns."}},
+  {"n": 13, "say": "Use 7 + 2 = 9 to help with the tens and hundreds.", "ask": "What is 70 + 20?", "look_for": {"right": "90. 900.", "mistake": "Writing 9, not 90."}},
+  {"n": 14, "say": "Use 13 − 6 = 7 to help you.", "ask": "What is 130 − 60?", "look_for": {"right": "70. 7 tens.", "mistake": "Writes 124: takes away 6 ones, not 6 tens."}},
+  {"n": 15, "say": "Say the value of each digit in 325.", "ask": "What is the value of the 2 in 325?", "look_for": {"right": "3 hundreds, 2 tens, 5 ones. The same number (the same value).", "mistake": "Writing 3, 2, 5 without the values."}},
+  {"n": 16, "say": "Let's check your You Do answers.", "ask": "What is 150 − 80?", "look_for": {"right": "1: 90. 900. · 2: 70. 7 tens. · 3: 3 hundreds, 2 tens, 5 ones. The same number (the same value).", "mistake": "Writing 3, 2, 5 without the values."}},
+  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "What is 60 + 40?", "look_for": {"right": "100. 1,000.", "mistake": "Writes 1,000 for 60 + 40: mixes it up with 600 + 400."}},
+  {"n": 18, "say": "The whole is 70, and the parts are 40 and 30.", "ask": "What is 70 − 40?", "look_for": {"right": "30. 40.", "mistake": "Writing 110: adding."}},
+  {"n": 19, "say": "Add the tens, then say what they are worth.", "ask": "What is 8 tens + 5 tens?", "look_for": {"right": "b) 130 (13 tens)", "mistake": "Circles 13: forgets that 13 tens is worth 130."}},
+  {"n": 20, "say": "Think of the ones fact first, then use hundreds.", "ask": "What is 500 + ___ = 900?", "look_for": {"right": "400. 700.", "mistake": "Writes 1,400 for 500 + ___ = 900: adds 500 and 900."}},
+  {"n": 21, "say": "Count the tens in 60 and in 50.", "ask": "Is Tiny right?", "look_for": {"right": "No. 6 tens + 5 tens = 11 tens = 110.", "mistake": "Circles Yes: writes 11 tens as 1,100."}},
+  {"n": 22, "say": "Use 13 − 6 = 7 to help you.", "ask": "What is 130 − 60?", "look_for": {"right": "70. 7 tens.", "mistake": "Writes 124: takes away 6 ones, not 6 tens."}},
+  {"n": 23, "say": "Use 35 + 24 = 59 to help you add in columns.", "ask": "What is 350 + 240?", "look_for": {"right": "590", "mistake": "Lining up 240 under the wrong columns."}}
+ ]}

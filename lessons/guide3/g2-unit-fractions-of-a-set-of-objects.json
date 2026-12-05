@@ -39,11 +39,11 @@
   },
   {
    "n": 5,
-   "say": "Let's check A, B and C.",
+   "say": "Let's check 5, 6 and 7.",
    "ask": "How many equal parts is 1 quarter?",
    "look_for": {
     "right": "5: 3 · 6: 4 on each plate · 7: 4",
-    "mistake": "Writes 1 for C: reads the top number."
+    "mistake": "Writes 1 for 7: reads the top number."
    }
   },
   {

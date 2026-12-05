@@ -1,158 +1,27 @@
-{
- "slug": "g2-draw-polygons",
+{"slug": "g2-draw-polygons",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we draw polygons with straight sides on dot paper.",
-   "ask": "What is a polygon?",
-   "look_for": {
-    "right": "A closed shape with straight sides.",
-    "mistake": "Calling a circle a polygon."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What time does the clock show?",
-   "look_for": {
-    "right": "1: 70 · 2: 2:45 · 3: 35 · 4: 20",
-    "mistake": "Writing 3:45: reading the next hour."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What comes after 15 when we count in 5s?",
-   "look_for": {
-    "right": "1: 70 · 2: 2:45 · 3: 35 · 4: 20",
-    "mistake": "Writing 16: counting in 1s."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How many sides does a triangle have?",
-   "look_for": {
-    "right": "A: 3 · B: B (the hexagon) · C: 4",
-    "mistake": "Says 4 for A: counts the first side again at the end."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "How many vertices does a square have?",
-   "look_for": {
-    "right": "A: 3 · B: B (the hexagon) · C: 4",
-    "mistake": "Circles A, the circle: thinks any closed shape is a polygon."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Put each vertex on a dot and join the dots with a ruler.",
-   "ask": "How many sides and vertices does a square have?",
-   "look_for": {
-    "right": "4 sides and 4 vertices.",
-    "mistake": "Leaving a gap so the shape is not closed."
-   }
-  },
-  {
-   "n": 7,
-   "say": "I join the last two vertices with a ruler.",
-   "ask": "Which dots do you join?",
-   "look_for": {
-    "right": "Join the bottom left vertex to the top left vertex: a square with 4 equal sides.",
-    "mistake": "Drawing the side free-hand."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Opposite sides of a rectangle are the same length.",
-   "ask": "How do you finish the rectangle?",
-   "look_for": {
-    "right": "Go down 2 dots from each end and join: 2 long sides and 2 short sides.",
-    "mistake": "Drawing opposite sides that are not equal."
-   }
-  },
-  {
-   "n": 9,
-   "say": "I join all 3 crosses with a ruler.",
-   "ask": "What is the name of the shape?",
-   "look_for": {
-    "right": "triangle",
-    "mistake": "Leaving a gap between two crosses."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Count the squares as you draw each side.",
-   "ask": "How long is the bottom side?",
-   "look_for": {
-    "right": "A bottom side 4 squares long, then a left side 2 squares long.",
-    "mistake": "Drawing the bottom side too short."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Every side of a square is the same length.",
-   "ask": "How long is each side?",
-   "look_for": {
-    "right": "A square 3 squares by 3 squares.",
-    "mistake": "Going 3 along but only 2 down."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Count the sides to name the shape.",
-   "ask": "What is the name of the shape?",
-   "look_for": {
-    "right": "pentagon (5 sides)",
-    "mistake": "Writes hexagon: counts the side where it started twice."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Count the squares along each side.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "False. It makes a rectangle: 2 sides are 4 squares, 2 sides are 2 squares.",
-    "mistake": "Circles True: thinks any shape with 4 square corners is a square."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is the name of the shape in problem 2?",
-   "look_for": {
-    "right": "1: Join the top vertex to the bottom left vertex. · 2: rectangle · 3: Any 3 dots, not in a line, joined with 3 straight sides. · 4: A 2 by 2 square. · 5: Any closed shape with 6 straight sides and 6 vertices. · 6: A and C · 7: Any rectangle with 2 long and 2 short sides (e.g. 4 by 2). · 8: straight (it has a curved side)",
-    "mistake": "Writes square for 2: does not compare the long and short sides."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "Which shapes are polygons?",
-   "look_for": {
-    "right": "1: Join the top vertex to the bottom left vertex. · 2: rectangle · 3: Any 3 dots, not in a line, joined with 3 straight sides. · 4: A 2 by 2 square. · 5: Any closed shape with 6 straight sides and 6 vertices. · 6: A and C · 7: Any rectangle with 2 long and 2 short sides (e.g. 4 by 2). · 8: straight (it has a curved side)",
-    "mistake": "Circles the circle in 6: thinks any closed shape is a polygon."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "How is a rectangle different from a square?",
-   "look_for": {
-    "right": "Any rectangle with 2 long and 2 short sides.",
-    "mistake": "Drawing a square or an open shape."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Count the sides to name the shape.",
-   "ask": "What is the name of the shape?",
-   "look_for": {
-    "right": "hexagon",
-    "mistake": "Writes pentagon: misses one side when counting."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we draw polygons with straight sides on dot paper.", "ask": "What is a polygon?", "look_for": {"right": "A closed shape with straight sides.", "mistake": "Calling a circle a polygon."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What time does the clock show?", "look_for": {"right": "1: 70 · 2: 2:45 · 3: 35 · 4: 20", "mistake": "Writing 3:45: reading the next hour."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What comes after 15 when we count in 5s?", "look_for": {"right": "1: 70 · 2: 2:45 · 3: 35 · 4: 20", "mistake": "Writing 16: counting in 1s."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many sides does a triangle have?", "look_for": {"right": "5: 3 · 6: B (the hexagon) · 7: 4", "mistake": "Says 4 for 5: counts the first side again at the end."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "How many vertices does a square have?", "look_for": {"right": "5: 3 · 6: B (the hexagon) · 7: 4", "mistake": "Circles A, the circle: thinks any closed shape is a polygon."}},
+  {"n": 6, "say": "Put each vertex on a dot and join the dots with a ruler.", "ask": "How many sides and vertices does a square have?", "look_for": {"right": "4 sides and 4 vertices.", "mistake": "Leaving a gap so the shape is not closed."}},
+  {"n": 7, "say": "I join the last two vertices with a ruler.", "ask": "Which dots do you join?", "look_for": {"right": "Join the bottom left vertex to the top left vertex: a square with 4 equal sides.", "mistake": "Drawing the side free-hand."}},
+  {"n": 8, "say": "Opposite sides of a rectangle are the same length.", "ask": "How do you finish the rectangle?", "look_for": {"right": "Go down 2 dots from each end and join: 2 long sides and 2 short sides.", "mistake": "Drawing opposite sides that are not equal."}},
+  {"n": 9, "say": "I join all 3 crosses with a ruler.", "ask": "What is the name of the shape?", "look_for": {"right": "triangle", "mistake": "Leaving a gap between two crosses."}},
+  {"n": 10, "say": "Count the squares as you draw each side.", "ask": "How long is the bottom side?", "look_for": {"right": "A bottom side 4 squares long, then a left side 2 squares long.", "mistake": "Drawing the bottom side too short."}},
+  {"n": 11, "say": "Every side of a square is the same length.", "ask": "How long is each side?", "look_for": {"right": "A square 3 squares by 3 squares.", "mistake": "Going 3 along but only 2 down."}},
+  {"n": 12, "say": "Count the sides to name the shape.", "ask": "What is the name of the shape?", "look_for": {"right": "pentagon (5 sides)", "mistake": "Writes hexagon: counts the side where it started twice."}},
+  {"n": 13, "say": "Count the squares along each side.", "ask": "Is Tiny right?", "look_for": {"right": "False. It makes a rectangle: 2 sides are 4 squares, 2 sides are 2 squares.", "mistake": "Circles True: thinks any shape with 4 square corners is a square."}},
+  {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "Which dots do you join to finish the triangle?", "look_for": {"right": "Join the top vertex to the bottom left vertex.", "mistake": "Leaves a gap: the shape is not closed."}},
+  {"n": 15, "say": "Count the sides and compare long and short.", "ask": "What is the name of this shape?", "look_for": {"right": "rectangle", "mistake": "Writes square: does not compare the long and short sides."}},
+  {"n": 16, "say": "Every side of a square is the same length.", "ask": "How long is each side of the square?", "look_for": {"right": "A 2 by 2 square.", "mistake": "Draws 2 along but 3 down: the sides are not equal."}},
+  {"n": 17, "say": "A rectangle has 2 long sides and 2 short sides.", "ask": "How can a rectangle not be a square?", "look_for": {"right": "Any rectangle with 2 long and 2 short sides (e.g. 4 by 2).", "mistake": "Draws a square: makes all 4 sides the same length."}},
+  {"n": 18, "say": "Let's check your You Do answers.", "ask": "What is the name of the shape in 2?", "look_for": {"right": "1: Join the top vertex to the bottom left vertex. · 2: rectangle · 3: A 2 by 2 square. · 4: Any rectangle with 2 long and 2 short sides (e.g. 4 by 2).", "mistake": "Draws a square for 4: makes all 4 sides the same length."}},
+  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "How is a rectangle different from a square?", "look_for": {"right": "Any rectangle with 2 long and 2 short sides.", "mistake": "Drawing a square or an open shape."}},
+  {"n": 20, "say": "A triangle has 3 straight sides and 3 vertices.", "ask": "How many dots do you join?", "look_for": {"right": "Any 3 dots, not in a line, joined with 3 straight sides.", "mistake": "Picks 3 dots in a line: they make a line, not a triangle."}},
+  {"n": 21, "say": "Put 6 vertices on dots, then join them with a ruler.", "ask": "How many sides does a hexagon have?", "look_for": {"right": "Any closed shape with 6 straight sides and 6 vertices.", "mistake": "Draws 5 sides: stops one side short, or leaves a gap."}},
+  {"n": 22, "say": "A polygon is closed and has only straight sides.", "ask": "Which shapes are polygons?", "look_for": {"right": "A and C", "mistake": "Circles a shape with a curve: thinks any closed shape is a polygon."}},
+  {"n": 23, "say": "A polygon has only straight sides.", "ask": "Why is this shape not a polygon?", "look_for": {"right": "straight (it has a curved side)", "mistake": "Writes closed: but the shape is closed; the curved side is the problem."}},
+  {"n": 24, "say": "Count the sides to name the shape.", "ask": "What is the name of the shape?", "look_for": {"right": "hexagon", "mistake": "Writes pentagon: misses one side when counting."}}
+ ]}

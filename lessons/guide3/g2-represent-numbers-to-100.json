@@ -1,221 +1,29 @@
-{
- "slug": "g2-represent-numbers-to-100",
+{"slug": "g2-represent-numbers-to-100",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we show a number to 100 as tens and ones.",
-   "ask": "What number is 4 tens and 2 ones?",
-   "look_for": {
-    "right": "42",
-    "mistake": "Says 6: counts each ten as 1."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 15 − 5?",
-   "look_for": {
-    "right": "1: 10 · 2: 8 · 3: 10 · 4: 20",
-    "mistake": "Writing 20: adding."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What comes next: 5, 10, 15?",
-   "look_for": {
-    "right": "1: 10 · 2: 8 · 3: 10 · 4: 20",
-    "mistake": "Writes 16 for box 4: counts on in 1s, not 5s."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What comes next: 40, 50, 60?",
-   "look_for": {
-    "right": "A: 70 · B: 1 · C: 14",
-    "mistake": "Writes 61 for A: counts on in 1s, not 10s."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "How many cubes is 1 ten and 4 ones?",
-   "look_for": {
-    "right": "A: 70 · B: 1 · C: 14",
-    "mistake": "Writing 5: counting the rod as 1."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Count the tens first, then count on the ones.",
-   "ask": "How many ones make 1 ten?",
-   "look_for": {
-    "right": "10",
-    "mistake": "Says 1: counts the rod as 1, not 10 ones."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Count the tens: 10, 20, then the ones: 21, 22, 23.",
-   "ask": "What number do the beads show?",
-   "look_for": {
-    "right": "2 tens and 3 ones. 23.",
-    "mistake": "Counting every bead from 1."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Let's count the rods, then the cubes.",
-   "ask": "What is the number?",
-   "look_for": {
-    "right": "4 tens and 2 ones. 42.",
-    "mistake": "Writes 24: writes the ones digit first."
-   }
-  },
-  {
-   "n": 9,
-   "say": "3 tens and 5 ones.",
-   "ask": "What is the number?",
-   "look_for": {
-    "right": "35",
-    "mistake": "Writes 53: writes the ones digit first."
-   }
-  },
-  {
-   "n": 10,
-   "say": "32 is 3 tens and 2 ones, in any order.",
-   "ask": "Which pictures show 32?",
-   "look_for": {
-    "right": "A and C",
-    "mistake": "Circles B: sees a 3 and a 2 but does not check the tens and ones."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Break 1 ten into 10 ones and add them to the 1 one.",
-   "ask": "What is 41 = 3 tens and how many ones?",
-   "look_for": {
-    "right": "1; 11",
-    "mistake": "Writes 1 in the second line: forgets to add the 10 new ones."
-   }
-  },
-  {
-   "n": 12,
-   "say": "A line is a ten and a dot is a one.",
-   "ask": "How do you draw 43?",
-   "look_for": {
-    "right": "4 lines and 3 dots. 4 tens and 3 ones.",
-    "mistake": "Drawing 43 dots."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Count the lines and the dots, then check Tiny.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No. 4 tens and 3 ones is 43.",
-    "mistake": "Circles Yes: reads the ones before the tens."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is the number in problem 1?",
-   "look_for": {
-    "right": "1: 56 · 2: 3 tens and 7 ones. 37. · 3: 64",
-    "mistake": "Writes 65 for 1: writes the ones digit first."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "What is the number in problem 3?",
-   "look_for": {
-    "right": "1: 56 · 2: 3 tens and 7 ones. 37. · 3: 64",
-    "mistake": "Writes 46 for 3: writes the ones digit first."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 6 tens and 7 ones?",
-   "look_for": {
-    "right": "1: 5 lines, 2 dots. 5 tens and 2 ones. · 2: 67",
-    "mistake": "Writes 76 for 2: writes the ones digit first."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Break 1 ten into 10 ones and add them to the 1 one.",
-   "ask": "What is 41 = 3 tens and how many ones?",
-   "look_for": {
-    "right": "1; 11",
-    "mistake": "Writes 1 in the second line: forgets to add the 10 new ones."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Think how many tens and ones are in 50.",
-   "ask": "How do you draw 50?",
-   "look_for": {
-    "right": "5 lines, 0 dots. 5 tens and 0 ones.",
-    "mistake": "Draws 5 dots: uses dots for the tens."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Break 1 ten into 10 ones and add them to the 7 ones.",
-   "ask": "What is 47 = 3 tens and how many ones?",
-   "look_for": {
-    "right": "7; 17",
-    "mistake": "Writes 7 in the second line: forgets to add the 10 new ones."
-   }
-  },
-  {
-   "n": 20,
-   "say": "8 tens and 5 ones.",
-   "ask": "Which number is 8 tens and 5 ones?",
-   "look_for": {
-    "right": "b) 85",
-    "mistake": "Circles 58: writes the ones digit first."
-   }
-  },
-  {
-   "n": 21,
-   "say": "10 tens make 1 hundred.",
-   "ask": "How many groups of 100 are there?",
-   "look_for": {
-    "right": "10 tens; 10 tens = 1 group of 100 (100).",
-    "mistake": "Writing 10 for the total."
-   }
-  },
-  {
-   "n": 22,
-   "say": "A 2-digit number cannot start with 0.",
-   "ask": "What is the smallest 2-digit number?",
-   "look_for": {
-    "right": "20. 0 tens is not a 2-digit number, so 2 goes in the tens.",
-    "mistake": "Writes 02: puts the smallest digit first, but 02 is just 2."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Count the lines and the dots, then check Tiny.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No. 4 tens and 3 ones is 43.",
-    "mistake": "Circles Yes: reads the ones before the tens."
-   }
-  },
-  {
-   "n": 24,
-   "say": "A line is a ten and a dot is a one.",
-   "ask": "How do you draw 43?",
-   "look_for": {
-    "right": "4 lines and 3 dots. 4 tens and 3 ones.",
-    "mistake": "Drawing 43 dots."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we show a number to 100 as tens and ones.", "ask": "What number is 4 tens and 2 ones?", "look_for": {"right": "42", "mistake": "Says 6: counts each ten as 1."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 15 − 5?", "look_for": {"right": "1: 10 · 2: 8 · 3: 10 · 4: 20", "mistake": "Writing 20: adding."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What comes next: 5, 10, 15?", "look_for": {"right": "1: 10 · 2: 8 · 3: 10 · 4: 20", "mistake": "Writes 16 for box 4: counts on in 1s, not 5s."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What comes next: 40, 50, 60?", "look_for": {"right": "5: 70 · 6: 1 · 7: 14", "mistake": "Writes 61 for 5: counts on in 1s, not 10s."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "How many cubes is 1 ten and 4 ones?", "look_for": {"right": "5: 70 · 6: 1 · 7: 14", "mistake": "Writing 5: counting the rod as 1."}},
+  {"n": 6, "say": "Count the tens first, then count on the ones.", "ask": "How many ones make 1 ten?", "look_for": {"right": "10", "mistake": "Says 1: counts the rod as 1, not 10 ones."}},
+  {"n": 7, "say": "Count the tens: 10, 20, then the ones: 21, 22, 23.", "ask": "What number do the beads show?", "look_for": {"right": "2 tens and 3 ones. 23.", "mistake": "Counting every bead from 1."}},
+  {"n": 8, "say": "Let's count the rods, then the cubes.", "ask": "What is the number?", "look_for": {"right": "4 tens and 2 ones. 42.", "mistake": "Writes 24: writes the ones digit first."}},
+  {"n": 9, "say": "3 tens and 5 ones.", "ask": "What is the number?", "look_for": {"right": "35", "mistake": "Writes 53: writes the ones digit first."}},
+  {"n": 10, "say": "32 is 3 tens and 2 ones, in any order.", "ask": "Which pictures show 32?", "look_for": {"right": "A and C", "mistake": "Circles B: sees a 3 and a 2 but does not check the tens and ones."}},
+  {"n": 11, "say": "Break 1 ten into 10 ones and add them to the 1 one.", "ask": "What is 41 = 3 tens and how many ones?", "look_for": {"right": "1; 11", "mistake": "Writes 1 in the second line: forgets to add the 10 new ones."}},
+  {"n": 12, "say": "A line is a ten and a dot is a one.", "ask": "How do you draw 43?", "look_for": {"right": "4 lines and 3 dots. 4 tens and 3 ones.", "mistake": "Drawing 43 dots."}},
+  {"n": 13, "say": "Count the lines and the dots, then check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "No. 4 tens and 3 ones is 43.", "mistake": "Circles Yes: reads the ones before the tens."}},
+  {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "What number is shown?", "look_for": {"right": "56", "mistake": "Writes 65: writes the ones digit first."}},
+  {"n": 15, "say": "Count the beads in tens, then in ones.", "ask": "How many tens and ones are there?", "look_for": {"right": "3 tens and 7 ones. 37.", "mistake": "Writes 73: writes the ones digit first."}},
+  {"n": 16, "say": "Count the tens first, then the ones.", "ask": "What number is shown?", "look_for": {"right": "64", "mistake": "Writes 46: writes the ones digit first."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "What is the number in problem 3?", "look_for": {"right": "1: 56 · 2: 3 tens and 7 ones. 37. · 3: 64", "mistake": "Writes 46 for 3: writes the ones digit first."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 6 tens and 7 ones?", "look_for": {"right": "1: 5 lines, 2 dots. 5 tens and 2 ones. · 2: 67", "mistake": "Writes 76 for 2: writes the ones digit first."}},
+  {"n": 19, "say": "Break 1 ten into 10 ones and add them to the 1 one.", "ask": "What is 41 = 3 tens and how many ones?", "look_for": {"right": "1; 11", "mistake": "Writes 1 in the second line: forgets to add the 10 new ones."}},
+  {"n": 20, "say": "Think how many tens and ones are in 50.", "ask": "How do you draw 50?", "look_for": {"right": "5 lines, 0 dots. 5 tens and 0 ones.", "mistake": "Draws 5 dots: uses dots for the tens."}},
+  {"n": 21, "say": "Break 1 ten into 10 ones and add them to the 7 ones.", "ask": "What is 47 = 3 tens and how many ones?", "look_for": {"right": "7; 17", "mistake": "Writes 7 in the second line: forgets to add the 10 new ones."}},
+  {"n": 22, "say": "8 tens and 5 ones.", "ask": "Which number is 8 tens and 5 ones?", "look_for": {"right": "b) 85", "mistake": "Circles 58: writes the ones digit first."}},
+  {"n": 23, "say": "10 tens make 1 hundred.", "ask": "How many groups of 100 are there?", "look_for": {"right": "10 tens; 10 tens = 1 group of 100 (100).", "mistake": "Writing 10 for the total."}},
+  {"n": 24, "say": "A 2-digit number cannot start with 0.", "ask": "What is the smallest 2-digit number?", "look_for": {"right": "20. 0 tens is not a 2-digit number, so 2 goes in the tens.", "mistake": "Writes 02: puts the smallest digit first, but 02 is just 2."}},
+  {"n": 25, "say": "Count the lines and the dots, then check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "No. 4 tens and 3 ones is 43.", "mistake": "Circles Yes: reads the ones before the tens."}},
+  {"n": 26, "say": "A line is a ten and a dot is a one.", "ask": "How do you draw 43?", "look_for": {"right": "4 lines and 3 dots. 4 tens and 3 ones.", "mistake": "Drawing 43 dots."}}
+ ]}

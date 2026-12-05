@@ -1,194 +1,27 @@
-{
- "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+{"slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we add and subtract on a number line with tens and ones.",
-   "ask": "Which way do we jump to add?",
-   "look_for": {
-    "right": "Forwards, to bigger numbers.",
-    "mistake": "Jumping backwards to add."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 6 × 2?",
-   "look_for": {
-    "right": "1: 12 · 2: 9 o’clock · 3: 2 of the 4 parts · 4: 16",
-    "mistake": "Writing 8 for 6 × 2: adding."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What is 4 groups of 4?",
-   "look_for": {
-    "right": "1: 12 · 2: 9 o’clock · 3: 2 of the 4 parts · 4: 16",
-    "mistake": "Coloring only 1 part for 1 half."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is 44 + 10?",
-   "look_for": {
-    "right": "A: 54 · B: 23 · C: 38",
-    "mistake": "Writing 45 for 44 + 10: adding 1."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is 20 + 3?",
-   "look_for": {
-    "right": "A: 54 · B: 23 · C: 38",
-    "mistake": "B: writes 203: puts 20 and 3 side by side."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Start at the first number, jump the tens first, then the ones.",
-   "ask": "Which way do we jump to subtract?",
-   "look_for": {
-    "right": "Backwards, to smaller numbers.",
-    "mistake": "Jumping forwards to subtract."
-   }
-  },
-  {
-   "n": 7,
-   "say": "I start at 34 and jump the tens first, then the ones.",
-   "ask": "What is 34 + 23?",
-   "look_for": {
-    "right": "57",
-    "mistake": "Counting 23 jumps of 1."
-   }
-  },
-  {
-   "n": 8,
-   "say": "I start at 68 and jump back the tens first, then the ones.",
-   "ask": "What is 68 − 25?",
-   "look_for": {
-    "right": "43",
-    "mistake": "Jumping forwards to 93."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Start at 41, jump 2 tens, then 3 ones.",
-   "ask": "What is 41 + 23?",
-   "look_for": {
-    "right": "64",
-    "mistake": "Landing on 50 and 60: jumping to the tens marks."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Start at 74 and jump back 1 ten, then 2 ones.",
-   "ask": "What is 74 − 12?",
-   "look_for": {
-    "right": "62",
-    "mistake": "Writes 86: jumps forwards from 74, not back."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Look at where the jumps start and which way they go.",
-   "ask": "What number sentence do the jumps show?",
-   "look_for": {
-    "right": "57 − 22 = 35",
-    "mistake": "Writes 57 + 22 = 79: misses that the jumps go back."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Ben gets 2 tens, so we draw 2 jumps of 10.",
-   "ask": "How many dirhams does Ben have now?",
-   "look_for": {
-    "right": "72 dirhams",
-    "mistake": "Drawing 20 small jumps."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is 32 + 20?",
-   "look_for": {
-    "right": "1: 52 · 2: 23 + 32 = 55 · 3: No. Sam jumped forwards to 78. Jump back: 55, 54, 53, 52 · 65 − 13 = 52",
-    "mistake": "Answering 34: jumps of 1, not 10."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "Is Sam correct?",
-   "look_for": {
-    "right": "1: 52 · 2: 23 + 32 = 55 · 3: No. Sam jumped forwards to 78. Jump back: 55, 54, 53, 52 · 65 − 13 = 52",
-    "mistake": "Agreeing with Sam, who jumped forwards."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 86 − 34?",
-   "look_for": {
-    "right": "1: 2 tens and 5 ones · 53, 63, 64, 65, 66, 67, 68 · 43 + 25 = 68 · 2: 3 tens and 4 ones · 76, 66, 56, 55, 54, 53, 52 · 86 − 34 = 52",
-    "mistake": "Jumping forwards for 86 − 34."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Start at 14 and jump 2 tens.",
-   "ask": "What is 14 + 20?",
-   "look_for": {
-    "right": "34",
-    "mistake": "Writes 30: jumps to the tens marks 20 and 30, not 24 and 34."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Start at 56 and jump back 2 tens.",
-   "ask": "What is 56 − 20?",
-   "look_for": {
-    "right": "36",
-    "mistake": "Jumping forwards to 76."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Jump 2 tens, then 2 ones.",
-   "ask": "What is 37 + 22?",
-   "look_for": {
-    "right": "59",
-    "mistake": "Forgetting the ones and answering 57."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Jump back 2 tens, then 1 one.",
-   "ask": "What is 49 − 21?",
-   "look_for": {
-    "right": "28",
-    "mistake": "Answering 38: jumping back only 1 ten."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Jump 2 tens, then 5 ones, past 60.",
-   "ask": "What is 38 + 25?",
-   "look_for": {
-    "right": "63",
-    "mistake": "Writes 513: adds 3 + 2 tens and 8 + 5 ones side by side."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Ben gets 2 tens, so we draw 2 jumps of 10.",
-   "ask": "How many dirhams does Ben have now?",
-   "look_for": {
-    "right": "72 dirhams",
-    "mistake": "Drawing 20 small jumps."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we add and subtract on a number line with tens and ones.", "ask": "Which way do we jump to add?", "look_for": {"right": "Forwards, to bigger numbers.", "mistake": "Jumping backwards to add."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 6 × 2?", "look_for": {"right": "1: 12 · 2: 9 o’clock · 3: 2 of the 4 parts · 4: 16", "mistake": "Writing 8 for 6 × 2: adding."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 4 groups of 4?", "look_for": {"right": "1: 12 · 2: 9 o’clock · 3: 2 of the 4 parts · 4: 16", "mistake": "Coloring only 1 part for 1 half."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 44 + 10?", "look_for": {"right": "5: 54 · 6: 23 · 7: 38", "mistake": "Writing 45 for 44 + 10: adding 1."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 20 + 3?", "look_for": {"right": "5: 54 · 6: 23 · 7: 38", "mistake": "6: writes 203: puts 20 and 3 side by side."}},
+  {"n": 6, "say": "Start at the first number, jump the tens first, then the ones.", "ask": "Which way do we jump to subtract?", "look_for": {"right": "Backwards, to smaller numbers.", "mistake": "Jumping forwards to subtract."}},
+  {"n": 7, "say": "I start at 34 and jump the tens first, then the ones.", "ask": "What is 34 + 23?", "look_for": {"right": "57", "mistake": "Counting 23 jumps of 1."}},
+  {"n": 8, "say": "I start at 68 and jump back the tens first, then the ones.", "ask": "What is 68 − 25?", "look_for": {"right": "43", "mistake": "Jumping forwards to 93."}},
+  {"n": 9, "say": "Start at 41, jump 2 tens, then 3 ones.", "ask": "What is 41 + 23?", "look_for": {"right": "64", "mistake": "Landing on 50 and 60: jumping to the tens marks."}},
+  {"n": 10, "say": "Start at 74 and jump back 1 ten, then 2 ones.", "ask": "What is 74 − 12?", "look_for": {"right": "62", "mistake": "Writes 86: jumps forwards from 74, not back."}},
+  {"n": 11, "say": "Look at where the jumps start and which way they go.", "ask": "What number sentence do the jumps show?", "look_for": {"right": "57 − 22 = 35", "mistake": "Writes 57 + 22 = 79: misses that the jumps go back."}},
+  {"n": 12, "say": "Ben gets 2 tens, so we draw 2 jumps of 10.", "ask": "How many dirhams does Ben have now?", "look_for": {"right": "72 dirhams", "mistake": "Drawing 20 small jumps."}},
+  {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "What is 32 + 20?", "look_for": {"right": "52", "mistake": "Answering 34: jumps of 1, not 10."}},
+  {"n": 14, "say": "Start at 14 and jump 2 tens.", "ask": "What is 14 + 20?", "look_for": {"right": "24, 34 · 14 + 20 = 34", "mistake": "Writes 30: jumps to the tens marks 20 and 30, not 24 and 34."}},
+  {"n": 15, "say": "Count the jumps of 10, then the jumps of 1.", "ask": "What number sentence do the jumps show?", "look_for": {"right": "23 + 32 = 55", "mistake": "Writes 23 + 5 = 28: counts every jump as 1."}},
+  {"n": 16, "say": "Sam must jump back for a subtraction.", "ask": "Is Sam correct?", "look_for": {"right": "No. Sam jumped forwards to 78 · 65 − 13 = 52", "mistake": "Says yes: does not see that Sam jumped forwards."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "Is Sam correct?", "look_for": {"right": "1: 52 · 2: 24, 34 · 14 + 20 = 34 · 3: 23 + 32 = 55 · 4: No. Sam jumped forwards to 78 · 65 − 13 = 52", "mistake": "4: agrees with Sam, who jumped forwards."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 86 − 34?", "look_for": {"right": "1: 2 tens and 5 ones · 53, 63, 64, 65, 66, 67, 68 · 43 + 25 = 68 · 2: 3 tens and 4 ones · 76, 66, 56, 55, 54, 53, 52 · 86 − 34 = 52", "mistake": "Jumping forwards for 86 − 34."}},
+  {"n": 19, "say": "Look at where the jumps start and which way they go.", "ask": "What number sentence do the jumps show?", "look_for": {"right": "57 − 22 = 35", "mistake": "Writes 57 + 22 = 79: misses that the jumps go back."}},
+  {"n": 20, "say": "Start at 56 and jump back 2 tens.", "ask": "What is 56 − 20?", "look_for": {"right": "46, 36 · 56 − 20 = 36", "mistake": "Jumping forwards to 76."}},
+  {"n": 21, "say": "Jump 2 tens, then 2 ones.", "ask": "What is 37 + 22?", "look_for": {"right": "2 tens and 2 ones · 47, 57, 58, 59 · 37 + 22 = 59", "mistake": "Forgetting the ones and answering 57."}},
+  {"n": 22, "say": "Jump back 2 tens, then 1 one.", "ask": "What is 49 − 21?", "look_for": {"right": "2 tens and 1 one · 39, 29, 28 · 49 − 21 = 28", "mistake": "Answering 38: jumping back only 1 ten."}},
+  {"n": 23, "say": "Jump 2 tens, then 5 ones, past 60.", "ask": "What is 38 + 25?", "look_for": {"right": "2 tens and 5 ones · 48, 58, 59, 60, 61, 62, 63 · 38 + 25 = 63", "mistake": "Writes 513: adds 3 + 2 tens and 8 + 5 ones side by side."}},
+  {"n": 24, "say": "Ben gets 2 tens, so we draw 2 jumps of 10.", "ask": "How many dirhams does Ben have now?", "look_for": {"right": "2 jumps of 10: 62, 72 · 52 + 20 = 72 dirhams", "mistake": "Drawing 20 small jumps."}}
+ ]}
