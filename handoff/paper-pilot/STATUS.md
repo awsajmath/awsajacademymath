@@ -1,6 +1,12 @@
 # paper-pilot: status
 
-## Slide boxes and warm-ups (Tim, 4 Dec, late): G1-G5 DONE, K and PK4 waiting
+## K and PK4 slides (5 Dec): DONE
+- After cpv-lesson-fixes landed: rollout_boxes.py SLIDES_ONLY=1 k- pk- (229 lessons, 307 slides), warmup_inplace.py
+  (19 lessons). Single slide boxes with a 2+ digit answer: K 0, PK4 0, G1-G5 0. check_guide3 0; tests green.
+- Known, not from this branch: on main, 107 K/PK4 warm-up cells have a picture reaching past the card edge (wzoom.js
+  check); worth a picture pass.
+
+## Slide boxes and warm-ups (Tim, 4 Dec, late): G1-G5 DONE
 **Done (paper-pilot, on top of main)**
 - Every number answer on a G1-G5 slide is a joined box: single boxes with a 2+ digit answer G1 284 -> 0, G2 419 -> 0,
   G3-G5 20 -> 0 (lessons/_kit/scan_slide_boxes.py). Slide counts unchanged.
