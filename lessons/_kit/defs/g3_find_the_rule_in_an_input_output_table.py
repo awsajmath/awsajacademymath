@@ -127,7 +127,7 @@ for p, g in zip(L["ido"], [
         tools=[NL(2, 9, 4, "+4")], point="2 becomes 6, 3 becomes 7: each input grows by the same amount, 4.", say="“What do we do to the input?”",
         student="“The rule is add 4. Check: 3 → 7.”", ell="Gesture: hand in for input, hand out for output.", tier2="Counters: 2 counters, add 4, count 6.",
         watch="Saying add 1 (reads 6, 7, 8 along the Out row). Response: “Go from In to Out, top to bottom.”"),
-    _gd(intro="We test a rule on every pair.", steps=["First pair: 1 → 5. Add 4?", "Check: 2 + 4 = 6, not 10. No.", "Try × 5: 1 × 5 = 5, 2 × 5 = 10.", "Check 3 and 4. The rule is multiply by 5."],
+    _gd(intro="We check a rule on every pair.", steps=["First pair: 1 → 5. Add 4?", "Check: 2 + 4 = 6, not 10. No.", "Try × 5: 1 × 5 = 5, 2 × 5 = 10.", "Check 3 and 4. The rule is multiply by 5."],
         tools=[{"k": "multchart", "col": 5}, NL(1, 20, 4, "+4")], point="Add 4 works for 1 → 5 but not for 2 → 10, so it is not the rule. × 5 works for every pair.", say="“Does add 4 work for 2?”",
         student="“The rule is multiply by 5.”", ell="Forced choice: “add or multiply?”", tier2="Look down the 5 column of the chart: 5, 10, 15, 20.",
         watch="Stopping at add 4. Response: “Check the next pair.”"),

@@ -1,5 +1,5 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.counting-place-value.G2",
  "name": "Counting and Place Value, Grade 2",
  "grade": "G2",
@@ -223,31 +223,31 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 100\" (G2_Partition_numbers_to_100, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Partition numbers to 100\" (G2_Partition_numbers_to_100, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Represent numbers to 1,000\" (G2_Represent_numbers_to_1000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Represent numbers to 1,000\" (G2_Represent_numbers_to_1000, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Flexible partitioning of numbers to 1,000\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Flexible partitioning of numbers to 1,000\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Number line to 1,000\" (G2_Number_line_to_1000, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Number line to 1,000\" (G2_Number_line_to_1000, W13) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-counting-place-value-g2/rung-pre.pdf",
      "key": "rung-counting-place-value-g2/rung-pre-key.pdf",
      "pages": 3,
@@ -543,7 +543,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-counting-place-value-g2/rung-post.pdf",
      "key": "rung-counting-place-value-g2/rung-post-key.pdf",
      "pages": 3,

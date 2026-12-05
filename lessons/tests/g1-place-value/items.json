@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G1.NBT.1",
  "name": "Place Value",
  "grade": "G1",
@@ -199,61 +199,61 @@
       "level": "WARN",
       "where": "G1.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Numbers to 20\" (G1_Numbers_to_20, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 20\" (G1_Numbers_to_20, W04) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Recognize tens and ones\" (G1_Recognise_tens_and_ones, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Recognize tens and ones\" (G1_Recognise_tens_and_ones, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 100\" (G1_Partition_numbers_to_100, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Partition numbers to 100\" (G1_Partition_numbers_to_100, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Flexibly partition numbers to 100\" (G1_Flexibly_partition_numbers_to_100, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Flexibly partition numbers to 100\" (G1_Flexibly_partition_numbers_to_100, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"10s on the number line to 100\" (G1_10s_on_the_number_line_to_100, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"10s on the number line to 100\" (G1_10s_on_the_number_line_to_100, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Estimate numbers on a number line\" (G1_Estimate_numbers_on_a_number_line, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Estimate numbers on a number line\" (G1_Estimate_numbers_on_a_number_line, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Order objects and numbers\" (G1_Order_objects_and_numbers, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Order objects and numbers\" (G1_Order_objects_and_numbers, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Count in 3s\" (G1_Count_in_3s, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count in 3s\" (G1_Count_in_3s, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Count on to 120\" (G1_Count_on_to_120, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count on to 120\" (G1_Count_on_to_120, W09) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g1-place-value/standard-pre.pdf",
      "key": "g1-place-value/standard-pre-key.pdf",
      "pages": 3,
@@ -583,7 +583,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g1-place-value/standard-post.pdf",
      "key": "g1-place-value/standard-post-key.pdf",
      "pages": 3,
@@ -1080,55 +1080,55 @@
       "level": "WARN",
       "where": "G1.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Numbers to 20\" (G1_Numbers_to_20, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 20\" (G1_Numbers_to_20, W04) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Recognize tens and ones\" (G1_Recognise_tens_and_ones, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Recognize tens and ones\" (G1_Recognise_tens_and_ones, W04) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 100\" (G1_Partition_numbers_to_100, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Partition numbers to 100\" (G1_Partition_numbers_to_100, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Flexibly partition numbers to 100\" (G1_Flexibly_partition_numbers_to_100, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Flexibly partition numbers to 100\" (G1_Flexibly_partition_numbers_to_100, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"10s on the number line to 100\" (G1_10s_on_the_number_line_to_100, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"10s on the number line to 100\" (G1_10s_on_the_number_line_to_100, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Estimate numbers on a number line\" (G1_Estimate_numbers_on_a_number_line, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Estimate numbers on a number line\" (G1_Estimate_numbers_on_a_number_line, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Count in 2s, 5s and 10s\" (G1_Count_in_2s_5s_and_10s, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count in 2s, 5s and 10s\" (G1_Count_in_2s_5s_and_10s, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Count on to 120\" (G1_Count_on_to_120, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count on to 120\" (G1_Count_on_to_120, W09) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g1-place-value/priority-pre.pdf",
      "key": "g1-place-value/priority-pre-key.pdf",
      "pages": 3,
@@ -1460,7 +1460,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g1-place-value/priority-post.pdf",
      "key": "g1-place-value/priority-post-key.pdf",
      "pages": 3,
@@ -1920,31 +1920,31 @@
       "level": "WARN",
       "where": "G1.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Recognize tens and ones\" (G1_Recognise_tens_and_ones, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Recognize tens and ones\" (G1_Recognise_tens_and_ones, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Use a place value chart\" (G1_Use_a_place_value_chart, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Use a place value chart\" (G1_Use_a_place_value_chart, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"10s and 1s on the number line to 100\" (G1_10s_and_1s_on_the_number_line_to_100, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"10s and 1s on the number line to 100\" (G1_10s_and_1s_on_the_number_line_to_100, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Count on to 120\" (G1_Count_on_to_120, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count on to 120\" (G1_Count_on_to_120, W08) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g1-place-value/essential-pre.pdf",
      "key": "g1-place-value/essential-pre-key.pdf",
      "pages": 3,
@@ -2277,7 +2277,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g1-place-value/essential-post.pdf",
      "key": "g1-place-value/essential-post-key.pdf",
      "pages": 3,

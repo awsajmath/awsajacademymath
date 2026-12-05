@@ -131,7 +131,7 @@ _NOTES = {
           "Chart.", "Writing 6. Response: “How many 6s make 48?”", tools=[MC_T(6)]),
         N("In this problem we find multiples of 6.", "12 and 24 are in the 6s. 15 and 27 are only in the 3s.", ["Count in 6s.", "Circle."], "Frame: “___ is a multiple of 6.”",
           "Hundred square.", "Circling 15. Response: “Count in 6s.”", tools=[HUND_T(6)]),
-        N("In this problem we test a claim.", "9 is in the 3s but not the 6s. False.", ["Find a 3s number not in the 6s."], "Frame: “It is false because ___.”",
+        N("In this problem we check a claim.", "9 is in the 3s but not the 6s. False.", ["Find a 3s number not in the 6s."], "Frame: “It is false because ___.”",
           "Stacked tracks.", "Saying True. Response: “Is 9 in the 6s?”", tools=[HUND_T(3)]),
     ],
     "youdo": [

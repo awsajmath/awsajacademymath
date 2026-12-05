@@ -22,7 +22,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 15,
+   "slides": 14,
    "levels": {
     "core": "lessons/papers/g2-show-measurement-data-on-a-line-plot/homework-core.json",
     "support": "lessons/papers/g2-show-measurement-data-on-a-line-plot/homework-support.json"

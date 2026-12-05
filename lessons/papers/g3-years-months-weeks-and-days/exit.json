@@ -57,7 +57,7 @@
    "answer_full": "Yes. 2040 − 2016 = 24 and 24 ÷ 4 = 6.",
    "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">Gap: <span class=\"box\"></span> years</p>",
    "teacher": {
-    "introduce": "In this problem we test a leap year.",
+    "introduce": "In this problem we check a leap year.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
    }

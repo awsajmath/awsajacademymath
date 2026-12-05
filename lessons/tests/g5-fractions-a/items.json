@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G5.NF.1",
  "name": "Fractions A",
  "grade": "G5",
@@ -251,13 +251,13 @@
       "level": "WARN",
       "where": "G5.NF.1 Standard",
       "rule": "sampled",
-      "msg": "\"Compare and order (numerator)\" (G5_Compare_and_order_numerator, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare and order (numerator)\" (G5_Compare_and_order_numerator, W14) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g5-fractions-a/standard-pre.pdf",
      "key": "g5-fractions-a/standard-pre-key.pdf",
      "pages": 2,
@@ -588,7 +588,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g5-fractions-a/standard-post.pdf",
      "key": "g5-fractions-a/standard-post-key.pdf",
      "pages": 3,
@@ -1152,7 +1152,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g5-fractions-a/priority-pre.pdf",
      "key": "g5-fractions-a/priority-pre-key.pdf",
      "pages": 2,
@@ -1484,7 +1484,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g5-fractions-a/priority-post.pdf",
      "key": "g5-fractions-a/priority-post-key.pdf",
      "pages": 2,
@@ -2014,7 +2014,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g5-fractions-a/essential-pre.pdf",
      "key": "g5-fractions-a/essential-pre-key.pdf",
      "pages": 2,
@@ -2307,7 +2307,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g5-fractions-a/essential-post.pdf",
      "key": "g5-fractions-a/essential-post-key.pdf",
      "pages": 2,

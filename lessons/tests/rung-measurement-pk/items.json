@@ -1,5 +1,5 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.measurement.PK",
  "name": "Measurement, PK4",
  "grade": "PK",
@@ -256,37 +256,37 @@
       "level": "WARN",
       "where": "RUNG.measurement.PK Rung",
       "rule": "sampled",
-      "msg": "\"Compare size\" (PK_Compare_size, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare size\" (PK_Compare_size, W03) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Rung",
       "rule": "sampled",
-      "msg": "\"Compare capacity\" (PK_Compare_capacity, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare capacity\" (PK_Compare_capacity, W03) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Rung",
       "rule": "sampled",
-      "msg": "\"Compare mass\" (PK_Compare_mass_spring, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare mass\" (PK_Compare_mass_spring, W03) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Rung",
       "rule": "sampled",
-      "msg": "\"Explore capacity\" (PK_Explore_capacity, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Explore capacity\" (PK_Explore_capacity, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Rung",
       "rule": "sampled",
-      "msg": "\"Compare length\" (PK_Compare_length, W18) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare length\" (PK_Compare_length, W18) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-measurement-pk/rung-pre.pdf",
      "key": "rung-measurement-pk/rung-pre-key.pdf",
      "pages": 3,
@@ -501,7 +501,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-measurement-pk/rung-post.pdf",
      "key": "rung-measurement-pk/rung-post-key.pdf",
      "pages": 2,

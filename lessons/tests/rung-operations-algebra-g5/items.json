@@ -188,25 +188,25 @@
       "level": "WARN",
       "where": "RUNG.operations-algebra.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Evaluate expressions with parentheses, brackets and braces\" (G5_Evaluate_expressions_with_brackets, W28) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Evaluate expressions with parentheses, brackets and braces\" (G5_Evaluate_expressions_with_brackets, W28) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Solve multi-step problems\" (G5_Solve_multi_step_problems, W28) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve multi-step problems\" (G5_Solve_multi_step_problems, W28) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Order of operations\" (G5_Order_of_operations, W28) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Order of operations\" (G5_Order_of_operations, W28) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Form ordered pairs from corresponding terms\" (G5_Form_ordered_pairs, W30) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Form ordered pairs from corresponding terms\" (G5_Form_ordered_pairs, W30) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },

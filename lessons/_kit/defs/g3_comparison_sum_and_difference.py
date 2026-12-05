@@ -158,7 +158,7 @@ _NOTES = {
           "Point to the taller bar.", "Circling less than. Response: “Which bar is taller?”", tell="“The open side faces the greater number.”", tools=[FR]),
         N("In this problem we find 2 fruits that make 20.", "★★ 12 + 8 = 20 (an assessment format: circle 1 answer).", ["1. Read the values.", "2. Try each choice.", "3. Circle a."],
           "Read the choices aloud.", "Write the values under the bars.", "Circling c (18). Response: “Add each pair.”", tell="“Check every choice.”", tools=[FR]),
-        N("In this problem we test Tiny's claim.", "★★★ Total 46, half is 23; banana is 20, less than 23, so False.",
+        N("In this problem we check Tiny's claim.", "★★★ Total 46, half is 23; banana is 20, less than 23, so False.",
           ["1. Find the total: 46.", "2. Half of 46: 23.", "3. Compare 20 and 23: False."], "Frame: “It is false because 20 is less than 23.”",
           "Bar model: 46 split in 2.", "Saying True because banana is the tallest. Response: “Tallest is not more than half.”",
           tell="“Find the total first.”", reveals="Reasons with a calculation. Skip if overloaded.", tools=[FR]),

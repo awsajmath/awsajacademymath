@@ -221,7 +221,7 @@
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Rung",
       "rule": "sampled",
-      "msg": "\"Add and subtract within 5 written vertically (column form)\" (K_Add_subtract_within_5_column, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add and subtract within 5 written vertically (column form)\" (K_Add_subtract_within_5_column, W15) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },

@@ -132,7 +132,7 @@ _NOTES = {
           "Frame: “11 × 12 = 120 + 12.”", "Base 10.", "Writing 1212. Response: “Add the 2 parts.”", tools=[SPL(12), MC_T(11)]),
         N("In this problem we divide by 11.", "Division undoes ×: 8 × 11 = 88, so 88 ÷ 11 = 8. 6 × 11 = 66, so 66 ÷ 11 = 6.", ["Think: 11 × what is 88?", "Think: 11 × what is 66?"],
           "Frame: “88 ÷ 11 = 8.”", "Chart.", "Writing 11. Response: “How many 11s?”", tools=[MC_T(11), EQG_T(8, 11)]),
-        N("In this problem we test a pattern.", "11 to 99 repeat the digit, but 110 and 121 do not. One example that breaks it makes it False.", ["Look at 110.", "Circle False."],
+        N("In this problem we check a pattern.", "11 to 99 repeat the digit, but 110 and 121 do not. One example that breaks it makes it False.", ["Look at 110.", "Circle False."],
           "Frame: “It is false because ___.”", "Count on in 11s past 99.", "Saying True. Response: “Is 110 two same digits?”",
           tools=[NL_T(88, 132, 11, jumps=[[88, 99, "+11"], [99, 110, "+11"], [110, 121, "+11"], [121, 132, "+11"]])]),
     ],

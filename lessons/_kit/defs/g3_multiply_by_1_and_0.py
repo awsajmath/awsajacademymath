@@ -184,7 +184,7 @@ _NOTES = {
           "Frame: “6 lots of 1 = ___.”", "Touch each plate.", "Writing 6 × 6. Response: “How many on each plate?”", tools=[EQG(6, 1)]),
         N("In this problem we write a multiplication for empty vases.", "8 vases, 0 in each: 8 × 0 = 0.", ["8 vases.", "0 in each.", "8 × 0 = 0."],
           "Point to “each”. Frame: “8 lots of 0 = 0.”", "Draw 8 empty circles.", "Writing 8 × 0 = 8. Response: “How many flowers in all?”"),
-        N("In this problem we test Tiny's work.", "9 × 0 is 9 lots of 0: 0. Tiny gave the number back, like × 1.",
+        N("In this problem we check Tiny's work.", "9 × 0 is 9 lots of 0: 0. Tiny gave the number back, like × 1.",
           ["9 groups of 0.", "0 in all.", "Circle False."], "Frame: “Tiny is wrong because ___ lots of 0 = 0.”",
           "Draw 9 empty plates.", "Circling True. Response: “Is that × 1 or × 0?”"),
         N("In this problem we compare 379 × 0 and 1 × 7.", "379 × 0 = 0 and 1 × 7 = 7. 7 is greater.", ["379 × 0 = 0.", "1 × 7 = 7.", "Circle b)."],
@@ -205,7 +205,7 @@ _NOTES = {
         N("In this problem we find b without working it out.", "37 × b = 0, so b is 0. 25 × b = 25, so b is 1.", ["Product 0: b = 0.", "Same number: b = 1."],
           "Frame: “The product is ___, so b is ___.”", "Forced choice: 0 or 1.", "b = 37. Response: “37 × 37 is not 0.”",
           tell="“b is a letter for a number.”"),
-        N("In this problem we test Eva's work.", "1 × 8 is 1 lot of 8: 8. Eva added 1 + 8 = 9.", ["1 group of 8.", "8.", "Circle False."],
+        N("In this problem we check Eva's work.", "1 × 8 is 1 lot of 8: 8. Eva added 1 + 8 = 9.", ["1 group of 8.", "8.", "Circle False."],
           "Frame: “Eva added. 1 × 8 = ___.”", "1 plate of 8 counters.", "Circling True. Response: “Is × the same as +?”", tell="“× 1 is not + 1.”"),
         N("In this problem we find b with 3 factors.", "Both sides multiply 3, 6 and 8. Only the grouping changes, so b = 3.",
           ["Left: 3, 6, 8.", "Right: b, 6, 8.", "b = 3."], "Frame: “The factors are the same, so b = ___.”",
@@ -218,7 +218,7 @@ _NOTES = {
     "exit": [
         N("In this problem we multiply by 1 and 0.", "11 lots of 1 = 11. 11 lots of 0 = 0.", ["× 1: 11.", "× 0: 0."], "Read the question aloud.",
           "Read aloud; no prompting.", "Writing 12, or 11 for 11 × 0. Note it.", reveals="Both rules applied."),
-        N("In this problem we test 15 × 0 = 15.", "15 lots of 0 = 0, so False.", ["Circle False.", "Write 0."], "Read it aloud.", "Read aloud.",
+        N("In this problem we check 15 × 0 = 15.", "15 lots of 0 = 0, so False.", ["Circle False.", "Write 0."], "Read it aloud.", "Read aloud.",
           "Circling True. Note it.", reveals="Catches the × 0 and × 1 mix-up."),
     ],
 }

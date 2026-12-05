@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G1.MD.2",
  "name": "Length and Height",
  "grade": "G1",
@@ -105,7 +105,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g1-length-and-height/standard-pre.pdf",
      "key": "g1-length-and-height/standard-pre-key.pdf",
      "pages": 3,
@@ -345,7 +345,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g1-length-and-height/standard-post.pdf",
      "key": "g1-length-and-height/standard-post-key.pdf",
      "pages": 2,
@@ -666,7 +666,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g1-length-and-height/priority-pre.pdf",
      "key": "g1-length-and-height/priority-pre-key.pdf",
      "pages": 3,
@@ -906,7 +906,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g1-length-and-height/priority-post.pdf",
      "key": "g1-length-and-height/priority-post-key.pdf",
      "pages": 2,
@@ -1227,7 +1227,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g1-length-and-height/essential-pre.pdf",
      "key": "g1-length-and-height/essential-pre-key.pdf",
      "pages": 3,
@@ -1467,7 +1467,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g1-length-and-height/essential-post.pdf",
      "key": "g1-length-and-height/essential-post-key.pdf",
      "pages": 2,

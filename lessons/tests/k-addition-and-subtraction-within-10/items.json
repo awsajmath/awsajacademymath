@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "K.OA.1",
  "name": "Addition and Subtraction within 10",
  "grade": "K",
@@ -207,61 +207,61 @@
       "level": "WARN",
       "where": "K.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Introduce parts and wholes\" (K_Introduce_parts_and_wholes, W10) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Introduce parts and wholes\" (K_Introduce_parts_and_wholes, W10) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Part-whole model\" (K_Part_whole_model, W10) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Part-whole model\" (K_Part_whole_model, W10) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Number bonds within 10\" (K_Number_bonds_within_10, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Number bonds within 10\" (K_Number_bonds_within_10, W11) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Systematic number bonds within 10\" (K_Systematic_number_bonds_within_10, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Systematic number bonds within 10\" (K_Systematic_number_bonds_within_10, W11) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Addition problems\" (K_Addition_problems, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Addition problems\" (K_Addition_problems, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Find a part\" (K_Find_a_part, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find a part\" (K_Find_a_part, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Subtraction - find a part\" (K_Subtraction_find_a_part, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtraction - find a part\" (K_Subtraction_find_a_part, W14) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Subtraction - take away cross out (How many left )\" (K_Subtraction_take_away_cross_out, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtraction - take away cross out (How many left )\" (K_Subtraction_take_away_cross_out, W14) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Subtraction on a number line\" (K_Subtraction_on_a_number_line, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtraction on a number line\" (K_Subtraction_on_a_number_line, W14) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-addition-and-subtraction-within-10/standard-pre.pdf",
      "key": "k-addition-and-subtraction-within-10/standard-pre-key.pdf",
      "pages": 4,
@@ -601,7 +601,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-addition-and-subtraction-within-10/standard-post.pdf",
      "key": "k-addition-and-subtraction-within-10/standard-post-key.pdf",
      "pages": 4,
@@ -1126,61 +1126,61 @@
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Introduce parts and wholes\" (K_Introduce_parts_and_wholes, W10) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Introduce parts and wholes\" (K_Introduce_parts_and_wholes, W10) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Part-whole model\" (K_Part_whole_model, W10) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Part-whole model\" (K_Part_whole_model, W10) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Number bonds within 10\" (K_Number_bonds_within_10, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Number bonds within 10\" (K_Number_bonds_within_10, W11) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Systematic number bonds within 10\" (K_Systematic_number_bonds_within_10, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Systematic number bonds within 10\" (K_Systematic_number_bonds_within_10, W11) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Addition problems\" (K_Addition_problems, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Addition problems\" (K_Addition_problems, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Find a part\" (K_Find_a_part, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find a part\" (K_Find_a_part, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Subtraction - find a part\" (K_Subtraction_find_a_part, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtraction - find a part\" (K_Subtraction_find_a_part, W14) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Subtraction - take away cross out (How many left )\" (K_Subtraction_take_away_cross_out, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtraction - take away cross out (How many left )\" (K_Subtraction_take_away_cross_out, W15) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Subtraction on a number line\" (K_Subtraction_on_a_number_line, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtraction on a number line\" (K_Subtraction_on_a_number_line, W15) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-addition-and-subtraction-within-10/priority-pre.pdf",
      "key": "k-addition-and-subtraction-within-10/priority-pre-key.pdf",
      "pages": 4,
@@ -1520,7 +1520,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-addition-and-subtraction-within-10/priority-post.pdf",
      "key": "k-addition-and-subtraction-within-10/priority-post-key.pdf",
      "pages": 4,
@@ -1998,31 +1998,31 @@
       "level": "WARN",
       "where": "K.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Part-whole model\" (K_Part_whole_model, W10) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Part-whole model\" (K_Part_whole_model, W10) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Number bonds within 10\" (K_Number_bonds_within_10, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Number bonds within 10\" (K_Number_bonds_within_10, W11) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Addition - add together\" (K_Addition_add_together, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Addition - add together\" (K_Addition_add_together, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Subtraction - take away cross out (How many left )\" (K_Subtraction_take_away_cross_out, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtraction - take away cross out (How many left )\" (K_Subtraction_take_away_cross_out, W15) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-addition-and-subtraction-within-10/essential-pre.pdf",
      "key": "k-addition-and-subtraction-within-10/essential-pre-key.pdf",
      "pages": 4,
@@ -2360,7 +2360,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-addition-and-subtraction-within-10/essential-post.pdf",
      "key": "k-addition-and-subtraction-within-10/essential-post-key.pdf",
      "pages": 4,

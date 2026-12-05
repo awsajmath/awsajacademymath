@@ -178,11 +178,11 @@ _NOTES = {
         N("In this problem we compare times.", "2 weeks = 14 days, so 15 &gt; 14. 2 years = 24 months, so 20 &lt; 24.",
           ["1. Change to the same unit.", "2. Compare.", "3. Write the sign."], "Frame: “15 days is greater than 2 weeks.”",
           "Write the converted number above.", "Comparing 15 and 2. Response: “Same unit first.”", tell="“Change one side first.”"),
-        N("In this problem we test a leap year.", "Leap years are 4 apart. 2032 − 2020 = 12 and 12 ÷ 4 = 3, so yes.",
+        N("In this problem we check a leap year.", "Leap years are 4 apart. 2032 − 2020 = 12 and 12 ÷ 4 = 3, so yes.",
           ["1. Find the gap: 2032 − 2020 = 12.", "2. Divide by 4: 12 ÷ 4 = 3.", "3. No remainder: yes."], "Frame: “It is a leap year because 12 ÷ 4 = 3.”",
           "Count on in 4s from 2020 on a number line.", "Counting on 1 year at a time. Response: “Jump 4 each time.”",
           tell="“Find the gap, then divide by 4.”", reveals="Uses ÷ 4 to test a year. Skip if overloaded.", tools=[NL(2020, 2032, 1, [(2020, 2024, "+4"), (2024, 2028, "+4"), (2028, 2032, "+4")])]),
-        N("In this problem we test Tiny's idea.", "Months have different days. March + April = 61, but July + August = 62: sometimes true.",
+        N("In this problem we check Tiny's idea.", "Months have different days. March + April = 61, but July + August = 62: sometimes true.",
           ["1. Pick 2 months next to each other.", "2. Add their days.", "3. Find one pair that makes 61."], "Frame: “It is sometimes true because ___.”",
           "Give the months chart and try 2 pairs.", "Choosing always. Response: “Try July and August.”",
           tell="“Try more than 1 pair of months.”", reveals="Knows months differ in length. Skip if overloaded."),
@@ -190,7 +190,7 @@ _NOTES = {
     "exit": [
         N("In this problem we convert both ways.", "6 × 7 = 42 days; 60 ÷ 12 = 5 years.", ["Find the fact.", "Multiply or divide."], "Read the question aloud.",
           "Read aloud; no prompting.", "Multiplying 60 × 12. Note it.", reveals="Converts both ways with the facts."),
-        N("In this problem we test a leap year.", "24 years is 6 jumps of 4: yes.", ["Find the gap.", "Divide by 4."], "Read the question aloud.",
+        N("In this problem we check a leap year.", "24 years is 6 jumps of 4: yes.", ["Find the gap.", "Divide by 4."], "Read the question aloud.",
           "Read aloud.", "Circling No. Note it.", reveals="Tests a year with ÷ 4."),
     ],
 }

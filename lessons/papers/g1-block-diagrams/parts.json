@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 15,
+   "slides": 13,
    "levels": {
     "core": "lessons/papers/g1-block-diagrams/homework-core.json",
     "support": "lessons/papers/g1-block-diagrams/homework-support.json"

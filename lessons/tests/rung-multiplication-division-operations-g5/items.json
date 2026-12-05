@@ -214,19 +214,19 @@
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Solve problems with multiplication\" (G5_Solve_problems_with_multiplication, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve problems with multiplication\" (G5_Solve_problems_with_multiplication, W03) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Division using factors\" (G5_Division_using_factors, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Division using factors\" (G5_Division_using_factors, W04) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Solve problems with division\" (G5_Solve_problems_with_division, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve problems with division\" (G5_Solve_problems_with_division, W05) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },

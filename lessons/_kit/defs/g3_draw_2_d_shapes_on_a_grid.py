@@ -187,7 +187,7 @@ _NOTES = {
           ["Side AB is 2 squares.", "Go 2 left: way 1.", "Go 2 right: way 2."], "Frame: “There is more than one answer.”",
           "Cut a 2 by 2 paper square; slide it left and right.", "Only one way. Response: “Could it go on the other side?”",
           tell="“Look left and right.”", reveals="Finds more than one answer. Skip if overloaded.", tools=GM([(3, 1, "A"), (3, 3, "B")])),
-        N("In this problem we test Tiny's idea.", "A turned square is still a square: 4 equal sides and 4 right angles.",
+        N("In this problem we check Tiny's idea.", "A turned square is still a square: 4 equal sides and 4 right angles.",
           ["Check the 4 sides are equal.", "Check the corners are square.", "Circle False."], "Frame: “It has 4 equal sides and 4 right angles.”",
           "Turn a paper square on the grid.", "Agreeing with Tiny. Response: “Turn the page. Is it a square now?”",
           tell="“Turning does not change the shape.”", reveals="Shape properties, not position. Skip if overloaded."),

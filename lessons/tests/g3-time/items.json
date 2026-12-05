@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G3.MD.4",
  "name": "Time",
  "grade": "G3",
@@ -119,7 +119,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g3-time/standard-pre.pdf",
      "key": "g3-time/standard-pre-key.pdf",
      "pages": 2,
@@ -313,7 +313,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g3-time/standard-post.pdf",
      "key": "g3-time/standard-post-key.pdf",
      "pages": 2,
@@ -610,7 +610,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g3-time/priority-pre.pdf",
      "key": "g3-time/priority-pre-key.pdf",
      "pages": 2,
@@ -920,7 +920,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g3-time/priority-post.pdf",
      "key": "g3-time/priority-post-key.pdf",
      "pages": 2,
@@ -1317,7 +1317,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g3-time/essential-pre.pdf",
      "key": "g3-time/essential-pre-key.pdf",
      "pages": 2,
@@ -1551,7 +1551,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g3-time/essential-post.pdf",
      "key": "g3-time/essential-post-key.pdf",
      "pages": 2,

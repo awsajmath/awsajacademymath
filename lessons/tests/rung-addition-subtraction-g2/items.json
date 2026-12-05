@@ -269,79 +269,79 @@
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Add and subtract 1s\" (G2_Add_and_subtract_1s, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add and subtract 1s\" (G2_Add_and_subtract_1s, W04) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Add and subtract 10s\" (G2_Add_and_subtract_10s, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add and subtract 10s\" (G2_Add_and_subtract_10s, W04) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Add 1s across a 10\" (G2_Add_1s_across_a_10, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add 1s across a 10\" (G2_Add_1s_across_a_10, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Subtract 1s across a 10\" (G2_Subtract_1s_across_a_10, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract 1s across a 10\" (G2_Subtract_1s_across_a_10, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Add two numbers (no exchange)\" (G2_Add_two_numbers_no_exchange, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add two numbers (no exchange)\" (G2_Add_two_numbers_no_exchange, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Add two numbers (across a 10)\" (G2_Add_two_numbers_across_a_10, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add two numbers (across a 10)\" (G2_Add_two_numbers_across_a_10, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Subtract two numbers (across a 10)\" (G2_Subtract_two_numbers_across_a_10, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract two numbers (across a 10)\" (G2_Subtract_two_numbers_across_a_10, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Add 2-digit and 3-digit numbers\" (G2_Add_2digit_and_3digit_numbers, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add 2-digit and 3-digit numbers\" (G2_Add_2digit_and_3digit_numbers, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Subtract a 2-digit number from a 3-digit number\" (G2_Subtract_2digit_from_3digit, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract a 2-digit number from a 3-digit number\" (G2_Subtract_2digit_from_3digit, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Complements to 100\" (G2_Complements_to_100, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Complements to 100\" (G2_Complements_to_100, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Estimate answers\" (G2_Estimate_answers, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Estimate answers\" (G2_Estimate_answers, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Inverse operations\" (G2_Inverse_operations, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Inverse operations\" (G2_Inverse_operations, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Make decisions\" (G2_Make_decisions, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Make decisions\" (G2_Make_decisions, W08) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },

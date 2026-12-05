@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G3.MD.2",
  "name": "Length and Perimeter",
  "grade": "G3",
@@ -183,37 +183,37 @@
       "level": "WARN",
       "where": "G3.MD.2 Standard",
       "rule": "sampled",
-      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W20) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W20) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.MD.2 Standard",
       "rule": "sampled",
-      "msg": "\"Perimeter of a rectangle\" (G3_Perimeter_of_a_rectangle, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Perimeter of a rectangle\" (G3_Perimeter_of_a_rectangle, W21) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.MD.2 Standard",
       "rule": "sampled",
-      "msg": "\"Perimeter of rectilinear shapes\" (G3_Perimeter_of_rectilinear_shapes, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Perimeter of rectilinear shapes\" (G3_Perimeter_of_rectilinear_shapes, W21) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.MD.2 Standard",
       "rule": "sampled",
-      "msg": "\"Perimeter of regular polygons\" (G3_Perimeter_of_regular_polygons, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Perimeter of regular polygons\" (G3_Perimeter_of_regular_polygons, W21) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.MD.2 Standard",
       "rule": "sampled",
-      "msg": "\"Build a line plot from inch measurements\" (G3_Build_a_line_plot_from_inch_measurements, W28) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Build a line plot from inch measurements\" (G3_Build_a_line_plot_from_inch_measurements, W28) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g3-length-and-perimeter/standard-pre.pdf",
      "key": "g3-length-and-perimeter/standard-pre-key.pdf",
      "pages": 2,
@@ -533,7 +533,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g3-length-and-perimeter/standard-post.pdf",
      "key": "g3-length-and-perimeter/standard-post-key.pdf",
      "pages": 2,
@@ -1000,13 +1000,13 @@
       "level": "WARN",
       "where": "G3.MD.2 Priority",
       "rule": "sampled",
-      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W21) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g3-length-and-perimeter/priority-pre.pdf",
      "key": "g3-length-and-perimeter/priority-pre-key.pdf",
      "pages": 2,
@@ -1320,7 +1320,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g3-length-and-perimeter/priority-post.pdf",
      "key": "g3-length-and-perimeter/priority-post-key.pdf",
      "pages": 2,
@@ -1782,13 +1782,13 @@
       "level": "WARN",
       "where": "G3.MD.2 Essential",
       "rule": "sampled",
-      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W21) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g3-length-and-perimeter/essential-pre.pdf",
      "key": "g3-length-and-perimeter/essential-pre-key.pdf",
      "pages": 2,
@@ -2102,7 +2102,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g3-length-and-perimeter/essential-post.pdf",
      "key": "g3-length-and-perimeter/essential-post-key.pdf",
      "pages": 2,

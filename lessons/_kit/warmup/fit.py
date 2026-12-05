@@ -90,6 +90,7 @@ _FONTS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 _W = {k: dict(zip(v['chars'], v['w'])) for k, v in _FONTS.items()}
 _LH = {k: v['lh'] for k, v in _FONTS.items()}
 
+COL_MM = {'G2': 12}                             # a column problem's digit size where it differs (Tim, 5 Dec)
 DIGIT_MM = {'PK': 20, 'K': 20, 'G1': 15, 'G2': 15, 'G3': 12, 'G4': 12, 'G5': 12}
 
 # calibration (mm): the layout's constants, and knobs (all at 0, or 1 for the factors) swept against the measured papers
@@ -687,6 +688,7 @@ class Card:
         if k == 'col':
             # .pp-column (font .72 --dw, rows line-height 1.15, 1 mm margins): the 9 pt place value heads (line-height 1.6),
             # two number rows, the .6 mm rule with .8 mm margins, the answer row's joined box
+            dw = COL_MM.get(self.g, dw)                # G2 paper (Tim, 5 Dec): column digits 1.2 cm (paper.js COL_DW)
             return 2 + 9 * 1.6 * PT + 2 * .72 * dw * 1.15 + .6 + 1.6 + self.box(a[1], dw, gf)[1], []
         return 0, []
 

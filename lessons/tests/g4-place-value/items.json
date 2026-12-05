@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G4.NBT.1",
  "name": "Place Value",
  "grade": "G4",
@@ -189,49 +189,49 @@
       "level": "WARN",
       "where": "G4.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Read and write numbers to 1,000,000\" (G4_Read_and_write_numbers_to_1000000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Read and write numbers to 1,000,000\" (G4_Read_and_write_numbers_to_1000000, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Powers of 10\" (G4_Powers_of_10, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Powers of 10\" (G4_Powers_of_10, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 1,000,000\" (G4_Partition_numbers_to_1000000, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Partition numbers to 1,000,000\" (G4_Partition_numbers_to_1000000, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Round within 100,000\" (G4_Round_within_100000, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Round within 100,000\" (G4_Round_within_100000, W03) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W05) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g4-place-value/standard-pre.pdf",
      "key": "g4-place-value/standard-pre-key.pdf",
      "pages": 3,
@@ -561,7 +561,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g4-place-value/standard-post.pdf",
      "key": "g4-place-value/standard-post-key.pdf",
      "pages": 3,
@@ -1058,49 +1058,49 @@
       "level": "WARN",
       "where": "G4.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Read and write numbers to 1,000,000\" (G4_Read_and_write_numbers_to_1000000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Read and write numbers to 1,000,000\" (G4_Read_and_write_numbers_to_1000000, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Powers of 10\" (G4_Powers_of_10, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Powers of 10\" (G4_Powers_of_10, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 1,000,000\" (G4_Partition_numbers_to_1000000, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Partition numbers to 1,000,000\" (G4_Partition_numbers_to_1000000, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Round within 100,000\" (G4_Round_within_100000, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Round within 100,000\" (G4_Round_within_100000, W03) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W06) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g4-place-value/priority-pre.pdf",
      "key": "g4-place-value/priority-pre-key.pdf",
      "pages": 3,
@@ -1430,7 +1430,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g4-place-value/priority-post.pdf",
      "key": "g4-place-value/priority-post-key.pdf",
      "pages": 3,
@@ -1900,31 +1900,31 @@
       "level": "WARN",
       "where": "G4.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"10 / 100 / 1,000 / 10,000 / 100,000 more or less\" (G4_10_100_1000_10000_100000_more_or_less, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"10 / 100 / 1,000 / 10,000 / 100,000 more or less\" (G4_10_100_1000_10000_100000_more_or_less, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W06) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g4-place-value/essential-pre.pdf",
      "key": "g4-place-value/essential-pre-key.pdf",
      "pages": 3,
@@ -2254,7 +2254,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g4-place-value/essential-post.pdf",
      "key": "g4-place-value/essential-post-key.pdf",
      "pages": 3,

@@ -152,7 +152,7 @@ attach(L, {
           "Writing 4 × 3 × 3. Response: “3 × 3 = 9, not 6.”", tools=[AR(4, 6)]),
         N("In this problem we split the 6.", "6 = 3 × 2. 13 × 3 = 39, then double: 39 × 2 = 78.", ["13 × 3 = 39.", "39 × 2 = 78."],
           "Frame: “13 × 6 = 13 × 3 × 2.”", "Base 10 for 13 × 3, then double.", "Stopping at 39. Response: “There is still × 2.”", tools=[AR(13, 6)]),
-        N("In this problem we test Tiny.", "10 + 8 = 18, but 10 × 8 = 80. A factor pair must multiply to 18: 9 × 2 or 3 × 6.",
+        N("In this problem we check Tiny.", "10 + 8 = 18, but 10 × 8 = 80. A factor pair must multiply to 18: 9 × 2 or 3 × 6.",
           ["Check: 10 × 8 = 80.", "Circle False.", "Write a real pair: 9 × 2."], "Frame: “Tiny is wrong because 10 and 8 ___.”",
           "Forced choice: “add or multiply?”", "Circling True. Response: “What is 10 × 8?”", tools=[FP(18)]),
         N("In this problem we do not work it out.", "2 × 6 × 4 has the same factors as 6 × 4 × 2, just in a different order, so it is 48.",

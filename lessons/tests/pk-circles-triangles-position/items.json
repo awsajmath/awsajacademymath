@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.G.2",
  "name": "Circles & Triangles; Position",
  "grade": "PK",
@@ -146,7 +146,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-circles-triangles-position/standard-pre.pdf",
      "key": "pk-circles-triangles-position/standard-pre-key.pdf",
      "pages": 2,
@@ -371,7 +371,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-circles-triangles-position/standard-post.pdf",
      "key": "pk-circles-triangles-position/standard-post-key.pdf",
      "pages": 3,
@@ -710,7 +710,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-circles-triangles-position/priority-pre.pdf",
      "key": "pk-circles-triangles-position/priority-pre-key.pdf",
      "pages": 3,
@@ -935,7 +935,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-circles-triangles-position/priority-post.pdf",
      "key": "pk-circles-triangles-position/priority-post-key.pdf",
      "pages": 3,
@@ -1241,7 +1241,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-circles-triangles-position/essential-pre.pdf",
      "key": "pk-circles-triangles-position/essential-pre-key.pdf",
      "pages": 2,
@@ -1394,7 +1394,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-circles-triangles-position/essential-post.pdf",
      "key": "pk-circles-triangles-position/essential-post-key.pdf",
      "pages": 2,

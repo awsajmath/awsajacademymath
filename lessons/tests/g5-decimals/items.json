@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G5.NBT.3",
  "name": "Decimals",
  "grade": "G5",
@@ -191,43 +191,43 @@
       "level": "WARN",
       "where": "G5.NBT.3 Standard",
       "rule": "sampled",
-      "msg": "\"Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left\" (G5_Compare_digit_values, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left\" (G5_Compare_digit_values, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Standard",
       "rule": "sampled",
-      "msg": "\"Read and write decimals to thousandths in word form and expanded form\" (G5_Read_write_decimals_thousandths, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Read and write decimals to thousandths in word form and expanded form\" (G5_Read_write_decimals_thousandths, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Standard",
       "rule": "sampled",
-      "msg": "\"Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern\" (G5_Powers_of_10_with_exponents, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern\" (G5_Powers_of_10_with_exponents, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Standard",
       "rule": "sampled",
-      "msg": "\"Multiply decimals by decimals\" (G5_Multiply_decimals_by_decimals, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply decimals by decimals\" (G5_Multiply_decimals_by_decimals, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Standard",
       "rule": "sampled",
-      "msg": "\"Divide decimals by integers\" (G5_Divide_decimals_by_integers, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Divide decimals by integers\" (G5_Divide_decimals_by_integers, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Standard",
       "rule": "sampled",
-      "msg": "\"Divide by a decimal\" (G5_Divide_by_a_decimal, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Divide by a decimal\" (G5_Divide_by_a_decimal, W08) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g5-decimals/standard-pre.pdf",
      "key": "g5-decimals/standard-pre-key.pdf",
      "pages": 3,
@@ -549,7 +549,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g5-decimals/standard-post.pdf",
      "key": "g5-decimals/standard-post-key.pdf",
      "pages": 3,
@@ -1039,43 +1039,43 @@
       "level": "WARN",
       "where": "G5.NBT.3 Priority",
       "rule": "sampled",
-      "msg": "\"Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left\" (G5_Compare_digit_values, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left\" (G5_Compare_digit_values, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Priority",
       "rule": "sampled",
-      "msg": "\"Read and write decimals to thousandths in word form and expanded form\" (G5_Read_write_decimals_thousandths, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Read and write decimals to thousandths in word form and expanded form\" (G5_Read_write_decimals_thousandths, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Priority",
       "rule": "sampled",
-      "msg": "\"Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern\" (G5_Powers_of_10_with_exponents, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern\" (G5_Powers_of_10_with_exponents, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Priority",
       "rule": "sampled",
-      "msg": "\"Multiply decimals by decimals\" (G5_Multiply_decimals_by_decimals, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply decimals by decimals\" (G5_Multiply_decimals_by_decimals, W09) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Priority",
       "rule": "sampled",
-      "msg": "\"Divide decimals by integers\" (G5_Divide_decimals_by_integers, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Divide decimals by integers\" (G5_Divide_decimals_by_integers, W09) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Priority",
       "rule": "sampled",
-      "msg": "\"Divide by a decimal\" (G5_Divide_by_a_decimal, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Divide by a decimal\" (G5_Divide_by_a_decimal, W09) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g5-decimals/priority-pre.pdf",
      "key": "g5-decimals/priority-pre-key.pdf",
      "pages": 3,
@@ -1397,7 +1397,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g5-decimals/priority-post.pdf",
      "key": "g5-decimals/priority-post-key.pdf",
      "pages": 3,
@@ -1857,31 +1857,31 @@
       "level": "WARN",
       "where": "G5.NBT.3 Essential",
       "rule": "sampled",
-      "msg": "\"Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left\" (G5_Compare_digit_values, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left\" (G5_Compare_digit_values, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Essential",
       "rule": "sampled",
-      "msg": "\"Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern\" (G5_Powers_of_10_with_exponents, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern\" (G5_Powers_of_10_with_exponents, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Essential",
       "rule": "sampled",
-      "msg": "\"Multiply decimals by decimals\" (G5_Multiply_decimals_by_decimals, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply decimals by decimals\" (G5_Multiply_decimals_by_decimals, W09) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Essential",
       "rule": "sampled",
-      "msg": "\"Divide by a decimal\" (G5_Divide_by_a_decimal, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Divide by a decimal\" (G5_Divide_by_a_decimal, W09) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g5-decimals/essential-pre.pdf",
      "key": "g5-decimals/essential-pre-key.pdf",
      "pages": 3,
@@ -2209,7 +2209,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g5-decimals/essential-post.pdf",
      "key": "g5-decimals/essential-post-key.pdf",
      "pages": 3,

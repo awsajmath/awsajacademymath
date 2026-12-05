@@ -249,7 +249,7 @@
       "level": "WARN",
       "where": "G1.G.1 Standard",
       "rule": "sampled",
-      "msg": "\"Sort 2D shapes\" (G1_Sort_2D_shapes, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Sort 2D shapes\" (G1_Sort_2D_shapes, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",

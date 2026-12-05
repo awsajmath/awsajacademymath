@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.G.3",
  "name": "Shapes with 4 Sides; Day & Night",
  "grade": "PK",
@@ -168,7 +168,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-shapes-with-4-sides-day-night/standard-pre.pdf",
      "key": "pk-shapes-with-4-sides-day-night/standard-pre-key.pdf",
      "pages": 3,
@@ -395,7 +395,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-shapes-with-4-sides-day-night/standard-post.pdf",
      "key": "pk-shapes-with-4-sides-day-night/standard-post-key.pdf",
      "pages": 3,
@@ -781,7 +781,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-shapes-with-4-sides-day-night/priority-pre.pdf",
      "key": "pk-shapes-with-4-sides-day-night/priority-pre-key.pdf",
      "pages": 3,
@@ -1008,7 +1008,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-shapes-with-4-sides-day-night/priority-post.pdf",
      "key": "pk-shapes-with-4-sides-day-night/priority-post-key.pdf",
      "pages": 3,
@@ -1362,7 +1362,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-shapes-with-4-sides-day-night/essential-pre.pdf",
      "key": "pk-shapes-with-4-sides-day-night/essential-pre-key.pdf",
      "pages": 2,
@@ -1517,7 +1517,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-shapes-with-4-sides-day-night/essential-post.pdf",
      "key": "pk-shapes-with-4-sides-day-night/essential-post-key.pdf",
      "pages": 2,

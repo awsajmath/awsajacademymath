@@ -1,5 +1,5 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.geometry.G1",
  "name": "Geometry, Grade 1",
  "grade": "G1",
@@ -257,37 +257,37 @@
       "level": "WARN",
       "where": "RUNG.geometry.G1 Rung",
       "rule": "sampled",
-      "msg": "\"Count vertices on 2D shapes\" (G1_Count_vertices_on_2D_shapes, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count vertices on 2D shapes\" (G1_Count_vertices_on_2D_shapes, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Rung",
       "rule": "sampled",
-      "msg": "\"Sort 2D shapes\" (G1_Sort_2D_shapes, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Sort 2D shapes\" (G1_Sort_2D_shapes, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Rung",
       "rule": "sampled",
-      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W15) has no problem that makes a test item"
+      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W15) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Rung",
       "rule": "sampled",
-      "msg": "\"Sort 3D shapes\" (G1_Sort_3D_shapes, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Sort 3D shapes\" (G1_Sort_3D_shapes, W14) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Rung",
       "rule": "sampled",
-      "msg": "\"Describe movement and turns\" (G1_Describe_movement_and_turns, W19) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Describe movement and turns\" (G1_Describe_movement_and_turns, W19) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-geometry-g1/rung-pre.pdf",
      "key": "rung-geometry-g1/rung-pre-key.pdf",
      "pages": 3,
@@ -580,7 +580,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-geometry-g1/rung-post.pdf",
      "key": "rung-geometry-g1/rung-post-key.pdf",
      "pages": 3,

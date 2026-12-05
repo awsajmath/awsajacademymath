@@ -240,7 +240,7 @@ FC = lambda d, sh=1: [{"k": "fractioncircles", "den": d, "shaded": sh}]
 INTROS = {
     "prereq": [("In this problem we count the squares that cover a rectangle.", GT(2, 4)), ("In this problem we find halves.", FB(2, 1)),
                ("In this problem we name one fourth.", FC(4))],
-    "ido": [("In this problem we name each part of a rectangle.", FB(4, 1)), ("In this problem we count squares to test equal parts.", GT(4, 4)),
+    "ido": [("In this problem we name each part of a rectangle.", FB(4, 1)), ("In this problem we count squares to check equal parts.", GT(4, 4)),
             ("In this problem we check if 4 parts are fourths.", GT(2, 4))],
     "wedo": [("In this problem we split a rectangle into 3 equal parts.", GT(3, 6)), ("In this problem we name a part of a hexagon.", PB),
              ("In this problem we compare squares and strips.", GT(4, 4)), ("In this problem we check a circle for fourths.", FC(4))],

@@ -200,7 +200,7 @@
       "level": "WARN",
       "where": "G2.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"The 3 times table\" (G2_The_3_times_table, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"The 3 times table\" (G2_The_3_times_table, W11) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
@@ -1037,7 +1037,7 @@
       "level": "WARN",
       "where": "G2.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"The 3 times table\" (G2_The_3_times_table, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"The 3 times table\" (G2_The_3_times_table, W11) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
@@ -1874,7 +1874,7 @@
       "level": "WARN",
       "where": "G2.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"The 3 times table\" (G2_The_3_times_table, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"The 3 times table\" (G2_The_3_times_table, W11) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
