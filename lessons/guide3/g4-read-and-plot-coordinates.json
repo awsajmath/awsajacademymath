@@ -120,15 +120,69 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What are the coordinates of A, B and C?",
+   "say": "Start at the origin: go across first, then up.",
+   "ask": "Where is B?",
    "look_for": {
-    "right": "1: A (1, 7), B (6, 9), C (8, 2) · 2: D (3, 8), E (6, 2), F (0, 4) on the y-axis. · 3: Q · 4: Any (x, 5), for example (6, 5) and (9, 5). · 5: A straight line. Next: (7, 8). · 6: D (1, 5) · 7: (2, 6)",
-    "mistake": "1: writes A (7, 1): goes up first, then across."
+    "right": "A (1, 7), B (6, 9), C (8, 2)",
+    "mistake": "Plots (7, 0) on the x-axis."
    }
   },
   {
    "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What are the coordinates of A, B and C?",
+   "look_for": {
+    "right": "D (3, 8), E (6, 2), F (0, 4) on the y-axis.",
+    "mistake": "1: writes A (7, 1): goes up first, then across."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "Q",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What are the coordinates of A, B and C?",
+   "look_for": {
+    "right": "Any (x, 5), for example (6, 5) and (9, 5).",
+    "mistake": "1: writes A (7, 1): goes up first, then across."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Start at the origin: go across first, then up.",
+   "ask": "Where is B?",
+   "look_for": {
+    "right": "B on the y-axis at 7.",
+    "mistake": "Plots (7, 0) on the x-axis."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What are the coordinates of A, B and C?",
+   "look_for": {
+    "right": "D (1, 5)",
+    "mistake": "1: writes A (7, 1): goes up first, then across."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What are the coordinates of A, B and C?",
+   "look_for": {
+    "right": "(2, 6)",
+    "mistake": "1: writes A (7, 1): goes up first, then across."
+   }
+  },
+  {
+   "n": 21,
    "say": "Mark your own work with a colored pen.",
    "ask": "What are the coordinates of A, B and C?",
    "look_for": {
@@ -137,7 +191,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 22,
    "say": "Work alone and show me what you learned today.",
    "ask": "What are the coordinates of A?",
    "look_for": {
@@ -146,7 +200,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 23,
    "say": "Pick points where the 2 numbers match.",
    "ask": "What do you notice?",
    "look_for": {
@@ -155,7 +209,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 24,
    "say": "Start at the origin: go across first, then up.",
    "ask": "Where is B?",
    "look_for": {

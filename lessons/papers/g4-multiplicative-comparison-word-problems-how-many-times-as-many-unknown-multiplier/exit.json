@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Multiplicative_comparison_word_problems-exit-1",
+   "n": 1,
+   "prompt": "A rope is 45 feet long. A string is 9 feet long. How many times as long is the rope?",
+   "kind": "text",
+   "answer_line": "45 = n × 9, n = ___\n___ times as long",
+   "read_aloud": "Say: \"A rope is 45 feet long. A string is 9 feet long. How many times as long is the rope?\"",
+   "ccss": "4.OA.A.2",
+   "source_lesson": {
+    "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
+    "url": "lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
+    "problem": "Exit 1"
+   },
+   "answer": "n = 45 ÷ 9 = 5. 5 times as long.",
+   "answer_full": "n = 45 ÷ 9 = 5. 5 times as long.",
+   "work": "<p class=\"frame\">45 = n × 9,  n = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> times as long</p>",
+   "teacher": {
+    "introduce": "In this problem we compare a rope and a string.",
+    "ell": "Read the question aloud. Point to “times as long”.",
+    "tier2": "Times table square allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G4_Multiplicative_comparison_word_problems-exit-2",
+   "n": 2,
+   "prompt": "Lily has QR 28. That is 4 times as much as Sam has. How much does Sam have?",
+   "kind": "text",
+   "answer_line": "28 = 4 × s, s = ___\nSam has QR ___",
+   "read_aloud": "Say: \"Lily has QR 28. That is 4 times as much as Sam has. How much does Sam have?\"",
+   "ccss": "4.OA.A.2",
+   "source_lesson": {
+    "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
+    "url": "lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
+    "problem": "Exit 2"
+   },
+   "answer": "s = 28 ÷ 4 = 7. Sam has QR 7.",
+   "answer_full": "s = 28 ÷ 4 = 7. Sam has QR 7.",
+   "work": "<p class=\"frame\">28 = 4 × s,  s = <span class=\"box\"></span></p><p class=\"frame\">Sam has QR <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem Sam has less money.",
+    "ell": "Read the question aloud. Point to “that is 4 times as much as”.",
+    "tier2": "Read aloud and allow cubes or a times table square."
+   }
+  }
+ ]
+}

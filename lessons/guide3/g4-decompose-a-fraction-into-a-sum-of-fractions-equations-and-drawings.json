@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 5 = 2 + ___?",
    "look_for": {
-    "right": "5: 3 eighths (3/8) · 6: 5/5 · 7: 3",
+    "right": "5: 3 eighths ( 3/8 ) · 6: 5/5 · 7: 3",
     "mistake": "Writes 7: adds 5 + 2."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 5 = 2 + ___?",
    "look_for": {
-    "right": "5: 3 eighths (3/8) · 6: 5/5 · 7: 3",
+    "right": "5: 3 eighths ( 3/8 ) · 6: 5/5 · 7: 3",
     "mistake": "Writes 7: adds 5 + 2."
    }
   },
@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5/8 = 2/8 + 3/8 · 2: 6/7 = 1/7 + 2/7 + 3/7 · 3: 4/5 = 1/5 + 1/5 + 1/5 + 1/5 · 4: 2 3/5 = 5/5 + 5/5 + 3/5",
+    "right": "5/8 = 2/8 + 3/8",
     "mistake": "Writes 4/5 = 2/5 + 2/5 for problem 3: uses parts that are not unit fractions."
    }
   },
@@ -132,12 +132,39 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5/8 = 2/8 + 3/8 · 2: 6/7 = 1/7 + 2/7 + 3/7 · 3: 4/5 = 1/5 + 1/5 + 1/5 + 1/5 · 4: 2 3/5 = 5/5 + 5/5 + 3/5",
+    "right": "6/7 = 1/7 + 2/7 + 3/7",
     "mistake": "Writes 4/5 = 2/5 + 2/5 for problem 3: uses parts that are not unit fractions."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "4/5 = 1/5 + 1/5 + 1/5 + 1/5",
+    "mistake": "Writes 4/5 = 2/5 + 2/5 for problem 3: uses parts that are not unit fractions."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "2 3/5 = 5/5 + 5/5 + 3/5",
+    "mistake": "Writes 4/5 = 2/5 + 2/5 for problem 3: uses parts that are not unit fractions."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 5/8 = 2/8 + 3/8 · 2: 6/7 = 1/7 + 2/7 + 3/7 · 3: 4/5 = 1/5 + 1/5 + 1/5 + 1/5 · 4: 2 3/5 = 5/5 + 5/5 + 3/5",
+    "mistake": "Writes 4/5 = 2/5 + 2/5 for problem 3: uses parts that are not unit fractions."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What are two ways to write 4/6 as a sum?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "Count the jumps, not the lines.",
    "ask": "What is 6/10 as a sum?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Check that the top numbers make 5.",
    "ask": "What are two ways to write 5/7?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "The top numbers must add up, and the bottom stays the same.",
    "ask": "What are the missing numerators?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "The bottom number stays the same when you split.",
    "ask": "What is Tiny's mistake?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Count the parts in the whole bar first.",
    "ask": "What is 1 2/5 as a sum?",
    "look_for": {

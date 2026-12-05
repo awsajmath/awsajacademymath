@@ -226,7 +226,7 @@ PTS = {
     "square": [(0, 0), (1.2, 0), (1.2, 1.2), (0, 1.2)],
     "square_turned": [(0.75, 0), (1.5, 0.75), (0.75, 1.5), (0, 0.75)],
     "rectangle": [(0, 0), (1.9, 0), (1.9, 1.0), (0, 1.0)],
-    "rhombus": [(0.45, 0), (1.5, 0), (1.05, 1.0), (0, 1.0)],
+    "rhombus": [(0.45, 0), (1.5466, 0), (1.0966, 1.0), (0, 1.0)],   # all 4 sides 1.0966 (picture fixes G4)
     "kite": [(0.6, 0), (1.2, 0.45), (0.6, 1.5), (0, 0.45)],
     "quad": [(0, 0.25), (1.25, 0), (1.55, 1.05), (0.2, 1.25)],
     "trapezoid": [(0.45, 0), (1.35, 0), (1.8, 1.0), (0, 1.0)],
@@ -293,10 +293,22 @@ def pshape(kind, s=110, fill=None, ticks=False, labels=None, unit="cm", fs=30, s
     box = []
     cx = sum(p[0] for p in P) / n if out is None else pad + out[0] * s
     cy = sum(p[1] for p in P) / n if out is None else pady + out[1] * s
+    # picture fixes (G4): equal-side marks only on sides that really are equal (1 mark for one set of equal sides,
+    # 2 marks for the next set); a side with no equal partner gets none. Regular shapes still get 1 mark on every side.
+    tk = [0] * n
+    if ticks:
+        ln = [math.hypot(P[(j + 1) % n][0] - P[j][0], P[(j + 1) % n][1] - P[j][1]) for j in range(n)]
+        cls = []
+        for j in range(n):
+            if tk[j]: continue
+            same = [k for k in range(n) if abs(ln[k] - ln[j]) <= 0.005 * max(ln[j], 1e-9)]
+            if len(same) > 1:
+                cls.append(same)
+                for k in same: tk[k] = len(cls)
     for j in range(n):
         (x1, y1), (x2, y2) = P[j], P[(j + 1) % n]
-        if ticks:
-            b += _tick(x1, y1, x2, y2)
+        if tk[j]:
+            b += _tick(x1, y1, x2, y2, tk[j])
         if labels and labels[j] is not None:
             mx, my = (x1 + x2) / 2, (y1 + y2) / 2
             d = math.hypot(x2 - x1, y2 - y1) or 1

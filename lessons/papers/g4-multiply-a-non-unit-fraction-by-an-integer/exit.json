@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply a non-unit fraction by an integer",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Multiply_a_non_unit_fraction_by_an_integer-exit-1",
+   "n": 1,
+   "prompt": "Multiply.",
+   "kind": "text",
+   "answer_line": "2/9 × 4 = ___ / ___",
+   "read_aloud": "Say: \"Multiply.\"",
+   "ccss": "4.NF.B.4",
+   "source_lesson": {
+    "title": "Multiply a non-unit fraction by an integer",
+    "url": "lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
+    "problem": "Exit 1"
+   },
+   "answer": "8/9",
+   "answer_full": "8/9",
+   "work": "<p class=\"frame\">2/9 × 4 = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
+   "teacher": {
+    "introduce": "In this problem we multiply a fraction.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow fraction strips."
+   }
+  },
+  {
+   "id": "G4_Multiply_a_non_unit_fraction_by_an_integer-exit-2",
+   "n": 2,
+   "prompt": "Multiply. Write a mixed number.",
+   "kind": "text",
+   "answer_line": "4/5 × 3 = ___ / ___ = ___ ___ / ___",
+   "read_aloud": "Say: \"Multiply. Write a mixed number.\"",
+   "ccss": "4.NF.B.4",
+   "source_lesson": {
+    "title": "Multiply a non-unit fraction by an integer",
+    "url": "lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
+    "problem": "Exit 2"
+   },
+   "answer": "12/5 = 2 2/5",
+   "answer_full": "12/5 = 2 2/5",
+   "work": "<p class=\"frame\">4/5 × 3 = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span> = <span class=\"box\"></span><span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
+   "teacher": {
+    "introduce": "In this problem we multiply and convert.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow the mixed numbers tool."
+   }
+  }
+ ]
+}

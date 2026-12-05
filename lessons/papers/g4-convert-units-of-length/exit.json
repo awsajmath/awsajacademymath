@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Convert units of length",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Convert_units_of_length-exit-1",
+   "n": 1,
+   "prompt": "Convert.",
+   "kind": "number",
+   "answer_line": "16.5 m = ___ cm",
+   "read_aloud": "Say: \"Convert.\"",
+   "ccss": "4.MD.A.1, 5.MD.A.1",
+   "source_lesson": {
+    "title": "Convert units of length",
+    "url": "lessons/g4-convert-units-of-length/",
+    "problem": "Exit 1"
+   },
+   "answer": "1,650 cm",
+   "answer_full": "1,650 cm",
+   "work": "<p class=\"frame\">16.5 m = <span class=\"box\"></span> cm</p>",
+   "boxes": 4,
+   "teacher": {
+    "introduce": "In this problem we convert m to cm.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Convert_units_of_length-exit-2",
+   "n": 2,
+   "prompt": "Convert.",
+   "kind": "number",
+   "answer_line": "52,000 mm = ___ m",
+   "read_aloud": "Say: \"Convert.\"",
+   "ccss": "4.MD.A.1, 5.MD.A.1",
+   "source_lesson": {
+    "title": "Convert units of length",
+    "url": "lessons/g4-convert-units-of-length/",
+    "problem": "Exit 2"
+   },
+   "answer": "52 m",
+   "answer_full": "52 m",
+   "work": "<p class=\"frame\">52,000 mm = <span class=\"box\"></span> m</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we convert mm to m.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

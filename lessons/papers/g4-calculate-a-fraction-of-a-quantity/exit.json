@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Calculate a fraction of a quantity",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Calculate_a_fraction_of_a_quantity-exit-1",
+   "n": 1,
+   "prompt": "1/5 of 15 = 3. Use this to find 2/5 of 15.",
+   "kind": "number",
+   "answer_line": "2/5 of 15 = ___",
+   "read_aloud": "Say: \"1/5 of 15 = 3. Use this to find 2/5 of 15.\"",
+   "ccss": "4.NF.B.4",
+   "source_lesson": {
+    "title": "Calculate a fraction of a quantity",
+    "url": "lessons/g4-calculate-a-fraction-of-a-quantity/",
+    "problem": "Exit 1"
+   },
+   "answer": "6 (2 parts of 3)",
+   "answer_full": "6 (2 parts of 3)",
+   "work": "<p class=\"frame\">2/5 of 15 = <span class=\"box\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we use a unit fraction.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow counters."
+   }
+  },
+  {
+   "id": "G4_Calculate_a_fraction_of_a_quantity-exit-2",
+   "n": 2,
+   "prompt": "True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.",
+   "kind": "text",
+   "answer_line": "True False\n3/5 of 15 = ___",
+   "read_aloud": "Say: \"True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.\"",
+   "ccss": "4.NF.B.4",
+   "source_lesson": {
+    "title": "Calculate a fraction of a quantity",
+    "url": "lessons/g4-calculate-a-fraction-of-a-quantity/",
+    "problem": "Exit 2"
+   },
+   "answer": "False. 15 ÷ 5 = 3, 3 × 3 = 9. 3/5 is more than half, so it must be more than 7.",
+   "answer_full": "False. 15 ÷ 5 = 3, 3 × 3 = 9. 3/5 is more than half, so it must be more than 7.",
+   "work": "<p class=\"choices\"><span class=\"ch\">True</span><span class=\"ch\">False</span></p><p class=\"frame\">3/5 of 15 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we judge a statement.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a bar."
+   }
+  }
+ ]
+}

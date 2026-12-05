@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is 1/4 of 20?",
    "look_for": {
-    "right": "1: 5. 5. · 2: 10. 10. · 3: 18 · 4: 2/3 of 9, 9 × 2/3 and 18/3 · 5: Both: 126 ÷ 7 = 18 and 6 × 3 = 18.",
+    "right": "5. 5.",
     "mistake": "Writes 80: multiplies 4 × 20."
    }
   },
@@ -123,12 +123,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 1/4 of 20?",
    "look_for": {
-    "right": "1: 5. 5. · 2: 10. 10. · 3: 18 · 4: 2/3 of 9, 9 × 2/3 and 18/3 · 5: Both: 126 ÷ 7 = 18 and 6 × 3 = 18.",
+    "right": "10. 10.",
     "mistake": "Writes 80: multiplies 4 × 20."
    }
   },
   {
    "n": 15,
+   "say": "Work out each one before you circle.",
+   "ask": "Which ones are true?",
+   "look_for": {
+    "right": "18 (24 ÷ 4 = 6, 6 × 3 = 18)",
+    "mistake": "Circles False for 4 × 3/10 = 12/10: thinks the denominator is multiplied too."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work out each one before you circle.",
+   "ask": "Which ones are true?",
+   "look_for": {
+    "right": "2/3 of 9. 9 × 2/3 . 18/3 . (All are 6.)",
+    "mistake": "Circles False for 4 × 3/10 = 12/10: thinks the denominator is multiplied too."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 1/4 of 20?",
+   "look_for": {
+    "right": "18",
+    "mistake": "Writes 80: multiplies 4 × 20."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 1/4 of 20?",
+   "look_for": {
+    "right": "1: 5. 5. · 2: 10. 10. · 3: 18 (24 ÷ 4 = 6, 6 × 3 = 18) · 4: 2/3 of 9. 9 × 2/3 . 18/3 . (All are 6.) · 5: Both: 126 ÷ 7 = 18 and 6 × 3 = 18. Annie's way uses smaller numbers.",
+    "mistake": "Writes 80: multiplies 4 × 20."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "Are 3/5 of 10 and 10 × 3/5 the same?",
    "look_for": {
@@ -137,7 +173,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 20,
    "say": "Work out each one before you circle.",
    "ask": "Which ones are true?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Work out 3/10 × 5, then look at every choice.",
    "ask": "What is 3/10 of 5?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Find each day's boxes first, then subtract.",
    "ask": "How many boxes are left?",
    "look_for": {
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Find 1 fifth of 25, then 4 fifths.",
    "ask": "What is 4/5 of 25?",
    "look_for": {

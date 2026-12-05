@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Thousandths as decimals",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Thousandths_as_decimals-exit-1",
+   "n": 1,
+   "prompt": "Write the sum as a decimal.",
+   "kind": "text",
+   "answer_line": "6/10 + 2/100 + 5/1000 = ___",
+   "read_aloud": "Say: \"Write the sum as a decimal.\"",
+   "ccss": "4.NBT.A.1, 5.NBT.A.3",
+   "source_lesson": {
+    "title": "Thousandths as decimals",
+    "url": "lessons/g4-thousandths-as-decimals/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.625",
+   "answer_full": "0.625",
+   "work": "<p class=\"big\"><span class=\"sfrac\"><span class=\"fn\">6</span><span class=\"fd\">10</span></span> + <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">100</span></span> + <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">1000</span></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write a fraction sum as a decimal.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a chart."
+   }
+  },
+  {
+   "id": "G4_Thousandths_as_decimals-exit-2",
+   "n": 2,
+   "prompt": "Write the number: 2 ones, 4 tenths and 2 thousandths.",
+   "kind": "text",
+   "answer_line": "The number is ___",
+   "read_aloud": "Say: \"Write the number: 2 ones, 4 tenths and 2 thousandths.\"",
+   "ccss": "4.NBT.A.1, 5.NBT.A.3",
+   "source_lesson": {
+    "title": "Thousandths as decimals",
+    "url": "lessons/g4-thousandths-as-decimals/",
+    "problem": "Exit 2"
+   },
+   "answer": "2.402",
+   "answer_full": "2.402",
+   "work": "<p class=\"frame\">The number is <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write a number with an empty column.",
+    "ell": "Read it aloud. Point to the box.",
+    "tier2": "Allow a chart."
+   }
+  }
+ ]
+}

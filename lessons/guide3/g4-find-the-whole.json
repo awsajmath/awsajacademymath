@@ -111,33 +111,15 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 30 · 2: b) 54 (45 ÷ 5 = 9, 9 × 6 = 54) · 3: A: 1 part 10, whole 40. B: 1 part 6, whole 36. A is greater.",
+    "right": "30",
     "mistake": "Divides the part by the denominator instead of finding 1 part and multiplying."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
-   "look_for": {
-    "right": "1: 30 · 2: b) 54 (45 ÷ 5 = 9, 9 × 6 = 54) · 3: A: 1 part 10, whole 40. B: 1 part 6, whole 36. A is greater.",
-    "mistake": "Divides the part by the denominator instead of finding 1 part and multiplying."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is the whole if 1/5 is 9?",
-   "look_for": {
-    "right": "1: 45 (9 × 5) · 2: 4. 28 (4 × 7).",
-    "mistake": "Divides 9 by 5 instead of multiplying."
-   }
-  },
-  {
-   "n": 16,
    "say": "Find 1 part first.",
    "ask": "What is the whole?",
    "look_for": {
@@ -146,7 +128,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 15,
    "say": "Multiply 1 part by the denominator.",
    "ask": "What is the whole?",
    "look_for": {
@@ -155,7 +137,16 @@
    }
   },
   {
-   "n": 18,
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "b) 54 (45 ÷ 5 = 9, 9 × 6 = 54)",
+    "mistake": "Divides the part by the denominator instead of finding 1 part and multiplying."
+   }
+  },
+  {
+   "n": 17,
    "say": "Find 1 part first in each one.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -164,7 +155,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 18,
    "say": "The 100 ml left is 1 fourth of the bottle.",
    "ask": "How much juice was in the full bottle?",
    "look_for": {
@@ -173,7 +164,34 @@
    }
   },
   {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "A: 1 part 10, whole 40. B: 1 part 6, whole 36. A is greater.",
+    "mistake": "Divides the part by the denominator instead of finding 1 part and multiplying."
+   }
+  },
+  {
    "n": 20,
+   "say": "Find 1 part first in each one.",
+   "ask": "Which sentences are true?",
+   "look_for": {
+    "right": "1: 30 · 2: 15. 45. · 3: 56 (7 × 8) · 4: b) 54 (45 ÷ 5 = 9, 9 × 6 = 54) · 5: True. False (18). True. · 6: 100 ml is 1/4 . Whole: 100 × 4 = 400 ml. · 7: A: 1 part 10, whole 40. B: 1 part 6, whole 36. A is greater.",
+    "mistake": "Says True for 2/3 is 12: multiplies 12 by 3."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the whole if 1/5 is 9?",
+   "look_for": {
+    "right": "1: 45 (9 × 5) · 2: 4. 28 (4 × 7).",
+    "mistake": "Divides 9 by 5 instead of multiplying."
+   }
+  },
+  {
+   "n": 22,
    "say": "Find the whole, then take away the books.",
    "ask": "How much is left?",
    "look_for": {

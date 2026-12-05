@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply up to a 4-digit number by a 1-digit number",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Multiply_up_to_4digit_by_1digit-exit-1",
+   "n": 1,
+   "prompt": "Multiply. Use the column method.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Multiply. Use the column method.\" Point to the picture.",
+   "ccss": "4.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply up to a 4-digit number by a 1-digit number",
+    "url": "lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
+    "problem": "Exit 1"
+   },
+   "answer": "8,580",
+   "answer_full": "8,580",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 304 277\" width=\"304\" height=\"277\"><rect data-cell=\"0\" x=\"54\" y=\"4\" width=\"60\" height=\"34\" fill=\"#d3e3f8\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"84.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Th</text><rect data-cell=\"0\" x=\"114\" y=\"4\" width=\"60\" height=\"34\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"144.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect data-cell=\"0\" x=\"174\" y=\"4\" width=\"60\" height=\"34\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"204.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect data-cell=\"0\" x=\"234\" y=\"4\" width=\"60\" height=\"34\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"264.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect data-cell=\"0\" x=\"54\" y=\"38\" width=\"60\" height=\"66\" fill=\"white\" stroke=\"#b9c2cc\" stroke-width=\"1.2\"/><text x=\"84.0\" y=\"86.1\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">1</text><rect data-cell=\"0\" x=\"114\" y=\"38\" width=\"60\" height=\"66\" fill=\"white\" stroke=\"#b9c2cc\" stroke-width=\"1.2\"/><text x=\"144.0\" y=\"86.1\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">4</text><rect data-cell=\"0\" x=\"174\" y=\"38\" width=\"60\" height=\"66\" fill=\"white\" stroke=\"#b9c2cc\" stroke-width=\"1.2\"/><text x=\"204.0\" y=\"86.1\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">3</text><rect data-cell=\"0\" x=\"234\" y=\"38\" width=\"60\" height=\"66\" fill=\"white\" stroke=\"#b9c2cc\" stroke-width=\"1.2\"/><text x=\"264.0\" y=\"86.1\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">0</text><rect data-cell=\"0\" x=\"54\" y=\"104\" width=\"60\" height=\"66\" fill=\"white\" stroke=\"#b9c2cc\" stroke-width=\"1.2\"/><rect data-cell=\"0\" x=\"114\" y=\"104\" width=\"60\" height=\"66\" fill=\"white\" stroke=\"#b9c2cc\" stroke-width=\"1.2\"/><rect data-cell=\"0\" x=\"174\" y=\"104\" width=\"60\" height=\"66\" fill=\"white\" stroke=\"#b9c2cc\" stroke-width=\"1.2\"/><rect data-cell=\"0\" x=\"234\" y=\"104\" width=\"60\" height=\"66\" fill=\"white\" stroke=\"#b9c2cc\" stroke-width=\"1.2\"/><text x=\"264.0\" y=\"152.1\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"27.0\" y=\"152.1\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">×</text><line x1=\"42\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"#222\" stroke-width=\"3.5\"/><rect data-cell=\"0\" x=\"54\" y=\"173\" width=\"60\" height=\"66\" fill=\"white\" stroke=\"#b9c2cc\" stroke-width=\"1.2\"/><rect data-cell=\"0\" x=\"114\" y=\"173\" width=\"60\" height=\"66\" fill=\"white\" stroke=\"#b9c2cc\" stroke-width=\"1.2\"/><rect data-cell=\"0\" x=\"174\" y=\"173\" width=\"60\" height=\"66\" fill=\"white\" stroke=\"#b9c2cc\" stroke-width=\"1.2\"/><rect data-cell=\"0\" x=\"234\" y=\"173\" width=\"60\" height=\"66\" fill=\"white\" stroke=\"#b9c2cc\" stroke-width=\"1.2\"/><rect data-cell=\"0\" x=\"54\" y=\"239\" width=\"60\" height=\"30\" fill=\"#fbfbfb\" stroke=\"#d4d9de\" stroke-width=\"1\"/><rect data-cell=\"0\" x=\"114\" y=\"239\" width=\"60\" height=\"30\" fill=\"#fbfbfb\" stroke=\"#d4d9de\" stroke-width=\"1\"/><rect data-cell=\"0\" x=\"174\" y=\"239\" width=\"60\" height=\"30\" fill=\"#fbfbfb\" stroke=\"#d4d9de\" stroke-width=\"1\"/><rect data-cell=\"0\" x=\"234\" y=\"239\" width=\"60\" height=\"30\" fill=\"#fbfbfb\" stroke=\"#d4d9de\" stroke-width=\"1\"/><line x1=\"42\" y1=\"271\" x2=\"300\" y2=\"271\" stroke=\"#222\" stroke-width=\"3.5\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we multiply with a 0 digit.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Multiply_up_to_4digit_by_1digit-exit-2",
+   "n": 2,
+   "prompt": "Estimate 2,607 × 4. Then multiply.",
+   "kind": "text",
+   "answer_line": "Estimate: ___\n2,607 × 4 = ___",
+   "read_aloud": "Say: \"Estimate 2,607 × 4. Then multiply.\"",
+   "ccss": "4.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply up to a 4-digit number by a 1-digit number",
+    "url": "lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
+    "problem": "Exit 2"
+   },
+   "answer": "about 10,400 (2,600 × 4) or 12,000 (3,000 × 4); 10,428",
+   "answer_full": "about 10,400 (2,600 × 4) or 12,000 (3,000 × 4); 10,428",
+   "work": "<p class=\"frame\">Estimate: <span class=\"box\"></span></p><p class=\"frame\">2,607 × 4 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we estimate, then multiply.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

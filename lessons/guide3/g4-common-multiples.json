@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 10, 20 and 30 · 2: 14, 28, 42 · 3: 31 March (30 is the first common multiple of 3 and 10)",
+    "right": "10, 20 and 30",
     "mistake": "Multiplies the two numbers and misses smaller common multiples."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 10, 20 and 30 · 2: 14, 28, 42 · 3: 31 March (30 is the first common multiple of 3 and 10)",
+    "right": "14, 28, 42",
     "mistake": "Multiplies the two numbers and misses smaller common multiples."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "31 March (30 is the first common multiple of 3 and 10)",
+    "mistake": "Multiplies the two numbers and misses smaller common multiples."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 10, 20 and 30 · 2: 14, 28, 42 · 3: 31 March (30 is the first common multiple of 3 and 10)",
+    "mistake": "Multiplies the two numbers and misses smaller common multiples."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What are the first three common multiples of 3 and 6?",
    "look_for": {
@@ -146,7 +164,16 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
+   "say": "Keep the same step each time.",
+   "ask": "What are the common multiples of 3 and 9?",
+   "look_for": {
+    "right": "8:30 (30 is the first common multiple of 10 and 15)",
+    "mistake": "Writes 27 only: misses 9 and 18."
+   }
+  },
+  {
+   "n": 20,
    "say": "Keep the same step each time.",
    "ask": "What are the common multiples of 3 and 9?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Check both times tables, because one is not enough.",
    "ask": "Is 20 a common multiple of 4 and 6?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "A common multiple is shaded and ringed.",
    "ask": "What are the common multiples of 6 and 9?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "The first common multiple is the smallest one.",
    "ask": "What is the first common multiple of 9 and 12?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Find multiples of 9 that are also multiples of 5.",
    "ask": "Which common multiple of 5 and 9 is between 60 and 100?",
    "look_for": {

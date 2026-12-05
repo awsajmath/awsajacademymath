@@ -123,7 +123,7 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 15, 20, 25 · 2: a) 34 (40, 38, 36, 34) · 3: 14, 16, 18, 20 · 4: 63, 56, 49 · 5: Rule: add 3. 15, 18 · 6: True. False (30, 27, 24, 21). True. · 7: Rule: subtract 3. 42 and 36 · 8: No: 7, 11, 15, 19, 23, 27, 31 (it jumps from 27 to 31).",
+    "right": "15, 20, 25",
     "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
    }
   },
@@ -132,12 +132,75 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 15, 20, 25 · 2: a) 34 (40, 38, 36, 34) · 3: 14, 16, 18, 20 · 4: 63, 56, 49 · 5: Rule: add 3. 15, 18 · 6: True. False (30, 27, 24, 21). True. · 7: Rule: subtract 3. 42 and 36 · 8: No: 7, 11, 15, 19, 23, 27, 31 (it jumps from 27 to 31).",
+    "right": "a) 34 (40, 38, 36, 34)",
     "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "14, 16, 18, 20",
+    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "63, 56, 49",
+    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "Rule: add 3. 15, 18",
+    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "True. False (30, 27, 24, 21). True.",
+    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "Rule: subtract 3. 42 and 36",
+    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "No: 7, 11, 15, 19, 23, 27, 31 (it jumps from 27 to 31).",
+    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 15, 20, 25 · 2: a) 34 (40, 38, 36, 34) · 3: 14, 16, 18, 20 · 4: 63, 56, 49 · 5: Rule: add 3. 15, 18 · 6: True. False (30, 27, 24, 21). True. · 7: Rule: subtract 3. 42 and 36 · 8: No: 7, 11, 15, 19, 23, 27, 31 (it jumps from 27 to 31).",
+    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+   }
+  },
+  {
+   "n": 23,
    "say": "Work alone and show me what you learned today.",
    "ask": "What are the next numbers?",
    "look_for": {

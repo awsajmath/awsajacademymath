@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 6/7 · 2: 15/8 = 1 7/8 · 3: No. Tiny multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7.",
+    "right": "6/7",
     "mistake": "Writes 6/21 for 2/7 × 3: multiplies the denominator too."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 6/7 · 2: 15/8 = 1 7/8 · 3: No. Tiny multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7.",
+    "right": "15/8 = 1 7/8",
     "mistake": "Writes 6/21 for 2/7 × 3: multiplies the denominator too."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "No. Tiny multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7.",
+    "mistake": "Writes 6/21 for 2/7 × 3: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 6/7 · 2: 15/8 = 1 7/8 · 3: No. Tiny multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7 .",
+    "mistake": "Writes 6/21 for 2/7 × 3: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 4/5 × 3 as a mixed number?",
    "look_for": {
@@ -146,7 +164,16 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "b) 9/4",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 20,
    "say": "The number of lots is the integer.",
    "ask": "What are the missing numbers?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Keep the denominator.",
    "ask": "What is 3/10 × 3?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Count the fifths, then make a mixed number.",
    "ask": "What is 3/5 × 3?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Multiply first, then make a mixed number.",
    "ask": "How many cups of rice does Amna use?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Use a times table fact.",
    "ask": "What are the missing numbers?",
    "look_for": {

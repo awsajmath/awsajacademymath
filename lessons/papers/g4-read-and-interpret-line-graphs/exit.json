@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Read and interpret line graphs",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Read_and_interpret_line_graphs-exit-1",
+   "n": 1,
+   "prompt": "The heart rate is 100 at minute 8 and 95 at minute 9. Find how much it falls.",
+   "kind": "text",
+   "answer_line": "___ − ___ = ___",
+   "read_aloud": "Say: \"The heart rate is 100 at minute 8 and 95 at minute 9. Find how much it falls.\"",
+   "ccss": "5.G.A.2",
+   "source_lesson": {
+    "title": "Read and interpret line graphs",
+    "url": "lessons/g4-read-and-interpret-line-graphs/",
+    "problem": "Exit 1"
+   },
+   "answer": "100 − 95 = 5",
+   "answer_full": "100 − 95 = 5",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> − <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find a fall.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G4_Read_and_interpret_line_graphs-exit-2",
+   "n": 2,
+   "prompt": "Can you read the exact heart rate at 2 and a half minutes? Circle Yes or No. Explain why.",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Can you read the exact heart rate at 2 and a half minutes? Circle Yes or No. Explain why.\"",
+   "ccss": "5.G.A.2",
+   "source_lesson": {
+    "title": "Read and interpret line graphs",
+    "url": "lessons/g4-read-and-interpret-line-graphs/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. There is no reading there, only an estimate.",
+   "answer_full": "No. There is no reading there, only an estimate.",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we explain.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

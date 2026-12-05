@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Equivalent fractions and decimals (tenths)",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Equivalent_fractions_and_decimals_tenths-exit-1",
+   "n": 1,
+   "prompt": "Write the fraction as a decimal.",
+   "kind": "text",
+   "answer_line": "3/10 = ___",
+   "read_aloud": "Say: \"Write the fraction as a decimal.\"",
+   "ccss": "4.NF.C.6",
+   "source_lesson": {
+    "title": "Equivalent fractions and decimals (tenths)",
+    "url": "lessons/g4-equivalent-fractions-and-decimals-tenths/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.3",
+   "answer_full": "0.3",
+   "work": "<p class=\"frame\"><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">10</span></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write a fraction as a decimal.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a fraction bar."
+   }
+  },
+  {
+   "id": "G4_Equivalent_fractions_and_decimals_tenths-exit-2",
+   "n": 2,
+   "prompt": "Write the mixed number as a decimal.",
+   "kind": "text",
+   "answer_line": "2 7/10 = ___",
+   "read_aloud": "Say: \"Write the mixed number as a decimal.\"",
+   "ccss": "4.NF.C.6",
+   "source_lesson": {
+    "title": "Equivalent fractions and decimals (tenths)",
+    "url": "lessons/g4-equivalent-fractions-and-decimals-tenths/",
+    "problem": "Exit 2"
+   },
+   "answer": "2.7",
+   "answer_full": "2.7",
+   "work": "<p class=\"frame\"><span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">10</span></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write a mixed number as a decimal.",
+    "ell": "Read it aloud. Point to the box.",
+    "tier2": "Allow 2 fraction bars."
+   }
+  }
+ ]
+}

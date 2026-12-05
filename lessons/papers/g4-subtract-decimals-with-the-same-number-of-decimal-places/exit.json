@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtract decimals with the same number of decimal places",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places-exit-1",
+   "n": 1,
+   "prompt": "Subtract in columns.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Subtract in columns.\" Point to the picture.",
+   "ccss": "4.NBT.B.4, 5.NBT.B.7",
+   "source_lesson": {
+    "title": "Subtract decimals with the same number of decimal places",
+    "url": "lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
+    "problem": "Exit 1"
+   },
+   "answer": "5.25",
+   "answer_full": "5.25",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 332\" width=\"410\" height=\"332\"><rect data-cell=\"1\" x=\"0\" y=\"0\" width=\"90.5\" height=\"60.4\" fill=\"white\" stroke=\"none\" opacity=\"0\"/><rect data-cell=\"0\" x=\"64\" y=\"4\" width=\"112\" height=\"56\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"120.0\" y=\"39.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Ones</text><rect data-cell=\"0\" x=\"176\" y=\"4\" width=\"112\" height=\"56\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"232.0\" y=\"39.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tenths</text><rect data-cell=\"0\" x=\"288\" y=\"4\" width=\"112\" height=\"56\" fill=\"#cfe6fa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"344.0\" y=\"39.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Hundredths</text><text x=\"120.0\" y=\"126.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text><text x=\"232.0\" y=\"126.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"344.0\" y=\"126.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><circle cx=\"176\" cy=\"123.04\" r=\"6\" fill=\"#222\"/><text x=\"120.0\" y=\"204.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"232.0\" y=\"204.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"344.0\" y=\"204.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><circle cx=\"176\" cy=\"201.04000000000002\" r=\"6\" fill=\"#222\"/><text x=\"32.0\" y=\"204.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">−</text><line x1=\"14\" y1=\"232\" x2=\"400\" y2=\"232\" stroke=\"#222\" stroke-width=\"5\"/><rect x=\"74\" y=\"248\" width=\"92\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect x=\"186\" y=\"248\" width=\"92\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect x=\"298\" y=\"248\" width=\"92\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><circle cx=\"176\" cy=\"297.04\" r=\"6\" fill=\"#222\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we subtract in columns.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow counters."
+   }
+  },
+  {
+   "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places-exit-2",
+   "n": 2,
+   "prompt": "Ali has QR 4.50. He spends QR 1.75. How much is left?",
+   "kind": "text",
+   "answer_line": "QR ___",
+   "read_aloud": "Say: \"Ali has QR 4.50. He spends QR 1.75. How much is left?\"",
+   "ccss": "4.NBT.B.4, 5.NBT.B.7",
+   "source_lesson": {
+    "title": "Subtract decimals with the same number of decimal places",
+    "url": "lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
+    "problem": "Exit 2"
+   },
+   "answer": "QR 2.75",
+   "answer_full": "QR 2.75",
+   "work": "<p class=\"big\">QR <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we subtract money.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow QR notes and dh coins."
+   }
+  }
+ ]
+}

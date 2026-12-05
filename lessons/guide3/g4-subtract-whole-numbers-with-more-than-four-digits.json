@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is 57,315 − 22,104?",
    "look_for": {
-    "right": "1: 35,211 · 2: 27,808 · 3: 33,841 · 4: 117,215 · 5: a) 19,000 and c) 19,500 · 6: 4,857 · 7: Jack: 19,415; total: 75,305",
+    "right": "35,211",
     "mistake": "Circles d) in problem 5: does not work out 52,800 − 31,900 = 20,900."
    }
   },
@@ -132,12 +132,57 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 57,315 − 22,104?",
    "look_for": {
-    "right": "1: 35,211 · 2: 27,808 · 3: 33,841 · 4: 117,215 · 5: a) 19,000 and c) 19,500 · 6: 4,857 · 7: Jack: 19,415; total: 75,305",
+    "right": "27,808",
     "mistake": "Circles d) in problem 5: does not work out 52,800 − 31,900 = 20,900."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 57,315 − 22,104?",
+   "look_for": {
+    "right": "33,841",
+    "mistake": "Circles d) in problem 5: does not work out 52,800 − 31,900 = 20,900."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 57,315 − 22,104?",
+   "look_for": {
+    "right": "117,215",
+    "mistake": "Circles d) in problem 5: does not work out 52,800 − 31,900 = 20,900."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 57,315 − 22,104?",
+   "look_for": {
+    "right": "a) 19,000 and c) 19,500",
+    "mistake": "Circles d) in problem 5: does not work out 52,800 − 31,900 = 20,900."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 57,315 − 22,104?",
+   "look_for": {
+    "right": "Jack: 19,415; total: 75,305",
+    "mistake": "Circles d) in problem 5: does not work out 52,800 − 31,900 = 20,900."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 57,315 − 22,104?",
+   "look_for": {
+    "right": "1: 35,211 · 2: 27,808 · 3: 33,841 · 4: 117,215 · 5: a) 19,000 and c) 19,500 · 6: Jack: 19,415; total: 75,305",
+    "mistake": "Circles d) in problem 5: does not work out 52,800 − 31,900 = 20,900."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 52,413 − 18,265?",
    "look_for": {
@@ -146,7 +191,16 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 57,315 − 22,104?",
+   "look_for": {
+    "right": "4,857",
+    "mistake": "Circles d) in problem 5: does not work out 52,800 − 31,900 = 20,900."
+   }
+  },
+  {
+   "n": 23,
    "say": "Take the bottom digit from the top digit in each column.",
    "ask": "Is Rosie right?",
    "look_for": {

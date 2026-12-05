@@ -123,7 +123,7 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 27,716 · 2: 38,448 · 3: 28,460 · 4: 84,384 · 5: a) 120,000 and c) 107,100 · 6: QR 30,000 · 7: Plane A, 3,070 km farther",
+    "right": "27,716",
     "mistake": "Forgets the 0 placeholder in the tens row."
    }
   },
@@ -132,12 +132,66 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 27,716 · 2: 38,448 · 3: 28,460 · 4: 84,384 · 5: a) 120,000 and c) 107,100 · 6: QR 30,000 · 7: Plane A, 3,070 km farther",
+    "right": "38,448",
     "mistake": "Forgets the 0 placeholder in the tens row."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "28,460",
+    "mistake": "Forgets the 0 placeholder in the tens row."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "84,384",
+    "mistake": "Forgets the 0 placeholder in the tens row."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "a) 120,000 and c) 107,100",
+    "mistake": "Forgets the 0 placeholder in the tens row."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "QR 30,000",
+    "mistake": "Forgets the 0 placeholder in the tens row."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "Plane A, 3,070 km farther",
+    "mistake": "Forgets the 0 placeholder in the tens row."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 6,396 + 21,320 = 27,716 · 2: 6,408 + 32,040 = 38,448 · 3: 28,460 · 4: 84,384 (14,064 + 70,320) · 5: a) 120,000 and c) 107,100 · 6: QR 30,000 (1,250 × 24) · 7: Plane A: 32,830 km; B: 29,760 km; 3,070 km farther",
+    "mistake": "Forgets the 0 placeholder in the tens row."
+   }
+  },
+  {
+   "n": 22,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 1,234 × 21?",
    "look_for": {
@@ -146,7 +200,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 23,
    "say": "Read Kim's tens line and check it.",
    "ask": "Is Kim's tens line right?",
    "look_for": {
@@ -155,7 +209,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 24,
    "say": "Read Tiny's tens line and check it.",
    "ask": "What is the mistake?",
    "look_for": {

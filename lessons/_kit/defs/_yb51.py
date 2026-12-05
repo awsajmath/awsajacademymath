@@ -40,7 +40,7 @@ def protractor(deg=None, R=210, base="right", fs=17, arc=True, arms=True, mark=N
     ext = R * 1.07
     pad = 10
     cx, cy = ext + pad, ext + pad
-    ri = R - 84
+    ri = R - 72          # picture fixes (G4): was R - 84; the inner numbers get a longer arc (more room)
     b = (f'<path d="M{cx-R},{cy} A{R},{R} 0 0 1 {cx+R},{cy} Z" fill="{PFILL}" fill-opacity="0.85" stroke="{INK}" stroke-width="2.4"/>'
          f'<path d="M{cx-ri},{cy} A{ri},{ri} 0 0 1 {cx+ri},{cy}" fill="none" stroke="#7a8794" stroke-width="1.4"/>')
     for v in range(181):
@@ -55,11 +55,16 @@ def protractor(deg=None, R=210, base="right", fs=17, arc=True, arms=True, mark=N
     import math as _m
     fo = min(fs, 0.86 * (R - 22 - fs * 0.5) * _m.pi / 18 / 1.68)        # assessment fix 7: 3-digit numbers fit a 10 degree step
     fi = min(fs * 0.86, 0.86 * (ri + 14 + fs * 0.36) * _m.pi / 18 / 1.68)
+    # picture fixes (G4): "100110120130" still ran together (Andika digits are about 0.6 em wide): a 3-digit number
+    # now takes at most 70% of its 10 degree step, so there is a clear gap between every 2 numbers on both scales.
+    fo = min(fo, 0.70 * (R - 24) * _m.pi / 18 / 1.8)
+    fi = min(fi, 0.70 * (ri + 14) * _m.pi / 18 / 1.8)
     for v in range(0, 181, 10):
         rot = 90 - v
         for r, val, f, col, wt in ((R - 22 - fo * 0.5, 180 - v, fo, INK, "700"), (ri + 14 + fi * 0.5, v, fi, "#2f5d93", "700")):
             x, y = _pt(cx, cy, r, v)
             if v in (0, 180):
+                if val == 180: continue      # picture fixes (G4): the end "180" sat on top of "170"; the 0s stay
                 x, y = _pt(cx, cy, r, 4 if v == 0 else 176)
             b += (f'<text x="{x:.1f}" y="{y:.1f}" {F} font-size="{f:.1f}" font-weight="{wt}" fill="{col}" text-anchor="middle" letter-spacing="-0.8" '
                   f'dominant-baseline="middle" transform="rotate({rot} {x:.1f} {y:.1f})">{val}</text>')

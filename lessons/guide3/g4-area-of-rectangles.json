@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 3 × 4 = 12. 12 square cm. · 2: 9 × 4 = 36. 36 square m. · 3: A: 6 × 6 = 36 square cm. B: 9 × ___ = 36, so the width is 4 cm.",
+    "right": "3 × 4 = 12. 12 square cm.",
     "mistake": "Adds the length and the width instead of multiplying."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 3 × 4 = 12. 12 square cm. · 2: 9 × 4 = 36. 36 square m. · 3: A: 6 × 6 = 36 square cm. B: 9 × ___ = 36, so the width is 4 cm.",
+    "right": "9 × 4 = 36. 36 square m.",
     "mistake": "Adds the length and the width instead of multiplying."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "9 × 4 = 36. 36 square m.",
+    "mistake": "Adds the length and the width instead of multiplying."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 3 × 4 = 12. 12 square cm. · 2: 9 × 4 = 36. 36 square m. · 3: A: 6 × 6 = 36 square cm. B: 9 × = 36, so the width is 4 cm.",
+    "mistake": "Adds the length and the width instead of multiplying."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the area of a 10 m by 3 m garden?",
    "look_for": {
@@ -146,16 +164,7 @@
    }
   },
   {
-   "n": 17,
-   "say": "Read what Tiny says, then find the area yourself.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "False. Tiny added. 4 × 3 = 12 square cm.",
-    "mistake": "Agrees with Tiny: adds 4 + 3."
-   }
-  },
-  {
-   "n": 18,
+   "n": 19,
    "say": "Multiply the length by the width and write square cm.",
    "ask": "What is the area of the rectangle?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Multiply the rows by the squares in each row.",
    "ask": "What is the area?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "For area we multiply, and for perimeter we add all 4 sides.",
    "ask": "What are the area and the perimeter?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "There can be more than 1 answer.",
    "ask": "Which rectangles have an area of 24 square cm?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Sketch the rug first, then multiply.",
    "ask": "What is the area of the rug?",
    "look_for": {

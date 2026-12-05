@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply a 2-digit number by a 2-digit number (area model)",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Multiply_2digit_by_2digit_area_model-exit-1",
+   "n": 1,
+   "prompt": "Find 26 × 31. Complete the area model.",
+   "kind": "text",
+   "answer_line": "Total: ___",
+   "read_aloud": "Say: \"Find 26 × 31. Complete the area model.\" Point to the picture.",
+   "ccss": "4.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply a 2-digit number by a 2-digit number (area model)",
+    "url": "lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
+    "problem": "Exit 1"
+   },
+   "answer": "600 + 180 + 20 + 6 = 806",
+   "answer_full": "600 + 180 + 20 + 6 = 806",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 558 368\" width=\"558\" height=\"368\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"150\" height=\"120\" fill=\"#e9eef4\" stroke=\"#555\" stroke-width=\"2.4\"/><text x=\"79.0\" y=\"83.4\" font-family=\"Andika, sans-serif\" font-size=\"54\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">×</text><rect data-cell=\"0\" x=\"154\" y=\"4\" width=\"200\" height=\"120\" fill=\"#dbeaf7\" stroke=\"#555\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"83.4\" font-family=\"Andika, sans-serif\" font-size=\"54\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">20</text><rect data-cell=\"0\" x=\"354\" y=\"4\" width=\"200\" height=\"120\" fill=\"#fde3c0\" stroke=\"#555\" stroke-width=\"2.4\"/><text x=\"454.0\" y=\"83.4\" font-family=\"Andika, sans-serif\" font-size=\"54\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><rect data-cell=\"0\" x=\"4\" y=\"124\" width=\"150\" height=\"120\" fill=\"#dbeaf7\" stroke=\"#555\" stroke-width=\"2.4\"/><text x=\"79.0\" y=\"203.4\" font-family=\"Andika, sans-serif\" font-size=\"54\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">30</text><rect data-cell=\"0\" x=\"154\" y=\"124\" width=\"200\" height=\"120\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect data-cell=\"0\" x=\"164.0\" y=\"134.0\" width=\"180.0\" height=\"100.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"354\" y=\"124\" width=\"200\" height=\"120\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect data-cell=\"0\" x=\"364.0\" y=\"134.0\" width=\"180.0\" height=\"100.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"4\" y=\"244\" width=\"150\" height=\"120\" fill=\"#fde3c0\" stroke=\"#555\" stroke-width=\"2.4\"/><text x=\"79.0\" y=\"323.4\" font-family=\"Andika, sans-serif\" font-size=\"54\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><rect data-cell=\"0\" x=\"154\" y=\"244\" width=\"200\" height=\"120\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect data-cell=\"0\" x=\"164.0\" y=\"254.0\" width=\"180.0\" height=\"100.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"354\" y=\"244\" width=\"200\" height=\"120\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect data-cell=\"0\" x=\"364.0\" y=\"254.0\" width=\"180.0\" height=\"100.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/></svg>",
+   "work": "<p class=\"frame\">Total: <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we complete the area model.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Multiply_2digit_by_2digit_area_model-exit-2",
+   "n": 2,
+   "prompt": "Tiny finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
+   "kind": "text",
+   "answer_line": "a) 30 × 6 and 4 × 20 b) Nothing c) 34 + 26",
+   "read_aloud": "Say: \"Tiny finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.\"",
+   "ccss": "4.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply a 2-digit number by a 2-digit number (area model)",
+    "url": "lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
+    "problem": "Exit 2"
+   },
+   "answer": "a) 30 × 6 and 4 × 20",
+   "answer_full": "a) 30 × 6 and 4 × 20",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) 30 × 6 and 4 × 20</span><span class=\"ch\">b) Nothing</span><span class=\"ch\">c) 34 + 26</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find what is missing.",
+    "ell": "Read the choices aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 9, then 9.5 · 2: 9, then 8.4 · 3: QR 12.49 total; change QR 7.51",
+    "right": "9, then 9.5",
     "mistake": "2: Writes 9.6: takes 3 from 12 and keeps the 0.6."
    }
   },
@@ -123,12 +123,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 9, then 9.5 · 2: 9, then 8.4 · 3: QR 12.49 total; change QR 7.51",
+    "right": "9, then 8.4",
     "mistake": "2: Writes 9.6: takes 3 from 12 and keeps the 0.6."
    }
   },
   {
    "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "QR 12.49 total; change QR 7.51",
+    "mistake": "2: Writes 9.6: takes 3 from 12 and keeps the 0.6."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 9, then 9.5 · 2: 9, then 8.4 · 3: QR 10 + QR 2.50 − QR 0.01 = QR 12.49. QR 20 − QR 12.49 = QR 7.51.",
+    "mistake": "2: Writes 9.6: takes 3 from 12 and keeps the 0.6."
+   }
+  },
+  {
+   "n": 17,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 15 − 4.25?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "0.5 is half of 1.",
    "ask": "What is 7 − 0.5?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Jump the whole number first.",
    "ask": "What is 4.2 + 3?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "5.99 is close to 6, so take off the extra 0.01.",
    "ask": "What is 5.99 + 3.2?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Start with the hundredths and exchange when you make 10 or more.",
    "ask": "What is the total?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "9.99 is 0.01 less than 10, so take 0.01 off.",
    "ask": "Is Amir right?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "2.99 is close to 3, so take off the extra 0.01.",
    "ask": "What is 2.99 + 1.4?",
    "look_for": {

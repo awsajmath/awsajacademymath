@@ -93,10 +93,10 @@
   },
   {
    "n": 11,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5/10 and 0.5 · 2: A = 2.3 = 2 3/10, B = 2.8 = 2 8/10 · 3: 7/10 m = 0.7 m",
+    "right": "5/10 and 0.5",
     "mistake": "Mixes up tenths and hundredths: writes 0.05 for 5/10."
    }
   },
@@ -105,12 +105,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5/10 and 0.5 · 2: A = 2.3 = 2 3/10, B = 2.8 = 2 8/10 · 3: 7/10 m = 0.7 m",
+    "right": "A = 2.3 = 2 3/10, B = 2.8 = 2 8/10",
     "mistake": "Mixes up tenths and hundredths: writes 0.05 for 5/10."
    }
   },
   {
    "n": 13,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "7/10 m = 0.7 m",
+    "mistake": "Mixes up tenths and hundredths: writes 0.05 for 5/10."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 5/10 . 0.5. · 2: A = 2.3 = 2 3/10 . B = 2.8 = 2 8/10 . · 3: 10 − 3 = 7 pieces. 7/10 m = 0.7 m.",
+    "mistake": "Mixes up tenths and hundredths: writes 0.05 for 5/10."
+   }
+  },
+  {
+   "n": 15,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 3/10 as a decimal?",
    "look_for": {
@@ -119,7 +137,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 16,
    "say": "The top number goes in the tenths place.",
    "ask": "What are 3/10 and 9/10 as decimals?",
    "look_for": {
@@ -128,7 +146,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 17,
    "say": "More than one card is right, so check every card.",
    "ask": "Which cards are equal to 0.7?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Tenths go 1 place after the point.",
    "ask": "Is 5/10 equal to 0.05?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Count on in tenths from 0.8.",
    "ask": "What comes after 0.9?",
    "look_for": {

@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is 5.86 − 3.42?",
    "look_for": {
-    "right": "1: 2.44 · 2: 5.4 · 3: 0.3 · 4: 3.57 · 5: 8.39 · 6: 5.62 − 3.25 = 2.37 km. 5.62 + 3.25 = 8.87 km.",
+    "right": "2.44",
     "mistake": "Forgets to write the decimal point."
    }
   },
@@ -123,12 +123,57 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5.86 − 3.42?",
    "look_for": {
-    "right": "1: 2.44 · 2: 5.4 · 3: 0.3 · 4: 3.57 · 5: 8.39 · 6: 5.62 − 3.25 = 2.37 km. 5.62 + 3.25 = 8.87 km.",
+    "right": "5.4",
     "mistake": "Forgets to write the decimal point."
    }
   },
   {
    "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5.86 − 3.42?",
+   "look_for": {
+    "right": "0.3",
+    "mistake": "Forgets to write the decimal point."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5.86 − 3.42?",
+   "look_for": {
+    "right": "3.57",
+    "mistake": "Forgets to write the decimal point."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5.86 − 3.42?",
+   "look_for": {
+    "right": "8.39",
+    "mistake": "Forgets to write the decimal point."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5.86 − 3.42?",
+   "look_for": {
+    "right": "5.62 − 3.25 = 2.37 km. 5.62 + 3.25 = 8.87 km.",
+    "mistake": "Forgets to write the decimal point."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5.86 − 3.42?",
+   "look_for": {
+    "right": "1: 2.44 · 2: 5.4 · 3: 0.3 · 4: 3.57 · 5: 8.39 · 6: 5.62 − 3.25 = 2.37 km. 5.62 + 3.25 = 8.87 km.",
+    "mistake": "Forgets to write the decimal point."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 7.43 − 2.18?",
    "look_for": {
@@ -137,7 +182,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 21,
    "say": "Check each line in columns.",
    "ask": "Which lines are true?",
    "look_for": {
@@ -146,7 +191,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "Work out 6.4 − 2.7 in columns, then check Tiny's answer.",
    "ask": "Is Tiny right?",
    "look_for": {

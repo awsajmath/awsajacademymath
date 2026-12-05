@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Decompose a fraction into a sum of fractions (equations and drawings)",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Decompose_a_fraction-exit-1",
+   "n": 1,
+   "prompt": "Write 4/6 as a sum in two different ways.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write 4/6 as a sum in two different ways.\" Point to the picture.",
+   "ccss": "4.NF.B.3.b",
+   "source_lesson": {
+    "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
+    "url": "lessons/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/",
+    "problem": "Exit 1"
+   },
+   "answer": "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
+   "answer_full": "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 242\" width=\"400\" height=\"242\"><svg x=\"55.0\" y=\"0\" width=\"290.0\" height=\"114.0\" viewBox=\"0 0 290 114\"><line x1=\"18.0\" y1=\"56.0\" x2=\"52.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"35.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"35.0\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">6</text><text x=\"88.0\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"114.0\" y1=\"56.0\" x2=\"172.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"118.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"118.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"198.0\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"224.0\" y1=\"56.0\" x2=\"282.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"228.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"228.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg><svg x=\"0.0\" y=\"128.0\" width=\"400.0\" height=\"114.0\" viewBox=\"0 0 400 114\"><line x1=\"18.0\" y1=\"56.0\" x2=\"52.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"35.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"35.0\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">6</text><text x=\"88.0\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"114.0\" y1=\"56.0\" x2=\"172.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"118.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"118.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"198.0\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"224.0\" y1=\"56.0\" x2=\"282.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"228.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"228.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"308.0\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"334.0\" y1=\"56.0\" x2=\"392.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"338.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"338.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg></svg>",
+   "teacher": {
+    "introduce": "Write 4/6 as a sum in 2 ways.",
+    "ell": "Read each sum aloud with “is the same as”.",
+    "tier2": "Allow a blank bar to color."
+   }
+  },
+  {
+   "id": "G4_Decompose_a_fraction-exit-2",
+   "n": 2,
+   "prompt": "Complete the sum.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Complete the sum.\" Point to the picture.",
+   "ccss": "4.NF.B.3.b",
+   "source_lesson": {
+    "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
+    "url": "lessons/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/",
+    "problem": "Exit 2"
+   },
+   "answer": "1 2/5 = 5/5 + 2/5",
+   "answer_full": "1 2/5 = 5/5 + 2/5",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 182\" width=\"430\" height=\"182\"><svg x=\"0.0\" y=\"0\" width=\"430.0\" height=\"58.0\" viewBox=\"0 0 430 58\"><rect x=\"6.0\" y=\"6.0\" width=\"40.0\" height=\"46\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"46.0\" y=\"6.0\" width=\"40.0\" height=\"46\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"86.0\" y=\"6.0\" width=\"40.0\" height=\"46\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"126.0\" y=\"6.0\" width=\"40.0\" height=\"46\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"166.0\" y=\"6.0\" width=\"40.0\" height=\"46\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"6.0\" y=\"6.0\" width=\"200\" height=\"46\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"224.0\" y=\"6.0\" width=\"40.0\" height=\"46\" fill=\"#f6b26b\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"264.0\" y=\"6.0\" width=\"40.0\" height=\"46\" fill=\"#f6b26b\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"304.0\" y=\"6.0\" width=\"40.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"344.0\" y=\"6.0\" width=\"40.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"384.0\" y=\"6.0\" width=\"40.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"224.0\" y=\"6.0\" width=\"200\" height=\"46\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/></svg><svg x=\"54.5\" y=\"68.0\" width=\"321.0\" height=\"114.0\" viewBox=\"0 0 321 114\"><text x=\"22.4\" y=\"74.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"52.8\" y1=\"56.0\" x2=\"86.8\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"69.8\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"69.8\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"122.8\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"148.8\" y1=\"56.0\" x2=\"206.8\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"152.8\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"177.8\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"232.8\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"268.8\" y1=\"56.0\" x2=\"302.8\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"285.8\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"285.8\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">5</text></svg></svg>",
+   "teacher": {
+    "introduce": "Complete the sum for 1 2/5.",
+    "ell": "Frame: “1 whole is ___ fifths.”",
+    "tier2": "Point to the whole bar first."
+   }
+  }
+ ]
+}

@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is the temperature in problem 1?",
    "look_for": {
-    "right": "1: −4 °C · 2: −3 · 3: −1, −2 · 4: a) −6 and d) −12 · 5: −5 °C, −1 °C, 3 °C · 6: 7 degrees (3 up to 0, then 4 more)",
+    "right": "−4 °C",
     "mistake": "Writes 4 °C: leaves out the minus sign."
    }
   },
@@ -132,21 +132,12 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is the temperature in problem 1?",
    "look_for": {
-    "right": "1: −4 °C · 2: −3 · 3: −1, −2 · 4: a) −6 and d) −12 · 5: −5 °C, −1 °C, 3 °C · 6: 7 degrees (3 up to 0, then 4 more)",
+    "right": "−3",
     "mistake": "Writes 4 °C: leaves out the minus sign."
    }
   },
   {
    "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is the temperature?",
-   "look_for": {
-    "right": "1: −5 °C · 2: −6 °C. −6 is further below 0.",
-    "mistake": "Writes 5 °C: leaves out the minus sign."
-   }
-  },
-  {
-   "n": 17,
    "say": "Count back 6 degrees from 4, past 0.",
    "ask": "What is the new temperature?",
    "look_for": {
@@ -155,7 +146,61 @@
    }
   },
   {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the temperature in problem 1?",
+   "look_for": {
+    "right": "a) −6 and d) −12",
+    "mistake": "Writes 4 °C: leaves out the minus sign."
+   }
+  },
+  {
    "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the temperature in problem 1?",
+   "look_for": {
+    "right": "7 degrees (3 up to 0, then 4 more)",
+    "mistake": "Writes 4 °C: leaves out the minus sign."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the temperature in problem 1?",
+   "look_for": {
+    "right": "1: −4 °C · 2: −3 · 3: −1, −2 · 4: a) −6 and d) −12 · 5: 7 degrees (3 up to 0, then 4 more)",
+    "mistake": "Writes 4 °C: leaves out the minus sign."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the temperature?",
+   "look_for": {
+    "right": "1: −5 °C · 2: −6 °C. −6 is further below 0.",
+    "mistake": "Writes 5 °C: leaves out the minus sign."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find −10 and −1 on the number line.",
+   "ask": "Is Sam right?",
+   "look_for": {
+    "right": "−5 °C, −1 °C, 3 °C",
+    "mistake": "Circles True: compares 10 and 1."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Count back 6 degrees from 4, past 0.",
+   "ask": "What is the new temperature?",
+   "look_for": {
+    "right": "−2 °C",
+    "mistake": "Writes 2 °C: does not go past 0."
+   }
+  },
+  {
+   "n": 23,
    "say": "Find −10 and −1 on the number line.",
    "ask": "Is Sam right?",
    "look_for": {

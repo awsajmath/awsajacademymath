@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: a) 40° · 2: b) 120° · 3: a) 10° · 4: 80 (accept 70 to 85) · 5: 150 (accept 140 to 160) · 6: An obtuse angle, a bit less than a straight line.",
+    "right": "a) 40°",
     "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
    }
   },
@@ -132,12 +132,57 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: a) 40° · 2: b) 120° · 3: a) 10° · 4: 80 (accept 70 to 85) · 5: 150 (accept 140 to 160) · 6: An obtuse angle, a bit less than a straight line.",
+    "right": "b) 120°",
     "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "a) 10°",
+    "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "80 (accept 70 to 85)",
+    "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "150 (accept 140 to 160)",
+    "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "An obtuse angle, a bit less than a straight line.",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: a) 40° · 2: b) 120° · 3: a) 10° · 4: 80 (accept 70 to 85) · 5: 150 (accept 140 to 160) · 6: An obtuse angle, a bit less than a straight line.",
+    "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the best estimate for the angle?",
    "look_for": {
@@ -146,7 +191,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "Check all 4 angles against a square corner.",
    "ask": "Which angles are about 90°?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Compare the angle with a square corner first.",
    "ask": "Why is Mo wrong?",
    "look_for": {
@@ -164,7 +209,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 24,
    "say": "Name the type first, then find the closest benchmark.",
    "ask": "About how big is the angle?",
    "look_for": {

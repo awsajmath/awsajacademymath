@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Efficient strategies for adding and subtracting decimals",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Efficient_strategies_for_adding_and_subtracting_decimals-exit-1",
+   "n": 1,
+   "prompt": "Find 15 − 4.25.",
+   "kind": "text",
+   "answer_line": "15 − 4.25 = ___",
+   "read_aloud": "Say: \"Find 15 − 4.25.\"",
+   "ccss": "4.NBT.B.4, 5.NBT.B.7",
+   "source_lesson": {
+    "title": "Efficient strategies for adding and subtracting decimals",
+    "url": "lessons/g4-efficient-strategies-for-adding-and-subtracting-decimals/",
+    "problem": "Exit 1"
+   },
+   "answer": "10.75",
+   "answer_full": "10.75",
+   "work": "<p class=\"big\">15 − 4.25 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we subtract.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a number line."
+   }
+  },
+  {
+   "id": "G4_Efficient_strategies_for_adding_and_subtracting_decimals-exit-2",
+   "n": 2,
+   "prompt": "Find 2.99 + 1.4. 2.99 is close to 3.",
+   "kind": "text",
+   "answer_line": "3 + 1.4 = ___\n___ − 0.01 = ___",
+   "read_aloud": "Say: \"Find 2.99 + 1.4. 2.99 is close to 3.\"",
+   "ccss": "4.NBT.B.4, 5.NBT.B.7",
+   "source_lesson": {
+    "title": "Efficient strategies for adding and subtracting decimals",
+    "url": "lessons/g4-efficient-strategies-for-adding-and-subtracting-decimals/",
+    "problem": "Exit 2"
+   },
+   "answer": "4.4. 4.39.",
+   "answer_full": "4.4. 4.39.",
+   "work": "<p class=\"big\">3 + 1.4 = <span class=\"box\"></span></p><p class=\"big\"><span class=\"box\"></span> − 0.01 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we round and adjust.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow dirham coins."
+   }
+  }
+ ]
+}

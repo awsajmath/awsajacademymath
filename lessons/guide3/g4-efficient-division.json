@@ -105,7 +105,7 @@
    "say": "150 is 15 tens.",
    "ask": "What is 1,500 ÷ 5?",
    "look_for": {
-    "right": "30 · 300 · 303",
+    "right": "30",
     "mistake": "Writes 30 for 1,500 ÷ 5: loses a place."
    }
   },
@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 4 · 2: ÷ 2, then ÷ 4 · 3: 48, then 16 · 4: 216 ÷ 8 = 27 · 5: 806 and 63",
+    "right": "4",
     "mistake": "Splits the divisor with plus, not times."
    }
   },
@@ -132,21 +132,57 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 4 · 2: ÷ 2, then ÷ 4 · 3: 48, then 16 · 4: 216 ÷ 8 = 27 · 5: 806 and 63",
+    "right": "4",
     "mistake": "Splits the divisor with plus, not times."
    }
   },
   {
    "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is 396 ÷ 6?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 396 ÷ 6 = 66 · 2: 300",
-    "mistake": "Divides by 3 and then by 3: that is ÷ 9."
+    "right": "48, then 16",
+    "mistake": "Splits the divisor with plus, not times."
    }
   },
   {
    "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "÷ 2 then ÷ 4: 108, then 27 (or halve three times: 108, 54, 27). 216 ÷ 8 = 27",
+    "mistake": "Splits the divisor with plus, not times."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "3,224 ÷ 4: halve twice: 1,612, then 806 · 567 ÷ 9: ÷ 3 twice: 189, then 63",
+    "mistake": "Splits the divisor with plus, not times."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 12 · 12 ÷ 3 = 4 · 4 · 2: ÷ 2, then ÷ 4 (2 × 4 = 8) · 3: 48, then 16 · 4: ÷ 2 then ÷ 4: 108, then 27 (or halve three times: 108, 54, 27). 216 ÷ 8 = 27 · 5: 3,224 ÷ 4: halve twice: 1,612, then 806 · 567 ÷ 9: ÷ 3 twice: 189, then 63",
+    "mistake": "Splits the divisor with plus, not times."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 396 ÷ 6?",
+   "look_for": {
+    "right": "1: 396 ÷ 2 = 198, 198 ÷ 3 = 66. 396 ÷ 6 = 66 · 2: 300 (12 hundreds ÷ 4 = 3 hundreds)",
+    "mistake": "Divides by 3 and then by 3: that is ÷ 9."
+   }
+  },
+  {
+   "n": 21,
    "say": "Halve first, then divide by 3.",
    "ask": "What is 342 ÷ 6?",
    "look_for": {
@@ -155,16 +191,16 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Use 18 ÷ 3 = 6 each time.",
    "ask": "What is 1,818 ÷ 3?",
    "look_for": {
-    "right": "60 · 600 · 606",
+    "right": "60",
     "mistake": "Writes 66: forgets the 0 in the middle."
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Check 6 with ÷ 2 and ÷ 3.",
    "ask": "Which digits divide 2,436 with no remainder?",
    "look_for": {

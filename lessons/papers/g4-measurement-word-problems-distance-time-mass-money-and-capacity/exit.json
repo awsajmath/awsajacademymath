@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Measurement word problems: distance, time, mass, money and capacity",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Measurement_word_problems-exit-1",
+   "n": 1,
+   "prompt": "A jug has 1 L of juice. Sara pours 3 cups. Each cup is 200 mL. Find the juice left.",
+   "kind": "number",
+   "answer_line": "___ mL",
+   "read_aloud": "Say: \"A jug has 1 L of juice. Sara pours 3 cups. Each cup is 200 mL. Find the juice left.\"",
+   "ccss": "4.MD.A.2",
+   "source_lesson": {
+    "title": "Measurement word problems: distance, time, mass, money and capacity",
+    "url": "lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+    "problem": "Exit 1"
+   },
+   "answer": "400 mL (3 × 200 = 600, 1,000 − 600 = 400)",
+   "answer_full": "400 mL (3 × 200 = 600, 1,000 − 600 = 400)",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> mL</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "We find how much juice is left.",
+    "ell": "Remind once: make the units match. Draw the bar model in the grid.",
+    "tier2": "Draw the bar with them: 1,000 mL on top, 3 cups of 200 below."
+   }
+  },
+  {
+   "id": "G4_Measurement_word_problems-exit-2",
+   "n": 2,
+   "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
+   "kind": "text",
+   "answer_line": "___ a.m.",
+   "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\"",
+   "ccss": "4.MD.A.2",
+   "source_lesson": {
+    "title": "Measurement word problems: distance, time, mass, money and capacity",
+    "url": "lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+    "problem": "Exit 2"
+   },
+   "answer": "6:55 a.m.",
+   "answer_full": "6:55 a.m.",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> a.m.</p>",
+   "teacher": {
+    "introduce": "We find when Fatima comes.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Allow a real clock."
+   }
+  }
+ ]
+}

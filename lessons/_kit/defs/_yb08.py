@@ -218,6 +218,25 @@ def bar(parts, whole, lens=None, w=520, h=56, fs=28, fills=(BLUE, ORANGE, GREEN)
         lens = [p if isinstance(p, (int, float)) else rest for p in parts]
     vals = lens
     tot = sum(vals)
+    # picture fixes (G4): a part too short for its number ("3,265" in a thin strip printed as "3,26") is drawn just
+    # wide enough for its label; the other parts share what is left. Parts that already fit are unchanged.
+    def _need(p):
+        if p is None or p == "_": return fs * 3.6 + 12
+        t = f"{p:,}" if isinstance(p, int) else str(p)
+        return len(t) * fs * 0.62 + 18
+    pxs = [w * v / tot for v in vals]
+    need = [_need(p) for p in parts]
+    if any(a < n for a, n in zip(pxs, need)) and sum(need) < w:
+        fixed = [i for i in range(len(parts)) if pxs[i] < need[i]]
+        while True:
+            left = w - sum(need[i] for i in fixed)
+            free = [i for i in range(len(parts)) if i not in fixed]
+            ft = sum(vals[i] for i in free) or 1
+            more = [i for i in free if left * vals[i] / ft < need[i]]
+            if not more: break
+            fixed += more
+        pxs = [need[i] if i in fixed else left * vals[i] / ft for i in range(len(parts))]
+        vals, tot = pxs, w
     x0 = 6
     b = ""
 

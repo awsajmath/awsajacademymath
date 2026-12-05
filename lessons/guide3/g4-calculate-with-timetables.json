@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 15 + 10 = 25 minutes · 2: 09:50 to 10:35: 10 + 35 = 45 minutes · 3: Train 2 (gets there at 11:05). 10:20 to 11:05 is 45 minutes.",
+    "right": "15 + 10 = 25 minutes",
     "mistake": "Writes 65 minutes for 10:45 to 11:10: subtracts 1110 − 1045."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 15 + 10 = 25 minutes · 2: 09:50 to 10:35: 10 + 35 = 45 minutes · 3: Train 2 (gets there at 11:05). 10:20 to 11:05 is 45 minutes.",
+    "right": "09:50 to 10:35: 10 + 35 = 45 minutes",
     "mistake": "Writes 65 minutes for 10:45 to 11:10: subtracts 1110 − 1045."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "Train 2 (gets there at 11:05). 10:20 to 11:05 is 45 minutes.",
+    "mistake": "Writes 65 minutes for 10:45 to 11:10: subtracts 1110 − 1045."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 15 + 10 = 25 minutes · 2: 09:50 to 10:35: 10 + 35 = 45 minutes · 3: Train 2 (gets there at 11:05). 10:20 to 11:05 is 45 minutes.",
+    "mistake": "Writes 65 minutes for 10:45 to 11:10: subtracts 1110 − 1045."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "How long is the journey from 10:48 to 12:05?",
    "look_for": {
@@ -146,7 +164,16 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "Bus B; 08:55",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 20,
    "say": "Count on to 09:00, then add the extra minutes.",
    "ask": "How long is it from 08:40 to 09:20?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Find the row first, then the column.",
    "ask": "When does Train 2 get to the Museum?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Write both the hours and the minutes.",
    "ask": "What is the duration from 13:50 to 15:05?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Look at each train in the Airport row.",
    "ask": "Which train does not stop at the Airport?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Draw a time line and count on to 09:00.",
    "ask": "How long is the lesson?",
    "look_for": {
@@ -191,7 +218,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 25,
    "say": "Count on 25 minutes each time and cross the hour.",
    "ask": "What are the next 3 bus times?",
    "look_for": {

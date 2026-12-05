@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add decimals with different numbers of decimal places",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Add_decimals_with_different_numbers_of_decimal_places-exit-1",
+   "n": 1,
+   "prompt": "Add. Use the column method.",
+   "kind": "text",
+   "answer_line": "2.36 + 1.9 = ___",
+   "read_aloud": "Say: \"Add. Use the column method.\" Point to the picture.",
+   "ccss": "4.NBT.B.4, 5.NBT.B.7",
+   "source_lesson": {
+    "title": "Add decimals with different numbers of decimal places",
+    "url": "lessons/g4-add-decimals-with-different-numbers-of-decimal-places/",
+    "problem": "Exit 1"
+   },
+   "answer": "4.26",
+   "answer_full": "4.26",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 242\" width=\"270\" height=\"242\"><rect x=\"52\" y=\"4\" width=\"70\" height=\"40\" fill=\"#f4b6b0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"87.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"52\" y=\"44\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"52\" y=\"104\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"52\" y=\"174\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"122\" y=\"4\" width=\"70\" height=\"40\" fill=\"#fbe7a1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"157.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tth</text><rect x=\"122\" y=\"44\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"122\" y=\"104\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"122\" y=\"174\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"192\" y=\"4\" width=\"70\" height=\"40\" fill=\"#cfe8cf\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"227.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Hth</text><rect x=\"192\" y=\"44\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"192\" y=\"104\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"192\" y=\"174\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"12\" y1=\"169\" x2=\"264\" y2=\"169\" stroke=\"#222\" stroke-width=\"3.5\"/><text x=\"24.0\" y=\"146.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><line x1=\"122\" y1=\"4\" x2=\"122\" y2=\"234\" stroke=\"#222\" stroke-width=\"3.5\"/><circle cx=\"122\" cy=\"88.4\" r=\"6.5\" fill=\"#222\"/><circle cx=\"122\" cy=\"148.4\" r=\"6.5\" fill=\"#222\"/><circle cx=\"122\" cy=\"218.4\" r=\"6.5\" fill=\"#222\"/><text x=\"87.0\" y=\"87.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"157.0\" y=\"87.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"227.0\" y=\"87.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"87.0\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"157.0\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9</text></svg>",
+   "work": "<p class=\"frame\">2.36 + 1.9 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we add with a placeholder.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Add_decimals_with_different_numbers_of_decimal_places-exit-2",
+   "n": 2,
+   "prompt": "Add. Use the column method.",
+   "kind": "text",
+   "answer_line": "0.59 + 11.9 = ___",
+   "read_aloud": "Say: \"Add. Use the column method.\" Point to the picture.",
+   "ccss": "4.NBT.B.4, 5.NBT.B.7",
+   "source_lesson": {
+    "title": "Add decimals with different numbers of decimal places",
+    "url": "lessons/g4-add-decimals-with-different-numbers-of-decimal-places/",
+    "problem": "Exit 2"
+   },
+   "answer": "12.49",
+   "answer_full": "12.49",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 242\" width=\"340\" height=\"242\"><rect x=\"52\" y=\"4\" width=\"70\" height=\"40\" fill=\"#f6e0a8\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"87.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"52\" y=\"44\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"52\" y=\"104\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"52\" y=\"174\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"122\" y=\"4\" width=\"70\" height=\"40\" fill=\"#f4b6b0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"157.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"122\" y=\"44\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"122\" y=\"104\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"122\" y=\"174\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"192\" y=\"4\" width=\"70\" height=\"40\" fill=\"#fbe7a1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"227.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tth</text><rect x=\"192\" y=\"44\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"192\" y=\"104\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"192\" y=\"174\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"262\" y=\"4\" width=\"70\" height=\"40\" fill=\"#cfe8cf\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"297.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Hth</text><rect x=\"262\" y=\"44\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"262\" y=\"104\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"262\" y=\"174\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"12\" y1=\"169\" x2=\"334\" y2=\"169\" stroke=\"#222\" stroke-width=\"3.5\"/><text x=\"24.0\" y=\"146.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><line x1=\"192\" y1=\"4\" x2=\"192\" y2=\"234\" stroke=\"#222\" stroke-width=\"3.5\"/><circle cx=\"192\" cy=\"88.4\" r=\"6.5\" fill=\"#222\"/><circle cx=\"192\" cy=\"148.4\" r=\"6.5\" fill=\"#222\"/><circle cx=\"192\" cy=\"218.4\" r=\"6.5\" fill=\"#222\"/><text x=\"157.0\" y=\"87.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"227.0\" y=\"87.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"297.0\" y=\"87.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9</text><text x=\"87.0\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"157.0\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"227.0\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9</text></svg>",
+   "work": "<p class=\"frame\">0.59 + 11.9 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we add with an exchange.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

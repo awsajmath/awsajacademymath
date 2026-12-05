@@ -123,7 +123,7 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: an acute angle of 60° · 2: a right angle (90°) · 3: acute · 4: an acute angle of 65° · 5: an obtuse angle of 145° · 6: a 6 cm line, a 50° angle, a 4 cm arm",
+    "right": "an acute angle of 60°",
     "mistake": "Draws 120° for 60°: reads the wrong scale on the protractor."
    }
   },
@@ -132,21 +132,66 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: an acute angle of 60° · 2: a right angle (90°) · 3: acute · 4: an acute angle of 65° · 5: an obtuse angle of 145° · 6: a 6 cm line, a 50° angle, a 4 cm arm",
+    "right": "a right angle (90°)",
     "mistake": "Draws 120° for 60°: reads the wrong scale on the protractor."
    }
   },
   {
    "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "Is a 110° angle acute or obtuse?",
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
    "look_for": {
-    "right": "1: an acute angle of 75° · 2: obtuse (110° is bigger than 90°)",
-    "mistake": "Says acute: reads the wrong scale."
+    "right": "acute",
+    "mistake": "Answers without using the picture or the numbers in the problem."
    }
   },
   {
    "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "an acute angle of 65°",
+    "mistake": "Draws 120° for 60°: reads the wrong scale on the protractor."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "an obtuse angle of 145°",
+    "mistake": "Draws 120° for 60°: reads the wrong scale on the protractor."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "a 6 cm line, a 50° angle, a 4 cm arm",
+    "mistake": "Draws 120° for 60°: reads the wrong scale on the protractor."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: An acute angle of 60° · 2: A right angle (90°) · 3: acute · 4: An acute angle of 65° (check within 2°) · 5: An obtuse angle of 145° · 6: A 6 cm line, a 50° angle at its right end, a 4 cm arm",
+    "mistake": "Draws 120° for 60°: reads the wrong scale on the protractor."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Is a 110° angle acute or obtuse?",
+   "look_for": {
+    "right": "1: An acute angle of 75° (within 2°) · 2: obtuse (110° is bigger than 90°)",
+    "mistake": "Says acute: reads the wrong scale."
+   }
+  },
+  {
+   "n": 22,
    "say": "Find the 0 on Omar's line, then read the dot.",
    "ask": "Is Omar right?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Turn the paper to draw each angle.",
    "ask": "Is a turned 55° angle still 55°?",
    "look_for": {

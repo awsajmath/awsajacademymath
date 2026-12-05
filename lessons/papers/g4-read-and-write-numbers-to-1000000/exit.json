@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Read and write numbers to 1,000,000",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Read_and_write_numbers_to_1000000-exit-1",
+   "n": 1,
+   "prompt": "Write 207,045 in expanded form and in words.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write 207,045 in expanded form and in words.\" Point to the picture.",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Read and write numbers to 1,000,000",
+    "url": "lessons/g4-read-and-write-numbers-to-1000000/",
+    "problem": "Exit 1"
+   },
+   "answer": "200,000 + 7,000 + 40 + 5; two hundred seven thousand, forty-five",
+   "answer_full": "200,000 + 7,000 + 40 + 5; two hundred seven thousand, forty-five",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1010 158\" width=\"1010\" height=\"158\"><text x=\"485.0\" y=\"53.7\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">207,045</text><text x=\"604.6\" y=\"53.7\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">=</text><rect x=\"6.0\" y=\"81.8\" width=\"208.8\" height=\"63.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"1\"/><text x=\"242.0\" y=\"129.5\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">+</text><rect x=\"269.2\" y=\"81.8\" width=\"208.8\" height=\"63.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"1\"/><text x=\"505.2\" y=\"129.5\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">+</text><rect x=\"532.4\" y=\"81.8\" width=\"208.8\" height=\"63.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"1\"/><text x=\"768.4\" y=\"129.5\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">+</text><rect x=\"795.6\" y=\"81.8\" width=\"208.8\" height=\"63.8\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"1\"/></svg>",
+   "work": "<div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we write expanded form and words.",
+    "say": "“Read it yourself. Skip the empty places.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: 0 holds a place. Build the number with counters and write 0 in each empty column."
+   }
+  },
+  {
+   "id": "G4_Read_and_write_numbers_to_1000000-exit-2",
+   "n": 2,
+   "prompt": "Write three hundred six thousand, fifteen in standard form.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write three hundred six thousand, fifteen in standard form.\" Point to the picture.",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Read and write numbers to 1,000,000",
+    "url": "lessons/g4-read-and-write-numbers-to-1000000/",
+    "problem": "Exit 2"
+   },
+   "answer": "306,015",
+   "answer_full": "306,015",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 106\" width=\"392\" height=\"106\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"34\" fill=\"#e8d6cf\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"36.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">HTh</text><rect x=\"68\" y=\"4\" width=\"64\" height=\"34\" fill=\"#e3d7f3\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"100.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">TTh</text><rect x=\"132\" y=\"4\" width=\"64\" height=\"34\" fill=\"#dceaf7\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"164.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Th</text><rect x=\"196\" y=\"4\" width=\"64\" height=\"34\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"228.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"260\" y=\"4\" width=\"64\" height=\"34\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"292.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"324\" y=\"4\" width=\"64\" height=\"34\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"356.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"4\" y=\"38\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"11.0\" y=\"45.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"68\" y=\"38\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"75.0\" y=\"45.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"132\" y=\"38\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"139.0\" y=\"45.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"196\" y=\"38\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"203.0\" y=\"45.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"260\" y=\"38\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"267.0\" y=\"45.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"324\" y=\"38\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"331.0\" y=\"45.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we write standard form.",
+    "say": "“Read it yourself. Thousands part first.”",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: write 3-digit numbers in words. Build 384 with base 10 and say each part: three hundred, eighty-four."
+   }
+  }
+ ]
+}

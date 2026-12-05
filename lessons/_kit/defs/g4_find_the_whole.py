@@ -3,6 +3,7 @@ Sources: WRM Y5 Spring Block 2 (Fractions B) Step 6 teaching slides, worksheet, 
 guide (Curriculum Hub). Pictures are redrawn: one big bar model with the whole as an empty box on top, the known
 parts labeled, and a stacked fraction under the known parts (never a slash).
 Built by year batch yb37 in the new design (warm4, intros, tools, calc cells, test formats, work grids)."""
+from defs._g4_pics import timeline  # picture fixes (G4)
 from defs._yb37 import (_gd, fr, frs, big, calc, Wm, pick, lines, yes_no, mc, tf_rows, choices, warm_guide, big_boxes, finish)
 from defs._yb37_frac import bar2
 
@@ -17,7 +18,7 @@ L = dict(
     student_intro="In this lesson we will find the whole when we know a fraction of it.",
     warm4=[
         calc("9 × 6 =", "54", "Multiply", "fluency"),
-        Wm("Find the time from 3:15 to 3:45." + big("{B} minutes"), "30", "From 3:15 to 3:45 is ___ minutes.", "Time", "last term"),
+        Wm("Find the time from 3:15 to 3:45." + f'<div class="vis">{timeline("3:15", "3:45", labels=["3:30"])}</div>' + big("{B} minutes"), "30", "From 3:15 to 3:45 is ___ minutes.", "Time", "last term"),
         calc("347 + 286 =", "633", "Add", "last month"),
         Wm(f'Which number is a factor of 24? Circle.{choices(["5", "7", "8"])}', "8", "Which number is a factor of 24: 5, 7 or 8?",
            "Factors", "last term"),

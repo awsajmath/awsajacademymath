@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count through zero in multiples",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Count_through_zero_in_multiples-exit-1",
+   "n": 1,
+   "prompt": "Count back in 4s. Write the missing numbers.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Count back in 4s. Write the missing numbers.\" Point to the picture.",
+   "ccss": "6.NS.C.6",
+   "source_lesson": {
+    "title": "Count through zero in multiples",
+    "url": "lessons/g4-count-through-zero-in-multiples/",
+    "problem": "Exit 1"
+   },
+   "answer": "0, −4, −8, −12",
+   "answer_full": "0, −4, −8, −12",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 106\" width=\"700\" height=\"106\"><line x1=\"15.0\" y1=\"40\" x2=\"685.0\" y2=\"40\" stroke=\"#222\" stroke-width=\"3.4\"/><polygon points=\"693.0,40 679.0,32 679.0,48\" fill=\"#222\"/><polygon points=\"7.0,40 21.0,32 21.0,48\" fill=\"#222\"/><line x1=\"37.0\" y1=\"24\" x2=\"37.0\" y2=\"56\" stroke=\"#222\" stroke-width=\"3\"/><rect data-cell=\"0\" x=\"2.2\" y=\"60.0\" width=\"69.6\" height=\"45.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/><line x1=\"162.2\" y1=\"24\" x2=\"162.2\" y2=\"56\" stroke=\"#222\" stroke-width=\"3\"/><rect data-cell=\"0\" x=\"130.2\" y=\"60.0\" width=\"64.0\" height=\"45.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/><line x1=\"287.4\" y1=\"24\" x2=\"287.4\" y2=\"56\" stroke=\"#222\" stroke-width=\"3\"/><rect data-cell=\"0\" x=\"255.4\" y=\"60.0\" width=\"64.0\" height=\"45.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/><line x1=\"412.6\" y1=\"24\" x2=\"412.6\" y2=\"56\" stroke=\"#222\" stroke-width=\"3\"/><rect data-cell=\"0\" x=\"380.6\" y=\"60.0\" width=\"64.0\" height=\"45.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/><line x1=\"537.8\" y1=\"24\" x2=\"537.8\" y2=\"56\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"537.8\" y=\"92.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"663.0\" y1=\"24\" x2=\"663.0\" y2=\"56\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"663.0\" y=\"92.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we count back in 4s.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Count_through_zero_in_multiples-exit-2",
+   "n": 2,
+   "prompt": "Write the next 3 numbers.",
+   "kind": "text",
+   "answer_line": "−20, −15, −10, ___ , ___ , ___",
+   "read_aloud": "Say: \"Write the next 3 numbers.\"",
+   "ccss": "6.NS.C.6",
+   "source_lesson": {
+    "title": "Count through zero in multiples",
+    "url": "lessons/g4-count-through-zero-in-multiples/",
+    "problem": "Exit 2"
+   },
+   "answer": "−5, 0, 5",
+   "answer_full": "−5, 0, 5",
+   "work": "<p class=\"frame\">−20, −15, −10, <span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we continue a sequence.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

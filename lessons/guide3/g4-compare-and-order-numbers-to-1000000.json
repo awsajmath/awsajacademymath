@@ -120,15 +120,6 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
-   "look_for": {
-    "right": "1: > · 2: >; < · 3: >; =",
-    "mistake": "1: Writes <: compares the thousands, 5 and 6, not the ten thousands."
-   }
-  },
-  {
-   "n": 15,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -137,7 +128,34 @@
    }
   },
   {
+   "n": 15,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": ">; <",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
    "n": 16,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": ">; =",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: > · 2: >; < · 3: >; =",
+    "mistake": "1: Writes <: compares the thousands, 5 and 6, not the ten thousands."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "Which sign goes between 538,204 and 538,402?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Smallest first, and compare the tens.",
    "ask": "What is the order from smallest to greatest?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Count the digits first, then compare the columns.",
    "ask": "Which number is greatest?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Check each line and count the digits.",
    "ask": "Is 54,321 greater than 543,210?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Try a digit, then check.",
    "ask": "Which digits make it true?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Name the first column that is different.",
    "ask": "Is Mariam right?",
    "look_for": {

@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 80° · 2: 50° · 3: 90° · 4: 60° · 5: 110° − 45° = 65° · 6: 30° + 30° + 30° = 90° · 7: 25°",
+    "right": "80°",
     "mistake": "Adds when it should subtract the part from the whole."
    }
   },
@@ -132,12 +132,57 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 80° · 2: 50° · 3: 90° · 4: 60° · 5: 110° − 45° = 65° · 6: 30° + 30° + 30° = 90° · 7: 25°",
+    "right": "50°",
     "mistake": "Adds when it should subtract the part from the whole."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "90°",
+    "mistake": "Adds when it should subtract the part from the whole."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "60°",
+    "mistake": "Adds when it should subtract the part from the whole."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "110° − 45° = 65°",
+    "mistake": "Adds when it should subtract the part from the whole."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "25°",
+    "mistake": "Adds when it should subtract the part from the whole."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 80° · 2: 50° · 3: 90° · 4: 60° · 5: 110° − 45° = 65° · 6: 25°",
+    "mistake": "Adds when it should subtract the part from the whole."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 45° + 25°?",
    "look_for": {
@@ -146,7 +191,16 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "90°",
+    "mistake": "Adds when it should subtract the part from the whole."
+   }
+  },
+  {
+   "n": 23,
    "say": "More means add.",
    "ask": "What is the total turn?",
    "look_for": {

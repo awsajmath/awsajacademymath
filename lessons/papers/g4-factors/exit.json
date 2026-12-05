@@ -1,0 +1,65 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Factors",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Factors-exit-1",
+   "n": 1,
+   "prompt": "Find all the factors of 54.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find all the factors of 54.\"",
+   "ccss": "4.OA.B.4",
+   "source_lesson": {
+    "title": "Factors",
+    "url": "lessons/g4-factors/",
+    "problem": "Exit 1"
+   },
+   "answer": "1, 2, 3, 6, 9, 18, 27, 54",
+   "answer_full": "1, 2, 3, 6, 9, 18, 27, 54",
+   "teacher": {
+    "introduce": "In this problem we find all the factors of 54.",
+    "ell": "Read the prompt aloud. Frame: “The factors of 54 are ___.”",
+    "tier2": "Allow a multiplication chart."
+   }
+  },
+  {
+   "id": "G4_Factors-exit-2",
+   "n": 2,
+   "prompt": "Tiny says 17 has no factors. Is Tiny right? Explain.",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Tiny says 17 has no factors. Is Tiny right? Explain.\"",
+   "ccss": "4.OA.B.4",
+   "source_lesson": {
+    "title": "Factors",
+    "url": "lessons/g4-factors/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. 1 × 17 = 17, so 1 and 17 are factors of 17. 17 has only these 2 factors",
+   "answer_full": "No. 1 × 17 = 17, so 1 and 17 are factors of 17. 17 has only these 2 factors",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we check what Tiny says about 17.",
+    "ell": "Frame: “Tiny is wrong because 1 × 17 = ___.”",
+    "tier2": "Allow 17 counters: make 1 row of 17."
+   }
+  }
+ ]
+}

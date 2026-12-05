@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 252 · 2: 312 · 3: b) 80 · 4: 1,440 · 5: 832 chairs · 6: 22",
+    "right": "252",
     "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
    }
   },
@@ -132,12 +132,57 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 252 · 2: 312 · 3: b) 80 · 4: 1,440 · 5: 832 chairs · 6: 22",
+    "right": "312",
     "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "b) 80",
+    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1,440 (1,200 + 150 + 80 + 10)",
+    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "832 chairs",
+    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "22",
+    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 200 + 10 + 40 + 2 = 252 · 2: 200 + 60 + 40 + 12 = 312 · 3: b) 80 · 4: 1,440 (1,200 + 150 + 80 + 10) · 5: 832 chairs (32 × 26) · 6: 22",
+    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 26 × 31?",
    "look_for": {
@@ -146,7 +191,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "First estimate: 40 × 30 = 1,200.",
    "ask": "What is 38 × 27?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Multiply, multiply, then add.",
    "ask": "How much does the class pay?",
    "look_for": {

@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find missing numbers",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Find_missing_numbers-exit-1",
+   "n": 1,
+   "prompt": "536 + 275 = 540 + □",
+   "kind": "number",
+   "answer_line": "536 + 275 = 540 + ___",
+   "read_aloud": "Say: \"536 + 275 = 540 + □\"",
+   "ccss": "4.OA.A.3",
+   "source_lesson": {
+    "title": "Find missing numbers",
+    "url": "lessons/g4-find-missing-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "271 (+4 to the first number, so −4 from the second).",
+   "answer_full": "271 (+4 to the first number, so −4 from the second).",
+   "work": "<p class=\"frame\">536 + 275 = 540 + <span class=\"box\" style=\"min-width:24mm;min-height:14mm\"></span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we keep the total the same.",
+    "ell": "Read it aloud. Point to the + sign.",
+    "tier2": "Allow a bar sketch. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G4_Find_missing_numbers-exit-2",
+   "n": 2,
+   "prompt": "3,000 − 513 = 2,999 − □",
+   "kind": "number",
+   "answer_line": "3,000 − 513 = 2,999 − ___",
+   "read_aloud": "Say: \"3,000 − 513 = 2,999 − □\"",
+   "ccss": "4.OA.A.3",
+   "source_lesson": {
+    "title": "Find missing numbers",
+    "url": "lessons/g4-find-missing-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "512 (−1 from both numbers).",
+   "answer_full": "512 (−1 from both numbers).",
+   "work": "<p class=\"frame\">3,000 − 513 = 2,999 − <span class=\"box\" style=\"min-width:24mm;min-height:14mm\"></span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we keep the difference the same.",
+    "ell": "Read it aloud. Point to the − sign.",
+    "tier2": "Allow a number line sketch."
+   }
+  }
+ ]
+}

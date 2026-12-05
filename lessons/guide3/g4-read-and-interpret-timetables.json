@@ -123,7 +123,7 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "When does the 07:00 bus arrive at School?",
    "look_for": {
-    "right": "1: 07:35 · 2: b) 07:05 · 3: 35 (07:20 to 07:55) · 4: 07:12 (it arrives at 07:35) · 5: 1 hour 21 minutes (09:10 to 10:10 is 1 hour, 10:10 to 10:31 is 21 minutes)",
+    "right": "07:35",
     "mistake": "Reads another column: writes 07:15."
    }
   },
@@ -132,53 +132,53 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "When does the 07:00 bus arrive at School?",
    "look_for": {
-    "right": "1: 07:35 · 2: b) 07:05 · 3: 35 (07:20 to 07:55) · 4: 07:12 (it arrives at 07:35) · 5: 1 hour 21 minutes (09:10 to 10:10 is 1 hour, 10:10 to 10:31 is 21 minutes)",
+    "right": "b) 07:05",
     "mistake": "Reads another column: writes 07:15."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "When does the 07:00 bus arrive at School?",
+   "look_for": {
+    "right": "35 (07:20 to 07:55)",
+    "mistake": "Reads another column: writes 07:15."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "When does the 07:00 bus arrive at School?",
+   "look_for": {
+    "right": "07:12 (it arrives at 07:35)",
+    "mistake": "Reads another column: writes 07:15."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "When does the 07:00 bus arrive at School?",
+   "look_for": {
+    "right": "1 hour 21 minutes (09:10 to 10:10 is 1 hour, 10:10 to 10:31 is 21 minutes)",
+    "mistake": "Reads another column: writes 07:15."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "When does the 07:00 bus arrive at School?",
+   "look_for": {
+    "right": "1: 07:35 · 2: b) 07:05 · 3: 35 (07:20 to 07:55) · 4: 07:12 (it arrives at 07:35) · 5: 1 hour 21 minutes (09:10 to 10:10 is 1 hour, 10:10 to 10:31 is 21 minutes)",
+    "mistake": "Reads another column: writes 07:15."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "When does the 13:30 bus arrive at the Health center?",
    "look_for": {
     "right": "14:20",
     "mistake": "Writes 13:20: reads the 12:30 column, not the 13:30 column."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Count on from 10:22 to 10:53.",
-   "ask": "How long is the trip from the Park?",
-   "look_for": {
-    "right": "31 minutes",
-    "mistake": "Writes 32: counts both 10:22 and 10:53 as minutes."
-   }
-  },
-  {
-   "n": 18,
-   "say": "A dash means the train does not stop there.",
-   "ask": "Which sentence is true?",
-   "look_for": {
-    "right": "False; True",
-    "mistake": "Circles True for both: misses the dash."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Look for the dashes in the 08:30 column.",
-   "ask": "Why is the 08:30 train faster?",
-   "look_for": {
-    "right": "It skips 2 stations: 1 hour 19 minutes, not 1 hour 23 minutes.",
-    "mistake": "Says it is faster because it leaves later."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Count on 2 hours to 14:15, then the minutes.",
-   "ask": "How long does the trip take?",
-   "look_for": {
-    "right": "2 hours 16 minutes",
-    "mistake": "Subtracts like numbers and writes 216 minutes."
    }
   },
   {
@@ -188,6 +188,42 @@
    "look_for": {
     "right": "False. 4 minutes longer: 1 hour 19 minutes and 1 hour 23 minutes.",
     "mistake": "Compares only the end times."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Count on from 10:22 to 10:53.",
+   "ask": "How long is the trip from the Park?",
+   "look_for": {
+    "right": "31 minutes",
+    "mistake": "Writes 32: counts both 10:22 and 10:53 as minutes."
+   }
+  },
+  {
+   "n": 23,
+   "say": "A dash means the train does not stop there.",
+   "ask": "Which sentence is true?",
+   "look_for": {
+    "right": "False; True",
+    "mistake": "Circles True for both: misses the dash."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Look for the dashes in the 08:30 column.",
+   "ask": "Why is the 08:30 train faster?",
+   "look_for": {
+    "right": "It skips 2 stations: 1 hour 19 minutes, not 1 hour 23 minutes.",
+    "mistake": "Says it is faster because it leaves later."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Count on 2 hours to 14:15, then the minutes.",
+   "ask": "How long does the trip take?",
+   "look_for": {
+    "right": "2 hours 16 minutes",
+    "mistake": "Subtracts like numbers and writes 216 minutes."
    }
   }
  ]

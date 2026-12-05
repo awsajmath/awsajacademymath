@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Solve problems with multiplication",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Solve_problems_with_multiplication-exit-1",
+   "n": 1,
+   "prompt": "Find 51 × 99 in a quick way.",
+   "kind": "text",
+   "answer_line": "51 × 100 = ___\n51 × 99 = ___ − ___ = ___",
+   "read_aloud": "Say: \"Find 51 × 99 in a quick way.\"",
+   "ccss": "4.OA.A.3",
+   "source_lesson": {
+    "title": "Solve problems with multiplication",
+    "url": "lessons/g4-solve-problems-with-multiplication/",
+    "problem": "Exit 1"
+   },
+   "answer": "5,100 − 51 = 5,049",
+   "answer_full": "5,100 − 51 = 5,049",
+   "work": "<p class=\"frame\">51 × 100 = <span class=\"box\"></span></p><p class=\"frame\">51 × 99 = <span class=\"box\"></span> − <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 51 × 99 quickly.",
+    "ell": "Read aloud. Point to “a quick way”.",
+    "tier2": "Place value chart allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G4_Solve_problems_with_multiplication-exit-2",
+   "n": 2,
+   "prompt": "1,462 × 27 = 39,474. Use it to work out 1,462 × 28.",
+   "kind": "text",
+   "answer_line": "39,474 + ___ = ___",
+   "read_aloud": "Say: \"1,462 × 27 = 39,474. Use it to work out 1,462 × 28.\"",
+   "ccss": "4.OA.A.3",
+   "source_lesson": {
+    "title": "Solve problems with multiplication",
+    "url": "lessons/g4-solve-problems-with-multiplication/",
+    "problem": "Exit 2"
+   },
+   "answer": "39,474 + 1,462 = 40,936",
+   "answer_full": "39,474 + 1,462 = 40,936",
+   "work": "<p class=\"frame\">39,474 + <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we use 1,462 × 27.",
+    "ell": "Read aloud. Point to “use it” = use the fact.",
+    "tier2": "Read aloud. Allow column addition."
+   }
+  }
+ ]
+}

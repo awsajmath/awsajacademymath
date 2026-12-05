@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtract decimals with different numbers of decimal places",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Subtract_decimals_with_different_numbers_of_decimal_places-exit-1",
+   "n": 1,
+   "prompt": "Find 8.4 − 2.15. Complete the column method.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find 8.4 − 2.15. Complete the column method.\" Point to the picture.",
+   "ccss": "4.NBT.B.4, 5.NBT.B.7",
+   "source_lesson": {
+    "title": "Subtract decimals with different numbers of decimal places",
+    "url": "lessons/g4-subtract-decimals-with-different-numbers-of-decimal-places/",
+    "problem": "Exit 1"
+   },
+   "answer": "8.40 − 2.15 = 6.25",
+   "answer_full": "8.40 − 2.15 = 6.25",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 252 236\" width=\"252\" height=\"236\"><rect x=\"56\" y=\"4\" width=\"62\" height=\"40\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"87.0\" y=\"33.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"118\" y=\"4\" width=\"62\" height=\"40\" fill=\"#fadbe8\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"149.0\" y=\"33.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">t</text><rect x=\"180\" y=\"4\" width=\"62\" height=\"40\" fill=\"#e4ddf0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"211.0\" y=\"33.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">h</text><rect x=\"56\" y=\"44\" width=\"62\" height=\"62\" fill=\"white\" stroke=\"#9db7cf\" stroke-width=\"1.6\" data-cell=\"0\"/><text x=\"87.0\" y=\"89.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"118\" y=\"44\" width=\"62\" height=\"62\" fill=\"white\" stroke=\"#9db7cf\" stroke-width=\"1.6\" data-cell=\"0\"/><text x=\"149.0\" y=\"89.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">4</text><rect x=\"180\" y=\"44\" width=\"62\" height=\"62\" fill=\"white\" stroke=\"#9db7cf\" stroke-width=\"1.6\" data-cell=\"0\"/><rect data-cell=\"0\" x=\"188\" y=\"51\" width=\"46\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#1f6fd1\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\"/><circle cx=\"118\" cy=\"94\" r=\"6.5\" fill=\"#222\" data-cell=\"0\"/><rect x=\"56\" y=\"106\" width=\"62\" height=\"62\" fill=\"white\" stroke=\"#9db7cf\" stroke-width=\"1.6\" data-cell=\"0\"/><text x=\"87.0\" y=\"151.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">2</text><rect x=\"118\" y=\"106\" width=\"62\" height=\"62\" fill=\"white\" stroke=\"#9db7cf\" stroke-width=\"1.6\" data-cell=\"0\"/><text x=\"149.0\" y=\"151.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">1</text><rect x=\"180\" y=\"106\" width=\"62\" height=\"62\" fill=\"white\" stroke=\"#9db7cf\" stroke-width=\"1.6\" data-cell=\"0\"/><text x=\"211.0\" y=\"151.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">5</text><circle cx=\"118\" cy=\"156\" r=\"6.5\" fill=\"#222\" data-cell=\"0\"/><text x=\"28.0\" y=\"151.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">−</text><line x1=\"26\" y1=\"168\" x2=\"246\" y2=\"168\" stroke=\"#222\" stroke-width=\"5\"/><rect x=\"56\" y=\"168\" width=\"62\" height=\"62\" fill=\"white\" stroke=\"#9db7cf\" stroke-width=\"1.6\" data-cell=\"0\"/><rect data-cell=\"0\" x=\"64\" y=\"175\" width=\"46\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect x=\"118\" y=\"168\" width=\"62\" height=\"62\" fill=\"white\" stroke=\"#9db7cf\" stroke-width=\"1.6\" data-cell=\"0\"/><rect data-cell=\"0\" x=\"126\" y=\"175\" width=\"46\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect x=\"180\" y=\"168\" width=\"62\" height=\"62\" fill=\"white\" stroke=\"#9db7cf\" stroke-width=\"1.6\" data-cell=\"0\"/><rect data-cell=\"0\" x=\"188\" y=\"175\" width=\"46\" height=\"48\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><circle cx=\"118\" cy=\"218\" r=\"6.5\" fill=\"#222\" data-cell=\"0\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we use the column method.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Subtract_decimals_with_different_numbers_of_decimal_places-exit-2",
+   "n": 2,
+   "prompt": "Find the answer.",
+   "kind": "text",
+   "answer_line": "9.5 − 3.82 =",
+   "read_aloud": "Say: \"Find the answer.\"",
+   "ccss": "4.NBT.B.4, 5.NBT.B.7",
+   "source_lesson": {
+    "title": "Subtract decimals with different numbers of decimal places",
+    "url": "lessons/g4-subtract-decimals-with-different-numbers-of-decimal-places/",
+    "problem": "Exit 2"
+   },
+   "answer": "5.68",
+   "answer_full": "5.68",
+   "work": "<p class=\"big\">9.5 − 3.82 =</p>",
+   "teacher": {
+    "introduce": "In this problem we subtract on grid paper.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -123,7 +123,7 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 22 ÷ 6 = 3 r 4. Drop it: 3 full boxes. · 2: 17 ÷ 3 = 5 r 2. Round up: 6 tents. · 3: 7 ÷ 2 = 3 r 1. Share it: 3 1/2 cakes each. · 4: No. 7 vans carry 35 people, so 3 people are left. Round up: 8 vans.",
+    "right": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes.",
     "mistake": "Always drops the remainder, even when everyone must fit."
    }
   },
@@ -132,12 +132,39 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 22 ÷ 6 = 3 r 4. Drop it: 3 full boxes. · 2: 17 ÷ 3 = 5 r 2. Round up: 6 tents. · 3: 7 ÷ 2 = 3 r 1. Share it: 3 1/2 cakes each. · 4: No. 7 vans carry 35 people, so 3 people are left. Round up: 8 vans.",
+    "right": "17 ÷ 3 = 5 r 2. Round up: 6 tents.",
     "mistake": "Always drops the remainder, even when everyone must fit."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "7 ÷ 2 = 3 r 1. Share it: 3 1/2 cakes each.",
+    "mistake": "Always drops the remainder, even when everyone must fit."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "No. 7 vans carry 35 people, so 3 people are left. Round up: 8 vans.",
+    "mistake": "Always drops the remainder, even when everyone must fit."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 22 ÷ 6 = 3 r 4. Drop it: 3 full boxes. · 2: 17 ÷ 3 = 5 r 2. Round up: 6 tents. · 3: 7 ÷ 2 = 3 r 1. Share it: 3 1/2 cakes each. · 4: No. 7 vans carry 35 people, so 3 people are left. Round up: 8 vans.",
+    "mistake": "Always drops the remainder, even when everyone must fit."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many tables are needed?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "The question asks what is left.",
    "ask": "How many pencils are left over?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Divide, then read the question again.",
    "ask": "How many trips are needed?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "A bracelet needs 8 beads.",
    "ask": "How many bracelets?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Answer the buses first, then find the empty seats.",
    "ask": "How many buses and empty seats?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Find the cookies first, then divide by 5.",
    "ask": "How many full plates?",
    "look_for": {
@@ -191,7 +218,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 25,
    "say": "Find n first, then divide by 6.",
    "ask": "How many tables are needed?",
    "look_for": {
@@ -200,7 +227,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 26,
    "say": "Find c first, then divide by 6.",
    "ask": "How many pages can Sam fill?",
    "look_for": {

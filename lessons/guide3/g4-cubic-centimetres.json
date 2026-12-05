@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5 cm³ · 2: 6 cm³ · 3: A, B and D (C has 5 cubes) · 4: 12 cm³ (2 layers of 6) · 5: 6 cm³ (4 on the bottom, 2 on top) · 6: Any solid of 8 cubes, e.g. a 2 by 2 by 2 cube.",
+    "right": "5 cm³",
     "mistake": "5: writes 5 cm³: counts only the cubes it can see, not the hidden one."
    }
   },
@@ -123,21 +123,39 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5 cm³ · 2: 6 cm³ · 3: A, B and D (C has 5 cubes) · 4: 12 cm³ (2 layers of 6) · 5: 6 cm³ (4 on the bottom, 2 on top) · 6: Any solid of 8 cubes, e.g. a 2 by 2 by 2 cube.",
+    "right": "6 cm³",
     "mistake": "5: writes 5 cm³: counts only the cubes it can see, not the hidden one."
    }
   },
   {
    "n": 15,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is the volume of the shape in problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 10 cm³ · 2: Any solid of 11 cubes, e.g. a 4 by 2 layer and 3 cubes on top.",
-    "mistake": "Counts only the cubes it can see."
+    "right": "5 cm³",
+    "mistake": "5: writes 5 cm³: counts only the cubes it can see, not the hidden one."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "12 cm³ (2 layers of 6)",
+    "mistake": "5: writes 5 cm³: counts only the cubes it can see, not the hidden one."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "6 cm³",
+    "mistake": "5: writes 5 cm³: counts only the cubes it can see, not the hidden one."
+   }
+  },
+  {
+   "n": 18,
    "say": "Read each sentence, then circle True or False.",
    "ask": "Do we measure volume in cm²?",
    "look_for": {
@@ -146,12 +164,39 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "Any solid of 8 cubes, e.g. a 2 by 2 by 2 cube.",
+    "mistake": "5: writes 5 cm³: counts only the cubes it can see, not the hidden one."
+   }
+  },
+  {
+   "n": 20,
    "say": "Join the towers and add the cubes.",
    "ask": "What is the volume?",
    "look_for": {
     "right": "6 + 9 = 15. The volume is 15 cm³.",
     "mistake": "Writes 3: subtracts 9 − 6."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 5 cm³ · 2: 6 cm³ · 3: A, B and D (C has 5 cubes) · 4: 12 cm³ (2 layers of 6) · 5: 6 cm³ (4 on the bottom, 2 on top) · 6: True. False (volume is cm³). True. · 7: Any solid of 8 cubes, e.g. a 2 by 2 by 2 cube. · 8: 6 + 9 = 15. The volume is 15 cm³.",
+    "mistake": "5: writes 5 cm³: counts only the cubes it can see, not the hidden one."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the volume of the shape in problem 1?",
+   "look_for": {
+    "right": "1: 10 cm³ · 2: Any solid of 11 cubes, e.g. a 4 by 2 layer and 3 cubes on top.",
+    "mistake": "Counts only the cubes it can see."
    }
   }
  ]
