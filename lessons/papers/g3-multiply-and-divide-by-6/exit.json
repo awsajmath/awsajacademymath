@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply and divide by 6",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Multiply_and_divide_by_6-exit-1",
+   "n": 1,
+   "prompt": "Find 6 × 6. Use a 3s fact.",
+   "kind": "text",
+   "answer_line": "6 × 3 = ___\n6 × 6 = ___",
+   "read_aloud": "Say: \"Find 6 × 6. Use a 3s fact.\"",
+   "ccss": "3.OA.B.5, 3.OA.C.7",
+   "source_lesson": {
+    "title": "Multiply and divide by 6",
+    "url": "lessons/g3-multiply-and-divide-by-6/",
+    "problem": "Exit 1"
+   },
+   "answer": "18; 36",
+   "answer_full": "18; 36",
+   "work": "<p class=\"frame\">6 × 3 = <span class=\"box\"></span></p><p class=\"frame\">6 × 6 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we use a 3s fact.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Multiply_and_divide_by_6-exit-2",
+   "n": 2,
+   "prompt": "Find the answer.",
+   "kind": "number",
+   "answer_line": "60 ÷ 6 = ___",
+   "read_aloud": "Say: \"Find the answer.\"",
+   "ccss": "3.OA.B.5, 3.OA.C.7",
+   "source_lesson": {
+    "title": "Multiply and divide by 6",
+    "url": "lessons/g3-multiply-and-divide-by-6/",
+    "problem": "Exit 2"
+   },
+   "answer": "10",
+   "answer_full": "10",
+   "work": "<p class=\"frame\">60 ÷ 6 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we divide by 6.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

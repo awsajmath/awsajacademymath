@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Tenths as decimals",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Tenths_as_decimals-exit-1",
+   "n": 1,
+   "prompt": "Write 7 tenths as a fraction and as a decimal.",
+   "kind": "number",
+   "answer_line": "___",
+   "read_aloud": "Say: \"Write 7 tenths as a fraction and as a decimal.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 4.NF.C.6",
+   "source_lesson": {
+    "title": "Tenths as decimals",
+    "url": "lessons/g3-tenths-as-decimals/",
+    "problem": "Exit 1"
+   },
+   "answer": "7 tenths and 0.7",
+   "answer_full": "7 tenths and 0.7",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 67 98\" width=\"67\" height=\"98\"><line x1=\"8.0\" y1=\"48.2\" x2=\"58.8\" y2=\"48.2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"12.149999999999999\" y=\"7.5\" width=\"42.5\" height=\"35.7\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"12.149999999999999\" y=\"53.2\" width=\"42.5\" height=\"35.7\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we write 7 tenths 2 ways.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No adult prompting."
+   }
+  },
+  {
+   "id": "G3_Tenths_as_decimals-exit-2",
+   "n": 2,
+   "prompt": "10 tenths: is it 0.10 or 1? Circle one.",
+   "kind": "text",
+   "answer_line": "0.10 1",
+   "read_aloud": "Say: \"10 tenths: is it 0.10 or 1? Circle one.\"",
+   "ccss": "3.NF.A.1, 4.NF.C.6",
+   "source_lesson": {
+    "title": "Tenths as decimals",
+    "url": "lessons/g3-tenths-as-decimals/",
+    "problem": "Exit 2"
+   },
+   "answer": "1 (10 tenths make 1 whole)",
+   "answer_full": "1 (10 tenths make 1 whole)",
+   "work": "<p class=\"choices\"><span class=\"ch\">0.10</span><span class=\"ch\">1</span></p>",
+   "teacher": {
+    "introduce": "In this problem we decide what 10 tenths is.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

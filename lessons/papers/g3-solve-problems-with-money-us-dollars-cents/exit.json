@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Solve problems with money (US: dollars & cents)",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Solve_problems_with_money-exit-1",
+   "n": 1,
+   "prompt": "Find the difference between QR 3 and 70 dh and QR 8 and 45 dh.",
+   "kind": "text",
+   "answer_line": "QR ___ and ___ dh",
+   "read_aloud": "Say: \"Find the difference between QR 3 and 70 dh and QR 8 and 45 dh.\"",
+   "ccss": "2.MD.C.8, 4.MD.A.2",
+   "source_lesson": {
+    "title": "Solve problems with money (US: dollars & cents)",
+    "url": "lessons/g3-solve-problems-with-money-us-dollars-cents/",
+    "problem": "Exit 1"
+   },
+   "answer": "QR 4 and 75 dh",
+   "answer_full": "QR 4 and 75 dh",
+   "work": "<p class=\"frame\">QR <span class=\"box\"></span> and <span class=\"box\"></span> dh</p>",
+   "teacher": {
+    "introduce": "In this problem we find a difference.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G3_Solve_problems_with_money-exit-2",
+   "n": 2,
+   "prompt": "Rosie buys 2 drinks for QR 1 and 50 dh each and a sandwich for QR 4 and 25 dh. How much does she spend?",
+   "kind": "text",
+   "answer_line": "QR ___ and ___ dh",
+   "read_aloud": "Say: \"Rosie buys 2 drinks for QR 1 and 50 dh each and a sandwich for QR 4 and 25 dh. How much does she spend?\"",
+   "ccss": "2.MD.C.8, 4.MD.A.2",
+   "source_lesson": {
+    "title": "Solve problems with money (US: dollars & cents)",
+    "url": "lessons/g3-solve-problems-with-money-us-dollars-cents/",
+    "problem": "Exit 2"
+   },
+   "answer": "QR 7 and 25 dh",
+   "answer_full": "QR 7 and 25 dh",
+   "work": "<p class=\"frame\">QR <span class=\"box\"></span> and <span class=\"box\"></span> dh</p>",
+   "teacher": {
+    "introduce": "In this problem Rosie buys 3 things.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "The 3, 6 and 9 times-tables",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_The_3_6_and_9_times_tables-exit-1",
+   "n": 1,
+   "prompt": "Use 9 × 3 = 27.",
+   "kind": "text",
+   "answer_line": "9 × 6 = ___\n9 × 9 = ___",
+   "read_aloud": "Say: \"Use 9 × 3 = 27.\"",
+   "ccss": "3.OA.C.7, 3.OA.D.9",
+   "source_lesson": {
+    "title": "The 3, 6 and 9 times-tables",
+    "url": "lessons/g3-the-3-6-and-9-times-tables/",
+    "problem": "Exit 1"
+   },
+   "answer": "54; 81",
+   "answer_full": "54; 81",
+   "work": "<p class=\"frame\">9 × 6 = <span class=\"box\"></span></p><p class=\"frame\">9 × 9 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we double and treble 27.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_The_3_6_and_9_times_tables-exit-2",
+   "n": 2,
+   "prompt": "Divide.",
+   "kind": "text",
+   "answer_line": "18 ÷ 6 = ___\n72 ÷ 9 = ___",
+   "read_aloud": "Say: \"Divide.\"",
+   "ccss": "3.OA.C.7, 3.OA.D.9",
+   "source_lesson": {
+    "title": "The 3, 6 and 9 times-tables",
+    "url": "lessons/g3-the-3-6-and-9-times-tables/",
+    "problem": "Exit 2"
+   },
+   "answer": "3; 8",
+   "answer_full": "3; 8",
+   "work": "<p class=\"frame\">18 ÷ 6 = <span class=\"box\"></span></p><p class=\"frame\">72 ÷ 9 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we divide.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

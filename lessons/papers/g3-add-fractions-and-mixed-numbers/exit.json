@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add fractions and mixed numbers",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Add_fractions_and_mixed_numbers-exit-1",
+   "n": 1,
+   "prompt": "Add. Make a whole first.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Add. Make a whole first.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 4.NF.B.3",
+   "source_lesson": {
+    "title": "Add fractions and mixed numbers",
+    "url": "lessons/g3-add-fractions-and-mixed-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "2 and 2 fifths",
+   "answer_full": "2 and 2 fifths",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 511 149\" width=\"511\" height=\"149\"><text x=\"28.6\" y=\"94.4\" font-family=\"Andika, sans-serif\" font-size=\"57\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"58.2\" y1=\"74.6\" x2=\"93.5\" y2=\"74.6\" stroke=\"#222\" stroke-width=\"3.1\"/><text x=\"75.8\" y=\"65.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"75.8\" y=\"115.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"130.5\" y=\"92.2\" font-family=\"Andika, sans-serif\" font-size=\"51\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><line x1=\"167.5\" y1=\"74.6\" x2=\"202.8\" y2=\"74.6\" stroke=\"#222\" stroke-width=\"3.1\"/><text x=\"185.1\" y=\"65.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"185.1\" y=\"115.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"239.8\" y=\"92.2\" font-family=\"Andika, sans-serif\" font-size=\"51\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><rect x=\"275.8\" y=\"34.6\" width=\"121.8\" height=\"80.1\" rx=\"4\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><line x1=\"408.6\" y1=\"74.6\" x2=\"499.5\" y2=\"74.6\" stroke=\"#222\" stroke-width=\"3.1\"/><rect x=\"412.6\" y=\"15.0\" width=\"82.9\" height=\"54.3\" rx=\"4\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"454.1\" y=\"115.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we add and make a whole.",
+    "ell": "Read the problem aloud once. Students may say “Start on 1 and 4 fifths” in their head.",
+    "tier2": "Allow a number line or fraction strips. Do not prompt the partition."
+   }
+  },
+  {
+   "id": "G3_Add_fractions_and_mixed_numbers-exit-2",
+   "n": 2,
+   "prompt": "Add. Keep the whole.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Add. Keep the whole.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 4.NF.B.3",
+   "source_lesson": {
+    "title": "Add fractions and mixed numbers",
+    "url": "lessons/g3-add-fractions-and-mixed-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "2 and 9 tenths",
+   "answer_full": "2 and 9 tenths",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 565 149\" width=\"565\" height=\"149\"><text x=\"28.6\" y=\"94.4\" font-family=\"Andika, sans-serif\" font-size=\"57\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"58.2\" y1=\"74.6\" x2=\"120.8\" y2=\"74.6\" stroke=\"#222\" stroke-width=\"3.1\"/><text x=\"89.5\" y=\"65.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"89.5\" y=\"115.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text><text x=\"157.8\" y=\"92.2\" font-family=\"Andika, sans-serif\" font-size=\"51\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><line x1=\"194.8\" y1=\"74.6\" x2=\"257.3\" y2=\"74.6\" stroke=\"#222\" stroke-width=\"3.1\"/><text x=\"226.0\" y=\"65.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"226.0\" y=\"115.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text><text x=\"294.3\" y=\"92.2\" font-family=\"Andika, sans-serif\" font-size=\"51\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><rect x=\"330.3\" y=\"34.6\" width=\"121.8\" height=\"80.1\" rx=\"4\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><line x1=\"463.2\" y1=\"74.6\" x2=\"554.1\" y2=\"74.6\" stroke=\"#222\" stroke-width=\"3.1\"/><rect x=\"467.2\" y=\"15.0\" width=\"82.9\" height=\"54.3\" rx=\"4\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"508.6\" y=\"115.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we add a fraction to a mixed number.",
+    "ell": "Read the problem aloud once. Point to “add”.",
+    "tier2": "Fraction strips stay on the table; no adult prompting."
+   }
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Number line to 1,000",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Number_line_to_1000-exit-1",
+   "n": 1,
+   "prompt": "Write the number at the arrow.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture.",
+   "ccss": "2.MD.B.6, 2.NBT.A.1",
+   "source_lesson": {
+    "title": "Number line to 1,000",
+    "url": "lessons/g3-number-line-to-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "800 (each interval is 100)",
+   "answer_full": "800 (each interval is 100)",
+   "svg": "<svg style=\"min-height:40.0mm\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 124\" width=\"300\" height=\"124\"><line x1=\"26\" y1=\"76\" x2=\"274\" y2=\"76\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"40.0\" y1=\"64\" x2=\"40.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"62.0\" y1=\"64\" x2=\"62.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"84.0\" y1=\"64\" x2=\"84.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"106.0\" y1=\"64\" x2=\"106.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"128.0\" y1=\"64\" x2=\"128.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"150.0\" y1=\"64\" x2=\"150.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"172.0\" y1=\"64\" x2=\"172.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"194.0\" y1=\"64\" x2=\"194.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"216.0\" y1=\"64\" x2=\"216.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"238.0\" y1=\"64\" x2=\"238.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"260.0\" y1=\"64\" x2=\"260.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"40.0\" y=\"114\" font-family=\"Andika, sans-serif\" font-size=\"19\" text-anchor=\"middle\">0</text><text x=\"260.0\" y=\"114\" font-family=\"Andika, sans-serif\" font-size=\"19\" text-anchor=\"middle\">1,000</text><rect x=\"179.0\" y=\"4\" width=\"74\" height=\"32\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"216.0\" y1=\"38\" x2=\"216.0\" y2=\"62\" stroke=\"#e07b00\" stroke-width=\"3\"/><polygon points=\"209.0,56 223.0,56 216.0,68\" fill=\"#e07b00\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we find each interval and read the arrow.",
+    "say": "“Read it yourself. Find each interval first.”",
+    "ell": "Read both questions aloud once. Point to “each interval”.",
+    "tier2": "Allow a finger or pencil to hop; no adult prompting.",
+    "if_stuck": "Reteach the prerequisite: divide the whole by the intervals. Share 10 hundred flats into 10 groups: 1,000 ÷ 10 = 100."
+   }
+  },
+  {
+   "id": "G3_Number_line_to_1000-exit-2",
+   "n": 2,
+   "prompt": "Find the midpoint of 800 and 900.",
+   "kind": "number",
+   "answer_line": "The midpoint is ___",
+   "read_aloud": "Say: \"Find the midpoint of 800 and 900.\"",
+   "ccss": "2.MD.B.6, 2.NBT.A.1",
+   "source_lesson": {
+    "title": "Number line to 1,000",
+    "url": "lessons/g3-number-line-to-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "850 (900 − 800 = 100, 100 ÷ 2 = 50, 800 + 50 = 850)",
+   "answer_full": "850 (900 − 800 = 100, 100 ÷ 2 = 50, 800 + 50 = 850)",
+   "work": "<p class=\"frame\">The midpoint is <span class=\"box\"></span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we find the midpoint of 800 and 900.",
+    "say": "“Read it yourself. Halve the difference.”",
+    "ell": "Point to “midpoint” on the word wall before students start.",
+    "tier2": "No adult prompting; the line is on the sheet.",
+    "if_stuck": "Reteach the prerequisite: halfway. Fold a strip from 0 to 100 in half: the fold is 50."
+   }
+  }
+ ]
+}

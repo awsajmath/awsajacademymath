@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Efficient multiplication",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Efficient_multiplication-exit-1",
+   "n": 1,
+   "prompt": "Work out 17 × 4. Partition 17 into 10 and 7.",
+   "kind": "text",
+   "answer_line": "10 × 4 = ___   7 × 4 = ___\n___ + ___ = ___",
+   "read_aloud": "Say: \"Work out 17 × 4. Partition 17 into 10 and 7.\"",
+   "ccss": "3.OA.B.5",
+   "source_lesson": {
+    "title": "Efficient multiplication",
+    "url": "lessons/g3-efficient-multiplication/",
+    "problem": "Exit 1"
+   },
+   "answer": "40 + 28 = 68",
+   "answer_full": "40 + 28 = 68",
+   "work": "<p class=\"frame\">10 × 4 = <span class=\"box\"></span> &nbsp; 7 × 4 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> + <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "Partition 17 into 10 and 7.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  },
+  {
+   "id": "G3_Efficient_multiplication-exit-2",
+   "n": 2,
+   "prompt": "Work out 26 × 5. Do 26 × 10, then halve.",
+   "kind": "text",
+   "answer_line": "26 × 10 = ___\nHalf of ___ = ___",
+   "read_aloud": "Say: \"Work out 26 × 5. Do 26 × 10, then halve.\"",
+   "ccss": "3.OA.B.5",
+   "source_lesson": {
+    "title": "Efficient multiplication",
+    "url": "lessons/g3-efficient-multiplication/",
+    "problem": "Exit 2"
+   },
+   "answer": "260, half is 130",
+   "answer_full": "260, half is 130",
+   "work": "<p class=\"frame\">26 × 10 = <span class=\"box\"></span></p><p class=\"frame\">Half of <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "Multiply by 10, then halve.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

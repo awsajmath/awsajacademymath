@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Convert between pounds and pence",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Convert_between_pounds_and_pence-exit-1",
+   "n": 1,
+   "prompt": "Convert QR 3 and 65 dh to dirhams.",
+   "kind": "number",
+   "answer_line": "___ dh",
+   "read_aloud": "Say: \"Convert QR 3 and 65 dh to dirhams.\"",
+   "ccss": "2.MD.C.8, 4.MD.A.1",
+   "source_lesson": {
+    "title": "Convert between pounds and pence",
+    "url": "lessons/g3-convert-between-pounds-and-pence/",
+    "problem": "Exit 1"
+   },
+   "answer": "365 dh",
+   "answer_full": "365 dh",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> dh</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we convert to dirhams.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G3_Convert_between_pounds_and_pence-exit-2",
+   "n": 2,
+   "prompt": "Convert 458 dh to riyals and dirhams.",
+   "kind": "text",
+   "answer_line": "QR ___ and ___ dh",
+   "read_aloud": "Say: \"Convert 458 dh to riyals and dirhams.\"",
+   "ccss": "2.MD.C.8, 4.MD.A.1",
+   "source_lesson": {
+    "title": "Convert between pounds and pence",
+    "url": "lessons/g3-convert-between-pounds-and-pence/",
+    "problem": "Exit 2"
+   },
+   "answer": "QR 4 and 58 dh",
+   "answer_full": "QR 4 and 58 dh",
+   "work": "<p class=\"frame\">QR <span class=\"box\"></span> and <span class=\"box\"></span> dh</p>",
+   "teacher": {
+    "introduce": "In this problem we convert to riyals and dirhams.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

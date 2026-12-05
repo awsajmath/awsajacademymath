@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Represent numbers to 10,000",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Represent_numbers_to_10000-exit-1",
+   "n": 1,
+   "prompt": "Write the number: 3 thousands, 0 hundreds, 4 tens, 2 ones.",
+   "kind": "number",
+   "answer_line": "The number is ___",
+   "read_aloud": "Say: \"Write the number: 3 thousands, 0 hundreds, 4 tens, 2 ones.\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Represent numbers to 10,000",
+    "url": "lessons/g3-represent-numbers-to-10000/",
+    "problem": "Exit 1"
+   },
+   "answer": "3,042",
+   "answer_full": "3,042",
+   "work": "<p class=\"frame\">The number is <span class=\"box\"></span></p>",
+   "boxes": 4,
+   "teacher": {
+    "introduce": "In this problem we write a number with an empty hundreds place.",
+    "ell": "Read the task aloud once; point to each place word.",
+    "tier2": "A blank chart may be on the desk; no adult prompting."
+   }
+  },
+  {
+   "id": "G3_Represent_numbers_to_10000-exit-2",
+   "n": 2,
+   "prompt": "What is the value of the 6 in 4,672?",
+   "kind": "number",
+   "answer_line": "The 6 is worth ___",
+   "read_aloud": "Say: \"What is the value of the 6 in 4,672?\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Represent numbers to 10,000",
+    "url": "lessons/g3-represent-numbers-to-10000/",
+    "problem": "Exit 2"
+   },
+   "answer": "600 (six hundred)",
+   "answer_full": "600 (six hundred)",
+   "work": "<p class=\"frame\">The 6 is worth <span class=\"box\"></span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we find the value of the 6 in 4,672.",
+    "ell": "Read it aloud once; point to “value” on the word wall.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

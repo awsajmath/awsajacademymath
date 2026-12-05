@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare and order angles",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Compare_and_order_angles-exit-1",
+   "n": 1,
+   "prompt": "Write the letters in order. Start with the smallest angle.",
+   "kind": "text",
+   "answer_line": "___ , ___ , ___",
+   "read_aloud": "Say: \"Write the letters in order. Start with the smallest angle.\" Point to the picture.",
+   "ccss": "4.MD.C.5 (readiness)",
+   "source_lesson": {
+    "title": "Compare and order angles",
+    "url": "lessons/g3-compare-and-order-angles/",
+    "problem": "Exit 1"
+   },
+   "answer": "C, A, B",
+   "answer_full": "C, A, B",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 687 179\" width=\"687\" height=\"179\"><svg x=\"21.0\" y=\"21.0\" width=\"171.0\" height=\"108.0\" viewBox=\"0 0 171.0 108.0\"><line x1=\"85.6\" y1=\"85.6\" x2=\"149.3\" y2=\"22.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"85.6\" y1=\"85.6\" x2=\"22.0\" y2=\"22.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M95.8,75.5 L85.6,65.3 L75.5,75.5\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><circle cx=\"85.6\" cy=\"85.6\" r=\"6\" fill=\"#222\" data-cell=\"0\"/></svg><text x=\"106.5\" y=\"169.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><svg x=\"237.0\" y=\"53.0\" width=\"213.0\" height=\"76.0\" viewBox=\"0 0 213.0 76.0\"><line x1=\"106.6\" y1=\"53.5\" x2=\"191.1\" y2=\"22.7\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"106.6\" y1=\"53.5\" x2=\"22.0\" y2=\"22.7\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M126.9,46.1 A21.6,21.6 0 0 0 86.3,46.1\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.5\"/><circle cx=\"106.6\" cy=\"53.5\" r=\"6\" fill=\"#222\" data-cell=\"0\"/></svg><text x=\"343.5\" y=\"169.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text><svg x=\"527.5\" y=\"0.0\" width=\"106.0\" height=\"129.0\" viewBox=\"0 0 106.0 129.0\"><line x1=\"52.8\" y1=\"106.6\" x2=\"83.6\" y2=\"22.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"52.8\" y1=\"106.6\" x2=\"22.0\" y2=\"22.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M60.2,86.3 A21.6,21.6 0 0 0 45.4,86.3\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.5\"/><circle cx=\"52.8\" cy=\"106.6\" r=\"6\" fill=\"#222\" data-cell=\"0\"/></svg><text x=\"580.5\" y=\"169.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">C</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order 3 angles.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Compare_and_order_angles-exit-2",
+   "n": 2,
+   "prompt": "Circle True or False. The angle with longer lines is always the greater angle.",
+   "kind": "text",
+   "answer_line": "True False",
+   "read_aloud": "Say: \"Circle True or False. The angle with longer lines is always the greater angle.\"",
+   "ccss": "4.MD.C.5 (readiness)",
+   "source_lesson": {
+    "title": "Compare and order angles",
+    "url": "lessons/g3-compare-and-order-angles/",
+    "problem": "Exit 2"
+   },
+   "answer": "False. The length of the lines does not change the angle.",
+   "answer_full": "False. The length of the lines does not change the angle.",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check a statement.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Round to the nearest 10, 100 or 1,000",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Round_to_nearest_10_100_or_1000-exit-1",
+   "n": 1,
+   "prompt": "Round 7,126 to the nearest 10.",
+   "kind": "number",
+   "answer_line": "7,126 → ___",
+   "read_aloud": "Say: \"Round 7,126 to the nearest 10.\"",
+   "ccss": "3.NBT.A.1, 4.NBT.A.3",
+   "source_lesson": {
+    "title": "Round to the nearest 10, 100 or 1,000",
+    "url": "lessons/g3-round-to-the-nearest-10-100-or-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "7,130",
+   "answer_full": "7,130",
+   "work": "<p class=\"frame\">7,126 → <span class=\"box\"></span></p>",
+   "boxes": 4,
+   "teacher": {
+    "introduce": "In this problem we round 7,126 to the nearest 10.",
+    "say": "“Read it yourself. Nearest 10: check the ones.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Allow a number line.",
+    "if_stuck": "Reteach the prerequisite: the column to check. Write the number in a Th | H | T | O chart and put a finger on the column after the place you round to."
+   }
+  },
+  {
+   "id": "G3_Round_to_nearest_10_100_or_1000-exit-2",
+   "n": 2,
+   "prompt": "Round 4,996 to the nearest 100 and 2,006 to the nearest 1,000.",
+   "kind": "text",
+   "answer_line": "4,996 → ___    2,006 → ___",
+   "read_aloud": "Say: \"Round 4,996 to the nearest 100 and 2,006 to the nearest 1,000.\"",
+   "ccss": "3.NBT.A.1, 4.NBT.A.3",
+   "source_lesson": {
+    "title": "Round to the nearest 10, 100 or 1,000",
+    "url": "lessons/g3-round-to-the-nearest-10-100-or-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "5,000 · 2,000",
+   "answer_full": "5,000 · 2,000",
+   "work": "<p class=\"frame\">4,996 → <span class=\"box\"></span> &nbsp;&nbsp; 2,006 → <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we round 4,996 and 2,006.",
+    "say": "“Read it yourself. Say the place, then check the column after it.”",
+    "ell": "Frame: “I look at the ___ column.”",
+    "tier2": "Allow a place value chart.",
+    "if_stuck": "Reteach the prerequisite: the column to check. Write the number in a Th | H | T | O chart and put a finger on the column after the place you round to."
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide by 100",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Divide_by_100-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "number",
+   "answer_line": "2,300 ÷ 100 = ___",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "4.NBT.A.1, 5.NBT.A.2",
+   "source_lesson": {
+    "title": "Divide by 100",
+    "url": "lessons/g3-divide-by-100/",
+    "problem": "Exit 1"
+   },
+   "answer": "23",
+   "answer_full": "23",
+   "work": "<p class=\"frame\">2,300 ÷ 100 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we divide 2,300 by 100.",
+    "ell": "Read it aloud once.",
+    "tier2": "Allow the chart."
+   }
+  },
+  {
+   "id": "G3_Divide_by_100-exit-2",
+   "n": 2,
+   "prompt": "Complete. Explain why the answers are different.",
+   "kind": "text",
+   "answer_line": "600 ÷ 10 = ___\n600 ÷ 100 = ___",
+   "read_aloud": "Say: \"Complete. Explain why the answers are different.\"",
+   "ccss": "4.NBT.A.1, 5.NBT.A.2",
+   "source_lesson": {
+    "title": "Divide by 100",
+    "url": "lessons/g3-divide-by-100/",
+    "problem": "Exit 2"
+   },
+   "answer": "60 and 6. ÷ 10 moves the digits 1 place; ÷ 100 moves them 2 places.",
+   "answer_full": "60 and 6. ÷ 10 moves the digits 1 place; ÷ 100 moves them 2 places.",
+   "work": "<p class=\"frame\">600 ÷ 10 = <span class=\"box\"></span></p><p class=\"frame\">600 ÷ 100 = <span class=\"box\"></span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we divide 600 by 10 and by 100.",
+    "ell": "Point to the boxes.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

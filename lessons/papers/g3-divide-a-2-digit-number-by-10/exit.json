@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide a 2-digit number by 10",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Divide_a_2digit_number_by_10-exit-1",
+   "n": 1,
+   "prompt": "Find 52 ÷ 10.",
+   "kind": "text",
+   "answer_line": "52 ÷ 10 = ___",
+   "read_aloud": "Say: \"Find 52 ÷ 10.\" Point to the picture.",
+   "ccss": "4.NF.C.6, 5.NBT.A.2",
+   "source_lesson": {
+    "title": "Divide a 2-digit number by 10",
+    "url": "lessons/g3-divide-a-2-digit-number-by-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "5.2",
+   "answer_full": "5.2",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 386 220\" width=\"386\" height=\"220\"><rect x=\"4\" y=\"2\" width=\"96\" height=\"46\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"52.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"100\" y=\"2\" width=\"96\" height=\"46\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"148.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"196\" y=\"2\" width=\"96\" height=\"46\" fill=\"#fadbe8\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"244.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"22.099999999999998\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tth</text><rect x=\"4\" y=\"48\" width=\"96\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"52.0\" y=\"94.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"100\" y=\"48\" width=\"96\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"148.0\" y=\"94.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><rect x=\"196\" y=\"48\" width=\"96\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"4\" y=\"152\" width=\"96\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"100\" y=\"152\" width=\"96\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"110\" y=\"160\" width=\"76\" height=\"44\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"196\" y=\"152\" width=\"96\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"206\" y=\"160\" width=\"76\" height=\"44\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"306.0\" y=\"193.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#e07b00\" text-anchor=\"start\">÷ 10</text><circle cx=\"196\" cy=\"106\" r=\"6.5\" fill=\"#222\" stroke=\"white\" stroke-width=\"1.5\"/><circle cx=\"196\" cy=\"210\" r=\"6.5\" fill=\"#222\" stroke=\"white\" stroke-width=\"1.5\"/><line x1=\"52.0\" y1=\"108\" x2=\"148.0\" y2=\"152\" stroke=\"#e07b00\" stroke-width=\"3.5\"/><circle cx=\"148.0\" cy=\"154\" r=\"5\" fill=\"#e07b00\"/><line x1=\"148.0\" y1=\"108\" x2=\"244.0\" y2=\"152\" stroke=\"#e07b00\" stroke-width=\"3.5\"/><circle cx=\"244.0\" cy=\"154\" r=\"5\" fill=\"#e07b00\"/></svg>",
+   "work": "<p class=\"frame\">52 ÷ 10 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 52 ÷ 10.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "Chart allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G3_Divide_a_2digit_number_by_10-exit-2",
+   "n": 2,
+   "prompt": "Complete. Then explain where the 7 goes.",
+   "kind": "text",
+   "answer_line": "47 ÷ 10 = ___",
+   "read_aloud": "Say: \"Complete. Then explain where the 7 goes.\"",
+   "ccss": "4.NF.C.6, 5.NBT.A.2",
+   "source_lesson": {
+    "title": "Divide a 2-digit number by 10",
+    "url": "lessons/g3-divide-a-2-digit-number-by-10/",
+    "problem": "Exit 2"
+   },
+   "answer": "4.7: the 7 ones move one place right and become 7 tenths",
+   "answer_full": "4.7: the 7 ones move one place right and become 7 tenths",
+   "work": "<p class=\"frame\">47 ÷ 10 = <span class=\"box\"></span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we divide 47 by 10 and explain.",
+    "ell": "Frame: “The 7 moves to the ___.”",
+    "tier2": "Accept the frame and one short reason."
+   }
+  }
+ ]
+}
