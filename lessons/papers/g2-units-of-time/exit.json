@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Units of time",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Units_of_time-exit-1",
+   "n": 1,
+   "prompt": "It takes 10 ___ to do 5 star jumps. Circle the unit.",
+   "kind": "text",
+   "answer_line": "seconds minutes hours",
+   "read_aloud": "Say: \"It takes 10 ___ to do 5 star jumps. Circle the unit.\"",
+   "ccss": "2.MD.C.7",
+   "source_lesson": {
+    "title": "Units of time",
+    "url": "lessons/g2-units-of-time/",
+    "problem": "Exit 1"
+   },
+   "answer": "seconds",
+   "answer_full": "seconds",
+   "work": "<p class=\"choices\"><span class=\"ch\">seconds</span><span class=\"ch\">minutes</span><span class=\"ch\">hours</span></p>",
+   "teacher": {
+    "introduce": "In this problem we choose a unit.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G2_Units_of_time-exit-2",
+   "n": 2,
+   "prompt": "Order the times. Start with the shortest. Write the letters.",
+   "kind": "text",
+   "answer_line": "___ , ___ , ___",
+   "read_aloud": "Say: \"Order the times. Start with the shortest. Write the letters.\" Point to the picture.",
+   "ccss": "2.MD.C.7",
+   "source_lesson": {
+    "title": "Units of time",
+    "url": "lessons/g2-units-of-time/",
+    "problem": "Exit 2"
+   },
+   "answer": "B, C, A",
+   "answer_full": "B, C, A",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 626 117\" width=\"626\" height=\"117\"><text x=\"101.0\" y=\"29\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">A</text><rect x=\"6\" y=\"37\" width=\"190\" height=\"74\" rx=\"12\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"101.0\" y=\"83.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">2 minutes</text><text x=\"313.0\" y=\"29\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">B</text><rect x=\"218\" y=\"37\" width=\"190\" height=\"74\" rx=\"12\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"313.0\" y=\"83.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">90 seconds</text><text x=\"525.0\" y=\"29\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">C</text><rect x=\"430\" y=\"37\" width=\"190\" height=\"74\" rx=\"12\" fill=\"#cfe3f6\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"525.0\" y=\"83.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">100 seconds</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> , <span class=\"box\"></span> , <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order 3 times.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Add_and_subtract_on_a_number_line-exit-1",
+   "n": 1,
+   "prompt": "Find 43 + 25. Draw the jumps.",
+   "kind": "number",
+   "answer_line": "43 + 25 = ___",
+   "read_aloud": "Say: \"Find 43 + 25. Draw the jumps.\" Point to the picture.",
+   "ccss": "2.MD.B.6, 2.NBT.B.5",
+   "source_lesson": {
+    "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+    "url": "lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
+    "problem": "Exit 1"
+   },
+   "answer": "2 tens and 5 ones · 53, 63, 64, 65, 66, 67, 68 · 43 + 25 = 68",
+   "answer_full": "2 tens and 5 ones · 53, 63, 64, 65, 66, 67, 68 · 43 + 25 = 68",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 130\" width=\"440\" height=\"130\"><line x1=\"18.0\" y1=\"74\" x2=\"422.0\" y2=\"74\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"61\" x2=\"34.0\" y2=\"87\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"46.4\" y1=\"66\" x2=\"46.4\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"58.8\" y1=\"66\" x2=\"58.8\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"71.2\" y1=\"66\" x2=\"71.2\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"83.6\" y1=\"66\" x2=\"83.6\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"96.0\" y1=\"66\" x2=\"96.0\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"108.4\" y1=\"66\" x2=\"108.4\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"120.8\" y1=\"66\" x2=\"120.8\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"133.2\" y1=\"66\" x2=\"133.2\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"145.6\" y1=\"66\" x2=\"145.6\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"158.0\" y1=\"61\" x2=\"158.0\" y2=\"87\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"170.4\" y1=\"66\" x2=\"170.4\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"182.8\" y1=\"66\" x2=\"182.8\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"195.2\" y1=\"66\" x2=\"195.2\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"207.6\" y1=\"66\" x2=\"207.6\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"220.0\" y1=\"66\" x2=\"220.0\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"232.4\" y1=\"66\" x2=\"232.4\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"244.8\" y1=\"66\" x2=\"244.8\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"257.2\" y1=\"66\" x2=\"257.2\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"269.6\" y1=\"66\" x2=\"269.6\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"282.0\" y1=\"61\" x2=\"282.0\" y2=\"87\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"294.4\" y1=\"66\" x2=\"294.4\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"306.8\" y1=\"66\" x2=\"306.8\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"319.2\" y1=\"66\" x2=\"319.2\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"331.6\" y1=\"66\" x2=\"331.6\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"344.0\" y1=\"66\" x2=\"344.0\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"356.4\" y1=\"66\" x2=\"356.4\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"368.8\" y1=\"66\" x2=\"368.8\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"381.2\" y1=\"66\" x2=\"381.2\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"393.6\" y1=\"66\" x2=\"393.6\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"406.0\" y1=\"61\" x2=\"406.0\" y2=\"87\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"117\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">40</text><text x=\"158.0\" y=\"117\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">50</text><text x=\"282.0\" y=\"117\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">60</text><text x=\"406.0\" y=\"117\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">70</text><circle cx=\"71.2\" cy=\"74\" r=\"7.5\" fill=\"#e07b00\" stroke=\"#222\" stroke-width=\"1.6\"/></svg>",
+   "work": "<p class=\"frame\">43 + 25 = <span class=\"box\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we draw the jumps for 43 + 25.",
+    "ell": "Read the problem aloud; point to the dot.",
+    "tier2": "Allow rods and cubes for 25."
+   }
+  },
+  {
+   "id": "G2_Add_and_subtract_on_a_number_line-exit-2",
+   "n": 2,
+   "prompt": "Find 86 − 34. Draw the jumps back.",
+   "kind": "number",
+   "answer_line": "86 − 34 = ___",
+   "read_aloud": "Say: \"Find 86 − 34. Draw the jumps back.\" Point to the picture.",
+   "ccss": "2.MD.B.6, 2.NBT.B.5",
+   "source_lesson": {
+    "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+    "url": "lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
+    "problem": "Exit 2"
+   },
+   "answer": "3 tens and 4 ones · 76, 66, 56, 55, 54, 53, 52 · 86 − 34 = 52",
+   "answer_full": "3 tens and 4 ones · 76, 66, 56, 55, 54, 53, 52 · 86 − 34 = 52",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 130\" width=\"440\" height=\"130\"><line x1=\"18.0\" y1=\"74\" x2=\"422.0\" y2=\"74\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"61\" x2=\"34.0\" y2=\"87\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"46.4\" y1=\"66\" x2=\"46.4\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"58.8\" y1=\"66\" x2=\"58.8\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"71.2\" y1=\"66\" x2=\"71.2\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"83.6\" y1=\"66\" x2=\"83.6\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"96.0\" y1=\"66\" x2=\"96.0\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"108.4\" y1=\"66\" x2=\"108.4\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"120.8\" y1=\"66\" x2=\"120.8\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"133.2\" y1=\"66\" x2=\"133.2\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"145.6\" y1=\"66\" x2=\"145.6\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"158.0\" y1=\"61\" x2=\"158.0\" y2=\"87\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"170.4\" y1=\"66\" x2=\"170.4\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"182.8\" y1=\"66\" x2=\"182.8\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"195.2\" y1=\"66\" x2=\"195.2\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"207.6\" y1=\"66\" x2=\"207.6\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"220.0\" y1=\"66\" x2=\"220.0\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"232.4\" y1=\"66\" x2=\"232.4\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"244.8\" y1=\"66\" x2=\"244.8\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"257.2\" y1=\"66\" x2=\"257.2\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"269.6\" y1=\"66\" x2=\"269.6\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"282.0\" y1=\"61\" x2=\"282.0\" y2=\"87\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"294.4\" y1=\"66\" x2=\"294.4\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"306.8\" y1=\"66\" x2=\"306.8\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"319.2\" y1=\"66\" x2=\"319.2\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"331.6\" y1=\"66\" x2=\"331.6\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"344.0\" y1=\"66\" x2=\"344.0\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"356.4\" y1=\"66\" x2=\"356.4\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"368.8\" y1=\"66\" x2=\"368.8\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"381.2\" y1=\"66\" x2=\"381.2\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"393.6\" y1=\"66\" x2=\"393.6\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"406.0\" y1=\"61\" x2=\"406.0\" y2=\"87\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"117\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">60</text><text x=\"158.0\" y=\"117\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">70</text><text x=\"282.0\" y=\"117\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">80</text><text x=\"406.0\" y=\"117\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">90</text><circle cx=\"356.4\" cy=\"74\" r=\"7.5\" fill=\"#e07b00\" stroke=\"#222\" stroke-width=\"1.6\"/></svg>",
+   "work": "<p class=\"frame\">86 − 34 = <span class=\"box\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we draw the jumps back for 86 − 34.",
+    "ell": "Frame: “It is minus, so I jump back.”",
+    "tier2": "Allow the hundred square to check tens jumps."
+   }
+  }
+ ]
+}

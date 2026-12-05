@@ -43,7 +43,7 @@ L = dict(
              notes="DO: Count the ten-columns in one flat: 10. SAY: '10 tens make 1 hundred.' Second flat: 10 more tens. SAY: '10 tens and 10 tens is 20 tens. There are 20 tens in 200.'"),
     ],
     wedo=[
-        dict(prompt="Which shows 100? Circle A or B.",
+        dict(wide=True, prompt="Which shows 100? Circle A or B.",
              svg=svg.stack(svg.side_by_side(svg._svg(34, 80, '<text x="4" y="52" font-family="Andika, sans-serif" font-size="30" font-weight="700">A</text>'), rods(10, s=8, gap=4), gap=6),
                            svg.side_by_side(svg._svg(34, 80, '<text x="4" y="52" font-family="Andika, sans-serif" font-size="30" font-weight="700">B</text>'), rods(9, s=8, gap=4), gap=6), gap=14),
              work=picks("A", "B"), a="A (10 tens = 100). B is 9 tens = 90.",

@@ -64,7 +64,7 @@ L = dict(
         dict(stars=1, prompt="Find the difference.", work=eqn("836 − 396 = {B}"), a="440"),
         dict(stars=2, prompt="A library has 723 books. 157 books are taken out. Find how many books are left.",
              work=eqn("723 − 157 = {B} books"), a="566 books (2 exchanges)"),
-        dict(stars=2, prompt="Sort the calculations by the exchanges they need.",
+        dict(wide=True, stars=2, prompt="Sort the calculations by the exchanges they need.",
              svg=sorter(["452 − 124", "672 − 301", "835 − 261", "532 − 247"], heads=("No exchange", "Exchange a 10", "Exchange a 100", "Both"), tw=520, lw=200),
              work="", a="No exchange: 672 − 301 · Exchange a 10: 452 − 124 · Exchange a 100: 835 − 261 · Both: 532 − 247"),
         dict(stars=2, prompt="Dana says 315 − 221 is more than 100. Is Dana right? Circle Yes or No.",

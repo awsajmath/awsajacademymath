@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Related calculations",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Related_calculations-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "4 × 2 = ___\n4 × 20 = ___",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "3.NBT.A.3, 3.OA.B.5",
+   "source_lesson": {
+    "title": "Related calculations",
+    "url": "lessons/g2-related-calculations/",
+    "problem": "Exit 1"
+   },
+   "answer": "8. 80.",
+   "answer_full": "8. 80.",
+   "work": "<p class=\"frame\">4 × 2 = <span class=\"box\"></span></p><p class=\"frame\">4 × 20 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we multiply tens.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G2_Related_calculations-exit-2",
+   "n": 2,
+   "prompt": "I know 12 ÷ 3 = 4. Find 120 ÷ 3. Explain.",
+   "kind": "number",
+   "answer_line": "120 ÷ 3 = ___",
+   "read_aloud": "Say: \"I know 12 ÷ 3 = 4. Find 120 ÷ 3. Explain.\"",
+   "ccss": "3.NBT.A.3, 3.OA.B.5",
+   "source_lesson": {
+    "title": "Related calculations",
+    "url": "lessons/g2-related-calculations/",
+    "problem": "Exit 2"
+   },
+   "answer": "40. 12 tens ÷ 3 = 4 tens.",
+   "answer_full": "40. 12 tens ÷ 3 = 4 tens.",
+   "work": "<p class=\"big\">120 ÷ 3 = <span class=\"box sm\"></span></p><div class=\"wline\"></div>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we divide tens.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide by 4",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Divide_by_4-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "44 shared into 4 equal groups is ___ .\nThere are ___ groups of 4 in 44.",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "3.OA.A.2, 3.OA.C.7",
+   "source_lesson": {
+    "title": "Divide by 4",
+    "url": "lessons/g2-divide-by-4/",
+    "problem": "Exit 1"
+   },
+   "answer": "11. 11.",
+   "answer_full": "11. 11.",
+   "work": "<p class=\"frame\">44 shared into 4 equal groups is <span class=\"box\"></span>.</p><p class=\"frame\">There are <span class=\"box\"></span> groups of 4 in 44.</p>",
+   "teacher": {
+    "introduce": "In this problem we divide 44 both ways.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G2_Divide_by_4-exit-2",
+   "n": 2,
+   "prompt": "Use halving to find 32 ÷ 4.",
+   "kind": "text",
+   "answer_line": "32 ÷ 2 = ___\n___ ÷ 2 = ___\n32 ÷ 4 = ___",
+   "read_aloud": "Say: \"Use halving to find 32 ÷ 4.\"",
+   "ccss": "3.OA.A.2, 3.OA.C.7",
+   "source_lesson": {
+    "title": "Divide by 4",
+    "url": "lessons/g2-divide-by-4/",
+    "problem": "Exit 2"
+   },
+   "answer": "16. 16 ÷ 2 = 8. 8.",
+   "answer_full": "16. 16 ÷ 2 = 8. 8.",
+   "work": "<p class=\"frame\">32 ÷ 2 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> ÷ 2 = <span class=\"box\"></span></p><p class=\"frame\">32 ÷ 4 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we halve twice.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

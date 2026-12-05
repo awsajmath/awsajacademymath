@@ -1,194 +1,26 @@
-{
- "slug": "g2-add-1s-across-a-10",
+{"slug": "g2-add-1s-across-a-10",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we add ones that cross a ten, so we fill the ten first.",
-   "ask": "What do we add to 27 to make 30?",
-   "look_for": {
-    "right": "3",
-    "mistake": "Says 4: counts 27 as the first jump."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 43 + 5?",
-   "look_for": {
-    "right": "1: 10 · 2: 48 · 3: 342 · 4: 40 dh",
-    "mistake": "Writing 93 for 43 + 5: adding 5 to the tens."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What is 300 + 40 + 2?",
-   "look_for": {
-    "right": "1: 10 · 2: 48 · 3: 342 · 4: 40 dh",
-    "mistake": "Writes 30042 for box 3: writes the parts side by side, not 342."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What number goes in the box: 27 + ___ = 30?",
-   "look_for": {
-    "right": "5: 3 · 6: 5 · 7: 46",
-    "mistake": "Writes 57 for problem 5: adds 27 and 30."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is 40 + 6?",
-   "look_for": {
-    "right": "5: 3 · 6: 5 · 7: 46",
-    "mistake": "Writes 406 for problem 7: puts 40 and 6 side by side."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Add to get to the next 10 first, then add the rest.",
-   "ask": "How much do we add to get from 25 to 30?",
-   "look_for": {
-    "right": "5. I add 5 to get to 30. Then I add 2 more.",
-    "mistake": "Says 6: counts 25 as one of the jumps."
-   }
-  },
-  {
-   "n": 7,
-   "say": "I add 5 to fill the ten, then I add the rest.",
-   "ask": "What is 25 + 7?",
-   "look_for": {
-    "right": "30; 32; 32",
-    "mistake": "Writing 212 for 2 tens and 12 ones."
-   }
-  },
-  {
-   "n": 8,
-   "say": "I split 7 into 2 and 5, so I land on a ten.",
-   "ask": "What is 418 + 7?",
-   "look_for": {
-    "right": "425",
-    "mistake": "Splits 7 into 3 and 4: the first jump goes past 420."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Fill the ten first, then add the rest.",
-   "ask": "What is 36 + 8?",
-   "look_for": {
-    "right": "40; 44",
-    "mistake": "Writes 314: writes 3 tens and 14 ones without making a new ten."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Jump to the next 10 first, then add the rest.",
-   "ask": "What is 536 + 6?",
-   "look_for": {
-    "right": "+4 to 540, +2 to 542. 542.",
-    "mistake": "Writes 546: jumps +4 to 540, then adds all 6 again."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Let's add 385 + 7 and look at each digit.",
-   "ask": "Is Whitney correct?",
-   "look_for": {
-    "right": "No. 385 + 7 = 392. The tens digit changes too.",
-    "mistake": "Agreeing that only the ones digit changes."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is 47 + 6?",
-   "look_for": {
-    "right": "1: 50; 53. 47 + 6 = 53. · 2: +5 to 650, +2 to 652. 652. · 3: 63; 63 + 5 = 68. 68 dh.",
-    "mistake": "Writes 63 dh for 3: stops after adding the 6 dh."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Let's check your You Do answers.",
-   "ask": "What is 645 + 7?",
-   "look_for": {
-    "right": "1: 50; 53. 47 + 6 = 53. · 2: +5 to 650, +2 to 652. 652. · 3: 63; 63 + 5 = 68. 68 dh.",
-    "mistake": "Writes 6,412 for 2: writes 12 ones without making a new ten."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 348 + 7?",
-   "look_for": {
-    "right": "+2 to 350, +5 to 355. 355.",
-    "mistake": "Writes 3415: makes 15 ones but does not exchange 10 ones for a ten."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's add 385 + 7 and look at each digit.",
-   "ask": "Is Whitney correct?",
-   "look_for": {
-    "right": "No. 385 + 7 = 392. The tens digit changes too.",
-    "mistake": "Agreeing that only the ones digit changes."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Fill the ten first, then add the rest.",
-   "ask": "What is 58 + 5?",
-   "look_for": {
-    "right": "60; 63",
-    "mistake": "Writes 513: writes 5 tens and 13 ones without making a new ten."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Jump to 80 first, then add the rest.",
-   "ask": "What is 73 + 9?",
-   "look_for": {
-    "right": "+7, +2. 82.",
-    "mistake": "Writing +9 on the first jump."
-   }
-  },
-  {
-   "n": 18,
-   "say": "8 + 5 crosses a ten, so the tens digit changes.",
-   "ask": "What is 378 + 5?",
-   "look_for": {
-    "right": "b) 383",
-    "mistake": "Circles 3,713: writes 7 tens and 13 ones without making a new ten."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Look at the ones to see if the sum goes past the next 10.",
-   "ask": "Which ones cross a 10?",
-   "look_for": {
-    "right": "a), c) and d). 62 + 3 = 65 stays in the same ten.",
-    "mistake": "Circles b) too: does not add the ones to see if they make 10."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Fill the ten first, then look at which digits change.",
-   "ask": "What is 845 + 9?",
-   "look_for": {
-    "right": "850; 854. The hundreds do not change. 845 + 9 = 854.",
-    "mistake": "Agrees with Tiny's 954: thinks crossing a ten changes the hundreds."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Check each sum with a jump to the next 10.",
-   "ask": "Is 254 + 6 = 250 true or false?",
-   "look_for": {
-    "right": "True. False: 254 + 6 = 260.",
-    "mistake": "Circling True for 254 + 6 = 250."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we add ones that cross a ten, so we fill the ten first.", "ask": "What do we add to 27 to make 30?", "look_for": {"right": "3", "mistake": "Says 4: counts 27 as the first jump."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 43 + 5?", "look_for": {"right": "1: 10 · 2: 48 · 3: 342 · 4: 40 dh", "mistake": "Writing 93 for 43 + 5: adding 5 to the tens."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 300 + 40 + 2?", "look_for": {"right": "1: 10 · 2: 48 · 3: 342 · 4: 40 dh", "mistake": "Writes 30042 for box 3: writes the parts side by side, not 342."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What number goes in the box: 27 + ___ = 30?", "look_for": {"right": "5: 3 · 6: 5 · 7: 46", "mistake": "Writes 57 for 5: adds 27 and 30."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 40 + 6?", "look_for": {"right": "5: 3 · 6: 5 · 7: 46", "mistake": "Writes 406 for 7: puts 40 and 6 side by side."}},
+  {"n": 6, "say": "Add to get to the next 10 first, then add the rest.", "ask": "How much do we add to get from 25 to 30?", "look_for": {"right": "5. I add 5 to get to 30. Then I add 2 more.", "mistake": "Says 6: counts 25 as one of the jumps."}},
+  {"n": 7, "say": "I add 5 to fill the ten, then I add the rest.", "ask": "What is 25 + 7?", "look_for": {"right": "30; 32; 32", "mistake": "Writing 212 for 2 tens and 12 ones."}},
+  {"n": 8, "say": "I split 7 into 2 and 5, so I land on a ten.", "ask": "What is 418 + 7?", "look_for": {"right": "425", "mistake": "Splits 7 into 3 and 4: the first jump goes past 420."}},
+  {"n": 9, "say": "Fill the ten first, then add the rest.", "ask": "What is 36 + 8?", "look_for": {"right": "40; 44", "mistake": "Writes 314: writes 3 tens and 14 ones without making a new ten."}},
+  {"n": 10, "say": "Jump to the next 10 first, then add the rest.", "ask": "What is 536 + 6?", "look_for": {"right": "+4 to 540, +2 to 542. 542.", "mistake": "Writes 546: jumps +4 to 540, then adds all 6 again."}},
+  {"n": 11, "say": "Let's add 385 + 7 and look at each digit.", "ask": "Is Whitney correct?", "look_for": {"right": "No. 385 + 7 = 392. The tens digit changes too.", "mistake": "Agreeing that only the ones digit changes."}},
+  {"n": 12, "say": "Start at the first star and go as far as you can.", "ask": "What is 47 + 6?", "look_for": {"right": "50; 53. 47 + 6 = 53.", "mistake": "Writes 63 dh: stops after adding the 6 dh."}},
+  {"n": 13, "say": "Jump to 650 first, then add the rest.", "ask": "What is 645 + 7?", "look_for": {"right": "+5 to 650, +2 to 652. 652.", "mistake": "Writes 6,412: writes 12 ones without making a new ten."}},
+  {"n": 14, "say": "Add the 6 dh first, then add the 5 dh.", "ask": "How much money does Amna have now?", "look_for": {"right": "63; 63 + 5 = 68. 68 dh.", "mistake": "Writes 63 dh: stops after adding the 6 dh."}},
+  {"n": 15, "say": "Let's check your You Do answers.", "ask": "What is 47 + 6?", "look_for": {"right": "1: 50; 53. 47 + 6 = 53. · 2: +5 to 650, +2 to 652. 652. · 3: 63; 63 + 5 = 68. 68 dh.", "mistake": "Writes 63 dh for 3: stops after adding the 6 dh."}},
+  {"n": 16, "say": "Work alone, then tick how you feel.", "ask": "What is 348 + 7?", "look_for": {"right": "+2 to 350, +5 to 355. 355.", "mistake": "Writes 3415: makes 15 ones but does not exchange 10 ones for a ten."}},
+  {"n": 17, "say": "Fill the ten first, then add the rest.", "ask": "What is 58 + 5?", "look_for": {"right": "60; 63", "mistake": "Writes 513: writes 5 tens and 13 ones without making a new ten."}},
+  {"n": 18, "say": "Jump to 80 first, then add the rest.", "ask": "What is 73 + 9?", "look_for": {"right": "+7, +2. 82.", "mistake": "Writing +9 on the first jump."}},
+  {"n": 19, "say": "8 + 5 crosses a ten, so the tens digit changes.", "ask": "What is 378 + 5?", "look_for": {"right": "b) 383", "mistake": "Circles 3,713: writes 7 tens and 13 ones without making a new ten."}},
+  {"n": 20, "say": "Look at the ones to see if the sum goes past the next 10.", "ask": "Which ones cross a 10?", "look_for": {"right": "a), c) and d). 62 + 3 = 65 stays in the same ten.", "mistake": "Circles b) too: does not add the ones to see if they make 10."}},
+  {"n": 21, "say": "Fill the ten first, then look at which digits change.", "ask": "What is 845 + 9?", "look_for": {"right": "850; 854. The hundreds do not change. 845 + 9 = 854.", "mistake": "Agrees with Tiny's 954: thinks crossing a ten changes the hundreds."}},
+  {"n": 22, "say": "Check each sum with a jump to the next 10.", "ask": "Is 254 + 6 = 250 true or false?", "look_for": {"right": "True. False: 254 + 6 = 260.", "mistake": "Circling True for 254 + 6 = 250."}},
+  {"n": 23, "say": "Let's add 385 + 7 and look at each digit.", "ask": "Is Whitney correct?", "look_for": {"right": "No. 385 + 7 = 392. The tens digit changes too.", "mistake": "Agreeing that only the ones digit changes."}}
+ ]}

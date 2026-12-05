@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply a 2-digit number by a 1-digit number - no exchange",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Multiply_a_2digit_number_by_a_1digit_number_no_exchange-exit-1",
+   "n": 1,
+   "prompt": "Find 23 × 2. Partition.",
+   "kind": "text",
+   "answer_line": "2 × 20 = ___    2 × 3 = ___    23 × 2 = ___",
+   "read_aloud": "Say: \"Find 23 × 2. Partition.\"",
+   "ccss": "3.OA.B.5, 4.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply a 2-digit number by a 1-digit number - no exchange",
+    "url": "lessons/g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange/",
+    "problem": "Exit 1"
+   },
+   "answer": "40; 6; 46",
+   "answer_full": "40; 6; 46",
+   "work": "<p class=\"frame\">2 × 20 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;2 × 3 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;23 × 2 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we partition 23.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Multiply_a_2digit_number_by_a_1digit_number_no_exchange-exit-2",
+   "n": 2,
+   "prompt": "Find the answer.",
+   "kind": "number",
+   "answer_line": "14 × 2 = ___",
+   "read_aloud": "Say: \"Find the answer.\"",
+   "ccss": "3.OA.B.5, 4.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply a 2-digit number by a 1-digit number - no exchange",
+    "url": "lessons/g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange/",
+    "problem": "Exit 2"
+   },
+   "answer": "28",
+   "answer_full": "28",
+   "work": "<p class=\"frame\">14 × 2 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we multiply.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

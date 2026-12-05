@@ -83,20 +83,28 @@ def _sym(kind, cx, cy, s, col, part=1.0):
         body = f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{h * 0.9:.1f}" fill="{col}" {st}/>'
     if part >= 1:
         return body
-    # a half symbol drawn as its own shape (no clipPath): a clipPath id repeated on the slide, the answer slide and the
-    # sheet points at a hidden copy in the player, and the half then shows as a whole symbol with a line (picture audit G1)
-    if abs(part - 0.5) < 1e-9 and kind != "star":
-        if kind == "square":
-            return f'<rect x="{cx - h * 0.85:.1f}" y="{cy - h * 0.85:.1f}" width="{h * 0.85:.1f}" height="{s * 0.85:.1f}" fill="{col}" {st}/>'
-        if kind == "triangle":
-            return f'<polygon points="{cx:.1f},{cy - h * 0.9:.1f} {cx:.1f},{cy + h * 0.8:.1f} {cx - h * 0.95:.1f},{cy + h * 0.8:.1f}" fill="{col}" {st}/>'
-        r = h * 0.9
-        return f'<path d="M{cx:.1f} {cy - r:.1f} A{r:.1f} {r:.1f} 0 0 0 {cx:.1f} {cy + r:.1f} Z" fill="{col}" {st}/>'
-    _CLIP[0] += 1
-    cid = f"pc52_{_CLIP[0]}"
-    return (f'<clipPath id="{cid}"><rect x="{cx - h - 2:.1f}" y="{cy - h - 2:.1f}" width="{s * part + 2:.1f}" height="{s + 4:.1f}"/></clipPath>'
-            f'<g clip-path="url(#{cid})">{body}</g>'
-            f'<line x1="{cx - h + s * part:.1f}" y1="{cy - h * 0.9:.1f}" x2="{cx - h + s * part:.1f}" y2="{cy + h * 0.9:.1f}" stroke="{INK}" stroke-width="2.2"/>')
+    # a half symbol: the left part of the shape as its own polygon (no clipPath: a slide deck repeats the same picture
+    # on many slides, so a clipPath id is duplicated and the first copy sits on a hidden slide, which drew the whole
+    # symbol with a line through it: audit G1 / G2 "half symbols drawn as whole symbols")
+    if kind == "square":
+        poly = [(cx - h * 0.85, cy - h * 0.85), (cx + h * 0.85, cy - h * 0.85), (cx + h * 0.85, cy + h * 0.85), (cx - h * 0.85, cy + h * 0.85)]
+    elif kind == "triangle":
+        poly = [(cx, cy - h * 0.9), (cx + h * 0.95, cy + h * 0.8), (cx - h * 0.95, cy + h * 0.8)]
+    elif kind == "star":
+        poly = [(cx + (h if i % 2 == 0 else h * 0.45) * math.cos(math.radians(-90 + 36 * i)),
+                 cy + (h if i % 2 == 0 else h * 0.45) * math.sin(math.radians(-90 + 36 * i))) for i in range(10)]
+    else:
+        poly = [(cx + h * 0.9 * math.cos(math.radians(a)), cy + h * 0.9 * math.sin(math.radians(a))) for a in range(0, 360, 6)]
+    xc = cx - h + s * part
+    out = []
+    for i, (x1, y1) in enumerate(poly):                # keep x <= xc (Sutherland-Hodgman, one edge)
+        x2, y2 = poly[(i + 1) % len(poly)]
+        in1, in2 = x1 <= xc + 1e-6, x2 <= xc + 1e-6
+        if in1: out.append((x1, y1))
+        if in1 != in2:
+            t = (xc - x1) / (x2 - x1); out.append((xc, y1 + t * (y2 - y1)))
+    pts = " ".join(f"{x:.1f},{y:.1f}" for x, y in out)
+    return f'<polygon points="{pts}" fill="{col}" {st}/>'
 
 
 def key_svg(sym, text, s=40, fs=28, col=None, blank=False):

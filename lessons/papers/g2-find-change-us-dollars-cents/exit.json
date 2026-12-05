@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find change (riyals and dirhams)",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Find_change-exit-1",
+   "n": 1,
+   "prompt": "A cap costs QR 6. You pay QR 10. How much change?",
+   "kind": "text",
+   "answer_line": "QR 10 − QR 6 = QR ___",
+   "read_aloud": "Say: \"A cap costs QR 6. You pay QR 10. How much change?\"",
+   "ccss": "1.OA.A.1, 2.MD.C.8",
+   "source_lesson": {
+    "title": "Find change (riyals and dirhams)",
+    "url": "lessons/g2-find-change-us-dollars-cents/",
+    "problem": "Exit 1"
+   },
+   "answer": "QR 4",
+   "answer_full": "QR 4",
+   "work": "<p class=\"frame\">QR&nbsp;10 − QR&nbsp;6 = QR <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find change from QR 10.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G2_Find_change-exit-2",
+   "n": 2,
+   "prompt": "A pencil costs QR 1 and 30 dh. You pay QR 5. How much change?",
+   "kind": "text",
+   "answer_line": "QR  ___ and ___  dh",
+   "read_aloud": "Say: \"A pencil costs QR 1 and 30 dh. You pay QR 5. How much change?\"",
+   "ccss": "1.OA.A.1, 2.MD.C.8",
+   "source_lesson": {
+    "title": "Find change (riyals and dirhams)",
+    "url": "lessons/g2-find-change-us-dollars-cents/",
+    "problem": "Exit 2"
+   },
+   "answer": "QR 3 and 70 dh",
+   "answer_full": "QR 3 and 70 dh",
+   "work": "<p class=\"frame\">QR&nbsp;<span class=\"box sm\"></span> and <span class=\"box sm\"></span>&nbsp;dh</p>",
+   "teacher": {
+    "introduce": "In this problem the cost has dirhams.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

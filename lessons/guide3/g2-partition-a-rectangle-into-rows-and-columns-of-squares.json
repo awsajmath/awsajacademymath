@@ -1,185 +1,26 @@
-{
- "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+{"slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we split a rectangle into rows and columns of same-size squares.",
-   "ask": "Which way does a row go?",
-   "look_for": {
-    "right": "Across.",
-    "mistake": "Says down: mixes up rows and columns."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 45 + 30?",
-   "look_for": {
-    "right": "1: 4 o’clock · 2: 7 · 3: 26 dirhams · 4: 75",
-    "mistake": "Writing 48: adding 3 ones."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "How many tally marks are there?",
-   "look_for": {
-    "right": "1: 4 o’clock · 2: 7 · 3: 26 dirhams · 4: 75",
-    "mistake": "Writes 6: counts the gate as 4 marks, not 5."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is 4 + 4 + 4?",
-   "look_for": {
-    "right": "5: 6 · 6: 12 · 7: No",
-    "mistake": "Writing 8: only two 4s."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "Are the parts the same size?",
-   "look_for": {
-    "right": "5: 6 · 6: 12 · 7: No",
-    "mistake": "Circling Yes because there are 3 parts."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Lines across make rows; lines down make columns.",
-   "ask": "Which way does a column go?",
-   "look_for": {
-    "right": "Down.",
-    "mistake": "Says across: mixes up rows and columns."
-   }
-  },
-  {
-   "n": 7,
-   "say": "2 rows with 4 in each: 4 + 4.",
-   "ask": "How many squares are there?",
-   "look_for": {
-    "right": "2 rows of 4 · 8 squares (4 + 4)",
-    "mistake": "Writing 4 rows of 2: counting columns."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Use a ruler so all the squares are the same size.",
-   "ask": "How many squares do 3 rows and 3 columns make?",
-   "look_for": {
-    "right": "9 squares (3 + 3 + 3)",
-    "mistake": "Drawing freehand lines of different sizes."
-   }
-  },
-  {
-   "n": 9,
-   "say": "3 rows with 5 in each: 5 + 5 + 5.",
-   "ask": "How many squares are there?",
-   "look_for": {
-    "right": "3 rows of 5 · 15 squares",
-    "mistake": "Writes 5 rows of 3: counts the columns as rows."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Draw 1 line across and 2 lines down.",
-   "ask": "How many squares do you get?",
-   "look_for": {
-    "right": "6 squares",
-    "mistake": "Draws 3 lines across: makes 4 rows, not 2."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Squares must all be the same size.",
-   "ask": "Are these same-size squares?",
-   "look_for": {
-    "right": "No: the parts are not the same size",
-    "mistake": "Circles Yes: sees 4-sided parts and does not compare their sizes."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Draw 3 lines across to make 4 rows.",
-   "ask": "How many squares are there?",
-   "look_for": {
-    "right": "8 squares (4 rows of 2)",
-    "mistake": "Draws lines down: makes columns, not rows."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "How many squares are in problem 1?",
-   "look_for": {
-    "right": "1: 2 rows of 5 · 10 squares · 2: 4 squares · 3: 12 squares (4 + 4 + 4) · 4: 15 tiles (5 + 5 + 5)",
-    "mistake": "Writes 5 rows of 2 for 1: counts the columns as rows."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "How many tiles does Mariam use?",
-   "look_for": {
-    "right": "1: 2 rows of 5 · 10 squares · 2: 4 squares · 3: 12 squares (4 + 4 + 4) · 4: 15 tiles (5 + 5 + 5)",
-    "mistake": "Writing 8: adding 3 + 5."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "How many squares do you get?",
-   "look_for": {
-    "right": "8 squares",
-    "mistake": "Drawing squares of different sizes."
-   }
-  },
-  {
-   "n": 16,
-   "say": "3 rows with 2 in each: 2 + 2 + 2.",
-   "ask": "How many squares are there?",
-   "look_for": {
-    "right": "3 rows of 2 · 6 squares",
-    "mistake": "Writes 2 rows of 3: counts the columns as rows."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Check that every square is the same size.",
-   "ask": "Are these same-size squares?",
-   "look_for": {
-    "right": "Yes",
-    "mistake": "Circling No because there are many squares."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Draw 2 lines down to make 3 columns.",
-   "ask": "How many squares are there?",
-   "look_for": {
-    "right": "12 squares (4 rows of 3)",
-    "mistake": "Draws lines across: makes rows, not columns."
-   }
-  },
-  {
-   "n": 19,
-   "say": "4 rows of 4: 4 + 4 + 4 + 4.",
-   "ask": "Is Hamad right?",
-   "look_for": {
-    "right": "No: 4 + 4 + 4 + 4 = 16 squares",
-    "mistake": "Circles Yes: adds 4 + 4, the rows and the squares in a row."
-   }
-  },
-  {
-   "n": 20,
-   "say": "4 rows with 3 in each: 3 + 3 + 3 + 3.",
-   "ask": "How many squares are there?",
-   "look_for": {
-    "right": "4 rows of 3 · 12 squares",
-    "mistake": "Writes 3 rows of 4: counts the columns as rows."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we split a rectangle into rows and columns of same-size squares.", "ask": "Which way does a row go?", "look_for": {"right": "Across.", "mistake": "Says down: mixes up rows and columns."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 45 + 30?", "look_for": {"right": "1: 4 o’clock · 2: 7 · 3: 26 dirhams · 4: 75", "mistake": "Writing 48: adding 3 ones."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many tally marks are there?", "look_for": {"right": "1: 4 o’clock · 2: 7 · 3: 26 dirhams · 4: 75", "mistake": "Writes 6: counts the gate as 4 marks, not 5."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 4 + 4 + 4?", "look_for": {"right": "5: 6 · 6: 12 · 7: No", "mistake": "Writing 8: only two 4s."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "Are the parts the same size?", "look_for": {"right": "5: 6 · 6: 12 · 7: No", "mistake": "Circling Yes because there are 3 parts."}},
+  {"n": 6, "say": "Lines across make rows; lines down make columns.", "ask": "Which way does a column go?", "look_for": {"right": "Down.", "mistake": "Says across: mixes up rows and columns."}},
+  {"n": 7, "say": "2 rows with 4 in each: 4 + 4.", "ask": "How many squares are there?", "look_for": {"right": "2 rows of 4 · 8 squares (4 + 4)", "mistake": "Writing 4 rows of 2: counting columns."}},
+  {"n": 8, "say": "Use a ruler so all the squares are the same size.", "ask": "How many squares do 3 rows and 3 columns make?", "look_for": {"right": "9 squares (3 + 3 + 3)", "mistake": "Drawing freehand lines of different sizes."}},
+  {"n": 9, "say": "3 rows with 5 in each: 5 + 5 + 5.", "ask": "How many squares are there?", "look_for": {"right": "3 rows of 5 · 15 squares", "mistake": "Writes 5 rows of 3: counts the columns as rows."}},
+  {"n": 10, "say": "Draw 1 line across and 2 lines down.", "ask": "How many squares do you get?", "look_for": {"right": "6 squares", "mistake": "Draws 3 lines across: makes 4 rows, not 2."}},
+  {"n": 11, "say": "Squares must all be the same size.", "ask": "Are these same-size squares?", "look_for": {"right": "No: the parts are not the same size", "mistake": "Circles Yes: sees 4-sided parts and does not compare their sizes."}},
+  {"n": 12, "say": "Draw 3 lines across to make 4 rows.", "ask": "How many squares are there?", "look_for": {"right": "8 squares (4 rows of 2)", "mistake": "Draws lines down: makes columns, not rows."}},
+  {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "How many squares are there?", "look_for": {"right": "2 rows of 5 · 10 squares", "mistake": "Writes 5 rows of 2: counts the columns as rows."}},
+  {"n": 14, "say": "Draw 1 line across and 1 line down.", "ask": "How many squares do you make?", "look_for": {"right": "4 squares", "mistake": "Draws 2 lines each way and gets 9 squares."}},
+  {"n": 15, "say": "Draw 2 lines across and 3 lines down.", "ask": "How many squares do you make?", "look_for": {"right": "12 squares (4 + 4 + 4)", "mistake": "Writes 7: adds 3 rows and 4 columns."}},
+  {"n": 16, "say": "Draw 3 rows with 5 tiles in each row.", "ask": "How many tiles does Mariam use?", "look_for": {"right": "15 tiles (5 + 5 + 5)", "mistake": "Writes 8: adds 3 + 5."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "How many tiles does Mariam use?", "look_for": {"right": "1: 2 rows of 5 · 10 squares · 2: 4 squares · 3: 12 squares (4 + 4 + 4) · 4: 15 tiles (5 + 5 + 5)", "mistake": "Writing 8: adding 3 + 5."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "How many squares do you get?", "look_for": {"right": "8 squares", "mistake": "Drawing squares of different sizes."}},
+  {"n": 19, "say": "3 rows with 2 in each: 2 + 2 + 2.", "ask": "How many squares are there?", "look_for": {"right": "3 rows of 2 · 6 squares", "mistake": "Writes 2 rows of 3: counts the columns as rows."}},
+  {"n": 20, "say": "Check that every square is the same size.", "ask": "Are these same-size squares?", "look_for": {"right": "Yes", "mistake": "Circling No because there are many squares."}},
+  {"n": 21, "say": "Draw 2 lines down to make 3 columns.", "ask": "How many squares are there?", "look_for": {"right": "12 squares (4 rows of 3)", "mistake": "Draws lines across: makes rows, not columns."}},
+  {"n": 22, "say": "4 rows of 4: 4 + 4 + 4 + 4.", "ask": "Is Hamad right?", "look_for": {"right": "No: 4 + 4 + 4 + 4 = 16 squares", "mistake": "Circles Yes: adds 4 + 4, the rows and the squares in a row."}},
+  {"n": 23, "say": "4 rows with 3 in each: 3 + 3 + 3 + 3.", "ask": "How many squares are there?", "look_for": {"right": "4 rows of 3 · 12 squares", "mistake": "Writes 3 rows of 4: counts the columns as rows."}}
+ ]}

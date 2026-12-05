@@ -379,6 +379,8 @@
         "2.NBT.B.7",
         "2.NBT.B.8"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7 · 2.NBT.B.8",
        "prompt": "Omar has 351 stickers. Omar gets 300 more. Work out 351 + 300.",
        "form_prompt": "Omar has 351 stickers. Omar gets 300 more. Work out 351 + 300. = ___",
        "form": "as on paper",
@@ -416,6 +418,8 @@
         "2.NBT.B.5",
         "2.NBT.B.8"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.8",
        "prompt": "295 comes out of the machine. What number went in?",
        "form_prompt": "295 comes out of the machine. What number went in?",
        "form": "as on paper",
@@ -457,6 +461,8 @@
         "2.NBT.B.5",
         "2.NBT.B.9"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.9",
        "prompt": "Use the bar model. Write 2 subtraction facts.",
        "form_prompt": "Use the bar model. Write 2 subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -497,8 +503,10 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. What is the total? Type the number.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -537,8 +545,10 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. What is the total? Type the number.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -577,6 +587,8 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Write the fact family.",
        "form_prompt": "Write the fact family.",
        "form": "as on paper",
@@ -617,6 +629,8 @@
        "ccss": [
         "2.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.6",
        "prompt": "Find 12 + 23 + 31.",
        "form_prompt": "Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -654,6 +668,8 @@
        "ccss": [
         "2.OA.B.2"
        ],
+       "review": false,
+       "ccss_label": "2.OA.B.2",
        "prompt": "Count the tens. Complete.",
        "form_prompt": "Count the tens. Complete. 50 + 40 = ___",
        "form": "as on paper",
@@ -707,6 +723,8 @@
         "2.NBT.B.7",
         "2.NBT.B.8"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7 · 2.NBT.B.8",
        "prompt": "Use the counters. Work out 400 + 300.",
        "form_prompt": "Use the counters. Work out 400 + 300. = ___",
        "form": "as on paper",
@@ -744,6 +762,8 @@
         "2.NBT.B.5",
         "2.NBT.B.8"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.8",
        "prompt": "395 comes out of the machine. What number went in?",
        "form_prompt": "395 comes out of the machine. What number went in?",
        "form": "as on paper",
@@ -785,6 +805,8 @@
         "2.NBT.B.5",
         "2.NBT.B.9"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.9",
        "prompt": "Use the bar model. Write 2 subtraction facts.",
        "form_prompt": "Use the bar model. Write 2 subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -825,8 +847,10 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. What is the total? Type the number.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -865,8 +889,10 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. What is the total? Type the number.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -905,6 +931,8 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Write the fact family.",
        "form_prompt": "Write the fact family.",
        "form": "as on paper",
@@ -945,6 +973,8 @@
        "ccss": [
         "2.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.6",
        "prompt": "Circle True or False. 20 + 30 + 10 + 20 = 80",
        "form_prompt": "Circle True or False. 20 + 30 + 10 + 20 = 80 (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -981,6 +1011,8 @@
        "ccss": [
         "2.OA.B.2"
        ],
+       "review": false,
+       "ccss_label": "2.OA.B.2",
        "prompt": "Count the tens. Complete.",
        "form_prompt": "Count the tens. Complete. 60 + 20 = ___",
        "form": "as on paper",
@@ -1317,6 +1349,8 @@
         "2.NBT.B.7",
         "2.NBT.B.8"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7 · 2.NBT.B.8",
        "prompt": "Omar has 351 stickers. Omar gets 300 more. Work out 351 + 300.",
        "form_prompt": "Omar has 351 stickers. Omar gets 300 more. Work out 351 + 300. = ___",
        "form": "as on paper",
@@ -1354,6 +1388,8 @@
         "2.NBT.B.5",
         "2.NBT.B.8"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.8",
        "prompt": "295 comes out of the machine. What number went in?",
        "form_prompt": "295 comes out of the machine. What number went in?",
        "form": "as on paper",
@@ -1395,6 +1431,8 @@
         "2.NBT.B.5",
         "2.NBT.B.9"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.9",
        "prompt": "Use the bar model. Write 2 subtraction facts.",
        "form_prompt": "Use the bar model. Write 2 subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1435,8 +1473,10 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. What is the total? Type the number.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1475,6 +1515,8 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Ribbon A is 242 cm. Ribbon B is 119 cm. Find the difference.",
        "form_prompt": "Ribbon A is 242 cm. Ribbon B is 119 cm. Find the difference. Difference: ___ cm",
        "form": "as on paper",
@@ -1515,6 +1557,8 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Write the fact family.",
        "form_prompt": "Write the fact family.",
        "form": "as on paper",
@@ -1555,6 +1599,8 @@
        "ccss": [
         "2.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.6",
        "prompt": "Find 12 + 23 + 31.",
        "form_prompt": "Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1592,6 +1638,8 @@
        "ccss": [
         "2.OA.B.2"
        ],
+       "review": false,
+       "ccss_label": "2.OA.B.2",
        "prompt": "Count the tens. Complete.",
        "form_prompt": "Count the tens. Complete. 50 + 40 = ___",
        "form": "as on paper",
@@ -1645,6 +1693,8 @@
         "2.NBT.B.7",
         "2.NBT.B.8"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7 · 2.NBT.B.8",
        "prompt": "Use the counters. Work out 400 + 300.",
        "form_prompt": "Use the counters. Work out 400 + 300. = ___",
        "form": "as on paper",
@@ -1682,6 +1732,8 @@
         "2.NBT.B.5",
         "2.NBT.B.8"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.8",
        "prompt": "395 comes out of the machine. What number went in?",
        "form_prompt": "395 comes out of the machine. What number went in?",
        "form": "as on paper",
@@ -1723,6 +1775,8 @@
         "2.NBT.B.5",
         "2.NBT.B.9"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.9",
        "prompt": "Use the bar model. Write 2 subtraction facts.",
        "form_prompt": "Use the bar model. Write 2 subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1763,8 +1817,10 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. What is the total? Type the number.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1803,6 +1859,8 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Ribbon A is 242 cm. Ribbon B is 109 cm. Find the difference.",
        "form_prompt": "Ribbon A is 242 cm. Ribbon B is 109 cm. Find the difference. Difference: ___ cm",
        "form": "as on paper",
@@ -1842,6 +1900,8 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Write the fact family.",
        "form_prompt": "Write the fact family.",
        "form": "as on paper",
@@ -1882,6 +1942,8 @@
        "ccss": [
         "2.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.6",
        "prompt": "Circle True or False. 20 + 30 + 10 + 20 = 80",
        "form_prompt": "Circle True or False. 20 + 30 + 10 + 20 = 80 (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1918,6 +1980,8 @@
        "ccss": [
         "2.OA.B.2"
        ],
+       "review": false,
+       "ccss_label": "2.OA.B.2",
        "prompt": "Count the tens. Complete.",
        "form_prompt": "Count the tens. Complete. 60 + 20 = ___",
        "form": "as on paper",
@@ -2174,6 +2238,8 @@
        "ccss": [
         "2.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5",
        "prompt": "Subtract. Use the column method.",
        "form_prompt": "Subtract. Use the column method.",
        "form": "as on paper",
@@ -2215,6 +2281,8 @@
         "2.NBT.B.7",
         "2.NBT.B.8"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7 · 2.NBT.B.8",
        "prompt": "Omar has 351 stickers. Omar gets 300 more. Work out 351 + 300.",
        "form_prompt": "Omar has 351 stickers. Omar gets 300 more. Work out 351 + 300. = ___",
        "form": "as on paper",
@@ -2251,8 +2319,10 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. What is the total? Type the number.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -2291,6 +2361,8 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Work out 478 − 245 in columns.",
        "form_prompt": "Work out 478 − 245 in columns.",
        "form": "as on paper",
@@ -2331,6 +2403,8 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Ribbon A is 242 cm. Ribbon B is 119 cm. Find the difference.",
        "form_prompt": "Ribbon A is 242 cm. Ribbon B is 119 cm. Find the difference. Difference: ___ cm",
        "form": "as on paper",
@@ -2372,17 +2446,17 @@
         "2.NBT.B.5",
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.7",
        "prompt": "Mo scores 75 points, then 22 points. Find Mo's total.",
        "form_prompt": "Mo scores 75 points, then 22 points. Find Mo's total. I need to add / subtract 75 (a) ___ 22 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "+; 97",
+       "answer": "Add: 97",
        "accept": [
-        "+; 97",
-        "+, 97",
-        "add; 97",
-        "add, 97"
+        "Add: 97",
+        "add: 97"
        ],
        "paper_answer": "Add: 97",
        "answer_full": "Add: 97",
@@ -2415,6 +2489,8 @@
        "ccss": [
         "2.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.6",
        "prompt": "Find 12 + 23 + 31.",
        "form_prompt": "Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2452,6 +2528,8 @@
        "ccss": [
         "2.OA.B.2"
        ],
+       "review": false,
+       "ccss_label": "2.OA.B.2",
        "prompt": "Count the tens. Complete.",
        "form_prompt": "Count the tens. Complete. 50 + 40 = ___",
        "form": "as on paper",
@@ -2504,6 +2582,8 @@
        "ccss": [
         "2.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5",
        "prompt": "Subtract. Use the column method.",
        "form_prompt": "Subtract. Use the column method.",
        "form": "as on paper",
@@ -2545,6 +2625,8 @@
         "2.NBT.B.7",
         "2.NBT.B.8"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7 · 2.NBT.B.8",
        "prompt": "Use the counters. Work out 400 + 300.",
        "form_prompt": "Use the counters. Work out 400 + 300. = ___",
        "form": "as on paper",
@@ -2581,8 +2663,10 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. What is the total? Type the number.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -2621,6 +2705,8 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Work out 688 − 365 in columns.",
        "form_prompt": "Work out 688 − 365 in columns.",
        "form": "as on paper",
@@ -2661,6 +2747,8 @@
        "ccss": [
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
        "prompt": "Ribbon A is 242 cm. Ribbon B is 109 cm. Find the difference.",
        "form_prompt": "Ribbon A is 242 cm. Ribbon B is 109 cm. Find the difference. Difference: ___ cm",
        "form": "as on paper",
@@ -2701,17 +2789,17 @@
         "2.NBT.B.5",
         "2.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.7",
        "prompt": "Mo scores 55 points, then 42 points. Find Mo's total.",
        "form_prompt": "Mo scores 55 points, then 42 points. Find Mo's total. I need to add / subtract 55 (a) ___ 42 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "+; 97",
+       "answer": "Add: 97",
        "accept": [
-        "+; 97",
-        "+, 97",
-        "add; 97",
-        "add, 97"
+        "Add: 97",
+        "add: 97"
        ],
        "paper_answer": "Add: 97",
        "answer_full": "Add: 97",
@@ -2744,6 +2832,8 @@
        "ccss": [
         "2.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.B.6",
        "prompt": "Circle True or False. 20 + 30 + 10 + 20 = 80",
        "form_prompt": "Circle True or False. 20 + 30 + 10 + 20 = 80 (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2780,6 +2870,8 @@
        "ccss": [
         "2.OA.B.2"
        ],
+       "review": false,
+       "ccss_label": "2.OA.B.2",
        "prompt": "Count the tens. Complete.",
        "form_prompt": "Count the tens. Complete. 60 + 20 = ___",
        "form": "as on paper",

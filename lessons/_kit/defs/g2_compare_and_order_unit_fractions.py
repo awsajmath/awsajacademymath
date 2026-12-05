@@ -332,15 +332,15 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='>', correct_when='Shows > (greater than): 1 third > 1 sixth', tool={'k': 'fractionlines', 'dens': [3, 6]}),
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows < (less than): 1 ninth < 1 quarter', tool={'k': 'fractionlines', 'dens': [4, 9]}),
-        dict(mode='say', prompt='Tell me each sign.', frame='The signs are ___ and ___.', correct_when='Says them (or holds up the sign cards): 1 fifth > 1 eighth and 1 tenth < 1 seventh', tool={'k': 'fractionlines', 'dens': [5, 8]}),
-        dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 out of 11', '2 out of 11', '3 out of 11'], answer='1 out of 11', correct_when='Points to or taps 1 out of 11: 1 out of 11', tool={'k': 'fractionlines', 'dens': [11, 12]}),
+        dict(mode='say', prompt='Tell me each sign: 1/5 ___ 1/8 and 1/10 ___ 1/7.', frame='The signs are ___ and ___.', correct_when='Says them (or holds up the sign cards): 1 fifth > 1 eighth and 1 tenth < 1 seventh', tool={'k': 'fractionlines', 'dens': [5, 8]}),
+        dict(mode='tap', card='word', prompt='Point to the greater fraction: 1/12 or 1/11.', choices=['1/12', '1/11'], answer='1/11', correct_when='Points to or taps 1/11: 1/11', tool={'k': 'fractionlines', 'dens': [11, 12]}),
         dict(mode='say', prompt='Tell me the order, from the start.', frame='___, then ___, then ___, then ___.', correct_when='Says it (or points while the adult says it): 1 ninth, 1 seventh, 1 fifth, 1 half', tool={'k': 'fractionlines', 'dens': [2, 5, 7, 9]}),
-        dict(mode='say', prompt='Tell me the fractions.', frame='___, ___.', correct_when='Says them (or points to them on the line): 1 sixth and 1 tenth', tool={'k': 'fractionlines', 'dens': [2, 3, 4, 6, 10]}),
-        dict(mode='point', prompt='Point to a missing denominator.', correct_when='Points to 6 or 7', tool={'k': 'fractionlines', 'dens': [5, 6, 7, 8]}),
+        dict(mode='tap', card='word', prompt='Point to all the fractions that are less than 1/4.', choices=['1/3', '1/6', '1/2', '1/10'], answers=['1/6', '1/10'], correct_when='Points to 1/6 and 1/10', tool={'k': 'fractionlines', 'dens': [2, 3, 4, 6, 10]}),
+        dict(mode='tap', card='number', prompt='Point to the missing denominators that work: 1/5 > 1/___ > 1/8.', choices=[4, 6, 7, 9], answers=[6, 7], correct_when='Points to 6 and 7 (1/5 > 1/6 > 1/8 and 1/5 > 1/7 > 1/8)', tool={'k': 'fractionlines', 'dens': [5, 6, 7, 8]}),
         dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): 1 tenth is smaller than 1 sixth because tenths are smaller parts than sixths.', tool={'k': 'fractionlines', 'dens': [6, 10]}),
     ],
     "exit": [
-        dict(mode='say', prompt='Tell me each sign.', frame='The signs are ___ and ___.', correct_when='Says them (or holds up the sign cards): 1 seventh > 1 eighth and 1 tenth < 1 eighth', tool={'k': 'fractionlines', 'dens': [7, 8, 10]}),
+        dict(mode='say', prompt='Tell me each sign: 1/7 ___ 1/8 and 1/10 ___ 1/8.', frame='The signs are ___ and ___.', correct_when='Says them (or holds up the sign cards): 1 seventh > 1 eighth and 1 tenth < 1 eighth', tool={'k': 'fractionlines', 'dens': [7, 8, 10]}),
         dict(mode='say', prompt='Tell me the order, from the start.', frame='___, then ___, then ___, then ___.', correct_when='Says it (or points while the adult says it): 1 ninth, 1 seventh, 1 third, 1 half', tool={'k': 'fractionlines', 'dens': [2, 3, 7, 9]}),
     ],
 })

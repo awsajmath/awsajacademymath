@@ -1,185 +1,27 @@
-{
- "slug": "g2-use-am-and-pm",
+{"slug": "g2-use-am-and-pm",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we use a.m. and p.m. to tell the time of day.",
-   "ask": "Is the morning a.m. or p.m.?",
-   "look_for": {
-    "right": "The morning is a.m., before 12 noon.",
-    "mistake": "Says p.m.: mixes up a.m. and p.m."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 5 × 3?",
-   "look_for": {
-    "right": "1: 15 · 2: 12 · 3: 83 · 4: 4:35",
-    "mistake": "Writes 713 for 46 + 37: does not make a ten."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What time does the clock show?",
-   "look_for": {
-    "right": "1: 15 · 2: 12 · 3: 83 · 4: 4:35",
-    "mistake": "Writes 7:20 for box 4: mixes up the hands."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How many hours are in 1 day?",
-   "look_for": {
-    "right": "A: 3:10 · B: 24 · C: eat breakfast",
-    "mistake": "Writes 12 for B: counts one turn of the hand."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What do you do in the morning?",
-   "look_for": {
-    "right": "A: 3:10 · B: 24 · C: eat breakfast",
-    "mistake": "Writes 2:10 for A: reads the hour hand wrong."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Before 12 noon is a.m., and after 12 noon is p.m.",
-   "ask": "Is 3:00 in the afternoon a.m. or p.m.?",
-   "look_for": {
-    "right": "p.m., because it is after noon.",
-    "mistake": "Says a.m.: thinks 3 is a small number, so it is morning."
-   }
-  },
-  {
-   "n": 7,
-   "say": "I look at the clock and the picture.",
-   "ask": "Is 7:00 a.m. or p.m.?",
-   "look_for": {
-    "right": "a.m.",
-    "mistake": "Circles p.m.: thinks any time with the sun up is p.m."
-   }
-  },
-  {
-   "n": 8,
-   "say": "We go home from school after lunch.",
-   "ask": "Is it 3:10 a.m. or 3:10 p.m.?",
-   "look_for": {
-    "right": "3:10 p.m.",
-    "mistake": "Circles a.m.: thinks school ends in the morning."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Find the a.m. time first, then the p.m. times.",
-   "ask": "Which time is the earliest?",
-   "look_for": {
-    "right": "10:00 a.m., 2:00 p.m., 8:00 p.m.",
-    "mistake": "Puts 2:00 p.m. first: the smallest number."
-   }
-  },
-  {
-   "n": 10,
-   "say": "It is dark outside when Ali wakes up.",
-   "ask": "Is it 1:45 a.m. or 1:45 p.m.?",
-   "look_for": {
-    "right": "1:45 a.m.",
-    "mistake": "Circles p.m.: thinks dark always means p.m."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Earliest means first in the day.",
-   "ask": "Which time is the earliest?",
-   "look_for": {
-    "right": "b) 6:18 a.m.",
-    "mistake": "Circles 10:11 a.m.: thinks bigger means earlier."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Think about where 12:15 p.m. comes in the day.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "False. 12:15 p.m. is earlier than 4:00 p.m.",
-    "mistake": "Circles True: thinks 12 is more than 4."
-   }
-  },
-  {
-   "n": 13,
-   "say": "At 7:40, the hour hand is close to 8.",
-   "ask": "Where do the hands go for 7:40 a.m.?",
-   "look_for": {
-    "right": "Hour hand between 7 and 8, minute hand on 8.",
-    "mistake": "Puts the hour hand right on 7."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "Is lunch at 12:30 a.m. or p.m.?",
-   "look_for": {
-    "right": "1: p.m. · 2: 8:15 p.m. · 3: c) 10:11 p.m. · 4: 7:15 a.m., 12:10 p.m., 10:04 p.m.",
-    "mistake": "1: circles a.m.: thinks 12 means morning."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "Which time is the latest?",
-   "look_for": {
-    "right": "1: p.m. · 2: 8:15 p.m. · 3: c) 10:11 p.m. · 4: 7:15 a.m., 12:10 p.m., 10:04 p.m.",
-    "mistake": "Puts 12:10 p.m. last: thinks 12 is the biggest."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "Which time is earlier?",
-   "look_for": {
-    "right": "1: a.m. · 2: 10:00 a.m.",
-    "mistake": "Circles 2:00 p.m.: the smaller number."
-   }
-  },
-  {
-   "n": 17,
-   "say": "School starts in the morning.",
-   "ask": "Is 7:30 a.m. or p.m.?",
-   "look_for": {
-    "right": "a.m.",
-    "mistake": "Writes p.m.: mixes up a.m. (morning) and p.m. (afternoon)."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Think about when 12 a.m. comes in the day.",
-   "ask": "Which time is the earliest?",
-   "look_for": {
-    "right": "a) 12:13 a.m.",
-    "mistake": "Circles 7:59 a.m.: thinks 12 is late."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Read the hour hand, then the minute hand.",
-   "ask": "What time is it?",
-   "look_for": {
-    "right": "9:25 a.m.",
-    "mistake": "Writes 5:45: mixes up the hands."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Think about when a.m. times happen.",
-   "ask": "Why is Mo wrong?",
-   "look_for": {
-    "right": "before; night (when it is dark)",
-    "mistake": "Writes after: thinks a.m. is after noon."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we use a.m. and p.m. to tell the time of day.", "ask": "Is the morning a.m. or p.m.?", "look_for": {"right": "The morning is a.m., before 12 noon.", "mistake": "Says p.m.: mixes up a.m. and p.m."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 5 × 3?", "look_for": {"right": "1: 15 · 2: 12 · 3: 83 · 4: 4:35", "mistake": "Writes 713 for 46 + 37: does not make a ten."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What time does the clock show?", "look_for": {"right": "1: 15 · 2: 12 · 3: 83 · 4: 4:35", "mistake": "Writes 7:20 for box 4: mixes up the hands."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many hours are in 1 day?", "look_for": {"right": "5: 3:10 · 6: 24 · 7: eat breakfast", "mistake": "Writes 12 for 6: counts one turn of the hand."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What do you do in the morning?", "look_for": {"right": "5: 3:10 · 6: 24 · 7: eat breakfast", "mistake": "Writes 2:10 for 5: reads the hour hand wrong."}},
+  {"n": 6, "say": "Before 12 noon is a.m., and after 12 noon is p.m.", "ask": "Is 3:00 in the afternoon a.m. or p.m.?", "look_for": {"right": "p.m., because it is after noon.", "mistake": "Says a.m.: thinks 3 is a small number, so it is morning."}},
+  {"n": 7, "say": "I look at the clock and the picture.", "ask": "Is 7:00 a.m. or p.m.?", "look_for": {"right": "a.m.", "mistake": "Circles p.m.: thinks any time with the sun up is p.m."}},
+  {"n": 8, "say": "We go home from school after lunch.", "ask": "Is it 3:10 a.m. or 3:10 p.m.?", "look_for": {"right": "3:10 p.m.", "mistake": "Circles a.m.: thinks school ends in the morning."}},
+  {"n": 9, "say": "Find the a.m. time first, then the p.m. times.", "ask": "Which time is the earliest?", "look_for": {"right": "10:00 a.m., 2:00 p.m., 8:00 p.m.", "mistake": "Puts 2:00 p.m. first: the smallest number."}},
+  {"n": 10, "say": "It is dark outside when Ali wakes up.", "ask": "Is it 1:45 a.m. or 1:45 p.m.?", "look_for": {"right": "1:45 a.m.", "mistake": "Circles p.m.: thinks dark always means p.m."}},
+  {"n": 11, "say": "Earliest means first in the day.", "ask": "Which time is the earliest?", "look_for": {"right": "b) 6:18 a.m.", "mistake": "Circles 10:11 a.m.: thinks bigger means earlier."}},
+  {"n": 12, "say": "Think about where 12:15 p.m. comes in the day.", "ask": "Is Tiny right?", "look_for": {"right": "False. 12:15 p.m. is earlier than 4:00 p.m.", "mistake": "Circles True: thinks 12 is more than 4."}},
+  {"n": 13, "say": "At 7:40, the hour hand is close to 8.", "ask": "Where do the hands go for 7:40 a.m.?", "look_for": {"right": "Hour hand between 7 and 8, minute hand on 8.", "mistake": "Puts the hour hand right on 7."}},
+  {"n": 14, "say": "a.m. is the morning and p.m. is after noon.", "ask": "Is lunch at 12:30 a.m. or p.m.?", "look_for": {"right": "p.m.", "mistake": "Circles a.m.: thinks 12 means morning."}},
+  {"n": 15, "say": "Think about when Noor goes to bed.", "ask": "When does Noor go to bed?", "look_for": {"right": "8:15 p.m.", "mistake": "Circles 8:15 a.m.: mixes up morning and evening."}},
+  {"n": 16, "say": "School starts in the morning.", "ask": "Is 7:30 a.m. or p.m.?", "look_for": {"right": "a.m.", "mistake": "Writes p.m.: mixes up a.m. (morning) and p.m. (afternoon)."}},
+  {"n": 17, "say": "All the times are p.m., so compare the hours.", "ask": "Which time is the latest?", "look_for": {"right": "c) 10:11 p.m.", "mistake": "Circles d) 7:59 p.m.: looks at the big minutes, not the hour."}},
+  {"n": 18, "say": "Put the a.m. times first, then the p.m. times.", "ask": "Which time is the earliest?", "look_for": {"right": "7:15 a.m., 12:10 p.m., 10:04 p.m.", "mistake": "Puts 12:10 p.m. last: thinks 12 is the biggest."}},
+  {"n": 19, "say": "Let's check your You Do answers.", "ask": "Which time is the latest in problem 4?", "look_for": {"right": "1: p.m. · 2: 8:15 p.m. · 3: a.m. · 4: c) 10:11 p.m. · 5: 7:15 a.m., 12:10 p.m., 10:04 p.m.", "mistake": "Puts 12:10 p.m. last for 5: thinks 12 is the biggest."}},
+  {"n": 20, "say": "Work alone, then tick how you feel.", "ask": "Is breakfast at 8:00 a.m. or p.m.?", "look_for": {"right": "a.m.", "mistake": "Circles p.m.: mixes up morning and evening."}},
+  {"n": 21, "say": "Think about when 12 a.m. comes in the day.", "ask": "Which time is the earliest?", "look_for": {"right": "a) 12:13 a.m.", "mistake": "Circles 7:59 a.m.: thinks 12 is late."}},
+  {"n": 22, "say": "Read the hour hand, then the minute hand.", "ask": "What time is it?", "look_for": {"right": "9:25 a.m.", "mistake": "Writes 5:45: mixes up the hands."}},
+  {"n": 23, "say": "Think about when a.m. times happen.", "ask": "Why is Mo wrong?", "look_for": {"right": "before; night (when it is dark)", "mistake": "Writes after: thinks a.m. is after noon."}},
+  {"n": 24, "say": "Morning comes before afternoon.", "ask": "Which time is earlier?", "look_for": {"right": "10:00 a.m.", "mistake": "Circles 2:00 p.m.: thinks 2 is smaller, so earlier."}}
+ ]}

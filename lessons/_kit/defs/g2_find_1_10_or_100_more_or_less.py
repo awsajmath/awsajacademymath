@@ -60,10 +60,10 @@ L = dict(
         dict(stars=1, prompt="What is 1 more than 325?", svg=hto_chart(3, 2, 5), work=fr(f'1 more: {BOX}'), a="326"),
         dict(stars=1, prompt="What is 10 less than 547?", svg=svg.base10_hto(5, 4, 7, s=6), work=fr(f'10 less: {BOX}'), a="537"),
         dict(stars=1, prompt="What is 100 more than 362?", svg=svg.base10_hto(3, 6, 2, s=6), work=fr(f'100 more: {BOX}'), a="462"),
-        dict(stars=2, wide=True, prompt="Complete.", work=fr(f'1 more than 299 is {BOX}'), a="300"),
-        dict(stars=2, wide=True, prompt="Complete.", work=fr(f'10 less than 504 is {BOX}'), a="494"),
+        dict(stars=2, wide=True, prompt="Find 1 more than 299.", work=fr(f'1 more than 299 is {BOX}'), a="300"),
+        dict(stars=2, wide=True, prompt="Find 10 less than 504.", work=fr(f'10 less than 504 is {BOX}'), a="494"),
         dict(stars=2, prompt="What is 100 more than 718? Circle the digit that changes.", work=fr(f'100 more: {BOX}') + choices(["ones", "tens", "hundreds"]), a="818 · hundreds"),
-        dict(stars=3, wide=True, prompt="Complete.", work=fr(f'10 more than {BOX} is 297'), a="287"),
+        dict(stars=3, wide=True, prompt="10 more than what number is 297?", work=fr(f'10 more than {BOX} is 297'), a="287"),
         dict(stars=3, wide=True, prompt="Tiny says: “1 more than 459 is 4510.” Is Tiny right? Circle Yes or No.", work=yes_no() + fr(f'1 more than 459 is {BOX}'), a="No · 460"),
     ],
     exit=[

@@ -1,194 +1,26 @@
-{
- "slug": "g2-doubling-and-halving",
+{"slug": "g2-doubling-and-halving",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we double a number and halve a number.",
-   "ask": "What is double 3?",
-   "look_for": {
-    "right": "6",
-    "mistake": "Says 5: adds 2, not 3 more."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 9 + 6?",
-   "look_for": {
-    "right": "1: 15 · 2: 56 · 3: 26 dirhams · 4: half past 7",
-    "mistake": "Writes 14 for 9 + 6: counts 9 as the first number when counting on."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What number do the tens and ones show?",
-   "look_for": {
-    "right": "1: 15 · 2: 56 · 3: 26 dirhams · 4: half past 7",
-    "mistake": "Writing 65: counting the ones first."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is 16 ÷ 2?",
-   "look_for": {
-    "right": "5: 8 · 6: 12 · 7: No (4 and 3)",
-    "mistake": "Writing 14: taking away 2."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "Are 4 counters and 3 counters equal parts?",
-   "look_for": {
-    "right": "5: 8 · 6: 12 · 7: No (4 and 3)",
-    "mistake": "Saying yes because there are 2 parts."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Double means add the same again; half means 2 equal parts.",
-   "ask": "What is half of 6?",
-   "look_for": {
-    "right": "3",
-    "mistake": "Says 4: takes away 2, not splits 6 into 2 equal parts."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Double 4 is 4 and 4 more.",
-   "ask": "What is double 4?",
-   "look_for": {
-    "right": "4 + 4 = 8, 4 × 2 = 8, double 4 = 8",
-    "mistake": "Writes 6: adds 2, not 4 more."
-   }
-  },
-  {
-   "n": 8,
-   "say": "I split 8 into 2 equal parts.",
-   "ask": "What is half of 8?",
-   "look_for": {
-    "right": "8 ÷ 2 = 4, half of 8 = 4",
-    "mistake": "Taking away 2 and writing 6."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Double 6 is 6 and 6 more.",
-   "ask": "What is double 6?",
-   "look_for": {
-    "right": "6 + 6 = 12, 6 × 2 = 12, double 6 = 12",
-    "mistake": "Writes 8: adds 2 to 6, not 6 more."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Deal the counters one by one into 2 parts.",
-   "ask": "What is half of 12?",
-   "look_for": {
-    "right": "12 ÷ 2 = 6, so double 6 = 12",
-    "mistake": "Making unequal parts: 7 and 5."
-   }
-  },
-  {
-   "n": 11,
-   "say": "40 is 4 tens, so let's double 4 tens.",
-   "ask": "What is double 40?",
-   "look_for": {
-    "right": "Double 4 = 8, so double 40 = 80",
-    "mistake": "Writes 44: puts two 4s side by side instead of doubling 4 tens."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Doubling means the same amount again.",
-   "ask": "Which picture shows doubling?",
-   "look_for": {
-    "right": "A (3 and 3 more = 6). B only adds 2.",
-    "mistake": "Choosing B because it got bigger."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is double 5?",
-   "look_for": {
-    "right": "1: Draw 5 more cubes (10 in all). Double 5 = 10 · 2: No. Max took away 2. Half of 18 = 9 · 3: No. Jo halved 4. Double 4 = 8, so Sam's number is 8",
-    "mistake": "Drawing 2 more cubes: 5 + 2 = 7."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "Is Max correct that half of 18 is 16?",
-   "look_for": {
-    "right": "1: Draw 5 more cubes (10 in all). Double 5 = 10 · 2: No. Max took away 2. Half of 18 = 9 · 3: No. Jo halved 4. Double 4 = 8, so Sam's number is 8",
-    "mistake": "Says yes: thinks halving means take away 2."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is double 8?",
-   "look_for": {
-    "right": "8 + 8 = 16, 8 × 2 = 16, double 8 = 16",
-    "mistake": "Writing 10: adding 2."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Double 7 is 7 + 7.",
-   "ask": "What is double 7?",
-   "look_for": {
-    "right": "7 · 14",
-    "mistake": "Writing 2 in the first box."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Share 6 counters into 2 equal parts.",
-   "ask": "What is half of 6?",
-   "look_for": {
-    "right": "3 in each box. Half of 6 = 3",
-    "mistake": "Making unequal parts: 4 and 2."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Halve means split into 2 equal parts.",
-   "ask": "What is 14 ÷ 2?",
-   "look_for": {
-    "right": "7 · 2",
-    "mistake": "Writing 12: taking away 2."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Use the tens: 20 is 2 tens.",
-   "ask": "What is double 20?",
-   "look_for": {
-    "right": "40 · 30 · 100",
-    "mistake": "Writing 22 for double 20."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Find the number that doubles to make 10.",
-   "ask": "What is the missing number in double ___ = 10?",
-   "look_for": {
-    "right": "5 · 20 · 10",
-    "mistake": "Writing 20: doubling, not halving."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Split 10 into 2 equal parts.",
-   "ask": "What is half of 10?",
-   "look_for": {
-    "right": "10 ÷ 2 = 5, half of 10 = 5",
-    "mistake": "Writing 8: taking away 2."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we double a number and halve a number.", "ask": "What is double 3?", "look_for": {"right": "6", "mistake": "Says 5: adds 2, not 3 more."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 9 + 6?", "look_for": {"right": "1: 15 · 2: 56 · 3: 26 dirhams · 4: half past 7", "mistake": "Writes 14 for 9 + 6: counts 9 as the first number when counting on."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What number do the tens and ones show?", "look_for": {"right": "1: 15 · 2: 56 · 3: 26 dirhams · 4: half past 7", "mistake": "Writing 65: counting the ones first."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 16 ÷ 2?", "look_for": {"right": "5: 8 · 6: 12 · 7: No (4 and 3)", "mistake": "Writing 14: taking away 2."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "Are 4 counters and 3 counters equal parts?", "look_for": {"right": "5: 8 · 6: 12 · 7: No (4 and 3)", "mistake": "Saying yes because there are 2 parts."}},
+  {"n": 6, "say": "Double means add the same again; half means 2 equal parts.", "ask": "What is half of 6?", "look_for": {"right": "3", "mistake": "Says 4: takes away 2, not splits 6 into 2 equal parts."}},
+  {"n": 7, "say": "Double 4 is 4 and 4 more.", "ask": "What is double 4?", "look_for": {"right": "4 + 4 = 8, 4 × 2 = 8, double 4 = 8", "mistake": "Writes 6: adds 2, not 4 more."}},
+  {"n": 8, "say": "I split 8 into 2 equal parts.", "ask": "What is half of 8?", "look_for": {"right": "8 ÷ 2 = 4, half of 8 = 4", "mistake": "Taking away 2 and writing 6."}},
+  {"n": 9, "say": "Double 6 is 6 and 6 more.", "ask": "What is double 6?", "look_for": {"right": "6 + 6 = 12, 6 × 2 = 12, double 6 = 12", "mistake": "Writes 8: adds 2 to 6, not 6 more."}},
+  {"n": 10, "say": "Deal the counters one by one into 2 parts.", "ask": "What is half of 12?", "look_for": {"right": "12 ÷ 2 = 6, so double 6 = 12", "mistake": "Making unequal parts: 7 and 5."}},
+  {"n": 11, "say": "40 is 4 tens, so let's double 4 tens.", "ask": "What is double 40?", "look_for": {"right": "Double 4 = 8, so double 40 = 80", "mistake": "Writes 44: puts two 4s side by side instead of doubling 4 tens."}},
+  {"n": 12, "say": "Doubling means the same amount again.", "ask": "Which picture shows doubling?", "look_for": {"right": "A (3 and 3 more = 6). B only adds 2.", "mistake": "Choosing B because it got bigger."}},
+  {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "What is double 5?", "look_for": {"right": "Draw 5 more cubes (10 in all). Double 5 = 10", "mistake": "Drawing 2 more cubes: 5 + 2 = 7."}},
+  {"n": 14, "say": "Halve means share into 2 equal parts.", "ask": "Is Max right that half of 18 is 16?", "look_for": {"right": "No. Max took away 2. Half of 18 = 9", "mistake": "Says yes: thinks half means take away 2."}},
+  {"n": 15, "say": "Sam's number is double 4.", "ask": "Is Jo right that Sam's number is 2?", "look_for": {"right": "No. Jo halved 4. Double 4 = 8, so Sam's number is 8", "mistake": "Says yes: halves 4 instead of doubling it."}},
+  {"n": 16, "say": "Let's check your You Do answers.", "ask": "Is Max correct that half of 18 is 16?", "look_for": {"right": "1: Draw 5 more cubes (10 in all). Double 5 = 10 · 2: No. Max took away 2. Half of 18 = 9 · 3: No. Jo halved 4. Double 4 = 8, so Sam's number is 8", "mistake": "Says yes: thinks halving means take away 2."}},
+  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "What is double 8?", "look_for": {"right": "8 + 8 = 16, 8 × 2 = 16, double 8 = 16", "mistake": "Writing 10: adding 2."}},
+  {"n": 18, "say": "Double 7 is 7 + 7.", "ask": "What is double 7?", "look_for": {"right": "7 · 14", "mistake": "Writing 2 in the first box."}},
+  {"n": 19, "say": "Share 6 counters into 2 equal parts.", "ask": "What is half of 6?", "look_for": {"right": "3 in each box. Half of 6 = 3", "mistake": "Making unequal parts: 4 and 2."}},
+  {"n": 20, "say": "Halve means split into 2 equal parts.", "ask": "What is 14 ÷ 2?", "look_for": {"right": "7 · 2", "mistake": "Writing 12: taking away 2."}},
+  {"n": 21, "say": "Use the tens: 20 is 2 tens.", "ask": "What is double 20?", "look_for": {"right": "40 · 30 · 100", "mistake": "Writing 22 for double 20."}},
+  {"n": 22, "say": "Find the number that doubles to make 10.", "ask": "What is the missing number in double ___ = 10?", "look_for": {"right": "5 · 20 · 10", "mistake": "Writing 20: doubling, not halving."}},
+  {"n": 23, "say": "Split 10 into 2 equal parts.", "ask": "What is half of 10?", "look_for": {"right": "10 ÷ 2 = 5, half of 10 = 5", "mistake": "Writing 8: taking away 2."}}
+ ]}

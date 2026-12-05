@@ -152,6 +152,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many ice creams were sold on Friday.",
        "form_prompt": "Find how many ice creams were sold on Friday.",
        "form": "as on paper",
@@ -188,6 +190,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "1 circle = 10. How many circles show 50?",
        "form_prompt": "1 circle = 10. How many circles show 50? ___ circles",
        "form": "as on paper",
@@ -227,6 +231,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many points Ali got.",
        "form_prompt": "Find how many points Ali got. ___ points",
        "form": "as on paper",
@@ -263,6 +269,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "How many more chose Red than Blue?",
        "form_prompt": "How many more chose Red than Blue? ___ more",
        "form": "as on paper",
@@ -299,6 +307,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Count the tally marks. Write the totals.",
        "form_prompt": "Count the tally marks. Write the totals.",
        "form": "as on paper",
@@ -339,6 +349,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "How many more children chose Football than Rugby?",
        "form_prompt": "How many more children chose Football than Rugby? ___ more",
        "form": "as on paper",
@@ -384,14 +396,16 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many more white cars than red cars.",
        "form_prompt": "Find how many more white cars than red cars. ___ more",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "12 − 10 = 2",
        "accept": [
-        "2"
+        "12 − 10 = 2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -420,6 +434,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "1 circle = 10. How many circles show 60?",
        "form_prompt": "1 circle = 10. How many circles show 60? ___ circles",
        "form": "as on paper",
@@ -459,6 +475,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many more points Sam got than Teddy.",
        "form_prompt": "Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -496,6 +514,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Draw the bar for Fish. 4 children chose fish.",
        "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -532,6 +552,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Count the tally marks. Write the totals.",
        "form_prompt": "Count the tally marks. Write the totals.",
        "form": "as on paper",
@@ -572,6 +594,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "How many girls chose Blue?",
        "form_prompt": "How many girls chose Blue? ___ girls",
        "form": "as on paper",
@@ -752,6 +776,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many ice creams were sold on Friday.",
        "form_prompt": "Find how many ice creams were sold on Friday.",
        "form": "as on paper",
@@ -788,14 +814,16 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many more white cars than red cars.",
        "form_prompt": "Find how many more white cars than red cars. ___ more",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "12 − 10 = 2",
        "accept": [
-        "2"
+        "12 − 10 = 2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -824,6 +852,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "1 circle = 10. How many circles show 50?",
        "form_prompt": "1 circle = 10. How many circles show 50? ___ circles",
        "form": "as on paper",
@@ -863,6 +893,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Complete the pictogram. 1 circle = 2 pets.",
        "form_prompt": "Complete the pictogram. 1 circle = 2 pets. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -899,6 +931,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many points Ali got.",
        "form_prompt": "Find how many points Ali got. ___ points",
        "form": "as on paper",
@@ -935,6 +969,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many more points Sam got than Teddy.",
        "form_prompt": "Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -972,6 +1008,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "How many more chose Red than Blue?",
        "form_prompt": "How many more chose Red than Blue? ___ more",
        "form": "as on paper",
@@ -1008,6 +1046,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Draw the bar for Fish. 4 children chose fish.",
        "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1109,9 +1149,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "12 − 10 = 2",
        "accept": [
-        "2"
+        "12 − 10 = 2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -1500,6 +1540,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many ice creams were sold on Friday.",
        "form_prompt": "Find how many ice creams were sold on Friday.",
        "form": "as on paper",
@@ -1536,14 +1578,16 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many more white cars than red cars.",
        "form_prompt": "Find how many more white cars than red cars. ___ more",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "12 − 10 = 2",
        "accept": [
-        "2"
+        "12 − 10 = 2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -1572,6 +1616,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many points Ali got.",
        "form_prompt": "Find how many points Ali got. ___ points",
        "form": "as on paper",
@@ -1608,6 +1654,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many more points Sam got than Teddy.",
        "form_prompt": "Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1645,6 +1693,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "How many more chose Red than Blue?",
        "form_prompt": "How many more chose Red than Blue? ___ more",
        "form": "as on paper",
@@ -1681,6 +1731,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Draw the bar for Fish. 4 children chose fish.",
        "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1782,9 +1834,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "12 − 10 = 2",
        "accept": [
-        "2"
+        "12 − 10 = 2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",

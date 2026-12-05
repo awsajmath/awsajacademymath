@@ -391,7 +391,9 @@ def measure_set(items, unit="in", n=None, ppu=None, h=26, gap=14):
         xe = x0 + L * ppu
         body += f'<line x1="{xe:.1f}" y1="{y+h/2:.1f}" x2="{xe:.1f}" y2="{ry}" stroke="{QRED}" stroke-width="1.6" stroke-dasharray="4 3"/>'
     body += ruler_body(x0, ry, n, ppu, unit)
-    W = x0 + n * ppu + 16
+    # the unit after the ruler's end, so the child knows which unit to write (audit G2: cm and inch tables in one lesson)
+    body += f'<text x="{x0 + n * ppu + 18:.1f}" y="{ry + 36}" {F} font-size="22" font-weight="700" text-anchor="start">{unit}</text>'
+    W = x0 + n * ppu + 16 + 40
     return fit(svg._svg(W, ry + 52, body))
 
 

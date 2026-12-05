@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Horizontal and vertical",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Horizontal_and_vertical-exit-1",
+   "n": 1,
+   "prompt": "Complete the sentences.",
+   "kind": "text",
+   "answer_line": "A line across the page is horizontal vertical .\nA line down the page is horizontal vertical .",
+   "read_aloud": "Say: \"Complete the sentences.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Horizontal and vertical",
+    "url": "lessons/g2-horizontal-and-vertical/",
+    "problem": "Exit 1"
+   },
+   "answer": "horizontal; vertical",
+   "answer_full": "horizontal; vertical",
+   "work": "<p class=\"frame\">A line across the page is <span class=\"pick\">horizontal</span> <span class=\"pick\">vertical</span>.</p><p class=\"frame\">A line down the page is <span class=\"pick\">horizontal</span> <span class=\"pick\">vertical</span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we name lines.",
+    "ell": "Read the sentences aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G2_Horizontal_and_vertical-exit-2",
+   "n": 2,
+   "prompt": "Draw 1 horizontal line and 1 vertical line.",
+   "kind": "text",
+   "answer_line": "Draw here.",
+   "read_aloud": "Say: \"Draw 1 horizontal line and 1 vertical line.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Horizontal and vertical",
+    "url": "lessons/g2-horizontal-and-vertical/",
+    "problem": "Exit 2"
+   },
+   "answer": "one line straight across, one straight up and down",
+   "answer_full": "one line straight across, one straight up and down",
+   "work": "<p class=\"big\">Draw here.</p>",
+   "teacher": {
+    "introduce": "In this problem we draw lines.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

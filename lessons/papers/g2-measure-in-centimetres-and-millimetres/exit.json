@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Measure in centimeters and millimeters",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Measure_in_centimetres_and_millimetres-exit-1",
+   "n": 1,
+   "prompt": "Find the length of the straw.",
+   "kind": "text",
+   "answer_line": "___ cm and ___ mm",
+   "read_aloud": "Say: \"Find the length of the straw.\" Point to the picture.",
+   "ccss": "2.MD.A.1, 2.MD.A.2, 4.MD.A.1",
+   "source_lesson": {
+    "title": "Measure in centimeters and millimeters",
+    "url": "lessons/g2-measure-in-centimetres-and-millimetres/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 cm and 5 mm",
+   "answer_full": "3 cm and 5 mm",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 120\" width=\"372\" height=\"120\"><rect x=\"46.0\" y=\"14.5\" width=\"210.0\" height=\"17.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"14.5\" x2=\"60.0\" y2=\"31.5\" stroke=\"#7cc16b\" stroke-width=\"4\"/><line x1=\"68.0\" y1=\"14.5\" x2=\"76.0\" y2=\"31.5\" stroke=\"#7cc16b\" stroke-width=\"4\"/><line x1=\"84.0\" y1=\"14.5\" x2=\"92.0\" y2=\"31.5\" stroke=\"#7cc16b\" stroke-width=\"4\"/><line x1=\"100.0\" y1=\"14.5\" x2=\"108.0\" y2=\"31.5\" stroke=\"#7cc16b\" stroke-width=\"4\"/><line x1=\"116.0\" y1=\"14.5\" x2=\"124.0\" y2=\"31.5\" stroke=\"#7cc16b\" stroke-width=\"4\"/><line x1=\"132.0\" y1=\"14.5\" x2=\"140.0\" y2=\"31.5\" stroke=\"#7cc16b\" stroke-width=\"4\"/><line x1=\"148.0\" y1=\"14.5\" x2=\"156.0\" y2=\"31.5\" stroke=\"#7cc16b\" stroke-width=\"4\"/><line x1=\"164.0\" y1=\"14.5\" x2=\"172.0\" y2=\"31.5\" stroke=\"#7cc16b\" stroke-width=\"4\"/><line x1=\"180.0\" y1=\"14.5\" x2=\"188.0\" y2=\"31.5\" stroke=\"#7cc16b\" stroke-width=\"4\"/><line x1=\"196.0\" y1=\"14.5\" x2=\"204.0\" y2=\"31.5\" stroke=\"#7cc16b\" stroke-width=\"4\"/><line x1=\"212.0\" y1=\"14.5\" x2=\"220.0\" y2=\"31.5\" stroke=\"#7cc16b\" stroke-width=\"4\"/><line x1=\"228.0\" y1=\"14.5\" x2=\"236.0\" y2=\"31.5\" stroke=\"#7cc16b\" stroke-width=\"4\"/><line x1=\"244.0\" y1=\"14.5\" x2=\"252.0\" y2=\"31.5\" stroke=\"#7cc16b\" stroke-width=\"4\"/><line x1=\"46.0\" y1=\"23.0\" x2=\"46.0\" y2=\"56\" stroke=\"#d12f2f\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><line x1=\"256.0\" y1=\"23.0\" x2=\"256.0\" y2=\"56\" stroke=\"#d12f2f\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><rect x=\"6\" y=\"54\" width=\"362.0\" height=\"64\" rx=\"3\" fill=\"#fdf3c4\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"46.0\" y1=\"54\" x2=\"46.0\" y2=\"83.4\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"46.0\" y=\"107.4\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">0</text><line x1=\"52.0\" y1=\"54\" x2=\"52.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"58.0\" y1=\"54\" x2=\"58.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"64.0\" y1=\"54\" x2=\"64.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"70.0\" y1=\"54\" x2=\"70.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"76.0\" y1=\"54\" x2=\"76.0\" y2=\"74.5\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"82.0\" y1=\"54\" x2=\"82.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"88.0\" y1=\"54\" x2=\"88.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"94.0\" y1=\"54\" x2=\"94.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"100.0\" y1=\"54\" x2=\"100.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"106.0\" y1=\"54\" x2=\"106.0\" y2=\"83.4\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"106.0\" y=\"107.4\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"112.0\" y1=\"54\" x2=\"112.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"118.0\" y1=\"54\" x2=\"118.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"124.0\" y1=\"54\" x2=\"124.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"130.0\" y1=\"54\" x2=\"130.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"136.0\" y1=\"54\" x2=\"136.0\" y2=\"74.5\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"142.0\" y1=\"54\" x2=\"142.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"148.0\" y1=\"54\" x2=\"148.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"154.0\" y1=\"54\" x2=\"154.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"160.0\" y1=\"54\" x2=\"160.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"166.0\" y1=\"54\" x2=\"166.0\" y2=\"83.4\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"166.0\" y=\"107.4\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">2</text><line x1=\"172.0\" y1=\"54\" x2=\"172.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"178.0\" y1=\"54\" x2=\"178.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"184.0\" y1=\"54\" x2=\"184.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"190.0\" y1=\"54\" x2=\"190.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"196.0\" y1=\"54\" x2=\"196.0\" y2=\"74.5\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"202.0\" y1=\"54\" x2=\"202.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"208.0\" y1=\"54\" x2=\"208.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"214.0\" y1=\"54\" x2=\"214.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"220.0\" y1=\"54\" x2=\"220.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"226.0\" y1=\"54\" x2=\"226.0\" y2=\"83.4\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"226.0\" y=\"107.4\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">3</text><line x1=\"232.0\" y1=\"54\" x2=\"232.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"238.0\" y1=\"54\" x2=\"238.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"244.0\" y1=\"54\" x2=\"244.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"250.0\" y1=\"54\" x2=\"250.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"256.0\" y1=\"54\" x2=\"256.0\" y2=\"74.5\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"262.0\" y1=\"54\" x2=\"262.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"268.0\" y1=\"54\" x2=\"268.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"274.0\" y1=\"54\" x2=\"274.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"280.0\" y1=\"54\" x2=\"280.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"286.0\" y1=\"54\" x2=\"286.0\" y2=\"83.4\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"286.0\" y=\"107.4\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"292.0\" y1=\"54\" x2=\"292.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"298.0\" y1=\"54\" x2=\"298.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"304.0\" y1=\"54\" x2=\"304.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"310.0\" y1=\"54\" x2=\"310.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"316.0\" y1=\"54\" x2=\"316.0\" y2=\"74.5\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"322.0\" y1=\"54\" x2=\"322.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"328.0\" y1=\"54\" x2=\"328.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"334.0\" y1=\"54\" x2=\"334.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"340.0\" y1=\"54\" x2=\"340.0\" y2=\"66.8\" stroke=\"#222\" stroke-width=\"1.1\"/><line x1=\"346.0\" y1=\"54\" x2=\"346.0\" y2=\"83.4\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"346.0\" y=\"107.4\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"11\" y=\"111\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#555\">cm</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cm and <span class=\"box\"></span> mm</p>",
+   "teacher": {
+    "introduce": "In this problem we measure a straw in cm and mm.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; allow a real ruler."
+   }
+  },
+  {
+   "id": "G2_Measure_in_centimetres_and_millimetres-exit-2",
+   "n": 2,
+   "prompt": "Is 85 mm the same length as 8 cm and 5 mm? Circle.",
+   "kind": "text",
+   "answer_line": "Yes No\n8 cm = ___ mm",
+   "read_aloud": "Say: \"Is 85 mm the same length as 8 cm and 5 mm? Circle.\"",
+   "ccss": "2.MD.A.1, 2.MD.A.2, 4.MD.A.1",
+   "source_lesson": {
+    "title": "Measure in centimeters and millimeters",
+    "url": "lessons/g2-measure-in-centimetres-and-millimetres/",
+    "problem": "Exit 2"
+   },
+   "answer": "Yes. 8 cm = 80 mm, and 80 mm + 5 mm = 85 mm.",
+   "answer_full": "Yes. 8 cm = 80 mm, and 80 mm + 5 mm = 85 mm.",
+   "work": "<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p><p class=\"frame\">8 cm = <span class=\"box\"></span> mm</p>",
+   "teacher": {
+    "introduce": "In this problem we check if 85 mm is the same as 8 cm and 5 mm.",
+    "ell": "Read aloud.",
+    "tier2": "Allow the ruler: find 85 mm and 8 cm 5 mm."
+   }
+  }
+ ]
+}

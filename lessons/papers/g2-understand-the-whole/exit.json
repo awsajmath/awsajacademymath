@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Understand the whole",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Understand_the_whole-exit-1",
+   "n": 1,
+   "prompt": "All 3 parts are shaded. Complete.",
+   "kind": "number",
+   "answer_line": "___ thirds = 1 whole",
+   "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture.",
+   "ccss": "2.G.A.3",
+   "source_lesson": {
+    "title": "Understand the whole",
+    "url": "lessons/g2-understand-the-whole/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 thirds = 1 whole",
+   "answer_full": "3 thirds = 1 whole",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 132\" width=\"280\" height=\"132\"><rect data-cell=\"0\" x=\"10.0\" y=\"10\" width=\"86.7\" height=\"112\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"96.7\" y=\"10\" width=\"86.7\" height=\"112\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"183.3\" y=\"10\" width=\"86.7\" height=\"112\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"big\"><span class=\"box\"></span> thirds = 1 whole</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "Complete.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  },
+  {
+   "id": "G2_Understand_the_whole-exit-2",
+   "n": 2,
+   "prompt": "1 half is shaded. How much more makes 1 whole?",
+   "kind": "text",
+   "answer_line": "1 half 1 third 2 halves",
+   "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture.",
+   "ccss": "2.G.A.3",
+   "source_lesson": {
+    "title": "Understand the whole",
+    "url": "lessons/g2-understand-the-whole/",
+    "problem": "Exit 2"
+   },
+   "answer": "1 half",
+   "answer_full": "1 half",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 132\" width=\"280\" height=\"132\"><rect data-cell=\"0\" x=\"10.0\" y=\"10\" width=\"130.0\" height=\"112\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"140.0\" y=\"10\" width=\"130.0\" height=\"112\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">1 half</span><span class=\"ch\">1 third</span><span class=\"ch\">2 halves</span></p>",
+   "teacher": {
+    "introduce": "Find how much more makes 1 whole.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Bar on the sheet; no prompting."
+   }
+  }
+ ]
+}

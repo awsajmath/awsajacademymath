@@ -14,6 +14,8 @@ Explore mapping school map.
 
 Added for the Grade 1 picture fixes (Dec 2026): `automobile.svg` (kind `automobile`, a car).
 
+Also (G2 picture fixes, Dec 2026): `soft_ice_cream.svg` ("Soft ice cream", kind `icecream`), `package.svg` ("Package", kind `parcel`).
+
 Source: https://github.com/microsoft/fluentui-emoji (`assets/<Name>/Flat/<name>_flat.svg`, main branch, fetched Nov 2026). Unchanged.
 
 ```

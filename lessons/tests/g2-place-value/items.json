@@ -199,6 +199,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Find the whole.",
        "form_prompt": "Find the whole. 60 + 4 = ___",
        "form": "as on paper",
@@ -223,7 +225,7 @@
         "title": "Partition numbers to 100",
         "url": "/lessons/g2-partition-numbers-to-100/",
         "week": "W01",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "pwb"
        },
        "how": "numbers changed",
@@ -238,6 +240,8 @@
        "ccss": [
         "2.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1",
        "prompt": "There are 100 balloons in each bag. How many balloons?",
        "form_prompt": "There are 100 balloons in each bag. How many balloons? ___ balloons",
        "form": "as on paper",
@@ -278,6 +282,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Partition 518.",
        "form_prompt": "Partition 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -315,6 +321,8 @@
        "ccss": [
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.3",
        "prompt": "Write the numeral for 10 + 8 + 700.",
        "form_prompt": "Write the numeral for 10 + 8 + 700.",
        "form": "as on paper",
@@ -339,7 +347,7 @@
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
         "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
         "week": "W02",
-        "problem": "You Do 5",
+        "problem": "You Do 7",
         "helper": ""
        },
        "how": "numbers changed",
@@ -356,8 +364,10 @@
        "ccss": [
         "2.NBT.B.8"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1 more than 399 is ___",
+       "review": false,
+       "ccss_label": "2.NBT.B.8",
+       "prompt": "Find 1 more than 399.",
+       "form_prompt": "Find 1 more than 399. 1 more than 399 is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -368,8 +378,8 @@
        "paper_answer": "400",
        "answer_full": "400",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 1 more than 399.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1 more than 399.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "1 more than 399 is ___",
        "scoring": "auto",
@@ -395,14 +405,16 @@
        "ccss": [
         "2.NBT.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 285 ___ 672",
+       "form_prompt": "Write <, > or =.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "<",
+       "answer": "285 < 672",
        "accept": [
-        "<"
+        "285 < 672"
        ],
        "paper_answer": "285 < 672",
        "answer_full": "285 < 672",
@@ -434,6 +446,8 @@
        "ccss": [
         "2.NBT.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
        "prompt": "Order from smallest to greatest.",
        "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -475,6 +489,8 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Each pack has 50 cards. How many cards?",
        "form_prompt": "Each pack has 50 cards. How many cards? ___ cards",
        "form": "as on paper",
@@ -524,6 +540,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Find the whole.",
        "form_prompt": "Find the whole. 80 + 4 = ___",
        "form": "as on paper",
@@ -548,7 +566,7 @@
         "title": "Partition numbers to 100",
         "url": "/lessons/g2-partition-numbers-to-100/",
         "week": "W01",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "pwb"
        },
        "how": "numbers changed",
@@ -563,6 +581,8 @@
        "ccss": [
         "2.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1",
        "prompt": "There are 100 balloons in each bag. How many balloons?",
        "form_prompt": "There are 100 balloons in each bag. How many balloons? ___ balloons",
        "form": "as on paper",
@@ -603,6 +623,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
        "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -639,6 +661,8 @@
        "ccss": [
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.3",
        "prompt": "Write the numeral for 20 + 8 + 600.",
        "form_prompt": "Write the numeral for 20 + 8 + 600.",
        "form": "as on paper",
@@ -663,7 +687,7 @@
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
         "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
         "week": "W02",
-        "problem": "You Do 5",
+        "problem": "You Do 7",
         "helper": ""
        },
        "how": "numbers changed",
@@ -680,8 +704,10 @@
        "ccss": [
         "2.NBT.B.8"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1 more than 199 is ___",
+       "review": false,
+       "ccss_label": "2.NBT.B.8",
+       "prompt": "Find 1 more than 199.",
+       "form_prompt": "Find 1 more than 199. 1 more than 199 is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -692,8 +718,8 @@
        "paper_answer": "200",
        "answer_full": "200",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 1 more than 199.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1 more than 199.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "1 more than 199 is ___",
        "scoring": "auto",
@@ -719,14 +745,16 @@
        "ccss": [
         "2.NBT.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 195 ___ 272",
+       "form_prompt": "Write <, > or =.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "<",
+       "answer": "195 < 272",
        "accept": [
-        "<"
+        "195 < 272"
        ],
        "paper_answer": "195 < 272",
        "answer_full": "195 < 272",
@@ -758,6 +786,8 @@
        "ccss": [
         "2.NBT.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
        "prompt": "Order from smallest to greatest.",
        "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -799,6 +829,8 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Each pack has 50 cards. How many cards?",
        "form_prompt": "Each pack has 50 cards. How many cards? ___ cards",
        "form": "as on paper",
@@ -1011,6 +1043,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Find the whole.",
        "form_prompt": "Find the whole. 60 + 4 = ___",
        "form": "as on paper",
@@ -1035,7 +1069,7 @@
         "title": "Partition numbers to 100",
         "url": "/lessons/g2-partition-numbers-to-100/",
         "week": "W01",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "pwb"
        },
        "how": "numbers changed",
@@ -1050,6 +1084,8 @@
        "ccss": [
         "2.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1",
        "prompt": "There are 100 balloons in each bag. How many balloons?",
        "form_prompt": "There are 100 balloons in each bag. How many balloons? ___ balloons",
        "form": "as on paper",
@@ -1090,6 +1126,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Partition 518.",
        "form_prompt": "Partition 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1127,6 +1165,8 @@
        "ccss": [
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.3",
        "prompt": "Write the numeral for 10 + 8 + 700.",
        "form_prompt": "Write the numeral for 10 + 8 + 700.",
        "form": "as on paper",
@@ -1151,7 +1191,7 @@
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
         "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
         "week": "W02",
-        "problem": "You Do 5",
+        "problem": "You Do 7",
         "helper": ""
        },
        "how": "numbers changed",
@@ -1168,8 +1208,10 @@
        "ccss": [
         "2.NBT.B.8"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1 more than 399 is ___",
+       "review": false,
+       "ccss_label": "2.NBT.B.8",
+       "prompt": "Find 1 more than 399.",
+       "form_prompt": "Find 1 more than 399. 1 more than 399 is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1180,8 +1222,8 @@
        "paper_answer": "400",
        "answer_full": "400",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 1 more than 399.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1 more than 399.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "1 more than 399 is ___",
        "scoring": "auto",
@@ -1207,14 +1249,16 @@
        "ccss": [
         "2.NBT.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 285 ___ 672",
+       "form_prompt": "Write <, > or =.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "<",
+       "answer": "285 < 672",
        "accept": [
-        "<"
+        "285 < 672"
        ],
        "paper_answer": "285 < 672",
        "answer_full": "285 < 672",
@@ -1246,6 +1290,8 @@
        "ccss": [
         "2.NBT.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
        "prompt": "Order from smallest to greatest.",
        "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1287,6 +1333,8 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Each pack has 50 cards. How many cards?",
        "form_prompt": "Each pack has 50 cards. How many cards? ___ cards",
        "form": "as on paper",
@@ -1336,6 +1384,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Find the whole.",
        "form_prompt": "Find the whole. 80 + 4 = ___",
        "form": "as on paper",
@@ -1360,7 +1410,7 @@
         "title": "Partition numbers to 100",
         "url": "/lessons/g2-partition-numbers-to-100/",
         "week": "W01",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "pwb"
        },
        "how": "numbers changed",
@@ -1375,6 +1425,8 @@
        "ccss": [
         "2.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1",
        "prompt": "There are 100 balloons in each bag. How many balloons?",
        "form_prompt": "There are 100 balloons in each bag. How many balloons? ___ balloons",
        "form": "as on paper",
@@ -1415,6 +1467,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
        "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1451,6 +1505,8 @@
        "ccss": [
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.3",
        "prompt": "Write the numeral for 20 + 8 + 600.",
        "form_prompt": "Write the numeral for 20 + 8 + 600.",
        "form": "as on paper",
@@ -1475,7 +1531,7 @@
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
         "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
         "week": "W02",
-        "problem": "You Do 5",
+        "problem": "You Do 7",
         "helper": ""
        },
        "how": "numbers changed",
@@ -1492,8 +1548,10 @@
        "ccss": [
         "2.NBT.B.8"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1 more than 199 is ___",
+       "review": false,
+       "ccss_label": "2.NBT.B.8",
+       "prompt": "Find 1 more than 199.",
+       "form_prompt": "Find 1 more than 199. 1 more than 199 is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1504,8 +1562,8 @@
        "paper_answer": "200",
        "answer_full": "200",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 1 more than 199.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1 more than 199.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "1 more than 199 is ___",
        "scoring": "auto",
@@ -1531,14 +1589,16 @@
        "ccss": [
         "2.NBT.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 195 ___ 272",
+       "form_prompt": "Write <, > or =.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "<",
+       "answer": "195 < 272",
        "accept": [
-        "<"
+        "195 < 272"
        ],
        "paper_answer": "195 < 272",
        "answer_full": "195 < 272",
@@ -1570,6 +1630,8 @@
        "ccss": [
         "2.NBT.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
        "prompt": "Order from smallest to greatest.",
        "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1611,6 +1673,8 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Each pack has 50 cards. How many cards?",
        "form_prompt": "Each pack has 50 cards. How many cards? ___ cards",
        "form": "as on paper",
@@ -1801,15 +1865,17 @@
        "ccss": [
         "2.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1",
        "prompt": "Draw 52 with lines and dots.",
        "form_prompt": "Draw 52 with lines and dots. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; 2",
+       "answer": "5 lines, 2 dots. 5; 2",
        "accept": [
-        "5; 2",
-        "5, 2"
+        "5 lines, 2 dots. 5; 2",
+        "5 lines, 2 dots. 5, 2"
        ],
        "paper_answer": "5 lines, 2 dots",
        "answer_full": "5 lines, 2 dots. 5 tens and 2 ones.",
@@ -1839,6 +1905,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Find the whole.",
        "form_prompt": "Find the whole. 60 + 4 = ___",
        "form": "as on paper",
@@ -1863,7 +1931,7 @@
         "title": "Partition numbers to 100",
         "url": "/lessons/g2-partition-numbers-to-100/",
         "week": "W01",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "pwb"
        },
        "how": "numbers changed",
@@ -1879,8 +1947,10 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. What is the missing number? Type the number.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1921,6 +1991,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Partition 518.",
        "form_prompt": "Partition 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1958,6 +2030,8 @@
        "ccss": [
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.3",
        "prompt": "Write the numeral for 10 + 8 + 700.",
        "form_prompt": "Write the numeral for 10 + 8 + 700.",
        "form": "as on paper",
@@ -1982,7 +2056,7 @@
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
         "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
         "week": "W02",
-        "problem": "You Do 5",
+        "problem": "You Do 7",
         "helper": ""
        },
        "how": "numbers changed",
@@ -1999,6 +2073,8 @@
        "ccss": [
         "2.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1",
        "prompt": "Complete.",
        "form_prompt": "Complete. (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2036,8 +2112,10 @@
        "ccss": [
         "2.NBT.B.8"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1 more than 399 is ___",
+       "review": false,
+       "ccss_label": "2.NBT.B.8",
+       "prompt": "Find 1 more than 399.",
+       "form_prompt": "Find 1 more than 399. 1 more than 399 is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -2048,8 +2126,8 @@
        "paper_answer": "400",
        "answer_full": "400",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 1 more than 399.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1 more than 399.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "1 more than 399 is ___",
        "scoring": "auto",
@@ -2075,14 +2153,16 @@
        "ccss": [
         "2.NBT.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 285 ___ 672",
+       "form_prompt": "Write <, > or =.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "<",
+       "answer": "285 < 672",
        "accept": [
-        "<"
+        "285 < 672"
        ],
        "paper_answer": "285 < 672",
        "answer_full": "285 < 672",
@@ -2123,6 +2203,8 @@
        "ccss": [
         "2.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1",
        "prompt": "Count the tens and ones.",
        "form_prompt": "Count the tens and ones. The number is ___ .",
        "form": "as on paper",
@@ -2160,6 +2242,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Find the whole.",
        "form_prompt": "Find the whole. 80 + 4 = ___",
        "form": "as on paper",
@@ -2184,7 +2268,7 @@
         "title": "Partition numbers to 100",
         "url": "/lessons/g2-partition-numbers-to-100/",
         "week": "W01",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "pwb"
        },
        "how": "numbers changed",
@@ -2200,8 +2284,10 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. What is the missing number? Type the number.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -2242,6 +2328,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
        "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2278,6 +2366,8 @@
        "ccss": [
         "2.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.3",
        "prompt": "Write the numeral for 20 + 8 + 600.",
        "form_prompt": "Write the numeral for 20 + 8 + 600.",
        "form": "as on paper",
@@ -2302,7 +2392,7 @@
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
         "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
         "week": "W02",
-        "problem": "You Do 5",
+        "problem": "You Do 7",
         "helper": ""
        },
        "how": "numbers changed",
@@ -2319,8 +2409,10 @@
        "ccss": [
         "2.NBT.A.1"
        ],
-       "prompt": "Tiny says, “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny correct?",
-       "form_prompt": "Tiny says, “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny correct? Yes No The number is ___ .",
+       "review": false,
+       "ccss_label": "2.NBT.A.1",
+       "prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.",
+       "form_prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No. Yes No The number is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -2331,8 +2423,8 @@
        "paper_answer": "No",
        "answer_full": "No. The number is 326",
        "points": 1,
-       "help": "Say: \"Tiny says, “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny correct?\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says, “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny correct?\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Yes No The number is ___ .",
        "scoring": "auto",
@@ -2355,8 +2447,10 @@
        "ccss": [
         "2.NBT.B.8"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1 more than 199 is ___",
+       "review": false,
+       "ccss_label": "2.NBT.B.8",
+       "prompt": "Find 1 more than 199.",
+       "form_prompt": "Find 1 more than 199. 1 more than 199 is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -2367,8 +2461,8 @@
        "paper_answer": "200",
        "answer_full": "200",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 1 more than 199.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1 more than 199.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "1 more than 199 is ___",
        "scoring": "auto",
@@ -2394,14 +2488,16 @@
        "ccss": [
         "2.NBT.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 195 ___ 272",
+       "form_prompt": "Write <, > or =.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "<",
+       "answer": "195 < 272",
        "accept": [
-        "<"
+        "195 < 272"
        ],
        "paper_answer": "195 < 272",
        "answer_full": "195 < 272",

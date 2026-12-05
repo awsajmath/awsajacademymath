@@ -46,7 +46,7 @@ L = dict(
              multistep=False, notes="Count up in 2 jumps. 60 dh to 100 dh (QR 3) is 40 dh. QR 3 to QR 5 is QR 2. Change: QR 2 and 40 dh."),
     ],
     wedo=[
-        dict(prompt="An ice cream costs QR 2. You pay with a QR 10 note. How much change?", svg=shop([("juice", "QR 2")], s=60),
+        dict(prompt="An ice cream costs QR 2. You pay with a QR 10 note. How much change?", svg=shop([("icecream", "QR 2")], s=60),
              work=fr("QR 10 − QR 2 = QR {B}"), multistep=False, a="QR 8", notes="Count up from 2 to 10: 8."),
         dict(prompt="A teddy costs QR 8 and 50 dh. You pay with QR 10. How much change?", svg=shop([("bear", "QR 8 and 50 dh")], s=60),
              work=QD2, multistep=False, a="QR 1 and 50 dh", notes="50 dh to QR 9 is 50 dh. QR 9 to QR 10 is QR 1. QR 1 and 50 dh."),
@@ -347,7 +347,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me your answer.', frame='My change is QR 2 and ___ dh.', correct_when='Says it (or points while the adult says it): 40 dh, QR 2. Change: QR 2 and 40 dh.', tool={'k': 'coins', 'bills': [5], 'coins': [], 'price': 260}),
     ],
     "wedo": [
-        dict(mode='tap', card='word', prompt='Point to the change.', choices=['QR 7', 'QR 8', 'QR 9'], answer='QR 8', correct_when='Points to or taps QR 8: QR 8', tool={'k': 'coins', 'bills': [10], 'coins': []}),
+        dict(mode='tap', card='word', prompt='An ice cream costs QR 2 and you pay with QR 10: point to the change.', choices=['QR 7', 'QR 8', 'QR 9'], answer='QR 8', correct_when='Points to or taps QR 8: QR 8', tool={'k': 'coins', 'bills': [10], 'coins': []}),
         dict(mode='tap', card='word', prompt='Point to the change.', choices=['QR 1 and 40 dh', 'QR 1 and 50 dh', 'QR 1 and 60 dh'], answer='QR 1 and 50 dh', correct_when='Points to or taps QR 1 and 50 dh: QR 1 and 50 dh', tool={'k': 'coins', 'bills': [10], 'coins': [], 'price': 850}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. QR 5 and 25 dh + 75 dh = QR 6.', tool={'k': 'coins', 'bills': [5, 1], 'coins': [75]}),
         dict(mode='tap', card='word', prompt='Point to the change.', choices=['QR 1 and 50 dh', 'QR 1 and 60 dh', 'QR 1 and 70 dh'], answer='QR 1 and 60 dh', correct_when='Points to or taps QR 1 and 60 dh: QR 1 and 60 dh', tool={'k': 'numberline', 'from': 100, 'to': 500, 'step': 10, 'labels': [100, 160, 200, 500], 'jumps': [[160, 200, '+40 dh'], [200, 500, '+QR 3']]}),
@@ -360,7 +360,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the change.', choices=['QR 1 and 30 dh', 'QR 1 and 40 dh', 'QR 1 and 50 dh'], answer='QR 1 and 40 dh', correct_when='Points to or taps QR 1 and 40 dh: QR 1 and 40 dh', tool={'k': 'coins', 'bills': [5], 'coins': [], 'price': 360}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True', tool={'k': 'coins', 'bills': [5], 'coins': [], 'price': 250}),
         dict(mode='point', prompt='Point to the one: which breakfast does she buy?', correct_when='Points to Waffles (QR 9 − QR 4 and 25 dh = QR 4 and 75 dh)', tool={'k': 'coins', 'bills': [9], 'coins': [], 'price': 475}),
-        dict(mode='say', prompt='Tell me your answer.', frame='Total QR 6 and ___ dh.', correct_when='Says it (or points while the adult says it): Total QR 6 and 45 dh. Change QR 3 and 55 dh.', tool={'k': 'coins', 'bills': [10], 'coins': [], 'price': 645}),
+        dict(mode='tap', card='word', prompt='Tickets cost QR 3 and 60 dh and QR 2 and 85 dh, and Mr Khan pays QR 10: point to each answer, one at a time.', steps=[{'prompt': 'The total is ___.', 'choices': ['QR 6 and 35 dh', 'QR 6 and 45 dh', 'QR 6 and 55 dh'], 'answer': 'QR 6 and 45 dh', 'card': 'word'}, {'prompt': 'The change is ___.', 'choices': ['QR 3 and 45 dh', 'QR 3 and 55 dh', 'QR 3 and 65 dh'], 'answer': 'QR 3 and 55 dh', 'card': 'word'}], correct_when='Points to the total QR 6 and 45 dh, then the change QR 3 and 55 dh', tool={'k': 'coins', 'bills': [10], 'coins': [], 'price': 645}),
     ],
     "exit": [
         dict(mode='tap', card='word', prompt='Point to the change.', choices=['QR 3', 'QR 4', 'QR 5'], answer='QR 4', correct_when='Points to or taps QR 4: QR 4', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'jumps': [[6, 10, '+4']]}),

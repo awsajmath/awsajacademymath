@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Sharing and grouping",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Sharing_and_grouping-exit-1",
+   "n": 1,
+   "prompt": "Circle groups of 4. How many groups?",
+   "kind": "number",
+   "answer_line": "20 ÷ 4 = ___",
+   "read_aloud": "Say: \"Circle groups of 4. How many groups?\" Point to the picture.",
+   "ccss": "3.OA.A.2",
+   "source_lesson": {
+    "title": "Sharing and grouping",
+    "url": "lessons/g2-sharing-and-grouping/",
+    "problem": "Exit 1"
+   },
+   "answer": "5",
+   "answer_full": "5",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 384 80\" width=\"384\" height=\"80\"><rect x=\"6\" y=\"6\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"15.0\" y=\"15.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"44\" y=\"6\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"53.0\" y=\"15.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"82\" y=\"6\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"91.0\" y=\"15.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"120\" y=\"6\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"129.0\" y=\"15.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"158\" y=\"6\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"167.0\" y=\"15.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"196\" y=\"6\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"205.0\" y=\"15.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"234\" y=\"6\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"243.0\" y=\"15.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"272\" y=\"6\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"281.0\" y=\"15.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"310\" y=\"6\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"319.0\" y=\"15.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"348\" y=\"6\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"357.0\" y=\"15.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"6\" y=\"44\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"15.0\" y=\"53.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"44\" y=\"44\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"53.0\" y=\"53.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"82\" y=\"44\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"91.0\" y=\"53.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"120\" y=\"44\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"129.0\" y=\"53.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"158\" y=\"44\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"167.0\" y=\"53.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"196\" y=\"44\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"205.0\" y=\"53.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"234\" y=\"44\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"243.0\" y=\"53.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"272\" y=\"44\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"281.0\" y=\"53.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"310\" y=\"44\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"319.0\" y=\"53.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/><rect x=\"348\" y=\"44\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"357.0\" y=\"53.0\" width=\"12.0\" height=\"12.0\" fill=\"none\" stroke=\"#b08900\" stroke-width=\"1.4\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">20 ÷ 4 = <span class=\"box sm\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we circle groups of 4.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G2_Sharing_and_grouping-exit-2",
+   "n": 2,
+   "prompt": "Share 15 candies equally into 3 bags. How many candies in each bag?",
+   "kind": "number",
+   "answer_line": "15 ÷ 3 = ___",
+   "read_aloud": "Say: \"Share 15 candies equally into 3 bags. How many candies in each bag?\"",
+   "ccss": "3.OA.A.2",
+   "source_lesson": {
+    "title": "Sharing and grouping",
+    "url": "lessons/g2-sharing-and-grouping/",
+    "problem": "Exit 2"
+   },
+   "answer": "5",
+   "answer_full": "5",
+   "work": "<p class=\"frame\">15 ÷ 3 = <span class=\"box sm\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we share candies.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

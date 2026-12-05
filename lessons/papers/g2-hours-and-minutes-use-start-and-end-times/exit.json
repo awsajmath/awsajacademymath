@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Hours and minutes - use start and end times",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Hours_and_minutes_use_start_and_end_times-exit-1",
+   "n": 1,
+   "prompt": "Find the duration.",
+   "kind": "number",
+   "answer_line": "From 7:35 a.m. to 8:21 a.m. is ___ minutes.",
+   "read_aloud": "Say: \"Find the duration.\"",
+   "ccss": "2.MD.C.7, 3.MD.A.1",
+   "source_lesson": {
+    "title": "Hours and minutes - use start and end times",
+    "url": "lessons/g2-hours-and-minutes-use-start-and-end-times/",
+    "problem": "Exit 1"
+   },
+   "answer": "46 (25 + 21)",
+   "answer_full": "46 (25 + 21)",
+   "work": "<p class=\"frame\">From 7:35 a.m. to 8:21 a.m. is <span class=\"box\"></span> minutes.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we count on across the hour.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Hours_and_minutes_use_start_and_end_times-exit-2",
+   "n": 2,
+   "prompt": "A is 3:00 to 3:40. B is 3:10 to 3:45. Circle the longer time.",
+   "kind": "text",
+   "answer_line": "A B",
+   "read_aloud": "Say: \"A is 3:00 to 3:40. B is 3:10 to 3:45. Circle the longer time.\"",
+   "ccss": "2.MD.C.7, 3.MD.A.1",
+   "source_lesson": {
+    "title": "Hours and minutes - use start and end times",
+    "url": "lessons/g2-hours-and-minutes-use-start-and-end-times/",
+    "problem": "Exit 2"
+   },
+   "answer": "A (40 minutes; B is 35 minutes)",
+   "answer_full": "A (40 minutes; B is 35 minutes)",
+   "work": "<p class=\"choices\"><span class=\"ch\">A</span><span class=\"ch\">B</span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare 2 durations.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -56,11 +56,11 @@ L = dict(
         dict(prompt="Find the height of the plant.", svg=tall(130, "plant"), work=MCM(), a="1 m and 30 cm"),
     ],
     youdo=[
-        dict(stars=1, prompt="Find the length of the red line.", svg=on_ruler(5, color="red", n=8), work=CM(), a="5 cm"),
-        dict(stars=1, prompt="Find the length of the crayon.", svg=on_ruler(8, kind="crayon", n=10), work=CM(), a="8 cm"),
+        dict(wide=True, stars=1, prompt="Find the length of the red line.", svg=on_ruler(5, color="red", n=8), work=CM(), a="5 cm"),
+        dict(wide=True, stars=1, prompt="Find the length of the crayon.", svg=on_ruler(8, kind="crayon", n=10), work=CM(), a="8 cm"),
         dict(stars=1, prompt="Circle the tool to measure the door.", svg=icon("door"), work=choices(["ruler", "meter stick"]), a="meter stick"),
         dict(stars=2, prompt="Find the length of the marker.", wide=True, svg=on_ruler(11, kind="marker", n=14), work=CM(), a="11 cm"),
-        dict(stars=2, prompt="Find the height of the door.", svg=tall(190, "door"), work=MCM(), a="1 m and 90 cm"),
+        dict(wide=True, stars=2, prompt="Find the height of the door.", svg=tall(190, "door"), work=MCM(), a="1 m and 90 cm"),
         dict(stars=2, prompt="Draw a line 12 cm long. Start at the dot.", wide=True, svg=draw_on(14), work="", a="a line from 0 to 12 cm"),
         dict(stars=3, prompt="Circle the best estimate for the height of a classroom door.", svg=icon("door"),
              work=choices(["20 cm", "2 m", "20 m"]), a="2 m"),
@@ -68,7 +68,7 @@ L = dict(
              a="9 cm (from 4 to 13)"),
     ],
     exit=[
-        dict(prompt="Find the length of the purple line.", svg=on_ruler(9, color="purple", n=12), work=CM(), a="9 cm"),
+        dict(wide=True, prompt="Find the length of the purple line.", svg=on_ruler(9, color="purple", n=12), work=CM(), a="9 cm"),
         dict(prompt="Circle the tool to measure the bookcase.", svg=beside_ruler("bookcase"),
              work=choices(["ruler", "meter stick"]), a="meter stick (the ruler is too short)"),
     ],

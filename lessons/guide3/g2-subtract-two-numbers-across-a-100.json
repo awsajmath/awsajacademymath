@@ -1,203 +1,27 @@
-{
- "slug": "g2-subtract-two-numbers-across-a-100",
+{"slug": "g2-subtract-two-numbers-across-a-100",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we subtract and exchange 1 hundred for 10 tens.",
-   "ask": "What do we do when there are not enough tens?",
-   "look_for": {
-    "right": "Exchange 1 hundred for 10 tens.",
-    "mistake": "Takes the smaller tens digit from the bigger one."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 90 − 40?",
-   "look_for": {
-    "right": "1: 50 · 2: 60 · 3: 30 dh · 4: 6",
-    "mistake": "Writes 5 for 90 − 40: forgets it is 5 tens."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "How many faces does a cube have?",
-   "look_for": {
-    "right": "1: 50 · 2: 60 · 3: 30 dh · 4: 6",
-    "mistake": "Says 4 or 5 faces: counts only the faces it sees."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is 13 tens − 5 tens?",
-   "look_for": {
-    "right": "5: 8 tens · 6: 130 · 7: 126",
-    "mistake": "Writes 13 for problem 6: forgets 3 tens is 30, so 130."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is 451 − 325?",
-   "look_for": {
-    "right": "5: 8 tens · 6: 130 · 7: 126",
-    "mistake": "Writes 134: does 5 − 1 in the ones."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Work ones, then tens, then hundreds, and exchange when you need to.",
-   "ask": "What do we exchange when there are not enough tens?",
-   "look_for": {
-    "right": "Exchange 1 hundred for 10 tens.",
-    "mistake": "Takes the smaller tens digit from the bigger one instead of exchanging."
-   }
-  },
-  {
-   "n": 7,
-   "say": "We cannot take 3 tens from 2 tens, so we exchange a hundred.",
-   "ask": "What is 326 − 134?",
-   "look_for": {
-    "right": "Ones: 2 · Tens: 12 − 3 = 9 · Hundreds: 1 · 192",
-    "mistake": "Writes 212: does 3 − 2 in the tens."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Check each column to count the exchanges.",
-   "ask": "How many exchanges does 531 − 252 need?",
-   "look_for": {
-    "right": "537 − 252 = 285 (1 exchange) · 531 − 252 = 279 (2 exchanges)",
-    "mistake": "Says 1 exchange for 531 − 252: misses the ones."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Check each column of Tiny's answer, starting with the ones.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No. 627 − 354 = 273",
-    "mistake": "Says yes: forgets the hundreds went down by 1."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Make 444 with counters, then take away 262.",
-   "ask": "What is 444 − 262?",
-   "look_for": {
-    "right": "14 − 6 = 8 · 3 − 2 = 1 · 182",
-    "mistake": "Writes 222: does 6 − 4 in the tens."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Look at each column to sort the calculations.",
-   "ask": "Which calculation needs both exchanges?",
-   "look_for": {
-    "right": "No: 563 − 213 · A 10: 480 − 112 · A 100: 628 − 377 · Both: 752 − 168",
-    "mistake": "Puts 480 − 112 in no exchange: misses 0 − 2."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Check each column before you subtract.",
-   "ask": "What is 834 − 157?",
-   "look_for": {
-    "right": "677 (2 exchanges)",
-    "mistake": "Writes 723: takes the smaller digit from the bigger."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Hamad has more, so take away 163 to find Ali's stickers.",
-   "ask": "How many stickers does Ali have?",
-   "look_for": {
-    "right": "Ali has 365 stickers",
-    "mistake": "Adds 528 + 163 = 691."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "How many books are left in problem 2?",
-   "look_for": {
-    "right": "1: 273 · 2: 566 books · 3: 546 − 283 = 263 (4 and 2)",
-    "mistake": "Writes 634 for 723 − 157: no exchanges."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "What are the missing digits in problem 3?",
-   "look_for": {
-    "right": "1: 273 · 2: 566 books · 3: 546 − 283 = 263 (4 and 2)",
-    "mistake": "Writes 666 for 723 − 157: forgets to reduce the hundreds."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 418 − 153?",
-   "look_for": {
-    "right": "8 − 3 = 5 · 11 − 5 = 6 · 3 − 1 = 2 · 265",
-    "mistake": "Writes 365: does not reduce the hundreds."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Use the chart: exchange 1 hundred for 10 tens.",
-   "ask": "What is 745 − 372?",
-   "look_for": {
-    "right": "6 hundreds 14 tens · 373",
-    "mistake": "Writes 433: does 7 − 4 in the tens."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Take the ones, then the tens, then the hundreds.",
-   "ask": "What is 836 − 396?",
-   "look_for": {
-    "right": "440",
-    "mistake": "Writes 560: does 9 − 3 in the tens."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Look at each column to sort the calculations.",
-   "ask": "Which calculation needs both exchanges?",
-   "look_for": {
-    "right": "No: 672 − 301 · A 10: 452 − 124 · A 100: 835 − 261 · Both: 532 − 247",
-    "mistake": "Puts 532 − 247 in Exchange a 10: misses the exchange in the tens."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Subtract the morning sales, then the afternoon sales.",
-   "ask": "How many dates are left?",
-   "look_for": {
-    "right": "852 − 167 = 685 · 685 − 245 = 440 dates left",
-    "mistake": "Stops at 685 and forgets the afternoon."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Check the ones and the tens before you subtract.",
-   "ask": "How many exchanges does 621 − 245 need?",
-   "look_for": {
-    "right": "2 exchanges · 376",
-    "mistake": "Says 1 exchange: misses the tens."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Find 315 − 221, then compare it to 100.",
-   "ask": "Is Dana right?",
-   "look_for": {
-    "right": "No. 315 − 221 = 94",
-    "mistake": "Says yes: writes 194 and does not reduce the hundreds."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we subtract and exchange 1 hundred for 10 tens.", "ask": "What do we do when there are not enough tens?", "look_for": {"right": "Exchange 1 hundred for 10 tens.", "mistake": "Takes the smaller tens digit from the bigger one."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 90 − 40?", "look_for": {"right": "1: 50 · 2: 60 · 3: 30 dh · 4: 6", "mistake": "Writes 5 for 90 − 40: forgets it is 5 tens."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many faces does a cube have?", "look_for": {"right": "1: 50 · 2: 60 · 3: 30 dh · 4: 6", "mistake": "Says 4 or 5 faces: counts only the faces it sees."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 13 tens − 5 tens?", "look_for": {"right": "5: 8 tens · 6: 130 · 7: 126", "mistake": "Writes 13 for 6: forgets 3 tens is 30, so 130."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 451 − 325?", "look_for": {"right": "5: 8 tens · 6: 130 · 7: 126", "mistake": "Writes 134: does 5 − 1 in the ones."}},
+  {"n": 6, "say": "Work ones, then tens, then hundreds, and exchange when you need to.", "ask": "What do we exchange when there are not enough tens?", "look_for": {"right": "Exchange 1 hundred for 10 tens.", "mistake": "Takes the smaller tens digit from the bigger one instead of exchanging."}},
+  {"n": 7, "say": "We cannot take 3 tens from 2 tens, so we exchange a hundred.", "ask": "What is 326 − 134?", "look_for": {"right": "Ones: 2 · Tens: 12 − 3 = 9 · Hundreds: 1 · 192", "mistake": "Writes 212: does 3 − 2 in the tens."}},
+  {"n": 8, "say": "Check each column to count the exchanges.", "ask": "How many exchanges does 531 − 252 need?", "look_for": {"right": "537 − 252 = 285 (1 exchange) · 531 − 252 = 279 (2 exchanges)", "mistake": "Says 1 exchange for 531 − 252: misses the ones."}},
+  {"n": 9, "say": "Check each column of Tiny's answer, starting with the ones.", "ask": "Is Tiny right?", "look_for": {"right": "No. 627 − 354 = 273", "mistake": "Says yes: forgets the hundreds went down by 1."}},
+  {"n": 10, "say": "Make 444 with counters, then take away 262.", "ask": "What is 444 − 262?", "look_for": {"right": "14 − 6 = 8 · 3 − 2 = 1 · 182", "mistake": "Writes 222: does 6 − 4 in the tens."}},
+  {"n": 11, "say": "Look at each column to sort the calculations.", "ask": "Which calculation needs both exchanges?", "look_for": {"right": "No: 563 − 213 · A 10: 480 − 112 · A 100: 628 − 377 · Both: 752 − 168", "mistake": "Puts 480 − 112 in no exchange: misses 0 − 2."}},
+  {"n": 12, "say": "Check each column before you subtract.", "ask": "What is 834 − 157?", "look_for": {"right": "677 (2 exchanges)", "mistake": "Writes 723: takes the smaller digit from the bigger."}},
+  {"n": 13, "say": "Hamad has more, so take away 163 to find Ali's stickers.", "ask": "How many stickers does Ali have?", "look_for": {"right": "Ali has 365 stickers", "mistake": "Adds 528 + 163 = 691."}},
+  {"n": 14, "say": "Exchange a hundred when the tens are not enough.", "ask": "What is 514 − 241?", "look_for": {"right": "4 − 1 = 3 · 11 − 4 = 7 · 4 − 2 = 2 · 273", "mistake": "Writes 333: does 4 − 1 in the tens, not exchanging."}},
+  {"n": 15, "say": "This one needs 2 exchanges.", "ask": "How many books are left?", "look_for": {"right": "566 books (2 exchanges)", "mistake": "Writes 634: does no exchanges."}},
+  {"n": 16, "say": "Work back from the answer to find each digit.", "ask": "What are the missing digits?", "look_for": {"right": "546 − 283 = 263 (4 and 2)", "mistake": "Writes 3 for the hundreds: forgets 1 hundred was exchanged."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "What are the missing digits in problem 3?", "look_for": {"right": "1: 273 · 2: 566 books · 3: 546 − 283 = 263 (4 and 2)", "mistake": "Writes 666 for 723 − 157: forgets to reduce the hundreds."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 418 − 153?", "look_for": {"right": "8 − 3 = 5 · 11 − 5 = 6 · 3 − 1 = 2 · 265", "mistake": "Writes 365: does not reduce the hundreds."}},
+  {"n": 19, "say": "Use the chart: exchange 1 hundred for 10 tens.", "ask": "What is 745 − 372?", "look_for": {"right": "6 hundreds 14 tens · 373", "mistake": "Writes 433: does 7 − 4 in the tens."}},
+  {"n": 20, "say": "Take the ones, then the tens, then the hundreds.", "ask": "What is 836 − 396?", "look_for": {"right": "440", "mistake": "Writes 560: does 9 − 3 in the tens."}},
+  {"n": 21, "say": "Look at each column to sort the calculations.", "ask": "Which calculation needs both exchanges?", "look_for": {"right": "No: 672 − 301 · A 10: 452 − 124 · A 100: 835 − 261 · Both: 532 − 247", "mistake": "Puts 532 − 247 in Exchange a 10: misses the exchange in the tens."}},
+  {"n": 22, "say": "Subtract the morning sales, then the afternoon sales.", "ask": "How many dates are left?", "look_for": {"right": "852 − 167 = 685 · 685 − 245 = 440 dates left", "mistake": "Stops at 685 and forgets the afternoon."}},
+  {"n": 23, "say": "Check the ones and the tens before you subtract.", "ask": "How many exchanges does 621 − 245 need?", "look_for": {"right": "2 exchanges · 376", "mistake": "Says 1 exchange: misses the tens."}},
+  {"n": 24, "say": "Find 315 − 221, then compare it to 100.", "ask": "Is Dana right?", "look_for": {"right": "No. 315 − 221 = 94", "mistake": "Says yes: writes 194 and does not reduce the hundreds."}}
+ ]}

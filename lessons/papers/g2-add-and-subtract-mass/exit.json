@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add and subtract mass",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Add_and_subtract_mass-exit-1",
+   "n": 1,
+   "prompt": "A book is 2 kg 300 g. A bag is 1 kg 500 g. Find the total mass.",
+   "kind": "text",
+   "answer_line": "___ kg ___ g",
+   "read_aloud": "Say: \"A book is 2 kg 300 g. A bag is 1 kg 500 g. Find the total mass.\"",
+   "ccss": "3.MD.A.2",
+   "source_lesson": {
+    "title": "Add and subtract mass",
+    "url": "lessons/g2-add-and-subtract-mass/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 kg 800 g",
+   "answer_full": "3 kg 800 g",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> kg <span class=\"box\"></span> g</p>",
+   "teacher": {
+    "introduce": "In this problem we find a total mass.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G2_Add_and_subtract_mass-exit-2",
+   "n": 2,
+   "prompt": "Find the difference between 200 g and 500 g.",
+   "kind": "number",
+   "answer_line": "___ g",
+   "read_aloud": "Say: \"Find the difference between 200 g and 500 g.\"",
+   "ccss": "3.MD.A.2",
+   "source_lesson": {
+    "title": "Add and subtract mass",
+    "url": "lessons/g2-add-and-subtract-mass/",
+    "problem": "Exit 2"
+   },
+   "answer": "300 g",
+   "answer_full": "300 g",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> g</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we find a difference.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

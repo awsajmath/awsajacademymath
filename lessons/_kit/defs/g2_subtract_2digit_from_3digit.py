@@ -62,7 +62,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Complete the column subtraction.", svg=colm("426", "82", "−"), work="", a="6 − 2 = 4 · 12 − 8 = 4 · 3 · 344"),
-        dict(stars=1, prompt="Use the place value chart. Work out 265 − 38.", svg=pvc([(2, 6, 5)], write=True),
+        dict(wide=True, stars=1, prompt="Use the place value chart. Work out 265 − 38.", svg=pvc([(2, 6, 5)], write=True),
              work=eqn("265 − 38 = {B}"), a="5 tens 15 ones · 227"),
         dict(stars=1, prompt="Work out. Use the column method.", work=eqn("538 − 75 = {B}"), a="463", calc=True),
         dict(stars=2, prompt="A rope is 212 cm long. 42 cm is cut off. Find how long the rope is now.",

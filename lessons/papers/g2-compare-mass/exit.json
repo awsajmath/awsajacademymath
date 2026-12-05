@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare mass",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Compare_mass-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "number",
+   "answer_line": "900 g ___ 1 kg",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "K.MD.A.2, 2.NBT.A.4",
+   "source_lesson": {
+    "title": "Compare mass",
+    "url": "lessons/g2-compare-mass/",
+    "problem": "Exit 1"
+   },
+   "answer": "900 g < 1 kg",
+   "answer_full": "900 g < 1 kg",
+   "work": "<p class=\"big\">900 g <span class=\"box sm\"></span> 1 kg</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem the units are different.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Compare_mass-exit-2",
+   "n": 2,
+   "prompt": "Write <, > or =.",
+   "kind": "number",
+   "answer_line": "1 kg 300 g ___ 3 kg 300 g",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "K.MD.A.2, 2.NBT.A.4",
+   "source_lesson": {
+    "title": "Compare mass",
+    "url": "lessons/g2-compare-mass/",
+    "problem": "Exit 2"
+   },
+   "answer": "1 kg 300 g < 3 kg 300 g",
+   "answer_full": "1 kg 300 g < 3 kg 300 g",
+   "work": "<p class=\"big\">1 kg 300 g <span class=\"box sm\"></span> 3 kg 300 g</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem the grams are the same.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Recognize and describe 3D shapes",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Recognise_and_describe_3D_shapes-exit-1",
+   "n": 1,
+   "prompt": "Count the faces, edges and vertices.",
+   "kind": "text",
+   "answer_line": "___ faces\n___ edges\n___ vertices",
+   "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Recognize and describe 3D shapes",
+    "url": "lessons/g2-recognise-and-describe-3d-shapes/",
+    "problem": "Exit 1"
+   },
+   "answer": "6 faces, 12 edges, 8 vertices",
+   "answer_full": "6 faces, 12 edges, 8 vertices",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 174\" width=\"238\" height=\"174\"><polygon points=\"224.0,126.2 224.0,46.2 175.9,80.1 175.9,160.1\" fill=\"#3b71a6\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polygon points=\"14.0,127.9 175.9,160.1 175.9,80.1 14.0,47.9\" fill=\"#589cdf\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polygon points=\"62.1,14.0 224.0,46.2 175.9,80.1 14.0,47.9\" fill=\"#95c1eb\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"62.1\" y1=\"94.0\" x2=\"62.1\" y2=\"14.0\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/><line x1=\"62.1\" y1=\"94.0\" x2=\"14.0\" y2=\"127.9\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/><line x1=\"62.1\" y1=\"94.0\" x2=\"224.0\" y2=\"126.2\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> faces</p><p class=\"frame\"><span class=\"box\"></span> edges</p><p class=\"frame\"><span class=\"box\"></span> vertices</p>",
+   "teacher": {
+    "introduce": "In this problem we describe a rectangular prism.",
+    "ell": "Read the question aloud.",
+    "tier2": "Allow a real box."
+   }
+  },
+  {
+   "id": "G2_Recognise_and_describe_3D_shapes-exit-2",
+   "n": 2,
+   "prompt": "Write the name of the shape.",
+   "kind": "text",
+   "answer_line": "It is a ___ .",
+   "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Recognize and describe 3D shapes",
+    "url": "lessons/g2-recognise-and-describe-3d-shapes/",
+    "problem": "Exit 2"
+   },
+   "answer": "cone",
+   "answer_full": "cone",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 137 156\" width=\"137\" height=\"156\"><path d=\"M14.0,124.5 A54.6,17.5 0 0 1 123.2,124.5\" stroke=\"#7d8790\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\" fill=\"none\"/><path d=\"M68.6,14.0 L14.0,124.5 A54.6,17.5 0 0 0 123.2,124.5 Z\" fill=\"#f28c28\"/><path d=\"M68.6,14.0 L87.7,140.9 A54.6,17.5 0 0 0 123.2,124.5 Z\" fill=\"#ab631c\" opacity=\"0.75\"/><path d=\"M68.6,20.0 L34.7,135.0 L45.7,138.5 Z\" fill=\"#f7b473\"/><path d=\"M68.6,14.0 L14.0,124.5 A54.6,17.5 0 0 0 123.2,124.5 Z\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/></svg>",
+   "work": "<p class=\"frame\">It is a <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we name a cone.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

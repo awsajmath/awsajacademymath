@@ -27,6 +27,7 @@ KINDS = {
     'grandma': 'old_woman',          # a new kind (picture fixes, 4 Dec): marks Grandma's house on the PK4 story map
     'mapschool': 'school', 'mapslide': 'playground_slide',   # the school map icons (Explore mapping, picture fixes Dec)
 }
+KINDS.update({'icecream': 'soft_ice_cream', 'parcel': 'package'})      # G2 picture fixes (find change, measure mass)
 
 _cache = {}
 

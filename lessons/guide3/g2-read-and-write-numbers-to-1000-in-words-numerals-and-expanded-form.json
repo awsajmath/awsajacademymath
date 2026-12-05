@@ -1,275 +1,34 @@
-{
- "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+{"slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we write numbers to 1,000 in numerals, words and expanded form.",
-   "ask": "What is 345 in expanded form?",
-   "look_for": {
-    "right": "300 + 40 + 5",
-    "mistake": "Writes 3 + 4 + 5: writes the digits, not what they are worth."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 56 − 23?",
-   "look_for": {
-    "right": "1: half past 7 · 2: the first shape · 3: 25 dirhams · 4: 33",
-    "mistake": "Writing 79: adding."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "How many dirhams are 10, 10 and 5?",
-   "look_for": {
-    "right": "1: half past 7 · 2: the first shape · 3: 25 dirhams · 4: 33",
-    "mistake": "Writes 3: counts the coins, not the dirhams."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How many tens make 100?",
-   "look_for": {
-    "right": "5: 36 · 6: 10 tens · 7: 342",
-    "mistake": "Writes 100 for problem 6: copies the number, not counting the tens."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What number is 3 hundreds, 4 tens and 2 ones?",
-   "look_for": {
-    "right": "5: 36 · 6: 10 tens · 7: 342",
-    "mistake": "Writes 243 for problem 7: writes the ones first, reading the parts backward."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Read the hundreds first; a 0 means none.",
-   "ask": "What is 345 in expanded form?",
-   "look_for": {
-    "right": "300 + 40 + 5",
-    "mistake": "Writes 3 + 4 + 5: writes the digits, not what they are worth."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Let's count the flats, the rods and the cubes.",
-   "ask": "What is the number in expanded form?",
-   "look_for": {
-    "right": "246 · 200 + 40 + 6",
-    "mistake": "Writes 2 + 4 + 6: writes the digits, not what they are worth."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Say the hundreds first, then the last two digits.",
-   "ask": "How do you write 317 in words?",
-   "look_for": {
-    "right": "three hundred seventeen",
-    "mistake": "Writing three hundred ten seven."
-   }
-  },
-  {
-   "n": 9,
-   "say": "5 hundreds, 0 tens and 8 ones.",
-   "ask": "What is the numeral?",
-   "look_for": {
-    "right": "508 · 500 + 8",
-    "mistake": "Writes 58: leaves out the 0 that holds the tens place."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Find what each digit in 351 is worth.",
-   "ask": "What is 351 in expanded form?",
-   "look_for": {
-    "right": "300 + 50 + 1",
-    "mistake": "Writing 100 or 10 for the last part."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Listen for each place in the number words.",
-   "ask": "What is four hundred twenty-three as a numeral?",
-   "look_for": {
-    "right": "423",
-    "mistake": "Writes 40023: writes 400 and 23 side by side."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Find what each digit in 762 is worth.",
-   "ask": "What is 762 in expanded form?",
-   "look_for": {
-    "right": "700 + 60 + 2",
-    "mistake": "Writes 7 + 6 + 2: writes the digits, not what they are worth."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Put each part in its place: hundreds, tens and ones.",
-   "ask": "What is the numeral for 600 + 5?",
-   "look_for": {
-    "right": "605",
-    "mistake": "Writes 65: leaves out the 0 that holds the tens place."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Listen for the tens word in six hundred fifty.",
-   "ask": "Which numeral is six hundred fifty?",
-   "look_for": {
-    "right": "650",
-    "mistake": "Circles 615: hears fifty as fifteen."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is the numeral in problem 1?",
-   "look_for": {
-    "right": "1: 153 · 2: 406 · 3: 271",
-    "mistake": "Writes 351 for 1: reads the chart from the right."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Let's check your You Do answers.",
-   "ask": "What is the numeral in problem 2?",
-   "look_for": {
-    "right": "1: 153 · 2: 406 · 3: 271",
-    "mistake": "Writes 46 for 2: leaves out the 0 that holds the tens place."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What are 3 hundreds worth?",
-   "look_for": {
-    "right": "325 has 3 hundreds, 2 tens and 5 ones",
-    "mistake": "Writing 3 for 3 hundreds."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Listen for each place in the number words.",
-   "ask": "What is four hundred twenty-three as a numeral?",
-   "look_for": {
-    "right": "423",
-    "mistake": "Writes 40023: writes 400 and 23 side by side."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Find what each digit in 762 is worth.",
-   "ask": "What is 762 in expanded form?",
-   "look_for": {
-    "right": "700 + 60 + 2",
-    "mistake": "Writes 7 + 6 + 2: writes the digits, not what they are worth."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Find what each digit in 482 is worth.",
-   "ask": "What is 482 in expanded form?",
-   "look_for": {
-    "right": "400 + 80 + 2",
-    "mistake": "Writes 4 + 8 + 2: writes the digits, not what they are worth."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Listen for each place in the number words.",
-   "ask": "What is two hundred thirty-nine as a numeral?",
-   "look_for": {
-    "right": "239",
-    "mistake": "Writes 20039: writes 200 and 39 side by side."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Say the hundreds first, then the tens.",
-   "ask": "How do you write 560 in words?",
-   "look_for": {
-    "right": "five hundred sixty",
-    "mistake": "Writes five hundred six: reads the 6 as ones, not tens."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Sort the parts into hundreds, tens and ones.",
-   "ask": "What is the numeral for 40 + 7 + 900?",
-   "look_for": {
-    "right": "947",
-    "mistake": "Writes 479: writes the parts in the order given, not by place."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Find what each digit in 805 is worth.",
-   "ask": "What is 805 in expanded form?",
-   "look_for": {
-    "right": "800 + 5",
-    "mistake": "Writes 800 + 50: thinks the 5 is in the tens place."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Look at each part of 300 + 20 + 5.",
-   "ask": "How many hundreds does 325 have?",
-   "look_for": {
-    "right": "325 has 3 hundreds, 2 tens and 5 ones. 300 + 20 + 5 shows the same number.",
-    "mistake": "Writing 300, 20 and 5 in the boxes."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Think about how many tens three hundred four has.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No. Three hundred four is 304.",
-    "mistake": "Circles Yes: writes 300 and 4 side by side."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Find what each digit in 470 is worth.",
-   "ask": "Which 2 are the same as 470?",
-   "look_for": {
-    "right": "400 + 70 and four hundred seventy",
-    "mistake": "Circles four hundred seven: hears seven, not seventy."
-   }
-  },
-  {
-   "n": 28,
-   "say": "Find what each digit in 359 is worth.",
-   "ask": "What is 359 in expanded form?",
-   "look_for": {
-    "right": "300 + 50 + 9 · three hundred fifty-nine",
-    "mistake": "Writes 3 + 5 + 9: writes the digits, not what they are worth."
-   }
-  },
-  {
-   "n": 29,
-   "say": "Listen for the tens word in six hundred fifty.",
-   "ask": "Which numeral is six hundred fifty?",
-   "look_for": {
-    "right": "650",
-    "mistake": "Circles 615: hears fifty as fifteen."
-   }
-  },
-  {
-   "n": 30,
-   "say": "Put each part in its place: hundreds, tens and ones.",
-   "ask": "What is the numeral for 600 + 5?",
-   "look_for": {
-    "right": "605",
-    "mistake": "Writes 65: leaves out the 0 that holds the tens place."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we write numbers to 1,000 in numerals, words and expanded form.", "ask": "What is 345 in expanded form?", "look_for": {"right": "300 + 40 + 5", "mistake": "Writes 3 + 4 + 5: writes the digits, not what they are worth."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 56 − 23?", "look_for": {"right": "1: half past 7 · 2: the first shape · 3: 25 dirhams · 4: 33", "mistake": "Writing 79: adding."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many dirhams are 10, 10 and 5?", "look_for": {"right": "1: half past 7 · 2: the first shape · 3: 25 dirhams · 4: 33", "mistake": "Writes 3: counts the coins, not the dirhams."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many tens make 100?", "look_for": {"right": "5: 36 · 6: 10 tens · 7: 342", "mistake": "Writes 100 for 6: copies the number, not counting the tens."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What number is 3 hundreds, 4 tens and 2 ones?", "look_for": {"right": "5: 36 · 6: 10 tens · 7: 342", "mistake": "Writes 243 for 7: writes the ones first, reading the parts backward."}},
+  {"n": 6, "say": "Read the hundreds first; a 0 means none.", "ask": "What is 345 in expanded form?", "look_for": {"right": "300 + 40 + 5", "mistake": "Writes 3 + 4 + 5: writes the digits, not what they are worth."}},
+  {"n": 7, "say": "Let's count the flats, the rods and the cubes.", "ask": "What is the number in expanded form?", "look_for": {"right": "246 · 200 + 40 + 6", "mistake": "Writes 2 + 4 + 6: writes the digits, not what they are worth."}},
+  {"n": 8, "say": "Say the hundreds first, then the last two digits.", "ask": "How do you write 317 in words?", "look_for": {"right": "three hundred seventeen", "mistake": "Writing three hundred ten seven."}},
+  {"n": 9, "say": "5 hundreds, 0 tens and 8 ones.", "ask": "What is the numeral?", "look_for": {"right": "508 · 500 + 8", "mistake": "Writes 58: leaves out the 0 that holds the tens place."}},
+  {"n": 10, "say": "Find what each digit in 351 is worth.", "ask": "What is 351 in expanded form?", "look_for": {"right": "300 + 50 + 1", "mistake": "Writing 100 or 10 for the last part."}},
+  {"n": 11, "say": "Listen for each place in the number words.", "ask": "What is four hundred twenty-three as a numeral?", "look_for": {"right": "423", "mistake": "Writes 40023: writes 400 and 23 side by side."}},
+  {"n": 12, "say": "Find what each digit in 762 is worth.", "ask": "What is 762 in expanded form?", "look_for": {"right": "700 + 60 + 2", "mistake": "Writes 7 + 6 + 2: writes the digits, not what they are worth."}},
+  {"n": 13, "say": "Put each part in its place: hundreds, tens and ones.", "ask": "What is the numeral for 600 + 5?", "look_for": {"right": "605", "mistake": "Writes 65: leaves out the 0 that holds the tens place."}},
+  {"n": 14, "say": "Listen for the tens word in six hundred fifty.", "ask": "Which numeral is six hundred fifty?", "look_for": {"right": "650", "mistake": "Circles 615: hears fifty as fifteen."}},
+  {"n": 15, "say": "Start at the first star and go as far as you can.", "ask": "What is the numeral?", "look_for": {"right": "153", "mistake": "Writes 351: reads the chart from the right."}},
+  {"n": 16, "say": "The 0 holds the tens place.", "ask": "What is the numeral?", "look_for": {"right": "406", "mistake": "Writes 46: leaves out the 0 in the tens place."}},
+  {"n": 17, "say": "Read the hundreds, then the tens, then the ones.", "ask": "What is the numeral?", "look_for": {"right": "271", "mistake": "Writes 172: reads the chart from the right."}},
+  {"n": 18, "say": "Let's check your You Do answers.", "ask": "What is the numeral in problem 2?", "look_for": {"right": "1: 153 · 2: 406 · 3: 271", "mistake": "Writes 46 for 2: leaves out the 0 that holds the tens place."}},
+  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is 359 in expanded form?", "look_for": {"right": "1: 3 hundreds = 300. 2 tens = 20. 5 ones = 5. · 2: 300 + 50 + 9 · three hundred fifty-nine", "mistake": "Writes 3 + 5 + 9 for 2: writes the digits, not their values."}},
+  {"n": 20, "say": "Listen for each place in the number words.", "ask": "What is four hundred twenty-three as a numeral?", "look_for": {"right": "423", "mistake": "Writes 40023: writes 400 and 23 side by side."}},
+  {"n": 21, "say": "Find what each digit in 762 is worth.", "ask": "What is 762 in expanded form?", "look_for": {"right": "700 + 60 + 2", "mistake": "Writes 7 + 6 + 2: writes the digits, not what they are worth."}},
+  {"n": 22, "say": "Find what each digit in 482 is worth.", "ask": "What is 482 in expanded form?", "look_for": {"right": "400 + 80 + 2", "mistake": "Writes 4 + 8 + 2: writes the digits, not what they are worth."}},
+  {"n": 23, "say": "Listen for each place in the number words.", "ask": "What is two hundred thirty-nine as a numeral?", "look_for": {"right": "239", "mistake": "Writes 20039: writes 200 and 39 side by side."}},
+  {"n": 24, "say": "Say the hundreds first, then the tens.", "ask": "How do you write 560 in words?", "look_for": {"right": "five hundred sixty", "mistake": "Writes five hundred six: reads the 6 as ones, not tens."}},
+  {"n": 25, "say": "Sort the parts into hundreds, tens and ones.", "ask": "What is the numeral for 40 + 7 + 900?", "look_for": {"right": "947", "mistake": "Writes 479: writes the parts in the order given, not by place."}},
+  {"n": 26, "say": "Find what each digit in 805 is worth.", "ask": "What is 805 in expanded form?", "look_for": {"right": "800 + 5", "mistake": "Writes 800 + 50: thinks the 5 is in the tens place."}},
+  {"n": 27, "say": "Look at each part of 300 + 20 + 5.", "ask": "How many hundreds does 325 have?", "look_for": {"right": "325 has 3 hundreds, 2 tens and 5 ones. 300 + 20 + 5 shows the same number.", "mistake": "Writing 300, 20 and 5 in the boxes."}},
+  {"n": 28, "say": "Think about how many tens three hundred four has.", "ask": "Is Tiny right?", "look_for": {"right": "No. Three hundred four is 304.", "mistake": "Circles Yes: writes 300 and 4 side by side."}},
+  {"n": 29, "say": "Find what each digit in 470 is worth.", "ask": "Which 2 are the same as 470?", "look_for": {"right": "400 + 70 and four hundred seventy", "mistake": "Circles four hundred seven: hears seven, not seventy."}},
+  {"n": 30, "say": "Listen for the tens word in six hundred fifty.", "ask": "Which numeral is six hundred fifty?", "look_for": {"right": "650", "mistake": "Circles 615: hears fifty as fifteen."}},
+  {"n": 31, "say": "Put each part in its place: hundreds, tens and ones.", "ask": "What is the numeral for 600 + 5?", "look_for": {"right": "605", "mistake": "Writes 65: leaves out the 0 that holds the tens place."}}
+ ]}

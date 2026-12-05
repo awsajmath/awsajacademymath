@@ -62,7 +62,7 @@ L = dict(
         dict(stars=1, prompt="Count 1 row. Complete.", svg=share(2, 3, 4), work=fr("68 ÷ 2 = {B}"), a="34"),
         dict(stars=1, prompt="Find 69 ÷ 3. Divide each part.", svg=pwd(69, [60, 9], 3), a="20 + 3 = 23"),
         dict(stars=1, prompt="Partition 86. Then divide each part by 2.", svg=pwd(86, [None, None], 2), a="80 and 6; 40 + 3 = 43"),
-        cq("", "96 ÷ 3 =", "32 (90 ÷ 3 = 30, 6 ÷ 3 = 2)", stars=2),
+        cq("Find 96 ÷ 3.", "96 ÷ 3 =", "32 (90 ÷ 3 = 30, 6 ÷ 3 = 2)", stars=2),
         dict(stars=2, prompt="Circle all the answers that are 11.", work=mc(["22 ÷ 2", "55 ÷ 5", "64 ÷ 4", "88 ÷ 8"]),
              a="a) 22 ÷ 2, b) 55 ÷ 5 and d) 88 ÷ 8 (64 ÷ 4 = 16)"),
         dict(stars=2, prompt="4 teachers share 48 pencils equally. How many pencils does each teacher get?",

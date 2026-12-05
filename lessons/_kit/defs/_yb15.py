@@ -102,7 +102,11 @@ def pvs(h, t, o, kind="c", add=(0, 0, 0), cross=(0, 0, 0), heads=True, r=15):
     n0 = (h, t, o)
     tot = [n0[c] + add[c] for c in range(3)]
     hh = 34 if heads else 0
-    rowsn = [-(-tot[c] // per[c]) if tot[c] else 1 for c in range(3)]
+    # the added pieces start on a new row, so the dashed ring holds only them (audit G2: a ring round a part-row took in
+    # pieces of the start number: 8 of 13 tens ringed for 380 + 50, 4 hundreds for 351 + 300)
+    st = [(-(-n0[c] // per[c]) * per[c] if add[c] else n0[c]) for c in range(3)]
+    slots = [st[c] + add[c] for c in range(3)]
+    rowsn = [-(-slots[c] // per[c]) if slots[c] else 1 for c in range(3)]
     bh = max(rowsn[c] * py[c] - (py[c] - ih[c]) for c in range(3)) + 18
     if kind == "b" and add[1]:
         bh += 4
@@ -112,12 +116,13 @@ def pvs(h, t, o, kind="c", add=(0, 0, 0), cross=(0, 0, 0), heads=True, r=15):
             b += (f'<rect x="{x}" y="3" width="{cw[c]}" height="{hh}" fill="{HEAD[c]}" stroke="{INK}" stroke-width="2"/>'
                   f'<text x="{x+cw[c]/2}" y="{3+hh/2+7}" {F} font-size="{17 if cw[c] > 80 else 15}" font-weight="700" text-anchor="middle">{NAME[c]}</text>')
         b += f'<rect x="{x}" y="{3+hh}" width="{cw[c]}" height="{bh}" fill="white" stroke="{INK}" stroke-width="2"/>'
-        k = min(per[c], tot[c])
+        k = max(min(n0[c], per[c]), min(add[c], per[c])) if add[c] else min(per[c], tot[c])
         x0 = x + (cw[c] - ((k - 1) * px[c] + iw[c])) / 2
         y0 = 3 + hh + 9
         new = []
         for i in range(tot[c]):
-            px_, py_ = x0 + (i % per[c]) * px[c], y0 + (i // per[c]) * py[c]
+            j = i if i < n0[c] else st[c] + i - n0[c]
+            px_, py_ = x0 + (j % per[c]) * px[c], y0 + (j // per[c]) * py[c]
             if kind == "c":
                 b += _counter(px_ + r, py_ + r, r, c)
             else:

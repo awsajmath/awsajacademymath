@@ -1,203 +1,27 @@
-{
- "slug": "g2-add-and-subtract-10s",
+{"slug": "g2-add-and-subtract-10s",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we add and subtract 10s: only the tens digit changes.",
-   "ask": "What is 4 tens plus 2 tens?",
-   "look_for": {
-    "right": "6 tens",
-    "mistake": "Says 6: forgets the answer is 6 tens, not 6 ones."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 8 + 6?",
-   "look_for": {
-    "right": "1: 14 · 2: 26 dirhams · 3: 3:30 (half past 3) · 4: 12",
-    "mistake": "Writing 7 for 4 × 3: adding."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What time is it?",
-   "look_for": {
-    "right": "1: 14 · 2: 26 dirhams · 3: 3:30 (half past 3) · 4: 12",
-    "mistake": "Writing 4:30: reading the next number."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How many tens are in 40?",
-   "look_for": {
-    "right": "5: 4 · 6: 65 · 7: 4",
-    "mistake": "Writes 47 for 45 + 20: adds 2 ones, not 2 tens."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "How many tens does 342 have?",
-   "look_for": {
-    "right": "5: 4 · 6: 65 · 7: 4",
-    "mistake": "Says 3 for 342: reads the hundreds digit, not the tens."
-   }
-  },
-  {
-   "n": 6,
-   "say": "To add or subtract 10s, change only the tens digit.",
-   "ask": "What stays the same when we add 10s?",
-   "look_for": {
-    "right": "The hundreds and the ones stay the same.",
-    "mistake": "Changing the ones digit."
-   }
-  },
-  {
-   "n": 7,
-   "say": "4 tens plus 2 tens is 6 tens.",
-   "ask": "What is 342 + 20?",
-   "look_for": {
-    "right": "362",
-    "mistake": "Writing 344: adding 2 ones."
-   }
-  },
-  {
-   "n": 8,
-   "say": "7 tens minus 3 tens is 4 tens.",
-   "ask": "What is 275 − 30?",
-   "look_for": {
-    "right": "245",
-    "mistake": "Writing 272: taking 3 ones."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Tiny says 153 − 50 = 13, so let's check the tens.",
-   "ask": "What is 153 − 50?",
-   "look_for": {
-    "right": "No · 0 tens · 153 − 50 = 103",
-    "mistake": "Agreeing with 13 and dropping the hundred."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Take away 6 tens, then circle increase or decrease.",
-   "ask": "What is 687 − 60?",
-   "look_for": {
-    "right": "627 · decrease (by 6 tens)",
-    "mistake": "Writing 681: taking 6 ones."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Add 9 tens, then circle increase or decrease.",
-   "ask": "What is 504 + 90?",
-   "look_for": {
-    "right": "594 · increase (by 9 tens)",
-    "mistake": "Writes 1,404: adds 9 hundreds, not 9 tens."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Change only the tens digit each time.",
-   "ask": "What is 742 + 30?",
-   "look_for": {
-    "right": "772 · 722",
-    "mistake": "Writes 1,042 for 742 + 30: adds 3 hundreds, not 3 tens."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is 487 − 50?",
-   "look_for": {
-    "right": "1: 176 · 2: No · 437 (50 is 5 tens, not 5 ones) · 3: 706 · 987",
-    "mistake": "Agrees with Tiny's 482: takes 5 ones, not 5 tens."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "Is Tiny correct that 487 − 50 = 482?",
-   "look_for": {
-    "right": "1: 176 · 2: No · 437 (50 is 5 tens, not 5 ones) · 3: 706 · 987",
-    "mistake": "Taking 5 ones, not 5 tens."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 368 − 50?",
-   "look_for": {
-    "right": "563 · 318",
-    "mistake": "Writing 363: taking 5 ones."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Change only the tens digit.",
-   "ask": "What is 412 − 10?",
-   "look_for": {
-    "right": "452 · 402",
-    "mistake": "Writing 42 and dropping the 0."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Take away 4 tens from the number.",
-   "ask": "What is 463 − 40?",
-   "look_for": {
-    "right": "463 · 463 − 40 = 423",
-    "mistake": "Writes 459: takes away 4 ones, not 4 tens."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Look at the tens digit to find what changed.",
-   "ask": "What is the missing number in 487 − ___ = 417?",
-   "look_for": {
-    "right": "295 · 70",
-    "mistake": "Answering 7 instead of 70."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Count back 3 tens from 282.",
-   "ask": "What is 282 − 30?",
-   "look_for": {
-    "right": "252",
-    "mistake": "Circles 279: counts back 3 ones, not 3 tens."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Add 20 first, then take away 40.",
-   "ask": "How many dirhams does Mona have now?",
-   "look_for": {
-    "right": "277 · 277 − 40 = 237 dirhams",
-    "mistake": "Writes 277 dirhams: stops after the first step."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Take 7 tens away and look at each digit.",
-   "ask": "What is 694 − 70?",
-   "look_for": {
-    "right": "624 · hundreds and ones",
-    "mistake": "Circling tens as the digit that stays the same."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Change only the tens digit each time.",
-   "ask": "What is 742 + 30?",
-   "look_for": {
-    "right": "772 · 722",
-    "mistake": "Writes 1,042 for 742 + 30: adds 3 hundreds, not 3 tens."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we add and subtract 10s: only the tens digit changes.", "ask": "What is 4 tens plus 2 tens?", "look_for": {"right": "6 tens", "mistake": "Says 6: forgets the answer is 6 tens, not 6 ones."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 8 + 6?", "look_for": {"right": "1: 14 · 2: 26 dirhams · 3: 3:30 (half past 3) · 4: 12", "mistake": "Writing 7 for 4 × 3: adding."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What time is it?", "look_for": {"right": "1: 14 · 2: 26 dirhams · 3: 3:30 (half past 3) · 4: 12", "mistake": "Writing 4:30: reading the next number."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many tens are in 40?", "look_for": {"right": "5: 4 · 6: 65 · 7: 4", "mistake": "Writes 47 for 45 + 20: adds 2 ones, not 2 tens."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "How many tens does 342 have?", "look_for": {"right": "5: 4 · 6: 65 · 7: 4", "mistake": "Says 3 for 342: reads the hundreds digit, not the tens."}},
+  {"n": 6, "say": "To add or subtract 10s, change only the tens digit.", "ask": "What stays the same when we add 10s?", "look_for": {"right": "The hundreds and the ones stay the same.", "mistake": "Changing the ones digit."}},
+  {"n": 7, "say": "4 tens plus 2 tens is 6 tens.", "ask": "What is 342 + 20?", "look_for": {"right": "362", "mistake": "Writing 344: adding 2 ones."}},
+  {"n": 8, "say": "7 tens minus 3 tens is 4 tens.", "ask": "What is 275 − 30?", "look_for": {"right": "245", "mistake": "Writing 272: taking 3 ones."}},
+  {"n": 9, "say": "Tiny says 153 − 50 = 13, so let's check the tens.", "ask": "What is 153 − 50?", "look_for": {"right": "No · 0 tens · 153 − 50 = 103", "mistake": "Agreeing with 13 and dropping the hundred."}},
+  {"n": 10, "say": "Take away 6 tens, then circle increase or decrease.", "ask": "What is 687 − 60?", "look_for": {"right": "627 · decrease (by 6 tens)", "mistake": "Writing 681: taking 6 ones."}},
+  {"n": 11, "say": "Add 9 tens, then circle increase or decrease.", "ask": "What is 504 + 90?", "look_for": {"right": "594 · increase (by 9 tens)", "mistake": "Writes 1,404: adds 9 hundreds, not 9 tens."}},
+  {"n": 12, "say": "Change only the tens digit each time.", "ask": "What is 742 + 30?", "look_for": {"right": "772 · 722", "mistake": "Writes 1,042 for 742 + 30: adds 3 hundreds, not 3 tens."}},
+  {"n": 13, "say": "Use base 10 and add 3 tens to 146.", "ask": "What is 146 + 30?", "look_for": {"right": "176", "mistake": "Writes 149: adds 3 ones, not 3 tens."}},
+  {"n": 14, "say": "Check Tiny's answer with base 10.", "ask": "What is 487 − 50?", "look_for": {"right": "No · 437 (50 is 5 tens, not 5 ones)", "mistake": "Agrees with Tiny's 482: takes 5 ones, not 5 tens."}},
+  {"n": 15, "say": "Look at the tens digit in each one.", "ask": "What is 736 − 30?", "look_for": {"right": "706 · 987", "mistake": "Writes 433 for 736 − 30: takes 3 hundreds, not 3 tens."}},
+  {"n": 16, "say": "Let's check your You Do answers.", "ask": "Is Tiny correct that 487 − 50 = 482?", "look_for": {"right": "1: 176 · 2: No · 437 (50 is 5 tens, not 5 ones) · 3: 706 · 987", "mistake": "Taking 5 ones, not 5 tens."}},
+  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "What is 368 − 50?", "look_for": {"right": "563 · 318", "mistake": "Writing 363: taking 5 ones."}},
+  {"n": 18, "say": "Change only the tens digit.", "ask": "What is 412 − 10?", "look_for": {"right": "452 · 402", "mistake": "Writing 42 and dropping the 0."}},
+  {"n": 19, "say": "Take away 4 tens from the number.", "ask": "What is 463 − 40?", "look_for": {"right": "463 · 463 − 40 = 423", "mistake": "Writes 459: takes away 4 ones, not 4 tens."}},
+  {"n": 20, "say": "Look at the tens digit to find what changed.", "ask": "What is the missing number in 487 − ___ = 417?", "look_for": {"right": "295 · 70", "mistake": "Answering 7 instead of 70."}},
+  {"n": 21, "say": "Count back 3 tens from 282.", "ask": "What is 282 − 30?", "look_for": {"right": "252", "mistake": "Circles 279: counts back 3 ones, not 3 tens."}},
+  {"n": 22, "say": "Add 20 first, then take away 40.", "ask": "How many dirhams does Mona have now?", "look_for": {"right": "277 · 277 − 40 = 237 dirhams", "mistake": "Writes 277 dirhams: stops after the first step."}},
+  {"n": 23, "say": "Take 7 tens away and look at each digit.", "ask": "What is 694 − 70?", "look_for": {"right": "624 · hundreds and ones", "mistake": "Circling tens as the digit that stays the same."}},
+  {"n": 24, "say": "Change only the tens digit each time.", "ask": "What is 742 + 30?", "look_for": {"right": "772 · 722", "mistake": "Writes 1,042 for 742 + 30: adds 3 hundreds, not 3 tens."}}
+ ]}

@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Convert riyals and dirhams",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Convert_pounds_and_pence-exit-1",
+   "n": 1,
+   "prompt": "Convert QR 2 and 24 dh to dirhams.",
+   "kind": "number",
+   "answer_line": "QR 2 and 24 dh = ___ dh",
+   "read_aloud": "Say: \"Convert QR 2 and 24 dh to dirhams.\"",
+   "ccss": "2.MD.C.8",
+   "source_lesson": {
+    "title": "Convert riyals and dirhams",
+    "url": "lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
+    "problem": "Exit 1"
+   },
+   "answer": "224 dh",
+   "answer_full": "224 dh",
+   "work": "<p class=\"frame\">QR&nbsp;2&nbsp;and&nbsp;24&nbsp;dh = <span class=\"box\"></span> dh</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we convert to dirhams.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Convert_pounds_and_pence-exit-2",
+   "n": 2,
+   "prompt": "Convert 645 dh to riyals and dirhams.",
+   "kind": "text",
+   "answer_line": "645 dh = QR ___ and ___ dh",
+   "read_aloud": "Say: \"Convert 645 dh to riyals and dirhams.\"",
+   "ccss": "2.MD.C.8",
+   "source_lesson": {
+    "title": "Convert riyals and dirhams",
+    "url": "lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
+    "problem": "Exit 2"
+   },
+   "answer": "QR 6 and 45 dh",
+   "answer_full": "QR 6 and 45 dh",
+   "work": "<p class=\"frame\">645&nbsp;dh = QR <span class=\"box\"></span> and <span class=\"box\"></span> dh</p>",
+   "teacher": {
+    "introduce": "In this problem we convert to riyals and dirhams.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

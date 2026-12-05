@@ -1,203 +1,27 @@
-{
- "slug": "g2-recognise-and-describe-3d-shapes",
+{"slug": "g2-recognise-and-describe-3d-shapes",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we name 3D shapes and count faces, edges and vertices.",
-   "ask": "How many faces does a cube have?",
-   "look_for": {
-    "right": "6 faces",
-    "mistake": "Counting only the faces we can see."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 45 + 38?",
-   "look_for": {
-    "right": "1: 20 · 2: 16 · 3: 6 · 4: 83",
-    "mistake": "Writing 73: forgetting the exchange."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "How many sides does a hexagon have?",
-   "look_for": {
-    "right": "1: 20 · 2: 16 · 3: 6 · 4: 83",
-    "mistake": "Writes 5 for box 3: misses a side while counting round."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "Which shape is 3D?",
-   "look_for": {
-    "right": "A: b) B (the cube) · B: square · C: 4",
-    "mistake": "Circles the square for A: thinks a flat square is solid."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "How many sides does a rectangle have?",
-   "look_for": {
-    "right": "A: b) B (the cube) · B: square · C: 4",
-    "mistake": "Writes 2 for C: counts only the 2 long sides."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Touch each face, run along each edge, and tap each vertex.",
-   "ask": "What is an edge?",
-   "look_for": {
-    "right": "Where 2 faces meet.",
-    "mistake": "Counting only the faces we can see."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Count the hidden faces at the back too.",
-   "ask": "How many faces, edges and vertices does a cube have?",
-   "look_for": {
-    "right": "6 faces, 12 edges, 8 vertices",
-    "mistake": "Says 3 faces: counts only the faces we can see."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Count the hidden faces at the back too.",
-   "ask": "How many faces does the prism have?",
-   "look_for": {
-    "right": "6",
-    "mistake": "Writes 3: counts only the faces we can see."
-   }
-  },
-  {
-   "n": 9,
-   "say": "A 3D shape is solid, not flat.",
-   "ask": "What is shape A?",
-   "look_for": {
-    "right": "A cube, B sphere, C cylinder",
-    "mistake": "Writing square for A."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Count the base as a face too.",
-   "ask": "How many faces does the pyramid have?",
-   "look_for": {
-    "right": "5 faces, 8 edges, 5 vertices",
-    "mistake": "Forgetting the base."
-   }
-  },
-  {
-   "n": 11,
-   "say": "A curved surface can roll.",
-   "ask": "Which shapes have a curved surface?",
-   "look_for": {
-    "right": "B, C and E",
-    "mistake": "Missing the cone."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Count the edges of the cube, the hidden ones too.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "False. A cube has 12 edges.",
-    "mistake": "Circles True: counts only the 9 edges we can see."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is the shape in problem 1?",
-   "look_for": {
-    "right": "1: sphere · 2: 5 faces, 9 edges, 6 vertices · 3: False. 3D. Squares.",
-    "mistake": "Writes circle for 1: gives the flat shape, not the solid."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "Is a cube a square?",
-   "look_for": {
-    "right": "1: sphere · 2: 5 faces, 9 edges, 6 vertices · 3: False. 3D. Squares.",
-    "mistake": "Circles True: mixes up the cube with its square faces."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "How many faces, edges and vertices are there?",
-   "look_for": {
-    "right": "6 faces, 12 edges, 8 vertices",
-    "mistake": "Writes 3 faces: counts only the faces we can see."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Count the edges of the cube, the hidden ones too.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "False. A cube has 12 edges.",
-    "mistake": "Circles True: counts only the 9 edges we can see."
-   }
-  },
-  {
-   "n": 17,
-   "say": "A cylinder has a flat face at each end.",
-   "ask": "How many flat faces does a cylinder have?",
-   "look_for": {
-    "right": "2",
-    "mistake": "Writes 3: counts the curved surface as a face."
-   }
-  },
-  {
-   "n": 18,
-   "say": "A cylinder has 2 circle faces and a curved surface.",
-   "ask": "Which shape is the cylinder?",
-   "look_for": {
-    "right": "b) B",
-    "mistake": "Circles the cone: sees a circle face but misses the second one."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Count each shape, the hidden parts too.",
-   "ask": "How many faces does the pyramid have?",
-   "look_for": {
-    "right": "Rectangular prism 6, 12, 8. Pyramid 5, 8, 5.",
-    "mistake": "Writes 4 faces for the pyramid: forgets the base."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Shapes with only flat faces cannot roll.",
-   "ask": "Which shapes have only flat faces?",
-   "look_for": {
-    "right": "A, C and E",
-    "mistake": "Circles the cone: sees its flat circle face and misses the curved surface."
-   }
-  },
-  {
-   "n": 21,
-   "say": "6 square faces, 12 edges and 8 vertices.",
-   "ask": "What shape am I?",
-   "look_for": {
-    "right": "a) cube",
-    "mistake": "Circles pyramid: does not count the faces; a pyramid has 5."
-   }
-  },
-  {
-   "n": 22,
-   "say": "It has 1 circle face and comes to a point.",
-   "ask": "What is the shape?",
-   "look_for": {
-    "right": "cone",
-    "mistake": "Writes triangle: names the side view, not the solid."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we name 3D shapes and count faces, edges and vertices.", "ask": "How many faces does a cube have?", "look_for": {"right": "6 faces", "mistake": "Counting only the faces we can see."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 45 + 38?", "look_for": {"right": "1: 20 · 2: 16 · 3: 6 · 4: 83", "mistake": "Writing 73: forgetting the exchange."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many sides does a hexagon have?", "look_for": {"right": "1: 20 · 2: 16 · 3: 6 · 4: 83", "mistake": "Writes 5 for box 3: misses a side while counting round."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "Which shape is 3D?", "look_for": {"right": "5: b) B (the cube) · 6: square · 7: 4", "mistake": "Circles the square for 5: thinks a flat square is solid."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "How many sides does a rectangle have?", "look_for": {"right": "5: b) B (the cube) · 6: square · 7: 4", "mistake": "Writes 2 for 7: counts only the 2 long sides."}},
+  {"n": 6, "say": "Touch each face, run along each edge, and tap each vertex.", "ask": "What is an edge?", "look_for": {"right": "Where 2 faces meet.", "mistake": "Counting only the faces we can see."}},
+  {"n": 7, "say": "Count the hidden faces at the back too.", "ask": "How many faces, edges and vertices does a cube have?", "look_for": {"right": "6 faces, 12 edges, 8 vertices", "mistake": "Says 3 faces: counts only the faces we can see."}},
+  {"n": 8, "say": "Count the hidden faces at the back too.", "ask": "How many faces does the prism have?", "look_for": {"right": "6", "mistake": "Writes 3: counts only the faces we can see."}},
+  {"n": 9, "say": "A 3D shape is solid, not flat.", "ask": "What is shape A?", "look_for": {"right": "A cube, B sphere, C cylinder", "mistake": "Writing square for A."}},
+  {"n": 10, "say": "Count the base as a face too.", "ask": "How many faces does the pyramid have?", "look_for": {"right": "5 faces, 8 edges, 5 vertices", "mistake": "Forgetting the base."}},
+  {"n": 11, "say": "A curved surface can roll.", "ask": "Which shapes have a curved surface?", "look_for": {"right": "B, C and E", "mistake": "Missing the cone."}},
+  {"n": 12, "say": "Count the edges of the cube, the hidden ones too.", "ask": "Is Tiny right?", "look_for": {"right": "False. A cube has 12 edges.", "mistake": "Circles True: counts only the 9 edges we can see."}},
+  {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "What is the shape?", "look_for": {"right": "sphere", "mistake": "Writes circle: gives the flat shape, not the solid."}},
+  {"n": 14, "say": "Count the faces, the edges and the vertices.", "ask": "How many faces, edges and vertices are there?", "look_for": {"right": "5 faces, 9 edges, 6 vertices", "mistake": "Writes 3 faces: counts only the faces we can see."}},
+  {"n": 15, "say": "A cube is a 3D shape with square faces.", "ask": "Is Tiny right that a cube is a square?", "look_for": {"right": "False. 3D. Squares.", "mistake": "Circles True: mixes up the cube with its square faces."}},
+  {"n": 16, "say": "Let's check your You Do answers.", "ask": "Is a cube a square?", "look_for": {"right": "1: sphere · 2: 5 faces, 9 edges, 6 vertices · 3: False. 3D. Squares.", "mistake": "Circles True: mixes up the cube with its square faces."}},
+  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "How many faces, edges and vertices are there?", "look_for": {"right": "6 faces, 12 edges, 8 vertices", "mistake": "Writes 3 faces: counts only the faces we can see."}},
+  {"n": 18, "say": "Count the edges of the cube, the hidden ones too.", "ask": "Is Tiny right?", "look_for": {"right": "False. A cube has 12 edges.", "mistake": "Circles True: counts only the 9 edges we can see."}},
+  {"n": 19, "say": "A cylinder has a flat face at each end.", "ask": "How many flat faces does a cylinder have?", "look_for": {"right": "2", "mistake": "Writes 3: counts the curved surface as a face."}},
+  {"n": 20, "say": "A cylinder has 2 circle faces and a curved surface.", "ask": "Which shape is the cylinder?", "look_for": {"right": "b) B", "mistake": "Circles the cone: sees a circle face but misses the second one."}},
+  {"n": 21, "say": "Count each shape, the hidden parts too.", "ask": "How many faces does the pyramid have?", "look_for": {"right": "Rectangular prism 6, 12, 8. Pyramid 5, 8, 5.", "mistake": "Writes 4 faces for the pyramid: forgets the base."}},
+  {"n": 22, "say": "Shapes with only flat faces cannot roll.", "ask": "Which shapes have only flat faces?", "look_for": {"right": "A, C and E", "mistake": "Circles the cone: sees its flat circle face and misses the curved surface."}},
+  {"n": 23, "say": "6 square faces, 12 edges and 8 vertices.", "ask": "What shape am I?", "look_for": {"right": "a) cube", "mistake": "Circles pyramid: does not count the faces; a pyramid has 5."}},
+  {"n": 24, "say": "It has 1 circle face and comes to a point.", "ask": "What is the shape?", "look_for": {"right": "cone", "mistake": "Writes triangle: names the side view, not the solid."}}
+ ]}

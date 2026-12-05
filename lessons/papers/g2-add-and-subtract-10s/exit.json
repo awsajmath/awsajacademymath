@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add and subtract 10s",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Add_and_subtract_10s-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "523 + 40 = ___\n368 − 50 = ___",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "2.NBT.B.5, 2.NBT.B.8",
+   "source_lesson": {
+    "title": "Add and subtract 10s",
+    "url": "lessons/g2-add-and-subtract-10s/",
+    "problem": "Exit 1"
+   },
+   "answer": "563 · 318",
+   "answer_full": "563 · 318",
+   "work": "<p class=\"frame\">523 + 40 = <span class=\"box\"></span></p><p class=\"frame\">368 − 50 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we add 40 and subtract 50.",
+    "ell": "Read both aloud. Frame: “___ tens plus ___ tens.”",
+    "tier2": "Allow base 10 or the place value chart."
+   }
+  },
+  {
+   "id": "G2_Add_and_subtract_10s-exit-2",
+   "n": 2,
+   "prompt": "1. Complete. 2. Circle the digits that stay the same.",
+   "kind": "text",
+   "answer_line": "694 − 70 = ___\nhundreds and ones tens",
+   "read_aloud": "Say: \"1. Complete. 2. Circle the digits that stay the same.\"",
+   "ccss": "2.NBT.B.5, 2.NBT.B.8",
+   "source_lesson": {
+    "title": "Add and subtract 10s",
+    "url": "lessons/g2-add-and-subtract-10s/",
+    "problem": "Exit 2"
+   },
+   "answer": "624 · hundreds and ones",
+   "answer_full": "624 · hundreds and ones",
+   "work": "<p class=\"frame\">694 − 70 = <span class=\"box\"></span></p><p class=\"choices\"><span class=\"ch\">hundreds and ones</span><span class=\"ch\">tens</span></p>",
+   "teacher": {
+    "introduce": "In this problem we subtract 70 and say what stays the same.",
+    "ell": "Point to each place and say its name.",
+    "tier2": "Allow base 10."
+   }
+  }
+ ]
+}

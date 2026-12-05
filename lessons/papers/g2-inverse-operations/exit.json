@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Inverse operations",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Inverse_operations-exit-1",
+   "n": 1,
+   "prompt": "Write 2 subtractions for the bar.",
+   "kind": "text",
+   "answer_line": "___ − ___ = ___\n___ − ___ = ___",
+   "read_aloud": "Say: \"Write 2 subtractions for the bar.\" Point to the picture.",
+   "ccss": "2.NBT.B.7, 3.NBT.A.2",
+   "source_lesson": {
+    "title": "Inverse operations",
+    "url": "lessons/g2-inverse-operations/",
+    "problem": "Exit 1"
+   },
+   "answer": "45 − 32 = 13 · 45 − 13 = 32",
+   "answer_full": "45 − 32 = 13 · 45 − 13 = 32",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 100\" width=\"308\" height=\"100\"><rect x=\"4.0\" y=\"4\" width=\"300.0\" height=\"46\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"154.0\" y=\"35.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">45</text><rect x=\"4.0\" y=\"50\" width=\"213.3\" height=\"46\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"110.7\" y=\"81.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">32</text><rect x=\"217.3\" y=\"50\" width=\"86.7\" height=\"46\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"260.7\" y=\"81.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">13</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> − <span class=\"box\"></span> = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> − <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write a fact family.",
+    "ell": "Frame: “45 is the whole.”",
+    "tier2": "Allow a part-whole mat and counters."
+   }
+  },
+  {
+   "id": "G2_Inverse_operations-exit-2",
+   "n": 2,
+   "prompt": "Lee says 50 − 28 = 22. Write an addition to check.",
+   "kind": "text",
+   "answer_line": "___ + ___ = ___\nIs Lee correct? Yes / No",
+   "read_aloud": "Say: \"Lee says 50 − 28 = 22. Write an addition to check.\"",
+   "ccss": "2.NBT.B.7, 3.NBT.A.2",
+   "source_lesson": {
+    "title": "Inverse operations",
+    "url": "lessons/g2-inverse-operations/",
+    "problem": "Exit 2"
+   },
+   "answer": "22 + 28 = 50. Yes",
+   "answer_full": "22 + 28 = 50. Yes",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> + <span class=\"box\"></span> = <span class=\"box\"></span></p><p class=\"frame\">Is Lee correct? <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">Yes</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check Lee's subtraction.",
+    "ell": "Frame: “22 + 28 = ___, so Lee is ___.”",
+    "tier2": "Give the forced choice: “22 + 28 or 50 − 28 again?”"
+   }
+  }
+ ]
+}

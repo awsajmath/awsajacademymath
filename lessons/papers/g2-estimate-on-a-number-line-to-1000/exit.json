@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Estimate on a number line to 1,000",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Estimate_on_a_number_line_to_1000-exit-1",
+   "n": 1,
+   "prompt": "Is 934 closer to 900 or 1,000?",
+   "kind": "text",
+   "answer_line": "934 is closer to 900 / 1,000",
+   "read_aloud": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture.",
+   "ccss": "2.MD.B.6, 2.NBT.A.1",
+   "source_lesson": {
+    "title": "Estimate on a number line to 1,000",
+    "url": "lessons/g2-estimate-on-a-number-line-to-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "900 (halfway is 950; 934 is less than halfway)",
+   "answer_full": "900 (halfway is 950; 934 is less than halfway)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 142\" width=\"400\" height=\"142\"><line x1=\"32.56\" y1=\"88\" x2=\"367.44\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"48.6\" y1=\"75\" x2=\"48.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"78.8\" y1=\"75\" x2=\"78.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"109.1\" y1=\"75\" x2=\"109.1\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"139.4\" y1=\"75\" x2=\"139.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"169.7\" y1=\"75\" x2=\"169.7\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"200.0\" y1=\"75\" x2=\"200.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"230.3\" y1=\"75\" x2=\"230.3\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"260.6\" y1=\"75\" x2=\"260.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"290.9\" y1=\"75\" x2=\"290.9\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"321.2\" y1=\"75\" x2=\"321.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"351.4\" y1=\"75\" x2=\"351.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"200.0\" y1=\"71\" x2=\"200.0\" y2=\"105\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><text x=\"48.6\" y=\"129.1\" font-family=\"Andika, sans-serif\" font-size=\"22\" fill=\"#222\" text-anchor=\"middle\">900</text><text x=\"200.0\" y=\"129.1\" font-family=\"Andika, sans-serif\" font-size=\"22\" fill=\"#222\" text-anchor=\"middle\">950</text><text x=\"351.4\" y=\"129.1\" font-family=\"Andika, sans-serif\" font-size=\"22\" fill=\"#222\" text-anchor=\"middle\">1,000</text><rect x=\"120.5\" y=\"4\" width=\"62\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><text x=\"151.5\" y=\"31\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"22\" text-anchor=\"middle\">934</text><line x1=\"151.5\" y1=\"44\" x2=\"151.5\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"143.5,66 159.5,66 151.5,80\" fill=\"#e07b00\"/></svg>",
+   "work": "<p class=\"frame\">934 is closer to <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">900</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">1,000</span></p>",
+   "teacher": {
+    "introduce": "In this problem we say if 934 is closer to 900 or 1,000.",
+    "say": "“Read it yourself. Find halfway first.”",
+    "ell": "Frame: “934 is closer to ___.”",
+    "tier2": "Forced choice with 950 marked.",
+    "if_stuck": "Reteach the prerequisite: halfway. Half of 10 is 5, half of 100 is 50. Fold a paper strip in half."
+   }
+  },
+  {
+   "id": "G2_Estimate_on_a_number_line_to_1000-exit-2",
+   "n": 2,
+   "prompt": "Estimate where 250 belongs. Draw an arrow.",
+   "kind": "text",
+   "answer_line": "250 is more / less than halfway.",
+   "read_aloud": "Say: \"Estimate where 250 belongs. Draw an arrow.\" Point to the picture.",
+   "ccss": "2.MD.B.6, 2.NBT.A.1",
+   "source_lesson": {
+    "title": "Estimate on a number line to 1,000",
+    "url": "lessons/g2-estimate-on-a-number-line-to-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "Less than halfway: halfway between 0 and 500 (a quarter of the way). It is an estimate because 250 is between the marks.",
+   "answer_full": "Less than halfway: halfway between 0 and 500 (a quarter of the way). It is an estimate because 250 is between the marks.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 106\" width=\"400\" height=\"106\"><line x1=\"32.56\" y1=\"48\" x2=\"367.44\" y2=\"48\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"48.6\" y1=\"35\" x2=\"48.6\" y2=\"61\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"200.0\" y1=\"35\" x2=\"200.0\" y2=\"61\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"351.4\" y1=\"35\" x2=\"351.4\" y2=\"61\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"200.0\" y1=\"31\" x2=\"200.0\" y2=\"65\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><text x=\"48.6\" y=\"93\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"200.0\" y=\"93\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">500</text><text x=\"351.4\" y=\"93\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">1,000</text></svg>",
+   "work": "<p class=\"frame\">250 is <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">more</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">less</span> than halfway.</p>",
+   "teacher": {
+    "introduce": "In this problem we estimate where 250 goes on a line from 0 to 1,000.",
+    "say": "“Read it yourself. Is it closer to the start or the end?”",
+    "ell": "Frame: “250 is less than halfway.”",
+    "tier2": "Allow halving the left half first.",
+    "if_stuck": "Reteach the prerequisite: closer to. Walk a floor line: count the steps to each end."
+   }
+  }
+ ]
+}

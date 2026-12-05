@@ -312,7 +312,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='tap', card='word', prompt='Point to the right time.', choices=['4:30 p.m.', '4:35 p.m.', '4:40 p.m.'], answer='4:35 p.m.', correct_when='Points to or taps 4:35 p.m.: 4:35 p.m.', tool={'k': 'clock', 'time': '4:10', 'to': '4:35'}),
-        dict(mode='tap', card='word', prompt='Point to the right time.', choices=['8:07 p.m.', '8:08 p.m.', '8:09 p.m.'], answer='8:08 p.m.', correct_when='Points to or taps 8:08 p.m.: 8:08 p.m.', tool={'k': 'clock', 'time': '6:45', 'to': '8:08'}),
+        dict(mode='tap', card='word', prompt='Point to the right time.', choices=['8:03 p.m.', '8:08 p.m.', '8:13 p.m.'], answer='8:08 p.m.', correct_when='Points to or taps 8:08 p.m.: 8:08 p.m.', tool={'k': 'clock', 'time': '6:45', 'to': '8:08'}),
         dict(mode='tap', card='word', prompt='Point to the right time.', choices=['7:10 p.m.', '7:15 p.m.', '7:20 p.m.'], answer='7:15 p.m.', correct_when='Points to or taps 7:15 p.m.: 7:15 p.m.', tool={'k': 'clock', 'time': '7:15', 'to': '8:45'}),
     ],
     "wedo": [

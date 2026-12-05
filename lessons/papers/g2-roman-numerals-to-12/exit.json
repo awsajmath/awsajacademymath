@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Roman numerals to 12",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Roman_numerals_to_12-exit-1",
+   "n": 1,
+   "prompt": "Write the numbers.",
+   "kind": "text",
+   "answer_line": "IX = ___\nXI = ___",
+   "read_aloud": "Say: \"Write the numbers.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Roman numerals to 12",
+    "url": "lessons/g2-roman-numerals-to-12/",
+    "problem": "Exit 1"
+   },
+   "answer": "9 · 11",
+   "answer_full": "9 · 11",
+   "work": "<p class=\"frame\">IX = <span class=\"box\"></span></p><p class=\"frame\">XI = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we read IX and XI.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow the clock face."
+   }
+  },
+  {
+   "id": "G2_Roman_numerals_to_12-exit-2",
+   "n": 2,
+   "prompt": "Write in Roman numerals.",
+   "kind": "text",
+   "answer_line": "4 = ___\n6 = ___",
+   "read_aloud": "Say: \"Write in Roman numerals.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Roman numerals to 12",
+    "url": "lessons/g2-roman-numerals-to-12/",
+    "problem": "Exit 2"
+   },
+   "answer": "IV · VI",
+   "answer_full": "IV · VI",
+   "work": "<p class=\"frame\">4 = <span class=\"box\"></span></p><p class=\"frame\">6 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write 4 and 6.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow the clock face."
+   }
+  }
+ ]
+}

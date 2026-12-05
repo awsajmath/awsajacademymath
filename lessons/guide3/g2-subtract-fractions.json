@@ -1,212 +1,28 @@
-{
- "slug": "g2-subtract-fractions",
+{"slug": "g2-subtract-fractions",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we subtract fractions with the same denominator.",
-   "ask": "What is 5/7 − 3/7?",
-   "look_for": {
-    "right": "2/7",
-    "mistake": "Writes 2/0: subtracts the denominators too."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 3 hundreds, 2 tens and 0 ones?",
-   "look_for": {
-    "right": "1: 30 · 2: 320 · 3: 75 dirhams · 4: 60",
-    "mistake": "Writes 32 for box 2: leaves out the 0 ones."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "How many minutes are in 1 hour?",
-   "look_for": {
-    "right": "1: 30 · 2: 320 · 3: 75 dirhams · 4: 60",
-    "mistake": "Writes 100 for box 4: thinks an hour has 100 minutes."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is 3/7 + 2/7?",
-   "look_for": {
-    "right": "5: 5/7 · 6: 6 · 7: 4/6",
-    "mistake": "Writing 5/14: adding the denominators."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What fraction is shaded if 4 of 6 parts are?",
-   "look_for": {
-    "right": "5: 5/7 · 6: 6 · 7: 4/6",
-    "mistake": "Writes 6/4 for problem 7: puts the whole on top."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Subtract the numerators; the denominator stays the same.",
-   "ask": "What happens to the denominator?",
-   "look_for": {
-    "right": "It stays the same.",
-    "mistake": "Subtracting the denominators too."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Take away the numerators only.",
-   "ask": "What is 5/7 − 3/7?",
-   "look_for": {
-    "right": "2/7",
-    "mistake": "Writes 2/0: subtracts the denominators too."
-   }
-  },
-  {
-   "n": 8,
-   "say": "9 tenths take away 3 tenths.",
-   "ask": "How much more did Amir do?",
-   "look_for": {
-    "right": "6/10",
-    "mistake": "Writes 12/10: adds instead of finding the difference."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Take away the numerators only.",
-   "ask": "What is 8/9 − 5/9?",
-   "look_for": {
-    "right": "3/9",
-    "mistake": "Writes 3/0: subtracts the denominators too."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Compare the two bars and find the gap.",
-   "ask": "How much more did Kim read?",
-   "look_for": {
-    "right": "3/6",
-    "mistake": "Writes 7/6: adds instead of finding the difference."
-   }
-  },
-  {
-   "n": 11,
-   "say": "The whole take away the part gives the other part.",
-   "ask": "What is the missing part?",
-   "look_for": {
-    "right": "5/11",
-    "mistake": "Writes 9/11: adds the whole and the part."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Add the parts back to find the whole.",
-   "ask": "What is the missing numerator?",
-   "look_for": {
-    "right": "9",
-    "mistake": "Writes 1: does 5 − 4, not adding the parts back."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is the answer in problem 1?",
-   "look_for": {
-    "right": "1: 2/5 · 2: 1/5 · 3: 3",
-    "mistake": "Writes 4/5 for 1: adds instead of taking away."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "What is the missing numerator in problem 3?",
-   "look_for": {
-    "right": "1: 2/5 · 2: 1/5 · 3: 3",
-    "mistake": "Writes 5 for 3: works out 8 − 3 and misses the + 2/9."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 6/8 − 2/8?",
-   "look_for": {
-    "right": "4/8",
-    "mistake": "Writes 4/0: subtracts the denominators too."
-   }
-  },
-  {
-   "n": 16,
-   "say": "The whole take away the part gives the other part.",
-   "ask": "What is the missing part?",
-   "look_for": {
-    "right": "5/11",
-    "mistake": "Writes 9/11: adds the whole and the part."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Take away the numerators only.",
-   "ask": "What is 6/8 − 1/8?",
-   "look_for": {
-    "right": "5/8",
-    "mistake": "Writes 5/0: subtracts the denominators too."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Find the gap between the two bars.",
-   "ask": "What is the difference?",
-   "look_for": {
-    "right": "4/7",
-    "mistake": "Writes 8/7: adds the bars instead of finding the gap."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Take away the numerators only.",
-   "ask": "What is 8/11 − 3/11?",
-   "look_for": {
-    "right": "5/11",
-    "mistake": "Writes 5/0: subtracts the denominators too."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Jack eats some of the bar, so find what is left.",
-   "ask": "What fraction is left?",
-   "look_for": {
-    "right": "3/8",
-    "mistake": "Writes 11/8: adds instead of taking away."
-   }
-  },
-  {
-   "n": 21,
-   "say": "1 whole is 8 eighths.",
-   "ask": "What is 1 − 3/8?",
-   "look_for": {
-    "right": "5/8",
-    "mistake": "Writes 3/8: gives the crossed-out part, not the part left."
-   }
-  },
-  {
-   "n": 22,
-   "say": "1 whole is 5 fifths.",
-   "ask": "Is 1 − 1/5 = 4/5 true?",
-   "look_for": {
-    "right": "True (5/5 − 1/5 = 4/5)",
-    "mistake": "Circling False because 1 − 1 = 0."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Add the parts back to find the whole.",
-   "ask": "What is the missing numerator?",
-   "look_for": {
-    "right": "9",
-    "mistake": "Writes 1: does 5 − 4, not adding the parts back."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we subtract fractions with the same denominator.", "ask": "What is 5/7 − 3/7?", "look_for": {"right": "2/7", "mistake": "Writes 2/0: subtracts the denominators too."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 3 hundreds, 2 tens and 0 ones?", "look_for": {"right": "1: 30 · 2: 320 · 3: 75 dirhams · 4: 60", "mistake": "Writes 32 for box 2: leaves out the 0 ones."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many minutes are in 1 hour?", "look_for": {"right": "1: 30 · 2: 320 · 3: 75 dirhams · 4: 60", "mistake": "Writes 100 for box 4: thinks an hour has 100 minutes."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 3/7 + 2/7?", "look_for": {"right": "5: 5/7 · 6: 6 · 7: 4/6", "mistake": "Writing 5/14: adding the denominators."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What fraction is shaded if 4 of 6 parts are?", "look_for": {"right": "5: 5/7 · 6: 6 · 7: 4/6", "mistake": "Writes 6/4 for 7: puts the whole on top."}},
+  {"n": 6, "say": "Subtract the numerators; the denominator stays the same.", "ask": "What happens to the denominator?", "look_for": {"right": "It stays the same.", "mistake": "Subtracting the denominators too."}},
+  {"n": 7, "say": "Take away the numerators only.", "ask": "What is 5/7 − 3/7?", "look_for": {"right": "2/7", "mistake": "Writes 2/0: subtracts the denominators too."}},
+  {"n": 8, "say": "9 tenths take away 3 tenths.", "ask": "How much more did Amir do?", "look_for": {"right": "6/10", "mistake": "Writes 12/10: adds instead of finding the difference."}},
+  {"n": 9, "say": "Take away the numerators only.", "ask": "What is 8/9 − 5/9?", "look_for": {"right": "3/9", "mistake": "Writes 3/0: subtracts the denominators too."}},
+  {"n": 10, "say": "Compare the two bars and find the gap.", "ask": "How much more did Kim read?", "look_for": {"right": "3/6", "mistake": "Writes 7/6: adds instead of finding the difference."}},
+  {"n": 11, "say": "The whole take away the part gives the other part.", "ask": "What is the missing part?", "look_for": {"right": "5/11", "mistake": "Writes 9/11: adds the whole and the part."}},
+  {"n": 12, "say": "Add the parts back to find the whole.", "ask": "What is the missing numerator?", "look_for": {"right": "9", "mistake": "Writes 1: does 5 − 4, not adding the parts back."}},
+  {"n": 13, "say": "Take away the numerators, and the denominator stays.", "ask": "What is 3/5 − 1/5?", "look_for": {"right": "2/5", "mistake": "Writes 4/5: adds instead of taking away."}},
+  {"n": 14, "say": "The whole take away the part gives the other part.", "ask": "What is the missing part?", "look_for": {"right": "1/5", "mistake": "Writes 7/5: adds the whole and the part."}},
+  {"n": 15, "say": "Work out the right side first.", "ask": "What is the missing numerator?", "look_for": {"right": "3", "mistake": "Writes 5: gives 3/9 + 2/9, not the missing numerator."}},
+  {"n": 16, "say": "Let's check your You Do answers.", "ask": "What is the missing numerator in problem 3?", "look_for": {"right": "1: 2/5 · 2: 1/5 · 3: 3", "mistake": "Writes 5 for 3: works out 8 − 3 and misses the + 2/9."}},
+  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "What is 6/8 − 2/8?", "look_for": {"right": "4/8", "mistake": "Writes 4/0: subtracts the denominators too."}},
+  {"n": 18, "say": "The whole take away the part gives the other part.", "ask": "What is the missing part?", "look_for": {"right": "5/11", "mistake": "Writes 9/11: adds the whole and the part."}},
+  {"n": 19, "say": "Take away the numerators only.", "ask": "What is 6/8 − 1/8?", "look_for": {"right": "5/8", "mistake": "Writes 5/0: subtracts the denominators too."}},
+  {"n": 20, "say": "Find the gap between the two bars.", "ask": "What is the difference?", "look_for": {"right": "4/7", "mistake": "Writes 8/7: adds the bars instead of finding the gap."}},
+  {"n": 21, "say": "Take away the numerators only.", "ask": "What is 8/11 − 3/11?", "look_for": {"right": "5/11", "mistake": "Writes 5/0: subtracts the denominators too."}},
+  {"n": 22, "say": "Jack eats some of the bar, so find what is left.", "ask": "What fraction is left?", "look_for": {"right": "3/8", "mistake": "Writes 11/8: adds instead of taking away."}},
+  {"n": 23, "say": "1 whole is 8 eighths.", "ask": "What is 1 − 3/8?", "look_for": {"right": "5/8", "mistake": "Writes 3/8: gives the crossed-out part, not the part left."}},
+  {"n": 24, "say": "1 whole is 5 fifths.", "ask": "Is 1 − 1/5 = 4/5 true?", "look_for": {"right": "True (5/5 − 1/5 = 4/5)", "mistake": "Circling False because 1 − 1 = 0."}},
+  {"n": 25, "say": "Add the parts back to find the whole.", "ask": "What is the missing numerator?", "look_for": {"right": "9", "mistake": "Writes 1: does 5 − 4, not adding the parts back."}}
+ ]}

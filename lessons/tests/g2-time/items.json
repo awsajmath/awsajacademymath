@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G2.MD.4",
  "name": "Time",
  "grade": "G2",
@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W22",
+   "test_week": "W21",
    "lessons": [
     {
      "id": "G2_Tell_the_time_to_5_minutes",
      "title": "Tell the time to 5 minutes",
-     "week": "W20",
+     "week": "W19",
      "codes": [
       "2.MD.C.7"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G2_Read_time_on_a_digital_clock",
      "title": "Read time on a digital clock",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "2.MD.C.7"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G2_Use_am_and_pm",
      "title": "Use am and pm",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "2.MD.C.7"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G2_Years_months_and_days",
      "title": "Years, months and days",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "2.MD.C.7"
      ],
@@ -68,7 +68,7 @@
     {
      "id": "G2_Days_and_hours",
      "title": "Days and hours",
-     "week": "W22",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -77,7 +77,7 @@
     {
      "id": "G2_Minutes_and_seconds",
      "title": "Minutes and seconds",
-     "week": "W22",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -86,7 +86,7 @@
     {
      "id": "G2_Units_of_time",
      "title": "Units of time",
-     "week": "W22",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -149,7 +149,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-time/standard-pre.pdf",
      "key": "g2-time/standard-pre-key.pdf",
      "pages": 3,
@@ -161,6 +161,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "What time is it?",
        "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -185,7 +187,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W20",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -200,6 +202,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Write the time on the digital clock.",
        "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -224,7 +228,7 @@
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "week": "W21",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -239,6 +243,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "It is morning. Write the time.",
        "form_prompt": "It is morning. Write the time. ___ a.m.",
        "form": "as on paper",
@@ -262,7 +268,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W21",
+        "week": "W20",
         "problem": "You Do 6",
         "helper": "clock"
        },
@@ -278,6 +284,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Find the days in 4 weeks.",
        "form_prompt": "Find the days in 4 weeks. 4 × 7 = ___",
        "form": "as on paper",
@@ -301,7 +309,7 @@
         "id": "G2_Years_months_and_days",
         "title": "Years, months and days",
         "url": "/lessons/g2-years-months-and-days/",
-        "week": "W21",
+        "week": "W20",
         "problem": "You Do 3",
         "helper": "weeks"
        },
@@ -314,6 +322,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Complete.",
        "form_prompt": "Complete. 1 day = (a) ___ hours 1 week = (b) ___ days Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -338,7 +348,7 @@
         "id": "G2_Days_and_hours",
         "title": "Days and hours",
         "url": "/lessons/g2-days-and-hours/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "Constant"
        },
@@ -351,6 +361,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Read the stopwatch. Write the time.",
        "form_prompt": "Read the stopwatch. Write the time. (a) ___ minutes and (b) ___ seconds Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -375,7 +387,7 @@
         "id": "G2_Minutes_and_seconds",
         "title": "Minutes and seconds",
         "url": "/lessons/g2-minutes-and-seconds/",
-        "week": "W22",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "stopwatch"
        },
@@ -388,6 +400,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Order the times. Start with the shortest. Write the letters.",
        "form_prompt": "Order the times. Start with the shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -413,7 +427,7 @@
         "id": "G2_Units_of_time",
         "title": "Units of time",
         "url": "/lessons/g2-units-of-time/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "tcards"
        },
@@ -423,7 +437,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-time/standard-post.pdf",
      "key": "g2-time/standard-post-key.pdf",
      "pages": 3,
@@ -435,6 +449,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "What time is it?",
        "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -459,7 +475,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W20",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -474,6 +490,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Write the time on the digital clock.",
        "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -498,7 +516,7 @@
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "week": "W21",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -513,6 +531,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "It is morning. Write the time.",
        "form_prompt": "It is morning. Write the time. ___ a.m.",
        "form": "as on paper",
@@ -536,7 +556,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W21",
+        "week": "W20",
         "problem": "You Do 6",
         "helper": "clock"
        },
@@ -552,6 +572,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Complete.",
        "form_prompt": "Complete. A year has (a) ___ days. A leap year has (b) ___ days. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -576,7 +598,7 @@
         "id": "G2_Years_months_and_days",
         "title": "Years, months and days",
         "url": "/lessons/g2-years-months-and-days/",
-        "week": "W21",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "Constant"
        },
@@ -589,6 +611,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Find the hours in 4 days. Add 24 for each day.",
        "form_prompt": "Find the hours in 4 days. Add 24 for each day. 4 days = ___ hours",
        "form": "as on paper",
@@ -612,7 +636,7 @@
         "id": "G2_Days_and_hours",
         "title": "Days and hours",
         "url": "/lessons/g2-days-and-hours/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -625,6 +649,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Change 2 minutes to seconds.",
        "form_prompt": "Change 2 minutes to seconds. 60 + 60 = ___ seconds",
        "form": "as on paper",
@@ -648,7 +674,7 @@
         "id": "G2_Minutes_and_seconds",
         "title": "Minutes and seconds",
         "url": "/lessons/g2-minutes-and-seconds/",
-        "week": "W22",
+        "week": "W21",
         "problem": "You Do 3",
         "helper": "bar60"
        },
@@ -661,6 +687,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Compare. Write <, > or =.",
        "form_prompt": "Compare. Write <, > or =.",
        "form": "as on paper",
@@ -684,7 +712,7 @@
         "id": "G2_Units_of_time",
         "title": "Units of time",
         "url": "/lessons/g2-units-of-time/",
-        "week": "W22",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "cmpcards"
        },
@@ -698,12 +726,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W22",
+   "test_week": "W21",
    "lessons": [
     {
      "id": "G2_Tell_the_time_to_5_minutes",
      "title": "Tell the time to 5 minutes",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "2.MD.C.7"
      ],
@@ -712,7 +740,7 @@
     {
      "id": "G2_Read_time_on_a_digital_clock",
      "title": "Read time on a digital clock",
-     "week": "W22",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -721,7 +749,7 @@
     {
      "id": "G2_Use_am_and_pm",
      "title": "Use am and pm",
-     "week": "W22",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -748,7 +776,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-time/priority-pre.pdf",
      "key": "g2-time/priority-pre-key.pdf",
      "pages": 3,
@@ -786,7 +814,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W21",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -827,7 +855,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W21",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "clk"
        },
@@ -868,7 +896,7 @@
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -909,7 +937,7 @@
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "week": "W22",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "clock"
        },
@@ -949,7 +977,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W22",
+        "week": "W21",
         "problem": "You Do 6",
         "helper": "clock"
        },
@@ -993,7 +1021,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W22",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "sky"
        },
@@ -1006,7 +1034,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-time/priority-post.pdf",
      "key": "g2-time/priority-post-key.pdf",
      "pages": 2,
@@ -1018,6 +1046,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "What time is it?",
        "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1042,7 +1072,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W21",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -1057,6 +1087,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "What time is it?",
        "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1081,7 +1113,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W21",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "clk"
        },
@@ -1096,6 +1128,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Write the time on the digital clock.",
        "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1120,7 +1154,7 @@
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -1135,6 +1169,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Write the time on the digital clock.",
        "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1159,7 +1195,7 @@
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "week": "W22",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "clock"
        },
@@ -1174,6 +1210,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "It is morning. Write the time.",
        "form_prompt": "It is morning. Write the time. ___ a.m.",
        "form": "as on paper",
@@ -1197,7 +1235,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W22",
+        "week": "W21",
         "problem": "You Do 6",
         "helper": "clock"
        },
@@ -1213,16 +1251,16 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "School starts in the morning. Write a.m. or p.m.",
        "form_prompt": "School starts in the morning. Write a.m. or p.m. 7:30 ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "a.m.",
+       "answer": "a.m",
        "accept": [
-        "a.m.",
-        "a.m",
-        "am"
+        "a.m"
        ],
        "paper_answer": "a.m",
        "answer_full": "a.m.",
@@ -1238,7 +1276,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W22",
+        "week": "W21",
         "problem": "You Do 3",
         "helper": "dclock"
        },
@@ -1252,12 +1290,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W23",
+   "test_week": "W22",
    "lessons": [
     {
      "id": "G2_Tell_the_time_to_5_minutes",
      "title": "Tell the time to 5 minutes",
-     "week": "W22",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -1266,7 +1304,7 @@
     {
      "id": "G2_Read_time_on_a_digital_clock",
      "title": "Read time on a digital clock",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "2.MD.C.7"
      ],
@@ -1275,7 +1313,7 @@
     {
      "id": "G2_Use_am_and_pm",
      "title": "Use am and pm",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "2.MD.C.7"
      ],
@@ -1302,7 +1340,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-time/essential-pre.pdf",
      "key": "g2-time/essential-pre-key.pdf",
      "pages": 3,
@@ -1340,7 +1378,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -1381,7 +1419,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W22",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "clk"
        },
@@ -1422,7 +1460,7 @@
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "week": "W23",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -1463,7 +1501,7 @@
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "clock"
        },
@@ -1503,7 +1541,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 6",
         "helper": "clock"
        },
@@ -1547,7 +1585,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "sky"
        },
@@ -1560,7 +1598,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-time/essential-post.pdf",
      "key": "g2-time/essential-post-key.pdf",
      "pages": 2,
@@ -1572,6 +1610,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "What time is it?",
        "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1596,7 +1636,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -1611,6 +1651,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "What time is it?",
        "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1635,7 +1677,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W22",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "clk"
        },
@@ -1650,6 +1692,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Write the time on the digital clock.",
        "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1674,7 +1718,7 @@
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "week": "W23",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -1689,6 +1733,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Write the time on the digital clock.",
        "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1713,7 +1759,7 @@
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "clock"
        },
@@ -1728,6 +1774,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "It is morning. Write the time.",
        "form_prompt": "It is morning. Write the time. ___ a.m.",
        "form": "as on paper",
@@ -1751,7 +1799,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 6",
         "helper": "clock"
        },
@@ -1767,16 +1815,16 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "School starts in the morning. Write a.m. or p.m.",
        "form_prompt": "School starts in the morning. Write a.m. or p.m. 7:30 ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "a.m.",
+       "answer": "a.m",
        "accept": [
-        "a.m.",
-        "a.m",
-        "am"
+        "a.m"
        ],
        "paper_answer": "a.m",
        "answer_full": "a.m.",
@@ -1792,7 +1840,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 3",
         "helper": "dclock"
        },

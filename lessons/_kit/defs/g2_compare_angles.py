@@ -276,7 +276,7 @@ set_nopencil(L, {
     "ido": [
         dict(mode='hold_up', card='word', prompt='Show the card: acute or obtuse?', choices=['acute', 'obtuse'], answer='acute', correct_when='Shows acute: acute', tool={'k': 'angle', 'deg': 45, 'hideDeg': True}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is the angle acute or obtuse?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: obtuse', tool={'k': 'angle', 'deg': 140, 'hideDeg': True}),
-        dict(mode='point', prompt='Point to the one: which angle is greater?', correct_when='Points to c) They are the same. Longer lines do not make a bigger turn.', tool={'k': 'angle', 'deg': 60, 'hideDeg': True}),
+        dict(mode='tap', card='word', prompt='Which angle is greater: A, B or are they the same?', choices=['A', 'B', 'the same'], answer='the same', correct_when='Points to c) They are the same. Longer lines do not make a bigger turn.', tool={'k': 'angle', 'deg': 60, 'hideDeg': True}),
     ],
     "wedo": [
         dict(mode='point', prompt='Point to all the acute angles.', correct_when='Points to A and C', tool={'k': 'angle', 'deg': 30, 'hideDeg': True}),

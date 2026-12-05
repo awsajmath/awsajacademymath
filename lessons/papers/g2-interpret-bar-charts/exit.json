@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Interpret bar charts",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Interpret_bar_charts-exit-1",
+   "n": 1,
+   "prompt": "Find how many points Ali got.",
+   "kind": "number",
+   "answer_line": "___ points",
+   "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture.",
+   "ccss": "2.MD.D.10",
+   "source_lesson": {
+    "title": "Interpret bar charts",
+    "url": "lessons/g2-interpret-bar-charts/",
+    "problem": "Exit 1"
+   },
+   "answer": "45 (halfway between 40 and 50)",
+   "answer_full": "45 (halfway between 40 and 50)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 515 360\" width=\"515\" height=\"360\"><line x1=\"94\" y1=\"310.0\" x2=\"501\" y2=\"310.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"310.0\" x2=\"94\" y2=\"310.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"318.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">0</text><line x1=\"94\" y1=\"293.5\" x2=\"501\" y2=\"293.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"277.0\" x2=\"501\" y2=\"277.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"277.0\" x2=\"94\" y2=\"277.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"285.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">10</text><line x1=\"94\" y1=\"260.5\" x2=\"501\" y2=\"260.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"244.0\" x2=\"501\" y2=\"244.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"244.0\" x2=\"94\" y2=\"244.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"252.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">20</text><line x1=\"94\" y1=\"227.5\" x2=\"501\" y2=\"227.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"211.0\" x2=\"501\" y2=\"211.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"211.0\" x2=\"94\" y2=\"211.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"219.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">30</text><line x1=\"94\" y1=\"194.5\" x2=\"501\" y2=\"194.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"178.0\" x2=\"501\" y2=\"178.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"178.0\" x2=\"94\" y2=\"178.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"186.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">40</text><line x1=\"94\" y1=\"161.5\" x2=\"501\" y2=\"161.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"145.0\" x2=\"501\" y2=\"145.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"145.0\" x2=\"94\" y2=\"145.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"153.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">50</text><line x1=\"94\" y1=\"128.5\" x2=\"501\" y2=\"128.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"112.0\" x2=\"501\" y2=\"112.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"112.0\" x2=\"94\" y2=\"112.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"120.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">60</text><line x1=\"94\" y1=\"95.5\" x2=\"501\" y2=\"95.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"79.0\" x2=\"501\" y2=\"79.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"79.0\" x2=\"94\" y2=\"79.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"87.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">70</text><line x1=\"94\" y1=\"62.5\" x2=\"501\" y2=\"62.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"46.0\" x2=\"501\" y2=\"46.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"46.0\" x2=\"94\" y2=\"46.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"54.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">80</text><rect x=\"119.8\" y=\"79.0\" width=\"84.1\" height=\"231.0\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"161.8\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Sam</text><rect x=\"255.4\" y=\"161.5\" width=\"84.1\" height=\"148.5\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"297.5\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Ali</text><rect x=\"391.1\" y=\"178.0\" width=\"84.1\" height=\"132.0\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"433.2\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Teddy</text><path d=\"M94,40 V310 H501\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.6\"/><text transform=\"translate(22,178) rotate(-90)\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">points</text><text x=\"257.5\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Points in a game</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> points</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we read a halfway bar.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G2_Interpret_bar_charts-exit-2",
+   "n": 2,
+   "prompt": "Find how many more points Sam got than Teddy.",
+   "kind": "text",
+   "answer_line": "___ − ___ = ___",
+   "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture.",
+   "ccss": "2.MD.D.10",
+   "source_lesson": {
+    "title": "Interpret bar charts",
+    "url": "lessons/g2-interpret-bar-charts/",
+    "problem": "Exit 2"
+   },
+   "answer": "70 − 40 = 30 more",
+   "answer_full": "70 − 40 = 30 more",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 516 360\" width=\"516\" height=\"360\"><line x1=\"94\" y1=\"310.0\" x2=\"502\" y2=\"310.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"310.0\" x2=\"94\" y2=\"310.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"318.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">0</text><line x1=\"94\" y1=\"293.5\" x2=\"502\" y2=\"293.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"277.0\" x2=\"502\" y2=\"277.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"277.0\" x2=\"94\" y2=\"277.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"285.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">10</text><line x1=\"94\" y1=\"260.5\" x2=\"502\" y2=\"260.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"244.0\" x2=\"502\" y2=\"244.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"244.0\" x2=\"94\" y2=\"244.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"252.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">20</text><line x1=\"94\" y1=\"227.5\" x2=\"502\" y2=\"227.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"211.0\" x2=\"502\" y2=\"211.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"211.0\" x2=\"94\" y2=\"211.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"219.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">30</text><line x1=\"94\" y1=\"194.5\" x2=\"502\" y2=\"194.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"178.0\" x2=\"502\" y2=\"178.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"178.0\" x2=\"94\" y2=\"178.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"186.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">40</text><line x1=\"94\" y1=\"161.5\" x2=\"502\" y2=\"161.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"145.0\" x2=\"502\" y2=\"145.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"145.0\" x2=\"94\" y2=\"145.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"153.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">50</text><line x1=\"94\" y1=\"128.5\" x2=\"502\" y2=\"128.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"112.0\" x2=\"502\" y2=\"112.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"112.0\" x2=\"94\" y2=\"112.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"120.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">60</text><line x1=\"94\" y1=\"95.5\" x2=\"502\" y2=\"95.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"79.0\" x2=\"502\" y2=\"79.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"79.0\" x2=\"94\" y2=\"79.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"87.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">70</text><line x1=\"94\" y1=\"62.5\" x2=\"502\" y2=\"62.5\" stroke=\"#e3e8ee\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><line x1=\"94\" y1=\"46.0\" x2=\"502\" y2=\"46.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"46.0\" x2=\"94\" y2=\"46.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"54.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">80</text><rect x=\"119.8\" y=\"79.0\" width=\"84.3\" height=\"231.0\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"162.0\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Sam</text><rect x=\"255.8\" y=\"161.5\" width=\"84.3\" height=\"148.5\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"298.0\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Ali</text><rect x=\"391.8\" y=\"178.0\" width=\"84.3\" height=\"132.0\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"434.0\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Teddy</text><path d=\"M94,40 V310 H502\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.6\"/><text transform=\"translate(22,178) rotate(-90)\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">points</text><text x=\"258.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Points in a game</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> − <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find how many more.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

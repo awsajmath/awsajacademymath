@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G2.G.2",
  "name": "Shape",
  "grade": "G2",
@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W29",
+   "test_week": "W28",
    "lessons": [
     {
      "id": "G2_Measure_and_draw_accurately",
      "title": "Measure and draw accurately",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "2.MD.A.1",
       "3.MD.B.4"
@@ -42,7 +42,7 @@
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -52,7 +52,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -62,7 +62,7 @@
     {
      "id": "G2_Turns_and_angles",
      "title": "Turns and angles",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "2.G.A.1"
      ],
@@ -71,7 +71,7 @@
     {
      "id": "G2_Make_3D_shapes",
      "title": "Make 3D shapes",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "2.G.A.1",
       "1.G.A.1",
@@ -83,7 +83,7 @@
     {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
@@ -93,7 +93,7 @@
     {
      "id": "G2_Draw_polygons",
      "title": "Draw polygons",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "2.G.A.1"
      ],
@@ -180,7 +180,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-shape/standard-pre.pdf",
      "key": "g2-shape/standard-pre-key.pdf",
      "pages": 3,
@@ -192,6 +192,8 @@
        "ccss": [
         "2.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
        "prompt": "How long is the line?",
        "form_prompt": "How long is the line? ___ cm",
        "form": "as on paper",
@@ -215,7 +217,7 @@
         "id": "G2_Measure_and_draw_accurately",
         "title": "Measure and draw accurately",
         "url": "/lessons/g2-measure-and-draw-accurately/",
-        "week": "W23",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "on_ruler"
        },
@@ -230,14 +232,15 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Name the shape. How do you know?",
        "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "hexagon; 6",
+       "answer": "hexagon, 6",
        "accept": [
-        "hexagon; 6",
         "hexagon, 6"
        ],
        "paper_answer": "hexagon, 6",
@@ -254,7 +257,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -267,15 +270,17 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Count the faces, edges and vertices.",
        "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 12; 8",
+       "answer": "6; , 12; , 8",
        "accept": [
-        "6; 12; 8",
-        "6, 12, 8"
+        "6; , 12; , 8",
+        "6, , 12, , 8"
        ],
        "paper_answer": "6 faces, 12 edges, 8 vertices",
        "answer_full": "6 faces, 12 edges, 8 vertices",
@@ -291,7 +296,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -304,6 +309,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "The minute hand turns from 12 to 9. Circle the turn.",
        "form_prompt": "The minute hand turns from 12 to 9. Circle the turn.",
        "form": "as on paper",
@@ -333,7 +340,7 @@
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
         "url": "/lessons/g2-turns-and-angles/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "BIG"
        },
@@ -346,15 +353,17 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "How many straws and clay balls make a square-based pyramid?",
        "form_prompt": "How many straws and clay balls make a square-based pyramid? (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8; 5",
+       "answer": "8; ; 5",
        "accept": [
-        "8; 5",
-        "8, 5"
+        "8; ; 5",
+        "8, , 5"
        ],
        "paper_answer": "5 clay balls",
        "answer_full": "8 straws; 5 clay balls",
@@ -370,7 +379,7 @@
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
         "url": "/lessons/g2-make-3d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -383,6 +392,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Is this a right angle? How do you know?",
        "form_prompt": "Is this a right angle? How do you know?",
        "form": "as on paper",
@@ -407,7 +418,7 @@
         "id": "G2_Right_angles",
         "title": "Right angles",
         "url": "/lessons/g2-right-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "BIG"
        },
@@ -420,6 +431,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Draw a rectangle that is not a square.",
        "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -443,7 +456,7 @@
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "dotpaper"
        },
@@ -453,7 +466,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-shape/standard-post.pdf",
      "key": "g2-shape/standard-post-key.pdf",
      "pages": 3,
@@ -465,6 +478,8 @@
        "ccss": [
         "2.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
        "prompt": "How long is the line?",
        "form_prompt": "How long is the line? ___ cm",
        "form": "as on paper",
@@ -488,7 +503,7 @@
         "id": "G2_Measure_and_draw_accurately",
         "title": "Measure and draw accurately",
         "url": "/lessons/g2-measure-and-draw-accurately/",
-        "week": "W23",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "on_ruler"
        },
@@ -503,6 +518,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Is this shape a triangle? Circle.",
        "form_prompt": "Is this shape a triangle? Circle.",
        "form": "as on paper",
@@ -527,7 +544,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "pshape"
        },
@@ -540,6 +557,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Write the name of the shape.",
        "form_prompt": "Write the name of the shape. It is a ___ .",
        "form": "as on paper",
@@ -563,7 +582,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "solid"
        },
@@ -576,6 +595,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Circle the turn.",
        "form_prompt": "Circle the turn.",
        "form": "as on paper",
@@ -605,7 +626,7 @@
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
         "url": "/lessons/g2-turns-and-angles/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "BIG"
        },
@@ -618,15 +639,17 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Count the straws and the clay balls.",
        "form_prompt": "Count the straws and the clay balls. (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 4",
+       "answer": "6; ; 4",
        "accept": [
-        "6; 4",
-        "6, 4"
+        "6; ; 4",
+        "6, , 4"
        ],
        "paper_answer": "4 clay balls",
        "answer_full": "6 straws; 4 clay balls",
@@ -642,7 +665,7 @@
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
         "url": "/lessons/g2-make-3d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "skeleton"
        },
@@ -655,6 +678,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Is this a right angle?",
        "form_prompt": "Is this a right angle?",
        "form": "as on paper",
@@ -679,7 +704,7 @@
         "id": "G2_Right_angles",
         "title": "Right angles",
         "url": "/lessons/g2-right-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "BIG"
        },
@@ -692,6 +717,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Write the name of the shape.",
        "form_prompt": "Write the name of the shape. It is a ___ .",
        "form": "as on paper",
@@ -715,7 +742,7 @@
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "shape"
        },
@@ -729,12 +756,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W30",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -744,7 +771,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -754,7 +781,7 @@
     {
      "id": "G2_Turns_and_angles",
      "title": "Turns and angles",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "2.G.A.1"
      ],
@@ -763,7 +790,7 @@
     {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
@@ -773,7 +800,7 @@
     {
      "id": "G2_Draw_polygons",
      "title": "Draw polygons",
-     "week": "W30",
+     "week": "W29",
      "codes": [
       "2.G.A.1"
      ],
@@ -848,7 +875,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-shape/priority-pre.pdf",
      "key": "g2-shape/priority-pre-key.pdf",
      "pages": 3,
@@ -860,14 +887,15 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Name the shape. How do you know?",
        "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "hexagon; 6",
+       "answer": "hexagon, 6",
        "accept": [
-        "hexagon; 6",
         "hexagon, 6"
        ],
        "paper_answer": "hexagon, 6",
@@ -884,7 +912,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -897,15 +925,17 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Count the faces, edges and vertices.",
        "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 12; 8",
+       "answer": "6; , 12; , 8",
        "accept": [
-        "6; 12; 8",
-        "6, 12, 8"
+        "6; , 12; , 8",
+        "6, , 12, , 8"
        ],
        "paper_answer": "6 faces, 12 edges, 8 vertices",
        "answer_full": "6 faces, 12 edges, 8 vertices",
@@ -921,7 +951,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -934,6 +964,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "The minute hand turns from 12 to 9. Circle the turn.",
        "form_prompt": "The minute hand turns from 12 to 9. Circle the turn.",
        "form": "as on paper",
@@ -963,7 +995,7 @@
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
         "url": "/lessons/g2-turns-and-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "BIG"
        },
@@ -976,6 +1008,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Is this a right angle? How do you know?",
        "form_prompt": "Is this a right angle? How do you know?",
        "form": "as on paper",
@@ -1000,7 +1034,7 @@
         "id": "G2_Right_angles",
         "title": "Right angles",
         "url": "/lessons/g2-right-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "BIG"
        },
@@ -1013,6 +1047,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Draw a rectangle that is not a square.",
        "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1036,7 +1072,7 @@
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "dotpaper"
        },
@@ -1046,7 +1082,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-shape/priority-post.pdf",
      "key": "g2-shape/priority-post-key.pdf",
      "pages": 3,
@@ -1058,6 +1094,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Is this shape a triangle? Circle.",
        "form_prompt": "Is this shape a triangle? Circle.",
        "form": "as on paper",
@@ -1082,7 +1120,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "pshape"
        },
@@ -1095,6 +1133,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Write the name of the shape.",
        "form_prompt": "Write the name of the shape. It is a ___ .",
        "form": "as on paper",
@@ -1118,7 +1158,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "solid"
        },
@@ -1131,6 +1171,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Circle the turn.",
        "form_prompt": "Circle the turn.",
        "form": "as on paper",
@@ -1160,7 +1202,7 @@
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
         "url": "/lessons/g2-turns-and-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "BIG"
        },
@@ -1173,6 +1215,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Is this a right angle?",
        "form_prompt": "Is this a right angle?",
        "form": "as on paper",
@@ -1197,7 +1241,7 @@
         "id": "G2_Right_angles",
         "title": "Right angles",
         "url": "/lessons/g2-right-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "BIG"
        },
@@ -1210,6 +1254,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Write the name of the shape.",
        "form_prompt": "Write the name of the shape. It is a ___ .",
        "form": "as on paper",
@@ -1233,7 +1279,7 @@
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "shape"
        },
@@ -1247,12 +1293,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W30",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -1262,7 +1308,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -1272,7 +1318,7 @@
     {
      "id": "G2_Turns_and_angles",
      "title": "Turns and angles",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "2.G.A.1"
      ],
@@ -1281,7 +1327,7 @@
     {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W30",
+     "week": "W29",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
@@ -1291,7 +1337,7 @@
     {
      "id": "G2_Draw_polygons",
      "title": "Draw polygons",
-     "week": "W30",
+     "week": "W29",
      "codes": [
       "2.G.A.1"
      ],
@@ -1366,7 +1412,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-shape/essential-pre.pdf",
      "key": "g2-shape/essential-pre-key.pdf",
      "pages": 3,
@@ -1378,14 +1424,15 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Name the shape. How do you know?",
        "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "hexagon; 6",
+       "answer": "hexagon, 6",
        "accept": [
-        "hexagon; 6",
         "hexagon, 6"
        ],
        "paper_answer": "hexagon, 6",
@@ -1402,7 +1449,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -1415,15 +1462,17 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Count the faces, edges and vertices.",
        "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 12; 8",
+       "answer": "6; , 12; , 8",
        "accept": [
-        "6; 12; 8",
-        "6, 12, 8"
+        "6; , 12; , 8",
+        "6, , 12, , 8"
        ],
        "paper_answer": "6 faces, 12 edges, 8 vertices",
        "answer_full": "6 faces, 12 edges, 8 vertices",
@@ -1439,7 +1488,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -1452,6 +1501,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "The minute hand turns from 12 to 9. Circle the turn.",
        "form_prompt": "The minute hand turns from 12 to 9. Circle the turn.",
        "form": "as on paper",
@@ -1481,7 +1532,7 @@
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
         "url": "/lessons/g2-turns-and-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "BIG"
        },
@@ -1494,6 +1545,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Is this a right angle? How do you know?",
        "form_prompt": "Is this a right angle? How do you know?",
        "form": "as on paper",
@@ -1518,7 +1571,7 @@
         "id": "G2_Right_angles",
         "title": "Right angles",
         "url": "/lessons/g2-right-angles/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "BIG"
        },
@@ -1531,6 +1584,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Draw a rectangle that is not a square.",
        "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1554,7 +1609,7 @@
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "dotpaper"
        },
@@ -1564,7 +1619,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-shape/essential-post.pdf",
      "key": "g2-shape/essential-post-key.pdf",
      "pages": 3,
@@ -1576,6 +1631,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Is this shape a triangle? Circle.",
        "form_prompt": "Is this shape a triangle? Circle.",
        "form": "as on paper",
@@ -1600,7 +1657,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "pshape"
        },
@@ -1613,6 +1670,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Write the name of the shape.",
        "form_prompt": "Write the name of the shape. It is a ___ .",
        "form": "as on paper",
@@ -1636,7 +1695,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "solid"
        },
@@ -1649,6 +1708,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Circle the turn.",
        "form_prompt": "Circle the turn.",
        "form": "as on paper",
@@ -1678,7 +1739,7 @@
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
         "url": "/lessons/g2-turns-and-angles/",
-        "week": "W29",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "BIG"
        },
@@ -1691,6 +1752,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Is this a right angle?",
        "form_prompt": "Is this a right angle?",
        "form": "as on paper",
@@ -1715,7 +1778,7 @@
         "id": "G2_Right_angles",
         "title": "Right angles",
         "url": "/lessons/g2-right-angles/",
-        "week": "W30",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "BIG"
        },
@@ -1728,6 +1791,8 @@
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Write the name of the shape.",
        "form_prompt": "Write the name of the shape. It is a ___ .",
        "form": "as on paper",
@@ -1751,7 +1816,7 @@
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "shape"
        },

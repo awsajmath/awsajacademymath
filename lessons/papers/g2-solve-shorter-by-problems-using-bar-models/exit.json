@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Solve 'shorter by' problems using bar models",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Solve_shorter_by_problems_bar_models-exit-1",
+   "n": 1,
+   "prompt": "The white rope is 71 inches. The black rope is 36 inches. Find how much shorter the black rope is.",
+   "kind": "number",
+   "answer_line": "71 + / − 36 = ?\n? = ___ in",
+   "read_aloud": "Say: \"The white rope is 71 inches. The black rope is 36 inches. Find how much shorter the black rope is.\" Point to the picture.",
+   "ccss": "2.MD.B.5",
+   "source_lesson": {
+    "title": "Solve 'shorter by' problems using bar models",
+    "url": "lessons/g2-solve-shorter-by-problems-using-bar-models/",
+    "problem": "Exit 1"
+   },
+   "answer": "71 − 36 = ? · ? = 35 inches",
+   "answer_full": "71 − 36 = ? · ? = 35 inches",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 142\" width=\"352\" height=\"142\"><text x=\"4\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">black</text><rect x=\"96.0\" y=\"4\" width=\"126.8\" height=\"58\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"159.4\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">36</text><text x=\"4\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">white</text><rect x=\"96.0\" y=\"80\" width=\"250.0\" height=\"58\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"221.0\" y=\"119.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">71</text><rect x=\"222.8\" y=\"4\" width=\"123.2\" height=\"58\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"284.4\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>",
+   "work": "<div class=\"vis\"></div><p class=\"big\">71 <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">+</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">−</span> 36 = ?</p><p class=\"frame\">? = <span class=\"box\"></span> in</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "Compare two ropes.",
+    "ell": "Read aloud. Point to “shorter”.",
+    "tier2": "Allow cubes or a number line."
+   }
+  },
+  {
+   "id": "G2_Solve_shorter_by_problems_bar_models-exit-2",
+   "n": 2,
+   "prompt": "The stick is 58 cm. The straw is 24 cm shorter. Find the length of the straw.",
+   "kind": "number",
+   "answer_line": "58 + / − 24 = ?\n? = ___ cm",
+   "read_aloud": "Say: \"The stick is 58 cm. The straw is 24 cm shorter. Find the length of the straw.\" Point to the picture.",
+   "ccss": "2.MD.B.5",
+   "source_lesson": {
+    "title": "Solve 'shorter by' problems using bar models",
+    "url": "lessons/g2-solve-shorter-by-problems-using-bar-models/",
+    "problem": "Exit 2"
+   },
+   "answer": "58 − 24 = ? · ? = 34 cm",
+   "answer_full": "58 − 24 = ? · ? = 34 cm",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 142\" width=\"352\" height=\"142\"><text x=\"4\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">straw</text><rect x=\"96.0\" y=\"4\" width=\"146.6\" height=\"58\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"169.3\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><text x=\"4\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">stick</text><rect x=\"96.0\" y=\"80\" width=\"250.0\" height=\"58\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"221.0\" y=\"119.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">58</text><rect x=\"242.6\" y=\"4\" width=\"103.4\" height=\"58\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"294.3\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">24</text></svg>",
+   "work": "<p class=\"big\">58 <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">+</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">−</span> 24 = ?</p><p class=\"frame\">? = <span class=\"box\"></span> cm</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "Find the straw's length.",
+    "ell": "Frame: “The straw is ___ cm.”",
+    "tier2": "Allow base ten."
+   }
+  }
+ ]
+}

@@ -1,212 +1,26 @@
-{
- "slug": "g2-add-lengths",
+{"slug": "g2-add-lengths",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we add lengths, and we check the units first.",
-   "ask": "What do we do if the units are different?",
-   "look_for": {
-    "right": "We convert first, then add.",
-    "mistake": "Adding mm and cm as if they are the same."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "How many cm are in 1 m?",
-   "look_for": {
-    "right": "1: 100 cm. 200 cm. · 2: 16 · 3: 77 · 4: 1 m (1 m = 100 cm)",
-    "mistake": "Writing 10 cm for 1 m."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "Which is longer, 90 cm or 1 m?",
-   "look_for": {
-    "right": "1: 100 cm. 200 cm. · 2: 16 · 3: 77 · 4: 1 m (1 m = 100 cm)",
-    "mistake": "Circling 90 cm because 90 is bigger than 1."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How many mm are in 1 cm?",
-   "look_for": {
-    "right": "5: 10 mm · 6: 100 cm · 7: 71",
-    "mistake": "Writing 100 mm for 1 cm."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is 53 + 18?",
-   "look_for": {
-    "right": "5: 10 mm · 6: 100 cm · 7: 71",
-    "mistake": "Writing 61: forgetting the exchange."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Same unit means we add; different units means we convert first.",
-   "ask": "What is the total of 45 cm and 63 cm?",
-   "look_for": {
-    "right": "108 cm. The units are the same, so I add.",
-    "mistake": "Writes 18 cm: 4 tens + 6 tens is 10 tens, but drops the hundred."
-   }
-  },
-  {
-   "n": 7,
-   "say": "I add 53 cm and 18 cm, and 3 + 8 is 11 ones.",
-   "ask": "What is the total height?",
-   "look_for": {
-    "right": "71 cm",
-    "mistake": "Writing 61 cm: no exchange."
-   }
-  },
-  {
-   "n": 8,
-   "say": "20 mm is 2 cm, so I add 2 cm and 10 cm.",
-   "ask": "What is 20 mm + 10 cm?",
-   "look_for": {
-    "right": "20 mm = 2 cm. 2 cm + 10 cm = 12 cm.",
-    "mistake": "Writes 30 cm: adds 20 and 10 without changing mm to cm."
-   }
-  },
-  {
-   "n": 9,
-   "say": "I add 45 cm and 63 cm, then change it to m and cm.",
-   "ask": "What is the total length?",
-   "look_for": {
-    "right": "108 cm = 1 m and 8 cm",
-    "mistake": "Writing 1 m 80 cm."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Add the ones, then the tens.",
-   "ask": "What is 36 cm + 47 cm?",
-   "look_for": {
-    "right": "83 cm",
-    "mistake": "Writes 713: writes 13 ones without exchanging 10 ones for a ten."
-   }
-  },
-  {
-   "n": 11,
-   "say": "23 and 17 make 40, so add them first.",
-   "ask": "What is the total length?",
-   "look_for": {
-    "right": "52 cm (23 + 17 = 40, 40 + 12 = 52)",
-    "mistake": "Writes 42 cm: gets 23 + 17 = 30, missing the exchange."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Check the units in each one.",
-   "ask": "Is 20 mm + 10 cm = 30 cm true?",
-   "look_for": {
-    "right": "False. True.",
-    "mistake": "Says the first is true: adds 20 + 10 without changing mm to cm."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is the total length of the two ribbons?",
-   "look_for": {
-    "right": "59 cm",
-    "mistake": "Subtracting the ribbons: 12 cm."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Look out for 10 or more ones.",
-   "ask": "What is your answer?",
-   "look_for": {
-    "right": "83 cm",
-    "mistake": "Forgetting the exchanged ten (73)."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Use the grid.",
-   "ask": "What is your answer?",
-   "look_for": {
-    "right": "85 + 47 = 132 cm = 1 m and 32 cm",
-    "mistake": "Writing 1 m 132 cm."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Check the units before you agree.",
-   "ask": "Is Sara right?",
-   "look_for": {
-    "right": "No. 30 mm = 3 cm. 3 cm + 6 cm = 9 cm.",
-    "mistake": "Agreeing with Sara."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Let's check your You Do answers.",
-   "ask": "Is Sara right that 30 mm + 6 cm = 36 cm?",
-   "look_for": {
-    "right": "1: 59 cm · 2: 83 cm · 3: 85 + 47 = 132 cm = 1 m and 32 cm · 4: No. 30 mm = 3 cm. 3 cm + 6 cm = 9 cm.",
-    "mistake": "Writing 1 m 132 cm."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 50 mm + 8 cm?",
-   "look_for": {
-    "right": "1: 126 cm = 1 m and 26 cm · 2: 13 cm (50 mm = 5 cm)",
-    "mistake": "Writing 58 without converting."
-   }
-  },
-  {
-   "n": 19,
-   "say": "In this problem we check if each sentence is true.",
-   "ask": "Is 20 mm + 10 cm = 30 cm true?",
-   "look_for": {
-    "right": "False: 20 mm = 2 cm, so 12 cm. True: 100 cm = 1 m.",
-    "mistake": "Saying row 1 is true."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Total means altogether: add.",
-   "ask": "What is 26 cm + 14 cm?",
-   "look_for": {
-    "right": "40 cm",
-    "mistake": "Writes 30 cm: forgets the exchange from the ones."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Change 40 mm to cm first.",
-   "ask": "What is 40 mm + 5 cm?",
-   "look_for": {
-    "right": "4 cm. 9 cm.",
-    "mistake": "Writes 45 cm: adds 40 and 5 without changing mm to cm."
-   }
-  },
-  {
-   "n": 22,
-   "say": "110 cm is 1 m and 10 cm.",
-   "ask": "What is 60 cm + 50 cm?",
-   "look_for": {
-    "right": "a) 1 m 10 cm (60 + 50 = 110 cm)",
-    "mistake": "Circling 110 m."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Add all 3 red sticks and both blue sticks.",
-   "ask": "What is the total length?",
-   "look_for": {
-    "right": "9 + 9 + 9 = 27 cm. 12 + 12 = 24 cm. 27 + 24 = 51 cm.",
-    "mistake": "Adding only 9 + 12 = 21."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we add lengths, and we check the units first.", "ask": "What do we do if the units are different?", "look_for": {"right": "We convert first, then add.", "mistake": "Adding mm and cm as if they are the same."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "How many cm are in 1 m?", "look_for": {"right": "1: 100 cm. 200 cm. · 2: 16 · 3: 77 · 4: 1 m (1 m = 100 cm)", "mistake": "Writing 10 cm for 1 m."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Which is longer, 90 cm or 1 m?", "look_for": {"right": "1: 100 cm. 200 cm. · 2: 16 · 3: 77 · 4: 1 m (1 m = 100 cm)", "mistake": "Circling 90 cm because 90 is bigger than 1."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many mm are in 1 cm?", "look_for": {"right": "5: 10 mm · 6: 100 cm · 7: 71", "mistake": "Writing 100 mm for 1 cm."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 53 + 18?", "look_for": {"right": "5: 10 mm · 6: 100 cm · 7: 71", "mistake": "Writing 61: forgetting the exchange."}},
+  {"n": 6, "say": "Same unit means we add; different units means we convert first.", "ask": "What is the total of 45 cm and 63 cm?", "look_for": {"right": "108 cm. The units are the same, so I add.", "mistake": "Writes 18 cm: 4 tens + 6 tens is 10 tens, but drops the hundred."}},
+  {"n": 7, "say": "I add 53 cm and 18 cm, and 3 + 8 is 11 ones.", "ask": "What is the total height?", "look_for": {"right": "71 cm", "mistake": "Writing 61 cm: no exchange."}},
+  {"n": 8, "say": "20 mm is 2 cm, so I add 2 cm and 10 cm.", "ask": "What is 20 mm + 10 cm?", "look_for": {"right": "20 mm = 2 cm. 2 cm + 10 cm = 12 cm.", "mistake": "Writes 30 cm: adds 20 and 10 without changing mm to cm."}},
+  {"n": 9, "say": "I add 45 cm and 63 cm, then change it to m and cm.", "ask": "What is the total length?", "look_for": {"right": "108 cm = 1 m and 8 cm", "mistake": "Writing 1 m 80 cm."}},
+  {"n": 10, "say": "Add the ones, then the tens.", "ask": "What is 36 cm + 47 cm?", "look_for": {"right": "83 cm", "mistake": "Writes 713: writes 13 ones without exchanging 10 ones for a ten."}},
+  {"n": 11, "say": "23 and 17 make 40, so add them first.", "ask": "What is the total length?", "look_for": {"right": "52 cm (23 + 17 = 40, 40 + 12 = 52)", "mistake": "Writes 42 cm: gets 23 + 17 = 30, missing the exchange."}},
+  {"n": 12, "say": "Check the units in each one.", "ask": "Is 20 mm + 10 cm = 30 cm true?", "look_for": {"right": "False. True.", "mistake": "Says the first is true: adds 20 + 10 without changing mm to cm."}},
+  {"n": 13, "say": "Add the centimeters together.", "ask": "What is 34 cm + 25 cm?", "look_for": {"right": "59 cm", "mistake": "Writes 9 cm: adds only the ones."}},
+  {"n": 14, "say": "Add the ones, then the tens.", "ask": "What is 48 cm + 35 cm?", "look_for": {"right": "83 cm", "mistake": "Writes 713: writes 13 ones without exchanging 10 ones for a ten."}},
+  {"n": 15, "say": "Add the lengths, then change 100 cm to 1 m.", "ask": "What is the total length in m and cm?", "look_for": {"right": "85 + 47 = 132 cm = 1 m and 32 cm", "mistake": "Writes 132 m: forgets that 100 cm is 1 m."}},
+  {"n": 16, "say": "Change 30 mm to cm before you add.", "ask": "Is Sara right that 30 mm + 6 cm = 36 cm?", "look_for": {"right": "No. 30 mm = 3 cm. 3 cm + 6 cm = 9 cm.", "mistake": "Agrees with Sara: adds 30 and 6 without changing mm to cm."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "Is Sara right?", "look_for": {"right": "1: 59 cm · 2: 83 cm · 3: 85 + 47 = 132 cm = 1 m and 32 cm · 4: No. 30 mm = 3 cm. 3 cm + 6 cm = 9 cm.", "mistake": "3: writes 1 m 132 cm: keeps the 100 cm in the cm."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 50 mm + 8 cm?", "look_for": {"right": "1: 126 cm = 1 m and 26 cm · 2: 13 cm (50 mm = 5 cm)", "mistake": "Writing 58 without converting."}},
+  {"n": 19, "say": "Change mm to cm, or cm to m, before you add.", "ask": "Is 20 mm + 10 cm = 30 cm true or false?", "look_for": {"right": "False (12 cm). True (100 cm = 1 m).", "mistake": "Circles True first: adds 20 and 10 without changing units."}},
+  {"n": 20, "say": "Add the two ribbons to find the total.", "ask": "What is 26 cm + 14 cm?", "look_for": {"right": "40 cm", "mistake": "Writes 12 cm: subtracts instead of adding."}},
+  {"n": 21, "say": "Change 40 mm to cm first.", "ask": "What is 40 mm + 5 cm?", "look_for": {"right": "4 cm. 9 cm.", "mistake": "Writes 45 cm: adds 40 and 5 without changing mm to cm."}},
+  {"n": 22, "say": "110 cm is 1 m and 10 cm.", "ask": "What is 60 cm + 50 cm?", "look_for": {"right": "a) 1 m 10 cm (60 + 50 = 110 cm)", "mistake": "Circling 110 m."}},
+  {"n": 23, "say": "Add all 3 red sticks and both blue sticks.", "ask": "What is the total length?", "look_for": {"right": "9 + 9 + 9 = 27 cm. 12 + 12 = 24 cm. 27 + 24 = 51 cm.", "mistake": "Adding only 9 + 12 = 21."}}
+ ]}

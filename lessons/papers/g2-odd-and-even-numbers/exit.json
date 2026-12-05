@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Odd and even numbers",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Odd_and_even_numbers-exit-1",
+   "n": 1,
+   "prompt": "Circle the pairs. Is 15 odd or even?",
+   "kind": "text",
+   "answer_line": "___ pairs. ___ left over.\n15 is odd even",
+   "read_aloud": "Say: \"Circle the pairs. Is 15 odd or even?\" Point to the picture.",
+   "ccss": "2.OA.C.3",
+   "source_lesson": {
+    "title": "Odd and even numbers",
+    "url": "lessons/g2-odd-and-even-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "7 pairs. 1 left over. 15 is odd.",
+   "answer_full": "7 pairs. 1 left over. 15 is odd.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 436 142\" width=\"436\" height=\"142\"><circle cx=\"31\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"81\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"139\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"189\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"247\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"297\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"355\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"405\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"31\" cy=\"105\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"81\" cy=\"105\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"139\" cy=\"105\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"189\" cy=\"105\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"247\" cy=\"105\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"297\" cy=\"105\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"355\" cy=\"105\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> pairs. <span class=\"box\"></span> left over.</p><p class=\"frame\">15 is <span class=\"pick\">odd</span> <span class=\"pick\">even</span></p>",
+   "teacher": {
+    "introduce": "In this problem we circle pairs in 15.",
+    "ell": "Students use the stem: “There are ___ pairs and ___ left over.”",
+    "tier2": "Allow cubes to place on the objects."
+   }
+  },
+  {
+   "id": "G2_Odd_and_even_numbers-exit-2",
+   "n": 2,
+   "prompt": "18 is even. Write it as a doubles fact.",
+   "kind": "text",
+   "answer_line": "18 = ___ + ___",
+   "read_aloud": "Say: \"18 is even. Write it as a doubles fact.\"",
+   "ccss": "2.OA.C.3",
+   "source_lesson": {
+    "title": "Odd and even numbers",
+    "url": "lessons/g2-odd-and-even-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "18 = 9 + 9",
+   "answer_full": "18 = 9 + 9",
+   "work": "<p class=\"frame\">18 = <span class=\"box\"></span> + <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write 18 as a double.",
+    "ell": "Read the prompt aloud. Point to the two boxes: “the same number”.",
+    "tier2": "Allow 18 cubes and 2 cups to share."
+   }
+  }
+ ]
+}

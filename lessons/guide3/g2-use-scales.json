@@ -1,194 +1,27 @@
-{
- "slug": "g2-use-scales",
+{"slug": "g2-use-scales",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we find what each interval is worth and read a scale.",
-   "ask": "What is an interval?",
-   "look_for": {
-    "right": "The gap between 2 marks.",
-    "mistake": "Counts the marks, not the gaps."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 10 × 5?",
-   "look_for": {
-    "right": "1: 50 · 2: 8:20 · 3: 84 · 4: 3",
-    "mistake": "Writes 15 for 10 × 5: adds."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What is one quarter of 12?",
-   "look_for": {
-    "right": "1: 50 · 2: 8:20 · 3: 84 · 4: 3",
-    "mistake": "Writes 8 for box 4: takes away 4."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is 100 ÷ 10?",
-   "look_for": {
-    "right": "5: 10 · 6: 80 · 7: 70",
-    "mistake": "Writes 70 for problem 6: counts in 10s, not 20s."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What comes after 60 when we count in 20s?",
-   "look_for": {
-    "right": "5: 10 · 6: 80 · 7: 70",
-    "mistake": "Writes 61 for problem 7: counts in 1s."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Count the gaps, then divide the end number by the gaps.",
-   "ask": "If 100 has 10 gaps, what is each gap worth?",
-   "look_for": {
-    "right": "10, because 100 ÷ 10 = 10.",
-    "mistake": "Counts 11 marks instead of 10 gaps."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Count the gaps from 0 to 100.",
-   "ask": "What is each interval worth?",
-   "look_for": {
-    "right": "10",
-    "mistake": "Does 100 ÷ 11: counts the 11 marks, not the 10 gaps."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Find what each interval is worth first.",
-   "ask": "What number does the arrow point to?",
-   "look_for": {
-    "right": "60",
-    "mistake": "Writes 30: counts each gap as 10, not 20."
-   }
-  },
-  {
-   "n": 9,
-   "say": "The end number is 200, not 100.",
-   "ask": "What is each interval worth?",
-   "look_for": {
-    "right": "40",
-    "mistake": "Writes 20: does 100 ÷ 5."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Count the gaps again: there are 4.",
-   "ask": "What is each interval worth?",
-   "look_for": {
-    "right": "25",
-    "mistake": "Writes 20: counts 5 marks."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Find what each interval is worth first.",
-   "ask": "What numbers do the arrows point to?",
-   "look_for": {
-    "right": "30 and 80",
-    "mistake": "Writes 3 and 8: counts the marks."
-   }
-  },
-  {
-   "n": 12,
-   "say": "This scale starts at 100, not 0.",
-   "ask": "What number does the arrow point to?",
-   "look_for": {
-    "right": "150",
-    "mistake": "Writes 50: starts counting at 0."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Check the end number: 200 ÷ 10.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "False. It counts in 20s.",
-    "mistake": "Circles True: does not check the end number."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is 100 ÷ 2 in problem 1?",
-   "look_for": {
-    "right": "1: 50 · 2: 40 · 3: 75 · 4: 150",
-    "mistake": "Writes 4 for problem 2: counts the marks."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "What number does the arrow point to in problem 4?",
-   "look_for": {
-    "right": "1: 50 · 2: 40 · 3: 75 · 4: 150",
-    "mistake": "Writes 75 for problem 4: uses 100 as the end."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is each interval worth?",
-   "look_for": {
-    "right": "20",
-    "mistake": "Writes 5 or 25: counts the gaps or marks only."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Find what each interval is worth, then count on.",
-   "ask": "What numbers go on the marks?",
-   "look_for": {
-    "right": "20, 40, 60, 80",
-    "mistake": "Writes 10, 20, 30: counts in 10s."
-   }
-  },
-  {
-   "n": 18,
-   "say": "The end number is 200.",
-   "ask": "What number does the arrow point to?",
-   "look_for": {
-    "right": "120",
-    "mistake": "Writes 60: uses 100 as the end."
-   }
-  },
-  {
-   "n": 19,
-   "say": "There are 5 gaps, so find what each one is worth.",
-   "ask": "How does the scale count?",
-   "look_for": {
-    "right": "c) in 20s",
-    "mistake": "Circles in 5s: counts the 5 gaps."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Check the end number of each scale.",
-   "ask": "Why is Tiny wrong?",
-   "look_for": {
-    "right": "50; 100",
-    "mistake": "Writes 50 for both arrows."
-   }
-  },
-  {
-   "n": 21,
-   "say": "The end number is 200.",
-   "ask": "What number does the arrow point to?",
-   "look_for": {
-    "right": "120",
-    "mistake": "Writes 60: uses 100 as the end."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we find what each interval is worth and read a scale.", "ask": "What is an interval?", "look_for": {"right": "The gap between 2 marks.", "mistake": "Counts the marks, not the gaps."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 10 × 5?", "look_for": {"right": "1: 50 · 2: 8:20 · 3: 84 · 4: 3", "mistake": "Writes 15 for 10 × 5: adds."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is one quarter of 12?", "look_for": {"right": "1: 50 · 2: 8:20 · 3: 84 · 4: 3", "mistake": "Writes 8 for box 4: takes away 4."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 100 ÷ 10?", "look_for": {"right": "5: 10 · 6: 80 · 7: 70", "mistake": "Writes 70 for 6: counts in 10s, not 20s."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What comes after 60 when we count in 20s?", "look_for": {"right": "5: 10 · 6: 80 · 7: 70", "mistake": "Writes 61 for 7: counts in 1s."}},
+  {"n": 6, "say": "Count the gaps, then divide the end number by the gaps.", "ask": "If 100 has 10 gaps, what is each gap worth?", "look_for": {"right": "10, because 100 ÷ 10 = 10.", "mistake": "Counts 11 marks instead of 10 gaps."}},
+  {"n": 7, "say": "Count the gaps from 0 to 100.", "ask": "What is each interval worth?", "look_for": {"right": "10", "mistake": "Does 100 ÷ 11: counts the 11 marks, not the 10 gaps."}},
+  {"n": 8, "say": "Find what each interval is worth first.", "ask": "What number does the arrow point to?", "look_for": {"right": "60", "mistake": "Writes 30: counts each gap as 10, not 20."}},
+  {"n": 9, "say": "The end number is 200, not 100.", "ask": "What is each interval worth?", "look_for": {"right": "40", "mistake": "Writes 20: does 100 ÷ 5."}},
+  {"n": 10, "say": "Count the gaps again: there are 4.", "ask": "What is each interval worth?", "look_for": {"right": "25", "mistake": "Writes 20: counts 5 marks."}},
+  {"n": 11, "say": "Find what each interval is worth first.", "ask": "What numbers do the arrows point to?", "look_for": {"right": "30 and 80", "mistake": "Writes 3 and 8: counts the marks."}},
+  {"n": 12, "say": "This scale starts at 100, not 0.", "ask": "What number does the arrow point to?", "look_for": {"right": "150", "mistake": "Writes 50: starts counting at 0."}},
+  {"n": 13, "say": "Check the end number: 200 ÷ 10.", "ask": "Is Tiny right?", "look_for": {"right": "False. It counts in 20s.", "mistake": "Circles True: does not check the end number."}},
+  {"n": 14, "say": "Split the 100 into the equal gaps.", "ask": "What is each interval worth?", "look_for": {"right": "50", "mistake": "Writes 1: counts the marks, not what each is worth."}},
+  {"n": 15, "say": "Find what each interval is worth, then count on.", "ask": "What number does the arrow point to?", "look_for": {"right": "75", "mistake": "Writes 3: counts the marks, not what each is worth."}},
+  {"n": 16, "say": "The end number is 200, not 100.", "ask": "What number does the arrow point to?", "look_for": {"right": "150", "mistake": "Writes 75: uses 100 as the end."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "What number does the arrow point to in problem 3?", "look_for": {"right": "1: 50 · 2: 75 · 3: 150", "mistake": "Writes 75 for 3: uses 100 as the end."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is each interval worth?", "look_for": {"right": "20", "mistake": "Writes 5 or 25: counts the gaps or marks only."}},
+  {"n": 19, "say": "Find what each interval is worth, then count on.", "ask": "What number does the arrow point to?", "look_for": {"right": "40", "mistake": "Writes 4: counts the marks, not what each is worth."}},
+  {"n": 20, "say": "Find what each interval is worth, then count on.", "ask": "What numbers go on the marks?", "look_for": {"right": "20, 40, 60, 80", "mistake": "Writes 10, 20, 30: counts in 10s."}},
+  {"n": 21, "say": "The end number is 200.", "ask": "What number does the arrow point to?", "look_for": {"right": "120", "mistake": "Writes 60: uses 100 as the end."}},
+  {"n": 22, "say": "There are 5 gaps, so find what each one is worth.", "ask": "How does the scale count?", "look_for": {"right": "c) in 20s", "mistake": "Circles in 5s: counts the 5 gaps."}},
+  {"n": 23, "say": "Check the end number of each scale.", "ask": "Why is Tiny wrong?", "look_for": {"right": "50; 100", "mistake": "Writes 50 for both arrows."}},
+  {"n": 24, "say": "The end number is 200.", "ask": "What number does the arrow point to?", "look_for": {"right": "120", "mistake": "Writes 60: uses 100 as the end."}}
+ ]}

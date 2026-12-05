@@ -1,185 +1,25 @@
-{
- "slug": "g2-multiply-by-4",
+{"slug": "g2-multiply-by-4",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we multiply by 4 using equal groups and doubling.",
-   "ask": "What is 3 × 4?",
-   "look_for": {
-    "right": "12",
-    "mistake": "Says 6: doubles 3 only once."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 36 + 20?",
-   "look_for": {
-    "right": "1: 56 · 2: 612 · 3: 63 dirhams · 4: 8 sides",
-    "mistake": "Writing 38: adding 2 ones."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "How many sides does the shape have?",
-   "look_for": {
-    "right": "1: 56 · 2: 612 · 3: 63 dirhams · 4: 8 sides",
-    "mistake": "Writes 7 for box 4: misses a side when counting round."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is double 6?",
-   "look_for": {
-    "right": "5: 16 · 6: 12 · 7: 3",
-    "mistake": "Writing 8: adding 2."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "How many groups of 4 are there?",
-   "look_for": {
-    "right": "5: 16 · 6: 12 · 7: 3",
-    "mistake": "Answering 12: the total."
-   }
-  },
-  {
-   "n": 6,
-   "say": "To multiply by 4, double, then double again.",
-   "ask": "How many in 3 groups of 4?",
-   "look_for": {
-    "right": "3 × 4 = 12",
-    "mistake": "Says 7: adds 3 and 4 instead of counting the groups."
-   }
-  },
-  {
-   "n": 7,
-   "say": "I count 8 groups of 4 counters.",
-   "ask": "What is 8 × 4?",
-   "look_for": {
-    "right": "8 groups of 4. 8 × 4 = 32",
-    "mistake": "Writing 8: the number of groups."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Double 7 is 14, and double 14 is 28.",
-   "ask": "What is 7 × 4?",
-   "look_for": {
-    "right": "7 × 2 = 14, so 7 × 4 = 28",
-    "mistake": "Doubling once only: writing 14."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Each jump is 4, so count on in 4s.",
-   "ask": "What is 5 × 4?",
-   "look_for": {
-    "right": "12, 16, 20. 5 × 4 = 20",
-    "mistake": "Writing 13 after 12: counting in 1s."
-   }
-  },
-  {
-   "n": 10,
-   "say": "4 rows of 10 is the same as 10 columns of 4.",
-   "ask": "What two facts match the array?",
-   "look_for": {
-    "right": "4 × 10 = 40, 10 × 4 = 40",
-    "mistake": "Writes 4 × 4 = 16: uses the rows twice."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Each card is 4 dirhams, and Dora sells 9 cards.",
-   "ask": "How much money does Dora get?",
-   "look_for": {
-    "right": "9 × 4 = 36. 36 dirhams",
-    "mistake": "Writes 13 dirhams: adds 9 + 4 instead of multiplying."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Find how many pencils in 8 sets, then compare with 29.",
-   "ask": "Are there enough pencils?",
-   "look_for": {
-    "right": "8 × 4 = 32. Yes, 32 is more than 29",
-    "mistake": "Stopping at 32 and not answering yes or no."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is 5 × 4?",
-   "look_for": {
-    "right": "1: 5 · 4 · 20 · 2: 12 · 12 · 3: 7 × 4 = 28 · 4: Yes. 5 → 10 → 20, and 5 × 4 = 20",
-    "mistake": "Writes 9 for 5 × 4: adds 5 and 4."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "Is Ron right about doubling twice?",
-   "look_for": {
-    "right": "1: 5 · 4 · 20 · 2: 12 · 12 · 3: 7 × 4 = 28 · 4: Yes. 5 → 10 → 20, and 5 × 4 = 20",
-    "mistake": "Says No: doubles 5 only once and gets 10, not 20."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What two facts match the array?",
-   "look_for": {
-    "right": "4 × 5 = 20, 5 × 4 = 20",
-    "mistake": "Writing the same fact twice."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Each card is 4 dirhams, and Dora sells 9 cards.",
-   "ask": "How much money does Dora get?",
-   "look_for": {
-    "right": "9 × 4 = 36. 36 dirhams",
-    "mistake": "Writes 13 dirhams: adds 9 + 4 instead of multiplying."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Find how many pencils in 8 sets, then compare with 29.",
-   "ask": "Are there enough pencils?",
-   "look_for": {
-    "right": "8 × 4 = 32. Yes, 32 is more than 29",
-    "mistake": "Stopping at 32 and not answering yes or no."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Double 11, then double the answer again.",
-   "ask": "What is 11 × 4?",
-   "look_for": {
-    "right": "22, 44. 11 × 4 = 44",
-    "mistake": "Writes 22: doubles 11 only once."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Find how many liters in 7 bottles, then compare with 30.",
-   "ask": "Are 7 bottles enough?",
-   "look_for": {
-    "right": "7 × 4 = 28. No, 28 is less than 30",
-    "mistake": "Saying yes because 28 is close to 30."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Double 6, then double the answer again.",
-   "ask": "What is 6 × 4?",
-   "look_for": {
-    "right": "6 → 12 → 24. 6 × 4 = 24",
-    "mistake": "Writes 12: doubles 6 only once."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we multiply by 4 using equal groups and doubling.", "ask": "What is 3 × 4?", "look_for": {"right": "12", "mistake": "Says 6: doubles 3 only once."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 36 + 20?", "look_for": {"right": "1: 56 · 2: 612 · 3: 63 dirhams · 4: 8 sides", "mistake": "Writing 38: adding 2 ones."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many sides does the shape have?", "look_for": {"right": "1: 56 · 2: 612 · 3: 63 dirhams · 4: 8 sides", "mistake": "Writes 7 for box 4: misses a side when counting round."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is double 6?", "look_for": {"right": "5: 16 · 6: 12 · 7: 3", "mistake": "Writing 8: adding 2."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "How many groups of 4 are there?", "look_for": {"right": "5: 16 · 6: 12 · 7: 3", "mistake": "Answering 12: the total."}},
+  {"n": 6, "say": "To multiply by 4, double, then double again.", "ask": "How many in 3 groups of 4?", "look_for": {"right": "3 × 4 = 12", "mistake": "Says 7: adds 3 and 4 instead of counting the groups."}},
+  {"n": 7, "say": "I count 8 groups of 4 counters.", "ask": "What is 8 × 4?", "look_for": {"right": "8 groups of 4. 8 × 4 = 32", "mistake": "Writing 8: the number of groups."}},
+  {"n": 8, "say": "Double 7 is 14, and double 14 is 28.", "ask": "What is 7 × 4?", "look_for": {"right": "7 × 2 = 14, so 7 × 4 = 28", "mistake": "Doubling once only: writing 14."}},
+  {"n": 9, "say": "Each jump is 4, so count on in 4s.", "ask": "What is 5 × 4?", "look_for": {"right": "12, 16, 20. 5 × 4 = 20", "mistake": "Writing 13 after 12: counting in 1s."}},
+  {"n": 10, "say": "4 rows of 10 is the same as 10 columns of 4.", "ask": "What two facts match the array?", "look_for": {"right": "4 × 10 = 40, 10 × 4 = 40", "mistake": "Writes 4 × 4 = 16: uses the rows twice."}},
+  {"n": 11, "say": "Each card is 4 dirhams, and Dora sells 9 cards.", "ask": "How much money does Dora get?", "look_for": {"right": "9 × 4 = 36. 36 dirhams", "mistake": "Writes 13 dirhams: adds 9 + 4 instead of multiplying."}},
+  {"n": 12, "say": "Find how many pencils in 8 sets, then compare with 29.", "ask": "Are there enough pencils?", "look_for": {"right": "8 × 4 = 32. Yes, 32 is more than 29", "mistake": "Stopping at 32 and not answering yes or no."}},
+  {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "How many in 5 boxes of 4?", "look_for": {"right": "5 · 4 · 20", "mistake": "Writes 9: adds 5 and 4."}},
+  {"n": 14, "say": "Count the 4 towers of 3 cubes.", "ask": "How many cubes are there?", "look_for": {"right": "12 · 12", "mistake": "Writes 7: adds 4 and 3."}},
+  {"n": 15, "say": "Find the missing number in the fact.", "ask": "What times 4 makes 28?", "look_for": {"right": "7 × 4 = 28", "mistake": "Writes 6: stops one jump of 4 too soon."}},
+  {"n": 16, "say": "Try Ron's way with 5 × 4.", "ask": "Is Ron correct?", "look_for": {"right": "Yes. 5 → 10 → 20, and 5 × 4 = 20", "mistake": "Says No: doubles 5 only once and gets 10."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "Is Ron right about doubling twice?", "look_for": {"right": "1: 5 · 4 · 20 · 2: 12 · 12 · 3: 7 × 4 = 28 · 4: Yes. 5 → 10 → 20, and 5 × 4 = 20", "mistake": "Says No: doubles 5 only once and gets 10, not 20."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What two facts match the array?", "look_for": {"right": "4 × 5 = 20, 5 × 4 = 20", "mistake": "Writing the same fact twice."}},
+  {"n": 19, "say": "Find how many pencils in 8 sets, then compare with 29.", "ask": "Are there enough pencils?", "look_for": {"right": "8 × 4 = 32. Yes, 32 is more than 29", "mistake": "Stopping at 32 and not answering yes or no."}},
+  {"n": 20, "say": "Double 11, then double the answer again.", "ask": "What is 11 × 4?", "look_for": {"right": "22, 44. 11 × 4 = 44", "mistake": "Writes 22: doubles 11 only once."}},
+  {"n": 21, "say": "Find how many liters in 7 bottles, then compare with 30.", "ask": "Are 7 bottles enough?", "look_for": {"right": "7 × 4 = 28. No, 28 is less than 30", "mistake": "Saying yes because 28 is close to 30."}},
+  {"n": 22, "say": "Double 6, then double the answer again.", "ask": "What is 6 × 4?", "look_for": {"right": "6 → 12 → 24. 6 × 4 = 24", "mistake": "Writes 12: doubles 6 only once."}}
+ ]}

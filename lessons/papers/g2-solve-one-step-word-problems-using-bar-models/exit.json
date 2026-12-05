@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Solve one-step word problems using bar models",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_One_step_word_problems_bar_models-exit-1",
+   "n": 1,
+   "prompt": "There are 63 fish in a tank. 28 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.",
+   "kind": "text",
+   "answer_line": "___ ___ ___ = ?\n? = ___",
+   "read_aloud": "Say: \"There are 63 fish in a tank. 28 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.\" Point to the picture.",
+   "ccss": "2.OA.A.1",
+   "source_lesson": {
+    "title": "Solve one-step word problems using bar models",
+    "url": "lessons/g2-solve-one-step-word-problems-using-bar-models/",
+    "problem": "Exit 1"
+   },
+   "answer": "Bar: 63 on top, 28 and ? below. 63 − 28 = ? · ? = 35",
+   "answer_full": "Bar: 63 on top, 28 and ? below. 63 − 28 = ? · ? = 35",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 100\" width=\"308\" height=\"100\"><rect x=\"4.0\" y=\"4\" width=\"300.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"4.0\" y=\"50\" width=\"150.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"154.0\" y=\"50\" width=\"150.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
+   "work": "<div class=\"vis\"></div><p class=\"frame\"><span class=\"box\"></span> <span class=\"box sm\"></span> <span class=\"box\"></span> = ?</p><p class=\"frame\">? = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we draw the bar for the fish.",
+    "ell": "Read aloud. Point to “left”.",
+    "tier2": "Give cards 63, 28 and ? to place."
+   }
+  },
+  {
+   "id": "G2_One_step_word_problems_bar_models-exit-2",
+   "n": 2,
+   "prompt": "There were some apples. Mom bought 25 more. Now there are 61. How many apples were there at first?",
+   "kind": "text",
+   "answer_line": "? + 25 = 61\n? = ___",
+   "read_aloud": "Say: \"There were some apples. Mom bought 25 more. Now there are 61. How many apples were there at first?\" Point to the picture.",
+   "ccss": "2.OA.A.1",
+   "source_lesson": {
+    "title": "Solve one-step word problems using bar models",
+    "url": "lessons/g2-solve-one-step-word-problems-using-bar-models/",
+    "problem": "Exit 2"
+   },
+   "answer": "? + 25 = 61 · ? = 36",
+   "answer_full": "? + 25 = 61 · ? = 36",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 100\" width=\"308\" height=\"100\"><rect x=\"4.0\" y=\"4\" width=\"300.0\" height=\"46\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"154.0\" y=\"35.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">61</text><rect x=\"4.0\" y=\"50\" width=\"177.0\" height=\"46\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"92.5\" y=\"81.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"181.0\" y=\"50\" width=\"123.0\" height=\"46\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"242.5\" y=\"81.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">25</text></svg>",
+   "work": "<div class=\"vis\"></div><p class=\"frame\">? + 25 = 61</p><p class=\"frame\">? = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the apples at first.",
+    "ell": "Teach “at first”. Frame: “There were ___ apples.”",
+    "tier2": "Allow counters."
+   }
+  }
+ ]
+}

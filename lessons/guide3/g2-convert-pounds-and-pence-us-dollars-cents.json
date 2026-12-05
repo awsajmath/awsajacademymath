@@ -1,167 +1,26 @@
-{
- "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
+{"slug": "g2-convert-pounds-and-pence-us-dollars-cents",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we change riyals and dirhams into dirhams, and back.",
-   "ask": "How many dirhams make QR 1?",
-   "look_for": {
-    "right": "100 dirhams",
-    "mistake": "Thinking QR 1 is 10 dirhams."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What comes after 300 when we count in 100s?",
-   "look_for": {
-    "right": "1: 100 · 2: 400, 500 · 3: 345 · 4: 20",
-    "mistake": "Writes 310 after 300: counts on in 10s, not 100s."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What is 4 × 5?",
-   "look_for": {
-    "right": "1: 100 · 2: 400, 500 · 3: 345 · 4: 20",
-    "mistake": "Writing 9 for 4 × 5: adding."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is 50 + ___ = 100?",
-   "look_for": {
-    "right": "5: 50 · 6: 85 dh · 7: 55",
-    "mistake": "Writes 5: knows 5 tens are missing but writes 5 ones."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "How much money is 50 dh, 25 dh and 10 dh?",
-   "look_for": {
-    "right": "5: 50 · 6: 85 dh · 7: 55",
-    "mistake": "Writing 3: counting the coins."
-   }
-  },
-  {
-   "n": 6,
-   "say": "QR 1 is 100 dh, and the dirhams left stay dirhams.",
-   "ask": "How many dirhams is QR 2?",
-   "look_for": {
-    "right": "200 dirhams",
-    "mistake": "Writing 20 dirhams for QR 2."
-   }
-  },
-  {
-   "n": 7,
-   "say": "I circle coins that make 100 dh, which is QR 1.",
-   "ask": "How much money is there?",
-   "look_for": {
-    "right": "QR 1 and 72 dh",
-    "mistake": "Writing 172 riyals."
-   }
-  },
-  {
-   "n": 8,
-   "say": "QR 1 is 100 dh, so I add 100 and 65.",
-   "ask": "What is QR 1 and 65 dh in dirhams?",
-   "look_for": {
-    "right": "165 dh",
-    "mistake": "Writes 65 dh: forgets to change QR 1 into 100 dh."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Each riyal is 100 dirhams.",
-   "ask": "How much money is there in dirhams?",
-   "look_for": {
-    "right": "QR 2 and 66 dh = 266 dh",
-    "mistake": "Writing 68: counting every item as the same."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Change the riyals into dirhams first.",
-   "ask": "What is QR 3 and 7 dh in dirhams?",
-   "look_for": {
-    "right": "307 dh",
-    "mistake": "Writes 37: forgets that QR 3 is 300 dh."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Remember, QR 1 is 100 dh.",
-   "ask": "Which is equal to 150 dh?",
-   "look_for": {
-    "right": "a) QR 1 and 50 dh",
-    "mistake": "Circles QR 15: drops the 0 from 150."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Tiny writes QR 5 and 1 dh as 51 dh.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "False. QR 5 is 500 dh, so it is 501 dh.",
-    "mistake": "Says true: thinks QR 5 is 50 dh, not 500 dh."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is 718 dh in riyals and dirhams?",
-   "look_for": {
-    "right": "1: 352 dh · 2: QR 7 and 18 dh · 3: 160 dh = QR 1 and 60 dh · 4: QR 6 and 86 dh = 686 dh · 5: QR 4 and 9 dh · 6: The game. 165 dh and 650 dh: 650 − 165 = 485 dh more.",
-    "mistake": "Writing QR 71 and 8 dh."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "Which costs more, the crayons or the game?",
-   "look_for": {
-    "right": "1: 352 dh · 2: QR 7 and 18 dh · 3: 160 dh = QR 1 and 60 dh · 4: QR 6 and 86 dh = 686 dh · 5: QR 4 and 9 dh · 6: The game. 165 dh and 650 dh: 650 − 165 = 485 dh more.",
-    "mistake": "Writing QR 160 for 160 dh."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 645 dh in riyals and dirhams?",
-   "look_for": {
-    "right": "1: 224 dh · 2: QR 6 and 45 dh",
-    "mistake": "Writes 26 dh for QR 2 and 24 dh: adds 2 and 24, not 200."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Tiny writes QR 5 and 1 dh as 51 dh.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "False. QR 5 is 500 dh, so it is 501 dh.",
-    "mistake": "Says true: thinks QR 5 is 50 dh, not 500 dh."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Change QR 5 into dirhams first.",
-   "ask": "Which is equal to QR 5 and 50 dh?",
-   "look_for": {
-    "right": "b) 550 dh",
-    "mistake": "Circles 505 dh: reads 50 dh as 5 dh."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Think about how many 50 dh coins make QR 1.",
-   "ask": "How many 50 dh coins make QR 3?",
-   "look_for": {
-    "right": "6 coins. 2 coins make QR 1, so QR 3 needs 3 × 2 = 6.",
-    "mistake": "Writes 3 coins: gives one coin for each riyal."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we change riyals and dirhams into dirhams, and back.", "ask": "How many dirhams make QR 1?", "look_for": {"right": "100 dirhams", "mistake": "Thinking QR 1 is 10 dirhams."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What comes after 300 when we count in 100s?", "look_for": {"right": "1: 100 · 2: 400, 500 · 3: 345 · 4: 20", "mistake": "Writes 310 after 300: counts on in 10s, not 100s."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 4 × 5?", "look_for": {"right": "1: 100 · 2: 400, 500 · 3: 345 · 4: 20", "mistake": "Writing 9 for 4 × 5: adding."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 50 + ___ = 100?", "look_for": {"right": "5: 50 · 6: 85 dh · 7: 55", "mistake": "Writes 5: knows 5 tens are missing but writes 5 ones."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "How much money is 50 dh, 25 dh and 10 dh?", "look_for": {"right": "5: 50 · 6: 85 dh · 7: 55", "mistake": "Writing 3: counting the coins."}},
+  {"n": 6, "say": "QR 1 is 100 dh, and the dirhams left stay dirhams.", "ask": "How many dirhams is QR 2?", "look_for": {"right": "200 dirhams", "mistake": "Writing 20 dirhams for QR 2."}},
+  {"n": 7, "say": "I circle coins that make 100 dh, which is QR 1.", "ask": "How much money is there?", "look_for": {"right": "QR 1 and 72 dh", "mistake": "Writing 172 riyals."}},
+  {"n": 8, "say": "QR 1 is 100 dh, so I add 100 and 65.", "ask": "What is QR 1 and 65 dh in dirhams?", "look_for": {"right": "165 dh", "mistake": "Writes 65 dh: forgets to change QR 1 into 100 dh."}},
+  {"n": 9, "say": "Each riyal is 100 dirhams.", "ask": "How much money is there in dirhams?", "look_for": {"right": "QR 2 and 66 dh = 266 dh", "mistake": "Writing 68: counting every item as the same."}},
+  {"n": 10, "say": "Change the riyals into dirhams first.", "ask": "What is QR 3 and 7 dh in dirhams?", "look_for": {"right": "307 dh", "mistake": "Writes 37: forgets that QR 3 is 300 dh."}},
+  {"n": 11, "say": "Remember, QR 1 is 100 dh.", "ask": "Which is equal to 150 dh?", "look_for": {"right": "a) QR 1 and 50 dh", "mistake": "Circles QR 15: drops the 0 from 150."}},
+  {"n": 12, "say": "Tiny writes QR 5 and 1 dh as 51 dh.", "ask": "Is Tiny right?", "look_for": {"right": "False. QR 5 is 500 dh, so it is 501 dh.", "mistake": "Says true: thinks QR 5 is 50 dh, not 500 dh."}},
+  {"n": 13, "say": "100 dh make 1 riyal.", "ask": "What is QR 3 and 52 dh in dirhams?", "look_for": {"right": "352 dh", "mistake": "Writes 55 dh: adds 3 + 52."}},
+  {"n": 14, "say": "Every 100 dh is 1 riyal.", "ask": "What is 718 dh in riyals and dirhams?", "look_for": {"right": "QR 7 and 18 dh", "mistake": "Writing QR 71 and 8 dh."}},
+  {"n": 15, "say": "Add the coins, then write it in 2 ways.", "ask": "How much money is there?", "look_for": {"right": "160 dh = QR 1 and 60 dh", "mistake": "Writes QR 160: puts QR on the dirhams."}},
+  {"n": 16, "say": "Add the notes and coins, then write it 2 ways.", "ask": "How much money is there?", "look_for": {"right": "QR 6 and 86 dh = 686 dh", "mistake": "Writes 86 dh: forgets the QR 6."}},
+  {"n": 17, "say": "409 dh is 4 hundreds and 9 ones.", "ask": "What is 409 dh in riyals and dirhams?", "look_for": {"right": "QR 4 and 9 dh", "mistake": "Writes QR 4 and 90 dh: reads 09 as 90."}},
+  {"n": 18, "say": "Change QR 5 into dirhams first.", "ask": "Which is equal to QR 5 and 50 dh?", "look_for": {"right": "b) 550 dh", "mistake": "Circles 505 dh: reads 50 dh as 5 dh."}},
+  {"n": 19, "say": "Change both prices to dirhams, then compare.", "ask": "Which costs more, the crayons or the game?", "look_for": {"right": "The game. 650 − 165 = 485 dh more (QR 4 and 85 dh).", "mistake": "Says the crayons: thinks riyals are always more."}},
+  {"n": 20, "say": "Let's check your You Do answers.", "ask": "Which costs more, the crayons or the game?", "look_for": {"right": "1: 352 dh · 2: QR 7 and 18 dh · 3: 160 dh = QR 1 and 60 dh · 4: QR 6 and 86 dh = 686 dh · 5: QR 4 and 9 dh · 6: b) 550 dh · 7: The game. 650 − 165 = 485 dh more (QR 4 and 85 dh).", "mistake": "2: writes QR 71 and 8 dh."}},
+  {"n": 21, "say": "Work alone, then tick how you feel.", "ask": "What is 645 dh in riyals and dirhams?", "look_for": {"right": "1: 224 dh · 2: QR 6 and 45 dh", "mistake": "Writes 26 dh for QR 2 and 24 dh: adds 2 and 24, not 200."}},
+  {"n": 22, "say": "Tiny writes QR 5 and 1 dh as 51 dh.", "ask": "Is Tiny right?", "look_for": {"right": "False. QR 5 is 500 dh, so it is 501 dh.", "mistake": "Says true: thinks QR 5 is 50 dh, not 500 dh."}},
+  {"n": 23, "say": "Think about how many 50 dh coins make QR 1.", "ask": "How many 50 dh coins make QR 3?", "look_for": {"right": "6 coins. 2 coins make QR 1, so QR 3 needs 3 × 2 = 6.", "mistake": "Writes 3 coins: gives one coin for each riyal."}}
+ ]}

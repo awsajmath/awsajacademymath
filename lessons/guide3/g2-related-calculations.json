@@ -1,158 +1,25 @@
-{
- "slug": "g2-related-calculations",
+{"slug": "g2-related-calculations",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we use a fact we know to multiply and divide tens.",
-   "ask": "If 3 × 2 = 6, what is 3 × 20?",
-   "look_for": {
-    "right": "60",
-    "mistake": "Says 6: uses 3 × 2 and forgets the 2 is 2 tens."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 30 ÷ 5?",
-   "look_for": {
-    "right": "1: 20 · 2: 6 · 3: 100 · 4: 86",
-    "mistake": "Writes 5 for box 2: gives the 5, not how many 5s make 30."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What is 56 + 30?",
-   "look_for": {
-    "right": "1: 20 · 2: 6 · 3: 100 · 4: 86",
-    "mistake": "Writing 59: adding 3 ones."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What are 6 tens worth?",
-   "look_for": {
-    "right": "5: 60 · 6: 12 · 7: 3",
-    "mistake": "Writes 6 for problem 5: counts the tens but not their value."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is 15 ÷ 5?",
-   "look_for": {
-    "right": "5: 60 · 6: 12 · 7: 3",
-    "mistake": "Writes 5 for problem 7: gives the 5, not how many 5s make 15."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Each group has 2 tens, so let's count the tens in 3 groups.",
-   "ask": "What are 6 tens?",
-   "look_for": {
-    "right": "60",
-    "mistake": "Says 6: counts 6 tens but forgets each ten is 10."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Let's count 3 groups of 2.",
-   "ask": "What is 3 × 2?",
-   "look_for": {
-    "right": "6",
-    "mistake": "Writes 5: adds 3 + 2, not 3 groups of 2."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Now each group is 2 tens, not 2 ones.",
-   "ask": "What is 3 × 20?",
-   "look_for": {
-    "right": "6. 60.",
-    "mistake": "Writes 6 for 3 × 20: forgets the answer is 6 tens."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Use 14 ÷ 2 = 7 to share 14 tens.",
-   "ask": "What is 140 ÷ 2?",
-   "look_for": {
-    "right": "7. 70.",
-    "mistake": "Writes 7 for 140 ÷ 2: forgets the answer is 7 tens."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Use 4 × 3 to help with 4 × 30.",
-   "ask": "What is 4 × 30?",
-   "look_for": {
-    "right": "12. 120.",
-    "mistake": "Writes 12 for 4 × 30: forgets the answer is 12 tens."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Use 5 × 7 = 35 to help with the tens.",
-   "ask": "What is 350 ÷ 5?",
-   "look_for": {
-    "right": "350. 70. 50.",
-    "mistake": "Writes 7 for 350 ÷ 5: uses 35 ÷ 5 and forgets the tens."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Let's check Tiny's answer with tens.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No. 3 × 2 tens = 6 tens = 60.",
-    "mistake": "Says Yes: uses 3 × 2 = 6 and forgets the 2 is 2 tens."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What is 2 × 40 in problem 1?",
-   "look_for": {
-    "right": "1: 8. 80. · 2: 10. 100. · 3: 4. 40. · 4: 18. 180. · 5: c) 320 · 6: True. False (120 ÷ 4 = 30). True.",
-    "mistake": "Writes 8 for both in 1: forgets 2 × 40 is 8 tens."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "What is 4 × 80?",
-   "look_for": {
-    "right": "1: 8. 80. · 2: 10. 100. · 3: 4. 40. · 4: 18. 180. · 5: c) 320 · 6: True. False (120 ÷ 4 = 30). True.",
-    "mistake": "Circles 32 for 5: copies 4 × 8 and forgets the tens."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What is 120 ÷ 3?",
-   "look_for": {
-    "right": "1: 8. 80. · 2: 40. 12 tens ÷ 3 = 4 tens.",
-    "mistake": "Writes 4 for 2: copies 12 ÷ 3 and forgets the tens."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Think of the times fact that makes 21.",
-   "ask": "What number times 3 makes 210?",
-   "look_for": {
-    "right": "70. 40.",
-    "mistake": "Writes 7: uses 3 × 7 = 21 and forgets the tens."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Find the cost of 4 boxes first, then the change.",
-   "ask": "How much change does he get?",
-   "look_for": {
-    "right": "4 × 30 = 120 dirhams; 200 − 120 = 80 dirhams change",
-    "mistake": "Writes 120: finds the cost but not the change."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we use a fact we know to multiply and divide tens.", "ask": "If 3 × 2 = 6, what is 3 × 20?", "look_for": {"right": "60", "mistake": "Says 6: uses 3 × 2 and forgets the 2 is 2 tens."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 30 ÷ 5?", "look_for": {"right": "1: 20 · 2: 6 · 3: 100 · 4: 86", "mistake": "Writes 5 for box 2: gives the 5, not how many 5s make 30."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 56 + 30?", "look_for": {"right": "1: 20 · 2: 6 · 3: 100 · 4: 86", "mistake": "Writing 59: adding 3 ones."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What are 6 tens worth?", "look_for": {"right": "5: 60 · 6: 12 · 7: 3", "mistake": "Writes 6 for 5: counts the tens but not their value."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 15 ÷ 5?", "look_for": {"right": "5: 60 · 6: 12 · 7: 3", "mistake": "Writes 5 for 7: gives the 5, not how many 5s make 15."}},
+  {"n": 6, "say": "Each group has 2 tens, so let's count the tens in 3 groups.", "ask": "What are 6 tens?", "look_for": {"right": "60", "mistake": "Says 6: counts 6 tens but forgets each ten is 10."}},
+  {"n": 7, "say": "Let's count 3 groups of 2.", "ask": "What is 3 × 2?", "look_for": {"right": "6", "mistake": "Writes 5: adds 3 + 2, not 3 groups of 2."}},
+  {"n": 8, "say": "Now each group is 2 tens, not 2 ones.", "ask": "What is 3 × 20?", "look_for": {"right": "6. 60.", "mistake": "Writes 6 for 3 × 20: forgets the answer is 6 tens."}},
+  {"n": 9, "say": "Use 14 ÷ 2 = 7 to share 14 tens.", "ask": "What is 140 ÷ 2?", "look_for": {"right": "7. 70.", "mistake": "Writes 7 for 140 ÷ 2: forgets the answer is 7 tens."}},
+  {"n": 10, "say": "Use 4 × 3 to help with 4 × 30.", "ask": "What is 4 × 30?", "look_for": {"right": "12. 120.", "mistake": "Writes 12 for 4 × 30: forgets the answer is 12 tens."}},
+  {"n": 11, "say": "Use 5 × 7 = 35 to help with the tens.", "ask": "What is 350 ÷ 5?", "look_for": {"right": "350. 70. 50.", "mistake": "Writes 7 for 350 ÷ 5: uses 35 ÷ 5 and forgets the tens."}},
+  {"n": 12, "say": "Let's check Tiny's answer with tens.", "ask": "Is Tiny right?", "look_for": {"right": "No. 3 × 2 tens = 6 tens = 60.", "mistake": "Says Yes: uses 3 × 2 = 6 and forgets the 2 is 2 tens."}},
+  {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "What is 2 × 40?", "look_for": {"right": "8. 80.", "mistake": "Writes 8 for 2 × 40: forgets 40 is 4 tens."}},
+  {"n": 14, "say": "5 × 2 tens is 10 tens.", "ask": "What is 5 × 20?", "look_for": {"right": "10. 100.", "mistake": "Writes 10 for 5 × 20: forgets the tens."}},
+  {"n": 15, "say": "80 is 8 tens, so share 8 tens by 2.", "ask": "What is 80 ÷ 2?", "look_for": {"right": "4. 40.", "mistake": "Writes 4 for 80 ÷ 2: forgets the tens."}},
+  {"n": 16, "say": "6 × 3 tens is 18 tens.", "ask": "What is 6 × 30?", "look_for": {"right": "18. 180.", "mistake": "Writes 18 for 6 × 30: forgets the tens."}},
+  {"n": 17, "say": "Use the small fact to check each one.", "ask": "Is 120 ÷ 4 = 3 true?", "look_for": {"right": "True. False (120 ÷ 4 = 30). True.", "mistake": "Circles True for 120 ÷ 4 = 3: forgets 12 tens ÷ 4 is 3 tens."}},
+  {"n": 18, "say": "Let's check your You Do answers.", "ask": "What is 120 ÷ 4?", "look_for": {"right": "1: 8. 80. · 2: 10. 100. · 3: 4. 40. · 4: 18. 180. · 5: True. False (120 ÷ 4 = 30). True.", "mistake": "Circles True for 120 ÷ 4 = 3 in 5: forgets the tens."}},
+  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is 120 ÷ 3?", "look_for": {"right": "1: 8. 80. · 2: 40. 12 tens ÷ 3 = 4 tens.", "mistake": "Writes 4 for 2: copies 12 ÷ 3 and forgets the tens."}},
+  {"n": 20, "say": "4 × 80 is 10 times 4 × 8.", "ask": "Which is 4 × 80?", "look_for": {"right": "c) 320", "mistake": "Circles a) 32: copies 4 × 8 and forgets the tens."}},
+  {"n": 21, "say": "Think of the times fact that makes 21.", "ask": "What number times 3 makes 210?", "look_for": {"right": "70. 40.", "mistake": "Writes 7: uses 3 × 7 = 21 and forgets the tens."}},
+  {"n": 22, "say": "Find the cost of 4 boxes first, then the change.", "ask": "How much change does he get?", "look_for": {"right": "4 × 30 = 120 dirhams; 200 − 120 = 80 dirhams change", "mistake": "Writes 120: finds the cost but not the change."}}
+ ]}

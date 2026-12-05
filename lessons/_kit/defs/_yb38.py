@@ -55,6 +55,9 @@ def place(s, x, y, w=None):
 
 def thing(kind, cx, by, s):
     """an everyday object about s wide standing on the line y = by, centered on cx."""
+    if kind == "parcel":                         # Fluent Emoji package (G2 picture fixes: "the box" was drawn as a book)
+        import pictures as _pics
+        return _pics.draw("parcel", cx, by - s * 0.45, s * 0.9)
     if kind == "cube":
         c = s * 0.6
         return f'<rect x="{cx-c/2:.1f}" y="{by-c:.1f}" width="{c:.1f}" height="{c:.1f}" fill="{RED}" stroke="{INK}" stroke-width="2" data-cell="0"/>'

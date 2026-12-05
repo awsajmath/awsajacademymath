@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Understand the denominators of unit fractions",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Understand_the_denominators_of_unit_fractions-exit-1",
+   "n": 1,
+   "prompt": "Draw a circle. Split it into 4 equal parts (fourths).",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Draw a circle. Split it into 4 equal parts (fourths).\" Point to the picture.",
+   "ccss": "2.G.A.3, 3.NF.A.1",
+   "source_lesson": {
+    "title": "Understand the denominators of unit fractions",
+    "url": "lessons/g2-understand-the-denominators-of-unit-fractions/",
+    "problem": "Exit 1"
+   },
+   "answer": "A circle cut by 2 lines through the middle (like a plus sign) into 4 equal parts.",
+   "answer_full": "A circle cut by 2 lines through the middle (like a plus sign) into 4 equal parts.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" width=\"420\" height=\"230\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" fill=\"white\" stroke=\"#c9d1da\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/><circle cx=\"210.0\" cy=\"115.0\" r=\"4\" fill=\"#9aa6b2\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we draw a circle and split it into fourths.",
+    "ell": "Read the task aloud once. Show 4 fingers: fourths.",
+    "tier2": "No prompting. A round lid to draw round is fine."
+   }
+  },
+  {
+   "id": "G2_Understand_the_denominators_of_unit_fractions-exit-2",
+   "n": 2,
+   "prompt": "Complete the sentences.",
+   "kind": "text",
+   "answer_line": "denominator: ___\nshaded: 1 ___",
+   "read_aloud": "Say: \"Complete the sentences.\" Point to the picture.",
+   "ccss": "2.G.A.3, 3.NF.A.1",
+   "source_lesson": {
+    "title": "Understand the denominators of unit fractions",
+    "url": "lessons/g2-understand-the-denominators-of-unit-fractions/",
+    "problem": "Exit 2"
+   },
+   "answer": "Denominator 6. 1 sixth",
+   "answer_full": "Denominator 6. 1 sixth",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 152 133\" width=\"152\" height=\"133\"><rect x=\"0\" y=\"0\" width=\"69\" height=\"69\" fill=\"white\" stroke=\"white\" stroke-width=\"0\"/><polygon points=\"76,66.62 146.0,66.6 111.0,127.2\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"76,66.62 111.0,127.2 41.0,127.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"76,66.62 41.0,127.2 6.0,66.6\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"76,66.62 6.0,66.6 41.0,6.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"76,66.62 41.0,6.0 111.0,6.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"76,66.62 111.0,6.0 146.0,66.6\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"146.0,66.6 111.0,127.2 41.0,127.2 6.0,66.6 41.0,6.0 111.0,6.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"4\"/></svg>",
+   "work": "<p class=\"frame\">denominator: <span class=\"box\"></span></p><p class=\"frame\">shaded: <span class=\"sfrac fbox\"><span class=\"fn\">1</span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the denominator of a hexagon.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

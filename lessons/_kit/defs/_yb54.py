@@ -330,6 +330,9 @@ def checker(s=90):
 
 def clock(h, m, r=90, fs=22):
     """a clock face with hands (the angle between the hands)."""
+    from clock import clock_svg                         # the one shared clock (Tim, 4 Dec)
+    s = clock_svg(h, m, size=max(200, 2 * r + 16)).replace('px" height=', '" height=', 1).replace('px" role=', '" role=', 1)
+    return nc(s)
     c = r + 10
     b = f'<circle cx="{c}" cy="{c}" r="{r}" fill="white" stroke="{INK}" stroke-width="4"/>'
     for k in range(1, 13):

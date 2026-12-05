@@ -1,176 +1,26 @@
-{
- "slug": "g2-tell-the-time-to-5-minutes",
+{"slug": "g2-tell-the-time-to-5-minutes",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we tell the time to 5 minutes.",
-   "ask": "How many minutes is each number on the clock?",
-   "look_for": {
-    "right": "Each number is 5 minutes.",
-    "mistake": "Thinks each number is 1 minute."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 8 × 5?",
-   "look_for": {
-    "right": "1: 40 · 2: 85 dh · 3: 59 · 4: 9",
-    "mistake": "Writes 13 for 8 × 5: adds."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check each warm-up box together.",
-   "ask": "What is 18 ÷ 2?",
-   "look_for": {
-    "right": "1: 40 · 2: 85 dh · 3: 59 · 4: 9",
-    "mistake": "Writes 16 for 18 ÷ 2: takes away 2."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "How many minutes are in 1 hour?",
-   "look_for": {
-    "right": "5: 60 · 6: 35 · 7: 3",
-    "mistake": "Writes 100 for problem 5: thinks an hour is 100 minutes."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "Where does the minute hand point at quarter past 3?",
-   "look_for": {
-    "right": "5: 60 · 6: 35 · 7: 3",
-    "mistake": "Writes 15: says the minutes, not the number."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Each number is 5 minutes: right side is past, left side is to.",
-   "ask": "Which side of the clock is past?",
-   "look_for": {
-    "right": "The right side is past.",
-    "mistake": "Says the left side: mixes up past and to."
-   }
-  },
-  {
-   "n": 7,
-   "say": "The long hand is on 2, and 2 × 5 = 10.",
-   "ask": "What time is it?",
-   "look_for": {
-    "right": "10 minutes past 2",
-    "mistake": "Says 2 minutes past 2: counts 1 minute for each number."
-   }
-  },
-  {
-   "n": 8,
-   "say": "The long hand is on 7, so count on in 5s to the 12.",
-   "ask": "What time is it?",
-   "look_for": {
-    "right": "25 minutes to 5",
-    "mistake": "Says 25 minutes to 4: names the hour just gone."
-   }
-  },
-  {
-   "n": 9,
-   "say": "The long hand is on 10, so count on to the 12.",
-   "ask": "What time is it?",
-   "look_for": {
-    "right": "10 minutes to 9",
-    "mistake": "Says 10 minutes to 8: names the hour just gone, not the next hour."
-   }
-  },
-  {
-   "n": 10,
-   "say": "40 minutes, so count in 5s to 40.",
-   "ask": "Where does the long hand go?",
-   "look_for": {
-    "right": "Long hand on 8. Short hand between 10 and 11.",
-    "mistake": "Puts the long hand on 4: thinks 40 minutes means the number 4."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Find the long hand, then count in 5s from the 12.",
-   "ask": "Which time is it?",
-   "look_for": {
-    "right": "25 minutes past 3",
-    "mistake": "Circles 5 minutes past 3: reads the 5 as 5 minutes."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Quarter to 9 means 15 minutes before 9.",
-   "ask": "Where does the short hand go?",
-   "look_for": {
-    "right": "Long hand on 9. Short hand nearly at 9.",
-    "mistake": "Puts the short hand right on 9."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "What time is it in problem 1?",
-   "look_for": {
-    "right": "1: 20 minutes past 5 · 2: 5 minutes past 11 · 3: Long hand on 7 · 4: 15 minutes to 2 · 5: Both, the same time",
-    "mistake": "Writes 4 minutes past 5: counts in 1s."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "Who is correct in problem 5?",
-   "look_for": {
-    "right": "1: 20 minutes past 5 · 2: 5 minutes past 11 · 3: Long hand on 7 · 4: 15 minutes to 2 · 5: Both, the same time",
-    "mistake": "Picks only Omar: does not see that both times are the same."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "Where do the hands go for 10:40?",
-   "look_for": {
-    "right": "Long hand on 8. Short hand between 10 and 11.",
-    "mistake": "Puts the long hand on 4: thinks 40 minutes means the number 4."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Count in 5s from the 12 to the long hand.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "False. It is 10 minutes past 5.",
-    "mistake": "Circles True: counts 1 minute for each number."
-   }
-  },
-  {
-   "n": 17,
-   "say": "To is on the left side of the clock.",
-   "ask": "Where does the long hand go for 20 minutes to 4?",
-   "look_for": {
-    "right": "Long hand on 8. Short hand nearly at 4.",
-    "mistake": "Puts the long hand on 4: the past side."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Start at 10 minutes past 9, then count on 30 minutes.",
-   "ask": "What time does the lesson end?",
-   "look_for": {
-    "right": "40 minutes past 9 = 20 minutes to 10 (9:40)",
-    "mistake": "Writes 9:30: forgets the first 10 minutes."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Count in 5s from the 12 to the long hand.",
-   "ask": "What time is it?",
-   "look_for": {
-    "right": "20 minutes past 5",
-    "mistake": "Writes 4 minutes past 5: counts 1 minute for each number."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we tell the time to 5 minutes.", "ask": "How many minutes is each number on the clock?", "look_for": {"right": "Each number is 5 minutes.", "mistake": "Thinks each number is 1 minute."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 8 × 5?", "look_for": {"right": "1: 40 · 2: 85 dh · 3: 59 · 4: 9", "mistake": "Writes 13 for 8 × 5: adds."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 18 ÷ 2?", "look_for": {"right": "1: 40 · 2: 85 dh · 3: 59 · 4: 9", "mistake": "Writes 16 for 18 ÷ 2: takes away 2."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many minutes are in 1 hour?", "look_for": {"right": "5: 60 · 6: 35 · 7: 3", "mistake": "Writes 100 for 5: thinks an hour is 100 minutes, like 100 cm in a meter."}},
+  {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "Where does the minute hand point at quarter past 3?", "look_for": {"right": "5: 60 · 6: 35 · 7: 3", "mistake": "Writes 15: says the minutes, not the number."}},
+  {"n": 6, "say": "Each number is 5 minutes: right side is past, left side is to.", "ask": "Which side of the clock is past?", "look_for": {"right": "The right side is past.", "mistake": "Says the left side: mixes up past and to."}},
+  {"n": 7, "say": "The long hand is on 2, and 2 × 5 = 10.", "ask": "What time is it?", "look_for": {"right": "10 minutes past 2", "mistake": "Says 2 minutes past 2: counts 1 minute for each number."}},
+  {"n": 8, "say": "The long hand is on 7, so count on in 5s to the 12.", "ask": "What time is it?", "look_for": {"right": "25 minutes to 5", "mistake": "Says 25 minutes to 4: names the hour just gone."}},
+  {"n": 9, "say": "The long hand is on 10, so count on to the 12.", "ask": "What time is it?", "look_for": {"right": "10 minutes to 9", "mistake": "Says 10 minutes to 8: names the hour just gone, not the next hour."}},
+  {"n": 10, "say": "40 minutes, so count in 5s to 40.", "ask": "Where does the long hand go?", "look_for": {"right": "Long hand on 8. Short hand between 10 and 11.", "mistake": "Puts the long hand on 4: thinks 40 minutes means the number 4."}},
+  {"n": 11, "say": "Find the long hand, then count in 5s from the 12.", "ask": "Which time is it?", "look_for": {"right": "25 minutes past 3", "mistake": "Circles 5 minutes past 3: reads the 5 as 5 minutes."}},
+  {"n": 12, "say": "Quarter to 9 means 15 minutes before 9.", "ask": "Where does the short hand go?", "look_for": {"right": "Long hand on 9. Short hand nearly at 9.", "mistake": "Puts the short hand right on 9."}},
+  {"n": 13, "say": "Count in 5s from the 12 to the long hand.", "ask": "What time is it?", "look_for": {"right": "20 minutes past 5", "mistake": "Writes 4 minutes past 5: counts 1 minute for each number."}},
+  {"n": 14, "say": "The long hand is on 1, so count one 5.", "ask": "What time is it?", "look_for": {"right": "5 minutes past 11", "mistake": "Writes 1 minute past 11: reads the number, not counting in 5s."}},
+  {"n": 15, "say": "35 minutes means the long hand is on 7.", "ask": "Where does the short hand go for 7:35?", "look_for": {"right": "Long hand on 7. Short hand between 7 and 8.", "mistake": "Puts the short hand right on 7, not between 7 and 8."}},
+  {"n": 16, "say": "Count in 5s from the long hand on to the 12.", "ask": "How many minutes to 2 is it?", "look_for": {"right": "15 minutes to 2 (quarter to 2)", "mistake": "Writes 15 minutes to 1: names the hour just gone."}},
+  {"n": 17, "say": "Count in 5s from the 12 to the long hand.", "ask": "Is Tiny right?", "look_for": {"right": "False. 2 × 5 = 10: it is 10 minutes past 5.", "mistake": "Circles True: counts 1 minute for each number."}},
+  {"n": 18, "say": "To is on the left side of the clock.", "ask": "Where does the long hand go for 20 minutes to 4?", "look_for": {"right": "Long hand on 8. Short hand nearly at 4.", "mistake": "Puts the long hand on 4: the past side."}},
+  {"n": 19, "say": "Look at both ways to say this time.", "ask": "Who is correct, Huda or Omar?", "look_for": {"right": "Both. 50 minutes past 5 and 10 minutes to 6 are the same time.", "mistake": "Picks only Omar: does not see that both times are the same."}},
+  {"n": 20, "say": "Let's check your You Do answers.", "ask": "Who is correct in problem 7?", "look_for": {"right": "1: 20 minutes past 5 · 2: 5 minutes past 11 · 3: Long hand on 7. Short hand between 7 and 8. · 4: 15 minutes to 2 (quarter to 2) · 5: False. 2 × 5 = 10: it is 10 minutes past 5. · 6: Long hand on 8. Short hand nearly at 4. · 7: Both. 50 minutes past 5 and 10 minutes to 6 are the same time.", "mistake": "Picks only Omar for 7: does not see both times are the same."}},
+  {"n": 21, "say": "Work alone, then tick how you feel.", "ask": "Where do the hands go for 10:40?", "look_for": {"right": "Long hand on 8. Short hand between 10 and 11.", "mistake": "Puts the long hand on 4: thinks 40 minutes means the number 4."}},
+  {"n": 22, "say": "Start at 10 minutes past 9, then count on 30 minutes.", "ask": "What time does the lesson end?", "look_for": {"right": "40 minutes past 9 = 20 minutes to 10 (9:40)", "mistake": "Writes 9:30: forgets the first 10 minutes."}},
+  {"n": 23, "say": "Count in 5s from the 12 to the long hand.", "ask": "What time is it?", "look_for": {"right": "20 minutes past 5", "mistake": "Writes 4 minutes past 5: counts 1 minute for each number."}}
+ ]}
