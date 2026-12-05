@@ -1,4 +1,15 @@
-# Coordinator progress (5 Dec)
+# Coordinator progress (5 Dec, end)
+
+## Start here (next coordinator)
+- Main passes every merge-rule test (5 Dec, after 63820fb06): menus 110/0, lessonlist 3057/0, paper_player 134/0, papers_land 3939/0, home 144/0, guide_tabs 660/0, probsteps 172/0, check_guide3 0, escape_scan 0, publish --check OK. cards_test has 32 old PK fails (also on main).
+- Old sessions cannot attach awsajmath (same repo name). Some push through the old timjmills URL redirect, some get 403. Start ALL new work in new sessions with awsajmath/awsajacademymath as the source.
+- Everything from these sessions is in main: lesson-errors-4, tools-frame, player-requests, paper-pilot, cpv-lesson-fixes (+ scripts), cards-complete, domain-old-look, assessment-player, regen-engine-2, regen-strands, guide3, ops-algebra-strand, us-titles-wording, audit-assessments, warmups-ladder, stations-mockups.
+- UNSAVED: picture-fixes (session_013pHDnMiwiQbcm1jsfV6TfC) has G2 locally only (148 hand-rewritten G2 guide3 files, 16 re-checked pairs, G2 re-render). It is sending Tim a tar.gz (guide3 files + source patch + bundle). A new session on awsajmath applies it on top of picture-fixes-g2 (9f1ee79aa): merge main, re-render G2, tests. G3/G4/G5 branches conflict heavily with main; same route after G2.
+- Running: grids (session_013pHDnNh1edutCukjuzFMkP), slide grid hook + even calc grids. Merge after its tests.
+- Waiting: warmups-all (Tim's own session), then warmups-fitloop-2 on top.
+- Stations: Tim picked A with the 5 Dec decisions (SPED_ELL_DECISIONS.md "Stations timing"). Not built: start a new session for it.
+- Next jobs, not started (Tim said hold, low usage): full-screen link on every page (player already has it); K/PK4 warm-up overflow (paper-pilot measured 107 cells in ~95 lessons, mostly counter rows and number lines wider than the card; it has a check script); G3-G5 picture fixes; wording-2 (Unit test/Pre-test/Post-test wording, needs generators + re-render); render_site should call land_papers.write_parts; help pages later.
+
 
 Repo moved: awsajmath/awsajacademymath (site https://awsajmath.github.io/awsajacademymath/). Main was e600d3a9b at the start of 5 Dec.
 
