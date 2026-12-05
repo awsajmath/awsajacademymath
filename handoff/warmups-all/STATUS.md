@@ -2,6 +2,34 @@
 
 Nothing merged to main. No pull request, no Cloudflare deploy.
 
+## G1 to G5 homework: more papers on one page (5 Dec, cloud session)
+Same questions and the same homework mix (Core 8 facts + 3 This year + 3 Before, Support 6 + 3 + 2); nothing assessed
+changed and no drawing is smaller. PK4 and K papers are byte-identical. What changed:
+- **Player (paper.js) and model (fit.py) together:** a 5- or 6-digit answer box stays a quick fact (answer line up to 24
+  long; PK4 and K 18) instead of taking the full row; a "Fill in the box." fact puts its sentence beside the prompt when
+  it fits; a card that is a question, one drawing and one answer (answer line, fraction boxes, word choices, words to
+  circle) puts the drawing beside the answer when the drawing at its smallest fits (`.pbside`, `Card.beside`).
+- **checkcard.py:** "Start measuring at [box] ..." (g1-measure-in-metres, g2-measure-and-estimate-in-inches-and-feet,
+  homework Core) is now a "Fill in the box." fact with its sentence, not a card with an empty question line.
+- **scheduler.py (G1 to G5 only):** scores a paper by the column mix the player picks (`fit.score`, not the tightest
+  mix); puts This year's cards in the order that packs best; never ends worse than the mix it started from; Support
+  keeps its picture-choice cards (`pcx`, `cpic`) while another card can be swapped; when no one swap helps, every Before
+  card is swapped at once for a smaller one (a Before row packs as a facts grid only when every card is a quick fact); a
+  paper still short of room tries again (other review cards, the Before swaps last, every Before card swapped first,
+  and once the way the swaps ran before: the tightest mix, cards sized at half the row) and keeps the best try.
+- Merged with warmups-all at d23587d00 (Support picture choices, the PK4 and K one-page work): PK4 and K run exactly
+  their own code from there (renders identical to d23587d00's), G1 to G5 run `_fit_home_g15`.
+
+Model (fit.paper_fit) over one page, homework Core / Support, landed papers before (78f2c89ea), then after:
+G1 34/25 then 9/4; G2 38/19 then 12/2; G3 16/8 then 4/0; G4 30/24 then 9/1; G5 12/36 then 9/11 (242 then 61). Against
+78f2c89ea, 80 papers now fit that did not; 2 that fit now do not (g5-measure-and-classify-angles and
+g5-pie-charts-with-percentages homework Core, 1.2 and 7.3 mm over) and 3 over both times are further over
+(g4-read-and-plot-coordinates, g5-find-the-area-of-a-rectangle-with-fractional-side-lengths, g5-the-first-quadrant,
+homework Core): the model changed under them, and no swap order tried brings back the old mix.
+Warm-ups 0 over before and after. Of the 11 G5 Support papers still over, 10 fit without their double ten frame fact
+pictures (kept as they are). Still over: tall charts and grids (pictograms, block diagrams, coordinate grids, pie
+charts) on Core. NOT measured in a browser (none in the cloud session): the side-by-side layouts need a pagecount.html run.
+
 ## PK4 and K papers onto one page: wide-picture facts on 2 columns, a wider card search (5 Dec, cloud session)
 Goal: as many PK4 and K papers on one printed page as the layout allows, with nothing dropped and no picture smaller.
 Composition unchanged (homework Core 5 Facts + 3 This year + 1 Before, Support 2 + 3 + 2; fluency every week; clocks
