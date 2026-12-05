@@ -25,7 +25,8 @@ before a paper spills onto a second page. What it follows from paper.js:
     (paper.js .pp-fpic, spanning 2 columns when wider than one): PK4 to G2 (from 5 Dec, CAL fside) the prompt on its own
     line, then the picture and the answer box side by side when the picture, the gap and the box fit the card's width
     (a 20 mm dot card beside a 20 mm box in a third-width card: 34.5 mm tall, it was 55.3), else, and always in G3 to G5,
-    the picture on its own line above the answer; without pic_mm (as landed at 7c536cfe4) it is an ordinary drawing, so
+    the picture on its own line above the answer; a fact with pic_span 2 (PK4 and K from 5 Dec, scheduler._arrange_facts;
+    paper.js data-span) spans at least 2 columns, its picture and box side by side 8 mm apart; without pic_mm (as landed at 7c536cfe4) it is an ordinary drawing, so
     the card is not a quick fact and its block is not the facts grid;
   * a Support choice that is a picture with its number (base-ten blocks or a ten frame, <div><svg>..</svg><span>83</span>
     </div>; paper.js picFace, from 5 Dec, before which only the number printed): the picture 12 mm tall (PIC_MM) at its
@@ -334,6 +335,7 @@ class Card:
         self.head, self.head_x, self.head_text = [self.prompt], 0.0, self.prompt
         self.figs = []            # [fig]
         self.fpic = None          # a quick fact's small picture: (height mm, aspect)
+        self.span = 1             # columns of the facts grid the fact takes at least (item pic_span, with a picture only)
         self.side = bool(CAL['fside']) and grade in ('PK', 'K', 'G1', 'G2')   # paper.js body.pfside: picture beside the box
         self.ans = []             # answer blocks: ('aline', [items...]) ('frac', fb) ('ol', [texts]) ('circle', [faces]) ('pcx', info) ('clk', n) ('wl',) ('cpic', [parts])
         self.line = 0             # the answer line's length as fitPrint counts it (text + 4 per digit space)
@@ -346,6 +348,10 @@ class Card:
             if svg and ph:                            # a quick fact's picture (paper.js .pp-fpic): ph mm tall, above the answer
                 m = re.match(r'<svg\b[^>]*?\bwidth="([\d.]+)"[^>]*?\bheight="([\d.]+)"', svg)
                 self.fpic = (ph, float(m.group(1)) / float(m.group(2)) if m else 1)
+                # pic_span 2 (5 Dec): the fact takes 2 columns of the facts grid, so a wide picture (a ten frame, a long
+                # dot row) has its answer box beside it (paper.js data-span, lay() gfSpan)
+                try: self.span = max(int(it.get('pic_span') or 1), 1)
+                except (TypeError, ValueError): self.span = 1
             elif svg:
                 f = fig_of(svg)
                 if f: self.figs.append(f)
@@ -665,8 +671,9 @@ class Card:
             # and the answer line's widest item fit the card; else the picture centered on its own line, the answer below
             pw = min(self.fpic[0] * self.fpic[1], inner)
             ch = self._head_h(L)
-            if pw + cgap + minc <= inner + .01:
-                rem = inner - pw - cgap
+            sg = 8 if gf and self.span > 1 else cgap      # a fact on 2 columns: the pair centered, 8 mm apart (paper.js data-span)
+            if pw + sg + minc <= inner + .01:
+                rem = inner - pw - sg
                 ah = flow([(min(w, rem) if t is None else w, h, t, f, p) for w, h, t, f, p in its], rem, 2, .5 if gf else 1) if its else 0
                 return ch + rgap + max(self.fpic[0], ah)
         ch = self._head_h(L) + (rgap + self.fpic[0] if self.fpic else 0)
@@ -714,12 +721,12 @@ class Card:
 
 # ------------------------------------------------------------------------------------------------ the page
 def gf_spans(cards, young, n):
-    """Columns each quick fact takes in a facts grid n to a row (paper.js lay(): a Fill in the box fact spans 2; a fact
-    wider than its column(s) spans 2, or the row)."""
+    """Columns each quick fact takes in a facts grid n to a row (paper.js lay(): a Fill in the box fact spans 2, a fact
+    with pic_span 2 too; a fact wider than its column(s) spans 2, or the row)."""
     col = (BODY_W - (n - 1) * CAL['gap']) / n
     out = []
     for cd in cards:
-        s = min(2 if cd.fact == 2 else 1, n)
+        s = min(max(2 if cd.fact == 2 else 1, cd.span), n)
         if CAL["minc"]:
             mw = cd.min_width(True, young)
             if mw > s * col + (s - 1) * CAL["gap"] + .3: s = 2 if mw <= 2 * col + CAL["gap"] + .3 else n
