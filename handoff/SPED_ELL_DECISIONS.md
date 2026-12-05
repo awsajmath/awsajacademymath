@@ -371,3 +371,10 @@ New (5 Dec):
 - **Domain "at a glance" strip** (domain/pacing page: Standard, Priority and Essential pacing; lessons row, units row, other lessons, legend): every square, unit bar and dashed "other lesson" box opens a pop-up for what it stands for: the lesson (title, date or week, Slides / PDF / Print, Teach and Parts) or the unit (its lessons and its assessments). **Show the assessments on the strip too** (pre-assessment and post-assessment, and any rung or strand assessment, marked in place) for each pacing, also with pop-ups (open, print, Google Form).
 - **Intervention pathway:** the same for its similar strip (critical path and full chain): each rung and lesson opens a pop-up with the lesson or assessment.
 - **Buttons on the problem:** the Steps button and the Regenerate (Easier / Same / Harder) and Practice buttons sit inside the problem box they belong to, in every view (slides, PDF view, sheets, papers). Not in a side column beside the page where they line up with the wrong problem (Tim's screenshot: "Warm 1" and "Warm 2" Steps buttons both beside problem 2 in the PDF view).
+
+## Steps start from the beginning (Tim, 5 Dec, night; screenshot: "Count in 5s. 35, 40, 45, [ ]" Steps started at 45)
+1. **Sequences and patterns start from the first number:** the line starts at 35; one +5 hop to 40, one to 45, then the last hop lands on the empty box, which fills with 50.
+2. **One hop per Next:** each press shows one hop with its rule label (+5) and the number it lands on; the matching number in the problem lights up at the same time.
+3. **Predict before the answer:** a "What comes next?" step names the rule and shows a dashed hop to a "?" box; the next press reveals the answer and fills the problem's answer box.
+4. **Every problem type starts from its starting point:** addition from the first number, counting from the first object, missing numbers from the first given number, coordinates from 0, column methods from the ones. No step skips ahead.
+5. **Number lines in Steps:** ticks only where hops land, every landing labelled; given numbers in blue like the problem, the answer in green; no unlabelled ticks.
