@@ -68,6 +68,13 @@
 .pp-chsvg{display:inline-flex}.pp-chsvg svg{width:300px;height:auto;max-height:300px}
 .pp-circle .pp-chsvg svg{width:340px}
 .pp-done .pp-circle span.pp-right .pp-chsvg{outline:6px solid #C62828;border-radius:20px}
+/* a picture with its number (paper.js picFace: base-ten blocks or a ten frame, the number under or over it): one height
+   for every choice of the question, so the rods match; a very wide one shrinks into the card */
+.pp-circle:has(.pp-chpic){flex-wrap:wrap;gap:24px 40px}
+.pp-circle span:has(> .pp-chpic){display:flex;max-width:100%}
+.pp-chpic{display:flex;flex-direction:column;align-items:center;gap:10px;max-width:100%;font-size:90px;line-height:1.1}
+.pp-cpic{display:block;max-width:100%}.pp-cpic svg{height:150px;width:auto;max-width:100%;display:block}.pp-cnum{white-space:nowrap}
+.pp-done .pp-circle span.pp-right:has(> .pp-chpic){border-radius:20px;padding:0;outline-offset:10px}
 /* a quiz's answer area (item.work): words to circle in place, write lines, small drawings in a line */
 .pp-pick{display:inline-block;border:3px solid #8a939d;border-radius:40px;padding:0 24px;margin:0 8px;line-height:1.3}
 .pp-done .pp-pick.pp-right{border-color:#C62828;color:#C62828;outline:4px solid #C62828;outline-offset:3px}

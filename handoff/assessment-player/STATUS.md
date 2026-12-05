@@ -9,6 +9,7 @@ Branch `assessment-player`, merged with origin/main (b76b0cf04) and origin/weekl
   - Facts go 4 to a row (3 in PK4 and K), all one width. Each review block picks 2 or 3 to a row; a card takes a full row only when its drawing can't keep its minimum size in a column.
   - Drawings share the room by need: one common height, at most half the card (two thirds when room is left). Spare room goes into the drawings, then into the last review block; never a blank band.
   - Long thin picture choices sit one under the other from the same left edge. Four or more roundish ones go 2 x 2.
+  - (5 Dec) A Support choice that is a picture with its number (base-ten blocks or a ten frame, K to G4 "Circle the greater number") prints both: the picture 12 mm tall at its own width (one scale for the question, so the rods match), the number under or over it at the answer line's size, side by side on one line. Before, only the number printed. fit.py measures it the same way; `check_prompt_text.js` flags a dropped choice picture (PIC).
   - Pages fill in order. The header is one line.
 - Homework answer strip: the answers upside down at the bottom of the student paper only.
 - Shared clock: every clock in a paper is redrawn with `AwsajClock.clockSVG` (hour hand blue, minute hand red), on slides and in print. The player loads `lessons/paper/clock.js`, an exact copy of `lessons/_kit/clock.js` (lessons/_kit is not on the live site); a test checks the two files are the same.

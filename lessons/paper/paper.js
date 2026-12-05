@@ -218,7 +218,14 @@
   const isSvg = x => /^\s*<svg[\s>]/i.test(String(x || ''));
   // a stacked fraction choice (data-fr="3/4" or "1 3/4", warm-up banks): drawn with its bar, from the numbers only
   const frFace = x => { const m = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(frOf(x)); return m && `<span class="pp-fr">${m[1] ? esc(m[1]) : ''}<span class="frac"><i>${esc(m[2])}</i><u>${esc(m[3])}</u></span></span>`; };
-  const chFace = x => (isSvg(x) ? `<span class="pp-chsvg">${x}</span>` : frFace(x) || esc(plain(x)));
+  // a picture WITH its number (Support banks: base-ten blocks or a ten frame, the number under or over it, as
+  // <div style=..><svg>..</svg><span>83</span></div>): both, in the bank's order, the picture 12 mm tall on paper (one
+  // scale for every choice of a question, so the rods match) and the number at the answer line's size (it printed only
+  // the number, 5 Dec). fit.py Card._circle measures it the same way.
+  const isPicCh = x => !isSvg(x) && /^\s*<div\b[^>]*>[\s\S]*<svg[\s>]/i.test(String(x || ''));
+  const picFace = x => '<span class="pp-chpic">' + String(x).replace(/^\s*<div\b[^>]*>|<\/div>\s*$/gi, '').split(/(<svg\b[\s\S]*?<\/svg>)/i)
+    .map(p => /^<svg/i.test(p) ? `<span class="pp-cpic">${p}</span>` : plain(p) ? `<span class="pp-cnum">${esc(plain(p))}</span>` : '').join('') + '</span>';
+  const chFace = x => (isSvg(x) ? `<span class="pp-chsvg">${x}</span>` : isPicCh(x) ? picFace(x) : frFace(x) || esc(plain(x)));
   // the right choice: an index (warm-up builder) or the choice's words
   const rightIx = o => typeof o.answer === 'number' ? o.answer : o.choices.findIndex(c => plain(c).toLowerCase() === String(o.answer).toLowerCase());
   // the key's steps: the builder's own steps, else the parts of answer_full (no invented working), then the answer
@@ -515,6 +522,11 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-circle.pcx.pstack{flex-direction:column;align-items:flex-start;gap:2mm}.pp-circle.pstack .pp-chsvg > svg{height:calc((var(--fh) - (var(--n) - 1) * 2mm) / var(--n))}.pp-circle.pstack span{flex:none!important}.pp-chsvg.clk > svg{flex:none;width:45mm;height:45mm;max-width:none;max-height:none}.pp-circle span:has(.clk){flex:none}.pp-circle:has(.clk){flex-wrap:wrap;gap:1mm}.pp-card:has(.clk){padding-left:1.5mm;padding-right:1.5mm}.pp-circle:has(.clk) span{padding:0}.pp-chsvg > svg{width:100%;max-width:30mm;height:auto;max-height:30mm}
 .pp-pick{display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 .8mm;line-height:1.5;font-weight:700}
 .pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
+/* a picture with its number (picFace): the picture 12 mm tall, the number under or over it at the answer line's size; the
+   choice is a flex box (no line box of the circle's 1.6x font around it), 1 mm padding each side. fit.py Card.ans_h cpic. */
+.pp-circle span:has(> .pp-chpic){display:flex;flex:none;padding:0 1mm}.pp-circle .pp-chpic,.pp-circle .pp-chpic span{padding:0}
+.pp-chpic{display:flex;flex-direction:column;align-items:center;gap:1mm;max-width:100%;font:400 var(--lf) Andika,sans-serif;line-height:1.15}
+.pp-cpic{display:block;max-width:100%}.pp-cpic > svg{height:12mm;width:auto;max-width:100%;display:block}.pp-cnum{white-space:nowrap}
 .pp-fpic{flex:none;width:100%;height:var(--ph);display:flex;align-items:center;justify-content:center;min-width:0}.pp-fpic > svg{height:100%;width:auto;max-width:100%;display:block}
 /* PK4 to G2 (body.pfside): a quick fact with a picture puts its answer box BESIDE the picture (picture left, box right,
    both centered on one line under the prompt) when both fit the card's width; a picture too wide for that (ten frames,
@@ -525,6 +537,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-pic img{max-width:100%;max-height:var(--fh,60mm);display:block;margin:0 auto}
 .pkey .pp-right{color:#C62828;font-weight:700}
 .pkey .pp-circle span.pp-right,.pkey .pp-pick.pp-right{outline:0.6mm solid #C62828;outline-offset:.6mm;border-radius:50%}
+.pkey .pp-circle span.pp-right:has(> .pp-chpic){border-radius:2mm}
 .pkey .pp-pick.pp-right{border-color:#C62828;border-radius:3mm}
 .pans{margin-top:auto;border-top:0.4mm dashed #999;padding-top:1.2mm;font:400 9pt Lexend,sans-serif;color:#444}
 .pans div{transform:rotate(180deg);text-align:center;line-height:1.45}.pans b{margin-right:1.5mm}.pans span{white-space:nowrap}
@@ -613,6 +626,11 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
           w = Math.max(w, Math.min(hmin * ar, 186)); });
         c.querySelectorAll('.pp-circle').forEach(x => { const n = x.querySelectorAll('.pp-chsvg').length; if (!n) return;
           w = Math.max(w, x.classList.contains('pstack') ? 40 : x.classList.contains('p2') ? 2 * 20 + 3 : x.querySelector('.clk') ? n * 45 + (n - 1) + 3 - 6 : n * 25 + (n - 1) * 3); });   // clocks: 1 mm apart, 1.5 mm card padding
+        // pictures with their numbers (picFace): side by side on one line, each 12 mm tall at its own width, 1 mm padding
+        // each side, 2 mm apart (at most the page's width; past it they wrap)
+        c.querySelectorAll('.pp-circle').forEach(x => { const p = x.querySelectorAll('.pp-chpic'); if (!p.length) return;
+          const pw = [...p].map(q => [...q.querySelectorAll('.pp-cpic > svg')].reduce((m, sv) => Math.max(m, 12 * (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1)), 0) + 2);
+          w = Math.max(w, Math.min(pw.reduce((a, b) => a + b, 0) + (p.length - 1) * 2, 186)); });
         c.dataset.minw = w ? Math.ceil(w + 6) : 0;
         // a quick fact's picture: its width at its height, with the card's padding (a facts column it needs)
         c.querySelectorAll('.pp-fpic').forEach(p => { const sv = p.querySelector('svg'); if (!sv) return;

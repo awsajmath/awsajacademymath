@@ -13,6 +13,8 @@
      FRAC     a stacked fraction (.sfrac, .frac, data-fr) that the card does not draw stacked (it would read 12, not 1/2);
      BOX      an answer box of the item's work (.box) that the card does not draw (.pp-box);
      PICK     a word to circle (.pick) or a choice (.ch) of the work that the card does not show;
+     PIC      a choice's picture (an <svg> choice, or a Support choice that is a picture with its number) that the card's
+              choices do not draw (5 Dec: base-ten blocks and ten frames printed their number only);
      ENTITY   a character reference (&#8202;, &amp;) printed as its letters.
    Prints each problem with the paper and the question, the counts per grade, and exits 1 when anything is lost. */
 'use strict';
@@ -192,6 +194,14 @@ function checkItem(P, it, isKey) {
     if (po < ps) probs.push(['PICK', `${ps - po} of ${ps} words to circle not shown`]);
     const cs = count(o.work, '.ch'), co = out.querySelectorAll('.pp-chs span').length;
     if (co < cs) probs.push(['PICK', `${cs - co} of ${cs} choices not shown`]);
+  }
+  // a choice's picture (an <svg> choice, or a Support choice <div><svg>..</svg><span>83</span></div>): drawn in the card's
+  // choices (.pp-circle, .pp-choices), not only its number (5 Dec: base-ten blocks and ten frames printed the number only)
+  if (o.work == null && o.choices.length) {
+    const outer = b => b.querySelectorAll('svg').filter(sv => !sv.parentElement || !sv.parentElement.closest('svg'));
+    const ps = o.choices.reduce((s, c) => s + outer(parseHTML(String(c)).body).length, 0);
+    const po = out.querySelectorAll('.pp-circle, .pp-choices').reduce((s, b) => s + outer(b).length, 0);
+    if (po < ps) probs.push(['PIC', `${ps - po} of ${ps} choice pictures not drawn`]);
   }
   const ent = shown.match(/&(?:#x?[0-9a-f]+|[a-z]+);/gi);
   if (ent) probs.push(['ENTITY', ent.join(' ')]);
