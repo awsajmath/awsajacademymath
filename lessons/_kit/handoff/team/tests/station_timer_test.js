@@ -53,7 +53,7 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     ok(/stationtimer\.js/.test(pl), 'the player loads the shared timer (player.js)');
     ok(/AwsajStationTimer/.test(st) && !/endAt|clearInterval\(tick|setT\(function \(x\)/.test(st), 'home/stations.js uses the shared timer and has no timer of its own');
     ok(!/new Audio|AudioContext|speechSynthesis|<audio/.test(src), 'no sound');
-    ok(!/—/.test(src) && !/\bTA\b/.test(src), 'no em dashes, no "TA"');
+    ok(!/\u2014/.test(src) && !/\bTA\b/.test(src), 'no em dashes, no "TA"');
   }
 
   // ---------- real clock: start on the Stations page, the player shows the same round
@@ -139,7 +139,7 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     const P0 = await p.evaluate(() => ({ mins: [...document.querySelectorAll('#stPanel [data-st-min]')].map(x => x.textContent + (x.getAttribute('aria-pressed') === 'true' ? '*' : '')).join(), groups: [...document.querySelectorAll('#stPanel [data-st-groups]')].map(x => x.textContent + (x.getAttribute('aria-pressed') === 'true' ? '*' : '')).join(), rot: [...document.querySelectorAll('#stPanel .st-rot li')].map(x => x.innerText.replace(/\s+/g, ' ')), text: document.getElementById('stPanel').innerText }));
     ok(P0.mins === '15*,18,20' && P0.groups === '2,3*', 'minutes 15 / 18 / 20 (15), groups 2 / 3 (3) ' + P0.mins + ' ' + P0.groups);
     ok(P0.rot.length === 3 && /Group 1 Lesson/.test(P0.rot[0]) && /Group 2 Independent practice/.test(P0.rot[1]) && /Group 3 Small group instruction/.test(P0.rot[2]), 'round 1: which group goes where ' + JSON.stringify(P0.rot));
-    ok(/instructional assistant/.test(P0.text) && !/—|\bTA\b|\btest\b/i.test(P0.text), 'panel wording: instructional assistant, no em dashes, "TA" or "test"');
+    ok(/instructional assistant/.test(P0.text) && !/\u2014|\bTA\b|\btest\b/i.test(P0.text), 'panel wording: instructional assistant, no em dashes, "TA" or "test"');
     const small = await p.evaluate(() => [...document.querySelectorAll('#stPanel button, #stChip')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 40 || r.width < 40); }).map(e => e.textContent.trim() || e.getAttribute('aria-label')));
     ok(!small.length, 'touch targets 40 px or more ' + small.join(', '));
     await p.click('#stPanel [data-st-act=start]'); await p.clock.runFor(61000);
