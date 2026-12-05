@@ -106,7 +106,8 @@
     // scripted: a number sequence from its first number; base-ten pieces counted one by one (Tim, 5 Dec, night)
     if (!src.example) { const keys = src.keys || [];
       const sq = seqOf(src, P, keys); if (sq) return sq;
-      const bt = b10Of(src, P, A, keys); if (bt) return bt; }
+      const bt = b10Of(src, P, A, keys); if (bt) return bt;
+      const sm = sumOf(src, P, keys); if (sm) return sm; }
     // coordinates: a point on the plane (its pair in the answer, or the pair to plot): start at 0, hop across, hop up
     const plane = planeOf(src, P, A, S);
     if (plane) return plane;
@@ -266,6 +267,20 @@
     const toks = cells.map(o => o.label === '' ? null : +String(o.label).replace(/,/g, ''));
     return toks.some(x => x == null) && toks.filter(x => x != null).length >= 2 ? toks : null;
   }
+  // "200 + 50 = □" whose own steps say nothing ("Box 1.", "The answer."): start at the first number, hop, land on the answer
+  const EMPTY_STEP = /^\s*(box \d+|the answer|answer|work it out|solve|done)\.?\s*$/i;
+  function sumOf(src, P, keys) {
+    const m = /^\s*(\d[\d,]*)\s*([+−-])\s*(\d[\d,]*)\s*=\s*□\s*\.?\s*$/.exec(P); if (!m) return null;
+    if (src.steps.some(x => !EMPTY_STEP.test(x.text || ''))) return null;
+    const a = +m[1].replace(/,/g, ''), b = +m[3].replace(/,/g, ''), d = m[2] === '+' ? b : -b, r = a + d;
+    if (!b || r < 0 || (keys.length && !near(+String(keys[0]).replace(/,/g, ''), r))) return null;
+    const M = seqScript([a, r], [1], d), op = d > 0 ? '+' : '−';
+    M.script[0] = Object.assign({}, M.script[0], { say: `We start at ${fmt(a)}.`, ask: 'Where do we start? How big is the jump?' });
+    M.script[1] = Object.assign({}, M.script[1], { text: `Jump ${op} ${fmt(b)}. Where do we land? ${fmt(a)} ${op} ${fmt(b)} = ?`, say: `We jump ${op} ${fmt(b)} from ${fmt(a)}. Where do we land?`, ask: 'Where do we land?',
+      look: { right: fmt(r), mistake: `Jumping ${op} 1 instead of ${op} ${fmt(b)}.` } });
+    M.script[2] = Object.assign({}, M.script[2], { say: `${fmt(a)} ${op} ${fmt(b)} = ${fmt(r)}. We write ${fmt(r)}.` });
+    return M;
+  }
   function seqScript(vals, blanks, d) {
     const n = vals.length, isB = i => blanks.includes(i), s0 = vals.findIndex((_, i) => !isB(i)), D = Math.abs(d), op = sgn(d);
     const script = [], views = [], ticks = {}, hops = [];
@@ -382,6 +397,16 @@
     const low = P.toLowerCase();
     let N = keys.length === 1 && /^\d[\d,]*$/.test(keys[0]) ? +String(keys[0]).replace(/,/g, '') : null;
     if (N == null && !keys.length) { const a = ansCore(A).replace(/,/g, ''); if (/^\d+$/.test(a)) N = +a; }
+    // "□ hundreds □ tens □ ones. The number is □": a box per place, then the number (the places' boxes fill as each is counted)
+    let boxAt = null;
+    if (N == null && keys.length >= 3 && keys.length <= 4 && keys.every(k => /^\d+$/.test(k))) {
+      const ks = keys.map(Number), last = ks[ks.length - 1], ds = ks.slice(0, -1);
+      if (ds.every(d => d < 10) && +ds.join('') === last && /hundreds?|tens/.test(low)) { N = last; boxAt = [null, null, null]; ds.forEach((d, i) => { boxAt[3 - ds.length + i] = i; }); boxAt.n = ds.length; }
+      // "□ + □ + □ = □" with the places' values (200 + 30 + 3 = 233)
+      const pj = x => x >= 100 && x % 100 === 0 && x < 1000 ? 0 : x >= 10 && x % 10 === 0 && x < 100 ? 1 : x >= 1 && x < 10 ? 2 : -1;
+      if (N == null && ds.every(x => pj(x) >= 0) && ds.reduce((t, x) => t + x, 0) === last && new Set(ds.map(pj)).size === ds.length && ds.every((x, i) => !i || pj(x) > pj(ds[i - 1])) && /[+]/.test(P)) {
+        N = last; boxAt = [null, null, null]; ds.forEach((x, i) => { boxAt[pj(x)] = i; }); boxAt.n = ds.length; boxAt.expanded = true; }
+    }
     if (N == null || N < 1 || N >= 1000 || !Number.isInteger(N)) return null;
     if (nums(P).some(x => near(x, N))) return null;
     if (/compare|greater|less|round|partition|value of|digit|more than|fewer|order|biggest|smallest|\d\s*[+×÷−-]\s*\d|which number is (not|shown in)|true or false|odd|even/.test(low)) return null;
@@ -405,9 +430,10 @@
     const b10w = /hundreds?|tens\b|ones\b|flats?|rods?|cubes?|base[- ]?ten|counters?/.test(low + ' ' + src.steps.map(s => s.text).join(' ').toLowerCase());
     if (N < 10 || /how many (hundreds|tens|ones)\b/.test(low)) return null;
     if (!own && !(stated.length && sum === N) && !(about && b10w)) return null;
-    return b10Script(N, own, src.pic, counters, stated.length > 0 && sum === N && !own);
+    return b10Script(N, own, src.pic, counters, stated.length > 0 && sum === N && !own, boxAt);
   }
-  function b10Script(N, own, pic, counters, statedOnly) {
+  function b10Script(N, own, pic, counters, statedOnly, boxAt) {
+    const fillAt = j => boxAt && boxAt[j] != null ? { fill: [boxAt[j]] } : {};
     const dig = [Math.floor(N / 100), Math.floor(N / 10) % 10, N % 10], top = dig[0] ? 0 : dig[1] ? 1 : 2;
     // the pieces in counting order: hundreds, then tens, then ones (the picture's own objects in reading order)
     const pieces = [[], [], []];
@@ -421,7 +447,7 @@
       const d = dig[j];
       if (!d) {
         if (dig.slice(j + 1).some(x => x)) { chart[j] = 0; nowP = j; nowSet = [];
-          script.push({ text: `No ${W(j)}s. Write 0 in the ${W(j)}s.`, say: `There are no ${W(j)}s, so we write 0 in the ${W(j)}s place.`, ask: `How many ${W(j)}s are there?` }); snap(); }
+          script.push(Object.assign({ text: `No ${W(j)}s. Write 0 in the ${W(j)}s.`, say: `There are no ${W(j)}s, so we write 0 in the ${W(j)}s place.`, ask: `How many ${W(j)}s are there?` }, fillAt(j))); snap(); }
         continue;
       }
       for (let q = 0; q < d; q++) {
@@ -434,14 +460,14 @@
         const one = first ? (own ? `Each ${piece(j)} is ${fmt(B10V[j])}. ` : `One ${piece(j)} is ${fmt(B10V[j])}. `) : '';
         script.push({ text: `${head}${vals.map(fmt).join(', ')}.${tail}`, say: `${first ? one : ''}${together ? 'We count on together: ' : ''}${vals.map(fmt).join(', ')}.${tail}`,
           ask: first && j === top ? `What is one ${piece(j)} worth? How many are there?` : first ? `We have ${fmt(run - B10V[j])}. Now we count on in ${fmt(B10V[j])}s. What comes next?` : '',
-          look: lastOfPlace ? { right: `${d} ${Ws(j, d)}: the ${W(j)}s digit is ${d}.`, mistake: j < 2 ? `Counting each ${piece(j)} as 1.` : '' } : null, lit: [] });
+          look: lastOfPlace ? { right: `${d} ${Ws(j, d)}: the ${W(j)}s digit is ${d}.`, mistake: j < 2 ? `Counting each ${piece(j)} as 1.` : '' } : null, lit: [], ...(lastOfPlace ? fillAt(j) : {}) });
         snap({ together });
         if (together) break;
       }
     }
     chart.forEach((c, j) => { if (j >= top && c == null) chart[j] = 0; });
     nowP = -1; nowSet = [];
-    script.push({ text: `The number is ${fmt(N)}. Write ${fmt(N)}.`, say: `${dig.slice(top).map((d, i) => `${d} ${Ws(top + i, d)}`).join(', ')} make ${fmt(N)}. We write ${fmt(N)}.`, look: { right: fmt(N), mistake: '' }, fill: [0] });
+    script.push({ text: `The number is ${fmt(N)}. Write ${fmt(N)}.`, say: `${dig.slice(top).map((d, i) => `${d} ${Ws(top + i, d)}`).join(', ')} make ${fmt(N)}. We write ${fmt(N)}.`, look: { right: fmt(N), mistake: '' }, fill: [boxAt ? boxAt.n : 0] });
     snap({ final: true });
     return { kind: 'b10', vis: own ? 'b10pic' : 'b10', N, dig, top, own: !!own, ownP: own || null, pic: own ? pic : null, pieces, counters, views, script, ans: fmt(N) };
   }
@@ -922,7 +948,8 @@
       const dir = x2 >= x1 ? 1 : -1;
       s += `<path d="M${x2},${Y} l${-dir * 14},-12 M${x2},${Y} l${-dir * 2},-18" stroke="${col}" stroke-width="${sw - 1}" stroke-linecap="round" fill="none"/>`;
       const lab = (p.op === '-' ? '−' : '+') + fmt(h.size);
-      s += isNow ? tag(mx, Y - hgt - 8, lab, 'now', 30) : T(mx, Y - hgt - 6, lab, ` text-anchor="middle" font-size="28" fill="${color}" font-weight="700"`);
+      // a jump of a size the problem gives ("24 − 10": the 10) is labelled in the given blue
+      s += isNow ? tag(mx, Y - hgt - 8, lab, 'now', 30) : T(mx, Y - hgt - 6, lab, ` text-anchor="middle" font-size="28" fill="${GIVEN.some(g => near(g, h.size)) ? C.given : color}" font-weight="700"`);
     });
     // a missing jump: its size is the answer, green over the hops
     if (st.final && p.blank === 'b' && p.hops.length) s += tag((X(p.start) + X(lastTo0(p))) / 2, 34, (p.op === '-' ? '−' : '+') + fmt(Math.abs(lastTo0(p) - p.start)), 'res', 32);
@@ -931,7 +958,7 @@
     const minGap = 70; let placed = [];
     [...shown].sort((a, b) => a - b).forEach(v => {
       const x = X(v);
-      let role = v === p.start && st.showStart ? (st.startRole || 'given') : GIVEN.some(g => near(g, v)) && !near(v, p.ans) ? 'given' : 'done';
+      let role = v === p.start && st.showStart ? (st.startRole || 'given') : GIVEN.some(g => near(g, v)) && (p.blank === 'b' || !near(v, p.ans)) ? 'given' : 'done';
       if (st.lit.some(y => near(y, v))) role = role === 'given' ? 'givennow' : 'now';
       if (st.final && (p.blank === 'a' ? near(v, p.start) : !p.blank && near(v, lastTo))) role = 'res';
       const dy = placed.some(px => Math.abs(px - x) < minGap) ? 44 : 0; placed.push(x);
@@ -1283,7 +1310,8 @@
     const h = (GP[q] || {}).html || '', m = /<h4>How to do it<\/h4>\s*<ol>([\s\S]*?)<\/ol>/.exec(h);
     if (!m) {
       // "How to do it" written as one paragraph: "1. Ones first: ... 2. Tens: ... 3. Read the answers."
-      const pm = /<h4>How to do it<\/h4>\s*<p>([\s\S]*?)<\/p>/.exec(h); if (!pm) return null;
+      // (or under "Teaching point": "1. Find the 100 counters: 4. 2. Find the 10 counters: 1. ...")
+      const pm = /<h4>How to do it<\/h4>\s*<p>([\s\S]*?)<\/p>/.exec(h) || /<h4>Teaching point<\/h4>\s*<p>(1\.\s[\s\S]*?)<\/p>/.exec(h); if (!pm) return null;
       const t = clean(pm[1]), at = []; let want = 1, r; const re = /(?:^|\s)(\d{1,2})\.\s+(?=\S)/g;
       while ((r = re.exec(t))) if (+r[1] === want) { at.push([r.index + r[0].length, r.index]); want++; }
       if (at.length < 2) return null;
@@ -1404,6 +1432,20 @@
 
   /* ---------------------------------------------------------------- each problem: its steps */
   const S = { list: [], byQ: {}, open: null };
+  // a problem with no steps of its own (no engine, paper or guide steps) that is a number sequence or base-ten pieces to count
+  function ownSrc(it) {
+    if (it.own !== undefined) return it.own ? Object.assign({}, it.own, { steps: it.own.steps.slice() }) : null;
+    it.own = null;
+    try {
+      const tnode = it.tpl ? (() => { const d = document.createElement('div'); d.appendChild(it.tpl.content.cloneNode(true)); return d; })() : it.el;
+      const text = textOf(tnode), keys = boxesOf(tnode).map(b => b.an).filter(Boolean);
+      if (!keys.length) return null;
+      const own = { from: 'own', label: 'Steps', prompt: text, answer: (it.ans || '').replace(/^\s*answer:\s*/i, ''), steps: [{ text: '', change: '' }], keys };
+      const pc = picOf(it.el.querySelector('.wvis, .pvis, .cvis, .evis, .vis')); if (pc) own.pic = pc;
+      if (seqOf(own, own.prompt, keys) || b10Of(own, own.prompt, own.answer, keys)) it.own = own;
+    } catch (e) { }
+    return ownSrc(it);
+  }
   async function resolve(it) {
     if (it.data) return it.data;
     const tnode = it.tpl ? (() => { const d = document.createElement('div'); d.appendChild(it.tpl.content.cloneNode(true)); return d; })() : it.el;
@@ -1415,6 +1457,8 @@
       if (p) src = { from: 'engine', label: 'Steps', prompt: text, answer: String(p.answer || ''), steps: p.steps.map(s => stepOf(s)), type: it.m.type }; }
     if (!src && it.paper) src = { from: 'paper', label: 'Steps', prompt: text, answer: String(it.paper.item.paper_answer || it.paper.item.answer || ''), steps: it.paper.steps, kind: it.paper.item.kind };
     if (!src && it.guide) src = { from: 'guide', label: 'Steps', prompt: text, answer: ans.replace(/^\s*answer:\s*/i, ''), steps: it.guide, type: it.m ? it.m.type : '' };
+    // no steps of its own: the problem itself, when it is a sequence or base-ten pieces (never a worked example of another one)
+    if (!src) src = ownSrc(it);
     if (!src && it.m) {
       try { const Rg = await window.AwsajRegen.engine(); const p = Rg.example(it.m.type, it.m.params, 'v1');
         src = { from: 'example', label: 'Worked example like this one', prompt: clean((p.prompt || '') + ' ' + String(p.frame || '').replace(/\[\]/g, ' □ ')), answer: String(p.answer || ''), steps: p.steps.map(s => stepOf(s)), type: it.m.type, example: true };
@@ -2004,7 +2048,7 @@
     // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
-    _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _pic: el => picOf(el), colors: C, ready: false
+    _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _pic: el => picOf(el), _item: q => S.byQ[q], colors: C, ready: false
   };
 
   /* ---------------------------------------------------------------- start */
@@ -2026,7 +2070,7 @@
       S.byQ[q] = it; S.list.push(it);
     });
     const finish = () => {
-      S.list = S.list.filter(it => { if (it.m || it.guide || it.paper) return true; delete S.byQ[it.q]; return false; });
+      S.list = S.list.filter(it => { if (it.m || it.guide || it.paper || ownSrc(it)) return true; delete S.byQ[it.q]; return false; });
       S.list.forEach(placeButton);
       window.AwsajSteps.ready = true;
       try { window.dispatchEvent(new Event('probsteps:ready')); } catch (e) { }
