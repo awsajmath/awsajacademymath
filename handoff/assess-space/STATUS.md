@@ -1,6 +1,6 @@
 # assess-space: assessment white space (NEXT_JOBS 1f)
 
-Branch `assess-space`, cut from origin/main 6e5fdaab3. Tim (5 Dec night): "there is still a lot of wasted white space
+Branch `assess-space`, cut from origin/main 6e5fdaab3, merged with origin/main 9b40cac57 for the tests. Tim (5 Dec night): "there is still a lot of wasted white space
 above the problems that could be used." Layout only: every item is unchanged.
 
 ## What changed
@@ -47,8 +47,8 @@ the old place value pilot pages (pre/post), the CPV quizzes, slides and the Step
   by more than 3 px (median about 6.7 px, 1.8 mm; most 26.9 px, 7 mm): keys whose red answer note is a stacked
   fraction (G3 to G5 fractions, some measurement and geometry keys). On main those key pictures were sized before the
   note was moved under the prompt and ran past their box; now they fit the box under the note.
-- Overflow: no page overflows that did not already on main (45 key pages flag their old answer-note overhang on main
-  too).
+- Overflow: no new overflow. 45 key pages flag content past the page body, each on the same page as on main (the
+  existing key notes); no student page overflows.
 - PDFs: 1,236 re-printed from the new HTML (students and keys with their teacher notes).
 - Paper cut-outs: re-cut for 141 assessment folders (4,097 items, 0 problems); 4,091 PNGs changed.
 
@@ -87,8 +87,18 @@ Every other field of every item (prompts, answers, accepted forms, CCSS, numbers
 - `k-addsub10-standard-pre-p1-before.png` / `-after.png`: Kindergarten unit assessment.
 - `g2-addsub-standard-post-p1-before.png` / `-after.png`: Grade 2 unit assessment.
 
-## Tests
-See the table in the final commit message section below (run on the merge of this branch with the latest origin/main).
+## Tests (on the merge with origin/main 9b40cac57, repo served with python3 -m http.server 9237 / 9238)
+
+| Test | Result |
+|---|---|
+| menus / lessonlist / paper_player / papers_land | 110/0, 3057/0, 134/0, 8156/0 |
+| home / guide_tabs / probsteps | 167/0, 660/0, 228/0 |
+| fullscreen_link / station_timer / regen_buttons | 77/0, 87/0, 110/0 |
+| check_guide3.py | 935 lessons, 21,352 slides: 0 failures |
+| escape_scan_test.py | 4,229 pages, 0 failed |
+| publish.py --check | OK (0.879 of 1 GB) |
+
+(station_timer and regen_buttons were run again on port 9238: the first server stopped at its time limit mid-run.)
 
 ## Questions for Tim
 1. g4-multiplication-and-division-a: each hop chart at full size is about 112 mm tall, so items 1 and 2 now have a page
