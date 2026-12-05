@@ -1,0 +1,170 @@
+// The Intervention pathway in the grade level look (Tim, 5 Dec; handoff/intervention-look/PLAN.md; lessons/intervention/pathway.js).
+// On 3 strand pages (geometry, measurement, operations-algebra), all grades open, Full chain:
+//  - order top to bottom: the strand assessment (1 Before the unit) first, then one card per grade from PK4 to Grade 5,
+//    each with 2 First day (rung pre-assessment), its lessons in chain order, then 3 Last day · STOP (rung post-assessment)
+//  - a grade marker on the left of each grade; every lesson row has the grade's colour as its side bar and a tinted card
+//  - every lesson row: Sheet (when the lesson has one), Slides, Print, Group, HW, Parts and the paperclip, on the row
+//  - every button is clicked: every link it opens resolves (local files exist on disk and answer 200 from the server;
+//    outside links are well-formed https URLs); Parts and every paperclip open their pop-up, and every link in them is
+//    checked the same way; the paperclips hold no presentation / student sheet / print / extra practice and no Tools
+//  - a real click on Slides opens the lesson in a new tab; Critical path hides the non-critical steps; Close all folds
+//  - wording: no em dash, "instructional assistant" (never "TA"), "assessment" (never "test")
+// In the home app (index.html), the same ladder in the Intervention pathway, and its Parts button opens the home Parts dialog.
+//   python3 -m http.server PORT   (repo root)   then   node lessons/_kit/handoff/team/tests/intervention_look_test.js PORT
+'use strict';
+const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
+const { chromium } = require(PW);
+const fs = require('fs'), path = require('path'), http = require('http');
+const ROOT = path.resolve(__dirname, '../../../../..');
+const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8841), B = `http://127.0.0.1:${PORT}/`;
+const STRANDS = ['geometry', 'measurement', 'operations-algebra'];
+const GO = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
+let passes = 0, fails = 0;
+const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
+
+// a link: local -> the file on disk (and the paper player's src / pdf too); outside -> a well-formed https URL
+const head = u => new Promise(res => { const r = http.request(u, { method: 'HEAD' }, x => { res(x.statusCode); x.resume(); }); r.on('error', () => res(0)); r.end(); });
+const seen = new Map();
+async function linkOk(href) {
+  if (seen.has(href)) return seen.get(href);
+  let u; try { u = new URL(href); } catch (e) { seen.set(href, 'bad url'); return 'bad url'; }
+  let bad = '';
+  if (u.host === `127.0.0.1:${PORT}`) {
+    const f = path.join(ROOT, decodeURIComponent(u.pathname)), file = u.pathname.endsWith('/') ? path.join(f, 'index.html') : f;
+    if (!fs.existsSync(file)) bad = 'no file ' + u.pathname;
+    for (const k of ['src', 'pdf']) { const v = u.searchParams.get(k); if (v && !fs.existsSync(path.join(ROOT, v))) bad = 'no ' + k + ' ' + v; }
+    if (!bad) { const st = await head(u.origin + u.pathname); if (st !== 200) bad = 'HTTP ' + st + ' ' + u.pathname; }
+  } else if (u.protocol !== 'https:' || !/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(u.hostname) || /\s/.test(href)) bad = 'not a well-formed https link';
+  seen.set(href, bad); return bad;
+}
+
+(async () => {
+  const b = await chromium.launch();
+  for (const S of STRANDS) {
+    const L = S;
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } });
+    await ctx.addInitScript(() => { try { if (!sessionStorage.getItem('ilInit')) { localStorage.clear(); sessionStorage.setItem('ilInit', '1'); } } catch (e) { } });
+    const p = await ctx.newPage(), errs = [];
+    p.on('pageerror', e => errs.push(String(e))); p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errs.push(m.text()); });
+    await p.goto(B + `lessons/intervention/${S}/`); await p.waitForSelector('.pw-rung', { timeout: 20000 }); await p.waitForTimeout(400);
+    // Critical path is the default: the non-critical steps are hidden
+    const crit = await p.evaluate(() => [...document.querySelectorAll('.pw-step:not(.crit)')].every(e => getComputedStyle(e).display === 'none'));
+    ok(crit, `${L}: Critical path hides the non-critical steps`);
+    await p.click('[data-view=full]'); await p.click('[data-oc="1"]'); await p.waitForTimeout(200);
+    // order and structure
+    const st = await p.evaluate(() => {
+      const tl = document.querySelector('.pw-ladder'), secs = [...tl.children];
+      const pw = { first: secs[0] && secs[0].dataset.before !== undefined, grades: secs.slice(1).map(x => x.dataset.grade) };
+      pw.cards = secs.slice(1).map(sec => { const it = sec.querySelector('.ll-items'), kids = [...it.children].map(k => k.classList.contains('pwl-card') ? 'card' : k.classList.contains('pwl-fold') ? 'fold' : k.classList.contains('pw-body') ? 'body' : k.classList.contains('ll-ue') ? 'stop' : '?');
+        const rows = [...sec.querySelectorAll('.pw-body .ll-ls')], u = getComputedStyle(sec.querySelector('.pwl-card')).getPropertyValue('--u').trim();
+        const bar = rows.map(r => getComputedStyle(r).borderLeftColor), tint = getComputedStyle(sec.querySelector('.pwl-card')).backgroundColor;
+        const steps = [...sec.querySelectorAll('[data-step]')].map(x => +x.dataset.step);
+        return { g: sec.dataset.grade, kids: kids.join(','), mk: (sec.querySelector('.rail .pwl-mk') || {}).textContent, pre: /First day/i.test(sec.querySelector('.pwl-card .as-unit .as-when').textContent),
+          stop: /Last day · STOP/i.test(sec.querySelector('.ll-ue .as-stop .as-when').textContent), n: rows.length, bars: new Set(bar).size, tint, u, steps };
+      });
+      pw.strand = /Before the unit/i.test(secs[0].querySelector('.as-strand .as-when').textContent) && /Form A/.test(secs[0].textContent) && /Form B/.test(secs[0].textContent);
+      return pw;
+    });
+    ok(st.first && st.strand, `${L}: the strand assessment (1 Before the unit, Form A and Form B) comes first`);
+    ok(st.grades.length >= 4 && st.grades.every((g, i) => !i || GO.indexOf(g) > GO.indexOf(st.grades[i - 1])), `${L}: one card per grade, low to high (${st.grades.join(' ')})`);
+    ok(st.cards.every(c => c.kids === 'card,fold,body,stop' && c.pre && c.stop), `${L}: each grade: First day card, its lessons, then Last day · STOP ${JSON.stringify(st.cards.map(c => c.kids))}`);
+    ok(st.cards.every(c => c.mk && c.mk.trim() === (c.g === 'PK' ? 'PK4' : c.g)), `${L}: a grade marker on the left of each grade`);
+    ok(st.cards.every(c => c.n > 0 && c.bars === 1 && c.u && !/rgba\(0, 0, 0, 0\)/.test(c.tint)), `${L}: every lesson row has its grade's side bar; the grade cards are tinted`);
+    ok(st.cards.every(c => c.steps.every((n, i) => !i || n > c.steps[i - 1])), `${L}: lessons in chain order`);
+    // every row's buttons
+    const rows = await p.evaluate(() => [...document.querySelectorAll('.pw-body .ll-ls')].map(r => ({ id: r.dataset.lessonRow, none: !!r.querySelector('.ll-none'),
+      btns: [...r.querySelectorAll('.ll-lb > *')].map(x => (x.dataset.clip !== undefined || x.dataset.clipNone !== undefined) ? 'Clip' : x.textContent.trim().replace(/ · coming$/, '')),
+      bo: [...r.querySelectorAll('.pwl-bo a')].map(a => a.href) })));
+    const built = rows.filter(r => !r.none);
+    ok(built.length > 10, `${L}: ${built.length} lesson rows`);
+    const want = btns => { const x = btns.filter(t => t !== 'Sheet'); return x.join(',') === 'Slides,Print,Group,HW,Parts,Clip' && (btns[0] === 'Sheet' ? btns.length === 7 : true); };
+    const badRows = built.filter(r => !want(r.btns));
+    ok(!badRows.length, `${L}: every row has Sheet, Slides, Print, Group, HW, Parts and the paperclip, in that order (${badRows.slice(0, 2).map(r => r.id + ':' + r.btns.join('|')).join('; ')})`);
+    // click every link button: a capturing listener records where it goes (and stops the new tab), then the link is checked
+    await p.evaluate(() => { window.__went = []; document.addEventListener('click', e => { const a = e.target.closest('a'); if (a && a.closest('.pw-ladder')) { window.__went.push(a.href); e.preventDefault(); } }, true); });
+    const nA = await p.evaluate(() => { const as = [...document.querySelectorAll('.pw-ladder a')]; as.forEach(a => a.click()); return as.length; });
+    const went = await p.evaluate(() => window.__went);
+    ok(went.length === nA && nA > built.length * 4, `${L}: every link on the ladder clicked (${went.length} of ${nA})`);
+    const badL = []; for (const h of went) { if (/#step-/.test(h) && new URL(h).pathname === new URL(p.url()).pathname) continue; const e = await linkOk(h); if (e) badL.push(h + ' ' + e); }
+    ok(!badL.length, `${L}: every row and assessment link opens (${badL.length} bad: ${badL.slice(0, 3).join('; ')})`);
+    const steps = await p.evaluate(() => [...document.querySelectorAll('.pwl-bo a')].map(a => a.getAttribute('href')));
+    const badSteps = []; for (const h of steps) { const [pth, id] = h.split('#'); if (!pth) { if (!(await p.evaluate(i => !!document.getElementById(i), id))) badSteps.push(h); } else { const sl = pth.replace(/^\.\.\//, '').replace(/\/$/, ''); const pj = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/intervention/pathways.json'), 'utf8')); const s2 = pj.strands.find(x => x.id === sl); if (!s2 || !s2.rungs.some(r => r.steps.some(x => 'step-' + x.step === id))) badSteps.push(h); } }
+    ok(!badSteps.length, `${L}: every "Builds on" / "Needed for" link goes to a real step (${badSteps.slice(0, 3).join(', ')})`);
+    // every paperclip: opens, its links resolve, nothing that is on the row, no Tools
+    const clips = await p.evaluate(() => [...document.querySelectorAll('.pw-body [data-clip]')].map(c => c.dataset.clip));
+    const clipBad = [], clipForbidden = []; let clipLinks = 0, opened = 0;
+    for (const k of clips) {
+      await p.click(`.pw-body [data-clip="${k}"]`);
+      const R = await p.evaluate(() => { const P = document.querySelector('.pwl-pop'); return P ? { links: [...P.querySelectorAll('a')].map(a => [a.textContent.trim(), a.href]), secs: [...P.querySelectorAll('[data-clip-sec]')].map(s => s.dataset.clipSec), txt: P.innerText } : null; });
+      if (R) opened++;
+      if (R) for (const [t, h] of R.links) { clipLinks++; const e = await linkOk(h); if (e) clipBad.push(k + ' ' + t + ' ' + e); if (/^(Presentation|Student sheet|Print)/i.test(t) || /#slides|#print|sheet\.pdf$|extra\.pdf$|toytheater|polypad|mathlearningcenter|mathsbot|didax|digital-tools/.test(h)) clipForbidden.push(k + ' ' + t); }
+      if (R && (R.secs.some(s => /TOOLS/.test(s)) || /—/.test(R.txt) || /\bTA\b/.test(R.txt))) clipForbidden.push(k + ' section/wording');
+      await p.keyboard.press('Escape');
+    }
+    ok(clips.length > 0 && opened === clips.length, `${L}: every paperclip opens (${opened} of ${clips.length})`);
+    ok(!clipBad.length, `${L}: every paperclip link is well-formed and opens (${clipLinks} links; ${clipBad.slice(0, 3).join('; ')})`);
+    ok(!clipForbidden.length, `${L}: no presentation, student sheet, print, extra practice or Tools in the paperclips; no em dash, no "TA" (${clipForbidden.slice(0, 3).join('; ')})`);
+    // Parts: every Parts button opens its pop-up; its links resolve
+    const parts = await p.evaluate(() => [...document.querySelectorAll('.pw-body [data-parts]')].map(x => x.dataset.parts));
+    const partBad = []; let partOpen = 0;
+    for (const pp of parts) {
+      await p.click(`.pw-body [data-parts="${pp}"]`); await p.waitForSelector('.pwl-pop [data-part-row]', { timeout: 5000 }).catch(() => { });
+      const ls = await p.evaluate(() => { const P = document.querySelector('.pwl-pop'); return P ? { rows: P.querySelectorAll('[data-part-row]').length, links: [...P.querySelectorAll('a')].map(a => a.href) } : null; });
+      if (ls && ls.rows === 5) partOpen++;
+      if (ls) for (const h of ls.links) { const e = await linkOk(h); if (e) partBad.push(pp + ' ' + e); }
+      await p.keyboard.press('Escape');
+    }
+    ok(parts.length === built.length && partOpen === parts.length, `${L}: every Parts button opens Warm-up, Lesson, Exit ticket, Homework, Practice (${partOpen} of ${parts.length})`);
+    ok(!partBad.length, `${L}: every Parts link opens (${partBad.slice(0, 3).join('; ')})`);
+    // the Checklist chip of each grade, and More assessments
+    const ck = await p.evaluate(() => { const strand = !!document.querySelector('[data-before] a.as-b');
+      return [...document.querySelectorAll('.pw-rung')].map(r => [!!r.querySelector('.pwl-card .k .as-ck'), strand || !!r.querySelector('.pwl-card .as-strip a.as-b, .ll-ue a.as-b')]); });
+    ok(ck.every(([has, any]) => has === any) && ck.some(([h]) => h), `${L}: a Checklist chip on every grade card that has an assessment (${ck.filter(x => x[0]).length} of ${ck.length})`);
+    await p.click('.pwl-card .k .as-ck'); await p.waitForTimeout(100);
+    ok(await p.evaluate(() => !!document.querySelector('.as-pop')), `${L}: the Checklist opens`);
+    await p.keyboard.press('Escape');
+    // a real click on Slides: a new tab on the lesson (the capturing listener is gone after a reload)
+    await p.reload(); await p.waitForSelector('.pw-rung'); await p.click('[data-oc="1"]'); await p.waitForTimeout(200);
+    const a = await p.$('.pw-body [data-open-lesson]'), want2 = await a.getAttribute('href');
+    const [tab] = await Promise.all([ctx.waitForEvent('page'), a.click()]);
+    await tab.waitForLoadState('domcontentloaded').catch(() => { });
+    ok(new URL(tab.url()).pathname === new URL(want2, p.url()).pathname, `${L}: Slides opens the lesson in a new tab (${new URL(tab.url()).pathname})`);
+    await tab.close();
+    // Close all folds every grade; the fold bar opens one
+    await p.click('[data-oc="0"]'); await p.waitForTimeout(100);
+    ok(await p.evaluate(() => [...document.querySelectorAll('.pw-rung')].every(r => r.dataset.open === '0' && getComputedStyle(r.querySelector('.pw-body')).display === 'none' && getComputedStyle(r.querySelector('.pwl-fold')).display !== 'none')), `${L}: Close all folds the lessons, the fold bar shows`);
+    await p.click('.pw-rung .pwl-fold'); await p.waitForTimeout(100);
+    ok(await p.evaluate(() => document.querySelector('.pw-rung').dataset.open === '1'), `${L}: the fold bar opens its grade`);
+    // wording and targets
+    const txt = await p.evaluate(() => document.getElementById('pw').innerText);
+    ok(!/—/.test(txt) && !/\bTA\b|teaching assistant/i.test(txt) && !/\btests?\b|pre-test|post-test/i.test(txt), `${L}: wording: no em dash, no "TA", no "test"`);
+    ok(await p.evaluate(() => [...document.querySelectorAll('.pw-ladder .ll-b, .pw-ladder .as-b, .pw-rh, .pwl-fold')].filter(e => e.offsetParent).every(e => e.getBoundingClientRect().height >= 44)), `${L}: buttons at least 44 px tall`);
+    ok(!errs.length, `${L}: no page errors ${JSON.stringify(errs.slice(0, 3))}`);
+    await ctx.close();
+  }
+  // the home app: the same ladder in the Intervention pathway
+  {
+    const L = 'home app';
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 900 } });
+    const p = await ctx.newPage(), errs = [];
+    p.on('pageerror', e => errs.push(String(e)));
+    await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
+    await p.goto(B + 'index.html'); await p.waitForSelector('#maTop', { timeout: 30000 });
+    await p.click('[data-nav=home]').catch(() => { }); await p.waitForTimeout(300);
+    await p.click('[data-pathway=intervention]'); await p.waitForSelector('#maStrands [data-strand]');
+    await p.click('#maStrands [data-strand=geometry]'); await p.waitForSelector('#maStrand .pw-rung', { timeout: 20000 });
+    const h = await p.evaluate(() => ({ before: !!document.querySelector('#maStrand [data-before]'), cards: document.querySelectorAll('#maStrand .pwl-card').length, rows: document.querySelectorAll('#maStrand .pw-body .ll-ls').length, clips: document.querySelectorAll('#maStrand [data-clip]').length }));
+    ok(h.before && h.cards >= 4 && h.rows > 10 && h.clips > 0, `${L}: the strand's ladder in the grade level look ${JSON.stringify(h)}`);
+    await p.click('#maStrand .pw-rung[data-grade=G1] .pw-rh');
+    await p.click('#maStrand .pw-rung[data-grade=G1] [data-parts]'); await p.waitForSelector('#maParts [data-part-row]', { timeout: 10000 }).catch(() => { });
+    ok(await p.evaluate(() => !!document.querySelector('#maParts [data-part-row=lesson]')), `${L}: Parts opens the home Parts dialog`);
+    await p.keyboard.press('Escape'); await p.waitForTimeout(100);
+    await p.click('#maStrand .pw-rung[data-grade=G1] [data-clip]'); await p.waitForTimeout(100);
+    ok(await p.evaluate(() => !!document.querySelector('.pwl-pop [data-clip-sec]')), `${L}: the paperclip opens`);
+    ok(!errs.length, `${L}: no page errors ${JSON.stringify(errs.slice(0, 3))}`);
+    await ctx.close();
+  }
+  await b.close();
+  console.log(`intervention_look_test: ${passes} passed, ${fails} failed`);
+  process.exit(fails ? 1 : 0);
+})();
