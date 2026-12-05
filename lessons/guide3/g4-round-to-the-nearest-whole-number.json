@@ -123,7 +123,7 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What is 2.4 to the nearest whole number?",
    "look_for": {
-    "right": "1: 2 · 2: 16 · 3: 4; 10 · 4: a) 7.5 and b) 8.4 · 5: 3,086 · 6: QR 13 · 7: 5.5 and 6.4 · 8: False. Halfway rounds up: 10.",
+    "right": "2",
     "mistake": "Writes 3 for 2.4: always rounds up."
    }
   },
@@ -132,12 +132,75 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 2.4 to the nearest whole number?",
    "look_for": {
-    "right": "1: 2 · 2: 16 · 3: 4; 10 · 4: a) 7.5 and b) 8.4 · 5: 3,086 · 6: QR 13 · 7: 5.5 and 6.4 · 8: False. Halfway rounds up: 10.",
+    "right": "16",
     "mistake": "Writes 3 for 2.4: always rounds up."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 2.4 to the nearest whole number?",
+   "look_for": {
+    "right": "4; 10",
+    "mistake": "Writes 3 for 2.4: always rounds up."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 2.4 to the nearest whole number?",
+   "look_for": {
+    "right": "a) 7.5 and b) 8.4",
+    "mistake": "Writes 3 for 2.4: always rounds up."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 2.4 to the nearest whole number?",
+   "look_for": {
+    "right": "3,086",
+    "mistake": "Writes 3 for 2.4: always rounds up."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 2.4 to the nearest whole number?",
+   "look_for": {
+    "right": "QR 13",
+    "mistake": "Writes 3 for 2.4: always rounds up."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 2.4 to the nearest whole number?",
+   "look_for": {
+    "right": "5.5 and 6.4",
+    "mistake": "Writes 3 for 2.4: always rounds up."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 2.4 to the nearest whole number?",
+   "look_for": {
+    "right": "False. Halfway rounds up: 10.",
+    "mistake": "Writes 3 for 2.4: always rounds up."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 2.4 to the nearest whole number?",
+   "look_for": {
+    "right": "1: 2 · 2: 16 · 3: 4; 10 · 4: a) 7.5 and b) 8.4 · 5: 3,086 (1 tenth is less than 5 tenths) · 6: QR 13 · 7: 5.5 and 6.4 · 8: False. 9.5 is halfway, and halfway rounds up: 10.",
+    "mistake": "Writes 3 for 2.4: always rounds up."
+   }
+  },
+  {
+   "n": 23,
    "say": "Work alone and show me what you learned today.",
    "ask": "What are 6.4 and 6.85 to the nearest whole number?",
    "look_for": {

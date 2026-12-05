@@ -123,21 +123,66 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 7 · 2: True, False, True · 3: 16 · 4: 9, 12, 15 · 5: b) 13 · 6: 13 · 7: Step 7 · 8: 15",
+    "right": "7",
     "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Fill the table step by step.",
+   "ask": "How many squares are in step 5?",
    "look_for": {
-    "right": "1: 7 · 2: True, False, True · 3: 16 · 4: 9, 12, 15 · 5: b) 13 · 6: 13 · 7: Step 7 · 8: 15",
-    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
+    "right": "True. False (step 5 has 10). True.",
+    "mistake": "Writes 13: adds 2 five times to 3."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "16",
+    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "9, 12, 15",
+    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "b) 13 (4, 7, 10, 13)",
+    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Fill the table step by step.",
+   "ask": "How many squares are in step 5?",
+   "look_for": {
+    "right": "11 (3, 5, 7, 9, 11)",
+    "mistake": "Writes 13: adds 2 five times to 3."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 7 (adds 2) · 2: True. False (step 5 has 10). True. · 3: Step 4: 16 · 4: 9, 12, 15 (adds 3) · 5: b) 13 (4, 7, 10, 13) · 6: Step 7 (3, 5, 7, 9, 11, 13, 15)",
+    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many squares are in step 4?",
    "look_for": {
@@ -146,7 +191,25 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "b) 13",
+    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "15",
+    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
+   }
+  },
+  {
+   "n": 24,
    "say": "Fill the table step by step.",
    "ask": "How many squares are in step 5?",
    "look_for": {

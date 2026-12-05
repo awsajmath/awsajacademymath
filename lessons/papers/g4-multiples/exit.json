@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiples",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Multiples-exit-1",
+   "n": 1,
+   "prompt": "Write the first 5 multiples of 6.",
+   "kind": "text",
+   "answer_line": "___ , ___ , ___ , ___ , ___",
+   "read_aloud": "Say: \"Write the first 5 multiples of 6.\"",
+   "ccss": "4.OA.B.4",
+   "source_lesson": {
+    "title": "Multiples",
+    "url": "lessons/g4-multiples/",
+    "problem": "Exit 1"
+   },
+   "answer": "6, 12, 18, 24, 30",
+   "answer_full": "6, 12, 18, 24, 30",
+   "work": "<p class=\"frame\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write the first 5 multiples of 6.",
+    "ell": "Frame on the board: “The first 5 multiples of 6 are ___.”",
+    "tier2": "Allow the number line on page 2."
+   }
+  },
+  {
+   "id": "G4_Multiples-exit-2",
+   "n": 2,
+   "prompt": "Is 57 a multiple of 6? Circle Yes or No. Explain how you know.",
+   "kind": "text",
+   "answer_line": "Yes No\nI know because ...",
+   "read_aloud": "Say: \"Is 57 a multiple of 6? Circle Yes or No. Explain how you know.\"",
+   "ccss": "4.OA.B.4",
+   "source_lesson": {
+    "title": "Multiples",
+    "url": "lessons/g4-multiples/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. Multiples of 6 are even. 57 is odd.",
+   "answer_full": "No. Multiples of 6 are even. 57 is odd.",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">I know because ...</p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we check if 57 is a multiple of 6.",
+    "ell": "Frame: “57 is not a multiple of 6 because multiples of 6 are ___ and 57 is ___.”",
+    "tier2": "Count in 6s on the number line on page 2: 54, 60. Is 57 there?"
+   }
+  }
+ ]
+}

@@ -102,10 +102,10 @@
   },
   {
    "n": 12,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 600 mL · 2: 600 mL; 1,000 mL · 3: d) 10 L · 4: 1,000 mL = 1 L · 5: 600 mL; 400 mL",
+    "right": "600 mL",
     "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
    }
   },
@@ -114,12 +114,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 600 mL · 2: 600 mL; 1,000 mL · 3: d) 10 L · 4: 1,000 mL = 1 L · 5: 600 mL; 400 mL",
+    "right": "600 mL",
     "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
    }
   },
   {
    "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "d) 10 L",
+    "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1,000 mL = 1 L",
+    "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "600 mL",
+    "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 600 mL · 2: 600 mL; 1,000 mL · 3: d) 10 L · 4: 1,000 mL = 1 L · 5: 600 mL; 400 mL",
+    "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the capacity of the glass?",
    "look_for": {
@@ -128,7 +164,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 19,
    "say": "Read each sentence, then circle True or False.",
    "ask": "Which statements are true?",
    "look_for": {
@@ -137,7 +173,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 20,
    "say": "Picture each one full of water.",
    "ask": "What is the order from smallest to largest?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Read what Tiny says, then look at how full the jug is.",
    "ask": "Why is Tiny wrong?",
    "look_for": {

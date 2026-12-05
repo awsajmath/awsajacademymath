@@ -105,7 +105,7 @@
    "say": "Make 1 first, then check Tiny's answer.",
    "ask": "What is 0.9 + 0.4?",
    "look_for": {
-    "right": "1.3 · False: 10 tenths make 1 whole",
+    "right": "1.3",
     "mistake": "Agrees with Tiny: writes 0.13."
    }
   },
@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 1.2 · 2: 0.3; 1.3 · 3: 1.6 km · 4: 0.3 m (1.4 take away 0.6 is 0.8; 0.8 take away 0.5 is 0.3)",
+    "right": "1.2",
     "mistake": "Writes 0.12 for 0.9 + 0.3: does not exchange 10 tenths for 1."
    }
   },
@@ -132,12 +132,39 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 1.2 · 2: 0.3; 1.3 · 3: 1.6 km · 4: 0.3 m (1.4 take away 0.6 is 0.8; 0.8 take away 0.5 is 0.3)",
+    "right": "0.3; 1.3",
     "mistake": "Writes 0.12 for 0.9 + 0.3: does not exchange 10 tenths for 1."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1.6 km",
+    "mistake": "Writes 0.12 for 0.9 + 0.3: does not exchange 10 tenths for 1."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "0.3 m (1.4 take away 0.6 is 0.8; 0.8 take away 0.5 is 0.3)",
+    "mistake": "Writes 0.12 for 0.9 + 0.3: does not exchange 10 tenths for 1."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 1.2 · 2: 0.3; 1.3 · 3: 1.6 km · 4: 0.3 m (1.4 take away 0.6 is 0.8; 0.8 take away 0.5 is 0.3)",
+    "mistake": "Writes 0.12 for 0.9 + 0.3: does not exchange 10 tenths for 1."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 0.8 + 0.5?",
    "look_for": {
@@ -146,7 +173,16 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "0.25; 1.25",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 21,
    "say": "Take away 0.2 to get to 1, then 0.3 more.",
    "ask": "What is 1.2 − 0.5?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "First check if the answer is more or less than 1.",
    "ask": "What is 1.4 − 0.6?",
    "look_for": {
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Add each pair and check if it is more than 1.",
    "ask": "Which sums are more than 1?",
    "look_for": {
@@ -173,7 +209,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 24,
    "say": "Compare 0.8 and 0.78 before you subtract.",
    "ask": "Is 1.78 − 0.8 more than 1?",
    "look_for": {

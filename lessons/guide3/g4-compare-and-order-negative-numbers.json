@@ -87,7 +87,7 @@
    "say": "Find each number on the number line.",
    "ask": "Which signs go in the 2 boxes?",
    "look_for": {
-    "right": "−2 < 1 · −6 > −9",
+    "right": "−2 < 1",
     "mistake": "Writes −6 < −9: thinks −9 is greater because 9 is greater."
    }
   },
@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: −5 < −2 · 2: −3 < 2 · 0 > −4 · 3: B: −2 °C · 4: −8, −2, 1, 4 · 5: True · False · False (−81, −45, 0, 56)",
+    "right": "−5 < −2",
     "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
    }
   },
@@ -132,12 +132,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: −5 < −2 · 2: −3 < 2 · 0 > −4 · 3: B: −2 °C · 4: −8, −2, 1, 4 · 5: True · False · False (−81, −45, 0, 56)",
+    "right": "−3 < 2",
     "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "B: −2 °C",
+    "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "−8, −2, 1, 4",
+    "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "True · False · False (−81, −45, 0, 56)",
+    "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: −5 < −2 · 2: −3 < 2 · 0 > −4 · 3: B: −2 °C · 4: −8, −2, 1, 4 · 5: True · False · False (−81, −45, 0, 56)",
+    "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "Which sign goes between −6 and −2?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Descending means start with the greatest.",
    "ask": "What is the order from greatest to smallest?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "The smallest number is furthest left.",
    "ask": "Which is the smallest number?",
    "look_for": {
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Use the number line to explain.",
    "ask": "What 3 numbers are between −4 and 0?",
    "look_for": {

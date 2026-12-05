@@ -123,7 +123,7 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 68,647 · 2: 57,785 · 3: 61,113 · 4: 378,221 · 5: b) 51,050 and d) 51,100 · 6: QR 32,125 · 7: 110,600",
+    "right": "68,647",
     "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
    }
   },
@@ -132,26 +132,80 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 68,647 · 2: 57,785 · 3: 61,113 · 4: 378,221 · 5: b) 51,050 and d) 51,100 · 6: QR 32,125 · 7: 110,600",
+    "right": "57,785",
     "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
    }
   },
   {
    "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is 54,937 + 23,592?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 36,813 · 2: 78,529",
-    "mistake": "Writes 77,529: forgets the exchanged 1 thousand."
+    "right": "61,113",
+    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
    }
   },
   {
    "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "378,221",
+    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "b) 51,050 and d) 51,100",
+    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "QR 32,125",
+    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "110,600",
+    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
+   }
+  },
+  {
+   "n": 21,
    "say": "Check every exchange.",
    "ask": "Is Kim right that 46,375 + 28,519 = 74,884?",
    "look_for": {
     "right": "False. Kim did not add the exchanged 1 ten. 46,375 + 28,519 = 74,894.",
     "mistake": "Agrees with Kim: forgets the exchanged 1 ten."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 68,647 · 2: 57,785 · 3: 61,113 · 4: 378,221 · 5: b) 51,050 and d) 51,100 · 6: QR 32,125 · 7: 110,600 · 8: False. Kim did not add the exchanged 1 ten. 46,375 + 28,519 = 74,894.",
+    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 54,937 + 23,592?",
+   "look_for": {
+    "right": "1: 36,813 · 2: 78,529",
+    "mistake": "Writes 77,529: forgets the exchanged 1 thousand."
    }
   }
  ]

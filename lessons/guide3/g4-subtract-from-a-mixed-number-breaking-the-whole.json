@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is 2 1/3 − 2/3?",
    "look_for": {
-    "right": "1: 1 2/3 · 2: 4 3/10 · 3: 3 kg",
+    "right": "1 2/3",
     "mistake": "Takes the smaller fraction from the bigger one."
    }
   },
@@ -132,21 +132,39 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 2 1/3 − 2/3?",
    "look_for": {
-    "right": "1: 1 2/3 · 2: 4 3/10 · 3: 3 kg",
+    "right": "4 3/10",
     "mistake": "Takes the smaller fraction from the bigger one."
    }
   },
   {
    "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is 3 1/5 − 4/5?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 2 1/3 − 2/3?",
    "look_for": {
-    "right": "1: 2 2/5 · 2: 2 3/8",
-    "mistake": "Writes 3 3/5: takes 1 from 4."
+    "right": "3 kg",
+    "mistake": "Takes the smaller fraction from the bigger one."
    }
   },
   {
    "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 2 1/3 − 2/3?",
+   "look_for": {
+    "right": "1: 2 1/3 = 1 4/3 ; 4/3 − 2/3 = 2/3 ; 1 2/3 · 2: 5 1/10 = 4 11/10 ; 11/10 − 8/10 = 3/10 ; 4 3/10 · 3: 4 1/6 − 5/6 = 3 2/6 ; 1/3 = 2/6 ; 3 2/6 − 2/6 = 3 kg",
+    "mistake": "Takes the smaller fraction from the bigger one."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 3 1/5 − 4/5?",
+   "look_for": {
+    "right": "1: 3 1/5 = 2 6/5 ; 6/5 − 4/5 = 2/5 ; 2 2/5 · 2: 1/4 = 2/8 ; 3 2/8 = 2 10/8 ; 10/8 − 7/8 = 3/8 ; 2 3/8",
+    "mistake": "Writes 3 3/5: takes 1 from 4."
+   }
+  },
+  {
+   "n": 19,
    "say": "We cannot take 3 fourths from 1 fourth.",
    "ask": "What is 3 1/4 − 3/4?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "We cannot take 3 fifths from 2 fifths.",
    "ask": "What is 4 2/5 − 3/5?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Change 4/5 into tenths, then break a whole.",
    "ask": "How much juice is left?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Change 1/3 into ninths, then break a whole.",
    "ask": "What is 6 1/3 − 5/9?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Check if there are enough eighths.",
    "ask": "Is it more than 5?",
    "look_for": {

@@ -299,6 +299,7 @@
     if (on.includes('tools')) add(inHost('.gtools'));
     if (on.includes('sups')) add(inHost('.gsupstrip, .gsplit').filter(x => !x.parentElement.closest('.gsplit')));
     if (on.includes('part')) add(gb.querySelectorAll('.gpart'));
+    if (cvOn()) add(cvCards(host));                                        // PK4 to G2: Concrete/visual access always shows
     return set;
   }
   function fold(gb, h, on) {
@@ -336,7 +337,34 @@
   window.addEventListener('storage', e => { if (e.key === 'awsaj_class' || e.key === 'awsajPlayer:npSwitch' || e.key === KEY) sched(); });
   const npOn = () => LS.get('awsajPlayer:npSwitch', 'on') !== 'off';
   const EARLY = /^(PK|PK4|K|G1|G2)$/i.test(String((window.LESSON || {}).grade || ''));
-  let groupPick = false, npNote = 0;
+  let groupPick = false, npNote = 0, cvNote = 0;
+  /* PK4, K, G1, G2 (Tim, 5 Dec): the Concrete/visual access directions (the support card: Concrete (hands-on), Visual and
+     their tools) show with each problem, not under More help. The teacher can close them (✕ on the card, remembered on this
+     device); Settings brings them back. G3 to G5: as before (under More help). */
+  const CV_KEY = 'awsajPlayer:cvGuide';
+  const cvOn = () => EARLY && LS.get(CV_KEY, 'on') !== 'off';
+  const cvCards = host => host ? [...host.querySelectorAll('details.gsupport')].filter(x => !host.matches('.gq') || x.closest('.gq') === host) : [];
+  function setCv(on) { LS.set(CV_KEY, on ? null : 'off'); clearTimeout(cvNote); cvNote = 0; syncSettings(); render(); }
+  // the card moves up under Supports (so it shows without scrolling); a hidden mark keeps its place in the note, and
+  // every render puts it back first
+  function cvRestore() {
+    document.querySelectorAll('#guide .g3cvx').forEach(x => x.remove());
+    document.querySelectorAll('#guide .g3cv').forEach(x => { x.classList.remove('g3cv'); if (x._g3ph && x._g3ph.isConnected) x._g3ph.replaceWith(x); x._g3ph = null; });
+    document.querySelectorAll('#guide .g3cvph').forEach(x => x.remove());
+  }
+  function cvDecorate(gb, h) {
+    if (!cvOn() || !h || moreOpen) return;
+    let at = gb.querySelector(':scope > .g3sup') || gb.querySelector(':scope > .g3');
+    cvCards(h.host).forEach(d => {
+      d.classList.add('g3cv'); if (!d.open) d.open = true;
+      if (at) { const ph = document.createElement('span'); ph.className = 'g3cvph'; ph.hidden = true; d.before(ph); d._g3ph = ph; at.after(d); at = d; }
+      const sm = d.querySelector(':scope > summary'); if (!sm) return;
+      const x = document.createElement('button'); x.type = 'button'; x.className = 'g3cvx';
+      x.setAttribute('aria-label', 'Close Concrete/visual access (Settings brings it back)'); x.title = 'Close (Settings brings it back)'; x.textContent = '✕';
+      x.onclick = e => { e.preventDefault(); e.stopPropagation(); LS.set(CV_KEY, 'off'); syncSettings(); cvNote = setTimeout(() => { cvNote = 0; render(); }, 5000); render(); };
+      sm.appendChild(x);
+    });
+  }
   function supLines(h, k) {             // the problem's ELL or Tier 2-3 line (nav.js .gsi items, or plain .gblk.k-acc)
     const sel = k === 'ell' ? '.gsi-ell .gsit' : '.gsi-tier2 .gsit';
     let items = h ? [...h.host.querySelectorAll(sel)].map(e => e.innerHTML) : [];
@@ -347,12 +375,13 @@
     const host = h && h.host, hasNp = !!(host && host.querySelector('.gnopencil, .np-strip, .gsi-np'));
     const gs = groups(), npShow = npOn() && (EARLY || hasNp);
     const lines = gs.map(g => [g, supLines(h, g)]).filter(x => x[1].length);
-    if (!npShow && !lines.length && !npNote) return null;
+    if (!npShow && !lines.length && !npNote && !cvNote) return null;
     const el = document.createElement('div'); el.className = 'g3sup';
     let html = '<div class="g3sh">Supports</div>';
     if (npShow) html += `<div class="g3np"><span class="g3np-i" aria-hidden="true">✋</span><span class="g3np-t"><b>No writing access</b><small>On: students point or use answer cards</small></span>` +
       '<button type="button" class="g3sw" role="switch" aria-checked="true" aria-label="No writing access: on. Tap to turn it off" title="On. Tap to turn it off (Settings brings it back)"><span class="g3sw-k" aria-hidden="true"></span></button></div>';
     else if (npNote) html += '<p class="g3npnote" role="status">No writing access is off. Turn it back on in Settings.</p>';
+    if (cvNote) html += '<p class="g3npnote" role="status">Concrete/visual access is closed. It is still under More help; Settings brings it back.</p>';
     const names = gs.map(g => GROUPS.find(G => G[0] === g)[1]);
     html += `<div class="g3grp">Your groups: <b>${esc(names.join(' · '))}</b> <button type="button" class="g3chg" aria-expanded="${groupPick}">(change)</button></div>`;
     if (groupPick) html += '<div class="g3gpick" role="group" aria-label="Your groups">' + GROUPS.map(G => `<label class="g3mi"><input type="checkbox" data-grp="${G[0]}"${gs.includes(G[0]) ? ' checked' : ''}><span><b>${G[2]}</b></span></label>`).join('') +
@@ -374,6 +403,8 @@
   function syncSettings() {
     const on = npOn();
     document.querySelectorAll('[data-g3np]').forEach(b => { if (b.type === 'checkbox') b.checked = on; else { b.setAttribute('aria-checked', on); b.classList.toggle('on', on); } });
+    const cv = cvOn();
+    document.querySelectorAll('[data-g3cv]').forEach(b => { if (b.type === 'checkbox') b.checked = cv; else { b.setAttribute('aria-checked', cv); b.classList.toggle('on', cv); } });
   }
   function injectSettings() {
     const ap = document.querySelector('#apSet .cols > div');
@@ -382,12 +413,17 @@
       sec.innerHTML = '<h4>Guide</h4><div class="ap-sw-row"><span><b>No writing access in the Guide</b><small>The one-tap switch under LOOK FOR. Off: it is hidden.</small></span>' +
         '<button type="button" class="ap-tg" role="switch" data-g3np aria-checked="false" aria-label="No writing access in the Guide"></button></div>';
       sec.querySelector('[data-g3np]').onclick = e => { e.stopPropagation(); setNp(!npOn()); };
+      if (EARLY) { sec.insertAdjacentHTML('beforeend', '<div class="ap-sw-row"><span><b>Concrete/visual access in the Guide</b><small>With each problem (PK4 to G2). Off: under More help.</small></span>' +
+        '<button type="button" class="ap-tg" role="switch" data-g3cv aria-checked="false" aria-label="Concrete/visual access in the Guide"></button></div>');
+        sec.querySelector('[data-g3cv]').onclick = e => { e.stopPropagation(); setCv(!cvOn()); }; }
       ap.appendChild(sec);
     }
     const dm = document.getElementById('dockMenu');
     if (dm && !dm.querySelector('[data-g3np]')) {
       dm.insertAdjacentHTML('beforeend', '<div class="dmg">Guide:</div><label class="dmz"><input type="checkbox" data-g3np> ✋ No writing access in the Guide (the one-tap switch)</label>');
       dm.querySelector('[data-g3np]').onchange = e => setNp(e.target.checked);
+      if (EARLY) { dm.insertAdjacentHTML('beforeend', '<label class="dmz"><input type="checkbox" data-g3cv> 🧩 Concrete/visual access in the Guide, with each problem</label>');
+        dm.querySelector('[data-g3cv]').onchange = e => setCv(e.target.checked); }
     }
     syncSettings();
   }
@@ -402,7 +438,7 @@
     const bits = [];
     if (document.querySelector('#guide .gbest-top')) bits.push('Best tools');
     if (h && own(h.host, '.tws-step, .gblk.k-do').length) bits.push('Steps');
-    if (h && h.host.querySelector('.gsplit, .gsupport, .gblk.k-acc')) bits.push('Concrete/visual');
+    if (h && h.host.querySelector('.gsplit, .gsupport, .gblk.k-acc') && !(cvOn() && cvCards(h.host).length)) bits.push('Concrete/visual');
     if (gb.querySelector('.gpart')) bits.push('This part');
     bits.push('Whole guide');
     return bits.join(' · ');
@@ -421,6 +457,7 @@
   function render() {
     const gb = $('guideBody'), guide = $('guide'); if (!gb || !guide) return;
     try { noSupTab(); } catch (e) { }
+    try { cvRestore(); } catch (e) { }
     gb.querySelectorAll(':scope > .g3, :scope > .g3sup, :scope > .g3more').forEach(x => x.remove());
     document.querySelectorAll('#guide .g3x').forEach(x => x.classList.remove('g3x'));
     gb.classList.remove('g3on', 'g3fold'); guide.classList.remove('g3act');
@@ -457,7 +494,7 @@
     gb.insertBefore(card, top ? top.nextSibling : gb.firstChild);
     const sup = supports(h); let last = card; if (sup) { card.after(sup); last = sup; }
     if (moreOpen) last.after(more); else gb.appendChild(more);
-    fold(gb, h, on); gb.classList.toggle('g3fold', !moreOpen);
+    fold(gb, h, on); gb.classList.toggle('g3fold', !moreOpen); cvDecorate(gb, h);
     card.querySelector('.g3opt').onclick = e => { e.stopPropagation(); menuOpen = !menuOpen; render(); };
     wireBar(card);
     card.querySelectorAll('.g3menu input').forEach(i => i.onchange = () => {
@@ -480,7 +517,7 @@
   document.addEventListener('click', e => {
     if (menuOpen && !e.target.closest('.g3menu, .g3opt')) { menuOpen = false; sched(); }
     if (groupPick && !e.target.closest('.g3gpick, .g3chg')) { groupPick = false; sched(); } });
-  window.AwsajGuide3 = { sched, render, lines: made => { const gb = $('guideBody'), h = gb && target(gb); return h ? lines(h, made) : null; }, handReady: () => handDone, pins, setPins, KEY, groups, setGroups, npOn, setNp, hand: () => HAND,
+  window.AwsajGuide3 = { sched, render, lines: made => { const gb = $('guideBody'), h = gb && target(gb); return h ? lines(h, made) : null; }, handReady: () => handDone, pins, setPins, KEY, groups, setGroups, npOn, setNp, cvOn, setCv, CV_KEY, hand: () => HAND,
     more: v => { moreOpen = v === undefined ? !moreOpen : !!v; render(); },
     steps: () => ({ q: SG.q, k: SG.k + 1, stage: SG.stage + 1, linked: linked(), total: SG.info ? SG.info.total : 0 }), stepGo: k => panelGo(k - 1), setLinked, LINK_K };
   sched();

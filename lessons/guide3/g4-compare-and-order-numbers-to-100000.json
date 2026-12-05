@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Which sign goes between 3,562 and 3,526?",
    "look_for": {
-    "right": "A: > · B: 7,345 · C: 5,000",
+    "right": "5: > · 6: 7,345 · 7: 5,000",
     "mistake": "Writes <: compares the ones, 2 and 6."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Which sign goes between 3,562 and 3,526?",
    "look_for": {
-    "right": "A: > · B: 7,345 · C: 5,000",
+    "right": "5: > · 6: 7,345 · 7: 5,000",
     "mistake": "Writes <: compares the ones, 2 and 6."
    }
   },
@@ -129,8 +129,8 @@
   },
   {
    "n": 15,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: < · 2: < · 3: >",
     "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
@@ -147,6 +147,24 @@
   },
   {
    "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: < · 2: < · 3: >",
+    "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: < · 2: < · 3: >",
+    "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "Which sign goes between 418,532 and 418,352?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Line up the ones and count the digits.",
    "ask": "Is 9,345 greater than 34,975?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Numbers get greater to the right on the number line.",
    "ask": "Which number is greater?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Count the digits, then compare column by column.",
    "ask": "What is the order from smallest to greatest?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Find the value of each side first.",
    "ask": "Which sign goes between 4,000 + 10,000 and 13,000?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "There may be more than 1 answer.",
    "ask": "Which numbers are greater than 50,500?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "The hundreds column decides.",
    "ask": "Which digits make it true?",
    "look_for": {
@@ -209,7 +227,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "Find the first column that is different.",
    "ask": "Is 32,011 greater than 31,520?",
    "look_for": {

@@ -120,33 +120,15 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "Is the hexagon regular or irregular?",
+   "say": "Compare the top angle with a bottom angle.",
+   "ask": "Is this shape regular?",
    "look_for": {
-    "right": "1: regular · 2: irregular · 3: A and C · 4: any 4-sided shape with sides or angles not all equal",
-    "mistake": "Circles irregular for the hexagon: does not check the marks."
+    "right": "regular",
+    "mistake": "Says regular: checks only the sides."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "Is the hexagon regular or irregular?",
-   "look_for": {
-    "right": "1: regular · 2: irregular · 3: A and C · 4: any 4-sided shape with sides or angles not all equal",
-    "mistake": "Circles irregular for the hexagon: does not check the marks."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What are the 2 rules for a regular polygon?",
-   "look_for": {
-    "right": "1: equal; equal · 2: irregular",
-    "mistake": "Writes only the sides rule."
-   }
-  },
-  {
-   "n": 17,
    "say": "Compare the top angle with a bottom angle.",
    "ask": "Is this shape regular?",
    "look_for": {
@@ -155,7 +137,52 @@
    }
   },
   {
+   "n": 16,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Is the hexagon regular or irregular?",
+   "look_for": {
+    "right": "any 4-sided shape with sides or angles not all equal",
+    "mistake": "Circles irregular for the hexagon: does not check the marks."
+   }
+  },
+  {
    "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Is the hexagon regular or irregular?",
+   "look_for": {
+    "right": "1: regular · 2: irregular · 3: A and C · 4: any 4-sided shape with sides or angles not all equal",
+    "mistake": "Circles irregular for the hexagon: does not check the marks."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What are the 2 rules for a regular polygon?",
+   "look_for": {
+    "right": "1: equal; equal · 2: irregular",
+    "mistake": "Writes only the sides rule."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Tilt the shape so the corners are not square.",
+   "ask": "What shape did you draw?",
+   "look_for": {
+    "right": "a rhombus (equal sides, angles not 90°)",
+    "mistake": "Draws a square, which is regular."
+   }
+  },
+  {
+   "n": 21,
    "say": "Think about a rhombus.",
    "ask": "What makes a polygon regular?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Check the angles too.",
    "ask": "Is the shape regular or irregular?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "A regular octagon has equal sides of 4 cm.",
    "ask": "How many sides, and what is the perimeter?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Tilt the shape so the corners are not square.",
    "ask": "What shape did you draw?",
    "look_for": {

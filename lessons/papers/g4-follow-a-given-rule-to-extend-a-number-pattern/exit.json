@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Follow a given rule to extend a number pattern",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern-exit-1",
+   "n": 1,
+   "prompt": "Start at 9. Add 6 each time.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Start at 9. Add 6 each time.\" Point to the picture.",
+   "ccss": "4.OA.C.5",
+   "source_lesson": {
+    "title": "Follow a given rule to extend a number pattern",
+    "url": "lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
+    "problem": "Exit 1"
+   },
+   "answer": "15, 21, 27, 33",
+   "answer_full": "15, 21, 27, 33",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 454 122\" width=\"454\" height=\"122\"><rect data-cell=\"0\" x=\"4\" y=\"52\" width=\"78\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"43.0\" y=\"94.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9</text><rect data-cell=\"0\" x=\"96\" y=\"52\" width=\"78\" height=\"64\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"188\" y=\"52\" width=\"78\" height=\"64\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"280\" y=\"52\" width=\"78\" height=\"64\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"372\" y=\"52\" width=\"78\" height=\"64\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><path d=\"M47,50 Q89,22 131,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"/><polygon points=\"131.1,50.0 116.4,48.6 124.2,37.0\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"89.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 6</text><path d=\"M139,50 Q181,22 223,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"/><polygon points=\"223.1,50.0 208.4,48.6 216.2,37.0\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"181.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 6</text><path d=\"M231,50 Q273,22 315,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"/><polygon points=\"315.1,50.0 300.4,48.6 308.2,37.0\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"273.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 6</text><path d=\"M323,50 Q365,22 407,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"/><polygon points=\"407.1,50.0 392.4,48.6 400.2,37.0\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"365.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 6</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we add 6 each time from 9.",
+    "ell": "Read the prompt aloud. Frame: “The next number is ___.”",
+    "tier2": "Allow a number line."
+   }
+  },
+  {
+   "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern-exit-2",
+   "n": 2,
+   "prompt": "Find the rule. Write the next number.",
+   "kind": "text",
+   "answer_line": "The rule is ___",
+   "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture.",
+   "ccss": "4.OA.C.5",
+   "source_lesson": {
+    "title": "Follow a given rule to extend a number pattern",
+    "url": "lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
+    "problem": "Exit 2"
+   },
+   "answer": "Subtract 4. 34",
+   "answer_full": "Subtract 4. 34",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 424 74\" width=\"424\" height=\"74\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"72\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"40.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">50</text><rect data-cell=\"0\" x=\"90\" y=\"4\" width=\"72\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"126.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">46</text><rect data-cell=\"0\" x=\"176\" y=\"4\" width=\"72\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"212.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">42</text><rect data-cell=\"0\" x=\"262\" y=\"4\" width=\"72\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"298.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">38</text><rect data-cell=\"0\" x=\"348\" y=\"4\" width=\"72\" height=\"64\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/></svg>",
+   "work": "<p class=\"frame\">The rule is <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the rule and the next number.",
+    "ell": "Frame: “The rule is ___.”",
+    "tier2": "Allow a hundred square."
+   }
+  }
+ ]
+}

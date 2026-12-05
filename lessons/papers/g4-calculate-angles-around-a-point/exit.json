@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Calculate angles around a point",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Calculate_angles_around_a_point-exit-1",
+   "n": 1,
+   "prompt": "Find angle x.",
+   "kind": "number",
+   "answer_line": "x = ___ °",
+   "read_aloud": "Say: \"Find angle x.\" Point to the picture.",
+   "ccss": "4.MD.C.7",
+   "source_lesson": {
+    "title": "Calculate angles around a point",
+    "url": "lessons/g4-calculate-angles-around-a-point/",
+    "problem": "Exit 1"
+   },
+   "answer": "180",
+   "answer_full": "180",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 356.94 356.94\" width=\"356.94\" height=\"356.94\"><circle data-cell=\"0\" cx=\"178.47\" cy=\"178.47\" r=\"170\" fill=\"none\" stroke=\"#9fb4c8\" stroke-width=\"2\"/><path d=\"M178.47,178.47 L178.5,127.5 A51.0,51.0 0 0 1 229.5,178.5 Z\" fill=\"#fde2c8\" stroke=\"none\"/><path d=\"M178.5,156.4 L200.6,156.4 L200.6,178.5\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><text x=\"250.6\" y=\"124.3\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">90°</text><path d=\"M178.47,178.47 L229.5,178.5 A51.0,51.0 0 0 1 178.5,229.5 Z\" fill=\"#cfe0f5\" stroke=\"none\"/><path d=\"M200.6,178.5 L200.6,200.6 L178.5,200.6\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><text x=\"250.6\" y=\"268.6\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">90°</text><path d=\"M178.47,178.47 L178.5,229.5 A51.0,51.0 0 0 1 178.5,127.5 Z\" fill=\"#d8f0ee\" stroke=\"none\"/><path d=\"M178.5,229.5 A51.0,51.0 0 0 1 178.5,127.5\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.5\"/><text x=\"76.5\" y=\"196.5\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">x</text><line x1=\"178.47\" y1=\"178.47\" x2=\"178.5\" y2=\"8.5\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"178.47\" y1=\"178.47\" x2=\"348.5\" y2=\"178.5\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"178.47\" y1=\"178.47\" x2=\"178.5\" y2=\"348.5\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"178.47\" cy=\"178.47\" r=\"7\" fill=\"#d62828\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">x = <span class=\"box\"></span>°</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we find a missing angle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Calculate_angles_around_a_point-exit-2",
+   "n": 2,
+   "prompt": "Find angle x.",
+   "kind": "number",
+   "answer_line": "x = ___ °",
+   "read_aloud": "Say: \"Find angle x.\" Point to the picture.",
+   "ccss": "4.MD.C.7",
+   "source_lesson": {
+    "title": "Calculate angles around a point",
+    "url": "lessons/g4-calculate-angles-around-a-point/",
+    "problem": "Exit 2"
+   },
+   "answer": "150",
+   "answer_full": "150",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 357.8 357.8\" width=\"357.8\" height=\"357.8\"><circle data-cell=\"0\" cx=\"178.9\" cy=\"178.9\" r=\"170\" fill=\"none\" stroke=\"#9fb4c8\" stroke-width=\"2\"/><path d=\"M178.9,178.9 L178.9,127.9 A51.0,51.0 0 0 1 225.1,200.5 Z\" fill=\"#fde2c8\" stroke=\"none\"/><path d=\"M178.9,127.9 A51.0,51.0 0 0 1 225.1,200.5\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.5\"/><text x=\"264.9\" y=\"142.1\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">115°</text><path d=\"M178.9,178.9 L225.1,200.5 A51.0,51.0 0 0 1 153.4,223.1 Z\" fill=\"#cfe0f5\" stroke=\"none\"/><path d=\"M225.1,200.5 A51.0,51.0 0 0 1 153.4,223.1\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.5\"/><text x=\"209.6\" y=\"294.2\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">95°</text><path d=\"M178.9,178.9 L153.4,223.1 A51.0,51.0 0 0 1 178.9,127.9 Z\" fill=\"#d8f0ee\" stroke=\"none\"/><path d=\"M153.4,223.1 A51.0,51.0 0 0 1 178.9,127.9\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.5\"/><text x=\"80.4\" y=\"170.5\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">x</text><line x1=\"178.9\" y1=\"178.9\" x2=\"178.9\" y2=\"8.9\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"178.9\" y1=\"178.9\" x2=\"333.0\" y2=\"250.7\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"178.9\" y1=\"178.9\" x2=\"93.9\" y2=\"326.1\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"178.9\" cy=\"178.9\" r=\"7\" fill=\"#d62828\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">x = <span class=\"box\"></span>°</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we find a missing angle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

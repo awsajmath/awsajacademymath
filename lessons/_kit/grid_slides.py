@@ -36,6 +36,46 @@ def _xy(t):
     return [_a(t, k) for k in ("x1", "y1", "x2", "y2")]
 
 
+MARK, MARK_FILL = "#333333", "#9e9e9e"   # Tim, 5 Dec evening: points and shapes neutral dark on the blue x / red y grid
+
+
+def _redblue(c):
+    c = (c or "").lower()
+    if c in (GX.lower(), GY.lower()):
+        return False
+    m = re.fullmatch(r"#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})", c)
+    if not m:
+        return c in ("red", "blue")
+    r, g, b = (int(x, 16) for x in m.groups())
+    return (r > 150 and g < 110 and b < 110) or (b > 150 and r < 110 and g < 170)
+
+
+def marks(out):
+    """points (dots, crosses), shapes, solid lines and point letters drawn red or blue take a neutral dark colour, so
+    nothing on the grid clashes with the blue x and red y axes (Tim, 5 Dec evening). The (x, y) answer boxes and hops
+    (rect, path) and dashed guides keep their axis colours; mirror lines are green dashed at the source."""
+    def col(t, k, v):
+        m = re.search(r"\s" + k + r'="([^"]*)"', t)
+        return _set(t, k, v) if m and _redblue(m.group(1)) else t
+
+    def el(m):
+        t = m.group(0)
+        if t.startswith("<line"):
+            return t if "dasharray" in t else col(t, "stroke", MARK)
+        if t.startswith("<circle"):
+            return col(col(t, "fill", MARK), "stroke", MARK)
+        if t.startswith("<polygon"):
+            return col(col(t, "stroke", MARK), "fill", MARK_FILL)
+        return t
+    out = re.sub(r"<(?:line|circle|polygon)\b[^>]*>", el, out)
+
+    def tx(m):
+        if not re.fullmatch(r"[A-Z][\u2032']*\d?", m.group(2).strip()):
+            return m.group(0)
+        return col(m.group(1), "fill", MARK) + m.group(2) + "</text>"
+    return re.sub(r"(<text\b[^>]*>)([^<]*)</text>", tx, out)
+
+
 def grid_svg(sv):
     """the slide's copy of a coordinate grid drawing, or None when sv is not one"""
     if not sv or not sv.lstrip().startswith("<svg"):
@@ -80,6 +120,7 @@ def grid_svg(sv):
             return _set(t, "fill", GY)
         return t
     out = re.sub(r"<polygon\b[^>]*>", poly, out)
+    out = marks(out)
 
     TX = r"(<text\b[^>]*>)([^<]*)</text>"
     texts = list(re.finditer(TX, out))

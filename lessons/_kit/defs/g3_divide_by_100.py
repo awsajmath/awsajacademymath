@@ -39,44 +39,17 @@ def counters(vals, r=34, gap=12, per_row=5, frame=False, minw=0):
 
 
 def chart(num, write=True, cols=("Th", "H", "T", "O"), cw=104, rh=70, fs=44):
-    """num on a Th | H | T | O chart, with an orange arrow from every digit to 2 places right (÷ 100) and an
-    answer row under it (empty to write in when write=True)."""
+    """num on a Th | H | T | O chart and the row under it for num ÷ 100 (dashed boxes to write in when write=True),
+    with the hops (Tim, 4 Dec; DESIGN_RULES 4, variant 1b): the leading digit hops 2 places right, one place at a time
+    (defs/_yb21.pvd shift). Never straight arrows."""
+    from defs._yb21 import pvd
     s = f"{num:0{len(cols)}d}"
-    top = dict(zip(cols, s))
+    lead = len(s) - len(s.lstrip("0"))
+    top = {k: s[i] for i, k in enumerate(cols) if i >= lead}
     ans = f"{num // 100:0{len(cols)}d}"
-    lead = len(ans) - len(ans.lstrip("0"))
-    bot = {k: ("" if i < lead else ans[i]) for i, k in enumerate(cols)}
-    hh, band = 40, 46
-    Wd = len(cols) * cw + 4
-    y1 = 2 + hh
-    y2 = y1 + rh + band
-    H = y2 + rh + 4
-    b = ""
-    for i, k in enumerate(cols):
-        x = 2 + i * cw
-        b += f'<rect x="{x}" y="2" width="{cw}" height="{hh}" fill="{PVF[k]}" stroke="{INK}" stroke-width="1.8"/>' + T(x + cw / 2, 2 + hh / 2 + 6, PVN[k], 17)
-        for y in (y1, y2):
-            b += f'<rect x="{x}" y="{y}" width="{cw}" height="{rh}" fill="#fff" stroke="{INK}" stroke-width="1.8"/>'
-        b += T(x + cw / 2, y1 + rh / 2 + fs * .36, top[k] if (i >= len(cols) - len(str(num))) else "", fs)
-        if not write and bot[k]:
-            b += T(x + cw / 2, y2 + rh / 2 + fs * .36, bot[k], fs, fill="#1f6fb2")
-    # arrows: every digit that is not a placeholder zero moves 2 places right
-    digits = str(num)
-    nz = len(digits.rstrip("0"))
-    first = len(cols) - len(digits)
-    for j in range(nz):
-        i = first + j
-        if i + 2 >= len(cols): continue
-        x0 = 2 + i * cw + cw / 2
-        x1 = x0 + 2 * cw
-        ya, yb = y1 + rh + 4, y2 - 4
-        b += f'<line x1="{x0}" y1="{ya}" x2="{x1 - 8}" y2="{yb - 4}" stroke="{ORANGE}" stroke-width="3.5"/>'
-        a = math.atan2(yb - ya, x1 - x0)
-        p1 = (x1 - 15 * math.cos(a - .45), yb - 15 * math.sin(a - .45))
-        p2 = (x1 - 15 * math.cos(a + .45), yb - 15 * math.sin(a + .45))
-        b += f'<polygon points="{x1:.1f},{yb} {p1[0]:.1f},{p1[1]:.1f} {p2[0]:.1f},{p2[1]:.1f}" fill="{ORANGE}"/>'
-    out = svg._svg(Wd, H, b)
-    return WR(out) if write else out
+    alead = len(ans) - len(ans.lstrip("0"))
+    bot = {k: (None if write else ans[i]) for i, k in enumerate(cols) if i >= alead}
+    return pvd(list(cols), [top, bot], cw=cw, rh=rh, fs=fs, shift=(2, "right"), labels={1: "÷ 100"})
 
 
 def pentagon(r=70):

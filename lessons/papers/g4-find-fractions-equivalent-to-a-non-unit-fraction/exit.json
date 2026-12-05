@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find fractions equivalent to a non-unit fraction",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Equivalent_to_a_non_unit_fraction-exit-1",
+   "n": 1,
+   "prompt": "Complete the equivalent fractions.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture.",
+   "ccss": "4.NF.A.1",
+   "source_lesson": {
+    "title": "Find fractions equivalent to a non-unit fraction",
+    "url": "lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
+    "problem": "Exit 1"
+   },
+   "answer": "3/4 = 6/8 and 4/9 = 20/45",
+   "answer_full": "3/4 = 6/8 and 4/9 = 20/45",
+   "svg": "<svg data-write=\"1\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 184 242\" width=\"184\" height=\"242\"><svg x=\"0.0\" y=\"0\" width=\"184.0\" height=\"114.0\" viewBox=\"0 0 184 114\"><line x1=\"18.0\" y1=\"56.0\" x2=\"52.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"35.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"35.0\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"90.0\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"118.0\" y1=\"56.0\" x2=\"176.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"122.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"147.0\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">8</text></svg><svg x=\"0.0\" y=\"128.0\" width=\"184.0\" height=\"114.0\" viewBox=\"0 0 184 114\"><line x1=\"18.0\" y1=\"56.0\" x2=\"52.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"35.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"35.0\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">9</text><text x=\"90.0\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"118.0\" y1=\"56.0\" x2=\"176.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"147.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">20</text><rect x=\"122.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we complete equivalent fractions.",
+    "ell": "Read the instruction aloud. Point to “equivalent” on the word wall.",
+    "tier2": "Times table square allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G4_Equivalent_to_a_non_unit_fraction-exit-2",
+   "n": 2,
+   "prompt": "Tiny says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tiny right? Explain.",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Tiny says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tiny right? Explain.\" Point to the picture.",
+   "ccss": "4.NF.A.1",
+   "source_lesson": {
+    "title": "Find fractions equivalent to a non-unit fraction",
+    "url": "lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. You must multiply or divide, not add. 8/12 = 2/3 but 10/14 = 5/7.",
+   "answer_full": "No. You must multiply or divide, not add. 8/12 = 2/3 but 10/14 = 5/7.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 246 136\" width=\"246\" height=\"136\"><rect x=\"3\" y=\"3\" width=\"240\" height=\"130\" rx=\"16\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"18\" y=\"32\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"19\">Tiny:</text><line x1=\"19.999999999999996\" y1=\"84\" x2=\"63.599999999999994\" y2=\"84\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"41.8\" y=\"77.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\">8</text><text x=\"41.8\" y=\"111.44\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\">12</text><text x=\"82.3\" y=\"93.8\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"101.0\" y1=\"84\" x2=\"144.6\" y2=\"84\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"122.8\" y=\"77.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\">10</text><text x=\"122.8\" y=\"111.44\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\">14</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we check what Tiny says.",
+    "ell": "Read Tiny's words aloud. Students may use: “Tiny is wrong because ___.”",
+    "tier2": "Read the question aloud. Accept a short reason: “You must times, not add.”"
+   }
+  }
+ ]
+}

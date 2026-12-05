@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Decimals up to 2 decimal places",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Decimals_up_to_2_decimal_places-exit-1",
+   "n": 1,
+   "prompt": "Write the number: 0 ones, 5 tenths and 6 hundredths.",
+   "kind": "text",
+   "answer_line": "The number is ___",
+   "read_aloud": "Say: \"Write the number: 0 ones, 5 tenths and 6 hundredths.\"",
+   "ccss": "4.NF.C.6",
+   "source_lesson": {
+    "title": "Decimals up to 2 decimal places",
+    "url": "lessons/g4-decimals-up-to-2-decimal-places/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.56",
+   "answer_full": "0.56",
+   "work": "<p class=\"frame\">The number is <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write a number from its parts.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a chart."
+   }
+  },
+  {
+   "id": "G4_Decimals_up_to_2_decimal_places-exit-2",
+   "n": 2,
+   "prompt": "What is the value of the 7 in 3.07?",
+   "kind": "text",
+   "answer_line": "The value is ___",
+   "read_aloud": "Say: \"What is the value of the 7 in 3.07?\"",
+   "ccss": "4.NF.C.6",
+   "source_lesson": {
+    "title": "Decimals up to 2 decimal places",
+    "url": "lessons/g4-decimals-up-to-2-decimal-places/",
+    "problem": "Exit 2"
+   },
+   "answer": "0.07 (7 hundredths)",
+   "answer_full": "0.07 (7 hundredths)",
+   "work": "<p class=\"frame\">The value is <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the value of a digit.",
+    "ell": "Read it aloud. Point to the box.",
+    "tier2": "Allow a chart."
+   }
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiplicative comparison: times as many",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Multiplicative_comparison_times_as_many-exit-1",
+   "n": 1,
+   "prompt": "Write two sentences for 30 = 6 × 5.",
+   "kind": "text",
+   "answer_line": "30 is ___ times as many as 5.\n30 is ___ times as many as 6.",
+   "read_aloud": "Say: \"Write two sentences for 30 = 6 × 5.\"",
+   "ccss": "4.OA.A.1",
+   "source_lesson": {
+    "title": "Multiplicative comparison: times as many",
+    "url": "lessons/g4-multiplicative-comparison-times-as-many/",
+    "problem": "Exit 1"
+   },
+   "answer": "30 is 6 times as many as 5. 30 is 5 times as many as 6.",
+   "answer_full": "30 is 6 times as many as 5. 30 is 5 times as many as 6.",
+   "work": "<p class=\"frame\">30 is <span class=\"box\"></span> times as many as 5.</p><p class=\"frame\">30 is <span class=\"box\"></span> times as many as 6.</p>",
+   "teacher": {
+    "introduce": "In this problem we write two sentences for 30.",
+    "ell": "Read the question aloud. Point to the frames.",
+    "tier2": "Times table square allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G4_Multiplicative_comparison_times_as_many-exit-2",
+   "n": 2,
+   "prompt": "A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh?",
+   "kind": "text",
+   "answer_line": "d = ___ × ___\nd = ___ pounds",
+   "read_aloud": "Say: \"A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh?\"",
+   "ccss": "4.OA.A.1",
+   "source_lesson": {
+    "title": "Multiplicative comparison: times as many",
+    "url": "lessons/g4-multiplicative-comparison-times-as-many/",
+    "problem": "Exit 2"
+   },
+   "answer": "d = 4 × 9 = 36 pounds.",
+   "answer_full": "d = 4 × 9 = 36 pounds.",
+   "work": "<p class=\"frame\">d = <span class=\"box\"></span> × <span class=\"box\"></span></p><p class=\"frame\">d = <span class=\"box\"></span> pounds</p>",
+   "teacher": {
+    "introduce": "In this problem a big dog weighs 4 times as much as a puppy.",
+    "ell": "Read the question aloud. Point to “times as much”.",
+    "tier2": "Read aloud and allow cubes or a times table square."
+   }
+  }
+ ]
+}

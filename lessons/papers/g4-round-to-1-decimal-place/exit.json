@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Round to 1 decimal place",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Round_to_1_decimal_place-exit-1",
+   "n": 1,
+   "prompt": "Round 6.51 to the nearest tenth.",
+   "kind": "text",
+   "answer_line": "6.51: ___",
+   "read_aloud": "Say: \"Round 6.51 to the nearest tenth.\"",
+   "ccss": "5.NBT.A.4",
+   "source_lesson": {
+    "title": "Round to 1 decimal place",
+    "url": "lessons/g4-round-to-1-decimal-place/",
+    "problem": "Exit 1"
+   },
+   "answer": "6.5",
+   "answer_full": "6.5",
+   "work": "<p class=\"frame\">6.51: <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we round 6.51.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Round_to_1_decimal_place-exit-2",
+   "n": 2,
+   "prompt": "Round 8.45 to 1 decimal place.",
+   "kind": "text",
+   "answer_line": "8.45: ___",
+   "read_aloud": "Say: \"Round 8.45 to 1 decimal place.\"",
+   "ccss": "5.NBT.A.4",
+   "source_lesson": {
+    "title": "Round to 1 decimal place",
+    "url": "lessons/g4-round-to-1-decimal-place/",
+    "problem": "Exit 2"
+   },
+   "answer": "8.5",
+   "answer_full": "8.5",
+   "work": "<p class=\"frame\">8.45: <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we round a halfway number.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

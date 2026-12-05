@@ -120,33 +120,15 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 60° · 2: 135° · 3: Estimate about 70° to 80°. Measure: 75°.",
+    "right": "60°",
     "mistake": "Reads the wrong scale on the protractor."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
-   "look_for": {
-    "right": "1: 60° · 2: 135° · 3: Estimate about 70° to 80°. Measure: 75°.",
-    "mistake": "Reads the wrong scale on the protractor."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is the angle?",
-   "look_for": {
-    "right": "55°",
-    "mistake": "Writes 125°: reads the wrong scale."
-   }
-  },
-  {
-   "n": 17,
    "say": "Count up in 5s from the 0 on the arm.",
    "ask": "What is the angle to the nearest 5°?",
    "look_for": {
@@ -155,7 +137,43 @@
    }
   },
   {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "Estimate about 70° to 80°. Measure: 75°.",
+    "mistake": "Reads the wrong scale on the protractor."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 60° · 2: 135° · 3: Estimate about 70° to 80°. Measure: 75°.",
+    "mistake": "Reads the wrong scale on the protractor."
+   }
+  },
+  {
    "n": 18,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the angle?",
+   "look_for": {
+    "right": "55°",
+    "mistake": "Writes 125°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count up in 5s from the 0 on the arm.",
+   "ask": "What is the angle to the nearest 5°?",
+   "look_for": {
+    "right": "135°",
+    "mistake": "Writes 45°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 20,
    "say": "Find the 0 on the arm.",
    "ask": "What is the angle?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Use a square corner to check.",
    "ask": "Is the angle acute or obtuse?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "The angle is close to 90°, so check carefully.",
    "ask": "What is the angle?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Acute angles are less than 90°.",
    "ask": "What mistake did Max make?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "There can be more than 1 answer.",
    "ask": "Which angles are bigger than 90°?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Use a real protractor and find the 0 on the arm.",
    "ask": "What is the angle?",
    "look_for": {

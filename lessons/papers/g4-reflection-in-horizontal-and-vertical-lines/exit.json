@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Reflection in horizontal and vertical lines",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Reflection_in_horizontal_and_vertical_lines-exit-1",
+   "n": 1,
+   "prompt": "A vertex is 3 squares left of a vertical line. Where is its image? Circle one.",
+   "kind": "text",
+   "answer_line": "3 squares right of the line 3 squares left of the line 6 squares right of the line",
+   "read_aloud": "Say: \"A vertex is 3 squares left of a vertical line. Where is its image? Circle one.\"",
+   "ccss": "4.G.A.1, 5.G.A.1",
+   "source_lesson": {
+    "title": "Reflection in horizontal and vertical lines",
+    "url": "lessons/g4-reflection-in-horizontal-and-vertical-lines/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 squares right of the line",
+   "answer_full": "3 squares right of the line",
+   "work": "<p class=\"choices\"><span class=\"ch\">3 squares right of the line</span><span class=\"ch\">3 squares left of the line</span><span class=\"ch\">6 squares right of the line</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find an image.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Reflection_in_horizontal_and_vertical_lines-exit-2",
+   "n": 2,
+   "prompt": "A point is reflected in a vertical line. Which coordinate stays the same? Circle one.",
+   "kind": "text",
+   "answer_line": "the x-coordinate the y-coordinate",
+   "read_aloud": "Say: \"A point is reflected in a vertical line. Which coordinate stays the same? Circle one.\"",
+   "ccss": "4.G.A.1, 5.G.A.1",
+   "source_lesson": {
+    "title": "Reflection in horizontal and vertical lines",
+    "url": "lessons/g4-reflection-in-horizontal-and-vertical-lines/",
+    "problem": "Exit 2"
+   },
+   "answer": "the y-coordinate",
+   "answer_full": "the y-coordinate",
+   "work": "<p class=\"choices\"><span class=\"ch\">the x-coordinate</span><span class=\"ch\">the y-coordinate</span></p>",
+   "teacher": {
+    "introduce": "In this problem we state the rule.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Convert units of time",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Convert_units_of_time-exit-1",
+   "n": 1,
+   "prompt": "Convert 7 minutes to seconds.",
+   "kind": "number",
+   "answer_line": "7 minutes = ___ seconds",
+   "read_aloud": "Say: \"Convert 7 minutes to seconds.\"",
+   "ccss": "4.MD.A.1",
+   "source_lesson": {
+    "title": "Convert units of time",
+    "url": "lessons/g4-convert-units-of-time/",
+    "problem": "Exit 1"
+   },
+   "answer": "420",
+   "answer_full": "420",
+   "work": "<p class=\"frame\">7 minutes = <span class=\"box\"></span> seconds</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we convert minutes to seconds.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G4_Convert_units_of_time-exit-2",
+   "n": 2,
+   "prompt": "Convert 45 days to weeks and days.",
+   "kind": "text",
+   "answer_line": "45 days = ___ weeks and ___ days",
+   "read_aloud": "Say: \"Convert 45 days to weeks and days.\"",
+   "ccss": "4.MD.A.1",
+   "source_lesson": {
+    "title": "Convert units of time",
+    "url": "lessons/g4-convert-units-of-time/",
+    "problem": "Exit 2"
+   },
+   "answer": "6 weeks and 3 days",
+   "answer_full": "6 weeks and 3 days",
+   "work": "<p class=\"frame\">45 days = <span class=\"box\"></span> weeks and <span class=\"box\"></span> days</p>",
+   "teacher": {
+    "introduce": "In this problem we convert days to weeks and days.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

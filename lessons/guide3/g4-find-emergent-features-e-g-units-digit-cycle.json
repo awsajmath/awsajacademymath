@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 6, 8, 10: all even · 2: 13, 18, 23 · 3: 13, 17, 21: all odd · 4: No. Every number is even, and 47 is odd.",
+    "right": "6, 8, 10: all even",
     "mistake": "Circles 15 and 20: thinks every number with 5 or 0 in it is in the pattern."
    }
   },
@@ -132,21 +132,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 6, 8, 10: all even · 2: 13, 18, 23 · 3: 13, 17, 21: all odd · 4: No. Every number is even, and 47 is odd.",
+    "right": "13, 17, 21: all odd",
     "mistake": "Circles 15 and 20: thinks every number with 5 or 0 in it is in the pattern."
    }
   },
   {
    "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What do you notice about odd and even?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 11, 14. E, O, E, O, E: odd and even alternate · 2: 12, 16, 20. Units 4, 8, 2, 6, 0, then they repeat",
-    "mistake": "Says all even: looks only at the first number."
+    "right": "No. Every number is even, and 47 is odd.",
+    "mistake": "Circles 15 and 20: thinks every number with 5 or 0 in it is in the pattern."
    }
   },
   {
    "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 6, 8, 10. All even. · 2: 13, 17, 21. All odd. · 3: No. Every number is even (units 2, 6, 0, 4, 8), and 47 is odd.",
+    "mistake": "Circles 15 and 20: thinks every number with 5 or 0 in it is in the pattern."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What do you notice about odd and even?",
+   "look_for": {
+    "right": "11, 14. E, O, E, O, E: odd and even alternate",
+    "mistake": "Says all even: looks only at the first number."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "13, 18, 23",
+    "mistake": "Circles 15 and 20: thinks every number with 5 or 0 in it is in the pattern."
+   }
+  },
+  {
+   "n": 20,
    "say": "Look at the units digit of each number on the line.",
    "ask": "What is the units digit of every number?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Write O or E under each number, then choose.",
    "ask": "Are the numbers odd or even?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Keep adding 4 and watch the units digits.",
    "ask": "What units digit comes next?",
    "look_for": {
@@ -173,12 +200,21 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Look at the units digit of each number on the line.",
    "ask": "Will you ever get an even number?",
    "look_for": {
     "right": "No. The units digit is always 5, so every number is odd.",
     "mistake": "Says yes: mixes up adding 10 with adding 5, which gives 5, 10, 15."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Keep adding 4 and watch the units digits.",
+   "ask": "What units digit comes next?",
+   "look_for": {
+    "right": "12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat.",
+    "mistake": "Writes 3 for 30: reads the tens digit, not the units digit."
    }
   }
  ]

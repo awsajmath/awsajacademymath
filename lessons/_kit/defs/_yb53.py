@@ -105,7 +105,25 @@ def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=
         hw = len(str(labels[i])) * fs * 0.29
         off = fs * 0.75 + abs(vx) * hw
         lx, ly = (x1 + x2) / 2 + vx * off, (y1 + y2) / 2 + vy * off
-        labs.append((lx, ly, str(labels[i])))
+        # picture fixes (G4): two labels in a notch used to sit on top of each other ("3 m" over "4 m"). Only a label
+        # that touches an earlier one moves: it slides along its own side (never past its ends) until it is clear;
+        # if the side is too short, it goes just inside the shape, beside the same side.
+        def _clear(x, y, h=hw):
+            return not any(abs(a[0] - x) < a[3] + h + fs * 0.5 and abs(a[1] - y) < fs * 1.15 for a in labs)
+        if not _clear(lx, ly):
+            ux, uy = dx / d, dy / d
+            hit = None
+            for k in range(1, 14):
+                st = k * fs * 0.3
+                if st > d / 2: break
+                hit = next(((lx + ux * sd * st, ly + uy * sd * st) for sd in (1, -1)
+                            if _clear(lx + ux * sd * st, ly + uy * sd * st)), None)
+                if hit: break
+            if not hit:
+                ix, iy = (x1 + x2) / 2 - vx * off, (y1 + y2) / 2 - vy * off
+                if _clear(ix, iy): hit = (ix, iy)
+            if hit: lx, ly = hit
+        labs.append((lx, ly, str(labels[i]), hw))
         xs += [lx - hw - 4, lx + hw + 4]
         ys += [ly - fs * 0.7, ly + fs * 0.7]
     pad = 10
@@ -125,7 +143,7 @@ def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=
                 o = (k - (ticks[i] - 1) / 2) * 8
                 tx, ty = mx + dx / d * o, my + dy / d * o
                 b += f'<line x1="{tx-nx*9:.1f}" y1="{ty-ny*9:.1f}" x2="{tx+nx*9:.1f}" y2="{ty+ny*9:.1f}" stroke="{INK}" stroke-width="3"/>'
-    for lx, ly, t in labs:
+    for lx, ly, t, _hw in labs:
         b += f'<text x="{lx-minx:.1f}" y="{ly-miny+fs*0.36:.1f}" {F} font-size="{fs}" font-weight="700" fill="{RED if t == "?" else INK}" text-anchor="middle">{t}</text>'
     if right is not None:
         c, a, d_ = P[right], P[right - 1], P[(right + 1) % n]

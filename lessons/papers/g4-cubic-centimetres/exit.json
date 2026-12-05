@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Cubic centimeters",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Cubic_centimetres-exit-1",
+   "n": 1,
+   "prompt": "Each cube is 1 cm³. Find the volume.",
+   "kind": "number",
+   "answer_line": "___ cm³",
+   "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture.",
+   "ccss": "5.MD.C.3, 5.MD.C.4",
+   "source_lesson": {
+    "title": "Cubic centimeters",
+    "url": "lessons/g4-cubic-centimetres/",
+    "problem": "Exit 1"
+   },
+   "answer": "10 cm³",
+   "answer_full": "10 cm³",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 181 144\" width=\"181\" height=\"144\"><polygon points=\"14.0,130.3 48.0,130.3 48.0,96.3 14.0,96.3\" fill=\"#9ad38b\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,96.3 48.0,96.3 65.0,82.0 31.0,82.0\" fill=\"#cdeac4\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,130.3 65.0,116.0 65.0,82.0 48.0,96.3\" fill=\"#6aa95c\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,130.3 82.0,130.3 82.0,96.3 48.0,96.3\" fill=\"#9ad38b\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,96.3 82.0,96.3 99.0,82.0 65.0,82.0\" fill=\"#cdeac4\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"82.0,130.3 99.0,116.0 99.0,82.0 82.0,96.3\" fill=\"#6aa95c\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"82.0,130.3 116.0,130.3 116.0,96.3 82.0,96.3\" fill=\"#9ad38b\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"82.0,96.3 116.0,96.3 133.0,82.0 99.0,82.0\" fill=\"#cdeac4\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"116.0,130.3 133.0,116.0 133.0,82.0 116.0,96.3\" fill=\"#6aa95c\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"116.0,130.3 150.0,130.3 150.0,96.3 116.0,96.3\" fill=\"#9ad38b\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"116.0,96.3 150.0,96.3 167.0,82.0 133.0,82.0\" fill=\"#cdeac4\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"150.0,130.3 167.0,116.0 167.0,82.0 150.0,96.3\" fill=\"#6aa95c\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,96.3 48.0,96.3 48.0,62.3 14.0,62.3\" fill=\"#9ad38b\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,62.3 48.0,62.3 65.0,48.0 31.0,48.0\" fill=\"#cdeac4\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,96.3 65.0,82.0 65.0,48.0 48.0,62.3\" fill=\"#6aa95c\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,96.3 82.0,96.3 82.0,62.3 48.0,62.3\" fill=\"#9ad38b\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,62.3 82.0,62.3 99.0,48.0 65.0,48.0\" fill=\"#cdeac4\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"82.0,96.3 99.0,82.0 99.0,48.0 82.0,62.3\" fill=\"#6aa95c\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"82.0,96.3 116.0,96.3 116.0,62.3 82.0,62.3\" fill=\"#9ad38b\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"82.0,62.3 116.0,62.3 133.0,48.0 99.0,48.0\" fill=\"#cdeac4\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"116.0,96.3 133.0,82.0 133.0,48.0 116.0,62.3\" fill=\"#6aa95c\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"116.0,96.3 150.0,96.3 150.0,62.3 116.0,62.3\" fill=\"#9ad38b\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"116.0,62.3 150.0,62.3 167.0,48.0 133.0,48.0\" fill=\"#cdeac4\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"150.0,96.3 167.0,82.0 167.0,48.0 150.0,62.3\" fill=\"#6aa95c\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,62.3 48.0,62.3 48.0,28.3 14.0,28.3\" fill=\"#9ad38b\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,28.3 48.0,28.3 65.0,14.0 31.0,14.0\" fill=\"#cdeac4\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,62.3 65.0,48.0 65.0,14.0 48.0,28.3\" fill=\"#6aa95c\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,62.3 82.0,62.3 82.0,28.3 48.0,28.3\" fill=\"#9ad38b\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,28.3 82.0,28.3 99.0,14.0 65.0,14.0\" fill=\"#cdeac4\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"82.0,62.3 99.0,48.0 99.0,14.0 82.0,28.3\" fill=\"#6aa95c\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cm³</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find the volume.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G4_Cubic_centimetres-exit-2",
+   "n": 2,
+   "prompt": "Draw a solid with a volume of 11 unit cubes.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Draw a solid with a volume of 11 unit cubes.\" Point to the picture.",
+   "ccss": "5.MD.C.3, 5.MD.C.4",
+   "source_lesson": {
+    "title": "Cubic centimeters",
+    "url": "lessons/g4-cubic-centimetres/",
+    "problem": "Exit 2"
+   },
+   "answer": "Any solid of 11 cubes, e.g. a 4 by 2 layer and 3 cubes on top.",
+   "answer_full": "Any solid of 11 cubes, e.g. a 4 by 2 layer and 3 cubes on top.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392.26656797432645 208.0\" width=\"392.26656797432645\" height=\"208.0\"><circle cx=\"16.0\" cy=\"16.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"16.0\" cy=\"48.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"16.0\" cy=\"80.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"16.0\" cy=\"112.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"16.0\" cy=\"144.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"16.0\" cy=\"176.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"43.7\" cy=\"32.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"43.7\" cy=\"64.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"43.7\" cy=\"96.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"43.7\" cy=\"128.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"43.7\" cy=\"160.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"43.7\" cy=\"192.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"71.4\" cy=\"16.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"71.4\" cy=\"48.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"71.4\" cy=\"80.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"71.4\" cy=\"112.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"71.4\" cy=\"144.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"71.4\" cy=\"176.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"99.1\" cy=\"32.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"99.1\" cy=\"64.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"99.1\" cy=\"96.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"99.1\" cy=\"128.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"99.1\" cy=\"160.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"99.1\" cy=\"192.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"126.9\" cy=\"16.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"126.9\" cy=\"48.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"126.9\" cy=\"80.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"126.9\" cy=\"112.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"126.9\" cy=\"144.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"126.9\" cy=\"176.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"154.6\" cy=\"32.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"154.6\" cy=\"64.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"154.6\" cy=\"96.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"154.6\" cy=\"128.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"154.6\" cy=\"160.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"154.6\" cy=\"192.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"182.3\" cy=\"16.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"182.3\" cy=\"48.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"182.3\" cy=\"80.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"182.3\" cy=\"112.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"182.3\" cy=\"144.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"182.3\" cy=\"176.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"210.0\" cy=\"32.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"210.0\" cy=\"64.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"210.0\" cy=\"96.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"210.0\" cy=\"128.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"210.0\" cy=\"160.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"210.0\" cy=\"192.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"237.7\" cy=\"16.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"237.7\" cy=\"48.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"237.7\" cy=\"80.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"237.7\" cy=\"112.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"237.7\" cy=\"144.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"237.7\" cy=\"176.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"265.4\" cy=\"32.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"265.4\" cy=\"64.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"265.4\" cy=\"96.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"265.4\" cy=\"128.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"265.4\" cy=\"160.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"265.4\" cy=\"192.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"293.1\" cy=\"16.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"293.1\" cy=\"48.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"293.1\" cy=\"80.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"293.1\" cy=\"112.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"293.1\" cy=\"144.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"293.1\" cy=\"176.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"320.8\" cy=\"32.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"320.8\" cy=\"64.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"320.8\" cy=\"96.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"320.8\" cy=\"128.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"320.8\" cy=\"160.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"320.8\" cy=\"192.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"348.6\" cy=\"16.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"348.6\" cy=\"48.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"348.6\" cy=\"80.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"348.6\" cy=\"112.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"348.6\" cy=\"144.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"348.6\" cy=\"176.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"376.3\" cy=\"32.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"376.3\" cy=\"64.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"376.3\" cy=\"96.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"376.3\" cy=\"128.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"376.3\" cy=\"160.0\" r=\"3.2\" fill=\"#5a6b7b\"/><circle cx=\"376.3\" cy=\"192.0\" r=\"3.2\" fill=\"#5a6b7b\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we draw a solid of 11 cubes.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

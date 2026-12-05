@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Calculate angles on a straight line",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Calculate_angles_on_a_straight_line-exit-1",
+   "n": 1,
+   "prompt": "Find angle a.",
+   "kind": "number",
+   "answer_line": "a = ___ °",
+   "read_aloud": "Say: \"Find angle a.\" Point to the picture.",
+   "ccss": "4.MD.C.7",
+   "source_lesson": {
+    "title": "Calculate angles on a straight line",
+    "url": "lessons/g4-calculate-angles-on-a-straight-line/",
+    "problem": "Exit 1"
+   },
+   "answer": "115",
+   "answer_full": "115",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460.16 230\" width=\"460\" height=\"230\"><line x1=\"20.0\" y1=\"210.0\" x2=\"440.0\" y2=\"210.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"210.0\" x2=\"145.5\" y2=\"28.7\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M276.0,210.0 A46,46 0 0 0 210.6,168.3\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.2\"/><text x=\"277.3\" y=\"150.5\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">a</text><path d=\"M204.6,155.6 A60,60 0 0 0 170.0,210.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.2\"/><text x=\"144.0\" y=\"169.9\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">65°</text><circle cx=\"230.0\" cy=\"210.0\" r=\"6\" fill=\"#222\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">a = <span class=\"box\"></span>°</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we find one angle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Calculate_angles_on_a_straight_line-exit-2",
+   "n": 2,
+   "prompt": "Find angle a.",
+   "kind": "number",
+   "answer_line": "a = ___ °",
+   "read_aloud": "Say: \"Find angle a.\" Point to the picture.",
+   "ccss": "4.MD.C.7",
+   "source_lesson": {
+    "title": "Calculate angles on a straight line",
+    "url": "lessons/g4-calculate-angles-on-a-straight-line/",
+    "problem": "Exit 2"
+   },
+   "answer": "48",
+   "answer_full": "48",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460.17 230\" width=\"460\" height=\"230\"><line x1=\"20.0\" y1=\"210.0\" x2=\"440.0\" y2=\"210.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"210.0\" x2=\"230.0\" y2=\"10.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"210.0\" x2=\"81.4\" y2=\"76.2\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M257.3,210.0 L257.3,182.7 L230.0,182.7\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M230.0,150.0 A60,60 0 0 0 185.4,169.9\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.2\"/><text x=\"188.5\" y=\"131.5\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">a</text><path d=\"M195.8,179.2 A46,46 0 0 0 184.0,210.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.2\"/><text x=\"147.8\" y=\"193.2\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">42°</text><circle cx=\"230.0\" cy=\"210.0\" r=\"6\" fill=\"#222\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">a = <span class=\"box\"></span>°</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem there is a right angle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

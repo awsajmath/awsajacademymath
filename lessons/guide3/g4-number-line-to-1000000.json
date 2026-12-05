@@ -129,10 +129,10 @@
   },
   {
    "n": 15,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 10,000; 70,000 · 2: 400,000 · 3: 10,000; 360,000",
+    "right": "10,000; 70,000",
     "mistake": "Counts the marks, not the spaces."
    }
   },
@@ -141,12 +141,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 10,000; 70,000 · 2: 400,000 · 3: 10,000; 360,000",
+    "right": "400,000",
     "mistake": "Counts the marks, not the spaces."
    }
   },
   {
    "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "10,000; 360,000",
+    "mistake": "Counts the marks, not the spaces."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 10,000; 70,000 · 2: 400,000 · 3: 10,000; 360,000",
+    "mistake": "Counts the marks, not the spaces."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is each interval worth?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Find the midpoint, then see if the arrow is near it.",
    "ask": "About what number is at the arrow?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Count the spaces from 500,000.",
    "ask": "What numbers go on the marks?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Count the spaces, not the marks.",
    "ask": "What number does the arrow point to?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Label the marks first.",
    "ask": "Where does 550,000 go?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Find the nearest mark.",
    "ask": "What is the best estimate?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Halve the difference.",
    "ask": "Is Noor right?",
    "look_for": {
@@ -209,7 +227,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "Count up in 20,000s, one for each space.",
    "ask": "What is the end point?",
    "look_for": {
@@ -218,7 +236,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 27,
    "say": "Find one interval first.",
    "ask": "What number does the arrow point to?",
    "look_for": {
@@ -227,7 +245,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 28,
    "say": "Find the difference between the numbers, then halve it.",
    "ask": "What is the midpoint of 400,000 and 500,000?",
    "look_for": {
@@ -236,7 +254,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 29,
    "say": "Count the spaces with your finger.",
    "ask": "Is Tiny right?",
    "look_for": {

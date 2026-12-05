@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Which place is empty in 2,050?",
    "look_for": {
-    "right": "A: 2,571 · B: 5,000 · C: hundreds",
+    "right": "5: 2,571 · 6: 5,000 · 7: hundreds",
     "mistake": "Says tens: thinks the last 0 is in the tens place."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Which place is empty in 2,050?",
    "look_for": {
-    "right": "A: 2,571 · B: 5,000 · C: hundreds",
+    "right": "5: 2,571 · 6: 5,000 · 7: hundreds",
     "mistake": "Says tens: thinks the last 0 is in the tens place."
    }
   },
@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 24,153 · 2: 31,205 · 3: 42,163",
+    "right": "24,153",
     "mistake": "Writes 3,125 for problem 2: leaves out the 0 in the tens place."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 24,153 · 2: 31,205 · 3: 42,163",
+    "right": "31,205",
     "mistake": "Writes 3,125 for problem 2: leaves out the 0 in the tens place."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "42,163",
+    "mistake": "Writes 3,125 for problem 2: leaves out the 0 in the tens place."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 24,153 · 2: 31,205 · 3: 42,163",
+    "mistake": "Writes 3,125 for problem 2: leaves out the 0 in the tens place."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 58,036 in words?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Each mark is worth 1,000.",
    "ask": "What number does the arrow point to?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Find the value of the 4 in 40,020.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Find the place first.",
    "ask": "What is the value of the 3 in 83,145?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "One part for each place.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "There may be more than 1.",
    "ask": "Which numbers have a 7 in the ten thousands?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "After the comma we need 3 digits.",
    "ask": "What is the numeral?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Find what each mark is worth.",
    "ask": "What number does the arrow point to?",
    "look_for": {
@@ -209,7 +227,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "Watch the 9 hundreds.",
    "ask": "What is 28,950 + 300?",
    "look_for": {
@@ -218,7 +236,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 27,
    "say": "Look at the place of the 3.",
    "ask": "Why are 30,500 and 3,500 not the same?",
    "look_for": {

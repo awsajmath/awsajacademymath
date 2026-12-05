@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 14, then 140 · 2: 10 · 2 and 100 · 1,000 · 3: b) 7 × 5 × 100 = 3,500 · 4: 48,000 · 27,000 · 5: 30 · 300",
+    "right": "14, then 140",
     "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
    }
   },
@@ -132,12 +132,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 14, then 140 · 2: 10 · 2 and 100 · 1,000 · 3: b) 7 × 5 × 100 = 3,500 · 4: 48,000 · 27,000 · 5: 30 · 300",
+    "right": "10",
     "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "b) 7 × 5 × 100 = 3,500",
+    "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "6,000 × 8 = 48,000 · 300 × 90: 2,700, then 27,000",
+    "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 14, then 140 · 2: 10 · 2 and 100 · 1,000 · 3: b) 7 × 5 × 100 = 3,500 · 4: 6,000 × 8 = 48,000 · 300 × 90: 2,700, then 27,000 · 5: 30 · 300",
+    "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What are the 2 steps for 4,200 ÷ 70?",
    "look_for": {
@@ -146,16 +182,16 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Start from 126 each time.",
    "ask": "What are 42 × 30, 42 × 300 and 420 × 3?",
    "look_for": {
-    "right": "1,260 · 12,600 · 1,260",
+    "right": "1,260",
     "mistake": "Writes 12,600 for 420 × 3: adds a 0 too many."
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Check each one with a fact, then count the zeros.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -164,11 +200,11 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Do the division ones in two division steps.",
    "ask": "Which answer goes with each calculation?",
    "look_for": {
-    "right": "8 × 40 = 320 · 3,200 ÷ 80 = 40 · 4 × 800 = 3,200 · 32,000 ÷ 40 = 800",
+    "right": "8 × 40 = 320",
     "mistake": "Matches 3,200 ÷ 80 to 400: divides by 8 and forgets to divide by 10."
    }
   }

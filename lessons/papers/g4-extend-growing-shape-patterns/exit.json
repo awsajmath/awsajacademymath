@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Extend growing shape patterns",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Extend_growing_shape_patterns-exit-1",
+   "n": 1,
+   "prompt": "Draw step 4. How many squares?",
+   "kind": "number",
+   "answer_line": "Step 4 has ___ squares.",
+   "read_aloud": "Say: \"Draw step 4. How many squares?\" Point to the picture.",
+   "ccss": "4.OA.C.5",
+   "source_lesson": {
+    "title": "Extend growing shape patterns",
+    "url": "lessons/g4-extend-growing-shape-patterns/",
+    "problem": "Exit 1"
+   },
+   "answer": "11 (2, 5, 8, 11: adds 3)",
+   "answer_full": "11 (2, 5, 8, 11: adds 3)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 912 82\" width=\"912\" height=\"82\"><svg x=\"17.92\" y=\"4.0\" width=\"66.0\" height=\"36.0\" viewBox=\"0 0 66.0 36.0\"><rect data-cell=\"0\" x=\"3\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"33\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/></svg><text x=\"50.9\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">Step 1</text><svg x=\"119.84\" y=\"4.0\" width=\"156.0\" height=\"36.0\" viewBox=\"0 0 156.0 36.0\"><rect data-cell=\"0\" x=\"3\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"33\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"63\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"93\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"123\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/></svg><text x=\"197.8\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">Step 2</text><svg x=\"299.84000000000003\" y=\"4.0\" width=\"246.0\" height=\"36.0\" viewBox=\"0 0 246.0 36.0\"><rect data-cell=\"0\" x=\"3\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"33\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"63\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"93\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"123\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"153\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"183\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"213\" y=\"3\" width=\"30\" height=\"30\" fill=\"#8fc3ea\" stroke=\"#2b4a66\" stroke-width=\"2\"/></svg><text x=\"422.8\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">Step 3</text><rect data-cell=\"0\" x=\"569.84\" y=\"4\" width=\"336\" height=\"36.0\" rx=\"8\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"737.8\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">Step 4</text></svg>",
+   "work": "<p class=\"frame\">Step 4 has <span class=\"box\"></span> squares.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we draw step 4 and count.",
+    "ell": "Read the prompt aloud. Frame: “Step 4 has ___.”",
+    "tier2": "Allow tiles."
+   }
+  },
+  {
+   "id": "G4_Extend_growing_shape_patterns-exit-2",
+   "n": 2,
+   "prompt": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?",
+   "kind": "number",
+   "answer_line": "Step 5 has ___ squares.",
+   "read_aloud": "Say: \"Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?\" Point to the picture.",
+   "ccss": "4.OA.C.5",
+   "source_lesson": {
+    "title": "Extend growing shape patterns",
+    "url": "lessons/g4-extend-growing-shape-patterns/",
+    "problem": "Exit 2"
+   },
+   "answer": "11 (3, 5, 7, 9, 11)",
+   "answer_full": "11 (3, 5, 7, 9, 11)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 426 108\" width=\"426\" height=\"108\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"118\" height=\"50\" fill=\"#e9eef4\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"63.0\" y=\"37.6\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Step</text><rect data-cell=\"0\" x=\"122\" y=\"4\" width=\"60\" height=\"50\" fill=\"#e9eef4\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"152.0\" y=\"37.6\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><rect data-cell=\"0\" x=\"182\" y=\"4\" width=\"60\" height=\"50\" fill=\"#e9eef4\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"212.0\" y=\"37.6\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><rect data-cell=\"0\" x=\"242\" y=\"4\" width=\"60\" height=\"50\" fill=\"#e9eef4\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"272.0\" y=\"37.6\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><rect data-cell=\"0\" x=\"302\" y=\"4\" width=\"60\" height=\"50\" fill=\"#e9eef4\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"332.0\" y=\"37.6\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><rect data-cell=\"0\" x=\"362\" y=\"4\" width=\"60\" height=\"50\" fill=\"#e9eef4\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"392.0\" y=\"37.6\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><rect data-cell=\"0\" x=\"4\" y=\"54\" width=\"118\" height=\"50\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"63.0\" y=\"87.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Squares</text><rect data-cell=\"0\" x=\"122\" y=\"54\" width=\"60\" height=\"50\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"152.0\" y=\"87.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">3</text><rect data-cell=\"0\" x=\"182\" y=\"54\" width=\"60\" height=\"50\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"242\" y=\"54\" width=\"60\" height=\"50\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"302\" y=\"54\" width=\"60\" height=\"50\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"362\" y=\"54\" width=\"60\" height=\"50\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"frame\">Step 5 has <span class=\"box\"></span> squares.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find step 5 from the rule.",
+    "ell": "Frame: “Step 5 has ___.”",
+    "tier2": "Allow a number line."
+   }
+  }
+ ]
+}

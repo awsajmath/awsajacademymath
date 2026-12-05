@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Numbers to 10,000",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Numbers_to_10000-exit-1",
+   "n": 1,
+   "prompt": "What is the value of the 7 in 7,004?",
+   "kind": "number",
+   "answer_line": "___",
+   "read_aloud": "Say: \"What is the value of the 7 in 7,004?\" Point to the picture.",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Numbers to 10,000",
+    "url": "lessons/g4-numbers-to-10000/",
+    "problem": "Exit 1"
+   },
+   "answer": "7,000",
+   "answer_full": "7,000",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 264 104\" width=\"264\" height=\"104\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"34\" fill=\"#dceaf7\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"36.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Th</text><rect x=\"68\" y=\"4\" width=\"64\" height=\"34\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"100.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"132\" y=\"4\" width=\"64\" height=\"34\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"164.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"196\" y=\"4\" width=\"64\" height=\"34\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"228.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"4\" y=\"38\" width=\"64\" height=\"62\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"36.0\" y=\"83.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">7</text><rect x=\"68\" y=\"38\" width=\"64\" height=\"62\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"100.0\" y=\"83.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">0</text><rect x=\"132\" y=\"38\" width=\"64\" height=\"62\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"164.0\" y=\"83.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">0</text><rect x=\"196\" y=\"38\" width=\"64\" height=\"62\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"228.0\" y=\"83.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">4</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\" data-aw=\"7\"></span></p>",
+   "boxes": 4,
+   "teacher": {
+    "introduce": "In this problem we find a value.",
+    "say": "“Read it yourself. Which place is the 7 in?”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: the value of a digit in a 3-digit number. In 348, the 4 is 4 rods: 40."
+   }
+  },
+  {
+   "id": "G4_Numbers_to_10000-exit-2",
+   "n": 2,
+   "prompt": "Find 1,256 − 100. Circle the place that changes.",
+   "kind": "text",
+   "answer_line": "1,256 − 100 = ___\nthousands hundreds tens ones",
+   "read_aloud": "Say: \"Find 1,256 − 100. Circle the place that changes.\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Numbers to 10,000",
+    "url": "lessons/g4-numbers-to-10000/",
+    "problem": "Exit 2"
+   },
+   "answer": "1,156; the hundreds",
+   "answer_full": "1,156; the hundreds",
+   "work": "<p class=\"frame\">1,256 − 100 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"pick\">thousands</span> <span class=\"pick\">hundreds</span> <span class=\"pick\">tens</span> <span class=\"pick\">ones</span></p>",
+   "teacher": {
+    "introduce": "In this problem we take away 100.",
+    "say": "“Read it yourself. Which place changes?”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: add 1, 10 or 100 to a 3-digit number. Add 1 counter to one column and read the number."
+   }
+  }
+ ]
+}

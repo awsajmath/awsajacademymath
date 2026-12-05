@@ -120,15 +120,60 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "Which one is the line in problem 1?",
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
    "look_for": {
-    "right": "1: B · 2: line (line EF) · 3: A straight segment from E to F, no arrows · 4: line segment GH (or HG) · 5: A line through J and K with an arrow at each end · 6: 3 rays",
-    "mistake": "Circles the ray in problem 1: does not check for an arrow at both ends."
+    "right": "B",
+    "mistake": "Answers without using the picture or the numbers in the problem."
    }
   },
   {
    "n": 15,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "line (line EF)",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "A straight segment from E to F, no arrows",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "line segment GH (or HG)",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "A line through J and K with an arrow at each end",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Which one is the line in problem 1?",
+   "look_for": {
+    "right": "3 rays",
+    "mistake": "Circles the ray in problem 1: does not check for an arrow at both ends."
+   }
+  },
+  {
+   "n": 20,
    "say": "Mark your own work with a colored pen.",
    "ask": "Which one is the line in problem 1?",
    "look_for": {
@@ -137,7 +182,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "Which one is the ray?",
    "look_for": {
@@ -146,7 +191,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "Count each side once.",
    "ask": "How many line segments are there?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "The ray has 1 arrow; the line segment has none.",
    "ask": "Which one has an arrow?",
    "look_for": {

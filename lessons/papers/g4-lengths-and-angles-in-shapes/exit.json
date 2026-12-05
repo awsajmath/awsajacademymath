@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Lengths and angles in shapes",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Lengths_and_angles_in_shapes-exit-1",
+   "n": 1,
+   "prompt": "Find angle a.",
+   "kind": "number",
+   "answer_line": "a = ___ °",
+   "read_aloud": "Say: \"Find angle a.\" Point to the picture.",
+   "ccss": "4.G.A.2, 4.MD.C.7",
+   "source_lesson": {
+    "title": "Lengths and angles in shapes",
+    "url": "lessons/g4-lengths-and-angles-in-shapes/",
+    "problem": "Exit 1"
+   },
+   "answer": "62",
+   "answer_full": "62",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450.31 216\" width=\"450\" height=\"216\"><g transform=\"translate(8.0,-85.6)\"><polygon points=\"93.6,93.6 433.6,93.6 433.6,293.6 93.6,293.6\" fill=\"#e3eefa\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/><line x1=\"93.6\" y1=\"293.6\" x2=\"433.6\" y2=\"93.6\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M93.6,124.6 L124.6,124.6 L124.6,93.6\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M402.6,93.6 L402.6,124.6 L433.6,124.6\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M433.6,262.6 L402.6,262.6 L402.6,293.6\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M143.6,293.6 A50,50 0 0 0 136.7,268.2\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.2\"/><text x=\"174.8\" y=\"284.1\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">28°</text><path d=\"M136.7,268.2 A50,50 0 0 0 93.6,243.6\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.2\"/><text x=\"135.4\" y=\"233.1\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">a</text></g></svg>",
+   "work": "<p class=\"frame\">a = <span class=\"box\"></span>°</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we split a corner.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Lengths_and_angles_in_shapes-exit-2",
+   "n": 2,
+   "prompt": "Find the missing lengths a and b.",
+   "kind": "text",
+   "answer_line": "a = ___ cm\nb = ___ cm",
+   "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture.",
+   "ccss": "4.G.A.2, 4.MD.C.7",
+   "source_lesson": {
+    "title": "Lengths and angles in shapes",
+    "url": "lessons/g4-lengths-and-angles-in-shapes/",
+    "problem": "Exit 2"
+   },
+   "answer": "5; 4",
+   "answer_full": "5; 4",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 569.32 401\" width=\"569\" height=\"401\"><g transform=\"translate(2.6,-77.0)\"><polygon points=\"139.2,139.2 319.2,139.2 319.2,289.2 499.2,289.2 499.2,409.2 139.2,409.2\" fill=\"#e3eefa\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M139.2,160.3 L160.3,160.3 L160.3,139.2\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M298.1,139.2 L298.1,160.3 L319.2,160.3\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M478.1,289.2 L478.1,310.3 L499.2,310.3\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M499.2,388.1 L478.1,388.1 L478.1,409.2\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><path d=\"M160.3,409.2 L160.3,388.1 L139.2,388.1\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><text x=\"229.2\" y=\"120.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text><text x=\"402.0\" y=\"229.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2 cm</text><text x=\"409.2\" y=\"339.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">a</text><text x=\"545.7\" y=\"364.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">b</text><text x=\"319.2\" y=\"459.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9 cm</text><text x=\"56.4\" y=\"289.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6 cm</text></g></svg>",
+   "work": "<p class=\"frame\">a = <span class=\"box\"></span> cm</p><p class=\"frame\">b = <span class=\"box\"></span> cm</p>",
+   "teacher": {
+    "introduce": "In this problem we find lengths.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

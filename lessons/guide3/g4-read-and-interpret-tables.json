@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "How many books on Tuesday?",
    "look_for": {
-    "right": "1: 17 · 2: 25 (14 + 11) · 3: QR 5 (6 + 6 + 3 = 15; 20 − 15 = 5)",
+    "right": "17",
     "mistake": "Reads the Monday row: writes 21."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How many books on Tuesday?",
    "look_for": {
-    "right": "1: 17 · 2: 25 (14 + 11) · 3: QR 5 (6 + 6 + 3 = 15; 20 − 15 = 5)",
+    "right": "25 (14 + 11)",
     "mistake": "Reads the Monday row: writes 21."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many books on Tuesday?",
+   "look_for": {
+    "right": "QR 5 (6 + 6 + 3 = 15; 20 − 15 = 5)",
+    "mistake": "Reads the Monday row: writes 21."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many books on Tuesday?",
+   "look_for": {
+    "right": "1: 17 · 2: 25 (14 + 11) · 3: QR 5 (6 + 6 + 3 = 15; 20 − 15 = 5)",
+    "mistake": "Reads the Monday row: writes 21."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many more children chose blue than red?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Find the greatest number in the Books column.",
    "ask": "Which day has the most books?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "More means subtract.",
    "ask": "How many more books on Thursday than on Sunday?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Check the boys and girls in every class.",
    "ask": "Which classes have more girls than boys?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "More than 3 means 4 or more.",
    "ask": "How many children saw more than 3 birds?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Read the last row carefully.",
    "ask": "Why is Tiny wrong?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "In a race, the smallest time wins.",
    "ask": "Who won the 50 m run?",
    "look_for": {

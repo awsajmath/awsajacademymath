@@ -123,7 +123,7 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 48 (2 × 24). · 2: 28 (4 × 7). · 3: 180 (3 × 60). · 4: 4 (240 ÷ 60). · 5: 4 weeks and 2 days. · 6: c) 6 hours · 7: No. 52 days = 7 weeks and 3 days. Some days are left over.",
+    "right": "48 (2 × 24).",
     "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
    }
   },
@@ -132,12 +132,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 48 (2 × 24). · 2: 28 (4 × 7). · 3: 180 (3 × 60). · 4: 4 (240 ÷ 60). · 5: 4 weeks and 2 days. · 6: c) 6 hours · 7: No. 52 days = 7 weeks and 3 days. Some days are left over.",
+    "right": "28 (4 × 7).",
     "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "180 (3 × 60).",
+    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "4 (240 ÷ 60).",
+    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "No. 52 days = 7 weeks and 3 days. Some days are left over.",
+    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 48 (2 × 24). · 2: 28 (4 × 7). · 3: 180 (3 × 60). · 4: 4 (240 ÷ 60). · 5: No. 52 days = 7 weeks and 3 days. Some days are left over.",
+    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many seconds are in 7 minutes?",
    "look_for": {
@@ -146,7 +182,25 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "4 weeks and 2 days.",
+    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "c) 6 hours",
+    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+   }
+  },
+  {
+   "n": 23,
    "say": "Change to the same unit first, then compare.",
    "ask": "Who is faster?",
    "look_for": {

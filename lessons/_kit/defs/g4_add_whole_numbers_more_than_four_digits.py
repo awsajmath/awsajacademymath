@@ -37,17 +37,21 @@ def _sub_exchanges(a, b, n):
     return cur, changed
 
 
-def colpic(a, b, op="+", answer=False, blanks=True, ex=False, cw=56, rh=64, fs=40, heads=True):
+def colpic(a, b, op="+", answer=False, blanks=True, ex=False, cw=56, rh=64, fs=40, heads=True, shift=0, shown=None, title=None):
     """column addition or subtraction in headed place value columns: a over (op) b, a line, then the answer row.
     answer: show the answer digits. blanks: an empty box in every answer column (students write in). ex: show the
     exchanges (addition: small blue digits under the answer row; subtraction: the top digit crossed out in red with
-    its new value small above it)."""
+    its new value small above it). shift / shown / title (picture fixes G4): someone's wrong working: b moved `shift`
+    columns to the left, `shown` printed in red as their answer, and a title ("Tiny's work") above the columns."""
     t = a + b if op == "+" else a - b
-    n = max(len(str(a)), len(str(b)), len(str(t)))
+    n = max(len(str(a)), len(str(b)) + shift, len(str(t)), len(str(shown or "")))
     keys = KEYS[-n:]
     lx = 54
     y = 4
     body = ""
+    if title:
+        body += T(lx + n * cw / 2, y + 30, title, 30, fill=RED)
+        y += 44
     if heads:
         for c, k in enumerate(keys):
             body += (f'<rect x="{lx + c * cw}" y="{y}" width="{cw}" height="34" fill="{HEAD[k]}" stroke="{INK}" stroke-width="1.6"/>'
@@ -62,7 +66,7 @@ def colpic(a, b, op="+", answer=False, blanks=True, ex=False, cw=56, rh=64, fs=4
             body += f'<rect x="{lx + c * cw}" y="{y}" width="{cw}" height="{hgt}" fill="#fefefe" stroke="#9aa3ad" stroke-width="1.1"/>'
         if sign:
             body += T(lx / 2, y + extra + rh / 2 + fs * 0.36, sign, fs)
-        pad = digits.rjust(n)
+        pad = (digits + " " * (shift if key == "b" else 0)).rjust(n)
         for c, ch in enumerate(pad):
             if not ch.strip():
                 continue
@@ -78,7 +82,11 @@ def colpic(a, b, op="+", answer=False, blanks=True, ex=False, cw=56, rh=64, fs=4
     for c in range(n):
         body += f'<rect x="{lx + c * cw}" y="{y}" width="{cw}" height="{hgt}" fill="#fefefe" stroke="#9aa3ad" stroke-width="1.1"/>'
     ts = str(t).rjust(n)
-    if answer:
+    if shown is not None:
+        for c, ch in enumerate(str(shown).rjust(n)):
+            if ch.strip():
+                body += T(lx + c * cw + cw / 2, y + rh / 2 + fs * 0.36, ch, fs, fill=RED)
+    elif answer:
         for c, ch in enumerate(ts):
             if ch.strip():
                 body += T(lx + c * cw + cw / 2, y + rh / 2 + fs * 0.36, ch, fs, fill=BLU)
@@ -138,7 +146,8 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Add. Use the columns.", svg=colpic(8113, 3926), a="12,039"),
-        dict(prompt="Tiny says 17,654 + 2,935 = 47,004. Circle True or False. Explain.", svg=colpic(17654, 2935),
+        dict(prompt="Tiny says 17,654 + 2,935 = 47,004. Circle True or False. Explain.",
+             svg=colpic(17654, 2935, shift=1, shown=47004, blanks=False, title="Tiny's work"),
              work=TF + fr("The sum is {B}"), a="False. Tiny did not line up the digits. 17,654 + 2,935 = 20,589."),
         dict(prompt="5,368 + ___ = 10,000. Which number is missing? Circle it.", work=mc(["4,632", "5,632", "4,742", "5,742"]),
              a="a) 4,632"),

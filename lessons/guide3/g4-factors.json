@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What are the factors of 15 in the array?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 3 × 5 = 15, so 3 and 5 are factors of 15 · 2: 1 × 26, 2 × 13. Factors: 1, 2, 13, 26 · 3: 1, 5, 7 and 35 · 4: 1, 2, 5, 10, 25, 50 · 5: 31 or 37",
+    "right": "3 × 5 = 15, so 3 and 5 are factors of 15",
     "mistake": "Circles 70 in problem 3: mixes up factors and multiples."
    }
   },
@@ -132,12 +132,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 3 × 5 = 15, so 3 and 5 are factors of 15 · 2: 1 × 26, 2 × 13. Factors: 1, 2, 13, 26 · 3: 1, 5, 7 and 35 · 4: 1, 2, 5, 10, 25, 50 · 5: 31 or 37",
+    "right": "1 × 26, 2 × 13. Factors: 1, 2, 13, 26",
     "mistake": "Circles 70 in problem 3: mixes up factors and multiples."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1, 5, 7 and 35",
+    "mistake": "Circles 70 in problem 3: mixes up factors and multiples."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1, 2, 5, 10, 25, 50",
+    "mistake": "Circles 70 in problem 3: mixes up factors and multiples."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "31 or 37",
+    "mistake": "Circles 70 in problem 3: mixes up factors and multiples."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 3 × 5 = 15, so 3 and 5 are factors of 15 · 2: 1 × 26, 2 × 13. Factors: 1, 2, 13, 26 · 3: 1, 5, 7 and 35 · 4: 1, 2, 5, 10, 25, 50 · 5: 31 or 37",
+    "mistake": "Circles 70 in problem 3: mixes up factors and multiples."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What are all the factors of 54?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Find the fact in the 7 times table.",
    "ask": "Is 7 a factor of 56?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Look for a times table fact for each one.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Multiply 2 × 3 × 7 first.",
    "ask": "Which 2-digit numbers work?",
    "look_for": {

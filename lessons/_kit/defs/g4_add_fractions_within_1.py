@@ -26,6 +26,7 @@ L = dict(
         dict(q=f'Circle the prime number.{choices(["9", "15", "17", "21"])}', a="17", slide="Circle the prime number: 9, 15, 17, 21",
              strand="Factors and primes", when="last month"),
         dict(q=f'Write &lt;, &gt; or =.<div class="vis">{wcompare((5, 8), (3, 8))}</div>', a="5/8 &gt; 3/8",
+             svg=fbars([R(8, 5, fill=C1), R(8, 3, fill=C2)], unit=520, h=64, fs=40),   # picture fixes (G4): the slide shows the bars large
              slide="Write <, > or =: 5/8 ___ 3/8", strand="Fractions", when="last week"),
         dict(q='<p class="big">524 − 187 =</p>', a="337", slide="524 − 187 = ___", strand="Subtraction", when="last term", calc=True),
     ],

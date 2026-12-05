@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Estimate capacity",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Estimate_capacity-exit-1",
+   "n": 1,
+   "prompt": "A 500 mL carton fills a glass to half full. Estimate the capacity of the glass.",
+   "kind": "number",
+   "answer_line": "about ___ mL",
+   "read_aloud": "Say: \"A 500 mL carton fills a glass to half full. Estimate the capacity of the glass.\"",
+   "ccss": "3.MD.A.2",
+   "source_lesson": {
+    "title": "Estimate capacity",
+    "url": "lessons/g4-estimate-capacity/",
+    "problem": "Exit 1"
+   },
+   "answer": "1,000 mL (1 L)",
+   "answer_full": "1,000 mL (1 L)",
+   "work": "<p class=\"frame\">about <span class=\"box\"></span> mL</p>",
+   "boxes": 4,
+   "teacher": {
+    "introduce": "In this problem we use a carton.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Estimate_capacity-exit-2",
+   "n": 2,
+   "prompt": "A bottle is a quarter full with 150 mL inside. Estimate its capacity.",
+   "kind": "number",
+   "answer_line": "about ___ mL",
+   "read_aloud": "Say: \"A bottle is a quarter full with 150 mL inside. Estimate its capacity.\"",
+   "ccss": "3.MD.A.2",
+   "source_lesson": {
+    "title": "Estimate capacity",
+    "url": "lessons/g4-estimate-capacity/",
+    "problem": "Exit 2"
+   },
+   "answer": "600 mL",
+   "answer_full": "600 mL",
+   "work": "<p class=\"frame\">about <span class=\"box\"></span> mL</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we estimate a bottle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

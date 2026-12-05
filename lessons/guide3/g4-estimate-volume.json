@@ -123,7 +123,7 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 30 · 2: about 30 · 3: C (the can has curved sides) · 4: about 108 · 5: about 3,000 cm³ (250 × 4 = 1,000; 1,000 × 3 = 3,000)",
+    "right": "30",
     "mistake": "Counts only the cubes it can see, not the hidden layers."
    }
   },
@@ -132,12 +132,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 30 · 2: about 30 · 3: C (the can has curved sides) · 4: about 108 · 5: about 3,000 cm³ (250 × 4 = 1,000; 1,000 × 3 = 3,000)",
+    "right": "30",
     "mistake": "Counts only the cubes it can see, not the hidden layers."
    }
   },
   {
    "n": 16,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "C (the can has curved sides)",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "about 108",
+    "mistake": "Counts only the cubes it can see, not the hidden layers."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "about 3,000 cm³ (250 × 4 = 1,000; 1,000 × 3 = 3,000)",
+    "mistake": "Counts only the cubes it can see, not the hidden layers."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 30 · 2: about 30 · 3: C (the can has curved sides) · 4: about 108 · 5: 250 × 4 = 1,000 cm³ (1 jug). 1,000 × 3 = about 3,000 cm³.",
+    "mistake": "Counts only the cubes it can see, not the hidden layers."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "About what is the volume?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Think how many cubes fit in a pencil case.",
    "ask": "What is the best estimate?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Find both volumes first.",
    "ask": "Which solid has the greater volume?",
    "look_for": {
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Think about the gaps near the curved edge.",
    "ask": "Why is the volume not exactly 40 cm³?",
    "look_for": {

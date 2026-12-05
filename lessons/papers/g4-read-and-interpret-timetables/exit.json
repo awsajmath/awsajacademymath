@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Read and interpret timetables",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Read_and_interpret_timetables-exit-1",
+   "n": 1,
+   "prompt": "The 13:30 bus leaves the bus station. Write the time it arrives at the Health center.",
+   "kind": "text",
+   "answer_line": "___",
+   "read_aloud": "Say: \"The 13:30 bus leaves the bus station. Write the time it arrives at the Health center.\" Point to the picture.",
+   "ccss": "4.MD.A.2",
+   "source_lesson": {
+    "title": "Read and interpret timetables",
+    "url": "lessons/g4-read-and-interpret-timetables/",
+    "problem": "Exit 1"
+   },
+   "answer": "14:20",
+   "answer_full": "14:20",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 687 278\" width=\"687\" height=\"278\"><rect x=\"4\" y=\"4\" width=\"304.8\" height=\"54\" fill=\"#e9f2fb\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"156.4\" y=\"44.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Bus station</text><rect x=\"308.8\" y=\"4\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"371.2\" y=\"44.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">12:30</text><rect x=\"433.6\" y=\"4\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"496.0\" y=\"44.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">13:30</text><rect x=\"558.4000000000001\" y=\"4\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"620.8\" y=\"44.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">14:30</text><rect x=\"4\" y=\"58\" width=\"304.8\" height=\"54\" fill=\"#e9f2fb\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"156.4\" y=\"98.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">School</text><rect x=\"308.8\" y=\"58\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"371.2\" y=\"98.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">12:37</text><rect x=\"433.6\" y=\"58\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"496.0\" y=\"98.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">13:37</text><rect x=\"558.4000000000001\" y=\"58\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"620.8\" y=\"98.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">14:37</text><rect x=\"4\" y=\"112\" width=\"304.8\" height=\"54\" fill=\"#e9f2fb\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"156.4\" y=\"152.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Pool</text><rect x=\"308.8\" y=\"112\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"371.2\" y=\"152.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">13:03</text><rect x=\"433.6\" y=\"112\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"496.0\" y=\"152.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">14:03</text><rect x=\"558.4000000000001\" y=\"112\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"620.8\" y=\"152.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">15:03</text><rect x=\"4\" y=\"166\" width=\"304.8\" height=\"54\" fill=\"#e9f2fb\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"156.4\" y=\"206.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Health center</text><rect x=\"308.8\" y=\"166\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"371.2\" y=\"206.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">13:20</text><rect x=\"433.6\" y=\"166\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"496.0\" y=\"206.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">14:20</text><rect x=\"558.4000000000001\" y=\"166\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"620.8\" y=\"206.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">15:20</text><rect x=\"4\" y=\"220\" width=\"304.8\" height=\"54\" fill=\"#e9f2fb\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"156.4\" y=\"260.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Library</text><rect x=\"308.8\" y=\"220\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"371.2\" y=\"260.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">13:35</text><rect x=\"433.6\" y=\"220\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"496.0\" y=\"260.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">14:35</text><rect x=\"558.4000000000001\" y=\"220\" width=\"124.80000000000001\" height=\"54\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"620.8\" y=\"260.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">15:35</text></svg>",
+   "work": "<p class=\"big\"><span class=\"box sm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we follow one bus.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Read_and_interpret_timetables-exit-2",
+   "n": 2,
+   "prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.",
+   "kind": "text",
+   "answer_line": "___ hours\n___ minutes",
+   "read_aloud": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture.",
+   "ccss": "4.MD.A.2",
+   "source_lesson": {
+    "title": "Read and interpret timetables",
+    "url": "lessons/g4-read-and-interpret-timetables/",
+    "problem": "Exit 2"
+   },
+   "answer": "2 hours 16 minutes",
+   "answer_full": "2 hours 16 minutes",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 704 202\" width=\"704\" height=\"202\"><line x1=\"52\" y1=\"120\" x2=\"652\" y2=\"120\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"72.0\" y1=\"106\" x2=\"72.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"72.0\" y=\"165.6\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">12:15</text><line x1=\"531.2\" y1=\"106\" x2=\"531.2\" y2=\"134\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"531.2\" y=\"165.6\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">14:15</text><line x1=\"632.0\" y1=\"106\" x2=\"632.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"632.0\" y=\"165.6\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">14:31</text><path d=\"M72.0,114 Q301.6,2.0 527.2,112\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><polygon points=\"527.2,112.0 510.2,109.0 514.3,100.5\" fill=\"#2f6fd1\" data-cell=\"0\"/><rect x=\"251.6\" y=\"5.6\" width=\"100\" height=\"39\" fill=\"white\" stroke=\"#2f6fd1\" stroke-width=\"2.4\"/><path d=\"M531.2,114 Q581.6,9.4 628.0,112\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><polygon points=\"632.0,114 618.0,106 623.0,98\" fill=\"#2f6fd1\" data-cell=\"0\"/><rect x=\"531.6\" y=\"9.3\" width=\"100\" height=\"39\" fill=\"white\" stroke=\"#2f6fd1\" stroke-width=\"2.4\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> hours</p><p class=\"frame\"><span class=\"box\"></span> minutes</p>",
+   "teacher": {
+    "introduce": "In this problem we find how long.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

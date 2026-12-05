@@ -311,7 +311,7 @@
   // a problem box with one picture (a grid, a chart, a clock, a ten frame ...): the words on the left, the picture on the
   // right as big as the box allows (Tim, 4 Dec "Small grids, graphs and charts on cards": question left, picture the full
   // height on the right). Returns the picture's size, or 0 when the side layout does not fit.
-  function fillSide(area) {
+  function fillSide(area, wMax) {
     const inn = area.querySelector(':scope > .fillin');
     const kids = [...inn.children].filter(e => !e.matches('style, script, template'));
     const pics = kids.filter(e => e.matches(FILL_PIC)), words = kids.filter(e => !e.matches(FILL_PIC));
@@ -321,8 +321,8 @@
     const A = slideRect(area), W = A.w, H = A.h, GAP = 28;
     inn.style.width = W + 'px';
     const pb = inkBox(pic); if (!pb || !pb.w || !pb.h) { unSide(area); return 0; }
-    // the picture: the full height, at most 60% of the width (the words keep at least 40%)
-    let kp = Math.min(FILL_MAX, H / pb.h, (W * 0.6) / pb.w);
+    // the picture: the full height, at most 60% of the width (the words keep at least 40%; a one-problem slide: 66%)
+    let kp = Math.min(FILL_MAX, H / pb.h, (W * (wMax || 0.6)) / pb.w);
     // the words: as big as fits their column (never past it), never below 0.35x
     const fit = (kp) => { const wp = pb.w * kp, Wt = W - wp - GAP; if (Wt < W * 0.3) return 0;
       pic.style.zoom = kp; pic.style.width = (wp / kp + 2) + 'px';
@@ -402,7 +402,11 @@
     if (!area) return;
     sec.classList.add('fillsec');
     const bar = sec.querySelector(':scope > .bar');
-    const top = bar ? slideRect(bar).y + slideRect(bar).h + 14 : 40, side = sec.querySelector(':scope > .badge.pb') ? 110 : 50;
+    const top = bar ? slideRect(bar).y + slideRect(bar).h + 14 : 40;
+    let side = sec.querySelector(':scope > .badge.pb') ? 110 : 50;
+    // the Steps / Regenerate button column on the right: nothing under it (both sides the same, so the problem stays centered)
+    const col = btnCol(sec); if (col) side = Math.max(side, Math.ceil(1600 - col + 12));
+    sec.dataset.fillcol = col ? Math.round(col) : '';
     Object.assign(area.style, { top: top + 'px', left: side + 'px', right: side + 'px' });
     const inn = area.querySelector(':scope > .fillin');
     const onlyPrompt = inn.querySelector(':scope > .prompt') && !inn.querySelector(':scope > :not(.prompt)');
@@ -418,7 +422,26 @@
         Object.assign(w.style, { flex: '', height: '', width: '', alignSelf: '' }); const r = slideRect(w), SQ = 56;
         Object.assign(w.style, { flex: 'none', height: (Math.floor((r.h - 4) / SQ) * SQ + 4) + 'px', width: (Math.floor((r.w - 4) / SQ) * SQ + 4) + 'px', alignSelf: 'center' });
       }
-    } else fillBlocks(area);
+    } else fillOne(area);
+  }
+  // the left edge (slide px) of the button column of a one-problem slide (Steps, Regenerate), or 0
+  function btnCol(sec) {
+    let x = 0;
+    sec.querySelectorAll(':scope > .psb, :scope > .rgb').forEach(c => { if (getComputedStyle(c).display === 'none') return;
+      const r = slideRect(c); if (r.w > 1 && r.x > 800) x = x ? Math.min(x, r.x) : r.x; });
+    return x;
+  }
+  // one problem on the slide (I Do, We Do, You Do one at a time): a square or tall picture (a grid, a clock, an array, a
+  // shape) sits the full height beside the words (words left, picture right) when that makes it bigger; a wide strip
+  // (a number line, a bar, a row of counters) stays under the words and grows to the full width (Tim, 4 and 5 Dec)
+  const FILL_WIDE = 1.7;
+  function fillOne(area) {
+    unSide(area); fillBlocks(area);
+    const inn = area.querySelector(':scope > .fillin'), pic = [...inn.children].filter(e => e.matches(FILL_PIC));
+    if (pic.length !== 1 || inn.children.length < 2) return;
+    const r0 = inkBox(pic[0]); if (!r0 || !r0.h || r0.w / r0.h > FILL_WIDE) return;
+    const side = fillSide(area, 0.66);
+    if (!side || side < r0.w * r0.h * 1.1) { unSide(area); fillBlocks(area); }
   }
   function fillAgain(sec) {      // pictures and fonts that arrive late change the size: fill again
     sec.querySelectorAll('img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { if (sec.classList.contains('on')) fitSlide(sec); }, { once: true }); });
@@ -2299,7 +2322,7 @@
   // nav.js (Contents and Print, lessons/README.md): go to a slide (and pick a problem on it), or to a problem on the sheet
   // A+ (aplus.js) drives the same functions from its own bar, deck and camera
   Object.assign(window.AwsajPlayer, { aplus: APLUS, setMode, show, setPick, step: d => arrowStep(d), pick: () => pick, popOpen: () => pop >= 0,
-    openPop, closePop, openGen, fitPop: () => fitPop(), refit: () => { try { fitSlide(slides[cur]); } catch (e) { } }, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
+    openPop, closePop, openGen, fitPop: () => fitPop(), btnCol: sec => btnCol(sec), refit: () => { try { fitSlide(slides[cur]); } catch (e) { } }, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
     inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; } }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
     color: () => color, size: () => size, setSize, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });

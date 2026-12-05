@@ -111,51 +111,15 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 250 · 2: 470, 4,700 and 47,000 · 3: 1,300 cm",
+    "right": "250",
     "mistake": "Writes 4,700 for 47 × 1,000: moves the digits only 2 places."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
-   "look_for": {
-    "right": "1: 250 · 2: 470, 4,700 and 47,000 · 3: 1,300 cm",
-    "mistake": "Writes 4,700 for 47 × 1,000: moves the digits only 2 places."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is 45 × 100?",
-   "look_for": {
-    "right": "1: 4,500 · 2: 8,000: the 8 moves 3 places left, from the ones to the thousands; 0s fill the hundreds, tens and ones",
-    "mistake": "Writes 450: moves the digits only 1 place."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Put 38 in the chart and move the digits for × 1,000.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "No. Tiny moved the digits only 2 places (that is × 100). 38 × 1,000 = 38,000",
-    "mistake": "Agrees with Tiny: moves the digits only 2 places."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Find the 2 in each number and count the places it moves.",
-   "ask": "What is the missing number?",
-   "look_for": {
-    "right": "100: the digits moved 2 places",
-    "mistake": "Writes 10: counts only 1 place."
-   }
-  },
-  {
-   "n": 18,
    "say": "Count the zeros in 10, 100 and 1,000.",
    "ask": "What are 7 × 10, 7 × 100 and 7 × 1,000?",
    "look_for": {
@@ -164,7 +128,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 15,
    "say": "Times 100 is 2 places.",
    "ask": "What is 62 × 100?",
    "look_for": {
@@ -173,7 +137,16 @@
    }
   },
   {
-   "n": 20,
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "470, 4,700 and 47,000",
+    "mistake": "Writes 4,700 for 47 × 1,000: moves the digits only 2 places."
+   }
+  },
+  {
+   "n": 17,
    "say": "Work it out first.",
    "ask": "Is 58 × 100 equal to 5,800?",
    "look_for": {
@@ -182,12 +155,39 @@
    }
   },
   {
-   "n": 21,
+   "n": 18,
    "say": "More than one is right.",
    "ask": "Which ones equal 6,500?",
    "look_for": {
     "right": "65 × 100 and 650 × 10",
     "mistake": "Circles 65 × 1,000: counts 2 places, not 3."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1,300 cm",
+    "mistake": "Writes 4,700 for 47 × 1,000: moves the digits only 2 places."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 250 · 2: 70, 700 and 7,000 · 3: 6,200 · 4: 470, 4,700 and 47,000 · 5: True: every digit moves 2 places to the left · 6: 65 × 100 and 650 × 10 · 7: 1,300 cm",
+    "mistake": "Writes 4,700 for 47 × 1,000: moves the digits only 2 places."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 45 × 100?",
+   "look_for": {
+    "right": "1: 4,500 · 2: 8,000: the 8 moves 3 places left, from the ones to the thousands; 0s fill the hundreds, tens and ones",
+    "mistake": "Writes 450: moves the digits only 1 place."
    }
   },
   {

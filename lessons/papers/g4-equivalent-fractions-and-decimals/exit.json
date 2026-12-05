@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Equivalent fractions and decimals",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Equivalent_fractions_and_decimals-exit-1",
+   "n": 1,
+   "prompt": "Write 1/4 and 3/5 as decimals.",
+   "kind": "text",
+   "answer_line": "1/4 = ___\n3/5 = ___",
+   "read_aloud": "Say: \"Write 1/4 and 3/5 as decimals.\"",
+   "ccss": "4.NF.C.6",
+   "source_lesson": {
+    "title": "Equivalent fractions and decimals",
+    "url": "lessons/g4-equivalent-fractions-and-decimals/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.25 and 0.6",
+   "answer_full": "0.25 and 0.6",
+   "work": "<p class=\"big\">1/4 = <span class=\"box\"></span></p><p class=\"big\">3/5 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write 1 quarter and 3 fifths as decimals.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No grid. No prompting."
+   }
+  },
+  {
+   "id": "G4_Equivalent_fractions_and_decimals-exit-2",
+   "n": 2,
+   "prompt": "The line has 5 equal intervals. Write the fraction and the decimal for the first mark.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"The line has 5 equal intervals. Write the fraction and the decimal for the first mark.\" Point to the picture.",
+   "ccss": "4.NF.C.6",
+   "source_lesson": {
+    "title": "Equivalent fractions and decimals",
+    "url": "lessons/g4-equivalent-fractions-and-decimals/",
+    "problem": "Exit 2"
+   },
+   "answer": "1/5 = 0.2",
+   "answer_full": "1/5 = 0.2",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 708 185\" width=\"708\" height=\"185\"><line x1=\"24\" y1=\"95.60000000000001\" x2=\"684.0\" y2=\"95.60000000000001\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"44.0\" y1=\"78.60000000000001\" x2=\"44.0\" y2=\"112.60000000000001\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"168.0\" y1=\"84.60000000000001\" x2=\"168.0\" y2=\"106.60000000000001\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"292.0\" y1=\"84.60000000000001\" x2=\"292.0\" y2=\"106.60000000000001\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"416.0\" y1=\"84.60000000000001\" x2=\"416.0\" y2=\"106.60000000000001\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"540.0\" y1=\"84.60000000000001\" x2=\"540.0\" y2=\"106.60000000000001\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"664.0\" y1=\"78.60000000000001\" x2=\"664.0\" y2=\"112.60000000000001\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"44.0\" y=\"52.4\" font-family=\"Andika, sans-serif\" font-size=\"26.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><rect x=\"129.0\" y=\"18.3\" width=\"78.0\" height=\"49.4\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"664.0\" y=\"52.4\" font-family=\"Andika, sans-serif\" font-size=\"26.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"44.0\" y=\"157.6\" font-family=\"Andika, sans-serif\" font-size=\"26.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><rect x=\"129.0\" y=\"123.5\" width=\"78.0\" height=\"49.4\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"664.0\" y=\"157.6\" font-family=\"Andika, sans-serif\" font-size=\"26.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we read the first mark.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

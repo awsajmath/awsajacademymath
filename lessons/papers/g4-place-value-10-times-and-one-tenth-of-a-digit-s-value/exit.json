@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Place value: 10 times and one tenth of a digit's value",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Place_value_10_times_and_one_tenth-exit-1",
+   "n": 1,
+   "prompt": "Which number has a 4 worth 1/10 of the 4 in 32,427? Circle it.",
+   "kind": "text",
+   "answer_line": "a) 43,803 b) 19,542 c) 24,170 d) 51,409",
+   "read_aloud": "Say: \"Which number has a 4 worth 1/10 of the 4 in 32,427? Circle it.\"",
+   "ccss": "4.NBT.A.1, 5.NBT.A.1",
+   "source_lesson": {
+    "title": "Place value: 10 times and one tenth of a digit's value",
+    "url": "lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+    "problem": "Exit 1"
+   },
+   "answer": "b) 19,542 (40 is 1/10 of 400)",
+   "answer_full": "b) 19,542 (40 is 1/10 of 400)",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) 43,803</span><span class=\"ch\">b) 19,542</span><span class=\"ch\">c) 24,170</span><span class=\"ch\">d) 51,409</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find a 4 worth one tenth of the 4 in 32,427.",
+    "say": "“Read it yourself. Find the 4 in 32,427 first.”",
+    "ell": "Read “one tenth of” aloud.",
+    "tier2": "Read aloud; give a place value chart.",
+    "if_stuck": "Reteach the prerequisite: one tenth is ÷ 10. Exchange 1 hundred counter for 10 tens and share them into 10 groups."
+   }
+  },
+  {
+   "id": "G4_Place_value_10_times_and_one_tenth-exit-2",
+   "n": 2,
+   "prompt": "Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.",
+   "kind": "text",
+   "answer_line": "3,507 1,452 5,013",
+   "read_aloud": "Say: \"Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.\" Point to the picture.",
+   "ccss": "4.NBT.A.1, 5.NBT.A.1",
+   "source_lesson": {
+    "title": "Place value: 10 times and one tenth of a digit's value",
+    "url": "lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+    "problem": "Exit 2"
+   },
+   "answer": "3,507 (its 5 is 500, one tenth of 5,000)",
+   "answer_full": "3,507 (its 5 is 500, one tenth of 5,000)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 110\" width=\"290\" height=\"110\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"46\" fill=\"#d3e3f8\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"39.0\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >Th</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"46\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"109.0\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >H</text><rect x=\"144\" y=\"4\" width=\"70\" height=\"46\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"179.0\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >T</text><rect x=\"214\" y=\"4\" width=\"70\" height=\"46\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"249.0\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >O</text><rect x=\"4\" y=\"50\" width=\"70\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"39.0\" y=\"90.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\" >5</text><rect x=\"74\" y=\"50\" width=\"70\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"109.0\" y=\"90.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >2</text><rect x=\"144\" y=\"50\" width=\"70\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"179.0\" y=\"90.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >8</text><rect x=\"214\" y=\"50\" width=\"70\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"249.0\" y=\"90.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >0</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">3,507</span><span class=\"ch\">1,452</span><span class=\"ch\">5,013</span></p>",
+   "teacher": {
+    "introduce": "Find the number with a 5 worth one tenth of the 5 in 5,280.",
+    "say": "“Read it yourself. One place to the right.”",
+    "ell": "Frame: “The 5 in ___ is worth ___.”",
+    "tier2": "Write each choice in a place value chart. Color the 5 red.",
+    "if_stuck": "Reteach the prerequisite: one tenth is ÷ 10. Exchange 1 hundred counter for 10 tens and share them into 10 groups."
+   }
+  }
+ ]
+}

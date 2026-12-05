@@ -123,7 +123,7 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 6: 1, 2, 3, 6. 15: 1, 3, 5, 15. Common factors: 1 and 3 · 2: Factors of 8 only: 4, 8. Both: 1, 2. Factors of 14 only: 7, 14 · 3: True (3 × 7, 3 × 9), False (9 is odd), True (5 × 3, 5 × 8) · 4: 1 and 11 · 5: b) 6 · 6: 9 (common factors 1, 3, 9) · 7: 8 bags (the greatest common factor of 32 and 40), each with 4 dates and 5 apricots",
+    "right": "6: 1, 2, 3, 6. 15: 1, 3, 5, 15. Common factors: 1 and 3",
     "mistake": "Forgets 1 as a common factor, or lists multiples."
    }
   },
@@ -132,12 +132,66 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 6: 1, 2, 3, 6. 15: 1, 3, 5, 15. Common factors: 1 and 3 · 2: Factors of 8 only: 4, 8. Both: 1, 2. Factors of 14 only: 7, 14 · 3: True (3 × 7, 3 × 9), False (9 is odd), True (5 × 3, 5 × 8) · 4: 1 and 11 · 5: b) 6 · 6: 9 (common factors 1, 3, 9) · 7: 8 bags (the greatest common factor of 32 and 40), each with 4 dates and 5 apricots",
+    "right": "Factors of 8 only: 4, 8. Both: 1, 2. Factors of 14 only: 7, 14",
     "mistake": "Forgets 1 as a common factor, or lists multiples."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "True (3 × 7, 3 × 9), False (9 is odd), True (5 × 3, 5 × 8)",
+    "mistake": "Forgets 1 as a common factor, or lists multiples."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1 and 11",
+    "mistake": "Forgets 1 as a common factor, or lists multiples."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "b) 6",
+    "mistake": "Forgets 1 as a common factor, or lists multiples."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "9 (common factors 1, 3, 9)",
+    "mistake": "Forgets 1 as a common factor, or lists multiples."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "8 bags (the greatest common factor of 32 and 40), each with 4 dates and 5 apricots",
+    "mistake": "Forgets 1 as a common factor, or lists multiples."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 6: 1, 2, 3, 6. 15: 1, 3, 5, 15. Common factors: 1 and 3 · 2: Factors of 8 only: 4, 8. Both: 1, 2. Factors of 14 only: 7, 14 · 3: True (3 × 7, 3 × 9), False (9 is odd), True (5 × 3, 5 × 8) · 4: 1 and 11 · 5: b) 6 · 6: 9 (common factors 1, 3, 9) · 7: 8 bags (the greatest common factor of 32 and 40), each with 4 dates and 5 apricots",
+    "mistake": "Forgets 1 as a common factor, or lists multiples."
+   }
+  },
+  {
+   "n": 22,
    "say": "Work alone and show me what you learned today.",
    "ask": "What are the common factors of 20 and 32?",
    "look_for": {
@@ -146,7 +200,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 23,
    "say": "Check each factor of 15 with 45.",
    "ask": "Is Mo right?",
    "look_for": {

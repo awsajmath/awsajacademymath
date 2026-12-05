@@ -47,7 +47,7 @@ L = dict(
         dict(prompt="Ron says 4/8 of 20 is 5. Is Ron right? Explain.", work=yes_no() + fr("4/8 of 20 = {B}") + lines(1),
              a="No. 4/8 is the same as 1/2. Half of 20 is 10.",
              notes="ASK: “What is 4 eighths the same as?” 1 half. “Half of 20 is 10, not 5.” Ron divided by the numerator."),
-        dict(prompt="Circle True or False for each one.", work=tf_rows("3/5 of 10 = 2", "1/6 of 30 = 5"), a="False (10 ÷ 5 = 2, × 3 = 6). True.",
+        dict(wide=True, prompt="Circle True or False for each one.", work=tf_rows("3/5 of 10 = 2", "1/6 of 30 = 5"), a="False (10 ÷ 5 = 2, × 3 = 6). True.",
              notes="Row 1: 2 is only 1 fifth. 3 fifths is 6. Row 2: 30 ÷ 6 = 5: true."),
     ],
     youdo=[

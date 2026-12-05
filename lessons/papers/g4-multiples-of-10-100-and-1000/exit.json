@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiples of 10, 100 and 1,000",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Multiples_of_10_100_and_1000-exit-1",
+   "n": 1,
+   "prompt": "Show the 2 steps for 13 × 300.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Show the 2 steps for 13 × 300.\" Point to the picture.",
+   "ccss": "4.OA.B.4",
+   "source_lesson": {
+    "title": "Multiples of 10, 100 and 1,000",
+    "url": "lessons/g4-multiples-of-10-100-and-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "1,300, then 3,900",
+   "answer_full": "1,300, then 3,900",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 378 106\" width=\"378\" height=\"106\"><rect data-cell=\"0\" x=\"4\" y=\"40\" width=\"78\" height=\"60\" rx=\"10\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"43.0\" y=\"80.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">13</text><line x1=\"90\" y1=\"70.0\" x2=\"130\" y2=\"70.0\" stroke=\"#E08A1E\" stroke-width=\"3.5\"/><polygon points=\"126,62.0 140,70.0 126,78.0\" fill=\"#E08A1E\"/><text x=\"115.0\" y=\"30.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">× 100</text><rect data-cell=\"0\" x=\"148\" y=\"40\" width=\"78\" height=\"60\" rx=\"10\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><line x1=\"234\" y1=\"70.0\" x2=\"274\" y2=\"70.0\" stroke=\"#E08A1E\" stroke-width=\"3.5\"/><polygon points=\"270,62.0 284,70.0 270,78.0\" fill=\"#E08A1E\"/><text x=\"259.0\" y=\"30.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">× 3</text><rect data-cell=\"0\" x=\"292\" y=\"40\" width=\"78\" height=\"60\" rx=\"10\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we find 13 × 300 in two steps.",
+    "ell": "Read the prompt aloud. Frame: “300 is 3 times 100.”",
+    "tier2": "Allow a place value chart."
+   }
+  },
+  {
+   "id": "G4_Multiples_of_10_100_and_1000-exit-2",
+   "n": 2,
+   "prompt": "Show the 2 steps for 4,200 ÷ 70.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Show the 2 steps for 4,200 ÷ 70.\" Point to the picture.",
+   "ccss": "4.OA.B.4",
+   "source_lesson": {
+    "title": "Multiples of 10, 100 and 1,000",
+    "url": "lessons/g4-multiples-of-10-100-and-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "420, then 60",
+   "answer_full": "420, then 60",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 106\" width=\"420\" height=\"106\"><rect data-cell=\"0\" x=\"4\" y=\"40\" width=\"120\" height=\"60\" rx=\"10\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"64.0\" y=\"80.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4,200</text><line x1=\"132\" y1=\"70.0\" x2=\"172\" y2=\"70.0\" stroke=\"#E08A1E\" stroke-width=\"3.5\"/><polygon points=\"168,62.0 182,70.0 168,78.0\" fill=\"#E08A1E\"/><text x=\"157.0\" y=\"30.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">÷ 10</text><rect data-cell=\"0\" x=\"190\" y=\"40\" width=\"78\" height=\"60\" rx=\"10\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><line x1=\"276\" y1=\"70.0\" x2=\"316\" y2=\"70.0\" stroke=\"#E08A1E\" stroke-width=\"3.5\"/><polygon points=\"312,62.0 326,70.0 312,78.0\" fill=\"#E08A1E\"/><text x=\"301.0\" y=\"30.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">÷ 7</text><rect data-cell=\"0\" x=\"334\" y=\"40\" width=\"78\" height=\"60\" rx=\"10\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we find 4,200 ÷ 70 in two steps.",
+    "ell": "Frame: “To divide by 70, I divide by 10 and then by 7.”",
+    "tier2": "Allow a multiplication chart."
+   }
+  }
+ ]
+}

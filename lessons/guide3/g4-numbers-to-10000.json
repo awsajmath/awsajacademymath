@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 2,416 · 2: 3,508 · 3: 1,762",
+    "right": "2,416",
     "mistake": "2: writes 358: leaves out the 0 for the empty tens."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 2,416 · 2: 3,508 · 3: 1,762",
+    "right": "3,508",
     "mistake": "2: writes 358: leaves out the 0 for the empty tens."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1,762",
+    "mistake": "2: writes 358: leaves out the 0 for the empty tens."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 2,416 · 2: 3,508 · 3: 1,762",
+    "mistake": "2: writes 358: leaves out the 0 for the empty tens."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the value of the 7 in 7,004?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Only 1 place changes.",
    "ask": "What are 4,382 + 1,000 and 4,382 + 10?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Look at the place of the 6.",
    "ask": "What is the value of the 6 in 6,215?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "There can be more than 1 answer.",
    "ask": "Which numbers have a 2 in the hundreds?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Each part is one place.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "10 hundreds make 1 thousand.",
    "ask": "What is 6,904 + 100?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Add first, then take away.",
    "ask": "How many books are left?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Look at each place in 3,050.",
    "ask": "Why does 3,050 have a 0?",
    "look_for": {
@@ -209,7 +227,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "Take away 1 hundred, then look at each place.",
    "ask": "What is 1,256 − 100?",
    "look_for": {

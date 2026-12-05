@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is the height at week 5?",
    "look_for": {
-    "right": "1: 80 · 2: 3,000 · 3: a) Jan · 4: 15 · 5: About 75 cm. It is between 70 and 80.",
+    "right": "80",
     "mistake": "Reads 75 for 80: counts small lines wrong."
    }
   },
@@ -123,30 +123,66 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is the height at week 5?",
    "look_for": {
-    "right": "1: 80 · 2: 3,000 · 3: a) Jan · 4: 15 · 5: About 75 cm. It is between 70 and 80.",
+    "right": "15",
     "mistake": "Reads 75 for 80: counts small lines wrong."
    }
   },
   {
    "n": 15,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "How much does the heart rate fall?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the height at week 5?",
    "look_for": {
-    "right": "1: 5 · 2: No. There is no reading there, only an estimate.",
-    "mistake": "Adds 100 + 95 instead of finding the difference."
+    "right": "80",
+    "mistake": "Reads 75 for 80: counts small lines wrong."
    }
   },
   {
    "n": 16,
-   "say": "Check each sentence on the graph.",
-   "ask": "Which sentences are true?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the height at week 5?",
    "look_for": {
-    "right": "a), b) and d)",
-    "mistake": "Circles c): reads the last point as 90 cm, not 85 cm."
+    "right": "1: 80 · 2: 100 − 85 = 15 · 3: About 75 cm. There is no reading at 4 and a half weeks, only between 70 and 80.",
+    "mistake": "Reads 75 for 80: counts small lines wrong."
    }
   },
   {
    "n": 17,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How much does the heart rate fall?",
+   "look_for": {
+    "right": "1: 100 − 95 = 5 · 2: No. There is no reading there, only an estimate.",
+    "mistake": "Adds 100 + 95 instead of finding the difference."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "No. At week 4 it is 70 cm.",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the height at week 5?",
+   "look_for": {
+    "right": "3,000",
+    "mistake": "Reads 75 for 80: counts small lines wrong."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "a) Jan",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 21,
    "say": "Look only at the Doha line.",
    "ask": "How many months is Doha above 25 °C?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Check each sentence on the graph.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -164,12 +200,21 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Find June first: half of April.",
    "ask": "What is the total for March, April and June?",
    "look_for": {
     "right": "7,000 cars",
     "mistake": "Adds 3,000 for June: forgets the half."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Check each sentence on the graph.",
+   "ask": "Which sentences are true?",
+   "look_for": {
+    "right": "a), b) and d)",
+    "mistake": "Circles c): reads the last point as 90 cm, not 85 cm."
    }
   }
  ]

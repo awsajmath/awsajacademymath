@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 8,000 mL · 2: 3 m · 3: False, True, True · 4: 900 mL; 1,100 mL",
+    "right": "8,000 mL",
     "mistake": "Writes 800 mL for 8 L: multiplies by 100, not 1,000."
    }
   },
@@ -132,12 +132,39 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 8,000 mL · 2: 3 m · 3: False, True, True · 4: 900 mL; 1,100 mL",
+    "right": "3 m",
     "mistake": "Writes 800 mL for 8 L: multiplies by 100, not 1,000."
    }
   },
   {
    "n": 16,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "False, True, True",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "900 mL; 1,100 mL",
+    "mistake": "Writes 800 mL for 8 L: multiplies by 100, not 1,000."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 8,000 mL · 2: 3 m · 3: False, True, True · 4: 900 mL; 1,100 mL",
+    "mistake": "Writes 800 mL for 8 L: multiplies by 100, not 1,000."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many mL are in 15 L?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "Check that there are more mm than m.",
    "ask": "How many mm is 12 m?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Think about a real cup.",
    "ask": "What is the best estimate for a cup?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Change the 2 L first, then the 0.5 L.",
    "ask": "How many mL is 2.5 L?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Divide 4,500 by 1,000 and compare the answer with 45.",
    "ask": "Why is Tiny wrong?",
    "look_for": {

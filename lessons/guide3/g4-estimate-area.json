@@ -114,7 +114,7 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: Area about 10 cm² (accept 8 to 12). · 2: 3 whole squares. 3 half squares. Area = 3 + 1 and a half = 4 and a half cm². · 3: b) 12 cm² · 4: Area about 30 cm² (accept 28 to 32). · 5: Any curved shape: about 10 squares when whole and part squares are put together (accept 8 to 12).",
+    "right": "Area about 10 cm² (accept 8 to 12).",
     "mistake": "3: picks c) 20 cm²: counts every square the shape touches as 1 whole square."
    }
   },
@@ -123,12 +123,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: Area about 10 cm² (accept 8 to 12). · 2: 3 whole squares. 3 half squares. Area = 3 + 1 and a half = 4 and a half cm². · 3: b) 12 cm² · 4: Area about 30 cm² (accept 28 to 32). · 5: Any curved shape: about 10 squares when whole and part squares are put together (accept 8 to 12).",
+    "right": "Area about 30 cm² (accept 28 to 32).",
     "mistake": "3: picks c) 20 cm²: counts every square the shape touches as 1 whole square."
    }
   },
   {
    "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "Area about 10 cm² (accept 8 to 12).",
+    "mistake": "3: picks c) 20 cm²: counts every square the shape touches as 1 whole square."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: Area about 10 cm² (accept 8 to 12). · 2: Area about 30 cm² (accept 28 to 32). · 3: Any curved shape: about 10 squares when whole and part squares are put together (accept 8 to 12).",
+    "mistake": "3: picks c) 20 cm²: counts every square the shape touches as 1 whole square."
+   }
+  },
+  {
+   "n": 17,
    "say": "Work alone and show me what you learned today.",
    "ask": "About what is the area?",
    "look_for": {
@@ -137,7 +155,25 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "3 whole squares. 3 half squares. Area = 3 + 1 and a half = 4 and a half cm².",
+    "mistake": "3: picks c) 20 cm²: counts every square the shape touches as 1 whole square."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "b) 12 cm²",
+    "mistake": "3: picks c) 20 cm²: counts every square the shape touches as 1 whole square."
+   }
+  },
+  {
+   "n": 20,
    "say": "Estimate both islands, then compare the numbers.",
    "ask": "Which island has the greater area?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Picture the grid for each sentence.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Count the squares, then multiply by 100.",
    "ask": "What is the area of the park?",
    "look_for": {
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Each square stands for 100 m².",
    "ask": "About what is the area of the lake?",
    "look_for": {
