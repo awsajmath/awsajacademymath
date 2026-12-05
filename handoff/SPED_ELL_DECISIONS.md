@@ -344,3 +344,15 @@ New (5 Dec):
 - **Audit, not one-offs:** check every card in every grade (PK4 to G5) against these rules, with a measured list, so they stop coming back.
 - **Coordinates in Steps:** start at 0 on the plane, hop across (labeled, blue), hop up (labeled, red), the point lights up, then write the pair.
 - **PK4, K, G1, G2: Concrete/visual access directions always on** in the teaching script (guide panel and teacher wording) with each problem, not behind a toggle. The teacher can still close them. (Like "No writing access" always on view for PK4 to G2, 4 Dec.)
+
+## Answers (Tim, 5 Dec, evening)
+- **Assessment wording:** change only "test" to "assessment" on the existing assessment papers; keep every item the same (pre/post stay parallel, Google Forms unchanged). Full re-render waits for a new school year.
+- **G5 Support homework:** drop the double ten frame on G5 Support facts so those papers fit one page.
+- **G2 homework column sums:** 1.2 cm column digits on G2 paper.
+- **G1/G2 homework when the lesson's question is a chart:** 2 Before cards instead of 3.
+- **Practice (strands):** Easier / Same / Harder follow the lesson problem's own size (level rules like CPV).
+- **Practice wording:** regenerated check problems follow the lesson's own wording (Yes / No when the lesson uses it).
+- **Four-quadrant grids:** lesson marks (points, shapes) in a neutral dark colour; mirror lines green dashed; nothing red or blue that clashes with the axes.
+- **Decimal circles:** only in answer boxes whose answer has a decimal point.
+- **Strand assessments:** split: rebuild Multiplication and Division without the moved units, and make a new Operations and Algebra strand assessment (after Tim reviews the ops-algebra items).
+- **Station timer button:** always in the player's top bar.
