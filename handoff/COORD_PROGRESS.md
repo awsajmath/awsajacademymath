@@ -25,6 +25,11 @@ Main is the source of truth. Merge rule: merge a branch only after its tests pas
 | assessment-player | session_013pHDnNJfVYoTFtb2frRKa2 | Merged. Grid slides hook (render_html.py) waits for Tim to say "you may edit render_html.py and re-render the 12 grid lessons" IN that session. |
 | warmups-all | Tim's own session | Grade by grade warm-ups/homework; merge when tests pass. warmups-fitloop-2 is based on it. |
 
+## New sessions (5 Dec, on awsajmath)
+| grids | session_013pHDnNh1edutCukjuzFMkP | Slide grid hook (render_html.py + 12 lessons) and even calc grids on ~800 sheets (render_sheet2.py). Tim approved 5 Dec. |
+
+Note: old sessions cannot attach awsajmath (same repo name); pushes through the old timjmills URL redirect and work for some. Start new work in new sessions on awsajmath.
+
 ## Still to do
 1. Step by step on every problem (probsteps): visuals and colors every step, fit in place / full screen pop-up / auto-scroll, sheet opens its slide, pen on steps, guide panel SAY/ASK/LOOK follows steps with its own arrows and bubbles (linked by default), multi-part = B with A's tabs.
 2. Corner buttons (regenerate Easier/Same/Harder, Practice, Feedback) on slides and PDF.
