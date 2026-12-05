@@ -896,6 +896,9 @@
       if (!cell.classList.contains('ps-host-cell')) { cell.classList.add('ps-host-cell'); changed = true; }
       if (Math.abs(w - w0) > 2) { cell.style.setProperty('--psw', w + 'px'); changed = true; }
     });
+    // a one-problem slide: the problem keeps clear of the button column; when the column comes or moves, fill again
+    if (sec.dataset.fillcol !== undefined && P.btnCol && !sec.querySelector('.wcell, .cgrid > .ccell, .egrid > .ecell')) {
+      const x = P.btnCol(sec), x0 = +sec.dataset.fillcol || 0; if (Math.abs(x - x0) > 2) changed = true; }
     if (changed && P.refit) P.refit();
     if (S.open && S.open.mode === 'inplace') sizeLayer(S.open);
   }
