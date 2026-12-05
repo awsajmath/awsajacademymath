@@ -3,12 +3,15 @@
 // difficulty score. Never p.values or p.meta.
 'use strict';
 
-const ITEMS = ['True', 'False'];
+const ITEMS = ['True', 'False'], YESNO = ['Yes', 'No'];
 const OP = '([+−×÷])';
 function sentence(p, H, num, what) {
-  H.ok(p.prompt === 'True or False?', what + ': the prompt is True or False?');
-  H.ok(JSON.stringify(p.choices && p.choices.items) === JSON.stringify(ITEMS), what + ': choices are True, False (in that order)');
+  // the lesson's own wording: "True or False?" (A True, B False) or "Is Noor right?" (A Yes, B No, params.ask 'yesno')
+  const yn = /^Is [A-Z][a-z]+ right\?$/.test(p.prompt);
+  H.ok(yn || p.prompt === 'True or False?', what + ': the prompt is True or False? or Is <name> right?');
+  H.ok(JSON.stringify(p.choices && p.choices.items) === JSON.stringify(yn ? YESNO : ITEMS), what + ': choices are ' + (yn ? 'Yes, No' : 'True, False') + ' (in that order)');
   H.ok(/^[A-Z][a-z]+ says:$/.test(p.story || ''), what + ': a name says the sentence');
+  if (yn) H.ok(p.prompt === 'Is ' + p.story.replace(' says:', '') + ' right?', what + ': the question names the one who says it');
   const m = new RegExp('^(' + num + ') ' + OP + ' (' + num + ') = (' + num + ')\\.$').exec(p.frame);
   H.ok(!!m, what + ': the sentence reads as expected (' + p.frame + ')');
   return m;
@@ -83,7 +86,7 @@ module.exports = {
       return verdict(truth, [k], p, H, 'check_fraction');
     }
   },
-  PARAMS: {},
+  PARAMS: { check_addsub: [{}, { ask: 'yesno' }], check_multdiv: [{}, { ask: 'yesno' }], check_decimal: [{}, { ask: 'yesno' }], check_fraction: [{}, { ask: 'yesno' }] },
   extra(H) {
     const R = H.R;
     for (const t of ['check_addsub', 'check_multdiv', 'check_decimal', 'check_fraction']) {

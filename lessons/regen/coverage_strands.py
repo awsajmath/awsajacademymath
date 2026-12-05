@@ -166,6 +166,10 @@ def wording_params(t, text):
     elif t == "fractions_dec_convert":
         if re.search(r"as a fraction|to a fraction|fraction form", text, re.I):
             P["dir"] = "tofrac"
+    elif t.startswith("check_"):
+        # the lesson's own words (Tim, 5 Dec): "Is Tiny right?" regenerates as Yes / No, otherwise True or False
+        if re.search(r"\bIs \w+ (right|correct)\?", text) and not re.search(r"True or False", text, re.I):
+            P["ask"] = "yesno"
     elif t == "fractions_dec_shaded":
         if re.search(r"as a fraction", text, re.I):
             P["as"] = "fraction"
