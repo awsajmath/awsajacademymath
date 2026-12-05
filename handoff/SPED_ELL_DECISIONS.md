@@ -480,3 +480,9 @@ Every Steps run uses the problem's own picture: the same objects, count, arrange
 ## Steps for "same amount" fractions (Tim, 5 Dec)
 
 When a problem asks whether two shaded parts are the same amount, Steps shows the problem's own pictures large in the centre. One set of identical unit pieces is placed, one per Next, into each shaded area. The pieces fit both exactly, with no remainder. That proves both shaded parts are fourths (or whatever the fraction is), and the run ends with a big = and the answer circled. If the parts are not equal, the pieces leave a gap or overflow, and the run ends with a big ≠. No unrelated bars.
+
+## Steps pedagogy: main idea and small steps (Tim, 5 Dec)
+
+- **Main idea:** the Steps and visuals drive at the problem's main question, the idea the lesson teaches. The first step says what we are finding or deciding. The last step answers in the problem's own words and ties back to the idea.
+- **Atomized:** one small thinking move per step, with no skipped reasoning. For example, a fraction run goes: name the whole, check the parts are equal, count the parts, count the shaded parts, write the fraction. There is no jump from the picture straight to the answer, and no padding.
+- Each model's step sequence is written in MODELS.md, and the audit checks every run against it.
