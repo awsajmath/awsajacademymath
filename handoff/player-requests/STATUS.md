@@ -36,6 +36,13 @@ Branch `player-requests`, from origin/main after simplify-player landed.
    one button named for the problem beside the page. 46 px buttons at any zoom; not printed; More > Problem buttons.
    Test `regen_buttons_test.js`. Screenshots `7-regen-*.png`.
 
+9. **Steps on the problem, part 1** (`probsteps.js`, `probsteps.css`, `PROBSTEPS.md`; spec `PROBSTEPS_SPEC.md`): a Steps
+   button on each slide problem with steps data (engine, paper or the guide's "How to do it"); each Next shows one step
+   with a visual on the problem (number-line hops, column method, place-value chart, groups, bar, clock, coins ...) and its
+   note; in place on a big problem, else a full-screen pop-up; scrolls when tall; multi-part tabs and a line per part.
+   Problems still without steps: `probsteps_missing.md`. Test `probsteps_test.js`. Screenshots `8-steps-*.png`.
+   Not yet: the PDF view, pen ink per step, the Guide panel following the steps (hooks: `probsteps:step`, `AwsajSteps`).
+
 ## Tests
 See the coordinator message (head commit) for the numbers.
 
