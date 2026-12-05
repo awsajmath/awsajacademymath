@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/k-count-objects-from-a-larger-group/homework-core.json",
     "support": "lessons/papers/k-count-objects-from-a-larger-group/homework-support.json"

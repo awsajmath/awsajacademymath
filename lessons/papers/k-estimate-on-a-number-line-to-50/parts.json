@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/k-estimate-on-a-number-line-to-50/homework-core.json",
     "support": "lessons/papers/k-estimate-on-a-number-line-to-50/homework-support.json"

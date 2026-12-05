@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/k-compare-any-two-numbers/homework-core.json",
     "support": "lessons/papers/k-compare-any-two-numbers/homework-support.json"

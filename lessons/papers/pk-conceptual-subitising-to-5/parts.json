@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/pk-conceptual-subitising-to-5/homework-core.json",
     "support": "lessons/papers/pk-conceptual-subitising-to-5/homework-support.json"

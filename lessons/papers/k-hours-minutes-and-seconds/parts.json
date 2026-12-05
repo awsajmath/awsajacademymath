@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/k-hours-minutes-and-seconds/homework-core.json",
     "support": "lessons/papers/k-hours-minutes-and-seconds/homework-support.json"

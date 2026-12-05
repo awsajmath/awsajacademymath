@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/k-sort-into-categories-count-each-group-and-find-the-total/homework-core.json",
     "support": "lessons/papers/k-sort-into-categories-count-each-group-and-find-the-total/homework-support.json"

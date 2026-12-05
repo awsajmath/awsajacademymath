@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/pk-find-0-to-5/homework-core.json",
     "support": "lessons/papers/pk-find-0-to-5/homework-support.json"

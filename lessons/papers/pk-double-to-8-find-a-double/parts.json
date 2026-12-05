@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/pk-double-to-8-find-a-double/homework-core.json",
     "support": "lessons/papers/pk-double-to-8-find-a-double/homework-support.json"

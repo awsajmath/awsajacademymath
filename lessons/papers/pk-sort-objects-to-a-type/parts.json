@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/pk-sort-objects-to-a-type/homework-core.json",
     "support": "lessons/papers/pk-sort-objects-to-a-type/homework-support.json"

@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/pk-recognise-and-name-3-d-shapes/homework-core.json",
     "support": "lessons/papers/pk-recognise-and-name-3-d-shapes/homework-support.json"

@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/k-subtraction-take-away-how-many-left/homework-core.json",
     "support": "lessons/papers/k-subtraction-take-away-how-many-left/homework-support.json"

@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/pk-describe-positions/homework-core.json",
     "support": "lessons/papers/pk-describe-positions/homework-support.json"

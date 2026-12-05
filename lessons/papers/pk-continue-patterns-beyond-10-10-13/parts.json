@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/pk-continue-patterns-beyond-10-10-13/homework-core.json",
     "support": "lessons/papers/pk-continue-patterns-beyond-10-10-13/homework-support.json"

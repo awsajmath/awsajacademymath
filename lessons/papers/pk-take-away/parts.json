@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/pk-take-away/homework-core.json",
     "support": "lessons/papers/pk-take-away/homework-support.json"

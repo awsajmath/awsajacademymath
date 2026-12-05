@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/k-systematic-number-bonds-within-10/homework-core.json",
     "support": "lessons/papers/k-systematic-number-bonds-within-10/homework-support.json"

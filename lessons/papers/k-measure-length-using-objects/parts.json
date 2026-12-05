@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 13,
+   "slides": 10,
    "levels": {
     "core": "lessons/papers/k-measure-length-using-objects/homework-core.json",
     "support": "lessons/papers/k-measure-length-using-objects/homework-support.json"
