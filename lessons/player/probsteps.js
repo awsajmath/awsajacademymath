@@ -1621,7 +1621,7 @@
       const t = document.createElement('span'); t.innerHTML = b.html; const j = t.firstElementChild;
       j.classList.add('ps-abox'); j.dataset.i = i; j.removeAttribute('data-an'); j.removeAttribute('style');
       j.querySelectorAll('.kd').forEach(k => { k.textContent = ''; k.className = 'kd'; });
-      j.querySelectorAll('.js.ans, .jp.ans').forEach(k => k.classList.remove('ans'));
+      j.querySelectorAll('.js.ans, .jp.ans').forEach(k => { k.classList.remove('ans'); k.classList.add('ps-sep'); });   // the answer's comma / point: shown when filled
       j.dataset.v = v; return j.outerHTML;
     }
     const n = Math.max(1, Math.min(6, String(v).replace(/[^0-9]/g, '').length || 1));
@@ -1638,6 +1638,7 @@
         cells.forEach(c => { if (!c.querySelector('.kd')) c.insertAdjacentHTML('beforeend', '<span class="kd"></span>'); });   // a digit cell written with no digit inside
         if (d && d.length === cells.length && !/[^0-9,.\s]/.test(v)) cells.forEach((c, q) => { c.querySelector('.kd').textContent = d[q]; });
         else b.el.innerHTML = `<span class="jd ps-wide"><span class="kd">${esc(v || '✓')}</span></span>`;
+        b.el.querySelectorAll('.ps-sep').forEach(x => x.classList.add('on'));
         b.el.classList.add('ps-filled');
       } else if (!want && has) { b.el.innerHTML = b.empty; b.el.classList.remove('ps-filled'); }
       b.el.classList.toggle('ps-fill-now', want && at === k);
