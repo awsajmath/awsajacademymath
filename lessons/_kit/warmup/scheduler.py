@@ -224,8 +224,12 @@ def _swap_mental(X, fr):
     """Another fact of the same mental skill, one that prints smaller first (the answer box at the end of the line, so
     the fact keeps one column of the facts grid; then the shortest)."""
     from . import mental as M
+    from . import render as R
     g, sup, slug = X['grade'], X['level'] == 'Support', X['slug']
-    ms = sorted([i for i, f in enumerate(X['facts']) if f.get('form') == 'mental'], key=lambda i: -len(str(X['facts'][i]['expr'])))
+    # a fact the player does not take as a quick fact (a 5-digit answer box: "Round 72,322 to the nearest 1,000") turns
+    # the whole Facts block into 2 cards to a row, about 40 mm taller: those first, and a fact that is quick first
+    slow = lambda f, ref=None: not FIT.Card(R._fact_item(1, dict(ref or {}, **f), slug, 'fit'), g).fact
+    ms = sorted([i for i, f in enumerate(X['facts']) if f.get('form') == 'mental'], key=lambda i: (not slow(X['facts'][i]), -len(str(X['facts'][i]['expr']))))
     for i in ms:
         f0 = X['facts'][i]
         alts = [M.make(f0['skill'], g, random.Random(f'{slug}|short|{k}'), sup) for k in range(24)]
@@ -233,7 +237,7 @@ def _swap_mental(X, fr):
         for a_ in alts:
             if a_['expr'] not in seen: seen.add(a_['expr']); uniq.append(a_)
         fill = lambda e: '□' in str(e) and not str(e).rstrip().endswith('□')
-        for b_ in sorted(uniq, key=lambda a_: (fill(a_['expr']), len(str(a_['expr']))))[:6]:
+        for b_ in sorted(uniq, key=lambda a_: (slow(a_, f0), fill(a_['expr']), len(str(a_['expr']))))[:6]:
             if not sup: b_['pic'] = None
             for k_ in ('stage', 'stage_name', 'src', 'strand', 'role'):
                 if k_ in f0: b_[k_] = f0[k_]
