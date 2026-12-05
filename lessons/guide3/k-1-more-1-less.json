@@ -15,7 +15,7 @@
   {"n": 13, "say": "Let's find 1 less than 20.", "ask": "What is 1 less than 20?", "look_for": {"right": "1 less than 20 is 19.", "mistake": "Says 29: keeps 2 tens and only changes the ones."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "How many now?", "look_for": {"right": "1 more than 17 is 18.", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many now?", "look_for": {"right": "1 more than 13 is 14.", "mistake": "Guesses without looking at the picture."}},
-  {"n": 16, "say": "Let's add 1 to 28.", "ask": "How many counters now?", "look_for": {"right": "1 more than 28 is 29.", "mistake": "Writes 28: forgets the new counter."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "How many now?", "look_for": {"right": "1 more than 28 is 29.", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 1 more than 17 is 18. · 2: 1 more than 13 is 14. · 3: 1 more than 28 is 29.", "mistake": "Writes 17: forgets the new counter."}},
   {"n": 18, "say": "Show me what you learned today.", "ask": "What is 1 less than 40?", "look_for": {"right": "39", "mistake": "Writes 41: steps right on the track, not left."}},
   {"n": 19, "say": "Let's take 1 from 22.", "ask": "How many counters now?", "look_for": {"right": "1 less than 22 is 21.", "mistake": "Writes 23: adds 1 instead of taking 1 away."}},

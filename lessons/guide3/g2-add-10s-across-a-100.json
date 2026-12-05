@@ -43,7 +43,7 @@
    "ask": "What two numbers come after 290?",
    "look_for": {
     "right": "A: 30 · B: 300, 310 · C: 30",
-    "mistake": "Writing 70 for 50 is 20 and ___ (adding)."
+    "mistake": "C: writes 70: adds 50 and 20 instead of finding the other part."
    }
   },
   {
@@ -57,25 +57,25 @@
   },
   {
    "n": 7,
-   "say": "I count on 6 tens from 270: 280, 290, 300, 310, 320, 330.",
+   "say": "Let's count on 6 tens from 270 on the number line.",
    "ask": "What is 270 + 60?",
    "look_for": {
     "right": "270 + 60 = 330",
-    "mistake": "Stopping at 300."
+    "mistake": "Writes 300: stops at the hundred and forgets 3 more tens."
    }
   },
   {
    "n": 8,
-   "say": "I split 50 into 20 and 30, so 583 + 20 lands on 603.",
+   "say": "I split 50 so my first jump lands on the next hundred.",
    "ask": "What is 583 + 50?",
    "look_for": {
     "right": "50 = 20 + 30 · 583 + 20 = 603 · 603 + 30 = 633",
-    "mistake": "Splitting 50 as 10 + 40 and landing on 593."
+    "mistake": "Writes 533: makes 13 tens but keeps 5 hundreds."
    }
   },
   {
    "n": 9,
-   "say": "8 tens and 5 tens make 13 tens: 1 hundred and 3 tens.",
+   "say": "Let's put the tens of 380 and 50 together.",
    "ask": "What is 380 + 50?",
    "look_for": {
     "right": "13 tens = 1 hundred 3 tens · 380 + 50 = 430",
@@ -88,7 +88,7 @@
    "ask": "How many tens from 250 to 300?",
    "look_for": {
     "right": "5 tens (250 + 50 = 300)",
-    "mistake": "Writing 5 instead of 5 tens or 50."
+    "mistake": "Writes 6: counts 250 and 300 as tens too."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 261 + 50?",
    "look_for": {
     "right": "1: 11 tens · 311 · 2: +20 to 404 · +40 to 444 · 444 · 3: 4 (772 + 40 = 812)",
-    "mistake": "Writing 211 or 2111 for 261 + 50."
+    "mistake": "1: writes 211: makes 11 tens but keeps 2 hundreds."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 384 + 60?",
    "look_for": {
     "right": "1: 11 tens · 311 · 2: +20 to 404 · +40 to 444 · 444 · 3: 4 (772 + 40 = 812)",
-    "mistake": "Writing 440 and dropping the ones."
+    "mistake": "2: writes 344: makes 14 tens but keeps 3 hundreds."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "5 tens and 7 tens make 12 tens, so exchange 10 tens.",
+   "say": "Add the tens, then exchange 10 tens for 1 hundred.",
    "ask": "What is 452 + 70?",
    "look_for": {
     "right": "12 tens · 522",
@@ -178,7 +178,7 @@
    "ask": "How many liters are in the tank now?",
    "look_for": {
     "right": "215 · 215 + 50 = 265 liters",
-    "mistake": "Writing 115 or 255 for 175 + 40."
+    "mistake": "Writes 115 for 175 + 40: forgets the new hundred."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What is 568 + 70?",
    "look_for": {
     "right": "638 · the tens and the hundreds",
-    "mistake": "Circling only the tens."
+    "mistake": "Circles only the tens: misses that 13 tens make a new hundred."
    }
   }
  ]

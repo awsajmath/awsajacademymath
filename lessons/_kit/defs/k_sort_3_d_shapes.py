@@ -56,8 +56,9 @@ L = dict(
         stem="The ___ goes in this group because it has ___.",
     ),
     ido=[
-        dict(wide=True, prompt="Sort the objects. " + LET, svg=OBJ(["ball", "box", "can", "dice"]),
-             work=vis(hoops3([[], []], [FLAT, CURVED], w=250, h=150)), a=f"{FLAT}: B, D · {CURVED}: A, C",
+        dict(wide=True, prompt="Sort the objects. " + LET,
+             svg=__import__("svg").stack(OBJ(["ball", "box", "can", "dice"]), hoops3([[], []], [FLAT, CURVED], w=250, h=150), gap=22).replace("<svg ", '<svg data-write="1" ', 1),
+             work="", a=f"{FLAT}: B, D · {CURVED}: A, C",
              notes="Name each shape: ball is a sphere, box is a cuboid, can is a cylinder, dice is a cube. Feel for a curved surface. The can has a curved surface too."),
     ],
     wedo=[

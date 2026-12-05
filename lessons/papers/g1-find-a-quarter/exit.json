@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find a quarter",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Find_a_quarter-exit-1",
+   "n": 1,
+   "prompt": "Share 16 into 4 equal groups. Find a quarter of 16.",
+   "kind": "number",
+   "answer_line": "1/4 of 16 = ___",
+   "read_aloud": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture.",
+   "ccss": "1.G.A.3",
+   "source_lesson": {
+    "title": "Find a quarter",
+    "url": "lessons/g1-find-a-quarter/",
+    "problem": "Exit 1"
+   },
+   "answer": "4",
+   "answer_full": "4",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 626 156\" width=\"626\" height=\"156\"><circle cx=\"76.0\" cy=\"76.0\" r=\"70.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"234.0\" cy=\"76.0\" r=\"70.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"392.0\" cy=\"76.0\" r=\"70.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"550.0\" cy=\"76.0\" r=\"70.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"big\"><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span> of 16 = <span class=\"box sm\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find a quarter of 16.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud. Allow counters."
+   }
+  },
+  {
+   "id": "G1_Find_a_quarter-exit-2",
+   "n": 2,
+   "prompt": "A quarter of a number is 3. Find the number.",
+   "kind": "number",
+   "answer_line": "___",
+   "read_aloud": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture.",
+   "ccss": "1.G.A.3",
+   "source_lesson": {
+    "title": "Find a quarter",
+    "url": "lessons/g1-find-a-quarter/",
+    "problem": "Exit 2"
+   },
+   "answer": "12",
+   "answer_full": "12",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"352\" height=\"126\" viewBox=\"0 -8 352 126\"><rect x=\"6.0\" y=\"48\" width=\"85.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><text x=\"48.5\" y=\"90.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">3</text><rect x=\"91.0\" y=\"48\" width=\"85.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"176.0\" y=\"48\" width=\"85.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"261.0\" y=\"48\" width=\"85.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><path d=\"M8,42 Q8,28 22,28 L164.0,28 Q176.0,28 176.0,16 Q176.0,28 188.0,28 L330,28 Q344,28 344,42\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"176.0\" y=\"12\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#d62828\">?</text></svg>",
+   "work": "<p class=\"big\"><span class=\"box sm\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem a quarter of a number is 3.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

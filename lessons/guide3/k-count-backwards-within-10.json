@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's count back with towers.", "ask": "What numbers come next?", "look_for": {"right": "2, 1", "mistake": "Writes 4, 5 (counting up)."}},
   {"n": 8, "say": "Let's find the number before.", "ask": "What comes before 7?", "look_for": {"right": "6", "mistake": "Writes 8: says the number after 7, not before."}},
   {"n": 9, "say": "Let's count back to 0.", "ask": "What numbers do you say?", "look_for": {"right": "2, 1, 0", "mistake": "Stops at 1."}},
-  {"n": 10, "say": "Let's finish this one together.", "ask": "What numbers come next?", "look_for": {"right": "Answers with the picture.", "mistake": "Guesses without looking at the picture."}},
+  {"n": 10, "say": "Let's count back from 8.", "ask": "What number is missing?", "look_for": {"right": "4", "mistake": "Writes 6: counts up from 5."}},
   {"n": 11, "say": "Let's count back from 10.", "ask": "What numbers come next?", "look_for": {"right": "7, 6, 5", "mistake": "Writes 7, 8, 9."}},
   {"n": 12, "say": "Let's count the counters.", "ask": "What are the numbers?", "look_for": {"right": "4, 3, 2", "mistake": "Writes 2, 3, 4."}},
   {"n": 13, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False. Tiny missed 4.", "mistake": "Circles True: does not see that 4 is missing."}},

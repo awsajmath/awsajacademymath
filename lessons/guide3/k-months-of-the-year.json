@@ -13,8 +13,8 @@
   {"n": 11, "say": "Let's read a calendar.", "ask": "What day is 14 June?", "look_for": {"right": "Sunday", "mistake": "Circles Monday: reads the day for 15."}},
   {"n": 12, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False. 12 months.", "mistake": "Says true: does not count all 12 months."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "January", "mistake": "Guesses without looking at the picture."}},
-  {"n": 14, "say": "Now try this one on your own.", "ask": "How many months in a year?", "look_for": {"right": "1: January · 2: 12 · 3: April · 4: June", "mistake": "Guesses without looking at the picture."}},
-  {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "April", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "How many months in a year?", "look_for": {"right": "12", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Let's circle all the months between.", "ask": "Which months are between April and August?", "look_for": {"right": "April", "mistake": "Circles September: thinks it comes before August."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "Which month is missing?", "look_for": {"right": "June", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: January · 2: 12 · 3: April · 4: June", "mistake": "1: circles December, mixes up first and last."}},
   {"n": 18, "say": "Show me what you learned today.", "ask": "Which month comes after May?", "look_for": {"right": "June", "mistake": "Circles March: mixes up May and March."}},
@@ -23,5 +23,6 @@
   {"n": 21, "say": "Let's circle all the months between.", "ask": "Which months are between April and August?", "look_for": {"right": "May, June, July", "mistake": "Circles September: thinks it comes before August."}},
   {"n": 22, "say": "Let's read a calendar.", "ask": "What day is 3 March?", "look_for": {"right": "Tuesday", "mistake": "Circles Monday: reads the day for 2."}},
   {"n": 23, "say": "Let's find a missing month.", "ask": "Which month is missing?", "look_for": {"right": "November", "mistake": "Circles September: says the month before October."}},
-  {"n": 24, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False. 12 months.", "mistake": "Says true: does not count all 12 months."}}
+  {"n": 24, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False. 12 months.", "mistake": "Says true: does not count all 12 months."}},
+  {"n": 25, "say": "Let's read a calendar.", "ask": "What day is 3 March?", "look_for": {"right": "Sunday", "mistake": "Circles Monday: reads the day for 2."}}
  ]}

@@ -14,10 +14,10 @@
   {"n": 12, "say": "Sara has 6 notes of QR 100.", "ask": "How much money does Sara have?", "look_for": {"right": "QR 600", "mistake": "Writes QR 106: adds 6 + 100."}},
   {"n": 13, "say": "Let's work out both sides, then compare.", "ask": "Which is bigger, 4,500 or 450?", "look_for": {"right": "45 × 100 > 45 × 10 (4,500 > 450)", "mistake": "Writes <: the sign faces the wrong way."}},
   {"n": 14, "say": "Now do the problems on page 4.", "ask": "What is 32 × 100?", "look_for": {"right": "1: 200, 800 · 2: 3,200 · 3: 65, 30 · 4: 36", "mistake": "Writes 320 for 32 × 100: moves only 1 place."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "Why is Kim's number 36?", "look_for": {"right": "1: 200, 800 · 2: 3,200 · 3: 65, 30 · 4: 36", "mistake": "Circles 38: 3,800 is more than 3,750."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "Why is Kim's number 36?", "look_for": {"right": "1: 200, 800 · 2: 3,200 · 3: 65, 30 · 4: 36", "mistake": "Circles 35: 3,500 is between the numbers, but forgets Kim's number is even."}},
   {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 27 × 100?", "look_for": {"right": "1: 2,700 · 2: = (6,000 = 6,000)", "mistake": "Writes > because × 100 seems bigger: does not work both sides out."}},
   {"n": 17, "say": "8 boxes have 100 pencils each.", "ask": "How many pencils in all?", "look_for": {"right": "800 pencils", "mistake": "Writes 108: adds 8 + 100."}},
-  {"n": 18, "say": "Work out each side before you write the sign.", "ask": "What is 30 × 10?", "look_for": {"right": "= and =", "mistake": "Writes >: thinks the side with more zeros is bigger."}},
+  {"n": 18, "say": "Work out each side before you write the sign.", "ask": "Is 36 × 100 the same as 100 × 36?", "look_for": {"right": "= and =", "mistake": "Writes >: thinks the order of the numbers changes the answer."}},
   {"n": 19, "say": "Move each digit 2 places to the left.", "ask": "What is 12 × 100?", "look_for": {"right": "900, 1,200", "mistake": "Writes 120 for 12 × 100: moves only 1 place."}},
   {"n": 20, "say": "Eva has 17 hundreds and Ron has 15 hundreds and 8 tens.", "ask": "Who has the bigger number?", "look_for": {"right": "Eva: 1,700; Ron: 1,580; Eva by 120.", "mistake": "Compares 17 and 15 only and forgets Ron's 8 tens."}}
  ]}

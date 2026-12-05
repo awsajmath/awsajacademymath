@@ -7,7 +7,7 @@
    "ask": "How many mm are in 1 cm?",
    "look_for": {
     "right": "10 mm",
-    "mistake": "Starting at the edge of the ruler."
+    "mistake": "Says 1 mm: thinks a cm and a mm are the same size."
    }
   },
   {
@@ -16,7 +16,7 @@
    "ask": "What is 46 + 7?",
    "look_for": {
     "right": "1: 53 · 2: 42 dirhams · 3: 12 · 4: 30",
-    "mistake": "Writing 43 or 413 for 46 + 7."
+    "mistake": "Writes 413 for 46 + 7: writes 13 ones without making a new ten."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Which is longer, 5 cm or 5 mm?",
    "look_for": {
     "right": "A: 4 cm · B: 10 mm · C: 5 cm",
-    "mistake": "Saying they are the same."
+    "mistake": "Says they are the same: looks only at the 5s, not the units."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How long is the eraser?",
    "look_for": {
     "right": "5 cm (exact: no extra mm)",
-    "mistake": "Writing 5 cm and 0 mm."
+    "mistake": "Writes 6 cm: reads the last number on the ruler."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "How long is the straw?",
    "look_for": {
     "right": "95 mm = 9 cm and 5 mm (not 95 cm)",
-    "mistake": "Agreeing with 95 cm."
+    "mistake": "Agrees with 95 cm: reads the mm marks as cm."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "4 cm is 40 mm, then add 5 mm.",
+   "say": "Change 4 cm into mm first.",
    "ask": "Which length is the same as 4 cm and 5 mm?",
    "look_for": {
     "right": "45 mm",
-    "mistake": "Circling 45 cm."
+    "mistake": "Circles 45 cm: keeps the unit as cm."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How long is the pencil in problem 1?",
    "look_for": {
     "right": "1: 8 cm and 5 mm · 2: A: 6 cm and 4 mm · B: 2 cm and 3 mm · 3: No",
-    "mistake": "Writing 9 cm and 5 mm."
+    "mistake": "Writes 9 cm and 5 mm: counts the 0 mark as 1."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Is Tiny right about the glue stick?",
    "look_for": {
     "right": "1: 8 cm and 5 mm · 2: A: 6 cm and 4 mm · B: 2 cm and 3 mm · 3: No",
-    "mistake": "Circling Yes for Tiny."
+    "mistake": "Circles Yes: forgets the glue stick starts at 6 mm, not at 0."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "4 cm is 40 mm, then add 5 mm.",
+   "say": "Change 4 cm into mm first.",
    "ask": "Which length is the same as 4 cm and 5 mm?",
    "look_for": {
     "right": "45 mm",
-    "mistake": "Circling 45 cm."
+    "mistake": "Circles 45 cm: keeps the unit as cm."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "How long is the crayon?",
    "look_for": {
     "right": "4 cm and 9 mm",
-    "mistake": "Writing 5 cm."
+    "mistake": "Writes 5 cm: rounds up to the next whole cm."
    }
   },
   {
@@ -196,12 +196,12 @@
    "ask": "What is 63 mm in cm and mm?",
    "look_for": {
     "right": "6 cm and 3 mm",
-    "mistake": "Writing 63 cm."
+    "mistake": "Writes 63 cm: keeps the number but changes the unit."
    }
   },
   {
    "n": 23,
-   "say": "5 cm and 4 mm is 54 mm, so take away 5 mm.",
+   "say": "Change Sara's line into mm first.",
    "ask": "How long is Omar's line?",
    "look_for": {
     "right": "4 cm and 9 mm (49 mm)",

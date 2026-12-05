@@ -12,7 +12,7 @@
   {"n": 10, "say": "Let's count the sides and name the shape.", "ask": "What shape is it?", "look_for": {"right": "4 sticks · rectangle", "mistake": "Writes 3: misses a side."}},
   {"n": 11, "say": "Let's draw a square on dot paper.", "ask": "Can you draw a square?", "look_for": {"right": "any square, for example 2 dots by 2 dots", "mistake": "Draws long and short sides: makes a rectangle."}},
   {"n": 12, "say": "Let's count the sticks in a hexagon.", "ask": "How many sides are there?", "look_for": {"right": "6 sticks (a hexagon)", "mistake": "Says 7: counts the first stick twice."}},
-  {"n": 13, "say": "Now try this one on your own.", "ask": "How many sides are there?", "look_for": {"right": "1: 3 · 2: a line along the dashed side · 3: triangle · 4: a rectangle · 4 sides · 5: 5 sticks · 6: any triangle: 3 straight sides, 3 corners", "mistake": "Guesses without looking at the picture."}},
+  {"n": 13, "say": "Now try this one on your own.", "ask": "How many sides are there?", "look_for": {"right": "3", "mistake": "Guesses without looking at the picture."}},
   {"n": 14, "say": "Let's finish a triangle.", "ask": "Can you draw the last side?", "look_for": {"right": "a line along the dashed side", "mistake": "Draws a curved line, not a straight side."}},
   {"n": 15, "say": "Let's choose the shape we can build.", "ask": "Which one is the shape you can build?", "look_for": {"right": "triangle", "mistake": "Circles square: does not count the sticks."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "a rectangle · 4 sides", "mistake": "Guesses without looking at the picture."}},

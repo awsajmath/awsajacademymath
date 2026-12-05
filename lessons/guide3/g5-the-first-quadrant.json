@@ -16,7 +16,7 @@
    "ask": "Which numbers divide by 3: 42, 58, 75, 91?",
    "look_for": {
     "right": "1: 56 · 2: 42 and 75 · 3: 3,735 · 4: 6 hundredths (0.06)",
-    "mistake": "Writing 6 tenths for box 4."
+    "mistake": "Writes 6 tenths for 4: thinks the 6 is in the tenths place."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is the digit sum of 75?",
    "look_for": {
     "right": "1: 56 · 2: 42 and 75 · 3: 3,735 · 4: 6 hundredths (0.06)",
-    "mistake": "Circling 91 for box 2: guesses it divides by 3."
+    "mistake": "Circles 91 for 2: thinks it divides by 3, but its digit sum is 10."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "Which axis goes up?",
    "look_for": {
     "right": "5: 4 · 6: the y-axis · 7: 5",
-    "mistake": "Choosing the x-axis for problem 6."
+    "mistake": "Chooses the x-axis for 6: mixes up across and up."
    }
   },
   {
@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "Start at the origin, go across, then go up.",
-   "ask": "What are the coordinates of the origin?",
+   "ask": "What are the coordinates of P?",
    "look_for": {
-    "right": "(0, 0)",
-    "mistake": "Thinks the origin is (1, 1)."
+    "right": "(6, 3): across 6, then up 3.",
+    "mistake": "Writes (3, 6): goes up first, then across."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How far across is a point on the y-axis?",
    "look_for": {
     "right": "1: (3, 5) · 2: (0, 6)",
-    "mistake": "Writing (6, 0) for 2."
+    "mistake": "Writes (6, 0) for 2: puts the 6 first, so the point is on the x-axis."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Tiny went up first.",
+   "say": "Go across from 0 to T first, then up.",
    "ask": "How far across is T?",
    "look_for": {
     "right": "No. T is (2, 5): across 2, then up 5.",
@@ -169,7 +169,7 @@
    "ask": "Which corner has the same y as the missing one?",
    "look_for": {
     "right": "(3, 3)",
-    "mistake": "Writing (7, 7): guesses."
+    "mistake": "Writes (7, 7): copies numbers from the corners instead of matching x and y."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "Which corner has the same x as the red one?",
    "look_for": {
     "right": "(12, 6): same x as (12, 10), same y as (4, 6).",
-    "mistake": "Writing (4, 10): picks the wrong pair."
+    "mistake": "Writes (4, 10): finds the corner across from red, not the red one."
    }
   }
  ]

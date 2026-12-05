@@ -26,6 +26,25 @@ WARM4 = [
     Wm(wq("Circle the <b>square</b>.", wshapes("circle", "tri", "square")), "the square (on the right)", "Circle the square.", "Shape", "last term"),
 ]
 
+
+def beside(a, b, gap=50):
+    """picture fixes (4 Dec): two pictures side by side, bottoms on one line, so their sizes can be compared
+    (the elephant next to the butterfly: the words short, long, large, small have something to compare with)."""
+    import re
+    import svg as _s
+    parts, x, H, dims = "", 0, 0, []
+    for p in (a, b):
+        w = float(re.search(r'width="([\d.]+)"', p).group(1)); h = float(re.search(r'height="([\d.]+)"', p).group(1))
+        dims.append((w, h, re.search(r'viewBox="([^"]+)"', p).group(1), re.sub(r'^<svg[^>]*>|</svg>$', '', p)))
+        H = max(H, h)
+    for w, h, vb, inner in dims:
+        parts += f'<svg x="{x}" y="{H - h}" width="{w}" height="{h}" viewBox="{vb}">{inner}</svg>'
+        x += w + gap
+    return nc(_s._svg(x - gap, H, parts))
+
+
+ELE_BUT = beside(elephant(0.8), butterfly(0.4))
+
 L = dict(
     id="K_Compare_lengths_and_heights", warm_h=30, check_h=46,
     tools=["unitmeasure", "compare", "cube", "ruler"],
@@ -82,7 +101,7 @@ L = dict(
              work=choices(["A", "B"]), a="B"),
         dict(stars=1, prompt="Circle the longer ribbon.", svg=lens([("A", 220), ("B", 330)], fs=34, h=40),
              work=choices(["A", "B"]), a="B"),
-        dict(stars=2, prompt="Circle all the words for the elephant.", svg=elephant(0.6), work=words6(),
+        dict(stars=2, prompt="Circle all the words for the elephant. Look at the butterfly next to it.", svg=ELE_BUT, work=words6(),
              a="heavy, large, long"),
         dict(stars=2, prompt="Circle the word.", svg=lens([("A", 3), ("B", 5)], kind="cubes", fs=34, h=40),
              work=fr("A is ___ than B.") + choices(["longer", "shorter"]),
@@ -96,7 +115,7 @@ L = dict(
              a="Any ribbon from the start line that goes further than the first one."),
     ],
     exit=[
-        dict(wide=True, prompt="Circle all the words for the butterfly.", svg=butterfly(0.8), work=words6(), a="light, small, short"),
+        dict(wide=True, prompt="Circle all the words for the butterfly. Look at the elephant next to it.", svg=ELE_BUT, work=words6(), a="light, small, short"),
         dict(wide=True, prompt="The crayon is ___ than the pencil. Circle the word.", svg=lens([("crayon", 180), ("pencil", 310)], kind="pencil", fs=32, h=40),
              work=choices(["longer", "shorter"]), a="shorter"),
     ],

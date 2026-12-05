@@ -19,7 +19,7 @@
   {"n": 17, "say": "Show me what you learned today.", "ask": "What numbers are missing?", "look_for": {"right": "1: 9, 10, 12 · 2: 18, 19", "mistake": "Box 2: writes 21, 22: counts past 20."}},
   {"n": 18, "say": "Let's find Rami's number.", "ask": "Which number can Rami have?", "look_for": {"right": "16 (any number from 14 to 20 is after 13)", "mistake": "Circles 12: picks a number before 13."}},
   {"n": 19, "say": "Let's count on from 5.", "ask": "What numbers are missing?", "look_for": {"right": "6 · 10, 11, 12", "mistake": "Writes 20 after 9: jumps to the end."}},
-  {"n": 20, "say": "Now try this one on your own.", "ask": "What is the last number?", "look_for": {"right": "12, 15, 18", "mistake": "Guesses without looking at the picture."}},
+  {"n": 20, "say": "Let's count on to 20.", "ask": "What numbers are missing?", "look_for": {"right": "12, 15, 18", "mistake": "Writes 16 again: starts on the last number shown."}},
   {"n": 21, "say": "Let's count on to 20.", "ask": "What numbers are missing?", "look_for": {"right": "17, 18, 19, 20", "mistake": "Writes 16 again: starts on the last number shown."}},
   {"n": 22, "say": "Let's count back from 17.", "ask": "What numbers are missing?", "look_for": {"right": "16, 15, 14, 13", "mistake": "Writes 18, 19 (counting on)."}},
   {"n": 23, "say": "Let's count on and count back.", "ask": "What numbers are missing?", "look_for": {"right": "10, 11 · 14, 15, 16", "mistake": "Writes 11, 10 first: writes the back count left to right."}},

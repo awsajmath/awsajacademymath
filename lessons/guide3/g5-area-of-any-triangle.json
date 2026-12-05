@@ -43,7 +43,7 @@
    "ask": "What is half of 42?",
    "look_for": {
     "right": "5: 6 · 6: 18 · 7: 21",
-    "mistake": "Writes 84 for C: doubles 42 instead of halving it."
+    "mistake": "Item 7: writes 84: doubles 42 instead of halving it."
    }
   },
   {
@@ -97,12 +97,12 @@
    "ask": "What is 10 × 6 ÷ 2?",
    "look_for": {
     "right": "10 × 6 ÷ 2 = 30 square m",
-    "mistake": "Writing 60 square m."
+    "mistake": "Writes 60: multiplies 10 × 6 but forgets to divide by 2."
    }
   },
   {
    "n": 12,
-   "say": "The height is 4 cm, not the slanted 5 cm.",
+   "say": "Find the base and the height before you choose.",
    "ask": "Which calculation is right?",
    "look_for": {
     "right": "a) 9 × 4 ÷ 2 = 18 square cm",
@@ -124,7 +124,7 @@
    "ask": "What is 6 × 4 ÷ 2?",
    "look_for": {
     "right": "1: 6 × 4 ÷ 2 = 12 square cm · 2: 12 × 5 ÷ 2 = 30 square cm · 3: The rectangle is 48 square cm. 12 × 4 = 48, so the height is 4 cm.",
-    "mistake": "Forgetting to halve."
+    "mistake": "Item 1: writes 24: multiplies 6 × 4 but forgets to divide by 2."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Base 6 and height 4 make a rectangle of 24.",
+   "say": "Find the area first, then check each sentence.",
    "ask": "Is the area 24?",
    "look_for": {
     "right": "False · True",
-    "mistake": "Saying true for 24."
+    "mistake": "Circles True for 24: forgets to divide by 2."
    }
   },
   {

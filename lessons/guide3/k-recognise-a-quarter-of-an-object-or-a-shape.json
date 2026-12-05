@@ -19,7 +19,7 @@
   {"n": 17, "say": "Show me what you learned today.", "ask": "Which shape is split into quarters?", "look_for": {"right": "1: B · 2: 4", "mistake": "Circles A: sees 4 parts but they are not equal."}},
   {"n": 18, "say": "Let's check if one quarter is shaded.", "ask": "Is one quarter shaded?", "look_for": {"right": "Yes. 1 of 4 equal parts is shaded.", "mistake": "Circles No: thinks a quarter means 4 parts shaded."}},
   {"n": 19, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "A and B", "mistake": "Guesses without looking at the picture."}},
-  {"n": 20, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "Answers with the picture.", "mistake": "Guesses without looking at the picture."}},
+  {"n": 20, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "4", "mistake": "Guesses without looking at the picture."}},
   {"n": 21, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "No. The 4 small triangles are equal, so they are quarters.", "mistake": "Says Yes: thinks the upside-down middle part is different."}},
   {"n": 22, "say": "Let's check if the triangle is in quarters.", "ask": "Is the triangle cut into quarters?", "look_for": {"right": "False. There are 4 parts, but they are not equal.", "mistake": "Circles True: sees 4 parts and does not check they are equal."}}
  ]}

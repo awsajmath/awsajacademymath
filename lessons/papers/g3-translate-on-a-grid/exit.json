@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Translate on a grid",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Translate_on_a_grid-exit-1",
+   "n": 1,
+   "prompt": "Translate (2, 5) 4 squares right and 2 squares down. Write the new coordinates.",
+   "kind": "text",
+   "answer_line": "( ___ , ___ )",
+   "read_aloud": "Say: \"Translate (2, 5) 4 squares right and 2 squares down. Write the new coordinates.\" Point to the picture.",
+   "ccss": "4.G.A.1, 5.G.A.1",
+   "source_lesson": {
+    "title": "Translate on a grid",
+    "url": "lessons/g3-translate-on-a-grid/",
+    "problem": "Exit 1"
+   },
+   "answer": "(6, 3)",
+   "answer_full": "(6, 3)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 354.0 306.0\" width=\"354.0\" height=\"306.0\"><rect data-cell=\"1\" x=\"0\" y=\"0\" width=\"114.8\" height=\"76.5\" fill=\"white\" stroke=\"none\" opacity=\"0\"/><rect x=\"55.00000000000001\" y=\"40.0\" width=\"252\" height=\"216\" fill=\"#fff\"/><line x1=\"55.00000000000001\" y1=\"40.0\" x2=\"55.00000000000001\" y2=\"256.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"91.0\" y1=\"40.0\" x2=\"91.0\" y2=\"256.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"127.0\" y1=\"40.0\" x2=\"127.0\" y2=\"256.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"163.0\" y1=\"40.0\" x2=\"163.0\" y2=\"256.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"199.0\" y1=\"40.0\" x2=\"199.0\" y2=\"256.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"235.0\" y1=\"40.0\" x2=\"235.0\" y2=\"256.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"271.0\" y1=\"40.0\" x2=\"271.0\" y2=\"256.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"307.0\" y1=\"40.0\" x2=\"307.0\" y2=\"256.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"55.00000000000001\" y1=\"40.0\" x2=\"307.0\" y2=\"40.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"55.00000000000001\" y1=\"76.0\" x2=\"307.0\" y2=\"76.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"55.00000000000001\" y1=\"112.0\" x2=\"307.0\" y2=\"112.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"55.00000000000001\" y1=\"148.0\" x2=\"307.0\" y2=\"148.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"55.00000000000001\" y1=\"184.0\" x2=\"307.0\" y2=\"184.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"55.00000000000001\" y1=\"220.0\" x2=\"307.0\" y2=\"220.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"55.00000000000001\" y1=\"256.0\" x2=\"307.0\" y2=\"256.0\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"55.00000000000001\" y1=\"256.0\" x2=\"331.5\" y2=\"256.0\" stroke=\"#222\" stroke-width=\"2.6\"/><polygon points=\"331.5,250.0 342.5,256.0 331.5,262.0\" fill=\"#222\"/><line x1=\"55.00000000000001\" y1=\"256.0\" x2=\"55.00000000000001\" y2=\"18.0\" stroke=\"#222\" stroke-width=\"2.6\"/><polygon points=\"49.00000000000001,18.0 55.00000000000001,7.0 61.00000000000001,18.0\" fill=\"#222\"/><text x=\"335.5\" y=\"292.25\" font-family=\"Andika, sans-serif\" font-size=\"27.500000000000004\" font-weight=\"700\" fill=\"#2f6fd0\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"32.50000000000001\" y=\"20.5\" font-family=\"Andika, sans-serif\" font-size=\"27.500000000000004\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\" font-style=\"italic\">y</text><text x=\"55.00000000000001\" y=\"287.25\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"91.0\" y=\"287.25\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">1</text><text x=\"127.0\" y=\"287.25\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">2</text><text x=\"163.0\" y=\"287.25\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">3</text><text x=\"199.0\" y=\"287.25\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">4</text><text x=\"235.0\" y=\"287.25\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">5</text><text x=\"271.0\" y=\"287.25\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">6</text><text x=\"307.0\" y=\"287.25\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">7</text><text x=\"43.75000000000001\" y=\"229.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">1</text><text x=\"43.75000000000001\" y=\"193.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">2</text><text x=\"43.75000000000001\" y=\"157.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">3</text><text x=\"43.75000000000001\" y=\"121.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">4</text><text x=\"43.75000000000001\" y=\"85.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">5</text><text x=\"43.75000000000001\" y=\"49.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">6</text><circle cx=\"127.0\" cy=\"76.0\" r=\"7\" fill=\"#1f3a93\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"137.0\" y=\"67.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#1f3a93\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">A</text></svg>",
+   "work": "<p class=\"frame\">( <span class=\"box\"></span> , <span class=\"box\"></span> )</p>",
+   "teacher": {
+    "introduce": "In this problem we translate a point.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Translate_on_a_grid-exit-2",
+   "n": 2,
+   "prompt": "A is at (1, 1). B is at (4, 3). Describe the translation from A to B.",
+   "kind": "text",
+   "answer_line": "___ squares right\n___ squares up",
+   "read_aloud": "Say: \"A is at (1, 1). B is at (4, 3). Describe the translation from A to B.\"",
+   "ccss": "4.G.A.1, 5.G.A.1",
+   "source_lesson": {
+    "title": "Translate on a grid",
+    "url": "lessons/g3-translate-on-a-grid/",
+    "problem": "Exit 2"
+   },
+   "answer": "3; 2",
+   "answer_full": "3; 2",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> squares right</p><p class=\"frame\"><span class=\"box\"></span> squares up</p>",
+   "teacher": {
+    "introduce": "In this problem we describe a move.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide a number by 1 and itself",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Divide_a_number_by_1_and_itself-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "20 ÷ 1 = ___\n9 ÷ 9 = ___",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "3.OA.B.5, 3.OA.B.6",
+   "source_lesson": {
+    "title": "Divide a number by 1 and itself",
+    "url": "lessons/g3-divide-a-number-by-1-and-itself/",
+    "problem": "Exit 1"
+   },
+   "answer": "20 · 1",
+   "answer_full": "20 · 1",
+   "work": "<p class=\"big\">20 ÷ 1 = <span class=\"box sm\"></span></p><p class=\"big\">9 ÷ 9 = <span class=\"box sm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we divide by 1 and by itself.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Allow counters; no adult prompting."
+   }
+  },
+  {
+   "id": "G3_Divide_a_number_by_1_and_itself-exit-2",
+   "n": 2,
+   "prompt": "Is 1 ÷ 5 the same as 5 ÷ 1? Circle Yes or No. Explain why.",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Is 1 ÷ 5 the same as 5 ÷ 1? Circle Yes or No. Explain why.\"",
+   "ccss": "3.OA.B.5, 3.OA.B.6",
+   "source_lesson": {
+    "title": "Divide a number by 1 and itself",
+    "url": "lessons/g3-divide-a-number-by-1-and-itself/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. 5 ÷ 1 = 5, but 1 ÷ 5 is not 5. Order matters in division.",
+   "answer_full": "No. 5 ÷ 1 = 5, but 1 ÷ 5 is not 5. Order matters in division.",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we explain why order matters.",
+    "ell": "Frame: “No, because ___.”",
+    "tier2": "Allow counters to show 5 ÷ 1."
+   }
+  }
+ ]
+}

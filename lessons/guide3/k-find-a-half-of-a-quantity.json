@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's circle half of 6 crayons.", "ask": "What is half of 6?", "look_for": {"right": "Circle 3. Half of 6 is 3.", "mistake": "Circles 4: makes 2 groups that are not equal."}},
   {"n": 9, "say": "Let's color half of 4 counters.", "ask": "What is half of 4?", "look_for": {"right": "Color 2. Half of 4 is 2.", "mistake": "Colors 3: makes 2 groups that are not equal."}},
   {"n": 10, "say": "Let's find half of 10.", "ask": "What is half of 10?", "look_for": {"right": "Half of 10 is 5.", "mistake": "Writes 10: counts all, not half."}},
-  {"n": 11, "say": "Let's finish this one together.", "ask": "What is the answer?", "look_for": {"right": "Answers with the picture.", "mistake": "Guesses without looking at the picture."}},
+  {"n": 11, "say": "Let's find the missing number.", "ask": "7 is half of what number?", "look_for": {"right": "14", "mistake": "Writes 3: halves 7 instead of doubling it."}},
   {"n": 12, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "Half of 4 is 2.", "mistake": "Guesses without looking at the picture."}},
   {"n": 13, "say": "Let's color half of 6.", "ask": "What is half of 6?", "look_for": {"right": "Color 3. Half of 6 is 3.", "mistake": "Colors 4: makes 2 groups that are not equal."}},
   {"n": 14, "say": "Let's share 10 into 2 equal groups.", "ask": "What is half of 10?", "look_for": {"right": "Half of 10 is 5.", "mistake": "Writes 10: counts all, not half."}},
@@ -18,9 +18,9 @@
   {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: Half of 4 is 2. · 2: Color 3 · 3: Half of 10 is 5. · 4: a) 6", "mistake": "Writes 4: counts all the cookies."}},
   {"n": 17, "say": "Show me what you learned today.", "ask": "What is half of 20?", "look_for": {"right": "1: Half of 20 is 10. · 2: 8", "mistake": "Writes 20: counts all the counters."}},
   {"n": 18, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "Half of 10 is 5.", "mistake": "Guesses without looking at the picture."}},
-  {"n": 19, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "Answers with the picture.", "mistake": "Guesses without looking at the picture."}},
+  {"n": 19, "say": "Let's find the missing number.", "ask": "7 is half of what number?", "look_for": {"right": "14", "mistake": "Writes 3: halves 7 instead of doubling it."}},
   {"n": 20, "say": "Let's find half of 16.", "ask": "What is half of 16?", "look_for": {"right": "Half of 16 is 8.", "mistake": "Writes 16: counts all, not half."}},
-  {"n": 21, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "Answers with the picture.", "mistake": "Guesses without looking at the picture."}},
+  {"n": 21, "say": "Let's find the missing number.", "ask": "5 is half of what number?", "look_for": {"right": "10", "mistake": "Writes 5: copies the number it sees."}},
   {"n": 22, "say": "Tiny says half of 8 is 2.", "ask": "Is Tiny right?", "look_for": {"right": "False. Half of 8 is 4.", "mistake": "Circles True: makes 4 groups of 2, not 2 groups."}},
   {"n": 23, "say": "Let's find the missing number.", "ask": "6 is half of what number?", "look_for": {"right": "12. Double 6 is 12.", "mistake": "Writes 3: halves 6 instead of doubling it."}}
  ]}

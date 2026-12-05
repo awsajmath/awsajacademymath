@@ -34,7 +34,7 @@
    "ask": "How long is it from 8:15 to 8:50?",
    "look_for": {
     "right": "5: 60 · 6: 35 · 7: Break",
-    "mistake": "Writes 100 in box A: thinks an hour is 100 minutes."
+    "mistake": "Writes 100 in box 5: thinks an hour is 100 minutes."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How long is it from 8:15 to 8:50?",
    "look_for": {
     "right": "5: 60 · 6: 35 · 7: Break",
-    "mistake": "Writes 100 in box A: thinks an hour is 100 minutes."
+    "mistake": "Writes 100 in box 5: thinks an hour is 100 minutes."
    }
   },
   {

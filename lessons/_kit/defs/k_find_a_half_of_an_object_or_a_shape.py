@@ -23,7 +23,7 @@ def other(half, cols, rows, vline, cell=34):
     return paper(cols=cols, rows=rows, cell=cell, draw=[dict(p=half, fill="blue")], vline=vline)
 
 
-TRI_H = [(4, 1), (4, 6), (1.5, 6)]                         # half of a triangle (left of the line x = 4)
+TRI_H = [(4, 1), (4, 6), (2, 6)]                           # half of a triangle (left of the line x = 4); base 2 squares (picture fixes: corner on a grid point)
 HOUSE_H = [(4, 1), (4, 6), (1, 6), (1, 3)]                 # half of a house shape
 RECT_H = [(1, 2), (4, 2), (4, 5), (1, 5)]                  # half of a rectangle
 ARROW_H = [(4, 1), (4, 6), (3, 6), (3, 3.5), (1, 3.5)]     # half of an arrow
@@ -70,7 +70,7 @@ L = dict(
              notes="SAY: “The dashed line splits it into 2 equal parts.” ASK: “How many parts do we color for a half?” (1.) Partners color 1 part."),
         dict(prompt="Draw a line to split the shape in half.", svg=one("cross", size=170, fill="#cdeac0", write=True), a="a line across the middle or up and down the middle",
              notes="ASK: “Fold it in your head. Do the parts match?” Try 2 lines: up and down and across. Both work."),
-        dict(prompt="Draw the other half of the triangle.", svg=other(TRI_H, 8, 7, 4), a="a matching half on the right: the corner at (6.5, 6)",
+        dict(prompt="Draw the other half of the triangle.", svg=other(TRI_H, 8, 7, 4), a="a matching half on the right: the corner at (6, 6)",
              notes="SAY: “The red line is the fold. The other half is the same, on the other side.” Count squares from the line together: 2 and a half across."),
     ],
     youdo=[
@@ -419,7 +419,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use paper to show a line to split the book in half.', correct_when='Builds it: a line across the middle (or up and down the middle)', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 2}),
         dict(mode='build', prompt='Use paper to show half of the rectangle.', correct_when='Builds it: color one of the 2 parts', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 2, 'shade': 1}),
         dict(mode='build', prompt='Use paper to show a line to split the shape in half.', correct_when='Builds it: a line across the middle or up and down the middle', tool={'k': 'partition', 'shape': 'square', 'parts': 2}),
-        dict(mode='build', prompt='Use counters to show the other half of the triangle.', correct_when='Builds it: a matching half on the right: the corner at (6.5, 6)', tool={'k': 'grid', 'cols': 8, 'rows': 7}),
+        dict(mode='build', prompt='Use counters to show the other half of the triangle.', correct_when='Builds it: a matching half on the right: the corner at (6, 6)', tool={'k': 'grid', 'cols': 8, 'rows': 7}),
     ],
     "youdo": [
         dict(mode='build', prompt='Use paper to show a line to split the ball in half.', correct_when='Builds it: any line through the middle', tool={'k': 'partition', 'shape': 'circle', 'parts': 2}),

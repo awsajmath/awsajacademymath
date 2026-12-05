@@ -34,7 +34,7 @@
    "ask": "What is the value of the 4 in 415,208?",
    "look_for": {
     "right": "A: 400,000 · B: millions · C: the ten thousands",
-    "mistake": "Saying 4,000."
+    "mistake": "Says 4,000 for A: counts the places from the left, not the right."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "2,080,201",
-    "mistake": "Writing 2,80,201."
+    "mistake": "Writes 2,80,201: leaves out the 0 in the hundred thousands place."
    }
   },
   {
@@ -70,25 +70,25 @@
    "ask": "Where do the commas go in 367842?",
    "look_for": {
     "right": "367,842",
-    "mistake": "Agreeing with 3,678,42."
+    "mistake": "Keeps 3,678,42: puts the commas from the left, not from the right."
    }
   },
   {
    "n": 9,
-   "say": "Millions 4, thousands 317, ones 052.",
+   "say": "Read each group in the place value chart.",
    "ask": "What is the number?",
    "look_for": {
     "right": "4,317,052",
-    "mistake": "Writing 4,317,52."
+    "mistake": "Writes 4,317,52: leaves out the 0 in the tens place of the ones group."
    }
   },
   {
    "n": 10,
-   "say": "The 4 is in the hundred thousands place.",
+   "say": "Find the 4 and name its place.",
    "ask": "What is the value of the 4 in 1,432,310?",
    "look_for": {
     "right": "400,000",
-    "mistake": "Saying 4,000."
+    "mistake": "Says 4,000,000: thinks the 4 is in the millions group."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is the missing part?",
    "look_for": {
     "right": "200,000",
-    "mistake": "Writing 2,000."
+    "mistake": "Writes 2,000: puts the 2 in the thousands, not the hundred thousands."
    }
   },
   {
@@ -106,12 +106,12 @@
    "ask": "Where do the commas go?",
    "look_for": {
     "right": "4,104,053",
-    "mistake": "Writing 41,040,53."
+    "mistake": "Writes 41,040,53: puts the commas from the left, not from the right."
    }
   },
   {
    "n": 13,
-   "say": "50 hundred thousands make 5 million.",
+   "say": "Think how many hundred thousands make 1 million.",
    "ask": "Are there 52 hundred thousands in 5,200,000?",
    "look_for": {
     "right": "True: 50 hundred thousands make 5 million, and 2 more make 52.",
@@ -124,7 +124,7 @@
    "ask": "What is the first number?",
    "look_for": {
     "right": "1: 3,125,406 · 2: 5,203,617 · 3: 8,046,390",
-    "mistake": "Leaving out a 0 placeholder."
+    "mistake": "Writes 3,125,46 for 1: leaves out the 0 in the tens place."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is the third number?",
    "look_for": {
     "right": "1: 3,125,406 · 2: 5,203,617 · 3: 8,046,390",
-    "mistake": "Writing 846,390 and missing the 0."
+    "mistake": "Writes 846,390 for 3: leaves out the 0 in the hundred thousands place."
    }
   },
   {
@@ -142,16 +142,16 @@
    "ask": "What is three million, twenty thousand, five hundred three?",
    "look_for": {
     "right": "1: 3,020,503 · 2: 40,000",
-    "mistake": "Writing 3,20,503."
+    "mistake": "Writes 3,20,503 for 1: leaves out the 0 in the hundred thousands place."
    }
   },
   {
    "n": 17,
-   "say": "The 6 is in the millions place.",
+   "say": "Find the 6 and name its place.",
    "ask": "What is the value of the 6 in 6,051,327?",
    "look_for": {
     "right": "d) 6,000,000",
-    "mistake": "Choosing 600,000."
+    "mistake": "Circles c) 600,000: counts one place too few from the right."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Where do the commas go in 1360325?",
    "look_for": {
     "right": "1,360,325",
-    "mistake": "Writing 136,032,5."
+    "mistake": "Writes 136,032,5: puts the commas from the left, not from the right."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which numbers have a 3 worth 30,000?",
    "look_for": {
     "right": "2,437,105 and 5,031,284",
-    "mistake": "Circling 3,300,000."
+    "mistake": "Circles 3,300,000: those 3s are worth 3,000,000 and 300,000."
    }
   },
   {
@@ -196,16 +196,16 @@
    "ask": "How do you partition 7,305,062?",
    "look_for": {
     "right": "7,000,000 + 300,000 + 5,000 + 60 + 2",
-    "mistake": "Writing 7 + 3 + 5 + 6 + 2."
+    "mistake": "Writes 7 + 3 + 5 + 6 + 2: writes the digits, not their values."
    }
   },
   {
    "n": 23,
-   "say": "The 0s hold the empty places.",
-   "ask": "Which places are empty in 5,020,000?",
+   "say": "Each 0 holds an empty place.",
+   "ask": "Which places between the 5 and the 2 are empty?",
    "look_for": {
     "right": "hundred thousands and ten thousands. Without the 0s the 2 would be in the wrong place (52,000).",
-    "mistake": "Writing 52,000 without the 0s."
+    "mistake": "Says 0 is nothing, so drops the 0s and gets 52,000."
    }
   }
  ]

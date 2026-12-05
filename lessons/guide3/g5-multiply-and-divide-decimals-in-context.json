@@ -25,7 +25,7 @@
    "ask": "What is 2/5 of 30?",
    "look_for": {
     "right": "1: 42 · 2: 17 and 23 · 3: 10,368 · 4: 12",
-    "mistake": "Writing 6, only 1 fifth."
+    "mistake": "Writes 6 for 4: finds 1 fifth of 30 but does not multiply by 2."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "If the whole is unknown, do we multiply or divide?",
    "look_for": {
     "right": "Multiply.",
-    "mistake": "Dividing."
+    "mistake": "Says divide: mixes up the whole and one part."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 0.18 × 7?",
    "look_for": {
     "right": "1.26 kg",
-    "mistake": "Writing 12.6 kg or 0.126 kg."
+    "mistake": "Writes 12.6 kg: puts the decimal point in the wrong place."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is QR 29.40 ÷ 7?",
    "look_for": {
     "right": "QR 4.20",
-    "mistake": "Writing QR 4.02."
+    "mistake": "Writes QR 4.02: puts the 2 in the hundredths place, not the tenths."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 12.6 ÷ 3?",
    "look_for": {
     "right": "4.2 g",
-    "mistake": "Writing 4.02 g."
+    "mistake": "Writes 4.02 g: puts the 2 in the hundredths place, not the tenths."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 0.7 × 8?",
    "look_for": {
     "right": "5.6 m",
-    "mistake": "Writing 56 m or 0.56 m."
+    "mistake": "Writes 0.56 m: thinks tenths × 8 gives hundredths."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "How much change does Sam get?",
    "look_for": {
     "right": "QR 16.45. QR 20 − QR 16.45 = QR 3.55.",
-    "mistake": "Stopping at QR 16.45."
+    "mistake": "Stops at QR 16.45: forgets to find the change from QR 20."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is the mass of 6 cakes?",
    "look_for": {
     "right": "1: 1.8 kg · 2: True. True. False (0.7 × 8 = 5.6). · 3: b) 19.80 ÷ 4 (= QR 4.95) · 4: Cost QR 0.29. Price QR 0.64. Profit QR 0.35.",
-    "mistake": "Writing 18 kg."
+    "mistake": "Writes 18 kg for 1: forgets the decimal point in 0.3 × 6."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Which calculation finds the cost of 1 can?",
    "look_for": {
     "right": "1: 1.8 kg · 2: True. True. False (0.7 × 8 = 5.6). · 3: b) 19.80 ÷ 4 (= QR 4.95) · 4: Cost QR 0.29. Price QR 0.64. Profit QR 0.35.",
-    "mistake": "Choosing 19.80 × 4."
+    "mistake": "Circles a) for 3: multiplies, but the whole is known."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How long is one rod?",
    "look_for": {
     "right": "1: 0.84 ÷ 7 = 0.12 m · 2: QR 1.09 × 5 = QR 5.45",
-    "mistake": "Writing 1.2 m or 0.012 m."
+    "mistake": "Writes 1.2 m for 1: puts the decimal point in the wrong place."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Eva jumped twice as far, so halve 4.6 m.",
+   "say": "Eva jumped twice as far as Jack.",
    "ask": "How far did Jack jump?",
    "look_for": {
     "right": "2.3 m",

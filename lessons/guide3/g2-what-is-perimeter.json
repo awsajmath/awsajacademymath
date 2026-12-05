@@ -43,16 +43,16 @@
    "ask": "How many sides does a pentagon have?",
    "look_for": {
     "right": "A: 12 · B: 4 sides · C: 5 sides",
-    "mistake": "Counts a side twice: writes 6."
+    "mistake": "Writes 6 for C: counts the first side again at the end."
    }
   },
   {
    "n": 6,
    "say": "Perimeter is the length around a closed shape, so trace and add.",
-   "ask": "Can an open shape have a perimeter?",
+   "ask": "What is the perimeter of this rectangle?",
    "look_for": {
-    "right": "No, there is a gap, so you cannot go around.",
-    "mistake": "Counts the squares inside the shape."
+    "right": "12 cm: 4 + 2 + 4 + 2 = 12.",
+    "mistake": "Writes 6 cm: adds only 2 sides, 4 + 2."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Which shapes have a perimeter?",
    "look_for": {
     "right": "A and C (they are closed)",
-    "mistake": "Circles only one shape."
+    "mistake": "Circles D too: misses the gap in the triangle."
    }
   },
   {
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Perimeter is the edge, not the inside.",
+   "say": "Let's check Max: count the edge of the shape.",
    "ask": "Is Max right?",
    "look_for": {
     "right": "No. Count the edge: 10 cm.",
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "An open shape has a gap in its edge.",
+   "say": "Think about tracing all the way around an open shape.",
    "ask": "Why does an open shape have no perimeter?",
    "look_for": {
     "right": "gap. around.",
-    "mistake": "Leaves it blank: does not know what open means."
+    "mistake": "Says it is too small: does not see the gap in the edge."
    }
   }
  ]

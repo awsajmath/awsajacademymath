@@ -16,7 +16,7 @@
    "ask": "What is 2 fifths × 3?",
    "look_for": {
     "right": "1: 8 · 2: 6 fifths = 1 and 1 fifth · 3: 14 · 4: 470",
-    "mistake": "Writing 6 fifteenths."
+    "mistake": "Writes 6 fifteenths for 2: multiplies the denominator by 3 too."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 6 sevenths shared between 2?",
    "look_for": {
     "right": "5: 2 · 6: 3 sevenths · 7: 3/5",
-    "mistake": "Writing 3 fourteenths."
+    "mistake": "Says 3 fourteenths for 6: halves the top and also doubles the bottom."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What fraction is shaded?",
    "look_for": {
     "right": "5: 2 · 6: 3 sevenths · 7: 3/5",
-    "mistake": "Writes 3/2 for C: puts the shaded parts over the unshaded parts."
+    "mistake": "Writes 3/2 for 7: puts the shaded parts over the unshaded parts."
    }
   },
   {
@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "The denominator stays the same.",
+   "say": "Tiny divides 8/16 by 4.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. The denominator stays the same: 8/16 ÷ 4 = 2/16 .",
-    "mistake": "Agreeing with 2/4."
+    "mistake": "Says yes: divides the denominator 16 by 4 too."
    }
   },
   {
@@ -105,12 +105,30 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 4/5 ÷ 2?",
    "look_for": {
-    "right": "1: 2/5 · 2: 1/10 . 1/27 . · 3: 8/10 − 2/10 = 6/10 . 6/10 ÷ 3 = 2/10 of a liter in each cup.",
-    "mistake": "Dividing the denominator too."
+    "right": "2/5",
+    "mistake": "Writes 2/10 for 1: halves the top and also doubles the bottom."
    }
   },
   {
    "n": 13,
+   "say": "1 will not share.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "1/10 . 1/27 .",
+    "mistake": "Writing 1 fifth ÷ 2 = 1 third or 2 fifths."
+   }
+  },
+  {
+   "n": 14,
+   "say": "There are 2 steps.",
+   "ask": "How much juice is in each cup?",
+   "look_for": {
+    "right": "8/10 − 2/10 = 6/10 . 6/10 ÷ 3 = 2/10 of a liter in each cup.",
+    "mistake": "Dividing 8 tenths by 3."
+   }
+  },
+  {
+   "n": 15,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much juice is in each cup?",
    "look_for": {
@@ -119,7 +137,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 16,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 6/7 ÷ 3?",
    "look_for": {
@@ -128,7 +146,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 17,
    "say": "Split every fourth into 2.",
    "ask": "What is 1/4 ÷ 2?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Share the 6 parts between 3.",
    "ask": "What is 6/11 ÷ 3?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Divide the numerators.",
    "ask": "What is 12/13 ÷ 4?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Share the 8 parts between 2.",
    "ask": "Which answer is right?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Check each one.",
    "ask": "Is 8/12 ÷ 4 equal to 2/3?",
    "look_for": {
@@ -173,8 +191,8 @@
    }
   },
   {
-   "n": 20,
-   "say": "5 does not share into 3, so split every ninth.",
+   "n": 22,
+   "say": "Ali cuts 5/9 of a pizza into 3 equal pieces.",
    "ask": "What fraction is each piece?",
    "look_for": {
     "right": "5/27 ( 5/9 ÷ 3: split every ninth into 3)",

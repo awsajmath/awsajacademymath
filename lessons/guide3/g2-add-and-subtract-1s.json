@@ -34,7 +34,7 @@
    "ask": "What is 34 + 2?",
    "look_for": {
     "right": "A: 36 · B: 43 · C: 526",
-    "mistake": "Writing 54 for 34 + 2."
+    "mistake": "Writes 54 for A: adds 2 tens, not 2 ones."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 46 − 3?",
    "look_for": {
     "right": "A: 36 · B: 43 · C: 526",
-    "mistake": "Writing 16 for 46 − 3."
+    "mistake": "Writes 16 for B: takes away 3 tens, not 3 ones."
    }
   },
   {
@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "I know 5 + 2 = 7, so 125 + 2 = 127.",
+   "say": "I know 5 + 2 = 7, so let's use it for 125 + 2.",
    "ask": "What is 125 + 2?",
    "look_for": {
     "right": "27 · 127",
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "1 one plus 3 ones is 4 ones.",
+   "say": "Let's add 3 ones to the ones column.",
    "ask": "What is 421 + 3?",
    "look_for": {
     "right": "424 · the ones column changes",
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "4 ones minus 2 ones is 2 ones.",
+   "say": "Let's take 2 ones away from the ones column.",
    "ask": "What is 344 − 2?",
    "look_for": {
     "right": "342 · the ones column changes",
@@ -84,16 +84,16 @@
   },
   {
    "n": 10,
-   "say": "2 ones take away 2 ones is 0 ones, and we write the 0.",
-   "ask": "What is 532 − 2?",
+   "say": "Let's take away 2 ones, then check what Tiny wrote.",
+   "ask": "Is Tiny right that 532 − 2 = 53?",
    "look_for": {
     "right": "False · 532 − 2 = 530 (0 ones still fills the ones column)",
-    "mistake": "Agreeing with Tiny's 53."
+    "mistake": "Circles True: thinks 0 ones means no digit, so writes 53."
    }
   },
   {
    "n": 11,
-   "say": "Start at 475 and count on 4: 476, 477, 478, 479.",
+   "say": "Start at 475 and count on 4 jumps.",
    "ask": "Where do you end?",
    "look_for": {
     "right": "479",
@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Add the ones in the ones column.",
-   "ask": "What is the answer?",
+   "ask": "What is 243 + 5?",
    "look_for": {
     "right": "248",
-    "mistake": "Writing the ones digit under the hundreds."
+    "mistake": "Writes 743: puts the 5 under the hundreds, not the ones."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is the missing number in 645 − ___ = 641?",
    "look_for": {
     "right": "4 · 5",
-    "mistake": "Writing 641 or 148 in the box."
+    "mistake": "Writes 641 in the box: copies the answer, not the change."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 352 + 4?",
    "look_for": {
     "right": "1: 356 · 2: 765 · 3: 279 · 310 · 628 · 4: 529 · 529 − 2 = 527 books",
-    "mistake": "Writing 392 for 352 + 4."
+    "mistake": "Writes 392 for 352 + 4: adds 4 tens, not 4 ones."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 461 − 1?",
    "look_for": {
     "right": "1: 636 · 852 · 2: b) 460",
-    "mistake": "Circling 46 for 461 − 1."
+    "mistake": "Circles a) 46: thinks taking 1 away drops the ones digit."
    }
   },
   {
@@ -151,16 +151,16 @@
    "ask": "What is the missing number in 645 − ___ = 641?",
    "look_for": {
     "right": "4 · 5",
-    "mistake": "Writing 641 or 148 in the box."
+    "mistake": "Writes 641 in the box: copies the answer, not the change."
    }
   },
   {
    "n": 18,
    "say": "Take away the ones in the ones column.",
-   "ask": "What is the answer?",
+   "ask": "What is 589 − 6?",
    "look_for": {
     "right": "583",
-    "mistake": "Taking the ones from the hundreds."
+    "mistake": "Writes 529: takes the 6 from the tens, not the ones."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which number sentences are true?",
    "look_for": {
     "right": "a) and c)",
-    "mistake": "Circling only one."
+    "mistake": "Circles d) too: thinks 532 − 2 = 53 because 2 − 2 is nothing."
    }
   },
   {

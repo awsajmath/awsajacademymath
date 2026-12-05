@@ -26,6 +26,6 @@
   {"n": 24, "say": "Each bag has 10 dates.", "ask": "How many dates are there?", "look_for": {"right": "50 dates", "mistake": "Writes 5: counts bags, not dates."}},
   {"n": 25, "say": "Khalid has 1 more ten than Omar.", "ask": "What is Khalid's number?", "look_for": {"right": "50", "mistake": "Writes 41: adds 1 one, not 1 ten."}},
   {"n": 26, "say": "Let's check Tiny's idea about 19 and 20.", "ask": "Is Tiny right?", "look_for": {"right": "No.", "mistake": "Says yes: looks at the ones, 9 is greater than 0."}},
-  {"n": 27, "say": "Mona gets 10 points for each bean bag.", "ask": "How many bean bags are in the hoop?", "look_for": {"right": "5 bean bags", "mistake": "Writes 50: gives the points, not the bean bags."}},
+  {"n": 27, "say": "Now try this one on your own.", "ask": "How many bean bags are in the hoop?", "look_for": {"right": "5 bean bags", "mistake": "Guesses without looking at the picture."}},
   {"n": 28, "say": "Let's check Tiny's idea about 5 tens.", "ask": "Is Tiny right?", "look_for": {"right": "No. 5 tens is equal to 50.", "mistake": "Thinks 5 tens is equal to 5."}}
  ]}

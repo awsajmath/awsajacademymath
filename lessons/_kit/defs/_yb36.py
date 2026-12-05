@@ -105,7 +105,7 @@ def plates(groups, ring=(), r=13, per=None, col=RED, kind=None, s=34, empty=Fals
     sp = (s + 6) if kind else (2 * r + 8)
     inner_w, inner_h = per * sp, rows * sp
     R = max(inner_w, inner_h) / 2 + 18
-    if empty: R = max(R, 52)
+    if empty: R = max(R, 70)                 # room to draw counters on (picture audit G1: empty plates too small on paper)
     b, gap = "", 18
     for i, n in enumerate(groups):
         cx, cy = 6 + R + i * (2 * R + gap), 6 + R

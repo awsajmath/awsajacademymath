@@ -45,10 +45,10 @@
   {
    "id": "K_Subtraction_counting_back-exit-2",
    "n": 2,
-   "prompt": "Count the jumps from 8 to 4. Complete.",
+   "prompt": "Draw the jumps from 8 back to 4. Count them. Complete.",
    "kind": "number",
    "answer_line": "8 − ___ = 4",
-   "read_aloud": "Say: \"Count the jumps from 8 to 4. Complete.\" Point to the picture.",
+   "read_aloud": "Say: \"Draw the jumps from 8 back to 4. Count them. Complete.\" Point to the picture.",
    "ccss": "K.OA.A.2, K.OA.A.1",
    "source_lesson": {
     "title": "Subtraction - counting back",

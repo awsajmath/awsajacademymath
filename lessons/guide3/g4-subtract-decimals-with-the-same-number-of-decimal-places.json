@@ -16,7 +16,7 @@
    "ask": "What is 9 × 7?",
    "look_for": {
     "right": "1: 63 · 2: 3,000 · 3: 3 · 4: 257",
-    "mistake": "Writes 56 or 72 in box 1: uses the wrong fact."
+    "mistake": "Writes 72: mixes up 9 × 7 and 9 × 8."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 9 × 7?",
    "look_for": {
     "right": "1: 63 · 2: 3,000 · 3: 3 · 4: 257",
-    "mistake": "Writes 56 or 72 in box 1: uses the wrong fact."
+    "mistake": "Writes 72: mixes up 9 × 7 and 9 × 8."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How many tenths make 1 one?",
    "look_for": {
     "right": "5: 10 · 6: 10 · 7: 3.3",
-    "mistake": "Writes 1 in box A: mixes up ones and tenths."
+    "mistake": "Writes 1 in box 5: mixes up ones and tenths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many tenths make 1 one?",
    "look_for": {
     "right": "5: 10 · 6: 10 · 7: 3.3",
-    "mistake": "Writes 1 in box A: mixes up ones and tenths."
+    "mistake": "Writes 1 in box 5: mixes up ones and tenths."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 4.68 − 2.45?",
    "look_for": {
     "right": "2.23",
-    "mistake": "Starts with the ones."
+    "mistake": "Writes 223: forgets to write the decimal point."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 3.42 − 1.27?",
    "look_for": {
     "right": "2.15",
-    "mistake": "Writes 7 − 2 = 5: takes the top from the bottom."
+    "mistake": "Writes 2.25: takes 2 from 7 in the hundredths."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "Yes. 15.76 − 6.49 = 9.27.",
-    "mistake": "Says the 6 should be under the 1."
+    "mistake": "Says No: thinks the 6 of 6.49 must go under the 1 of 15.76."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "3 − 5 does not work, so exchange 1 one.",
+   "say": "Line up the points and start with the tenths.",
    "ask": "What is 6.3 − 2.5?",
    "look_for": {
     "right": "a) 3.8",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "4 tenths − 7 tenths needs an exchange.",
+   "say": "Work out 6.4 − 2.7 in columns, then check Tiny's answer.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 3.7",

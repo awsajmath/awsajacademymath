@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Flexible partitioning of numbers to 10,000",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Flexible_partitioning_of_numbers_to_10000-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "number",
+   "answer_line": "2,339 = 2,000 + 300 + ___ + 19",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Flexible partitioning of numbers to 10,000",
+    "url": "lessons/g3-flexible-partitioning-of-numbers-to-10000/",
+    "problem": "Exit 1"
+   },
+   "answer": "20",
+   "answer_full": "20",
+   "work": "<p class=\"frame\">2,339 = 2,000 + 300 + <span class=\"box\"></span> + 19</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find a non-standard part.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G3_Flexible_partitioning_of_numbers_to_10000-exit-2",
+   "n": 2,
+   "prompt": "True or false? Explain.",
+   "kind": "text",
+   "answer_line": "50 tens = 5,000   True False",
+   "read_aloud": "Say: \"True or false? Explain.\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Flexible partitioning of numbers to 10,000",
+    "url": "lessons/g3-flexible-partitioning-of-numbers-to-10000/",
+    "problem": "Exit 2"
+   },
+   "answer": "False. 10 tens = 100, so 50 tens = 500, not 5,000.",
+   "answer_full": "False. 10 tens = 100, so 50 tens = 500, not 5,000.",
+   "work": "<p class=\"frame\">50 tens = 5,000&nbsp;&nbsp; <span class=\"pick\">True</span> <span class=\"pick\">False</span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we explain an equation.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

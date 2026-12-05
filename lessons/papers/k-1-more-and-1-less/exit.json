@@ -21,10 +21,10 @@
   {
    "id": "K_1_more_and_1_less-exit-1",
    "n": 1,
-   "prompt": "Fill in the numbers.",
+   "prompt": "Use the track. Fill in the boxes.",
    "kind": "text",
    "answer_line": "1 more than 17 is ___ .\n1 less than 20 is ___ .",
-   "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture.",
+   "read_aloud": "Say: \"Use the track. Fill in the boxes.\" Point to the picture.",
    "ccss": "K.CC.B.4",
    "source_lesson": {
     "title": "1 more and 1 less",

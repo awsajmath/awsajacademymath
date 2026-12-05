@@ -16,7 +16,7 @@
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "3", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 9 + 1 = 10 · 2: 3. 7 + 3 = 10", "mistake": "Writes 9 + 0: does not count the 1."}},
   {"n": 16, "say": "Show me what you learned today.", "ask": "What is the other part?", "look_for": {"right": "7. 3 + 7 = 10", "mistake": "Writes 13: adds 10 and 3."}},
-  {"n": 17, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "Answers with the picture.", "mistake": "Guesses without looking at the picture."}},
+  {"n": 17, "say": "Let's find the bond to 10 with 0 red.", "ask": "What is the bond to 10?", "look_for": {"right": "0 + 10 = 10", "mistake": "Says there is no bond: thinks 0 is not a part."}},
   {"n": 18, "say": "Let's find the missing part of 10.", "ask": "What is the missing part?", "look_for": {"right": "5. 5 + 5 = 10", "mistake": "Writes 10 in the part circle."}},
   {"n": 19, "say": "Let's make 6 cubes into 10.", "ask": "How many more cubes make 10?", "look_for": {"right": "4. 6 + 4 = 10", "mistake": "Writes 16: adds 6 and 10."}},
   {"n": 20, "say": "Sam and Mo have 10 candies in all.", "ask": "How many candies does Mo have?", "look_for": {"right": "6 candies. 4 + 6 = 10", "mistake": "Writes 4: gives Sam's part."}},

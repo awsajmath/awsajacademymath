@@ -3,7 +3,7 @@
  "slides": [
   {
    "n": 1,
-   "say": "Let us read our I can sentence together.",
+   "say": "Let's read our I can sentence together.",
    "ask": "What will we learn today?",
    "look_for": {
     "right": "We learn to divide to find how many times as many, and tell it apart from how many more.",
@@ -70,7 +70,7 @@
    "ask": "How many more, and how many times as many?",
    "look_for": {
     "right": "12 − 4 = 8 more. 12 ÷ 4 = 3 times as many.",
-    "mistake": "Gives 8 for both questions."
+    "mistake": "Writes 8 for both: subtracts for times as many too."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How many more, and how many times as many?",
    "look_for": {
     "right": "24 − 6 = 18 more laps. 24 ÷ 6 = 4 times as many.",
-    "mistake": "Mixes up the two answers."
+    "mistake": "Writes 4 more and 18 times: swaps − and ÷."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 20 is 5 times as many as 4 · 2: 3 times as many · 3: b) 7 times · 4: False. Ben has 4 times as many (32 ÷ 8 = 4).",
-    "mistake": "Subtracts when the question asks times as many."
+    "mistake": "4: Agrees with Tiny: subtracts 32 − 8 = 24 for times as many."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 20 is 5 times as many as 4 · 2: 3 times as many · 3: b) 7 times · 4: False. Ben has 4 times as many (32 ÷ 8 = 4).",
-    "mistake": "Subtracts when the question asks times as many."
+    "mistake": "4: Agrees with Tiny: subtracts 32 − 8 = 24 for times as many."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "How many more, and how many times as heavy?",
    "look_for": {
     "right": "48 − 6 = 42 pounds more. 48 ÷ 6 = 8 times as heavy.",
-    "mistake": "Mixes up the two answers."
+    "mistake": "Writes 8 more and 42 times: swaps − and ÷."
    }
   }
  ]

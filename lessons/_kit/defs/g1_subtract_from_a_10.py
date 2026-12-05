@@ -45,7 +45,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'<p class="big">4 + {SBOX} = 10</p>', a="6", slide="4 + ___ = 10"),
-        dict(q=f'<div class="vis">{tf_take(1, 5, cell=24)}</div><p class="big">10 − 5 = {SBOX}</p>', a="5", slide="10 − 5 = ___"),
+        dict(q=f'<div class="vis">{tf_take(1, 0, cell=34)}</div><p class="big">10 − 5 = {SBOX}</p>', a="5", slide="10 − 5 = ___"),
         dict(q=f'<p class="big">50 = {SBOX} tens</p>', a="5", slide="How many tens in 50?"),
     ],
     intro=dict(
@@ -94,7 +94,7 @@ L = dict(
              work=True, a="5 boxes = 50 pens · 50 − 6 = 44 pens left"),
     ],
     exit=[
-        dict(wide=True, prompt="Work out 50 − 6. Use 10 − 6 to help.", svg=tf_take(5, 6, cell=26, per=3),
+        dict(wide=True, prompt="Work out 50 − 6. Use 10 − 6 to help.", svg=tf_take(5, 0, cell=32, per=3),
              work=if_then(6, None, 50, 6, None), a="If 10 − 6 = 4, then 50 − 6 = 44."),
         dict(wide=True, prompt="Tiny writes 40 − 9 = 31 and 30 − 9 = 39. Which one is wrong? Why?",
              work='<p class="frame"><span class="pick">40 − 9 = 31</span> <span class="pick">30 − 9 = 39</span></p>' + eq("30 − 9 = {B}"),

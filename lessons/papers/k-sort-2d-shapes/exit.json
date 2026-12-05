@@ -45,7 +45,7 @@
    "n": 2,
    "prompt": "Circle the label for this group.",
    "kind": "text",
-   "answer_line": "squares rectangles",
+   "answer_line": "squares triangles",
    "read_aloud": "Say: \"Circle the label for this group.\" Point to the picture.",
    "ccss": "K.G.A.2, K.G.B.4",
    "source_lesson": {
@@ -56,7 +56,7 @@
    "answer": "squares (some are turned: 4 sides, all the same)",
    "answer_full": "squares (some are turned: 4 sides, all the same)",
    "svg": "<svg style=\"min-height:30mm\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 246 202\" width=\"246\" height=\"202\"><ellipse cx=\"123.0\" cy=\"112.0\" rx=\"115.0\" ry=\"80.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"68.0\" y=\"8.0\" width=\"110\" height=\"40\" rx=\"10\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"123.0\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" text-anchor=\"middle\">?</text><polygon points=\"115.0,87.0 86.0,116.0 57.0,87.0 86.0,58.0\" fill=\"#cdeac0\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"189.0,58.0 189.0,116.0 131.0,116.0 131.0,58.0\" fill=\"#f9cfe0\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"152.0,147.5 136.5,190.0 94.0,174.5 109.5,132.0\" fill=\"#fff0a8\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
-   "work": "<p class=\"choices\"><span class=\"ch\">squares</span><span class=\"ch\">rectangles</span></p>",
+   "work": "<p class=\"choices\"><span class=\"ch\">squares</span><span class=\"ch\">triangles</span></p>",
    "teacher": {
     "introduce": "In this problem we name a group of squares. Some are turned.",
     "ell": "Read the task aloud once.",

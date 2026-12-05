@@ -16,7 +16,7 @@
    "ask": "What is 25 × 4?",
    "look_for": {
     "right": "1: 100 · 2: 15 · 3: 12 cm³ · 4: 2,654",
-    "mistake": "Writing 90 or 1,000."
+    "mistake": "Writes 80 for 1: does 20 × 4 and forgets the 5 × 4."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is QR 2.50 × 4?",
    "look_for": {
     "right": "5: QR 10 · 6: 15 · 7: 1/4",
-    "mistake": "Writing QR 8.20."
+    "mistake": "Writes QR 8.50 for 5: multiplies only the 2 by 4."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What fraction is 6 out of 24?",
    "look_for": {
     "right": "5: QR 10 · 6: 15 · 7: 1/4",
-    "mistake": "Writes 6/18 for C: puts the part over the rest, not over the whole 24."
+    "mistake": "Writes 6/18 for 7: puts the part over the rest, not over the whole 24."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 24 × 2.50?",
    "look_for": {
     "right": "QR 60 (24 × 2.50)",
-    "mistake": "Writing QR 48 or QR 600."
+    "mistake": "Writes QR 48: multiplies 24 × 2 and forgets the 50 dirhams."
    }
   },
   {
@@ -114,7 +114,7 @@
    "say": "Find the tallest and shortest seedlings on the line plot.",
    "ask": "What is the difference?",
    "look_for": {
-    "right": "b) 3/4 inch (1 − 1/4 = 3/4 )",
+    "right": "b) 3/4 inch (1 − 1/4 = 3/4)",
     "mistake": "Choosing the tallest height, not the difference."
    }
   },
@@ -151,7 +151,7 @@
    "ask": "What is QR 4.50 × 8?",
    "look_for": {
     "right": "QR 36",
-    "mistake": "Writing QR 32.40."
+    "mistake": "Writes QR 32.40: writes 0.50 × 8 as 0.40, not 4."
    }
   },
   {

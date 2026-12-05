@@ -8,14 +8,14 @@
   {"n": 6, "say": "Let's learn 3 words: mass, heavier, lighter.", "ask": "What does “mass” mean?", "look_for": {"right": "Mass means how heavy something is.", "mistake": "Thinks big always means heavy."}},
   {"n": 7, "say": "Let's compare the apple and the orange.", "ask": "Is the apple heavier or lighter?", "look_for": {"right": "lighter", "mistake": "Circles heavier: thinks 5 cubes is more than 7."}},
   {"n": 8, "say": "Let's find the heavier one.", "ask": "Which one is the heavier one?", "look_for": {"right": "the pear", "mistake": "Circles the crayon: picks the side with fewer cubes."}},
-  {"n": 9, "say": "Watch me solve this one.", "ask": "How much heavier is the book?", "look_for": {"right": "Answers with the picture.", "mistake": "Guesses without looking at the picture."}},
+  {"n": 9, "say": "Let's find how much heavier.", "ask": "How much heavier is the book?", "look_for": {"right": "6", "mistake": "Says 12: adds 9 + 3, not takes away."}},
   {"n": 10, "say": "Let's find the heavier one.", "ask": "Which one is the heavier one?", "look_for": {"right": "the car", "mistake": "Circles the ball: picks the side with fewer cubes."}},
   {"n": 11, "say": "Tiny thinks bigger is heavier.", "ask": "Is Tiny right?", "look_for": {"right": "False. 2 cubes is fewer: the balloon is lighter.", "mistake": "Circles True: thinks bigger means heavier."}},
   {"n": 12, "say": "Let's order 3 objects.", "ask": "What order do the letters go in?", "look_for": {"right": "C, A, B", "mistake": "Writes B, A, C: starts with the heaviest."}},
   {"n": 13, "say": "Let's draw cubes for the ball.", "ask": "How many cubes can the ball have?", "look_for": {"right": "5 or more cubes (more than 4)", "mistake": "Draws 4 or fewer: forgets heavier means more cubes."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Which one is the heavier one?", "look_for": {"right": "the apple", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Let's find the lighter one.", "ask": "Which one is the lighter one?", "look_for": {"right": "the crayon", "mistake": "Circles the book: looks for the heavier one."}},
-  {"n": 16, "say": "Let's count the cubes.", "ask": "How many cubes are there?", "look_for": {"right": "1: the apple · 2: the crayon · 3: 7 · 4: lighter", "mistake": "Writes 6: misses a cube when counting."}},
+  {"n": 16, "say": "Let's count the cubes.", "ask": "How many cubes are there?", "look_for": {"right": "7", "mistake": "Writes 6: misses a cube when counting."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "lighter", "mistake": "Guesses without looking at the picture."}},
   {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: the apple · 2: the crayon · 3: 7 · 4: lighter", "mistake": "Circles heavier for 2: thinks 3 cubes is more than 6."}},
   {"n": 19, "say": "Show me what you learned today.", "ask": "Is the ball heavier or lighter?", "look_for": {"right": "lighter", "mistake": "Circles heavier: thinks 4 cubes is more than 8."}},
@@ -24,5 +24,5 @@
   {"n": 22, "say": "Tiny thinks bigger is heavier.", "ask": "Is Tiny right?", "look_for": {"right": "False. The balloon is 1 cube; the ball is 4 cubes.", "mistake": "Circles True: thinks bigger means heavier."}},
   {"n": 23, "say": "Let's draw cubes for the pear.", "ask": "How many cubes can the pear have?", "look_for": {"right": "1 to 5 cubes (fewer than 6)", "mistake": "Draws 6 or more: forgets lighter means fewer cubes."}},
   {"n": 24, "say": "Let's describe a crayon.", "ask": "Which words tell about the crayon?", "look_for": {"right": "light, small", "mistake": "Circles only small: misses that light fits too."}},
-  {"n": 25, "say": "Now try this one on your own.", "ask": "How much heavier is the book?", "look_for": {"right": "Answers with the picture.", "mistake": "Guesses without looking at the picture."}}
+  {"n": 25, "say": "Let's find how much heavier the book is.", "ask": "How much heavier is the book?", "look_for": {"right": "4", "mistake": "Writes 12: adds 8 + 4, not takes away."}}
  ]}

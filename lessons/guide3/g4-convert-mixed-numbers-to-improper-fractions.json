@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Each whole is 4 quarters, and the denominator stays 4.",
+   "say": "Each whole is 4 fourths, and the denominator stays 4.",
    "ask": "What is 3 1/4 as an improper fraction?",
    "look_for": {
     "right": "13/4",

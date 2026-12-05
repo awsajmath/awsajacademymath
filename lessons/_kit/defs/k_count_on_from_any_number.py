@@ -18,6 +18,8 @@ WARM4 = [
     Wm(wq("Circle the word for 5.", nc(wcards(["two", "five", "four"], w=120, h=64, fs=32, gap=14))), "five", "Circle the word for 5.", "Number words", "last week"),
 ]
 
+from defs._k_picfix import numcards  # noqa: E402
+
 L = dict(
     id="K_Count_on_from_any_number", warm_h=30, check_h=48,
     tools=["numbertrack", "tenframe", "counters", "dice"],
@@ -29,7 +31,7 @@ L = dict(
     prereq=[
         dict(q=wq("Count the counters.", TEN(3, cell=48), "{B}"), a="3", slide="Count the counters."),
         dict(q=wq("What comes next?", TRK([1, 2, 3, None])), a="4", slide="1, 2, 3, ___"),
-        dict(q=wq("Circle 7.", None) + choices([1, 7, 4]), a="7", slide="Circle the number 7."),
+        dict(q=wq("Circle 7.", numcards([1, 7, 4])), a="7", slide="Circle the number 7."),
     ],
     intro=dict(
         vocab=[("count on", "keep counting in ones: 4, 5, 6"), ("start", "the first number we say"),

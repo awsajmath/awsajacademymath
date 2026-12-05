@@ -16,7 +16,7 @@
    "ask": "How many minutes from 3:45 to 4:20?",
    "look_for": {
     "right": "1: 48 · 2: 3/5 · 3: 35 minutes · 4: 28 cm",
-    "mistake": "Writing 75 minutes."
+    "mistake": "Writes 75 for 3: subtracts 345 from 420 like whole numbers."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How many tenths are in 1 one?",
    "look_for": {
     "right": "5: 12 · 6: 10 · 7: 32",
-    "mistake": "Says 100 for B: mixes up tenths with hundredths."
+    "mistake": "Says 100 for 6: mixes up tenths with hundredths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 96 ÷ 3?",
    "look_for": {
     "right": "5: 12 · 6: 10 · 7: 32",
-    "mistake": "Writes 23 for C: shares the ones first and writes the digits backward."
+    "mistake": "Writes 23 for 7: shares the ones first and writes the digits backward."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How long is each piece?",
    "look_for": {
     "right": "1.32 m",
-    "mistake": "Writing 132 m."
+    "mistake": "Writes 132 m: leaves out the decimal point."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 5.28 ÷ 4?",
    "look_for": {
     "right": "1.32",
-    "mistake": "Writing 1.2 and dropping the remainder."
+    "mistake": "Writes 1.02: drops each leftover instead of exchanging it."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 7.32 ÷ 3?",
    "look_for": {
     "right": "1: 2.44 · 2: 20.6. 82.4 is 10 times bigger than 8.24, so the answer is 10 times bigger.",
-    "mistake": "Writing 2.4 and dropping the remainder."
+    "mistake": "Writes 2.1 for 1: drops the 1 one left over instead of exchanging it."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "There is a 0 in the tenths.",
+   "say": "Share each column, and watch the tenths.",
    "ask": "What is 18.48 ÷ 6?",
    "look_for": {
     "right": "b) 3.08",
@@ -187,7 +187,7 @@
    "ask": "How much does each friend have left?",
    "look_for": {
     "right": "9.75 ÷ 5 = QR 1.95. 1.95 − 0.80 = QR 1.15 left",
-    "mistake": "Subtracting before dividing."
+    "mistake": "Writes QR 1.79: subtracts 0.80 before dividing."
    }
   }
  ]

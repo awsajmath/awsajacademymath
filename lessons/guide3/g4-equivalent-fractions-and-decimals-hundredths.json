@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",
-   "ask": "How do we write 9 hundredths as a decimal?",
+   "ask": "What fraction and decimal does the hundred square show?",
    "look_for": {
-    "right": "0.09",
-    "mistake": "Writes 0.9: puts the 9 in the tenths."
+    "right": "47 hundredths is 47 over 100, which is the decimal 0.47.",
+    "mistake": "Writes 4.7: reads the 4 full columns as 4 ones."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "7 squares out of 100 is 7 hundredths.",
+   "say": "Decide if each square is a tenth or a hundredth of the whole.",
    "ask": "Which decimal shows 7 shaded squares?",
    "look_for": {
     "right": "0.07",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "40 hundredths fill 4 columns, which is 4 tenths.",
+   "say": "Count the full columns, then compare the 3 numbers.",
    "ask": "Is 40/100 equal to 0.4?",
    "look_for": {
     "right": "True. 40 hundredths fill 4 columns: 4 tenths.",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "40 hundredths fill 4 columns, which is 4 tenths.",
+   "say": "Count the full columns, then compare the 3 numbers.",
    "ask": "Is 40/100 equal to 0.4?",
    "look_for": {
     "right": "True. 40 hundredths fill 4 columns: 4 tenths.",
@@ -169,7 +169,7 @@
    "ask": "What is the decimal?",
    "look_for": {
     "right": "2.23",
-    "mistake": "Writes 0.223: does not count the wholes."
+    "mistake": "Writes 3.23: counts the part-shaded square as a whole too."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which decimal is 7/100?",
    "look_for": {
     "right": "b) 0.07",
-    "mistake": "Picks a) 0.7."
+    "mistake": "Picks a) 0.7: thinks 7 hundredths is 7 tenths."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "How many ones, tenths and hundredths are in 4.27?",
    "look_for": {
     "right": "4 ones, 2 tenths and 7 hundredths",
-    "mistake": "Writes 27 hundredths and no tenths."
+    "mistake": "Writes 4 ones, 7 tenths and 2 hundredths: swaps the tenths and hundredths."
    }
   },
   {

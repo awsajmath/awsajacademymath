@@ -10,9 +10,9 @@
   {"n": 8, "say": "2 of the 7 counters are taken away.", "ask": "What is the subtraction?", "look_for": {"right": "7 − 2 = 5", "mistake": "Writes 2: counts the crossed out counters."}},
   {"n": 9, "say": "3 of the 10 counters are taken away.", "ask": "What is the subtraction?", "look_for": {"right": "10 − 3 = 7", "mistake": "Writes 3 − 10 = 7: puts the part first, not the whole."}},
   {"n": 10, "say": "The answer box comes first.", "ask": "What goes in the box?", "look_for": {"right": "2 = 6 − 4", "mistake": "Writes 6: copies the whole, not what is left."}},
-  {"n": 11, "say": "Let's finish this one together.", "ask": "What is the number sentence?", "look_for": {"right": "Answers with the picture.", "mistake": "Guesses without looking at the picture."}},
+  {"n": 11, "say": "3 children get out of the pool.", "ask": "What is the number sentence?", "look_for": {"right": "8 − 3 = 5", "mistake": "Writes 8 + 3 = 11: adds the 3 who get out."}},
   {"n": 12, "say": "Tiny and Ron eat some cookies.", "ask": "What goes in the boxes?", "look_for": {"right": "7 − 5 = 2. 2 cookies are left.", "mistake": "Writes 7 − 3 = 4: forgets Ron eats 2 more."}},
-  {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "1: 9 − 4 = 5 · 2: 10 − 4 = 6", "mistake": "Guesses without looking at the picture."}},
+  {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "9 − 4 = 5", "mistake": "Guesses without looking at the picture."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "10 − 4 = 6", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 9 − 4 = 5 · 2: 10 − 4 = 6. 6 cars are left.", "mistake": "Writes 9 − 5 = 4 for 1: swaps the part taken and left."}},
   {"n": 16, "say": "Show me what you learned today.", "ask": "What is the subtraction?", "look_for": {"right": "8 − 2 = 6", "mistake": "Writes 2 − 8 = 6: puts the part first, not the whole."}},
@@ -22,7 +22,7 @@
   {"n": 20, "say": "Let's count the balloons that pop.", "ask": "What goes in the boxes?", "look_for": {"right": "9 − 3 = 6. 6 balloons are left.", "mistake": "Writes 9 − 2 = 7: forgets 1 more pops."}},
   {"n": 21, "say": "Let's check Ron.", "ask": "Is Ron's number sentence right?", "look_for": {"right": "False. 7 − 3 = 4", "mistake": "Circles True: does not see the whole goes first."}},
   {"n": 22, "say": "Tiny and Ron eat some cookies.", "ask": "What goes in the boxes?", "look_for": {"right": "7 − 5 = 2. 2 cookies are left.", "mistake": "Writes 7 − 3 = 4: forgets Ron eats 2 more."}},
-  {"n": 23, "say": "Now try this one on your own.", "ask": "What is the number sentence?", "look_for": {"right": "Answers with the picture.", "mistake": "Guesses without looking at the picture."}},
+  {"n": 23, "say": "3 children get out of the pool.", "ask": "What is the number sentence?", "look_for": {"right": "8 − 3 = 5", "mistake": "Writes 8 + 3 = 11: adds the 3 who get out."}},
   {"n": 24, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "No. The whole goes first: 8 − 3 = 5.", "mistake": "Circles Yes: 5 is right, but 8 must go first."}},
   {"n": 25, "say": "2 apples fall from the tree.", "ask": "What is the number sentence?", "look_for": {"right": "9 − 2 = 7. 7 apples are left.", "mistake": "Writes 2 − 9 = 7: puts the part first, not the whole."}}
  ]}

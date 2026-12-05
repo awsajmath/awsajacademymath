@@ -34,7 +34,7 @@
    "ask": "What is the value of the 2 in 214,254?",
    "look_for": {
     "right": "5: three hundred eighty-four · 6: 200,000 · 7: 4,010",
-    "mistake": "Writes 2 in box B: gives the digit, not its value."
+    "mistake": "Writes 2 in box 6: gives the digit, not its value."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is the value of the 2 in 214,254?",
    "look_for": {
     "right": "5: three hundred eighty-four · 6: 200,000 · 7: 4,010",
-    "mistake": "Writes 2 in box B: gives the digit, not its value."
+    "mistake": "Writes 2 in box 6: gives the digit, not its value."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is the number in standard form?",
    "look_for": {
     "right": "82,163",
-    "mistake": "Writes 80,2000163: writes all the zeros."
+    "mistake": "Writes the parts side by side with all their zeros: does not add them."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How do we write 426,281 in words?",
    "look_for": {
     "right": "1: four hundred twenty-six thousand, two hundred eighty-one · 2: seven hundred thirty-five thousand, one hundred forty-eight · 3: two hundred nineteen thousand, five hundred sixty-three",
-    "mistake": "Leaves out the word thousand."
+    "mistake": "Writes four hundred twenty-six, two hundred eighty-one: leaves out thousand."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How do we write 426,281 in words?",
    "look_for": {
     "right": "1: four hundred twenty-six thousand, two hundred eighty-one · 2: seven hundred thirty-five thousand, one hundred forty-eight · 3: two hundred nineteen thousand, five hundred sixty-three",
-    "mistake": "Leaves out the word thousand."
+    "mistake": "Writes four hundred twenty-six, two hundred eighty-one: leaves out thousand."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is the number in standard form?",
    "look_for": {
     "right": "253,471",
-    "mistake": "Writes a long string of zeros."
+    "mistake": "Writes the parts side by side with all their zeros: does not add them."
    }
   },
   {
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Eleven is in the ones part, after the comma.",
+   "say": "Read each choice in words, then circle.",
    "ask": "Which number is seven hundred thousand, eleven?",
    "look_for": {
     "right": "b) 700,011",
@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "Put each part in its own place.",
-   "ask": "Is it True or False?",
+   "ask": "Is 900,000 + 4,000 + 6 equal to 904,600?",
    "look_for": {
     "right": "False. 904,006",
     "mistake": "Circles True: puts the 6 in the hundreds."
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "The comma splits the thousands from the ones.",
+   "say": "Look at the digits before the comma in 213,640.",
    "ask": "How does the comma help you read 213,640?",
    "look_for": {
     "right": "213: I say two hundred thirteen thousand, then six hundred forty.",

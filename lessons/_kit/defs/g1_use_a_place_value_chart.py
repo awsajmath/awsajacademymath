@@ -63,7 +63,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Complete the sentences.", svg=chart(6, 2), work=frs(TO, NUM), a="6 tens and 2 ones. 62."),
-        dict(stars=1, prompt="What number is shown?", svg=chart(2, 6, digits=(2, 6)), work=big("{B}"), a="26"),
+        dict(stars=1, prompt="What number is shown?", svg=chart(2, 6, digits=(None, None)), work=big("{B}"), a="26"),
         dict(stars=1, prompt="Complete the sentences.", svg=digits(0, 9), work=frs(TO, NUM), a="0 tens and 9 ones. 9."),
         dict(stars=2, prompt="Draw base 10 to show 36.", svg=pvc(kind=None, body_h=260, cw=170), a="3 rods in Tens. 6 cubes in Ones."),
         dict(stars=2, prompt="There are 9 tens and 4 ones. Write the digits.", svg=pvc(kind=None, digits=(None, None), body_h=0, cw=90), work=fr(NUM),

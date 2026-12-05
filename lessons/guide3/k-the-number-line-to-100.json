@@ -15,9 +15,9 @@
   {"n": 13, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "Yes.", "mistake": "Says no: thinks smaller numbers go on the right."}},
   {"n": 14, "say": "Let's find where 94 goes.", "ask": "Where does 94 go?", "look_for": {"right": "C. 94 is very close to 100.", "mistake": "Chooses B: thinks any big number goes near the middle."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What numbers are missing?", "look_for": {"right": "2, 5, 9", "mistake": "Guesses without looking at the picture."}},
-  {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 2, 5, 9", "mistake": "1: writes 3 at 2: copies the next number."}},
+  {"n": 16, "say": "Let's count on from 90 to 100.", "ask": "What numbers are missing?", "look_for": {"right": "1: 2, 5, 9", "mistake": "Writes 92, 94 in the first boxes: skips 93."}},
   {"n": 17, "say": "Show me what you learned today.", "ask": "What number is at the arrow?", "look_for": {"right": "75", "mistake": "Writes 74 or 76: miscounts the marks from 70."}},
-  {"n": 18, "say": "Now try this one on your own.", "ask": "What numbers are missing?", "look_for": {"right": "52, 55, 59", "mistake": "Guesses without looking at the picture."}},
+  {"n": 18, "say": "Let's count on from 65.", "ask": "What numbers are missing?", "look_for": {"right": "52, 55, 59", "mistake": "Writes 71 at 70: miscounts the marks after 65."}},
   {"n": 19, "say": "Let's count on from 90 to 100.", "ask": "What numbers are missing?", "look_for": {"right": "92, 93, 95, 99", "mistake": "Writes 92, 94 in the first boxes: skips 93."}},
   {"n": 20, "say": "Let's count on from 65.", "ask": "What numbers are missing?", "look_for": {"right": "67, 70, 72", "mistake": "Writes 71 at 70: miscounts the marks after 65."}},
   {"n": 21, "say": "Let's count in 10s to 100.", "ask": "What numbers are missing?", "look_for": {"right": "30, 50, 70, 90", "mistake": "Writes 21 after 20: counts in 1s, not 10s."}},
@@ -27,5 +27,5 @@
   {"n": 25, "say": "Let's find if 39 is before or after the middle.", "ask": "Is 39 before or after the middle?", "look_for": {"right": "Before. 39 is less than 50 (left of the midpoint).", "mistake": "Circles after: thinks 39 is big, so it goes past the middle."}},
   {"n": 26, "say": "Let's find where 94 goes.", "ask": "Where does 94 go?", "look_for": {"right": "C. 94 is very close to 100.", "mistake": "Chooses B: thinks any big number goes near the middle."}},
   {"n": 27, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "Yes.", "mistake": "Says no: thinks smaller numbers go on the right."}},
-  {"n": 28, "say": "Now try this one on your own.", "ask": "What numbers are missing?", "look_for": {"right": "20, 40, 60, 80", "mistake": "Guesses without looking at the picture."}}
+  {"n": 28, "say": "Let's count in 10s to 100.", "ask": "What numbers are missing?", "look_for": {"right": "20, 40, 60, 80", "mistake": "Writes 21 after 20: counts in 1s, not 10s."}}
  ]}

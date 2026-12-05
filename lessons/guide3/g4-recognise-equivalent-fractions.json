@@ -6,7 +6,7 @@
    "say": "Today we find out if two fractions are equivalent.",
    "ask": "When are two fractions equivalent?",
    "look_for": {
-    "right": "When the top and bottom are × or ÷ by the same number.",
+    "right": "When the top and bottom are both multiplied or divided by the same number.",
     "mistake": "Adds the same number to the top and bottom."
    }
   },
@@ -106,12 +106,12 @@
    "ask": "Is 8/12 equivalent to 2/3?",
    "look_for": {
     "right": "Yes. ÷ 4 and ÷ 4.",
-    "mistake": "Only knows how to multiply, not divide."
+    "mistake": "Says No: looks only for ×, so does not see 8 ÷ 4 = 2."
    }
   },
   {
    "n": 13,
-   "say": "Check if 2 × 5 is equal to 12.",
+   "say": "Find the number on each arrow, top and bottom.",
    "ask": "Is 2/5 equivalent to 12/25?",
    "look_for": {
     "right": "No. The top is × 6, the bottom is × 5.",
@@ -142,7 +142,7 @@
    "ask": "Is 3/4 equivalent to 12/16?",
    "look_for": {
     "right": "Yes. Both are × 4.",
-    "mistake": "Writes × 4 on the top only, or adds 8."
+    "mistake": "Says No: finds + 9 on top and + 12 on the bottom, not × 4."
    }
   },
   {

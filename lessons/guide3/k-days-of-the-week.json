@@ -11,7 +11,7 @@
   {"n": 9, "say": "Let's find yesterday.", "ask": "Which day is yesterday?", "look_for": {"right": "Sunday", "mistake": "Circles Tuesday: picks the day after."}},
   {"n": 10, "say": "Let's find the weekend.", "ask": "Which days are the weekend?", "look_for": {"right": "Friday and Saturday", "mistake": "Circles Sunday and Saturday: does not look at the pink days."}},
   {"n": 11, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False. After Saturday comes Sunday again.", "mistake": "Says True: thinks the week ends on Saturday."}},
-  {"n": 12, "say": "Let's finish this one together.", "ask": "How many days are in a week?", "look_for": {"right": "Answers with the picture.", "mistake": "Guesses without looking at the picture."}},
+  {"n": 12, "say": "Let's count the days.", "ask": "How many days are in a week?", "look_for": {"right": "7", "mistake": "Writes 5: counts only the school days."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "Monday", "mistake": "Guesses without looking at the picture."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Which day is missing?", "look_for": {"right": "Friday", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: Monday · 2: Friday", "mistake": "Circles Saturday: picks the day before Sunday."}},
@@ -22,7 +22,7 @@
   {"n": 20, "say": "Let's find all the school days.", "ask": "Which days are school days?", "look_for": {"right": "Sunday, Tuesday, Thursday", "mistake": "Circles Friday too: Friday is a weekend day."}},
   {"n": 21, "say": "Tomorrow is Monday, so let's find today.", "ask": "Which day is today?", "look_for": {"right": "Sunday", "mistake": "Circles Tuesday: picks the day after Monday."}},
   {"n": 22, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "Friday and Saturday", "mistake": "Guesses without looking at the picture."}},
-  {"n": 23, "say": "Now try this one on your own.", "ask": "How many days are in a week?", "look_for": {"right": "Answers with the picture.", "mistake": "Guesses without looking at the picture."}},
+  {"n": 23, "say": "Let's count the days.", "ask": "How many days are in a week?", "look_for": {"right": "7", "mistake": "Writes 5: counts only the school days."}},
   {"n": 24, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False. After Saturday comes Sunday again.", "mistake": "Says True: thinks the week ends on Saturday."}},
   {"n": 25, "say": "Today is Saturday, so let's find tomorrow.", "ask": "Which is tomorrow?", "look_for": {"right": "Sunday (the week starts again)", "mistake": "Circles Friday: picks the day before."}}
  ]}

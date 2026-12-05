@@ -13,7 +13,7 @@
   {"n": 11, "say": "Tiny says each group is half.", "ask": "Is Tiny right?", "look_for": {"right": "No. 2 and 3 are not equal groups.", "mistake": "Says Yes: sees 2 groups but does not check equal."}},
   {"n": 12, "say": "Now try this one on your own.", "ask": "Are the groups halves?", "look_for": {"right": "Yes. 2 and 2 are equal.", "mistake": "Guesses without looking at the picture."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "Are the groups halves?", "look_for": {"right": "No. 1 and 3 are not equal.", "mistake": "Guesses without looking at the picture."}},
-  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "1: Yes. 2 and 2 are equal. · 2: No. 1 and 3 are not equal. · 3: 8 · 4: A: 4 and 4. · 5: Yes. 5 and 5. · 6: No. 4 and 2 are not equal.", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "8", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Which shows halves?", "look_for": {"right": "A: 4 and 4.", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Let's count the circled counters.", "ask": "Is half of the counters circled?", "look_for": {"right": "Yes. 5 and 5.", "mistake": "Circles No: compares the ring to all 10, not the rest."}},
   {"n": 17, "say": "Let's count the circled counters.", "ask": "Is half of the counters circled?", "look_for": {"right": "No. 4 and 2 are not equal.", "mistake": "Circles Yes: thinks any ring shows half."}},

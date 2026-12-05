@@ -1,0 +1,32 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-understand-the-numerators-of-non-unit-fractions",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-understand-the-numerators-of-non-unit-fractions/warmup-core.json",
+    "support": "lessons/papers/g3-understand-the-numerators-of-non-unit-fractions/warmup-support.json"
+   }
+  },
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g3-understand-the-numerators-of-non-unit-fractions/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-understand-the-numerators-of-non-unit-fractions/homework-core.json",
+    "support": "lessons/papers/g3-understand-the-numerators-of-non-unit-fractions/homework-support.json"
+   }
+  }
+ ]
+}

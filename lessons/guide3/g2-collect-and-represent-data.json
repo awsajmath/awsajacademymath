@@ -16,7 +16,7 @@
    "ask": "What is 8 + 7?",
    "look_for": {
     "right": "1: 15 · 2: 2 · 3: 75 dh · 4: 73",
-    "mistake": "Writing 14 for 8 + 7."
+    "mistake": "Writes 14: counts on from 8 but says 8 as the first count."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How many tally marks are there?",
    "look_for": {
     "right": "A: 11 · B: 15, 20 · C: 6",
-    "mistake": "Counting the marks one by one and losing count."
+    "mistake": "Says 9: counts only the 4 lines in each group of 5."
    }
   },
   {
@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "Make 1 tally mark for each answer, then show the totals in a graph.",
-   "ask": "What does the key tell us?",
+   "ask": "How many children chose Green?",
    "look_for": {
-    "right": "What 1 picture means.",
-    "mistake": "Drawing 5 marks in a row."
+    "right": "7: one group of 5 and 2 more.",
+    "mistake": "Says 6: counts the 4 lines but not the line across."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How many squares are there?",
    "look_for": {
     "right": "square 5, circle 3, triangle 4",
-    "mistake": "Counting a shape twice."
+    "mistake": "Says 6 squares: counts one square twice."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many circles are there?",
    "look_for": {
     "right": "circle 6, star 4",
-    "mistake": "Missing a shape."
+    "mistake": "Says 5 circles: misses one circle in the bottom row."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How many children voted?",
    "look_for": {
     "right": "20; 5",
-    "mistake": "Adding only 2 rows."
+    "mistake": "Says 13 children: adds only the Blue and Yellow rows."
    }
   }
  ]

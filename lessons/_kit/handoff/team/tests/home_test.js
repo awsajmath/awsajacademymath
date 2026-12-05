@@ -88,6 +88,10 @@ async function setup(b) {
 }
 
 const CLASS = { grade: 'G3', pace: 'Standard', iv: { strand: 'counting-place-value', rung: 'G1', pace: 'Standard', start: 'W12' }, assess: { strand: true, unit: true, intervention: true, quiz: true, ccss: true } };
+// a lesson without a homework paper: since the warm-ups merge every lesson with papers has homework, so the tests hide
+// g3-convert-to-the-24-hour-clock's homework part (its parts.json, as the site reads it) instead of picking a real lesson
+const noHomework = pg => pg.route('**/lessons/papers/g3-convert-to-the-24-hour-clock/parts.json', async r => {
+  const res = await r.fetch(); const j = await res.json(); j.parts = (j.parts || []).filter(x => x.key !== 'homework'); await r.fulfill({ response: res, json: j }); });
 async function withClass(b, cls, when) {
   const r = await open(b);
   if (when) await r.p.clock.setFixedTime(new Date(when));
@@ -213,6 +217,7 @@ async function printPack(b) {
     const a = await window.__packBuild([L], ['sheet'], { open: false, note: false }), b = await window.__packBuild([L], ['homework'], { open: false, note: false }), c = await window.__packBuild([L], ['homework'], { open: false, note: false, support: true });
     return { sheet: a.pageCount, hw: b.pageCount, hw2: c.pageCount, msg: b.message + c.message }; }, title);
   ok(r.hw >= 1 && r.hw2 === 2 * r.hw && !r.msg, 'Homework pages from the homework paper (Core; Core and Support for Tier 2-3) ' + JSON.stringify(r));
+  await noHomework(p);
   r = await p.evaluate(async () => { const x = await window.__packBuild([{ path: 'lessons/g3-convert-to-the-24-hour-clock/', title: 'Clock' }], ['sheet', 'homework'], { open: false, note: false }); return { pages: x.pageCount, msg: x.message }; });
   ok(r.pages > 0 && /Homework/.test(r.msg), 'a lesson with no homework paper: the pack says so and prints the rest ' + JSON.stringify(r.msg));
   // nothing ticked: Print waits
@@ -266,6 +271,7 @@ async function teachParts(b) {
   // a lesson with no papers and no Extra Practice: "coming"
   ({ ctx, p } = await withClass(b, CLASS, '2026-12-08T08:00:00'));
   await home(p); await p.waitForSelector('#maToday [data-parts]', { timeout: 20000 });
+  await noHomework(p);
   await p.evaluate(() => AwsajHome.openParts({ path: 'lessons/g3-convert-to-the-24-hour-clock/', sheet: 'lessons/g3-convert-to-the-24-hour-clock/sheet.pdf', title: 'Convert to the 24-hour clock' }));
   await p.waitForSelector('#maParts [data-part-row=practice]'); await p.waitForTimeout(800);
   const c2 = await p.evaluate(() => Object.fromEntries([...document.querySelectorAll('#maParts [data-part-row]')].map(e => [e.dataset.partRow, !!e.querySelector('[data-coming]')])));

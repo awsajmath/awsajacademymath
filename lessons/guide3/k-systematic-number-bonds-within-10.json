@@ -11,7 +11,7 @@
   {"n": 9, "say": "Let's finish the bonds to 8.", "ask": "What are the last 2 bonds to 8?", "look_for": {"right": "1 + 7 = 8 and 0 + 8 = 8", "mistake": "Stops at 1 + 7: leaves out 0 + 8."}},
   {"n": 10, "say": "Let's find the missing bond to 7.", "ask": "What is the missing bond to 7?", "look_for": {"right": "4 + 3 = 7", "mistake": "Writes 3 + 4 again."}},
   {"n": 11, "say": "Let's check Tiny's bonds to 3.", "ask": "Has Tiny found them all?", "look_for": {"right": "No. Missing 3 + 0 = 3 and 0 + 3 = 3", "mistake": "Says Yes: thinks 0 cannot be a part."}},
-  {"n": 12, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "1: 0 + 7 = 7 · 2: 4 + 5 = 9", "mistake": "Guesses without looking at the picture."}},
+  {"n": 12, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "0 + 7 = 7", "mistake": "Guesses without looking at the picture."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "4 + 5 = 9", "mistake": "Guesses without looking at the picture."}},
   {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 0 + 7 = 7 · 2: 4 + 5 = 9", "mistake": "Writes 7 + 0: puts the yellow part first."}},
   {"n": 15, "say": "Show me what you learned today.", "ask": "What are the last 2 bonds to 5?", "look_for": {"right": "1: 1 + 4 = 5 and 0 + 5 = 5 · 2: No. Missing 4 + 0 and 0 + 4", "mistake": "Stops at 1 + 4: leaves out 0 + 5."}},

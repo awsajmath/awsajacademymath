@@ -1,0 +1,32 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-divide-a-number-by-1-and-itself",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-divide-a-number-by-1-and-itself/warmup-core.json",
+    "support": "lessons/papers/g3-divide-a-number-by-1-and-itself/warmup-support.json"
+   }
+  },
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g3-divide-a-number-by-1-and-itself/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-divide-a-number-by-1-and-itself/homework-core.json",
+    "support": "lessons/papers/g3-divide-a-number-by-1-and-itself/homework-support.json"
+   }
+  }
+ ]
+}

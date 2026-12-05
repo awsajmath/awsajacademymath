@@ -16,7 +16,7 @@
    "ask": "Which number has only 2 factors: 9, 13 or 15?",
    "look_for": {
     "right": "1: 49 · 2: 24 · 3: 13 · 4: 5,000",
-    "mistake": "Circling 9 or 15 because they are odd."
+    "mistake": "Circles 9 for 3: forgets that 3 × 3 = 9, so 9 has 3 factors."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Tiny multiplied 3 by 2.",
+   "say": "Check what 3² means.",
    "ask": "What is 3 × 3?",
    "look_for": {
     "right": "False. 3² = 3 × 3 = 9.",
@@ -115,7 +115,7 @@
    "ask": "What times itself makes 36?",
    "look_for": {
     "right": "a) 1 and c) 36",
-    "mistake": "Circling b) 8: it is a cube, not a square."
+    "mistake": "Circles b) 8: mixes up square numbers with cube numbers."
    }
   },
   {

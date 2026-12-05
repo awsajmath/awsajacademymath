@@ -70,7 +70,7 @@
    "ask": "What is 24 ÷ 8?",
    "look_for": {
     "right": "24. 24. 3. 8.",
-    "mistake": "Writes 24 ÷ 8 = 8."
+    "mistake": "Writes 24 ÷ 8 = 8: copies the 8, not finds the number of rows."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 72 ÷ 8?",
    "look_for": {
     "right": "48. 7. 9.",
-    "mistake": "Writes 8 for 72 ÷ 8."
+    "mistake": "Writes 8 for 72 ÷ 8: thinks 8 × 8 = 72."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Is 64 ÷ 8 = 7 true?",
    "look_for": {
     "right": "1: 72, 64, 56, 48 · 2: 40. 10. · 3: True. False. True.",
-    "mistake": "Calls 64 ÷ 8 = 7 true."
+    "mistake": "3: circles True for 64 ÷ 8 = 7: thinks 7 × 8 = 64."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is 8 × 8?",
    "look_for": {
     "right": "32. 64.",
-    "mistake": "Writes 60 for 8 × 8."
+    "mistake": "Writes 36 for 8 × 8: adds 4 to 32, not doubles it."
    }
   },
   {

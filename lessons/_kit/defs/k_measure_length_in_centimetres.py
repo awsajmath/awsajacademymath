@@ -24,6 +24,22 @@ def two(a, b, n=12):
     return svg.stack(cm("ribbon", a, n=n, color="#2e9e4f"), cm("ribbon", b, n=n, color="#e04a3a"), gap=10)
 
 
+def named_towers(items, bw=64, bh=24, fs=36, gap=40):
+    """picture fixes (4 Dec): towers of cubes standing on one line, each with its name and height written big beside
+    its top ("Mo 9 cm"), so the heights can be read at print size."""
+    H = max(h for _, h, _ in items) * bh + 10
+    b, x = "", 6
+    for name, h, col in items:
+        for i in range(h):
+            b += f'<rect x="{x}" y="{H - 4 - (i + 1) * bh}" width="{bw}" height="{bh}" fill="{col}" stroke="{INK}" stroke-width="1.8" data-cell="0"/>'
+        ty = H - 4 - h * bh
+        b += (f'<text x="{x + bw + 12}" y="{ty + fs * 0.9}" {F} font-size="{fs}" font-weight="700">{name}</text>'
+              f'<text x="{x + bw + 12}" y="{ty + fs * 2}" {F} font-size="{fs}" font-weight="700">{h} cm</text>')
+        x += bw + 12 + fs * 2.6 + gap
+    b += f'<line x1="0" y1="{H - 4}" x2="{x - gap}" y2="{H - 4}" stroke="{INK}" stroke-width="3"/>'
+    return svg._svg(round(x - gap + 6), round(H), b)
+
+
 def tower(h, n=10, ppu=30, col="#f2a900"):
     """a tower of h cubes (1 cm each) beside an upright cm ruler; 0 at the bottom."""
     x0, base = 70, 20 + n * ppu
@@ -111,7 +127,7 @@ L = dict(
         dict(stars=3, prompt="Jo says the strip is 10 cm long. True or false? Circle.", svg=cm("ribbon", 9, start=1, n=11, color="#9a6bd1"),
              work=choices(["True", "False"]), a="False. It does not start at 0. It is 9 cm long."),
         dict(stars=3, prompt="Mo's tower is 9 cm. Ron's tower is 5 cm. Sam's is taller than Ron's and shorter than Mo's. Circle Sam's.",
-             svg=svg.side_by_side(tower(9, n=10, col="#e04a3a"), tower(5, n=10, col="#d63aa0"), gap=30),
+             svg=named_towers([("Mo", 9, "#e04a3a"), ("Ron", 5, "#d63aa0")]),
              work=choices([4, 7, 10]), a="7 cm (6, 7 or 8 cm are all right)"),
     ],
     exit=[
