@@ -50,7 +50,7 @@ G.append(('b', 'Quick guide b - The two pathways and decision points', '🛤️'
 <li>Lessons from any grade, PK to Grade 5, in the same strand. Same unit length as the class.</li>
 <li>Taught by the teacher or an instructional assistant.</li>
 <li>Described in the report card comment, not marked.</li>
-<li>Website: <b>Intervention pathway</b>: 7 strands, each a ladder from PK to Grade 5.
+<li>Website: <b>Intervention pathway</b>: 8 strands, each a ladder from PK to Grade 5.
  <b>Critical path</b> shows the power standard steps and the critical connections that lead to them;
  <b>Full chain</b> shows every step. Each step shows what it <b>builds on</b> and what it is <b>needed for</b>.</li></ul>
 <h2>3. Decision points, every unit</h2>
@@ -80,7 +80,7 @@ G.append(('c', 'Quick guide c - Assessments', '📝', 'Assessments: what, when, 
  'Two tests every unit, on paper or online. They are on the website: your grade, then the Assessments tab.', """
 <div class="cols">
 <h2>1. The strand test</h2>
-<ul><li>One for each of the 7 strands. Give it at the <b>start of each unit</b>, in both pathways; the Assessments tab says which strand test goes with which unit.</li>
+<ul><li>One for each strand (7 of the 8 strands so far: Operations and Algebra has none yet). Give it at the <b>start of each unit</b>, in both pathways; the Assessments tab says which strand test goes with which unit.</li>
 <li>Starts at PK for everyone and goes up to the student's grade. 3 questions per grade; pass a grade with 2 of 3. It stops after a grade that is not passed. About 12 minutes.</li>
 <li><b>Form A</b> and <b>Form B</b> take turns, unit to unit, so a student does not see the same questions twice in a row.</li>
 <li>Secure at = the highest grade passed. Start at = the next grade.</li></ul>

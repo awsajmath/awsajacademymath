@@ -14,7 +14,7 @@ NOTE = '<!-- DRAFT: the curriculum lead\'s Google Docs (drafted with Claude Duet
 GUIDES = [
     ('streams', 'The new curriculum and the two streams', 'What we teach, and the two ways a student can be taught each unit.', [
         ('The curriculum', ['Every grade follows White Rose units, matched to the Common Core standards.',
-                            'Each unit belongs to one of 7 strands, such as Counting and Place Value or Measurement.',
+                            'Each unit belongs to one of 8 strands, such as Counting and Place Value, Measurement or Operations and Algebra.',
                             'Each strand is a ladder from PK4 to Grade 5. Every small step has a chain of earlier steps it builds on.']),
         ('Grade level stream', ['Most students. The class learns the grade\'s unit.',
                                 'You may use a lower grade lesson for a group or a student when needed. The student stays on the Grade level stream.',
