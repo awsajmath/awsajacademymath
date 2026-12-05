@@ -129,10 +129,10 @@
   },
   {
    "n": 15,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is 74 to the nearest 10?",
    "look_for": {
-    "right": "1: 70 · 2: 1,600 · 3: 5,000",
+    "right": "70",
     "mistake": "Writes 80 in problem 1: always rounds up."
    }
   },
@@ -141,21 +141,39 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 74 to the nearest 10?",
    "look_for": {
-    "right": "1: 70 · 2: 1,600 · 3: 5,000",
+    "right": "1,600",
     "mistake": "Writes 80 in problem 1: always rounds up."
    }
   },
   {
    "n": 17,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is 4,368 to the nearest 10, 100 and 1,000?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 74 to the nearest 10?",
    "look_for": {
-    "right": "1: 4,370; 4,400; 4,000 · 2: c) 9,000",
-    "mistake": "Changes the same digit each time."
+    "right": "5,000",
+    "mistake": "Writes 80 in problem 1: always rounds up."
    }
   },
   {
    "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 74 to the nearest 10?",
+   "look_for": {
+    "right": "1: 70 · 2: 1,600 · 3: 5,000",
+    "mistake": "Writes 80 in problem 1: always rounds up."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 4,368 to the nearest 10, 100 and 1,000?",
+   "look_for": {
+    "right": "4,370; 4,400; 4,000",
+    "mistake": "Changes the same digit each time."
+   }
+  },
+  {
+   "n": 20,
    "say": "Halfway goes to the next multiple.",
    "ask": "Which numbers round to 650?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Find the 2 multiples of 1,000 that 4,725 is between.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Only the rounding place changes; the rest become zeros.",
    "ask": "What is 547,639 to the nearest 10, 100 and 1,000?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Round to each place, one at a time.",
    "ask": "What is 9,867 to the nearest 10, 100 and 1,000?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Halfway goes to the next multiple.",
    "ask": "Which numbers round to 5,400?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "The answer must be a multiple of 1,000.",
    "ask": "What is 21,075 to the nearest 1,000?",
    "look_for": {
@@ -209,7 +227,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "Find the 2 multiples of 1,000 and the halfway point.",
    "ask": "About how many people come?",
    "look_for": {
@@ -218,7 +236,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 27,
    "say": "37 is between 0 and 100.",
    "ask": "Is Omar right?",
    "look_for": {
@@ -227,12 +245,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 28,
    "say": "375 is halfway to 380.",
    "ask": "What are the smallest and greatest numbers?",
    "look_for": {
     "right": "365 and 374",
     "mistake": "Writes 375 as the greatest: forgets that 375 rounds up to 380."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "c) 9,000",
+    "mistake": "Answers without using the picture or the numbers in the problem."
    }
   }
  ]

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Convert mixed numbers to improper fractions",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Convert_mixed_numbers_to_improper_fractions-exit-1",
+   "n": 1,
+   "prompt": "Convert 2 1/4 to an improper fraction.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Convert 2 1/4 to an improper fraction.\" Point to the picture.",
+   "ccss": "4.NF.B.3",
+   "source_lesson": {
+    "title": "Convert mixed numbers to improper fractions",
+    "url": "lessons/g4-convert-mixed-numbers-to-improper-fractions/",
+    "problem": "Exit 1"
+   },
+   "answer": "9/4",
+   "answer_full": "9/4",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 565 114\" width=\"565\" height=\"114\"><svg x=\"0\" y=\"5.0\" width=\"316.0\" height=\"104.0\" viewBox=\"0 0 316 104\"><circle cx=\"52\" cy=\"52\" r=\"42\" fill=\"#9ecbe8\"/><line x1=\"52\" y1=\"52\" x2=\"52.0\" y2=\"10.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"52\" y1=\"52\" x2=\"94.0\" y2=\"52.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"52\" y1=\"52\" x2=\"52.0\" y2=\"94.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"52\" y1=\"52\" x2=\"10.0\" y2=\"52.0\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"52\" r=\"42\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"158\" cy=\"52\" r=\"42\" fill=\"#9ecbe8\"/><line x1=\"158\" y1=\"52\" x2=\"158.0\" y2=\"10.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"158\" y1=\"52\" x2=\"200.0\" y2=\"52.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"158\" y1=\"52\" x2=\"158.0\" y2=\"94.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"158\" y1=\"52\" x2=\"116.0\" y2=\"52.0\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"158\" cy=\"52\" r=\"42\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/><path d=\"M 264 52 L 264.0 10.0 A 42 42 0 0 1 306.0 52.0 Z\" fill=\"#9ecbe8\"/><line x1=\"264\" y1=\"52\" x2=\"264.0\" y2=\"10.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"264\" y1=\"52\" x2=\"306.0\" y2=\"52.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"264\" y1=\"52\" x2=\"264.0\" y2=\"94.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"264\" y1=\"52\" x2=\"222.0\" y2=\"52.0\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"264\" cy=\"52\" r=\"42\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/></svg><svg x=\"346.0\" y=\"0.0\" width=\"219.0\" height=\"114.0\" viewBox=\"0 0 219 114\"><text x=\"22.4\" y=\"74.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">2</text><line x1=\"52.8\" y1=\"56.0\" x2=\"86.8\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"69.8\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"69.8\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"124.8\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"152.8\" y1=\"56.0\" x2=\"210.8\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"156.8\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"181.8\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">4</text></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we convert 2 1/4.",
+    "ell": "Point to “convert” (change). Students may use the frame: “Each whole is worth ___ quarters.”",
+    "tier2": "Picture is on the page; let them count in 4s. No other help."
+   }
+  },
+  {
+   "id": "G4_Convert_mixed_numbers_to_improper_fractions-exit-2",
+   "n": 2,
+   "prompt": "Convert 5 1/6. Multiply, then add.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Convert 5 1/6. Multiply, then add.\" Point to the picture.",
+   "ccss": "4.NF.B.3",
+   "source_lesson": {
+    "title": "Convert mixed numbers to improper fractions",
+    "url": "lessons/g4-convert-mixed-numbers-to-improper-fractions/",
+    "problem": "Exit 2"
+   },
+   "answer": "5 × 6 = 30, 30 + 1 = 31, so 31/6. The denominator stays 6.",
+   "answer_full": "5 × 6 = 30, 30 + 1 = 31, so 31/6. The denominator stays 6.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 264.0 334.0\" width=\"264.0\" height=\"334.0\"><svg x=\"0\" y=\"0\" width=\"232.0\" height=\"104.0\" viewBox=\"0 0 232 104\"><text x=\"80.30000000000001\" y=\"63.4\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">5 × 6 =</text><rect x=\"168.60000000000002\" y=\"23.800000000000004\" width=\"53.6\" height=\"54.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg><svg x=\"0\" y=\"110.0\" width=\"264.0\" height=\"104.0\" viewBox=\"0 0 264 104\"><rect x=\"10\" y=\"23.800000000000004\" width=\"53.6\" height=\"54.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"132.1\" y=\"63.4\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">+ 1 =</text><rect x=\"200.60000000000002\" y=\"23.800000000000004\" width=\"53.6\" height=\"54.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg><svg x=\"0\" y=\"220.0\" width=\"219.0\" height=\"114.0\" viewBox=\"0 0 219 114\"><text x=\"22.4\" y=\"74.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">5</text><line x1=\"52.8\" y1=\"56.0\" x2=\"86.8\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"69.8\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"69.8\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">6</text><text x=\"124.8\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"152.8\" y1=\"56.0\" x2=\"210.8\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"156.8\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"181.8\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">6</text></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we convert 5 1/6.",
+    "ell": "Read the question aloud. Point to “denominator” (the bottom number) and “change”.",
+    "tier2": "Times table square allowed. Read the yes or no question aloud."
+   }
+  }
+ ]
+}

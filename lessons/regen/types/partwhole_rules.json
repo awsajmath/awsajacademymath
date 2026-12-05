@@ -1,0 +1,9 @@
+{"note": "Complete the part-whole model (type addsub_pwmodel in strands/addsub.js; the boxes are in the part circles). answer: a regex the lesson's own answer must match. params.k: the lesson's kind (teen1, tens, flex), the tier field Regen.tierFor keeps (kindParam).",
+ "rules": [
+  {"type": "addsub_pwmodel", "match": "^\\s*\\|? ?Complete the part-whole model\\. \\| \\d+ is 10 and \\.?\\s*$", "grades": "K",
+   "number": "(\\d+) is 10 and", "params": {"k": "teen1"}},
+  {"type": "addsub_pwmodel", "match": "^\\s*\\|? ?Complete the part-whole model\\. \\| (\\d+) = \\d+0 \\+ ?\\.?\\s*$", "grades": "G1 G2",
+   "number": "\\| (\\d+) = \\d+0 \\+", "params": {"k": "flex"}},
+  {"type": "addsub_pwmodel", "match": "^\\s*\\|? ?Complete the part-whole model\\. \\|\\s*$", "answer": "^\\s*[1-9]0 (?:·|and) [1-9]\\s*$", "grades": "G1 G2",
+   "params": {"k": "tens"}}
+ ]}

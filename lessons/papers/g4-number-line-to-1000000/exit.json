@@ -1,0 +1,74 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Number line to 1,000,000",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Number_line_to_1000000-exit-1",
+   "n": 1,
+   "prompt": "Find the value of each interval.",
+   "kind": "number",
+   "answer_line": "Each interval is worth ___ .",
+   "read_aloud": "Say: \"Find the value of each interval.\" Point to the picture.",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Number line to 1,000,000",
+    "url": "lessons/g4-number-line-to-1000000/",
+    "problem": "Exit 1"
+   },
+   "answer": "20,000",
+   "answer_full": "20,000",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 165\" width=\"700\" height=\"165\"><line x1=\"30.6\" y1=\"86\" x2=\"669.4\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"20.6,86 34.6,78 34.6,94\" fill=\"#222\"/><polygon points=\"679.4,86 665.4,78 665.4,94\" fill=\"#222\"/><line x1=\"60.6\" y1=\"70\" x2=\"60.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"60.6\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"205.3\" y1=\"70\" x2=\"205.3\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"350.0\" y1=\"70\" x2=\"350.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"494.7\" y1=\"70\" x2=\"494.7\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"639.4\" y1=\"70\" x2=\"639.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"639.4\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">80,000</text></svg>",
+   "work": "<p class=\"frame\">Each interval is worth <span class=\"box\" data-aw=\"8\"></span>.</p>",
+   "boxes": 5,
+   "teacher": {
+    "introduce": "In this problem we find one interval.",
+    "say": "“Read it yourself. Count the spaces.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: count the spaces, not the marks. Use a 0 to 100 line in 10s: 10 spaces, 11 marks."
+   }
+  },
+  {
+   "id": "G4_Number_line_to_1000000-exit-2",
+   "n": 2,
+   "prompt": "Write the number at the arrow.",
+   "kind": "number",
+   "answer_line": "The arrow points to ___ .",
+   "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture.",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Number line to 1,000,000",
+    "url": "lessons/g4-number-line-to-1000000/",
+    "problem": "Exit 2"
+   },
+   "answer": "53,000",
+   "answer_full": "53,000",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 165\" width=\"700\" height=\"165\"><line x1=\"30.6\" y1=\"86\" x2=\"669.4\" y2=\"86\" stroke=\"#222\" stroke-width=\"3.2\"/><polygon points=\"20.6,86 34.6,78 34.6,94\" fill=\"#222\"/><polygon points=\"679.4,86 665.4,78 665.4,94\" fill=\"#222\"/><line x1=\"60.6\" y1=\"70\" x2=\"60.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"60.6\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">50,000</text><line x1=\"118.5\" y1=\"70\" x2=\"118.5\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"176.4\" y1=\"70\" x2=\"176.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"234.2\" y1=\"70\" x2=\"234.2\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"292.1\" y1=\"70\" x2=\"292.1\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"350.0\" y1=\"70\" x2=\"350.0\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"407.9\" y1=\"70\" x2=\"407.9\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"465.8\" y1=\"70\" x2=\"465.8\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"523.6\" y1=\"70\" x2=\"523.6\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"581.5\" y1=\"70\" x2=\"581.5\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"639.4\" y1=\"70\" x2=\"639.4\" y2=\"102\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"639.4\" y=\"139.0\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">60,000</text><line x1=\"234.2\" y1=\"30\" x2=\"234.2\" y2=\"62\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"234.2,68 225.2,54 243.2,54\" fill=\"#d62828\"/></svg>",
+   "work": "<p class=\"frame\">The arrow points to <span class=\"box\" data-aw=\"8\"></span>.</p>",
+   "boxes": 5,
+   "teacher": {
+    "introduce": "In this problem we read an arrow.",
+    "say": "“Read it yourself. Find one interval first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: divide by 10. 100,000 ÷ 10 = 10,000: each digit moves 1 place right in a place value chart."
+   }
+  }
+ ]
+}

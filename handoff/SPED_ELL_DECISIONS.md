@@ -356,3 +356,12 @@ New (5 Dec):
 - **Decimal circles:** only in answer boxes whose answer has a decimal point.
 - **Strand assessments:** split: rebuild Multiplication and Division without the moved units, and make a new Operations and Algebra strand assessment (after Tim reviews the ops-algebra items).
 - **Station timer button:** always in the player's top bar.
+
+## Answers (Tim, 5 Dec, night)
+- **Practice True or False cards:** statements that are not plain sums (comparisons, place-value words, fraction of an amount) also become 3-sentence cards, one kind of statement per card; a card follows the lesson's single operation.
+- **Slide picture rule (replaces "40% of the card"):** the picture fills the slide's height beside the words (square and tall pictures) or its full width under them (wide pictures).
+- **PK4 to G2 Concrete/visual card:** show only its Concrete and Visual lines by default so it fits without scrolling; the full card is one tap away.
+- **Steps:** every step changes the picture, including "Write 4." (the box fills) and "Line them up." (matching lines).
+- **Assessment shift charts:** re-flow those pages so the hop charts keep their old full size (drawing only, items unchanged).
+- **G1 chart homework still over one page (tally charts, block diagrams, pictograms):** 1 Before card.
+- **G4 guide:** write lesson-specific SAY / ASK / LOOK lines for the 35 slides left with neutral lines after the G4 re-render.

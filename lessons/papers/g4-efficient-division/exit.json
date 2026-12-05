@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Efficient division",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Efficient_division-exit-1",
+   "n": 1,
+   "prompt": "Work out 396 ÷ 6. Split 6 into 2 × 3: divide by 2, then by 3.",
+   "kind": "text",
+   "answer_line": "396 ÷ 6 = ___",
+   "read_aloud": "Say: \"Work out 396 ÷ 6. Split 6 into 2 × 3: divide by 2, then by 3.\" Point to the picture.",
+   "ccss": "4.NBT.B.6",
+   "source_lesson": {
+    "title": "Efficient division",
+    "url": "lessons/g4-efficient-division/",
+    "problem": "Exit 1"
+   },
+   "answer": "396 ÷ 2 = 198, 198 ÷ 3 = 66. 396 ÷ 6 = 66",
+   "answer_full": "396 ÷ 2 = 198, 198 ÷ 3 = 66. 396 ÷ 6 = 66",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 492 110\" width=\"492\" height=\"110\"><rect x=\"4\" y=\"40\" width=\"96\" height=\"64\" rx=\"10\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"52.0\" y=\"82.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">396</text><line x1=\"108\" y1=\"72.0\" x2=\"178\" y2=\"72.0\" stroke=\"#E08A1E\" stroke-width=\"3.5\"/><polygon points=\"174,64.0 188,72.0 174,80.0\" fill=\"#E08A1E\"/><text x=\"148.0\" y=\"30.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">÷ 2</text><rect x=\"196\" y=\"40\" width=\"96\" height=\"64\" rx=\"10\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"72.0\" x2=\"370\" y2=\"72.0\" stroke=\"#E08A1E\" stroke-width=\"3.5\"/><polygon points=\"366,64.0 380,72.0 366,80.0\" fill=\"#E08A1E\"/><text x=\"340.0\" y=\"30.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">÷ 3</text><rect x=\"388\" y=\"40\" width=\"96\" height=\"64\" rx=\"10\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/></svg>",
+   "work": "<p class=\"frame\">396 ÷ 6 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we divide 396 by 6 in 2 steps.",
+    "ell": "Read the prompt aloud. Frame: “396 divided by 2 is ___.”",
+    "tier2": "Allow short division for each step."
+   }
+  },
+  {
+   "id": "G4_Efficient_division-exit-2",
+   "n": 2,
+   "prompt": "12 ÷ 4 = 3. Use this fact to work out 1,200 ÷ 4.",
+   "kind": "number",
+   "answer_line": "1,200 ÷ 4 = ___",
+   "read_aloud": "Say: \"12 ÷ 4 = 3. Use this fact to work out 1,200 ÷ 4.\"",
+   "ccss": "4.NBT.B.6",
+   "source_lesson": {
+    "title": "Efficient division",
+    "url": "lessons/g4-efficient-division/",
+    "problem": "Exit 2"
+   },
+   "answer": "300 (12 hundreds ÷ 4 = 3 hundreds)",
+   "answer_full": "300 (12 hundreds ÷ 4 = 3 hundreds)",
+   "work": "<p class=\"big\">1,200 ÷ 4 = <span class=\"box\"></span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we use 12 ÷ 4 = 3.",
+    "ell": "Frame: “12 hundreds divided by 4 is ___ hundreds.”",
+    "tier2": "Allow a place value chart."
+   }
+  }
+ ]
+}

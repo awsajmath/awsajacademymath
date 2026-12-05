@@ -156,10 +156,24 @@ def table(head, rows, cw=None, rh=48, fs=24, hfill="#fdeebd", lfill="#e6f0fa"):
 
 
 # ---------------------------------------------------------------- 4-quadrant coordinate grid with a mirror line
+def _grey(c):
+    """a red or blue (or light blue / pink) shape colour -> grey; any other colour stays (Tim, 5 Dec evening)."""
+    import re
+    m = re.fullmatch(r"#([0-9a-fA-F]{2})([0-9a-fA-F]{2})([0-9a-fA-F]{2})", c or "")
+    if not m:
+        return "#b0b0b0" if c in ("red", "blue") else c
+    r, g, b_ = (int(x, 16) for x in m.groups())
+    bluish = b_ > max(r, g) + 25
+    reddish = r > max(g, b_) + 60 and g < 160
+    return "#b0b0b0" if bluish or reddish else c
+
+
 def qgrid(n=6, cell=34, shapes=(), mirror=None, pts=(), fs=18, ghost=(), labels_every=1, xn=None, yn=None):
     """a coordinate grid from -n to n on both axes (or -xn..xn, -yn..yn). shapes = [(pts, color)] polygons
-    (pts in grid units). mirror = "x" (the x-axis), "y" (the y-axis) or None: drawn thick red.
-    pts = [(x, y, "A")] labeled points. ghost = [(pts)] dashed outlines (to draw over)."""
+    (pts in grid units). mirror = "x" (the x-axis), "y" (the y-axis) or None: drawn green dashed.
+    pts = [(x, y, "A")] labeled points. ghost = [(pts)] dashed outlines (to draw over).
+    Tim, 5 Dec evening: the slides draw the axes blue (x) and red (y), so the marks are neutral: points and letters
+    dark, a red or blue shape colour drawn grey, mirror lines green dashed."""
     xn = xn or n
     yn = yn or n
     pad = 30
@@ -181,18 +195,19 @@ def qgrid(n=6, cell=34, shapes=(), mirror=None, pts=(), fs=18, ghost=(), labels_
     b += T(X(0) - 6, Y(0) + fs + 2, "0", fs, "400", INK, "end")
     b += T(X(xn) + 18, Y(0) + 6, "x", fs + 2, "700") + T(X(0), Y(yn) - 12, "y", fs + 2, "700")
     if mirror == "x":
-        b += f'<line x1="{X(-xn) - 8}" y1="{Y(0)}" x2="{X(xn) + 8}" y2="{Y(0)}" stroke="{RED}" stroke-width="5"/>'
+        b += f'<line x1="{X(-xn) - 8}" y1="{Y(0)}" x2="{X(xn) + 8}" y2="{Y(0)}" stroke="{GRN}" stroke-width="5" stroke-dasharray="14 9"/>'
     elif mirror == "y":
-        b += f'<line x1="{X(0)}" y1="{Y(yn) - 8}" x2="{X(0)}" y2="{Y(-yn) + 8}" stroke="{RED}" stroke-width="5"/>'
+        b += f'<line x1="{X(0)}" y1="{Y(yn) - 8}" x2="{X(0)}" y2="{Y(-yn) + 8}" stroke="{GRN}" stroke-width="5" stroke-dasharray="14 9"/>'
     for g in ghost:
         pp = " ".join(f"{X(x):.1f},{Y(y):.1f}" for x, y in g)
         b += f'<polygon points="{pp}" fill="none" stroke="{GRN}" stroke-width="3" stroke-dasharray="8 6"/>'
     for P, col in shapes:
+        col = _grey(col)
         pp = " ".join(f"{X(x):.1f},{Y(y):.1f}" for x, y in P)
         b += f'<polygon points="{pp}" fill="{col}" fill-opacity="0.75" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>'
     for x, y, t in pts:
         b += f'<circle cx="{X(x)}" cy="{Y(y)}" r="6" fill="{INK}"/>'
-        b += T(X(x) + 9, Y(y) - 8, t, fs + 4, "700", RED, "start")
+        b += T(X(x) + 9, Y(y) - 8, t, fs + 4, "700", INK, "start")
     out = svg._svg(X(xn) + pad, Y(-yn) + pad, b)
     return W(out)
 

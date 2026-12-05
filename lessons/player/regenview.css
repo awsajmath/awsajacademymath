@@ -50,6 +50,17 @@
 .rg-circ .rg-ci.key svg.rg-loop path{stroke:var(--red)}
 .rg-circ .rg-ci.key{color:var(--red)}
 .rg-ans.rg-circrow{justify-content:center;margin-top:auto}
+/* True or False for each one: a line per sentence, its own True and False to circle */
+.rg-frame.rg-tf{display:grid;grid-template-columns:auto auto auto auto;align-items:center;justify-content:center;gap:.35em .9em;white-space:nowrap;font-size:calc(22px * var(--fs, 1));font-family:Andika;line-height:1.15}
+.rg-tf .rg-tfn{font-size:.6em;color:#6b7a90;font-weight:700}
+.rg-tf .rg-tfs{font-weight:700;margin-right:.4em}
+.rg-tf .rg-ci{position:relative;display:inline-flex;align-items:center;justify-content:center;padding:.15em .35em;user-select:none;-webkit-tap-highlight-color:transparent}
+.rg-tf.rg-tftap .rg-ci{cursor:pointer}
+.rg-tf .rg-ci svg.rg-loop{position:absolute;left:-.1em;top:-.08em;width:calc(100% + .2em);height:calc(100% + .16em);overflow:visible;pointer-events:none;display:none}
+.rg-tf .rg-ci.on svg.rg-loop,.rg-tf .rg-ci.key svg.rg-loop{display:block}
+.rg-tf .rg-ci.on svg.rg-loop path{stroke:var(--navy)}
+.rg-tf .rg-ci.key svg.rg-loop path{stroke:var(--red)}
+.rg-tf .rg-ci.key{color:var(--red)}
 /* strands (demo_strands.html): its own box comma, text that keeps its spaces, stacked fractions, fact families */
 .rgs-in{display:contents}
 .rgs-in .rg-tx{white-space:pre}.rgs-in .rg-frame.rg-words .rg-tx{white-space:normal}

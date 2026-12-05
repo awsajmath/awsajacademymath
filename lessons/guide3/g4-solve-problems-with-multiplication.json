@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is 41 × 99?",
    "look_for": {
-    "right": "1: 4,059 · 2: b) 3,168 · 3: 20,979 · 4: False. 4,500 − 45 = 4,455.",
+    "right": "4,059",
     "mistake": "Takes away 1: writes 4,099."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 41 × 99?",
    "look_for": {
-    "right": "1: 4,059 · 2: b) 3,168 · 3: 20,979 · 4: False. 4,500 − 45 = 4,455.",
+    "right": "20,979",
     "mistake": "Takes away 1: writes 4,099."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 41 × 99?",
+   "look_for": {
+    "right": "False. 4,500 − 45 = 4,455.",
+    "mistake": "Takes away 1: writes 4,099."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 41 × 99?",
+   "look_for": {
+    "right": "1: 4,100 and 4,100 − 41 = 4,059 · 2: 21,000 − 21 = 20,979 · 3: False. × 99 is × 100, then take away 1 lot of 45: 4,500 − 45 = 4,455.",
+    "mistake": "Takes away 1: writes 4,099."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 51 × 99?",
    "look_for": {
@@ -146,7 +164,34 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "121 × 3 = 363, 363 × 4 = 1,452",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "12 × 85 = 1,020. 8 × 40 = 320. 1,020 + 320 = QR 1,340.",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 41 × 99?",
+   "look_for": {
+    "right": "b) 3,168",
+    "mistake": "Takes away 1: writes 4,099."
+   }
+  },
+  {
+   "n": 22,
    "say": "5 days of 134 dinners means ×.",
    "ask": "How many dinners in 5 days?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "2 × 4 = 8, so we multiply by 2, then by 4.",
    "ask": "What is 235 × 8?",
    "look_for": {
@@ -164,7 +209,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 24,
    "say": "26 × 16 is one more lot of 26.",
    "ask": "What is 26 × 16?",
    "look_for": {
@@ -173,7 +218,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 25,
    "say": "Work out both, then subtract.",
    "ask": "Which goes further, and how much further?",
    "look_for": {

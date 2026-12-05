@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Translation",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Translation-exit-1",
+   "n": 1,
+   "prompt": "Translate the shape 5 squares right and 3 squares down.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Translate the shape 5 squares right and 3 squares down.\" Point to the picture.",
+   "ccss": "4.G.A.1, 5.G.A.1",
+   "source_lesson": {
+    "title": "Translation",
+    "url": "lessons/g4-translation/",
+    "problem": "Exit 1"
+   },
+   "answer": "each vertex 5 right and 3 down",
+   "answer_full": "each vertex 5 right and 3 down",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 388 308\" width=\"388\" height=\"308\"><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"54\" y1=\"14\" x2=\"54\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"94\" y1=\"14\" x2=\"94\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"134\" y1=\"14\" x2=\"134\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"174\" y1=\"14\" x2=\"174\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"214\" y1=\"14\" x2=\"214\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"254\" y1=\"14\" x2=\"254\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"294\" y1=\"14\" x2=\"294\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"334\" y1=\"14\" x2=\"334\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"374\" y1=\"14\" x2=\"374\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"14\" x2=\"374\" y2=\"14\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"54\" x2=\"374\" y2=\"54\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"94\" x2=\"374\" y2=\"94\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"134\" x2=\"374\" y2=\"134\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"174\" x2=\"374\" y2=\"174\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"214\" x2=\"374\" y2=\"214\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"254\" x2=\"374\" y2=\"254\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"294\" x2=\"374\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><polygon points=\"54,54 94,54 94,94 134,94 134,134 54,134\" fill=\"#8fc3ef\" fill-opacity=\"0.75\" stroke=\"#222\" stroke-width=\"3.4\" stroke-linejoin=\"round\" data-cell=\"0\"/><text x=\"94.0\" y=\"103.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we translate a shape.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Translation-exit-2",
+   "n": 2,
+   "prompt": "Describe the translation from A to B.",
+   "kind": "text",
+   "answer_line": "___ squares left right\n___ squares up down",
+   "read_aloud": "Say: \"Describe the translation from A to B.\" Point to the picture.",
+   "ccss": "4.G.A.1, 5.G.A.1",
+   "source_lesson": {
+    "title": "Translation",
+    "url": "lessons/g4-translation/",
+    "problem": "Exit 2"
+   },
+   "answer": "3 right; 4 down",
+   "answer_full": "3 right; 4 down",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 468 308\" width=\"468\" height=\"308\"><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"54\" y1=\"14\" x2=\"54\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"94\" y1=\"14\" x2=\"94\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"134\" y1=\"14\" x2=\"134\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"174\" y1=\"14\" x2=\"174\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"214\" y1=\"14\" x2=\"214\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"254\" y1=\"14\" x2=\"254\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"294\" y1=\"14\" x2=\"294\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"334\" y1=\"14\" x2=\"334\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"374\" y1=\"14\" x2=\"374\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"414\" y1=\"14\" x2=\"414\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"454\" y1=\"14\" x2=\"454\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"14\" x2=\"454\" y2=\"14\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"54\" x2=\"454\" y2=\"54\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"94\" x2=\"454\" y2=\"94\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"134\" x2=\"454\" y2=\"134\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"174\" x2=\"454\" y2=\"174\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"214\" x2=\"454\" y2=\"214\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"254\" x2=\"454\" y2=\"254\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"294\" x2=\"454\" y2=\"294\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><polygon points=\"54,14 134,94 54,94\" fill=\"#93d18a\" fill-opacity=\"0.75\" stroke=\"#222\" stroke-width=\"3.4\" stroke-linejoin=\"round\" data-cell=\"0\"/><text x=\"80.7\" y=\"76.7\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><polygon points=\"174,174 254,254 174,254\" fill=\"#f6b26b\" fill-opacity=\"0.75\" stroke=\"#222\" stroke-width=\"3.4\" stroke-linejoin=\"round\" data-cell=\"0\"/><text x=\"200.7\" y=\"236.7\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> squares <span class=\"pick\">left</span> <span class=\"pick\">right</span></p><p class=\"frame\"><span class=\"box\"></span> squares <span class=\"pick\">up</span> <span class=\"pick\">down</span></p>",
+   "teacher": {
+    "introduce": "In this problem we describe a translation.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

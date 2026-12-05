@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Equivalent fractions and decimals (hundredths)",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Equivalent_fractions_and_decimals_hundredths-exit-1",
+   "n": 1,
+   "prompt": "Write 3/100 as a decimal. Write 0.06 as a fraction.",
+   "kind": "text",
+   "answer_line": "3/100 = ___\n0.06 = ___ / ___",
+   "read_aloud": "Say: \"Write 3/100 as a decimal. Write 0.06 as a fraction.\"",
+   "ccss": "4.NF.C.6",
+   "source_lesson": {
+    "title": "Equivalent fractions and decimals (hundredths)",
+    "url": "lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.03 and 6/100",
+   "answer_full": "0.03 and 6/100",
+   "work": "<p class=\"big\">3/100 = <span class=\"box\"></span></p><p class=\"big\">0.06 = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
+   "teacher": {
+    "introduce": "In this problem we convert both ways.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No grid. No prompting."
+   }
+  },
+  {
+   "id": "G4_Equivalent_fractions_and_decimals_hundredths-exit-2",
+   "n": 2,
+   "prompt": "Write 2 55/100 as a decimal.",
+   "kind": "text",
+   "answer_line": "2 55/100 = ___",
+   "read_aloud": "Say: \"Write 2 55/100 as a decimal.\"",
+   "ccss": "4.NF.C.6",
+   "source_lesson": {
+    "title": "Equivalent fractions and decimals (hundredths)",
+    "url": "lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+    "problem": "Exit 2"
+   },
+   "answer": "2.55",
+   "answer_full": "2.55",
+   "work": "<p class=\"big\">2 55/100 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write a mixed number as a decimal.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

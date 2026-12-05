@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5 · 2: 12 · 3: 97",
+    "right": "5",
     "mistake": "Writes 1 for 2 and −3: subtracts 3 − 2."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5 · 2: 12 · 3: 97",
+    "right": "12",
     "mistake": "Writes 1 for 2 and −3: subtracts 3 − 2."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "97",
+    "mistake": "Writes 1 for 2 and −3: subtracts 3 − 2."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 5 · 2: 12 · 3: 97",
+    "mistake": "Writes 1 for 2 and −3: subtracts 3 − 2."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the difference between 5 and −4?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Both numbers are below 0, so do not jump to 0.",
    "ask": "What is the difference between −11 and −7?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Jump to 0 first.",
    "ask": "What is the difference between −2 and 5?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Each number is 3 away from 0.",
    "ask": "What is the difference between 3 and −3?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "3 floors up to 0, then 18 more.",
    "ask": "How many floors up is it?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Check every pair with jumps to 0.",
    "ask": "Which pair has a difference of 10?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Jump to 0, then add the 2 jumps.",
    "ask": "What is the difference between 54 and −47?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Both numbers are below 0, so count the jumps between them.",
    "ask": "What is the difference between −11 and −7?",
    "look_for": {

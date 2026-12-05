@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Perimeter of rectilinear shapes",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Perimeter_of_rectilinear_shapes-exit-1",
+   "n": 1,
+   "prompt": "Find the perimeter.",
+   "kind": "number",
+   "answer_line": "Perimeter = ___ cm",
+   "read_aloud": "Say: \"Find the perimeter.\" Point to the picture.",
+   "ccss": "3.MD.D.8",
+   "source_lesson": {
+    "title": "Perimeter of rectilinear shapes",
+    "url": "lessons/g4-perimeter-of-rectilinear-shapes/",
+    "problem": "Exit 1"
+   },
+   "answer": "30 cm",
+   "answer_full": "30 cm",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 398\" width=\"480\" height=\"398\"><polygon points=\"114.2,55.2 258.2,55.2 258.2,235.2 366.2,235.2 366.2,343.2 114.2,343.2\" fill=\"#fdf0c8\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M114.2,67.8 L126.8,67.8 L126.8,55.2\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M245.6,55.2 L245.6,67.8 L258.2,67.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M353.6,235.2 L353.6,247.8 L366.2,247.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M366.2,330.6 L353.6,330.6 L353.6,343.2\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M126.8,343.2 L126.8,330.6 L114.2,330.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"186.2\" y=\"42.7\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text><text x=\"312.2\" y=\"222.7\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3 cm</text><text x=\"240.2\" y=\"378.7\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7 cm</text><text x=\"319.4\" y=\"156.7\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5 cm</text><text x=\"427.4\" y=\"300.7\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3 cm</text><text x=\"53.1\" y=\"210.7\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8 cm</text></svg>",
+   "work": "<p class=\"frame\">Perimeter = <span class=\"box\"></span> cm</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find a perimeter.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Perimeter_of_rectilinear_shapes-exit-2",
+   "n": 2,
+   "prompt": "Find a.",
+   "kind": "text",
+   "answer_line": "a = ___ cm",
+   "read_aloud": "Say: \"Find a.\" Point to the picture.",
+   "ccss": "3.MD.D.8",
+   "source_lesson": {
+    "title": "Perimeter of rectilinear shapes",
+    "url": "lessons/g4-perimeter-of-rectilinear-shapes/",
+    "problem": "Exit 2"
+   },
+   "answer": "a = 10 − 3 = 7 cm",
+   "answer_full": "a = 10 − 3 = 7 cm",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 588 362\" width=\"588\" height=\"362\"><polygon points=\"114.2,55.2 474.2,55.2 474.2,199.2 222.2,199.2 222.2,307.2 114.2,307.2\" fill=\"#fdf0c8\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M114.2,67.8 L126.8,67.8 L126.8,55.2\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M461.6,55.2 L461.6,67.8 L474.2,67.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M474.2,186.6 L461.6,186.6 L461.6,199.2\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M222.2,294.6 L209.6,294.6 L209.6,307.2\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M126.8,307.2 L126.8,294.6 L114.2,294.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"294.2\" y=\"42.7\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10 cm</text><text x=\"348.2\" y=\"234.7\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">a</text><text x=\"168.2\" y=\"342.7\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3 cm</text><text x=\"535.4\" y=\"138.7\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text><text x=\"283.4\" y=\"264.7\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3 cm</text><text x=\"53.1\" y=\"192.7\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7 cm</text></svg>",
+   "work": "<p class=\"frame\">a = <span class=\"box\"></span> cm</p>",
+   "teacher": {
+    "introduce": "In this problem we find a.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

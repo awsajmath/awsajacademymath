@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Regular and irregular polygons",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Regular_and_irregular_polygons-exit-1",
+   "n": 1,
+   "prompt": "Complete the 2 rules for a regular polygon.",
+   "kind": "text",
+   "answer_line": "All the sides are ___ .\nAll the angles are ___ .",
+   "read_aloud": "Say: \"Complete the 2 rules for a regular polygon.\"",
+   "ccss": "4.G.A.2, 5.G.B.3",
+   "source_lesson": {
+    "title": "Regular and irregular polygons",
+    "url": "lessons/g4-regular-and-irregular-polygons/",
+    "problem": "Exit 1"
+   },
+   "answer": "equal; equal",
+   "answer_full": "equal; equal",
+   "work": "<p class=\"frame\">All the sides are <span class=\"box\"></span>.</p><p class=\"frame\">All the angles are <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we state the rule.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G4_Regular_and_irregular_polygons-exit-2",
+   "n": 2,
+   "prompt": "A shape has 5 equal sides. The angles are not all equal. Circle.",
+   "kind": "text",
+   "answer_line": "regular irregular",
+   "read_aloud": "Say: \"A shape has 5 equal sides. The angles are not all equal. Circle.\"",
+   "ccss": "4.G.A.2, 5.G.B.3",
+   "source_lesson": {
+    "title": "Regular and irregular polygons",
+    "url": "lessons/g4-regular-and-irregular-polygons/",
+    "problem": "Exit 2"
+   },
+   "answer": "irregular",
+   "answer_full": "irregular",
+   "work": "<p class=\"frame\"><span class=\"pick\">regular</span> <span class=\"pick\">irregular</span></p>",
+   "teacher": {
+    "introduce": "In this problem we apply the rule.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

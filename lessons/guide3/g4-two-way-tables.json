@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "How many Grade 4 children like bananas?",
    "look_for": {
-    "right": "1: 29 · 2: 38 · 3: 9 · 4: 24 · 5: Girls total 20; girls chess 12; boys chess 7; boys puzzles 13; puzzles total 21",
+    "right": "29",
     "mistake": "Reads 18: uses the Grade 3 row."
    }
   },
@@ -132,21 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How many Grade 4 children like bananas?",
    "look_for": {
-    "right": "1: 29 · 2: 38 · 3: 9 · 4: 24 · 5: Girls total 20; girls chess 12; boys chess 7; boys puzzles 13; puzzles total 21",
+    "right": "38",
     "mistake": "Reads 18: uses the Grade 3 row."
    }
   },
   {
    "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "How many boys go by bus?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many Grade 4 children like bananas?",
    "look_for": {
-    "right": "18 boys",
-    "mistake": "Reads 13: uses the Girls row."
+    "right": "9",
+    "mistake": "Reads 18: uses the Grade 3 row."
    }
   },
   {
    "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many Grade 4 children like bananas?",
+   "look_for": {
+    "right": "24",
+    "mistake": "Reads 18: uses the Grade 3 row."
+   }
+  },
+  {
+   "n": 18,
    "say": "a is a part; b is the Cat column total.",
    "ask": "What are a and b?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "How many more means subtract.",
    "ask": "How many more Grade 4 children like bananas than apples?",
    "look_for": {
@@ -164,21 +173,39 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
+   "say": "How many more means subtract.",
+   "ask": "How many more Grade 4 children like bananas than apples?",
+   "look_for": {
+    "right": "Girls total 20; girls chess 12; boys chess 7; boys puzzles 13; puzzles total 21",
+    "mistake": "Circles c) 29: does not subtract."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many Grade 4 children like bananas?",
+   "look_for": {
+    "right": "1: 29 · 2: 38 · 3: 9 · 4: 24 · 5: 16; 27 · 6: b) 13 · 7: Girls total 20; girls chess 12; boys chess 7; boys puzzles 13; puzzles total 21",
+    "mistake": "Reads 18: uses the Grade 3 row."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many boys go by bus?",
+   "look_for": {
+    "right": "1: 18 · 2: 13; 20",
+    "mistake": "Reads 13: uses the Girls row."
+   }
+  },
+  {
+   "n": 23,
    "say": "Each child is counted once in the grand total.",
    "ask": "Why is Mo wrong?",
    "look_for": {
     "right": "36; 2",
     "mistake": "Writes 72: adds the totals twice."
-   }
-  },
-  {
-   "n": 20,
-   "say": "a is a part; b is the Swimming total.",
-   "ask": "What are a and b?",
-   "look_for": {
-    "right": "13; 20",
-    "mistake": "Writes a = 31: adds instead of subtracting."
    }
   }
  ]

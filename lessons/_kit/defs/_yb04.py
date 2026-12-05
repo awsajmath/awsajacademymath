@@ -233,7 +233,11 @@ def pv_rows(h, t, o, times, r=15, cw=None, gap=6):
 
 def pv_digits(rows, cols=("H", "T", "O"), cw=110, rh=70, fs=42, arrows=False, blank_rows=(), labels=None):
     """a place value chart with rows of digits (each row a dict col -> digit or None for a write-in square).
-    arrows=True draws an arrow from every digit in row 0 to one place right in row 1 (dividing by 10)."""
+    arrows=True: ÷ 10 shown with the hops (Tim, 4 Dec; DESIGN_RULES 4, variant 1b): the chart is drawn by
+    defs/_yb21.pvd(shift=(1, "right")), the leading digit hopping one place right. Never straight arrows."""
+    if arrows and len(rows) >= 2:
+        from defs._yb21 import pvd
+        return pvd(list(cols), rows, cw=cw, rh=rh, fs=fs, shift=(1, "right"), labels={1: "÷ 10"})
     hh = 36
     lw = 130 if labels else 0
     W = lw + len(cols) * cw + 4
@@ -256,15 +260,6 @@ def pv_digits(rows, cols=("H", "T", "O"), cw=110, rh=70, fs=42, arrows=False, bl
                 b += f'<rect data-cell="1" x="{x + cw / 2 - rh * .38}" y="{y + rh * .12}" width="{rh * .76}" height="{rh * .76}" rx="5" fill="#fff" stroke="{INK}" stroke-width="2"/>'
             elif v != "":
                 b += T(x + cw / 2, y + rh / 2 + fs * .36, v, fs)
-    if arrows and len(rows) >= 2:
-        y0, y1 = ys[0] + rh - 6, ys[1] + 4
-        for i, k in enumerate(cols[:-1]):
-            if rows[0].get(k, "") in ("", None):
-                continue
-            x0 = lw + 2 + i * cw + cw / 2
-            x1 = x0 + cw
-            b += (f'<line x1="{x0}" y1="{y0}" x2="{x1 - 6}" y2="{y1 - 8}" stroke="{ORANGE}" stroke-width="3.5"/>'
-                  f'<polygon points="{x1},{y1} {x1 - 14},{y1 - 12} {x1 - 2},{y1 - 18}" fill="{ORANGE}"/>')
     return svg._svg(W, H, b)
 
 

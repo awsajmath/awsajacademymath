@@ -111,33 +111,6 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
-   "look_for": {
-    "right": "1: A and C · 2: B · 3: 45° acute, 120° obtuse, 300° reflex · 4: 3 labeled angles, for example 45° acute, 90° right and 135° obtuse · 5: 1. a triangle with 45°, 45° and 90°; 2. a hexagon",
-    "mistake": "Circles obtuse for 300°: thinks every big angle is obtuse, not reflex."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
-   "look_for": {
-    "right": "1: A and C · 2: B · 3: 45° acute, 120° obtuse, 300° reflex · 4: 3 labeled angles, for example 45° acute, 90° right and 135° obtuse · 5: 1. a triangle with 45°, 45° and 90°; 2. a hexagon",
-    "mistake": "Circles obtuse for 300°: thinks every big angle is obtuse, not reflex."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "Which shapes have an obtuse angle?",
-   "look_for": {
-    "right": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
-    "mistake": "Misses the obtuse angle in a triangle, or picks a rectangle."
-   }
-  },
-  {
-   "n": 16,
    "say": "Look inside the shape at each corner.",
    "ask": "What is the name of each angle?",
    "look_for": {
@@ -146,7 +119,70 @@
    }
   },
   {
+   "n": 14,
+   "say": "Look inside the shape at each corner.",
+   "ask": "What is the name of each angle?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Names the angle outside the shape."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "45° acute, 120° obtuse, 300° reflex",
+    "mistake": "Circles obtuse for 300°: thinks every big angle is obtuse, not reflex."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "3 labeled angles, for example 45° acute, 90° right and 135° obtuse",
+    "mistake": "Circles obtuse for 300°: thinks every big angle is obtuse, not reflex."
+   }
+  },
+  {
    "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1. a triangle with 45°, 45° and 90°; 2. a hexagon",
+    "mistake": "Circles obtuse for 300°: thinks every big angle is obtuse, not reflex."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: A and C · 2: B · 3: 45° acute, 120° obtuse, 300° reflex · 4: 3 angles, for example 45° (acute), 90° (right) and 135° (obtuse), each labeled. · 5: 1. For example a triangle with angles 45°, 45° and 90°. 2. For example a hexagon (all its angles are",
+    "mistake": "Circles obtuse for 300°: thinks every big angle is obtuse, not reflex."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which shapes have an obtuse angle?",
+   "look_for": {
+    "right": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
+    "mistake": "Misses the obtuse angle in a triangle, or picks a rectangle."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Look inside the shape at each corner.",
+   "ask": "What is the name of each angle?",
+   "look_for": {
+    "right": "A right, B obtuse, C acute, D right",
+    "mistake": "Names the angle outside the shape."
+   }
+  },
+  {
+   "n": 21,
    "say": "Check each size against 90° and 180°.",
    "ask": "Which angle is obtuse?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Start at 90° and think about bigger or smaller.",
    "ask": "Is Rosie's angle acute or obtuse?",
    "look_for": {

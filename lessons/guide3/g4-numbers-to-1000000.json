@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 215,403 · 2: 132,051 · 3: 241,320",
+    "right": "215,403",
     "mistake": "Leaves out a 0 placeholder."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 215,403 · 2: 132,051 · 3: 241,320",
+    "right": "132,051",
     "mistake": "Leaves out a 0 placeholder."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "241,320",
+    "mistake": "Leaves out a 0 placeholder."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 215,403 · 2: 132,051 · 3: 241,320",
+    "mistake": "Leaves out a 0 placeholder."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the value of the 4 in 245,812?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Find the place first.",
    "ask": "What is the value of the 4 in 124,306?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "6 boxes, 6 digits.",
    "ask": "What goes in each box?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "There may be more than 1.",
    "ask": "Which numbers have a 5 in the hundred thousands?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Look at the biggest place.",
    "ask": "Which sign goes between 99,999 and 100,000?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Only 1 place changes.",
    "ask": "What is the number now?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Compare values, not digits.",
    "ask": "Is the 8 worth more than the 7?",
    "look_for": {
@@ -200,11 +218,11 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Use a place word.",
    "ask": "Why is every 6-digit number greater than 99,999?",
    "look_for": {
-    "right": "hundred thousand. 100,000 is 1 more than 99,999, so a number with hundred thousands is greater.",
+    "right": "100,000. It is 1 more than 99,999, so every 6-digit number is greater than 99,999.",
     "mistake": "Says more digits is bigger, with no place word."
    }
   }

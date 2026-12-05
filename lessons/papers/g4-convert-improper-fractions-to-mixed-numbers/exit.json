@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Convert improper fractions to mixed numbers",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Convert_improper_fractions_to_mixed_numbers-exit-1",
+   "n": 1,
+   "prompt": "Convert 8/5 to a mixed number.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Convert 8/5 to a mixed number.\" Point to the picture.",
+   "ccss": "4.NF.B.3",
+   "source_lesson": {
+    "title": "Convert improper fractions to mixed numbers",
+    "url": "lessons/g4-convert-improper-fractions-to-mixed-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "1 3/5",
+   "answer_full": "1 3/5",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 536 114\" width=\"536\" height=\"114\"><svg x=\"0\" y=\"3.0\" width=\"260.0\" height=\"108.0\" viewBox=\"0 0 260 108\"><rect x=\"10.0\" y=\"10\" width=\"48.0\" height=\"40\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"58.0\" y=\"10\" width=\"48.0\" height=\"40\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"106.0\" y=\"10\" width=\"48.0\" height=\"40\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"154.0\" y=\"10\" width=\"48.0\" height=\"40\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"202.0\" y=\"10\" width=\"48.0\" height=\"40\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"10.0\" y=\"58\" width=\"48.0\" height=\"40\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"58.0\" y=\"58\" width=\"48.0\" height=\"40\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"106.0\" y=\"58\" width=\"48.0\" height=\"40\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"154.0\" y=\"58\" width=\"48.0\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"202.0\" y=\"58\" width=\"48.0\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg><svg x=\"290.0\" y=\"0.0\" width=\"246.0\" height=\"114.0\" viewBox=\"0 0 246 114\"><line x1=\"18.0\" y1=\"56.0\" x2=\"52.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"35.0\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">8</text><text x=\"35.0\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"90.0\" y=\"70.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">=</text><rect x=\"120.0\" y=\"22.0\" width=\"52.0\" height=\"68.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"180.0\" y1=\"56.0\" x2=\"238.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"184.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"209.0\" y=\"95.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\">5</text></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we convert 8 fifths.",
+    "ell": "Point to “convert” (change). Students may use the frame: “There is ___ whole and ___ fifths left.”",
+    "tier2": "Allow ringing the full bar on the picture. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G4_Convert_improper_fractions_to_mixed_numbers-exit-2",
+   "n": 2,
+   "prompt": "Convert 31/8 by dividing. Did the denominator change?",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Convert 31/8 by dividing. Did the denominator change?\" Point to the picture.",
+   "ccss": "4.NF.B.3",
+   "source_lesson": {
+    "title": "Convert improper fractions to mixed numbers",
+    "url": "lessons/g4-convert-improper-fractions-to-mixed-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8. No, the denominator stays 8.",
+   "answer_full": "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8. No, the denominator stays 8.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 331.0 205.0\" width=\"331.0\" height=\"205.0\"><svg x=\"0\" y=\"0\" width=\"331.0\" height=\"93.0\" viewBox=\"0 0 331 93\"><text x=\"81.4\" y=\"56.8\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\">31 ÷ 8 =</text><rect x=\"170.8\" y=\"21.6\" width=\"47.2\" height=\"48.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"245.8\" y=\"56.8\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\">r</text><rect x=\"273.6\" y=\"21.6\" width=\"47.2\" height=\"48.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg><svg x=\"0\" y=\"101.0\" width=\"233.0\" height=\"104.0\" viewBox=\"0 0 233 104\"><line x1=\"7.9999999999999964\" y1=\"50.800000000000004\" x2=\"61.19999999999999\" y2=\"50.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"34.599999999999994\" y=\"41.800000000000004\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">31</text><text x=\"34.599999999999994\" y=\"86.08000000000001\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">8</text><text x=\"88.1\" y=\"63.4\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">=</text><rect x=\"116.99999999999999\" y=\"20.200000000000006\" width=\"46.4\" height=\"61.199999999999996\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"171.39999999999998\" y1=\"50.800000000000004\" x2=\"224.59999999999997\" y2=\"50.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"175.49999999999997\" y=\"8.0\" width=\"45.0\" height=\"37.800000000000004\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"197.99999999999997\" y=\"86.08000000000001\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">8</text></svg></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we convert 31 eighths by dividing.",
+    "ell": "Read the question aloud. Point to “denominator” (the bottom number) and “change”.",
+    "tier2": "Times table square allowed. Read the yes or no question aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Square numbers",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Square_numbers-exit-1",
+   "n": 1,
+   "prompt": "Is 25 a square number? Complete.",
+   "kind": "text",
+   "answer_line": "25 = ___ × ___ = ___ ²",
+   "read_aloud": "Say: \"Is 25 a square number? Complete.\"",
+   "ccss": "6.EE.A.1",
+   "source_lesson": {
+    "title": "Square numbers",
+    "url": "lessons/g4-square-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "5 × 5 = 5². Yes.",
+   "answer_full": "5 × 5 = 5². Yes.",
+   "work": "<p class=\"frame\">25 = <span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span>²</p>",
+   "teacher": {
+    "introduce": "In this problem we test 25.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Square_numbers-exit-2",
+   "n": 2,
+   "prompt": "Find 6². Tiny says 12. Who is right?",
+   "kind": "text",
+   "answer_line": "6² = ___ × ___ = ___",
+   "read_aloud": "Say: \"Find 6². Tiny says 12. Who is right?\"",
+   "ccss": "6.EE.A.1",
+   "source_lesson": {
+    "title": "Square numbers",
+    "url": "lessons/g4-square-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "6 × 6 = 36. Tiny did 6 × 2.",
+   "answer_full": "6 × 6 = 36. Tiny did 6 × 2.",
+   "work": "<p class=\"frame\">6² = <span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 6².",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

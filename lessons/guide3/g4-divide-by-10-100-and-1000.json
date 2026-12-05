@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 26 · 2: 500, 50 and 5 · 3: 32, 32 and 32 · 4: 8 kg",
+    "right": "26",
     "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
    }
   },
@@ -123,39 +123,12 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 26 · 2: 500, 50 and 5 · 3: 32, 32 and 32 · 4: 8 kg",
+    "right": "500, 50 and 5",
     "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
    }
   },
   {
    "n": 15,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is 4,700 ÷ 100?",
-   "look_for": {
-    "right": "1: 47 · 2: 450: every digit moves 1 place right",
-    "mistake": "Writes 470: moves the digits only 1 place."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Dividing by 100 is 2 places, not 1.",
-   "ask": "What is 5,000 ÷ 100?",
-   "look_for": {
-    "right": "No. 5,000 ÷ 100 = 50",
-    "mistake": "Agrees with Tiny: moves the 5 only 1 place."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Undo the division: multiply 23 by 10.",
-   "ask": "What number divided by 10 makes 23?",
-   "look_for": {
-    "right": "230: 23 × 10 = 230",
-    "mistake": "Writes 2.3: divides instead of multiplying."
-   }
-  },
-  {
-   "n": 18,
    "say": "Dividing by 100 is 2 places.",
    "ask": "What is 3,600 ÷ 100?",
    "look_for": {
@@ -164,7 +137,16 @@
    }
   },
   {
-   "n": 19,
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "32, 32 and 32",
+    "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 17,
    "say": "Work it out first.",
    "ask": "Is 4,000 ÷ 100 equal to 400?",
    "look_for": {
@@ -173,7 +155,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 18,
    "say": "More than one is right.",
    "ask": "Which ones equal 60?",
    "look_for": {
@@ -182,13 +164,49 @@
    }
   },
   {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "8 kg",
+    "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 26 · 2: 500, 50 and 5 · 3: 36 · 4: 32, 32 and 32 · 5: False: 4,000 ÷ 100 = 40 (2 places) · 6: 600 ÷ 10, 6,000 ÷ 100 and 60,000 ÷ 1,000 · 7: 8 kg",
+    "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
+   }
+  },
+  {
    "n": 21,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 4,700 ÷ 100?",
+   "look_for": {
+    "right": "47",
+    "mistake": "Writes 470: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 22,
    "say": "To change cm to m, divide by 100.",
    "ask": "How long is the rope in m?",
    "look_for": {
     "right": "9 m (900 ÷ 100)",
     "mistake": "Writes 90 m: divides by 10."
    }
+  },
+  {
+   "say": "Complete 4,500 ÷ 10, then explain the 0 in the ones.",
+   "ask": "Why is there a 0 in the ones?",
+   "look_for": {
+    "right": "450: every digit moves 1 place right; the 0 holds the empty place.",
+    "mistake": "Writes 45: drops the 0 that holds the ones place."
+   },
+   "n": 23
   }
  ]
 }

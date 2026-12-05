@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_10_100_1000_10000_100000_more_or_less-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "1,000 less than 20,417 is ___ .\n___ is 10 less than 20,417.",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "4.NBT.A.1",
+   "source_lesson": {
+    "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+    "url": "lessons/g4-10-100-1000-10000-100000-more-or-less/",
+    "problem": "Exit 1"
+   },
+   "answer": "19,417; 20,407",
+   "answer_full": "19,417; 20,407",
+   "work": "<p class=\"frame\">1,000 less than 20,417 is <span class=\"box\"></span>.</p><p class=\"frame\"><span class=\"box\"></span> is 10 less than 20,417.</p>",
+   "teacher": {
+    "introduce": "In this problem we find 1,000 less and 10 less.",
+    "say": "“Read it yourself. Find the column first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: 10 in a column exchange for 1 in the next. Make 10 tens counters and swap them for 1 hundred counter."
+   }
+  },
+  {
+   "id": "G4_10_100_1000_10000_100000_more_or_less-exit-2",
+   "n": 2,
+   "prompt": "The numbers go up by 1,000. Find the mistake. Write the correct number.",
+   "kind": "number",
+   "answer_line": "7,875 · 8,875 · 9,875 · 11,875\nIt should be ___ .",
+   "read_aloud": "Say: \"The numbers go up by 1,000. Find the mistake. Write the correct number.\"",
+   "ccss": "4.NBT.A.1",
+   "source_lesson": {
+    "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+    "url": "lessons/g4-10-100-1000-10000-100000-more-or-less/",
+    "problem": "Exit 2"
+   },
+   "answer": "10,875 (not 11,875)",
+   "answer_full": "10,875 (not 11,875)",
+   "work": "<p class=\"big\">7,875 · 8,875 · 9,875 · 11,875</p><p class=\"frame\">It should be <span class=\"box\"></span>.</p>",
+   "boxes": 5,
+   "teacher": {
+    "introduce": "In this problem we find the mistake.",
+    "say": "“Read it yourself. Check each jump of 1,000.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: 10 in a column exchange for 1 in the next. Make 10 tens counters and swap them for 1 hundred counter."
+   }
+  }
+ ]
+}

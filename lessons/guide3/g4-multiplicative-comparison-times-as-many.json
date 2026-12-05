@@ -120,42 +120,15 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 28 = 4 × 7 · 2: 42 is 6 times as many as 7. 42 is 7 times as many as 6. · 3: False. 3 more than 4 is 7. 12 is 3 times as many as 4.",
+    "right": "28 = 4 × 7",
     "mistake": "Mixes up times as many and more."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
-   "look_for": {
-    "right": "1: 28 = 4 × 7 · 2: 42 is 6 times as many as 7. 42 is 7 times as many as 6. · 3: False. 3 more than 4 is 7. 12 is 3 times as many as 4.",
-    "mistake": "Mixes up times as many and more."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "How much does the big dog weigh?",
-   "look_for": {
-    "right": "1: 30 is 6 times as many as 5. 30 is 5 times as many as 6. · 2: d = 4 × 9 = 36 pounds.",
-    "mistake": "Writes 13: adds 9 + 4."
-   }
-  },
-  {
-   "n": 17,
-   "say": "The big bar must be copies of the small bar.",
-   "ask": "Which bars show 12 is 3 times as many as 4?",
-   "look_for": {
-    "right": "A. 12 = 3 × 4. B shows 3 more, not 3 times as many.",
-    "mistake": "Picks B because it has a 3."
-   }
-  },
-  {
-   "n": 18,
    "say": "Count the 5s in the long bar.",
    "ask": "How many times as many as 5 is 20?",
    "look_for": {
@@ -164,7 +137,52 @@
    }
   },
   {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "42 is 6 times as many as 7. 42 is 7 times as many as 6.",
+    "mistake": "Mixes up times as many and more."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The big bar must be copies of the small bar.",
+   "ask": "Which bars show 12 is 3 times as many as 4?",
+   "look_for": {
+    "right": "False. 3 more than 4 is 7. 12 is 3 times as many as 4.",
+    "mistake": "Picks B because it has a 3."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 28 = 4 × 7 · 2: 20 is 4 times as many as 5. · 3: 42 is 6 times as many as 7. 42 is 7 times as many as 6. · 4: False. 3 more than 4 is 7. 12 is 3 times as many as 4.",
+    "mistake": "Mixes up times as many and more."
+   }
+  },
+  {
    "n": 19,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How much does the big dog weigh?",
+   "look_for": {
+    "right": "1: 30 is 6 times as many as 5. 30 is 5 times as many as 6. · 2: d = 4 × 9 = 36 pounds.",
+    "mistake": "Writes 13: adds 9 + 4."
+   }
+  },
+  {
+   "n": 20,
+   "say": "The big bar must be copies of the small bar.",
+   "ask": "Which bars show 12 is 3 times as many as 4?",
+   "look_for": {
+    "right": "A. 12 = 3 × 4. B shows 3 more, not 3 times as many.",
+    "mistake": "Picks B because it has a 3."
+   }
+  },
+  {
+   "n": 21,
    "say": "Times means × and is means =.",
    "ask": "Which equation shows it?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Times as much money means copies of QR 8.",
    "ask": "How much does Joe have?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Every cell is 7, and Leo's bar is 3 copies.",
    "ask": "How many stickers does Leo have?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Find the fact for 56 first.",
    "ask": "What are the missing numbers?",
    "look_for": {

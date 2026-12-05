@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Understand and use degrees",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Understand_and_use_degrees-exit-1",
+   "n": 1,
+   "prompt": "Circle acute, obtuse or right for each angle.",
+   "kind": "text",
+   "answer_line": "89°  acute right obtuse\n91°  acute right obtuse\n174°  acute right obtuse\n90°  acute right obtuse",
+   "read_aloud": "Say: \"Circle acute, obtuse or right for each angle.\"",
+   "ccss": "4.MD.C.5",
+   "source_lesson": {
+    "title": "Understand and use degrees",
+    "url": "lessons/g4-understand-and-use-degrees/",
+    "problem": "Exit 1"
+   },
+   "answer": "89° acute, 91° obtuse, 174° obtuse, 90° right",
+   "answer_full": "89° acute, 91° obtuse, 174° obtuse, 90° right",
+   "work": "<p class=\"frame\">89°&nbsp; <span class=\"pick\">acute</span> <span class=\"pick\">right</span> <span class=\"pick\">obtuse</span></p><p class=\"frame\">91°&nbsp; <span class=\"pick\">acute</span> <span class=\"pick\">right</span> <span class=\"pick\">obtuse</span></p><p class=\"frame\">174°&nbsp; <span class=\"pick\">acute</span> <span class=\"pick\">right</span> <span class=\"pick\">obtuse</span></p><p class=\"frame\">90°&nbsp; <span class=\"pick\">acute</span> <span class=\"pick\">right</span> <span class=\"pick\">obtuse</span></p>",
+   "teacher": {
+    "introduce": "In this problem we name angles from degrees.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G4_Understand_and_use_degrees-exit-2",
+   "n": 2,
+   "prompt": "Sara faces north. Sara turns clockwise to face west. How many degrees does Sara turn?",
+   "kind": "number",
+   "answer_line": "Sara turns ___ °.",
+   "read_aloud": "Say: \"Sara faces north. Sara turns clockwise to face west. How many degrees does Sara turn?\" Point to the picture.",
+   "ccss": "4.MD.C.5",
+   "source_lesson": {
+    "title": "Understand and use degrees",
+    "url": "lessons/g4-understand-and-use-degrees/",
+    "problem": "Exit 2"
+   },
+   "answer": "270°",
+   "answer_full": "270°",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 335\" width=\"335\" height=\"335\"><circle cx=\"167.6\" cy=\"167.6\" r=\"120\" fill=\"white\" stroke=\"#8d98a4\" stroke-width=\"3\" data-cell=\"0\"/><line x1=\"167.6\" y1=\"167.6\" x2=\"167.6\" y2=\"47.6\" stroke=\"#b9c6d3\" stroke-width=\"2\"/><text x=\"167.6\" y=\"32.6\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">N</text><line x1=\"167.6\" y1=\"167.6\" x2=\"287.6\" y2=\"167.6\" stroke=\"#b9c6d3\" stroke-width=\"2\"/><text x=\"314.8\" y=\"179.8\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">E</text><line x1=\"167.6\" y1=\"167.6\" x2=\"167.6\" y2=\"287.6\" stroke=\"#b9c6d3\" stroke-width=\"2\"/><text x=\"167.6\" y=\"327.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">S</text><line x1=\"167.6\" y1=\"167.6\" x2=\"47.6\" y2=\"167.6\" stroke=\"#b9c6d3\" stroke-width=\"2\"/><text x=\"20.4\" y=\"179.8\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">W</text><line x1=\"167.6\" y1=\"167.6\" x2=\"167.6\" y2=\"71.6\" stroke=\"#d62828\" stroke-width=\"9\" stroke-linecap=\"round\"/><polygon points=\"167.6,45.6 183.1,85.5 152.1,85.5\" fill=\"#d62828\" data-cell=\"0\"/><circle cx=\"167.6\" cy=\"167.6\" r=\"7\" fill=\"#222\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">Sara turns <span class=\"box\"></span>°.</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem Sara turns.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  }
+ ]
+}

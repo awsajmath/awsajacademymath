@@ -286,6 +286,7 @@ const BANNED = /\btest\b|\bTA\b|—|colour|favourite|centre|metre|litre|grey|beh
 function checkChoices(p, s, what) {
   const c = p.choices;
   if (c.style === 'circle') return checkCircle(p, s, what);
+  if (c.style === 'rows') return checkRows(p, s, what);
   ok(c.style === 'list' && c.items.length >= 2 && c.items.length <= 4, what + ': 2 to 4 lettered choices');
   ok(JSON.stringify(c.letters) === JSON.stringify(['A', 'B', 'C', 'D'].slice(0, c.items.length)), what + ': choices lettered A, B, C');
   ok(new Set(c.items).size === c.items.length, what + ': the choices are all different');
@@ -310,6 +311,17 @@ function checkCircle(p, s, what) {
   ok(!c.items.some((x) => /^0$/.test(x)) || c.items[c.right] === '0', what + ': no 0 as a wrong item');
   ok(/Circle/.test(p.prompt), what + ': the prompt says Circle');
 }
+// rows (True or False for each one): 2 to 4 lines, each with the same 2 items to circle and its own right one (worked
+// out by the solver); the answer lists each line's item; no letters, no digit boxes
+function checkRows(p, s, what) {
+  const c = p.choices;
+  ok(c.rows.length >= 2 && c.rows.length <= 4 && c.items.length === 2, what + ': 2 to 4 lines, 2 items each');
+  ok(c.letters.length === 0, what + ': rows have no letters');
+  ok(Array.isArray(s.correct) && s.correct.length === c.rows.length && s.correct.every((x, i) => x === c.rows[i].right), what + ': each line\'s answer is correct');
+  ok(JSON.stringify(p.answerParts) === JSON.stringify(c.rows.map((x) => c.items[x.right])), what + ': the answer parts are the lines\' items');
+  ok(p.answer === p.answerParts.map((x, i) => (i + 1) + ' ' + x).join(', '), what + ': the answer lists each line');
+  ok(p.boxes.length === 0, what + ': no digit boxes');
+}
 function checkProblem(p, what) {
   const s = solve[p.type](p);
   if (p.choices) {
@@ -318,7 +330,7 @@ function checkProblem(p, what) {
     ok(p.steps.length >= 2 && p.steps.length <= 6, what + ': 2 to 6 steps');
     ok(p.steps.every((st) => st.text && st.text.split(' ').length <= 12 && st.say), what + ': each step is short, with teacher words');
     const last = p.steps[p.steps.length - 1].change;
-    ok(last.indexOf(p.choices.items[p.choices.right]) >= 0 || new RegExp('\\b' + p.answer + '\\b').test(last), what + ': the last step gives the answer');
+    ok(p.choices.style === 'rows' ? last === p.answer : last.indexOf(p.choices.items[p.choices.right]) >= 0 || new RegExp('\\b' + p.answer + '\\b').test(last), what + ': the last step gives the answer');
     const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.choices.items, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
     ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
     ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');

@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
    "look_for": {
-    "right": "1: cuboid · 2: 4, 6, 4 · 3: 12; 6 · 4: triangular prism",
-    "mistake": "Calls the cuboid a cube: does not check if all the faces are squares."
+    "right": "rectangular prism",
+    "mistake": "Answers without using the picture or the numbers in the problem."
    }
   },
   {
@@ -132,17 +132,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: cuboid · 2: 4, 6, 4 · 3: 12; 6 · 4: triangular prism",
+    "right": "4, 6, 4",
     "mistake": "Calls the cuboid a cube: does not check if all the faces are squares."
    }
   },
   {
    "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "How many faces, edges and vertices does a cuboid have?",
+   "say": "Picture a cube and touch each flat face as you count.",
+   "ask": "How many faces does a cube have?",
    "look_for": {
-    "right": "1: 6, 12, 8 · 2: False. A sphere has none.",
-    "mistake": "Counts only the faces they can see: says 3 faces."
+    "right": "b) 6",
+    "mistake": "Picks c) 8: counts the vertices, not the faces."
    }
   },
   {
@@ -156,6 +156,33 @@
   },
   {
    "n": 18,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "triangular prism",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: rectangular prism · 2: 4, 6, 4 · 3: b) 6 · 4: 12; 6 · 5: triangular prism",
+    "mistake": "Calls the cuboid a cube: does not check if all the faces are squares."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many faces, edges and vertices does a cuboid have?",
+   "look_for": {
+    "right": "1: 6, 12, 8 · 2: False. A sphere has none.",
+    "mistake": "Counts only the faces they can see: says 3 faces."
+   }
+  },
+  {
+   "n": 21,
    "say": "Think of every 3D shape, even a ball.",
    "ask": "Does every 3D shape have a vertex?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Count the vertices of each shape and look for even numbers.",
    "ask": "Which shapes have an even number of vertices?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Count the edges on both triangles and the 3 long edges.",
    "ask": "How many edges does a triangular prism have?",
    "look_for": {

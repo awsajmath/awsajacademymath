@@ -80,13 +80,172 @@ def load_rules(f):
     return d["strand"], nyet, rules
 
 
+# "Circle True or False for each one." with 2 to 4 number sentences a op b = c of one kind: the checkall_* types
+# (3 sentences on one card, each with its own True and False). Read before the strands' "not yet" rules, which leave
+# out True or False problems.
+_N = r"\d{1,3}(?:,\d{3})*"
+_D = r"\d{1,3}(?:,\d{3})*(?:\.\d+)?"
+_F = r"\d+/\d+"
+FOR_EACH = [
+    ("checkall_addsub", rf"{_N} [+−] {_N} = {_N}", "K G1 G2 G3 G4"),
+    ("checkall_multdiv", rf"{_N} [×÷] {_N} = {_N}", "G2 G3 G4 G5"),
+    ("checkall_decimal", rf"(?:{_D}) [+−×÷] (?:{_D}) = (?:{_D})", "G3 G4 G5"),
+    ("checkall_fraction", rf"{_F} [+−] {_F} = {_F}|{_F} × \d+ = {_F}", "G4 G5"),
+]
+
+
+def for_each(text, grade):
+    m = re.match(r"\s*Circle True or False for each one\. \| (.*)$", text)
+    if not m:
+        return None
+    lines = [x.strip() for x in m.group(1).split("True False") if x.strip()]
+    if not 2 <= len(lines) <= 4 or m.group(1).count("True False") != len(lines):
+        return None
+    for t, rx, grades in FOR_EACH:
+        if t == "checkall_decimal" and not re.search(r"\d\.\d", m.group(1)):
+            continue  # decimal sentences: at least one decimal
+        if grade in grades.split() and all(re.fullmatch(rx, x) for x in lines):
+            return t
+    return None
+
+
 def classify(text, grade, nyet, rules):
+    fe = for_each(text, grade)
+    if fe:
+        return fe
     if nyet and nyet.search(text):
         return None
     for t, rx, grades in rules:
         if rx.search(text) and grade in grades:
             return t
     return None
+
+
+# ---------------------------------------------------------------- level rules (like coverage.py params_for / tiers_for)
+# A strand lesson problem regenerates at its own size: params_for reads the wording's parameters (an op, 1/10/100 more,
+# greatest first ...) and the size key of its numbers; tiers_for turns the key into params.tier (Regen.tierForSize), so
+# Same stays near the lesson problem's numbers and Easier / Harder step one tier from there.
+NUM_RX = re.compile(r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?")
+MINUS = "−"
+
+
+def band(n):
+    n = abs(n)
+    return 0 if n <= 5 else 1 if n <= 10 else 2 if n <= 20 else 3 if n <= 99 else 2 + len(str(int(n)))
+
+
+def size_key(text):
+    """"band of the biggest number | most decimal places" of the lesson problem's numbers (regen.js sizeKey)"""
+    tk = NUM_RX.findall(text.replace("[PIC]", " "))
+    if not tk:
+        return None
+    mx = max(float(x.replace(",", "")) for x in tk)
+    dp = max((len(x) - x.index(".") - 1 for x in tk if "." in x), default=0)
+    return f"{band(mx)}|{dp}"
+
+
+def _sign(text, plus="+", minus=MINUS):
+    """the one operation the text uses, or None when it uses both or neither"""
+    a = bool(re.search(r"\d\s*\+\s*\d|\badd\b", text, re.I))
+    b = bool(re.search(r"\d\s*[−-]\s*\d|\bsubtract|take away", text, re.I))
+    return plus if a and not b else minus if b and not a else None
+
+
+def _fracs(text):
+    return [(int(w) if w else 0, int(n), int(d)) for w, n, d in re.findall(r"(?:(\d+) )?(\d+)/(\d+)", text)]
+
+
+def wording_params(t, text):
+    P = {}
+    first = text.split(" | ")[0] if text.split(" | ")[0].strip() else text
+    if t == "addsub_moreless":
+        m = re.search(r"\b(1|10|100) (more|less)\b", text)
+        if m:
+            P.update(d=int(m.group(1)), op=m.group(2))
+    elif t in ("addsub_objects", "addsub_numberline", "addsub_column", "addsub_estimate", "addsub_tens"):
+        op = _sign(first) or _sign(text)
+        if op:
+            P["op"] = op
+        if t == "addsub_tens":
+            m = re.search(r"[\d,]+ ?[+−-] ?([\d,]+)", text)
+            if m:
+                b = m.group(1).replace(",", "")
+                if len(b.strip("0")) == 1 and b.rstrip("0") == b.strip("0"):
+                    P["unit"] = 10 ** (len(b) - len(b.rstrip("0")))
+    elif t in ("fractions_addsub", "fractions_dec_addsub"):
+        op = _sign(first) or _sign(text)
+        if op:
+            P["op"] = op
+        fr = _fracs(text)
+        if t == "fractions_addsub" and len(fr) >= 2:
+            P["mix"] = 1 if any(w for w, n, d in fr[:2]) else 0
+            a, b = fr[0][2], fr[1][2]
+            P["rel"] = "same" if a == b else "related" if max(a, b) % min(a, b) == 0 else "any"
+    elif t in ("multdiv_fact", "multdiv_tens", "fractions_dec_muldiv"):
+        m = re.search(r"\d\s*(×|÷)\s*\d", text)
+        if m:
+            P["op"] = m.group(1)
+    elif t == "multdiv_double":
+        if re.search(r"\bhalve|\bhalf\b", text, re.I) and not re.search(r"\bdouble", text, re.I):
+            P["op"] = "half"
+    elif t == "fractions_dec_shift":
+        m = re.search(r"(×|÷) ?(10|100|1,000)\b", text)
+        if m:
+            P.update(op=m.group(1), power=len(m.group(2).replace(",", "")) - 1)
+    elif t in ("fractions_order", "fractions_dec_order"):
+        if re.search(r"greatest to (smallest|least)|largest to smallest|greatest first|descending", text, re.I):
+            P["dir"] = "down"
+    elif t == "fractions_dec_convert":
+        if re.search(r"as a fraction|to a fraction|fraction form", text, re.I):
+            P["dir"] = "tofrac"
+    elif t.startswith("check_") or t.startswith("checkall_"):
+        # the lesson's own words (Tim, 5 Dec): "Is Tiny right?" regenerates as Yes / No, otherwise True or False
+        if re.search(r"\bIs \w+ (right|correct)\?", text) and not re.search(r"True or False", text, re.I):
+            P["ask"] = "yesno"
+        if t.endswith("_fraction") and re.search(r"\d/\d+ × \d|\d × \d+/\d", text):
+            P["k"] = "times"  # a fraction times a whole number (the tier field k)
+        if t.endswith("_addsub"):
+            # big sentences: place (add or take a ones, tens or hundreds number) or an exchange with D digits (tier field k)
+            ss = [(int(a.replace(",", "")), int(b.replace(",", ""))) for a, b in re.findall(r"([\d,]+) [+\u2212] ([\d,]+) =", text)]
+            if ss and max(max(a, b) for a, b in ss) >= 100:
+                if all(len(str(b).strip("0")) == 1 for a, b in ss):
+                    P["k"] = "place"
+                else:
+                    P["k"] = f"{len(str(max(max(a, b) for a, b in ss)))}dx"
+    elif t == "fractions_dec_shaded":
+        if re.search(r"as a fraction", text, re.I):
+            P["as"] = "fraction"
+    return P
+
+
+def params_for(t, text, grade):
+    """grade, the wording's parameters and key (the lesson problem's size; tiers_for turns it into params.tier)"""
+    P = dict(grade=grade)
+    if t in cpv.GRADES:  # a CPV type in a strand's rules (sequence, times10 ...) reads its wording like the CPV lessons do
+        P.update(cpv.wording_params(t, text))
+        P["n"] = cpv.key_number(t, text, "")
+        return P
+    P.update(wording_params(t, text))
+    P["key"] = size_key(text)
+    return P
+
+
+def tiers_for(items):
+    """items: [(type, params with key or n)] -> the same params with tier set (one node call for all)"""
+    import subprocess
+    req = []
+    for t, P in items:
+        Q = {k: v for k, v in P.items() if k not in ("n", "key")}
+        req.append(dict(type=t, params=Q, n=P.get("n"), key=P.get("key")))
+    out = json.loads(subprocess.run(["node", str(HERE / "tier_for.js")], input=json.dumps(req), capture_output=True, text=True,
+                                    check=True).stdout)
+    res = []
+    for r, tier in zip(req, out):
+        Q = dict(r["params"])
+        if tier is not None:
+            Q["tier"] = tier
+        res.append(Q)
+    return res
 
 
 def run(f, nsamples):

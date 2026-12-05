@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Multiply_divide_multiples_of_10_basic_facts-exit-1",
+   "n": 1,
+   "prompt": "Find 70 × 60.",
+   "kind": "text",
+   "answer_line": "7 × 6 = ___\n7 tens × 6 tens\n= ___ hundreds\n70 × 60 = ___",
+   "read_aloud": "Say: \"Find 70 × 60.\"",
+   "ccss": "4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6",
+   "source_lesson": {
+    "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+    "url": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
+    "problem": "Exit 1"
+   },
+   "answer": "42; 42 hundreds; 4,200",
+   "answer_full": "42; 42 hundreds; 4,200",
+   "work": "<p class=\"frame\">7 × 6 = <span class=\"box\"></span></p><p class=\"big\">7 tens × 6 tens</p><p class=\"frame\">= <span class=\"box\"></span> hundreds</p><p class=\"frame\">70 × 60 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "Find 70 × 60.",
+    "say": "“Read it yourself. Say the fact, then the place.”",
+    "ell": "Read aloud. Frame: “___ tens × ___ tens = ___ hundreds.”",
+    "tier2": "Allow a multiplication chart.",
+    "if_stuck": "Reteach the prerequisite: tens × tens = hundreds. 1 ten × 1 ten is 1 hundred: show a 10 by 10 square."
+   }
+  },
+  {
+   "id": "G4_Multiply_divide_multiples_of_10_basic_facts-exit-2",
+   "n": 2,
+   "prompt": "Find 5,400 ÷ 90.",
+   "kind": "text",
+   "answer_line": "54 ÷ 9 = ___\n540 tens ÷ 9 tens = ___\n5,400 ÷ 90 = ___",
+   "read_aloud": "Say: \"Find 5,400 ÷ 90.\"",
+   "ccss": "4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6",
+   "source_lesson": {
+    "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+    "url": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
+    "problem": "Exit 2"
+   },
+   "answer": "6; 60; 60",
+   "answer_full": "6; 60; 60",
+   "work": "<p class=\"frame\">54 ÷ 9 = <span class=\"box\"></span></p><p class=\"frame\">540 tens ÷ 9 tens = <span class=\"box\"></span></p><p class=\"frame\">5,400 ÷ 90 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "Find 5,400 ÷ 90.",
+    "say": "“Read it yourself. Make both numbers tens.”",
+    "ell": "Frame: “___ tens ÷ ___ tens = ___.”",
+    "tier2": "Allow a multiplication chart.",
+    "if_stuck": "Reteach the prerequisite: a division fact from a times fact. 4 × 2 = 8, so 8 ÷ 4 = 2. Share counters."
+   }
+  }
+ ]
+}

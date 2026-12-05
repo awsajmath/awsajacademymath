@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 30 · 2: 12; 5 · 3: 4; 4 · 4: 5 × 6 = 30 cm",
+    "right": "30",
     "mistake": "Guesses from how the shape looks, not from facts."
    }
   },
@@ -132,39 +132,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 30 · 2: 12; 5 · 3: 4; 4 · 4: 5 × 6 = 30 cm",
+    "right": "12; 5",
     "mistake": "Guesses from how the shape looks, not from facts."
    }
   },
   {
    "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is angle a?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "62",
-    "mistake": "Writes 152: takes 28 from 180, not from 90."
+    "right": "4; 4",
+    "mistake": "Guesses from how the shape looks, not from facts."
    }
   },
   {
    "n": 17,
-   "say": "Opposite sides of a rectangle are equal.",
-   "ask": "What are lengths a and b?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "9; 4",
-    "mistake": "Writes a = 4 and b = 9: mixes up which sides face each other."
+    "right": "30",
+    "mistake": "Guesses from how the shape looks, not from facts."
    }
   },
   {
    "n": 18,
-   "say": "Use what we know about the corner to check Tiny's angle.",
-   "ask": "Is Tiny right?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "False. The diagonal cuts 90° in half: a = 45°.",
-    "mistake": "Agrees with Tiny: guesses from how it looks."
+    "right": "1: 30 · 2: 12; 5 · 3: 4; 4 · 4: 5 sides of 6 cm: 5 × 6 = 30 cm",
+    "mistake": "Guesses from how the shape looks, not from facts."
    }
   },
   {
    "n": 19,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is angle a?",
+   "look_for": {
+    "right": "1: 62 · 2: 5; 4",
+    "mistake": "Writes 152: takes 28 from 180, not from 90."
+   }
+  },
+  {
+   "n": 20,
    "say": "Use the right angle at the corner to find angle a.",
    "ask": "What is the size of angle a?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Count how many triangle angles make up angle a.",
    "ask": "What is angle a?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Perimeter is only the outside.",
    "ask": "What is the perimeter of the rectangle?",
    "look_for": {
@@ -191,21 +200,12 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Use facts, not looks.",
    "ask": "Why is Mo wrong?",
    "look_for": {
     "right": "90; 45",
     "mistake": "Agrees with Mo: writes 50."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Use the opposite sides to find each missing length.",
-   "ask": "What are lengths a and b?",
-   "look_for": {
-    "right": "5; 4",
-    "mistake": "Writes a = 4: copies the top side instead of working out 9 − 4."
    }
   }
  ]

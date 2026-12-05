@@ -29,7 +29,7 @@ L = dict(
     ccss="1.G.A.1",
     wrm="WRM Year 5 · Summer Block 1 · Step 10",
     prereq=[
-        dict(q=wq("Name the shape.", solid("cube", size=80), "{B}"), a="cube", slide="Name the shape. (a cube)"),
+        dict(q=wq("Name the shape.", solid("cube", size=80), "{B}"), a="cube", slide="Name the shape."),
         dict(q=wq("How many sides does a pentagon have?", None, "{B}"), a="5", slide="How many sides does a pentagon have?"),
         dict(q=wq("What shape is each face of a cube?", None, "{B}"), a="square", slide="What shape is each face of a cube?"),
     ],

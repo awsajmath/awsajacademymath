@@ -123,7 +123,7 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What is 648 ÷ 2?",
    "look_for": {
-    "right": "1: 3 · 2 · 4 · 324 · 2: 78 ÷ 3 = 26 · 3: 121 · 4: 672 ÷ 4 = 168 · 5: 618 ÷ 3 = 206: Tiny missed the 0 in the tens.",
+    "right": "3",
     "mistake": "Writes 300 in the first box: writes the value, not the digit."
    }
   },
@@ -132,12 +132,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 648 ÷ 2?",
    "look_for": {
-    "right": "1: 3 · 2 · 4 · 324 · 2: 78 ÷ 3 = 26 · 3: 121 · 4: 672 ÷ 4 = 168 · 5: 618 ÷ 3 = 206: Tiny missed the 0 in the tens.",
+    "right": "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6. 78 ÷ 3 = 26",
     "mistake": "Writes 300 in the first box: writes the value, not the digit."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 648 ÷ 2?",
+   "look_for": {
+    "right": "121",
+    "mistake": "Writes 300 in the first box: writes the value, not the digit."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 648 ÷ 2?",
+   "look_for": {
+    "right": "6 ÷ 4 = 1 r 2, 27 ÷ 4 = 6 r 3, 32 ÷ 4 = 8. 672 ÷ 4",
+    "mistake": "Writes 300 in the first box: writes the value, not the digit."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 648 ÷ 2?",
+   "look_for": {
+    "right": "Tiny missed the 0 in the tens: 1 ÷ 3 = 0 r 1. 618 ÷ 3 = 206",
+    "mistake": "Writes 300 in the first box: writes the value, not the digit."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 648 ÷ 2?",
+   "look_for": {
+    "right": "1: 3 · 2 · 4 · 324 · 2: 7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6. 78 ÷ 3 = 26 · 3: 121 · 4: 6 ÷ 4 = 1 r 2, 27 ÷ 4 = 6 r 3, 32 ÷ 4 = 8. 672 ÷ 4 = 168 · 5: Tiny missed the 0 in the tens: 1 ÷ 3 = 0 r 1. 618 ÷ 3 = 206",
+    "mistake": "Writes 300 in the first box: writes the value, not the digit."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many marbles does each person get?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "When a place has no groups, write 0.",
    "ask": "What is 927 ÷ 9?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Check every card.",
    "ask": "Which divisions equal 104?",
    "look_for": {
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Count Noor too.",
    "ask": "How many stickers does each person get?",
    "look_for": {
@@ -173,7 +209,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 24,
    "say": "Start with the 5 hundreds and see if you can make a group of 6.",
    "ask": "What digit goes in the hundreds place?",
    "look_for": {

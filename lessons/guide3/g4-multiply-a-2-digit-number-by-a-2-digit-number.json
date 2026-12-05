@@ -93,10 +93,10 @@
   },
   {
    "n": 11,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What is 45 × 32?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 56 · 560 · 69 · 690 · 2: 90 + 1,350 = 1,440 · 3: 1,456 students",
+    "right": "56",
     "mistake": "Writes 225 for 45 × 32: forgets the 0 placeholder."
    }
   },
@@ -105,12 +105,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 56 · 560 · 69 · 690 · 2: 90 + 1,350 = 1,440 · 3: 1,456 students",
+    "right": "90 + 1,350 = 1,440",
     "mistake": "Writes 225 for 45 × 32: forgets the 0 placeholder."
    }
   },
   {
    "n": 13,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1,456 students",
+    "mistake": "Writes 225 for 45 × 32: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 56 · 560 · 69 · 690 · 2: 90 + 1,350 = 1,440 · 3: 52 × 28 = 416 + 1,040 = 1,456 students",
+    "mistake": "Writes 225 for 45 × 32: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 15,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 23 × 14?",
    "look_for": {
@@ -119,7 +137,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 16,
    "say": "Fill every box, then add.",
    "ask": "What is 31 × 12?",
    "look_for": {
@@ -128,7 +146,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 17,
    "say": "Ones row, then the 0, then the tens row, then add.",
    "ask": "What is 24 × 12?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Check your answer against the estimate.",
    "ask": "What is 67 × 24?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Check each partial product.",
    "ask": "What is Tiny's mistake?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Estimate first: 400 × 50 is 20,000.",
    "ask": "What is 356 × 47?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Estimate first: 50 × 60 is 3,000.",
    "ask": "Why is Kim wrong?",
    "look_for": {

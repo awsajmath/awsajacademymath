@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Draw lines and angles accurately",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Draw_lines_and_angles_accurately-exit-1",
+   "n": 1,
+   "prompt": "Use a protractor. Draw a 75° angle on the line.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Use a protractor. Draw a 75° angle on the line.\" Point to the picture.",
+   "ccss": "4.G.A.1, 4.MD.C.6",
+   "source_lesson": {
+    "title": "Draw lines and angles accurately",
+    "url": "lessons/g4-draw-lines-and-angles-accurately/",
+    "problem": "Exit 1"
+   },
+   "answer": "An acute angle of 75° (within 2°)",
+   "answer_full": "An acute angle of 75° (within 2°)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 225\" width=\"360\" height=\"225\"><line x1=\"30\" y1=\"201\" x2=\"330\" y2=\"201\" stroke=\"#222\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"201\" r=\"6\" fill=\"#e0461f\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we draw 75° alone.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Draw_lines_and_angles_accurately-exit-2",
+   "n": 2,
+   "prompt": "You draw a 110° angle. Is it acute or obtuse? Circle one.",
+   "kind": "text",
+   "answer_line": "acute obtuse",
+   "read_aloud": "Say: \"You draw a 110° angle. Is it acute or obtuse? Circle one.\"",
+   "ccss": "4.G.A.1, 4.MD.C.6",
+   "source_lesson": {
+    "title": "Draw lines and angles accurately",
+    "url": "lessons/g4-draw-lines-and-angles-accurately/",
+    "problem": "Exit 2"
+   },
+   "answer": "obtuse (110° is bigger than 90°)",
+   "answer_full": "obtuse (110° is bigger than 90°)",
+   "work": "<p class=\"choices\"><span class=\"ch\">acute</span><span class=\"ch\">obtuse</span></p>",
+   "teacher": {
+    "introduce": "In this problem we use the right-angle check.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

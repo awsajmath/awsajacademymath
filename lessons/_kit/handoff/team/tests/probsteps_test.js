@@ -6,6 +6,8 @@
 //   too tall (the steps scroll and the current step's note is in view after each Next);
 // - coordinates (Tim, 5 Dec): the plane, start at 0, unit hops across (blue x, labeled), then up / down (red y, labeled),
 //   the point lights, then the pair is written (x blue, y red); never plain number boxes;
+// - the card's own picture (Tim, 5 Dec): "Count each plate" numbers the plates 1, 2, 3 under each, "Circle the square" rings
+//   it (green on the last step), colour words ring the objects of that colour; no problem with a picture uses plain boxes;
 // - both layouts (aplus, classic); a G2 and a G3 lesson with Regenerate matches, a lesson with paper steps; multi-part tabs.
 //   node lessons/_kit/handoff/team/tests/probsteps_test.js PORT [screenshot dir]
 // Serve the repo root first: python3 -m http.server PORT
@@ -200,6 +202,48 @@ const VIEW = () => {
       ok(m[1].kind === 'plane' && m[1].x === 7 && m[1].y === 2, `coordinates: the steps' moves give the point when no pair is written (${JSON.stringify(m[1])})`);
       ok(m[2].kind !== 'plane', `coordinates: an addition problem is not a plane (${m[2].kind})`);
     }
+    ok(!errs.length, `${tag}: no page errors (${errs.slice(0, 3).join(' | ')})`);
+    await ctx.close();
+  }
+  // the card's own picture (Tim, 5 Dec): a problem about its picture ("Count each plate", "Circle the square", "Find a red
+  // button") plays its steps on a copy of the card's picture: counted objects numbered 1, 2, 3 under each, the object named
+  // ringed (gold now, green on the last step), never plain number boxes when the card has a picture
+  const PIC = () => { const box = document.querySelector('.ps-layer'), svg = box && box.querySelector('.ps-part.ps-cur .ps-vis svg, .ps-part:last-child .ps-vis svg');
+    if (!svg) return null; const q = c => [...svg.querySelectorAll(c)];
+    return { pic: svg.classList.contains('ps-pic'), cnt: q('.ps-cnt').map(e => e.textContent), rings: q('.ps-ring').map(e => e.getAttribute('stroke')),
+      chips: !!box.querySelector('.ps-chips, .ps-eq'), st: window.AwsajSteps.state() }; };
+  const RES = '#2E7D32', NOW = '#C98A00';
+  for (const [slug, q, check] of [
+    ['k-add-equal-groups', 'wedo-3', v => [v[0].cnt.join(',') === '1,2,3,4' && v[0].rings.length === 4, v[1].rings.filter(c => c === NOW).length === 1 && v[1].st.pic.acts[1] === 'ring 1']],
+    ['k-1-less', 'warm-1', v => [v[1].rings.filter(c => c === NOW).length === 1, v[2].rings.filter(c => c === RES).length === 1 && v[2].st.pic.acts[2] === 'ring 1']],
+    ['k-1-less', 'warm-3', v => [v[0].rings.length === 3, v[2].rings.filter(c => c === RES).length === 1 && v[2].st.pic.acts[2] === 'ring 1']],
+    ['pk-identify-a-set', 'wedo-3', v => [v[0].rings.filter(c => c === NOW).length >= 1 && /^ring /.test(v[0].st.pic.acts[0]), v[2].rings.filter(c => c === NOW).length >= 1]]]) {
+    const tag = `card picture ${slug} ${q}`;
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); const errs = [];
+    p.on('pageerror', e => errs.push(e.message));
+    await p.goto(`http://127.0.0.1:${PORT}/lessons/${slug}/index.html`, { waitUntil: 'load' });
+    await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 30000 });
+    await p.evaluate(q => { const e = document.querySelector(`[data-q="${q}"]`), s = e && e.closest('section'), i = window.AwsajPlayer.slides.indexOf(s); if (i >= 0) window.AwsajPlayer.nav.go(i); }, q);
+    await wait(500);
+    const opened = await p.evaluate(q => window.AwsajSteps.open(q), q); await wait(500);
+    ok(opened === true, `${tag}: Steps opens (${opened})`);
+    const M = (await p.evaluate(PIC) || { st: { total: 0 } }).st.total, views = [];
+    for (let k = 0; k < M; k++) { views.push(await p.evaluate(PIC)); await p.evaluate(() => window.AwsajSteps.next()); await wait(150); }
+    ok(M >= 2 && views.every(x => x && x.pic && x.st.visual === 'pic' && !x.chips), `${tag}: every step draws the card's picture, never plain boxes (${views.map(x => x && x.st.visual)})`);
+    if (M >= 2 && views.every(Boolean)) check(views).forEach((c, i) => ok(c, `${tag}: check ${i + 1} (${JSON.stringify(views.map(x => [x.cnt, x.rings, x.st.pic && x.st.pic.acts]))})`));
+    // every problem in the lesson whose card has a picture: no step falls back to plain boxes
+    if (q === 'warm-1' || slug === 'pk-identify-a-set') {
+      const bad = await p.evaluate(async () => { const out = [];
+        for (const it of window.AwsajSteps.list()) { const e = document.querySelector(`[data-q="${it.q}"]`), c = e && e.closest('.wcell, .ccell, .ecell, section');
+          if (!c || !c.querySelector('.wvis svg, .pvis svg, .cvis svg, .evis svg')) continue;
+          if (await window.AwsajSteps.open(it.q) !== true) continue; const s = window.AwsajSteps.state(), vs = [];
+          for (let k = 0; k < s.total; k++) { vs.push(window.AwsajSteps.state().visual); window.AwsajSteps.next(); }
+          window.AwsajSteps.close(); if (vs.some(v => v === 'chips' || v === 'eq')) out.push(it.q + ':' + vs.join('/')); }
+        return out; });
+      ok(!bad.length, `card picture ${slug}: no problem with a picture falls back to plain boxes (${bad.join(' ')})`);
+    }
+    if (SHOTS) { await p.evaluate(() => window.AwsajSteps.startOver()); for (let k = 1; k <= M; k++) { await wait(500); await p.screenshot({ path: path.join(SHOTS, `8-steps-picture-${slug}-${q}-step${k}.png`) }); await p.evaluate(() => window.AwsajSteps.next()); } }
+    await p.evaluate(() => window.AwsajSteps.close());
     ok(!errs.length, `${tag}: no page errors (${errs.slice(0, 3).join(' | ')})`);
     await ctx.close();
   }

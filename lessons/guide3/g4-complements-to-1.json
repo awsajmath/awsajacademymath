@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 0.3 · 2: 0.12 + 0.88 and 0.21 + 0.79 · 3: 0.444 m; D = 0.556 m",
+    "right": "0.3",
     "mistake": "Circles 0.45 + 0.65: makes each digit add to 10."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 0.3 · 2: 0.12 + 0.88 and 0.21 + 0.79 · 3: 0.444 m; D = 0.556 m",
+    "right": "0.12 + 0.88 and 0.21 + 0.79",
     "mistake": "Circles 0.45 + 0.65: makes each digit add to 10."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "0.444 m; D = 0.556 m",
+    "mistake": "Circles 0.45 + 0.65: makes each digit add to 10."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 0.3 · 2: 0.12 + 0.88 and 0.21 + 0.79 · 3: 0.444 m; D = 0.556 m",
+    "mistake": "Circles 0.45 + 0.65: makes each digit add to 10."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What do we add to 0.58 to make 1?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "The hundredths must make 100.",
    "ask": "What do we add to 0.25 to make 1?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Find the bond to 100 first.",
    "ask": "What do we add to 0.64 to make 1?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Count how many places come after the point.",
    "ask": "What do we add to 0.01 to make 1?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "With 3 decimal places, make 1,000.",
    "ask": "What do we add to 0.236 to make 1?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "QR 1 is the whole, so find the part that is left.",
    "ask": "How much money is left?",
    "look_for": {

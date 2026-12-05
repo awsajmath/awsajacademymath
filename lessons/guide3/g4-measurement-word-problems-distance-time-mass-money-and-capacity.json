@@ -120,33 +120,15 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 50 km · 2: 35 minutes (20 + 15) · 3: 2 pounds · 32 ounces (12 ÷ 6 = 2, 2 × 16 = 32)",
+    "right": "50 km",
     "mistake": "2: Writes 75 minutes: subtracts 1140 from 1215 as if 1 hour is 100 minutes."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
-   "look_for": {
-    "right": "1: 50 km · 2: 35 minutes (20 + 15) · 3: 2 pounds · 32 ounces (12 ÷ 6 = 2, 2 × 16 = 32)",
-    "mistake": "2: Writes 75 minutes: subtracts 1140 from 1215 as if 1 hour is 100 minutes."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "How much juice is left?",
-   "look_for": {
-    "right": "1: 400 mL (3 × 200 = 600, 1,000 − 600 = 400) · 2: 6:55 a.m.",
-    "mistake": "Writes 997: takes 3 from 1,000 instead of 600 mL."
-   }
-  },
-  {
-   "n": 17,
    "say": "4 apples, all the same: multiply.",
    "ask": "What is the mass of 4 apples?",
    "look_for": {
@@ -155,7 +137,43 @@
    }
   },
   {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "35 minutes (20 + 15)",
+    "mistake": "2: Writes 75 minutes: subtracts 1140 from 1215 as if 1 hour is 100 minutes."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "2 pounds",
+    "mistake": "2: Writes 75 minutes: subtracts 1140 from 1215 as if 1 hour is 100 minutes."
+   }
+  },
+  {
    "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 50 km · 2: 600 g · 3: 35 minutes (20 + 15) · 4: 2 pounds · 32 ounces (12 ÷ 6 = 2, 2 × 16 = 32)",
+    "mistake": "2: Writes 75 minutes: subtracts 1140 from 1215 as if 1 hour is 100 minutes."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How much juice is left?",
+   "look_for": {
+    "right": "1: 400 mL (3 × 200 = 600, 1,000 − 600 = 400) · 2: 6:55 a.m.",
+    "mistake": "Writes 997: takes 3 from 1,000 instead of 600 mL."
+   }
+  },
+  {
+   "n": 20,
    "say": "Change 1 L to 1,000 mL first.",
    "ask": "How much water is left?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Add 3 groups, or multiply by 3.",
    "ask": "What is the cost of 3 notebooks?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Add 3/4 two times.",
    "ask": "What is the total distance?",
    "look_for": {
@@ -182,11 +200,11 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Find the cost first, then the change.",
    "ask": "What are the cost and the change?",
    "look_for": {
-    "right": "cost QR 13 · change QR 7 (6.50 × 2 = 13, 20 − 13 = 7)",
+    "right": "cost QR 13",
     "mistake": "Stops at the cost and forgets the change."
    }
   }

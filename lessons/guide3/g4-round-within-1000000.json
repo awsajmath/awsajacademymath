@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What does 230,000 round to?",
    "look_for": {
-    "right": "1: 200,000 · 2: 500,000 · 3: 800,000",
+    "right": "200,000",
     "mistake": "Writes 300,000 for 230,000: always rounds up."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What does 230,000 round to?",
    "look_for": {
-    "right": "1: 200,000 · 2: 500,000 · 3: 800,000",
+    "right": "500,000",
     "mistake": "Writes 300,000 for 230,000: always rounds up."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What does 230,000 round to?",
+   "look_for": {
+    "right": "800,000",
+    "mistake": "Writes 300,000 for 230,000: always rounds up."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What does 230,000 round to?",
+   "look_for": {
+    "right": "1: 200,000 · 2: 500,000 · 3: 800,000",
+    "mistake": "Writes 300,000 for 230,000: always rounds up."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 362,815 to the nearest 100,000 and 10,000?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "5 or more goes to the next multiple.",
    "ask": "What do 64,500 and 185,000 round to?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Halfway rounds to the next multiple.",
    "ask": "What do 612,000 and 450,000 round to?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Look one column to the right for each place.",
    "ask": "What is 432,442 to each place?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "350,000 is halfway, so it rounds up.",
    "ask": "Which number rounds to 300,000?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Find the digit that decides each one.",
    "ask": "Which sentence is true?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "650,000 rounds to 700,000.",
    "ask": "What are the smallest and greatest numbers?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Check if 8 boxes are enough.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -209,7 +227,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "A number rounded to 1,000 ends in 000.",
    "ask": "What does 82,519 round to?",
    "look_for": {
@@ -218,7 +236,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 27,
    "say": "Check if 8 boxes are enough.",
    "ask": "How many boxes does the cafe need?",
    "look_for": {

@@ -20,6 +20,8 @@ whole pixels) leaves it at 2.5 px.
                                          into the joined digit box at the grade size (DESIGN_RULES 1), keys with the
                                          digits in red, and fixes the visible "Pre-test", "Unit test", ... wording
                                          (assessment); no re-render, nothing else changes. Re-print with --pdf after.
+    python3 answer_boxes.py --nodec files...  a whole-number answer box with decimal circles (decimals elsewhere in the
+                                         problem) drawn again without them (Tim, 5 Dec evening). Re-print with --pdf.
     python3 answer_boxes.py --pdf files...  re-prints each page's PDF (x.html -> x.pdf) from the saved HTML with the
                                          sheet builder's own WeasyPrint set-up (render_sheet_weasy._patched), which
                                          gives the published PDF pixel for pixel. A key whose HTML carries the teacher
@@ -93,17 +95,11 @@ def points(html):
     grade = GRADE_OF.get(m.group(1)) if m else None
     def strip(m, dec=False):
         an = m.group(1)
-        if 'class="dpt' in m.group(0) or not ('.' in an or dec and ',' not in an): return m.group(0)
+        if 'class="dpt' in m.group(0) or '.' not in an: return m.group(0)   # Tim, 5 Dec evening: point answers only
         dsq = float(re.search(r'--dsq:([0-9.]+)mm', m.group(0)).group(1))
         return R2.digit_strip(an, grade, key='class="kd"' in m.group(0), k=dsq / R2.strip_sq(grade), dec=dec)
     SR = r'<span class="box dstrip" data-an="([^"]*)"[^>]*>(?:<span class="d(?:c|sep|pt)[^"]*"[^>]*>(?:<span class="kd">[^<]*</span>|[^<]*)</span>)*</span>'
-    # a problem with decimals in it: its whole-number answers get the (blank) circles too
-    out, pos = [], 0
-    for q, a, b in _cells(body):
-        c = body[a:b]
-        if re.search(r'\d\.\d', re.sub(r'<[^>]+>', '', re.sub(r'<svg\b.*?</svg>', ' ', c, flags=re.S))):
-            out.append(body[pos:a]); out.append(re.sub(SR, lambda m: strip(m, True), c)); pos = b
-    out.append(body[pos:]); body = ''.join(out)
+    # (Tim, 5 Dec evening: a whole-number answer in a problem with decimals gets no circles)
     body = re.sub(r'<span class="box dstrip" data-an="([^"]*)"[^>]*>(?:<span class="d(?:c|sep|pt)[^"]*"[^>]*>(?:<span class="kd">[^<]*</span>|[^<]*)</span>)*</span>', strip, body)
     body = re.sub(r'<span class="dsep">([^<]*)</span>', lambda m: f'<span class="dsep" data-c="{m.group(1)}">{m.group(1)}</span>', body)
     body = given_points(body)
@@ -309,6 +305,33 @@ def main(files):
     print(f'{n} page(s) restyled', file=sys.stderr)
 
 
+def nodec(html):
+    """Tim, 5 Dec evening: decimal circles only in a box whose answer has a decimal point. A whole-number answer box that
+    got the blank circles (a problem with decimals in it) is drawn again by the source: a sheet's digit strip with
+    render_sheet2.digit_strip at its own size, a slide's joined box with render_html.jbox's cells. No re-render."""
+    import render_sheet2 as R2
+    m = re.search(r'<body class="[^"]*\b(pk|k|g[1-5])\b', html)
+    grade = GRADE_OF.get(m.group(1)) if m else None
+    SR = (r'<span class="box dstrip" data-an="([^"]*)"[^>]*>((?:<span class="d(?:c|sep|pt)[^"]*"[^>]*>'
+          r'(?:<span class="kd">[^<]*</span>|[^<]*)</span>)*)</span>')
+    def strip(m):
+        an, inner = m.group(1), m.group(2)
+        if '.' in an or 'class="dpt' not in inner or not grade: return m.group(0)
+        dsq = float(re.search(r'--dsq:([0-9.]+)mm', m.group(0)).group(1))
+        return R2.digit_strip(an, grade, key='class="kd"' in inner, k=dsq / R2.strip_sq(grade))
+    html = re.sub(SR, strip, html)
+    JR = (r'(<span class="jbox" data-an="([^"]*)"[^>]*>)((?:<span class="j[dsp][^"]*"[^>]*>'
+          r'(?:<span class="kd[^"]*">[^<]*</span>|[^<]*)</span>)*)</span>')
+    def jb(m):
+        an, inner = m.group(2), m.group(3)
+        if '.' in an or 'class="jp' not in inner: return m.group(0)
+        kd = (re.search(r'<span class="(kd[^"]*)">', inner) or [None, 'kd ans'])[1]
+        cells = ''.join(f'<span class="js" data-c="{c}"></span>' if not c.isdigit() else
+                        f'<span class="jd"><span class="{kd}">{c}</span></span>' for c in an)
+        return m.group(1) + cells + '</span>'
+    return re.sub(JR, jb, html)
+
+
 if __name__ == '__main__':
     if sys.argv[1:2] == ['--points']:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -323,6 +346,12 @@ if __name__ == '__main__':
             kf = re.sub(r'(?<!-key)\.html$', '-key.html', f)          # the paper's key gives the answers its boxes lack
             if os.path.exists(kf): h = fill_answers(h, key_answers(open(kf, encoding='utf-8').read()))
             h2 = digits(h, key=f.endswith('-key.html'))
+            if h2 != h: open(f, 'w', encoding='utf-8', newline='').write(h2); print(f)
+    elif sys.argv[1:2] == ['--nodec']:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        for f in sys.argv[2:]:
+            h = open(f, encoding='utf-8', newline='').read()
+            h2 = nodec(h)
             if h2 != h: open(f, 'w', encoding='utf-8', newline='').write(h2); print(f)
     elif sys.argv[1:2] == ['--pdf']:
         from weasyprint.text.fonts import FontConfiguration

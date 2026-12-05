@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find emergent features (e.g., units digit cycle)",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Find_emergent_features-exit-1",
+   "n": 1,
+   "prompt": "Start at 2. Add 3. Write O or E. What do you notice?",
+   "kind": "text",
+   "answer_line": "Alternate All odd All even",
+   "read_aloud": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture.",
+   "ccss": "4.OA.C.5",
+   "source_lesson": {
+    "title": "Find emergent features (e.g., units digit cycle)",
+    "url": "lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
+    "problem": "Exit 1"
+   },
+   "answer": "11, 14. E, O, E, O, E: odd and even alternate.",
+   "answer_full": "11, 14. E, O, E, O, E: odd and even alternate.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 442 190\" width=\"442\" height=\"190\"><svg x=\"0.0\" y=\"0\" width=\"442.0\" height=\"122.0\" viewBox=\"0 0 442 122\"><rect data-cell=\"0\" x=\"78\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"110.0\" y=\"94.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"><tspan fill=\"#E08A1E\">2</tspan></text><rect data-cell=\"0\" x=\"152\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"184.0\" y=\"94.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"><tspan fill=\"#E08A1E\">5</tspan></text><rect data-cell=\"0\" x=\"226\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"258.0\" y=\"94.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"><tspan fill=\"#E08A1E\">8</tspan></text><rect data-cell=\"0\" x=\"300\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"374\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><path d=\"M113,50 Q147,22 181,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"/><polygon points=\"180.8,50.0 166.3,47.1 175.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"147.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 3</text><path d=\"M187,50 Q221,22 255,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"/><polygon points=\"254.8,50.0 240.3,47.1 249.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"221.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 3</text><path d=\"M261,50 Q295,22 329,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"/><polygon points=\"328.8,50.0 314.3,47.1 323.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"295.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 3</text><path d=\"M335,50 Q369,22 403,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"/><polygon points=\"402.8,50.0 388.3,47.1 397.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"369.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 3</text><text x=\"4.0\" y=\"92.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\"> </text></svg><svg x=\"0.0\" y=\"128.0\" width=\"442.0\" height=\"62.0\" viewBox=\"0 0 442 62\"><rect data-cell=\"0\" x=\"78\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"152\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"226\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"300\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"374\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"4.0\" y=\"38.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\">O or E</text></svg></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">Alternate</span><span class=\"ch\">All odd</span><span class=\"ch\">All even</span></p>",
+   "teacher": {
+    "introduce": "In this problem we write O or E and say what we notice.",
+    "ell": "Read the prompt aloud. Frame: “I notice ___.”",
+    "tier2": "Allow counters."
+   }
+  },
+  {
+   "id": "G4_Find_emergent_features-exit-2",
+   "n": 2,
+   "prompt": "Start at 4. Add 4. Write the units digits.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Start at 4. Add 4. Write the units digits.\" Point to the picture.",
+   "ccss": "4.OA.C.5",
+   "source_lesson": {
+    "title": "Find emergent features (e.g., units digit cycle)",
+    "url": "lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
+    "problem": "Exit 2"
+   },
+   "answer": "12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat.",
+   "answer_full": "12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 442 190\" width=\"442\" height=\"190\"><svg x=\"0.0\" y=\"0\" width=\"442.0\" height=\"122.0\" viewBox=\"0 0 442 122\"><rect data-cell=\"0\" x=\"78\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"110.0\" y=\"94.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"><tspan fill=\"#E08A1E\">4</tspan></text><rect data-cell=\"0\" x=\"152\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"184.0\" y=\"94.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"><tspan fill=\"#E08A1E\">8</tspan></text><rect data-cell=\"0\" x=\"226\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"300\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"374\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><path d=\"M113,50 Q147,22 181,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"/><polygon points=\"180.8,50.0 166.3,47.1 175.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"147.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 4</text><path d=\"M187,50 Q221,22 255,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"/><polygon points=\"254.8,50.0 240.3,47.1 249.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"221.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 4</text><path d=\"M261,50 Q295,22 329,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"/><polygon points=\"328.8,50.0 314.3,47.1 323.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"295.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 4</text><path d=\"M335,50 Q369,22 403,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"/><polygon points=\"402.8,50.0 388.3,47.1 397.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"369.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 4</text><text x=\"4.0\" y=\"92.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\"> </text></svg><svg x=\"0.0\" y=\"128.0\" width=\"442.0\" height=\"62.0\" viewBox=\"0 0 442 62\"><rect data-cell=\"0\" x=\"78\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"152\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"226\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"300\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"374\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"4.0\" y=\"38.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\">units</text></svg></svg>",
+   "teacher": {
+    "introduce": "In this problem we write the units digits for + 4.",
+    "ell": "Frame: “The units digits go ___.”",
+    "tier2": "Allow a hundred square."
+   }
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Use known facts to add and subtract decimals within 1",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Use_known_facts_to_add_and_subtract_decimals_within_1-exit-1",
+   "n": 1,
+   "prompt": "I know 56 + 12 = 68. Use it to add.",
+   "kind": "text",
+   "answer_line": "0.56 + 0.12 = ___",
+   "read_aloud": "Say: \"I know 56 + 12 = 68. Use it to add.\"",
+   "ccss": "4.NBT.B.4, 5.NBT.B.7",
+   "source_lesson": {
+    "title": "Use known facts to add and subtract decimals within 1",
+    "url": "lessons/g4-use-known-facts-to-add-and-subtract-decimals-within-1/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.68",
+   "answer_full": "0.68",
+   "work": "<p class=\"frame\">0.56 + 0.12 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we use a known fact.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Use_known_facts_to_add_and_subtract_decimals_within_1-exit-2",
+   "n": 2,
+   "prompt": "Add. Think: tenths with tenths.",
+   "kind": "text",
+   "answer_line": "0.5 + 0.12 = ___",
+   "read_aloud": "Say: \"Add. Think: tenths with tenths.\"",
+   "ccss": "4.NBT.B.4, 5.NBT.B.7",
+   "source_lesson": {
+    "title": "Use known facts to add and subtract decimals within 1",
+    "url": "lessons/g4-use-known-facts-to-add-and-subtract-decimals-within-1/",
+    "problem": "Exit 2"
+   },
+   "answer": "0.62",
+   "answer_full": "0.62",
+   "work": "<p class=\"frame\">0.5 + 0.12 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem the places differ.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

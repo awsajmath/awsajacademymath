@@ -160,6 +160,26 @@ module.exports = {
       const hi = N + d;
       return { answer: [H.fmt(N - d), H.fmt(hi)], score: [d === 1 ? (hi <= 20 ? 0 : 1) : d === 10 && hi <= 100 ? 2 : 3, d === 100 ? 1 : 0, hi <= 10 ? 0 : 1] };
     },
+    addsub_pwmodel(p, H) {
+      const pic = p.picture, tx = (name) => texts(H.part(pic, name))[0];
+      const w = n(tx('whole')), circle = (name) => /<circle cx="([\d.]+)" cy="([\d.]+)" r="([\d.]+)"/.exec(H.part(pic, name)).slice(1).map(Number);
+      const slots = [...pic.matchAll(/<foreignObject data-slot="(\d)" x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"/g)].map((x) => [+x[2] + +x[4] / 2, +x[3] + +x[5] / 2, +x[4], +x[5]]);
+      const given = ['part1', 'part2'].map((k) => tx(k)), empty = given.map((g) => g == null);
+      H.ok(p.prompt === 'Complete the part-whole model.' && p.frame === '' && p.meta.slots === slots.length, 'addsub_pwmodel: the boxes are in the picture');
+      H.ok(slots.length === empty.filter(Boolean).length && slots.length >= 1 && empty[1], 'addsub_pwmodel: one box in each empty part circle');
+      ['part1', 'part2'].filter((k, i) => empty[i]).forEach((k, i) => {
+        const c = circle(k), sl = slots[i];
+        H.ok(Math.abs(sl[0] - c[0]) < 0.5 && Math.abs(sl[1] - c[1]) < 0.5 && Math.hypot(sl[2] / 2, sl[3] / 2) <= c[2], 'addsub_pwmodel: the box sits inside its part circle');
+      });
+      const wc = circle('whole'), p1 = circle('part1'), p2 = circle('part2');
+      H.ok(wc[1] < p1[1] && p1[1] === p2[1] && p1[0] < wc[0] && wc[0] < p2[0], 'addsub_pwmodel: the whole on top, the parts below');
+      const unit = w >= 100 ? 100 : 10;
+      let ans;
+      if (slots.length === 2) ans = [H.fmt(w - w % unit), H.fmt(w % unit)];
+      else { const a = n(given[0]); H.ok(a % unit === 0 && a > 0 && a < w, 'addsub_pwmodel: the given part is a whole number of ' + (unit === 100 ? 'hundreds' : 'tens')); ans = [H.fmt(w - a)]; }
+      H.ok(ans.every((x) => n(x) > 0), 'addsub_pwmodel: every part is more than 0');
+      return { answer: ans, score: [w < 20 ? 0 : w < 100 ? 1 : 2, w < 20 ? slots.length - 1 : 2 - slots.length] };
+    },
     addsub_factfamily(p, H) {
       const pm = /^Complete the fact family for ([\d,]+), ([\d,]+) and ([\d,]+)\.$/.exec(p.prompt), a = n(pm[1]), b = n(pm[2]), w = n(pm[3]);
       H.ok(a + b === w, 'addsub_factfamily: the parts make the whole');

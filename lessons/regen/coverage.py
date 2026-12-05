@@ -80,19 +80,23 @@ EXCLUDE_ANSWER = {"tensones": re.compile(r"^\s*0 tens", re.I)}
 # wording ("True or False", "Tiny", "Match", "Sort", "Estimate") is what NOT_YET holds back. Each file:
 #   {"rules": [{"type": t, "match": regex, "exclude"?: regex, "grades": "K G1 ...",
 #               "number"?: regex with one group (the problem's own number, for its tier),
-#               "params"?: {name: [regex, group, "int" | "str"]} (or a fixed value)}]}
+#               "params"?: {name: [regex, group, "int" | "str"]} (or a fixed value),
+#               "answer"?: a regex the lesson's own answer must match}]}
 FAMILY_RULES = []
 for _f in sorted((Path(__file__).resolve().parent / "types").glob("*_rules.json")):
     for _r in json.loads(_f.read_text())["rules"]:
         FAMILY_RULES.append(dict(_r, family=_f.stem.replace("_rules", ""), match_rx=re.compile(_r["match"], re.I),
-                                 exclude_rx=re.compile(_r["exclude"], re.I) if _r.get("exclude") else None))
+                                 exclude_rx=re.compile(_r["exclude"], re.I) if _r.get("exclude") else None,
+                                 answer_rx=re.compile(_r["answer"], re.I) if _r.get("answer") else None))
 FAMILY_BY_TYPE = {}
 for _r in FAMILY_RULES:
     FAMILY_BY_TYPE.setdefault(_r["type"], []).append(_r)
 
 
-def family_rule(text, grade):
+def family_rule(text, grade, answer=""):
     for r in FAMILY_RULES:
+        if r["answer_rx"] and not r["answer_rx"].search(answer or ""):
+            continue  # the rule also reads the lesson's own answer (part-whole: "40 · 8")
         if r["match_rx"].search(text) and not (r["exclude_rx"] and r["exclude_rx"].search(text)):
             return r if grade in r["grades"].split() else None
     return None
@@ -138,7 +142,7 @@ GRADES = {"count": "PK K G1", "moreless": "K G1 G2 G3 G4 G5", "tensones": "K G1 
 
 
 def classify(text, grade, answer=""):
-    fr = family_rule(text, grade)
+    fr = family_rule(text, grade, answer)
     if fr:
         return fr["type"]
     if any(r["match_rx"].search(text) for r in FAMILY_RULES):

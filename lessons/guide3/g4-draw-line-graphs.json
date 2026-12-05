@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Where do you plot (3, 4)?",
    "look_for": {
-    "right": "A: 20, 25 · B: 3 across, 4 up. · C: 51",
+    "right": "5: 20, 25 · 6: 3 across, 4 up. · 7: 51",
     "mistake": "Plots 4 across and 3 up: swaps the numbers."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Where do you plot (3, 4)?",
    "look_for": {
-    "right": "A: 20, 25 · B: 3 across, 4 up. · C: 51",
+    "right": "5: 20, 25 · 6: 3 across, 4 up. · 7: 51",
     "mistake": "Plots 4 across and 3 up: swaps the numbers."
    }
   },
@@ -114,30 +114,75 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: points (0, 2) to (5, 14) joined · 2: a) horizontal · 3: 60, 80 · 4: points 24, 27, 30, 33, 35, 34 joined · 5: c) 100s · 6: axis 0 to 50 in 5s, titles hour and water, points going down",
+    "right": "points (0, 2) to (5, 14) joined",
     "mistake": "Plots up first, then across."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
    "look_for": {
-    "right": "1: points (0, 2) to (5, 14) joined · 2: a) horizontal · 3: 60, 80 · 4: points 24, 27, 30, 33, 35, 34 joined · 5: c) 100s · 6: axis 0 to 50 in 5s, titles hour and water, points going down",
-    "mistake": "Plots up first, then across."
+    "right": "a) horizontal",
+    "mistake": "Answers without using the picture or the numbers in the problem."
    }
   },
   {
    "n": 15,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "Which scale is best for 4, 7, 9 and 12?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: a) 1s · 2: points (1, 3), (2, 5), (3, 4), (4, 8) joined",
-    "mistake": "Picks b) 10s: the points are too close to read."
+    "right": "60, 80",
+    "mistake": "Plots up first, then across."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "points 24, 27, 30, 33, 35, 34 joined",
+    "mistake": "Plots up first, then across."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "c) 100s",
+    "mistake": "Plots up first, then across."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "axis 0 to 50 in 5s, titles hour and water, points going down",
+    "mistake": "Plots up first, then across."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: Points (0, 2), (1, 4), (2, 7), (3, 9), (4, 12), (5, 14) joined. · 2: a) horizontal · 3: 60, 80 · 4: Points 24, 27, 30, 33, 35, 34 plotted above each time and joined. · 5: c) 100s · 6: Vertical axis 0, 5, 10 ... 50. Titles: hour, water (liters). Points joined, going down.",
+    "mistake": "Plots up first, then across."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which scale is best for 4, 7, 9 and 12?",
+   "look_for": {
+    "right": "1: a) 1s · 2: Points (1, 3), (2, 5), (3, 4), (4, 8) joined.",
+    "mistake": "Picks b) 10s: the points are too close to read."
+   }
+  },
+  {
+   "n": 21,
    "say": "Look at the jump between each pair of numbers on Ali's scale.",
    "ask": "What did Ali miss?",
    "look_for": {
@@ -146,7 +191,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "First make the table, then find when it is 0.",
    "ask": "When is the tank empty?",
    "look_for": {

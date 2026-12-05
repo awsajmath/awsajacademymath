@@ -1310,9 +1310,9 @@ def digit_strip(an, grade, style='', k=1, key=None, dec=False):
     in red (an answer key; default the module's KEY)."""
     key = KEY if key is None else key
     S = strip_sq(grade, k)
-    if '.' in an or dec and ',' not in an:
-        # dec: a whole-number answer in a problem with decimals gets the circles too (none filled), so the circles never
-        # tell a student whether the answer has a point
+    if '.' in an:
+        # Tim, 5 Dec evening: circles only in a box whose answer has a decimal point (dec, decimals elsewhere in the
+        # problem, no longer gives a whole-number answer circles)
         # a decimal answer (Tim, 4 Dec): a blank circle on EVERY divider, no printed point, so the place of the point is
         # not given away; the student fills one in. A key fills the right one red.
         ds, at = [c for c in an if c.isdigit()], len(an.split('.')[0].replace(',', ''))

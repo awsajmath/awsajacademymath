@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Area of rectangles",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Area_of_rectangles-exit-1",
+   "n": 1,
+   "prompt": "Find the area of the rectangle.",
+   "kind": "text",
+   "answer_line": "___ × ___ = ___\nArea = ___ square cm",
+   "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture.",
+   "ccss": "4.MD.A.3, 3.MD.C.7",
+   "source_lesson": {
+    "title": "Area of rectangles",
+    "url": "lessons/g4-area-of-rectangles/",
+    "problem": "Exit 1"
+   },
+   "answer": "7 × 6 = 42. 42 square cm.",
+   "answer_full": "7 × 6 = 42. 42 square cm.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 341.6 236\" width=\"341.6\" height=\"236\"><polygon points=\"86.8,46.0 254.8,46.0 254.8,190.0 86.8,190.0\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M86.8,62.0 L102.8,62.0 L102.8,46.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M238.8,46.0 L238.8,62.0 L254.8,62.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M254.8,174.0 L238.8,174.0 L238.8,190.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M102.8,190.0 L102.8,174.0 L86.8,174.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"170.8\" y=\"231.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7 cm</text><text x=\"304.2\" y=\"130.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6 cm</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span></p><p class=\"frame\">Area = <span class=\"box\"></span> square&nbsp;cm</p>",
+   "teacher": {
+    "introduce": "In this problem we use the rule alone.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Area_of_rectangles-exit-2",
+   "n": 2,
+   "prompt": "A garden is 10 m long and 3 m wide. Find the area.",
+   "kind": "text",
+   "answer_line": "___ × ___ = ___\nArea = ___ square m",
+   "read_aloud": "Say: \"A garden is 10 m long and 3 m wide. Find the area.\"",
+   "ccss": "4.MD.A.3, 3.MD.C.7",
+   "source_lesson": {
+    "title": "Area of rectangles",
+    "url": "lessons/g4-area-of-rectangles/",
+    "problem": "Exit 2"
+   },
+   "answer": "10 × 3 = 30. 30 square m.",
+   "answer_full": "10 × 3 = 30. 30 square m.",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span></p><p class=\"frame\">Area = <span class=\"box\"></span> square&nbsp;m</p>",
+   "teacher": {
+    "introduce": "In this problem there is no picture.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

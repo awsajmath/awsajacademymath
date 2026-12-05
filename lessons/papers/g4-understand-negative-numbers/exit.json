@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Understand negative numbers",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Understand_negative_numbers-exit-1",
+   "n": 1,
+   "prompt": "Read the temperature.",
+   "kind": "text",
+   "answer_line": "___ °C",
+   "read_aloud": "Say: \"Read the temperature.\" Point to the picture.",
+   "ccss": "6.NS.C.6",
+   "source_lesson": {
+    "title": "Understand negative numbers",
+    "url": "lessons/g4-understand-negative-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "−5 °C",
+   "answer_full": "−5 °C",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 137\" width=\"600\" height=\"137\"><rect x=\"40\" y=\"31.0\" width=\"548\" height=\"30\" rx=\"15\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\" data-cell=\"0\"/><circle cx=\"40\" cy=\"46\" r=\"30\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"3\" data-cell=\"0\"/><rect x=\"40\" y=\"38.0\" width=\"86.3\" height=\"16\" fill=\"#d62828\" data-cell=\"0\"/><circle cx=\"40\" cy=\"46\" r=\"22\" fill=\"#d62828\" data-cell=\"0\"/><line x1=\"86.0\" y1=\"61.0\" x2=\"86.0\" y2=\"87.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"86.0\" y=\"123.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">−6</text><line x1=\"126.3\" y1=\"61.0\" x2=\"126.3\" y2=\"77.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"166.7\" y1=\"61.0\" x2=\"166.7\" y2=\"87.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"166.7\" y=\"123.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">−4</text><line x1=\"207.0\" y1=\"61.0\" x2=\"207.0\" y2=\"77.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"247.3\" y1=\"61.0\" x2=\"247.3\" y2=\"87.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"247.3\" y=\"123.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">−2</text><line x1=\"287.7\" y1=\"61.0\" x2=\"287.7\" y2=\"77.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"328.0\" y1=\"61.0\" x2=\"328.0\" y2=\"87.0\" stroke=\"#222\" stroke-width=\"5\"/><text x=\"328.0\" y=\"123.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"368.3\" y1=\"61.0\" x2=\"368.3\" y2=\"77.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"408.7\" y1=\"61.0\" x2=\"408.7\" y2=\"87.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"408.7\" y=\"123.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"449.0\" y1=\"61.0\" x2=\"449.0\" y2=\"77.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"489.3\" y1=\"61.0\" x2=\"489.3\" y2=\"87.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"489.3\" y=\"123.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"529.7\" y1=\"61.0\" x2=\"529.7\" y2=\"77.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"570.0\" y1=\"61.0\" x2=\"570.0\" y2=\"87.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"570.0\" y=\"123.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"594.0\" y=\"23.0\" font-family=\"Andika, sans-serif\" font-size=\"27.200000000000003\" font-weight=\"700\" fill=\"#555\" text-anchor=\"end\">°C</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> °C</p>",
+   "teacher": {
+    "introduce": "In this problem we read a temperature below 0.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Understand_negative_numbers-exit-2",
+   "n": 2,
+   "prompt": "Which is colder, −1 °C or −6 °C? Circle it. Explain.",
+   "kind": "text",
+   "answer_line": "−1 °C −6 °C\n___ is further below 0.",
+   "read_aloud": "Say: \"Which is colder, −1 °C or −6 °C? Circle it. Explain.\"",
+   "ccss": "6.NS.C.6",
+   "source_lesson": {
+    "title": "Understand negative numbers",
+    "url": "lessons/g4-understand-negative-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "−6 °C. −6 is further below 0.",
+   "answer_full": "−6 °C. −6 is further below 0.",
+   "work": "<p class=\"frame\"><span class=\"pick\">−1 °C</span> <span class=\"pick\">−6 °C</span></p><p class=\"frame\"><span class=\"box\"></span> is further below 0.</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 2 temperatures.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

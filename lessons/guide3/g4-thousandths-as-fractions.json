@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What fraction is shaded in problem 1?",
    "look_for": {
-    "right": "1: 35/1000 · 2: 310/1000 · 3: 6/10 + 8/100 + 5/1000 · 4: True. False ( 1/100 = 10/1000 > 7/1000 ).",
+    "right": "35/1000",
     "mistake": "Writes 35/100 for problem 1: counts the thin parts as hundredths."
    }
   },
@@ -132,12 +132,39 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What fraction is shaded in problem 1?",
    "look_for": {
-    "right": "1: 35/1000 · 2: 310/1000 · 3: 6/10 + 8/100 + 5/1000 · 4: True. False ( 1/100 = 10/1000 > 7/1000 ).",
+    "right": "310/1000",
     "mistake": "Writes 35/100 for problem 1: counts the thin parts as hundredths."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What fraction is shaded in problem 1?",
+   "look_for": {
+    "right": "6/10 + 8/100 + 5/1000",
+    "mistake": "Writes 35/100 for problem 1: counts the thin parts as hundredths."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change 1/100 into thousandths first.",
+   "ask": "Which is greater?",
+   "look_for": {
+    "right": "True. False ( 1/100 = 10/1000 > 7/1000 ).",
+    "mistake": "Circles 7/1000: compares only the top numbers."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What fraction is shaded in problem 1?",
+   "look_for": {
+    "right": "1: 35/1000 · 2: 310/1000 · 3: 6/10 + 8/100 + 5/1000 · 4: True. False ( 1/100 = 10/1000 > 7/1000 ).",
+    "mistake": "Writes 35/100 for problem 1: counts the thin parts as hundredths."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "How do we partition 243/1000?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "Count the counters in each column.",
    "ask": "What is the fraction, partitioned?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Use 10 thousandths = 1 hundredth to help you.",
    "ask": "What are 1/100 and 3/10 in thousandths?",
    "look_for": {
@@ -164,16 +191,7 @@
    }
   },
   {
-   "n": 19,
-   "say": "1/100 is the same as 10/1000.",
-   "ask": "Which is greater than 1/100?",
-   "look_for": {
-    "right": "b) 15/1000",
-    "mistake": "Circles a) 9/1000: thinks 9 is greater than 1, like Sam."
-   }
-  },
-  {
-   "n": 20,
+   "n": 22,
    "say": "1 hundredth was exchanged for 10 thousandths.",
    "ask": "What is the missing part?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Change 1/100 into thousandths first.",
    "ask": "Which is greater?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "1 hundredth was exchanged for 10 thousandths.",
    "ask": "What is the missing part?",
    "look_for": {
@@ -200,12 +218,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Change 1/100 into thousandths.",
    "ask": "Do you agree with Sam?",
    "look_for": {
     "right": "Disagree. 1/100 = 10/1000, and 10/1000 > 9/1000.",
     "mistake": "Agrees with Sam: compares only the top numbers."
+   }
+  },
+  {
+   "n": 26,
+   "say": "1/100 is the same as 10/1000.",
+   "ask": "Which is greater than 1/100?",
+   "look_for": {
+    "right": "b) 15/1000",
+    "mistake": "Circles a) 9/1000: thinks 9 is greater than 1, like Sam."
    }
   }
  ]

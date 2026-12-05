@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 4/10 = 0.4 · 2: 2/4; 0.5 and 0.75 · 3: 45/100 = 0.45 · 4: False (1/5 = 0.2). True.",
+    "right": "4/10 = 0.4",
     "mistake": "Copies the digits: writes 3/4 = 0.34."
    }
   },
@@ -132,12 +132,39 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 4/10 = 0.4 · 2: 2/4; 0.5 and 0.75 · 3: 45/100 = 0.45 · 4: False (1/5 = 0.2). True.",
+    "right": "2/4; 0.5 and 0.75",
     "mistake": "Copies the digits: writes 3/4 = 0.34."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "45/100 = 0.45",
+    "mistake": "Copies the digits: writes 3/4 = 0.34."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "False (1/5 = 0.2). True.",
+    "mistake": "Copies the digits: writes 3/4 = 0.34."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 4/10 = 0.4 · 2: 2/4 ; 0.5 and 0.75 · 3: 45/100 = 0.45 · 4: False ( 1/5 = 0.2). True.",
+    "mistake": "Copies the digits: writes 3/4 = 0.34."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 1/4 as a decimal?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "Change each fraction to hundredths first.",
    "ask": "Which decimal matches each fraction?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "1 fifth is 0.2, so 4 fifths is 4 × 0.2.",
    "ask": "What is 4/5 as a decimal?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Change 3/4 into hundredths first.",
    "ask": "Which decimal is equal to 3/4?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Equivalent means the same value.",
    "ask": "How do you write 0.5 as a fraction in 2 ways?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Let's make 1/4 into hundredths.",
    "ask": "What is 1/4 as a decimal?",
    "look_for": {
@@ -191,7 +218,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 25,
    "say": "Count the equal intervals from 0 to 1.",
    "ask": "What are the fraction and decimal for the first mark?",
    "look_for": {

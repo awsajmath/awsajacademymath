@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply and divide decimals - missing values",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Multiply_and_divide_decimals_missing_values-exit-1",
+   "n": 1,
+   "prompt": "Find the missing number.",
+   "kind": "number",
+   "answer_line": "7.7 × ___ = 770",
+   "read_aloud": "Say: \"Find the missing number.\"",
+   "ccss": "5.NBT.A.2",
+   "source_lesson": {
+    "title": "Multiply and divide decimals - missing values",
+    "url": "lessons/g4-multiply-and-divide-decimals-missing-values/",
+    "problem": "Exit 1"
+   },
+   "answer": "100",
+   "answer_full": "100",
+   "work": "<p class=\"frame\">7.7 × <span class=\"box\"></span> = 770</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we find the missing number.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a place value chart."
+   }
+  },
+  {
+   "id": "G4_Multiply_and_divide_decimals_missing_values-exit-2",
+   "n": 2,
+   "prompt": "Find the start number.",
+   "kind": "text",
+   "answer_line": "___ ÷ 10 = 0.95",
+   "read_aloud": "Say: \"Find the start number.\"",
+   "ccss": "5.NBT.A.2",
+   "source_lesson": {
+    "title": "Multiply and divide decimals - missing values",
+    "url": "lessons/g4-multiply-and-divide-decimals-missing-values/",
+    "problem": "Exit 2"
+   },
+   "answer": "9.5 (check: 9.5 ÷ 10 = 0.95)",
+   "answer_full": "9.5 (check: 9.5 ÷ 10 = 0.95)",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> ÷ 10 = 0.95</p>",
+   "teacher": {
+    "introduce": "In this problem we find the start number.",
+    "ell": "Read it aloud. Point to the box.",
+    "tier2": "Allow a place value chart."
+   }
+  }
+ ]
+}

@@ -114,12 +114,57 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What is the perimeter of the triangle in problem 1?",
    "look_for": {
-    "right": "1: 18 · 2: 24 · 3: 24 · 4: 7 · 5: A, C, E and F (all sides equal: the square, hexagon, pentagon and rhombus) · 6: False. 2 sides are inside now. 10 + 5 + 10 + 5 = 30 cm.",
+    "right": "18",
     "mistake": "6: circles True: counts the 2 sides that are now inside the shape."
    }
   },
   {
    "n": 14,
+   "say": "Tick each side as you add it.",
+   "ask": "What is the perimeter of the triangle?",
+   "look_for": {
+    "right": "24 cm",
+    "mistake": "Writes 16 or 18: misses a side."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Tick each side as you add it.",
+   "ask": "What is the perimeter of the triangle?",
+   "look_for": {
+    "right": "24 cm",
+    "mistake": "Writes 16 or 18: misses a side."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the perimeter of the triangle in problem 1?",
+   "look_for": {
+    "right": "7",
+    "mistake": "6: circles True: counts the 2 sides that are now inside the shape."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "A, C, E and F (all sides equal: the square, hexagon, pentagon and rhombus)",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the perimeter of the triangle in problem 1?",
+   "look_for": {
+    "right": "False. 2 sides are inside now. 10 + 5 + 10 + 5 = 30 cm.",
+    "mistake": "6: circles True: counts the 2 sides that are now inside the shape."
+   }
+  },
+  {
+   "n": 19,
    "say": "Mark your own work with a colored pen.",
    "ask": "What is the perimeter of the triangle in problem 1?",
    "look_for": {
@@ -128,7 +173,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the perimeter of the regular pentagon?",
    "look_for": {
@@ -137,7 +182,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 21,
    "say": "Add all 4 sides of the rectangle.",
    "ask": "What is the perimeter of the rectangle?",
    "look_for": {
@@ -146,7 +191,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "First find 1 side, then the whole octagon.",
    "ask": "What is the perimeter of the octagon?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Tick each side as you add it.",
    "ask": "What is the perimeter of the triangle?",
    "look_for": {

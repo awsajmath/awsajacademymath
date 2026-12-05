@@ -3,12 +3,15 @@
 // difficulty score. Never p.values or p.meta.
 'use strict';
 
-const ITEMS = ['True', 'False'];
+const ITEMS = ['True', 'False'], YESNO = ['Yes', 'No'];
 const OP = '([+−×÷])';
 function sentence(p, H, num, what) {
-  H.ok(p.prompt === 'True or False?', what + ': the prompt is True or False?');
-  H.ok(JSON.stringify(p.choices && p.choices.items) === JSON.stringify(ITEMS), what + ': choices are True, False (in that order)');
+  // the lesson's own wording: "True or False?" (A True, B False) or "Is Noor right?" (A Yes, B No, params.ask 'yesno')
+  const yn = /^Is [A-Z][a-z]+ right\?$/.test(p.prompt);
+  H.ok(yn || p.prompt === 'True or False?', what + ': the prompt is True or False? or Is <name> right?');
+  H.ok(JSON.stringify(p.choices && p.choices.items) === JSON.stringify(yn ? YESNO : ITEMS), what + ': choices are ' + (yn ? 'Yes, No' : 'True, False') + ' (in that order)');
   H.ok(/^[A-Z][a-z]+ says:$/.test(p.story || ''), what + ': a name says the sentence');
+  if (yn) H.ok(p.prompt === 'Is ' + p.story.replace(' says:', '') + ' right?', what + ': the question names the one who says it');
   const m = new RegExp('^(' + num + ') ' + OP + ' (' + num + ') = (' + num + ')\\.$').exec(p.frame);
   H.ok(!!m, what + ': the sentence reads as expected (' + p.frame + ')');
   return m;
@@ -22,6 +25,25 @@ const D = (s) => { s = String(s).replace(/,/g, ''); const i = s.indexOf('.'); re
 const at = (x, dp) => x[0] * 10n ** BigInt(dp - x[1]);
 const carry = (a, b) => { while (a > 0 && b > 0) { if (a % 10 + b % 10 >= 10) return true; a = Math.floor(a / 10); b = Math.floor(b / 10); } return false; };
 const borrow = (a, b) => { while (b > 0) { if (a % 10 < b % 10) return true; a = Math.floor(a / 10); b = Math.floor(b / 10); } return false; };
+
+
+// checkall_*: every line read on its own by the one-sentence solver; rows style, True and False, both kinds present,
+// all lines different, the key names each false line's mistake
+function solveAll(base) {
+  return function (p, H) {
+    const c = p.choices, lines = p.frame.split('\n'), what = p.type;
+    H.ok(c && c.style === 'rows' && JSON.stringify(c.items) === JSON.stringify(ITEMS), what + ': rows of True, False');
+    H.ok(p.prompt === 'Circle True or False for each one.', what + ': the prompt asks for each one');
+    H.ok(lines.length === 3 && c.rows.length === 3 && lines.every((x, i) => x === c.rows[i].text), what + ': 3 lines, one per row');
+    H.ok(new Set(lines).size === lines.length, what + ': the lines are all different');
+    const res = lines.map((x, i) => module.exports.solve[base]({ prompt: 'True or False?', story: 'Noor says:', frame: x, choices: { items: ITEMS }, key: { mistake: c.rows[i].why || 'the line is true, worked out' } }, H));
+    const correct = res.map((x) => x.correct[0]);
+    H.ok(correct.some((x) => x === 0) && correct.some((x) => x === 1), what + ': True and False both appear');
+    H.ok(c.rows.every((x, i) => x.right !== 1 || (x.why && p.key.mistake.indexOf((i + 1) + ': False. ' + x.why) >= 0)), what + ': the key names the mistake in each false line');
+    return { answer: correct.map((x) => ITEMS[x]), correct, score: res.reduce((m, x) => (cmp(x.score, m) > 0 ? x.score : m), res[0].score) };
+  };
+}
+function cmp(a, b) { for (let i = 0; i < Math.max(a.length, b.length); i++) { if ((a[i] || 0) !== (b[i] || 0)) return (a[i] || 0) - (b[i] || 0); } return 0; }
 
 module.exports = {
   solve: {
@@ -83,7 +105,7 @@ module.exports = {
       return verdict(truth, [k], p, H, 'check_fraction');
     }
   },
-  PARAMS: {},
+  PARAMS: { checkall_addsub: [{}], checkall_multdiv: [{}], checkall_decimal: [{}], checkall_fraction: [{}], check_addsub: [{}, { ask: 'yesno' }], check_multdiv: [{}, { ask: 'yesno' }], check_decimal: [{}, { ask: 'yesno' }], check_fraction: [{}, { ask: 'yesno' }] },
   extra(H) {
     const R = H.R;
     for (const t of ['check_addsub', 'check_multdiv', 'check_decimal', 'check_fraction']) {
@@ -101,3 +123,4 @@ module.exports = {
     }
   }
 };
+for (const b of ['addsub', 'multdiv', 'decimal', 'fraction']) module.exports.solve['checkall_' + b] = solveAll('check_' + b);

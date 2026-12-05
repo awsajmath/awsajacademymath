@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is 5.36 − 3.5?",
    "look_for": {
-    "right": "1: 1.86 · 2: 3.35 · 3: b) 4.35 · 4: 32.56 g",
+    "right": "1.86",
     "mistake": "Writes 2.26: takes the top digit from the bottom."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5.36 − 3.5?",
    "look_for": {
-    "right": "1: 1.86 · 2: 3.35 · 3: b) 4.35 · 4: 32.56 g",
+    "right": "b) 4.35",
     "mistake": "Writes 2.26: takes the top digit from the bottom."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5.36 − 3.5?",
+   "look_for": {
+    "right": "32.56 g",
+    "mistake": "Writes 2.26: takes the top digit from the bottom."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5.36 − 3.5?",
+   "look_for": {
+    "right": "1: 5.36 − 3.50 = 1.86 · 2: b) 4.35 (8.00 − 3.65) · 3: 47.1 g; 47.10 − 14.54 = 32.56 g",
+    "mistake": "Writes 2.26: takes the top digit from the bottom."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 8.4 − 2.15?",
    "look_for": {
@@ -146,7 +164,16 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
+   "say": "Let's work this one out together, step by step.",
+   "ask": "What is your answer, and how do you know?",
+   "look_for": {
+    "right": "4.70 − 1.35 = 3.35",
+    "mistake": "Answers without using the picture or the numbers in the problem."
+   }
+  },
+  {
+   "n": 20,
    "say": "Write 1.8 as 1.80 and line up the points.",
    "ask": "What is 9.59 − 1.8?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Check all 4 calculations.",
    "ask": "Which calculations have the answer 2.5?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Write 2.6 as 2.60, then subtract.",
    "ask": "How long is the plank now?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Write 4.9 as 4.90 first.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Write 9.5 as 9.50 and exchange.",
    "ask": "What is 9.5 − 3.82?",
    "look_for": {

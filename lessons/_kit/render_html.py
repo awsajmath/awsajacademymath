@@ -99,7 +99,9 @@ def _box_mark(m):
 def jbox(an, key=False, dec=False):
     """the slide's joined answer box for the number an (key: the digits in red). A decimal answer: a circle on every
     divider (not a printed point), the right one red on an answer slide and when the answer is shown."""
-    if "." in an or dec and "," not in an:                     # dec: decimals in the problem (blank circles)
+    # Tim, 5 Dec evening: decimal circles only in a box whose answer has a decimal point (dec, decimals elsewhere in the
+    # problem, no longer gives a whole-number answer circles)
+    if "." in an:
         ds = [c for c in an if c.isdigit()]
         at = len(an.split(".")[0].replace(",", "")) if "." in an else -1   # the point comes after this many digits
         cells = ""

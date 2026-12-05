@@ -135,3 +135,11 @@ html.aplus[data-theme=dark] #guide .g3dot.on i{box-shadow:0 0 0 3px #1b2433,0 0 
 html.aplus[data-theme=dark] #guide .g3sof{color:#B8C6DA}
 html.aplus[data-theme=dark] #guide .g3stepl{background:#24324a;color:#E6EDF7}
 html.aplus[data-theme=dark] #guide .g3sync{background:#2c2410;color:#F2E6C4}
+/* PK4 to G2: Concrete/visual access with each problem (guide3.js cvDecorate), with its own close button */
+#guide details.gsupport.g3cv{border:2px solid #2E7D32;border-radius:12px;background:#f1f8f1;padding:4px 10px 8px;margin:0 0 8px}
+#guide details.gsupport.g3cv > summary{display:flex;align-items:center;gap:8px;font:700 17px Lexend,sans-serif;color:#14243a}
+#guide .g3cvx{margin-left:auto;flex:none;min-width:40px;min-height:40px;border:1.5px solid #5a6b80;border-radius:9px;background:#fff;color:#14243a;font:700 16px Lexend,sans-serif;cursor:pointer}
+#guide .g3cvx:hover,#guide .g3cvx:focus-visible{border-color:#1F5FA8;color:#1F5FA8}
+html.aplus[data-theme=dark] #guide details.gsupport.g3cv{background:#16261a;border-color:#4caf50}html.aplus[data-theme=dark] #guide details.gsupport.g3cv > summary{color:#E6EDF7}
+html.aplus[data-theme=dark] #guide .g3cvx{background:#1b2433;color:#E6EDF7}
+#guide details.gsupport.g3cv > summary::after{content:none}

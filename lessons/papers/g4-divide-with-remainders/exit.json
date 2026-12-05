@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide with remainders",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Divide_with_remainders-exit-1",
+   "n": 1,
+   "prompt": "Work out 8,407 ÷ 4. Use short division.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Work out 8,407 ÷ 4. Use short division.\" Point to the picture.",
+   "ccss": "4.NBT.B.6",
+   "source_lesson": {
+    "title": "Divide with remainders",
+    "url": "lessons/g4-divide-with-remainders/",
+    "problem": "Exit 1"
+   },
+   "answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3. 8,407 ÷ 4 = 2,101 r 3",
+   "answer_full": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3. 8,407 ÷ 4 = 2,101 r 3",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 374 142\" width=\"374\" height=\"142\"><rect x=\"4.0\" y=\"32.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"4.0\" y=\"84.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"56.0\" y=\"32.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"56.0\" y=\"84.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"108.0\" y=\"32.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"108.0\" y=\"84.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"160.0\" y=\"32.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"160.0\" y=\"84.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"212.0\" y=\"32.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"212.0\" y=\"84.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"264.0\" y=\"32.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"316.0\" y=\"32.0\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><text x=\"82.0\" y=\"24.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">Th</text><text x=\"134.0\" y=\"24.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">H</text><text x=\"186.0\" y=\"24.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">T</text><text x=\"238.0\" y=\"24.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">O</text><path d=\"M 56 132 L 56 84 L 264 84\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.5\"/><text x=\"30.0\" y=\"120.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"86.0\" y=\"120.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><text x=\"138.0\" y=\"120.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"190.0\" y=\"120.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"242.0\" y=\"120.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text><text x=\"290.0\" y=\"68.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">r</text><rect x=\"321\" y=\"37\" width=\"42\" height=\"42\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.2\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we divide 8,407 by 4.",
+    "ell": "Read the prompt aloud. Frame: “The remainder is ___.”",
+    "tier2": "Allow a multiplication chart."
+   }
+  },
+  {
+   "id": "G4_Divide_with_remainders-exit-2",
+   "n": 2,
+   "prompt": "Sam divides a number by 8. Sam gets a remainder of 9. Can Sam be right? Explain.",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Sam divides a number by 8. Sam gets a remainder of 9. Can Sam be right? Explain.\"",
+   "ccss": "4.NBT.B.6",
+   "source_lesson": {
+    "title": "Divide with remainders",
+    "url": "lessons/g4-divide-with-remainders/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. 9 has another group of 8 in it. The remainder must be less than 8 (7 at most).",
+   "answer_full": "No. 9 has another group of 8 in it. The remainder must be less than 8 (7 at most).",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we check the remainder Sam gets.",
+    "ell": "Frame: “Sam is not right because ___.”",
+    "tier2": "Allow counters."
+   }
+  }
+ ]
+}

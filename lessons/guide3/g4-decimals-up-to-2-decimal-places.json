@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 0.23 · 2: A on the 0.4 mark. B just past 0.5 (3 hundredths). C just after 0. D just before 0.9. · 3: 5.20. 0.25.",
+    "right": "0.23",
     "mistake": "Writes 0.52 as the greatest in problem 3: does not put the 5 in the ones."
    }
   },
@@ -123,12 +123,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 0.23 · 2: A on the 0.4 mark. B just past 0.5 (3 hundredths). C just after 0. D just before 0.9. · 3: 5.20. 0.25.",
+    "right": "A on the 0.4 mark. B just past 0.5 (3 hundredths). C just after 0. D just before 0.9.",
     "mistake": "Writes 0.52 as the greatest in problem 3: does not put the 5 in the ones."
    }
   },
   {
    "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "5.20. 0.25.",
+    "mistake": "Writes 0.52 as the greatest in problem 3: does not put the 5 in the ones."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 0.23 · 2: A on the 0.4 mark. B just past 0.5 (3 hundredths). C just after 0. D just before 0.9. · 3: 5.20. 0.25.",
+    "mistake": "Writes 0.52 as the greatest in problem 3: does not put the 5 in the ones."
+   }
+  },
+  {
+   "n": 17,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 0 ones, 5 tenths and 6 hundredths?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "No full column means 0 tenths.",
    "ask": "What is the shaded part as a decimal?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Look at the column of each digit, not the order.",
    "ask": "What is 6 hundredths and 8 tenths?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Find the point first, then count the columns.",
    "ask": "What is the value of the 4 in 8.04?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "A 0 at the end does not change the value.",
    "ask": "Is 3 tenths equal to 0.03?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Look at the column, not the order of the digits.",
    "ask": "Does 5.08 have 8 tenths?",
    "look_for": {

@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Millimeters and milliliters",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Millimetres_and_millilitres-exit-1",
+   "n": 1,
+   "prompt": "Convert.",
+   "kind": "number",
+   "answer_line": "15 L = ___ mL",
+   "read_aloud": "Say: \"Convert.\"",
+   "ccss": "4.MD.A.1",
+   "source_lesson": {
+    "title": "Millimeters and milliliters",
+    "url": "lessons/g4-millimetres-and-millilitres/",
+    "problem": "Exit 1"
+   },
+   "answer": "15,000 mL",
+   "answer_full": "15,000 mL",
+   "work": "<p class=\"frame\">15 L = <span class=\"box\"></span> mL</p>",
+   "boxes": 5,
+   "teacher": {
+    "introduce": "In this problem we convert L to mL.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Millimetres_and_millilitres-exit-2",
+   "n": 2,
+   "prompt": "Convert.",
+   "kind": "text",
+   "answer_line": "47,500 mm = ___ m",
+   "read_aloud": "Say: \"Convert.\"",
+   "ccss": "4.MD.A.1",
+   "source_lesson": {
+    "title": "Millimeters and milliliters",
+    "url": "lessons/g4-millimetres-and-millilitres/",
+    "problem": "Exit 2"
+   },
+   "answer": "47.5 m",
+   "answer_full": "47.5 m",
+   "work": "<p class=\"frame\">47,500 mm = <span class=\"box\"></span> m</p>",
+   "teacher": {
+    "introduce": "In this problem we convert mm to m.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 4/8 + 5/8 = 9/8 = 1 1/8 · 2: 5/6 + 2/6 = 7/6 = 1 1/6 · 3: 10/12 + 5/12 = 15/12 = 1 3/12 · 4: 6/10 + 5/10 + 6/10 = 17/10 = 1 7/10",
+    "right": "4/8 + 5/8 = 9/8 = 1 1/8",
     "mistake": "Adds the denominators: writes 6/10 for 1/2 + 5/8."
    }
   },
@@ -132,12 +132,39 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 4/8 + 5/8 = 9/8 = 1 1/8 · 2: 5/6 + 2/6 = 7/6 = 1 1/6 · 3: 10/12 + 5/12 = 15/12 = 1 3/12 · 4: 6/10 + 5/10 + 6/10 = 17/10 = 1 7/10",
+    "right": "5/6 + 2/6 = 7/6 = 1 1/6",
     "mistake": "Adds the denominators: writes 6/10 for 1/2 + 5/8."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "10/12 + 5/12 = 15/12 = 1 3/12",
+    "mistake": "Adds the denominators: writes 6/10 for 1/2 + 5/8."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "6/10 + 5/10 + 6/10 = 17/10 = 1 7/10",
+    "mistake": "Adds the denominators: writes 6/10 for 1/2 + 5/8."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 4/8 + 5/8 = 9/8 = 1 1/8 · 2: 5/6 + 2/6 = 7/6 = 1 1/6 · 3: 10/12 + 5/12 = 15/12 = 1 3/12 · 4: 6/10 + 5/10 + 6/10 = 17/10 = 1 7/10",
+    "mistake": "Adds the denominators: writes 6/10 for 1/2 + 5/8."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 3/4 + 5/12?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "3/5 is 6/10, so we add tenths.",
    "ask": "What is 3/5 + 7/10?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "2/3 is 6/9, so we add ninths.",
    "ask": "What is 7/9 + 2/3?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Add the two distances and write km.",
    "ask": "How far does Ali walk?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Change 2/3 to ninths first.",
    "ask": "What is the missing numerator?",
    "look_for": {

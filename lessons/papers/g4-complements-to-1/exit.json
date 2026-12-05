@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Complements to 1",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Complements_to_1-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "0.58 + ___ = 1\n58 + ___ = 100",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "5.NBT.B.7",
+   "source_lesson": {
+    "title": "Complements to 1",
+    "url": "lessons/g4-complements-to-1/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.42; 42",
+   "answer_full": "0.42; 42",
+   "work": "<p class=\"frame\">0.58 + <span class=\"box\"></span> = 1</p><p class=\"frame\">58 + <span class=\"box\"></span> = 100</p>",
+   "teacher": {
+    "introduce": "In this problem we find a complement in hundredths.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Complements_to_1-exit-2",
+   "n": 2,
+   "prompt": "A ribbon is 1 m long. One piece is 0.385 m. How long is the rest?",
+   "kind": "text",
+   "answer_line": "___ m",
+   "read_aloud": "Say: \"A ribbon is 1 m long. One piece is 0.385 m. How long is the rest?\"",
+   "ccss": "5.NBT.B.7",
+   "source_lesson": {
+    "title": "Complements to 1",
+    "url": "lessons/g4-complements-to-1/",
+    "problem": "Exit 2"
+   },
+   "answer": "0.615 m",
+   "answer_full": "0.615 m",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> m</p>",
+   "teacher": {
+    "introduce": "In this problem we find a complement in thousandths.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

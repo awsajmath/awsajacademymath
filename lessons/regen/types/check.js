@@ -2,7 +2,8 @@
  *
  * The lessons of the Addition and Subtraction, Multiplication and Division, and Fractions strands often ask
  * "Tiny says 548 + 30 = 848. Is Tiny right?" or "Circle True or False. 4.6 - 1.9 = 3.3". This family makes
- * that problem again: one number sentence, said by a checked Qatar name, answered from A True, B False.
+ * that problem again: one number sentence, said by a checked Qatar name, answered from A True, B False
+ * (params.ask 'yesno': "Is Noor right?" with A Yes, B No, when the lesson asks it that way).
  * True and false sentences are mixed about evenly by the seed. A false sentence is always a real common
  * mistake for its kind (no exchange carried, added to the wrong place, wrong number of zeros, added the
  * denominators ...), and the key names it with the right answer.
@@ -11,6 +12,7 @@
  *   check_multdiv   a x b = c, a / b = c      G2 to G5 (x2 and x5 facts ... division with a 0 in the answer)
  *   check_decimal   decimal sentences         G3 to G5 (tenths, mixed places, x and / by 10, 100, 1,000, decimal x decimal)
  *   check_fraction  fraction sentences        G4, G5   (same denominator, x a whole number, related denominators)
+ *   checkall_*      the same, 3 sentences on one card, True or False for each one (choices.style 'rows')
  *
  * The solver (check_solve.js) works out True or False from the sentence alone and sorts its kind.
  */
@@ -18,7 +20,7 @@
   'use strict';
   var Regen = (typeof module !== 'undefined' && module.exports) ? require('../regen.js') : root.Regen;
   var K = Regen.kit, ri = K.ri, fmt = K.fmt;
-  var ITEMS = ['True', 'False'], MINUS = '−', TIMES = '×', DIV = '÷';
+  var ITEMS = ['True', 'False'], YESNO = ['Yes', 'No'], MINUS = '−', TIMES = '×', DIV = '÷';
 
   // tiers a grade uses: each tier lists its grades; the default Same tier is in the middle of the grade's list
   function tiersOf(all, P) { return all.filter(function (t) { return t.g.indexOf(P.grade) >= 0; }); }
@@ -31,18 +33,21 @@
   function hasBorrow(a, b) { while (b > 0) { if (a % 10 < b % 10) return true; a = Math.floor(a / 10); b = Math.floor(b / 10); } return false; }
   function oneDigit(n) { return String(n).replace(/0/g, '').length === 1; }
 
-  // the common end: a name says the sentence; True or False; the key names the mistake
-  function finish(v, sentence, rightText, truth, workText, mistake, meta) {
-    var r = K.mulberry(v.ctx || 1), right = truth ? 0 : 1, why = ['', ''];
+  // the common end: a name says the sentence; True or False; the key names the mistake.
+  // params.ask 'yesno' (Tim, 5 Dec: follow the lesson's own words): a lesson that asks "Is Tiny right?" regenerates as
+  // "Noor says: ... Is Noor right?" with A Yes, B No; otherwise "True or False?" with A True, B False.
+  function finish(P, v, sentence, rightText, truth, workText, mistake, meta) {
+    var r = K.mulberry(v.ctx || 1), right = truth ? 0 : 1, why = ['', ''], yn = !!(P && P.ask === 'yesno');
+    var name = K.storyName(r), items = yn ? YESNO : ITEMS, it = items[right], no = items[1];
     why[1 - right] = truth ? 'Checking too fast: ' + rightText + ' is right.' : mistake;
     return {
-      prompt: 'True or False?', frame: sentence, story: K.storyName(r) + ' says:', picture: '',
-      ans: [ITEMS[right]], choices: { items: ITEMS.slice(), right: right, why: why },
+      prompt: yn ? 'Is ' + name + ' right?' : 'True or False?', frame: sentence, story: name + ' says:', picture: '',
+      ans: [it], choices: { items: items.slice(), right: right, why: why },
       steps: [
         { text: workText, change: rightText, say: 'Work it out first. Then compare.' },
         { text: 'Compare with the number in the sentence.', change: truth ? 'the same number' : 'a different number', say: truth ? 'The numbers match.' : 'The numbers do not match.' },
-        { text: truth ? 'So the sentence is true.' : 'So the sentence is false.', change: ITEMS[right], say: truth ? 'Circle True.' : 'Circle False.' }],
-      mistake: truth ? 'Choosing False without working it out: ' + rightText + '.' : mistake + ' ' + rightText + '.',
+        { text: yn ? (truth ? 'So ' + name + ' is right.' : name + ' is not right.') : (truth ? 'So the sentence is true.' : 'So the sentence is false.'), change: it, say: 'Circle ' + it + '.' }],
+      mistake: truth ? 'Choosing ' + no + ' without working it out: ' + rightText + '.' : mistake + ' ' + rightText + '.',
       meta: meta
     };
   }
@@ -93,9 +98,9 @@
       }
       throw new Error('check_addsub: no sentence');
     },
-    build: function (v) {
+    build: function (v, P) {
       var c = v.op === '+' ? v.a + v.b : v.a - v.b, e = fmt(v.a) + ' ' + v.op + ' ' + fmt(v.b);
-      return finish(v, e + ' = ' + fmt(v.shown) + '.', e + ' = ' + fmt(c), v.shown === c, 'Work out ' + e + '.', v.why, { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, v.b, c) });
+      return finish(P, v, e + ' = ' + fmt(v.shown) + '.', e + ' = ' + fmt(c), v.shown === c, 'Work out ' + e + '.', v.why, { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, v.b, c) });
     },
     demo: [{ label: 'G2, 548 + 30 = 848', params: { grade: 'G2', tier: 1 }, values: { a: 548, b: 30, op: '+', shown: 848, wrong: 848, why: '848 = changed the hundreds, not the tens.', ctx: 5 },
       src: 'Grade 2 · Add and subtract 1s, 10s and 100s · "Tiny says 548 + 30 = 848. Circle True or False." (exact)' }]
@@ -145,9 +150,9 @@
       }
       throw new Error('check_multdiv: no sentence');
     },
-    build: function (v) {
+    build: function (v, P) {
       var c = v.op === TIMES ? v.a * v.b : v.a / v.b, e = fmt(v.a) + ' ' + v.op + ' ' + fmt(v.b);
-      return finish(v, e + ' = ' + fmt(v.shown) + '.', e + ' = ' + fmt(c), v.shown === c, 'Work out ' + e + '.', v.why, { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, c) });
+      return finish(P, v, e + ' = ' + fmt(v.shown) + '.', e + ' = ' + fmt(c), v.shown === c, 'Work out ' + e + '.', v.why, { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, c) });
     },
     demo: [{ label: 'G4, 38 × 1,000 = 3,800', params: { grade: 'G4', tier: 2 }, values: { a: 38, b: 1000, op: '×', shown: 3800, wrong: 3800, why: '3,800 = wrote one zero too few.', ctx: 4 },
       src: 'Grade 4 · Multiply by 10, 100 and 1,000 · "Tiny says 38 × 1,000 = 3,800. Is Tiny right?" (exact)' }]
@@ -196,9 +201,9 @@
       }
       throw new Error('check_decimal: no sentence');
     },
-    build: function (v) {
+    build: function (v, P) {
       var e = v.A + ' ' + v.op + ' ' + v.B;
-      return finish(v, e + ' = ' + v.shown + '.', e + ' = ' + v.C, v.shown === v.C, 'Work out ' + e + '.', v.why, { op: v.op });
+      return finish(P, v, e + ' = ' + v.shown + '.', e + ' = ' + v.C, v.shown === v.C, 'Work out ' + e + '.', v.why, { op: v.op });
     },
     demo: [{ label: 'G4, 4.6 − 1.9 = 3.3', params: { grade: 'G4', tier: 1 }, values: { A: '4.6', B: '1.9', op: '−', C: '2.7', shown: '3.3', why: '3.3 = took the smaller digit from the bigger one.', ctx: 2 },
       src: 'Grade 4 · Subtract decimals · "Circle True or False. 4.6 − 1.9 = 3.3" (exact)' }]
@@ -238,10 +243,52 @@
       }
       throw new Error('check_fraction: no sentence');
     },
-    build: function (v) {
-      return finish(v, v.e + ' = ' + v.shown + '.', v.e + ' = ' + v.C, v.shown === v.C, 'Work out ' + v.e + '.', v.why, {});
+    build: function (v, P) {
+      return finish(P, v, v.e + ' = ' + v.shown + '.', v.e + ' = ' + v.C, v.shown === v.C, 'Work out ' + v.e + '.', v.why, {});
     },
     demo: [{ label: 'G4, 1/2 + 1/4 = 2/6', params: { grade: 'G4', tier: 2 }, values: { e: '1/2 + 1/4', C: '3/4', shown: '2/6', why: '2/6 = added the tops and the bottoms.', ctx: 1 },
       src: 'Grade 4 · Add fractions · "Tiny says 1/2 + 1/4 = 2/6. Is Tiny right?" (exact)' }]
+  });
+
+  // ======================================================================== checkall_* (several sentences on one card)
+  // "Circle True or False for each one." (about 40 lesson problems): 3 sentences of one kind on one card, each with its
+  // own True and False to circle (choices.style 'rows'); at least one is true and at least one is false; the key gives
+  // each line's answer and names the mistake in every false one.
+  ['check_addsub', 'check_multdiv', 'check_decimal', 'check_fraction'].forEach(function (base) {
+    var B = Regen.TYPES[base], N = 3;
+    Regen.register(base.replace('check_', 'checkall_'), {
+      label: B.label.replace(/^True or False: an? /, 'True or False for each one: 3 ').replace(/ sentence$/, ' sentences'),
+      grades: B.grades, defaults: B.defaults, tiers: B.tiers, defaultTier: B.defaultTier,
+      pick: function (r, t, P) {
+        for (var tries = 0; tries < 200; tries++) {
+          var vs = [], seen = {}, trues = 0;
+          for (var k = 0; k < 40 && vs.length < N; k++) {
+            var v = B.pick(K.mulberry(Math.floor(r() * 1e9) + 1), t, P), c = B.build(v, { grade: P.grade });
+            if (seen[c.frame]) continue;
+            seen[c.frame] = 1; vs.push(v); if (c.choices.right === 0) trues++;
+          }
+          if (vs.length === N && trues >= 1 && trues < N) return { items: vs };
+        }
+        throw new Error(base + ': no 3 different sentences');
+      },
+      build: function (v, P) {
+        var cores = v.items.map(function (x) { return B.build(x, { grade: P.grade }); });
+        var rows = cores.map(function (c) { return { text: c.frame, right: c.choices.right, why: c.choices.why[1 - c.choices.right] }; });
+        var right = cores.map(function (c) { return c.steps[0].change; });
+        var ans = rows.map(function (x) { return ITEMS[x.right]; });
+        var steps = cores.map(function (c, i) {
+          return { text: 'Work out line ' + (i + 1) + '. Compare.', change: right[i] + ': ' + ans[i], say: rows[i].right ? 'The numbers do not match.' : 'The numbers match.' };
+        });
+        steps.push({ text: 'Circle True or False on each line.', change: ans.map(function (a, i) { return (i + 1) + ' ' + a; }).join(', '), say: 'Check each line on its own.' });
+        var mistake = rows.map(function (x, i) {
+          return (i + 1) + ': ' + (x.right ? 'False. ' + x.why + ' ' + right[i] + '.' : 'True, ' + right[i] + '.');
+        }).join(' ');
+        return {
+          prompt: 'Circle True or False for each one.', frame: rows.map(function (x) { return x.text; }).join('\n'), picture: '',
+          ans: [ans[0]], choices: { style: 'rows', items: ITEMS.slice(), rows: rows }, steps: steps, mistake: mistake,
+          meta: { lines: N, max: Math.max.apply(null, cores.map(function (c) { return (c.meta && c.meta.max) || 0; })) }
+        };
+      }
+    });
   });
 })(typeof window !== 'undefined' ? window : this);

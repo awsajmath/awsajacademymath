@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply a 4-digit number by a 2-digit number",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Multiply_4digit_by_2digit-exit-1",
+   "n": 1,
+   "prompt": "",
+   "kind": "text",
+   "answer_line": "1,234 × 21 =",
+   "read_aloud": "Say: \"\"",
+   "ccss": "5.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply a 4-digit number by a 2-digit number",
+    "url": "lessons/g4-multiply-a-4-digit-number-by-a-2-digit-number/",
+    "problem": "Exit 1"
+   },
+   "answer": "25,914 (1,234 + 24,680)",
+   "answer_full": "25,914 (1,234 + 24,680)",
+   "work": "<p class=\"big\">1,234 × 21 =</p>",
+   "teacher": {
+    "introduce": "In this problem we multiply 1,234 by 21.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Multiply_4digit_by_2digit-exit-2",
+   "n": 2,
+   "prompt": "Tiny's tens line for 3,152 × 34 is 3,152 × 3. Circle the mistake.",
+   "kind": "text",
+   "answer_line": "a) The 0 placeholder is missing: it is × 30. b) Tiny added. c) There is no mistake.",
+   "read_aloud": "Say: \"Tiny's tens line for 3,152 × 34 is 3,152 × 3. Circle the mistake.\"",
+   "ccss": "5.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply a 4-digit number by a 2-digit number",
+    "url": "lessons/g4-multiply-a-4-digit-number-by-a-2-digit-number/",
+    "problem": "Exit 2"
+   },
+   "answer": "a) it should be × 30",
+   "answer_full": "a) it should be × 30",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) The 0 placeholder is missing: it is × 30.</span><span class=\"ch\">b) Tiny added.</span><span class=\"ch\">c) There is no mistake.</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the mistake.",
+    "ell": "Read the choices aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

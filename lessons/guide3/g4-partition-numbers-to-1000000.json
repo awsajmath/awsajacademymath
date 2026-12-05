@@ -129,10 +129,10 @@
   },
   {
    "n": 15,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 70,000 + 4,000 + 100 + 80 + 2 · 2: 300,000 + 50,000 + 1,000 + 600 + 40 · 3: 2,000 and 10",
+    "right": "70,000 + 4,000 + 100 + 80 + 2",
     "mistake": "Writes 2 and 1 for problem 3: writes the digits, not their values."
    }
   },
@@ -141,12 +141,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 70,000 + 4,000 + 100 + 80 + 2 · 2: 300,000 + 50,000 + 1,000 + 600 + 40 · 3: 2,000 and 10",
+    "right": "300,000 + 50,000 + 1,000 + 600 + 40",
     "mistake": "Writes 2 and 1 for problem 3: writes the digits, not their values."
    }
   },
   {
    "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "2,000 and 10",
+    "mistake": "Writes 2 and 1 for problem 3: writes the digits, not their values."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 70,000 + 4,000 + 100 + 80 + 2 · 2: 300,000 + 50,000 + 1,000 + 600 + 40 · 3: 2,000 and 10",
+    "mistake": "Writes 2 and 1 for problem 3: writes the digits, not their values."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "How do you partition 438,390?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Write the value of each digit.",
    "ask": "What is 134,923 in expanded form?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "An empty column needs a 0.",
    "ask": "What is the number in standard form?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Count the columns from the right.",
    "ask": "What is the 4 worth in 45,627?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Check that the parts add to the whole.",
    "ask": "What is the missing part?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "The total must stay 35,462.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Skip the 0 columns.",
    "ask": "What is 408,056 in expanded form?",
    "look_for": {
@@ -209,7 +227,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "Add each option.",
    "ask": "Which is equal to 63,205?",
    "look_for": {
@@ -218,7 +236,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 27,
    "say": "Say it aloud first.",
    "ask": "What is 26,045 in words?",
    "look_for": {
@@ -227,7 +245,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 28,
    "say": "Add Aisha's parts.",
    "ask": "Is Aisha right?",
    "look_for": {
@@ -236,7 +254,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 29,
    "say": "Put each value in its own column.",
    "ask": "What is the number in standard form?",
    "look_for": {
@@ -245,7 +263,7 @@
    }
   },
   {
-   "n": 28,
+   "n": 30,
    "say": "Read the thousands group, say thousand, then the rest.",
    "ask": "What is 134,923 in words?",
    "look_for": {

@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 10/100 + 6/100 = 16/100 · 2: 80/100 + 11/100 = 91/100 · 3: 5/10 + 7/100 = 50/100 + 7/100 = 57/100",
+    "right": "10/100 + 6/100 = 16/100",
     "mistake": "Adds the tops and the bottoms: writes 7/110 for 1/10 + 6/100."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 10/100 + 6/100 = 16/100 · 2: 80/100 + 11/100 = 91/100 · 3: 5/10 + 7/100 = 50/100 + 7/100 = 57/100",
+    "right": "80/100 + 11/100 = 91/100",
     "mistake": "Adds the tops and the bottoms: writes 7/110 for 1/10 + 6/100."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "5/10 + 7/100 = 50/100 + 7/100 = 57/100",
+    "mistake": "Adds the tops and the bottoms: writes 7/110 for 1/10 + 6/100."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 10/100 + 6/100 = 16/100 · 2: 80/100 + 11/100 = 91/100 · 3: 5/10 + 7/100 = 50/100 + 7/100 = 57/100",
+    "mistake": "Adds the tops and the bottoms: writes 7/110 for 1/10 + 6/100."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 5/10 + 9/100?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Count the shaded squares on the grid.",
    "ask": "What is 3/10 + 4/100?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Count the columns in tens.",
    "ask": "What is 4/10 + 3/100?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Count the squares in tens.",
    "ask": "How many hundredths is 7 tenths?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "The tenths come second, so rename only them.",
    "ask": "What is 15/100 + 6/10?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Rename 3 tenths first, then find the missing part.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "In all means add.",
    "ask": "How much does Mona read in all?",
    "look_for": {

@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 1/4 = 4/16 · 2: 1/5 = 2/10 · 3: 1/2 = 4/8 · 4: × 4: 1/7 = 4/28 · 5: 1/4 = 6/24 and 1/9 = 3/27 · 6: Tiny added 2 to the top and the bottom. We must multiply: 1/5 = 3/15 (both × 3).",
+    "right": "1/4 = 4/16",
     "mistake": "Changes only the bottom, or adds instead of multiplying."
    }
   },
@@ -132,12 +132,57 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 1/4 = 4/16 · 2: 1/5 = 2/10 · 3: 1/2 = 4/8 · 4: × 4: 1/7 = 4/28 · 5: 1/4 = 6/24 and 1/9 = 3/27 · 6: Tiny added 2 to the top and the bottom. We must multiply: 1/5 = 3/15 (both × 3).",
+    "right": "1/5 = 2/10",
     "mistake": "Changes only the bottom, or adds instead of multiplying."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1/2 = 4/8",
+    "mistake": "Changes only the bottom, or adds instead of multiplying."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "× 4: 1/7 = 4/28",
+    "mistake": "Changes only the bottom, or adds instead of multiplying."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1/4 = 6/24 and 1/9 = 3/27",
+    "mistake": "Changes only the bottom, or adds instead of multiplying."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "Tiny added 2 to the top and the bottom. We must multiply: 1/5 = 3/15 (both × 3).",
+    "mistake": "Changes only the bottom, or adds instead of multiplying."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 1/4 = 4/16 · 2: 1/5 = 2/10 · 3: 1/2 = 4/8 · 4: × 4: 1/7 = 4/28 · 5: 1/4 = 6/24 and 1/9 = 3/27 · 6: Tiny added 2 to the top and the bottom. We must multiply: 1/5 = 3/15 (both × 3).",
+    "mistake": "Changes only the bottom, or adds instead of multiplying."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -146,7 +191,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "Pick a number and multiply the top and the bottom by it.",
    "ask": "What are three fractions equal to 1/3?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "For 1/8, the bottom is 8 times the top.",
    "ask": "Which fractions are equal to 1/8?",
    "look_for": {
@@ -164,7 +209,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 24,
    "say": "Each third matches the same number of twelfths.",
    "ask": "What fraction is equal to 1/3?",
    "look_for": {

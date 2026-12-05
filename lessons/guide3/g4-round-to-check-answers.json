@@ -120,33 +120,51 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is your estimate for problem 1?",
    "look_for": {
-    "right": "1: 6,000 · 2: True. 8,000 · 3: No. Class A could have 34 and class B 44: 78, more than 75.",
+    "right": "6,000",
     "mistake": "Writes 3,000 for 3,912: rounds down."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is your estimate for problem 1?",
+   "say": "Round each number, then subtract.",
+   "ask": "What is the estimate?",
    "look_for": {
-    "right": "1: 6,000 · 2: True. 8,000 · 3: No. Class A could have 34 and class B 44: 78, more than 75.",
-    "mistake": "Writes 3,000 for 3,912: rounds down."
+    "right": "True. 5,000 + 3,000 = 8,000. (Actual 7,930.)",
+    "mistake": "Writes 6,000: rounds 2,950 down to 2,000."
    }
   },
   {
    "n": 16,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is your estimate for 6,789 + 2,870?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is your estimate for problem 1?",
    "look_for": {
-    "right": "1: 10,000. Yes. · 2: 9,000. No.",
-    "mistake": "Rounds both down: gets 6,000 + 2,000 = 8,000 and says No for box 1."
+    "right": "No. Class A could have 34 and class B 44: 78, more than 75.",
+    "mistake": "Writes 3,000 for 3,912: rounds down."
    }
   },
   {
    "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is your estimate for problem 1?",
+   "look_for": {
+    "right": "1: 4,000 + 2,000 = 6,000 · 2: True. 5,000 + 3,000 = 8,000. (Actual 7,930.) · 3: No. Class A could have 34 and class B 44: 34 + 44 = 78, more than 75.",
+    "mistake": "Writes 3,000 for 3,912: rounds down."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is your estimate for 6,789 + 2,870?",
+   "look_for": {
+    "right": "1: 7,000 + 3,000 = 10,000. Yes: 9,659 is close to 10,000. · 2: 5,000 + 4,000 = 9,000. No. (Actual 9,187.)",
+    "mistake": "Rounds both down: gets 6,000 + 2,000 = 8,000 and says No for box 1."
+   }
+  },
+  {
+   "n": 19,
    "say": "Round each amount to the nearest 1,000, then add.",
    "ask": "Which shop made the most money?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Round each number, then subtract.",
    "ask": "What is the estimate?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Check if 6,489 is past halfway, 6,500.",
    "ask": "What is the best estimate?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Round each number, then add.",
    "ask": "Is Annie right?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Add first, then round to check.",
    "ask": "Is the answer reasonable?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Find each estimate, then compare with 6,684.",
    "ask": "Whose estimate is closer?",
    "look_for": {

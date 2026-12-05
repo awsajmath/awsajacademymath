@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What decimal is on the chart in problem 1?",
    "look_for": {
-    "right": "1: 0.216 · 2: c) 0.001 · 3: 0.568. 0.304. · 4: A: 2nd mark after 0.53, B: middle mark, C: 8th mark · 5: True. False (0.05 = 5 hundredths). True.",
+    "right": "0.216",
     "mistake": "Writes 216: leaves out the 0 ones and the point."
    }
   },
@@ -123,12 +123,48 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What decimal is on the chart in problem 1?",
    "look_for": {
-    "right": "1: 0.216 · 2: c) 0.001 · 3: 0.568. 0.304. · 4: A: 2nd mark after 0.53, B: middle mark, C: 8th mark · 5: True. False (0.05 = 5 hundredths). True.",
+    "right": "c) 0.001",
     "mistake": "Writes 216: leaves out the 0 ones and the point."
    }
   },
   {
    "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What decimal is on the chart in problem 1?",
+   "look_for": {
+    "right": "0.568. 0.304.",
+    "mistake": "Writes 216: leaves out the 0 ones and the point."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What decimal is on the chart in problem 1?",
+   "look_for": {
+    "right": "A: 2nd mark after 0.53, B: middle mark, C: 8th mark",
+    "mistake": "Writes 216: leaves out the 0 ones and the point."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What decimal is on the chart in problem 1?",
+   "look_for": {
+    "right": "True. False (0.05 = 5 hundredths). True.",
+    "mistake": "Writes 216: leaves out the 0 ones and the point."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What decimal is on the chart in problem 1?",
+   "look_for": {
+    "right": "1: 0.216 · 2: c) 0.001 · 3: 0.568. 0.304. · 4: A on the 2nd mark after 0.53. B on the middle mark. C on the 8th mark. · 5: True. False (0.05 = 5 hundredths). True.",
+    "mistake": "Writes 216: leaves out the 0 ones and the point."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the sum as a decimal?",
    "look_for": {
@@ -137,7 +173,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 20,
    "say": "Write 0 in any empty column.",
    "ask": "What is each sum as a decimal?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Write one digit for each place.",
    "ask": "What goes in the boxes?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Add each pair to check.",
    "ask": "Who is right?",
    "look_for": {

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count through zero in 1s",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Count_through_zero_in_1s-exit-1",
+   "n": 1,
+   "prompt": "Write the missing numbers.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write the missing numbers.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Count through zero in 1s",
+    "url": "lessons/g4-count-through-zero-in-1s/",
+    "problem": "Exit 1"
+   },
+   "answer": "−1, −2",
+   "answer_full": "−1, −2",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 70\" width=\"358\" height=\"70\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"39.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">1</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"109.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><rect x=\"144\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"214\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"284\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"319.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">−3</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we count back through 0.",
+    "ell": "Read the problem aloud.",
+    "tier2": "Allow a number line."
+   }
+  },
+  {
+   "id": "G4_Count_through_zero_in_1s-exit-2",
+   "n": 2,
+   "prompt": "Count on. Write the missing numbers.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Count on. Write the missing numbers.\" Point to the picture.",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Count through zero in 1s",
+    "url": "lessons/g4-count-through-zero-in-1s/",
+    "problem": "Exit 2"
+   },
+   "answer": "−2, 1",
+   "answer_full": "−2, 1",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 70\" width=\"358\" height=\"70\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"39.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">−3</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"144\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"179.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">−1</text><rect x=\"214\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"249.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><rect x=\"284\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we count on through 0.",
+    "ell": "Read the problem aloud.",
+    "tier2": "Allow a number line."
+   }
+  }
+ ]
+}
