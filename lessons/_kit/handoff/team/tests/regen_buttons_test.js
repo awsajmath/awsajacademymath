@@ -3,7 +3,13 @@
 // - Easier is not there when the engine says the problem is already the easiest kind (hide "e"); Harder likewise ("h");
 // - Easier / Same / Harder show a generated problem in the big view with its version code (Same: v1, then v2), the pen draws on it;
 // - Practice page: a new tab with a page of 8 problems (and its key); Feedback: the feedback dialog, about this problem;
-// - the buttons cover no text, picture or answer box of their problem; every button is at least 44 x 44 px on screen.
+// - the buttons cover no text, picture or answer box of their problem; every button is at least 44 x 44 px on screen;
+// - warm-up boxes and Check boxes have the buttons too (Tim, 5 Dec: "like the rest of the lesson");
+// - ladders (Tim, 5 Dec: "a full ladder for every problem"): Easier x3 and Harder x3 from a problem step exactly one level each,
+//   shown as "Level n of N"; the Practice page from a shown problem is centred on that level;
+// - the warm-up's whole set (Tim, 5 Dec, night): Easier / Same / Harder for the whole set redraw the warm-up boxes, the
+//   answers slide and the warm-up on the student sheet (which prints), labelled with the set's level; Lesson puts it back;
+//   Print set opens the set and its key.
 //   node lessons/_kit/handoff/team/tests/regen_buttons_test.js PORT [screenshot dir]
 // Serve the repo root first: python3 -m http.server PORT
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
@@ -55,15 +61,20 @@ const MEASURE = sel => {
     await p.waitForFunction(() => window.AwsajRegen && window.AwsajRegen.ready, null, { timeout: 15000 }); await wait(1500);
     const info = await p.evaluate(async () => {
       const d = await (await fetch('../player/regen_matches.json')).json(), ms = d.lessons[window.LESSON.id] || [];
-      const QK = { prereq: 'pre', ido: 'ido', wedo: 'wedo', youdo: 'youdo', exit: 'exit' };
+      const QK = { warm: 'warm', prereq: 'pre', ido: 'ido', wedo: 'wedo', youdo: 'youdo', exit: 'exit' };
       const S = window.AwsajPlayer.slides, cl = [...document.querySelectorAll('#stage .rgb')];
       return { want: ms.map(m => ({ q: QK[m[0]] + '-' + m[1], hide: m[4] || '' })), have: cl.map(c => c.dataset.q),
         slides: [...new Set(cl.map(c => S.indexOf(c.closest('section'))))],
-        onAnswers: cl.filter(c => c.closest('section').querySelector('.aval, .ylist.ans') || /Warm-up|Title|Learn/.test(c.closest('section').dataset.sec)).length };
+        onAnswers: cl.filter(c => c.closest('section').querySelector('.aval, .ylist.ans') || /Title|Learn/.test(c.closest('section').dataset.sec)).length,
+        warm: cl.filter(c => /^warm-/.test(c.dataset.q) && c.closest('.w4grid > .wcell')).length, warmWant: ms.filter(m => m[0] === 'warm').length,
+        pre: cl.filter(c => /^pre-/.test(c.dataset.q) && c.closest('.cgrid > .ccell')).length, ladders: ms.filter(m => m[5] && m[5].c).length };
     });
     ok(info.want.length > 0, `${tag}: the lesson has matched problems (${info.want.length})`);
     ok(info.have.length === info.want.length && info.want.every(w => info.have.includes(w.q)), `${tag}: every matched problem has its buttons, and only those (${info.have.length} of ${info.want.length}: ${info.have.join(' ')})`);
-    ok(info.onAnswers === 0, `${tag}: no buttons on answer slides, the warm-up or the title (${info.onAnswers})`);
+    ok(info.onAnswers === 0, `${tag}: no buttons on answer slides or the title (${info.onAnswers})`);
+    ok(info.warmWant > 0 && info.warm === info.warmWant, `${tag}: the warm-up boxes have their buttons (${info.warm} of ${info.warmWant})`);
+    if (g === 'g2') ok(info.pre > 0, `${tag}: the Check boxes have their buttons (${info.pre})`);
+    ok(info.ladders === info.want.length, `${tag}: every matched problem has its ladder (${info.ladders} of ${info.want.length})`);
     // every slide with buttons: size, Easier / Harder rules, nothing covered
     let n = 0, small = [], cover = [], rules = [];
     for (const si of info.slides) {
@@ -80,7 +91,6 @@ const MEASURE = sel => {
     ok(!small.length, `${tag}: every button is at least 44 x 44 px on screen (${small.join(', ')})`);
     ok(!cover.length, `${tag}: no cluster covers its problem's text, picture or answer box (${cover.join(', ')})`);
     ok(!rules.length, `${tag}: Easier only where the engine can make an easier problem, Harder likewise (${rules.join(', ')})`);
-    if (g === 'g3') ok(info.want.some(w => w.hide.includes('e')), `${tag}: the lesson has problems with no Easier (checked above)`);
     if (SHOTS && g === 'g2') { await p.evaluate(() => window.AwsajPlayer.nav.go(3)); await wait(1300); await p.screenshot({ path: path.join(SHOTS, `7-regen-buttons-g2-slide-${lay}.png`) }); }
 
     // Easier (or Same, where there is no Easier) -> the big view with its code; Same -> v2; Harder
@@ -109,6 +119,83 @@ const MEASURE = sel => {
     ok(v.code === 'v2' && v.lvl === 'same', `${tag}: Same in the big view: a new version, v2 (${JSON.stringify(v)})`);
     await p.keyboard.press('Escape'); await wait(300);
     ok(!(await p.evaluate(() => window.AwsajPlayer.popOpen())), `${tag}: Esc closes the generated problem`);
+    // the ladder: Easier x3 then (from the lesson's level) Harder x3, one level each, "Level n of N"; Practice at the shown level
+    {
+      // a problem with 3 or more levels below and above (an I Do or We Do problem first)
+      const lqs = await p.evaluate(qs => Promise.all(qs.map(q => window.AwsajRegen.ladder(q).then(L => ({ q, ok: L && L.at >= 3 && L.levels.length - 1 - L.at >= 3 })))), info.want.map(w => w.q));
+      const lq = info.want.find(w => /^(ido|wedo)-/.test(w.q) && lqs.find(x => x.q === w.q).ok) || info.want.find(w => lqs.find(x => x.q === w.q).ok) || first;
+      const ls = await p.evaluate(q => window.AwsajPlayer.slides.indexOf(document.querySelector(`#stage .rgb[data-q="${q}"]`).closest('section')), lq.q);
+      await p.evaluate(i => window.AwsajPlayer.nav.go(i), ls); await wait(1000);
+      const L = await p.evaluate(q => window.AwsajRegen.ladder(q), lq.q);
+      ok(L && L.at >= 2 && L.levels.length - 1 - L.at >= 2, `${tag}: ${lq.q} has 2 or more levels below and above (${L && L.at + 1} of ${L && L.levels.length})`);
+      const lsel = `#stage section.on .rgb[data-q="${lq.q}"]`, lvl = () => p.evaluate(() => { const c = document.querySelector('#ydpop .rgv'); return c ? { j: +c.dataset.ladderLevel, n: +c.dataset.ladderCount, bar: c.querySelector('.rg-bar').textContent } : null; });
+      const walk = async k => { const seen = []; await press(lsel, k); await wait(1500); seen.push(await lvl());
+        for (let i = 0; i < 2; i++) { await p.click(`#ydhead .rgb-head [data-rg="${k}"]`); await wait(1200); seen.push(await lvl()); } return seen; };
+      const down = await walk('easier');
+      ok(down.every((x, i) => x && x.j === L.at + 1 - (i + 1)) && down.every(x => new RegExp('Level ' + x.j + ' of ' + x.n).test(x.bar)), `${tag}: Easier x3 steps down one level at a time, "Level n of N" (${down.map(x => x && x.j).join(' ')}; lesson level ${L.at + 1})`);
+      ok(/Prerequisite|Level/.test(down[2].bar), `${tag}: the level's name shows (${down[2].bar.slice(0, 90)})`);
+      await p.keyboard.press('Escape'); await wait(300);
+      const up = await walk('harder');
+      ok(up.every((x, i) => x && x.j === L.at + 1 + (i + 1)), `${tag}: Harder x3 steps up one level at a time (${up.map(x => x && x.j).join(' ')})`);
+      if (SHOTS && g === 'g2' && lay === 'aplus') await p.screenshot({ path: path.join(SHOTS, 'ladder-harder3-g2.png') });
+      // Practice from the problem shown: a page centred on THAT level
+      const tab2 = ctx.waitForEvent('page', { timeout: 15000 });
+      await p.click('#ydhead .rgb-head [data-rg="practice"]');
+      const np2 = await tab2; await np2.waitForFunction(() => document.querySelectorAll('.rg-page').length === 2, null, { timeout: 15000 }); await wait(800);
+      const pl = await np2.evaluate(() => ({ lv: +document.getElementById('pages').dataset.ladderLevel, tag: document.querySelector('.rg-lvl').textContent, n: document.querySelectorAll('.rg-page')[0].querySelectorAll('.rg-pc2').length }));
+      ok(pl.lv === up[2].j && pl.tag === 'Level ' + up[2].j + ' of ' + up[2].n && pl.n === 8, `${tag}: Practice from the shown problem is centred on its level (${JSON.stringify(pl)}, shown ${up[2].j})`);
+      await np2.close();
+      await p.keyboard.press('Escape'); await wait(300);
+    }
+    // the warm-up: its boxes' buttons and the whole set
+    {
+      const ws = await p.evaluate(() => window.AwsajPlayer.slides.findIndex(s => s.dataset.sec === 'Warm-up' && s.querySelector('.w4grid .rgb')));
+      ok(ws >= 0, `${tag}: the warm-up slide has problem buttons`);
+      await p.evaluate(i => window.AwsajPlayer.nav.go(i), ws); await wait(1200);
+      const wm = await p.evaluate(MEASURE, '#stage section.on .w4grid .rgb');
+      ok(wm.length === info.warmWant && wm.every(c => c.min >= 44 && !c.hit), `${tag}: warm-up buttons: 44 px or more, cover nothing (${wm.map(c => c.q + ':' + c.min + '/' + c.hit).join(' ')})`);
+      const bar = await p.evaluate(() => { const g = document.querySelector('#stage section.on .rgw'); return g && { n: g.querySelectorAll('[data-ws]').length, min: Math.min(...[...g.querySelectorAll('.rgb-b')].map(b => Math.min(b.getBoundingClientRect().width, b.getBoundingClientRect().height))), t: g.querySelector('.rgw-lvl').textContent }; });
+      ok(bar && bar.n === 5 && bar.min >= 44 && bar.t === 'Lesson set', `${tag}: the warm-up has the whole-set bar: Easier, Same, Harder, Print, Lesson (${JSON.stringify(bar)})`);
+      if (SHOTS && g === 'g3' && lay === 'aplus') await p.screenshot({ path: path.join(SHOTS, 'warmup-buttons-g3.png') });
+      const before = await p.evaluate(() => [...document.querySelectorAll('#stage section.on .w4grid > .wcell')].map(c => c.innerText));
+      await p.click('#stage section.on .rgw [data-ws="harder"]'); await wait(2500);
+      const st = await p.evaluate(() => ({ s: window.AwsajRegen.warm.state(), t: document.querySelector('#stage section.on .rgw-lvl').textContent, boxes: document.querySelectorAll('#stage section.on .w4grid > .wcell.rgw-new .rgw-p').length,
+        ans: [...window.AwsajPlayer.slides].filter(s => s.querySelector('.w4ans')).map(s => s.querySelectorAll('.rgw-p').length)[0] || 0 }));
+      ok(st.s.made && st.s.k === 1 && st.s.cur.length > 0 && st.boxes === st.s.cur.length && /^Harder set: each problem 1 level up/.test(st.t), `${tag}: whole set Harder: every warm-up problem one level up, on the slide (${st.boxes}, "${st.t}")`);
+      ok(st.ans === st.s.cur.length, `${tag}: whole set Harder: the answers slide shows the new key (${st.ans})`);
+      const L0 = await p.evaluate(qs => Promise.all(qs.map(q => window.AwsajRegen.ladder(q))), st.s.cur.map(c => c.q));
+      ok(st.s.cur.every((c, i) => c.level === L0[i].at + 2), `${tag}: whole set Harder: each problem is one level above its own (${st.s.cur.map((c, i) => c.level + '/' + (L0[i].at + 1)).join(' ')})`);
+      if (SHOTS && g === 'g3' && lay === 'aplus') await p.screenshot({ path: path.join(SHOTS, 'warmup-set-harder-g3.png') });
+      // a box made again on its own shows in the set
+      const wq = st.s.cur[0].q;
+      await press(`#stage section.on .rgb[data-q="${wq}"]`, 'same'); await wait(1500); await p.keyboard.press('Escape'); await wait(500);
+      const one = await p.evaluate(q => ({ code: window.AwsajRegen.warm.state().cur.find(c => c.q === q).code, box: (document.querySelector(`#stage section.on .rgb[data-q="${q}"]`).closest('.wcell').querySelector('.rgw-p') || { dataset: {} }).dataset.code }), wq);
+      ok(/^v\d+$/.test(one.code) && one.box === one.code, `${tag}: a warm-up box made again on its own shows in the set (${JSON.stringify(one)})`);
+      // the student sheet: the set over the sheet's warm-up, labelled, and it prints
+      await p.evaluate(() => window.AwsajPlayer.setMode('sheet'));
+      await p.waitForFunction(() => document.querySelectorAll('#sheet .rgw-sheet').length > 0, null, { timeout: 15000 }).catch(() => { }); await wait(2000);
+      const sw = await p.evaluate(() => ({ n: document.querySelectorAll('#sheet .rgw-sheet').length, lbl: (document.querySelector('#sheet .rgw-slbl') || {}).textContent || '' }));
+      ok(sw.n === st.s.cur.length && /^Warm-up: Harder set/.test(sw.lbl), `${tag}: the student sheet shows the set, labelled (${JSON.stringify(sw)})`);
+      if (SHOTS && g === 'g3' && lay === 'aplus') { await p.evaluate(() => { const m = (window.AwsajPlayer.sheetMap || []).find(x => x.q === 'warm-0'); if (m) window.AwsajPlayer.nav.sheet(m); }); await wait(1500); await p.screenshot({ path: path.join(SHOTS, 'warmup-set-sheet-g3.png') }); }
+      await p.emulateMedia({ media: 'print' });
+      ok(await p.evaluate(() => [...document.querySelectorAll('#sheet .rgw-sheet, #sheet .rgw-slbl')].every(e => getComputedStyle(e).display !== 'none') && [...document.querySelectorAll('.rgw')].every(e => getComputedStyle(e).display === 'none')), `${tag}: the set on the sheet prints (its bar does not)`);
+      await p.emulateMedia({ media: 'screen' });
+      await p.evaluate(() => window.AwsajPlayer.setMode('slides')); await wait(800);
+      await p.evaluate(i => window.AwsajPlayer.nav.go(i), ws); await wait(800);
+      // Print set: the set and its key, labelled
+      const tab3 = ctx.waitForEvent('page', { timeout: 15000 });
+      await p.click('#stage section.on .rgw [data-ws="print"]');
+      const np3 = await tab3; await np3.waitForFunction(() => document.querySelectorAll('.rg-page').length === 2, null, { timeout: 15000 }); await wait(800);
+      const ps = await np3.evaluate(() => ({ n: document.querySelectorAll('.rg-page')[0].querySelectorAll('.rg-pc2').length, key: !!document.querySelectorAll('.rg-page')[1].querySelector('.rg-keytag'), name: document.getElementById('pages').dataset.set, words: document.body.innerText }));
+      ok(ps.n === 4 && ps.key && /Harder set|made again/.test(ps.name), `${tag}: Print set: the 4 problems and the key, labelled (${ps.n}, ${ps.name})`);
+      ok(!/\btest\b|\u2014/i.test(ps.words), `${tag}: the warm-up page says no "test" and has no long dashes`);
+      if (SHOTS && g === 'g3' && lay === 'aplus') await np3.screenshot({ path: path.join(SHOTS, 'warmup-set-print-g3.png') });
+      await np3.close();
+      await p.click('#stage section.on .rgw [data-ws="reset"]'); await wait(800);
+      const back = await p.evaluate(() => ({ t: document.querySelector('#stage section.on .rgw-lvl').textContent, left: document.querySelectorAll('.rgw-p').length, txt: [...document.querySelectorAll('#stage section.on .w4grid > .wcell')].map(c => c.innerText) }));
+      ok(back.t === 'Lesson set' && back.left === 0 && JSON.stringify(back.txt) === JSON.stringify(before), `${tag}: Lesson puts the lesson's own warm-up back (${back.t}, ${back.left})`);
+      await p.evaluate(i => window.AwsajPlayer.nav.go(i), si); await wait(800);
+    }
     const hq = info.want.find(w => !w.hide.includes('h'));
     if (hq) {
       const hs = await p.evaluate(q => window.AwsajPlayer.slides.indexOf(document.querySelector(`#stage .rgb[data-q="${q}"]`).closest('section')), hq.q);

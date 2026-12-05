@@ -6,7 +6,10 @@ const R = require('./regen.js');
 const RUNS = +(process.argv[2] || 60);
 let pass = 0, fail = 0;
 const fails = {};
+// SINK: when another script (lessons/regen/audit_ladder.js) checks one problem with checkOne(p), the failed checks go here
+let SINK = null;
 function ok(cond, what) {
+  if (SINK) { if (!cond) SINK.push(what); return !!cond; }
   if (cond) { pass++; return true; }
   fail++; fails[what] = (fails[what] || 0) + 1;
   if (fails[what] <= 3) console.log('FAIL', what);
@@ -278,7 +281,7 @@ const PARAMS = {
   sequence: [{ step: 1 }, { step: 2 }, { step: 5 }, { step: 10 }, { step: 3 }, { step: 50 }, { step: 100 }]
 };
 Object.assign(PARAMS, FAMILY_PARAMS);
-for (const t of Object.keys(R.TYPES)) ok(!!solve[t], 'type ' + t + ': has an independent solver');
+if (require.main === module) for (const t of Object.keys(R.TYPES)) ok(!!solve[t], 'type ' + t + ': has an independent solver');
 const BOX_CM = { PK: 2.0, K: 2.0, G1: 1.5, G2: 1.5, G3: 1.2, G4: 1.2, G5: 1.2 };
 const BANNED = /\btest\b|\bTA\b|—|colour|favourite|centre|metre|litre|grey|behaviour/i;
 
@@ -370,6 +373,9 @@ function checkProblem(p, what) {
   return s;
 }
 
+// used by audit_ladder.js: the failed checks of one problem (the solver works out its answer on its own)
+module.exports = { checkOne(p) { SINK = []; try { if (!solve[p.type]) SINK.push('no solver'); else checkProblem(p, p.type); } catch (e) { SINK.push('solver threw: ' + e.message); } const out = SINK; SINK = null; return out; }, has: (t) => !!solve[t] };
+if (require.main === module) {
 const t0 = Date.now();
 let problems = 0;
 for (const type of Object.keys(R.TYPES)) {
@@ -457,3 +463,4 @@ ok((Date.now() - t1) / 200 < 50, 'speed: under 50 ms a problem');
 console.log(`${problems} problems, ${pass} checks passed, ${fail} failed (${((Date.now() - t0) / 1000).toFixed(1)} s)`);
 for (const k in fails) console.log('  ' + fails[k] + ' x ' + k);
 process.exit(fail ? 1 : 0);
+}

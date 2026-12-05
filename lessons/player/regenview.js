@@ -210,11 +210,12 @@
   function pageHTML(pg, meta, key) {
     return '<div class="rg-pagewrap"><div class="rg-page' + (STRAND[pg.problems[0] && pg.problems[0].type] ? ' rgs' : '') + '">' +
       '<div class="rg-top">Name:<span class="rg-l"></span>Date:<span class="rg-d"></span></div>' +
-      (key ? '<span class="rg-keytag">Key</span>' : '') + '<span class="rg-lvl">' + (pg.level === 'mixed' ? 'Mixed' : LEVEL_NAME[pg.level]) + '</span>' +
-      '<h2>Practice page</h2><div class="rg-sub">' + esc(meta.title) + (meta.sub ? ' · ' + esc(meta.sub) : '') + ' · ' + pg.count + ' problems, easy to hard</div><div class="rg-rule"></div>' +
+      (key ? '<span class="rg-keytag">Key</span>' : '') + '<span class="rg-lvl">' + esc(pg.level === 'mixed' ? 'Mixed' : pg.level === 'ladder' ? (meta.level || 'Level') : LEVEL_NAME[pg.level]) + '</span>' +
+      '<h2>' + esc(meta.heading || 'Practice page') + '</h2><div class="rg-sub">' + esc(meta.title) + (meta.sub ? ' · ' + esc(meta.sub) : '') + ' · ' + pg.count + (meta.heading ? ' problems' : ' problems, easy to hard') + '</div>' +
+      (meta.levelLabel ? '<div class="rg-sub rg-lvlname">' + esc(meta.levelLabel) + '</div>' : '') + '<div class="rg-rule"></div>' +
       '<div class="rg-grid" style="grid-template-rows:repeat(' + Math.ceil(pg.count / 2) + ',minmax(0,1fr))">' +
       pg.problems.map(function (p) { return '<div class="rg-pc2"><span class="rg-n">' + p.number + '</span><span class="rg-stars">' + '★'.repeat(p.stars) + '</span>' + problemHTML(p, { key: key, scale: 0.7, avail: 300, paper: true }) + '</div>'; }).join('') +
-      '</div><div class="rg-foot"><span>' + esc(meta.grade || '') + ' · Practice page' + (key ? ' · Key' : '') + ' · version ' + esc(pg.code) + '</span><span>Awsaj Academy</span></div></div></div>';
+      '</div><div class="rg-foot"><span>' + esc(meta.grade || '') + ' · ' + esc(meta.heading || 'Practice page') + (key ? ' · Key' : '') + ' · version ' + esc(pg.code) + '</span><span>Awsaj Academy</span></div></div></div>';
   }
 
   /* ================================================================ fitting (after the HTML is in the page) */

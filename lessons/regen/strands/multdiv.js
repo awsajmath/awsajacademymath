@@ -361,7 +361,7 @@
         return {
           prompt: 'Find half of ' + m + '.', frame: 'Half of ' + m + ' = []', picture: pic ? loosePic(m) : '', ans: [String(n)],
           story: !pic ? '' : storyOn(P, r, '{name} shares ' + m + ' counters with a friend.'), steps: steps,
-          mistake: (m - 2) + ' = took away 2, not half.', meta: { n: n, op: 'half', pic: pic }
+          mistake: (m === 4 ? '3 = took away 1, not half.' : (m - 2) + ' = took away 2, not half.'), meta: { n: n, op: 'half', pic: pic }
         };
       }
       steps = [{ text: 'Double means the same number again.', change: n + ' + ' + n, say: 'Double ' + n + ' is ' + n + ' and ' + n + ' more.' }];
@@ -371,7 +371,7 @@
       return {
         prompt: 'Double ' + n + '.', frame: 'Double ' + n + ' = []', picture: pic ? doublePic(n) : '', ans: [String(m)],
         story: !pic ? '' : storyOn(P, r, '{name} has ' + n + ' red counters and ' + n + ' yellow counters.'), steps: steps,
-        mistake: (n + 2) + ' = added 2, not ' + n + '.', meta: { n: n, op: 'double', pic: pic }
+        mistake: (n === 2 ? '3 = added 1, not 2.' : (n + 2) + ' = added 2, not ' + n + '.'), meta: { n: n, op: 'double', pic: pic }
       };
     }
   };
