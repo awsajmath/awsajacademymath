@@ -385,3 +385,9 @@ New (5 Dec):
 
 ## Regenerate buttons everywhere (Tim, 5 Dec, night)
 - Warm-up and Check problems get the same Easier / Same / Harder / Practice buttons as the rest of the lesson ("like the rest of the lesson"). Warm-ups use the warm-up bank's own generators and levels; Checks are matched like lesson problems. Then raise coverage so every problem has them. Queue: right after slide fit part 3.
+
+## Base-ten counting in Steps (Tim, 5 Dec, night; screenshot: Check 6 "4 hundreds = [ ]" had 2 steps and tiny overlapping flats)
+- **Count each piece one by one:** one Next per piece: a big hundred flat appears, labelled 100; the next flat appears stacked on it, labelled 200; then 300; then 400. The running total shows with each one (and the matching digit lights in the place value chart). Same for tens rods (10, 20, 30 ...) and ones cubes. Long counts follow the long-sequence rule (first 2 one by one, then the rest together).
+- **Big pictures:** the base-ten pieces fill the Steps area (as big as fits), never small thumbnails. The place value chart sits beside them, not above a tiny picture.
+- **Then write the number:** the last step writes 400 in the answer box (green), after the counting.
+- Applies to every base-ten, counter and place-value problem in Steps (flats, rods, cubes, place value counters).
