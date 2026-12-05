@@ -326,4 +326,4 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - The whole station rotation fits about 45 minutes (3 groups x 15 minutes, or 2 groups x about 22 minutes).
 - The independent station's FLOW is quite simple (Tim corrected: not the task itself): few steps, always in the same order, so students run it alone without an adult. The work can still be real practice.
 - The independent flow is three steps (Tim, 5 Dec): get your sheet, answer, check (with the answer card). Same three steps every day.
-- Or, instead of the sheet, students do IXL at the independent station (Tim, 5 Dec).
+- What students work on there can vary (Tim, 5 Dec): the lesson sheet, the warm-up, the homework, or IXL. The flow stays the same: get it, answer, check.
