@@ -454,3 +454,11 @@ On "4 + 4 + 4" Steps drew 8 + 4 as +2 to 10 then +2. Tim: "normally you would ju
 ## Steps for equal / unequal parts (Tim, 5 Dec, night)
 On "Are the parts the same size?" the picture sat in the corner with a "?" box in the middle. The picture goes in the centre, big. Each step shows what it says: "One is thin" highlights the thin part; next step "One is wide" highlights the wide part; next step shows they are not equal (side by side or overlaid, with a big ≠ sign), then the answer. Equal parts: matching overlay, a big =, "Yes".
 Also: Pen, Eraser and Magic color work inside every pop-up (Steps view, Picture zoom, Regenerate / Practice view); today Magic color does not work on Steps.
+
+## Steps redesign: the problem front and centre, worked on one step at a time (Tim, 5 Dec, night)
+Seen on We Do 4 "Draw the lines across to make 4 rows. Count the squares." The problem's rectangle sat tiny in the corner and the middle showed 8 dots that have nothing to do with the problem. Tim:
+- Layout: the actual problem (its own picture) is LARGE in the CENTRE. The step descriptions sit on the SIDE (a column beside the picture, words wrap as needed); the coloured step bar runs only beside the descriptions, not across the whole view.
+- The steps are done ON the problem's picture, one by one: "Draw all the rows" then each row line appears one at a time (or a colour runs over each line); then "Draw the columns" and each column line appears; then count the squares (number them one by one, running total), then the answer.
+- Same approach for every kind of math, including written methods: column addition and subtraction with regrouping (exchange shown: 10 ones become 1 ten, carried digit drawn and coloured, crossed-out and renamed digits for subtraction), multiplication (partial products, area model parts filled one at a time, carried digits), division (sharing, groups, remainder), fractions (parts shaded one at a time).
+- Each step uses a clear colour (one colour per idea: e.g. ones, tens, the carried digit, the new part), one change per step, with a pedagogical sequence so every step is crystal clear.
+- No unrelated stand-in drawings (dots, generic counters) when the problem has its own picture or written method.
