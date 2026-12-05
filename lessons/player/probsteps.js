@@ -619,7 +619,9 @@
     if (papers) return papers;
     const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1];
     papers = (async () => {
-      const out = new Map(); if (!slug) return out;
+      const out = new Map();
+      // only a lesson page has a parts.json (the paper player, lessons/paper/, does not: a 404 is a console error there)
+      if (!slug || /^papers?$/.test(slug) || !document.querySelector('#stage section[data-sec="Title"]')) return out;
       try {
         const r = await fetch(DIR + '../papers/' + slug + '/parts.json'); if (!r.ok) return out;
         const d = await r.json(), files = [];
