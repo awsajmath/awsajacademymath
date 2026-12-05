@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply by 10, 100 and 1,000",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Multiply_by_10_100_and_1000-exit-1",
+   "n": 1,
+   "prompt": "Find 45 × 100.",
+   "kind": "number",
+   "answer_line": "45 × 100 = ___",
+   "read_aloud": "Say: \"Find 45 × 100.\" Point to the picture.",
+   "ccss": "4.NBT.A.1",
+   "source_lesson": {
+    "title": "Multiply by 10, 100 and 1,000",
+    "url": "lessons/g4-multiply-by-10-100-and-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "4,500",
+   "answer_full": "4,500",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 271\" width=\"310\" height=\"271\"><rect x=\"4\" y=\"2\" width=\"52\" height=\"46\" fill=\"#e8d9f0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"30.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"22.099999999999998\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">TTh</text><rect x=\"56\" y=\"2\" width=\"52\" height=\"46\" fill=\"#d3e3f8\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Th</text><line x1=\"56\" y1=\"48\" x2=\"56\" y2=\"141.0\" stroke=\"#c9d3dc\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><rect x=\"108\" y=\"2\" width=\"52\" height=\"46\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"134.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><line x1=\"108\" y1=\"48\" x2=\"108\" y2=\"141.0\" stroke=\"#c9d3dc\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><rect x=\"160\" y=\"2\" width=\"52\" height=\"46\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"186.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><line x1=\"160\" y1=\"48\" x2=\"160\" y2=\"141.0\" stroke=\"#c9d3dc\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><rect x=\"212\" y=\"2\" width=\"52\" height=\"46\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"238.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><line x1=\"212\" y1=\"48\" x2=\"212\" y2=\"141.0\" stroke=\"#c9d3dc\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><rect x=\"4\" y=\"141.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"56\" y=\"141.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"108\" y=\"141.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"160\" y=\"141.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"186.0\" y=\"170.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><rect x=\"212\" y=\"141.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"238.0\" y=\"170.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"4\" y=\"195.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"56\" y=\"195.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"66\" y=\"203.0\" width=\"32\" height=\"20\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"108\" y=\"195.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"118\" y=\"203.0\" width=\"32\" height=\"20\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"160\" y=\"195.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"170\" y=\"203.0\" width=\"32\" height=\"20\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"212\" y=\"195.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"222\" y=\"203.0\" width=\"32\" height=\"20\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path data-hop=\"1\" d=\"M 179.00 137.00 A 19.00 19.00 0 0 0 143.55 127.50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon data-hophead=\"1\" points=\"141.00,137.00 138.40,122.22 152.49,127.35\" fill=\"#E08A1E\"/><text x=\"160.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"6\" stroke-linejoin=\"round\" paint-order=\"stroke\">× 10</text><path data-hop=\"1\" d=\"M 127.00 137.00 A 19.00 19.00 0 0 0 91.55 127.50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon data-hophead=\"1\" points=\"89.00,137.00 86.40,122.22 100.49,127.35\" fill=\"#E08A1E\"/><text x=\"108.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"6\" stroke-linejoin=\"round\" paint-order=\"stroke\">× 10</text><text x=\"6.0\" y=\"78.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"start\" stroke=\"white\" stroke-width=\"6\" stroke-linejoin=\"round\" paint-order=\"stroke\">× 100: 2 places left</text><circle cx=\"186.0\" cy=\"161.0\" r=\"14.0\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"2.5\"/><text x=\"156.8\" y=\"257.4\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"400\" fill=\"#333\" text-anchor=\"middle\">Every digit moves 2 places left.</text></svg>",
+   "work": "<p class=\"frame\">45 × 100 = <span class=\"box\"></span></p>",
+   "boxes": 4,
+   "teacher": {
+    "introduce": "In this problem we find 45 × 100.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "Chart allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G4_Multiply_by_10_100_and_1000-exit-2",
+   "n": 2,
+   "prompt": "Complete. Then explain how the digit moves.",
+   "kind": "number",
+   "answer_line": "8 × 1,000 = ___",
+   "read_aloud": "Say: \"Complete. Then explain how the digit moves.\"",
+   "ccss": "4.NBT.A.1",
+   "source_lesson": {
+    "title": "Multiply by 10, 100 and 1,000",
+    "url": "lessons/g4-multiply-by-10-100-and-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "8,000: the 8 moves 3 places left, from the ones to the thousands; 0s fill the hundreds, tens and ones",
+   "answer_full": "8,000: the 8 moves 3 places left, from the ones to the thousands; 0s fill the hundreds, tens and ones",
+   "work": "<p class=\"frame\">8 × 1,000 = <span class=\"box\"></span></p><div class=\"wline\"></div>",
+   "boxes": 4,
+   "teacher": {
+    "introduce": "In this problem we find 8 × 1,000 and explain.",
+    "ell": "Frame: “The 8 moves ___ places to the ___.”",
+    "tier2": "Accept the frame and one short reason."
+   }
+  }
+ ]
+}

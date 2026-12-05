@@ -20,7 +20,7 @@ def rows10(n, r=7, gap=19):
 
 
 def chart(num, write=True, label=None):
-    """the number on an H | T | O chart, an empty row under it, and arrows one place right (÷ 10)."""
+    """the number on an H | T | O chart, an empty row under it, and the hops one place right (÷ 10)."""
     s = f"{num:03d}"
     top = {"H": s[0], "T": s[1], "O": s[2]}
     bot = {"H": "", "T": None, "O": None} if write else {"H": "", "T": s[0], "O": s[1]}

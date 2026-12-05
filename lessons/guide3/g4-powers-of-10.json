@@ -120,10 +120,10 @@
   },
   {
    "n": 14,
-   "say": "Start at one star and go as far as you can.",
+   "say": "Mark your own work with a colored pen.",
    "ask": "What is 10 times the size of 274?",
    "look_for": {
-    "right": "1: 2,740 · 2: 580 · 3: 13,060",
+    "right": "2,740",
     "mistake": "Writes 2,704: puts the 0 in the wrong place."
    }
   },
@@ -132,12 +132,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 10 times the size of 274?",
    "look_for": {
-    "right": "1: 2,740 · 2: 580 · 3: 13,060",
+    "right": "580",
     "mistake": "Writes 2,704: puts the 0 in the wrong place."
    }
   },
   {
    "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 10 times the size of 274?",
+   "look_for": {
+    "right": "13,060",
+    "mistake": "Writes 2,704: puts the 0 in the wrong place."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 10 times the size of 274?",
+   "look_for": {
+    "right": "1: 2,740 · 2: 580 · 3: 13,060",
+    "mistake": "Writes 2,704: puts the 0 in the wrong place."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many tens are in 2,000?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Each thousand is 10 hundreds.",
    "ask": "How many hundreds are in 2,000 and in 5,200?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "One-tenth the size moves each digit 1 place right.",
    "ask": "What is one-tenth the size of 7,200?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "100 times the size moves 2 places left.",
    "ask": "Which number is 100 times the size of 35?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "The 5 in 3,452 is worth 50.",
    "ask": "Which number has a 5 worth 500?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "10 times the size moves 1 place left.",
    "ask": "Which numbers are 10 times the size?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "30 boxes of 100 is 30 × 100.",
    "ask": "How many pencils does the school buy?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Work out both, then compare.",
    "ask": "Why is 4 × 10 × 10 not 4 × 20?",
    "look_for": {

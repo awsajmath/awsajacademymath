@@ -51,22 +51,32 @@ def col(*s, gap=12):
 def pvd(cols, rows, cw=74, rh=64, fs=40, shift=None, labels=None, hl=None, head=26):
     """A place value chart. cols: column keys ("Th", "H", "T", "O", "Tth", "Hth"). rows: list of dicts col -> digit
     (None = a dashed box to write in). The decimal point sits on the line after the ones column when a tenths column
-    follows. shift=(n, "left"|"right"): orange arrows from each digit of row 0 to n places along in row 1 (× or ÷ by
-    10, 100, 1,000). labels: {row: text} on the right of a row (e.g. "× 10"). hl: {(row, col key): fill}."""
+    follows. shift=(n, "left"|"right"): × or ÷ by 10, 100, 1,000 shown with the hops (Tim, 4 Dec; DESIGN_RULES 4,
+    variant 1b, as defs/_w07_g5.pv_shift): the leading digit of row 0 (ringed) hops one place at a time above the
+    chart, each hop labeled "× 10" or "÷ 10", the move named above ("÷ 100: 2 places right") and the caption under the
+    chart says every digit moves. Never straight arrows. labels: {row: text} on the right of a row (e.g. "× 10"); with
+    shift the label of row 1 is the move named above the hops. hl: {(row, col key): fill}."""
     n = len(cols)
     hh = 46
-    gap = 40 if shift else 0
+    labels = dict(labels or {})
+    sh = None
+    if shift and len(rows) >= 2:
+        sh = _shift_hops(cols, rows, shift, labels.pop(1, None), cw)
+    gap = 14 if sh else 0
+    top = sh["band"] if sh else 0                         # the hop band between the column heads and row 0
     lw = (max(len(t) for t in labels.values()) * 15 + 30) if labels else 0
-    W = n * cw + 8 + lw
-    H = hh + len(rows) * rh + gap + 6
+    W = max(n * cw + 8 + lw, sh["w"] if sh else 0)
+    H = hh + top + len(rows) * rh + gap + 6 + (sh["cap_h"] if sh else 0)
     b = ""
     for j, k in enumerate(cols):
         x = 4 + j * cw
         b += (f'<rect x="{x}" y="2" width="{cw}" height="{hh}" fill="{COL[k][1]}" stroke="{INK}" stroke-width="2"/>'
               + T(x + cw / 2, 2 + hh / 2 + 9, NAME[k], head if len(k) < 3 else head * 0.85))
+        if sh and j:                                      # the columns carry on through the hop band
+            b += f'<line x1="{x}" y1="{2 + hh}" x2="{x}" y2="{2 + hh + top}" stroke="#c9d3dc" stroke-width="1.5" stroke-dasharray="5 5"/>'
     ys = []
     for i, r in enumerate(rows):
-        y = 2 + hh + i * rh + (gap if i >= 1 else 0)
+        y = 2 + hh + top + i * rh + (gap if i >= 1 else 0)
         ys.append(y)
         for j, k in enumerate(cols):
             x = 4 + j * cw
@@ -84,22 +94,48 @@ def pvd(cols, rows, cw=74, rh=64, fs=40, shift=None, labels=None, hl=None, head=
         px = 4 + (cols.index("O") + 1) * cw
         for y in ys:
             b += f'<circle cx="{px}" cy="{y + rh - 6}" r="6.5" fill="{INK}" stroke="white" stroke-width="1.5"/>'
-    if shift and len(rows) >= 2:
-        k_, d = shift
-        y0, y1 = ys[0] + rh - 4, ys[1] + 6
-        for j, k in enumerate(cols):
-            if rows[0].get(k, "") in ("", None):
-                continue
-            j2 = j + (k_ if d == "right" else -k_)
-            if not 0 <= j2 < n:
-                continue
-            if rows[0][k] == "0" and rows[1] and cols[j2] not in rows[1]:
-                continue                                  # a 0 that is no longer needed (2,400 ÷ 100 = 24)
-            x0 = 4 + j * cw + cw / 2
-            x1 = 4 + j2 * cw + cw / 2
-            b += (f'<line x1="{x0:.1f}" y1="{y0}" x2="{x1:.1f}" y2="{y1 - 6}" stroke="{ORANGE}" stroke-width="3.5"/>'
-                  f'<circle cx="{x1:.1f}" cy="{y1 - 4}" r="5" fill="{ORANGE}"/>')
+    if sh:
+        b += sh["draw"](ys[0], rh, ys[-1] + rh)
     return WR(svg._svg(round(W), round(H), b), any(v is None for r in rows for v in r.values()))
+
+
+def _shift_hops(cols, rows, shift, op, cw):
+    """The hops of pvd(shift=...): sizes and draw(y of row 0, row height, bottom of the chart). op: the move's own label
+    ("÷ 100"); "?" in it hides the move (hops labeled "?", the move not named)."""
+    from defs._w07_g5 import hop, _halo, _tw, HOP_GAP
+    k_, d = shift
+    s = 1 if d == "right" else -1
+    n = len(cols)
+    lead = next((j for j, c in enumerate(cols) if rows[0].get(c, "") not in ("", None, "0")), None)
+    hide = bool(op and "?" in op)
+    places = f"{k_} place{'s' if k_ != 1 else ''} {d}"
+    opt = op or (("× " if d == "left" else "÷ ") + f"{10 ** k_:,}")
+    big = opt if hide else f"{opt}: {places}"
+    cap = "Every digit moves the same number of places." if hide else f"Every digit moves {places}."
+    bfs, cfs = 24, 18
+    r = cw / 2
+    band = (r - HOP_GAP) + 10 + 30 + 34
+    w = max(6 + _tw(big, bfs) + 8, 4 + _tw(cap, cfs) + 8)
+    cx = lambda j: 4 + j * cw + cw / 2
+
+    def draw(y0, rh, ybot):
+        out = ""
+        if lead is not None:
+            yb = y0 - 4
+            for i in range(k_):
+                ja, jb = lead + i * s, lead + (i + 1) * s
+                if not 0 <= jb < n:
+                    break
+                a, b_ = cx(ja), cx(jb)
+                out += hop(a + s * HOP_GAP, b_ - s * HOP_GAP, yb, r - HOP_GAP)
+                out += _halo((a + b_) / 2, yb - (r - HOP_GAP) - 10, "?" if hide else ("× 10" if d == "left" else "÷ 10"), 17)
+            out += _halo(6, yb - (r - HOP_GAP) - 40, big, bfs, anchor="start")
+            rr = min(cw, rh) / 2 - 6
+            out += (f'<circle cx="{cx(lead):.1f}" cy="{y0 + rh / 2:.1f}" r="{rr:.1f}" fill="none" stroke="{ORANGE}" '
+                    f'stroke-width="2.5"/>')
+        out += T(max(4 + n * cw / 2, 8 + _tw(cap, cfs) / 2), ybot + 8 + cfs * .8, cap, cfs, w="400", fill="#333")
+        return out
+    return dict(band=band, w=w, cap_h=cfs + 14, draw=draw)
 
 
 def digits(cols, number):
