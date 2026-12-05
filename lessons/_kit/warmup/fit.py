@@ -21,9 +21,12 @@ before a paper spills onto a second page. What it follows from paper.js:
     45 mm, its labels at 3.5 mm), picture choices at 2.5 cm wide (paper.js counts every <svg> in the choices, nested ones
     too until 7f699cee1, the outer ones now), the answer line at 17 pt (PK4 and K 19 pt), words to circle at 1.6 times
     that, lettered choices, the joined digit box at the grade's size, a fraction's stacked boxes (frac_boxes); a quick
-    fact's picture (count dots, Support ten frames) with pic_mm is drawn that tall on its own line above the answer and
-    the card stays a quick fact (paper.js .pp-fpic, spanning 2 columns when wider than one); without pic_mm (as landed
-    at 7c536cfe4) it is an ordinary drawing, so the card is not a quick fact and its block is not the facts grid;
+    fact's picture (count dots, Support ten frames) with pic_mm is drawn that tall and the card stays a quick fact
+    (paper.js .pp-fpic, spanning 2 columns when wider than one): PK4 to G2 (from 5 Dec, CAL fside) the prompt on its own
+    line, then the picture and the answer box side by side when the picture, the gap and the box fit the card's width
+    (a 20 mm dot card beside a 20 mm box in a third-width card: 34.5 mm tall, it was 55.3), else, and always in G3 to G5,
+    the picture on its own line above the answer; without pic_mm (as landed at 7c536cfe4) it is an ordinary drawing, so
+    the card is not a quick fact and its block is not the facts grid;
   * paper.js measures each card's height in its grid row, so a card counts at its row's height (CAL stretch): a drawing
     adds its height on top of the row's tallest card without drawings, not on top of its own card;
   * the paper goes onto 2 pages when no mix of columns fits (need > room + 1 mm) or a drawing is too narrow to keep its
@@ -80,6 +83,7 @@ CAL = dict(
     dense=0,                                    # the facts grid's flow: sparse from 5 Dec (1: dense, as measured at e2cc3a63a)
     young_font=1, nest=0,                       # PK4 and K fonts (0: as G1 to G5); picture choices counted with nested SVGs (1)
     cell_border=0,                              # a digit box's dashed cell lines outside the cells' width (1: as before 5 Dec)
+    fside=1,                                    # PK4 to G2: a quick fact's picture beside its answer box when both fit (0: above it, as before 5 Dec)
     pcx_rest=0.0, gf_add=0.0, card_add=0.0, fig_add=0.0, circ_lh=1.0, ol_add=0.0, frac_add=0.0, strip_add=0.0, fact1_add=0.0,
 )
 
@@ -274,6 +278,7 @@ class Card:
         self.prompt = plain(it.get('prompt'))
         self.figs = []            # [fig]
         self.fpic = None          # a quick fact's small picture: (height mm, aspect)
+        self.side = bool(CAL['fside']) and grade in ('PK', 'K', 'G1', 'G2')   # paper.js body.pfside: picture beside the box
         self.ans = []             # answer blocks: ('aline', [items...]) ('frac', fb) ('ol', [texts]) ('circle', [faces]) ('pcx', info) ('clk', n) ('wl',)
         self.line = 0             # the answer line's length as fitPrint counts it (text + 4 per digit space)
         work = it.get('work') if isinstance(it.get('work'), str) else None
@@ -532,6 +537,16 @@ class Card:
             ah = flow([(min(w, rem) if t is None else w, h, t, f, p) for w, h, t, f, p in its], rem, 2, .5 if gf else 1) if its else 0
             return max(8, ah)
         L = nlines(self.prompt, inner - 10.5, 'andika-700', self.pf)
+        if self.fpic and self.side:
+            # PK4 to G2 (paper.js .pfside): the prompt on its own line (flex-basis 100%), then the picture (its own width,
+            # at most the card's) and the answer line (flex: 1) on one line, centered, when the picture, the column gap
+            # and the answer line's widest item fit the card; else the picture centered on its own line, the answer below
+            pw = min(self.fpic[0] * self.fpic[1], inner)
+            ch = max(8, L * self.pf * 1.2 * PT + .5)
+            if pw + cgap + minc <= inner + .01:
+                rem = inner - pw - cgap
+                ah = flow([(min(w, rem) if t is None else w, h, t, f, p) for w, h, t, f, p in its], rem, 2, .5 if gf else 1) if its else 0
+                return ch + rgap + max(self.fpic[0], ah)
         ch = max(8, L * self.pf * 1.2 * PT + .5) + (rgap + self.fpic[0] if self.fpic else 0)
         ah = flow([(min(w, inner) if t is None else w, h, t, f, p) for w, h, t, f, p in its], inner, 2, .5 if gf else 1) if its else 0
         return ch + rgap + ah
@@ -619,8 +634,8 @@ def _gf_height(cards, young, n=None):
 
 def gf_orders(cards, young):
     """Other orders of the quick facts that may pack the facts grid tighter (lists of indexes into cards): the reading
-    order the old dense flow gave, 4 and 3 to a row, the wide facts first or last, and the facts with a picture (the
-    tall ones) together, first or last."""
+    order the old dense flow gave, 4 and 3 to a row, the wide facts first or last, the facts with a picture (the
+    tall ones) together, first or last, and (PK4 to G2, a picture beside its box) the facts by their height."""
     out, k = [], range(len(cards))
     pic = [1 if cd.fpic else 0 for cd in cards]
     for n in ((3,) if young else (4, 3)):
@@ -629,6 +644,12 @@ def gf_orders(cards, young):
         out += [sorted(k, key=lambda i: pl[i]), sorted(k, key=lambda i: -sp[i]), sorted(k, key=lambda i: sp[i])]
         if any(pic):
             out += [sorted(k, key=lambda i: (s1 * pic[i], s2 * sp[i])) for s1 in (-1, 1) for s2 in (-1, 1, 0)]
+        if any(pic) and any(cd.side for cd in cards):
+            # PK4 to G2, a picture beside its box: a fact is tall (a picture on its own line), middling (a picture beside
+            # the box, or a prompt too long to share its line with the box) or short, so the facts of one height together
+            col = (BODY_W - (n - 1) * CAL['gap']) / n
+            h = [round(cd.height(sp[i] * col + (sp[i] - 1) * CAL['gap'], gf=True, young=young)[0], 1) for i, cd in enumerate(cards)]
+            out += [sorted(k, key=lambda i: (s1 * h[i], s2 * sp[i])) for s1 in (-1, 1) for s2 in (-1, 1, 0)]
     seen, res = {tuple(k)}, []
     for o in out:
         if tuple(o) not in seen: seen.add(tuple(o)); res.append(o)

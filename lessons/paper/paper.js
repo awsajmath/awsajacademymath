@@ -250,9 +250,13 @@
     else if (o.answer_line) ans = `<div class="pp-aline">${esc(o.answer_line).replace(/_{3,}/, digitBox(o.boxes, kd, true))}</div>`;
     else ans = `<div class="pp-aline">${digitBox(o.boxes, kd, true)}</div>`;
     return `<div class="pp-card${cls}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
-      // a quick fact's picture (pic_mm: its height): drawn small above the answer, so the card stays a quick fact
-      (o.svg ? (o.pic_mm ? `<div class="pp-fpic" style="--ph:${o.pic_mm}mm" data-ph="${o.pic_mm}">${o.svg}</div>` : `<div class="pp-fig vis">${o.svg}</div>`) : '') + ans + '</div>';
+      // a quick fact's picture (pic_mm: its height): drawn small, so the card stays a quick fact; --pw its width at that
+      // height (PK4 to G2 print it beside the answer box when both fit the card's width, else above it: PRINT_CSS .pfside)
+      (o.svg ? (o.pic_mm ? `<div class="pp-fpic" style="--ph:${o.pic_mm}mm${fpicW(o)}" data-ph="${o.pic_mm}">${o.svg}</div>` : `<div class="pp-fig vis">${o.svg}</div>`) : '') + ans + '</div>';
   }
+  // a quick fact's picture width at its printed height (its svg's width and height attributes), as ";--pw:..mm"
+  const fpicW = o => { const m = /<svg\b[^>]*?\bwidth="([\d.]+)"[^>]*?\bheight="([\d.]+)"/.exec(o.svg || '');
+    return m && +m[2] ? `;--pw:${(o.pic_mm * m[1] / m[2]).toFixed(2)}mm` : ''; };
   /* key view (DESIGN_RULES 4b): Show steps teaches one step at a time, in one fixed numbered column whose room is kept
      from the start (nothing moves); each step says what we do in a few words, with the number change beside it, and
      acts on the picture in the step's color (data: step.light = selectors in the drawing). Earlier steps are dimmed, the
@@ -476,6 +480,11 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-pick{display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 .8mm;line-height:1.5;font-weight:700}
 .pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
 .pp-fpic{flex:none;width:100%;height:var(--ph);display:flex;align-items:center;justify-content:center;min-width:0}.pp-fpic > svg{height:100%;width:auto;max-width:100%;display:block}
+/* PK4 to G2 (body.pfside): a quick fact with a picture puts its answer box BESIDE the picture (picture left, box right,
+   both centered on one line under the prompt) when both fit the card's width; a picture too wide for that (ten frames,
+   a long dot row) keeps its own line above the answer, centered (the auto margins), as before. fit.py Card._fact1. */
+.pfside .pp-card[data-fact="1"]:has(> .pp-fpic) > .pp-ch,.pfside .pp-card[data-fact="1"]:has(> .pp-fpic) > .knote{flex:0 0 100%}
+.pfside .pp-card[data-fact="1"] > .pp-fpic{width:var(--pw,100%);max-width:100%;margin:0 auto}.pfside .pp-card[data-fact="1"]:has(> .pp-fpic) > .pp-aline{margin:0}
 .pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
 .pp-pic img{max-width:100%;max-height:var(--fh,60mm);display:block;margin:0 auto}
 .pkey .pp-right{color:#C62828;font-weight:700}
@@ -518,7 +527,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     const st = document.createElement('style');
     st.textContent = PRINT_CSS(PLAYER + 'fonts/') + `\n.page{--pc:${pc};--dw:${dw}mm;--fdw:${young ? 20 : 12}mm;--pf:${young ? 17 : 15}pt;--lf:${young ? 19 : 17}pt}`;
     document.head.appendChild(st);
-    document.body.className = 'pprint' + (isKey ? ' pkey' : '') + (young ? ' pyoung' : '');
+    document.body.className = 'pprint' + (isKey ? ' pkey' : '') + (young ? ' pyoung' : '') + (/^(PK|K|G1|G2)$/.test(g) ? ' pfside' : '');
     document.body.innerHTML = `<div class="ptools"><button type="button" onclick="print()">Print or save as PDF</button><span>${isKey ? 'The key: answers in red.' : 'The student paper.'} A4 or Letter.</span></div>` +
       `<div id="pages"><div class="page"><div class="phead">${head}</div><div class="pbody">${body}${strip}</div><div class="pfoot">${foot}</div></div></div>`;
     fitPrint();

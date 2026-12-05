@@ -557,7 +557,7 @@ def _fact_item(n, f, slug, kind):
           'answer': f['answer'], 'paper_answer': f['answer']}
     svg, ph = fact_pic_paper(f, slug.split('-')[0] in ('pk', 'k'))
     if svg: it['svg'] = svg
-    if ph: it['pic_mm'] = ph          # the player draws it this tall above the answer, inside the facts grid
+    if ph: it['pic_mm'] = ph          # the player draws it this tall inside the facts grid (PK4 to G2: beside the box when both fit)
     st = f['steps'] if f.get('steps') else STEPS.steps_fact(f)
     it['steps'] = STEPS.as_strings(st); it['steps_detail'] = st
     return it
