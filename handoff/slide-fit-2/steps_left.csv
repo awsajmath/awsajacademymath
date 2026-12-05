@@ -1,0 +1,294 @@
+grade,slug,q,part,visuals,steps
+G1,g1-compare-objects,youdo-0,You Do,chips/chips,Find both numbers on a number line. | Write the sign.
+G1,g1-count-in-3s,youdo-5,You Do,chips/chips/chips,Find the rule. | Count back in 3s. | Fill the empty boxes.
+G1,g1-count-in-3s,youdo-6,You Do,chips/chips/chips,Find the rule. | Count back in 3s. | Fill the empty boxes.
+G1,g1-count-objects-to-100-by-making-10s,youdo-5,You Do,chips/chips/chips,Count full rows: 60. | Count on: 67. | Circle b).
+G1,g1-equal-and-unequal-parts,wedo-3,We Do,chips/chips/chips/chips,Fold a paper rectangle in half. | Open it: the fold is the middle. | Draw 1 line on the middle. | Find another way.
+G1,g1-equal-and-unequal-parts,youdo-6,You Do,chips/chips/chips,"Draw 1 line, not on the middle. | Check: is one part bigger? | Yes: the parts are unequal."
+G1,g1-equal-and-unequal-parts,exit-0,Exit,chips/chips/chips,Find the middle. | Draw 1 line. | Check the parts are the same size.
+G1,g1-estimate-numbers-on-a-number-line,pre-0,Check,chips/chips/chips/chips,Read the two ends. | Find halfway. Look at the red mark. | Is 10 before or after halfway? | Choose the closer end.
+G1,g1-estimate-numbers-on-a-number-line,ido-1,I Do,chips/chips/chips/chips/chips,Read the two ends. | Find halfway. Look at the red mark. | Is the arrow before or after halfway? | Cross out the numbers
+G1,g1-estimate-numbers-on-a-number-line,wedo-3,We Do,chips/chips/chips/chips/chips,Read the two ends. | Find halfway. Look at the red mark. | Is the arrow before or after halfway? | Cross out the numbers
+G1,g1-estimate-numbers-on-a-number-line,exit-1,You Do,chips/chips/chips/chips/chips,Read the two ends. | Find halfway. Look at the red mark. | Is the arrow before or after halfway? | Cross out the numbers
+G1,g1-make-tally-charts,ido-1,I Do,chips/chips/chips/chips,"Draw 4 marks. Draw the 5th across. | Draw a 2nd gate. | Draw 2 more marks. | Count: 5, 10, 11, 12."
+G1,g1-make-tally-charts,wedo-1,We Do,chips/chips/chips,Draw 4 marks. | Draw the 5th across. | Draw 1 more mark.
+G1,g1-make-tally-charts,exit-0,Exit,chips/chips,Draw 2 gates. | Draw 4 more marks.
+G1,g1-make-tally-charts,youdo-1,You Do,chips/chips,Draw a gate. | Draw 2 more marks.
+G1,g1-make-tally-charts,youdo-2,You Do,chips/chips/chips,"Draw 2 gates. | Draw 3 more marks. | Count: 5, 10, 11, 12, 13."
+G1,g1-measure-in-metres,exit-0,Exit,chips/chips,Count the sticks. | Write 4 m.
+G1,g1-partition-numbers-to-100,warm-2,Warm-up,chips/chips/chips,Look where the lines start. | Look where they end. | Circle the longer line.
+G1,g1-recognise-a-half,youdo-5,You Do,chips/chips/chips,1. Find the middle. | 2. Draw 1 line. | 3. Check: equal?
+G1,g1-recognise-tens-and-ones,warm-1,Warm-up,chips/chips/chips,Look where the lines start. | Look where they end. | Circle the longer line.
+G1,g1-shape-patterns-with-turns,youdo-7,You Do,chips/chips/chips,"Choose a shape (an arrow is easy). | Draw it up. | Draw it down, then up, then down."
+G1,g1-the-2-times-table,warm-2,Warm-up,chips/chips/chips,Line up the starts. | See which one goes further. | Circle the top line.
+G1,g1-unit-fractions,wedo-3,We Do,chips/chips/chips/chips,Draw 1 line through the middle. | Check the 2 parts are equal. | Shade 1 part. | Write 1 2 .
+G1,g1-use-lines-of-symmetry-to-complete-shapes,pre-0,Check,chips/chips/chips,Look at the line. | Up and down? Yes. | Circle Yes.
+G2,g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning,ido-0,I Do,eq/eq/eq/eq,"Try 40 and 2. 40 ÷ 3 does not work. | Use 30 and 12. | 30 ÷ 3 = 10, 12 ÷ 3 = 4. | 10 + 4 = 14."
+G2,g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning,ido-2,I Do,eq/hops/hops,80 ÷ 4 = 20. | 16 ÷ 4 = 4. | 20 + 4 = 24.
+G2,g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange,ido-1,I Do,eq/hops/hops/hops,Partition: 80 and 4. | 80 ÷ 4 = 20. | 4 ÷ 4 = 1. | 20 + 1 = 21.
+G2,g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange,youdo-2,You Do,eq/eq/hops/hops,Write 80 and 6 in the parts. | 80 ÷ 2 = 40. | 6 ÷ 2 = 3. | 40 + 3 = 43.
+G2,g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders,ido-0,I Do,groups/groups/eq/eq,Ring groups of 4. | Count the groups: 2. | Count the left over: 1. | 9 ÷ 4 = 2 r 1.
+G2,g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders,ido-1,I Do,hops/hops/hops/eq,Jump 3 at a time from 0. | Count the jumps: 8. | From 24 to 25 is 1. | 8 r 1.
+G2,g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders,wedo-0,We Do,hops/hops/eq,Count the loops: 3. | Count the left over: 2. | 3 r 2.
+G2,g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders,wedo-1,We Do,hops/hops/hops/eq,Draw jumps of 4 from 0. | 5 jumps to 20. | 2 more to 22. | 5 r 2.
+G2,g2-draw-polygons,ido-0,I Do,chips/chips/chips,Find the 2 ends. | Put the ruler on both dots. | Draw the side.
+G2,g2-draw-polygons,ido-1,I Do,chips/chips/chips,Go down 2 dots from each end. | Join the new dots. | Close the shape.
+G2,g2-draw-polygons,wedo-0,We Do,chips/chips/chips,Draw the bottom side. | Draw the left side. | Check it is closed.
+G2,g2-draw-polygons,wedo-1,We Do,chips/chips/chips,"Mark a vertex on a corner. | Count 3 squares along, 3 down. | Join with a ruler."
+G2,g2-draw-polygons,youdo-1,You Do,chips/chips/chips,Count the sides. | Compare the lengths. | Write rectangle.
+G2,g2-draw-polygons,youdo-3,You Do,chips/chips/chips,"Mark a vertex. | Count 2 along, 2 down. | Join and close."
+G2,g2-draw-polygons,youdo-6,You Do,chips/chips/chips,Draw a long side. | Draw a shorter side. | Match the opposite sides.
+G2,g2-draw-polygons,exit-0,Exit,chips/chips,Draw. | Close it.
+G2,g2-draw-polygons,youdo-2,You Do,chips/chips/chips,Choose 3 dots. | Join them with a ruler. | Close the shape.
+G2,g2-draw-polygons,youdo-4,You Do,chips/chips/chips,Mark 6 dots in a ring. | Join them in order. | Count 6 sides.
+G2,g2-multiples-of-2,youdo-0,You Do,chips/chips/chips,Find the rule. | Count on in 2s. | Fill the empty boxes.
+G2,g2-multiples-of-2,youdo-1,You Do,chips/chips/chips,Find the rule. | Count on in 2s. | Fill the empty boxes.
+G2,g2-multiples-of-10,pre-1,Check,chips/chips/chips,Find the rule. | Count on in 10s. | Fill the empty boxes.
+G2,g2-multiples-of-10,wedo-0,We Do,chips/chips/chips,Find the rule. | Count on in 10s. | Fill the empty boxes.
+G2,g2-multiples-of-10,wedo-1,We Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+G2,g2-multiples-of-10,youdo-0,You Do,chips/chips/chips,Find the rule. | Count on in 10s. | Fill the empty boxes.
+G2,g2-multiples-of-10,youdo-4,You Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+G2,g2-multiples-of-5-and-10,ido-1,I Do,chips/chips/chips,Find the rule. | Count on in 5s. | Fill the empty boxes.
+G2,g2-multiples-of-5-and-10,wedo-1,We Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+G2,g2-multiples-of-5-and-10,youdo-0,You Do,chips/chips/chips,Find the rule. | Count on in 5s. | Fill the empty boxes.
+G2,g2-multiples-of-5-and-10,youdo-1,You Do,chips/chips/chips,Find the rule. | Count on in 10s. | Fill the empty boxes.
+G2,g2-multiply-by-3,wedo-2,We Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+G2,g2-multiply-by-3,youdo-1,You Do,chips/chips/chips,Find the rule. | Count on in 3s. | Fill the empty boxes.
+G2,g2-multiply-by-3,youdo-4,You Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+G2,g2-multiply-by-3,exit-1,You Do,chips/chips/chips,Find the rule. | Count on in 3s. | Fill the empty boxes.
+G2,g2-multiply-by-4,wedo-0,We Do,chips/chips/chips,Find the rule. | Count on in 4s. | Fill the empty boxes.
+G2,g2-number-line-to-100,youdo-0,You Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+G2,g2-number-line-to-100,youdo-1,You Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+G2,g2-odd-and-even-numbers,wedo-1,We Do,chips/chips/chips,Find the rule. | Count on in 2s. | Fill the empty boxes.
+G2,g2-parallel-and-perpendicular,pre-2,Check,chips/chips/chips,Trace the line with a finger. | Across or up and down? | Circle horizontal.
+G2,g2-parallel-and-perpendicular,wedo-2,We Do,chips/chips/chips/chips,Make the short line longer. | Where do they meet? | Check with a paper corner. | Right angle: Tiny is wrong.
+G2,g2-parallel-and-perpendicular,youdo-6,You Do,chips/chips/chips/chips,Check the gap at both ends. | Same gap: parallel. | Amir is wrong: false. | Write why.
+G2,g2-partition-a-rectangle-into-rows-and-columns-of-squares,pre-2,Check,chips/chips/chips,"Look at each part. | One is thin, one is wide. | Circle No."
+G2,g2-partition-a-rectangle-into-rows-and-columns-of-squares,wedo-2,We Do,chips/chips/chips,Look at each part in the top row. | Are they the same width? | Circle No.
+G2,g2-partition-a-rectangle-into-rows-and-columns-of-squares,youdo-4,You Do,chips/chips/chips,1. Look at each square. | 2. Same size? | 3. Circle.
+G2,g2-partition-a-rectangle-into-rows-and-columns-of-squares,youdo-7,You Do,chips/chips/chips,1. Count the rows: 4. | 2. Count one row: 4. | 3. 4 + 4 + 4 + 4 = 16.
+G2,g2-reasoning-with-fractions-of-an-amount,wedo-3,We Do,eq/eq/hops/hops,170 = 100 + 70. | 100 ÷ 2 = 50. | 70 ÷ 2 = 35. | 50 + 35 = 85.
+G2,g2-recognise-and-describe-2d-shapes,youdo-7,You Do,chips/chips/chips,"1. Choose 4 dots. | 2. Join them with a ruler. | 3. Check: 4 sides, closed."
+G2,g2-represent-numbers-to-100,youdo-3,You Do,chips/chips/chips,Draw 5 lines. | No dots. | Write 5 and 0.
+G2,g2-right-angles,youdo-6,You Do,chips/chips/chips,Draw 2 square corners on the grid. | Join the top with slanted lines. | Test each corner.
+G2,g2-the-4-times-table,wedo-0,We Do,chips/chips/chips,Find the rule. | Count on in 4s. | Fill the empty boxes.
+G2,g2-the-4-times-table,youdo-1,You Do,chips/chips/chips,Find the rule. | Count on in 4s. | Fill the empty boxes.
+G2,g2-years-months-and-days,youdo-4,You Do,chips/chips/chips,Find 15. | Go up to the day name. | Write Tuesday.
+G3,g3-divide-a-1-digit-number-by-10,ido-0,I Do,groups/eq/eq/eq,Exchange 1 one for 10 tenths. | Share into 10 groups. | 1 tenth in each. | 1 ÷ 10 = 0.1.
+G3,g3-divide-a-1-digit-number-by-10,ido-1,I Do,groups/eq/eq/eq,5 rows: 5 ones. | Ring 1 column: 1 group. | Count: 5 tenths. | 5 ÷ 10 = 0.5.
+G3,g3-divide-a-1-digit-number-by-10,wedo-0,We Do,groups/eq/eq/eq,4 rows. | 1 column = 1 group. | 4 tenths. | 0.4.
+G3,g3-divide-a-1-digit-number-by-10,youdo-1,You Do,groups/eq/eq,Count the rows: 2. | Count the ringed column: 2 tenths. | 0.2.
+G3,g3-divide-a-2-digit-number-by-10,ido-0,I Do,groups/eq/eq/eq,Write 4 in the ones. | Move it one place right: tenths. | Write 0 in the ones. | Read 0.4.
+G3,g3-divide-a-2-digit-number-by-10,ido-1,I Do,hops/hops/eq/eq,Point to the 3: tens. | Move it to the ones. | Move the 2 to the tenths. | Read 3.2.
+G3,g3-divide-a-2-digit-number-by-10,ido-2,I Do,groups/groups/eq/eq,43 = 40 + 3. | 40 ÷ 10 = 4. | 3 ÷ 10 = 0.3. | 4 + 0.3 = 4.3.
+G3,g3-divide-a-2-digit-number-by-10,wedo-0,We Do,hops/hops/eq,Move the 3 to the ones. | Move the 5 to the tenths. | Read 3.5.
+G3,g3-divide-a-2-digit-number-by-10,wedo-2,We Do,groups/eq/eq,50 ÷ 10 = 5. | 6 ÷ 10 = 0.6. | 5 + 0.6 = 5.6.
+G3,g3-divide-a-2-digit-number-by-10,exit-0,Exit,hops/eq,Move every digit one place right. | Write 5.2.
+G3,g3-divide-a-2-digit-number-by-10,youdo-1,You Do,hops/hops/eq,Move the 2 to the ones. | Move the 4 to the tenths. | Write 2.4.
+G3,g3-divide-a-2-digit-number-by-10,youdo-2,You Do,hops/eq/eq,70 ÷ 10 = 7. | 1 ÷ 10 = 0.1. | 7 + 0.1 = 7.1.
+G3,g3-divide-a-2-digit-number-by-a-1-digit-number-1,youdo-1,You Do,hops/hops/eq/eq,Look at the ringed row. | Count the tens: 1 ten. | Count the ones: 2 ones. | Write 12.
+G3,g3-divide-a-3-digit-number-by-a-1-digit-number,wedo-0,We Do,hops/hops/eq,Partition. | Divide each part. | Add.
+G3,g3-divide-a-3-digit-number-by-a-1-digit-number,youdo-0,You Do,hops/hops/eq,Partition. | Divide each part. | Add.
+G3,g3-flexibly-partition-decimals,youdo-7,You Do,eq/eq/eq,1. Add Tiny's parts. | 2. Compare with 0.57. | 3. Fix the middle part. Circle No.
+G3,g3-identify-angles,youdo-3,You Do,chips/chips/chips,"Draw a line. | Draw a second line from one end, a small turn. | Do it again."
+G3,g3-identify-angles,youdo-4,You Do,chips/chips/chips,Draw a line along the dots. | Draw a line straight up from one end. | Add the square mark.
+G3,g3-make-a-whole-with-tenths,wedo-2,We Do,eq/eq/eq/eq,1 whole is 10 tenths. | 0.1 is 1 tenth. 9 tenths are left. | Split 9 into 2 parts: 4 and 5. | Write 0.4 + 0.1 + 0.5 = 1.
+G3,g3-number-line-to-1000,ido-0,I Do,hops/eq/eq/eq,"Find the difference: 1,000 − 0 = 1,000. | Count the intervals: 10. | Divide: 1,000 ÷ 10 = 100. | Count on in 100s. Write"
+G3,g3-number-line-to-1000,ido-2,I Do,chips/chips/chips/chips,Read the start and the end. | Find what each jump is worth. | Count the jumps to the arrow. | Count on from the start.
+G3,g3-number-line-to-1000,youdo-0,You Do,chips/chips/chips/chips,Read the start and the end. | Find what each jump is worth. | Count the jumps to the arrow. | Count on from the start.
+G3,g3-number-line-to-1000,youdo-1,You Do,chips/chips/chips/chips,Read the start and the end. | Find what each jump is worth. | Count the jumps to the arrow. | Count on from the start.
+G3,g3-number-line-to-1000,youdo-3,You Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+G3,g3-number-line-to-1000,youdo-6,You Do,chips/chips/chips/chips,Read the start and the end. | Find what each jump is worth. | Count the jumps to the arrow. | Count on from the start.
+G3,g3-partition-decimals,exit-0,Exit,chips/chips,Say the value of each digit. | Write the parts with +.
+G3,g3-perimeter-on-a-grid,youdo-7,You Do,chips/chips/chips/chips,Draw along the grid lines. | Make an L or a staircase. | Count every side. | Change it until the total is 12.
+G3,g3-polygons,youdo-5,You Do,chips/chips,"1. Join 4 dots with a ruler. | 2. Make a second, different one."
+G3,g3-polygons,youdo-6,You Do,chips/chips,1. Draw a triangle. | 2. Draw a pentagon or hexagon.
+G3,g3-quadrilaterals,youdo-6,You Do,chips/chips/chips,1. Join 4 dots for a quadrilateral. | 2. Draw a different one. | 3. Join 3 or 5 dots for the others.
+G3,g3-tenths-as-decimals,youdo-0,You Do,chips/chips/chips/chips,Each whole has 10 equal parts. | Count the full wholes. | Count the shaded tenths. | Write the decimal.
+G3,g3-tenths-as-decimals,youdo-2,You Do,hops/hops/hops/eq,Read the start and the end. | Find what each jump is worth. | Count the jumps to the arrow. | Count on from the start.
+G3,g3-tenths-on-a-place-value-chart,ido-1,I Do,chips/chips,Count the counters in each column. | Write the decimal point after the ones.
+G3,g3-tenths-on-a-place-value-chart,wedo-0,We Do,chips/chips,Count the counters in each column. | Write the decimal point after the ones.
+G3,g3-tenths-on-a-place-value-chart,wedo-1,We Do,eq/eq,Find the rule. | Use the rule on the last term.
+G3,g3-tenths-on-a-place-value-chart,wedo-3,We Do,chips/chips,Count the counters in each column. | Write the decimal point after the ones.
+G3,g3-tenths-on-a-place-value-chart,youdo-0,You Do,chips/chips,Count the counters in each column. | Write the decimal point after the ones.
+G3,g3-tenths-on-a-place-value-chart,exit-0,Exit,chips/chips,Count the counters in each column. | Write the decimal point after the ones.
+G3,g3-tenths-on-a-place-value-chart,youdo-1,You Do,chips/chips,Count the counters in each column. | Write the decimal point after the ones.
+G3,g3-tenths-on-a-place-value-chart,youdo-5,You Do,chips/chips,Count the counters in each column. | Write the decimal point after the ones.
+G3,g3-years-months-weeks-and-days,wedo-1,We Do,chips/chips/chips,"Find Fri at the top. | Count down: 1st, 2nd, 3rd Friday. | Read the date."
+G4,g4-add-and-subtract-decimals-across-1,wedo-0,We Do,eq/eq/eq,0.6 + 0.4 = 1. | 0.5 − 0.4 = 0.1. | 1 + 0.1 = 1.1.
+G4,g4-add-and-subtract-fractions-with-the-same-denominator,pre-1,Check,eq/eq/eq,8 eighths make 1 whole. | Find how many wholes. | Write the mixed number.
+G4,g4-add-and-subtract-fractions-with-the-same-denominator,ido-1,I Do,eq/eq/eq,8 eighths make 1 whole. | Find how many wholes. | Write the mixed number.
+G4,g4-add-and-subtract-fractions-with-the-same-denominator,wedo-0,We Do,eq/eq/eq,8 eighths make 1 whole. | Find how many wholes. | Write the mixed number.
+G4,g4-add-and-subtract-fractions-with-the-same-denominator,exit-0,Exit,eq/eq/eq,8 eighths make 1 whole. | Find how many wholes. | Write the mixed number.
+G4,g4-add-decimals-with-the-same-number-of-decimal-places,youdo-6,You Do,eq/eq/eq,1. 4.5 + 4.5 = 9. | 2. 9.3 + 9.3 = 18.6. | 3. 9 + 18.6 = 27.6 cm.
+G4,g4-calculate-angles-around-a-point,youdo-7,You Do,column/eq/eq,360 − 220 = 140. | 2 equal angles share 140. | 140 ÷ 2 = 70.
+G4,g4-compare-and-order-fractions-greater-than-1,youdo-4,You Do,chips/chips/chips,Line up the decimal points. | Find the smallest. | Write them in order.
+G4,g4-compare-and-order-fractions-greater-than-1,youdo-5,You Do,chips/chips/chips,Line up the decimal points. | Find the smallest. | Write them in order.
+G4,g4-convert-improper-fractions-to-mixed-numbers,ido-1,I Do,eq/eq/eq,8 eighths make 1 whole. | Find how many wholes. | Write the mixed number.
+G4,g4-convert-improper-fractions-to-mixed-numbers,ido-2,I Do,eq/eq/eq,8 eighths make 1 whole. | Find how many wholes. | Write the mixed number.
+G4,g4-convert-improper-fractions-to-mixed-numbers,wedo-1,We Do,eq/eq/eq,8 eighths make 1 whole. | Find how many wholes. | Write the mixed number.
+G4,g4-convert-improper-fractions-to-mixed-numbers,wedo-2,We Do,eq/eq/eq,8 eighths make 1 whole. | Find how many wholes. | Write the mixed number.
+G4,g4-convert-improper-fractions-to-mixed-numbers,wedo-3,We Do,eq/eq/eq,8 eighths make 1 whole. | Find how many wholes. | Write the mixed number.
+G4,g4-convert-improper-fractions-to-mixed-numbers,exit-0,Exit,eq/eq/eq,8 eighths make 1 whole. | Find how many wholes. | Write the mixed number.
+G4,g4-convert-improper-fractions-to-mixed-numbers,youdo-7,You Do,chips/chips,Count the counters in each column. | Write the decimal point after the ones.
+G4,g4-cubic-centimetres,exit-1,Exit,chips/chips,Build it. | Draw it.
+G4,g4-decimals-up-to-2-decimal-places,ido-1,I Do,chips/chips,Count the counters in each column. | Write the decimal point after the ones.
+G4,g4-decimals-up-to-2-decimal-places,youdo-1,You Do,chips/chips/chips,Each whole has 100 equal parts. | Count the shaded hundredths. | Write the decimal.
+G4,g4-decimal-sequences,youdo-6,You Do,eq/eq/eq/eq,1. 1. 1.4 to 2.0 is 0.6. | 2. 2. 2 jumps: 0.6 ÷ 2 = 0.3. | 3. 3. 1.4 + 0.3 = 1.7. | 4. 4. 2.0 + 0.3 = 2.3.
+G4,g4-divide-a-4-digit-number-by-a-1-digit-number,ido-1,I Do,eq/eq/eq/eq/eq,5 ÷ 6 = 0 r 5. Exchange. | 56 ÷ 6 = 9 r 2. | 23 ÷ 6 = 3 r 5. | 54 ÷ 6 = 9. | Read the answer.
+G4,g4-divide-a-4-digit-number-by-a-1-digit-number,ido-2,I Do,eq/eq/eq/eq/eq,5 ÷ 6 = 0 r 5. Exchange. | 56 ÷ 6 = 9 r 2. | 23 ÷ 6 = 3 r 5. | 54 ÷ 6 = 9. | Read the answer.
+G4,g4-divide-a-4-digit-number-by-a-1-digit-number,wedo-0,We Do,eq/eq/eq/eq/eq,5 ÷ 6 = 0 r 5. Exchange. | 56 ÷ 6 = 9 r 2. | 23 ÷ 6 = 3 r 5. | 54 ÷ 6 = 9. | Read the answer.
+G4,g4-divide-a-4-digit-number-by-a-1-digit-number,wedo-1,We Do,eq/eq/eq/eq/eq,5 ÷ 6 = 0 r 5. Exchange. | 56 ÷ 6 = 9 r 2. | 23 ÷ 6 = 3 r 5. | 54 ÷ 6 = 9. | Read the answer.
+G4,g4-divide-a-4-digit-number-by-a-1-digit-number,wedo-2,We Do,eq/eq/eq/eq/eq,5 ÷ 6 = 0 r 5. Exchange. | 56 ÷ 6 = 9 r 2. | 23 ÷ 6 = 3 r 5. | 54 ÷ 6 = 9. | Read the answer.
+G4,g4-divide-a-4-digit-number-by-a-1-digit-number,exit-0,Exit,eq/eq/eq/eq/eq,5 ÷ 6 = 0 r 5. Exchange. | 56 ÷ 6 = 9 r 2. | 23 ÷ 6 = 3 r 5. | 54 ÷ 6 = 9. | Read the answer.
+G4,g4-divide-a-4-digit-number-by-a-1-digit-number,youdo-4,You Do,eq/eq/eq/eq/eq,5 ÷ 6 = 0 r 5. Exchange. | 56 ÷ 6 = 9 r 2. | 23 ÷ 6 = 3 r 5. | 54 ÷ 6 = 9. | Read the answer.
+G4,g4-divide-by-10-100-and-1000,ido-1,I Do,hops/eq/eq,Write 380 on the chart. | Move each digit 1 place right. | Read 38.
+G4,g4-divide-by-10-100-and-1000,wedo-0,We Do,hops/eq,Move each digit 1 place right. | Read 15.
+G4,g4-divide-with-remainders,ido-1,I Do,eq/eq/eq/eq,"Divide each place, from the left. | Find the biggest multiple of 5 you can. | Find what is left over. | Write the answer"
+G4,g4-divide-with-remainders,wedo-0,We Do,eq/eq/eq/eq,"Divide each place, from the left. | Find the biggest multiple of 5 you can. | Find what is left over. | Write the answer"
+G4,g4-divide-with-remainders,wedo-1,We Do,eq/eq/eq/eq,"Divide each place, from the left. | Find the biggest multiple of 5 you can. | Find what is left over. | Write the answer"
+G4,g4-divide-with-remainders,exit-0,Exit,eq/eq/eq/eq,"Divide each place, from the left. | Find the biggest multiple of 5 you can. | Find what is left over. | Write the answer"
+G4,g4-divide-with-remainders,youdo-2,You Do,eq/eq/eq/eq,"Divide each place, from the left. | Find the biggest multiple of 5 you can. | Find what is left over. | Write the answer"
+G4,g4-efficient-division,ido-1,I Do,eq/eq/eq/eq/eq,5 ÷ 6 = 0 r 5. Exchange. | 56 ÷ 6 = 9 r 2. | 23 ÷ 6 = 3 r 5. | 54 ÷ 6 = 9. | Read the answer.
+G4,g4-efficient-division,wedo-0,We Do,eq/eq/eq/eq/eq,5 ÷ 6 = 0 r 5. Exchange. | 56 ÷ 6 = 9 r 2. | 23 ÷ 6 = 3 r 5. | 54 ÷ 6 = 9. | Read the answer.
+G4,g4-efficient-division,youdo-4,You Do,eq/eq/eq/eq/eq,5 ÷ 6 = 0 r 5. Exchange. | 56 ÷ 6 = 9 r 2. | 23 ÷ 6 = 3 r 5. | 54 ÷ 6 = 9. | Read the answer.
+G4,g4-draw-lines-and-angles-accurately,ido-2,I Do,chips/chips/chips,"Draw 5 cm from 0 on the ruler. | Protractor on the left end: mark 70. | Join, then measure 3 cm on the new line."
+G4,g4-draw-lines-and-angles-accurately,youdo-7,You Do,chips/chips/chips/chips,"Draw a line any way. | Line up the protractor on it. | Mark 55, join. | Repeat, turned."
+G4,g4-equivalent-fractions-and-decimals,exit-1,You Do,chips/chips/chips,Each whole has 100 equal parts. | Count the shaded hundredths. | Write the decimal.
+G4,g4-equivalent-fractions-and-decimals-tenths,ido-0,I Do,chips/chips/chips,Each whole has 100 equal parts. | Count the shaded hundredths. | Write the decimal.
+G4,g4-equivalent-fractions-and-decimals-tenths,wedo-0,We Do,chips/chips/chips,Each whole has 100 equal parts. | Count the shaded hundredths. | Write the decimal.
+G4,g4-factors,warm-3,Warm-up,eq/eq/eq,0.50 + 0.25 = 0.75. | 0.75 + 0.10 = 0.85. | 0.85 + 0.10 = 0.95: QR 0.95.
+G4,g4-factors,ido-0,I Do,chips/chips/chips/chips,"Start with 1 × 40. | Try 2, 3, 4 and so on. | Stop when the pairs meet. | List them from smallest to greatest."
+G4,g4-factors,ido-1,I Do,chips/chips/chips/chips,"Start with 1 × 40. | Try 2, 3, 4 and so on. | Stop when the pairs meet. | List them from smallest to greatest."
+G4,g4-factors,ido-2,I Do,chips/chips/chips/chips,"Start with 1 × 40. | Try 2, 3, 4 and so on. | Stop when the pairs meet. | List them from smallest to greatest."
+G4,g4-multi-step-addition-and-subtraction-problems,youdo-7,You Do,column/eq/eq,"6,484 − 1,200 = 5,284. | 5,284 ÷ 2 = 2,642. | 2,642 + 1,200 = 3,842."
+G4,g4-multiples,youdo-7,You Do,chips/chips/chips/chips,"List the multiples of 10: 10, 20, 30 ... | Test each one: is it a multiple of 3 and 5? | 30 works for Rosie and Jack. | "
+G4,g4-multiply-and-divide-decimals-missing-values,ido-0,I Do,eq/eq/eq,Compare the digits. | Count the places the digits move. | Write the missing number.
+G4,g4-multiply-and-divide-decimals-missing-values,ido-1,I Do,eq/eq/eq,Compare the digits. | Count the places the digits move. | Write the missing number.
+G4,g4-order-and-compare-any-decimals-with-up-to-3-decimal-places,ido-0,I Do,chips/chips,Compare from the biggest place. | Write the sign.
+G4,g4-order-and-compare-any-decimals-with-up-to-3-decimal-places,ido-1,I Do,chips/chips,Compare from the biggest place. | Write the sign.
+G4,g4-order-and-compare-decimals-same-number-of-decimal-places,ido-0,I Do,chips/chips,Compare from the biggest place. | Write the sign.
+G4,g4-order-and-compare-decimals-same-number-of-decimal-places,ido-1,I Do,chips/chips,Compare from the biggest place. | Write the sign.
+G4,g4-order-and-compare-decimals-same-number-of-decimal-places,wedo-1,We Do,chips/chips/chips,Line up the decimal points. | Find the smallest. | Write them in order.
+G4,g4-order-and-compare-decimals-same-number-of-decimal-places,wedo-3,We Do,chips/chips/chips,Line up the decimal points. | Find the smallest. | Write them in order.
+G4,g4-order-fractions-less-than-1,exit-0,Exit,chips/chips/chips,Line up the decimal points. | Find the smallest. | Write them in order.
+G4,g4-order-fractions-less-than-1,youdo-4,You Do,chips/chips/chips,Line up the decimal points. | Find the smallest. | Write them in order.
+G4,g4-order-fractions-less-than-1,youdo-5,You Do,chips/chips/chips,Line up the decimal points. | Find the smallest. | Write them in order.
+G4,g4-order-fractions-less-than-1,exit-1,You Do,chips/chips/chips,Line up the decimal points. | Find the smallest. | Write them in order.
+G4,g4-points-lines-line-segments-and-rays,ido-2,I Do,chips/chips/chips,Put the ruler on A and B. | Draw past both points. | Add an arrow at each end.
+G4,g4-points-lines-line-segments-and-rays,wedo-1,We Do,chips/chips/chips,Ruler on C and D. | Start at C. | Draw past D. Add 1 arrow.
+G4,g4-points-lines-line-segments-and-rays,youdo-7,You Do,chips/chips/chips,1. Ruler on M and N. | 2. Draw from M past N. Add 1 arrow. | 3. Ruler on N and P. Draw N to P.
+G4,g4-short-division,wedo-1,We Do,eq/eq/eq/eq/eq,5 ÷ 6 = 0 r 5. Exchange. | 56 ÷ 6 = 9 r 2. | 23 ÷ 6 = 3 r 5. | 54 ÷ 6 = 9. | Read the answer.
+G4,g4-short-division,wedo-2,We Do,eq/eq/eq/eq/eq,5 ÷ 6 = 0 r 5. Exchange. | 56 ÷ 6 = 9 r 2. | 23 ÷ 6 = 3 r 5. | 54 ÷ 6 = 9. | Read the answer.
+G4,g4-short-division,wedo-3,We Do,eq/eq/eq,"Work out 32,000 ÷ 100. | Compare with the number in the sentence. | So the sentence is false."
+G4,g4-thousandths-as-decimals,ido-0,I Do,chips/chips,Count the counters in each column. | Write the decimal point after the ones.
+G4,g4-thousandths-as-decimals,ido-1,I Do,chips/chips/chips/chips,Read the start and the end. | Find what each jump is worth. | Count the jumps to the arrow. | Count on from the start.
+G4,g4-thousandths-on-a-place-value-chart,ido-0,I Do,chips/chips,Count the counters in each column. | Write the decimal point after the ones.
+G4,g4-thousandths-on-a-place-value-chart,ido-1,I Do,chips/chips,Count the counters in each column. | Write the decimal point after the ones.
+G5,g5-add-and-subtract-decimals,ido-0,I Do,eq/eq/eq/eq,Line up the decimal points. | Write a placeholder 0. | Add from the right. | Write the answer.
+G5,g5-add-and-subtract-decimals,ido-1,I Do,eq/eq/eq/eq,Line up the decimal points. | Write a placeholder 0. | Add from the right. | Write the answer.
+G5,g5-add-and-subtract-decimals,wedo-0,We Do,eq/eq/eq/eq,Line up the decimal points. | Write a placeholder 0. | Add from the right. | Write the answer.
+G5,g5-angles-in-a-triangle,youdo-7,You Do,hops/eq/eq,"180 − 60 = 120. | x is 1 part, y is 2 parts: 120 ÷ 3 = 40. | x = 40°, y = 80°."
+G5,g5-angles-in-a-triangle-special-cases,ido-1,I Do,hops/eq/eq,180 − 40 = 140. | 2 equal angles share 140. | 140 ÷ 2 = 70.
+G5,g5-angles-in-a-triangle-special-cases,wedo-0,We Do,column/eq,180 − 100 = 80. | 80 ÷ 2 = 40.
+G5,g5-angles-in-a-triangle-special-cases,wedo-3,We Do,hops/eq,180 − 90 = 90. | 90 ÷ 2 = 45.
+G5,g5-angles-in-a-triangle-special-cases,youdo-5,You Do,hops/eq,180 − 90 = 90. | 90 ÷ 2 = 45.
+G5,g5-decimal-and-fraction-equivalents,ido-0,I Do,chips/chips/chips,Each whole has 100 equal parts. | Count the shaded hundredths. | Write the decimal.
+G5,g5-decimal-and-fraction-equivalents,ido-1,I Do,chips/chips/chips,Each whole has 100 equal parts. | Count the shaded hundredths. | Write the decimal.
+G5,g5-divide-by-10-100-and-1000,ido-1,I Do,eq/eq/eq,"Put 3,740 in the chart. | ÷ 10: each digit moves 1 place right. | Read the new number."
+G5,g5-divide-by-10-100-and-1000,youdo-5,You Do,eq/eq/eq,"Put 229,000 in the chart. | ÷ 1,000: each digit moves 3 places right. | Read the new number."
+G5,g5-divide-by-a-decimal,ido-0,I Do,eq/eq/eq,Think in tenths. | Divide the tenths. | Write the answer.
+G5,g5-divide-by-a-decimal,ido-1,I Do,eq/eq/eq,Think in tenths. | Divide the tenths. | Write the answer.
+G5,g5-divide-by-a-decimal,ido-2,I Do,eq/eq/eq,Think in tenths. | Divide the tenths. | Write the answer.
+G5,g5-divide-by-a-decimal,wedo-1,We Do,eq/eq/eq,Think in tenths. | Divide the tenths. | Write the answer.
+G5,g5-divide-decimals-by-integers,ido-0,I Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-divide-decimals-by-integers,ido-2,I Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-divide-decimals-by-integers,wedo-0,We Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-divide-decimals-by-integers,wedo-1,We Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-divide-decimals-by-integers,wedo-2,We Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-divide-decimals-by-integers,exit-0,Exit,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-divide-decimals-by-integers,youdo-2,You Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-divide-decimals-by-integers,youdo-4,You Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-division-using-factors,wedo-0,We Do,shift/eq,÷ 10: 26. | ÷ 2: 13.
+G5,g5-division-using-factors,youdo-2,You Do,shift/eq,÷ 10: 24. | ÷ 6: 4.
+G5,g5-factors,ido-0,I Do,chips/chips/chips/chips,"Start with 1 × 91. | Try 2, 3, 4 and so on, in order. | Stop when the pairs meet. | Leave the other rows empty."
+G5,g5-factors,ido-2,I Do,chips/chips/chips/chips,"Start with 1 × 91. | Try 2, 3, 4 and so on, in order. | Stop when the pairs meet. | Leave the other rows empty."
+G5,g5-fraction-of-an-amount,ido-2,I Do,eq/column/column,176 ÷ 8 = 22 (160 ÷ 8 and 16 ÷ 8). | Shade 3 parts. | 22 × 3 = 66: QR 66.
+G5,g5-measure-and-classify-angles,youdo-5,You Do,chips/chips/chips,"Draw a line with a ruler. | Center on the end, 0 on the line. | Mark 65°, then join."
+G5,g5-multiply-and-divide-decimals-in-context,wedo-0,We Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-multiply-and-divide-decimals-in-context,wedo-1,We Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern,ido-1,I Do,eq/eq/eq,Put 188 in the chart. | ÷ 10: digits move 1 place right. | Read the new number.
+G5,g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern,youdo-1,You Do,eq/eq/eq,Put 188 in the chart. | ÷ 10: digits move 1 place right. | Read the new number.
+G5,g5-multiply-decimals-by-decimals,ido-0,I Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-multiply-decimals-by-decimals,youdo-1,You Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-multiply-decimals-by-integers,ido-0,I Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-multiply-decimals-by-integers,ido-1,I Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-multiply-decimals-by-integers,ido-2,I Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-multiply-decimals-by-integers,wedo-2,We Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-multiply-decimals-by-integers,exit-0,Exit,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-multiply-decimals-by-integers,youdo-4,You Do,eq/eq/eq,Multiply without the decimal points. | Count the decimal places. | Put the point back.
+G5,g5-pie-charts-with-percentages,ido-0,I Do,eq/groups/groups,Find 10%: 150 ÷ 10 = 15. | 40% = 4 × 10%. | 4 × 15 = 60.
+G5,g5-proportion-problems,youdo-6,You Do,eq/eq/shift,0.5 kg = 500 g. | 500 ÷ 5 = 100. | 3 × 100 = 300 g.
+G5,g5-proportion-problems,youdo-5,You Do,groups/eq/eq,6 ÷ 2 = 3 eggs: QR 2.40. | 9 = 3 × 3 eggs. | 3 × 2.40 = 7.20.
+G5,g5-read-and-interpret-pie-charts,exit-0,Exit,eq/groups,100 ÷ 5 = 20. | 20 × 3 = 60.
+G5,g5-recipes,youdo-5,You Do,eq/hops/hops,1. 2 people: 120 ÷ 2 = 60. | 2. 6 = 4 + 2. | 3. 120 + 60 = 180 g.
+G5,g5-solve-multi-step-problems,wedo-0,We Do,groups/eq/eq/eq,Step 1: length of 1 tile: 40 ÷ 5 = 8 cm. | Step 2: convert so the units match: 4 m = 400 cm. | Step 3: tiles: 400 ÷ 8 = 
+G5,g5-solve-problems-with-division,ido-0,I Do,eq/eq/eq/eq,Partition 560 into 400 and 160. | 400 ÷ 4 = 100. | 160 ÷ 4 = 40. | 100 + 40 = 140.
+G5,g5-solve-problems-with-division,exit-0,Exit,eq,"Divide each part, add."
+G5,g5-solve-problems-with-division,youdo-1,You Do,eq/eq,Divide each part. | Add.
+K,k-before-and-after,youdo-7,You Do,chips/chips/chips,Think: what do I do after school? | Draw it. | Say the sentence.
+K,k-build-and-draw-shapes,warm-1,Warm-up,chips/chips/chips,Look at the start of each line. | Look at the ends. | Circle the line that goes further: the top one.
+K,k-build-and-draw-shapes,youdo-7,You Do,chips/chips/chips,"Draw 2 long sides. | Draw 2 short sides. | Check: 4 sides, not all the same."
+K,k-compose-shapes-from-smaller-shapes,warm-2,Warm-up,chips/chips/chips,Look at the start of each line. | Look at the ends. | Circle the line that stops first: the top one.
+K,k-count-by-making-groups-of-tens,exit-0,Exit,chips/chips,Circle 3 tens. | Count on the ones.
+K,k-count-in-10s,ido-0,I Do,chips/chips/chips,Find the rule. | Count on in 10s. | Fill the empty boxes.
+K,k-count-in-10s,wedo-1,We Do,chips/chips/chips,Find the rule. | Count on in 10s. | Fill the empty boxes.
+K,k-count-in-10s,exit-0,Exit,chips/chips/chips,Find the rule. | Count on in 10s. | Fill the empty boxes.
+K,k-doubles,youdo-3,You Do,chips/chips/chips,Count each side: 0 and 0. | Count all: 0. | Write 0.
+K,k-estimate-on-a-number-line-to-50,wedo-2,We Do,chips/chips/chips/chips/chips,Read the two ends. | Find halfway. Look at the red mark. | Is the arrow before or after halfway? | Cross out the numbers
+K,k-estimate-on-a-number-line-to-50,wedo-3,We Do,chips/chips/chips/chips/chips,Read the two ends. | Find halfway. Look at the red mark. | Is the arrow before or after halfway? | Cross out the numbers
+K,k-estimate-on-a-number-line-to-50,exit-1,You Do,chips/chips/chips/chips/chips,Read the two ends. | Find halfway. Look at the red mark. | Is the arrow before or after halfway? | Cross out the numbers
+K,k-find-a-part,warm-1,Warm-up,chips/chips/chips,The lines start at the same place. | Look at the other end. | Circle the one that stops first.
+K,k-find-a-half-of-an-object-or-a-shape,warm-1,Warm-up,chips/chips/chips,Look at the left ends: they line up. | Look at the right ends. | Circle the one that goes further.
+K,k-find-a-quarter-of-an-object-or-a-shape,warm-1,Warm-up,chips/chips/chips,Look where the lines start. | Look where they end. | Circle the top line.
+K,k-make-arrays,wedo-2,We Do,chips/chips/chips/chips,Each tree is a row. | Draw 2 dots in each row. | Draw 5 rows. | Count in 2s: 10.
+K,k-make-arrays,youdo-5,You Do,chips/chips/chips,"Draw 1 row of 2 dots. | Draw 2 more rows of 2. | Count: 2, 4, 6."
+K,k-missing-number-problems,warm-1,Warm-up,chips/chips/chips,Look at the left ends: they line up. | Look at the right ends. | Circle the one that goes further.
+K,k-number-bonds-within-10,warm-1,Warm-up,chips/chips/chips,Line up the ends. | Look at the other ends. | Circle the line that goes further.
+K,k-part-whole-model,warm-3,Warm-up,chips/chips/chips,Look at the left ends: they line up. | See which line goes further. | Circle the top line.
+K,k-sort-2d-shapes,warm-1,Warm-up,chips/chips/chips,Look at the 2 lines. | Line up the ends. | Circle the shorter one.
+K,k-sort-2d-shapes,youdo-7,You Do,chips/chips/chips,Choose a shape: a square. | Join the dots: 4 straight sides. | Check: not 3 sides.
+K,k-subtraction-on-a-number-line,warm-1,Warm-up,chips/chips/chips,Look at the 3 lines. | Line up the starts. | Circle the one that goes furthest.
+K,k-subtraction-on-a-number-line,pre-1,Check,chips/chips/chips,"Put your finger on 0. | Count along: 1, 2, 3, 4, 5, 6. | Circle 6."
+K,k-the-number-line,ido-0,I Do,chips/chips/chips,Finger on 0. | Touch each mark: 0 to 6. | Circle 6.
+K,k-the-number-line,youdo-0,You Do,chips/chips/chips,"Finger on 0. | Touch 0, 1, 2. | Circle 2."
+K,k-the-number-line,exit-0,Exit,chips/chips/chips,Finger on 0. | Count to 7. | Circle.
+K,k-the-number-line,youdo-1,You Do,chips/chips/chips,Finger on 0. | Touch 0 to 4. | Circle 4.
+K,k-the-number-line,youdo-2,You Do,chips/chips/chips,Finger on 0. | Touch 0 to 9. | Circle 9.
+K,k-the-number-line,youdo-3,You Do,chips/chips/chips,Find 8. | Look right. | Circle 9 or 10.
+K,k-the-number-line,youdo-7,You Do,chips/chips/chips,"Find 4, 9 and 6. | Which is furthest along? | Circle 9."
+K,k-the-number-line-to-100,ido-0,I Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+K,k-the-number-line-to-100,ido-1,I Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+K,k-the-number-line-to-100,ido-2,I Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+K,k-the-number-line-to-100,wedo-2,We Do,chips/chips/chips,Find the rule. | Count on in 10s. | Fill the empty boxes.
+K,k-the-number-line-to-20,wedo-2,We Do,chips/chips/chips/chips,Find 13. | Point to the right: after 13. | Test each card: is it after 13? | Circle 16.
+K,k-the-number-line-to-50,ido-1,I Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+K,k-the-number-line-to-50,wedo-1,We Do,chips/chips/chips,"Read the rule. | Compare each number with 35. | Write them, smallest first."
+K,k-the-number-line-to-50,wedo-2,We Do,chips/chips/chips,"Read the rule. | Compare each number with 24. | Write them, smallest first."
+K,k-the-number-line-to-50,youdo-0,You Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+K,k-the-number-line-to-50,youdo-1,You Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+K,k-the-number-line-to-50,exit-0,Exit,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+K,k-the-number-line-to-50,youdo-3,You Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+K,k-the-number-line-to-50,exit-1,You Do,chips/chips/chips,Find the rule. | Count on in 1s. | Fill the empty boxes.
+PK4,pk-combine-shapes-with-4-sides,youdo-3,You Do,chips/chips/chips,Draw 1 line down the middle. | Draw 1 line across the middle. | Count the small squares: 4.
+PK4,pk-compare-circles-and-triangles,youdo-3,You Do,chips/chips/chips,Draw 3 straight sides. | Make it small. | Check: 3 corners.
+PK4,pk-continue-patterns-beyond-10-14-20,ido-0,I Do,chips/chips/chips/chips,"Count along: 10, 11, 12, 13, 14. | Stop at the gap. | Say the next number: 15. | Say: “15 comes after 14 and before 16.”"
+PK4,pk-continue-patterns-beyond-10-14-20,ido-1,I Do,chips/chips/chips,Count along to the gap. | Say the number: 18. | Say: “18 comes after 17 and before 19.”
+PK4,pk-explore-length,youdo-3,You Do,chips/chips/chips,Draw a long worm. | Draw a short worm. | Say which is long.
+PK4,pk-explore-simple-patterns,ido-0,I Do,chips/chips/chips,"Touch the spots: spot, spot, spot. | Say: “The spots happen again and again.” | Say: “This is a spotted pattern.”"
+PK4,pk-explore-simple-patterns,wedo-1,We Do,chips/chips/chips,Point to the stars. | Say: “stars again and again”. | Say: “This is a star pattern.”
+PK4,pk-identify-and-name-circles-and-triangles,youdo-3,You Do,chips/chips/chips,Draw 1 straight side. | Draw 2 more straight sides. | Check: 3 corners.
+PK4,pk-identify-and-name-shapes-with-4-sides,youdo-3,You Do,chips/chips/chips,Draw 1 straight side. | Draw 3 more sides. | Count the sides: 4.
+PK4,pk-make-arrangements-of-10,youdo-5,You Do,chips/chips/chips/chips,"Draw 1 dot at a time. | Count as you draw: 1, 2, 3 ... 10. | Stop at 10. | Say: “I can see ___ here and ___ here.”"
+PK4,pk-represent-1-2-and-3,youdo-5,You Do,chips/chips/chips,"Draw 1 spoon. | Draw 1 more. | Count: 1, 2."
+PK4,pk-use-3-d-shapes-for-tasks,youdo-3,You Do,chips/chips/chips,Draw a big flat shape at the bottom. | Draw shapes with flat faces on top. | A cone or pyramid can go at the very top.
