@@ -52,6 +52,9 @@ Checklist (each is a hit when it fails):
 14. Guide panel SAY / ASK / LOOK follows each step.
 Fix at the source (lessons/player/probsteps.js and its models; the steps data where it is wrong), grouped by cause, biggest groups first; re-audit to 0 or list what is left with reasons. Extend probsteps_test.js with a check per rule. Before/after screenshots of Tim's examples: G3 "Count in 5s. 35, 40, 45, [ ]" warm-up 2; G3 Check 6 "4 hundreds = [ ]"; G3 "Count the candies" I Do 1 (lesson g3 represent numbers to 1,000).
 
+## 1c-2. Steps: full audit of all 935 lessons, then fix: branch `steps-audit-2` (Tim, 5 Dec: "check the problems on every lesson because most likely there are errors on every lesson")
+After steps-audit merges. Run handoff/steps-audit/tools audit on ALL 935 lessons (not the 161 sample), split by grade into 4 parallel shards, run as a script in the background (no agent tokens while it runs), when fewer agents are running. Then fix every hit by cause, biggest first (per-lesson steps data included), re-run the full audit to 0 or list what is left with reasons. Include the picture-fill rule (problem's own picture fills the Steps area).
+
 ## 1d. Slide fit part 3: branch `slide-fit-3`
 New picture rule (fill height beside the words, or full width under), no overlaps anywhere on a slide (audit any two text/picture boxes that overlap, e.g. G3 "Count the candies" prompt over the I CAN line), Steps / Regenerate / Practice buttons inside their own problem box on slides, sheets and papers (PDF view side column stays), PK4-G2 Concrete/visual card shows only its Concrete and Visual lines, warm-up picture problems a full row, square/tall paper figures beside the words (pp-side). See handoff/slide-fit-2/STATUS.md.
 
