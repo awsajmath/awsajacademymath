@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G5.G.1",
  "name": "Shape",
  "grade": "G5",
@@ -245,7 +245,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g5-shape/standard-pre.pdf",
      "key": "g5-shape/standard-pre-key.pdf",
      "pages": 3,
@@ -598,7 +598,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g5-shape/standard-post.pdf",
      "key": "g5-shape/standard-post-key.pdf",
      "pages": 3,
@@ -1116,7 +1116,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g5-shape/priority-pre.pdf",
      "key": "g5-shape/priority-pre-key.pdf",
      "pages": 3,
@@ -1388,7 +1388,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g5-shape/priority-post.pdf",
      "key": "g5-shape/priority-post-key.pdf",
      "pages": 2,
@@ -1819,7 +1819,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g5-shape/essential-pre.pdf",
      "key": "g5-shape/essential-pre-key.pdf",
      "pages": 3,
@@ -2091,7 +2091,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g5-shape/essential-post.pdf",
      "key": "g5-shape/essential-post-key.pdf",
      "pages": 2,

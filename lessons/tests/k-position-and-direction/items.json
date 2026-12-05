@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "K.G.3",
  "name": "Position and Direction",
  "grade": "K",
@@ -155,7 +155,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-position-and-direction/standard-pre.pdf",
      "key": "k-position-and-direction/standard-pre-key.pdf",
      "pages": 3,
@@ -360,7 +360,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-position-and-direction/standard-post.pdf",
      "key": "k-position-and-direction/standard-post-key.pdf",
      "pages": 3,
@@ -730,7 +730,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-position-and-direction/priority-pre.pdf",
      "key": "k-position-and-direction/priority-pre-key.pdf",
      "pages": 3,
@@ -1043,7 +1043,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-position-and-direction/priority-post.pdf",
      "key": "k-position-and-direction/priority-post-key.pdf",
      "pages": 3,
@@ -1470,7 +1470,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-position-and-direction/essential-pre.pdf",
      "key": "k-position-and-direction/essential-pre-key.pdf",
      "pages": 3,
@@ -1707,7 +1707,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-position-and-direction/essential-post.pdf",
      "key": "k-position-and-direction/essential-post-key.pdf",
      "pages": 3,

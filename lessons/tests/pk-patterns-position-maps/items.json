@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.G.6",
  "name": "Patterns, Position & Maps",
  "grade": "PK",
@@ -284,31 +284,31 @@
       "level": "WARN",
       "where": "PK.G.6 Standard",
       "rule": "sampled",
-      "msg": "\"Create own pattern rules\" (PK_Create_own_pattern_rules, W35) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Create own pattern rules\" (PK_Create_own_pattern_rules, W35) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.G.6 Standard",
       "rule": "sampled",
-      "msg": "\"Replicate and build scenes and constructions\" (PK_Replicate_and_build_scenes_and_constructions, W35) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Replicate and build scenes and constructions\" (PK_Replicate_and_build_scenes_and_constructions, W35) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.G.6 Standard",
       "rule": "sampled",
-      "msg": "\"Give instructions to build\" (PK_Give_instructions_to_build, W36) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Give instructions to build\" (PK_Give_instructions_to_build, W36) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.G.6 Standard",
       "rule": "sampled",
-      "msg": "\"Create own maps from familiar places\" (PK_Create_own_maps_from_familiar_places, W37) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Create own maps from familiar places\" (PK_Create_own_maps_from_familiar_places, W37) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-patterns-position-maps/standard-pre.pdf",
      "key": "pk-patterns-position-maps/standard-pre-key.pdf",
      "pages": 2,
@@ -537,7 +537,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-patterns-position-maps/standard-post.pdf",
      "key": "pk-patterns-position-maps/standard-post-key.pdf",
      "pages": 2,
@@ -930,7 +930,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-patterns-position-maps/priority-pre.pdf",
      "key": "pk-patterns-position-maps/priority-pre-key.pdf",
      "pages": 2,
@@ -1121,7 +1121,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-patterns-position-maps/priority-post.pdf",
      "key": "pk-patterns-position-maps/priority-post-key.pdf",
      "pages": 2,
@@ -1439,7 +1439,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-patterns-position-maps/essential-pre.pdf",
      "key": "pk-patterns-position-maps/essential-pre-key.pdf",
      "pages": 2,
@@ -1594,7 +1594,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-patterns-position-maps/essential-post.pdf",
      "key": "pk-patterns-position-maps/essential-post-key.pdf",
      "pages": 2,

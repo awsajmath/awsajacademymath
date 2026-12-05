@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G2.NBT.2",
  "name": "Addition and Subtraction",
  "grade": "G2",
@@ -276,97 +276,97 @@
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Add and subtract 1s\" (G2_Add_and_subtract_1s, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add and subtract 1s\" (G2_Add_and_subtract_1s, W04) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Add and subtract 10s\" (G2_Add_and_subtract_10s, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add and subtract 10s\" (G2_Add_and_subtract_10s, W04) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Add 1s across a 10\" (G2_Add_1s_across_a_10, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add 1s across a 10\" (G2_Add_1s_across_a_10, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Add 10s across a 100\" (G2_Add_10s_across_a_100, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add 10s across a 100\" (G2_Add_10s_across_a_100, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Subtract 1s across a 10\" (G2_Subtract_1s_across_a_10, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract 1s across a 10\" (G2_Subtract_1s_across_a_10, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Subtract 10s across a 100\" (G2_Subtract_10s_across_a_100, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract 10s across a 100\" (G2_Subtract_10s_across_a_100, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Subtract two numbers (no exchange)\" (G2_Subtract_two_numbers_no_exchange, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract two numbers (no exchange)\" (G2_Subtract_two_numbers_no_exchange, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Add two numbers (across a 10)\" (G2_Add_two_numbers_across_a_10, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add two numbers (across a 10)\" (G2_Add_two_numbers_across_a_10, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Subtract two numbers (across a 10)\" (G2_Subtract_two_numbers_across_a_10, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract two numbers (across a 10)\" (G2_Subtract_two_numbers_across_a_10, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Subtract two numbers (across a 100)\" (G2_Subtract_two_numbers_across_a_100, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract two numbers (across a 100)\" (G2_Subtract_two_numbers_across_a_100, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Add 2-digit and 3-digit numbers\" (G2_Add_2digit_and_3digit_numbers, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add 2-digit and 3-digit numbers\" (G2_Add_2digit_and_3digit_numbers, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Subtract a 2-digit number from a 3-digit number\" (G2_Subtract_2digit_from_3digit, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract a 2-digit number from a 3-digit number\" (G2_Subtract_2digit_from_3digit, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Complements to 100\" (G2_Complements_to_100, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Complements to 100\" (G2_Complements_to_100, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Estimate answers\" (G2_Estimate_answers, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Estimate answers\" (G2_Estimate_answers, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Make decisions\" (G2_Make_decisions, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Make decisions\" (G2_Make_decisions, W08) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-addition-and-subtraction/standard-pre.pdf",
      "key": "g2-addition-and-subtraction/standard-pre-key.pdf",
      "pages": 3,
@@ -710,7 +710,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-addition-and-subtraction/standard-post.pdf",
      "key": "g2-addition-and-subtraction/standard-post-key.pdf",
      "pages": 3,
@@ -1270,73 +1270,73 @@
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Add and subtract 1s\" (G2_Add_and_subtract_1s, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add and subtract 1s\" (G2_Add_and_subtract_1s, W04) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Add and subtract 10s\" (G2_Add_and_subtract_10s, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add and subtract 10s\" (G2_Add_and_subtract_10s, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Add 1s across a 10\" (G2_Add_1s_across_a_10, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add 1s across a 10\" (G2_Add_1s_across_a_10, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Subtract 1s across a 10\" (G2_Subtract_1s_across_a_10, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract 1s across a 10\" (G2_Subtract_1s_across_a_10, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Subtract two numbers (no exchange)\" (G2_Subtract_two_numbers_no_exchange, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract two numbers (no exchange)\" (G2_Subtract_two_numbers_no_exchange, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Add two numbers (across a 10)\" (G2_Add_two_numbers_across_a_10, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add two numbers (across a 10)\" (G2_Add_two_numbers_across_a_10, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Add 2-digit and 3-digit numbers\" (G2_Add_2digit_and_3digit_numbers, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add 2-digit and 3-digit numbers\" (G2_Add_2digit_and_3digit_numbers, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Subtract a 2-digit number from a 3-digit number\" (G2_Subtract_2digit_from_3digit, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract a 2-digit number from a 3-digit number\" (G2_Subtract_2digit_from_3digit, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Complements to 100\" (G2_Complements_to_100, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Complements to 100\" (G2_Complements_to_100, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Estimate answers\" (G2_Estimate_answers, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Estimate answers\" (G2_Estimate_answers, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Make decisions\" (G2_Make_decisions, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Make decisions\" (G2_Make_decisions, W09) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-addition-and-subtraction/priority-pre.pdf",
      "key": "g2-addition-and-subtraction/priority-pre-key.pdf",
      "pages": 3,
@@ -1680,7 +1680,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-addition-and-subtraction/priority-post.pdf",
      "key": "g2-addition-and-subtraction/priority-post-key.pdf",
      "pages": 3,
@@ -2190,43 +2190,43 @@
       "level": "WARN",
       "where": "G2.NBT.2 Essential",
       "rule": "sampled",
-      "msg": "\"Add and subtract 10s\" (G2_Add_and_subtract_10s, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add and subtract 10s\" (G2_Add_and_subtract_10s, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Essential",
       "rule": "sampled",
-      "msg": "\"Add 1s across a 10\" (G2_Add_1s_across_a_10, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add 1s across a 10\" (G2_Add_1s_across_a_10, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Essential",
       "rule": "sampled",
-      "msg": "\"Subtract 1s across a 10\" (G2_Subtract_1s_across_a_10, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract 1s across a 10\" (G2_Subtract_1s_across_a_10, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Essential",
       "rule": "sampled",
-      "msg": "\"Add two numbers (across a 10)\" (G2_Add_two_numbers_across_a_10, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add two numbers (across a 10)\" (G2_Add_two_numbers_across_a_10, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Essential",
       "rule": "sampled",
-      "msg": "\"Add 2-digit and 3-digit numbers\" (G2_Add_2digit_and_3digit_numbers, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add 2-digit and 3-digit numbers\" (G2_Add_2digit_and_3digit_numbers, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Essential",
       "rule": "sampled",
-      "msg": "\"Subtract a 2-digit number from a 3-digit number\" (G2_Subtract_2digit_from_3digit, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract a 2-digit number from a 3-digit number\" (G2_Subtract_2digit_from_3digit, W08) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-addition-and-subtraction/essential-pre.pdf",
      "key": "g2-addition-and-subtraction/essential-pre-key.pdf",
      "pages": 3,
@@ -2570,7 +2570,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-addition-and-subtraction/essential-post.pdf",
      "key": "g2-addition-and-subtraction/essential-post-key.pdf",
      "pages": 3,

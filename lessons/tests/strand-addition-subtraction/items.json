@@ -1,5 +1,5 @@
 {
- "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
+ "about": "Strand assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
  "strand": "Addition and Subtraction",
  "slug": "addition-subtraction",
  "pass_mark": 2,

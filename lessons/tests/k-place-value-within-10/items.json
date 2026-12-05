@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "K.CC.1",
  "name": "Place Value within 10",
  "grade": "K",
@@ -182,43 +182,43 @@
       "level": "WARN",
       "where": "K.CC.1 Standard",
       "rule": "sampled",
-      "msg": "\"Count objects\" (K_Count_objects, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count objects\" (K_Count_objects, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Standard",
       "rule": "sampled",
-      "msg": "\"Recognize numbers as words\" (K_Recognise_numbers_as_words, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Recognize numbers as words\" (K_Recognise_numbers_as_words, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Standard",
       "rule": "sampled",
-      "msg": "\"1 less\" (K_1_less, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 less\" (K_1_less, W03) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Standard",
       "rule": "sampled",
-      "msg": "\"Compare groups by matching\" (K_Compare_groups_by_matching, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare groups by matching\" (K_Compare_groups_by_matching, W03) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Standard",
       "rule": "sampled",
-      "msg": "\"Compare numbers\" (K_Compare_numbers, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare numbers\" (K_Compare_numbers, W04) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Standard",
       "rule": "sampled",
-      "msg": "\"The number line\" (K_The_number_line, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"The number line\" (K_The_number_line, W05) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-place-value-within-10/standard-pre.pdf",
      "key": "k-place-value-within-10/standard-pre-key.pdf",
      "pages": 3,
@@ -552,7 +552,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-place-value-within-10/standard-post.pdf",
      "key": "k-place-value-within-10/standard-post-key.pdf",
      "pages": 3,
@@ -1045,43 +1045,43 @@
       "level": "WARN",
       "where": "K.CC.1 Priority",
       "rule": "sampled",
-      "msg": "\"Count objects\" (K_Count_objects, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count objects\" (K_Count_objects, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Priority",
       "rule": "sampled",
-      "msg": "\"Recognize numbers as words\" (K_Recognise_numbers_as_words, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Recognize numbers as words\" (K_Recognise_numbers_as_words, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Priority",
       "rule": "sampled",
-      "msg": "\"1 less\" (K_1_less, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 less\" (K_1_less, W03) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Priority",
       "rule": "sampled",
-      "msg": "\"Compare groups by matching\" (K_Compare_groups_by_matching, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare groups by matching\" (K_Compare_groups_by_matching, W03) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Priority",
       "rule": "sampled",
-      "msg": "\"Compare numbers\" (K_Compare_numbers, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare numbers\" (K_Compare_numbers, W04) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Priority",
       "rule": "sampled",
-      "msg": "\"The number line\" (K_The_number_line, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"The number line\" (K_The_number_line, W05) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-place-value-within-10/priority-pre.pdf",
      "key": "k-place-value-within-10/priority-pre-key.pdf",
      "pages": 3,
@@ -1415,7 +1415,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-place-value-within-10/priority-post.pdf",
      "key": "k-place-value-within-10/priority-post-key.pdf",
      "pages": 3,
@@ -1879,25 +1879,25 @@
       "level": "WARN",
       "where": "K.CC.1 Essential",
       "rule": "sampled",
-      "msg": "\"Count objects\" (K_Count_objects, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count objects\" (K_Count_objects, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Essential",
       "rule": "sampled",
-      "msg": "\"1 less\" (K_1_less, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 less\" (K_1_less, W03) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Essential",
       "rule": "sampled",
-      "msg": "\"Compare numbers\" (K_Compare_numbers, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare numbers\" (K_Compare_numbers, W05) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-place-value-within-10/essential-pre.pdf",
      "key": "k-place-value-within-10/essential-pre-key.pdf",
      "pages": 3,
@@ -2229,7 +2229,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-place-value-within-10/essential-post.pdf",
      "key": "k-place-value-within-10/essential-post-key.pdf",
      "pages": 3,

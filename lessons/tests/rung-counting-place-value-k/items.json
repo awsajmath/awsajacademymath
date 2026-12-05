@@ -1,5 +1,5 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.counting-place-value.K",
  "name": "Counting and Place Value, Kindergarten",
  "grade": "K",
@@ -378,133 +378,133 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Count objects\" (K_Count_objects, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count objects\" (K_Count_objects, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Count objects from a larger group\" (K_Count_objects_from_a_larger_group, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count objects from a larger group\" (K_Count_objects_from_a_larger_group, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Count on from any number\" (K_Count_on_from_any_number, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count on from any number\" (K_Count_on_from_any_number, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"1 more\" (K_1_more, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 more\" (K_1_more, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Count backwards within 10\" (K_Count_backwards_within_10, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count backwards within 10\" (K_Count_backwards_within_10, W03) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"1 less\" (K_1_less, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 less\" (K_1_less, W03) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Less than, greater than, equal to\" (K_Less_than_greater_than_equal_to, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Less than, greater than, equal to\" (K_Less_than_greater_than_equal_to, W04) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"1 more and 1 less\" (K_1_more_and_1_less, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 more and 1 less\" (K_1_more_and_1_less, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Compare numbers to 20\" (K_Compare_numbers_to_20, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare numbers to 20\" (K_Compare_numbers_to_20, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Count from 20 to 50\" (K_Count_from_20_to_50, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count from 20 to 50\" (K_Count_from_20_to_50, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"20, 30, 40 and 50\" (K_20_30_40_and_50, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"20, 30, 40 and 50\" (K_20_30_40_and_50, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"1 more, 1 less\" (K_1_more_1_less, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 more, 1 less\" (K_1_more_1_less, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Count from 50 to 100\" (K_Count_from_50_to_100, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count from 50 to 100\" (K_Count_from_50_to_100, W09) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Tens to 100\" (K_Tens_to_100, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Tens to 100\" (K_Tens_to_100, W09) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Understand 10\" (K_Understand_10, W18) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Understand 10\" (K_Understand_10, W18) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Understand 11, 12 and 13\" (K_Understand_11_12_and_13, W18) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Understand 11, 12 and 13\" (K_Understand_11_12_and_13, W18) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Understand 14, 15 and 16\" (K_Understand_14_15_and_16, W18) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Understand 14, 15 and 16\" (K_Understand_14_15_and_16, W18) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Understand 17, 18 and 19\" (K_Understand_17_18_and_19, W19) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Understand 17, 18 and 19\" (K_Understand_17_18_and_19, W19) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Count by making groups of tens\" (K_Count_by_making_groups_of_tens, W19) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Count by making groups of tens\" (K_Count_by_making_groups_of_tens, W19) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Groups of tens and ones\" (K_Groups_of_tens_and_ones, W20) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Groups of tens and ones\" (K_Groups_of_tens_and_ones, W20) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Rung",
       "rule": "sampled",
-      "msg": "\"Partition into tens and ones\" (K_Partition_into_tens_and_ones, W20) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Partition into tens and ones\" (K_Partition_into_tens_and_ones, W20) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-counting-place-value-k/rung-pre.pdf",
      "key": "rung-counting-place-value-k/rung-pre-key.pdf",
      "pages": 3,
@@ -833,7 +833,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-counting-place-value-k/rung-post.pdf",
      "key": "rung-counting-place-value-k/rung-post-key.pdf",
      "pages": 3,

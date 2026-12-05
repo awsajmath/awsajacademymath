@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.G.5",
  "name": "Compose & Decompose Shapes",
  "grade": "PK",
@@ -183,19 +183,19 @@
       "level": "WARN",
       "where": "PK.G.5 Standard",
       "rule": "sampled",
-      "msg": "\"Manipulate shapes\" (PK_Manipulate_shapes, W30) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Manipulate shapes\" (PK_Manipulate_shapes, W30) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.G.5 Standard",
       "rule": "sampled",
-      "msg": "\"Decompose shapes\" (PK_Decompose_shapes, W31) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Decompose shapes\" (PK_Decompose_shapes, W31) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-compose-decompose-shapes/standard-pre.pdf",
      "key": "pk-compose-decompose-shapes/standard-pre-key.pdf",
      "pages": 3,
@@ -433,7 +433,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-compose-decompose-shapes/standard-post.pdf",
      "key": "pk-compose-decompose-shapes/standard-post-key.pdf",
      "pages": 2,
@@ -813,7 +813,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-compose-decompose-shapes/priority-pre.pdf",
      "key": "pk-compose-decompose-shapes/priority-pre-key.pdf",
      "pages": 3,
@@ -1051,7 +1051,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-compose-decompose-shapes/priority-post.pdf",
      "key": "pk-compose-decompose-shapes/priority-post-key.pdf",
      "pages": 2,
@@ -1370,7 +1370,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-compose-decompose-shapes/essential-pre.pdf",
      "key": "pk-compose-decompose-shapes/essential-pre-key.pdf",
      "pages": 2,
@@ -1531,7 +1531,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-compose-decompose-shapes/essential-post.pdf",
      "key": "pk-compose-decompose-shapes/essential-post-key.pdf",
      "pages": 1,

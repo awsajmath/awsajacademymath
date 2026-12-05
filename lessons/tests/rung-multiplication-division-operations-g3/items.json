@@ -228,25 +228,25 @@
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Rung",
       "rule": "sampled",
-      "msg": "\"Multiples of 3\" (G3_Multiples_of_3, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiples of 3\" (G3_Multiples_of_3, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Rung",
       "rule": "sampled",
-      "msg": "\"6 times-table and division facts\" (G3_6_times_table_and_division_facts, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"6 times-table and division facts\" (G3_6_times_table_and_division_facts, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Rung",
       "rule": "sampled",
-      "msg": "\"9 times-table and division facts\" (G3_9_times_table_and_division_facts, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"9 times-table and division facts\" (G3_9_times_table_and_division_facts, W03) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Rung",
       "rule": "sampled",
-      "msg": "\"12 times-table and division facts\" (G3_12_times_table_and_division_facts, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"12 times-table and division facts\" (G3_12_times_table_and_division_facts, W04) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },

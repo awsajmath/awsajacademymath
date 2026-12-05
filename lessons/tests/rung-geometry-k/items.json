@@ -1,5 +1,5 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.geometry.K",
  "name": "Geometry, Kindergarten",
  "grade": "K",
@@ -240,19 +240,19 @@
       "level": "WARN",
       "where": "RUNG.geometry.K Rung",
       "rule": "sampled",
-      "msg": "\"Describe position - left and right\" (K_Describe_position_left_and_right, W26) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Describe position - left and right\" (K_Describe_position_left_and_right, W26) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.K Rung",
       "rule": "sampled",
-      "msg": "\"Recognize and name 3D shapes\" (K_Recognise_and_name_3D_shapes, W27) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Recognize and name 3D shapes\" (K_Recognise_and_name_3D_shapes, W27) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-geometry-k/rung-pre.pdf",
      "key": "rung-geometry-k/rung-pre-key.pdf",
      "pages": 4,
@@ -666,7 +666,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-geometry-k/rung-post.pdf",
      "key": "rung-geometry-k/rung-post-key.pdf",
      "pages": 3,

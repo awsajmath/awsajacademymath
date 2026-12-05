@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.CC.6",
  "name": "Numbers 9 & 10; Bonds to 10",
  "grade": "PK",
@@ -220,49 +220,49 @@
       "level": "WARN",
       "where": "PK.CC.6 Standard",
       "rule": "sampled",
-      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.6 Standard",
       "rule": "sampled",
-      "msg": "\"1 less\" (PK_1_less, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 less\" (PK_1_less, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.6 Standard",
       "rule": "sampled",
-      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W20) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W20) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.6 Standard",
       "rule": "sampled",
-      "msg": "\"Composition to 10\" (PK_Composition_to_10, W22) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Composition to 10\" (PK_Composition_to_10, W22) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.6 Standard",
       "rule": "sampled",
-      "msg": "\"Doubles to 10 (find a double)\" (PK_Doubles_to_10_find_a_double, W23) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Doubles to 10 (find a double)\" (PK_Doubles_to_10_find_a_double, W23) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.6 Standard",
       "rule": "sampled",
-      "msg": "\"Doubles to 10 (make a double)\" (PK_Doubles_to_10_make_a_double, W23) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Doubles to 10 (make a double)\" (PK_Doubles_to_10_make_a_double, W23) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.6 Standard",
       "rule": "sampled",
-      "msg": "\"Explore even and odd\" (PK_Explore_even_and_odd, W24) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Explore even and odd\" (PK_Explore_even_and_odd, W24) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-9-10-bonds-to-10/standard-pre.pdf",
      "key": "pk-numbers-9-10-bonds-to-10/standard-pre-key.pdf",
      "pages": 2,
@@ -496,7 +496,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-9-10-bonds-to-10/standard-post.pdf",
      "key": "pk-numbers-9-10-bonds-to-10/standard-post-key.pdf",
      "pages": 3,
@@ -927,49 +927,49 @@
       "level": "WARN",
       "where": "PK.CC.6 Priority",
       "rule": "sampled",
-      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.6 Priority",
       "rule": "sampled",
-      "msg": "\"1 less\" (PK_1_less, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 less\" (PK_1_less, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.6 Priority",
       "rule": "sampled",
-      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W21) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.6 Priority",
       "rule": "sampled",
-      "msg": "\"Composition to 10\" (PK_Composition_to_10, W22) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Composition to 10\" (PK_Composition_to_10, W22) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.6 Priority",
       "rule": "sampled",
-      "msg": "\"Doubles to 10 (find a double)\" (PK_Doubles_to_10_find_a_double, W23) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Doubles to 10 (find a double)\" (PK_Doubles_to_10_find_a_double, W23) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.6 Priority",
       "rule": "sampled",
-      "msg": "\"Doubles to 10 (make a double)\" (PK_Doubles_to_10_make_a_double, W24) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Doubles to 10 (make a double)\" (PK_Doubles_to_10_make_a_double, W24) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.6 Priority",
       "rule": "sampled",
-      "msg": "\"Explore even and odd\" (PK_Explore_even_and_odd, W24) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Explore even and odd\" (PK_Explore_even_and_odd, W24) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-9-10-bonds-to-10/priority-pre.pdf",
      "key": "pk-numbers-9-10-bonds-to-10/priority-pre-key.pdf",
      "pages": 2,
@@ -1203,7 +1203,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-9-10-bonds-to-10/priority-post.pdf",
      "key": "pk-numbers-9-10-bonds-to-10/priority-post-key.pdf",
      "pages": 3,
@@ -1599,25 +1599,25 @@
       "level": "WARN",
       "where": "PK.CC.6 Essential",
       "rule": "sampled",
-      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.6 Essential",
       "rule": "sampled",
-      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W21) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.6 Essential",
       "rule": "sampled",
-      "msg": "\"Make arrangements of 10\" (PK_Make_arrangements_of_10, W24) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Make arrangements of 10\" (PK_Make_arrangements_of_10, W24) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-9-10-bonds-to-10/essential-pre.pdf",
      "key": "pk-numbers-9-10-bonds-to-10/essential-pre-key.pdf",
      "pages": 3,
@@ -1849,7 +1849,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-9-10-bonds-to-10/essential-post.pdf",
      "key": "pk-numbers-9-10-bonds-to-10/essential-post-key.pdf",
      "pages": 2,

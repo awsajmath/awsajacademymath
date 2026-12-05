@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.CC.5",
  "name": "Numbers 6, 7 & 8; Doubles",
  "grade": "PK",
@@ -214,31 +214,31 @@
       "level": "WARN",
       "where": "PK.CC.5 Standard",
       "rule": "sampled",
-      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.5 Standard",
       "rule": "sampled",
-      "msg": "\"Find 6, 7 and 8\" (PK_Find_6_7_and_8, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find 6, 7 and 8\" (PK_Find_6_7_and_8, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.5 Standard",
       "rule": "sampled",
-      "msg": "\"Composition of 6, 7 and 8\" (PK_Composition_of_6_7_and_8, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Composition of 6, 7 and 8\" (PK_Composition_of_6_7_and_8, W17) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.5 Standard",
       "rule": "sampled",
-      "msg": "\"Double to 8 (make a double)\" (PK_Double_to_8_make_a_double, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Double to 8 (make a double)\" (PK_Double_to_8_make_a_double, W17) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-6-7-8-doubles/standard-pre.pdf",
      "key": "pk-numbers-6-7-8-doubles/standard-pre-key.pdf",
      "pages": 3,
@@ -470,7 +470,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-6-7-8-doubles/standard-post.pdf",
      "key": "pk-numbers-6-7-8-doubles/standard-post-key.pdf",
      "pages": 2,
@@ -893,31 +893,31 @@
       "level": "WARN",
       "where": "PK.CC.5 Priority",
       "rule": "sampled",
-      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.5 Priority",
       "rule": "sampled",
-      "msg": "\"Find 6, 7 and 8\" (PK_Find_6_7_and_8, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find 6, 7 and 8\" (PK_Find_6_7_and_8, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.5 Priority",
       "rule": "sampled",
-      "msg": "\"Composition of 6, 7 and 8\" (PK_Composition_of_6_7_and_8, W16) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Composition of 6, 7 and 8\" (PK_Composition_of_6_7_and_8, W16) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.5 Priority",
       "rule": "sampled",
-      "msg": "\"Double to 8 (make a double)\" (PK_Double_to_8_make_a_double, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Double to 8 (make a double)\" (PK_Double_to_8_make_a_double, W17) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-6-7-8-doubles/priority-pre.pdf",
      "key": "pk-numbers-6-7-8-doubles/priority-pre-key.pdf",
      "pages": 3,
@@ -1149,7 +1149,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-6-7-8-doubles/priority-post.pdf",
      "key": "pk-numbers-6-7-8-doubles/priority-post-key.pdf",
      "pages": 2,
@@ -1553,19 +1553,19 @@
       "level": "WARN",
       "where": "PK.CC.5 Essential",
       "rule": "sampled",
-      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "PK.CC.5 Essential",
       "rule": "sampled",
-      "msg": "\"Find 6, 7 and 8\" (PK_Find_6_7_and_8, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find 6, 7 and 8\" (PK_Find_6_7_and_8, W13) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-6-7-8-doubles/essential-pre.pdf",
      "key": "pk-numbers-6-7-8-doubles/essential-pre-key.pdf",
      "pages": 3,
@@ -1796,7 +1796,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-6-7-8-doubles/essential-post.pdf",
      "key": "pk-numbers-6-7-8-doubles/essential-post-key.pdf",
      "pages": 2,

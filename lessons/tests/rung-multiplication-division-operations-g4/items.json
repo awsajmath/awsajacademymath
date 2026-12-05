@@ -239,31 +239,31 @@
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Multiply by 10, 100 and 1,000\" (G4_Multiply_by_10_100_and_1000, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply by 10, 100 and 1,000\" (G4_Multiply_by_10_100_and_1000, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Multiply a 2-digit number by a 2-digit number (area model)\" (G4_Multiply_2digit_by_2digit_area_model, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply a 2-digit number by a 2-digit number (area model)\" (G4_Multiply_2digit_by_2digit_area_model, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Short division\" (G4_Short_division, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Short division\" (G4_Short_division, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Divide with remainders\" (G4_Divide_with_remainders, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Divide with remainders\" (G4_Divide_with_remainders, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Solve problems with multiplication\" (G4_Solve_problems_with_multiplication, W10) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve problems with multiplication\" (G4_Solve_problems_with_multiplication, W10) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },

@@ -1,5 +1,5 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.fractions-decimals-percentages.G4",
  "name": "Fractions, Decimals and Percentages, Grade 4",
  "grade": "G4",
@@ -292,7 +292,7 @@
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "coverage",
-      "msg": "4.NBT.A.1: its lessons have no problem that makes a test item (not tested)"
+      "msg": "4.NBT.A.1: its lessons have no problem that makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
@@ -352,91 +352,91 @@
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Find fractions equivalent to a unit fraction\" (G4_Equivalent_to_a_unit_fraction, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find fractions equivalent to a unit fraction\" (G4_Equivalent_to_a_unit_fraction, W11) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Recognize equivalent fractions\" (G4_Recognise_equivalent_fractions, W12) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Recognize equivalent fractions\" (G4_Recognise_equivalent_fractions, W12) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Convert improper fractions to mixed numbers\" (G4_Convert_improper_fractions_to_mixed_numbers, W12) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Convert improper fractions to mixed numbers\" (G4_Convert_improper_fractions_to_mixed_numbers, W12) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Convert mixed numbers to improper fractions\" (G4_Convert_mixed_numbers_to_improper_fractions, W12) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Convert mixed numbers to improper fractions\" (G4_Convert_mixed_numbers_to_improper_fractions, W12) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Decompose a fraction into a sum of fractions (equations and drawings)\" (G4_Decompose_a_fraction, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Decompose a fraction into a sum of fractions (equations and drawings)\" (G4_Decompose_a_fraction, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Order fractions less than 1\" (G4_Order_fractions_less_than_1, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Order fractions less than 1\" (G4_Order_fractions_less_than_1, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Add fractions within 1\" (G4_Add_fractions_within_1, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add fractions within 1\" (G4_Add_fractions_within_1, W14) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Add fractions with total greater than 1\" (G4_Add_fractions_with_total_greater_than_1, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add fractions with total greater than 1\" (G4_Add_fractions_with_total_greater_than_1, W14) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Add two mixed numbers\" (G4_Add_two_mixed_numbers, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add two mixed numbers\" (G4_Add_two_mixed_numbers, W14) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Subtract fractions\" (G4_Subtract_fractions, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract fractions\" (G4_Subtract_fractions, W15) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Subtract from a mixed number\" (G4_Subtract_from_a_mixed_number, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract from a mixed number\" (G4_Subtract_from_a_mixed_number, W15) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Subtract two mixed numbers\" (G4_Subtract_two_mixed_numbers, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract two mixed numbers\" (G4_Subtract_two_mixed_numbers, W15) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Thousandths as decimals\" (G4_Thousandths_as_decimals, W00) has no problem that makes a test item"
+      "msg": "\"Thousandths as decimals\" (G4_Thousandths_as_decimals, W00) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Thousandths on a place value chart\" (G4_Thousandths_on_a_place_value_chart, W00) has no problem that makes a test item"
+      "msg": "\"Thousandths on a place value chart\" (G4_Thousandths_on_a_place_value_chart, W00) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-fractions-decimals-percentages-g4/rung-pre.pdf",
      "key": "rung-fractions-decimals-percentages-g4/rung-pre-key.pdf",
      "pages": 3,
@@ -726,7 +726,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-fractions-decimals-percentages-g4/rung-post.pdf",
      "key": "rung-fractions-decimals-percentages-g4/rung-post-key.pdf",
      "pages": 3,

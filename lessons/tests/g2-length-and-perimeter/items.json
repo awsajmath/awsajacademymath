@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G2.MD.1",
  "name": "Length and Perimeter",
  "grade": "G2",
@@ -240,49 +240,49 @@
       "level": "WARN",
       "where": "G2.MD.1 Standard",
       "rule": "sampled",
-      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W14) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Standard",
       "rule": "sampled",
-      "msg": "\"Measure in centimeters and millimeters\" (G2_Measure_in_centimetres_and_millimetres, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in centimeters and millimeters\" (G2_Measure_in_centimetres_and_millimetres, W14) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Standard",
       "rule": "sampled",
-      "msg": "\"Add lengths\" (G2_Add_lengths, W16) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add lengths\" (G2_Add_lengths, W16) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Standard",
       "rule": "sampled",
-      "msg": "\"Measure and estimate in inches and feet\" (G2_Measure_estimate_inches_feet, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure and estimate in inches and feet\" (G2_Measure_estimate_inches_feet, W17) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Standard",
       "rule": "sampled",
-      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W17) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Standard",
       "rule": "sampled",
-      "msg": "\"Show measurement data on a line plot\" (G2_Show_measurement_data_on_a_line_plot, W18) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Show measurement data on a line plot\" (G2_Show_measurement_data_on_a_line_plot, W18) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Standard",
       "rule": "sampled",
-      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W18) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W18) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-length-and-perimeter/standard-pre.pdf",
      "key": "g2-length-and-perimeter/standard-pre-key.pdf",
      "pages": 3,
@@ -614,7 +614,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-length-and-perimeter/standard-post.pdf",
      "key": "g2-length-and-perimeter/standard-post-key.pdf",
      "pages": 3,
@@ -1152,43 +1152,43 @@
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W14) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Add lengths\" (G2_Add_lengths, W16) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add lengths\" (G2_Add_lengths, W16) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Measure and estimate in inches and feet\" (G2_Measure_estimate_inches_feet, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure and estimate in inches and feet\" (G2_Measure_estimate_inches_feet, W17) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W18) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W18) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Show measurement data on a line plot\" (G2_Show_measurement_data_on_a_line_plot, W18) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Show measurement data on a line plot\" (G2_Show_measurement_data_on_a_line_plot, W18) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W19) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W19) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-length-and-perimeter/priority-pre.pdf",
      "key": "g2-length-and-perimeter/priority-pre-key.pdf",
      "pages": 3,
@@ -1518,7 +1518,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-length-and-perimeter/priority-post.pdf",
      "key": "g2-length-and-perimeter/priority-post-key.pdf",
      "pages": 3,
@@ -2054,43 +2054,43 @@
       "level": "WARN",
       "where": "G2.MD.1 Essential",
       "rule": "sampled",
-      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W14) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Essential",
       "rule": "sampled",
-      "msg": "\"Add lengths\" (G2_Add_lengths, W16) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add lengths\" (G2_Add_lengths, W16) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Essential",
       "rule": "sampled",
-      "msg": "\"Measure and estimate in inches and feet\" (G2_Measure_estimate_inches_feet, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure and estimate in inches and feet\" (G2_Measure_estimate_inches_feet, W17) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Essential",
       "rule": "sampled",
-      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W18) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W18) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Essential",
       "rule": "sampled",
-      "msg": "\"Show measurement data on a line plot\" (G2_Show_measurement_data_on_a_line_plot, W18) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Show measurement data on a line plot\" (G2_Show_measurement_data_on_a_line_plot, W18) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Essential",
       "rule": "sampled",
-      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W19) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W19) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g2-length-and-perimeter/essential-pre.pdf",
      "key": "g2-length-and-perimeter/essential-pre-key.pdf",
      "pages": 3,
@@ -2420,7 +2420,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g2-length-and-perimeter/essential-post.pdf",
      "key": "g2-length-and-perimeter/essential-post-key.pdf",
      "pages": 3,

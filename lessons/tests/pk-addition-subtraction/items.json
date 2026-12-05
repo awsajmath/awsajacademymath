@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.OA.1",
  "name": "Addition & Subtraction",
  "grade": "PK",
@@ -150,7 +150,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-addition-subtraction/standard-pre.pdf",
      "key": "pk-addition-subtraction/standard-pre-key.pdf",
      "pages": 2,
@@ -381,7 +381,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-addition-subtraction/standard-post.pdf",
      "key": "pk-addition-subtraction/standard-post-key.pdf",
      "pages": 2,
@@ -739,7 +739,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-addition-subtraction/priority-pre.pdf",
      "key": "pk-addition-subtraction/priority-pre-key.pdf",
      "pages": 2,
@@ -970,7 +970,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-addition-subtraction/priority-post.pdf",
      "key": "pk-addition-subtraction/priority-post-key.pdf",
      "pages": 2,
@@ -1318,7 +1318,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-addition-subtraction/essential-pre.pdf",
      "key": "pk-addition-subtraction/essential-pre-key.pdf",
      "pages": 3,
@@ -1549,7 +1549,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-addition-subtraction/essential-post.pdf",
      "key": "pk-addition-subtraction/essential-post-key.pdf",
      "pages": 2,

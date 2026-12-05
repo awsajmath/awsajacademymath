@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G5.NF.2",
  "name": "Fractions B",
  "grade": "G5",
@@ -168,19 +168,19 @@
       "level": "WARN",
       "where": "G5.NF.2 Standard",
       "rule": "sampled",
-      "msg": "\"Multiply fractions by fractions\" (G5_Multiply_fractions_by_fractions, W16) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply fractions by fractions\" (G5_Multiply_fractions_by_fractions, W16) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NF.2 Standard",
       "rule": "sampled",
-      "msg": "\"Fraction of an amount - find the whole\" (G5_Fraction_of_an_amount_find_the_whole, W18) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Fraction of an amount - find the whole\" (G5_Fraction_of_an_amount_find_the_whole, W18) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g5-fractions-b/standard-pre.pdf",
      "key": "g5-fractions-b/standard-pre-key.pdf",
      "pages": 3,
@@ -504,7 +504,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g5-fractions-b/standard-post.pdf",
      "key": "g5-fractions-b/standard-post-key.pdf",
      "pages": 3,
@@ -972,19 +972,19 @@
       "level": "WARN",
       "where": "G5.NF.2 Priority",
       "rule": "sampled",
-      "msg": "\"Multiply fractions by fractions\" (G5_Multiply_fractions_by_fractions, W16) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply fractions by fractions\" (G5_Multiply_fractions_by_fractions, W16) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NF.2 Priority",
       "rule": "sampled",
-      "msg": "\"Fraction of an amount - find the whole\" (G5_Fraction_of_an_amount_find_the_whole, W18) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Fraction of an amount - find the whole\" (G5_Fraction_of_an_amount_find_the_whole, W18) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g5-fractions-b/priority-pre.pdf",
      "key": "g5-fractions-b/priority-pre-key.pdf",
      "pages": 3,
@@ -1308,7 +1308,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g5-fractions-b/priority-post.pdf",
      "key": "g5-fractions-b/priority-post-key.pdf",
      "pages": 3,
@@ -1782,7 +1782,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g5-fractions-b/essential-pre.pdf",
      "key": "g5-fractions-b/essential-pre-key.pdf",
      "pages": 3,
@@ -2098,7 +2098,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g5-fractions-b/essential-post.pdf",
      "key": "g5-fractions-b/essential-post-key.pdf",
      "pages": 3,

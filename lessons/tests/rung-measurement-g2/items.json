@@ -308,49 +308,49 @@
       "level": "WARN",
       "where": "RUNG.measurement.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Meters, centimeters and millimeters\" (G2_Metres_centimetres_and_millimetres, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Meters, centimeters and millimeters\" (G2_Metres_centimetres_and_millimetres, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Add lengths\" (G2_Add_lengths, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add lengths\" (G2_Add_lengths, W15) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Subtract lengths\" (G2_Subtract_lengths, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract lengths\" (G2_Subtract_lengths, W15) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W17) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Convert riyals and dirhams\" (G2_Convert_pounds_and_pence, W00) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Convert riyals and dirhams\" (G2_Convert_pounds_and_pence, W00) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Add money (riyals and dirhams)\" (G2_Add_money, W00) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add money (riyals and dirhams)\" (G2_Add_money, W00) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Subtract money (riyals and dirhams)\" (G2_Subtract_money, W00) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract money (riyals and dirhams)\" (G2_Subtract_money, W00) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
@@ -362,19 +362,19 @@
       "level": "WARN",
       "where": "RUNG.measurement.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Years, months and days\" (G2_Years_months_and_days, W20) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Years, months and days\" (G2_Years_months_and_days, W20) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Days and hours\" (G2_Days_and_hours, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Days and hours\" (G2_Days_and_hours, W21) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Minutes and seconds\" (G2_Minutes_and_seconds, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Minutes and seconds\" (G2_Minutes_and_seconds, W21) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },

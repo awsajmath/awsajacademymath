@@ -243,19 +243,19 @@
       "level": "WARN",
       "where": "G3.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Multiply and divide by 6\" (G3_Multiply_and_divide_by_6, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply and divide by 6\" (G3_Multiply_and_divide_by_6, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Multiply and divide by 9\" (G3_Multiply_and_divide_by_9, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply and divide by 9\" (G3_Multiply_and_divide_by_9, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"12 times-table and division facts\" (G3_12_times_table_and_division_facts, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"12 times-table and division facts\" (G3_12_times_table_and_division_facts, W04) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
@@ -1107,13 +1107,13 @@
       "level": "WARN",
       "where": "G3.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Multiply and divide by 6\" (G3_Multiply_and_divide_by_6, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply and divide by 6\" (G3_Multiply_and_divide_by_6, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"11 times-table and division facts\" (G3_11_times_table_and_division_facts, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"11 times-table and division facts\" (G3_11_times_table_and_division_facts, W05) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
@@ -1971,7 +1971,7 @@
       "level": "WARN",
       "where": "G3.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Multiply and divide by 9\" (G3_Multiply_and_divide_by_9, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply and divide by 9\" (G3_Multiply_and_divide_by_9, W03) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },

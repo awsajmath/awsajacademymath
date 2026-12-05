@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "PK.CC.7",
  "name": "Numbers Beyond 10 (to 20 & Beyond)",
  "grade": "PK",
@@ -169,7 +169,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-beyond-10-to-20-beyond/standard-pre.pdf",
      "key": "pk-numbers-beyond-10-to-20-beyond/standard-pre-key.pdf",
      "pages": 3,
@@ -399,7 +399,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-beyond-10-to-20-beyond/standard-post.pdf",
      "key": "pk-numbers-beyond-10-to-20-beyond/standard-post-key.pdf",
      "pages": 2,
@@ -775,7 +775,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-beyond-10-to-20-beyond/priority-pre.pdf",
      "key": "pk-numbers-beyond-10-to-20-beyond/priority-pre-key.pdf",
      "pages": 3,
@@ -1005,7 +1005,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-beyond-10-to-20-beyond/priority-post.pdf",
      "key": "pk-numbers-beyond-10-to-20-beyond/priority-post-key.pdf",
      "pages": 2,
@@ -1381,7 +1381,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "pk-numbers-beyond-10-to-20-beyond/essential-pre.pdf",
      "key": "pk-numbers-beyond-10-to-20-beyond/essential-pre-key.pdf",
      "pages": 3,
@@ -1611,7 +1611,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "pk-numbers-beyond-10-to-20-beyond/essential-post.pdf",
      "key": "pk-numbers-beyond-10-to-20-beyond/essential-post-key.pdf",
      "pages": 2,

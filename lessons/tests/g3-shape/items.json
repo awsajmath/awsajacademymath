@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G3.G.1",
  "name": "Shape",
  "grade": "G3",
@@ -138,7 +138,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g3-shape/standard-pre.pdf",
      "key": "g3-shape/standard-pre-key.pdf",
      "pages": 2,
@@ -378,7 +378,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g3-shape/standard-post.pdf",
      "key": "g3-shape/standard-post-key.pdf",
      "pages": 2,
@@ -738,7 +738,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g3-shape/priority-pre.pdf",
      "key": "g3-shape/priority-pre-key.pdf",
      "pages": 2,
@@ -978,7 +978,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g3-shape/priority-post.pdf",
      "key": "g3-shape/priority-post-key.pdf",
      "pages": 2,
@@ -1283,7 +1283,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g3-shape/essential-pre.pdf",
      "key": "g3-shape/essential-pre-key.pdf",
      "pages": 1,
@@ -1414,7 +1414,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g3-shape/essential-post.pdf",
      "key": "g3-shape/essential-post-key.pdf",
      "pages": 1,

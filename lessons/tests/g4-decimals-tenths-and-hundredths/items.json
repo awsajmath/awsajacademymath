@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G4.NF.3",
  "name": "Decimals (tenths and hundredths)",
  "grade": "G4",
@@ -122,7 +122,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g4-decimals-tenths-and-hundredths/standard-pre.pdf",
      "key": "g4-decimals-tenths-and-hundredths/standard-pre-key.pdf",
      "pages": 3,
@@ -472,7 +472,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g4-decimals-tenths-and-hundredths/standard-post.pdf",
      "key": "g4-decimals-tenths-and-hundredths/standard-post-key.pdf",
      "pages": 2,
@@ -921,7 +921,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g4-decimals-tenths-and-hundredths/priority-pre.pdf",
      "key": "g4-decimals-tenths-and-hundredths/priority-pre-key.pdf",
      "pages": 3,
@@ -1271,7 +1271,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g4-decimals-tenths-and-hundredths/priority-post.pdf",
      "key": "g4-decimals-tenths-and-hundredths/priority-post-key.pdf",
      "pages": 2,
@@ -1720,7 +1720,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g4-decimals-tenths-and-hundredths/essential-pre.pdf",
      "key": "g4-decimals-tenths-and-hundredths/essential-pre-key.pdf",
      "pages": 3,
@@ -2070,7 +2070,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g4-decimals-tenths-and-hundredths/essential-post.pdf",
      "key": "g4-decimals-tenths-and-hundredths/essential-post-key.pdf",
      "pages": 2,

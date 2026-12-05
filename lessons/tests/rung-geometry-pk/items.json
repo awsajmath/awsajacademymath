@@ -1,5 +1,5 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.geometry.PK",
  "name": "Geometry, PK4",
  "grade": "PK",
@@ -296,67 +296,67 @@
       "level": "WARN",
       "where": "RUNG.geometry.PK Rung",
       "rule": "sampled",
-      "msg": "\"Identify and name circles and triangles\" (PK_Identify_and_name_circles_and_triangles, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Identify and name circles and triangles\" (PK_Identify_and_name_circles_and_triangles, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.PK Rung",
       "rule": "sampled",
-      "msg": "\"Shapes in the environment\" (PK_Shapes_in_the_environment, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Shapes in the environment\" (PK_Shapes_in_the_environment, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.PK Rung",
       "rule": "sampled",
-      "msg": "\"Describe position\" (PK_Describe_position, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Describe position\" (PK_Describe_position, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.PK Rung",
       "rule": "sampled",
-      "msg": "\"Identify and name shapes with 4 sides\" (PK_Identify_and_name_shapes_with_4_sides, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Identify and name shapes with 4 sides\" (PK_Identify_and_name_shapes_with_4_sides, W09) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.PK Rung",
       "rule": "sampled",
-      "msg": "\"Combine shapes with 4 sides\" (PK_Combine_shapes_with_4_sides, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Combine shapes with 4 sides\" (PK_Combine_shapes_with_4_sides, W09) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.PK Rung",
       "rule": "sampled",
-      "msg": "\"Compose shapes\" (PK_Compose_shapes, W31) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compose shapes\" (PK_Compose_shapes, W31) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.PK Rung",
       "rule": "sampled",
-      "msg": "\"Explain shape arrangements\" (PK_Explain_shape_arrangements, W31) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Explain shape arrangements\" (PK_Explain_shape_arrangements, W31) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.PK Rung",
       "rule": "sampled",
-      "msg": "\"Decompose shapes\" (PK_Decompose_shapes, W31) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Decompose shapes\" (PK_Decompose_shapes, W31) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.PK Rung",
       "rule": "sampled",
-      "msg": "\"Identify units of repeating patterns\" (PK_Identify_units_of_repeating_patterns, W34) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Identify units of repeating patterns\" (PK_Identify_units_of_repeating_patterns, W34) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.PK Rung",
       "rule": "sampled",
-      "msg": "\"Describe positions\" (PK_Describe_positions, W36) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Describe positions\" (PK_Describe_positions, W36) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-geometry-pk/rung-pre.pdf",
      "key": "rung-geometry-pk/rung-pre-key.pdf",
      "pages": 3,
@@ -572,7 +572,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-geometry-pk/rung-post.pdf",
      "key": "rung-geometry-pk/rung-post-key.pdf",
      "pages": 2,

@@ -1,5 +1,5 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.measurement.G3",
  "name": "Measurement, Grade 3",
  "grade": "G3",
@@ -219,7 +219,7 @@
       "level": "WARN",
       "where": "RUNG.measurement.G3 Rung",
       "rule": "coverage",
-      "msg": "3.OA.D.8: its lessons have no problem that makes a test item (not tested)"
+      "msg": "3.OA.D.8: its lessons have no problem that makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
@@ -267,49 +267,49 @@
       "level": "WARN",
       "where": "RUNG.measurement.G3 Rung",
       "rule": "sampled",
-      "msg": "\"What is area?\" (G3_What_is_area, W19) has no item: the 8-minute test samples the lessons"
+      "msg": "\"What is area?\" (G3_What_is_area, W19) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Rung",
       "rule": "sampled",
-      "msg": "\"Years, months, weeks and days\" (G3_Years_months_weeks_and_days, W24) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Years, months, weeks and days\" (G3_Years_months_weeks_and_days, W24) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Rung",
       "rule": "sampled",
-      "msg": "\"Convert between analogue and digital times\" (G3_Convert_between_analogue_and_digital_times, W25) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Convert between analogue and digital times\" (G3_Convert_between_analogue_and_digital_times, W25) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Rung",
       "rule": "sampled",
-      "msg": "\"Convert from the 24 hour clock\" (G3_Convert_from_the_24_hour_clock, W25) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Convert from the 24 hour clock\" (G3_Convert_from_the_24_hour_clock, W25) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Rung",
       "rule": "sampled",
-      "msg": "\"Convert between pounds and pence\" (G3_Convert_between_pounds_and_pence, W23) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Convert between pounds and pence\" (G3_Convert_between_pounds_and_pence, W23) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Rung",
       "rule": "sampled",
-      "msg": "\"Calculate with money (US: dollars & cents)\" (G3_Calculate_with_money, W23) has no problem that makes a test item"
+      "msg": "\"Calculate with money (US: dollars & cents)\" (G3_Calculate_with_money, W23) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Rung",
       "rule": "sampled",
-      "msg": "\"Solve problems with money (US: dollars & cents)\" (G3_Solve_problems_with_money, W23) has no problem that makes a test item"
+      "msg": "\"Solve problems with money (US: dollars & cents)\" (G3_Solve_problems_with_money, W23) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-measurement-g3/rung-pre.pdf",
      "key": "rung-measurement-g3/rung-pre-key.pdf",
      "pages": 3,
@@ -594,7 +594,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-measurement-g3/rung-post.pdf",
      "key": "rung-measurement-g3/rung-post-key.pdf",
      "pages": 2,

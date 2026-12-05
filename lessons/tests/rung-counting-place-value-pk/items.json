@@ -1,5 +1,5 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.counting-place-value.PK",
  "name": "Counting and Place Value, PK4",
  "grade": "PK",
@@ -555,217 +555,217 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Match objects\" (PK_Match_objects, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Match objects\" (PK_Match_objects, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Identify a set\" (PK_Identify_a_set, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Identify a set\" (PK_Identify_a_set, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Sort objects to a type\" (PK_Sort_objects_to_a_type, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Sort objects to a type\" (PK_Sort_objects_to_a_type, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Create sorting rules\" (PK_Create_sorting_rules, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Create sorting rules\" (PK_Create_sorting_rules, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Compare amounts\" (PK_Compare_amounts, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare amounts\" (PK_Compare_amounts, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Find 1, 2 and 3\" (PK_Find_1_2_and_3, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find 1, 2 and 3\" (PK_Find_1_2_and_3, W04) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Subitize 1, 2 and 3\" (PK_Subitise_1_2_and_3, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subitize 1, 2 and 3\" (PK_Subitise_1_2_and_3, W04) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Represent 1, 2 and 3\" (PK_Represent_1_2_and_3, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Represent 1, 2 and 3\" (PK_Represent_1_2_and_3, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"1 less\" (PK_1_less, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"1 less\" (PK_1_less, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Composition of 1, 2 and 3\" (PK_Composition_of_1_2_and_3, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Composition of 1, 2 and 3\" (PK_Composition_of_1_2_and_3, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Find 4 and 5\" (PK_Find_4_and_5, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find 4 and 5\" (PK_Find_4_and_5, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Subitize 4 and 5\" (PK_Subitise_4_and_5, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subitize 4 and 5\" (PK_Subitise_4_and_5, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Represent 4 and 5\" (PK_Represent_4_and_5, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Represent 4 and 5\" (PK_Represent_4_and_5, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Composition of 4 and 5\" (PK_Composition_of_4_and_5, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Composition of 4 and 5\" (PK_Composition_of_4_and_5, W09) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Composition of 1 - 5\" (PK_Composition_of_1_5, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Composition of 1 - 5\" (PK_Composition_of_1_5, W09) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Find 0 to 5\" (PK_Find_0_to_5, W10) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find 0 to 5\" (PK_Find_0_to_5, W10) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Subitize 0 to 5\" (PK_Subitise_0_to_5, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subitize 0 to 5\" (PK_Subitise_0_to_5, W11) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Represent 0 to 5\" (PK_Represent_0_to_5, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Represent 0 to 5\" (PK_Represent_0_to_5, W11) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Composition\" (PK_Composition, W12) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Composition\" (PK_Composition, W12) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Find 6, 7 and 8\" (PK_Find_6_7_and_8, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find 6, 7 and 8\" (PK_Find_6_7_and_8, W13) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Represent 6, 7 and 8\" (PK_Represent_6_7_and_8, W16) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Represent 6, 7 and 8\" (PK_Represent_6_7_and_8, W16) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Composition of 6, 7 and 8\" (PK_Composition_of_6_7_and_8, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Composition of 6, 7 and 8\" (PK_Composition_of_6_7_and_8, W17) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Double to 8 (find a double)\" (PK_Double_to_8_find_a_double, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Double to 8 (find a double)\" (PK_Double_to_8_find_a_double, W17) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Double to 8 (make a double)\" (PK_Double_to_8_make_a_double, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Double to 8 (make a double)\" (PK_Double_to_8_make_a_double, W17) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Find 9 and 10\" (PK_Find_9_and_10, W20) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find 9 and 10\" (PK_Find_9_and_10, W20) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Represent 9 and 10\" (PK_Represent_9_and_10, W20) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Represent 9 and 10\" (PK_Represent_9_and_10, W20) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W20) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W20) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Composition to 10\" (PK_Composition_to_10, W22) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Composition to 10\" (PK_Composition_to_10, W22) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Make arrangements of 10\" (PK_Make_arrangements_of_10, W22) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Make arrangements of 10\" (PK_Make_arrangements_of_10, W22) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Bonds to 10 (3 parts)\" (PK_Bonds_to_10_3_parts, W23) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Bonds to 10 (3 parts)\" (PK_Bonds_to_10_3_parts, W23) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Continue patterns beyond 10 (10-13)\" (PK_Continue_patterns_beyond_10_10_13, W27) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Continue patterns beyond 10 (10-13)\" (PK_Continue_patterns_beyond_10_10_13, W27) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Build numbers beyond 10 (14-20)\" (PK_Build_numbers_beyond_10_14_20, W27) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Build numbers beyond 10 (14-20)\" (PK_Build_numbers_beyond_10_14_20, W27) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Continue patterns beyond 10 (14-20)\" (PK_Continue_patterns_beyond_10_14_20, W28) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Continue patterns beyond 10 (14-20)\" (PK_Continue_patterns_beyond_10_14_20, W28) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Verbal counting beyond 20\" (PK_Verbal_counting_beyond_20, W28) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Verbal counting beyond 20\" (PK_Verbal_counting_beyond_20, W28) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-counting-place-value-pk/rung-pre.pdf",
      "key": "rung-counting-place-value-pk/rung-pre-key.pdf",
      "pages": 3,
@@ -1057,7 +1057,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-counting-place-value-pk/rung-post.pdf",
      "key": "rung-counting-place-value-pk/rung-post-key.pdf",
      "pages": 2,

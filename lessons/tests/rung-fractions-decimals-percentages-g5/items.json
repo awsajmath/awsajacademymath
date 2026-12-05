@@ -1,5 +1,5 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.fractions-decimals-percentages.G5",
  "name": "Fractions, Decimals and Percentages, Grade 5",
  "grade": "G5",
@@ -223,49 +223,49 @@
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Place value within 1\" (G5_Place_value_within_1, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Place value within 1\" (G5_Place_value_within_1, W05) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left\" (G5_Compare_digit_values, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left\" (G5_Compare_digit_values, W06) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Add and subtract decimals\" (G5_Add_and_subtract_decimals, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add and subtract decimals\" (G5_Add_and_subtract_decimals, W07) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Divide by a decimal\" (G5_Divide_by_a_decimal, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Divide by a decimal\" (G5_Divide_by_a_decimal, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Divide decimals by integers\" (G5_Divide_decimals_by_integers, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Divide decimals by integers\" (G5_Divide_decimals_by_integers, W08) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Multiply and divide decimals in context\" (G5_Multiply_and_divide_decimals_in_context, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply and divide decimals in context\" (G5_Multiply_and_divide_decimals_in_context, W09) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Rung",
       "rule": "sampled",
-      "msg": "\"Fractions as division\" (G5_Fractions_as_division, W19) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Fractions as division\" (G5_Fractions_as_division, W19) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-fractions-decimals-percentages-g5/rung-pre.pdf",
      "key": "rung-fractions-decimals-percentages-g5/rung-pre-key.pdf",
      "pages": 3,
@@ -566,7 +566,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-fractions-decimals-percentages-g5/rung-post.pdf",
      "key": "rung-fractions-decimals-percentages-g5/rung-post-key.pdf",
      "pages": 3,

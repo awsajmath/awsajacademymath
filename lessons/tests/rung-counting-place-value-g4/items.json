@@ -1,5 +1,5 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.counting-place-value.G4",
  "name": "Counting and Place Value, Grade 4",
  "grade": "G4",
@@ -188,49 +188,49 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Read and write numbers to 1,000,000\" (G4_Read_and_write_numbers_to_1000000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Read and write numbers to 1,000,000\" (G4_Read_and_write_numbers_to_1000000, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Powers of 10\" (G4_Powers_of_10, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Powers of 10\" (G4_Powers_of_10, W01) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 1,000,000\" (G4_Partition_numbers_to_1000000, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Partition numbers to 1,000,000\" (G4_Partition_numbers_to_1000000, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Compare and order numbers to 100,000\" (G4_Compare_and_order_numbers_to_100000, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare and order numbers to 100,000\" (G4_Compare_and_order_numbers_to_100000, W02) has no item: the 8-minute assessment samples the lessons"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G4 Rung",
       "rule": "sampled",
-      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W05) has no item: the 8-minute assessment samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-counting-place-value-g4/rung-pre.pdf",
      "key": "rung-counting-place-value-g4/rung-pre-key.pdf",
      "pages": 3,
@@ -548,7 +548,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-counting-place-value-g4/rung-post.pdf",
      "key": "rung-counting-place-value-g4/rung-post-key.pdf",
      "pages": 3,
