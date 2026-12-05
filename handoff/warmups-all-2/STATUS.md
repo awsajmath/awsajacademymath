@@ -39,6 +39,15 @@ Tests on the merge (served on 8806):
 | escape_scan_test.py | 4,230 pages, 0 failed |
 | publish.py --check | OK (GitHub Pages 0.871 of 1 GB) |
 
+## Phase A, second merge (main with picture-fixes-g3-2 and slide-fit-steps)
+`git merge origin/main` again (e78b5b9b1): no conflicts; parts.json rebuilt with --parts-only; all 935 lessons
+re-rendered and landed (25 papers changed: 23 G3, 2 G4, from the fixed G3 Checks; e7d38deeb). verify G3 and G4
+FAILURES 0. Tests at e7d38deeb: menus 110/0, lessonlist 3057/0, paper_player 134/0, papers_land 7880/0, home 167/0,
+guide_tabs 660/0, probsteps 206/0 (main has 208 with g1-numbers-to-20 as its G1 case; here the G1 case is
+g1-add-two-2-digit-numbers-across-a-10, whose slides have fewer problems, see above), fullscreen_link 77/0,
+station_timer 87/0, check_guide3 0 failures (935 lessons, 20,867 slides), escape_scan 0 failed (4,228 pages),
+publish --check OK (0.874 GB).
+
 One page, measured in a real browser (handoff/warmups-all/pagecount.html, the paper player's print view, Chromium) on
 the merge. Lists in phaseA/over-one-page-<grade>.txt, every paper in phaseA/pagecount-<grade>-all.txt.
 
