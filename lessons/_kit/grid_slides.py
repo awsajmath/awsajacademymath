@@ -26,8 +26,8 @@ def _a(tag, k):
 
 def _set(tag, k, v):
     if re.search(r'\s' + k + '="', tag):
-        return re.sub(r'(\s' + k + r'=")[^"]*"', lambda m: m.group(1) + str(v) + '"', tag, 1)
-    return re.sub(r'\s*/?>$', lambda m: f' {k}="{v}"' + m.group(0), tag, 1)
+        return re.sub(r'(\s' + k + r'=")[^"]*"', lambda m: m.group(1) + str(v) + '"', tag, count=1)
+    return re.sub(r'\s*/?>$', lambda m: f' {k}="{v}"' + m.group(0), tag, count=1)
 
 
 def _xy(t):
@@ -122,7 +122,7 @@ def grid_svg(sv):
     bx = [(x0, y0, x0 + w0, y0 + h0)] + boxes
     a, b = min(v[0] for v in bx) - 4, min(v[1] for v in bx) - 4
     c, d = max(v[2] for v in bx) + 4, max(v[3] for v in bx) + 4
-    out = re.sub(r'viewBox="[^"]*"', f'viewBox="{a:.1f} {b:.1f} {c - a:.1f} {d - b:.1f}"', out, 1)
+    out = re.sub(r'viewBox="[^"]*"', f'viewBox="{a:.1f} {b:.1f} {c - a:.1f} {d - b:.1f}"', out, count=1)
     head = re.match(r"<svg\b[^>]*>", out).group(0)
     out = re.sub(r'\s(width|height)="[^"]*"', "", head) + out[len(head):]
     return out
@@ -139,7 +139,8 @@ CSS = ("<style>.gside{display:grid;grid-template-columns:minmax(0,40%) minmax(0,
        ".gxy small{font:700 30px Lexend,sans-serif;margin-top:6px}"
        ".gx .jbox,.gx .sbox{border-color:" + GX + "!important}.gx small{color:" + GX + "}"
        ".gy .jbox,.gy .sbox{border-color:" + GY + "!important}.gy small{color:" + GY + "}</style>")
-_BOX = "(⟦[^⟧]*⟧|_{3,})"
+_BOX = (r"(⟦[^⟧]*⟧|_{3,}"                  # box markers, ___, or a box already drawn (a published slide: jbox / sbox)
+        r'|<span class="(?:jbox|sbox)[^"]*"[^>]*>(?:<span[^>]*>(?:<span[^>]*>[^<]*</span>|[^<]*)</span>)*</span>)')
 
 
 def grid_xy(html):
@@ -162,3 +163,53 @@ def side(prompt_div, body):
     if rest == body:                            # the picture is not in its own .pvis block: leave the slide as it is
         return None
     return CSS + f'<div class="gside"><div class="gq">{prompt_div}{grid_xy(rest)}</div><div class="gfig">{g}</div></div>'
+
+
+def _div_end(h, i):
+    """the index just after the </div> closing the <div ...> that starts at h[i]"""
+    d = 0
+    for m in re.finditer(r"<div\b|</div>", h[i:]):
+        d += 1 if m.group(0) == "<div" else -1
+        if d == 0:
+            return i + m.end()
+    return -1
+
+
+def apply_page(page):
+    """a published lesson deck (lessons/<slug>/index.html) with the grid layout on its problem slides, in place: the same
+    change render_html.py now makes when it builds a deck, without building the deck again (a full render drifts the
+    lesson's teacher wording, notes and tool data). Returns (page, slides changed)."""
+    n = 0
+
+    def sec(m):
+        nonlocal n
+        s = m.group(0)
+        if 'class="gside"' in s or 'class="pvis"' not in s:
+            return s
+        b = re.search(r'<b class="badge pb">[^<]*</b>(?=<div class="prompt">)', s)
+        if not b:
+            return s
+        p0 = b.end(); p1 = _div_end(s, p0)
+        if p1 < 0:
+            return s
+        e = s.find('<div class="answer"', p1)
+        e = e if e >= 0 else s.rfind("</section>")
+        g = side(s[p0:p1], s[p1:e])
+        if not g:
+            return s
+        n += 1
+        return s[:p0] + g + s[e:]
+    page = re.sub(r'<section data-sec="[^"]*">.*?</section>', sec, page, flags=re.S)
+    return page, n
+
+
+if __name__ == "__main__":
+    # python3 lessons/_kit/grid_slides.py [--dry] lessons/<slug>/index.html ...
+    import sys
+    a = sys.argv[1:]; dry = "--dry" in a
+    for f in [x for x in a if x != "--dry"]:
+        h = open(f, encoding="utf-8").read()
+        h2, k = apply_page(h)
+        print(f, k, "slides")
+        if k and not dry:
+            open(f, "w", encoding="utf-8").write(h2)

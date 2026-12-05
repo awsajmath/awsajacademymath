@@ -3,6 +3,7 @@ Same slides as the pptx, plus built-in writing, highlighting and math tools."""
 import math, os, re, sys, json, base64, html as H
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lessons import LESSONS, FRESH
+import grid_slides as GS
 
 B = os.path.dirname(os.path.abspath(__file__))
 REDRAW = os.environ.get("REDRAW") == "1"
@@ -104,6 +105,12 @@ def jbox(an, key=False, dec=False):
         cells = "".join(f'<span class="js" data-c="{c}"></span>' if not c.isdigit() else
                         f'<span class="jd"><span class="kd{"" if key else " ans"}">{c}</span></span>' for c in an)
     return f'<span class="jbox" data-an="{an}" style="--js:clamp({SLIDE_BOX.get(GRADE, (1.5, 70))[1]}px, {SLIDE_BOX.get(GRADE, (1.5, 70))[0]}em, {2 * SLIDE_BOX.get(GRADE, (1.5, 70))[1]}px)">{cells}</span>'
+
+
+def gside(prompt_div, body):
+    """a problem slide's prompt and body; a coordinate grid goes big on the right with the question on the left (grid_slides.py)."""
+    side = GS.side(prompt_div, body)
+    return side if side else prompt_div + body
 
 
 def fitwrap(body):
@@ -721,7 +728,7 @@ def build(L, youdo=None, extra=None, exits=None):
         st = "★" * stars + " " if stars else ""
         body = pbody(p)
         pr = which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))
-        return slide(sec, bar(sec, T, sec) + f'<b class="badge pb">{n}</b><div class="prompt">{esc(st)}{pr}</div>{fitwrap(body)}',
+        return slide(sec, bar(sec, T, sec) + f'<b class="badge pb">{n}</b>' + gside(f'<div class="prompt">{esc(st)}{pr}</div>', fitwrap(body)),
                      teacher_notes(p), p["a"])
     for i, p in enumerate(L["ido"]): S.append(prob("I Do", i + 1, p))
     for i, p in enumerate(L["wedo"]): S.append(prob("We Do", i + 1, p))
@@ -749,7 +756,7 @@ def build(L, youdo=None, extra=None, exits=None):
         pr = which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))
         nt = teacher_notes(p)
         if i == 0: nt = notes_text("Now you try. Turn to page 3. Start at ★. Go as far as you can.", do="Check every student's first ★ problem within 2 minutes.") + "\n" + nt
-        S.append(slide("You Do", bar("You Do", T, "You Do") + f'<b class="badge pb">{i + 1}</b><div class="prompt">{esc(st)}{pr}</div>{pbody(p)}', nt, p["a"]))
+        S.append(slide("You Do", bar("You Do", T, "You Do") + f'<b class="badge pb">{i + 1}</b>' + gside(f'<div class="prompt">{esc(st)}{pr}</div>', pbody(p)), nt, p["a"]))
     items = "".join(f'<li{_yc(r)}><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{r}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys) for r in [yrow(p)])
     S.append(slide("You Do", bar("You Do answers", T, "You Do") + YD_CSS + f'<ol class="ylist ans">{items}</ol>', notes_text(do="Students mark their own work with a colored pen.")))
     def exit_body(p):                       # the exit slide shows the picture (img, svg, or a picture in the work) and the lines
@@ -769,7 +776,7 @@ def build(L, youdo=None, extra=None, exits=None):
     for n, x in enumerate(extra or []):
         kind, i = ("youdo", x) if isinstance(x, int) else x
         p = annotated(L[kind][i]); st = "★" * p.get("stars", 0) + " " if p.get("stars") and kind == "youdo" else ""
-        S.append(slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b><div class="prompt">{esc(st)}{which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))}</div>{fitwrap(pbody(p))}',
+        S.append(slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b>' + gside(f'<div class="prompt">{esc(st)}{which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))}</div>', fitwrap(pbody(p))),
                        teacher_notes(p, "Extra Practice sheet, problem " + str(n + 1) + ". For early finishers or another day."), p["a"]))
     return S
 
