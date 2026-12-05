@@ -58,6 +58,8 @@ body:not(.long) .l{display:none} body.long .s{display:none}
 <section class="l"><h2>Exit ticket</h2><ol class="q"><li><span class="n">1</span><div><p>A 500 mL carton fills a glass to half full. Estimate the capacity of the glass.</p><p class=a>Answer: <b>1,000 mL (1 L)</b></p></div></li><li><span class="n">2</span><div><p>A bottle is a quarter full with 150 mL inside. Estimate its capacity.</p><p class=a>Answer: <b>600 mL</b></p></div></li></ol><p><b>Watch for:</b> Students who give the volume as the capacity. Response: “How much when full?”</p></section>
 </div>
 </main>
+<script src="../player/fullscreen-link.js"></script>
+<script>/* the full-screen link (Tim, 5 Dec): the new tab keeps Short or Long */ if (window.AwsajFullLink) AwsajFullLink.keepKeys(['awsajGroup:len']);</script>
 <script>/* Short | Long (Tim, 29 Nov): Short = one page for a rotation; Long = the whole group lesson. Remembered on this device. */
 (function(){var k='awsajGroup:len';function set(v){document.body.classList.toggle('long',v==='long');document.querySelectorAll('[data-len]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.len===v));});try{localStorage.setItem(k,v);}catch(e){}}
 var v='short';try{v=localStorage.getItem(k)||'short';}catch(e){}set(v);document.querySelectorAll('[data-len]').forEach(function(b){b.onclick=function(){set(b.dataset.len);};});})();</script>

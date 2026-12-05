@@ -339,3 +339,7 @@ set_support_tools(L, {
         ({"k": "scale", "mode": "dial", "value": 2, "max": 5, "step": 1, "minor": 2, "unit": "kg"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": [0, 1, 2, 3, 4, 5], "marks": [{"at": 2, "show": "?", "answer": 2}], "label": "kg"}),
     ],
 })
+
+# Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
+from defs._pic_size import enlarge as _enlarge  # noqa: E402
+_enlarge(L, [('exit', 0), ('wedo', 0), ('wedo', 1), ('youdo', 0), ('youdo', 1)], 46, 150)

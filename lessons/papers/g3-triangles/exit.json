@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Triangles",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Triangles-exit-1",
+   "n": 1,
+   "prompt": "A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?",
+   "kind": "text",
+   "answer_line": "a) equilateral b) isosceles c) scalene",
+   "read_aloud": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\"",
+   "ccss": "3.G.A.1",
+   "source_lesson": {
+    "title": "Triangles",
+    "url": "lessons/g3-triangles/",
+    "problem": "Exit 1"
+   },
+   "answer": "c) scalene",
+   "answer_full": "c) scalene",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) equilateral</span><span class=\"ch\">b) isosceles</span><span class=\"ch\">c) scalene</span></p>",
+   "teacher": {
+    "introduce": "In this problem we name a triangle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G3_Triangles-exit-2",
+   "n": 2,
+   "prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+   "kind": "text",
+   "answer_line": "True False",
+   "read_aloud": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\"",
+   "ccss": "3.G.A.1",
+   "source_lesson": {
+    "title": "Triangles",
+    "url": "lessons/g3-triangles/",
+    "problem": "Exit 2"
+   },
+   "answer": "False. Sides must be straight.",
+   "answer_full": "False. Sides must be straight.",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check the rule.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

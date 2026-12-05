@@ -45,7 +45,7 @@ L = dict(
         calc("8 + 5 + 8 + 5 =", "26", "Add", "check"),
         dict(q=wq("Circle what perimeter means.", None, None) + choices(["the distance all the way around", "the space inside"]),
              a="the distance all the way around", slide="Perimeter is ___"),
-        dict(q=wq("Find the missing side.", lsh(10, 7, 7, 3, show=(0, 1, 3, 4, 5), hide=(2,), size=240), "{B} cm"), a="3", slide="Bottom 10, top 7: step ___"),
+        dict(q=wq("Find the missing side.", lsh(10, 7, 7, 3, show=(0, 3, 4, 5), hide=(2,), size=240), "{B} cm"), a="3", slide="Find the missing side."),
     ],
     intro=dict(
         vocab=[("perimeter", "the distance all the way around a shape"), ("side", "a straight edge of a shape"),
@@ -355,3 +355,7 @@ set_support_tools(L, {
         ({"k": "perimeter", "sides": [12, 8, 12, 8], "show": "perimeter", "units": "cm"}, {"k": "grid", "cols": 12, "rows": 8}),
     ],
 })
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

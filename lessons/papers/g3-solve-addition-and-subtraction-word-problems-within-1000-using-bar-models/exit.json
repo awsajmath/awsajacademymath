@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Solve addition and subtraction word problems within 1,000 using bar models",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models-exit-1",
+   "n": 1,
+   "prompt": "A school has 425 books. It buys 238 more. Find how many books it has now.",
+   "kind": "text",
+   "answer_line": "___ books",
+   "read_aloud": "Say: \"A school has 425 books. It buys 238 more. Find how many books it has now.\" Point to the picture.",
+   "ccss": "3.NBT.A.2, 3.OA.D.8",
+   "source_lesson": {
+    "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+    "url": "lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+    "problem": "Exit 1"
+   },
+   "answer": "425 + 238 = 663 books",
+   "answer_full": "425 + 238 = 663 books",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 124\" width=\"340\" height=\"124\"><rect x=\"10.0\" y=\"54.0\" width=\"205.1\" height=\"62.0\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"112.6\" y=\"93.7\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">425</text><rect x=\"215.1\" y=\"54.0\" width=\"114.9\" height=\"62.0\" fill=\"#f6b26b\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"272.6\" y=\"93.7\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">238</text><path d=\"M12.0 46.0 L12.0 36.0 L328.0 36.0 L328.0 46.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"170.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">?</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> books</p>",
+   "teacher": {
+    "introduce": "425 books and 238 more.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Base 10 blocks allowed."
+   }
+  },
+  {
+   "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models-exit-2",
+   "n": 2,
+   "prompt": "760 people are at a show. 385 are adults. Find how many are children.",
+   "kind": "number",
+   "answer_line": "___ children",
+   "read_aloud": "Say: \"760 people are at a show. 385 are adults. Find how many are children.\" Point to the picture.",
+   "ccss": "3.NBT.A.2, 3.OA.D.8",
+   "source_lesson": {
+    "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+    "url": "lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+    "problem": "Exit 2"
+   },
+   "answer": "760 − 385 = 375 children",
+   "answer_full": "760 − 385 = 375 children",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 124\" width=\"340\" height=\"124\"><rect x=\"10.0\" y=\"54.0\" width=\"162.1\" height=\"62.0\" fill=\"#8fc3ea\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"91.1\" y=\"93.7\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">385</text><rect x=\"172.1\" y=\"54.0\" width=\"157.9\" height=\"62.0\" fill=\"#e6e9ee\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"251.1\" y=\"93.7\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">?</text><path d=\"M12.0 46.0 L12.0 36.0 L328.0 36.0 L328.0 46.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"170.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">760</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> children</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "760 people, 385 adults.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Base 10 blocks allowed."
+   }
+  }
+ ]
+}

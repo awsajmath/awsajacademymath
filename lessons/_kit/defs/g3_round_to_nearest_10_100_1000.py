@@ -71,7 +71,7 @@ L = dict(
              notes="ASK: 'Which two hundreds?' Partners write 9,500 and 9,600. 'Before or after 9,550?' (before). Watch for 9,600 (looking at the ones digit 5). 'Nearest 100: check the tens: 1.'"),
         dict(prompt="Round 9,515 to the nearest 10.", svg=half(9510, 9520, 9515), work=RS(9515), a="9,520 (exactly halfway goes to the next 10)",
              notes="ASK: 'Where is 9,515?' (on halfway). 'Halfway goes to the next multiple: 9,520.'"),
-        dict(prompt="Round 9,515 to the nearest 1,000.", svg=half(9000, 10000, 9515), work=RS(9515), a="10,000",
+        dict(prompt="Round 9,515 to the nearest 1,000.", svg=svg.stack(half(9000, 10000, 9515), rline(9500, 9600, 10, value=9515, labels=[9500, 9600], half=False, W=440, fs=22), gap=14), work=RS(9515), a="10,000",
              notes="ASK: 'Which thousands?' (9,000 and 10,000). 'Before or after 9,500?' (after). '9,515 rounded to the nearest 1,000 is 10,000.'"),
         dict(wide=True, prompt="Round 3,851 to the nearest 10, 100 and 1,000.", work=R3(3851), a="3,850 · 3,900 · 4,000",
              notes="ASK each time: 'Which column do we check?' (ones, tens, hundreds). Partners say: 'I look at the tens column because I am rounding to the nearest 100.'"),
@@ -506,3 +506,7 @@ fill_teacher(L, {
 })
 for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Round on a number line" problems
 for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the 3 ★ block fits (the wide 9,515 line takes half a page)
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

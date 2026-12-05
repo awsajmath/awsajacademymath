@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare and order non-unit fractions",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Compare_and_order_non_unit_fractions-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write <, > or =.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 3.NF.A.3.D",
+   "source_lesson": {
+    "title": "Compare and order non-unit fractions",
+    "url": "lessons/g3-compare-and-order-non-unit-fractions/",
+    "problem": "Exit 1"
+   },
+   "answer": "5/6 > 2/6 and 3/7 = 3/7",
+   "answer_full": "5/6 > 2/6 and 3/7 = 3/7",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 226 262\" width=\"226\" height=\"262\"><g transform=\"translate(0.0,0.0)\"><line x1=\"19.3\" y1=\"61.2\" x2=\"55.7\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"37.5\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"37.5\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">6</text><circle data-cell=\"1\" cx=\"113.1\" cy=\"61.2\" r=\"29.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"170.5\" y1=\"61.2\" x2=\"206.89999999999998\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"188.7\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"188.7\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">6</text></g><g transform=\"translate(0.0,138.0)\"><line x1=\"19.3\" y1=\"61.2\" x2=\"55.7\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"37.5\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"37.5\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">7</text><circle data-cell=\"1\" cx=\"113.1\" cy=\"61.2\" r=\"29.9\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"170.5\" y1=\"61.2\" x2=\"206.89999999999998\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"188.7\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"188.7\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">7</text></g></svg>",
+   "teacher": {
+    "introduce": "In this problem we write <, > or =.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No adult prompting."
+   }
+  },
+  {
+   "id": "G3_Compare_and_order_non_unit_fractions-exit-2",
+   "n": 2,
+   "prompt": "Which is greater, 4/5 or 4/7? Circle it. Explain why.",
+   "kind": "text",
+   "answer_line": "4/5 4/7\nbecause",
+   "read_aloud": "Say: \"Which is greater, 4/5 or 4/7? Circle it. Explain why.\"",
+   "ccss": "3.NF.A.1, 3.NF.A.3.D",
+   "source_lesson": {
+    "title": "Compare and order non-unit fractions",
+    "url": "lessons/g3-compare-and-order-non-unit-fractions/",
+    "problem": "Exit 2"
+   },
+   "answer": "4/5: fifths are bigger parts than sevenths",
+   "answer_full": "4/5: fifths are bigger parts than sevenths",
+   "work": "<p class=\"choices\"><span class=\"ch\">4/5</span><span class=\"ch\">4/7</span></p><p class=\"frame\">because</p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we find which is greater and say why.",
+    "ell": "Read the task aloud once. Frame on the board: “Fifths are ___ parts.”",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

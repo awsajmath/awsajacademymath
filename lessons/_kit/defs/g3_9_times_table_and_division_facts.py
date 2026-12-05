@@ -42,7 +42,7 @@ L = dict(
         dict(wide=True, prompt="Look at the shaded multiples of 9. Write the next 3.", svg=hsq(9, cell=40, upto=60, fs=18),
              work=fr("9, 18, 27, {B}, {B}, {B}"), a="36, 45, 54",
              notes="The 9s make a diagonal. Each step the tens go up 1 and the ones go down 1, because + 9 is + 10 − 1."),
-        dict(prompt="Use × 10. Take away 1 group.", work=frs("4 × 10 = {B}", "4 × 9 = 40 − 4 = {B}"), a="40; 36",
+        dict(prompt="Use × 10. Take away 1 group.", work=frs("4 × 10 = {B}", "4 × 9 is 40 − 4.", "40 − 4 = {B}"), a="40; 36",
              notes="4 × 10 = 40 is 4 groups of 10. Each group has 1 too many, so take away 4: 36."),
         dict(prompt="Write the fact family.", svg=arr(2, 9, r=15, gap=8), work=frs("2 × 9 = {B}" + SP + "9 × 2 = {B}", "18 ÷ 9 = {B}" + SP + "18 ÷ 2 = {B}"),
              a="18; 18; 2; 9", notes="2 rows of 9 is 18. 9 columns of 2 is 18. Share 18 into 9 columns: 2. Into 2 rows: 9."),

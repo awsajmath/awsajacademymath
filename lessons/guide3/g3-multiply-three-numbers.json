@@ -13,12 +13,15 @@
   {"n": 11, "say": "Let's find the easiest pair first.", "ask": "Which pair makes 10?", "look_for": {"right": "2 × 5 = 10, 10 × 4 = 40", "mistake": "Does 2 × 4 = 8, then 8 × 5, and gets stuck."}},
   {"n": 12, "say": "Let's find 2 × 6 first.", "ask": "Is 12 × 4 the same as 2 × 6 × 4?", "look_for": {"right": "True: 2 × 6 = 12, so both sides are 12 × 4 = 48.", "mistake": "Circles False: thinks 3 numbers must make a bigger product than 2."}},
   {"n": 13, "say": "Each box has 2 rows of 3 eggs.", "ask": "How many eggs in 4 boxes?", "look_for": {"right": "2 × 3 = 6, 6 × 4 = 24 eggs", "mistake": "Writes 6: counts only one box."}},
-  {"n": 14, "say": "Now do the problems on page 4.", "ask": "What is 2 × 3 × 6?", "look_for": {"right": "1: 10 × 2 = 20 · 2: 36 · 3: 180 · 4: 60 books", "mistake": "Adds 3 + 4 + 5 = 12 for the books: does not multiply."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How many books are in the library?", "look_for": {"right": "1: 10 × 2 = 20 · 2: 36 · 3: 180 · 4: 60 books", "mistake": "Writes 28 for 3 × 6 × 10: adds 10 instead of multiplying."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Which pair do you multiply first?", "look_for": {"right": "1: 60 · 2: True, the order does not change the product (56).", "mistake": "Writes 12 or 20: stops after one pair."}},
-  {"n": 17, "say": "Each box has 2 rows of 3 eggs.", "ask": "How many eggs in 4 boxes?", "look_for": {"right": "2 × 3 = 6, 6 × 4 = 24 eggs", "mistake": "Writes 6: counts only one box."}},
-  {"n": 18, "say": "Multiply 2 × 5 first, then × 7.", "ask": "What is 10 × 7?", "look_for": {"right": "2 × 5 = 10, 10 × 7 = 70", "mistake": "Stops at 10: forgets the third number."}},
-  {"n": 19, "say": "Find 4 × 2 first.", "ask": "Is 7 × 8 the same as 7 × 4 × 2?", "look_for": {"right": "True: 4 × 2 = 8.", "mistake": "Circles False because the two sides look different."}},
-  {"n": 20, "say": "Use the cards 3, 5 and 6 in two orders.", "ask": "What product do you get each time?", "look_for": {"right": "3 × 5 × 6 = 90 and 5 × 6 × 3 = 90", "mistake": "Writes 2 different products: thinks a new order makes a new product."}},
-  {"n": 21, "say": "Find 3 numbers that multiply to make 30.", "ask": "What is 2 × 3 × 5?", "look_for": {"right": "2 × 3 × 5 and 1 × 5 × 6 (any order)", "mistake": "Writes 10 + 10 + 10: adds instead of multiplies."}}
+  {"n": 14, "say": "In this problem we write 2 × 5 × 2 from arrays.", "ask": "What is 2 × 5?", "look_for": {"right": "2 × 5 = 10. 10 × 2 = 20.", "mistake": "Writes 10."}},
+  {"n": 15, "say": "In this problem we work out 3 × 6 × 10.", "ask": "What is 6 × 10?", "look_for": {"right": "180 (3 × 6 = 18, 18 × 10 = 180)", "mistake": "Writes 1,800 or 108."}},
+  {"n": 16, "say": "In this problem we find the books in the library.", "ask": "What is 4 × 5?", "look_for": {"right": "60 books (4 × 5 = 20, 20 × 3 = 60)", "mistake": "Adds 3 + 4 + 5 = 12."}},
+  {"n": 17, "say": "Let's check your answers.", "ask": "What is 2 × 5?", "look_for": {"right": "1: 2 × 5 = 10. 10 × 2 = 20. · 2: 180 (3 × 6 = 18, 18 × 10 = 180) · 3: 60 books (4 × 5 = 20, 20 × 3 = 60)", "mistake": "Writes 10."}},
+  {"n": 18, "say": "In this problem we work out 3 × 4 × 5.", "ask": "What is 3 × 4 × 5?", "look_for": {"right": "60 (for example 4 × 5 = 20, 20 × 3 = 60)", "mistake": "Writes 12 or 20."}},
+  {"n": 19, "say": "In this problem we work out 2 × 3 × 6.", "ask": "What is 3 × 6?", "look_for": {"right": "36 (2 × 3 = 6, 6 × 6 = 36)", "mistake": "Writes 11 (adding)."}},
+  {"n": 20, "say": "Multiply 2 × 5 first, then × 7.", "ask": "What is 10 × 7?", "look_for": {"right": "2 × 5 = 10, 10 × 7 = 70", "mistake": "Stops at 10: forgets the third number."}},
+  {"n": 21, "say": "Find 4 × 2 first.", "ask": "Is 7 × 8 the same as 7 × 4 × 2?", "look_for": {"right": "True: 4 × 2 = 8.", "mistake": "Circles False because the two sides look different."}},
+  {"n": 22, "say": "Use the cards 3, 5 and 6 in two orders.", "ask": "What product do you get each time?", "look_for": {"right": "3 × 5 × 6 = 90 and 5 × 6 × 3 = 90", "mistake": "Writes 2 different products: thinks a new order makes a new product."}},
+  {"n": 23, "say": "Find 3 numbers that multiply to make 30.", "ask": "What is 2 × 3 × 5?", "look_for": {"right": "2 × 3 × 5 and 1 × 5 × 6 (any order)", "mistake": "Writes 10 + 10 + 10: adds instead of multiplies."}},
+  {"n": 24, "say": "In this problem we check if 2 × 7 × 4 = 4 × 7 × 2.", "ask": "Is 2 × 7 × 4 = 4 × 7 × 2?", "look_for": {"right": "True. The order does not change the product (56).", "mistake": "Circles False."}}
  ]}

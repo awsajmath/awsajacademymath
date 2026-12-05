@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Partition numbers to 10,000",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Partition_numbers_to_10000-exit-1",
+   "n": 1,
+   "prompt": "Write 8,294 in expanded form.",
+   "kind": "text",
+   "answer_line": "8,294 = ___ + ___\n+ ___ + ___",
+   "read_aloud": "Say: \"Write 8,294 in expanded form.\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Partition numbers to 10,000",
+    "url": "lessons/g3-partition-numbers-to-10000/",
+    "problem": "Exit 1"
+   },
+   "answer": "8,000 + 200 + 90 + 4",
+   "answer_full": "8,000 + 200 + 90 + 4",
+   "work": "<p class=\"frame\">8,294 = <span class=\"box\"></span> + <span class=\"box\"></span></p><p class=\"frame\">+ <span class=\"box\"></span> + <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write expanded form.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G3_Partition_numbers_to_10000-exit-2",
+   "n": 2,
+   "prompt": "Which is equal to 9,108? Circle.",
+   "kind": "text",
+   "answer_line": "a) 9,000 + 100 + 80 b) 9,000 + 100 + 8 c) 900 + 100 + 8 d) 9,000 + 10 + 8",
+   "read_aloud": "Say: \"Which is equal to 9,108? Circle.\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Partition numbers to 10,000",
+    "url": "lessons/g3-partition-numbers-to-10000/",
+    "problem": "Exit 2"
+   },
+   "answer": "b) 9,000 + 100 + 8",
+   "answer_full": "b) 9,000 + 100 + 8",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) 9,000 + 100 + 80</span><span class=\"ch\">b) 9,000 + 100 + 8</span><span class=\"ch\">c) 900 + 100 + 8</span><span class=\"ch\">d) 9,000 + 10 + 8</span></p>",
+   "teacher": {
+    "introduce": "In this problem we choose the number that equals 9,108.",
+    "ell": "Read each choice aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -24,7 +24,7 @@ L = dict(
         dict(q=f'Find the rule. Write the missing output.{iotable([1, 2, 3], [4, 5, None], cw=70, ch=62, hw=80, fs=26)}', a="add 3: 6",
              slide="In 1, 2, 3. Out 4, 5, ___. Find the rule.", strand="Patterns", when="last week"),
         dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___", strand="Multiplication", when="last month", calc=True),
-        dict(q=f'Write the fraction that is shaded.{rparts([0.5], w=200, h=64, shade={0})}<p class="big"><span class="sfrac fbox"><span class="fn">{SBOX}</span><span class="fd">{SBOX}</span></span></p>', a='<span class="sfrac"><span class="fn">1</span><span class="fd">2</span></span>',
+        dict(q=f'Write the fraction that is shaded.{rparts([0.5], w=200, h=64, shade={0})}<p class="big"><span class="sfrac fbox"><span class="fn">{SBOX}</span><span class="fd">{SBOX}</span></span></p>', a="1/2",
              slide="Write the fraction that is shaded.", strand="Fractions", when="earlier grade"),
         dict(q=f'<p class="big">58 + 36 = {SBOX}</p>', a="94", slide="58 + 36 = ___", strand="Add and subtract", when="fluency", calc=True),
     ],

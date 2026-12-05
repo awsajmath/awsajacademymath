@@ -13,12 +13,14 @@
   {"n": 11, "say": "The 2 vertical parts on the right make the left side.", "ask": "Which sides go up and down?", "look_for": {"right": "9 cm", "mistake": "Writes 13 cm: adds 4 + 9, the sides that go across."}},
   {"n": 12, "say": "Side a is a part and side b is a whole.", "ask": "Do we add or subtract for a?", "look_for": {"right": "a = 7 cm (12 − 5); b = 8 cm (3 + 5)", "mistake": "Writes a = 17 cm: adds 12 + 5 when a is a part."}},
   {"n": 13, "say": "The top is a part of the 10 cm bottom.", "ask": "Can the top be longer than the bottom?", "look_for": {"right": "b) 10 − 2 = 8", "mistake": "Circles a) 10 + 2 = 12: adds when the top is a part of 10 cm."}},
-  {"n": 14, "say": "Now find missing sides on page 4.", "ask": "What is 3 + 5?", "look_for": {"right": "1: 8 cm · 2: 4 cm · 3: 13 cm · 4: a = 6 cm; b = 7 cm", "mistake": "Writes 1 cm for box 3: subtracts when the whole is missing."}},
-  {"n": 15, "say": "Let's check your sides.", "ask": "Is side b in box 4 a part or the whole?", "look_for": {"right": "1: 8 cm · 2: 4 cm · 3: 13 cm · 4: a = 6 cm; b = 7 cm", "mistake": "Writes 14 cm for box 2: adds 9 + 5."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Is the missing side a part or the whole?", "look_for": {"right": "1: 2 cm (6 − 4) · 2: 7 cm (4 + 3)", "mistake": "Writes 10 cm for box 1: adds 6 + 4."}},
-  {"n": 17, "say": "The top is a part of the 10 cm bottom.", "ask": "Can the top be longer than the bottom?", "look_for": {"right": "b) 10 − 2 = 8", "mistake": "Circles a) 10 + 2 = 12: adds when the top is a part of 10 cm."}},
-  {"n": 18, "say": "Opposite sides of a rectangle are equal.", "ask": "Which side is opposite the bottom?", "look_for": {"right": "15 m", "mistake": "Writes 6 m: uses a side that is not opposite."}},
-  {"n": 19, "say": "The left side, 11 cm, is the whole height.", "ask": "Is the missing side a part or the whole?", "look_for": {"right": "7 cm", "mistake": "Writes 15 cm: adds 11 + 4."}},
-  {"n": 20, "say": "The bottom, 14, is the whole; the top, 6, is a part.", "ask": "Can a part be 20?", "look_for": {"right": "b) 14 − 6 = 8", "mistake": "Circles a) 14 + 6 = 20: adds when the missing side is a part of 14 cm."}},
-  {"n": 21, "say": "Tiny says the missing side is 13 + 9 = 22 cm.", "ask": "Is 22 longer than the bottom?", "look_for": {"right": "It is a part, so subtract: 4 cm.", "mistake": "Agrees with Tiny: adds to find a part."}}
+  {"n": 14, "say": "In this problem we find a whole side.", "ask": "What is 3 + 5?", "look_for": {"right": "8 cm", "mistake": "Writes 2."}},
+  {"n": 15, "say": "In this problem we find a part.", "ask": "Is it a part or a whole?", "look_for": {"right": "4 cm", "mistake": "Writes 14."}},
+  {"n": 16, "say": "In this problem we use opposite sides.", "ask": "What do you do first?", "look_for": {"right": "15 m", "mistake": "Writes 6."}},
+  {"n": 17, "say": "In this problem the whole is missing.", "ask": "What do you do first?", "look_for": {"right": "13 cm", "mistake": "Writes 1."}},
+  {"n": 18, "say": "In this problem 2 sides are missing.", "ask": "What do you do first?", "look_for": {"right": "a = 6 cm (15 − 9); b = 7 cm (11 − 4)", "mistake": "Uses 10 for b's whole."}},
+  {"n": 19, "say": "Let's check your sides.", "ask": "What is 3 + 5?", "look_for": {"right": "1: 8 cm · 2: 4 cm · 3: 15 m · 4: 13 cm · 5: a = 6 cm (15 − 9); b = 7 cm (11 − 4)", "mistake": "Writes 2."}},
+  {"n": 20, "say": "Do the exit ticket on your own.", "ask": "Is the missing side a part or the whole?", "look_for": {"right": "1: 2 cm (6 − 4) · 2: 7 cm (4 + 3)", "mistake": "Writes 10 cm for box 1: adds 6 + 4."}},
+  {"n": 21, "say": "The left side, 11 cm, is the whole height.", "ask": "Is the missing side a part or the whole?", "look_for": {"right": "7 cm", "mistake": "Writes 15 cm: adds 11 + 4."}},
+  {"n": 22, "say": "The bottom, 14, is the whole; the top, 6, is a part.", "ask": "Can a part be 20?", "look_for": {"right": "b) 14 − 6 = 8", "mistake": "Circles a) 14 + 6 = 20: adds when the missing side is a part of 14 cm."}},
+  {"n": 23, "say": "Tiny says the missing side is 13 + 9 = 22 cm.", "ask": "Is 22 longer than the bottom?", "look_for": {"right": "It is a part, so subtract: 4 cm.", "mistake": "Agrees with Tiny: adds to find a part."}}
  ]}

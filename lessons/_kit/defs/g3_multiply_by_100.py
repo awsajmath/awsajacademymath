@@ -289,3 +289,11 @@ for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Grade 3 CCSS: Multiplying 2-digit numbers by 100 (36 x 100 = 3,600) is Grade 4 (4.NBT.A.1, 4.NBT.B.5); Grade 3 multiplies 1-digit numbers by multiples of 10 (3.NBT.A.3)."
+
+# Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
+from defs._pic_size import enlarge as _enlarge  # noqa: E402
+_enlarge(L, [('ido', 1), ('youdo', 1)], 46, 170)
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

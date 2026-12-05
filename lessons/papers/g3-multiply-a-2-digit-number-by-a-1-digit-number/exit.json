@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply a 2-digit number by a 1-digit number",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Multiply_2digit_by_1digit-exit-1",
+   "n": 1,
+   "prompt": "Find the answer.",
+   "kind": "text",
+   "answer_line": "34 × 6 =",
+   "read_aloud": "Say: \"Find the answer.\"",
+   "ccss": "3.NBT.A.3, 4.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply a 2-digit number by a 1-digit number",
+    "url": "lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
+    "problem": "Exit 1"
+   },
+   "answer": "204 (24 + 180)",
+   "answer_full": "204 (24 + 180)",
+   "work": "<p class=\"big\">34 × 6 =</p>",
+   "teacher": {
+    "introduce": "In this problem we find 34 × 6.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Grid paper only."
+   }
+  },
+  {
+   "id": "G3_Multiply_2digit_by_1digit-exit-2",
+   "n": 2,
+   "prompt": "Find 71 × 3 in columns.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find 71 × 3 in columns.\" Point to the picture.",
+   "ccss": "3.NBT.A.3, 4.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply a 2-digit number by a 1-digit number",
+    "url": "lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
+    "problem": "Exit 2"
+   },
+   "answer": "213",
+   "answer_full": "213",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 264 215\" width=\"264\" height=\"215\"><rect x=\"48\" y=\"3\" width=\"56\" height=\"34\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"76.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"21.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"104\" y=\"3\" width=\"56\" height=\"34\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"132.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"21.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"160\" y=\"3\" width=\"56\" height=\"34\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"188.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"21.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"48\" y=\"37\" width=\"56\" height=\"58\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"104\" y=\"37\" width=\"56\" height=\"58\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><text x=\"132.0\" y=\"79.7\" font-family=\"Andika, sans-serif\" font-size=\"38.0\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">7</text><rect x=\"160\" y=\"37\" width=\"56\" height=\"58\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><text x=\"188.0\" y=\"79.7\" font-family=\"Andika, sans-serif\" font-size=\"38.0\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">1</text><rect x=\"48\" y=\"95\" width=\"56\" height=\"58\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"104\" y=\"95\" width=\"56\" height=\"58\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"160\" y=\"95\" width=\"56\" height=\"58\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><text x=\"188.0\" y=\"137.7\" font-family=\"Andika, sans-serif\" font-size=\"38.0\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"24.0\" y=\"137.7\" font-family=\"Andika, sans-serif\" font-size=\"38.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">×</text><line x1=\"40\" y1=\"153\" x2=\"222\" y2=\"153\" stroke=\"#222\" stroke-width=\"3.2\"/><rect x=\"48\" y=\"153\" width=\"56\" height=\"58\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"55.0\" y=\"160.0\" width=\"42.0\" height=\"44.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"104\" y=\"153\" width=\"56\" height=\"58\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"111.0\" y=\"160.0\" width=\"42.0\" height=\"44.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"160\" y=\"153\" width=\"56\" height=\"58\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"167.0\" y=\"160.0\" width=\"42.0\" height=\"44.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><line x1=\"40\" y1=\"211\" x2=\"222\" y2=\"211\" stroke=\"#222\" stroke-width=\"3.2\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we find 71 × 3 in columns.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

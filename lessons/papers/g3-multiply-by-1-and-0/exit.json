@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply by 1 and 0",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Multiply_by_1_and_0-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "11 × 1 = ___   11 × 0 = ___",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "3.OA.B.5",
+   "source_lesson": {
+    "title": "Multiply by 1 and 0",
+    "url": "lessons/g3-multiply-by-1-and-0/",
+    "problem": "Exit 1"
+   },
+   "answer": "11 and 0",
+   "answer_full": "11 and 0",
+   "work": "<p class=\"frame\">11 × 1 = <span class=\"box\"></span>&emsp;&emsp;11 × 0 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we multiply by 1 and 0.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Multiply_by_1_and_0-exit-2",
+   "n": 2,
+   "prompt": "15 × 0 = 15. Circle True or False. Explain.",
+   "kind": "text",
+   "answer_line": "True False\n15 × 0 = ___",
+   "read_aloud": "Say: \"15 × 0 = 15. Circle True or False. Explain.\"",
+   "ccss": "3.OA.B.5",
+   "source_lesson": {
+    "title": "Multiply by 1 and 0",
+    "url": "lessons/g3-multiply-by-1-and-0/",
+    "problem": "Exit 2"
+   },
+   "answer": "False. 15 lots of 0 = 0.",
+   "answer_full": "False. 15 lots of 0 = 0.",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">15 × 0 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we test 15 × 0 = 15.",
+    "ell": "Read it aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

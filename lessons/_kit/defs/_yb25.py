@@ -18,7 +18,7 @@ def mc(opts):
 
 def tf_rows(*eqs):
     """true / false equations, one row each."""
-    return ''.join(f'<p class="frame">{e}&nbsp;&nbsp; <span class="pick">True</span> <span class="pick">False</span></p>' for e in eqs)
+    return ''.join(f'<p class="frame">{e}&nbsp;&nbsp; <span style="white-space:nowrap"><span class="pick">True</span> <span class="pick">False</span></span></p>' for e in eqs)   # picture fixes G3: True and False never split
 
 
 def split1(r=26):

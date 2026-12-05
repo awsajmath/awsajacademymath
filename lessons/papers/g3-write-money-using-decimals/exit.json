@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Write money using decimals",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Write_money_using_decimals-exit-1",
+   "n": 1,
+   "prompt": "There is QR 6 and 30 dh. Write it as a decimal.",
+   "kind": "text",
+   "answer_line": "QR ___",
+   "read_aloud": "Say: \"There is QR 6 and 30 dh. Write it as a decimal.\"",
+   "ccss": "4.MD.A.2, 4.NF.C.6",
+   "source_lesson": {
+    "title": "Write money using decimals",
+    "url": "lessons/g3-write-money-using-decimals/",
+    "problem": "Exit 1"
+   },
+   "answer": "QR 6.30",
+   "answer_full": "QR 6.30",
+   "work": "<p class=\"frame\">QR <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write an amount.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Write_money_using_decimals-exit-2",
+   "n": 2,
+   "prompt": "Write QR 9 and 4 dh as a decimal.",
+   "kind": "text",
+   "answer_line": "QR ___",
+   "read_aloud": "Say: \"Write QR 9 and 4 dh as a decimal.\"",
+   "ccss": "4.MD.A.2, 4.NF.C.6",
+   "source_lesson": {
+    "title": "Write money using decimals",
+    "url": "lessons/g3-write-money-using-decimals/",
+    "problem": "Exit 2"
+   },
+   "answer": "QR 9.04",
+   "answer_full": "QR 9.04",
+   "work": "<p class=\"frame\">QR <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we hold the tenths place.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

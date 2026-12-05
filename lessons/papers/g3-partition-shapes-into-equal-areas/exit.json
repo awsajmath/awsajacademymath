@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Partition shapes into equal areas",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Partition_shapes_into_equal_areas-exit-1",
+   "n": 1,
+   "prompt": "A rectangle is split into 3 equal parts. What fraction of the area is each part?",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"A rectangle is split into 3 equal parts. What fraction of the area is each part?\" Point to the picture.",
+   "ccss": "3.G.A.2",
+   "source_lesson": {
+    "title": "Partition shapes into equal areas",
+    "url": "lessons/g3-partition-shapes-into-equal-areas/",
+    "problem": "Exit 1"
+   },
+   "answer": "1 third",
+   "answer_full": "1 third",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 74 114\" width=\"74\" height=\"114\"><line x1=\"8.0\" y1=\"56.0\" x2=\"66.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"12.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"12.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg>",
+   "teacher": {
+    "introduce": "Name each part of the rectangle.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Shape on the sheet; no prompting."
+   }
+  },
+  {
+   "id": "G3_Partition_shapes_into_equal_areas-exit-2",
+   "n": 2,
+   "prompt": "Count the squares in each part. Are the 3 parts equal?",
+   "kind": "text",
+   "answer_line": "equal not equal",
+   "read_aloud": "Say: \"Count the squares in each part. Are the 3 parts equal?\" Point to the picture.",
+   "ccss": "3.G.A.2",
+   "source_lesson": {
+    "title": "Partition shapes into equal areas",
+    "url": "lessons/g3-partition-shapes-into-equal-areas/",
+    "problem": "Exit 2"
+   },
+   "answer": "Equal: 3 squares in each part (each part is 1 third of the area).",
+   "answer_full": "Equal: 3 squares in each part (each part is 1 third of the area).",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 108 108\" width=\"108\" height=\"108\"><rect data-cell=\"0\" x=\"6\" y=\"6\" width=\"32\" height=\"32\" fill=\"#8fc3ea\" stroke=\"none\"/><rect data-cell=\"0\" x=\"38\" y=\"6\" width=\"32\" height=\"32\" fill=\"#8fc3ea\" stroke=\"none\"/><rect data-cell=\"0\" x=\"70\" y=\"6\" width=\"32\" height=\"32\" fill=\"#8fc3ea\" stroke=\"none\"/><rect data-cell=\"0\" x=\"6\" y=\"38\" width=\"32\" height=\"32\" fill=\"#f6b26b\" stroke=\"none\"/><rect data-cell=\"0\" x=\"6\" y=\"70\" width=\"32\" height=\"32\" fill=\"#f6b26b\" stroke=\"none\"/><rect data-cell=\"0\" x=\"38\" y=\"70\" width=\"32\" height=\"32\" fill=\"#f6b26b\" stroke=\"none\"/><rect data-cell=\"0\" x=\"38\" y=\"38\" width=\"32\" height=\"32\" fill=\"#a8d98b\" stroke=\"none\"/><rect data-cell=\"0\" x=\"70\" y=\"38\" width=\"32\" height=\"32\" fill=\"#a8d98b\" stroke=\"none\"/><rect data-cell=\"0\" x=\"70\" y=\"70\" width=\"32\" height=\"32\" fill=\"#a8d98b\" stroke=\"none\"/><line x1=\"38\" y1=\"6\" x2=\"38\" y2=\"38\" stroke=\"#9aa3ad\" stroke-width=\"1.4\"/><line x1=\"70\" y1=\"6\" x2=\"70\" y2=\"38\" stroke=\"#9aa3ad\" stroke-width=\"1.4\"/><line x1=\"6\" y1=\"70\" x2=\"38\" y2=\"70\" stroke=\"#9aa3ad\" stroke-width=\"1.4\"/><line x1=\"38\" y1=\"70\" x2=\"38\" y2=\"102\" stroke=\"#9aa3ad\" stroke-width=\"1.4\"/><line x1=\"70\" y1=\"38\" x2=\"70\" y2=\"70\" stroke=\"#9aa3ad\" stroke-width=\"1.4\"/><line x1=\"70\" y1=\"70\" x2=\"102\" y2=\"70\" stroke=\"#9aa3ad\" stroke-width=\"1.4\"/><line x1=\"6\" y1=\"6\" x2=\"38\" y2=\"6\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"38\" x2=\"38\" y2=\"38\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"6\" x2=\"6\" y2=\"38\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"38\" y1=\"6\" x2=\"70\" y2=\"6\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"38\" y1=\"38\" x2=\"70\" y2=\"38\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"6\" x2=\"102\" y2=\"6\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"38\" x2=\"102\" y2=\"38\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"102\" y1=\"6\" x2=\"102\" y2=\"38\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"38\" x2=\"38\" y2=\"38\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"38\" x2=\"6\" y2=\"70\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"38\" y1=\"38\" x2=\"38\" y2=\"70\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"102\" x2=\"38\" y2=\"102\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"70\" x2=\"6\" y2=\"102\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"38\" y1=\"70\" x2=\"70\" y2=\"70\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"38\" y1=\"102\" x2=\"70\" y2=\"102\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"70\" x2=\"70\" y2=\"102\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"38\" y1=\"38\" x2=\"70\" y2=\"38\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"38\" y1=\"70\" x2=\"70\" y2=\"70\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"38\" y1=\"38\" x2=\"38\" y2=\"70\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"38\" x2=\"102\" y2=\"38\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"102\" y1=\"38\" x2=\"102\" y2=\"70\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"102\" x2=\"102\" y2=\"102\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"70\" x2=\"70\" y2=\"102\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"102\" y1=\"70\" x2=\"102\" y2=\"102\" stroke=\"#222\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">equal</span><span class=\"ch\">not equal</span></p>",
+   "teacher": {
+    "introduce": "Count squares to test the parts.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

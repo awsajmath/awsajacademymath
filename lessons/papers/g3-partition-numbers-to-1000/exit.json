@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Partition numbers to 1,000",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Partition_numbers_to_1000-exit-1",
+   "n": 1,
+   "prompt": "Partition 486.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Partition 486.\" Point to the picture.",
+   "ccss": "2.NBT.A.1, 2.NBT.A.3",
+   "source_lesson": {
+    "title": "Partition numbers to 1,000",
+    "url": "lessons/g3-partition-numbers-to-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "486 = 400 + 80 + 6",
+   "answer_full": "486 = 400 + 80 + 6",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 329.0 130.0\" width=\"329.0\" height=\"130.0\"><svg x=\"0\" y=\"0\" width=\"106.0\" height=\"60.0\" viewBox=\"0 0 106 60\"><text x=\"34.6\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">486</text><text x=\"91.4\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text></svg><svg x=\"0\" y=\"70.0\" width=\"329.0\" height=\"60.0\" viewBox=\"0 0 329 60\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"72\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"102.2\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><rect data-cell=\"0\" x=\"128.4\" y=\"4\" width=\"72\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"226.6\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><rect data-cell=\"0\" x=\"252.8\" y=\"4\" width=\"72\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/></svg></svg>",
+   "work": "<div class=\"vis\"></div>",
+   "teacher": {
+    "introduce": "In this problem we partition 486.",
+    "say": "“Read it yourself. Write the value of each part.”",
+    "ell": "Read the task aloud once; point to “partition”.",
+    "tier2": "Place value chart on the desk; no blocks, no prompting.",
+    "if_stuck": "Reteach the prerequisite: the value of a digit. Build the number with base 10 and point to each group: flats are hundreds, rods are tens."
+   }
+  },
+  {
+   "id": "G3_Partition_numbers_to_1000-exit-2",
+   "n": 2,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Complete.\" Point to the picture.",
+   "ccss": "2.NBT.A.1, 2.NBT.A.3",
+   "source_lesson": {
+    "title": "Partition numbers to 1,000",
+    "url": "lessons/g3-partition-numbers-to-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "50 · 5",
+   "answer_full": "50 · 5",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 307.0 130.0\" width=\"307.0\" height=\"130.0\"><svg x=\"0\" y=\"0\" width=\"307.0\" height=\"60.0\" viewBox=\"0 0 307 60\"><text x=\"34.6\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">250</text><text x=\"91.4\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"148.2\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">200</text><text x=\"205.0\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><rect data-cell=\"0\" x=\"231.2\" y=\"4\" width=\"72\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/></svg><svg x=\"0\" y=\"70.0\" width=\"307.0\" height=\"60.0\" viewBox=\"0 0 307 60\"><text x=\"34.6\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">405</text><text x=\"91.4\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"148.2\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">400</text><text x=\"205.0\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><rect data-cell=\"0\" x=\"231.2\" y=\"4\" width=\"72\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/></svg></svg>",
+   "work": "<div class=\"vis\"></div>",
+   "teacher": {
+    "introduce": "In this problem we partition 250 and 405 into 2 parts.",
+    "say": "“Read it yourself. Look for the 0.”",
+    "ell": "Read both sentences aloud once.",
+    "tier2": "No adult prompting.",
+    "if_stuck": "Reteach the prerequisite: 0 holds a place. Build 507 with base 10: no rods, so a 0 card in the tens."
+   }
+  }
+ ]
+}

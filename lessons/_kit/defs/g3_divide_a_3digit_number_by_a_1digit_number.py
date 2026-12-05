@@ -261,7 +261,7 @@ L["warm4_guides"] = [
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
-L["ido"][-1]["sheet"] = False
+L["ido"][-1]["sheet"] = False   # (picture fixes G3 tried it back on the sheet: it makes a 6th page, so it stays on the slides)
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Grade 3 CCSS: 3-digit ÷ 1-digit is Grade 4 (4.NBT.B.6)."

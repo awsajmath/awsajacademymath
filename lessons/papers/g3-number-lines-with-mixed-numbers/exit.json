@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Number lines with mixed numbers",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Number_lines_with_mixed_numbers-exit-1",
+   "n": 1,
+   "prompt": "A line from 2 to 3 has 6 equal intervals. The arrow is 4 intervals after 2. What number is it?",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"A line from 2 to 3 has 6 equal intervals. The arrow is 4 intervals after 2. What number is it?\" Point to the picture.",
+   "ccss": "3.NF.A.2",
+   "source_lesson": {
+    "title": "Number lines with mixed numbers",
+    "url": "lessons/g3-number-lines-with-mixed-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "2 4/6",
+   "answer_full": "2 4/6",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 548 229\" width=\"548\" height=\"229\"><line x1=\"20\" y1=\"132.4\" x2=\"528.0\" y2=\"132.4\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"114.4\" x2=\"34.0\" y2=\"150.4\" stroke=\"#222\" stroke-width=\"3.4\"/><text x=\"34.0\" y=\"186.4\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"114.0\" y1=\"120.4\" x2=\"114.0\" y2=\"144.4\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"194.0\" y1=\"120.4\" x2=\"194.0\" y2=\"144.4\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"274.0\" y1=\"120.4\" x2=\"274.0\" y2=\"144.4\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"354.0\" y1=\"120.4\" x2=\"354.0\" y2=\"144.4\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"434.0\" y1=\"120.4\" x2=\"434.0\" y2=\"144.4\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"514.0\" y1=\"114.4\" x2=\"514.0\" y2=\"150.4\" stroke=\"#222\" stroke-width=\"3.4\"/><text x=\"514.0\" y=\"186.4\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"318.0\" y=\"4\" width=\"72\" height=\"62.400000000000006\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"354.0\" y1=\"70.4\" x2=\"354.0\" y2=\"102.4\" stroke=\"#E08A1E\" stroke-width=\"3.6\"/><polygon points=\"344.0,100.4 364.0,100.4 354.0,118.4\" fill=\"#E08A1E\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we read an arrow in sixths.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Line on the sheet; no prompting."
+   }
+  },
+  {
+   "id": "G3_Number_lines_with_mixed_numbers-exit-2",
+   "n": 2,
+   "prompt": "Is 3 1/3 to the left or right of the midpoint between 3 and 4? Circle one.",
+   "kind": "text",
+   "answer_line": "left right",
+   "read_aloud": "Say: \"Is 3 1/3 to the left or right of the midpoint between 3 and 4? Circle one.\"",
+   "ccss": "3.NF.A.2",
+   "source_lesson": {
+    "title": "Number lines with mixed numbers",
+    "url": "lessons/g3-number-lines-with-mixed-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "Left",
+   "answer_full": "Left",
+   "work": "<p class=\"choices\"><span class=\"ch\">left</span><span class=\"ch\">right</span></p>",
+   "teacher": {
+    "introduce": "In this problem we place 3 and 1 third.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

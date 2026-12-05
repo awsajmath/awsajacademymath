@@ -333,3 +333,14 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - A working timer is on (Tim, 5 Dec): Start counts down each round from the chosen minutes, shows clearly when time is up, then moves to the next round of the rotation table.
 - Layout picked (Tim, 5 Dec): mockup A, the three station cards side by side with the rotation table under them. Apply the decisions above (45 minutes, working timer, simple 3-step independent flow, warm-up front and fluency back).
 - The station timer must also be in the lesson player itself (slides, sheets, papers), because the teacher teaches from there during the rotation (Tim, 5 Dec). Same timer as the Stations page: chosen minutes, counts down, clear time-up, shows which group rotates where; small, never covering content, and it keeps running when the teacher changes slide, page or view.
+
+## Slides fit, pictures big, steps use the picture (Tim, 5 Dec: "I had said this before")
+Tim's screenshots: a multiplication warm-up "8 x 7 =" with the 8 past the card's left edge; G5 equivalent fractions warm-up 2 "Write the coordinates of point A" with a small plane under the text (topic label under the Steps button); its Steps showing plain boxes (0, 3, 2, = (3, 2)) instead of moving on the plane.
+These break rules ALREADY decided; they were not applied everywhere:
+- Nothing cut off at 1366 x 768 (4 Dec, "Answer boxes" section above) and scale-to-fit (4 Dec).
+- "Small grids, graphs and charts on cards" (4 Dec): question on the left, grid the full card height on the right, for EVERY grid, graph and chart on warm-ups, homework, slides and papers. The grids job only did the lesson slides of 11 coordinate lessons; warm-ups and items in other lessons were missed.
+- "Step by step" (4 Dec): every step has a visual, no text-only steps, for all problems.
+New (5 Dec):
+- **Audit, not one-offs:** check every card in every grade (PK4 to G5) against these rules, with a measured list, so they stop coming back.
+- **Coordinates in Steps:** start at 0 on the plane, hop across (labeled, blue), hop up (labeled, red), the point lights up, then write the pair.
+- **PK4, K, G1, G2: Concrete/visual access directions always on** in the teaching script (guide panel and teacher wording) with each problem, not behind a toggle. The teacher can still close them. (Like "No writing access" always on view for PK4 to G2, 4 Dec.)

@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Perimeter of rectilinear shapes",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Perimeter_of_rectilinear_shapes-exit-1",
+   "n": 1,
+   "prompt": "Find the perimeter.",
+   "kind": "number",
+   "answer_line": "The perimeter is ___ cm.",
+   "read_aloud": "Say: \"Find the perimeter.\" Point to the picture.",
+   "ccss": "3.MD.D.8",
+   "source_lesson": {
+    "title": "Perimeter of rectilinear shapes",
+    "url": "lessons/g3-perimeter-of-rectilinear-shapes/",
+    "problem": "Exit 1"
+   },
+   "answer": "24 cm (6 sides)",
+   "answer_full": "24 cm (6 sides)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 528 307\" width=\"528\" height=\"307\"><polygon points=\"144.9,68.7 382.9,68.7 382.9,170.7 280.9,170.7 280.9,238.7 144.9,238.7\" fill=\"#fdf0c8\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M144.9,80.6 L156.8,80.6 L156.8,68.7\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M371.0,68.7 L371.0,80.6 L382.9,80.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M382.9,158.8 L371.0,158.8 L371.0,170.7\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M280.9,226.8 L269.0,226.8 L269.0,238.7\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M156.8,238.7 L156.8,226.8 L144.9,226.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"263.9\" y=\"52.3\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7 cm</text><text x=\"331.9\" y=\"217.3\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3 cm</text><text x=\"212.9\" y=\"285.3\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text><text x=\"463.2\" y=\"134.8\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3 cm</text><text x=\"445.2\" y=\"219.8\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2 cm</text><text x=\"64.7\" y=\"168.8\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5 cm</text></svg>",
+   "work": "<p class=\"frame\">The perimeter is <span class=\"box\"></span> cm.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find a perimeter.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Perimeter_of_rectilinear_shapes-exit-2",
+   "n": 2,
+   "prompt": "Look at the shape in problem 1. Tiny adds 5 of its sides. Tiny says: “That is the perimeter.” Circle True or False.",
+   "kind": "text",
+   "answer_line": "True False",
+   "read_aloud": "Say: \"Look at the shape in problem 1. Tiny adds 5 of its sides. Tiny says: “That is the perimeter.” Circle True or False.\"",
+   "ccss": "3.MD.D.8",
+   "source_lesson": {
+    "title": "Perimeter of rectilinear shapes",
+    "url": "lessons/g3-perimeter-of-rectilinear-shapes/",
+    "problem": "Exit 2"
+   },
+   "answer": "False. The shape has 6 sides: add all 6.",
+   "answer_full": "False. The shape has 6 sides: add all 6.",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check Tiny.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -777,6 +777,7 @@
     });
     return h("div", { id: "maParts", ref: ref, role: "dialog", "aria-modal": "true", "aria-label": "Parts: " + L.title, className: "hm-parts" },
       h("div", { className: "hm-ph" }, Ic("sheet", 22), h("span", { className: "hm-pt" }, h("b", null, "Parts"), h("small", null, L.title)),
+        window.AwsajStations ? h("button", { type: "button", className: "hm-btn", "data-act": "stations", onClick: function () { props.onClose(); AwsajStations.open(L); } }, Ic("group", 20), "Stations") : null,
         h("button", { type: "button", onClick: props.onClose, "aria-label": "Close", "data-close": 1, className: "hm-x" }, Ic("x"))),
       h("ul", { className: "hm-plist" }, rows.map(function (r) {
         return h("li", { key: r.k, "data-part-row": r.k },
@@ -789,11 +790,11 @@
       })),
       pj == null ? h("p", { className: "hm-sub2", style: { padding: "0 20px" } }, "Checking the papers…") : null);
   }
-  var partsHost = null, partsRoot = null;
+  var partsHost = null, partsRoot = null, partsL = null;      // partsL: the lesson whose Parts are open (home/fulllink.js)
   function openParts(L) {
     if (!partsHost) { partsHost = document.createElement("div"); partsHost.id = "maPartsHost"; document.body.appendChild(partsHost); partsRoot = ReactDOM.createRoot(partsHost); }
-    var back = document.activeElement;
-    var close = function () { partsRoot.render(null); try { if (back && back.focus) back.focus(); } catch (e) { } };
+    var back = document.activeElement; partsL = L;
+    var close = function () { partsL = null; partsRoot.render(null); try { if (back && back.focus) back.focus(); } catch (e) { } };
     partsRoot.render(h(React.Fragment, null, h("div", { className: "hm-scrim", onClick: close }), h(PartsDialog, { key: L.path + "|" + Date.now(), L: L, onClose: close })));
   }
   // Teach + Parts for one lesson; big on the Today card, normal in lists (class ll-b, the lesson rows' buttons)
@@ -802,8 +803,9 @@
     if (!L.path) return h("span", { className: big ? "hm-none" : "ll-none" }, "Not built yet");
     return h(React.Fragment, null,
       h("a", { className: big ? "hm-teach" : "ll-b pri", href: L.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": L.path, "data-act": "teach", onClick: props.onTeach ? function () { props.onTeach(L); } : undefined, title: "Teach: the lesson slides, with pens, tools and teacher notes" }, Ic("play", big ? 26 : 18), "Teach"),
-      h("button", { type: "button", className: big ? "hm-btn hm-partsbig" : "ll-b", "data-parts": L.path, "aria-haspopup": "dialog", title: "Parts: warm-up, lesson, exit ticket, homework, practice, assessment", onClick: function () { openParts(L); } }, Ic("sheet", big ? 22 : 18), "Parts"));
+      h("button", { type: "button", className: big ? "hm-btn hm-partsbig" : "ll-b", "data-parts": L.path, "aria-haspopup": "dialog", title: "Parts: warm-up, lesson, exit ticket, homework, practice, assessment", onClick: function () { openParts(L); } }, Ic("sheet", big ? 22 : 18), "Parts"),
+      big && window.AwsajStations ? h("button", { type: "button", className: "hm-btn hm-stations", "data-act": "stations", "aria-haspopup": "dialog", title: "Stations: lesson, small group instruction, independent practice, with the rotation and a timer", onClick: function () { AwsajStations.open(L); } }, Ic("group", 22), "Stations") : null);
   }
 
-  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, TeachParts: TeachParts, gradeSeq: gradeSeq, ivSeq: ivSeq, place: place, taughtAt: taughtAt, groupPlan: groupPlan, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
+  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, partsLesson: function () { return partsL; }, TeachParts: TeachParts, gradeSeq: gradeSeq, ivSeq: ivSeq, place: place, taughtAt: taughtAt, groupPlan: groupPlan, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
 })();

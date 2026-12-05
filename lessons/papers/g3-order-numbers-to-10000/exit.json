@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Order numbers to 10,000",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Order_numbers_to_10000-exit-1",
+   "n": 1,
+   "prompt": "Order the numbers from smallest to greatest.",
+   "kind": "text",
+   "answer_line": "___ < ___ < ___",
+   "read_aloud": "Say: \"Order the numbers from smallest to greatest.\" Point to the picture.",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Order numbers to 10,000",
+    "url": "lessons/g3-order-numbers-to-10000/",
+    "problem": "Exit 1"
+   },
+   "answer": "4,750 < 5,074 < 5,407",
+   "answer_full": "4,750 < 5,074 < 5,407",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 72\" width=\"400\" height=\"72\"><rect x=\"4\" y=\"4\" width=\"120\" height=\"64\" rx=\"8\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"64.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5,407</text><rect x=\"140\" y=\"4\" width=\"120\" height=\"64\" rx=\"8\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"200.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4,750</text><rect x=\"276\" y=\"4\" width=\"120\" height=\"64\" rx=\"8\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"336.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5,074</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> &lt; <span class=\"box\"></span> &lt; <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order 3 numbers from smallest to greatest.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "Place value chart allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G3_Order_numbers_to_10000-exit-2",
+   "n": 2,
+   "prompt": "Circle the greatest number. Explain how you know.",
+   "kind": "text",
+   "answer_line": "9,099 9,909 9,990",
+   "read_aloud": "Say: \"Circle the greatest number. Explain how you know.\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Order numbers to 10,000",
+    "url": "lessons/g3-order-numbers-to-10000/",
+    "problem": "Exit 2"
+   },
+   "answer": "9,990: the thousands are the same; 9 hundreds, then 9 tens is the most",
+   "answer_full": "9,990: the thousands are the same; 9 hundreds, then 9 tens is the most",
+   "work": "<p class=\"choices\"><span class=\"ch\">9,099</span><span class=\"ch\">9,909</span><span class=\"ch\">9,990</span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we circle the greatest number and explain.",
+    "ell": "Frame: “___ is the greatest because ___.”",
+    "tier2": "Accept the frame and one short reason."
+   }
+  }
+ ]
+}

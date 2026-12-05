@@ -84,7 +84,7 @@ L = dict(
         dict(stars=2, prompt="Shade the hundred square to show 0.35.", svg=hgrid(0, cell=20, write=True), a="3 full columns and 5 more squares (35 squares)"),
         dict(stars=2, prompt="Rosie says, “3 hundreds is the same as 0.03.” Is Rosie correct?", work=yes_no() + frame(f'3 hundreds = {BOX}'),
              a="No. 3 hundreds = 300. 3 hundredths is 0.03."),
-        dict(stars=2, prompt="Complete.", svg=g(40, False), work=frame(f'0.4 = {BOX} hundredths'), a="40 hundredths (0.40)"),
+        dict(stars=2, prompt="Complete.", svg=g(40, False), work=frame(f'0.4 = {BOX} hundredths'), a="40", notes="0.4 = 4 tenths = 40 hundredths (0.40)"),
         dict(stars=3, prompt="Dora says 0.6 is shaded. Jack says 60 hundredths. Who is correct?", svg=g(60, False),
              work=choices(["Dora", "Jack", "Both"]), a="Both. 6 tenths = 60 hundredths = 0.6."),
         dict(stars=3, prompt="Shade 0.12 in two different ways.", svg=row(hgrid(0, cell=18, write=True), hgrid(0, cell=18, write=True), gap=30),
@@ -390,3 +390,7 @@ set_support_tools(L, {
         ({"k": "decimalgrid", "shaded": 36}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.36"}),
     ],
 })
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

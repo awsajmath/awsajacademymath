@@ -262,3 +262,7 @@ done(L, warm=[
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Grade 3 CCSS: Translation on a coordinate grid is Grade 5 (5.G.A.1) and transformations Grade 8 (8.G.A.1)."
+
+# Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
+from defs._pic_size import enlarge as _enlarge  # noqa: E402
+_enlarge(L, [('prereq', 0), ('prereq', 2), ('wedo', 3), ('youdo', 2), ('youdo', 3), ('youdo', 5), ('youdo', 6)], 46, 150)

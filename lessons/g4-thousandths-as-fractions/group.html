@@ -58,6 +58,8 @@ body:not(.long) .l{display:none} body.long .s{display:none}
 <section class="l"><h2>Exit ticket</h2><ol class="q"><li><span class="n">1</span><div><p>Partition 243/1000.</p><p class=a>Answer: <b>2/10 + 4/100 + 3/1000</b></p></div></li><li><span class="n">2</span><div><p>Which is greater: 1/100 or 7/1000? Circle. Then complete.</p><p class=a>Answer: <b>1/100, because 1/100 = 10/1000 and 10/1000 &gt; 7/1000</b></p></div></li></ol><p><b>Watch for:</b> Students who think 9 thousandths &gt; 1 hundredth. Response: “Change 1 hundredth to thousandths: 10 thousandths.”</p></section>
 </div>
 </main>
+<script src="../player/fullscreen-link.js"></script>
+<script>/* the full-screen link (Tim, 5 Dec): the new tab keeps Short or Long */ if (window.AwsajFullLink) AwsajFullLink.keepKeys(['awsajGroup:len']);</script>
 <script>/* Short | Long (Tim, 29 Nov): Short = one page for a rotation; Long = the whole group lesson. Remembered on this device. */
 (function(){var k='awsajGroup:len';function set(v){document.body.classList.toggle('long',v==='long');document.querySelectorAll('[data-len]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.len===v));});try{localStorage.setItem(k,v);}catch(e){}}
 var v='short';try{v=localStorage.getItem(k)||'short';}catch(e){}set(v);document.querySelectorAll('[data-len]').forEach(function(b){b.onclick=function(){set(b.dataset.len);};});})();</script>

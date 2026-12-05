@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Years, months, weeks and days",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Years_months_weeks_and_days-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "6 weeks = ___ days\n60 months = ___ years",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "3.MD.A.1",
+   "source_lesson": {
+    "title": "Years, months, weeks and days",
+    "url": "lessons/g3-years-months-weeks-and-days/",
+    "problem": "Exit 1"
+   },
+   "answer": "42; 5",
+   "answer_full": "42; 5",
+   "work": "<p class=\"frame\">6 weeks = <span class=\"box\"></span> days</p><p class=\"frame\">60 months = <span class=\"box\"></span> years</p>",
+   "teacher": {
+    "introduce": "In this problem we convert both ways.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Years_months_weeks_and_days-exit-2",
+   "n": 2,
+   "prompt": "2016 was a leap year. Is 2040 a leap year? Circle Yes or No.",
+   "kind": "text",
+   "answer_line": "Yes No\nGap: ___ years",
+   "read_aloud": "Say: \"2016 was a leap year. Is 2040 a leap year? Circle Yes or No.\"",
+   "ccss": "3.MD.A.1",
+   "source_lesson": {
+    "title": "Years, months, weeks and days",
+    "url": "lessons/g3-years-months-weeks-and-days/",
+    "problem": "Exit 2"
+   },
+   "answer": "Yes. 2040 − 2016 = 24 and 24 ÷ 4 = 6.",
+   "answer_full": "Yes. 2040 − 2016 = 24 and 24 ÷ 4 = 6.",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">Gap: <span class=\"box\"></span> years</p>",
+   "teacher": {
+    "introduce": "In this problem we test a leap year.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -90,7 +90,7 @@ L = dict(
              a="5; 5 × 3 = 15", notes="5 × 1 = 5. Then 5 × 3 = 15. So 5 × 1 × 3 = 5 × 3."),
     ],
     wedo=[
-        dict(prompt="Write a multiplication for the strawberries.", svg=plates(6, 1, per=3), work=fr("{B} × {B} = {B}"), a="6 × 1 = 6"),
+        dict(prompt="Write a multiplication for the strawberries.", svg=plates(6, 1, per=4), work=fr("{B} × {B} = {B}"), a="6 × 1 = 6"),
         dict(prompt="There are 8 vases. There are 0 flowers in each vase. Write a multiplication.", svg=vases(8, w=46, h=62, gap=14),
              work=fr("{B} × {B} = {B}"), a="8 × 0 = 0"),
         dict(prompt="Tiny says 9 × 0 = 9. Circle True or False. Explain.", work=TF + fr("9 × 0 = {B}"),

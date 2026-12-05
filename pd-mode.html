@@ -15,6 +15,7 @@
   .seg button[aria-pressed="true"] { background: var(--on); color: var(--on-ink); }
   .seg svg, .x svg { width: 20px; height: 20px; }
   #pdbar .x2 { margin-left: 0 !important; }
+  #pdbar .xi { min-width: 44px; padding: 0 12px; justify-content: center; }
   #pdbar .x { margin-left: auto; background: var(--soft); font-weight: 600; font-size: 15px; }
   #pdbar small { color: #bbb; font-size: 13px; white-space: nowrap; }
   #frames { position: absolute; top: 52px; left: 0; right: 0; bottom: 0; }
@@ -34,7 +35,8 @@
     <button type="button" id="bDeck" aria-pressed="true" title="Show the PD slides (Alt+S switches)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg>Slides</button>
   </div>
   <small>Each keeps its place · Alt+S switches</small>
-  <button type="button" class="x" id="bFs" title="Full screen (F11 also works)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg><span>Full screen</span></button>
+  <button type="button" class="x xi" id="bFull" data-fulllink title="Open full screen in a new tab" aria-label="Open full screen in a new tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></button>
+  <button type="button" class="x x2" id="bFs" title="Full screen (F11 also works)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg><span>Full screen</span></button>
   <button type="button" class="x x2" id="bExit" title="Leave PD mode: the site page you are on, on its own"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Exit</button>
 </div>
 <div id="frames">
@@ -42,6 +44,7 @@
   <iframe id="fDeck" title="PD presentation" allow="fullscreen" allowfullscreen></iframe>
   <iframe id="fTest" title="Sample test" hidden></iframe>
 </div>
+<script src="lessons/player/fullscreen-link.js"></script>
 <script>
 (function () {
   var DECK = 'https://docs.google.com/presentation/d/1KNrQHrpsrtYsvOHvAJVmHT2bA39vOnT1h4XAU8kZozg/embed?start=false&loop=false&delayms=60000';
@@ -55,7 +58,7 @@
   // Its own frame, so the site and the slides keep their place. It opens for anyone signed in to the school's Google account.
   var TEST = 'https://docs.google.com/forms/d/1W-kb4aY2_W-m82PJtme9i6wHqMEPW2oauokEsJ3cQz8/viewform?embedded=true';
   fSite.src = start; fDeck.src = DECK;
-  var view = q.get('show') === 'site' ? 'site' : 'deck';
+  var view = q.get('show') === 'site' || q.get('show') === 'test' ? q.get('show') : 'deck';
   function show(v) {
     view = v;
     if (v === 'test' && !fTest.src) fTest.src = TEST;
@@ -78,6 +81,13 @@
   };
   function key(e) { if (e.altKey && (e.key === 's' || e.key === 'S')) { e.preventDefault(); window.AwsajPD.toggle(); } }
   document.addEventListener('keydown', key);
+  // the full-screen link (lessons/player/fullscreen-link.js; the bar's icon): PD mode again in a new tab, on the same view, with
+  // the site frame on the same page and view (its own link state; the deck restarts at its first slide, Google Slides keeps no place)
+  if (window.AwsajFullLink) AwsajFullLink.addState(function () {
+    var u = 'index.html';
+    try { var w = fSite.contentWindow, s = w.AwsajFullLink ? w.AwsajFullLink.url() : w.location.href, x = new URL(s); x.searchParams.delete('fs'); u = x.pathname + x.search + x.hash; } catch (e) { }
+    return { query: { u: u, show: view }, hash: '' };
+  });
   // inside the site frame: Alt+S switches too, and a link that would open a new tab opens in the frame (so PD mode keeps it)
   fSite.addEventListener('load', function () {
     var d; try { d = fSite.contentDocument; } catch (e) { return; }

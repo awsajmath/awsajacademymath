@@ -69,8 +69,9 @@ L = dict(
              a="True, False (45 ÷ 100 = 0.45), True"),
         dict(stars=3, prompt="Circle all that equal 0.4.", work=choices(["40 ÷ 100", "4 ÷ 100", "4 ÷ 10", "0.40"]),
              a="40 ÷ 100, 4 ÷ 10 and 0.40"),
-        dict(stars=3, work=True, prompt="Noor has 23 dh. Ali has 35 dh. 1. Find the total in dirhams. 2. Divide by 100 to write it in riyals.",
-             a="23 + 35 = 58 dh. 58 ÷ 100 = 0.58, so QR 0.58"),
+        dict(stars=3, wide=True, prompt="Noor has 23 dh. Ali has 35 dh. 1. Find the total in dirhams. 2. Divide by 100 to write it in riyals (100 dh = QR 1).",
+             work=fr(f'23 + 35 = {BOX} dh') + fr(f'{BOX} ÷ 100 = QR {BOX}'),
+             a="58 dh; 58 ÷ 100 = QR 0.58"),
     ],
     exit=[
         dict(wide=True, prompt="Complete.", work=fr(f'45 ÷ 100 = {BOX}'), a="0.45"),

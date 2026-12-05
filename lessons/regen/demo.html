@@ -130,6 +130,7 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 </header>
 <main id="main"></main>
 <script src="pictures/objects.js"></script>
+<script src="../player/fullscreen-link.js"></script>
 <script src="regen.js"></script>
 <!-- CPV problem families (each file registers its types; a missing file is skipped) -->
 <script src="banks/banks.js" onerror="this.remove()"></script>
@@ -182,6 +183,8 @@ Object.keys(Regen.TYPES).forEach((t) => { if (Regen.TYPES[t].demo && !DEMO.some(
 const LEVEL_NAME = { original: 'Original', same: 'Same', easier: 'Easier', harder: 'Harder' };
 const q = new URLSearchParams(location.search);
 const st = { type: q.get('type') || 'moreless', opt: +(q.get('opt') || 0), code: q.get('code') || 'v7', view: q.get('view') || 'types', key: q.get('key') === '1', step: +(q.get('step') || 1) };
+// the full-screen link (../player/fullscreen-link.js): the new tab opens on the same type, example, version code, view and step
+if (window.AwsajFullLink) AwsajFullLink.addState(() => ({ query: { type: st.type || null, opt: st.opt, code: st.code, view: st.view, key: st.key ? 1 : null, step: st.step }, hash: '' }));
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 

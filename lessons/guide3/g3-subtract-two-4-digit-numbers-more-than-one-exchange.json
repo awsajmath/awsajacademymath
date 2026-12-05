@@ -13,10 +13,14 @@
   {"n": 11, "say": "Let's check each column for each subtraction.", "ask": "Which subtraction needs 2 exchanges?", "look_for": {"right": "b) 435 − 136 (ones and tens)", "mistake": "Picks c): sees the big number, not the columns."}},
   {"n": 12, "say": "Tiny says 413 − 234 = 221.", "ask": "Is Tiny right?", "look_for": {"right": "No: Tiny took the smaller digit from the bigger; 413 − 234 = 179.", "mistake": "Says yes: does not check with addition."}},
   {"n": 13, "say": "Let's find the missing hundreds digit.", "ask": "What is 415 + 417?", "look_for": {"right": "8 (832 − 417 = 415)", "mistake": "Writes 0: takes 4 from 4."}},
-  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "What is 725 − 436?", "look_for": {"right": "1: 289 · 2: 314 · 3: 476 · 4: 239 · 5: 384 ml", "mistake": "Writes 361 for 502 − 263: takes 2 from 3."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How did you find the juice left?", "look_for": {"right": "1: 289 · 2: 314 · 3: 476 · 4: 239 · 5: 384 ml", "mistake": "Writes 642 ml for 5: takes away only 1 glass."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 634 − 275?", "look_for": {"right": "1: 359 · 2: 574", "mistake": "Writes 626 for 702 − 128: takes 2 from 8."}},
-  {"n": 17, "say": "Start with the ones: 0 is not enough to take 6.", "ask": "What is 910 − 456?", "look_for": {"right": "454", "mistake": "Writes 546: takes the smaller digit from the bigger."}},
-  {"n": 18, "say": "Work out 803 − 447, then circle it.", "ask": "Which answer is right?", "look_for": {"right": "b) 356", "mistake": "Picks a) 444: takes the smaller digit from the bigger."}},
-  {"n": 19, "say": "Check each subtraction with addition.", "ask": "What is 401 − 276?", "look_for": {"right": "True, False (125), True", "mistake": "Circles True for 401 − 276 = 135: forgets the 10 tens became 9."}}
+  {"n": 14, "say": "In this problem we subtract 725 − 436.", "ask": "Ask in every column: are there enough?", "look_for": {"right": "289", "mistake": "Writes 1 in the ones (6 − 5)."}},
+  {"n": 15, "say": "In this problem we subtract 712 − 398.", "ask": "What is 712 − 398?", "look_for": {"right": "314", "mistake": "Lining up 398 on the left."}},
+  {"n": 16, "say": "In this problem we subtract 654 − 178 with counters.", "ask": "What is 654 − 178?", "look_for": {"right": "476", "mistake": "Writes 486 (forgets the tens is 4)."}},
+  {"n": 17, "say": "In this problem we subtract 502 − 263 on the grid.", "ask": "What is 502 − 263?", "look_for": {"right": "239", "mistake": "Writes 361 (smaller from bigger)."}},
+  {"n": 18, "say": "In this problem we find the juice left in the jug.", "ask": "How much juice is left in the jug?", "look_for": {"right": "384 ml (258 + 258 = 516; 900 − 516 = 384)", "mistake": "Doing only 900 − 258."}},
+  {"n": 19, "say": "Let's check your answers.", "ask": "How did you find the juice left?", "look_for": {"right": "1: 289 · 2: 314 · 3: 476 · 4: 239 · 5: 384 ml", "mistake": "Writes 642 ml for 5: takes away only 1 glass."}},
+  {"n": 20, "say": "Do the exit ticket on your own.", "ask": "What is 634 − 275?", "look_for": {"right": "1: 359 · 2: 574", "mistake": "Writes 626 for 702 − 128: takes 2 from 8."}},
+  {"n": 21, "say": "Start with the ones: 0 is not enough to take 6.", "ask": "What is 910 − 456?", "look_for": {"right": "454", "mistake": "Writes 546: takes the smaller digit from the bigger."}},
+  {"n": 22, "say": "Work out 803 − 447, then circle it.", "ask": "Which answer is right?", "look_for": {"right": "b) 356", "mistake": "Picks a) 444: takes the smaller digit from the bigger."}},
+  {"n": 23, "say": "Check each subtraction with addition.", "ask": "What is 401 − 276?", "look_for": {"right": "True, False (125), True", "mistake": "Circles True for 401 − 276 = 135: forgets the 10 tens became 9."}}
  ]}

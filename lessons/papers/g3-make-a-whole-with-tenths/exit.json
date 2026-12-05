@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Make a whole with tenths",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Make_a_whole_with_tenths-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "0.1 + ___ = 1   ___ / 10 + ___ / 10 = 1",
+   "read_aloud": "Say: \"Complete.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 4.NF.C.6",
+   "source_lesson": {
+    "title": "Make a whole with tenths",
+    "url": "lessons/g3-make-a-whole-with-tenths/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.9 · 1/10 + 9/10 = 1",
+   "answer_full": "0.9 · 1/10 + 9/10 = 1",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 158 158\" width=\"158\" height=\"158\"><rect x=\"4.0\" y=\"4\" width=\"15.0\" height=\"150\" fill=\"#f6c445\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"19.0\" y=\"4\" width=\"15.0\" height=\"150\" fill=\"white\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"34.0\" y=\"4\" width=\"15.0\" height=\"150\" fill=\"white\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"49.0\" y=\"4\" width=\"15.0\" height=\"150\" fill=\"white\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"64.0\" y=\"4\" width=\"15.0\" height=\"150\" fill=\"white\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"79.0\" y=\"4\" width=\"15.0\" height=\"150\" fill=\"white\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"94.0\" y=\"4\" width=\"15.0\" height=\"150\" fill=\"white\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"109.0\" y=\"4\" width=\"15.0\" height=\"150\" fill=\"white\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"124.0\" y=\"4\" width=\"15.0\" height=\"150\" fill=\"white\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"139.0\" y=\"4\" width=\"15.0\" height=\"150\" fill=\"white\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"4\" y=\"4\" width=\"150\" height=\"150\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/></svg>",
+   "work": "<p class=\"frame\">0.1 + <span class=\"box\"></span> = 1 &nbsp; <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box sm\"></span></span><span style=\"display:none\">/</span><span class=\"fd\">10</span></span> + <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box sm\"></span></span><span style=\"display:none\">/</span><span class=\"fd\">10</span></span> = 1</p>",
+   "teacher": {
+    "introduce": "In this problem we write a bond to 1 two ways.",
+    "ell": "Read the prompt aloud. Frame: “1 tenth and ___ tenths make 1 whole.”",
+    "tier2": "Allow counting the columns."
+   }
+  },
+  {
+   "id": "G3_Make_a_whole_with_tenths-exit-2",
+   "n": 2,
+   "prompt": "Tiny says, “0.9 + 0.1 = 0.10.” Is Tiny correct?",
+   "kind": "text",
+   "answer_line": "Yes No\n0.9 + 0.1 = ___",
+   "read_aloud": "Say: \"Tiny says, “0.9 + 0.1 = 0.10.” Is Tiny correct?\"",
+   "ccss": "3.NF.A.1, 4.NF.C.6",
+   "source_lesson": {
+    "title": "Make a whole with tenths",
+    "url": "lessons/g3-make-a-whole-with-tenths/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. 10 tenths = 1 whole. 0.9 + 0.1 = 1.",
+   "answer_full": "No. 10 tenths = 1 whole. 0.9 + 0.1 = 1.",
+   "work": "<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p><p class=\"frame\">0.9 + 0.1 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we check Tiny. Tiny says 0.9 + 0.1 = 0.10.",
+    "ell": "Frame: “Tiny is not correct because ___.”",
+    "tier2": "Allow a ten frame."
+   }
+  }
+ ]
+}

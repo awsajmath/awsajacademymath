@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Roman numerals",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Roman_numerals-exit-1",
+   "n": 1,
+   "prompt": "Write 64 and 99 in Roman numerals.",
+   "kind": "text",
+   "answer_line": "64 = ___\n99 = ___",
+   "read_aloud": "Say: \"Write 64 and 99 in Roman numerals.\"",
+   "ccss": "Enrichment (UK curriculum, no CCSS)",
+   "source_lesson": {
+    "title": "Roman numerals",
+    "url": "lessons/g3-roman-numerals/",
+    "problem": "Exit 1"
+   },
+   "answer": "LXIV · XCIX",
+   "answer_full": "LXIV · XCIX",
+   "work": "<p class=\"frame\">64 = <span class=\"box\"></span></p><p class=\"frame\">99 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write 64 and 99 in Roman numerals.",
+    "ell": "Read the numbers aloud.",
+    "tier2": "Allow the key card."
+   }
+  },
+  {
+   "id": "G3_Roman_numerals-exit-2",
+   "n": 2,
+   "prompt": "What number is XCVII? How do you know?",
+   "kind": "text",
+   "answer_line": "XC = ___   VII = ___\nXCVII = ___",
+   "read_aloud": "Say: \"What number is XCVII? How do you know?\"",
+   "ccss": "Enrichment (UK curriculum, no CCSS)",
+   "source_lesson": {
+    "title": "Roman numerals",
+    "url": "lessons/g3-roman-numerals/",
+    "problem": "Exit 2"
+   },
+   "answer": "XC = 90 · VII = 7 · XCVII = 97",
+   "answer_full": "XC = 90 · VII = 7 · XCVII = 97",
+   "work": "<p class=\"frame\">XC = <span class=\"box\"></span> &nbsp; VII = <span class=\"box\"></span></p><p class=\"frame\">XCVII = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we read XCVII.",
+    "ell": "Frame: “XC is ___ because the X is before the C.”",
+    "tier2": "Allow the key card and letter cards."
+   }
+  }
+ ]
+}

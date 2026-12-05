@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply a 3-digit number by a 1-digit number",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Multiply_a_3_digit_number_by_a_1_digit_number-exit-1",
+   "n": 1,
+   "prompt": "",
+   "kind": "text",
+   "answer_line": "214 × 4 =",
+   "read_aloud": "Say: \"\"",
+   "ccss": "4.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply a 3-digit number by a 1-digit number",
+    "url": "lessons/g3-multiply-a-3-digit-number-by-a-1-digit-number/",
+    "problem": "Exit 1"
+   },
+   "answer": "856",
+   "answer_full": "856",
+   "work": "<p class=\"big\">214 × 4 =</p>",
+   "teacher": {
+    "introduce": "In this problem we work out 214 × 4.",
+    "ell": "Read it aloud once.",
+    "tier2": "Allow counters."
+   }
+  },
+  {
+   "id": "G3_Multiply_a_3_digit_number_by_a_1_digit_number-exit-2",
+   "n": 2,
+   "prompt": "Estimate 198 × 3. Then work it out.",
+   "kind": "text",
+   "answer_line": "Estimate: 200 × 3 = ___\n198 × 3 = ___",
+   "read_aloud": "Say: \"Estimate 198 × 3. Then work it out.\"",
+   "ccss": "4.NBT.B.5",
+   "source_lesson": {
+    "title": "Multiply a 3-digit number by a 1-digit number",
+    "url": "lessons/g3-multiply-a-3-digit-number-by-a-1-digit-number/",
+    "problem": "Exit 2"
+   },
+   "answer": "Estimate 600. 198 × 3 = 594.",
+   "answer_full": "Estimate 600. 198 × 3 = 594.",
+   "work": "<p class=\"frame\">Estimate: 200 × 3 = <span class=\"box\"></span></p><p class=\"frame\">198 × 3 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we estimate 198 × 3, then work it out.",
+    "ell": "Point to “estimate”.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

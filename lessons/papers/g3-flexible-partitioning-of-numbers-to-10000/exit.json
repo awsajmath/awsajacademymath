@@ -56,7 +56,7 @@
    },
    "answer": "False. 10 tens = 100, so 50 tens = 500, not 5,000.",
    "answer_full": "False. 10 tens = 100, so 50 tens = 500, not 5,000.",
-   "work": "<p class=\"frame\">50 tens = 5,000&nbsp;&nbsp; <span class=\"pick\">True</span> <span class=\"pick\">False</span></p><div class=\"wline\"></div>",
+   "work": "<p class=\"frame\">50 tens = 5,000&nbsp;&nbsp; <span style=\"white-space:nowrap\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></span></p><div class=\"wline\"></div>",
    "teacher": {
     "introduce": "In this problem we explain an equation.",
     "ell": "Read the question aloud.",

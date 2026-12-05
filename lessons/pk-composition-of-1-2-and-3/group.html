@@ -58,6 +58,8 @@ body:not(.long) .l{display:none} body.long .s{display:none}
 <section class="l"><h2>Exit ticket</h2><ol class="q"><li><span class="n">1</span><div><p>Draw 3 dots in the 2 hoops.</p><div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 566.0 148.0"><g transform="translate(0.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)"><ellipse cx="129.0" cy="74.0" rx="121.0" ry="66.0" fill="white" stroke="#e8a317" stroke-width="10"/></g><g transform="translate(308.00,0.00) scale(1.0000,1.0000) translate(-0.0,-0.0)"><ellipse cx="129.0" cy="74.0" rx="121.0" ry="66.0" fill="white" stroke="#e8a317" stroke-width="10"/></g></svg></div><p class=a>Answer: <b>any split, e.g. 1 dot and 2 dots: “3 is made up of 1 and 2.”</b></p></div></li></ol></section>
 </div>
 </main>
+<script src="../player/fullscreen-link.js"></script>
+<script>/* the full-screen link (Tim, 5 Dec): the new tab keeps Short or Long */ if (window.AwsajFullLink) AwsajFullLink.keepKeys(['awsajGroup:len']);</script>
 <script>/* Short | Long (Tim, 29 Nov): Short = one page for a rotation; Long = the whole group lesson. Remembered on this device. */
 (function(){var k='awsajGroup:len';function set(v){document.body.classList.toggle('long',v==='long');document.querySelectorAll('[data-len]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.len===v));});try{localStorage.setItem(k,v);}catch(e){}}
 var v='short';try{v=localStorage.getItem(k)||'short';}catch(e){}set(v);document.querySelectorAll('[data-len]').forEach(function(b){b.onclick=function(){set(b.dataset.len);};});})();</script>

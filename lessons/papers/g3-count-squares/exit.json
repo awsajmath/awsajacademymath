@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count squares",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Count_squares-exit-1",
+   "n": 1,
+   "prompt": "Find the area of the shape.",
+   "kind": "number",
+   "answer_line": "The area is ___ squares.",
+   "read_aloud": "Say: \"Find the area of the shape.\" Point to the picture.",
+   "ccss": "3.MD.C.6, 2.G.A.2",
+   "source_lesson": {
+    "title": "Count squares",
+    "url": "lessons/g3-count-squares/",
+    "problem": "Exit 1"
+   },
+   "answer": "11 squares",
+   "answer_full": "11 squares",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 272 184\" width=\"272\" height=\"184\"><rect x=\"4\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"48\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"92\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"136\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"180\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"224\" y=\"4\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"4\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"48\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"92\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"136\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"180\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"224\" y=\"48\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"4\" y=\"92\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"48\" y=\"92\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"92\" y=\"92\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"136\" y=\"92\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"180\" y=\"92\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"224\" y=\"92\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"4\" y=\"136\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"48\" y=\"136\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"92\" y=\"136\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"136\" y=\"136\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"180\" y=\"136\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"224\" y=\"136\" width=\"44\" height=\"44\" fill=\"white\" stroke=\"#9aa7b4\" stroke-width=\"1.5\" data-cell=\"0\"/><rect x=\"4\" y=\"4\" width=\"44\" height=\"44\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"48\" y=\"4\" width=\"44\" height=\"44\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"92\" y=\"4\" width=\"44\" height=\"44\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"4\" y=\"48\" width=\"44\" height=\"44\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"48\" y=\"48\" width=\"44\" height=\"44\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"92\" y=\"48\" width=\"44\" height=\"44\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"136\" y=\"48\" width=\"44\" height=\"44\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"92\" y=\"92\" width=\"44\" height=\"44\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"136\" y=\"92\" width=\"44\" height=\"44\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"180\" y=\"92\" width=\"44\" height=\"44\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"180\" y=\"136\" width=\"44\" height=\"44\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">The area is <span class=\"box\"></span> squares.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we count a shape.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Count_squares-exit-2",
+   "n": 2,
+   "prompt": "A rectangle has 3 rows of 4 squares. Find the area.",
+   "kind": "number",
+   "answer_line": "The area is ___ squares.",
+   "read_aloud": "Say: \"A rectangle has 3 rows of 4 squares. Find the area.\"",
+   "ccss": "3.MD.C.6, 2.G.A.2",
+   "source_lesson": {
+    "title": "Count squares",
+    "url": "lessons/g3-count-squares/",
+    "problem": "Exit 2"
+   },
+   "answer": "12 squares",
+   "answer_full": "12 squares",
+   "work": "<p class=\"frame\">The area is <span class=\"box\"></span> squares.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem there is no picture.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

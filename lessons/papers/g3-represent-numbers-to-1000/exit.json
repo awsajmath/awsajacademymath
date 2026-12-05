@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Represent numbers to 1,000",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Represent_numbers_to_1000-exit-1",
+   "n": 1,
+   "prompt": "3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.",
+   "kind": "number",
+   "answer_line": "The number is ___",
+   "read_aloud": "Say: \"3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.\"",
+   "ccss": "2.NBT.A.1, 2.NBT.A.3",
+   "source_lesson": {
+    "title": "Represent numbers to 1,000",
+    "url": "lessons/g3-represent-numbers-to-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "306",
+   "answer_full": "306",
+   "work": "<p class=\"frame\">The number is <span class=\"box\"></span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we write the number from counters.",
+    "say": "“Read it yourself. Look for an empty column.”",
+    "ell": "Read the sentence aloud once; point to “hundred”, “ten”, “one”.",
+    "tier2": "H | T | O chart allowed; no adult prompting.",
+    "if_stuck": "Reteach the prerequisite: 0 holds a place. Put a 0 card in the empty column of an H | T | O chart."
+   }
+  },
+  {
+   "id": "G3_Represent_numbers_to_1000-exit-2",
+   "n": 2,
+   "prompt": "Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?\" Point to the picture.",
+   "ccss": "2.NBT.A.1, 2.NBT.A.3",
+   "source_lesson": {
+    "title": "Represent numbers to 1,000",
+    "url": "lessons/g3-represent-numbers-to-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "3 hundreds, 2 tens, 1 one",
+   "answer_full": "3 hundreds, 2 tens, 1 one",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 538 54\" width=\"538\" height=\"54\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"152.0\" y=\"37.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">hundreds</text><rect data-cell=\"0\" x=\"240.0\" y=\"4\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"352.0\" y=\"37.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">tens</text><rect data-cell=\"0\" x=\"404.0\" y=\"4\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"507.0\" y=\"37.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">one</text></svg>",
+   "work": "<div class=\"vis\"></div>",
+   "teacher": {
+    "introduce": "In this problem we find the counters Rami still needs.",
+    "say": "“Read it yourself. Compare one column at a time.”",
+    "ell": "Read it aloud once; point to “missing”.",
+    "tier2": "No adult prompting; an H | T | O chart may be on the desk.",
+    "if_stuck": "Reteach the prerequisite: compare one column at a time. Build 634 and 313 side by side."
+   }
+  }
+ ]
+}

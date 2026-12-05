@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply by 10",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Multiply_by_10-exit-1",
+   "n": 1,
+   "prompt": "Work out 26 × 10.",
+   "kind": "number",
+   "answer_line": "26 × 10 = ___",
+   "read_aloud": "Say: \"Work out 26 × 10.\"",
+   "ccss": "3.NBT.A.3",
+   "source_lesson": {
+    "title": "Multiply by 10",
+    "url": "lessons/g3-multiply-by-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "260",
+   "answer_full": "260",
+   "work": "<p class=\"big\">26 × 10 = <span class=\"box\"></span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we multiply 26 by 10.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Place value chart allowed."
+   }
+  },
+  {
+   "id": "G3_Multiply_by_10-exit-2",
+   "n": 2,
+   "prompt": "Work out 50 × 4.",
+   "kind": "number",
+   "answer_line": "50 × 4 = ___",
+   "read_aloud": "Say: \"Work out 50 × 4.\"",
+   "ccss": "3.NBT.A.3",
+   "source_lesson": {
+    "title": "Multiply by 10",
+    "url": "lessons/g3-multiply-by-10/",
+    "problem": "Exit 2"
+   },
+   "answer": "200",
+   "answer_full": "200",
+   "work": "<p class=\"big\">50 × 4 = <span class=\"box\"></span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we use a fact we know.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

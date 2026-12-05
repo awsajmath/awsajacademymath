@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Measure in kilometers and meters",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Measure_in_kilometres_and_metres-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "number",
+   "answer_line": "There are ___ meters in 1 kilometer.",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "4.MD.A.1",
+   "source_lesson": {
+    "title": "Measure in kilometers and meters",
+    "url": "lessons/g3-measure-in-kilometres-and-metres/",
+    "problem": "Exit 1"
+   },
+   "answer": "1,000",
+   "answer_full": "1,000",
+   "work": "<p class=\"frame\">There are <span class=\"box\"></span> meters in 1 kilometer.</p>",
+   "boxes": 4,
+   "teacher": {
+    "introduce": "In this problem we recall the fact.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Measure_in_kilometres_and_metres-exit-2",
+   "n": 2,
+   "prompt": "Which is greater? Circle.",
+   "kind": "text",
+   "answer_line": "a) 5 km 600 m b) 5,060 m",
+   "read_aloud": "Say: \"Which is greater? Circle.\"",
+   "ccss": "4.MD.A.1",
+   "source_lesson": {
+    "title": "Measure in kilometers and meters",
+    "url": "lessons/g3-measure-in-kilometres-and-metres/",
+    "problem": "Exit 2"
+   },
+   "answer": "a) 5 km 600 m (5,600 m is greater than 5,060 m)",
+   "answer_full": "a) 5 km 600 m (5,600 m is greater than 5,060 m)",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) 5 km 600 m</span><span class=\"ch\">b) 5,060 m</span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}
