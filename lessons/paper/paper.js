@@ -115,12 +115,41 @@
   /* a generic item's answer area as the paper prints it (item.work, PAPER_ITEM_FORMAT.md): answer lines with joined
      digit boxes (data-n digit spaces; 0 = a box for a word or sign), words to circle in place (.pick), choices to circle
      (.choices .ch), write lines (.wline) and drawings (.vis svg), in the paper's order, after the focus drawing (svg).
-     Key view only: box_answers fill the boxes (red, shown at the last step), pick_answers mark the right words. */
+     Key view only: box_answers fill the boxes (red, shown at the last step), pick_answers mark the right words.
+     The words between the blocks are part of the question too (5 Dec: only the elements were read, so the text between
+     them was dropped, and a fraction or a box outside a block lost its own element: "Is 1 2" with no bar and no
+     "shaded? Circle.", "A hexagon has" with no box and no "sides."). An item's prompt may run on into its work:
+       - its run-on words before the work's first block, with no answer box, word to circle or drawing in them
+         ("Write 7 tenths" <br> "as a decimal.", "Is" "1/2 shaded? Circle.", "What number is" "IV?") finish the question
+         line: they are returned as lead, the HTML the card writes after the prompt (a <br> before them kept);
+       - any other run of words (text, inline elements, a box, a fraction; "<box> sides.") is one answer line of its own,
+         in its place, whole, a <br> at either end dropped.
+     Returns {parts, lead}. lessons/_kit/tests/check_prompt_text.js checks every landed item; warmup/fit.py models it. */
+  const BLOCK = /^(p|div|ul|ol|table|h[1-6]|svg)$/i;
   function workParts(o, isKey) {
     const parts = [], BA = (isKey && o.box_answers) || [], PA = (isKey && o.pick_answers) || [];
     const doc = new DOMParser().parseFromString(`<div id="w">${o.svg ? `<div class="vis">${o.svg}</div>` : ''}${o.work || ''}</div>`, 'text/html');
-    let bi = 0, pi = 0;
-    [...doc.getElementById('w').children].forEach(el => {
+    const W = doc.getElementById('w'), pic = o.svg ? W.firstElementChild : null;      // the item's drawing, before its work
+    let bi = 0, pi = 0, run = null, lead = '';
+    const blocks = [], isBr = n => !!n && n.nodeType === 1 && n.tagName.toLowerCase() === 'br';
+    const endRun = () => {
+      const r = run; run = null;
+      if (!r) return;
+      const br = isBr(r.firstChild);
+      while (isBr(r.firstChild)) r.firstChild.remove();
+      while (isBr(r.lastChild)) r.lastChild.remove();
+      if (!r.textContent.trim() && !r.querySelector('*')) return;
+      if (blocks.every(b => b === pic) && !r.querySelector('.box, .pick, svg')) { lead = (br ? '<br>' : ' ') + r.innerHTML; return; }
+      blocks.push(r);
+    };
+    [...W.childNodes].forEach(n => {
+      if (n.nodeType === 1 && BLOCK.test(n.tagName)) { endRun(); blocks.push(n); return; }
+      if (n.nodeType !== 1 && n.nodeType !== 3) return;                 // a comment
+      if (!run) run = doc.createElement('p');
+      run.appendChild(n);
+    });
+    endRun();
+    blocks.forEach(el => {
       if (el.matches('.vis') || el.matches('svg')) { (el.matches('svg') ? [el] : [...el.querySelectorAll('svg')].filter(sv => !sv.parentElement.closest('svg'))).forEach(sv => { const f = fitSvg(sv); if (f) parts.push(f); }); return; }
       if (el.matches('.choices')) { parts.push({ t: 'chs', list: [...el.querySelectorAll('.ch')].map(x => x.textContent.trim()) }); return; }
       if (el.matches('.wline')) { parts.push({ t: 'wl' }); return; }
@@ -134,7 +163,7 @@
       cl.querySelectorAll('svg').forEach(sv => { const f = fitSvg(sv); if (f) { const t = doc.createElement('span'); t.className = 'pp-isvg'; t.innerHTML = f.h; sv.replaceWith(t); } });
       parts.push({ t: 'ans', h: cl.innerHTML });
     });
-    return parts;
+    return { parts, lead };
   }
 
   /* the shared clock (Tim, 4 Dec: one clock drawing everywhere; hour hand blue and short, minute hand red, numbers
@@ -171,17 +200,24 @@
     if (!isKey && o.svg) o.svg = o.svg.replace(/<[a-z]+\b[^>]*\bclass="[^"]*\bpp-add\b[^"]*"[^>]*?(\/>|>[^<]*<\/[a-z]+>)/gi, '');
     if (isKey) Object.assign(o, { answer: it.answer, paper_answer: it.paper_answer, answer_full: it.answer_full, steps: it.steps, mistakes: it.mistakes,
       picture_alt: it.picture_alt || (typeof it.picture === 'string' ? it.picture : ''), box_answers: it.box_answers, pick_answers: it.pick_answers });
-    if (o.work != null) o.parts = workParts(o, isKey);
+    if (o.work != null) { const w = workParts(o, isKey); o.parts = w.parts; o.lead = w.lead; }
     return o;
   }
   // a choice may be words, marked-up words or a drawing (the warm-up builder writes <span> and <svg> choices)
-  const plain = x => { const t = plain0(x), fr = /data-fr="([^"]+)"/.exec(String(x == null ? '' : x));      // a choice that is ONE stacked
-    return fr && t.replace(/\s/g, '') === fr[1].replace(/[\s/]/g, '') ? fr[1] : t; };                            // fraction reads 1/2, not 12
-  // strips real tags only (a letter or / after <), so a prompt like "Write <, > or =." keeps its signs (it printed "Write  or =.")
-  const plain0 = x => String(x == null ? '' : x).replace(/<\/?[a-z][^>]*>/gi, '').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
+  // a choice that is ONE stacked fraction (data-fr="3/4"; a mixed number may come as data-v="1 4/8" round its .frac):
+  // its value, so it reads 1/2, not 12 (and frFace draws it with its bar; 5 Dec: "2 2/8" printed "2&#8202;28")
+  const frOf = x => { x = String(x == null ? '' : x); const m = /data-fr="([^"]+)"/.exec(x) || (/class="frac"/.test(x) && /data-v="((?:\d+ )?\d+\/\d+)"/.exec(x)); return m ? m[1] : ''; };
+  const plain = x => { const t = plain0(x), fr = frOf(x);
+    return fr && t.replace(/\s/g, '') === fr.replace(/[\s/]/g, '') ? fr : t; };
+  // strips real tags only (a letter or / after <), so a prompt like "Write <, > or =." keeps its signs (it printed "Write  or =.");
+  // a character reference (&#8202;, a hair space) is read as its character, not printed as its letters
+  const plain0 = x => String(x == null ? '' : x).replace(/<\/?[a-z][^>]*>/gi, '').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&#(\d+);/g, (m, d) => String.fromCodePoint(+d)).replace(/&#x([0-9a-f]+);/gi, (m, d) => String.fromCodePoint(parseInt(d, 16))).replace(/&amp;/g, '&').trim();
+  // the whole question line as words (the guide's intro, the notes): the prompt and its run-on words (workParts lead)
+  const words0 = o => (o.prompt + (o.lead ? ' ' + plain0(o.lead.replace(/<span class="fn">([^<]*)<\/span><span class="fd">([^<]*)<\/span>/g, '$1/$2').replace(/<br>/g, ' ')) : '')).replace(/\s+/g, ' ').trim();
   const isSvg = x => /^\s*<svg[\s>]/i.test(String(x || ''));
   // a stacked fraction choice (data-fr="3/4" or "1 3/4", warm-up banks): drawn with its bar, from the numbers only
-  const frFace = x => { const m = /data-fr="(?:(\d+) )?(\d+)\/(\d+)"/.exec(x); return m && `<span class="pp-fr">${m[1] ? esc(m[1]) : ''}<span class="frac"><i>${esc(m[2])}</i><u>${esc(m[3])}</u></span></span>`; };
+  const frFace = x => { const m = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(frOf(x)); return m && `<span class="pp-fr">${m[1] ? esc(m[1]) : ''}<span class="frac"><i>${esc(m[2])}</i><u>${esc(m[3])}</u></span></span>`; };
   const chFace = x => (isSvg(x) ? `<span class="pp-chsvg">${x}</span>` : frFace(x) || esc(plain(x)));
   // the right choice: an index (warm-up builder) or the choice's words
   const rightIx = o => typeof o.answer === 'number' ? o.answer : o.choices.findIndex(c => plain(c).toLowerCase() === String(o.answer).toLowerCase());
@@ -239,7 +275,7 @@
       const figs = o.parts.filter(pt => pt.t === 'fig').length, hasAns = o.parts.some(pt => pt.t !== 'fig');
       // the answer is written in the picture (or nowhere on the paper): the key gives it under the picture
       const ka = key && !hasAns ? (kd ? digitBox(0, kd, true) : wideBox(String(o.paper_answer || o.answer || ''))) : '';
-      return `<div class="pp-card pp-wide pp-f${Math.min(figs, 3)}${hasAns ? '' : ' pp-noans'}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
+      return `<div class="pp-card pp-wide pp-f${Math.min(figs, 3)}${hasAns ? '' : ' pp-noans'}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}${o.lead || ''}</span></div>` +
         body + (ka ? `<div class="pp-aline pp-konly">${ka}</div>` : '') + '</div>';
     }
     // a fraction answer (frac_boxes: digits in the whole number, the top, the bottom): stacked boxes with a fraction bar
@@ -387,8 +423,8 @@
       stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small></div>` +
         `<div class="pp-body">${vis}${isKey ? keyBlock(o) : ''}</div></section>`);
       const g = guideFor(o, T, isKey, lab);
-      GS.push(g); GI.push(''); GP[k] = { label: lab, sec: 'Question', html: g, intro: o.prompt };
-      notes.push(esc(o.read_aloud || o.prompt));
+      GS.push(g); GI.push(''); GP[k] = { label: lab, sec: 'Question', html: g, intro: words0(o) };
+      notes.push(esc(o.read_aloud || words0(o)));
     });
     const L = {
       id: 'paper:' + srcPath + ':' + (F.id || '') + (isKey ? ':key' : ''), grade, gradeName: gname(grade), title: A.title + (isKey ? ' (key)' : ''),
@@ -739,6 +775,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
   }
 
   /* ---------------------------------------------------------------- go */
+  // the words check (lessons/_kit/tests/check_prompt_text.js, under Node with a small DOM): it gets the functions that
+  // build a question's words and nothing else runs. No page sets window.__paperCheck.
+  if (typeof window.__paperCheck === 'function') { window.__paperCheck({ forms, pickItem, card, plain }); return; }
   // second run, at the end of the written page: the player is loaded
   if (document.currentScript && document.currentScript.dataset.after) {
     const L = window.LESSON || {};
