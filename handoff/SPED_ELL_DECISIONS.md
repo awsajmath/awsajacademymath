@@ -378,3 +378,7 @@ New (5 Dec):
 3. **Predict before the answer:** a "What comes next?" step names the rule and shows a dashed hop to a "?" box; the next press reveals the answer and fills the problem's answer box.
 4. **Every problem type starts from its starting point:** addition from the first number, counting from the first object, missing numbers from the first given number, coordinates from 0, column methods from the ones. No step skips ahead.
 5. **Number lines in Steps:** ticks only where hops land, every landing labelled; given numbers in blue like the problem, the answer in green; no unlabelled ticks.
+6. **Long sequences** (many given numbers, or big steps): the first 2 hops one per Next, then the rest of the given hops together in one step, then "What comes next?".
+7. **Missing number in the middle** (35, __, 45, 50): find the rule from a known pair (45 to 50 is +5), start at 35, hop +5 into the box (40), then hop on to 45 to check it fits.
+8. **Shape and colour patterns:** ring the first repeating part, then each next repeat one per Next, then "What comes next?" with a dashed box, then fill it.
+9. **Printed steps key:** not now; Steps stays on screen. Revisit when the on-screen Steps are final.
