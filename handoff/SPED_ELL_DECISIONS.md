@@ -424,3 +424,15 @@ Also: "buttons are out of place" (the feedback speech bubbles sit on the box bor
 ## Warm-ups: per problem AND whole set (Tim, 5 Dec, night)
 Both. Each warm-up problem keeps its own Steps and Regenerate (Easier / Same / Harder) for teaching one problem. Plus a whole-set Easier / Same / Harder bar at the top of the warm-up that makes a new fluency set at one level (each problem moves one level on its own ladder). Tim: "if it's the whole set then it should change on the actual PDF so that it can also print": the whole-set change redraws the warm-up page itself (the paper / PDF view), with a fresh answer key, so Print prints exactly the set on screen, labelled with its level. Per-problem regenerations also show on the printed page.
 Also (same page): it runs onto two pages and has large blank areas. Every homework and warm-up paper fits on one page with rows packed (no large blank cells beside short items); items unchanged.
+
+## Guide: No writing access under More help, "Always show" switches (Tim, 5 Dec, night)
+No writing access moves under More help by default. Its switch now reads "Always show": on = it shows with every problem (saved as the default on this device, also in Settings); off = it waits under More help. Next: every section in the Guide (Best tools, Steps, Concrete/visual, No writing access, This part, ELL, Tier 2-3 ...) gets the same small "Always show" switch in its own heading, replacing the hidden pin menu (the sliders icon at the top of SAY). Tim also floated a second tab after "Guide" for these sections; default is the switches in the headings under More help.
+
+## Warm-ups: answer after each problem (Tim, 5 Dec, night)
+In the fluency warm-up (slides and PDF view), Show answer reveals the answer for the problem on screen, right after that problem, not all the answers together at the end.
+
+## Fraction answers on slides and pictures (Tim, 5 Dec, night)
+A fraction answer box is vertical: numerator box over a bar over denominator box (seen wrong on G3 homework slide "What fraction is shaded?", two boxes side by side). The Picture pop-up of "5/8 + [ ] = 1" must also show the missing part as a fraction with a top box and a bottom box, not one tall dashed box.
+
+## Pen and Magic color (Tim, 5 Dec, night)
+Magic color colors any part of a picture, a number, a box (answer boxes included), or a whole word (touching a word highlights the whole word). It has a transparency slider. Its direction line reads "Tap part of a picture, a number, a box or a word to color it in", with the transparency slider under it. Pen colors include all the Magic color colors. In the pen bar, the text "Two fingers move the page · size: medium (Settings)" is replaced by two small sliders: size and transparency. The color boxes get smaller so the extra colors fit.
