@@ -34,7 +34,9 @@ PAGE = '''<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
+<link rel="stylesheet" href="{up}../../home/lessonlist.css">
 <link rel="stylesheet" href="{up}pathway.css">
+<link rel="stylesheet" href="{up}ladder.css">
 </head>
 <body data-strand="{slug}" data-up="{up}">
 <main id="pw"><p class="pw-load">Loading the Intervention pathway…</p></main>
