@@ -382,3 +382,6 @@ New (5 Dec):
 7. **Missing number in the middle** (35, __, 45, 50): find the rule from a known pair (45 to 50 is +5), start at 35, hop +5 into the box (40), then hop on to 45 to check it fits.
 8. **Shape and colour patterns:** ring the first repeating part, then each next repeat one per Next, then "What comes next?" with a dashed box, then fill it.
 9. **Printed steps key:** not now; Steps stays on screen. Revisit when the on-screen Steps are final.
+
+## Regenerate buttons everywhere (Tim, 5 Dec, night)
+- Warm-up and Check problems get the same Easier / Same / Harder / Practice buttons as the rest of the lesson ("like the rest of the lesson"). Warm-ups use the warm-up bank's own generators and levels; Checks are matched like lesson problems. Then raise coverage so every problem has them. Queue: right after slide fit part 3.
