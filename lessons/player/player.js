@@ -2259,6 +2259,8 @@
   // ✋ No-pencil way (nopencil.js, handoff/team/NOPENCIL.md): guide strips, the board's tap-to-answer and the answer cards
   if (PLAYER_DIR && !window.AwsajNopencil) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'nopencil.js'; document.body.appendChild(sc); }
   if (APLUS && PLAYER_DIR && !window.AwsajAplus) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'aplus.js'; document.body.appendChild(sc); }
+  // the full-screen link (fullscreen-link.js, Tim 5 Dec): the exact page, slide and view in a new tab
+  if (PLAYER_DIR && !window.AwsajFullLink) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'fullscreen-link.js'; document.body.appendChild(sc); }
   // the simple toolbar (simplebar.js, Tim 4 Dec, Simplify item 3): 7 big buttons + More, over either layout's bar
   if (PLAYER_DIR && !window.AwsajBar) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'simplebar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'simplebar.js'; document.body.appendChild(sc); }
