@@ -1547,6 +1547,11 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             ans_u = re.findall(r'data-an="([^"]*)"', u)
             multi = (len(ans_u) >= 2 and all(is_strip(x) for x in ans_u)
                      and not re.search(r'[A-Za-z]{3,}', re.sub(UNIT_WORDS, ' ', txt)))
+            if multi and avail >= 150 and (1.12 * _em(txt) * FD + sum(an_mm(x, grade) for x in ans_u) + nb * .3 * FD) * DMIN > avail * .9:
+                # even a whole-width card at the smallest shrink cannot hold it on one line ("31 × 12 = [300] + [10] +
+                # [60] + [2] = [372]" ran past the page, leftovers-1, 5 Dec): it wraps, only between boxes, never
+                # splitting a number (SPED_ELL_DECISIONS, long number sentences)
+                multi, long_ = False, True
             if multi:
                 anf = sum(an_mm(x, grade) for x in ans_u) / nb               # every box at its own width (average)
             if not multi and (len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_):
