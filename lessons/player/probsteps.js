@@ -454,7 +454,7 @@
         const together = d > 5 && q >= 2;
         const upto = together ? d : q + 1, from = q;
         const vals = []; for (let r = from; r < upto; r++) vals.push(run + (r - from + 1) * B10V[j]);
-        run = vals[vals.length - 1]; shown[j] = upto; chart[j] = upto; nowP = j; nowSet = pieces[j].slice(from, upto);
+        run = vals[vals.length - 1]; shown[j] = upto; chart[j] = upto; nowP = j; nowSet = Array.from({ length: upto - from }, (_, r) => from + r);   // positions in the place (roleOf counts by position)
         const first = q === 0, lastOfPlace = upto === d, head = first ? (j === top ? `Count the ${W(j)}s. ` : `Count on the ${W(j)}s. `) : together ? 'Keep counting: ' : '';
         const tail = lastOfPlace ? ` ${d} ${Ws(j, d)}.` : '';
         const one = first ? (own ? `Each ${piece(j)} is ${fmt(B10V[j])}. ` : `One ${piece(j)} is ${fmt(B10V[j])}. `) : '';
@@ -1635,6 +1635,7 @@
       const want = k >= at, has = b.el.classList.contains('ps-filled');
       if (want && !has) {
         const v = String(b.el.dataset.v || ''), d = v.replace(/[^0-9]/g, ''), cells = [...b.el.querySelectorAll(':scope > .jd')];
+        cells.forEach(c => { if (!c.querySelector('.kd')) c.insertAdjacentHTML('beforeend', '<span class="kd"></span>'); });   // a digit cell written with no digit inside
         if (d && d.length === cells.length && !/[^0-9,.\s]/.test(v)) cells.forEach((c, q) => { c.querySelector('.kd').textContent = d[q]; });
         else b.el.innerHTML = `<span class="jd ps-wide"><span class="kd">${esc(v || '✓')}</span></span>`;
         b.el.classList.add('ps-filled');
