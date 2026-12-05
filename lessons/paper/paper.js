@@ -701,6 +701,9 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
 /* grids, graphs and charts: the question and its boxes on the left, the drawing on the right at the card's full height */
 .pp-card.pp-side{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:4mm;align-items:start}
 .pp-side > *{grid-column:1}.pp-side > .pp-fig{grid-column:2;grid-row:1 / span 9;align-self:stretch;height:auto;min-height:var(--fh,0)}
+/* the drawing as tall as fitPrint sets it (--fh, 55 mm up to the card's height; 0 while the card is measured), so a tall chart
+   does not hold the card at its column's full width (warmups-all-2, 5 Dec) */
+.pp-side > .pp-fig > svg{height:var(--fh,0)}
 .pp-side .pp-aline{justify-content:flex-start;flex-wrap:wrap}
 .pp-xy{display:inline-flex;flex-direction:column;align-items:center;gap:.5mm}.pp-xy small{font:700 9pt Lexend,sans-serif}
 .pp-x .pp-box{border-color:#1565C0}.pp-x small{color:#1565C0}.pp-y .pp-box{border-color:#D32F2F}.pp-y small{color:#D32F2F}
