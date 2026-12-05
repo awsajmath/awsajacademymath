@@ -7,7 +7,7 @@
 - Old sessions cannot attach awsajmath (same repo name). Some push through the old timjmills URL redirect, some get 403. Start ALL new work in new sessions with awsajmath/awsajacademymath as the source.
 - Everything from these sessions is in main: lesson-errors-4, tools-frame, player-requests, paper-pilot, cpv-lesson-fixes (+ scripts), cards-complete, domain-old-look, assessment-player, regen-engine-2, regen-strands, guide3, ops-algebra-strand, us-titles-wording, audit-assessments, warmups-ladder, stations-mockups.
 - picture-fixes (session_013pHDnMiwiQbcm1jsfV6TfC): G2 work SAVED on branch picture-fixes (bd85449be, pushed via the old URL redirect) but not ready: G2 re-render in progress. It will merge main, run the full test list and report. G3/G4/G5 branches conflict heavily with main; same route after G2.
-- Running: grids (session_013pHDnNh1edutCukjuzFMkP), slide grid hook + even calc grids. Merge after its tests.
+- grids MERGED 5 Dec (ad1de0198): grid slides in 11 coordinate lessons, calc_grid_test 1027/0.
 - Waiting: warmups-all (Tim's own session), then warmups-fitloop-2 on top.
 - Stations: Tim picked A with the 5 Dec decisions (SPED_ELL_DECISIONS.md "Stations timing"). Not built: start a new session for it.
 - Next jobs, not started (Tim said hold, low usage): full-screen link on every page (player already has it); K/PK4 warm-up overflow (paper-pilot measured 107 cells in ~95 lessons, mostly counter rows and number lines wider than the card; it has a check script); G3-G5 picture fixes; wording-2 (Unit test/Pre-test/Post-test wording, needs generators + re-render); render_site should call land_papers.write_parts; help pages later.
