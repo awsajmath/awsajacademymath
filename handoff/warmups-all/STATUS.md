@@ -1,6 +1,37 @@
-# Warm-ups and homework for every lesson: status (branch `warmups-all`, 4 Dec)
+# Warm-ups and homework for every lesson: status (branch `warmups-all`, 5 Dec)
 
-Stopped at the coordinator's request (usage limit) after Grade 2. Nothing merged to main.
+Nothing merged to main. No pull request, no Cloudflare deploy.
+
+## Latest: all grades re-landed at 3bd3bcda4 (5 Dec, cloud session)
+Fit round 3 (merged at efad732d0) gives quick facts compact pictures (18 mm, 20 mm count dots for PK4 and K) that stay
+in the facts grid, lets the scheduler try every fact order and keep the best one, and makes fit.py model the picture
+facts. All 7 grades were then re-rendered and re-landed in one commit (3bd3bcda4, 2,903 paper files).
+
+Python checks at 3bd3bcda4: verify FAILURES 0 for every grade (PK4 440 papers, K 476, G1 512, G2 596, G3 576, G4 600,
+G5 540; "facts in number order" passes on every paper); land_papers 0 problems for every grade; check_choice_agree
+--papers 5,437 choice items, 0 failures; publish --check OK (Cloudflare 15,327 of 19,000 files, GitHub Pages 0.936 of
+1 GB). Browser checks (paper_player_test, menus_test, lessonlist_test, check_pages.js, papers_print_audit, drawing
+audit) NOT RUN: the cloud session cannot download Playwright's Chromium. Tim runs them in his own Claude Code.
+
+One page, measured in a real browser (raw.githack.com, paper player print view) at 3bd3bcda4:
+
+| Grade | Over one page | Homework Core | Homework Support | Warm-up Core | Warm-up Support | Worst |
+|---|---|---|---|---|---|---|
+| PK4 | 191 of 440 (was 300) | 110 | 74 | 7 | 0 | pk-create-simple-patterns homework Core, 110 mm |
+| K | 202 of 476 (was 279 before the fact pictures) | 110 | 76 | 10 | 6 | k-compare-groups-by-matching homework Core, 99 mm |
+| G1 | 65 of 512 (was 92) | 38 | 27 | 0 | 0 | g1-interpret-pictograms-2-5-and-10 homework Core, 59 mm |
+| G2 | 59 of 596 (was 104) | 42 | 17 | 0 | 0 | g2-flexible-partitioning-of-numbers-to-1000 homework Core, 85 mm |
+| G3 | 26 of 576 (was 50) | 16 | 9 | 1 | 0 | g3-translate-on-a-grid homework Support, 56 mm |
+| G4 | 48 of 600 (was 77) | 30 | 18 | 0 | 0 | g4-draw-lines-and-angles-accurately homework Core, 50 mm |
+| G5 | 50 of 540 (was 62) | 15 | 35 | 0 | 0 | g5-common-multiples homework Support, 69 mm |
+
+Lists: over-one-page-<grade>.txt (sorted by mm over), every paper in pagecount-<grade>-all.txt. From G1 up, every
+warm-up fits on one page except one G3 warm-up Core. What is left is homework. For PK4 and K homework Core it is structural: 12 questions at the
+large young print size, plus 6 facts 3 to a row in 20 mm boxes, do not fit one page. Open question for Tim: cut PK4
+and K homework to fewer questions (for example 9 Core, 7 Support), or keep them and print on 2 pages. Many of the
+other homework Support papers that spill have 3 of their 4 facts spanning 2 columns.
+
+The grade rows below are the round 2 record; their page counts are superseded by the table above.
 
 ## Grade by grade (round 2, 4 Dec, cloud session)
 This round ran in a cloud session with no web browser (the browser download is blocked there), so the browser checks
