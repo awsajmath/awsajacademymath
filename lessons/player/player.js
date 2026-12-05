@@ -322,6 +322,8 @@
     if (pics.length !== 1 || !words.length) return 0;
     const pic = pics[0];
     inn.classList.add('fillside'); inn.style.zoom = ''; kids.forEach(e => { e.style.zoom = ''; e.style.width = ''; });
+    // a sentence kept on one line (an answer box in it) may wrap between words in the words' column (the box stays whole)
+    words.forEach(e => { if (getComputedStyle(e).whiteSpace === 'nowrap') { e.style.whiteSpace = 'normal'; glue(e); } });
     const A = slideRect(area), W = A.w, H = A.h, GAP = 28;
     inn.style.width = W + 'px';
     const pb = inkBox(pic); if (!pb || !pb.w || !pb.h) { unSide(area); return 0; }
@@ -346,7 +348,7 @@
   }
   function unSide(area) {
     const inn = area.querySelector(':scope > .fillin'); inn.classList.remove('fillside');
-    [...inn.children].forEach(e => { e.style.zoom = ''; e.style.width = ''; });
+    [...inn.children].forEach(e => { e.style.zoom = ''; e.style.width = ''; e.style.whiteSpace = ''; });
   }
   // the stacked layout, or the side layout when its picture is clearly bigger (and the words still read at full size)
   function fillCellBox(area) { fillPicture(area, [0.6, 0.7]); }
@@ -401,25 +403,8 @@
     if (cells.length) {
       // grid slides: each problem grows in its own box; one exit problem gets the full width
       const eg = sec.querySelector('.egrid'); if (eg) eg.classList.toggle('fillone', eg.querySelectorAll(':scope > .ecell').length === 1);
-      cells.forEach(c => {
-        c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script, .rgb, .psb, .ps-layer'); if (!a) return;
-        const av = c.querySelector(':scope > .aval');        // an answer stays pinned at the bottom: the question centers above it
-        if (av) {                                            // a long answer ("= the heart (on the right): ...") takes at most 30% of the box
-          av.style.zoom = ''; const lim = 0.3 * slideRect(c).h, h = slideRect(av).h;
-          if (h > lim) av.style.zoom = Math.max(0.35, lim / h).toFixed(3);
-        }
-        a.style.top = a.style.bottom = '';
-        // the problem starts under the box's number badge and topic label (nothing on top of them; Tim, 5 Dec, night)
-        const cr = slideRect(c), lab = [...c.querySelectorAll(':scope > .badge, :scope > .wtag')].map(slideRect).filter(r => r.w > 1);
-        const under = Math.ceil(Math.max(0, ...lab.map(r => r.y + r.h - cr.y)) + 6);
-        if (under > slideRect(a).y - cr.y) a.style.top = under + 'px';
-        fillCellBox(a);                                      // centered in the whole box, like the warm-up (the picture beside the words when that makes it bigger)
-        if (av) {                                            // only if it would touch the answer: keep clear of its band at the bottom
-          const i = inkBox(a), r = slideRect(av);
-          if (i && i.x < r.x + r.w && i.x + i.w > r.x && i.y < r.y + r.h + 8 && i.y + i.h > r.y - 8) {
-            a.style.bottom = (Math.round(r.h) + (c.matches('.ccell') ? 56 : 30)) + 'px'; fillCellBox(a); }
-        }
-      });
+      cells.forEach(fillCell);
+      fillRows(sec, cells);
       return;
     }
     const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge, .rgb, .psb, .ps-layer');   // .rgb, .psb: the Regenerate and Steps buttons (regenbtns.js, probsteps.js) stay in their corner
@@ -447,6 +432,62 @@
         Object.assign(w.style, { flex: 'none', height: (Math.floor((r.h - 4) / SQ) * SQ + 4) + 'px', width: (Math.floor((r.w - 4) / SQ) * SQ + 4) + 'px', alignSelf: 'center' });
       }
     } else fillOne(area);
+  }
+  // one problem box (warm-up, check, exit, answers): its problem grows in the box, clear of its badge, label and answer
+  function fillCell(c) {
+    c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script, .rgb, .psb, .ps-layer'); if (!a) return;
+    const av = c.querySelector(':scope > .aval');        // an answer stays pinned at the bottom: the question centers above it
+    if (av) {                                            // a long answer ("= the heart (on the right): ...") takes at most 30% of the box
+      av.style.zoom = ''; const lim = 0.3 * slideRect(c).h, h = slideRect(av).h;
+      if (h > lim) av.style.zoom = Math.max(0.35, lim / h).toFixed(3);
+    }
+    a.style.top = a.style.bottom = a.style.left = '';
+    // the problem starts under the box's number badge and topic label (nothing on top of them; Tim, 5 Dec, night); a box
+    // that takes the full row (short and wide) keeps its height: the problem starts right of the badge, under the label
+    const cr = slideRect(c), low = r => Math.ceil(r.y + r.h - cr.y + 6);
+    const bd = [...c.querySelectorAll(':scope > .badge')].map(slideRect).filter(r => r.w > 1), tg = [...c.querySelectorAll(':scope > .wtag')].map(slideRect).filter(r => r.w > 1);
+    const a0 = slideRect(a);
+    if (c.classList.contains('fillrow') && bd.length) {
+      const top = Math.max(0, ...tg.map(low)); if (top > a0.y - cr.y) a.style.top = top + 'px';
+      const left = Math.ceil(Math.max(...bd.map(r => r.x + r.w - cr.x)) + 10); if (left > a0.x - cr.x) a.style.left = left + 'px';
+    } else {
+      const under = Math.max(0, ...bd.concat(tg).map(low));
+      if (under > a0.y - cr.y) a.style.top = under + 'px';
+    }
+    fillCellBox(a);                                      // centered in the whole box, like the warm-up (the picture beside the words when that makes it bigger)
+    if (av) {                                            // only if it would touch the answer: keep clear of its band at the bottom
+      const i = inkBox(a), r = slideRect(av);
+      if (i && i.x < r.x + r.w && i.x + i.w > r.x && i.y < r.y + r.h + 8 && i.y + i.h > r.y - 8) {
+        a.style.bottom = (Math.round(r.h) + (c.matches('.ccell') ? 56 : 30)) + 'px'; fillCellBox(a); }
+    }
+  }
+  // warm-up boxes (Tim, 5 Dec, night): a picture problem whose picture cannot fill its half box (a number line, a strip of
+  // counters: too wide to fill the height beside the words, too short to fill the width) takes the full row, where it sits
+  // beside the words the row's full height; a box left alone in its row takes the full row too (no hole). The rows share
+  // the slide's height. Kept only when those pictures come out bigger.
+  function fillRows(sec, cells) {
+    const g = sec.querySelector(':scope .w4grid, :scope .agrid.w4ans'); if (!g) return;
+    const own = cells.filter(c => c.parentElement === g); if (own.length < 2) return;
+    if (g.classList.contains('fillrows')) {            // filled again (a new size, the Steps column came): start from the 2 x 2 boxes
+      g.classList.remove('fillrows'); g.style.height = ''; own.forEach(c => c.classList.remove('fillrow')); own.forEach(fillCell); }
+    const pic = c => { const inn = c.querySelector(':scope > .fillarea > .fillin'); const p = inn ? [...inn.children].filter(e => e.matches(FILL_PIC)) : [];
+      return p.length === 1 && inn.children.length > 1 ? p[0] : null; };
+    const fit = c => { const p = pic(c), a = c.querySelector(':scope > .fillarea'); if (!p || !a) return null;
+      const r = inkBox(p), A = slideRect(a); return r ? { a: r.w * r.h, s: Math.max(r.h / A.h, r.w / A.w), ar: r.w / r.h } : null; };
+    const before = own.map(fit);
+    const want = own.map((c, i) => !!before[i] && before[i].s < FILL_RULE - 0.005 && before[i].ar > 1.5);
+    if (!want.some(Boolean)) return;
+    const span = own.map((c, i) => want[i] || c.classList.contains('span2'));
+    let rows = 0, col = 0;
+    own.forEach((c, i) => { if (span[i]) { if (col === 1) span[i - 1] = true; rows++; col = 0; }
+      else if (col === 0) { rows++; col = 1; } else col = 0; });
+    if (col === 1) span[own.length - 1] = true;
+    const gr = slideRect(g), h = Math.floor(900 - 14 - gr.y);
+    const apply = on => { g.classList.toggle('fillrows', on); g.style.height = on ? h + 'px' : ''; g.style.setProperty('--w4n', rows);
+      own.forEach((c, i) => c.classList.toggle('fillrow', on && span[i])); own.forEach(fillCell); };
+    apply(true);
+    const after = own.map(fit), grew = own.every((c, i) => !want[i] || (after[i] && after[i].a >= before[i].a * 1.25));
+    if (!grew) apply(false);
   }
   // the left edge (slide px) of the button column of a one-problem slide (Steps, Regenerate), or 0
   function btnCol(sec) {

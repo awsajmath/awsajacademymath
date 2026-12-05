@@ -40,7 +40,8 @@ const MEASURE = (RULE) => {
     for (let n = tw.nextNode(); n; n = tw.nextNode()) {
       if (!n.nodeValue.trim()) continue; const p = n.parentElement; if (!p || p.closest(SKIP) || (skip && p.closest(skip)) || p.closest('svg')) continue;
       if (getComputedStyle(p).visibility === 'hidden') continue;
-      const rg = document.createRange(); rg.selectNodeContents(n); [...rg.getClientRects()].forEach(add);
+      // a text line's box is taller than its letters (the font's line gap above and below): 12% off each side
+      const rg = document.createRange(); rg.selectNodeContents(n); [...rg.getClientRects()].forEach(r => add(new DOMRect(r.left, r.top + r.height * 0.12, r.width, r.height * 0.76)));
     }
     root.querySelectorAll('img, svg, canvas, .sbox, .jbox, td, th').forEach(e => {
       if (e.closest(SKIP) || (skip && e.closest(skip)) || (e.tagName.toLowerCase() === 'svg' && e.parentElement.closest('svg'))) return;
@@ -144,7 +145,8 @@ const MEASURE = (RULE) => {
   return { sec: sec.dataset.sec, hits, rules };
 };
 
-(async () => {
+module.exports = { MEASURE };
+if (require.main === module) (async () => {
   const b = await chromium.launch();
   const queue = [];
   LESSONS.forEach(slug => SIZES.forEach(([w, h]) => queue.push({ slug, w, h })));

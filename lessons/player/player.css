@@ -508,6 +508,9 @@ body.fill .fillcell .fillin .ctxt,body.fill .fillcell .fillin .ctxt.huge{margin:
 body.fill .fillcell .fillin .etxt{margin:0 0 12px}body.fill .fillcell .fillin .atxt{margin:0}
 body.fill .fillcell .fillin .wtxt{margin:0}
 body.fill .fillin > *{margin-left:0!important;margin-right:0!important}
+/* warm-up boxes: a picture problem that needs the width takes the full row; the rows share the slide's height (player.js fillRows) */
+body.fill .fillrows{grid-template-rows:repeat(var(--w4n,2),minmax(0,1fr));align-content:stretch}
+body.fill .fillrows > .fillcell{height:auto!important;min-height:0}body.fill .fillrows > .fillcell.fillrow{grid-column:1 / -1}
 body.fill .egrid .ecell{height:640px}body.fill .egrid.fillone{grid-template-columns:1fr}
 body.fill .fillin > *{box-sizing:border-box}
 /* a box with one picture: the words left, the picture right, as big as fits (player.js fillSide) */
