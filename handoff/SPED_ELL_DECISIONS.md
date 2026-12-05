@@ -365,3 +365,4 @@ New (5 Dec):
 - **Assessment shift charts:** re-flow those pages so the hop charts keep their old full size (drawing only, items unchanged).
 - **G1 chart homework still over one page (tally charts, block diagrams, pictograms):** 1 Before card.
 - **G4 guide:** write lesson-specific SAY / ASK / LOOK lines for the 35 slides left with neutral lines after the G4 re-render.
+- **G2 sheet pictures (Tim, 5 Dec, night):** bigger pictures on paper come first; when that fills Extra Practice, the lowest-priority Extra We Do moves to slides only. G2 millimetres Exit 2 uses a shorter ruler (0 to 8 cm) drawn larger. Other grades opt in picture by picture (one line per def), not by raising the 80 mm cap for everyone.
