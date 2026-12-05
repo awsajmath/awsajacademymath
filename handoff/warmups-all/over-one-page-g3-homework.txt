@@ -1,0 +1,26 @@
+# G3 homework papers over one page at commit b36ebf062: 25 of 288 (homework-core 16, homework-support 9). Every paper is in pagecount-g3-homework-all.txt.
+g3-translate-on-a-grid/homework-support 2 56
+g3-describe-position-using-coordinates/homework-support 2 38
+g3-interpret-charts/homework-core 2 31
+g3-plot-coordinates/homework-core 2 27
+g3-draw-2-d-shapes-on-a-grid/homework-support 2 22
+g3-interpret-charts/homework-support 2 21
+g3-describe-translation-on-a-grid/homework-core 2 20
+g3-translate-on-a-grid/homework-core 2 20
+g3-understand-the-numerators-of-non-unit-fractions/homework-core 2 18
+g3-comparison-sum-and-difference/homework-core 2 15
+g3-understand-the-numerators-of-non-unit-fractions/homework-support 2 13
+g3-add-two-or-more-fractions/homework-core 2 8
+g3-understand-improper-fractions/homework-core 2 7
+g3-compare-and-order-angles/homework-core 2 6
+g3-complete-a-symmetric-figure/homework-core 2 6
+g3-equivalent-fractions-on-a-number-line/homework-core 2 6
+g3-understand-angles-as-turns/homework-core 2 6
+g3-divide-a-2-digit-number-by-10/homework-core 2 5
+g3-equivalent-fractions-on-a-number-line/homework-support 2 4
+g3-plot-coordinates/homework-support 2 4
+g3-flexible-partitioning-of-numbers-to-10000/homework-support 2 3
+g3-perimeter-of-a-rectangle/homework-core 2 1
+g3-compare-areas/homework-core 2 0
+g3-understand-improper-fractions/homework-support 2 0
+g3-number-line-to-10000/homework-core 2 -22
