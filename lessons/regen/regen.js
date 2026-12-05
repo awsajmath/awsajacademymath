@@ -1213,8 +1213,21 @@
     } else for (var i = 0; i < count; i++) order.push({ it: items[i % items.length], sec: 0, i: i, n: count });
     order.forEach(function (o, idx) {
       var lv = levels || (lay === 'sections' ? (function (k, n) { var f = k / n; return f < 1 / 3 ? 'easier' : f < 2 / 3 ? 'same' : 'harder'; })(o.i, o.n) : mixedLevels(idx));
-      var P = Object.assign({}, o.it.params, { avoid: seen.slice() });
-      var p = generate(o.it.type, P, lv, 'v' + (fnv(code + '|' + idx) % 1000000));
+      var P = Object.assign({}, o.it.params, { avoid: seen.slice() }), v = 'v' + (fnv(code + '|' + idx) % 1000000), p = null;
+      // a small level (1 more within 5, halfway on a 0 to 10 line) has only a few problems: when this level has none left
+      // that are not already on the page, the problem comes from the nearest other level (the page never repeats a problem)
+      var tryLv = [lv].concat({ easier: ['same', 'harder'], same: ['harder', 'easier'], harder: ['same', 'easier'] }[lv] || []);
+      for (var k = 0; k < tryLv.length && !p; k++) {
+        try { p = generate(o.it.type, P, tryLv[k], v); lv = tryLv[k]; } catch (e) { }
+      }
+      if (!p) { // still none: the nearest tier further away that has one left (a tiny pool such as halfway on 0 to 10 lines)
+        var lt0 = levelTier(o.it.type, norm(o.it.params), 'same'), err = null;
+        for (var d = 2; d < lt0.list.length && !p; d++) [lt0.same + d, lt0.same - d].forEach(function (ti) {
+          if (p || ti < 0 || ti >= lt0.list.length) return;
+          try { p = generate(o.it.type, Object.assign({}, P, { tier: ti }), 'same', v); lv = ti > lt0.same ? 'harder' : 'easier'; } catch (e) { err = e; }
+        });
+        if (!p) throw err || new Error('Could not make a safe ' + o.it.type + ' problem');
+      }
       p.number = idx + 1; p.section = o.sec; p.stars = lv === 'easier' ? 1 : lv === 'same' ? 2 : 3; p.code = code;
       seen.push(sig(p)); problems.push(p);
     });

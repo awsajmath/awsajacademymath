@@ -357,7 +357,7 @@ html,body{margin:0;background:#eef1f5;font-family:Andika,sans-serif}
 <div class="rg-pages" id="pages">${V.pageHTML(pg, meta, false)}${V.pageHTML(pg, meta, true)}</div>
 <script src="regenview.js"><\/script><script>
 function fitAll(){var W=document.documentElement.clientWidth,H=innerHeight-110,s=Math.min(0.9,(W-60)/2/794,H/1123);if(W<900)s=Math.min(1,(W-40)/794);document.getElementById('pages').style.setProperty('--s',s.toFixed(3));AwsajRegenView.fit(document);}
-fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.ready.then(fitAll);
+fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.ready.then(fitAll);setTimeout(fitAll,300);setTimeout(fitAll,1200);
 <\/script></body></html>`;
     if (w) { w.document.open(); w.document.write(html); w.document.close(); return; }
     toast('Allow pop-ups for this site to open the practice page.');

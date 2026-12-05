@@ -91,3 +91,8 @@
 .rg-page .rg-keynote{font-size:10.5px;line-height:1.15;margin-top:1px}
 .rg-page .rg-circ .rg-ci{padding:.15em 0}.rg-page .rg-ans.rg-circrow{padding-top:0}
 .rg-page .rg-foot{position:absolute;left:11mm;right:11mm;bottom:4mm;font-size:10px;color:#888;display:flex;justify-content:space-between}
+
+/* several lines of facts with a picture: lines left, picture right (regenview.js problemS) */
+.rg-side{display:flex;align-items:center;justify-content:center;gap:4%;flex:1 0 auto}
+.rg-side>.rg-flines{flex:none}
+.rg-side>.rg-pic{flex:1;min-width:0;align-self:stretch;max-width:48%}

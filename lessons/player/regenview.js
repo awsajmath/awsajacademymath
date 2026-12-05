@@ -178,10 +178,12 @@
       if (slotted) p = Object.assign({}, p, { picture: p.picture.replace(/<foreignObject data-slot="(\d+)"([^>]*?)width="([\d.]+)" height="([\d.]+)"([^>]*)><\/foreignObject>/g, function (m0, i, a, w, h, b) {
         return '<foreignObject data-slot="' + i + '"' + a + 'width="' + w + '" height="' + h + '"' + b + '><div xmlns="http://www.w3.org/1999/xhtml" class="rg-slot">' +
           boxS(p.boxes[+i], p.answerParts[+i], Math.min((+h - 8) / 1.15, (+w - 8) / p.boxes[+i].n) / 37.8, opts.key) + '</div></foreignObject>'; }) });
-      var fr = frameS(p, opts.key, cm * (big ? 1.25 : 1), opts.avail);
+      var fr = frameS(p, opts.key, cm * (big ? 1.25 : 1), opts.avail), side = !big && !slotted && String(p.frame).indexOf('\n') >= 0;
       return '<div class="rgs-in">' + (p.story ? '<div class="rg-story">' + esc(p.story) + '</div>' : '') +
-        '<div class="rg-prompt">' + esc(p.prompt) + '</div>' + (big ? '' : fr) +
-        (p.picture ? '<div class="rg-pic">' + p.picture + '</div>' : '<div class="rg-pic rg-focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="rg-frame">' + textHTML(p.focus) + '</div>' : '') + '</div>') +
+        '<div class="rg-prompt">' + esc(p.prompt) + '</div>' +
+        // several lines of facts with a picture (a fact family and its part-whole model): lines left, picture right, both big
+        (side ? '<div class="rg-side">' + fr + '<div class="rg-pic">' + p.picture + '</div></div>' : (big ? '' : fr) +
+        (p.picture ? '<div class="rg-pic">' + p.picture + '</div>' : '<div class="rg-pic rg-focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="rg-frame">' + textHTML(p.focus) + '</div>' : '') + '</div>')) +
         (inFrameS(p) || slotted ? '' : '<div class="rg-ans">' + answerS(p, opts.key, cm, null) + '</div>') +
         (opts.key && p.key.mistake ? '<div class="rg-keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '') + '</div>';
     }
@@ -212,7 +214,9 @@
   function fitLines(root) {
     root.querySelectorAll('.rg-frame:not(.rg-words), .rg-ans').forEach(function (el) {
       el.style.zoom = ''; el.style.flexWrap = 'nowrap';
-      var par = el.parentElement, cs = getComputedStyle(par);
+      var par = el.parentElement;
+      while (par.parentElement && getComputedStyle(par).display === 'contents') par = par.parentElement;   // .rgs-in has no box of its own
+      var cs = getComputedStyle(par);
       var avail = par.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - 2;
       var kids = [].slice.call(el.children);
       if (!kids.length || avail <= 0) return;
@@ -230,8 +234,11 @@
   // a practice-page cell is a fixed share of the page: a problem too tall for it shrinks its answer row (demo_strands.html fitCells)
   function fitCells(root) {
     var pages = [].slice.call(root.querySelectorAll('.rg-page')).map(function (pg) { return [].slice.call(pg.querySelectorAll('.rg-pc2')); });
-    var rowOf = function (c) { return c.querySelector('.rg-ans') || (c.querySelector('.rg-frame .rg-jb') && c.querySelector('.rg-frame .rg-jb').closest('.rg-frame')); };
+    var rowOf = function (c) { if (c.querySelector('.rg-side')) return null; return c.querySelector('.rg-ans') || c.querySelector('.rg-flines') || (c.querySelector('.rg-frame .rg-jb') && c.querySelector('.rg-frame .rg-jb').closest('.rg-frame')); };
     var fit = function (c) {
+      kidsOf(c, ['rg-n', 'rg-stars']).concat([].slice.call(c.querySelectorAll('.rg-flines'))).forEach(function (k) {
+        if (!k.matches('.rg-frame, .rg-ans')) k.style.zoom = '';   // fitLines has just reset the lines; the rest starts fresh too
+      });
       var a = rowOf(c); if (!a) return 1;
       var z = +a.style.zoom || 1;
       for (var i = 0; c.scrollHeight > c.clientHeight + 1 && i < 8; i++) { z *= 0.9; a.style.zoom = z.toFixed(3); }
@@ -240,6 +247,32 @@
     (pages[0] || []).forEach(function (c, i) {
       var twins = pages.map(function (cells) { return cells[i]; }).filter(Boolean), z = Math.min.apply(null, twins.map(fit));
       twins.forEach(function (t) { var a = rowOf(t); if (a) a.style.zoom = z.toFixed(3); });
+      // still too tall (several lines of boxes, a tall picture): the whole problem shrinks, the same in both twins
+      var zz = Math.min.apply(null, twins.map(function (t) { return shrinkAll(t, ['rg-n', 'rg-stars', 'rg-story', 'rg-prompt'], 0.4); }));
+      twins.forEach(function (t) { setAll(t, zz); });
+    });
+  }
+  // shrink every part of a box together until it fits its height (the big view's card body, a practice-page cell).
+  // Each part keeps its own width fit (fitLines) as its base, so fitting again never shrinks twice.
+  function kidsOf(box, skip) {
+    var out = [];
+    [].slice.call(box.children).forEach(function (k) {
+      if (skip.some(function (c) { return k.classList.contains(c); })) return;
+      if (getComputedStyle(k).display === 'contents') out = out.concat(kidsOf(k, skip)); else out.push(k);   // .rgs-in is display: contents
+    });
+    return out;
+  }
+  function setAll(box, z) { (box._kids || []).forEach(function (k) { k.style.zoom = k._z0 * z === 1 ? '' : (k._z0 * z).toFixed(3); }); }
+  function shrinkAll(box, skip, minZ) {
+    var kids = box._kids = kidsOf(box, skip), z = 1;
+    kids.forEach(function (k) { k._z0 = +k.style.zoom || 1; });
+    for (var i = 0; box.scrollHeight > box.clientHeight + 1 && z > minZ && i < 16; i++) { z *= 0.92; setAll(box, z); }
+    return z;
+  }
+  function fitBodies(root) {
+    root.querySelectorAll('.rgv .rg-body').forEach(function (b) {
+      kidsOf(b, []).forEach(function (k) { if (!k.matches('.rg-frame, .rg-ans')) k.style.zoom = ''; });
+      shrinkAll(b, [], 0.4);
     });
   }
   // tap (or Enter / Space) to circle an item; tap it again to clear. One circle at a time, like a pencil answer (demo.html)
@@ -252,6 +285,6 @@
   window.AwsajRegenView = {
     problemHTML: problemHTML, pageHTML: pageHTML,
     strand: function (t, on) { if (on !== undefined) STRAND[t] = !!on; return !!STRAND[t]; },
-    fit: function (root) { root = root || document; fitPictures(root); fitLines(root); fitCells(root); }
+    fit: function (root) { root = root || document; fitPictures(root); fitLines(root); fitCells(root); fitBodies(root); }
   };
 })();
