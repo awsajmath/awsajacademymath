@@ -411,8 +411,66 @@ async function groupLine(b) {
   await noErr(p, 'group day 6'); await ctx.close();
 }
 
+// Stations (Tim, 5 Dec: mockup A, 45-minute rotation, a working timer, the 3-step independent flow)
+async function stations(b) {
+  const SHOT = process.env.HOME_SHOTS;
+  const fs = require('fs'), path = require('path'), ROOT = path.join(__dirname, '../../../../..');
+  let { ctx, p } = await withClass(b, Object.assign({}, CLASS, { grade: 'G2', iv: { strand: '' } }));
+  await p.clock.install({ time: new Date('2026-12-08T08:00:00') });
+  await p.goto(BASE + 'index.html#stations=lessons/g2-add-two-numbers-across-a-10/'); await p.waitForSelector('#maStations [data-station=I] [data-sx-flow]', { timeout: 20000 });
+  await p.clock.runFor(1500);
+  const S = await p.evaluate(() => { const st = k => { const e = document.querySelector(`#maStations [data-station=${k}]`); return { text: e.innerText, mats: [...e.querySelectorAll('[data-sx-mat]')].map(x => [x.dataset.sxMat, x.getAttribute('href') || (x.tagName === 'BUTTON' ? 'button' : '')]) }; };
+    return { L: st('L'), S: st('S'), I: st('I'), rows: [...document.querySelectorAll('#maStations .sx-rot tbody tr')].map(r => [...r.querySelectorAll('td:not(.g)')].map(td => td.textContent)), mins: [...document.querySelectorAll('#maStations [data-sx-min]')].map(x => x.textContent + (x.getAttribute('aria-pressed') === 'true' ? '*' : '')),
+      flow: [...document.querySelectorAll('#maStations [data-sx-flow] strong')].map(x => x.textContent), time: document.querySelector('.sx-time').textContent }; });
+  ok(/1 · LESSON · TEACHER/i.test(S.L.text) && /Add two numbers \(across a 10\)/.test(S.L.text) && /New learning: only at this table/.test(S.L.text), 'station 1: Lesson, the teacher, today\'s lesson');
+  ok(/SMALL GROUP INSTRUCTION · INSTRUCTIONAL ASSISTANT/i.test(S.S.text) && /Subtract two numbers \(no exchange\)/.test(S.S.text), 'station 2: Small group instruction, the instructional assistant, the lesson before it on the pacing');
+  ok(/INDEPENDENT PRACTICE · ON THEIR OWN/i.test(S.I.text) && /Warm-up and fluency/.test(S.I.text), 'station 3: Independent practice, default work: warm-up and fluency');
+  ok(['L', 'S', 'I'].every(k => /SCRIPT/i.test(S[k].text) && /ROUTINE/i.test(S[k].text) && /“[^”]{5,}”/.test(S[k].text)), 'each station has a script with real words and a routine');
+  ok(!/carry the 1|borrow/i.test(S.L.text), 'the script leaves out the words the guide says to avoid');
+  ok(S.flow.join('|') === '1. Get it|2. Answer|3. Check', 'independent flow: the same 3 steps (get it, answer, check) ' + S.flow.join(', '));
+  ok(S.mins.join() === '15*,18,20' && S.time === '15:00', 'minutes 15 / 18 / 20, 15 by default ' + S.mins.join());
+  ok(S.rows.length === 3 && S.rows.every(r => r.length === 3) && S.rows.map(r => r[0]).sort().join() === 'Independent practice,Lesson,Small group instruction', '3 groups: each group meets each station once ' + JSON.stringify(S.rows));
+  const real = h => { const m = /^lessons\/paper\/\?src=([^&]+)/.exec(h); return m ? fs.existsSync(path.join(ROOT, decodeURIComponent(m[1]))) : fs.existsSync(path.join(ROOT, h.split('#')[0], /\/$/.test(h.split('#')[0]) ? 'index.html' : '')); };
+  const links = [].concat(S.L.mats, S.S.mats, S.I.mats).filter(([, h]) => h && h !== 'button');
+  ok(links.length >= 7 && links.every(([, h]) => real(h)), 'every material link opens a real file ' + links.length);
+  ok(!/\btest\b|\bTA\b|—/i.test(S.L.text + S.S.text + S.I.text), 'wording: no "test", "TA" or em dashes');
+  if (SHOT) await p.screenshot({ path: SHOT + '/8-stations.png' });
+  // the timer: Start counts down; at 0 "Time is up", and the rotation moves to round 2
+  await p.click('#maStations [data-sx-act=start]'); await p.clock.runFor(61000);
+  ok(await p.evaluate(() => /^14:0\d$|^13:5\d$/.test(document.querySelector('.sx-time').textContent)), 'Start counts down ' + await p.evaluate(() => document.querySelector('.sx-time').textContent));
+  await p.clock.runFor(15 * 60000);
+  const up = await p.evaluate(() => ({ t: document.querySelector('.sx-time').textContent, c: document.querySelector('[data-sx-clock]').dataset.sxClock, r: document.querySelector('.sx-rot').dataset.sxRound, now: [...document.querySelectorAll('.sx-rot th.now')].map(x => x.textContent) }));
+  ok(up.c === 'up' && /Time is up/.test(up.t) && up.r === '1' && /Round 2/.test(up.now[0] || ''), 'time up: shown clearly, the rotation moves to round 2 ' + JSON.stringify(up));
+  if (SHOT) { await p.evaluate(() => document.querySelector('.sx-under').scrollIntoView({ block: 'end' })); await p.screenshot({ path: SHOT + '/8-stations-time-up.png' }); }
+  await p.click('#maStations [data-sx-act=start]'); await p.clock.runFor(2000);
+  ok(await p.evaluate(() => document.querySelector('[data-sx-clock]').dataset.sxClock === 'run'), 'Start round 2 runs again');
+  // 2 groups: about 22 minutes, Lesson and Independent practice only
+  await p.click('#maStations [data-sx-groups="2"]'); await p.clock.runFor(300);
+  const two = await p.evaluate(() => ({ rows: [...document.querySelectorAll('#maStations .sx-rot tbody tr')].map(r => [...r.querySelectorAll('td:not(.g)')].map(td => td.textContent)), mins: [...document.querySelectorAll('#maStations [data-sx-min]')].map(x => x.textContent + (x.getAttribute('aria-pressed') === 'true' ? '*' : '')), t: document.querySelector('.sx-time').textContent }));
+  ok(two.rows.length === 2 && two.rows.every(r => r.length === 2 && !r.includes('Small group instruction')) && two.mins.includes('22*') && two.t === '22:00', '2 groups: 2 x 22 minutes, no small group station ' + JSON.stringify(two));
+  // independent work options
+  for (const [w, re] of [['sheet', /Lesson sheet/], ['homework', /Homework/], ['ixl', /IXL/]]) { await p.click(`#maStations [data-sx-work=${w}]`); await p.clock.runFor(200);
+    ok(await p.evaluate(r => new RegExp(r).test(document.querySelector('#maStations [data-station=I] h3').textContent), re.source), 'independent work option: ' + w); }
+  ok(await p.evaluate(() => JSON.parse(localStorage.getItem('awsaj_stations')).work === 'ixl'), 'the choices are kept on this device');
+  await p.keyboard.press('Escape'); await p.clock.runFor(200);
+  ok(!(await p.$('#maStations')), 'Escape closes Stations');
+  await noErr(p, 'stations'); await ctx.close();
+  // from Today: the Stations button
+  ({ ctx, p } = await withClass(b, Object.assign({}, CLASS, { grade: 'G2', iv: { strand: '' } }), '2026-12-08T08:00:00'));
+  await home(p); await p.waitForSelector('#maToday [data-act=stations]', { timeout: 20000 });
+  await p.click('#maToday [data-act=stations]'); await p.waitForSelector('#maStations [data-station=L]', { timeout: 20000 });
+  ok(await p.evaluate(() => document.querySelector('#maStations [data-station=L] h3').textContent.includes(document.querySelector('#maToday [data-today=grade] [data-today-title]').textContent)), 'Today: Stations opens for today\'s lesson');
+  // the fluency page (back of the independent paper): 40 facts and an answer card
+  const [fw] = await Promise.all([ctx.waitForEvent('page'), p.click('#maStations [data-sx-mat=back]')]);
+  await fw.waitForSelector('.pg .it', { timeout: 20000 });
+  const F = await fw.evaluate(() => ({ pages: document.querySelectorAll('.pg').length, items: document.querySelector('.pg').querySelectorAll('.it').length, key: [...document.querySelectorAll('.pg.key .d')].some(d => d.textContent.trim()) }));
+  ok(F.pages === 2 && F.items >= 30 && F.key, 'fluency back page: a full page of facts and an answer card ' + JSON.stringify(F));
+  await noErr(p, 'stations today'); await ctx.close();
+}
+
 (async () => {
   const b = await chromium.launch(); const t0 = Date.now();
+  try { await stations(b); } catch (e) { ok(false, 'stations crashed: ' + e.message); }
   try { await groupLine(b); } catch (e) { ok(false, 'group line crashed: ' + e.message); }
   try { await catchUp(b); } catch (e) { ok(false, 'catch-up crashed: ' + e.message); }
   try { await teachParts(b); } catch (e) { ok(false, 'teach and parts crashed: ' + e.message); }

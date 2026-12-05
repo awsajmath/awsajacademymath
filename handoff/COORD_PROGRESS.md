@@ -2,7 +2,7 @@
 
 ## Start here (next coordinator)
 - Jobs for later this week, one session each, in priority order with ready prompts: `handoff/NEXT_JOBS.md`.
-- Stations A is built on branch `stations` (f54768e30); needs Tim's look and the rest of the tests before merging (see NEXT_JOBS.md job 1).
+- Stations A MERGED 5 Dec (Tim approved). Next: the same timer in the lesson player (NEXT_JOBS job 1).
 - Main passes every merge-rule test (5 Dec, after 63820fb06): menus 110/0, lessonlist 3057/0, paper_player 134/0, papers_land 3939/0, home 144/0, guide_tabs 660/0, probsteps 172/0, check_guide3 0, escape_scan 0, publish --check OK. cards_test has 32 old PK fails (also on main).
 - Old sessions cannot attach awsajmath (same repo name). Some push through the old timjmills URL redirect, some get 403. Start ALL new work in new sessions with awsajmath/awsajacademymath as the source.
 - Everything from these sessions is in main: lesson-errors-4, tools-frame, player-requests, paper-pilot, cpv-lesson-fixes (+ scripts), cards-complete, domain-old-look, assessment-player, regen-engine-2, regen-strands, guide3, ops-algebra-strand, us-titles-wording, audit-assessments, warmups-ladder, stations-mockups.
