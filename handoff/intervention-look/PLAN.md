@@ -46,7 +46,7 @@ At a glance, a teacher sees the order, where each group starts and ends, and wha
 ## 3. Buttons on every lesson row
 
 - Sheet, Slides, Print, Group and HW, all right on the row. Nothing behind a Teach click or a menu.
-- Plus "paperclips", read here as the intervention's own **Parts** button. Confirm with Tim in the before/after screenshots.
+- Plus the **paperclips**. Tim (5 Dec): "I mean the paper clips attached to every lesson in the weekly pacing." Every intervention lesson row gets the same paperclip attachments that each lesson has in the grade level weekly pacing view. Find how the weekly pacing builds them, and reuse that code and look. Keep the intervention's own Parts button as well.
 - Same order and look as the grade level rows.
 
 ## 4. Checks before merging
