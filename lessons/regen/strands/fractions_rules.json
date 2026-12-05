@@ -38,6 +38,11 @@
    "pattern": "^Find the missing numbers?\\. \\|\\s*$"
   },
   {
+   "type": "fractions_dec_rule",
+   "grades": "G3 G4 G5",
+   "pattern": "^Find the rule\\. Find the next term\\."
+  },
+  {
    "type": "fractions_dec_sequence",
    "grades": "G3 G4",
    "pattern": "Find the (next|missing) (\\d )?terms?|The rule is (add|subtract)|Count in tenths\\. Complete the number track"
