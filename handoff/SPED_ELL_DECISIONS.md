@@ -330,3 +330,4 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Default independent work (Tim, 5 Dec): the warm-up (students already know how to try it), then fluency practice on the back of the same paper. Sheet, homework or IXL stay as teacher options.
 - Independent paper (Tim, 5 Dec): warm-up on the front, a full page of fluency on the back, sized so the two together fill the whole 15-minute station.
 - Keep the minutes-per-station buttons (15 / 18 / 20) as in the mockups (Tim, 5 Dec); 3 x 15 = 45 is the default.
+- A working timer is on (Tim, 5 Dec): Start counts down each round from the chosen minutes, shows clearly when time is up, then moves to the next round of the rotation table.
