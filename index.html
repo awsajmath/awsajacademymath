@@ -680,8 +680,8 @@ const maUS = t => String(t).replace(/\b(R|r)ecognis/g, "$1ecogniz").replace(/\b(
 function MaStrand({ s, by, pw, draft }) {
   const ref = React.useRef(null), a = maUseAssess();
   React.useEffect(() => {
-    if (!ref.current || !a || !window.AwsajPathway) return;
-    window.AwsajPathway.mount(ref.current, { s, pw: pw || { strands: [s] }, by, AT: a, root: "", parts: window.AwsajHome ? L => AwsajHome.openParts(L) : null });
+    if (!ref.current || !window.AwsajPathway) return;
+    window.AwsajPathway.mount(ref.current, { s, pw: pw || { strands: [s] }, by, AT: a || { T: {} }, root: "", parts: window.AwsajHome ? L => AwsajHome.openParts(L) : null });
   }, [s.id, a]);
   return React.createElement("div", { id: "maStrand", "data-strand-view": s.id, style: { marginTop: 18 } },
     React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", margin: "0 0 4px" } },

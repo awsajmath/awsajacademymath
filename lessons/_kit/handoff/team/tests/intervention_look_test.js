@@ -46,7 +46,7 @@ async function linkOk(href) {
     await ctx.addInitScript(() => { try { if (!sessionStorage.getItem('ilInit')) { localStorage.clear(); sessionStorage.setItem('ilInit', '1'); } } catch (e) { } });
     const p = await ctx.newPage(), errs = [];
     p.on('pageerror', e => errs.push(String(e))); p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errs.push(m.text()); });
-    await p.goto(B + `lessons/intervention/${S}/`); await p.waitForSelector('.pw-rung', { timeout: 20000 }); await p.waitForTimeout(400);
+    await p.goto(B + `lessons/intervention/${S}/`); await p.waitForSelector('.pw-rung [data-clip]', { state: 'attached', timeout: 20000 }); await p.waitForTimeout(300);
     // Critical path is the default: the non-critical steps are hidden
     const crit = await p.evaluate(() => [...document.querySelectorAll('.pw-step:not(.crit)')].every(e => getComputedStyle(e).display === 'none'));
     ok(crit, `${L}: Critical path hides the non-critical steps`);
@@ -98,7 +98,7 @@ async function linkOk(href) {
       const R = await p.evaluate(() => { const P = document.querySelector('.pwl-pop'); return P ? { links: [...P.querySelectorAll('a')].map(a => [a.textContent.trim(), a.href]), secs: [...P.querySelectorAll('[data-clip-sec]')].map(s => s.dataset.clipSec), txt: P.innerText } : null; });
       if (R) opened++;
       if (R) for (const [t, h] of R.links) { clipLinks++; const e = await linkOk(h); if (e) clipBad.push(k + ' ' + t + ' ' + e); if (/^(Presentation|Student sheet|Print)/i.test(t) || /#slides|#print|sheet\.pdf$|extra\.pdf$|toytheater|polypad|mathlearningcenter|mathsbot|didax|digital-tools/.test(h)) clipForbidden.push(k + ' ' + t); }
-      if (R && (R.secs.some(s => /TOOLS/.test(s)) || /—/.test(R.txt) || /\bTA\b/.test(R.txt))) clipForbidden.push(k + ' section/wording');
+      if (R && (R.secs.some(s => /TOOLS/.test(s)) || /\u2014/.test(R.txt) || /\bTA\b/.test(R.txt))) clipForbidden.push(k + ' section/wording');
       await p.keyboard.press('Escape');
     }
     ok(clips.length > 0 && opened === clips.length, `${L}: every paperclip opens (${opened} of ${clips.length})`);
@@ -124,7 +124,7 @@ async function linkOk(href) {
     ok(await p.evaluate(() => !!document.querySelector('.as-pop')), `${L}: the Checklist opens`);
     await p.keyboard.press('Escape');
     // a real click on Slides: a new tab on the lesson (the capturing listener is gone after a reload)
-    await p.reload(); await p.waitForSelector('.pw-rung'); await p.click('[data-oc="1"]'); await p.waitForTimeout(200);
+    await p.reload(); await p.waitForSelector('.pw-rung [data-clip]', { state: 'attached' }); await p.click('[data-oc="1"]'); await p.waitForTimeout(200);
     const a = await p.$('.pw-body [data-open-lesson]'), want2 = await a.getAttribute('href');
     const [tab] = await Promise.all([ctx.waitForEvent('page'), a.click()]);
     await tab.waitForLoadState('domcontentloaded').catch(() => { });
@@ -137,7 +137,7 @@ async function linkOk(href) {
     ok(await p.evaluate(() => document.querySelector('.pw-rung').dataset.open === '1'), `${L}: the fold bar opens its grade`);
     // wording and targets
     const txt = await p.evaluate(() => document.getElementById('pw').innerText);
-    ok(!/—/.test(txt) && !/\bTA\b|teaching assistant/i.test(txt) && !/\btests?\b|pre-test|post-test/i.test(txt), `${L}: wording: no em dash, no "TA", no "test"`);
+    ok(!/\u2014/.test(txt) && !/\bTA\b|teaching assistant/i.test(txt) && !/\btests?\b|pre-test|post-test/i.test(txt), `${L}: wording: no em dash, no "TA", no "test"`);
     ok(await p.evaluate(() => [...document.querySelectorAll('.pw-ladder .ll-b, .pw-ladder .as-b, .pw-rh, .pwl-fold')].filter(e => e.offsetParent).every(e => e.getBoundingClientRect().height >= 44)), `${L}: buttons at least 44 px tall`);
     ok(!errs.length, `${L}: no page errors ${JSON.stringify(errs.slice(0, 3))}`);
     await ctx.close();
@@ -152,7 +152,7 @@ async function linkOk(href) {
     await p.goto(B + 'index.html'); await p.waitForSelector('#maTop', { timeout: 30000 });
     await p.click('[data-nav=home]').catch(() => { }); await p.waitForTimeout(300);
     await p.click('[data-pathway=intervention]'); await p.waitForSelector('#maStrands [data-strand]');
-    await p.click('#maStrands [data-strand=geometry]'); await p.waitForSelector('#maStrand .pw-rung', { timeout: 20000 });
+    await p.click('#maStrands [data-strand=geometry]'); await p.waitForSelector('#maStrand .pw-rung [data-clip]', { state: 'attached', timeout: 20000 });
     const h = await p.evaluate(() => ({ before: !!document.querySelector('#maStrand [data-before]'), cards: document.querySelectorAll('#maStrand .pwl-card').length, rows: document.querySelectorAll('#maStrand .pw-body .ll-ls').length, clips: document.querySelectorAll('#maStrand [data-clip]').length }));
     ok(h.before && h.cards >= 4 && h.rows > 10 && h.clips > 0, `${L}: the strand's ladder in the grade level look ${JSON.stringify(h)}`);
     await p.click('#maStrand .pw-rung[data-grade=G1] .pw-rh');

@@ -185,6 +185,7 @@
     el.querySelectorAll('.pw-rung').forEach(li => setOpen(li, openSet.includes(li.dataset.grade)));
     if (el.__pwl) return; el.__pwl = true;
     el.addEventListener('click', e => {
+      ctx = el.__pwlCtx || ctx;
       const v = e.target.closest('[data-view]');
       if (v && el.contains(v) && v.closest('.pw-views')) { const f = v.dataset.view === 'full'; el.dataset.view = f ? 'full' : 'crit';
         el.querySelectorAll('.pw-views [data-view]').forEach(x => x.setAttribute('aria-pressed', String(x === v))); store.set('awsajPathway:view', f ? 'full' : 'crit'); return; }
@@ -208,11 +209,18 @@
     setTimeout(() => st.scrollIntoView({ block: 'center' }), 50);
   }
   // mount a strand's ladder in el (the home app); returns a promise
+  // drawn at once (with the paperclips and HW already loaded, or without them), then again when they arrive
+  const got = {};
   function mount(el, ctx) {
-    const root = ctx.root || '';
+    const root = ctx.root || '', key = el.__pwlKey = {};
+    const draw = () => { const c = Object.assign({ root, clips: got['c' + root] || {}, hw: got['h' + root] || {}, strandHref: id => root + 'lessons/intervention/' + id + '/' }, ctx);
+      el.__pwlCtx = c; el.innerHTML = ladder(c); wire(el, c); };
+    const had = !!(got['c' + root] && got['h' + root]);
+    draw();
     return Promise.all([clipsOf(root), hwOf(root)]).then(([clips, hw]) => {
-      const c = Object.assign({ root, clips, hw, strandHref: id => root + 'lessons/intervention/' + id + '/' }, ctx);
-      el.innerHTML = ladder(c); el.__pwl = false; wire(el, c); goStep(el);
+      got['c' + root] = clips; got['h' + root] = hw;
+      if (!had && el.__pwlKey === key) draw();
+      goStep(el);
       return el;
     });
   }
