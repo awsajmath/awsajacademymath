@@ -897,5 +897,71 @@
       { label: 'G4, 2,342 − 676 = 2,542 − []', params: { grade: 'G4', tier: 3 }, values: { a: 2342, b: 676, c: 2542, op: MINUS, form: 1 }, src: 'Grade 4 · Find missing numbers · You Do: 2,342 − 676 = 2,542 − □ (exact)' }]
   });
 
+  // ------------------------------------------------------------ 10c. complete the part-whole model (boxes in the circles)
+  // "Complete the part-whole model." (K to G2, about 20 lesson problems): the whole on top, the parts below; the parts
+  // to find are answer boxes in their circles (<foreignObject data-slot="i">, meta.slots, like addsub_lessmore).
+  //   teen1   16 is 10 and []                     K
+  //   teen2   16 is [] and []  (10 and the ones)   K, G1
+  //   tens    46 is [] and []  (tens and ones)     G1, G2
+  //   flex    46 is 30 and []  (another split)     G1, G2
+  //   hund    365 is [] and [] (hundreds and the rest)  G2
+  //   flex3   365 is 200 and []                    G2
+  var PW_TIERS = [{ k: 'teen1', simple: 1 }, { k: 'teen2', simple: 1 }, { k: 'tens', simple: 1 }, { k: 'flex' }, { k: 'hund', simple: 1 }, { k: 'flex3' }];
+  function pwModel(whole, p1, p2) {
+    var r = 50, gap = 64, W = 4 * r + gap + 8, wx = W / 2, wy = 4 + r, py = wy + 2.5 * r, x1 = 4 + r, x2 = 4 + 3 * r + gap, body = '', slot = 0;
+    body += '<line x1="' + wx + '" y1="' + wy + '" x2="' + x1 + '" y2="' + py + '" stroke="#222" stroke-width="2"/>';
+    body += '<line x1="' + wx + '" y1="' + wy + '" x2="' + x2 + '" y2="' + py + '" stroke="#222" stroke-width="2"/>';
+    body += circ(wx, wy, r, whole, WHOLE, 'whole');
+    [[x1, p1, 'part1'], [x2, p2, 'part2']].forEach(function (c) {
+      if (c[1] !== '[]') { body += circ(c[0], py, r, c[1], '#fff', c[2]); return; }
+      body += '<g data-part="' + c[2] + '"><circle cx="' + c[0] + '" cy="' + py + '" r="' + r + '" fill="#fff" stroke="#222" stroke-width="2.2"/></g>' +
+        '<foreignObject data-slot="' + (slot++) + '" x="' + (c[0] - 38) + '" y="' + (py - 27) + '" width="76" height="54"></foreignObject>';
+    });
+    return svgWrap(W, py + r + 4, body, 'part-whole model');
+  }
+  Regen.register('addsub_pwmodel', {
+    label: 'Complete the part-whole model', grades: ['K', 'G1', 'G2'], kindParam: 'k',
+    defaults: { K: 1, G1: 2, G2: 4 },
+    tiers: function (P) { return PW_TIERS.filter(function (t) { return ({ K: 'teen1 teen2', G1: 'teen1 teen2 tens flex', G2: 'teen2 tens flex hund flex3' })[P.grade].split(' ').indexOf(t.k) >= 0; }); },
+    defaultTier: function (P, list) { var want = { K: 'teen2', G1: 'tens', G2: 'hund' }[P.grade]; for (var i = 0; i < list.length; i++) if (list[i].k === want) return i; return 1; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 400; tries++) {
+        var w, a;
+        if (t.k === 'teen1' || t.k === 'teen2') { w = ri(r, 11, 19); a = 10; }
+        else if (t.k === 'tens') { w = ri(r, 21, 99); if (w % 10 === 0) continue; a = w - w % 10; }
+        else if (t.k === 'flex') { w = ri(r, 31, 99); if (w % 10 === 0) continue; a = ri(r, 1, Math.floor(w / 10) - 1) * 10; }
+        else if (t.k === 'hund') { w = ri(r, 101, 999); if (w % 100 < 11) continue; a = w - w % 100; }
+        else { w = ri(r, 201, 999); if (w % 100 < 11) continue; a = ri(r, 1, Math.floor(w / 100) - 1) * 100; }
+        return { w: w, a: a, k: t.k };
+      }
+      throw new Error('addsub_pwmodel');
+    },
+    build: function (v, P) {
+      var b = v.w - v.a, W = fmt(v.w), A = fmt(v.a), B = fmt(b), both = v.k === 'teen2' || v.k === 'tens' || v.k === 'hund';
+      var big = v.k === 'hund' || v.k === 'flex3' ? 'hundreds' : 'tens', unit = v.k === 'hund' || v.k === 'flex3' ? 100 : 10;
+      var steps = both ? [
+        { text: 'Look at the whole: ' + W + '.', change: 'whole ' + W, say: 'The whole is ' + W + '.' },
+        { text: 'One part is the ' + big + '.', change: A, say: W + ' has ' + Math.floor(v.w / unit) + ' ' + (unit === 100 ? 'hundreds' : 'tens') + '. That is ' + A + '.' },
+        { text: 'The other part is the rest.', change: B, say: W + ' is ' + A + ' and ' + B + '.' },
+        { text: 'Write both parts.', change: A + ' and ' + B, say: A + ' + ' + B + ' = ' + W + '.' }] : [
+        { text: 'Look at the whole and the part.', change: 'whole ' + W + ', part ' + A, say: 'The whole is ' + W + '. One part is ' + A + '.' },
+        { text: 'Take the part from the whole.', change: W + ' − ' + A + ' = ' + B, say: 'What do we add to ' + A + ' to make ' + W + '?' },
+        { text: 'Write the missing part.', change: B, say: W + ' is ' + A + ' and ' + B + '.' }];
+      var wrong = v.k === 'flex' || v.k === 'flex3' ? fmt(v.w % unit) + ' = wrote only the ' + (unit === 100 ? 'tens and ones' : 'ones') + '; ' + A + ' and ' + fmt(v.w % unit) + ' make ' + fmt(v.a + v.w % unit) + ', not ' + W + '.'
+        : v.k === 'teen1' ? fmt(v.w - 1) + ' = counted the whole, not the part.'
+        : Math.floor(v.w / unit) !== b ? Math.floor(v.w / unit) + ' and ' + B + ' = wrote the digit, not its value: ' + Math.floor(v.w / unit) + ' ' + (unit === 100 ? 'hundreds' : 'tens') + ' is ' + A + '.'
+        : W + ' = wrote the whole in a part circle; the parts are ' + A + ' and ' + B + '.';
+      return {
+        prompt: 'Complete the part-whole model.', frame: '', picture: pwModel(W, both ? '[]' : A, '[]'),
+        ans: both ? [A, B] : [B], join: ' and ', steps: steps, mistake: wrong,
+        meta: { w: v.w, a: v.a, max: v.w, slots: both ? 2 : 1, answerText: both ? A + ' and ' + B : B }
+      };
+    },
+    demo: [
+      { label: 'K, 16 is 10 and []', params: { grade: 'K', tier: 0 }, values: { w: 16, a: 10, k: 'teen1' }, src: 'KG · Understand 14, 15 and 16 · "Complete the part-whole model. 16 is 10 and []." (exact)' },
+      { label: 'G1, 48 in tens and ones', params: { grade: 'G1', tier: 2 }, values: { w: 48, a: 40, k: 'tens' }, src: 'Grade 1 · Partition numbers to 100 · "Complete the part-whole model." 40 and 8 (exact)' },
+      { label: 'G1, 46 is 30 and []', params: { grade: 'G1', tier: 3 }, values: { w: 46, a: 30, k: 'flex' }, src: 'Grade 1 · Flexibly partition numbers · "Complete the part-whole model. 46 = 30 + []" (exact)' }]
+  });
+
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'addsub' };
 })(typeof window !== 'undefined' ? window : this);

@@ -1074,9 +1074,12 @@
   }
   function tierFor(type, params, n) {
     var P = norm(params), list = tiersFor(type, P), want = band(n), best = -1, bestHits = 0, near = 0, nearGap = 1e9;
+    // a type with a kindParam (addsub_pwmodel k: tens, flex ...): the lesson's own kind keeps only the tiers of that kind
+    var kp = T[type].kindParam, kind = function (i) { return !kp || P[kp] == null || list[i][kp] === P[kp]; };
     // the answer form (circle or write) does not change the numbers: size the tiers the same either way
     P = Object.assign({}, P); delete P.form; delete P.which;
     for (var i = 0; i < list.length; i++) {
+      if (!kind(i)) continue;
       var hits = 0, gap = 1e9;
       for (var sd = 1; sd <= 4; sd++) {
         try {

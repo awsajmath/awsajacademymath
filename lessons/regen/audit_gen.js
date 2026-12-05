@@ -5,8 +5,11 @@
 const R = require('./regen.js');
 // the problem families register their types too (lessons/regen/types/*.js)
 const fs = require('fs'), path = require('path');
-const TD = path.join(__dirname, 'types');
-if (fs.existsSync(TD)) for (const f of fs.readdirSync(TD).filter((f) => /^[a-z0-9]+\.js$/.test(f)).sort()) require(path.join(TD, f));
+// and the strands (a CPV lesson problem can match a strand type: Complete the part-whole model, addsub_pwmodel)
+for (const dir of ['types', 'strands']) {
+  const TD = path.join(__dirname, dir);
+  if (fs.existsSync(TD)) for (const f of fs.readdirSync(TD).filter((f) => /^[a-z0-9]+\.js$/.test(f)).sort()) require(path.join(TD, f));
+}
 let input = '';
 process.stdin.on('data', (d) => { input += d; });
 process.stdin.on('end', () => {
