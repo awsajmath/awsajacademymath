@@ -27,6 +27,11 @@ before a paper spills onto a second page. What it follows from paper.js:
     (a 20 mm dot card beside a 20 mm box in a third-width card: 34.5 mm tall, it was 55.3), else, and always in G3 to G5,
     the picture on its own line above the answer; without pic_mm (as landed at 7c536cfe4) it is an ordinary drawing, so
     the card is not a quick fact and its block is not the facts grid;
+  * a work item's words between its blocks (5 Dec, paper.js workParts; before, the player dropped them, and a fraction or
+    a box outside a block lost its element): its run-on words before the first block with no box in them ("Write 7
+    tenths" <br> "as a decimal.") are on the question line, a <br> starting a line of it, a stacked fraction making its
+    line about 5 mm taller (not yet measured in a browser); any other run ("<box> sides.") is an answer line of its own;
+    a choice that is one mixed number given as data-v round its .frac is drawn stacked like data-fr (paper.js frOf);
   * paper.js measures each card's height in its grid row, so a card counts at its row's height (CAL stretch): a drawing
     adds its height on top of the row's tallest card without drawings, not on top of its own card;
   * the paper goes onto 2 pages when no mix of columns fits (need > room + 1 mm) or a drawing is too narrow to keep its
@@ -190,7 +195,31 @@ def dom(h):
 
 
 def plain(x):
-    return re.sub(r'</?[a-zA-Z][^>]*>', '', str(x if x is not None else '')).replace('&nbsp;', ' ').replace('&lt;', '<').replace('&gt;', '>').replace('&amp;', '&').strip()
+    """paper.js plain0: the tags stripped; &nbsp; &lt; &gt;, character references (&#8202;) and &amp; read as characters."""
+    s = re.sub(r'</?[a-zA-Z][^>]*>', '', str(x if x is not None else '')).replace('&nbsp;', ' ').replace('&lt;', '<').replace('&gt;', '>')
+    s = re.sub(r'&#(\d+);', lambda m: chr(int(m.group(1))), s)
+    s = re.sub(r'&#x([0-9a-fA-F]+);', lambda m: chr(int(m.group(1), 16)), s)
+    return s.replace('&amp;', '&').strip()
+
+
+def fr_of(x):
+    """paper.js frOf: the value of a choice that is ONE stacked fraction (data-fr="3/4"; a mixed number may come as
+    data-v="1 4/8" round its .frac, 5 Dec), else ''. frFace draws it stacked."""
+    x = str(x if x is not None else '')
+    m = re.search(r'data-fr="([^"]+)"', x) or ('class="frac"' in x and re.search(r'data-v="((?:\d+ )?\d+/\d+)"', x))
+    return m.group(1) if m else ''
+
+
+def plain_ch(x):
+    """paper.js plain: a choice's words; one stacked fraction reads 1/2, not 12."""
+    t, fr = plain(x), fr_of(x)
+    return fr if fr and re.sub(r'\s', '', t) == re.sub(r'[\s/]', '', fr) else t
+
+
+def fr_face(x):
+    """paper.js frFace: (whole, top, bottom) of a choice drawn as a stacked fraction, else None."""
+    m = re.match(r'(?:(\d+) )?(\d+)/(\d+)$', fr_of(x))
+    return (m.group(1) or '', m.group(2), m.group(3)) if m else None
 
 
 def is_svg(x): return bool(re.match(r'^\s*<svg[\s>]', str(x or ''), re.I))
@@ -276,6 +305,9 @@ class Card:
         young = grade in ('PK', 'K') and CAL['young_font']   # paper.js --pf and --lf: 17 and 19 pt for PK4 and K, else 15 and 17
         self.pf, self.lf = (17, 19) if young else (15, 17)
         self.prompt = plain(it.get('prompt'))
+        # the question line (paper.js .pp-pr): the prompt and the work's run-on words (workParts lead), as its lines (a
+        # <br> starts a line; a stacked fraction is its wider number); head_x: a stacked fraction makes its line taller
+        self.head, self.head_x, self.head_text = [self.prompt], 0.0, self.prompt
         self.figs = []            # [fig]
         self.fpic = None          # a quick fact's small picture: (height mm, aspect)
         self.side = bool(CAL['fside']) and grade in ('PK', 'K', 'G1', 'G2')   # paper.js body.pfside: picture beside the box
@@ -295,7 +327,7 @@ class Card:
                 if f: self.figs.append(f)
             self._answer(it)
         self.plain = not self.figs and not any(a[0] in ('ol', 'circle', 'pcx', 'clk', 'wl', 'chs') for a in self.ans)
-        fill = self.prompt in ('Fill in the box.', 'Write <, > or =.')
+        fill = self.head_text in ('Fill in the box.', 'Write <, > or =.')
         self.fact = 1 if self.plain and not fill and self.line <= 18 else 2 if self.plain and fill and self.line <= 40 else 0
         w = 0
         for f in self.figs: w = max(w, fig_minw(f))
@@ -350,8 +382,7 @@ class Card:
 
     def _work(self, svg, work):
         root = dom((f'<div class="vis">{svg}</div>' if svg else '') + work)
-        for el in root.kids:
-            if el.tag is None: continue
+        for el in self._blocks(root, root.kids[0] if svg and root.kids else None):
             if 'vis' in el.cls() or el.tag == 'svg':
                 svs = [el] if el.tag == 'svg' else self._top_svgs(el)
                 for sv in svs:
@@ -391,6 +422,57 @@ class Card:
             self.ans.append(('aline', items))
             text = el.textc()
             self.line = max(self.line, len(text) + 4 * cells)
+
+    _BLOCK = re.compile(r'(p|div|ul|ol|table|h[1-6]|svg)$', re.I)
+
+    def _blocks(self, root, pic):
+        """paper.js workParts (5 Dec): the work's blocks in order. The run-on words before the work's first block (pic:
+        the item's own drawing, before the work, does not count), with no answer box, word to circle or drawing in them,
+        finish the question line (lead: "Write 7 tenths" <br> "as a decimal.", "Is" "1/2 shaded? Circle."); any other run
+        of words between the blocks is one answer line of its own ("<box> sides."), its <br>s at either end dropped.
+        Before, only the elements were read: the text between them was not printed."""
+        out, run = [], []
+
+        def end():
+            br = bool(run) and run[0].tag == 'br'
+            while run and run[0].tag == 'br': run.pop(0)
+            while run and run[-1].tag == 'br': run.pop()
+            if any(k.tag is not None or k.text.strip() for k in run):
+                p = _Node('p'); p.kids = list(run)
+                answer = p.find(lambda z: z.tag == 'svg' or 'box' in z.cls() or 'pick' in z.cls())
+                if all(b is pic for b in out) and not answer: self._lead(p, br)
+                else: out.append(p)
+            run.clear()
+        for k in root.kids:
+            if k.tag is not None and Card._BLOCK.match(k.tag): end(); out.append(k)
+            else: run.append(k)
+        end()
+        return out
+
+    def _lead(self, p, br):
+        """The run-on words on the question line (paper.js card: .pp-pr holds the prompt, then the lead): its lines grow."""
+        segs = [''] if br else [self.head.pop() + ' ']
+        frac = False
+
+        def walk(n):
+            nonlocal frac
+            for k in n.kids:
+                if k.tag is None: segs[-1] += k.text
+                elif k.tag == 'br': segs.append('')
+                elif 'sfrac' in k.cls():                  # stacked: as wide as its wider number, its line taller
+                    frac = True; segs[-1] += max((z.textc().strip() for z in k.kids if z.tag is not None), key=len, default='')
+                else: walk(k)
+        walk(p)
+        self.head += [re.sub(r'[ \t\n\r\f]+', ' ', s).strip() for s in segs]
+        self.head_text = self.prompt + ("" if br else " ") + p.textc()
+        if frac: self.head_x = max(self.head_x, 2 * 1.05 * self.pf * PT + .5 - 1.2 * self.pf * PT)
+
+    def _head_lines(self, width):
+        """Lines of the question line wrapped at width mm."""
+        return sum(nlines(s, width, 'andika-700', self.pf) for s in self.head)
+
+    def _head_h(self, L):
+        return max(8, L * self.pf * 1.2 * PT + .5 + self.head_x)
 
     @staticmethod
     def _top_svgs(el):
@@ -448,10 +530,10 @@ class Card:
         """A stacked fraction choice's width in .pp-circle (paper.js frFace): the rule .pp-circle span {padding: 0 2mm}
         pads the choice's span, its .pp-fr span and its .frac span alike (12 mm), plus .frac's margin and its digits'
         padding (.15em each side, each), the whole number and the wider of top and bottom."""
-        m = re.search(r'data-fr="(?:(\d+) )?(\d+)/(\d+)"', str(c))
+        m = fr_face(c)
         if not m: return 24
         e = pt * PT
-        return 12 + .6 * e + tw(m.group(1) or '', 'andika-400', pt) + max(tw(m.group(2), 'andika-400', pt), tw(m.group(3), 'andika-400', pt))
+        return 12 + .6 * e + tw(m[0], 'andika-400', pt) + max(tw(m[1], 'andika-400', pt), tw(m[2], 'andika-400', pt))
 
     def ans_h(self, a, inner, dw, gf=False, cw=None):
         """(height, [(minimum, full) of its picture choices]) of one answer block."""
@@ -471,13 +553,13 @@ class Card:
             for c in a[1]:
                 if is_svg(c):
                     f = _svg_info(c) or {'ar': 1}; tot += max(7, min(30, min(30, inner - 10) / f['ar']))
-                elif 'data-fr' in str(c): tot += max(7, 2 * self.lf * 1.05 * PT + .5)
+                elif fr_face(c): tot += max(7, 2 * self.lf * 1.05 * PT + .5)
                 else: tot += max(7, nlines(plain(c), inner - 10, 'andika-400', self.lf) * lhh)
             return tot + .8 * (len(a[1]) + 1) + CAL['ol_add'] * len(a[1]), []
         if k in ('circle', 'chs'):
             pt = self.lf * 1.6; its = []
             for c in a[1]:
-                if 'data-fr' in str(c):
+                if fr_face(c):
                     its.append((self._fr_w(c, pt), 2 * pt * 1.05 * PT + .5, None, None, None))
                 else:
                     s = plain(c); w = tw(s, 'andika-400', pt) + 4
@@ -510,8 +592,8 @@ class Card:
         dw = self.dw
         if self.fact == 1:
             return self._fact1(inner, dw, False, 3, 1.2) + 5 + CAL['fact1_add'], [], False
-        L = nlines(self.prompt, inner - 10.5, 'andika-700', self.pf) if self.prompt else 1
-        ch = max(8, L * self.pf * 1.2 * PT + .5)
+        L = self._head_lines(inner - 10.5)
+        ch = self._head_h(L)
         rest, figs, narrow = 5 + ch + CAL['card_add'], [], False
         if self.fpic: rest += 1.2 + self.fpic[0]
         for f in self.figs:
@@ -522,7 +604,7 @@ class Card:
         return rest, figs, narrow
 
     def _fact1(self, inner, dw, gf, cgap, rgap):
-        chw = 8 + 2.5 + tw(self.prompt, 'andika-700', self.pf)
+        chw = 8 + 2.5 + max(tw(s, 'andika-700', self.pf) for s in self.head)
         its = []
         for a in self.ans:
             if a[0] == 'aline': its += self.aline_items(a[1], dw, gf)
@@ -535,19 +617,19 @@ class Card:
         if chw + cgap + minc <= inner + .01 and not self.fpic:   # a picture (100% wide) puts the answer on its own line
             rem = inner - chw - cgap
             ah = flow([(min(w, rem) if t is None else w, h, t, f, p) for w, h, t, f, p in its], rem, 2, .5 if gf else 1) if its else 0
-            return max(8, ah)
-        L = nlines(self.prompt, inner - 10.5, 'andika-700', self.pf)
+            return max(self._head_h(len(self.head)), ah)
+        L = self._head_lines(inner - 10.5)
         if self.fpic and self.side:
             # PK4 to G2 (paper.js .pfside): the prompt on its own line (flex-basis 100%), then the picture (its own width,
             # at most the card's) and the answer line (flex: 1) on one line, centered, when the picture, the column gap
             # and the answer line's widest item fit the card; else the picture centered on its own line, the answer below
             pw = min(self.fpic[0] * self.fpic[1], inner)
-            ch = max(8, L * self.pf * 1.2 * PT + .5)
+            ch = self._head_h(L)
             if pw + cgap + minc <= inner + .01:
                 rem = inner - pw - cgap
                 ah = flow([(min(w, rem) if t is None else w, h, t, f, p) for w, h, t, f, p in its], rem, 2, .5 if gf else 1) if its else 0
                 return ch + rgap + max(self.fpic[0], ah)
-        ch = max(8, L * self.pf * 1.2 * PT + .5) + (rgap + self.fpic[0] if self.fpic else 0)
+        ch = self._head_h(L) + (rgap + self.fpic[0] if self.fpic else 0)
         ah = flow([(min(w, inner) if t is None else w, h, t, f, p) for w, h, t, f, p in its], inner, 2, .5 if gf else 1) if its else 0
         return ch + rgap + ah
 
@@ -557,7 +639,7 @@ class Card:
         gives a card at least this width (2 quick-fact columns, or the full row)."""
         dw = (20 if young else 12) if gf else self.dw
         pad = 5 if gf else 4 if any(a[0] == 'clk' for a in self.ans) else 7
-        w = 8 + 2.5 + max([tw(x, 'andika-700', self.pf) for x in pieces(self.prompt)] or [0])
+        w = 8 + 2.5 + max([tw(x, 'andika-700', self.pf) for s in self.head for x in pieces(s)] or [0])
         for a in self.ans:
             if a[0] == 'aline':
                 for iw, _, t, f, p in self.aline_items(a[1], dw, gf):
@@ -570,7 +652,7 @@ class Card:
                     if not is_svg(c): w = max(w, 10 + max([tw(x, 'andika-400', self.lf) for x in pieces(plain(c))] or [0]))
             elif a[0] in ('circle', 'chs'):
                 for c in a[1]:
-                    if 'data-fr' in str(c) and a[0] == 'circle': w = max(w, self._fr_w(c, self.lf * 1.6))
+                    if fr_face(c) and a[0] == 'circle': w = max(w, self._fr_w(c, self.lf * 1.6))
                     elif not is_svg(c): w = max(w, max([tw(x, 'andika-400', self.lf * 1.6) for x in pieces(plain(c))] or [0]) + 4)
         return max(w + pad, self.fpic[0] * self.fpic[1] + 5 if self.fpic else 0)    # paper.js data-pw
 
@@ -579,8 +661,8 @@ class Card:
         dw = 20 if young else 12
         if self.fact == 1:
             return self._fact1(inner, dw, True, 2, .8) + 3.4 + CAL['gf_add']
-        L = nlines(self.prompt, inner - 10.5, 'andika-700', self.pf) if self.prompt else 1
-        ch = max(8, L * self.pf * 1.2 * PT + .5) + (.8 + self.fpic[0] if self.fpic else 0)
+        L = self._head_lines(inner - 10.5)
+        ch = self._head_h(L) + (.8 + self.fpic[0] if self.fpic else 0)
         ah = 0
         for a in self.ans:
             ah += self.ans_h(a, inner, dw, gf=True)[0]
@@ -764,7 +846,7 @@ def _ans_text(it):
     i = a if isinstance(a, int) and not isinstance(a, bool) else -1
     if 0 <= i < len(ch):
         if it.get('kind') == 'circle':
-            return plain(it.get('paper_answer') or str(i + 1)) if is_svg(ch[i]) else plain(ch[i])
+            return plain(it.get('paper_answer') or str(i + 1)) if is_svg(ch[i]) else plain_ch(ch[i])
         return 'ABCDEFGH'[i]
     a = it.get('paper_answer') if it.get('paper_answer') not in (None, '') else a
     return '' if a is None else plain(a)
