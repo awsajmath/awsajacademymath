@@ -183,7 +183,10 @@
     // counting objects
     const last = src.steps.length ? nums(src.steps[src.steps.length - 1].text + ' ' + src.steps[src.steps.length - 1].change) : [];
     const cnt = an[0] != null ? an[0] : last[last.length - 1];
-    if (/how many|count/.test(low) && cnt != null && Number.isInteger(cnt) && cnt > 0 && cnt <= 40) return { kind: 'count', n: cnt };
+    const picM = () => ({ kind: 'pic', pic: src.pic, acts: picActs(src.pic, src.steps, A), ans: ansCore(A) });
+    if (/how many|count/.test(low) && cnt != null && Number.isInteger(cnt) && cnt > 0 && cnt <= 40) return src.pic && src.pic.objs.length === cnt ? picM() : { kind: 'count', n: cnt };
+    // a problem about its own picture: the steps play on the card's picture
+    if (src.pic) return picM();
     // otherwise: the problem's numbers as boxes, each lit when its step uses it
     const chips = ints(pn.length ? pn : nums(S)).slice(0, 8);
     return { kind: 'chips', list: chips, ans: A || (last.length ? fmt(last[last.length - 1]) : '') };
@@ -217,6 +220,213 @@
       if (/^#(2f6fd0|1565c0|1f5fa8|1e6fd9)$/.test(f)) xs.push(+v); else if (/^#(d62828|d32f2f|c0392b|c62828)$/.test(f)) ys.push(+v); });
     if (xs.length < 2 || ys.length < 2) return null;
     return { x: [Math.min(0, ...xs), Math.max(...xs)], y: [Math.min(0, ...ys), Math.max(...ys)] };
+  }
+  /* ---------------------------------------------------------------- the card's own picture (Tim, 4 and 5 Dec: steps use the picture)
+     A problem about its own picture ("Look at the 3 shapes", "Circle the square", "Count each plate") that has no number
+     picture of its own plays on a copy of the card's picture: the objects in it are found (shapes that overlap are one
+     object: a plate with its candies, a box with its word), and each step lights what it names: "count" numbers the
+     objects one by one under each, "circle / find / point to" rings the object named (its word, its number, its shape,
+     the tallest / most ...), "look / read / name each" outlines every object (with the shape's name for "name"); the last
+     step rings the answer in green. */
+  const SHAPE_W = ['triangle', 'square', 'rectangle', 'circle', 'oval', 'pentagon', 'hexagon', 'octagon', 'rhombus', 'star', 'heart', 'kite', 'trapezium', 'semicircle'];
+  function picOf(vis) {
+    const sv = vis && vis.querySelector('svg'); if (!sv) return null;
+    const vb = sv.viewBox && sv.viewBox.baseVal && sv.viewBox.baseVal.width ? sv.viewBox.baseVal : null; if (!vb) return null;
+    // measure a copy laid out off screen at one px per unit (the card may be on a slide that is not shown)
+    const box = document.createElement('div'); box.style.cssText = 'position:fixed;left:-20000px;top:0;visibility:hidden;pointer-events:none';
+    const c = sv.cloneNode(true); c.setAttribute('width', vb.width); c.setAttribute('height', vb.height); c.style.cssText = 'width:' + vb.width + 'px;height:' + vb.height + 'px;max-width:none;max-height:none;display:block';
+    box.appendChild(c); document.body.appendChild(box);
+    try {
+      const R = c.getBoundingClientRect(); if (!R.width) return null;
+      const kx = vb.width / R.width, ky = vb.height / R.height;
+      const bb = el => { const r = el.getBoundingClientRect(); return { x: vb.x + (r.left - R.left) * kx, y: vb.y + (r.top - R.top) * ky, w: r.width * kx, h: r.height * ky }; };
+      const LEAF = 'circle, ellipse, rect, polygon, polyline, path, line, text, image, use, svg';
+      // the shapes drawn right in the picture; a picture inside it (a nested svg) is one shape
+      // a big picture inside the picture (a nested svg over most of it) is opened up: its own shapes are the leaves
+      const open = new Set([c]);
+      for (let grew = true; grew;) { grew = false; c.querySelectorAll('svg').forEach(n => { if (open.has(n) || !open.has(n.parentElement.closest('svg'))) return;
+        const b = bb(n); if (b.w * b.h > vb.width * vb.height * 0.3) { open.add(n); grew = true; } }); }
+      const leaves = [...c.querySelectorAll(LEAF)].filter(e => !open.has(e) && open.has(e.parentElement.closest('svg')) && !e.closest('defs, clipPath, mask, marker, pattern, symbol'));
+      const area = vb.width * vb.height, items = [];
+      leaves.forEach(e => {
+        const b = bb(e); if (b.w < 1 && b.h < 1) return;
+        const tg = e.tagName.toLowerCase();
+        if ((b.w * b.h > area * 0.5 && /^(rect|image)$/.test(tg)) || (b.w > vb.width * 0.9 && b.h < vb.height * 0.1 && tg !== 'text') || (b.h > vb.height * 0.6 && b.w < vb.width * 0.02 && /^(line|path|polyline)$/.test(tg))) return;     // the background, a frame, a base line
+        items.push({ e, b, tag: e.tagName.toLowerCase() }); });
+      if (!items.length || items.length > 400) return null;
+      // a chart or a grid of cells: the empty (white) cells and the axis numbers are not things to find or count
+      const fillOf = e => { const f = getComputedStyle(e).fill || ''; return /^none$|rgba\([^)]*,\s*0\)/.test(f) ? 'none' : f; };
+      if (items.filter(i => i.tag === 'rect').length > 12) {
+        const keep = items.filter(i => i.tag !== 'rect' || !/^(none|rgb\(255, 255, 255\))$/.test(fillOf(i.e)));
+        if (keep.some(i => i.tag === 'rect')) items.splice(0, items.length, ...keep);
+      }
+      const numT = items.filter(i => i.tag === 'text' && /^-?\d+$/.test(i.e.textContent.trim()));
+      const axis = new Set(); numT.forEach(i => { const sx = numT.filter(j => Math.abs((j.b.x + j.b.w) - (i.b.x + i.b.w)) < 3), sy = numT.filter(j => Math.abs(j.b.y - i.b.y) < 3);
+        if (sx.length >= 5) sx.forEach(j => axis.add(j)); if (sy.length >= 5 && sy.length === numT.length && numT.length > 6) sy.forEach(j => axis.add(j)); });
+      if (axis.size) items.splice(0, items.length, ...items.filter(i => !axis.has(i)));
+      if (!items.length) return null;
+      // a fill's colour (a gradient: its middle stop)
+      const colorOf = e => { let f = getComputedStyle(e).fill || ''; const u = /url\(["']?#([^"')]+)/.exec(f);
+        if (u) { const g = c.querySelector('#' + CSS.escape(u[1])) || document.getElementById(u[1]), st = g ? [...g.querySelectorAll('stop')] : [];
+          f = st.length ? getComputedStyle(st[Math.floor(st.length / 2)]).stopColor : ''; }
+        return colorName(f); };
+      // shapes that overlap are one object (union-find)
+    const group = tol => {
+      const par = items.map((_, i) => i), f = i => par[i] === i ? i : (par[i] = f(par[i]));
+      const ov = (a, b) => Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x) > tol && Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y) > tol;
+      // touching (tol < 0): only shapes of the same fill join (the blocks of one column, not the next column)
+      const fl = items.map(i => i.tag === 'text' ? 'text' : fillOf(i.e)), strict = (a, b) => Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x) > 0.5 && Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y) > 0.5;
+      for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++)
+        if (tol >= 0 ? ov(items[i].b, items[j].b) : strict(items[i].b, items[j].b) || (fl[i] === fl[j] && fl[i] !== 'text' && ov(items[i].b, items[j].b))) par[f(i)] = f(j);
+      const groups = {}; items.forEach((it, i) => (groups[f(i)] = groups[f(i)] || []).push(it));
+      return Object.values(groups).map(g => {
+        const x0 = Math.min(...g.map(i => i.b.x)), y0 = Math.min(...g.map(i => i.b.y)), x1 = Math.max(...g.map(i => i.b.x + i.b.w)), y1 = Math.max(...g.map(i => i.b.y + i.b.h));
+        const label = g.filter(i => i.tag === 'text').map(i => i.e.textContent.trim()).join(' ').trim();
+        const shapes = g.filter(i => i.tag !== 'text');
+        // how many things are on it: the shapes that overlap each other, without the biggest one (a plate, a box) when it holds them
+        let n = shapes.length, sub = shapes.length ? [shapes] : [];
+        if (shapes.length > 1) { const big = shapes.reduce((m, i) => i.b.w * i.b.h > m.b.w * m.b.h ? i : m), rest = shapes.filter(i => i !== big);
+          const pr = rest.map((_, i) => i), ff = i => pr[i] === i ? i : (pr[i] = ff(pr[i]));
+          for (let i = 0; i < rest.length; i++) for (let j = i + 1; j < rest.length; j++) if (ov(rest[i].b, rest[j].b)) pr[ff(i)] = ff(j);
+          const sg = {}; rest.forEach((it, i) => (sg[ff(i)] = sg[ff(i)] || []).push(it)); sub = Object.values(sg); n = sub.length; }
+        const parts = sub.map(g2 => { const bx = g2.reduce((m, i) => i.b.w * i.b.h > m.b.w * m.b.h ? i : m);
+          const X0 = Math.min(...g2.map(i => i.b.x)), Y0 = Math.min(...g2.map(i => i.b.y));
+          return { x: X0, y: Y0, w: Math.max(...g2.map(i => i.b.x + i.b.w)) - X0, h: Math.max(...g2.map(i => i.b.y + i.b.h)) - Y0, color: colorOf(bx.e) }; });
+        const big0 = shapes.length ? shapes.reduce((m, i) => i.b.w * i.b.h > m.b.w * m.b.h ? i : m) : null;
+        return { x: x0, y: y0, w: x1 - x0, h: y1 - y0, label, n, parts, color: big0 ? colorOf(big0.e) : '', shape: shapes.length === 1 ? shapeName(shapes[0], bb) : '' };
+      }).filter(o => o.w * o.h > area * 0.0008 || o.label);
+    };
+      // too many small pieces (cubes in a rod, the squares of a block): pieces that touch are one object too
+      let objs = group(0.5); if (objs.length > 30) objs = group(-1.5); if (objs.length > 30) objs = group(-Math.max(vb.width, vb.height) * 0.012);
+      if (objs.length < 1 || objs.length > 30) return null;
+      // reading order: rows (by the middle), then left to right
+      const hMed = objs.map(o => o.h).sort((a, b) => a - b)[Math.floor(objs.length / 2)];
+      objs.sort((a, b) => Math.abs((a.y + a.h / 2) - (b.y + b.h / 2)) > hMed * 0.6 ? (a.y + a.h / 2) - (b.y + b.h / 2) : a.x - b.x);
+      const parts = [].concat(...objs.map(o => o.parts)).filter(q => q.w * q.h > area * 0.0004);
+      parts.sort((a, b) => Math.abs((a.y + a.h / 2) - (b.y + b.h / 2)) > Math.min(a.h, b.h) * 0.6 ? (a.y + a.h / 2) - (b.y + b.h / 2) : a.x - b.x);
+      objs.forEach(o => { delete o.parts; });
+      return { vb: [vb.x, vb.y, vb.width, vb.height], inner: sv.innerHTML, objs, parts };
+    } catch (e) { return null; } finally { box.remove(); }
+  }
+  // a fill colour's everyday name (for "Find a red button", "Count the blue ones")
+  const COLW = ['red', 'orange', 'yellow', 'green', 'blue', 'purple', 'pink', 'brown', 'black', 'white', 'grey', 'gray'];
+  function colorName(f) {
+    const m = /rgba?\(\s*(\d+)[,\s]+(\d+)[,\s]+(\d+)(?:[,\s/]+([\d.]+))?/.exec(f || ''); if (!m || (m[4] != null && +m[4] < 0.3)) return '';
+    const r = m[1] / 255, g = m[2] / 255, b = m[3] / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, d = mx - mn;
+    if (d < 0.12) return l > 0.85 ? 'white' : l < 0.2 ? 'black' : 'grey';
+    let h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; h = (h * 60 + 360) % 360;
+    if ((h < 15 || h >= 330) && l > 0.6) return 'pink';
+    if (h < 15 || h >= 345) return 'red';
+    if (h < 45) return l < 0.4 ? 'brown' : 'orange';
+    if (h < 70) return 'yellow';
+    if (h < 170) return 'green';
+    if (h < 255) return 'blue';
+    if (h < 300) return 'purple';
+    return 'pink';
+  }
+  function shapeName(it, bb) {
+    if (it.tag === 'svg' && bb) {           // a small picture of one shape: its biggest shape
+      const k = [...it.e.querySelectorAll('circle, ellipse, rect, polygon, polyline')].map(e => ({ e, tag: e.tagName.toLowerCase(), b: bb(e) })).sort((a, b) => b.b.w * b.b.h - a.b.w * a.b.h)[0];
+      return k ? shapeName(k) : '';
+    }
+    const e = it.e, t = it.tag, b = it.b, sq = Math.abs(b.w - b.h) <= Math.max(b.w, b.h) * 0.08;
+    if (t === 'circle') return 'circle';
+    if (t === 'ellipse') return sq ? 'circle' : 'oval';
+    if (t === 'rect') return sq ? 'square' : 'rectangle';
+    if (t === 'polygon' || t === 'polyline') { const n = ((e.getAttribute('points') || '').trim().split(/[\s,]+/).length / 2) | 0;
+      return ({ 3: 'triangle', 4: sq ? 'square' : 'rectangle', 5: 'pentagon', 6: 'hexagon', 8: 'octagon', 10: 'star' })[n] || ''; }
+    return '';
+  }
+  // what each step does on the picture
+  function picActs(pic, steps, ans) {
+    const O = pic.objs, all = O.map((_, i) => i), acts = [];
+    let lastRing = [], lastP = false;
+    const norm = s => String(s || '').toLowerCase().replace(/[“”"'‘’.,!?:;]/g, ' ').replace(/\s+/g, ' ').trim();
+    const byLabel = toks => all.filter(i => O[i].label && toks.some(t => norm(O[i].label) === t));
+    // "circle" the verb ("Circle the square", "Circle 5") is not the shape
+    const noVerb = t => t.replace(/(^|[.!?]\s*)circle\b/g, '$1').replace(/\bcircle(?=\s+(the|a|an|both|all|each|it|them|one|your|true|false|yes|no|\d|[“"‘']))/g, '');
+    const SIDES = { triangle: 3, square: 4, rectangle: 4, rhombus: 4, kite: 4, trapezium: 4, pentagon: 5, hexagon: 6, octagon: 8 };
+    const byShape = t => { t = noVerb(t); const w = SHAPE_W.filter(s => new RegExp('\\b' + s + 's?\\b').test(t)); if (w.length) return all.filter(i => w.includes(O[i].shape));
+      const sd = /(\d+)\s+(?:straight\s+)?sides/.exec(t); if (sd) { const r = all.filter(i => SIDES[O[i].shape] === +sd[1]); return /all the same|equal/.test(t) ? r.filter(i => O[i].shape !== 'rectangle') : r; }
+      if (/\bno (straight )?sides|curved?\b|round\b/.test(t)) return all.filter(i => /circle|oval|semicircle/.test(O[i].shape));
+      return []; };
+    const most = t => { const m = /\b(tallest|highest|longest|biggest|largest|most|shortest|lowest|smallest|fewest|least)\b/.exec(t); if (!m) return [];
+      const k = m[1], v = i => /tall|high|short|low/.test(k) ? O[i].h : /long/.test(k) ? O[i].w : /most|fewest|least/.test(k) ? O[i].n : O[i].w * O[i].h;
+      const big = /tallest|highest|longest|biggest|largest|most/.test(k), best = big ? Math.max(...all.map(v)) : Math.min(...all.map(v));
+      const r = all.filter(i => Math.abs(v(i) - best) < 0.5); return r.length < all.length ? r : []; };
+    // base ten: rods (tens) are long, cubes (ones) small and square, flats (hundreds) big and square
+    const byKind = t => { const sq = i => Math.abs(O[i].w - O[i].h) <= Math.max(O[i].w, O[i].h) * 0.25, A0 = i => O[i].w * O[i].h;
+      const maxA = Math.max(...all.map(A0));
+      let r = /\b(rods?|tens|sticks?|towers?)\b/.test(t) ? all.filter(i => Math.max(O[i].w, O[i].h) > 3 * Math.min(O[i].w, O[i].h))
+        : /\b(cubes?|ones)\b/.test(t) ? all.filter(i => sq(i) && A0(i) < maxA * 0.2)
+        : /\b(flats?|hundreds)\b/.test(t) ? all.filter(i => sq(i) && A0(i) >= maxA * 0.5) : [];
+      return r.length && r.length < all.length ? r : []; };
+    const NW = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+    const numWords = l => l.concat(l.map(x => NW[+x] || (NW.indexOf(x) >= 0 ? String(NW.indexOf(x)) : '')).filter(Boolean));
+    const quoted = t => [...t.matchAll(/[“"‘']([^”"’']{1,20})[”"’']/g)].map(m => norm(m[1]));
+    const PP = pic.parts || [];
+    // colour words: the objects of that colour (a red button), else the things on them (the red counters on a plate)
+    const colorParts = t => { const w = COLW.filter(c => new RegExp('\\b' + c + '\\b').test(t)).map(c => c === 'gray' ? 'grey' : c);
+      if (!w.length) return null; const ro = all.filter(i => w.includes(O[i].color)); if (ro.length && ro.length < all.length) return { objs: ro };
+      const r = PP.map((_, i) => i).filter(i => w.includes(PP[i].color)); return r.length && (r.length < PP.length || PP.length === 1) ? { objs: r, p: true } : null; };
+    const target = (raw, k) => {
+      const t = raw.toLowerCase(), tn = norm(raw);
+      let r = byLabel(quoted(raw)); if (r.length) return r;
+      // a word or number after the verb ("Circle 5", "Find the word for 3" -> labels "3" or "three")
+      const after = /\b(?:circle|find|choose|point to|tick|colou?r|ring|pick|show)\s+(?:the\s+)?(?:word\s+for\s+|number\s+)?([a-z0-9]+)/.exec(tn);
+      if (after) { r = byLabel(numWords([after[1]])); if (r.length) return r; }
+      r = byLabel(nums(raw).map(String).concat((tn.match(/\b(zero|one|two|three|four|five|six|seven|eight|nine|ten)\b/g) || []))); if (r.length && r.length < all.length) return r;
+      r = most(t); if (r.length) return r;
+      r = byKind(t); if (r.length) return r;
+      r = byShape(t); if (r.length && r.length < all.length) return r;
+      if (/\b(both|them|it|that one|this one)\b/.test(t) && lastRing.length && !lastP) return lastRing;
+      // "one has 3": the object with that many parts
+      const n = nums(raw); if (n.length === 1 && O.some(o => o.n > 1)) { r = all.filter(i => O[i].n === n[0]); if (r.length && r.length < all.length) return r; }
+      return [];
+    };
+    steps.forEach((s, k) => {
+      const raw = (s.text || '') + ' ' + (s.change || ''), t = raw.toLowerCase(), last = k === steps.length - 1;
+      let a = { type: 'none', objs: [] };
+      const cp = colorParts(t);
+      if (/\bcount/.test(t)) { const sh = byKind(t).length ? byKind(t) : /\b(them|these|those)\b/.test(t) && lastRing.length > 1 && !lastP ? lastRing : byShape(t);
+        a = cp ? { type: 'count', objs: cp.objs, p: cp.p } : sh.length > 1 ? { type: 'count', objs: sh } : all.length === 1 && PP.length > 1 ? { type: 'count', objs: PP.map((_, i) => i), p: true } : { type: 'count', objs: all }; }
+      else if (cp && /\b(circle|find|choose|point|tick|ring|pick|look|show|which|where|colou?r)\b/.test(t)) a = { type: 'ring', objs: cp.objs, p: cp.p };
+      else if (/\b(circle|find|choose|point to|tick|colou?r|ring|pick|which|match|is it)\b/.test(t)) { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; else if (/\bpoint to the parts|each\b/.test(t)) a = { type: 'all', objs: all }; }
+      else if (/\b(name)\b/.test(t)) a = { type: 'name', objs: all };
+      else if (/\b(look|read|say|each|all|see)\b/.test(t)) { const r = target(raw, k); a = r.length ? { type: 'ring', objs: r } : { type: 'all', objs: all }; }
+      else { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; }
+      if (a.type === 'none' && cp) a = { type: 'ring', objs: cp.objs, p: cp.p };      // "Yellow: 11."
+      if (last && a.type !== 'ring') { const r = target(raw + ' ' + (ans || ''), k); if (r.length) a = { type: 'ring', objs: r, keep: a }; }
+      if (a.type === 'ring') { lastRing = a.objs; lastP = !!a.p; }
+      const by = /\bin (2|5|10|3|4)s\b/.exec(t); if (a.type === 'count' && by) a.by = +by[1];
+      acts.push(a);
+    });
+    return acts;
+  }
+  function drawPic(p, st) {
+    const [x0, y0, W, H0] = p.pic.vb, O0 = p.pic.objs, U = Math.max(W, H0) / 100;
+    const fs = Math.max(4 * U, Math.min(8 * U, H0 / 6)), band = fs * 3.5, H = H0 + band, m = U * 3.6;   // m: room for the rings
+    const k = st.now.length ? st.now[0] : -1, past = st.done;
+    let s = `<svg class="ps-svg ps-pic" viewBox="${(x0 - m).toFixed(1)} ${(y0 - m).toFixed(1)} ${(W + 2 * m).toFixed(1)} ${(H + m).toFixed(1)}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="the problem's picture" font-family="Lexend, Andika, sans-serif">` + p.pic.inner;
+    const pad = U * 1.6, sw = U * 0.9;
+    const ring = (o, col, w, dash) => `<rect class="ps-ring" x="${(o.x - pad).toFixed(1)}" y="${(o.y - pad).toFixed(1)}" width="${(o.w + 2 * pad).toFixed(1)}" height="${(o.h + 2 * pad).toFixed(1)}" rx="${(Math.min(o.w, o.h) / 5 + pad).toFixed(1)}" fill="none" stroke="${col}" stroke-width="${w.toFixed(1)}"${dash ? ` stroke-dasharray="${(U * 2).toFixed(1)} ${(U * 1.5).toFixed(1)}"` : ''}/>`;
+    const under = (o, txt, role) => { const y = Math.min(y0 + H0 + fs * 1.6, o.y + o.h + pad + fs * 1.05), x = o.x + o.w / 2;
+      return `<text class="ps-cnt" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" font-size="${fs.toFixed(1)}"${roleTxt(role)}>${esc(txt)}</text>`; };
+    const show = (a, role) => {
+      if (!a) return '';
+      let h = ''; const O = a.p ? p.pic.parts : O0;
+      if (a.type === 'count') a.objs.forEach((i, n) => { h += ring(O[i], role === 'now' ? C.now : C.done, role === 'now' ? sw : sw * 0.6) + under(O[i], (n + 1) * (a.by || 1), role === 'now' ? (n === a.objs.length - 1 ? 'res' : 'now') : 'done'); });
+      else if (a.type === 'ring') a.objs.forEach(i => { h += ring(O[i], role === 'res' ? C.res : role === 'now' ? C.now : C.done, role === 'done' ? sw * 0.7 : sw * 1.5); });
+      else if (a.type === 'all' || a.type === 'name') a.objs.forEach(i => { h += ring(O[i], role === 'now' ? C.now : C.done, sw * 0.6, true) + (a.type === 'name' && O[i].shape ? under(O[i], O[i].shape, role === 'now' ? 'now' : 'done') : ''); });
+      return h;
+    };
+    // the steps before: muted (only the last ring stays, so the picture does not fill up)
+    const lastDone = past.length ? Math.max(...past) : -1;
+    if (k < 0 || p.acts[k].type === 'none') s += show(p.acts[lastDone], 'done');
+    if (k >= 0) { const a = p.acts[k]; s += show(a.keep, 'now'); s += show(a, st.final && a.type === 'ring' ? 'res' : 'now');
+      // the last step: the answer in its green box under the picture (unless a green ring already marks it)
+      if (st.final && a.type !== 'ring' && p.ans && String(p.ans).length <= 24) s += tag(x0 + W / 2, y0 + H - fs * 0.45, String(p.ans), 'res', fs); }
+    return s + '</svg>';
   }
   // one part (one equation): which picture fits it
   function partOf(e, type, colSteps) {
@@ -332,6 +542,8 @@
         add(pi, 'point', ['point', 'dot', 'lands', 'land '], { lastOk: true });
       } else if (v === 'chips') {
         p.list.forEach((x, i) => add(pi, 'chip', [x], { i }));
+      } else if (v === 'pic') {
+        for (let i = 0; i < M; i++) add(pi, 'pstep', [], { i });
       }
     });
     add(parts.length - 1 + (model.check ? 1 : 0), 'answer', [], { final: true });
@@ -339,6 +551,7 @@
     // the plane: one move per step (start, across, up, the point) when the steps' words put two moves on one step
     if (model.kind === 'plane') { const pe = evs.filter(e => !e.final);
       if (pe.some((e, i) => i && e.step <= pe[i - 1].step)) pe.forEach((e, i) => { e.step = Math.min(M - 1, Math.floor(i * Math.max(1, M - (M > pe.length ? 1 : 0)) / pe.length)); }); }
+    if (model.kind === 'pic') evs.forEach(e => { if (!e.final) e.step = e.i; });       // the card's picture: one change per step
     return { model, parts, evs, ms, M };
   }
 
@@ -650,6 +863,7 @@
     if (v === 'clock') return drawClock(p, st);
     if (v === 'coins') return drawCoins(p, st);
     if (v === 'plane') return drawPlane(p, st);
+    if (v === 'pic') return drawPic(p, st);
     if (v === 'eq') return drawEq(p, st);
     return drawChips(p, st);
   }
@@ -849,7 +1063,8 @@
     const lastS = src.steps[src.steps.length - 1], ansT = ansCore(src.answer);
     if (lastS && ansT && ansT.length <= 40) { const an = nums(ansT), ln = nums(lastS.text + ' ' + lastS.change), signs = ansT.match(/[<>=]/g) || [];
       if (!an.every(x => ln.some(y => near(x, y))) || (signs.length && !an.length && !signs.every(g => (lastS.text + lastS.change).includes(g)))) lastS.change = lastS.change ? lastS.change + ' · ' + ansT : ansT; }
-    if (!src.example) { try { const g = gridOf(it.el.querySelector('.wvis, .pvis, .cvis, .evis, .vis') || it.el); if (g) src.grid = g; } catch (e) { } }
+    if (!src.example) { try { const g = gridOf(it.el.querySelector('.wvis, .pvis, .cvis, .evis, .vis') || it.el); if (g) src.grid = g; } catch (e) { }
+      try { const pc = picOf(it.el.querySelector('.wvis, .pvis, .cvis, .evis, .vis')); if (pc) src.pic = pc; } catch (e) { } }
     const model = buildModel(src);
     it.data = { src, model, plan: plan(model, src.steps) };
     return it.data;
@@ -1104,7 +1319,7 @@
     const st = S.open; if (!st) return { open: false };
     const pl = st.data.plan, part = partOfStep(pl, st.k);
     return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, mode: st.mode, source: st.data.src.from,
-      visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, steps: st.data.src.steps.map(s => s.text) };
+      visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text) };
   }
   document.addEventListener('keydown', e => {
     if (!S.open) return;
@@ -1330,7 +1545,7 @@
     // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
-    _model: src => buildModel(src), _plan: (m, s) => plan(m, s), colors: C, ready: false
+    _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _pic: el => picOf(el), colors: C, ready: false
   };
 
   /* ---------------------------------------------------------------- start */
