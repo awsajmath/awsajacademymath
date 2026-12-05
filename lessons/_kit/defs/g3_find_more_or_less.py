@@ -5,6 +5,8 @@ with place value counters (defs/_g3_place_value.py) and a more or less table (de
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
 from defs._g3_place_value import pv4, write
+from defs._pic_size import paper
+PVB = lambda *a, **k: paper(pv4(*a, **k), 46, 150)   # picture fixes G3: counters big enough to count on paper
 from defs._g3_rounding import ml_table, ml_vtable
 
 
@@ -27,7 +29,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("place", "where a digit is: Th, H, T or O"), ("more / less", "add / take away 1 counter"), ("exchange", "swap 10 for 1 in the next place")],
-        svg=pv4(3, 6, 1, 5, foot=["1,000", "100", "10", "1"]),
+        svg=PVB(3, 6, 1, 5, foot=["1,000", "100", "10", "1"]),
         rule="Find the place. More: add 1 counter. Less: take 1 counter away. Only that place changes, unless it makes 10.",
         stem="___ more than ___ is ___. The ___ place changed.",
     ),
@@ -37,31 +39,31 @@ L = dict(
                                   ml_vtable(["1,000 less", "100 less", "10 less", "1 less"], hw=136, bw=112), gap=14), gap=30)),
              work="", a="more: 4,615 · 3,715 · 3,625 · 3,616 · less: 2,615 · 3,515 · 3,605 · 3,614",
              notes="SAY: '1,000 lives in the thousands place. 1,000 more: add one counter there. 4 thousands: 4,615.' Do 100, 10 and 1 more the same way. Then: 'Less means take one counter away.' 2,615, 3,515, 3,605, 3,614. After each one ASK: 'Which place changed? Which places stayed the same?'"),
-        dict(prompt="What is 100 more than 4,907?", svg=write(pv4(4, 9, 0, 7)),
+        dict(prompt="What is 100 more than 4,907?", svg=write(PVB(4, 9, 0, 7)),
              work=f'<p class="frame">100 more than 4,907 is {BOX}</p>',
              a="10 hundreds = 1 thousand. 100 more than 4,907 is 5,007.",
              notes="THINK ALOUD: 'Add one hundred counter. Now there are 10 hundreds. 10 hundreds make 1 thousand, so I exchange.' Move one counter to the thousands. 'Now 5 thousands, 0 hundreds, 0 tens, 7 ones: 5,007.' SAY: 'The 0s hold the empty places. Two places changed.'"),
     ],
     wedo=[
-        dict(prompt="What is 1 more than 1,239?", svg=write(pv4(1, 2, 3, 9)),
+        dict(prompt="What is 1 more than 1,239?", svg=write(PVB(1, 2, 3, 9)),
              work=f'<p class="frame">1 more than 1,239 is {BOX}</p>', a="1,240 (10 ones make 1 ten)",
              notes="ASK: 'Which place does 1 live in?' (ones). 'Add one. How many ones now?' (10). 'Do we need to exchange?' Partners exchange 10 ones for 1 ten: 1,240."),
-        dict(prompt="What is 10 less than 1,302?", svg=write(pv4(1, 3, 0, 2)),
+        dict(prompt="What is 10 less than 1,302?", svg=write(PVB(1, 3, 0, 2)),
              work=f'<p class="frame">10 less than 1,302 is {BOX}</p>', a="1,292 (exchange 1 hundred for 10 tens)",
              notes="Tiny says: 'Impossible! There are no tens.' ASK: 'Is Tiny right?' Exchange 1 hundred for 10 tens together. Take 1 ten away: 9 tens. 'Now 1 thousand, 2 hundreds, 9 tens, 2 ones: 1,292.'"),
         dict(wide=True, prompt="Complete the table.", svg=ml_table(3567), work="",
              a="3,467 · 3,557 · 3,567 · 3,577 · 3,667",
              notes="Point to each heading. ASK: 'Which place changes for 10 less?' (tens). Partner A says it, partner B writes it, then swap. Check the hundreds place for the 100 more and 100 less boxes."),
         dict(prompt="3,562 is 1,000 more than ___. Tiny says 4,562. Is Tiny correct?",
-             work=f'<p class="frame">Tiny is wrong. The number is {BOX}</p>', a="No. The missing number is 1,000 less: 2,562.",
+             work=yes_no() + f'<p class="frame">The number is {BOX}</p>', a="No. The missing number is 1,000 less: 2,562.",
              notes="ASK: 'Which number is bigger, 3,562 or the missing number?' (3,562). 'So the missing number is 1,000 LESS.' Take one thousand counter away: 2,562. Partners say: 'Tiny added. Tiny should take away.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="What number is shown? Find 100 more.", svg=pv4(2, 4, 3, 6), work=fr("The number is", "100 more is"), a="2,436 · 2,536"),
-        dict(stars=1, prompt="What number is shown? Find 10 less.", svg=pv4(3, 2, 5, 1), work=fr("The number is", "10 less is"), a="3,251 · 3,241"),
+        dict(stars=1, prompt="What number is shown? Find 100 more.", svg=PVB(2, 4, 3, 6), work=fr("The number is", "100 more is"), a="2,436 · 2,536"),
+        dict(stars=1, prompt="What number is shown? Find 10 less.", svg=PVB(3, 2, 5, 1), work=fr("The number is", "10 less is"), a="3,251 · 3,241"),
         dict(stars=1, prompt="Find 1,000 more and 1,000 less than 4,523.", work=f'<p class="frame">1,000 more than 4,523 is {BOX}</p><p class="frame">1,000 less than 4,523 is {BOX}</p>',
              a="5,523 · 3,523"),
-        dict(stars=2, prompt="What is 100 more than 2,942?", svg=pv4(2, 9, 4, 2), work=f'<p class="frame">100 more than 2,942 is {BOX}</p>',
+        dict(stars=2, prompt="What is 100 more than 2,942?", svg=PVB(2, 9, 4, 2), work=f'<p class="frame">100 more than 2,942 is {BOX}</p>',
              a="3,042 (10 hundreds make 1 thousand)"),
         dict(stars=2, prompt="Find 10 less than 5,813 and 100 less than 9,101.", work=f'<p class="frame">10 less than 5,813 is {BOX}</p><p class="frame">100 less than 9,101 is {BOX}</p>',
              a="5,803 · 9,001"),
@@ -72,7 +74,7 @@ L = dict(
              work=choices(["2,314", "1,404", "1,324", "1,315", "1,415"]), a="2,314 · 1,324 · 1,315 (not 1,404 or 1,415)"),
     ],
     exit=[
-        dict(wide=True, prompt="What is 100 more than 3,904?", svg=pv4(3, 9, 0, 4),
+        dict(wide=True, prompt="What is 100 more than 3,904?", svg=PVB(3, 9, 0, 4),
              work=f'<p class="frame">100 more than 3,904 is {BOX}</p>', a="4,004. The hundreds and thousands changed (exchange)."),
         dict(wide=True, prompt="1,000 more than Ron's number is 3,942. What is Ron's number?",
              work=f'<p class="frame">Ron\'s number is {BOX}</p>', a="2,942 (1,000 less than 3,942)"),
@@ -257,3 +259,7 @@ for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Grade 3 CCSS: 1,000 more or less with 4-digit numbers is Grade 4 (4.NBT.A.1-2); Grade 3 place value is within 1,000."
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

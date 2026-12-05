@@ -36,7 +36,7 @@ L = dict(
     warm4=[
         dict(q='<p class="big">9 × 3 =</p>', a="27", slide="9 × 3 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q='<p class="big">62 − 28 =</p>', a="34", slide="62 − 28 = ___", strand="Subtract", when="last week", calc=True),
-        dict(q=f'Write &lt;, &gt; or =.<p class="big">{frac_html(1, 3)} {BOX} {frac_html(1, 5)}</p>', a="> (1/3 > 1/5: thirds are bigger parts)", slide="Write <, > or =: 1/3 ___ 1/5", strand="Fractions", when="last month"),
+        dict(q=f'Write &lt;, &gt; or =.<p class="big">{frac_html(1, 3)} {BOX} {frac_html(1, 5)}</p>', a="1/3 > 1/5", slide="Write <, > or =: 1/3 ___ 1/5", strand="Fractions", when="last month"),
         dict(q=f'Find the perimeter. The rectangle is 6 cm by 4 cm.<div class="vis">{eqs("{B} cm", fs=40)}</div>', a="20 cm",
              slide="Find the perimeter: a rectangle 6 cm by 4 cm.", strand="Measurement", when="last term"),
     ],

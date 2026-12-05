@@ -59,7 +59,7 @@ L = dict(
         dict(stars=1, prompt="Write the distance in meters.", svg=road("Mosque", "Shop", "", parts=[("2 km", .75), ("400 m", .25)]),
              work=fr("2 km 400 m = {B} m"), a="2,400 m"),
         dict(stars=1, prompt="Circle the best unit for the length of a football field.", work=mc(["mm", "cm", "m", "km"]), a="c) m"),
-        dict(stars=2, prompt="Write &gt;, &lt; or =.", work=P2("3 km {B} 3,100 m", "4 km 300 m {B} 4,300 m"), a="3 km < 3,100 m (3,000 m); 4 km 300 m = 4,300 m"),
+        dict(stars=2, prompt="Write &gt;, &lt; or =.", work=P2("3 km {B} 3,100 m", "4 km 300 m {B} 4,300 m"), a="<, =", notes="3 km = 3,000 m, so 3 km < 3,100 m; 4 km 300 m = 4,300 m"),
         dict(stars=2, prompt="Circle True or False.", work=tf_rows("1 km = 100 m", "2 km = 2,000 m", "1,500 m = 1 km 500 m"), a="False, True, True"),
         dict(stars=2, prompt="Order from shortest to longest.", work=big("1 km 200 m · 900 m · 2 km") + fr("{B}, {B}, {B}"), a="900 m, 1 km 200 m, 2 km"),
         dict(stars=3, prompt="Noor runs 1 km 500 m on Monday. She runs 2 km 800 m on Tuesday. How far does she run in total?",

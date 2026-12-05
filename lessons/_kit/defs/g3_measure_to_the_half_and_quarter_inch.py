@@ -322,3 +322,7 @@ set_support_tools(L, {
         ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "1 3/4", "marks": 4, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 6, "den": 4, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "1 3/4", "show": "?", "answer": "1 3/4"}]}),
     ],
 })
+
+# Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
+from defs._pic_size import enlarge as _enlarge  # noqa: E402
+_enlarge(L, [('exit', 0), ('youdo', 0), ('youdo', 2), ('youdo', 6), ('youdo', 7)], 45, 170)

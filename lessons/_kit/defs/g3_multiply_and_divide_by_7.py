@@ -40,7 +40,7 @@ L = dict(
     ido=[
         dict(prompt="There are 4 groups of 7. Find the total.", svg=arr(4, 7, r=14, gap=8), work=frs("7 + 7 + 7 + 7 = {B}", "4 × 7 = {B}"), a="28; 28",
              notes="Each row is a group of 7. 4 rows: 7 + 7 + 7 + 7 = 28, so 4 × 7 = 28. Turn the array: 7 × 4 = 28 too."),
-        dict(wide=True, prompt="Split 7 into 5 + 2.", work=vis(sarr(6, 5, 2, r=14, gap=8)) + frs("5 × 6 = {B}" + SP + "2 × 6 = {B}", "7 × 6 = 30 + 12 = {B}"),
+        dict(wide=True, prompt="Split 7 into 5 + 2.", work=vis(sarr(6, 5, 2, r=14, gap=8)) + frs("5 × 6 = {B}" + SP + "2 × 6 = {B}", "7 × 6 is 30 + 12.", "30 + 12 = {B}"),
              a="30; 12; 42", notes="Red: 6 rows of 5 = 30. Blue: 6 rows of 2 = 12. Add the 2 products: 42. Not 5 + 2."),
     ],
     wedo=[

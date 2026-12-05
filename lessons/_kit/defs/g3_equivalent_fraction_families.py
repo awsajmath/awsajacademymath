@@ -16,23 +16,15 @@ pic = lambda *s: col(*s, gap=14)
 
 
 def _clock(h, m, r=100):
-    """a plain clock face: 12 numbers, hour and minute hands."""
-    import math
-    cx = cy = r + 6
-    b = f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="white" stroke="#222" stroke-width="4"/>'
-    for k in range(1, 13):
-        a = math.radians(k * 30 - 90)
-        b += f'<text x="{cx + 0.78*r*math.cos(a):.1f}" y="{cy + 0.78*r*math.sin(a) + 8:.1f}" font-family="Andika, sans-serif" font-size="26" font-weight="700" text-anchor="middle">{k}</text>'
-    am = math.radians(m * 6 - 90); ah = math.radians((h % 12 + m / 60) * 30 - 90)
-    b += f'<line x1="{cx}" y1="{cy}" x2="{cx + 0.62*r*math.cos(am):.1f}" y2="{cy + 0.62*r*math.sin(am):.1f}" stroke="#1f6fb2" stroke-width="5" stroke-linecap="round"/>'
-    b += f'<line x1="{cx}" y1="{cy}" x2="{cx + 0.42*r*math.cos(ah):.1f}" y2="{cy + 0.42*r*math.sin(ah):.1f}" stroke="#222" stroke-width="7" stroke-linecap="round"/>'
-    b += f'<circle cx="{cx}" cy="{cy}" r="6" fill="#222"/>'
-    return svg._svg(2 * cx, 2 * cy, b)
+    """the ONE shared clock (clock.py, Tim 4 Dec), drawn 2r + 12 px wide."""
+    from clock import clock_svg
+    return clock_svg(h, m, size=2 * r + 12)
+
 
 
 def _pvchart(digits, w=92, h=56):
     """a place value chart Th H T O with the digits written in."""
-    heads = ["Th", "H", "T", "O"]
+    heads = ["Th", "H", "T", "O"][-len(digits):]   # line the heads up with the digits (524 = H T O)
     b = ""
     for i, (t, d) in enumerate(zip(heads, digits)):
         x = 4 + i * w
@@ -40,7 +32,7 @@ def _pvchart(digits, w=92, h=56):
         b += f'<text x="{x + w/2}" y="{4 + h*0.5:.0f}" font-family="Andika, sans-serif" font-size="24" font-weight="700" text-anchor="middle">{t}</text>'
         b += f'<rect x="{x}" y="{4 + h*0.7:.0f}" width="{w}" height="{h}" fill="white" stroke="#222" stroke-width="2.5"/>'
         b += f'<text x="{x + w/2}" y="{4 + h*0.7 + h*0.72:.0f}" font-family="Andika, sans-serif" font-size="36" font-weight="700" text-anchor="middle">{d}</text>'
-    return svg._svg(8 + 4 * w, round(8 + h * 1.7), b)
+    return svg._svg(8 + len(heads) * w, round(8 + h * 1.7), b)
 
 
 CLOCK = _clock(6, 15)
@@ -467,3 +459,7 @@ set_support_tools(L, {
         ({"k": "paperfold", "shape": "strip", "parts": 6, "shade": 4}, {"k": "numberline", "from": 0, "to": 1, "den": 6, "labels": "ends", "marks": [{"at": "4/6", "show": "?"}]}),
     ],
 })
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

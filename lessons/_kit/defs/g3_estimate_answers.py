@@ -19,8 +19,8 @@ L = dict(
     ccss="3.NBT.A.1, 3.NBT.A.2",
     wrm="WRM Year 4 · Autumn Block 2 · Step 9",
     prereq=[
-        dict(q=fr("437 to the nearest 100: {B}"), a="400", slide="Round 437 to the nearest 100."),
-        dict(q=fr("795 to the nearest 100: {B}"), a="800", slide="Round 795 to the nearest 100."),
+        dict(q="Round 437 to the nearest 100." + fr("{B}"), a="400", slide="Round 437 to the nearest 100."),
+        dict(q="Round 795 to the nearest 100." + fr("{B}"), a="800", slide="Round 795 to the nearest 100."),
         dict(q=big("37 + 26 ="), a="63", slide="37 + 26 = ___", calc=True),
     ],
     intro=dict(

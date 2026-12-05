@@ -250,3 +250,7 @@ for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Grade 3 CCSS: Plotting coordinates is Grade 5 (5.G.A.1-2)."
+
+# Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
+from defs._pic_size import enlarge as _enlarge  # noqa: E402
+_enlarge(L, [('ido', 0), ('ido', 1), ('ido', 2), ('wedo', 0), ('wedo', 1), ('wedo', 2), ('wedo', 3), ('youdo', 0), ('youdo', 1), ('youdo', 2), ('youdo', 3), ('youdo', 4), ('youdo', 5), ('youdo', 6), ('youdo', 7), ('exit', 0), ('exit', 1)], 46, 150)

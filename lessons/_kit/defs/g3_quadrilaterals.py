@@ -63,7 +63,7 @@ L = dict(
              a="4 sides; 4 right angles"),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the name of the shape.", svg=qshape("square", 120), work=fr(pick("square", "rectangle", "rhombus")), a="square"),
+        dict(stars=1, prompt="Circle the best name for the shape.", svg=qshape("square", 120), work=fr(pick("square", "rectangle", "rhombus")), a="square"),
         dict(stars=1, prompt="Circle the name of the shape.", svg=qshape("parallelogram", 100, par=True),
              work=fr(pick("rhombus", "parallelogram", "trapezoid")), a="parallelogram"),
         dict(stars=1, prompt="Count the right angles.", svg=qshape("dtrap", 120), work=big("{B} right angles"), a="2"),

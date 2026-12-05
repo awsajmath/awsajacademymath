@@ -78,7 +78,7 @@ L = dict(
              a="4/5 = 8/10 and 2/5 = 4/10"),
         dict(stars=2, prompt="Complete the equivalent fractions.", svg=nc(dnl(6, 3, 1, 2, w=380, fs=26, only_top={2, 4})),
              a="1 4/6 = 1 2/3 and 1 2/6 = 1 1/3"),
-        dict(stars=2, prompt="Count the equal divisions. Complete.", svg=nc(dnl(2, 4, 0, 3, top="mixed", bot="wholes", w=480, fs=28)),
+        dict(stars=2, prompt="Count the equal divisions. Complete.", svg=nc(dnl(2, 4, 0, 3, top="mixed", bot="wholes", box_bot=(6, 10), w=480, fs=28)),
              a="1 1/2 = 1 2/4 and 2 2/4 = 2 1/2"),
         dict(stars=2, prompt="Complete the equivalent fractions.", svg=nc(dnl(3, 6, 3, 6, top="mixed", bot="mixed", w=480, fs=26, only_top={4}, only_bot={16})),
              a="4 1/3 = 4 2/6 and 5 4/6 = 5 2/3"),
