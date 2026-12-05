@@ -327,7 +327,7 @@
       // grid slides: each problem grows in its own box; one exit problem gets the full width
       const eg = sec.querySelector('.egrid'); if (eg) eg.classList.toggle('fillone', eg.querySelectorAll(':scope > .ecell').length === 1);
       cells.forEach(c => {
-        c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script, .rgb'); if (!a) return;
+        c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script, .rgb, .psb, .ps-layer'); if (!a) return;
         const av = c.querySelector(':scope > .aval');        // an answer stays pinned at the bottom: the question centers above it
         if (av) {                                            // a long answer ("= the heart (on the right): ...") takes at most 30% of the box
           av.style.zoom = ''; const lim = 0.3 * slideRect(c).h, h = slideRect(av).h;
@@ -343,7 +343,7 @@
       });
       return;
     }
-    const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge, .rgb');   // .rgb: the Regenerate buttons (regenbtns.js) stay in their corner
+    const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge, .rgb, .psb, .ps-layer');   // .rgb, .psb: the Regenerate and Steps buttons (regenbtns.js, probsteps.js) stay in their corner
     if (!area) return;
     sec.classList.add('fillsec');
     const bar = sec.querySelector(':scope > .bar');
@@ -2262,6 +2262,9 @@
   // Regenerate buttons in each matched problem's corner: Easier, Same, Harder, Practice page, Feedback (regenbtns.js)
   if (PLAYER_DIR && !window.AwsajRegen) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'regenbtns.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'regenbtns.js'; document.body.appendChild(sc); }
+  // Steps on each problem: step by step on the problem, in place or in a pop-up (probsteps.js, PROBSTEPS.md)
+  if (PLAYER_DIR && !window.AwsajSteps) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'probsteps.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'probsteps.js'; document.body.appendChild(sc); }
   // the lesson part bar in the top bar (partbar.js, Tim 4 Dec, Simplify item 6, option B)
   if (PLAYER_DIR && !window.AwsajParts) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'partbar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'partbar.js'; document.body.appendChild(sc); }
