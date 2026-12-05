@@ -9,8 +9,8 @@ and writes ONE small data file for the player (no problem text):
     {"v": 1, "lessons": {lessonId: [[part, n, type, params, hide], ...]}}
     lessonId = the lesson def's id (= window.LESSON.id on the lesson page)
     part     = "prereq" | "ido" | "wedo" | "youdo" | "exit";  n = the problem's index in that list of the def
-    params   = the engine params: grade, the wording's parameters and tier (the lesson problem's own size; CPV and the
-               CPV problem families only: a strand type has no tier rule yet, so it gets the type's default Same tier)
+    params   = the engine params: grade, the wording's parameters and tier (the lesson problem's own size: coverage.py
+               params_for / tiers_for for CPV, coverage_strands.py params_for / tiers_for for the strands)
     hide     = "" or "e" (Regen.canEasier is false: no Easier button), "h" (Regen.canHarder is false: no Harder button), "eh"
 
 Every match is generated once here (Same, Easier, Harder, and an 8-problem practice page, in node with the same engine
@@ -90,11 +90,13 @@ def collect():
             if not t or k in seen:
                 continue
             seen.add(k)
-            # a CPV type in a strand's rules (sequence, times10 ...) reads its wording like the CPV lessons do
-            P = {"grade": r["grade"]}
-            if t in cpv.GRADES:
-                P.update(cpv.wording_params(t, r["text"]))
-            out.append((r["grade"], r["lesson"], r["part"], r["n"], t, P, r["text"]))
+            # the lesson problem's own level (coverage_strands.params_for: its wording and size; a CPV type in a strand's
+            # rules reads its wording and number like the CPV lessons do)
+            out.append((r["grade"], r["lesson"], r["part"], r["n"], t, cs.params_for(t, r["text"], r["grade"]), r["text"]))
+    # one node call sets every strand problem's tier
+    k = [i for i, it in enumerate(out) if "key" in it[5] or "n" in it[5]]
+    for i, Q in zip(k, cs.tiers_for([(out[i][4], out[i][5]) for i in k])):
+        out[i] = out[i][:5] + (Q,) + out[i][6:]
     return out, skipped
 
 

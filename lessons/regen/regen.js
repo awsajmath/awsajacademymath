@@ -1091,6 +1091,53 @@
     }
     return best >= 0 ? best : near;
   }
+  // Strand types (lessons/regen/strands/*.js) are sized by all their given numbers, not one number: the size key of a
+  // problem is "band of its biggest number | most decimal places", read from its story, prompt and frame (the answer
+  // only when they have no number). coverage_strands.py reads a lesson problem's text the same way (size_key).
+  var NUM_RX = /\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?/g;
+  function keyOf(tk) {
+    if (!tk.length) return null;
+    var mx = 0, dp = 0;
+    tk.forEach(function (x) { var v = Number(x.replace(/,/g, '')), i = x.indexOf('.'); if (v > mx) mx = v; if (i >= 0) dp = Math.max(dp, x.length - i - 1); });
+    return band(mx) + '|' + dp;
+  }
+  function sizeKey(p) {
+    var tk = [p.story, p.prompt, p.frame].join(' ').match(NUM_RX) || [];
+    return keyOf(tk.length ? tk : (String(p.answer).match(NUM_RX) || []));
+  }
+  function keyGap(a, b) { a = a.split('|'); b = b.split('|'); return Math.abs(a[0] - b[0]) + 2 * Math.abs(a[1] - b[1]); }
+  // The tier for a strand lesson problem: the tier whose problems have the lesson's size key (most of 8 seeds); among
+  // equals the one nearest the grade's usual tier. A wording param that is also a tier field (addsub_moreless d: 1, 10
+  // or 100; an op) keeps only the tiers that agree with it. No tier with that key: the nearest size.
+  var SIZE_CACHE = {};
+  function tierForSize(type, params, key) {
+    var P = norm(params); delete P.tier;
+    var ck = type + '|' + stable(P) + '|' + key;
+    if (SIZE_CACHE[ck] != null) return SIZE_CACHE[ck];
+    var list = tiersFor(type, P), def = sameTier(type, P, list), skip = { grade: 1, story: 1, avoid: 1, form: 1, which: 1 };
+    var cands = [];
+    for (var i = 0; i < list.length; i++) {
+      var ok = Object.keys(P).every(function (k) { return skip[k] || list[i][k] == null || list[i][k] === P[k]; });
+      if (ok) cands.push(i);
+    }
+    if (!cands.length) cands = list.map(function (x, i) { return i; });
+    var best = null;
+    cands.forEach(function (i) {
+      var hits = 0, gap = 1e9, made = 0;
+      for (var sd = 1; sd <= 8; sd++) {
+        try {
+          var k = sizeKey(generate(type, Object.assign({}, P, { tier: i }), 'same', sd)); made++;
+          if (k == null) continue;
+          if (k === key) hits++;
+          gap = Math.min(gap, keyGap(k, key));
+        } catch (e) { /* this tier cannot be made for these params */ }
+      }
+      if (!made) return;
+      var score = [-hits, hits ? 0 : gap, Math.abs(i - def), i];
+      if (!best || score.some(function (x, j) { return x !== best.s[j]; }) && (function () { for (var j = 0; j < 4; j++) if (score[j] !== best.s[j]) return score[j] < best.s[j]; return false; })()) best = { i: i, s: score };
+    });
+    return (SIZE_CACHE[ck] = best ? best.i : def);
+  }
   function studentText(p) {
     var pic = (p.picture || '').replace(/<[^>]+>/g, ' ');
     return [p.story, p.prompt, (p.frame || '').replace(/\[\]/g, ' '), pic].join(' ');
@@ -1243,7 +1290,7 @@
     list: function () { return Object.keys(T).map(function (k) { return { type: k, label: T[k].label, grades: T[k].grades }; }); },
     tiers: function (type, params) { return tiersFor(type, norm(params)); },
     levelTier: function (type, params, level) { var lt = levelTier(type, norm(params), level); return { index: lt.index, same: lt.same }; },
-    generate: generate, build: build, example: example, practicePage: practicePage, canEasier: canEasier, canHarder: canHarder, tierFor: tierFor, sizeOf: sizeOf,
+    generate: generate, build: build, example: example, practicePage: practicePage, canEasier: canEasier, canHarder: canHarder, tierFor: tierFor, sizeOf: sizeOf, sizeKey: sizeKey, tierForSize: tierForSize,
     parseCode: parseCode, codeOf: codeOf, studentText: studentText, signature: sig,
     util: { fmt: fmt, words: words, roundTo: roundTo, mulberry: mulberry, fnv: fnv }
   };
