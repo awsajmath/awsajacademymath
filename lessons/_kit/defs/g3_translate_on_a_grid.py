@@ -60,7 +60,7 @@ L = dict(
              work=frs("{B} squares right", "{B} squares up"), a="5; 3"),
         dict(prompt="Tiny says: “I translated the square 3 squares right.” True or False? Explain.",
              svg=tg(9, 6, cell=38, shape=SQ, image=[(4, 3), (7, 3), (7, 5), (4, 5)]),
-             work=TF + fr("Every vertex must move {B} squares."), a="False. The yellow shape is wider, not the same size. 3"),
+             work=TF + fr("Every vertex must move {B} squares."), a="False. The yellow shape is wider, not the same size. Every vertex must move 3 squares."),
     ],
     youdo=[
         dict(stars=1, prompt="Translate (1, 3) 3 squares right. Write the new coordinates.", svg=tg(6, 5, cell=40, pts=[(1, 3, "A")], write=True), work=PB,

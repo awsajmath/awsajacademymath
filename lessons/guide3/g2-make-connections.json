@@ -33,17 +33,17 @@
    "say": "Show me what you already know.",
    "ask": "What is 8 − 3?",
    "look_for": {
-    "right": "A: 5 · B: 10 tens · C: 20",
+    "right": "5: 5 · 6: 10 tens · 7: 20",
     "mistake": "Writing 11 for 8 − 3: adding."
    }
   },
   {
    "n": 5,
    "say": "Let's check A, B and C.",
-   "ask": "What is 120 = 100 + ___?",
+   "ask": "What is the missing number in 120 = 100 + ___?",
    "look_for": {
-    "right": "A: 5 · B: 10 tens · C: 20",
-    "mistake": "Writing 2, not 20."
+    "right": "5: 5 · 6: 10 tens · 7: 20",
+    "mistake": "7: writes 2: forgets that the 2 in 120 means 2 tens."
    }
   },
   {
@@ -57,11 +57,11 @@
   },
   {
    "n": 7,
-   "say": "I know 5 + 3 = 8, so 5 tens + 3 tens = 8 tens.",
+   "say": "I use 5 + 3 = 8 for the tens and the hundreds.",
    "ask": "What is 500 + 300?",
    "look_for": {
     "right": "80 (8 tens). 800 (8 hundreds).",
-    "mistake": "Writing 8 for 50 + 30."
+    "mistake": "Writes 8 for 50 + 30: forgets the answer is 8 tens."
    }
   },
   {
@@ -70,12 +70,12 @@
    "ask": "What is 900 − 500?",
    "look_for": {
     "right": "900. 400. (Also 400 + 500 = 900 and 900 − 400 = 500.)",
-    "mistake": "Writing 900 − 500 = 900."
+    "mistake": "Writes 900 − 500 = 1,400: adds instead of taking away."
    }
   },
   {
    "n": 9,
-   "say": "83 − 5 = 78, so 83 tens − 5 tens = 78 tens.",
+   "say": "Use 83 − 5 = 78 to help with the tens.",
    "ask": "What is 830 − 50?",
    "look_for": {
     "right": "780",
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "7 + 2 = 9, so 7 tens + 2 tens = 9 tens.",
+   "say": "Use 7 + 2 = 9 to help with the tens and hundreds.",
    "ask": "What is 70 + 20?",
    "look_for": {
     "right": "90. 900.",
@@ -93,16 +93,16 @@
   },
   {
    "n": 11,
-   "say": "5 tens + 6 tens = 11 tens, which is 110.",
+   "say": "Count the tens in each fact before you circle.",
    "ask": "Is 50 + 60 = 111 true?",
    "look_for": {
     "right": "False (5 tens + 6 tens = 11 tens = 110). True. True.",
-    "mistake": "Calling 111 true."
+    "mistake": "Circles True for 50 + 60 = 111: thinks 11 tens is 111."
    }
   },
   {
    "n": 12,
-   "say": "35 + 24 = 59, so 35 tens + 24 tens = 59 tens.",
+   "say": "Use 35 + 24 = 59 to help you add in columns.",
    "ask": "What is 350 + 240?",
    "look_for": {
     "right": "590",
@@ -133,12 +133,12 @@
    "ask": "What is 60 + 40?",
    "look_for": {
     "right": "100. 1,000.",
-    "mistake": "Writing 1,000 for 60 + 40."
+    "mistake": "Writes 1,000 for 60 + 40: mixes it up with 600 + 400."
    }
   },
   {
    "n": 16,
-   "say": "35 + 24 = 59, so 35 tens + 24 tens = 59 tens.",
+   "say": "Use 35 + 24 = 59 to help you add in columns.",
    "ask": "What is 350 + 240?",
    "look_for": {
     "right": "590",
@@ -165,20 +165,20 @@
   },
   {
    "n": 19,
-   "say": "Use 5 + 4 = 9 and 7 − 3 = 4.",
+   "say": "Think of the ones fact first, then use hundreds.",
    "ask": "What is 500 + ___ = 900?",
    "look_for": {
     "right": "400. 700.",
-    "mistake": "Writing 1,400 for 500 + ___ = 900."
+    "mistake": "Writes 1,400 for 500 + ___ = 900: adds 500 and 900."
    }
   },
   {
    "n": 20,
-   "say": "6 tens + 5 tens = 11 tens, which is 110.",
+   "say": "Count the tens in 60 and in 50.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 6 tens + 5 tens = 11 tens = 110.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Circles Yes: writes 11 tens as 1,100."
    }
   },
   {

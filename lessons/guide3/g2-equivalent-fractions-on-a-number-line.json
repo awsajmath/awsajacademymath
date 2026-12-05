@@ -16,7 +16,7 @@
    "ask": "What is 3 × 10?",
    "look_for": {
     "right": "1: 30 · 2: 4:30 · 3: 83 · 4: 6",
-    "mistake": "Writing 13 for 3 × 10."
+    "mistake": "Writes 13: adds 3 + 10, not multiplies."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is the missing fraction?",
    "look_for": {
-    "right": "A: 2/4 · B: 1 · C: the same amount",
-    "mistake": "Writing 2 halves."
+    "right": "5: 2/4 · 6: 1 · 7: the same amount",
+    "mistake": "Writes 2/3 for problem 5: counts the 3 marks between 0 and 1 as thirds."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 4 fourths the same as?",
    "look_for": {
-    "right": "A: 2/4 · B: 1 · C: the same amount",
-    "mistake": "Writing 4 for 4 fourths."
+    "right": "5: 2/4 · 6: 1 · 7: the same amount",
+    "mistake": "Writes 4 for problem 6: reads the numerator, not 1 whole."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "Which ninths are in line with 1 third?",
    "look_for": {
     "right": "1/3 = 3/9 and 2/3 = 6/9",
-    "mistake": "Writing 2 ninths for 1 third."
+    "mistake": "Writes 1/9 for 1 third: reads the first mark after 0."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "Which tenths are in line with 1 fifth?",
    "look_for": {
     "right": "1/5 = 2/10",
-    "mistake": "Writing 1 tenth."
+    "mistake": "Writes 1/10: reads the first mark, not the one in line."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "Which eighths are in line with 1 fourth?",
    "look_for": {
     "right": "1/4 = 2/8",
-    "mistake": "Writing 1 eighth."
+    "mistake": "Writes 1/8: reads the first mark, not the one in line."
    }
   },
   {
@@ -97,16 +97,16 @@
    "ask": "Which tenths are in line with 1 half?",
    "look_for": {
     "right": "1/2 = 5/10",
-    "mistake": "Writing 2 tenths."
+    "mistake": "Writes 1/10: keeps the numerator 1."
    }
   },
   {
    "n": 12,
-   "say": "Look straight up from 4 tenths.",
+   "say": "Look straight down from 4 tenths.",
    "ask": "Which fifths are in line with 4 tenths?",
    "look_for": {
     "right": "4/10 = 2/5",
-    "mistake": "Writing 4 fifths."
+    "mistake": "Writes 4/5: keeps the numerator 4."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Which sixths are in line with 1 half?",
    "look_for": {
     "right": "1: 3/6 · 2: 2/6 · 3: 6/8 · 4: 6/10 · 5: The lines are not the same length, so 0 and 1 do not line up.",
-    "mistake": "Writing 2 sixths for 1 half."
+    "mistake": "Writes 1/6 for 1: keeps the numerator 1."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What mistake has Tiny made?",
    "look_for": {
     "right": "1: 3/6 · 2: 2/6 · 3: 6/8 · 4: 6/10 · 5: The lines are not the same length, so 0 and 1 do not line up.",
-    "mistake": "Writing 3 eighths for 3 fourths."
+    "mistake": "Writes 3/8 for 3: keeps the numerator 3."
    }
   },
   {
@@ -142,16 +142,16 @@
    "ask": "What fractions are the same as 1 half?",
    "look_for": {
     "right": "2/4, 3/6, 4/8",
-    "mistake": "Writing 2 fourths, 2 sixths, 2 eighths."
+    "mistake": "Writes 1/4, 1/6, 1/8: keeps the numerator 1."
    }
   },
   {
    "n": 17,
-   "say": "Look straight up from 4 sixths.",
+   "say": "Look straight down from 4 sixths.",
    "ask": "Which thirds are in line with 4 sixths?",
    "look_for": {
     "right": "2/3",
-    "mistake": "Writing 4 thirds."
+    "mistake": "Writes 4/3: keeps the numerator 4."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Which twelfths are in line with 5 sixths?",
    "look_for": {
     "right": "10/12",
-    "mistake": "Writing 5 twelfths."
+    "mistake": "Writes 5/12: keeps the numerator 5."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What are the missing fractions?",
    "look_for": {
     "right": "4/6 and 6/9",
-    "mistake": "Writing 2 sixths."
+    "mistake": "Writes 2/6 and 2/9: keeps the numerator 2."
    }
   },
   {

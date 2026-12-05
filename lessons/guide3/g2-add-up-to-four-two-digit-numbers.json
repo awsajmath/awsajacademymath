@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is 40 + 30 + 20?",
    "look_for": {
-    "right": "A: 3 · B: 90 · C: 2 tens 3 ones",
-    "mistake": "Writing 9 for 40 + 30 + 20."
+    "right": "5: 3 · 6: 90 · 7: 2 tens 3 ones",
+    "mistake": "Writes 9: adds 4 + 3 + 2 and forgets they are tens."
    }
   },
   {
@@ -42,17 +42,17 @@
    "say": "Let's check A, B and C.",
    "ask": "How many tens and ones are there?",
    "look_for": {
-    "right": "A: 3 · B: 90 · C: 2 tens 3 ones",
+    "right": "5: 3 · 6: 90 · 7: 2 tens 3 ones",
     "mistake": "Writing 3 tens 2 ones: swapping them."
    }
   },
   {
    "n": 6,
    "say": "Add the tens, then add the ones, then put them together.",
-   "ask": "What two ones make 10?",
+   "ask": "How many tens and ones are in the picture?",
    "look_for": {
-    "right": "For example, 4 and 6.",
-    "mistake": "Adding all the digits as ones."
+    "right": "6 tens and 8 ones: 23 + 14 + 31 = 68.",
+    "mistake": "Says 14: adds the 6 tens and 8 ones as ones."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 23 + 14 + 31?",
    "look_for": {
     "right": "60 · 8 · 60 + 8 = 68",
-    "mistake": "Writing 6 + 8 = 14."
+    "mistake": "Writes 14: adds 6 tens and 8 ones as 6 + 8."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 16 + 24 + 35 + 12?",
    "look_for": {
     "right": "70 · 17 · 70 + 17 = 87",
-    "mistake": "Forgetting one of the numbers."
+    "mistake": "Writes 75: leaves out 12 and adds only three numbers."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 12 + 23 + 31?",
    "look_for": {
     "right": "1: Tens 60, ones 6. 66 · 2: True: 8 tens = 80 · 3: Ones 1 + 5 + 2 = 8. Tens 4 + 1 + 2 = 7. 78 · 4: Tens 40. Ones 7 + 3 = 10, + 5 = 15. 40 + 15 = 55 · 5: 74 · 6: 20 + 25 + 15, 30 + 14 + 16 and 11 + 19 + 30 (25 + 25 + 5 = 55)",
-    "mistake": "Writing 6 for the tens."
+    "mistake": "5: circles 614: writes 6 tens and 14 ones side by side."
    }
   },
   {
@@ -147,16 +147,16 @@
   },
   {
    "n": 17,
-   "say": "The ones make 15, which has a ten in it.",
+   "say": "Let's check Ray's sum: add the tens, then the ones.",
    "ask": "Is Ray right?",
    "look_for": {
     "right": "No",
-    "mistake": "Agreeing with Ray."
+    "mistake": "Says yes: keeps only the 5 from 15 ones, like Ray."
    }
   },
   {
    "n": 18,
-   "say": "9 + 1 = 10, so add those ones first.",
+   "say": "Look for two ones that make 10.",
    "ask": "What is 19 + 11 + 36?",
    "look_for": {
     "right": "9 + 1 = 10. Tens 50, ones 16. 66",

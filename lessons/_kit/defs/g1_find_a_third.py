@@ -59,7 +59,7 @@ L = dict(
              notes="1 part is 4, and all 3 parts are equal: 4, 8, 12. The whole is 12."),
     ],
     youdo=[
-        dict(stars=1, prompt="Find a third of 6.", svg=plates([2, 2, 2], ring=(0,), r=13), work=OF(6), a="2"),
+        dict(stars=1, prompt="Find a third of 6.", svg=svg.stack(loose(6, per=6, r=13), plates([0] * 3, empty=True), gap=14), work=OF(6), a="2"),
         dict(stars=1, prompt="Find a third of 15. Use the array.", svg=array(3, 5, split="rows", ring=(0, 1), r=12), work=OF(15), a="5"),
         dict(stars=1, prompt="Find a third of 9. Write the number in each part.", svg=W(numbar(3, whole=9, w=300)), work=OF(9), a="3"),
         dict(stars=2, prompt="Share 18 into 3 equal groups. Draw them.", svg=plates([0, 0, 0], empty=True), work=OF(18), a="6"),
@@ -68,7 +68,8 @@ L = dict(
         dict(stars=2, prompt="Find a third of 21. Circle.", svg=numbar(3, whole=21, w=300), work=mc(["3", "7", "10"]), a="b) 7"),
         dict(stars=3, wide=True, prompt="Tiny says: “A third of 12 is 3.” Tiny is wrong. Explain why.", svg=plates([3, 3, 3, 3], r=11),
              work=fr("Tiny made {B} groups. A third needs {B} groups.") + OF(12), a="4 groups; 3 groups; a third of 12 is 4"),
-        dict(stars=3, wide=True, work=True, prompt="There are 18 balls. A third of the balls are red. How many balls are NOT red?",
+        dict(stars=3, wide=True, prompt="There are 18 balls. A third of the balls are red. How many balls are NOT red?", svg=loose(18, per=9, r=14),
+             work=fr("{B} balls are not red"),
              a="A third of 18 = 6 red; 18 − 6 = 12 balls are not red"),
     ],
     exit=[
@@ -273,7 +274,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'array', 'rows': 3, 'cols': 4}),
-        dict(mode='build', prompt='Share 6 counters into 3 equal groups.', correct_when='Builds it: 2', tool={'k': 'equalgroups', 'groups': 3, 'each': 2, 'item': 'counters'}),
+        dict(mode='build', prompt='Share 6 counters into 3 equal groups.', correct_when='Builds it: 2', tool={'k': 'equalgroups', 'groups': 3, 'each': '?', 'total': 6, 'item': 'counters'}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. A third of 12 is 4.', tool={'k': 'equalgroups', 'groups': 3, 'each': 4, 'item': 'counters'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the number cards): 12', tool={'k': 'equalgroups', 'groups': 3, 'each': 4, 'item': 'counters'}),
     ],
@@ -281,7 +282,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'equalgroups', 'groups': 3, 'each': 2, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'array', 'rows': 3, 'cols': 5}),
         dict(mode='hold_up', card='fingers', prompt='Show the number on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'fractionbar', 'den': 3, 'shaded': 1}),
-        dict(mode='build', prompt='Use counters in equal groups to show them.', correct_when='Builds it: 6', tool={'k': 'equalgroups', 'groups': 3, 'each': 6, 'item': 'counters'}),
+        dict(mode='build', prompt='Use counters in equal groups to show them.', correct_when='Builds it: 6', tool={'k': 'equalgroups', 'groups': 3, 'each': '?', 'total': 18, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9: 3. 18: 6. 21: 7.', tool={'k': 'equalgroups', 'groups': 3, 'each': 3, 'item': 'counters'}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[3, 7, 10], answer=7, correct_when='Points to or taps 7: b) 7', tool={'k': 'equalgroups', 'groups': 3, 'each': 7, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Tiny made ___ groups.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'A third needs ___ groups.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': 'a third of 12 = ___.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}], correct_when='Says 4, 3, 12 and 4 (or holds up the cards): 4 groups; 3 groups; a third of 12 is 4', tool={'k': 'equalgroups', 'groups': 3, 'each': 4, 'item': 'counters'}),

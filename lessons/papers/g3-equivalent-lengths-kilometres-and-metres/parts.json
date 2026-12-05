@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-equivalent-lengths-kilometres-and-metres",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-equivalent-lengths-kilometres-and-metres/warmup-core.json",
+    "support": "lessons/papers/g3-equivalent-lengths-kilometres-and-metres/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-equivalent-lengths-kilometres-and-metres/homework-core.json",
+    "support": "lessons/papers/g3-equivalent-lengths-kilometres-and-metres/homework-support.json"
+   }
+  }
+ ]
+}

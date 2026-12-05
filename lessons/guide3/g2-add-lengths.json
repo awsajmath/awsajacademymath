@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many mm are in 1 cm?",
    "look_for": {
-    "right": "A: 10 mm · B: 100 cm · C: 71",
+    "right": "5: 10 mm · 6: 100 cm · 7: 71",
     "mistake": "Writing 100 mm for 1 cm."
    }
   },
@@ -42,17 +42,17 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 53 + 18?",
    "look_for": {
-    "right": "A: 10 mm · B: 100 cm · C: 71",
+    "right": "5: 10 mm · 6: 100 cm · 7: 71",
     "mistake": "Writing 61: forgetting the exchange."
    }
   },
   {
    "n": 6,
    "say": "Same unit means we add; different units means we convert first.",
-   "ask": "How many cm is 20 mm?",
+   "ask": "What is the total of 45 cm and 63 cm?",
    "look_for": {
-    "right": "2 cm",
-    "mistake": "Adding 20 mm + 10 cm to get 30."
+    "right": "108 cm. The units are the same, so I add.",
+    "mistake": "Writes 18 cm: 4 tens + 6 tens is 10 tens, but drops the hundred."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is the total length?",
    "look_for": {
     "right": "52 cm (23 + 17 = 40, 40 + 12 = 52)",
-    "mistake": "Adding left to right and making a mistake."
+    "mistake": "Writes 42 cm: gets 23 + 17 = 30, missing the exchange."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is 20 mm + 10 cm = 30 cm true?",
    "look_for": {
     "right": "False. True.",
-    "mistake": "Saying the first one is true."
+    "mistake": "Says the first is true: adds 20 + 10 without changing mm to cm."
    }
   },
   {
@@ -114,21 +114,48 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "What is the total length of the two ribbons?",
    "look_for": {
-    "right": "1: 59 cm · 2: 83 cm · 3: 40 cm · 4: 85 + 47 = 132 cm = 1 m and 32 cm · 5: No. 30 mm = 3 cm. 3 cm + 6 cm = 9 cm.",
+    "right": "59 cm",
     "mistake": "Subtracting the ribbons: 12 cm."
    }
   },
   {
    "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "Is Sara right that 30 mm + 6 cm = 36 cm?",
+   "say": "Look out for 10 or more ones.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 59 cm · 2: 83 cm · 3: 40 cm · 4: 85 + 47 = 132 cm = 1 m and 32 cm · 5: No. 30 mm = 3 cm. 3 cm + 6 cm = 9 cm.",
-    "mistake": "Writing 1 m 132 cm."
+    "right": "83 cm",
+    "mistake": "Forgetting the exchanged ten (73)."
    }
   },
   {
    "n": 15,
+   "say": "Use the grid.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "85 + 47 = 132 cm = 1 m and 32 cm",
+    "mistake": "Writing 1 m 132 cm."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check the units before you agree.",
+   "ask": "Is Sara right?",
+   "look_for": {
+    "right": "No. 30 mm = 3 cm. 3 cm + 6 cm = 9 cm.",
+    "mistake": "Agreeing with Sara."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Let's check your You Do answers.",
+   "ask": "Is Sara right that 30 mm + 6 cm = 36 cm?",
+   "look_for": {
+    "right": "1: 59 cm · 2: 83 cm · 3: 85 + 47 = 132 cm = 1 m and 32 cm · 4: No. 30 mm = 3 cm. 3 cm + 6 cm = 9 cm.",
+    "mistake": "Writing 1 m 132 cm."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone, then tick how you feel.",
    "ask": "What is 50 mm + 8 cm?",
    "look_for": {
@@ -137,7 +164,25 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
+   "say": "In this problem we check if each sentence is true.",
+   "ask": "Is 20 mm + 10 cm = 30 cm true?",
+   "look_for": {
+    "right": "False: 20 mm = 2 cm, so 12 cm. True: 100 cm = 1 m.",
+    "mistake": "Saying row 1 is true."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Total means altogether: add.",
+   "ask": "What is 26 cm + 14 cm?",
+   "look_for": {
+    "right": "40 cm",
+    "mistake": "Writes 30 cm: forgets the exchange from the ones."
+   }
+  },
+  {
+   "n": 21,
    "say": "Change 40 mm to cm first.",
    "ask": "What is 40 mm + 5 cm?",
    "look_for": {
@@ -146,7 +191,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "110 cm is 1 m and 10 cm.",
    "ask": "What is 60 cm + 50 cm?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Add all 3 red sticks and both blue sticks.",
    "ask": "What is the total length?",
    "look_for": {

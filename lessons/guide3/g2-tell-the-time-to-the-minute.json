@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What goes with 41 to make 60?",
    "look_for": {
-    "right": "A: quarter to 4 · B: 19 · C: 23",
-    "mistake": "Writes 59 for B: makes 100, not 60."
+    "right": "5: quarter to 4 · 6: 19 · 7: 23",
+    "mistake": "Writes 59 for problem 6: makes 100, not 60."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What time does the clock in A show?",
    "look_for": {
-    "right": "A: quarter to 4 · B: 19 · C: 23",
+    "right": "5: quarter to 4 · 6: 19 · 7: 23",
     "mistake": "Says quarter past 3: misses which side the hand is on."
    }
   },
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "The time is 10:40, so count in 5s to 40.",
+   "say": "Read the time on the card, then draw the minute hand first.",
    "ask": "Where does the minute hand go?",
    "look_for": {
     "right": "Minute hand on 8; hour hand between 10 and 11",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "The time is 2:17, so count in 5s to 15, then 2 more.",
+   "say": "Count in 5s, then in 1s, to place the minute hand.",
    "ask": "Where does the minute hand go?",
    "look_for": {
     "right": "Minute hand 2 marks past 3; hour hand just past 2",

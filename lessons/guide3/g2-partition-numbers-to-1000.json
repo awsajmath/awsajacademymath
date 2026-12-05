@@ -7,7 +7,7 @@
    "ask": "What is 343 split into parts?",
    "look_for": {
     "right": "300 + 40 + 3",
-    "mistake": "Writing 3 + 4 + 3."
+    "mistake": "Writes 3 + 4 + 3: gives the digits, not their values."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is the 3 in 38 worth?",
    "look_for": {
-    "right": "A: 4 · B: 30 · C: 125",
-    "mistake": "Circles 3 for B: reads the digit, not its value in the tens place."
+    "right": "5: 4 · 6: 30 · 7: 125",
+    "mistake": "Circles 3 for problem 6: reads the digit, not its value in the tens place."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What number is 1 hundred, 2 tens and 5 ones?",
    "look_for": {
-    "right": "A: 4 · B: 30 · C: 125",
-    "mistake": "Circles 521 for C: writes the parts in reverse order."
+    "right": "5: 4 · 6: 30 · 7: 125",
+    "mistake": "Circles 521 for problem 7: writes the parts in reverse order."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is the 4 in 343 worth?",
    "look_for": {
     "right": "40",
-    "mistake": "Writing 3 + 4 + 3."
+    "mistake": "Says 4: gives the digit, not its value, 4 tens."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 343 split into parts?",
    "look_for": {
     "right": "3 hundreds, 4 tens and 3 ones · 343 = 300 + 40 + 3",
-    "mistake": "Writing 3 + 4 + 3."
+    "mistake": "Writes 3 + 4 + 3: gives the digits, not their values."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What are the three parts?",
    "look_for": {
     "right": "200, 50, 7 · 257 = 200 + 50 + 7",
-    "mistake": "Writing 257 in a part circle."
+    "mistake": "Writes 257 in a part circle: mixes up the whole and the parts."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 406 split into parts?",
    "look_for": {
     "right": "406 = 400 + 6",
-    "mistake": "Reading 406 as 46."
+    "mistake": "Writes 40 + 6: puts the 4 in the tens and misses the 0 tens."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What are the parts of 234?",
    "look_for": {
     "right": "1: 50 and 7 · 2: 315 · 300, 10 and 5 · 3: 200, 30 and 4",
-    "mistake": "Writing 3 + 4."
+    "mistake": "Writes 2, 3 and 4 for 3: gives the digits, not 200, 30 and 4."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 518 split into parts?",
    "look_for": {
     "right": "1: 518 = 500 + 10 + 8 · 2: 300",
-    "mistake": "Writing 500 + 1 + 8."
+    "mistake": "Writes 500 + 1 + 8: gives the digit 1, not 1 ten."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 206 split into parts?",
    "look_for": {
     "right": "200 and 6",
-    "mistake": "Writing 20 + 6."
+    "mistake": "Writes 20 + 6: drops a 0 and reads 206 as 26."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is the 3 in 390 worth?",
    "look_for": {
     "right": "30 · 300",
-    "mistake": "Writing 3 for both."
+    "mistake": "Writes 3 for both: gives the digit, not its value."
    }
   },
   {

@@ -7,7 +7,7 @@ weights and round dial scales. Test formats: multiple choice, true or false, "Ex
 from defs._yb46 import (N, attach, finish_warm, guide, gd, wq, Wm, calc, fr, frs, big, choices, pick, TF, mc, labeled,
                         balance, wbal, dial2, nc, svg, strips, RED, BLU)
 
-G = lambda v, r=120: dial2(v, maxv=100, major=10, minor=2, label_every=10, r=r)
+G = lambda v, r=120, item=None: dial2(v, maxv=100, major=10, minor=2, label_every=10, r=r, item=item)
 MASS = fr("{B} g")
 DL = lambda v: {"k": "scale", "mode": "dial", "value": v, "max": 100, "step": 10, "minor": 4, "unit": "g"}
 SC = lambda l, r: {"k": "scale", "mode": "balance", "left": l, "right": r}
@@ -52,7 +52,7 @@ L = dict(
     wedo=[
         dict(prompt="Add the weights. Write the mass.", svg=wbal("apple", ["50 g", "20 g", "5 g"]), work=MASS, a="75 g", multistep=False),
         dict(prompt="Read the scale.", svg=G(36), work=MASS, a="36 g"),
-        dict(prompt="Circle the heavier fruit.", svg=labeled([G(40, r=95), G(70, r=95)], gap=30), work=choices(["A", "B"]), a="B (70 g)"),
+        dict(prompt="Circle the heavier fruit.", svg=labeled([G(40, r=95, item="apple"), G(70, r=95, item="pear")], gap=30), work=choices(["A", "B"]), a="B (70 g)"),
         dict(prompt="Tiny says: “The pointer is on 4, so the mass is 4 g.” Circle True or False.", svg=G(14), work=TF + MASS,
              a="False. 14 g."),
     ],
@@ -64,7 +64,7 @@ L = dict(
         dict(stars=2, prompt="Add the weights. Write the mass.", svg=wbal("cup", ["50 g", "10 g", "2 g", "1 g"]), work=MASS, a="63 g",
              multistep=False),
         dict(stars=2, prompt="Read the scale. Circle the mass.", svg=G(65), work=mc(["60 g", "65 g", "70 g", "56 g"]), a="b) 65 g"),
-        dict(stars=3, wide=True, prompt="Circle the lightest.", svg=labeled([G(58, r=100), G(85, r=100), G(38, r=100)], gap=30), work=choices(["A", "B", "C"]),
+        dict(stars=3, wide=True, prompt="Circle the lightest fruit.", svg=labeled([G(58, r=100, item="apple"), G(85, r=100, item="pear"), G(38, r=100, item="orange")], gap=30), work=choices(["A", "B", "C"]),
              a="C (38 g)"),
         dict(stars=3, wide=True, prompt="Max uses cubes. Sara uses grams. Explain why grams are better.", svg=None,
              work=frs("Cubes can be {B} sizes.", "A gram is always the {B}."), a="different; same"),

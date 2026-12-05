@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare lengths and heights",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Compare_lengths_and_heights-exit-1",
+   "n": 1,
+   "prompt": "Circle all the words for the butterfly. Look at the elephant next to it.",
+   "kind": "text",
+   "answer_line": "short long heavy\nlight large small",
+   "read_aloud": "Say: \"Circle all the words for the butterfly. Look at the elephant next to it.\" Point to the picture.",
+   "ccss": "K.MD.A.1, K.MD.A.2",
+   "source_lesson": {
+    "title": "Compare lengths and heights",
+    "url": "lessons/k-compare-lengths-and-heights/",
+    "problem": "Exit 1"
+   },
+   "answer": "light, small, short",
+   "answer_full": "light, small, short",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 378.0 172.0\" width=\"378.0\" height=\"172.0\"><svg x=\"0\" y=\"0.0\" width=\"264.0\" height=\"172.0\" viewBox=\"0 0 264.0 172.0\"><ellipse cx=\"120.0\" cy=\"88.0\" rx=\"76.0\" ry=\"48.0\" fill=\"#9aa3ad\" stroke=\"#222\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"60.0\" y=\"120.0\" width=\"20.8\" height=\"44.0\" rx=\"6\" fill=\"#9aa3ad\" stroke=\"#222\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"88.0\" y=\"120.0\" width=\"20.8\" height=\"44.0\" rx=\"6\" fill=\"#9aa3ad\" stroke=\"#222\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"136.0\" y=\"120.0\" width=\"20.8\" height=\"44.0\" rx=\"6\" fill=\"#9aa3ad\" stroke=\"#222\" stroke-width=\"2.5\"/><rect data-cell=\"0\" x=\"164.0\" y=\"120.0\" width=\"20.8\" height=\"44.0\" rx=\"6\" fill=\"#9aa3ad\" stroke=\"#222\" stroke-width=\"2.5\"/><circle data-cell=\"0\" cx=\"200.0\" cy=\"68.0\" r=\"36.0\" fill=\"#9aa3ad\" stroke=\"#222\" stroke-width=\"2.5\"/><ellipse cx=\"185.60000000000002\" cy=\"70.4\" rx=\"17.6\" ry=\"25.6\" fill=\"#b8c0c8\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M228.0,80.0 Q244.0,120.0 232.0,160.0\" fill=\"none\" stroke=\"#9aa3ad\" stroke-width=\"14.4\" stroke-linecap=\"round\"/><path d=\"M228.0,80.0 Q244.0,120.0 232.0,160.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\" stroke-dasharray=\"0\" opacity=\"0.4\"/><circle data-cell=\"0\" cx=\"209.60000000000002\" cy=\"57.6\" r=\"4.0\" fill=\"#222\"/></svg><svg x=\"314.0\" y=\"123.19999999999999\" width=\"64.0\" height=\"48.800000000000004\" viewBox=\"0 0 64.0 48.800000000000004\"><ellipse cx=\"18.0\" cy=\"18.0\" rx=\"14.4\" ry=\"12.0\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"2\"/><ellipse cx=\"46.0\" cy=\"18.0\" rx=\"14.4\" ry=\"12.0\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"2\"/><ellipse cx=\"20.8\" cy=\"36.800000000000004\" rx=\"10.4\" ry=\"8.8\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><ellipse cx=\"43.2\" cy=\"36.800000000000004\" rx=\"10.4\" ry=\"8.8\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"29.6\" y=\"10.0\" width=\"4.800000000000001\" height=\"36.0\" rx=\"6\" fill=\"#222\"/><path d=\"M31.200000000000003,10.8 Q27.200000000000003,3.2 23.200000000000003,2.4000000000000004 M32.800000000000004,10.8 Q36.800000000000004,3.2 40.800000000000004,2.4000000000000004\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/></svg></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">short</span> <span class=\"pick\">long</span> <span class=\"pick\">heavy</span></p><p class=\"frame\"><span class=\"pick\">light</span> <span class=\"pick\">large</span> <span class=\"pick\">small</span></p>",
+   "teacher": {
+    "introduce": "In this problem we describe a butterfly.",
+    "ell": "Read each word aloud once.",
+    "tier2": "No prompting."
+   }
+  },
+  {
+   "id": "K_Compare_lengths_and_heights-exit-2",
+   "n": 2,
+   "prompt": "The crayon is ___ than the pencil. Circle the word.",
+   "kind": "text",
+   "answer_line": "longer shorter",
+   "read_aloud": "Say: \"The crayon is ___ than the pencil. Circle the word.\" Point to the picture.",
+   "ccss": "K.MD.A.1, K.MD.A.2",
+   "source_lesson": {
+    "title": "Compare lengths and heights",
+    "url": "lessons/k-compare-lengths-and-heights/",
+    "problem": "Exit 2"
+   },
+   "answer": "shorter",
+   "answer_full": "shorter",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 465.03999999999996 126\" width=\"465.03999999999996\" height=\"126\"><text x=\"135.04\" y=\"37.519999999999996\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"end\">crayon</text><rect x=\"145.04\" y=\"6\" width=\"144\" height=\"40\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><polygon points=\"289,6 325,26.0 289,46\" fill=\"#f5d9a8\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"313,19.2 325,26.0 313,32.8\" fill=\"#222\"/><text x=\"135.04\" y=\"103.52\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"end\">pencil</text><rect x=\"145.04\" y=\"72\" width=\"274\" height=\"40\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><polygon points=\"419,72 455,92.0 419,112\" fill=\"#f5d9a8\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"443,85.2 455,92.0 443,98.8\" fill=\"#222\"/><line x1=\"145.04\" y1=\"0\" x2=\"145.04\" y2=\"124\" stroke=\"#c4560c\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">longer</span><span class=\"ch\">shorter</span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare a crayon and a pencil.",
+    "ell": "Read it aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

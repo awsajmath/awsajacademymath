@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Solve 'longer by' problems using bar models",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Solve_longer_by_problems_bar_models-exit-1",
+   "n": 1,
+   "prompt": "The green ribbon is 29 cm. The black ribbon is 64 cm. Find how much longer the black ribbon is.",
+   "kind": "number",
+   "answer_line": "64 + / − 29 = ?\n? = ___ cm",
+   "read_aloud": "Say: \"The green ribbon is 29 cm. The black ribbon is 64 cm. Find how much longer the black ribbon is.\" Point to the picture.",
+   "ccss": "2.MD.B.5",
+   "source_lesson": {
+    "title": "Solve 'longer by' problems using bar models",
+    "url": "lessons/g2-solve-longer-by-problems-using-bar-models/",
+    "problem": "Exit 1"
+   },
+   "answer": "64 − 29 = ? · ? = 35 cm",
+   "answer_full": "64 − 29 = ? · ? = 35 cm",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 142\" width=\"352\" height=\"142\"><text x=\"4\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">green</text><rect x=\"96.0\" y=\"4\" width=\"113.3\" height=\"58\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"152.6\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">29</text><text x=\"4\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">black</text><rect x=\"96.0\" y=\"80\" width=\"250.0\" height=\"58\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"221.0\" y=\"119.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">64</text><rect x=\"209.3\" y=\"4\" width=\"136.7\" height=\"58\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"277.6\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>",
+   "work": "<div class=\"vis\"></div><p class=\"big\">64 <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">+</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">−</span> 29 = ?</p><p class=\"frame\">? = <span class=\"box\"></span> cm</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "Compare two ribbons.",
+    "ell": "Read aloud. Point to “longer”.",
+    "tier2": "Allow cubes or a number line."
+   }
+  },
+  {
+   "id": "G2_Solve_longer_by_problems_bar_models-exit-2",
+   "n": 2,
+   "prompt": "The mat is 40 inches. The rug is 26 inches longer. Find the length of the rug.",
+   "kind": "text",
+   "answer_line": "40 + / − 26 = ?\n? = ___ in",
+   "read_aloud": "Say: \"The mat is 40 inches. The rug is 26 inches longer. Find the length of the rug.\" Point to the picture.",
+   "ccss": "2.MD.B.5",
+   "source_lesson": {
+    "title": "Solve 'longer by' problems using bar models",
+    "url": "lessons/g2-solve-longer-by-problems-using-bar-models/",
+    "problem": "Exit 2"
+   },
+   "answer": "40 + 26 = ? · ? = 66 inches",
+   "answer_full": "40 + 26 = ? · ? = 66 inches",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 142\" width=\"352\" height=\"142\"><text x=\"4\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">mat</text><rect x=\"96.0\" y=\"4\" width=\"151.5\" height=\"58\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"171.8\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">40</text><text x=\"4\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">rug</text><rect x=\"96.0\" y=\"80\" width=\"250.0\" height=\"58\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"221.0\" y=\"119.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"247.5\" y=\"4\" width=\"98.5\" height=\"58\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"296.8\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">26</text></svg>",
+   "work": "<p class=\"big\">40 <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">+</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">−</span> 26 = ?</p><p class=\"frame\">? = <span class=\"box\"></span> in</p>",
+   "teacher": {
+    "introduce": "Find the rug's length.",
+    "ell": "Frame: “The rug is ___ inches.”",
+    "tier2": "Allow base ten."
+   }
+  }
+ ]
+}

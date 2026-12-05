@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is the whole if the parts are 40 and 25?",
    "look_for": {
-    "right": "A: 65 · B: subtract · C: 30",
+    "right": "5: 65 · 6: subtract · 7: 30",
     "mistake": "Writing 15: subtracting."
    }
   },
@@ -42,17 +42,17 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 70 − what = 40?",
    "look_for": {
-    "right": "A: 65 · B: subtract · C: 30",
-    "mistake": "Writes 3 for C: counts 3 tens but writes 3."
+    "right": "5: 65 · 6: subtract · 7: 30",
+    "mistake": "Writes 3 for problem 7: counts 3 tens but writes 3."
    }
   },
   {
    "n": 6,
    "say": "Find step 1 first, then use that answer in step 2.",
-   "ask": "What operations do we name?",
+   "ask": "What is step 1 in the bar model?",
    "look_for": {
-    "right": "Add or subtract for each step.",
-    "mistake": "Stopping after step 1."
+    "right": "Add: 28 + 15 = 43. Then step 2 is 43 − 9.",
+    "mistake": "Does 28 − 9 first: uses the numbers in the wrong order."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "Take away 18, then take away 12.",
+   "say": "Read the story and find what happens first and next.",
    "ask": "How many apples are left?",
    "look_for": {
     "right": "subtract, subtract · 27 · 15",
@@ -84,16 +84,16 @@
   },
   {
    "n": 10,
-   "say": "First add the beads, then take away 20.",
+   "say": "Find step 1 first, then use that answer in step 2.",
    "ask": "How many beads are left?",
    "look_for": {
     "right": "+, − · 58 · 38",
-    "mistake": "Subtracting 26 − 20 first."
+    "mistake": "Writes 58: adds the beads and forgets to take away 20."
    }
   },
   {
    "n": 11,
-   "say": "First find Sam's cards: 24 + 13.",
+   "say": "First find how many cards Sam has.",
    "ask": "How many cards do they have altogether?",
    "look_for": {
     "right": "Step 1: add, Sam has 37. Step 2: add, 24 + 37 = 61",
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "First add the 17, then take away 20.",
+   "say": "Find what happens first, then what happens next.",
    "ask": "How many shells does Jo have now?",
    "look_for": {
     "right": "+, − · 36 + 17 = 53 · 53 − 20 = 33",
-    "mistake": "Putting 36 in step 2."
+    "mistake": "Writes 16: takes 20 from 36 and forgets the 17 Jo finds."
    }
   },
   {
@@ -138,7 +138,7 @@
   },
   {
    "n": 16,
-   "say": "First find Sam's cards: 24 + 13.",
+   "say": "First find how many cards Sam has.",
    "ask": "How many cards do they have altogether?",
    "look_for": {
     "right": "Step 1: add, Sam has 37. Step 2: add, 24 + 37 = 61",
@@ -147,34 +147,34 @@
   },
   {
    "n": 17,
-   "say": "First add the 17, then take away 20.",
+   "say": "Find what happens first, then what happens next.",
    "ask": "How many shells does Jo have now?",
    "look_for": {
     "right": "+, − · 36 + 17 = 53 · 53 − 20 = 33",
-    "mistake": "Putting 36 in step 2."
+    "mistake": "Writes 16: takes 20 from 36 and forgets the 17 Jo finds."
    }
   },
   {
    "n": 18,
-   "say": "Take away 25, then add 14.",
+   "say": "Work out each step, then check Sara's number.",
    "ask": "Is Sara right that 51 people are on the train?",
    "look_for": {
     "right": "True: 62 − 25 = 37, then 37 + 14 = 51",
-    "mistake": "Circling False without working."
+    "mistake": "Circles False: adds 25 and takes away 14, so gets 73."
    }
   },
   {
    "n": 19,
-   "say": "Work back: add the 20, then take away the 16.",
+   "say": "Work back from the 41 birds at the end.",
    "ask": "How many birds were there at first?",
    "look_for": {
     "right": "41 + 20 = 61 · 61 − 16 = 45 birds at first",
-    "mistake": "Doing 41 + 16 − 20."
+    "mistake": "Writes 37: adds 16 and takes away 20, not working back."
    }
   },
   {
    "n": 20,
-   "say": "First find Amy's beads: 34 + 15.",
+   "say": "First find how many beads Amy has.",
    "ask": "How many beads do they have altogether?",
    "look_for": {
     "right": "+, + · 34 + 15 = 49 · 34 + 49 = 83",

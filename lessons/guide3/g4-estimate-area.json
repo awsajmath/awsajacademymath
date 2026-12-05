@@ -34,7 +34,7 @@
    "ask": "What is the area of the shape?",
    "look_for": {
     "right": "5: 6 cm² · 6: 1 · 7: 12 cm²",
-    "mistake": "Counts the corners, not the squares."
+    "mistake": "5: writes 10 cm²: counts the sides around the edge, not the squares inside."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is the area of the shape?",
    "look_for": {
     "right": "5: 6 cm² · 6: 1 · 7: 12 cm²",
-    "mistake": "Counts the corners, not the squares."
+    "mistake": "5: writes 10 cm²: counts the sides around the edge, not the squares inside."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "About what is the area?",
    "look_for": {
     "right": "10 whole squares. Area about 17 cm² (accept 15 to 19).",
-    "mistake": "Writes 30: counts every part square as whole."
+    "mistake": "Writes 10 cm²: counts only the whole squares and leaves out the part squares."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Part squares are not whole squares.",
+   "say": "Count the whole squares, then put the part squares together.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. Only 4 squares are whole. The part squares make about 8 more. Area about 12 cm² (accept 11 to 13).",
@@ -106,7 +106,7 @@
    "ask": "What is the best estimate for the area?",
    "look_for": {
     "right": "b) 10 cm²",
-    "mistake": "Picks c) 20 cm²: counts every square it touches."
+    "mistake": "Picks c) 20 cm²: counts all the squares in the grid, not just the shape."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: Area about 10 cm² (accept 8 to 12). · 2: 3 whole squares. 3 half squares. Area = 3 + 1 and a half = 4 and a half cm². · 3: b) 12 cm² · 4: Area about 30 cm² (accept 28 to 32). · 5: Any curved shape: about 10 squares when whole and part squares are put together (accept 8 to 12).",
-    "mistake": "Counts every square the shape touches as 1 whole square."
+    "mistake": "3: picks c) 20 cm²: counts every square the shape touches as 1 whole square."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: Area about 10 cm² (accept 8 to 12). · 2: 3 whole squares. 3 half squares. Area = 3 + 1 and a half = 4 and a half cm². · 3: b) 12 cm² · 4: Area about 30 cm² (accept 28 to 32). · 5: Any curved shape: about 10 squares when whole and part squares are put together (accept 8 to 12).",
-    "mistake": "Counts every square the shape touches as 1 whole square."
+    "mistake": "3: picks c) 20 cm²: counts every square the shape touches as 1 whole square."
    }
   },
   {

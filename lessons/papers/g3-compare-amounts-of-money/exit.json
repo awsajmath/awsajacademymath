@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare amounts of money",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Compare_amounts_of_money-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "QR 40 and 7 dh ___ QR 40 and 3 dh",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "2.MD.C.8",
+   "source_lesson": {
+    "title": "Compare amounts of money",
+    "url": "lessons/g3-compare-amounts-of-money/",
+    "problem": "Exit 1"
+   },
+   "answer": ">",
+   "answer_full": ">",
+   "work": "<p class=\"frame\">QR&nbsp;40&nbsp;and&nbsp;7&nbsp;dh <span class=\"box\"></span> QR&nbsp;40&nbsp;and&nbsp;3&nbsp;dh</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 2 amounts.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G3_Compare_amounts_of_money-exit-2",
+   "n": 2,
+   "prompt": "Order from smallest to greatest. Write the letters.",
+   "kind": "text",
+   "answer_line": "___ , ___ , ___ , ___",
+   "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture.",
+   "ccss": "2.MD.C.8",
+   "source_lesson": {
+    "title": "Compare amounts of money",
+    "url": "lessons/g3-compare-amounts-of-money/",
+    "problem": "Exit 2"
+   },
+   "answer": "B, A, D, C (QR 2 and 70 dh, QR 7 and 20 dh, QR 20 and 7 dh, QR 27)",
+   "answer_full": "B, A, D, C (QR 2 and 70 dh, QR 7 and 20 dh, QR 20 and 7 dh, QR 27)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 667.1199999999999 118\" width=\"667.1199999999999\" height=\"118\"><text x=\"79.6\" y=\"30.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">A</text><rect data-cell=\"0\" x=\"4.0\" y=\"40\" width=\"151.3\" height=\"74\" rx=\"8\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"79.6\" y=\"70.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">QR 7</text><text x=\"79.6\" y=\"100.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">and 20 dh</text><text x=\"248.9\" y=\"30.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">B</text><rect data-cell=\"0\" x=\"173.3\" y=\"40\" width=\"151.3\" height=\"74\" rx=\"8\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"248.9\" y=\"70.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">QR 2</text><text x=\"248.9\" y=\"100.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">and 70 dh</text><text x=\"418.2\" y=\"30.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">C</text><rect data-cell=\"0\" x=\"342.6\" y=\"40\" width=\"151.3\" height=\"74\" rx=\"8\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"418.2\" y=\"85.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">QR 27</text><text x=\"587.5\" y=\"30.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">D</text><rect data-cell=\"0\" x=\"511.8\" y=\"40\" width=\"151.3\" height=\"74\" rx=\"8\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"587.5\" y=\"70.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">QR 20</text><text x=\"587.5\" y=\"100.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">and 7 dh</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order 4 amounts.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

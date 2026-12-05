@@ -7,7 +7,7 @@
    "ask": "Which unit is the smallest: mm, cm or m?",
    "look_for": {
     "right": "mm",
-    "mistake": "Comparing the numbers only."
+    "mistake": "Says cm: does not know the tiny marks on a ruler are mm."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many cm are in 1 m?",
    "look_for": {
-    "right": "A: 10 mm · B: 100 cm · C: 1 m",
-    "mistake": "Writes 10 for B: mixes up 1 m = 100 cm with 1 cm = 10 mm."
+    "right": "5: 10 mm · 6: 100 cm · 7: 1 m",
+    "mistake": "Writes 10 for problem 6: mixes up 1 m = 100 cm with 1 cm = 10 mm."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "Which is longer, 1 m or 1 mm?",
    "look_for": {
-    "right": "A: 10 mm · B: 100 cm · C: 1 m",
-    "mistake": "Circling 1 mm."
+    "right": "5: 10 mm · 6: 100 cm · 7: 1 m",
+    "mistake": "Circles 1 mm: sees the same number 1 and guesses."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which unit fits a door?",
    "look_for": {
     "right": "m",
-    "mistake": "Comparing the numbers only."
+    "mistake": "Says cm: picks cm because a ruler shows cm."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "6 cm is 60 mm, and 60 is more than 50.",
+   "say": "Change 6 cm into mm, then compare.",
    "ask": "Which length is longer?",
    "look_for": {
     "right": "60 mm, so 6 cm is longer",
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "You can, but m is the best unit for a door.",
+   "say": "Think how big the number is if we use mm.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. You can, but the number is very big. The best unit is m.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Circles Yes: thinks a small unit cannot measure a big object."
    }
   }
  ]

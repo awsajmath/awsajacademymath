@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Percentages as decimals",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Percentages_as_decimals-exit-1",
+   "n": 1,
+   "prompt": "Write each percent as a decimal.",
+   "kind": "text",
+   "answer_line": "30% = ___     7% = ___",
+   "read_aloud": "Say: \"Write each percent as a decimal.\"",
+   "ccss": "4.NF.C.6, 6.RP.A.3",
+   "source_lesson": {
+    "title": "Percentages as decimals",
+    "url": "lessons/g4-percentages-as-decimals/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.3 (or 0.30). 0.07.",
+   "answer_full": "0.3 (or 0.30). 0.07.",
+   "work": "<p class=\"frame\">30% = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp; 7% = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write percents as decimals.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a place value chart."
+   }
+  },
+  {
+   "id": "G4_Percentages_as_decimals-exit-2",
+   "n": 2,
+   "prompt": "Write <, > or = in each box.",
+   "kind": "text",
+   "answer_line": "0.6  ___  60%\n0.05  ___  5%",
+   "read_aloud": "Say: \"Write <, > or = in each box.\"",
+   "ccss": "4.NF.C.6, 6.RP.A.3",
+   "source_lesson": {
+    "title": "Percentages as decimals",
+    "url": "lessons/g4-percentages-as-decimals/",
+    "problem": "Exit 2"
+   },
+   "answer": "= and =",
+   "answer_full": "= and =",
+   "work": "<p class=\"frame\">0.6&nbsp; <span class=\"box\"></span> &nbsp;60%</p><p class=\"frame\">0.05&nbsp; <span class=\"box\"></span> &nbsp;5%</p>",
+   "teacher": {
+    "introduce": "In this problem we compare.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a hundred square."
+   }
+  }
+ ]
+}

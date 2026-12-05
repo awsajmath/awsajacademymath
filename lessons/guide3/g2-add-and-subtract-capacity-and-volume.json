@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many milliliters are in the jug?",
    "look_for": {
-    "right": "A: 400 mL · B: 1,000 · C: 900",
+    "right": "5: 400 mL · 6: 1,000 · 7: 900",
     "mistake": "Writing 4, counting the marks."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 300 + 600?",
    "look_for": {
-    "right": "A: 400 mL · B: 1,000 · C: 900",
+    "right": "5: 400 mL · 6: 1,000 · 7: 900",
     "mistake": "Writing 100 for 1 liter in milliliters."
    }
   },
@@ -88,7 +88,7 @@
    "ask": "What is 450 mL + 250 mL?",
    "look_for": {
     "right": "700 mL",
-    "mistake": "Reading only the 4 and 2 marks."
+    "mistake": "Writes 600 mL: adds 400 + 200 and drops the two 50s."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 3 L 600 mL − 2 L 400 mL?",
    "look_for": {
     "right": "1: 700 mL · 2: 300 mL · 3: 1 L 200 mL · 4: 400 mL",
-    "mistake": "Adding in the take-away problems."
+    "mistake": "2: writes 600 mL: adds 450 and 150, not takes away."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How much more is in jug M?",
    "look_for": {
     "right": "1: 700 mL · 2: 300 mL · 3: 1 L 200 mL · 4: 400 mL",
-    "mistake": "Writing 5 L 1,000 mL: adding, not subtracting."
+    "mistake": "4: writes 1,000 mL: adds 700 and 300, not finds how much more."
    }
   },
   {

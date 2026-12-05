@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What comes next: 200, 300?",
    "look_for": {
-    "right": "A: 70 · B: 400 · C: 150",
-    "mistake": "Writes 301 for B: counts on in 1s, not 100s."
+    "right": "5: 70 · 6: 400 · 7: 150",
+    "mistake": "Writes 301 for problem 6: counts on in 1s, not 100s."
    }
   },
   {
@@ -42,26 +42,26 @@
    "say": "Let's check A, B and C.",
    "ask": "What comes next: 50, 100?",
    "look_for": {
-    "right": "A: 70 · B: 400 · C: 150",
-    "mistake": "Writes 200 for C: doubles 100, not adding 50."
+    "right": "5: 70 · 6: 400 · 7: 150",
+    "mistake": "Writes 200 for problem 7: doubles 100, not adding 50."
    }
   },
   {
    "n": 6,
    "say": "Read the start and end, then count the intervals.",
-   "ask": "What is halfway between 600 and 700?",
+   "ask": "What is each interval worth on this number line?",
    "look_for": {
-    "right": "650",
-    "mistake": "Counting the marks, not the intervals."
+    "right": "100: there are 10 intervals from 0 to 1,000.",
+    "mistake": "Says 10: counts the intervals, not what each one is worth."
    }
   },
   {
    "n": 7,
-   "say": "0 to 1,000 has 10 intervals, so each is 100.",
+   "say": "I count the intervals from 0 to 1,000 first.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "400 and 700 · each interval is 100",
-    "mistake": "Counting 11 marks."
+    "mistake": "Writes 300 and 600: counts 0 as the first jump."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "Each interval is 50 on this line.",
+   "say": "I share 500 by the 10 intervals.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "each interval is 50 · 150 and 350",
@@ -133,7 +133,7 @@
    "ask": "What are the missing numbers in problem 1?",
    "look_for": {
     "right": "1: 200, 500, 800 · 2: 130 and 180 · 3: 300, 700",
-    "mistake": "Writing 2, 5, 8."
+    "mistake": "1: writes 2, 5, 8: counts the marks, not the hundreds."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "Where does 480 go?",
    "look_for": {
     "right": "An arrow at the 8th mark",
-    "mistake": "Putting the arrow at 470 or 490."
+    "mistake": "Puts the arrow at 490: counts 400 as the first jump."
    }
   },
   {

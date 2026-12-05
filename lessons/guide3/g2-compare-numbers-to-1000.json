@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "Which is greater, 64 or 46?",
    "look_for": {
-    "right": "A: 64 · B: 305 · C: <",
+    "right": "5: 64 · 6: 305 · 7: <",
     "mistake": "Circling 46 because it has 6 ones."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "Which sign goes between 38 and 83?",
    "look_for": {
-    "right": "A: 64 · B: 305 · C: <",
-    "mistake": "Writes > for C: compares the ones, 8 and 3, not the tens."
+    "right": "5: 64 · 6: 305 · 7: <",
+    "mistake": "Writes > for problem 7: compares the ones, 8 and 3, not the tens."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Why is 476 greater than 467?",
    "look_for": {
     "right": "7 tens is more than 6 tens.",
-    "mistake": "Looking at the ones first."
+    "mistake": "Says 467 is greater: looks at the 7 ones first."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "Which sign goes between 401 and 426?",
    "look_for": {
     "right": "401 < 426",
-    "mistake": "Writing > because of the 6 ones."
+    "mistake": "Writes >: thinks the open side points to the smaller number."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "The hundreds are the same; 7 tens is more than 6 tens.",
+   "say": "The hundreds are the same, so compare the tens.",
    "ask": "Which sign goes between 476 and 467?",
    "look_for": {
     "right": "476 > 467",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "The hundreds are the same; 5 tens is less than 6 tens.",
+   "say": "The hundreds are the same, so compare the tens.",
    "ask": "Which sign goes between 153 and 160?",
    "look_for": {
     "right": "153 < 160",
@@ -142,7 +142,7 @@
    "ask": "Which sign goes between 538 and 583?",
    "look_for": {
     "right": "1: 538 < 583 · 2: 540 and 454",
-    "mistake": "Writing > for 538 and 583."
+    "mistake": "Writes > for 1: compares the ones, 8 and 3, not the tens."
    }
   },
   {
@@ -160,12 +160,12 @@
    "ask": "Which numbers are less than 718?",
    "look_for": {
     "right": "634, 715 and 66",
-    "mistake": "Missing 66."
+    "mistake": "Misses 66: does not see that 66 has no hundreds."
    }
   },
   {
    "n": 19,
-   "say": "300 + 90 + 2 makes 392.",
+   "say": "Find the total of 300 + 90 + 2 first.",
    "ask": "Which sign goes between 392 and 300 + 90 + 2?",
    "look_for": {
     "right": "= (300 + 90 + 2 = 392)",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "200 has 2 hundreds; 185 has 1 hundred.",
+   "say": "Compare the hundreds in 200 and 185.",
    "ask": "Which film is longer?",
    "look_for": {
     "right": "Film A. 200 has 2 hundreds; 185 has 1 hundred.",

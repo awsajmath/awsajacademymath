@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 11 ones − 5 ones?",
    "look_for": {
-    "right": "A: 6 ones · B: 12 · C: 111",
+    "right": "5: 6 ones · 6: 12 · 7: 111",
     "mistake": "Writing 16: adding."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 234 − 123?",
    "look_for": {
-    "right": "A: 6 ones · B: 12 · C: 111",
-    "mistake": "Starting with the hundreds."
+    "right": "5: 6 ones · 6: 12 · 7: 111",
+    "mistake": "7: writes 357: adds 234 + 123 instead of subtracting."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 234 − 125?",
    "look_for": {
     "right": "109",
-    "mistake": "Leaving the tens of 109 blank."
+    "mistake": "Writes 19: leaves out the 0 in the tens of 109."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 362 − 147?",
    "look_for": {
     "right": "215",
-    "mistake": "Not writing the new tens digit."
+    "mistake": "Writes 225: takes 2 from 7 in the ones and does not exchange."
    }
   },
   {
@@ -88,16 +88,16 @@
    "ask": "What is 380 − 164?",
    "look_for": {
     "right": "216",
-    "mistake": "Writing 4: doing 4 − 0."
+    "mistake": "Writes 224: does 4 − 0 = 4 in the ones and does not exchange."
    }
   },
   {
    "n": 11,
-   "say": "Khalid has fewer, so subtract.",
+   "say": "Think about who has more marbles.",
    "ask": "How many marbles does Khalid have?",
    "look_for": {
     "right": "Khalid has 108 marbles (13 − 5 = 8, 3 − 3 = 0, 2 − 1 = 1)",
-    "mistake": "Adding 243 + 135."
+    "mistake": "Writes 378: adds because of the word more."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What are the missing digits?",
    "look_for": {
     "right": "542 − 225 = 317",
-    "mistake": "Writing 12 in one box."
+    "mistake": "Writes 3 in the tens box: forgets 1 ten was exchanged."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is the answer in problem 1?",
    "look_for": {
     "right": "1: 129 · 517 · 2: 323 − 117 (3 − 7) and 447 − 129 (7 − 9). Not 658 − 144 or 963 − 531 · 3: 9 · 5 · 692 − 147 = 545",
-    "mistake": "Doing 5 − 4 in the ones."
+    "mistake": "1: writes 131 for 254 − 125: does 5 − 4 in the ones."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Which subtractions need an exchange?",
    "look_for": {
     "right": "1: 129 · 517 · 2: 323 − 117 (3 − 7) and 447 − 129 (7 − 9). Not 658 − 144 or 963 − 531 · 3: 9 · 5 · 692 − 147 = 545",
-    "mistake": "Circling 658 − 144."
+    "mistake": "2: circles 658 − 144: looks at the tens, not the ones."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What are the missing digits?",
    "look_for": {
     "right": "542 − 225 = 317",
-    "mistake": "Writing 12 in one box."
+    "mistake": "Writes 3 in the tens box: forgets 1 ten was exchanged."
    }
   },
   {
@@ -151,16 +151,16 @@
    "ask": "What is the answer?",
    "look_for": {
     "right": "7 tens 12 ones · 346",
-    "mistake": "Writing 356: tens not reduced."
+    "mistake": "Writes 356: exchanges a ten but does not cross out 8 tens."
    }
   },
   {
    "n": 18,
-   "say": "Write the 0 in the tens.",
+   "say": "Subtract each column, ones first.",
    "ask": "What is the answer?",
    "look_for": {
     "right": "306",
-    "mistake": "Writing 36: no 0 tens."
+    "mistake": "Writes 36: leaves out the 0 in the tens."
    }
   },
   {
@@ -187,12 +187,12 @@
    "ask": "What is the total for both classes?",
    "look_for": {
     "right": "3B collects 308 dirhams · 426 + 308 = 734 dirhams",
-    "mistake": "Stopping at 308."
+    "mistake": "Writes 308: finds 3B but does not add both classes."
    }
   },
   {
    "n": 22,
-   "say": "5 − 9 is not enough, so it needs an exchange.",
+   "say": "Look at the ones first.",
    "ask": "What is 325 − 119?",
    "look_for": {
     "right": "Yes (5 − 9: not enough) · 206",

@@ -34,7 +34,7 @@
    "ask": "How many right angles does a rectangle have?",
    "look_for": {
     "right": "A: B · B: 4 · C: horizontal",
-    "mistake": "Writing 2: only the bottom."
+    "mistake": "Says 2: counts only the 2 bottom corners."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What are perpendicular lines?",
    "look_for": {
     "right": "Lines that meet at a right angle.",
-    "mistake": "Thinking lines that do not touch yet are parallel."
+    "mistake": "Thinks any 2 crossing lines are perpendicular, even at a slant."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Make the lines longer and they meet at a right angle.",
+   "say": "Think about what happens if we make the lines longer.",
    "ask": "Do you agree with Tiny?",
    "look_for": {
     "right": "No. Make the lines longer: they meet at a right angle, so they are perpendicular.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says yes: thinks lines must touch to be perpendicular."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "A line parallel to a flat line is also flat.",
+   "say": "Look at which way the line goes on the grid.",
    "ask": "How did you draw your parallel line?",
    "look_for": {
     "right": "Any horizontal line on the grid, for example from (1, 3) to (6, 3).",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "A right angle makes perpendicular sides.",
+   "say": "Look for a square corner in each shape.",
    "ask": "Which shapes have a right angle?",
    "look_for": {
     "right": "Circle A, C and E",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "A rectangle has 2 pairs of parallel sides.",
+   "say": "Check each pair of opposite sides in each shape.",
    "ask": "Which shape has 2 pairs of parallel sides?",
    "look_for": {
     "right": "B (the rectangle)",

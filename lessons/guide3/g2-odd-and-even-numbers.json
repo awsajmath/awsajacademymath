@@ -7,7 +7,7 @@
    "ask": "What do even numbers end in?",
    "look_for": {
     "right": "0, 2, 4, 6 or 8.",
-    "mistake": "Giving the number of pairs as the answer."
+    "mistake": "Says 1, 3, 5, 7, 9: mixes up odd and even."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "How many vertices does a quadrilateral have?",
    "look_for": {
     "right": "1: 15 · 2: 40 · 3: 4 · 4: 85",
-    "mistake": "Counting the sides and corners together."
+    "mistake": "Writes 8 for box 3: counts the sides and the vertices together."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes next: 2, 4, 6?",
    "look_for": {
-    "right": "A: 8 · B: 10 · C: Yes (3 and 3)",
+    "right": "5: 8 · 6: 10 · 7: Yes (3 and 3)",
     "mistake": "Writing 7: counting in 1s."
    }
   },
@@ -42,17 +42,17 @@
    "say": "Let's check A, B and C.",
    "ask": "Are 3 counters and 3 counters equal groups?",
    "look_for": {
-    "right": "A: 8 · B: 10 · C: Yes (3 and 3)",
-    "mistake": "Answering from the box size, not the counters."
+    "right": "5: 8 · 6: 10 · 7: Yes (3 and 3)",
+    "mistake": "Says No for problem 7: does not count the counters in each group."
    }
   },
   {
    "n": 6,
    "say": "Make pairs: none left over is even, 1 left over is odd.",
-   "ask": "Is 9 odd or even?",
+   "ask": "Is 7 odd or even?",
    "look_for": {
-    "right": "Odd: 1 is left over.",
-    "mistake": "Giving the number of pairs as the answer."
+    "right": "Odd: 3 pairs and 1 left over.",
+    "mistake": "Says even: does not see the 1 left over."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "Is 12 odd or even?",
    "look_for": {
     "right": "12 is even (flat end). 12 = 6 + 6. (11 is odd: 1 cube has no partner.)",
-    "mistake": "Writing 12 = 5 + 7."
+    "mistake": "Writes 12 = 5 + 7: the parts make 12 but are not equal."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "Is 11 odd or even?",
    "look_for": {
     "right": "5 pairs. 1 left over. 11 is odd.",
-    "mistake": "Circling 3 stars together."
+    "mistake": "Says even: circles 3 stars together, so none are left over."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What do even numbers end in?",
    "look_for": {
     "right": "6, 10, 14, 16, 20. They end in 0, 2, 4, 6, 8.",
-    "mistake": "Writing 11 after 10."
+    "mistake": "Writes 11 after 10: counts on 1, not 2."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Every cube has a partner.",
+   "say": "Put the cubes in pairs and look at the end.",
    "ask": "Is 16 odd or even?",
    "look_for": {
     "right": "Even: flat end, every cube has a partner. 16 = 8 + 8",
-    "mistake": "Writing 16 = 10 + 6."
+    "mistake": "Writes 16 = 10 + 6: splits into tens and ones, not 2 equal parts."
    }
   },
   {
@@ -133,16 +133,16 @@
    "ask": "Is 15 odd or even?",
    "look_for": {
     "right": "7 pairs. 1 left over. 15 is odd.",
-    "mistake": "Writing 7 as the answer."
+    "mistake": "Writes 7: gives the number of pairs, not odd or even."
    }
   },
   {
    "n": 16,
-   "say": "8 makes 2 equal groups of 4.",
+   "say": "Put 8 into 2 equal groups.",
    "ask": "Is 8 odd or even?",
    "look_for": {
     "right": "Even. 8 = 4 + 4",
-    "mistake": "Writing 8 = 5 + 3."
+    "mistake": "Writes 8 = 5 + 3: the parts make 8 but are not equal."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Is 9 odd or even?",
    "look_for": {
     "right": "4 even · 9 odd · 6 even",
-    "mistake": "Calling 9 even because it is big."
+    "mistake": "Circles even for 9: does not check for 1 left over."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "How many children are in each line?",
    "look_for": {
     "right": "5 in each line. 10 = 5 + 5",
-    "mistake": "Writing 10 = 2 + 8."
+    "mistake": "Writes 10 = 2 + 8: the 2 lines are not equal."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What number am I?",
    "look_for": {
     "right": "14. 14 = 7 + 7",
-    "mistake": "Answering 13."
+    "mistake": "Says 13: forgets the number must be even."
    }
   },
   {
@@ -187,16 +187,16 @@
    "ask": "What is the doubles fact for 18?",
    "look_for": {
     "right": "18 = 9 + 9",
-    "mistake": "Writing 10 + 8."
+    "mistake": "Writes 18 = 10 + 8: splits into tens and ones, not 2 equal parts."
    }
   },
   {
    "n": 22,
-   "say": "Every cube has a partner.",
+   "say": "Put the cubes in pairs and look at the end.",
    "ask": "Is 16 odd or even?",
    "look_for": {
     "right": "Even: flat end, every cube has a partner. 16 = 8 + 8",
-    "mistake": "Writing 16 = 10 + 6."
+    "mistake": "Writes 16 = 10 + 6: splits into tens and ones, not 2 equal parts."
    }
   }
  ]

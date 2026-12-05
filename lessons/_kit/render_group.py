@@ -21,7 +21,8 @@ GID = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grad
 
 
 def text(h):
-    t = re.sub(r'<[^>]+>', ' ', h or '')
+    t = re.sub(r'<(?![A-Za-z/!?])', '&lt;', h or '')    # a "<" sign ("Circle <, > or =.") is text, not a tag to strip
+    t = re.sub(r'<[^>]+>', ' ', t)
     t = html.unescape(re.sub(r'\s+', ' ', t)).strip()
     return t.replace('—', ', ').replace(' ,', ',')
 

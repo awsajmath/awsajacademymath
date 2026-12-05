@@ -7,7 +7,7 @@
    "ask": "How many quarters make 1 whole?",
    "look_for": {
     "right": "4 quarters make 1 whole.",
-    "mistake": "Says 1 whole when only 3 of 4 parts are shaded."
+    "mistake": "Says 2: mixes up quarters and halves."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "Are the parts of the circle equal?",
    "look_for": {
-    "right": "A: No · B: 4 · C: a half",
-    "mistake": "Writes 1 for B: counts only the shaded part."
+    "right": "5: No · 6: 4 · 7: a half",
+    "mistake": "Writes 1 for problem 6: counts only the shaded part."
    }
   },
   {
@@ -42,17 +42,17 @@
    "say": "Let's check A, B and C.",
    "ask": "Is 1 of 2 equal parts a half or a third?",
    "look_for": {
-    "right": "A: No · B: 4 · C: a half",
-    "mistake": "Circles a third for C."
+    "right": "5: No · 6: 4 · 7: a half",
+    "mistake": "Circles a third for problem 7: mixes up the names half and third."
    }
   },
   {
    "n": 6,
    "say": "When all the equal parts are shaded, we have 1 whole.",
-   "ask": "How many thirds make 1 whole?",
+   "ask": "How many quarters make 1 whole?",
    "look_for": {
-    "right": "3 thirds make 1 whole.",
-    "mistake": "Says 1 whole when one part is still white."
+    "right": "4 quarters make 1 whole.",
+    "mistake": "Says 1: thinks only one part can be the whole."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Both squares are the same size, with 4 equal parts each.",
+   "say": "Compare the shaded part in each square.",
    "ask": "Are the shaded parts the same amount?",
    "look_for": {
     "right": "True. Each shows 1 quarter.",
-    "mistake": "Circles False: the parts look different."
+    "mistake": "Circles False: the shaded parts are different shapes."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "The squares are the same size, but the parts are not.",
+   "say": "Count the equal parts in each square, then compare.",
    "ask": "Are the shaded parts the same amount?",
    "look_for": {
     "right": "False. One is 1 quarter. One is 1 third.",

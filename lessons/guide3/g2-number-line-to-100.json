@@ -25,7 +25,7 @@
    "ask": "What time does the clock show?",
    "look_for": {
     "right": "1: 78 · 2: square · 3: 45 dirhams · 4: 3:45 (quarter to 4)",
-    "mistake": "Writing 4:45."
+    "mistake": "Writes 4:45: reads the hour hand as 4 because it is near 4."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes after 60 when we count in 10s?",
    "look_for": {
-    "right": "A: 70 · B: 10 · C: 4",
+    "right": "5: 70 · 6: 10 · 7: 4",
     "mistake": "Writing 61: counting in 1s."
    }
   },
@@ -42,17 +42,17 @@
    "say": "Let's check A, B and C.",
    "ask": "How many intervals are from 0 to 20?",
    "look_for": {
-    "right": "A: 70 · B: 10 · C: 4",
+    "right": "5: 70 · 6: 10 · 7: 4",
     "mistake": "Counting 5 marks instead of 4 spaces."
    }
   },
   {
    "n": 6,
    "say": "Read the start and end, count the intervals, then find each one's worth.",
-   "ask": "If 0 to 20 has 10 intervals, what is each worth?",
+   "ask": "What is each interval worth on this line?",
    "look_for": {
-    "right": "2",
-    "mistake": "Counting the marks instead of the spaces."
+    "right": "10: 0 to 40 has 4 intervals, and 40 ÷ 4 = 10.",
+    "mistake": "Says 8: counts the 5 marks, not the 4 spaces."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "Start 20, end 40 · 4 intervals · 20 ÷ 4 = 5 each: 25, 30, 35",
-    "mistake": "Writing 21, 22, 23."
+    "mistake": "Writes 21, 22, 23: counts in 1s, not 5s."
    }
   },
   {
@@ -84,16 +84,16 @@
   },
   {
    "n": 10,
-   "say": "40 ÷ 4 is 10, so each interval is worth 10.",
+   "say": "Count the intervals, then find what each one is worth.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "10 · 20 · 30",
-    "mistake": "Writing 1, 2, 3."
+    "mistake": "Writes 1, 2, 3: counts in 1s, not 10s."
    }
   },
   {
    "n": 11,
-   "say": "60 ÷ 6 is 10, so each interval is worth 10.",
+   "say": "Count the intervals, then find what each one is worth.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "Start 0, end 60 · 6 intervals · 60 ÷ 6 = 10 each: 10, 20, 30, 40, 50",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "50 ÷ 10 is 5, so it counts in 5s.",
+   "say": "Count the intervals from 0 to 50 first.",
    "ask": "Is Rami right?",
    "look_for": {
     "right": "50 ÷ 10 = 5. It counts up in 5s: 5, 10, 15 … 45",
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "The arrow is between 20 and 30, closer to 30.",
+   "say": "Find the two marks the arrow is between.",
    "ask": "About what number is the arrow pointing to?",
    "look_for": {
     "right": "about 28 (between 20 and 30, closer to 30)",
-    "mistake": "Writing exactly 25 every time."
+    "mistake": "Writes 25: thinks every arrow between 20 and 30 is halfway."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What are the missing numbers in problem 1?",
    "look_for": {
     "right": "1: 30 · 40 · 70 · 90 · 2: 21 · 23 · 25 · 28 (each interval is worth 1) · 3: Each interval is worth 20: 20 · 40 · 60 · 80",
-    "mistake": "Writing 35 after 20."
+    "mistake": "2: writes 30 after 20: thinks each interval is worth 10, like line 1."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Each interval is worth 10.",
+   "say": "Find what each interval is worth first.",
    "ask": "What numbers are the arrows pointing to?",
    "look_for": {
     "right": "20 · 60 · 90 (each interval is worth 10)",
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Each interval is worth 1.",
+   "say": "Find what each interval is worth first.",
    "ask": "What numbers are the arrows pointing to?",
    "look_for": {
     "right": "63 · 66 · 69 (each interval is worth 1)",
-    "mistake": "Writing 3, 6, 9 or 30, 60, 90."
+    "mistake": "Writes 3, 6, 9: counts the marks from 60, not the values."
    }
   },
   {
@@ -178,12 +178,12 @@
    "ask": "Where does 10 go?",
    "look_for": {
     "right": "Each is worth 5: 10 on the 2nd mark, 35 on 7th, 45 on 9th.",
-    "mistake": "Putting 10 on the 10th mark."
+    "mistake": "Puts 10 on the 10th mark: thinks each interval is worth 1."
    }
   },
   {
    "n": 21,
-   "say": "Each arrow is halfway between two marks.",
+   "say": "Look at the two marks each arrow is between.",
    "ask": "About what numbers are the arrows pointing to?",
    "look_for": {
     "right": "about 15 · about 45 · about 85 (each is halfway between two marks)",
@@ -192,16 +192,16 @@
   },
   {
    "n": 22,
-   "say": "27 is between 20 and 30, closer to 30.",
+   "say": "Find the two tens each number is between.",
    "ask": "Where do 27, 48 and 79 go?",
    "look_for": {
     "right": "27: a little past halfway, closer to 30 · 48: just before 50 · 79: just before 80",
-    "mistake": "Putting 27 at 25."
+    "mistake": "Puts 27 at halfway: thinks any number between 20 and 30 is in the middle."
    }
   },
   {
    "n": 23,
-   "say": "75 is halfway between 70 and 80.",
+   "say": "Find the two tens that 75 is between.",
    "ask": "Where does 75 go?",
    "look_for": {
     "right": "Halfway between 70 and 80. It is an estimate because 75 is not on a mark.",
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "The arrow is between 20 and 30, closer to 30.",
+   "say": "Find the two marks the arrow is between.",
    "ask": "About what number is the arrow pointing to?",
    "look_for": {
     "right": "about 28 (between 20 and 30, closer to 30)",
-    "mistake": "Writing exactly 25 every time."
+    "mistake": "Writes 25: thinks every arrow between 20 and 30 is halfway."
    }
   },
   {
@@ -228,7 +228,7 @@
   },
   {
    "n": 26,
-   "say": "50 ÷ 10 is 5, so it counts in 5s.",
+   "say": "Count the intervals from 0 to 50 first.",
    "ask": "Is Rami right?",
    "look_for": {
     "right": "50 ÷ 10 = 5. It counts up in 5s: 5, 10, 15 … 45",
@@ -237,7 +237,7 @@
   },
   {
    "n": 27,
-   "say": "60 ÷ 6 is 10, so each interval is worth 10.",
+   "say": "Count the intervals, then find what each one is worth.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "Start 0, end 60 · 6 intervals · 60 ÷ 6 = 10 each: 10, 20, 30, 40, 50",

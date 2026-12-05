@@ -25,7 +25,7 @@
    "ask": "What is 45 + 32?",
    "look_for": {
     "right": "1: 8 · 2: 85 dirhams · 3: 407 · 4: 77",
-    "mistake": "Writing 7 + 7 = 14."
+    "mistake": "Writes 7 for box 4: adds only the ones, 5 + 2."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes next: 150, 140, 130?",
    "look_for": {
-    "right": "A: 8 tens · B: 120 · C: 227",
+    "right": "5: 8 tens · 6: 120 · 7: 227",
     "mistake": "Writing 129: counting back 1."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 372 − 145?",
    "look_for": {
-    "right": "A: 8 tens · B: 120 · C: 227",
+    "right": "5: 8 tens · 6: 120 · 7: 227",
     "mistake": "Writing 233: doing 5 − 2."
    }
   },
@@ -52,7 +52,7 @@
    "ask": "What do we do if the ones are not enough?",
    "look_for": {
     "right": "Exchange 1 ten for 10 ones.",
-    "mistake": "Lining up the 2-digit number under the hundreds."
+    "mistake": "Takes the smaller digit from the bigger one, not exchanges."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 351 − 26?",
    "look_for": {
     "right": "325",
-    "mistake": "Writing 25: no hundreds digit."
+    "mistake": "Writes 335: does 6 − 1 in the ones, not exchanges."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. Tiny put 31 under the hundreds and tens. 526 − 31 = 495",
-    "mistake": "Agreeing with 216."
+    "mistake": "Says yes: lines up 31 under the hundreds and tens, like Tiny."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What are the missing digits?",
    "look_for": {
     "right": "455 − 79 = 376 (5 and 9)",
-    "mistake": "Doing 6 − 5 in the ones."
+    "mistake": "Writes 1 in the ones: does 6 − 5, not exchanges a ten."
    }
   },
   {

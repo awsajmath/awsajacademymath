@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many tens does 769 have?",
    "look_for": {
-    "right": "A: 6 tens · B: 4 · C: 55",
+    "right": "5: 6 tens · 6: 4 · 7: 55",
     "mistake": "Says 9 tens: reads the digits from the right."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 79 − 24?",
    "look_for": {
-    "right": "A: 6 tens · B: 4 · C: 55",
+    "right": "5: 6 tens · 6: 4 · 7: 55",
     "mistake": "Writes 103 for 79 − 24: adds."
    }
   },
@@ -61,12 +61,12 @@
    "ask": "What is 438 − 325?",
    "look_for": {
     "right": "Ones: 3 · Tens: 1 · Hundreds: 1 · 113",
-    "mistake": "Builds 325 too and gets mixed up."
+    "mistake": "Writes 763: builds 325 too and adds the two numbers."
    }
   },
   {
    "n": 8,
-   "say": "There are 0 ones to take away, so the 2 ones stay.",
+   "say": "Take away the ones first, then the tens, then the hundreds.",
    "ask": "What is 652 − 340?",
    "look_for": {
     "right": "Ones: 2 · Tens: 1 · Hundreds: 3 · 312",
@@ -79,12 +79,12 @@
    "ask": "What is 586 − 243?",
    "look_for": {
     "right": "343",
-    "mistake": "Starts with the hundreds and mixes up the columns."
+    "mistake": "Writes 829: adds the columns instead of taking away."
    }
   },
   {
    "n": 10,
-   "say": "52 goes under the tens and ones.",
+   "say": "Check where Tiny put the 5 and the 2.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 476 − 52 = 424",
@@ -133,7 +133,7 @@
    "ask": "What is 678 − 345?",
    "look_for": {
     "right": "333",
-    "mistake": "Starts with the hundreds and mixes up the columns."
+    "mistake": "Writes 1,023: adds 678 and 345 instead of taking away."
    }
   },
   {
@@ -142,12 +142,12 @@
    "ask": "What is 697 − 254?",
    "look_for": {
     "right": "35 · 443",
-    "mistake": "Writes 453: does 6 − 5 for the tens."
+    "mistake": "Writes 951 for 697 − 254: adds in every column."
    }
   },
   {
    "n": 17,
-   "say": "Write a 0 when no ones are left.",
+   "say": "Take away the ones first, then the tens, then the hundreds.",
    "ask": "What is the answer?",
    "look_for": {
     "right": "370",

@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Make doubles",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Make_doubles-exit-1",
+   "n": 1,
+   "prompt": "Draw the same again in the box. Complete.",
+   "kind": "text",
+   "answer_line": "Double 2 is ___ .",
+   "read_aloud": "Say: \"Draw the same again in the box. Complete.\" Point to the picture.",
+   "ccss": "K.OA.A.1, 1.OA.C.6",
+   "source_lesson": {
+    "title": "Make doubles",
+    "url": "lessons/k-make-doubles/",
+    "problem": "Exit 1"
+   },
+   "answer": "Double 2 is 4.",
+   "answer_full": "Double 2 is 4.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482.0 86.0\" width=\"482.0\" height=\"86.0\"><svg x=\"0\" y=\"0\" width=\"118.0\" height=\"82.01\" viewBox=\"0 0 118.0 82.01\"><svg x=\"58.5\" y=\"0.0\" width=\"1.0\" height=\"4.01\" viewBox=\"0 0 1 4.01\"></svg><svg x=\"0.0\" y=\"4.0\" width=\"118.0\" height=\"78.0\" viewBox=\"0 0 118 78\"><polygon points=\"32.0,19.2 36.9,31.3 49.9,32.2 39.9,40.6 43.1,53.2 32.0,46.3 20.9,53.2 24.1,40.6 14.1,32.2 27.1,31.3\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"86.0,19.2 90.9,31.3 103.9,32.2 93.9,40.6 97.1,53.2 86.0,46.3 74.9,53.2 78.1,40.6 68.1,32.2 81.1,31.3\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/></svg></svg><svg x=\"136.0\" y=\"0\" width=\"70.0\" height=\"63.010000000000005\" viewBox=\"0 0 70.0 63.010000000000005\"><svg x=\"34.5\" y=\"0.0\" width=\"1.0\" height=\"23.01\" viewBox=\"0 0 1 23.01\"></svg><svg x=\"0.0\" y=\"23.0\" width=\"70.0\" height=\"40.0\" viewBox=\"0 0 70 40\"><line x1=\"6\" y1=\"20\" x2=\"52\" y2=\"20\" stroke=\"#222\" stroke-width=\"4\"/><path d=\"M64,20 l-16,-10 l0,20 Z\" fill=\"#222\"/></svg></svg><svg x=\"224.0\" y=\"0\" width=\"258.0\" height=\"86.0\" viewBox=\"0 0 258.0 86.0\"><svg x=\"0\" y=\"0\" width=\"118.0\" height=\"78.0\" viewBox=\"0 0 118 78\"><polygon points=\"32.0,19.2 36.9,31.3 49.9,32.2 39.9,40.6 43.1,53.2 32.0,46.3 20.9,53.2 24.1,40.6 14.1,32.2 27.1,31.3\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"86.0,19.2 90.9,31.3 103.9,32.2 93.9,40.6 97.1,53.2 86.0,46.3 74.9,53.2 78.1,40.6 68.1,32.2 81.1,31.3\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/></svg><svg x=\"132.0\" y=\"0\" width=\"126.0\" height=\"86.0\" viewBox=\"0 0 126.0 86.0\"><rect x=\"4\" y=\"4\" width=\"118.0\" height=\"78.0\" rx=\"14\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" stroke-dasharray=\"10 8\"/><text x=\"63.0\" y=\"57.0\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#9aa3ad\">?</text></svg></svg></svg>",
+   "work": "<p class=\"frame\">Double 2 is <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we double 2 stars.",
+    "ell": "Read the sentence aloud.",
+    "tier2": "Allow counters; no prompting."
+   }
+  },
+  {
+   "id": "K_Make_doubles-exit-2",
+   "n": 2,
+   "prompt": "Draw the same on the empty ten frame. Complete.",
+   "kind": "text",
+   "answer_line": "5 + 5 = ___\nDouble 5 is ___ .",
+   "read_aloud": "Say: \"Draw the same on the empty ten frame. Complete.\" Point to the picture.",
+   "ccss": "K.OA.A.1, 1.OA.C.6",
+   "source_lesson": {
+    "title": "Make doubles",
+    "url": "lessons/k-make-doubles/",
+    "problem": "Exit 2"
+   },
+   "answer": "5 + 5 = 10. Double 5 is 10.",
+   "answer_full": "5 + 5 = 10. Double 5 is 10.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 532.0 104.0\" width=\"532.0\" height=\"104.0\"><svg x=\"0\" y=\"0\" width=\"248.0\" height=\"104.0\" viewBox=\"0 0 248 104\"><rect x=\"4\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"28.0\" cy=\"28.0\" r=\"17.759999999999998\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"52\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"76.0\" cy=\"28.0\" r=\"17.759999999999998\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"100\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"28.0\" r=\"17.759999999999998\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"148\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"172.0\" cy=\"28.0\" r=\"17.759999999999998\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"196\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"220.0\" cy=\"28.0\" r=\"17.759999999999998\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"52\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"100\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"148\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"196\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg><svg x=\"284.0\" y=\"0\" width=\"248.0\" height=\"104.0\" viewBox=\"0 0 248 104\"><rect x=\"4\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"52\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"100\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"148\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"196\" y=\"4\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"4\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"52\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"100\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"148\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"196\" y=\"52\" width=\"48\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg></svg>",
+   "work": "<p class=\"frame\">5 + 5 = <span class=\"box\"></span></p><p class=\"frame\">Double 5 is <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we draw double 5.",
+    "ell": "Read the sentences aloud.",
+    "tier2": "Allow counters; no prompting."
+   }
+  }
+ ]
+}

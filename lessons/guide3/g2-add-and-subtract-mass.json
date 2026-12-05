@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 100 + 900?",
    "look_for": {
-    "right": "A: 1,000 · B: 300 · C: 1,000 g",
+    "right": "5: 1,000 · 6: 300 · 7: 1,000 g",
     "mistake": "Writing 1,100 or 910 for 100 + 900."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is the difference between 400 and 700?",
    "look_for": {
-    "right": "A: 1,000 · B: 300 · C: 1,000 g",
+    "right": "5: 1,000 · 6: 300 · 7: 1,000 g",
     "mistake": "Adding to get 1,100 for the difference."
    }
   },
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "1,000 g is the same as 1 kg.",
+   "say": "Let's add the box and the bag, then check both answers.",
    "ask": "Who is correct, Tommy or Rosie?",
    "look_for": {
     "right": "Both. 1,000 g = 1 kg, so 5 kg 1,000 g = 6 kg.",
@@ -115,7 +115,7 @@
    "ask": "What mass does Huda carry now?",
    "look_for": {
     "right": "1: 800 g · 2: 6 kg 550 g · 3: 3 kg 200 g",
-    "mistake": "Stopping after step 1 in problem 3."
+    "mistake": "3: writes 3 kg 700 g: adds the boxes but forgets the 500 g."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is the total mass of the book and the bag?",
    "look_for": {
     "right": "1: 3 kg 800 g · 2: 300 g",
-    "mistake": "Writing 3 kg 8 g, or 700 g for the difference."
+    "mistake": "2: writes 700 g: adds 200 g and 500 g instead of subtracting."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is the answer?",
    "look_for": {
     "right": "4 kg 700 g",
-    "mistake": "Writing 26 kg: adding."
+    "mistake": "Writes 26 kg 1,220 g: adds instead of subtracting."
    }
   },
   {
@@ -169,12 +169,12 @@
    "ask": "What is the total mass of the flour and sugar?",
    "look_for": {
     "right": "4 kg 800 g",
-    "mistake": "Circling 2 kg 400 g: subtracting."
+    "mistake": "Circles 2 kg 400 g: subtracts, and takes 200 g from 600 g."
    }
   },
   {
    "n": 20,
-   "say": "1 kg is 1,000 g, so take 400 from 1,000.",
+   "say": "Change 1 kg into grams first.",
    "ask": "Is 1 kg − 400 g = 600 g true or false?",
    "look_for": {
     "right": "True. 1 kg = 1,000 g. 1,000 − 400 = 600.",

@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "Is this a right angle?",
    "look_for": {
-    "right": "A: yes · B: B · C: no",
-    "mistake": "Saying no because it is not turned."
+    "right": "5: yes · 6: B · 7: no",
+    "mistake": "5: says no: thinks a right angle must point to the right."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "Which angle is acute?",
    "look_for": {
-    "right": "A: yes · B: B · C: no",
+    "right": "5: yes · 6: B · 7: no",
     "mistake": "Circling A because it has long arms."
    }
   },
@@ -88,7 +88,7 @@
    "ask": "Is line A horizontal, vertical or neither?",
    "look_for": {
     "right": "A vertical, B horizontal, C neither",
-    "mistake": "Saying all of them are vertical."
+    "mistake": "Says C is vertical: thinks a sloping line is vertical."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Which letters have a vertical line?",
    "look_for": {
     "right": "T, L, H",
-    "mistake": "Circling only one letter."
+    "mistake": "Circles only T: misses the vertical lines in L and H."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "A sloping line is neither, however long it is.",
+   "say": "Look at which way the line goes, not how long it is.",
    "ask": "Is a long slanted line horizontal?",
    "look_for": {
     "right": "False. It slopes, so it is neither. Length does not matter.",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "A rectangle folds in half across and up and down.",
+   "say": "Fold the rectangle in half to find each line of symmetry.",
    "ask": "What are the two lines of symmetry?",
    "look_for": {
     "right": "one horizontal line, one vertical line",

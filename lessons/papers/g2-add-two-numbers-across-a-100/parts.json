@@ -1,0 +1,32 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g2-add-two-numbers-across-a-100",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g2-add-two-numbers-across-a-100/warmup-core.json",
+    "support": "lessons/papers/g2-add-two-numbers-across-a-100/warmup-support.json"
+   }
+  },
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g2-add-two-numbers-across-a-100/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g2-add-two-numbers-across-a-100/homework-core.json",
+    "support": "lessons/papers/g2-add-two-numbers-across-a-100/homework-support.json"
+   }
+  }
+ ]
+}

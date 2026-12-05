@@ -12,12 +12,15 @@
   {"n": 10, "say": "4 ones are 40 tenths, shared into 10 groups.", "ask": "How many tenths are in 1 group?", "look_for": {"right": "0.4", "mistake": "Writes 40: counts all the tenths."}},
   {"n": 11, "say": "Move the 7 one place to the right.", "ask": "What goes in the ones place?", "look_for": {"right": "0.7", "mistake": "Writes 70: multiplies by 10."}},
   {"n": 12, "say": "Dora shares into 10 parts, and Alex moves the digit.", "ask": "Do both ways give the same answer?", "look_for": {"right": "c) both", "mistake": "Circles one name: thinks only one way works."}},
-  {"n": 13, "say": "Work out each side before you compare.", "ask": "What is 2 ÷ 10 and 10 ÷ 2?", "look_for": {"right": "< (0.2 is less than 5)", "mistake": "Writes =: thinks the same numbers give the same answer."}},
-  {"n": 14, "say": "Now divide by 10 on page 4.", "ask": "What is 6 ÷ 10?", "look_for": {"right": "1: 0.6 · 2: 0.2 · 3: 0.7 and 8 · 4: 5 ÷ 10 and 5 tenths", "mistake": "Writes 60 for 6 ÷ 10: moves the digit left."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "Why is 0.05 not equal to 0.5?", "look_for": {"right": "1: 0.6 · 2: 0.2 · 3: 0.7 and 8 · 4: 5 ÷ 10 and 5 tenths", "mistake": "Writes 0.08 for box 3: thinks ? is 0.8 moved again."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What number divided by 10 is 0.8?", "look_for": {"right": "1: 0.7 and 8 · 2: 6 tenths; 6 ÷ 10 = 0.6", "mistake": "Writes .6 with no 0 in the ones."}},
-  {"n": 17, "say": "9 ones divided by 10 is 9 tenths.", "ask": "How many places after the point are tenths?", "look_for": {"right": "9 tenths; 9 ÷ 10 = 0.9", "mistake": "Writes 0.09: puts the 9 in the hundredths."}},
-  {"n": 18, "say": "Check each number sentence.", "ask": "Is 60 smaller than 6?", "look_for": {"right": "True, False (6 ÷ 10 = 0.6), True", "mistake": "Circles True for 6 ÷ 10 = 60."}},
-  {"n": 19, "say": "Work out each side, then compare.", "ask": "What is 7 ÷ 10 and 3 ÷ 10?", "look_for": {"right": "> (0.7 > 0.3) and = (0.4 = 0.4)", "mistake": "Writes < for the first: compares 0.3 as bigger."}},
-  {"n": 20, "say": "Add the rice first, then share it into 10 bags.", "ask": "How much rice is there in all?", "look_for": {"right": "4 + 3 = 7 kg; 7 ÷ 10 = 0.7 kg in each bag", "mistake": "Divides only 4 kg or 3 kg by 10."}}
+  {"n": 13, "say": "Work out each side before you compare.", "ask": "What are 2 ÷ 10 and 10 ÷ 2?", "look_for": {"right": "< (0.2 is less than 5)", "mistake": "Writes =: thinks the same numbers give the same answer."}},
+  {"n": 14, "say": "Now divide by 10 on page 4.", "ask": "What is 6 ÷ 10?", "look_for": {"right": "0.6", "mistake": "Writes 60 for 6 ÷ 10: moves the digit left."}},
+  {"n": 15, "say": "1 column is 1 group.", "ask": "What is your answer?", "look_for": {"right": "0.2", "mistake": "Answers without counting or checking."}},
+  {"n": 16, "say": "Look out: one box is at the start.", "ask": "What is your answer?", "look_for": {"right": "0.7 and 8", "mistake": "Answers without counting or checking."}},
+  {"n": 17, "say": "More than one is right.", "ask": "What is your answer?", "look_for": {"right": "5 ÷ 10 and 5 tenths", "mistake": "Answers without counting or checking."}},
+  {"n": 18, "say": "Let's check your answers.", "ask": "Why is 0.05 not equal to 0.5?", "look_for": {"right": "1: 0.6 · 2: 0.2 · 3: 0.7 and 8 · 4: 5 ÷ 10 and 5 tenths", "mistake": "Circles 0.05 for box 4: thinks 5 tenths is 0.05."}},
+  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What number divided by 10 is 0.8?", "look_for": {"right": "1: 0.7 and 8 · 2: 6 tenths. 6 ÷ 10 = 0.6", "mistake": "Writes 0.08 for ___ ÷ 10 = 0.8: divides 0.8 by 10 again."}},
+  {"n": 20, "say": "9 ones divided by 10 is 9 tenths.", "ask": "How many places after the point are tenths?", "look_for": {"right": "9 tenths; 9 ÷ 10 = 0.9", "mistake": "Writes 0.09: puts the 9 in the hundredths."}},
+  {"n": 21, "say": "Check each number sentence.", "ask": "Is 60 smaller than 6?", "look_for": {"right": "True, False (6 ÷ 10 = 0.6), True", "mistake": "Circles True for 6 ÷ 10 = 60: moves the digit left."}},
+  {"n": 22, "say": "Work out each side, then compare.", "ask": "What are 7 ÷ 10 and 3 ÷ 10?", "look_for": {"right": "> (0.7 > 0.3) and = (0.4 = 0.4)", "mistake": "Writes < for 7 ÷ 10 and 3 ÷ 10: points the sign the wrong way."}},
+  {"n": 23, "say": "Add the rice first, then share it into 10 bags.", "ask": "How much rice is there in all?", "look_for": {"right": "4 + 3 = 7 kg; 7 ÷ 10 = 0.7 kg in each bag", "mistake": "Divides only 4 kg or 3 kg by 10."}}
  ]}

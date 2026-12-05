@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 1,000 − 600?",
    "look_for": {
-    "right": "A: 400 · B: 500 · C: 1,000",
+    "right": "5: 400 · 6: 500 · 7: 1,000",
     "mistake": "Writing 4, not 400."
    }
   },
@@ -42,22 +42,22 @@
    "say": "Let's check A, B and C.",
    "ask": "What is half of 1,000?",
    "look_for": {
-    "right": "A: 400 · B: 500 · C: 1,000",
+    "right": "5: 400 · 6: 500 · 7: 1,000",
     "mistake": "Writing 50 for half of 1,000."
    }
   },
   {
    "n": 6,
    "say": "Grams that add up to 1,000 g make 1 kg.",
-   "ask": "How many more grams does 600 g need to make 1 kg?",
+   "ask": "How many 100 g weights make 1 kg?",
    "look_for": {
-    "right": "400 g",
-    "mistake": "Writing 1,000 kg = 1 g."
+    "right": "10 weights of 100 g make 1 kg, because 10 × 100 g = 1,000 g.",
+    "mistake": "Says 100: thinks 1 kg is 100 g."
    }
   },
   {
    "n": 7,
-   "say": "1 kg is 1,000 g, so it is heavier than 100 g.",
+   "say": "1 kg is 1,000 g, so I compare 1,000 g and 100 g.",
    "ask": "Which is heavier, 1 kg or 100 g?",
    "look_for": {
     "right": "1 kg",
@@ -79,7 +79,7 @@
    "ask": "Do the weights make 1 kg?",
    "look_for": {
     "right": "1,000; Yes",
-    "mistake": "Adding to 900."
+    "mistake": "Says No: adds to 900 and misses the 100 g weight."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "1 kg is 1,000 g.",
+   "say": "Read what Tiny says about kilograms and grams.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False; 1,000",
@@ -142,12 +142,12 @@
    "ask": "What is 400 g + ___ = 1 kg?",
    "look_for": {
     "right": "600",
-    "mistake": "Writing 1,400 or 6."
+    "mistake": "Writes 1,400: adds 400 + 1,000, not counts on to 1,000."
    }
   },
   {
    "n": 17,
-   "say": "1 kg is 1,000 g.",
+   "say": "Read what Tiny says about kilograms and grams.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False; 1,000",
@@ -169,7 +169,7 @@
    "ask": "What is 400 g + ___ = 1 kg?",
    "look_for": {
     "right": "600",
-    "mistake": "Writing 1,400."
+    "mistake": "Writes 1,400: adds 400 + 1,000, not counts on to 1,000."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which pairs make 1 kg?",
    "look_for": {
     "right": "a) and c)",
-    "mistake": "Circling only one."
+    "mistake": "Circles b): 700 g + 200 g looks close, but it is only 900 g."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "How many more grams make 1 kg?",
    "look_for": {
     "right": "250 g (300 + 450 = 750; 1,000 − 750 = 250)",
-    "mistake": "Stopping at 750."
+    "mistake": "Writes 750 g: adds the dates but does not count on to 1,000."
    }
   },
   {

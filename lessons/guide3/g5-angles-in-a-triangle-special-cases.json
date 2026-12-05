@@ -16,7 +16,7 @@
    "ask": "How many grams are in 4 kg?",
    "look_for": {
     "right": "1: 96 · 2: 4,000 · 3: 6 · 4: 2,726",
-    "mistake": "Writing 400 g."
+    "mistake": "Writes 400 g: thinks 1 kg is 100 g."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 4,306 − 1,580?",
    "look_for": {
     "right": "1: 96 · 2: 4,000 · 3: 6 · 4: 2,726",
-    "mistake": "Taking the smaller digit from the bigger: 3,326."
+    "mistake": "Writes 3,286: takes the smaller digit from the bigger in each column."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 140 ÷ 2?",
    "look_for": {
     "right": "5: 180 · 6: 140 · 7: 70",
-    "mistake": "Writes 60 for C: halves the 120 in 140 and drops the 20."
+    "mistake": "7: writes 7: halves the 14 tens but drops the zero."
    }
   },
   {
@@ -43,16 +43,16 @@
    "ask": "What do the angles in a triangle add to?",
    "look_for": {
     "right": "5: 180 · 6: 140 · 7: 70",
-    "mistake": "Says 360 for A: uses the quadrilateral sum for a triangle."
+    "mistake": "Says 360 for 5: uses the sum for a quadrilateral."
    }
   },
   {
    "n": 6,
    "say": "The dashes show equal sides, and equal sides face equal angles.",
-   "ask": "What is each angle in an equilateral triangle?",
+   "ask": "What is angle a in this triangle?",
    "look_for": {
-    "right": "60°, because 180° ÷ 3 = 60°.",
-    "mistake": "Says 90°: divides 180° by 2, not by 3."
+    "right": "a = 70°: 180 − 40 = 140, and 140 ÷ 2 = 70.",
+    "mistake": "Says 140°: takes 40 from 180 but forgets to halve."
    }
   },
   {
@@ -97,16 +97,16 @@
    "ask": "What is a?",
    "look_for": {
     "right": "30",
-    "mistake": "Writing 52.5° by halving 105 when 75° is the top angle."
+    "mistake": "Writes 52.5°: thinks 75° is the top angle and halves 105."
    }
   },
   {
    "n": 12,
-   "say": "Tiny took away only one base angle.",
+   "say": "Let's check Tiny's work on this isosceles triangle.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. Both base angles are 50°. a = 180 − 100 = 80°.",
-    "mistake": "Agreeing with 130°."
+    "mistake": "Says True: forgets the other base angle is also 50°."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is a?",
    "look_for": {
     "right": "45",
-    "mistake": "Writing 90° for a."
+    "mistake": "Writes 90° for a: forgets to halve 180 − 90."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "a matches 72°, then find b.",
+   "say": "Find the angle that matches 72°, then find b.",
    "ask": "What is b?",
    "look_for": {
     "right": "72; 36",

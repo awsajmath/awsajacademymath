@@ -34,7 +34,7 @@
    "ask": "What is 369 + 2,460?",
    "look_for": {
     "right": "5: 369 · 6: 480 · 7: 2,829",
-    "mistake": "Lines up the first digits, not the ones."
+    "mistake": "Writes 6,150 for 369 + 2,460: lines up the first digits, not the ones."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 369 + 2,460?",
    "look_for": {
     "right": "5: 369 · 6: 480 · 7: 2,829",
-    "mistake": "Lines up the first digits, not the ones."
+    "mistake": "Writes 6,150 for 369 + 2,460: lines up the first digits, not the ones."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "The ones row plus the tens row makes the product.",
+   "say": "Think about the 2 rows in the column method.",
    "ask": "Is the sentence true?",
    "look_for": {
     "right": "True: the ones row plus the tens row.",
@@ -105,21 +105,39 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What is 112 × 23?",
    "look_for": {
-    "right": "1: 2,576 · 2: 2,916 · 3: b) 4,000 · 4: QR 3,000; the parents pay QR 2,000",
-    "mistake": "Forgets the 0 placeholder in the tens row."
+    "right": "336; 2,240; 2,576",
+    "mistake": "Writes 560 for problem 1: forgets the 0, so adds 336 + 224."
    }
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Round first.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 2,576 · 2: 2,916 · 3: b) 4,000 · 4: QR 3,000; the parents pay QR 2,000",
-    "mistake": "Forgets the 0 placeholder in the tens row."
+    "right": "b) 4,000 (200 × 20)",
+    "mistake": "Answers without counting or checking."
    }
   },
   {
    "n": 14,
+   "say": "2 steps: multiply, then subtract.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "QR 3,000; QR 2,000",
+    "mistake": "Stopping at 3,000."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 336; 2,240; 2,576 · 2: b) 4,000 (200 × 20) · 3: QR 3,000; QR 2,000",
+    "mistake": "Writes 560 for problem 1: forgets the 0, so adds 336 + 224."
+   }
+  },
+  {
+   "n": 16,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 231 × 13?",
    "look_for": {
@@ -128,7 +146,16 @@
    }
   },
   {
-   "n": 15,
+   "n": 17,
+   "say": "The tens row needs a 0.",
+   "ask": "What is 243 × 12?",
+   "look_for": {
+    "right": "486; 2,430; 2,916",
+    "mistake": "Writing 243 in the tens row."
+   }
+  },
+  {
+   "n": 18,
    "say": "Estimate first: 300 × 10 is 3,000.",
    "ask": "What is 321 × 13?",
    "look_for": {
@@ -137,7 +164,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
    "say": "Estimate both products first.",
    "ask": "Which sign goes between them?",
    "look_for": {
@@ -146,17 +173,17 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "Area is length × width.",
    "ask": "What is the area of the field?",
    "look_for": {
     "right": "9,344 square meters",
-    "mistake": "Adds 128 + 73."
+    "mistake": "Writes 201: adds 128 + 73 instead of multiplying."
    }
   },
   {
-   "n": 18,
-   "say": "The 2 is 2 tens, so the 0 holds the ones place.",
+   "n": 21,
+   "say": "Look at the value of the 2 in 23.",
    "ask": "Why do we write a 0?",
    "look_for": {
     "right": "690; 6,900. We multiply by 2 TENS, so the answer is tens: the 0 holds the ones place.",
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Write the 0 before the tens row.",
    "ask": "What is 214 × 21?",
    "look_for": {

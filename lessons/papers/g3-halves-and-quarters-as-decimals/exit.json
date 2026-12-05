@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Halves and quarters as decimals",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Halves_and_quarters_as_decimals-exit-1",
+   "n": 1,
+   "prompt": "Write as decimals.",
+   "kind": "text",
+   "answer_line": "1/2 = ___    1/4 = ___    3/4 = ___",
+   "read_aloud": "Say: \"Write as decimals.\"",
+   "ccss": "3.NF.A.1, 4.NF.C.6",
+   "source_lesson": {
+    "title": "Halves and quarters as decimals",
+    "url": "lessons/g3-halves-and-quarters-as-decimals/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.5. 0.25. 0.75.",
+   "answer_full": "0.5. 0.25. 0.75.",
+   "work": "<p class=\"frame\"><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> = <span class=\"box\"></span>&nbsp;&nbsp; <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span> = <span class=\"box\"></span>&nbsp;&nbsp; <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">4</span></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write the 3 facts.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G3_Halves_and_quarters_as_decimals-exit-2",
+   "n": 2,
+   "prompt": "Write 0.25 as a fraction.",
+   "kind": "text",
+   "answer_line": "0.25 = ___ ___",
+   "read_aloud": "Say: \"Write 0.25 as a fraction.\"",
+   "ccss": "3.NF.A.1, 4.NF.C.6",
+   "source_lesson": {
+    "title": "Halves and quarters as decimals",
+    "url": "lessons/g3-halves-and-quarters-as-decimals/",
+    "problem": "Exit 2"
+   },
+   "answer": "1 quarter (or 25 hundredths)",
+   "answer_full": "1 quarter (or 25 hundredths)",
+   "work": "<p class=\"frame\">0.25 = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write a decimal as a fraction.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

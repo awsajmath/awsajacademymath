@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 2 groups of 5?",
    "look_for": {
-    "right": "A: 10 · B: 30 · C: 3 parts",
+    "right": "5: 10 · 6: 30 · 7: 3 parts",
     "mistake": "Writing 7: adding."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How many equal parts are there?",
    "look_for": {
-    "right": "A: 10 · B: 30 · C: 3 parts",
+    "right": "5: 10 · 6: 30 · 7: 3 parts",
     "mistake": "Writing 2: counting the lines."
    }
   },
@@ -88,12 +88,12 @@
    "ask": "How many times as long is the plain ribbon?",
    "look_for": {
     "right": "4 (16 = 4 × 4)",
-    "mistake": "Writing 12: 16 − 4."
+    "mistake": "Says 3: guesses by eye and does not fit the spotted ribbon along."
    }
   },
   {
    "n": 11,
-   "say": "4 times as many as 3 is 4 × 3.",
+   "say": "Draw 4 bars of 3 for the pink balloons.",
    "ask": "How many pink balloons are there?",
    "look_for": {
     "right": "12 pink balloons",
@@ -102,20 +102,20 @@
   },
   {
    "n": 12,
-   "say": "3 times as many needs 3 equal bars.",
+   "say": "Count the boys' bars and compare them with the girls' bar.",
    "ask": "Which bar model shows 3 times as many boys?",
    "look_for": {
     "right": "B",
-    "mistake": "Circles A: picks the bars that show 3 more, not 3 times as many."
+    "mistake": "Circles A: does not count the bars; A shows 4 times as many."
    }
   },
   {
    "n": 13,
-   "say": "Twice as many as 6 is 2 × 6.",
+   "say": "Check Tiny's answer with the bar model.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 2 × 6 = 12. Tiny added 2.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says yes: thinks twice as many means add 2."
    }
   },
   {
@@ -147,16 +147,16 @@
   },
   {
    "n": 17,
-   "say": "Twice as many as 6 is 2 × 6.",
+   "say": "Check Tiny's answer with the bar model.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 2 × 6 = 12. Tiny added 2.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says yes: thinks twice as many means add 2."
    }
   },
   {
    "n": 18,
-   "say": "Twice as long as 5 m is 2 × 5.",
+   "say": "Draw 2 bars of 5 m for the blue rope.",
    "ask": "How long is the blue rope?",
    "look_for": {
     "right": "10 m",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "3 times as many as 4 is 3 × 4.",
+   "say": "Draw 3 bars of 4 for Lee.",
    "ask": "How many cards does Lee have?",
    "look_for": {
     "right": "12 cards",
@@ -178,12 +178,12 @@
    "ask": "How many apples does Esther have?",
    "look_for": {
     "right": "5 × 4 = 20 apples",
-    "mistake": "Drawing 5 parts but writing 9."
+    "mistake": "Writes 9: adds 5 + 4, not 5 × 4."
    }
   },
   {
    "n": 21,
-   "say": "3 times as many as 4 is 3 × 4.",
+   "say": "Use the bar model to find 3 times as many as 4.",
    "ask": "Which number is 3 times as many as 4?",
    "look_for": {
     "right": "12",
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "3 times as many is 3 × 4, not 3 more.",
+   "say": "Think about what times as many means: add or multiply.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 3 × 4 = 12. 7 is 3 more, not 3 times.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says yes: thinks 3 times as many means add 3."
    }
   }
  ]

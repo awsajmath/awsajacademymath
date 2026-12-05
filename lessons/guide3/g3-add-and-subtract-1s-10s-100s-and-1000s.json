@@ -16,8 +16,8 @@
   {"n": 14, "say": "Now do the problems on page 4.", "ask": "What is 3,425 + 3?", "look_for": {"right": "1: 3,428 · 2: 3,928, 5,905 and 972 · 3: 5,212", "mistake": "Writes 6,425 for 3,425 + 3: adds to the thousands."}},
   {"n": 15, "say": "Let's check your answers.", "ask": "Why does the thousands digit change for 972?", "look_for": {"right": "1: 3,428 · 2: 3,928, 5,905 and 972 · 3: 5,212", "mistake": "Writes 4,212 for 3,812 + 1,400: does not exchange 12 hundreds."}},
   {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 8 hundreds + 4 hundreds?", "look_for": {"right": "1: 4,225 · 2: 3,775", "mistake": "Writes 3,875 for 3,825 − 50: adds instead of subtracts."}},
-  {"n": 17, "say": "Find the place for each number first.", "ask": "Is 20 tens or thousands?", "look_for": {"right": "5,398 · 7,378 · 5,318 · 5,078", "mistake": "Writes 578 for 5,378 − 300: drops the thousands digit."}},
+  {"n": 17, "say": "Find the place for each number first.", "ask": "Which digit changes when we add 20?", "look_for": {"right": "5,398 · 7,378 · 5,318 · 5,078", "mistake": "Writes 578 for 5,378 − 300: drops the thousands digit."}},
   {"n": 18, "say": "Ali has QR 1,342 and gets QR 500 more.", "ask": "How many hundreds is 500?", "look_for": {"right": "QR 1,842", "mistake": "Writes QR 6,342: adds 5 thousands, not 5 hundreds."}},
-  {"n": 19, "say": "Find the digit that changes in each one.", "ask": "How many tens go from 5 to 2?", "look_for": {"right": "30 · 60", "mistake": "Writes 3, not 30: gives the digit, not its value."}},
+  {"n": 19, "say": "Find the digit that changes in each one.", "ask": "How many tens do we take to go from 5 tens to 2 tens?", "look_for": {"right": "30 · 60", "mistake": "Writes 3, not 30: gives the digit, not its value."}},
   {"n": 20, "say": "Add 50 to 4,958, then circle the places that change.", "ask": "What is 5 tens + 5 tens?", "look_for": {"right": "5,008: the thousands, hundreds and tens change.", "mistake": "Writes 4,9108 or 4,908: does not exchange the tens."}}
  ]}

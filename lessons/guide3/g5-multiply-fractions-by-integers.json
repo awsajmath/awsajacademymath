@@ -57,11 +57,11 @@
   },
   {
    "n": 7,
-   "say": "There are 4 bars of 2/5.",
+   "say": "Count the shaded fifths in the 2 bars.",
    "ask": "What is 8/5 as a mixed number?",
    "look_for": {
     "right": "8/5 = 1 3/5",
-    "mistake": "Leaving it as 8/5."
+    "mistake": "Writes 8/10: counts all 10 parts in both bars as the whole."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 1 1/2 × 3?",
    "look_for": {
     "right": "1 × 3 = 3; 1/2 × 3 = 3/2 = 1 1/2 ; 1 1/2 × 3 = 4 1/2",
-    "mistake": "Writing 3 1/2."
+    "mistake": "Writes 3 1/2: multiplies the 1 but not the 1/2."
    }
   },
   {
@@ -114,12 +114,30 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 18/4 as a mixed number?",
    "look_for": {
-    "right": "1: 6/7 · 2: a) 4 1/2 ( 18/4 = 4 2/4 = 4 1/2 ) · 3: True. 12/8 = 1 4/8 = 1 1/2 .",
+    "right": "6/7",
     "mistake": "Writing 4 2/4 and not simplifying."
    }
   },
   {
    "n": 14,
+   "say": "Work it out first, then find it.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "a) 4 1/2 ( 18/4 = 4 2/4 = 4 1/2 )",
+    "mistake": "Circling 18 over 24."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Explain with the steps.",
+   "ask": "True or false?",
+   "look_for": {
+    "right": "True. 12/8 = 1 4/8 = 1 1/2 .",
+    "mistake": "Saying false because 12 eighths ≠ 1 and 1 half."
+   }
+  },
+  {
+   "n": 16,
    "say": "Check your answers and fix any mistakes.",
    "ask": "Is 12/8 equal to 1 1/2?",
    "look_for": {
@@ -128,7 +146,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 17,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 3/7 × 4?",
    "look_for": {
@@ -137,7 +155,16 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
+   "say": "Multiply the 2 and the 2/5.",
+   "ask": "What is 2 2/5 × 3?",
+   "look_for": {
+    "right": "1 × 3 = 3; 1/2 × 3 = 3/2 = 1 1/2 ; 1 1/2 × 3 = 4 1/2",
+    "mistake": "Writes 6 2/5: multiplies the 2 but not the 2/5."
+   }
+  },
+  {
+   "n": 19,
    "say": "The dog eats 3 1/2 tins each week.",
    "ask": "How many tins in 4 weeks?",
    "look_for": {
@@ -146,16 +173,16 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "Use the bars.",
    "ask": "What is 6/5 as a mixed number?",
    "look_for": {
     "right": "6/5 = 1 1/5",
-    "mistake": "Writing 6 1/5."
+    "mistake": "Writes 6 1/5: uses the 6 fifths as 6 wholes."
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Multiply the numerator only.",
    "ask": "What is 4 × 2/9?",
    "look_for": {
@@ -164,16 +191,16 @@
    }
   },
   {
-   "n": 19,
-   "say": "Multiply the 2 and the 2/5.",
-   "ask": "What is 2 2/5 × 3?",
+   "n": 22,
+   "say": "Multiply both parts.",
+   "ask": "What is your answer?",
    "look_for": {
     "right": "2 × 3 = 6; 2/5 × 3 = 6/5 = 1 1/5 ; 7 1/5",
-    "mistake": "Writing 6 2/5."
+    "mistake": "Writing 6 and 6 fifths."
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "6 and 9 can both be divided by 3.",
    "ask": "What is 2/9 × 3?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Find the gray blocks, then the red blocks, then add.",
    "ask": "How tall is the tower?",
    "look_for": {

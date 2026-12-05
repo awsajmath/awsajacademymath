@@ -13,11 +13,14 @@
   {"n": 11, "say": "Check each number against 4,500.", "ask": "Is 4,499 greater than 4,500?", "look_for": {"right": "7,000 and 4,526", "mistake": "Circles 4,499: sees the 9s and thinks it is bigger."}},
   {"n": 12, "say": "Read it as a sentence: 4,720 is ___ 4,635.", "ask": "Which has more hundreds?", "look_for": {"right": "is greater than", "mistake": "Circles is less than: reads the sign the wrong way."}},
   {"n": 13, "say": "Car A costs QR 4,789 and car B costs QR 4,795.", "ask": "Which has more tens?", "look_for": {"right": "Car B: 9 tens is greater than 8 tens", "mistake": "Picks car A because 9 ones is more than 5 ones."}},
-  {"n": 14, "say": "Now do the problems on page 4.", "ask": "Does 800 have any thousands?", "look_for": {"right": "1: < · 2: < · 3: > · 4: 6, 7, 8 or 9", "mistake": "Writes < for 5,100 and 800 because 8 is more than 5."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "Why can the missing digit be 6?", "look_for": {"right": "1: < · 2: < · 3: > · 4: 6, 7, 8 or 9", "mistake": "Writes only 7, 8, 9 for box 4: does not try 6."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Which has more tens, 7,050 or 7,005?", "look_for": {"right": "1: <: 6 tens < 7 tens · 2: 7,050", "mistake": "Says 7,050 and 7,005 are equal: same digits."}},
-  {"n": 17, "say": "Find the first place that is different.", "ask": "Which has more tens?", "look_for": {"right": "6,235", "mistake": "Circles 6,201 because 1 looks like the end."}},
-  {"n": 18, "say": "Check if 4,512 > 4,521 is true.", "ask": "Which has more tens?", "look_for": {"right": "False: 4,512 < 4,521", "mistake": "Circles True because 2 ones is more than 1 one."}},
-  {"n": 19, "say": "Compare 2,500 m and 2,060 m, hundreds after thousands.", "ask": "Which has more hundreds?", "look_for": {"right": "> (5 hundreds > 0 hundreds)", "mistake": "Writes < because 6 is more than 5."}},
-  {"n": 20, "say": "Use each card once to make the greatest number.", "ask": "Which digit goes in the thousands?", "look_for": {"right": "7,541", "mistake": "Writes 1,457: makes the smallest number."}}
+  {"n": 14, "say": "Now do the problems on page 4.", "ask": "Does 800 have any thousands?", "look_for": {"right": "<", "mistake": "Writes < for 5,100 and 800 because 8 is more than 5."}},
+  {"n": 15, "say": "Start with the thousands.", "ask": "What is your answer?", "look_for": {"right": "<", "mistake": "Writing &gt; because 4 hundreds &gt; 0 hundreds."}},
+  {"n": 16, "say": "Look out: 800 has fewer digits.", "ask": "What is your answer?", "look_for": {"right": "> (800 has 0 thousands)", "mistake": "Writing &lt; because 8 &gt; 5."}},
+  {"n": 17, "say": "Try the digits one by one.", "ask": "What is your answer?", "look_for": {"right": "6, 7, 8 or 9 (4,638, 4,738, 4,838, 4,938)", "mistake": "Writing only 7, 8, 9."}},
+  {"n": 18, "say": "Let's check your answers.", "ask": "Why can the missing digit be 6?", "look_for": {"right": "1: < · 2: < · 3: > (800 has 0 thousands) · 4: 6, 7, 8 or 9 (4,638, 4,738, 4,838, 4,938)", "mistake": "Writes only 7, 8, 9 for box 4: does not try 6."}},
+  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "Which has more tens, 7,050 or 7,005?", "look_for": {"right": "1: <: 6 tens < 7 tens · 2: 7,050: the thousands and hundreds are the same; 5 tens is greater than 0 tens", "mistake": "Says 7,050 and 7,005 are equal: same digits."}},
+  {"n": 20, "say": "Find the first place that is different.", "ask": "Which has more tens?", "look_for": {"right": "6,235", "mistake": "Says they are equal: sees 6 thousands and 2 hundreds in both and stops."}},
+  {"n": 21, "say": "Check if 4,512 > 4,521 is true.", "ask": "Which has more tens?", "look_for": {"right": "False: 4,512 < 4,521", "mistake": "Circles True because 2 ones is more than 1 one."}},
+  {"n": 22, "say": "Compare 2,500 m and 2,060 m, hundreds after thousands.", "ask": "Which has more hundreds?", "look_for": {"right": "> (5 hundreds > 0 hundreds)", "mistake": "Writes < because 6 is more than 5."}},
+  {"n": 23, "say": "Use each card once to make the greatest number.", "ask": "Which digit goes in the thousands?", "look_for": {"right": "7,541", "mistake": "Writes 1,457: makes the smallest number."}}
  ]}

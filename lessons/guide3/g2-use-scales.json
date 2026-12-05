@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is 100 ÷ 10?",
    "look_for": {
-    "right": "A: 10 · B: 80 · C: 70",
-    "mistake": "Writes 70 for B: counts in 10s, not 20s."
+    "right": "5: 10 · 6: 80 · 7: 70",
+    "mistake": "Writes 70 for problem 6: counts in 10s, not 20s."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What comes after 60 when we count in 20s?",
    "look_for": {
-    "right": "A: 10 · B: 80 · C: 70",
-    "mistake": "Writes 61 for C: counts in 1s."
+    "right": "5: 10 · 6: 80 · 7: 70",
+    "mistake": "Writes 61 for problem 7: counts in 1s."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is each interval worth?",
    "look_for": {
     "right": "10",
-    "mistake": "Counts 11 marks and gets stuck."
+    "mistake": "Does 100 ÷ 11: counts the 11 marks, not the 10 gaps."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What number does the arrow point to?",
    "look_for": {
     "right": "60",
-    "mistake": "Writes 3 or 30: counts the marks."
+    "mistake": "Writes 30: counts each gap as 10, not 20."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Each interval is worth 10.",
+   "say": "Find what each interval is worth first.",
    "ask": "What numbers do the arrows point to?",
    "look_for": {
     "right": "30 and 80",

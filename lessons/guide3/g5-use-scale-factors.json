@@ -16,7 +16,7 @@
    "ask": "How do you write 2 fifths as a decimal?",
    "look_for": {
     "right": "1: 42 · 2: 0.4 · 3: 24 square cm · 4: 1,944",
-    "mistake": "Writing 0.2 for box 2."
+    "mistake": "Writes 0.2 for 2: copies the 2 as 2 tenths."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Tiny adds instead of multiplying.",
+   "say": "Think about what scale factor 3 means.",
    "ask": "What is 4 × 3?",
    "look_for": {
     "right": "No. Multiply every side by 3. A 4 cm side becomes 12 cm, not 7 cm.",
-    "mistake": "Saying Yes: 4 + 3 = 7."
+    "mistake": "Says yes: thinks enlarge means add the same amount to each side."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Times as long is the scale factor.",
+   "say": "Think about what a scale factor tells us.",
    "ask": "If each side is 3 times as long, what is the scale factor?",
    "look_for": {
     "right": "3. 2.",
@@ -169,7 +169,7 @@
    "ask": "Is 4 by 3 both sides × 2?",
    "look_for": {
     "right": "a), b) and d)",
-    "mistake": "Circling c): 4 by 3 is not × 2 on both sides."
+    "mistake": "Circles c): checks only that both sides got bigger."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is the perimeter of B?",
    "look_for": {
     "right": "A: 12 cm. B is 12 cm by 6 cm: 36 cm. The perimeter is 3 times as long too.",
-    "mistake": "Thinking the perimeter of B is 9 times A."
+    "mistake": "Says 108 cm for B: multiplies by 3 twice, as for area."
    }
   }
  ]

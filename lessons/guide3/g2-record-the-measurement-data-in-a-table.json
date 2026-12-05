@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many toys does Noor have?",
    "look_for": {
-    "right": "A: 6 · B: 3 inches · C: about 4 inches",
+    "right": "5: 6 · 6: 3 inches · 7: about 4 inches",
     "mistake": "Writing 4: reading Ali's row."
    }
   },
@@ -42,17 +42,17 @@
    "say": "Let's check A, B and C.",
    "ask": "How long is the marker to the nearest inch?",
    "look_for": {
-    "right": "A: 6 · B: 3 inches · C: about 4 inches",
+    "right": "5: 6 · 6: 3 inches · 7: about 4 inches",
     "mistake": "Writing 3: the mark before."
    }
   },
   {
    "n": 6,
    "say": "Measure each object, find its row, then write the length.",
-   "ask": "Which column holds the lengths?",
+   "ask": "How long is the crayon in the table?",
    "look_for": {
-    "right": "The length column.",
-    "mistake": "Writing the number in the wrong row."
+    "right": "3 inches",
+    "mistake": "Says 6: reads the pencil's row, not the crayon's row."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "Which object is the longest?",
    "look_for": {
     "right": "pencil (6 inches)",
-    "mistake": "Circling the first row."
+    "mistake": "Circles eraser: picks the smallest number, not the biggest."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "How many are 6 inches?",
    "look_for": {
     "right": "4: 1 · 5: 1 · 6: 3",
-    "mistake": "Missing a 6."
+    "mistake": "Writes 2 for 6: misses one of the three 6s."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How long is the straw?",
    "look_for": {
     "right": "1: A straw 4 · B crayon 3 · 2: ribbon (10 cm) · 3: A 4 · B 7 · C 9 · 4: 24 inches (3 children)",
-    "mistake": "Writing 3 for A."
+    "mistake": "Writes 3 for A: copies the crayon's length into the straw's row."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How long is the crayon?",
    "look_for": {
     "right": "A pencil 5 · B crayon 4",
-    "mistake": "Writing 3 for B."
+    "mistake": "Writes 3 for B: reads the mark before, not the nearest inch."
    }
   },
   {
@@ -160,25 +160,25 @@
    "ask": "How many are 3 inches?",
    "look_for": {
     "right": "3: 3 · 4: 1 · 5: 1",
-    "mistake": "Writing 2 for the 3s."
+    "mistake": "Writes 2 for 3 inches: misses one of the three 3s."
    }
   },
   {
    "n": 19,
-   "say": "Take away to find how much longer: 8 − 6.",
+   "say": "Find both lengths in the table, then take away.",
    "ask": "How much longer is Mariam's ribbon?",
    "look_for": {
     "right": "2 inches (8 − 6)",
-    "mistake": "Writing 14: adding."
+    "mistake": "Writes 14: adds 8 and 6 instead of taking away."
    }
   },
   {
    "n": 20,
-   "say": "Take away to find how much shorter: 7 − 4.",
+   "say": "Find both lengths in the table, then take away.",
    "ask": "How much shorter is the crayon?",
    "look_for": {
     "right": "3 inches (7 − 4)",
-    "mistake": "Writing 11: adding."
+    "mistake": "Writes 11: adds 7 and 4 instead of taking away."
    }
   },
   {

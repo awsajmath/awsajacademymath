@@ -16,7 +16,7 @@
    "ask": "What is 60 + 30?",
    "look_for": {
     "right": "1: 90 · 2: 25 minutes past 4 · 3: 10 · 4: 30",
-    "mistake": "Writes 40 for half of 20: doubles."
+    "mistake": "Writes 40 for box 3: doubles 20, not halves it."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many seconds are in 2 minutes?",
    "look_for": {
-    "right": "A: 60 · B: 120 · C: 1 hour",
-    "mistake": "Writes 100 for A: thinks time goes in 100s."
+    "right": "5: 60 · 6: 120 · 7: 1 hour",
+    "mistake": "Writes 100 for problem 5: thinks time goes in 100s."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "Which is longer: 1 minute or 1 hour?",
    "look_for": {
-    "right": "A: 60 · B: 120 · C: 1 hour",
-    "mistake": "Writes 62 for B: adds 2 to 60."
+    "right": "5: 60 · 6: 120 · 7: 1 hour",
+    "mistake": "Writes 62 for problem 6: adds 2 to 60."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which unit fits a night's sleep?",
    "look_for": {
     "right": "Hours.",
-    "mistake": "Compares the numbers without changing the units."
+    "mistake": "Says minutes: does not see a night's sleep is a long time."
    }
   },
   {
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "1 hour is 60 minutes, and 60 is more than 24.",
+   "say": "Change 1 hour into minutes first.",
    "ask": "Is 1 hour more or less than 24 minutes?",
    "look_for": {
     "right": "> (1 hour is 60 minutes)",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "1 hour is 60 minutes, and 100 is more than 60.",
+   "say": "Change 1 hour into minutes first.",
    "ask": "Is 100 minutes more or less than 1 hour?",
    "look_for": {
     "right": "> (100 minutes is more than 1 hour)",
@@ -115,7 +115,7 @@
    "ask": "Which time is the shortest?",
    "look_for": {
     "right": "C, B, A",
-    "mistake": "Writes B, A, C: orders 2, 100, 1."
+    "mistake": "Writes C, A, B: orders the numbers 1, 2, 100 and ignores the units."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Who wins the race?",
    "look_for": {
     "right": "1: minutes · 2: = · 3: Jo wins. 22 seconds faster.",
-    "mistake": "Picks Omar: thinks 92 seconds is better."
+    "mistake": "Picks Omar for 3: thinks the bigger number wins the race."
    }
   },
   {
@@ -151,12 +151,12 @@
    "ask": "Which time is the shortest?",
    "look_for": {
     "right": "C, B, A",
-    "mistake": "Writes B, A, C: orders 2, 100, 1."
+    "mistake": "Writes C, A, B: orders the numbers 1, 2, 100 and ignores the units."
    }
   },
   {
    "n": 18,
-   "say": "1 day is 24 hours, and 24 is more than 20.",
+   "say": "Change 1 day into hours first.",
    "ask": "Is 1 day more or less than 20 hours?",
    "look_for": {
     "right": "> (1 day is 24 hours)",
@@ -183,16 +183,16 @@
   },
   {
    "n": 21,
-   "say": "1 hour is 60 minutes, and 60 seconds is 1 minute.",
+   "say": "Change each time to the same unit first.",
    "ask": "Which time is the shortest?",
    "look_for": {
     "right": "C, A, B",
-    "mistake": "Writes A, C, B: thinks 60 seconds is long."
+    "mistake": "Writes A, C, B: orders the numbers 1, 60, 100 and ignores the units."
    }
   },
   {
    "n": 22,
-   "say": "1 day is 24 hours, so 3 days is 72 hours.",
+   "say": "Change 3 days into hours first.",
    "ask": "Is 3 days longer than 70 hours?",
    "look_for": {
     "right": "True. 3 days = 72 hours. 72 > 70.",

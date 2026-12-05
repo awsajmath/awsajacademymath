@@ -7,7 +7,7 @@
    "ask": "What is 4 hundreds plus 2 hundreds?",
    "look_for": {
     "right": "6 hundreds",
-    "mistake": "Changing the tens or ones digit."
+    "mistake": "Says 6 tens: names the wrong place for the 6."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many hundreds does 461 have?",
    "look_for": {
-    "right": "A: 3 · B: 4 · C: 520",
-    "mistake": "Writing 6 or 1 hundreds for 461."
+    "right": "5: 3 · 6: 4 · 7: 520",
+    "mistake": "Writes 6: reads the tens digit, not the hundreds digit."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What number is 5 hundreds and 2 tens?",
    "look_for": {
-    "right": "A: 3 · B: 4 · C: 520",
-    "mistake": "Writes 52 for C: forgets the 0 in the ones place."
+    "right": "5: 3 · 6: 4 · 7: 520",
+    "mistake": "Writes 52 for problem 7: forgets the 0 in the ones place."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 4 hundreds plus 2 hundreds?",
    "look_for": {
     "right": "6 hundreds",
-    "mistake": "Changing the tens digit instead."
+    "mistake": "Says 6 tens: names the wrong place for the 6."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 412 − 300?",
    "look_for": {
     "right": "112",
-    "mistake": "Writing 1, using only the hundreds."
+    "mistake": "Writes 712: adds 300 to 412, not takes it away."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 547 − 400?",
    "look_for": {
     "right": "False · 147",
-    "mistake": "Circling True for 507."
+    "mistake": "Circles True: takes away 4 tens, not 4 hundreds."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 351 + 300?",
    "look_for": {
     "right": "1: 651 stickers · 2: 300 · 3: 431 · 231 + 200 = 431 · Tommy added 200",
-    "mistake": "Writing 354 or 381 for 351 + 300."
+    "mistake": "Writes 381 for 1: adds 3 tens, not 3 hundreds."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 845 − 800?",
    "look_for": {
     "right": "762 · 45",
-    "mistake": "Writing 045 for 845 − 800."
+    "mistake": "Writes 045: keeps the 0 hundreds in front."
    }
   },
   {
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "I know 9 − 5 = 4, so 9 hundreds − 5 hundreds = 4 hundreds.",
+   "say": "Use 9 − 5 = 4 to help you with the hundreds.",
    "ask": "What is 963 − 500?",
    "look_for": {
     "right": "463 · hundreds",

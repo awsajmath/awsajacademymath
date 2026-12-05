@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 6 + 6?",
    "look_for": {
-    "right": "A: 10 · B: 12 · C: 12",
+    "right": "5: 10 · 6: 12 · 7: 12",
     "mistake": "Writes 7 for 5 × 2: adds."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 3 × 4?",
    "look_for": {
-    "right": "A: 10 · B: 12 · C: 12",
+    "right": "5: 10 · 6: 12 · 7: 12",
     "mistake": "Writes 7 for 3 × 4: adds."
    }
   },
@@ -52,7 +52,7 @@
    "ask": "If 5 × 4 = 20, what is 5 × 8?",
    "look_for": {
     "right": "40, because double 20 is 40.",
-    "mistake": "Doubles both numbers: writes 10 × 8."
+    "mistake": "Writes 28: adds 8 to 20, not doubles."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 8 × 3?",
    "look_for": {
     "right": "6; 12; 24",
-    "mistake": "Writes 4 × 3 = 7: adds 1."
+    "mistake": "Writes 18 for 8 × 3: adds 6 to 12, not doubles."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 7 × 8?",
    "look_for": {
     "right": "28; 56",
-    "mistake": "Doubles the 7, not the 14."
+    "mistake": "Writes 28 for 7 × 8: doubles only once, not twice."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Is 7 × 4 = 24 true?",
    "look_for": {
     "right": "True, False (28), True",
-    "mistake": "Circles True for 7 × 4 = 24."
+    "mistake": "Circles True for 7 × 4 = 24: mixes it up with 6 × 4."
    }
   },
   {

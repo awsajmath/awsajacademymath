@@ -10,6 +10,27 @@ from defs._yb35 import (dice, vis, big, fr, frs, choices, TF, w4, domino, dbl_fr
 from defs._k_w09 import tfn
 from defs._k_w11 import tower
 from defs.k_number_bonds_to_10 import pw
+import svg as _svgm
+from defs._k_picfix import hand_pair, hands_row, dashbox
+
+
+def hands(a, b, s=1.0):
+    """picture fixes (4 Dec): a child's 2 hands from the approved hand set (finger order 1 index, 2 adds middle,
+    3 adds ring, 4 adds little, 5 open hand); a fingers up on one hand, b on the other."""
+    return hand_pair(a, b, s=146 * s)
+
+
+def again_hands(n, s=1.0):
+    """the same again, left for the child: one hand showing n and an empty dashed box where the other hand goes."""
+    h = 146 * s
+    return _svgm.side_by_side(hands_row([n], s=h, tones=["brown"], sides=["L"]), dashbox(h * 0.75, h, "?"), gap=10)
+
+
+def again_box(p):
+    """the same again, left for the child: picture p and an empty dashed box the same size to draw it again."""
+    import re
+    w = float(re.search(r'width="([\d.]+)"', p).group(1)); h = float(re.search(r'height="([\d.]+)"', p).group(1))
+    return _svgm.side_by_side(p, dashbox(w, h, "?"), gap=14)
 
 DS = lambda n="{B}", r="{B}": fr(f"Double {n} is {r}.")
 AS = lambda n="{B}", r="{B}": fr(f"{n} + {n} = {r}")
@@ -61,7 +82,7 @@ L = dict(
              work=TF + DS(3), a="False. Double 3 is 6."),
     ],
     youdo=[
-        dict(stars=1, prompt="Make the same again. Complete.", svg=arrow_pair(hands(2, 0, s=0.7), hands(2, 2, s=0.7)),
+        dict(stars=1, wide=True, prompt="Draw the same again in the box. Complete.", svg=arrow_pair(hands(2, 0, s=0.9), again_hands(2, s=0.9)),
              work=DS(2), a="Double 2 is 4."),
         dict(stars=1, prompt="Make the same again. Complete.", svg=arrow_pair(dice(4, s=26), dice(4, 4, s=26)),
              work=DS(4), a="Double 4 is 8."),
@@ -79,7 +100,7 @@ L = dict(
              work=fr("Double {B} is 10."), a="5. Double 5 is 10."),
     ],
     exit=[
-        dict(wide=True, prompt="Make the same again. Complete.", svg=arrow_pair(ringed([2], "star", s=44), ringed([2, 2], "star", s=44)),
+        dict(wide=True, prompt="Draw the same again in the box. Complete.", svg=arrow_pair(ringed([2], "star", s=44), again_box(ringed([2], "star", s=44))),
              work=DS(2), a="Double 2 is 4."),
         dict(wide=True, prompt="Draw the same on the empty ten frame. Complete.", svg=TF2(5, cell=48),
              work=AS(5) + DS(5), a="5 + 5 = 10. Double 5 is 10."),

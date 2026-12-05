@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is 800 − 300?",
    "look_for": {
-    "right": "A: 60 · B: 500 · C: 70",
-    "mistake": "Writes 5 for B: does 8 − 3 and forgets the hundreds."
+    "right": "5: 60 · 6: 500 · 7: 70",
+    "mistake": "Writes 5 for problem 6: does 8 − 3 and forgets the hundreds."
    }
   },
   {
@@ -42,17 +42,17 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 20 more than 50?",
    "look_for": {
-    "right": "A: 60 · B: 500 · C: 70",
-    "mistake": "Writes 52 for C: adds 2 ones, not 2 tens."
+    "right": "5: 60 · 6: 500 · 7: 70",
+    "mistake": "Writes 52 for problem 7: adds 2 ones, not 2 tens."
    }
   },
   {
    "n": 6,
    "say": "1s change the ones, 10s the tens, 100s the hundreds.",
-   "ask": "When we add 200, which digit changes?",
+   "ask": "When we add 20 to 444, which digit changes?",
    "look_for": {
-    "right": "The hundreds digit.",
-    "mistake": "Putting 20 in the ones."
+    "right": "The tens digit: 444 + 20 = 464.",
+    "mistake": "Says the ones: puts the 2 tens in the ones and writes 446."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 444 + 20?",
    "look_for": {
     "right": "446 · 464 · 644",
-    "mistake": "Writing 446 for every line."
+    "mistake": "Writes 446 for 444 + 20: adds 2 ones, not 2 tens."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 666 − 20?",
    "look_for": {
     "right": "664 · 646 · 466",
-    "mistake": "Changing 2 digits."
+    "mistake": "Writes 664 for 666 − 20: takes away 2 ones, not 2 tens."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What number went in?",
    "look_for": {
     "right": "845 (895 − 50)",
-    "mistake": "Writing 945: adding."
+    "mistake": "Writes 945: adds 50 instead of working back."
    }
   },
   {
@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Start at the first star and go as far as you can.",
-   "ask": "What is 822 in problem 1?",
+   "ask": "What is 222 + 600?",
    "look_for": {
     "right": "1: 228 · 282 · 822 · 2: 738 · 2 · 409 · 3: 782 · 762 · 769",
-    "mistake": "Writing 228 three times."
+    "mistake": "1: writes 228 for 222 + 60: adds 6 ones, not 6 tens."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Where do you end after the 3 steps?",
    "look_for": {
     "right": "1: 228 · 282 · 822 · 2: 738 · 2 · 409 · 3: 782 · 762 · 769",
-    "mistake": "Using 482 for every step."
+    "mistake": "3: starts from 482 at each step, not from the last answer."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 777 − 40?",
    "look_for": {
     "right": "773 · 737 · 377",
-    "mistake": "Changing the ones each time."
+    "mistake": "Writes 773 for 777 − 40: takes away 4 ones, not 4 tens."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which sums change only the tens digit?",
    "look_for": {
     "right": "a) 382 and d) 664",
-    "mistake": "Circling only 1."
+    "mistake": "Circles only a): misses d), where 614 + 50 changes only the tens."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What comes out of the machine?",
    "look_for": {
     "right": "676 · 696 · 698",
-    "mistake": "Adding everything to the ones."
+    "mistake": "Writes 478 for the first step: adds 2 ones, not 2 hundreds."
    }
   }
  ]

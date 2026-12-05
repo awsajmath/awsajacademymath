@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What comes next: 100, 150, 200?",
    "look_for": {
-    "right": "A: 60 · B: 250, 300 · C: 10",
-    "mistake": "Writes 210 for B: counts on in 10s, not 50s."
+    "right": "5: 60 · 6: 250, 300 · 7: 10",
+    "mistake": "Writes 210 for problem 6: counts on in 10s, not 50s."
    }
   },
   {
@@ -42,17 +42,17 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 50 ÷ 5?",
    "look_for": {
-    "right": "A: 60 · B: 250, 300 · C: 10",
-    "mistake": "Writes 5 for C: thinks 50 ÷ 5 gives 5 again."
+    "right": "5: 60 · 6: 250, 300 · 7: 10",
+    "mistake": "Writes 5 for problem 7: thinks 50 ÷ 5 gives 5 again."
    }
   },
   {
    "n": 6,
    "say": "Find what 1 interval is worth, then count on to the arrow.",
-   "ask": "If 5 intervals make 50 g, what is 1 worth?",
+   "ask": "What is the mass of the melon on the scale?",
    "look_for": {
-    "right": "10 g",
-    "mistake": "Counting the lines, not the gaps."
+    "right": "300 g: the scale counts up in 100s.",
+    "mistake": "Writes 400 g: reads the next number, not the one at the arrow."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is the mass of the box?",
    "look_for": {
     "right": "10 g; 30 g",
-    "mistake": "Writes 60 g: counts the 6 lines, not the 3 gaps of 10 g."
+    "mistake": "Writes 3 g: counts 3 gaps but forgets each gap is 10 g."
    }
   },
   {
@@ -102,20 +102,20 @@
   },
   {
    "n": 12,
-   "say": "650 g is halfway between 600 g and 700 g.",
+   "say": "Find 600 g and 700 g on the scale first.",
    "ask": "Where do you draw the arrow?",
    "look_for": {
     "right": "An arrow halfway between 600 g and 700 g",
-    "mistake": "Drawing it on 600."
+    "mistake": "Draws the arrow on 600 g: forgets the 50 g."
    }
   },
   {
    "n": 13,
-   "say": "Add the masses on the other side: 100 + 50 + 50 + 50.",
+   "say": "Add the masses on the other side of the scales.",
    "ask": "What is the mass of the apple?",
    "look_for": {
     "right": "250 g (100 + 50 + 50 + 50)",
-    "mistake": "Writing 100: using one mass only."
+    "mistake": "Writes 200 g: counts all 4 masses as 50 g."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is the mass of 1 box?",
    "look_for": {
     "right": "1: 200 g · 2: 450 g · 3: 10 g; 60 g · 4: b) 200 g · 5: 68 g · 6: 150 g; 150 ÷ 3 = 50 g",
-    "mistake": "Writing 150 g for 1 box."
+    "mistake": "6: writes 150 g for 1 box: forgets to share by 3."
    }
   },
   {

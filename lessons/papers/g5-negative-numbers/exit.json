@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Negative numbers",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Negative_numbers-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "2 − 6 = ___\n−5 + 8 = ___",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "6.NS.C.6",
+   "source_lesson": {
+    "title": "Negative numbers",
+    "url": "lessons/g5-negative-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "−4. 3.",
+   "answer_full": "−4. 3.",
+   "work": "<p class=\"frame\">2 − 6 = <span class=\"box\"></span></p><p class=\"frame\">−5 + 8 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we count across 0.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G5_Negative_numbers-exit-2",
+   "n": 2,
+   "prompt": "It is 7 °C in the day. It is −3 °C at night. Find the difference. Explain.",
+   "kind": "number",
+   "answer_line": "___ degrees",
+   "read_aloud": "Say: \"It is 7 °C in the day. It is −3 °C at night. Find the difference. Explain.\"",
+   "ccss": "6.NS.C.6",
+   "source_lesson": {
+    "title": "Negative numbers",
+    "url": "lessons/g5-negative-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "10 degrees. 7 to 0 is 7, 0 to −3 is 3.",
+   "answer_full": "10 degrees. 7 to 0 is 7, 0 to −3 is 3.",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> degrees</p><div class=\"wline\"></div>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find a difference.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What part goes with 6 to make 10?",
    "look_for": {
-    "right": "A: 4 · B: add · C: 20",
+    "right": "5: 4 · 6: add · 7: 20",
     "mistake": "Writing 16: adding."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 35 + what = 55?",
    "look_for": {
-    "right": "A: 4 · B: add · C: 20",
-    "mistake": "Writes 2 for C: counts 2 tens but writes 2."
+    "right": "5: 4 · 6: add · 7: 20",
+    "mistake": "Writes 2 for problem 7: counts 2 tens but writes 2."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How many apples are there altogether?",
    "look_for": {
     "right": "24 + 15 = ? · ? = 39 apples",
-    "mistake": "Writing 24 − 15."
+    "mistake": "Writes 24 − 15: does not see that both parts are known."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How many balloons are left?",
    "look_for": {
     "right": "48 − 23 = ? · ? = 25 balloons",
-    "mistake": "Adding 48 + 23 = 71."
+    "mistake": "Writes 71: adds 48 + 23 because both numbers are in the story."
    }
   },
   {
@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Both parts are known, so add.",
+   "say": "Draw the bar, then mark the unknown part.",
    "ask": "How many children are on the bus now?",
    "look_for": {
     "right": "27 + 18 = ? · ? = 45",
-    "mistake": "Subtracting."
+    "mistake": "Writes 9: takes 18 from 27 instead of adding."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How many cards did Jo get?",
    "look_for": {
     "right": "30 + ? = 47 · ? = 17",
-    "mistake": "Adding 30 + 47."
+    "mistake": "Writes 77: adds 30 + 47, but 47 is the whole."
    }
   },
   {
@@ -106,16 +106,16 @@
    "ask": "How many more dirhams does Lee need?",
    "look_for": {
     "right": "65 − 40 = ? · ? = 25 dirhams",
-    "mistake": "Adding 65 + 40."
+    "mistake": "Writes 105: adds 65 + 40 because of the word more."
    }
   },
   {
    "n": 13,
-   "say": "12 and 25 are the parts, so add for the whole.",
+   "say": "Draw the bar, then mark the unknown part.",
    "ask": "How many birds were there at first?",
    "look_for": {
     "right": "? − 12 = 25 · ? = 37 birds",
-    "mistake": "Subtracting 25 − 12 = 13."
+    "mistake": "Writes 13: takes 12 from 25 because of fly away."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How many animals are there altogether?",
    "look_for": {
     "right": "1: 34 + 25 = ? · ? = 59 · 2: 38 + ? = 60 and 60 − 38 = ? · ? = 22 · 3: Bar: ? on top, 26 and 48 below. ? = 74 dirhams",
-    "mistake": "Subtracting."
+    "mistake": "Writes 9: takes 25 from 34 instead of adding."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many dirhams did Pia have at first?",
    "look_for": {
     "right": "1: 34 + 25 = ? · ? = 59 · 2: 38 + ? = 60 and 60 − 38 = ? · ? = 22 · 3: Bar: ? on top, 26 and 48 below. ? = 74 dirhams",
-    "mistake": "Subtracting 48 − 26 = 22."
+    "mistake": "Writes 22: takes 26 from 48 because of the word spent."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many fish are left?",
    "look_for": {
     "right": "Bar: 63 on top, 28 and ? below. 63 − 28 = ? · ? = 35",
-    "mistake": "Adding 63 + 28."
+    "mistake": "Writes 91: adds 63 + 28, but 63 is the whole."
    }
   },
   {
@@ -151,12 +151,12 @@
    "ask": "How many more dirhams does Lee need?",
    "look_for": {
     "right": "65 − 40 = ? · ? = 25 dirhams",
-    "mistake": "Adding 65 + 40."
+    "mistake": "Writes 105: adds 65 + 40 because of the word more."
    }
   },
   {
    "n": 18,
-   "say": "56 is the whole and 31 is a part, so subtract.",
+   "say": "Draw the bar, then check if 56 − 31 matches the story.",
    "ask": "Does 56 − 31 match the story?",
    "look_for": {
     "right": "True: 56 is the whole, 31 is a part, so subtract. 56 − 31 = ? · ? = 25",
@@ -169,7 +169,7 @@
    "ask": "How many children are there?",
    "look_for": {
     "right": "Bar: ? on top, 23 and 14 below. 23 + 14 = ? · ? = 37",
-    "mistake": "Putting 23 on top."
+    "mistake": "Puts 23 on top: thinks the bigger number is the whole."
    }
   },
   {
@@ -178,25 +178,25 @@
    "ask": "How many marbles are left?",
    "look_for": {
     "right": "72 − 35 = ? · ? = 37",
-    "mistake": "Circling 35 − 72."
+    "mistake": "Circles 35 − 72: puts the smaller number first."
    }
   },
   {
    "n": 21,
-   "say": "Find the gap: 45 − 28.",
+   "say": "Draw a bar for each ribbon, then find the gap.",
    "ask": "How much longer is the red ribbon?",
    "look_for": {
     "right": "45 − 28 = ? · ? = 17 cm",
-    "mistake": "Adding 45 + 28."
+    "mistake": "Writes 73: adds because the story says longer."
    }
   },
   {
    "n": 22,
-   "say": "Tom's bar is Kay's bar and 19 more.",
+   "say": "Draw a bar for Kay and a bar for Tom.",
    "ask": "How many books does Tom have?",
    "look_for": {
     "right": "44 + 19 = ? · ? = 63 books",
-    "mistake": "Subtracting 44 − 19."
+    "mistake": "Writes 25: takes 19 from 44 instead of adding 19 more."
    }
   },
   {
@@ -205,16 +205,16 @@
    "ask": "How many apples were there at first?",
    "look_for": {
     "right": "? + 25 = 61 · ? = 36",
-    "mistake": "Adding 61 + 25."
+    "mistake": "Writes 86: adds 61 + 25, but 61 is the whole."
    }
   },
   {
    "n": 24,
-   "say": "12 and 25 are the parts, so add for the whole.",
+   "say": "Draw the bar, then mark the unknown part.",
    "ask": "How many birds were there at first?",
    "look_for": {
     "right": "? − 12 = 25 · ? = 37 birds",
-    "mistake": "Subtracting 25 − 12 = 13."
+    "mistake": "Writes 13: takes 12 from 25 because of fly away."
    }
   }
  ]

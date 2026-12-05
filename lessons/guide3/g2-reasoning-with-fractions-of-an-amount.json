@@ -25,7 +25,7 @@
    "ask": "What time does the clock show?",
    "look_for": {
     "right": "1: 30 · 2: 5 sides · 3: 33 · 4: 4:15",
-    "mistake": "Reading the hands the wrong way."
+    "mistake": "Says 3:20: swaps the hour hand and the minute hand."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 3/5 of 15?",
    "look_for": {
-    "right": "A: 9 · B: 2/5 · C: 50",
+    "right": "5: 9 · 6: 2/5 · 7: 50",
     "mistake": "Circling 3: one part."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 100 ÷ 2?",
    "look_for": {
-    "right": "A: 9 · B: 2/5 · C: 50",
+    "right": "5: 9 · 6: 2/5 · 7: 50",
     "mistake": "Circling 98: subtracting."
    }
   },
@@ -79,7 +79,7 @@
    "ask": "How much did Sam have?",
    "look_for": {
     "right": "40 dirhams is 2 parts. 40 ÷ 2 = 20 in one part. 3 × 20 = 60 dirhams.",
-    "mistake": "Answering 40 or 120."
+    "mistake": "Answers 120: thinks 40 dirhams is 1 part, not 2."
    }
   },
   {
@@ -88,12 +88,12 @@
    "ask": "How many children do not have a brother or sister?",
    "look_for": {
     "right": "32 ÷ 8 = 4. 1 part does not: 4 children.",
-    "mistake": "Answering 28."
+    "mistake": "Answers 28: finds the children who do have a brother or sister."
    }
   },
   {
    "n": 11,
-   "say": "4/5 of 20 is 16, and 20 − 4 is 16.",
+   "say": "Find 4/5 of 20, then find 20 − 1/5 of 20.",
    "ask": "Is it true?",
    "look_for": {
     "right": "True. 4/5 of 20 = 16. 20 − 4 = 16.",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "2 + 6 + 3 is 11 votes in all.",
+   "say": "Add all the votes to find the whole.",
    "ask": "What fraction chose juice?",
    "look_for": {
     "right": "3/11 (2 + 6 + 3 = 11 in all)",
@@ -151,34 +151,34 @@
    "ask": "How far is left?",
    "look_for": {
     "right": "5 km (20 ÷ 4 = 5, 1 part left)",
-    "mistake": "Answering 15 km."
+    "mistake": "Answers 15 km: finds the part walked, not the part left."
    }
   },
   {
    "n": 18,
-   "say": "1/3 of 9 is 3, and 2/3 of 9 is 6.",
+   "say": "Find each fraction of the number, then add.",
    "ask": "Is 1/3 of 9 + 2/3 of 9 = 6 true?",
    "look_for": {
     "right": "True (6 + 2 = 8). False (3 + 6 = 9).",
-    "mistake": "Circling True for both."
+    "mistake": "Circles True for both: does not see 3 + 6 makes 9."
    }
   },
   {
    "n": 19,
-   "say": "2 fifths and 3 fifths make the whole bar.",
+   "say": "Look at the bar and count the fifths.",
    "ask": "What is 8 + what = 20?",
    "look_for": {
     "right": "12. 2 fifths + 3 fifths = 5 fifths, the whole bar, so 8 + 12 = 20.",
-    "mistake": "Choosing the numbers are small."
+    "mistake": "Picks \"The numbers are small\": does not see the fifths make the whole."
    }
   },
   {
    "n": 20,
-   "say": "8 dirhams is 2 parts, so 1 part is 4.",
+   "say": "Find how many parts the 8 dirhams fill.",
    "ask": "How much did Sam have?",
    "look_for": {
     "right": "12 dirhams (8 is 2 parts, 4 each, 3 × 4)",
-    "mistake": "Answering 24 or 8."
+    "mistake": "Answers 24: thinks 8 dirhams is 1 part, not 2."
    }
   },
   {
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "30 dirhams is 3 parts, so 1 part is 10.",
+   "say": "Find how many parts the 30 dirhams fill.",
    "ask": "How much did Ali have?",
    "look_for": {
     "right": "a) 40 dirhams (30 is 3 parts, 10 in each, 4 parts = 40)",
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "3/5 of 10 is 6, and 1/5 of 10 is 2.",
+   "say": "Find 1/5 of 10 first.",
    "ask": "What is 3/5 of 10 + 1/5 of 10?",
    "look_for": {
     "right": "8 (6 + 2)",
-    "mistake": "Writing 4 fifths."
+    "mistake": "Writes 4/5: adds the fractions and forgets the 10."
    }
   }
  ]

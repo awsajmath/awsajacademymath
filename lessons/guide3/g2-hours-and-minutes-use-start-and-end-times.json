@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many minutes are in 1 hour?",
    "look_for": {
-    "right": "A: 60 · B: 30 · C: 25",
-    "mistake": "Writes 100 for A: thinks there are 100 minutes in an hour."
+    "right": "5: 60 · 6: 30 · 7: 25",
+    "mistake": "Writes 100 for problem 5: thinks there are 100 minutes in an hour."
    }
   },
   {
@@ -42,17 +42,17 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 60 − 35?",
    "look_for": {
-    "right": "A: 60 · B: 30 · C: 25",
-    "mistake": "Writing 35 for 60 − 35."
+    "right": "5: 60 · 6: 30 · 7: 25",
+    "mistake": "7: writes 35: takes 0 from 5 in the ones."
    }
   },
   {
    "n": 6,
    "say": "Count on to the next o'clock, then on to the end time.",
-   "ask": "What is the time from 3:45 to 4:00?",
+   "ask": "How many minutes is it from 3:35 to 4:00?",
    "look_for": {
-    "right": "15 minutes",
-    "mistake": "Giving the end time as the answer."
+    "right": "25 minutes",
+    "mistake": "Writes 65: takes 35 from 100, as if an hour has 100 minutes."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How long is it from 2:10 to 2:40?",
    "look_for": {
     "right": "30",
-    "mistake": "Writing 2:40."
+    "mistake": "Writes 2:40: gives the end time, not how long it takes."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "How long is it from 1:20 to 2:45?",
    "look_for": {
     "right": "1 hour and 25 minutes",
-    "mistake": "Writing 85 minutes only."
+    "mistake": "Writes 125: takes 1:20 from 2:45 like whole numbers."
    }
   },
   {
@@ -88,25 +88,25 @@
    "ask": "How many minutes is it?",
    "look_for": {
     "right": "25",
-    "mistake": "Writing 75: subtracting the numbers."
+    "mistake": "Writes 5:50: gives the end time, not how long it takes."
    }
   },
   {
    "n": 11,
-   "say": "I count on in 5s from 2:10 to 2:40.",
-   "ask": "How long is it from 2:10 to 2:40?",
+   "say": "Count on to 4 o'clock, then on to the finish time.",
+   "ask": "How long is it from 3:50 to 4:20?",
    "look_for": {
-    "right": "30",
-    "mistake": "Writing 2:40."
+    "right": "30 minutes",
+    "mistake": "Writes 70: takes 3:50 from 4:20 like whole numbers."
    }
   },
   {
    "n": 12,
-   "say": "An hour has 60 minutes, not 100.",
+   "say": "Count on from 9:45 to 10:00, then on to 10:15.",
    "ask": "How long is it from 9:45 to 10:15?",
    "look_for": {
     "right": "False: 15 + 15 = 30 minutes (an hour has 60 minutes, not 100)",
-    "mistake": "Agreeing with 70."
+    "mistake": "Circles True: takes 945 from 1015 like whole numbers and gets 70."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Which is longer, 9:00 to 9:40 or 2:10 to 2:45?",
    "look_for": {
     "right": "> (40 minutes > 35 minutes)",
-    "mistake": "Comparing 9 and 2."
+    "mistake": "Writes <: thinks 2:10 to 2:45 is longer because 45 is more than 40."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How long is it from 7:00 to 8:00?",
    "look_for": {
     "right": "c) 1 hour",
-    "mistake": "Circling 100 minutes."
+    "mistake": "Circles d) 100 minutes: thinks an hour has 100 minutes."
    }
   },
   {
@@ -165,20 +165,20 @@
   },
   {
    "n": 19,
-   "say": "Count on 10 minutes to 3:00, then 1 hour 35 minutes.",
+   "say": "Count on to 3:00 first, then on to 4:35.",
    "ask": "How long is Omar at the park?",
    "look_for": {
     "right": "1 hour and 45 minutes",
-    "mistake": "Writing 2 hours."
+    "mistake": "Writes 1 hour and 85 minutes: takes 2:50 from 4:35 like whole numbers."
    }
   },
   {
    "n": 20,
-   "say": "Count on 10 minutes to 5:00, then 10 more.",
+   "say": "Count on from 4:50 to 5:00, then on to 5:10.",
    "ask": "How long is it from 4:50 to 5:10?",
    "look_for": {
     "right": "No: 10 + 10 = 20 minutes",
-    "mistake": "Circling Yes for 60 minutes."
+    "mistake": "Circles Yes: takes 450 from 510 like whole numbers and gets 60."
    }
   }
  ]

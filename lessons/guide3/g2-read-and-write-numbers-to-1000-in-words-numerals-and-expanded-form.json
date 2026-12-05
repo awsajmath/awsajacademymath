@@ -7,7 +7,7 @@
    "ask": "What is 345 in expanded form?",
    "look_for": {
     "right": "300 + 40 + 5",
-    "mistake": "Writing 3 + 4 + 5."
+    "mistake": "Writes 3 + 4 + 5: writes the digits, not what they are worth."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "How many dirhams are 10, 10 and 5?",
    "look_for": {
     "right": "1: half past 7 · 2: the first shape · 3: 25 dirhams · 4: 33",
-    "mistake": "Writing 3: counting the coins."
+    "mistake": "Writes 3: counts the coins, not the dirhams."
    }
   },
   {
@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many tens make 100?",
    "look_for": {
-    "right": "A: 36 · B: 10 tens · C: 342",
-    "mistake": "Writes 100 for B: copies the number, not counting the tens."
+    "right": "5: 36 · 6: 10 tens · 7: 342",
+    "mistake": "Writes 100 for problem 6: copies the number, not counting the tens."
    }
   },
   {
@@ -42,17 +42,17 @@
    "say": "Let's check A, B and C.",
    "ask": "What number is 3 hundreds, 4 tens and 2 ones?",
    "look_for": {
-    "right": "A: 36 · B: 10 tens · C: 342",
-    "mistake": "Writes 243 for C: writes the ones first, reading the parts backward."
+    "right": "5: 36 · 6: 10 tens · 7: 342",
+    "mistake": "Writes 243 for problem 7: writes the ones first, reading the parts backward."
    }
   },
   {
    "n": 6,
    "say": "Read the hundreds first; a 0 means none.",
-   "ask": "What is 405 in expanded form?",
+   "ask": "What is 345 in expanded form?",
    "look_for": {
-    "right": "400 + 5",
-    "mistake": "Writing 3 + 4 + 5."
+    "right": "300 + 40 + 5",
+    "mistake": "Writes 3 + 4 + 5: writes the digits, not what they are worth."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is the number in expanded form?",
    "look_for": {
     "right": "246 · 200 + 40 + 6",
-    "mistake": "Writing 2 + 4 + 6."
+    "mistake": "Writes 2 + 4 + 6: writes the digits, not what they are worth."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "The 1 in 351 is in the ones place.",
+   "say": "Find what each digit in 351 is worth.",
    "ask": "What is 351 in expanded form?",
    "look_for": {
     "right": "300 + 50 + 1",
@@ -102,16 +102,16 @@
   },
   {
    "n": 12,
-   "say": "The 7 is worth 700 and the 6 is worth 60.",
+   "say": "Find what each digit in 762 is worth.",
    "ask": "What is 762 in expanded form?",
    "look_for": {
     "right": "700 + 60 + 2",
-    "mistake": "Writing 7 + 6 + 2."
+    "mistake": "Writes 7 + 6 + 2: writes the digits, not what they are worth."
    }
   },
   {
    "n": 13,
-   "say": "600 + 5 has 0 tens.",
+   "say": "Put each part in its place: hundreds, tens and ones.",
    "ask": "What is the numeral for 600 + 5?",
    "look_for": {
     "right": "605",
@@ -165,20 +165,20 @@
   },
   {
    "n": 19,
-   "say": "The 7 is worth 700 and the 6 is worth 60.",
+   "say": "Find what each digit in 762 is worth.",
    "ask": "What is 762 in expanded form?",
    "look_for": {
     "right": "700 + 60 + 2",
-    "mistake": "Writing 7 + 6 + 2."
+    "mistake": "Writes 7 + 6 + 2: writes the digits, not what they are worth."
    }
   },
   {
    "n": 20,
-   "say": "The 4 is worth 400 and the 8 is worth 80.",
+   "say": "Find what each digit in 482 is worth.",
    "ask": "What is 482 in expanded form?",
    "look_for": {
     "right": "400 + 80 + 2",
-    "mistake": "Writing 4 + 8 + 2."
+    "mistake": "Writes 4 + 8 + 2: writes the digits, not what they are worth."
    }
   },
   {
@@ -192,16 +192,16 @@
   },
   {
    "n": 22,
-   "say": "560 is 5 hundreds and 6 tens.",
+   "say": "Say the hundreds first, then the tens.",
    "ask": "How do you write 560 in words?",
    "look_for": {
     "right": "five hundred sixty",
-    "mistake": "Writing five hundred six."
+    "mistake": "Writes five hundred six: reads the 6 as ones, not tens."
    }
   },
   {
    "n": 23,
-   "say": "Put the hundreds first: 900, then 40, then 7.",
+   "say": "Sort the parts into hundreds, tens and ones.",
    "ask": "What is the numeral for 40 + 7 + 900?",
    "look_for": {
     "right": "947",
@@ -210,16 +210,16 @@
   },
   {
    "n": 24,
-   "say": "805 has 0 tens.",
+   "say": "Find what each digit in 805 is worth.",
    "ask": "What is 805 in expanded form?",
    "look_for": {
     "right": "800 + 5",
-    "mistake": "Writing 800 + 50."
+    "mistake": "Writes 800 + 50: thinks the 5 is in the tens place."
    }
   },
   {
    "n": 25,
-   "say": "325 is 3 hundreds, 2 tens and 5 ones.",
+   "say": "Look at each part of 300 + 20 + 5.",
    "ask": "How many hundreds does 325 have?",
    "look_for": {
     "right": "325 has 3 hundreds, 2 tens and 5 ones. 300 + 20 + 5 shows the same number.",
@@ -228,7 +228,7 @@
   },
   {
    "n": 26,
-   "say": "Three hundred four has 0 tens.",
+   "say": "Think about how many tens three hundred four has.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. Three hundred four is 304.",
@@ -237,11 +237,11 @@
   },
   {
    "n": 27,
-   "say": "470 is 4 hundreds and 7 tens.",
+   "say": "Find what each digit in 470 is worth.",
    "ask": "Which 2 are the same as 470?",
    "look_for": {
     "right": "400 + 70 and four hundred seventy",
-    "mistake": "Circling four hundred seven."
+    "mistake": "Circles four hundred seven: hears seven, not seventy."
    }
   },
   {
@@ -250,7 +250,7 @@
    "ask": "What is 359 in expanded form?",
    "look_for": {
     "right": "300 + 50 + 9 · three hundred fifty-nine",
-    "mistake": "Writing 3 + 5 + 9."
+    "mistake": "Writes 3 + 5 + 9: writes the digits, not what they are worth."
    }
   },
   {
@@ -264,7 +264,7 @@
   },
   {
    "n": 30,
-   "say": "600 + 5 has 0 tens.",
+   "say": "Put each part in its place: hundreds, tens and ones.",
    "ask": "What is the numeral for 600 + 5?",
    "look_for": {
     "right": "605",

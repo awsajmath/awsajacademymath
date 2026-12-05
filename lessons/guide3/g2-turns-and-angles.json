@@ -7,7 +7,7 @@
    "ask": "Which way do clock hands turn?",
    "look_for": {
     "right": "Clockwise.",
-    "mistake": "Calls counterclockwise \"left\"."
+    "mistake": "Says counterclockwise: mixes up the two words."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is half of 8?",
    "look_for": {
-    "right": "A: 30 · B: 4 · C: 4",
+    "right": "5: 30 · 6: 4 · 7: 4",
     "mistake": "Writes 16 for half of 8: doubles."
    }
   },
@@ -42,16 +42,16 @@
    "say": "Let's check A, B and C.",
    "ask": "How many quarters make 1 whole circle?",
    "look_for": {
-    "right": "A: 30 · B: 4 · C: 4",
-    "mistake": "Writes 26 for A: counts on in 1s."
+    "right": "5: 30 · 6: 4 · 7: 4",
+    "mistake": "Writes 26 for problem 5: counts on in 1s."
    }
   },
   {
    "n": 6,
    "say": "Say the size of the turn, then the direction.",
-   "ask": "How many quarter turns make a full turn?",
+   "ask": "What turn does the arrow make?",
    "look_for": {
-    "right": "4 quarter turns make a full turn.",
+    "right": "A quarter turn clockwise, from N to E.",
     "mistake": "Mixes up clockwise and counterclockwise."
    }
   },
@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "12 to 3 is one quarter of the clock.",
+   "say": "Look at how far the hand goes round the clock.",
    "ask": "Which turn is it?",
    "look_for": {
     "right": "a) quarter turn clockwise",
-    "mistake": "Circles c) half turn: 3 is not halfway."
+    "mistake": "Circles b): thinks the hand turns the other way."
    }
   },
   {
@@ -129,7 +129,7 @@
   },
   {
    "n": 15,
-   "say": "Clockwise from E goes down to S.",
+   "say": "Turn the way the clock hands go.",
    "ask": "Where does the arrow face now?",
    "look_for": {
     "right": "S",
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "12 to 6 is halfway round the clock.",
+   "say": "Look at how far the hand goes round the clock.",
    "ask": "Which turn is it?",
    "look_for": {
     "right": "b) half turn clockwise",
-    "mistake": "Circles a) quarter turn."
+    "mistake": "Circles a): counts only from 12 to 3."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "12 to 9 is 3 quarters of the clock.",
+   "say": "Look at how far the hand goes round the clock.",
    "ask": "Which turn is it?",
    "look_for": {
     "right": "c) three-quarter turn clockwise",
-    "mistake": "Circles b) half turn."
+    "mistake": "Circles b): stops counting the quarters at 6."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Do 2 quarter turns make a three-quarter turn?",
    "look_for": {
     "right": "True. True. False (2 quarter turns make a half turn).",
-    "mistake": "Calls sentence 3 true."
+    "mistake": "Circles True for sentence 3: does not count the quarter turns."
    }
   }
  ]

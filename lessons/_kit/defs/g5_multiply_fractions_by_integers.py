@@ -45,9 +45,9 @@ L = dict(
         stem="___ lots of ___ fifths is ___ fifths.",
     ),
     ido=[
-        dict(prompt="Use the bars. Write the answer 2 ways.", svg=BAR(5, 8),
+        dict(prompt="Find 2/5 × 4. Use the bars. Write the answer 2 ways.", svg=BAR(5, 8),
              work=V((2, 5), "×", "4", "=", FB_, "=", MB), a="8/5 = 1 3/5"),
-        dict(prompt="Partition the mixed number. Multiply each part.", svg=BAR(5, 11, n=3, w=360, h=34),
+        dict(prompt="Find 2 1/5 × 3. Partition the mixed number. Multiply each part.", svg=BAR(5, 11, n=3, w=360, h=34),
              work=PART(2, 1, 5, 3), a="2 × 3 = 6; 1/5 × 3 = 3/5; 2 1/5 × 3 = 6 3/5"),
     ],
     wedo=[
@@ -62,7 +62,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Find the product.", svg="", work=V((2, 7), "×", "3", "=", FB_), a="6/7"),
-        dict(stars=1, prompt="Use the bars. Write the answer 2 ways.", svg=BAR(5, 6, w=380, h=38),
+        dict(stars=1, prompt="Find 3/5 × 2. Use the bars. Write the answer 2 ways.", svg=BAR(5, 6, w=380, h=38),
              work=V((3, 5), "×", "2", "=", FB_, "=", MB), a="6/5 = 1 1/5"),
         dict(stars=1, prompt="Find the product.", svg="", work=V("4", "×", (2, 9), "=", FB_), a="8/9"),
         dict(stars=2, prompt="Circle the answer.", svg=E((3, 4), "×", "6", "=", "?"), work=mc(["4 1/2", "3/24", "18/24", "3 1/4"]),

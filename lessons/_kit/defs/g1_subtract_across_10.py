@@ -65,7 +65,7 @@ L = dict(
              notes="Jump back 3 to 10. 7 is 3 and 4, so jump back 4 more: 6."),
     ],
     wedo=[
-        dict(prompt="Find 12 − 4. Get to 10 first.", svg=svg.stack(TF_(12, 4), pw_split(4, 2, None, r=28), gap=14),
+        dict(prompt="Find 12 − 4. Get to 10 first.", svg=svg.stack(TF_(12, 0), pw_split(4, 2, None, r=28), gap=14),
              work=eqs("12 − 2 = {S}", "10 − {S} = {S}"), a="12 − 2 = 10, 10 − 2 = 8"),
         dict(prompt="Find 12 − 8. Partition 8.", svg=pw_split(8, 2, None, r=34),
              work=eqs("12 − 2 = 10", "10 − {S} = {S}"), a="6; 10 − 6 = 4. 12 − 8 = 4"),
@@ -75,7 +75,7 @@ L = dict(
              a="False. Jo added. 13 − 3 = 10, 10 − 6 = 4."),
     ],
     youdo=[
-        dict(stars=1, prompt="Find 15 − 7. Get to 10 first.", svg=TF_(15, 7), work=eqs("15 − 5 = {S}", "10 − 2 = {S}"), a="10; 8"),
+        dict(stars=1, prompt="Find 15 − 7. Get to 10 first.", svg=TF_(15, 0), work=eqs("15 − 5 = {S}", "10 − 2 = {S}"), a="10; 8"),
         dict(stars=1, prompt="Find 11 − 4. Partition 4.", svg=pw_split(4, 1, None, r=30), work=eqs("11 − 1 = {S}", "10 − {S} = {S}"),
              a="10; 10 − 3 = 7"),
         dict(stars=1, wide=True, prompt="Find 14 − 5. Draw the jumps.", svg=jl(8, 14), work=eq("14 − 5 = {B}"), a="9"),

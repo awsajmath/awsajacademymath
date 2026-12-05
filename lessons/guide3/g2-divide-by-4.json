@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes after 12 when we count in 4s?",
    "look_for": {
-    "right": "A: 20 · B: 16 · C: 6",
+    "right": "5: 20 · 6: 16 · 7: 6",
     "mistake": "Writing 13: counting in 1s."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 5 × 4?",
    "look_for": {
-    "right": "A: 20 · B: 16 · C: 6",
+    "right": "5: 20 · 6: 16 · 7: 6",
     "mistake": "Writing 9 for 5 × 4: adding."
    }
   },
@@ -52,7 +52,7 @@
    "ask": "What multiplication fact helps with 12 ÷ 4?",
    "look_for": {
     "right": "3 × 4 = 12",
-    "mistake": "Writing 4 for 12 ÷ 4."
+    "mistake": "Says 12 × 4 = 48: multiplies the two numbers in the problem."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Is Mo right?",
    "look_for": {
     "right": "No. 10 makes 2 groups of 4 and 2 are left over.",
-    "mistake": "Agreeing with Mo."
+    "mistake": "Says Yes: thinks every even number splits into 4s, like 8 and 12."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Is 18 ÷ 4 = 4 true?",
    "look_for": {
     "right": "1: 5 · 2: 9 · 3: True. False (18 does not make equal groups of 4). True.",
-    "mistake": "Calling 18 ÷ 4 = 4 true."
+    "mistake": "Circles True for 18 ÷ 4 = 4: forgets the 2 left over."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Is Mo right?",
    "look_for": {
     "right": "No. 10 makes 2 groups of 4 and 2 are left over.",
-    "mistake": "Agreeing with Mo."
+    "mistake": "Says Yes: thinks every even number splits into 4s, like 8 and 12."
    }
   },
   {

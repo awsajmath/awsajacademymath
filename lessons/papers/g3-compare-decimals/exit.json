@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare decimals",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Compare_decimals-exit-1",
+   "n": 1,
+   "prompt": "Write >, < or =.",
+   "kind": "text",
+   "answer_line": "0.43 ___ 0.6\n7.04 ___ 7.09\n0.4 ___ 0.40",
+   "read_aloud": "Say: \"Write >, < or =.\"",
+   "ccss": "4.NF.C.7",
+   "source_lesson": {
+    "title": "Compare decimals",
+    "url": "lessons/g3-compare-decimals/",
+    "problem": "Exit 1"
+   },
+   "answer": "<. <. =.",
+   "answer_full": "<. <. =.",
+   "work": "<p class=\"frame\">0.43 <span class=\"box\"></span> 0.6</p><p class=\"frame\">7.04 <span class=\"box\"></span> 7.09</p><p class=\"frame\">0.4 <span class=\"box\"></span> 0.40</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 3 pairs.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a chart."
+   }
+  },
+  {
+   "id": "G3_Compare_decimals-exit-2",
+   "n": 2,
+   "prompt": "True or false? 0.5 < 0.72. Explain why.",
+   "kind": "text",
+   "answer_line": "0.5 < 0.72   True False\nbecause",
+   "read_aloud": "Say: \"True or false? 0.5 < 0.72. Explain why.\"",
+   "ccss": "4.NF.C.7",
+   "source_lesson": {
+    "title": "Compare decimals",
+    "url": "lessons/g3-compare-decimals/",
+    "problem": "Exit 2"
+   },
+   "answer": "True. 5 tenths are less than 7 tenths.",
+   "answer_full": "True. 5 tenths are less than 7 tenths.",
+   "work": "<p class=\"frame\">0.5 &lt; 0.72&nbsp;&nbsp; <span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">because</p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we decide true or false.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a chart."
+   }
+  }
+ ]
+}

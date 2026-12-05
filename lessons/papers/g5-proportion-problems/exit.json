@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Proportion problems",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Proportion_problems-exit-1",
+   "n": 1,
+   "prompt": "3 juices cost QR 2.40. Find the cost of 5 juices.",
+   "kind": "text",
+   "answer_line": "QR ___",
+   "read_aloud": "Say: \"3 juices cost QR 2.40. Find the cost of 5 juices.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Proportion problems",
+    "url": "lessons/g5-proportion-problems/",
+    "problem": "Exit 1"
+   },
+   "answer": "QR 4.00 (1 juice: QR 0.80)",
+   "answer_full": "QR 4.00 (1 juice: QR 0.80)",
+   "work": "<p class=\"frame\">QR <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 1 first.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Proportion_problems-exit-2",
+   "n": 2,
+   "prompt": "5 pencils cost QR 3.50. Find the cost of 15 pencils.",
+   "kind": "text",
+   "answer_line": "QR ___",
+   "read_aloud": "Say: \"5 pencils cost QR 3.50. Find the cost of 15 pencils.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Proportion problems",
+    "url": "lessons/g5-proportion-problems/",
+    "problem": "Exit 2"
+   },
+   "answer": "QR 10.50",
+   "answer_full": "QR 10.50",
+   "work": "<p class=\"frame\">QR <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we scale by a multiplier.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

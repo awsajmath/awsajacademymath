@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "Check the parts are equal, then count all of them.",
-   "ask": "What is the denominator if there are 5 equal parts?",
+   "ask": "How many equal parts is this bar split into?",
    "look_for": {
-    "right": "5",
-    "mistake": "Counts only the white parts: says 4."
+    "right": "4 equal parts. The denominator is 4.",
+    "mistake": "Says 3: counts only the white parts."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What fraction is shaded?",
    "look_for": {
     "right": "6 equal parts. Denominator 6. 1 sixth",
-    "mistake": "Says the shaded part is 6: mixes up the numbers."
+    "mistake": "Writes 1 for the denominator: counts only the shaded part."
    }
   },
   {
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Count the parts: 1, 2.",
+   "say": "Count the equal parts, not the lines.",
    "ask": "Is the square split into halves, thirds or fourths?",
    "look_for": {
     "right": "halves (2 equal parts)",

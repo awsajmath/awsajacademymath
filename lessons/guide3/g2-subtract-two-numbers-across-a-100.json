@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is 13 tens − 5 tens?",
    "look_for": {
-    "right": "A: 8 tens · B: 130 · C: 126",
-    "mistake": "Writes 13 for B: forgets 3 tens is 30, so 130."
+    "right": "5: 8 tens · 6: 130 · 7: 126",
+    "mistake": "Writes 13 for problem 6: forgets 3 tens is 30, so 130."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 451 − 325?",
    "look_for": {
-    "right": "A: 8 tens · B: 130 · C: 126",
+    "right": "5: 8 tens · 6: 130 · 7: 126",
     "mistake": "Writes 134: does 5 − 1 in the ones."
    }
   },

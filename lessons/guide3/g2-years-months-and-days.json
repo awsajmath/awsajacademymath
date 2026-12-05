@@ -25,7 +25,7 @@
    "ask": "What time does the clock show?",
    "look_for": {
     "right": "1: 40 · 2: 10:40 · 3: 41 · 4: 4",
-    "mistake": "Writes 8:10 for box 2: mixes up the hands."
+    "mistake": "Says 8:50: swaps the hour hand and the minute hand."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "Which day comes after Monday?",
    "look_for": {
-    "right": "A: Tuesday · B: December · C: 14",
+    "right": "5: Tuesday · 6: December · 7: 14",
     "mistake": "Writes February for B: goes forward, not back."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 2 × 7?",
    "look_for": {
-    "right": "A: Tuesday · B: December · C: 14",
+    "right": "5: Tuesday · 6: December · 7: 14",
     "mistake": "Writes 9 for 2 × 7: adds."
    }
   },
@@ -97,7 +97,7 @@
    "ask": "How many Mondays are in June?",
    "look_for": {
     "right": "4",
-    "mistake": "Counts all the dates in June."
+    "mistake": "Says 5: counts the empty first box in the Monday column."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "In a leap year, February gets 1 extra day.",
+   "say": "Think about February in a leap year.",
    "ask": "Does a leap year have 366 days?",
    "look_for": {
     "right": "True",
@@ -123,40 +123,76 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "How many months are in 1 year?",
    "look_for": {
-    "right": "1: 12 · 2: July · 3: 28 days · 4: April and June · 5: 35 days; more",
+    "right": "12",
     "mistake": "Writes 365 for problem 1: days, not months."
    }
   },
   {
    "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "Is 5 weeks more or less than 30 days?",
+   "say": "After means next.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 12 · 2: July · 3: 28 days · 4: April and June · 5: 35 days; more",
-    "mistake": "Circles less: compares 5 and 30."
+    "right": "July",
+    "mistake": "Answers without counting or checking."
    }
   },
   {
    "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "Is 5 weeks more or less than 1 month?",
+   "say": "Count in 7s.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 365; 366 · 2: > (5 weeks = 35 days)",
-    "mistake": "Swaps 365 and 366."
+    "right": "28 days",
+    "mistake": "Answers without counting or checking."
    }
   },
   {
    "n": 17,
-   "say": "Find 15 in June, then go straight up to the day.",
-   "ask": "What day is June 15?",
+   "say": "There can be more than 1 answer.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "Tuesday",
-    "mistake": "Writes Monday: reads the next column."
+    "right": "April and June",
+    "mistake": "Circling one only."
    }
   },
   {
    "n": 18,
-   "say": "A leap year adds 1 day to February.",
+   "say": "Change the weeks to days first.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "35 days; more than 30 days",
+    "mistake": "Circling less (5 is less than 30)."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Let's check your You Do answers.",
+   "ask": "Is 5 weeks more or less than 30 days?",
+   "look_for": {
+    "right": "1: 12 · 2: July · 3: 28 days · 4: April and June · 5: 35 days; more than 30 days",
+    "mistake": "Circles less: compares 5 and 30."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "Is 5 weeks more or less than 1 month?",
+   "look_for": {
+    "right": "1: 365; 366 · 2: > (5 weeks = 35 days, more than any month)",
+    "mistake": "Swaps 365 and 366."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find 15 in June, then go straight up to the day.",
+   "ask": "What day is June 15?",
+   "look_for": {
+    "right": "Tuesday",
+    "mistake": "Writes Monday: reads the column to the left."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Think about what a leap year changes.",
    "ask": "How many days are in February in a leap year?",
    "look_for": {
     "right": "b) 29",
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Count the days in 4 weeks, then check January on the chart.",
    "ask": "Why is Tiny wrong?",
    "look_for": {

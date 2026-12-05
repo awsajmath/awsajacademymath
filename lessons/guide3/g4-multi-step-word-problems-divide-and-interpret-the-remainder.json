@@ -13,19 +13,19 @@
   {
    "n": 2,
    "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 47 + 38 = 50 + ___?",
+   "ask": "What number goes in 47 + 38 = 50 + ___?",
    "look_for": {
     "right": "1: 8 · 2: Yes: 7 × 6 = 42 · 3: 3,405 · 4: 35",
-    "mistake": "Writes 41: moves both numbers up."
+    "mistake": "Writes 41: adds 3 to 38 too, instead of taking 3 away."
    }
   },
   {
    "n": 3,
    "say": "Check each box and fix any mistake in that box.",
-   "ask": "What is 47 + 38 = 50 + ___?",
+   "ask": "What number goes in 47 + 38 = 50 + ___?",
    "look_for": {
     "right": "1: 8 · 2: Yes: 7 × 6 = 42 · 3: 3,405 · 4: 35",
-    "mistake": "Writes 41: moves both numbers up."
+    "mistake": "Writes 41: adds 3 to 38 too, instead of taking 3 away."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "We can cut the last pizza in half.",
+   "say": "Divide, then think about the pizza that is left over.",
    "ask": "How much pizza does each person get?",
    "look_for": {
     "right": "5 ÷ 2 = 2 r 1. Share the last pizza: 2 1/2 pizzas each.",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "The 10 people left need a bus too.",
+   "say": "Divide, then think about the people who are left over.",
    "ask": "How many buses are needed?",
    "look_for": {
     "right": "130 ÷ 40 = 3 r 10. Round up: 4 buses.",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Everyone must ride.",
+   "say": "Divide, then read the question again.",
    "ask": "How many trips are needed?",
    "look_for": {
     "right": "60 ÷ 8 = 7 r 4. Round up: 8 trips.",

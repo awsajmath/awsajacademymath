@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many groups of 4 are there?",
    "look_for": {
-    "right": "A: 5 · B: 6 · C: 24",
+    "right": "5: 5 · 6: 6 · 7: 24",
     "mistake": "Writing 20: counting all the counters."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is the multiple of 3 just below 25?",
    "look_for": {
-    "right": "A: 5 · B: 6 · C: 24",
-    "mistake": "Writes 27 for C: finds the multiple of 3 just above 25, not below."
+    "right": "5: 5 · 6: 6 · 7: 24",
+    "mistake": "Writes 27 for problem 7: finds the multiple of 3 just above 25, not below."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 9 ÷ 4?",
    "look_for": {
     "right": "2 r 1",
-    "mistake": "Writing 2 r 0 or 3."
+    "mistake": "Writes 2 r 0: forgets the 1 counter left over."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 25 ÷ 3?",
    "look_for": {
     "right": "8 r 1",
-    "mistake": "Writing 8 r 2: counting the marks."
+    "mistake": "Writes 8 r 0: stops at 24 and forgets the 1 left over."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 47 ÷ 4?",
    "look_for": {
     "right": "11 r 3",
-    "mistake": "Writing r 7: keeping all the ones."
+    "mistake": "Writes 10 r 7: shares only the tens and keeps all 7 ones."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 17 ÷ 5?",
    "look_for": {
     "right": "3 r 2",
-    "mistake": "Writing 2 r 3."
+    "mistake": "Writes 2 r 3: swaps the groups and the left over."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 22 ÷ 4?",
    "look_for": {
     "right": "5 r 2",
-    "mistake": "Jumping past 22."
+    "mistake": "Writes 6: jumps past 22 to 24."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Is Eva right that 34 ÷ 4 = 7 r 6?",
    "look_for": {
     "right": "1: 4 r 2 · 2: 5 r 1 · 3: False. 6 is more than 4: 1 more group. 34 ÷ 4 = 8 r 2.",
-    "mistake": "Circling True for Eva."
+    "mistake": "Circles True for Eva: does not see that 6 makes another group of 4."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 19 ÷ 4?",
    "look_for": {
     "right": "4 r 3",
-    "mistake": "Writing 3 r 4."
+    "mistake": "Writes 3 r 4: swaps the groups and the left over."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is 20 ÷ 3?",
    "look_for": {
     "right": "6 r 2",
-    "mistake": "Writing 6 r 0."
+    "mistake": "Writes 6 r 0: stops at 18 and forgets the 2 left over."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "How many bags does Sara fill?",
    "look_for": {
     "right": "9 bags, 2 dates left (29 ÷ 3 = 9 r 2)",
-    "mistake": "Writing 10 bags."
+    "mistake": "Writes 10 bags: counts the 2 left over as a full bag."
    }
   },
   {

@@ -7,7 +7,7 @@
    "ask": "Where do we read the numbers on a bar graph?",
    "look_for": {
     "right": "On the scale up the side.",
-    "mistake": "Counting the squares above the bar."
+    "mistake": "Reads the label under the bar, not the scale up the side."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes after 4 when we count in 2s?",
    "look_for": {
-    "right": "A: 6, 8 · B: 9 · C: 5",
+    "right": "5: 6, 8 · 6: 9 · 7: 5",
     "mistake": "Writing 5, 6: counting in 1s."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How many tally marks are there?",
    "look_for": {
-    "right": "A: 6, 8 · B: 9 · C: 5",
+    "right": "5: 6, 8 · 6: 9 · 7: 5",
     "mistake": "Writing 5: counting only the group."
    }
   },
@@ -52,7 +52,7 @@
    "ask": "What does the scale show?",
    "look_for": {
     "right": "The numbers up the side of the graph.",
-    "mistake": "Counting the squares above the bar."
+    "mistake": "Says the scale is the colors along the bottom."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How tall is the Green bar?",
    "look_for": {
     "right": "a bar up to 3",
-    "mistake": "Drawing the bar up to 4."
+    "mistake": "Draws the bar to 4: counts 0 as the first line."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "Where does the Car bar stop?",
    "look_for": {
     "right": "a bar halfway between 6 and 8",
-    "mistake": "Drawing up to the 7th line, which is 14."
+    "mistake": "Stops at 6 or 8: does not see that 7 is halfway between."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "2, 4, 6, 8, 10",
-    "mistake": "Writing 1, 2, 3."
+    "mistake": "Writes 1, 2, 3, 4, 5: counts in 1s, not 2s."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Only the height of a bar shows the total.",
+   "say": "Think about which part of a bar shows the total.",
    "ask": "Must the bars be the same width?",
    "look_for": {
     "right": "True. Only the height shows the total.",
@@ -142,7 +142,7 @@
    "ask": "How tall is the bar for Pear?",
    "look_for": {
     "right": "a bar up to 5",
-    "mistake": "Drawing the bar to the wrong height."
+    "mistake": "Draws the bar to 6: counts 0 as the first line."
    }
   },
   {
@@ -151,16 +151,16 @@
    "ask": "How many chose Dog?",
    "look_for": {
     "right": "7",
-    "mistake": "Reading 6."
+    "mistake": "Says 6: reads the line below the top of the bar."
    }
   },
   {
    "n": 18,
-   "say": "The scale goes up in 2s, so 5 is halfway between 4 and 6.",
+   "say": "The scale goes up in 2s, so find where 5 goes.",
    "ask": "Where does the Run bar stop?",
    "look_for": {
     "right": "a bar halfway between 4 and 6",
-    "mistake": "Drawing up to the 10 line."
+    "mistake": "Draws to 10: counts 5 lines, not 5 on the scale."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Which bar is wrong?",
    "look_for": {
     "right": "Walk (it shows 5, the table says 3)",
-    "mistake": "Circles Car: reads the Car bar against the wrong line of the scale."
+    "mistake": "Circles Car: picks the tallest bar, not the one that does not match."
    }
   },
   {

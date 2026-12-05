@@ -59,7 +59,7 @@ L = dict(
              notes="SAY: 'The box is first now. It still asks: what goes with 26 to make 30?' Draw the jump 26 to 30. 'Bond for 6 is 4.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Draw 2 counters in the ten frames.", svg=tfn(28, cell=30, per=3, write=True), work=eqs("8 + 2 = {B}", "28 + 2 = {B}"), a="10 · 30"),
+        dict(stars=1, prompt="Draw 2 counters in the ten frames.", svg=tfn(28, cell=46, per=3, write=True), work=eqs("8 + 2 = {B}", "28 + 2 = {B}"), a="10 · 30"),
         dict(stars=1, prompt="Draw ones to make the next 10.", svg=_w(b10(64, s=12)), work=eq("64 + {B} = 70"), a="6"),
         dict(stars=1, prompt="Write the next 10.", work=eqs("27 → {B}", "16 → {B}", "45 → {B}", "81 → {B}"), a="30 · 20 · 50 · 90"),
         dict(stars=2, prompt="Use the number line.", svg=bridge_line(30, 40, unit=60, write=True), work=eq("32 + {B} = 40"), a="8"),

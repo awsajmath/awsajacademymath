@@ -61,7 +61,7 @@
    "ask": "What is the shaded part as a fraction and a percent?",
    "look_for": {
     "right": "50/100 = 50%. 50/100 = 1/2.",
-    "mistake": "Writes 5/10 = 5%."
+    "mistake": "Writes 5/10 = 5%: counts the 5 shaded columns, not the 50 squares."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "41% is 41 out of 100.",
+   "say": "Think about what percent means, then compare.",
    "ask": "Which sign goes between 41% and 41/100?",
    "look_for": {
     "right": "41/100. 41% = 41/100 (=).",
@@ -114,21 +114,39 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 24/100 · 2: 50% > 5/100, 25% < 50/100, 40/100 = 40% · 3: Dora spends more: 1/5 = 20%, and 30% > 20%.",
-    "mistake": "Writes % after the top number when the denominator is not 100."
+    "right": "24/100",
+    "mistake": "Writes 24/10: thinks percent means out of 10."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Make both out of 100.",
+   "ask": "Which sign goes in each box?",
    "look_for": {
-    "right": "1: 24/100 · 2: 50% > 5/100, 25% < 50/100, 40/100 = 40% · 3: Dora spends more: 1/5 = 20%, and 30% > 20%.",
-    "mistake": "Writes % after the top number when the denominator is not 100."
+    "right": "50% > 5/100 . 25% < 50/100 . 40/100 = 40%.",
+    "mistake": "Writes = between 50% and 5/100: thinks 5/100 is 50%."
    }
   },
   {
    "n": 15,
+   "say": "Change the fraction to a percent first.",
+   "ask": "Who spends more?",
+   "look_for": {
+    "right": "Dora. 1/5 = 20/100 = 20%, and 30% > 20%.",
+    "mistake": "Picks Jack: thinks 1 fifth is more because 5 > 3."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 24/100 · 2: 50% > 5/100 . 25% < 50/100 . 40/100 = 40%. · 3: Dora. 1/5 = 20/100 = 20%, and 30% > 20%.",
+    "mistake": "Writes % after the top number when the denominator is not 100."
+   }
+  },
+  {
+   "n": 17,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 24% as a fraction?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Change each one to a percent first.",
    "ask": "What is the order from smallest?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Count in tens down the columns.",
    "ask": "What is the shaded part as a fraction and a percent?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Make the denominator 100 first.",
    "ask": "What is 9/10 as a percent?",
    "look_for": {
@@ -164,8 +182,8 @@
    }
   },
   {
-   "n": 19,
-   "say": "4 parts make 100%, so 1 part is 25%.",
+   "n": 21,
+   "say": "Make 1 fourth into hundredths first.",
    "ask": "Which percent is equal to 1 fourth?",
    "look_for": {
     "right": "c) 25% (1/4 = 25/100)",
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "There is more than 1 answer.",
    "ask": "Which fractions are equal to 50%?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Check the rule with tenths.",
    "ask": "Is Huan always right?",
    "look_for": {

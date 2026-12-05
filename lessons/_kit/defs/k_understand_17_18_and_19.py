@@ -52,7 +52,7 @@ L = dict(
     wedo=[
         dict(prompt="Complete the number sentence.", svg=frames([10, 7], cell=44), work=fr(PLUS),
              a="10 + 7 = 17", notes="1 full ten is 10. 7 more ones. 10 + 7 = 17."),
-        dict(prompt="Count the beads. Write the number.", svg=beadstring(18, r=15), work=fr("{B}"), a="18",
+        dict(wide=True, prompt="Count the beads. Write the number.", svg=beadstring(18, r=18), work=fr("{B}"), a="18",
              notes="10 red beads is 1 ten. Count on the white beads: 11 to 18."),
         dict(prompt="Circle the number.", svg=teen_v(19), work=mc(["17", "18", "19"]), a="c) 19",
              notes="1 full ten and 9 ones is 19. Only 1 space is empty."),

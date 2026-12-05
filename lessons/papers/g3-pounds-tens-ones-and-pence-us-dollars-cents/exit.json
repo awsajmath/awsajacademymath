@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Pounds, tens, ones and pence (US: dollars & cents)",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Pounds_tens_ones_and_pence-exit-1",
+   "n": 1,
+   "prompt": "There are 3 notes of QR 1 and 2 coins of 10 dh. Write the amount.",
+   "kind": "text",
+   "answer_line": "QR ___ and ___ dh",
+   "read_aloud": "Say: \"There are 3 notes of QR 1 and 2 coins of 10 dh. Write the amount.\"",
+   "ccss": "2.MD.C.8",
+   "source_lesson": {
+    "title": "Pounds, tens, ones and pence (US: dollars & cents)",
+    "url": "lessons/g3-pounds-tens-ones-and-pence-us-dollars-cents/",
+    "problem": "Exit 1"
+   },
+   "answer": "QR 3 and 20 dh",
+   "answer_full": "QR 3 and 20 dh",
+   "work": "<p class=\"frame\">QR <span class=\"box\"></span> and <span class=\"box\"></span> dh</p>",
+   "teacher": {
+    "introduce": "In this problem we write money.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G3_Pounds_tens_ones_and_pence-exit-2",
+   "n": 2,
+   "prompt": "There are 4 notes of QR 1 and one 5 dh coin. Write the amount.",
+   "kind": "text",
+   "answer_line": "QR ___ and ___ dh",
+   "read_aloud": "Say: \"There are 4 notes of QR 1 and one 5 dh coin. Write the amount.\"",
+   "ccss": "2.MD.C.8",
+   "source_lesson": {
+    "title": "Pounds, tens, ones and pence (US: dollars & cents)",
+    "url": "lessons/g3-pounds-tens-ones-and-pence-us-dollars-cents/",
+    "problem": "Exit 2"
+   },
+   "answer": "QR 4 and 5 dh",
+   "answer_full": "QR 4 and 5 dh",
+   "work": "<p class=\"frame\">QR <span class=\"box\"></span> and <span class=\"box\"></span> dh</p>",
+   "teacher": {
+    "introduce": "In this problem we write money.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

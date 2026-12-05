@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is 4 × 30?",
    "look_for": {
-    "right": "A: 12 · B: 120 · C: 46",
-    "mistake": "Writes 12 for B: does 4 × 3 and forgets 30 is 3 tens."
+    "right": "5: 12 · 6: 120 · 7: 46",
+    "mistake": "Writes 12 for problem 6: does 4 × 3 and forgets 30 is 3 tens."
    }
   },
   {
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 23 × 2?",
    "look_for": {
-    "right": "A: 12 · B: 120 · C: 46",
+    "right": "5: 12 · 6: 120 · 7: 46",
     "mistake": "Writing 43: doubling only the ones."
    }
   },
@@ -61,7 +61,7 @@
    "ask": "How many rolls are there?",
    "look_for": {
     "right": "4 × 4 = 16, 20 × 4 = 80, 80 + 16 = 96 rolls",
-    "mistake": "Writing 84: multiplying only the ones."
+    "mistake": "Writes 86: adds 80 + 6 and forgets to exchange 10 of the 16 ones."
    }
   },
   {
@@ -84,29 +84,29 @@
   },
   {
    "n": 10,
-   "say": "5 rows of 32.",
+   "say": "Count the rows, then count the tens and ones in one row.",
    "ask": "What multiplication does the picture show?",
    "look_for": {
     "right": "32 × 5 = 160",
-    "mistake": "Writing 5 × 5."
+    "mistake": "Writes 1510: puts 15 tens next to 10 ones, not 150 + 10."
    }
   },
   {
    "n": 11,
-   "say": "10 × 4 is 40, and 4 × 4 is 16.",
+   "say": "Multiply each part by 4, then add the parts.",
    "ask": "What is 14 × 4?",
    "look_for": {
     "right": "40 · 16 · 56",
-    "mistake": "Writing 44: 40 + 4."
+    "mistake": "Writes 44: does 10 × 4 = 40, then adds 4, not 4 × 4."
    }
   },
   {
    "n": 12,
-   "say": "15 ones must be exchanged: 60 + 15.",
+   "say": "Look at how Tiny wrote the 15 ones.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 15 ones must be exchanged: 60 + 15 = 75",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says yes: does not see that 615 puts 6 tens next to 15 ones."
    }
   },
   {
@@ -177,26 +177,26 @@
    "say": "Use each card only once.",
    "ask": "What multiplication did you make?",
    "look_for": {
-    "right": "Many answers, e.g",
-    "mistake": "Using a card twice."
+    "right": "Many answers, e.g. 12 × 5 = 60 or 21 × 5 = 105",
+    "mistake": "Writes 25 × 5: uses the 5 card twice."
    }
   },
   {
    "n": 21,
-   "say": "15 ones must be exchanged: 60 + 15.",
+   "say": "Look at how Tiny wrote the 15 ones.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 15 ones must be exchanged: 60 + 15 = 75",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says yes: does not see that 615 puts 6 tens next to 15 ones."
    }
   },
   {
    "n": 22,
-   "say": "10 × 4 is 40, and 4 × 4 is 16.",
+   "say": "Multiply each part by 4, then add the parts.",
    "ask": "What is 14 × 4?",
    "look_for": {
     "right": "40 · 16 · 56",
-    "mistake": "Writing 44: 40 + 4."
+    "mistake": "Writes 44: does 10 × 4 = 40, then adds 4, not 4 × 4."
    }
   }
  ]
