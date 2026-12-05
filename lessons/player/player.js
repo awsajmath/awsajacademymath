@@ -298,7 +298,7 @@
     set(0, 1);
     // a sentence kept on one line (an answer box in it) that is wider than the box even at its own size: it may wrap
     // (between words; the box stays whole) rather than shrink to a size nobody can read
-    if (over() > 1.005) { let w = false; kids.forEach(e => { if (getComputedStyle(e).whiteSpace === 'nowrap' && e.scrollWidth > e.clientWidth + 2) { e.style.whiteSpace = 'normal'; w = true; } });
+    if (over() > 1.005) { let w = false; kids.forEach(e => { if (getComputedStyle(e).whiteSpace === 'nowrap' && e.scrollWidth > e.clientWidth + 2) { e.style.whiteSpace = 'normal'; w = true; glue(e); } });
       if (w) { set(1, 1); if (over() <= 1.005) return; set(0, 1); } }
     if (over() <= 1.005) {
       let lo = 0, hi = 1;
@@ -351,6 +351,13 @@
     const r0 = inkBox(pic[0]), stacked = r0 ? r0.w * r0.h : 0;
     const side = fillSide(area);
     if (!side || side < stacked * 1.25) { unSide(area); fillBlocks(area); }
+  }
+  // a box and the mark right after it ("□." "□?") stay on one line when the sentence wraps
+  function glue(e) {
+    e.querySelectorAll('.jbox').forEach(j => { const n = j.nextSibling; if (!n || n.nodeType !== 3 || j.parentElement.classList.contains('fillglue')) return;
+      const m = /^[.,;:?!)]+/.exec(n.nodeValue); if (!m) return;
+      const g = document.createElement('span'); g.className = 'fillglue'; g.style.whiteSpace = 'nowrap';
+      j.before(g); g.appendChild(j); g.appendChild(document.createTextNode(m[0])); n.nodeValue = n.nodeValue.slice(m[0].length); });
   }
   // the You Do list (and its answers): the rows share the full height, text about 50 px; shrink only if it cannot fit
   function fillList(area) {
