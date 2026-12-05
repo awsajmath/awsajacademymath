@@ -333,7 +333,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
       const L = `homework item 9, ${key ? 'key' : 'paper'}`;
       ok(r.ansBoxes === 0 && r.slot && r.stacked, `${L}: the fraction slot in the sum, no separate answer box ${JSON.stringify(r)}`);
       ok(r.level < 3, `${L}: the slot's bar lines up with 5/8's bar (${r.level} px)`);
-      ok(r.boxH >= 7, `${L}: the slot's boxes are big enough to write in (${r.boxH.toFixed(1)} mm)`);
+      ok(r.boxH >= (key ? 5.5 : 7), `${L}: the slot's boxes are big enough ${key ? "to read (the key: 6 mm)" : "to write in"} (${r.boxH.toFixed(1)} mm)`);
       ok(key ? r.key.join() === '3:visible,8:visible' : !r.key.length, `${L}: ${key ? 'the key writes 3 over 8 in the slot' : 'no answer in the student paper'} ${JSON.stringify(r.key)}`);
       ok(r.vert10, `${L.replace('item 9', 'item 10')}: the fraction answer box is vertical (top box over bottom box)`);
       ok(r.pages === 1, `${L}: one page (${r.pages})`);

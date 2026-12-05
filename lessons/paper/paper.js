@@ -820,7 +820,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
           fg.dataset.lab = fs && vb.length === 4 ? vb[3] / fs : 0;
           // the answer is written in the picture (pp-inl): its answer boxes print at least 8 mm tall, room to write a digit
           if (c.classList.contains('pp-inl') && vb.length === 4) { const bh = Math.min(...[...fg.querySelectorAll('rect[data-q], rect[data-qp]')].map(r => +r.getAttribute('height') || 1e9));
-            if (bh < 1e9) fg.dataset.min = Math.max(+fg.dataset.min, Math.min(60, 8 * vb[3] / bh)).toFixed(1); } });
+            if (bh < 1e9) fg.dataset.min = Math.max(+fg.dataset.min, Math.min(60, (document.body.classList.contains('pkey') ? 6 : 8) * vb[3] / bh)).toFixed(1); } });      // the key: nobody writes in it (6 mm)
       });
       const isClock = h => /<circle/.test(h) && ['12', '3', '6', '9'].every(n => h.includes('>' + n + '<'));
       pg.querySelectorAll('.pp-circle').forEach(x => { const sv = x.querySelectorAll('.pp-chsvg > svg');
