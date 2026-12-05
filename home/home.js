@@ -796,6 +796,11 @@
     var back = document.activeElement; partsL = L;
     var close = function () { partsL = null; partsRoot.render(null); try { if (back && back.focus) back.focus(); } catch (e) { } };
     partsRoot.render(h(React.Fragment, null, h("div", { className: "hm-scrim", onClick: close }), h(PartsDialog, { key: L.path + "|" + Date.now(), L: L, onClose: close })));
+    // a few lessons are listed with an extra practice PDF that is not built (lessons/index.json is older than the lesson,
+    // whose problems all fit on the sheet): then Practice shows "coming" instead of a link that does not open
+    if (L.extra && window.fetch) fetch(L.extra, { method: "HEAD" }).then(function (r) {
+      if (!r.ok && partsL === L) { var L2 = Object.assign({}, L, { extra: "" }); partsL = L2; partsRoot.render(h(React.Fragment, null, h("div", { className: "hm-scrim", onClick: close }), h(PartsDialog, { key: L.path + "|x", L: L2, onClose: close }))); }
+    }).catch(function () { });
   }
   // Teach + Parts for one lesson; big on the Today card, normal in lists (class ll-b, the lesson rows' buttons)
   function TeachParts(props) {

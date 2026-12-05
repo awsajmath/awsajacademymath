@@ -48,9 +48,12 @@
       else if (s.ws) body = [['c', 'Practise this skill'], ['p', 'Prerequisite skills'], ['r', 'Related skills']].filter(([k]) => s.ws[k].length).map(([k, lab2]) =>
         `<div class="pwl-sh" style="--tone:${tone};margin-top:8px;font-weight:600">${lab2} (${s.ws[k].length})</div>` + s.ws[k].map(([t, u, key, g]) => `<div class="pwl-ws"><a class="w" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}${g ? `<small>${esc(GSHORT(g))}</small>` : ''}</a>${key ? `<a class="pwl-c" style="--tone:${tone}" href="${esc(key)}" target="_blank" rel="noopener noreferrer" title="Answer key">KEY</a>` : ''}</div>`).join('')).join('');
       return `<div class="pwl-sec" data-clip-sec="${esc(s.h)}" style="--tone:${tone}"><div class="pwl-sh">${esc(lab)}</div>${body}</div>`; };
-    return `<div class="pwl-ph"><div><small>${esc(c.sub || 'Weekly Pacing paperclip')}</small><b>${esc(title)}</b></div><button type="button" class="pwl-x" data-pop-close aria-label="Close">×</button></div>` +
+    const pk = c.pick && c.pick.check;   // not in the Weekly Pacing: picked by the agent (Tim, round 2), to check
+    return `<div class="pwl-ph"><div><small>${esc(c.sub || 'Weekly Pacing paperclip')}</small><b>${esc(title)}</b>${pk ? '<span class="pwl-check" data-pick-check title="Picked by the agent: this lesson is not in the grade level Weekly Pacing. Please check these links.">check</span>' : ''}</div><button type="button" class="pwl-x" data-pop-close aria-label="Close">×</button></div>` +
       `<div class="pwl-pb">${(c.notes || []).map(n => `<p class="pwl-note">${esc(n.replace(/ from the ▶ READY box above \([^)]*\)/, ' from its row on this page (Slides, Sheet, Print)'))}</p>`).join('')}${c.secs.map(sec).join('')}` +
-      `<p class="pwl-pn">The same resources as this lesson's paperclip in the grade level Weekly Pacing (${esc(c.src || '')}). The lesson itself (Slides, Sheet, Print, extra practice) is on the row.</p></div>`;
+      (pk ? `<div class="pwl-pn pwl-pick"><b>Picked by agent, check.</b> This lesson is not in the grade level Weekly Pacing, so these links were matched from the site's own data. The lesson itself (Slides, Sheet, Print, extra practice) is on the row.` +
+        `<details><summary>Why these links</summary><ul>${(c.pick.why || []).map(w => `<li>${esc(w)}</li>`).join('')}</ul></details></div></div>`
+        : `<p class="pwl-pn">The same resources as this lesson's paperclip in the grade level Weekly Pacing (${esc(c.src || '')}). The lesson itself (Slides, Sheet, Print, extra practice) is on the row.</p></div>`);
   }
 
   // ---- one pop-up at a time, anchored to its button
@@ -78,30 +81,9 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && pop) { const b = closePop(); if (b) b.focus(); } });
   }
 
-  // ---- Parts on the strand pages (the home app opens its own Parts dialog, home/home.js): Warm-up, Lesson, Exit ticket,
-  // Homework and Practice, each opening its slides or its paper
-  function partsHtml(L, root, pj, secs) {
-    const paper = key => { const pt = ((pj && pj.parts) || []).find(x => x.key === key); return pt && pt.levels ? pt.levels.core || '' : ''; };
-    const pl = (src, print) => root + 'lessons/paper/?src=' + encodeURIComponent(src) + (print ? '&print=sheet.html' : '');
-    const slide = sec => (secs && secs[sec] ? root + L.path + '#slide=' + secs[sec] + '&slides' : '');
-    const a = (label, h, pri) => (h ? `<a class="${pri ? 'pri' : ''}" href="${esc(h)}" target="_blank" rel="noreferrer" data-part-act="${label.toLowerCase()}">${label}</a>` : '<i>coming</i>');
-    const wu = paper('warmup'), hw = paper('homework');
-    const rows = [['warmup', 'Warm-up', wu ? 'The warm-up paper' : "The lesson's warm-up page", [a('Slides', wu ? pl(wu) : slide('Warm-up') || root + L.path + '#slides', 1), a('Print', wu ? pl(wu, 1) : root + L.path + '#print')]],
-      ['lesson', 'Lesson', 'I Do, We Do, You Do', [a('Slides', root + L.path + '#slides', 1), a('Print', root + L.path + '#print')]],
-      ['exit', 'Exit ticket', 'The last check, one per student', [a('Slides', slide('Exit'), 1), a('Print', root + L.path + '#print')]],
-      ['homework', 'Homework', 'To take home', hw ? [a('Slides', pl(hw), 1), a('Print', pl(hw, 1))] : [a('Slides', ''), '']],
-      ['practice', 'Practice', 'Extra Practice: more problems for early finishers or another day', L.extra ? [a('Slides', root + L.path + '#extra', 1), a('PDF', root + L.extra)] : [a('Slides', ''), '']]];
-    return `<div class="pwl-ph"><div><small>Parts</small><b>${esc(L.title)}</b></div><button type="button" class="pwl-x" data-pop-close aria-label="Close">×</button></div><div class="pwl-pb" data-parts-list>` +
-      rows.map(([k, n, sub, acts]) => `<div class="pwl-prow" data-part-row="${k}"><span><b>${n}</b><small>${sub}</small></span>${acts.join('')}</div>`).join('') + '</div>';
-  }
-  function openParts(b, L, root) {
-    const k = slugOf(L.path);
-    Promise.all([getJson(root + 'lessons/papers/' + k + '/parts.json'),
-      (cache['sec:' + L.path] = cache['sec:' + L.path] || fetch(root + L.path + 'index.html').then(r => (r.ok ? r.text() : '')).then(t => { const o = {}, re = /data-sec="([^"]+)"/g; let m, i = 0; while ((m = re.exec(t))) { i++; if (!(m[1] in o)) o[m[1]] = i; } return o; }).catch(() => ({}))),
-      // the extra practice PDF only when it is there (a few lessons list one that is not built yet)
-      L.extra ? fetch(root + L.extra, { method: 'HEAD' }).then(r => r.ok).catch(() => false) : false])
-      .then(([pj, secs, hasX]) => openPop(b, partsHtml(Object.assign({}, L, { extra: hasX ? L.extra : '' }), root, pj, secs), 'parts', 'Parts: ' + L.title));
-  }
+  // ---- Parts on the strand pages (Tim, round 2): a link to the home app's full Parts dialog for the lesson
+  // (index.html#parts=<lesson folder>, read by home/fulllink.js), in a new tab. In the home app the button opens it in place.
+  const partsHref = (root, path) => root + 'index.html#parts=' + path;
 
   // ---- the ladder of one strand, as HTML. ctx: {s, pw, by, AT, root, strandHref(id), parts(L)|null, clips, hw}
   function ladder(ctx) {
@@ -131,8 +113,9 @@
         lb(p + 'group.html', 'group', 'Group', 'Group view: one page for the adult leading one group', '', ` data-group-view="${esc(l.path)}"`) +
         (hw ? lb(root + 'lessons/paper/?src=' + encodeURIComponent(hw), 'sheet', 'HW', "Homework: this lesson's homework paper, in the player", '', ` data-hw-lesson="${esc(l.path)}"`)
           : `<span class="ll-b ll-off" data-hw-lesson="${esc(l.path)}" aria-disabled="true" title="Homework: coming">${ic('sheet', 18)}HW · coming</span>`) +
-        `<button type="button" class="ll-b" data-parts="${esc(l.path)}" data-grade="${r.grade}" aria-haspopup="dialog" title="Parts: warm-up, lesson, exit ticket, homework, practice">${ic('parts', 18)}Parts</button>` +
-        (n ? `<button type="button" class="ll-b pwl-clip" data-clip="${esc(k)}" aria-haspopup="dialog" aria-expanded="false" aria-label="Paperclip: ${n} outside resources" title="Paperclip: the White Rose files, Twinkl, IXL and worksheets for this lesson (${n})">${ic('clip', 18)}<b>${n}</b></button>`
+        (ctx.parts ? `<button type="button" class="ll-b" data-parts="${esc(l.path)}" data-grade="${r.grade}" aria-haspopup="dialog" title="Parts: warm-up, lesson, exit ticket, homework, practice, assessment">${ic('parts', 18)}Parts</button>`
+          : `<a class="ll-b" data-parts="${esc(l.path)}" data-parts-link data-grade="${r.grade}" href="${esc(partsHref(root, l.path))}" target="_blank" rel="noreferrer" title="Parts: warm-up, lesson, exit ticket, homework, practice, assessment (opens the home page's Parts for this lesson)">${ic('parts', 18)}Parts</a>`) +
+        (n ? `<button type="button" class="ll-b pwl-clip${c.pick ? ' pick' : ''}" data-clip="${esc(k)}"${c.pick ? ' data-clip-pick="1"' : ''} aria-haspopup="dialog" aria-expanded="false" aria-label="Paperclip: ${n} outside resources${c.pick ? ', picked by agent, check' : ''}" title="Paperclip: the White Rose files, Twinkl, IXL and worksheets for this lesson (${n})${c.pick ? '. Picked by the agent, not in the Weekly Pacing: check' : ''}">${ic('clip', 18)}<b>${n}</b>${c.pick ? '<i class="pwl-check">check</i>' : ''}</button>`
           : `<span class="ll-b pwl-clip ll-off" data-clip-none="${esc(k)}" aria-disabled="true" title="No outside resources for this lesson in the grade level Weekly Pacing yet">${ic('clip', 18)}<b>0</b></span>`);
       return `<div class="ll-ls" data-lesson-row="${esc(id)}">${t}<div class="ll-lb">${b}</div></div>`;
     };
@@ -195,10 +178,8 @@
       if (c) { e.preventDefault(); if (popBtn === c) { closePop(); return; } const k = c.dataset.clip, cl = ctx.clips[k];
         const t = (c.closest('.ll-ls').querySelector('.t b') || {}).textContent || k; openPop(c, clipHtml(cl, t), '', 'Paperclip: ' + t); return; }
       const pb = e.target.closest('[data-parts]');
-      if (pb) { e.preventDefault(); const l = Object.values(ctx.by).find(x => x.path === pb.dataset.parts); if (!l) return;
-        const L = { path: l.path, sheet: l.sheet, extra: l.extra, title: US(l.title), kind: 'intervention', grade: pb.dataset.grade };
-        if (popBtn === pb) { closePop(); return; }
-        if (ctx.parts) { closePop(); ctx.parts(L); } else openParts(pb, L, ctx.root); }
+      if (pb && ctx.parts) { e.preventDefault(); const l = Object.values(ctx.by).find(x => x.path === pb.dataset.parts); if (!l) return;
+        closePop(); ctx.parts({ path: l.path, sheet: l.sheet, extra: l.extra, title: US(l.title), kind: 'intervention', grade: pb.dataset.grade }); }
     });
   }
   // a #step- link opens its grade and shows the step
