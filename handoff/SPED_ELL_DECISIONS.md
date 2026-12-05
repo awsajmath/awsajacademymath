@@ -365,3 +365,29 @@ New (5 Dec):
 - **Assessment shift charts:** re-flow those pages so the hop charts keep their old full size (drawing only, items unchanged).
 - **G1 chart homework still over one page (tally charts, block diagrams, pictograms):** 1 Before card.
 - **G4 guide:** write lesson-specific SAY / ASK / LOOK lines for the 35 slides left with neutral lines after the G4 re-render.
+- **G2 sheet pictures (Tim, 5 Dec, night):** bigger pictures on paper come first; when that fills Extra Practice, the lowest-priority Extra We Do moves to slides only. G2 millimetres Exit 2 uses a shorter ruler (0 to 8 cm) drawn larger. Other grades opt in picture by picture (one line per def), not by raising the 80 mm cap for everyone.
+
+## Interactive at-a-glance strips and buttons on the problem (Tim, 5 Dec, night)
+- **Domain "at a glance" strip** (domain/pacing page: Standard, Priority and Essential pacing; lessons row, units row, other lessons, legend): every square, unit bar and dashed "other lesson" box opens a pop-up for what it stands for: the lesson (title, date or week, Slides / PDF / Print, Teach and Parts) or the unit (its lessons and its assessments). **Show the assessments on the strip too** (pre-assessment and post-assessment, and any rung or strand assessment, marked in place) for each pacing, also with pop-ups (open, print, Google Form).
+- **Intervention pathway:** the same for its similar strip (critical path and full chain): each rung and lesson opens a pop-up with the lesson or assessment.
+- **Buttons on the problem:** on slides, sheets and papers the Steps, Regenerate (Easier / Same / Harder) and Practice buttons sit inside the problem box they belong to. **PDF view: the side column is OK (Tim, 5 Dec, after a second look); keep it.**
+
+## Steps start from the beginning (Tim, 5 Dec, night; screenshot: "Count in 5s. 35, 40, 45, [ ]" Steps started at 45)
+1. **Sequences and patterns start from the first number:** the line starts at 35; one +5 hop to 40, one to 45, then the last hop lands on the empty box, which fills with 50.
+2. **One hop per Next:** each press shows one hop with its rule label (+5) and the number it lands on; the matching number in the problem lights up at the same time.
+3. **Predict before the answer:** a "What comes next?" step names the rule and shows a dashed hop to a "?" box; the next press reveals the answer and fills the problem's answer box.
+4. **Every problem type starts from its starting point:** addition from the first number, counting from the first object, missing numbers from the first given number, coordinates from 0, column methods from the ones. No step skips ahead.
+5. **Number lines in Steps:** ticks only where hops land, every landing labelled; given numbers in blue like the problem, the answer in green; no unlabelled ticks.
+6. **Long sequences** (many given numbers, or big steps): the first 2 hops one per Next, then the rest of the given hops together in one step, then "What comes next?".
+7. **Missing number in the middle** (35, __, 45, 50): find the rule from a known pair (45 to 50 is +5), start at 35, hop +5 into the box (40), then hop on to 45 to check it fits.
+8. **Shape and colour patterns:** ring the first repeating part, then each next repeat one per Next, then "What comes next?" with a dashed box, then fill it.
+9. **Printed steps key:** not now; Steps stays on screen. Revisit when the on-screen Steps are final.
+
+## Regenerate buttons everywhere (Tim, 5 Dec, night)
+- Warm-up and Check problems get the same Easier / Same / Harder / Practice buttons as the rest of the lesson ("like the rest of the lesson"). Warm-ups use the warm-up bank's own generators and levels; Checks are matched like lesson problems. Then raise coverage so every problem has them. Queue: right after slide fit part 3.
+
+## Base-ten counting in Steps (Tim, 5 Dec, night; screenshot: Check 6 "4 hundreds = [ ]" had 2 steps and tiny overlapping flats)
+- **Count each piece one by one:** one Next per piece: a big hundred flat appears, labelled 100; the next flat appears stacked on it, labelled 200; then 300; then 400. The running total shows with each one (and the matching digit lights in the place value chart). Same for tens rods (10, 20, 30 ...) and ones cubes. Long counts follow the long-sequence rule (first 2 one by one, then the rest together).
+- **Big pictures:** the base-ten pieces fill the Steps area (as big as fits), never small thumbnails. The place value chart sits beside them, not above a tiny picture.
+- **Then write the number:** the last step writes 400 in the answer box (green), after the counting.
+- Applies to every base-ten, counter and place-value problem in Steps (flats, rods, cubes, place value counters).
