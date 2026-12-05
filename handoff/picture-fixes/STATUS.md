@@ -22,7 +22,8 @@ choices, answer-box shapes) and pattern 6 (key labels, waiting for Tim's key dec
 | PK4 | merged to main (43af3fea) | |
 | K | done: 4 wrong + about 56 misleading lesson rows + 9 assessment rows; 58 lessons re-rendered; 16 K forms re-made with cut-outs; 71 pairs in `k/pairs/`, 30 on `k-contact-sheet.png` | menus 110/0; checker 2082/0; cards: only the 32 old PK fails; check_guide3 0 failures (50 K guide files realigned) |
 | G1 | done: 7 of 9 wrong rows (2 are shared pattern 2), about 70 misleading lesson rows, 8 assessments re-made with cut-outs; 84 lessons re-rendered; 77 guide files rewritten for the new slides (one line per slide); 118 pairs in `g1/pairs/`, 30 on `g1-contact-sheet.png` | menus 110/0; checker 2078/0; cards only the 32 old PK fails; check_guide3 0 failures |
-| G2 to G5 | next, one grade at a time (partial work on picture-fixes-g2 ... -g5) | |
+| G2 | done: all 11 wrong rows, about 150 misleading; all G2 clocks use clock.py; 149 lessons re-rendered on main's joined boxes; 148 guide files rewritten by hand; 245 pairs in `g2/pairs/` re-checked by eye (217 fixed, 26 still wrong, below) | check_guide3 0 failures; menus below |
+| G3 to G5 | on hold (usage); partial work on picture-fixes-g3 ... -g5 | |
 
 cards_test: 34 fails already there after merging cpv-lesson-fixes (pk-1-less, pk-conceptual-subitising-to-10,
 pk-continue-patterns-beyond-10-14-20, pk-subitise-1-2-and-3); none from this branch.
@@ -76,6 +77,13 @@ drawings (coordinate with the tools-frame session). Send the sheet for Tim BEFOR
 | G4 | worktree-agent-a144b352413d1e275 | 7238dc9b | wrong rows, protractors, about 25 misleading, pairs | clocks uncommitted; about 26 misleading rows; tests |
 | G5 | worktree-agent-a854b595383a6088e | dd2acb61 | about 60 rows (all wrong), 6 assessments, pairs | 3 re-renders; 2 rung assessments |
 Pushed (Tim, 4 Dec) as picture-fixes-k, picture-fixes-g1 ... picture-fixes-g5; not merged.
+
+## G2: left
+- 26 after pictures still wrong, mostly sheet drawings that stay small because the sheet renderer caps picture size (jugs, rulers,
+  dials, line plots, meter stick, sort tables, clocks); 2 board items need a player change (no scale or chart on the board).
+  Full list: the G2 eye-check report (lesson / place / what is wrong) is summarized in this list's categories.
+- G2 length-and-perimeter assessment (G2.MD.1): main's rebuilt copy kept; re-run it from the picture-fixed defs later.
+- About 40 warm-up and check clocks are still 21 to 33 mm on paper (box size set by the sheet renderer).
 
 ## G1: left
 - About 60 No-writing hold-up boards show no picture: the one-line `nopencil.js` fix for the player owner (see Questions).
