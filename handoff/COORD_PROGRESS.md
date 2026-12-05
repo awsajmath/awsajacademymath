@@ -6,7 +6,7 @@
 - Main passes every merge-rule test (5 Dec, after 63820fb06): menus 110/0, lessonlist 3057/0, paper_player 134/0, papers_land 3939/0, home 144/0, guide_tabs 660/0, probsteps 172/0, check_guide3 0, escape_scan 0, publish --check OK. cards_test has 32 old PK fails (also on main).
 - Old sessions cannot attach awsajmath (same repo name). Some push through the old timjmills URL redirect, some get 403. Start ALL new work in new sessions with awsajmath/awsajacademymath as the source.
 - Everything from these sessions is in main: lesson-errors-4, tools-frame, player-requests, paper-pilot, cpv-lesson-fixes (+ scripts), cards-complete, domain-old-look, assessment-player, regen-engine-2, regen-strands, guide3, ops-algebra-strand, us-titles-wording, audit-assessments, warmups-ladder, stations-mockups.
-- picture-fixes (session_013pHDnMiwiQbcm1jsfV6TfC): G2 work SAVED on branch picture-fixes (bd85449be, pushed via the old URL redirect) but not ready: G2 re-render in progress. It will merge main, run the full test list and report. G3/G4/G5 branches conflict heavily with main; same route after G2.
+- picture-fixes G2 MERGED 5 Dec (d37071258): all merge-rule tests pass. 26 G2 pairs still wrong (sheet renderer caps pictures), listed in the picture-fixes STATUS.md. G3/G4/G5: NEXT_JOBS.md job 4.
 - grids MERGED 5 Dec (ad1de0198): grid slides in 11 coordinate lessons, calc_grid_test 1027/0.
 - Waiting: warmups-all (Tim's own session), then warmups-fitloop-2 on top.
 - Stations: Tim picked A with the 5 Dec decisions (SPED_ELL_DECISIONS.md "Stations timing"). Not built: start a new session for it.
