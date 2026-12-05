@@ -365,6 +365,7 @@ html.aplus .ap-sl{display:grid;grid-template-columns:96px 130px 40px;align-items
 html.aplus .ap-sl input[type=range]{width:130px;height:26px;margin:0;accent-color:var(--c-acc);touch-action:none;cursor:pointer}
 html.aplus .ap-sl output{font-size:13px;color:var(--c-ink);text-align:right;font-variant-numeric:tabular-nums}
 html.aplus .ap-sls.mgd .ap-sl{grid-template-columns:96px 1fr 40px}
+html.aplus.ap-penpop-on #pspop{bottom:var(--ap-penpop-b,0px)!important}
 html.aplus .ap-sz{width:var(--tap);height:var(--tap);border-radius:14px;border:2px solid var(--c-line);background:var(--c-panel);display:flex;align-items:center;justify-content:center;flex:none}
 html.aplus .ap-sz.on{border-color:var(--c-acc);background:var(--c-acc-soft)}
 html.aplus .ap-sz i{display:block;border-radius:50%;background:var(--c-ink)}

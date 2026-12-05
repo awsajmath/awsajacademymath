@@ -590,6 +590,12 @@
       studentIntro: ''
     };
     if (nav) L.partsNav = nav;
+    // Show answer from the student view (Tim, 5 Dec, night): a warm-up, homework, exit ticket or review paper the teacher
+    // shows from the lesson opens its key view at the same question with the answer shown. The student view itself still
+    // holds no answer. An assessment or quiz never does this (its key view is opened on purpose).
+    if (!isKey && !/assess|quiz|preskills/i.test(A.kind || '') && F.items.some(it => it.answer != null && it.answer !== '')) {
+      const ku = new URL(location.href); ku.searchParams.set('view', 'key'); ku.hash = ''; L.paper.keyUrl = ku.pathname + ku.search;
+    }
     // the Sheet view and Print: the paper's PDF when it has one; otherwise the printable paper (or key) this player builds
     // from the same file (print view below; the URL ends in sheet.html so the player treats it as an HTML sheet)
     const pf = isKey ? F.key || F.paper : F.paper;

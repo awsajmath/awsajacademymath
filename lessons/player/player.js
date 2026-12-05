@@ -224,8 +224,9 @@
     if (!slides[cur].dataset.unclip) { slides[cur].dataset.unclip = '1'; unclipSvgs(slides[cur]); fitSvgs(slides[cur]); }
     $('count').textContent = (cur + 1) + ' / ' + slides.length;
     const a = slides[cur].querySelector('.answer');
-    const ab = $('ansBtn'); ab.style.display = a ? '' : 'none'; ab.innerHTML = LUW('eye', 'Answer');
     if (a) a.hidden = true;
+    try { if (window.AwsajMagic && window.AwsajMagic.ans) window.AwsajMagic.ans.reset(); } catch (e) { }
+    syncAns();
     $('notes').innerHTML = NOTES[cur] || '';   // notes are HTML (stacked fractions)
     pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked')));
     guideWhole = false; fitSlide(slides[cur]); redraw(); renderPieces(); renderGuide(); store('pos', cur);
@@ -730,6 +731,7 @@
     size = Math.max(0, Math.min(2, n));
     try { localStorage.setItem('awsajPlayer:penSize', String(size)); localStorage.removeItem('awsajPlayer:penW'); } catch (e) { }
     penW = null;                              // the Size slider starts again from the Settings size
+    try { window.dispatchEvent(new Event('awsaj:pensize')); } catch (e) { }
     document.querySelectorAll('.sz').forEach(b => b.classList.toggle('on', +b.dataset.sz === size));
     if (tool === 'point') setTool('pen'); else if (typeof syncPal === 'function') syncPal();
   }
@@ -818,10 +820,24 @@
   })));
   $('pkUp').onclick = () => stepProblem(-1); $('pkDn').onclick = () => stepProblem(1);
   $('pkBig').onclick = () => { if (pop >= 0) return closePop(); if (!openPop(pick >= 0 ? pick : 0)) toast('The big view is for a slide with several problems: tap a problem there.'); };
-  $('ansBtn').onclick = () => {
-    const a = slides[cur].querySelector('.answer'); if (!a) return;
-    a.hidden = !a.hidden; $('ansBtn').innerHTML = a.hidden ? LUW('eye', 'Answer') : LUW('eye-off', 'Hide');
-  };
+  /* Show answer (Tim, 5 Dec, night): the slide's answer line, or (magic.js) the answers of the problems on screen, on any
+     slide, the You Do pop-up or a sheet (PDF view) page. Off only where no problem on screen has an answer. */
+  function MANS() { return window.AwsajMagic && window.AwsajMagic.ans; }
+  function ansHas() { const m = MANS(); try { if (m) return m.has(); } catch (e) { } return mode === 'slides' && !!slides[cur].querySelector('.answer'); }
+  function ansShown() { const m = MANS(); try { if (m) return m.shown(); } catch (e) { } const a = slides[cur].querySelector('.answer'); return !!a && !a.hidden; }
+  function syncAns() {
+    const ab = $('ansBtn'); if (!ab) return;
+    const has = ansHas(), on = has && ansShown();
+    ab.style.display = has ? '' : 'none';
+    const h = on ? LUW('eye-off', 'Hide') : LUW('eye', 'Answer'); if (ab.innerHTML !== h) ab.innerHTML = h;
+  }
+  function ansToggle() {
+    const m = MANS();
+    if (m) { try { m.toggle(); } catch (e) { console.warn('answer', e); } }
+    else { const a = slides[cur].querySelector('.answer'); if (a) a.hidden = !a.hidden; }
+    syncAns();
+  }
+  $('ansBtn').onclick = ansToggle;
   const notesEl = $('notes');
   $('notesBtn').onclick = () => notesEl.style.display = notesEl.style.display === 'block' ? 'none' : 'block';
   // full screen; inside an embed (Google Sites) the browser can refuse it, so the lesson then opens in its own tab
@@ -2312,7 +2328,7 @@
     else if (e.key === 'p') setTool('pen'); else if (e.key === 'h') setTool('hl'); else if (e.key === 'e') setTool('eraser');
     else if (e.key === 'Escape') { if (!closePop()) setTool('point'); }
     else if (e.key === 'Enter' && mode === 'slides' && popList().length) { e.preventDefault(); $('pkBig').click(); } else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
-    else if (e.key === 'f') $('fs').click(); else if (e.key === 'a' && mode === 'slides') $('ansBtn').click();
+    else if (e.key === 'f') $('fs').click(); else if (e.key === 'a') ansToggle();
     else if (e.key === 's') $('modeBtn').click(); else if (e.key === 'g') toggleGuide(); else if (e.key === 'k') openFb(); else if (e.key === 'x') extraPractice();
     else if (e.key === 'z' && (e.ctrlKey || e.metaKey)) $('undo').click();
     else if (e.key === '[') setSize(size - 1); else if (e.key === ']') setSize(size + 1);
@@ -2347,6 +2363,7 @@
     openPop, closePop, openGen, fitPop: () => fitPop(), btnCol: sec => btnCol(sec), refit: () => { try { fitSlide(slides[cur]); } catch (e) { } }, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
     inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; } }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
+    answer: { has: ansHas, shown: ansShown, toggle: ansToggle, sync: () => syncAns() },
     color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },

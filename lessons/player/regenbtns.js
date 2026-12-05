@@ -288,6 +288,7 @@
     card.innerHTML = `<div class="rg-bar ${level}"><span>${LEVEL[level]} <small>${esc(p.gradeLabel)} · like ${esc((GP[m.q] || {}).label || 'this problem')}</small></span><span class="rg-code" title="Version code">${esc(p.code)}</span></div>` +
       `<div class="rg-body">${window.AwsajRegenView.problemHTML(p, { scale: 1, avail: 760 })}</div>`;
     card.dataset.type = m.type; card.dataset.level = level; card.dataset.code = p.code;
+    card._rg = p;                                   // Magic answer (magic.js) draws the key from it
     // the view's own buttons: step from the problem shown
     const tools = document.createElement('span'); tools.className = 'rgb rgb-head';
     tools.innerHTML = (Rg.canEasier(p) ? btnHTML('easier') : '') + btnHTML('same') + (Rg.canHarder(p) ? btnHTML('harder') : '') + btnHTML('practice');

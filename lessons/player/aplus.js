@@ -1200,7 +1200,7 @@
       if (c === 'print') setTimeout(() => NAV.openPrint && NAV.openPrint(), 30);
       if (c === 'whole') { activate('guide'); const w = $('#gWhole'); if (w) w.click(); }
       if (c === 'notes') { if (view !== 'slides') setView('slides'); $('#notesBtn').click(); }
-      if (c === 'answer') { if (view === 'slides') $('#ansBtn').click(); else toast('The answer button is for the slides.'); renderPos(); }
+      if (c === 'answer') { $('#ansBtn').click(); renderPos(); }
       if (c === 'extra') { P.extraPractice(); setTimeout(renderBits, 60); }
       if (c === 'big') { if (view !== 'slides') setView('slides'); setTimeout(() => $('#pkBig').click(), 150); }
       if (c === 'pd') { let T = null; try { T = window.top !== window && window.top.AwsajPD; } catch (x) { } if (T) T.show('deck'); else location.href = new URL('../../pd-mode.html?show=site&u=' + encodeURIComponent(location.pathname + location.search + location.hash), location.href).href; }
@@ -1297,9 +1297,10 @@
       $$('#apTeach .ap-mgc, #apTeach .ap-mga').forEach(b => { b.disabled = noMagic; b.dataset.t0 = b.dataset.t0 || b.title; b.title = noMagic ? 'Magic pens are off: this lesson\'s sheet is a PDF only' : b.dataset.t0; });
       if (noMagic && MG && MG.mode()) { MG.off(); syncInk(); }
       pdfNote.classList.toggle('on', noMagic);
-      const ans = $('#stage section.on .answer');
-      $('#apHdrAns').hidden = view !== 'slides' || !ans;
-      if (ans) $('#apHdrAns').innerHTML = ic(ans.hidden ? 'eye' : 'hide') + `<span class="bl">${ans.hidden ? 'Answer' : 'Hide'}</span>`;
+      // Show answer: any slide, pop-up or sheet (PDF view) page with an answer (player.js answer, magic.js)
+      const AN = P.answer, ansHas = AN ? AN.has() : !!$('#stage section.on .answer'), ansOn = ansHas && (AN ? AN.shown() : !$('#stage section.on .answer').hidden);
+      $('#apHdrAns').hidden = !ansHas;
+      if (ansHas) { const hh = ic(ansOn ? 'hide' : 'eye') + `<span class="bl">${ansOn ? 'Hide' : 'Answer'}</span>`; if ($('#apHdrAns').innerHTML !== hh) $('#apHdrAns').innerHTML = hh; }
       $('#apHdrXp').hidden = $('#xpBtn').hidden;
       const ct = ($('#fbCt') || {}).textContent || ''; $('#apFbB .ct').textContent = ct.trim();
     }
@@ -1349,6 +1350,9 @@
       if (sbPen && penPop.offsetWidth) penPop.style.left = Math.max(8, Math.min(cl.left + cl.width / 2 - penPop.offsetWidth / 2, innerWidth - penPop.offsetWidth - 8)) + 'px';   // whole on screen
       const on = m !== 'point';
       penPop.classList.toggle('on', on);
+      // the Steps pop-up (probsteps.js) ends above this bar, so the bar never covers the step (Tim, 5 Dec, night)
+      if (on && penPop.offsetHeight) document.documentElement.style.setProperty('--ap-penpop-b', Math.round((parseFloat(getComputedStyle(penPop).bottom) || 0) + penPop.offsetHeight + 6) + 'px');
+      document.documentElement.classList.toggle('ap-penpop-on', on);
       const off = on && !sbPen ? PENOFF : 0;
       if (off !== penOff) { penOff = off; schedule(); }
     }
@@ -1375,6 +1379,7 @@
       syncInk();
     });
     new MutationObserver(syncInk).observe(body, { attributes: true, attributeFilter: ['class'] });
+    window.addEventListener('awsaj:pensize', syncInk);       // [ and ] or Settings: the Size slider follows
     $('#apFbB').onclick = () => $('#fbBtn').click();
 
     /* ================================================================ header, drawer, settings */
