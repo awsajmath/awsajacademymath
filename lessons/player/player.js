@@ -89,6 +89,17 @@
 </div>`);
 
   const slides = [...document.querySelectorAll('#stage section')];
+  // You Do rows with a drawing: the rendered .q is a flex column (words over the drawing), so each text run and fraction
+  // of the words was its own stacked line ("Find / 1/2 / + / 1/4"). Keep the words before the drawing in one line box.
+  function yqWrap(root) {
+    root.querySelectorAll('.ylist li.ypic > .q, .ylist li.ypicw > .q').forEach(q => {
+      const mini = q.querySelector(':scope > .ymini'); if (!mini || q.querySelector(':scope > .yq')) return;
+      const lead = []; for (let n = q.firstChild; n && n !== mini; n = n.nextSibling) lead.push(n);
+      if (!lead.some(n => n.nodeType === 1 || n.nodeValue.trim())) return;
+      const w = document.createElement('span'); w.className = 'yq'; q.insertBefore(w, lead[0]); lead.forEach(n => w.appendChild(n));
+    });
+  }
+  yqWrap(document);
   const stage = $('stage'), ink = $('ink'), ctx = ink.getContext('2d');
   const manip = $('manip'), paper = $('paper');
   let cur = 0, tool = 'point', color = '#111111', scale = 1, mode = 'slides';
@@ -385,11 +396,15 @@
   function fillList(area) {
     const inn = area.querySelector(':scope > .fillin'), A = slideRect(area);
     let k = 1;
+    yqWrap(inn);
+    // a no-wrap answer line (.yw) wider than the whole area at full size can never fit by shrinking: let it wrap
+    inn.querySelectorAll('.ylist .yw[data-fillws]').forEach(e => { e.style.whiteSpace = ''; delete e.dataset.fillws; });
     inn.querySelectorAll('.ylist > li svg[data-fillmh]').forEach(e => { e.style.maxHeight = ''; delete e.dataset.fillmh; });
     const set = () => { inn.style.zoom = k; inn.style.width = (A.w / k) + 'px'; inn.style.height = (A.h / k) + 'px'; };
     const rows = [...inn.querySelectorAll('.ylist > li')];
     const over = li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4 ? r.h / i.h : 0; };
     set();
+    inn.querySelectorAll('.ylist .yw').forEach(e => { const r = slideRect(e); if (r.w > A.w) { e.style.whiteSpace = 'normal'; e.dataset.fillws = '1'; } });
     for (let n = 0; n < 24 && k > FILL_MIN; n++) {
       // too big: a row's ink taller than the row, or the list's ink past the area (ink, not scroll sizes: line boxes overhang)
       const all = inkBox(inn);

@@ -16,7 +16,9 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
 const wait = ms => new Promise(r => setTimeout(r, ms));
 // lessons measured on every slide (one per grade band, and the ones Tim named)
 const LESSONS = ['g3-represent-numbers-to-1000', 'g3-represent-numbers-to-10000', 'pk-compare-length', 'k-build-and-draw-shapes',
-  'g1-10-more-10-less', 'g2-flexible-partitioning-of-numbers-to-1000', 'g4-reflection-in-horizontal-and-vertical-lines', 'g5-percentages-missing-values'];
+  'g1-10-more-10-less', 'g2-flexible-partitioning-of-numbers-to-1000', 'g4-reflection-in-horizontal-and-vertical-lines', 'g5-percentages-missing-values',
+  // You Do answer lists: fractions and drawings in a row (words were one stacked line per run), a long no-wrap True/False row
+  'g5-add-and-subtract-simple-fractions', 'g4-follow-a-given-rule-to-extend-a-number-pattern'];
 // named slides: the picture at least this share of the height (beside the words) or of the width (under them); on main
 // (5 Dec) Count the candies was 0.68 of the height under the words, the bags 0.83 of the width; the dice slide meets the rule
 const RULE = [['g3-represent-numbers-to-1000', 7, 0.76], ['g1-four-operations-with-mass', 9, 0.83], ['pk-compare-length', 7, 0.85]];

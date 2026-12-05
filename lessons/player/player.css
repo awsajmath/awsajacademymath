@@ -529,3 +529,5 @@ body.fill .filllist .fillin .ylist.ans li{font-size:48px;margin-top:0}body.fill 
 body.fill .fillin .chips{width:680px;gap:26px}body.fill .fillin .chip{font-size:40px}
 body.fill .fillin .chip .arw{font-size:36px}body.fill .fillin .chip .arw span{font-size:42px}body.fill .fillin .chip .arw i{font-size:30px}
 body.fill .fillcell .aval{font-size:60px}
+/* You Do rows with a drawing: the words before the drawing stay one line box (player.js yqWrap) */
+.ylist li.ypic > .q > .yq{display:block;text-align:center;max-width:100%}.ylist li.ypicw > .q > .yq{flex:0 1 auto;min-width:0}
