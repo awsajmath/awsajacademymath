@@ -7,7 +7,9 @@
      the front and a full page of fluency on the back (the grade's fluency ladder at the lesson's level); the lesson
      sheet, the homework or IXL are teacher options.
    About 45 minutes: 3 groups x 15 (15 / 18 / 20), or 2 groups x about 22. Opened from Today and Parts (AwsajHome) and
-   by the link index.html#stations=<lesson folder>. Settings are kept on this device (localStorage "awsaj_stations"). */
+   by the link index.html#stations=<lesson folder>. Settings are kept on this device (localStorage "awsaj_stations").
+   The round timer is the shared one (lessons/player/stationtimer.js, window.AwsajStationTimer, loaded first by
+   index.html): the lesson player shows the same settings and the same running round. */
 (function () {
   "use strict";
   var KEY = "awsaj_stations";
@@ -16,9 +18,7 @@
   function put(k, v) { try { localStorage.setItem(k, v); } catch (e) { } }
   function opts() { var o = {}; try { o = JSON.parse(get(KEY, "{}")) || {}; } catch (e) { } return { groups: o.groups === 2 ? 2 : 3, min: [15, 18, 20, 22].indexOf(o.min) >= 0 ? o.min : 15, work: ["warmup", "sheet", "homework", "ixl"].indexOf(o.work) >= 0 ? o.work : "warmup" }; }
   function Ic(n, s) { return typeof MaIc === "function" ? h(MaIc, { n: n, s: s || 18 }) : null; }
-  var COL = { L: "#1A1614", S: "#0F7C7A", I: "#6B4FBB" };
-  var NAME = { L: "Lesson", S: "Small group instruction", I: "Independent practice" };
-  var ROT = { 3: [["L", "S", "I"], ["I", "L", "S"], ["S", "I", "L"]], 2: [["L", "I"], ["I", "L"]] };
+  var ST = window.AwsajStationTimer, COL = ST.COL, NAME = ST.NAME, ROT = ST.ROT;
 
   // ---------- data: a lesson's page (window.LESSON), its papers, the lesson before it, the fluency ladder
   var CACHE = {};
@@ -101,27 +101,17 @@
   }
   function Say(p) { return h("div", { className: "sx-say" }, p.lines.length ? p.lines.map(function (x, i) { return h("p", { key: i }, "“" + x + "”"); }) : h("p", null, "The slide guide has this lesson's words.")); }
   function Rt(p) { return h("ol", { className: "sx-rt" }, p.steps.map(function (x, i) { return h("li", { key: i }, h("b", null, x[0]), h("span", null, x[1])); })); }
-  function fmt(s) { s = Math.max(0, Math.ceil(s)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+  var fmt = ST.fmt;
 
   function Stations(props) {
-    var L = props.L, d = useAll(L), o0 = React.useState(opts), o = o0[0], setO = o0[1];
-    var set = function (k, v) { var n = Object.assign({}, o); n[k] = v; if (k === "groups" && v === 3 && n.min === 22) n.min = 15; if (k === "groups" && v === 2 && n.min === 15) n.min = 22; setO(n); put(KEY, JSON.stringify(n)); reset(); };
-    // the timer: Start counts down the round; at 0 "Time is up", and the rotation moves to the next round
-    var t0 = React.useState({ round: 0, left: o.min * 60, run: false, up: false }), T = t0[0], setT = t0[1];
-    var tick = React.useRef(null), endAt = React.useRef(0);
-    var reset = function () { clearInterval(tick.current); setT({ round: 0, left: opts().min * 60, run: false, up: false }); };
-    var start = function () {
-      clearInterval(tick.current);
-      var left = T.up ? o.min * 60 : T.left; endAt.current = Date.now() + left * 1000;
-      setT(function (x) { return Object.assign({}, x, { run: true, up: false, left: left }); });
-      tick.current = setInterval(function () {
-        var l = (endAt.current - Date.now()) / 1000;
-        if (l <= 0) { clearInterval(tick.current); setT(function (x) { var last = x.round >= o.groups - 1; return { round: last ? x.round : x.round + 1, left: o.min * 60, run: false, up: true, done: last }; }); }
-        else setT(function (x) { return Object.assign({}, x, { left: l }); });
-      }, 250);
-    };
-    var pause = function () { clearInterval(tick.current); setT(function (x) { return Object.assign({}, x, { run: false }); }); };
-    React.useEffect(function () { return function () { clearInterval(tick.current); }; }, []);
+    var L = props.L, d = useAll(L), o0 = React.useState(opts), setO = o0[1];
+    // the timer (shared with the lesson player): Start counts down the round; at 0 "Time is up", and the rotation moves
+    // to the next round. The round is kept by its end time, so a reload or the player shows the same one.
+    var t0 = React.useState(ST.state), T = t0[0], setT = t0[1];
+    React.useEffect(function () { return ST.subscribe(setT); }, []);
+    var o = Object.assign({}, o0[0], { groups: T.groups, min: T.min });
+    var set = function (k, v) { if (k === "work") { var n = Object.assign(opts(), { work: v }); setO(n); put(KEY, JSON.stringify(n)); } else ST.setOpt(k, v); };
+    var reset = function () { ST.reset(); }, start = function () { ST.start(); }, pause = function () { ST.pause(); };
     React.useEffect(function () { var k = function (e) { if (e.key === "Escape") props.onClose(); }; document.addEventListener("keydown", k); return function () { document.removeEventListener("keydown", k); }; }, []);
     var Ld = d && d.Ld, P = d && d.P, Pd = d && d.Pd, pj = d && d.pj, gid = L.grade || (Ld && Ld.grade) || "";
     var slug = String(L.path).replace(/\/$/, "").split("/").pop();
