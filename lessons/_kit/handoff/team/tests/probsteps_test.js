@@ -14,7 +14,7 @@ const PORT = +(process.argv[2] || 8977), SHOTS = process.argv[3] || '';
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 const wait = ms => new Promise(r => setTimeout(r, ms));
-const CASES = [['g2-compare-numbers-to-1000', 'g2'], ['g3-add-two-4-digit-numbers-one-exchange', 'g3'], ['g1-numbers-to-20', 'g1'], ['g2-add-and-subtract-10s', 'g2-multi']];
+const CASES = [['g2-compare-numbers-to-1000', 'g2'], ['g3-add-two-4-digit-numbers-one-exchange', 'g3'], ['g1-add-two-2-digit-numbers-across-a-10', 'g1'], ['g2-add-and-subtract-10s', 'g2-multi']];
 
 // in the page: the view of the step shown now
 const VIEW = () => {
