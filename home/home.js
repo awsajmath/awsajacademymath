@@ -790,11 +790,11 @@
       })),
       pj == null ? h("p", { className: "hm-sub2", style: { padding: "0 20px" } }, "Checking the papers…") : null);
   }
-  var partsHost = null, partsRoot = null;
+  var partsHost = null, partsRoot = null, partsL = null;      // partsL: the lesson whose Parts are open (home/fulllink.js)
   function openParts(L) {
     if (!partsHost) { partsHost = document.createElement("div"); partsHost.id = "maPartsHost"; document.body.appendChild(partsHost); partsRoot = ReactDOM.createRoot(partsHost); }
-    var back = document.activeElement;
-    var close = function () { partsRoot.render(null); try { if (back && back.focus) back.focus(); } catch (e) { } };
+    var back = document.activeElement; partsL = L;
+    var close = function () { partsL = null; partsRoot.render(null); try { if (back && back.focus) back.focus(); } catch (e) { } };
     partsRoot.render(h(React.Fragment, null, h("div", { className: "hm-scrim", onClick: close }), h(PartsDialog, { key: L.path + "|" + Date.now(), L: L, onClose: close })));
   }
   // Teach + Parts for one lesson; big on the Today card, normal in lists (class ll-b, the lesson rows' buttons)
@@ -807,5 +807,5 @@
       big && window.AwsajStations ? h("button", { type: "button", className: "hm-btn hm-stations", "data-act": "stations", "aria-haspopup": "dialog", title: "Stations: lesson, small group instruction, independent practice, with the rotation and a timer", onClick: function () { AwsajStations.open(L); } }, Ic("group", 22), "Stations") : null);
   }
 
-  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, TeachParts: TeachParts, gradeSeq: gradeSeq, ivSeq: ivSeq, place: place, taughtAt: taughtAt, groupPlan: groupPlan, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
+  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, partsLesson: function () { return partsL; }, TeachParts: TeachParts, gradeSeq: gradeSeq, ivSeq: ivSeq, place: place, taughtAt: taughtAt, groupPlan: groupPlan, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
 })();

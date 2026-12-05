@@ -58,6 +58,8 @@ body:not(.long) .l{display:none} body.long .s{display:none}
 <section class="l"><h2>Exit ticket</h2><ol class="q"><li><span class="n">1</span><div><p>Huda runs 45 laps on Monday. On Tuesday Huda runs 8 laps more. Find the laps altogether.</p><p class=a>Answer: <b>Tuesday 45 + 8 = 53. Altogether 45 + 53 = 98 laps.</b></p></div></li><li><span class="n">2</span><div><p>Two numbers have a total of 3,500. One number is 900. Find the difference between the numbers.</p><p class=a>Answer: <b>The other number is 2,600. Difference 2,600 − 900 = 1,700.</b></p></div></li></ol></section>
 </div>
 </main>
+<script src="../player/fullscreen-link.js"></script>
+<script>/* the full-screen link (Tim, 5 Dec): the new tab keeps Short or Long */ if (window.AwsajFullLink) AwsajFullLink.keepKeys(['awsajGroup:len']);</script>
 <script>/* Short | Long (Tim, 29 Nov): Short = one page for a rotation; Long = the whole group lesson. Remembered on this device. */
 (function(){var k='awsajGroup:len';function set(v){document.body.classList.toggle('long',v==='long');document.querySelectorAll('[data-len]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.len===v));});try{localStorage.setItem(k,v);}catch(e){}}
 var v='short';try{v=localStorage.getItem(k)||'short';}catch(e){}set(v);document.querySelectorAll('[data-len]').forEach(function(b){b.onclick=function(){set(b.dataset.len);};});})();</script>

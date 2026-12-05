@@ -58,6 +58,8 @@ body:not(.long) .l{display:none} body.long .s{display:none}
 <section class="l"><h2>Exit ticket</h2><ol class="q"><li><span class="n">1</span><div><p>A rectangle is 5 cm by 3 cm. Enlarge it by scale factor 4. Find the new sides.</p><p class=a>Answer: <b>20 cm by 12 cm</b></p></div></li><li><span class="n">2</span><div><p>Shape J was enlarged by scale factor 3. One side of J is 9 cm. How long was the original side?</p><p class=a>Answer: <b>3 cm (9 ÷ 3)</b></p></div></li></ol><p><b>Watch for:</b> Adding the scale factor. Response: “Scale factor 2 means 2 times as long: × 2, not + 2.”</p></section>
 </div>
 </main>
+<script src="../player/fullscreen-link.js"></script>
+<script>/* the full-screen link (Tim, 5 Dec): the new tab keeps Short or Long */ if (window.AwsajFullLink) AwsajFullLink.keepKeys(['awsajGroup:len']);</script>
 <script>/* Short | Long (Tim, 29 Nov): Short = one page for a rotation; Long = the whole group lesson. Remembered on this device. */
 (function(){var k='awsajGroup:len';function set(v){document.body.classList.toggle('long',v==='long');document.querySelectorAll('[data-len]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.len===v));});try{localStorage.setItem(k,v);}catch(e){}}
 var v='short';try{v=localStorage.getItem(k)||'short';}catch(e){}set(v);document.querySelectorAll('[data-len]').forEach(function(b){b.onclick=function(){set(b.dataset.len);};});})();</script>

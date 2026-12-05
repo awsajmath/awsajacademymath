@@ -87,6 +87,7 @@ h2.sec{font-size:16px;margin:20px 0 8px}
     </div>
   </div>
 </main>
+<script src="player/fullscreen-link.js"></script>
 <script>
 (function () {
   'use strict';
@@ -119,10 +120,12 @@ h2.sec{font-size:16px;margin:20px 0 8px}
   const match = (r, f) => (!f.type || r.type === f.type) && (!f.grade || r.grade === f.grade) && (!f.lesson || r.lesson === f.lesson) &&
     (!f.tool || r.tool === f.tool) && (!f.tag || r.tags.includes(f.tag)) && (r.local || f.status === 'all' || r.status === f.status) &&
     (!f.text || (r.note + ' ' + r.problemLabel + ' ' + r.problemText + ' ' + r.name + ' ' + r.title).toLowerCase().includes(f.text));
+  // filters from the URL (?type, status, q; the full-screen link adds grade, lesson, tool, tag): set once their options exist
+  const WANT = {};
   function fillSelect(sel, values, labelOf) {
-    const v = sel.value, first = sel.options[0].outerHTML;
+    const v = sel.value || WANT[sel.id] || '', first = sel.options[0].outerHTML;
     sel.innerHTML = first + [...new Set(values.filter(Boolean))].sort().map(x => `<option value="${esc(x)}">${esc(labelOf ? labelOf(x) : x)}</option>`).join('');
-    if ([...sel.options].some(o => o.value === v)) sel.value = v;
+    if ([...sel.options].some(o => o.value === v)) { sel.value = v; delete WANT[sel.id]; }
   }
   function options() {
     const all = rows.concat(localRows), titles = {};
@@ -244,6 +247,10 @@ ${r.reply ? `<div class="ptext">Reply: ${esc(r.reply)}</div>` : ''}
   $('fClear').onclick = () => { ['fType', 'fGrade', 'fLesson', 'fTool', 'fTag', 'fText'].forEach(id => $(id).value = ''); render(); };
   const qs = new URLSearchParams(location.search);
   [['type', 'fType'], ['status', 'fStatus'], ['q', 'fText']].forEach(([k, id]) => { if (qs.get(k)) $(id).value = qs.get(k); });
+  [['grade', 'fGrade'], ['lesson', 'fLesson'], ['tool', 'fTool'], ['tag', 'fTag']].forEach(([k, id]) => { if (qs.get(k)) WANT[id] = qs.get(k); });
+  // the full-screen link (player/fullscreen-link.js): the new tab shows the same filters
+  if (window.AwsajFullLink) AwsajFullLink.addState(() => ({ query: { type: $('fType').value || null, grade: $('fGrade').value || null, lesson: $('fLesson').value || null,
+    tool: $('fTool').value || null, tag: $('fTag').value || null, status: $('fStatus').value !== 'open' ? $('fStatus').value : null, q: $('fText').value.trim() || null }, hash: '' }));
   load();
 })();
 </script>
