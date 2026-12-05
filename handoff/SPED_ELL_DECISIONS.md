@@ -472,3 +472,7 @@ Many Steps runs are placeholders (generic dots, a "?" box or a number badge inst
 ## Tally marks Steps (Tim, 5 Dec)
 
 The Steps run for "Count the tally marks" must show the problem's own tally marks large in the centre, with a large number beside them that changes as each mark is made or counted (gate of 5 → 5, next mark → 6, next → 7), so the tally visibly equals the number. Then the answer goes in the box. No dots or stand-in pictures. The same pattern (real objects in the centre, plus a big running number) applies to every counting-type Steps run.
+
+## Steps visuals match the problem (Tim, 5 Dec)
+
+Every Steps run uses the problem's own picture: the same objects, count, arrangement and kind of picture. The audit flags any mismatch in type, count or layout and fixes it.
