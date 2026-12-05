@@ -80,11 +80,33 @@ section.ps-playing>.ps-layer.ps-inplace{top:0;left:0;right:0;bottom:0;border-rad
 .ps-ctl button:focus-visible,.ps-head .ps-x:focus-visible{outline:calc(3px * var(--psu)) solid #FFC400;outline-offset:2px}
 .ps-ctl .ps-over,.ps-ctl .ps-x,.ps-head .ps-x{border-color:#5F6B7A;color:#3A4350}
 .ps-of{font:700 calc(20px * var(--psu)) Lexend,Andika,sans-serif;color:#222;min-width:calc(130px * var(--psu));text-align:center}
+/* the buttons sit in the title bar (above any pen menu) */
+.ps-head{flex-wrap:wrap}
+.ps-head .ps-ctl{flex:none;border:0;background:none;padding:0;margin-left:auto}
 /* the full-screen pop-up (a small problem): the big view's look */
-#pspop{position:fixed;inset:0;z-index:65;background:rgba(0,0,0,.45);display:flex;align-items:stretch;justify-content:center;padding:12px}
+/* the pop-up leaves the toolbar at the bottom free (probsteps.js placePop sets its bottom); above the classic Guide (44),
+   below the pen palette (48), the A+ pen menu (46 .ap-pop), the bars (50, 60) and More (70) */
+#pspop{position:fixed;inset:0;z-index:45;background:rgba(0,0,0,.45);display:flex;align-items:stretch;justify-content:center;padding:12px}
 #pspop .ps-layer{--psf:30px;width:100%;max-width:1340px;border:6px solid #FFC400;border-radius:18px;box-shadow:0 0 30px rgba(255,196,0,.6);overflow:hidden}
 #pspop .ps-head{font-size:24px;min-height:56px;background:#C0392B;color:#fff;border-bottom:0}
 #pspop .ps-head small{color:#FDE7E4}
 #pspop .ps-head .ps-x{background:#fff;color:#C0392B;border-color:#fff}
+#pspop .ps-head{flex-wrap:wrap;padding-top:4px;padding-bottom:4px}
+#pspop .ps-head .ps-ctl{margin-right:8px}
+#pspop .ps-head .ps-ctl button{border-color:#fff}
+#pspop .ps-head .ps-ctl button:disabled{opacity:.55}
+#pspop .ps-head .ps-of{color:#fff}
+#pspop .ps-head .ps-ctl .ps-next{background:#1565C0;border-color:#fff}
 #pspop .ps-svg{max-height:calc(100vh - 360px);min-height:120px}
 #pspop .ps-multi .ps-svg,#pspop .ps-layer.ps-multi .ps-svg{max-height:calc((100vh - 400px) / 2)}
+/* the PDF (sheet) view: our own corner at the sheet problem's top right (or beside the page), like .rgb.rgb-sheet */
+.psb.psb-sheet{flex-direction:row;z-index:6}
+.rgb.rgb-sheet>.ps-sbtn{order:-1}
+.psb.psb-out .rgb-c{font-size:calc(8.5px * var(--rgu));max-width:calc(44px * var(--rgu));overflow:hidden}
+@media print{.psb-sheet,.ps-sbtn{display:none!important}}
+/* pen ink on the steps (one canvas per open steps view, above the picture and notes; it scrolls with them) */
+.ps-scroll{position:relative}
+.ps-ink{position:absolute;left:0;top:0;z-index:4;display:block;pointer-events:none}
+body.inking .ps-ink{pointer-events:auto;cursor:crosshair;touch-action:none}
+/* in place: the slide's own ink waits under the steps (it is back when they close) */
+body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}

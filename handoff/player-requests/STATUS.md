@@ -43,6 +43,23 @@ Branch `player-requests`, from origin/main after simplify-player landed.
    Problems still without steps: `probsteps_missing.md`. Test `probsteps_test.js`. Screenshots `8-steps-*.png`.
    Not yet: the PDF view, pen ink per step, the Guide panel following the steps (hooks: `probsteps:step`, `AwsajSteps`).
 
+10. **Steps on the problem, part 2: the PDF view and the pen** (`probsteps.js`, `probsteps.css`, small hooks in
+   `player.js`, `magic.js`, `regenbtns.js`; `PROBSTEPS.md`). PDF view: a Steps button on each sheet problem with steps,
+   inside its Regenerate cluster (first) or a corner of its own with the same look and place (beside the page, named for
+   the problem, where it would touch the problem). It never draws on the sheet: it opens the matching slide problem in
+   the pop-up and plays its steps there (same engine, pictures, colors); a sheet problem with no slide problem is built
+   from its own data (paper item, guide steps or Regenerate match). Close returns to the sheet at the same page and
+   scroll, its pen marks kept. Counts (all 935 lessons with a sheet): 14,520 sheet problems with Steps (3 of them from
+   their own data: no slide problem), 1,496 without (by grade with / without: PK 1,022 / 3, K 1,775 / 93, G1 2,077 / 118,
+   G2 2,403 / 264, G3 2,463 / 260, G4 2,502 / 412, G5 2,278 / 346).
+   Pen on the steps (in place and pop-up): pen, highlighter, colors, eraser, Undo, Clear, Magic color. The ink is on a
+   layer above the picture and notes and scrolls with them; each step keeps its own ink (Back shows it again); Clear
+   wipes the step shown now only; the marks stay for the problem this session (sessionStorage). Magic color is kept per
+   step too. The steps' Back / Next / Start over / Close moved into the steps' title bar so the pen menus never cover
+   them; the pop-up leaves the toolbar free; the toolbar's Back / Next step the steps while they are open. The pen menu
+   moves neither the stage nor the steps view. Test `probsteps2_test.js`. Screenshots `9-steps-from-sheet-*.png`,
+   `9-steps-pen-step2.png`. Not yet: the Guide panel following the steps (part 3).
+
 ## Tests
 See the coordinator message (head commit) for the numbers.
 

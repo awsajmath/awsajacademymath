@@ -222,7 +222,10 @@
       c._e = e;
       if (c.classList.contains('open')) return;
       sizeCluster(c);
+      // placing it again moves it in the page (which would take the focus from a button in it, e.g. Steps after Close)
+      const fo = c.contains(document.activeElement) ? document.activeElement : null;
       if (foldSheet(c, pg, e) === 'out') { if (!outs.has(pg)) outs.set(pg, []); outs.get(pg).push(c); }
+      if (fo && document.activeElement !== fo) { try { fo.focus({ preventScroll: true }); } catch (x) { } }
     });
     // buttons beside the page: in the order of their problems, never on top of each other
     outs.forEach(list => { list.sort((a, b) => a._top - b._top); let y = -1e9;

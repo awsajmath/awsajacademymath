@@ -1,4 +1,4 @@
-# Steps on the problem (probsteps.js, part 1)
+# Steps on the problem (probsteps.js, parts 1 and 2)
 
 A **Steps** button (Lucide `list-ordered`, 46 x 46 px on screen) on each lesson problem that has steps data: in the
 Regenerate corner cluster where the problem has one (first button, always shown even when the five fold), else in a
@@ -60,7 +60,33 @@ All text colors pass WCAG AA on white (and the gold text on the gold fill); whit
   screen, Close returns to the same slide with the focus on the Steps button.
 - **Taller than the room** (either): the steps scroll; each Next / Back smoothly scrolls the current part's picture and
   note into view.
-- Back / Step N of M / Next / Start over / Close; arrow keys and Page Up / Down step; Esc closes. A new slide closes it.
+- Back / Step N of M / Next / Start over / Close in the steps' title bar (part 2: so the pen menus that float above the
+  toolbar never cover them); the toolbar's own Back / Next step the steps while they are open; arrow keys and Page Up /
+  Down step; Esc closes. A new slide closes it.
+- The pop-up leaves the toolbar at the bottom (and the classic top bar) free, so the pens work over it.
+
+## The PDF (sheet) view (part 2)
+- A **Steps** button on each sheet problem with steps: inside the Regenerate cluster there (first, always shown), else
+  a corner of its own at the problem's top right (46 px on screen), or, where that would touch the problem, beside the
+  page at the problem's top, named for it ("Check 6"), like the Regenerate buttons. More > Problem buttons hides them.
+- It never draws on the sheet: it opens the **matching slide problem** (the sheet's `data-q` is the slide problem's
+  key, the map `regenbtns.js` uses) in the pop-up, with the same engine, pictures and colors. A sheet problem with no
+  slide problem is built from its own data: the lesson's paper item (PAPER_ITEM_FORMAT `steps` / `steps_detail`, matched
+  by its words), the guide's "How to do it" for that key, or its Regenerate match. None of these: no button.
+- Close (or Esc) returns to the sheet at the same page and scroll, the focus on the button; the sheet's pen marks are
+  never touched. Going back to Slides closes it.
+- `AwsajSteps.sheet()` lists the sheet problems `{with, without, slide, own}`.
+
+## Pen on the steps (part 2)
+- The whole pen toolbar works over the steps, in place and in the pop-up: pen, highlighter, colors, eraser, Undo,
+  Clear, Magic color.
+- The ink is a canvas above the picture and the notes, inside the part that scrolls (the marks scroll with the steps).
+  Each step keeps its own ink: Next / Back show that step's marks. Clear (and Undo) act on the step shown now only
+  (`player.js` `inkApi.override`). The marks stay for the problem for this session (sessionStorage
+  `awsajSteps:ink:<lesson id>`), whether it is opened from the slide or the sheet.
+- Magic color colors the step's picture; the colors are kept per step too (this visit); Clear wipes the step's colors.
+- In place, the slide's own ink waits under the steps and is back when they close. The pen menu moves neither the
+  stage nor the steps view.
 
 ## Hooks for the later parts
 - `window` event `probsteps:step`, detail `{problem, part, step, total}` (1-based) on every step shown; `probsteps:close`.
@@ -68,5 +94,5 @@ All text colors pass WCAG AA on white (and the gold text on the gold fill); whit
   `state()` gives `{open, problem, part, parts, step, total, mode, source, visual, steps}`.
 - Each step keeps its `say` line (engine and paper steps) for the Guide panel.
 
-Not in part 1: the PDF / sheet view, pen ink per step, the Guide panel following the steps.
-Browser check: `lessons/_kit/handoff/team/tests/probsteps_test.js`.
+Not yet (part 3): the Guide panel following the steps.
+Browser checks: `lessons/_kit/handoff/team/tests/probsteps_test.js` (part 1), `probsteps2_test.js` (part 2).
