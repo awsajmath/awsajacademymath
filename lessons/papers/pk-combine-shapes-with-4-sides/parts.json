@@ -1,0 +1,14 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-combine-shapes-with-4-sides",
+ "parts": [
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 2,
+   "levels": {
+    "core": "lessons/papers/pk-combine-shapes-with-4-sides/exit.json"
+   }
+  }
+ ]
+}

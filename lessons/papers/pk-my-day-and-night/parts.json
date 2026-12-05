@@ -1,0 +1,14 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-my-day-and-night",
+ "parts": [
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 2,
+   "levels": {
+    "core": "lessons/papers/pk-my-day-and-night/exit.json"
+   }
+  }
+ ]
+}

@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/k-estimate-on-a-number-line-to-20/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 11,

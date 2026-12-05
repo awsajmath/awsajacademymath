@@ -1,0 +1,14 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-patterns-with-2d-and-3d-shapes",
+ "parts": [
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/k-patterns-with-2d-and-3d-shapes/exit.json"
+   }
+  }
+ ]
+}

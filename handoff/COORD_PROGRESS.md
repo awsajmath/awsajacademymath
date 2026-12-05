@@ -1,4 +1,15 @@
-# Coordinator progress (5 Dec)
+# Coordinator progress (5 Dec, end)
+
+## Start here (next coordinator)
+- Main passes every merge-rule test (5 Dec, after 63820fb06): menus 110/0, lessonlist 3057/0, paper_player 134/0, papers_land 3939/0, home 144/0, guide_tabs 660/0, probsteps 172/0, check_guide3 0, escape_scan 0, publish --check OK. cards_test has 32 old PK fails (also on main).
+- Old sessions cannot attach awsajmath (same repo name). Some push through the old timjmills URL redirect, some get 403. Start ALL new work in new sessions with awsajmath/awsajacademymath as the source.
+- Everything from these sessions is in main: lesson-errors-4, tools-frame, player-requests, paper-pilot, cpv-lesson-fixes (+ scripts), cards-complete, domain-old-look, assessment-player, regen-engine-2, regen-strands, guide3, ops-algebra-strand, us-titles-wording, audit-assessments, warmups-ladder, stations-mockups.
+- picture-fixes (session_013pHDnMiwiQbcm1jsfV6TfC): G2 work SAVED on branch picture-fixes (bd85449be, pushed via the old URL redirect) but not ready: G2 re-render in progress. It will merge main, run the full test list and report. G3/G4/G5 branches conflict heavily with main; same route after G2.
+- Running: grids (session_013pHDnNh1edutCukjuzFMkP), slide grid hook + even calc grids. Merge after its tests.
+- Waiting: warmups-all (Tim's own session), then warmups-fitloop-2 on top.
+- Stations: Tim picked A with the 5 Dec decisions (SPED_ELL_DECISIONS.md "Stations timing"). Not built: start a new session for it.
+- Next jobs, not started (Tim said hold, low usage): full-screen link on every page (player already has it); K/PK4 warm-up overflow (paper-pilot measured 107 cells in ~95 lessons, mostly counter rows and number lines wider than the card; it has a check script); G3-G5 picture fixes; wording-2 (Unit test/Pre-test/Post-test wording, needs generators + re-render); render_site should call land_papers.write_parts; help pages later.
+
 
 Repo moved: awsajmath/awsajacademymath (site https://awsajmath.github.io/awsajacademymath/). Main was e600d3a9b at the start of 5 Dec.
 
@@ -26,12 +37,17 @@ Main is the source of truth. Merge rule: merge a branch only after its tests pas
 | assessment-player | session_013pHDnNJfVYoTFtb2frRKa2 | Merged. Grid slides hook (render_html.py) waits for Tim to say "you may edit render_html.py and re-render the 12 grid lessons" IN that session. |
 | warmups-all | Tim's own session | Grade by grade warm-ups/homework; merge when tests pass. warmups-fitloop-2 is based on it. |
 
+## New sessions (5 Dec, on awsajmath)
+| grids | session_013pHDnNh1edutCukjuzFMkP | Slide grid hook (render_html.py + 12 lessons) and even calc grids on ~800 sheets (render_sheet2.py). Tim approved 5 Dec. |
+
+Note: old sessions cannot attach awsajmath (same repo name); pushes through the old timjmills URL redirect and work for some. Start new work in new sessions on awsajmath.
+
 ## Still to do
 1. Step by step on every problem (probsteps): visuals and colors every step, fit in place / full screen pop-up / auto-scroll, sheet opens its slide, pen on steps, guide panel SAY/ASK/LOOK follows steps with its own arrows and bubbles (linked by default), multi-part = B with A's tabs.
 2. Corner buttons (regenerate Easier/Same/Harder, Practice, Feedback) on slides and PDF.
 3. Calc grid fix on lesson sheets: done on lesson-errors-4 (whole equal squares, no line on the divider, calc_grid_test, 1,027 pages re-printed).
 4. Restore the OLD domain page look (Tim prefers it; simplify-home).
-5. Stations / group rotation view for every lesson (pick a mockup first).
+5. Stations / group rotation view for every lesson: Tim picked A (5 Dec); simplify-home building it with the 5 Dec decisions.
 5b. Full-screen link (Tim, 5 Dec): a small icon-only link on every page and in the lesson player. It opens the exact current page in a new tab (same lesson, same slide or PDF page, same view). The player session already has it in the player; every other page still needs it.
 5. Help pages for each tool and page (later, when things are final).
 6. Printed steps key: not decided.
