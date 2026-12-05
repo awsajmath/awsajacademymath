@@ -36,6 +36,16 @@ on 10, so the scheduler keeps LEAN mm to spare: at 5 mm, 3 of the 1,363 papers i
 Then, unchanged, against the measured G4 and G5 papers (pagecount-g4-all.txt, -g5-all.txt): 1,126 of 1,140 agree (98.8%),
 off by 1.9 mm on average, 1 spilled paper predicted to fit; and the 476 K papers (pagecount-k-all.txt), once a card took
 the young fonts: 473 agree (99.4%; at the older fonts 452, 95.0%), off by 2.1 mm (5.8), none spilled that it calls fit.
+Round 4 (5 Dec), against all 2,824 G1 to G5 papers measured at 3bd3bcda4 (pagecount-g1-all.txt ... -g5-all.txt), four
+misses found in the player's CSS and fixed: (1) a stacked fraction choice (paper.js frFace) is 12 mm wider than its digits,
+because .pp-circle span {padding: 0 2mm} pads the choice, its .pp-fr and its .frac span alike, so three fraction choices
+wrap onto 2 lines in a third-width card; (2) a word choice wider than the card wraps 4 mm inside it (the span's padding);
+(3) a line may break after a hyphen ("seventy-|four"), so a number in words is narrower and a quick fact keeps 1 column;
+(4) a digit box's dashed cell lines are inside its cells (box-sizing: border-box), so a 7-digit box fits a half-width card;
+and an answer line's box with 0 boxes is one cell (digitBox), not the wide box. need minus room, model less browser:
+before, mean +0.93 mm, mean |error| 1.71, 14 of the 248 spilled papers predicted 10 mm or more under (worst 21.9 under);
+after (margin -3.75), mean +0.07, mean |error| 1.23, no spilled paper predicted more than 1.3 mm under; one page or two
+agrees on 2,812 (was 2,797). PK4 and K, unchanged papers: PK4 the same, K agrees on 475 of 476 (was 471).
 
 paper_fit(paper) -> {'need', 'room', 'over' (need - room, mm; over 0 = a second page), 'narrow', 'cols', 'fits'};
 over_mm(paper) and tightness(paper) for the scheduler. fit_fonts.json is written by fit_fonts.py from the player's fonts.
@@ -65,10 +75,11 @@ CAL = dict(
     sbar=11 * 1.25 * PT + 2,                    # a section bar
     gap=2,                                      # between the body's blocks, and between grid rows and columns
     text=1.0,                                   # text widths x this (kerning, rounding)
-    margin=-3.0,                                # added to every paper's need (the 1,684 measured G1 to G3 papers: -3)
+    margin=-3.75,                               # added to every paper's need (G1 to G5 at 3bd3bcda4, 2,824 papers: -3.75)
     stretch=1, minc=1,                          # grid rows stretch (paper.js measures a card at its row's height); widest-line spans
     dense=0,                                    # the facts grid's flow: sparse from 5 Dec (1: dense, as measured at e2cc3a63a)
     young_font=1, nest=0,                       # PK4 and K fonts (0: as G1 to G5); picture choices counted with nested SVGs (1)
+    cell_border=0,                              # a digit box's dashed cell lines outside the cells' width (1: as before 5 Dec)
     pcx_rest=0.0, gf_add=0.0, card_add=0.0, fig_add=0.0, circ_lh=1.0, ol_add=0.0, frac_add=0.0, strip_add=0.0, fact1_add=0.0,
 )
 
@@ -94,16 +105,35 @@ def words(s):
     return [w for w in _WS.split(s or '') if w]
 
 
+_HY = re.compile(r'(?<=[^\s-])-(?=[^\d\s-])')
+
+
+def segs(s):
+    """s cut where the browser may break a line: [(piece, a space before it)]. At ordinary spaces, and after a hyphen
+    between letters ("seventy-|four"; Chrome breaks there, UAX 14 class HY, but not before a digit: "-5")."""
+    out = []
+    for w in words(s):
+        for i, p in enumerate(_HY.sub('-\0', w).split('\0')):
+            out.append((p, bool(out) and i == 0))
+    return out
+
+
+def pieces(s):
+    """The pieces of s no line break can split (the min-content runs)."""
+    return [p for p, _ in segs(s)]
+
+
 def nlines(s, width, font='andika-700', pt=15):
-    """Lines s takes when wrapped at width mm (breaks at spaces; a word longer than a line takes a line of its own)."""
-    s = ' '.join(words(s))
-    if not s: return 1
+    """Lines s takes when wrapped at width mm (breaks at spaces and after a hyphen; a piece longer than a line takes a
+    line of its own)."""
+    sg = segs(s)
+    if not sg: return 1
     sp = tw(' ', font, pt)
     n, cur = 1, 0.0
-    for word in s.split(' '):
-        ww = tw(word, font, pt)
-        if cur and cur + sp + ww > width + .01: n += 1; cur = ww
-        else: cur = (cur + sp if cur else 0) + ww
+    for p, space in sg:
+        ww = tw(p, font, pt); g = sp if space else 0
+        if cur and cur + g + ww > width + .01: n += 1; cur = ww
+        else: cur = (cur + g if cur else 0) + ww
     return n
 
 
@@ -156,7 +186,7 @@ def dom(h):
 
 
 def plain(x):
-    return re.sub(r'<[^>]+>', '', str(x if x is not None else '')).replace('&nbsp;', ' ').replace('&lt;', '<').replace('&gt;', '>').replace('&amp;', '&').strip()
+    return re.sub(r'</?[a-zA-Z][^>]*>', '', str(x if x is not None else '')).replace('&nbsp;', ' ').replace('&lt;', '<').replace('&gt;', '>').replace('&amp;', '&').strip()
 
 
 def is_svg(x): return bool(re.match(r'^\s*<svg[\s>]', str(x or ''), re.I))
@@ -283,7 +313,9 @@ class Card:
         elif ch:
             self.ans.append(('ol', ch))
         else:
-            n = it.get('boxes') or 0
+            # paper.js digitBox(o.boxes): at least one cell (0 or no boxes: one cell, never the wide box a work's data-n 0 is)
+            try: n = max(int(float(it.get('boxes') or 0)), 1)
+            except (TypeError, ValueError): n = 1
             al = it.get('answer_line') or ''
             if al:
                 parts = re.split(r'_{3,}', al, maxsplit=1)
@@ -372,8 +404,10 @@ class Card:
 
     # ---------------------------------------------------------------- measuring
     def box(self, n, dw, gf):
+        """(width, height) of a joined digit box: n cells var(--dw) wide; the dashed line between cells (2px) is inside
+        each cell's width (box-sizing: border-box), the box's own border (2.5px) is outside."""
         n = max(n or 1, 1)
-        return n * dw + (n - 1) * 2 * PX + 5 * PX, dw * (1.05 if gf else 1.12) + 5 * PX
+        return n * dw + CAL['cell_border'] * (n - 1) * 2 * PX + 5 * PX, dw * (1.05 if gf else 1.12) + 5 * PX
 
     def aline_items(self, items, dw, gf):
         out = []
@@ -404,6 +438,16 @@ class Card:
                 out.append((10 ** 6, (t[1] if t else 0) + 2 * self.lf * PT, None, None, None))
         return out
 
+    @staticmethod
+    def _fr_w(c, pt):
+        """A stacked fraction choice's width in .pp-circle (paper.js frFace): the rule .pp-circle span {padding: 0 2mm}
+        pads the choice's span, its .pp-fr span and its .frac span alike (12 mm), plus .frac's margin and its digits'
+        padding (.15em each side, each), the whole number and the wider of top and bottom."""
+        m = re.search(r'data-fr="(?:(\d+) )?(\d+)/(\d+)"', str(c))
+        if not m: return 24
+        e = pt * PT
+        return 12 + .6 * e + tw(m.group(1) or '', 'andika-400', pt) + max(tw(m.group(2), 'andika-400', pt), tw(m.group(3), 'andika-400', pt))
+
     def ans_h(self, a, inner, dw, gf=False, cw=None):
         """(height, [(minimum, full) of its picture choices]) of one answer block."""
         k = a[0]
@@ -429,12 +473,11 @@ class Card:
             pt = self.lf * 1.6; its = []
             for c in a[1]:
                 if 'data-fr' in str(c):
-                    m = re.search(r'data-fr="(?:(\d+) )?(\d+)/(\d+)"', str(c))
-                    w = (tw(m.group(1) or '', 'andika-400', pt) + max(tw(m.group(2), 'andika-400', pt), tw(m.group(3), 'andika-400', pt)) + .6 * pt * PT) if m else 20
-                    its.append((w + 4, 2 * pt * 1.05 * PT + .5, None, None, None))
+                    its.append((self._fr_w(c, pt), 2 * pt * 1.05 * PT + .5, None, None, None))
                 else:
                     s = plain(c); w = tw(s, 'andika-400', pt) + 4
-                    if w > inner: its.append((w, lh('andika-400', pt), s, 'andika-400', pt))
+                    # wider than the line: the span (max-width 100%, padding 0 2mm) wraps its words 4 mm inside the line
+                    if w > inner: its.append((inner, nlines(s, inner - 4, 'andika-400', pt) * lh('andika-400', pt), None, None, None))
                     else: its.append((w, lh('andika-400', pt) * CAL['circ_lh'], None, None, None))
             return flow(its, inner, 2, 2), []
         if k == 'clk':
@@ -483,7 +526,7 @@ class Card:
                 if fb[0]: its.append(self.box(fb[0], dw, gf) + (None, None, None))
                 (tw_, th), (bw_, bh) = self.box(fb[1], dw, gf), self.box(fb[2], dw, gf)
                 its.append((max(tw_, bw_) + 1.5, th + bh + 2 + .6 + CAL['frac_add'], None, None, None))
-        minc = max([w if t is None else max(tw(x, f, p) for x in (words(t) or [''])) for w, h, t, f, p in its] or [0])
+        minc = max([w if t is None else max(tw(x, f, p) for x in (pieces(t) or [''])) for w, h, t, f, p in its] or [0])
         if chw + cgap + minc <= inner + .01 and not self.fpic:   # a picture (100% wide) puts the answer on its own line
             rem = inner - chw - cgap
             ah = flow([(min(w, rem) if t is None else w, h, t, f, p) for w, h, t, f, p in its], rem, 2, .5 if gf else 1) if its else 0
@@ -499,20 +542,21 @@ class Card:
         gives a card at least this width (2 quick-fact columns, or the full row)."""
         dw = (20 if young else 12) if gf else self.dw
         pad = 5 if gf else 4 if any(a[0] == 'clk' for a in self.ans) else 7
-        w = 8 + 2.5 + max([tw(x, 'andika-700', self.pf) for x in words(self.prompt)] or [0])
+        w = 8 + 2.5 + max([tw(x, 'andika-700', self.pf) for x in pieces(self.prompt)] or [0])
         for a in self.ans:
             if a[0] == 'aline':
                 for iw, _, t, f, p in self.aline_items(a[1], dw, gf):
-                    if iw < 10 ** 5: w = max(w, iw if t is None else max([tw(x, f, p) for x in words(t)] or [0]))
+                    if iw < 10 ** 5: w = max(w, iw if t is None else max([tw(x, f, p) for x in pieces(t)] or [0]))
             elif a[0] == 'frac':
                 fb = a[1]; bw = max(self.box(fb[1], dw, gf)[0], self.box(fb[2], dw, gf)[0]) + 1.5
                 w = max(w, bw + (self.box(fb[0], dw, gf)[0] + 2 if fb[0] else 0))
             elif a[0] == 'ol':
                 for c in a[1]:
-                    if not is_svg(c): w = max(w, 10 + max([tw(x, 'andika-400', self.lf) for x in words(plain(c))] or [0]))
+                    if not is_svg(c): w = max(w, 10 + max([tw(x, 'andika-400', self.lf) for x in pieces(plain(c))] or [0]))
             elif a[0] in ('circle', 'chs'):
                 for c in a[1]:
-                    if 'data-fr' not in str(c) and not is_svg(c): w = max(w, max([tw(x, 'andika-400', self.lf * 1.6) for x in words(plain(c))] or [0]) + 4)
+                    if 'data-fr' in str(c) and a[0] == 'circle': w = max(w, self._fr_w(c, self.lf * 1.6))
+                    elif not is_svg(c): w = max(w, max([tw(x, 'andika-400', self.lf * 1.6) for x in pieces(plain(c))] or [0]) + 4)
         return max(w + pad, self.fpic[0] * self.fpic[1] + 5 if self.fpic else 0)    # paper.js data-pw
 
     def _fact_h(self, W, young):
@@ -752,8 +796,9 @@ def over_mm(P):
     return 0.0 if r['fits'] else round(max(r['over'], 0.1), 1)
 
 
-# The model is under the browser by 3 mm or more on 16 of the 401 measured papers near or over the page, so the
-# scheduler leans over: it keeps swapping while a paper has less than LEAN mm to spare.
+# Calibration round 4 (the 2,824 G1 to G5 papers measured at 3bd3bcda4): no paper that spilled is predicted more than
+# 1.3 mm under the browser, but a few papers that fit are predicted well under (the browser kept another mix of
+# columns), so the scheduler still leans over: it keeps swapping while a paper has less than LEAN mm to spare.
 LEAN = 5
 
 
