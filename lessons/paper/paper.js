@@ -643,6 +643,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start}body:not(.pyoung) .gf .pp-card[data-fact="2"] .pp-aline{flex:0 1 auto}
 .gf .pp-card{flex-direction:row;align-items:center;flex-wrap:wrap;gap:.8mm 2mm;padding:1.2mm 2mm;--dw:var(--fdw)}.gf .pp-box i{height:calc(var(--dw) * 1.05)}.gf .pp-ch{align-items:center}.gf .pp-card .pp-aline{flex:1;justify-content:flex-end}
 .pfoot{display:flex;justify-content:space-between;font:400 8pt Lexend,sans-serif;color:#555;border-top:0.3mm solid #bbb;padding-top:1mm;margin-top:1.5mm}
+/* the footer stays one line (a long lesson title is cut with an ellipsis): "Page 1 of 1" is filled in after the layout, and a
+   footer that then wrapped pushed the last cards past the page body (warmups-all-2) */
+.pfoot > span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.pfoot .pn{white-space:nowrap;flex:none;margin-left:3mm}
 .pp-card{border:0.5mm solid #1F4E8C;border-radius:2mm;padding:2mm 3mm;display:flex;flex-direction:column;gap:1.2mm;break-inside:avoid;min-width:0}
 .pp-card.full{grid-column:1 / -1}
 .pp-ch{display:flex;align-items:flex-start;gap:2.5mm}
@@ -701,6 +704,9 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
 /* grids, graphs and charts: the question and its boxes on the left, the drawing on the right at the card's full height */
 .pp-card.pp-side{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:4mm;align-items:start}
 .pp-side > *{grid-column:1}.pp-side > .pp-fig{grid-column:2;grid-row:1 / span 9;align-self:stretch;height:auto;min-height:var(--fh,0)}
+/* the drawing as tall as fitPrint sets it (--fh, 55 mm up to the card's height; 0 while the card is measured), so a tall chart
+   does not hold the card at its column's full width (warmups-all-2, 5 Dec) */
+.pp-side > .pp-fig > svg{height:var(--fh,0)}
 .pp-side .pp-aline{justify-content:flex-start;flex-wrap:wrap}
 .pp-xy{display:inline-flex;flex-direction:column;align-items:center;gap:.5mm}.pp-xy small{font:700 9pt Lexend,sans-serif}
 .pp-x .pp-box{border-color:#1565C0}.pp-x small{color:#1565C0}.pp-y .pp-box{border-color:#D32F2F}.pp-y small{color:#D32F2F}
