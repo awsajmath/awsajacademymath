@@ -194,7 +194,7 @@
       choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? clocksIn(c) : c) : [], boxes: it.boxes || 0, frac_boxes: Array.isArray(it.frac_boxes) ? it.frac_boxes : null, answer_line: it.answer_line || '',
       read_aloud: ra, ccss: it.ccss || [], source_lesson: it.source_lesson || null,
       teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '',
-      work: typeof it.work === 'string' ? it.work : null, pic_mm: +it.pic_mm || 0 };
+      work: typeof it.work === 'string' ? it.work : null, pic_mm: +it.pic_mm || 0, pic_span: +it.pic_span || 0 };
     if (typeof o.source_lesson === 'string') o.source_lesson = { title: o.source_lesson.replace(/-/g, ' '), url: '/lessons/' + o.source_lesson + '/' };
     // a drawing's key-only parts (class "pp-add": the ten that is added on a step) are left out of the student view
     if (!isKey && o.svg) o.svg = o.svg.replace(/<[a-z]+\b[^>]*\bclass="[^"]*\bpp-add\b[^"]*"[^>]*?(\/>|>[^<]*<\/[a-z]+>)/gi, '');
@@ -218,7 +218,14 @@
   const isSvg = x => /^\s*<svg[\s>]/i.test(String(x || ''));
   // a stacked fraction choice (data-fr="3/4" or "1 3/4", warm-up banks): drawn with its bar, from the numbers only
   const frFace = x => { const m = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(frOf(x)); return m && `<span class="pp-fr">${m[1] ? esc(m[1]) : ''}<span class="frac"><i>${esc(m[2])}</i><u>${esc(m[3])}</u></span></span>`; };
-  const chFace = x => (isSvg(x) ? `<span class="pp-chsvg">${x}</span>` : frFace(x) || esc(plain(x)));
+  // a picture WITH its number (Support banks: base-ten blocks or a ten frame, the number under or over it, as
+  // <div style=..><svg>..</svg><span>83</span></div>): both, in the bank's order, the picture 12 mm tall on paper (one
+  // scale for every choice of a question, so the rods match) and the number at the answer line's size (it printed only
+  // the number, 5 Dec). fit.py Card._circle measures it the same way.
+  const isPicCh = x => !isSvg(x) && /^\s*<div\b[^>]*>[\s\S]*<svg[\s>]/i.test(String(x || ''));
+  const picFace = x => '<span class="pp-chpic">' + String(x).replace(/^\s*<div\b[^>]*>|<\/div>\s*$/gi, '').split(/(<svg\b[\s\S]*?<\/svg>)/i)
+    .map(p => /^<svg/i.test(p) ? `<span class="pp-cpic">${p}</span>` : plain(p) ? `<span class="pp-cnum">${esc(plain(p))}</span>` : '').join('') + '</span>';
+  const chFace = x => (isSvg(x) ? `<span class="pp-chsvg">${x}</span>` : isPicCh(x) ? picFace(x) : frFace(x) || esc(plain(x)));
   // the right choice: an index (warm-up builder) or the choice's words
   const rightIx = o => typeof o.answer === 'number' ? o.answer : o.choices.findIndex(c => plain(c).toLowerCase() === String(o.answer).toLowerCase());
   // the key's steps: the builder's own steps, else the parts of answer_full (no invented working), then the answer
@@ -285,9 +292,10 @@
     else if (o.choices.length) { ans = `<ol class="pp-choices">${o.choices.map((c, j) => `<li${right(c, j)}><b>${String.fromCharCode(65 + j)}</b>${chFace(c)}</li>`).join('')}</ol>`; cls = ' pp-haschoices'; }
     else if (o.answer_line) ans = `<div class="pp-aline">${esc(o.answer_line).replace(/_{3,}/, digitBox(o.boxes, kd, true))}</div>`;
     else ans = `<div class="pp-aline">${digitBox(o.boxes, kd, true)}</div>`;
-    return `<div class="pp-card${cls}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
+    return `<div class="pp-card${cls}"${o.svg && o.pic_mm && o.pic_span > 1 ? ` data-span="${Math.round(o.pic_span)}"` : ''}><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
       // a quick fact's picture (pic_mm: its height): drawn small, so the card stays a quick fact; --pw its width at that
-      // height (PK4 to G2 print it beside the answer box when both fit the card's width, else above it: PRINT_CSS .pfside)
+      // height (PK4 to G2 print it beside the answer box when both fit the card's width, else above it: PRINT_CSS .pfside);
+      // pic_span 2 (data-span): the fact takes 2 columns of the facts grid, so a wide picture has its box beside it
       (o.svg ? (o.pic_mm ? `<div class="pp-fpic" style="--ph:${o.pic_mm}mm${fpicW(o)}" data-ph="${o.pic_mm}">${o.svg}</div>` : `<div class="pp-fig vis">${o.svg}</div>`) : '') + ans + '</div>';
   }
   // a quick fact's picture width at its printed height (its svg's width and height attributes), as ";--pw:..mm"
@@ -525,16 +533,25 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
 .pp-circle.pcx.pstack{flex-direction:column;align-items:flex-start;gap:2mm}.pp-circle.pstack .pp-chsvg > svg{height:calc((var(--fh) - (var(--n) - 1) * 2mm) / var(--n))}.pp-circle.pstack span{flex:none!important}.pp-chsvg.clk > svg{flex:none;width:45mm;height:45mm;max-width:none;max-height:none}.pp-circle span:has(.clk){flex:none}.pp-circle:has(.clk){flex-wrap:wrap;gap:1mm}.pp-card:has(.clk){padding-left:1.5mm;padding-right:1.5mm}.pp-circle:has(.clk) span{padding:0}.pp-chsvg > svg{width:100%;max-width:30mm;height:auto;max-height:30mm}
 .pp-pick{display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 .8mm;line-height:1.5;font-weight:700}
 .pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
+/* a picture with its number (picFace): the picture 12 mm tall, the number under or over it at the answer line's size; the
+   choice is a flex box (no line box of the circle's 1.6x font around it), 1 mm padding each side. fit.py Card.ans_h cpic. */
+.pp-circle span:has(> .pp-chpic){display:flex;flex:none;padding:0 1mm}.pp-circle .pp-chpic,.pp-circle .pp-chpic span{padding:0}
+.pp-chpic{display:flex;flex-direction:column;align-items:center;gap:1mm;max-width:100%;font:400 var(--lf) Andika,sans-serif;line-height:1.15}
+.pp-cpic{display:block;max-width:100%}.pp-cpic > svg{height:12mm;width:auto;max-width:100%;display:block}.pp-cnum{white-space:nowrap}
 .pp-fpic{flex:none;width:100%;height:var(--ph);display:flex;align-items:center;justify-content:center;min-width:0}.pp-fpic > svg{height:100%;width:auto;max-width:100%;display:block}
 /* PK4 to G2 (body.pfside): a quick fact with a picture puts its answer box BESIDE the picture (picture left, box right,
    both centered on one line under the prompt) when both fit the card's width; a picture too wide for that (ten frames,
    a long dot row) keeps its own line above the answer, centered (the auto margins), as before. fit.py Card._fact1. */
 .pfside .pp-card[data-fact="1"]:has(> .pp-fpic) > .pp-ch,.pfside .pp-card[data-fact="1"]:has(> .pp-fpic) > .knote{flex:0 0 100%}
 .pfside .pp-card[data-fact="1"] > .pp-fpic{width:var(--pw,100%);max-width:100%;margin:0 auto}.pfside .pp-card[data-fact="1"]:has(> .pp-fpic) > .pp-aline{margin:0}
+/* a fact on 2 columns (item pic_span 2, data-span; PK4 and K from 5 Dec): its wide picture and its answer box side by
+   side, the pair centered under the prompt */
+.pfside .gf .pp-card[data-span][data-fact="1"]:has(> .pp-fpic){justify-content:center;column-gap:8mm}.pfside .gf .pp-card[data-span][data-fact="1"] > .pp-fpic{margin:0}.pfside .gf .pp-card[data-span][data-fact="1"]:has(> .pp-fpic) > .pp-aline{flex:none}
 .pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
 .pp-pic img{max-width:100%;max-height:var(--fh,60mm);display:block;margin:0 auto}
 .pkey .pp-right{color:#C62828;font-weight:700}
 .pkey .pp-circle span.pp-right,.pkey .pp-pick.pp-right{outline:0.6mm solid #C62828;outline-offset:.6mm;border-radius:50%}
+.pkey .pp-circle span.pp-right:has(> .pp-chpic){border-radius:2mm}
 .pkey .pp-pick.pp-right{border-color:#C62828;border-radius:3mm}
 .pans{margin-top:auto;border-top:0.4mm dashed #999;padding-top:1.2mm;font:400 9pt Lexend,sans-serif;color:#444}
 .pans div{transform:rotate(180deg);text-align:center;line-height:1.45}.pans b{margin-right:1.5mm}.pans span{white-space:nowrap}
@@ -627,6 +644,11 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
           w = Math.max(w, Math.min(hmin * ar, 186)); });
         c.querySelectorAll('.pp-circle').forEach(x => { const n = x.querySelectorAll('.pp-chsvg').length; if (!n) return;
           w = Math.max(w, x.classList.contains('pstack') ? 40 : x.classList.contains('p2') ? 2 * 20 + 3 : x.querySelector('.clk') ? n * 45 + (n - 1) + 3 - 6 : n * 25 + (n - 1) * 3); });   // clocks: 1 mm apart, 1.5 mm card padding
+        // pictures with their numbers (picFace): side by side on one line, each 12 mm tall at its own width, 1 mm padding
+        // each side, 2 mm apart (at most the page's width; past it they wrap)
+        c.querySelectorAll('.pp-circle').forEach(x => { const p = x.querySelectorAll('.pp-chpic'); if (!p.length) return;
+          const pw = [...p].map(q => [...q.querySelectorAll('.pp-cpic > svg')].reduce((m, sv) => Math.max(m, 12 * (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1)), 0) + 2);
+          w = Math.max(w, Math.min(pw.reduce((a, b) => a + b, 0) + (p.length - 1) * 2, 186)); });
         c.dataset.minw = w ? Math.ceil(w + 6) : 0;
         // a quick fact's picture: its width at its height, with the card's padding (a facts column it needs)
         c.querySelectorAll('.pp-fpic').forEach(p => { const sv = p.querySelector('svg'); if (!sv) return;
@@ -637,7 +659,8 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       // --far: the drawing's aspect
       if (!document.body.classList.contains('pyoung')) pg.querySelectorAll('.pp-card').forEach(c => {
         const k = [...c.children].filter(x => !x.matches('.knote, .pp-konly')), sv = k[1] && k[1].querySelector(':scope > svg');
-        if (k.length === 3 && k[0].matches('.pp-ch') && k[1].matches('.pp-fig') && sv && (k[2].matches('.pp-aline, .pp-circle:not(.pcx)') ||
+        if (k.length === 3 && k[0].matches('.pp-ch') && k[1].matches('.pp-fig') && sv && (k[2].matches('.pp-aline') ||
+            (k[2].matches('.pp-circle:not(.pcx)') && !k[2].querySelector('svg, .pp-chpic')) ||
             (k[2].matches('.pp-choices') && !k[2].querySelector('svg, .pp-fr')))) {
           c.dataset.bs = 1; k[1].style.setProperty('--far', (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1)); } });
       printOrig = pagesEl.innerHTML;
@@ -680,9 +703,10 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
         // a card takes the full row only when its drawings cannot keep their minimum size in one column, or its widest
         // line (a 4-digit box, a sum kept on one line) is wider than a column
         const colMM = (pb.clientWidth / PX - (n - 1) * 2) / n, isFull = c => !gf && (+c.dataset.minw > colMM || Math.max(minc(c), +c.dataset.pw || 0) > colMM + .3);
-        // a quick fact spans 2 columns (or the row) when its widest line is wider than its own column(s)
-        const gfSpan = c => { const s = c.dataset.fact === '2' ? 2 : 1, w = Math.max(minc(c), +c.dataset.pw || 0);
-          return w <= s * colMM + (s - 1) * 2 + .3 ? '' : w <= 2 * colMM + 2 + .3 ? 'span 2' : `span ${n}`; };
+        // a quick fact spans 2 columns (or the row) when its widest line is wider than its own column(s); a fact with
+        // data-span (item pic_span) at least that many columns
+        const gfSpan = c => { const s = Math.min(Math.max(c.dataset.fact === '2' ? 2 : 1, +c.dataset.span || 1), n), w = Math.max(minc(c), +c.dataset.pw || 0);
+          return w <= s * colMM + (s - 1) * 2 + .3 ? (s > 1 ? `span ${s}` : '') : w <= 2 * colMM + 2 + .3 ? 'span 2' : `span ${n}`; };
         let run = 0; [...g.children].forEach((c, i, a) => { const full = isFull(c);
           c.classList.toggle('full', full); if (full) run = 0; else run++;
           // a review card left alone at the end of a row takes the rest of the row; quick facts keep one width (left-aligned)

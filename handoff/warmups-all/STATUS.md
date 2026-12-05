@@ -13,14 +13,72 @@ changed and no drawing is smaller. PK4 and K papers are byte-identical. What cha
   homework Core) is now a "Fill in the box." fact with its sentence, not a card with an empty question line.
 - **scheduler.py (G1 to G5 only):** scores a paper by the column mix the player picks (`fit.score`, not the tightest
   mix); puts This year's cards in the order that packs best; never ends worse than the mix it started from; Support
-  keeps its picture-choice cards (`pcx`, `cpic`) while another card can be swapped; a paper still short of room tries
-  again with other review cards and keeps the best try.
+  keeps its picture-choice cards (`pcx`, `cpic`) while another card can be swapped; when no one swap helps, every Before
+  card is swapped at once for a smaller one (a Before row packs as a facts grid only when every card is a quick fact); a
+  paper still short of room tries again (other review cards, the Before swaps last, every Before card swapped first,
+  and once the way the swaps ran before: the tightest mix, cards sized at half the row) and keeps the best try.
+- Merged with warmups-all at d23587d00 (Support picture choices, the PK4 and K one-page work): PK4 and K run exactly
+  their own code from there (renders identical to d23587d00's), G1 to G5 run `_fit_home_g15`.
 
 Model (fit.paper_fit) over one page, homework Core / Support, landed papers before (78f2c89ea), then after:
-G1 34/25 then 11/4; G2 38/19 then 13/3; G3 16/8 then 4/0; G4 30/24 then 11/1; G5 12/36 then 9/11 (242 then 67).
+G1 34/25 then 9/4; G2 38/19 then 12/2; G3 16/8 then 4/0; G4 30/24 then 9/1; G5 12/36 then 9/11 (242 then 61). Against
+78f2c89ea, 80 papers now fit that did not; 2 that fit now do not (g5-measure-and-classify-angles and
+g5-pie-charts-with-percentages homework Core, 1.2 and 7.3 mm over) and 3 over both times are further over
+(g4-read-and-plot-coordinates, g5-find-the-area-of-a-rectangle-with-fractional-side-lengths, g5-the-first-quadrant,
+homework Core): the model changed under them, and no swap order tried brings back the old mix.
 Warm-ups 0 over before and after. Of the 11 G5 Support papers still over, 10 fit without their double ten frame fact
 pictures (kept as they are). Still over: tall charts and grids (pictograms, block diagrams, coordinate grids, pie
 charts) on Core. NOT measured in a browser (none in the cloud session): the side-by-side layouts need a pagecount.html run.
+
+## PK4 and K papers onto one page: wide-picture facts on 2 columns, a wider card search (5 Dec, cloud session)
+Goal: as many PK4 and K papers on one printed page as the layout allows, with nothing dropped and no picture smaller.
+Composition unchanged (homework Core 5 Facts + 3 This year + 1 Before, Support 2 + 3 + 2; fluency every week; clocks
+and the Support answer key unchanged). Only PK4 and K papers changed: G1 to G5 render byte-identical to before (all
+five grades rendered with the old and the new code, diff -r empty), so only PK4 and K were re-landed.
+
+What changed:
+- **A wide-picture fact on 2 columns** (item field `pic_span`, handoff/assessment-player/PAPER_ITEM_FORMAT.md). An
+  18 x 40 mm ten frame or a 12.6 x 51 mm dot row cannot have its 2 cm answer box beside it in a third-width card, so it
+  stacked (48 to 55 mm tall). With `pic_span: 2` the card takes 2 columns of the facts grid and the box sits beside
+  the picture (34.5 mm), the pair centered, 8 mm apart; a long dot row is then drawn at its full height (20 mm, at
+  most 85 mm wide; it was 12.6 mm). Player: lessons/paper/paper.js (pickItem, data-span on the card, lay() gfSpan, a
+  .pfside CSS rule). Model: fit.py (Card.span, gf_spans, the 8 mm gap). Scheduler: `_arrange_facts` tries every choice
+  of such facts to widen with every fact order and keeps the shortest paper (it helps when 1 fact of 5 is wide: 6
+  columns fill 2 rows exactly; 2 wide facts need 3 rows, so they stay stacked).
+- **Smarter card choice (PK4 and K only):** the This year cards and the warm-up's first 3 cards (the Check stays last)
+  are tried in every order; a swap that does not help alone is tried with the list reordered; a card's height is
+  taken at its shortest width (3 or 2 to a row or the full row: the one Before card on Core homework is full width);
+  32 draws of today's question and the 32 nearest earlier lessons; a second pass that also tries taller cards (a
+  taller card can pair better in its row); a mental fact's swap re-arranges the facts; a swap that puts the paper on
+  one page is kept even when it saves under .5 mm; a swapped card never repeats another card's words.
+- A mental fact is never swapped in when it prints the same as another fact ("1 + 1 = □" and "1 + 1" both print
+  "1 + 1 ="; found in a trial run; it never happened at G1 to G5).
+
+Over one page (fit.py over_mm), landed at 78f2c89ea, then now:
+
+| Paper | PK4 | K |
+|---|---|---|
+| Homework Core | 36 of 110, now 12 | 18 of 119, now 5 |
+| Homework Support | 1, now 0 | 8, now 3 |
+| Warm-up Core | 2, now 0 | 7, now 1 |
+| Warm-up Support | 0, now 0 | 8, now 1 |
+| All | 39 of 440, now 12 | 41 of 476, now 10 |
+
+Still over (model, mm): PK4 homework Core pk-give-instructions-to-build 19.7, pk-create-own-maps-from-familiar-places
+8.4, pk-copy-and-continue-simple-patterns 8.4, pk-explore-height 5.1, pk-compare-height 5.1, and 7 more at 1 to 3 mm
+(pk-take-away, pk-continue-patterns-beyond-10-10-13, pk-create-simple-patterns, pk-create-own-maps-and-plans-from-
+story-situations, pk-copy-and-continue-patterns, pk-verbal-counting-patterns, pk-build-numbers-beyond-10-14-20). K:
+k-part-whole-model homework Core 18.6, homework Support 12.7, warm-up Core 12.5; k-tell-the-time-to-the-half-hour
+homework Support 9.5 (its clock); k-count-backwards-within-10 homework Core 8.6; k-count-objects and
+k-count-objects-from-a-larger-group homework Core 7.1; k-patterns-with-2d-and-3d-shapes warm-up Support 4.5, homework
+Core 3.9; k-the-number-line-to-50 homework Support 1.0. These carry tall lesson questions (picture choices that need a
+full row) or 3 or more picture facts; the next options are fewer facts with pictures in a week's PK4 Core homework, or
+shorter variants of those lessons' own questions.
+
+Not run: a real-browser page count of the new layout (no browser in the cloud session). The 2-column fact is modelled
+from the player's CSS (picture and box side by side when they fit); Tim measures it with pagecount.html.
+Seen, not changed: 30 PK4 and 12 K papers print one fact twice (same words, answer and picture), and 21 PK4 and 26 K
+papers have two cards with the same words (fewer than before: 27 and 34); both come from the fluency and lesson banks.
 
 ## PK4 and K homework cut to 9 and 7 questions (5 Dec, cloud session)
 Tim's decision: PK4 and K homework must fit ONE printed page, 9 questions on Core and 7 on Support (it was 6 Facts +

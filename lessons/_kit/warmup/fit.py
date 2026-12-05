@@ -25,8 +25,13 @@ before a paper spills onto a second page. What it follows from paper.js:
     (paper.js .pp-fpic, spanning 2 columns when wider than one): PK4 to G2 (from 5 Dec, CAL fside) the prompt on its own
     line, then the picture and the answer box side by side when the picture, the gap and the box fit the card's width
     (a 20 mm dot card beside a 20 mm box in a third-width card: 34.5 mm tall, it was 55.3), else, and always in G3 to G5,
-    the picture on its own line above the answer; without pic_mm (as landed at 7c536cfe4) it is an ordinary drawing, so
+    the picture on its own line above the answer; a fact with pic_span 2 (PK4 and K from 5 Dec, scheduler._arrange_facts;
+    paper.js data-span) spans at least 2 columns, its picture and box side by side 8 mm apart; without pic_mm (as landed at 7c536cfe4) it is an ordinary drawing, so
     the card is not a quick fact and its block is not the facts grid;
+  * a Support choice that is a picture with its number (base-ten blocks or a ten frame, <div><svg>..</svg><span>83</span>
+    </div>; paper.js picFace, from 5 Dec, before which only the number printed): the picture 12 mm tall (PIC_MM) at its
+    own width, the number under or over it at the answer line's size (line-height 1.15), 1 mm apart, 1 mm padding each
+    side, the choices side by side 2 mm apart; the card needs the pictures' width on one line (minw);
   * a work item's words between its blocks (5 Dec, paper.js workParts; before, the player dropped them, and a fraction or
     a box outside a block lost its element): its run-on words before the first block with no box in them ("Write 7
     tenths" <br> "as a decimal.") are on the question line, a <br> starting a line of it, a stacked fraction making its
@@ -238,6 +243,26 @@ def fr_face(x):
 def is_svg(x): return bool(re.match(r'^\s*<svg[\s>]', str(x or ''), re.I))
 
 
+def is_pic_ch(x):
+    """paper.js isPicCh: a Support choice that is a picture with its number (<div ..><svg>..</svg><span>83</span></div>)."""
+    return not is_svg(x) and bool(re.match(r'^\s*<div\b[^>]*>[\s\S]*<svg[\s>]', str(x or ''), re.I))
+
+
+def pic_face(x):
+    """paper.js picFace: the choice's parts in order, ('pic', aspect) for each <svg>, ('num', words) for the words."""
+    body = re.sub(r'^\s*<div\b[^>]*>|</div>\s*$', '', str(x), flags=re.I)
+    out = []
+    for p in re.split(r'(<svg\b[\s\S]*?</svg>)', body, flags=re.I):
+        if re.match(r'<svg', p, re.I):
+            m = re.match(r'<svg\b[^>]*?\bwidth="([\d.]+)"[^>]*?\bheight="([\d.]+)"', p)
+            out.append(('pic', float(m.group(1)) / float(m.group(2)) if m and float(m.group(2)) else 1))
+        elif plain(p): out.append(('num', plain(p)))
+    return out
+
+
+PIC_MM = 12                                     # paper.js .pp-cpic > svg: a picture with its number, 12 mm tall
+
+
 def is_clock(h): return '<circle' in h and all(f'>{n}<' in h for n in ('12', '3', '6', '9'))
 
 
@@ -323,8 +348,9 @@ class Card:
         self.head, self.head_x, self.head_text = [self.prompt], 0.0, self.prompt
         self.figs = []            # [fig]
         self.fpic = None          # a quick fact's small picture: (height mm, aspect)
+        self.span = 1             # columns of the facts grid the fact takes at least (item pic_span, with a picture only)
         self.side = bool(CAL['fside']) and grade in ('PK', 'K', 'G1', 'G2')   # paper.js body.pfside: picture beside the box
-        self.ans = []             # answer blocks: ('aline', [items...]) ('frac', fb) ('ol', [texts]) ('circle', [faces]) ('pcx', info) ('clk', n) ('wl',)
+        self.ans = []             # answer blocks: ('aline', [items...]) ('frac', fb) ('ol', [texts]) ('circle', [faces]) ('pcx', info) ('clk', n) ('wl',) ('cpic', [parts])
         self.line = 0             # the answer line's length as fitPrint counts it (text + 4 per digit space)
         self.order = []           # the card's blocks after the question line, in order: 'fig' or an answer block's kind
         work = it.get('work') if isinstance(it.get('work'), str) else None
@@ -336,12 +362,16 @@ class Card:
             if svg and ph:                            # a quick fact's picture (paper.js .pp-fpic): ph mm tall, above the answer
                 m = re.match(r'<svg\b[^>]*?\bwidth="([\d.]+)"[^>]*?\bheight="([\d.]+)"', svg)
                 self.fpic = (ph, float(m.group(1)) / float(m.group(2)) if m else 1)
+                # pic_span 2 (5 Dec): the fact takes 2 columns of the facts grid, so a wide picture (a ten frame, a long
+                # dot row) has its answer box beside it (paper.js data-span, lay() gfSpan)
+                try: self.span = max(int(it.get('pic_span') or 1), 1)
+                except (TypeError, ValueError): self.span = 1
             elif svg:
                 f = fig_of(svg)
                 if f: self.figs.append(f)
             self._answer(it)
             self.order = ['fig'] * len(self.figs) + [a[0] for a in self.ans]
-        self.plain = not self.figs and not any(a[0] in ('ol', 'circle', 'pcx', 'clk', 'wl', 'chs') for a in self.ans)
+        self.plain = not self.figs and not any(a[0] in ('ol', 'circle', 'pcx', 'clk', 'wl', 'chs', 'cpic') for a in self.ans)
         fill = self.head_text in ('Fill in the box.', 'Write <, > or =.')
         # paper.js data-fact: a quick fact's answer line up to 24 (a 6-digit box; 5 Dec), PK4 and K up to 18 (2 digits)
         lmax = 18 if grade in ('PK', 'K') else 24
@@ -354,6 +384,9 @@ class Card:
                 w = max(w, 40 if p['kind'] == 'stack' else 2 * 20 + 3 if p['kind'] == 'p2' else n * 25 + (n - 1) * 3)
             elif a[0] == 'clk':
                 n = a[1]; w = max(w, n * 45 + (n - 1) + 3 - 6)
+            elif a[0] == 'cpic':                      # paper.js minw: the pictures side by side, 1 mm padding each, 2 mm apart
+                pw = [max([PIC_MM * v for k, v in f if k == 'pic'] or [0]) + 2 for f in a[1]]
+                w = max(w, min(sum(pw) + (len(pw) - 1) * 2, 186))
         self.minw = math.ceil(w + 6) if w else 0
 
     # the answer of an item with no paper HTML (card(), not o.parts)
@@ -384,6 +417,8 @@ class Card:
                 self.ans.append(('aline', [('box', n)])); self.line = 4 * max(n, 1)
 
     def _circle(self, ch):
+        if any(is_pic_ch(c) for c in ch):            # pictures with their numbers (paper.js picFace)
+            self.ans.append(('cpic', [pic_face(c) if is_pic_ch(c) else [('num', plain(c))] for c in ch])); return
         svgs = [c for c in ch if is_svg(c)]
         if svgs:
             body = ''.join(ch)
@@ -570,6 +605,8 @@ class Card:
             for c in a[1]:
                 if is_svg(c):
                     f = _svg_info(c) or {'ar': 1}; tot += max(7, min(30, min(30, inner - 10) / f['ar']))
+                elif is_pic_ch(c):
+                    fc = pic_face(c); tot += max(7, sum(PIC_MM if k2 == 'pic' else self.lf * 1.15 * PT for k2, v in fc) + len(fc) - 1)
                 elif fr_face(c): tot += max(7, 2 * self.lf * 1.05 * PT + .5)
                 else: tot += max(7, nlines(plain(c), inner - 10, 'andika-400', self.lf) * lhh)
             return tot + .8 * (len(a[1]) + 1) + CAL['ol_add'] * len(a[1]), []
@@ -583,6 +620,15 @@ class Card:
                     # wider than the line: the span (max-width 100%, padding 0 2mm) wraps its words 4 mm inside the line
                     if w > inner: its.append((inner, nlines(s, inner - 4, 'andika-400', pt) * lh('andika-400', pt), None, None, None))
                     else: its.append((w, lh('andika-400', pt) * CAL['circ_lh'], None, None, None))
+            return flow(its, inner, 2, 2), []
+        if k == 'cpic':
+            # paper.js .pp-chpic: each choice a column (its picture 12 mm tall, at most the line's width; its number at
+            # the answer line's size, line-height 1.15; 1 mm apart), 1 mm padding each side, flex-wrapped 2 mm apart
+            nh = self.lf * 1.15 * PT; its = []
+            for f in a[1]:
+                ws = [min(PIC_MM * v, inner - 2) if k2 == 'pic' else tw(v, 'andika-400', self.lf) for k2, v in f]
+                hs = [PIC_MM if k2 == 'pic' else nh for k2, v in f]
+                its.append((min(max(ws or [0]) + 2, inner), sum(hs) + (len(hs) - 1) * 1, None, None, None))
             return flow(its, inner, 2, 2), []
         if k == 'clk':
             per = max(1, int((inner + 1) // 46))
@@ -681,8 +727,9 @@ class Card:
             # and the answer line's widest item fit the card; else the picture centered on its own line, the answer below
             pw = min(self.fpic[0] * self.fpic[1], inner)
             ch = self._head_h(L)
-            if pw + cgap + minc <= inner + .01:
-                rem = inner - pw - cgap
+            sg = 8 if gf and self.span > 1 else cgap      # a fact on 2 columns: the pair centered, 8 mm apart (paper.js data-span)
+            if pw + sg + minc <= inner + .01:
+                rem = inner - pw - sg
                 ah = flow([(min(w, rem) if t is None else w, h, t, f, p) for w, h, t, f, p in its], rem, 2, .5 if gf else 1) if its else 0
                 return ch + rgap + max(self.fpic[0], ah)
         ch = self._head_h(L) + (rgap + self.fpic[0] if self.fpic else 0)
@@ -706,6 +753,9 @@ class Card:
             elif a[0] == 'ol':
                 for c in a[1]:
                     if not is_svg(c): w = max(w, 10 + max([tw(x, 'andika-400', self.lf) for x in pieces(plain(c))] or [0]))
+            elif a[0] == 'cpic':                       # the numbers (the pictures shrink to the line: minw keeps their room)
+                for f in a[1]:
+                    w = max([w] + [tw(v, 'andika-400', self.lf) + 2 for k2, v in f if k2 == 'num'])
             elif a[0] in ('circle', 'chs'):
                 for c in a[1]:
                     if fr_face(c) and a[0] == 'circle': w = max(w, self._fr_w(c, self.lf * 1.6))
@@ -734,12 +784,12 @@ class Card:
 
 # ------------------------------------------------------------------------------------------------ the page
 def gf_spans(cards, young, n):
-    """Columns each quick fact takes in a facts grid n to a row (paper.js lay(): a Fill in the box fact spans 2; a fact
-    wider than its column(s) spans 2, or the row)."""
+    """Columns each quick fact takes in a facts grid n to a row (paper.js lay(): a Fill in the box fact spans 2, a fact
+    with pic_span 2 too; a fact wider than its column(s) spans 2, or the row)."""
     col = (BODY_W - (n - 1) * CAL['gap']) / n
     out = []
     for cd in cards:
-        s = min(2 if cd.fact == 2 else 1, n)
+        s = min(max(2 if cd.fact == 2 else 1, cd.span), n)
         if CAL["minc"]:
             mw = cd.min_width(True, young)
             if mw > s * col + (s - 1) * CAL["gap"] + .3: s = 2 if mw <= 2 * col + CAL["gap"] + .3 else n
