@@ -311,3 +311,7 @@ done(L, warm=[
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Grade 3 CCSS: Numbers to 10,000 are Grade 4 (4.NBT.A.2)."
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

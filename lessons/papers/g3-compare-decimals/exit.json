@@ -55,7 +55,7 @@
    },
    "answer": "True. 5 tenths are less than 7 tenths.",
    "answer_full": "True. 5 tenths are less than 7 tenths.",
-   "work": "<p class=\"frame\">0.5 &lt; 0.72&nbsp;&nbsp; <span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">because</p><div class=\"wline\"></div>",
+   "work": "<p class=\"frame\">0.5 &lt; 0.72&nbsp;&nbsp; <span style=\"white-space:nowrap\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></span></p><p class=\"frame\">because</p><div class=\"wline\"></div>",
    "teacher": {
     "introduce": "In this problem we decide true or false.",
     "ell": "Read it aloud.",

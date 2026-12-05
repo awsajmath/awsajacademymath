@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "What fraction is shaded?",
    "kind": "text",
-   "answer_line": "___ ___",
+   "answer_line": "___ / ___",
    "read_aloud": "Say: \"What fraction is shaded?\" Point to the picture.",
    "ccss": "3.NF.A.1, 4.NF.C.5",
    "source_lesson": {
@@ -46,7 +46,7 @@
    "n": 2,
    "prompt": "Complete.",
    "kind": "text",
-   "answer_line": "3/10 = ___ 100     20/100 = ___ 10",
+   "answer_line": "3/10 = ___ /100    20/100 = ___ /10",
    "read_aloud": "Say: \"Complete.\"",
    "ccss": "3.NF.A.1, 4.NF.C.5",
    "source_lesson": {

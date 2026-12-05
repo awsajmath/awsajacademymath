@@ -237,7 +237,7 @@ upgrade(L, warm4=[
     W(big("84 − 37 ="), "47", "84 − 37 = ___", "Subtract", "last week", calc=True),
     W(f'Write the total.{vis(money_svg([5], [50]))}{fr(f"QR 5 and {BOX} dh")}', "QR 5 and 50 dh", "A QR 5 note and a 50 dh coin. Total = ___",
       "Money", "last month"),
-    W(f'Write the time.{vis(svg.clock(3, 40, r=70))}{fr(f"{BOX} : {BOX}")}', "3:40", "What time is it? (3:40)", "Time", "last term"),
+    W(f'Write the time.{vis(svg.clock(3, 40, r=70))}{fr(f"{BOX} : {BOX}")}', "3:40", "What time is it?", "Time", "last term"),
 ], student_intro="In this lesson we will find what each interval on a number line is worth. Then we read and place numbers to 1,000.",
    warm_tier2="Read the boxes aloud. Have a multiplication chart, base 10 blocks, play QR notes and coins, and a clock.",
    learn=dict(intro="In this lesson we will read number lines to 1,000."),
@@ -495,3 +495,11 @@ fill_teacher(L, {
 })
 for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write the numbers the arrows point to" problems
 for _p in L["wedo"][2:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the 3 ★ block fits
+
+# Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
+from defs._pic_size import enlarge as _enlarge  # noqa: E402
+_enlarge(L, [('prereq', 2), ('exit', 0)], 40, 170)
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

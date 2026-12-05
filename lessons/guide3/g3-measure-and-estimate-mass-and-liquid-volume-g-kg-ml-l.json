@@ -13,10 +13,14 @@
   {"n": 11, "say": "Let's find the numbers above and below the top of the water.", "ask": "How much liquid is in the jug?", "look_for": {"right": "350 mL", "mistake": "Says 305: thinks halfway is 5 more."}},
   {"n": 12, "say": "Think about whether each thing is light or heavy.", "ask": "Is a paper clip g or kg?", "look_for": {"right": "clip: g; bag of rice: kg", "mistake": "Picks kg for the clip: does not think about how light it is."}},
   {"n": 13, "say": "Let's add the masses of the 2 bags.", "ask": "What is 5 kg + 3 kg?", "look_for": {"right": "8 kg", "mistake": "Writes 8 g: changes the unit."}},
-  {"n": 14, "say": "Now do the problems on page 4.", "ask": "What do the lines on the scale go up in?", "look_for": {"right": "1: 200 g · 2: 800 mL · 3: 1 L · 4: 750 g · 5: 8 − 3 = 5 kg", "mistake": "Stops at 8 kg for the flour: forgets she uses 3 kg."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How much flour is left?", "look_for": {"right": "1: 200 g · 2: 800 mL · 3: 1 L · 4: 750 g · 5: 8 − 3 = 5 kg", "mistake": "Picks 100 L for a bottle: a big bottle is not a big number."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Is a melon 2 g or 2 kg?", "look_for": {"right": "1: 450 g · 2: 2 kg", "mistake": "Writes 405 g for box 1: thinks halfway past 400 is 405."}},
-  {"n": 17, "say": "3 g is about as light as 3 paper clips.", "ask": "Is a school bag about 3 g?", "look_for": {"right": "False: a school bag is about 3 kg.", "mistake": "Circles True: thinks a small number means the right unit."}},
-  {"n": 18, "say": "Huda pours 350 mL out of the jug.", "ask": "How much juice is left?", "look_for": {"right": "900 − 350 = 550 mL", "mistake": "Writes 1,250 mL: adds instead of subtracts."}},
-  {"n": 19, "say": "Share 20 L into 4 equal buckets.", "ask": "How much water is in each bucket?", "look_for": {"right": "20 ÷ 4 = 5 L", "mistake": "Writes 16 L: takes away 4 instead of sharing."}}
+  {"n": 14, "say": "In this problem we read the mass.", "ask": "What do you do first?", "look_for": {"right": "200 g", "mistake": "Reads 300."}},
+  {"n": 15, "say": "In this problem we read a mass between labels.", "ask": "What is the small line worth?", "look_for": {"right": "750 g", "mistake": "Reads 705."}},
+  {"n": 16, "say": "In this problem Sara buys and uses flour.", "ask": "How much flour is left?", "look_for": {"right": "4 × 2 = 8 kg. 8 − 3 = 5 kg.", "mistake": "Stops at 8 kg."}},
+  {"n": 17, "say": "Let's check your answers.", "ask": "What do you do first?", "look_for": {"right": "1: 200 g · 2: 750 g · 3: 4 × 2 = 8 kg. 8 − 3 = 5 kg.", "mistake": "Reads 300."}},
+  {"n": 18, "say": "Do the exit ticket on your own.", "ask": "Is a melon 2 g or 2 kg?", "look_for": {"right": "1: 450 g · 2: 2 kg", "mistake": "Writes 405 g for box 1: thinks halfway past 400 is 405."}},
+  {"n": 19, "say": "In this problem we read the liquid volume.", "ask": "What do you do first?", "look_for": {"right": "800 mL", "mistake": "Reads 700."}},
+  {"n": 20, "say": "In this problem we estimate a big bottle.", "ask": "What do you do first?", "look_for": {"right": "1 L", "mistake": "Chooses 100 L (big bottle, big number)."}},
+  {"n": 21, "say": "3 g is about as light as 3 paper clips.", "ask": "Is a school bag about 3 g?", "look_for": {"right": "False: a school bag is about 3 kg.", "mistake": "Circles True: thinks a small number means the right unit."}},
+  {"n": 22, "say": "Huda pours 350 mL out of the jug.", "ask": "How much juice is left?", "look_for": {"right": "900 − 350 = 550 mL", "mistake": "Writes 1,250 mL: adds instead of subtracts."}},
+  {"n": 23, "say": "Share 20 L into 4 equal buckets.", "ask": "How much water is in each bucket?", "look_for": {"right": "20 ÷ 4 = 5 L", "mistake": "Writes 16 L: takes away 4 instead of sharing."}}
  ]}

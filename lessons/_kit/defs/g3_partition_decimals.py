@@ -333,3 +333,7 @@ set_support_tools(L, {
         ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "3.04"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "3.04"}),
     ],
 })
+
+# Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
+from defs._pic_size import enlarge as _enlarge  # noqa: E402
+_enlarge(L, [('youdo', 7)], 46, 150)

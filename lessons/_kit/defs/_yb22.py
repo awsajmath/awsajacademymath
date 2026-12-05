@@ -6,7 +6,7 @@ from lessons import BOX, SBOX
 
 def tf_rows(*eqs):
     """True / false equations (test format): one row per equation, with True and False to circle."""
-    return ''.join(f'<p class="frame">{e}&nbsp;&nbsp; <span class="pick">True</span> <span class="pick">False</span></p>' for e in eqs)
+    return ''.join(f'<p class="frame">{e}&nbsp;&nbsp; <span style="white-space:nowrap"><span class="pick">True</span> <span class="pick">False</span></span></p>' for e in eqs)   # picture fixes G3: True and False never split
 
 
 def mc(opts):

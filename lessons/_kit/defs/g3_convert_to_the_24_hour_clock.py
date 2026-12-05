@@ -335,3 +335,7 @@ set_support_tools(L, {
         ({"k": "clock", "time": "6:10 a.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [6]}),
     ],
 })
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

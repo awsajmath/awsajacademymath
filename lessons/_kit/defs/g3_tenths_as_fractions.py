@@ -101,7 +101,7 @@ L = dict(
              svg=nl(10, 0, 1, w=320, fs=20, arrows={4: None, 8: None}),
              a="4/10 and 8/10"),
         dict(stars=2, prompt="Circle the pictures that show 4/10.",
-             svg=col(row(labeled([bar10(4, w=170, h=60), bar10(4, w=170, h=60, unequal=True)], gap=20)), labeled([circle10(4, r=56)]).replace(">A<", ">C<"), gap=8),
+             svg=col(row(labeled([bar10(4, w=250, h=64), bar10(4, w=250, h=64, unequal=True)], gap=20)), labeled([circle10(4, r=56)]).replace(">A<", ">C<"), gap=8),
              work=choices(["A", "B", "C"]),
              a="A and C. B has 10 parts, but they are not equal."),
         dict(stars=3, prompt="Kim has 10 pencils. The 10 pencils are 1 whole. Kim gives 4 to Sam. Kim gives 1 to Eva. What fraction does Kim have left?",
@@ -460,3 +460,11 @@ set_support_tools(L, {
         ({"k": "numberline", "from": 0, "to": 1, "den": 10}, {"k": "numberline", "from": 0, "to": 1, "den": 10}),
     ],
 })
+
+# Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
+from defs._pic_size import enlarge as _enlarge  # noqa: E402
+_enlarge(L, [("youdo", 5)], 45, 170)
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

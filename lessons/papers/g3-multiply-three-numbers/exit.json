@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply three numbers",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Multiply_three_numbers-exit-1",
+   "n": 1,
+   "prompt": "Work out 3 × 4 × 5. Circle the pair you multiply first.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Work out 3 × 4 × 5. Circle the pair you multiply first.\" Point to the picture.",
+   "ccss": "3.OA.B.5",
+   "source_lesson": {
+    "title": "Multiply three numbers",
+    "url": "lessons/g3-multiply-three-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "60 (for example 4 × 5 = 20, 20 × 3 = 60)",
+   "answer_full": "60 (for example 4 × 5 = 20, 20 × 3 = 60)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 368 74\" width=\"368\" height=\"74\"><text x=\"17.2\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"59.6\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">×</text><text x=\"102.0\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"144.4\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">×</text><text x=\"186.8\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"229.2\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><rect data-cell=\"0\" x=\"258.4\" y=\"4\" width=\"106\" height=\"66\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we work out 3 × 4 × 5.",
+    "ell": "Read it aloud once.",
+    "tier2": "Allow the multiplication chart."
+   }
+  },
+  {
+   "id": "G3_Multiply_three_numbers-exit-2",
+   "n": 2,
+   "prompt": "Is 2 × 7 × 4 = 4 × 7 × 2? Circle True or False.",
+   "kind": "text",
+   "answer_line": "True False",
+   "read_aloud": "Say: \"Is 2 × 7 × 4 = 4 × 7 × 2? Circle True or False.\" Point to the picture.",
+   "ccss": "3.OA.B.5",
+   "source_lesson": {
+    "title": "Multiply three numbers",
+    "url": "lessons/g3-multiply-three-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "True. The order does not change the product (56).",
+   "answer_full": "True. The order does not change the product (56).",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 496 68\" width=\"496\" height=\"68\"><text x=\"112.0\" y=\"48.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2 × 7 × 4</text><text x=\"248.0\" y=\"48.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"384.0\" y=\"48.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 × 7 × 2</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">True</span><span class=\"ch\">False</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check if 2 × 7 × 4 = 4 × 7 × 2.",
+    "ell": "Frame: “It is true because ___.”",
+    "tier2": "Forced choice only."
+   }
+  }
+ ]
+}

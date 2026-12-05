@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Related facts - multiplication and division",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Related_facts_multiplication_and_division-exit-1",
+   "n": 1,
+   "prompt": "I know 8 × 6 = 48. Complete.",
+   "kind": "text",
+   "answer_line": "80 × 6 = ___\n8 × 600 = ___",
+   "read_aloud": "Say: \"I know 8 × 6 = 48. Complete.\"",
+   "ccss": "3.NBT.A.3, 3.OA.B.6",
+   "source_lesson": {
+    "title": "Related facts - multiplication and division",
+    "url": "lessons/g3-related-facts-multiplication-and-division/",
+    "problem": "Exit 1"
+   },
+   "answer": "480. 4,800.",
+   "answer_full": "480. 4,800.",
+   "work": "<p class=\"frame\">80 × 6 = <span class=\"box\"></span></p><p class=\"frame\">8 × 600 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we use 8 × 6 = 48.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow place value counters."
+   }
+  },
+  {
+   "id": "G3_Related_facts_multiplication_and_division-exit-2",
+   "n": 2,
+   "prompt": "I know 42 ÷ 6 = 7. Complete.",
+   "kind": "number",
+   "answer_line": "420 ÷ 6 = ___",
+   "read_aloud": "Say: \"I know 42 ÷ 6 = 7. Complete.\"",
+   "ccss": "3.NBT.A.3, 3.OA.B.6",
+   "source_lesson": {
+    "title": "Related facts - multiplication and division",
+    "url": "lessons/g3-related-facts-multiplication-and-division/",
+    "problem": "Exit 2"
+   },
+   "answer": "70",
+   "answer_full": "70",
+   "work": "<p class=\"frame\">420 ÷ 6 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we use 42 ÷ 6 = 7.",
+    "ell": "Read it aloud. Point to the box.",
+    "tier2": "Allow place value counters."
+   }
+  }
+ ]
+}

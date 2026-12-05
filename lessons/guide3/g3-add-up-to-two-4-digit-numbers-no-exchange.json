@@ -13,11 +13,15 @@
   {"n": 11, "say": "Let's add 4,122 + 2,605.", "ask": "What is 4,122 + 2,605?", "look_for": {"right": "6,727", "mistake": "Writes 0 in the tens: thinks adding 0 makes 0."}},
   {"n": 12, "say": "Tiny adds 5,702 + 125 and gets 6,952.", "ask": "Is 125 worth 1 thousand?", "look_for": {"right": "No. 5,702 + 125 = 5,827.", "mistake": "Agrees with Tiny: does not see the digits are not lined up."}},
   {"n": 13, "say": "Find the 2 missing digits.", "ask": "What do we add to 3 to make 5?", "look_for": {"right": "The missing digits are 4 and 2.", "mistake": "Writes 8: adds 3 + 5 instead of finding the missing part."}},
-  {"n": 14, "say": "Now do the problems on page 4.", "ask": "What is 1,423 + 2,354?", "look_for": {"right": "1: 3,777 · 2: 9,557 · 3: 1,279 · 4: Yusuf 1,553 points. Altogether 2,876 points.", "mistake": "Writes the 2 of 247 under the thousands for box 3."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How many points does Yusuf score?", "look_for": {"right": "1: 3,777 · 2: 9,557 · 3: 1,279 · 4: Yusuf 1,553 points. Altogether 2,876 points.", "mistake": "Stops at 1,553: gives Yusuf's points, not the points in all."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Where does the 3 in 573 go?", "look_for": {"right": "1: 6,749 · 2: 6,787", "mistake": "Lines up 573 on the left for 6,214 + 573."}},
-  {"n": 17, "say": "Let's add 2,312 + 1,431 on the chart.", "ask": "How many thousands, hundreds, tens and ones are there in all?", "look_for": {"right": "3,743", "mistake": "Writes 2,312: counts only the top row of counters."}},
-  {"n": 18, "say": "Line up 560 from the ones.", "ask": "What is 3,007 + 560 when 560 lines up from the ones?", "look_for": {"right": "3,567", "mistake": "Writes 8,607: lines up 560 on the left."}},
-  {"n": 19, "say": "A school has 1,550 books and gets 1,302 more.", "ask": "How many books does it have now?", "look_for": {"right": "2,852 books", "mistake": "Subtracts: does not see that gets more means add."}},
-  {"n": 20, "say": "Find the 2 missing digits.", "ask": "What do we add to 7 to make 8?", "look_for": {"right": "The missing digits are 1 and 1.", "mistake": "Writes 9 in the hundreds box: copies the answer digit, not 9 − 8."}}
+  {"n": 14, "say": "In this problem we add 1,423 + 2,354.", "ask": "What is 1,423 + 2,354?", "look_for": {"right": "3,777", "mistake": "Starts at the thousands."}},
+  {"n": 15, "say": "In this problem we add 6,105 + 3,452.", "ask": "What is 6,105 + 3,452?", "look_for": {"right": "9,557", "mistake": "Writes 0 for the tens."}},
+  {"n": 16, "say": "In this problem we add 247 + 1,032.", "ask": "What is 247 + 1,032?", "look_for": {"right": "1,279", "mistake": "Writes 2 under the 1 thousand."}},
+  {"n": 17, "say": "In this problem we find Yusuf's points, then the points altogether.", "ask": "How many points do they score altogether?", "look_for": {"right": "Yusuf 1,553 points. Altogether 2,876 points.", "mistake": "Stops at 1,553."}},
+  {"n": 18, "say": "Let's check your answers.", "ask": "How many points does Yusuf score?", "look_for": {"right": "1: 3,777 · 2: 9,557 · 3: 1,279 · 4: Yusuf 1,553 points. Altogether 2,876 points.", "mistake": "Stops at 1,553: gives Yusuf's points, not the points in all."}},
+  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "Where does the 3 in 573 go?", "look_for": {"right": "1: 6,749 · 2: 6,787", "mistake": "Lines up 573 on the left for 6,214 + 573."}},
+  {"n": 20, "say": "In this problem we find the missing digits.", "ask": "What do you do first?", "look_for": {"right": "2,431 + 4,526 = 6,957: the missing digits are 4 (hundreds) and 2 (tens).", "mistake": "Writes 8 (adding 3 + 5)."}},
+  {"n": 21, "say": "Let's add 2,312 + 1,431 on the chart.", "ask": "How many thousands, hundreds, tens and ones are there in all?", "look_for": {"right": "3,743", "mistake": "Writes 2,312: counts only the top row of counters."}},
+  {"n": 22, "say": "Line up 560 from the ones.", "ask": "What is 3,007 + 560 when 560 lines up from the ones?", "look_for": {"right": "3,567", "mistake": "Writes 8,607: lines up 560 on the left."}},
+  {"n": 23, "say": "A school has 1,550 books and gets 1,302 more.", "ask": "How many books does it have now?", "look_for": {"right": "2,852 books", "mistake": "Subtracts: does not see that gets more means add."}},
+  {"n": 24, "say": "Find the 2 missing digits.", "ask": "What do we add to 7 to make 8?", "look_for": {"right": "The missing digits are 1 and 1.", "mistake": "Writes 9 in the hundreds box: copies the answer digit, not 9 − 8."}}
  ]}

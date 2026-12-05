@@ -333,3 +333,7 @@ for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Grade 3 CCSS: Mixed numbers (3 1/4) are Grade 4 (4.NF.B.3c); Grade 3 places fractions on a number line (3.NF.A.2)."
+
+# Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
+from defs._pic_size import enlarge as _enlarge  # noqa: E402
+_enlarge(L, [('prereq', 0), ('prereq', 2), ('youdo', 5)], 40, 170)

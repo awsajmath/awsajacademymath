@@ -48,7 +48,7 @@ L = dict(
     wedo=[
         dict(prompt="Write the number as a decimal.", svg=CH(4), work=fr("{B}"), a="0.4",
              notes="Partner A counts the 0.1 counters: 0.1, 0.2, 0.3, 0.4. Partner B writes 0.4. Both say: 'Zero point four is equal to 4 tenths.' Point to the decimal point on the chart."),
-        dict(prompt="Shade 6 tenths. Write the decimal.", svg=bars([(0, 10)], unit=360, h=56, label=False, write=True), work=fr("0.{S}"), a="0.6",
+        dict(prompt="Shade 6 tenths. Write the decimal.", svg=bars([(0, 10)], unit=360, h=56, label=False, write=True), work=fr("{B}"), a="0.6",
              notes="Partners shade 6 parts, then write 0.6. ASK: 'How many parts are not shaded?' (4 tenths: 0.4.)"),
         dict(prompt="Ron says 10 tenths = 0.10. True or false?", svg=CH(10), work=TF, a="False. 10 tenths = 1 whole = 1",
              notes="ASK: 'Count the counters: 0.1 ... 1.0. 10 tenths fill the whole.' SAY: 'Exchange 10 tenths for 1 one. 10 tenths is 1, not 0.10.'"),
@@ -334,3 +334,7 @@ set_support_tools(L, {
         ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 10}, {"k": "decimalgrid", "grid": 10, "shaded": 10}),
     ],
 })
+
+# Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
+from defs._pic_size import enlarge as _enlarge  # noqa: E402
+_enlarge(L, [('prereq', 2), ('ido', 2)], 40, 170)

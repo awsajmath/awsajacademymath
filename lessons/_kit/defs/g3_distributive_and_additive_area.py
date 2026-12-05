@@ -345,3 +345,11 @@ set_support_tools(L, {
         ({"k": "areatiles", "cols": 6, "rows": 2}, {"k": "grid", "cols": 6, "rows": 2}),
     ],
 })
+
+# Picture fixes G3 (pattern 7, also the assessment items made from these problems): print large on paper.
+from defs._pic_size import enlarge as _enlarge2  # noqa: E402
+_enlarge2(L, [('exit', 0), ('exit', 1)], 46, 150)
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

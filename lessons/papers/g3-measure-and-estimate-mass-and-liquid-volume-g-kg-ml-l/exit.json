@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Measure_and_estimate_mass_and_liquid_volume-exit-1",
+   "n": 1,
+   "prompt": "Read the mass.",
+   "kind": "number",
+   "answer_line": "___ g",
+   "read_aloud": "Say: \"Read the mass.\" Point to the picture.",
+   "ccss": "3.MD.A.2",
+   "source_lesson": {
+    "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+    "url": "lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+    "problem": "Exit 1"
+   },
+   "answer": "450 g",
+   "answer_full": "450 g",
+   "svg": "<svg style=\"min-height:46.0mm\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 282\" width=\"260\" height=\"282\"><rect x=\"42.0\" y=\"4\" width=\"176.0\" height=\"16\" rx=\"8\" fill=\"#c9d3de\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"118\" y=\"20\" width=\"24\" height=\"14\" fill=\"#c9d3de\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"154\" r=\"124\" fill=\"#dfe6ee\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"154\" r=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"130.0\" y1=\"44.0\" x2=\"130.0\" y2=\"62.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"194.7\" y1=\"65.0\" x2=\"188.8\" y2=\"73.1\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"234.6\" y1=\"120.0\" x2=\"217.5\" y2=\"125.6\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"234.6\" y1=\"188.0\" x2=\"225.1\" y2=\"184.9\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"194.7\" y1=\"243.0\" x2=\"184.1\" y2=\"228.4\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"130.0\" y1=\"264.0\" x2=\"130.0\" y2=\"254.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"65.3\" y1=\"243.0\" x2=\"75.9\" y2=\"228.4\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"25.4\" y1=\"188.0\" x2=\"34.9\" y2=\"184.9\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"25.4\" y1=\"120.0\" x2=\"42.5\" y2=\"125.6\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"65.3\" y1=\"65.0\" x2=\"71.2\" y2=\"73.1\" stroke=\"#222\" stroke-width=\"1.6\"/><text x=\"130.0\" y=\"129.8\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#555\" text-anchor=\"middle\">g</text><line x1=\"130\" y1=\"154\" x2=\"73.6\" y2=\"76.3\" stroke=\"#C0392B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\" x=\"130.0\" y=\"92.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><text stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\" x=\"196.6\" y=\"140.4\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">100</text><text stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\" x=\"171.1\" y=\"218.6\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">200</text><text stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\" x=\"88.9\" y=\"218.6\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">300</text><text stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\" x=\"63.4\" y=\"140.4\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">400</text><circle cx=\"130\" cy=\"154\" r=\"8\" fill=\"#222\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> g</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we read the mass.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  },
+  {
+   "id": "G3_Measure_and_estimate_mass_and_liquid_volume-exit-2",
+   "n": 2,
+   "prompt": "Circle the better estimate for the mass of a melon.",
+   "kind": "text",
+   "answer_line": "2 g 2 kg",
+   "read_aloud": "Say: \"Circle the better estimate for the mass of a melon.\" Point to the picture.",
+   "ccss": "3.MD.A.2",
+   "source_lesson": {
+    "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+    "url": "lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+    "problem": "Exit 2"
+   },
+   "answer": "2 kg",
+   "answer_full": "2 kg",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"80\" height=\"80\"><g transform=\"scale(0.800)\"><ellipse cx=\"50\" cy=\"55\" rx=\"46\" ry=\"34\" fill=\"#4f9a3c\" stroke=\"#222\" stroke-width=\"2.5\"/><path d=\"M30 24 C22 45 22 66 30 87\" fill=\"none\" stroke=\"#2d6b22\" stroke-width=\"5\"/><path d=\"M50 24 C42 45 42 66 50 87\" fill=\"none\" stroke=\"#2d6b22\" stroke-width=\"5\"/><path d=\"M70 24 C62 45 62 66 70 87\" fill=\"none\" stroke=\"#2d6b22\" stroke-width=\"5\"/></g></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">2 g</span><span class=\"ch\">2 kg</span></p>",
+   "teacher": {
+    "introduce": "In this problem we estimate the mass of a melon.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

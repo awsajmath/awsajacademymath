@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "9 times-table and division facts",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_9_times_table_and_division_facts-exit-1",
+   "n": 1,
+   "prompt": "Find the answers.",
+   "kind": "text",
+   "answer_line": "8 × 9 = ___    36 ÷ 9 = ___",
+   "read_aloud": "Say: \"Find the answers.\"",
+   "ccss": "3.OA.B.6, 3.OA.C.7",
+   "source_lesson": {
+    "title": "9 times-table and division facts",
+    "url": "lessons/g3-9-times-table-and-division-facts/",
+    "problem": "Exit 1"
+   },
+   "answer": "72; 4",
+   "answer_full": "72; 4",
+   "work": "<p class=\"frame\">8 × 9 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;36 ÷ 9 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we recall and divide.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_9_times_table_and_division_facts-exit-2",
+   "n": 2,
+   "prompt": "Use 3 × 10 = 30. Find 3 × 9.",
+   "kind": "number",
+   "answer_line": "3 × 9 = 30 − 3 = ___",
+   "read_aloud": "Say: \"Use 3 × 10 = 30. Find 3 × 9.\"",
+   "ccss": "3.OA.B.6, 3.OA.C.7",
+   "source_lesson": {
+    "title": "9 times-table and division facts",
+    "url": "lessons/g3-9-times-table-and-division-facts/",
+    "problem": "Exit 2"
+   },
+   "answer": "27",
+   "answer_full": "27",
+   "work": "<p class=\"frame\">3 × 9 = 30 − 3 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we use × 10.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

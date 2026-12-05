@@ -54,8 +54,9 @@ L = dict(
         dict(prompt="Count back in 6s. Complete the track.", svg=track([60, 54, None, None, 36, None], cell=78), work="", a="48, 42, 30"),
         dict(prompt="6 × 7 = 42. Write the 2 division facts.", svg=array(6, 7, r=11, gap=7), work=frs("42 ÷ 6 = {B}", "42 ÷ 7 = {B}"), a="7; 6"),
         dict(prompt="True or False? Circle.", work=tf_rows("6 × 6 = 32", "60 ÷ 6 = 10"), a="False (36); True"),
-        dict(prompt="Sort the numbers. Write each one in the table.", svg=cards([18, 15, 36, 20, 6, 63], w=72, h=54),
-             work=vis(sort_rows(["Multiple of 6", "Not a multiple of 6"], w=520, lw=200, h=70)), a="Multiple of 6: 18, 36, 6. Not: 15, 20, 63."),
+        dict(prompt="Sort the numbers. Write each one in the table.", svg=__import__("svg").stack(cards([18, 15, 36, 20, 6, 63], w=72, h=54),
+                                         sort_rows(["Multiple of 6", "Not a multiple of 6"], w=520, lw=200, h=70), gap=18),
+             work="", a="Multiple of 6: 18, 36, 6. Not: 15, 20, 63."),
     ],
     youdo=[
         dict(stars=1, prompt="Count in 6s. Complete the track.", svg=track([6, 12, None, None, 30, None], cell=78), work="", a="18, 24, 36"),

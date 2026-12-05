@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Area as multiplication",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Area_as_multiplication-exit-1",
+   "n": 1,
+   "prompt": "Find the area.",
+   "kind": "number",
+   "answer_line": "Area = ___ square units",
+   "read_aloud": "Say: \"Find the area.\" Point to the picture.",
+   "ccss": "3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B",
+   "source_lesson": {
+    "title": "Area as multiplication",
+    "url": "lessons/g3-area-as-multiplication/",
+    "problem": "Exit 1"
+   },
+   "answer": "30 square units (5 × 6)",
+   "answer_full": "30 square units (5 × 6)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 174 148\" width=\"174\" height=\"148\"><rect x=\"8\" y=\"8\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"34\" y=\"8\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"60\" y=\"8\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"86\" y=\"8\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"112\" y=\"8\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"138\" y=\"8\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"8\" y=\"34\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"34\" y=\"34\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"60\" y=\"34\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"86\" y=\"34\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"112\" y=\"34\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"138\" y=\"34\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"8\" y=\"60\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"34\" y=\"60\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"60\" y=\"60\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"86\" y=\"60\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"112\" y=\"60\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"138\" y=\"60\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"8\" y=\"86\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"34\" y=\"86\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"60\" y=\"86\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"86\" y=\"86\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"112\" y=\"86\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"138\" y=\"86\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"8\" y=\"112\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"34\" y=\"112\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"60\" y=\"112\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"86\" y=\"112\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"112\" y=\"112\" width=\"26\" height=\"26\" fill=\"white\"/><rect x=\"138\" y=\"112\" width=\"26\" height=\"26\" fill=\"white\"/><line x1=\"34\" y1=\"8\" x2=\"34\" y2=\"138\" stroke=\"#8d98a4\" stroke-width=\"1.4\"/><line x1=\"60\" y1=\"8\" x2=\"60\" y2=\"138\" stroke=\"#8d98a4\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"8\" x2=\"86\" y2=\"138\" stroke=\"#8d98a4\" stroke-width=\"1.4\"/><line x1=\"112\" y1=\"8\" x2=\"112\" y2=\"138\" stroke=\"#8d98a4\" stroke-width=\"1.4\"/><line x1=\"138\" y1=\"8\" x2=\"138\" y2=\"138\" stroke=\"#8d98a4\" stroke-width=\"1.4\"/><line x1=\"8\" y1=\"34\" x2=\"164\" y2=\"34\" stroke=\"#8d98a4\" stroke-width=\"1.4\"/><line x1=\"8\" y1=\"60\" x2=\"164\" y2=\"60\" stroke=\"#8d98a4\" stroke-width=\"1.4\"/><line x1=\"8\" y1=\"86\" x2=\"164\" y2=\"86\" stroke=\"#8d98a4\" stroke-width=\"1.4\"/><line x1=\"8\" y1=\"112\" x2=\"164\" y2=\"112\" stroke=\"#8d98a4\" stroke-width=\"1.4\"/><rect x=\"8\" y=\"8\" width=\"156\" height=\"130\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.5\"/></svg>",
+   "work": "<p class=\"frame\">Area = <span class=\"box\"></span> square units</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "We find the area.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  },
+  {
+   "id": "G3_Area_as_multiplication-exit-2",
+   "n": 2,
+   "prompt": "A rug is 9 feet wide and 8 feet long. Find its area.",
+   "kind": "text",
+   "answer_line": "Area = ___ square feet",
+   "read_aloud": "Say: \"A rug is 9 feet wide and 8 feet long. Find its area.\"",
+   "ccss": "3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B",
+   "source_lesson": {
+    "title": "Area as multiplication",
+    "url": "lessons/g3-area-as-multiplication/",
+    "problem": "Exit 2"
+   },
+   "answer": "9 × 8 = 72 square feet",
+   "answer_full": "9 × 8 = 72 square feet",
+   "work": "<p class=\"frame\">Area = <span class=\"box\"></span> square feet</p>",
+   "teacher": {
+    "introduce": "In this problem there is no picture. We use the 2 side lengths to find the area of the rug.",
+    "ell": "Read aloud. Show “feet” on a ruler. Frame: “The area is ___ square feet.”",
+    "tier2": "Read aloud; let them sketch a rectangle on grid paper."
+   }
+  }
+ ]
+}

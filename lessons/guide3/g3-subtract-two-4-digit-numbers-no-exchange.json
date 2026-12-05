@@ -13,12 +13,15 @@
   {"n": 11, "say": "Look at how Kim lines up 2,815 − 514.", "ask": "Is Kim correct?", "look_for": {"right": "No: 514 has no thousands; 2,815 − 514 = 2,301.", "mistake": "Says yes: lines up the digits from the left."}},
   {"n": 12, "say": "Let's check 6,293 − 190 column by column.", "ask": "What is 9 − 9 tens?", "look_for": {"right": "True: 6,103", "mistake": "Says false: puts 190 under the thousands."}},
   {"n": 13, "say": "Let's find the away fans.", "ask": "What is 3,658 − 3,443?", "look_for": {"right": "215 tickets", "mistake": "Writes 7,101: adds instead of subtracts."}},
-  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "What is 9,316 − 7,205?", "look_for": {"right": "1: 2,111 · 2: 4,612 · 3: 5,001 · 4: 2,476 points", "mistake": "Writes 1,777 for 2: puts 315 under the thousands."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How many points does Ali score?", "look_for": {"right": "1: 2,111 · 2: 4,612 · 3: 5,001 · 4: 2,476 points", "mistake": "Writes 1,123 for 4: stops at Ali's points."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 5,624 − 2,301?", "look_for": {"right": "1: 3,323 · 2: 7,001", "mistake": "Writes 3,365 for 2: puts 404 under the thousands."}},
-  {"n": 17, "say": "Let's find the away fans.", "ask": "What is 3,658 − 3,443?", "look_for": {"right": "215 tickets", "mistake": "Writes 7,101: adds instead of subtracts."}},
-  {"n": 18, "say": "Make 3,412 and cross out 1,201.", "ask": "What is 4 − 2 hundreds?", "look_for": {"right": "2,211", "mistake": "Writes 4,613: adds instead of subtracts."}},
-  {"n": 19, "say": "Work out each subtraction.", "ask": "What is 6,500 − 4,000?", "look_for": {"right": "5,400 − 3,400 and 8,275 − 6,275", "mistake": "Circles 6,500 − 4,000: looks only at the thousands, 6 − 4 = 2."}},
-  {"n": 20, "say": "Find how many pencils are not blue.", "ask": "What is 3,749 − 1,642?", "look_for": {"right": "2,107 pencils", "mistake": "Writes 5,391: adds instead of subtracts."}},
-  {"n": 21, "say": "Aisha says 7,585 − 316 = 4,425.", "ask": "Did Aisha line up the digits?", "look_for": {"right": "No: the 6 goes under the ones; 7,585 − 316 = 7,269.", "mistake": "Agrees: does not check the place of each digit."}}
+  {"n": 14, "say": "In this problem we subtract 9,316 − 7,205.", "ask": "What is 9,316 − 7,205?", "look_for": {"right": "2,111", "mistake": "Starts at the thousands."}},
+  {"n": 15, "say": "In this problem we subtract 4,927 − 315.", "ask": "What is 4,927 − 315?", "look_for": {"right": "4,612", "mistake": "Getting 1,777 (315 lined up on the left)."}},
+  {"n": 16, "say": "In this problem we subtract 8,061 − 3,060 on grid paper.", "ask": "What is 8,061 − 3,060?", "look_for": {"right": "5,001", "mistake": "Writes 51 (leaving out the 0s)."}},
+  {"n": 17, "say": "In this problem we find Ali's points, then the points altogether.", "ask": "How many points do they score altogether?", "look_for": {"right": "Ali: 1,353 − 230 = 1,123 points. Altogether: 1,353 + 1,123 = 2,476 points.", "mistake": "Stops at 1,123."}},
+  {"n": 18, "say": "Let's check your answers.", "ask": "How many points does Ali score?", "look_for": {"right": "1: 2,111 · 2: 4,612 · 3: 5,001 · 4: 2,476 points", "mistake": "Writes 1,123 for 4: stops at Ali's points."}},
+  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is 5,624 − 2,301?", "look_for": {"right": "1: 3,323 · 2: 7,001", "mistake": "Writes 3,365 for 2: puts 404 under the thousands."}},
+  {"n": 20, "say": "Let's find the away fans.", "ask": "What is 3,658 − 3,443?", "look_for": {"right": "215 tickets", "mistake": "Writes 7,101: adds instead of subtracts."}},
+  {"n": 21, "say": "Make 3,412 and cross out 1,201.", "ask": "What is 4 − 2 hundreds?", "look_for": {"right": "2,211", "mistake": "Writes 4,613: adds instead of subtracts."}},
+  {"n": 22, "say": "Work out each subtraction.", "ask": "What is 6,500 − 4,000?", "look_for": {"right": "5,400 − 3,400 and 8,275 − 6,275", "mistake": "Circles 6,500 − 4,000: looks only at the thousands, 6 − 4 = 2."}},
+  {"n": 23, "say": "Find how many pencils are not blue.", "ask": "What is 3,749 − 1,642?", "look_for": {"right": "2,107 pencils", "mistake": "Writes 5,391: adds instead of subtracts."}},
+  {"n": 24, "say": "Aisha says 7,585 − 316 = 4,425.", "ask": "Did Aisha line up the digits?", "look_for": {"right": "No: the 6 goes under the ones; 7,585 − 316 = 7,269.", "mistake": "Agrees: does not check the place of each digit."}}
  ]}

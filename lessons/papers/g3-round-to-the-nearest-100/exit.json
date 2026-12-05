@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Round to the nearest 100",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Round_to_the_nearest_100-exit-1",
+   "n": 1,
+   "prompt": "Round 713 to the nearest 100.",
+   "kind": "text",
+   "answer_line": "713 is between ___ and ___ .\n713 rounds to ___",
+   "read_aloud": "Say: \"Round 713 to the nearest 100.\"",
+   "ccss": "3.NBT.A.1",
+   "source_lesson": {
+    "title": "Round to the nearest 100",
+    "url": "lessons/g3-round-to-the-nearest-100/",
+    "problem": "Exit 1"
+   },
+   "answer": "713 is between 700 and 800. It rounds to 700.",
+   "answer_full": "713 is between 700 and 800. It rounds to 700.",
+   "work": "<p class=\"frame\">713 is between <span class=\"box\"></span> and <span class=\"box\"></span>.</p><p class=\"frame\">713 rounds to <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we round 713 to the nearest 100.",
+    "say": "“Read it yourself. Find the 2 hundreds first.”",
+    "ell": "Read the stem aloud.",
+    "tier2": "Allow a number line.",
+    "if_stuck": "Reteach the prerequisite: the hundred before and after. Count in 100s on a 0 to 1,000 line and find the number between two hundreds."
+   }
+  },
+  {
+   "id": "G3_Round_to_the_nearest_100-exit-2",
+   "n": 2,
+   "prompt": "Round 44 and 250 to the nearest 100.",
+   "kind": "text",
+   "answer_line": "44 rounds to ___\n250 rounds to ___",
+   "read_aloud": "Say: \"Round 44 and 250 to the nearest 100.\"",
+   "ccss": "3.NBT.A.1",
+   "source_lesson": {
+    "title": "Round to the nearest 100",
+    "url": "lessons/g3-round-to-the-nearest-100/",
+    "problem": "Exit 2"
+   },
+   "answer": "0 · 300",
+   "answer_full": "0 · 300",
+   "work": "<p class=\"frame\">44 rounds to <span class=\"box\"></span></p><p class=\"frame\">250 rounds to <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we round 44 and 250.",
+    "say": "“Read it yourself. Check the tens digit.”",
+    "ell": "Frame: “___ rounds to ___.”",
+    "tier2": "Allow a 0 to 1,000 line.",
+    "if_stuck": "Reteach the prerequisite: 0 is a multiple of 100. Count back in 100s on a line: 300, 200, 100, 0."
+   }
+  }
+ ]
+}

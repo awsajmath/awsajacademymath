@@ -11,10 +11,14 @@
   {"n": 9, "say": "Let's share 24 strawberries into 6 equal groups.", "ask": "How many in each group?", "look_for": {"right": "4", "mistake": "Writes 6: gives the number of groups, not the number in each."}},
   {"n": 10, "say": "Let's write 2 times facts and 2 division facts.", "ask": "Which number goes first in a division fact?", "look_for": {"right": "42; 42; 7; 6", "mistake": "Writes 6 ÷ 42: starts division with the small number."}},
   {"n": 11, "say": "Check each fact before you circle.", "ask": "Is 42 ÷ 6 the same as 6 ÷ 42?", "look_for": {"right": "True; False", "mistake": "Circles True for ÷: thinks the order does not matter."}},
-  {"n": 12, "say": "Now do the problems on page 4.", "ask": "How many bags of 6 make 30?", "look_for": {"right": "1: 30 · 2: 5 bags · 3: 42 · 4: 24; 24; 6; 4 · 5: 42 cm; 48 cm", "mistake": "Stops at 42 cm: forgets to add the red ribbon."}},
-  {"n": 13, "say": "Let's check your answers.", "ask": "How long are the 2 ribbons together?", "look_for": {"right": "1: 30 · 2: 5 bags · 3: 42 · 4: 24; 24; 6; 4 · 5: 42 cm; 48 cm", "mistake": "Writes 6 bags for 30 ÷ 6: gives the group size."}},
-  {"n": 14, "say": "Do the exit ticket on your own.", "ask": "What is double 18?", "look_for": {"right": "1: 18; 36 · 2: 10", "mistake": "Writes 24 for 6 × 6: adds 6, not doubles."}},
-  {"n": 15, "say": "8 × 6 is double 8 × 3.", "ask": "What is double 24?", "look_for": {"right": "c) 48", "mistake": "Circles 30: adds 6, not doubles."}},
-  {"n": 16, "say": "66 children sit in rows of 6.", "ask": "What is 66 ÷ 6?", "look_for": {"right": "11 rows", "mistake": "Writes 10: forgets the 6 children left after 60."}},
-  {"n": 17, "say": "Tiny wants to share 25 counters into 6 equal groups.", "ask": "Is 25 in the 6 times table?", "look_for": {"right": "24; 30: 25 is not in the 6 times-table, so 1 counter is left over.", "mistake": "Agrees with Tiny: does not share the counters to check."}}
+  {"n": 12, "say": "In this problem we count dice of 6.", "ask": "What is 5 × 6?", "look_for": {"right": "30", "mistake": "Writes 11 (5 + 6)."}},
+  {"n": 13, "say": "In this problem we group into 6s.", "ask": "How many bags?", "look_for": {"right": "5 bags", "mistake": "Writes 6 (the group size)."}},
+  {"n": 14, "say": "In this problem we multiply on grid paper.", "ask": "What do you do first?", "look_for": {"right": "42", "mistake": "Writes 13 (adding)."}},
+  {"n": 15, "say": "In this problem we write 4 facts for an array.", "ask": "What is 4 × 6?", "look_for": {"right": "24; 24; 6; 4", "mistake": "Writes 6 ÷ 24."}},
+  {"n": 16, "say": "In this problem we multiply, then add.", "ask": "How long are the 2 ribbons together?", "look_for": {"right": "42 cm; 48 cm", "mistake": "Stops at 42."}},
+  {"n": 17, "say": "Let's check your answers.", "ask": "How long are the 2 ribbons together?", "look_for": {"right": "1: 30 · 2: 5 bags · 3: 42 · 4: 24; 24; 6; 4 · 5: 42 cm; 48 cm", "mistake": "Writes 6 bags for 30 ÷ 6: gives the group size."}},
+  {"n": 18, "say": "Do the exit ticket on your own.", "ask": "What is double 18?", "look_for": {"right": "1: 18; 36 · 2: 10", "mistake": "Writes 24 for 6 × 6: adds 6, not doubles."}},
+  {"n": 19, "say": "8 × 6 is double 8 × 3.", "ask": "What is double 24?", "look_for": {"right": "c) 48", "mistake": "Circles 30: adds 6, not doubles."}},
+  {"n": 20, "say": "66 children sit in rows of 6.", "ask": "What is 66 ÷ 6?", "look_for": {"right": "11 rows", "mistake": "Writes 10: forgets the 6 children left after 60."}},
+  {"n": 21, "say": "Tiny wants to share 25 counters into 6 equal groups.", "ask": "Is 25 in the 6 times table?", "look_for": {"right": "24; 30: 25 is not in the 6 times-table, so 1 counter is left over.", "mistake": "Agrees with Tiny: does not share the counters to check."}}
  ]}

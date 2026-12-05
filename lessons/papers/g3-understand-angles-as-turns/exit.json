@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Understand angles as turns",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Understand_angles_as_turns-exit-1",
+   "n": 1,
+   "prompt": "The arrow starts pointing up. It ends pointing right. Write the size and the direction of the turn.",
+   "kind": "text",
+   "answer_line": "a ___ turn\nDirection: ___",
+   "read_aloud": "Say: \"The arrow starts pointing up. It ends pointing right. Write the size and the direction of the turn.\" Point to the picture.",
+   "ccss": "4.MD.C.5",
+   "source_lesson": {
+    "title": "Understand angles as turns",
+    "url": "lessons/g3-understand-angles-as-turns/",
+    "problem": "Exit 1"
+   },
+   "answer": "a quarter turn clockwise",
+   "answer_full": "a quarter turn clockwise",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 178 178\" width=\"178\" height=\"178\"><circle cx=\"89.0\" cy=\"89.0\" r=\"81.6\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"89.0\" cy=\"89.0\" r=\"6\" fill=\"#222\" data-cell=\"0\"/><polyline points=\"89.0,14.2 97.4,14.7 105.8,16.1 113.9,18.5 121.7,21.7 129.1,25.8 135.9,30.8 142.2,36.4 147.8,42.8 152.6,49.7 156.7,57.1 159.8,65.0 162.1,73.1\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"5\"/><polygon points=\"166.4,88.5 151.6,69.2 169.1,64.4\" fill=\"#2f6fd1\" data-cell=\"0\"/><polygon points=\"82.6,89.0 82.6,55.5 76.9,55.5 89.0,31.2 101.1,55.5 95.4,55.5 95.4,89.0\" fill=\"#d9dde2\" stroke=\"#8a929b\" stroke-width=\"2.4\" data-cell=\"0\"/><polygon points=\"89.0,82.6 122.5,82.6 122.5,76.9 146.8,89.0 122.5,101.1 122.5,95.4 89.0,95.4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">a <span class=\"box\"></span> turn</p><p class=\"frame\">Direction: <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we describe a turn.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Understand_angles_as_turns-exit-2",
+   "n": 2,
+   "prompt": "I face north. I make a half turn. Which way do I face now?",
+   "kind": "text",
+   "answer_line": "I face ___ .",
+   "read_aloud": "Say: \"I face north. I make a half turn. Which way do I face now?\" Point to the picture.",
+   "ccss": "4.MD.C.5",
+   "source_lesson": {
+    "title": "Understand angles as turns",
+    "url": "lessons/g3-understand-angles-as-turns/",
+    "problem": "Exit 2"
+   },
+   "answer": "south",
+   "answer_full": "south",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 275 275\" width=\"275\" height=\"275\"><circle cx=\"137.6\" cy=\"137.6\" r=\"90\" fill=\"white\" stroke=\"#8d98a4\" stroke-width=\"3\" data-cell=\"0\"/><line x1=\"137.6\" y1=\"137.6\" x2=\"137.6\" y2=\"47.6\" stroke=\"#b9c6d3\" stroke-width=\"2\"/><text x=\"137.6\" y=\"32.6\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">N</text><line x1=\"137.6\" y1=\"137.6\" x2=\"227.6\" y2=\"137.6\" stroke=\"#b9c6d3\" stroke-width=\"2\"/><text x=\"254.8\" y=\"149.8\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">E</text><line x1=\"137.6\" y1=\"137.6\" x2=\"137.6\" y2=\"227.6\" stroke=\"#b9c6d3\" stroke-width=\"2\"/><text x=\"137.6\" y=\"267.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">S</text><line x1=\"137.6\" y1=\"137.6\" x2=\"47.6\" y2=\"137.6\" stroke=\"#b9c6d3\" stroke-width=\"2\"/><text x=\"20.4\" y=\"149.8\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">W</text><line x1=\"137.6\" y1=\"137.6\" x2=\"137.6\" y2=\"65.6\" stroke=\"#d62828\" stroke-width=\"9\" stroke-linecap=\"round\"/><polygon points=\"137.6,39.6 153.1,79.5 122.1,79.5\" fill=\"#d62828\" data-cell=\"0\"/><circle cx=\"137.6\" cy=\"137.6\" r=\"7\" fill=\"#222\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">I face <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem I make a half turn.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

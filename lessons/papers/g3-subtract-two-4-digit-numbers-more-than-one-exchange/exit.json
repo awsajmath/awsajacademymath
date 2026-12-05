@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtract two 3-digit numbers - more than one exchange",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange-exit-1",
+   "n": 1,
+   "prompt": "Subtract 634 − 275.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Subtract 634 − 275.\" Point to the picture.",
+   "ccss": "3.NBT.A.2",
+   "source_lesson": {
+    "title": "Subtract two 3-digit numbers - more than one exchange",
+    "url": "lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+    "problem": "Exit 1"
+   },
+   "answer": "359",
+   "answer_full": "359",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 224 239\" width=\"224\" height=\"239\"><rect x=\"42\" y=\"3\" width=\"54\" height=\"32\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"69.0\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">H</text><rect x=\"96\" y=\"3\" width=\"54\" height=\"32\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"123.0\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">T</text><rect x=\"150\" y=\"3\" width=\"54\" height=\"32\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"177.0\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">O</text><rect x=\"42\" y=\"35\" width=\"54\" height=\"88\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"35\" width=\"54\" height=\"88\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"35\" width=\"54\" height=\"88\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"42\" y=\"123\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"123\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"123\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"42\" y=\"179\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"179\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"179\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><text x=\"69.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">6</text><text x=\"123.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">3</text><text x=\"177.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">4</text><text x=\"69.0\" y=\"164.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">2</text><text x=\"123.0\" y=\"164.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">7</text><text x=\"177.0\" y=\"164.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">5</text><text x=\"23.0\" y=\"163.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">−</text><line x1=\"36\" y1=\"179\" x2=\"208\" y2=\"179\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"49\" y=\"186\" width=\"40\" height=\"42\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"103\" y=\"186\" width=\"40\" height=\"42\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"157\" y=\"186\" width=\"40\" height=\"42\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"36\" y1=\"235\" x2=\"208\" y2=\"235\" stroke=\"#222\" stroke-width=\"3\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we subtract 634 − 275.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Allow counters; no adult prompting."
+   }
+  },
+  {
+   "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange-exit-2",
+   "n": 2,
+   "prompt": "Subtract 702 − 128.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Subtract 702 − 128.\" Point to the picture.",
+   "ccss": "3.NBT.A.2",
+   "source_lesson": {
+    "title": "Subtract two 3-digit numbers - more than one exchange",
+    "url": "lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+    "problem": "Exit 2"
+   },
+   "answer": "574",
+   "answer_full": "574",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 224 239\" width=\"224\" height=\"239\"><rect x=\"42\" y=\"3\" width=\"54\" height=\"32\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"69.0\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">H</text><rect x=\"96\" y=\"3\" width=\"54\" height=\"32\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"123.0\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">T</text><rect x=\"150\" y=\"3\" width=\"54\" height=\"32\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"177.0\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">O</text><rect x=\"42\" y=\"35\" width=\"54\" height=\"88\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"35\" width=\"54\" height=\"88\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"35\" width=\"54\" height=\"88\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"42\" y=\"123\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"123\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"123\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"42\" y=\"179\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"179\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"179\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><text x=\"69.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">7</text><text x=\"123.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">0</text><text x=\"177.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">2</text><text x=\"69.0\" y=\"164.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">1</text><text x=\"123.0\" y=\"164.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">2</text><text x=\"177.0\" y=\"164.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">8</text><text x=\"23.0\" y=\"163.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">−</text><line x1=\"36\" y1=\"179\" x2=\"208\" y2=\"179\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"49\" y=\"186\" width=\"40\" height=\"42\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"103\" y=\"186\" width=\"40\" height=\"42\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"157\" y=\"186\" width=\"40\" height=\"42\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"36\" y1=\"235\" x2=\"208\" y2=\"235\" stroke=\"#222\" stroke-width=\"3\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we subtract 702 − 128.",
+    "ell": "Point to the 0 in the tens.",
+    "tier2": "Allow a H T O label."
+   }
+  }
+ ]
+}

@@ -13,12 +13,15 @@
   {"n": 11, "say": "Let's count on in tenths past 1.8.", "ask": "What comes after 1.9?", "look_for": {"right": "1.9; 2; 2.1", "mistake": "Writes 1.10 after 1.9."}},
   {"n": 12, "say": "Tiny says 1.10 comes after 1.9.", "ask": "What do 10 tenths make?", "look_for": {"right": "False: 10 tenths make 1 whole, so after 1.9 comes 2.", "mistake": "Says true: counts 8, 9, 10 after the point."}},
   {"n": 13, "say": "The line from 0 to 1 has 5 equal intervals.", "ask": "What is 1 ÷ 5?", "look_for": {"right": "b) 0.2", "mistake": "Picks a) 0.1: thinks every interval is a tenth."}},
-  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "What comes after 0.1?", "look_for": {"right": "1: 0.2; 0.5; 0.9 · 2: 0.7 · 3: 0.3; 0.9 · 4: 2.5", "mistake": "Writes 0.1 for each interval in 3: does not count the intervals."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "What is halfway between 2 and 3?", "look_for": {"right": "1: 0.2; 0.5; 0.9 · 2: 0.7 · 3: 0.3; 0.9 · 4: 2.5", "mistake": "Writes 0.5 for 4: forgets the 2 ones."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What comes after 1.2?", "look_for": {"right": "1.3; 1.4; 1.5", "mistake": "Writes 0.3, 0.4, 0.5: forgets the 1 one."}},
-  {"n": 17, "say": "Count on in tenths from 6.", "ask": "What comes after 6.3?", "look_for": {"right": "6.4; 6.8", "mistake": "Writes 0.4 and 0.8: forgets the 6 ones."}},
-  {"n": 18, "say": "Check where each number goes on a line from 2 to 3.", "ask": "Is 3.2 between 2 and 3?", "look_for": {"right": "2.5 and 2.9", "mistake": "Circles 3.2: sees a 2 and a 3."}},
-  {"n": 19, "say": "The line goes from 1 to 2 in tenths.", "ask": "How many tenths past 1 is 1.6?", "look_for": {"right": "An arrow on the 6th mark after 1.", "mistake": "Draws the arrow at 1.4: counts 6 marks back from 2."}},
-  {"n": 20, "say": "Count the tenth marks from 0.", "ask": "Which mark is 0.9?", "look_for": {"right": "A on the 4th mark, B on the 9th mark, C on the 1st mark.", "mistake": "Counts the 0 mark as the first tenth."}},
-  {"n": 21, "say": "The line goes from 4 to 5 in 5 equal intervals.", "ask": "What is each interval worth?", "look_for": {"right": "0.2; 4.4", "mistake": "Writes 4.2 in the box: counts each jump as 0.1."}}
+  {"n": 14, "say": "In this problem we label a 0 to 1 line.", "ask": "What do you do first?", "look_for": {"right": "0.2; 0.5; 0.9", "mistake": "Writes 0.10 before 1."}},
+  {"n": 15, "say": "In this problem we read an arrow.", "ask": "What do you do first?", "look_for": {"right": "0.7", "mistake": "Writes 0.6."}},
+  {"n": 16, "say": "In this problem the interval is 0.3.", "ask": "What do you do first?", "look_for": {"right": "0.3; 0.9", "mistake": "Writes 0.3 (counted 1 jump)."}},
+  {"n": 17, "say": "In this problem we use the midpoint.", "ask": "What do you do first?", "look_for": {"right": "2.5 (halfway between 2 and 3)", "mistake": "Writes 2.05 or 2.2."}},
+  {"n": 18, "say": "Let's check your answers.", "ask": "What is halfway between 2 and 3?", "look_for": {"right": "1: 0.2; 0.5; 0.9 · 2: 0.7 · 3: 0.3; 0.9 · 4: 2.5", "mistake": "Writes 0.5 for 4: forgets the 2 ones."}},
+  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What comes after 1.2?", "look_for": {"right": "1.3; 1.4; 1.5", "mistake": "Writes 0.3, 0.4, 0.5: forgets the 1 one."}},
+  {"n": 20, "say": "Count on in tenths from 6.", "ask": "What comes after 6.3?", "look_for": {"right": "6.4; 6.8", "mistake": "Writes 0.4 and 0.8: forgets the 6 ones."}},
+  {"n": 21, "say": "Check where each number goes on a line from 2 to 3.", "ask": "Is 3.2 between 2 and 3?", "look_for": {"right": "2.5 and 2.9", "mistake": "Circles 3.2: sees a 2 and a 3."}},
+  {"n": 22, "say": "The line goes from 1 to 2 in tenths.", "ask": "How many tenths past 1 is 1.6?", "look_for": {"right": "An arrow on the 6th mark after 1.", "mistake": "Draws the arrow at 1.4: counts 6 marks back from 2."}},
+  {"n": 23, "say": "Count the tenth marks from 0.", "ask": "Which mark is 0.9?", "look_for": {"right": "A on the 4th mark, B on the 9th mark, C on the 1st mark.", "mistake": "Counts the 0 mark as the first tenth."}},
+  {"n": 24, "say": "The line goes from 4 to 5 in 5 equal intervals.", "ask": "What is each interval worth?", "look_for": {"right": "0.2; 4.4", "mistake": "Writes 4.2 in the box: counts each jump as 0.1."}}
  ]}

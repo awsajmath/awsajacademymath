@@ -13,7 +13,14 @@
   {"n": 11, "say": "Fill every cell of the pizza table.", "ask": "What goes with thick?", "look_for": {"right": "thick + cheese, thick + olive, thick + corn · 6", "mistake": "Leaves the thick row empty and counts 3."}},
   {"n": 12, "say": "Mo says 3 rides and 5 games make 8 choices.", "ask": "How many choices go with the first ride?", "look_for": {"right": "False · 15", "mistake": "Circles True: adds 3 + 5."}},
   {"n": 13, "say": "There are 5 shirts and 2 shorts.", "ask": "How many shorts go with each shirt?", "look_for": {"right": "5 × 2 = 10", "mistake": "Writes 7: adds 5 + 2."}},
-  {"n": 14, "say": "Now do the problems on page 3.", "ask": "What is 4 × 3?", "look_for": {"right": "1: 4 · 2: 10 · 3: 12 · 4: 6 × 2 = 12 · 5: 3 · 6: 3 × 6 = 18 · 7: 12 · 8: same", "mistake": "Writes 8 for box 5: does 12 − 4, not 4 × ? = 12."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How many meals do 2 breads, 3 fillings and 2 drinks make?", "look_for": {"right": "1: 4 · 2: 10 · 3: 12 · 4: 6 × 2 = 12 · 5: 3 · 6: 3 × 6 = 18 · 7: 12 · 8: same", "mistake": "Writes 7 for box 7: adds 2 + 3 + 2."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What are 3 × 5 and 2 × 6?", "look_for": {"right": "1: 4 × 5 = 20 · 2: Aisha", "mistake": "Says they are the same: adds 3 + 5 and 2 + 6."}}
+  {"n": 14, "say": "In this problem we pair 2 shirts and 2 caps.", "ask": "How many combinations?", "look_for": {"right": "4", "mistake": "Writes 2."}},
+  {"n": 15, "say": "In this problem we count a full table.", "ask": "What is 2 × 5?", "look_for": {"right": "10", "mistake": "Writes 7."}},
+  {"n": 16, "say": "In this problem there are 4 shirts and 3 caps.", "ask": "How many combinations?", "look_for": {"right": "12", "mistake": "Writes 7."}},
+  {"n": 17, "say": "In this problem we find meals.", "ask": "How many meals?", "look_for": {"right": "6 × 2 = 12", "mistake": "Writes 8."}},
+  {"n": 18, "say": "In this problem we know the total: 12.", "ask": "How many caps?", "look_for": {"right": "3", "mistake": "Writes 8 (12 − 4)."}},
+  {"n": 19, "say": "In this problem we choose add or multiply.", "ask": "How many ice creams?", "look_for": {"right": "3 × 6 = 18", "mistake": "Circles 3 + 6."}},
+  {"n": 20, "say": "In this problem there are 3 sets.", "ask": "How many meals?", "look_for": {"right": "12", "mistake": "Writes 7 (adds)."}},
+  {"n": 21, "say": "In this problem the order changes.", "ask": "Are cheese + white bread and white bread + cheese the same combination?", "look_for": {"right": "same", "mistake": "Circles different."}},
+  {"n": 22, "say": "Let's check your answers.", "ask": "How many meals do 2 breads, 3 fillings and 2 drinks make?", "look_for": {"right": "1: 4 · 2: 10 · 3: 12 · 4: 6 × 2 = 12 · 5: 3 · 6: 3 × 6 = 18 · 7: 12 · 8: same", "mistake": "Writes 7 for box 7: adds 2 + 3 + 2."}},
+  {"n": 23, "say": "Do the exit ticket on your own.", "ask": "What are 3 × 5 and 2 × 6?", "look_for": {"right": "1: 4 × 5 = 20 · 2: Aisha", "mistake": "Says they are the same: adds 3 + 5 and 2 + 6."}}
  ]}

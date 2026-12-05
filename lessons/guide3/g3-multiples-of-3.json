@@ -12,12 +12,14 @@
   {"n": 10, "say": "Let's hop 3 squares each time on the grid.", "ask": "Is 13 a multiple of 3?", "look_for": {"right": "3, 6, 9, 12, 15, 18, 21, 24, 27, 30", "mistake": "Colors 13 or 16: picks numbers that end in 3 or 6."}},
   {"n": 11, "say": "Eva multiplies her number by 3 and gets 33.", "ask": "How many groups of 3 make 33?", "look_for": {"right": "11: 33 ÷ 3 = 11", "mistake": "Writes 30: takes away 3 instead of dividing."}},
   {"n": 12, "say": "Hamad gets QR 3 each week for 5 weeks.", "ask": "How much money in all?", "look_for": {"right": "5 × 3 = 15, so QR 15.", "mistake": "Writes QR 8: adds 5 + 3."}},
-  {"n": 13, "say": "Now do the problems on page 4.", "ask": "What is 7 × 3?", "look_for": {"right": "1: 21 · 2: c) 18 · 3: No, 16 = 5 groups of 3 and 1 left over.", "mistake": "Circles 16 for 5 × 3 + 1 × 3: adds 1, not 1 group of 3."}},
-  {"n": 14, "say": "Let's check your answers.", "ask": "Is 16 a multiple of 3?", "look_for": {"right": "1: 21 · 2: c) 18 · 3: No, 16 = 5 groups of 3 and 1 left over.", "mistake": "Agrees with Tiny: thinks a number ending in 6 is a multiple of 3."}},
-  {"n": 15, "say": "Do the exit ticket on your own.", "ask": "Is 27 a multiple of 3?", "look_for": {"right": "1: 15 · 2: Yes, 9 × 3 = 27", "mistake": "Writes 13 for 4 × 3 + 1 × 3: adds 1, not 3."}},
-  {"n": 16, "say": "Count in 3s along the line.", "ask": "What comes after 24?", "look_for": {"right": "27 and 33", "mistake": "Writes 25 and 31: adds 1, not 3."}},
-  {"n": 17, "say": "Count in 3s and listen for each number.", "ask": "Do you say 14 when you count in 3s?", "look_for": {"right": "9, 15 and 18", "mistake": "Circles 14 or 20: picks numbers near a multiple without counting in 3s."}},
-  {"n": 18, "say": "Partition 15 into 10 and 5.", "ask": "What is 10 × 3 + 5 × 3?", "look_for": {"right": "30 + 15 = 45", "mistake": "Writes 18: adds 15 + 3."}},
-  {"n": 19, "say": "Work out each fact before you circle.", "ask": "Is 21 × 3 = 60?", "look_for": {"right": "True, True, False (21 × 3 = 63)", "mistake": "Circles True for 21 × 3 = 60: forgets 1 more group of 3."}},
-  {"n": 20, "say": "Mariam's tower is 3 times as tall as Omar's 7 cm tower.", "ask": "How much taller is Mariam's tower?", "look_for": {"right": "7 × 3 = 21 cm; 21 − 7 = 14 cm taller.", "mistake": "Stops at 21: gives the height, not how much taller."}}
+  {"n": 13, "say": "In this problem we find 7 × 3.", "ask": "What is 7 × 3?", "look_for": {"right": "21", "mistake": "Writes 10 (7 + 3)."}},
+  {"n": 14, "say": "In this problem we choose the answer to 5 × 3 + 1 × 3.", "ask": "What is 5 × 3 + 1 × 3?", "look_for": {"right": "c) 18 (6 groups of 3)", "mistake": "Circles 16 (15 + 1)."}},
+  {"n": 15, "say": "In this problem we check Tiny and explain why.", "ask": "Is Tiny right?", "look_for": {"right": "No. Count in 3s: 15, 18. 16 is not there. 16 = 5 groups of 3 and 1 left over.", "mistake": "Agrees with Tiny."}},
+  {"n": 16, "say": "Let's check your answers.", "ask": "Is 16 a multiple of 3?", "look_for": {"right": "1: 21 · 2: c) 18 · 3: No, 16 = 5 groups of 3 and 1 left over.", "mistake": "Agrees with Tiny: thinks a number ending in 6 is a multiple of 3."}},
+  {"n": 17, "say": "Do the exit ticket on your own.", "ask": "Is 27 a multiple of 3?", "look_for": {"right": "1: 15 · 2: Yes, 9 × 3 = 27", "mistake": "Writes 13 for 4 × 3 + 1 × 3: adds 1, not 3."}},
+  {"n": 18, "say": "Count in 3s along the line.", "ask": "What comes after 24?", "look_for": {"right": "27 and 33", "mistake": "Writes 25 and 31: adds 1, not 3."}},
+  {"n": 19, "say": "Count in 3s and listen for each number.", "ask": "Do you say 14 when you count in 3s?", "look_for": {"right": "9, 15 and 18", "mistake": "Circles 14 or 20: picks numbers near a multiple without counting in 3s."}},
+  {"n": 20, "say": "Partition 15 into 10 and 5.", "ask": "What is 10 × 3 + 5 × 3?", "look_for": {"right": "30 + 15 = 45", "mistake": "Writes 18: adds 15 + 3."}},
+  {"n": 21, "say": "Work out each fact before you circle.", "ask": "Is 21 × 3 = 60?", "look_for": {"right": "True, True, False (21 × 3 = 63)", "mistake": "Circles True for 21 × 3 = 60: forgets 1 more group of 3."}},
+  {"n": 22, "say": "Mariam's tower is 3 times as tall as Omar's 7 cm tower.", "ask": "How much taller is Mariam's tower?", "look_for": {"right": "7 × 3 = 21 cm; 21 − 7 = 14 cm taller.", "mistake": "Stops at 21: gives the height, not how much taller."}}
  ]}

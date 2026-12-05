@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Equivalent lengths (kilometers and meters)",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Equivalent_lengths_kilometres_and_metres-exit-1",
+   "n": 1,
+   "prompt": "Convert.",
+   "kind": "text",
+   "answer_line": "7 km = ___ m\n9,000 m = ___ km",
+   "read_aloud": "Say: \"Convert.\"",
+   "ccss": "4.MD.A.1",
+   "source_lesson": {
+    "title": "Equivalent lengths (kilometers and meters)",
+    "url": "lessons/g3-equivalent-lengths-kilometres-and-metres/",
+    "problem": "Exit 1"
+   },
+   "answer": "7,000 m; 9 km",
+   "answer_full": "7,000 m; 9 km",
+   "work": "<p class=\"frame\">7 km = <span class=\"box\"></span> m</p><p class=\"frame\">9,000 m = <span class=\"box\"></span> km</p>",
+   "teacher": {
+    "introduce": "In this problem we convert both ways.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Equivalent_lengths_kilometres_and_metres-exit-2",
+   "n": 2,
+   "prompt": "Write 6,450 m in km and m.",
+   "kind": "text",
+   "answer_line": "6,450 m = ___ km ___ m",
+   "read_aloud": "Say: \"Write 6,450 m in km and m.\"",
+   "ccss": "4.MD.A.1",
+   "source_lesson": {
+    "title": "Equivalent lengths (kilometers and meters)",
+    "url": "lessons/g3-equivalent-lengths-kilometres-and-metres/",
+    "problem": "Exit 2"
+   },
+   "answer": "6 km 450 m",
+   "answer_full": "6 km 450 m",
+   "work": "<p class=\"frame\">6,450 m = <span class=\"box\"></span> km <span class=\"box\"></span> m</p>",
+   "teacher": {
+    "introduce": "In this problem we split a length.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -13,12 +13,14 @@
   {"n": 11, "say": "Split 0.52 in 2 ways.", "ask": "What goes with 0.51 to make 0.52?", "look_for": {"right": "0.02 and 0.01", "mistake": "Writes 0.1: thinks 1 hundredth is 0.1."}},
   {"n": 12, "say": "Look at each place in 3.06.", "ask": "Which place is the 6 in?", "look_for": {"right": "0 (no tenths)", "mistake": "Writes 0.6: puts the 6 in the tenths."}},
   {"n": 13, "say": "Complete both part-whole models for 0.68.", "ask": "What goes with 0.15 to make 0.68?", "look_for": {"right": "0.08 and 0.53", "mistake": "Writes 0.83 for the second model: adds 0.68 + 0.15 instead of subtracting."}},
-  {"n": 14, "say": "Now split decimals on page 4.", "ask": "What goes with 0.7 to make 0.85?", "look_for": {"right": "1: 0.85 = 0.7 + 0.15 · 2: 0.07 and 0.17 · 3: 0.4 and 1.7", "mistake": "Writes 0.7 + 0.5 for box 1: forgets the tenth in the second group."}},
-  {"n": 15, "say": "Let's check your parts.", "ask": "What is 1 + 0.08 + 1.7?", "look_for": {"right": "1: 0.85 = 0.7 + 0.15 · 2: 0.07 and 0.17 · 3: 0.4 and 1.7", "mistake": "Writes 0.7 for 2.78 in box 3: gets 1.78, not 2.78."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What goes with 0.7 to make 0.91?", "look_for": {"right": "1: like 0.6 + 0.02 and 0.5 + 0.12 · 2: 0.21", "mistake": "Writes the same split twice in box 1."}},
-  {"n": 17, "say": "Count the tenths and the hundredths in each group.", "ask": "What goes with 0.4 to make 0.85?", "look_for": {"right": "0.85 = 0.4 + 0.45", "mistake": "Writes 0.4 + 0.5: counts only the 5 hundredths in the second group."}},
-  {"n": 18, "say": "Split 0.74 in 2 ways.", "ask": "What goes with 0.6 to make 0.74?", "look_for": {"right": "0.04 and 0.14", "mistake": "Writes 0.04 twice: does not move a tenth for the second way."}},
-  {"n": 19, "say": "Find the parts that make each whole.", "ask": "How many hundredths is 0.1?", "look_for": {"right": "0.15 and 0.23", "mistake": "Writes 0.24 for 0.25 = 0.1 + ?: thinks 0.1 is 1 hundredth."}},
-  {"n": 20, "say": "Find the parts that make each whole.", "ask": "Is the 7 in 0.7 tenths or hundredths?", "look_for": {"right": "0.7 and 0.25", "mistake": "Writes 0.07: puts the 7 in the hundredths."}},
-  {"n": 21, "say": "Tiny says 0.57 = 0.4 + 0.01 + 0.07.", "ask": "Is 0.01 one tenth?", "look_for": {"right": "No: 0.4 + 0.01 + 0.07 = 0.48; 0.57 = 0.4 + 0.1 + 0.07.", "mistake": "Agrees with Tiny: thinks 0.01 is 1 tenth."}}
+  {"n": 14, "say": "Write the two parts of 0.85.", "ask": "What do you do first?", "look_for": {"right": "0.85 = 0.7 + 0.15", "mistake": "Writes 0.7 + 0.5."}},
+  {"n": 15, "say": "Complete both part-whole models.", "ask": "What do you do first?", "look_for": {"right": "0.07 and 0.17", "mistake": "Writes 0.7 for the second."}},
+  {"n": 16, "say": "Find the missing numbers.", "ask": "What do you do first?", "look_for": {"right": "0.4 and 1.7", "mistake": "Writes 0.7 for 2.78."}},
+  {"n": 17, "say": "Let's check your parts.", "ask": "What is 1 + 0.08 + 1.7?", "look_for": {"right": "1: 0.85 = 0.7 + 0.15 · 2: 0.07 and 0.17 · 3: 0.4 and 1.7", "mistake": "Writes 0.7 for 2.78 in box 3: gets 1.78, not 2.78."}},
+  {"n": 18, "say": "Do the exit ticket on your own.", "ask": "What goes with 0.7 to make 0.91?", "look_for": {"right": "1: like 0.6 + 0.02 and 0.5 + 0.12 · 2: 0.21", "mistake": "Writes the same split twice in box 1."}},
+  {"n": 19, "say": "Count the tenths and the hundredths in each group.", "ask": "What goes with 0.4 to make 0.85?", "look_for": {"right": "0.85 = 0.4 + 0.45", "mistake": "Writes 0.4 + 0.5: counts only the 5 hundredths in the second group."}},
+  {"n": 20, "say": "Split 0.74 in 2 ways.", "ask": "What goes with 0.6 to make 0.74?", "look_for": {"right": "0.04 and 0.14", "mistake": "Writes 0.04 twice: does not move a tenth for the second way."}},
+  {"n": 21, "say": "Find the parts that make each whole.", "ask": "How many hundredths is 0.1?", "look_for": {"right": "0.15 and 0.23", "mistake": "Writes 0.24 for 0.25 = 0.1 + ?: thinks 0.1 is 1 hundredth."}},
+  {"n": 22, "say": "Find the parts that make each whole.", "ask": "Is the 7 in 0.7 tenths or hundredths?", "look_for": {"right": "0.7 and 0.25", "mistake": "Writes 0.07: puts the 7 in the hundredths."}},
+  {"n": 23, "say": "Tiny says 0.57 = 0.4 + 0.01 + 0.07.", "ask": "Is 0.01 one tenth?", "look_for": {"right": "No: 0.4 + 0.01 + 0.07 = 0.48; 0.57 = 0.4 + 0.1 + 0.07.", "mistake": "Agrees with Tiny: thinks 0.01 is 1 tenth."}}
  ]}

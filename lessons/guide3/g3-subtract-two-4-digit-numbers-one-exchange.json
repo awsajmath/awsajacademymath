@@ -13,10 +13,14 @@
   {"n": 11, "say": "3 ones is not enough to take 4, so let's exchange a ten.", "ask": "What is 13 − 4?", "look_for": {"right": "319 (13 − 4 = 9)", "mistake": "Writes 321: takes 3 from 4."}},
   {"n": 12, "say": "Sam says 364 − 82 = 382.", "ask": "Is Sam right?", "look_for": {"right": "False: 364 − 82 = 282.", "mistake": "Says true: takes 6 from 8 in the tens and does not exchange."}},
   {"n": 13, "say": "The school spends QR 280 of QR 450.", "ask": "What is QR 450 − QR 280?", "look_for": {"right": "QR 170", "mistake": "Writes QR 230: takes 5 from 8."}},
-  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "What is 476 − 158?", "look_for": {"right": "1: 318 · 2: 157 · 3: 419 · 4: 465 · 5: 311 eggs", "mistake": "Writes 545 for 527 − 62: takes 2 from 6 in the tens."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How many eggs are left after Monday?", "look_for": {"right": "1: 318 · 2: 157 · 3: 419 · 4: 465 · 5: 311 eggs", "mistake": "Writes 626 for 5: stops after Monday."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 361 − 255?", "look_for": {"right": "1: 106 · 2: 10", "mistake": "Writes 114 for 1: takes 1 from 5."}},
-  {"n": 17, "say": "Filip says 467 − 148 = 321.", "ask": "What is 17 − 8?", "look_for": {"right": "319", "mistake": "Circles 321: takes 7 from 8."}},
-  {"n": 18, "say": "Check 436 − 218 = 218.", "ask": "What is 218 + 218?", "look_for": {"right": "True", "mistake": "Says false: takes 6 from 8 in the ones and gets 222."}},
-  {"n": 19, "say": "Find the missing hundreds digit.", "ask": "What is 544 + 318?", "look_for": {"right": "8 (862 − 318 = 544)", "mistake": "Writes 2: takes 3 from 5 instead of adding."}}
+  {"n": 14, "say": "In this problem we subtract 158 from 476.", "ask": "Ask in every column: can I subtract?", "look_for": {"right": "318", "mistake": "322 (8 − 6)."}},
+  {"n": 15, "say": "In this problem we subtract 472 from 629.", "ask": "Not enough?", "look_for": {"right": "157", "mistake": "257."}},
+  {"n": 16, "say": "In this problem we subtract on grid paper.", "ask": "Not enough?", "look_for": {"right": "419", "mistake": "Digits not lined up."}},
+  {"n": 17, "say": "In this problem we subtract a 2-digit number.", "ask": "Not enough?", "look_for": {"right": "465", "mistake": "Lining up 62 from the left."}},
+  {"n": 18, "say": "In this problem a farm sells eggs on 2 days.", "ask": "How many eggs are left?", "look_for": {"right": "852 − 226 = 626. 626 − 315 = 311 eggs", "mistake": "Stops at 626."}},
+  {"n": 19, "say": "Let's check your answers.", "ask": "How many eggs are left after Monday?", "look_for": {"right": "1: 318 · 2: 157 · 3: 419 · 4: 465 · 5: 311 eggs", "mistake": "Writes 626 for 5: stops after Monday."}},
+  {"n": 20, "say": "Do the exit ticket on your own.", "ask": "What is 361 − 255?", "look_for": {"right": "1: 106 · 2: 10", "mistake": "Writes 114 for 1: takes 1 from 5."}},
+  {"n": 21, "say": "Filip says 467 − 148 = 321.", "ask": "What is 17 − 8?", "look_for": {"right": "319", "mistake": "Circles 321: takes 7 from 8."}},
+  {"n": 22, "say": "Check 436 − 218 = 218.", "ask": "What is 218 + 218?", "look_for": {"right": "True", "mistake": "Says false: takes 6 from 8 in the ones and gets 222."}},
+  {"n": 23, "say": "Find the missing hundreds digit.", "ask": "What is 544 + 318?", "look_for": {"right": "8 (862 − 318 = 544)", "mistake": "Writes 2: takes 3 from 5 instead of adding."}}
  ]}

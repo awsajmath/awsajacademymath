@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare areas",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Compare_areas-exit-1",
+   "n": 1,
+   "prompt": "Find each area. Then write <, > or =.",
+   "kind": "text",
+   "answer_line": "A = ___\nB = ___\nA ___ B",
+   "read_aloud": "Say: \"Find each area. Then write <, > or =.\" Point to the picture.",
+   "ccss": "3.MD.C.6",
+   "source_lesson": {
+    "title": "Compare areas",
+    "url": "lessons/g3-compare-areas/",
+    "problem": "Exit 1"
+   },
+   "answer": "9 and 7. A > B.",
+   "answer_full": "9 and 7. A > B.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 266.0 142.0\" width=\"266.0\" height=\"142.0\"><g transform=\"translate(0.0,0)\"><g transform=\"translate(0,0)\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"34\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"64\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"4\" y=\"34\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"34\" y=\"34\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"64\" y=\"34\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"4\" y=\"64\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"34\" y=\"64\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"64\" y=\"64\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/></g></g><text x=\"49.0\" y=\"134.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><g transform=\"translate(138.0,0)\"><g transform=\"translate(0,0)\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"34\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"64\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"94\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"4\" y=\"34\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"34\" y=\"34\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"64\" y=\"34\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/></g></g><text x=\"202.0\" y=\"134.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg>",
+   "work": "<p class=\"frame\">A = <span class=\"box\"></span></p><p class=\"frame\">B = <span class=\"box\"></span></p><p class=\"frame\">A <span class=\"box\"></span> B</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 2 areas.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow dots."
+   }
+  },
+  {
+   "id": "G3_Compare_areas-exit-2",
+   "n": 2,
+   "prompt": "Circle the shape with the greater area.",
+   "kind": "text",
+   "answer_line": "A B",
+   "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture.",
+   "ccss": "3.MD.C.6",
+   "source_lesson": {
+    "title": "Compare areas",
+    "url": "lessons/g3-compare-areas/",
+    "problem": "Exit 2"
+   },
+   "answer": "B (9 squares; A has 8)",
+   "answer_full": "B (9 squares; A has 8)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 298.0 118.0\" width=\"298.0\" height=\"118.0\"><g transform=\"translate(0.0,0)\"><g transform=\"translate(0,0)\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"26\" y=\"4\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"48\" y=\"4\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"70\" y=\"4\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"92\" y=\"4\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"114\" y=\"4\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"136\" y=\"4\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"158\" y=\"4\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/></g></g><text x=\"92.0\" y=\"110.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><g transform=\"translate(224.0,0)\"><g transform=\"translate(0,0)\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"26\" y=\"4\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"48\" y=\"4\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"4\" y=\"26\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"26\" y=\"26\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"48\" y=\"26\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"4\" y=\"48\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"26\" y=\"48\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"48\" y=\"48\" width=\"22\" height=\"22\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/></g></g><text x=\"261.0\" y=\"110.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">A</span> <span class=\"pick\">B</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the greater area.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow counts under the shapes."
+   }
+  }
+ ]
+}

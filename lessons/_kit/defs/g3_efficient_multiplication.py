@@ -394,3 +394,11 @@ set_support_tools(L, {
         ({"k": "equalgroups", "groups": 2, "each": "?", "total": 260, "answer": 130}, {"k": "barmodel", "mode": "share", "total": 260, "groups": 2, "each": "?", "answer": 130}),
     ],
 })
+
+# Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
+from defs._pic_size import enlarge as _enlarge  # noqa: E402
+_enlarge(L, [('ido', 2), ('wedo', 0), ('youdo', 0), ('youdo', 3), ('youdo', 6)], 46, 170)
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

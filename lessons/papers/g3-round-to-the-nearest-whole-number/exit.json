@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Round to the nearest whole number",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Round_to_the_nearest_whole_number-exit-1",
+   "n": 1,
+   "prompt": "Round to the nearest whole number.",
+   "kind": "text",
+   "answer_line": "4.2 rounds to ___\n13.7 rounds to ___",
+   "read_aloud": "Say: \"Round to the nearest whole number.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Round to the nearest whole number",
+    "url": "lessons/g3-round-to-the-nearest-whole-number/",
+    "problem": "Exit 1"
+   },
+   "answer": "4; 14",
+   "answer_full": "4; 14",
+   "work": "<p class=\"frame\">4.2 rounds to <span class=\"box\"></span></p><p class=\"frame\">13.7 rounds to <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we round 2 decimals.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Round_to_the_nearest_whole_number-exit-2",
+   "n": 2,
+   "prompt": "Round 3.5 to the nearest whole number. Explain.",
+   "kind": "text",
+   "answer_line": "3.5 rounds to ___\nIt is halfway, so it rounds ___",
+   "read_aloud": "Say: \"Round 3.5 to the nearest whole number. Explain.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Round to the nearest whole number",
+    "url": "lessons/g3-round-to-the-nearest-whole-number/",
+    "problem": "Exit 2"
+   },
+   "answer": "4; up",
+   "answer_full": "4; up",
+   "work": "<p class=\"frame\">3.5 rounds to <span class=\"box\"></span></p><p class=\"frame\">It is halfway, so it rounds <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we round halfway.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

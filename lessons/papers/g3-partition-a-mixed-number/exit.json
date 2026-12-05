@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Partition a mixed number",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Partition_a_mixed_number-exit-1",
+   "n": 1,
+   "prompt": "Partition 4 2/3 into a whole number and a fraction.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Partition 4 2/3 into a whole number and a fraction.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 4.NF.B.3",
+   "source_lesson": {
+    "title": "Partition a mixed number",
+    "url": "lessons/g3-partition-a-mixed-number/",
+    "problem": "Exit 1"
+   },
+   "answer": "4 and 2/3",
+   "answer_full": "4 and 2/3",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 234\" width=\"230\" height=\"234\"><line x1=\"115.0\" y1=\"52\" x2=\"52\" y2=\"181.60000000000002\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"115.0\" y1=\"52\" x2=\"178\" y2=\"181.60000000000002\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"115.0\" cy=\"52\" r=\"48\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"95.0\" y=\"62.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"115.24\" y1=\"52\" x2=\"139.64\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"127.44\" y=\"46.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"127.44\" y=\"75.52\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">3</text><circle cx=\"52\" cy=\"181.60000000000002\" r=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"178\" cy=\"181.60000000000002\" r=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we split 4 and 2 thirds.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Model on the sheet; no prompting."
+   }
+  },
+  {
+   "id": "G3_Partition_a_mixed_number-exit-2",
+   "n": 2,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Complete.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 4.NF.B.3",
+   "source_lesson": {
+    "title": "Partition a mixed number",
+    "url": "lessons/g3-partition-a-mixed-number/",
+    "problem": "Exit 2"
+   },
+   "answer": "1 4/5",
+   "answer_full": "1 4/5",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 296 88\" width=\"296\" height=\"88\"><text x=\"19.3\" y=\"56.5\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" text-anchor=\"middle\">2</text><line x1=\"43.35\" y1=\"43.0\" x2=\"71.35\" y2=\"43.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"57.35\" y=\"35.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"57.35\" y=\"72.4\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"101.35\" y=\"53.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"135.85\" y=\"53.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"170.35\" y=\"53.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">+</text><rect x=\"195.6\" y=\"17.5\" width=\"38.0\" height=\"51.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"241.60000000000002\" y1=\"43.0\" x2=\"287.6\" y2=\"43.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"245.85000000000002\" y=\"6.5\" width=\"37.5\" height=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"245.85000000000002\" y=\"48.0\" width=\"37.5\" height=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem 1 whole is one part.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

@@ -215,7 +215,7 @@ B10 = lambda n: {"k": "bundles", "tens": n // 10, "ones": n % 10}
 upgrade(L, warm4=[
     W(big("48 + 35 ="), "83", "48 + 35 = ___", "Add and subtract", "fluency", calc=True),
     W(f'Count in 5s.{big(f"35, 40, 45, {BOX}")}', "50", "35, 40, 45, ___", "Counting", "last week"),
-    W(f'Write the time.{vis(svg.clock(6, 30, r=70))}{fr(f"{BOX} : {BOX}")}', "6:30", "What time is it? (6:30)", "Time", "last month"),
+    W(f'Write the time.{vis(svg.clock(6, 30, r=70))}{fr(f"{BOX} : {BOX}")}', "6:30", "What time is it?", "Time", "last month"),
     W(f'Circle the heavier mass.{choices(["800 g", "1 kg"])}', "1 kg", "Circle the heavier mass: 800 g or 1 kg.", "Measurement", "last term"),
 ], student_intro="In this lesson we will show 3-digit numbers with base 10 and counters, and write the number.",
    warm_tier2="Read the boxes aloud. Have base 10 blocks, a 100 square, a clock and a 1 kg bag.",
@@ -426,3 +426,7 @@ fill_teacher(L, {
     "exit": [("“Read it yourself. Look for an empty column.”", _Z), ("“Read it yourself. Compare one column at a time.”", "Reteach the prerequisite: compare one column at a time. Build 634 and 313 side by side.")],
 })
 for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count the candies" problems
+
+# Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
+from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
+_clocks(L)

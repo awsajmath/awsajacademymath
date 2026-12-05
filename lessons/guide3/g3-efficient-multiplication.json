@@ -13,12 +13,15 @@
   {"n": 11, "say": "4 × 10 has 1 column of 4 too many.", "ask": "How many counters are in 1 column?", "look_for": {"right": "40 − 4 = 36", "mistake": "Writes 40 − 1 = 39: takes away 1, not 1 column of 4."}},
   {"n": 12, "say": "Omar partitions, and Esther does × 10 then halves.", "ask": "What is 14 × 10?", "look_for": {"right": "Omar: 50 + 20 = 70; Esther: 140, half is 70.", "mistake": "Writes 140 for Esther's way: forgets to halve 14 × 10."}},
   {"n": 13, "say": "Halve one number and double the other.", "ask": "What are half of 12 and double 5?", "look_for": {"right": "12 × 5 = 6 × 10 = 60", "mistake": "Halves 12 but does not double 5: writes 6 × 5 = 30."}},
-  {"n": 14, "say": "Now multiply on page 4.", "ask": "What is 8 × 4?", "look_for": {"right": "1: 40 + 32 = 72 · 2: 70 − 7 = 63 · 3: both 90; Amir has fewer steps · 4: 150 − 15 = 135", "mistake": "Writes 40 + 8 for box 1: adds 8, not 8 × 4."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "Why is Amir's way shorter?", "look_for": {"right": "1: 40 + 32 = 72 · 2: 70 − 7 = 63 · 3: both 90; Amir has fewer steps · 4: 150 − 15 = 135", "mistake": "Writes 70 − 1 = 69 for box 2: takes away 1, not 7."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is half of 260?", "look_for": {"right": "1: 40 + 28 = 68 · 2: 260, half is 130", "mistake": "Writes 40 + 7 = 47 for box 1: adds 7, not 7 × 4."}},
-  {"n": 17, "say": "Halve one number and double the other.", "ask": "What are half of 12 and double 5?", "look_for": {"right": "12 × 5 = 6 × 10 = 60", "mistake": "Halves 12 but does not double 5: writes 6 × 5 = 30."}},
-  {"n": 18, "say": "To multiply by 8, we double, double, double.", "ask": "What is double 28?", "look_for": {"right": "14, 28, 56, so 7 × 8 = 56", "mistake": "Doubles only twice and writes 28."}},
-  {"n": 19, "say": "Tiny starts from 20 × 3 to find 21 × 3.", "ask": "Is 21 groups more or less than 20 groups?", "look_for": {"right": "Add 3: 21 × 3 = 63", "mistake": "Takes away 3 and writes 57."}},
-  {"n": 20, "say": "Multiply 18 by 10, then halve.", "ask": "What is half of 180?", "look_for": {"right": "180, 90", "mistake": "Writes 180: multiplies by 10 but forgets to halve."}},
-  {"n": 21, "say": "Work out 16 × 5 two ways, then pick one.", "ask": "Which way has fewer steps?", "look_for": {"right": "50 + 30 = 80 and 8 × 10 = 80; either, with a reason.", "mistake": "Picks a way but gives no reason."}}
+  {"n": 14, "say": "Partition 18 into 10 and 8.", "ask": "What is 18 × 4?", "look_for": {"right": "40 + 32 = 72", "mistake": "Writes 40 + 8."}},
+  {"n": 15, "say": "Use 7 × 10 to work out 7 × 9.", "ask": "How many in the extra column?", "look_for": {"right": "70 − 7 = 63", "mistake": "70 − 1 = 69."}},
+  {"n": 16, "say": "Compare Ron's way and Amir's way.", "ask": "Who has fewer steps?", "look_for": {"right": "Ron: 60 + 30 = 90. Amir: 30 × 3 = 90. Amir has fewer steps.", "mistake": "Different answers."}},
+  {"n": 17, "say": "Use Jack's way for 15 × 9.", "ask": "What is 15 × 9?", "look_for": {"right": "150 − 15 = 135", "mistake": "150 − 9 = 141."}},
+  {"n": 18, "say": "Let's check your answers.", "ask": "Why is Amir's way shorter?", "look_for": {"right": "1: 40 + 32 = 72 · 2: 70 − 7 = 63 · 3: both 90; Amir has fewer steps · 4: 150 − 15 = 135", "mistake": "Writes 70 − 1 = 69 for box 2: takes away 1, not 7."}},
+  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is half of 260?", "look_for": {"right": "1: 40 + 28 = 68 · 2: 260, half is 130", "mistake": "Writes 40 + 7 = 47 for box 1: adds 7, not 7 × 4."}},
+  {"n": 20, "say": "Halve one number and double the other.", "ask": "What are half of 12 and double 5?", "look_for": {"right": "12 × 5 = 6 × 10 = 60", "mistake": "Halves 12 but does not double 5: writes 6 × 5 = 30."}},
+  {"n": 21, "say": "To multiply by 8, we double, double, double.", "ask": "What is double 28?", "look_for": {"right": "14, 28, 56, so 7 × 8 = 56", "mistake": "Doubles only twice and writes 28."}},
+  {"n": 22, "say": "Tiny starts from 20 × 3 to find 21 × 3.", "ask": "Is 21 groups more or less than 20 groups?", "look_for": {"right": "Add 3: 21 × 3 = 63", "mistake": "Takes away 3 and writes 57."}},
+  {"n": 23, "say": "Multiply 18 by 10, then halve.", "ask": "What is half of 180?", "look_for": {"right": "180, 90", "mistake": "Writes 180: multiplies by 10 but forgets to halve."}},
+  {"n": 24, "say": "Work out 16 × 5 two ways, then pick one.", "ask": "Which way has fewer steps?", "look_for": {"right": "50 + 30 = 80 and 8 × 10 = 80; either, with a reason.", "mistake": "Picks a way but gives no reason."}}
  ]}

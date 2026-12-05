@@ -12,11 +12,14 @@
   {"n": 10, "say": "Let's compare Team A and Team C.", "ask": "Which row is longer?", "look_for": {"right": "< (6 is less than 13)", "mistake": "Circles greater than: points the sign the wrong way."}},
   {"n": 11, "say": "Let's add the points for all 4 teams.", "ask": "How many points does each picture show?", "look_for": {"right": "6 + 6 + 13 + 7 = 32 points", "mistake": "Writes 8: adds the pictures, not the points."}},
   {"n": 12, "say": "Find how many more votes for Green than Blue.", "ask": "Is the Green bar on 12 or between 12 and 16?", "look_for": {"right": "5", "mistake": "Reads Green as 12, on the gridline below."}},
-  {"n": 13, "say": "Now do the problems on page 4.", "ask": "How many children chose banana?", "look_for": {"right": "1: 20 · 2: 8 · 3: 46 children · 4: False. Half of 46 is 23.", "mistake": "Writes 10 for banana: counts gridlines, not the scale."}},
-  {"n": 14, "say": "Let's check your answers.", "ask": "What is half of 46?", "look_for": {"right": "1: 20 · 2: 8 · 3: 46 children · 4: False. Half of 46 is 23.", "mistake": "Says True for box 4: thinks the tallest bar is more than half."}},
-  {"n": 15, "say": "Do the exit ticket on your own.", "ask": "What is 5 − 3?", "look_for": {"right": "1: 2 · 2: 11", "mistake": "Writes 8 for box 1: adds instead of subtracts."}},
-  {"n": 16, "say": "Find how many fewer chose grape than orange.", "ask": "What is 8 − 6?", "look_for": {"right": "2", "mistake": "Writes 14: adds; fewer also means subtract."}},
-  {"n": 17, "say": "Compare apple and orange.", "ask": "Which bar is taller?", "look_for": {"right": "> (12 is greater than 8)", "mistake": "Circles less than: points the sign the wrong way."}},
-  {"n": 18, "say": "Add each pair of fruits.", "ask": "What is 12 + 8?", "look_for": {"right": "a) apple and orange", "mistake": "Circles c: apple and grape make 18, not 20."}},
-  {"n": 19, "say": "Add apple and grape, then compare with orange.", "ask": "What is 18 − 8?", "look_for": {"right": "10 more", "mistake": "Stops at 18: does not compare with orange."}}
+  {"n": 13, "say": "In this problem we read a bar.", "ask": "How many children chose banana?", "look_for": {"right": "20", "mistake": "Writes 10 (gridlines)."}},
+  {"n": 14, "say": "In this problem we find how many more.", "ask": "How many more children chose banana than apple?", "look_for": {"right": "8", "mistake": "Adding: 32."}},
+  {"n": 15, "say": "In this problem we find the total.", "ask": "How many children in all?", "look_for": {"right": "12 + 20 + 6 + 8 = 46 children", "mistake": "Leaves out a bar."}},
+  {"n": 16, "say": "In this problem we check Tiny's claim.", "ask": "What do you do first?", "look_for": {"right": "False. 46 children in all; half of 46 is 23; 20 is less than 23.", "mistake": "Says True because banana is the tallest."}},
+  {"n": 17, "say": "Let's check your answers.", "ask": "What is half of 46?", "look_for": {"right": "1: 20 · 2: 8 · 3: 46 children · 4: False. Half of 46 is 23.", "mistake": "Says True for box 4: thinks the tallest bar is more than half."}},
+  {"n": 18, "say": "Do the exit ticket on your own.", "ask": "What is 5 − 3?", "look_for": {"right": "1: 2 · 2: 11", "mistake": "Writes 8 for box 1: adds instead of subtracts."}},
+  {"n": 19, "say": "Find how many fewer chose grape than orange.", "ask": "What is 8 − 6?", "look_for": {"right": "2", "mistake": "Writes 14: adds; fewer also means subtract."}},
+  {"n": 20, "say": "Compare apple and orange.", "ask": "Which bar is taller?", "look_for": {"right": "> (12 is greater than 8)", "mistake": "Circles less than: points the sign the wrong way."}},
+  {"n": 21, "say": "Add each pair of fruits.", "ask": "What is 12 + 8?", "look_for": {"right": "a) apple and orange", "mistake": "Circles c: apple and grape make 18, not 20."}},
+  {"n": 22, "say": "Add apple and grape, then compare with orange.", "ask": "What is 18 − 8?", "look_for": {"right": "10 more", "mistake": "Stops at 18: does not compare with orange."}}
  ]}

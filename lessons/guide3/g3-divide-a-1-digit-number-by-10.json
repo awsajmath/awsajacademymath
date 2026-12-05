@@ -8,7 +8,7 @@
   {"n": 6, "say": "To divide by 10, the digit moves one place to the right.", "ask": "Where does the 3 go in 3 ÷ 10?", "look_for": {"right": "To the tenths: 0.3.", "mistake": "Moves the digit left and writes 30."}},
   {"n": 7, "say": "1 one is 10 tenths, so I share 10 tenths into 10 groups.", "ask": "Is each group bigger or smaller than 1?", "look_for": {"right": "0.1", "mistake": "Writes 10: multiplies by 10."}},
   {"n": 8, "say": "Each row is 1 one, so 5 rows are 50 tenths.", "ask": "How many tenths are in 1 group?", "look_for": {"right": "0.5", "mistake": "Writes 50: counts all the tenths, not 1 group."}},
-  {"n": 9, "say": "The 3 moves one place right, and 0 holds the ones.", "ask": "What goes in the ones place?", "look_for": {"right": "3 tenths: 3 ÷ 10 = 0.3", "mistake": "Writes 30: moves the digit the wrong way."}},
+  {"n": 9, "say": "In this problem we find 3 ÷ 10 on the chart.", "ask": "What is 3 ÷ 10?", "look_for": {"right": "3 tenths", "mistake": "Writes .3 or 30."}},
   {"n": 10, "say": "4 ones are 40 tenths, shared into 10 groups.", "ask": "How many tenths are in 1 group?", "look_for": {"right": "0.4", "mistake": "Writes 40: counts all the tenths."}},
   {"n": 11, "say": "Move the 7 one place to the right.", "ask": "What goes in the ones place?", "look_for": {"right": "0.7", "mistake": "Writes 70: multiplies by 10."}},
   {"n": 12, "say": "Dora shares into 10 parts, and Alex moves the digit.", "ask": "Do both ways give the same answer?", "look_for": {"right": "c) both", "mistake": "Circles one name: thinks only one way works."}},
