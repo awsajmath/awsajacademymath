@@ -331,3 +331,4 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Independent paper (Tim, 5 Dec): warm-up on the front, a full page of fluency on the back, sized so the two together fill the whole 15-minute station.
 - Keep the minutes-per-station buttons (15 / 18 / 20) as in the mockups (Tim, 5 Dec); 3 x 15 = 45 is the default.
 - A working timer is on (Tim, 5 Dec): Start counts down each round from the chosen minutes, shows clearly when time is up, then moves to the next round of the rotation table.
+- Layout picked (Tim, 5 Dec): mockup A, the three station cards side by side with the rotation table under them. Apply the decisions above (45 minutes, working timer, simple 3-step independent flow, warm-up front and fluency back).
