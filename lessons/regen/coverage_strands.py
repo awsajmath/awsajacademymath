@@ -80,32 +80,114 @@ def load_rules(f):
     return d["strand"], nyet, rules
 
 
-# "Circle True or False for each one." with 2 to 4 number sentences a op b = c of one kind: the checkall_* types
-# (3 sentences on one card, each with its own True and False). Read before the strands' "not yet" rules, which leave
-# out True or False problems.
+# "Circle True or False for each one." (also "Circle True or False." with 2 to 4 lines): the checkall_* types (3 lines
+# on one card, each with its own True and False). Each line is sorted into a kind; the card's kind is the kind of at least
+# 2 lines, and the other lines are of that kind or a close one (a place value line on a compare card ...). Sums of one
+# kind (a op b = c) and, from Tim's 5 Dec answer, statements: compare decimals (0.09 > 0.1), place value words
+# (3 tenths = 0.03), a fraction of an amount (1/3 of 33 = 11, If 1/5 is 4, the whole is 20), fractions and decimals
+# (1/4 = 0.25). Read before the strands' "not yet" rules, which leave out True or False problems.
 _N = r"\d{1,3}(?:,\d{3})*"
 _D = r"\d{1,3}(?:,\d{3})*(?:\.\d+)?"
+_DP = r"\d{1,3}(?:,\d{3})*\.\d+"
 _F = r"\d+/\d+"
-FOR_EACH = [
+_FS = r"(?:\d+ )?\d+(?:/| )\d+"          # a fraction as the lesson text reads it: 3/4, or stacked "3 4", or "1 2 10"
+_PW = r"\d+ (?:ones?|tenths?|hundredths?|thousandths?)(?: and \d+ (?:ones?|tenths?|hundredths?|thousandths?))*"
+LINE_KINDS = [
     ("checkall_addsub", rf"{_N} [+−] {_N} = {_N}", "K G1 G2 G3 G4"),
     ("checkall_multdiv", rf"{_N} [×÷] {_N} = {_N}", "G2 G3 G4 G5"),
     ("checkall_decimal", rf"(?:{_D}) [+−×÷] (?:{_D}) = (?:{_D})", "G3 G4 G5"),
-    ("checkall_fraction", rf"{_F} [+−] {_F} = {_F}|{_F} × \d+ = {_F}", "G4 G5"),
+    ("checkall_fraction", rf"{_F} [+−] {_F} = {_F}|(?:\d+ )?{_F} × \d+ = (?:\d+ )?{_F}|\d+ {_F}|{_F} ÷ \d+ = {_F}", "G4 G5"),
+    ("checkall_compare", rf"(?=.*\d\.\d)(?:{_D}) [<>=] (?:{_D})", "G3 G4 G5"),
+    ("checkall_pvwords", rf"(?:{_D}|{_PW}) = (?:{_D}|{_PW})", "G3 G4 G5"),
+    ("checkall_fracof", rf"{_F} of {_N} = {_N}|If {_F} is {_N}, the whole is {_N}\.", "G3 G4 G5"),
+    ("checkall_fracdec", rf"{_FS} = (?:\d+ ÷ \d+ = )?{_DP}|{_DP} = {_FS}", "G3 G4 G5"),
 ]
+# a minority line of a close kind is fine (the card is about that topic); any other line leaves the card out
+CLOSE = {"checkall_pvwords": {"checkall_compare"}, "checkall_compare": {"checkall_pvwords"}, "checkall_fracdec": {"checkall_compare"}}
+_FD_CMP = re.compile(rf"(?:{_FS}) [<>] {_DP}|{_DP} [<>] (?:{_FS})")
 
 
-def for_each(text, grade):
-    m = re.match(r"\s*Circle True or False for each one\. \| (.*)$", text)
+def line_kinds(x):
+    ks = {t for t, rx, g in LINE_KINDS if re.fullmatch(rx, x)}
+    if "checkall_pvwords" in ks and not re.search(r"[a-z]", x):
+        ks.discard("checkall_pvwords")  # 0.5 = 0.50 is a compare line
+    if _FD_CMP.fullmatch(x):
+        ks.add("checkall_compare")  # 94/200 > 0.37: a fraction and a decimal compared
+    if "checkall_addsub" in ks or "checkall_multdiv" in ks:
+        ks -= {"checkall_compare", "checkall_pvwords"}
+    return ks
+
+
+def for_each_lines(text):
+    m = re.match(r"\s*(?:Circle True or False for each one\.|Circle True or False\.|True or false\? Circle\.) \| (.*)$", text)
     if not m:
         return None
     lines = [x.strip() for x in m.group(1).split("True False") if x.strip()]
     if not 2 <= len(lines) <= 4 or m.group(1).count("True False") != len(lines):
         return None
-    for t, rx, grades in FOR_EACH:
-        if t == "checkall_decimal" and not re.search(r"\d\.\d", m.group(1)):
+    return lines
+
+
+def no_tier_for(t, lines, grade):
+    """True when the card's sentences are of a kind its type has no tier for (they would regenerate as another kind)"""
+    for x in lines:
+        m = re.fullmatch(r"([\d,.]+) ([+−×÷]) ([\d,.]+) = ([\d,.]+)", x)
+        if not m:
+            continue
+        a, op, b = float(m.group(1).replace(",", "")), m.group(2), m.group(3).replace(",", "")
+        if t == "checkall_addsub" and a >= 100 and float(b) < 10:
+            return True  # 367 + 5 across a 10: no tier adds ones to a 3-digit number with an exchange
+        if t == "checkall_decimal" and op in "×÷" and b not in ("10", "100", "1000"):
+            if op == "÷" and "." in b:
+                return True  # 5.6 ÷ 0.7: no tier divides by a decimal
+            if "." not in b and grade != "G5":
+                return True  # a decimal × or ÷ a whole number: the G5 tier only
+    return False
+
+
+def for_each(text, grade):
+    lines = for_each_lines(text)
+    if not lines:
+        return None
+    kinds = [line_kinds(x) for x in lines]
+    for t, rx, grades in LINE_KINDS:
+        if grade not in grades.split() or t == "checkall_decimal" and not re.search(r"\d\.\d", " ".join(lines)):
             continue  # decimal sentences: at least one decimal
-        if grade in grades.split() and all(re.fullmatch(rx, x) for x in lines):
-            return t
+        n = sum(t in k for k in kinds)
+        if n == len(lines) or (n >= 2 and n >= len(lines) - 1 and all(t in k or k & CLOSE.get(t, set()) for k in kinds)):
+            return t if no_tier_for(t, [x for x, k in zip(lines, kinds) if t in k], grade) is False else None
+    return None
+
+
+# One-step multiply or divide word problems (multdiv_story, G2 to G5): two numbers in the story, one question, and the
+# question says the kind. Only for lesson problems no other rule takes (read last), and only in the strand with the type.
+STORY_NOT = re.compile(r"QR|\bleft\b|more|fewer|remainder|Draw|Explain|Which|times as|cost|minutes|hours|\b(?:km|cm|kg|ml|m)\b|\bof\b|"
+                       r"Show|Write|\br\b|menu|combination|sandwich|meals|edges|Estimate|Round|\?.*\?|[×÷+−=]", re.I)
+STORY_KINDS = [  # (kind, the story must say, the question)
+    ("needed", r"", r"How many \w+(?: \w+)? (?:are|is) needed\?|How many \w+ do (?:we|you|they) need\?|How many \w+ does \w+ need"),
+    ("full", r"", r"How many full \w+"),
+    ("share", r"\b(?:shares?|equally|equal)\b", r"(?:in|on|at) each \w+\?$|does each \w+ get\?$|How many each\?$"),
+    ("group", r"\b(?:(?:in|on|at) each|holds|takes|seats)\b", r"^How many \w+(?: can \w+ fill| does \w+ fill| are there)?\?$"),
+    ("mul", r"\beach\b|\b(?:has|holds|seats) \d|\d \w+ in a \w+", r"in all\?$|altogether\?$|can go\?$|are in \d+ \w+\?$|do \d+ \w+ have\?$"),
+]
+
+
+def story_kind(text, grade):
+    story = text.split(" | ")[0].strip()
+    if grade not in ("G3", "G4", "G5") or STORY_NOT.search(story) or not story.endswith("?") or re.search(r"himself|herself", story):
+        return None
+    ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", story)]
+    if len(ns) != 2 or min(ns) < 2:
+        return None
+    big, small = max(ns), min(ns)
+    q = re.split(r"(?<=[.!?])\s+", story)[-1]
+    for kind, need, qrx in STORY_KINDS:
+        if re.search(need, story) and re.search(qrx, q):
+            if kind == "group" and big % small:
+                kind = "full" if re.search(r"fill\?$", q) else None  # How many bags can Ron fill? (615 candies, 4 in each)
+            if kind == "share" and big % small or kind in ("needed", "full") and not big % small:
+                return None
+            return kind
     return None
 
 
@@ -113,12 +195,13 @@ def classify(text, grade, nyet, rules):
     fe = for_each(text, grade)
     if fe:
         return fe
+    story = "multdiv_story" if any(t == "multdiv_story" for t, rx, g in rules) and story_kind(text, grade) else None
     if nyet and nyet.search(text):
-        return None
+        return story
     for t, rx, grades in rules:
-        if rx.search(text) and grade in grades:
+        if t != "multdiv_story" and rx.search(text) and grade in grades:
             return t
-    return None
+    return story
 
 
 # ---------------------------------------------------------------- level rules (like coverage.py params_for / tiers_for)
@@ -202,8 +285,14 @@ def wording_params(t, text):
         # the lesson's own words (Tim, 5 Dec): "Is Tiny right?" regenerates as Yes / No, otherwise True or False
         if re.search(r"\bIs \w+ (right|correct)\?", text) and not re.search(r"True or False", text, re.I):
             P["ask"] = "yesno"
-        if t.endswith("_fraction") and re.search(r"\d/\d+ × \d|\d × \d+/\d", text):
+        if t.endswith("_fraction") and re.search(r"\d+ \d+/\d+ × \d", text):
+            P["k"] = "mixtimes"  # a mixed number times a whole number
+        elif t.endswith("_fraction") and re.search(r"\d/\d+ ÷ \d", text):
+            P["k"] = "divint"  # a fraction divided by a whole number
+        elif t.endswith("_fraction") and re.search(r"\d/\d+ × \d|\d × \d+/\d", text):
             P["k"] = "times"  # a fraction times a whole number (the tier field k)
+        if t.startswith("checkall_"):
+            P.update(card_params(t, for_each_lines(text) or []))
         if t.endswith("_addsub"):
             # big sentences: place (add or take a ones, tens or hundreds number) or an exchange with D digits (tier field k)
             ss = [(int(a.replace(",", "")), int(b.replace(",", ""))) for a, b in re.findall(r"([\d,]+) [+\u2212] ([\d,]+) =", text)]
@@ -212,9 +301,57 @@ def wording_params(t, text):
                     P["k"] = "place"
                 else:
                     P["k"] = f"{len(str(max(max(a, b) for a, b in ss)))}dx"
+    elif t == "multdiv_story":
+        P["kind"] = story_kind(text, "G3")
     elif t == "fractions_dec_shaded":
         if re.search(r"as a fraction", text, re.I):
             P["as"] = "fraction"
+    return P
+
+
+def card_params(t, lines):
+    """the 3-sentence card's own kind (tier field k) and its one operation (Tim, 5 Dec: a subtraction lesson gets only
+    subtraction sentences)"""
+    P, own = {}, [x for x in lines if t in line_kinds(x)]
+    ops = {o for x in own for o in re.findall(r" ([+−×÷]) ", x)}
+    if t == "checkall_addsub" and len(ops) == 1:
+        P["op"] = ops.pop()
+    if t == "checkall_decimal" and len(ops) == 1 and ops <= {"×", "÷"}:
+        P["op"] = ops.pop()  # x or / only (the tiers keep that operation)
+    sums = [re.fullmatch(r"([\d,.]+) ([+−×÷]) ([\d,.]+) = ([\d,.]+)", x) for x in own]
+    sums = [(float(m.group(1).replace(",", "")), m.group(2), m.group(3).replace(",", "")) for m in sums if m]
+    if t == "checkall_addsub" and sums and all(a % 10 == 0 and float(b) % 10 == 0 and max(a, float(b)) < 100 for a, o, b in sums):
+        P["k"] = "tens"  # 20 + 70 = 90, 60 - 20 = 40
+    if t == "checkall_multdiv" and sums:
+        if all(a % 10 == 0 or float(b) % 10 == 0 for a, o, b in sums) and not all(max(a, float(b)) <= 12 for a, o, b in sums):
+            P["k"] = "x10"  # 60 x 30, 4,800 / 60: multiples of 10 (the nearest tier: x by 10, 100, 1,000)
+        elif all((o == "×" and a <= 12 and float(b) <= 12) or (o == "÷" and float(b) <= 12 and a <= 144) for a, o, b in sums):
+            P["k"] = "f25" if all({a, float(b)} & {2, 5} for a, o, b in sums if o == "×") else "fact"
+    if t == "checkall_decimal" and "op" not in P and sums and all(o in "×÷" and "." not in b and b not in ("10", "100", "1000") for a, o, b in sums):
+        P["k"] = "dint"  # 0.12 x 9, 9.6 / 4: a decimal x or / a whole number
+    if t == "checkall_compare":
+        dps = [[len(d) for d in re.findall(r"\.(\d+)", x)] for x in own]
+        m = max(max(d) for d in dps if d)
+        mix = any(len(set(d + [0] * (2 - len(d)))) > 1 for d in dps if d)
+        P["k"] = f"d{m - 1}{m}" if mix and m > 1 else f"d{m}"
+    elif t == "checkall_pvwords":
+        pl = [w for x in own for w in re.findall(r"\b(tenths?|hundredths?|thousandths?)\b", x)]
+        P["k"] = ["tenths", "hundredths", "thousandths"][max(["ten", "hun", "tho"].index(w[:3]) for w in pl)] if pl else "hundredths"
+    elif t == "checkall_fracof":
+        if any("the whole is" in x for x in own):
+            P["k"] = "whole"
+        else:
+            P["k"] = "unit" if all(re.match(r"1/", x) for x in own) else "nonunit"
+    elif t == "checkall_fracdec":
+        cat = []
+        for x in own:
+            m = re.search(r"(?:\d+ )?\d+(?:/| )(\d+)(?: =|$)", x)
+            if m:
+                d = int(m.group(1))
+                cat.append("tenths" if d == 10 else "hundredths" if d == 100 else "halves" if d in (2, 4, 5) else "eighths" if d == 8 else None)
+        cat = [c for c in cat if c]
+        if cat:
+            P["k"] = Counter(cat).most_common(1)[0][0]
     return P
 
 

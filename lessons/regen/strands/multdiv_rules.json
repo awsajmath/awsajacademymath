@@ -103,6 +103,12 @@
    "type": "multdiv_fact",
    "pattern": "\\b\\d+ (×|÷) \\d+ =|Find the answers?|Multiply or divide|Divide by \\d+\\.|Find the facts",
    "grades": "G2 G3 G4"
+  },
+  {
+   "type": "multdiv_story",
+   "pattern": "(?!)",
+   "grades": "G2 G3 G4 G5",
+   "note": "one-step word problems: matched by coverage_strands.story_kind (read last), never by this pattern"
   }
  ]
 }
