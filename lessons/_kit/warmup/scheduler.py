@@ -31,6 +31,20 @@ from . import items as I
 
 G = I.G_ORDER
 
+import json as _json
+import os as _os
+
+# fitloop.py (warmups-all-2, from warmups-fitloop-2's idea): the mm the paper player's print of a paper needed beyond
+# what fit.py measured, keyed "slug|warmup|Core" (or homework, Support). The swaps then keep going until the paper has
+# that much more room to spare, so it prints on one page. Committed, so every build gives the same papers; with no
+# entry, a paper is exactly what it was.
+_OVR_FILE = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'fit_overrides.json')
+_OVR = _json.load(open(_OVR_FILE)) if _os.path.isfile(_OVR_FILE) else {}
+
+
+def extra_mm(slug, kind, level):
+    return float(_OVR.get(f"{slug}|{'warmup' if kind == 'warm-up' else 'homework'}|{level}", 0))
+
 
 def gprev(g, k=1):
     i = G.index(g) - k
@@ -487,6 +501,7 @@ class _Fit:
         self.kind, self.X = kind, X
         self.young = X['grade'] in ('PK', 'K')
         self.protect = None
+        self.extra = extra_mm(X['slug'], kind, X['level'])
         self.t = self.measure()
 
     def snapshot(self):
@@ -509,7 +524,7 @@ class _Fit:
     def measure(self):
         from . import render as R
         P = R.paper_json(self.kind, self.X, self.X['slug'])
-        return FIT.tightness(P) if self.young else FIT.score(P)
+        return (FIT.tightness(P) if self.young else FIT.score(P)) + self.extra
 
     def trial(self, lst, i, new, by=.5):
         """Put new at lst[i]; keep it when the paper then needs at least `by` mm less (PK4 and K, from 5 Dec: or any less
@@ -630,7 +645,7 @@ def _fit_home_g15(H, fr, rng):
             H['before'][:] = b0
             return False
         if old:                                            # the tightest mix of columns (fit.tightness), as before 5 Dec
-            fr.measure = lambda: FIT.tightness(R.paper_json(fr.kind, fr.X, fr.X['slug'])); fr.t = fr.measure()
+            fr.measure = lambda: FIT.tightness(R.paper_json(fr.kind, fr.X, fr.X['slug'])) + fr.extra; fr.t = fr.measure()
         try:
             _order_facts(H, fr)
             if not old: _order_cards(H, 'this_year', fr)   # This year's cards in the order that packs best
