@@ -692,6 +692,8 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
 .gstretch .pp-card.pbside{align-content:center}.gstretch .pp-card.pbside > *{margin-top:0;margin-bottom:0}
 .pp-aline{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1mm 2mm;font:400 var(--lf) Andika,sans-serif}
 .pp-fbox{display:inline-flex;flex-direction:column;align-items:center;gap:1mm;margin-left:1.5mm;vertical-align:middle}.pp-fbox b{display:block;width:100%;border-top:.6mm solid #111}
+/* a quick fact's fraction answer: the two boxes one over the other, a little smaller, so the facts row stays low */
+.gf .pp-fbox{gap:.5mm}.gf .pp-fbox .pp-box i{height:calc(var(--dw) * .78)}
 .pp-box{display:inline-flex;flex:none;border:2.5px solid #111;border-radius:1.6mm;background:#fff;vertical-align:middle}
 .pp-box i{font-style:normal;width:var(--dw);height:calc(var(--dw) * 1.12);display:flex;align-items:center;justify-content:center;font:700 calc(var(--dw) * .72) Andika,sans-serif;color:#C62828}
 .pp-box i+i{border-left:2px dashed #888}
@@ -818,9 +820,10 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
           const sv = fg.querySelector('svg'), vb = (sv && sv.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
           const fs = Math.max(0, ...[...fg.querySelectorAll('text')].map(t => parseFloat(t.getAttribute('font-size') || (t.getAttribute('style') || '').replace(/.*font-size:\s*([\d.]+).*/, '$1')) || 0));
           fg.dataset.lab = fs && vb.length === 4 ? vb[3] / fs : 0;
-          // the answer is written in the picture (pp-inl): its answer boxes print at least 8 mm tall, room to write a digit
+          // the answer is written in the picture (pp-inl): its answer boxes print at least 7 mm tall, room to write a digit
           if (c.classList.contains('pp-inl') && vb.length === 4) { const bh = Math.min(...[...fg.querySelectorAll('rect[data-q], rect[data-qp]')].map(r => +r.getAttribute('height') || 1e9));
-            if (bh < 1e9) fg.dataset.min = Math.max(+fg.dataset.min, Math.min(60, (document.body.classList.contains('pkey') ? 6 : 8) * vb[3] / bh)).toFixed(1); } });      // the key: nobody writes in it (6 mm)
+            if (bh < 1e9) fg.dataset.min0 = fg.dataset.min;
+            if (bh < 1e9) fg.dataset.min = Math.max(+fg.dataset.min, Math.min(32, (document.body.classList.contains('pkey') ? 6 : 7) * vb[3] / bh)).toFixed(1); } });      // 7 mm, the key 6 mm (nobody writes in it); the drawing at most 32 mm tall for it
       });
       const isClock = h => /<circle/.test(h) && ['12', '3', '6', '9'].every(n => h.includes('>' + n + '<'));
       pg.querySelectorAll('.pp-circle').forEach(x => { const sv = x.querySelectorAll('.pp-chsvg > svg');
@@ -832,10 +835,12 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
           else if (sv.length >= 4 && +x.dataset.ar <= 1.6) { x.classList.add('p2'); x.style.setProperty('--r', Math.ceil(sv.length / 2)); } } });
       pg.querySelectorAll('.pp-chsvg').forEach(x => { if (isClock(x.innerHTML)) { x.classList.add('clk'); } });
       // each card's narrowest width (mm) that keeps its drawings at their minimum size (and labels at 3.5 mm)
-      pg.querySelectorAll('.pp-card').forEach(c => { let w = 0;
+      pg.querySelectorAll('.pp-card').forEach(c => { let w = 0, w0 = 0;
         c.querySelectorAll('.pp-fig').forEach(fg => { const sv = fg.querySelector('svg'); if (!sv) return;
           const ar = (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1), hmin = Math.max(+fg.dataset.min, (+fg.dataset.lab || 0) * 3.5);
-          w = Math.max(w, Math.min(hmin * ar, 186)); });
+          w = Math.max(w, Math.min(hmin * ar, 186));
+          w0 = Math.max(w0, Math.min(Math.max(+(fg.dataset.min0 || fg.dataset.min), (+fg.dataset.lab || 0) * 3.5) * ar, 186)); });
+        const wf = w; w = 0;
         c.querySelectorAll('.pp-circle').forEach(x => { const n = x.querySelectorAll('.pp-chsvg').length; if (!n) return;
           w = Math.max(w, x.classList.contains('pstack') ? 40 : x.classList.contains('p2') ? 2 * 20 + 3 : x.querySelector('.clk') ? n * 45 + (n - 1) + 3 - 6 : n * 25 + (n - 1) * 3); });   // clocks: 1 mm apart, 1.5 mm card padding
         // pictures with their numbers (picFace): side by side on one line, each 12 mm tall at its own width, 1 mm padding
@@ -844,6 +849,8 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
           const pw = [...p].map(q => [...q.querySelectorAll('.pp-cpic > svg')].reduce((m, sv) => Math.max(m, 12 * (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1)), 0) + 2);
           w = Math.max(w, Math.min(pw.reduce((a, b) => a + b, 0) + (p.length - 1) * 2, 186)); });
         if (c.classList.contains('pp-side')) w = Math.max(w, 150);      // question left, drawing right: the full row
+        if (c.querySelector('.pp-fig[data-min0]')) c.dataset.minw0 = Math.ceil(Math.max(w0, w) + 6);     // its picture's answer boxes under 7 mm (the last step)
+        w = Math.max(w, wf);
         c.dataset.minw = w ? Math.ceil(w + 6) : 0;
         // a quick fact's picture: its width at its height, with the card's padding (a facts column it needs)
         c.querySelectorAll('.pp-fpic').forEach(p => { const sv = p.querySelector('svg'); if (!sv) return;
@@ -973,7 +980,18 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
         st.textContent = `.page{--pf:${Math.max(11, pf * k).toFixed(2)}pt;--lf:${Math.max(11, lf * k).toFixed(2)}pt;--fdw:${Math.max(10, fdw * k).toFixed(2)}mm}`;
         if (best(first).ok) { tk = k; break; }
       }
-      if (tk === 1) st.remove();
+      // the last step: a picture that holds its answer boxes (pp-inl) goes back to its own smallest size (its boxes
+      // under 7 mm), with the text sizes again from the top
+      if (tk === 1 && first.querySelector('.pp-fig[data-min0]')) {
+        first.querySelectorAll('.pp-fig[data-min0]').forEach(fg => { fg.dataset.min = fg.dataset.min0; });
+        first.querySelectorAll('.pp-card[data-minw0]').forEach(c => { c.dataset.minw = c.dataset.minw0; });
+        st.textContent = ''; window.__inlLow = true;
+        if (!best(first).ok) for (const k of [0.97, 0.94, 0.91, 0.88, 0.85]) {
+          st.textContent = `.page{--pf:${Math.max(11, pf * k).toFixed(2)}pt;--lf:${Math.max(11, lf * k).toFixed(2)}pt;--fdw:${Math.max(10, fdw * k).toFixed(2)}mm}`;
+          if (best(first).ok) { tk = k; break; }
+        }
+      }
+      if (tk === 1 && !st.textContent) st.remove();
     }
     const r1 = best(first); window.__one = { need_mm: Math.round(r1.need), room_mm: Math.round(r1.room), narrow: r1.ok ? false : r1.need <= r1.room + 1 };
     // what the one-page layout measured, block by block and card by card (handoff/warmups-all/cardinfo.html reads it)
