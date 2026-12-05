@@ -465,3 +465,6 @@ Seen on We Do 4 "Draw the lines across to make 4 rows. Count the squares." The p
 
 ## Lesson sequence timeline (Tim, 5 Dec, night): mockup B, centred
 Chosen: handoff/sequence-dots/mock-B.png, a thin timeline at the very bottom under the tools, CENTRED (the strip is centred in the bar and the current lesson sits at the centre; ‹ › sit right beside the strip). Units side by side in pills, lessons as dots (filled = done, ring = today), assessments as diamonds (purple strand, green pre, red post · STOP), new colour at the next unit or next grade rung. Hover a dot: name, lesson n of N, unit, standard; click goes there. It runs through the whole pathway: grade level (units, all grades) and intervention (through the rungs, grade to grade), with the assessments the teacher needs to give.
+
+## Placeholder Steps (Tim, 5 Dec, night)
+Many Steps runs are placeholders (generic dots, a "?" box or a number badge instead of the problem's picture; text-only steps), e.g. warm-up "How many tally marks?" draws 7 gold dots. Identify every placeholder run in all lessons and replace it with a real run on the problem's own picture (tally: show the marks big, ring the gate of 5, highlight each single mark counting on, write the answer).
