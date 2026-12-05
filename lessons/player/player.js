@@ -385,15 +385,24 @@
   function fillList(area) {
     const inn = area.querySelector(':scope > .fillin'), A = slideRect(area);
     let k = 1;
+    inn.querySelectorAll('.ylist > li svg[data-fillmh]').forEach(e => { e.style.maxHeight = ''; delete e.dataset.fillmh; });
     const set = () => { inn.style.zoom = k; inn.style.width = (A.w / k) + 'px'; inn.style.height = (A.h / k) + 'px'; };
+    const rows = [...inn.querySelectorAll('.ylist > li')];
+    const over = li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4 ? r.h / i.h : 0; };
     set();
-    for (let n = 0; n < 10 && k > FILL_MIN; n++) {
+    for (let n = 0; n < 24 && k > FILL_MIN; n++) {
       // too big: a row's ink taller than the row, or the list's ink past the area (ink, not scroll sizes: line boxes overhang)
-      const all = inkBox(inn), rows = [...inn.querySelectorAll('.ylist > li')];
-      const tall = (all && (all.y + all.h > A.y + A.h + 2 || all.w > A.w + 2)) || rows.some(li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4; });
+      const all = inkBox(inn);
+      const tall = (all && (all.y + all.h > A.y + A.h + 2 || all.w > A.w + 2)) || rows.some(over);
       if (!tall) break; k *= 0.93; set();
     }
+    // a row whose drawing grows with the row's width (a number line drawn at 100%) never fits by zoom alone: its drawings
+    // get a height cap, so the row's words, drawing and answer stay inside the row (nothing runs into the next row)
+    rows.forEach(li => { for (let n = 0; n < 3; n++) { const f = over(li); if (!f) break;
+      li.querySelectorAll('svg').forEach(sv => { if (sv.parentElement.closest('svg')) return; const h = sv.getBoundingClientRect().height / (stage.getBoundingClientRect().width / 1600 || 1) / k;
+        if (h > 8) { sv.style.maxHeight = Math.floor(h * f * 0.94) + 'px'; sv.dataset.fillmh = '1'; } }); } });
   }
+
   // work space under a prompt-only problem (Tim, 4 Dec): no label, no dashed box. Grid paper (the sheets' faint grid)
   // where students work out numbers; blank for drawing (and for a prompt with no numbers).
   const workGrid = t => !/\b(draw|in words)\b/i.test(t) && /\d/.test(t);
