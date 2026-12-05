@@ -58,7 +58,23 @@ Branch `player-requests`, from origin/main after simplify-player landed.
    step too. The steps' Back / Next / Start over / Close moved into the steps' title bar so the pen menus never cover
    them; the pop-up leaves the toolbar free; the toolbar's Back / Next step the steps while they are open. The pen menu
    moves neither the stage nor the steps view. Test `probsteps2_test.js`. Screenshots `9-steps-from-sheet-*.png`,
-   `9-steps-pen-step2.png`. Not yet: the Guide panel following the steps (part 3).
+   `9-steps-pen-step2.png`. The Guide panel following the steps: item 11.
+
+11. **Steps on the problem, part 3: the Guide panel follows the steps** (`probsteps.js`, `guide3.js`, `guide3.css`;
+   `PROBSTEPS.md`). Each step has its own SAY / ASK / LOOK FOR: the step's own `say` / `ask` / `look` (the step format
+   gains `ask` and `look`; engine and paper steps keep their say), else SAY on every step (the step's note as a teacher
+   sentence), ASK at the start of each part (asked before the step is shown: "What is 257 + 20? What do we do first?",
+   then "We have 277. What do we do next?"), LOOK FOR once per part (the part's result; a later part: stopping at the
+   last part's result is the mistake; the slide's own mistake goes on the last LOOK FOR). When step N shows, the Guide
+   card shows its lines with "Step N of M · Part P" (the Part only on multi-part problems); Back / Next update it;
+   closing the steps brings the slide's own lines back. The card has its own ◀ ▶, one dot per step grouped by part (a
+   gap and a line between parts, the part colors of the steps' tabs), the current dot filled and larger, done dots
+   filled and smaller, a tap on a dot goes to that step; "Step N of M" text only when it fits (else the dots get their own
+   row). 44 px targets. A chain button (Lucide link / unlink) links the card and the steps on screen both ways (the
+   default, remembered on this device: localStorage `awsajPlayer:stepsLink`); unlinked, each moves on its own and "Back
+   to the step on screen" brings the card back. With the steps closed, the card's dots step through the problem's lines
+   only. More help, pins, supports and best tools are as they were (the options button ends the steps' row when it is
+   there). Both layouts. Test `probsteps3_test.js`. Screenshots `10-guide-follows-step1/2/3.png`, `10-guide-unlinked.png`.
 
 ## Tests
 See the coordinator message (head commit) for the numbers.

@@ -1,4 +1,4 @@
-# Steps on the problem (probsteps.js, parts 1 and 2)
+# Steps on the problem (probsteps.js, parts 1 to 3)
 
 A **Steps** button (Lucide `list-ordered`, 46 x 46 px on screen) on each lesson problem that has steps data: in the
 Regenerate corner cluster where the problem has one (first button, always shown even when the five fold), else in a
@@ -89,10 +89,41 @@ All text colors pass WCAG AA on white (and the gold text on the gold fill); whit
   stage nor the steps view.
 
 ## Hooks for the later parts
-- `window` event `probsteps:step`, detail `{problem, part, step, total}` (1-based) on every step shown; `probsteps:close`.
-- `window.AwsajSteps = {open(q, {mode, step}), next(), back(), startOver(), close(), state(), has(q), list()}`;
-  `state()` gives `{open, problem, part, parts, step, total, mode, source, visual, steps}`.
-- Each step keeps its `say` line (engine and paper steps) for the Guide panel.
+- `window` event `probsteps:step`, detail `{problem, part, step, total, guide}` (1-based; `guide` is the step's Guide
+  lines, below) on every step shown; `probsteps:close`; `probsteps:ready` once the buttons are placed.
+- `window.AwsajSteps = {open(q, {mode, step}), next(), back(), go(n), startOver(), close(), state(), has(q), list(),
+  guide(q), current()}`; `state()` gives `{open, problem, part, parts, step, total, mode, source, visual, steps}`;
+  `guide(q)` (a Promise) gives `{problem, label, total, parts, source, names, colors, steps: [{step, part, first, say,
+  ask, look: {right, mistake} | null, own}]}`; `current()` is the problem on screen with steps (the open one, the
+  slide's one problem or the picked one, the sheet's problem).
 
-Not yet (part 3): the Guide panel following the steps.
-Browser checks: `lessons/_kit/handoff/team/tests/probsteps_test.js` (part 1), `probsteps2_test.js` (part 2).
+## The Guide panel follows the steps (part 3)
+- **The lines of each step.** The step format (PAPER_ITEM_FORMAT `steps`: `do` / `change` / `say` / `light`) gains
+  `ask` and `look` (a string: what is right; or `{right, mistake}`); the engine's steps may carry them too. A step's own
+  lines come first (engine and paper steps keep their `say`). Else:
+  SAY on every step: the step's note as a teacher sentence ("Mona gets 20. 257 + 20 = 277.");
+  ASK at the start of each part, asked before the step is shown: "What is 257 + 20? What do we do first?", a later part
+  "We have 277. What do we do next? Will we have more or less?", the other side of a compare "Now the other side. What
+  is ...?", the Check "Which is greater, a or b? Which sign goes between them?";
+  LOOK FOR once per part, on its first step: ✓ the part's result ("257 + 20 = 277"; the Check: "352 > 325"); ✗ a later
+  part: "Stopping at 277, the Part 1 answer."; the slide's own mistake (guide3) goes on the last LOOK FOR without one.
+- **The card** (`guide3.js`): when step N shows, the Guide card shows step N's lines with a small "Step N of M · Part P"
+  label (the Part only on multi-part problems; "Check" for the Check part); a step with none keeps the slide's lines.
+  Back / Next (the steps' own, the toolbar's, the keys) update it; closing the steps brings the slide's own lines back.
+- **Its own control** at the top of the card: ◀, one dot per step grouped by part (a gap and a thin line between parts;
+  each part's dots in its tab color: purple / teal / brown, gray for Check, blue for a one-part problem), ▶, "Step N of
+  M" (only when it fits; else hidden, and if the row is still too wide the dots get a row of their own), the link
+  toggle, then the Guide options button. The current dot filled and larger (with a ring), done dots filled and smaller,
+  later dots a ring. A tap on a dot goes to that step. Dots, arrows and the toggle are 44 x 44 px targets (dots are
+  drawn 28 px apart; their edges overlap a little).
+- **Linked / unlinked** (chain icon, Lucide `link` / `unlink`; their markup is in guide3.js since vendor/lucide.js lacks
+  them): linked (the default) moves the card and the steps on screen together both ways; unlinked, each moves on its
+  own and a "Back to the step on screen (Step n)" tap brings the card back; linking again joins the step on screen.
+  Remembered on this device: localStorage `awsajPlayer:stepsLink` = `off` when unlinked.
+- **Steps closed**: the card still has the dots of the problem on screen; ◀ ▶ and the dots step through its lines only
+  (no stage animation); ◀ from step 1 brings back the slide's lines.
+- More help, pins, supports and best tools are unchanged. API: `AwsajGuide3.steps()` `{q, k, stage, linked, total}`,
+  `stepGo(n)`, `setLinked(on)`.
+
+Browser checks: `lessons/_kit/handoff/team/tests/probsteps_test.js` (part 1), `probsteps2_test.js` (part 2),
+`probsteps3_test.js` (part 3).

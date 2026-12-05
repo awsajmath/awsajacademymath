@@ -25,7 +25,7 @@ section.ps-playing>.ps-layer.ps-inplace{top:0;left:0;right:0;bottom:0;border-rad
   font:700 calc(var(--psf) * .8) Lexend,Andika,sans-serif;color:#5A3A00}
 .ps-head small{font-weight:400;color:#5F4A20;margin-left:.5em}
 /* part tabs: done ✓ light, the current part filled in its color, then Check */
-.ps-tabs{flex:none;display:flex;flex-wrap:wrap;gap:calc(8px * var(--psu));padding:calc(8px * var(--psu)) calc(14px * var(--psu)) 0}
+.ps-tabs{flex:none;display:flex;flex-wrap:wrap;gap:calc(8px * var(--psu));padding:calc(8px * var(--psu)) calc(14px * var(--psu)) calc(6px * var(--psu));position:relative;z-index:2;background:#fff;border-bottom:1px solid #E3E6EB}
 .ps-tab{display:inline-flex;align-items:center;gap:.3em;font:700 calc(var(--psf) * .72) Lexend,Andika,sans-serif;padding:.3em .8em;border-radius:.5em;background:#EEF1F5;color:#4A5563;border:2px solid transparent}
 .ps-tab .ps-tick{display:none}
 .ps-tab.ps-done{background:#E8EEF8;color:var(--pc,#1565C0);border-color:currentColor}

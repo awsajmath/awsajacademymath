@@ -16,6 +16,8 @@
    current step into view.
    Hooks for later parts: window event 'probsteps:step' {problem, part, step, total} on every step change, and
    window.AwsajSteps = {open, next, back, startOver, close, state, has, list, sheet}.
+   Part 3: the Guide panel follows the steps (each step's SAY / ASK / LOOK FOR; guide3.js draws them): stepGuide(),
+   AwsajSteps.guide(q), current(), go(k).
    Part 2: the PDF (sheet) view's Steps buttons (the matching slide problem in the pop-up) and the pen on the steps (ink
    per step, kept for the session); see the sections below and lessons/player/PROBSTEPS.md. */
 (function () {
@@ -640,9 +642,20 @@
     return papers;
   }
   function paperSteps(it) {
-    if (Array.isArray(it.steps_detail) && it.steps_detail.length) return it.steps_detail.map(s => ({ text: s.text || s.do || '', change: s.change || '', say: s.say || '' }));
-    if (Array.isArray(it.steps) && it.steps.length) return it.steps.map(s => typeof s === 'string' ? { text: s.replace(/\s*\(([^)]*)\)\s*$/, ''), change: (/\(([^)]*)\)\s*$/.exec(s) || ['', ''])[1] } : { text: s.do || s.text || '', change: s.change || '', say: s.say || '' });
+    if (Array.isArray(it.steps_detail) && it.steps_detail.length) return it.steps_detail.map(s => stepOf(s));
+    if (Array.isArray(it.steps) && it.steps.length) return it.steps.map(s => typeof s === 'string' ? { text: s.replace(/\s*\(([^)]*)\)\s*$/, ''), change: (/\(([^)]*)\)\s*$/.exec(s) || ['', ''])[1] } : stepOf(s));
     return null;
+  }
+
+  // one step (PAPER_ITEM_FORMAT steps: do / change / say / light; part 3 adds ask and look for the Guide panel):
+  // look is a string (what is right) or {right, mistake}
+  function stepOf(s) {
+    s = s || {};
+    const o = { text: s.text || s.do || '', change: s.change || '', say: s.say || '' };
+    if (s.ask) o.ask = String(s.ask);
+    const lk = s.look || s.look_for;
+    if (lk) o.look = typeof lk === 'string' ? { right: lk, mistake: '' } : { right: String(lk.right || ''), mistake: String(lk.mistake || '') };
+    return o;
   }
 
   /* ---------------------------------------------------------------- the engine: this problem's own steps */
@@ -684,7 +697,7 @@
       const shown = clean((p.prompt || '') + ' ' + String(p.frame || '').replace(/\[\]/g, ' □ ') + ' ' + (p.focus || ''));
       if (nums(shown).filter(x => x < 1e7).sort((a, b) => a - b).join(',') !== tkey) continue;
       if (sig(shown).join('') !== tsig) continue;
-      return { answer: String(p.answer == null ? '' : p.answer), steps: p.steps.map(s => ({ text: s.text, change: s.change || '', say: s.say || '' })) };
+      return { answer: String(p.answer == null ? '' : p.answer), steps: p.steps.map(s => ({ text: s.text, change: s.change || '', say: s.say || '', ask: s.ask || '', look: s.look || s.look_for || null })) };   // runs in the worker: stepOf is not there
     }
     return null;
   }
@@ -717,17 +730,17 @@
     const ans = it.ans || (it.el.querySelector('.answer') || {}).textContent || '';
     let src = null;
     if (it.m) { const p = await ownProblem(it.m, text).catch(() => null);
-      if (p) src = { from: 'engine', label: 'Steps', prompt: text, answer: String(p.answer || ''), steps: p.steps.map(s => ({ text: s.text, change: s.change || '', say: s.say || '' })), type: it.m.type }; }
+      if (p) src = { from: 'engine', label: 'Steps', prompt: text, answer: String(p.answer || ''), steps: p.steps.map(s => stepOf(s)), type: it.m.type }; }
     if (!src && it.paper) src = { from: 'paper', label: 'Steps', prompt: text, answer: String(it.paper.item.paper_answer || it.paper.item.answer || ''), steps: it.paper.steps, kind: it.paper.item.kind };
     if (!src && it.guide) src = { from: 'guide', label: 'Steps', prompt: text, answer: ans.replace(/^\s*answer:\s*/i, ''), steps: it.guide, type: it.m ? it.m.type : '' };
     if (!src && it.m) {
       try { const Rg = await window.AwsajRegen.engine(); const p = Rg.example(it.m.type, it.m.params, 'v1');
-        src = { from: 'example', label: 'Worked example like this one', prompt: clean((p.prompt || '') + ' ' + String(p.frame || '').replace(/\[\]/g, ' □ ')), answer: String(p.answer || ''), steps: p.steps.map(s => ({ text: s.text, change: s.change || '', say: s.say || '' })), type: it.m.type, example: true };
+        src = { from: 'example', label: 'Worked example like this one', prompt: clean((p.prompt || '') + ' ' + String(p.frame || '').replace(/\[\]/g, ' □ ')), answer: String(p.answer || ''), steps: p.steps.map(s => stepOf(s)), type: it.m.type, example: true };
       } catch (e) { }
     }
     if (!src || !src.steps || !src.steps.length) return null;
     // one idea per step: the step's words, its number change beside them
-    src.steps = src.steps.map(s => ({ text: String(s.text || '').trim(), change: String(s.change || '').trim(), say: s.say || '' })).filter(s => s.text || s.change);
+    src.steps = src.steps.map(s => Object.assign(stepOf(s), { text: String(s.text || s.do || '').trim(), change: String(s.change || '').trim() })).filter(s => s.text || s.change);
     // the last step states the answer: when its words do not give it, the answer goes beside them
     const lastS = src.steps[src.steps.length - 1], ansT = ansCore(src.answer);
     if (lastS && ansT && ansT.length <= 40) { const an = nums(ansT), ln = nums(lastS.text + ' ' + lastS.change), signs = ansT.match(/[<>=]/g) || [];
@@ -931,7 +944,8 @@
     box.dataset.step = String(k + 1);
     sizeInk(st);
     requestAnimationFrame(() => { sizeInk(st); into(st); });
-    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: part + 1, step: k + 1, total: M } }));
+    const gl = stepGuide(data)[k] || {};
+    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: gl.part || part + 1, step: k + 1, total: M, guide: gl } }));
   }
   // the current step's picture and note in view (smoothly)
   function into(st) {
@@ -1120,8 +1134,78 @@
     });
   }
 
+  /* ---------------------------------------------------------------- the Guide panel follows the steps (part 3)
+     Each step has its own SAY / ASK / LOOK FOR lines for the Guide panel (guide3.js). A step's own say / ask / look
+     (PAPER_ITEM_FORMAT steps, engine steps) come first. Else: SAY on every step (the step's note as a teacher sentence),
+     ASK at the start of each part (asked before the step is shown), LOOK FOR once per part, on its first step (the part's
+     result; a later part: stopping at the last part's result is the mistake). */
+  const unSay = s => clean(s).replace(/^say:\s*/i, '').replace(/^[“"]+|[”"]+$/g, '').trim();
+  const sentence = t => { t = String(t || '').trim(); return t && !/[.!?:]$/.test(t) ? t + '.' : t; };
+  function teacherSay(s) {
+    const t = clean(s.text).replace(/^step\s*\d+\s*[:.]\s*/i, ''), c = clean(s.change);
+    if (!c || t.replace(/\s/g, '').includes(c.replace(/\s/g, ''))) return sentence(t);
+    if (!t) return sentence(c);
+    return /[.!?]$/.test(t) ? t + ' ' + sentence(c) : t.replace(/:$/, '') + ': ' + sentence(c);
+  }
+  const partRes = p => !p ? null : (p.vis || p.kind) === 'hops' ? (p.end != null ? p.end : p.hops && p.hops.length && !p.seq ? p.hops[p.hops.length - 1].to : p.ans) : p.r != null ? p.r : p.ans;
+  const partCount = pl => pl.parts.length + (pl.model.check ? 1 : 0);
+  function stepGuide(data) {
+    if (data.guide) return data.guide;
+    const pl = data.plan, steps = data.src.steps, M = pl.M, NP = partCount(pl), ans = ansCore(data.src.answer), chk = pl.model.check;
+    const at = []; for (let k = 0; k < M; k++) at.push(Math.max(k ? at[k - 1] : 0, Math.min(NP - 1, partOfStep(pl, k))));
+    const num = x => x != null && typeof x === 'number' && !isNaN(x);
+    const right = i => {
+      if (i >= pl.parts.length) return `${fmt(chk.a)} ${chk.sign} ${fmt(chk.b)}`;
+      const p = pl.parts[i], t = partTitle(p), r = partRes(p), last = i === pl.parts.length - 1 && !chk;
+      if (t && num(r)) return `${t} = ${fmt(r)}` + (last && ans && !nums(ans).some(x => near(x, r)) ? ` (${ans})` : '');
+      return last ? ans : '';
+    };
+    const ask = i => {
+      if (i >= pl.parts.length) return `Which is greater, ${fmt(chk.a)} or ${fmt(chk.b)}? Which sign goes between them?`;
+      const p = pl.parts[i], t = partTitle(p), r = i > 0 ? partRes(pl.parts[i - 1]) : null;
+      if (i > 0 && chk) return t ? `Now the other side. What is ${t}?` : 'Now the other side. What do we do first?';
+      if (i > 0 && num(r)) return `We have ${fmt(r)}. What do we do next?` + (p.op === '+' || p.op === '-' ? ' Will we have more or less?' : '');
+      return t ? `What is ${t}? What do we do first?` : 'What do we do first?';
+    };
+    const mis = i => { if (i > 0 && i < pl.parts.length && !chk) { const r = partRes(pl.parts[i - 1]); if (num(r)) return `Stopping at ${fmt(r)}, the Part ${i} answer.`; } return ''; };
+    return (data.guide = steps.map((s, k) => {
+      const i = at[k], first = !k || at[k - 1] !== i;
+      const own = { say: unSay(s.say || ''), ask: unSay(s.ask || ''), look: s.look && (s.look.right || s.look.mistake) ? { right: clean(s.look.right), mistake: clean(s.look.mistake) } : null };
+      let look = own.look || (first ? { right: right(i), mistake: mis(i) } : null);
+      if (look && !look.right && !look.mistake) look = null;
+      return { step: k + 1, part: i + 1, first, say: own.say || teacherSay(s), ask: own.ask || (first ? ask(i) : ''), look, own: !!(own.say || own.ask || own.look) };
+    }));
+  }
+  function guideInfo(it, data) {
+    const pl = data.plan, NP = partCount(pl);
+    return { problem: it.q, label: String((GP[it.q] || {}).label || '').replace(/\s*★+$/, ''), total: pl.M, parts: NP, source: data.src.from,
+      names: Array.from({ length: NP }, (_, i) => i >= pl.parts.length ? 'Check' : 'Part ' + (i + 1)),
+      colors: Array.from({ length: NP }, (_, i) => i >= pl.parts.length ? C.done : NP > 1 ? C.part[i % 3] : C.given),
+      steps: stepGuide(data) };
+  }
+  function guideOf(q) {
+    const it = S.byQ[q] || (P && P.nav && P.nav.mode() === 'sheet' ? sheetItem(q) : null);
+    if (!it) return Promise.resolve(null);
+    return resolve(it).then(d => d ? guideInfo(it, d) : null, () => null);
+  }
+  // the problem on screen with steps (the open one, else the slide's one problem or the picked one; the sheet's problem)
+  function current() {
+    if (S.open) return S.open.it.q;
+    if (!P || !P.nav) return null;
+    let cp = null; try { cp = P.currentProblem && P.currentProblem(); } catch (e) { }
+    const key = cp && cp.key ? String(cp.key).replace(/^prereq-/, 'pre-') : '';
+    if (P.nav.mode() === 'sheet') return key && sheetItem(key) ? key : null;
+    if (P.nav.mode() !== 'slides') return null;
+    if (key) return S.byQ[key] ? key : null;
+    const sec = P.slides[P.nav.cur()]; if (!sec) return null;
+    const here = S.list.filter(it => sec.contains(it.el));
+    return (here.find(it => it.el === sec) || here.find(it => it.el.classList.contains('picked')) || (here.length === 1 ? here[0] : null) || {}).q || null;
+  }
+  function go(k) { if (S.open) show(S.open, (+k || 1) - 1); return state(); }
+
   window.AwsajSteps = {
-    open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state,
+    open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go,
+    guide: q => guideOf(q), current,
     has: q => !!(S.byQ[q] || SH.items[q]), sheet: () => sheetList(),
     // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
@@ -1149,6 +1233,7 @@
       S.list = S.list.filter(it => { if (it.m || it.guide || it.paper) return true; delete S.byQ[it.q]; return false; });
       S.list.forEach(placeButton);
       window.AwsajSteps.ready = true;
+      try { window.dispatchEvent(new Event('probsteps:ready')); } catch (e) { }
       sizeOwn();
       const mo = new MutationObserver(() => setTimeout(() => { watch(); sizeOwn(); }, 30));
       P.slides.forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
