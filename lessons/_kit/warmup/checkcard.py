@@ -29,10 +29,17 @@ def norm(s):
 
 
 def _split(q):
-    """(prompt words, the rest as the work HTML)."""
+    """(prompt words, the rest as the work HTML).
+
+    One sentence with its box in the middle and words after it ("Start measuring at <box> on a ruler.", no line or
+    drawing in the question) stays one sentence: the prompt is "Fill in the box." and the sentence is the answer line
+    (5 Dec: it printed "Start measuring at" with the box squeezed beside it and "on a ruler." after the box)."""
     m = re.search(r'<(div|p|span|svg|br)\b', q)
     head, rest = (q[:m.start()], q[m.start():]) if m else (q, '')
     prompt = plain(head)
+    if prompt and re.match(r'<span class="box[^"]*"[^>]*></span>', rest) and not re.search(r'<(div|p|svg|br)\b', q) \
+            and len(re.findall(r'<span class="box', q)) == 1 and re.search(r'[A-Za-z]', plain(re.sub(r'^<span[^>]*></span>', '', rest))):
+        return 'Fill in the box.', f'<p class="big">{q.strip()}</p>'
     if not prompt and rest:                               # the words are inside the first line
         m2 = re.match(r'\s*<p[^>]*>(.*?)</p>', rest, re.S)
         if m2 and '<span class="box' not in m2.group(1) and '<svg' not in m2.group(1):

@@ -145,6 +145,7 @@ def warmup(slug, level, week=None, day=None, fluency_level=None):
     # quick facts in another order (they pack in number order), swap a review card for a smaller one, an earlier-lesson card for another earlier lesson, the Check for the lesson's other
     # Check, a mental fact for another of its skill; a swap is kept only when the whole paper needs less
     fr = _Fit('warm-up', W)
+    snap = fr.snapshot()
     cm = lambda c, w=95: _card_mm(c, 'warm-up', g, w)
     fx = rng('fit')
 
@@ -159,6 +160,7 @@ def warmup(slug, level, week=None, day=None, fluency_level=None):
     _order_facts(W, fr)                       # the tightest facts grid, even on a paper with room to spare
     _fit_loop(fr, [lambda: _order_facts(W, fr), review, lambda: _swap_steps(W, 'cards', fr, cm, 95), lambda: _swap_check(W, 'cards', fr, cm, 95, (0, 3, 4, 5)),
                    lambda: _swap_mental(W, fr)])
+    fr.restore_if_worse(snap)
     _finish(W, fr, FIT.warm_rows)
     return W
 
@@ -265,17 +267,23 @@ def _order_facts(X, fr):
     return True
 
 
-def _order_before(H, fr):
-    """The Before cards in another order (the same cards: rows of 2 pair them differently)."""
+def _order_cards(H, key, fr):
+    """The cards of one section (H[key]: 'this_year' or 'before') in another order, the same cards (numbered in the new
+    order): rows of 2 or 3 pair them differently, and a card that takes the full row (a wide drawing, a long answer box)
+    first or last leaves the others side by side instead of each alone on its row. The order that needs least is kept."""
     import itertools
-    b0 = list(H['before'])
+    b0 = list(H[key])
+    best = (fr.t - .5, None)
     for p in itertools.permutations(range(len(b0))):
         if list(p) == list(range(len(b0))): continue
-        H['before'][:] = [b0[k] for k in p]
+        H[key][:] = [b0[k] for k in p]
         t = fr.measure()
-        if t < fr.t - .5: fr.t = t; return True
-    H['before'][:] = b0
-    return False
+        if t < best[0]: best = (t, p)
+    if best[1] is None:
+        H[key][:] = b0
+        return False
+    H[key][:] = [b0[k] for k in best[1]]; fr.t = best[0]
+    return True
 
 
 HOME_LEAN_SMALL = 15                     # PK4 and K homework: keep swapping until 15 mm to spare (G1 to G5: FIT.LEAN)
@@ -337,6 +345,13 @@ def _swap_review(it, g, level, rng, avoid, need_below, need, k=4):
     return [c for _, _, c in sorted(out)[:k]]
 
 
+def _pic_choice(c, kind, g):
+    """True when a scheduler card is answered by circling pictures (paper.js .pcx; fit.py 'pcx', or 'cpic')."""
+    from . import render as R
+    if 'expr' in c: return False                          # a quick fact
+    return any(a[0] in ('pcx', 'cpic') for a in FIT.Card(R._item(0, c, c.get('source_step') or 'x', kind), g).ans)
+
+
 def _card_mm(c, kind, g, W=95):
     """A scheduler card's height (mm) in the paper player, W mm wide, its drawings at their minimum size."""
     from . import render as R          # render imports this module
@@ -344,18 +359,35 @@ def _card_mm(c, kind, g, W=95):
 
 
 class _Fit:
-    """The whole paper's fit (fit.tightness: mm over the room, negative = to spare), kept up to date through trials."""
+    """The whole paper's fit, kept up to date through trials: G1 to G5 (5 Dec) fit.score, the mix of columns the player
+    chooses (mm over the room, negative = to spare; a paper still on 2 pages scores above every one that fits); PK4 and K
+    fit.tightness, the tightest mix, as before. protect(card): a card no trial may swap out (None: any)."""
 
     def __init__(self, kind, X):
         self.kind, self.X = kind, X
+        self.young = X['grade'] in ('PK', 'K')
+        self.protect = None
         self.t = self.measure()
 
     def measure(self):
         from . import render as R
-        return FIT.tightness(R.paper_json(self.kind, self.X, self.X['slug']))
+        P = R.paper_json(self.kind, self.X, self.X['slug'])
+        return FIT.tightness(P) if self.young else FIT.score(P)
+
+    def snapshot(self):
+        return {k: list(self.X[k]) for k in ('facts', 'cards', 'this_year', 'before') if k in self.X}, self.t
+
+    def restore_if_worse(self, snap):
+        """G1 to G5: never end worse than the mix the swaps started from (the swaps look one step ahead)."""
+        lists, t0 = snap
+        if self.young or self.measure() <= t0: return False
+        for k, v in lists.items(): self.X[k][:] = v
+        self.t = self.measure()
+        return True
 
     def trial(self, lst, i, new, by=.5):
         """Put new at lst[i]; keep it when the paper then needs at least `by` mm less, else put the old one back."""
+        if self.protect and self.protect(lst[i]): return False
         old = lst[i]; lst[i] = new
         t = self.measure()
         if t < self.t - by: self.t = t; return True
@@ -377,20 +409,54 @@ def fit_home(H, rng):
     card, the recent-lesson card for another earlier lesson, today's
     question for another variant, the Check question for another, or a mental fact for a shorter one, or put the facts
     or the Before cards in another order. A swap is kept only when the whole paper needs less. H['over_mm'] records what is still over
-    (0 = fits)."""
+    (0 = fits). G1 to G5 (5 Dec): the paper is scored as the player lays it out (fit.score), This year's cards are put in
+    the order that packs best too, Support keeps its picture-choice cards while another card can be swapped, the paper
+    never ends worse than the mix it started from, and a paper still short of room tries again with other review cards
+    (the best try kept)."""
     g, level, kind = H['grade'], H['level'], 'homework'
+    small = g in ('PK', 'K')
     fr = _Fit(kind, H)
+    snap = fr.snapshot()
     cm = lambda c, W=95: _card_mm(c, kind, g, W)
+    if not small:
+        # G1 to G5 (5 Dec): a card's size at a third (62 mm) and at half the row (95 mm) together, so a card that is
+        # smaller only at half the row (its drawing beside its answer, paper.js .pbside) is tried too
+        cm = lambda c, W=95: _card_mm(c, kind, g, 62) + _card_mm(c, kind, g, 95)
 
-    def review():
-        for i in sorted(range(len(H['before'])), key=lambda i: -cm(H['before'][i])):
-            for alt in _swap_review(H['before'][i], g, level, rng, {c.get('domain') for c in H['before']}, cm(H['before'][i]) - .5, cm):
-                if fr.trial(H['before'], i, alt): return True
-        return False
-    _order_facts(H, fr)
-    _fit_loop(fr, [lambda: _order_facts(H, fr), review, lambda: _order_before(H, fr), lambda: _swap_steps(H, 'this_year', fr, cm, 62),
-                   lambda: _swap_today(H, fr, cm, 62), lambda: _swap_check(H, 'this_year', fr, cm, 62, (2, 3, 4, 5, 0)),
-                   lambda: _swap_mental(H, fr)], **(dict(rounds=40, lean=HOME_LEAN_SMALL) if g in ('PK', 'K') else dict(rounds=20)))
+    def run(rr, review_last=False):
+        def review():
+            for i in sorted(range(len(H['before'])), key=lambda i: -cm(H['before'][i])):
+                for alt in _swap_review(H['before'][i], g, level, rr, {c.get('domain') for c in H['before']}, cm(H['before'][i]) - .5, cm):
+                    if fr.trial(H['before'], i, alt): return True
+            return False
+        _order_facts(H, fr)
+        if not small: _order_cards(H, 'this_year', fr)       # G1 to G5 (5 Dec): This year's cards in the order that packs best
+        steps = [lambda: _order_facts(H, fr), review, lambda: _order_cards(H, 'before', fr)] + \
+                ([lambda: _order_cards(H, 'this_year', fr)] if not small else []) + [lambda: _swap_steps(H, 'this_year', fr, cm, 62),
+                 lambda: _swap_today(H, fr, cm, 62), lambda: _swap_check(H, 'this_year', fr, cm, 62, (2, 3, 4, 5, 0)),
+                 lambda: _swap_mental(H, fr)]
+        if review_last: steps = [x for x in steps if x is not review] + [review]
+        if not small and level == 'Support':
+            # G1 to G5 Support (5 Dec): keep the picture-choice cards (base-ten blocks, ten frames to circle) while another
+            # card can be swapped instead; only then may they be swapped too
+            fr.protect = lambda c: _pic_choice(c, kind, g)
+            _fit_loop(fr, steps, rounds=20)
+            fr.protect = None
+        _fit_loop(fr, steps, **(dict(rounds=40, lean=HOME_LEAN_SMALL) if g in ('PK', 'K') else dict(rounds=20)))
+        fr.restore_if_worse(snap)
+    run(rng)
+    if not small and fr.t > -FIT.LEAN:
+        # G1 to G5 (5 Dec): the swaps look one step ahead, so a paper still short of room tries again from the start with
+        # other review cards drawn (and once with the Before swaps last); the best of the tries is kept (the first on a tie)
+        best = fr.snapshot()
+        for k, last in ((1, False), (2, True), (3, False)):
+            for key, v in snap[0].items(): H[key][:] = v
+            fr.t = snap[1]
+            run(random.Random(f'{H["slug"]}|home|{level}|fit|{k}'), last)
+            if fr.t < best[1] - .5: best = fr.snapshot()
+            if fr.t <= -FIT.LEAN: break
+        for key, v in best[0].items(): H[key][:] = v
+        fr.t = best[1]
     _finish(H, fr, FIT.home_rows)
     return H
 

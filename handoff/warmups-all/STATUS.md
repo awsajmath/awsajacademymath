@@ -2,6 +2,26 @@
 
 Nothing merged to main. No pull request, no Cloudflare deploy.
 
+## G1 to G5 homework: more papers on one page (5 Dec, cloud session)
+Same questions and the same homework mix (Core 8 facts + 3 This year + 3 Before, Support 6 + 3 + 2); nothing assessed
+changed and no drawing is smaller. PK4 and K papers are byte-identical. What changed:
+- **Player (paper.js) and model (fit.py) together:** a 5- or 6-digit answer box stays a quick fact (answer line up to 24
+  long; PK4 and K 18) instead of taking the full row; a "Fill in the box." fact puts its sentence beside the prompt when
+  it fits; a card that is a question, one drawing and one answer (answer line, fraction boxes, word choices, words to
+  circle) puts the drawing beside the answer when the drawing at its smallest fits (`.pbside`, `Card.beside`).
+- **checkcard.py:** "Start measuring at [box] ..." (g1-measure-in-metres, g2-measure-and-estimate-in-inches-and-feet,
+  homework Core) is now a "Fill in the box." fact with its sentence, not a card with an empty question line.
+- **scheduler.py (G1 to G5 only):** scores a paper by the column mix the player picks (`fit.score`, not the tightest
+  mix); puts This year's cards in the order that packs best; never ends worse than the mix it started from; Support
+  keeps its picture-choice cards (`pcx`, `cpic`) while another card can be swapped; a paper still short of room tries
+  again with other review cards and keeps the best try.
+
+Model (fit.paper_fit) over one page, homework Core / Support, landed papers before (78f2c89ea), then after:
+G1 34/25 then 11/4; G2 38/19 then 13/3; G3 16/8 then 4/0; G4 30/24 then 11/1; G5 12/36 then 9/11 (242 then 67).
+Warm-ups 0 over before and after. Of the 11 G5 Support papers still over, 10 fit without their double ten frame fact
+pictures (kept as they are). Still over: tall charts and grids (pictograms, block diagrams, coordinate grids, pie
+charts) on Core. NOT measured in a browser (none in the cloud session): the side-by-side layouts need a pagecount.html run.
+
 ## PK4 and K homework cut to 9 and 7 questions (5 Dec, cloud session)
 Tim's decision: PK4 and K homework must fit ONE printed page, 9 questions on Core and 7 on Support (it was 6 Facts +
 3 This year + 3 Before = 12 Core, 4 + 3 + 2 = 9 Support). The split, chosen by trying every option against the page-fit

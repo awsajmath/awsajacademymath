@@ -487,6 +487,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pbody > .grid.gstretch{flex:1 1 auto;align-content:stretch}.gstretch .pp-card{justify-content:flex-start}.gstretch .pp-card > .pp-ch + *{margin-top:auto}.gstretch .pp-card > :last-child{margin-bottom:auto}
 .pp-card[data-fact="1"]{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:3mm}.pp-card[data-fact="1"] .pp-aline{flex:1;justify-content:flex-start}
 .gf{grid-auto-flow:row}.gf .pp-card[data-fact="2"]{grid-column:span 2;flex-direction:column;flex-wrap:nowrap;align-items:stretch;justify-content:center}.gf .pp-card[data-fact="2"] .pp-aline{flex:none;justify-content:flex-start;row-gap:.5mm}
+/* G1 to G5 (5 Dec): a Fill in the box fact's sentence sits beside "Fill in the box." when the whole sentence fits there on
+   one line, else on its own line under it (the sentence is never broken to stay beside the words). fit.py Card._fact_h. */
+body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start}body:not(.pyoung) .gf .pp-card[data-fact="2"] .pp-aline{flex:0 1 auto}
 .gf .pp-card{flex-direction:row;align-items:center;flex-wrap:wrap;gap:.8mm 2mm;padding:1.2mm 2mm;--dw:var(--fdw)}.gf .pp-box i{height:calc(var(--dw) * 1.05)}.gf .pp-ch{align-items:center}.gf .pp-card .pp-aline{flex:1;justify-content:flex-end}
 .pfoot{display:flex;justify-content:space-between;font:400 8pt Lexend,sans-serif;color:#555;border-top:0.3mm solid #bbb;padding-top:1mm;margin-top:1.5mm}
 .pp-card{border:0.5mm solid #1F4E8C;border-radius:2mm;padding:2mm 3mm;display:flex;flex-direction:column;gap:1.2mm;break-inside:avoid;min-width:0}
@@ -497,6 +500,13 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .knote{font:700 10pt Lexend,sans-serif;color:#C62828}
 .pp-fig{flex:0 0 var(--fh,0);min-height:var(--fh,0);height:var(--fh,0);display:flex;align-items:center;justify-content:center;overflow:hidden}
 .pp-fig > svg{width:100%;height:100%;display:block}
+/* G1 to G5 (5 Dec, lay() sets .pbside per width): a card that is the question line, one drawing and one answer (an answer
+   line, lettered choices in words, words to circle) puts the drawing BESIDE the answer (drawing left, answer right) when
+   the drawing at its smallest fits beside the answer kept on one line; the drawing then adds only what it is taller than
+   the answer. fit.py Card.beside. */
+.pp-card.pbside{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:3mm;row-gap:1.2mm}.pbside > .pp-ch,.pbside > .knote{flex:0 0 100%}
+.pbside > .pp-fig{flex:0 0 auto;width:calc(var(--fh,0px) * var(--far,1))}.pbside > .pp-aline,.pbside > .pp-choices,.pbside > .pp-circle{flex:1 1 0;min-width:0}.pbside > .pp-aline{justify-content:flex-start}
+.gstretch .pp-card.pbside{align-content:center}.gstretch .pp-card.pbside > *{margin-top:0;margin-bottom:0}
 .pp-aline{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1mm 2mm;font:400 var(--lf) Andika,sans-serif}
 .pp-fbox{display:inline-flex;flex-direction:column;align-items:center;gap:1mm;margin-left:1.5mm;vertical-align:middle}.pp-fbox b{display:block;width:100%;border-top:.6mm solid #111}
 .pp-box{display:inline-flex;flex:none;border:2.5px solid #111;border-radius:1.6mm;background:#fff;vertical-align:middle}
@@ -589,7 +599,11 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         // warmups-all mental skills): two of the facts' columns (2), so the Facts block stays 4 to a row
         const plain = !c.querySelector('.pp-fig, .pp-pic, .pp-circle, .pp-choices, .pp-wline, .pp-chs');
         const fill = ['Fill in the box.', 'Write <, > or =.'].includes((c.querySelector('.pp-pr') || {}).textContent);
-        c.dataset.fact = plain && !fill && line <= 18 ? 1 : plain && fill && line <= 40 ? 2 : '';     // a Fill in the box fact: always 2 columns, so its sentence stays on one line
+        // G1 to G5 (5 Dec): a fact with a 5- or 6-digit answer box ("85,773 + 1,000 =", "Round 326,966 to the nearest
+        // 1,000") is still a quick fact (it spans 2 of the facts' columns); before, it made the whole Facts block 2 cards
+        // to a row, about 40 mm taller. PK4 and K keep 18.
+        const lmax = document.body.classList.contains('pyoung') ? 18 : 24;
+        c.dataset.fact = plain && !fill && line <= lmax ? 1 : plain && fill && line <= 40 ? 2 : '';     // a Fill in the box fact: always 2 columns, so its sentence stays on one line
         // a clock: a circle with 12, 3, 6 and 9 on it
         c.querySelectorAll('.pp-fig').forEach(fg => { const h = fg.innerHTML; fg.dataset.min = isClockSvg(h) ? 45 : 15;
           // its labels' size (the biggest font-size of its text, in drawing units) and its height in drawing units
@@ -618,6 +632,14 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         c.querySelectorAll('.pp-fpic').forEach(p => { const sv = p.querySelector('svg'); if (!sv) return;
           const ar = (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1); c.dataset.pw = Math.max(+c.dataset.pw || 0, +p.dataset.ph * ar + 5); }); });
       pg.querySelectorAll('.pbody > .grid').forEach(g => { const cs = [...g.children]; g.classList.toggle('gf', cs.length >= 3 && cs.every(c => c.dataset.fact)); });
+      // G1 to G5 (5 Dec): a card that may put its drawing beside its answer (lay() decides at each width): the question
+      // line, then one drawing, then one answer line, lettered choices in words or words to circle, and nothing else;
+      // --far: the drawing's aspect
+      if (!document.body.classList.contains('pyoung')) pg.querySelectorAll('.pp-card').forEach(c => {
+        const k = [...c.children].filter(x => !x.matches('.knote, .pp-konly')), sv = k[1] && k[1].querySelector(':scope > svg');
+        if (k.length === 3 && k[0].matches('.pp-ch') && k[1].matches('.pp-fig') && sv && (k[2].matches('.pp-aline, .pp-circle:not(.pcx)') ||
+            (k[2].matches('.pp-choices') && !k[2].querySelector('svg, .pp-fr')))) {
+          c.dataset.bs = 1; k[1].style.setProperty('--far', (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1)); } });
       printOrig = pagesEl.innerHTML;
     }
     pagesEl.innerHTML = printOrig;
@@ -635,16 +657,19 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         return { fg, w: Math.max(wmax, wmin), m: wmin, tooNarrow: false }; }
       const f = fg.querySelector('svg');
       const ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 1;
-      const w = Math.min((c.clientWidth - 8 * PX) / (ar || 1), 75 * PX), m = Math.min(+fg.dataset.min * PX, w);
+      // beside its answer line (.pbside): the width the answer line and the 3 mm gap leave
+      const cw8 = c.clientWidth - 8 * PX - (c.classList.contains('pbside') ? 3 * PX + c.__aw : 0);
+      const w = Math.min(cw8 / (ar || 1), 75 * PX), m = Math.min(+fg.dataset.min * PX, w);
       // labels in a drawing print at least 3.5 mm (about 10 pt): the height that needs; past the card's width: not readable
       const lab = +fg.dataset.lab ? +fg.dataset.lab * 3.5 * PX : 0;
       return { fg, w: Math.max(w, +fg.dataset.min === 45 ? 45 * PX : 0, lab), m: Math.max(+fg.dataset.min === 45 ? 45 * PX : m, lab),
         // too narrow: its labels would print under 3.5 mm, or the card's width leaves it under 10 mm tall
-        tooNarrow: lab > (c.clientWidth - 8 * PX) / (ar || 1) + 1 || (c.clientWidth - 8 * PX) / (ar || 1) < 10 * PX }; });
+        tooNarrow: lab > cw8 / (ar || 1) + 1 || cw8 / (ar || 1) < 10 * PX }; });
     // lay one page out with `cols` cards to a row (not facts); returns {ok, t}: t = how far the drawings grow (0 min, 1 full)
     const lay = (pg, cols, fcols) => {
       const pb = pg.querySelector('.pbody'), cs = [...pg.querySelectorAll('.pp-card')];
       pb.querySelectorAll(':scope > .gstretch').forEach(g => g.classList.remove('gstretch'));     // measure at natural height
+      cs.forEach(c => c.classList.remove('pbside'));
       let gi = 0;
       cs.forEach(c => c.querySelectorAll('.pp-fig, .pp-circle.pcx').forEach(fg => fg.style.setProperty('--fh', '0px')));
       // a card's widest line (mm): its min-content width (the prompt's longest unbreakable run, the widest answer box)
@@ -664,11 +689,22 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
           const end = i === a.length - 1 || isFull(a[i + 1]);
           c.style.gridColumn = gf ? gfSpan(c) : !full && end && run % n ? `span ${n - (run % n) + 1}` : ''; });
       });
+      // the drawing beside its answer line (.pbside) when, at its smallest (15 mm, a clock 45 mm, its labels at 3.5 mm),
+      // it fits beside the answer line kept on one line (c.__aw: the line's width on one line, px)
+      cs.filter(c => c.dataset.bs).forEach(c => {
+        const fg = c.querySelector(':scope > .pp-fig'), al = fg.nextElementSibling, sv = fg.querySelector('svg');
+        if (c.__aw == null) { const w0 = al.style.width; al.style.width = 'max-content'; c.__aw = al.getBoundingClientRect().width; al.style.width = w0; }
+        const ar = (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1), hmin = Math.max(+fg.dataset.min, (+fg.dataset.lab || 0) * 3.5);
+        c.classList.toggle('pbside', hmin * ar * PX <= c.clientWidth - 8 * PX - 3 * PX - c.__aw - .3 * PX); });
       const used = [...pb.children].reduce((h, x) => h + x.getBoundingClientRect().height, 0) + 2 * PX * Math.max(0, pb.children.length - 1);   // the flex gap
       const rows = {}; cs.forEach(c => { const t = Math.round(c.getBoundingClientRect().top); (rows[t] = rows[t] || []).push(c); });
       let narrow = false;
       // each card: its height without drawings (rest) and its drawings (minimum m, full size w)
-      const C = cs.map(c => { const F = want(c); if (F.some(f => f.tooNarrow)) narrow = true; return { c, rest: c.getBoundingClientRect().height, F }; });
+      const C = cs.map(c => { const F = want(c); if (F.some(f => f.tooNarrow)) narrow = true;
+        // ah: beside its answer line, a drawing adds only what it is taller than the line
+        const ah = c.classList.contains('pbside') ? c.querySelector(':scope > .pp-fig').nextElementSibling.getBoundingClientRect().height : -1;
+        return { c, rest: c.getBoundingClientRect().height, F, ah }; });
+      const add = (x, v) => x.ah >= 0 ? Math.max(0, v - x.ah) : v;
       const R = Object.values(rows).map(r => r.map(c => C[cs.indexOf(c)]));
       /* the drawings share the room by need (Tim's review, 4 Dec): one common drawing height h for the page, each drawing
          held between its minimum and its full size, and at most about half of its card (its drawings no taller than the
@@ -677,7 +713,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       const figH = (f, h, cap) => Math.max(f.m, Math.min(h, f.w, cap));
       const capOf = (x, f, capped) => Math.max(x.rest * (capped ? 1 : 2), f.m) / x.F.length;      // half the card (two thirds when room is left)
       const total = (h, capped) => used + R.reduce((a, r) => { const h0 = Math.max(...r.map(x => x.rest));
-        const h1 = Math.max(...r.map(x => x.rest + x.F.reduce((s2, f) => s2 + figH(f, h, capOf(x, f, capped)), 0))); return a + h1 - h0; }, 0);
+        const h1 = Math.max(...r.map(x => x.rest + x.F.reduce((s2, f) => s2 + add(x, figH(f, h, capOf(x, f, capped))), 0))); return a + h1 - h0; }, 0);
       const room = pb.clientHeight, fits = total(0, true) <= room + 1;
       const search = capped => { let lo = 0, hi = 400 * PX; for (let k = 0; k < 28; k++) { const mid = (lo + hi) / 2; if (total(mid, capped) <= room) lo = mid; else hi = mid; } return lo; };
       let h = search(true), capped = true;
