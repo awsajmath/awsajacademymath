@@ -1,0 +1,121 @@
+/* The grade level lesson list (index.html, MaGradeLessons) and the Intervention pathway (lessons/intervention/pathway.js)
+   share this look: unit cards, coloured side bars, compact lesson rows with Sheet / Slides / Print / Group / HW. */
+/* a grade's lessons, week by week (Tim, 4 Dec: option 2b). Units never overlap: one unit ends before the next begins.
+   Strand violet, unit teal; the unit cards use the assessment colors (lessons/tests/assess.css) so they follow its dark theme. */
+:root{--ll-strand:#6B4FBB;--ll-unit:#0F7C7A;--ll-unit-bg:var(--as-t-bg,#E6F4F3);--ll-unit-line:#BFE0DD;--ll-card-ink:var(--as-ink,#1A1614);--ll-card-ink2:var(--as-ink2,#4F473F);--ll-other-bg:#FDFBF7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ll-unit-line:#24605D;--ll-unit:#5CC8C4}}
+#maUnits.ll{display:grid;gap:14px;max-width:1240px;margin:0 auto;padding:18px 40px 40px;min-width:0}
+.ll-doms{display:flex;gap:8px;flex-wrap:wrap}
+.ll-doms button{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);font:inherit;font-size:15.5px;font-weight:600;cursor:pointer;text-align:left}
+.ll-doms button[aria-pressed="true"]{border:2px solid var(--ink)}
+.ll-doms .ll-code{border-radius:7px;padding:2px 7px;font-size:13px;font-weight:700}
+.ll-doms .ll-nowdot{font-size:12.5px;font-weight:700;background:var(--yellow);color:#1A1614;border-radius:7px;padding:2px 7px}
+.ll-dh{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;border-radius:14px;padding:12px 16px;color:#1A1614}
+.ll-dh .k{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#4A2A22;width:100%}
+.ll-dh h1{margin:0;font-size:23px;line-height:1.15}
+.ll-dh .s{font-size:15.5px}
+.ll-strands{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.ll-strandchip{display:inline-flex;align-items:center;border-radius:999px;padding:5px 14px;font-size:15px;font-weight:700;color:#fff;background:var(--ll-strand)}
+.ll-pace{display:flex;gap:4px;flex-wrap:wrap;border-bottom:3px solid #0F7C7A}
+.ll-pace button{font:inherit;font-size:16px;font-weight:700;border:2px solid #0F7C7A;border-bottom:0;border-radius:12px 12px 0 0;min-height:50px;padding:0 18px;background:var(--paper);color:#0F7C7A;cursor:pointer}
+.ll-pace button[aria-selected="true"]{background:#0F7C7A;color:#fff}
+.ll-pace button span{font-weight:400;font-size:14px}
+.ll-pace button i{font-style:normal}
+.ll-help{font-size:14.5px;color:var(--ink-2);margin:6px 0 0}
+.ll-map{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 16px 14px;min-width:0}
+.ll-map h2{margin:0 0 8px;font-size:15px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.ll-map h2 span{text-transform:none;letter-spacing:0;font-weight:500}
+.ll-grid{display:grid;gap:6px 4px;align-items:center;min-width:0}
+.ll-grid .wh{font-weight:700;text-align:center;font-size:14px;color:var(--ink-2);overflow:hidden;white-space:nowrap;text-overflow:clip;border-radius:8px}
+.ll-grid .wh.now{background:var(--yellow);color:#1A1614}
+.ll-grid .wh.t2{font-size:0}
+.ll-grid .lab{grid-column:1;font-size:13px;font-weight:700;color:var(--ink-3)}
+.ll-tick{height:8px;border-radius:3px;background:var(--line-2)}
+.ll-tick.u{background:var(--u-tick,#9FCFCB)}
+.ll-bar{background:var(--u,#0F7C7A);color:#fff;border-radius:10px;padding:6px 10px;font-size:17px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;align-self:stretch;display:flex;align-items:center}
+.ll-bar small{font-weight:500;font-size:14px;opacity:.9;margin-left:6px}
+.ll-dot{display:block;justify-self:center;font-size:12.5px;font-weight:700;border:1px dashed var(--ink-3);border-radius:999px;padding:1px 8px;color:var(--ink-2);background:var(--bg);white-space:nowrap}
+.ll-dot.sq{width:100%;height:14px;padding:0;border-radius:4px;font-size:0}
+.ll-key{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;color:var(--ink-2);margin-top:10px}
+.ll-key span{display:inline-flex;align-items:center;gap:6px}
+.ll-sw{width:22px;height:14px;border-radius:4px;display:inline-block;flex:none}
+.ll-tl{display:grid}
+.ll-wk{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px}
+.ll-wk .rail{position:relative;text-align:center;padding-top:10px}
+.ll-wk .rail::after{content:'';position:absolute;top:96px;bottom:0;left:50%;width:3px;background:var(--line-2)}
+.ll-wk .rail b{display:inline-block;font-size:22px;font-weight:800;background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:4px 10px}
+.ll-wk.now .rail b{background:var(--yellow);color:#1A1614}
+.ll-wk .rail small{display:block;position:relative;z-index:1;font-size:12.5px;font-weight:700;color:var(--ink-3);margin-top:4px;background:var(--bg);padding-bottom:4px}
+.ll-items{display:grid;gap:8px;padding:8px 0 18px;min-width:0}
+.ll-ub{position:relative;border-radius:14px;padding:12px 14px 6px;background:var(--u-bg,var(--ll-unit-bg));border:1px solid var(--u-line,var(--ll-unit-line));border-top:6px solid var(--u,#0F7C7A);color:var(--ll-card-ink)}
+.ll-ub .k{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--u-ink,var(--ll-unit));display:flex;gap:10px;align-items:center;flex-wrap:wrap;min-height:44px}
+.ll-ub .k .as-ck{margin-left:auto;letter-spacing:0;text-transform:none;min-height:50px}
+#maUnits.ll .as-b{min-height:50px}
+.ll-ub h2{margin:0 0 2px;font-size:30px;line-height:1.1;color:var(--ll-card-ink)}
+.ll-ub h2 span{color:var(--u-ink,var(--ll-unit))}
+.ll-ub .s{font-size:15.5px;color:var(--ll-card-ink2);margin-bottom:6px}
+.ll-ub .s b{color:var(--ll-card-ink)}
+.ll-ub .n{font-size:14.5px;color:var(--ll-card-ink2);margin:0 0 8px}
+.ll-ub .as-strip{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.ll-ue .as-strip{margin:0;border:2px solid var(--u,var(--as-line));border-left:0}
+.ll-ue .as-step{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
+.ll-ue .as-when,.ll-ue .as-what{margin:0}
+.ll-ue .as-btns{margin-left:auto}
+/* each unit its own color (Tim, 4 Dec: "so it's not all that blue"). Eight hues, white text on each >= 4.5:1; --u-ink on
+   --u-bg >= 4.5:1 in light and dark. The unit's pre/post buttons take its color (--as-t); STOP stays red, strand violet. */
+.ll-c0{--u:#0F7C7A;--u-bg:#E7F2F2;--u-ink:#0E7270;--u-line:#B7D8D7;--u-tick:#93C4C3}
+.ll-c1{--u:#B0500A;--u-bg:#F7EEE6;--u-ink:#A24A09;--u-line:#E7CAB6;--u-tick:#DBB091}
+.ll-c2{--u:#1F5FAD;--u-bg:#E9EFF7;--u-ink:#1F5FAD;--u-line:#BCCFE6;--u-tick:#9AB7DA}
+.ll-c3{--u:#2E7D32;--u-bg:#EAF2EA;--u-ink:#2A732E;--u-line:#C0D8C2;--u-tick:#A1C4A3}
+.ll-c4{--u:#A2346F;--u-bg:#F6EBF1;--u-ink:#A2346F;--u-line:#E3C2D4;--u-tick:#D5A4BE}
+.ll-c5{--u:#00708A;--u-bg:#E6F1F3;--u-ink:#00708A;--u-line:#B2D4DC;--u-tick:#8CBFCA}
+.ll-c6{--u:#7F5F00;--u-bg:#F2EFE6;--u-ink:#7F5F00;--u-line:#D9CFB2;--u-tick:#C5B78C}
+.ll-c7{--u:#4D5B6B;--u-bg:#EDEFF0;--u-ink:#4D5B6B;--u-line:#CACED3;--u-tick:#AFB5BC}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ll-c0{--u-bg:#143035;--u-ink:#87BEBC;--u-line:#125052}:root:not([data-theme="light"]) .ll-c1{--u-bg:#38271C;--u-ink:#D8A884;--u-line:#6B3814}:root:not([data-theme="light"]) .ll-c2{--u-bg:#182A40;--u-ink:#8FAFD6;--u-line:#1B406E}:root:not([data-theme="light"]) .ll-c3{--u-bg:#1B3125;--u-ink:#96BE98;--u-line:#23512A}:root:not([data-theme="light"]) .ll-c4{--u-bg:#352032;--u-ink:#D09AB7;--u-line:#63294C}:root:not([data-theme="light"]) .ll-c5{--u-bg:#112E38;--u-ink:#80B8C4;--u-line:#0A4A5B}:root:not([data-theme="light"]) .ll-c6{--u-bg:#2D2A1A;--u-ink:#BFAF80;--u-line:#50400F}:root:not([data-theme="light"]) .ll-c7{--u-bg:#222931;--u-ink:#A6ADB5;--u-line:#343E4A}}
+.ll-ub[class*="ll-c"],.ll-ue[class*="ll-c"]{--as-t:var(--u)}
+.ll-ub[class*="ll-c"] .as-unit .as-when{color:var(--u-ink)}
+.ll-ub[class*="ll-c"] .as-unit .as-b.as-key{color:var(--u-ink) !important}
+/* dark: the outline Key buttons on the dark assessment cards get a lighter violet and red so they stay readable */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #maLessonList .as-strand .as-b.as-key{color:#B9A8F0 !important}:root:not([data-theme="light"]) #maLessonList .as-stop .as-b.as-key{color:#F28B82 !important}}
+.ll-note{border:1px dashed var(--u,var(--ll-unit));border-left:6px solid var(--u,var(--ll-unit));border-radius:12px;padding:8px 12px;font-size:15px;color:var(--ink-2);background:var(--paper)}
+.ll-ls{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;padding:8px 12px;border:1px solid var(--line);border-left:6px solid var(--u,#0F7C7A);border-radius:12px;background:var(--paper);color:var(--ink);min-height:60px}
+.ll-ls.o{border-left:6px dashed var(--ink-3);background:var(--ll-other-bg)}
+.ll-ls .t{flex:1 1 260px;min-width:0}
+.ll-ls .t b{display:block;font-size:17px;font-weight:600;overflow-wrap:anywhere}
+.ll-ls .t small{font-size:13.5px;color:var(--ink-2)}
+.ll-ls .t small i{font-style:normal;font-weight:700;color:var(--u,#0F7C7A)}
+.ll-why{display:inline-block;font-size:12.5px;font-weight:700;border:1px dashed var(--ink-3);border-radius:999px;padding:0 9px;color:var(--ink-2);margin-right:6px}
+.ll-lb{display:flex;gap:8px;flex-wrap:nowrap}
+.ll-b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 16px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font-size:17px;font-weight:600;text-decoration:none;white-space:nowrap;line-height:1.15}
+.ll-b.pri{background:var(--ink);color:#FBF7EF;border-color:var(--ink)}
+.ll-b.ll-off{color:var(--ink-2);border-style:dashed;cursor:default}
+.ll-b:hover{filter:brightness(.96)}
+.ll-none{font-size:14px;color:var(--ink-2)}
+@media (max-width:760px){
+  #maUnits.ll{padding:14px 16px 30px !important;gap:12px}
+  .ll-doms button{font-size:14px;padding:0 10px}
+  .ll-doms button .nm{display:none}
+  .ll-doms button[aria-pressed="true"] .nm{display:inline}
+  .ll-strands{margin-left:0}
+  .ll-strandchip{white-space:normal}
+  .ll-pace button{flex:1 1 0;min-width:0;padding:0 6px;font-size:14.5px;min-height:54px;line-height:1.1}
+  .ll-pace button i{display:none}
+  .ll-pace button span{display:block;font-size:12.5px}
+  .ll-map{padding:10px 10px 12px}
+  .ll-grid{gap:6px 1px;--ll-lab:0px}
+  .ll-grid .lab{display:none}
+  .ll-grid .wh{font-size:11px}
+  .ll-grid .wh.t1{font-size:0}
+  .ll-dot{width:100%;height:14px;padding:0;border-radius:4px;font-size:0}
+  .ll-bar{font-size:14px;padding:5px 6px;white-space:normal;display:block;line-height:1.15}
+  .ll-bar small{display:block;margin:0;font-size:12px}
+  .ll-wk{grid-template-columns:1fr;gap:4px}
+  .ll-wk .rail{text-align:left;padding-top:6px}
+  .ll-wk .rail::after{display:none}
+  .ll-wk .rail small{display:inline;margin-left:8px}
+  .ll-ub h2{font-size:26px}
+  .ll-ub .as-strip{grid-template-columns:1fr}
+  .ll-ue .as-btns{margin-left:0}
+  .ll-lb{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;width:100%}
+  .ll-lb .ll-b{flex-direction:column;gap:2px;min-height:54px;padding:4px 2px;font-size:13.5px}
+}
