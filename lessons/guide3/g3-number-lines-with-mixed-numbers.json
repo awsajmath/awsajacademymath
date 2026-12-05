@@ -13,11 +13,15 @@
   {"n": 11, "say": "Let's find the whole number before each arrow.", "ask": "Did the second arrow pass 7?", "look_for": {"right": "6 4/6 and 7 1/6", "mistake": "Writes 6 7/6: does not pass 7."}},
   {"n": 12, "say": "5 3/4 starts at 5, and 6 1/4 starts at 6.", "ask": "How many hops after 5?", "look_for": {"right": "Arrows at the 3rd mark after 5 and the 1st mark after 6.", "mistake": "Puts the 5 3/4 arrow 3 hops after 6."}},
   {"n": 13, "say": "Dexter says the line shows thirds: there are 3 marks between 4 and 5.", "ask": "Is Dexter right?", "look_for": {"right": "No: 4 intervals, so quarters.", "mistake": "Says yes: counts the marks, not the gaps."}},
-  {"n": 14, "say": "Now do the problems on page 4.", "ask": "Where does line 1 start?", "look_for": {"right": "1: 5 1/5 and 5 3/5 · 2: 3 1/4 ... 4 3/4 · 3: 2 3/8 and 2 6/8 · 4: 4 9/10 and 4 3/5", "mistake": "Writes 1/5 for line 1: forgets the whole number 5."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "Which numbers are right of the midpoint?", "look_for": {"right": "1: 5 1/5 and 5 3/5 · 2: 3 1/4 ... 4 3/4 · 3: 2 3/8 and 2 6/8 · 4: 4 9/10 and 4 3/5", "mistake": "Circles 4 2/8 in box 4: thinks the big 8 means more."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What number is 4 sixths after 2?", "look_for": {"right": "1: 2 4/6 · 2: Left", "mistake": "Writes 4/6: forgets the whole number 2."}},
-  {"n": 17, "say": "Find the whole number before each arrow.", "ask": "Did the second arrow pass 8?", "look_for": {"right": "7 2/3 and 8 1/3", "mistake": "Writes 7 4/3: does not pass 8."}},
-  {"n": 18, "say": "4 2/3 starts at 4, not at 3.", "ask": "How many hops after 4?", "look_for": {"right": "Arrows at the 1st mark after 3 and the 2nd mark after 4.", "mistake": "Counts both arrows from 3."}},
-  {"n": 19, "say": "7 2/4 starts at 7.", "ask": "Which letter shows 7 2/4?", "look_for": {"right": "B", "mistake": "Circles A: counts 2 hops after 6."}},
-  {"n": 20, "say": "7 eighths is nearly the whole way to the next number.", "ask": "Is 4 7/8 near 4 or near 5?", "look_for": {"right": "Just before 5: 4 7/8 is 1/8 before 5.", "mistake": "Puts the arrow near 4."}}
+  {"n": 14, "say": "In this problem we fill in fifths after 5.", "ask": "What do you do first?", "look_for": {"right": "5 1/5 and 5 3/5", "mistake": "Writes 1 fifth (no whole)."}},
+  {"n": 15, "say": "In this problem we read two arrows in eighths.", "ask": "What numbers are the arrows pointing to?", "look_for": {"right": "2 3/8 and 2 6/8", "mistake": "Writes 2 and 3 sevenths."}},
+  {"n": 16, "say": "In this problem we circle all the numbers to the right of the midpoint.", "ask": "What do you do first?", "look_for": {"right": "4 9/10 and 4 3/5 (4 1/4 and 4 2/8 are to the left)", "mistake": "Circles only one number."}},
+  {"n": 17, "say": "Let's check your answers.", "ask": "What do you do first?", "look_for": {"right": "1: 5 1/5 and 5 3/5 · 2: 2 3/8 and 2 6/8 · 3: 4 9/10 and 4 3/5 (4 1/4 and 4 2/8 are to the left)", "mistake": "Writes 1 fifth (no whole)."}},
+  {"n": 18, "say": "Do the exit ticket on your own.", "ask": "What number is 4 sixths after 2?", "look_for": {"right": "1: 2 4/6 · 2: Left", "mistake": "Writes 4/6: forgets the whole number 2."}},
+  {"n": 19, "say": "In this problem we check Dexter's idea.", "ask": "Is Dexter right?", "look_for": {"right": "No. 4 intervals: quarters.", "mistake": "Agrees with Dexter."}},
+  {"n": 20, "say": "In this problem we count on in quarters from 3 to 5.", "ask": "What do you do first?", "look_for": {"right": "3 1/4 , 3 2/4 , 3 3/4 , 4 1/4 , 4 2/4 , 4 3/4", "mistake": "Writes 3 and 4 quarters or 3 and 5 quarters."}},
+  {"n": 21, "say": "Find the whole number before each arrow.", "ask": "Did the second arrow pass 8?", "look_for": {"right": "7 2/3 and 8 1/3", "mistake": "Writes 7 4/3: does not pass 8."}},
+  {"n": 22, "say": "4 2/3 starts at 4, not at 3.", "ask": "How many hops after 4?", "look_for": {"right": "Arrows at the 1st mark after 3 and the 2nd mark after 4.", "mistake": "Counts both arrows from 3."}},
+  {"n": 23, "say": "7 2/4 starts at 7.", "ask": "Which letter shows 7 2/4?", "look_for": {"right": "B", "mistake": "Circles A: counts 2 hops after 6."}},
+  {"n": 24, "say": "7 eighths is nearly the whole way to the next number.", "ask": "Is 4 7/8 near 4 or near 5?", "look_for": {"right": "Just before 5: 4 7/8 is 1/8 before 5.", "mistake": "Puts the arrow near 4."}}
  ]}

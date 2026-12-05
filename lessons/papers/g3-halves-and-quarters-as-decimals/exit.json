@@ -45,7 +45,7 @@
    "n": 2,
    "prompt": "Write 0.25 as a fraction.",
    "kind": "text",
-   "answer_line": "0.25 = ___ ___",
+   "answer_line": "0.25 = ___ / ___",
    "read_aloud": "Say: \"Write 0.25 as a fraction.\"",
    "ccss": "3.NF.A.1, 4.NF.C.6",
    "source_lesson": {

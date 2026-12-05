@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Informal written methods for multiplication",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Informal_written_methods_for_multiplication-exit-1",
+   "n": 1,
+   "prompt": "Find 28 × 3. Partition 28 first.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find 28 × 3. Partition 28 first.\" Point to the picture.",
+   "ccss": "3.OA.B.5, 4.NBT.B.5",
+   "source_lesson": {
+    "title": "Informal written methods for multiplication",
+    "url": "lessons/g3-informal-written-methods-for-multiplication/",
+    "problem": "Exit 1"
+   },
+   "answer": "60 + 24 = 84",
+   "answer_full": "60 + 24 = 84",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 329.0 130.0\" width=\"329.0\" height=\"130.0\"><svg x=\"0\" y=\"0\" width=\"158.0\" height=\"60.0\" viewBox=\"0 0 158 60\"><text x=\"24.4\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">28</text><text x=\"71.0\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">×</text><text x=\"107.4\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"143.8\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text></svg><svg x=\"0\" y=\"70.0\" width=\"329.0\" height=\"60.0\" viewBox=\"0 0 329 60\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"72\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"102.2\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><rect data-cell=\"0\" x=\"128.4\" y=\"4\" width=\"72\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"226.6\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><rect data-cell=\"0\" x=\"252.8\" y=\"4\" width=\"72\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/></svg></svg>",
+   "work": "<div class=\"vis\"></div>",
+   "teacher": {
+    "introduce": "In this problem we find 28 × 3.",
+    "ell": "Read it aloud once.",
+    "tier2": "Allow base 10."
+   }
+  },
+  {
+   "id": "G3_Informal_written_methods_for_multiplication-exit-2",
+   "n": 2,
+   "prompt": "A box has 46 pens. Find the pens in 3 boxes.",
+   "kind": "text",
+   "answer_line": "___ pens",
+   "read_aloud": "Say: \"A box has 46 pens. Find the pens in 3 boxes.\" Point to the picture.",
+   "ccss": "3.OA.B.5, 4.NBT.B.5",
+   "source_lesson": {
+    "title": "Informal written methods for multiplication",
+    "url": "lessons/g3-informal-written-methods-for-multiplication/",
+    "problem": "Exit 2"
+   },
+   "answer": "46 × 3 = 120 + 18 = 138 pens",
+   "answer_full": "46 × 3 = 120 + 18 = 138 pens",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 329.0 130.0\" width=\"329.0\" height=\"130.0\"><svg x=\"0\" y=\"0\" width=\"158.0\" height=\"60.0\" viewBox=\"0 0 158 60\"><text x=\"24.4\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">46</text><text x=\"71.0\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">×</text><text x=\"107.4\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"143.8\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text></svg><svg x=\"0\" y=\"70.0\" width=\"329.0\" height=\"60.0\" viewBox=\"0 0 329 60\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"72\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"102.2\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><rect data-cell=\"0\" x=\"128.4\" y=\"4\" width=\"72\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"226.6\" y=\"42.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><rect data-cell=\"0\" x=\"252.8\" y=\"4\" width=\"72\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/></svg></svg>",
+   "work": "<div class=\"vis\"></div><p class=\"frame\"><span class=\"box\"></span> pens</p>",
+   "teacher": {
+    "introduce": "In this problem we find the pens in 3 boxes of 46.",
+    "ell": "Point to “each box”.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

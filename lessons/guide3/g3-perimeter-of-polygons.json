@@ -12,11 +12,14 @@
   {"n": 10, "say": "Let's add the 5 sides of the pentagon.", "ask": "What is 6 + 6 + 4 + 8 + 4?", "look_for": {"right": "6 + 6 + 4 + 8 + 4 = 28 cm", "mistake": "Writes 18 cm: adds each number once."}},
   {"n": 11, "say": "A regular hexagon has 6 equal sides.", "ask": "What is 6 × 5?", "look_for": {"right": "30 cm (6 × 5)", "mistake": "Writes 5 cm: gives one side only."}},
   {"n": 12, "say": "Let's take the 2 lengths from 30 cm.", "ask": "What is 12 ÷ 2?", "look_for": {"right": "Width 6 cm", "mistake": "Writes 12 cm: forgets to halve."}},
-  {"n": 13, "say": "Turn to page 4 and start at one star.", "ask": "What is 5 + 7 + 7?", "look_for": {"right": "1: 19 cm · 2: c) 45 cm · 3: 39 cm · 4: 3 cm", "mistake": "Circles a) 9 cm: gives one side of the pentagon."}},
-  {"n": 14, "say": "Let's check your answers.", "ask": "How did you find the missing side?", "look_for": {"right": "1: 19 cm · 2: c) 45 cm · 3: 39 cm · 4: 3 cm", "mistake": "Writes 23 cm for 3: adds 12 + 4 + 7 and skips the marked sides."}},
-  {"n": 15, "say": "Do the exit ticket on your own.", "ask": "What is 6 + 8 + 8?", "look_for": {"right": "1: 22 cm · 2: 5 cm", "mistake": "Writes 10 cm for the width: forgets to halve."}},
-  {"n": 16, "say": "An irregular polygon has sides or angles that are not equal.", "ask": "Which shape is irregular?", "look_for": {"right": "B (the angles are not equal)", "mistake": "Looks only at the sides, not the angles."}},
-  {"n": 17, "say": "Add 47 and 28 in columns, then double.", "ask": "What is 75 + 75?", "look_for": {"right": "47 + 28 = 75; 75 + 75 = 150 cm", "mistake": "Writes 75 cm: forgets to double."}},
-  {"n": 18, "say": "Tiny says this shape is regular because all its sides are equal.", "ask": "Are the angles equal too?", "look_for": {"right": "False: the sides are equal, but the angles are not.", "mistake": "Says true: checks only the sides."}},
-  {"n": 19, "say": "Find the perimeter, then the fence that is left.", "ask": "What is 40 − 30?", "look_for": {"right": "6 × 5 = 30 m; 40 − 30 = 10 m", "mistake": "Writes 30 m: stops at the perimeter."}}
+  {"n": 13, "say": "In this problem we find the perimeter of a triangle.", "ask": "What do you do first?", "look_for": {"right": "5 + 7 + 7 = 19 cm", "mistake": "Writes 12 (5 + 7)."}},
+  {"n": 14, "say": "In this problem we use equal-side marks.", "ask": "What do you do first?", "look_for": {"right": "12 + 4 + 4 + 12 + 7 = 39 cm", "mistake": "Adds only 12 + 4 + 7 = 23."}},
+  {"n": 15, "say": "In this problem we find a missing side.", "ask": "What do you do first?", "look_for": {"right": "34 − (8 + 5 + 6 + 3 + 9) = 34 − 31 = 3 cm", "mistake": "Writes 65 (34 + 31)."}},
+  {"n": 16, "say": "Let's check your answers.", "ask": "What is 5 + 7 + 7?", "look_for": {"right": "1: 5 + 7 + 7 = 19 cm · 2: 12 + 4 + 4 + 12 + 7 = 39 cm · 3: 34 − (8 + 5 + 6 + 3 + 9) = 34 − 31 = 3 cm", "mistake": "Writes 12 (5 + 7)."}},
+  {"n": 17, "say": "Do the exit ticket on your own.", "ask": "What is 6 + 8 + 8?", "look_for": {"right": "1: 22 cm · 2: 5 cm", "mistake": "Writes 10 cm for the width: forgets to halve."}},
+  {"n": 18, "say": "In this problem we choose the perimeter.", "ask": "What do you do first?", "look_for": {"right": "c) 45 cm", "mistake": "Circles 36 cm (4 sides)."}},
+  {"n": 19, "say": "An irregular polygon has sides or angles that are not equal.", "ask": "Which shape is irregular?", "look_for": {"right": "B (the angles are not equal)", "mistake": "Looks only at the sides, not the angles."}},
+  {"n": 20, "say": "Add 47 and 28 in columns, then double.", "ask": "What is 75 + 75?", "look_for": {"right": "47 + 28 = 75; 75 + 75 = 150 cm", "mistake": "Writes 75 cm: forgets to double."}},
+  {"n": 21, "say": "Tiny says this shape is regular because all its sides are equal.", "ask": "Are the angles equal too?", "look_for": {"right": "False: the sides are equal, but the angles are not.", "mistake": "Says true: checks only the sides."}},
+  {"n": 22, "say": "Find the perimeter, then the fence that is left.", "ask": "What is 40 − 30?", "look_for": {"right": "6 × 5 = 30 m; 40 − 30 = 10 m", "mistake": "Writes 30 m: stops at the perimeter."}}
  ]}

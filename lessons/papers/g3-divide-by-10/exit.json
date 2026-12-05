@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide by 10",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Divide_by_10-exit-1",
+   "n": 1,
+   "prompt": "Divide by 10.",
+   "kind": "text",
+   "answer_line": "480 ÷ 10 = ___\n840 ÷ 10 = ___",
+   "read_aloud": "Say: \"Divide by 10.\"",
+   "ccss": "4.NBT.A.1, 5.NBT.A.2",
+   "source_lesson": {
+    "title": "Divide by 10",
+    "url": "lessons/g3-divide-by-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "48 and 84",
+   "answer_full": "48 and 84",
+   "work": "<p class=\"frame\">480 ÷ 10 = <span class=\"box\"></span></p><p class=\"frame\">840 ÷ 10 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we divide 480 and 840 by 10.",
+    "ell": "Read it aloud once.",
+    "tier2": "Allow the chart."
+   }
+  },
+  {
+   "id": "G3_Divide_by_10-exit-2",
+   "n": 2,
+   "prompt": "Find the missing number.",
+   "kind": "number",
+   "answer_line": "___ ÷ 10 = 36",
+   "read_aloud": "Say: \"Find the missing number.\"",
+   "ccss": "4.NBT.A.1, 5.NBT.A.2",
+   "source_lesson": {
+    "title": "Divide by 10",
+    "url": "lessons/g3-divide-by-10/",
+    "problem": "Exit 2"
+   },
+   "answer": "360",
+   "answer_full": "360",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> ÷ 10 = 36</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we find the number before ÷ 10.",
+    "ell": "Read it aloud once.",
+    "tier2": "No adult prompting."
+   }
+  }
+ ]
+}

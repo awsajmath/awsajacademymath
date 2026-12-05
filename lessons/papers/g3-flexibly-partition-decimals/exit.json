@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Flexibly partition decimals",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Flexibly_partition_decimals-exit-1",
+   "n": 1,
+   "prompt": "Partition 0.62 in 2 different ways.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Partition 0.62 in 2 different ways.\" Point to the picture.",
+   "ccss": "4.NF.C.6, 5.NBT.A.3.A",
+   "source_lesson": {
+    "title": "Flexibly partition decimals",
+    "url": "lessons/g3-flexibly-partition-decimals/",
+    "problem": "Exit 1"
+   },
+   "answer": "For example 0.6 + 0.02 and 0.5 + 0.12",
+   "answer_full": "For example 0.6 + 0.02 and 0.5 + 0.12",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 384 134\" width=\"384\" height=\"134\"><text x=\"76.6\" y=\"47.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >0.62 =</text><rect x=\"151.2\" y=\"6.0\" width=\"88.0\" height=\"54.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"260.8\" y=\"47.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >+</text><rect x=\"282.4\" y=\"6.0\" width=\"88.0\" height=\"54.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"76.6\" y=\"115.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >0.62 =</text><rect x=\"151.2\" y=\"74.0\" width=\"88.0\" height=\"54.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"260.8\" y=\"115.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >+</text><rect x=\"282.4\" y=\"74.0\" width=\"88.0\" height=\"54.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
+   "teacher": {
+    "introduce": "Partition 0.62 in 2 ways.",
+    "ell": "Read aloud. Frame: “0.62 = ___ + ___.”",
+    "tier2": "Allow counters."
+   }
+  },
+  {
+   "id": "G3_Flexibly_partition_decimals-exit-2",
+   "n": 2,
+   "prompt": "Find the missing number.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find the missing number.\" Point to the picture.",
+   "ccss": "4.NF.C.6, 5.NBT.A.3.A",
+   "source_lesson": {
+    "title": "Flexibly partition decimals",
+    "url": "lessons/g3-flexibly-partition-decimals/",
+    "problem": "Exit 2"
+   },
+   "answer": "0.21",
+   "answer_full": "0.21",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 66\" width=\"380\" height=\"66\"><text x=\"140.2\" y=\"47.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >0.91 = 0.7 +</text><rect x=\"278.4\" y=\"6.0\" width=\"88.0\" height=\"54.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
+   "teacher": {
+    "introduce": "Find the missing number.",
+    "ell": "Frame: “0.7 and ___ make 0.91.”",
+    "tier2": "Allow a hundred grid."
+   }
+  }
+ ]
+}

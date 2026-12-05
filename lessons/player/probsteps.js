@@ -102,6 +102,9 @@
     const low = (P + ' ' + A).toLowerCase(), all = (P + ' ' + A + ' ' + S);
     const allLow = all.toLowerCase();
     const type = src.type || '';
+    // coordinates: a point on the plane (its pair in the answer, or the pair to plot): start at 0, hop across, hop up
+    const plane = planeOf(src, P, A, S);
+    if (plane) return plane;
     // clock
     const tm = /(\d{1,2}):(\d{2})/.exec(A) || /(\d{1,2}):(\d{2})/.exec(S);
     if (src.kind === 'time' || (tm && /clock|time|o'clock|half past|quarter/.test(allLow)) || /o'clock|half past|quarter (past|to)/.test(low)) {
@@ -184,6 +187,36 @@
     // otherwise: the problem's numbers as boxes, each lit when its step uses it
     const chips = ints(pn.length ? pn : nums(S)).slice(0, 8);
     return { kind: 'chips', list: chips, ans: A || (last.length ? fmt(last[last.length - 1]) : '') };
+  }
+  // a coordinate pair "(3, 2)" (or "(−3, 2)") with plane words: the point, its name, the plane's range (from the card's own
+  // grid when it has one: src.grid {x: [lo, hi], y: [lo, hi]})
+  const PAIR_RE = /\(\s*([-−]?\d+)\s*,\s*([-−]?\d+)\s*\)/;
+  function planeOf(src, P, A, S) {
+    const all = P + ' ' + A + ' ' + S;
+    const moves = /\bacross\b/i.test(S) && /\b(up|down)\b/i.test(S);
+    if (!/coordinates?|ordered pair|\bplot\b|\bpoint\b|x[- ]axis|\borigin\b/i.test(all) && !moves) return null;
+    const lastS = src.steps.length ? src.steps[src.steps.length - 1] : null;
+    let m = PAIR_RE.exec(A) || (/\b(plot|mark|put|draw)\b/i.test(P) && PAIR_RE.exec(P)) || (lastS && PAIR_RE.exec(lastS.text + ' ' + lastS.change));
+    // no pair written: the steps' one move across and one move up ("Go across 7." "Go up 2.")
+    if (!m && moves) { const ax = [...S.matchAll(/\bacross\b\D{0,3}?([-−]?\d+)\b|([-−]?\d+)\s+across\b/gi)], up = [...S.matchAll(/\b(?:up|down)\b\D{0,3}?([-−]?\d+)\b|([-−]?\d+)\s+(?:up|down)\b/gi)];
+      if (ax.length === 1 && up.length === 1) { const sg = /\bdown\b/i.test(up[0][0]) && !/[-−]/.test(up[0][0]) ? '-' : ''; m = [null, ax[0][1] || ax[0][2], sg + (up[0][1] || up[0][2])]; } }
+    if (!m) return null;
+    const n = v => +String(v).replace('−', '-').replace('--', '-'), x = n(m[1]), y = n(m[2]);
+    if (Math.abs(x) > 20 || Math.abs(y) > 20) return null;
+    const nm = /\bpoint\s+([A-Z])\b/.exec(P) || /\bcoordinates of\s+([A-Z])\b/.exec(P) || /\b([A-Z])\s*\(\s*[-−]?\d/.exec(A);
+    const g = src.grid || {}, rng = (r, v) => { let lo = Math.min(0, v, r ? r[0] : 0), hi = Math.max(v, r ? r[1] : 0, 1);
+      if (!r) { hi = Math.max(hi, v + 1, 5); if (lo < 0) lo = Math.min(lo, v - 1); } return [lo, hi]; };
+    return { kind: 'plane', x, y, name: nm ? nm[1] : '', xr: rng(g.x, x), yr: rng(g.y, y) };
+  }
+  // the card's own grid: its x labels (blue) and y labels (red)
+  function gridOf(el) {
+    const sv = el && el.querySelector('svg'); if (!sv) return null;
+    const xs = [], ys = [];
+    sv.querySelectorAll('text').forEach(t => { const v = t.textContent.trim().replace('−', '-'); if (!/^-?\d+$/.test(v)) return;
+      const f = (t.getAttribute('fill') || '').toLowerCase();
+      if (/^#(2f6fd0|1565c0|1f5fa8|1e6fd9)$/.test(f)) xs.push(+v); else if (/^#(d62828|d32f2f|c0392b|c62828)$/.test(f)) ys.push(+v); });
+    if (xs.length < 2 || ys.length < 2) return null;
+    return { x: [Math.min(0, ...xs), Math.max(...xs)], y: [Math.min(0, ...ys), Math.max(...ys)] };
   }
   // one part (one equation): which picture fits it
   function partOf(e, type, colSteps) {
@@ -290,12 +323,22 @@
         add(pi, 'hour', ['hour', 'short', p.h]); add(pi, 'minute', ['minute', 'long', p.m || 'o\'clock']);
       } else if (v === 'coins') {
         let run = 0; p.coins.forEach((c, i) => { run += c; add(pi, 'coin', [run, i === 0 ? c : null], { i, run }); });
+      } else if (v === 'plane') {
+        // start at 0, hop across (x), hop up (y), the point lights, then the pair is written (the answer step)
+        const same = Math.abs(p.x) === Math.abs(p.y);
+        add(pi, 'start', ['start', 'origin', 'find 0', 'at 0'], { lastOk: false });
+        add(pi, 'across', ['across', 'right', 'left', 'x-axis', 'x axis', same ? null : Math.abs(p.x)], { lastOk: false });
+        add(pi, 'up', ['go up', 'up:', 'up ', 'down', 'y-axis', 'y axis', same ? null : Math.abs(p.y)], { lastOk: false });
+        add(pi, 'point', ['point', 'dot', 'lands', 'land '], { lastOk: true });
       } else if (v === 'chips') {
         p.list.forEach((x, i) => add(pi, 'chip', [x], { i }));
       }
     });
     add(parts.length - 1 + (model.check ? 1 : 0), 'answer', [], { final: true });
     assign(evs, M, ms);
+    // the plane: one move per step (start, across, up, the point) when the steps' words put two moves on one step
+    if (model.kind === 'plane') { const pe = evs.filter(e => !e.final);
+      if (pe.some((e, i) => i && e.step <= pe[i - 1].step)) pe.forEach((e, i) => { e.step = Math.min(M - 1, Math.floor(i * Math.max(1, M - (M > pe.length ? 1 : 0)) / pe.length)); }); }
     return { model, parts, evs, ms, M };
   }
 
@@ -499,6 +542,66 @@
     s += drawHops({ start: 0, hops, op: '+' }, { done: hops.map((h, i) => i).filter(i => lit[i] === 'done'), now: hops.map((h, i) => i).filter(i => lit[i] === 'now'), showStart: true, startRole: 'done', lit: [], final: st.final }, C.given).replace('<svg ', '<svg y="170" height="230" width="1000" ');
     return s + '</svg>';
   }
+  // coordinates: the plane (x labels blue, y labels red); start at 0; unit hops across in blue, then up in red, each
+  // labeled; the point lights; the last step writes the pair (x blue, y red) in the answer's green box
+  function drawPlane(p, st) {
+    const [x0, x1] = p.xr, [y0, y1] = p.yr, top = 50, bot = 78, left = 96, right = 70;
+    const cell = Math.min((1000 - left - right) / (x1 - x0), 74, 520 / (y1 - y0)), H = Math.round(top + bot + cell * (y1 - y0));
+    const gx = left + ((1000 - left - right) - cell * (x1 - x0)) / 2;
+    const X = v => gx + (v - x0) * cell, Y = v => top + (y1 - v) * cell;
+    const XC = C.given, YC = C.carry, every = (x1 - x0) > 12 || (y1 - y0) > 12 ? 2 : 1;
+    const f = v => v < 0 ? '−' + (-v) : String(v), lf = Math.round(Math.min(28, Math.max(18, cell * 0.45))), bs = p.x < 0 ? -1 : 1;
+    let s = svgOpen(H, 'ps-plane', 'coordinate plane');
+    for (let v = x0; v <= x1; v++) s += `<line x1="${X(v)}" y1="${Y(y0)}" x2="${X(v)}" y2="${Y(y1)}" stroke="#b9c6d3" stroke-width="2"/>`;
+    for (let v = y0; v <= y1; v++) s += `<line x1="${X(x0)}" y1="${Y(v)}" x2="${X(x1)}" y2="${Y(v)}" stroke="#b9c6d3" stroke-width="2"/>`;
+    // the axes through 0 with arrowheads; x blue, y red
+    s += `<line x1="${X(x0)}" y1="${Y(0)}" x2="${X(x1) + 30}" y2="${Y(0)}" stroke="${C.line}" stroke-width="5"/><path d="M${X(x1) + 46},${Y(0)} l-18,-10 v20 z" fill="${C.line}"/>`;
+    s += `<line x1="${X(0)}" y1="${Y(y0)}" x2="${X(0)}" y2="${Y(y1) - 26}" stroke="${C.line}" stroke-width="5"/><path d="M${X(0)},${Y(y1) - 42} l-10,18 h20 z" fill="${C.line}"/>`;
+    s += T(X(x1) + 40, Y(0) + 44, 'x', ` text-anchor="middle" font-size="34" font-style="italic" font-weight="700" fill="${XC}"`);
+    s += T(X(0) - 46, Y(y1) - 28, 'y', ` text-anchor="middle" font-size="34" font-style="italic" font-weight="700" fill="${YC}"`);
+    for (let v = x0; v <= x1; v += every) if (v) s += T(X(v), Y(0) + lf + 10, f(v), ` text-anchor="middle" font-size="${lf}" font-weight="700" fill="${XC}"`);
+    for (let v = y0; v <= y1; v += every) if (v) s += T(X(0) - 12, Y(v) + lf * 0.36, f(v), ` text-anchor="end" font-size="${lf}" font-weight="700" fill="${YC}"`);
+    // start at 0
+    const startNow = st.isNow('start');
+    s += `<circle cx="${X(0)}" cy="${Y(0)}" r="${startNow ? 16 : 10}" fill="${startNow ? C.nowFill : C.line}" stroke="${startNow ? C.now : C.line}" stroke-width="${startNow ? 6 : 2}" class="ps-start${startNow ? ' ps-now' : ''}"/>`;
+    if (startNow) s += tag(X(0) - 34, Y(0) + 46, '0', 'now', 30);
+    else if (x0 >= 0 && y0 >= 0) s += T(X(0) - 12, Y(0) + lf + 10, '0', ` text-anchor="end" font-size="${lf}" font-weight="700" fill="${C.line}"`);
+    // the hops: one curve per unit with the count at each landing, the move's label in its color (gold box while it is now)
+    const hops = (n, axis, col, now) => {
+      const sg = n < 0 ? -1 : 1, N = Math.abs(n), big = N > 12; let h = '';
+      const pt = i => axis === 'x' ? [X(sg * i), Y(0)] : [X(p.x), Y(sg * i)];
+      const seg = big ? [[0, N]] : Array.from({ length: N }, (_, i) => [i, i + 1]);
+      const curve = (a, b) => { const [ax, ay] = pt(a), [bx, by] = pt(b); return `M${ax},${ay} ${axis === 'x' ? `Q${(ax + bx) / 2},${ay - cell * 0.7}` : `Q${ax + bs * cell * 0.6},${(ay + by) / 2}`} ${bx},${by}`; };
+      if (now) seg.forEach(([a, b]) => { h += `<path d="${curve(a, b)}" fill="none" stroke="${C.nowFill}" stroke-width="16" stroke-linecap="round"/>`; });
+      seg.forEach(([a, b]) => { const [ax, ay] = pt(a), [bx, by] = pt(b);
+        h += `<path d="${curve(a, b)}" fill="none" stroke="${col}" stroke-width="${now ? 7 : 4}" stroke-linecap="round" class="ps-hop ps-hop-${axis}${now ? ' ps-now' : ''}"/>`;
+        h += axis === 'x' ? `<path d="M${bx},${by} l${-sg * 13},-11 M${bx},${by} l${-sg * 2},-17" stroke="${col}" stroke-width="${now ? 6 : 3}" stroke-linecap="round" fill="none"/>`
+          : `<path d="M${bx},${by} l${bs * 11},${sg * 13} M${bx},${by} l${bs * 17},${sg * 2}" stroke="${col}" stroke-width="${now ? 6 : 3}" stroke-linecap="round" fill="none"/>`;
+        if (!big) h += axis === 'x' ? T((ax + bx) / 2, ay - cell * 0.35 - 6, b, ` text-anchor="middle" font-size="24" font-weight="700" fill="${col}"`)
+          : T(ax + bs * (cell * 0.3 + 8), (ay + by) / 2 + 8, b, ` text-anchor="${bs < 0 ? 'end' : 'start'}" font-size="24" font-weight="700" fill="${col}"`); });
+      const word = axis === 'x' ? (sg < 0 ? 'left ' : 'across ') + N : (sg < 0 ? 'down ' : 'up ') + N;
+      const [ex, ey] = pt(N), [sx, sy] = pt(0);
+      const lx = axis === 'x' ? Math.max(110, Math.min(890, (sx + ex) / 2)) : Math.max(110, Math.min(880, sx + bs * (cell * 0.6 + 96))), ly = axis === 'x' ? Math.max(40, sy - cell * 0.7 - 30) : (sy + ey) / 2 + 12;
+      h += now ? tag(lx, ly, word, 'now', 32) : T(lx, ly, word, ` text-anchor="middle" font-size="30" font-weight="700" fill="${col}"`);
+      return h;
+    };
+    if (st.reached('across') && p.x) s += hops(p.x, 'x', XC, st.isNow('across'));
+    if (st.reached('up') && p.y) s += hops(p.y, 'y', YC, st.isNow('up'));
+    // the point: muted until it is reached, then lit (gold now, green at the answer)
+    const lit = st.reached('point'), px = X(p.x), py = Y(p.y), toRight = px < 760;
+    if (lit) s += `<circle cx="${px}" cy="${py}" r="30" fill="${st.final ? '#E3F1E4' : C.nowFill}" stroke="${st.final ? C.res : C.now}" stroke-width="5" class="ps-pt-lit${st.isNow('point') ? ' ps-now' : ''}"/>`;
+    s += `<circle cx="${px}" cy="${py}" r="${lit ? 15 : 12}" fill="${lit ? (st.final ? C.res : C.now) : C.done}" class="ps-pt"/>`;
+    if (p.name && !st.final) s += T(px + (toRight ? 36 : -36), py - 26, p.name, ` text-anchor="${toRight ? 'start' : 'end'}" font-size="34" font-weight="700" fill="${lit ? C.line : C.done}"`);
+    // the pair, written last: (x blue, y red) in the answer's green box
+    if (st.final) {
+      const txt = `${p.name ? p.name + ' ' : ''}(${f(p.x)}, ${f(p.y)})`, w = txt.length * 21 + 40, bh = 58;
+      let bx = toRight ? px + 40 : px - 40 - w, by = py - bh + 6;
+      bx = Math.max(6, Math.min(994 - w, bx)); by = Math.max(6, Math.min(H - bh - 6, by));
+      s += `<rect x="${bx}" y="${by}" width="${w}" height="${bh}" rx="12" fill="#fff" stroke="${C.res}" stroke-width="4" class="ps-pair"/>`;
+      s += `<text x="${bx + w / 2}" y="${by + 41}" text-anchor="middle" font-size="36" font-weight="700" fill="${C.res}">${p.name ? esc(p.name) + ' ' : ''}(<tspan fill="${XC}">${f(p.x)}</tspan>, <tspan fill="${YC}">${f(p.y)}</tspan>)</text>`;
+    }
+    return s + '</svg>';
+  }
   // the problem's numbers as boxes: the ones the step uses lit, the answer box filled on the last step
   function drawChips(p, st) {
     const n = p.list.length + 1, cw = Math.min(200, 940 / n), H = 150; let s = svgOpen(H, 'ps-chips', 'numbers');
@@ -546,6 +649,7 @@
     if (v === 'count') return drawCount(p, st);
     if (v === 'clock') return drawClock(p, st);
     if (v === 'coins') return drawCoins(p, st);
+    if (v === 'plane') return drawPlane(p, st);
     if (v === 'eq') return drawEq(p, st);
     return drawChips(p, st);
   }
@@ -745,6 +849,7 @@
     const lastS = src.steps[src.steps.length - 1], ansT = ansCore(src.answer);
     if (lastS && ansT && ansT.length <= 40) { const an = nums(ansT), ln = nums(lastS.text + ' ' + lastS.change), signs = ansT.match(/[<>=]/g) || [];
       if (!an.every(x => ln.some(y => near(x, y))) || (signs.length && !an.length && !signs.every(g => (lastS.text + lastS.change).includes(g)))) lastS.change = lastS.change ? lastS.change + ' · ' + ansT : ansT; }
+    if (!src.example) { try { const g = gridOf(it.el.querySelector('.wvis, .pvis, .cvis, .evis, .vis') || it.el); if (g) src.grid = g; } catch (e) { } }
     const model = buildModel(src);
     it.data = { src, model, plan: plan(model, src.steps) };
     return it.data;
@@ -778,8 +883,20 @@
       const u0 = +getComputedStyle(c).getPropertyValue('--rgu') || 1, u = Math.max(0.3, Math.min(8, u0 * TOUCH / r.width));
       if (Math.abs(u - u0) / u0 > 0.03) c.style.setProperty('--rgu', u.toFixed(4));
       if (c.classList.contains('psb-slide')) { const bar = sec.querySelector(':scope > .bar'); const t = (bar ? bar.offsetTop + bar.offsetHeight + 14 : 40) + 'px'; if (c.style.top !== t) c.style.top = t; }
-      if (c.classList.contains('psb-cell')) c.parentElement.style.setProperty('--psw', Math.round(TOUCH * u + 18 * u) + 'px');
     });
+    // a problem box with a Steps button (its own corner or the Regenerate cluster): the words, the picture and the topic label
+    // keep clear of the button column (--psw, in the box's own px); when that room changes, the slide fills again, so the
+    // problem is sized for the room it really has (it was sized before the button came, then ran past the box's edges)
+    let changed = false;
+    sec.querySelectorAll('.wcell, .cgrid > .ccell, .egrid > .ecell').forEach(cell => {
+      const b = [...cell.querySelectorAll('.ps-btn')].find(x => x.getBoundingClientRect().width); if (!b) return;
+      const cl = b.closest('.psb, .rgb') || b, k = stageScale(cell), cr = cell.getBoundingClientRect(), r = cl.getBoundingClientRect();
+      if (!k || r.left <= cr.left || r.top > cr.top + cr.height / 2) return;
+      const w = Math.round((cr.right - r.left) / k + 8), w0 = parseFloat(cell.style.getPropertyValue('--psw')) || 0;
+      if (!cell.classList.contains('ps-host-cell')) { cell.classList.add('ps-host-cell'); changed = true; }
+      if (Math.abs(w - w0) > 2) { cell.style.setProperty('--psw', w + 'px'); changed = true; }
+    });
+    if (changed && P.refit) P.refit();
     if (S.open && S.open.mode === 'inplace') sizeLayer(S.open);
   }
 

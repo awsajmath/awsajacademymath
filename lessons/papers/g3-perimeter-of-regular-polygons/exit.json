@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Perimeter of regular polygons",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Perimeter_of_regular_polygons-exit-1",
+   "n": 1,
+   "prompt": "An octagon has 8 equal sides. Each side is 4 inches. What is the perimeter?",
+   "kind": "number",
+   "answer_line": "The perimeter is ___ inches.",
+   "read_aloud": "Say: \"An octagon has 8 equal sides. Each side is 4 inches. What is the perimeter?\" Point to the picture.",
+   "ccss": "3.MD.D.8",
+   "source_lesson": {
+    "title": "Perimeter of regular polygons",
+    "url": "lessons/g3-perimeter-of-regular-polygons/",
+    "problem": "Exit 1"
+   },
+   "answer": "32 inches",
+   "answer_full": "32 inches",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 209 263\" width=\"209\" height=\"263\"><polygon points=\"142.7,196.8 66.1,196.8 12.0,142.7 12.0,66.1 66.1,12.0 142.7,12.0 196.8,66.1 196.8,142.7\" fill=\"#fdf0c8\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/><line x1=\"104.4\" y1=\"203.8\" x2=\"104.4\" y2=\"189.8\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.1\" y1=\"174.7\" x2=\"44.0\" y2=\"164.8\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"5.0\" y1=\"104.4\" x2=\"19.0\" y2=\"104.4\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.1\" y1=\"34.1\" x2=\"44.0\" y2=\"44.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"104.4\" y1=\"5.0\" x2=\"104.4\" y2=\"19.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"174.7\" y1=\"34.1\" x2=\"164.8\" y2=\"44.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"203.8\" y1=\"104.4\" x2=\"189.8\" y2=\"104.4\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"174.7\" y1=\"174.7\" x2=\"164.8\" y2=\"164.8\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"104.4\" y=\"241.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 in</text></svg>",
+   "work": "<p class=\"frame\">The perimeter is <span class=\"box\"></span> inches.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem an octagon has equal sides.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Perimeter_of_regular_polygons-exit-2",
+   "n": 2,
+   "prompt": "A regular hexagon has a perimeter of 30 cm. Find the length of 1 side.",
+   "kind": "number",
+   "answer_line": "1 side is ___ cm.",
+   "read_aloud": "Say: \"A regular hexagon has a perimeter of 30 cm. Find the length of 1 side.\" Point to the picture.",
+   "ccss": "3.MD.D.8",
+   "source_lesson": {
+    "title": "Perimeter of regular polygons",
+    "url": "lessons/g3-perimeter-of-regular-polygons/",
+    "problem": "Exit 2"
+   },
+   "answer": "5 cm",
+   "answer_full": "5 cm",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 224 251\" width=\"224\" height=\"251\"><polygon points=\"162.0,185.2 62.0,185.2 12.0,98.6 62.0,12.0 162.0,12.0 212.0,98.6\" fill=\"#fdf0c8\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/><line x1=\"112.0\" y1=\"192.2\" x2=\"112.0\" y2=\"178.2\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"30.9\" y1=\"145.4\" x2=\"43.1\" y2=\"138.4\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"30.9\" y1=\"51.8\" x2=\"43.1\" y2=\"58.8\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"112.0\" y1=\"5.0\" x2=\"112.0\" y2=\"19.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"193.1\" y1=\"51.8\" x2=\"180.9\" y2=\"58.8\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"193.1\" y1=\"145.4\" x2=\"180.9\" y2=\"138.4\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"112.0\" y=\"229.6\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">?</text></svg>",
+   "work": "<p class=\"frame\">1 side is <span class=\"box\"></span> cm.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we work back.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

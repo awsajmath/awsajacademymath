@@ -13,12 +13,14 @@
   {"n": 11, "say": "Share 58 into 3 rows and exchange the leftover tens.", "ask": "How many ones do we share after the exchange?", "look_for": {"right": "19 r 1", "mistake": "Shares 20 ones and forgets the 8 ones already there."}},
   {"n": 12, "say": "Tiny says 56 ÷ 4 has a remainder of 2.", "ask": "Can the leftover ten be shared?", "look_for": {"right": "Disagree: exchange the ten; 56 ÷ 4 = 14, no remainder.", "mistake": "Agrees: does not exchange the leftover ten."}},
   {"n": 13, "say": "We divide by 4 and look at the remainders.", "ask": "What happens with 4 left over?", "look_for": {"right": "3: a remainder of 4 makes another group of 4.", "mistake": "Circles 5: does not see 5 makes another group."}},
-  {"n": 14, "say": "Now divide on page 4.", "ask": "How many groups of 5 are in 17?", "look_for": {"right": "1: 3 r 2 · 2: 24 r 2 · 3: 12 full boxes, 3 eggs left over", "mistake": "Writes 13 boxes for box 3: counts a box that is not full."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "Why can Annie not fill 13 boxes?", "look_for": {"right": "1: 3 r 2 · 2: 24 r 2 · 3: 12 full boxes, 3 eggs left over", "mistake": "Writes 2 r 3 for box 1: swaps the groups and the remainder."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "How many full boxes can Sara fill?", "look_for": {"right": "1: 15 r 2 · 2: 8 full boxes", "mistake": "Says 9 boxes: counts the 2 dates as a box."}},
-  {"n": 17, "say": "Share 79 into 3 equal rows and exchange the leftover ten.", "ask": "How many ones do we share after the exchange?", "look_for": {"right": "26 r 1", "mistake": "Writes 23 r 10: leaves the ten as the remainder and does not exchange it."}},
-  {"n": 18, "say": "Share 65 into 2 groups.", "ask": "How many ones are left over?", "look_for": {"right": "32 r 1", "mistake": "Writes 32: forgets the 1 left over."}},
-  {"n": 19, "say": "Share 89 into 4 groups.", "ask": "Can 5 make another group of 4?", "look_for": {"right": "22 r 1", "mistake": "Writes 21 r 5: stops too soon, but 5 makes another group of 4."}},
-  {"n": 20, "say": "Find the answer with a remainder less than 6.", "ask": "What is 6 × 8?", "look_for": {"right": "a) 8 r 2", "mistake": "Circles 7 r 8: the remainder is bigger than 6."}},
-  {"n": 21, "say": "Check each division and its remainder.", "ask": "Is 8 less than 5?", "look_for": {"right": "True; False (38 ÷ 5 = 7 r 3)", "mistake": "Circles True for 38 ÷ 5 = 6 r 8: misses that the remainder 8 is more than 5."}}
+  {"n": 14, "say": "In this problem we put 17 cubes in groups of 5.", "ask": "What is 17 ÷ 5?", "look_for": {"right": "3 r 2", "mistake": "Writes 2 r 3."}},
+  {"n": 15, "say": "In this problem we divide 74 by 3 with parts 60 and 14.", "ask": "What is 74 ÷ 3?", "look_for": {"right": "20 and 4 r 2: 24 r 2", "mistake": "Remainder 5 (14 − 9)."}},
+  {"n": 16, "say": "In this problem Annie puts eggs in boxes.", "ask": "How many boxes can Annie fill?", "look_for": {"right": "75 ÷ 6 = 12 r 3. 12 full boxes, 3 eggs left over.", "mistake": "Answering 13 boxes."}},
+  {"n": 17, "say": "Let's check your answers.", "ask": "Why can Annie not fill 13 boxes?", "look_for": {"right": "1: 3 r 2 · 2: 24 r 2 · 3: 12 full boxes, 3 eggs left over", "mistake": "Writes 2 r 3 for box 1: swaps the groups and the remainder."}},
+  {"n": 18, "say": "Do the exit ticket on your own.", "ask": "How many full boxes can Sara fill?", "look_for": {"right": "1: 15 r 2 · 2: 8 full boxes", "mistake": "Says 9 boxes: counts the 2 dates as a box."}},
+  {"n": 19, "say": "Share 79 into 3 equal rows and exchange the leftover ten.", "ask": "How many ones do we share after the exchange?", "look_for": {"right": "26 r 1", "mistake": "Writes 23 r 10: leaves the ten as the remainder and does not exchange it."}},
+  {"n": 20, "say": "Share 65 into 2 groups.", "ask": "How many ones are left over?", "look_for": {"right": "32 r 1", "mistake": "Writes 32: forgets the 1 left over."}},
+  {"n": 21, "say": "Share 89 into 4 groups.", "ask": "Can 5 make another group of 4?", "look_for": {"right": "22 r 1", "mistake": "Writes 21 r 5: stops too soon, but 5 makes another group of 4."}},
+  {"n": 22, "say": "Find the answer with a remainder less than 6.", "ask": "What is 6 × 8?", "look_for": {"right": "a) 8 r 2", "mistake": "Circles 7 r 8: the remainder is bigger than 6."}},
+  {"n": 23, "say": "Check each division and its remainder.", "ask": "Is 8 less than 5?", "look_for": {"right": "True; False (38 ÷ 5 = 7 r 3)", "mistake": "Circles True for 38 ÷ 5 = 6 r 8: misses that the remainder 8 is more than 5."}}
  ]}

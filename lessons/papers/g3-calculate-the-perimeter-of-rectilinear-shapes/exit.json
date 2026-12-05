@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Calculate the perimeter of rectilinear shapes",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes-exit-1",
+   "n": 1,
+   "prompt": "Find the perimeter.",
+   "kind": "number",
+   "answer_line": "Perimeter = ___ cm",
+   "read_aloud": "Say: \"Find the perimeter.\" Point to the picture.",
+   "ccss": "3.MD.D.8",
+   "source_lesson": {
+    "title": "Calculate the perimeter of rectilinear shapes",
+    "url": "lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
+    "problem": "Exit 1"
+   },
+   "answer": "38 cm (missing side 4 cm)",
+   "answer_full": "38 cm (missing side 4 cm)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 624 407\" width=\"624\" height=\"407\"><polygon points=\"112.0,58.0 366.5,58.0 366.5,158.0 512.0,158.0 512.0,348.9 112.0,348.9\" fill=\"#e3effa\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"miter\" data-cell=\"0\"/><text x=\"239.3\" y=\"40.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7 cm</text><text x=\"380.5\" y=\"96.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">2 cm</text><text x=\"462.5\" y=\"140.0\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">?</text><text x=\"526.0\" y=\"266.4\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">6 cm</text><text x=\"312.0\" y=\"391.7\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">11 cm</text><text x=\"98.0\" y=\"216.4\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">8 cm</text></svg>",
+   "work": "<p class=\"frame\">Perimeter = <span class=\"box\"></span> cm</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem 1 side is missing.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes-exit-2",
+   "n": 2,
+   "prompt": "A rectangle is 7 cm long and 5 cm wide. Find the perimeter.",
+   "kind": "number",
+   "answer_line": "Perimeter = ___ cm",
+   "read_aloud": "Say: \"A rectangle is 7 cm long and 5 cm wide. Find the perimeter.\"",
+   "ccss": "3.MD.D.8",
+   "source_lesson": {
+    "title": "Calculate the perimeter of rectilinear shapes",
+    "url": "lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
+    "problem": "Exit 2"
+   },
+   "answer": "24 cm",
+   "answer_full": "24 cm",
+   "work": "<p class=\"frame\">Perimeter = <span class=\"box\"></span> cm</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem there is no picture.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

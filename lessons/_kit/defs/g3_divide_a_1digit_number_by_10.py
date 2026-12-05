@@ -49,7 +49,7 @@ L = dict(
              work=fr(f'5 ÷ 10 = {BOX}'), a="0.5",
              notes="SAY: '5 rows: 5 ones. Each row is 10 tenths.' Share into 10 groups: one column is 1 group. 'There are 5 tenths in 1 group.' 5 ÷ 10 = 0.5."),
         dict(prompt="Find 3 ÷ 10 on the place value chart.", svg=chart(3),
-             work=fr(f'3 ones divided by 10 is equal to {BOX} tenths.'), a="3 tenths: 3 ÷ 10 = 0.3",
+             work=fr(f'3 ones divided by 10 is equal to {BOX} tenths.'), a="3 tenths",
              notes="SAY: 'Dividing by 10 makes it 10 times smaller. The 3 moves one place to the right.' 'There are no ones now: write 0.' 3 ÷ 10 = 0.3."),
     ],
     wedo=[

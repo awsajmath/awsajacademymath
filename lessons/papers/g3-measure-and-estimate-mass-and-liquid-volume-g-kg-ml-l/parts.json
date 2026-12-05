@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 15,

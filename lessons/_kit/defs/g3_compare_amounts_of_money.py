@@ -17,7 +17,8 @@ from defs._yb37 import _t, INK
 from defs.g3_pounds_tens_ones_and_pence import mbox, rdrows, COINS, PVD
 import svg
 
-CL = lambda a, b: fr(f"{a} {{B}} {b}")          # 'QR 7 and 43 dh [ ] QR 7 and 34 dh': write <, > or =
+CL = lambda a, b: fr(f"{_nb(a)} {{B}} {_nb(b)}")   # 'QR 7 and 43 dh [ ] QR 7 and 34 dh': write <, > or =
+_nb = lambda t: t.replace(" ", "\u00a0")   # picture fixes G3: an amount never splits across 2 lines
 ROW4 = fr("{B}, {B}, {B}, {B}")
 CMP = lambda a, b: {"k": "compare", "a": a, "b": b, "towers": False}       # amounts in dirhams
 NLQ = lambda lo, hi, step=1, marks=(): {"k": "numberline", "from": lo, "to": hi, "step": step, "labels": "all", "marks": list(marks)}
@@ -89,8 +90,8 @@ L = dict(
              a="3B", notes="Riyals: 27 is more than 24. QR 27 and 41 dh > QR 24 and 17 dh. The dirhams do not matter."),
     ],
     youdo=[
-        dict(stars=1, prompt="Write &lt;, &gt; or =.", work=CL("QR 7 and 43 dh", "QR 7 and 34 dh"), a=">"),
-        dict(stars=1, prompt="Write &lt;, &gt; or =.", work=CL("QR 4 and 7 dh", "QR 4 and 70 dh"), a="<"),
+        dict(stars=1, wide=True, prompt="Write &lt;, &gt; or =.", work=CL("QR 7 and 43 dh", "QR 7 and 34 dh"), a=">"),
+        dict(stars=1, wide=True, prompt="Write &lt;, &gt; or =.", work=CL("QR 4 and 7 dh", "QR 4 and 70 dh"), a="<"),
         dict(stars=1, prompt="Write &lt;, &gt; or =.", svg=mbox([((10,), (50, 5)), ((5, 5), (50, 5))], per=2), work=fr("A {B} B"), a="= (both QR 10 and 55 dh)"),
         dict(stars=2, prompt="Which amount is the greatest? Circle one.", work=mc(["QR 4 and 65 dh", "QR 46 and 50 dh", "QR 6 and 45 dh", "QR 45 and 60 dh"]), a="b) QR 46 and 50 dh"),
         dict(stars=2, prompt="Order from greatest to smallest. Write the letters.", svg=lcards(["QR 5 and 5 dh", "QR 50 and 50 dh", "QR 5 and 50 dh", "QR 55 and 5 dh"]), work=ROW4,

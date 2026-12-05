@@ -13,11 +13,14 @@
   {"n": 11, "say": "We know the whole and one part.", "ask": "What is 800 − 345?", "look_for": {"right": "800 − 345 = 455 white chickens", "mistake": "Writes 1,145: adds instead of subtracts."}},
   {"n": 12, "say": "Let's draw 2 bars to compare the ropes.", "ask": "What is 625 − 390?", "look_for": {"right": "625 − 390 = 235 cm", "mistake": "Writes 1,015 cm: adds the two ropes."}},
   {"n": 13, "say": "Omar says 412 + 297 = 609; let's round to check.", "ask": "What is 400 + 300?", "look_for": {"right": "About 700, so 609 does not make sense; 412 + 297 = 709.", "mistake": "Says it makes sense: does not estimate first."}},
-  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "Do we add or subtract in problem 1?", "look_for": {"right": "1: 377 cars · 2: 440 seats · 3: 220 more · 4: 126 seats · 5: 187 pens", "mistake": "Writes 274 for 304 − 178: takes the smaller digit from the bigger."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How did you solve problem 5?", "look_for": {"right": "1: 377 cars · 2: 440 seats · 3: 220 more · 4: 126 seats · 5: 187 pens", "mistake": "Writes 322 for 5: takes away only Monday's pens."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Do we add or subtract to find the children?", "look_for": {"right": "1: 663 books · 2: 375 children", "mistake": "Writes 1,145 for 2: adds 760 + 385."}},
-  {"n": 17, "say": "Omar says 412 + 297 = 609; let's round to check.", "ask": "What is 400 + 300?", "look_for": {"right": "About 700, so 609 does not make sense; 412 + 297 = 709.", "mistake": "Says it makes sense: does not estimate first."}},
-  {"n": 18, "say": "Line up the digits and subtract in columns.", "ask": "What is 837 − 659?", "look_for": {"right": "178", "mistake": "Writes 222: takes the smaller digit from the bigger."}},
-  {"n": 19, "say": "Khalid has 147 more than Ali's 386.", "ask": "What is 386 + 147?", "look_for": {"right": "533 marbles", "mistake": "Writes 239: subtracts instead of adds."}},
-  {"n": 20, "say": "Huda says 703 − 348 = 455; round to check.", "ask": "What is 700 − 350?", "look_for": {"right": "About 350, so 455 does not make sense; 703 − 348 = 355.", "mistake": "Says it makes sense: does not estimate first."}}
+  {"n": 14, "say": "Work on your own, then check with a partner.", "ask": "What do you do first?", "look_for": {"right": "377 cars", "mistake": "Subtracting."}},
+  {"n": 15, "say": "304 seats, 178 people.", "ask": "What do you do first?", "look_for": {"right": "126 seats", "mistake": "Writes 274."}},
+  {"n": 16, "say": "450 pens, sold 128 and 135.", "ask": "What do you do first?", "look_for": {"right": "128 + 135 = 263. 450 − 263 = 187 pens.", "mistake": "Writes 322 (one day only)."}},
+  {"n": 17, "say": "Let's check your answers.", "ask": "What do you do first?", "look_for": {"right": "1: 377 cars · 2: 126 seats · 3: 128 + 135 = 263. 450 − 263 = 187 pens.", "mistake": "Subtracting."}},
+  {"n": 18, "say": "Do the exit ticket on your own.", "ask": "Do we add or subtract to find the children?", "look_for": {"right": "1: 663 books · 2: 375 children", "mistake": "Writes 1,145 for 2: adds 760 + 385."}},
+  {"n": 19, "say": "690 seats, 250 full.", "ask": "What do you do first?", "look_for": {"right": "440 seats", "mistake": "Writes 940 (adds)."}},
+  {"n": 20, "say": "Work on your own, then check with a partner.", "ask": "How many more?", "look_for": {"right": "220 more", "mistake": "Writes 900."}},
+  {"n": 21, "say": "Line up the digits and subtract in columns.", "ask": "What is 837 − 659?", "look_for": {"right": "178", "mistake": "Writes 222: takes the smaller digit from the bigger."}},
+  {"n": 22, "say": "Khalid has 147 more than Ali's 386.", "ask": "What is 386 + 147?", "look_for": {"right": "533 marbles", "mistake": "Writes 239: subtracts instead of adds."}},
+  {"n": 23, "say": "Huda says 703 − 348 = 455; round to check.", "ask": "What is 700 − 350?", "look_for": {"right": "About 350, so 455 does not make sense; 703 − 348 = 355.", "mistake": "Says it makes sense: does not estimate first."}}
  ]}

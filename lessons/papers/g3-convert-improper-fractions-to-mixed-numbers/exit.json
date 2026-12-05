@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Convert improper fractions to mixed numbers",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Convert_improper_fractions_to_mixed_numbers-exit-1",
+   "n": 1,
+   "prompt": "Write as a mixed number.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write as a mixed number.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 4.NF.B.3.B",
+   "source_lesson": {
+    "title": "Convert improper fractions to mixed numbers",
+    "url": "lessons/g3-convert-improper-fractions-to-mixed-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "2 and 3 fourths (11 ÷ 4 = 2 r 3)",
+   "answer_full": "2 and 3 fourths (11 ÷ 4 = 2 r 3)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 333 118\" width=\"333\" height=\"118\"><line x1=\"11.0\" y1=\"58.8\" x2=\"73.6\" y2=\"58.8\" stroke=\"#222\" stroke-width=\"3.1\"/><text x=\"42.3\" y=\"50.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">11</text><text x=\"42.3\" y=\"99.7\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"110.6\" y=\"76.4\" font-family=\"Andika, sans-serif\" font-size=\"51\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><rect x=\"146.6\" y=\"28.0\" width=\"92.8\" height=\"61.6\" rx=\"4\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/><line x1=\"250.4\" y1=\"58.8\" x2=\"322.2\" y2=\"58.8\" stroke=\"#222\" stroke-width=\"3.1\"/><rect x=\"254.4\" y=\"11.7\" width=\"63.8\" height=\"41.8\" rx=\"4\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"286.3\" y=\"99.7\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we write a mixed number.",
+    "ell": "Read it aloud once.",
+    "tier2": "Fraction strips stay on the table; no prompting."
+   }
+  },
+  {
+   "id": "G3_Convert_improper_fractions_to_mixed_numbers-exit-2",
+   "n": 2,
+   "prompt": "Is it equal to a whole number? Circle. Then write it.",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Is it equal to a whole number? Circle. Then write it.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 4.NF.B.3.B",
+   "source_lesson": {
+    "title": "Convert improper fractions to mixed numbers",
+    "url": "lessons/g3-convert-improper-fractions-to-mixed-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "Yes. 24 ÷ 6 = 4 with no remainder, so 4",
+   "answer_full": "Yes. 24 ÷ 6 = 4 with no remainder, so 4",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 249 118\" width=\"249\" height=\"118\"><line x1=\"11.0\" y1=\"58.8\" x2=\"73.6\" y2=\"58.8\" stroke=\"#222\" stroke-width=\"3.1\"/><text x=\"42.3\" y=\"50.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">24</text><text x=\"42.3\" y=\"99.7\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"110.6\" y=\"76.4\" font-family=\"Andika, sans-serif\" font-size=\"51\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><rect x=\"146.6\" y=\"28.0\" width=\"92.8\" height=\"61.6\" rx=\"4\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"1\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check for a whole number.",
+    "ell": "Read it aloud. Point to “whole number”.",
+    "tier2": "Allow a multiplication chart."
+   }
+  }
+ ]
+}

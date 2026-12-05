@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Complete.",
    "kind": "text",
-   "answer_line": "0.34 + ___ = 1    ___ /100 + ___ /100 = 1",
+   "answer_line": "0.34 + ___ = 1\n___ /100 + ___ /100 = 1",
    "read_aloud": "Say: \"Complete.\"",
    "ccss": "3.NF.A.1, 4.NF.C.6",
    "source_lesson": {
@@ -33,7 +33,7 @@
    },
    "answer": "0.66 · 34 hundredths + 66 hundredths = 1",
    "answer_full": "0.66 · 34 hundredths + 66 hundredths = 1",
-   "work": "<p class=\"frame\">0.34 + <span class=\"box\"></span> = 1 &nbsp;&nbsp; <span class=\"box\"></span>/100 + <span class=\"box\"></span>/100 = 1</p>",
+   "work": "<p class=\"frame\">0.34 + <span class=\"box\"></span> = 1</p><p class=\"frame\"><span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\">100</span></span> + <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\">100</span></span> = 1</p>",
    "teacher": {
     "introduce": "In this problem we write a bond to 1 two ways.",
     "ell": "Read the prompt aloud.",

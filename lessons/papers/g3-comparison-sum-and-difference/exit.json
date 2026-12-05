@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Comparison, sum and difference",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Comparison_sum_and_difference-exit-1",
+   "n": 1,
+   "prompt": "How many more hours of sun on Wednesday than on Friday?",
+   "kind": "number",
+   "answer_line": "___ more hours",
+   "read_aloud": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture.",
+   "ccss": "3.MD.B.3",
+   "source_lesson": {
+    "title": "Comparison, sum and difference",
+    "url": "lessons/g3-comparison-sum-and-difference/",
+    "problem": "Exit 1"
+   },
+   "answer": "2",
+   "answer_full": "2",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 586 302\" width=\"586\" height=\"302\"><line x1=\"96\" y1=\"248.0\" x2=\"578\" y2=\"248.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"260.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">0</text><line x1=\"96\" y1=\"190.5\" x2=\"578\" y2=\"190.5\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"202.7\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">2</text><line x1=\"96\" y1=\"133.0\" x2=\"578\" y2=\"133.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"145.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">4</text><line x1=\"96\" y1=\"75.5\" x2=\"578\" y2=\"75.5\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"87.7\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">6</text><line x1=\"96\" y1=\"18.0\" x2=\"578\" y2=\"18.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"30.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">8</text><rect x=\"118\" y=\"46.8\" width=\"70\" height=\"201.2\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"153.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Mon</text><rect x=\"210\" y=\"133.0\" width=\"70\" height=\"115.0\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"245.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tue</text><rect x=\"302\" y=\"104.2\" width=\"70\" height=\"143.8\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"337.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Wed</text><text x=\"429.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Thu</text><rect x=\"486\" y=\"161.8\" width=\"70\" height=\"86.2\" fill=\"#c59be6\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"521.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Fri</text><line x1=\"96\" y1=\"12\" x2=\"96\" y2=\"248.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"96\" y1=\"248.0\" x2=\"578\" y2=\"248.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"29\" y=\"133.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-90 29 133.0)\">Hours of sun</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> more hours</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find a difference.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Comparison_sum_and_difference-exit-2",
+   "n": 2,
+   "prompt": "How many hours of sun on Monday and Tuesday in all?",
+   "kind": "number",
+   "answer_line": "___ hours",
+   "read_aloud": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture.",
+   "ccss": "3.MD.B.3",
+   "source_lesson": {
+    "title": "Comparison, sum and difference",
+    "url": "lessons/g3-comparison-sum-and-difference/",
+    "problem": "Exit 2"
+   },
+   "answer": "11",
+   "answer_full": "11",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 586 302\" width=\"586\" height=\"302\"><line x1=\"96\" y1=\"248.0\" x2=\"578\" y2=\"248.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"260.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">0</text><line x1=\"96\" y1=\"190.5\" x2=\"578\" y2=\"190.5\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"202.7\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">2</text><line x1=\"96\" y1=\"133.0\" x2=\"578\" y2=\"133.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"145.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">4</text><line x1=\"96\" y1=\"75.5\" x2=\"578\" y2=\"75.5\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"87.7\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">6</text><line x1=\"96\" y1=\"18.0\" x2=\"578\" y2=\"18.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"30.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">8</text><rect x=\"118\" y=\"46.8\" width=\"70\" height=\"201.2\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"153.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Mon</text><rect x=\"210\" y=\"133.0\" width=\"70\" height=\"115.0\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"245.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tue</text><rect x=\"302\" y=\"104.2\" width=\"70\" height=\"143.8\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"337.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Wed</text><text x=\"429.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Thu</text><rect x=\"486\" y=\"161.8\" width=\"70\" height=\"86.2\" fill=\"#c59be6\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"521.0\" y=\"292.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Fri</text><line x1=\"96\" y1=\"12\" x2=\"96\" y2=\"248.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"96\" y1=\"248.0\" x2=\"578\" y2=\"248.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"29\" y=\"133.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\" transform=\"rotate(-90 29 133.0)\">Hours of sun</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> hours</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find a total.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

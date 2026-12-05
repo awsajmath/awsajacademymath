@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Use factor pairs",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Use_factor_pairs-exit-1",
+   "n": 1,
+   "prompt": "Find 8 × 6. Split 6 into 3 × 2.",
+   "kind": "text",
+   "answer_line": "8 × 3 = ___\n___ × 2 = ___",
+   "read_aloud": "Say: \"Find 8 × 6. Split 6 into 3 × 2.\"",
+   "ccss": "3.OA.B.5, 4.OA.B.4",
+   "source_lesson": {
+    "title": "Use factor pairs",
+    "url": "lessons/g3-use-factor-pairs/",
+    "problem": "Exit 1"
+   },
+   "answer": "8 × 3 = 24; 24 × 2 = 48, so 8 × 6 = 48",
+   "answer_full": "8 × 3 = 24; 24 × 2 = 48, so 8 × 6 = 48",
+   "work": "<p class=\"frame\">8 × 3 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> × 2 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we use a factor pair.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G3_Use_factor_pairs-exit-2",
+   "n": 2,
+   "prompt": "Find the missing numbers.",
+   "kind": "text",
+   "answer_line": "3 × ___ = 21     ___ ÷ 6 = 4",
+   "read_aloud": "Say: \"Find the missing numbers.\"",
+   "ccss": "3.OA.B.5, 4.OA.B.4",
+   "source_lesson": {
+    "title": "Use factor pairs",
+    "url": "lessons/g3-use-factor-pairs/",
+    "problem": "Exit 2"
+   },
+   "answer": "7; 24",
+   "answer_full": "7; 24",
+   "work": "<p class=\"frame\">3 × <span class=\"box\"></span> = 21 &nbsp; &nbsp; <span class=\"box\"></span> ÷ 6 = 4</p>",
+   "teacher": {
+    "introduce": "In this problem we find missing numbers.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Understand the whole",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Understand_the_whole-exit-1",
+   "n": 1,
+   "prompt": "A whole is split into 5 equal parts. What fraction is each part?",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"A whole is split into 5 equal parts. What fraction is each part?\" Point to the picture.",
+   "ccss": "3.NF.A.1",
+   "source_lesson": {
+    "title": "Understand the whole",
+    "url": "lessons/g3-understand-the-whole/",
+    "problem": "Exit 1"
+   },
+   "answer": "1 fifth",
+   "answer_full": "1 fifth",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 74 114\" width=\"74\" height=\"114\"><line x1=\"8.0\" y1=\"56.0\" x2=\"66.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"12.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"12.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg>",
+   "teacher": {
+    "introduce": "Name each part.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No adult prompting."
+   }
+  },
+  {
+   "id": "G3_Understand_the_whole-exit-2",
+   "n": 2,
+   "prompt": "6/10 is shaded. What fraction makes 1 whole?",
+   "kind": "text",
+   "answer_line": "6/10 + ___ / ___ = 1",
+   "read_aloud": "Say: \"6/10 is shaded. What fraction makes 1 whole?\" Point to the picture.",
+   "ccss": "3.NF.A.1",
+   "source_lesson": {
+    "title": "Understand the whole",
+    "url": "lessons/g3-understand-the-whole/",
+    "problem": "Exit 2"
+   },
+   "answer": "4 tenths",
+   "answer_full": "4 tenths",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 120\" width=\"320\" height=\"120\"><rect data-cell=\"0\" x=\"10.0\" y=\"10\" width=\"30.0\" height=\"100\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"40.0\" y=\"10\" width=\"30.0\" height=\"100\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"70.0\" y=\"10\" width=\"30.0\" height=\"100\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"100.0\" y=\"10\" width=\"30.0\" height=\"100\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"130.0\" y=\"10\" width=\"30.0\" height=\"100\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"160.0\" y=\"10\" width=\"30.0\" height=\"100\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"190.0\" y=\"10\" width=\"30.0\" height=\"100\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"220.0\" y=\"10\" width=\"30.0\" height=\"100\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"250.0\" y=\"10\" width=\"30.0\" height=\"100\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"280.0\" y=\"10\" width=\"30.0\" height=\"100\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"big\">6/10 + <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span> = 1</p>",
+   "teacher": {
+    "introduce": "Find the parts that make 1 whole.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Bar on the sheet; no prompting."
+   }
+  }
+ ]
+}

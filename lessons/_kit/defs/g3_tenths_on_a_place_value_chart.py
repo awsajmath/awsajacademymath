@@ -441,3 +441,7 @@ set_support_tools(L, {
         ({"k": "numberline", "from": 0, "to": 2, "step": 0.1, "decimals": 1, "labels": [0, 0.5, 1, 1.5, 2], "marks": [0.9, 1]}, {"k": "numberline", "from": 0, "to": 2, "step": 0.1, "decimals": 1, "labels": [0, 0.5, 1, 1.5, 2], "marks": [0.9, 1]}),
     ],
 })
+
+# Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
+from defs._pic_size import enlarge as _enlarge  # noqa: E402
+_enlarge(L, [('ido', 0)], 46, 170)

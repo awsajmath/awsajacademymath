@@ -98,6 +98,10 @@ def poly(pts, labels=None, unit="cm", scale=40, fs=30, fill=FILL, grid=False, ti
     minx, miny = min(bx) - pad, min(by) - pad
     Wd, Hd = max(bx) + pad - minx, max(by) + pad - miny
     b = ""
+    P0 = [(x - minx, y - miny) for x, y in P]
+    if grid and fill != "none":   # picture fixes G3: the fill goes under the grid, so the squares inside can be counted
+        b += f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in P0)}" fill="{fill}" stroke="none"/>'
+        fill = "none"
     if grid:
         gx = minx - (minx % scale)
         while gx <= minx + Wd:
@@ -261,10 +265,19 @@ def shape_angles(kind="trap", fs=30):
     pp = " ".join(f"{x:.1f},{y:.1f}" for x, y in P)
     b = f'<polygon points="{pp}" fill="{FILL}" stroke="{INK}" stroke-width="4" stroke-linejoin="round" data-cell="0"/>'
     cx, cy = sum(p[0] for p in P) / n, sum(p[1] for p in P) / n
-    for (x, y), lab in zip(P, labs):
+    for i, ((x, y), lab) in enumerate(zip(P, labs)):
         dx, dy = cx - x, cy - y
         d = math.hypot(dx, dy)
-        b += _lab(x + dx / d * 36, y + dy / d * 36, lab, fs, BLU)
+        (ax, ay), (bx, by) = P[i - 1], P[(i + 1) % n]
+        u, v = (ax - x, ay - y), (bx - x, by - y)
+        if abs(u[0] * v[0] + u[1] * v[1]) < 1e-6:          # picture fixes G3: a right angle gets its square mark
+            lu, lv = math.hypot(*u), math.hypot(*v)
+            q = 16
+            p1 = (x + u[0] / lu * q, y + u[1] / lu * q); p3 = (x + v[0] / lv * q, y + v[1] / lv * q)
+            p2 = (p1[0] + v[0] / lv * q, p1[1] + v[1] / lv * q)
+            b += (f'<polyline points="{p1[0]:.1f},{p1[1]:.1f} {p2[0]:.1f},{p2[1]:.1f} {p3[0]:.1f},{p3[1]:.1f}" fill="none" '
+                  f'stroke="{INK}" stroke-width="2.5"/>')
+        b += _lab(x + dx / d * 46, y + dy / d * 46, lab, fs, BLU)
     Wd = max(p[0] for p in P) + 30
     Hd = max(p[1] for p in P) + 30
     return svgw(Wd, Hd, b)

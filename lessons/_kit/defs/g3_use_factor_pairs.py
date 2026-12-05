@@ -336,3 +336,7 @@ set_support_tools(L, {
         ({"k": "equalgroups", "groups": 4, "each": 6, "total": 24}, {"k": "equalgroups", "groups": 4, "each": 6, "total": 24}),
     ],
 })
+
+# Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
+from defs._pic_size import enlarge as _enlarge  # noqa: E402
+_enlarge(L, [('youdo', 0)], 46, 150)

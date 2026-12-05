@@ -64,7 +64,7 @@ L = dict(
              work=fr("{B} children"), a="8"),
         dict(stars=1, prompt="How many children walk to school?", svg=bar_graph(["Walk", "Car", "Bus"], [15, 25, 10], 30, step=5, cw=90, gap=30, ylab="Children", fs=34),
              work=fr("{B} children"), a="15"),
-        dict(stars=1, prompt="What does 1 circle stand for? Circle.", svg=picgraph(["Red", "Blue"], [30, 20], key=10, what="car"),
+        dict(stars=1, prompt="Red has 30 cars. What does 1 circle stand for? Circle.", svg=picgraph(["Red", "Blue"], [30, 20], key=10, what="car").replace("= 10 cars</text>", "= ? cars</text>"),
              work=mc(["1 car", "5 cars", "10 cars"]), a="c) 10 cars"),
         dict(stars=2, prompt="How many books did Sara read?", svg=picgraph(["Sara", "Omar", "Huda"], [7, 4, 9], key=2, what="book", col="#c59be6"),
              work=fr("{B} books"), a="7"),

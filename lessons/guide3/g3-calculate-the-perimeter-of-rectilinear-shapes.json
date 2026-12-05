@@ -13,11 +13,14 @@
   {"n": 11, "say": "Opposite sides of a rectangle are the same.", "ask": "What is 27 × 2?", "look_for": {"right": "27; 27 × 2 = 54 cm", "mistake": "Writes 27: stops halfway around."}},
   {"n": 12, "say": "A garden is 9 m long and 6 m wide.", "ask": "How many sides does the garden have?", "look_for": {"right": "30 m", "mistake": "Writes 54: multiplies, which is area."}},
   {"n": 13, "say": "Read the sentence about perimeter.", "ask": "Are the squares inside perimeter or area?", "look_for": {"right": "False. Perimeter is the distance around.", "mistake": "Circles True: mixes up perimeter and area."}},
-  {"n": 14, "say": "Now do the problems on page 4.", "ask": "What is 6 + 4 + 6 + 4?", "look_for": {"right": "1: 20 cm · 2: 20 cm · 3: 40 cm · 4: 40 cm", "mistake": "Writes 5 for box 2: gives 1 side, not 4."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How many sides does the U shape have?", "look_for": {"right": "1: 20 cm · 2: 20 cm · 3: 40 cm · 4: 40 cm", "mistake": "Writes 29 for box 4: misses the sides inside the U."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 7 + 5 + 7 + 5?", "look_for": {"right": "1: 38 cm · 2: 24 cm", "mistake": "Writes 35 for box 2: multiplies, which is area."}},
-  {"n": 17, "say": "All 6 sides are labeled.", "ask": "What is 4 + 3 + 5 + 4 + 9 + 7?", "look_for": {"right": "32 cm", "mistake": "Misses a side and writes 28."}},
-  {"n": 18, "say": "Two sides are missing, so find them first.", "ask": "What is 10 − 4?", "look_for": {"right": "42 cm", "mistake": "Adds only the 4 labeled sides."}},
-  {"n": 19, "say": "A rug is 10 feet long and 4 feet wide.", "ask": "What is 10 + 4 + 10 + 4?", "look_for": {"right": "28 feet", "mistake": "Writes 40: multiplies, which is area."}},
-  {"n": 20, "say": "A sign has 8 equal sides of 4 inches.", "ask": "What is 8 × 4?", "look_for": {"right": "32 inches", "mistake": "Writes 12: adds 8 + 4."}}
+  {"n": 14, "say": "In this problem we find a rectangle's perimeter.", "ask": "What do you do first?", "look_for": {"right": "20 cm", "mistake": "Writes 10."}},
+  {"n": 15, "say": "In this problem all sides are equal.", "ask": "What do you do first?", "look_for": {"right": "20 cm", "mistake": "Writes 5."}},
+  {"n": 16, "say": "In this problem 1 side is missing.", "ask": "What do you do first?", "look_for": {"right": "40 cm (right side 3 cm)", "mistake": "37 (left out a side)."}},
+  {"n": 17, "say": "In this problem the shape has 8 sides.", "ask": "What do you do first?", "look_for": {"right": "40 cm (3 + 4 + 3 + 4 + 3 + 7 + 9 + 7)", "mistake": "Misses the inner sides (29)."}},
+  {"n": 18, "say": "Let's check your answers.", "ask": "How many sides does the U shape have?", "look_for": {"right": "1: 20 cm · 2: 20 cm · 3: 40 cm · 4: 40 cm", "mistake": "Writes 29 for box 4: misses the sides inside the U."}},
+  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is 7 + 5 + 7 + 5?", "look_for": {"right": "1: 38 cm · 2: 24 cm", "mistake": "Writes 35 for box 2: multiplies, which is area."}},
+  {"n": 20, "say": "All 6 sides are labeled.", "ask": "What is 4 + 3 + 5 + 4 + 9 + 7?", "look_for": {"right": "32 cm", "mistake": "Misses a side and writes 28."}},
+  {"n": 21, "say": "Two sides are missing, so find them first.", "ask": "What is 10 − 4?", "look_for": {"right": "42 cm", "mistake": "Adds only the 4 labeled sides."}},
+  {"n": 22, "say": "A rug is 10 feet long and 4 feet wide.", "ask": "What is 10 + 4 + 10 + 4?", "look_for": {"right": "28 feet", "mistake": "Writes 40: multiplies, which is area."}},
+  {"n": 23, "say": "A sign has 8 equal sides of 4 inches.", "ask": "What is 8 × 4?", "look_for": {"right": "32 inches", "mistake": "Writes 12: adds 8 + 4."}}
  ]}

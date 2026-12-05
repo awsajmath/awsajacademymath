@@ -11,8 +11,14 @@
   {"n": 9, "say": "Let's share 27 fish into 9 tanks.", "ask": "How many fish in each tank?", "look_for": {"right": "3", "mistake": "Writes 9: gives the number of tanks."}},
   {"n": 10, "say": "Let's write the fact family for the array.", "ask": "Which number goes first in a division fact?", "look_for": {"right": "27; 27; 9; 3", "mistake": "Writes 9 ÷ 27: starts division with the small number."}},
   {"n": 11, "say": "Check each fact before you circle.", "ask": "Is 9 × 4 = 35?", "look_for": {"right": "True; False (36)", "mistake": "Circles True for 9 × 4 = 35: takes 5 from 40, not 4."}},
-  {"n": 12, "say": "Now do the problems on page 4.", "ask": "How many groups of 9 make 90?", "look_for": {"right": "1: 18 · 2: 63 · 3: 10 · 4: 45 · 5: 9 · 6: c) 99 · 7: 36; 30", "mistake": "Writes 72 for box 5: subtracts 81 − 9 instead of dividing."}},
-  {"n": 13, "say": "Let's check your answers.", "ask": "How many pens does Sara have now?", "look_for": {"right": "1: 18 · 2: 63 · 3: 10 · 4: 45 · 5: 9 · 6: c) 99 · 7: 36; 30", "mistake": "Stops at 36 pens: forgets Sara gives 6 away."}},
-  {"n": 14, "say": "Do the exit ticket on your own.", "ask": "What is 8 × 10 − 8?", "look_for": {"right": "1: 72 · 2: 45; 45; 9; 5", "mistake": "Writes 17 for 8 × 9: adds 8 + 9."}},
-  {"n": 15, "say": "Max says 7 × 9 = 70 − 7.", "ask": "Is Max right?", "look_for": {"right": "True: 7 × 10 = 70, take 1 from each group of 10, 70 − 7 = 63.", "mistake": "Circles False: thinks you take away 1, so 70 − 1."}}
+  {"n": 12, "say": "In this problem we count 2 groups of 9.", "ask": "What is 2 × 9?", "look_for": {"right": "18", "mistake": "Writes 20."}},
+  {"n": 13, "say": "In this problem we find players in 7 teams.", "ask": "How many players are in 7 teams?", "look_for": {"right": "63", "mistake": "Writes 16 (7 + 9)."}},
+  {"n": 14, "say": "In this problem we divide by 9.", "ask": "What do you do first?", "look_for": {"right": "10", "mistake": "Writes 81 (90 − 9)."}},
+  {"n": 15, "say": "In this problem we find edges of prisms.", "ask": "How many edges do 5 prisms have?", "look_for": {"right": "45", "mistake": "Writes 14."}},
+  {"n": 16, "say": "In this problem we group into 9s.", "ask": "How many teams?", "look_for": {"right": "9", "mistake": "Writes 72."}},
+  {"n": 17, "say": "In this problem we choose the answer.", "ask": "Which is 11 × 9?", "look_for": {"right": "c) 99 (110 − 11)", "mistake": "Circles 20 (11 + 9)."}},
+  {"n": 18, "say": "In this problem we multiply, then subtract.", "ask": "How many pens does Sara have now?", "look_for": {"right": "36; 30", "mistake": "Stops at 36."}},
+  {"n": 19, "say": "Let's check your answers.", "ask": "How many pens does Sara have now?", "look_for": {"right": "1: 18 · 2: 63 · 3: 10 · 4: 45 · 5: 9 · 6: c) 99 · 7: 36; 30", "mistake": "Stops at 36 pens: forgets Sara gives 6 away."}},
+  {"n": 20, "say": "Do the exit ticket on your own.", "ask": "What is 8 × 10 − 8?", "look_for": {"right": "1: 72 · 2: 45; 45; 9; 5", "mistake": "Writes 17 for 8 × 9: adds 8 + 9."}},
+  {"n": 21, "say": "Max says 7 × 9 = 70 − 7.", "ask": "Is Max right?", "look_for": {"right": "True: 7 × 10 = 70, take 1 from each group of 10, 70 − 7 = 63.", "mistake": "Circles False: thinks you take away 1, so 70 − 1."}}
  ]}

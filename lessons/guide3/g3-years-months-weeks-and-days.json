@@ -13,10 +13,14 @@
   {"n": 11, "say": "Let's find each Friday in September.", "ask": "What is the third Friday?", "look_for": {"right": "September 19", "mistake": "Writes the third day, September 3."}},
   {"n": 12, "say": "Let's use the months list.", "ask": "How many days does June have?", "look_for": {"right": "May and July", "mistake": "Circles April or June: they have 30 days."}},
   {"n": 13, "say": "Amir goes to camp for 2 weeks and 3 days.", "ask": "How many days are in 2 weeks?", "look_for": {"right": "17 days (14 + 3)", "mistake": "Writes 5 days: adds 2 + 3."}},
-  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "What is 5 × 7?", "look_for": {"right": "1: 35 · 2: 31; 30 · 3: False, 4 weeks = 28 days · 4: 14, 28, 42 · 5: Yes, 2032 − 2020 = 12 and 12 ÷ 4 = 3", "mistake": "Says true for 3: thinks a month is 4 weeks."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "How many leap jumps from 2020 to 2032?", "look_for": {"right": "1: 35 · 2: 31; 30 · 3: False, 4 weeks = 28 days · 4: 14, 28, 42 · 5: Yes, 2032 − 2020 = 12 and 12 ÷ 4 = 3", "mistake": "Writes 31 days for June: does not check the list."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 6 × 7?", "look_for": {"right": "1: 42; 5 · 2: Yes, 2040 − 2016 = 24 and 24 ÷ 4 = 6", "mistake": "Writes 6 years for 60 months: divides by 10."}},
-  {"n": 17, "say": "Days to weeks: divide by 7.", "ask": "What is 56 ÷ 7?", "look_for": {"right": "8", "mistake": "Writes 49: subtracts 7."}},
-  {"n": 18, "say": "Change the weeks and years first.", "ask": "How many days are in 2 weeks?", "look_for": {"right": ">; <", "mistake": "Writes > for 20 months and 2 years: thinks 20 is more than 2."}},
-  {"n": 19, "say": "Tiny says 2 months is the same as 61 days.", "ask": "Which 2 months make 61 days?", "look_for": {"right": "b) sometimes true: March + April is 31 + 30 = 61", "mistake": "Picks a) always true: forgets months have different days."}}
+  {"n": 14, "say": "In this problem we change weeks to days.", "ask": "What do you do first?", "look_for": {"right": "35", "mistake": "Writes 12."}},
+  {"n": 15, "say": "In this problem we write the days in a month.", "ask": "What do you do first?", "look_for": {"right": "31; 30", "mistake": "Writes 30 for March."}},
+  {"n": 16, "say": "In this problem we check a statement.", "ask": "What do you do first?", "look_for": {"right": "False. 4 weeks = 28 days. Most months have 30 or 31 days.", "mistake": "Circles True."}},
+  {"n": 17, "say": "In this problem we complete a table.", "ask": "What do you do first?", "look_for": {"right": "14, 28, 42", "mistake": "Adds 7 each row instead of × 7."}},
+  {"n": 18, "say": "In this problem we check a leap year.", "ask": "Is 2032 a leap year?", "look_for": {"right": "Yes. 2032 − 2020 = 12. 12 ÷ 4 = 3, so it is 3 jumps of 4.", "mistake": "Counts on 1 year at a time."}},
+  {"n": 19, "say": "Let's check your answers.", "ask": "How many leap jumps from 2020 to 2032?", "look_for": {"right": "1: 35 · 2: 31; 30 · 3: False, 4 weeks = 28 days · 4: 14, 28, 42 · 5: Yes, 2032 − 2020 = 12 and 12 ÷ 4 = 3", "mistake": "Writes 31 days for June: does not check the list."}},
+  {"n": 20, "say": "Do the exit ticket on your own.", "ask": "What is 6 × 7?", "look_for": {"right": "1: 42; 5 · 2: Yes, 2040 − 2016 = 24 and 24 ÷ 4 = 6", "mistake": "Writes 6 years for 60 months: divides by 10."}},
+  {"n": 21, "say": "Days to weeks: divide by 7.", "ask": "What is 56 ÷ 7?", "look_for": {"right": "8", "mistake": "Writes 49: subtracts 7."}},
+  {"n": 22, "say": "Change the weeks and years first.", "ask": "How many days are in 2 weeks?", "look_for": {"right": ">; <", "mistake": "Writes > for 20 months and 2 years: thinks 20 is more than 2."}},
+  {"n": 23, "say": "Tiny says 2 months is the same as 61 days.", "ask": "Which 2 months make 61 days?", "look_for": {"right": "b) sometimes true: March + April is 31 + 30 = 61", "mistake": "Picks a) always true: forgets months have different days."}}
  ]}

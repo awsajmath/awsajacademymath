@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Correspondence problems",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Correspondence_problems-exit-1",
+   "n": 1,
+   "prompt": "A menu has 4 breads and 5 fillings. How many sandwiches?",
+   "kind": "text",
+   "answer_line": "___ × ___ = ___",
+   "read_aloud": "Say: \"A menu has 4 breads and 5 fillings. How many sandwiches?\"",
+   "ccss": "3.OA.A.3, 3.OA.D.8",
+   "source_lesson": {
+    "title": "Correspondence problems",
+    "url": "lessons/g3-correspondence-problems/",
+    "problem": "Exit 1"
+   },
+   "answer": "4 × 5 = 20",
+   "answer_full": "4 × 5 = 20",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem a menu has 4 breads and 5 fillings.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow a table."
+   }
+  },
+  {
+   "id": "G3_Correspondence_problems-exit-2",
+   "n": 2,
+   "prompt": "Aisha: 3 bands, 5 clips. Kim: 2 bands, 6 clips. Who has more combinations?",
+   "kind": "text",
+   "answer_line": "Aisha: 3 × 5 Kim: 2 × 6",
+   "read_aloud": "Say: \"Aisha: 3 bands, 5 clips. Kim: 2 bands, 6 clips. Who has more combinations?\"",
+   "ccss": "3.OA.A.3, 3.OA.D.8",
+   "source_lesson": {
+    "title": "Correspondence problems",
+    "url": "lessons/g3-correspondence-problems/",
+    "problem": "Exit 2"
+   },
+   "answer": "Aisha (3 × 5 = 15; 2 × 6 = 12)",
+   "answer_full": "Aisha (3 × 5 = 15; 2 × 6 = 12)",
+   "work": "<p class=\"choices\"><span class=\"ch\">Aisha: 3 × 5</span><span class=\"ch\">Kim: 2 × 6</span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare Aisha and Kim.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow the multiplication chart."
+   }
+  }
+ ]
+}
