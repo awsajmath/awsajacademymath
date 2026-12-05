@@ -327,3 +327,4 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - The independent station's FLOW is quite simple (Tim corrected: not the task itself): few steps, always in the same order, so students run it alone without an adult. The work can still be real practice.
 - The independent flow is three steps (Tim, 5 Dec): get your sheet, answer, check (with the answer card). Same three steps every day.
 - What students work on there can vary (Tim, 5 Dec): the lesson sheet, the warm-up, the homework, or IXL. The flow stays the same: get it, answer, check.
+- Default independent work (Tim, 5 Dec): the warm-up (students already know how to try it), then fluency practice on the back of the same paper. Sheet, homework or IXL stay as teacher options.
