@@ -378,6 +378,10 @@
       r = byLabel(nums(raw).map(String).concat((tn.match(/\b(zero|one|two|three|four|five|six|seven|eight|nine|ten)\b/g) || []))); if (r.length && r.length < all.length) return r;
       r = most(t); if (r.length) return r;
       r = byKind(t); if (r.length) return r;
+      // a set by its place: the top / bottom row, the left / right side
+      const cy = i => O[i].y + O[i].h / 2, cx = i => O[i].x + O[i].w / 2, my = (Math.min(...all.map(cy)) + Math.max(...all.map(cy))) / 2, mx = (Math.min(...all.map(cx)) + Math.max(...all.map(cx))) / 2;
+      const pl = /\b(top|bottom|left|right)\b(?:\s+(?:set|row|group|one|line|side))?/.exec(t);
+      if (pl) { r = all.filter(i => pl[1] === 'top' ? cy(i) < my : pl[1] === 'bottom' ? cy(i) > my : pl[1] === 'left' ? cx(i) < mx : cx(i) > mx); if (r.length && r.length < all.length) return r; }
       r = byShape(t); if (r.length && r.length < all.length) return r;
       if (/\b(both|them|it|that one|this one)\b/.test(t) && lastRing.length && !lastP) return lastRing;
       // "one has 3": the object with that many parts
