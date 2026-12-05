@@ -391,6 +391,7 @@ def year_plan(g, support):
                     if f.get('form', '').startswith('div') and s['p'].get('forms3'): fi[0] += 1
                     keys.add(f['key']); seen.add(f['key']); times[f['key']] = times.get(f['key'], 0) + 1
                     if not support and f.get('form') != 'count': f['pic'] = None
+                    if g == 'G5' and (f.get('pic') or ('',))[0] == 'frames2': f['pic'] = None   # Tim, 5 Dec: no double ten frames on G5 Support facts
                     f.update(stage=s['id'], stage_name=s['name'], src=s['src'], strand=st,
                              role='current step' if kind == 'cur' else 'spaced review')
                     facts.append(f)
