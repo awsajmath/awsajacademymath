@@ -321,3 +321,7 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Full-screen link (Tim, 5 Dec)
 - A small full-screen link, icon only, on every page and in the lesson player. It opens the exact current page in a new tab: same lesson, same slide or PDF page, same view (Slides/PDF, guide panel, tool). Done in the player; still to add on every other page.
+
+## Stations timing (Tim, 5 Dec)
+- The whole station rotation fits about 45 minutes (3 groups x 15 minutes, or 2 groups x about 22 minutes).
+- The independent station task is quite simple: one familiar task students can do alone (for example the warm-up card with its answer card, or one fluency minute), not a menu of several papers.
