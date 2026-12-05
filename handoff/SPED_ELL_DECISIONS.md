@@ -436,3 +436,6 @@ A fraction answer box is vertical: numerator box over a bar over denominator box
 
 ## Pen and Magic color (Tim, 5 Dec, night)
 Magic color colors any part of a picture, a number, a box (answer boxes included), or a whole word (touching a word highlights the whole word). It has a transparency slider. Its direction line reads "Tap part of a picture, a number, a box or a word to color it in", with the transparency slider under it. Pen colors include all the Magic color colors. In the pen bar, the text "Two fingers move the page · size: medium (Settings)" is replaced by two small sliders: size and transparency. The color boxes get smaller so the extra colors fit.
+
+## One corner button per problem (Tim, 5 Dec, night)
+Each problem (slides, sheets, papers, warm-ups, Checks, PDF view) has ONE small square button in its corner. Touching it opens a small row/grid of small square icon buttons: Steps, Easier, Regenerate (Same), Harder, Practice, Feedback (only the ones that problem has). Each is a small square icon with a short label or tooltip. Tapping outside closes it. Replaces the column of separate buttons beside the problem. Shared component used everywhere.
