@@ -450,6 +450,11 @@ def homework(slug, level, week=None):
     warm = warmup(slug, level, week)
     avoid = {c.get('bank') for c in warm['cards'] if c['part'] == 'before'} | {c.get('domain') for c in warm['cards'] if c.get('domain')}
     nb = n_before(g, sup)
+    # G1 and G2 (Tim, 5 Dec): when the lesson's question is a chart, 2 Before cards instead of 3 (one page)
+    # (a data lesson, bank stats: its chart, table or line plot; or the lesson's own card drawn as a chart)
+    own = [c for c in this_year if c.get('source_step') == slug]
+    if g in ('G1', 'G2') and (r.get('bank') == 'stats' or any(FIT.is_chart(c.get('picture') or '', c.get('prompt') or '') for c in own)):
+        nb = min(nb, 2)
     before = review_items(slug, g, level, nb, rng('before'), avoid=avoid)
     if len(before) < nb:
         before += review_items(slug, g, level, nb - len(before), rng('before2'), avoid={c.get('domain') for c in before})

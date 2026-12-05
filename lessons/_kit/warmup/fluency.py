@@ -169,7 +169,8 @@ def fact(stage, rng, support=False):
         return dict(expr=', '.join(map(str, seq)) + ',', answer=str(st + 3 * s), pic=None, form='seq')
     if k == 'make10':
         a = _pick(rng, 6 if support else 5, 9); b = _pick(rng, 11 - a, 9 if not support else min(9, 13 - a))
-        return dict(expr=f'{a} + {b}', answer=str(a + b), pic=('frames2', a, b) if support else None)
+        # G5 Support (Tim, 5 Dec): no double ten frame on the facts, so the homework fits one page; the facts stay
+        return dict(expr=f'{a} + {b}', answer=str(a + b), pic=('frames2', a, b) if support and g != 'G5' else None)
     if k == 'sub10':
         t = _pick(rng, 11, 14 if support else 18); a = _pick(rng, t - 9, 9)
         return dict(expr=f'{t} − {a}', answer=str(t - a), pic=None)

@@ -22,7 +22,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 15,
+   "slides": 14,
    "levels": {
     "core": "lessons/papers/g2-draw-bar-charts/homework-core.json",
     "support": "lessons/papers/g2-draw-bar-charts/homework-support.json"

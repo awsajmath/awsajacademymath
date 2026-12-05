@@ -298,6 +298,7 @@
      in Quick facts (mental): place value headings, the numbers in their columns, the answer row under a line */
   let curGrade = '';
   const COLUMN_GRADES = /^G[2-5]$/;
+  const COL_DW = { G2: 12 };   // G2 paper (Tim, 5 Dec): column digits 1.2 cm, so 2 column sums fit one page (warmup/fit.py COL_MM)
   const PVH = [['O', '#e04a3a'], ['T', '#f2b705'], ['H', '#3f9b3a'], ['Th', '#2f6fbd'], ['TTh', '#8e44ad'], ['HTh', '#d35400'], ['M', '#16a085']];
   function columnOf(o) {
     if (!COLUMN_GRADES.test(curGrade) || o.svg || o.image || o.choices.length || (o.work && o.work.trim()) || /fact/i.test(o.sec || '')) return null;
@@ -414,7 +415,7 @@
       const cell = (d, i) => `<i>${esc(d[d.length - n + i] || '')}</i>`;
       const row = (d, op) => `<div class="pp-crow"><b>${op || ''}</b>${[...Array(n).keys()].map(i => cell(d, i)).join('')}</div>`;
       const heads = [...Array(n).keys()].map(i => { const h = PVH[n - 1 - i] || ['', '#888']; return `<i style="--pv:${h[1]}">${h[0]}</i>`; }).join('');
-      ans = `<div class="pp-column"><div class="pp-crow pp-chead"><b></b>${heads}</div>${row(C.a)}${row(C.b, C.op)}<div class="pp-crule"></div>` +
+      ans = `<div class="pp-column"${COL_DW[curGrade] ? ` style="--dw:${COL_DW[curGrade]}mm"` : ''}><div class="pp-crow pp-chead"><b></b>${heads}</div>${row(C.a)}${row(C.b, C.op)}<div class="pp-crule"></div>` +
         `<div class="pp-crow pp-cans"><b></b>${digitBox(n, kdig || null, true)}</div></div>`;
       cls = ' pp-hascol';
     } else if (o.kind === 'circle') { ans = `<div class="pp-circle">${o.choices.map((c, j) => `<span${right(c, j)}>${chFace(c)}</span>`).join('')}</div>`; cls = ' pp-hascircle'; }
