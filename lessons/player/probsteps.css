@@ -125,10 +125,21 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-side .ps-scroll{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,clamp(240px,31%,560px));grid-template-rows:auto minmax(0,1fr);column-gap:1em;overflow:hidden}
 .ps-layer.ps-side .ps-q{grid-column:1 / -1;grid-row:1}
 .ps-layer.ps-side .ps-parts{grid-column:1;grid-row:2;min-height:0;overflow:hidden}
-.ps-layer.ps-side .ps-notes{grid-column:2;grid-row:2;min-height:0;overflow-y:auto;margin:0;align-self:stretch;scroll-behavior:smooth}
+.ps-layer.ps-side .ps-notes{grid-column:2;grid-row:2;min-height:0;overflow-y:auto;margin:0;align-self:stretch;scroll-behavior:auto}
 .ps-layer.ps-side .ps-part{flex:1 1 0;min-height:0;display:flex;flex-direction:column}
 .ps-layer.ps-side .ps-part.ps-was{flex:0 0 auto}
 .ps-layer.ps-side .ps-vis{flex:1;min-height:0;position:relative}
 .ps-layer.ps-side .ps-part.ps-cur .ps-vis>.ps-svg,.ps-layer.ps-side .ps-part:only-child .ps-vis>.ps-svg{position:absolute;inset:0;width:100%;height:100%;max-height:none}
 .ps-layer.ps-side .ps-part.ps-was .ps-svg{max-height:calc(var(--psf) * 3)}
 .ps-layer.ps-side .ps-note.ps-now{font-size:var(--psf)}
+/* the problem's own picture, when the steps draw another model of it: beside the steps, never a thumbnail (job 1c) */
+.ps-cardpic{display:flex;justify-content:center;margin:0 0 .3em}
+.ps-cardpic .ps-qpic{display:block;max-width:60%;max-height:calc(var(--psf) * 6);width:auto;height:auto;min-height:calc(var(--psf) * 3)}
+.ps-cardpic svg.ps-qpic{width:60%;height:auto}
+.ps-layer.ps-side .ps-scroll{grid-template-rows:auto auto minmax(0,1fr)}
+.ps-layer.ps-side .ps-parts{grid-row:2 / 4}
+.ps-layer.ps-side .ps-cardpic{grid-column:2;grid-row:2;margin:0 0 .4em;border:2px solid #E3E6EB;border-radius:.4em;padding:.3em;background:#fff}
+.ps-layer.ps-side .ps-cardpic .ps-qpic,.ps-layer.ps-side .ps-cardpic svg.ps-qpic{width:100%;max-width:100%;max-height:calc(var(--psf) * 7)}
+.ps-layer.ps-side .ps-notes{grid-row:3}
+.ps-layer.ps-side .ps-scroll:not(:has(.ps-cardpic)) .ps-notes{grid-row:2 / 4}
+.ps-head .ps-ctl{flex:0 1 auto;min-width:0;flex-wrap:wrap;justify-content:flex-end}
