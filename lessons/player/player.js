@@ -2440,4 +2440,7 @@
   // the teacher screen, layout A "Coach panel" (coach.js, Tim 4 Dec): A+ with the simple toolbar, part bar row, pacing timer
   if (PLAYER_DIR && APLUS && !window.AwsajCoach) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'coach.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'coach.js'; document.body.appendChild(sc); }
+  // the lesson sequence timeline under the tool bar (seqbar.js, Tim 5 Dec): units, lessons and assessments of the pathway
+  if (PLAYER_DIR && APLUS && !window.AwsajSeq) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'seqbar.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'seqbar.js'; document.body.appendChild(sc); }
 })();

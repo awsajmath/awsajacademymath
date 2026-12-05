@@ -1,0 +1,305 @@
+/* The lesson sequence timeline (Tim, 5 Dec, night: handoff/SPED_ELL_DECISIONS.md "Lesson sequence timeline", mockup B,
+   centred). A thin row at the very bottom of the lesson screen, under the tool bar, so a teacher always sees where this
+   lesson is in the sequence: the units side by side in pills ("Unit: Shape"), the lessons as dots (filled = done, the
+   ring = this lesson, kept at the centre), the assessments as diamonds (purple: strand assessment; green: pre-assessment;
+   red: post-assessment, STOP; red outline: the CCSS assessment at the end of a domain); the units after this one in blue,
+   the next grade in amber. ‹ and › beside the strip go to the previous or next lesson or assessment.
+   Hover, focus or a long press on a mark: its name, "Lesson n of N", unit and standard (an assessment: what and when to
+   give it). A click goes there: the lesson page, or the assessment in the paper player (its PDF when it has no items).
+   The pathway is the one the teacher came from: ?pw=grade or ?pw=<strand> on the address (the intervention ladder adds
+   it), else the home page's choice (localStorage awsaj_pathway), grade level by default. Grade level: every grade, in the
+   class's pacing (awsajAssess:pace). Intervention: the strand's rungs grade to grade, the strand assessment first, in the
+   ladder's view (critical steps, or the full chain: awsajPathway:view).
+   Data: home/sequence.json and home/sequence-intervention.json (built by home/build_sequence.js), one file per pathway.
+   On the A+ layout (slides, Sheet view and the paper player): the slide area and the tool bar move up by the row's height
+   (A+ frame). Settings has "Lesson sequence timeline" (on by default; localStorage awsajPlayer:seqbar). */
+(function () {
+  'use strict';
+  if (window.AwsajSeq) return;
+  const S = window.AwsajSeq = { ready: false };
+  const root = document.documentElement;
+  const HERE = (document.currentScript && document.currentScript.src) || '';
+  const DIR = HERE ? HERE.slice(0, HERE.lastIndexOf('/') + 1) : '';
+  const SITE = DIR ? new URL('../../', DIR) : new URL('../../', location.href);
+  const ROW = 44;
+  const Q = new URLSearchParams(location.search);
+  const L = window.LESSON || {};
+  const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } }, set(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { } } };
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const GN = { PK: 'PK4', K: 'Kindergarten' };
+  const gname = g => GN[g] || (/^G\d$/.test(g || '') ? 'Grade ' + g.slice(1) : g || '');
+  const gshort = g => g === 'PK' ? 'PK4' : g === 'K' ? 'K' : gname(g);
+  const wkName = w => (w ? 'Week ' + parseInt(String(w).slice(1), 10) : '');
+  const isOn = () => LS.get('awsajPlayer:seqbar', 'on') !== 'off';
+
+  /* ---------------------------------------------------------------- where this page is */
+  const sitePath = u => { try { const x = new URL(u, location.href); return x.pathname.startsWith(SITE.pathname) ? decodeURIComponent(x.pathname.slice(SITE.pathname.length)) : ''; } catch (e) { return ''; } };
+  // a lesson: lessons/<slug>/; a paper of a lesson (homework, warm-up): its lesson; an assessment: its file
+  function here() {
+    const p = sitePath(location.href).replace(/(index|group)\.html$/, '');
+    if (/^lessons\/paper\/?$/.test(p)) {
+      const pdf = Q.get('pdf'), src = Q.get('src') || '', back = Q.get('back') || '';
+      if (pdf) return { h: String(pdf).replace(/^\/+/, '').replace(/-key\.pdf$/i, '.pdf') };
+      const m = /^\/?lessons\/papers\/([^/]+)\//.exec(src) || /^\/?lessons\/([^/]+)\/?$/.exec(back);
+      return m && !/^(fluency|tests)$/.test(m[1]) ? { path: 'lessons/' + m[1] + '/' } : null;
+    }
+    return /^lessons\/[^/]+\/$/.test(p) ? { path: p } : null;
+  }
+
+  /* ---------------------------------------------------------------- the sequence for this page */
+  const getJson = u => fetch(new URL(u, SITE).href).then(r => (r.ok ? r.json() : null)).catch(() => null);
+  let SEQ = null;       // { kind, items:[{it, i}], pills, L, cur, label, q }
+  function pick(list, me, sq) {
+    const ok = x => (me.h ? x.it.h === me.h : x.it.k === 'l' && S._L[x.it.l][0] === me.path);
+    if (sq != null) { const j = list.findIndex(x => x.i === sq); if (j >= 0 && ok(list[j])) return j; }
+    const all = list.map((x, j) => (ok(x) ? j : -1)).filter(j => j >= 0);
+    if (!all.length) return -1;
+    const g = String(L.grade || '').toUpperCase();
+    return all.find(j => !list[j].it.o && list[j].it.g === g) ?? all.find(j => list[j].it.g === g) ?? all.find(j => !list[j].it.o) ?? all[0];
+  }
+  async function load() {
+    const me = here(); if (!me) return null;
+    const qpw = Q.get('pw'), sq = Q.get('sq') != null ? parseInt(Q.get('sq'), 10) : null;
+    const wantI = qpw ? qpw !== 'grade' : LS.get('awsaj_pathway', 'grade') === 'intervention';
+    if (wantI) {
+      const d = await getJson('home/sequence-intervention.json');
+      if (d && d.strands) {
+        S._L = d.L;
+        const full = LS.get('awsajPathway:view', 'crit') === 'full';
+        const tryS = id => { const s = d.strands[id]; if (!s) return null;
+          let list = s.items.map((it, i) => ({ it, i })).filter(x => full || x.it.k !== 'l' || x.it.c);
+          let cur = pick(list, me, id === qpw ? sq : null);
+          if (cur < 0 && !full) { list = s.items.map((it, i) => ({ it, i })); cur = pick(list, me, id === qpw ? sq : null); }
+          return cur >= 0 ? { kind: 'intervention', strand: id, name: s.name, items: list, pills: s.pills, cur, q: 'pw=' + encodeURIComponent(id) } : null; };
+        const order = [qpw && qpw !== 'grade' ? qpw : null, LS.get('awsajSeq:strand', null)].filter(Boolean).concat(Object.keys(d.strands));
+        for (const id of order) { const r = tryS(id); if (r) { LS.set('awsajSeq:strand', id); return r; } }
+      }
+    }
+    const d = await getJson('home/sequence.json');
+    if (!d || !d.paces) return null;
+    S._L = d.L;
+    const pace = ['Standard', 'Priority', 'Essential'].find(p => p === LS.get('awsajAssess:pace', 'Standard')) || 'Standard';
+    const P = d.paces[pace] || d.paces.Standard, list = P.items.map((it, i) => ({ it, i }));
+    const cur = pick(list, me, qpw === 'grade' ? sq : null);
+    return cur >= 0 ? { kind: 'grade', pace, items: list, pills: P.pills, units: d.units || {}, cur, q: 'pw=grade' } : null;
+  }
+
+  /* ---------------------------------------------------------------- words */
+  const lessonOf = it => S._L[it.l] || ['', '', ''];
+  function unitName(it) { return SEQ.kind === 'grade' ? (SEQ.units[it.u] || it.u || '') : (it.un || ''); }
+  function rungName(p) { const P = SEQ.pills[p]; return P && P.g ? gname(P.g) + ' rung' + (P.t ? ' (' + P.t + ')' : '') : ''; }
+  function nOfN(j) {
+    const x = SEQ.items[j].it, same = SEQ.kind === 'grade' ? (y => y.k === 'l' && !y.o && y.g === x.g && y.u === x.u) : (y => y.k === 'l' && y.p === x.p);
+    if (SEQ.kind === 'grade' && (x.o || !x.u)) return null;
+    const ls = SEQ.items.filter(y => same(y.it)); const n = ls.findIndex(y => y.it === x);
+    return n >= 0 ? { n: n + 1, N: ls.length } : null;
+  }
+  const state = j => (j < SEQ.cur ? 'done' : j === SEQ.cur ? 'today' : j === SEQ.cur + 1 ? 'next' : '');
+  function tipHtml(j) {
+    const x = SEQ.items[j].it, st = state(j), stw = st === 'today' ? ' · this lesson' : st === 'next' ? ' · next' : st === 'done' ? ' · done' : '';
+    const gr = x.g ? gname(x.g) : '';
+    if (x.k === 'l') {
+      const l = lessonOf(x), nn = nOfN(j), un = unitName(x);
+      const head = nn ? 'Lesson ' + nn.n + ' of ' + nn.N : SEQ.kind === 'grade' && x.y ? x.y + ' lesson' : 'Lesson';
+      const where = SEQ.kind === 'grade' ? [un && !x.o ? 'Unit: ' + un : (x.y && un ? x.y + ' of Unit: ' + un : ''), l[2]] : [rungName(x.p), un ? 'Unit: ' + un : '', l[2]];
+      return `<b>${esc(head + (st === 'today' ? ' · this lesson' : stw))}</b><span class="t">${esc(l[1])}</span><small>${esc(where.filter(Boolean).join(' · '))}</small>` +
+        `<small>${esc([x.og ? gname(x.og) + ' lesson' : '', SEQ.kind === 'grade' ? [gr, wkName(x.w)].filter(Boolean).join(', ') : ''].filter(Boolean).join(' · '))}${l[0] ? '' : ' Not built yet.'}</small>`;
+    }
+    const un = unitName(x), when = SEQ.kind === 'grade' ? [gr, wkName(x.w)].filter(Boolean).join(', ') : '';
+    const nb = x.h ? '' : '<small>Coming: not on the site yet.</small>';
+    if (x.k === 's') return SEQ.kind === 'grade'
+      ? `<b>Strand assessment Form ${esc(x.f || 'A')}${esc(stw)}</b><span class="t">${esc(x.sn || '')}</span><small>Give it before Unit: ${esc(un)} starts (${esc(when)}). Form A before one unit, Form B before the next.</small>${nb}`
+      : `<b>Strand assessment${esc(stw)}</b><span class="t">${esc(x.sn || SEQ.name)}</span><small>Give it before the unit, Form A or Form B (alternate from unit to unit). The result tells you which grade rung each student starts at.</small>${nb}`;
+    if (x.k === 'pre') return SEQ.kind === 'grade'
+      ? `<b>Unit pre-assessment${esc(stw)}</b><span class="t">Unit: ${esc(un)} (${esc(SEQ.pace)})</span><small>First day of the unit, before its first lesson (${esc(when)}).</small>${nb}`
+      : `<b>Rung pre-assessment${esc(stw)}</b><span class="t">${esc(rungName(x.p))}</span><small>First day of the rung, at the grade where the strand assessment places the student.</small>${nb}`;
+    if (x.k === 'post') return SEQ.kind === 'grade'
+      ? `<b>Unit post-assessment · STOP${esc(stw)}</b><span class="t">End of Unit: ${esc(un)} (${esc(SEQ.pace)})</span><small>Last day of the unit (${esc(when)}). Give it before the next unit.</small>${nb}`
+      : `<b>Rung post-assessment · STOP${esc(stw)}</b><span class="t">End of the ${esc(rungName(x.p))}</span><small>Last day of the rung. Give it before the next rung.</small>${nb}`;
+    if (x.k === 'x') return `<b>CCSS assessment (domain exam)${esc(stw)}</b><span class="t">${esc(x.dn || '')}</span><small>At the end of the domain (${esc(when)}), after the unit post-assessment.</small>${nb}`;
+    return '';
+  }
+  function label(j) { const x = SEQ.items[j].it; if (x.k === 'l') return lessonOf(x)[1];
+    const m = /<b>([^<]*)<\/b><span class="t">([^<]*)</.exec(tipHtml(j)); return m ? (m[1] + ': ' + m[2]).replace(/&amp;/g, '&') : ''; }
+
+  /* ---------------------------------------------------------------- where a mark goes */
+  function href(j) {
+    const x = SEQ.items[j].it, i = SEQ.items[j].i, q = SEQ.q + '&sq=' + i;
+    if (x.k === 'l') { const p = lessonOf(x)[0]; return p ? new URL(p + '?' + q, SITE).href : ''; }
+    if (!x.h) return '';
+    if (/^https?:/.test(x.h)) return x.h;
+    if (x.pp) return new URL('lessons/paper/?pdf=' + encodeURIComponent(x.h).replace(/%2F/g, '/') + '&' + q, SITE).href;
+    return new URL(x.h, SITE).href;
+  }
+  const outside = u => !u.startsWith(SITE.href) || /\.pdf($|\?)/i.test(u);
+  function go(j) {
+    const u = href(j); if (!u) return;
+    if (outside(u)) { window.open(u, '_blank', 'noopener'); return; }
+    location.href = u;
+  }
+  const step = d => { for (let j = SEQ.cur + d; j >= 0 && j < SEQ.items.length; j += d) if (href(j)) return j; return -1; };
+
+  /* ---------------------------------------------------------------- the row */
+  let row, vp, tr, prevB, nextB, tip, marks = [];
+  const W = 150;        // marks drawn either side of this one (the rest is far off screen)
+  function pillClass(p, g) {
+    const P = SEQ.pills[p] || {}, cp = SEQ.items[SEQ.cur].it.p, cg = SEQ.items[SEQ.cur].it.g;
+    if (P.k === 'start') return 'start';
+    if (p === cp) return 'now';
+    if (P.k === 'other' || P.k === 'enrich') return 'other' + (p < cp ? ' past' : '');
+    if (p === cp) return 'now';
+    if (p < cp) return 'past';
+    return SEQ.kind === 'grade' && g !== cg ? 'ng' : 'next';
+  }
+  function pillLabel(p) {
+    const P = SEQ.pills[p] || {};
+    if (SEQ.kind === 'grade') return P.t || '';
+    if (P.k === 'start') return 'Start';
+    return 'Rung: ' + gshort(P.g);
+  }
+  function draw() {
+    const a = Math.max(0, SEQ.cur - W), b = Math.min(SEQ.items.length, SEQ.cur + W + 1);
+    let h = '', open = null, lastG = null; marks = [];
+    const cg = SEQ.items[SEQ.cur].it.g;
+    for (let j = a; j < b; j++) {
+      const x = SEQ.items[j].it;
+      if (x.p !== open) {
+        if (open !== null) h += '</span>';
+        const g = x.g || (SEQ.pills[x.p] || {}).g;
+        if (SEQ.kind === 'grade' && g !== lastG && lastG !== null) h += `<span class="sq-gr ${g === cg ? 'now' : j < SEQ.cur ? 'past' : ''}">${esc(gname(g))}</span>`;
+        lastG = g; open = x.p;
+        h += `<span class="sq-u ${pillClass(x.p, g)}" data-pill="${x.p}"><span class="sq-ul">${esc(pillLabel(x.p))}</span>`;
+      }
+      const u = href(j), cls = j < SEQ.cur ? ' f' : j === SEQ.cur ? ' c' : '';
+      const mk = x.k === 'l' ? 'sq-d' + (u ? cls : ' nb' + (j === SEQ.cur ? ' c' : '')) : 'sq-a ' + x.k + (u ? cls : ' nb' + (j === SEQ.cur ? ' c' : ''));
+      h += `<a class="sq-i ${mk}" data-j="${j}" data-k="${x.k}"${u ? ` href="${esc(u)}"` : ''} tabindex="${j === SEQ.cur ? 0 : -1}" aria-label="${esc(label(j))}"${j === SEQ.cur ? ' aria-current="step"' : ''}></a>`;
+    }
+    if (open !== null) h += '</span>';
+    tr.innerHTML = h;
+    marks = [...tr.querySelectorAll('.sq-i')];
+    const pj = step(-1), nj = step(1);
+    prevB.disabled = pj < 0; nextB.disabled = nj < 0;
+    prevB.title = pj < 0 ? 'The start of the pathway' : 'Previous: ' + label(pj); nextB.title = nj < 0 ? 'The end of the pathway' : 'Next: ' + label(nj);
+    prevB.setAttribute('aria-label', prevB.title); nextB.setAttribute('aria-label', nextB.title);
+    prevB.dataset.j = pj; nextB.dataset.j = nj;
+    layout(false);
+  }
+  // the viewport fills the row between ‹ and ›; the track moves so this lesson sits at its centre
+  function layout(anim) {
+    if (!row || !SEQ || !row.offsetWidth) return;
+    const room = row.clientWidth - 16 - 2 * 40 - 2 * 8;
+    vp.style.width = Math.max(120, room) + 'px';
+    const c = tr.querySelector('.sq-i[aria-current]'); if (!c || !c.offsetParent) return;
+    tr.classList.toggle('anim', !!anim);
+    tr.style.transform = 'none';
+    const x = c.offsetLeft + c.offsetWidth / 2 + (c.offsetParent === tr ? 0 : c.offsetParent.offsetLeft);
+    tr.style.transform = `translateX(${Math.round(vp.clientWidth / 2 - x)}px)`;
+  }
+  function showTip(el) {
+    const j = +el.dataset.j; if (!tip) { tip = document.createElement('div'); tip.id = 'sqTip'; tip.setAttribute('role', 'tooltip'); tip.hidden = true; document.body.appendChild(tip); }
+    tip.innerHTML = tipHtml(j); tip.hidden = false; tip.dataset.j = j;
+    const r = el.getBoundingClientRect(), w = tip.offsetWidth, cx = r.left + r.width / 2;
+    const left = Math.max(6, Math.min(innerWidth - w - 6, cx - 24));
+    tip.style.left = left + 'px'; tip.style.top = (row.getBoundingClientRect().top - 10 - tip.offsetHeight) + 'px';
+    tip.style.setProperty('--ax', Math.round(cx - left) + 'px');
+  }
+  const hideTip = () => { if (tip) tip.hidden = true; };
+
+  function build() {
+    if (!document.querySelector('link[href*="seqbar.css"]') && DIR) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = DIR + 'seqbar.css'; document.head.appendChild(l); }
+    row = document.createElement('nav'); row.id = 'seqbar';
+    row.setAttribute('aria-label', SEQ.kind === 'grade' ? 'Lesson sequence: grade level pathway (' + SEQ.pace + ')' : 'Lesson sequence: intervention pathway, ' + SEQ.name);
+    row.innerHTML = '<button type="button" class="sq-nav pv" data-sq="prev">‹</button><div class="sq-vp"><div class="sq-tr" role="list"></div></div><button type="button" class="sq-nav nx" data-sq="next">›</button>';
+    document.body.appendChild(row);
+    vp = row.querySelector('.sq-vp'); tr = row.querySelector('.sq-tr'); prevB = row.querySelector('.pv'); nextB = row.querySelector('.nx');
+    [prevB, nextB].forEach(b => b.addEventListener('click', () => { const j = +b.dataset.j; if (j >= 0) go(j); }));
+    // hover and focus: the tooltip; a long press on touch: the tooltip (and no click)
+    tr.addEventListener('pointerover', e => { const m = e.target.closest('.sq-i'); if (m && e.pointerType !== 'touch') showTip(m); });
+    tr.addEventListener('pointerout', e => { const m = e.target.closest('.sq-i'); if (m && !m.contains(e.relatedTarget)) hideTip(); });
+    tr.addEventListener('focusin', e => { const m = e.target.closest('.sq-i'); if (m) showTip(m); });
+    tr.addEventListener('focusout', hideTip);
+    let lp = 0, lpDone = false;
+    tr.addEventListener('pointerdown', e => { const m = e.target.closest('.sq-i'); lpDone = false; if (!m || e.pointerType === 'mouse') return; clearTimeout(lp); lp = setTimeout(() => { lpDone = true; showTip(m); }, 450); });
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach(t => tr.addEventListener(t, () => clearTimeout(lp)));
+    tr.addEventListener('contextmenu', e => { if (e.target.closest('.sq-i')) e.preventDefault(); });
+    tr.addEventListener('click', e => {
+      const m = e.target.closest('.sq-i'); if (!m) return; e.preventDefault();
+      if (lpDone) { lpDone = false; setTimeout(hideTip, 1800); return; }
+      go(+m.dataset.j);
+    });
+    // the keys: ← → move along the marks, Home this lesson, Enter goes; the slide keys do not see them
+    tr.addEventListener('keydown', e => {
+      const m = e.target.closest('.sq-i'); if (!m) return;
+      const i = marks.indexOf(m); let k = -1;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') k = Math.min(marks.length - 1, i + 1);
+      else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') k = Math.max(0, i - 1);
+      else if (e.key === 'Home') k = marks.findIndex(x => x.hasAttribute('aria-current'));
+      else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); go(+m.dataset.j); return; }
+      else if (e.key === 'Escape') { hideTip(); m.blur(); }
+      e.stopPropagation();
+      if (k >= 0) { e.preventDefault(); m.tabIndex = -1; marks[k].tabIndex = 0; marks[k].focus({ preventScroll: true }); keep(marks[k]); }
+    });
+    addEventListener('resize', () => { layout(false); hideTip(); });
+    draw();
+    requestAnimationFrame(() => layout(true));
+  }
+  // a mark moved to with the keys stays in view
+  function keep(m) {
+    const v = vp.getBoundingClientRect(), r = m.getBoundingClientRect();
+    if (r.left > v.left + 40 && r.right < v.right - 40) return;
+    const t = new DOMMatrix(getComputedStyle(tr).transform).m41;
+    tr.classList.add('anim'); tr.style.transform = `translateX(${Math.round(t + (v.left + v.width / 2) - (r.left + r.width / 2))}px)`;
+  }
+
+  /* ---------------------------------------------------------------- the frame: room for the row under the tool bar */
+  let AP = null, base = null, origFrame = null;
+  function frame() {
+    if (!AP || !origFrame) return;
+    const on = isOn() && !!SEQ;
+    root.classList.toggle('sq-on', on);
+    origFrame(base.h, base.b + (on ? ROW : 0));
+    if (on) requestAnimationFrame(() => layout(false));
+    try { window.AwsajBar && window.AwsajBar.sync(); } catch (e) { }
+  }
+  function hook() {
+    AP = window.AwsajAplus;
+    if (!AP || typeof AP.frame !== 'function' || AP.frame._sq) return;
+    const cs = getComputedStyle(root);
+    base = { h: parseFloat(cs.getPropertyValue('--ap-hdr')) || 64, b: parseFloat(cs.getPropertyValue('--ap-bar')) || 92 };
+    origFrame = AP.frame;
+    AP.frame = (h, b) => { base = { h, b }; frame(); };
+    AP.frame._sq = 1;
+  }
+  function setOn(on) { LS.set('awsajPlayer:seqbar', on ? null : 'off'); frame(); syncSettings(); }
+
+  /* ---------------------------------------------------------------- Settings: on or off (on by default) */
+  function syncSettings() { document.querySelectorAll('[data-sqset]').forEach(b => { const on = isOn(); b.setAttribute('aria-checked', String(on)); b.classList.toggle('on', on); }); }
+  function injectSettings() {
+    const ap = document.querySelector('#apSet .cols > div');
+    if (!ap || document.querySelector('#apSet [data-sqset]')) return;
+    const sec = document.createElement('div'); sec.className = 'sec sqset';
+    sec.innerHTML = '<h4>Lesson sequence</h4><div class="ap-sw-row"><span><b>Lesson sequence timeline</b><small>The thin row at the very bottom: the units, lessons and assessments, this lesson at the centre. Off: hidden.</small></span>' +
+      '<button type="button" class="ap-tg" role="switch" data-sqset aria-checked="false" aria-label="Lesson sequence timeline"></button></div>';
+    sec.querySelector('[data-sqset]').onclick = e => { e.stopPropagation(); setOn(!isOn()); };
+    ap.appendChild(sec); syncSettings();
+  }
+
+  /* ---------------------------------------------------------------- start once A+ is ready */
+  let tries = 0;
+  (async function wait() {
+    if (!root.classList.contains('aplus')) { if (tries++ < 100) return setTimeout(wait, 100); return; }   // the classic player: no row
+    const A = window.AwsajAplus;
+    if (!(A && A.ready && typeof A.frame === 'function') && tries++ < 200) return setTimeout(wait, 60);
+    if (!(A && typeof A.frame === 'function')) return;
+    SEQ = await load();
+    hook();
+    new MutationObserver(() => { if (document.querySelector('#apSet .cols') && !document.querySelector('#apSet [data-sqset]')) injectSettings(); }).observe(document.body, { childList: true, subtree: true });
+    if (!SEQ) { S.ready = true; S.none = true; return; }
+    build(); frame();
+    S.ready = true;
+  })();
+  Object.assign(S, {
+    seq: () => SEQ, on: isOn, set: setOn, go, href, tip: j => tipHtml(j),
+    prev: () => (SEQ ? step(-1) : -1), next: () => (SEQ ? step(1) : -1), relayout: () => layout(false)
+  });
+})();

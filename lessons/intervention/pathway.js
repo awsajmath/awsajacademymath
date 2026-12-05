@@ -107,8 +107,9 @@
       const t = `<div class="t"><b>${esc(many && l ? US(l.title) : st.title)}</b><small>${meta}</small>${links('Builds on:', st.builds_on)}${links('Needed for:', st.needed_for)}</div>`;
       if (!l) return `<div class="ll-ls" data-lesson-row="${esc(id)}">${t}<span class="ll-none">${esc(US(id.replace(/_/g, ' ')))}: not built yet</span></div>`;
       const p = root + l.path, k = slugOf(l.path), c = ctx.clips[k], n = clipCount(c), hw = ctx.hw[k];
-      const b = (l.sheet ? lb(p + '#sheet', 'sheet', 'Sheet', 'The student sheet, in the lesson (Sheet view)', '', ` data-sheet-lesson="${esc(l.path)}"`) : '') +
-        lb(p + '#slides', 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', ` data-lesson="${esc(id)}" data-open-lesson="${esc(l.path)}"`) +
+      const pw = p + '?pw=' + encodeURIComponent(s.id);     // the lesson's sequence timeline follows this strand (lessons/player/seqbar.js)
+      const b = (l.sheet ? lb(pw + '#sheet', 'sheet', 'Sheet', 'The student sheet, in the lesson (Sheet view)', '', ` data-sheet-lesson="${esc(l.path)}"`) : '') +
+        lb(pw + '#slides', 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', ` data-lesson="${esc(id)}" data-open-lesson="${esc(l.path)}"`) +
         lb(p + '#print', 'print', 'Print', 'Print: tick the parts you want, then print or save as PDF', '', ` data-print-lesson="${esc(l.path)}"`) +
         lb(p + 'group.html', 'group', 'Group', 'Group view: one page for the adult leading one group', '', ` data-group-view="${esc(l.path)}"`) +
         (hw ? lb(root + 'lessons/paper/?src=' + encodeURIComponent(hw), 'sheet', 'HW', "Homework: this lesson's homework paper, in the player", '', ` data-hw-lesson="${esc(l.path)}"`)
