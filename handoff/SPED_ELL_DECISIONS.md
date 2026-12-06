@@ -504,3 +504,18 @@ The strategy audit checks both the Steps wording and the Steps demonstrations ag
 ## Assessment pages: centre the problem when there is room (Tim, 6 Dec)
 
 The standard chip stays on the prompt line. The picture stays full size and is centred in the space under the prompt, with the spare space split evenly above and below. Only when there is not enough room does the picture pack tight under the prompt. The "Grade · standard · Awsaj Academy" line must not run through the score bar.
+
+## Teaching audit answers (Tim, 6 Dec)
+
+Source: handoff/sped-strategy/AUDIT.md on branch sped-strategy-audit.
+- **Addition:** count on from the LARGER number (7 + 9: start at 9, jump +7). Make-10 bridges from the larger number.
+- **"Choose a method" lessons:** keep them for everyone.
+- **Written subtraction:** follow each lesson; there is no single site-wide method.
+- **Word problems:** use Read, Circle, Draw, Write, Solve site-wide, K to G5, with plain schema names (Put together, Take away, Compare, Equal groups, Times as many). Remove the key-word tricks.
+- **House words:** "jump" on number lines everywhere; "groups of" replaces "lots of".
+- **Long division:** keep the DMSB letters, with the full word and an icon under each letter. The family mnemonic "Daddy, Mother, Sister, Brother" may also be used.
+- **Steps:** end with one Why prompt the student can answer by pointing. The "Not this" common mistake stays in the teacher's Guide card only.
+- **8-word limit:** an equation counts as one word.
+- **Multiplication and division facts 0-12:** skip counting, in general.
+- **Daily fact routine:** Tim wants 2-3 mockups first.
+- **Rewrite of the 383 flagged lessons:** Tim wants several before/after examples before we start.
