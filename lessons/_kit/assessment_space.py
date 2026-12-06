@@ -43,7 +43,11 @@ CSS = (f'<style>{MARK} .qh > .ccss.qc {{ float: right; display: inline-block; fo
        ' .qh { display: flex; align-items: flex-start; } .qh > .ccss.qc { float: none; order: 3; flex: none; } .qh > .prompt { flex: 1 1 auto; min-width: 0; }'
        ' .row > .cell:not(:only-child) > .qh { display: block; } .row > .cell:not(:only-child) > .qh > .ccss.qc { display: table; float: none; margin: 0 0 0.6mm auto; }'
        ' .cell > .vis, .cell > .pw > .vis { align-items: center; } .cell > .vis { margin-top: 0; } .cell > .gapb { flex: 0 1 auto; min-height: 0; }'
-       ' .ccssl.kline { justify-content: flex-start; } .title small .frm { margin: 0 2mm 0 0; vertical-align: 0.1em; }</style>')
+       ' .ccssl.kline { justify-content: flex-start; } .title small .frm { margin: 0 2mm 0 0; vertical-align: 0.1em; }'
+       # a key's answer note keeps a line of its own, which its student page does not have: under it, the picture's box
+       # may shrink to the picture itself (not to the fixed minimum height --pic), so the key fits its student page's
+       # plan (g4-fractions-a priority and standard pre keys, page 2: the choices ran 11 px past the page body)
+       ' .ccssl.kline ~ .vis { min-height: auto !important; }</style>')
 CSS_AT = re.compile(r'<style>' + re.escape(MARK) + r'.*?</style>', re.S)
 SIZE = re.compile(r'max-height:none !important;max-width:none !important;width:[0-9.]+px;height:[0-9.]+px;?'
                   r'(?:min-height:0 !important;)?(?:margin-left:auto !important;margin-right:auto !important;?)?')
