@@ -117,7 +117,11 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     const r0 = await rectOf(p, '.ps-layer'), g0 = await rectOf(p, '#stage');
     await p.click('#sbar [data-sb=pen]'); await wait(700);
     const r1 = await rectOf(p, '.ps-layer'), g1 = await rectOf(p, '#stage');
-    ok(r0 === r1 && g0 === g1, `${tag}: the pen menu moves neither the steps view nor the stage (${r0} -> ${r1}; ${g0} -> ${g1})`);
+    // (draw-tools, Tim 5 Dec night: the menu never covers the step, so the pop-up's bottom may rise above it; its top,
+    // left and width stay, and it ends above the menu)
+    const same3 = (a, b) => { const x = a.split(','), y = b.split(','); return x[0] === y[0] && x[1] === y[1] && x[2] === y[2]; };
+    const clearOfMenu = await p.evaluate(() => { const e = document.getElementById('apPen'), l = document.querySelector('.ps-layer'); return !e || !e.classList.contains('on') || l.getBoundingClientRect().bottom <= e.getBoundingClientRect().top + 8; });
+    ok(same3(r0, r1) && g0 === g1 && clearOfMenu, `${tag}: the pen menu moves neither the steps view nor the stage, and does not cover the step (${r0} -> ${r1}; ${g0} -> ${g1})`);
     if (lay === 'aplus') ok(await p.evaluate(() => { const e = document.getElementById('apPen'); return !!e && e.classList.contains('on'); }), `${tag}: the pen menu is open`);
     else ok(await p.evaluate(() => { const e = document.getElementById('penpal'); return !!e && e.classList.contains('show') && getComputedStyle(e).display !== 'none'; }), `${tag}: the pen palette is open`);
     await stroke(p);
