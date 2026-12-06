@@ -306,6 +306,68 @@ each run (every step for the tally). Names: `tally`, `same-amount`, `same-size`,
 `groups-4x4x4`, `rows-columns`, `compare-mass`, `choice`, `arrows-short`, `arrows-long`, `tim-g3-pre-1`,
 `tim-g3-ido-0`. The step lists are in the `.txt` file beside each.
 
+## Batch 3 (6 Dec): Tim's teaching answers, the house style, number line context, the step column
+
+Same 161-lesson sample (3,729 problems), checked with the batch 3 `checks.js` (checks 4, 8, 18, 22 and 23 were
+tightened for Tim's answers, so batch 2 is counted again with the same rules). `hits.csv` now holds every hit of batch 2
+("before") and batch 3 ("after").
+
+Problems with at least one hit: batch 2 3,729 (every problem: none had a Why prompt), batch 3 3,009.
+
+| # | Check | Batch 2 | Batch 3 |
+|---|---|---|---|
+| 1 | every problem has Steps | 197 | 197 |
+| 2 | every step changes the picture | 5 | 5 |
+| 3 | the problem's own picture, at least 80% of the area | 294 | 291 |
+| 4 | starts at the beginning (an addition starts at the larger number) | 12 | 12 |
+| 5 | one jump / one piece per Next | 71 | 72 |
+| 6 | never the answer early | 56 | 57 |
+| 7 | sequences: predict, then fill | 4 | 4 |
+| 8 | number lines: labelled ticks, colours, a context range (new: not only the start and the end) | 587 | 433 |
+| 9 | shape and colour patterns | 29 | 29 |
+| 10 | art | 14 | 14 |
+| 11 | problem line: no glyph | 39 | 39 |
+| 12 | last step fills the box with the key | 118 | 122 |
+| 13 | fits 1366 and 1920; the last step in view | 4 | 2 |
+| 15 | centred and big | 14 | 9 |
+| 16 | every step shows what it says | 1711 | 1709 |
+| 17 | comparisons end with a visual verdict | 32 | 32 |
+| 18 | the strategy: larger number first, the lesson's own model, skip counting for facts | 28 | 90 |
+| 19 | arrows | 6 | 8 |
+| 20 | placeholder runs | 279 | 277 |
+| 21 | visual mismatch | 729 | 726 |
+| 22 | the main idea (new: a goal line and a Why prompt on every run) | 3532 | 1045 |
+| 23 | atomized (new: an equation counts as one word, house words, no "Not this", no key-word rule) | 494 | 459 |
+
+Check 18 rose because it now reads the lesson's Key model: 65 word problems in bar model lessons still draw a number
+line, chips or groups (the bar model is the next model to build), and 12 place value lessons draw a number line.
+Check 8's remaining hits: a given number not blue on the line (356 problems), the answer not green on the line (136), and
+14 lines that still show only their start and end (lines drawn by other models, next batch).
+
+### What batch 3 changed
+
+- House style on every run, from the generator: the "We find" goal line (a fallback when the problem gives nothing
+  better), one action per step, stacked fractions (a fraction lesson's "1 over 4" is written 1/4), and a Why pill on
+  the last step ("Why? Point to the 10 we made."), which is also the last step's ASK in the Guide.
+- Number lines over a context range: 0 to 10, 0 to 20, or the surrounding ten, hundred or thousand, jumps to scale,
+  small grey context labels; bridging through 10 when the lesson's own steps make 10.
+- Addition counts on from the larger number (7 + 9: start at 9, +1 to 10, +6 to 16).
+- Column addition and subtraction as atoms with "exchange" (never "carry"); the exchanged digit crossed out on the
+  exchange step.
+- partOf reads the lesson's Key model (column, place value, bar, number line) before the size of the numbers.
+- "jump" not "hop", "groups of" not "lots of" in every Steps text.
+- The step column (Tim's overflow bug): earlier steps shrink to one line, then fold ("Steps 1 to 3 done."), then the
+  card's picture beside the steps shrinks or gives way, then a very long step is a size smaller; the goal line and the
+  current step stay fully in view, nothing is cut under the goal line. New test: every step of the same-amount run with
+  the Guide open at 1366x768.
+
+### Screenshots (deviceScaleFactor 2): `shots/batch3/`
+
+Before is batch 2 (main), after is batch 3. Number line: `k-1-less` (1 less than 7, K I Do 1, now 0 to 10),
+`within-20` (7 + 9 from 9, through 10), `within-100` (58 + 5 on 50 to 70). `tally` (the Why pill),
+`column-g2-collect-and-represent-data` (46 + 27 as atoms), `column-g4-multi-step...` (7,114 − 2,009 with the
+exchange), `step-column-guide-open` (the same-amount run, Guide open).
+
 ## What is left, and why (batch 1; see batch 2 above for what changed since)
 
 Grouped by cause, biggest first. Every hit is in `hits.csv` (phase, grade, lesson, problem, Steps kind, source, check,

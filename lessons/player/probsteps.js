@@ -102,8 +102,69 @@
   }
   /* ---------------------------------------------------------------- the model: what the visual shows */
   // src: { prompt (text, blanks as □), answer (text), steps: [{text, change}], kind (paper item kind), type (engine type) }
-  function buildModel(src) {
+  function buildModel(src) { const m = buildModel0(src); let c = null; try { c = colAtoms(src, m); } catch (e) { } return c || m; }
+  /* column addition and subtraction as atoms (Tim, 6 Dec; Atomisation planner): line up; for each column, add (or find
+     that there are not enough ones and exchange first); make a ten and write the ones digit; carry the 1; then the next
+     column with the carried 1; last, the answer and "So ...". One thinking move per step, on the same column drawing. */
+  function colAtoms(src, m) {
+    if (src.example) return null;
+    const p = m && m.kind === 'parts' && m.parts.length === 1 && !m.check ? m.parts[0] : null;
+    if (!p || p.vis !== 'column' || (p.op !== '+' && p.op !== '-') || p.blank) return null;
+    // only where the lesson works column by column (never over a strategy the lesson teaches: count on, compensate)
+    const LS = (src.steps || []).map(x => (x.text || '') + ' ' + (x.change || '')).join(' \n ');
+    if (!/(^|\n\s*)(ones|tens|hundreds|thousands)\b|column|exchange|regroup|carry|line up/i.test(LS) || /count on|count back|too many|compensat|round|bridge/i.test(LS)) return null;
+    const { a, b, r, op } = p; if (![a, b, r].every(x => Number.isInteger(x) && x >= 0) || a < 10 || b < 10) return null;
+    const D = String(Math.max(a, b, r)).length, dig = (n, j) => { const t = String(n); return j < t.length ? +t[t.length - 1 - j] : 0; };
+    const NAME = ['ones', 'tens', 'hundreds', 'thousands', 'ten thousands', 'hundred thousands'], Cap = x => x[0].toUpperCase() + x.slice(1);
+    const script = [], views = [], w = [], c = [], ex = [], done = [];
+    const step = (x, v) => { script.push(x); views.push(Object.assign({ now: [], done: done.slice(), w: w.slice(), c: c.slice(), ex: ex.slice() }, v)); };
+    step({ text: `Line up the digits. ${Cap(NAME[0])} under ${NAME[0]}.`, say: `We write ${fmt(b)} under ${fmt(a)}: ones under ones, tens under tens.`, ask: 'Which column do we start with?', look: { right: 'Ones under ones, tens under tens.', mistake: 'Lining up the numbers on the left.' }, lit: [a, b] }, {});
+    if (op === '+') {
+      let carry = 0, regroups = 0;
+      for (let j = 0; j < D; j++) {
+        const x = dig(a, j), y = dig(b, j), sum = x + y + carry, last = j === D - 1, terms = [x, y].concat(carry ? [carry] : []).join(' + ');
+        if (sum >= 10 && !last) {
+          regroups++;
+          step({ text: `${Cap(NAME[j])}: ${terms} = ${sum}.`, say: `Add the ${NAME[j]}: ${terms} is ${sum}.`, ask: `Is ${sum} more than 9?`, lit: [sum] }, { now: [j], sum: [j, sum] });
+          w.push(j);
+          step({ text: `Exchange 10 ${NAME[j]} for 1 ${NAME[j + 1].replace(/s$/, '')}. Write ${sum - 10}.`, say: `${sum} ${NAME[j]} make 1 ${NAME[j + 1].replace(/s$/, '')} and ${sum - 10} ${NAME[j]}. We write ${sum - 10} in the ${NAME[j]} column.`, ask: `How many ${NAME[j]} are left after we make a ten?`, look: { right: `Write ${sum - 10}, not ${sum}.`, mistake: `Writing ${sum} in one column.` }, lit: [sum - 10] }, { now: [j] });
+          c.push(j);
+          step({ text: `Write the new 1 above the ${NAME[j + 1]}.`, say: `The new ${NAME[j + 1].replace(/s$/, '')} goes to the ${NAME[j + 1]} column: a small 1 on top.`, ask: `Where does the 1 go?`, lit: [] }, { now: [j] });
+          done.push(j); carry = 1;
+        } else {
+          w.push(j);
+          step({ text: `${Cap(NAME[j])}: ${terms} = ${sum}. Write ${sum}.`, say: `Add the ${NAME[j]}${carry ? ', with the new 1' : ''}: ${terms} is ${sum}.`, ask: carry ? `What do we do with the small 1?` : '', lit: [sum] }, { now: [j] });
+          done.push(j); carry = 0;
+        }
+      }
+      if (!regroups) return null;   // no ten to make: the lesson's own steps are already one move each
+    } else {
+      // subtraction: exchange first when the top digit is too small; zeros to exchange across keep the lesson's steps
+      const A2 = []; for (let j = 0; j < D; j++) A2[j] = dig(a, j);
+      let exch = 0;
+      for (let j = 0; j < D; j++) {
+        const y = dig(b, j);
+        if (j >= String(a).length) break;
+        if (A2[j] < y) {
+          if (j + 1 >= D || A2[j + 1] === 0) return null;
+          exch++;
+          step({ text: `${Cap(NAME[j])}: ${A2[j]} − ${y}. Not enough ${NAME[j]}.`, say: `${A2[j]} take away ${y}: there are not enough ${NAME[j]}.`, ask: `Can we take ${y} from ${A2[j]}?`, look: { right: 'Exchange first.', mistake: `Taking ${A2[j]} from ${y} instead (${y - A2[j]}).` }, lit: [] }, { now: [j] });
+          A2[j + 1]--; A2[j] += 10; ex.push(j);
+          step({ text: `Exchange 1 ${NAME[j + 1].replace(/s$/, '')} for 10 ${NAME[j]}. Now ${A2[j]} ${NAME[j]}.`, say: `We exchange 1 ${NAME[j + 1].replace(/s$/, '')} for 10 ${NAME[j]}. ${A2[j + 1] + 1} ${NAME[j + 1]} become ${A2[j + 1]}; we have ${A2[j]} ${NAME[j]}.`, ask: `How many ${NAME[j]} now?`, lit: [A2[j]] }, { now: [j] });
+        }
+        w.push(j);
+        step({ text: `${Cap(NAME[j])}: ${A2[j]} − ${y} = ${A2[j] - y}. Write ${A2[j] - y}.`, say: `Take away the ${NAME[j]}: ${A2[j]} − ${y} is ${A2[j] - y}.`, lit: [A2[j] - y] }, { now: [j] });
+        done.push(j);
+      }
+      if (!exch || A2.some((x, j) => x - dig(b, j) < 0)) return null;
+    }
+    const L = views[views.length - 1]; L.final = true; L.now = []; L.done = done.slice();
+    script[script.length - 1].fill = [0];
+    return { kind: 'column', vis: 'column', a, b, r, op, views, script, ans: String(r), atoms: true };
+  }
+  function buildModel0(src) {
     const P = src.prompt || '', A = src.answer || '', S = src.steps.map(s => s.text + ' ' + (s.change || '')).join(' \n ');
+    CUR_S = S;
     const low = (P + ' ' + A).toLowerCase(), all = (P + ' ' + A + ' ' + S);
     const allLow = all.toLowerCase();
     const type = src.type || '';
@@ -792,7 +853,7 @@
     while (i < n) {
       if (isB(i)) {
         ticks[i] = 'q'; hops.push({ from: i - 1, to: i, role: 'dash', lab: ruleTxt });
-        step({ text: `What comes next? Each number is ${more}. ${fmt(vals[i - 1])} ${op} ${fmt(D)} = ?`, say: `What comes next? The rule is ${ruleTxt}, so we hop ${ruleTxt} from ${fmt(vals[i - 1])}.`,
+        step({ text: `What comes next? Each number is ${more}. ${fmt(vals[i - 1])} ${op} ${fmt(D)} = ?`, say: `What comes next? The rule is ${ruleTxt}, so we jump ${ruleTxt} from ${fmt(vals[i - 1])}.`,
           ask: 'What comes next? How do you know?', look: { right: `${fmt(vals[i])}, because ${fmt(vals[i - 1])} ${op} ${fmt(D)} = ${fmt(vals[i])}.`, mistake: `${fmt(vals[i - 1] + (d > 0 ? 1 : -1))}: counting on 1 instead of ${fmt(D)}.` }, lit: [vals[i - 1]] }, { predict: true });
         ticks[i] = 'now'; hops.push({ from: i - 1, to: i, role: 'now', lab: ruleTxt, ans: true });
         step({ text: `${fmt(vals[i - 1])} ${op} ${fmt(D)} = ${fmt(vals[i])}. Write ${fmt(vals[i])}.`, fill: [blanks.indexOf(i)], lit: [] });
@@ -812,7 +873,7 @@
         }
         ticks[q] = 'now'; hops.push({ from: q - 1, to: q, role: 'now', lab: ruleTxt, check: afterGap && q === i });
         step(afterGap && q === i ? { text: `Check: ${fmt(vals[q - 1])} ${op} ${fmt(D)} = ${fmt(vals[q])}. It fits.`, say: `Check it: ${fmt(vals[q - 1])} ${op} ${fmt(D)} = ${fmt(vals[q])}. It fits the rule.`, lit: [vals[q]] }
-          : { text: `${fmt(vals[q - 1])} ${op} ${fmt(D)} = ${fmt(vals[q])}.`, say: `${fmt(vals[q - 1])} ${op} ${fmt(D)} is ${fmt(vals[q])}. One hop of ${ruleTxt}.`, lit: [vals[q]] });
+          : { text: `${fmt(vals[q - 1])} ${op} ${fmt(D)} = ${fmt(vals[q])}.`, say: `${fmt(vals[q - 1])} ${op} ${fmt(D)} is ${fmt(vals[q])}. One jump of ${ruleTxt}.`, lit: [vals[q]] });
       }
       i = j;
     }
@@ -1288,11 +1349,22 @@
     return s + '</svg>';
   }
   // one part (one equation): which picture fits it
+  // the lesson's own Key model (its guide's "Key model" paragraph), read once: the Steps draw what the lesson teaches
+  // (sped-strategy audit, item 1: never pick the picture from the size of the numbers alone)
+  let LMODEL = null;
+  function lessonModel() {
+    if (LMODEL != null) return LMODEL;
+    let t = ''; try { const g = (window.LESSON || {}).guide || {}; for (const k in g) { const m = /<h4>Key model<\/h4>\s*<p>([\s\S]*?)<\/p>/.exec(String(g[k] || '')); if (m) { t = clean(m[1]).toLowerCase(); break; } } } catch (e) { }
+    const found = [['column', /column (method|addition|subtraction)|written column|in columns|column with/], ['pv', /base 10|base ten|place value (chart|counters)/], ['bar', /bar model|part[- ]whole bar/], ['hops', /number line/]]
+      .map(([k, r]) => { const m = r.exec(t); return m ? [m.index, k] : null; }).filter(Boolean).sort((x, y) => x[0] - y[0]);
+    return (LMODEL = found.length ? found[0][1] : '');
+  }
   function partOf(e, type, colSteps) {
     if (!e || e.a == null || e.b == null || e.r == null) return null;
     const { a, op, b, r } = e, int = [a, b, r].every(Number.isInteger);
     if ((op === '+' || op === '-') && int) {
-      const col = colSteps || /column/.test(type || '') || (a >= 100 && b >= 100) || Math.max(a, b) >= 1000;
+      const LM = lessonModel();
+      const col = colSteps || /column/.test(type || '') || ((LM === 'column' || LM === 'pv') && LM !== 'hops') || (LM !== 'hops' && ((a >= 100 && b >= 100) || Math.max(a, b) >= 1000));
       if (col && a >= 10 && b >= 10) return { vis: 'column', a, op, b, r, blank: e.blank };
       return hopsPart(e);
     }
@@ -1328,16 +1400,19 @@
     return BRIDGE;
   }
   // hops for a ± b: the place-value chunks of b, biggest first (45 + 28: +20 then +8); a missing part: from a to the whole
+  let CUR_S = '';   // the steps being built (their own words can ask for a bridge through 10)
   function hopsPart(e) {
     let { a, op, b, r, blank } = e;
     let start = a, sign = op === '+' ? 1 : -1, amount = b;
     if (blank === 'b') { amount = Math.abs(r - a); sign = r >= a ? 1 : -1; }
     if (blank === 'a') { start = op === '+' ? b : r; amount = op === '+' ? r - b : a - r; sign = op === '+' ? 1 : 1; if (op === '-') { start = r; } }
+    // count on from the larger number (Tim, 6 Dec): 7 + 9 starts at 9 and hops + 7; a make-10 lesson bridges from 9
+    if (op === '+' && !blank && b > a) { start = b; amount = a; }
     const chunks = []; let rest = Math.abs(amount), p = Math.pow(10, Math.max(0, String(Math.floor(rest)).length - 1));
     if (rest <= 10) chunks.push(rest);
     else { while (rest > 0 && p >= 1) { const c = Math.floor(rest / p) * p; if (c) chunks.push(c); rest -= c; p /= 10; } }
     // bridge through a ten (68 + 6: +2 then +4) when a one-digit jump crosses a ten
-    if (chunks.length === 1 && chunks[0] < 10 && chunks[0] > 1 && teachesBridge()) { const t = sign > 0 ? Math.ceil((start + 0.5) / 10) * 10 : Math.floor((start - 0.5) / 10) * 10, d = Math.abs(t - start);
+    if (chunks.length === 1 && chunks[0] < 10 && chunks[0] > 1 && (teachesBridge() || /\b(make|makes|made) (a )?(10|ten)\b|\bbridg/i.test(CUR_S))) { const t = sign > 0 ? Math.ceil((start + 0.5) / 10) * 10 : Math.floor((start - 0.5) / 10) * 10, d = Math.abs(t - start);
       if (d > 0 && d < chunks[0] && start % 10 !== 0) { chunks.splice(0, 1, d, chunks[0] - d); } }
     const hops = []; let x = start;
     chunks.forEach(c => { hops.push({ from: x, to: x + sign * c, size: c }); x += sign * c; });
@@ -1456,12 +1531,34 @@
 
   const lastTo0 = p => p.hops.length ? p.hops[p.hops.length - 1].to : p.start;
   // a number line with hops; st: { done: [hop indexes], now: [hop indexes], showStart, startRole, endRole, lit: [numbers] }
+  function nlRange(lo0, hi0, p) {
+    if (p && p.range && p.range[1] > p.range[0]) return lineSteps(p.range[0], p.range[1]);   // the problem's own line
+    if (lo0 >= 0 && hi0 <= 10) return { lo: 0, hi: 10, tick: 1, lab: 1 };
+    if (lo0 >= 0 && hi0 <= 20) return { lo: 0, hi: 20, tick: 1, lab: 1 };
+    const span = Math.max(1, hi0 - lo0); let u = Math.pow(10, Math.ceil(Math.log10(span + 1)));
+    u = Math.max(u, 10);
+    const rng = u => [Math.floor(lo0 / u) * u, Math.ceil(hi0 / u) * u];
+    while (u > 10 && rng(u)[1] - rng(u)[0] > 4 * span && rng(u / 10)[1] > rng(u / 10)[0]) u /= 10;
+    let [lo, hi] = rng(u); if (hi === lo) hi = lo + u;
+    return lineSteps(lo, hi);
+  }
+  function lineSteps(lo, hi) {
+    const w = hi - lo, u = Math.pow(10, Math.floor(Math.log10(w)));   // a ten, hundred or thousand
+    const units = w / u, tick = units * 10 <= 50 ? u / 10 : u / 5 * (units > 25 ? 5 : 1), lab = units <= 2 ? u / 2 : units <= 10 ? u : u * 2;
+    return { lo, hi, tick: w / tick <= 50 ? tick : w / 20, lab: lab < 1 ? 1 : lab };
+  }
   function drawHops(p, st, color) {
     const H = 230, vals = [p.start].concat(p.hops.map(h => h.to)), lo0 = Math.min(...vals), hi0 = Math.max(...vals);
-    let lo = lo0, hi = hi0; if (hi === lo) hi = lo + 1;   // the line spans the jumps (they fill the width)
+    // the line over a context range (Tim, 6 Dec): 0 to 10, 0 to 20, or the surrounding ten, hundred or thousand, so the
+    // numbers sit where they are in the number system; the jumps are drawn to scale inside it
+    const R = nlRange(lo0, hi0, p), lo = R.lo, hi = R.hi;
     const L0 = 50, R0 = 950, X = v => L0 + (v - lo) / (hi - lo) * (R0 - L0), Y = 150;
     let s = svgOpen(H, 'ps-hops', 'number line');
     s += `<line x1="${L0 - 30}" y1="${Y}" x2="${R0 + 30}" y2="${Y}" stroke="${C.line}" stroke-width="4"/>`;
+    const ctx = [];   // the context ticks and their small labels (a problem's own number gets its big label below)
+    for (let v = lo; v <= hi + 1e-9; v += R.tick) { const vv = Math.round(v * 1e6) / 1e6, major = Math.abs(vv / R.lab - Math.round(vv / R.lab)) < 1e-6;
+      s += `<line x1="${X(vv)}" y1="${Y - (major ? 12 : 8)}" x2="${X(vv)}" y2="${Y + (major ? 12 : 8)}" stroke="${C.line}" stroke-width="${major ? 3 : 2}" class="ps-ctx"/>`;
+      if (major) ctx.push(vv); }
     const shown = new Set([p.start]);
     p.hops.forEach((h, i) => {
       const isNow = st.now.includes(i), isDone = st.done.includes(i); if (!isNow && !isDone) return;
@@ -1486,12 +1583,15 @@
       let role = p.groups ? (v === p.start && st.showStart && st.startRole && st.startRole !== 'given' ? st.startRole : 'done') : v === p.start && st.showStart ? (st.startRole || 'given') : GIVEN.some(g => near(g, v)) && (p.blank === 'b' || !near(v, p.ans)) ? 'given' : 'done';
       if (st.lit.some(y => near(y, v))) role = role === 'given' ? 'givennow' : 'now';
       if (st.final && (p.blank === 'a' ? !hopIsAns(p) && near(v, p.ans) : !p.blank && near(v, lastTo))) role = 'res';
-      const hw = (fmt(v).length * 18 + 21) / 2 + 6;
+      const fs = (R0 - L0) / (hi - lo) < 70 ? 26 : 30, hw = (fmt(v).length * fs * 0.6 + (/^given/.test(role) ? 0 : 21)) / 2 + 4;   // tight ticks (0 to 20): a little smaller
       let row = 0; while (placed.some(([px, pw, r]) => r === row && Math.abs(px - x) < pw + hw)) row++;
       placed.push([x, hw, row]); const dy = row * 44;
       s += `<line x1="${x}" y1="${Y - 14}" x2="${x}" y2="${Y + 14}" stroke="${C.line}" stroke-width="4"/>`;
-      s += tag(x, Y + 52 + dy, fmt(v), role, 30);
+      s += tag(x, Y + 52 + dy, fmt(v), role, fs);
     });
+    // the context labels, small and grey, where no big label sits
+    ctx.forEach(v => { const x = X(v), w = fmt(v).length * 13 / 2 + 4; if (placed.some(([px, pw, r]) => r === 0 && Math.abs(px - x) < pw + w)) return;
+      s += T(x, Y + 44, fmt(v), ` text-anchor="middle" font-size="24" fill="${C.done}" class="ps-ctxl"`); });
     // labels moved a row lower: the drawing grows to hold them
     const rows = placed.reduce((m, q) => Math.max(m, q[2]), 0);
     if (rows) s = s.replace(`viewBox="0 0 1000 ${H}"`, `viewBox="0 0 1000 ${H + rows * 44}"`);
@@ -1499,6 +1599,8 @@
   }
   // column method: digits in place columns, the current column lit, carries / exchanges in red
   function drawColumn(p, st) {
+    if (p.views) { const v = p.views[Math.min(st.k, p.views.length - 1)]; st = Object.assign({}, st, { now: v.now || [], done: v.done || [], final: !!v.final, w: v.w, c: v.c, ex: v.ex, sum: v.sum }); }
+    const wOn = j => st.w ? st.w.includes(j) : (st.done.includes(j) || st.now.includes(j)), cOn = j => st.c ? st.c.includes(j) : (st.done.includes(j) || st.now.includes(j)), exOn = j => st.ex ? st.ex.includes(j) : (st.done.includes(j) || st.now.includes(j));
     const D = String(Math.max(p.a, p.b, p.r)).length + (p.op === '+' ? 0 : 0), cw = 92, W = D * cw + cw, x0 = 500 - W / 2 + cw;
     const H = 380; let s = svgOpen(H, 'ps-col', 'column method');
     const dig = (n, j) => { const t = String(n); return j < t.length ? +t[t.length - 1 - j] : null; };
@@ -1514,18 +1616,19 @@
     const ex = {};   // subtraction: exchanged columns
     if (p.op === '-') { const a = A.slice(); for (let j = 0; j < D; j++) { const bj = dig(p.b, j) || 0; if (a[j] < bj) { let k = j + 1; while (k < D && a[k] === 0) k++; if (k < D) { a[k]--; for (let q = k - 1; q > j; q--) a[q] = 9 + (q === j ? 1 : 0); a[j] += 10; ex[j] = { from: k, a: a.slice() }; } } } }
     for (let j = 0; j < D; j++) {
-      const shown = st.done.includes(j) || st.now.includes(j);
+      const shown = wOn(j);
       const aj = dig(p.a, j), bj = dig(p.b, j);
       let res = null, c = 0;
       if (p.op === '+') { const sum = (aj || 0) + (bj || 0) + carry; res = sum % 10; c = sum >= 10 ? 1 : 0; if (j === D - 1 && c) { res = sum; c = 0; } }
       else { res = dig(p.r, j); }
-      if (shown) {
-        if (p.op === '+' && c && j + 1 < D) s += `<circle cx="${X(j + 1) + 26}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j + 1) + 26, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
-        if (p.op === '-' && ex[j]) s += `<circle cx="${X(j) - 34}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j) - 34, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
-        if (p.op === '-' && Object.values(ex).some(e => e.from === j && Object.keys(ex).some(k => +k < j && (st.done.includes(+k) || st.now.includes(+k))))) {
+      const crossed = p.op === '-' && Object.values(ex).some(e => e.from === j && Object.keys(ex).some(k => +k < j && exOn(+k)));   // the exchanged digit is crossed out on the exchange step
+      if (shown || (p.op === '-' && exOn(j)) || crossed) {
+        if (p.op === '+' && c && j + 1 < D && cOn(j)) s += `<circle cx="${X(j + 1) + 26}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j + 1) + 26, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
+        if (p.op === '-' && ex[j] && exOn(j)) s += `<circle cx="${X(j) - 34}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j) - 34, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
+        if (crossed) {
           s += `<line x1="${X(j) - 20}" y1="160" x2="${X(j) + 20}" y2="124" stroke="${C.carry}" stroke-width="4"/>` + T(X(j) + 28, 108, String((aj || 0) - 1), ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
         }
-        if (res != null && !(j >= String(p.r).length && res === 0)) out.push([j, res]);
+        if (shown && res != null && !(j >= String(p.r).length && res === 0)) out.push([j, res]);
       }
       carry = c;
     }
@@ -1535,6 +1638,7 @@
     s += T(x0 - cw / 2, 236, OPS[p.op], ` text-anchor="middle" font-size="48" fill="${C.line}"`);
     s += `<line x1="${x0 - cw}" y1="262" x2="${x0 + D * cw}" y2="262" stroke="${C.line}" stroke-width="4"/>`;
     out.forEach(([j, d]) => { const now = st.now.includes(j); s += T(X(j) - (String(d).length > 1 ? 20 : 0), 326, d, ` text-anchor="middle" font-size="48"` + roleTxt(st.final ? 'res' : now ? 'now' : 'res')); });
+    if (st.sum) s += tag(X(st.sum[0]) - 20, 316, String(st.sum[1]), 'now', 44);
     if (st.final) s += `<rect x="${x0 - 8}" y="280" width="${D * cw + 16}" height="64" rx="10" fill="none" stroke="${C.res}" stroke-width="4"/>`;
     return s + '</svg>';
   }
@@ -1900,10 +2004,18 @@
 
   // one step (PAPER_ITEM_FORMAT steps: do / change / say / light; part 3 adds ask and look for the Guide panel):
   // look is a string (what is right) or {right, mistake}
+  // house words (Tim, 6 Dec): "jump" on number lines, never "hop"; "groups of", never "lots of"
+  const HW = { hop: 'jump', hops: 'jumps', hopped: 'jumped', hopping: 'jumping' };
+  const house = t => String(t).replace(/\b([Hh])(op|ops|opped|opping)\b/g, (m, h, r) => { const w = HW['h' + r]; return h === 'H' ? w[0].toUpperCase() + w.slice(1) : w; })
+    .replace(/\b([Ll])ots of\b/g, (m, l) => (l === 'L' ? 'Groups' : 'groups') + ' of')
+    .replace(/\b(\d+) over (\d+)\b/g, (m, n, d) => fracLesson() ? `${n}/${d}` : m);   // a fraction lesson's "1 over 4" is written 1/4 (stacked)
+  const fracLesson = () => { const L = window.LESSON || {}; return /fraction|half|halves|third|quarter|fourth|tenth|hundredth|equal parts|whole/i.test(String(L.title || '') + ' ' + String(L.slug || location.pathname)); };
+  // fractions in the notes stacked (numerator over denominator), the numbers keep their colours
+  const stackFr = h => String(h).replace(/((?:<(?:b|span)[^>]*>)?\d+(?:<\/(?:b|span)>)?)\/((?:<(?:b|span)[^>]*>)?\d+(?:<\/(?:b|span)>)?)(?![\d/])/g, (m, n, d) => `<span class="ps-fr"><span class="ps-fn">${n}</span><span class="ps-fd">${d}</span></span>`);
   function stepOf(s) {
     s = s || {};
-    const o = { text: s.text || s.do || '', change: s.change || '', say: s.say || '' };
-    if (s.ask) o.ask = String(s.ask);
+    const o = { text: house(s.text || s.do || ''), change: house(s.change || ''), say: house(s.say || '') };
+    if (s.ask) o.ask = house(String(s.ask));
     const lk = s.look || s.look_for;
     if (lk) o.look = typeof lk === 'string' ? { right: lk, mistake: '' } : { right: String(lk.right || ''), mistake: String(lk.mistake || '') };
     return o;
@@ -2012,7 +2124,7 @@
     }
     if (!src || !src.steps || !src.steps.length) return null;
     // one idea per step: the step's words, its number change beside them
-    src.steps = src.steps.map(s => Object.assign(stepOf(s), { text: String(s.text || s.do || '').trim(), change: String(s.change || '').trim() })).filter(s => s.text || s.change);
+    src.steps = src.steps.map(s => Object.assign(stepOf(s), { text: house(String(s.text || s.do || '').trim()), change: house(String(s.change || '').trim()) })).filter(s => s.text || s.change);
     // the last step states the answer: when its words do not give it, the answer goes beside them
     const lastS = src.steps[src.steps.length - 1], ansT = ansCore(src.answer);
     if (lastS && ansT && ansT.length <= 40) { const an = nums(ansT), ln = nums(lastS.text + ' ' + lastS.change), signs = ansT.match(/[<>=]/g) || [];
@@ -2028,9 +2140,13 @@
     const model = buildModel(src);
     // a scripted model brings its own steps (the lesson's list is kept as src.lesson)
     if (model.script) { src.lesson = src.steps; src.steps = model.script.map(x => Object.assign(stepOf(x), { fill: x.fill || null, lit: x.lit || null })); if (!src.answer) src.answer = model.ans; }
+    // Tim, 6 Dec: addition counts on from the larger number, even when the lesson's (or the engine's) own steps start
+    // from the smaller one: those steps are rewritten from the jumps the model draws (the lesson's are kept as src.lesson)
+    try { const lf = largerFirst(src, model); if (lf) { src.lesson = src.steps; src.steps = lf; } } catch (e) { }
     it.data = { src, model, plan: plan(model, src.steps), it };
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
+    try { src.why = whyOf(it.data); const L = src.steps[src.steps.length - 1]; if (src.why && L && !L.ask) L.ask = src.why.replace(/^Why\? /, ''); } catch (e) { }
     try { src.goal = goalOf(src); const so = soOf(it.data), L = src.steps[src.steps.length - 1];
       if (so && L) { L.text = (L.text ? L.text.replace(/\s*$/, '') + ' ' : '') + so; if (L.say) L.say = L.say.replace(/\s*$/, '') + ' ' + so; L.so = so; } } catch (e) { }
     return it.data;
@@ -2052,7 +2168,59 @@
     const t = clean(P).replace(/true or false\??/ig, ' ').replace(/\b(true|false)\b/ig, ' ').replace(/□/g, ' ').replace(/^.*?\bsays?:\s*/i, '').replace(/[“”"]/g, '');
     return (qParts(t).sen.find(x => /[A-Za-z]{3,}|\d/.test(x) && !/^(circle|write|tick|explain)\b/i.test(x)) || '').replace(/[.?]$/, '').trim();
   }
-  function goalOf(src) {
+  /* one Why prompt at the end of every run, answered by pointing (Tim, 6 Dec: "Point to the 10 we made.") */
+  function whyOf(data) {
+    const m = data.model || {}, src = data.src, A = String(src.answer || '').trim();
+    const p = m.kind === 'parts' ? m.parts[m.parts.length - 1] || {} : m, v = p.vis || m.kind;
+    const W = x => 'Why? Point to ' + x + '.';
+    if (m.kind === 'column' && m.atoms) {
+      const cv = m.views.find(x => x.c && x.c.length), ev = m.views.find(x => x.ex && x.ex.length), j = cv ? cv.c[0] : ev ? ev.ex[0] : 0;
+      const up = ['ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand'][j] || 'ten';
+      return W(m.op === '+' ? `the 1 we wrote above the ${up}s` : `the ${up} we exchanged`);
+    }
+    if (v === 'hops' && p.hops && p.hops.length) {
+      if (p.seq) return W('one jump of the rule');
+      if (p.skip || p.groups) return W('one jump of ' + fmt(p.hops[0].size || p.b));
+      const mid = p.hops.slice(0, -1).find(h => h.to % 10 === 0 && h.to !== 0), all = src.steps.map(x => x.text + ' ' + (x.say || '')).join(' ');
+      if (mid) return W('the ' + fmt(mid.to) + ' we made');
+      const mk = /\b(?:make|makes|made|to) (\d+0)\b/.exec(all) || (/make (a )?ten\b/i.test(all) ? [0, '10'] : null);
+      if (mk) return W('the ' + mk[1] + ' we made');
+      if (p.blank) return W('the jump we found');
+      if (p.hops.length > 1 && p.hops.every(h => h.size && h.size === p.hops[0].size && h.size > 1)) return W('one jump of ' + fmt(p.hops[0].size));
+      if (p.op === '+' && p.eq && p.start === Math.max(p.eq.a, p.eq.b)) return W('the larger number');
+      return W('where we started');
+    }
+    if (v === 'column' || m.kind === 'pv' || m.kind === 'b10') return W('the tens');
+    if (v === 'split') return /^no/i.test(A) ? W('the part that is not the same size') : W('two parts that match');
+    if (v === 'amount') return W('the pieces that fit');
+    if (v === 'cmp') return /=/.test(A) ? W('the two bars') : W('the longer bar');
+    if (v === 'tally') return W('one group of 5');
+    if (v === 'rcgrid') return W('one row');
+    if (v === 'groups') return W('one group');
+    if (v === 'choice') return W('the right answer');
+    if (m.kind === 'clock') return W('the hour hand');
+    if (m.kind === 'seq' || v === 'seq') return W('one jump of the rule');
+    if (m.kind === 'round') return W('the halfway number');
+    if (m.kind === 'coins') return W('the coin worth the most');
+    if (m.kind === 'count') return W('the last one we counted');
+    if (m.kind === 'bar') return W('the whole bar');
+    if (m.kind === 'chips') return W('one group');
+    if (m.kind === 'pic' || m.kind === 'slide' || m.kind === 'cell') return W('the part of the picture that shows it');
+    return W('the step that found the answer');
+  }
+  function largerFirst(src, model) {
+    if (model.script || model.kind !== 'parts' || model.parts.length !== 1) return null;
+    const p = model.parts[0], e = p.eq;
+    if (p.vis !== 'hops' || p.op !== '+' || !e || e.op !== '+' || p.blank || !(e.b > e.a) || p.start !== e.b || !p.hops.length) return null;
+    const first = String((src.steps[0] || {}).text || '') + ' ' + String((src.steps[0] || {}).change || '');
+    if (!new RegExp('\\b(find|start at|start from|begin at|put your finger on|start)\\s+' + e.a + '\\b', 'i').test(first)) return null;
+    const out = [stepOf({ text: `Start at ${fmt(e.b)}.`, change: 'start at ' + fmt(e.b), say: `Put your finger on ${fmt(e.b)}. It is the larger number.` })];
+    p.hops.forEach(h => out.push(stepOf({ text: `Jump +${fmt(h.size)} to ${fmt(h.to)}.`, say: `Jump ${fmt(h.size)} more. We land on ${fmt(h.to)}.` })));
+    out.push(stepOf({ text: `${fmt(e.a)} + ${fmt(e.b)} = ${fmt(e.r)}.`, say: `${fmt(e.a)} + ${fmt(e.b)} is ${fmt(e.r)}.` }));
+    return out;
+  }
+  function goalOf(src) { return goalOf0(src) || (src.example ? 'We look at a worked example.' : 'We find the answer.'); }   // every run has a goal line (Tim, 6 Dec)
+  function goalOf0(src) {
     if (src.example) return '';
     const P = src.prompt || '', { q, box, imp } = qParts(P);
     if (/<\s*,\s*>\s*,?\s*or\s*=/.test(P)) return 'We decide: <, > or =?';
@@ -2392,10 +2560,12 @@
     wrap.innerHTML = mg[k] || h; st.shown = k;
     if (!mg[k]) fitPics(st, wrap, now);
     // the notes: earlier ones muted, this one marked (its numbers in their colors)
-    const lines = (t, last) => String(t || '').split(/(?<=[.!?])\s+(?=(?:So\b|[A-Z][a-z]))/).map(x => `<span class="ps-l${last && /^So\b/.test(x) ? ' ps-so' : ''}">${noteHTML(x, st.given, ansNums, last, true)}</span>`).join(' ');
-    box.querySelector('.ps-notes').innerHTML = (data.src.goal ? `<li class="ps-goal">${esc(data.src.goal)}</li>` : '') + data.src.steps.slice(0, k + 1).map((s, i) => {
+    const lines = (t, last) => String(t || '').split(/(?<=[.!?])\s+(?=(?:So\b|[A-Z][a-z]))/).map(x => `<span class="ps-l${last && /^So\b/.test(x) ? ' ps-so' : ''}">${stackFr(noteHTML(x, st.given, ansNums, last, true))}</span>`).join(' ');
+    // the Why prompt: a pill on the last step (Tim, 6 Dec: "[Why?] Point to the 2 sixths in 1 third.")
+    const whyH = data.src.why ? `<span class="ps-why"><b class="ps-pill">Why?</b> ${stackFr(esc(data.src.why.replace(/^Why\?\s*/, '')))}</span>` : '';
+    box.querySelector('.ps-notes').innerHTML = (data.src.goal ? `<li class="ps-goal">${stackFr(esc(data.src.goal))}</li>` : '') + data.src.steps.slice(0, k + 1).map((s, i) => {
       const last = i === M - 1;
-      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}</span>${s.change ? `<span class="ps-c">${noteHTML(s.change, st.given, ansNums, last, true)}</span>` : ''}</li>`;
+      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}${last && i === k ? whyH : ''}</span>${s.change ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
     }).join('');
     box.querySelectorAll('.ps-tab').forEach(t => { const p = +t.dataset.p; t.classList.toggle('ps-on', p === part); t.classList.toggle('ps-done', p < part); t.setAttribute('aria-selected', String(p === part)); });
     box.querySelector('.ps-of').textContent = `${pl.parts.length > 1 ? `Part ${Math.min(part + 1, pl.parts.length)} of ${pl.parts.length} · ` : ''}Step ${k + 1} of ${M}`;
@@ -2420,14 +2590,42 @@
     const sc = st.box.querySelector('.ps-scroll'); if (!sc) return;
     if (st.box.classList.contains('ps-side')) {
       const nl = sc.querySelector('.ps-notes'), note = nl && nl.querySelector('.ps-note.ps-now'); if (!note) return;
-      const kk = stageScale(nl) || 1, a = nl.getBoundingClientRect(), b = note.getBoundingClientRect();
-      if (b.bottom > a.bottom) nl.scrollTop += (b.bottom - a.bottom) / kk + 4; else if (b.top < a.top) nl.scrollTop -= (a.top - b.top) / kk + 4;
+      // no room for every step: the earlier steps become one-liners (the goal line and this step stay whole)
+      st.box.classList.remove('ps-cardsm', 'ps-cardoff');
+      nl.classList.remove('ps-tight', 'ps-small'); nl.querySelectorAll('.ps-fold').forEach(x => x.classList.remove('ps-fold')); const fl = nl.querySelector('.ps-foldnote'); if (fl) fl.remove();
+      if (nl.scrollHeight > nl.clientHeight + 1) {
+        nl.classList.add('ps-tight');
+        // still no room: the first steps fold into one line ("Steps 1 to 3 done"), so nothing is cut under the goal line
+        const was = [...nl.querySelectorAll('.ps-note.ps-was')]; let n = 0;
+        if (nl.scrollHeight > nl.clientHeight + 1 && was.length > 1) {
+          const li = document.createElement('li'); li.className = 'ps-foldnote'; const g = nl.querySelector('.ps-goal'); g ? g.after(li) : nl.prepend(li);
+          while (n < was.length && nl.scrollHeight > nl.clientHeight + 1) { was[n].classList.add('ps-fold'); n++; li.textContent = n === 1 ? 'Step 1 done.' : `Steps 1 to ${n} done.`; }
+        }
+        // still no room: the card's picture beside the steps gets smaller, then gives way (the drawing shows the problem)
+        const over = () => nl.scrollHeight > nl.clientHeight + 1;
+        if (over()) st.box.classList.add('ps-cardsm');
+        if (over()) st.box.classList.add('ps-cardoff');
+        // still no room: the fold line, then the Why line give way (the Why is also the last step's ASK in the Guide)
+        const fl1 = nl.querySelector('.ps-foldnote'); if (fl1 && over()) fl1.remove();
+        const wy0 = nl.querySelector('.ps-why'); if (wy0) wy0.classList.toggle('ps-whyoff', over());
+        // a very long step: its words a size smaller
+        if (over() || (wy0 && wy0.classList.contains('ps-whyoff'))) { nl.classList.add('ps-small'); if (wy0) { wy0.classList.remove('ps-whyoff'); wy0.classList.toggle('ps-whyoff', over()); } }
+      }
+      const kk = stageScale(nl) || 1, a = nl.getBoundingClientRect(), b = note.getBoundingClientRect(), wy = nl.querySelector('.ps-why'), e = wy ? wy.getBoundingClientRect() : b;
+      const gl = nl.querySelector('.ps-goal'), top = a.top + (gl ? gl.getBoundingClientRect().height : 0);   // under the goal line (it stays at the top)
+      if (b.top < top) nl.scrollTop -= (top - b.top) / kk + 4;
+      else if (e.bottom > a.bottom) nl.scrollTop += Math.min(Math.max(b.bottom - a.bottom, e.bottom - a.bottom), Math.max(0, b.top - top - 2)) / kk + 4;
+      // never half a step under the goal line: scroll on to the next whole step (this step stays whole)
+      const cut = [...nl.querySelectorAll('.ps-note')].find(x => { const q = x.getBoundingClientRect(); return q.top < top - 1 && q.bottom > top + 1; });
+      if (cut && cut !== note) nl.scrollTop += Math.min(cut.getBoundingClientRect().bottom - top + 2, Math.max(0, note.getBoundingClientRect().top - top)) / kk;
       return;
     }
     const note = sc.querySelector('.ps-note.ps-now'), vis = sc.querySelector('.ps-part.ps-cur') || sc.querySelector('.ps-part:last-child');
     if (!note) return;
     const k = stageScale(sc) || 1, sr = sc.getBoundingClientRect();
-    const top = (vis ? Math.min(vis.getBoundingClientRect().top, note.getBoundingClientRect().top) : note.getBoundingClientRect().top), bot = note.getBoundingClientRect().bottom;
+    // a last step too tall for the room with its Why line: the Why line gives way (it is also the step's ASK in the Guide)
+    const wyN = note.querySelector('.ps-why'); if (wyN) { wyN.classList.remove('ps-whyoff'); if (note.getBoundingClientRect().height / k > sc.clientHeight - 8) wyN.classList.add('ps-whyoff'); }
+    const top = (vis ? Math.min(vis.getBoundingClientRect().top, note.getBoundingClientRect().top) : note.getBoundingClientRect().top), botN = note.getBoundingClientRect().bottom, botW = Math.max(botN, (sc.querySelector('.ps-why') || note).getBoundingClientRect().bottom), bot = (botW - top) / k <= sc.clientHeight - 8 ? botW : botN;
     const relTop = (top - sr.top) / k + sc.scrollTop, relBot = (bot - sr.top) / k + sc.scrollTop, h = sc.clientHeight;
     let want = sc.scrollTop;
     if (relBot - relTop <= h - 8) { if (relTop < sc.scrollTop) want = relTop - 4; else if (relBot > sc.scrollTop + h) want = relBot - h + 4; }
@@ -2457,8 +2655,8 @@
   function state() {
     const st = S.open; if (!st) return { open: false };
     const pl = st.data.plan, part = partOfStep(pl, st.k);
-    return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, mode: st.mode, source: st.data.src.from,
-      visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text), goal: st.data.src.goal || '' };
+    return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, mode: st.mode, source: st.data.src.from, why: st.data.src.why || '',
+      visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text), goal: st.data.src.goal || '', lmodel: lessonModel() };
   }
   document.addEventListener('keydown', e => {
     if (!S.open) return;

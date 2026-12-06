@@ -22,15 +22,19 @@ Regenerate / Practice buttons are left to `slide-fit-3`.
   model checklists are in `MODELS.md`. Counts for main, batch 1 and batch 2 on the same sample in `AUDIT.md`
   ("Batch 2"); every hit (all 23 checks, main and batch 2) in `hits.csv`; screenshots in `shots/batch2/`.
 
+- Batch 3 (6 Dec): Tim's teaching answers (larger number first, skip counting for facts, jump and groups of, no Not
+  this step, the equation as one word), the house style on every run (goal line, Why pill, stacked fractions), number
+  lines over a context range, column atoms with the exchange, the lesson's own model, and the step column that keeps
+  the goal and the current step in view. Counts in `AUDIT.md` ("Batch 3"), screenshots in `shots/batch3/`.
+
 ## Next (job 1c-2)
 
 - The full audit of all 935 lessons, by grade, then fixes by type, biggest first: check 16 (a step names a number the
   picture does not show), check 21 (the card has a picture, Steps draw another kind), check 22 (answers the "So ..."
   builder does not handle yet), placeholders (check 20).
-- Written methods as atoms: column addition and subtraction (ones, make a ten, carry, tens; the exchange before the
-  ones for subtraction), multiplication (area model), division (sharing, remainder), fractions of a shape (whole,
-  equal parts, parts, shaded parts, fraction).
-- Adopt the strategy rules of `handoff/sped-strategy/AUDIT.md` when it lands.
+- Models still to build: the bar model for word problems (check 18), multiplication facts by skip counting and the
+  area model, division (sharing, remainder, DMSB), fractions of a shape and of an amount (MODELS.md).
+- The full pass, grades 1 to 3 first, when the coordinator says go.
 
 ## Left (with reasons; see AUDIT.md "What is left")
 
