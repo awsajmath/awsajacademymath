@@ -549,3 +549,16 @@ Tim picked design A1 ("my facts" strip). It is run whole class for now:
 ## Teaching rewrite approved for word problems (Tim, 6 Dec)
 
 Tim approved the rewrite look (mockup rewrite-2) for word problems. The rewrite starts with G1-G3 word problems (G2 first), in batches, on branch rewrite-wordprob. Steps code is changed separately by the Steps job.
+
+## House style for step wording (Tim, 6 Dec)
+
+Tim likes this example (fractions mockup):
+
+- We find: 1/3 + 1/6
+  1. Look at the denominators: 3 and 6.
+  2. Split each third into 2 sixths.
+  3. Write 1/3 = 2/6.
+  4. Add the sixths: 2/6 + 1/6 = 3/6.
+  5. [Why?] Point to the 2 sixths in 1 third.
+
+Every Steps run and every rewrite uses this style: a goal line, one short action per numbered step, stacked fractions, and a Why pill on the last step.
