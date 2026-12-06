@@ -1,127 +1,46 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>About · Awsaj Math Curriculum</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About · Awsaj Math</title><link rel="stylesheet" href="home/fonts.css">
 <style>
-:root{--ink:#14243a;--soft:#5a6b80;--line:#e3e7ee;--bg:#f7f8fb;--pk:#7E57C2;--k:#E67E22;--g1:#C0392B;--g2:#2E7D32;--g3:#1F5FA8;--g4:#00838F;--g5:#AD1457}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Lexend,system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:#1F5FA8}
-.top{background:#5B2A86;color:#fff;padding:10px 20px;font:600 14px system-ui,sans-serif}
-.top a{color:#FFD84D;text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 60px}
-h1{font-size:40px;line-height:1.15;margin:8px 0 6px}
-.lead{font-size:20px;color:var(--soft);margin:0 0 28px;max-width:760px}
-h2{font-size:24px;margin:40px 0 14px;display:flex;align-items:center;gap:10px}
-h2::before{content:"";width:8px;height:26px;border-radius:4px;background:#5B2A86}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;box-shadow:0 1px 2px rgba(20,36,58,.05)}
-.big{font-size:38px;font-weight:800;line-height:1.05;letter-spacing:-.5px}
-.lbl{font-weight:700;margin-top:4px}
-.sub{color:var(--soft);font-size:14.5px;margin-top:4px}
-.hero .card{border-top:6px solid var(--c,#5B2A86)}
-.grades{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
-.gr{border-radius:14px;color:#fff;text-align:center;padding:12px 6px}
-.gr b{display:block;font-size:28px;line-height:1.1}
-.gr span{font-size:13px;font-weight:600;opacity:.95}
-.bars{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
-.bar{display:grid;grid-template-columns:110px 1fr 70px;align-items:center;gap:10px;margin:7px 0;font-size:15px}
-.bar i{display:block;height:16px;border-radius:8px;background:#5B2A86}
-.bar em{font-style:normal;text-align:right;font-weight:700}
-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);font-size:15.5px;vertical-align:top}
-th{background:#f1eef7;font-size:14px;text-transform:uppercase;letter-spacing:.4px;color:#4a3570}
-td.n{font-weight:700;white-space:nowrap}
-tr:last-child td{border-bottom:0}
-.note{font-size:14px;color:var(--soft);margin-top:10px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media (max-width:760px){.grades{grid-template-columns:repeat(4,1fr)}.two{grid-template-columns:1fr}h1{font-size:30px}}
-</style>
-</head>
-<body>
-<div class="top"><a href="./">← Back to the curriculum</a></div>
-<div class="wrap">
-<h1>About this site</h1>
-<p class="lead">The Awsaj Math Curriculum is a complete Pre-K to Grade 5 math program: lesson slides with teacher wording, student papers, homework, assessments and intervention, all in one place. Here is what is inside it, and how it was made.</p>
-
-<h2>At a glance</h2>
-<div class="grid hero">
-  <div class="card" style="--c:#5B2A86"><div class="big">935</div><div class="lbl">lessons</div><div class="sub">Pre-K to Grade 5</div></div>
-  <div class="card" style="--c:#1F5FA8"><div class="big">21,352</div><div class="lbl">slides</div><div class="sub">about 23 per lesson</div></div>
-  <div class="card" style="--c:#2E7D32"><div class="big">~67,000</div><div class="lbl">problems</div><div class="sub">on slides, papers and assessments</div></div>
-  <div class="card" style="--c:#C0392B"><div class="big">~600,000</div><div class="lbl">words of teacher wording</div><div class="sub">in about 90,000 sentences</div></div>
-</div>
-
-<h2>Lessons by grade</h2>
-<div class="grades">
-  <div class="gr" style="background:var(--pk)"><b>110</b><span>Pre-K</span></div>
-  <div class="gr" style="background:var(--k)"><b>119</b><span>Kindergarten</span></div>
-  <div class="gr" style="background:var(--g1)"><b>128</b><span>Grade 1</span></div>
-  <div class="gr" style="background:var(--g2)"><b>149</b><span>Grade 2</span></div>
-  <div class="gr" style="background:var(--g3)"><b>144</b><span>Grade 3</span></div>
-  <div class="gr" style="background:var(--g4)"><b>150</b><span>Grade 4</span></div>
-  <div class="gr" style="background:var(--g5)"><b>135</b><span>Grade 5</span></div>
-</div>
-
-<h2>Every lesson follows the same shape</h2>
-<div class="bars">
-  <div class="bar"><span>Title</span><i style="width:10.8%"></i><em>935</em></div>
-  <div class="bar"><span>Warm-up</span><i style="width:21.5%;background:#E67E22"></i><em>1,870</em></div>
-  <div class="bar"><span>Learn</span><i style="width:10.8%;background:#00838F"></i><em>935</em></div>
-  <div class="bar"><span>I Do</span><i style="width:26.9%;background:#1F5FA8"></i><em>2,343</em></div>
-  <div class="bar"><span>We Do</span><i style="width:43.3%;background:#2E7D32"></i><em>3,765</em></div>
-  <div class="bar"><span>You Do</span><i style="width:100%;background:#C0392B"></i><em>8,699</em></div>
-  <div class="bar"><span>Check</span><i style="width:21.5%;background:#7E57C2"></i><em>1,870</em></div>
-  <div class="bar"><span>Exit</span><i style="width:10.8%;background:#AD1457"></i><em>935</em></div>
-  <p class="note">Slides per part, across all 935 lessons. Most of the time goes to students doing the math themselves (You Do).</p>
-</div>
-
-<h2>Teacher wording</h2>
-<div class="grid">
-  <div class="card"><div class="big">21,352</div><div class="lbl">SAY lines</div><div class="sub">one per slide, about 161,000 words</div></div>
-  <div class="card"><div class="big">21,352</div><div class="lbl">ASK questions</div><div class="sub">about 120,000 words</div></div>
-  <div class="card"><div class="big">42,704</div><div class="lbl">LOOK FOR notes</div><div class="sub">what a right answer looks like, and the common mistake: about 317,000 words</div></div>
-</div>
-
-<h2>Papers, assessments and print</h2>
-<div class="grid">
-  <div class="card"><div class="big">1,870</div><div class="lbl">warm-up papers</div></div>
-  <div class="card"><div class="big">1,870</div><div class="lbl">homework papers</div></div>
-  <div class="card"><div class="big">712</div><div class="lbl">exit papers</div></div>
-  <div class="card"><div class="big">~47,000</div><div class="lbl">problems on papers</div></div>
-  <div class="card"><div class="big">165</div><div class="lbl">assessment forms</div><div class="sub">about 5,650 items, 1,236 pages with answer keys</div></div>
-  <div class="card"><div class="big">3,736</div><div class="lbl">printable PDFs</div></div>
-</div>
-
-<h2>Under the hood</h2>
-<table>
-  <tr><th>Part</th><th>Lines</th><th>What it is</th></tr>
-  <tr><td>JavaScript</td><td class="n">~82,000</td><td>The lesson player (~36,000), the teaching tools, the home page, and the automatic tests (~16,000)</td></tr>
-  <tr><td>CSS</td><td class="n">~5,500</td><td>The look of every page</td></tr>
-  <tr><td>Python tools</td><td class="n">~157,000</td><td>Builders and checkers that make and verify the pages and PDFs</td></tr>
-  <tr><td>Lesson definitions</td><td class="n">~410,000</td><td>1,110 files, one per lesson: its slides, problems and wording</td></tr>
-  <tr><td>Built pages</td><td class="n">~1.45 million</td><td>About 5,950 pages generated from the lesson definitions</td></tr>
-</table>
-<p class="note">About 2.1 million lines in about 29,750 files, plus about 8,500 data files (papers, assessments, problem banks). Counts include blank lines and comments.</p>
-
-<h2>How it was made</h2>
-<div class="two">
-  <div class="card"><div class="lbl">Built with AI agents, directed by a teacher</div>
-  <p class="sub" style="font-size:16px">The curriculum was designed and directed by a classroom teacher, who made every teaching decision: lesson shape, wording, pictures, supports for SPED and ELL students, and how each screen works. Teams of Claude AI agents wrote, built, checked and fixed the pages, working 3 to 5 at a time. Every change is tested automatically, and every fix is spot-checked across all grades before it goes live.</p></div>
-  <div class="card"><div class="lbl">Time so far (estimates)</div>
-  <table style="margin-top:8px;border:0">
-    <tr><td>Commits (saved changes)</td><td class="n">3,402</td></tr>
-    <tr><td>Calendar span</td><td class="n">25 Sep – 6 Dec 2026</td></tr>
-    <tr><td>Active building time</td><td class="n">~104 hours</td></tr>
-    <tr><td>AI agent time</td><td class="n">~300–450 hours</td></tr>
-    <tr><td>Teacher direction and review</td><td class="n">~60–100 hours</td></tr>
-    <tr><td>Same work by hand</td><td class="n">~3–5 person-years</td></tr>
-  </table>
-  <p class="note">Estimates from the change history. "By hand" assumes 6 to 10 hours per lesson with its papers, plus the player, assessments and tools.</p></div>
-</div>
-<p class="note" style="margin-top:28px">Figures counted on 6 December 2026.</p>
-</div>
-</body>
-</html>
+:root{--cream:#FBF7EF;--ink:#1A1614;--rule:#3a322c;--mut:#a89378;--pk:#F2C8A0;--k:#F6C96A;--g1:#E86A5C;--g2:#9AB88B;--g3:#7A9AC2;--g4:#C291B8;--g5:#8B7FC0}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:#F4ECDD;font:400 17px/1.55 Archivo,Arial,sans-serif}
+.mono{font:500 11.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.wrap{max-width:1120px;margin:0 auto;padding:44px 40px 60px}
+.strip{display:flex;height:10px;border-radius:5px;overflow:hidden;margin-bottom:36px}.strip i{flex:1}
+h1{font:400 92px/.95 Fraunces,serif;font-style:italic;margin:16px 0 22px;letter-spacing:-2px;max-width:900px}
+h1 span{color:var(--k)}
+.lead{font-size:20px;color:#d8cdb9;max-width:720px;margin:0 0 44px}
+.big4{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.big4 div{padding:26px 20px 24px 0}.big4 div+div{border-left:1px solid var(--rule);padding-left:20px}
+.big4 b{display:block;font:400 54px/1 Fraunces,serif;color:#fff;margin-bottom:10px}
+.ch{display:grid;grid-template-columns:70px 1fr;gap:24px;padding:44px 0;border-bottom:1px solid var(--rule)}
+.ch .num{font:400 56px/1 Fraunces,serif;font-style:italic;color:var(--k)}
+.ch h2{font:400 36px/1.1 Fraunces,serif;font-style:italic;margin:0 0 18px;color:#fff}
+.gr{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.gr div{border-radius:12px;padding:14px 10px;color:var(--ink)}.gr b{display:block;font:800 34px/1 Archivo}.gr span{font:600 13px Archivo}
+.toc{width:100%;border-collapse:collapse}
+.toc td{padding:12px 0;border-bottom:1px dotted #5a4e44}.toc td.n{text-align:right;font:700 20px Archivo;color:#fff;white-space:nowrap}.toc td.d{color:var(--mut);font-size:14.5px;padding-left:20px}
+.parts{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;align-items:end;height:200px}
+.parts div{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.parts i{display:block;border-radius:6px 6px 0 0}.parts b{font:700 14px Archivo;text-align:center;margin-bottom:6px;color:#fff}
+.plab{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:8px;text-align:center}
+.quote{font:400 26px/1.4 Fraunces,serif;font-style:italic;color:#F4ECDD;margin:0 0 22px;max-width:860px}
+</style></head><body><div class="wrap">
+<div class="strip"><i style="background:var(--pk)"></i><i style="background:var(--k)"></i><i style="background:var(--g1)"></i><i style="background:var(--g2)"></i><i style="background:var(--g3)"></i><i style="background:var(--g4)"></i><i style="background:var(--g5)"></i></div>
+<div class="mono"><a href="./" style="color:var(--k);text-decoration:none">← Back to the curriculum</a> &nbsp;·&nbsp; Awsaj Academy · Doha · About this site</div>
+<h1>Seven grades, <span>935 lessons</span>, one shape.</h1>
+<p class="lead">A complete Pre-K to Grade 5 math program for our SPED and ELL classrooms: slides with teacher wording, papers, homework, assessments and intervention.</p>
+<div class="big4"><div><b>21,352</b><span class="mono">Slides</span></div><div><b>~67,000</b><span class="mono">Problems · slides, papers, tests</span></div><div><b>~600,000</b><span class="mono">Words of teacher wording</span></div><div><b>3,736</b><span class="mono">Printable PDFs</span></div></div>
+<div class="ch"><div class="num">i.</div><div><h2>Lessons in every grade</h2><div class="gr">
+<div style="background:var(--pk)"><b>110</b><span>PK4 lessons</span></div><div style="background:var(--k)"><b>119</b><span>K lessons</span></div><div style="background:var(--g1)"><b>128</b><span>Grade 1 lessons</span></div><div style="background:var(--g2)"><b>149</b><span>Grade 2 lessons</span></div><div style="background:var(--g3)"><b>144</b><span>Grade 3 lessons</span></div><div style="background:var(--g4)"><b>150</b><span>Grade 4 lessons</span></div><div style="background:var(--g5)"><b>135</b><span>Grade 5 lessons</span></div></div></div></div>
+<div class="ch"><div class="num">ii.</div><div><h2>Every lesson, the same shape</h2><p class="mono" style="margin:-8px 0 16px">Number of slides in each part, across all 935 lessons</p>
+<div class="parts"><div><b>935</b><i style="height:10%;background:#6b5d50"></i></div><div><b>1,870</b><i style="height:21%;background:var(--k)"></i></div><div><b>935</b><i style="height:10%;background:var(--pk)"></i></div><div><b>2,343</b><i style="height:27%;background:var(--g3)"></i></div><div><b>3,765</b><i style="height:43%;background:var(--g2)"></i></div><div><b>8,699</b><i style="height:88%;background:var(--g1)"></i></div><div><b>1,870</b><i style="height:21%;background:var(--g4)"></i></div><div><b>935</b><i style="height:10%;background:var(--g5)"></i></div></div>
+<div class="plab mono"><span>Title</span><span>Warm-up</span><span>Learn</span><span>I Do</span><span>We Do</span><span>You Do</span><span>Check</span><span>Exit</span></div></div></div>
+<div class="ch"><div class="num">iii.</div><div><h2>What's in the box</h2><p class="mono" style="margin:-8px 0 10px">Teacher wording · papers · assessments · code</p><table class="toc">
+<tr><td>Say lines in the Guide</td><td class="n">21,352 lines</td><td class="d">~161,000 words</td></tr><tr><td>Ask questions</td><td class="n">21,352 questions</td><td class="d">~120,000 words</td></tr><tr><td>Look for notes</td><td class="n">42,704 notes</td><td class="d">right answer + common mistake · ~317,000 words</td></tr>
+<tr><td>Warm-up and homework papers</td><td class="n">3,740 papers</td><td class="d">1,870 each</td></tr><tr><td>Exit papers</td><td class="n">712 papers</td><td class="d"></td></tr><tr><td>Problems on papers</td><td class="n">~47,000 problems</td><td class="d"></td></tr><tr><td>Assessment forms</td><td class="n">165 forms</td><td class="d">~5,650 problems · 1,236 pages with keys</td></tr>
+<tr><td>Code: JavaScript (player, tools, tests)</td><td class="n">~82,000 lines</td><td class="d"></td></tr><tr><td>Code: CSS (the look)</td><td class="n">~5,500 lines</td><td class="d"></td></tr><tr><td>Code: Python (builders and checkers)</td><td class="n">~157,000 lines</td><td class="d"></td></tr><tr><td>Lesson definitions</td><td class="n">~410,000 lines</td><td class="d">1,110 files, one per lesson</td></tr><tr><td>Built pages</td><td class="n">~1.45 M lines</td><td class="d">~5,950 pages · ~2.1 M lines in all</td></tr></table></div></div>
+<div class="ch" style="border-bottom:0"><div class="num">iv.</div><div><h2>How it was made</h2>
+<p class="quote">A classroom teacher made every teaching decision. Teams of Claude AI agents wrote, built, checked and fixed the pages, three to five at a time.</p>
+<table class="toc"><tr><td>Saved changes · 25 Sep – 6 Dec 2026</td><td class="n">3,402 changes</td><td class="d"></td></tr><tr><td>Active building time</td><td class="n">~104 h</td><td class="d"></td></tr><tr><td>AI agent time</td><td class="n">~300–450 h</td><td class="d"></td></tr><tr><td>Teacher direction and review</td><td class="n">~60–100 h</td><td class="d"></td></tr><tr><td>The same work by hand</td><td class="n">~3–5 person-years</td><td class="d">6–10 h per lesson, plus the player and tools</td></tr></table>
+<p class="mono" style="margin-top:22px">Figures counted 6 December 2026 · ~ marks an estimate</p></div></div>
+</div></body></html>
