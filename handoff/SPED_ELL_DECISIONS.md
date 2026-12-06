@@ -579,3 +579,11 @@ Every Steps run and every rewrite uses this style: a goal line, one short action
   1. "Only these problems": just the set's own problems, at the level shown;
   2. "Fill the page": the set's problems first, then similar problems of the same types and levels until the page is full.
   Both print with a matching answer key.
+
+## Steps for "fraction of an amount" (Tim, 6 Dec; do later)
+
+For problems like "1/4 of 16", the answer and Steps show a picture, not just the number. Use either of these:
+- a double bar: the top bar is 16, the bar under it is cut into 4 equal parts, each part says 4, and the asked-for part is highlighted;
+- a circle: 16 in the middle, cut into 4 equal parts, each part says 4, and one part is highlighted.
+
+Then write the answer, 4. This goes to the Steps job's fractions models (MODELS.md) when work resumes.
