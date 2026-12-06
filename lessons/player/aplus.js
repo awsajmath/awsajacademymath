@@ -1373,7 +1373,8 @@
       $$('#apTeach [data-ink]').forEach(b => b.classList.toggle('on', b.dataset.ink === m));
       penPopRender();
     }
-    // the pen rail (Tim, 6 Dec, layout C): one thin column at the left: Pointer, Pen, Magic pen, Zoom + −, Focus, Undo, Redo.
+    // the pen rail (Tim, 6 Dec, layout C): one thin column at the left: Pointer, Pen, Magic pen, Zoom + −, Focus, Undo, Redo,
+    // and Full screen at its foot.
     // The Pen and the Magic pen each carry their colour dot; tapped again, each opens ITS flyout: the colours, then the
     // same two sliders (Size, Transparency: same order, labels, style and range), then Eraser and Clear (both act at once;
     // Undo brings them back)
@@ -1405,6 +1406,8 @@
         '<hr>' + rb('zin', 'Zoom in (Ctrl + wheel, two fingers)', false, 'data-pa="zin"') + rb('zout', 'Zoom out', false, 'data-pa="zout"') +
         `<button class="ap-ib ap-rb${focusedNow() ? ' on' : ''}" type="button" data-pa="focus" aria-pressed="${focusedNow()}" ${view === 'slides' && !slideCells() ? 'disabled' : ''} title="Focus: zoom to the problem; again: the whole slide or page" aria-label="Focus">${ic('focus')}</button>` +
         '<hr>' + rb('undo', 'Undo (Ctrl+Z)', false, 'data-pa="undo"') + rb('redo', 'Redo (Ctrl+Y)', false, 'data-pa="redo"') +
+        // Full screen at the foot of the rail (Tim, 6 Dec: "at the bottom of the left railing"): the lesson in a new tab, full screen
+        `<button class="ap-ib ap-rb ap-rfs" type="button" data-pa="fs" title="Full screen: open the lesson full screen in a new tab" aria-label="Full screen">${ic('fs')}</button>` +
         `<div class="ap-fly ap-ui${flyOpen === 'magic' ? ' mg' : ''}"${flyOpen ? '' : ' hidden'}>${fly}</div>`;
       if (penPop._html !== html) { penPop.innerHTML = html; penPop._html = html; }
       penPop.querySelectorAll('[data-rk=pen], [data-rk=color]').forEach(b => b.classList.toggle('open', flyOpen === (b.dataset.rk === 'pen' ? 'pen' : 'magic')));
@@ -1446,6 +1449,7 @@
       }
       else if (k === 'zin' || k === 'zout') zoomHere(k === 'zin' ? 1.25 : 0.8);
       else if (k === 'focus') toggleFocus();
+      else if (k === 'fs') { if (window.AwsajFullLink) window.AwsajFullLink.open(); else { const f = $('#fs'); if (f) f.click(); } }
       if (rk) {
         const r = rk.dataset.rk, m = curInk();
         if (r === 'pen') { if (m === 'pen' || m === 'hl') flyOpen = flyOpen === 'pen' ? null : 'pen'; else { if (MG && MG.mode()) MG.off(); P.setTool('pen'); flyOpen = null; } own = 'pen'; }
