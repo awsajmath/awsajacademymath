@@ -244,3 +244,16 @@
 .hm-stations{min-height:72px;font-size:20px;font-weight:800;padding:0 18px;border:2px solid var(--ink);border-radius:16px}
 @media (max-width:900px){.sx-cols{grid-template-columns:1fr}.sx-top,.sx-body{padding-left:16px;padding-right:16px}}
 @media print{html.sx-open body>*:not(#maStationsHost){display:none!important}html.sx-open .sx{position:static}}
+/* sign up (Tim, 6 Dec): a name and the grades taught; several grades: a chip for each on Today */
+.hm-signup{align-items:flex-end}
+.hm-signup .hm-su-t{flex:1 1 100%}
+.hm-su-name,.hm-su-g{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600;color:var(--ink-2)}
+.hm-su-name{flex:1 1 220px}.hm-su-g{flex:2 1 380px}
+.hm-su-g small{font-weight:400}
+.hm-su-go{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.hm-name{font:inherit;font-size:18px;min-height:50px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line-2);background:var(--paper);color:var(--ink);width:100%;box-sizing:border-box}
+.hm-name:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hm-grades [data-active]{box-shadow:0 0 0 3px var(--paper),0 0 0 6px var(--ink)}
+.hm-gchips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.hm-gchips button{min-width:54px;min-height:50px;border-radius:12px;border:1.5px solid rgba(26,22,20,.25);font:inherit;font-size:20px;font-weight:800;cursor:pointer;opacity:.6}
+.hm-gchips button[aria-pressed="true"]{opacity:1;box-shadow:0 0 0 3px var(--paper),0 0 0 6px var(--ink)}
