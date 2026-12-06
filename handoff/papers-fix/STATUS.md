@@ -66,6 +66,23 @@ Audits: `python3 lessons/_kit/warmup/audit_answers.py` (39,439 items) and
 
 ## Tests (on the merge with origin/main)
 
-See the commit report; `paper_player_test.js` now also checks the G3 homework item 9 slot (no separate box, stacked,
+| Test | Result |
+|---|---|
+| menus | 110 passed, 0 failed |
+| lessonlist | 3,057 passed, 0 failed |
+| paper_player | 153 passed, 0 failed |
+| papers_land | 8,156 passed, 0 failed |
+| home | 167 passed, 0 failed |
+| guide_tabs | 660 passed, 0 failed |
+| probsteps | 242 passed, 0 failed |
+| fullscreen_link | 77 passed, 0 failed |
+| station_timer | 87 passed, 0 failed |
+| regen_buttons | 110 passed, 0 failed |
+| intervention_look | 88 passed, 0 failed |
+| check_guide3.py | 935 lessons, 21,352 slides, 0 failures |
+| escape_scan_test.py | 4,229 pages, 0 failed |
+| publish.py --check | passed |
+
+`paper_player_test.js` now also checks the G3 homework item 9 slot (no separate box, stacked,
 bar lined up, boxes 7 mm or more, the key writes 3 over 8), item 10 vertical, one page (paper and key), facts rows with
 no holes, and the warm-up paper's per-question Show answer.
