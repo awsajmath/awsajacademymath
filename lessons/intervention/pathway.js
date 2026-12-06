@@ -6,8 +6,23 @@
    classes as the grade level lesson list (home/lessonlist.css), in order top to bottom: the strand assessment (1 Before the
    unit), then one card per grade (2 First day: rung pre-assessment), one row per lesson (Sheet, Slides, Print, Group, HW,
    Parts and the paperclip), and 3 Last day · STOP (rung post-assessment); a grade marker on the left of each grade. */
+// each strand's card colour (Tim, 6 Dec: "color the 8 strands same/similar to the grade levels"): the grade cards' soft
+// fills (home GRADES colours) and one extra, a soft teal; dark ink on every fill (>= 5:1). [fill, ink, tint]. Used here (the
+// all-strands tiles, a strand page's title) and by the home page (index.html: the strand cards, a strand's title, the strand chips).
+window.AwsajStrandCol = window.AwsajStrandCol || {
+  'counting-place-value': ['#7A9AC2', '#1A1614', '#D5E1EF'],               // blue (Grade 3)
+  'addition-subtraction': ['#F2C8A0', '#1A1614', '#FAE7D2'],               // peach (PK4)
+  'multiplication-division-operations': ['#8B7FC0', '#1A1614', '#DCD7EE'], // violet (Grade 5)
+  'fractions-decimals-percentages': ['#F6C96A', '#1A1614', '#FFF1C9'],     // yellow (K)
+  'measurement': ['#9AB88B', '#1A1614', '#DDE8D3'],                        // sage (Grade 2)
+  'geometry': ['#E86A5C', '#1A1614', '#FADBD5'],                           // coral (Grade 1)
+  'statistics-data': ['#7FBFB4', '#1A1614', '#D6ECE8'],                    // teal (the extra)
+  'operations-algebra': ['#C291B8', '#1A1614', '#ECD7E7']                  // orchid (Grade 4)
+};
 (function () {
   'use strict';
+  const SC = id => window.AwsajStrandCol[id] || null;
+  const scStyle = id => { const c = SC(id); return c ? ` style="--sc:${c[0]};--sc-ink:${c[1]}"` : ''; };
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const P = {
     dots: 'M6 6h.01M12 6h.01M18 6h.01M6 12h.01M12 12h.01M18 12h.01M6 18h.01M12 18h.01M18 18h.01', plusminus: 'M7 4v8M3 8h8M14 17h7',
@@ -223,11 +238,11 @@
     const s = slug && pw.strands.find(x => x.id === slug);
     if (!s) {
       document.title = 'Intervention pathway';
-      main.innerHTML = top + `<h1>Intervention pathway</h1>` + banner + `<div class="pw-tiles">` + pw.strands.map(x => `<a class="pw-tile" href="${up}${x.id}/" data-strand="${x.id}">${ic(x.icon, 30)}<b>${esc(x.name)}</b><span>${x.rungs.reduce((a, r) => a + r.steps.filter(t => t.critical || t.connection).length, 0)} critical · ${x.rungs.reduce((a, r) => a + r.steps.length, 0)} in the full chain</span></a>`).join('') + `</div>`;
+      main.innerHTML = top + `<h1>Intervention pathway</h1>` + banner + `<div class="pw-tiles">` + pw.strands.map(x => `<a class="pw-tile${SC(x.id) ? ' sc' : ''}" href="${up}${x.id}/" data-strand="${x.id}"${scStyle(x.id)}>${ic(x.icon, 30)}<b>${esc(x.name)}</b><span>${x.rungs.reduce((a, r) => a + r.steps.filter(t => t.critical || t.connection).length, 0)} critical · ${x.rungs.reduce((a, r) => a + r.steps.length, 0)} in the full chain</span></a>`).join('') + `</div>`;
       return;
     }
     document.title = s.name + ' · Intervention pathway';
-    main.innerHTML = top + `<h1>${ic(s.icon, 32)} ${esc(s.name)}</h1><p class="pw-about">${esc(s.about)}</p>` + banner + '<div id="pwLadder"></div>';
+    main.innerHTML = top + `<h1 class="pw-sh${SC(s.id) ? ' sc' : ''}" data-strand-title="${esc(s.id)}"${scStyle(s.id)}>${ic(s.icon, 32)} ${esc(s.name)}</h1><p class="pw-about">${esc(s.about)}</p>` + banner + '<div id="pwLadder"></div>';
     const lad = document.getElementById('pwLadder');
     return mount(lad, { s, pw, by, AT, root: ROOT, strandHref: id => up + id + '/' }).then(() => {
       main.dataset.view = lad.dataset.view;     // the full-screen link and older readers look at #pw
