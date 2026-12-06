@@ -141,3 +141,18 @@ Start from near zero. Add these strands to coverage.py, build generators, same m
   3. Ask Tim to pick a whole-set bar design: C1, C2 or C3 (mockups on branch mockups-teach).
   4. Build the A1 whole-class fact routine.
 - First job after the break: the warm-up and problem buttons in their final design (SPED_ELL_DECISIONS.md "Warm-up and problem buttons, final design"). Change probmenu.js from one Options button to the 3 tiny icons; add the warm-up header gear and tap-to-magnify; build the A1-class fact routine.
+
+## Paused (Tim, 6 Dec, about 03:40 UTC)
+
+Tim said "stop and pause work now", and all jobs were stopped part way through.
+- **Done but not merged:** batch-6dec (3f2516bec). The jobs' own tests passed; it needs one full test run, then a push to main.
+- **Stopped mid-work, each in its own worktree:**
+  - steps-audit batch 3;
+  - regen-check (merging batch-6dec, Tim's answers);
+  - papers-fix-3 (the 18 two-page papers);
+  - assess-space-2 (centre pictures, header line);
+  - rewrite-wordprob (G2 word problems, first batch).
+- **On resume:**
+  1. Check that origin/main has not moved.
+  2. Run the full tests on batch-6dec and push it to main.
+  3. Resume each job by message from where it stopped, within the caps: 60% of each 5-hour window, weekly under 70%.
