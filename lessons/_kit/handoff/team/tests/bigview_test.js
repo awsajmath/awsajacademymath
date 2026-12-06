@@ -89,26 +89,60 @@ async function load(p, url, si) {
     await load(p, `lessons/${LESSONS[0]}/index.html?layout=aplus`);
     const wi = await p.evaluate(() => window.AwsajPlayer.slides.findIndex(s => s.dataset.sec === 'Warm-up' && s.querySelectorAll('.w4grid .wcell').length > 1));
     await p.evaluate(i => window.AwsajPlayer.nav.go(i), wi); await p.waitForTimeout(1200);
-    const st = () => p.evaluate(() => ({ foc: document.getElementById('stage').classList.contains('ap-focus'), pr: (document.querySelector('#apCam [data-cell="1"]') || {}).getAttribute ? document.querySelector('#apCam [data-cell="1"]').getAttribute('aria-pressed') : null }));
-    await p.click('#apCam [data-cell="1"]'); await p.waitForTimeout(900); const a = await st();
+    const st = () => p.evaluate(() => ({ foc: document.getElementById('stage').classList.contains('ap-focus'), pr: (document.querySelector('#apPen [data-pa="focus"]') || {}).getAttribute ? document.querySelector('#apPen [data-pa="focus"]').getAttribute('aria-pressed') : null }));
+    await p.evaluate(() => window.AwsajAplus.focusBox(1)); await p.waitForTimeout(900); const a = await st();   // the box (the camera column is gone, Tim 6 Dec)
     ok(a.foc && a.pr === 'true', `slides: Focus box 2 focuses it and shows pressed ${JSON.stringify(a)}`);
-    await p.click('#apCam [data-cell="1"]'); await p.waitForTimeout(900); const b2 = await st();
+    await p.click('#apPen [data-pa="focus"]'); await p.waitForTimeout(900); const b2 = await st();   // the pen rail's Focus
     ok(!b2.foc && b2.pr === 'false', `slides: a second press goes back to the whole slide ${JSON.stringify(b2)}`);
     for (const how of ['button', 'tap']) {
       await load(p, 'lessons/g3-understand-the-whole/index.html?layout=aplus', 1); await p.evaluate(() => window.AwsajPlayer.setMode('sheet')); await p.waitForTimeout(3000);
       const cam = () => p.evaluate(() => { const c = document.querySelector('#sheet .ap-cam') || document.querySelector('#sheet > div'), m = getComputedStyle(c).transform.match(/matrix\(([^,]+)/);
-        const f = document.querySelector('#apCam [data-cam="focus"]'); return { s: m ? +m[1] : 1, pr: f && f.getAttribute('aria-pressed') }; });
+        const f = document.querySelector('#apPen [data-pa="focus"]'); return { s: m ? +m[1] : 1, pr: f && f.getAttribute('aria-pressed') }; });
       const s0 = await cam();
-      if (how === 'button') await p.click('#apCam [data-cam="focus"]');
+      if (how === 'button') await p.click('#apPen [data-pa="focus"]');
       else { const pt = await p.evaluate(() => { const f = document.querySelector('#sheet iframe.hframe'), fr = f.getBoundingClientRect(), e = [...f.contentDocument.querySelectorAll('[data-q]')][1], r = e.getBoundingClientRect(), k = fr.width / f.offsetWidth;
           return { x: fr.left + (r.left + r.width * 0.3) * k, y: fr.top + (r.top + Math.min(r.height * 0.5, 25)) * k }; }); await p.mouse.click(pt.x, pt.y); }
       await p.waitForTimeout(1100); const s1 = await cam();
       ok(s1.s > s0.s * 1.3 && s1.pr === 'true' && s0.pr === 'false', `PDF view (${how}): focuses the problem and the Focus button shows pressed (${s0.s.toFixed(2)} ${s0.pr} -> ${s1.s.toFixed(2)} ${s1.pr})`);
-      await p.click('#apCam [data-cam="focus"]'); await p.waitForTimeout(1100); const s2 = await cam();
+      await p.click('#apPen [data-pa="focus"]'); await p.waitForTimeout(1100); const s2 = await cam();
       ok(Math.abs(s2.s - s0.s) < 0.05 && s2.pr === 'false', `PDF view (${how}): a second press on Focus goes back to the whole page (${s2.s.toFixed(2)} ${s2.pr})`);
-      await p.click('#apCam [data-cam="focus"]'); await p.waitForTimeout(1100); const s3 = await cam();
+      await p.click('#apPen [data-pa="focus"]'); await p.waitForTimeout(1100); const s3 = await cam();
       ok(s3.s > s0.s * 1.3 && s3.pr === 'true', `PDF view (${how}): a third press focuses again (${s3.s.toFixed(2)})`);
     }
+  }
+  // the PDF view's focus frame matches the problem's box (within 3 px), down the page and after a zoom-in and a
+  // sideways scroll (Tim, 6 Dec: K Homework Q6's frame sat ~30 px low, over the next section's bar)
+  {
+    await load(p, 'lessons/paper/?src=lessons/papers/k-subtraction-finding-the-difference/homework-core.json&layout=aplus');
+    await p.evaluate(() => window.AwsajPlayer.setMode('sheet')); await p.waitForTimeout(3500);
+    const off = () => p.evaluate(() => { const f = document.querySelector('.sfocus'); if (!f) return null; const q = f.dataset.q, fr = f.getBoundingClientRect();
+      const ifr = [...document.querySelectorAll('#sheet iframe.hframe')].find(x => x.contentDocument && x.contentDocument.querySelector(`[data-q="${q}"]`)); if (!ifr) return null;
+      const ir = ifr.getBoundingClientRect(), k = ir.width / ifr.offsetWidth, e = ifr.contentDocument.querySelector(`[data-q="${q}"]`).getBoundingClientRect(), pad = 7 * fr.width / (f.offsetWidth || fr.width);
+      return Math.max(Math.abs(fr.left + pad - ir.left - e.left * k), Math.abs(fr.top + pad - ir.top - e.top * k), Math.abs(fr.right - pad - ir.left - e.right * k), Math.abs(fr.bottom - pad - ir.top - e.bottom * k)); });
+    const qs = await p.evaluate(() => window.AwsajPlayer.sheetMap.map(m => m.q));
+    let worst = 0;
+    for (const q of qs) { await p.evaluate(q => window.AwsajPlayer.focusSheet(window.AwsajPlayer.sheetMap.find(m => m.q === q)), q); await p.waitForTimeout(120); worst = Math.max(worst, (await off()) ?? 99); }
+    ok(qs.length >= 6 && worst <= 3, `PDF view: the focus frame matches each problem's box (${qs.length} problems, worst ${worst.toFixed(1)} px)`);
+    await p.evaluate(q => window.AwsajPlayer.focusSheet(window.AwsajPlayer.sheetMap.find(m => m.q === q)), qs[5]); await p.waitForTimeout(300);
+    await p.click('#apCam [data-cam="in"], [data-pa="zin"]'); await p.waitForTimeout(450); await p.click('#apCam [data-cam="in"], [data-pa="zin"]'); await p.waitForTimeout(450);
+    const sb = await (await p.$('#sheet')).boundingBox(); await p.mouse.move(sb.x + sb.width / 2, sb.y + sb.height / 2); await p.mouse.wheel(300, 0); await p.waitForTimeout(800);
+    const o = await off();
+    ok(o != null && o <= 3, `PDF view: after a zoom-in and a sideways scroll the frame still matches Q6's box (${o && o.toFixed(1)} px)`);
+  }
+  // the Guide never shows an empty box under Supports (Tim, 6 Dec: G1 Homework sheet, Facts Q4 at Step 3 of 3 showed an
+  // empty "This problem" box with a stray "(" once the Concrete/visual card had moved up)
+  {
+    await load(p, 'lessons/paper/?src=lessons/papers/g1-find-a-half/homework-core.json&layout=aplus');
+    await p.evaluate(() => window.AwsajPlayer.setMode('sheet')); await p.waitForTimeout(3500);
+    const empties = async () => p.evaluate(() => { const gb = document.getElementById('guideBody'), s = gb && gb.querySelector(':scope > .g3sup'); if (!s) return -1; let n = 0;
+      for (let e = s.nextElementSibling; e && !e.matches('.g3more'); e = e.nextElementSibling) { const r = e.getBoundingClientRect(); if (r.height > 12 && getComputedStyle(e).display !== 'none' && (e.innerText || '').replace(/\s+/g, '').length <= 2) n++; }
+      return n; });
+    let bad = 0, seen = 0;
+    for (const qi of [0, 3, 8]) {
+      await p.evaluate(i => window.AwsajPlayer.focusSheet(window.AwsajPlayer.sheetMap[i]), qi); await p.waitForTimeout(500);
+      for (let st = 0; st <= 3; st++) { const e = await empties(); if (e >= 0) seen++; if (e > 0) bad++; await p.click('#guide .g3snext').catch(() => {}); await p.waitForTimeout(250); }
+    }
+    ok(seen > 0 && bad === 0, `Guide: no empty box between Supports and More help, at every step of 3 sheet problems (${bad} of ${seen} views had one)`);
   }
   ok(!errs.length, `no page errors (${errs.slice(0, 3).join(' | ')})`);
   await b.close();

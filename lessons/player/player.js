@@ -77,6 +77,7 @@
   <button data-tool="hl" title="Highlighter (H)">${LU('highlighter')}</button>
   <button data-tool="eraser" title="Eraser (E)">${LU('eraser')}</button>
   <button id="undo" title="Undo (Ctrl+Z)">${LU('undo-2')}</button>
+  <button id="redo" title="Redo (Ctrl+Y)">${LU('redo-2')}</button>
   <button id="clear" title="Clear ink on this slide or page">${LU('trash-2')}</button>
   <span class="sep"></span>
   <span id="lessonTools" hidden></span>
@@ -815,6 +816,47 @@
   const eraseR = () => SIZES.eraser[size] * penScale();
   const hit = (list, p, r) => list.filter(s => !s.p.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < r));
   let penAt = -1e9;                            // last time a stylus touched any canvas (a finger soon after is a palm)
+  /* ---------- Undo and Redo (Tim, 6 Dec): one history for the pen, the eraser, Clear and the Magic pen (magic.js pushes
+     its marks here too). Each entry belongs to the surface it was made on (this slide, a You Do pop-up, the PDF view, the
+     Steps view, the Regenerate pop-up): Undo and Redo act on the surface shown now. One eraser drag or one Clear is one
+     entry (its pen ink and its Magic marks together), so one Undo brings it all back. ---------- */
+  const H = { u: [], r: [] };
+  let hGrp = null;                             // an eraser drag or a Clear: what is pushed meanwhile is one entry
+  function hscope() {
+    if (inkOv) return 'steps';
+    if (rgInk()) return 'rg';
+    if (mode === 'sheet') return 'sheet';
+    return pop >= 0 ? 's' + cur + ':y' + pop : 's' + cur;
+  }
+  function hpush(undo, redo, live) {
+    const sc = hscope(), x = { undo, redo, live }, last = H.u[H.u.length - 1];
+    if (hGrp && last && last.grp === hGrp && last.sc === sc) last.list.push(x);
+    else H.u.push({ sc, grp: hGrp, list: [x] });
+    H.r = H.r.filter(e => e.sc !== sc);        // a new change here: what was undone here can no longer come back
+    if (H.u.length > 400) H.u.shift();
+  }
+  function hstep(back) {
+    const from = back ? H.u : H.r, to = back ? H.r : H.u, sc = hscope();
+    for (let i = from.length - 1; i >= 0; i--) {
+      const e = from[i]; if (e.sc !== sc) continue;
+      from.splice(i, 1);
+      if (!e.list.some(x => !x.live || x.live())) continue;     // its page or pop-up is gone: the one before it
+      const l = back ? e.list.slice().reverse() : e.list;
+      l.forEach(x => { if (!x.live || x.live()) { try { (back ? x.undo : x.redo)(); } catch (er) { } } });
+      e.grp = null; to.push(e); return true;
+    }
+    return false;
+  }
+  const hasHist = back => (back ? H.u : H.r).some(e => e.sc === hscope());
+  window.addEventListener('pointerdown', () => { if (tool === 'eraser') hGrp = {}; }, true);
+  ['pointerup', 'pointercancel'].forEach(t => window.addEventListener(t, () => { if (hGrp) setTimeout(() => { hGrp = null; }, 0); }));
+  // the ink of the surface shown now: { get, set, redraw, save }
+  function inkSurf() {
+    if (inkOv) { const o = inkOv; return { get: () => o.get() || [], set: l => o.set(l), redraw: () => o.redraw(), save: () => o.save() }; }
+    const rg = rgInk(); if (rg) return { get: () => rg._ink, set: l => { rg._ink = l; }, redraw: () => rg._redraw(), save: () => { } };
+    if (mode === 'sheet') { const p = lastSheetPage; return { get: () => sheetInk[p] || [], set: l => { sheetInk[p] = l; }, redraw: () => redrawSheetPage(p), save: () => store('sheet', sheetInk) }; }
+    const k = inkKey(); return { get: () => strokes[k] || [], set: l => { strokes[k] = l; }, redraw, save: () => store('ink', strokes) };
+  }
   function bindInk(cv, getList, setList, redrawFn, k, save) {
     let drawing = null, act = null, raf = 0, drawn = 0;
     const fingers = new Map();                // touch pointers down now (two on the sheet: scroll it)
@@ -828,7 +870,7 @@
     };
     const cancel = () => { if (drawing && !drawing.erase) { setList(getList().filter(s => s !== drawing)); redrawFn(); } drawing = null; act = null; };
     cv.addEventListener('pointerdown', e => {
-      if (tool === 'point') return;
+      if (tool === 'point' || spaceDown) return;           // Space held: the drag moves the page (aplus.js)
       e.preventDefault();
       if (e.pointerType === 'pen') penAt = performance.now();
       if (e.pointerType === 'touch') {
@@ -846,7 +888,7 @@
       try { cv.setPointerCapture(e.pointerId); } catch (x) { }
       act = { id: e.pointerId, type: e.pointerType, t: performance.now() };
       const p = pos(e);
-      if (tool === 'eraser') { setList(hit(getList(), p, eraseR() * k)); redrawFn(); drawing = { erase: true }; return; }
+      if (tool === 'eraser') { const before = getList().slice(); setList(hit(getList(), p, eraseR() * k)); redrawFn(); drawing = { erase: true, before }; return; }
       drawing = newStroke(p, k); drawn = 0; const l = getList(); l.push(drawing); setList(l); onDraw(cv); frame();
     });
     cv.addEventListener('pointermove', e => {
@@ -870,8 +912,15 @@
       if (!act || e.pointerId !== act.id) return;
       if (raf) { cancelAnimationFrame(raf); raf = 0; }
       if (drawing && !drawing.erase) redrawFn();
-      act = null; if (drawing) { drawing = null; save(); }
+      act = null; if (drawing) { const d = drawing; drawing = null; save(); remember(d); }
     };
+    // Undo and Redo: a stroke drawn, or the strokes one eraser drag rubbed out
+    function remember(d) {
+      const put = l => { setList(l); redrawFn(); save(); };
+      if (d.erase) { const after = getList().slice(); if (after.length !== d.before.length) hpush(() => put(d.before.slice()), () => put(after.slice())); return; }
+      if (!getList().includes(d)) return;
+      hpush(() => put(getList().filter(s => s !== d)), () => { const l = getList().filter(s => s !== d); l.push(d); put(l); });
+    }
     cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
     cv.addEventListener('lostpointercapture', e => { if (act && e.pointerId === act.id) end(e); });
     // no long-press menu, no browser gestures on the ink
@@ -917,7 +966,7 @@
 <button data-p="hl" title="Highlighter (H)">${LU('highlighter')}</button><button data-p="eraser" title="Eraser (E)">${LU('eraser')}</button>` +
     PCOL.map(c => `<button class="pc" data-c="${c}" title="Pen color" style="--c:${c}"><i></i></button>`).join('') +
     `<button data-p="size" title="Pen size: thin, medium, thick ([ and ])"><i class="psz"></i></button><button data-p="undo" title="Undo (Ctrl+Z)">${LU('undo-2')}</button>
-<button data-p="clear" title="Clear the ink here">${LU('trash-2')}</button><button data-p="flip" title="Move this palette to the other side">${LU('arrow-left-right')}</button>`;
+<button data-p="redo" title="Redo (Ctrl+Y)">${LU('redo-2')}</button><button data-p="clear" title="Clear all the ink and Magic marks here (Undo brings them back)">${LU('trash-2')}</button><button data-p="flip" title="Move this palette to the other side">${LU('arrow-left-right')}</button>`;
   document.body.appendChild(pal);
   const touchy = () => { try { return matchMedia('(any-pointer: coarse)').matches || navigator.maxTouchPoints > 0; } catch (e) { return false; } };
   var palSide = (() => { try { return localStorage.getItem('awsajPlayer:palSide') === 'r' ? 'r' : 'l'; } catch (e) { return 'l'; } })();
@@ -935,6 +984,7 @@
     const a = b.dataset.p;
     if (a === 'size') setSize((size + 1) % 3);
     else if (a === 'undo') $('undo').click();
+    else if (a === 'redo') $('redo').click();
     else if (a === 'clear') $('clear').click();
     else if (a === 'flip') { palSide = palSide === 'r' ? 'l' : 'r'; try { localStorage.setItem('awsajPlayer:palSide', palSide); } catch (x) { } }
     else setTool(a);
@@ -945,23 +995,28 @@
   syncPal();
   // another view's own ink (probsteps.js: the steps view keeps its ink per step): Undo and Clear act on it while it is set
   let inkOv = null;
-  const ovUndo = () => { const l = inkOv.get() || []; l.pop(); inkOv.set(l); inkOv.redraw(); inkOv.save(); };
-  const ovClear = () => { inkOv.set([]); inkOv.redraw(); inkOv.save(); };
   // the PDF view's Regenerate pop-up (regenbtns.js #rgpop) has its own ink: while it is open, Undo and Clear act on it
   // (Tim, 6 Dec: Clear left its strokes, and asked to clear the sheet page under it instead)
   const rgInk = () => { const o = document.getElementById('rgpop'); return o && !o.hidden && Array.isArray(o._ink) && typeof o._redraw === 'function' ? o : null; };
+  // Undo: the last change here (a stroke, an eraser drag, a Clear, a Magic mark); with nothing in the history (ink from
+  // before a reload) the last stroke here. Redo: what Undo took back.
   $('undo').onclick = () => {
-    if (inkOv) return ovUndo();
-    const rg = rgInk(); if (rg) { rg._ink.pop(); rg._redraw(); return; }
-    if (mode === 'sheet') { (sheetInk[lastSheetPage] || []).pop(); redrawSheetPage(lastSheetPage); store('sheet', sheetInk); }
-    else { (strokes[inkKey()] || []).pop(); redraw(); store('ink', strokes); }
+    if (hstep(true)) return;
+    const sf = inkSurf(), l = sf.get(), s = l[l.length - 1]; if (!s) return;
+    const put = x => { sf.set(x); sf.redraw(); sf.save(); };
+    put(l.slice(0, -1));
+    H.r.push({ sc: hscope(), list: [{ undo: () => put(sf.get().filter(x => x !== s)), redo: () => put(sf.get().concat([s])) }] });
   };
+  $('redo').onclick = () => { hstep(false); };
+  // Clear (the clear basket): everything here goes at once, no question (Tim, 6 Dec); Undo brings it back
   $('clear').onclick = () => {
-    if (inkOv) return ovClear();
-    const rg = rgInk(); if (rg) { rg._ink = []; rg._redraw(); return; }
-    if (mode === 'sheet') { const p = visiblePage(); if (!confirm('Clear all marks on sheet page ' + (p + 1) + '?')) return; sheetInk[p] = []; redrawSheetPage(p); store('sheet', sheetInk); return; }
-    if (pop >= 0) { strokes[inkKey()] = []; redraw(); store('ink', strokes); return; }
-    strokes[cur] = []; pieces[cur] = []; redraw(); renderPieces(); store('ink', strokes); store('pieces', pieces);
+    hGrp = {}; setTimeout(() => { hGrp = null; }, 0);   // magic.js clears its marks in this same click: one entry
+    if (!inkOv && !rgInk() && mode === 'sheet') lastSheetPage = visiblePage();
+    const sf = inkSurf(), was = sf.get().slice();
+    const k = cur, slide = !inkOv && !rgInk() && mode !== 'sheet' && pop < 0, wasP = slide ? (pieces[k] || []).slice() : [];
+    const put = (l, pc) => { sf.set(l); if (slide) { pieces[k] = pc; renderPieces(); store('pieces', pieces); } sf.redraw(); sf.save(); };
+    put([], []);
+    if (was.length || wasP.length) hpush(() => put(was.slice(), wasP.slice()), () => put([], []));
   };
   $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : pop >= 0 ? stepPop(-1) : show(cur - 1);
   $('next').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() + 1) : pop >= 0 ? stepPop(1) : (revealNext() || show(cur + 1));
@@ -1927,10 +1982,16 @@
     const pg = sheetPages[i], fr = pg && pg.el.querySelector('.hframe'), d = fr && fr.contentDocument;
     const page = d && d.querySelector('.page'); if (!page) return;
     const pr = page.getBoundingClientRect(); if (!pr.height || !pr.width) return;
+    // the map is in shares of the sheet page's box (pg.el: the frame, sheetSpotAt), so each problem is measured where it
+    // shows on screen: the frame's scale and offset inside pg.el (Tim, 6 Dec: the K Homework Q6 frame sat ~30 px low)
+    const ir = fr.getBoundingClientRect(), hr = pg.el.getBoundingClientRect(), k = fr.offsetWidth ? ir.width / fr.offsetWidth : 0;
+    const out = k && hr.width && hr.height;
     let moved = false;
     page.querySelectorAll('[data-q]').forEach(el => {
       const r = el.getBoundingClientRect(); if (!r.height) return;
-      const q = el.dataset.q, v = { t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width };
+      const q = el.dataset.q, v = out
+        ? { t: (ir.top + r.top * k - hr.top) / hr.height, b: (ir.top + r.bottom * k - hr.top) / hr.height, l: (ir.left + r.left * k - hr.left) / hr.width, r: (ir.left + r.right * k - hr.left) / hr.width }
+        : { t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width };
       let m = SMAP.find(x => x.p === i && x.q === q && !x._seen) || SMAP.find(x => x.q === q && !x._seen && !x._html);
       if (!m) { m = { q, p: i }; SMAP.push(m); }
       m._seen = true;
@@ -2501,6 +2562,14 @@
   }
 
   /* ---------- keys ---------- */
+  // Space: held down, a drag moves the page (the pen stays on; Tim, 6 Dec); tapped, the next slide or page as before
+  var spaceDown = false, spaceUsed = false;
+  document.addEventListener('keyup', e => {
+    if (e.key !== ' ' || !spaceDown) return;
+    spaceDown = false; document.body.classList.remove('space-pan'); e.preventDefault();
+    if (!spaceUsed && !['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) $('next').click();
+  });
+  window.addEventListener('blur', () => { spaceDown = false; document.body.classList.remove('space-pan'); });
   document.addEventListener('keydown', e => {
     if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
     if ($('fbm').classList.contains('open')) { if (e.key === 'Escape') $('fbm').classList.remove('open'); return; }
@@ -2508,13 +2577,15 @@
     // a slide with no problems moves to the next or last slide. Space, Page Up and Page Down still move a slide or page.
     if (['ArrowRight', 'ArrowDown'].includes(e.key)) { e.preventDefault(); arrowStep(1); }
     else if (['ArrowLeft', 'ArrowUp'].includes(e.key)) { e.preventDefault(); arrowStep(-1); }
-    else if (['PageDown', ' '].includes(e.key)) { e.preventDefault(); $('next').click(); }
+    else if (e.key === ' ') { e.preventDefault(); if (!e.repeat) { spaceDown = true; spaceUsed = false; document.body.classList.add('space-pan'); } }
+    else if (e.key === 'PageDown') { e.preventDefault(); $('next').click(); }
     else if (e.key === 'PageUp') $('prev').click();
     else if (e.key === 'p') setTool('pen'); else if (e.key === 'h') setTool('hl'); else if (e.key === 'e') setTool('eraser');
     else if (e.key === 'Escape') { if (!closePop()) setTool('point'); }
     else if (e.key === 'Enter' && mode === 'slides' && popList().length) { e.preventDefault(); $('pkBig').click(); } else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
     else if (e.key === 'f') $('fs').click(); else if (e.key === 'a') ansToggle();
     else if (e.key === 's') $('modeBtn').click(); else if (e.key === 'g') toggleGuide(); else if (e.key === 'k') openFb(); else if (e.key === 'x') extraPractice();
+    else if ((e.key === 'y' || e.key === 'Z') && (e.ctrlKey || e.metaKey)) { e.preventDefault(); $('redo').click(); }
     else if (e.key === 'z' && (e.ctrlKey || e.metaKey)) $('undo').click();
     else if (e.key === '[') setSize(size - 1); else if (e.key === ']') setSize(size + 1);
   });
@@ -2539,7 +2610,7 @@
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'dock.js'; document.body.appendChild(sc);
   }
   // 🪄 magic colour and ✨ magic answer pen tools (magic.js, magic.css)
-  Object.assign(window.AwsajPlayer, { setTool, tool: () => tool });
+  Object.assign(window.AwsajPlayer, { setTool, tool: () => tool, spaceDown: () => spaceDown, spaceUse: () => { spaceUsed = true; } });
   if (PLAYER_DIR && !window.AwsajMagic) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'magic.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'magic.js'; document.body.appendChild(sc); }
   // nav.js (Contents and Print, lessons/README.md): go to a slide (and pick a problem on it), or to a problem on the sheet
@@ -2547,6 +2618,7 @@
   Object.assign(window.AwsajPlayer, { aplus: APLUS, setMode, show, setPick, step: d => arrowStep(d), pick: () => pick, popOpen: () => pop >= 0,
     openPop, closePop, openGen, fitPop: () => fitPop(), btnCol: sec => btnCol(sec), refit: () => { try { fitSlide(slides[cur]); } catch (e) { } }, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
+    hist: { push: hpush, undo: () => hstep(true), redo: () => hstep(false), can: hasHist, scope: hscope },
     inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; } }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
     answer: { has: ansHas, shown: ansShown, toggle: ansToggle, sync: () => syncAns() },
     color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });

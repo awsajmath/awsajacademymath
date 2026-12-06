@@ -266,7 +266,7 @@
     AP = window.AwsajAplus;
     if (!AP || typeof AP.frame !== 'function' || AP.frame._sq) return;
     const cs = getComputedStyle(root);
-    base = { h: parseFloat(cs.getPropertyValue('--ap-hdr')) || 64, b: parseFloat(cs.getPropertyValue('--ap-bar')) || 92 };
+    base = { h: parseFloat(cs.getPropertyValue('--ap-hdr')) || 64, b: (v => isNaN(v) ? 92 : v)(parseFloat(cs.getPropertyValue('--ap-bar'))) };
     origFrame = AP.frame;
     AP.frame = (h, b) => { base = { h, b }; frame(); };
     AP.frame._sq = 1;

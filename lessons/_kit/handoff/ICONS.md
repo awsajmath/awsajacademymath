@@ -47,6 +47,7 @@ typographic arrows inside link text ("OPEN ↗", "↓ HANDBOOK"); the old (beta-
 | Bar: Color (magic color) | drawn wand (🪄 in the classic bar) | `paintbrush` (pink) |
 | Bar: Reveal (magic answer) | drawn sparkles (✨ in the classic bar) | `scan-eye` (gold) |
 | Bar: Undo | drawn arrow | `undo-2` |
+| Bar: Redo (Tim, 6 Dec) | none | `redo-2` |
 | Bar: Tidy | drawn arrows in a corner | `shrink` |
 | Bar: All tools, tool fallback | drawn case | `toolbox` |
 | Bar: Feedback, menus: Feedback | drawn bubble | `message-square` |
