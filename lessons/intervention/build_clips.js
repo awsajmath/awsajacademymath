@@ -74,9 +74,11 @@ const ONLY = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
     await p.waitForTimeout(40);
     const R = await p.evaluate(pr => {
       const P = document.querySelector('[data-respanel]'); if (!P) return null;
-      // the MW4K (WR4K) sheets, from the same list the panel's MW4K button opens: [title, link, answer key link, grade]
+      // the MW4K (WR4K) sheets, from the same list the panel's MW4K button opens, with everything its page previews need
+      // (home/wsprev.js, the code both paperclips use): {i: Drive file id (thumbnail, preview, link), t: title, g: grade,
+      // k: answer key Drive id, n: the note on how it fits, c: "a" activity / "w" loose fit}
       const W = typeof wsFind === 'function' ? wsFind(pr.gradeId, pr.unitName, pr.title) : null;
-      const wl = l => (l || []).map(e => { const s = WSD.s[typeof e === 'number' ? e : e[0]]; return s ? [s[1], resFileUrl(s[0]), s[3] ? resFileUrl(s[3]) : '', s[2] || ''] : null; }).filter(Boolean);
+      const wl = l => (l || []).map(e => AwsajWs.sheet(e, WSD.s)).filter(Boolean);
       const ws = W ? { c: wl(W.c), p: wl(W.p), r: wl(W.r) } : null;
       const head = P.firstElementChild, sub = head ? (head.querySelector('.mono') || {}).textContent || '' : '';
       const body = P.children[1];
