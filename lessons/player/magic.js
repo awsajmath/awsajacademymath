@@ -938,7 +938,9 @@
   }
   const probAns = (S, p) => { try { return S.kind === 'sheet' ? sheetAns(p) : slideAns({ kind: S.kind }, p); } catch (e) { return ''; } };
   // a paper's student view (paper.js): Show answer opens the key view at this question, the answer shown there
-  const keyUrl = () => { const pp = L.paper; return pp && !pp.key && pp.keyUrl && !isSheet() ? pp.keyUrl : ''; };
+  // (not when the question slide carries its own answer line, as a warm-up paper's .pp-wans does: that line shows)
+  const ownLine = () => { const sec = slides[cur()]; return !!(sec && sec.querySelector('.answer')); };
+  const keyUrl = () => { const pp = L.paper; return pp && !pp.key && pp.keyUrl && !isSheet() && !ownLine() ? pp.keyUrl : ''; };
   const onQuestion = () => { const sec = slides[cur()]; return !!sec && sec.dataset.sec === 'Question'; };
   function ansHas() {
     if (keyUrl()) return onQuestion();

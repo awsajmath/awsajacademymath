@@ -129,7 +129,8 @@ const VIEW = () => {
       let v = await p.evaluate(VIEW);
       const small = r[0] < 640 || r[1] < 420;
       ok(small && v && v.st.mode === 'popup' && await p.evaluate(() => !!document.querySelector('#pspop .ps-layer')), `${tag}: a small problem (${r.join(' x ')} px) plays in the pop-up (${smq}: ${v && v.st.mode})`);
-      const big = await p.evaluate(() => { const r = document.querySelector('#pspop .ps-layer').getBoundingClientRect(); return r.width > innerWidth * 0.8 && r.height > innerHeight * 0.8; });
+      // the screen less the bars the pop-up leaves free at the bottom (tool bar, sequence timeline) and top
+      const big = await p.evaluate(() => { const r = document.querySelector('#pspop .ps-layer').getBoundingClientRect(), f = document.getElementById('pspop').getBoundingClientRect(); return r.width > innerWidth * 0.8 && r.height > f.height * 0.9 && f.height > innerHeight * 0.6; });
       ok(big, `${tag}: the pop-up fills the screen`);
       await p.click('#pspop .ps-next'); await wait(250);
       if (SHOTS && !popShot && lay === 'aplus') { popShot = true; await wait(600); await p.screenshot({ path: path.join(SHOTS, '8-steps-popup-small.png') }); }

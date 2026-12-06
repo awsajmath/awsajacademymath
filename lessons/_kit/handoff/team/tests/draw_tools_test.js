@@ -249,13 +249,20 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
       ok(n === 1, `${T}: an answer box on the sheet is filled (${n})`);
     } else ok(false, `${T}: a sheet answer box`);
     // Regenerate over the PDF view: its card takes Magic color
-    await p.waitForFunction(() => document.querySelectorAll('#sheet .rgb').length > 0, null, { timeout: 15000 }).catch(() => { });
-    const sq = await p.evaluate(() => { const c = document.querySelector('#sheet .rgb'); return c && c.dataset.q; });
+    // (Same is in the problem's corner button, probmenu.js; before it, the .rgb buttons)
+    await p.waitForFunction(() => document.querySelectorAll('.pm.pm-sheet[data-items~="same"], #sheet .rgb').length > 0, null, { timeout: 15000 }).catch(() => { });
+    const sq = await p.evaluate(() => { const c = document.querySelector('.pm.pm-sheet[data-items~="same"]') || document.querySelector('#sheet .rgb'); return c && c.dataset.q; });
     if (sq) {
       await p.evaluate(q => { const m = (window.AwsajPlayer.sheetMap || []).find(x => x.q === q); if (m) window.AwsajPlayer.nav.sheet(m); }, sq); await wait(1500);
-      const ss = `#sheet .rgb[data-q="${sq}"]`;
-      if (await p.$(ss + '.rgb-fold')) { await p.click(ss + ' .rgb-more'); await wait(250); }
-      await p.click(`${ss} [data-rg="same"]`); await wait(2500);
+      const pm = `.pm.pm-sheet[data-q="${sq}"]`;
+      if (await p.$(pm)) {
+        if (!(await p.$(pm + '.open'))) { await p.click(pm + ' > .pm-b'); await wait(300); }
+        await p.click(`${pm} [data-pm="same"]`); await wait(2500);
+      } else {
+        const ss = `#sheet .rgb[data-q="${sq}"]`;
+        if (await p.$(ss + '.rgb-fold')) { await p.click(ss + ' .rgb-more'); await wait(250); }
+        await p.click(`${ss} [data-rg="same"]`); await wait(2500);
+      }
       if (!(await p.evaluate(() => window.AwsajMagic.mode() === 'color'))) { await p.click('#sbar [data-sb=mgcolor]'); await wait(300); }
       const tgt = await p.evaluate(() => { const i = document.querySelector('#rgpop .rgp-i'); const e = [...i.querySelectorAll('.rg-jb, .rg-dc, .rg-ch, svg rect, svg circle')].find(x => x.getBoundingClientRect().width > 10);
         const r = (e || i).getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
@@ -326,13 +333,15 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
         if (!s.key) continue;
         withKey++; if (s.off) { off++; bad.push(i + 1); continue; }
         await p.click('#sbar [data-sb=answer]'); await wait(250);
-        const shown = await p.evaluate(() => { const sec = document.querySelector('#stage section.on'), a = sec.querySelector('.answer'); return (a && !a.hidden) || sec.getAttribute('data-mg-rev') === '1'; });
+        const shown = await p.evaluate(() => { const sec = document.querySelector('#stage section.on'), a = sec.querySelector('.answer');
+          if (sec.dataset.wans) return sec.querySelectorAll('.wcell.wshow').length === 1 ? 'one' : false;   // a Warm-up slide (warmans.js): one problem's answer per press
+          return (a && !a.hidden) || sec.getAttribute('data-mg-rev') === '1'; });
         const word = await p.$eval('#sbar [data-sb=answer]', e => e.textContent);
-        if (shown && /Hide answer/.test(word)) works++;
+        if (shown === 'one' || (shown && /Hide answer/.test(word))) works++; else bad.push('works:' + (i + 1));
         await p.click('#sbar [data-sb=answer]'); await wait(200);
       }
       ok(withKey > 5 && off === 0, `${T}: ${les}: on every slide with an answer (${withKey} slides, off on ${off}: ${bad})`);
-      ok(works === withKey, `${T}: ${les}: it shows the answer and says Hide answer (${works} of ${withKey})`);
+      ok(works === withKey, `${T}: ${les}: it shows the answer and says Hide answer (${works} of ${withKey}) ${bad}`);
       // the PDF view: each sheet page with an answer
       await p.evaluate(() => window.AwsajPlayer.setMode('sheet')); await wait(3000);
       const pages = await p.evaluate(() => document.querySelectorAll('#sheet .spage').length);
