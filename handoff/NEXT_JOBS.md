@@ -206,6 +206,6 @@ Tim OK'd the PK4/K assessment pictures up to 11 mm smaller.
 - Build on pen-sidebar after merging textsize-dots. Fix fb2_feedback_test. Run the full test list.
 
 ### Page numbers on printed student pages (Tim, 6 Dec): style B
-- A big white number in a blue circle (about 12 mm, #2b6cb0) at the bottom right, with a small "of N" beside it. Do not resize anything else.
+- A big white number in a blue circle (about 12 mm, #2b6cb0) at the bottom right, with NO "of N" (Tim: take it out). Do not resize anything else.
 - Applies to student sheets, practice papers and homework (the .pfoot .pn "Page n of N"), then re-print the PDFs.
 - Mockup CSS: scratchpad pn/m.js; shots pn-B.png.

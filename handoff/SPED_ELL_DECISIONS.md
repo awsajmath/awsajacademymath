@@ -601,4 +601,4 @@ In every problem box (slides, warm-ups, Checks and the big view), the picture ta
 - No bottom menu: its remaining buttons are an icon row at the foot of the right panel (mockup A). Thin timeline strip kept.
 - Text size: an "Aa" slider (100-160%) on the right panel, one setting for all lessons.
 - PDF progress: the top lesson nav circles. Focus = current ring, earlier = done, ink = done for that one and all before it, tapping a circle focuses its problem.
-- Printed student pages: page number = big white number in a blue circle, bottom right, plus 'of N' (style B).
+- Printed student pages: page number = big white number in a blue circle, bottom right, number only, no "of N" (style B).
