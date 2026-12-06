@@ -6,7 +6,8 @@
    ✨ Magic answer: tap an empty answer box (a write-in box, a number-track box, a choice) and its answer appears in it;
       tap it again to hide it. Choices: the correct one(s) get a ring.
    Both are overlays on the page on screen (the lesson files never change). Clear (🗑) removes them from the slide or
-   sheet page, Undo (↶) takes back the last one. Nothing is saved.
+   sheet page at once (no question, Tim 6 Dec); Undo (↶) takes back the last mark, eraser drag or Clear, Redo (↷) does it
+   again: one history with the pen (player.js P.hist). Nothing is saved.
    Answers come from the page itself: the sheet's data-an on its boxes (render_sheet2.annotate_answers), otherwise the
    problem's answer on the slides (the "Answer:" line, the answer slides, LESSON.warm4), matched to the problem's boxes
    in order (the same rule as annotate_answers). Loaded by player.js; window.AwsajMagic.audit() counts the coverage. */
@@ -22,8 +23,8 @@
   const SHAPES = 'rect,circle,ellipse,polygon,path';
   let mode = null;                           // null, 'color' or 'answer'
   let col = (() => { try { const c = localStorage.getItem('awsajPlayer:magicColor'); return COLORS.some(x => x[0] === c) ? c : COLORS[0][0]; } catch (e) { return COLORS[0][0]; } })();
-  // Transparency (Tim, 5 Dec, night): 0 to 80 %, remembered on this device; 0 is a solid fill, as before
-  const T_MAX = 80;
+  // Transparency (Tim, 5 Dec, night): 0 to 90 % (was 80; the pen's range since layout C), remembered on this device; 0 is a solid fill, as before
+  const T_MAX = 90;               // the same Transparency range as the pen (Tim, 6 Dec, layout C)
   let trans = (() => { try { const v = localStorage.getItem('awsajPlayer:magicT'); return v === null || isNaN(+v) ? 0 : Math.max(0, Math.min(T_MAX, +v)); } catch (e) { return 0; } })();
   const alpha = () => Math.round((1 - trans / 100) * 100) / 100;
   function setTrans(v) { trans = Math.max(0, Math.min(T_MAX, Math.round(+v) || 0)); try { localStorage.setItem('awsajPlayer:magicT', String(trans)); } catch (e) { } }
@@ -138,13 +139,6 @@
   const cur = () => { try { return P.nav.cur(); } catch (e) { return slides.findIndex(s => s.classList.contains('on')); } };
   const popIdx = () => { const m = (($('ydhead') || {}).textContent || '').match(/You Do (\d+) of/); return m ? +m[1] - 1 : -1; };
   const rgOpen = () => { const o = $('rgpop'); return o && !o.hidden ? o.querySelector('.rgp-i') : null; };
-  function scopeOf(ctx) { return ctx.kind === 'rg' ? 'rg' : ctx.kind === 'steps' ? 'steps' : ctx.kind === 'sheet' ? 'sheet' : ctx.kind === 'pop' ? 's' + cur() + ':p' + popIdx() : 's' + cur(); }
-  function scopeNow() {
-    if (stepsOpen()) return 'steps';
-    if (rgOpen()) return 'rg';
-    if (pmode() === 'sheet') return 'sheet';
-    const pop = $('ydpop'); return pop && !pop.hidden ? 's' + cur() + ':p' + popIdx() : 's' + cur();
-  }
 
   /* ---------- taps: act on pointerup of a short, still press (a drag still scrolls the sheet) ---------- */
   let down = null, swallow = null;
@@ -180,38 +174,13 @@
     if (near || !(e.target.closest && e.target.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, .pm, .rgp-head, .ps-head'))) { e.stopPropagation(); e.preventDefault(); }
   }, true);
 
-  /* ---------- history (Undo) ---------- */
-  const hist = [];                           // { scope, t, undo }
-  const inkT = {};                           // last pen stroke time per scope: Undo takes back whichever came last
-  function push(ctx, undo) { hist.push({ scope: scopeOf(ctx), t: performance.now(), undo }); }
-  window.addEventListener('pointerdown', e => {
-    if (document.body.classList.contains('inking') && e.target && e.target.matches && e.target.matches('#ink, canvas.sink')) inkT[scopeNow()] = performance.now();
-  }, true);
+  /* ---------- history (Undo and Redo): the player's one history for the pen and the Magic pen (player.js P.hist) ---------- */
+  // push(ctx, live, undo, redo): live() says the mark's page or pop-up is still there
+  function push(ctx, live, undo, redo) { try { P.hist.push(undo, redo, live); } catch (e) { } }
   const stepsOpen = () => { try { return !!(window.AwsajSteps && window.AwsajSteps.state().open); } catch (e) { return false; } };
-  const isUndo = e => e.target && e.target.closest && e.target.closest('#undo') && !stepsOpen();   // the steps view: the player undoes its ink
   const isClear = e => e.target && e.target.closest && e.target.closest('#clear');
-  window.addEventListener('click', e => {
-    if (!isUndo(e)) return;
-    const sc = scopeNow();
-    for (let i = hist.length - 1; i >= 0; i--) {
-      const h = hist[i]; if (h.scope !== sc) continue;
-      if ((inkT[sc] || 0) > h.t) return;     // the pen stroke is newer: the player undoes it
-      hist.splice(i, 1); e.stopPropagation(); e.preventDefault(); h.undo(); return;
-    }
-  }, true);
-  // Clear: the player asks first on a sheet page; the marks go only if it was a yes
-  let asked = null, realConfirm = null;
-  window.addEventListener('click', e => {
-    if (!isClear(e)) return;
-    asked = null; realConfirm = window.confirm;
-    window.confirm = m => { const r = realConfirm.call(window, m); asked = r; return r; };
-  }, true);
-  window.addEventListener('click', e => {
-    if (!isClear(e)) return;
-    if (realConfirm) { window.confirm = realConfirm; realConfirm = null; }
-    if (asked === false) return;
-    clearHere();
-  }, false);
+  // Clear: the player clears its ink in this same click, then the marks go too (no question; Undo brings both back)
+  window.addEventListener('click', e => { if (isClear(e)) clearHere(); }, false);
   function visiblePage() {
     const pages = [...document.querySelectorAll('#sheet .spage')], box = $('sheet').getBoundingClientRect(), mid = box.top + box.height / 3;
     let best = 0, bd = 1e9;
@@ -222,26 +191,41 @@
     let root;
     // the steps view is open: Clear wipes the step shown now only (its colors; the player wipes its ink)
     const ps = stepsOpen() && document.querySelector('.ps-layer');
-    if (ps) { clearMarks(ps); return; }
-    const rg = rgOpen(); if (rg) { clearMarks(rg); return; }
+    if (ps) { clearAndRemember(ps); return; }
+    const rg = rgOpen(); if (rg) { clearAndRemember(rg); return; }
     if (pmode() === 'sheet') { const pg = visiblePage(), fr = pg && pg.querySelector('iframe.hframe'); root = fr && fr.contentDocument && fr.contentDocument.body; }
     else { const pop = $('ydpop'); root = pop && !pop.hidden ? pop : slides[cur()]; }
     if (!root) return;
-    clearMarks(root);
-    const sc = scopeNow();
-    for (let i = hist.length - 1; i >= 0; i--) if (hist[i].scope === sc || (sc === 'sheet' && !hist[i].undo.live())) hist.splice(i, 1);
+    clearAndRemember(root);
   }
+  function clearAndRemember(root) {
+    const u = clearMarks(root); if (!u) return;
+    push(null, () => root.isConnected, u.undo, () => clearMarks(root));
+  }
+  // every mark in root goes; returns { undo } to put them all back (null: there was none)
   function clearMarks(root) {
-    root.querySelectorAll('[data-mg-fill]').forEach(unfill);
-    root.querySelectorAll('[data-mg="cell"], [data-mg="txt"]').forEach(x => x.remove());
-    root.querySelectorAll('[data-mg-on]').forEach(hideSlot);
-    root.querySelectorAll('.mg-circ').forEach(x => x.classList.remove('mg-circ'));
-    root.querySelectorAll('.mg-tok').forEach(unwrap);
-    root.querySelectorAll('.mg-tx').forEach(unwrap);
-    root.querySelectorAll('[data-mg-bg]').forEach(unbox);
-    root.querySelectorAll('[data-mg="note"]').forEach(x => x.remove());
+    const U = [];
+    root.querySelectorAll('[data-mg-fill]').forEach(m => { const c = m.getAttribute('data-mg-c'), a = +m.getAttribute('data-mg-a') || 1; unfill(m); U.push(() => fill(m, c, a)); });
+    root.querySelectorAll('[data-mg-on]').forEach(m => U.push(hideSlotU(m)));
+    const gone = detach([...root.querySelectorAll('[data-mg="cell"], [data-mg="txt"], [data-mg="note"]')]); if (gone.length) U.push(() => reattach(gone));
+    const circ = [...root.querySelectorAll('.mg-circ')].filter(x => !x.classList.contains('mg-tok')); circ.forEach(x => x.classList.remove('mg-circ')); if (circ.length) U.push(() => circ.forEach(x => x.classList.add('mg-circ')));
+    root.querySelectorAll('.mg-tok, .mg-tx').forEach(m => { const host = m.parentNode; unwrap(m); U.push(() => rewrapEl(host, m)); });
+    root.querySelectorAll('[data-mg-bg]').forEach(m => { const c = m.getAttribute('data-mg-c'), a = +m.getAttribute('data-mg-a'); unbox(m); U.push(() => box(m, c, a)); });
+    return U.length ? { undo: () => U.slice().reverse().forEach(f => { try { f(); } catch (e) { } }) } : null;
   }
-  const act = (live, fn) => Object.assign(fn, { live });
+  // take nodes out, and put them back where they were (in reverse, so neighbours find their place)
+  function detach(nodes) { const rec = nodes.filter(n => n && n.parentNode).map(n => ({ n, p: n.parentNode, nx: n.nextSibling })); rec.forEach(r => r.n.remove()); return rec; }
+  function reattach(rec) { for (let i = rec.length - 1; i >= 0; i--) { const r = rec[i]; if (!r.n.isConnected) r.p.insertBefore(r.n, r.nx && r.nx.parentNode === r.p ? r.nx : null); } }
+  // hide a shown answer; returns the undo (its marks back as they were)
+  function hideSlotU(slot) {
+    const mg = slot._mg, nodes = [].concat(mg || []).concat(slot.querySelectorAll ? [...slot.querySelectorAll('.mg-a')] : []);
+    if (slot.nextSibling && slot.nextSibling.dataset && slot.nextSibling.dataset.mg === 'txt') nodes.push(slot.nextSibling);
+    slot.removeAttribute('data-mg-on'); slot._mg = null;
+    const rec = detach([...new Set(nodes)]);
+    return () => { reattach(rec); slot.setAttribute('data-mg-on', '1'); slot._mg = mg; };
+  }
+  const setFill = (s, c, a) => { if (c) fill(s, c, a == null ? 1 : +a); else unfill(s); };
+  const setBox = (e, c, a) => { if (c) box(e, c, +a); else unbox(e); };
 
   /* ---------- 🪄 magic colour ---------- */
   function outerSvg(el) {
@@ -300,7 +284,8 @@
   function toggleFill(ctx, s) {
     const was = s.getAttribute('data-mg-c'), wa = s.getAttribute('data-mg-a');
     if (was === col) unfill(s); else fill(s, col);
-    push(ctx, act(() => s.isConnected, () => { if (was) fill(s, was, wa == null ? 1 : +wa); else unfill(s); }));
+    const now = s.getAttribute('data-mg-c'), na = s.getAttribute('data-mg-a');
+    push(ctx, () => s.isConnected, () => setFill(s, was, wa), () => setFill(s, now, na));
   }
   function hitsBox(el, x, y) { const r = el.getBoundingClientRect(); return hitsRect(r, x, y, 2); }
   const hitsRect = (b, x, y, p) => x >= b.left - p && x <= b.right + p && y >= b.top - p && y <= b.bottom + p;
@@ -334,16 +319,17 @@
     if (par.classList && par.classList.contains('mg-tx')) {
       const was = par.getAttribute('data-mg-c'), wa = +par.getAttribute('data-mg-a');
       if (was === col) {
-        const host = par.parentNode, txt = par.textContent, kind = par.dataset.mgTx; unwrap(par);
-        push(ctx, act(() => host.isConnected, () => rewrap(host, txt, kind, was, wa)));
-      } else { paintTx(par, col, alpha()); push(ctx, act(() => par.isConnected, () => paintTx(par, was, wa))); }
+        const host = par.parentNode; unwrap(par);
+        push(ctx, () => host.isConnected, () => rewrapEl(host, par), () => unwrap(par));
+      } else { const na = alpha(), nc = col; paintTx(par, nc, na); push(ctx, () => par.isConnected, () => paintTx(par, was, wa), () => paintTx(par, nc, na)); }
       return true;
     }
     r.setStart(n, a); r.setEnd(n, b);
     const sp = d.createElement('span'); sp.className = 'mg-tx'; sp.dataset.mgTx = num ? 'num' : 'word';
     try { r.surroundContents(sp); } catch (e) { return false; }
     paintTx(sp, col, alpha());
-    push(ctx, act(() => sp.isConnected, () => unwrap(sp)));
+    const host = sp.parentNode;
+    push(ctx, () => host.isConnected, () => unwrap(sp), () => rewrapEl(host, sp));
     return true;
   }
   function paintTx(sp, c, a) {
@@ -351,12 +337,13 @@
     if (sp.dataset.mgTx === 'num') { const v = rgba(c, Math.max(0.2, a)); sp.style.setProperty('color', v, 'important'); sp.style.setProperty('-webkit-text-fill-color', v, 'important'); }
     else sp.style.setProperty('background-color', rgba(c, Math.round(a * 0.55 * 100) / 100), 'important');
   }
-  function rewrap(host, txt, kind, c, a) {            // Undo of a clear: colour the same word again (its first match)
-    const w = host.ownerDocument.createTreeWalker(host, NodeFilter.SHOW_TEXT);
+  function rewrapEl(host, sp) {                      // Undo of a clear or an erase: the same span round the same word again (its first match)
+    if (sp.isConnected) return;
+    const txt = sp.textContent, w = host.ownerDocument.createTreeWalker(host, NodeFilter.SHOW_TEXT);
     while (w.nextNode()) {
-      const n = w.currentNode, k = n.data.indexOf(txt); if (k < 0 || n.parentNode.closest('.mg-tx')) continue;
+      const n = w.currentNode, k = n.data.indexOf(txt); if (k < 0 || n.parentNode.closest('.mg-tx, .mg-tok')) continue;
       const r = host.ownerDocument.createRange(); r.setStart(n, k); r.setEnd(n, k + txt.length);
-      const sp = host.ownerDocument.createElement('span'); sp.className = 'mg-tx'; sp.dataset.mgTx = kind; r.surroundContents(sp); paintTx(sp, c, a); return;
+      try { r.surroundContents(sp); } catch (e) { } return;
     }
   }
 
@@ -382,7 +369,8 @@
     const e = boxOf(ctx); if (!e) return false;
     const was = e.getAttribute('data-mg-c'), wa = e.getAttribute('data-mg-a');
     if (was === col) unbox(e); else box(e, col, alpha());
-    push(ctx, act(() => e.isConnected, () => { if (was) box(e, was, +wa); else unbox(e); }));
+    const now = e.getAttribute('data-mg-c'), na = e.getAttribute('data-mg-a');
+    push(ctx, () => e.isConnected, () => setBox(e, was, wa), () => setBox(e, now, na));
     return true;
   }
   function box(e, c, a) {
@@ -420,15 +408,14 @@
       root.querySelectorAll('[data-mg-fill], [data-mg="cell"], [data-mg-bg], .mg-tx').forEach(m => {
         if (!hitsRect(m.getBoundingClientRect(), lx, ly, rad || 8)) return;
         n++;
-        if (m.hasAttribute('data-mg-fill')) { const c = m.getAttribute('data-mg-c'), a = +m.getAttribute('data-mg-a') || 1; unfill(m); pushNow(() => m.isConnected, () => fill(m, c, a)); }
-        else if (m.dataset.mg === 'cell') { const par = m.parentNode, next = m.nextSibling; m.remove(); pushNow(() => par.isConnected, () => par.insertBefore(m, next)); }
-        else if (m.hasAttribute('data-mg-bg')) { const c = m.getAttribute('data-mg-c'), a = +m.getAttribute('data-mg-a'); unbox(m); pushNow(() => m.isConnected, () => box(m, c, a)); }
-        else { const host = m.parentNode, txt = m.textContent, kind = m.dataset.mgTx, c = m.getAttribute('data-mg-c'), a = +m.getAttribute('data-mg-a'); unwrap(m); pushNow(() => host.isConnected, () => rewrap(host, txt, kind, c, a)); }
+        if (m.hasAttribute('data-mg-fill')) { const c = m.getAttribute('data-mg-c'), a = +m.getAttribute('data-mg-a') || 1; unfill(m); push(null, () => m.isConnected, () => fill(m, c, a), () => unfill(m)); }
+        else if (m.dataset.mg === 'cell') { const par = m.parentNode, rec = detach([m]); push(null, () => par.isConnected, () => reattach(rec), () => m.remove()); }
+        else if (m.hasAttribute('data-mg-bg')) { const c = m.getAttribute('data-mg-c'), a = +m.getAttribute('data-mg-a'); unbox(m); push(null, () => m.isConnected, () => box(m, c, a), () => unbox(m)); }
+        else { const host = m.parentNode; unwrap(m); push(null, () => host.isConnected, () => rewrapEl(host, m), () => unwrap(m)); }
       });
     });
     return n;
   }
-  function pushNow(live, undo) { hist.push({ scope: scopeNow(), t: performance.now(), undo: act(live, undo) }); }
   let erasing = null;
   const eraserOn = () => { try { return P.tool && P.tool() === 'eraser'; } catch (e) { return false; } };
   const eraseR = () => { try { return Math.max(6, (P.penW ? P.penW() : 8) * 1.2); } catch (e) { return 10; } };
@@ -476,12 +463,15 @@
     o.setAttribute('fill', col); o.setAttribute('fill-opacity', alpha()); o.setAttribute('stroke', 'none'); o.dataset.mg = 'cell'; o.dataset.mgk = c.key; o._base = rect;
     o.style.pointerEvents = 'none';
     rect.after(o);
-    push(ctx, act(() => o.isConnected, () => o.remove()));
+    const par = o.parentNode, next = o.nextSibling;
+    push(ctx, () => par.isConnected, () => o.remove(), () => { if (!o.isConnected) par.insertBefore(o, next && next.parentNode === par ? next : null); });
   }
   function toggleCell(ctx, o) {
     const was = o.getAttribute('fill'), wa = o.getAttribute('fill-opacity') || '1', par = o.parentNode, next = o.nextSibling;
-    if (was === col) o.remove(); else { o.setAttribute('fill', col); o.setAttribute('fill-opacity', alpha()); }
-    push(ctx, act(() => par.isConnected, () => { o.setAttribute('fill', was); o.setAttribute('fill-opacity', wa); if (!o.isConnected) par.insertBefore(o, next); }));
+    const gone = was === col, nc = col, na = String(alpha());
+    if (gone) o.remove(); else { o.setAttribute('fill', nc); o.setAttribute('fill-opacity', na); }
+    push(ctx, () => par.isConnected, () => { o.setAttribute('fill', was); o.setAttribute('fill-opacity', wa); if (!o.isConnected) par.insertBefore(o, next && next.parentNode === par ? next : null); },
+      () => { if (gone) o.remove(); else { o.setAttribute('fill', nc); o.setAttribute('fill-opacity', na); } });
   }
 
   /* ---------- ✨ magic answer ---------- */
@@ -815,18 +805,19 @@
   }
   function stepsAnswerAt(ctx) {
     const box = boxOf(ctx);
-    if (box && box.hasAttribute('data-mg-on')) { hideSlot(box); push(ctx, act(() => box.isConnected, () => showSlot(box, stepsAnswer()))); return true; }
+    if (box && box.hasAttribute('data-mg-on')) { const v = stepsAnswer(); hideSlot(box); push(ctx, () => box.isConnected, () => showSlot(box, v), () => hideSlot(box)); return true; }
     const old = ctx.root.querySelector('[data-mg="note"]');
     if (old && !box) { old.remove(); return true; }
     const a = stepsAnswer();
     if (!a) { toast('No answer is stored for this problem.'); return true; }
-    if (box) { showSlot(box, a); push(ctx, act(() => box.isConnected, () => hideSlot(box))); return true; }
+    if (box) { showSlot(box, a); push(ctx, () => box.isConnected, () => hideSlot(box), () => showSlot(box, a)); return true; }
     // under the problem's words (its own line, so the words keep their width)
     const q = ctx.root.querySelector('.ps-q'), sc = ctx.root.querySelector('.ps-scroll') || ctx.root;
     const n = document.createElement('div'); n.className = 'mg-note'; n.dataset.mg = 'note'; n.textContent = 'Answer: ' + a;
     n.style.cssText = 'padding:0 .8em;font-size:var(--psf,28px)';
     if (q) q.after(n); else sc.prepend(n);
-    push(ctx, act(() => n.isConnected, () => n.remove()));
+    const np = n.parentNode, nx = n.nextSibling;
+    push(ctx, () => np.isConnected, () => n.remove(), () => { if (!n.isConnected) np.insertBefore(n, nx && nx.parentNode === np ? nx : null); });
     return true;
   }
   // a Regenerate card (regenbtns.js, in the pop-up over the slides or the PDF view): its own key, drawn by regenview.js
@@ -859,17 +850,17 @@
     let slot = R.boxes.find(b => b === el || b.contains(el)) || (sheet && el.closest('.calcA .cband') ? R.boxes.find(b => b.matches('.cq') && el.closest('.cband').contains(b)) : null);
     if (!slot && el.closest('svg')) slot = R.cells.find(c => hits(c, ctx.x, ctx.y));
     if (slot) {
-      if (slot.hasAttribute('data-mg-on')) { const v = R.vals.get(slot); hideSlot(slot); push(ctx, act(() => slot.isConnected, () => showSlot(slot, v))); return true; }
+      if (slot.hasAttribute('data-mg-on')) { const v = R.vals.get(slot); hideSlot(slot); push(ctx, () => slot.isConnected, () => showSlot(slot, v), () => hideSlot(slot)); return true; }
       const v = R.vals.get(slot);
       if (v == null || v === '') { toast(R.ans ? 'No magic answer for this box. The answer: ' + R.ans : 'No answer is stored for this problem.'); return true; }
-      showSlot(slot, v); push(ctx, act(() => slot.isConnected, () => hideSlot(slot))); return true;
+      showSlot(slot, v); push(ctx, () => slot.isConnected, () => hideSlot(slot), () => showSlot(slot, v)); return true;
     }
     // a paper's key view (paper.js): its choices and circle-the-answer words know the right one (.pp-right)
     const pch = el.closest('.pp-choices, .pp-circle');
     if (pch) {
       const rt = [...pch.querySelectorAll('.pp-right')]; if (!rt.length) { toast('The answer shows in the key view.'); return true; }
       const on = rt.some(c => c.classList.contains('mg-circ')); rt.forEach(c => c.classList.toggle('mg-circ', !on));
-      push(ctx, act(() => pch.isConnected, () => rt.forEach(c => c.classList.toggle('mg-circ', on)))); return true;
+      push(ctx, () => pch.isConnected, () => rt.forEach(c => c.classList.toggle('mg-circ', on)), () => rt.forEach(c => c.classList.toggle('mg-circ', !on))); return true;
     }
     const tapCh = sheet ? R.choices.find(c => c === el || c.contains(el)) || (el.closest('.choices') && R.choices.length ? el : null) : R.choices.find(f => f.contains(el));
     if (tapCh) {
@@ -877,14 +868,15 @@
         if (!R.right.length) { toast(R.ans ? 'The answer: ' + R.ans : 'No answer is stored for this problem.'); return true; }
         const on = R.right.some(c => c.classList.contains('mg-circ'));
         R.right.forEach(c => c.classList.toggle('mg-circ', !on));
-        push(ctx, act(() => prob.isConnected, () => R.right.forEach(c => c.classList.toggle('mg-circ', on))));
+        push(ctx, () => prob.isConnected, () => R.right.forEach(c => c.classList.toggle('mg-circ', on)), () => R.right.forEach(c => c.classList.toggle('mg-circ', !on)));
         return true;
       }
       const old = [...prob.querySelectorAll('.mg-tok')];
-      if (old.length) { old.forEach(unwrap); push(ctx, act(() => prob.isConnected, () => ringWords(R.choices, R.right))); return true; }
+      const unring = () => prob.querySelectorAll('.mg-tok').forEach(unwrap), ring = () => { unring(); ringWords(R.choices, R.right); };
+      if (old.length) { old.forEach(unwrap); push(ctx, () => prob.isConnected, ring, unring); return true; }
       const made = ringWords(R.choices, R.right);
       if (!made.length) { toast('The answer: ' + R.ans); return true; }
-      push(ctx, act(() => prob.isConnected, () => prob.querySelectorAll('.mg-tok').forEach(unwrap))); return true;
+      push(ctx, () => prob.isConnected, unring, ring); return true;
     }
     return false;
   }

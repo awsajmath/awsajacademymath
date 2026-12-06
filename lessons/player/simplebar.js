@@ -115,6 +115,8 @@
     // Other
     { id: 'print', g: 'Other', label: 'Print', ic: 'printer', el: () => AP() ? $('#apHdrPrint') : $(mode() === 'sheet' ? '#printBtn' : '#prtBtn'), title: 'Print: the student sheet, the guide, the checklist' },
     { id: 'settings', g: 'Other', label: 'Settings', ic: 'settings', el: pick('#apSetB', '#dockCfg'), title: 'Settings' },
+    // layout C (Tim, 6 Dec): Magic answer leaves the A+ row for More (the pens, the eraser and Magic color are on the rail)
+    { id: 'mgans', g: 'Writing', label: 'Magic answer', ic: 'scan-eye', el: () => AP() ? $('#apTeach [data-ink="answer"]') : null, title: 'Magic answer: tap an answer box to reveal its answer. Tap again to hide it' },
     { id: 'fb', g: 'Other', label: 'Feedback', ic: 'message-square', el: pick('#apFbB', '#fbBtn'), title: 'Feedback on this slide or page (K)' }
   ];
   const GROUPS = ['Writing', 'Lesson', 'Other'];
@@ -146,9 +148,15 @@
       document.body.appendChild(menu);
       bar.addEventListener('click', onBar); menu.addEventListener('click', onMenu);
     }
+    // layout C (Tim, 6 Dec): no bottom bar in A+: the row is one compact icon row at the foot of the right panel (the side
+    // deck); Pen, Eraser and Magic color are on the pen rail at the left, Magic answer is in More
+    const dk = AP() && $('#apdeck');
+    if (dk && bar.parentElement !== dk) dk.appendChild(bar);
+    root.classList.toggle('sb-foot', !!dk);
+    const RAILED = ['pen', 'eraser', 'mgcolor', 'mganswer'];
     let h = '<div class="sb-in">';
     const hasPdf = !!(window.LESSON || {}).sheet;
-    CORE.forEach(it => {
+    CORE.filter(it => !(dk && RAILED.includes(it.id))).forEach(it => {
       if (it.id === 'count') h += '<span class="sb-count" id="sbCount"></span>';
       else if (it.id === 'view') h += `<span class="sb-seg" id="sbView" role="group" aria-label="Slides or PDF"><button type="button" data-v="slides" title="The slides">${icon('presentation')}<span class="sb-w">Slides</span></button>` +
         `<button type="button" data-v="pdf" title="${hasPdf ? 'The student sheet (PDF) here in the player, with the same pens (S)' : 'This lesson has no student sheet yet'}"${hasPdf ? '' : ' disabled'}>${icon('file-text')}<span class="sb-w">PDF</span></button></span><span class="sb-gap"></span>`;
@@ -207,6 +215,10 @@
   function placeMenu() {
     const mb = $('#sbMoreBtn'); if (!mb) return;
     const r = mb.getBoundingClientRect(), br = bar.getBoundingClientRect();
+    if (bar.parentElement && bar.parentElement.classList.contains('collapsed')) {       // layout C, the deck folded: beside the row
+      menu.style.bottom = Math.max(8, innerHeight - r.bottom) + 'px'; menu.style.right = (innerWidth - br.left + 8) + 'px';
+      menu.style.maxHeight = Math.max(200, r.bottom - 16) + 'px'; return;
+    }
     menu.style.bottom = (innerHeight - br.top + 8) + 'px';
     menu.style.right = Math.max(8, innerWidth - r.right) + 'px';
     menu.style.maxHeight = Math.max(200, br.top - 16) + 'px';
@@ -231,6 +243,8 @@
     // the old bar's height is the room the player leaves: sit exactly over it
     const old = AP() ? $('#apbar') : $('#bar');
     if (old && old.offsetHeight) root.style.setProperty('--sb-h', old.offsetHeight + 'px');
+    // layout C: the deck folded, the row stands up at the foot of its rail; the deck's tabs keep clear of it
+    if (bar.parentElement && bar.parentElement.id === 'apdeck') root.style.setProperty('--sb-colh', (bar.offsetHeight + 8) + 'px');
   }
   function upd(b, it, onBar) {
     if (!it) return;
@@ -275,6 +289,7 @@
     const mo = new MutationObserver(later);
     ['#bar', '#apbar', '#aphdr', '#count', '#apPos'].forEach(s => { const el = $(s); if (el) mo.observe(el, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['class', 'hidden', 'style', 'aria-pressed'] }); });
     new MutationObserver(later).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    const dk = $('#apdeck'); if (dk) new MutationObserver(later).observe(dk, { attributes: true, attributeFilter: ['class'] });
     setTimeout(fillColors, 1500);
   })();
   Object.assign(B, { el: id => { const it = byId(id); return it && it.el ? it.el() : null; }, items: () => all().map(i => i.id), pins: () => pins.slice(), open: openMenu, sync: () => sync(), reset: resetPins, pin: togglePin });

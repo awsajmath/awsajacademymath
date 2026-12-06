@@ -13,6 +13,10 @@
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path');
+// layout C (Tim, 6 Dec): in A+ the pens left the bottom bar for the pen rail; this presses the bar's button where it has one,
+// else the same pen's own button (it toggles the same way)
+const sbPress = id => { const b = document.querySelector(`#sbar [data-sb="${id}"]`); if (b && b.offsetWidth) return b.click();
+  const k = { pen: 'pen', eraser: 'eraser', mgcolor: 'color', mganswer: 'answer' }[id]; document.querySelector(`#apTeach [data-ink="${k}"]`).click(); };
 const PORT = +(process.argv[2] || 8977), SHOTS = process.argv[3] || '';
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
@@ -37,7 +41,7 @@ const stepInk = p => p.evaluate(() => { const c = document.querySelector('.ps-la
 const st = p => p.evaluate(() => window.AwsajSteps.state());
 // Steps on the sheet: in the problem's corner button (probmenu.js): a touch opens the group, then Steps
 async function sheetSteps(p, q) { await p.click(`#sheet .pm[data-q="${q}"] > .pm-b`); await wait(250); await p.click(`#sheet .pm[data-q="${q}"] .ps-sbtn`); }
-const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data-p="clear"]';
+const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data-p="clear"]';   // A+ (layout C): Clear is in the Pen's flyout
 
 (async () => {
   const b = await chromium.launch();
@@ -64,11 +68,11 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     await wait(1200);
     ok(inView, `${tag}: the sheet problem's corner button is in view`);
     const pg = await p.evaluate(q => { const pages = window.AwsajPlayer.sheetPages(); const e = window.AwsajPlayer.sheetMap.find(m => m.q === q); return e ? e.p : 0; }, q);
-    await p.click('#sbar [data-sb=pen]'); await wait(400);
+    await p.evaluate(sbPress, 'pen'); await wait(400);
     const pr = await p.evaluate(i => { const r = window.AwsajPlayer.sheetPages()[i].cv.getBoundingClientRect(), s = document.getElementById('sheet').getBoundingClientRect();
       const top = Math.max(r.top, s.top) + 30; return { x: r.left + r.width * 0.15, y: Math.min(top + 40, r.bottom - 20) }; }, pg);
     await p.mouse.move(pr.x, pr.y); await p.mouse.down(); for (let i = 1; i <= 8; i++) await p.mouse.move(pr.x + i * 8, pr.y + (i % 2) * 6); await p.mouse.up(); await wait(200);
-    await p.click('#sbar [data-sb=pen]'); await wait(300);
+    await p.evaluate(sbPress, 'pen'); await wait(300);
     const sheetNow = () => p.evaluate(i => { const s = document.getElementById('sheet'), pages = window.AwsajPlayer.sheetPages(), c = pages[i].cv;
       const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let k = 3; k < d.length; k += 4) if (d[k]) n++;
       return { top: s.scrollTop, left: s.scrollLeft, p0: Math.round(pages[0].el.getBoundingClientRect().top), page: (document.getElementById('count') || {}).textContent, ink: n, mode: window.AwsajPlayer.nav.mode() }; }, pg);
@@ -80,7 +84,7 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     let s = await st(p);
     const pop = await p.evaluate(() => ({ pop: !!document.querySelector('#pspop .ps-layer'), sheetLayer: !!document.querySelector('#sheet .ps-layer'), svg: document.querySelectorAll('#pspop .ps-parts svg').length }));
     ok(s.open && s.problem === q && s.mode === 'popup' && pop.pop && !pop.sheetLayer && pop.svg > 0, `${tag}: Steps on the sheet opens the matching slide problem in the pop-up (${JSON.stringify(s.problem)} ${s.mode} ${JSON.stringify(pop)})`);
-    const barFree = await p.evaluate(() => { const b = document.querySelector('#sbar [data-sb=pen]').getBoundingClientRect(); const e = document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2); return !!e && !!e.closest('#sbar'); });
+    const barFree = await p.evaluate(() => { const b = document.querySelector('#sbar [data-sb=next]').getBoundingClientRect(); const e = document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2); return !!e && !!e.closest('#sbar'); });
     ok(barFree, `${tag}: the toolbar stays reachable under the pop-up`);
     if (SHOTS) { await p.click('#pspop .ps-next'); await wait(900); await p.screenshot({ path: path.join(SHOTS, `9-steps-from-sheet-${lay}.png`) }); await p.click('#pspop .ps-back'); await wait(300); }
     // step through: the pop-up's Next, then the toolbar's Next and Back
@@ -115,12 +119,12 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     await p.click('#pspop .ps-next'); await wait(400);
     // the pen menu: neither the stage nor the steps view moves
     const r0 = await rectOf(p, '.ps-layer'), g0 = await rectOf(p, '#stage');
-    await p.click('#sbar [data-sb=pen]'); await wait(700);
+    await p.evaluate(sbPress, 'pen'); await wait(700);
     const r1 = await rectOf(p, '.ps-layer'), g1 = await rectOf(p, '#stage');
     // (draw-tools, Tim 5 Dec night: the menu never covers the step, so the pop-up's bottom may rise above it; its top,
     // left and width stay, and it ends above the menu)
     const same3 = (a, b) => { const x = a.split(','), y = b.split(','); return x[0] === y[0] && x[1] === y[1] && x[2] === y[2]; };
-    const clearOfMenu = await p.evaluate(() => { const e = document.getElementById('apPen'), l = document.querySelector('.ps-layer'); return !e || !e.classList.contains('on') || l.getBoundingClientRect().bottom <= e.getBoundingClientRect().top + 8; });
+    const clearOfMenu = await p.evaluate(() => { const e = document.getElementById('apPen'), l = document.querySelector('.ps-layer'); return !e || !e.classList.contains('on') || l.getBoundingClientRect().left >= e.getBoundingClientRect().right - 1; });   // the pen rail (layout C) at the left: the step starts right of it
     ok(same3(r0, r1) && g0 === g1 && clearOfMenu, `${tag}: the pen menu moves neither the steps view nor the stage, and does not cover the step (${r0} -> ${r1}; ${g0} -> ${g1})`);
     if (lay === 'aplus') ok(await p.evaluate(() => { const e = document.getElementById('apPen'); return !!e && e.classList.contains('on'); }), `${tag}: the pen menu is open`);
     else ok(await p.evaluate(() => { const e = document.getElementById('penpal'); return !!e && e.classList.contains('show') && getComputedStyle(e).display !== 'none'; }), `${tag}: the pen palette is open`);
@@ -139,7 +143,7 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     const i2b = await stepInk(p);
     ok(i2b > 0 && Math.abs(i2b - i2) <= i2 * 0.05, `${tag}: Back: step 2's marks are there again (${i2} -> ${i2b} px)`);
     // Clear wipes the current step only
-    await p.click(clearBtn(lay)); await wait(400);
+    if (lay === 'aplus') { await p.evaluate(() => window.AwsajAplus.fly('pen')); await wait(150); } await p.click(clearBtn(lay)); await wait(400);
     const i2c = await stepInk(p);
     await p.click('#pspop .ps-next'); await wait(400);
     const i3c = await stepInk(p);
@@ -147,10 +151,10 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     const sheetInk = await sheetNow();
     ok(sheetInk.ink === before.ink, `${tag}: Clear in the steps leaves the sheet's marks (${before.ink} -> ${sheetInk.ink} px)`);
     // the eraser: rubs out a line on this step
-    await p.click('#sbar [data-sb=eraser]'); await wait(300);
+    await p.evaluate(sbPress, 'eraser'); await wait(300);
     await stroke(p, 40); const i3e = await stepInk(p);
     ok(i3e < i3c && i3e > 0, `${tag}: the eraser rubs out ink on the step (${i3c} -> ${i3e} px)`);
-    await p.click('#sbar [data-sb=eraser]'); await wait(300);
+    await p.evaluate(sbPress, 'eraser'); await wait(300);
     // closing and opening the pop-up again: the marks are kept for this problem
     await p.click('#pspop .ps-x'); await wait(400);
     await sheetSteps(p, q);
@@ -159,7 +163,7 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     const i3r = await stepInk(p);
     ok(i3r > 0 && Math.abs(i3r - i3e) <= Math.max(10, i3e * 0.05), `${tag}: the marks survive closing and opening the pop-up again (step 3: ${i3e} -> ${i3r} px)`);
     // Magic color on the step's picture: kept per step, Clear wipes it
-    await p.click('#sbar [data-sb=mgcolor]'); await wait(400);
+    await p.evaluate(sbPress, 'mgcolor'); await wait(400);
     const shape = await p.evaluate(() => { const ss = [...document.querySelectorAll('#pspop .ps-part.ps-cur svg rect, #pspop .ps-part.ps-cur svg circle')].map(x => [x, x.getBoundingClientRect()]).filter(([, r]) => r.width > 20 && r.height > 20);
       if (!ss.length) return null; ss.sort((a, b) => a[1].width * a[1].height - b[1].width * b[1].height); const r = ss[0][1]; return { x: r.left + 3, y: r.top + r.height / 2 }; });
     if (shape) {
@@ -168,7 +172,7 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
       await p.click('#pspop .ps-back'); await wait(300); await p.click('#pspop .ps-next'); await wait(400);
       const c2 = await p.evaluate(() => document.querySelectorAll('#pspop .ps-parts [data-mg-c], #pspop .ps-parts [data-mg="cell"]').length);
       ok(c1 > 0 && c2 === c1, `${tag}: Magic color on the step's picture is kept after Back then Next (${c1} -> ${c2})`);
-      await p.click('#sbar [data-sb=mgcolor]'); await wait(300);
+      await p.evaluate(sbPress, 'mgcolor'); await wait(300);
       await p.evaluate(() => document.getElementById('clear').click()); await wait(300);
       const c3 = await p.evaluate(() => document.querySelectorAll('#pspop .ps-parts [data-mg-c], #pspop .ps-parts [data-mg="cell"]').length);
       ok(c3 === 0 && (await stepInk(p)) === 0, `${tag}: Clear wipes the step's colors and ink (${c3} colors left)`);
@@ -181,10 +185,10 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     if (inq) {
       await p.evaluate(q => { const S = window.AwsajPlayer.slides, h = [...document.querySelectorAll('#stage .ps-btn')].find(b => b.closest('[data-q]').dataset.q === q); window.AwsajPlayer.nav.go(S.indexOf(h.closest('section'))); }, inq); await wait(1400);
       // the slide's own ink first
-      await p.click('#sbar [data-sb=pen]'); await wait(300);
+      await p.evaluate(sbPress, 'pen'); await wait(300);
       const sr = await p.evaluate(() => { const r = document.getElementById('ink').getBoundingClientRect(); return { x: r.left + r.width * 0.3, y: r.top + r.height * 0.6 }; });
       await p.mouse.move(sr.x, sr.y); await p.mouse.down(); for (let i = 1; i <= 8; i++) await p.mouse.move(sr.x + i * 10, sr.y + (i % 2) * 8); await p.mouse.up(); await wait(200);
-      await p.click('#sbar [data-sb=pen]'); await wait(300);
+      await p.evaluate(sbPress, 'pen'); await wait(300);
       const slideInk0 = await p.evaluate(INKPX, '#ink');
       await p.evaluate(q => [...document.querySelectorAll('#stage section.on .ps-btn')].find(x => x.closest('[data-q]').dataset.q === q).click(), inq);
       await p.waitForFunction(() => window.AwsajSteps.state().open, null, { timeout: 9000 }); await wait(700);
@@ -195,7 +199,7 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
       if (s.total >= 2) {
         await p.click('.ps-layer .ps-next'); await wait(400);
         const q0 = await rectOf(p, '.ps-layer'), t0 = await rectOf(p, '#stage');
-        await p.click('#sbar [data-sb=pen]'); await wait(700);
+        await p.evaluate(sbPress, 'pen'); await wait(700);
         const q1 = await rectOf(p, '.ps-layer'), t1 = await rectOf(p, '#stage');
         ok(q0 === q1 && t0 === t1, `${tag}: in place, the pen menu moves neither the steps view nor the stage (${q0} -> ${q1}; ${t0} -> ${t1})`);
         await stroke(p);
@@ -205,9 +209,9 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
         await p.click('.ps-layer .ps-back'); await wait(400);
         const a2b = await stepInk(p);
         ok(a2 > 0 && (s.total < 3 || a3 === 0) && a2b > 0 && Math.abs(a2b - a2) <= a2 * 0.05, `${tag}: in place, step 2's marks are there after Next then Back (${a2} -> ${a3} -> ${a2b} px)`);
-        await p.click(clearBtn(lay)); await wait(300);
+        if (lay === 'aplus') { await p.evaluate(() => window.AwsajAplus.fly('pen')); await wait(150); } await p.click(clearBtn(lay)); await wait(300);
         ok((await stepInk(p)) === 0, `${tag}: in place, Clear wipes the current step`);
-        await p.click('#sbar [data-sb=pen]'); await wait(300);
+        await p.evaluate(sbPress, 'pen'); await wait(300);
       }
       await p.keyboard.press('Escape'); await wait(400);
       const back2 = await p.evaluate(() => ({ vis: getComputedStyle(document.getElementById('ink')).visibility, open: window.AwsajSteps.state().open }));

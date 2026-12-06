@@ -5,6 +5,10 @@
 //   node lessons/_kit/handoff/team/tests/player_requests_test.js PORT
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
+// layout C (Tim, 6 Dec): in A+ the pens left the bottom bar for the pen rail; this presses the bar's button where it has one,
+// else the same pen's own button (it toggles the same way)
+const sbPress = id => { const b = document.querySelector(`#sbar [data-sb="${id}"]`); if (b && b.offsetWidth) return b.click();
+  const k = { pen: 'pen', eraser: 'eraser', mgcolor: 'color', mganswer: 'answer' }[id]; document.querySelector(`#apTeach [data-ink="${k}"]`).click(); };
 const PORT = +(process.argv[2] || 8977);
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
@@ -20,13 +24,13 @@ const rect = (p, s) => p.evaluate(s => { const r = document.querySelector(s).get
     await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple#slide=${n}`); await p.waitForTimeout(2800);
     // the pen menu: no layout shift
     const s0 = await rect(p, '#stage');
-    await p.click('#sbar [data-sb=pen]'); await p.waitForTimeout(700);
+    await p.evaluate(sbPress, 'pen'); await p.waitForTimeout(700);
     const s1 = await rect(p, '#stage');
     ok(s0 === s1, `${tag}: the pen menu does not move or resize the slide (${s0} -> ${s1})`);
     if (lay === 'aplus') ok(await p.evaluate(() => { const e = document.getElementById('apPen'); return !!e && e.classList.contains('on'); }), `${tag}: the pen menu is open`);
     await p.click('#sbMoreBtn'); await p.waitForTimeout(400);
     ok(await rect(p, '#stage') === s0, `${tag}: the More menu (colors and sizes) does not move the slide`);
-    await p.keyboard.press('Escape'); await p.click('#sbar [data-sb=pen]'); await p.waitForTimeout(500);
+    await p.keyboard.press('Escape'); await p.evaluate(sbPress, 'pen'); await p.waitForTimeout(500);
     ok(await rect(p, '#stage') === s0, `${tag}: back to the pointer: the slide is where it was`);
     // a picture in a box: the picture big
     const pic = await p.evaluate(() => { const s = document.querySelector('#stage section.on');
@@ -37,12 +41,12 @@ const rect = (p, s) => p.evaluate(s => { const r = document.querySelector(s).get
       const v = await p.evaluate(() => ({ open: window.AwsajPlayer.popOpen(), t: (document.querySelector('#ydhead .ypt') || {}).textContent, w: (document.querySelector('#ydpop .yppicbox') || { getBoundingClientRect: () => ({ width: 0 }) }).getBoundingClientRect().width }));
       ok(v.open && v.t === 'Picture' && v.w > pic.w * 2, `${tag}: a tap on a picture shows it big (${Math.round(pic.w)} -> ${Math.round(v.w)} px)`);
       // the pen draws on it, and the slide's own ink is not touched
-      await p.click('#sbar [data-sb=pen]'); await p.waitForTimeout(300);
+      await p.evaluate(sbPress, 'pen'); await p.waitForTimeout(300);
       const pr = await p.evaluate(() => { const r = document.getElementById('ydpop').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
       await p.mouse.move(pr[0] - 60, pr[1]); await p.mouse.down(); await p.mouse.move(pr[0] + 60, pr[1] + 30, { steps: 8 }); await p.mouse.up(); await p.waitForTimeout(300);
       const ink = await p.evaluate(() => { try { const k = Object.keys(JSON.parse(localStorage.getItem('lesson:' + window.LESSON.id + ':ink') || '{}')); return k; } catch (e) { return []; } });
       ok(ink.some(k => /:y10\d\d/.test(k)), `${tag}: the pen draws on the picture, with its own ink (${ink})`);
-      await p.click('#sbar [data-sb=pen]'); await p.waitForTimeout(200);
+      await p.evaluate(sbPress, 'pen'); await p.waitForTimeout(200);
       await p.keyboard.press('Escape'); await p.waitForTimeout(300);
       ok(!(await p.evaluate(() => window.AwsajPlayer.popOpen())), `${tag}: Esc closes the picture`);
       // a tap outside closes it
