@@ -174,3 +174,23 @@ Tim said "stop and pause work now", and all jobs were stopped part way through.
   - papers-fix-3;
   - pen-colours (new, small).
 - Still held: rewrite-wordprob and the 3-icons/gear job.
+
+## Paused 6 Dec ~11:00 at 68% 5-hour / 58% weekly (caps: 75% 5-hour, 70% weekly; reset 1 PM)
+On main: bigview-fix (84b8467d7), assess-space-2 (08384aca0).
+Paused, branches pushed with work in progress. Resume each:
+- steps-audit: batch 3, merge when tests pass.
+- pen-sidebar (Tim picked mockup A, the slim icon rail on the LEFT):
+  - Instant clear with no pop-up, stroke eraser, clear basket, Undo/Redo.
+  - Colour flyout: 7 colours + 3 sizes.
+  - Focus button on the rail; it toggles.
+  - Zoom + and -, keeping the focused problem centred.
+  - Two-finger pan and pinch while one finger or the pen draws; wheel scrolls, Ctrl+wheel zooms, Space+drag pans.
+  - Remove the old left navigation (the top lesson nav replaces it).
+- bigview-fix agent (a2c7):
+  - Text size B: one "Aa" button on the right tabs panel with a 100-160% slider, ONE site-wide setting kept across all lessons.
+  - Then 3 mockups for removing the bottom menu: the remaining buttons go to the foot of the right panel.
+  - Then PDF circles (the top lesson-nav circles): focus = current ring, earlier = done, ink = done for that one and all before it, tapping a circle focuses its problem (slides and PDF).
+  - Then papers-fix-3.
+- assess keys: shrink the pictures on the g4-fractions-a priority/standard pre keys, page 2, which run 11 px into the margin.
+- Open: Check (49) and Learn (41) slides with small pictures (picfill_audit.js).
+Tim OK'd the PK4/K assessment pictures up to 11 mm smaller.
