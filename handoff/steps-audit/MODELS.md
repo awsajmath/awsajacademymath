@@ -2,6 +2,41 @@
 
 One section per problem type. Each step makes one change on the problem's own picture (or the written method), and the step's words name that change. `lessons/player/probsteps.js` follows these checklists, and the audit (`tools/checks.js`) scores every run against them. Where a model is not built yet, the section says so; those are the next batches of job 1c-2.
 
+## Tim's teaching decisions (6 Dec, handoff/SPED_ELL_DECISIONS.md, "Teaching audit answers")
+
+| Decision | In Steps |
+|---|---|
+| Addition counts on from the LARGER number; make 10 bridges from the larger number | Hops model; check 18. |
+| Multiplication and division facts 0 to 12: skip counting, in general | Equal groups model (jumps of the group size from 0); check 18 flags a derived or anchor fact. |
+| Written subtraction: follow each lesson's method | Column atoms only when the lesson's own steps work column by column; otherwise the lesson's steps. |
+| Word problems: Read, Circle, Draw, Write, Solve, with schema names (Put together, Take away, Compare, Equal groups, Times as many); no key-word tricks | Word problem section below; check 23 flags a key-word rule. |
+| "Jump" on number lines, never "hop"; "groups of", never "lots of" | The Steps words are changed as they are built (a lesson's "hop" shows as "jump"); check 23 flags any left. |
+| Long division: the DMSB letters, each with the full word and an icon under it | Division section below (next batch). |
+| Every Steps run ends with one Why prompt, answered by pointing ("Why? Point to the 10 we made.") | Built in batch 3: a line under the last step; check 22 flags a run without one. |
+| No "Not this" step in Steps; the common mistake stays in the teacher's Guide card | Check 23 flags a "Not this" step. |
+| The 8-word limit counts an equation as one word | Check 23 counts a number or an equation as one word. |
+
+## House style for every Steps run (Tim, 6 Dec: "add these to all problems")
+
+The generator gives every run, for every problem in every lesson, the same frame (not only the models rebuilt here):
+
+- [ ] The goal line first: "We find: ..." or "We decide: ...", in the problem's own words. With nothing better, "We find the answer." (a worked example: "We look at a worked example.").
+- [ ] One short action per numbered step, shown one per Next with its picture change; earlier steps grey, the current one highlighted.
+- [ ] Fractions stacked (numerator over denominator), in the steps and the goal line; in a fraction lesson "1 over 4" is written 1/4 and stacked.
+- [ ] The last step ends with the Why pill: [Why?] Point to ... (answered by pointing). The same prompt is the last step's ASK in the Guide.
+- [ ] Audit: check 22 flags a run with no goal line or no Why prompt.
+
+Worked example (Tim's model, fractions rewrite mockup):
+
+| | Steps text |
+|---|---|
+| Goal | We find: 1/3 + 1/6 |
+| 1 | Look at the denominators: 3 and 6. |
+| 2 | Split each third into 2 sixths. |
+| 3 | Write 1/3 = 2/6. |
+| 4 | Add the sixths: 2/6 + 1/6 = 3/6. |
+| 5 | [Why?] Point to the 2 sixths in 1 third. |
+
 ## The pedagogy every model follows (Tim, 6 Dec; Atomisation Lesson Planner V20)
 
 These rules come from the planner's pedagogy (atomisation, readability, dual coding, CRA, Read, Circle, Draw, Write, Solve, and the misconceptions list). They are for the Steps wording and demonstrations only, not for how a lesson is made up.
@@ -41,7 +76,7 @@ These rules come from the planner's pedagogy (atomisation, readability, dual cod
 |---|---|
 | Read | Goal line: the question in its own words. |
 | Circle | The numbers in the problem blue, the question named. |
-| Draw | The problem's picture (or a bar model when the card has none), the parts labelled. |
+| Draw | The problem's picture (or a bar model when the card has none), the parts labelled, and the schema named: Put together, Take away, Compare, Equal groups or Times as many. |
 | Write | The number sentence, written on its own step. |
 | Solve | One step per move of the calculation, then "So ..." with the answer in a sentence. |
 
@@ -64,7 +99,7 @@ Audit: a word problem with no number sentence before the answer is a C23 hit.
 | Idea | Colour | Used for |
 |---|---|---|
 | Given | blue `#1565C0`, underlined | numbers the problem gives, the group size, the first part compared, the goal line |
-| Now | gold `#C98A00` line, `#FFE08A` fill, `#6E4300` text | the change this step makes (the hop, the piece, the part) |
+| Now | gold `#C98A00` line, `#FFE08A` fill, `#6E4300` text | the change this step makes (the jump, the piece, the part) |
 | Result | green `#2E7D32` | the running total that is the answer, the answer box, "=" verdicts |
 | Carry / exchange / not equal | red `#D32F2F` | carried digits, exchanged digits, crossed-out digits, "≠" |
 | Done | grey `#5F6B7A` | earlier steps, thinner |
@@ -77,19 +112,43 @@ Audit: a word problem with no number sentence before the answer is a C23 hit.
 - [ ] The picture uses at least 80% of the drawing area's width or height. No thumbnail in a corner. No "?" stand-in.
 - [ ] The goal line, then the step list, in a side column; the words wrap, one sentence per line.
 - [ ] The coloured step bar only beside the step list, never across the drawing.
+- [ ] The goal line and the current step are always fully in view (1366x768, Guide panel open). When the steps do not fit, the earlier steps shrink to one line each; if they still do not fit, the first ones fold into "Steps 1 to 3 done."; then the Why line gives way (it is also the last step's ASK in the Guide). Nothing is cut under the goal line.
+- [ ] The last step is followed by one Why prompt to answer by pointing ("Why? Point to the 10 we made.").
+
+## Which picture: the lesson's own model (D1, sped-strategy audit)
+
+- [ ] The Steps picture is the lesson's Key model (the guide's "Key model" line), not a guess from the size of the numbers: column method to `column`, base ten or place value chart to `column` with the pieces named, number line to `hops`, bar model to a bar.
+- [ ] Only when the lesson names no model does the size of the numbers decide (3-digit plus 3-digit, or 4 digits, goes in columns).
+- [ ] Audit (C18): the lesson's model is column or place value but the run draws a number line; or the lesson's model is a bar but a word problem draws a number line, chips or groups.
 
 ## Number line, adding or subtracting (`hops`)
 
-- [ ] Goal: "We find: 68 + 6 = ?".
-- [ ] Step 1: the line with the first number (blue).
-- [ ] One hop per Next: a round arc from tick to tick, a filled arrowhead ending on the landing tick, the rule (+4) on top of the arc, the landing number in a box under its tick.
-- [ ] Add the number in one hop. Split a one-digit hop at the ten (68 + 6: +2, +4) only in a lesson that teaches bridging, make 10 or adding across 10, or when the lesson's own steps split it.
+Tim's rule (6 Dec): every addition counts on from the LARGER number. This replaces "start at the first number".
+
+The line shows a context range (Tim, 6 Dec), for every number line: jumps, more and less, add and subtract, rounding.
+
+- [ ] Within 10 (and every K problem): 0 to 10, every tick labelled.
+- [ ] Within 20: 0 to 20, every tick labelled.
+- [ ] Larger: the surrounding ten, hundred or thousand (68 + 6 on 60 to 80; 270 + 60 on 200 to 400), ticks at a sensible step, small grey labels at every 5, 10, 50 or 100.
+- [ ] The problem's own line keeps its range when the card draws one (next batch: read the card's range).
+- [ ] The jumps are drawn to scale inside the range. The start is lit first, then each jump.
+- [ ] The problem's numbers (start, landings, answer) keep their big coloured labels; a small context label never sits under one.
+- [ ] Audit (C8): a line that shows only the start and the end.
+
+- [ ] Goal: "We find: 7 + 9 = ?".
+- [ ] Step 1: the line with the larger number (blue), for 7 + 9 "Start at 9." Subtraction starts at the first number, as written.
+- [ ] Count on the smaller number: for 7 + 9, start at 9 and jump +7. The words and the picture agree (D2): the number the step says it starts at is the tick the jump starts from.
+- [ ] Make 10 and bridging lessons bridge through 10 from the larger number: 9 + 7 is 9, +1 to 10, then +6 to 16 ("Take 1 from 7 to make 10." then "10 + 6 = 16.").
+- [ ] Never count in ones past 3 jumps (G1 and up), unless the lesson is a counting lesson (sped rule S3).
+- [ ] One jump per Next: a round arc from tick to tick, a filled arrowhead ending on the landing tick, the rule (+4) on top of the arc, the landing number in a box under its tick.
+- [ ] Add the number in one jump. Split a one-digit jump at the ten (68 + 6: +2, +4) only in a lesson that teaches bridging, make 10 or adding across 10, or when the lesson's own steps split it.
 - [ ] Last: the answer green on the line and in the answer box; "So 68 + 6 = 74."
+- [ ] Why prompt: "Why? Point to the 10 we made." (bridging), "Why? Point to the larger number." (count on), "Why? Point to the jump we found." (missing number).
 
 ## Equal groups, repeated addition, skip counting (`hops`, groups)
 
 - [ ] Goal: "We find: 4 + 4 + 4 = ?".
-- [ ] One number line from 0. One hop per group (+4, +4, +4), the running total under each landing.
+- [ ] One number line from 0. One jump per group (+4, +4, +4), the running total under each landing.
 - [ ] Never Part 1 / Part 2 with "carry down". A shape's sides (perimeter) use the shape's own picture instead.
 - [ ] Last: the total green in the answer box; "So 4 + 4 + 4 = 12."
 
@@ -97,9 +156,9 @@ Audit: a word problem with no number sentence before the answer is a C23 hit.
 
 - [ ] Goal: "We find the missing number."
 - [ ] Step 1: start at the first number, alone. (A blank inside the list: first find the rule from two known neighbours.)
-- [ ] One rule hop per Next. A long run of given numbers: the first two one by one, then the rest together.
-- [ ] The blank: "What comes next?", a dashed hop to "?" (predict).
-- [ ] Next: the hop lands, the number fills its box (check).
+- [ ] One rule jump per Next. A long run of given numbers: the first two one by one, then the rest together.
+- [ ] The blank: "What comes next?", a dashed jump to "?" (predict).
+- [ ] Next: the jump lands, the number fills its box (check).
 
 ## Base-ten counting (`b10`, `b10pic`)
 
@@ -122,12 +181,21 @@ Built in batch 2, on the card's own shape: a bar or rectangle cut by lines, cell
 
 ## Fractions of a shape (shade): next batch
 
+Worked example for adding fractions (the house model above): goal "We find: 1/3 + 1/6"; look at the denominators; split each third into 2 sixths; write 1/3 = 2/6; add the sixths: 2/6 + 1/6 = 3/6; [Why?] Point to the 2 sixths in 1 third. Each line one short action, fractions stacked.
+
+
 - [ ] Goal: "We find: what fraction is shaded?".
 - [ ] Name the whole (the shape outlined).
 - [ ] Check the parts are equal (side by side, =).
 - [ ] Count the parts (numbered): the denominator.
 - [ ] Count the shaded parts, one per Next: the numerator.
 - [ ] Write the fraction; "So 3 quarters of the shape is shaded."
+
+## Fraction of an amount (1/4 of 16): next batch (Tim, 6 Dec)
+
+- [ ] Goal: "We find: 1/4 of 16".
+- [ ] A double bar: 16 on the top bar; under it the bar cut into 4 equal parts, each saying 4; one part highlighted (gold, then green). Or a circle cut into 4 equal parts with the 16 shared out.
+- [ ] Steps: look at the denominator: 4; split 16 into 4 equal parts; each part is 4; 1 part is 4; [Why?] Point to 1 of the 4 parts.
 
 ## Same amount? Equal parts of two wholes, equivalent shares (`amount`)
 
@@ -140,23 +208,34 @@ Built in batch 2, on the card's own two shapes (Tim's spec, 5 Dec; g2-understand
 - [ ] Each whole numbered with its pieces: "each whole holds 4".
 - [ ] Last: a big green "=" and "True", or a big red "≠" and "False"; "So it is true: the shaded parts are the same amount."
 
-## Column addition and subtraction (`column`): exchange step next batch
+## Column addition and subtraction (`column`): built in batch 3
 
-- [ ] Goal: "We find: 64 + 29 = ?".
-- [ ] Line up the digits in place value columns (ones, tens, hundreds tints).
-- [ ] Ones first: the ones digits gold, their sum written.
-- [ ] Make a ten (its own step): 13 ones is 1 ten and 3 ones; the 3 written under the line.
-- [ ] Carry the 1: drawn small and red above the tens column.
-- [ ] Add the tens, including the carried 1.
-- [ ] Subtraction: the exchange (1 ten for 10 ones) is its own step before the ones are subtracted; the exchanged digit crossed out red, the new digit beside it (misconception S6).
-- [ ] Last: the answer green and in the answer box; "So 64 + 29 = 93."
+Built as atoms when the lesson's own steps work column by column (ones, tens, exchange, line up) and the sum has at least one exchange. Not used in count on, compensate, round or bridging lessons, or for exchanges across a zero (those keep the lesson's steps). Say "exchange", never "carry" or "borrow" (sped rule W6).
 
-## Multiplication (area model, partial products): next batch
+Addition, 46 + 27:
+
+| Step | Words | Picture |
+|---|---|---|
+| 1 | Line up the digits. Ones under ones. | The two numbers in T and O columns. |
+| 2 | Ones: 6 + 7 = 13. | Ones column gold; 13 in a gold tag under the line. |
+| 3 | Exchange 10 ones for 1 ten. Write 3. | 3 written under the ones. |
+| 4 | Write the new 1 above the tens. | A small red circled 1 above the tens. |
+| 5 | Tens: 4 + 2 + 1 = 7. Write 7. So 46 + 27 = 73. | 73 boxed green; the answer box fills. |
+
+Subtraction, 74 − 29: "Ones: 4 − 9. Not enough ones." then "Exchange 1 ten for 10 ones. Now 14 ones." (the 7 crossed out red, 6 beside it) then "Ones: 14 − 9 = 5. Write 5." then "Tens: 6 − 2 = 4. Write 4." The exchange is always its own step before the ones are taken away (misconception S6).
+
+- [ ] One move per step: add a column, exchange, write the new digit, next column.
+- [ ] The column we work on is gold; finished columns grey; the answer green on the last step.
+- [ ] Last: the answer green and in the answer box; "So 46 + 27 = 73."
+
+## Multiplication: facts by skip counting, bigger numbers by the area model (next batch)
+
+- [ ] Facts 0 to 12 (Tim, 6 Dec): skip counting, in general. 3 × 4 is 3 jumps of 4 from 0 (4, 8, 12), as in the equal groups model. No anchor or derived facts ("5 × 6 = 30, 2 × 6 = 12").
 
 - [ ] Goal: "We find: 23 × 4 = ?".
 - [ ] The rectangle split by place value (20 + 3 by 4).
 - [ ] One part shaded gold per Next, its product written inside.
-- [ ] The partial products added; carries red.
+- [ ] The partial products added; exchanges red.
 - [ ] Last: the product green; "So 23 × 4 = 92."
 
 ## Division (sharing, groups, remainder): next batch
@@ -165,6 +244,8 @@ Built in batch 2, on the card's own two shapes (Tim's spec, 5 Dec; g2-understand
 - [ ] One item to each group per round (sharing) or one more group ringed (grouping), the running count.
 - [ ] The items left over, red (remainder).
 - [ ] Last: the answer (and remainder) green, in a sentence.
+- [ ] Facts 0 to 12 (Tim, 6 Dec): skip count in jumps of the divisor from 0 (12 ÷ 3: 3, 6, 9, 12, so 4 jumps). No anchor or derived facts.
+- [ ] Long division: the DMSB letters (Divide, Multiply, Subtract, Bring down), each letter with its full word and an icon under it, one letter per step.
 
 ## Rows and columns of squares (`rcgrid`)
 
@@ -212,5 +293,28 @@ A choice problem with its own picture keeps the picture model (the picture, ring
 
 | # | Hit when |
 |---|---|
-| 22 | Only computes; only describes; no goal line and step 1 does not name what we find; the last step does not give the answer; the last step gives the answer but does not tie it to the question. |
-| 23 | Two sums in one step; two actions on one line; a line over 8 words; a step that repeats the one before; one step from problem to answer; the picture straight to the answer; a word problem with no number sentence; a subtraction with an exchange and no exchange step (S6); a fraction run that skips the whole, equal parts, the parts or the shaded parts; a comparison that does not decide or has under 3 moves; regrouping with the tens before the ones. |
+| 22 | No Why prompt to answer by pointing at the end; only computes; only describes; no goal line and step 1 does not name what we find; the last step does not give the answer; the last step gives the answer but does not tie it to the question. |
+| 23 | Two sums in one step; two actions on one line; a line over 8 words (a number or an equation counts as one word); a step that repeats the one before; one step from problem to answer; the picture straight to the answer; a word problem with no number sentence; a subtraction with an exchange and no exchange step (S6); a fraction run that skips the whole, equal parts, the parts or the shaded parts; a comparison that does not decide or has under 3 moves; regrouping with the tens before the ones. |
+
+Batch 3 additions:
+
+| # | Also a hit when |
+|---|---|
+| 18 | An addition that counts on from the smaller number (Tim, 6 Dec: count on from the larger number; sped rule S2); more than 3 jumps of 1 in G1 and up outside a counting lesson (S3); the lesson's Key model is column or place value but the run draws hops (D1); the lesson's Key model is a bar but a word problem draws hops, chips or groups (D1). |
+| 23 | A line uses a word outside the house words: carry, borrow, bus stop, lots of, hop, magic, trick, crocodile, friendly number (W5, W6; DMSB is kept for long division); a "Not this" step; a key-word rule ("total means add"); a vague step that is only "Work it out", "Solve it", "Check" or "The answer" (W8). |
+
+## Rules adopted from the sped-strategy audit
+
+From `handoff/sped-strategy/AUDIT.md` (branch sped-strategy-audit), the rules that need no decision from Tim. The others are open questions for Tim in AUDIT.md.
+
+| Rule | In Steps |
+|---|---|
+| W1, W2, W4 | One action verb, at most 8 words, one equation per line (check 23). |
+| W5, W6 | House words only; "exchange", never "carry" or "borrow" (check 23; the column model's words). |
+| W8 | No vague step (check 23). |
+| S2 | Count on from the larger number (hops model; check 18). |
+| S3 | No counting in ones past 3 (check 18). |
+| D1 | The picture is the lesson's Key model (partOf reads the guide's Key model; check 18). |
+| D2 | Words and picture agree: the start the words name is the tick the jump starts from. |
+| D3, D5 | A picture on every step; never the answer early (checks 2 and 6). |
+| D4 | Labels on the picture, no key (layout checklist). |

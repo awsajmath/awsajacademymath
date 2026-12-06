@@ -47,7 +47,7 @@ CSS4 = """
 .bar.sec-grade { color: #111; border-width: 0; }
 .bar .gdot { display: inline-block; font: 700 9pt Lexend, sans-serif; margin-left: 3mm; color: #333; }
 .scorestrip .sc { margin-right: 2.2mm; } .scorestrip .sbox { width: 8mm; }
-.cell > .vis, .cell > .pw > .vis { align-items: flex-start; } .cell > .vis { margin-top: 0; }
+.cell > .vis, .cell > .pw > .vis { align-items: center; } .cell > .vis { margin-top: 0; } .cell > .gapb { flex: 0 1 auto; min-height: 0; }
 """
 
 
@@ -267,6 +267,8 @@ def build_strand(slug, items, fc, report):
         os.replace(os.path.join(d, f'{form}-key-answers.html'), os.path.join(d, f'{form}-key.html'))
         RT.append_notes_to_html(os.path.join(d, f'{form}-key.html'), ndoc)
         os.remove(kpdf); os.remove(npdf)
+        import assessment_space as AS              # Tim, 6 Dec: each picture centred in its box when there is room
+        for x in (f'{form}.html', f'{form}-key.html'): AS.one(os.path.join(d, x), fc, pdf=True)
         report.append(dict(unit=f'strand-{slug}', test=form, pdf=pdf, html=sh, pages=rep['pages'], cap=PAGE_CAP, design=DESIGN_PAGES,
                            rep=rep, doc=doc, kdoc=kdoc, items=len(its), grade=SCALE, its=its))
         files[form] = f'strand-{slug}/{form}.pdf'; files[form + '_key'] = f'strand-{slug}/{form}-key.pdf'

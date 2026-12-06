@@ -39,7 +39,34 @@
     });
     return out.filter(p => p.idx.length);
   }
-  const cur = () => { try { return P.nav.mode() === 'slides' ? P.nav.cur() : -1; } catch (e) { return -1; } };
+  // the PDF (sheet) view follows too (Tim, 6 Dec): a sheet problem's dot is the dot of its slide (the lesson's problem map,
+  // AwsajNav.toc: each problem's slide and its place on the sheet; else its data-q key)
+  function slideOfSheet(m) {
+    if (!m) return -1;
+    const toc = (window.AwsajNav && window.AwsajNav.toc) || [], items = [].concat(...toc.map(pt => pt.items || []));
+    const it = items.find(x => x.sheet === m) || items.find(x => x.key && x.key === m.q) || items.find(x => x.key && m.q && m.q.startsWith(x.key + '-'));
+    return it && it.slide != null ? it.slide : -1;
+  }
+  function sheetOfSlide(i) {
+    const toc = (window.AwsajNav && window.AwsajNav.toc) || [], items = [].concat(...toc.map(pt => pt.items || []));
+    const it = items.find(x => x.slide === i && x.sheet); return it ? it.sheet : null;
+  }
+  const sheetMode = () => { try { return P.nav.mode() === 'sheet'; } catch (e) { return false; } };
+  const cur = () => { try { return sheetMode() ? slideOfSheet(P.nav.sheetQ()) : P.nav.cur(); } catch (e) { return -1; } };
+  // writing on a problem (pen or highlighter, on the slide or on the sheet) marks its dot and every dot before it done;
+  // just focusing a problem does not (the dots before it fill, as on the slides). Kept for this visit (sessionStorage).
+  const WK = 'awsajParts:written:' + (location.pathname || '');
+  let written = (() => { try { return +(sessionStorage.getItem(WK) || -1); } catch (e) { return -1; } })();
+  function noteWritten(i) { if (i < 0 || i <= written) return; written = i; try { sessionStorage.setItem(WK, String(i)); } catch (e) { } render(); }
+  function sheetSpot(x, y) {           // the sheet problem under a screen point (the player's problem map)
+    const pages = (P.sheetPages && P.sheetPages()) || [], map = P.sheetMap || [];
+    for (let i = 0; i < pages.length; i++) {
+      const r = pages[i].el.getBoundingClientRect(); if (!r.height || y < r.top || y > r.bottom || x < r.left || x > r.right) continue;
+      const ty = (y - r.top) / r.height, tx = (x - r.left) / r.width;
+      return map.find(m => m.p === i && ty >= m.t && ty <= m.b && tx >= m.l && tx <= m.r) || null;
+    }
+    return null;
+  }
 
   // decks: LESSON.partsNav (set by the page) or parts.json
   function loadDecks() {
@@ -65,12 +92,12 @@
     const c = cur(), parts = plan();
     let h = '<div class="pb-track" role="navigation" aria-label="Lesson parts"><span class="pb-lab">Lesson</span>';
     parts.forEach(p => {
-      const at = p.idx.indexOf(c), here = at >= 0, done = c >= 0 && c > p.idx[p.idx.length - 1];
+      const last = p.idx[p.idx.length - 1], at = p.idx.indexOf(c), here = at >= 0, done = (c >= 0 && c > last) || written >= last;
       h += `<div class="pb-part${here ? ' here' : ''}${done ? ' done' : ''}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
         `<button type="button" class="pb-name" data-go="${p.idx[0]}" title="Go to ${esc(p.name)}">${esc(p.name)}</button>` +
         (here ? `<span class="pb-badge">slide ${at + 1} of ${p.idx.length}</span>` : '') +
         '</div><div class="pb-dots">' +
-        p.idx.map(i => `<button type="button" class="pb-dot${i < c ? ' f' : ''}${i === c ? ' c' : ''}" data-go="${i}" aria-label="${esc(p.name)} slide ${p.idx.indexOf(i) + 1}"></button>`).join('') +
+        p.idx.map(i => `<button type="button" class="pb-dot${i < c || i <= written ? ' f' : ''}${i === c ? ' c' : ''}" data-go="${i}" aria-label="${esc(p.name)} slide ${p.idx.indexOf(i) + 1}"${i === c ? ' aria-current="step"' : ''}></button>`).join('') +
         (p.name === 'Warm-up' && warmPaper ? `<a class="pb-paper" href="${esc(warmPaper)}" title="Paper warm-up (its own deck)" aria-label="Paper warm-up">${icon('file-text')}<span>Paper</span></a>` : '') +
         (p.name === 'Exit' && exitPaper ? `<a class="pb-paper" href="${esc(exitPaper)}" title="Paper exit ticket (its own deck)" aria-label="Paper exit ticket">${icon('file-text')}<span>Paper</span></a>` : '') +
         '</div></div>';
@@ -88,7 +115,11 @@
   }
   function onClick(e) {
     const g = e.target.closest('[data-go]'); if (!g) return;
-    try { P.nav.go(+g.dataset.go); } catch (x) { }
+    const i = +g.dataset.go;
+    // the PDF view: a dot (or a part's name) focuses its problem on the sheet and zooms in to it, like a tap on the
+    // problem; a slide with no problem on the sheet opens on the slides
+    const m = sheetMode() && sheetOfSlide(i);
+    try { if (m) { P.nav.sheet(m); const A = window.AwsajAplus; if (A && A.refocus) setTimeout(() => A.refocus(), 60); } else P.nav.go(i); } catch (x) { }
     setTimeout(render, 30);
   }
 
@@ -112,6 +143,14 @@
     P.slides.forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
     new MutationObserver(() => render()).observe(document.body, { attributes: true, attributeFilter: ['class'] });
     addEventListener('resize', () => render());
+    // the sheet's focused problem moves: the dots follow
+    const sh = document.getElementById('sheet');
+    if (sh) new MutationObserver(recs => { if (recs.some(r => [...r.addedNodes].some(n => n.nodeType === 1 && n.classList.contains('sfocus')))) render(); }).observe(sh, { childList: true, subtree: true });
+    // writing: a pen or highlighter stroke on the slide or the sheet
+    let down = null;
+    addEventListener('pointerdown', e => { const t = P.tool && P.tool(); down = (t === 'pen' || t === 'hl') && e.target.closest && e.target.closest('#stage, #sheet') ? { x: e.clientX, y: e.clientY } : null; }, true);
+    addEventListener('pointerup', e => { if (!down) return; const d = down; down = null;
+      if (sheetMode()) noteWritten(slideOfSheet(sheetSpot(d.x, d.y) || P.nav.sheetQ())); else noteWritten(P.nav.cur()); }, true);
   })();
-  Object.assign(A, { render, decks: () => decks, plan: () => (P ? plan() : []) });
+  Object.assign(A, { render, decks: () => decks, plan: () => (P ? plan() : []), cur: () => (P ? cur() : -1), written: () => written });
 })();

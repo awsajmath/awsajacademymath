@@ -157,3 +157,56 @@ problem has. A tap outside it (or Esc) closes it. Never printed; More > Problem 
 - Papers: 23,153 questions have Steps and Feedback only (no engine type for 18,156; 4,997 are choice or drawing
   questions). Should Easier / Same / Harder reach more of them (new engine types)?
 - The 18 papers still on two pages need item changes (list above).
+
+# Part 3: the 18 two-page papers (branch papers-fix-3, from batch-6dec)
+
+Tim (6 Dec): move the last question or questions to an optional "Page 2: extra", so the main paper is ONE page. The
+extra page is clearly labelled optional and has its own key; the main paper and key say nothing is missing.
+
+## What changed
+
+1. **Paper JSON:** the moved questions sit in sections marked `"extra": true` at the end, under their own section
+   title (for example "Before"). Their numbers carry on (13, 14), so nothing on the main paper is skipped.
+2. **Print view and PDF view** (`paper.js`):
+   - The main paper scores only its own questions ("Score / 11").
+   - Its answer strip lists only those questions, and its footer reads "Page 1 of 1".
+   - The extra page has its own header: Name, Class, Date and "Score / 3", the title "Page 2: extra (optional)",
+     and the line "Do this page if you have time".
+   - It also has its own answer strip and the footer "Page 2: extra (optional)".
+   - The key view prints the same two pages, each marked ANSWER KEY, with the answers in red.
+3. **Slides view:**
+   - The title slide reads "11 questions · about 15 minutes · extra page (optional): 3 more".
+   - The main questions count "n of 11"; the extra questions read "Homework · extra page (optional) · 1 of 3".
+   - The guide's Introduce line names the extra page.
+4. **Kept on a re-render:**
+   - `lessons/_kit/warmup/render.py` has `extra_page()`, and `lessons/_kit/warmup/extra_page.json` lists how many
+     questions each paper moves.
+   - `pack_audit.js` reports the extra page apart: its `pages` and `blank` count the main paper only.
+5. **The key's quick facts:** these are now measured without their red digits. Before, a fact with a 5-digit box
+   was a quick fact on the paper but not in the key, so the key went to two Facts columns and ran longer. This fix
+   applies to every key.
+
+## Questions moved (the fewest that make both the paper and the key one page)
+
+| Moved | Papers |
+|---|---|
+| 1 | k-part-whole-model homework-core |
+| 2 | g1-quarter-past-and-quarter-to homework-support, g2-collect-and-represent-data homework-support, g2-record-the-measurement-data-in-a-table homework-core, g4-add-tenths-and-hundredths-rename-tenths-as-hundredths homework-support, g4-draw-lines-and-angles-accurately homework-support, g4-measure-angles-up-to-180 homework-support, k-count-objects-from-a-larger-group homework-core, k-count-objects homework-core, k-part-whole-model homework-support, pk-copy-and-continue-simple-patterns homework-core, pk-create-own-maps-from-familiar-places homework-core, pk-explore-height homework-core, pk-give-instructions-to-build homework-core |
+| 3 | g1-temperature homework-core, g2-measure-in-centimetres-and-millimetres homework-core, g4-add-whole-numbers-with-more-than-four-digits homework-core, g4-measure-angles-up-to-180 homework-core |
+
+## Screenshots (deviceScaleFactor 2, `shots/p3-*`)
+
+- `p3-before-` and `p3-after-g4-measure-angles-homework-core.png`, plus their `-key.png`: G4 Measure angles, Core
+  homework.
+  - Before: 13 questions on page 1, and only question 14 on page 2.
+  - After: 11 questions on one page, then Page 2: extra (optional) with questions 12 to 14.
+- `p3-before-` and `p3-after-k-part-whole-model-homework-core.png`, plus their `-key.png`: K Part-whole model, Core
+  homework.
+  - After: 8 questions on one page, then question 9 on the extra page.
+
+## Open questions for Tim
+
+- In 10 of the 18 papers, the student paper alone would fit one page with fewer questions moved than the key needs
+  (G4 Measure angles Core: 1 for the paper, 3 for the key). The key is taller because each card has a red
+  "Answer: ..." line. Both move the same questions, so the student paper moves 1 or 2 more than it needs. Should the key drop its "Answer:" lines where the answer is already written in red in the
+  boxes? That would let fewer questions move.

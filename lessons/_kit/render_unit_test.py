@@ -82,12 +82,18 @@ p.choices.lets5 .ch.cl5 { width: calc(var(--ah) * .8 * var(--k)); height: calc(v
 .knote.kn5 { position: static; align-self: flex-end; flex: none; margin: 0.5mm 0 0.5mm auto; width: max-content; }
 p.chl5 .ch.kc { border: 0.9mm solid #c62828 !important; border-radius: 4mm; color: #c62828; }
 p.choices.lets5 .ch.cl5.kc { border-radius: 50%; color: #c62828; }
-/* Tim, 5 Dec night (white space above the problems): the standard chip sits on the prompt's line, top right, and a
-   picture sits right under the prompt, so the height goes to the pictures (assessment_space.py does the same to built
-   pages) */
+/* Tim, 5 Dec night (white space above the problems): the standard chip sits on the prompt's line, top right, so the
+   height goes to the pictures. Tim, 6 Dec: a picture is centred in the space under the prompt (assessment_space.space
+   spreads the room left evenly above and below the picture and the answer row; .gapb is its spacer), packed under
+   the prompt only when there is no room; the form pill sits on the subtitle line (assessment_space.py does the same
+   to built pages) */
 .qh > .ccss.qc { float: right; display: inline-block; font: 700 7.5pt Andika, sans-serif; color: #3d4752; background: #eef2f7;
   border: 0.7px solid #9aa6b2; border-radius: 1.5mm; padding: 0.2mm 1.3mm; line-height: 1.25; white-space: nowrap; margin: 1mm 0 0.5mm 2.5mm; }
-.cell > .vis, .cell > .pw > .vis { align-items: flex-start; } .cell > .vis { margin-top: 0; }
+.qh { display: flex; align-items: flex-start; } .qh > .ccss.qc { float: none; order: 3; flex: none; } .qh > .prompt { flex: 1 1 auto; min-width: 0; }
+.row > .cell:not(:only-child) > .qh { display: block; } .row > .cell:not(:only-child) > .qh > .ccss.qc { display: table; float: none; margin: 0 0 0.6mm auto; }   /* a narrow cell: the chip on its own line, top right */
+/* (WeasyPrint ran the prompt under a floated chip: the chip is its own column on the prompt's line) */
+.cell > .vis, .cell > .pw > .vis { align-items: center; } .cell > .vis { margin-top: 0; } .cell > .gapb { flex: 0 1 auto; min-height: 0; }
+.title small .frm { margin: 0 2mm 0 0; vertical-align: 0.1em; }
 .ccssl { text-align: right; line-height: 1; margin: 0.4mm 0 0.6mm; flex: none; }
 .ccssl .ccss { display: inline-block; font: 700 7.5pt Andika, sans-serif; color: #3d4752; background: #eef2f7; border: 0.7px solid #9aa6b2;
   border-radius: 1.5mm; padding: 0.2mm 1.3mm; line-height: 1.25; white-space: nowrap; }
@@ -644,12 +650,12 @@ def build_html(uid, tr, form, its, key=False):
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', RT.RS.css(R2.STYLE), flags=re.S)
     fname = dict((f, n) for f, n, _ in FORMS)[form]
     chip = f'<span class="gchip" style="background:{RT.GRADE_COLOR[g]}">{G_}</span>'
-    trk = f'<span class="trk" style="background:{VCOLOR[tr]}">{VNAME[tr]}</span><span class="frm">{fname}</span>'
+    trk = f'<span class="trk" style="background:{VCOLOR[tr]}">{VNAME[tr]}</span>'
     title = f'{u.get("kind_title", "Unit assessment")}: {H.escape(u["name"])}'
     head = (f'<div class="hdr"><div>Name: <span style="width:70mm">&nbsp;</span></div><div>Class: <span style="width:22mm">&nbsp;</span></div>'
             f'<div>Date: <span style="width:30mm">&nbsp;</span></div></div>'
             f'<div class="title" style="border-bottom-color:{RT.GRADE_COLOR[g]}">{chip}{title}{" · ANSWER KEY" if key else ""}{trk}'
-            f'<small>{G_} · {H.escape(u.get("code", uid))} · Awsaj Academy</small></div>')
+            f'<small><span class="frm">{fname}</span>{G_} · {H.escape(u.get("code", uid))} · Awsaj Academy</small></div>')
     foot = f'<span>{G_} · {H.escape(u.get("code", uid))} {H.escape(u["name"])} · {u.get("kind_title", "Unit assessment")} · {VNAME[tr]} · {fname} · Awsaj Academy</span>'
     blocks = []
     def blk(inner, grow=False):
@@ -733,6 +739,8 @@ def build_test(uid, tr, form, its, by, tw, untested, fc, report):
     os.replace(os.path.join(d, f'{f}-key-answers.html'), os.path.join(d, f'{f}-key.html'))
     RT.append_notes_to_html(os.path.join(d, f'{f}-key.html'), ndoc)
     os.remove(kpdf); os.remove(npdf)
+    import assessment_space as AS                  # Tim, 6 Dec: each picture centred in its box when there is room
+    for x in (f'{f}.html', f'{f}-key.html'): AS.one(os.path.join(d, x), fc, pdf=True)
     import check_test_layout as CL
     r = CL.check_one(dict(unit=uid, test=f, pdf=pdf, html=sh, pages=rep['pages'], cap=PAGE_CAP[g], design=DESIGN_PAGES[g], rep=rep,
                           doc=doc, kdoc=kdoc, items=len(its), grade=GNAME[g], its=its))

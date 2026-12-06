@@ -4,22 +4,29 @@ rung and strand assessments, student pages and keys), with every item unchanged:
 
   1. the standard chip (e.g. 4.NBT.A.1) moves from its own line under the prompt onto the prompt's line, top right
      (render_unit_test.cell now builds it there too);
-  2. a picture sits right under the prompt (top of its box, not in the middle), so there is no gap above it;
+  2. (5 Dec) a picture sat right under the prompt; Tim, 6 Dec, wants it centred: see 6;
   3. every picture is grown again to fill its box (render_sheet_weasy._picture_sizes, the step the builders run), so
      the height the chip line took goes to the pictures;
   4. hop shift charts (hops_swap_straight / hops_reflow) are kept at full size with no other picture shrinking: on a
      page with a hop chart the growing blocks are re-shared so that the chart is at least its full size and every
      other picture at least the size it had before hops_reflow.py shrank it (else the size it has now); if a page
-     cannot hold that, the last problem on it moves to the next page (the page plan, not the items, changes).
+     cannot hold that, the last problem on it moves to the next page (the page plan, not the items, changes);
+  5. (Tim, 6 Dec) the header: the form pill (Post-assessment) moves onto the subtitle line, and the page body starts
+     where the header really ends (head_tops / set_top), so "Grade 2 · G2.NBT.2 · Awsaj Academy" no longer runs
+     into the score bar;
+  6. (Tim, 6 Dec) centre if there is room, else pack (space): the pictures keep their size; the room a box has to
+     spare is shared over the page's blocks with pictures and spread evenly above the picture, between it and the
+     answer row and under the answer row. A picture that fills its box stays packed under the prompt.
 
-    python3 lessons/_kit/assessment_space.py [--pdf] [--hops PRE_REFLOW_ROOT PRE_SWAP_ROOT] [files...]
+    python3 lessons/_kit/assessment_space.py [--pdf] [--tops TOPS.json] [--hops PRE_REFLOW_ROOT PRE_SWAP_ROOT] [files...]
     python3 lessons/_kit/assessment_space.py --pages OLD_ROOT   page counts into items.json, tests/index.json and the review pages
 
 With no files: every lessons/tests/*/*.html page with planned pages, except lessons/tests/strand-measurement, the old
 place value pilot pages (pre/post) and the diagnostic. --pdf re-prints each changed page's PDF from the same
 layout (as assessment_wording.reprint does, a key with its teacher notes). --hops gives the trees for step 4 (git archive 29c7810a5^ lessons/tests, and
-088277a56^ lessons/tests for the charts that were still fitted). Steps 1 to 3 can run again (they change nothing
-the second time); run step 4 once, on the pages as main has them, each student page before its key (a key takes its
+088277a56^ lessons/tests for the charts that were still fitted). --tops: the header tops (head_tops) read from the
+file, or worked out and written there (to share between runs over parts of the list). Steps 1 to 3, 5 and 6 can run
+again (they change nothing the second time); run step 4 once, on the pages as main has them, each student page before its key (a key takes its
 student page's page plan).
 """
 import glob, json, os, re, sys
@@ -33,8 +40,11 @@ MARK = '/* chip on the prompt line */'
 CSS = (f'<style>{MARK} .qh > .ccss.qc {{ float: right; display: inline-block; font: 700 7.5pt Andika, sans-serif; color: #3d4752;'
        ' background: #eef2f7; border: 1px solid #9aa6b2; border-radius: 1.5mm; padding: 0.2mm 1.3mm; line-height: 1.25;'
        ' white-space: nowrap; margin: 1mm 0 0.5mm 2.5mm; }'
-       ' .cell > .vis, .cell > .pw > .vis { align-items: flex-start; } .cell > .vis { margin-top: 0; }'
-       ' .ccssl.kline { justify-content: flex-start; }</style>')
+       ' .qh { display: flex; align-items: flex-start; } .qh > .ccss.qc { float: none; order: 3; flex: none; } .qh > .prompt { flex: 1 1 auto; min-width: 0; }'
+       ' .row > .cell:not(:only-child) > .qh { display: block; } .row > .cell:not(:only-child) > .qh > .ccss.qc { display: table; float: none; margin: 0 0 0.6mm auto; }'
+       ' .cell > .vis, .cell > .pw > .vis { align-items: center; } .cell > .vis { margin-top: 0; } .cell > .gapb { flex: 0 1 auto; min-height: 0; }'
+       ' .ccssl.kline { justify-content: flex-start; } .title small .frm { margin: 0 2mm 0 0; vertical-align: 0.1em; }</style>')
+CSS_AT = re.compile(r'<style>' + re.escape(MARK) + r'.*?</style>', re.S)
 SIZE = re.compile(r'max-height:none !important;max-width:none !important;width:[0-9.]+px;height:[0-9.]+px;?'
                   r'(?:min-height:0 !important;)?(?:margin-left:auto !important;margin-right:auto !important;?)?')
 NOTES_AT = '<style>@media screen { .knotes'
@@ -65,7 +75,8 @@ def move_chips(h):
         pos = m.end(); n += 1
     out.append(h[pos:])
     h = ''.join(out)
-    if MARK not in h and ('class="qh"' in h): h = h.replace('</head>', CSS + '</head>', 1)
+    if MARK in h: h = CSS_AT.sub(lambda m: CSS, h, count=1)
+    elif 'class="qh"' in h: h = h.replace('</head>', CSS + '</head>', 1)
     return h, n
 
 
@@ -282,6 +293,147 @@ def refill(h, base, fc):
     return setsizes(h0, sizes) if sizes else h0
 
 
+# ------------------------------------------------------------------ 5. the header (Tim, 6 Dec)
+def fix_head(h):
+    """the form pill (Post-assessment) goes onto the subtitle line ("Grade 2 · G2.NBT.2 · Awsaj Academy"), so the
+    header is the Name line, the title line and one line under it."""
+    return re.sub(r'(<span class="frm">[^<]*</span>)<small>', r'<small>\1', h)
+
+
+PBODY = re.compile(r'<div class="pbody fill" style="height:([0-9.]+)px;top:([0-9.]+)px">')
+
+
+def head_tops(files, fc):
+    """{file: top px the page body needs}: the bottom of each page's header as WeasyPrint lays it out (after
+    move_chips and fix_head), one document per stylesheet. The tops written in the pages came from the builders'
+    measure; the subtitle line ran into the score bar where the header has since grown a line."""
+    import render_sheet_weasy as RW
+    groups = {}
+    for f in files:
+        h = fix_head(move_chips(split_notes(open(f, encoding='utf-8').read())[0])[0])
+        m = PBODY.search(h)
+        if not m: continue
+        s, _e = _pages_span(h)
+        pg = page_divs(h)[0]
+        groups.setdefault(re.sub(r'<title>.*?</title>', '', h[:s], flags=re.S), []).append(
+            (f, pg[:pg.index('<div class="pbody')] + m.group(0) + '</div></div>', float(m.group(2))))
+    out = {}
+    for pre, items in groups.items():
+        doc = render(pre + ''.join(x[1] for x in items) + '</div></body></html>', os.path.dirname(items[0][0]), fc)
+        heads, bodies = [], []
+        for pg in doc.pages:
+            for b, el, _ in RW._first_boxes(pg._page_box):
+                cl = RW._classes(el)
+                if 'phead' in cl: heads.append(b.position_y + b.margin_height())
+                if 'pbody' in cl: bodies.append(b.position_y)
+        assert len(heads) == len(bodies) == len(items), (len(heads), len(bodies), len(items))
+        for (f, _x, top), hb, pt in zip(items, heads, bodies): out[f] = round(top + hb - pt, 3)
+    return out
+
+
+def set_top(h, top):
+    """the page body starts at top (px) on every page; the room it gains or loses is shared over each page's growing
+    blocks. Returns (html, px the body grew)."""
+    m = PBODY.search(h)
+    if not m or abs(float(m.group(2)) - top) < 0.5: return h, 0
+    cap, old = float(m.group(1)), float(m.group(2)); d = old - top
+    h = PBODY.sub(f'<div class="pbody fill" style="height:{cap + d:.3f}px;top:{top:.3f}px">', h)
+    for pg in page_divs(h):
+        g = GROW.findall(pg)
+        new = pg
+        for hh, bi in g:
+            new = new.replace(f'<div style="height:{hh}px" data-bi="{bi}"', f'<div style="height:{float(hh) + d / len(g):.3f}px" data-bi="{bi}"', 1)
+        h = h.replace(pg, new, 1)
+    return h, d
+
+
+# ------------------------------------------------------------------ 6. centre if there is room, else pack (Tim, 6 Dec)
+GAPB = re.compile(r'<div class="gapb" style="height:[0-9.]+px"></div>')
+H0 = re.compile(r'<div style="height:[0-9.]+px" (data-bi="\d+" class="[^"]*") data-h0="([0-9.]+)">')
+PACK = 6       # px under a picture that fills its box (render_sheet_weasy._picture_sizes: room = box - 6): packed
+
+
+def strip_space(h):
+    """undo space(): the spacers out, each block back to its height before."""
+    return H0.sub(lambda m: f'<div style="height:{m.group(2)}px" {m.group(1)}>', GAPB.sub('', h))
+
+
+def _cell_end(pg, q):
+    """index of the closing </div> of the cell with data-q q in pg, or None."""
+    i = pg.find(f'data-q="{q}"')
+    if i < 0: return None
+    i = pg.rfind('<div', 0, i); depth = 0
+    for m in re.compile(r'<div\b|</div>').finditer(pg, i):
+        depth += 1 if m.group(0) == '<div' else -1
+        if depth == 0: return m.start()
+    return None
+
+
+def space(h, doc, sizes, share=True):
+    """Tim, 6 Dec: "the picture must be CENTRED vertically (and horizontally) in the space below the prompt ...
+    keep full size, centre them, and spread the leftover space evenly above and below the picture and the answer row.
+    Only when there is NOT enough room is it fine to pack the picture tight under the prompt." doc: the pages laid
+    out with the pictures unsized (as refill lays them out), sizes: their sizes (render_sheet_weasy._picture_sizes).
+    The pictures keep their sizes. On each page the room a picture's box has to spare (a picture bound by its box's
+    width) is shared out equally over the page's blocks with pictures, so a block whose picture fills its box gets
+    some too. Then in each box the room left is spread evenly: above the picture, between it and the answer row and
+    under the answer row (a spacer at the end of the box; the picture centred in its box does the rest). A picture
+    with no room to spare stays packed under the prompt. share=False: no room moves between blocks. Returns (html, {"centred": n, "packed": n})."""
+    import render_sheet_weasy as RW
+    cells = {}                                         # page -> {bi: [[q, L, after]]}
+    for pi, pg in enumerate(doc.pages):
+        for b, el, anc in RW._first_boxes(pg._page_box):
+            cl = RW._classes(el)
+            bi = next((a.get('data-bi') for a in reversed(anc) if a.get('data-bi') is not None), None)
+            if bi is None: continue
+            if 'cell' in cl and el.get('data-q'):
+                cells.setdefault(pi, {}).setdefault(bi, []).append([el.get('data-q'), None, False]); continue
+            if 'vis' not in cl or not anc or 'cell' not in RW._classes(anc[-1]) or not anc[-1].get('data-q'): continue
+            kids = [c for c in el if isinstance(c.tag, str)]
+            if not kids or any(not (c.tag == 'img' or c.tag.endswith('svg')) or c.get('data-wp') not in sizes for c in kids): continue
+            if sum(sizes[c.get('data-wp')][0] for c in kids) > b.padding_width() + 1: continue
+            sib = [c for c in anc[-1] if isinstance(c.tag, str)]
+            after = any(set(RW._classes(c)).isdisjoint({'knote', 'gapb'}) for c in sib[sib.index(el) + 1:])
+            for c in cells.get(pi, {}).get(bi, []):
+                if c[0] == anc[-1].get('data-q'): c[1] = b.padding_height() - max(sizes[x.get('data-wp')][1] for x in kids); c[2] = after
+    pgs = page_divs(h); st = {'centred': 0, 'packed': 0}
+    out = []
+    for pi, pg in enumerate(pgs):
+        _of, rows = block_of(pg)
+        blocks = {bi: float(hh) for hh, bi in GROW.findall(pg)}
+        info = cells.get(pi, {})
+        pic = [bi for bi in blocks if any(c[1] is not None for c in info.get(bi, []))]
+        give = {bi: max(0, min(c[1] for c in info[bi]) - PACK) for bi in pic
+                if rows.get(bi, 1) == 1 and all(c[1] is not None for c in info[bi])}
+        total = sum(give.values())
+        d = {bi: 0.0 for bi in blocks}
+        if share and len(pic) > 1 and total > 2 * PACK:
+            for bi in pic: d[bi] = total / len(pic) - give.get(bi, 0)
+        new = pg
+        for bi, hh in blocks.items():
+            if abs(d[bi]) < 0.5: d[bi] = 0; continue
+            was = _fmt(pg, bi)
+            new = re.sub(r'<div style="height:[0-9.]+px" (data-bi="' + bi + r'" class="[^"]*")>',
+                         lambda m: f'<div style="height:{hh + d[bi]:.3f}px" {m.group(1)} data-h0="{was}">', new, count=1)
+        for bi in blocks:
+            for q, L, after in info.get(bi, []):
+                if L is None: continue
+                L += d[bi] / rows.get(bi, 1)
+                if L <= 2 * PACK: st['packed'] += 1; continue
+                st['centred'] += 1
+                if not after: continue
+                j = _cell_end(new, q)
+                if j is not None: new = new[:j] + f'<div class="gapb" style="height:{L / 3:.3f}px"></div>' + new[j:]
+        out.append(new)
+    j, end = _pages_span(h)
+    return h[:j] + ''.join(out) + h[end:], st
+
+
+def _fmt(pg, bi):
+    """the block's height as the page writes it"""
+    return re.search(r'<div style="height:([0-9.]+)px" data-bi="' + bi + '"', pg).group(1)
+
+
 # ------------------------------------------------------------------ hop charts
 def hop_needs(f, h, pre_reflow, pre_swap):
     """(html with any still-fitted chart swapped for its full-size drawing, {data-wp: min height}) for a hop page:
@@ -332,17 +484,20 @@ def print_pdf(f, doc, notes, fc):
     return old, new
 
 
-def one(f, fc, hops=None, pdf=False):
+def one(f, fc, hops=None, pdf=False, tops=None):
     h = open(f, encoding='utf-8', newline='').read()
     page, notes = split_notes(h)
     base = os.path.dirname(os.path.abspath(f))
     before = cur_sizes(page)
     page, n = move_chips(page)
+    page = strip_space(fix_head(page))
     need, charts, short = {}, set(), {}
     if hops is not None:
         page, need, charts = hop_needs(f, page, *hops)
         if not charts: need = {}
     page = strip_sizes(page)
+    grew = 0
+    if tops and f in tops: page, grew = set_top(page, tops[f])
     moved = []
     if need:
         force = None
@@ -350,9 +505,18 @@ def one(f, fc, hops=None, pdf=False):
             force = [[BI(b) for b in body_blocks(pg)] for pg in page_divs(open(f[:-len('-key.html')] + '.html', encoding='utf-8').read())]
         page, moved = plan(page, need, base, fc, force)
         page, short = reshare(page, need, base, fc)
-    page = refill(page, base, fc)
+    import render_sheet_weasy as RW
+    doc0 = render(page, base, fc)                     # refill, then the room spread (one layout for both)
+    sizes = RW._picture_sizes(doc0)
+    if sizes: page = setsizes(page, sizes)
+    sized = page
+    page, sp = space(sized, doc0, sizes)
     doc = render(page, base, fc)
     ov = overflow(doc)
+    if ov:                                            # the room shared over the page did not fit: spacers only
+        page, sp = space(sized, doc0, sizes, share=False)
+        doc = render(page, base, fc)
+        ov = overflow(doc)
     after = cur_sizes(page)
     out = page if not notes else page[:page.rindex('</body>')] + notes + page[page.rindex('</body>'):]
     if out != h: open(f, 'w', encoding='utf-8', newline='').write(out)
@@ -362,7 +526,8 @@ def one(f, fc, hops=None, pdf=False):
     return dict(file=os.path.relpath(f, TESTS), chips=n, pages=len(doc.pages), overflow=ov, pictures=len(after),
                 bigger=len(bigger), smaller=smaller, short=sorted(short), charts=sorted(charts),
                 chart_h={k: round(after[k][1], 1) for k in charts if k in after},
-                need={k: round(v, 1) for k, v in need.items() if k in charts}, moved=moved, changed=out != h, pdf=pp)
+                need={k: round(v, 1) for k, v in need.items() if k in charts}, moved=moved, changed=out != h, pdf=pp,
+                head=round(grew, 1), **sp)
 
 
 def sync_pages(old_root):
@@ -445,11 +610,18 @@ def main(a):
     hops = None
     if '--hops' in a:
         i = a.index('--hops'); hops = (a[i + 1], a[i + 2]); a = a[:i] + a[i + 3:]
+    tops = None
+    if '--tops' in a:                                 # head_tops for these pages, read from (or first written to) a file
+        i = a.index('--tops'); tp = a[i + 1]; a = a[:i] + a[i + 2:]
+        if os.path.exists(tp): tops = json.load(open(tp, encoding='utf-8'))
     files = [os.path.abspath(x) for x in a] or pages_list()
     from weasyprint.text.fonts import FontConfiguration
     fc = FontConfiguration()
+    if tops is None:
+        tops = head_tops(files, fc)
+        if '--tops' in sys.argv: json.dump(tops, open(tp, 'w', encoding='utf-8'), indent=0)
     for f in files:
-        print(json.dumps(one(f, fc, hops, pdf)), flush=True)
+        print(json.dumps(one(f, fc, hops, pdf, tops)), flush=True)
 
 
 if __name__ == '__main__':

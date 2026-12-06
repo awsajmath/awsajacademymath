@@ -316,7 +316,7 @@ const VIEW = () => {
     const ends = hs ? [...hs.querySelectorAll('path.ps-hop')].map(e => { const m = [...(e.getAttribute('d') || '').matchAll(/(-?[\d.]+),(-?[\d.]+)/g)]; return m.length ? +m[m.length - 1][1] : NaN; }) : [];
     let fill = 0; if (svg && vis) { const a = vis.getBoundingClientRect(), rs = [...svg.children].map(e => e.getBoundingClientRect()).filter(r => r.width > 1);
       if (rs.length) fill = Math.max((Math.max(...rs.map(r => r.right)) - Math.min(...rs.map(r => r.left))) / a.width, (Math.max(...rs.map(r => r.bottom)) - Math.min(...rs.map(r => r.top))) / a.height); }
-    return { st: window.AwsajSteps.state(), texts: svg ? [...svg.querySelectorAll('text')].map(t => t.textContent.trim()) : [],
+    return { st: window.AwsajSteps.state(), why: (box.querySelector('.ps-why') || {}).textContent || '', texts: svg ? [...svg.querySelectorAll('text')].filter(t => !t.classList.contains('ps-ctxl')).map(t => t.textContent.trim()) : [], ctx: svg ? [...svg.querySelectorAll('text.ps-ctxl')].map(t => t.textContent.trim()) : [],
       hops: ends.length, heads: hs ? hs.querySelectorAll('.ps-ah').length : 0, endOff: ends.length ? Math.max(...ends.map(x => Math.min(...ticks.map(t => Math.abs(t - x))))) : 0,
       parts: box.querySelectorAll('.ps-part').length, carry: !!box.querySelector('.ps-carry'), thumb: !!box.querySelector('.ps-qpic'),
       verdict: [...box.querySelectorAll('.ps-verdict')].map(t => t.textContent.trim()), fill,
@@ -380,6 +380,45 @@ const VIEW = () => {
     ok(L && /^We decide: is it true\? The shaded parts are the same amount/.test(L.st.goal || '') && /So it is true: the shaded parts are the same amount\.$/.test(L.st.steps[L.st.steps.length - 1]), `main idea: the goal, then "So it is true: ..." (${L && L.st.goal} / ${L && L.st.steps[L.st.steps.length - 1]})`);
     ({ v, errs } = await runIn('g2-partition-a-rectangle-into-rows-and-columns-of-squares', 'pre-1')); L = v[v.length - 1];
     ok(L && L.st.goal === 'We find: 4 + 4 + 4 = ?' && /So 4 \+ 4 \+ 4 = 12\.$/.test(L.st.steps[L.st.steps.length - 1]), `main idea: "We find: 4 + 4 + 4 = ?", then "So 4 + 4 + 4 = 12." (${L && L.st.goal} / ${L && L.st.steps[L.st.steps.length - 1]})`);
+    // column addition as atoms (batch 3): one move per step, the exchange in its own step, "exchange" not "carry"
+    ({ v, errs } = await runIn('g2-collect-and-represent-data', 'warm-3')); L = v[v.length - 1];
+    ok(L && L.st.visual === 'column' && L.st.steps.length >= 5 && L.st.steps.some(t => /^Exchange 10 ones for 1 ten\. Write 3\./.test(t)) && L.st.steps.some(t => /^Write the new 1 above the tens\./.test(t)) && !L.st.steps.some(t => /carry|borrow/i.test(t)) && L.filled.join() === '73', `column atoms: 46 + 27 in 5 moves, the exchange its own step, 73 written (${L && L.st.steps.join(' / ')})`);
+    ok(!errs.length, `column atoms: no page errors (${errs.slice(0, 3).join(' | ')})`);
+    ok(L && L.st.why === 'Why? Point to the 1 we wrote above the tens.', `why: the column run ends with a pointing Why prompt (${L && L.st.why})`);
+    // count on from the larger number (Tim, 6 Dec): 7 + 9 starts at 9
+    ({ v, errs } = await runIn('g2-add-10s-across-a-100', 'warm-0')); L = v[v.length - 1];
+    ok(L && /^Start at 9\./.test(L.st.steps[0]) && v[0].texts.includes('9') && !v[0].texts.includes('7'), `larger first: 7 + 9 starts at 9 (${L && L.st.steps[0]})`);
+    ok(L && /^Why\? Point to the (10 we made|larger number)\.$/.test(L.st.why) && L.why, `why: 7 + 9 ends with a pointing Why (the 10 we made where the steps make 10, else the larger number) shown on the last step (${L && L.st.why})`);
+    // the number line over a context range (Tim, 6 Dec): 1 less than 7 on 0 to 10, every tick labelled
+    ({ v, errs } = await runIn('k-1-less', 'ido-0')); L = v[v.length - 1];
+    ok(L && L.st.visual === 'hops' && ['0', '1', '5', '10'].every(n => L.ctx.includes(n)), `context range: 1 less than 7 on a 0 to 10 line (${L && L.ctx.join(' ')})`);
+    ok(L && L.st.goal && /^Why\? Point to /.test(L.why), `house style: a goal line and a Why pill on the last step (${L && L.st.goal} / ${L && L.why})`);
+    // stacked fractions: "Write 1 over 4." in a fraction lesson is written 1/4, stacked
+    { const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage();
+      await p.goto(`http://127.0.0.1:${PORT}/lessons/g1-recognise-a-quarter/index.html`, { waitUntil: 'load' });
+      await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 30000 });
+      await p.evaluate(() => { const e = document.querySelector('[data-q="ido-0"]'), s = e && e.closest('section'), i = window.AwsajPlayer.slides.indexOf(s); if (i >= 0) window.AwsajPlayer.nav.go(i); }); await wait(400);
+      await p.evaluate(() => window.AwsajSteps.open('ido-0')); await wait(400);
+      for (let k = 0; k < 6; k++) { await p.evaluate(() => window.AwsajSteps.next()); await wait(100); }
+      const fr = await p.evaluate(() => [...document.querySelectorAll('.ps-layer .ps-notes .ps-fr')].map(e => e.textContent));
+      ok(fr.includes('14'), `stacked fractions: 1/4 drawn stacked in the step (${fr.join(',')})`);
+      await ctx.close(); }
+    // the goal line and the current step stay in view with the Guide panel open (1366x768); nothing cut under the goal
+    { const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage();
+      await p.goto(`http://127.0.0.1:${PORT}/lessons/g2-understand-the-whole/index.html`, { waitUntil: 'load' });
+      await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 30000 });
+      await p.evaluate(() => { const g = document.getElementById('guide'); if (g && !g.classList.contains('open')) window.AwsajPlayer.guide(true); });
+      await p.evaluate(q => { const e = document.querySelector(`[data-q="${q}"]`), s = e && e.closest('section'), i = window.AwsajPlayer.slides.indexOf(s); if (i >= 0) window.AwsajPlayer.nav.go(i); }, 'wedo-2'); await wait(400);
+      await p.evaluate(() => window.AwsajSteps.open('wedo-2')); await wait(500);
+      const M = (await p.evaluate(() => window.AwsajSteps.state())).total, badK = [];
+      for (let k = 0; k < M; k++) { await wait(450);
+        const f = await p.evaluate(() => { const nl = document.querySelector('.ps-layer .ps-notes'), g = nl && nl.querySelector('.ps-goal'), n = nl && nl.querySelector('.ps-note.ps-now'); if (!nl || !n) return false;
+          const a = nl.getBoundingClientRect(), gr = g ? g.getBoundingClientRect() : { top: a.top, bottom: a.top }, r = n.getBoundingClientRect(), inn = x => x.top >= a.top - 1 && x.bottom <= a.bottom + 1;
+          const cut = [...nl.querySelectorAll('.ps-note')].some(x => { const q = x.getBoundingClientRect(); return q.height > 0 && q.top < gr.bottom - 1 && q.bottom > gr.bottom + 1; });
+          return inn(gr) && inn(r) && r.top >= gr.bottom - 1 && !cut; });
+        if (!f) badK.push(k + 1); if (k < M - 1) await p.evaluate(() => window.AwsajSteps.next()); }
+      ok(M >= 5 && !badK.length, `step column: with the Guide open, the goal line and the current step fully in view on every step (${M} steps; not on ${badK.join(',') || 'none'})`);
+      await ctx.close(); }
     // the picture fills the drawing area (at least 80% of its width or height) on Tim's three examples
     for (const q of ['warm-1', 'pre-1', 'ido-0']) { ({ v } = await runIn('g3-represent-numbers-to-1000', q)); L = v[v.length - 1];
       ok(L && L.fill >= 0.8, `picture fill: g3 ${q} uses ${L && L.fill.toFixed(2)} of the drawing area (at least 0.8)`); }
