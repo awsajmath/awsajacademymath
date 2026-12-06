@@ -84,15 +84,15 @@
     { id: 'mganswer', label: 'Magic answer', ic: 'scan-eye', el: pick('#apTeach [data-ink="answer"]', '#mgAns'), title: 'Magic answer: tap an answer box to reveal its answer. Tap again to hide it' },
     { id: 'answer', label: 'Show answer', ic: 'eye', el: pick('#apHdrAns', '#ansBtn'), title: 'Show the answer to the problem on screen (A)', cls: 'ans',
       avail: () => { const a = P().answer; return a ? !!a.has() : shown(pick('#apHdrAns', '#ansBtn')()); },
-      // it toggles (Tim, 6 Dec): pressed while answers show, "Hide answer" then; a lesson Warm-up shows one box per press
+      // it toggles (Tim, 6 Dec): pressed while answers show, "Hide answer" then
       active: () => ansOn(), word: () => ansWord(), icw: () => ansOn() ? 'eye-off' : 'eye',
-      tip: () => ansOn() && !/^Answer \d/.test(ansWord()) ? 'Hide the answer (A)' : 'Show the answer to the problem on screen (A)' }
+      tip: () => ansOn() ? 'Hide the answer (A)' : 'Show the answer to the problem on screen (A)' }
     // Tools is not on the bottom bar (Tim, 5 Dec, night): the tools stay in More, the guide's best tools and the lesson menu
   ];
-  // a lesson Warm-up slide (warmans.js): the answers one box at a time
+  // a lesson Warm-up slide (warmans.js): its boxes' answers
   const warm = () => { try { return window.AwsajWarmAns && window.AwsajWarmAns.ready ? window.AwsajWarmAns.state() : []; } catch (e) { return []; } };
   const ansOn = () => { const w = warm(); if (w.length) return w.some(Boolean); try { const a = P().answer; return !!(a && a.has() && a.shown()); } catch (e) { return false; } };
-  const ansWord = () => { const w = warm(), n = w.filter(Boolean).length; if (w.length) return n >= w.length ? 'Hide answer' : n ? `Answer ${n + 1} of ${w.length}` : 'Show answer'; return ansOn() ? 'Hide answer' : 'Show answer'; };
+  const ansWord = () => ansOn() ? 'Hide answer' : 'Show answer';
   const ITEMS = [
     // Writing
     { id: 'point', g: 'Writing', label: 'Pointer', ic: 'pointer', el: inkSel('point'), title: 'Pointer (Esc)' },

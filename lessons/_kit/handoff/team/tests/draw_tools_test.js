@@ -336,10 +336,10 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
         withKey++; if (s.off) { off++; bad.push(i + 1); continue; }
         await p.click('#sbar [data-sb=answer]'); await wait(250);
         const shown = await p.evaluate(() => { const sec = document.querySelector('#stage section.on'), a = sec.querySelector('.answer');
-          if (sec.dataset.wans) return sec.querySelectorAll('.wcell.wshow').length === 1 ? 'one' : false;   // a Warm-up slide (warmans.js): one problem's answer per press
+          if (sec.dataset.wans) return sec.querySelectorAll('.wcell.wshow').length === sec.querySelectorAll('.wcell').length;   // a Warm-up slide (warmans.js): every box's answer
           return (a && !a.hidden) || sec.getAttribute('data-mg-rev') === '1'; });
         const word = await p.$eval('#sbar [data-sb=answer]', e => e.textContent);
-        if (shown === 'one' || (shown && /Hide answer/.test(word))) works++; else bad.push('works:' + (i + 1));
+        if (shown && /Hide answer/.test(word)) works++; else bad.push('works:' + (i + 1));
         await p.click('#sbar [data-sb=answer]'); await wait(200);
       }
       ok(withKey > 5 && off === 0, `${T}: ${les}: on every slide with an answer (${withKey} slides, off on ${off}: ${bad})`);
@@ -442,7 +442,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
 
   /* ---------------- 9. Show answer toggles (Tim, 6 Dec): a press shows the answer (the button pressed, "Hide answer", its
      tip "Hide the answer"), a second press hides it; another slide or page and back: hidden again. A lesson slide, a
-     warm-up paper, a homework key view, the PDF view and a Check box shown big; a lesson Warm-up shows a box per press. */
+     warm-up paper, a homework key view, the PDF view and a Check box shown big; a lesson Warm-up shows every box's answer, then hides them (its boxes' corner Answer: one box). */
   {
     const T = 'Show answer toggles';
     const st = p => p.evaluate(() => { const bt = document.querySelector('#sbar [data-sb=answer]'), a = window.AwsajPlayer.answer;
@@ -478,13 +478,17 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
       ok(!p.errs.length, `${T} (${where}): no page errors ${p.errs.join(' | ')}`);
       await p.context().close();
     }
-    // a lesson Warm-up: one box per press ("Answer 2 of 4" ...), then Hide answer hides them all
+    // a lesson Warm-up: every box's answer, then all hidden; a box's corner button (Answer) shows just that box
     const w = await open(b, 'lessons/g2-compare-numbers-to-1000/index.html');
     await w.evaluate(() => window.AwsajPlayer.show(window.AwsajPlayer.slides.findIndex(s => s.dataset.sec === 'Warm-up' && s.querySelector('.wcell')))); await wait(800);
     const n = await w.evaluate(() => window.AwsajWarmAns.state().length), seq = [];
-    for (let k = 0; k <= n; k++) { const s = await press(w); seq.push(s.word + (s.pressed ? '*' : '') + ':' + (await w.evaluate(() => window.AwsajWarmAns.state().filter(Boolean).length))); }
-    const want = [...Array(n).keys()].map(k => (k + 1 < n ? `Answer ${k + 2} of ${n}` : 'Hide answer') + '*:' + (k + 1)).concat(['Show answer:0']);
-    ok(n > 1 && seq.join() === want.join(), `${T} (a lesson Warm-up): a box per press, then all hidden (${seq})`);
+    for (let k = 0; k < 2; k++) { const s = await press(w); seq.push(s.word + (s.pressed ? '*' : '') + ':' + (await w.evaluate(() => window.AwsajWarmAns.state().filter(Boolean).length))); }
+    ok(n > 1 && seq.join() === `Hide answer*:${n},Show answer:0`, `${T} (a lesson Warm-up): every box's answer, then all hidden (${seq})`);
+    await w.evaluate(() => window.AwsajWarmAns.show(1)); await wait(300);
+    const one = await st(w);
+    ok(one.pressed && one.word === 'Hide answer' && (await w.evaluate(() => window.AwsajWarmAns.state().filter(Boolean).length)) === 1, `${T} (a lesson Warm-up): one box's answer (its corner button) shows on the bar as Hide answer ${JSON.stringify(one)}`);
+    await press(w);
+    ok((await w.evaluate(() => window.AwsajWarmAns.state().filter(Boolean).length)) === 0, `${T} (a lesson Warm-up): Hide answer then hides it`);
     await w.context().close();
   }
 
