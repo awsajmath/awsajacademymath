@@ -3,7 +3,12 @@
    (React, PAC, GRADES, maGradePlan, customLesson, trkCurrentWeek, MaIc, MA_B, MA_PRI) are read at render time.
    My class: grade, pacing for each pathway and the assessments included, saved on this device (localStorage "awsaj_class").
    "Copy my setup link" puts the setup in the URL hash (#setup&grade=G3&pace=Standard...) so another device can restore it.
-   No logins and no student data: the setup is only a grade, pacings, a strand and rung, a week and five switches. */
+   No logins and no student data: the setup is only a grade, pacings, a strand and rung, a week and five switches.
+   Sign up (Tim, 6 Dec): a teacher signs up with just a name and the grade or grades they teach (some teach several);
+   the name greets them on Today, and each grade keeps its own setup (localStorage "awsaj_class_by_grade"), so a chip on
+   Today switches class. The site opens on Today (Tim, 6 Dec, "today's lesson always"): a NEW visit (a new tab or window)
+   starts on the home page's Today, not on the page last open; the lesson's Back ("awsajBack"), a reload in the same tab
+   and a full-screen link (?st=) still go back to where the teacher was. */
 (function () {
   "use strict";
   var KEY = "awsaj_class", PACE_KEY = "awsajAssess:pace";
@@ -18,12 +23,20 @@
 
   function get(k, d) { try { var v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } }
   function put(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { } }
+  // ---------- open on Today (Tim, 6 Dec): a new visit drops the page that was last open; runs before the app reads it
+  (function () {
+    var back = false, seen = false;
+    try { back = sessionStorage.getItem("awsajBack") === "1"; sessionStorage.removeItem("awsajBack"); seen = sessionStorage.getItem("awsajSeen") === "1"; sessionStorage.setItem("awsajSeen", "1"); } catch (e) { return; }
+    if (back || seen || window.AwsajStRestored || /[?&]st=/.test(location.search)) return;   // a full-screen link (fullscreen-link.js has already taken ?st= off the URL)
+    put("awsaj_route", null);
+    put("awsaj_landing", "0");           // the old sign-in page (My Teaching) is being retired: Today is the landing page
+  })();
   function paceOf(v) { v = String(v || ""); v = v.charAt(0).toUpperCase() + v.slice(1).toLowerCase(); return PACES.indexOf(v) >= 0 ? v : "Standard"; }
   function wk(v) { return /^W\d\d$/.test(String(v || "")) ? v : ""; }
 
   // ---------- the setup: read, clean, save
   function blank() {
-    return { grade: "", pace: paceOf(get(PACE_KEY, "Standard")), iv: { strand: "", rung: "", pace: "Standard", start: "" },
+    return { name: "", grades: [], grade: "", pace: paceOf(get(PACE_KEY, "Standard")), iv: { strand: "", rung: "", pace: "Standard", start: "" },
       assess: { strand: true, unit: true, intervention: true, quiz: true, ccss: true }, groups: [], taught: { grade: null, iv: null }, teach: "grade", ivg: {} };
   }
   // the intervention group of a grade level class (Tim, 4 Dec, "Intervention tracker look", B2): per strand, the start level
@@ -47,6 +60,9 @@
   function clean(x) {
     var c = blank(); x = x || {};
     if (GRADE_IDS.indexOf(x.grade) >= 0) c.grade = x.grade;
+    c.name = String(x.name || "").replace(/[<>{}\\]/g, "").replace(/\s+/g, " ").trim().slice(0, 60);
+    var gs = Array.isArray(x.grades) ? x.grades : [];
+    c.grades = GRADE_IDS.filter(function (id) { return gs.indexOf(id) >= 0 || id === c.grade; });
     if (x.pace) c.pace = paceOf(x.pace);
     var iv = x.iv || {};
     c.iv.strand = /^[a-z-]{3,60}$/.test(iv.strand || "") ? iv.strand : "";
@@ -59,6 +75,20 @@
     if (x.ivg) Object.keys(x.ivg).forEach(function (k) { var g = /^[a-z-]{3,60}$/.test(k) ? cleanG(x.ivg[k]) : null; if (g) c.ivg[k] = g; });
     return c;
   }
+  // ---------- several grades (Tim, 6 Dec): each grade keeps its own setup; the name and the list of grades are shared
+  var BY = "awsaj_class_by_grade";
+  function byGrade() { try { var v = JSON.parse(get(BY, "{}")); return v && typeof v === "object" ? v : {}; } catch (e) { return {}; } }
+  function switchGrade(id, base) {
+    var cur = base || load(); if (GRADE_IDS.indexOf(id) < 0) return cur;
+    var all = byGrade();
+    if (cur && cur.grade) all[cur.grade] = cur;
+    var name = cur ? cur.name : "", grades = cur ? cur.grades.slice() : [];
+    if (grades.indexOf(id) < 0) grades.push(id);
+    var t = all[id] ? clean(all[id]) : clean(Object.assign({}, cur || {}, { grade: id, taught: null, ivg: {}, iv: {}, teach: "grade" }));
+    t.grade = id; t.name = name; t.grades = grades;
+    put(BY, JSON.stringify(all));
+    return save(t);
+  }
   function load() { try { var v = JSON.parse(get(KEY, "null")); return v && v.grade ? clean(v) : null; } catch (e) { return null; } }
   function save(c) {
     c = clean(c); put(KEY, JSON.stringify(c));
@@ -70,6 +100,7 @@
   // ---------- the setup link: #setup&grade=G3&pace=Standard&strand=...&rung=G1&ivpace=Essential&start=W13&assess=strand,unit
   function toHash(c) {
     var q = ["grade=" + c.grade, "pace=" + c.pace];
+    if (c.grades.length > 1) q.push("grades=" + c.grades.join(","));
     if (c.iv.strand) q.push("strand=" + c.iv.strand, "level=" + c.iv.rung, "ivpace=" + c.iv.pace, "start=" + c.iv.start);
     q.push("groups=" + c.groups.join(","));
     if (c.teach !== "grade") q.push("teach=" + c.teach);
@@ -87,7 +118,7 @@
     var as = {}; ASSESS.forEach(function (a) { as[a[0]] = p.assess == null ? true : on.indexOf(a[0]) >= 0; });
     var groups = String(p.groups || "").split(",").filter(Boolean);
     var ivg = {}; String(p.ivg || "").split(",").forEach(function (x) { var a = x.split(":"); if (a.length >= 2) ivg[a[0]] = { lv: a[1], pre: a[2] === "1" }; });
-    return clean({ grade: p.grade, pace: p.pace, groups: groups, teach: p.teach, ivg: ivg, taught: { grade: tParse(p.tg), iv: tParse(p.ti) }, iv: { strand: p.strand, rung: p.level || p.rung, pace: p.ivpace, start: p.start }, assess: as });
+    return clean({ grade: p.grade, grades: String(p.grades || "").split(","), pace: p.pace, groups: groups, teach: p.teach, ivg: ivg, taught: { grade: tParse(p.tg), iv: tParse(p.ti) }, iv: { strand: p.strand, rung: p.level || p.rung, pace: p.ivpace, start: p.start }, assess: as });
   }
   function link(c) { return location.href.split("#")[0] + toHash(c); }
   // a setup link opened on this device: used at once when there is no setup yet, otherwise the home page asks first
@@ -147,6 +178,19 @@
       return function () { document.removeEventListener("keydown", k); };
     }, []);
     var upd = function (f) { var n = clean(JSON.parse(JSON.stringify(c))); f(n); n = clean(n); setC(n); setCopied(""); if (n.grade) save(n); else { put(PACE_KEY, n.pace); window.dispatchEvent(new Event("awsaj-class")); } };
+    // a grade tapped: on or off the list; the first grade on the list is Today's; taking off Today's grade moves Today to the next one
+    var toggleGrade = function (id) {
+      var gs = c.grades.slice(), on = gs.indexOf(id) >= 0;
+      if (on) { gs = gs.filter(function (x) { return x !== id; }); }
+      else gs.push(id);
+      if (!c.grade || (on && id === c.grade)) {
+        var next = on ? gs[0] : id;
+        if (!next) { var n0 = clean(Object.assign({}, c, { grade: "", grades: [] })); setC(n0); put(KEY, null); window.dispatchEvent(new Event("awsaj-class")); return; }
+        var base = c.grade ? Object.assign({}, c, { grades: gs }) : clean(Object.assign({}, c, { grade: next, grades: gs }));
+        setC(switchGrade(next, base)); return;
+      }
+      upd(function (n) { n.grades = gs; });
+    };
     var strands = pw ? pw.strands || [] : [], S = strands.find(function (s) { return s.id === c.iv.strand; });
     var rungs = S ? S.rungs.map(function (r) { return r.grade; }) : [];
     var wks = weeks();
@@ -160,10 +204,12 @@
         h("button", { type: "button", onClick: props.onClose, "aria-label": "Close", "data-close": 1, className: "hm-x" }, Ic("x"))),
       h("div", { className: "hm-pb" },
         h("p", { className: "hm-sub" }, "Set this once. It is saved on this device, and each change is saved as you make it."),
-        sec("Grade", null, h("div", { className: "hm-grades", role: "group", "aria-label": "Grade" }, GRADE_IDS.map(function (id) {
-          var g = gradeOf(id);
-          return h("button", { key: id, type: "button", "data-set-grade": id, "aria-pressed": c.grade === id, "aria-label": g.name, title: g.name, onClick: function () { upd(function (n) { n.grade = id; }); },
-            style: { background: g.color, color: g.tone } }, short(id));
+        sec("Your name", "Shown only on this device, to greet you on Today.", h("input", { type: "text", className: "hm-name", "data-set-name": 1, value: c.name, maxLength: 60, placeholder: "e.g. Ms Sara",
+          "aria-label": "Your name", onChange: function (e) { var v = e.target.value; upd(function (n) { n.name = v; }); } })),
+        sec("Grades I teach", "Tap every grade you teach. Today opens on the grade that is ringed; switch with the chips on Today.", h("div", { className: "hm-grades", role: "group", "aria-label": "Grades I teach" }, GRADE_IDS.map(function (id) {
+          var g = gradeOf(id), inList = c.grades.indexOf(id) >= 0;
+          return h("button", { key: id, type: "button", "data-set-grade": id, "aria-pressed": inList, "data-active": c.grade === id ? 1 : null, "aria-label": g.name + (c.grade === id ? " (Today shows this grade)" : ""), title: g.name,
+            onClick: function () { toggleGrade(id); }, style: { background: g.color, color: g.tone } }, short(id));
         }))),
         sec("Grade level pathway: pacing", "Standard has every lesson; Priority and Essential are shorter paths for students who need more time. All three finish each domain together.",
           h(Seg, { label: "Grade level pacing", value: c.pace, items: PACES.map(function (p) { return [p, p, PACE_HELP[p]]; }), onChange: function (v) { upd(function (n) { n.pace = v; }); },
@@ -237,12 +283,34 @@
       p.done ? h("button", { type: "button", className: "hm-btn", onClick: function () { pending = null; setP(null); } }, "OK")
         : h(React.Fragment, null, h("button", { type: "button", className: "hm-btn pri", "data-act": "uselink", onClick: function () { save(p.c); pending = null; setP(null); } }, "Use it"),
           h("button", { type: "button", className: "hm-btn", "data-act": "keepmine", onClick: function () { pending = null; setP(null); } }, "Keep mine"))) : null;
-    if (!c) return h("section", { id: "maClass", className: "hm-wrap", "data-class": "none" }, banner,
-      h("div", { className: "hm-setupcard" },
-        h("div", null, h("h2", { className: "serif" }, "Set up my class"),
-          h("p", null, "Choose your grade, your pacing and the assessments you give, once. Then the home page opens on today's lesson.")),
-        h("button", { type: "button", className: "hm-btn pri", "data-act": "setup", onClick: openSetup }, Ic("gear", 20), "Set up my class")));
+    if (!c) return h("section", { id: "maClass", className: "hm-wrap", "data-class": "none" }, banner, h(QuickStart, null));
     return h("section", { id: "maClass", className: "hm-wrap", "data-class": c.grade }, banner, h(Today, { c: c, onGo: props.onGo }));
+  }
+
+  // ---------- sign up (Tim, 6 Dec): a name and the grade or grades taught, then Today. Nothing leaves this device.
+  function QuickStart() {
+    var ns = React.useState(""), name = ns[0], setName = ns[1];
+    var gs = React.useState([]), grades = gs[0], setGrades = gs[1];
+    var toggle = function (id) { setGrades(grades.indexOf(id) >= 0 ? grades.filter(function (x) { return x !== id; }) : grades.concat(id)); };
+    var start = function (e) {
+      if (e) e.preventDefault(); if (!grades.length) return;
+      var list = GRADE_IDS.filter(function (id) { return grades.indexOf(id) >= 0; });
+      save(clean({ name: name, grade: list[0], grades: list }));
+    };
+    return h("form", { className: "hm-setupcard hm-signup", "data-act": "signup", onSubmit: start },
+      h("div", { className: "hm-su-t" }, h("h2", { className: "serif" }, "Welcome! Sign up in 10 seconds"),
+        h("p", null, "Your name and the grades you teach. The site then opens on today's lesson every time. It stays on this device: no password, no student data.")),
+      h("label", { className: "hm-su-name" }, h("span", null, "Your name"),
+        h("input", { type: "text", className: "hm-name", "data-signup-name": 1, value: name, maxLength: 60, placeholder: "e.g. Ms Sara", onChange: function (e) { setName(e.target.value); } })),
+      h("div", { className: "hm-su-g" }, h("span", null, "Grades I teach ", h("small", null, "(tap one or more)")),
+        h("div", { className: "hm-grades", role: "group", "aria-label": "Grades I teach" }, GRADE_IDS.map(function (id) {
+          var g = gradeOf(id);
+          return h("button", { key: id, type: "button", "data-signup-grade": id, "aria-pressed": grades.indexOf(id) >= 0, "aria-label": g.name, title: g.name, onClick: function () { toggle(id); },
+            style: { background: g.color, color: g.tone } }, short(id));
+        }))),
+      h("div", { className: "hm-su-go" },
+        h("button", { type: "submit", className: "hm-btn pri", "data-act": "signup-go", disabled: !grades.length }, grades.length ? "Start: today's lesson" : "Tap a grade first"),
+        h("button", { type: "button", className: "hm-link-btn", "data-act": "setup", onClick: openSetup }, "More settings")));
   }
 
   // ---------- Today + This week (Tim, 4 Dec, Simplify 1): today's lesson for each pathway the class has, one big Teach button
@@ -548,7 +616,12 @@
       setTimeout(function () { var e = document.getElementById("maLessons"); if (e) e.scrollIntoView({ block: "start" }); }, 80); };
     return h("div", { id: "maToday" },
       h("div", { className: "hm-head" },
-        h("div", null, h("p", { className: "hm-k" }, hr < 12 ? "Good morning" : hr < 17 ? "Good afternoon" : "Good evening"), h("h2", { className: "serif" }, "Today")),
+        h("div", null, h("p", { className: "hm-k" }, (hr < 12 ? "Good morning" : hr < 17 ? "Good afternoon" : "Good evening") + (c.name ? ", " + c.name : "")), h("h2", { className: "serif" }, "Today")),
+        c.grades.length > 1 ? h("div", { className: "hm-gchips", role: "group", "aria-label": "My classes" }, c.grades.map(function (id) {
+          var gg = gradeOf(id);
+          return h("button", { key: id, type: "button", "data-class-chip": id, "aria-pressed": id === c.grade, title: "Today for " + gg.name, onClick: function () { if (id !== c.grade) switchGrade(id); },
+            style: { background: gg.color, color: gg.tone } }, short(id));
+        })) : null,
         h("p", { className: "hm-classline" }, h("span", null, w.head + " · Week " + parseInt(w.wk.slice(1), 10) + " · My class: ", h("b", null, g.name), " · " + c.pace + " pacing"),
           h("button", { type: "button", className: "hm-link-btn", "data-act": "setup", onClick: openSetup }, "change"))),
       c.teach === "group" && gW && gS ? h(GroupLine, { c: c, as: as, seq: gS, L: gS[gP.next] || null }) : null,
@@ -812,5 +885,5 @@
       big && window.AwsajStations ? h("button", { type: "button", className: "hm-btn hm-stations", "data-act": "stations", "aria-haspopup": "dialog", title: "Stations: lesson, small group instruction, independent practice, with the rotation and a timer", onClick: function () { AwsajStations.open(L); } }, Ic("group", 22), "Stations") : null);
   }
 
-  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, partsLesson: function () { return partsL; }, TeachParts: TeachParts, gradeSeq: gradeSeq, ivSeq: ivSeq, place: place, taughtAt: taughtAt, groupPlan: groupPlan, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
+  window.AwsajHome = { switchGrade: switchGrade, load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, partsLesson: function () { return partsL; }, TeachParts: TeachParts, gradeSeq: gradeSeq, ivSeq: ivSeq, place: place, taughtAt: taughtAt, groupPlan: groupPlan, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
 })();

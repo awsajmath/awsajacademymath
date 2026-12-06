@@ -100,7 +100,7 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     ok(await s.evaluate(() => document.querySelector('[data-sx-clock]').dataset.sxClock) === 'run', 'Start in the player runs the Stations page too');
     // the full-screen link: the toolbar's Full screen opens a new tab whose URL carries the timer
     await p.evaluate(() => { window.__o = []; window.open = (u, t) => { window.__o.push([u, t]); return null; }; });
-    await p.click('#sbar [data-sb=fs]');
+    await p.click('#sbar [data-sb=fs], [data-pa="fs"]');   // layout C: Full screen at the foot of the pen rail
     const op = await p.evaluate(() => window.__o);
     const u = op[0] && op[0][0];
     ok(u && /[?&]stimer=3-15-0-r-\d+-\d+-[ao]/.test(u), 'the full-screen link carries the timer in the URL ' + (u || '').split('?')[1]);

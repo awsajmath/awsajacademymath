@@ -81,3 +81,33 @@ html.sb.aplus:not(.sb-pin-np) #aphdr #apNp{display:none!important}
 #sbar.tight .sb-gap{width:6px}
 #sbar.tighter .sb-b[data-sb=fs]{padding:0 12px}
 #sbar.tighter{font-size:16px}
+/* layout C (Tim, 6 Dec): no bottom bar in A+: one compact icon row at the foot of the right panel (the side deck):
+   Full screen, Slides | PDF, Back, the count, Next, Show answer, More. The pens are on the rail at the left. */
+html.sb.aplus #apdeck > #sbar{position:absolute;left:0;right:0;bottom:0;top:auto;height:56px;padding:0 6px;z-index:3;font-size:14px;border-top:1px solid var(--c-line,#d4d6dc)}
+html.sb.aplus.sb-foot #apBody{bottom:56px}
+html.sb.aplus #apdeck > #sbar .sb-in{gap:4px;flex-wrap:nowrap}
+html.sb.aplus #apdeck > #sbar .sb-gap{width:2px}
+html.sb.aplus #apdeck > #sbar .sb-b{height:42px;width:42px;min-width:0;padding:0;justify-content:center;border-radius:10px;border-width:1.5px}
+html.sb.aplus #apdeck > #sbar .sb-b .lu{width:21px;height:21px}
+html.sb.aplus #apdeck > #sbar .sb-w{display:none}
+html.sb.aplus #apdeck > #sbar .sb-seg{height:42px;border-width:1.5px;border-radius:10px}
+html.sb.aplus #apdeck > #sbar .sb-seg button{padding:0 9px}
+html.sb.aplus #apdeck > #sbar .sb-seg button + button{border-left-width:1.5px}
+html.sb.aplus #apdeck > #sbar .sb-seg .lu{display:block;width:20px;height:20px}
+html.sb.aplus #apdeck > #sbar #sbCount{display:flex!important;min-width:0;max-width:86px;flex:0 1 auto;overflow:hidden}
+html.sb.aplus #apdeck > #sbar .sb-count span, html.sb.aplus #apdeck > #sbar .sb-count b{font-size:12px;max-width:86px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html.sb.aplus #apdeck > #sbar .sb-count small, html.sb.aplus #apdeck > #sbar .sb-count i{font-size:11px;white-space:nowrap}
+html.sb.aplus #apdeck > #sbar #coachBarF, html.sb.aplus #coachBarH{display:none!important}
+html.coach.coach-barfold.sb.aplus #apdeck > #sbar{display:flex}
+html.coach.sb.aplus #apdeck > #sbar{padding-right:6px}
+/* the deck folded to its thin rail: the row stands up at the foot of the rail (never over the slide) */
+html.sb.aplus #apdeck.collapsed > #sbar{height:auto;padding:6px 0;flex-direction:column}
+html.sb.aplus #apdeck.collapsed > #sbar .sb-in{flex-direction:column;gap:4px}
+html.sb.aplus #apdeck.collapsed > #sbar .sb-gap{display:none}
+html.sb.aplus #apdeck.collapsed > #sbar .sb-seg{flex-direction:column;height:auto}
+html.sb.aplus #apdeck.collapsed > #sbar .sb-seg button{height:40px;padding:0 10px}
+html.sb.aplus #apdeck.collapsed > #sbar .sb-seg button + button{border-left:0;border-top:1.5px solid var(--sb-line)}
+html.sb.aplus #apdeck.collapsed > #sbar #sbCount{max-width:72px;text-align:center}
+html.sb.aplus #apdeck.collapsed > #sbar .sb-count span, html.sb.aplus #apdeck.collapsed > #sbar .sb-count b{max-width:72px}
+html.sb.aplus.sb-foot #apdeck.collapsed #apTabbar{bottom:var(--sb-colh,420px);overflow:hidden}
+html.aplus.sb-foot #toast{bottom:calc(var(--ap-bar) + 66px)}

@@ -563,3 +563,34 @@ html.aplus[data-theme=dark] .gbnp{background:#18301E;color:#8FE3B0;border-color:
 /* the header on a narrower screen (29 Nov): Back, Print and Full screen keep their icons (and titles), the lesson title stays */
 @media (max-width:1240px){html.aplus #aphdr :is(#apBack,#apHdrPrint,#apHdrFs) .bl{display:none}html.aplus #aphdr :is(#apBack,#apHdrPrint,#apHdrFs){min-width:56px;padding-left:10px;padding-right:10px}}
 @media (max-width:1100px){html.aplus #aphdr #apNp .bl{font-size:0}html.aplus #aphdr #apNp .bl::after{content:'No writing';font-size:17px}}
+/* the pen rail (Tim, 6 Dec, layout C): one thin 48 px column at the left (aplus.js camW reserves it): Pointer, Pen and Magic
+   pen (each with its colour dot; tapped again, its own flyout), Zoom + −, Focus, Undo, Redo */
+html.aplus #apPen.ap-rail{position:fixed;left:0;top:var(--ap-hdr);bottom:var(--ap-bar);width:48px;z-index:47;background:var(--c-panel);border-right:1px solid var(--c-line);display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 0;box-sizing:border-box;overflow-y:auto;scrollbar-width:none}
+html.aplus #apPen hr{width:28px;border:0;border-top:1px solid var(--c-line);margin:3px 0;flex:none}
+html.aplus .ap-rb{position:relative;width:40px;height:40px;flex:none;padding:0;border-radius:11px;color:var(--c-ink)}
+html.aplus .ap-rb .ap-ic{width:21px;height:21px}
+html.aplus .ap-rb.on{background:var(--c-acc-soft);border-color:var(--c-acc)}
+html.aplus .ap-rb.open{border-color:var(--c-acc);box-shadow:0 0 0 2px var(--c-acc)}
+html.aplus .ap-rb .mini{position:absolute;right:3px;bottom:3px;width:10px;height:10px;border-radius:50%;border:1.5px solid #fff;box-shadow:0 0 0 1px var(--c-line)}
+html.aplus .ap-fly{position:fixed;left:54px;z-index:48;background:var(--c-panel);border-radius:16px;box-shadow:var(--shadow);border:1px solid var(--c-line);padding:10px 12px;display:flex;flex-direction:column;gap:9px;width:max-content}
+html.aplus .ap-fly[hidden]{display:none}
+html.aplus .ap-fh{font-size:13px;font-weight:700;color:var(--c-mute)}
+html.aplus .ap-fsw{display:grid;grid-template-columns:repeat(4,40px);gap:8px}
+html.aplus .ap-fly .ap-sls{padding:0;gap:4px}
+html.aplus .ap-fly .ap-sl{grid-template-columns:92px 110px 36px}
+html.aplus .ap-fly .ap-sl input[type=range]{width:110px}
+html.aplus .ap-frow{display:flex;gap:8px}
+html.aplus .ap-fly .ap-tb{flex:1;height:44px;gap:6px;padding:0 10px;border-radius:11px;border:2px solid var(--c-line);color:var(--c-ink);font-size:14px;font-weight:700}
+html.aplus .ap-fly .ap-tb .ap-ic{width:20px;height:20px}
+html.aplus .ap-fly .ap-tb.on{background:var(--c-acc-soft);border-color:var(--c-acc)}
+html.aplus .ap-fly .ap-tb.red{color:#c62828}
+html.aplus .ap-fly .hint{white-space:normal;max-width:250px;font-size:12.5px;padding:0;color:var(--c-mute)}
+html.aplus .ap-fly .ap-lk{align-self:flex-start;display:inline-flex;align-items:center;gap:5px;border:0;background:none;padding:0;color:var(--c-acc);font-family:inherit;font-weight:600;font-size:12.5px;cursor:pointer}
+html.aplus .ap-fly .ap-lk .ap-ic{width:15px;height:15px}
+html.aplus #apCam{display:none!important}
+html.aplus #pspop{left:48px!important}
+html.aplus body.space-pan #wrap,html.aplus body.space-pan #sheet{cursor:grab}
+@media print{html.aplus #apPen{display:none!important}}
+
+/* Full screen at the foot of the pen rail (Tim, 6 Dec) */
+html.aplus #apPen .ap-rfs{margin-top:auto;flex:none}

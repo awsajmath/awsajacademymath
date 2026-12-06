@@ -17,6 +17,10 @@
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path');
+// layout C (Tim, 6 Dec): in A+ the pens left the bottom bar for the pen rail; this presses the bar's button where it has one,
+// else the same pen's own button (it toggles the same way)
+const sbPress = id => { const b = document.querySelector(`#sbar [data-sb="${id}"]`); if (b && b.offsetWidth) return b.click();
+  const k = { pen: 'pen', eraser: 'eraser', mgcolor: 'color', mganswer: 'answer' }[id]; document.querySelector(`#apTeach [data-ink="${k}"]`).click(); };
 const PORT = +(process.argv[2] || 8977), SHOTS = process.argv[3] || '';
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
@@ -112,12 +116,12 @@ const MEASURE = sel => {
     ok(v.head.length && v.head.every(x => x >= 44), `${tag}: the big view's own buttons are 44 px or more (${v.head})`);
     if (SHOTS && g === 'g2' && lay === 'aplus') await p.screenshot({ path: path.join(SHOTS, '7-regen-easier-open-g2.png') });
     // the pen draws on it, with its own ink
-    await p.click('#sbar [data-sb=pen]'); await wait(300);
+    await p.evaluate(sbPress, 'pen'); await wait(300);
     const pr = await p.evaluate(() => { const r = document.getElementById('ydpop').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
     await p.mouse.move(pr[0] - 50, pr[1]); await p.mouse.down(); await p.mouse.move(pr[0] + 50, pr[1] + 20, { steps: 8 }); await p.mouse.up(); await wait(300);
     const ink = await p.evaluate(() => { try { return Object.keys(JSON.parse(localStorage.getItem('lesson:' + window.LESSON.id + ':ink') || '{}')); } catch (e) { return []; } });
     ok(ink.some(k => /:y2000$/.test(k)), `${tag}: the pen draws on the generated problem, with its own ink (${ink})`);
-    await p.click('#sbar [data-sb=pen]'); await wait(200);
+    await p.evaluate(sbPress, 'pen'); await wait(200);
     await p.click('#ydhead .rgb-head [data-rg="same"]'); await wait(1200);
     v = await p.evaluate(() => ({ code: (document.querySelector('#ydpop .rgv .rg-code') || {}).textContent, lvl: (document.querySelector('#ydpop .rgv') || { dataset: {} }).dataset.level }));
     ok(v.code === 'v2' && v.lvl === 'same', `${tag}: Same in the big view: a new version, v2 (${JSON.stringify(v)})`);
@@ -292,11 +296,11 @@ const MEASURE = sel => {
       await press(ss, 'same'); await wait(2500);
       v = await p.evaluate(() => { const o = document.getElementById('rgpop'); return { open: !!o && !o.hidden, code: (document.querySelector('#rgpop .rg-code') || {}).textContent, lvl: (document.querySelector('#rgpop .rgv') || { dataset: {} }).dataset.level }; });
       ok(v.open && v.lvl === 'same' && /^v\d+$/.test(v.code), `${tag}: PDF view: Same shows a new version over the sheet with its code (${JSON.stringify(v)})`);
-      await p.click('#sbar [data-sb=pen]'); await wait(300);
+      await p.evaluate(sbPress, 'pen'); await wait(300);
       const r = await p.evaluate(() => { const c = document.querySelector('#rgpop .rgp-ink').getBoundingClientRect(); return [c.left + c.width / 2, c.top + c.height / 2]; });
       await p.mouse.move(r[0] - 40, r[1]); await p.mouse.down(); await p.mouse.move(r[0] + 40, r[1] + 10, { steps: 6 }); await p.mouse.up(); await wait(200);
       ok(await p.evaluate(() => { const c = document.querySelector('#rgpop .rgp-ink'), d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; for (let i = 3; i < d.length; i += 4) if (d[i]) return true; return false; }), `${tag}: PDF view: the pen draws on the generated problem`);
-      await p.click('#sbar [data-sb=pen]'); await wait(200);
+      await p.evaluate(sbPress, 'pen'); await wait(200);
       await p.keyboard.press('Escape'); await wait(300);
       ok(await p.evaluate(() => document.getElementById('rgpop').hidden), `${tag}: PDF view: Esc closes it`);
     }

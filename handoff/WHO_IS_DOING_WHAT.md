@@ -4,6 +4,13 @@
 
 Updated 4 Dec by the first account. Edit this file when you take or finish something.
 
+## Teacher leader PD (6 Dec, branch claude/leader-pd, session_013pHDnMrj23Qb5tfYK5RKST)
+- pd/leaders/: the 45-minute interactive PD (missions + live site side by side; ?board = presenter screen). Look C "soft notebook" chosen by Tim.
+- pd/guides/: 10 numbered reference guides (web + one-page A4 PDF + booklet), replacing quick guides a to g on the PD page.
+  Rebuild: python3 pd/guides/build_guides.py && node pd/guides/render_pdfs.js; then python3 lessons/pd/build_pd.py.
+- Also on the branch: full screen button lower left on every page and at the foot of the pen rail; sign-up (name + grades) and the site opening on Today.
+- Open: rotation length conflict (12 min in lesson-flow.html and the Group planner, 15 in the stations timer); Intervention papers still print "Rung assessment".
+
 ## Third account (from 4 Dec, owns every branch below; the first and second accounts are stopped)
 Session: claude/quirky-ptolemy-moam2v. Took over all unfinished branches from both accounts:
 tools-frame, paper-pilot, audit-assessments, picture-audit-pk4/k/g1 to g5, warmup-audit, preskills-pilot,

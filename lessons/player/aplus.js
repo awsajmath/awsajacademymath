@@ -47,7 +47,7 @@
     menu: 'menu', x: 'x', check: 'check', down: 'chevron-down', up: 'chevron-up', prev: 'chevron-left', next: 'chevron-right',
     guide: 'notebook-text', support: 'puzzle', list: 'list', sun: 'sun', moon: 'moon', auto: 'sun-moon', print: 'printer', gear: 'settings',
     slides: 'presentation', sheet: 'file-text', pdf: 'file-down', point: 'pointer', pen: 'pen-line', hl: 'highlighter', eraser: 'eraser',
-    wand: 'paintbrush', spark: 'scan-eye', eye: 'eye', hide: 'eye-off', undo: 'undo-2', tidy: 'shrink', tools: 'toolbox', chat: 'message-square',
+    wand: 'paintbrush', spark: 'scan-eye', eye: 'eye', hide: 'eye-off', undo: 'undo-2', redo: 'redo-2', tidy: 'shrink', tools: 'toolbox', chat: 'message-square',
     plus: 'plus', notes: 'notepad-text', big: 'maximize-2', small: 'minimize-2', fs: 'maximize', book: 'book-open', two: 'columns-2',
     reset: 'rotate-ccw', layout: 'layout-dashboard', trash: 'trash-2', float: 'square-arrow-out-up-right', dockin: 'square-arrow-down-left',
     out: 'arrow-up-right', path: 'house', ptop: 'panel-top', pbottom: 'panel-bottom', pleft: 'panel-left', pright: 'panel-right', rot: 'rotate-cw', zin: 'zoom-in', zout: 'zoom-out', focus: 'focus', page: 'file', slide: 'maximize',
@@ -66,7 +66,7 @@
   };
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches, DUR = RM ? 0 : 220;
   // HDR and BAR: the top and bottom bars' heights; the Coach layout (coach.js) changes them with A.frame()
-  let HDR = 64, BAR = 92; const RAIL = 76, CAMW = 80, ZONE = 150, MAX_TOOLS = 5, PENOFF = 84, THRESH = 8;
+  let HDR = 64, BAR = 92; const RAIL = 76, CAMW = 80, PENW = 48, ZONE = 150, MAX_TOOLS = 5, PENOFF = 84, THRESH = 8;
   const PINNED = ['guide', 'support', 'contents'];
   const SLIDE_W = 1600, SLIDE_H = 900;
 
@@ -155,7 +155,9 @@
       <div class="ap-cl ap-cl1" id="apFbCl"><i>Help us</i>${vb('id="apFbB"', 'chat', 'Feedback', 'Feedback on this problem, a tool, the slide or the player (K)').replace('</button>', '<b class="ct"></b></button>')}</div>`;
     body.appendChild(bar);
 
-    const penPop = h('div', 'ap-pop ap-ui'); penPop.id = 'apPen'; body.appendChild(penPop);
+    // the pen rail (Tim, 6 Dec, layout C): the pen and the Magic pen on a thin 48 px rail at the left, never over a problem;
+    // each pen, tapped again, opens its own flyout (penPopRender)
+    const penPop = h('div', 'ap-rail ap-ui'); penPop.id = 'apPen'; penPop.setAttribute('aria-label', 'Pen'); body.appendChild(penPop);
     const toolsPop = h('div', 'ap-pop ap-ui'); toolsPop.id = 'apTools'; body.appendChild(toolsPop);
 
     const deck = h('aside', 'ap-ui'); deck.id = 'apdeck'; deck.setAttribute('aria-label', 'Side deck');
@@ -195,7 +197,7 @@
     let bootQuiet = 0;
     function save() {
       if (quiet || restoring) return;
-      LS.set(KEY, { tabs: S.tabs.filter(t => isTool(t.id) && !/^tool:p-pc-/.test(t.id)).map(t => { const w = W[kOf(t.id)]; return w && w.el && w.el._tool ? { id: t.id, k: w.k, cfg: w.el._tool.cfg || null, where: w.where, tucked: !!w.tucked } : null; }).filter(Boolean),
+      LS.set(KEY, { tabs: S.tabs.filter(t => isTool(t.id) && !/^tool:p-pc-/.test(t.id)).map(t => { const w = W[kOf(t.id)]; return w && w.el && w.el._tool ? { id: t.id, k: w.k, cfg: w.el._tool.cfg || null, where: w.where, tucked: !!w.tucked, auto: w.el.dataset.tkAuto === '1' } : null; }).filter(Boolean),
         active: S.active, collapsed: S.collapsed, width: S.width, view, two: S.two, width2: S.width2 });
     }
     const isTool = id => !!id && id.startsWith('tool:'), kOf = id => id.slice(5);
@@ -236,7 +238,9 @@
     const deckW = () => (folded() ? RAIL : bodyW());
     const mainR = () => ({ x: 0, y: HDR, w: innerWidth, h: innerHeight - HDR - BAR });
     const slideCells = () => view === 'slides' && !P.popOpen() && P.probs().length > 1;
-    const camW = () => (view !== 'slides' || slideCells() ? CAMW : 0);
+    // the pen rail only: the old camera column at the left (boxes, + −, Focus, Page, Page up / down) is gone (Tim, 6 Dec:
+    // the lesson's navigation is at the top now); + −, Focus are on the pen rail, and its space is the slide's or the page's
+    const camW = () => PENW;
     const stageW = () => W[S.stage] && W[S.stage].where === 'stage' ? S.stage : null;
     function stageBox(k, e) {
       if (!k || !e) return null;
@@ -285,10 +289,32 @@
       if (!b.width) return null;
       return { x: (b.left - sr.left) / z - p, y: (b.top - sr.top) / z - p, w: b.width / z + 2 * p, h: b.height / z + 2 * p };
     }
+    // the teacher's own zoom and move of the slide (rail + and −, two fingers, the wheel, Space + drag; Tim, 6 Dec):
+    // z about the middle of the free area (so a focused box stays in the middle, focused), then (x, y). A new slide, box
+    // or pop-up starts again from the fit.
+    const SU = { z: 1, x: 0, y: 0, key: '' };
+    const suKey = () => N.cur() + ':' + P.pick() + ':' + P.popOpen() + ':' + released;
+    function userT(T) {
+      const F = T.F || freeRect(16 / 9), cx = F.x + F.w / 2, cy = F.y + F.h / 2 - HDR;
+      return { s: T.s * SU.z, x: cx - (cx - T.x) * SU.z + SU.x, y: cy - (cy - T.y) * SU.z + SU.y, F };
+    }
+    function slideBase() { const cr = cellRect(), r = cr || { x: 0, y: 0, w: SLIDE_W, h: SLIDE_H }; return fitT(r, cr ? 2.2 : 1.6, 0, HDR); }
+    // put the slide at T (screen, wrap coordinates) by the teacher's hand: kept as z, x, y over the fit
+    function slideTo(T, settle) {
+      const B = slideBase(), F = B.F, cx = F.x + F.w / 2, cy = F.y + F.h / 2 - HDR;
+      SU.z = Math.max(0.5, Math.min(6, T.s / B.s)); SU.key = suKey();
+      SU.x = T.x - (cx - (cx - B.x) * SU.z); SU.y = T.y - (cy - (cy - B.y) * SU.z);
+      const U = userT(B);
+      stage.classList.remove('ap-anim'); stage.style.transform = `translate(${U.x.toFixed(1)}px,${U.y.toFixed(1)}px) scale(${U.s.toFixed(4)})`; slideT = U;
+      clearTimeout(SU.t); SU.t = setTimeout(() => N.fit(), settle == null ? 160 : settle);   // then the ink is drawn sharp at the new size
+    }
+    A.slideZoom = f => { const T = slideT; const F = T.F || slideBase().F, cx = F.x + F.w / 2, cy = F.y + F.h / 2 - HDR;
+      const s = Math.max(0.5, Math.min(6, T.s * f)); animNext = true; slideTo({ s, x: cx - (cx - T.x) / T.s * s, y: cy - (cy - T.y) / T.s * s }, 0); };
     A.fit = function () {
       if (!A.ready) return null;
-      const cr = cellRect(), r = cr || { x: 0, y: 0, w: SLIDE_W, h: SLIDE_H };
-      const T = fitT(r, cr ? 2.2 : 1.6, 0, HDR);
+      const cr = cellRect();
+      if (SU.key !== suKey()) { SU.z = 1; SU.x = 0; SU.y = 0; SU.key = suKey(); }
+      const T = userT(slideBase());
       stage.classList.toggle('ap-anim', animNext && !!DUR);
       stage.classList.toggle('ap-focus', !!cr);
       const hr = cr && cellRect(9);         // the rest of the slide is dimmed around the box (its frame sits outside it)
@@ -319,7 +345,7 @@
       ['top', 'bottom', 'left', 'right'].forEach(e => stHost.classList.toggle('e-' + e, !!b && b.e === e));
       stHost.classList.toggle('band', !!b && bandE(b.e)); stHost.classList.toggle('split', !!b && !bandE(b.e));
       if (b) Object.assign(stHost.style, { left: b.x + 'px', top: b.y + 'px', width: b.w + 'px', height: b.h + 'px' });
-      camEl.classList.toggle('on', camW() > 0);
+      camEl.classList.remove('on');
       animNext = anim;
       if (view === 'slides') N.fit(); else { camFor(view).fit(anim); animNext = false; }
       Object.values(W).forEach(w => { if (w.where === 'overlay') placeOverlay(w); });
@@ -349,7 +375,9 @@
         const r = C.target(); if (!r) return;
         const o = origin(), wholePg = C.overview || !!LS.get('wholePage', false);
         const rr = wholePg ? pageRect(C, r) : r;
-        place(fitT(rr, 2.4, o.x, o.y), anim);
+        const T = fitT(rr, 2.4, o.x, o.y), z = C.uz || 1;
+        if (z !== 1) { const cx = T.F.x + T.F.w / 2 - o.x, cy = T.F.y + T.F.h / 2 - o.y; T.x = cx - (cx - T.x) * z; T.y = cy - (cy - T.y) * z; T.s *= z; }   // the rail's + −: about the middle
+        place(T, anim);
       };
       C.release = () => { place(liveT(), false); setFree(C, true); };
       C.focus = () => { setFree(C, false); C.fit(true); };
@@ -371,7 +399,7 @@
       const mid = () => { const a = [...pts.values()]; return { x: a.reduce((s, p) => s + p.x, 0) / a.length, y: a.reduce((s, p) => s + p.y, 0) / a.length }; };
       const spread = () => { const a = [...pts.values()]; return a.length < 2 ? 1 : Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y) || 1; };
       const rebase = () => { g = { T0: liveT(), c0: mid(), d0: spread(), moved: g ? g.moved : false }; };
-      const inking = () => P.tool() !== 'point';
+      const inking = () => P.tool() !== 'point' && !(P.spaceDown && P.spaceDown());
       box.addEventListener('pointerdown', e => {
         if (e.target.closest && e.target.closest('.sqfb, button, .ap-ui')) return;
         if (e.button > 0) return;
@@ -388,7 +416,7 @@
         const c = mid();
         if (!g.moved) {
           if (Math.hypot(c.x - g.c0.x, c.y - g.c0.y) < THRESH) return;
-          C.release(); g.moved = true; g.T0 = liveT(); g.c0 = c; g.d0 = spread(); body.classList.add('ap-panning');
+          C.release(); g.moved = true; g.T0 = liveT(); g.c0 = c; g.d0 = spread(); body.classList.add('ap-panning'); if (P.spaceDown && P.spaceDown()) P.spaceUse();
         }
         const T0 = g.T0, s = pts.size > 1 ? Math.max(0.12, Math.min(4, T0.s * spread() / g.d0)) : T0.s;
         const px = (g.c0.x - T0.x) / T0.s, py = (g.c0.y - T0.y) / T0.s;
@@ -442,7 +470,7 @@
     document.addEventListener('keydown', () => { sheetAct = Date.now(); }, true);
     function onSheetFocus() {
       if (view === 'slides') return;
-      const C = camFor(view); setFree(C, false);
+      const C = camFor(view); setFree(C, false); C.uz = 1;
       if (Date.now() - sheetAct < 1500) C.overview = false;   // the teacher picked a problem: zoom in to it
       requestAnimationFrame(() => C.fit(true));
       setTimeout(() => { camHTML(); renderBits(); }, 30);
@@ -1241,6 +1269,7 @@
       // already open with no set-up: show it (the player would close it)
       const open = Object.values(W).find(w => w.k === k && w.el.isConnected);
       if (open && !c) {
+        if (!o.auto && open.el.dataset.tkAuto) { delete open.el.dataset.tkAuto; save(); }    // the teacher clicked it: it is theirs now, kept at the next problem
         if (isOut(open)) { open.el.classList.remove('ap-pulse'); void open.el.offsetWidth; open.el.classList.add('ap-pulse'); }
         else if (open.tucked) sendOut(open.id);           // it came in from its place: back out there
         else activate('tool:' + open.id);
@@ -1345,37 +1374,51 @@
       $$('#apTeach [data-ink]').forEach(b => b.classList.toggle('on', b.dataset.ink === m));
       penPopRender();
     }
+    // the pen rail (Tim, 6 Dec, layout C): one thin column at the left: Pointer, Pen, Magic pen, Zoom + −, Focus, Undo, Redo,
+    // and Full screen at its foot.
+    // The Pen and the Magic pen each carry their colour dot; tapped again, each opens ITS flyout: the colours, then the
+    // same two sliders (Size, Transparency: same order, labels, style and range), then Eraser and Clear (both act at once;
+    // Undo brings them back)
+    let flyOpen = null, own = 'pen';              // the open flyout ('pen' | 'magic'), and the pen the eraser belongs to
+    const TR = [0, 90];                           // Transparency: one range for both pens
     function penPopRender() {
-      // the simple toolbar (simplebar.js): the menu floats over the stage's edge above the Pen button, and the slide does
-      // not move or shrink for it (Tim, 5 Dec)
-      const sbPen = root.classList.contains('sb') && $('#sbar [data-sb=pen]');
-      const m = curInk(), cl = (sbPen || $('#apTeach')).getBoundingClientRect();
-      let html = '';
-      // pen colours: the pen's four and the Magic color ones (smaller swatches, one row at 1366 wide; Tim, 5 Dec, night)
-      if (m === 'pen') html = [...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw sm${b.dataset.col === P.color() ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" title="${esc(b.title || 'Pen color')}" aria-label="${esc(b.title || 'Pen color')}"></button>`).join('');
-      // two small sliders where the hint was: Size and Transparency (the eraser: Size only). Two fingers still move the page;
-      // ⚙ Settings' thin / medium / thick is where the Size slider starts.
-      const R = P.penRange || { w: [2, 40], t: [0, 90] };
+      const m = curInk(), mg = m === 'color', R = P.penRange || { w: [2, 40], t: TR };
+      if (mg) own = 'magic'; else if (m === 'pen' || m === 'hl') own = 'pen';
+      if (flyOpen === 'magic' && !MG) flyOpen = null;
+      const rb = (i, t, on, at = '', inner = '') => `<button class="ap-ib ap-rb${on ? ' on' : ''}" type="button" ${at} title="${t}" aria-label="${t}">${inner || ic(i)}</button>`;
       const sl = (k, lab, lo, hi, st) => `<label class="ap-sl"><span>${lab}</span><input type="range" data-sl="${k}" min="${lo}" max="${hi}" step="${st}" aria-label="${lab}"><output data-slo="${k}"></output></label>`;
-      if (m === 'pen' || m === 'hl' || m === 'eraser') html += `<button class="ap-ib ap-vb" type="button" data-clear title="Clear the ink here" aria-label="Clear the ink">${ic('trash')}<span class="vw">Clear</span></button>` +
-        `<span class="ap-sls" title="Two fingers move the page">${sl('w', 'Size', R.w[0], R.w[1], 1)}${m === 'eraser' ? '' : sl('t', 'Transparency', R.t[0], R.t[1], 5)}</span>`;
-      const fbm = `<button class="ap-ib ap-vb" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">${ic('chat')}<span class="vw">Feedback</span></button>`;
-      if (m === 'color') html = `<span class="hint mgk">${ic('wand')}<b>Magic color</b></span>` + [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw sm${b.dataset.mgc === MG.color() ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" title="${esc(b.title)}" aria-label="${esc(b.title)}"></button>`).join('') + fbm +
-        `<span class="ap-sls mgd"><span class="hint">Tap part of a picture, a number, a box or a word to color it in</span>${sl('mt', 'Transparency', 0, MG.transMax ? MG.transMax() : 80, 5)}</span>`;
-      if (m === 'answer') html = `<span class="hint mgk">${ic('spark')}<b>Magic answer</b></span><span class="hint" style="font-size:16px">Tap an answer box to reveal its answer. Tap again to hide it.</span>` + fbm;
-      // the same buttons again (a class change, a click): keep the pop-up as it is, so a slider being dragged keeps going
+      const penOn = m === 'pen' || m === 'hl' || (m === 'eraser' && own === 'pen'), mgOn = mg || (m === 'eraser' && own === 'magic');
+      const pc = P.color(), mc = MG ? MG.color() : '#1E88E5';
+      const dot = c => `<i class="mini" style="background:${esc(c)}"></i>`;
+      let fly = '';
+      if (flyOpen) {
+        const isMg = flyOpen === 'magic';
+        const sws = isMg ? [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw sm${b.dataset.mgc === mc ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" title="${esc(b.title)}" aria-label="${esc(b.title)}"></button>`)
+          : [...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw sm${b.dataset.col === pc && m === 'pen' ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" title="${esc(b.title || 'Pen color')}" aria-label="${esc(b.title || 'Pen color')}"></button>`);
+        fly = `<div class="ap-fh">${isMg ? 'Magic pen' : 'Pen'}</div><div class="ap-fsw">${sws.join('')}</div>` +
+          `<span class="ap-sls">${sl('w', 'Size', R.w[0], R.w[1], 1)}${sl(isMg ? 'mt' : 't', 'Transparency', TR[0], TR[1], 5)}</span>` +
+          `<div class="ap-frow"><button class="ap-ib ap-tb${m === 'eraser' ? ' on' : ''}" type="button" data-pa="eraser" title="Eraser: touch a line or a Magic mark to rub it out (E)" aria-label="Eraser">${ic('eraser')}<span>Eraser</span></button>` +
+          `<button class="ap-ib ap-tb red" type="button" data-pa="clear" data-clear title="Clear all: the ink and the Magic marks here go at once (Undo brings them back)" aria-label="Clear">${ic('trash')}<span>Clear</span></button></div>` +
+          (isMg ? `<span class="hint">Tap part of a picture, a number, a box or a word to color it in.</span><button class="ap-lk" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">${ic('chat')}<span>Feedback on the magic pen</span></button>` : '');
+      }
+      const html = rb('point', 'Pointer: stop drawing (Esc)', m === 'point', 'data-rk="point"') +
+        rb('pen', 'Pen (P). Tap again for its colours, size, eraser and clear', penOn, `data-rk="pen" aria-expanded="${flyOpen === 'pen'}"`, ic('pen') + dot(pc)) +
+        (MG ? rb('wand', 'Magic pen: tap part of a picture, a number, a box or a word to color it in (M). Tap again for its colours, size, eraser and clear', mgOn, `data-rk="color" aria-expanded="${flyOpen === 'magic'}"`, ic('wand') + dot(mc)) : '') +
+        '<hr>' + rb('zin', 'Zoom in (Ctrl + wheel, two fingers)', false, 'data-pa="zin"') + rb('zout', 'Zoom out', false, 'data-pa="zout"') +
+        `<button class="ap-ib ap-rb${focusedNow() ? ' on' : ''}" type="button" data-pa="focus" aria-pressed="${focusedNow()}" ${view === 'slides' && !slideCells() ? 'disabled' : ''} title="Focus: zoom to the problem; again: the whole slide or page" aria-label="Focus">${ic('focus')}</button>` +
+        '<hr>' + rb('undo', 'Undo (Ctrl+Z)', false, 'data-pa="undo"') + rb('redo', 'Redo (Ctrl+Y)', false, 'data-pa="redo"') +
+        // Full screen at the foot of the rail (Tim, 6 Dec: "at the bottom of the left railing"): the lesson in a new tab, full screen
+        `<button class="ap-ib ap-rb ap-rfs" type="button" data-pa="fs" title="Full screen: open the lesson full screen in a new tab" aria-label="Full screen">${ic('fs')}</button>` +
+        `<div class="ap-fly ap-ui${flyOpen === 'magic' ? ' mg' : ''}"${flyOpen ? '' : ' hidden'}>${fly}</div>`;
       if (penPop._html !== html) { penPop.innerHTML = html; penPop._html = html; }
+      penPop.querySelectorAll('[data-rk=pen], [data-rk=color]').forEach(b => b.classList.toggle('open', flyOpen === (b.dataset.rk === 'pen' ? 'pen' : 'magic')));
       slSync();
-      penPop.style.left = Math.max(8, cl.left) + 'px';
-      if (sbPen && penPop.offsetWidth) penPop.style.left = Math.max(8, Math.min(cl.left + cl.width / 2 - penPop.offsetWidth / 2, innerWidth - penPop.offsetWidth - 8)) + 'px';   // whole on screen
-      const on = m !== 'point';
-      penPop.classList.toggle('on', on);
-      // the Steps pop-up (probsteps.js) ends above this bar, so the bar never covers the step (Tim, 5 Dec, night)
-      if (on && penPop.offsetHeight) document.documentElement.style.setProperty('--ap-penpop-b', Math.round((parseFloat(getComputedStyle(penPop).bottom) || 0) + penPop.offsetHeight + 6) + 'px');
-      document.documentElement.classList.toggle('ap-penpop-on', on);
-      const off = on && !sbPen ? PENOFF : 0;
-      if (off !== penOff) { penOff = off; schedule(); }
+      const fl = penPop.querySelector('.ap-fly'), cb = penPop.querySelector(flyOpen === 'magic' ? '[data-rk=color]' : '[data-rk=pen]');
+      if (flyOpen && fl && cb) { const r = cb.getBoundingClientRect(); fl.style.top = Math.max(HDR + 4, Math.min(innerHeight - BAR - fl.offsetHeight - 4, r.top - 8)) + 'px'; }
+      penPop.classList.add('on');
     }
+    // a tap outside the open flyout closes it
+    addEventListener('pointerdown', e => { if (flyOpen && !e.target.closest('#apPen')) { flyOpen = null; penPopRender(); } }, true);
     function slSync() {
       const v = { w: P.penW ? P.penW() : 8, t: P.penT ? P.penT() : 0, mt: MG && MG.trans ? MG.trans() : 0 };
       penPop.querySelectorAll('[data-sl]').forEach(r => { const k = r.dataset.sl; if (document.activeElement !== r || +r.value !== v[k]) r.value = v[k]; });
@@ -1390,14 +1433,36 @@
       slSync();
     });
     penPop.addEventListener('click', e => {
-      const c = e.target.closest('[data-col]'), s = e.target.closest('[data-sz]'), mg = e.target.closest('[data-mgc]');
-      if (c) { const b = document.querySelector(`#bar .sw[data-col="${c.dataset.col}"]`); if (b) b.click(); }
-      if (s) P.setSize(+s.dataset.sz);
-      if (mg && MG) MG.setColor(mg.dataset.mgc);
-      if (e.target.closest('[data-clear]')) clearHere();
-      if (e.target.closest('[data-fbm]')) { const b = $('#mgFb'); if (b) b.click(); }
+      const c = e.target.closest('[data-col]'), mg = e.target.closest('[data-mgc]');
+      if (c) { if (MG && MG.mode()) MG.off(); const b = document.querySelector(`#bar .sw[data-col="${c.dataset.col}"]`); if (b) b.click(); if (P.tool() !== 'pen' && P.tool() !== 'hl') P.setTool('pen'); }
+      if (mg && MG) { MG.setColor(mg.dataset.mgc); if (MG.mode() !== 'color') MG.set('color'); }
+      const pa = e.target.closest('[data-pa]'), k = pa && pa.dataset.pa, rk = e.target.closest('[data-rk]');
+      if (k === 'clear') { clearHere(); flyOpen = null; }
+      else if (k === 'undo') $('#undo').click();
+      else if (k === 'redo') $('#redo').click();
+      else if (k === 'eraser') {
+        if (flyOpen) own = flyOpen;
+        if (MG && MG.mode()) MG.off();
+        if (P.tool() !== 'eraser') P.setTool('eraser');
+        else if (own === 'magic' && MG) { P.setTool('point'); MG.set('color'); }
+        else P.setTool('pen');
+        flyOpen = null;
+      }
+      else if (k === 'zin' || k === 'zout') zoomHere(k === 'zin' ? 1.25 : 0.8);
+      else if (k === 'focus') toggleFocus();
+      else if (k === 'fs') { if (window.AwsajFullLink) window.AwsajFullLink.open(); else { const f = $('#fs'); if (f) f.click(); } }
+      if (rk) {
+        const r = rk.dataset.rk, m = curInk();
+        if (r === 'pen') { if (m === 'pen' || m === 'hl') flyOpen = flyOpen === 'pen' ? null : 'pen'; else { if (MG && MG.mode()) MG.off(); P.setTool('pen'); flyOpen = null; } own = 'pen'; }
+        else if (r === 'color') { if (m === 'color') flyOpen = flyOpen === 'magic' ? null : 'magic'; else { if (P.tool() === 'eraser') P.setTool('point'); if (MG) MG.set('color'); flyOpen = null; } own = 'magic'; }
+        else { if (MG && MG.mode()) MG.off(); P.setTool(r); flyOpen = null; }
+      }
+      if (c || mg) flyOpen = null;                     // a colour picked: the flyout closes
+      if (e.target.closest('[data-fbm]')) { flyOpen = null; const b = $('#mgFb'); if (b) b.click(); }
       syncInk();
     });
+    // A.fly(owner): open a pen's flyout (tests, keys); null closes it
+    A.fly = w => { flyOpen = w === 'magic' || w === 'pen' ? w : null; penPopRender(); };
     new MutationObserver(syncInk).observe(body, { attributes: true, attributeFilter: ['class'] });
     window.addEventListener('awsaj:pensize', syncInk);       // [ and ] or Settings: the Size slider follows
     $('#apFbB').onclick = () => $('#fbBtn').click();
@@ -1454,45 +1519,42 @@
     });
 
     /* ================================================================ camera column */
-    function camHTML() {
-      let html = '';
-      if (view === 'slides') {
-        if (slideCells()) {
-          const ps = P.probs(), k = released ? -1 : P.pick();
-          html = `<button class="ap-ib${k < 0 ? ' on' : ''}" data-cam="slide" title="Whole slide" aria-label="Whole slide">${ic('slide')}<small>Slide</small></button><hr>` +
-            ps.map((el, i) => { const b = ((el.querySelector('.badge') || {}).textContent || String(i + 1)).trim().slice(0, 3); return `<button class="ap-ib cellb${k === i ? ' on' : ''}" data-cell="${i}" aria-pressed="${k === i}" title="${k === i ? 'Back to the whole slide' : 'Focus box ' + esc(b)}" aria-label="Focus box ${esc(b)}">${esc(b)}</button>`; }).join('');
-        }
-      } else {
-        const C = camFor(view), pi = C.pageAt(), foc = !C.free && !C.overview;     // pressed while zoomed in to the problem
-        html = `<button class="ap-ib" data-cam="in" title="Zoom in" aria-label="Zoom in">${ic('zin')}<small>Zoom in</small></button><button class="ap-ib" data-cam="out" title="Zoom out" aria-label="Zoom out">${ic('zout')}<small>Zoom out</small></button><hr>
-          <button class="ap-ib${foc ? ' on' : ''}" data-cam="focus" aria-pressed="${foc}" title="${foc ? 'Back to the whole page' : 'Focus the problem'}" aria-label="Focus the problem">${ic('focus')}<small>Focus</small></button>
-          <button class="ap-ib" data-cam="page" title="Whole page (then move it freely)" aria-label="Whole page">${ic('page')}<small>Page</small></button><hr>
-          <button class="ap-ib" data-cam="up" title="Page up" aria-label="Page up" ${pi.pg === 0 ? 'disabled' : ''}>${ic('up')}<small>Page up</small></button><div class="pg">p. ${pi.pg + 1}/${pi.n || 1}</div>
-          <button class="ap-ib" data-cam="down" title="Page down" aria-label="Page down" ${pi.pg >= pi.n - 1 ? 'disabled' : ''}>${ic('down')}<small>Page down</small></button>`;
-      }
-      if (camEl.innerHTML !== html) camEl.innerHTML = html;
-    }
-    camEl.addEventListener('click', e => {
-      // Focus toggles (Tim, 6 Dec): a second press goes back to the normal view (the whole slide, the whole page)
-      const c = e.target.closest('[data-cell]'); if (c) { if (!released && P.pick() === +c.dataset.cell) { releaseSlide(); return; } released = false; P.setPick(+c.dataset.cell); return; }
-      const b = e.target.closest('[data-cam]'); if (!b) return;
-      const C = camFor(view);
-      ({ in: () => C.zoomBy(1.25), out: () => C.zoomBy(0.8), focus: () => { if (!C.free && !C.overview) { C.overview = true; C.fit(true); camHTML(); } else { C.overview = false;
-          // no problem picked yet (the page opened whole): Focus picks the first problem on the page in view
-          const map = P.sheetMap || [];
-          if (!$('.sfocus', C.content)) { const pg = C.pageAt().pg, m = map.find(x => x.p === pg) || map[0]; if (m) { sheetAct = Date.now(); P.focusSheet(m); } }
-          C.focus(); } }, page: () => { C.overview = true; C.wholePage(); }, up: () => C.page(C.pageAt().pg - 1), down: () => C.page(C.pageAt().pg + 1),
-        slide: () => releaseSlide() })[b.dataset.cam]();
-      setTimeout(camHTML, DUR + 20);
-    });
+    // the old camera column is gone: what changed it (the focus, the page) now refreshes the pen rail's Focus button
+    function camHTML() { try { penPopRender(); } catch (e) { } }
     // a slide with several boxes: a drag, a pinch or the wheel lets go of the box (the whole slide again)
+    // Focus on the rail: the first press zooms to the focused problem, the second shows the whole slide or page again
+    function focusedNow() { if (view === 'slides') return !!cellRect(); const C = camFor(view); return !C.free && !C.overview; }
+    function toggleFocus() {
+      if (view === 'slides') {
+        if (cellRect()) { releaseSlide(); return; }
+        if (!slideCells()) return;
+        released = false; const k = Math.max(0, P.pick());
+        if (P.pick() !== k) P.setPick(k); animNext = true; N.fit(); setTimeout(camHTML, DUR + 20); return;
+      }
+      const C = camFor(view);
+      if (focusedNow()) { C.overview = true; C.uz = 1; C.fit(true); }
+      else {
+        C.overview = false; C.uz = 1;
+        // no problem picked yet (the page opened whole): Focus picks the first problem on the page in view
+        const map = P.sheetMap || [];
+        if (!$('.sfocus', C.content)) { const pg = C.pageAt().pg, m = map.find(x => x.p === pg) || map[0]; if (m) { sheetAct = Date.now(); P.focusSheet(m); } }
+        C.focus();
+      }
+      setTimeout(camHTML, DUR + 20);
+    }
+    function zoomHere(f) {
+      if (view === 'slides') { A.slideZoom(f); return; }
+      const C = camFor(view);
+      if (C.free) C.zoomBy(f); else { C.uz = Math.max(0.4, Math.min(5, (C.uz || 1) * f)); C.fit(true); }
+      setTimeout(camHTML, DUR + 20);
+    }
     function releaseSlide() { if (released || P.pick() < 0) { released = true; return; } released = true; animNext = true; N.fit(); camHTML(); }
     (function () {
       let g = null; const pts = new Map();
       wrap.addEventListener('pointerdown', e => {
         if (view !== 'slides' || P.tool() !== 'point' || (MG && MG.mode()) || e.target.closest('.piece, .pcchip, #ydhead, button')) return;
         pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); g = { x: e.clientX, y: e.clientY, done: false };
-        if (pts.size > 1 && cellRect()) { g.done = true; releaseSlide(); }
+        if (pts.size > 1) g.done = true;                 // two fingers move and pinch the slide (below), keeping the focus
       });
       addEventListener('pointermove', e => {
         if (!g || g.done || !pts.has(e.pointerId)) return;
@@ -1500,7 +1562,37 @@
       });
       const up = e => { pts.delete(e.pointerId); if (!pts.size) g = null; };
       addEventListener('pointerup', up); addEventListener('pointercancel', up);
-      wrap.addEventListener('wheel', e => { if (view === 'slides' && cellRect() && !e.ctrlKey) { e.preventDefault(); releaseSlide(); } }, { passive: false });
+      // the wheel or a trackpad moves the slide, Ctrl + wheel (a trackpad pinch) zooms about the pointer
+      wrap.addEventListener('wheel', e => {
+        if (view !== 'slides' || e.target.closest('.ap-ui, #ydhead')) return;
+        e.preventDefault();
+        const T = slideT, o = wrap.getBoundingClientRect(), p = { x: e.clientX - o.left, y: e.clientY - o.top };
+        if (e.ctrlKey) { const s = Math.max(0.5, Math.min(6, T.s * Math.exp(-e.deltaY * 0.004))) ; const k = s / T.s; slideTo({ s, x: p.x - (p.x - T.x) * k, y: p.y - (p.y - T.y) * k }); }
+        else slideTo({ s: T.s, x: T.x - (e.shiftKey ? e.deltaY : e.deltaX), y: T.y - (e.shiftKey ? 0 : e.deltaY) });
+      }, { passive: false });
+      // two fingers move and pinch the slide (one finger or the stylus still writes); Space + drag moves it with a mouse or pen
+      const tp = new Map(); let mv = null;
+      const at = e => { const o = wrap.getBoundingClientRect(); return { x: e.clientX - o.left, y: e.clientY - o.top }; };
+      const mid2 = () => { const a = [...tp.values()]; return { x: a.reduce((s, q) => s + q.x, 0) / a.length, y: a.reduce((s, q) => s + q.y, 0) / a.length }; };
+      const spr = () => { const a = [...tp.values()]; return a.length < 2 ? 1 : Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y) || 1; };
+      const base = () => { mv = { T0: Object.assign({}, slideT), c0: mid2(), d0: spr() }; };
+      wrap.addEventListener('pointerdown', e => {
+        if (view !== 'slides' || e.target.closest('.ap-ui, #ydhead, button')) return;
+        const space = P.spaceDown && P.spaceDown();
+        if (e.pointerType !== 'touch' && !space) return;
+        if (space) { e.preventDefault(); e.stopPropagation(); P.spaceUse(); }
+        tp.set(e.pointerId, at(e));
+        if (space || tp.size >= 2) base();
+      }, true);
+      addEventListener('pointermove', e => {
+        if (!tp.has(e.pointerId)) return;
+        tp.set(e.pointerId, at(e)); if (!mv) return;
+        const c = mid2(), T0 = mv.T0, s = tp.size > 1 ? Math.max(0.5, Math.min(6, T0.s * spr() / mv.d0)) : T0.s;
+        slideNoClick = Date.now();
+        slideTo({ s, x: c.x - (mv.c0.x - T0.x) / T0.s * s, y: c.y - (mv.c0.y - T0.y) / T0.s * s });
+      }, true);
+      const tUp = e => { if (!tp.delete(e.pointerId)) return; if (tp.size >= 2 || (tp.size && P.spaceDown && P.spaceDown())) base(); else mv = null; };
+      addEventListener('pointerup', tUp, true); addEventListener('pointercancel', tUp, true);
       wrap.addEventListener('click', e => { if (Date.now() - slideNoClick < 350) { e.stopImmediatePropagation(); e.stopPropagation(); e.preventDefault(); } }, true);
     })();
     let slideNoClick = 0;
@@ -1554,6 +1646,7 @@
       tools: Object.values(W).map(w => ({ id: w.id, k: w.k, where: w.where, tucked: !!w.tucked, upd: !!w.upd })), released, pick: P.pick(), slide: N.cur(),
       free: view !== 'slides' ? camFor(view).free : false, sheetQ: N.sheetQ() ? N.sheetQ().q : null, penOff, slideT: Object.assign({}, slideT) });
     A.view = () => view; A.setView = setView; A.free = () => (view !== 'slides' ? camFor(view).free : false); A.cam = () => camFor(view); A.releaseSlide = releaseSlide;
+    A.focusBox = i => { released = false; P.setPick(i); animNext = true; N.fit(); };      // focus box i (the old camera column's box buttons)
     A.freeRect = () => freeRect(16 / 9); A.W = W; A.S = S; A.settings = settings; A.showTools = showTools;
     // panels already open (none, normally): adopt them
     $$('body > .panel').forEach(adopt);
@@ -1564,6 +1657,8 @@
         const k = t.k; if (!TOOLS[k]) return;
         if (t.where === 'stage') LS.set('place:' + k, 'stage'); else if (t.where === 'float') LS.set('place:' + k, 'float'); else if (t.where === 'overlay') LS.set('place:' + k, 'overlay'); else LS.set('place:' + k, 'tab');
         try { TOOLS[k][1](t.cfg || undefined); } catch (e) { }
+        // a tool the player opened for the problem stays the player's: the next problem replaces it (tk.js problemChanged)
+        const pe = t.auto && document.getElementById(kOf(t.id)); if (pe) pe.dataset.tkAuto = '1';
         const w = Object.values(W).find(x => x.k === k); if (w && t.tucked && w.where === 'tab') w.tucked = true;
       });
       restoring = false; bootQuiet = performance.now() + 2500;

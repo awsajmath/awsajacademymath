@@ -385,7 +385,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
       ok(r.rep && r.rep.pages === 1 && r.rep.extra === 1 && r.main === 1 && r.last, `${tag}: the paper is one page, then its extra page ${JSON.stringify(r.rep)}`);
       ok(new RegExp('/\\s*' + ms.length + '$').test(r.mainScore.trim()), `${tag}: the main paper's score counts its own ${ms.length} questions (${r.mainScore})`);
       ok(new RegExp('/\\s*' + xs.length + '$').test(r.xScore.trim()), `${tag}: the extra page has its own score out of ${xs.length} (${r.xScore})`);
-      ok(/Page 2: extra \(optional\)/.test(r.xTitle) && /Page 2: extra \(optional\)/.test(r.xFoot) && (!key || /ANSWER KEY/.test(r.xTitle)), `${tag}: labelled "Page 2: extra (optional)" (${r.xTitle} / ${r.xFoot})`);
+      ok(/Page 2: extra \(optional\)/.test(r.xTitle) && r.xFoot === '2' && (!key || /ANSWER KEY/.test(r.xTitle)), `${tag}: labelled "Page 2: extra (optional)", its page number 2 alone in the kid circle (${r.xTitle} / ${r.xFoot})`);
       ok(!r.over, `${tag}: the extra page's questions fit on it`);
       ok(!/extra|optional/i.test(r.mainText), `${tag}: the main paper says nothing about an extra page`);
     }

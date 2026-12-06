@@ -2,7 +2,8 @@
 // - the focused sheet problem's slide dot has the "current" ring and every dot before it is filled (done); the focused
 //   problem's own dot is not filled just for being focused (as on the slides);
 // - writing on a problem (pen) fills its dot and every dot before it;
-// - a tap on a dot focuses that problem on the sheet and zooms in to it; on the slides a tap goes to that slide.
+// - a tap on a dot focuses that problem on the sheet and zooms in to it; on the slides a tap goes to that slide;
+// - a click on a part's space or name goes to its first slide or problem; pointer cursor and hover highlight (see the end).
 //   node partdots_test.js PORT     (serve the repo root first: python3 -m http.server PORT)
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -57,6 +58,75 @@ const cam = p => p.evaluate(() => { const c = document.querySelector('#sheet .ap
     ok(d.filter(x => x.i <= w.slide).every(x => x.f || x.i === e0.slide) && d.find(x => x.i === w.slide).f, `${tag} PDF view: writing on the problem of dot ${w.slide} fills it and every dot before it ${JSON.stringify(d.filter(x => x.f).map(x => x.i))}`);
     ok(!errs.length, `${tag}: no page errors (${errs.slice(0, 2).join(' | ')})`);
     await ctx.close();
+  }
+  // Clicks on the part bar (Tim, 6 Dec), spot check: 2 lessons per grade PK4 to G5 plus 2 opened from the intervention pathway,
+  // on the slides and in the PDF view:
+  // - a click on a part's empty space (not its name, not a dot) goes to the part's first slide; in the PDF view, to the
+  //   part's first problem on the sheet; a click on its name does the same;
+  // - a click on a dot goes to that slide; in the PDF view it focuses that problem;
+  // - a pointer cursor on the part and its dots, and a hover highlight on both.
+  {
+    const fs = require('fs'), path = require('path'), R = path.resolve(__dirname, '../../../../..');
+    const pick = [];
+    ['pk', 'k', 'g1', 'g2', 'g3', 'g4', 'g5'].forEach(g => { const ls = fs.readdirSync(path.join(R, 'lessons')).filter(x => x.startsWith(g + '-') && fs.existsSync(path.join(R, 'lessons', x, 'index.html'))).sort();
+      [Math.floor(ls.length / 4), Math.floor(ls.length * 3 / 4)].forEach(i => ls[i] && pick.push([g, ls[i], ''])); });
+    const by = {}; JSON.parse(fs.readFileSync(path.join(R, 'lessons/index.json'))).lessons.forEach(l => { by[l.id] = l; });
+    JSON.parse(fs.readFileSync(path.join(R, 'lessons/intervention/pathways.json'))).strands.filter(st => /addition|fractions/.test(st.id)).forEach(st => {
+      const ids = [].concat(...st.rungs.map(r => [].concat(...r.steps.map(x => x.lessons || [])))).filter(id => by[id]);
+      const id = ids[Math.floor(ids.length / 2)]; if (id) pick.push(['intervention', by[id].path.replace(/^lessons\/|\/$/g, ''), '#slides&pw=' + st.id]); });
+    const spaceOf = (p, k) => p.evaluate(k => { const pt = document.querySelectorAll('#partbar .pb-part')[k], r = pt.getBoundingClientRect();
+      for (let y = r.top + 2; y < r.bottom - 1; y += 3) for (let x = r.right - 3; x > r.left + 1; x -= 3) { const e = document.elementFromPoint(x, y);
+        if (e && pt.contains(e) && !e.closest('button, a')) return { x, y }; } return null; }, k);
+    for (const [g, slug, hash] of pick) {
+      const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await ctx.newPage(), errs = [];
+      p.on('pageerror', e => errs.push(String(e)));
+      const tag = `${g} ${slug}${hash ? ' (pathway)' : ''}`;
+      await p.goto(`${BASE}lessons/${slug}/index.html?bar=simple&layout=aplus${hash}`);
+      const has = await p.waitForFunction(() => document.querySelector('#partbar .pb-dot') && window.AwsajNav && window.AwsajNav.toc, null, { timeout: 20000 }).then(() => true, () => false);
+      ok(has, `${tag}: the part bar shows`); if (!has) { await ctx.close(); continue; }
+      await p.waitForTimeout(1000);
+      const parts = await p.evaluate(() => window.AwsajParts.plan().map(x => x.idx));
+      // the cursor and the hover highlight
+      const look = await p.evaluate(() => { const pt = document.querySelector('#partbar .pb-part:not(.here)') || document.querySelector('#partbar .pb-part'), d = pt.querySelector('.pb-dot');
+        return { pc: getComputedStyle(pt).cursor, dc: getComputedStyle(d).cursor, bg: getComputedStyle(pt).backgroundColor, dt: getComputedStyle(d).transform, k: [...document.querySelectorAll('#partbar .pb-part')].indexOf(pt) }; });
+      ok(look.pc === 'pointer' && look.dc === 'pointer', `${tag}: pointer cursor on a part and its dots (${look.pc}, ${look.dc})`);
+      const sp = await spaceOf(p, look.k); if (sp) { await p.mouse.move(sp.x, sp.y); await p.waitForTimeout(250); }
+      const bg2 = await p.evaluate(k => getComputedStyle(document.querySelectorAll('#partbar .pb-part')[k]).backgroundColor, look.k);
+      ok(sp && bg2 !== look.bg, `${tag}: a part lights up under the mouse (${look.bg} -> ${bg2})`);
+      const db = await (await p.$(`#partbar .pb-part:nth-child(${look.k + 2}) .pb-dot`)).boundingBox(); await p.mouse.move(db.x + db.width / 2, db.y + db.height / 2); await p.waitForTimeout(250);
+      const dt2 = await p.evaluate(k => getComputedStyle(document.querySelectorAll('#partbar .pb-part')[k].querySelector('.pb-dot')).transform, look.k);
+      ok(dt2 !== look.dt, `${tag}: a dot lights up under the mouse`);
+      // slides: the last part's empty space, then the first part's name, then a dot in the middle
+      for (const [k, how] of [[parts.length - 1, 'space'], [0, 'name'], [Math.floor(parts.length / 2), 'space']]) {
+        if (how === 'space') { const q = await spaceOf(p, k); if (!q) { ok(false, `${tag}: part ${k} has empty space to click`); continue; } await p.mouse.click(q.x, q.y); }
+        else await p.click(`#partbar .pb-part:nth-child(${k + 2}) .pb-name`);
+        await p.waitForTimeout(500);
+        const c = await p.evaluate(() => window.AwsajPlayer.nav.cur());
+        ok(c === parts[k][0], `${tag} slides: a click on part ${k}'s ${how} goes to its first slide (${c}, want ${parts[k][0]})`);
+      }
+      const all = [].concat(...parts), dk = all[Math.floor(all.length * 0.6)];
+      await p.click(`#partbar .pb-dot[data-go="${dk}"]`); await p.waitForTimeout(500);
+      ok(await p.evaluate(() => window.AwsajPlayer.nav.cur()) === dk, `${tag} slides: a click on dot ${dk} goes to that slide`);
+      // the PDF view (when the lesson has a sheet with problems on the dots)
+      const sheetOf = await p.evaluate(() => { const items = [].concat(...window.AwsajNav.toc.map(pt => pt.items || [])), o = {};
+        items.forEach(x => { if (x.sheet && x.slide != null && !(x.slide in o)) o[x.slide] = x.sheet.q; }); return o; });
+      const withP = parts.map(ix => ix.find(i => sheetOf[i] != null)).map((i, k) => [k, i]).filter(([k, i]) => i != null);
+      if (withP.length) {
+        await p.evaluate(() => window.AwsajPlayer.setMode('sheet')); await p.waitForTimeout(2500);
+        for (const [k, i] of [withP[withP.length - 1], withP[0]]) {
+          const q = await spaceOf(p, k); if (!q) { ok(false, `${tag} PDF: part ${k} has empty space to click`); continue; }
+          await p.mouse.click(q.x, q.y); await p.waitForTimeout(900);
+          const f = await p.evaluate(() => (document.querySelector('.sfocus') || { dataset: {} }).dataset.q || null);
+          ok(f === sheetOf[i] && await p.evaluate(() => window.AwsajPlayer.nav.mode()) === 'sheet', `${tag} PDF: a click on part ${k}'s space focuses its first problem (${f}, want ${sheetOf[i]})`);
+        }
+        const dd = Object.keys(sheetOf).map(Number).filter(i => all.includes(i)), di = dd[Math.floor(dd.length / 2)];
+        if (di != null) { await p.click(`#partbar .pb-dot[data-go="${di}"]`); await p.waitForTimeout(900);
+          const f = await p.evaluate(() => (document.querySelector('.sfocus') || { dataset: {} }).dataset.q || null);
+          ok(f === sheetOf[di], `${tag} PDF: a click on dot ${di} focuses its problem (${f}, want ${sheetOf[di]})`); }
+      }
+      ok(!errs.length, `${tag}: no page errors (${errs.slice(0, 2).join(' | ')})`);
+      await ctx.close();
+    }
   }
   await b.close();
   console.log(`partdots: ${passes} passed, ${fails} failed`);

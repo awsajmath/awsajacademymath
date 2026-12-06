@@ -516,6 +516,10 @@
     const sup = supports(h); let last = card; if (sup) { card.after(sup); last = sup; }
     if (moreOpen) last.after(more); else gb.appendChild(more);
     fold(gb, h, on); gb.classList.toggle('g3fold', !moreOpen); cvDecorate(gb, h);
+    // the fold kept a path open to the Concrete/visual card, which has now moved up under Supports: a box on that path
+    // with nothing else left to show folds too (Tim, 6 Dec: an empty "This problem" box with a stray "(" under Supports)
+    gb.querySelectorAll('.g3cvph').forEach(ph => { for (let a = ph.parentElement; a && a !== gb; a = a.parentElement) {
+      if ([...a.children].every(c => c.classList.contains('g3x') || c.hidden || c.matches('.g3cvph'))) a.classList.add('g3x'); else break; } });
     card.querySelector('.g3opt').onclick = e => { e.stopPropagation(); menuOpen = !menuOpen; render(); };
     wireBar(card);
     card.querySelectorAll('.g3menu input').forEach(i => i.onchange = () => {
