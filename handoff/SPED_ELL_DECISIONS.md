@@ -533,3 +533,7 @@ Source: handoff/sped-strategy/AUDIT.md on branch sped-strategy-audit.
 - **Assessments:**
   - g4-mult-div-a keeps its page count (pack or shrink slightly);
   - key pictures up to 7 mm smaller are OK.
+
+## Number-line Steps show the number system around the jump (Tim, 6 Dec)
+
+A number line in Steps covers a meaningful range, not just the start and end. Use 0 to 10 for K and within-10 problems (every tick labelled), 0 to 20 within 20, and otherwise the surrounding decade, hundred or thousand. The jumps then show inside that range, at true scale. If the problem's own number line has a range, use it.
