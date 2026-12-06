@@ -519,6 +519,9 @@
   function slideAns(ctx, prob) {
     if (ctx.kind === 'pop') {
       const si = cur(), k = popIdx();
+      // a box of a Warm-up, Check or Exit slide shown big ("Check 1 of 3"): that box's answer
+      const pe = $('ydpop'), hm = (($('ydhead') || {}).textContent || '').match(/(\d+) of \d+/);
+      if (pe && pe.classList.contains('ypcell') && hm) return cellAns(si, +hm[1] - 1);
       for (let j = si + 1; j < slides.length && j <= si + 2; j++) { const li = slides[j].querySelectorAll('.ylist.ans > li')[k]; if (li) { const a = li.querySelector('.a'); return a ? clean(textOf(a)) : ''; } }
       return '';
     }
@@ -988,7 +991,18 @@
     if (S.line && S.kind === 'slide') { S.line.hidden = !S.line.hidden; return !S.line.hidden; }
     if (S.root.getAttribute('data-mg-rev') === '1') { hideIn(S.root); return false; }
     if (!revealIn(S)) { toast('No answer is stored for this problem.'); return false; }
+    if (S.kind === 'sheet') watchSheet(S.root);
     return true;
+  }
+  // the PDF view: a page's answers hide again once another page is the one shown (as a slide's do when it is left)
+  let sheetRev = null, sheetT = 0;
+  function watchSheet(root) {
+    sheetRev = root; clearInterval(sheetT);
+    sheetT = setInterval(() => {
+      const r = sheetRev, sc = isSheet() ? ansScope() : null;
+      if (!r || !r.isConnected || r.getAttribute('data-mg-rev') !== '1') { sheetRev = null; clearInterval(sheetT); return; }
+      if (!sc || sc.root !== r) { hideIn(r); sheetRev = null; clearInterval(sheetT); try { window.AwsajPlayer.answer.sync(); } catch (e) { } }
+    }, 400);
   }
   // leaving a slide: its answers hide again (as the answer line does)
   function ansReset() { document.querySelectorAll('#stage section[data-mg-rev="1"], #ydpop [data-mg-rev="1"]').forEach(r => { if (r.matches('section, .ypi, #ydpop')) hideIn(r); }); }
