@@ -447,6 +447,7 @@
       setTimeout(() => { camHTML(); renderBits(); }, 30);
     }
 
+    A.refocus = () => { sheetAct = Date.now(); onSheetFocus(); };     // a tap on the problem already focused: zoom in to it again
     function sheetGo(m) {
       if (!m) return;
       const q = N.sheetQ();
@@ -1440,12 +1441,12 @@
         if (slideCells()) {
           const ps = P.probs(), k = released ? -1 : P.pick();
           html = `<button class="ap-ib${k < 0 ? ' on' : ''}" data-cam="slide" title="Whole slide" aria-label="Whole slide">${ic('slide')}<small>Slide</small></button><hr>` +
-            ps.map((el, i) => { const b = ((el.querySelector('.badge') || {}).textContent || String(i + 1)).trim().slice(0, 3); return `<button class="ap-ib cellb${k === i ? ' on' : ''}" data-cell="${i}" title="Focus box ${esc(b)}" aria-label="Focus box ${esc(b)}">${esc(b)}</button>`; }).join('');
+            ps.map((el, i) => { const b = ((el.querySelector('.badge') || {}).textContent || String(i + 1)).trim().slice(0, 3); return `<button class="ap-ib cellb${k === i ? ' on' : ''}" data-cell="${i}" aria-pressed="${k === i}" title="${k === i ? 'Back to the whole slide' : 'Focus box ' + esc(b)}" aria-label="Focus box ${esc(b)}">${esc(b)}</button>`; }).join('');
         }
       } else {
-        const C = camFor(view), pi = C.pageAt();
+        const C = camFor(view), pi = C.pageAt(), foc = !C.free && !C.overview;     // pressed while zoomed in to the problem
         html = `<button class="ap-ib" data-cam="in" title="Zoom in" aria-label="Zoom in">${ic('zin')}<small>Zoom in</small></button><button class="ap-ib" data-cam="out" title="Zoom out" aria-label="Zoom out">${ic('zout')}<small>Zoom out</small></button><hr>
-          <button class="ap-ib${C.free ? '' : ' on'}" data-cam="focus" title="Focus the problem" aria-label="Focus the problem">${ic('focus')}<small>Focus</small></button>
+          <button class="ap-ib${foc ? ' on' : ''}" data-cam="focus" aria-pressed="${foc}" title="${foc ? 'Back to the whole page' : 'Focus the problem'}" aria-label="Focus the problem">${ic('focus')}<small>Focus</small></button>
           <button class="ap-ib" data-cam="page" title="Whole page (then move it freely)" aria-label="Whole page">${ic('page')}<small>Page</small></button><hr>
           <button class="ap-ib" data-cam="up" title="Page up" aria-label="Page up" ${pi.pg === 0 ? 'disabled' : ''}>${ic('up')}<small>Page up</small></button><div class="pg">p. ${pi.pg + 1}/${pi.n || 1}</div>
           <button class="ap-ib" data-cam="down" title="Page down" aria-label="Page down" ${pi.pg >= pi.n - 1 ? 'disabled' : ''}>${ic('down')}<small>Page down</small></button>`;
@@ -1453,10 +1454,15 @@
       if (camEl.innerHTML !== html) camEl.innerHTML = html;
     }
     camEl.addEventListener('click', e => {
-      const c = e.target.closest('[data-cell]'); if (c) { released = false; P.setPick(+c.dataset.cell); return; }
+      // Focus toggles (Tim, 6 Dec): a second press goes back to the normal view (the whole slide, the whole page)
+      const c = e.target.closest('[data-cell]'); if (c) { if (!released && P.pick() === +c.dataset.cell) { releaseSlide(); return; } released = false; P.setPick(+c.dataset.cell); return; }
       const b = e.target.closest('[data-cam]'); if (!b) return;
       const C = camFor(view);
-      ({ in: () => C.zoomBy(1.25), out: () => C.zoomBy(0.8), focus: () => { C.overview = false; C.focus(); }, page: () => { C.overview = true; C.wholePage(); }, up: () => C.page(C.pageAt().pg - 1), down: () => C.page(C.pageAt().pg + 1),
+      ({ in: () => C.zoomBy(1.25), out: () => C.zoomBy(0.8), focus: () => { if (!C.free && !C.overview) { C.overview = true; C.fit(true); camHTML(); } else { C.overview = false;
+          // no problem picked yet (the page opened whole): Focus picks the first problem on the page in view
+          const map = P.sheetMap || [];
+          if (!$('.sfocus', C.content)) { const pg = C.pageAt().pg, m = map.find(x => x.p === pg) || map[0]; if (m) { sheetAct = Date.now(); P.focusSheet(m); } }
+          C.focus(); } }, page: () => { C.overview = true; C.wholePage(); }, up: () => C.page(C.pageAt().pg - 1), down: () => C.page(C.pageAt().pg + 1),
         slide: () => releaseSlide() })[b.dataset.cam]();
       setTimeout(camHTML, DUR + 20);
     });
