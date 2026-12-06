@@ -500,3 +500,7 @@ handoff/pedagogy/Atomisation_Lesson_Planner_V20.md holds the pedagogy every expl
 - Work from the K-5 misconceptions list.
 - The word problem routine is Read, Circle, Draw, Write, Solve.
 The strategy audit checks both the Steps wording and the Steps demonstrations against it.
+
+## Assessment pages: centre the problem when there is room (Tim, 6 Dec)
+
+The standard chip stays on the prompt line. The picture stays full size and is centred in the space under the prompt, with the spare space split evenly above and below. Only when there is not enough room does the picture pack tight under the prompt. The "Grade · standard · Awsaj Academy" line must not run through the score bar.
