@@ -295,8 +295,12 @@
     label: 'Add or subtract 1s, 10s or 100s', grades: ['G1', 'G2'],
     defaults: { G1: 1, G2: 2 },
     tiers: function (P) {
-      var D0 = Math.round(Math.log10(P.unit || 1)) + 2;
-      return [{ D: D0, small: true, cross: false, simple: 1 }, { D: D0, cross: false, simple: 1 }, { D: D0 + 1, cross: false, simple: 1 }, { D: D0, cross: true }, { D: D0 + 1, cross: true }];
+      // the easiest start number has a digit in the changing place and one more: 42 - 20 (10s), 434 + 200 (100s)
+      var D0 = Math.max(2, Math.round(Math.log10(P.unit || 1)) + 1);
+      var L = [{ D: D0, small: true, cross: false, simple: 1 }, { D: D0, cross: false, simple: 1 }, { D: D0 + 1, cross: false, simple: 1 }];
+      // subtracting across a place needs a digit to exchange from: 42 - 50 cannot, so 10s and 100s start one digit bigger
+      if (P.op === '−' && P.unit >= 10) return L.concat([{ D: D0 + 1, cross: true }]);
+      return L.concat([{ D: D0, cross: true }, { D: D0 + 1, cross: true }]);
     },
     pick: function (r, t, P) {
       var u = P.unit || 1, op = P.op || '+', k = Math.round(Math.log10(u));
@@ -855,14 +859,15 @@
     });
     return svgWrap(W + 12, 2 * h + 26, body, 'two equal bars');
   }
-  var BAL_TIERS = [{ D: 2, op: '+', simple: 1 }, { D: 2, op: MINUS, simple: 1 }, { D: 3 }, { D: 4 }];
+  // a tier is all + (with the two bars) or all - (no picture): one model per tier
+  var BAL_TIERS = [{ D: 2, op: '+', simple: 1 }, { D: 2, op: MINUS, simple: 1 }, { D: 3 }, { D: 4 }, { D: 3, op: MINUS }, { D: 4, op: MINUS }];
   Regen.register('addsub_balance', {
     label: 'Missing number: both sides equal', grades: ['G4'],
     defaults: { G4: 2 },
     tiers: function () { return BAL_TIERS; },
     pick: function (r, t, P) {
       for (var tries = 0; tries < 800; tries++) {
-        var op = t.op || P.op || (r() < 0.5 ? '+' : MINUS), a = K.randD(r, t.D), b = K.randD(r, r() < 0.4 ? Math.max(2, t.D - 1) : t.D);
+        var op = t.op || P.op || '+', a = K.randD(r, t.D), b = K.randD(r, r() < 0.4 ? Math.max(2, t.D - 1) : t.D);
         if (op !== '+' && a <= b) { var y = a; a = b; b = y; }
         var form = op === '+' ? 0 : ri(r, 1, 2), k = pick(r, [-4, -3, -2, -1, 1, 2, 3, 4, 5]);
         if (r() < 0.3) { var base = form === 2 ? b : a, U = Math.pow(10, nd(base) - 1); k = Math.round(base / U) * U - base; if (!k) continue; } // to a round number

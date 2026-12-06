@@ -1,7 +1,7 @@
 /* Warm-up answers after each problem (Tim, 5 Dec, night, "Warm-ups: answer after each problem"): on a lesson's Warm-up
-   slide (the 4 boxes, .w4grid .wcell), Show answer (the player's Answer button) shows the answers one problem at a time,
-   in the problem's own box: the first press the answer of box 1 (its answer digits fill in red, the answer under it),
-   the next press box 2, and so on; then Hide. The answers come from the lesson's "Warm-up answers" slide (the next
+   slide (the 4 boxes, .w4grid .wcell), each box's corner button (Answer) shows that problem's answer in its own box (its
+   answer digits fill in red, the answer under it). Show answer (the player's Answer button) toggles (Tim, 6 Dec): every
+   box's answer, then Hide hides them. The answers come from the lesson's "Warm-up answers" slide (the next
    slide, .acell .aval, in the same order), which stays for a teacher who wants them all at once.
    window.AwsajWarmAns = {show(cellIndex), hide(), state()} (the problem corner menu's Answer uses show). */
 (function () {
@@ -30,8 +30,8 @@
     const s = cur(), c = cellsOf(s), b = document.getElementById('ansBtn'); if (!b || !c.length) return;
     const n = c.filter(x => x.classList.contains('wshow')).length;
     b.style.display = '';
-    b.innerHTML = (n >= c.length ? '<span>Hide</span>' : `<span>Answer ${n + 1} of ${c.length}</span>`);
-    b.title = n >= c.length ? 'Hide the answers' : `Show the answer of warm-up ${n + 1}`;
+    b.innerHTML = (n ? '<span>Hide</span>' : '<span>Answer</span>');
+    b.title = n ? 'Hide the answers' : 'Show the answers in the boxes';
   }
   API.show = k => { const c = cellsOf(cur()); if (c[k]) { c[k].classList.add('wshow'); label(); return true; } return false; };
   API.hide = () => { cellsOf(cur()).forEach(x => x.classList.remove('wshow')); label(); };
@@ -46,8 +46,9 @@
     if (b) b.addEventListener('click', e => {
       const c = cellsOf(cur()); if (!c.length) return;
       e.stopImmediatePropagation(); e.preventDefault();
-      const nxt = c.find(x => !x.classList.contains('wshow'));
-      if (nxt) nxt.classList.add('wshow'); else c.forEach(x => x.classList.remove('wshow'));
+      // Show answer toggles (Tim, 6 Dec): every box's answer, then hidden again (one box: its corner button's Answer)
+      const any = c.some(x => x.classList.contains('wshow'));
+      c.forEach(x => x.classList.toggle('wshow', !any));
       label();
     }, true);
     // a new slide: the boxes start hidden again; the button reads "Answer 1 of 4"

@@ -94,6 +94,7 @@
 .rg-page .rg-keytag{position:absolute;left:11mm;top:22mm;font-family:Lexend;font-size:12px;background:var(--red);color:#fff;border-radius:10px;padding:1px 9px}
 .rg-page .rg-rule{border-top:2px solid #222;margin:0 0 3mm}
 .rg-page .rg-grid{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:3mm;min-height:0}
+.rg-page.rg-wide .rg-grid{grid-template-columns:1fr}
 .rg-page .rg-pc2{border:1.6px solid var(--navy);padding:2.5mm 3.5mm;position:relative;display:flex;flex-direction:column;min-height:0;overflow:hidden}
 .rg-page .rg-n{display:inline-flex;width:7mm;height:7mm;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:14px;align-items:center;justify-content:center;flex:none;margin-bottom:1mm}
 .rg-page .rg-stars{position:absolute;right:3mm;top:2.5mm;color:#E0A100;font-size:14px;letter-spacing:1px}
