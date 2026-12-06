@@ -61,7 +61,8 @@
     "introduce": "In this problem we draw half full.",
     "ell": "Read the words aloud.",
     "tier2": "Read aloud."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

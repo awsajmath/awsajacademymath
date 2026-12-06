@@ -38,7 +38,8 @@
     "introduce": "Find 1 fifth × 1 half.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G5_Multiply_fractions_by_fractions-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Find 3 quarters × 2 ninths in simplest form.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

@@ -38,7 +38,8 @@
     "introduce": "In this problem we draw the hands for 10:40.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Tell_the_time_to_5_minutes-exit-2",

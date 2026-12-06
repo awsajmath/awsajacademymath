@@ -38,7 +38,8 @@
     "introduce": "Add 3 eighths + 1 eighth.",
     "ell": "Read the problem aloud once; point to “add”.",
     "tier2": "Fraction strips on the table; no adult prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Add_two_or_more_fractions-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Add 3 fifths + 4 fifths. Write a mixed number too.",
     "ell": "Point to “mixed number” on the word wall before students start.",
     "tier2": "Allow a fifths strip to fill one whole; no adult prompting."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

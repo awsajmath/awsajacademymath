@@ -21,7 +21,9 @@ const check = (rec) => {
   // 4: starts from the beginning
   const eq0 = /(\d[\d,]*)\s*[+−-]\s*(\d[\d,]*|□)/.exec(P);
   const first = lst ? pn[0] : eq0 ? +eq0[1].replace(/,/g, '') : null;
-  if (/^(hops|seq)$/.test(rec.vis) && first != null && !S[0].texts.some(t => +t.replace(/[,−]/g, '') === first)) H(4, `number line does not start at ${first}`);
+  // addition counts on from the larger number (Tim, 6 Dec): 2 + 9 starts at 9
+  const big0 = !lst && eq0 && /\+/.test(eq0[0]) && /^\d/.test(eq0[2]) ? Math.max(first, +eq0[2].replace(/,/g, '')) : first;
+  if (/^(hops|seq)$/.test(rec.vis) && first != null && !S[0].texts.some(t => { const v = +t.replace(/[,−]/g, ''); return v === first || v === big0; })) H(4, `number line does not start at ${big0}`);
   // 5: one hop / one piece per Next; running total
   S.forEach((s, i) => { if (s.nl && i) { const prev = S[i - 1].nl ? S[i - 1].nl.hops : 0; if (s.nl.hops - prev > 1 && !s.together) H(5, `step ${i + 1} adds ${s.nl.hops - prev} hops`); } });
   if (/hundreds|tens|ones/i.test(P) && /^(pv|pic|b10|b10pic)$/.test(rec.vis) && key.length === 1 && +key[0] >= 10) {
@@ -42,6 +44,9 @@ const check = (rec) => {
   const last = S[M - 1];
   S.forEach((s, i) => { if (!s.nl) return; if (s.nl.unl) H(8, `step ${i + 1}: ${s.nl.unl} unlabelled ticks`); });
   if (last.nl) {
+    // a context range (Tim, 6 Dec): 0 to 10, 0 to 20 or the surrounding ten or hundred, not only the start and the end
+    const nlab = new Set(last.nl.labCol.map(x => x[0]).filter(t => /^[\d,.]+$/.test(t))).size;
+    if (nlab <= 2) H(8, `the line shows only ${nlab} numbers (the start and the end): no context range`);
     if (last.nl.rules < last.nl.hops) H(8, `${last.nl.hops - last.nl.rules} hops without a rule label`);
     const un = t => t.replace(/^[+−-]\s?/, '').replace(/,/g, ''), signed = t => /^[+−-]/.test(t);
     const givenNotBlue = last.nl.labCol.filter(([t, c]) => pn.includes(+un(t)) && !key.includes(un(t)) && c !== '#1565C0' && !(signed(t) && /^#(2E7D32|6E4300|C98A00)$/.test(c)));
@@ -83,7 +88,19 @@ const check = (rec) => {
   const rg = /(?:^|[^\d])(\d+)((?:\s*\+\s*\1(?![\d]))+)/.exec(P), bridgeL = /bridg|make[- ](a[- ])?(10|ten)\b|(across|through|cross(ing)?)[- ](a[- ]|the[- ])?(10|ten)\b/i.test(rec.lessonT || '');
   if (rg && (rg[2].match(/\+/g) || []).length >= 2 && (S.some(s => s.nparts > 1) || S.some(s => s.carry))) H(18, 'equal groups split into parts with "carry down" (one line, one hop per group)');
   const one = /(?:^|[^\d,])(\d+)\s*([+−-])\s*(\d)(?![\d,])\s*=/.exec(P);
-  if (one && !bridgeL && last.nl && last.nl.sizes && last.nl.sizes.length === 2 && last.nl.sizes[0] + last.nl.sizes[1] === +one[3]) H(18, `${one[1]} ${one[2]} ${one[3]} split through a ten in a lesson that does not teach bridging`);
+  if (one && !bridgeL && !/\b(make|makes|made) (a )?(10|ten)\b|\bbridg/i.test((rec.steps || []).join(" ")) && last.nl && last.nl.sizes && last.nl.sizes.length === 2 && last.nl.sizes[0] + last.nl.sizes[1] === +one[3]) H(18, `${one[1]} ${one[2]} ${one[3]} split through a ten in a lesson that does not teach bridging`);
+  // 18 (Tim, 6 Dec; sped-strategy audit S2, S3, D1): count on from the larger number; no counting in ones past 3 from
+  // grade 1; the picture is the lesson's own model (column or base-ten lessons get the column, not hops)
+  const ab = /(?:^|[^\d,.])(\d{1,3})\s*\+\s*(\d{1,3})\s*=\s*(?:□|$)/.exec(P);
+  if (ab && rec.vis === 'hops' && +ab[2] > +ab[1] && S[0] && S[0].texts.includes(ab[1]) && !S[0].texts.includes(ab[2])) H(18, `${ab[1]} + ${ab[2]} counts on from the smaller number`);
+  const g0 = rec.slug ? rec.slug.split('-')[0] : '';
+  if (last.nl && last.nl.sizes && !/^(pk|k)$/.test(g0) && !/count/i.test(rec.lessonT || '') && last.nl.sizes.filter(x => x === 1).length > 3) H(18, 'counts in ones past 3');
+  const big = /(\d{2,})\s*[+−-]\s*(\d{2,})/.exec(P);
+  if (big && /^(column|pv)$/.test(rec.lmodel || '') && rec.vis === 'hops') H(18, `the lesson's model is ${rec.lmodel === 'pv' ? 'base ten / place value' : 'the column method'}, Steps draw a number line`);
+  // multiplication and division facts 0 to 12 (Tim, 6 Dec): skip counting, not anchor or derived facts
+  const mf = /\b(\d{1,2})\s*[×x]\s*(\d{1,2})\b/.exec(P);
+  if (mf && +mf[1] <= 12 && +mf[2] <= 12 && /\b(known fact|derive|double (it|the)|half of|use \d+\s*[×x]\s*\d+ to|\d+\s*[×x]\s*\d+ is \d+, so)\b/i.test((rec.steps || []).join(' ')) && !/skip|count in/i.test((rec.steps || []).join(' '))) H(18, `${mf[1]} × ${mf[2]}: a derived fact, not skip counting`);
+  if (rec.lmodel === 'bar' && /^(hops|chips|groups)$/.test(rec.vis || '') && (P.match(/[a-z]{3,}/gi) || []).length >= 8) H(18, `the lesson's model is the bar model, Steps draw ${rec.vis}`);
   // 19: arrows: a filled head on each hop, ending within 2 px of its tick, inside the view, no labels overlapping
   S.forEach((s, i) => { const n = s.nl; if (!n || !n.hops) return;
     if (n.heads < n.hops) H(19, `step ${i + 1}: ${n.hops - n.heads} hops without a filled arrowhead`);
@@ -148,6 +165,7 @@ function mainIdea(rec, W) {
   if (M > 1 && W.every(t => !/[a-z]{3,}/i.test(t.replace(EQ, '')))) return 'only computes: no step says what we find or why';
   // the run only describes: no step has a number, a sign or a verdict
   if (key.length && W.every(t => !/\d|[<>=≠]|\b(yes|no|true|false)\b/i.test(t))) return 'only describes: no step works toward the answer';
+  if (!rec.goal) return 'no "We find" goal line';   // the house style (Tim, 6 Dec): every run has one
   if (M > 1 && !rec.goal && !FIND.test(first) && !shares(first) && !/\d/.test(first)) return 'step 1 does not name what we find or decide';
   // the last step answers in the problem's own words: the answer (or verdict) and a word of the question, or "so"
   const verdict = /\b(yes|no|true|false)\b|[<>=≠]/i.test(last);
@@ -157,6 +175,8 @@ function mainIdea(rec, W) {
   const ex = /(\d[\d,.]*\s*[+−\-×x÷]\s*\d[\d,.]*)/.exec(P), flat = x => String(x).replace(/[\s,]/g, '');
   const ownSum = ex && flat(last).includes(flat(ex[1])) && /=/.test(last);
   if (M > 1 && !ownSum && !shares(last) && !/\bso\b|\bbecause\b/i.test(last)) return 'the last step gives the answer but does not tie it to the question';
+  // Tim, 6 Dec: every run ends with one Why prompt the student answers by pointing
+  if (!/^Why\?.*\b(point|show)\b/i.test(String(rec.why || ''))) return 'no Why prompt to answer by pointing at the end';
   return '';
 }
 function atoms(rec, W) {
@@ -174,11 +194,16 @@ function atoms(rec, W) {
   // readability (Atomisation planner): one action verb per line, at most 8 words per line (a line is a sentence)
   const VERB = /^(count|add|write|read|circle|draw|move|take|find|put|shade|fill|colou?r|start|stop|look|check|jump|hop|split|share|make|subtract|multiply|divide|line|compare|cross|ring|match|sort|order|round|measure|underline|exchange|carry|regroup|double|halve|try|show|use|work|say|point|tick|join|partition|swap|fold|mark)$/i;
   W.forEach((t, i) => String(t).replace(/\bSo\b[^]*$/, '').split(/(?<=[.!?])\s+/).forEach(line => {
-    const w = line.match(/[A-Za-z]+(?:['’][a-z]+)?/g) || [];
+    const w = line.match(/[A-Za-z]+(?:['’][a-z]+)?|\d[\d,.]*(?:\s*[+−\-×÷=<>]\s*[\d□?][\d,.]*)*/g) || [];   // an equation counts as one word (Tim, 6 Dec)
     if (w.length > 8) out.push(`step ${i + 1}: a line of ${w.length} words (at most 8)`);
     const v = line.split(/[,;:]?\s+(?:and|then)\s+|;\s*/i).filter(seg => VERB.test((seg.trim().match(/^[A-Za-z]+/) || [''])[0]));
     if (v.length >= 2) out.push(`step ${i + 1}: two actions on one line`);
   }));
+  // house words (sped-strategy W6, W8): exchange, not carry or borrow; groups of, not lots of; no vague step
+  W.forEach((t, i) => { const m = /\b(carry|carried|borrow|bus stop|lots of|magic|trick|crocodile|friendly number|hop|hops|hopped|hopping)\b/i.exec(t); if (m) out.push(`step ${i + 1}: "${m[1].toLowerCase()}" is not a house word`);
+    if (/^\s*not this\b/i.test(t)) out.push(`step ${i + 1}: a "Not this" step (it belongs in the Guide card)`);
+    if (/\b(total|altogether|in all|left|fewer|more than|each|share) (means|tells us to) (add|subtract|take away|multiply|divide|times)/i.test(t)) out.push(`step ${i + 1}: a key-word rule`);
+    if (/^\s*(work it out|solve it|check|the answer)\.?\s*$/i.test(t)) out.push(`step ${i + 1}: a vague step`); });
   // word problems (Read, Circle, Draw, Write, Solve): a number sentence is written before the answer
   const wp = (P.match(/[a-z]{3,}/g) || []).length >= 10 && (P.match(/\d[\d,.]*/g) || []).length >= 2 && /how many|how much|what is the (mass|length|total|cost|difference)|how (long|far|heavy)/.test(P) && !/says|agree|true or false|estimate|count in|shaded|jar|circle (yes|true)/.test(P);
   if (wp && M > 1 && !W.some(t => /\d\s*[+−\-×÷]\s*\d[^=]*=/.test(t))) out.push('word problem: no number sentence (Write it) before the answer');

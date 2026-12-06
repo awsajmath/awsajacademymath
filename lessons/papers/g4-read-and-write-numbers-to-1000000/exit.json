@@ -41,7 +41,8 @@
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting.",
     "if_stuck": "Reteach the prerequisite: 0 holds a place. Build the number with counters and write 0 in each empty column."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Read_and_write_numbers_to_1000000-exit-2",
@@ -65,7 +66,8 @@
     "ell": "Read aloud.",
     "tier2": "Read aloud.",
     "if_stuck": "Reteach the prerequisite: write 3-digit numbers in words. Build 384 with base 10 and say each part: three hundred, eighty-four."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

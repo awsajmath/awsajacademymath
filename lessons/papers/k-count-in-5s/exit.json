@@ -38,7 +38,8 @@
     "introduce": "In this problem we fill a track.",
     "ell": "Read the problem aloud.",
     "tier2": "No prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_Count_in_5s-exit-2",

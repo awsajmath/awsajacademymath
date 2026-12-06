@@ -38,7 +38,8 @@
     "introduce": "In this problem we count back through 0.",
     "ell": "Read the problem aloud.",
     "tier2": "Allow a number line."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Count_through_zero_in_1s-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "In this problem we count on through 0.",
     "ell": "Read the problem aloud.",
     "tier2": "Allow a number line."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

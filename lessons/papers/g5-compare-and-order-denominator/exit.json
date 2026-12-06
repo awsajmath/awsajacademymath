@@ -38,7 +38,8 @@
     "introduce": "We compare 3/5 and 2/3.",
     "ell": "Frame: “I can use 15 as the denominator. ___ is less than ___.”",
     "tier2": "Bars cut into 15: shade 9 and 10. Which is longer?"
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G5_Compare_and_order_denominator-exit-2",

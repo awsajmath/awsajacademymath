@@ -38,7 +38,8 @@
     "introduce": "In this problem we multiply with a 0 digit.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Multiply_up_to_4digit_by_1digit-exit-2",

@@ -38,7 +38,8 @@
     "introduce": "In this problem we complete equivalent fractions.",
     "ell": "Read the instruction aloud. Point to “equivalent” on the word wall.",
     "tier2": "Times table square allowed. No other help: this is the check."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Equivalent_to_a_non_unit_fraction-exit-2",

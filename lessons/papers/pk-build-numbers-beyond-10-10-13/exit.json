@@ -40,7 +40,8 @@
     "ell": "Frame: “13 has 10 and ___.”",
     "tier2": "Allow real counters.",
     "if_stuck": "Reteach the prerequisite: count on past 10: chant 8, 9, 10, 11, 12, 13 on a number track, touching each box."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

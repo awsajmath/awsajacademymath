@@ -38,7 +38,8 @@
     "introduce": "In this problem we add 5 eighths and 2 eighths.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting. A strip may be used."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Add_fractions-exit-2",

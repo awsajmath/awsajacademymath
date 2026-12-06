@@ -38,7 +38,8 @@
     "introduce": "Copy the house. Draw the 2 missing shapes.",
     "ell": "Frame: “I can see a ___ on top of the ___.”",
     "tier2": "Allow real tiles instead of drawing."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

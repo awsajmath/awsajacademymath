@@ -407,3 +407,204 @@ Screenshot: G3 "Count the candies" I Do 1 Steps, step 1 of 4 already showed the 
 
 ## Assessment pages: use the white space above the problems (Tim, 5 Dec, night)
 On the hop-chart re-flow screenshot (G4 Multiplication and Division post-assessment), Tim: "there is still a lot of wasted white space above the problems that could be used." The standard chip (e.g. 4.NBT.A.1) sits on its own line under the prompt, and there is a gap before the picture. Fix: put the standard chip on the prompt's line (top right), close the gap between prompt and picture, and give that height back to the pictures, so the hop chart AND the other pictures (item 2 column grid, item 3 area model) are all full size without moving items. Only if a page still cannot fit everything at full size, move an item to the next page (items unchanged).
+
+## Easier / Harder: a full ladder for every problem (Tim, 5 Dec, night)
+Tim: "for the easier and harder practice make sure for each problem there is a full range of difficulty strands moving up and down." Every problem with Regenerate gets a full difficulty ladder, not one step each way: pressing Easier again keeps stepping down a level (smaller numbers, fewer steps, more support such as a picture or a filled part) down to the strand's lowest level; pressing Harder again keeps stepping up to the strand's top level (bigger numbers, regrouping, more steps, less support). Each press moves exactly one level, same model and problem type, and the current level is shown (e.g. "Level 3 of 7"). Same keeps the level. Printed practice matches the level shown. Levels come from the strand's grade-to-grade progression (it may go below or above the lesson's grade, labelled). Applies to job 5 (check every problem), 5b and 5c; No floor or ceiling exception (Tim: "even if it's at the bottom or the top you can still look at enrich lessons or think of prerequisite skills"): below the strand's lowest level, Easier steps into PREREQUISITE skills (the skill this one builds on, e.g. counting on before adding, skip counting before multiplying, unit fractions before non-unit, using the pathway's "Builds on" chain); above the top level, Harder steps into ENRICHMENT (the lesson's Extra/enrich problems, the next grade's skill, multi-step, reasoning "explain / is it always true", open problems; for G5 and other top-of-strand problems, Grade 6 CCSS standards, e.g. 6.NS (divide fractions by fractions, multi-digit decimals), 6.RP (ratios, rates, percent), 6.EE (expressions, exponents, one-step equations), 6.G (area of triangles, volume with fractional edges), 6.SP; tag each with its 6.x code). Label these levels "Prerequisite: <skill>" and "Enrichment: <skill>". Audit: every covered problem has at least 2 levels below and 2 above, with no exception, and no level jump skips or repeats.
+
+## Intervention pathway answers (Tim, 5 Dec, night)
+1. The 94 lessons with no paperclip (not in the weekly pacing): an agent finds matching White Rose, Twinkl and IXL links for each, marked "picked by agent, check" for Tim.
+2. Numbering stays the same as the grade level (1 Before the unit, 2 First day, 3 Last day · STOP).
+3. White Rose sign in stays in the paperclip; White Rose digital tools go only to TOOLS.csv.
+4. Parts on the static strand pages opens the home app's full Parts dialog for that lesson (same everywhere), not the links-only pop-up.
+
+## Homework and warm-up papers: fraction answers, buttons (Tim, 5 Dec, night)
+On G3 homework "Understand the whole" (Core): item 9 "What fraction makes 1 whole? 5/8 + [ ] = 1" shows a single dotted box in the sum plus a separate big fraction answer box on the right. Tim: "this fraction bar is in the wrong place and there should not be the single answer box." Fix: the missing part is a fraction answer box IN the number sentence (numerator box, bar, denominator box, lined up with 5/8), and no separate answer box. Audit every paper (homework, warm-up, sheets, extra, exit) for an inline box plus a separate answer box for the same answer, and for fraction answers drawn as a single box.
+Also: "buttons are out of place" (the feedback speech bubbles sit on the box borders, over the text of item 8, and in empty grid cells) and "we need the regeneration and practice page buttons included for the PDF, as well as step by step". Every problem on papers and their PDF view gets its own buttons inside its problem box: Steps, Regenerate (Easier / Same / Harder) and Practice, plus Feedback, all in a tidy row in the box corner, never on a border or over words.
+
+## Warm-ups: per problem AND whole set (Tim, 5 Dec, night)
+Both. Each warm-up problem keeps its own Steps and Regenerate (Easier / Same / Harder) for teaching one problem. Plus a whole-set Easier / Same / Harder bar at the top of the warm-up that makes a new fluency set at one level (each problem moves one level on its own ladder). Tim: "if it's the whole set then it should change on the actual PDF so that it can also print": the whole-set change redraws the warm-up page itself (the paper / PDF view), with a fresh answer key, so Print prints exactly the set on screen, labelled with its level. Per-problem regenerations also show on the printed page.
+Also (same page): it runs onto two pages and has large blank areas. Every homework and warm-up paper fits on one page with rows packed (no large blank cells beside short items); items unchanged.
+
+## Guide: No writing access under More help, "Always show" switches (Tim, 5 Dec, night)
+No writing access moves under More help by default. Its switch now reads "Always show": on = it shows with every problem (saved as the default on this device, also in Settings); off = it waits under More help. Next: every section in the Guide (Best tools, Steps, Concrete/visual, No writing access, This part, ELL, Tier 2-3 ...) gets the same small "Always show" switch in its own heading, replacing the hidden pin menu (the sliders icon at the top of SAY). Tim also floated a second tab after "Guide" for these sections; default is the switches in the headings under More help.
+
+## Warm-ups: answer after each problem (Tim, 5 Dec, night)
+In the fluency warm-up (slides and PDF view), Show answer reveals the answer for the problem on screen, right after that problem, not all the answers together at the end.
+
+## Fraction answers on slides and pictures (Tim, 5 Dec, night)
+A fraction answer box is vertical: numerator box over a bar over denominator box (seen wrong on G3 homework slide "What fraction is shaded?", two boxes side by side). The Picture pop-up of "5/8 + [ ] = 1" must also show the missing part as a fraction with a top box and a bottom box, not one tall dashed box.
+
+## Pen and Magic color (Tim, 5 Dec, night)
+Magic color colors any part of a picture, a number, a box (answer boxes included), or a whole word (touching a word highlights the whole word). It has a transparency slider. Its direction line reads "Tap part of a picture, a number, a box or a word to color it in", with the transparency slider under it. Pen colors include all the Magic color colors. In the pen bar, the text "Two fingers move the page · size: medium (Settings)" is replaced by two small sliders: size and transparency. The color boxes get smaller so the extra colors fit.
+
+## One corner button per problem (Tim, 5 Dec, night)
+Each problem (slides, sheets, papers, warm-ups, Checks, PDF view) has ONE small square button in its corner. Touching it opens a small row/grid of small square icon buttons: Steps, Easier, Regenerate (Same), Harder, Practice, Feedback (only the ones that problem has). Each is a small square icon with a short label or tooltip. Tapping outside closes it. Replaces the column of separate buttons beside the problem. Shared component used everywhere.
+
+## Bottom bar (Tim, 5 Dec, night)
+Magic color on the bottom bar by default. Take the Tools button off the bottom bar. Show answer must work (it is usually greyed out / not working): enabled on every problem that has an answer, reveals that problem's answer.
+
+## Slide fit part 3 answers (Tim, 5 Dec, night)
+1. Words never shrink below 0.75x to make a picture bigger; pictures beside 2+ lines of words may stay under 85%.
+2. Learn slides: change the renderer so the picture is its own block (follows the picture rule), then re-render every lesson. Queued as job 1d-2.
+3. Papers: square/tall pictures go beside the words only when the paper still fits on one page (one page wins).
+
+## Steps follow the lesson's strategy (Tim, 5 Dec, night)
+On "4 + 4 + 4" Steps drew 8 + 4 as +2 to 10 then +2. Tim: "normally you would just add another 4." Steps use the strategy the lesson teaches: bridging through 10 only in bridging / make-10 lessons; otherwise one hop of the number added. Repeated addition, equal groups and skip counting: one hop per group of the group size, on one number line with a running total (no Part 1 / Part 2 with "carry down").
+
+## Steps for equal / unequal parts (Tim, 5 Dec, night)
+On "Are the parts the same size?" the picture sat in the corner with a "?" box in the middle. The picture goes in the centre, big. Each step shows what it says: "One is thin" highlights the thin part; next step "One is wide" highlights the wide part; next step shows they are not equal (side by side or overlaid, with a big ≠ sign), then the answer. Equal parts: matching overlay, a big =, "Yes".
+Also: Pen, Eraser and Magic color work inside every pop-up (Steps view, Picture zoom, Regenerate / Practice view); today Magic color does not work on Steps.
+
+## Steps redesign: the problem front and centre, worked on one step at a time (Tim, 5 Dec, night)
+Seen on We Do 4 "Draw the lines across to make 4 rows. Count the squares." The problem's rectangle sat tiny in the corner and the middle showed 8 dots that have nothing to do with the problem. Tim:
+- Layout: the actual problem (its own picture) is LARGE in the CENTRE. The step descriptions sit on the SIDE (a column beside the picture, words wrap as needed); the coloured step bar runs only beside the descriptions, not across the whole view.
+- The steps are done ON the problem's picture, one by one: "Draw all the rows" then each row line appears one at a time (or a colour runs over each line); then "Draw the columns" and each column line appears; then count the squares (number them one by one, running total), then the answer.
+- Same approach for every kind of math, including written methods: column addition and subtraction with regrouping (exchange shown: 10 ones become 1 ten, carried digit drawn and coloured, crossed-out and renamed digits for subtraction), multiplication (partial products, area model parts filled one at a time, carried digits), division (sharing, groups, remainder), fractions (parts shaded one at a time).
+- Each step uses a clear colour (one colour per idea: e.g. ones, tens, the carried digit, the new part), one change per step, with a pedagogical sequence so every step is crystal clear.
+- No unrelated stand-in drawings (dots, generic counters) when the problem has its own picture or written method.
+
+## Lesson sequence timeline (Tim, 5 Dec, night): mockup B, centred
+Chosen: handoff/sequence-dots/mock-B.png, a thin timeline at the very bottom under the tools, CENTRED (the strip is centred in the bar and the current lesson sits at the centre; ‹ › sit right beside the strip). Units side by side in pills, lessons as dots (filled = done, ring = today), assessments as diamonds (purple strand, green pre, red post · STOP), new colour at the next unit or next grade rung. Hover a dot: name, lesson n of N, unit, standard; click goes there. It runs through the whole pathway: grade level (units, all grades) and intervention (through the rungs, grade to grade), with the assessments the teacher needs to give.
+
+## Placeholder Steps (Tim, 5 Dec, night)
+Many Steps runs are placeholders (generic dots, a "?" box or a number badge instead of the problem's picture; text-only steps), e.g. warm-up "How many tally marks?" draws 7 gold dots. Identify every placeholder run in all lessons and replace it with a real run on the problem's own picture (tally: show the marks big, ring the gate of 5, highlight each single mark counting on, write the answer).
+
+## Tally marks Steps (Tim, 5 Dec)
+
+The Steps run for "Count the tally marks" must show the problem's own tally marks large in the centre, with a large number beside them that changes as each mark is made or counted (gate of 5 → 5, next mark → 6, next → 7), so the tally visibly equals the number. Then the answer goes in the box. No dots or stand-in pictures. The same pattern (real objects in the centre, plus a big running number) applies to every counting-type Steps run.
+
+## Steps visuals match the problem (Tim, 5 Dec)
+
+Every Steps run uses the problem's own picture: the same objects, count, arrangement and kind of picture. The audit flags any mismatch in type, count or layout and fixes it.
+
+## Steps for "same amount" fractions (Tim, 5 Dec)
+
+When a problem asks whether two shaded parts are the same amount, Steps shows the problem's own pictures large in the centre. One set of identical unit pieces is placed, one per Next, into each shaded area. The pieces fit both exactly, with no remainder. That proves both shaded parts are fourths (or whatever the fraction is), and the run ends with a big = and the answer circled. If the parts are not equal, the pieces leave a gap or overflow, and the run ends with a big ≠. No unrelated bars.
+
+## Steps pedagogy: main idea and small steps (Tim, 5 Dec)
+
+- **Main idea:** the Steps and visuals drive at the problem's main question, the idea the lesson teaches. The first step says what we are finding or deciding. The last step answers in the problem's own words and ties back to the idea.
+- **Atomized:** one small thinking move per step, with no skipped reasoning. For example, a fraction run goes: name the whole, check the parts are equal, count the parts, count the shaded parts, write the fraction. There is no jump from the picture straight to the answer, and no padding.
+- Each model's step sequence is written in MODELS.md, and the audit checks every run against it.
+
+## Pedagogy source for the whole site (Tim, 6 Dec)
+
+handoff/pedagogy/Atomisation_Lesson_Planner_V20.md holds the pedagogy every explanation, demonstration (visual and words) and support on the site follows. Follow its PEDAGOGY, not its lesson make-up: skip its T1-T6/S1-S5 page set, time budget, colour system and HTML. Key rules:
+- ELL/SPED students 1 to 3 years behind are the baseline.
+- Atomisation: one atom per step (Boulton; Barton).
+- Rosenshine, cognitive load (no split attention), dual coding (a visual with every worked example), CRA, faded worked examples, self-explanation.
+- Instructions have one action verb per line and at most 8 words.
+- Vocabulary is shown visually first.
+- Sentence frames don't give away the answer.
+- No idioms.
+- Work from the K-5 misconceptions list.
+- The word problem routine is Read, Circle, Draw, Write, Solve.
+The strategy audit checks both the Steps wording and the Steps demonstrations against it.
+
+## Assessment pages: centre the problem when there is room (Tim, 6 Dec)
+
+The standard chip stays on the prompt line. The picture stays full size and is centred in the space under the prompt, with the spare space split evenly above and below. Only when there is not enough room does the picture pack tight under the prompt. The "Grade · standard · Awsaj Academy" line must not run through the score bar.
+
+## Teaching audit answers (Tim, 6 Dec)
+
+Source: handoff/sped-strategy/AUDIT.md on branch sped-strategy-audit.
+- **Addition:** count on from the LARGER number (7 + 9: start at 9, jump +7). Make-10 bridges from the larger number.
+- **"Choose a method" lessons:** keep them for everyone.
+- **Written subtraction:** follow each lesson; there is no single site-wide method.
+- **Word problems:** use Read, Circle, Draw, Write, Solve site-wide, K to G5, with plain schema names (Put together, Take away, Compare, Equal groups, Times as many). Remove the key-word tricks.
+- **House words:** "jump" on number lines everywhere; "groups of" replaces "lots of".
+- **Long division:** keep the DMSB letters, with the full word and an icon under each letter. The family mnemonic "Daddy, Mother, Sister, Brother" may also be used.
+- **Steps:** end with one Why prompt the student can answer by pointing. The "Not this" common mistake stays in the teacher's Guide card only.
+- **8-word limit:** an equation counts as one word.
+- **Multiplication and division facts 0-12:** skip counting, in general.
+- **Daily fact routine:** Tim wants 2-3 mockups first.
+- **Rewrite of the 383 flagged lessons:** Tim wants several before/after examples before we start.
+
+## More answers (Tim, 6 Dec)
+
+- **Harder ladder order above the grade:** bigger numbers or more steps in the same model, then reasoning (explain, missing number, true/false), then Grade 6 CCSS. Problems from the next lessons are used only when they are truly harder.
+- **Whole-set warm-up bar:**
+  - put a small "same" tag on boxes that did not change, and build engines so more boxes can change (5b/5c);
+  - the bar also goes on the warm-up paper/PDF. Tim picks one of 3 mockups first.
+- **Practice pages:** redraw number lines to print full size, with fewer per page if needed.
+- **PDF corner button:** sits outside the page, labelled "Q n", when it would cover the problem.
+- **The 18 two-page papers:** move the last items to an optional "Page 2: extra" so the main paper is one page.
+- **The 23,153 paper questions with no ladder:** add engine types in 5b/5c, biggest groups first.
+- **Assessments:**
+  - g4-mult-div-a keeps its page count (pack or shrink slightly);
+  - key pictures up to 7 mm smaller are OK.
+
+## Number-line Steps show the number system around the jump (Tim, 6 Dec)
+
+A number line in Steps covers a meaningful range, not just the start and end. Use 0 to 10 for K and within-10 problems (every tick labelled), 0 to 20 within 20, and otherwise the surrounding decade, hundred or thousand. The jumps then show inside that range, at true scale. If the problem's own number line has a range, use it.
+
+## Daily fact routine (Tim, 6 Dec)
+
+Tim picked design A1 ("my facts" strip). It is run whole class for now:
+- An optional 1-2 minute timer, using A1's timer visual.
+- No personal data.
+- The teacher marks each fact for the class. A fact counts as known when at least a set share of the class gets it right: 90% by default, changeable in Settings.
+- A class facts chart and a class progress bar replace the personal ones.
+
+## Teaching rewrite approved for word problems (Tim, 6 Dec)
+
+Tim approved the rewrite look (mockup rewrite-2) for word problems. The rewrite starts with G1-G3 word problems (G2 first), in batches, on branch rewrite-wordprob. Steps code is changed separately by the Steps job.
+
+## House style for step wording (Tim, 6 Dec)
+
+Tim likes this example (fractions mockup):
+
+- We find: 1/3 + 1/6
+  1. Look at the denominators: 3 and 6.
+  2. Split each third into 2 sixths.
+  3. Write 1/3 = 2/6.
+  4. Add the sixths: 2/6 + 1/6 = 3/6.
+  5. [Why?] Point to the 2 sixths in 1 third.
+
+Every Steps run and every rewrite uses this style: a goal line, one short action per numbered step, stacked fractions, and a Why pill on the last step.
+
+## Warm-up and problem buttons, final design (Tim, 6 Dec)
+
+- **Fact routine:** A1-class is approved: whole class, an optional 1/2 minute timer, the teacher marks each fact, a 90% threshold, and a class chart.
+- **Whole-set controls:** instead of the C1-C3 bars, use one tiny icon button (a gear) right after the timer and its 1 min / 2 min choice, on the right of the warm-up header. It opens Easier, Regenerate (Same), Harder, Print, back to Lesson, and so on. "Same" tags still mark boxes that did not change.
+- **Magnify:** tap a problem (not its icons) to open it big and centred, with arrows for next/previous and Esc or × to go back. This only works in the pointer mode, not while Pen or Magic color is on.
+- **On EVERY problem everywhere** (slides, sheets, papers, PDF and the magnified view): exactly 3 tiny icons in the top-right corner, the size of today's small feedback box:
+  1. ⚙ Settings: Easier, Regenerate, Harder, Practice, Answer and the other options;
+  2. Steps;
+  3. Feedback.
+  This replaces the single "Options" corner button from papers-fix.
+- **PDF / paper view (Tim, 6 Dec):** the same design applies there. The warm-up header gets the tiny gear after the timer for the whole set; every problem gets the same 3 tiny icons (gear, Steps, Feedback); tap a problem to magnify it. When the icons would cover the problem, they sit just outside the page beside it, labelled "Q n". None of it prints.
+- **Single-problem gear menu (Tim, 6 Dec):** no Print button. It has Practice, which builds a whole practice set from that problem type at the difficulty level currently shown. The set opens in a NEW TAB as a printable page with its answer key, which the teacher can print or save as PDF. Print belongs only to the whole-set warm-up gear.
+- **Print choices (Tim, 6 Dec):** printing the whole warm-up set from its gear opens a print page in a new tab that offers two choices:
+  1. "Only these problems": just the set's own problems, at the level shown;
+  2. "Fill the page": the set's problems first, then similar problems of the same types and levels until the page is full.
+  Both print with a matching answer key.
+
+## Steps for "fraction of an amount" (Tim, 6 Dec; do later)
+
+For problems like "1/4 of 16", the answer and Steps show a picture, not just the number. Use either of these:
+- a double bar: the top bar is 16, the bar under it is cut into 4 equal parts, each part says 4, and the asked-for part is highlighted;
+- a circle: 16 in the middle, cut into 4 equal parts, each part says 4, and one part is highlighted.
+
+Then write the answer, 4. This goes to the Steps job's fractions models (MODELS.md) when work resumes.
+
+## Pen colours (Tim, 6 Dec; small job, queued)
+
+The Pen uses the Magic color palette's colours plus black, in place of its current set. The swatches stay small.
+
+## Pictures fill the problem box (Tim, 6 Dec)
+
+In every problem box (slides, warm-ups, Checks and the big view), the picture takes up most of the box, large and centred. The question wording goes at the very top, or on the left when the box is wide. Choice cards and answer boxes grow with the picture. No big empty areas. On the PDF, the picture is as large as fits on one page.
+
+## Player layout (6 Dec)
+- Left pen rail C (48 px): Pen and Magic pen each open their own flyout (colours, size, eraser, clear). Clear and erase act at once with no pop-up; Undo and Redo on the rail; Focus on the rail (it toggles); zoom + and -; two-finger pan and pinch in pen mode. No page navigation on the rail.
+- No bottom menu: its remaining buttons are an icon row at the foot of the right panel (mockup A). Thin timeline strip kept.
+- Text size: an "Aa" slider (100-160%) on the right panel, one setting for all lessons.
+- PDF progress: the top lesson nav circles. Focus = current ring, earlier = done, ink = done for that one and all before it, tapping a circle focuses its problem.
+- Printed student pages: page number = big white number in a blue circle, bottom right, number only, no "of N" (style B).
+
+## Rule: check every fix across the curriculum (Tim, 6 Dec)
+Whenever a bug or problem is found, fix the root cause. Then SPOT-CHECK the same issue across the curriculum in all its forms before calling it done:
+- every grade, PK4 to G5, and intervention;
+- every form: lesson slides, the sheet/PDF view, papers (warm-up, practice, homework, exit), assessments and keys, the big view, the Guide, and Steps.
+Spot-check a sample from each grade and each form (not only the example Tim showed). Report what was checked and the counts before and after. Keep any scan tool in lessons/_kit/handoff/team/tests/ so it can be re-run.

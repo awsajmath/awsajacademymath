@@ -38,7 +38,8 @@
     "introduce": "Which 2 shapes make the big triangle? Then, with real blocks: how many pieces did you use?",
     "ell": "Frame: “I used ___ shapes to make a triangle.”",
     "tier2": "Give the 2-piece set first."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

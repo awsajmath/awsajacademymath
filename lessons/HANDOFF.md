@@ -258,3 +258,9 @@ Review 6 decisions (Tim, 27 Nov: "you can do everything as recommended"; branch 
 RULE (Tim, 27 Nov): "all off grade level material must be moved into enrichment and cannot be tested." Above-grade content (beyond that grade's CCSS) → Enrichment (L["enrichment"], patch_site_enrich.py), off the calendar and Units tab, never on unit tests, pre-tests, diagnostics or domain items. Below-grade review (warm-ups one grade lower) is fine.
 Off-grade audit done (27 Nov, branch offgrade; qa/OFFGRADE_27nov.md): 250 more lessons → Enrichment (K 33, G1 54, G2 56, G3 54, G4 20, G5 33; PK none), 44 mixed lessons' above-grade items replaced, 41 debatable cases listed for Tim (kept). patch_site_enrich.py now: an enrichment lesson leaves every grade below its real CCSS grade (calendar copies, support pills, Units support lists); review slots = on-grade lessons taught before that week (enrich_review.json). render_test.py gate 'alignment' (enrichment never tested; curriculum, progression, school standards) + lessons/tests/ALIGNMENT.md; unit_map rebuilt; pilot G2/G5 items fixed.
 27 Nov — Tim: no Fable for now; Opus implements A+ layout + Touch+Context tools (see fable/PLAN.md 'Change of plan').
+
+## Rule: check every fix across the curriculum (Tim, 6 Dec)
+Whenever a bug or problem is found, fix the root cause. Then SPOT-CHECK the same issue across the curriculum in all its forms before calling it done:
+- every grade, PK4 to G5, and intervention;
+- every form: lesson slides, the sheet/PDF view, papers (warm-up, practice, homework, exit), assessments and keys, the big view, the Guide, and Steps.
+Spot-check a sample from each grade and each form (not only the example Tim showed). Report what was checked and the counts before and after. Keep any scan tool in lessons/_kit/handoff/team/tests/ so it can be re-run.

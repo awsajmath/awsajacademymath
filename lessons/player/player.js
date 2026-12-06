@@ -39,6 +39,10 @@
   const LU = (n, cls) => window.AwsajIcons ? window.AwsajIcons.svg(n, { cls: 'lu' + (cls ? ' ' + cls : '') }) : '';
   const LUW = (n, word) => LU(n) + (word ? `<span class="luw">${word}</span>` : '');      // an icon and its word
 
+  // pen colours (Tim, 5 Dec, night): the four pen colours, then every Magic color colour not already there (no two reds,
+  // greens or blues). magic.js has the same Magic color list.
+  // black and the Magic color palette's colours (magic.js COLORS, Tim 6 Dec)
+  const PEN_COLORS = [['#111111', 'Black'], ['#E53935', 'Red'], ['#FB8C00', 'Orange'], ['#FDD835', 'Yellow'], ['#43A047', 'Green'], ['#1E88E5', 'Blue'], ['#D81B60', 'Pink']];
   /* ---------- page furniture (toolbar, panels) ---------- */
   document.body.insertAdjacentHTML('beforeend', `
 <div id="sheet"></div>
@@ -68,10 +72,7 @@
   <span class="sep"></span>
   <button data-tool="point" class="on" title="Pointer (Esc)">${LU('pointer')}</button>
   <button data-tool="pen" title="Pen (P)">${LU('pen-line')}</button>
-  <button class="sw on" data-col="#111111" style="background:#111"></button>
-  <button class="sw" data-col="#1F5FA8" style="background:#1F5FA8"></button>
-  <button class="sw" data-col="#C0392B" style="background:#C0392B"></button>
-  <button class="sw" data-col="#2E7D32" style="background:#2E7D32"></button>
+  ${PEN_COLORS.map(([c, n], i) => `<button class="sw${i ? '' : ' on'}" data-col="${c}" title="${n} pen" style="background:${c}"></button>`).join('')}
   <span class="sizes" title="Pencil size ([ and ] keys)"><button class="sz" data-sz="0" title="Thin pencil"><i style="width:4px;height:4px"></i></button><button class="sz" data-sz="1" title="Medium pencil"><i style="width:9px;height:9px"></i></button><button class="sz" data-sz="2" title="Thick pencil"><i style="width:16px;height:16px"></i></button></span>
   <button data-tool="hl" title="Highlighter (H)">${LU('highlighter')}</button>
   <button data-tool="eraser" title="Eraser (E)">${LU('eraser')}</button>
@@ -109,6 +110,22 @@
   // pencil size: thin / medium / thick, for the pen, highlighter and eraser; remembered across every lesson in this browser
   const SIZES = { pen: [4, 8, 14], hl: [20, 32, 48], eraser: [16, 28, 48] };
   let size = (() => { try { const v = +localStorage.getItem('awsajPlayer:penSize'); return v >= 0 && v <= 2 && localStorage.getItem('awsajPlayer:penSize') !== null ? v : 1; } catch (e) { return 1; } })();
+  /* the pen bar's two sliders (Tim, 5 Dec, night): Size (the pen's width, 2 to 40) and Transparency (0 to 90 %). Both are
+     remembered on this device. The Size slider starts at the Settings size (thin / medium / thick) and goes back to it
+     when that size is changed; the highlighter and the eraser grow and shrink with it. */
+  const PEN_W = [2, 40], PEN_T = [0, 90];
+  const lsNum = (k, lo, hi) => { try { const v = localStorage.getItem(k); if (v === null || v === '' || isNaN(+v)) return null; return Math.max(lo, Math.min(hi, +v)); } catch (e) { return null; } };
+  let penW = lsNum('awsajPlayer:penW', PEN_W[0], PEN_W[1]), penT = lsNum('awsajPlayer:penT', PEN_T[0], PEN_T[1]) || 0;
+  const curPenW = () => penW == null ? SIZES.pen[size] : penW;
+  const penScale = () => curPenW() / SIZES.pen[size];
+  function setPenW(v) {
+    penW = Math.max(PEN_W[0], Math.min(PEN_W[1], Math.round(+v) || SIZES.pen[size]));
+    try { localStorage.setItem('awsajPlayer:penW', String(penW)); } catch (e) { }
+  }
+  function setPenT(v) {
+    penT = Math.max(PEN_T[0], Math.min(PEN_T[1], Math.round(+v) || 0));
+    try { localStorage.setItem('awsajPlayer:penT', String(penT)); } catch (e) { }
+  }
   const toast = t => { const el = $('toast'); el.textContent = t; el.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(() => el.style.display = 'none', 3200); };
   document.title = (L.title || 'Lesson') + (L.gradeName ? ' · ' + L.gradeName : '');
 
@@ -219,8 +236,9 @@
     if (!slides[cur].dataset.unclip) { slides[cur].dataset.unclip = '1'; unclipSvgs(slides[cur]); fitSvgs(slides[cur]); }
     $('count').textContent = (cur + 1) + ' / ' + slides.length;
     const a = slides[cur].querySelector('.answer');
-    const ab = $('ansBtn'); ab.style.display = a ? '' : 'none'; ab.innerHTML = LUW('eye', 'Answer');
     if (a) a.hidden = true;
+    try { if (window.AwsajMagic && window.AwsajMagic.ans) window.AwsajMagic.ans.reset(); } catch (e) { }
+    syncAns();
     $('notes').innerHTML = NOTES[cur] || '';   // notes are HTML (stacked fractions)
     pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked')));
     guideWhole = false; fitSlide(slides[cur]); redraw(); renderPieces(); renderGuide(); store('pos', cur);
@@ -262,7 +280,9 @@
   // height beside the words or the full width under them); a photo or bitmap (img) stays at 3x so it does not blur
   const FILL_PICMAX = 6;
   const picCap = e => e.querySelector('img') && !e.querySelector('svg') ? FILL_MAX : FILL_PICMAX;
-  const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn';
+  // .wside: a warm-up picture with its choice cards beside it ("Circle the time.": the clock, "9 o'clock", "half past 9"):
+  // the picture rule grows them together, so the cards scale with the picture (Tim, 6 Dec)
+  const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn, .wside';
   const FILL_CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
   const FILL_SKIP = '.badge, .wtag, .answer, template, style, script, .fillwork, .enrbadge';
   // the content's own box (text lines, pictures, answer boxes, table cells), in slide px
@@ -304,7 +324,11 @@
     const top = kids.map(e => { const b = inkBox(e); if (!b) return 1;
       const cap = e.matches(FILL_PIC) ? picCap(e) : Math.min(wordsCap || 9, e.matches(FILL_INSTR) ? FILL_TEXT : FILL_LINE);
       return Math.max(1, Math.min(cap, W / b.w, H / Math.max(b.h, slideRect(e).h))); });
-    const set = (g, f) => kids.forEach((e, i) => { const k = (1 + (top[i] - 1) * g) * f; e.style.zoom = k; e.style.width = (W / k) + 'px'; });
+    // g: how far the blocks grow (0 their own size, 1 their cap); gp: the pictures' own share (the picture first, Tim 6 Dec:
+    // "the picture takes up most of the box"): when they do not fit, the words give up their growth before the picture
+    const isPic = kids.map(e => e.matches(FILL_PIC));
+    let gp = null;
+    const set = (g, f) => kids.forEach((e, i) => { const k = (1 + (top[i] - 1) * (isPic[i] && gp != null ? gp : g)) * f; e.style.zoom = k; e.style.width = (W / k) + 'px'; });
     const over = () => { const r = slideRect(inn), i = inkBox(inn) || r;
       // the box and its ink together (stacked fractions hang past their line box), and nothing past the area's edges
       const span = Math.max(i.y + i.h, r.y + r.h) - Math.min(i.y, r.y), past = Math.max(0, i.y + i.h - (A.y + A.h), A.y - i.y);
@@ -316,6 +340,15 @@
     if (over() > 1.005) { let w = false; kids.forEach(e => { if (getComputedStyle(e).whiteSpace === 'nowrap' && e.scrollWidth > e.clientWidth + 2) { e.style.whiteSpace = 'normal'; w = true; glue(e); } });
       if (w) { set(1, 1); if (over() <= 1.005) return; set(0, 1); } }
     if (over() <= 1.005) {
+      if (isPic.some(Boolean) && isPic.some(x => !x)) {      // the picture at its full growth, the words as big as still fits
+        gp = 1; set(0, 1);
+        if (over() <= 1.005) { let lo = 0, hi = 1;
+          for (let n = 0; n < 7; n++) { const m = (lo + hi) / 2; set(m, 1); if (over() <= 1.005) lo = m; else hi = m; }
+          set(lo, 1); return; }
+        let lo = 0, hi = 1;                                  // the words at their own size: the picture as big as fits
+        for (let n = 0; n < 7; n++) { gp = (lo + hi) / 2; set(0, 1); if (over() <= 1.005) lo = gp; else hi = gp; }
+        gp = lo; set(0, 1); return;
+      }
       let lo = 0, hi = 1;
       for (let n = 0; n < 7; n++) { const m = (lo + hi) / 2; set(m, 1); if (over() <= 1.005) lo = m; else hi = m; }
       set(lo, 1); return;
@@ -328,9 +361,13 @@
   // height on the right). Returns the picture's size, or 0 when the side layout does not fit.
   function fillSide(area, wMax, minK) {
     const inn = area.querySelector(':scope > .fillin');
-    const kids = [...inn.children].filter(e => !e.matches('style, script, template'));
+    let kids = [...inn.children].filter(e => !e.matches('style, script, template'));
+    // a picture with its choice cards (.wside): the picture alone on the right at the full height, the question and the
+    // cards in the words' column (Tim, 6 Dec: wide and short box, words on the left, the picture large)
+    const ws = inn.querySelector(':scope > .wside'), wv = ws && ws.querySelector(':scope > .wvis');
+    if (wv) { inn.classList.add('wsplit'); ws.style.zoom = ''; ws.style.width = ''; kids = kids.flatMap(e => e === ws ? [...ws.children] : [e]); }
     const pics = kids.filter(e => e.matches(FILL_PIC)), words = kids.filter(e => !e.matches(FILL_PIC));
-    if (pics.length !== 1 || !words.length) return 0;
+    if (pics.length !== 1 || !words.length) { unSide(area); return 0; }
     const pic = pics[0];
     inn.classList.add('fillside'); inn.style.zoom = ''; kids.forEach(e => { e.style.zoom = ''; e.style.width = ''; });
     // a sentence kept on one line (an answer box in it) may wrap between words in the words' column (the box stays whole)
@@ -341,7 +378,8 @@
     // the picture: the full height, at most 60% of the width (the words keep at least 40%; a one-problem slide: 66%)
     let kp = Math.min(picCap(pic), H / pb.h, (W * (wMax || 0.6)) / pb.w);
     // the words: as big as fits their column (never past it), never below 0.35x
-    const fit = (kp) => { const wp = pb.w * kp, Wt = W - wp - GAP; if (Wt < W * 0.3) return 0;
+    // a picture with its choice cards (.wside): the words' column may be narrower (the cards carry words of their own)
+    const fit = (kp) => { const wp = pb.w * kp, Wt = W - wp - GAP; if (Wt < W * (pic.matches('.wside') ? 0.18 : 0.3)) return 0;
       pic.style.zoom = kp; pic.style.width = (wp / kp + 2) + 'px';
       let lo = FILL_MIN, hi = FILL_TEXT, ok = 0;
       const set = k => words.forEach(e => { e.style.zoom = k; e.style.width = (Wt / k) + 'px'; });
@@ -358,11 +396,12 @@
     const r = inkBox(pic); return r ? r.w * r.h : 0;
   }
   function unSide(area) {
-    const inn = area.querySelector(':scope > .fillin'); inn.classList.remove('fillside');
+    const inn = area.querySelector(':scope > .fillin'); inn.classList.remove('fillside', 'wsplit');
     [...inn.children].forEach(e => { e.style.zoom = ''; e.style.width = ''; e.style.whiteSpace = ''; });
+    inn.querySelectorAll(':scope > .wside > *').forEach(e => { e.style.zoom = ''; e.style.width = ''; e.style.whiteSpace = ''; });
   }
   // the stacked layout, or the side layout when its picture is clearly bigger (and the words still read at full size)
-  function fillCellBox(area) { fillPicture(area, [0.6, 0.7]); }
+  function fillCellBox(area) { fillPicture(area, area.querySelector('.fillin > .wside') ? [0.6, 0.7, 0.8] : [0.6, 0.7]); }
   // the picture rule (Tim, 5 Dec, night; replaces "40% of the card"): one picture with words either fills the height
   // beside the words (square and tall pictures) or the full width under them (wide pictures). Each layout is tried (under
   // the words; under them with the words nearer their own size; beside them at the widths given) and the one that meets
@@ -373,7 +412,7 @@
     const inn = area.querySelector(':scope > .fillin'), pic = [...inn.children].filter(e => e.matches(FILL_PIC));
     if (pic.length !== 1 || inn.children.length < 2) return;
     const A = slideRect(area); if (!A.w || !A.h) return;
-    const score = () => { const r = inkBox(pic[0]); return r ? { s: Math.min(1, Math.max(r.h / A.h, r.w / A.w)), a: r.w * r.h } : { s: 0, a: 0 }; };
+    const score = () => { const r = inkBox(pic[0].querySelector(':scope > .wvis') || pic[0]); return r ? { s: Math.min(1, Math.max(r.h / A.h, r.w / A.w)), a: r.w * r.h } : { s: 0, a: 0 }; };
     // each try lays the problem out and says whether it could (the side layout cannot when the words would be too small)
     const tries = [() => { unSide(area); fillBlocks(area); return true; }, () => { unSide(area); fillBlocks(area, 1, 1.2); return true; },
       () => { unSide(area); fillBlocks(area, 1, 1); return true; }]
@@ -431,7 +470,7 @@
       fillRows(sec, cells);
       return;
     }
-    const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge, .rgb, .psb, .ps-layer');   // .rgb, .psb: the Regenerate and Steps buttons (regenbtns.js, probsteps.js) stay in their corner
+    const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge, .rgb, .psb, .pm, .ps-layer');   // .pm: the problem's corner button (probmenu.js) stays in its corner
     if (!area) return;
     sec.classList.add('fillsec');
     const bar = sec.querySelector(':scope > .bar');
@@ -459,7 +498,7 @@
   }
   // one problem box (warm-up, check, exit, answers): its problem grows in the box, clear of its badge, label and answer
   function fillCell(c) {
-    c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script, .rgb, .psb, .ps-layer'); if (!a) return;
+    c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script, .rgb, .psb, .pm, .ps-layer'); if (!a) return;
     const av = c.querySelector(':scope > .aval');        // an answer stays pinned at the bottom: the question centers above it
     if (av) {                                            // a long answer ("= the heart (on the right): ...") takes at most 30% of the box
       av.style.zoom = ''; const lim = 0.3 * slideRect(c).h, h = slideRect(av).h;
@@ -516,7 +555,7 @@
   // the left edge (slide px) of the button column of a one-problem slide (Steps, Regenerate), or 0
   function btnCol(sec) {
     let x = 0;
-    sec.querySelectorAll(':scope > .psb, :scope > .rgb').forEach(c => { if (getComputedStyle(c).display === 'none') return;
+    sec.querySelectorAll(':scope > .pm').forEach(c => { if (getComputedStyle(c).display === 'none') return;
       const r = slideRect(c); if (r.w > 1 && r.x > 800) x = x ? Math.min(x, r.x) : r.x; });
     return x;
   }
@@ -571,14 +610,29 @@
       popEl.classList.add('ypcell');
       const grid = document.createElement(it.parentElement.tagName); grid.className = it.parentElement.className; grid.classList.add('ypgrid');
       const c = it.cloneNode(true); c.classList.remove('picked'); c.removeAttribute('id'); c.querySelectorAll('[id]').forEach(x => x.removeAttribute('id'));
-      c.style.width = it.offsetWidth + 'px'; c.style.height = it.offsetHeight + 'px'; c.style.margin = '0';
+      // its size as on the slide (a fill-mode box's own rule is height:auto!important, and its content is placed
+      // absolutely: without this the copy collapsed to a thin strip, Tim 6 Dec)
+      c.style.width = it.offsetWidth + 'px'; c.style.setProperty('height', it.offsetHeight + 'px', 'important'); c.style.margin = '0';
+      // the copied corner button would grow with the box and do nothing: the pop-up gets a small live one (popMenu)
+      c.querySelectorAll(':scope > .pm').forEach(x => x.remove()); c.classList.remove('ps-playing');
       grid.style.cssText = `display:block;width:${it.offsetWidth}px;margin:0;padding:0`; grid.appendChild(c);
       body.replaceChildren(grid);
+      // the problem fills the big view (Tim, 6 Dec): the copy takes the view's shape (wider or taller than on the slide),
+      // then grows its picture and words in it the way the slide fill does
+      body.style.transform = ''; popEl.hidden = false;
+      const bx = popEl.querySelector('.ypb'), bw = bx.clientWidth - 40, bh = bx.clientHeight - 24;
+      if (bw > 0 && bh > 0) {
+        let W = it.offsetWidth, H = it.offsetHeight;
+        if (W / H > bw / bh) H = Math.round(W * bh / bw); else W = Math.round(H * bw / bh);
+        c.style.width = W + 'px'; c.style.setProperty('height', H + 'px', 'important'); grid.style.width = W + 'px';
+        if (FILL && c.classList.contains('fillcell')) { try { fillCell(c); } catch (e) { } }
+      }
     }
     fitSvgs(body);
     const sec = secOf(cur), name = it.tagName === 'TEMPLATE' ? 'You Do' : (sec === 'Check' ? 'Check' : sec);
     popHead.querySelector('.ypt').textContent = `${name} ${pop + 1} of ${ts.length}`;
     popEl.hidden = false; popHead.hidden = false; document.body.classList.add('popopen');
+    popMenu(it.tagName === 'TEMPLATE' ? null : it);
     fitPop(); body.querySelectorAll('img').forEach(im => { if (!im.complete) im.addEventListener('load', fitPop, { once: true }); });
     if (pick !== pop) setPick(pop);
     redraw(); return true;
@@ -624,7 +678,34 @@
     popEl.hidden = false; popHead.hidden = false; document.body.classList.add('popopen');
     fitPop(); redraw(); return true;
   }
+  /* the big view of a box: a SMALL corner button in the box's top-right corner (Tim, 6 Dec), outside the scaled copy so
+     it keeps its size. Its buttons are the box's own corner menu (Steps, Answer, Easier, Same, Harder, Practice,
+     Feedback): a touch closes the big view and runs that button on the slide's box. */
+  const POPM = 34;                          // its size on screen (px)
+  let popM = null, popSrc = null;
+  function popMenu(src) {
+    if (popM) { popM.remove(); popM = null; }
+    popSrc = src; const orig = src && src.querySelector(':scope > .pm'); if (!orig || !orig.querySelector('.pm-g [data-pm]')) return;
+    popM = orig.cloneNode(true); popM.removeAttribute('id');
+    popM.className = 'pm pm-pop pm-at-l'; popM.style.cssText = `--pmu:${(POPM / 46 / (scale || 1)).toFixed(4)}`;      // the stage is scaled: POPM screen px
+    popM.querySelector('.pm-b').onclick = e => { e.stopPropagation(); const o = !popM.classList.contains('open'); popM.classList.toggle('open', o); popM.querySelector('.pm-b').setAttribute('aria-expanded', String(o)); };
+    popM.querySelectorAll('.pm-g [data-pm]').forEach(b => b.onclick = e => {
+      e.stopPropagation(); const k = b.dataset.pm, t = orig.querySelector(`.pm-g [data-pm="${k}"]`);
+      closePop(); if (t) t.click(); });
+    popEl.querySelector('.ypb').appendChild(popM);
+  }
+  function placePopMenu() {
+    if (!popM) return;
+    const c = popEl.querySelector('.ypi .ypgrid > *'), bx = popEl.querySelector('.ypb'); if (!c) return;
+    const r = c.getBoundingClientRect(), b = bx.getBoundingClientRect();
+    const z = scale || 1; popM.style.setProperty('--pmu', (POPM / 46 / z).toFixed(4));
+    popM.style.top = Math.max(4, (r.top - b.top) / z + 6) + 'px'; popM.style.left = Math.min(b.width / z - POPM / z - 4, (r.right - b.left) / z - POPM / z - 6) + 'px';
+    // the box's content keeps clear of it (--pmw is in the box's own px)
+    const k = r.width / (c.offsetWidth || 1); c.style.setProperty('--pmw', Math.round((POPM + 8) / (k || 1)) + 'px');
+  }
+  popEl.addEventListener('click', e => { if (popM && popM.classList.contains('open') && !e.target.closest('.pm')) popM.classList.remove('open'); });
   function closePop(quiet) {
+    if (popM) { popM.remove(); popM = null; popSrc = null; }
     if (pop < 0) return false;
     pop = -1; popEl.hidden = true; popHead.hidden = true; document.body.classList.remove('popopen'); popEl.classList.remove('yppic', 'ypgen'); popHead.classList.remove('yppic', 'ypgen');
     popHead.querySelectorAll('.ypgtools').forEach(x => x.remove());
@@ -650,6 +731,7 @@
       const g = body.firstElementChild; if (!g) return;
       const k = Math.min(2.6, (box.clientWidth - 40) / g.offsetWidth, (box.clientHeight - 24) / g.offsetHeight);
       body.style.transform = `translate(${Math.max(0, (box.clientWidth - g.offsetWidth * k) / 2)}px, ${Math.max(0, (box.clientHeight - g.offsetHeight * k) / 2)}px) scale(${k})`;
+      placePopMenu();
       return;
     }
     const k = Math.min(1, (box.clientHeight - 12) / body.scrollHeight);
@@ -687,7 +769,7 @@
   function drawStroke(c, s, from) {
     const P = s.p; if (!P.length) return;
     c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
-    c.strokeStyle = s.c; c.lineWidth = s.w; c.globalAlpha = s.hl ? 0.35 : 1;
+    c.strokeStyle = s.c; c.lineWidth = s.w; c.globalAlpha = (s.hl ? 0.35 : 1) * (s.a == null ? 1 : s.a);
     c.beginPath();
     if (P.length < 3) { c.moveTo(P[0][0], P[0][1]); c.lineTo((P[1] || P[0])[0] + (P.length === 1 ? 0.1 : 0), (P[1] || P[0])[1]); }
     else {                                       // smooth: quadratic curves through the midpoints
@@ -699,7 +781,12 @@
     }
     c.stroke(); c.restore();
   }
-  function newStroke(p, k) { return { c: tool === 'hl' ? '#ffd400' : color, w: (tool === 'hl' ? SIZES.hl : SIZES.pen)[size] * k, hl: tool === 'hl', p: [p] }; }
+  function newStroke(p, k) {
+    const s = { c: tool === 'hl' ? '#ffd400' : color, w: (tool === 'hl' ? SIZES.hl[size] * penScale() : curPenW()) * k, hl: tool === 'hl', p: [p] };
+    if (penT > 0) s.a = Math.round((1 - penT / 100) * 100) / 100;     // only a see-through stroke keeps an "a"
+    return s;
+  }
+  const eraseR = () => SIZES.eraser[size] * penScale();
   const hit = (list, p, r) => list.filter(s => !s.p.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < r));
   let penAt = -1e9;                            // last time a stylus touched any canvas (a finger soon after is a palm)
   function bindInk(cv, getList, setList, redrawFn, k, save) {
@@ -709,7 +796,7 @@
     const isPalm = e => e.pointerType === 'touch' && (performance.now() - penAt < 1500 || (e.width > 60 && e.height > 60));
     const frame = () => {                     // draw what is new since the last frame (the highlighter redraws, so it stays even)
       raf = 0; if (!drawing || drawing.erase) return;
-      if (drawing.hl || drawing.p.length < 3) { redrawFn(); drawn = drawing.p.length - 1; return; }
+      if (drawing.hl || drawing.a != null || drawing.p.length < 3) { redrawFn(); drawn = drawing.p.length - 1; return; }
       const c = cv.getContext('2d'); c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0);
       const from = Math.max(1, drawn - 1); drawStroke(c, { c: drawing.c, w: drawing.w, hl: false, p: drawing.p.slice(from - 1) }, 1); drawn = drawing.p.length - 1;
     };
@@ -733,7 +820,7 @@
       try { cv.setPointerCapture(e.pointerId); } catch (x) { }
       act = { id: e.pointerId, type: e.pointerType, t: performance.now() };
       const p = pos(e);
-      if (tool === 'eraser') { setList(hit(getList(), p, SIZES.eraser[size] * k)); redrawFn(); drawing = { erase: true }; return; }
+      if (tool === 'eraser') { setList(hit(getList(), p, eraseR() * k)); redrawFn(); drawing = { erase: true }; return; }
       drawing = newStroke(p, k); drawn = 0; const l = getList(); l.push(drawing); setList(l); onDraw(cv); frame();
     });
     cv.addEventListener('pointermove', e => {
@@ -746,7 +833,7 @@
       e.preventDefault();
       const evs = e.getCoalescedEvents ? e.getCoalescedEvents() : []; (evs.length ? evs : [e]).forEach(ev => {
         const p = pos(ev);
-        if (drawing.erase) { const l = getList(), n = hit(l, p, SIZES.eraser[size] * k); if (n.length !== l.length) { setList(n); redrawFn(); } return; }
+        if (drawing.erase) { const l = getList(), n = hit(l, p, eraseR() * k); if (n.length !== l.length) { setList(n); redrawFn(); } return; }
         const q = drawing.p[drawing.p.length - 1]; if (Math.abs(q[0] - p[0]) + Math.abs(q[1] - p[1]) >= 0.6) drawing.p.push([Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10]);
       });
       if (!drawing.erase && !raf) raf = requestAnimationFrame(frame);
@@ -788,7 +875,9 @@
   });
   function setSize(n) {
     size = Math.max(0, Math.min(2, n));
-    try { localStorage.setItem('awsajPlayer:penSize', String(size)); } catch (e) { }
+    try { localStorage.setItem('awsajPlayer:penSize', String(size)); localStorage.removeItem('awsajPlayer:penW'); } catch (e) { }
+    penW = null;                              // the Size slider starts again from the Settings size
+    try { window.dispatchEvent(new Event('awsaj:pensize')); } catch (e) { }
     document.querySelectorAll('.sz').forEach(b => b.classList.toggle('on', +b.dataset.sz === size));
     if (tool === 'point') setTool('pen'); else if (typeof syncPal === 'function') syncPal();
   }
@@ -797,7 +886,7 @@
   /* big pen palette for a touch board (every button 60 px): on a touch screen it is always there (folded to one ✏️ while
      the pointer is on); with a mouse it shows while a pen tool is on. ⇆ moves it to the other side (remembered). */
   var pal = document.createElement('div'); pal.id = 'penpal';
-  const PCOL = ['#111111', '#1F5FA8', '#C0392B', '#2E7D32'];
+  const PCOL = PEN_COLORS.map(c => c[0]);
   pal.innerHTML = `<button data-p="point" title="Pointer: stop drawing (Esc)">${LU('pointer')}</button><button data-p="pen" title="Pen (P)">${LU('pen-line')}</button>
 <button data-p="hl" title="Highlighter (H)">${LU('highlighter')}</button><button data-p="eraser" title="Eraser (E)">${LU('eraser')}</button>` +
     PCOL.map(c => `<button class="pc" data-c="${c}" title="Pen color" style="--c:${c}"><i></i></button>`).join('') +
@@ -832,13 +921,18 @@
   let inkOv = null;
   const ovUndo = () => { const l = inkOv.get() || []; l.pop(); inkOv.set(l); inkOv.redraw(); inkOv.save(); };
   const ovClear = () => { inkOv.set([]); inkOv.redraw(); inkOv.save(); };
+  // the PDF view's Regenerate pop-up (regenbtns.js #rgpop) has its own ink: while it is open, Undo and Clear act on it
+  // (Tim, 6 Dec: Clear left its strokes, and asked to clear the sheet page under it instead)
+  const rgInk = () => { const o = document.getElementById('rgpop'); return o && !o.hidden && Array.isArray(o._ink) && typeof o._redraw === 'function' ? o : null; };
   $('undo').onclick = () => {
     if (inkOv) return ovUndo();
+    const rg = rgInk(); if (rg) { rg._ink.pop(); rg._redraw(); return; }
     if (mode === 'sheet') { (sheetInk[lastSheetPage] || []).pop(); redrawSheetPage(lastSheetPage); store('sheet', sheetInk); }
     else { (strokes[inkKey()] || []).pop(); redraw(); store('ink', strokes); }
   };
   $('clear').onclick = () => {
     if (inkOv) return ovClear();
+    const rg = rgInk(); if (rg) { rg._ink = []; rg._redraw(); return; }
     if (mode === 'sheet') { const p = visiblePage(); if (!confirm('Clear all marks on sheet page ' + (p + 1) + '?')) return; sheetInk[p] = []; redrawSheetPage(p); store('sheet', sheetInk); return; }
     if (pop >= 0) { strokes[inkKey()] = []; redraw(); store('ink', strokes); return; }
     strokes[cur] = []; pieces[cur] = []; redraw(); renderPieces(); store('ink', strokes); store('pieces', pieces);
@@ -877,10 +971,24 @@
   })));
   $('pkUp').onclick = () => stepProblem(-1); $('pkDn').onclick = () => stepProblem(1);
   $('pkBig').onclick = () => { if (pop >= 0) return closePop(); if (!openPop(pick >= 0 ? pick : 0)) toast('The big view is for a slide with several problems: tap a problem there.'); };
-  $('ansBtn').onclick = () => {
-    const a = slides[cur].querySelector('.answer'); if (!a) return;
-    a.hidden = !a.hidden; $('ansBtn').innerHTML = a.hidden ? LUW('eye', 'Answer') : LUW('eye-off', 'Hide');
-  };
+  /* Show answer (Tim, 5 Dec, night): the slide's answer line, or (magic.js) the answers of the problems on screen, on any
+     slide, the You Do pop-up or a sheet (PDF view) page. Off only where no problem on screen has an answer. */
+  function MANS() { return window.AwsajMagic && window.AwsajMagic.ans; }
+  function ansHas() { const m = MANS(); try { if (m) return m.has(); } catch (e) { } return mode === 'slides' && !!slides[cur].querySelector('.answer'); }
+  function ansShown() { const m = MANS(); try { if (m) return m.shown(); } catch (e) { } const a = slides[cur].querySelector('.answer'); return !!a && !a.hidden; }
+  function syncAns() {
+    const ab = $('ansBtn'); if (!ab) return;
+    const has = ansHas(), on = has && ansShown();
+    ab.style.display = has ? '' : 'none';
+    const h = on ? LUW('eye-off', 'Hide') : LUW('eye', 'Answer'); if (ab.innerHTML !== h) ab.innerHTML = h;
+  }
+  function ansToggle() {
+    const m = MANS();
+    if (m) { try { m.toggle(); } catch (e) { console.warn('answer', e); } }
+    else { const a = slides[cur].querySelector('.answer'); if (a) a.hidden = !a.hidden; }
+    syncAns();
+  }
+  $('ansBtn').onclick = ansToggle;
   const notesEl = $('notes');
   $('notesBtn').onclick = () => notesEl.style.display = notesEl.style.display === 'block' ? 'none' : 'block';
   // full screen; inside an embed (Google Sites) the browser can refuse it, so the lesson then opens in its own tab
@@ -1548,7 +1656,7 @@
   };
   // Lesson-specific tools can be added by a lesson: window.LESSON_TOOLS_EXTRA = { key: [label, fn] }
   Object.assign(TOOLS, window.LESSON_TOOLS_EXTRA || {});
-  window.AwsajPlayer = { panel, addPiece, TOOLS, guideBox, setGuidePos, guidePos: () => guidePos, guide: on => toggleGuide(on), currentProblem: () => currentProblem(), feedback: o => openFb(o) };
+  window.AwsajPlayer = { panel, addPiece, TOOLS, guideBox, setGuidePos, guidePos: () => guidePos, guide: on => toggleGuide(on), currentProblem: () => currentProblem(), feedback: o => openFb(o), probOf: k => probOf(k) };
   // every tool remembers what opened it (its key and set-up values), so its window's 💬 can say which tool and problem
   Object.keys(TOOLS).forEach(k => {
     const f = TOOLS[k][1]; if (typeof f !== 'function' || f._ctx) return;
@@ -1566,7 +1674,7 @@
   if (mine.length) { head('This lesson'); mine.forEach(k => addTool(k, 'mine')); }
   head('All tools'); Object.keys(TOOLS).filter(k => !mine.includes(k)).forEach(k => addTool(k));
   $('moreBtn').onclick = e => { e.stopPropagation(); more.classList.toggle('open'); };
-  document.addEventListener('click', e => { if (!more.contains(e.target)) more.classList.remove('open'); });
+  document.addEventListener('click', e => { if (!more.contains(e.target) && !(e.target.closest && e.target.closest('[data-sb=tools]'))) more.classList.remove('open'); });
 
   /* ---------- student sheet view ---------- */
   let sheetLoaded = false, sheetPages = [];
@@ -1596,7 +1704,13 @@
       if (fr && fr.bottom > b.top + 8 && fr.top < b.bottom - 8) { followHold = 0; return; }
       if (performance.now() < followHold) return;
       focusSheet(sheetSpotAt(b.top + b.height * 0.4)); }, 120); });
-  $('sheet').addEventListener('click', e => { if (tool === 'point') focusSheet(sheetSpotAt(e.clientY, e.clientX)); });
+  // a tap on a problem focuses it and zooms in to it; a tap on the problem that is already focused (problem 1 when the
+  // PDF view opens on it, or after zooming out) zooms in to it again (Tim, 6 Dec: "clicking the first problem does not
+  // focus or magnify it")
+  $('sheet').addEventListener('click', e => { if (tool !== 'point' || e.target.closest('.pm')) return;
+    const m = sheetSpotAt(e.clientY, e.clientX); if (!m) return;
+    if (sheetQ && sheetQ.q === m.q && sheetQ.p === m.p && document.querySelector('.sfocus')) { const A = window.AwsajAplus; if (A && A.refocus) A.refocus(); return; }
+    focusSheet(m); });
   async function loadSheet() {
     if (sheetLoaded) return; sheetLoaded = true;
     const box = $('sheet');
@@ -2295,6 +2409,8 @@
   // 💬 by each problem number on the student sheet (on screen only, never printed)
   function fbSheetMarks() {
     if (!SMAP.length) return;
+    // the problem's corner button has Feedback (probmenu.js: one corner button per problem, Tim 5 Dec, night)
+    if (window.AwsajProbMenu) { document.querySelectorAll('.spage .sqfb').forEach(x => x.remove()); return; }
     const seen = new Set();
     SMAP.forEach(m => {
       const pg = sheetPages[m.p], id = m.p + '|' + m.q; if (!pg || !pg.el || seen.has(id)) return; seen.add(id);
@@ -2371,7 +2487,7 @@
     else if (e.key === 'p') setTool('pen'); else if (e.key === 'h') setTool('hl'); else if (e.key === 'e') setTool('eraser');
     else if (e.key === 'Escape') { if (!closePop()) setTool('point'); }
     else if (e.key === 'Enter' && mode === 'slides' && popList().length) { e.preventDefault(); $('pkBig').click(); } else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
-    else if (e.key === 'f') $('fs').click(); else if (e.key === 'a' && mode === 'slides') $('ansBtn').click();
+    else if (e.key === 'f') $('fs').click(); else if (e.key === 'a') ansToggle();
     else if (e.key === 's') $('modeBtn').click(); else if (e.key === 'g') toggleGuide(); else if (e.key === 'k') openFb(); else if (e.key === 'x') extraPractice();
     else if (e.key === 'z' && (e.ctrlKey || e.metaKey)) $('undo').click();
     else if (e.key === '[') setSize(size - 1); else if (e.key === ']') setSize(size + 1);
@@ -2406,7 +2522,8 @@
     openPop, closePop, openGen, fitPop: () => fitPop(), btnCol: sec => btnCol(sec), refit: () => { try { fitSlide(slides[cur]); } catch (e) { } }, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
     inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; } }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
-    color: () => color, size: () => size, setSize, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
+    answer: { has: ansHas, shown: ansShown, toggle: ansToggle, sync: () => syncAns() },
+    color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
@@ -2428,9 +2545,13 @@
   // "I can" under the title and the "Say it" stem strip (stems.js, Tim 4 Dec, Simplify item 9)
   if (PLAYER_DIR && !window.AwsajStems) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'stems.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'stems.js'; document.body.appendChild(sc); }
-  // Regenerate buttons in each matched problem's corner: Easier, Same, Harder, Practice page, Feedback (regenbtns.js)
+  // one corner button per problem (probmenu.js, Tim 5 Dec, night): Steps, Easier, Same, Harder, Practice page, Feedback
+  if (PLAYER_DIR && !window.AwsajProbMenu) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'probmenu.js'; document.body.appendChild(sc); }
+  // Regenerate on each matched problem: Easier, Same, Harder, Practice page in its corner button (regenbtns.js)
   if (PLAYER_DIR && !window.AwsajRegen) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'regenbtns.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'regenbtns.js'; document.body.appendChild(sc); }
+  // Warm-up answers one problem at a time, in each box (warmans.js, Tim 5 Dec)
+  if (PLAYER_DIR && !window.AwsajWarmAns) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'warmans.js'; document.body.appendChild(sc); }
   // Steps on each problem: step by step on the problem, in place or in a pop-up (probsteps.js, PROBSTEPS.md)
   if (PLAYER_DIR && !window.AwsajSteps) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'probsteps.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'probsteps.js'; document.body.appendChild(sc); }
@@ -2440,4 +2561,7 @@
   // the teacher screen, layout A "Coach panel" (coach.js, Tim 4 Dec): A+ with the simple toolbar, part bar row, pacing timer
   if (PLAYER_DIR && APLUS && !window.AwsajCoach) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'coach.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'coach.js'; document.body.appendChild(sc); }
+  // the lesson sequence timeline under the tool bar (seqbar.js, Tim 5 Dec): units, lessons and assessments of the pathway
+  if (PLAYER_DIR && APLUS && !window.AwsajSeq) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'seqbar.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'seqbar.js'; document.body.appendChild(sc); }
 })();

@@ -38,7 +38,8 @@
     "introduce": "In this problem we multiply 23 by 14.",
     "ell": "Read the prompt aloud. Frame: “First I multiply 23 by 4.”",
     "tier2": "Allow an area model."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Multiply_2digit_by_2digit-exit-2",

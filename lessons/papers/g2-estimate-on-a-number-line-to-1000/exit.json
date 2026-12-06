@@ -66,7 +66,8 @@
     "ell": "Frame: “250 is less than halfway.”",
     "tier2": "Allow halving the left half first.",
     "if_stuck": "Reteach the prerequisite: closer to. Walk a floor line: count the steps to each end."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

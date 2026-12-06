@@ -151,6 +151,19 @@
     // ones only (no flat or rod sets the height): bigger cubes, and the picture only as tall as its rows of cubes
     var onesOnly = !h && !t && o && !opts.c, c = opts.c || (onesOnly ? 22 : 11);
     var x = 0, body = '', H = onesOnly ? Math.ceil(o / 5) * (c + 3) - 3 : 10 * c, gap = c * 0.9;
+    // one row of flats, rods and cubes; a row too wide for a practice page (about 480 wide, Tim's squashed flats) puts the
+    // flats in a grid (3 across) with the rods and cubes under them, so the picture prints full size
+    var one = h * (10 * c + gap) + t * c * 1.55 + (t ? gap * 0.6 : 0) + Math.min(o, 5) * (c + 3);
+    if (!opts.row && h >= 2 && one > 480) {
+      var cols = Math.min(h, 3), rows = Math.ceil(h / cols), S = 10 * c, y0 = rows * (S + gap), W0 = cols * (S + gap) - gap;
+      for (var f = 0; f < h; f++) body += flat((f % cols) * (S + gap), Math.floor(f / cols) * (S + gap), c);
+      for (f = 0; f < t; f++) { body += rod(x, y0, c); x += c * 1.55; }
+      if (t) x += gap * 0.6;
+      for (f = 0; f < o; f++) body += cube(x + (f % 5) * (c + 3), y0 + S - c - Math.floor(f / 5) * (c + 3), c);
+      if (o) x += Math.min(o, 5) * (c + 3);
+      var low = t || o, wx = o ? x - 3 : t ? x - c * 0.55 - gap * 0.6 : 0;
+      return svgWrap(Math.max(wx, W0) + 2, (low ? y0 + S : y0 - gap) + 2, '<g transform="translate(1,1)">' + body + '</g>', 'base ten blocks');
+    }
     for (var i = 0; i < h; i++) { body += flat(x, 0, c); x += 10 * c + gap; }
     for (i = 0; i < t; i++) { body += rod(x, 0, c); x += c + c * 0.55; }
     if (t) x += gap * 0.6;
@@ -179,6 +192,25 @@
     return svgWrap(D * cw + 2, ch + 2, '<g transform="translate(1,1)">' + body + '</g>', 'place value counters');
   }
   function numPicture(n) { return n <= 999 ? blocks(n) : counters(n, nd(n)); }
+  // the common mistake for x / ÷ 10, 100, 1,000: never the right answer (4 x 10 = 40 is "write a 0", so for whole numbers
+  // the mistake is moving the wrong number of places; for decimals it is writing a 0 on the end without moving the digits)
+  function timesMistake(v, op, p, left) {
+    var a = Number(v.a), dec = /\./.test(String(v.a));
+    if (!left) return fmtDec(v.a) + ' = the digits did not move ' + p + (p > 1 ? ' places.' : ' place.');
+    if (dec) return fmtDec(v.a) + '0 = wrote a 0 on the end; the digits did not move.';
+    return p > 1 ? fmt(a * 10) + ' = moved 1 place, not ' + p + '.' : fmt(a * 100) + ' = moved 2 places, not 1.';
+  }
+  // "places swapped": two different digits of n change places (the first pair from the right that makes a real number)
+  function swapMistake(n) {
+    var s = String(n).split('');
+    for (var i = s.length - 1; i > 0; i--) {
+      if (s[i] === s[i - 1] || (i - 1 === 0 && s[i] === '0')) continue;
+      var t = s.slice(); t[i] = s[i - 1]; t[i - 1] = s[i];
+      return fmt(Number(t.join(''))) + ' = places swapped.';
+    }
+    // 100, 3,000: no two digits to swap; the mistake is leaving out a 0 that holds a place
+    return s.length > 1 ? fmt(Number(s.slice(0, -1).join(''))) + ' = left out a 0 that holds a place.' : '';
+  }
 
   var OBJECTS = {
     counters: function (x, y, s) { return '<circle cx="' + x + '" cy="' + y + '" r="' + s * 0.42 + '" fill="#e04a3a" stroke="#222" stroke-width="1.5"/>'; },
@@ -377,12 +409,14 @@
       for (var j = 0; j < t.length; j++) w += t[j] === ',' ? 0.32 : 0.62;
       cw = Math.max(cw, Math.ceil(w * 24 + 14));
     });
+    // a track too wide for a practice page (about 600) goes on 2 rows, read left to right, then the next row
+    var per = cells.length * (cw + 8) > 600 ? Math.ceil(cells.length / 2) : cells.length, rows = Math.ceil(cells.length / per);
     cells.forEach(function (c, i) {
-      var x = o + i * (cw + 8);
-      body += '<rect x="' + x + '" y="2" width="' + cw + '" height="60" rx="4" fill="#fff" stroke="#222" stroke-width="' + (c == null ? 2 : 2.5) + '"' + (c == null ? ' stroke-dasharray="6 5"' : '') + '/>';
-      body += '<text x="' + (x + cw / 2) + '" y="42" text-anchor="middle" font-size="' + (c == null ? 26 : 24) + '" font-weight="700" fill="' + (c == null ? '#1F4E8C' : '#111') + '" font-family="Andika,sans-serif">' + (c == null ? '?' : fmt(c)) + '</text>';
+      var x = o + (i % per) * (cw + 8), y = 2 + Math.floor(i / per) * 70;
+      body += '<rect x="' + x + '" y="' + y + '" width="' + cw + '" height="60" rx="4" fill="#fff" stroke="#222" stroke-width="' + (c == null ? 2 : 2.5) + '"' + (c == null ? ' stroke-dasharray="6 5"' : '') + '/>';
+      body += '<text x="' + (x + cw / 2) + '" y="' + (y + 40) + '" text-anchor="middle" font-size="' + (c == null ? 26 : 24) + '" font-weight="700" fill="' + (c == null ? '#1F4E8C' : '#111') + '" font-family="Andika,sans-serif">' + (c == null ? '?' : fmt(c)) + '</text>';
     });
-    return svgWrap(cells.length * (cw + 8) - 8 + 2 * o, 66, body, 'number track');
+    return svgWrap(per * (cw + 8) - 8 + 2 * o, 66 + (rows - 1) * 70, body, 'number track');
   }
 
   // ------------------------------------------------------------ context lines (checked lists)
@@ -543,7 +577,7 @@
       steps.push({ text: 'Write the number.', change: fmt(v.n), say: 'The number is ' + fmt(v.n) + '.' });
       return {
         prompt: 'Write the number shown.', picture: numPicture(v.n), ans: [fmt(v.n)], steps: steps,
-        mistake: (D > 1 ? fmt(Number(String(v.n).split('').reverse().join('')) || v.n + 1) + ' = places swapped.' : ''),
+        mistake: D > 1 ? swapMistake(v.n) : '',
         meta: { n: v.n, zero: /0/.test(String(v.n).slice(1)), max: v.n }
       };
     }
@@ -777,7 +811,7 @@
       steps.push({ text: 'Count on from the start.', change: fmt(v.a) + ' + ' + v.at + ' × ' + fmt(v.step) + ' = ' + fmt(val), say: 'The arrow points to ' + fmt(val) + '.' });
       return {
         prompt: 'What number is the arrow pointing to?', picture: numberLine(v.a, v.step, v.count, v.labels, v.at), ans: [fmt(val)], steps: steps,
-        mistake: fmt(v.a + v.at) + ' = counted jumps as 1s.', meta: { val: val, step: v.step, count: v.count, max: end, labels: v.labels.length }
+        mistake: v.step === 1 ? fmt(val + 1) + ' = counted the marks, not the jumps.' : fmt(v.a + v.at) + ' = counted jumps as 1s.', meta: { val: val, step: v.step, count: v.count, max: end, labels: v.labels.length }
       };
     }
   };
@@ -931,7 +965,7 @@
       return {
         prompt: 'Find ' + fmtDec(v.a) + ' ' + op + ' ' + fmt(f) + '.', frame: fmtDec(v.a) + ' ' + op + ' ' + fmt(f) + ' = []',
         picture: hopsChart(v.a, p, left ? 'left' : 'right', cols), ans: [fmtDec(v.ans)], steps: steps,
-        mistake: (left ? fmtDec(v.a) + '0' : fmtDec(v.a)) + ' = the digits did not move ' + p + (p > 1 ? ' places.' : ' place.'),
+        mistake: timesMistake(v, op, p, left),
         meta: { a: Number(v.a), ans: Number(v.ans), dec: /\./.test(v.a + v.ans), max: Math.max(Number(v.a), Number(v.ans)), sig: String(v.a).replace(/[.,0]/g, '').length }
       };
     }
@@ -1169,7 +1203,7 @@
   function finish(type, P, level, tierIdx, code, core) {
     var a = answerFrom(core.ans, core.join);
     var p = {
-      type: type, grade: P.grade, gradeLabel: GRADE_LABEL[P.grade], level: level, tier: tierIdx, code: code,
+      type: type, grade: P.grade, gradeLabel: T[type].gradeLabel || GRADE_LABEL[P.grade], level: level, tier: tierIdx, code: code,
       title: T[type].label, prompt: core.prompt, story: core.story || '', frame: core.frame || '', picture: core.picture || '', focus: core.focus || '',
       answer: a.answer, answerParts: a.answerParts, answerDigits: a.answerDigits, boxes: a.boxes,
       boxSize: ['PK', 'K'].indexOf(P.grade) >= 0 ? 2.0 : ['G1', 'G2'].indexOf(P.grade) >= 0 ? 1.5 : 1.2,

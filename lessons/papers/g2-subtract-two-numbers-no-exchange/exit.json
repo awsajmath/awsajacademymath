@@ -38,7 +38,8 @@
     "introduce": "In this problem we subtract 345 from 678.",
     "ell": "Read the prompt aloud once.",
     "tier2": "Counters allowed. This is the check."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Subtract_two_numbers_no_exchange-exit-2",

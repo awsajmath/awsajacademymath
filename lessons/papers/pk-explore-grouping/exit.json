@@ -38,7 +38,8 @@
     "introduce": "Put 2 sheep in each field. How many fields?",
     "ell": "Frame: “There are ___ groups of ___.”",
     "tier2": "Allow real animals."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

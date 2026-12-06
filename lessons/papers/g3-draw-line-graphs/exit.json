@@ -60,7 +60,8 @@
     "introduce": "In this problem we plot and join.",
     "ell": "Read it aloud.",
     "tier2": "Read aloud."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

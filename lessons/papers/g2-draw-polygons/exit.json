@@ -38,7 +38,8 @@
     "introduce": "In this problem we draw a rectangle.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Draw_polygons-exit-2",

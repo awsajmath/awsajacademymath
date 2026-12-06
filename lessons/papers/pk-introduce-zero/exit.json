@@ -40,7 +40,8 @@
     "ell": "Frame: “There are zero ___.”",
     "tier2": "Use 2 real plates.",
     "if_stuck": "Reteach the prerequisite: none means not one. Eat or take away real snacks one by one: “All gone. None.”"
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

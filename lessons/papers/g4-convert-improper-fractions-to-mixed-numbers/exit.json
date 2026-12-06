@@ -38,7 +38,8 @@
     "introduce": "In this problem we convert 8 fifths.",
     "ell": "Point to “convert” (change). Students may use the frame: “There is ___ whole and ___ fifths left.”",
     "tier2": "Allow ringing the full bar on the picture. No other help: this is the check."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Convert_improper_fractions_to_mixed_numbers-exit-2",

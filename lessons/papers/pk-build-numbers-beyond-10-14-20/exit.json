@@ -40,7 +40,8 @@
     "ell": "Frame: “16 has 10 and ___.”",
     "tier2": "Allow real cubes.",
     "if_stuck": "Reteach the prerequisite: count on from 10: walk along a floor track from 10 to 20, saying each number."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }
