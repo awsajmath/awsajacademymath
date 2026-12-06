@@ -163,3 +163,14 @@ Tim said "stop and pause work now", and all jobs were stopped part way through.
   1. one shared source, where the Guide's SAY lines are the Steps lines;
   2. the Guide points to the Steps (for example "Steps 2-3");
   3. a check that flags differences in the method or the vocabulary.
+
+## Resumed (Tim, 6 Dec; usage 3% of the 5-hour window and 50% weekly)
+
+- Caps for this run: at most 50% of the 5-hour window, and weekly at most 70%.
+- Resumed, each set to finish and stop:
+  - steps-audit batch 3;
+  - regen-check;
+  - assess-space-2;
+  - papers-fix-3;
+  - pen-colours (new, small).
+- Still held: rewrite-wordprob and the 3-icons/gear job.
