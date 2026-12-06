@@ -209,3 +209,14 @@ Tim OK'd the PK4/K assessment pictures up to 11 mm smaller.
 - A big white number in a blue circle (about 12 mm, #2b6cb0) at the bottom right, with NO "of N" (Tim: take it out). Do not resize anything else.
 - Applies to student sheets, practice papers and homework (the .pfoot .pn "Page n of N"), then re-print the PDFs.
 - Mockup CSS: scratchpad pn/m.js; shots pn-B.png.
+
+### State at ~78% (6 Dec, before the 1 PM reset)
+On main 1f83b2204: steps-audit batch 3, textsize-dots (Aa text size + PDF circles), papers-fix-3.
+Next after the reset, in order:
+1. Full layout C on pen-sidebar (merge main first; fix fb2_feedback_test; run the full test list).
+2. Bug: an empty Supports card in the Guide (Tim's screenshot: Guide D, Sheet page 1, Facts, Q4, "The missing part is 9", ELL + Tier 2-3). Not reproduced in g1-count-on-to-120/warmup-core. Suspect cvDecorate: a gsupport card with no Concrete/Visual H5 has every line hidden; leave such cards under More help.
+3. Bug: the focus frame is offset on the K Homework sheet (Q6 "How many more in row B?"); the frame drops ~30 px when the page is zoomed or scrolled sideways. The frame must track the problem rect; add a bigview_test check.
+4. Page numbers style B (number only, no "of N").
+5. The assessment key overflow on g4-fractions-a pre keys page 2 (pictures are not the cause).
+6. Small pictures: Check (49) and Learn (41) boxes.
+7. The Steps full pass, G1-G3 first, waits for Tim's go; plus the bar model for word problems, skip-count multiplication, DMSB division and fractions of an amount.
