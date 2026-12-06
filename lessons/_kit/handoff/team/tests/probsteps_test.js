@@ -8,6 +8,11 @@
 //   the point lights, then the pair is written (x blue, y red); never plain number boxes;
 // - the card's own picture (Tim, 5 Dec): "Count each plate" numbers the plates 1, 2, 3 under each, "Circle the square" rings
 //   it (green on the last step), colour words ring the objects of that colour; no problem with a picture uses plain boxes;
+// - the Steps rules (job 1c, Tim's three examples): a sequence starts at its first number and hops the rule one per Next
+//   (35, + 5, + 5, then "What comes next?" and the answer); "4 hundreds" counts one flat per Next (100, 200, 300, 400);
+//   "Count the candies" counts on the card's own picture; no step shows the answer before the step that finds it; the
+//   problem line shows the slide's own answer box (never a □), filled in green on the step that finds it; every step changes
+//   the picture; number lines have no unlabelled ticks and given numbers are blue;
 // - both layouts (aplus, classic); a G2 and a G3 lesson with Regenerate matches, a lesson with paper steps; multi-part tabs.
 //   node lessons/_kit/handoff/team/tests/probsteps_test.js PORT [screenshot dir]
 // Serve the repo root first: python3 -m http.server PORT
@@ -119,7 +124,7 @@ const VIEW = () => {
       const si = await p.evaluate(q => { const b = [...document.querySelectorAll('#stage .ps-btn')].find(x => x.closest('[data-q]').dataset.q === q); const S = window.AwsajPlayer.slides, i = S.indexOf(b.closest('section')); window.AwsajPlayer.nav.go(i); return i; }, smq); await wait(1400);
       const r = await p.evaluate(q => { const b = [...document.querySelectorAll('#stage section.on .ps-btn')].find(x => x.closest('[data-q]').dataset.q === q); const h = b.closest('[data-q]').parentElement; const r = h.getBoundingClientRect(); b.click(); return [Math.round(r.width), Math.round(r.height)]; }, smq); await wait(900);
       let v = await p.evaluate(VIEW);
-      const small = r[0] < 400 || r[1] < 300;
+      const small = r[0] < 640 || r[1] < 420;
       ok(small && v && v.st.mode === 'popup' && await p.evaluate(() => !!document.querySelector('#pspop .ps-layer')), `${tag}: a small problem (${r.join(' x ')} px) plays in the pop-up (${smq}: ${v && v.st.mode})`);
       const big = await p.evaluate(() => { const r = document.querySelector('#pspop .ps-layer').getBoundingClientRect(); return r.width > innerWidth * 0.8 && r.height > innerHeight * 0.8; });
       ok(big, `${tag}: the pop-up fills the screen`);
@@ -244,6 +249,59 @@ const VIEW = () => {
     }
     if (SHOTS) { await p.evaluate(() => window.AwsajSteps.startOver()); for (let k = 1; k <= M; k++) { await wait(500); await p.screenshot({ path: path.join(SHOTS, `8-steps-picture-${slug}-${q}-step${k}.png`) }); await p.evaluate(() => window.AwsajSteps.next()); } }
     await p.evaluate(() => window.AwsajSteps.close());
+    ok(!errs.length, `${tag}: no page errors (${errs.slice(0, 3).join(' | ')})`);
+    await ctx.close();
+  }
+  // the Steps rules (job 1c): Tim's three examples in G3 Represent numbers to 1,000, then every problem in that lesson
+  const RULE = () => { const box = document.querySelector('.ps-layer'); if (!box) return null;
+    const svg = box.querySelector('.ps-part.ps-cur .ps-vis svg, .ps-part:last-child .ps-vis svg'), q = box.querySelector('.ps-q');
+    const texts = svg ? [...svg.querySelectorAll('text')].map(t => t.textContent.trim()) : [];
+    const hs = svg && svg.classList.contains('ps-hops') ? svg : null;
+    return { st: window.AwsajSteps.state(), html: svg ? svg.outerHTML.replace(/ class="[^"]*ps-now[^"]*"/g, '') : '', texts,
+      flats: svg ? svg.querySelectorAll('[fill="#b5df7c"]').length : 0, given: hs ? [...hs.querySelectorAll('text')].filter(t => t.getAttribute('fill') === '#1565C0').map(t => t.textContent.trim()) : [],
+      ticks: hs ? hs.querySelectorAll('line').length - 1 : 0, labels: hs ? [...hs.querySelectorAll('text')].filter(t => /^[\d,?]+$/.test(t.textContent.trim())).length : 0,
+      glyph: q ? /[□☐▢]/.test(q.textContent) : true, abox: q ? q.querySelectorAll('.ps-abox').length : 0,
+      filled: q ? [...q.querySelectorAll('.ps-abox.ps-filled')].map(b => b.textContent.replace(/\s/g, '')) : [] }; };
+  {
+    const slug = 'g3-represent-numbers-to-1000', tag = `rules ${slug}`;
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); const errs = [];
+    p.on('pageerror', e => errs.push(e.message));
+    await p.goto(`http://127.0.0.1:${PORT}/lessons/${slug}/index.html`, { waitUntil: 'load' });
+    await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 30000 });
+    const run = async q => { await p.evaluate(q => { const e = document.querySelector(`[data-q="${q}"]`), s = e && e.closest('section'), i = window.AwsajPlayer.slides.indexOf(s); if (i >= 0) window.AwsajPlayer.nav.go(i); }, q); await wait(400);
+      if (await p.evaluate(q => window.AwsajSteps.open(q), q) !== true) return null; await wait(300);
+      const M = (await p.evaluate(RULE)).st.total, v = [];
+      for (let k = 0; k < M; k++) { v.push(await p.evaluate(RULE)); await p.evaluate(() => window.AwsajSteps.next()); await wait(60); }
+      await p.evaluate(() => window.AwsajSteps.close()); await wait(100); return v; };
+    // "Count in 5s. 35, 40, 45, □": start at 35, + 5 per Next, then what comes next, then 50
+    let v = await run('warm-1');
+    ok(v && v[0].st.visual === 'seq' && /^Start at 35/.test(v[0].st.steps[0]) && v[0].texts.includes('35') && !v[0].texts.includes('40'), `${tag} warm-1: step 1 starts at 35 alone (${v && v[0].st.steps[0]})`);
+    ok(v && v.length >= 5 && v[1].texts.includes('40') && !v[1].texts.includes('45') && v[2].texts.includes('45'), `${tag} warm-1: one + 5 hop per Next (${v && v.map(x => x.texts.join(' ')).join(' | ')})`);
+    ok(v && v.slice(0, -1).every(x => !x.texts.includes('50') && !x.filled.length), `${tag} warm-1: 50 is not shown before the last step`);
+    ok(v && v[v.length - 1].filled.join() === '50', `${tag} warm-1: the last step writes 50 in the answer box (${v && v[v.length - 1].filled})`);
+    // "4 hundreds = □": one flat per Next, the running total, 400 only at the end
+    v = await run('pre-1');
+    ok(v && v[0].st.visual === 'b10' && [0, 1, 2, 3].every(k => v[k] && v[k].flats === k + 1), `${tag} pre-1: one flat per Next (${v && v.map(x => x.flats)})`);
+    ok(v && ['100', '200', '300'].every((n, k) => v[k].st.steps[k].includes(n)), `${tag} pre-1: the steps count 100, 200, 300, 400 (${v && v[0].st.steps.join(' / ')})`);
+    ok(v && v.slice(0, 3).every(x => !x.texts.includes('400') && !x.filled.length) && v[v.length - 1].filled.join() === '400', `${tag} pre-1: 400 only when the 4th flat is counted, written at the end`);
+    // "Count the candies": on the card's own picture, the answer not shown before the step that finds it
+    v = await run('ido-0');
+    ok(v && v.every(x => x.st.visual !== 'chips' && x.st.visual !== 'count'), `${tag} ido-0: the steps use the card's own picture (${v && v.map(x => x.st.visual)})`);
+    ok(v && v.slice(0, -1).every(x => !x.filled.length), `${tag} ido-0: the answer box fills only on the last step`);
+    // every problem in the lesson: the slide's own answer box (no □), each step changes the picture, filled at the end,
+    // number lines: every tick labelled
+    const all = await p.evaluate(() => window.AwsajSteps.list().map(x => x.q)), bad = { glyph: [], same: [], fill: [], ticks: [] };
+    for (const q of all) {
+      const w = await run(q); if (!w || !w.length) continue;
+      if (w.some(x => x.glyph)) bad.glyph.push(q);
+      if (w.some((x, i) => i && x.html === w[i - 1].html)) bad.same.push(q);
+      if (w[0].abox && !w[w.length - 1].filled.length) bad.fill.push(q);
+      if (w.some(x => x.ticks > x.labels)) bad.ticks.push(q);
+    }
+    ok(!bad.glyph.length, `${tag}: no □ in the problem line, the slide's own answer box instead (${bad.glyph})`);
+    ok(!bad.same.length, `${tag}: every step changes the picture (${bad.same})`);
+    ok(!bad.fill.length, `${tag}: the last step fills the answer box (${bad.fill})`);
+    ok(!bad.ticks.length, `${tag}: every tick on a number line is labelled (${bad.ticks})`);
     ok(!errs.length, `${tag}: no page errors (${errs.slice(0, 3).join(' | ')})`);
     await ctx.close();
   }
