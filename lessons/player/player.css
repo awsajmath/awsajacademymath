@@ -518,6 +518,11 @@ body.fill .fillin.fillside{display:grid;grid-template-columns:auto auto;column-g
 body.fill .fillin.fillside > *{grid-column:1;justify-self:center}
 body.fill .fillin.fillside > :is(.pvis, .evis, .cvis, .wvis, .avis, .lvis){grid-column:2;grid-row:1 / span 9;align-self:center;margin:0!important}
 body.fill .fillin.fillside > :is(.pvis, .evis, .cvis, .wvis, .avis, .lvis) :is(svg, img){max-width:none;max-height:none}
+/* a picture with its choice cards (.wside) in the side layout: the cards join the words' column, the picture alone on the right */
+body.fill .fillin.fillside.wsplit > .wside{display:contents}
+body.fill .fillin.fillside.wsplit > .wside > *{grid-column:1;justify-self:center}
+body.fill .fillin.fillside.wsplit > .wside > .wvis{grid-column:2;grid-row:1 / span 9;align-self:center;margin:0!important}
+body.fill .fillin.fillside.wsplit > .wside > .wvis :is(svg, img){max-width:none;max-height:none}
 body.fill section.filllist .fillarea{justify-content:flex-start}
 body.fill .filllist .fillin{display:flex;flex-direction:column}
 body.fill .filllist .fillin .lead{flex:none;font-size:46px;margin:0 0 10px}

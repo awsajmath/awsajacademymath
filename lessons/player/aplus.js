@@ -475,6 +475,7 @@
       setTimeout(() => { camHTML(); renderBits(); }, 30);
     }
 
+    A.refocus = () => { sheetAct = Date.now(); onSheetFocus(); };     // a tap on the problem already focused: zoom in to it again
     function sheetGo(m) {
       if (!m) return;
       const q = N.sheetQ();
@@ -1490,7 +1491,14 @@
         if (P.pick() !== k) P.setPick(k); animNext = true; N.fit(); setTimeout(camHTML, DUR + 20); return;
       }
       const C = camFor(view);
-      if (focusedNow()) { C.overview = true; C.wholePage(); } else { C.overview = false; C.uz = 1; C.focus(); }
+      if (focusedNow()) { C.overview = true; C.uz = 1; C.fit(true); }
+      else {
+        C.overview = false; C.uz = 1;
+        // no problem picked yet (the page opened whole): Focus picks the first problem on the page in view
+        const map = P.sheetMap || [];
+        if (!$('.sfocus', C.content)) { const pg = C.pageAt().pg, m = map.find(x => x.p === pg) || map[0]; if (m) { sheetAct = Date.now(); P.focusSheet(m); } }
+        C.focus();
+      }
       setTimeout(camHTML, DUR + 20);
     }
     function zoomHere(f) {

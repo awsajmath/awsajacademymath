@@ -281,7 +281,9 @@
   // height beside the words or the full width under them); a photo or bitmap (img) stays at 3x so it does not blur
   const FILL_PICMAX = 6;
   const picCap = e => e.querySelector('img') && !e.querySelector('svg') ? FILL_MAX : FILL_PICMAX;
-  const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn';
+  // .wside: a warm-up picture with its choice cards beside it ("Circle the time.": the clock, "9 o'clock", "half past 9"):
+  // the picture rule grows them together, so the cards scale with the picture (Tim, 6 Dec)
+  const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn, .wside';
   const FILL_CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
   const FILL_SKIP = '.badge, .wtag, .answer, template, style, script, .fillwork, .enrbadge';
   // the content's own box (text lines, pictures, answer boxes, table cells), in slide px
@@ -323,7 +325,11 @@
     const top = kids.map(e => { const b = inkBox(e); if (!b) return 1;
       const cap = e.matches(FILL_PIC) ? picCap(e) : Math.min(wordsCap || 9, e.matches(FILL_INSTR) ? FILL_TEXT : FILL_LINE);
       return Math.max(1, Math.min(cap, W / b.w, H / Math.max(b.h, slideRect(e).h))); });
-    const set = (g, f) => kids.forEach((e, i) => { const k = (1 + (top[i] - 1) * g) * f; e.style.zoom = k; e.style.width = (W / k) + 'px'; });
+    // g: how far the blocks grow (0 their own size, 1 their cap); gp: the pictures' own share (the picture first, Tim 6 Dec:
+    // "the picture takes up most of the box"): when they do not fit, the words give up their growth before the picture
+    const isPic = kids.map(e => e.matches(FILL_PIC));
+    let gp = null;
+    const set = (g, f) => kids.forEach((e, i) => { const k = (1 + (top[i] - 1) * (isPic[i] && gp != null ? gp : g)) * f; e.style.zoom = k; e.style.width = (W / k) + 'px'; });
     const over = () => { const r = slideRect(inn), i = inkBox(inn) || r;
       // the box and its ink together (stacked fractions hang past their line box), and nothing past the area's edges
       const span = Math.max(i.y + i.h, r.y + r.h) - Math.min(i.y, r.y), past = Math.max(0, i.y + i.h - (A.y + A.h), A.y - i.y);
@@ -335,6 +341,15 @@
     if (over() > 1.005) { let w = false; kids.forEach(e => { if (getComputedStyle(e).whiteSpace === 'nowrap' && e.scrollWidth > e.clientWidth + 2) { e.style.whiteSpace = 'normal'; w = true; glue(e); } });
       if (w) { set(1, 1); if (over() <= 1.005) return; set(0, 1); } }
     if (over() <= 1.005) {
+      if (isPic.some(Boolean) && isPic.some(x => !x)) {      // the picture at its full growth, the words as big as still fits
+        gp = 1; set(0, 1);
+        if (over() <= 1.005) { let lo = 0, hi = 1;
+          for (let n = 0; n < 7; n++) { const m = (lo + hi) / 2; set(m, 1); if (over() <= 1.005) lo = m; else hi = m; }
+          set(lo, 1); return; }
+        let lo = 0, hi = 1;                                  // the words at their own size: the picture as big as fits
+        for (let n = 0; n < 7; n++) { gp = (lo + hi) / 2; set(0, 1); if (over() <= 1.005) lo = gp; else hi = gp; }
+        gp = lo; set(0, 1); return;
+      }
       let lo = 0, hi = 1;
       for (let n = 0; n < 7; n++) { const m = (lo + hi) / 2; set(m, 1); if (over() <= 1.005) lo = m; else hi = m; }
       set(lo, 1); return;
@@ -347,9 +362,13 @@
   // height on the right). Returns the picture's size, or 0 when the side layout does not fit.
   function fillSide(area, wMax, minK) {
     const inn = area.querySelector(':scope > .fillin');
-    const kids = [...inn.children].filter(e => !e.matches('style, script, template'));
+    let kids = [...inn.children].filter(e => !e.matches('style, script, template'));
+    // a picture with its choice cards (.wside): the picture alone on the right at the full height, the question and the
+    // cards in the words' column (Tim, 6 Dec: wide and short box, words on the left, the picture large)
+    const ws = inn.querySelector(':scope > .wside'), wv = ws && ws.querySelector(':scope > .wvis');
+    if (wv) { inn.classList.add('wsplit'); ws.style.zoom = ''; ws.style.width = ''; kids = kids.flatMap(e => e === ws ? [...ws.children] : [e]); }
     const pics = kids.filter(e => e.matches(FILL_PIC)), words = kids.filter(e => !e.matches(FILL_PIC));
-    if (pics.length !== 1 || !words.length) return 0;
+    if (pics.length !== 1 || !words.length) { unSide(area); return 0; }
     const pic = pics[0];
     inn.classList.add('fillside'); inn.style.zoom = ''; kids.forEach(e => { e.style.zoom = ''; e.style.width = ''; });
     // a sentence kept on one line (an answer box in it) may wrap between words in the words' column (the box stays whole)
@@ -360,7 +379,8 @@
     // the picture: the full height, at most 60% of the width (the words keep at least 40%; a one-problem slide: 66%)
     let kp = Math.min(picCap(pic), H / pb.h, (W * (wMax || 0.6)) / pb.w);
     // the words: as big as fits their column (never past it), never below 0.35x
-    const fit = (kp) => { const wp = pb.w * kp, Wt = W - wp - GAP; if (Wt < W * 0.3) return 0;
+    // a picture with its choice cards (.wside): the words' column may be narrower (the cards carry words of their own)
+    const fit = (kp) => { const wp = pb.w * kp, Wt = W - wp - GAP; if (Wt < W * (pic.matches('.wside') ? 0.18 : 0.3)) return 0;
       pic.style.zoom = kp; pic.style.width = (wp / kp + 2) + 'px';
       let lo = FILL_MIN, hi = FILL_TEXT, ok = 0;
       const set = k => words.forEach(e => { e.style.zoom = k; e.style.width = (Wt / k) + 'px'; });
@@ -377,11 +397,12 @@
     const r = inkBox(pic); return r ? r.w * r.h : 0;
   }
   function unSide(area) {
-    const inn = area.querySelector(':scope > .fillin'); inn.classList.remove('fillside');
+    const inn = area.querySelector(':scope > .fillin'); inn.classList.remove('fillside', 'wsplit');
     [...inn.children].forEach(e => { e.style.zoom = ''; e.style.width = ''; e.style.whiteSpace = ''; });
+    inn.querySelectorAll(':scope > .wside > *').forEach(e => { e.style.zoom = ''; e.style.width = ''; e.style.whiteSpace = ''; });
   }
   // the stacked layout, or the side layout when its picture is clearly bigger (and the words still read at full size)
-  function fillCellBox(area) { fillPicture(area, [0.6, 0.7]); }
+  function fillCellBox(area) { fillPicture(area, area.querySelector('.fillin > .wside') ? [0.6, 0.7, 0.8] : [0.6, 0.7]); }
   // the picture rule (Tim, 5 Dec, night; replaces "40% of the card"): one picture with words either fills the height
   // beside the words (square and tall pictures) or the full width under them (wide pictures). Each layout is tried (under
   // the words; under them with the words nearer their own size; beside them at the widths given) and the one that meets
@@ -392,7 +413,7 @@
     const inn = area.querySelector(':scope > .fillin'), pic = [...inn.children].filter(e => e.matches(FILL_PIC));
     if (pic.length !== 1 || inn.children.length < 2) return;
     const A = slideRect(area); if (!A.w || !A.h) return;
-    const score = () => { const r = inkBox(pic[0]); return r ? { s: Math.min(1, Math.max(r.h / A.h, r.w / A.w)), a: r.w * r.h } : { s: 0, a: 0 }; };
+    const score = () => { const r = inkBox(pic[0].querySelector(':scope > .wvis') || pic[0]); return r ? { s: Math.min(1, Math.max(r.h / A.h, r.w / A.w)), a: r.w * r.h } : { s: 0, a: 0 }; };
     // each try lays the problem out and says whether it could (the side layout cannot when the words would be too small)
     const tries = [() => { unSide(area); fillBlocks(area); return true; }, () => { unSide(area); fillBlocks(area, 1, 1.2); return true; },
       () => { unSide(area); fillBlocks(area, 1, 1); return true; }]
@@ -590,14 +611,29 @@
       popEl.classList.add('ypcell');
       const grid = document.createElement(it.parentElement.tagName); grid.className = it.parentElement.className; grid.classList.add('ypgrid');
       const c = it.cloneNode(true); c.classList.remove('picked'); c.removeAttribute('id'); c.querySelectorAll('[id]').forEach(x => x.removeAttribute('id'));
-      c.style.width = it.offsetWidth + 'px'; c.style.height = it.offsetHeight + 'px'; c.style.margin = '0';
+      // its size as on the slide (a fill-mode box's own rule is height:auto!important, and its content is placed
+      // absolutely: without this the copy collapsed to a thin strip, Tim 6 Dec)
+      c.style.width = it.offsetWidth + 'px'; c.style.setProperty('height', it.offsetHeight + 'px', 'important'); c.style.margin = '0';
+      // the copied corner button would grow with the box and do nothing: the pop-up gets a small live one (popMenu)
+      c.querySelectorAll(':scope > .pm').forEach(x => x.remove()); c.classList.remove('ps-playing');
       grid.style.cssText = `display:block;width:${it.offsetWidth}px;margin:0;padding:0`; grid.appendChild(c);
       body.replaceChildren(grid);
+      // the problem fills the big view (Tim, 6 Dec): the copy takes the view's shape (wider or taller than on the slide),
+      // then grows its picture and words in it the way the slide fill does
+      body.style.transform = ''; popEl.hidden = false;
+      const bx = popEl.querySelector('.ypb'), bw = bx.clientWidth - 40, bh = bx.clientHeight - 24;
+      if (bw > 0 && bh > 0) {
+        let W = it.offsetWidth, H = it.offsetHeight;
+        if (W / H > bw / bh) H = Math.round(W * bh / bw); else W = Math.round(H * bw / bh);
+        c.style.width = W + 'px'; c.style.setProperty('height', H + 'px', 'important'); grid.style.width = W + 'px';
+        if (FILL && c.classList.contains('fillcell')) { try { fillCell(c); } catch (e) { } }
+      }
     }
     fitSvgs(body);
     const sec = secOf(cur), name = it.tagName === 'TEMPLATE' ? 'You Do' : (sec === 'Check' ? 'Check' : sec);
     popHead.querySelector('.ypt').textContent = `${name} ${pop + 1} of ${ts.length}`;
     popEl.hidden = false; popHead.hidden = false; document.body.classList.add('popopen');
+    popMenu(it.tagName === 'TEMPLATE' ? null : it);
     fitPop(); body.querySelectorAll('img').forEach(im => { if (!im.complete) im.addEventListener('load', fitPop, { once: true }); });
     if (pick !== pop) setPick(pop);
     redraw(); return true;
@@ -643,7 +679,34 @@
     popEl.hidden = false; popHead.hidden = false; document.body.classList.add('popopen');
     fitPop(); redraw(); return true;
   }
+  /* the big view of a box: a SMALL corner button in the box's top-right corner (Tim, 6 Dec), outside the scaled copy so
+     it keeps its size. Its buttons are the box's own corner menu (Steps, Answer, Easier, Same, Harder, Practice,
+     Feedback): a touch closes the big view and runs that button on the slide's box. */
+  const POPM = 34;                          // its size on screen (px)
+  let popM = null, popSrc = null;
+  function popMenu(src) {
+    if (popM) { popM.remove(); popM = null; }
+    popSrc = src; const orig = src && src.querySelector(':scope > .pm'); if (!orig || !orig.querySelector('.pm-g [data-pm]')) return;
+    popM = orig.cloneNode(true); popM.removeAttribute('id');
+    popM.className = 'pm pm-pop pm-at-l'; popM.style.cssText = `--pmu:${(POPM / 46 / (scale || 1)).toFixed(4)}`;      // the stage is scaled: POPM screen px
+    popM.querySelector('.pm-b').onclick = e => { e.stopPropagation(); const o = !popM.classList.contains('open'); popM.classList.toggle('open', o); popM.querySelector('.pm-b').setAttribute('aria-expanded', String(o)); };
+    popM.querySelectorAll('.pm-g [data-pm]').forEach(b => b.onclick = e => {
+      e.stopPropagation(); const k = b.dataset.pm, t = orig.querySelector(`.pm-g [data-pm="${k}"]`);
+      closePop(); if (t) t.click(); });
+    popEl.querySelector('.ypb').appendChild(popM);
+  }
+  function placePopMenu() {
+    if (!popM) return;
+    const c = popEl.querySelector('.ypi .ypgrid > *'), bx = popEl.querySelector('.ypb'); if (!c) return;
+    const r = c.getBoundingClientRect(), b = bx.getBoundingClientRect();
+    const z = scale || 1; popM.style.setProperty('--pmu', (POPM / 46 / z).toFixed(4));
+    popM.style.top = Math.max(4, (r.top - b.top) / z + 6) + 'px'; popM.style.left = Math.min(b.width / z - POPM / z - 4, (r.right - b.left) / z - POPM / z - 6) + 'px';
+    // the box's content keeps clear of it (--pmw is in the box's own px)
+    const k = r.width / (c.offsetWidth || 1); c.style.setProperty('--pmw', Math.round((POPM + 8) / (k || 1)) + 'px');
+  }
+  popEl.addEventListener('click', e => { if (popM && popM.classList.contains('open') && !e.target.closest('.pm')) popM.classList.remove('open'); });
   function closePop(quiet) {
+    if (popM) { popM.remove(); popM = null; popSrc = null; }
     if (pop < 0) return false;
     pop = -1; popEl.hidden = true; popHead.hidden = true; document.body.classList.remove('popopen'); popEl.classList.remove('yppic', 'ypgen'); popHead.classList.remove('yppic', 'ypgen');
     popHead.querySelectorAll('.ypgtools').forEach(x => x.remove());
@@ -669,6 +732,7 @@
       const g = body.firstElementChild; if (!g) return;
       const k = Math.min(2.6, (box.clientWidth - 40) / g.offsetWidth, (box.clientHeight - 24) / g.offsetHeight);
       body.style.transform = `translate(${Math.max(0, (box.clientWidth - g.offsetWidth * k) / 2)}px, ${Math.max(0, (box.clientHeight - g.offsetHeight * k) / 2)}px) scale(${k})`;
+      placePopMenu();
       return;
     }
     const k = Math.min(1, (box.clientHeight - 12) / body.scrollHeight);
@@ -1695,7 +1759,13 @@
       if (fr && fr.bottom > b.top + 8 && fr.top < b.bottom - 8) { followHold = 0; return; }
       if (performance.now() < followHold) return;
       focusSheet(sheetSpotAt(b.top + b.height * 0.4)); }, 120); });
-  $('sheet').addEventListener('click', e => { if (tool === 'point') focusSheet(sheetSpotAt(e.clientY, e.clientX)); });
+  // a tap on a problem focuses it and zooms in to it; a tap on the problem that is already focused (problem 1 when the
+  // PDF view opens on it, or after zooming out) zooms in to it again (Tim, 6 Dec: "clicking the first problem does not
+  // focus or magnify it")
+  $('sheet').addEventListener('click', e => { if (tool !== 'point' || e.target.closest('.pm')) return;
+    const m = sheetSpotAt(e.clientY, e.clientX); if (!m) return;
+    if (sheetQ && sheetQ.q === m.q && sheetQ.p === m.p && document.querySelector('.sfocus')) { const A = window.AwsajAplus; if (A && A.refocus) A.refocus(); return; }
+    focusSheet(m); });
   async function loadSheet() {
     if (sheetLoaded) return; sheetLoaded = true;
     const box = $('sheet');

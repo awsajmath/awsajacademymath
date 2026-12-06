@@ -30,6 +30,8 @@
 body.fill .fillcell.pm-host-cell>.fillarea{right:calc(var(--pmw, 0px) + 10px)}
 body:not(.fill) .pm-host-cell{padding-right:calc(var(--pmw, 0px) + 10px)}
 .pm-host-cell.pm-host-cell>.wtag{right:calc(var(--pmw, 0px) + 6px)}
+/* the big view of a box (player.js popMenu): small, in the box's top-right corner, above the scaled copy */
+.pm.pm-pop{z-index:20}
 /* a You Do list row: at the row's right end */
 .pm.pm-row{position:relative;flex:none;margin-left:auto;align-self:center}
 /* the PDF view: the problem's top-right corner on its page, or beside the page */
