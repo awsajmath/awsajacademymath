@@ -82,6 +82,12 @@ p.choices.lets5 .ch.cl5 { width: calc(var(--ah) * .8 * var(--k)); height: calc(v
 .knote.kn5 { position: static; align-self: flex-end; flex: none; margin: 0.5mm 0 0.5mm auto; width: max-content; }
 p.chl5 .ch.kc { border: 0.9mm solid #c62828 !important; border-radius: 4mm; color: #c62828; }
 p.choices.lets5 .ch.cl5.kc { border-radius: 50%; color: #c62828; }
+/* Tim, 5 Dec night (white space above the problems): the standard chip sits on the prompt's line, top right, and a
+   picture sits right under the prompt, so the height goes to the pictures (assessment_space.py does the same to built
+   pages) */
+.qh > .ccss.qc { float: right; display: inline-block; font: 700 7.5pt Andika, sans-serif; color: #3d4752; background: #eef2f7;
+  border: 0.7px solid #9aa6b2; border-radius: 1.5mm; padding: 0.2mm 1.3mm; line-height: 1.25; white-space: nowrap; margin: 1mm 0 0.5mm 2.5mm; }
+.cell > .vis, .cell > .pw > .vis { align-items: flex-start; } .cell > .vis { margin-top: 0; }
 .ccssl { text-align: right; line-height: 1; margin: 0.4mm 0 0.6mm; flex: none; }
 .ccssl .ccss { display: inline-block; font: 700 7.5pt Andika, sans-serif; color: #3d4752; background: #eef2f7; border: 0.7px solid #9aa6b2;
   border-radius: 1.5mm; padding: 0.2mm 1.3mm; line-height: 1.25; white-space: nowrap; }
@@ -598,7 +604,10 @@ def cell(it, n, idx, key=False):
     m = re.match(r'(<div data-q="[^"]*" class="[^"]*"[^>]*>)', c)
     if 'class="cband"' in c[:400]:
         c = c.replace('<div class="cband">', f'<div class="cband"><span class="ccss" style="float:right;margin:0 0 0 2mm">{code}</span>', 1)
+    elif m and '<div class="qh">' in c and not key:   # on the prompt's line, top right (Tim, 5 Dec night)
+        c = c.replace('<div class="qh">', f'<div class="qh"><span class="ccss qc">{code}</span>', 1)
     elif m and re.search(r'<div class="qh">.*?</div>', c, flags=re.S):
+        # a key: first under the prompt (the answer note goes beside it), then moved onto the prompt line below
         c = re.sub(r'(<div class="qh">.*?</div>)', lambda mm: mm.group(1) + tag, c, count=1, flags=re.S)
     elif m:
         c = m.group(1) + tag + c[m.end():]
@@ -619,6 +628,13 @@ def cell(it, n, idx, key=False):
         if it['kind'] == 'choice':
             right = {x.lower() for x in [it['answer']] + it['accept']}
             c = CF.mark_right(c, lambda x: plain(x).replace(' / ', '/').lower() in right)
+        if m and tag in c and '<div class="qh">' in c:
+            # as on the paper: the chip on the prompt's line; the red answer note keeps the line under the prompt to
+            # itself (.ccssl.kline, answer_boxes.KEY_CSS), never over the answer boxes
+            kn = re.search(r'<div class="knote">(?:(?!</div>).)*</div>' + re.escape(tag), c, flags=re.S)
+            if kn: c = c.replace(kn.group(0), '<div class="ccssl kline">' + kn.group(0)[:-len(tag)] + '</div>', 1)
+            else: c = c.replace(tag, '', 1)
+            c = c.replace('<div class="qh">', f'<div class="qh"><span class="ccss qc">{code}</span>', 1)
     return c
 
 
