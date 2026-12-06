@@ -5,7 +5,8 @@
    - ?fs=1 marks the new tab: it shows "Tap to go full screen" (browsers only go full screen on a tap).
    - The lesson player's toolbar has its own Full screen button (simplebar.js), which calls AwsajFullLink.open(); a page
      with its own toolbar button marks it data-fulllink (pd-mode.html); every other page gets a small icon-only link in
-     the bottom-right corner (44 px target, tooltip "Open full screen in a new tab"), above the site's Feedback pill.
+     the bottom-LEFT corner (Tim, 6 Dec; 44 px target, tooltip "Open full screen in a new tab"), above the home page's PD
+     buttons when they show. In the lesson player the button sits at the foot of the left pen rail (aplus.js).
    - The player also carries the open tool and its set-up values (#...&tool=K&tcfg=JSON) and opens it again.
    - Pages that keep their view in localStorage list those keys with AwsajFullLink.keepKeys([...] or a RegExp): the link
      carries them (?st=, base64url JSON) and this file writes them back BEFORE the page reads them (load this file first).
@@ -120,22 +121,24 @@
     const b = document.createElement('button'); b.type = 'button'; b.id = 'awFullLink';
     b.title = TIP; b.setAttribute('aria-label', TIP);
     b.innerHTML = ICON;
-    b.style.cssText = 'position:fixed;right:10px;bottom:10px;z-index:2147483000;width:44px;height:44px;display:flex;align-items:center;justify-content:center;' +
+    b.style.cssText = 'position:fixed;left:10px;bottom:10px;z-index:2147483000;width:44px;height:44px;display:flex;align-items:center;justify-content:center;' +
       'border-radius:12px;border:1.5px solid rgba(0,0,0,.25);background:rgba(255,255,255,.88);color:#1b1b1f;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.18);opacity:.75';
     const rest = P() ? '.75' : '.92'; b.style.opacity = rest;
     b.onmouseenter = () => { b.style.opacity = '1'; }; b.onmouseleave = () => { b.style.opacity = rest; };
     b.onclick = e => { e.stopPropagation(); open(); };
     document.body.appendChild(b); placeIcon(b);
   }
-  // above a bottom toolbar when one shows (the player's old bars) or the site's Feedback pill, else in the corner
+  // bottom-left (Tim, 6 Dec): above a bottom toolbar when one shows (the player's old bars) or the home page's PD buttons
+  // (PD slides, PD guides), else in the corner
   function placeIcon(b) {
     const bar = [...document.querySelectorAll('#bar, #apbar')].find(x => x.getClientRects().length && getComputedStyle(x).visibility !== 'hidden');
-    const fb = document.getElementById('sfbBtn'), fr = fb && fb.getClientRects().length ? fb.getBoundingClientRect() : null;
+    const fb = ['pdModeBtn', 'pdGuidesBtn'].map(id => document.getElementById(id)).find(x => x && x.getClientRects().length);
+    const fr = fb ? fb.getBoundingClientRect() : null;
     // a page zoomed out (the home page: html zoom 90%) still gets a 44 px target on screen
     const z = (parseFloat(getComputedStyle(document.documentElement).zoom) || 1) * (parseFloat(getComputedStyle(document.body).zoom) || 1);
     const s = Math.ceil(44 / Math.min(1, z)) + 'px'; b.style.width = s; b.style.height = s;
-    b.style.right = Math.round(10 / z) + 'px';
-    b.style.bottom = Math.round((bar ? bar.getBoundingClientRect().height + 10 : fr && fr.right > innerWidth - 70 ? innerHeight - fr.top + 8 : 10) / z) + 'px';
+    b.style.left = Math.round(10 / z) + 'px'; b.style.right = 'auto';
+    b.style.bottom = Math.round((bar ? bar.getBoundingClientRect().height + 10 : fr && fr.left < 70 ? innerHeight - fr.top + 8 : 10) / z) + 'px';
   }
   const replace = () => { const b = document.getElementById('awFullLink'); if (b) placeIcon(b); };
   addEventListener('resize', replace);
