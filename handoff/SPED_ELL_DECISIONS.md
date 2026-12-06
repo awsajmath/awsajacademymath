@@ -591,3 +591,7 @@ Then write the answer, 4. This goes to the Steps job's fractions models (MODELS.
 ## Pen colours (Tim, 6 Dec; small job, queued)
 
 The Pen uses the Magic color palette's colours plus black, in place of its current set. The swatches stay small.
+
+## Pictures fill the problem box (Tim, 6 Dec)
+
+In every problem box (slides, warm-ups, Checks and the big view), the picture takes up most of the box, large and centred. The question wording goes at the very top, or on the left when the box is wide. Choice cards and answer boxes grow with the picture. No big empty areas. On the PDF, the picture is as large as fits on one page.
