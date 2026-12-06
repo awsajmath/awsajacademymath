@@ -626,9 +626,10 @@ function MaIntervention() {
     React.createElement("div", { id: "maStrands", style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: 10 } },
       strands.map(x => React.createElement("button", { key: x.id, "data-strand": x.id, "aria-pressed": x.id === sid, onClick: () => choose(x.id), title: x.about || x.name,
         style: { minHeight: 104, borderRadius: 16, cursor: "pointer", fontFamily: "inherit", textAlign: "left", padding: "12px 14px", display: "flex", flexDirection: "column", gap: 6,
-          border: x.id === sid ? "3px solid var(--ink)" : "1px solid var(--line-2)", background: x.id === sid ? "var(--bg)" : "var(--paper)", color: "var(--ink)" } },
+          border: x.id === sid ? "3px solid var(--ink)" : "1px solid rgba(26,22,20,0.18)", background: maSC(x.id)[0], color: maSC(x.id)[1],
+          boxShadow: x.id === sid ? "inset 0 -3px 0 rgba(26,22,20,0.45)" : "0 1px 2px rgba(26,22,20,0.08)" } },
         React.createElement(MaIc, { n: x.icon, s: 26 }), React.createElement("b", { style: { fontSize: 17, lineHeight: 1.2 } }, x.name),
-        React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, x.rungs.reduce((a, r) => a + r.steps.filter(t => t.critical || t.connection).length, 0), " critical · ", nSteps(x), " in the full chain")))),
+        React.createElement("span", { style: { fontSize: 14, color: maSC(x.id)[1], opacity: 0.82 } }, x.rungs.reduce((a, r) => a + r.steps.filter(t => t.critical || t.connection).length, 0), " critical · ", nSteps(x), " in the full chain")))),
     s ? React.createElement(MaStrand, { s, by: d.by, pw: d.pw, draft: d.pw.draft })
       : React.createElement("p", { style: { fontSize: 15, color: "var(--ink-2)", margin: "12px 0 0" } }, "Choose a strand to see its ladder: one rung per grade, PK4 to Grade 5, with the lessons for each step."));
 }
@@ -685,7 +686,7 @@ function MaStrand({ s, by, pw, draft }) {
   }, [s.id, a]);
   return React.createElement("div", { id: "maStrand", "data-strand-view": s.id, style: { marginTop: 18 } },
     React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", margin: "0 0 4px" } },
-      React.createElement("h3", { style: { fontSize: 22, margin: 0, display: "flex", alignItems: "center", gap: 10 } }, React.createElement(MaIc, { n: s.icon, s: 24 }), s.name),
+      React.createElement("h3", { "data-strand-title": s.id, style: { fontSize: 22, margin: 0, display: "flex", alignItems: "center", gap: 10, background: maSC(s.id)[0], color: maSC(s.id)[1], borderRadius: 14, padding: "8px 16px" } }, React.createElement(MaIc, { n: s.icon, s: 24 }), s.name),
       React.createElement("span", { style: { fontSize: 15, color: "var(--ink-2)", marginRight: "auto" } }, "PK4 to Grade 5, low to high"),
       React.createElement("a", { href: "lessons/intervention/" + s.id + "/", "data-act": "strandpage", style: Object.assign({}, MA_B, { fontSize: 15 }) }, "Open this ladder as a page")),
     s.about && React.createElement("p", { style: { fontSize: 15, color: "var(--ink-2)", margin: "0 0 6px" } }, s.about),
@@ -867,6 +868,8 @@ const MA_DOM_COL = { CC: "#F6C96A", OA: "#F2A99F", NBT: "#B9D2AE", NF: "#DDB9D6"
 const MA_STR = { "counting-place-value": ["#1F6FB2", "Place Value", 1], "addition-subtraction": ["#C25A0C", "Add & Subtract", 2], "multiplication-division-operations": ["#7D3C98", "Mult & Div", 3],
   "fractions-decimals-percentages": ["#9A7D0A", "Fractions", 4], "measurement": ["#1E8449", "Measurement", 5], "geometry": ["#2C3E50", "Geometry", 6], "statistics-data": ["#117A65", "Statistics", 7],
   "operations-algebra": ["#9B2C55", "Ops & Algebra", 8] };
+// a strand's card colour [fill, ink] (lessons/intervention/pathway.js window.AwsajStrandCol: the grade cards' colours)
+const maSC = sl => (window.AwsajStrandCol || {})[sl] || ["var(--ll-strand)", "#fff"];
 const maEsc = x => String(x == null ? "" : x).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 // the unit's Checklist button (the pop-up is lessons/tests/assess.js; ticks are kept on this device only)
 function maCkBtn(key, items) {
@@ -1011,7 +1014,7 @@ function MaGradeLessons({ grade }) {
       h("h2", null, "This domain at a glance ", h("span", null, "· one square per lesson" + (B.main.length > 1 ? "; one unit ends before the next begins" : ""))),
       h("div", { className: "ll-grid", style: { gridTemplateColumns: "var(--ll-lab, 110px) repeat(" + N + ", minmax(0, 1fr))" } }, ...cells),
       B.main.length ? h("div", { className: "ll-key" },
-        strands.map(sl => h("span", { key: sl }, h("i", { className: "ll-sw", style: { background: "var(--ll-strand)" } }), strandLabel(sl) + ": the math strand " + (strands.length > 1 ? "of " + B.main.filter(id => (UN[id] || {}).strand_slug === sl).map(id => "Unit: " + UNm(id)).join(", ") : B.main.length > 1 ? "these units belong to" : "this unit belongs to") + " (one of " + Object.keys(MA_STR).length + ", PK4 to Grade 5)")),
+        strands.map(sl => h("span", { key: sl }, h("i", { className: "ll-sw", style: { background: maSC(sl)[0] } }), strandLabel(sl) + ": the math strand " + (strands.length > 1 ? "of " + B.main.filter(id => (UN[id] || {}).strand_slug === sl).map(id => "Unit: " + UNm(id)).join(", ") : B.main.length > 1 ? "these units belong to" : "this unit belongs to") + " (one of " + Object.keys(MA_STR).length + ", PK4 to Grade 5)")),
         h("span", null, h("i", { className: "ll-sw", style: { background: B.main.length > 1 ? "linear-gradient(90deg, " + B.main.map((id, i) => (MA_UCOL_HEX[UCOL[id]] || "#0F7C7A") + " " + Math.round(100 * i / B.main.length) + "% " + Math.round(100 * (i + 1) / B.main.length) + "%").join(", ") + ")" : MA_UCOL_HEX[UCOL[B.main[0]]] || "#0F7C7A" } }), "Unit: a set of lessons with its own pre-assessment and post-assessment; each unit has its own color"),
         oth.length ? h("span", null, h("i", { className: "ll-sw", style: { border: "2px dashed var(--ink-3)" } }), "Other lesson: a review, the end of an earlier unit, an early start on a later one, or a lesson not in a unit yet") : null) : null); };
   const timeline = h("div", { className: "ll-tl" }, weeks.map(W => h("section", { key: W.wk, className: "ll-wk" + (W.wk === wkNow ? " now" : ""), "data-week-block": W.wk },
@@ -1025,7 +1028,7 @@ function MaGradeLessons({ grade }) {
       h("header", { className: "ll-dh", "data-domain-bar": u.dom || "", style: { background: MA_DOM_COL[u.dom] || grade.tint || "var(--yellow)" } },
         h("div", { className: "k" }, kicker), h("h1", null, u.n),
         h("span", { className: "s", "data-block-summary": b }, wkRange(rows) + (hasUnits ? " · " + plural(B.main.length, "unit") : "") + " · " + plural(N, "lesson")),
-        strands.length && hasUnits ? h("span", { className: "ll-strands" }, strands.map(sl => h("span", { key: sl, className: "ll-strandchip", "data-strand-chip": sl }, strandLabel(sl)))) : null),
+        strands.length && hasUnits ? h("span", { className: "ll-strands" }, strands.map(sl => h("span", { key: sl, className: "ll-strandchip", "data-strand-chip": sl, style: { background: maSC(sl)[0], color: maSC(sl)[1] } }, strandLabel(sl)))) : null),
       enrich ? null : h("div", null,
         h("div", { className: "ll-pace", role: "tablist", "aria-label": "Pacing", "data-pace": pace }, ["Standard", "Priority", "Essential"].map(v => h("button", { key: v, type: "button", role: "tab", "data-pace-btn": v, "aria-selected": pace === v, onClick: () => setP(v) },
           v, h("i", null, " pacing"), " ", h("span", { "data-pace-count": v }, "· " + plural(maGradePlan(pg, v.toLowerCase(), LU, UN).blocks[b].rows.length, "lesson"))))),
