@@ -48,12 +48,9 @@
       // the WR4K sheets: the Weekly Pacing's own list, page thumbnails and hover preview (home/wsprev.js, the same code)
       else if (s.ws) body = `<div class="pwl-wsl" data-ws-lists>${window.AwsajWs ? window.AwsajWs.lists(s.ws) : ''}</div>`;
       return `<div class="pwl-sec" data-clip-sec="${esc(s.h)}" style="--tone:${tone}"><div class="pwl-sh">${esc(lab)}</div>${body}</div>`; };
-    const pk = c.pick && c.pick.check;   // not in the Weekly Pacing: picked by the agent (Tim, round 2), to check
-    return `<div class="pwl-ph"><div><small>${esc(c.sub || 'Weekly Pacing paperclip')}</small><b>${esc(title)}</b>${pk ? '<span class="pwl-check" data-pick-check title="Picked by the agent: this lesson is not in the grade level Weekly Pacing. Please check these links.">check</span>' : ''}</div><button type="button" class="pwl-x" data-pop-close aria-label="Close">×</button></div>` +
+    return `<div class="pwl-ph"><div><small>${esc(c.sub || 'Weekly Pacing paperclip')}</small><b>${esc(title)}</b></div><button type="button" class="pwl-x" data-pop-close aria-label="Close">×</button></div>` +
       `<div class="pwl-pb">${(c.notes || []).map(n => `<p class="pwl-note">${esc(n.replace(/ from the ▶ READY box above \([^)]*\)/, ' from its row on this page (Slides, Sheet, Print)'))}</p>`).join('')}${c.secs.map(sec).join('')}` +
-      (pk ? `<div class="pwl-pn pwl-pick"><b>Picked by agent, check.</b> This lesson is not in the grade level Weekly Pacing, so these links were matched from the site's own data. The lesson itself (Slides, Sheet, Print, extra practice) is on the row.` +
-        `<details><summary>Why these links</summary><ul>${(c.pick.why || []).map(w => `<li>${esc(w)}</li>`).join('')}</ul></details></div></div>`
-        : `<p class="pwl-pn">The same resources as this lesson's paperclip in the grade level Weekly Pacing (${esc(c.src || '')}). The lesson itself (Slides, Sheet, Print, extra practice) is on the row.</p></div>`);
+      `<p class="pwl-pn">${c.src ? `The same resources as this lesson's paperclip in the grade level Weekly Pacing (${esc(c.src)}). ` : ''}The lesson itself (Slides, Sheet, Print, extra practice) is on the row.</p></div>`;
   }
 
   // ---- one pop-up at a time, anchored to its button
@@ -116,7 +113,7 @@
           : `<span class="ll-b ll-off" data-hw-lesson="${esc(l.path)}" aria-disabled="true" title="Homework: coming">${ic('sheet', 18)}HW · coming</span>`) +
         (ctx.parts ? `<button type="button" class="ll-b" data-parts="${esc(l.path)}" data-grade="${r.grade}" aria-haspopup="dialog" title="Parts: warm-up, lesson, exit ticket, homework, practice, assessment">${ic('parts', 18)}Parts</button>`
           : `<a class="ll-b" data-parts="${esc(l.path)}" data-parts-link data-grade="${r.grade}" href="${esc(partsHref(root, l.path))}" target="_blank" rel="noreferrer" title="Parts: warm-up, lesson, exit ticket, homework, practice, assessment (opens the home page's Parts for this lesson)">${ic('parts', 18)}Parts</a>`) +
-        (n ? `<button type="button" class="ll-b pwl-clip${c.pick ? ' pick' : ''}" data-clip="${esc(k)}"${c.pick ? ' data-clip-pick="1"' : ''} aria-haspopup="dialog" aria-expanded="false" aria-label="Paperclip: ${n} outside resources${c.pick ? ', picked by agent, check' : ''}" title="Paperclip: the White Rose files, Twinkl, IXL and worksheets for this lesson (${n})${c.pick ? '. Picked by the agent, not in the Weekly Pacing: check' : ''}">${ic('clip', 18)}<b>${n}</b>${c.pick ? '<i class="pwl-check">check</i>' : ''}</button>`
+        (n ? `<button type="button" class="ll-b pwl-clip" data-clip="${esc(k)}" aria-haspopup="dialog" aria-expanded="false" aria-label="Paperclip: ${n} outside resources" title="Paperclip: the White Rose files, Twinkl, IXL and worksheets for this lesson (${n})">${ic('clip', 18)}<b>${n}</b></button>`
           : `<span class="ll-b pwl-clip ll-off" data-clip-none="${esc(k)}" aria-disabled="true" title="No outside resources for this lesson in the grade level Weekly Pacing yet">${ic('clip', 18)}<b>0</b></span>`);
       return `<div class="ll-ls" data-lesson-row="${esc(id)}">${t}<div class="ll-lb">${b}</div></div>`;
     };
