@@ -700,7 +700,11 @@ def build(L, youdo=None, extra=None, exits=None):
     S.append(slide("Check", bar("Check answers", T, "Check") + f'<div class="cgrid">{check_cells(True)}</div>', notes_text(do="Students tick their answers.")))
     # learn
     I = L["intro"]
-    chips = "".join(f'<div class="chip"><b>{esc(k["w"])}</b> = {esc(k["m"])}'
+    # vpics (rewrite-wordprob, Tim 6 Dec): a small picture FIRST, then the word, for lessons that give one per word
+    vp = I.get("vpics") or {}
+    chips = "".join(f'<div class="chip">'
+                    + (f'<span class="vpic" style="display:inline-block;vertical-align:middle;width:96px;height:58px;margin-right:12px">{vp[k["w"]]}</span>' if vp.get(k["w"]) else "")
+                    + f'<b>{esc(k["w"])}</b> = {esc(k["m"])}'
                     + (f'<div class="arw"><span lang="ar" dir="rtl">{esc(k["ar"])}</span> <i>({esc(k["tr"])})</i></div>' if k["ar"] else "")
                     + '</div>' for k in key_words(L))
     chips = ('<style>.chip .arw{margin:6px 0 0 4px;font-size:30px;color:#1E6F66}.chip .arw span{font-family:"Noto Naskh Arabic","Geeza Pro",'

@@ -36,9 +36,9 @@ L = dict(
         dict(q=f'<p class="big">52 + {SBOX} = 60</p>', a="8", slide="52 + ___ = 60"),
     ],
     intro=dict(
-        vocab=[("altogether", "the whole: add"), ("left / difference", "a part: subtract"), ("efficient", "quick, with few steps")],
+        vocab=[("whole", "all of it"), ("part", "a piece of the whole"), ("efficient", "quick, with few steps")],
         svg=bm("?", [45, 32], W=300),
-        rule="Draw the bar. Know the parts? Add. Know the whole? Subtract. Then pick a quick way.",
+        rule="Read, Circle, Draw, Write, Solve.<br>? on the whole: add.<br>? on a part: subtract.<br>Then pick a quick way.",
         stem="___ is a part and ___ is a part, so I need to add.",
     ),
     ido=[
@@ -57,7 +57,7 @@ L = dict(
              work=frame("A. 34 red, 25 blue. How many altogether?") + frame("B. I had 50 dirhams. I spent 20 dirhams. How much is left?")
              + frame("C. What is the difference between 72 and 43?") + frame("A " + pick("+", "−") + " &nbsp; B " + pick("+", "−")) + frame("C " + pick("+", "−")),
              a="add · subtract · subtract",
-             notes="For each one ASK: 'Do we know the whole?' Partners point to the key words: altogether, left, difference. No calculating, just decide."),
+             notes="For each one ASK: 'Do we know the whole?' Partners draw a bar and point to the ?. No calculating, just decide."),
         dict(prompt="Factory A packs 37 boxes. B packs 28. C packs 16. Find how many altogether.", svg=bm("?", [37, 28, 16], W=360),
              work=OP() + eqn("37 {S} 28 {S} 16 = {B}"), a="Add: 81",
              notes="SAY: 'Three parts, so add.' Quick way: tens first, 30 + 20 + 10 = 60; ones 7 + 8 + 6 = 21; 60 + 21 = 81."),
@@ -101,33 +101,33 @@ L["guide"] = {
 <h4>Key model</h4><p>Bar model, then jumps for quick methods (+30 then −1, −20 then +1).</p>
 <h4>Avoid</h4><p>Teaching a new method. This step chooses between methods already known.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, length, multiply, shapes.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>“Altogether” means add.</li><li>“Difference” means subtract.</li><li>A missing part: 52 + ___ = 60.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>? on the whole of a bar: add.</li><li>? on a part or the gap: subtract.</li><li>A missing part: 52 + ___ = 60.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot add and subtract 2-digit numbers accurately, stop. Run the instructional assistant pre-teach (25 + 17; difference of 72 and 43) first.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>altogether</b> = the whole: add</li><li><b>left / difference</b> = a part: subtract</li><li><b>efficient</b> = quick, few steps</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = a piece of the whole</li><li><b>efficient</b> = quick, few steps</li></ul>
 <h4>Teacher words</h4><ul><li>“Do you know the whole? Which parts do you know?”</li><li>“Which operation? How do you know?”</li><li>“Is there a quicker way?”</li></ul>
-<h4>Routine</h4><p>Read it, bar it, say the operation, choose the method, solve, check.</p>""",
+<h4>Routine</h4><p>Read, Circle, Draw, Write, Solve. Name the bar: Put together, Take away or Compare. Choose a quick method, then check. End with “Why? Point to ...”.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Read the problem; find the numbers and the question.</li><li>Draw the bar: whole or parts?</li><li>Choose + or −.</li><li>Choose a quick method.</li><li>Solve and check.</li></ol>
 <h4>Watch for</h4><ul><li><b>Wrong operation:</b> “Draw the bar. Do you know the whole or the parts?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A points on the bar to the whole or the gap; B says the operation and why.</p>
-<h4>Watch for</h4><ul><li><b>“More” means add (Filip and Nijah):</b> “Who has more? Is the answer the bigger or smaller bar?”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Adds because of the word “more” (Filip and Nijah):</b> “Who has more? Is the answer the bigger or smaller bar?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and number lines out.</p>
 <h4>Skip if overloaded</h4><p>Protect: choose the operation from a bar and solve one step. Leave the ★★★ two-step problems until one-step decisions are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>46 + 37 = 83 with a bar. Shows: chooses the operation from “altogether” and the bar.</li><li>65 − 19: −20 then +1 = 46. Shows: an efficient method.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>46 + 37 = 83 with a bar. Shows: chooses the operation from the bar.</li><li>65 − 19: −20 then +1 = 46. Shows: an efficient method.</li></ul>
 <h4>Show call</h4><p>Show one bar with the whole known and one with the parts known. “Add or subtract? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is a part and ___ is a part, so I need to add.” “___ is the whole and ___ is a part, so I need to subtract.”</p><h4>Support</h4><p>Bar model strips, base 10 and number lines.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a paper circle cut into quarters, a ruler and a box on the table.")
 L["learn_guide"] = _gd(point="The bar shows the operation: whole known, subtract; parts known, add.",
-                       ell="Pre-teach: altogether, left, difference, efficient. Point to the whole and parts while saying them.",
+                       ell="Pre-teach: whole, part, efficient. Show the bar picture first, then say the word.",
                        student="“___ is a part and ___ is a part, so I need to add.” Choral, partner, alone.",
                        tier2="Keep a decision card on the desk: Bar it. Add or subtract? Quick way?")
 for p, g in zip(L["prereq"], [
-    _gd(point="Altogether means add.", say="“Altogether means all of it.”",
+    _gd(point="Put together: the ? is the whole, so add.", say="“Where is the ? on the bar?”",
         ell="Gesture: two hands come together for “altogether”.",
         tier2="Push two piles of counters together.",
-        watch="Circling subtract. Response: “Altogether: put them together.”"),
-    _gd(point="Difference means subtract.", say="“How far apart are they?”",
+        watch="Circling subtract. Response: “Point to the ?. Is it the whole?”"),
+    _gd(point="Compare: the ? is the gap, so subtract.", say="“How far apart are they?”",
         ell="Gesture: two hands apart for “difference”.",
         tier2="Two towers of cubes: how many more in the tall one?",
         watch="Circling add. Response: “Difference: compare, take away.”"),
@@ -140,7 +140,7 @@ for p, g in zip(L["prereq"], [
 for p, g in zip(L["ido"], [
     _gd(point="Parts known: add.", say="“Do we know the whole or the parts?”",
         student="“67 is a part and 28 is a part, so I need to add.”",
-        ell="Teach “total” = altogether. Point to the ? on the whole.",
+        ell="Show the bar first. Point to the ? on the whole.",
         tier2="Use base 10 for 67 + 28.",
         steps="1. Read. 2. Bar it: ? is the whole. 3. Add. 4. Quick way: + 30 − 2.",
         watch="Subtracting because 28 is smaller. Response: “Where is the ? Is it the whole?”"),
@@ -158,9 +158,9 @@ for p, g in zip(L["wedo"], [
         tier2="Two cube towers: 56 and a shorter one.",
         watch="Adding 56 + 18 because of “more”. Response: “Nijah has less. Nijah's bar is shorter.”"),
     _gd(point="Decide the operation only.", say="“Whole or part? Add or subtract?”",
-        ell="Partners read each line and point to the key word.",
+        ell="Partners read each line and draw a quick bar.",
         tier2="Forced choice: hold up + or − cards.",
-        watch="Choosing add for “difference”. Response: “Difference: how far apart. Subtract.”"),
+        watch="Choosing add for “difference”. Response: “Draw 2 bars. Point to the gap.”"),
     _gd(point="Three parts: add.", say="“Three parts make the whole.”",
         student="“37, 28 and 16 are parts, so I add.”",
         ell="Frame: “Altogether there are ___ boxes.”",
@@ -175,22 +175,22 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(point="Parts known: add.",
         steps="1. Read. 2. Find the ? on the bar. 3. Circle add. 4. Add.",
-        tell="“The ? is on the whole. That means add.”",
+        tell="“The ? is on the whole, so we add.”",
         ell="Frame: “45 is a part and 32 is a part, so I add.”",
         tier2="Base 10 for 45 + 32.",
         watch="Circling subtract. Response: “Where is the ? Top or bottom?”"),
     _gd(point="Whole known: subtract.",
         steps="1. Read. 2. 80 is the whole. 3. Circle subtract. 4. 80 − 35.",
-        tell="“Left means a part. Subtract from the whole.”",
+        tell="“80 is the whole. The ? is a part.”",
         ell="Frame: “80 is the whole, so I subtract.”",
         tier2="Count back on a number line: 80, 50, 45.",
         watch="Writing 115. Response: “Can the part be bigger than 80?”"),
-    _gd(point="Key words tell the operation.",
-        steps="1. Read the question. 2. Find the key words. 3. Whole or part? 4. Circle.",
-        tell="“In total: add. Eaten and how much more: subtract.”",
-        ell="Pre-teach “in total” = altogether and “how much more” = difference. Point to the key words before circling.",
+    _gd(point="The bar tells the operation, not one word.",
+        steps=["Read each story two times.", "Draw a quick bar.", "Find the ? on the bar.", "Circle + or −.", "Why? Point to the ? on each bar."],
+        tell="“Draw the bar. Where is the ?”",
+        ell="Pre-teach “in total” and “how much more” with a bar picture. Point to the ? before circling.",
         tier2="Give + and − cards to hold up; read each line aloud.",
-        watch="Circling + for C because of “more”. Response: “How much more means the difference. Subtract.”"),
+        watch="Circling + for C because of “more”. Response: “Draw 2 bars. The ? is the gap.”"),
     _gd(point="Further than: the longer bar. Add.",
         steps="1. Car A is 45. 2. Car B is 26 more. 3. Add.",
         tell="“Car B goes further: its bar is longer.”",
@@ -218,17 +218,17 @@ for p, g in zip(L["youdo"], [
         reveals="Whether the student keeps the order of steps."),
     _gd(point="Combine, then compare.",
         steps="1. Green + blue. 2. 20 fewer: subtract 20. 3. Write yellow.",
-        tell="“Fewer means less. Subtract.”",
+        tell="“Yellow's bar is 20 shorter.”",
         ell="Teach “fewer” = less. Frame: “There are ___ yellow.”",
         tier2="Draw 2 bars: green and blue together, yellow shorter by 20.",
         watch="Stopping at 77. Response: “That is green and blue. What about yellow?”",
         reveals="Finds the first step of a multi-step problem."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Altogether: parts known, add.",
-        ell="Read aloud. Point to “altogether”.",
+    _gd(point="Put together: parts known, add.",
+        ell="Read aloud. Point to the ? on the bar.",
         tier2="Give the bar with the parts already labeled.",
-        watch="Subtracting. Response: “Altogether: is the ? the whole?”",
+        watch="Subtracting. Response: “Is the ? the whole?”",
         reveals="Chooses the operation from the words and the bar."),
     _gd(point="An efficient method.",
         ell="Frame: “19 is nearly 20.”",
@@ -266,7 +266,7 @@ _up(L, {
             dict(intro="In this problem a baker sells cookies.", tools=[BMT(64, [26, 38]), NLJ(64, (64, 44, "−20"), (44, 38, "−6"))])],
     "wedo": [dict(intro="In this problem Filip has more than Nijah.", steps=["Filip's bar is longer: 56.", "Nijah's bar is shorter by 18.", "56 − 18 = 38 dirhams."],
                   tools=[CMPB("Filip", 56, "Nijah", "?", 18)]),
-             dict(intro="In this problem we decide for 3 stories.", steps=["Altogether: add.", "Left: subtract.", "Difference: subtract."]),
+             dict(intro="In this problem we decide for 3 stories.", steps=["Draw a bar for each story.", "Find the ? on each bar.", "? on the whole: circle +.", "? on a part: circle −.", "Why? Point to the ? on each bar."]),
              dict(intro="In this problem 3 factories pack boxes.", steps=["3 parts: add.", "Tens: 30 + 20 + 10 = 60.", "Ones: 7 + 8 + 6 = 21.", "60 + 21 = 81."], tools=[BMT(81, [37, 28, 16])]),
              dict(intro="In this problem we add 29 a quick way.", steps=["29 is nearly 30.", "62 + 30 = 92.", "Take 1 back: 91."], tools=[NLJ(62, (62, 92, "+30"), (92, 91, "−1"))])],
     "youdo": [dict(intro="In this problem Mo scores points 2 times.", tools=[BMT(77, [45, 32])]),
@@ -281,13 +281,14 @@ _up(L, {
              dict(intro="In this problem we subtract 19 a quick way.", steps=["65 − 20 = 45.", "Add 1 back: 46."])],
 }, WARM4, "In this lesson we will decide: add or subtract? Then we choose a quick way to work it out.",
    "Make a ten: 7 + 3 + 5; share 18 counters onto 2 plates; build both numbers with base 10; count in 5s 4 times.",
-   learn=dict(intro="In this part we learn 3 words: altogether, left or difference, efficient.",
+   learn=dict(intro="In this part we learn 3 words: whole, part, efficient.",
               point="The bar model shows what we know. Parts known: put them together (add). Whole known: take a part away (subtract)."))
 _k = dict(L["youdo"][2]["guide"].kw)
 _k.update(point="“How much more” compares 2 amounts: the difference. We take the smaller from the bigger, so subtract: 52 − 24.",
-          steps=["Read: how much MORE does Sara have?", "Draw 2 bars: Sara 52, Ben 24.", "The difference: subtract.", "Circle 52 − 24."],
-          tell="“How much more? Find the difference. The bigger number goes first.”",
-          ell="Frame: “I need to subtract because ___.” Point to “more” and the 2 bars.",
+          steps=["Read it two times.", "Circle 52 and 24.", "Draw a Compare bar.", "Find the ?: the gap.", "Circle 52 − 24.", "Why? Point to the gap."],
+          tell="“Draw 2 bars. The ? is the gap. The bigger number goes first.”",
+          ell="Frame: “I need to subtract because ___.” Point to the gap on the 2 bars.",
+
           tier2="Draw the 2 bars, or line up 2 cube towers and count the extra cubes.",
           watch="Circling 52 + 24 (“more” means add). Response: “Is the answer bigger than 52 or smaller?”")
 L["youdo"][2]["guide"] = _gd(**_k)
@@ -301,7 +302,7 @@ def _sup(p, concrete, visual, say, tools, ideas=None):
 ADD = lambda a, b: [f"Build {a} and {b} with rods and cubes.", "Push the 2 parts together: that is the whole.", "Count the rods, then the cubes."]
 SUB = lambda a, b: [f"Build {a} (the whole) with rods and cubes.", f"Take away {b}.", "Count what is left."]
 for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
-    (["Make 2 piles of counters: 6 and 4.", "Push them together: altogether is the whole.", "Putting together is add."], ["Draw a bar: parts 6 and 4, whole ?."], "“Altogether means the whole. We add.”", [BMT("?", [6, 4])]),
+    (["Make 2 piles of counters: 6 and 4.", "Push them together: the whole.", "The ? is the whole: add."], ["Draw a bar: parts 6 and 4, whole ?."], "“The ? is the whole. We add.”", [BMT("?", [6, 4])]),
     (["Build towers of 9 and 5 cubes.", "Stand them side by side.", "The extra cubes are the difference: take away."], ["Draw 2 bars, 9 and 5.", "Mark the gap: that is the difference."], "“The difference is how far apart. We subtract.”", [CMPB("tall tower", 9, "short tower", 5)]),
     (["Put 52 on a bead string or with rods and cubes.", "Add cubes one at a time to 60: count them.", "8 cubes."], ["Number line 50 to 60.", "Jump from 52 to 60: 8."], "“52 and 8 make 60.”", [NLJ(52, (52, 60, "+8")), {"k": "tenframe", "count": 2}]),
     (ADD(67, 28), ["Draw the bar: ? on top, 67 and 28 below.", "Number line: 67 + 30 = 97, back 2 = 95."], "“Parts known: add. 28 is nearly 30.”", [BMT("?", [67, 28]), NLJ(67, (67, 97, "+30"), (97, 95, "−2"))]),
@@ -311,14 +312,15 @@ for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     (ADD(37, 28) + ["Then add 16 more."], ["Draw a bar: ? on top, 37, 28 and 16 below.", "Tens: 60. Ones: 7 + 8 + 6 = 21. 60 + 21 = 81."], "“3 parts make the whole: add.”", [BMT("?", [37, 28, 16])]),
     (["Build 62.", "Add 3 rods (30): 92.", "Take 1 cube away: 91."], ["Number line from 62.", "Jump +30 to 92, back 1 to 91."], "“29 is 1 less than 30.”", [NLJ(62, (62, 92, "+30"), (92, 91, "−1"))]),
     (ADD(45, 32), ["Draw the bar: ? on top, 45 and 32 below.", "Tens 70, ones 7: 77."], "“Parts known: add.”", [BMT("?", [45, 32])]),
-    (SUB(80, 35), ["Draw the bar: 80 on top, 35 and ?.", "Count back 30 to 50, then 5 to 45."], "“Eaten means some go away: subtract.”", [BMT(80, [35, "?"]), NLJ(80, (80, 50, "−30"), (50, 45, "−5"))]),
+    (SUB(80, 35), ["Draw the bar: 80 on top, 35 and ?.", "Count back 30 to 50, then 5 to 45."], "“80 is the whole. Find the part left.”", [BMT(80, [35, "?"]), NLJ(80, (80, 50, "−30"), (50, 45, "−5"))]),
     (["Build towers: Sara 52, Ben 24 (rods and cubes).", "Line them up. Count Sara's extra: 28."], ["Draw 2 bars: Sara 52, Ben 24.", "The gap is the difference: 52 − 24."], "“How much more: find the difference. Subtract.”", [CMPB("Sara", 52, "Ben", 24)]),
-    (["Lay a 45 cm string for Car A.", "Add 26 cm more for Car B.", "Measure Car B: 71."], ["Draw Car A 45 and a longer Car B bar.", "Car B = 45 + 26 = 71."], "“Further means longer: add.”", [CMPB("Car A", 45, "Car B", "?", 26), NLJ(45, (45, 65, "+20"), (65, 71, "+6"))]),
-    (["Show 92 dh with 10 dh and 1 dh coins.", "Pay 40 dh, get 1 dh back.", "Count what is left: 53 dh."], ["Draw the bar: 92 on top, 39 and ?.", "92 − 40 = 52, + 1 = 53."], "“Spending takes money away: subtract.”", [BMT(92, [39, "?"]), NLJ(92, (92, 52, "−40"), (52, 53, "+1"))]),
+    (["Lay a 45 cm string for Car A.", "Add 26 cm more for Car B.", "Measure Car B: 71."], ["Draw Car A 45 and a longer Car B bar.", "Car B = 45 + 26 = 71."], "“Car B's bar is longer: add.”", [CMPB("Car A", 45, "Car B", "?", 26), NLJ(45, (45, 65, "+20"), (65, 71, "+6"))]),
+    (["Show 92 dh with 10 dh and 1 dh coins.", "Pay 40 dh, get 1 dh back.", "Count what is left: 53 dh."], ["Draw the bar: 92 on top, 39 and ?.", "92 − 40 = 52, + 1 = 53."], "“92 is the whole. Find the part left.”", [BMT(92, [39, "?"]), NLJ(92, (92, 52, "−40"), (52, 53, "+1"))]),
     (["Build 58.", "Add 2 rods: 78.", "Take 1 cube away: 77."], ["Number line from 58.", "Jump +20 to 78, back 1 to 77."], "“19 is 1 less than 20.”", [NLJ(58, (58, 78, "+20"), (78, 77, "−1"))]),
     (["Build 24.", "Add 5 rods: 74.", "Take away 15: 59."], ["Number line from 24.", "Jump +50 to 74, then −15 to 59."], "“Do the steps in order.”", [NLJ(24, (24, 74, "+50"), (74, 59, "−15"))]),
-    (["Make towers: green 31 and blue 46. Join them: 77.", "Build a yellow tower 20 shorter: 57."], ["Draw a bar: green and blue together 77.", "Draw yellow 20 shorter: 77 − 20 = 57."], "“Fewer means less: subtract 20.”", [BMT("?", [31, 46]), CMPB("green and blue", 77, "yellow", "?", 20)]),
-    (ADD(46, 37), ["Draw the bar: ? on top, 46 and 37.", "40 + 30 = 70, 6 + 7 = 13: 83."], "“Altogether: add.”", [BMT("?", [46, 37])]),
+    (["Make towers: green 31 and blue 46. Join them: 77.", "Build a yellow tower 20 shorter: 57."], ["Draw a bar: green and blue together 77.", "Draw yellow 20 shorter: 77 − 20 = 57."], "“Yellow's bar is 20 shorter.”", [BMT("?", [31, 46]), CMPB("green and blue", 77, "yellow", "?", 20)]),
+    (ADD(46, 37), ["Draw the bar: ? on top, 46 and 37.", "40 + 30 = 70, 6 + 7 = 13: 83."], "“The ? is the whole: add.”"
+, [BMT("?", [46, 37])]),
     (["Build 65.", "Take away 2 rods: 45.", "Give back 1 cube: 46."], ["Number line from 65.", "Jump −20 to 45, then +1 to 46."], "“We took 1 too many, so give 1 back.”", [NLJ(65, (65, 45, "−20"), (45, 46, "+1"))]),
 ]):
     _sup(p, *s)
@@ -479,3 +481,28 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 65 − 20 with your number cards.', choices=[44, 45, 46], answer=45, correct_when='Shows 45 (the number cards): 45 · 45 + 1 = 46', tool={'k': 'numberline', 'from': 40, 'to': 70, 'open': True, 'jumps': [[65, 45, '−20'], [45, 46, '+1']]}),
     ],
 })
+
+# ---------- rewrite-wordprob (Tim, 6 Dec, mockup rewrite-2): Read, Circle, Draw, Write, Solve with the schema name,
+# one action per line, ending with a Why prompt answered by pointing; Learn words with a picture first ----------
+import defs._wordprob as WP  # noqa: E402
+_R = lambda *xs: ["Read it two times."] + list(xs)
+WP.rcdws(L, {
+    "youdo": [("Put together", "45 + 32 = ? · ? = 77"), ("Take away", "80 − 35 = ? · ? = 45"), None,
+              ("Compare", "45 + 26 = ? · ? = 71")],
+    "exit": [("Put together", "46 + 37 = ? · ? = 83")],
+}, {
+    ("ido", 0): dict(steps=_R("Circle 67 and 28.", "Draw a Put together bar.", "Write 67 + 28 = ?",
+                              "Add 30: 67 + 30 = 97.", "Take 2 back: 97 − 2 = 95.", "Why? Point to the whole.")),
+    ("ido", 1): dict(steps=_R("Circle 64 and 26.", "Draw a Take away bar.", "Write 64 − 26 = ?",
+                              "Take 20: 64 − 20 = 44.", "Take 6: 44 − 6 = 38.", "Why? Point to the missing part.")),
+    ("wedo", 0): dict(steps=_R("Circle 56 and 18.", "Draw a Compare bar.", "Write 56 − 18 = ?",
+                               "Solve: 56 − 18 = 38.", "Check: 38 + 18 = 56.", "Why? Point to Nijah's shorter bar.")),
+    ("wedo", 2): dict(steps=_R("Circle 37, 28 and 16.", "Draw a Put together bar.", "Write 37 + 28 + 16 = ?",
+                               "Add the tens: 30 + 20 + 10 = 60.", "Add the ones: 7 + 8 + 6 = 21.",
+                               "Solve: 60 + 21 = 81.", "Why? Point to the whole.")),
+    ("youdo", 4): dict(steps=_R("Circle 92 and 39.", "Draw a Take away bar.", "Write 92 − 39 = ?",
+                                "Take 40: 92 − 40 = 52.", "Add 1 back: 52 + 1 = 53.", "Why? Point to the missing part.")),
+    ("youdo", 7): dict(steps=_R("Circle 31, 46 and 20.", "Draw a Put together bar.", "Solve: 46 + 31 = 77.",
+                                "Draw a Compare bar: yellow 20 shorter.", "Solve: 77 − 20 = 57.", "Why? Point to the yellow bar.")),
+})
+WP.vpics(L)
