@@ -131,3 +131,12 @@ Start from near zero. Add these strands to coverage.py, build generators, same m
   2. Mockups for Tim.
   3. Steps full audit, grades 1-3 first.
 - The teaching rewrite and the queued jobs (1d-2, Guide section pins, 5b/5c and the rest) wait until next week.
+
+## Break (Tim, 6 Dec, about 03:30 UTC; usage was 70% of the 5-hour window and 47% weekly)
+
+- Tim takes a break after this 5-hour window ends (about 05:00 UTC). Every job pushes its work, reports and stops by about 04:50 UTC. The 05:10 wake-up was cancelled.
+- On return:
+  1. Ask Tim for his usage numbers.
+  2. Merge the tested branches: batch-6dec, regen-check, assess-space-2, papers-fix-3, steps-audit and rewrite-wordprob.
+  3. Ask Tim to pick a whole-set bar design: C1, C2 or C3 (mockups on branch mockups-teach).
+  4. Build the A1 whole-class fact routine.
