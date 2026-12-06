@@ -102,7 +102,67 @@
   }
   /* ---------------------------------------------------------------- the model: what the visual shows */
   // src: { prompt (text, blanks as □), answer (text), steps: [{text, change}], kind (paper item kind), type (engine type) }
-  function buildModel(src) {
+  function buildModel(src) { const m = buildModel0(src); let c = null; try { c = colAtoms(src, m); } catch (e) { } return c || m; }
+  /* column addition and subtraction as atoms (Tim, 6 Dec; Atomisation planner): line up; for each column, add (or find
+     that there are not enough ones and exchange first); make a ten and write the ones digit; carry the 1; then the next
+     column with the carried 1; last, the answer and "So ...". One thinking move per step, on the same column drawing. */
+  function colAtoms(src, m) {
+    if (src.example) return null;
+    const p = m && m.kind === 'parts' && m.parts.length === 1 && !m.check ? m.parts[0] : null;
+    if (!p || p.vis !== 'column' || (p.op !== '+' && p.op !== '-') || p.blank) return null;
+    // only where the lesson works column by column (never over a strategy the lesson teaches: count on, compensate)
+    const LS = (src.steps || []).map(x => (x.text || '') + ' ' + (x.change || '')).join(' \n ');
+    if (!/(^|\n\s*)(ones|tens|hundreds|thousands)\b|column|exchange|regroup|carry|line up/i.test(LS) || /count on|count back|too many|compensat|round|bridge/i.test(LS)) return null;
+    const { a, b, r, op } = p; if (![a, b, r].every(x => Number.isInteger(x) && x >= 0) || a < 10 || b < 10) return null;
+    const D = String(Math.max(a, b, r)).length, dig = (n, j) => { const t = String(n); return j < t.length ? +t[t.length - 1 - j] : 0; };
+    const NAME = ['ones', 'tens', 'hundreds', 'thousands', 'ten thousands', 'hundred thousands'], Cap = x => x[0].toUpperCase() + x.slice(1);
+    const script = [], views = [], w = [], c = [], ex = [], done = [];
+    const step = (x, v) => { script.push(x); views.push(Object.assign({ now: [], done: done.slice(), w: w.slice(), c: c.slice(), ex: ex.slice() }, v)); };
+    step({ text: `Line up the digits. ${Cap(NAME[0])} under ${NAME[0]}.`, say: `We write ${fmt(b)} under ${fmt(a)}: ones under ones, tens under tens.`, ask: 'Which column do we start with?', look: { right: 'Ones under ones, tens under tens.', mistake: 'Lining up the numbers on the left.' }, lit: [a, b] }, {});
+    if (op === '+') {
+      let carry = 0, regroups = 0;
+      for (let j = 0; j < D; j++) {
+        const x = dig(a, j), y = dig(b, j), sum = x + y + carry, last = j === D - 1, terms = [x, y].concat(carry ? [carry] : []).join(' + ');
+        if (sum >= 10 && !last) {
+          regroups++;
+          step({ text: `${Cap(NAME[j])}: ${terms} = ${sum}.`, say: `Add the ${NAME[j]}: ${terms} is ${sum}.`, ask: `Is ${sum} more than 9?`, lit: [sum] }, { now: [j], sum: [j, sum] });
+          w.push(j);
+          step({ text: `Exchange 10 ${NAME[j]} for 1 ${NAME[j + 1].replace(/s$/, '')}. Write ${sum - 10}.`, say: `${sum} ${NAME[j]} make 1 ${NAME[j + 1].replace(/s$/, '')} and ${sum - 10} ${NAME[j]}. We write ${sum - 10} in the ${NAME[j]} column.`, ask: `How many ${NAME[j]} are left after we make a ten?`, look: { right: `Write ${sum - 10}, not ${sum}.`, mistake: `Writing ${sum} in one column.` }, lit: [sum - 10] }, { now: [j] });
+          c.push(j);
+          step({ text: `Write the new 1 above the ${NAME[j + 1]}.`, say: `The new ${NAME[j + 1].replace(/s$/, '')} goes to the ${NAME[j + 1]} column: a small 1 on top.`, ask: `Where does the 1 go?`, lit: [] }, { now: [j] });
+          done.push(j); carry = 1;
+        } else {
+          w.push(j);
+          step({ text: `${Cap(NAME[j])}: ${terms} = ${sum}. Write ${sum}.`, say: `Add the ${NAME[j]}${carry ? ', with the new 1' : ''}: ${terms} is ${sum}.`, ask: carry ? `What do we do with the small 1?` : '', lit: [sum] }, { now: [j] });
+          done.push(j); carry = 0;
+        }
+      }
+      if (!regroups) return null;   // no ten to make: the lesson's own steps are already one move each
+    } else {
+      // subtraction: exchange first when the top digit is too small; zeros to exchange across keep the lesson's steps
+      const A2 = []; for (let j = 0; j < D; j++) A2[j] = dig(a, j);
+      let exch = 0;
+      for (let j = 0; j < D; j++) {
+        const y = dig(b, j);
+        if (j >= String(a).length) break;
+        if (A2[j] < y) {
+          if (j + 1 >= D || A2[j + 1] === 0) return null;
+          exch++;
+          step({ text: `${Cap(NAME[j])}: ${A2[j]} − ${y}. Not enough ${NAME[j]}.`, say: `${A2[j]} take away ${y}: there are not enough ${NAME[j]}.`, ask: `Can we take ${y} from ${A2[j]}?`, look: { right: 'Exchange first.', mistake: `Taking ${A2[j]} from ${y} instead (${y - A2[j]}).` }, lit: [] }, { now: [j] });
+          A2[j + 1]--; A2[j] += 10; ex.push(j);
+          step({ text: `Exchange 1 ${NAME[j + 1].replace(/s$/, '')} for 10 ${NAME[j]}. Now ${A2[j]} ${NAME[j]}.`, say: `We exchange 1 ${NAME[j + 1].replace(/s$/, '')} for 10 ${NAME[j]}. ${A2[j + 1] + 1} ${NAME[j + 1]} become ${A2[j + 1]}; we have ${A2[j]} ${NAME[j]}.`, ask: `How many ${NAME[j]} now?`, lit: [A2[j]] }, { now: [j] });
+        }
+        w.push(j);
+        step({ text: `${Cap(NAME[j])}: ${A2[j]} − ${y} = ${A2[j] - y}. Write ${A2[j] - y}.`, say: `Take away the ${NAME[j]}: ${A2[j]} − ${y} is ${A2[j] - y}.`, lit: [A2[j] - y] }, { now: [j] });
+        done.push(j);
+      }
+      if (!exch || A2.some((x, j) => x - dig(b, j) < 0)) return null;
+    }
+    const L = views[views.length - 1]; L.final = true; L.now = []; L.done = done.slice();
+    script[script.length - 1].fill = [0];
+    return { kind: 'column', vis: 'column', a, b, r, op, views, script, ans: String(r), atoms: true };
+  }
+  function buildModel0(src) {
     const P = src.prompt || '', A = src.answer || '', S = src.steps.map(s => s.text + ' ' + (s.change || '')).join(' \n ');
     const low = (P + ' ' + A).toLowerCase(), all = (P + ' ' + A + ' ' + S);
     const allLow = all.toLowerCase();
@@ -1288,11 +1348,22 @@
     return s + '</svg>';
   }
   // one part (one equation): which picture fits it
+  // the lesson's own Key model (its guide's "Key model" paragraph), read once: the Steps draw what the lesson teaches
+  // (sped-strategy audit, item 1: never pick the picture from the size of the numbers alone)
+  let LMODEL = null;
+  function lessonModel() {
+    if (LMODEL != null) return LMODEL;
+    let t = ''; try { const g = (window.LESSON || {}).guide || {}; for (const k in g) { const m = /<h4>Key model<\/h4>\s*<p>([\s\S]*?)<\/p>/.exec(String(g[k] || '')); if (m) { t = clean(m[1]).toLowerCase(); break; } } } catch (e) { }
+    const found = [['column', /column (method|addition|subtraction)|written column|in columns|column with/], ['pv', /base 10|base ten|place value (chart|counters)/], ['bar', /bar model|part[- ]whole bar/], ['hops', /number line/]]
+      .map(([k, r]) => { const m = r.exec(t); return m ? [m.index, k] : null; }).filter(Boolean).sort((x, y) => x[0] - y[0]);
+    return (LMODEL = found.length ? found[0][1] : '');
+  }
   function partOf(e, type, colSteps) {
     if (!e || e.a == null || e.b == null || e.r == null) return null;
     const { a, op, b, r } = e, int = [a, b, r].every(Number.isInteger);
     if ((op === '+' || op === '-') && int) {
-      const col = colSteps || /column/.test(type || '') || (a >= 100 && b >= 100) || Math.max(a, b) >= 1000;
+      const LM = lessonModel();
+      const col = colSteps || /column/.test(type || '') || ((LM === 'column' || LM === 'pv') && LM !== 'hops') || (LM !== 'hops' && ((a >= 100 && b >= 100) || Math.max(a, b) >= 1000));
       if (col && a >= 10 && b >= 10) return { vis: 'column', a, op, b, r, blank: e.blank };
       return hopsPart(e);
     }
@@ -1333,6 +1404,8 @@
     let start = a, sign = op === '+' ? 1 : -1, amount = b;
     if (blank === 'b') { amount = Math.abs(r - a); sign = r >= a ? 1 : -1; }
     if (blank === 'a') { start = op === '+' ? b : r; amount = op === '+' ? r - b : a - r; sign = op === '+' ? 1 : 1; if (op === '-') { start = r; } }
+    // count on from the larger number (Tim, 6 Dec): 7 + 9 starts at 9 and hops + 7; a make-10 lesson bridges from 9
+    if (op === '+' && !blank && b > a) { start = b; amount = a; }
     const chunks = []; let rest = Math.abs(amount), p = Math.pow(10, Math.max(0, String(Math.floor(rest)).length - 1));
     if (rest <= 10) chunks.push(rest);
     else { while (rest > 0 && p >= 1) { const c = Math.floor(rest / p) * p; if (c) chunks.push(c); rest -= c; p /= 10; } }
@@ -1499,6 +1572,8 @@
   }
   // column method: digits in place columns, the current column lit, carries / exchanges in red
   function drawColumn(p, st) {
+    if (p.views) { const v = p.views[Math.min(st.k, p.views.length - 1)]; st = Object.assign({}, st, { now: v.now || [], done: v.done || [], final: !!v.final, w: v.w, c: v.c, ex: v.ex, sum: v.sum }); }
+    const wOn = j => st.w ? st.w.includes(j) : (st.done.includes(j) || st.now.includes(j)), cOn = j => st.c ? st.c.includes(j) : (st.done.includes(j) || st.now.includes(j)), exOn = j => st.ex ? st.ex.includes(j) : (st.done.includes(j) || st.now.includes(j));
     const D = String(Math.max(p.a, p.b, p.r)).length + (p.op === '+' ? 0 : 0), cw = 92, W = D * cw + cw, x0 = 500 - W / 2 + cw;
     const H = 380; let s = svgOpen(H, 'ps-col', 'column method');
     const dig = (n, j) => { const t = String(n); return j < t.length ? +t[t.length - 1 - j] : null; };
@@ -1514,18 +1589,18 @@
     const ex = {};   // subtraction: exchanged columns
     if (p.op === '-') { const a = A.slice(); for (let j = 0; j < D; j++) { const bj = dig(p.b, j) || 0; if (a[j] < bj) { let k = j + 1; while (k < D && a[k] === 0) k++; if (k < D) { a[k]--; for (let q = k - 1; q > j; q--) a[q] = 9 + (q === j ? 1 : 0); a[j] += 10; ex[j] = { from: k, a: a.slice() }; } } } }
     for (let j = 0; j < D; j++) {
-      const shown = st.done.includes(j) || st.now.includes(j);
+      const shown = wOn(j);
       const aj = dig(p.a, j), bj = dig(p.b, j);
       let res = null, c = 0;
       if (p.op === '+') { const sum = (aj || 0) + (bj || 0) + carry; res = sum % 10; c = sum >= 10 ? 1 : 0; if (j === D - 1 && c) { res = sum; c = 0; } }
       else { res = dig(p.r, j); }
-      if (shown) {
-        if (p.op === '+' && c && j + 1 < D) s += `<circle cx="${X(j + 1) + 26}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j + 1) + 26, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
-        if (p.op === '-' && ex[j]) s += `<circle cx="${X(j) - 34}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j) - 34, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
-        if (p.op === '-' && Object.values(ex).some(e => e.from === j && Object.keys(ex).some(k => +k < j && (st.done.includes(+k) || st.now.includes(+k))))) {
+      if (shown || (p.op === '-' && exOn(j))) {
+        if (p.op === '+' && c && j + 1 < D && cOn(j)) s += `<circle cx="${X(j + 1) + 26}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j + 1) + 26, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
+        if (p.op === '-' && ex[j] && exOn(j)) s += `<circle cx="${X(j) - 34}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j) - 34, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
+        if (p.op === '-' && Object.values(ex).some(e => e.from === j && Object.keys(ex).some(k => +k < j && exOn(+k)))) {
           s += `<line x1="${X(j) - 20}" y1="160" x2="${X(j) + 20}" y2="124" stroke="${C.carry}" stroke-width="4"/>` + T(X(j) + 28, 108, String((aj || 0) - 1), ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
         }
-        if (res != null && !(j >= String(p.r).length && res === 0)) out.push([j, res]);
+        if (shown && res != null && !(j >= String(p.r).length && res === 0)) out.push([j, res]);
       }
       carry = c;
     }
@@ -1535,6 +1610,7 @@
     s += T(x0 - cw / 2, 236, OPS[p.op], ` text-anchor="middle" font-size="48" fill="${C.line}"`);
     s += `<line x1="${x0 - cw}" y1="262" x2="${x0 + D * cw}" y2="262" stroke="${C.line}" stroke-width="4"/>`;
     out.forEach(([j, d]) => { const now = st.now.includes(j); s += T(X(j) - (String(d).length > 1 ? 20 : 0), 326, d, ` text-anchor="middle" font-size="48"` + roleTxt(st.final ? 'res' : now ? 'now' : 'res')); });
+    if (st.sum) s += tag(X(st.sum[0]) - 20, 316, String(st.sum[1]), 'now', 44);
     if (st.final) s += `<rect x="${x0 - 8}" y="280" width="${D * cw + 16}" height="64" rx="10" fill="none" stroke="${C.res}" stroke-width="4"/>`;
     return s + '</svg>';
   }
@@ -2492,7 +2568,7 @@
     const st = S.open; if (!st) return { open: false };
     const pl = st.data.plan, part = partOfStep(pl, st.k);
     return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, mode: st.mode, source: st.data.src.from,
-      visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text), goal: st.data.src.goal || '' };
+      visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text), goal: st.data.src.goal || '', lmodel: lessonModel() };
   }
   document.addEventListener('keydown', e => {
     if (!S.open) return;

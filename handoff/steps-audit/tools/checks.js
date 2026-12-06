@@ -84,6 +84,15 @@ const check = (rec) => {
   if (rg && (rg[2].match(/\+/g) || []).length >= 2 && (S.some(s => s.nparts > 1) || S.some(s => s.carry))) H(18, 'equal groups split into parts with "carry down" (one line, one hop per group)');
   const one = /(?:^|[^\d,])(\d+)\s*([+−-])\s*(\d)(?![\d,])\s*=/.exec(P);
   if (one && !bridgeL && last.nl && last.nl.sizes && last.nl.sizes.length === 2 && last.nl.sizes[0] + last.nl.sizes[1] === +one[3]) H(18, `${one[1]} ${one[2]} ${one[3]} split through a ten in a lesson that does not teach bridging`);
+  // 18 (Tim, 6 Dec; sped-strategy audit S2, S3, D1): count on from the larger number; no counting in ones past 3 from
+  // grade 1; the picture is the lesson's own model (column or base-ten lessons get the column, not hops)
+  const ab = /(?:^|[^\d,.])(\d{1,3})\s*\+\s*(\d{1,3})\s*=\s*(?:□|$)/.exec(P);
+  if (ab && rec.vis === 'hops' && +ab[2] > +ab[1] && S[0] && S[0].texts.includes(ab[1]) && !S[0].texts.includes(ab[2])) H(18, `${ab[1]} + ${ab[2]} counts on from the smaller number`);
+  const g0 = rec.slug ? rec.slug.split('-')[0] : '';
+  if (last.nl && last.nl.sizes && !/^(pk|k)$/.test(g0) && !/count/i.test(rec.lessonT || '') && last.nl.sizes.filter(x => x === 1).length > 3) H(18, 'counts in ones past 3');
+  const big = /(\d{2,})\s*[+−-]\s*(\d{2,})/.exec(P);
+  if (big && /^(column|pv)$/.test(rec.lmodel || '') && rec.vis === 'hops') H(18, `the lesson's model is ${rec.lmodel === 'pv' ? 'base ten / place value' : 'the column method'}, Steps draw a number line`);
+  if (rec.lmodel === 'bar' && /^(hops|chips|groups)$/.test(rec.vis || '') && (P.match(/[a-z]{3,}/gi) || []).length >= 8) H(18, `the lesson's model is the bar model, Steps draw ${rec.vis}`);
   // 19: arrows: a filled head on each hop, ending within 2 px of its tick, inside the view, no labels overlapping
   S.forEach((s, i) => { const n = s.nl; if (!n || !n.hops) return;
     if (n.heads < n.hops) H(19, `step ${i + 1}: ${n.hops - n.heads} hops without a filled arrowhead`);
@@ -179,6 +188,9 @@ function atoms(rec, W) {
     const v = line.split(/[,;:]?\s+(?:and|then)\s+|;\s*/i).filter(seg => VERB.test((seg.trim().match(/^[A-Za-z]+/) || [''])[0]));
     if (v.length >= 2) out.push(`step ${i + 1}: two actions on one line`);
   }));
+  // house words (sped-strategy W6, W8): exchange, not carry or borrow; groups of, not lots of; no vague step
+  W.forEach((t, i) => { const m = /\b(carry|carried|borrow|bus stop|dmsb|lots of|magic|trick|crocodile|friendly number)\b/i.exec(t); if (m) out.push(`step ${i + 1}: "${m[1].toLowerCase()}" is not a house word`);
+    if (/^\s*(work it out|solve it|check|the answer)\.?\s*$/i.test(t)) out.push(`step ${i + 1}: a vague step`); });
   // word problems (Read, Circle, Draw, Write, Solve): a number sentence is written before the answer
   const wp = (P.match(/[a-z]{3,}/g) || []).length >= 10 && (P.match(/\d[\d,.]*/g) || []).length >= 2 && /how many|how much|what is the (mass|length|total|cost|difference)|how (long|far|heavy)/.test(P) && !/says|agree|true or false|estimate|count in|shaded|jar|circle (yes|true)/.test(P);
   if (wp && M > 1 && !W.some(t => /\d\s*[+−\-×÷]\s*\d[^=]*=/.test(t))) out.push('word problem: no number sentence (Write it) before the answer');

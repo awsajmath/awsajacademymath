@@ -78,10 +78,21 @@ Audit: a word problem with no number sentence before the answer is a C23 hit.
 - [ ] The goal line, then the step list, in a side column; the words wrap, one sentence per line.
 - [ ] The coloured step bar only beside the step list, never across the drawing.
 
+## Which picture: the lesson's own model (D1, sped-strategy audit)
+
+- [ ] The Steps picture is the lesson's Key model (the guide's "Key model" line), not a guess from the size of the numbers: column method to `column`, base ten or place value chart to `column` with the pieces named, number line to `hops`, bar model to a bar.
+- [ ] Only when the lesson names no model does the size of the numbers decide (3-digit plus 3-digit, or 4 digits, goes in columns).
+- [ ] Audit (C18): the lesson's model is column or place value but the run draws hops; or the lesson's model is a bar but a word problem draws hops, chips or groups.
+
 ## Number line, adding or subtracting (`hops`)
 
-- [ ] Goal: "We find: 68 + 6 = ?".
-- [ ] Step 1: the line with the first number (blue).
+Tim's rule (6 Dec): every addition counts on from the LARGER number. This replaces "start at the first number".
+
+- [ ] Goal: "We find: 7 + 9 = ?".
+- [ ] Step 1: the line with the larger number (blue), for 7 + 9 "Start at 9." Subtraction starts at the first number, as written.
+- [ ] Count on the smaller number: for 7 + 9, start at 9 and hop +7. The words and the picture agree (D2): the number the step says it starts at is the tick the hop starts from.
+- [ ] Make 10 and bridging lessons bridge through 10 from the larger number: 9 + 7 is 9, +1 to 10, then +6 to 16 ("Take 1 from 7 to make 10." then "10 + 6 = 16.").
+- [ ] Never count in ones past 3 hops (G1 and up), unless the lesson is a counting lesson (sped rule S3).
 - [ ] One hop per Next: a round arc from tick to tick, a filled arrowhead ending on the landing tick, the rule (+4) on top of the arc, the landing number in a box under its tick.
 - [ ] Add the number in one hop. Split a one-digit hop at the ten (68 + 6: +2, +4) only in a lesson that teaches bridging, make 10 or adding across 10, or when the lesson's own steps split it.
 - [ ] Last: the answer green on the line and in the answer box; "So 68 + 6 = 74."
@@ -140,16 +151,25 @@ Built in batch 2, on the card's own two shapes (Tim's spec, 5 Dec; g2-understand
 - [ ] Each whole numbered with its pieces: "each whole holds 4".
 - [ ] Last: a big green "=" and "True", or a big red "≠" and "False"; "So it is true: the shaded parts are the same amount."
 
-## Column addition and subtraction (`column`): exchange step next batch
+## Column addition and subtraction (`column`): built in batch 3
 
-- [ ] Goal: "We find: 64 + 29 = ?".
-- [ ] Line up the digits in place value columns (ones, tens, hundreds tints).
-- [ ] Ones first: the ones digits gold, their sum written.
-- [ ] Make a ten (its own step): 13 ones is 1 ten and 3 ones; the 3 written under the line.
-- [ ] Carry the 1: drawn small and red above the tens column.
-- [ ] Add the tens, including the carried 1.
-- [ ] Subtraction: the exchange (1 ten for 10 ones) is its own step before the ones are subtracted; the exchanged digit crossed out red, the new digit beside it (misconception S6).
-- [ ] Last: the answer green and in the answer box; "So 64 + 29 = 93."
+Built as atoms when the lesson's own steps work column by column (ones, tens, exchange, line up) and the sum has at least one exchange. Not used in count on, compensate, round or bridging lessons, or for exchanges across a zero (those keep the lesson's steps). Say "exchange", never "carry" or "borrow" (sped rule W6).
+
+Addition, 46 + 27:
+
+| Step | Words | Picture |
+|---|---|---|
+| 1 | Line up the digits. Ones under ones. | The two numbers in T and O columns. |
+| 2 | Ones: 6 + 7 = 13. | Ones column gold; 13 in a gold tag under the line. |
+| 3 | Exchange 10 ones for 1 ten. Write 3. | 3 written under the ones. |
+| 4 | Write the new 1 above the tens. | A small red circled 1 above the tens. |
+| 5 | Tens: 4 + 2 + 1 = 7. Write 7. So 46 + 27 = 73. | 73 boxed green; the answer box fills. |
+
+Subtraction, 74 − 29: "Ones: 4 − 9. Not enough ones." then "Exchange 1 ten for 10 ones. Now 14 ones." (the 7 crossed out red, 6 beside it) then "Ones: 14 − 9 = 5. Write 5." then "Tens: 6 − 2 = 4. Write 4." The exchange is always its own step before the ones are taken away (misconception S6).
+
+- [ ] One move per step: add a column, exchange, write the new digit, next column.
+- [ ] The column we work on is gold; finished columns grey; the answer green on the last step.
+- [ ] Last: the answer green and in the answer box; "So 46 + 27 = 73."
 
 ## Multiplication (area model, partial products): next batch
 
@@ -214,3 +234,26 @@ A choice problem with its own picture keeps the picture model (the picture, ring
 |---|---|
 | 22 | Only computes; only describes; no goal line and step 1 does not name what we find; the last step does not give the answer; the last step gives the answer but does not tie it to the question. |
 | 23 | Two sums in one step; two actions on one line; a line over 8 words; a step that repeats the one before; one step from problem to answer; the picture straight to the answer; a word problem with no number sentence; a subtraction with an exchange and no exchange step (S6); a fraction run that skips the whole, equal parts, the parts or the shaded parts; a comparison that does not decide or has under 3 moves; regrouping with the tens before the ones. |
+
+Batch 3 additions:
+
+| # | Also a hit when |
+|---|---|
+| 18 | An addition that counts on from the smaller number (Tim, 6 Dec: count on from the larger number; sped rule S2); more than 3 hops of 1 in G1 and up outside a counting lesson (S3); the lesson's Key model is column or place value but the run draws hops (D1); the lesson's Key model is a bar but a word problem draws hops, chips or groups (D1). |
+| 23 | A line uses a word outside the house words: carry, borrow, bus stop, DMSB, lots of, magic, trick, crocodile, friendly number (W5, W6); a vague step that is only "Work it out", "Solve it", "Check" or "The answer" (W8). |
+
+## Rules adopted from the sped-strategy audit
+
+From `handoff/sped-strategy/AUDIT.md` (branch sped-strategy-audit), the rules that need no decision from Tim. The others are open questions for Tim in AUDIT.md.
+
+| Rule | In Steps |
+|---|---|
+| W1, W2, W4 | One action verb, at most 8 words, one equation per line (check 23). |
+| W5, W6 | House words only; "exchange", never "carry" or "borrow" (check 23; the column model's words). |
+| W8 | No vague step (check 23). |
+| S2 | Count on from the larger number (hops model; check 18). |
+| S3 | No counting in ones past 3 (check 18). |
+| D1 | The picture is the lesson's Key model (partOf reads the guide's Key model; check 18). |
+| D2 | Words and picture agree: the start the words name is the tick the hop starts from. |
+| D3, D5 | A picture on every step; never the answer early (checks 2 and 6). |
+| D4 | Labels on the picture, no key (layout checklist). |

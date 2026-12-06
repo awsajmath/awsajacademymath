@@ -113,7 +113,7 @@ const RUN = async ([q, vw]) => {
   window.removeEventListener('probsteps:step', on);
   const said = evs.map(e => (e.guide && e.guide.say) || '');
   const slugT = (location.pathname.match(/lessons\/([^/]+)/) || [])[1] + ' ' + document.title;
-  const rec = { q, opened: true, keys, hasPic, cardKind, lessonT: slugT, answer: (st0.answer || ''), cardArea: hr ? Math.round(hr.width * hr.height) : 0, prompt: qt, M, vis: st0.visual, source: st0.source, mode: st0.mode, steps: st0.steps, goal: st0.goal || '', said, S };
+  const rec = { q, opened: true, keys, hasPic, cardKind, lessonT: slugT, answer: (st0.answer || ''), cardArea: hr ? Math.round(hr.width * hr.height) : 0, prompt: qt, M, vis: st0.visual, source: st0.source, mode: st0.mode, steps: st0.steps, goal: st0.goal || '', lmodel: st0.lmodel || '', said, S };
   A.close();
   return rec;
 };

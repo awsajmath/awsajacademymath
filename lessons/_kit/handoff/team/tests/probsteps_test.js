@@ -376,6 +376,13 @@ const VIEW = () => {
     ok(L && /^We decide: is it true\? The shaded parts are the same amount/.test(L.st.goal || '') && /So it is true: the shaded parts are the same amount\.$/.test(L.st.steps[L.st.steps.length - 1]), `main idea: the goal, then "So it is true: ..." (${L && L.st.goal} / ${L && L.st.steps[L.st.steps.length - 1]})`);
     ({ v, errs } = await runIn('g2-partition-a-rectangle-into-rows-and-columns-of-squares', 'pre-1')); L = v[v.length - 1];
     ok(L && L.st.goal === 'We find: 4 + 4 + 4 = ?' && /So 4 \+ 4 \+ 4 = 12\.$/.test(L.st.steps[L.st.steps.length - 1]), `main idea: "We find: 4 + 4 + 4 = ?", then "So 4 + 4 + 4 = 12." (${L && L.st.goal} / ${L && L.st.steps[L.st.steps.length - 1]})`);
+    // column addition as atoms (batch 3): one move per step, the exchange in its own step, "exchange" not "carry"
+    ({ v, errs } = await runIn('g2-collect-and-represent-data', 'warm-3')); L = v[v.length - 1];
+    ok(L && L.st.visual === 'column' && L.st.steps.length >= 5 && L.st.steps.some(t => /^Exchange 10 ones for 1 ten\. Write 3\./.test(t)) && L.st.steps.some(t => /^Write the new 1 above the tens\./.test(t)) && !L.st.steps.some(t => /carry|borrow/i.test(t)) && L.filled.join() === '73', `column atoms: 46 + 27 in 5 moves, the exchange its own step, 73 written (${L && L.st.steps.join(' / ')})`);
+    ok(!errs.length, `column atoms: no page errors (${errs.slice(0, 3).join(' | ')})`);
+    // count on from the larger number (Tim, 6 Dec): 7 + 9 starts at 9
+    ({ v, errs } = await runIn('g2-add-10s-across-a-100', 'warm-0')); L = v[v.length - 1];
+    ok(L && /^Start at 9\./.test(L.st.steps[0]) && v[0].texts.includes('9') && !v[0].texts.includes('7'), `larger first: 7 + 9 starts at 9 (${L && L.st.steps[0]})`);
     // the picture fills the drawing area (at least 80% of its width or height) on Tim's three examples
     for (const q of ['warm-1', 'pre-1', 'ido-0']) { ({ v } = await runIn('g3-represent-numbers-to-1000', q)); L = v[v.length - 1];
       ok(L && L.fill >= 0.8, `picture fill: g3 ${q} uses ${L && L.fill.toFixed(2)} of the drawing area (at least 0.8)`); }
