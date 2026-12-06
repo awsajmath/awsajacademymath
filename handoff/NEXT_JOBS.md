@@ -121,3 +121,13 @@ Start from near zero. Add these strands to coverage.py, build generators, same m
 
 ## 7. Later: help pages
 > Build a help page for each tool and each page of the site (SPED_ELL_DECISIONS.md "Help pages"). Only when the pages above are final.
+
+## Usage caps (Tim, 6 Dec)
+
+- Weekly: never over 70%. At 46% on 6 Dec with 64% of the 5-hour window used.
+- 5-hour window: from the next window on, use at most 60% of each window.
+- Plan for the next windows:
+  1. Merge the nearly-done jobs: batch-6dec, regen-check, assess-space-2, papers-fix-3.
+  2. Mockups for Tim.
+  3. Steps full audit, grades 1-3 first.
+- The teaching rewrite and the queued jobs (1d-2, Guide section pins, 5b/5c and the rest) wait until next week.
