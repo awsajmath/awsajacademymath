@@ -69,7 +69,8 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
         popR: pop.getBoundingClientRect().right, popL: pop.getBoundingClientRect().left, size: !!pop.querySelector('[data-sl=w]'), tr: !!pop.querySelector('[data-sl=t]'),
         labels: [...pop.querySelectorAll('.ap-sl span')].map(s => s.textContent), text: pop.textContent, w: Math.round(sw[0].getBoundingClientRect().width) };
     });
-    ok(bar.cols.join() === '#111111,#1F5FA8,#C0392B,#2E7D32,#FB8C00,#FDD835,#D81B60', `${T}: black, blue, red, green, orange, yellow, pink (${bar.cols})`);
+    const mgc = await p.evaluate(() => [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => b.dataset.mgc.toUpperCase()));
+    ok(bar.cols.join() === ['#111111', ...mgc].join() && mgc.length >= 6, `${T}: black and the Magic color palette (${bar.cols} / ${mgc})`);
     ok(bar.tops.length === 1 && bar.popL >= 0 && bar.popR <= 1366, `${T}: one row, on screen at 1366 wide (${JSON.stringify(bar.tops)} ${bar.popL}..${bar.popR})`);
     ok(bar.w <= 44, `${T}: smaller swatches (${bar.w} px)`);
     ok(bar.size && bar.tr && bar.labels.join() === 'Size,Transparency', `${T}: Size and Transparency sliders (${bar.labels})`);

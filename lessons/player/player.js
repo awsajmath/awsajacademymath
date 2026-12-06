@@ -41,7 +41,8 @@
 
   // pen colours (Tim, 5 Dec, night): the four pen colours, then every Magic color colour not already there (no two reds,
   // greens or blues). magic.js has the same Magic color list.
-  const PEN_COLORS = [['#111111', 'Black'], ['#1F5FA8', 'Blue'], ['#C0392B', 'Red'], ['#2E7D32', 'Green'], ['#FB8C00', 'Orange'], ['#FDD835', 'Yellow'], ['#D81B60', 'Pink']];
+  // black and the Magic color palette's colours (magic.js COLORS, Tim 6 Dec)
+  const PEN_COLORS = [['#111111', 'Black'], ['#E53935', 'Red'], ['#FB8C00', 'Orange'], ['#FDD835', 'Yellow'], ['#43A047', 'Green'], ['#1E88E5', 'Blue'], ['#D81B60', 'Pink']];
   /* ---------- page furniture (toolbar, panels) ---------- */
   document.body.insertAdjacentHTML('beforeend', `
 <div id="sheet"></div>
