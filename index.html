@@ -587,7 +587,7 @@ function MaPathwaySwitch({ value, onChange }) {
       React.createElement("b", { style: { fontSize: 20 } }, label, value === id ? " ✓" : ""), React.createElement("small", { style: { fontSize: 14, opacity: 0.9 } }, value === id ? "You are viewing this pathway" : sub)));
   return React.createElement("div", { role: "group", "aria-label": "Pathway", id: "maPathway",
       style: { display: "flex", gap: 6, flexWrap: "wrap", padding: 6, borderRadius: 18, background: "var(--paper)", border: "2px solid var(--ink)", boxShadow: "0 2px 10px rgba(0,0,0,.08)", margin: "0 0 12px", flex: "1 1 100%" } },
-    B("grade", "Grade level pathway", "Switch to: today's curriculum, grade by grade", "grade", "#1A1614"), B("intervention", "Intervention pathway", "Switch to: 7 math strands, PK4 to Grade 5", "path", "#6B4FBB"));
+    B("grade", "Grade level pathway", "Switch to: today's curriculum, grade by grade", "grade", "#1A1614"), B("intervention", "Intervention pathway", "Switch to: 8 math strands, PK4 to Grade 5", "path", "#6B4FBB"));
 }
 function MaLessonNav({ onGo }) {
   const [pw, setPw] = React.useState(() => (maGet("awsaj_pathway", "grade") === "intervention" ? "intervention" : "grade"));
