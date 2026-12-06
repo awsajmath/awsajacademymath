@@ -20,7 +20,7 @@ async function setup(b) {
   let { ctx, p } = await open(b);
   await home(p);
   // no setup yet: a short setup card first
-  ok(await p.evaluate(() => document.querySelector('#maClass').dataset.class === 'none' && /Set up my class/.test(document.querySelector('#maClass').innerText)), 'no setup: the setup card shows');
+  ok(await p.evaluate(() => document.querySelector('#maClass').dataset.class === 'none' && /Set up my class|Sign up/.test(document.querySelector('#maClass').innerText)), 'no setup: the setup (sign-up, Tim 6 Dec) card shows');
   const card = await p.evaluate(() => document.querySelector('#maClass').getBoundingClientRect().height);
   ok(card < 200, `no setup: the setup card is short (${Math.round(card)} px)`);
   ok(await p.evaluate(() => { const t = document.querySelector('#maTiles [data-tile]'); return t && t.getBoundingClientRect().bottom <= innerHeight; }), 'no setup: the grade tiles still on the first screen');

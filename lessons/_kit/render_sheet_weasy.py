@@ -21,6 +21,7 @@ from urllib.parse import urlparse, unquote
 B = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, B)
 import render_sheet2 as R2
+import page_numbers as PN
 from weasyprint import HTML
 from weasyprint.text.fonts import FontConfiguration
 
@@ -199,9 +200,10 @@ def _doc(css, body):
     return f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{EXTRA_CSS}</style></head><body{cls}>{body}</body></html>'
 
 
-def _page(head, foot, inner, pn='', fill=False):
+def _page(head, foot, inner, pn='', fill=False, kid=False):
+    """kid: a student page (sheet, Extra Practice): pn is the page number alone, drawn as page_numbers.PN_CSS's circle"""
     return (f'<div class="page"><div class="phead">{head}</div><div class="pbody{" fill" if fill else ""}">{inner}</div>'
-            f'<div class="pfoot">{foot}<span class="pn">{pn}</span></div></div>')
+            f'<div class="pfoot">{foot}<span class="pn{" pnb" if kid else ""}">{pn}</span></div></div>')
 
 
 # ---------------------------------------------------------------- box tree helpers
@@ -379,7 +381,7 @@ def _fill(M, pages, level, t):
     return out
 
 
-def _final_html(M, pages, level, t, heights, sizes=None):
+def _final_html(M, pages, level, t, heights, sizes=None, kid=False):
     n = len(pages)
     def blk(j):
         b = _add_class(M.blocks[j], t) if j == M.p1 else M.blocks[j]
@@ -388,10 +390,12 @@ def _final_html(M, pages, level, t, heights, sizes=None):
     def gap(pg):                                  # an exit ticket alone on its page still sits in the bottom half
         if M.exit is None or pg != [M.exit]: return ''
         return f'<div style="height:{max(0, M.cap - heights.get(M.exit, 0)):.3f}px"></div>'
-    body = ''.join(_page(M.head, M.foot, gap(pg) + ''.join(blk(j) for j in pg), f'Page {i + 1} of {n}', fill=True)
-                   for i, pg in enumerate(pages))
+    # student sheets (Tim, 6 Dec, style B): the page number alone in a blue circle; assessments keep "Page n of N"
+    body = ''.join(_page(M.head, M.foot, gap(pg) + ''.join(blk(j) for j in pg), f'{i + 1}' if kid else f'Page {i + 1} of {n}',
+                         fill=True, kid=kid) for i, pg in enumerate(pages))
     body = body.replace('<div class="pbody fill">', f'<div class="pbody fill" style="height:{M.cap:.3f}px;top:{M.top:.3f}px">')
     html = _doc(M.css, f'<div id="pages" data-level="{level}">{body}</div>')
+    if kid: html = PN.add_css(html)
     if sizes:
         def setsize(m):
             k = m.group(2)
@@ -538,13 +542,13 @@ def extra_path_for(pdf_path):
     return os.path.join(d, os.path.splitext(f)[0] + '_extra.pdf')
 
 
-def _print(M, level, t, pages, fc, pdf_path):
+def _print(M, level, t, pages, fc, pdf_path, kid=False):
     heights = _fill(M, pages, level, t)
-    doc = _render(_final_html(M, pages, level, t, heights), fc)
+    doc = _render(_final_html(M, pages, level, t, heights, kid=kid), fc)
     sizes = _picture_sizes(doc)
     if sizes:
-        doc = _render(_final_html(M, pages, level, t, heights, sizes), fc)
-    try: _save_html(_final_html(M, pages, level, t, heights, sizes or None), pdf_path)
+        doc = _render(_final_html(M, pages, level, t, heights, sizes, kid=kid), fc)
+    try: _save_html(_final_html(M, pages, level, t, heights, sizes or None, kid=kid), pdf_path)
     except Exception as e: print('  sheet html not saved:', type(e).__name__, e, file=sys.stderr)
     rep = _report(doc, level); rep['p1'] = t
     if len(doc.pages) != len(pages):              # a page broke in two: count it as overflow on the planned page
@@ -641,7 +645,7 @@ def build_pdf(L, pdf_path, extra_path=None):
         if ok: break
     _, keep, wedo, M, level, t, pages, mcomp = best
     ok = best[0][0] == 0
-    rep = _print(M, level, t, pages, fc, pdf_path)
+    rep = _print(M, level, t, pages, fc, pdf_path, kid=True)
     # Extra Practice, in lesson order: the We Do that moved, the You Do that moved, then the other exit problems
     moved = ([['wedo', i] for i in range(nw) if i not in wedo] + [['youdo', i] for i in range(n) if i not in keep] +
              [['exit', i] for i in range(nx) if i not in exits])
@@ -659,7 +663,7 @@ def build_pdf(L, pdf_path, extra_path=None):
                 x = drop_extra(L, moved)
                 if x is None: break
                 moved.remove(x); dropped.append(x)
-            er = _print(E, elevel, et, epages, fc, extra_path)
+            er = _print(E, elevel, et, epages, fc, extra_path, kid=True)
             # the plan can be a few mm short of the printed sheet: printed over the cap, leave out one more and print again
             if er['pages'] <= EXTRA_CAP: break
             x = drop_extra(L, moved)

@@ -693,6 +693,9 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
 /* the footer stays one line (a long lesson title is cut with an ellipsis): "Page 1 of 1" is filled in after the layout, and a
    footer that then wrapped pushed the last cards past the page body (warmups-all-2) */
 .pfoot > span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.pfoot .pn{white-space:nowrap;flex:none;margin-left:3mm}
+/* student papers (warm-ups, homework, exit tickets; Tim, 6 Dec, style B; not assessments): the page number alone, big and
+   white in a blue circle at the bottom right, over the footer line's right end and below the page body (lessons/_kit/page_numbers.py) */
+.pkid .pfoot{position:relative;padding-right:14mm}.pkid .pfoot .pn{position:absolute;right:0;bottom:-6.5mm;width:12mm;height:12mm;margin:0;border-radius:50%;background:#2b6cb0;color:#fff;font:700 7.5mm/12mm Lexend,Arial,sans-serif;text-align:center;letter-spacing:-0.02em;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .pp-card{border:0.5mm solid #1F4E8C;border-radius:2mm;padding:2mm 3mm;display:flex;flex-direction:column;gap:1.2mm;break-inside:avoid;min-width:0}
 .pp-card.full{grid-column:1 / -1}
 .pp-ch{display:flex;align-items:flex-start;gap:2.5mm}
@@ -809,7 +812,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const st = document.createElement('style');
     st.textContent = PRINT_CSS(PLAYER + 'fonts/') + `\n.page{--pc:${pc};--dw:${dw}mm;--fdw:${young ? 20 : 12}mm;--pf:${young ? 17 : 15}pt;--lf:${young ? 19 : 17}pt}`;
     document.head.appendChild(st);
-    document.body.className = 'pprint' + (isKey ? ' pkey' : '') + (young ? ' pyoung' : '') + (/^(PK|K|G1|G2)$/.test(g) ? ' pfside' : '');
+    document.body.className = 'pprint' + (isKey ? ' pkey' : '') + (young ? ' pyoung' : '') + (/^(PK|K|G1|G2)$/.test(g) ? ' pfside' : '') + (/assess|quiz|preskills/i.test(A.kind || '') ? '' : ' pkid');
     document.body.innerHTML = `<div class="ptools"><button type="button" onclick="print()">Print or save as PDF</button><span>${isKey ? 'The key: answers in red.' : 'The student paper.'} A4 or Letter.</span>${fluencyBar(flu, true)}</div>` +
       `<div id="pages"><div class="page"><div class="phead">${head}</div><div class="pbody">${body}${strip}</div><div class="pfoot">${foot}</div></div>${xpage}</div>`;
     fitPrint();
@@ -1072,7 +1075,9 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const all = pagesEl.querySelectorAll('.page');
     window.__fit = [...all].map(pg => { const r = best(pg); return { cols: r.cols, grow: +r.t.toFixed(2), need_mm: Math.round(r.need), room_mm: Math.round(r.room), text: tk }; });
     const mainP = [...all].filter(pg => !pg.matches('.pextra'));
-    all.forEach(pg => { const pn = pg.querySelector('.pn'), i = mainP.indexOf(pg); if (pn) pn.textContent = i < 0 ? 'Page 2: extra (optional)' : `Page ${i + 1} of ${mainP.length}`; });
+    all.forEach(pg => { const pn = pg.querySelector('.pn'), i = mainP.indexOf(pg); if (!pn) return;
+      // a student paper: the number alone (the extra page is 2; its title says it is optional); an assessment: Page n of N
+      pn.textContent = document.body.classList.contains('pkid') ? String(i < 0 ? mainP.length + 1 : i + 1) : i < 0 ? 'Page 2: extra (optional)' : `Page ${i + 1} of ${mainP.length}`; });
   }
 
   /* ---------------------------------------------------------------- 7. key view: Show steps and Show answer */
