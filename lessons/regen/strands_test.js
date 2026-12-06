@@ -16,7 +16,10 @@ const DIR = path.join(__dirname, 'strands');
 
 let pass = 0, fail = 0;
 const fails = {};
+// SINK: when another script (lessons/regen/audit_ladder.js) checks one problem with checkOne(p), the failed checks go here
+let SINK = null;
 function ok(cond, what) {
+  if (SINK) { if (!cond) SINK.push(what); return !!cond; }
   if (cond) { pass++; return true; }
   fail++; fails[what] = (fails[what] || 0) + 1;
   if (fails[what] <= 3) console.log('FAIL', what);
@@ -124,6 +127,10 @@ function checkProblem(mod, p, what) {
   return s;
 }
 
+// used by audit_ladder.js: the failed checks of one strand problem
+module.exports = { checkOne(p) { const mod = Object.values(solvers).find((m) => m.solve && m.solve[p.type]); SINK = []; try { if (!mod) SINK.push('no solver'); else checkProblem(mod, p, p.type); } catch (e) { SINK.push('solver threw: ' + e.message); } const out = SINK; SINK = null; return out; },
+  has: (t) => Object.values(solvers).some((m) => m.solve && m.solve[t]) };
+if (require.main === module) {
 const t0 = Date.now();
 let problems = 0;
 const noStep = [];
@@ -202,3 +209,4 @@ console.log(`${problems} problems, ${pass} checks passed, ${fail} failed (${((Da
 if (noStep.length) console.log('lesson tiers with no Easier or Harder step (button hidden): ' + noStep.join('; '));
 for (const k in fails) console.log('  ' + fails[k] + ' x ' + k);
 process.exit(fail ? 1 : 0);
+}
