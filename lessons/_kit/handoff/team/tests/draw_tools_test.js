@@ -1,9 +1,11 @@
-/* Draw tools (Tim, 5 Dec, night; handoff/draw-tools/STATUS.md): the pen bar, Magic color, the bottom bar's Tools, Magic
+/* Draw tools (Tim, 5 Dec, night; handoff/draw-tools/STATUS.md): the pen rail, Magic color, the bottom bar's Tools, Magic
    color and Show answer buttons.
      python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/draw_tools_test.js PORT
-   - pen bar (A+): black, blue, red, green + orange, yellow, pink on one row at 1366 wide; Size and Transparency sliders
-     in place of the hint; a stroke takes the slider's width and transparency; both remembered; a Settings size resets Size
-   - Magic color bar: its direction line, a Transparency slider under it
+   - pen rail (A+; Tim, 6 Dec, mockup A): a slim rail at the left, clear of the slide: Pointer, Pen, Magic, Colour, Zoom + −,
+     Eraser, Clear, Undo, Redo; no pen bar at the bottom. Colour opens black + the Magic color palette, three sizes and a
+     Transparency slider; a stroke takes the size and transparency; both remembered
+   - Clear acts at once (no pop-up); Undo brings back a Clear and an eraser drag (ink and Magic marks); Redo does them again
+   - Magic color flyout: its direction line, a Transparency slider under it
    - Magic color fills: an answer box, a whole word, a number, a picture part (at half transparency), a choice card,
      a round answer bubble, on the slides, the PDF view, the You Do pop-up (a picture shown big), the Steps view and the
      Regenerate pop-up; the same colour again clears it; Clear and the Eraser clear it
@@ -24,7 +26,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 async function open(b, url, opt) {
   const ctx = await b.newContext(Object.assign({ viewport: { width: 1366, height: 768 } }, opt || {}));
   const p = await ctx.newPage(); p.errs = [];
-  p.on('dialog', d => d.accept().catch(() => { }));                 // Clear on a sheet page asks first
+  p.dialogs = 0; p.on('dialog', d => { p.dialogs++; d.accept().catch(() => { }); });   // Clear never asks (Tim, 6 Dec): counted
   p.on('pageerror', e => p.errs.push(String(e)));
   const [u, h] = url.split('#'), lay = /[?&]layout=/.test(u) ? 'bar=simple' : 'layout=aplus&bar=simple';
   await p.goto(BASE + u + (u.includes('?') ? '&' : '?') + lay + (h ? '#' + h : ''), { waitUntil: 'load' });
@@ -48,6 +50,8 @@ const wordAt = (p, root, w) => p.evaluate(([root, w]) => {
   }
   return null;
 }, [root, w]);
+// the rail's Colour flyout open (its colours, sizes and sliders)
+const fly = async p => { if (await p.evaluate(() => { const f = document.querySelector('#apPen .ap-fly'); return !f || f.hidden; })) { await p.click('#apPen [data-rk=col]'); await wait(200); } };
 const tap = async (p, pt) => { await p.mouse.click(pt[0], pt[1]); await wait(250); };
 const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r) || document; return {
   bg: R.querySelectorAll('[data-mg-bg]').length, tx: [...R.querySelectorAll('.mg-tx')].map(s => s.dataset.mgTx + ':' + s.textContent),
@@ -57,49 +61,79 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
   const b = await chromium.launch();
   const LES = 'lessons/g3-convert-improper-fractions-to-mixed-numbers/index.html';
 
-  /* ---------------- 1. the pen bar */
+  /* ---------------- 1. the pen rail (Tim, 6 Dec, mockup A) */
   {
-    const T = 'pen bar';
+    const T = 'pen rail';
     const p = await open(b, LES + '#slide=10');
     await p.evaluate(() => { localStorage.removeItem('awsajPlayer:penW'); localStorage.removeItem('awsajPlayer:penT'); });
     await p.click('#sbar [data-sb=pen]'); await wait(400);
+    const rail = await p.evaluate(() => { const r = document.getElementById('apPen'), b = r.getBoundingClientRect(), st = document.getElementById('stage').getBoundingClientRect();
+      return { cls: r.className, l: b.left, r: b.right, t: b.top, bt: b.bottom, stL: st.left, words: [...r.querySelectorAll(':scope > .ap-rb .vw')].map(x => x.textContent),
+        zoom: r.querySelectorAll('[data-pa=zin], [data-pa=zout]').length, bottomBar: !!document.querySelector('.ap-pop#apPen, #apPen.ap-pop'),
+        out: [...r.querySelectorAll(':scope > button, :scope > .ap-zm > button')].filter(x => { const q = x.getBoundingClientRect(); return q.bottom > b.bottom + 1 || q.top < b.top - 1; }).length }; });
+    ok(rail.l === 0 && rail.r <= 80 && rail.t > 60 && rail.bt < 768 - 60, `${T}: a slim rail at the left (${rail.l}..${rail.r}, ${rail.t}..${rail.bt})`);
+    ok(rail.stL >= rail.r, `${T}: the slide is clear of the rail (slide left ${Math.round(rail.stL)})`);
+    ok(rail.words.join() === 'Pointer,Pen,Magic,Colour,Focus,Eraser,Clear,Undo,Redo' && rail.zoom === 2, `${T}: Pointer, Pen, Magic, Colour, Zoom + −, Focus, Eraser, Clear, Undo, Redo (${rail.words})`);
+    ok(!rail.bottomBar && rail.out === 0, `${T}: no pen bar at the bottom; every button on screen (${rail.out} off)`);
+    await fly(p);
     const bar = await p.evaluate(() => {
-      const pop = document.getElementById('apPen'), sw = [...pop.querySelectorAll('[data-col]')];
-      return { cols: sw.map(s => s.dataset.col), tops: [...new Set(sw.map(s => Math.round(s.getBoundingClientRect().top)))], right: Math.max(...sw.map(s => s.getBoundingClientRect().right)),
-        popR: pop.getBoundingClientRect().right, popL: pop.getBoundingClientRect().left, size: !!pop.querySelector('[data-sl=w]'), tr: !!pop.querySelector('[data-sl=t]'),
-        labels: [...pop.querySelectorAll('.ap-sl span')].map(s => s.textContent), text: pop.textContent, w: Math.round(sw[0].getBoundingClientRect().width) };
+      const pop = document.querySelector('#apPen .ap-fly'), sw = [...pop.querySelectorAll('[data-col]')], b = pop.getBoundingClientRect();
+      return { cols: sw.map(s => s.dataset.col), l: b.left, r: b.right, sz: pop.querySelectorAll('[data-sz]').length, tr: !!pop.querySelector('[data-sl=t]'),
+        labels: [...pop.querySelectorAll('.ap-sl span')].map(s => s.textContent), w: Math.round(sw[0].getBoundingClientRect().width) };
     });
     const mgc = await p.evaluate(() => [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => b.dataset.mgc.toUpperCase()));
-    ok(bar.cols.join() === ['#111111', ...mgc].join() && mgc.length >= 6, `${T}: black and the Magic color palette (${bar.cols} / ${mgc})`);
-    ok(bar.tops.length === 1 && bar.popL >= 0 && bar.popR <= 1366, `${T}: one row, on screen at 1366 wide (${JSON.stringify(bar.tops)} ${bar.popL}..${bar.popR})`);
-    ok(bar.w <= 44, `${T}: smaller swatches (${bar.w} px)`);
-    ok(bar.size && bar.tr && bar.labels.join() === 'Size,Transparency', `${T}: Size and Transparency sliders (${bar.labels})`);
-    ok(!/Two fingers move the page|size: (thin|medium|thick)/.test(bar.text), `${T}: the old hint text is gone`);
-    const start = await p.evaluate(() => [+document.querySelector('#apPen [data-sl=w]').value, window.AwsajPlayer.size()]);
-    ok(start[0] === [4, 8, 14][start[1]], `${T}: Size starts at the Settings size (${start})`);
-    // set the sliders as a finger would (input events), then draw a stroke
-    const setSl = (k, v) => p.evaluate(([k, v]) => { const r = document.querySelector(`#apPen [data-sl=${k}]`); r.value = v; r.dispatchEvent(new Event('input', { bubbles: true })); }, [k, v]);
-    await setSl('w', 20); await setSl('t', 50); await wait(100);
+    ok(bar.cols.join() === ['#111111', ...mgc].join() && mgc.length >= 6, `${T}: Colour: black and the Magic color palette (${bar.cols} / ${mgc})`);
+    ok(bar.l >= 72 && bar.r <= 1366 && bar.w <= 44, `${T}: the flyout opens beside the rail (${bar.l}..${bar.r}, swatch ${bar.w} px)`);
+    ok(bar.sz === 3 && bar.tr && bar.labels.join() === 'Transparency', `${T}: three sizes and a Transparency slider (${bar.sz}, ${bar.labels})`);
+    // a size and the transparency (input events, as a finger would), then the colour (the flyout closes), then a stroke
+    await p.click('#apPen [data-sz="2"]'); await wait(150);
+    ok(await p.evaluate(() => window.AwsajPlayer.size() === 2 && document.querySelector('#apPen .ap-fly').hidden), `${T}: a size picked; the flyout closes`);
+    await fly(p);
+    await p.evaluate(() => { const r = document.querySelector('#apPen [data-sl=t]'); r.value = 50; r.dispatchEvent(new Event('input', { bubbles: true })); }); await wait(100);
     await p.click('#apPen [data-col="#FB8C00"]'); await wait(150);
+    ok(await p.evaluate(() => document.querySelector('#apPen .ap-col .dot').style.background.replace(/\s/g, '') === 'rgb(251,140,0)'), `${T}: the Colour button shows the colour`);
     const ir = await p.evaluate(() => { const r = document.getElementById('ink').getBoundingClientRect(); return [r.left, r.top, r.width, r.height]; });
     await p.mouse.move(ir[0] + ir[2] * 0.3, ir[1] + ir[3] * 0.75); await p.mouse.down();
     await p.mouse.move(ir[0] + ir[2] * 0.5, ir[1] + ir[3] * 0.78, { steps: 8 }); await p.mouse.up(); await wait(200);
-    const st = await p.evaluate(() => { const L = window.LESSON; const k = Object.keys(localStorage).find(x => /:ink$/.test(x) && localStorage.getItem(x).includes('FB8C00')); const s = k ? Object.values(JSON.parse(localStorage.getItem(k))).flat().pop() : null; return s ? { c: s.c, w: s.w, a: s.a } : null; });
-    ok(st && st.c === '#FB8C00' && st.w === 20 && st.a === 0.5, `${T}: the stroke has the slider's size and transparency (${JSON.stringify(st)})`);
+    const st = await p.evaluate(() => { const k = Object.keys(localStorage).find(x => /:ink$/.test(x) && localStorage.getItem(x).includes('FB8C00')); const s = k ? Object.values(JSON.parse(localStorage.getItem(k))).flat().pop() : null; return s ? { c: s.c, w: s.w, a: s.a } : null; });
+    ok(st && st.c === '#FB8C00' && st.w === 14 && st.a === 0.5, `${T}: the stroke has the size and transparency (${JSON.stringify(st)})`);
     const px = await p.evaluate(() => { const c = document.getElementById('ink'), d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let mx = 0; for (let i = 3; i < d.length; i += 4) mx = Math.max(mx, d[i]); return mx; });
     ok(px > 90 && px < 160, `${T}: the stroke is see-through on the canvas (alpha ${px})`);
+    // Undo / Redo of the stroke; the eraser; Undo brings the erased stroke back
+    const inkN = () => p.evaluate(() => { const k = Object.keys(localStorage).find(x => /:ink$/.test(x)); return k ? Object.values(JSON.parse(localStorage.getItem(k))).flat().length : 0; });
+    const n0 = await inkN();
+    await p.click('#apPen [data-pa=undo]'); await wait(150); const n1 = await inkN();
+    await p.click('#apPen [data-pa=redo]'); await wait(150); const n2 = await inkN();
+    ok(n1 === n0 - 1 && n2 === n0, `${T}: Undo takes the stroke back, Redo draws it again (${n0}, ${n1}, ${n2})`);
+    await p.click('#apPen [data-pa=eraser]'); await wait(200);
+    ok(await p.evaluate(() => window.AwsajPlayer.tool() === 'eraser' && document.querySelector('#apPen [data-pa=eraser]').classList.contains('on')), `${T}: the rail's Eraser turns the eraser on`);
+    await p.mouse.move(ir[0] + ir[2] * 0.4, ir[1] + ir[3] * 0.70); await p.mouse.down(); await p.mouse.move(ir[0] + ir[2] * 0.4, ir[1] + ir[3] * 0.82, { steps: 6 }); await p.mouse.up(); await wait(200);
+    const n3 = await inkN();
+    await p.click('#apPen [data-pa=undo]'); await wait(150); const n4 = await inkN();
+    ok(n3 === n0 - 1 && n4 === n0, `${T}: the eraser rubs out the stroke it touches; Undo brings it back (${n3}, ${n4})`);
+    // Zoom + − (about the middle) and Focus (a toggle) on the rail; the old camera column at the left is gone
+    ok(await p.evaluate(() => { const c = document.getElementById('apCam'); return !c || getComputedStyle(c).display === 'none'; }), `${T}: no camera column at the left`);
+    await p.evaluate(() => { const P = window.AwsajPlayer; P.show(P.slides.findIndex(x => x.querySelectorAll('.wcell, .ccell, .acell').length > 1)); }); await wait(900);
+    const sw = () => p.evaluate(() => ({ w: document.getElementById('stage').getBoundingClientRect().width, f: document.getElementById('stage').classList.contains('ap-focus') }));
+    const z0 = await sw(); await p.click('#apPen [data-pa=zin]'); await wait(500); const z1 = await sw();
+    await p.click('#apPen [data-pa=zout]'); await wait(500); const z2 = await sw();
+    ok(z1.w > z0.w * 1.15 && Math.abs(z2.w - z0.w) < 3, `${T}: Zoom + and − (${Math.round(z0.w)}, ${Math.round(z1.w)}, ${Math.round(z2.w)})`);
+    await p.click('#apPen [data-pa=focus]'); await wait(700); const f1 = await sw();
+    await p.click('#apPen [data-pa=focus]'); await wait(700); const f2 = await sw();
+    ok(f1.f !== f2.f && f1.w !== f2.w, `${T}: Focus zooms to the problem, again: the whole slide (${JSON.stringify([f1, f2])})`);
+    await p.evaluate(() => window.AwsajAplus.setView('sheet')); await wait(3000);
+    const cam = () => p.evaluate(() => { const C = window.AwsajAplus.cam(); return !C.free && !C.overview; });
+    const s0 = await cam(); await p.click('#apPen [data-pa=focus]'); await wait(700); const s1 = await cam(); await p.click('#apPen [data-pa=focus]'); await wait(700); const s2 = await cam();
+    ok(s1 !== s0 && s2 === s0, `${T}: PDF view: Focus toggles (${s0}, ${s1}, ${s2})`);
+    const pl = await p.evaluate(() => { const r = document.querySelector('#sheet .spage').getBoundingClientRect(); return r.left; });
+    ok(pl >= 72, `${T}: PDF view: the page is clear of the rail (${Math.round(pl)})`);
     await p.reload(); await p.waitForFunction(() => window.AwsajBar && window.AwsajBar.ready, null, { timeout: 20000 }); await wait(1500);
     await p.click('#sbar [data-sb=pen]'); await wait(400);
-    const kept = await p.evaluate(() => [+document.querySelector('#apPen [data-sl=w]').value, +document.querySelector('#apPen [data-sl=t]').value]);
-    ok(kept.join() === '20,50', `${T}: slider values remembered on the device (${kept})`);
-    await p.evaluate(() => window.AwsajPlayer.setSize(2)); await wait(200);
-    const reset = await p.evaluate(() => [+document.querySelector('#apPen [data-sl=w]').value, window.AwsajPlayer.penW()]);
-    ok(reset[0] === 14 && reset[1] === 14, `${T}: a Settings size change sets Size again (${reset})`);
-    await p.click('#sbar [data-sb=eraser]'); await wait(300);
-    ok(await p.evaluate(() => !!document.querySelector('#apPen [data-sl=w]') && !document.querySelector('#apPen [data-sl=t]')), `${T}: the eraser has a Size slider`);
+    const kept = await p.evaluate(() => [window.AwsajPlayer.size(), +document.querySelector('#apPen [data-sl=t]').value]);
+    ok(kept.join() === '2,50', `${T}: size and transparency remembered on the device (${kept})`);
     // classic layout: the same seven colours on its bar and in More's Color and size
     const c = await open(b, LES + '?layout=classic');
-    ok(await c.evaluate(() => document.querySelectorAll('#bar .sw').length === 7 && document.querySelectorAll('#penpal .pc').length === 7), `${T}: classic bar and touch palette have the 7 colours`);
+    ok(await c.evaluate(() => document.querySelectorAll('#bar .sw').length === 7 && document.querySelectorAll('#penpal .pc').length === 7 && !!document.querySelector('#penpal [data-p=redo]')), `${T}: classic bar and touch palette have the 7 colours and Redo`);
     ok(!p.errs.length && !c.errs.length, `${T}: no page errors ${p.errs.concat(c.errs).join(' | ')}`);
     await p.context().close(); await c.context().close();
   }
@@ -109,12 +143,13 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     const T = 'Magic color (slide)';
     const p = await open(b, LES + '#slide=10');
     await p.evaluate(() => { localStorage.removeItem('awsajPlayer:magicT'); localStorage.setItem('awsajPlayer:magicColor', '#E53935'); });
-    await p.click('#sbar [data-sb=mgcolor]'); await wait(400);
-    const bar = await p.evaluate(() => { const pop = document.getElementById('apPen'), h = pop.querySelector('.ap-sls.mgd .hint'), s = pop.querySelector('[data-sl=mt]');
+    await p.click('#sbar [data-sb=mgcolor]'); await wait(400); await fly(p);
+    const bar = await p.evaluate(() => { const pop = document.querySelector('#apPen .ap-fly'), h = pop.querySelector('.ap-sls.mgd .hint'), s = pop.querySelector('[data-sl=mt]');
       return { text: h && h.textContent, under: !!(h && s) && s.getBoundingClientRect().top > h.getBoundingClientRect().bottom - 2, sw: pop.querySelectorAll('[data-mgc]').length, lab: (s && s.closest('label').textContent) || '' }; });
     ok(bar.text === 'Tap part of a picture, a number, a box or a word to color it in', `${T}: the direction line (${bar.text})`);
     ok(bar.under && /Transparency/.test(bar.lab), `${T}: a Transparency slider under it`);
     ok(bar.sw === 6, `${T}: 6 colours (${bar.sw})`);
+    await p.click('#apPen [data-rk=col]'); await wait(200);          // the flyout closes again
     const S = '#stage section.on';
     // an answer box: fill, then the same colour clears it
     let pt = await mid(p, S + ' .sbox'); await tap(p, pt);
@@ -130,13 +165,13 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     m = await marks(p, S);
     ok(m.tx.includes('word:remaining'), `${T}: a word is highlighted whole (${m.tx})`);
     // a number
-    await p.click('#apPen [data-mgc="#1E88E5"]'); await wait(150);
+    await fly(p); await p.click('#apPen [data-mgc="#1E88E5"]'); await wait(150);
     pt = await wordAt(p, S + ' .frame, ' + S, '5'); await tap(p, pt);
     m = await marks(p, S);
     ok(m.tx.some(t => /^num:\d+$/.test(t)), `${T}: a number's digits are coloured (${m.tx})`);
     // a picture part at half transparency
     await p.evaluate(() => { const r = document.querySelector('#apPen [data-sl=mt]'); r.value = 50; r.dispatchEvent(new Event('input', { bubbles: true })); });
-    await p.click('#apPen [data-mgc="#43A047"]'); await wait(150);
+    await fly(p); await p.click('#apPen [data-mgc="#43A047"]'); await wait(150);
     pt = await p.evaluate(s => { const c = [...document.querySelectorAll(s + ' svg circle')].find(c => c.getBoundingClientRect().width > 30); const r = c.getBoundingClientRect(); return [r.left + r.width * 0.2, r.top + r.height * 0.5]; }, S);
     await tap(p, pt); m = await marks(p, S);
     ok(m.fill.length === 1 && m.fill[0] === 0.5, `${T}: a picture part at half transparency (${JSON.stringify(m.fill)})`);
@@ -221,8 +256,8 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
       ok(await p.evaluate(L => !document.querySelector(L + ' [data-mg=note]'), L), `${T}: Steps: tapped again, it hides`);
     } else ok(false, `${T}: Steps: the problem's words`);
     // the Steps pop-up ends above the tool bar (the bar never covers the step)
-    const cover = await p.evaluate(() => { const a = document.getElementById('apPen'), s = document.querySelector('#pspop .ps-layer'); return !a || !a.classList.contains('on') ? 0 : Math.max(0, s.getBoundingClientRect().bottom - a.getBoundingClientRect().top); });
-    ok(cover <= 8, `${T}: Steps: the Magic answer bar does not cover the step (${cover} px)`);
+    const cover = await p.evaluate(() => { const a = document.getElementById('apPen'), s = document.querySelector('#pspop .ps-layer'); return !a || !a.classList.contains('on') ? 0 : Math.max(0, a.getBoundingClientRect().right - s.getBoundingClientRect().left); });
+    ok(cover <= 0, `${T}: Steps: the pen rail does not cover the step (${cover} px)`);
     await p.evaluate(() => window.AwsajSteps.close()); await wait(300);
     ok(!p.errs.length, `${T}: no page errors ${p.errs.join(' | ')}`);
     await p.context().close();
@@ -397,7 +432,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
       ok(drew && n0 > 200, `${T} (${where}): the pen draws (${n0} px of ink)`);
       await clearNow(p);
       const n1 = await inkPx(p);
-      ok(n1 === 0, `${T} (${where}): nothing is left after Clear (${n1} px)`);
+      ok(n1 === 0 && !p.dialogs, `${T} (${where}): nothing is left after Clear, at once, no pop-up (${n1} px, ${p.dialogs} pop-ups)`);
     };
     const p = await open(b, 'lessons/g1-calculate-with-money/index.html');
     await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 15000 }).catch(() => { });

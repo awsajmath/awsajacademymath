@@ -780,7 +780,7 @@
     };
     const cancel = () => { if (drawing && !drawing.erase) { setList(getList().filter(s => s !== drawing)); redrawFn(); } drawing = null; act = null; };
     cv.addEventListener('pointerdown', e => {
-      if (tool === 'point') return;
+      if (tool === 'point' || spaceDown) return;           // Space held: the drag moves the page (aplus.js)
       e.preventDefault();
       if (e.pointerType === 'pen') penAt = performance.now();
       if (e.pointerType === 'touch') {
@@ -2460,6 +2460,14 @@
   }
 
   /* ---------- keys ---------- */
+  // Space: held down, a drag moves the page (the pen stays on; Tim, 6 Dec); tapped, the next slide or page as before
+  var spaceDown = false, spaceUsed = false;
+  document.addEventListener('keyup', e => {
+    if (e.key !== ' ' || !spaceDown) return;
+    spaceDown = false; document.body.classList.remove('space-pan'); e.preventDefault();
+    if (!spaceUsed && !['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) $('next').click();
+  });
+  window.addEventListener('blur', () => { spaceDown = false; document.body.classList.remove('space-pan'); });
   document.addEventListener('keydown', e => {
     if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
     if ($('fbm').classList.contains('open')) { if (e.key === 'Escape') $('fbm').classList.remove('open'); return; }
@@ -2467,7 +2475,8 @@
     // a slide with no problems moves to the next or last slide. Space, Page Up and Page Down still move a slide or page.
     if (['ArrowRight', 'ArrowDown'].includes(e.key)) { e.preventDefault(); arrowStep(1); }
     else if (['ArrowLeft', 'ArrowUp'].includes(e.key)) { e.preventDefault(); arrowStep(-1); }
-    else if (['PageDown', ' '].includes(e.key)) { e.preventDefault(); $('next').click(); }
+    else if (e.key === ' ') { e.preventDefault(); if (!e.repeat) { spaceDown = true; spaceUsed = false; document.body.classList.add('space-pan'); } }
+    else if (e.key === 'PageDown') { e.preventDefault(); $('next').click(); }
     else if (e.key === 'PageUp') $('prev').click();
     else if (e.key === 'p') setTool('pen'); else if (e.key === 'h') setTool('hl'); else if (e.key === 'e') setTool('eraser');
     else if (e.key === 'Escape') { if (!closePop()) setTool('point'); }
@@ -2499,7 +2508,7 @@
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'dock.js'; document.body.appendChild(sc);
   }
   // 🪄 magic colour and ✨ magic answer pen tools (magic.js, magic.css)
-  Object.assign(window.AwsajPlayer, { setTool, tool: () => tool });
+  Object.assign(window.AwsajPlayer, { setTool, tool: () => tool, spaceDown: () => spaceDown, spaceUse: () => { spaceUsed = true; } });
   if (PLAYER_DIR && !window.AwsajMagic) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'magic.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'magic.js'; document.body.appendChild(sc); }
   // nav.js (Contents and Print, lessons/README.md): go to a slide (and pick a problem on it), or to a problem on the sheet
