@@ -144,6 +144,18 @@ html.aplus .ap-tab.will-pop{outline:3px dashed var(--c-acc);outline-offset:-3px}
 html.aplus #apMore b{position:absolute;top:2px;right:0;min-width:22px;height:22px;border-radius:11px;background:var(--c-acc);color:var(--c-panel);font-size:13px;line-height:22px}
 html.aplus #apMore b:empty{display:none}
 html.aplus #apCollapse{transition:transform .22s var(--ease)}
+/* text size of the panel (the "Aa" button): the text tabs grow, a tool in a tab keeps its size */
+html.aplus #apBody .appane:not([data-id^="tool:"]){zoom:var(--ap-tz,1)}
+html.aplus #apTsz b{font:800 19px/1 var(--f-ui,system-ui,sans-serif);letter-spacing:-.02em}
+html.aplus #apTsz.on{color:var(--c-acc,#1d4ed8)}
+html.aplus #apdeck.collapsed #apTsz{display:none}
+html.aplus #apTszPop{position:fixed;z-index:60;width:268px;box-sizing:border-box;padding:14px 16px;background:var(--c-card,#fff);color:var(--c-ink,#1d3557);border:1.5px solid var(--c-line,#c9d3e0);border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.18);font:600 15px/1.2 var(--f-ui,system-ui,sans-serif)}
+html.aplus #apTszPop[hidden]{display:none}
+html.aplus #apTszPop .row{display:flex;align-items:center;gap:10px}
+html.aplus #apTszPop input{flex:1;min-width:0;height:32px;accent-color:var(--c-acc,#1d4ed8)}
+html.aplus #apTszPop .a1{font-size:13px}html.aplus #apTszPop .a2{font-size:22px}
+html.aplus #apTszPop b{min-width:44px;text-align:right}
+html.aplus #apTszPop small{display:block;margin-top:8px;font-weight:500;opacity:.75}
 html.aplus #apBody{position:absolute;top:68px;left:0;right:0;bottom:0;transition:opacity .18s var(--ease)}
 html.aplus .appane{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .18s var(--ease),visibility 0s linear .18s}
 html.aplus .appane.on{opacity:1;visibility:visible;transition:opacity .18s var(--ease)}

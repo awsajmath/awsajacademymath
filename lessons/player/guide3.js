@@ -267,6 +267,8 @@
     const fitBar = () => { if (!bar.isConnected) return; bar.classList.remove('g3nof', 'g3wrap');
       if (bar.scrollWidth > bar.clientWidth + 1) { bar.classList.add('g3nof'); if (bar.scrollWidth > bar.clientWidth + 1) bar.classList.add('g3wrap'); } };
     fitBar(); requestAnimationFrame(fitBar);
+    // the panel's text size (aplus "Aa") or its width changed: fit the bar again
+    if (window.ResizeObserver) { let w0 = 0; const ro = new ResizeObserver(() => { if (!bar.isConnected) { ro.disconnect(); return; } const w = (bar.parentElement || bar).clientWidth; if (w !== w0) { w0 = w; fitBar(); } }); ro.observe(bar.parentElement || bar); }
   }
   // step k's lines over the slide's lines: SAY, ASK (start of a part), LOOK FOR (once per part); none: the slide's lines
   function stepLines(L) {
