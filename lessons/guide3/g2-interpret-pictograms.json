@@ -9,7 +9,7 @@
   {"n": 7, "say": "I skip count the stars in 10s.", "ask": "How many ice creams were sold on Wednesday?", "look_for": {"right": "40 ice creams", "mistake": "Writing 4: counting the stars."}},
   {"n": 8, "say": "1 star is 10, so half a star is 5.", "ask": "How many ice creams were sold on Thursday?", "look_for": {"right": "15 ice creams", "mistake": "Writes 11: counts half a star as 1, not 5."}},
   {"n": 9, "say": "The longest row shows the most.", "ask": "On which day were the most sold?", "look_for": {"right": "Wednesday", "mistake": "Circling Monday because it is first."}},
-  {"n": 10, "say": "How many more means subtract.", "ask": "How many more were sold on Wednesday than Tuesday?", "look_for": {"right": "40 − 20 = 20 more", "mistake": "Writing 2: counting the stars."}},
+  {"n": 10, "say": "How many more is the gap between 2 bars.", "ask": "How many more were sold on Wednesday than Tuesday?", "look_for": {"right": "40 − 20 = 20 more", "mistake": "Writing 2: counting the stars."}},
   {"n": 11, "say": "Add Monday and Tuesday, then compare with Wednesday.", "ask": "Are Monday and Tuesday together more than Wednesday?", "look_for": {"right": "True. 30 + 20 = 50. 50 is more than 40.", "mistake": "Says False: compares Monday's 30 with Wednesday's 40 and forgets Tuesday."}},
   {"n": 12, "say": "Add every day to find the total.", "ask": "How many ice creams were sold in total?", "look_for": {"right": "30 + 20 + 40 + 15 + 25 = 130 ice creams", "mistake": "Writes 105: leaves out Friday's 25."}},
   {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "How many cars are red?", "look_for": {"right": "red 10 cars; blue 7 cars (6 and 1)", "mistake": "Writing 5: counting the squares."}},

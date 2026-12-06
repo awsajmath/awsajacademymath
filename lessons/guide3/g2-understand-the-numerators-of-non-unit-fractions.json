@@ -21,6 +21,6 @@
   {"n": 19, "say": "Count all the parts in the whole shape.", "ask": "Which fraction is shaded?", "look_for": {"right": "3/8", "mistake": "Circles 3/5: uses the white parts as the bottom number."}},
   {"n": 20, "say": "Let's check your You Do answers.", "ask": "Which fraction is shaded in problem 6?", "look_for": {"right": "1: 5 out of 8 · 2: 2/5 · 3: 4/9 · 4: Any 2 of the 5 parts shaded in each shape. · 5: 4/7 , 3/10 and 6/9 · 6: 3/8", "mistake": "Circles 3/5 for 6: uses the white parts as the bottom number."}},
   {"n": 21, "say": "Work alone, then tick how you feel.", "ask": "What fraction is shaded?", "look_for": {"right": "1: 5 sevenths · 2: 5", "mistake": "Writes 5 halves: shaded over white."}},
-  {"n": 22, "say": "Think about how many 1/5 parts make 4/5.", "ask": "How many lots of 1 fifth?", "look_for": {"right": "4", "mistake": "Writes 5: uses the bottom number."}},
+  {"n": 22, "say": "Think about how many 1/5 parts make 4/5.", "ask": "How many groups of 1 fifth?", "look_for": {"right": "4", "mistake": "Writes 5: uses the bottom number."}},
   {"n": 23, "say": "Count all the parts in the whole bar.", "ask": "What was Rosie's mistake?", "look_for": {"right": "Rosie counted the parts not shaded. The denominator is all 8 parts.", "mistake": "Agrees with Rosie: thinks 3/5 is right."}}
  ]}

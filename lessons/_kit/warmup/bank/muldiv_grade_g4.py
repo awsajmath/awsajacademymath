@@ -720,8 +720,8 @@ def g_mul41(grade, level, rng):
         car = {'bottles of water': 'A truck carries', 'dates': 'A box holds', 'pencils': 'A box holds', 'books': 'A shelf holds'}[th]
         many = {'A truck carries': 'trucks', 'A box holds': 'boxes', 'A shelf holds': 'shelves'}[car]
         return mk('g4mul41', grade, level, f'{car} {f(a)} {th}. How many {th} do {k} {many} hold?', dg(a * k), '', dict(g4='mul', a=a, b=k),
-                  mistakes=f'{f(a + k)}: added.', say=f'{k} lots of {f(a)}: {f(a)} × {k}.', stuck='Draw a bar model: one bar for each.',
-                  steps=[(f'{k} lots of {f(a)}.', f'{f(a)} × {k}')] + _mul_steps(a, k)[-1:])
+                  mistakes=f'{f(a + k)}: added.', say=f'{k} groups of {f(a)}: {f(a)} × {k}.', stuck='Draw a bar model: one bar for each.',
+                  steps=[(f'{k} groups of {f(a)}.', f'{f(a)} × {k}')] + _mul_steps(a, k)[-1:])
     a = rng.randint(1100, 4900)
     while a % 1000 in range(450, 551) or a % 10 == 0: a = rng.randint(1100, 4900)
     r = (a + 500) // 1000 * 1000
@@ -807,7 +807,7 @@ def g_mul22(grade, level, rng):
                   steps=steps, **common)
     if v < .75:
         return mk('g4mul22', grade, level, f'There are {B} buses. Each bus holds {A} students. How many students?', dg(A * B), '', dict(g4='mul', a=A, b=B),
-                  mistakes=f'{A + B}: added.', steps=[(f'{B} lots of {A}.', f'{A} × {B}')] + steps, **common)
+                  mistakes=f'{A + B}: added.', steps=[(f'{B} groups of {A}.', f'{A} × {B}')] + steps, **common)
     k = rng.randint(2, 9)
     return mk('g4mul22', grade, level, f'{A} × {k} = {A * k}. So {A} × {k * 10} =', dg(A * k * 10), '', dict(g4='mul', a=A, b=k * 10),
               read=f'{A} times {k} equals {A * k}. So {A} times {k * 10} equals what?', mistakes=f'{A * k}: did not × 10.', say=f'{k * 10} is 10 times {k}, so the answer is 10 times bigger.',
@@ -845,7 +845,7 @@ def g_mul32(grade, level, rng):
                   stuck='Round each number, then multiply the digits and count the zeros.',
                   steps=[(f'{A} → {ra}, {B} → {rb}.', ''), (f'{ra} × {rb} = {f(est)}.', f(est))])
     return mk('g4mul32', grade, level, f'Each box holds {A} pencils. How many pencils are in {B} boxes?', dg(A * B), '', dict(g4='mul', a=A, b=B),
-              mistakes=f'{A + B}: added.', steps=[(f'{B} lots of {A}.', f'{A} × {B}')] + steps, **common)
+              mistakes=f'{A + B}: added.', steps=[(f'{B} groups of {A}.', f'{A} × {B}')] + steps, **common)
 
 
 def g_mul42(grade, level, rng):
@@ -890,7 +890,7 @@ def g_mul42(grade, level, rng):
     B = rng.randint(12, 28)
     while B % 10 == 0: B += 1
     return mk('g4mul42', grade, level, f'A school buys {B} boxes of paper. Each box has {f(A)} sheets. How many sheets?', dg(A * B), '', dict(g4='mul', a=A, b=B),
-              mistakes=f'{f(A + B)}: added.', say=f'{B} lots of {f(A)}: {f(A)} × {B}.', stuck='Estimate first, then use the column method.',
+              mistakes=f'{f(A + B)}: added.', say=f'{B} groups of {f(A)}: {f(A)} × {B}.', stuck='Estimate first, then use the column method.',
               steps=[(f'{f(A)} × {B % 10} = {f(A * (B % 10))}.', ''), (f'{f(A)} × {B // 10 * 10} = {f(A * (B // 10 * 10))}.', ''), ('Add the rows.', f(A * B))])
 
 
@@ -1125,7 +1125,7 @@ def g_muldivword(grade, level, rng):
             r = rng.randint(2, 4); c = rng.randint(5, 8)
             return mk('g4muldivword', grade, level, f'{r} boxes. {c} eggs in each box. How many eggs?', dg(r * c), P.dots(r, c, col='#f2c300'), dict(g4='dotsall'),
                       read=f'There are {r} boxes. Each row is a box with {c} eggs. How many eggs?',
-                      mistakes=f'{r + c}: added.', say=f'{r} lots of {c}: multiply.', stuck='Count one row, then count on in ' + str(c) + 's.',
+                      mistakes=f'{r + c}: added.', say=f'{r} groups of {c}: multiply.', stuck='Count one row, then count on in ' + str(c) + 's.',
                       steps=[(f'{r} boxes of {c}.', f'{r} × {c}'), (f'{r} × {c} = {r * c}.', r * c)])
         k = rng.randint(2, 4); q = rng.randint(3, 7)
         return mk('g4muldivword', grade, level, f'{k} children share {k * q} stickers. Each row is 1 child. How many each?', dg(q), P.dots(k, q, col='#2e8b3e'),
@@ -1136,7 +1136,7 @@ def g_muldivword(grade, level, rng):
         k = rng.randint(3, 9); n = rng.randint(12, 36)
         return mk('g4muldivword', grade, level, f'There are {k} boxes of {n} eggs. How many eggs?', dg(k * n), '', dict(g4='mul', a=n, b=k),
                   mistakes=f'{k + n}: added.', say='Equal groups: multiply.', stuck='Draw a bar model with ' + str(k) + ' equal parts.',
-                  steps=[(f'{k} lots of {n}.', f'{n} × {k}'), (f'{n} × {k} = {k * n}.', k * n)])
+                  steps=[(f'{k} groups of {n}.', f'{n} × {k}'), (f'{n} × {k} = {k * n}.', k * n)])
     if v < .7:
         k = rng.randint(3, 8); q = rng.randint(12, 30)
         return mk('g4muldivword', grade, level, f'{k} children share {k * q} stickers equally. How many stickers does each child get?', dg(q), '', dict(g4='div', a=k * q, b=k),

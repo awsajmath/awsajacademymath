@@ -200,7 +200,7 @@ close_gaps(L, {
     "prereq": [
         S(["Pour a 1 L bottle into small 100 mL cups: 10 cups.", "10 × 100 mL = 1,000 mL."], ["Draw 1 L as 10 cups of 100 mL."], "“1 liter is 1,000 milliliters.”", [CONV("l-ml", [1, 2]), _jug(1000, 1000, 100)]),
         S(["Share 10 flats into 5 equal groups: 2 flats each."], ["Draw a 1,000 bar. Split it into 5 parts."], "“10 hundreds shared by 5 is 2 hundreds.”", [NLJ(0, 1000, 200, [[i * 200, i * 200 + 200, ""] for i in range(5)])]),
-        S(["Pour 250 mL 4 times into a 1 L jug.", "It is full: 1,000 mL."], ["Draw a line in 250s. Jump 4 times."], "“4 lots of 250 make 1,000.”", [NLJ(0, 1000, 250, [[750, 1000, "+250"]]), _jug(1000, 1000, 250)]),
+        S(["Pour 250 mL 4 times into a 1 L jug.", "It is full: 1,000 mL."], ["Draw a line in 250s. Jump 4 times."], "“4 groups of 250 make 1,000.”", [NLJ(0, 1000, 250, [[750, 1000, "+250"]]), _jug(1000, 1000, 250)]),
     ],
     "ido": [
         _read(800, 1000, 200, "“5 marks make 1,000, so each mark is 200 mL.”"),
@@ -233,7 +233,7 @@ close_gaps(L, {
          ell="Frame: “64 + 29 = ___.”", tier2="Build with base 10.", watch="Writing 83. Response: “Add the exchanged ten.”", tools=[COL("+", 64, 29)],
          support=S(["Build 64 and 29. Swap 10 cubes for a rod: 93."], ["Draw sticks and dots. Ring 10 dots."], "“10 ones make 1 ten.”", [BUN(93), COL("+", 64, 29)])),
     dict(intro="In this box we change 1 kg to grams.", steps=["1 kg is 1,000 g.", "Write 1,000."], point="Kilo means 1,000: 1 kg = 1,000 g.",
-         ell="Frame: “1 kg = ___ g.”", tier2="Hold a 1 kg bag.", watch="Writing 100. Response: “1 kg is 10 lots of 100 g.”", tools=[CONV("kg-g", [1])],
+         ell="Frame: “1 kg = ___ g.”", tier2="Hold a 1 kg bag.", watch="Writing 100. Response: “1 kg is 10 groups of 100 g.”", tools=[CONV("kg-g", [1])],
          support=S(["Put ten 100 g weights on a scale: 1 kg."], ["Draw 10 blocks of 100 g. Count in 100s."], "“10 hundreds make 1,000.”", [CONV("kg-g", [1])])),
 ])
 

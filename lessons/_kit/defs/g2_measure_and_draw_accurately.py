@@ -199,7 +199,7 @@ def _read(a, b, mm=False):
                  [f"Draw {c} bars of 10 mm and a short bar of {m} mm.", f"Count in 10s: {c * 10}, then {c * 10 + m} mm."],
                  f"“Each cm is 10 mm, so {c} cm is {c * 10} mm. Then the small marks.”", [RUL(0, b), {"k": "convert", "pair": "cm-mm", "rows": [c]}])
     if a:
-        return S([f"Put a finger on {a}. Hop 1 cm at a time to {b}.", f"Count the hops, not the numbers: {int(L_)}."], [f"Draw the jumps from {a} to {b} on a number line.", f"Or {b} − {a} = {int(L_)}."],
+        return S([f"Put a finger on {a}. Jump 1 cm at a time to {b}.", f"Count the jumps, not the numbers: {int(L_)}."], [f"Draw the jumps from {a} to {b} on a number line.", f"Or {b} − {a} = {int(L_)}."],
                  "“Length is the spaces between the ends, not the end number.”",
                  [RUL(a, b), {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "jumps": [[i, i + 1, ""] for i in range(int(a), int(b))]}])
     return S([f"Lay a cube train next to the line: 1 cube = 1 cm.", f"Count the cubes: {int(L_)}.", f"Check on a real ruler from 0: it ends at {int(L_)}."],

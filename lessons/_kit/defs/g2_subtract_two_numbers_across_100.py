@@ -186,7 +186,7 @@ for p, g in zip(L["youdo"], [
         tier2="Counters beside the grid.",
         watch="Writing 46 (drops the 0 ones). Response: “0 ones is a digit. Write it.”"),
     _gd(point="A word problem with two exchanges.",
-        steps="1. Left: subtract. 2. Ones: 3 − 7? Exchange: 13 − 7 = 6. 3. Tens: 1 − 5? Exchange: 11 − 5 = 6. 4. Hundreds: 6 − 1 = 5.",
+        steps="1. Take away: subtract. 2. Ones: 3 − 7? Exchange: 13 − 7 = 6. 3. Tens: 1 − 5? Exchange: 11 − 5 = 6. 4. Hundreds: 6 − 1 = 5.",
         tell="“Check every column. Write books after the answer.”",
         ell="Pre-teach “taken out” for library books and “left”.",
         tier2="Base 10 for 723.",

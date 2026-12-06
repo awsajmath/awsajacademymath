@@ -20,7 +20,7 @@
   {"n": 18, "say": "Add the weights, then share by 3.", "ask": "What is the mass of 1 box?", "look_for": {"right": "150 g; 150 ÷ 3 = 50 g", "mistake": "Writes 150 g: forgets to share by 3."}},
   {"n": 19, "say": "Let's check your You Do answers.", "ask": "What is the mass of 1 box?", "look_for": {"right": "1: 200 g · 2: 450 g · 3: 10 g; 60 g · 4: b) 200 g · 5: 150 g; 150 ÷ 3 = 50 g", "mistake": "5: writes 150 g for 1 box: forgets to share by 3."}},
   {"n": 20, "say": "Work alone, then tick how you feel.", "ask": "What is 1 interval worth?", "look_for": {"right": "10 g; 40 g", "mistake": "Writes 4 g: counts the gaps but forgets each is 10 g."}},
-  {"n": 21, "say": "Eats means take away, so we subtract.", "ask": "How many grams of dates are left?", "look_for": {"right": "68 g", "mistake": "Writes 260 g: adds 164 + 96, not subtracts."}},
+  {"n": 21, "say": "Some is eaten, so we take away a part.", "ask": "How many grams of dates are left?", "look_for": {"right": "68 g", "mistake": "Writes 260 g: adds 164 + 96, not subtracts."}},
   {"n": 22, "say": "Look at where the arrow points.", "ask": "Is Tiny right?", "look_for": {"right": "False. The arrow is halfway between 600 g and 700 g: 650 g.", "mistake": "Circles True: reads the next number, not halfway."}},
   {"n": 23, "say": "Add 140 g, then take away 90 g.", "ask": "How much rice is left?", "look_for": {"right": "390 g; 390 − 90 = 300 g", "mistake": "Answering 390: stopping after the first step."}},
   {"n": 24, "say": "Find the number halfway between the two masses.", "ask": "What is the mass?", "look_for": {"right": "650 g", "mistake": "Writes 700: picks the next hundred, not halfway."}}

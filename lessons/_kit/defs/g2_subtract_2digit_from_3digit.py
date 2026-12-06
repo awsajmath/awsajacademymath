@@ -304,7 +304,7 @@ L["wedo"][1] = _tiny
 _layla = dict(_layla, stars=1)
 _layla.pop("notes", None)
 _layla["guide"] = _gd(**dict(_layla["guide"].kw, steps="1. How many more: find the difference. 2. Write 72 under the tens and ones of 180. 3. Ones: 0 − 2? Exchange: 10 − 2 = 8. 4. Tens: 7 − 7 = 0. Write the 0. 5. Hundreds: 1. Layla has 108 more.",
-                       tell="“How many more means find the difference: subtract.”"))
+                       tell="“Compare: find the gap.”"))
 L["youdo"][2] = _layla
 finish(L)
 
@@ -333,7 +333,7 @@ for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     (["Build 400: 4 hundreds only.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "3 hundreds, 9 tens, 10 ones. Take 26: 374."], VIS(400, 26), "“No tens and no ones: start with the hundreds.”", [P3(400), NLB(400, 26)]),
     (B10(426, 82, "6 − 2 = 4.") + ["2 − 8 tens: exchange 1 hundred for 10 tens, 12 − 8 = 4."], VIS(426, 82), "“Not enough tens: exchange a hundred.”", [P3(426), NLB(426, 82)]),
     (B10(265, 38, "5 − 8: exchange 1 ten, 15 − 8 = 7."), VIS(265, 38), "“5 tens and 15 ones is still 265.”", [P3(265), NLB(265, 38)]),
-    (["Build 180 on the chart.", "0 − 2: exchange 1 ten, 10 − 2 = 8.", "7 − 7 = 0 tens. 1 hundred: 108."], ["Draw 2 bars: Layla 180, Saad 72.", "Count on from 72 to 180: 108."], "“How many more is the difference: subtract.”", [P3(180), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Layla", "value": 180}, {"label": "Saad", "value": 72}], "diff": "?"}]),
+    (["Build 180 on the chart.", "0 − 2: exchange 1 ten, 10 − 2 = 8.", "7 − 7 = 0 tens. 1 hundred: 108."], ["Draw 2 bars: Layla 180, Saad 72.", "Count on from 72 to 180: 108."], "“Compare: the gap is the difference.”", [P3(180), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Layla", "value": 180}, {"label": "Saad", "value": 72}], "diff": "?"}]),
     (["Cut a 212 cm string (or use a 212 bar).", "Cut off 42 cm.", "Measure what is left: 170 cm."], VIS(212, 42), "“Cut off means take away.”", [{"k": "barmodel", "mode": "partwhole", "whole": 212, "parts": [42, "?"]}, NLB(212, 42)]),
     (["Build 300 with 3 hundred counters.", "Exchange 1 hundred for 10 tens, 1 ten for 10 ones.", "Take 47: 253."], VIS(300, 47), "“300 chairs, 47 in the hall: the rest is 253.”", [{"k": "barmodel", "mode": "partwhole", "whole": 300, "parts": [47, "?"]}, P3(300)]),
     (["Build 605: no tens.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take 48: 557."], VIS(605, 48), "“Work it out first, then circle 557.”", [P3(605), NLB(605, 48)]),

@@ -36,7 +36,8 @@ L = dict(
     intro=dict(
         vocab=[("bar model", "a picture of the story"), ("whole", "all of it"), ("part", "a piece")],
         svg=bm("?", [24, 15], W=320, h=64),
-        rule="Draw the bar. Put ? on the unknown. Whole missing: add. Part missing: subtract.",
+        rule="Read, Circle, Draw, Write, Solve.<br>? on the whole: add.<br>? on a part: subtract.",
+
         stem="The whole is ___. The parts are ___ and ___.",
     ),
     ido=[
@@ -96,13 +97,13 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Draw a bar model for a one-step story, put ? where the unknown is, and choose: whole missing, add; part missing, subtract: “The whole is ___. The parts are ___ and ___.”</p>
 <div class="dnm"><b>Do not miss:</b> decide from the BAR, not from one word. “More” can mean subtract (How many more?).</div>
 <h4>Key model</h4><p>Part-whole bar (whole on top, parts below) and comparison bars (two bars, the gap is the difference).</p>
-<h4>Avoid</h4><p>Key-word tricks on their own. Large numbers before the bar is secure.</p>""",
+<h4>Avoid</h4><p>Key-word tricks such as “altogether means add”: decide from the bar. Large numbers before the bar is secure.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, shapes, mass, money.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>A missing part in a bar.</li><li>“Altogether” means add.</li><li>Add a multiple of 10.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>A missing part in a bar.</li><li>? on the whole of a bar: add.</li><li>Add a multiple of 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot find a missing part to 10 with a bar, stay with objects and numbers within 20 first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>bar model</b> = a picture of the story</li><li><b>whole</b> = all of it</li><li><b>part</b> = a piece of the whole</li></ul>
 <h4>Teacher words</h4><ul><li>“What do we know? What do we want to find?”</li><li>“Is the ? the whole or a part?”</li><li>“Whole missing: add. Part missing: subtract.”</li></ul>
-<h4>Routine</h4><p>Read it twice, draw the bar, put the ?, write the equation, solve, check with the inverse.</p>""",
+<h4>Routine</h4><p>Read, Circle, Draw, Write, Solve, every word problem. Name the bar: Put together, Take away or Compare. Check with the inverse. End with “Why? Point to ...”.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Put together: whole missing.</li><li>Take from: part missing.</li><li>Compare: two bars, find the gap.</li></ol>
 <h4>Watch for</h4><ul><li><b>Adds every number:</b> “Is the ? the whole? If not, subtract.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A reads, B points to the ? on the bar and says “whole” or “part”.</p>
@@ -125,10 +126,10 @@ for p, g in zip(L["prereq"], [
         tier2="Ten frame with 6 counters; count the gaps.",
         watch="Writing 16 (adding). Response: “The parts make 10. Is 16 smaller than 10?”",
         stuck="Gate: if parts and wholes to 10 are not secure, use objects within 20 first."),
-    _gd(point="Altogether means the whole: add.", say="“Altogether means all of it.”",
+    _gd(point="Put together: the ? is the whole, so add.", say="“Where is the ? on the bar?”",
         ell="Gesture: hands come together.",
         tier2="Push two piles of cubes together.",
-        watch="Circling subtract. Response: “Put them together: add.”"),
+        watch="Circling subtract. Response: “Point to the ?. Is it the whole?”"),
     _gd(point="Add tens: the ones stay.", say="“35 and 2 more tens.”",
         ell="Frame: “35 + 20 = ___.”",
         tier2="Base 10: add 2 rods.",
@@ -152,7 +153,7 @@ for p, g in zip(L["ido"], [
         ell="Teach “how many more” = the difference. Use two cube towers.",
         tier2="Line up 36 and 52 cubes side by side; count the extra.",
         steps="1. Draw a bar for each child. 2. Find the gap. 3. Subtract: bigger − smaller.",
-        watch="Adding 52 + 36 because of “more”. Response: “More here means the gap. Subtract.”"),
+        watch="Adding 52 + 36 because of “more”. Response: “Point to the gap. We find the gap.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Add to: the result is missing.", say="“More get on. Whole or part missing?”",
@@ -179,13 +180,13 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(point="Put together: add.",
         steps="1. Read. 2. The ? is the whole. 3. Add 34 + 25.",
-        tell="“The ? is on top. Top means add.”",
+        tell="“The ? is the whole, so we add.”",
         ell="Frame: “There are ___ animals altogether.”",
         tier2="Base 10: tens first, then ones.",
         watch="Subtracting. Response: “Where is the ? on the bar?”"),
     _gd(point="Take from: subtract.",
         steps="1. 56 is the whole. 2. 31 are used. 3. Subtract.",
-        tell="“Used means taken away.”",
+        tell="“56 is the whole. Find the part left.”",
         ell="Teach “used”. Frame: “___ are left.”",
         tier2="Count back 3 tens, then 1.",
         watch="Writing 87. Response: “Can more be left than at the start?”"),
@@ -203,7 +204,7 @@ for p, g in zip(L["youdo"], [
         watch="Writing ? on top. Response: “Did Max have all 72 at the start?”"),
     _gd(point="Compare lengths: subtract.",
         steps="1. Find the longer ribbon. 2. Find the gap. 3. Subtract 45 − 28.",
-        tell="“How much longer means the gap.”",
+        tell="“Find the gap between the 2 bars.”",
         ell="Teach “longer”. Frame: “The red ribbon is ___ cm longer.”",
         tier2="Two strips of paper; line up the ends.",
         watch="Adding 45 + 28. Response: “Longer by: find the gap.”"),
@@ -215,7 +216,7 @@ for p, g in zip(L["youdo"], [
         watch="Writing 98. Response: “Is 60 the whole?”"),
     _gd(point="Start unknown: the whole is missing.",
         steps="1. Spent and left are parts. 2. ? on top. 3. Add 26 + 48.",
-        tell="“At first means before Pia spent. That is the whole.”",
+        tell="“At first is before Pia spent: the whole.”",
         ell="Teach “spent” and “at first”.",
         tier2="Play dirham coins: 26 dirhams and 48 dirhams together.",
         watch="Subtracting 48 − 26 = 22. Response: “Did Pia have more at first, or less?”",
@@ -261,7 +262,7 @@ upgrade(L, {
     "prereq": [
         dict(intro="In this problem we find a missing part.", steps=["The whole is 10.", "One part is 6.", "6 and 4 make 10. Write 4."],
              tools=[PW(10, [6, "?"])], point="The parts make the whole, so the missing part is 10 take away 6."),
-        dict(intro="In this problem we choose add or subtract.", steps=["Read “altogether”.", "Altogether means all of it: the whole.", "Circle add."],
+        dict(intro="In this problem we choose add or subtract.", steps=["Draw a Put together bar.", "Find the ?: the whole.", "Circle add."],
              tools=[PW("?", [3, 4])]),
         dict(intro="In this problem we find how many tens to add.", steps=["Start at 35.", "Count on in tens: 45, 55.", "2 tens: write 20."],
              tools=[{"k": "numberline", "from": 30, "to": 60, "step": 5, "labels": "all", "jumps": [[35, 45, "+10"], [45, 55, "+10"]]}],
@@ -295,14 +296,14 @@ upgrade(L, {
              tools=[PW(56, [31, "?"], "pencils"), COL(56, 31, "-")]),
         dict(intro="In this problem we fill in the bar ourselves.", tools=[PW("?", [23, 14], "children")]),
         dict(intro="In this problem we choose the number sentence.", point="72 is the whole and a part is missing, so we subtract: 72 − 35 = 37.",
-             steps="1. 72 is the whole. 2. 35 is a part. 3. Circle 72 − 35 = ?. 4. Work it out: 37.",
+             steps="1. 72 is the whole. 2. 35 is a part. 3. Circle 72 − 35 = ?. 4. Solve: 72 − 35 = 37.",
              tell="“Find the whole first. The whole goes first when we subtract.”", ell="Frame: “The whole is ___, so I circle ___.”",
              tier2="Cover the wrong sentences one at a time: “Does this match the bar?”", watch="Circling 35 − 72. Response: “Can we take 72 from 35? Start with the whole.”",
              tools=[PW(72, [35, "?"], "marbles"), COL(72, 35, "-")]),
         dict(intro="In this problem we compare 2 ribbons.", point="How much longer is the gap between the bars. The gap is the difference, so we subtract: 45 − 28 = 17 cm.",
              tools=[CP("blue", 28, "red", 45, "cm"), COL(45, 28, "-")]),
         dict(intro="In this problem we circle every number sentence that matches.", point="60 is the whole and 38 is a part. Both 38 + ? = 60 and 60 − 38 = ? find the missing part: 22.",
-             steps="1. 60 is the whole. 2. 38 is a part. 3. Circle each sentence with ? as the missing part. 4. Work it out: 22.",
+             steps="1. 60 is the whole. 2. 38 is a part. 3. Circle each sentence with ? as the missing part. 4. Solve: 60 − 38 = 22.",
              tell="“There can be more than 1 answer. Check every sentence.”", ell="Teach “all”: more than 1. Frame: “___ matches because ___.”",
              tier2="Count on from 38 to 60 on a number line: +2, +20.", watch="Circling only one sentence. Response: “Check them all. Is 60 − 38 = ? the same story?”",
              tools=[PW(60, [38, "?"], "cars"), NLJ(38, 60)], reveals="Sees that an addition and a subtraction can match the same bar."),
@@ -339,7 +340,7 @@ TAKE = lambda w, a: [f"Make a cube train of {w} (the whole).", f"Break off {a}."
 CMPC = lambda a, b: [f"Make cube trains of {a} and {b}.", "Line them up at one end.", "Count the extra cubes on the longer train."]
 for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     (["Put 10 counters on a ten frame.", "Cover 6 of them.", "Count the ones you can see: 4."], ["Draw the bar: 10 on top, 6 and ? below.", "10 − 6 = 4."], "“6 and 4 make 10.”", [PW(10, [6, "?"]), {"k": "tenframe", "count": 6}]),
-    (["Make 2 piles of counters.", "Push them together: altogether.", "Putting together is add."], ["Draw a bar with ? on top and 2 parts below."], "“Altogether: the whole is missing, so add.”", [PW("?", [3, 4])]),
+    (["Make 2 piles of counters.", "Push them together: the whole.", "The ? is the whole: add."], ["Draw a bar with ? on top and 2 parts below."], "“The whole is missing, so add.”", [PW("?", [3, 4])]),
     (["Build 35 with rods and cubes.", "Add rods until you have 55.", "Count the rods you added: 2, so 20."], ["Number line from 35.", "Jump in 10s to 55: 2 jumps, 20."], "“35 and 20 make 55.”", [{"k": "numberline", "from": 30, "to": 60, "step": 5, "labels": "all", "jumps": [[35, 45, "+10"], [45, 55, "+10"]]}, {"k": "bundles", "tens": 3, "ones": 5}]),
     (JOIN(24, 15), ["Draw the bar: ? on top, 24 and 15 below.", "Tens 30, ones 9: 39."], "“The whole is missing, so I add.”", [PW("?", [24, 15], "apples"), {"k": "bundles", "tens": 3, "ones": 9}]),
     (TAKE(48, 23), ["Draw the bar: 48 on top, 23 and ?.", "48 − 23: tens 20, ones 5: 25."], "“A part is missing, so I subtract.”", [PW(48, [23, "?"], "balloons"), {"k": "bundles", "tens": 4, "ones": 8}]),
@@ -348,7 +349,8 @@ for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     (["Make a train of 30 cubes.", "Add cubes until it is 47.", "Count the cubes you added: 17."], ["Draw the bar: 47 on top, 30 and ?.", "Count on from 30 to 47: 17."], "“The change is a part. Subtract or count on.”", [PW(47, [30, "?"], "cards"), NLJ(30, 47)]),
     (["Put 40 dh in play coins (25 + 10 + 5).", "Put the 65 dh price card beside it.", "Add coins to reach 65: 25 dh more."], ["Draw 2 bars: Lee 40, Toy 65.", "The gap is what Lee needs: 65 − 40 = 25."], "“The gap is what Lee still needs.”", [CP("Lee", 40, "Toy", 65, "dirhams"), {"k": "coins", "coins": [25, 10, 5], "price": "65 dh", "grade": "Grade 2"}]),
     (["Put 25 counters (birds left) and 12 counters (flew away) on the table.", "Put them together: all the birds at first.", "Count: 37."], ["Draw the bar: ? on top, 12 and 25 below.", "12 + 25 = 37."], "“The start is the whole: add the parts.”", [PW("?", [12, 25], "birds")]),
-    (JOIN(34, 25), ["Draw the bar: ? on top, 34 and 25.", "Tens 50, ones 9: 59."], "“Altogether: add.”", [PW("?", [34, 25], "animals"), {"k": "bundles", "tens": 5, "ones": 9}]),
+    (JOIN(34, 25), ["Draw the bar: ? on top, 34 and 25.", "Tens 50, ones 9: 59."], "“The ? is the whole: add.”"
+, [PW("?", [34, 25], "animals"), {"k": "bundles", "tens": 5, "ones": 9}]),
     (TAKE(56, 31), ["Draw the bar: 56 on top, 31 and ?.", "56 − 31 = 25."], "“56 is the whole, 31 is a part: subtract. True.”", [PW(56, [31, "?"], "pencils")]),
     (JOIN(23, 14), ["Draw the bar: ? on top, 23 and 14 below.", "23 + 14 = 37."], "“Boys and girls are parts. The class is the whole.”", [PW("?", [23, 14], "children")]),
     (["Make a train of 38 cubes.", "Add cubes until it is 60.", "Count the cubes added: 22."], ["Draw the bar: 60 on top, 38 and ?.", "38 + ? = 60 and 60 − 38 = ? both fit."], "“One bar, two number sentences.”", [PW(60, [38, "?"], "cars"), NLJ(38, 60)]),
@@ -511,3 +513,14 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the missing number with your number cards.', choices=[35, 36, 37], answer=36, correct_when='Shows 36 (the number cards): ? + 25 = 61 · ? = 36', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 61, 'parts': ['?', 25], 'unit': 'apples'}),
     ],
 })
+
+# ---------- rewrite-wordprob (Tim, 6 Dec, mockup rewrite-2): Read, Circle, Draw, Write, Solve with the schema name,
+# one action per line, ending with a Why prompt answered by pointing; Learn words with a picture first ----------
+import defs._wordprob as WP  # noqa: E402
+WP.rcdws(L, {
+    "ido": ["Put together", "Take away", "Compare"],
+    "wedo": ["Put together", "Put together", "Compare", "Take away"],
+    "youdo": ["Put together", None, "Put together", None, None, "Compare", ("Take away", "? − 26 = 48 · ? = 74"), "Compare"],
+    "exit": ["Take away", "Put together"],
+})
+WP.vpics(L)

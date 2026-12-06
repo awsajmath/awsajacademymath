@@ -2,7 +2,7 @@
 Sources: WRM Year 3 Summer Block 1 (Fractions B) Step 1 teaching slides, worksheet, answers, TA pre-teach, true or
 false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn (defs/_g3_fractions.py and
 defs/_g4_fractions.py): bars cut into equal parts shaded in two colors (the first fraction, then the one we add),
-part-whole models, fraction number lines with hops, and stacked-fraction number sentences with write-in boxes.
+part-whole models, fraction number lines with jumps, and stacked-fraction number sentences with write-in boxes.
 Same denominator, total 1 or less. Fractions are always stacked (never a slash).
 Built by year batch yb30 in the new design (warm4, intros, tools, test formats: multiple choice, true or false,
 explain why)."""
@@ -78,10 +78,10 @@ L = dict(
              notes="ASK: “The parts are 2 fifths and 1 fifth. What is the whole?” SAY: “Add the parts: 2 fifths and 1 more fifth is 3 fifths.”"),
         dict(wide=True, prompt="Add. Use the number line.", svg=pic(fnl(8, labels="ends", hops=[(0, 3), (3, 7)], grow=False), E((3, 8), "+", (4, 8), "=", (None, None))),
              work="", a="7 eighths",
-             notes="DO: Hop 3 eighths from 0. Then hop 4 more eighths. ASK: “Where do we land?” Count the ticks: 7 eighths."),
+             notes="DO: Jump 3 eighths from 0. Then jump 4 more eighths. ASK: “Where do we land?” Count the ticks: 7 eighths."),
         dict(prompt="Noor eats this much pizza. Sara eats this much. Find the fraction they eat altogether.",
              svg=pic(NC(bar(12, [5, 1], w=330, h=50)), E((5, 12), "+", (1, 12), "=", (None, None))), work="", a="6 twelfths",
-             notes="SAY: “Noor: 5 twelfths. Sara: 1 twelfth. Altogether means add.” Count the shaded parts: 6 twelfths. (Some notice it is half the pizza: a bonus, not needed.)"),
+             notes="SAY: “Noor: 5 twelfths. Sara: 1 twelfth. The ? is the whole: add.” Count the shaded parts: 6 twelfths. (Some notice it is half the pizza: a bonus, not needed.)"),
     ],
     youdo=[
         dict(stars=1, prompt="Add. Use the bar.", svg=pic(NC(bar(3, [1, 1], w=240)), E((1, 3), "+", (1, 3), "=", (None, 3))), work="", a="2 thirds"),
@@ -123,8 +123,8 @@ L["guide"] = {
 <h4>Routine</h4><p>Read it, shade it, count the parts, say the stem, write it. Read fractions as words (“2 fifths”), not “2 over 5”.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>1 seventh and 2 more sevenths on one bar: 3 sevenths.</li><li>Tiny's mistake (6 fourteenths): the bar still has 7 parts.</li><li>Name the rule: add the numerators, keep the denominator.</li></ol>
 <h4>Watch for</h4><ul><li><b>Adds the denominators:</b> “Count the parts in the bar. Are there 14?”</li></ul>""",
-    "We Do": """<h4>Partner talk</h4><p>A shades on the bar or hops on the line, B says the stem. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Draws a new bar for each fraction:</b> “Add the second part onto the SAME bar.”</li><li><b>Number line: counts the ticks from 1:</b> “Start at 0. Count the hops.”</li></ul>
+    "We Do": """<h4>Partner talk</h4><p>A shades on the bar or jumps on the line, B says the stem. Swap.</p>
+<h4>Watch for</h4><ul><li><b>Draws a new bar for each fraction:</b> “Add the second part onto the SAME bar.”</li><li><b>Number line: counts the ticks from 1:</b> “Start at 0. Count the jumps.”</li></ul>
 <h4>If stuck</h4><p>Give a strip already cut into parts: “How many parts shaded? What kind of part?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and colored pencils on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add the numerators and keep the denominator on a bar. Leave the missing numerator and 3 fractions (★★★) until this is secure.</p>""",
@@ -179,15 +179,15 @@ finish(L, {
              say="“What do the parts make?”", ell="Point to “part”, “part”, “whole”. Frame: “The whole is ___.”",
              tier2="Shade 2 parts, then 1 part, of a 5-part strip.", watch="Writing 3 over 10. Response: “The parts are fifths. The whole is fifths too.”",
              tools=[PW(5, 2, 1), FB(5, 3)]),
-        dict(intro="In this problem we add on a number line.", point="Each hop is a number of eighths: 3 eighths, then 4 more, lands on 7 eighths.",
-             steps=["Start at 0.", "Hop 3 eighths.", "Hop 4 more eighths.", "Land on 7 eighths. Write 7 over 8."],
+        dict(intro="In this problem we add on a number line.", point="Each jump is a number of eighths: 3 eighths, then 4 more, lands on 7 eighths.",
+             steps=["Start at 0.", "Jump 3 eighths.", "Jump 4 more eighths.", "Land on 7 eighths. Write 7 over 8."],
              say="“How many eighths altogether?”", ell="Count the ticks aloud together: “1 eighth, 2 eighths ...”.",
-             tier2="Put a finger on each tick as you hop.", watch="Counting the tick at 0 as 1. Response: “Count the hops, not the start.”",
+             tier2="Put a finger on each tick as you jump.", watch="Counting the tick at 0 as 1. Response: “Count the jumps, not the start.”",
              tools=[NL(8, 3, 4)]),
         dict(intro="In this problem we find how much pizza Noor and Sara eat altogether.",
-             point="Altogether means add: 5 twelfths and 1 twelfth is 6 twelfths. The pizza is still cut into 12 equal parts.",
+             point="Put together: 5 twelfths and 1 twelfth is 6 twelfths. The pizza is still cut into 12 equal parts.",
              steps=["Noor: 5 twelfths.", "Sara: 1 twelfth.", "Add the numerators: 5 + 1 = 6.", "Write 6 over 12."],
-             say="“Altogether: add or take away?”", ell="Pre-teach “altogether” with a big circle of both arms. Frame: “They eat ___ twelfths.”",
+             say="“Put together or take away?”", ell="Pre-teach “altogether” with a big circle of both arms. Frame: “They eat ___ twelfths.”",
              tier2="A paper circle cut into 12; color 5, then 1.", watch="Writing 6 over 24. Response: “Is the pizza cut into 24 parts?”",
              tools=[FB(12, 6)]),
     ],
@@ -214,10 +214,10 @@ finish(L, {
              tell="“Look for the answer that keeps quarters.”", ell="Read the 4 choices aloud as words: “3 eighths, 3 quarters ...”.",
              tier2="Shade 1, then 2 parts on a 4-part strip; compare with the choices.", watch="Circling a) 3 eighths. Response: “Is the bar cut into 8 parts?”",
              reveals="Avoids adding the denominators.", tools=[FB(4, 3)]),
-        dict(intro="In this problem we add on a number line.", point="Hop 2 tenths, then 5 more tenths: 7 tenths.",
-             steps=["1. Start at 0.", "2. Hop 2 tenths.", "3. Hop 5 more tenths.", "4. Write 7 over 10."],
-             tell="“Count the hops, not the ticks.”", ell="Count aloud: “1 tenth, 2 tenths ...”.",
-             tier2="Finger on each tick while counting.", watch="Landing on 8 tenths. Response: “Start at 0. Count each hop.”", tools=[NL(10, 2, 5)]),
+        dict(intro="In this problem we add on a number line.", point="Jump 2 tenths, then 5 more tenths: 7 tenths.",
+             steps=["1. Start at 0.", "2. Jump 2 tenths.", "3. Jump 5 more tenths.", "4. Write 7 over 10."],
+             tell="“Count the jumps, not the ticks.”", ell="Count aloud: “1 tenth, 2 tenths ...”.",
+             tier2="Finger on each tick while counting.", watch="Landing on 8 tenths. Response: “Start at 0. Count each jump.”", tools=[NL(10, 2, 5)]),
         dict(intro="In this problem we find the missing numerator.", point="Something + 4 ninths = 7 ninths. 7 − 4 = 3, so 3 ninths.",
              steps=["1. Look at the total: 7 ninths.", "2. 4 ninths are given.", "3. 7 − 4 = 3.", "4. Write 3."],
              tell="“How many more ninths make 7?”", ell="Frame: “___ ninths and 4 ninths is 7 ninths.”",
@@ -321,14 +321,14 @@ _add_support(L, {
     "wedo": [_fs(9, 2, 4),
              _S(["Take a strip of 5 parts.", "Cover 2 parts, then 1 more.", "The whole is the covered parts: 3 fifths."], ["Draw the part-whole model.", "Add the numerators of the parts: 2 + 1 = 3."],
                 "“The parts make the whole. Fifths and fifths make fifths.”", [PW(5, 2, 1), FB(5, 3)]),
-             _S(["Use a strip of 8 parts under a number line.", "Walk a counter 3 parts, then 4 more."], ["Draw a 0 to 1 line with 8 equal hops.", "Hop 3, then 4: land on 7 eighths."],
-                "“Each hop is 1 eighth. We count the hops.”", [NL(8, 3, 4), FB(8, 7)]),
+             _S(["Use a strip of 8 parts under a number line.", "Walk a counter 3 parts, then 4 more."], ["Draw a 0 to 1 line with 8 equal jumps.", "Jump 3, then 4: land on 7 eighths."],
+                "“Each jump is 1 eighth. We count the jumps.”", [NL(8, 3, 4), FB(8, 7)]),
              _fs(12, 5, 1)],
     "youdo": [_fs(3, 1, 1), _fs(5, 1, 2), _fs(6, 1, 4),
               _S(["Take a strip of 9 parts.", "Cover 4 parts, then 3 more.", "The whole is 7 ninths."], ["Draw the part-whole model.", "4 + 3 = 7. Keep ninths."],
                  "“The parts make the whole.”", [PW(9, 4, 3), FB(9, 7)]),
               _fs(4, 1, 2, "Hold the strip by each choice: only 3 quarters matches."),
-              _S(["Lay a strip of 10 parts under the line.", "Walk a counter 2 parts, then 5 more."], ["Draw 10 equal hops 0 to 1.", "Hop 2, then 5: 7 tenths."],
+              _S(["Lay a strip of 10 parts under the line.", "Walk a counter 2 parts, then 5 more."], ["Draw 10 equal jumps 0 to 1.", "Jump 2, then 5: 7 tenths."],
                  "“We count tenths. 2 and 5 more is 7.”", [NL(10, 2, 5), FB(10, 7)]),
               _S(["Take a strip of 9 parts. Cover 7.", "Take away the 4 ninths given.", "Count what is left: 3."], ["Draw a 9-part bar. Shade 7.", "Mark 4 of them. The others are 3."],
                  "“4 and what make 7? 3 ninths.”", [FB(9, 7), {"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": ["?", 4], "unit": "ninths"}]),

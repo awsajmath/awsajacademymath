@@ -113,7 +113,7 @@ L["guide"] = guide(
     ido_watch=["<b>Adds 3 for “3 times as many” (13):</b> “Make 3 copies of the set, not 3 more.”",
                "<b>Draws the wrong number of parts:</b> “One equal part for each time: draw 3.”"],
     talk="Partner A reads the problem and builds it with counters. Partner B draws the bars and says the sentence. Swap.",
-    wedo_watch=["<b>Says twice as many as 6 is 8:</b> “Twice: 2 lots of 6.”", "<b>Picks bar A (4 parts):</b> “Count the parts: 3 times means 3 parts.”"],
+    wedo_watch=["<b>Says twice as many as 6 is 8:</b> “Twice: 2 groups of 6.”", "<b>Picks bar A (4 parts):</b> “Count the parts: 3 times means 3 parts.”"],
     stuck="Start with twice as many as a small set (3 → 6) with counters before 3 times and before working back.",
     indep="Check every student's first ★ problem within 2 minutes. Counters, cubes and a multiplication chart on the tables. Read each question aloud.",
     skip="Protect: twice or 3 times as many, build it, bar model, find the amount. Leave the ★★★ problems (how many more, work back from a total) until the bar model is secure.",
@@ -211,7 +211,7 @@ _T = {2: "twice", 3: "3 times", 4: "4 times", 5: "5 times", 6: "6 times"}
 def _sc(a, k, an, bn, unit=None):
     b = a * k
     return S([f"Make a tower of {a} cubes for {an}.", f"Make {k} towers of {a} for {bn}. Push them together: {b}."],
-             [f"Draw a bar of {a} for {an}.", f"Draw {k} bars of {a} end to end for {bn}: {k} × {a} = {b}."], f"“{_T[k]} as many means {k} lots of {a}.”",
+             [f"Draw a bar of {a} for {an}.", f"Draw {k} bars of {a} end to end for {bn}: {k} × {a} = {b}."], f"“{_T[k]} as many means {k} groups of {a}.”",
              [CMP(an, a, bn, b, unit, answer=b), CUBES([a] * k)])
 
 
@@ -233,9 +233,9 @@ sup(L, {
              S(["Make 1 cube for girls. Make 3 cubes for boys.", "Boys is 3 of the girls’ cube: 3 times as many."], ["Look at each bar model: is the boys bar 3 equal girls bars?"],
                "“3 times as many: 3 equal bars.”", [CMP("girls", 1, "boys", 3, answer=3), CUBES([1, 1, 1])]),
              S(["Make a tower of 6. Make 2 towers of 6 for twice: 12.", "Tiny made 6 + 2 = 8. That is 2 more, not twice."], ["Draw a bar of 6. Draw 2 bars of 6: 12."],
-               "“Twice means 2 lots of 6, not 2 more.”", [CMP("6", 6, "twice", 12, answer=12), CUBES([6, 6])])],
+               "“Twice means 2 groups of 6, not 2 more.”", [CMP("6", 6, "twice", 12, answer=12), CUBES([6, 6])])],
     "youdo": [_howmany(2, 6, "cats", "dogs"), _sc(5, 2, "red", "blue", "m"), _sc(4, 3, "Sam", "Lee"), _sc(8, 5, "red", "blue", "m"), _sc(4, 5, "Ron", "Esther"),
-              S(["Make a tower of 4. Make 3 towers of 4: 12."], ["Draw 3 bars of 4 end to end: 12."], "“3 times 4 is 3 lots of 4: 12.”",
+              S(["Make a tower of 4. Make 3 towers of 4: 12."], ["Draw 3 bars of 4 end to end: 12."], "“3 times 4 is 3 groups of 4: 12.”",
                 [CMP("4", 4, "3 times", 12, answer=12), CUBES([4, 4, 4])]),
               S(["Make a tower of 10 for Annie. Make 3 towers of 10 for Ron: 30.", "Line them up: Ron has 2 more towers, 20 more."], ["Draw 1 bar of 10 and 3 bars of 10. The extra part is 20."],
                 "“First find Ron’s. Then find the difference.”", [CMP("Annie", 10, "Ron", 30, answer=20), CUBES([10, 10, 10])]),
@@ -250,7 +250,7 @@ warm(L, [
     Wn("In this box we find 5 × 3.", ["3 groups of 5.", "Count in 5s: 5, 10, 15.", "Write 15."], "5 × 3 is 3 equal groups of 5.", "Frame: “3 groups of 5 is ___.”",
        "Hold up 3 hands. Count the fingers in 5s.", "Writing 8 (5 + 3). Response: “× means groups.”", [EQ(3, 5), ARR(3, 5)],
        S(["Make 3 groups of 5 counters. Count in 5s."], ["Draw 3 rows of 5 dots."], "“3 fives is 15.”", [ARR(3, 5)])),
-    Wn("In this box we double 15.", ["Double means 2 lots of 15.", "Double 10 is 20. Double 5 is 10.", "20 + 10 = 30."], "Double the tens, double the ones, then add.",
+    Wn("In this box we double 15.", ["Double means 2 groups of 15.", "Double 10 is 20. Double 5 is 10.", "20 + 10 = 30."], "Double the tens, double the ones, then add.",
        "Frame: “Double 15 is ___.”", "Build 15 twice with base 10.", "Writing 17 (15 + 2). Response: “Double is 15 + 15.”", [BUN(30), CUBES([15, 15])],
        S(["Build 15 with base 10. Build another 15.", "Count: 2 tens and 10 ones = 30."], ["Draw 15 twice: sticks and dots. Count all: 30."], "“15 and 15 is 30.”", [BUN(30)])),
     Wn("In this box we count the money.", ["Start with the biggest coin.", "Count on, coin by coin.", "Write 60 dirhams."],

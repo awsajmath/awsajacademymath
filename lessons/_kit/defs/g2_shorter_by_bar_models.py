@@ -42,7 +42,8 @@ L = dict(
     intro=dict(
         vocab=[("shorter", "has less length"), ("difference", "how much longer or shorter"), ("compare", "look at two lengths: which is longer, which is shorter")],
         svg=cmp("A", 21, "B", 30, diff=9),
-        rule="Draw a bar for each length. The dashed gap is the difference. Longer − shorter = difference.",
+        rule="Read, Circle, Draw, Write, Solve.<br>Draw a bar for each length.<br>The gap is the difference.",
+
         stem="The ___ is ___ cm shorter than the ___.",
     ),
     ido=[
@@ -276,7 +277,7 @@ warm(L, [
       "Give 6 rods of 10.", "Writing 16 (10 + 6). Response: “6 groups of 10. Count in 10s.”", [BUN(60), EQ(6, 10)],
       S(["Lay out 6 rods. Count in 10s: 60."], ["Draw 6 sticks. Write 10, 20 ... 60."], "“6 tens is 60.”", [BUN(60)])),
     W("In this box we read a number line to 1,000.", ["The line goes 0 to 1,000 in 100s.", "Count the jumps to the arrow: 100, 200 ... 600.", "Write 600."],
-      "Count the gaps: 10 gaps, so each one is 100.", "Frame: “The arrow is at ___.”", "Hop a finger along the marks in 100s.",
+      "Count the gaps: 10 gaps, so each one is 100.", "Frame: “The arrow is at ___.”", "Jump a finger along the marks in 100s.",
       "Writing 6. Response: “Each mark is 100, not 1.”", [NL(0, 1000, 100, marks=[600]), PV(600)],
       S(["Lay 10 hundred flats in a row: 0 to 1,000.", "Count 6 flats: 600."], ["Draw the line. Write 100, 200 ... under the marks."], "“Each jump is 100.”",
         [NL(0, 1000, 100, marks=[600])])),
@@ -410,3 +411,9 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[33, 34, 35], answer=34, correct_when='Shows 34 cm after the steps: 58 − 24 = ? · ? = 34 cm', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'straw', 'value': '?'}, {'label': 'stick', 'value': 58}], 'diff': '?', 'unit': 'cm', 'answer': 34}),
     ],
 })
+
+# ---------- rewrite-wordprob (Tim, 6 Dec, mockup rewrite-2): Read, Circle, Draw, Write, Solve with the schema name,
+# one action per line, ending with a Why prompt answered by pointing; Learn words with a picture first ----------
+import defs._wordprob as WP  # noqa: E402
+WP.rcdws(L, {"ido": ["Compare"] * 3, "wedo": ["Compare"] * 4, "youdo": ["Compare"] * 8, "exit": ["Compare"] * 2})
+WP.vpics(L)

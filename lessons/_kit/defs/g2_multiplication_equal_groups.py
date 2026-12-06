@@ -277,7 +277,7 @@ finish(L, {
     "exit": [
         dict(intro="In this problem we make 4 equal groups of 3.", point="Make equal groups and find the total: 4 groups of 3 is 12.",
              ell="Read the prompt aloud. Point to “groups” and “altogether”.", tier2="Allow 12 counters and 4 paper plates.",
-             watch="Writing 4 (the groups, not the total). Response: “Altogether means count them all.”",
+             watch="Writing 4 (the groups, not the total). Response: “Equal groups: count them all.”",
              reveals="Makes equal groups and finds the total: 12.", tools=[EG(4, 3)]),
         dict(intro="In this problem we decide equal or not equal and explain why.", point="Recognize equal groups and give a reason: each group needs the same number.",
              ell="Frame: “B is not equal because ___.”", tier2="Allow students to write the count under each plate.",

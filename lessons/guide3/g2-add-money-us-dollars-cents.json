@@ -10,7 +10,7 @@
   {"n": 8, "say": "50 dh and 50 dh make 100 dh, which is QR 1.", "ask": "What is the total?", "look_for": {"right": "QR 10 and 0 dh (QR 10)", "mistake": "Writes QR 9 and 100 dh: does not exchange 100 dh for QR 1."}},
   {"n": 9, "say": "Add the riyals, then add the dirhams.", "ask": "What is the total?", "look_for": {"right": "QR 8 and 32 dh", "mistake": "Writes QR 40: adds 3 + 5 + 12 + 20 as one number."}},
   {"n": 10, "say": "Add the riyals, then add the dirhams.", "ask": "What is QR 6 and 30 dh + QR 1 and 41 dh?", "look_for": {"right": "QR 7 and 71 dh", "mistake": "Writes 71 dh only: forgets to add the riyals."}},
-  {"n": 11, "say": "Altogether means we add.", "ask": "How much money do they have altogether?", "look_for": {"right": "QR 8 and 80 dh", "mistake": "Writes QR 4 and 30 dh: takes away, not adds."}},
+  {"n": 11, "say": "Both parts are known, so we add.", "ask": "How much money do they have altogether?", "look_for": {"right": "QR 8 and 80 dh", "mistake": "Writes QR 4 and 30 dh: takes away, not adds."}},
   {"n": 12, "say": "Add the dirhams first, then exchange 100 dh for QR 1.", "ask": "What is the total?", "look_for": {"right": "QR 10 and 25 dh", "mistake": "Writes QR 9 and 125 dh: does not exchange 100 dh for QR 1."}},
   {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "How much money is in problem 1?", "look_for": {"right": "QR 2 and 66 dh", "mistake": "Writing QR 7: counting the coins."}},
   {"n": 14, "say": "Add the two parts to find the total.", "ask": "What is QR 2 and 50 dh + QR 3 and 40 dh?", "look_for": {"right": "QR 5 and 90 dh", "mistake": "Writes QR 90 and 5 dh: mixes up riyals and dirhams."}},
