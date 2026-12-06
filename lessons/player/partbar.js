@@ -93,7 +93,7 @@
     let h = '<div class="pb-track" role="navigation" aria-label="Lesson parts"><span class="pb-lab">Lesson</span>';
     parts.forEach(p => {
       const last = p.idx[p.idx.length - 1], at = p.idx.indexOf(c), here = at >= 0, done = (c >= 0 && c > last) || written >= last;
-      h += `<div class="pb-part${here ? ' here' : ''}${done ? ' done' : ''}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
+      h += `<div class="pb-part${here ? ' here' : ''}${done ? ' done' : ''}" data-part="${p.idx.join(' ')}" title="Go to ${esc(p.name)}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
         `<button type="button" class="pb-name" data-go="${p.idx[0]}" title="Go to ${esc(p.name)}">${esc(p.name)}</button>` +
         (here ? `<span class="pb-badge">slide ${at + 1} of ${p.idx.length}</span>` : '') +
         '</div><div class="pb-dots">' +
@@ -113,11 +113,15 @@
     });
     el.innerHTML = h + '</div>';
   }
+  // a click anywhere on a part (its name or its empty space, Tim 6 Dec) goes to its first slide; in the PDF view, to the
+  // part's first problem on the sheet (its first slide that has one). A dot goes to its own slide or problem.
   function onClick(e) {
-    const g = e.target.closest('[data-go]'); if (!g) return;
-    const i = +g.dataset.go;
-    // the PDF view: a dot (or a part's name) focuses its problem on the sheet and zooms in to it, like a tap on the
-    // problem; a slide with no problem on the sheet opens on the slides
+    if (e.target.closest('a')) return;                       // the Paper link opens its deck
+    const g = e.target.closest('.pb-dot'), pt = e.target.closest('.pb-part'); if (!g && !pt) return;
+    let i = g ? +g.dataset.go : +pt.dataset.part.split(' ')[0];
+    if (!g && sheetMode()) { const k = pt.dataset.part.split(' ').map(Number).find(x => sheetOfSlide(x)); if (k != null) i = k; }
+    // the PDF view: the problem is focused on the sheet and zoomed in to, like a tap on the problem; a slide with no
+    // problem on the sheet opens on the slides
     const m = sheetMode() && sheetOfSlide(i);
     try { if (m) { P.nav.sheet(m); const A = window.AwsajAplus; if (A && A.refocus) setTimeout(() => A.refocus(), 60); } else P.nav.go(i); } catch (x) { }
     setTimeout(render, 30);

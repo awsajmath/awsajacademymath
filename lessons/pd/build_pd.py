@@ -6,7 +6,7 @@
 DRAFT TEXT: the curriculum lead's Claude Duet is drafting these guides as Google Docs. When the Docs are ready, their text
 replaces the text below (edit GUIDES, rebuild). Written for teachers and instructional assistants. No em dashes.
 """
-import html, os
+import json, html, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 NOTE = '<!-- DRAFT: the curriculum lead\'s Google Docs (drafted with Claude Duet) will replace this text. Edit lessons/pd/build_pd.py and rebuild. -->'
@@ -144,15 +144,17 @@ def main():
         f.write(CSS.lstrip())
     tiles = ''.join(f'<a class="tile" href="{slug}.html" data-guide="{slug}"><b>{html.escape(t)}</b><span>{html.escape(sub)}</span></a>' for slug, t, sub, _ in GUIDES)
     tiles += '<a class="tile" href="lesson-flow.html" data-guide="lesson-flow"><b>Printable: the 45-minute lesson flow</b><span>One page for every classroom.</span></a>'
-    QG = [('b', 'quick-guide-b-two-pathways', 'The two pathways and the decision points'), ('c', 'quick-guide-c-assessments', 'Assessments'), ('g', 'quick-guide-g-strand-record', 'Using the strand record (Google Sheet)'),
-          ('a', 'quick-guide-a-lesson-on-the-board', 'Navigating a lesson on the board'), ('f', 'quick-guide-f-no-writing-access', 'No writing access: teacher guide'),
-          ('d', 'quick-guide-d-printing', 'Printing'), ('e', 'quick-guide-e-leading-a-group', 'For instructional assistants: leading a group')]
-    qtiles = ''.join(f'<a class="tile" href="guides/{f}.pdf" target="_blank" rel="noopener" data-quick="{l}"><b>{html.escape(t)}</b><span>Quick guide {l} · PDF, one page</span></a>' for l, f, t in QG)
+    # the numbered reference guides (pd/guides/, Tim 6 Dec: "call them 1 2 3", "make it fun") replace quick guides a to g
+    RG = json.load(open(os.path.join(HERE, '..', '..', 'pd', 'guides', 'guides.json'), encoding='utf-8'))
+    rtiles = ''.join(f'<a class="tile" href="../../pd/guides/{slug}.html" data-ref="{n}"><b>{n}. {html.escape(fun)}</b><span>{html.escape(t)} · web page and PDF</span></a>' for n, slug, fun, t in RG)
     idx = ('<h1>Professional development</h1><p class="sub">Short guides for teachers and instructional assistants. '
            'The curriculum lead runs the PD sessions; these pages are what the sessions point to.</p>'
-           '<h2 style="margin-top:22px">Quick guides: one page each, to print or keep</h2>'
-           '<p class="sub"><a class="b" href="guides/pd-quick-guides-all.pdf" target="_blank" rel="noopener"><b>All the quick guides in one PDF</b> (8 pages, with contents)</a></p>'
-           f'<div class="tiles">{qtiles}</div>'
+           '<div class="tiles" style="margin-top:18px"><a class="tile" href="../../pd/leaders/" data-pd="leaders" style="background:#FDEDEA;border-color:#E86A5C">'
+           '<b>Teacher leader PD: Lesson Player Pro</b><span>45 minutes of hands-on missions on your own laptop, with badges. The presenter screen: add ?board to the link.</span></a></div>'
+           '<h2 style="margin-top:22px">Reference guides: one page each, to read, print or keep</h2>'
+           '<p class="sub"><a class="b" href="../../pd/guides/awsaj-math-reference-guides.pdf" target="_blank" rel="noopener"><b>All 10 guides in one PDF</b>&nbsp;(11 pages, with contents)</a> '
+           '<a class="b" href="../../pd/guides/">All guides on the web</a></p>'
+           f'<div class="tiles">{rtiles}</div>'
            '<h2 style="margin-top:22px">Guides on the website</h2>'
            f'<div class="tiles">{tiles}</div>')
     with open(os.path.join(HERE, 'index.html'), 'w', encoding='utf-8') as f:

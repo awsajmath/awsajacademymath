@@ -591,3 +591,6 @@ html.aplus #apCam{display:none!important}
 html.aplus #pspop{left:48px!important}
 html.aplus body.space-pan #wrap,html.aplus body.space-pan #sheet{cursor:grab}
 @media print{html.aplus #apPen{display:none!important}}
+
+/* Full screen at the foot of the pen rail (Tim, 6 Dec) */
+html.aplus #apPen .ap-rfs{margin-top:auto;flex:none}
