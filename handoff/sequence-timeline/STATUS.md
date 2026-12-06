@@ -23,8 +23,8 @@ next, where the assessments are, and where a unit or rung stops and the next one
   or its PDF / Drive file in a new tab when the paper player cannot open it (the CCSS assessment, a strand assessment
   without items).
 - **Keys**: Tab reaches this lesson's mark; ← → move along the marks (the slide does not change), Enter goes, Home comes back.
-- **Which pathway**: `?pw=grade` or `?pw=<strand>` on the address (the intervention ladder, `lessons/intervention/pathway.js`,
-  now adds `?pw=<strand>` to its Slides and Sheet links); else the home page's stored choice (`awsaj_pathway`) and the last
+- **Which pathway**: `?pw=grade` or `?pw=<strand>` on the address, or `&pw=<strand>` in the hash (the intervention ladder,
+  `lessons/intervention/pathway.js`, now opens Slides and Sheet as `#slides&pw=<strand>`, `#sheet&pw=<strand>`); else the home page's stored choice (`awsaj_pathway`) and the last
   strand (`awsajSeq:strand`); grade level by default.
   - Grade level: every grade PK4 to Grade 5 in one line, in the class's pacing (`awsajAssess:pace`: Standard, Priority or
     Essential), the same order as the home page's grade Lessons (its unit cards and STOP cards).
@@ -61,7 +61,7 @@ nothing covered; the strip centred and this lesson at the centre (1366 and 1920)
 assessment kinds present; pills and colours; tooltips on a lesson and an assessment (and on focus); keys; › to the next
 lesson and ‹ to the previous one; a click on a dot; at a unit's end › opens the post-assessment in the paper player with
 the timeline centred on it; the Sheet view; a homework paper; intervention crossing from the K rung to the Grade 1 rung
-and going on in the same strand; the stored pathway choice; the ladder's `?pw=` links; Settings off and on (remembered);
+and going on in the same strand; the stored pathway choice; the ladder's `&pw=` links; Settings off and on (remembered);
 no row on the classic player; no page errors.
 
 The full list (menus, lessonlist, paper_player, papers_land, home, guide_tabs, simplify_guide, probsteps,

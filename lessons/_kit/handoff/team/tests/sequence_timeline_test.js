@@ -107,7 +107,7 @@ const geom = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
   await p.close();
 
   // ---- the intervention pathway: from a strand (?pw=<strand>), through the rungs grade to grade
-  p = await page(`lessons/k-sort-3-d-shapes/index.html${Q}&pw=geometry`);
+  p = await page(`lessons/k-sort-3-d-shapes/index.html${Q}#slides&pw=geometry`);
   s = await p.evaluate(() => { const q = AwsajSeq.seq(), nj = AwsajSeq.next(), x = q.items[nj].it, after = q.items.slice(nj + 1).find(y => y.it.k !== 'l');
     return { kind: q.kind, strand: q.strand, first: q.items[0].it.k, next: x.k, nextG: x.g, after: after && after.it.k, afterG: after && after.it.g,
       now: document.querySelector('#seqbar .sq-u.now .sq-ul').textContent, nextPill: (document.querySelector('#seqbar .sq-u.now ~ .sq-u.next .sq-ul') || {}).textContent,
@@ -132,7 +132,7 @@ const geom = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
   ok(await p.evaluate(() => AwsajSeq.seq().kind === 'grade'), 'no ?pw: grade level by default');
   // the ladder's lesson links carry the strand
   await p.goto(B + '/lessons/intervention/geometry/'); await p.waitForSelector('.pw-body [data-open-lesson]', { state: 'attached', timeout: 20000 });
-  ok(await p.evaluate(() => [...document.querySelectorAll('.pw-body [data-open-lesson]')].every(a => /\?pw=geometry#slides$/.test(a.getAttribute('href')))), 'the intervention ladder opens lessons with ?pw=<strand>');
+  ok(await p.evaluate(() => [...document.querySelectorAll('.pw-body [data-open-lesson]')].every(a => /#slides&pw=geometry$/.test(a.getAttribute('href')))), 'the intervention ladder opens lessons with #slides&pw=<strand>');
   await p.close();
 
   // ---- Settings: off hides the row and gives the room back; on by default

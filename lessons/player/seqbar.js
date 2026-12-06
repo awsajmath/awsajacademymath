@@ -7,7 +7,7 @@
    Hover, focus or a long press on a mark: its name, "Lesson n of N", unit and standard (an assessment: what and when to
    give it). A click goes there: the lesson page, or the assessment in the paper player (its PDF when it has no items).
    The pathway is the one the teacher came from: ?pw=grade or ?pw=<strand> on the address (the intervention ladder adds
-   it), else the home page's choice (localStorage awsaj_pathway), grade level by default. Grade level: every grade, in the
+   &pw=<strand> to the hash, #slides&pw=<strand>), else the home page's choice (localStorage awsaj_pathway), grade level by default. Grade level: every grade, in the
    class's pacing (awsajAssess:pace). Intervention: the strand's rungs grade to grade, the strand assessment first, in the
    ladder's view (critical steps, or the full chain: awsajPathway:view).
    Data: home/sequence.json and home/sequence-intervention.json (built by home/build_sequence.js), one file per pathway.
@@ -59,7 +59,8 @@
   }
   async function load() {
     const me = here(); if (!me) return null;
-    const qpw = Q.get('pw'), sq = Q.get('sq') != null ? parseInt(Q.get('sq'), 10) : null;
+    const hpw = (location.hash.match(/(?:^#|&)pw=([^&]+)/) || [])[1];
+    const qpw = Q.get('pw') || (hpw ? decodeURIComponent(hpw) : null), sq = Q.get('sq') != null ? parseInt(Q.get('sq'), 10) : null;
     const wantI = qpw ? qpw !== 'grade' : LS.get('awsaj_pathway', 'grade') === 'intervention';
     if (wantI) {
       const d = await getJson('home/sequence-intervention.json');
