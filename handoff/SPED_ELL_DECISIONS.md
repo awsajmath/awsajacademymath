@@ -587,3 +587,7 @@ For problems like "1/4 of 16", the answer and Steps show a picture, not just the
 - a circle: 16 in the middle, cut into 4 equal parts, each part says 4, and one part is highlighted.
 
 Then write the answer, 4. This goes to the Steps job's fractions models (MODELS.md) when work resumes.
+
+## Pen colours (Tim, 6 Dec; small job, queued)
+
+The Pen uses the Magic color palette's colours plus black, in place of its current set. The swatches stay small.
