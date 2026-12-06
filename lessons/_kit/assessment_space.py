@@ -43,7 +43,12 @@ CSS = (f'<style>{MARK} .qh > .ccss.qc {{ float: right; display: inline-block; fo
        ' .qh { display: flex; align-items: flex-start; } .qh > .ccss.qc { float: none; order: 3; flex: none; } .qh > .prompt { flex: 1 1 auto; min-width: 0; }'
        ' .row > .cell:not(:only-child) > .qh { display: block; } .row > .cell:not(:only-child) > .qh > .ccss.qc { display: table; float: none; margin: 0 0 0.6mm auto; }'
        ' .cell > .vis, .cell > .pw > .vis { align-items: center; } .cell > .vis { margin-top: 0; } .cell > .gapb { flex: 0 1 auto; min-height: 0; }'
-       ' .ccssl.kline { justify-content: flex-start; } .title small .frm { margin: 0 2mm 0 0; vertical-align: 0.1em; }</style>')
+       ' .ccssl.kline { justify-content: flex-start; } .title small .frm { margin: 0 2mm 0 0; vertical-align: 0.1em; }'
+       # a key's answer note keeps a line of its own, which its student page does not have: under it, the picture's box
+       # may shrink to the picture itself (not to the fixed minimum height --pic), so the key fits its student page's
+       # plan (g4-fractions-a priority and standard pre keys, page 2: the choices ran 11 px past the page body)
+       ' .ccssl.kline ~ .vis { min-height: auto !important; }'
+       ' .title small .frm.kk { display: inline-block; background: #c62828; color: #fff; font-weight: 700; padding: 0 1.6mm; border-radius: 1.2mm; line-height: 1.3; }</style>')
 CSS_AT = re.compile(r'<style>' + re.escape(MARK) + r'.*?</style>', re.S)
 SIZE = re.compile(r'max-height:none !important;max-width:none !important;width:[0-9.]+px;height:[0-9.]+px;?'
                   r'(?:min-height:0 !important;)?(?:margin-left:auto !important;margin-right:auto !important;?)?')
@@ -294,10 +299,18 @@ def refill(h, base, fc):
 
 
 # ------------------------------------------------------------------ 5. the header (Tim, 6 Dec)
+KEY_PILL = '<span class="frm kk">Answer key</span>'
+KEY_TITLE = re.compile(r' · ANSWER KEY((?:<span class="trk"[^>]*>[^<]*</span>)?)<small>((?:<span class="frm">[^<]*</span>)?)')
+
+
 def fix_head(h):
     """the form pill (Post-assessment) goes onto the subtitle line ("Grade 2 · G2.NBT.2 · Awsaj Academy"), so the
-    header is the Name line, the title line and one line under it."""
-    return re.sub(r'(<span class="frm">[^<]*</span>)<small>', r'<small>\1', h)
+    header is the Name line, the title line and one line under it. A key's " · ANSWER KEY" leaves the title for a red
+    "Answer key" pill on the subtitle line (6 Dec): on the title it wrapped a long title onto a second line, so the key's
+    body started 26 px lower than its student page's and the key no longer fit its student page's plan (304 keys;
+    g1-addition-and-subtraction standard-post-key page 2 ran 17 px into the margin)."""
+    h = re.sub(r'(<span class="frm">[^<]*</span>)<small>', r'<small>\1', h)
+    return KEY_TITLE.sub(lambda m: f'{m.group(1)}<small>{m.group(2)}{KEY_PILL}', h)
 
 
 PBODY = re.compile(r'<div class="pbody fill" style="height:([0-9.]+)px;top:([0-9.]+)px">')
@@ -345,6 +358,23 @@ def set_top(h, top):
             new = new.replace(f'<div style="height:{hh}px" data-bi="{bi}"', f'<div style="height:{float(hh) + d / len(g):.3f}px" data-bi="{bi}"', 1)
         h = h.replace(pg, new, 1)
     return h, d
+
+
+def match_student(h, f):
+    """a key takes its student page's plan: when the key's page body starts where its student page's does, each growing
+    block gets the student block's height (same data-bi). (6 Dec: g1-addition-and-subtraction standard-post-key page 2
+    kept blocks 17 px taller than its body after the header moved.) Returns (html, blocks changed)."""
+    s = f[:-len('-key.html')] + '.html' if f.endswith('-key.html') else None
+    if not s or not os.path.exists(s): return h, 0
+    sh = open(s, encoding='utf-8').read()
+    a, b = PBODY.search(sh), PBODY.search(h)
+    if not a or not b or abs(float(a.group(2)) - float(b.group(2))) > 0.5: return h, 0
+    want = {bi: hh for hh, bi in GROW.findall(sh)}
+    n = 0
+    for hh, bi in GROW.findall(h):
+        if bi in want and abs(float(want[bi]) - float(hh)) > 0.05:
+            h = h.replace(f'<div style="height:{hh}px" data-bi="{bi}"', f'<div style="height:{want[bi]}px" data-bi="{bi}"', 1); n += 1
+    return h, n
 
 
 # ------------------------------------------------------------------ 6. centre if there is room, else pack (Tim, 6 Dec)
@@ -498,6 +528,7 @@ def one(f, fc, hops=None, pdf=False, tops=None):
     page = strip_sizes(page)
     grew = 0
     if tops and f in tops: page, grew = set_top(page, tops[f])
+    page, matched = match_student(page, f)
     moved = []
     if need:
         force = None
@@ -526,7 +557,7 @@ def one(f, fc, hops=None, pdf=False, tops=None):
     return dict(file=os.path.relpath(f, TESTS), chips=n, pages=len(doc.pages), overflow=ov, pictures=len(after),
                 bigger=len(bigger), smaller=smaller, short=sorted(short), charts=sorted(charts),
                 chart_h={k: round(after[k][1], 1) for k in charts if k in after},
-                need={k: round(v, 1) for k, v in need.items() if k in charts}, moved=moved, changed=out != h, pdf=pp,
+                need={k: round(v, 1) for k, v in need.items() if k in charts}, moved=moved, matched=matched, changed=out != h, pdf=pp,
                 head=round(grew, 1), **sp)
 
 

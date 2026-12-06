@@ -27,7 +27,7 @@
   (function () {
     var back = false, seen = false;
     try { back = sessionStorage.getItem("awsajBack") === "1"; sessionStorage.removeItem("awsajBack"); seen = sessionStorage.getItem("awsajSeen") === "1"; sessionStorage.setItem("awsajSeen", "1"); } catch (e) { return; }
-    if (back || seen || /[?&]st=/.test(location.search)) return;
+    if (back || seen || window.AwsajStRestored || /[?&]st=/.test(location.search)) return;   // a full-screen link (fullscreen-link.js has already taken ?st= off the URL)
     put("awsaj_route", null);
     put("awsaj_landing", "0");           // the old sign-in page (My Teaching) is being retired: Today is the landing page
   })();
