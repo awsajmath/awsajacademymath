@@ -268,7 +268,7 @@
     ctx.draw();
     ctx.pk = pkey; LIVE.add(ctx); syncPlayerPen();
     window.AwsajTK.last = ctx;
-    coach(ctx, false);
+    // no first-time tips pop up by themselves (Tim, 6 Dec: nothing about tools pops up unasked); the ? help shows them on a tap
     return ctx;
   }
   /* a new problem (Tim, 29 Nov): every open tool starts again for it: blank, or with the new problem's numbers when the
@@ -276,6 +276,13 @@
   let lastPk = null;
   function problemChanged() {
     const pk = probKey(); if (pk === 'none') return;
+    // a tool open (Tim, 4 Dec): the new problem's first best tool opens. Only when the teacher moves to another problem:
+    // not on the page's first problem (a reload keeps the tabs and the tab that was open)
+    const moved = lastPk != null && lastPk !== pk; lastPk = pk;
+    const auto = moved && window.AwsajAplus && [...LIVE].some(c => c.win && c.win.isConnected);
+    // a tool the player opened for the last problem (data-tk-auto) is replaced by this problem's (Tim, 6 Dec); a tool the
+    // teacher opened by clicking is never closed: the new problem's tool opens beside it
+    if (moved) document.querySelectorAll('.panel[data-tk-auto="1"]').forEach(p => closeWin(p, false));
     LIVE.forEach(ctx => {
       if (!ctx.root.isConnected || ctx.opts.problem != null || ctx.opts.store || ctx.pk === pk) return;
       try {
@@ -294,10 +301,7 @@
         closePops(); ctx.draw();
       } catch (e) { }
     });
-    // a tool open in its tab: switch to this problem's first best tool, loaded (Tim, 4 Dec). Only when the teacher moves
-    // to another problem: not on the page's first problem (a reload keeps the tabs and the tab that was open)
-    const moved = lastPk != null && lastPk !== pk; lastPk = pk;
-    if (moved && window.AwsajAplus && [...LIVE].some(c => c.root.isConnected && c.root.closest && c.root.closest('.appane-tool'))) openBest(0);
+    if (auto) openBest(0, true);
   }
   function restore(ctx, o) { const s = ctx.s; Object.keys(s).forEach(x => delete s[x]); Object.assign(s, o); s.rev = s.rev || {}; s.col = s.col || {}; s.ink = s.ink || []; if (ctx.def.fix) ctx.def.fix(ctx); }
   let saveT = 0;
@@ -587,10 +591,13 @@
     if (!l.length && A && A.bestList) { try { l = A.bestList() || []; } catch (e) { l = []; } }
     return l.filter(t => t && t.k && !t.planned && defFor(t.k));
   };
-  function openBest(i) {
+  // auto: the player opens it for a new problem (marked data-tk-auto, replaced at the next problem); else a click (kept)
+  let AUTO = false;
+  function openBest(i, auto) {
     const A = window.AwsajAplus, L = bestList(), t = L[i]; if (!A || !A.openTool || !t) return false;
     const d = defFor(t.k), cfg = Object.assign({}, t); ['why', 'covers', 'planned', 'role', 'steps', 'partial'].forEach(x => delete cfg[x]);
-    A.openTool(Object.keys(cfg).length > 1 ? cfg : d.key);
+    AUTO = !!auto;
+    try { A.openTool(Object.keys(cfg).length > 1 ? cfg : d.key, { auto: !!auto }); } finally { AUTO = false; }
     setTimeout(() => { const c = [...LIVE].find(x => x.def === d && x.root.isConnected); if (c && !c.loaded) { c._canLoad = null; if (canLoad(c)) loadThis(c); } }, 350);
     return true;
   }
@@ -1022,7 +1029,7 @@
         `<button type="button" data-h="next">${i < n - 1 ? 'Next' : 'Done'}${icon(i < n - 1 ? 'fwd' : 'check')}</button></div>` +
         `<div class="wy-dots">${steps.map((_, j) => `<i${j === i ? ' class="on"' : ''}></i>`).join('')}<span>Step ${i + 1} of ${n}</span></div>`
       : `<ul class="wy-tips">${(def.tips || []).map(t => `<li><span>${esc(t)}</span></li>`).join('')}</ul>` +
-        `<button type="button" class="wy-again" data-h="again">${icon('reset')}Show the first-time tips again</button>`;
+        `<button type="button" class="wy-again" data-h="again">${icon('reset')}Show the tips</button>`;
     const el = popup(`<div class="wy-hh"><b>How to use</b>${esc(def.title)}</div><div class="wy-htabs" role="tablist">` +
       `<button type="button" role="tab" data-ht="use" aria-selected="${tab === 'use'}">For students</button><button type="button" role="tab" data-ht="teach" aria-selected="${tab === 'teach'}">For the teacher</button></div>` + body,
     rectAt(anchor), 'wy-help', 'below');
@@ -1083,10 +1090,10 @@
     an.onfinish = () => setTimeout(() => { hand.remove(); tr.remove(); document.body.classList.remove('wy-showing'); if (after) after(); }, rm ? 100 : 400);
   }
 
-  /* ---------------- first-time coach marks: one at a time, remembered per tool, reset in ⚙ Settings or the help */
-  const tipsOn = () => LS.get(K_TIPS, 1) !== 0;
+  /* ---------------- the tool's tips: one at a time, only when asked (the ? help's "Show the tips"; Tim, 6 Dec: no tips pop
+     up by themselves) */
   function coach(ctx, force) {
-    if (!force && (!tipsOn() || LS.get(K_COACH + ctx.def.key, 0))) return;
+    if (!force) return;
     const marks = ctx.def.coach || [], n = marks.length; if (!n) return;
     let i = 0;
     const done = () => { dropCoach(); LS.set(K_COACH + ctx.def.key, 1); };
@@ -1255,6 +1262,8 @@
     let cfg = norm(cfgRaw), has = Object.keys(cfg).length > 0, steps = null;
     const offer = real(cfg) ? cfg : null;      // the ★ chip's set-up: "Load this problem" loads it (when the problem data has none)
     const id = def.winId || ('p-' + def.key), old = document.getElementById(id);
+    // opened by the player for a new problem: auto, unless the teacher had opened this tool (a clicked tool stays clicked)
+    const auto = AUTO && (!old || old.dataset.tkAuto === '1');
     // with the setting on, the tool opens loaded: the same set-up as "Load this problem" (whole problem, answer hidden)
     if (loadProblem() && (offer || !old)) { const r = resolve(key, offer); if (r) { cfg = r.cfg; steps = r.steps; has = true; } }
     else if (offer) cfg = { k: cfg.k || key };   // blank: the tool's own start
@@ -1273,6 +1282,7 @@
     });
     const p = document.getElementById(id);
     if (!p || !ctx) return ctx;
+    if (auto) p.dataset.tkAuto = '1'; else delete p.dataset.tkAuto;
     winChrome(p, ctx);          // after panel() has wired its own title-bar buttons: the kit's A− / A+ / 💬 / ✕ replace them
     const body = p.querySelector('.pb2'); if (body) body.style.zoom = '';
     placeWin(p, ctx, keep);
@@ -1305,15 +1315,12 @@
     const m = document.getElementById('dockMenu'); if (!m || m.querySelector('.wyset')) return !!m;
     const box = document.createElement('div'); box.className = 'wyset';
     box.innerHTML = `<div class="dmg">Tools:</div><label><input type="checkbox" data-wy="beta"> ✨ New tools (beta): the redesigned tools in the new touch design</label>` +
-      `<label><input type="checkbox" data-wy="tips"> Tool tips: show 3 first-time tips when a new tool opens</label>` +
       `<div class="dmg">Tool colors:</div><label class="dmi"><input type="radio" name="wyTheme" value="light"> Light</label><label class="dmi"><input type="radio" name="wyTheme" value="dark"> Dark</label><label class="dmi"><input type="radio" name="wyTheme" value="auto"> Like this device</label>` +
-      `<div><button type="button" data-wy="again">Show the tool tips again</button></div>`;
+      '';
     m.appendChild(box);
-    const sync = () => { box.querySelector('[data-wy="beta"]').checked = beta(); box.querySelector('[data-wy="tips"]').checked = tipsOn(); box.querySelectorAll('[name="wyTheme"]').forEach(r => { r.checked = r.value === theme.get(); }); };
+    const sync = () => { box.querySelector('[data-wy="beta"]').checked = beta(); box.querySelectorAll('[name="wyTheme"]').forEach(r => { r.checked = r.value === theme.get(); }); };
     box.querySelector('[data-wy="beta"]').onchange = e => { LS.set(K_BETA, e.target.checked ? 1 : 0); toastP(e.target.checked ? 'New tools on: open a tool again to see it' : 'Old tools on: open a tool again to see it'); };
-    box.querySelector('[data-wy="tips"]').onchange = e => LS.set(K_TIPS, e.target.checked ? 1 : 0);
     box.querySelectorAll('[name="wyTheme"]').forEach(r => { r.onchange = () => theme.set(r.value); });
-    box.querySelector('[data-wy="again"]').onclick = () => { resetCoach(); LS.set(K_TIPS, 1); sync(); toastP('The tips show again the next time each tool opens'); };
     const cfgBtn = document.getElementById('dockCfg'); if (cfgBtn) cfgBtn.addEventListener('click', sync);
     sync(); return true;
   }

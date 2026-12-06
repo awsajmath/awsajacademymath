@@ -81,7 +81,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
         out: [...r.querySelectorAll(':scope > button')].filter(x => { const q = x.getBoundingClientRect(); return q.bottom > b.bottom + 1 || q.top < b.top - 1; }).length }; });
     ok(rail.l === 0 && rail.r <= 49 && rail.t > 60 && rail.bt <= 768, `${T}: a thin 48 px rail at the left (${rail.l}..${rail.r}, ${rail.t}..${rail.bt})`);
     ok(rail.stL >= rail.r, `${T}: the slide is clear of the rail (slide left ${Math.round(rail.stL)})`);
-    ok(rail.keys.join() === 'point,pen,color,zin,zout,focus,undo,redo' && !rail.nav, `${T}: Pointer, Pen, Magic pen, Zoom + −, Focus, Undo, Redo; no page navigation (${rail.keys})`);
+    ok(rail.keys.join() === 'point,pen,color,zin,zout,focus,undo,redo,fs' && !rail.nav, `${T}: Pointer, Pen, Magic pen, Zoom + −, Focus, Undo, Redo, Full screen (lower left); no page navigation (${rail.keys})`);
     ok(rail.dots === 2, `${T}: the Pen and the Magic pen carry their colour dot`);
     ok(!rail.bottomBar && rail.out === 0, `${T}: no pen bar at the bottom; every button on screen (${rail.out} off)`);
     // the bottom bar is gone: one compact icon row at the foot of the right panel
@@ -90,7 +90,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
         ids: [...s.querySelectorAll('.sb-in > [data-sb], .sb-in > #sbView, .sb-in > #sbCount, .sb-in > #sbMoreBtn')].map(x => x.dataset.sb || x.id),
         words: [...s.querySelectorAll('.sb-w')].filter(w => w.offsetWidth).length, bar: getComputedStyle(document.documentElement).getPropertyValue('--ap-bar').trim() }; });
     ok(foot.inDeck && foot.l >= foot.dl && foot.r <= foot.dr + 1 && Math.abs(foot.bt - foot.db) < 2 && foot.h <= 60, `${T}: the buttons are one row at the foot of the right panel (${JSON.stringify(foot)})`);
-    ok(foot.ids.join() === 'fs,sbView,back,sbCount,next,answer,sbMoreBtn' && !foot.words, `${T}: Full screen, Slides|PDF, Back, the count, Next, Show answer, More, icons only (${foot.ids}, ${foot.words} words)`);
+    ok(foot.ids.join() === 'sbView,back,sbCount,next,answer,sbMoreBtn' && !foot.words, `${T}: Slides|PDF, Back, the count, Next, Show answer, More, icons only (${foot.ids}, ${foot.words} words)`);
     ok(parseFloat(foot.bar) <= 44, `${T}: no bottom bar: only the timeline strip at the bottom (--ap-bar ${foot.bar})`);
     // the two flyouts: the same sliders, laid out the same way
     const flyOf = w => p.evaluate(w => { window.AwsajAplus.fly(w); const pop = document.querySelector('#apPen .ap-fly'), b = pop.getBoundingClientRect();

@@ -124,7 +124,7 @@ async function load(p, url, si) {
     for (const q of qs) { await p.evaluate(q => window.AwsajPlayer.focusSheet(window.AwsajPlayer.sheetMap.find(m => m.q === q)), q); await p.waitForTimeout(120); worst = Math.max(worst, (await off()) ?? 99); }
     ok(qs.length >= 6 && worst <= 3, `PDF view: the focus frame matches each problem's box (${qs.length} problems, worst ${worst.toFixed(1)} px)`);
     await p.evaluate(q => window.AwsajPlayer.focusSheet(window.AwsajPlayer.sheetMap.find(m => m.q === q)), qs[5]); await p.waitForTimeout(300);
-    await p.click('#apCam [data-cam="in"]'); await p.waitForTimeout(450); await p.click('#apCam [data-cam="in"]'); await p.waitForTimeout(450);
+    await p.click('#apCam [data-cam="in"], [data-pa="zin"]'); await p.waitForTimeout(450); await p.click('#apCam [data-cam="in"], [data-pa="zin"]'); await p.waitForTimeout(450);
     const sb = await (await p.$('#sheet')).boundingBox(); await p.mouse.move(sb.x + sb.width / 2, sb.y + sb.height / 2); await p.mouse.wheel(300, 0); await p.waitForTimeout(800);
     const o = await off();
     ok(o != null && o <= 3, `PDF view: after a zoom-in and a sideways scroll the frame still matches Q6's box (${o && o.toFixed(1)} px)`);

@@ -28,7 +28,7 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     if (bar === 'simple') {
       ok(!(await p.$('#awFullLink')), `${tag}: no corner icon (the toolbar's Full screen is the link)`);
       await p.evaluate(() => { window.__o = []; window.open = (u, t) => { window.__o.push([u, t]); return null; }; });
-      await p.click('#sbar [data-sb=fs]');
+      await p.click('#sbar [data-sb=fs], [data-pa="fs"]');   // layout C: Full screen at the foot of the pen rail
     } else {
       const ic = await p.evaluate(() => { const e = document.getElementById('awFullLink'); if (!e) return null; const r = e.getBoundingClientRect(); return { w: r.width, h: r.height, r: r.right, b: r.bottom, t: e.title }; });
       ok(ic && ic.w >= 44 && ic.h >= 44 && ic.r <= 1366 && ic.b <= 768 && /full screen/i.test(ic.t), `${tag}: the corner icon, 44 px, with a tooltip ${JSON.stringify(ic)}`);
@@ -100,7 +100,7 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
       const cr = (lum('rgb(255,255,255)') + 0.05) / (lum(cs.color) + 0.05);
       return { w: r.width, h: r.height, l: r.left, t: r.top, r: r.right, b: r.bottom, vw: innerWidth, vh: innerHeight, title: e.title, aria: e.getAttribute('aria-label'), cr,
         clear: !fr || !fr.width || r.bottom <= fr.top || r.right <= fr.left || r.left >= fr.right || r.top >= fr.bottom, bodyPad: parseFloat(getComputedStyle(document.body).paddingBottom) }; });
-    ok(ic && ic.w >= 44 && ic.h >= 44 && ic.r <= ic.vw && ic.b <= ic.vh && ic.r > ic.vw - 80 && ic.b > ic.vh - 140, `${tag}: the icon in the bottom-right corner, at least 44 px ${JSON.stringify(ic && { w: ic.w, r: ic.r, b: ic.b })}`);
+    ok(ic && ic.w >= 44 && ic.h >= 44 && ic.r <= ic.vw && ic.b <= ic.vh && ic.l >= 0 && ic.l < 80 && ic.b > ic.vh - 140, `${tag}: the icon in the bottom-left corner (Tim, 6 Dec), at least 44 px ${JSON.stringify(ic && { w: ic.w, l: ic.l, b: ic.b })}`);
     ok(ic && ic.title === TIP && ic.aria === TIP, `${tag}: tooltip and label "${TIP}"`);
     ok(ic && ic.clear && ic.cr >= 4.5, `${tag}: clear of the Feedback pill, AA contrast (${ic && ic.cr.toFixed(1)}:1)`);
     ok(ic && ic.bodyPad >= 70, `${tag}: room at the bottom, so the page's end scrolls clear of the icon (${ic && ic.bodyPad})`);
