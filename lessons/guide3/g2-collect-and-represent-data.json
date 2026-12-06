@@ -10,7 +10,7 @@
   {"n": 8, "say": "I draw 1 circle for each child, all the same size.", "ask": "How many circles go in each row?", "look_for": {"right": "4, 2 and 3 circles", "mistake": "Drawing circles of different sizes far apart."}},
   {"n": 9, "say": "Count each group of 5, then count on.", "ask": "What are the totals?", "look_for": {"right": "7, 5, 0, 3", "mistake": "Leaving Fish blank instead of writing 0."}},
   {"n": 10, "say": "Draw 1 circle for each child.", "ask": "How many circles go in each row?", "look_for": {"right": "5, 3 and 6 circles", "mistake": "Missing the key."}},
-  {"n": 11, "say": "In all means add; how many more means compare.", "ask": "How many children are there in all?", "look_for": {"right": "14; 3", "mistake": "Adding 6 + 3 for how many more."}},
+  {"n": 11, "say": "Put together to find all; compare to find how many more.", "ask": "How many children are there in all?", "look_for": {"right": "14; 3", "mistake": "Adding 6 + 3 for how many more."}},
   {"n": 12, "say": "A graph has one key for every row.", "ask": "Is Dev's sentence true or false?", "look_for": {"right": "False. One key is for the whole graph.", "mistake": "Circles True: thinks the bus row and the car row need different keys."}},
   {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "How do you show 8 with tally marks?", "look_for": {"right": "1 group of 5 and 3 more", "mistake": "Drawing 8 marks in a row."}},
   {"n": 14, "say": "Count each group of 5, then count on.", "ask": "How many chose Apple and how many chose Pear?", "look_for": {"right": "6; 9", "mistake": "Counts a group of 5 as 4 marks: misses the line across."}},
@@ -20,6 +20,6 @@
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "How many chose blue?", "look_for": {"right": "1: 1 group of 5 and 3 more · 2: 6; 9 · 3: 5 · 4: 4, 6 and 2 circles · 5: 6, 7, 5 and 2 circles", "mistake": "Reading the Red row."}},
   {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "How many circles show 5 children?", "look_for": {"right": "1: 2 groups of 5 and 3 more · 2: 5", "mistake": "Drawing 13 marks in a row."}},
   {"n": 20, "say": "Make 1 tally mark for each shape.", "ask": "How many circles are there?", "look_for": {"right": "circle 6, star 4", "mistake": "Says 5 circles: misses one circle in the bottom row."}},
-  {"n": 21, "say": "In all means add; how many more means compare.", "ask": "How many more chose Dog than Cat?", "look_for": {"right": "13; 3", "mistake": "Writing 11: adding 7 + 4."}},
+  {"n": 21, "say": "Put together to find all; compare to find how many more.", "ask": "How many more chose Dog than Cat?", "look_for": {"right": "13; 3", "mistake": "Writing 11: adding 7 + 4."}},
   {"n": 22, "say": "Add every row for the total.", "ask": "How many children voted?", "look_for": {"right": "20; 5", "mistake": "Says 13 children: adds only the Blue and Yellow rows."}}
  ]}

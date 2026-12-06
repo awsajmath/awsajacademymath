@@ -154,12 +154,12 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we make one jump of +1.",
         steps=["Find the dot: 37.", "Make one small jump forwards.", "Read where you land: 38."],
         tools=[{"k": "numberline", "from": 35, "to": 40, "labels": "all", "jumps": [[37, 38, "+1"]], "marks": [37]}],
-        point="One jump of +1 lands on the next number, because + means forwards.", say="“Start at the dot. One small jump. Where do you land?”", ell="Teach “jump” with a hand hop.",
-        tier2="Hop a finger from 37 to 38.", watch="Counting the dot as 1 and answering 37. Response: “The dot is where we stand. Jump to the next mark.”"),
+        point="One jump of +1 lands on the next number, because + means forwards.", say="“Start at the dot. One small jump. Where do you land?”", ell="Teach “jump” with a hand jump.",
+        tier2="Jump a finger from 37 to 38.", watch="Counting the dot as 1 and answering 37. Response: “The dot is where we stand. Jump to the next mark.”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: jump, forwards, backwards.",
                        point="Start at the first number. Jump the tens, then the ones. + forwards, − backwards. Tens first is quicker, because one big jump is 10 small jumps.",
-                       ell="Pre-teach 3 words only: jump, forwards, backwards. Hop a hand forwards for + and backwards for −.",
+                       ell="Pre-teach 3 words only: jump, forwards, backwards. Jump a hand forwards for + and backwards for −.",
                        student="“Start at ___. Jump ___ tens and ___ ones. I land on ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model with rods and cubes first: one rod for each big jump, one cube for each small jump. EE.2.MD.6 access: one more unit at a time on a floor number line.")
 for p, g in zip(L["ido"], [
@@ -199,7 +199,7 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “The jumps go back, so it is minus.”", tier2="Count the big jumps, then the small jumps, writing 2 and 2 under them.",
         watch="Writing 57 + 22. Response: “Look at the arrows: they point back.”"),
     _gd(intro="In this problem we find how many dirhams Ben has now.",
-        steps=["Ben gets more: add, jump forwards.", "20 = 2 tens.", "Draw 2 big jumps: 62, 72.", "Write 72 dirhams."],
+        steps=["Put together: add, jump forwards.", "20 = 2 tens.", "Draw 2 big jumps: 62, 72.", "Write 72 dirhams."],
         tools=[{"k": "numberline", "from": 50, "to": 80, "labels": [50, 52, 60, 70, 80], "marks": [52], "jumps": [[52, 62, "+10"], [62, 72, "+10"]], "answer": 72}, {"k": "coins", "coins": [10, 10], "price": "52 dh"}],
         point="A money story is an addition on the line: Ben gets more, so we jump forwards.", say="“Does Ben get more or less money? So forwards or backwards?”", student="“Ben has 72 dirhams.”",
         ell="Pre-teach “gets more” = add. Show a 10 dh coin: 10 dirhams.", tier2="Use 2 play 10 dh coins: one big jump for each coin.",
@@ -303,7 +303,7 @@ close_gaps(L, {
           "“10 more: the tens go up by 1.”", [BUN(44), HUND([44, 54])]),
         S(["Put out 2 rods and 3 cubes.", "Count: 10, 20, 21, 22, 23."], ["Draw 2 sticks and 3 dots."],
           "“2 tens and 3 ones is 23.”", [BUN(23)]),
-        S(["Walk on a floor number line: stand on 37.", "Step 1 forward: 38."], ["Draw a short line 35 to 40.", "Draw one small hop from 37."],
+        S(["Walk on a floor number line: stand on 37.", "Step 1 forward: 38."], ["Draw a short line 35 to 40.", "Draw one small jump from 37."],
           "“+1 is one small jump forward.”", [NLJ(35, 40, 1, [[37, 38, "+1"]], marks=[37])]),
     ],
     "ido": [
@@ -320,7 +320,7 @@ close_gaps(L, {
         S(["Build 57. Take away the rods and cubes the jumps show: 2 rods, 2 cubes.", "35 is left."], ["Count the big jumps: 2 tens. Count the small jumps: 2 ones.", "57 − 22 = 35."],
           "“Big jumps are tens. Small jumps are ones.”", [_nl(57, 2, 2, -1)]),
         S(["Use play coins: 52 dirhams. Add 2 ten coins.", "Count: 62, 72."], ["Draw a line from 52.", "2 jumps of 10."],
-          "“Gets more means add.”", [_nl(52, 2, 0), {"k": "coins", "coins": [10, 10], "price": "52 dh"}]),
+          "“Put together: add.”", [_nl(52, 2, 0), {"k": "coins", "coins": [10, 10], "price": "52 dh"}]),
     ],
     "youdo": [
         S(["Build 32. Add 2 rods: 42, 52."], ["Draw a line from 32. 2 jumps of 10."], "“20 is 2 tens.”", [_nl(32, 2, 0), BUN(32)]),

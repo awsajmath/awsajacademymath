@@ -37,7 +37,7 @@
    "work": "<div class=\"vis\"></div><p class=\"frame\">I need to <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">add</span> / <span style=\"display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 0.8mm;line-height:1.5;font-weight:700\">subtract</span></p><p class=\"frame\"><span class=\"box\"></span> <span class=\"box sm\"></span> <span class=\"box\"></span> = <span class=\"box\"></span></p>",
    "teacher": {
     "introduce": "In this problem a machine packs boxes.",
-    "ell": "Read aloud. Point to “altogether”.",
+    "ell": "Read aloud. Point to the ? on the bar.",
     "tier2": "Give the bar with the parts already labeled."
    }
   },

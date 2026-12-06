@@ -216,7 +216,7 @@ async function linkOk(href) {
         return { id: v.dataset.wsPreview, txt: v.innerText.trim(), img: (v.querySelector('img') || {}).src || '', w: Math.round(r.width / k), fixed: cs.position === 'fixed', pe: cs.pointerEvents, z: cs.zIndex, inView: r.left >= 0 && r.right <= innerWidth }; }, ZK); };
     // the Weekly Pacing (grade K, Weekly Pacing tab): the lesson's paperclip, then its MW4K list
     const pp = await ctx.newPage(); pp.on('pageerror', e => errs.push('pacing ' + e));
-    await pp.addInitScript(g => { if (!sessionStorage.getItem('wrInit')) { localStorage.setItem('awsaj_grade_sub_' + g, JSON.stringify('weekly')); localStorage.setItem('awsaj_route', JSON.stringify({ g })); sessionStorage.setItem('wrInit', '1'); } }, GR);
+    await pp.addInitScript(g => { if (!sessionStorage.getItem('wrInit')) { localStorage.setItem('awsaj_grade_sub_' + g, JSON.stringify('weekly')); localStorage.setItem('awsaj_route', JSON.stringify({ g })); sessionStorage.setItem('wrInit', '1'); sessionStorage.setItem('awsajSeen', '1'); /* not a new visit: home.js opens a new visit on Today */ } }, GR);
     await pp.goto(B + 'index.html'); await pp.waitForSelector('#maTop', { timeout: 30000 }); await pp.waitForTimeout(800);
     const found = await pp.evaluate(t => { const sp = [...document.querySelectorAll('span,div')].find(e => e.childElementCount === 0 && e.textContent.trim() === t); if (!sp) return false;
       for (let x = sp; x; x = x.parentElement) { const bt = x.querySelector('button[title*="click to open"]'); if (bt) { bt.setAttribute('data-wr-test', '1'); return true; } } return false; }, TITLE);

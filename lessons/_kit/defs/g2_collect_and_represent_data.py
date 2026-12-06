@@ -166,7 +166,7 @@ attach(L, {
           tools=[{"k": "tally", "cats": ["circle", "star"], "counts": [0, 0]}, CT(10)]),
         N("In this problem there are 2 questions.", "In all: 4 + 7 + 2 = 13. How many more: 7 − 4 = 3.", ["1. Add the rows: 13.", "2. Compare Dog and Cat: 7 − 4 = 3."],
           "Frame: “13 children in all. 3 more chose Dog.”", "Match Dog and Cat circles.", "Writing 11 (7 + 4) for how many more. Response: “Compare, do not add.”",
-          tell="“In all: add. How many more: compare.”", tools=[{"k": "barchart", "mode": "picture", "cats": ["Cat", "Dog", "Fish"], "vals": [4, 7, 2], "key": 1, "unit": "child"}, NL(0, 15)]),
+          tell="“Put together: add. Compare: find the gap.”", tools=[{"k": "barchart", "mode": "picture", "cats": ["Cat", "Dog", "Fish"], "vals": [4, 7, 2], "key": 1, "unit": "child"}, NL(0, 15)]),
         N("In this problem we draw a picture graph.", "1 circle = 1 vote: 6, 7, 5 and 2 circles.", ["1. Read each row.", "2. Draw that many circles.", "3. Count again."],
           "Frame: “7 children chose yellow, so I draw 7 circles.”", "Put counters in the row first.", "Drawing different sizes. Response: “Same size, in a line.”",
           tell="“1 circle for each vote.”", tools=[GRID(10, 5)]),

@@ -134,7 +134,7 @@ L["learn_guide"] = _gd(point="Each interval is worth the whole ÷ the number of 
 for p, g in zip(L["ido"], [
     _gd(point="Read the ends, count 10 intervals, divide: 20 ÷ 10 = 2.", steps="1. Read the start and end. 2. Count the spaces. 3. Divide. 4. Count up and write.",
         say="“The start is 0. The end is 20. There are 10 intervals. Each interval is worth 2.”", student="Students echo the full stem.",
-        ell="Point to each space as the class counts aloud; then chorus the stem.", tier2="Hop a finger along the line saying 2, 4, 6.",
+        ell="Point to each space as the class counts aloud; then chorus the stem.", tier2="Jump a finger along the line saying 2, 4, 6.",
         watch="Writing 1, 2, 3 (assumes it counts in 1s). Response: “Read the ends. 20 ÷ 10. What is each worth?”"),
     _gd(point="A line that does not start at 0: the range is 40 − 20 = 20, so 20 ÷ 4 = 5.", say="“Start 20, end 40. How far is that? How many intervals?”",
         student="“Each interval is worth 5. The line counts up in 5s.”", ell="Gesture the range: one hand on 20, one on 40, “the difference is 20.”",
@@ -163,7 +163,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="A zoomed line from 20 to 30: each interval is worth 1.", steps="1. Start 20, end 30. 2. Count the spaces: 10. 3. 10 ÷ 10 = 1. 4. Count up in 1s.",
         tell="“This line counts in 1s, not 10s. Look at 22 and 24.”", ell="Frame: “After 20 comes ___.”", tier2="Lay 10 cubes along the line, one per space.",
         watch="Writing 30, 40 (assumes 10s). Response: “Read the ends: 20 to 30. Count the spaces.”"),
-    _gd(point="Read arrows on marks: each interval is worth 10.", steps="1. Find what each interval is worth. 2. Hop from 0 to the arrow. 3. Write the number.",
+    _gd(point="Read arrows on marks: each interval is worth 10.", steps="1. Find what each interval is worth. 2. Jump from 0 to the arrow. 3. Write the number.",
         tell="“Count the jumps, not the marks. Start counting after 0.”", ell="Say each answer: “The arrow points to ___.”",
         tier2="Draw small jump arcs from 0 and count them.", watch="Writing 2, 6, 9 (counting marks, not values). Response: “Each jump is worth 10.”"),
     _gd(point="★★ 60 to 70: each interval is worth 1.", steps="1. Range 70 − 60 = 10. 2. 10 intervals, so 1 each. 3. Count up from 60.",

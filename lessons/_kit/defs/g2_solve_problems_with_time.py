@@ -359,3 +359,19 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[74, 75, 76], answer=75, correct_when='Shows 75 minutes (the number cards): 75 minutes', tool={'k': 'clock', 'time': '1:30', 'to': '2:45'}),
     ],
 })
+
+# ---------- rewrite-wordprob (Tim, 6 Dec): the same Read ... Why routine on the duration stories: read first, jump on
+# the time line, end with a Why prompt answered by pointing ----------
+import re  # noqa: E402
+import defs._wordprob as WP  # noqa: E402
+for _s, _i in (("ido", 0), ("wedo", 0), ("wedo", 1), ("youdo", 2), ("exit", 0), ("exit", 1)):
+    _h = str(L[_s][_i]["guide"])
+    _m = re.search(r"<h4>How to do it</h4>\s*<ol>(.*?)</ol>", _h, re.S)
+    if _m:
+        _li = re.findall(r"<li>(.*?)</li>", _m.group(1), re.S)
+        WP.note(L[_s][_i], steps=["Read it two times."] + _li + ["Why? Point to each jump."])
+WP.note(L["ido"][1], steps=["Read it two times.", "Split 70: 60 + 10.", "Add 1 hour: 5:10.", "Add 10 minutes: 5:20.",
+                            "Draw the short hand just past 5.", "Draw the long hand on 4.", "Why? Point to the 1 hour jump."])
+WP.note(L["wedo"][2], steps=["Read it two times.", "Step 1: jump from 3:45 to 4:00.", "Jump 35 more: 4:35.",
+                             "Step 2: jump from 4:35 to 5:00.", "Jump 15 more: 5:15.", "Add the TV jumps: 25 + 15 = 40.",
+                             "Why? Point to each TV jump."])

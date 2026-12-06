@@ -266,7 +266,7 @@ def _fact(grade, level, rng, k, t, skill, swap=None):
     a, b = (t, k) if (swap if swap is not None else rng.random() < .3) else (k, t)
     return mk(skill, grade, level, f'{a} × {b} =', dig(a * b), read=f'{a} times {b} equals what?',
               mistakes=f'{a + b}: added. {a * b - t} or {a * b + t}: counted one {t} too few or too many.',
-              say=f'{k} lots of {t}. Count in {t}s, or use a fact you know.',
+              say=f'{k} groups of {t}. Count in {t}s, or use a fact you know.',
               stuck=f'Count in {t}s on your fingers {k} times, or draw {k} groups of {t} (the {t} times table).',
               steps=[(f'{k} groups of {t}.', f'{a} × {b}'), (f'Count in {t}s {k} times.', ', '.join(str(t * i) for i in range(1, min(k, 6) + 1)) + (' …' if k > 6 else '')),
                      (f'{a} × {b} = {a * b}.', a * b)],
@@ -489,7 +489,7 @@ def _double(grade, level, rng, n, pic, skill='double', small=False):
               read=f'{n} and {n} more. How many {_all(grade)}?' if small else f'Double {n} equals what?',
               mistakes=f'{n + 2}: added 2, not {n}. {n}: did not double.', say=f'Double means 2 lots: {n} and {n} more.',
               stuck=f'Show {n} counters and {n} more and count them all (doubles).',
-              steps=[('Double means 2 lots of the number.', f'{n} + {n}'), (f'{n} + {n} = {2 * n}.', f'{n} × 2 = {2 * n}'), (f'Double {n} is {2 * n}.', 2 * n)],
+              steps=[('Double means 2 groups of the number.', f'{n} + {n}'), (f'{n} + {n} = {2 * n}.', f'{n} × 2 = {2 * n}'), (f'Double {n} is {2 * n}.', 2 * n)],
               calc=dict(v='double', n=n, pic=pic), focus=pic)
 
 
@@ -583,7 +583,7 @@ def g_ways(grade, level, sup, rng, title):
     return mk('ways', grade, level, f'There are {a} sandwiches and {b} drinks. How many ways to pick 1 of each?', dig(a * b),
               mistakes=f'{a + b}: added instead of finding all the pairs.', say=f'For every sandwich, there are {b} drinks.',
               stuck='Draw a table: keep 1 sandwich, change the drink (combinations).',
-              steps=[(f'For every sandwich there are {b} drinks.', f'{b} ways'), (f'{a} sandwiches: {a} lots of {b}.', ' + '.join([str(b)] * a)),
+              steps=[(f'For every sandwich there are {b} drinks.', f'{b} ways'), (f'{a} sandwiches: {a} groups of {b}.', ' + '.join([str(b)] * a)),
                      (f'{a} × {b} = {a * b} ways.', a * b)],
               calc=dict(v='mul', a=a, b=b))
 
@@ -596,7 +596,7 @@ def g_scale(grade, level, sup, rng, title):
         tw = 'twice' if k == 2 else f'{k} times'
         return mk('scale', grade, level, f'{n2} has {tw} as many. How many?', dig(k * base),
                   P.bar_scale(n1, n2, base, k), read=f'{n1} has {base}. {n2} has {tw} as many as {n1}. How many does {n2} have?',
-                  mistakes=f'{base + k}: added {k}, not {k} lots of {base}.', say=f'{n2}\'s bar is {k} parts. Each part is {base}.',
+                  mistakes=f'{base + k}: added {k}, not {k} groups of {base}.', say=f'{n2}\'s bar is {k} parts. Each part is {base}.',
                   stuck=f'Make {n1}\'s tower of {base} cubes, then {k} towers the same for {n2} (times as many).',
                   steps=[(f'{n1} has {base}.', base), (f'{n2} has {k} parts of {base}.', f'{k} × {base}'), (f'{k} × {base} = {k * base}.', k * base)],
                   calc=dict(v='scale'))
@@ -606,7 +606,7 @@ def g_scale(grade, level, sup, rng, title):
     opts, ri = place(rng, right, [str(base + k), str(base * (k + 1))])
     tw = 'twice' if k == 2 else f'{k} times'
     return mk('scale', grade, level, f'Circle the number that is {tw} as many as {base}.', circle_text(opts, ri),
-              mistakes=f'{base + k}: added {k}. {base * (k + 1)}: one part too many.', say=f'{tw} as many as {base} is {k} lots of {base}.',
+              mistakes=f'{base + k}: added {k}. {base * (k + 1)}: one part too many.', say=f'{tw} as many as {base} is {k} groups of {base}.',
               stuck=f'Draw a bar of {base}, then {k} bars of {base} under it (times as many).',
               steps=[(f'{tw} as many is {k} lots.', f'{k} × {base}'), (f'{k} × {base} = {base * k}.', base * k), (f'Circle {base * k}.', base * k)],
               calc=dict(v='scale_circle', base=base, k=k, opts=opts))
@@ -726,7 +726,7 @@ def g_mul21(grade, level, sup, rng, title, exch=False):
     return mk(sk, grade, level, f'There are {k} {box} with {a} {kind} in each. How many {kind}?', dig(a * k),
               mistakes=f'{a + k}: added. {t * k * 10 + (o * k) % 10}: lost the exchanged ten.' if exch else f'{a + k}: added the numbers.',
               say=f'{k} {box} of {a}: {a} × {k}.', stuck=f'Partition {a} into tens and ones and multiply each part (2-digit × 1-digit).',
-              steps=[(f'{k} lots of {a}.', f'{a} × {k}'), ('Multiply the ones, then the tens.', f'{o} × {k} = {o * k}, {t * 10} × {k} = {t * 10 * k}'),
+              steps=[(f'{k} groups of {a}.', f'{a} × {k}'), ('Multiply the ones, then the tens.', f'{o} × {k} = {o * k}, {t * 10} × {k} = {t * 10 * k}'),
                      ('Add the parts.', f'{t * 10 * k} + {o * k} = {a * k}')],
               calc=dict(v='mul', a=a, b=k))
 

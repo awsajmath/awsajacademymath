@@ -181,7 +181,7 @@ attach(L, {
           reveals="Compares unit fractions of a set. Skip if overloaded.", tools=[SH(24, 3), SH(24, 4)]),
         N("In this problem we find a total of 2 fractions.", "★★★ Step 1: 24 ÷ 3 = 8. Step 2: 24 ÷ 4 = 6. Step 3: 8 + 6 = 14.",
           ["Rosie: 24 ÷ 3 = 8.", "Amir: 24 ÷ 4 = 6.", "Total: 8 + 6 = 14."], "Frame: “They have 14 counters in total.”",
-          "Real counters; do Rosie, then Amir.", "Stopping after one child. Response: “In total: add both.”", tell="“Find each child's counters first.”",
+          "Real counters; do Rosie, then Amir.", "Stopping after one child. Response: “Put together both: add.”", tell="“Find each child's counters first.”",
           reveals="Solves a 2-step fraction problem. Skip if overloaded.", tools=[SH(24, 3), SH(24, 4)]),
     ],
     "exit": [
