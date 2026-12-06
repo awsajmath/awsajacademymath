@@ -595,3 +595,9 @@ The Pen uses the Magic color palette's colours plus black, in place of its curre
 ## Pictures fill the problem box (Tim, 6 Dec)
 
 In every problem box (slides, warm-ups, Checks and the big view), the picture takes up most of the box, large and centred. The question wording goes at the very top, or on the left when the box is wide. Choice cards and answer boxes grow with the picture. No big empty areas. On the PDF, the picture is as large as fits on one page.
+
+## Player layout (6 Dec)
+- Left pen rail C (48 px): Pen and Magic pen each open their own flyout (colours, size, eraser, clear). Clear and erase act at once with no pop-up; Undo and Redo on the rail; Focus on the rail (it toggles); zoom + and -; two-finger pan and pinch in pen mode. No page navigation on the rail.
+- No bottom menu: its remaining buttons are an icon row at the foot of the right panel (mockup A). Thin timeline strip kept.
+- Text size: an "Aa" slider (100-160%) on the right panel, one setting for all lessons.
+- PDF progress: the top lesson nav circles. Focus = current ring, earlier = done, ink = done for that one and all before it, tapping a circle focuses its problem.

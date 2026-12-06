@@ -194,3 +194,13 @@ Paused, branches pushed with work in progress. Resume each:
 - assess keys: shrink the pictures on the g4-fractions-a priority/standard pre keys, page 2, which run 11 px into the margin.
 - Open: Check (49) and Learn (41) slides with small pictures (picfill_audit.js).
 Tim OK'd the PK4/K assessment pictures up to 11 mm smaller.
+
+### Layout decision (Tim, 6 Dec, before the reset): build full layout C
+- Left rail C, 48 px, one thin column: Pointer, Pen, Magic pen (each with a colour dot; each opens its own flyout with colours, size, Transparency, Eraser, Clear), Zoom + and -, Focus (toggle), Undo, Redo. NO page up/down or other navigation on the rail.
+- No bottom menu bar. Bottom-menu A: one compact icon row at the foot of the right panel (Full screen, Slides|PDF, Back, count, Next, Show answer, More).
+- Thin 24 px timeline strip at the very bottom.
+- "Aa" text size (B) in the right panel tab bar, site-wide.
+- Top lesson nav circles follow the PDF (branch textsize-dots).
+- "Page" button on the rail: Tim unsure, ignore for now.
+- Mockups: scratchpad rail2-C.png and rail2-C-pdf.png; script mock3.js.
+- Build on pen-sidebar after merging textsize-dots. Fix fb2_feedback_test. Run the full test list.
