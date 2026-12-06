@@ -12,8 +12,9 @@
 //   RANGE     Easier / Harder stay in the grade's number range (CCSS: G3 to 1,000; or the lesson problem's own size when the
 //             lesson goes further), unless the level is labelled Enrichment
 //   STEP      Easier / Harder are exactly one level from Same: no skipped level, no repeated level
-//   PICTURE   pictures are full size: at least 45% of the drawn size in a practice-page cell (300 wide, so no wider than
-//             667), and never a thin strip (over 10 times as wide as it is tall)
+//   PICTURE   pictures print full size: at least 90% of the drawn size in a practice-page cell (300 wide; a page with a
+//             picture over 330 wide has one column, 684 wide, so no wider than 760), never a thin strip (over 10 times
+//             as wide as it is tall)
 //   MISTAKE   every "common mistake" in the key is a real mistake for that number: not the right answer itself, the
 //             same size, "places swapped" really swaps two digits, "missed one" is one less ...
 //   PRACTICE  the printed Practice page from a shown problem (Same, Easier or Harder) is centred on THAT problem's level
@@ -79,9 +80,11 @@ function pictureHits(p) {
   pics.forEach((svg) => {
     const m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(svg); if (!m) return;
     const w = +m[1], h = +m[2];
-    // a printed practice-page cell is about 300 wide: a picture wider than 500 prints under 60% of its drawn size (Tim's
-    // squashed flats); a picture over 10 times as wide as it is tall is a thin strip whatever its size
-    if (w > 667) out.push(`a ${Math.round(w)} x ${Math.round(h)} picture prints at ${Math.round(30000 / w)}% of its size on a practice page`);
+    // a printed practice-page cell is about 300 wide; a page with a wider picture (over 330: a number line, a long track)
+    // has one column, 3 to a page, about 684 wide (regenview.js pageHTML; Tim, 6 Dec: number lines print full size).
+    // A picture must print at 90% of its drawn size or more; one over 10 times as wide as it is tall is a thin strip
+    const cell = w > 330 ? 684 : 300;
+    if (w > cell / 0.9) out.push(`a ${Math.round(w)} x ${Math.round(h)} picture prints at ${Math.round(100 * cell / w)}% of its size on a practice page`);
     else if (w / h > 10) out.push(`a ${Math.round(w)} x ${Math.round(h)} picture (${(w / h).toFixed(1)} times as wide as tall) prints as a thin strip`);
   });
   return out;

@@ -191,6 +191,60 @@ async function linkOk(href) {
     ok(!errs.length, `${L}: no page errors ${JSON.stringify(errs.slice(0, 3))}`);
     await ctx.close();
   }
+  // the WR4K (MathWorksheets4Kids) sheets: the same page previews as the Weekly Pacing paperclip (Tim: "the preview of the
+  // WR4K pages should be maintained as they functioned in the paperclips on the pacing page"). One lesson, both paperclips:
+  // the same lists, sheets, thumbnails, notes, tags, KEY links and "show all"; hovering a sheet opens the same big preview
+  // (here Drive is off line, so the thumbnail says PDF and the preview gives the sign-in note, as the pacing does).
+  {
+    const L = 'WR4K preview', K = 'g4-compare-and-order-numbers-to-100000', GR = 'G4', TITLE = 'Compare and order numbers to 100,000', STRAND = 'counting-place-value';
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 900 } });
+    await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 404, body: '' }));
+    const errs = [];
+    // sizes in CSS px (the home app is zoomed to 90% on some screens)
+    const ZK = 'const d = document.createElement("div"); d.style.cssText = "position:fixed;width:100px;height:0"; document.body.appendChild(d); const k = d.getBoundingClientRect().width / 100 || 1; d.remove();';
+    const sheets = (P, sel) => P.evaluate(([s, zk]) => { const R = document.querySelector(s); if (!R) return null; const k = new Function(zk + ' return k;')();
+      return [...R.querySelectorAll('.ws-list')].map(l => ({ k: l.dataset.wsList, head: l.querySelector('.ws-lh').textContent, color: getComputedStyle(l.querySelector('.ws-lh')).color,
+        cards: [...l.querySelectorAll('.ws-card')].map(c => ({ id: c.dataset.wsSheet, txt: c.querySelector('.ws-tx').textContent, href: c.querySelector('.ws-a').href, key: (c.querySelector('.ws-key') || {}).href || '',
+          th: c.querySelector('.ws-th').innerHTML.replace(/ loading="lazy"/, ''), shown: !!c.offsetParent, w: Math.round(c.querySelector('.ws-th').getBoundingClientRect().width / k) })),
+        more: (l.querySelector('[data-ws-more]') || {}).textContent || '' })); }, [sel, ZK]);
+    const preview = async (P, sel) => { await P.hover(sel); await P.waitForTimeout(400);
+      return P.evaluate(zk => { const v = document.querySelector('.ws-big'); if (!v) return null; const r = v.getBoundingClientRect(), cs = getComputedStyle(v), k = new Function(zk + ' return k;')();
+        return { id: v.dataset.wsPreview, txt: v.innerText.trim(), img: (v.querySelector('img') || {}).src || '', w: Math.round(r.width / k), fixed: cs.position === 'fixed', pe: cs.pointerEvents, z: cs.zIndex, inView: r.left >= 0 && r.right <= innerWidth }; }, ZK); };
+    // the Weekly Pacing (grade K, Weekly Pacing tab): the lesson's paperclip, then its MW4K list
+    const pp = await ctx.newPage(); pp.on('pageerror', e => errs.push('pacing ' + e));
+    await pp.addInitScript(g => { if (!sessionStorage.getItem('wrInit')) { localStorage.setItem('awsaj_grade_sub_' + g, JSON.stringify('weekly')); localStorage.setItem('awsaj_route', JSON.stringify({ g })); sessionStorage.setItem('wrInit', '1'); } }, GR);
+    await pp.goto(B + 'index.html'); await pp.waitForSelector('#maTop', { timeout: 30000 }); await pp.waitForTimeout(800);
+    const found = await pp.evaluate(t => { const sp = [...document.querySelectorAll('span,div')].find(e => e.childElementCount === 0 && e.textContent.trim() === t); if (!sp) return false;
+      for (let x = sp; x; x = x.parentElement) { const bt = x.querySelector('button[title*="click to open"]'); if (bt) { bt.setAttribute('data-wr-test', '1'); return true; } } return false; }, TITLE);
+    ok(found, `${L}: the Weekly Pacing has the paperclip of "${TITLE}"`);
+    let A = null, PA = null;
+    if (found) { await pp.click('[data-wr-test]'); await pp.waitForTimeout(200); await pp.click('[data-respanel] button[title^="MathWorksheets4Kids"]'); await pp.waitForTimeout(300);
+      A = await sheets(pp, '[data-respanel] [data-ws-lists]'); PA = A && A[0] && await preview(pp, `[data-respanel] .ws-card[data-ws-sheet="${A[0].cards[0].id}"]`);
+      if (process.env.WR_SHOTS) await pp.screenshot({ path: process.env.WR_SHOTS + '/pacing.png' }); }
+    // the Intervention pathway (its strand page): the same lesson's paperclip
+    const ip = await ctx.newPage(); ip.on('pageerror', e => errs.push('intervention ' + e));
+    await ip.goto(B + 'lessons/intervention/' + STRAND + '/'); await ip.waitForSelector('.pw-rung [data-clip]', { state: 'attached', timeout: 20000 });
+    await ip.click('[data-view=full]'); await ip.click('[data-oc="1"]'); await ip.waitForTimeout(200);
+    await ip.click(`.pw-body [data-clip="${K}"]`); await ip.waitForTimeout(300);
+    const I = await sheets(ip, '.pwl-pop [data-ws-lists]'), PI = I && I[0] && await preview(ip, `.pwl-pop .ws-card[data-ws-sheet="${I[0].cards[0].id}"]`);
+    if (process.env.WR_SHOTS) await ip.screenshot({ path: process.env.WR_SHOTS + '/intervention.png' });
+    const n = x => (x || []).reduce((a, l) => a + l.cards.length, 0);
+    ok(A && I && n(I) > 4 && n(I) === n(A), `${L}: the intervention paperclip lists the same sheets (${n(I)} and ${n(A)} on the pacing)`);
+    ok(A && I && JSON.stringify(I) === JSON.stringify(A), `${L}: the same lists, thumbnails, notes, tags, KEY links and "show all" as the pacing paperclip`);
+    ok(I && I.some(l => l.cards.some(c => !c.shown)) && I.every(l => l.cards.every(c => c.w === 46 || !c.shown)), `${L}: page thumbnails, and the first few of each list with "show all"`);
+    ok(PI && PA && PI.id === I[0].cards[0].id && PI.fixed && PI.pe === 'none' && PI.inView && PI.w === PA.w && PI.txt === PA.txt && PI.img === PA.img && PI.z === PA.z,
+      `${L}: hovering a sheet opens the same page preview as on the pacing ${JSON.stringify([PI, PA])}`);
+    ok(PI && /Sign in to the school Google account/.test(PI.txt), `${L}: the preview gives the sign-in note when Drive will not show the page`);
+    // "show all" opens the rest of a list, as on the pacing
+    const more = await ip.$('.pwl-pop [data-ws-more]');
+    if (more) { await more.click(); await ip.waitForTimeout(100); }
+    ok(more && await ip.evaluate(() => { const l = document.querySelector('.pwl-pop [data-ws-more]').closest('.ws-list'); return [...l.querySelectorAll('.ws-card')].every(c => c.offsetParent) && /show fewer/.test(l.querySelector('[data-ws-more]').textContent); }), `${L}: "show all" opens the whole list`);
+    // the preview goes when the paperclip closes
+    await ip.hover(`.pwl-pop .ws-card[data-ws-sheet="${I[0].cards[0].id}"]`); await ip.waitForTimeout(200); await ip.keyboard.press('Escape'); await ip.waitForTimeout(100);
+    ok(await ip.evaluate(() => !document.querySelector('.ws-big') && !document.querySelector('.pwl-pop')), `${L}: closing the paperclip takes the preview away`);
+    ok(!errs.length, `${L}: no page errors ${JSON.stringify(errs.slice(0, 3))}`);
+    await ctx.close();
+  }
   await b.close();
   console.log(`intervention_look_test: ${passes} passed, ${fails} failed`);
   process.exit(fails ? 1 : 0);

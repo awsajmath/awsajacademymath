@@ -38,7 +38,8 @@
     "introduce": "In this problem we split each third into 3 equal parts.",
     "ell": "Read the prompt aloud. Frame: “2/3 is equivalent to ___.”",
     "tier2": "Allow a paper strip."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Equivalent_fraction_families-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "In this problem we write one fraction equal to 4/6.",
     "ell": "Frame: “4/6 is equivalent to ___.”",
     "tier2": "Allow the fraction wall."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

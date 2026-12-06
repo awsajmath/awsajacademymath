@@ -1,0 +1,5 @@
+{"mode":"popup","source":"guide","visual":"cmp","total":4}
+1 Read the first: 900 g.
+2 Read the second: 1 kg.
+3 Same unit: 900 g and 1,000 g.
+4 900 g is less than 1,000 g. Write <. So 900 g < 1 kg.

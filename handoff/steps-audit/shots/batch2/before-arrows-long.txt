@@ -1,0 +1,4 @@
+{"mode":"inplace","source":"guide","visual":"hops","total":3}
+1 Count the tower: 7.
+2 Lift 1 cube off.
+3 Count what is left: 6.

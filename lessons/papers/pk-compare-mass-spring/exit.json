@@ -38,7 +38,8 @@
     "introduce": "Find the heavier object.",
     "ell": "Frame: “The ___ is heavier. It went down.”",
     "tier2": "Use a real scale."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

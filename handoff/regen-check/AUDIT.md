@@ -22,14 +22,14 @@ For every covered problem (each lesson problem, warm-up box and Check box that h
 | TYPE, MODEL | Same, Easier and Harder inside the problem's own levels keep its type and model: blocks stay blocks, a number line stays a number line, and the way it is answered stays the same. |
 | RANGE | Every level stays in the number range for its grade (CCSS: G2 and G3 to 1,000, G4 to 1,000,000, decimals from G4). A lesson that goes further keeps its own size (WRM Year 4 rounds 4-digit numbers in Grade 3). A core level past the range must be labelled "Enrichment: Grade N numbers". A Prerequisite or Enrichment level must fit the grade it names. |
 | STEP | Easier and Harder are exactly one level from the level shown. No level is skipped and no two levels next to each other are the same. |
-| PICTURE | A picture prints full size. A practice-page cell is about 300 px wide, so the picture must be at most 667 px wide (45% or more of its drawn size). It must also never be a thin strip (over 10 times as wide as tall). |
+| PICTURE | A picture prints full size: 90% or more of its drawn size. A practice-page cell is about 300 px wide. A page with a picture over 330 px wide (a number line, a long track) has one column, 3 problems to a page, so its cell is about 684 px wide and the picture can be up to 760 px. It must also never be a thin strip (over 10 times as wide as tall). (Tim, 6 Dec: the rule was 45% before; number lines printed at about half size.) |
 | MISTAKE | Every common mistake in the key makes sense. It is never the right answer. "Places swapped" really swaps 2 digits. "Missed one" is one less. It is not 1,000 times off unless the mistake is about moving places, zeros or the point. |
 | PRACTICE | The printed Practice page from a shown problem is centred on that problem's level. At least half of its problems are at the level shown, every one is within one level, and all are the same type. |
 | LADDER | Every problem has at least 2 levels below and 2 above. Each Prerequisite and Enrichment level has a label, and every level can be made. |
 
 ## Counts
 
-**Before** (origin/main 9b40cac57, the old player, judged by the same rules): 3,531 covered problems, 32 clean, 3,499 with hits.
+**Before** (origin/main 9b40cac57, the old player, judged by the same rules): 3,531 covered problems, 32 clean, 3,499 with hits. (These "before" counts use the 45% PICTURE rule of the first round.)
 
 | Check | Problems | Hits |
 |---|---|---|
@@ -75,13 +75,19 @@ The hits are listed by type in `hits-before-by-type.csv`.
    - Base ten blocks with 3 or more flats were one long strip up to 1,307 px wide (Tim's 8 flats). They now wrap into a grid 3 flats across, with the rods and cubes under them.
    - Number tracks wider than 600 px wrap onto 2 rows.
    - The decimal rule line closes its gaps for 5-character terms.
+   - Practice pages with a number line (or any picture over 330 px wide) now print it at full size: one column, 3 problems to a page, so 8 problems take 3 pages and the key 3 more (Tim, 6 Dec). Measured on "Number line to 100": every number line prints at 110% of its drawn size (it was 53%).
+
+6. **Harder levels that were not harder (Tim, 6 Dec).**
+   - A next-lesson problem such as "219 − 8" came after "857 − 9". Above the lesson's level the order is now: the same model with bigger numbers or more steps (the core levels), then reasoning (true or false, find the mistake, missing number), then the next lessons only where truly harder, then Grade 6 CCSS.
+   - "Truly harder" means: not the problem's own type, the same grade or later, numbers at least as big as the top core level, and never fewer steps (after a reasoning problem only reasoning; after a missing number, a missing number or reasoning).
+   - "219 − 8" was in 223 ladders above the lesson's level. It is now in 27, all of them where it is bigger than every level below it (for example after "1 more than 37"), or as a core level of its own type.
 
 ## Ladder counts
 
-- 5,548 problems have a ladder, with 59,884 levels in all. Ladders have 5 to 51 levels (mean 10.8).
+- 5,548 problems have a ladder, with 59,367 levels in all. Ladders have 5 to 51 levels (mean 10.7).
 - Every problem has at least 2 levels below and 2 above.
 - Every problem has at least one Prerequisite level and one Enrichment level.
-- Grade 6 CCSS levels: 2,274 problems have them, including all 704 Grade 5 problems. There are 11 Grade 6 types in `lessons/regen/strands/grade6.js`:
+- Grade 6 CCSS levels: 3,093 problems have them, including all 704 Grade 5 problems (more than before, because next-lesson levels that were not harder are gone and Grade 6 fills their place). There are 11 Grade 6 types in `lessons/regen/strands/grade6.js`:
   - 6.NS.A.1, 6.NS.B.2, 6.NS.B.3, 6.NS.B.4
   - 6.RP.A.3a, 6.RP.A.3c
   - 6.EE.A.1, 6.EE.A.2c, 6.EE.B.7

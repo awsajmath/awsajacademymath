@@ -1,0 +1,12 @@
+{"mode":"inplace","source":"guide","visual":"b10pic","total":11}
+1 Count the hundreds. 100.
+2 200.
+3 300. 3 hundreds.
+4 Count on the tens. 310.
+5 320.
+6 Keep counting: 330, 340, 350, 360. 6 tens.
+7 Count on the ones. 361.
+8 362.
+9 363.
+10 364. 4 ones.
+11 The number is 364. Write 364. So there are 364 candies.

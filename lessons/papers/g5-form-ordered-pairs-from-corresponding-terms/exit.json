@@ -38,7 +38,8 @@
     "introduce": "In this problem we write the ordered pairs.",
     "ell": "Point to the x list and the y list before starting.",
     "tier2": "Allow two cards to cover columns."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G5_Form_ordered_pairs-exit-2",

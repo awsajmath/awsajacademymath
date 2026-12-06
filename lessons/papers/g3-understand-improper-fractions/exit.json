@@ -62,7 +62,8 @@
     "introduce": "In this problem we find the improper fractions.",
     "ell": "Frame: “It is improper because ___.”",
     "tier2": "Forced choice per card."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

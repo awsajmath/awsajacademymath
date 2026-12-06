@@ -38,7 +38,8 @@
     "introduce": "In this problem we subtract 18,265 from 52,413.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Subtract_whole_numbers_more_than_four_digits-exit-2",

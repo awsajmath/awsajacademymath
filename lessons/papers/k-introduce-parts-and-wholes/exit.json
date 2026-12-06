@@ -38,7 +38,8 @@
     "introduce": "In this problem we find the birds in the sky and in the tree.",
     "ell": "Read the sentences aloud. Point to sky and tree.",
     "tier2": "Read aloud; allow counters."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_Introduce_parts_and_wholes-exit-2",

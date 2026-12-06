@@ -1,0 +1,6 @@
+{"mode":"popup","source":"guide","visual":"split","total":5}
+1 Look at each part: 3 parts.
+2 Part 1 is thin.
+3 Part 2 is wide.
+4 Side by side: part 1 ≠ part 2.
+5 The parts are not equal. No. So: are the parts the same size? No.

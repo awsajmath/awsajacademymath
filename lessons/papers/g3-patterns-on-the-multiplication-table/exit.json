@@ -38,7 +38,8 @@
     "introduce": "We fill the 4 column.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Patterns_on_the_multiplication_table-exit-2",

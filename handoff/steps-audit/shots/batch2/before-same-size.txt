@@ -1,0 +1,4 @@
+{"mode":"popup","source":"guide","visual":"chips","total":3}
+1 Look at each part.
+2 One is thin, one is wide.
+3 Circle No.

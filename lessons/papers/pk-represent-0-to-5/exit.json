@@ -40,7 +40,8 @@
     "ell": "Frame: “There are ___.”",
     "tier2": "Let the child touch each apple.",
     "if_stuck": "Reteach the prerequisite: match a numeral to an amount. Put numeral cards 1 to 5 by dot plates."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

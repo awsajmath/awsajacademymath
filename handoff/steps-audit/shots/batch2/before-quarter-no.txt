@@ -1,0 +1,4 @@
+{"mode":"inplace","source":"guide","visual":"bar","total":3}
+1 Count the parts: 5.
+2 A quarter needs 4.
+3 Circle no.

@@ -20,6 +20,7 @@ from . import data as D
 from . import scheduler as S
 from . import steps as STEPS
 from . import fit as FIT
+from . import slots as SLOTS
 
 ROOT = os.path.abspath(os.path.join(D.KIT, '..', '..'))
 OUT = os.environ.get('WARMUP_OUT') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '_cache', 'out')   # not committed
@@ -594,6 +595,11 @@ def _item(n, c, slug, kind):
         if a.get('pick_answers'): it['pick_answers'] = a['pick_answers']
         if a['kind'] == 'number' and len(a.get('box_answers') or []) == 1: it['boxes'] = ndig(a['value'])
         it['nowrite'] = {'mode': 'point' if a.get('choices') or a.get('pick_answers') else 'say'}
+        # no work line and a fraction answer ("2/6 + 1/6 ="): a fraction answer box (top box, bar, bottom box), not one box
+        fm = re.match(r'\s*(?:(\d+)\s+)?(\d+)\s*/\s*(\d+)\s*$', str(a['value']))
+        if not str(a.get('work') or '').strip() and fm and not a.get('choices') and not a.get('pick_answers'):
+            it.pop('work', None)
+            it.update(kind='fraction', frac_boxes=[len(fm.group(1) or ''), len(fm.group(2)), len(fm.group(3))])
     elif t == 'choice':
         it.update(kind='choice', choices=a['options'], answer=a['options'][a['right']], paper_answer='ABC'[a['right']],
                   mistakes={o: c['mistakes'] for i, o in enumerate(a['options']) if i != a['right']})
@@ -603,6 +609,11 @@ def _item(n, c, slug, kind):
     elif t == 'sign':
         it.update(kind='text', answer_line=' ___ '.join(f'{x:,}' if isinstance(x, int) else str(x) for x in (a['left'], a['right_n'])), answer=a['value'], paper_answer=a['value'])
     it['mistakes'] = it.get('mistakes') or c['mistakes']
+    # the answer box drawn in the picture IS the answer place (Tim, 5 Dec, night): no second answer box on the paper; a
+    # fraction answer there is a fraction slot (top box, bar, bottom box), never one box (warmup/slots.py)
+    if it.get('svg') and SLOTS.slots(it['svg']) and t in ('digits', 'fraction') and not it.get('answer_line'):
+        if it.get('frac_boxes'): it['svg'] = SLOTS.frac_slot(it['svg'], it['frac_boxes'])
+        it['inline_answer'] = True
     if c.get('steps'): st = c['steps']
     elif t == 'work':
         st = [STEPS.S(f'Box {i + 1}.', x) for i, x in enumerate(a.get('box_answers') or [])] + [STEPS.S('The answer.', a['full'])]

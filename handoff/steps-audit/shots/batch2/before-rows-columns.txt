@@ -1,0 +1,4 @@
+{"mode":"inplace","source":"guide","visual":"count","total":3}
+1 Join the ticks across: 3 lines.
+2 Count one row: 2.
+3 2 + 2 + 2 + 2 = 8.

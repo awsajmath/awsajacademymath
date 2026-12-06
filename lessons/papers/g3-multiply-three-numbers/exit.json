@@ -38,7 +38,8 @@
     "introduce": "In this problem we work out 3 × 4 × 5.",
     "ell": "Read it aloud once.",
     "tier2": "Allow the multiplication chart."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Multiply_three_numbers-exit-2",

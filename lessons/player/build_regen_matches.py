@@ -269,8 +269,9 @@ process.stdin.on('end', () => {
       const pre = pick(it.pre, 2, easy);
       if (pre.length < 2) pre.push(...pick(it.fallback, 2 - pre.length, easy));
       if (pre.length < 2) pre.push(...pick(it.fallback, 2 - pre.length));
-      // Enrichment: reasoning with the same model at the top level's size; then the next lessons (as big as the top level
-      // or a later grade); Grade 6 (always 2 levels for Grade 5, else to fill 2)
+      // Enrichment, above the core levels (bigger numbers or more steps in the same model), in Tim's order (6 Dec):
+      // reasoning with the same model at the top level's size (explain, missing number, true or false); the next lessons
+      // only where truly harder; then Grade 6 CCSS (always 2 levels for Grade 5, else to fill 2)
       const enr = [];
       if (it.reason && R.TYPES[it.reason]) {
         const base = Object.assign({ grade: it.grade }, it.reasonParams || {}), rl = R.tiers(it.reason, base); let best = null;
@@ -283,7 +284,13 @@ process.stdin.on('end', () => {
         }
         if (best) enr.push(...pick([{ type: it.reason, params: Object.assign({}, base, { tier: best.t }), kind: 'enr', label: it.reasonLabel, grade: it.grade, std: '' }], 1));
       }
-      enr.push(...pick(it.enr, 2, (c, p, P) => gi(c.grade) > gi(it.grade) || (gi(c.grade) === gi(it.grade) && big(c.type, P) >= topMax)));
+      // a next lesson's problem only when it is truly harder (Tim, 6 Dec: never "219 − 8" after "857 − 9"): not this
+      // problem's own type (its bigger numbers are the core levels above), a grade the same or later, numbers at least as
+      // big as the top core level's, and never fewer steps: after a reasoning problem (true or false, find the mistake)
+      // only reasoning; after a missing number, a missing number or reasoning
+      const rank = t => /^(check|checkall|tiny|tf)_/.test(t) ? 2 : /_(missing|balance)$/.test(t) ? 1 : 0;
+      const harder = (c, p, P) => c.type !== it.type && gi(c.grade) >= gi(it.grade) && rank(c.type) >= rank(it.type) && big(c.type, P) >= topMax;
+      enr.push(...pick(it.enr, 2, harder));
       enr.push(...pick(it.g6, it.grade === 'G5' ? 2 : Math.max(0, 2 - enr.length)));
       if (enr.length < 2) enr.push(...pick(it.g6, 2 - enr.length));
       // easiest first: the lower grade, then the smaller numbers (Prerequisite levels climb to the lesson, Enrichment on from it)

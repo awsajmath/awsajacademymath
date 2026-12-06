@@ -15,6 +15,23 @@ Regenerate / Practice buttons are left to `slide-fit-3`.
 - `probsteps_test.js` extended with the Steps rules (Tim's three examples step by step, then every problem in that
   lesson: no □, every step changes the picture, the box fills at the end, number line ticks labelled).
 
+- Batch 2 (6 Dec): Tim's models drawn on the problem's own picture (same size?, rows and columns, tally with a big
+  running number, same amount, compare amounts with units, choose an answer), 4 + 4 + 4 on one line, bridging only
+  where taught, new arrows, the picture filling the area, no bar across the drawing; the main idea (a goal line, and a
+  "So ..." line answering in the problem's own words); one sentence per line. Checks 15 to 23 added to the audit; the
+  model checklists are in `MODELS.md`. Counts for main, batch 1 and batch 2 on the same sample in `AUDIT.md`
+  ("Batch 2"); every hit (all 23 checks, main and batch 2) in `hits.csv`; screenshots in `shots/batch2/`.
+
+## Next (job 1c-2)
+
+- The full audit of all 935 lessons, by grade, then fixes by type, biggest first: check 16 (a step names a number the
+  picture does not show), check 21 (the card has a picture, Steps draw another kind), check 22 (answers the "So ..."
+  builder does not handle yet), placeholders (check 20).
+- Written methods as atoms: column addition and subtraction (ones, make a ten, carry, tens; the exchange before the
+  ones for subtraction), multiplication (area model), division (sharing, remainder), fractions of a shape (whole,
+  equal parts, parts, shaded parts, fraction).
+- Adopt the strategy rules of `handoff/sped-strategy/AUDIT.md` when it lands.
+
 ## Left (with reasons; see AUDIT.md "What is left")
 
 - Problems with no Steps button: their guide has no numbered steps and the engine cannot rebuild them from the slide

@@ -60,7 +60,8 @@
     "introduce": "In this problem we count frogs and cats.",
     "ell": "Read the prompt aloud.",
     "tier2": "Allow fingers."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

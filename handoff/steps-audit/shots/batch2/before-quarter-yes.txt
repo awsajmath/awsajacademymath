@@ -1,0 +1,5 @@
+{"mode":"inplace","source":"guide","visual":"bar","total":4}
+1 Count the parts: 4.
+2 Check: same size? Yes.
+3 1 is shaded.
+4 Circle yes.

@@ -38,7 +38,8 @@
     "introduce": "Look at the 2 plates. Is it fair?",
     "ell": "Frame: “It is not fair because ___.”",
     "tier2": "Allow real objects."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

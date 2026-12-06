@@ -53,7 +53,7 @@ const STATE = `(() => {
     bestVis: !!top && vis(top) && !!top.querySelector('.gbb'), order: !!card && (top ? gb.firstElementChild === top && top.nextElementSibling === card : gb.firstElementChild === card),
     pills: [...document.querySelectorAll('#guide .gsupstrip, #guide .gss-c, #guide .gbnp')].some(vis),
     supTab: vis(document.querySelector('.ap-tab[data-id="support"]')),
-    np: vis(document.querySelector('#guide .g3np .g3sw')), note: t('#guide .g3npnote'),
+    np: vis(document.querySelector('#guide .g3np .g3sw[aria-checked="true"]')), note: t('#guide .g3npnote'),
     groups: t('#guide .g3grp'), ell: vis(document.querySelector('#guide .g3gl-ell')), tier: vis(document.querySelector('#guide .g3gl-tier23')),
     supAfterCard: !!card && !!card.nextElementSibling && card.nextElementSibling.matches('.g3sup') };
 })()`;
@@ -81,7 +81,7 @@ async function run(b, base, ap) {
       ok(s.bestVis && s.order, `${tag}: the best tool buttons at the very top, then the three lines`);
       ok(s.supAfterCard && /ELL/.test(s.groups) && /Tier 2-3/.test(s.groups) && s.ell && s.tier, `${tag}: supports under LOOK FOR: Your groups ELL and Tier 2-3, one line each (${s.groups})`);
       ok(!s.pills && !s.supTab, `${tag}: no support pills and no Additional supports tab`);
-      if (/^pk-/.test(slug)) ok(s.np, `${tag}: the No writing access switch is on view (PK4)`);
+      if (/^pk-/.test(slug)) ok(!s.np, `${tag}: No writing access is under More help by default (PK4)`);
       ok(s.moreVis && s.moreOpen === 'false', `${tag}: More help is there and closed`);
       ok(!s.pointVis && !s.stepVis && !s.wholeVis && !s.partVis, `${tag}: the rest is folded (${JSON.stringify(s)})`);
       await pg.click('#guide .g3more'); await pg.waitForTimeout(250);
@@ -133,15 +133,8 @@ async function run(b, base, ap) {
     await pg.reload(); await load(pg, base, slug, slide, ap);
     g = await pg.evaluate(STATE);
     ok(g.ell && g.tier, `${L}: empty groups show both lines`);
-    // the No writing access switch: off -> hidden, a note, remembered; Settings brings it back
-    await pg.click('#guide .g3sw'); await pg.waitForTimeout(250);
-    g = await pg.evaluate(STATE);
-    ok(!g.np && /No writing access is off\. Turn it back on in Settings\./.test(g.note), `${L}: switch off: it leaves the Guide with a note (${g.note})`);
-    ok(await pg.evaluate(() => localStorage.getItem('awsajPlayer:npSwitch')) === 'off', `${L}: switch off is saved (awsajPlayer:npSwitch)`);
-    await pg.waitForTimeout(5600);
-    ok(!(await pg.evaluate(STATE)).note, `${L}: the note goes after about 5 s`);
-    await pg.reload(); await load(pg, base, slug, slide, ap);
-    ok(!(await pg.evaluate(STATE)).np, `${L}: still off after a reload`);
+    // No writing access (Tim, 5 Dec night): under More help by default; Settings turns it on as the default; the switch turns it off
+    ok(!(await pg.evaluate(STATE)).np, `${L}: No writing access is not on view by default (under More help)`);
     if (ap) { await pg.click('#apSetB'); await pg.waitForTimeout(300); }
     else { await pg.click('#dockCfg'); await pg.waitForTimeout(300); }
     const set = ap ? '#apSet [data-g3np]' : '#dockMenu [data-g3np]';
@@ -149,7 +142,15 @@ async function run(b, base, ap) {
     await pg.click(set); await pg.waitForTimeout(250);
     if (ap) await pg.click('#apSet [data-x]').catch(() => { }); else await pg.mouse.click(400, 400);
     await pg.waitForTimeout(200);
-    ok((await pg.evaluate(STATE)).np && await pg.evaluate(() => localStorage.getItem('awsajPlayer:npSwitch')) !== 'off', `${L}: Settings brings the switch back`);
+    ok((await pg.evaluate(STATE)).np && await pg.evaluate(() => localStorage.getItem('awsajPlayer:npSwitch')) === 'on', `${L}: Settings turns it on as the default (saved)`);
+    await pg.reload(); await load(pg, base, slug, slide, ap);
+    ok((await pg.evaluate(STATE)).np, `${L}: still on after a reload`);
+    await pg.click('#guide .g3sw'); await pg.waitForTimeout(250);
+    g = await pg.evaluate(STATE);
+    ok(!g.np && /No writing access is off\. It is still under More help; Settings brings it back\./.test(g.note), `${L}: switch off: it goes back under More help with a note (${g.note})`);
+    ok(await pg.evaluate(() => localStorage.getItem('awsajPlayer:npSwitch')) === null, `${L}: switch off is saved (awsajPlayer:npSwitch cleared)`);
+    await pg.waitForTimeout(5600);
+    ok(!(await pg.evaluate(STATE)).note, `${L}: the note goes after about 5 s`);
     // hand-made lines (lessons/guide3/pk-compare-mass.json, slide 5) win over the made ones
     await pg.evaluate(() => window.AwsajPlayer.nav.go(4)); await pg.waitForTimeout(400);
     g = await pg.evaluate(STATE);

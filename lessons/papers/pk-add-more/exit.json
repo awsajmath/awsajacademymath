@@ -38,7 +38,8 @@
     "introduce": "In this problem we add 3 more to 4.",
     "ell": "Frame: “Now there are ___ in all.”",
     "tier2": "Allow real counters or fingers."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

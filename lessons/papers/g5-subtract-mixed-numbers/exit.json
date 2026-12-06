@@ -38,7 +38,8 @@
     "introduce": "We find how much heavier the potatoes are.",
     "ell": "Frame: “Not enough parts, so I break 1 whole.” Then: “Wholes, then parts.”",
     "tier2": "Bars cut in 20: cross out 2 whole bars from the left, then 15 parts from the right end. Count what is left."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G5_Subtract_mixed_numbers-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "We find 5 2/3 − 1 8/9.",
     "ell": "Frame: “Not enough parts, so I break 1 whole.” Then: “Wholes, then parts.”",
     "tier2": "Bars cut in 9: cross out 1 whole bar from the left, then 8 parts from the right end. Count what is left."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

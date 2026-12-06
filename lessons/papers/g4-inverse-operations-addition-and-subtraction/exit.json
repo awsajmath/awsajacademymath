@@ -60,7 +60,8 @@
     "introduce": "In this problem we find the missing part.",
     "ell": "Read the prompt aloud once.",
     "tier2": "Grid paper allowed; no adult prompting."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

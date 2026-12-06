@@ -38,7 +38,8 @@
     "introduce": "In this problem we work out 25 + 9 × 13.",
     "ell": "Point to the pyramid once: “Which is higher?”",
     "tier2": "Allow a times table square, or 9 × 13 as 9 × 10 + 9 × 3."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G5_Order_of_operations-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "In this problem we draw brackets to make 50.",
     "ell": "Read “make it correct” aloud once.",
     "tier2": "Remind: “Try brackets, then check.”"
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

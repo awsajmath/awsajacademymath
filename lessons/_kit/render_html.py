@@ -554,6 +554,16 @@ def num_of(answer):
     return m.group(1) if m else None
 
 
+def mark_inline(it):
+    """A picture students write the answer in (svg data-write: its own answer boxes, e.g. a fraction's top and bottom
+    boxes) with no answer space in the words: the picture is the answer place, so the paper prints no second answer box
+    (inline_answer; Tim, 5 Dec, night). lessons/paper/paper.js reads it."""
+    svg, work = it.get("svg") or "", it.get("work") or ""
+    if 'data-write="1"' in svg and not re.search(r'class="box|_{3,}|\{B\}|class="(pick|ch)"', work) and not it.get("choices"):
+        it["inline_answer"] = True
+    return it
+
+
 def exit_paper(L, slug):
     """The lesson's Exit ticket as an awsaj-paper/1 file (handoff/assessment-player/PAPER_ITEM_FORMAT.md), so the part bar
     can open it as a paper deck (coordinator, 4 Dec). Key-only fields: answer, paper_answer, answer_full."""
@@ -570,6 +580,7 @@ def exit_paper(L, slug):
               "answer": H.unescape(p.get("a", "")), "answer_full": H.unescape(p.get("a", ""))}
         if pic: it["svg"] = pic
         if work.strip(): it["work"] = work
+        mark_inline(it)
         if num: it["boxes"] = sum(c.isdigit() for c in num)
         if p.get("img"): it["image"] = f'lessons/{slug}/img/{p["img"]}'
         t = {k2: g[k1] for k1, k2 in (("Introduce", "introduce"), ("Teacher words", "say"), ("ELL access", "ell"),

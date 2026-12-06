@@ -38,7 +38,8 @@
     "introduce": "Find 5/10 + 9/100.",
     "ell": "Read aloud. Frame: “___ tenths = ___ hundredths.”",
     "tier2": "Allow a hundred grid."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Add_tenths_and_hundredths-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Find 2/100 + 6/10.",
     "ell": "Frame: “The tenths are ___.”",
     "tier2": "Allow a hundred grid."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

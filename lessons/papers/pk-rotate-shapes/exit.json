@@ -38,7 +38,8 @@
     "introduce": "The door is missing. Which shape fits?",
     "ell": "Frame: “I need to turn the shape to make it fit.”",
     "tier2": "Let the child turn a real block."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

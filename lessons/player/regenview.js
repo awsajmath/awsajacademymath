@@ -11,7 +11,8 @@
    is plain ES5-style functions. A type registered by a strand file is drawn the demo_strands way, every other type the
    demo.html way (AwsajRegenView.strand(type)).
      AwsajRegenView.problemHTML(p, {key, scale, avail, paper})   -> the card body (HTML)
-     AwsajRegenView.pageHTML(pg, {title, sub, grade}, key)        -> one A4 practice page (HTML)
+     AwsajRegenView.pageHTML(pg, {title, sub, grade}, key)        -> the A4 practice page (HTML; 2 pages or more when its
+                                                                     pictures are wide: one column, 3 to a page)
      AwsajRegenView.fit(root)                                     -> after it is in the page: pictures, lines, cells fit
    Needs window.Regen only for problemHTML (kindOf, the strand types); fit() works without it (the practice page tab). */
 (function () {
@@ -207,15 +208,25 @@
 
   /* ================================================================ the practice page (demo.html pageHTML) */
   var LEVEL_NAME = { same: 'Same', easier: 'Easier', harder: 'Harder' };
+  // a wide picture (a number line, a long track): it gets the page's full width, so it prints at its full drawn size
+  // (Tim, 6 Dec), 3 problems to a page in one column
+  var WIDE = 330, WIDE_PER = 3;
+  function picWidth(p) { var m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(String((p && p.picture) || '')); return m ? +m[1] : 0; }
   function pageHTML(pg, meta, key) {
-    return '<div class="rg-pagewrap"><div class="rg-page' + (STRAND[pg.problems[0] && pg.problems[0].type] ? ' rgs' : '') + '">' +
-      '<div class="rg-top">Name:<span class="rg-l"></span>Date:<span class="rg-d"></span></div>' +
-      (key ? '<span class="rg-keytag">Key</span>' : '') + '<span class="rg-lvl">' + esc(pg.level === 'mixed' ? 'Mixed' : pg.level === 'ladder' ? (meta.level || 'Level') : LEVEL_NAME[pg.level]) + '</span>' +
-      '<h2>' + esc(meta.heading || 'Practice page') + '</h2><div class="rg-sub">' + esc(meta.title) + (meta.sub ? ' · ' + esc(meta.sub) : '') + ' · ' + pg.count + (meta.heading ? ' problems' : ' problems, easy to hard') + '</div>' +
-      (meta.levelLabel ? '<div class="rg-sub rg-lvlname">' + esc(meta.levelLabel) + '</div>' : '') + '<div class="rg-rule"></div>' +
-      '<div class="rg-grid" style="grid-template-rows:repeat(' + Math.ceil(pg.count / 2) + ',minmax(0,1fr))">' +
-      pg.problems.map(function (p) { return '<div class="rg-pc2"><span class="rg-n">' + p.number + '</span><span class="rg-stars">' + '★'.repeat(p.stars) + '</span>' + problemHTML(p, { key: key, scale: 0.7, avail: 300, paper: true }) + '</div>'; }).join('') +
-      '</div><div class="rg-foot"><span>' + esc(meta.grade || '') + ' · ' + esc(meta.heading || 'Practice page') + (key ? ' · Key' : '') + ' · version ' + esc(pg.code) + '</span><span>Awsaj Academy</span></div></div></div>';
+    var wide = pg.problems.some(function (p) { return picWidth(p) > WIDE; });
+    var per = wide ? WIDE_PER : pg.count, sheets = [];
+    for (var i = 0; i < pg.problems.length; i += per) sheets.push(pg.problems.slice(i, i + per));
+    return sheets.map(function (ps, si) {
+      var of = sheets.length > 1 ? ' · page ' + (si + 1) + ' of ' + sheets.length : '';
+      return '<div class="rg-pagewrap"><div class="rg-page' + (STRAND[pg.problems[0] && pg.problems[0].type] ? ' rgs' : '') + (wide ? ' rg-wide' : '') + '">' +
+        '<div class="rg-top">Name:<span class="rg-l"></span>Date:<span class="rg-d"></span></div>' +
+        (key ? '<span class="rg-keytag">Key</span>' : '') + '<span class="rg-lvl">' + esc(pg.level === 'mixed' ? 'Mixed' : pg.level === 'ladder' ? (meta.level || 'Level') : LEVEL_NAME[pg.level]) + '</span>' +
+        '<h2>' + esc(meta.heading || 'Practice page') + '</h2><div class="rg-sub">' + esc(meta.title) + (meta.sub ? ' · ' + esc(meta.sub) : '') + ' · ' + pg.count + (meta.heading ? ' problems' : ' problems, easy to hard') + esc(of) + '</div>' +
+        (meta.levelLabel ? '<div class="rg-sub rg-lvlname">' + esc(meta.levelLabel) + '</div>' : '') + '<div class="rg-rule"></div>' +
+        '<div class="rg-grid" style="grid-template-rows:repeat(' + (wide ? per : Math.ceil(pg.count / 2)) + ',minmax(0,1fr))">' +
+        ps.map(function (p) { return '<div class="rg-pc2"><span class="rg-n">' + p.number + '</span><span class="rg-stars">' + '★'.repeat(p.stars) + '</span>' + problemHTML(p, { key: key, scale: wide ? 0.85 : 0.7, avail: wide ? 680 : 300, paper: true }) + '</div>'; }).join('') +
+        '</div><div class="rg-foot"><span>' + esc(meta.grade || '') + ' · ' + esc(meta.heading || 'Practice page') + (key ? ' · Key' : '') + esc(of) + ' · version ' + esc(pg.code) + '</span><span>Awsaj Academy</span></div></div></div>';
+    }).join('');
   }
 
   /* ================================================================ fitting (after the HTML is in the page) */

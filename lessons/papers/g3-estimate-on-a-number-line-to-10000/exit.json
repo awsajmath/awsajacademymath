@@ -38,7 +38,8 @@
     "introduce": "In this problem we find the midpoint and draw an arrow to about 7,500.",
     "ell": "Read the question aloud.",
     "tier2": "Allow a strip to fold."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Estimate_on_a_number_line_to_10000-exit-2",

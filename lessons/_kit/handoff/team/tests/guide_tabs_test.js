@@ -72,7 +72,7 @@ const G3 = `() => {
   const tab = [...document.querySelectorAll('.ap-tab')].find(t => /Additional/.test(t.textContent));
   return { card: !!card && vis(card), say: !!(card && card.querySelector('.g3-say')), ask: !!(card && card.querySelector('.g3-ask')), look: !!(card && card.querySelector('.g3-look')),
     sup: !!sup && vis(sup), grp: sup ? (sup.querySelector('.g3grp') || {}).textContent || '' : '', ell: !!(sup && sup.querySelector('.g3gl-ell')), tier: !!(sup && sup.querySelector('.g3gl-tier23')),
-    np: !!(sup && sup.querySelector('.g3sw')), moreShown: vis(more), moreText: more ? more.textContent : '',
+    np: !!(sup && sup.querySelector('.g3sw[aria-checked="true"]')), moreShown: vis(more), moreText: more ? more.textContent : '',
     topFirst: !top || !vis(top) || (card && (top.compareDocumentPosition(card) & 4) !== 0),
     cardBeforeSup: !sup || (card && (card.compareDocumentPosition(sup) & 4) !== 0),
     pills: [...document.querySelectorAll('#guideBody .gss-c, #guideBody .gsupstrip')].filter(vis).length, supTab: !!(tab && vis(tab)),
@@ -98,7 +98,8 @@ async function lesson(b, base, slug, ap, vp, shot) {
     ok(A.topFirst, `${tag}: the best tool buttons are above the three lines`);
     ok(A.sup && A.cardBeforeSup, `${tag}: Supports under the three lines`);
     ok(/Your groups/.test(A.grp) && A.ell && A.tier, `${tag}: "Your groups" with an ELL line and a Tier 2-3 line (${A.grp.trim()})`);
-    if (/^(pk|k|g1|g2)-/.test(slug)) ok(A.np, `${tag}: the No writing access switch is on view (PK4 to Grade 2)`);
+    ok(!A.np, `${tag}: No writing access is under More help by default (Tim, 5 Dec)`);
+    if (/^(pk|k|g1|g2)-/.test(slug)) ok(/No writing access/.test(A.moreText), `${tag}: More help lists No writing access (${A.moreText.trim().slice(0, 60)})`);
     ok(A.moreShown && /More help/.test(A.moreText), `${tag}: "More help" (${A.moreText.trim().slice(0, 40)})`);
     ok(!A.hostShown, `${tag}: the rest of the note is folded under More help`);
     ok(A.pills === 0, `${tag}: no support pills (${A.pills})`);

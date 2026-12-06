@@ -38,7 +38,8 @@
     "introduce": "We find 1/5 + 3/4.",
     "ell": "Frame: “I change both to twentieths.” Say the multiples aloud: “5, 10, 15 …”",
     "tier2": "Fraction strips: lay 1/5 and 3/4 on strips cut in 20; count the parts. Give a multiplication chart for the lists."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G5_Add_and_subtract_any_two_fractions-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "We find 2/3 + 3/4.",
     "ell": "Frame: “I change both to twelfths.” Say the multiples aloud: “3, 6, 9 …”",
     "tier2": "Fraction strips: lay 2/3 and 3/4 on strips cut in 12; count the twelfths. Give a multiplication chart for the lists."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

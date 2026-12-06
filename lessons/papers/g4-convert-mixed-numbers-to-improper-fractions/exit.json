@@ -38,7 +38,8 @@
     "introduce": "In this problem we convert 2 1/4.",
     "ell": "Point to “convert” (change). Students may use the frame: “Each whole is worth ___ quarters.”",
     "tier2": "Picture is on the page; let them count in 4s. No other help."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Convert_mixed_numbers_to_improper_fractions-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "In this problem we convert 5 1/6.",
     "ell": "Read the question aloud. Point to “denominator” (the bottom number) and “change”.",
     "tier2": "Times table square allowed. Read the yes or no question aloud."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

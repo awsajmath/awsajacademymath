@@ -41,7 +41,8 @@
     "ell": "Read the prompt aloud. Point to the first box.",
     "tier2": "Allow the line marked in 50s.",
     "if_stuck": "Reteach the prerequisite: count in 5s, then in 50s. 2 fifties make 100: put coins of 50 dh in pairs."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Count_in_50s-exit-2",

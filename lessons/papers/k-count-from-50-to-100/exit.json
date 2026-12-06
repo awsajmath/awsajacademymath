@@ -40,7 +40,8 @@
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; allow the hundred square.",
     "if_stuck": "Reteach the prerequisite: cross a ten: 39, 40. Build 39 with rods and cubes, add 1 cube, swap 10 cubes for a rod."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_Count_from_50_to_100-exit-2",

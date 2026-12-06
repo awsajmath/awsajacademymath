@@ -10,7 +10,7 @@ const PORT = /^\d+$/.test(argv[0] || '') ? +argv.shift() : 8977;
 const SLUGS = argv.length ? argv : ['pk-compare-mass', 'g3-add-and-subtract-1s-10s-100s-and-1000s', 'g5-multiply-fractions-by-fractions'];
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
-const CORE = ['back', 'next', 'pen', 'eraser', 'answer', 'tools'];
+const CORE = ['back', 'next', 'pen', 'eraser', 'mgcolor', 'mganswer', 'answer'];
 
 async function lesson(b, slug, layout) {
   const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } });
@@ -28,7 +28,7 @@ async function lesson(b, slug, layout) {
   });
   ok(geo.bs.length === 9, `${tag}: 9 buttons on the bar (${geo.bs.length})`);
   ok(await p.$$eval('#sbar #sbView [data-v]', x => x.map(b => b.textContent.trim()).join()) === 'Slides,PDF', `${tag}: the Slides | PDF switch is on the bar`);
-  ['Full screen', 'Back', 'Next', 'Pen', 'Eraser', 'Magic color', 'Show answer', 'Tools', 'More'].forEach((w, i) => ok(geo.bs[i] && geo.bs[i].t === w, `${tag}: button ${i + 1} reads ${w} (${geo.bs[i] && geo.bs[i].t})`));
+  ['Full screen', 'Back', 'Next', 'Pen', 'Eraser', 'Magic color', 'Magic answer', 'Show answer', 'More'].forEach((w, i) => ok(geo.bs[i] && geo.bs[i].t === w, `${tag}: button ${i + 1} reads ${w} (${geo.bs[i] && geo.bs[i].t})`));
   ok(geo.bs.every(x => x.h >= 48 && x.l >= 0 && x.r <= 1366), `${tag}: big (48 px+) and inside 1366 px`);
   ok(geo.bs.every((x, i) => i === 0 || x.l >= geo.bs[i - 1].r - 0.5), `${tag}: no two buttons overlap`);
   ok(geo.oldVis === 'hidden', `${tag}: the old bar is hidden (${geo.oldVis})`);
@@ -73,7 +73,8 @@ async function lesson(b, slug, layout) {
   await p.evaluate(() => { window.open = () => null; window.print = () => null; window.__hit = new Set();
     document.addEventListener('click', e => { if (!e.isTrusted || true) window.__hit.add(e.target); }, true); });
   const pressed = id => p.evaluate(id => { const el = window.AwsajBar.el(id); return !!el && [...window.__hit].some(t => t === el || el.contains(t)); }, id);
-  for (const id of ['tools']) {
+  // Tools is in More now (Tim, 5 Dec, night): Magic answer is the bar's own button to check here
+  for (const id of ['mganswer']) {
     await p.evaluate(() => window.__hit.clear()); await p.click(`#sbar [data-sb=${id}]`); await p.waitForTimeout(250);
     ok(await pressed(id), `${tag}: ${id} presses the old button`);
     await p.keyboard.press('Escape'); await p.mouse.click(400, 300); await p.waitForTimeout(250);

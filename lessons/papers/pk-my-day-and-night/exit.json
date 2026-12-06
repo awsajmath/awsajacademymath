@@ -38,7 +38,8 @@
     "introduce": "Find the pictures we see at night.",
     "ell": "Frame: “At night, I ___.”",
     "tier2": "Let the child hold the picture cards."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

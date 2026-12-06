@@ -1,7 +1,7 @@
-/* Regenerate buttons on the lesson problems (regenbtns.js): Easier, Same, Harder, Practice page, Feedback.
-   --rgu = one screen px in the cluster's own px (set by regenbtns.js), so every button is 46 x 46 px on screen. */
-.rgb{--rgu:1;position:absolute;z-index:3;display:flex;gap:calc(6px * var(--rgu));font-family:Lexend,Andika,sans-serif;line-height:1}
-.rgb .rgb-all{display:flex;flex-direction:inherit;gap:inherit}
+/* Regenerate (regenbtns.js): Easier, Same, Harder and Practice page are in the problem's corner button (probmenu.js,
+   probmenu.css). Here: the generated problem's big view and its own buttons (Easier, Same, Harder, Practice page from the
+   problem shown). --rgu = one screen px in the buttons' own px (set by regenbtns.js), so every button is 46 x 46 px on screen. */
+.rgb{--rgu:1;display:flex;gap:calc(6px * var(--rgu));font-family:Lexend,Andika,sans-serif;line-height:1}
 .rgb-b{flex:none;box-sizing:border-box;width:calc(46px * var(--rgu));height:calc(46px * var(--rgu));padding:0;margin:0;border:calc(2px * var(--rgu)) solid currentColor;border-radius:calc(11px * var(--rgu));
   background:#fff;color:#1F4E8C;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(1px * var(--rgu));
   box-shadow:0 calc(1px * var(--rgu)) calc(4px * var(--rgu)) rgba(0,0,0,.22);-webkit-tap-highlight-color:transparent;touch-action:manipulation}
@@ -9,32 +9,8 @@
 .rgb-b .rgb-c{font-size:calc(9px * var(--rgu));font-weight:700;letter-spacing:.01em;white-space:nowrap}
 .rgb-b:hover{background:#FFF6CC}.rgb-b:active{transform:scale(.96)}
 .rgb-b:focus-visible{outline:calc(3px * var(--rgu)) solid #FFC400;outline-offset:calc(1px * var(--rgu))}
-.rgb-easier{color:#2E7D32}.rgb-harder{color:#B23B12}.rgb-same{color:#1F4E8C}.rgb-practice{color:#6A3FA0}.rgb-feedback{color:#455a75}
-.rgb-more{display:none;color:#1F4E8C}
-/* folded: one button that opens the five (where the five would touch the problem) */
-.rgb.rgb-fold>.rgb-more{display:flex}
-.rgb.rgb-fold>.rgb-all{display:none;position:absolute;z-index:4;background:#fff;border:calc(2px * var(--rgu)) solid #1F4E8C;border-radius:calc(13px * var(--rgu));padding:calc(6px * var(--rgu));box-shadow:0 calc(4px * var(--rgu)) calc(16px * var(--rgu)) rgba(0,0,0,.3)}
-.rgb.rgb-fold.open>.rgb-all{display:flex}
-.rgb.rgb-fold.open>.rgb-more{background:#1F4E8C;color:#fff;border-color:#1F4E8C}
-/* a one-problem slide: a column at the top right, under the title bar, in the slide's side margin */
-.rgb.rgb-slide{right:calc(12px * var(--rgu));flex-direction:column}
-.rgb.rgb-slide.rgb-fold>.rgb-all{top:0;right:calc(52px * var(--rgu));flex-direction:column}
-body.fill section.rgon-slide>.fillarea{right:var(--rgr,110px)!important}
-/* a box (Check, Exit): a column in the box's top-right corner; the box's content keeps clear of it */
-.rgb.rgb-cell{top:calc(8px * var(--rgu));right:calc(8px * var(--rgu));flex-direction:column}
-.rgb.rgb-cell.rgb-fold>.rgb-all{top:0;right:calc(52px * var(--rgu));flex-direction:column}
-body.fill .fillcell.rgon-cell>.fillarea{right:calc(var(--rgw, 0px) + 10px)}
-body:not(.fill) .rgon-cell{padding-right:calc(var(--rgw, 0px) + 10px)}
-.rgon-cell{position:relative}
-/* a You Do list row: a row of buttons at its right end */
-.rgb.rgb-row{position:relative;flex:none;margin-left:auto;align-self:center;flex-direction:row}
-.rgb.rgb-row.rgb-fold>.rgb-all{bottom:calc(100% + 6px * var(--rgu));right:0;flex-direction:row}
-/* the PDF view: a row at the sheet problem's top right, over its page */
-.rgb.rgb-sheet{flex-direction:row;z-index:6}
-.rgb.rgb-sheet.rgb-fold>.rgb-all{top:calc(100% + 6px);right:0;flex-direction:row}
-.rgb.rgb-sheet.rgb-out>.rgb-all{right:auto;left:0}
-.rgb.rgb-sheet.rgb-out>.rgb-more .rgb-c{font-size:calc(8.5px * var(--rgu));max-width:calc(44px * var(--rgu));overflow:hidden}
-/* the big view's own buttons (title bar): Easier, Same, Harder, Practice page from the problem shown */
+.rgb-easier{color:#2E7D32}.rgb-harder{color:#B23B12}.rgb-same{color:#1F4E8C}.rgb-practice{color:#6A3FA0}
+/* the big view's own buttons (title bar) */
 .rgb.rgb-head{position:static;flex-direction:row;align-items:center;margin-right:calc(8px * var(--rgu))}
 #ydhead .rgb.rgb-head .rgb-b{border-color:#fff;box-shadow:none}
 #ydhead.ypgen .ypt{font-size:30px}
@@ -50,20 +26,19 @@ body:not(.fill) .rgon-cell{padding-right:calc(var(--rgw, 0px) + 10px)}
 #rgpop .rgp-ink{position:absolute;left:0;right:0;top:62px;bottom:0;width:100%;height:calc(100% - 62px);z-index:2;pointer-events:none}
 body.inking #rgpop .rgp-ink{pointer-events:auto;cursor:crosshair;touch-action:none}
 #rgpop .rgb-head .rgb-b{border-color:#fff;box-shadow:none}
-/* More > Problem buttons off; never printed */
-html.rg-off .rgb:not(.rgb-head){display:none!important}
-html.rg-off body.fill section.rgon-slide>.fillarea{right:110px!important}
-html.rg-off body.fill .fillcell.rgon-cell>.fillarea{right:16px}
 @media print{.rgb,#rgpop{display:none!important}}
-/* the classic PDF view: a gutter right of the pages for the buttons that cannot sit on a small problem */
-html:not(.aplus) body.rg-gutter .spage{width:min(980px,calc(94% - 130px))}
-html.rg-off body.rg-gutter .spage{width:min(980px,94%)}
 /* the warm-up's whole set (regenbtns.js WS): a bar in the warm-up slide's title bar; the made problems in the boxes, the
    answers slide and over the student sheet's warm-up (these print: the set on screen is the set printed) */
-.rgw{--rgu:1;display:flex;align-items:center;gap:calc(6px * var(--rgu));margin-left:auto;margin-right:18px;font-family:Lexend,Andika,sans-serif;line-height:1}
-.rgw .rgw-t{display:flex;flex-direction:column;align-items:flex-end;gap:4px;font-size:18px;font-weight:700;color:#fff;margin-right:8px;white-space:nowrap}
-.rgw .rgw-lvl{font-size:16px;font-weight:400;background:rgba(255,255,255,.18);border-radius:8px;padding:3px 8px;max-width:420px;overflow:hidden;text-overflow:ellipsis}
-.rgw .rgb-b{border-color:#fff}
+.rgw{--rgu:1;position:relative;display:flex;align-items:center;margin-left:auto;margin-right:18px;font-family:Lexend,Andika,sans-serif;line-height:1}
+.rgw .rgw-gear{border-color:#fff;color:#fff;background:transparent;box-shadow:none}
+.rgw.open .rgw-gear{background:#fff;color:#1F4E8C}
+.rgw .rgw-menu{position:absolute;right:0;top:calc(100% + 8px * var(--rgu));z-index:30;display:flex;flex-direction:column;align-items:flex-end;gap:calc(8px * var(--rgu));padding:calc(10px * var(--rgu));background:#fff;border:2px solid #1F4E8C;border-radius:calc(12px * var(--rgu));box-shadow:0 4px 18px rgba(0,0,0,.28)}
+.rgw .rgw-menu[hidden]{display:none}
+.rgw .rgw-bs{display:flex;gap:calc(6px * var(--rgu))}
+.rgw .rgw-t{display:flex;flex-direction:column;align-items:flex-end;gap:4px;font-size:calc(16px * var(--rgu));font-weight:700;color:#1F4E8C;white-space:nowrap}
+.rgw .rgw-lvl{font-size:calc(14px * var(--rgu));font-weight:400;color:#333;max-width:calc(420px * var(--rgu));overflow:hidden;text-overflow:ellipsis}
+.rgw .rgw-ln{font-size:calc(14px * var(--rgu));font-weight:700;color:#6a4a2a;background:#fff3e0;border-radius:6px;padding:2px 8px}
+.rgw .rgw-ln:empty{display:none}
 .rgw-p{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:0;flex:1 1 auto;margin-top:34px}
 .rgw-cw{position:relative;flex:none;overflow:hidden}
 .rgw-cw>.rgw-v{position:absolute;left:0;top:0;width:560px;height:290px;border:0;border-radius:0;background:transparent;transform-origin:0 0}
@@ -74,5 +49,9 @@ section:has(.answer:not([hidden])) .rgw-p .rgw-key{display:block}
 .spage .rgw-sheet{position:absolute;background:#fff;border:1.5px solid #9aa7b6;border-radius:6px;box-sizing:border-box;overflow:hidden;display:flex;align-items:flex-start}
 .spage .rgw-sheet .rgw-sn{flex:none;font:700 14px Lexend,Andika,sans-serif;color:#fff;background:#D9731A;border-radius:50%;width:22px;height:22px;display:flex;align-items:center;justify-content:center;margin:4px}
 .spage .rgw-slbl{position:absolute;left:45%;right:5.2%;height:1.7%;display:flex;align-items:center;justify-content:center;background:#fff3e0;color:#6a4a2a;border-radius:4px;font:700 12px Lexend,Andika,sans-serif}
+/* a box the new set did not change (Tim, 6 Dec): a small "same" tag (it prints on the sheet) */
+.wcell>.rgw-same{position:absolute;left:58px;top:10px;font:700 18px Lexend,Andika,sans-serif;color:#5b6573;background:#eef1f5;border:1.5px solid #9aa7b6;border-radius:8px;padding:2px 8px;line-height:1.2;z-index:2}
+.rgw-pc>.rgw-same{position:absolute;left:34px;top:6px;font:700 11px Lexend,Andika,sans-serif;color:#5b6573;background:#eef1f5;border:1px solid #9aa7b6;border-radius:6px;padding:1px 6px}
+.spage .rgw-ssame{position:absolute;font:700 10px Lexend,Andika,sans-serif;color:#5b6573;background:#eef1f5;border:1px solid #9aa7b6;border-radius:5px;padding:1px 5px;line-height:1.2;z-index:2}
 html.rg-off .rgw{display:none!important}
 @media print{.rgw{display:none!important}}

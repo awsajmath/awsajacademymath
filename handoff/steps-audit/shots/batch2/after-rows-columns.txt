@@ -1,0 +1,10 @@
+{"mode":"inplace","source":"guide","visual":"rcgrid","total":9}
+1 Draw line 1 across.
+2 Draw line 2 across.
+3 Draw line 3 across.
+4 Count the rows: 4.
+5 Count one row: 2 squares.
+6 Count all the squares. Row 1: 2.
+7 Row 2: count on to 4.
+8 Row 3: count on to 6.
+9 Row 4: count on to 8. 8 squares.

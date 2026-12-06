@@ -38,7 +38,8 @@
     "introduce": "Partition 3.45.",
     "ell": "Read aloud. Frame: “3.45 = ___ + ___ + ___.”",
     "tier2": "Allow a place value chart."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Partition_decimals-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Write the number.",
     "ell": "Read the parts aloud.",
     "tier2": "Allow a place value chart and counters."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

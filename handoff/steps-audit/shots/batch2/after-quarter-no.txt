@@ -1,0 +1,4 @@
+{"mode":"inplace","source":"guide","visual":"split","total":3}
+1 Look at each part: 5 parts.
+2 A quarter needs 4 equal parts. This has 5.
+3 5 parts, not 4. No. So: does this show a quarter? No.
