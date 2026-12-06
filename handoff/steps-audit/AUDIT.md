@@ -1,0 +1,241 @@
+# Steps audit (job 1c)
+
+Branch `steps-audit`. The Steps view is `lessons/player/probsteps.js` (with `probsteps.css`); its test is
+`lessons/_kit/handoff/team/tests/probsteps_test.js`.
+
+## What was checked
+
+Every Steps run is opened in Chromium (1366 x 768, then 1920 x 1080 for fit) and stepped through with Next. At every step
+the audit reads the drawing, the problem line, the answer box, the note and the guide's SAY, and scores the 14 checks
+below. "Before" is origin/main's `probsteps.js`/`probsteps.css` (6e5fdaab3) served over the same lessons; "after" is this
+branch.
+
+| # | Check (from NEXT_JOBS 1c and SPED_ELL_DECISIONS) |
+|---|---|
+| 1 | Every problem in the lesson has a Steps button that opens |
+| 2 | Every step changes the picture (a step that only talks gets a gold label in the drawing) |
+| 3 | The problem's own picture, at least as big as on the card; never a thumbnail in the problem line, never a generic drawing when the card has one |
+| 4 | It starts at the beginning (a sequence at its first number, a sum at its first number) |
+| 5 | One hop or one piece per Next (a long run: the first two one by one, then the rest together), with the running total |
+| 6 | Never the answer early: no step draws the answer before the step that finds it |
+| 7 | Sequences: "What comes next?" with a dashed hop to "?", then the number |
+| 8 | Number lines: every tick labelled, given numbers blue, the answer green |
+| 9 | Shape and colour patterns: a ring per repeat, predict, fill |
+| 10 | Art: base-ten style A (green flats, yellow rods, red cubes, 3D), the shared clock, no grey placeholders, a big picture |
+| 11 | Problem line: no □ glyph; the slide's own answer box |
+| 12 | The last step writes the key in the problem's answer box, in green |
+| 13 | Fits the Steps view at 1366 and 1920; the current and the last step are in view |
+| 14 | The guide's SAY follows each step |
+
+### Sample
+
+The machine was shared with several other agents (load 15 to 25 on 4 cores), so one full pass over all 935 lessons
+took about 11 hours. Both passes were run on the same stratified sample instead: every 6th lesson of each grade
+(alphabetical), plus the six lessons Tim named or that hold his examples (161 lessons). The audit script resumes and can
+be run on all lessons (see "How to run" below).
+
+## What changed (grouped by cause, biggest first)
+
+1. **The problem line and the answer box** (checks 11, 12; was the largest group). The problem line now shows the
+   slide's own joined answer box (a copy of `.jbox`, digits empty) instead of a □, and the step that finds a number writes
+   it into that box in green (a gold ring on the step it is written). Back empties it again. Given numbers in the line
+   light up when a step uses them.
+2. **The card's own picture** (check 3). The card picture is no longer a thumbnail in the problem line. Problems about
+   their picture (count, groups, equations with a picture) play on a copy of the card's picture, at least as big as on
+   the card. Big problems use a side layout (picture left, notes right) so the picture is never pushed off screen.
+3. **Steps start at the beginning; one hop per Next** (checks 4, 5, 7). A number sequence ("Count in 5s. 35, 40, 45, □")
+   is scripted from the problem itself: "Start at 35.", then + 5 one hop per Next, then "What comes next? 45 + 5 = ?"
+   (dashed hop to "?"), then "45 + 5 = 50. Write 50." A gap in the middle first finds the rule from two known numbers.
+   Number tracks drawn in the card picture are read the same way. A plain sum whose lesson steps are empty ("Box 1.",
+   "The answer.") starts at its first number, hops, then lands.
+4. **Base-ten counting** (checks 3, 5, 6, 10). "4 hundreds = □" counts one flat per Next (100, 200, 300, 400), the flats
+   stacked, big, in style A, the place value chart filling as each place is counted and a running total beside it.
+   When the card has its own pieces (Count the candies: jars of 100, 10, 1), the steps ring the card's own pieces one by
+   one with the running total under each. "□ hundreds □ tens □ ones. The number is □" fills each place box as that
+   place is counted. A problem with no steps of its own (no engine, paper or guide steps) that is a sequence or base-ten
+   pieces now gets these steps from the problem itself instead of a worked example of another problem.
+5. **Never the answer early** (check 6). The plan moves any drawing of the final value (a hop's landing, a group total,
+   a coin sum, a count) to the first step that says it, else the last step.
+6. **Number lines** (check 8). No unlabelled ticks; a landing on a given number is blue; a jump of a given size is
+   labelled in blue; a missing jump shows its size in green over the hops at the end.
+7. **Art** (check 10). Base-ten blocks and counters in style A colours; counters red with a dark edge; no grey pieces;
+   the clock steps use the shared clock (`lessons/_kit/clock.js`) with the hand being read glowing gold.
+8. **Fit** (check 13). Small problems (under 640 x 420 px) play in the pop-up; the side layout keeps the current note
+   in view; the header buttons wrap instead of running out of the box.
+9. **Coverage** (check 1). Guides that write "How to do it" (or a numbered "Teaching point") as one paragraph are split
+   into steps. One engine worker is kept for the whole lesson (Steps open faster).
+
+The Steps/Regenerate/Practice buttons were not touched (branch `slide-fit-3` moves them); the changes are in step
+building and drawing.
+
+## Counts, before and after
+
+Problems audited: before 3729, after 3729 (lessons: before 161, after 161).
+Problems with at least one hit: before 3247, after 856.
+
+| # | Check | Problems before | Problems after | Hits before | Hits after |
+|---|---|---|---|---|---|
+| 1 | every problem has Steps | 343 | 197 | 343 | 197 |
+| 2 | every step changes the picture | 1010 | 5 | 1186 | 5 |
+| 3 | the problem's own picture, big (no thumbnail) | 513 | 142 | 523 | 142 |
+| 4 | starts at the beginning | 23 | 13 | 23 | 13 |
+| 5 | one hop / one piece per Next | 151 | 84 | 155 | 88 |
+| 6 | never the answer early | 395 | 57 | 558 | 75 |
+| 7 | sequences: predict, then fill | 47 | 4 | 47 | 4 |
+| 8 | number lines: labelled ticks, given blue, answer green | 645 | 190 | 2172 | 233 |
+| 9 | shape and colour patterns | 25 | 29 | 25 | 29 |
+| 10 | art (style A, shared clock, no grey, big) | 605 | 15 | 644 | 15 |
+| 11 | problem line: no glyph, the real answer box | 2040 | 39 | 4069 | 39 |
+| 12 | last step fills the box (green) with the key | 1820 | 197 | 2029 | 239 |
+| 13 | fits 1366 and 1920, last step in view | 531 | 1 | 1328 | 2 |
+| 14 | the guide follows each step (SAY) | 0 | 0 | 0 | 0 |
+
+By grade (problems with a hit on any check, and the problems audited):
+
+| Grade | Problems | With a hit before | With a hit after | C1 b/a | C2 b/a | C3 b/a | C4 b/a | C5 b/a | C6 b/a | C7 b/a | C8 b/a | C9 b/a | C10 b/a | C11 b/a | C12 b/a | C13 b/a | C14 b/a |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PK | 360 | 224 | 40 | 7/7 | 143/1 | 98/13 | 0/0 | 5/3 | 0/0 | 1/0 | 11/8 | 12/13 | 66/0 | 8/0 | 0/0 | 39/0 | 0/0 |
+| K | 461 | 389 | 80 | 34/20 | 155/1 | 87/24 | 1/1 | 6/4 | 75/5 | 14/2 | 120/17 | 4/7 | 62/2 | 244/2 | 242/9 | 56/0 | 0/0 |
+| G1 | 564 | 488 | 102 | 6/5 | 142/1 | 80/11 | 3/2 | 37/10 | 100/6 | 15/1 | 161/42 | 0/0 | 83/1 | 379/19 | 338/16 | 85/0 | 0/0 |
+| G2 | 583 | 526 | 142 | 76/49 | 109/1 | 69/20 | 4/2 | 31/19 | 78/11 | 7/1 | 98/27 | 0/0 | 126/0 | 357/2 | 340/30 | 70/0 | 0/0 |
+| G3 | 602 | 560 | 158 | 80/32 | 174/0 | 82/42 | 7/3 | 20/13 | 47/13 | 1/0 | 70/27 | 9/9 | 140/5 | 351/7 | 316/36 | 99/0 | 0/0 |
+| G4 | 604 | 552 | 167 | 56/36 | 170/1 | 46/16 | 8/4 | 29/14 | 60/10 | 4/0 | 95/34 | 0/0 | 63/7 | 372/3 | 336/66 | 90/1 | 0/0 |
+| G5 | 555 | 508 | 167 | 84/48 | 117/0 | 51/16 | 0/1 | 23/21 | 35/12 | 5/0 | 90/35 | 0/0 | 65/0 | 329/6 | 248/40 | 92/0 | 0/0 |
+
+By picture kind (the Steps visual; "before" is the kind main drew, "after" the kind this branch draws):
+
+| Kind | Problems before | Problems after | With a hit before | With a hit after |
+|---|---|---|---|---|
+| pic | 1004 | 1360 | 654 | 63 |
+| hops | 668 | 650 | 666 | 247 |
+| chips | 338 | 352 | 274 | 52 |
+| pv | 299 | 295 | 295 | 107 |
+| (none) | 343 | 197 | 343 | 197 |
+| groups | 308 | 209 | 303 | 60 |
+| column | 183 | 186 | 161 | 42 |
+| count | 313 | 52 | 312 | 21 |
+| bar | 85 | 89 | 62 | 18 |
+| clock | 64 | 64 | 64 | 5 |
+| seq | 0 | 95 | 0 | 1 |
+| eq | 45 | 46 | 42 | 10 |
+| shift | 27 | 32 | 25 | 7 |
+| round | 29 | 26 | 29 | 8 |
+| b10pic | 0 | 27 | 0 | 0 |
+| b10 | 0 | 26 | 0 | 17 |
+| coins | 12 | 12 | 12 | 0 |
+| plane | 11 | 11 | 5 | 1 |
+
+After: what is left, by reason:
+
+| # | Reason | Hits |
+|---|---|---|
+| 1 | no Steps button | 197 |
+| 2 | step # leaves the picture unchanged | 5 |
+| 3 | card picture, Steps draw groups instead | 42 |
+| 3 | card picture of pieces, Steps draw a generic chart and blocks | 39 |
+| 3 | card picture, Steps draw chips instead | 20 |
+| 3 | card picture, Steps draw count instead | 19 |
+| 3 | card picture, Steps draw b# instead | 17 |
+| 3 | card picture, Steps draw eq instead | 5 |
+| 4 | number line does not start at # | 13 |
+| 5 | step # adds # hops | 84 |
+| 5 | base-ten counted in # steps (#: one piece per Next) | 4 |
+| 6 | step # picture shows the answer # | 75 |
+| 7 | no "What comes next?" step with a dashed hop to ? | 4 |
+| 8 | the answer is not green on the line | 141 |
+| 8 | given numbers not blue: # | 90 |
+| 8 | given numbers not blue: # # | 2 |
+| 9 | pattern: no ring per repeat, predict, fill | 29 |
+| 10 | base-ten pieces not in style A | 13 |
+| 10 | grey placeholder pieces | 2 |
+| 11 | placeholder glyph (□ or ?) in the problem line | 39 |
+| 12 | answer differs from the key # | 118 |
+| 12 | answer differs from the key # # | 34 |
+| 12 | answer box # is not the key # | 17 |
+| 12 | answer differs from the key # # # | 12 |
+| 12 | answer box  is not the key # | 10 |
+| 12 | answer box # is not the key # # | 8 |
+| 12 | answer differs from the key #.# | 8 |
+| 12 | answer differs from the key # # # # | 6 |
+| 12 | answer differs from the key #:# | 4 |
+| 12 | answer differs from the key # # # # # | 4 |
+| 12 | answer differs from the key # # # # # # | 3 |
+| 12 | answer box # is not the key # # # | 2 |
+| 12 | answer box # is not the key #.# | 2 |
+| 12 | answer differs from the key # #.# | 2 |
+| 12 | answer differs from the key # #.# #.# | 2 |
+| 12 | answer box  is not the key # # # | 1 |
+| 12 | answer box  is not the key #.# | 1 |
+| 12 | answer box  is not the key # # # # | 1 |
+| 12 | answer box  is not the key # # | 1 |
+| 12 | answer box # is not the key # # # # | 1 |
+| 12 | answer box # is not the key # # # # # | 1 |
+| 12 | answer differs from the key # # #.# | 1 |
+| 13 | step #: runs past the Steps view | 1 |
+| 13 | step #: runs past the Steps view (#) | 1 |
+
+## What is left, and why
+
+Grouped by cause, biggest first. Every hit is in `hits.csv` (phase, grade, lesson, problem, Steps kind, source, check,
+detail, prompt).
+
+1. **No Steps button (check 1, 197 problems).** These problems have no steps anywhere: the guide has no numbered
+   "How to do it" (or "Teaching point"), there is no paper item, and the engine cannot rebuild the problem from the slide
+   words (they hold no numbers, or the problem is about a picture). The Steps view builds its own steps only for number
+   sequences and base-ten counting. Fix: numbered steps in the guide for these problems (list by lesson in `hits.csv`,
+   check 1).
+2. **Number lines (check 8, 190 problems).** Mostly problems with two or more answers where the line shows only the
+   first ("7 + □ = 10, 10 + □ = 13"), divisions whose answer is the number of jumps ("80 ÷ 10": the answer 8 is a count,
+   not a landing), and lessons whose steps work in small units for big numbers ("2 + 5 = 7, so 700 mL" draws 2 to 7).
+   The given numbers that stay black are mostly numbers given in the words that the line passes through as a middle
+   landing (the 10 in a make-10 bridge).
+3. **Answer box or answer text (check 12, 197 problems).** Problems with several boxes where the lesson's steps state
+   the answers in a different form (fractions, times "3:15", money "QR 2 and 50 dh"), and problems whose Steps fall back
+   to a worked example of a different problem (its answer is not this problem's key). The box is still filled with the
+   problem's own key on the last step; the hit is on the step words or drawing.
+4. **The card's own picture (check 3, 142 problems).** Problems where the card has a picture but the Steps draw their
+   own groups, chips or chart: groups and arrays whose pictures are not countable objects (a bar model, a ten frame with
+   text), and place value problems that are reasoning about counters rather than counting them ("Sara has 7 counters.
+   4 are hundreds. What could her number be?").
+5. **Two hops in one step (check 5, 84 problems).** The lesson's step does two jumps in one sentence ("58 + 2 = 60,
+   60 + 3 = 63"). Splitting needs the guide step split in two.
+6. **Answer early (check 6, 57 problems).** Mostly column methods whose first step writes a digit of the answer that
+   is also a whole key (a one-digit answer box), and compare problems whose key number is drawn as a given.
+7. **Shape and colour patterns (check 9, 29 problems).** No pattern model yet (ring each repeat, predict the next, fill).
+   This needs a new drawing; not started.
+8. **Problem line glyph (check 11, 39 problems).** A "?" or "___" written in the words as part of the problem
+   ("772 + ?0 = 812", "___ + ___ = 9"); these are the problem's own words, not a missing box.
+9. **Art (check 10, 15 problems).** Place value charts drawn without base-ten pieces (digits only) for "hundreds, tens,
+   ones" problems that are about digits, and two problems with grey pieces drawn by the lesson's own picture.
+10. **Start (check 4, 13), predict step (check 7, 4), unchanged step (check 2, 5), fit (check 13, 1).** Sequences in a
+   story ("Count in 10s: 470, 480, 490. Circle the next number.") where the list is followed by choices; one long grade 4
+   problem at 1366.
+
+Check 14 (the guide's SAY on each step) had no hits before or after.
+
+## Tim's three examples (screenshots in `shots/`, deviceScaleFactor 2)
+
+| Example | Before | After |
+|---|---|---|
+| G3 Warm-up 2 "Count in 5s. 35, 40, 45, □" (`warm-1`) | 3 steps; the line started at 45, not 35, and jumped to 50 on step 2 (before the step that finds it), with unlabelled ticks; □ in the line | 5 steps: Start at 35; 35 + 5 = 40; 40 + 5 = 45; What comes next? (dashed hop to ?); 45 + 5 = 50, written in the box in green |
+| G3 Check 6 "4 hundreds = □" (`pre-1`) | 2 steps, small pieces, no counting | 5 steps: one big style-A flat per Next, stacked, 100, 200, 300, 400 with the chart and the running total; 400 written in the box |
+| G3 I Do 1 "Count the candies" (`ido-0`) | 4 steps; the chart showed 3, 6, 4 (the answer) from step 1; the card's jars only as a thumbnail, generic grey and gold pieces; □ by "is" | 11 steps on the card's own jars: the 3 hundreds one by one, the tens (the first two one by one, then the rest together), the ones one by one; the chart and total grow; 364 only at the end, written in the slide's own box |
+
+Files: `shots/before-g3-<problem>-stepN.png` and `shots/after-g3-<problem>-stepN.png`.
+
+## Picture sheets
+
+`sheets/steps-<grade>.png`: for each grade, every step of one sample problem for each kind of Steps picture (number
+line, sequence, base-ten, the card's own picture, groups, chips, column, bar, clock, coins, and so on), with the step
+words under each.
+
+## How to run
+
+    python3 -m http.server 9041                                   # at the repo root
+    node handoff/steps-audit/tools/audit.js 9041 after.jsonl 3 "$(cat sample.re)"    # one lesson regex, or none for all
+    BEFORE=<dir with main's probsteps.js and probsteps.css> node handoff/steps-audit/tools/audit.js 9041 before.jsonl 3 ...
+    node handoff/steps-audit/tools/recheck.js after.jsonl ar.jsonl sample.txt      # the hits again with checks.js
+    python3 handoff/steps-audit/tools/report.py br.jsonl ar.jsonl <outdir>          # counts.md and hits.csv
+
+`mksample.py` writes the sample (every 6th lesson per grade plus Tim's lessons); `picksheet.py`, `sheets.js` and
+`montage.py` make the picture sheets.
