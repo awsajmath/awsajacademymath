@@ -1,7 +1,7 @@
-# papers-fix: fraction answer boxes, packing, warm-up answers (part 1)
+# papers-fix: fraction answer boxes, packing, warm-up answers (part 1); one corner button per problem (part 2)
 
 Branch `papers-fix`, cut from origin/main and merged with the latest origin/main before the tests.
-Part 2 (one corner button per problem: Steps, Easier, Same, Harder, Practice, Feedback) follows in the next batch.
+Part 2 (one corner button per problem) is below part 1.
 
 ## What changed (fixed at the generators)
 
@@ -64,7 +64,7 @@ Audits: `python3 lessons/_kit/warmup/audit_answers.py` (39,439 items) and
 - `before-` / `after-g3-lesson-warmup-answer1.png`: the lesson's Warm-up slide after one press of Show answer (only
   problem 1's answer).
 
-## Tests (on the merge with origin/main)
+## Tests (part 1, on the merge with origin/main)
 
 | Test | Result |
 |---|---|
@@ -86,3 +86,74 @@ Audits: `python3 lessons/_kit/warmup/audit_answers.py` (39,439 items) and
 `paper_player_test.js` now also checks the G3 homework item 9 slot (no separate box, stacked,
 bar lined up, boxes 7 mm or more, the key writes 3 over 8), item 10 vertical, one page (paper and key), facts rows with
 no holes, and the warm-up paper's per-question Show answer.
+
+# Part 2: one corner button per problem
+
+Every problem now has ONE small square corner button ("Options", at least 44 px on screen at any zoom). A touch opens a
+row of small square icon buttons: Steps, Answer (warm-ups), Easier, Same, Harder, Practice, Feedback, only the ones the
+problem has. A tap outside it (or Esc) closes it. Never printed; More > Problem buttons still hides or shows them.
+
+## What changed
+
+1. **One shared component**, `lessons/player/probmenu.js` and `probmenu.css` (`window.AwsajProbMenu`). All the
+   placement code is in it: a one-problem slide (under the title bar, at the right; the problem keeps clear of it), a
+   box on a Warm-up, Check or Exit slide (the box's top-right corner), a You Do list row (its right end), the PDF view
+   (the problem's top-right corner on its page, or beside the page at the problem's top, named "Q 9", where the corner
+   would touch the problem). The open row picks the first side that fits inside the slide or page (left, down, up,
+   right).
+2. **Used everywhere:** lesson slides (Warm-up, Check, I Do, We Do, You Do, Exit, Extra Practice), the lesson's PDF
+   view (sheet) and its Checks, papers (warm-up, homework, exit) in their slides view and their PDF view.
+   `regenbtns.js` (Easier, Same, Harder, Practice), `probsteps.js` (Steps), `warmans.js` (Answer on a warm-up box) and
+   the player (Feedback) put their items in it; the old button clusters, the separate Steps buttons and the sheet's
+   feedback marks are gone.
+3. **Papers get the same buttons as lessons.** `paper.js` gives each paper question its own steps and answer (keys and
+   warm-up, homework and exit papers only, so an assessment's student view shows no answers).
+   `lessons/player/build_paper_matches.py` sorts every paper question with the Regenerate engine's coverage scripts:
+   16,286 of 39,439 questions in 3,978 papers get Easier / Same / Harder / Practice (`lessons/player/paper_matches/`,
+   one small file per lesson, 1.6 MB; the engine made all of them, 0 left out for errors). The rest have Steps and
+   Feedback only (no engine type, or a choice or drawing question).
+4. **Tests click through the corner button:** `regen_buttons_test.js` (also: one button per problem, opens, a tap
+   outside closes it), `probsteps_test.js`, `probsteps2_test.js`, `slide_fit3_audit.js` and `paper_player_test.js`
+   (paper slides and the PDF view: one button per question, Steps plays question 9's own steps, Same shows a new
+   version over the sheet).
+
+## Screenshots (deviceScaleFactor 2, `shots/p2-*`)
+
+- `p2-before-` / `p2-after-lesson-slide-closed.png`, `p2-after-lesson-slide-open.png`: a lesson slide (G3 Understand
+  the whole, I Do 1): the old cluster, then the corner button closed and open.
+- `p2-before-` / `p2-after-paper-slide-closed.png`, `p2-after-paper-slide-open.png`: the homework paper's question 9
+  in the slides view (before: papers had no problem buttons).
+- `p2-before-` / `p2-after-paper-pdf-closed.png`, `p2-after-paper-pdf-closed-q9.png`, `p2-after-paper-pdf-open.png`:
+  the paper's PDF view (a corner button on every question).
+- `p2-after-paper-steps-run.png`: Steps from question 9's corner button (step 2 of 3).
+- `p2-after-paper-regenerate-same.png`: Same from question 9's corner button.
+
+## Tests (part 1 and part 2, on the merge with origin/main 626bb1bc9)
+
+| Test | Result |
+|---|---|
+| menus | 110 passed, 0 failed |
+| lessonlist | 3,057 passed, 0 failed |
+| paper_player | 161 passed, 0 failed |
+| papers_land | 8,156 passed, 0 failed |
+| home | 167 passed, 0 failed |
+| guide_tabs | 693 passed, 0 failed |
+| probsteps | 242 passed, 0 failed |
+| fullscreen_link | 77 passed, 0 failed |
+| station_timer | 87 passed, 0 failed |
+| regen_buttons | 122 passed, 0 failed |
+| intervention_look | 88 passed, 0 failed |
+| probsteps2 | 74 passed, 0 failed |
+| probsteps3 | 64 passed, 0 failed |
+| slide_fit3 | 113 passed, 0 failed |
+| check_guide3.py | 935 lessons, 21,352 slides, 0 failures |
+| escape_scan_test.py | 4,229 pages, 0 failed |
+| publish.py --check | passed |
+
+## Open questions for Tim
+
+- In the PDF view, a corner button that would touch the problem's words, picture or answer boxes sits beside the page
+  at the problem's top, labelled "Q 9". Is that clear enough, or should it always sit on the page?
+- Papers: 23,153 questions have Steps and Feedback only (no engine type for 18,156; 4,997 are choice or drawing
+  questions). Should Easier / Same / Harder reach more of them (new engine types)?
+- The 18 papers still on two pages need item changes (list above).
