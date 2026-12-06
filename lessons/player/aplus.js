@@ -161,6 +161,7 @@
     const deck = h('aside', 'ap-ui'); deck.id = 'apdeck'; deck.setAttribute('aria-label', 'Side deck');
     deck.innerHTML = `<div id="apEdge" title="Drag to make the deck wider or narrower" aria-label="Resize the side deck"><i></i></div>
       <div id="apTabbar"><div id="apTabs" role="tablist" aria-label="Open tabs"><div id="apPins"></div><div id="apScroll"></div></div>
+        <button class="ap-ib" id="apTsz" title="Text size of this panel" aria-label="Text size of this panel" aria-haspopup="dialog" aria-expanded="false"><b>Aa</b></button>
         <button class="ap-ib" id="apCollapse" title="Fold the deck to a thin rail" aria-label="Fold the deck">${ic('next')}</button></div>
       <div id="apBody"><div id="apOut"><p class="on-t"></p><p>Tap the tab to bring it into the deck. Tap it again to send it back out.</p><button class="ap-btn" data-bring>${ic('dockin')}<span>Bring it in</span></button></div></div>`;
     body.appendChild(deck);
@@ -1139,6 +1140,24 @@
     $('#apOut').addEventListener('click', e => { if (e.target.closest('[data-bring]') && isTool(S.active)) bringIn(kOf(S.active)); });
     $$('[data-open]').forEach(b => { b.onclick = () => { if (S.active === b.dataset.open && !folded()) { S.collapsed = true; render(); schedule(); save(); } else activate(b.dataset.open); }; });
     // fold, resize, ▾ menu
+    // text size of the panel (Tim, 6 Dec, mockup B): one "Aa" button opens a small slider, 100 to 160%, remembered on this
+    // device (awsajPlayer:aplus:textSize). The Guide, Support and Contents tabs grow; a tool in a tab keeps its own size.
+    (function () {
+      const btn = $('#apTsz'), pop = h('div', 'ap-ui'); pop.id = 'apTszPop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'Text size of this panel'); pop.hidden = true;
+      pop.innerHTML = '<div class="row"><span class="a1" aria-hidden="true">A</span><input type="range" min="100" max="160" step="5" aria-label="Text size of this panel, percent"><span class="a2" aria-hidden="true">A</span><b></b></div><small>Text size of this panel</small>';
+      body.appendChild(pop);
+      const rng = $('input', pop), out = $('b', pop);
+      const apply = v => { v = Math.max(100, Math.min(160, Math.round(+v / 5) * 5 || 100)); deck.style.setProperty('--ap-tz', (v / 100).toFixed(2)); rng.value = v; out.textContent = v + '%';
+        btn.classList.toggle('on', v !== 100); return v; };
+      apply(LS.get('textSize', 100));
+      const place = () => { const r = btn.getBoundingClientRect(); pop.style.top = (r.bottom + 6) + 'px'; pop.style.left = Math.max(8, Math.min(innerWidth - 276, r.right - 268)) + 'px'; };
+      const show = on => { pop.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false'); if (on) place(); };
+      btn.onclick = e => { e.stopPropagation(); show(pop.hidden); };
+      rng.addEventListener('input', () => { LS.set('textSize', apply(rng.value)); });
+      document.addEventListener('pointerdown', e => { if (!pop.hidden && !pop.contains(e.target) && !btn.contains(e.target)) show(false); }, true);
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && !pop.hidden) show(false); });
+      A.textSize = v => v == null ? +rng.value : LS.set('textSize', apply(v));
+    })();
     $('#apCollapse').onclick = () => { if (folded()) unfold(); else S.collapsed = true; lessonMenu(false); render(); schedule(); save(); };
     (function () {
       const edge = $('#apEdge'); let d = null, raf = 0;
