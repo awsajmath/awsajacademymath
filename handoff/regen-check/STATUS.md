@@ -67,10 +67,10 @@ All tests were run on the merge of this branch with the latest origin/main, serv
 | papers_land | 8,156 passed |
 | home | 167 passed |
 | guide_tabs | 660 passed |
-| probsteps | 228 passed |
+| probsteps | 242 passed |
 | fullscreen_link | 77 passed |
 | station_timer | 87 passed |
-| regen_buttons (extended) | passed, 0 failed |
+| regen_buttons (extended) | 186 passed |
 | intervention_look | 88 passed |
 | check_guide3.py | 935 lessons, 0 failures |
 | escape_scan_test.py | 4,229 pages, 0 failed |
