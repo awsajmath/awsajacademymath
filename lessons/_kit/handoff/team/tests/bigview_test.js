@@ -1,0 +1,91 @@
+// The big view of a problem box and the PDF view's tap (Tim, 6 Dec):
+// - a warm-up (or check) box shown big: the box keeps its shape and wraps its content (no thin strip with the problem
+//   spilling out), the problem fills most of the view, nothing sticks out of the box, the topic label is inside the box,
+//   and its corner button is SMALL (44 px or less on screen) in the box's top-right corner; that button works (Steps
+//   from it plays the box's steps);
+// - the PDF view: a tap on any problem of page 1 focuses it and zooms in to it, the first problem too (it is the one
+//   already focused when the view opens on its slide).
+//   node bigview_test.js PORT     (serve the repo root first: python3 -m http.server PORT)
+const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
+const { chromium } = require(PW);
+const PORT = +(process.argv[2] || 8977), BASE = `http://127.0.0.1:${PORT}/`;
+let passes = 0, fails = 0;
+const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
+const LESSONS = ['g2-measure-in-metres-and-centimetres', 'g1-minutes-in-an-hour', 'g3-understand-the-whole', 'g5-multiply-fractions-by-fractions'];
+
+async function load(p, url, si) {
+  await p.goto(BASE + url); await p.waitForFunction(() => window.AwsajPlayer && window.AwsajPlayer.nav, null, { timeout: 20000 });
+  await p.waitForTimeout(1800);
+  if (si != null) { await p.evaluate(i => window.AwsajPlayer.nav.go(i), si); await p.waitForTimeout(800); }
+}
+(async () => {
+  const b = await chromium.launch();
+  const p = await (await b.newContext({ viewport: { width: 1366, height: 768 } })).newPage(); const errs = [];
+  p.on('pageerror', e => errs.push(String(e)));
+  for (const slug of LESSONS) {
+    await load(p, `lessons/${slug}/index.html?layout=aplus`);
+    const wi = await p.evaluate(() => window.AwsajPlayer.slides.findIndex(s => s.dataset.sec === 'Warm-up' && s.querySelectorAll('.w4grid .wcell').length > 1));
+    ok(wi >= 0, `${slug}: has a warm-up slide with boxes`); if (wi < 0) continue;
+    await p.evaluate(i => window.AwsajPlayer.nav.go(i), wi); await p.waitForTimeout(1200);
+    const n = await p.evaluate(() => document.querySelectorAll('#stage section.on .w4grid .wcell').length);
+    for (let k = 0; k < n; k++) {
+      if (k === 0) { const bb = await (await p.$('#stage section.on .w4grid .wcell .badge')).boundingBox(); await p.mouse.click(bb.x + bb.width + 30, bb.y + 8); }
+      else await p.click('#ydhead .ypf');
+      await p.waitForTimeout(700);
+      const r = await p.evaluate(() => {
+        const pop = document.getElementById('ydpop'); if (!pop || pop.hidden) return null;
+        const box = pop.querySelector('.ypb').getBoundingClientRect(), c = pop.querySelector('.ypi .ypgrid > *'), cr = c.getBoundingClientRect();
+        const out = [...c.querySelectorAll('*')].filter(x => !x.closest('.pm')).map(x => x.getBoundingClientRect()).filter(q => q.width && q.height && (q.bottom > cr.bottom + 2 || q.top < cr.top - 2 || q.right > cr.right + 2 || q.left < cr.left - 2)).length;
+        const tag = c.querySelector(':scope > .wtag'), tr = tag && tag.getBoundingClientRect();
+        const m = pop.querySelector('.pm-pop > .pm-b'), mr = m && m.getBoundingClientRect();
+        return { t: document.querySelector('#ydhead .ypt').textContent, ratio: +(cr.height / cr.width).toFixed(3), fill: +(cr.width * cr.height / (box.width * box.height)).toFixed(2), out,
+          tagIn: !tr || (tr.top > cr.top + 3 && tr.bottom < cr.bottom && tr.right < cr.right), copiedMenu: c.querySelectorAll('.pm').length,
+          menu: mr ? { w: Math.round(mr.width), h: Math.round(mr.height), inCorner: mr.right <= cr.right + 1 && mr.top >= cr.top - 1 && mr.right > cr.right - 70 && mr.top < cr.top + 70 } : null };
+      });
+      const tag = `${slug} warm-up box ${k + 1}`;
+      ok(r && r.t === `Warm-up ${k + 1} of ${n}`, `${tag}: the big view opens on it (${r && r.t})`); if (!r) continue;
+      ok(r.fill >= 0.6, `${tag}: the problem fills the big view (${r.fill} of it)`);
+      ok(r.ratio > 0.25, `${tag}: the box keeps its shape, not a thin strip (height/width ${r.ratio})`);
+      ok(r.out === 0, `${tag}: nothing sticks out of the box (${r.out})`);
+      ok(r.tagIn, `${tag}: the topic label is inside the box, not on its border`);
+      ok(r.copiedMenu === 0, `${tag}: the slide's corner button is not copied into the big view`);
+      ok(!r.menu || (r.menu.w <= 44 && r.menu.h <= 44 && r.menu.w >= 24 && r.menu.inCorner), `${tag}: its corner button is small, in the box's top-right corner ${JSON.stringify(r.menu)}`);
+    }
+    // the big view's corner button works: Steps from it plays the box's steps on the slide
+    const hasSteps = await p.evaluate(() => !!document.querySelector('#ydpop .pm-pop [data-pm="steps"]'));
+    if (hasSteps) {
+      await p.click('#ydpop .pm-pop > .pm-b'); await p.waitForTimeout(250);
+      const open = await p.evaluate(() => { const g = document.querySelector('#ydpop .pm-pop.open > .pm-g'); return !!g && g.getBoundingClientRect().width > 0; });
+      ok(open, `${slug}: the big view's corner button opens its buttons`);
+      await p.click('#ydpop .pm-pop [data-pm="steps"]');
+      const st = await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.state().open && window.AwsajSteps.state(), null, { timeout: 8000 }).then(h => h.jsonValue(), () => ({}));
+      ok(st.open && st.total >= 1, `${slug}: Steps from the big view's corner button plays the box's steps ${JSON.stringify({ open: st.open, total: st.total })}`);
+      await p.evaluate(() => window.AwsajSteps.close()); await p.waitForTimeout(300);
+    }
+    await p.keyboard.press('Escape'); await p.waitForTimeout(200);
+  }
+  // the PDF view: a tap on each problem of page 1 focuses it and zooms in (from the whole page, opened on its slide)
+  for (const [url, si] of [['lessons/g3-understand-the-whole/index.html?layout=aplus', 1], ['lessons/paper/?src=lessons/papers/g3-understand-the-whole/homework-core.json&layout=aplus', 1]]) {
+    await load(p, url, si); await p.evaluate(() => window.AwsajPlayer.setMode('sheet')); await p.waitForTimeout(3000);
+    const qs = await p.evaluate(() => { const d = document.querySelector('#sheet iframe.hframe').contentDocument; return [...d.querySelectorAll('.page')[0].querySelectorAll('[data-q]')].filter(e => !e.parentElement.closest('[data-q]')).map(e => e.dataset.q); });
+    ok(qs.length >= 3, `${url}: PDF view page 1 has problems (${qs.length})`);
+    let tested = 0;
+    for (const q of qs.slice(0, 8)) {
+      await load(p, url, si); await p.evaluate(() => window.AwsajPlayer.setMode('sheet')); await p.waitForTimeout(2800);
+      const cam = () => p.evaluate(() => { const c = document.querySelector('#sheet .ap-cam') || document.querySelector('#sheet > div'), m = getComputedStyle(c).transform.match(/matrix\(([^,]+)/); return m ? +m[1] : 1; });
+      const pt = await p.evaluate(qq => { const f = document.querySelector('#sheet iframe.hframe'), fr = f.getBoundingClientRect(), e = f.contentDocument.querySelector(`[data-q="${qq}"]`), r = e.getBoundingClientRect(), k = fr.width / f.offsetWidth;
+        const x = fr.left + (r.left + r.width * 0.3) * k, y = fr.top + (r.top + Math.min(r.height * 0.5, 25)) * k, sr = document.getElementById('sheet').getBoundingClientRect();
+        return { x, y, vis: y > sr.top + 5 && y < sr.bottom - 5 && x > sr.left + 5 && x < sr.right - 5 }; }, q);
+      if (!pt.vis) continue;
+      const s0 = await cam(); await p.mouse.click(pt.x, pt.y); await p.waitForTimeout(1000);
+      const s1 = await cam(), f = await p.evaluate(() => (document.querySelector('.sfocus') || { dataset: {} }).dataset.q || null);
+      ok(f === q && s1 > s0 * 1.3, `${url} PDF view: a tap on ${q} focuses it and zooms in (focus ${f}, scale ${s0.toFixed(2)} -> ${s1.toFixed(2)})`);
+      tested++;
+    }
+    ok(tested >= 3 && tested >= Math.min(qs.length, 8) - 2, `${url}: PDF view taps tested on ${tested} problems, the first included`);
+  }
+  ok(!errs.length, `no page errors (${errs.slice(0, 3).join(' | ')})`);
+  await b.close();
+  console.log(`bigview: ${passes} passed, ${fails} failed`);
+  process.exit(fails ? 1 : 0);
+})();

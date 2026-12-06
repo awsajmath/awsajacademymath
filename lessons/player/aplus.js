@@ -447,6 +447,7 @@
       setTimeout(() => { camHTML(); renderBits(); }, 30);
     }
 
+    A.refocus = () => { sheetAct = Date.now(); onSheetFocus(); };     // a tap on the problem already focused: zoom in to it again
     function sheetGo(m) {
       if (!m) return;
       const q = N.sheetQ();
