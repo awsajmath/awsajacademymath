@@ -519,3 +519,17 @@ Source: handoff/sped-strategy/AUDIT.md on branch sped-strategy-audit.
 - **Multiplication and division facts 0-12:** skip counting, in general.
 - **Daily fact routine:** Tim wants 2-3 mockups first.
 - **Rewrite of the 383 flagged lessons:** Tim wants several before/after examples before we start.
+
+## More answers (Tim, 6 Dec)
+
+- **Harder ladder order above the grade:** bigger numbers or more steps in the same model, then reasoning (explain, missing number, true/false), then Grade 6 CCSS. Problems from the next lessons are used only when they are truly harder.
+- **Whole-set warm-up bar:**
+  - put a small "same" tag on boxes that did not change, and build engines so more boxes can change (5b/5c);
+  - the bar also goes on the warm-up paper/PDF. Tim picks one of 3 mockups first.
+- **Practice pages:** redraw number lines to print full size, with fewer per page if needed.
+- **PDF corner button:** sits outside the page, labelled "Q n", when it would cover the problem.
+- **The 18 two-page papers:** move the last items to an optional "Page 2: extra" so the main paper is one page.
+- **The 23,153 paper questions with no ladder:** add engine types in 5b/5c, biggest groups first.
+- **Assessments:**
+  - g4-mult-div-a keeps its page count (pack or shrink slightly);
+  - key pictures up to 7 mm smaller are OK.
