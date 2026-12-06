@@ -23,8 +23,8 @@
   const SHAPES = 'rect,circle,ellipse,polygon,path';
   let mode = null;                           // null, 'color' or 'answer'
   let col = (() => { try { const c = localStorage.getItem('awsajPlayer:magicColor'); return COLORS.some(x => x[0] === c) ? c : COLORS[0][0]; } catch (e) { return COLORS[0][0]; } })();
-  // Transparency (Tim, 5 Dec, night): 0 to 80 %, remembered on this device; 0 is a solid fill, as before
-  const T_MAX = 80;
+  // Transparency (Tim, 5 Dec, night): 0 to 90 % (was 80; the pen's range since layout C), remembered on this device; 0 is a solid fill, as before
+  const T_MAX = 90;               // the same Transparency range as the pen (Tim, 6 Dec, layout C)
   let trans = (() => { try { const v = localStorage.getItem('awsajPlayer:magicT'); return v === null || isNaN(+v) ? 0 : Math.max(0, Math.min(T_MAX, +v)); } catch (e) { return 0; } })();
   const alpha = () => Math.round((1 - trans / 100) * 100) / 100;
   function setTrans(v) { trans = Math.max(0, Math.min(T_MAX, Math.round(+v) || 0)); try { localStorage.setItem('awsajPlayer:magicT', String(trans)); } catch (e) { } }

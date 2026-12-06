@@ -66,7 +66,7 @@
   };
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches, DUR = RM ? 0 : 220;
   // HDR and BAR: the top and bottom bars' heights; the Coach layout (coach.js) changes them with A.frame()
-  let HDR = 64, BAR = 92; const RAIL = 76, CAMW = 80, PENW = 72, ZONE = 150, MAX_TOOLS = 5, PENOFF = 84, THRESH = 8;
+  let HDR = 64, BAR = 92; const RAIL = 76, CAMW = 80, PENW = 48, ZONE = 150, MAX_TOOLS = 5, PENOFF = 84, THRESH = 8;
   const PINNED = ['guide', 'support', 'contents'];
   const SLIDE_W = 1600, SLIDE_H = 900;
 
@@ -155,8 +155,8 @@
       <div class="ap-cl ap-cl1" id="apFbCl"><i>Help us</i>${vb('id="apFbB"', 'chat', 'Feedback', 'Feedback on this problem, a tool, the slide or the player (K)').replace('</button>', '<b class="ct"></b></button>')}</div>`;
     body.appendChild(bar);
 
-    // the pen rail (Tim, 6 Dec, mockup A: handoff/review-6dec/pen-sidebar-A.png): the pen and the Magic pen on a slim rail
-    // at the left, never over a problem; its Colour button opens the colours and sizes beside it
+    // the pen rail (Tim, 6 Dec, layout C): the pen and the Magic pen on a thin 48 px rail at the left, never over a problem;
+    // each pen, tapped again, opens its own flyout (penPopRender)
     const penPop = h('div', 'ap-rail ap-ui'); penPop.id = 'apPen'; penPop.setAttribute('aria-label', 'Pen'); body.appendChild(penPop);
     const toolsPop = h('div', 'ap-pop ap-ui'); toolsPop.id = 'apTools'; body.appendChild(toolsPop);
 
@@ -1373,39 +1373,48 @@
       $$('#apTeach [data-ink]').forEach(b => b.classList.toggle('on', b.dataset.ink === m));
       penPopRender();
     }
-    // the pen rail: Pointer, Pen, Magic, Colour (its flyout: the colours, three sizes, Transparency), Zoom + −, Eraser,
-    // Clear (the clear basket: everything here goes at once), Undo, Redo
-    let flyOpen = false;
+    // the pen rail (Tim, 6 Dec, layout C): one thin column at the left: Pointer, Pen, Magic pen, Zoom + −, Focus, Undo, Redo.
+    // The Pen and the Magic pen each carry their colour dot; tapped again, each opens ITS flyout: the colours, then the
+    // same two sliders (Size, Transparency: same order, labels, style and range), then Eraser and Clear (both act at once;
+    // Undo brings them back)
+    let flyOpen = null, own = 'pen';              // the open flyout ('pen' | 'magic'), and the pen the eraser belongs to
+    const TR = [0, 90];                           // Transparency: one range for both pens
     function penPopRender() {
-      const m = curInk(), mg = m === 'color', R = P.penRange || { w: [2, 40], t: [0, 90] };
-      const rb = (k, i, w, t, on, at = '') => `<button class="ap-ib ap-rb${on ? ' on' : ''}" type="button" ${at} title="${t}" aria-label="${t}">${ic(i)}<span class="vw">${w}</span></button>`;
+      const m = curInk(), mg = m === 'color', R = P.penRange || { w: [2, 40], t: TR };
+      if (mg) own = 'magic'; else if (m === 'pen' || m === 'hl') own = 'pen';
+      if (flyOpen === 'magic' && !MG) flyOpen = null;
+      const rb = (i, t, on, at = '', inner = '') => `<button class="ap-ib ap-rb${on ? ' on' : ''}" type="button" ${at} title="${t}" aria-label="${t}">${inner || ic(i)}</button>`;
       const sl = (k, lab, lo, hi, st) => `<label class="ap-sl"><span>${lab}</span><input type="range" data-sl="${k}" min="${lo}" max="${hi}" step="${st}" aria-label="${lab}"><output data-slo="${k}"></output></label>`;
-      const cur = mg && MG ? MG.color() : P.color();
+      const penOn = m === 'pen' || m === 'hl' || (m === 'eraser' && own === 'pen'), mgOn = mg || (m === 'eraser' && own === 'magic');
+      const pc = P.color(), mc = MG ? MG.color() : '#1E88E5';
+      const dot = c => `<i class="mini" style="background:${esc(c)}"></i>`;
       let fly = '';
-      if (mg && MG) fly = `<div class="ap-fsw">${[...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw sm${b.dataset.mgc === MG.color() ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" title="${esc(b.title)}" aria-label="${esc(b.title)}"></button>`).join('')}</div>` +
-        `<span class="ap-sls mgd"><span class="hint">Tap part of a picture, a number, a box or a word to color it in</span>${sl('mt', 'Transparency', 0, MG.transMax ? MG.transMax() : 80, 5)}</span>` +
-        `<button class="ap-ib ap-vb" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">${ic('chat')}<span class="vw">Feedback</span></button>`;
-      else fly = `<div class="ap-fsw">${[...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw sm${b.dataset.col === P.color() && m === 'pen' ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" title="${esc(b.title || 'Pen color')}" aria-label="${esc(b.title || 'Pen color')}"></button>`).join('')}</div>` +
-        `<div class="ap-fsz"><span>Size</span>${[8, 14, 22].map((d, i) => `<button class="ap-szb${P.size() === i ? ' on' : ''}" type="button" data-sz="${i}" title="${['Thin', 'Medium', 'Thick'][i]}" aria-label="${['Thin', 'Medium', 'Thick'][i]}"><i style="width:${d}px;height:${d}px"></i></button>`).join('')}</div>` +
-        `<span class="ap-sls">${sl('t', 'Transparency', R.t[0], R.t[1], 5)}</span>`;
-      const html = rb('point', 'point', 'Pointer', 'Pointer: stop drawing (Esc)', m === 'point', 'data-rk="point"') +
-        rb('pen', 'pen', 'Pen', 'Pen (P)', m === 'pen' || m === 'hl', 'data-rk="pen"') +
-        rb('color', 'wand', 'Magic', 'Magic pen: tap part of a picture, a number, a box or a word to color it in (M)', mg, 'data-rk="color"') +
-        `<button class="ap-ib ap-rb ap-col${flyOpen ? ' open' : ''}" type="button" data-rk="col" aria-expanded="${flyOpen}" title="Colour and size" aria-label="Colour and size"><i class="dot" style="background:${esc(cur)}"></i><span class="vw">Colour</span></button>` +
-        `<span class="ap-zm"><button class="ap-ib" type="button" data-pa="zin" title="Zoom in (Ctrl + wheel, two fingers)" aria-label="Zoom in">${ic('zin')}</button><button class="ap-ib" type="button" data-pa="zout" title="Zoom out" aria-label="Zoom out">${ic('zout')}</button></span>` +
-        `<button class="ap-ib ap-rb${focusedNow() ? ' on' : ''}" type="button" data-pa="focus" aria-pressed="${focusedNow()}" ${view === 'slides' && !slideCells() ? 'disabled' : ''} title="Focus: zoom to the problem; again: the whole slide or page" aria-label="Focus">${ic('focus')}<span class="vw">Focus</span></button>` +
-        rb('eraser', 'eraser', 'Eraser', 'Eraser: touch a line or a Magic mark to rub it out (E)', m === 'eraser', 'data-pa="eraser"') +
-        rb('clear', 'trash', 'Clear', 'Clear all: the ink and the Magic marks here go at once (Undo brings them back)', false, 'data-pa="clear" data-clear') +
-        rb('undo', 'undo', 'Undo', 'Undo (Ctrl+Z)', false, 'data-pa="undo"') + rb('redo', 'redo', 'Redo', 'Redo (Ctrl+Y)', false, 'data-pa="redo"') +
-        `<div class="ap-fly ap-ui${mg ? ' mg' : ''}"${flyOpen ? '' : ' hidden'}>${fly}</div>`;
+      if (flyOpen) {
+        const isMg = flyOpen === 'magic';
+        const sws = isMg ? [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw sm${b.dataset.mgc === mc ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" title="${esc(b.title)}" aria-label="${esc(b.title)}"></button>`)
+          : [...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw sm${b.dataset.col === pc && m === 'pen' ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" title="${esc(b.title || 'Pen color')}" aria-label="${esc(b.title || 'Pen color')}"></button>`);
+        fly = `<div class="ap-fh">${isMg ? 'Magic pen' : 'Pen'}</div><div class="ap-fsw">${sws.join('')}</div>` +
+          `<span class="ap-sls">${sl('w', 'Size', R.w[0], R.w[1], 1)}${sl(isMg ? 'mt' : 't', 'Transparency', TR[0], TR[1], 5)}</span>` +
+          `<div class="ap-frow"><button class="ap-ib ap-tb${m === 'eraser' ? ' on' : ''}" type="button" data-pa="eraser" title="Eraser: touch a line or a Magic mark to rub it out (E)" aria-label="Eraser">${ic('eraser')}<span>Eraser</span></button>` +
+          `<button class="ap-ib ap-tb red" type="button" data-pa="clear" data-clear title="Clear all: the ink and the Magic marks here go at once (Undo brings them back)" aria-label="Clear">${ic('trash')}<span>Clear</span></button></div>` +
+          (isMg ? `<span class="hint">Tap part of a picture, a number, a box or a word to color it in.</span><button class="ap-lk" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">${ic('chat')}<span>Feedback on the magic pen</span></button>` : '');
+      }
+      const html = rb('point', 'Pointer: stop drawing (Esc)', m === 'point', 'data-rk="point"') +
+        rb('pen', 'Pen (P). Tap again for its colours, size, eraser and clear', penOn, `data-rk="pen" aria-expanded="${flyOpen === 'pen'}"`, ic('pen') + dot(pc)) +
+        (MG ? rb('wand', 'Magic pen: tap part of a picture, a number, a box or a word to color it in (M). Tap again for its colours, size, eraser and clear', mgOn, `data-rk="color" aria-expanded="${flyOpen === 'magic'}"`, ic('wand') + dot(mc)) : '') +
+        '<hr>' + rb('zin', 'Zoom in (Ctrl + wheel, two fingers)', false, 'data-pa="zin"') + rb('zout', 'Zoom out', false, 'data-pa="zout"') +
+        `<button class="ap-ib ap-rb${focusedNow() ? ' on' : ''}" type="button" data-pa="focus" aria-pressed="${focusedNow()}" ${view === 'slides' && !slideCells() ? 'disabled' : ''} title="Focus: zoom to the problem; again: the whole slide or page" aria-label="Focus">${ic('focus')}</button>` +
+        '<hr>' + rb('undo', 'Undo (Ctrl+Z)', false, 'data-pa="undo"') + rb('redo', 'Redo (Ctrl+Y)', false, 'data-pa="redo"') +
+        `<div class="ap-fly ap-ui${flyOpen === 'magic' ? ' mg' : ''}"${flyOpen ? '' : ' hidden'}>${fly}</div>`;
       if (penPop._html !== html) { penPop.innerHTML = html; penPop._html = html; }
+      penPop.querySelectorAll('[data-rk=pen], [data-rk=color]').forEach(b => b.classList.toggle('open', flyOpen === (b.dataset.rk === 'pen' ? 'pen' : 'magic')));
       slSync();
-      const fl = penPop.querySelector('.ap-fly'), cb = penPop.querySelector('.ap-col');
-      if (flyOpen && fl && cb) { const r = cb.getBoundingClientRect(); fl.style.top = Math.max(HDR + 4, Math.min(innerHeight - BAR - fl.offsetHeight - 4, r.top + r.height / 2 - fl.offsetHeight / 2)) + 'px'; }
+      const fl = penPop.querySelector('.ap-fly'), cb = penPop.querySelector(flyOpen === 'magic' ? '[data-rk=color]' : '[data-rk=pen]');
+      if (flyOpen && fl && cb) { const r = cb.getBoundingClientRect(); fl.style.top = Math.max(HDR + 4, Math.min(innerHeight - BAR - fl.offsetHeight - 4, r.top - 8)) + 'px'; }
       penPop.classList.add('on');
     }
     // a tap outside the open flyout closes it
-    addEventListener('pointerdown', e => { if (flyOpen && !e.target.closest('#apPen')) { flyOpen = false; penPopRender(); } }, true);
+    addEventListener('pointerdown', e => { if (flyOpen && !e.target.closest('#apPen')) { flyOpen = null; penPopRender(); } }, true);
     function slSync() {
       const v = { w: P.penW ? P.penW() : 8, t: P.penT ? P.penT() : 0, mt: MG && MG.trans ? MG.trans() : 0 };
       penPop.querySelectorAll('[data-sl]').forEach(r => { const k = r.dataset.sl; if (document.activeElement !== r || +r.value !== v[k]) r.value = v[k]; });
@@ -1420,27 +1429,35 @@
       slSync();
     });
     penPop.addEventListener('click', e => {
-      const c = e.target.closest('[data-col]'), s = e.target.closest('[data-sz]'), mg = e.target.closest('[data-mgc]');
-      if (c) { if (MG && MG.mode()) MG.off(); const b = document.querySelector(`#bar .sw[data-col="${c.dataset.col}"]`); if (b) b.click(); }
-      if (s) { P.setSize(+s.dataset.sz); if (P.tool() === 'point' || P.tool() === 'eraser') P.setTool('pen'); }
-      if (mg && MG) MG.setColor(mg.dataset.mgc);
+      const c = e.target.closest('[data-col]'), mg = e.target.closest('[data-mgc]');
+      if (c) { if (MG && MG.mode()) MG.off(); const b = document.querySelector(`#bar .sw[data-col="${c.dataset.col}"]`); if (b) b.click(); if (P.tool() !== 'pen' && P.tool() !== 'hl') P.setTool('pen'); }
+      if (mg && MG) { MG.setColor(mg.dataset.mgc); if (MG.mode() !== 'color') MG.set('color'); }
       const pa = e.target.closest('[data-pa]'), k = pa && pa.dataset.pa, rk = e.target.closest('[data-rk]');
-      if (k === 'clear') clearHere();
+      if (k === 'clear') { clearHere(); flyOpen = null; }
       else if (k === 'undo') $('#undo').click();
       else if (k === 'redo') $('#redo').click();
-      else if (k === 'eraser') { if (MG && MG.mode()) MG.off(); P.setTool(P.tool() === 'eraser' ? 'pen' : 'eraser'); }
+      else if (k === 'eraser') {
+        if (flyOpen) own = flyOpen;
+        if (MG && MG.mode()) MG.off();
+        if (P.tool() !== 'eraser') P.setTool('eraser');
+        else if (own === 'magic' && MG) { P.setTool('point'); MG.set('color'); }
+        else P.setTool('pen');
+        flyOpen = null;
+      }
       else if (k === 'zin' || k === 'zout') zoomHere(k === 'zin' ? 1.25 : 0.8);
       else if (k === 'focus') toggleFocus();
       if (rk) {
-        const r = rk.dataset.rk;
-        if (r === 'col') { flyOpen = !flyOpen; if (flyOpen && curInk() === 'point') P.setTool('pen'); }
-        else if (r === 'color') { if (MG) MG.set('color'); flyOpen = false; }
-        else { if (MG && MG.mode()) MG.off(); P.setTool(r); flyOpen = false; }
+        const r = rk.dataset.rk, m = curInk();
+        if (r === 'pen') { if (m === 'pen' || m === 'hl') flyOpen = flyOpen === 'pen' ? null : 'pen'; else { if (MG && MG.mode()) MG.off(); P.setTool('pen'); flyOpen = null; } own = 'pen'; }
+        else if (r === 'color') { if (m === 'color') flyOpen = flyOpen === 'magic' ? null : 'magic'; else { if (P.tool() === 'eraser') P.setTool('point'); if (MG) MG.set('color'); flyOpen = null; } own = 'magic'; }
+        else { if (MG && MG.mode()) MG.off(); P.setTool(r); flyOpen = null; }
       }
-      if (c || s || mg) flyOpen = false;               // a colour or a size picked: the flyout closes
-      if (e.target.closest('[data-fbm]')) { const b = $('#mgFb'); if (b) b.click(); }
+      if (c || mg) flyOpen = null;                     // a colour picked: the flyout closes
+      if (e.target.closest('[data-fbm]')) { flyOpen = null; const b = $('#mgFb'); if (b) b.click(); }
       syncInk();
     });
+    // A.fly(owner): open a pen's flyout (tests, keys); null closes it
+    A.fly = w => { flyOpen = w === 'magic' || w === 'pen' ? w : null; penPopRender(); };
     new MutationObserver(syncInk).observe(body, { attributes: true, attributeFilter: ['class'] });
     window.addEventListener('awsaj:pensize', syncInk);       // [ and ] or Settings: the Size slider follows
     $('#apFbB').onclick = () => $('#fbBtn').click();

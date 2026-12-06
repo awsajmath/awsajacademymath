@@ -18,7 +18,7 @@
   const C = window.AwsajCoach = {};
   const L = window.LESSON || {};
   const LSK = 'awsajPlayer:coach', LID = L.id || location.pathname;
-  const ROW = 64, HDR = 64, BAR = 92;
+  const ROW = 64, HDR = 64, BAR = 0;          // layout C (Tim, 6 Dec): no bottom bar: the buttons sit at the foot of the side panel
   const PARTS = ['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'];
   // minutes per part, by grade (Tim: PK4 shorter)
   const DEF = { PK: [4, 5, 7, 6, 3], K: [5, 6, 8, 8, 3], G1: [5, 8, 10, 12, 5], G2: [5, 8, 10, 12, 5], G3: [5, 10, 10, 15, 5], G4: [5, 10, 10, 15, 5], G5: [5, 10, 10, 15, 5] };
