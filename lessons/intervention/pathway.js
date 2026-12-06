@@ -45,8 +45,8 @@
       let body = '';
       if (s.links) body = `<div class="pwl-chips">${s.links.map(l => `<a class="pwl-c${/^★/.test(l.t) ? ' star' : /TWINKL/.test(l.t) ? ' fill' : ''}" href="${esc(l.u)}" target="_blank" rel="noopener noreferrer" title="${esc(iaTip(l.tip || ''))}">${esc(ia(l.t))}</a>`).join('')}</div>`;
       else if (s.chips) body = `<div class="pwl-chips">${s.chips.map(t => `<span class="pwl-c std">${esc(t)}</span>`).join('')}</div>`;
-      else if (s.ws) body = [['c', 'Practise this skill'], ['p', 'Prerequisite skills'], ['r', 'Related skills']].filter(([k]) => s.ws[k].length).map(([k, lab2]) =>
-        `<div class="pwl-sh" style="--tone:${tone};margin-top:8px;font-weight:600">${lab2} (${s.ws[k].length})</div>` + s.ws[k].map(([t, u, key, g]) => `<div class="pwl-ws"><a class="w" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}${g ? `<small>${esc(GSHORT(g))}</small>` : ''}</a>${key ? `<a class="pwl-c" style="--tone:${tone}" href="${esc(key)}" target="_blank" rel="noopener noreferrer" title="Answer key">KEY</a>` : ''}</div>`).join('')).join('');
+      // the WR4K sheets: the Weekly Pacing's own list, page thumbnails and hover preview (home/wsprev.js, the same code)
+      else if (s.ws) body = `<div class="pwl-wsl" data-ws-lists>${window.AwsajWs ? window.AwsajWs.lists(s.ws) : ''}</div>`;
       return `<div class="pwl-sec" data-clip-sec="${esc(s.h)}" style="--tone:${tone}"><div class="pwl-sh">${esc(lab)}</div>${body}</div>`; };
     const pk = c.pick && c.pick.check;   // not in the Weekly Pacing: picked by the agent (Tim, round 2), to check
     return `<div class="pwl-ph"><div><small>${esc(c.sub || 'Weekly Pacing paperclip')}</small><b>${esc(title)}</b>${pk ? '<span class="pwl-check" data-pick-check title="Picked by the agent: this lesson is not in the grade level Weekly Pacing. Please check these links.">check</span>' : ''}</div><button type="button" class="pwl-x" data-pop-close aria-label="Close">×</button></div>` +
@@ -58,7 +58,7 @@
 
   // ---- one pop-up at a time, anchored to its button
   let pop = null, popBtn = null;
-  function closePop() { if (pop) { pop.remove(); pop = null; } if (popBtn) { popBtn.setAttribute('aria-expanded', 'false'); const b = popBtn; popBtn = null; return b; } return null; }
+  function closePop() { if (window.AwsajWs) window.AwsajWs.hide(); if (pop) { pop.remove(); pop = null; } if (popBtn) { popBtn.setAttribute('aria-expanded', 'false'); const b = popBtn; popBtn = null; return b; } return null; }
   function openPop(b, html, cls, label) {
     closePop();
     pop = document.createElement('div'); pop.className = 'pwl-pop' + (cls ? ' ' + cls : ''); pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', label);
@@ -176,7 +176,8 @@
       const oc = e.target.closest('[data-oc]'); if (oc) { el.querySelectorAll('.pw-rung').forEach(li => setOpen(li, oc.dataset.oc === '1')); saveOpen(); return; }
       const c = e.target.closest('[data-clip]');
       if (c) { e.preventDefault(); if (popBtn === c) { closePop(); return; } const k = c.dataset.clip, cl = ctx.clips[k];
-        const t = (c.closest('.ll-ls').querySelector('.t b') || {}).textContent || k; openPop(c, clipHtml(cl, t), '', 'Paperclip: ' + t); return; }
+        const t = (c.closest('.ll-ls').querySelector('.t b') || {}).textContent || k; openPop(c, clipHtml(cl, t), '', 'Paperclip: ' + t);
+        if (window.AwsajWs) pop.querySelectorAll('[data-ws-lists]').forEach(window.AwsajWs.wire); return; }
       const pb = e.target.closest('[data-parts]');
       if (pb && ctx.parts) { e.preventDefault(); const l = Object.values(ctx.by).find(x => x.path === pb.dataset.parts); if (!l) return;
         closePop(); ctx.parts({ path: l.path, sheet: l.sheet, extra: l.extra, title: US(l.title), kind: 'intervention', grade: pb.dataset.grade }); }
