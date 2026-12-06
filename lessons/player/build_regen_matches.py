@@ -286,7 +286,9 @@ process.stdin.on('end', () => {
       enr.push(...pick(it.enr, 2, (c, p, P) => gi(c.grade) > gi(it.grade) || (gi(c.grade) === gi(it.grade) && big(c.type, P) >= topMax)));
       enr.push(...pick(it.g6, it.grade === 'G5' ? 2 : Math.max(0, 2 - enr.length)));
       if (enr.length < 2) enr.push(...pick(it.g6, 2 - enr.length));
-      const L = { c: C.tiers, a: C.at, p: pre.reverse(), e: enr };
+      // easiest first: the lower grade, then the smaller numbers (Prerequisite levels climb to the lesson, Enrichment on from it)
+      const ease = (x, y) => (gi(x.grade) - gi(y.grade)) || (big(x.type, x.params) - big(y.type, y.params));
+      const L = { c: C.tiers, a: C.at, p: pre.sort(ease), e: enr.map((x, i) => [x, i]).sort((x, y) => (gi(x[0].grade) - gi(y[0].grade)) || (x[1] - y[1])).map(x => x[0]) };
       if (g.some(x => x !== it.grade)) L.g = g;
       return L;
     } catch (e) { return String(e.message || e).slice(0, 120); }

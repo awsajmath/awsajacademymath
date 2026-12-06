@@ -499,9 +499,11 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
   const cardHTML = (p, key) => `<div class="rgw-cw"><div class="rgv rgw-v"><div class="rg-body">${window.AwsajRegenView.problemHTML(p, { key: !!key, scale: 1, avail: CW - 40 })}</div></div></div>`;
   function scaleCard(wrap, w, h) {
     const card = wrap.firstElementChild; if (!card || !(w > 0) || !(h > 0)) return;
-    try { window.AwsajRegenView.fit(card); } catch (e) { }
-    const k = Math.min(w / CW, h / CH);
-    card.style.transform = `scale(${k.toFixed(4)})`; wrap.style.width = (CW * k).toFixed(1) + 'px'; wrap.style.height = (CH * k).toFixed(1) + 'px';
+    // the card takes the box's shape (a short wide box: a short wide card), so the problem fills it
+    const ch = Math.max(170, Math.min(420, CW * h / w));
+    if (card._ch !== ch) { card._ch = ch; card.style.height = ch.toFixed(0) + 'px'; try { window.AwsajRegenView.fit(card); } catch (e) { } }
+    const k = Math.min(w / CW, h / ch);
+    card.style.transform = `scale(${k.toFixed(4)})`; wrap.style.width = (CW * k).toFixed(1) + 'px'; wrap.style.height = (ch * k).toFixed(1) + 'px';
   }
   // the card fills what the box has left (its number, buttons and level line keep their room)
   function fitBox(box, d) {
