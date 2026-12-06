@@ -2252,10 +2252,11 @@
   function placePop(st) {
     if (!st || !st.pop) return;
     let bot = 0, top = 0;
-    ['#apbar', '#sbar', '#bar', '#navbar'].forEach(sel => { const e = document.querySelector(sel); if (!e) return; const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return;
+    // a bar in the lower half counts even when it does not touch the screen's bottom (the sequence timeline, seqbar.js, sits under it)
+    ['#apbar', '#sbar', '#bar', '#seqbar', '#navbar'].forEach(sel => { const e = document.querySelector(sel); if (!e) return; const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return;
       const r = e.getBoundingClientRect(); if (r.width < 200 || r.height < 20) return;
       if (sel === '#navbar') { if (r.top <= 2 && r.bottom < innerHeight / 3) top = Math.max(top, r.bottom); }
-      else if (r.bottom >= innerHeight - 2 && r.top > innerHeight / 2) bot = Math.max(bot, innerHeight - r.top); });
+      else if (r.top > innerHeight / 2 && r.top < innerHeight) bot = Math.max(bot, innerHeight - r.top); });
     const b = Math.round(bot) + 'px', t = Math.round(top) + 'px';
     if (st.pop.style.bottom !== b) st.pop.style.bottom = b;
     if (st.pop.style.top !== t) st.pop.style.top = t;
