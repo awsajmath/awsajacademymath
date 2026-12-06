@@ -7,7 +7,7 @@
 //  - every button is clicked: every link it opens resolves (local files exist on disk and answer 200 from the server;
 //    outside links are well-formed https URLs); every paperclip opens its pop-up, and every link in them is
 //    checked the same way; the paperclips hold no presentation / student sheet / print / extra practice and no Tools;
-//    the agent's picks (lessons not in the Weekly Pacing) carry a "check" tag; Parts links to the home app's Parts
+//    the agent's picks (lessons not in the Weekly Pacing) keep their links with no "check" tag; Parts links to the home app's Parts
 //    dialog for the lesson (index.html#parts=...), and the link is opened for 3 lessons per strand
 //  - a real click on Slides opens the lesson in a new tab; Critical path hides the non-critical steps; Close all folds
 //  - wording: no em dash, "instructional assistant" (never "TA"), "assessment" (never "test")
@@ -105,15 +105,19 @@ async function linkOk(href) {
     }
     ok(clips.length > 0 && opened === clips.length, `${L}: every paperclip opens (${opened} of ${clips.length})`);
     ok(!clipBad.length, `${L}: every paperclip link is well-formed and opens (${clipLinks} links; ${clipBad.slice(0, 3).join('; ')})`);
-    // the agent's picks (lessons not in the Weekly Pacing, Tim round 2): a "check" tag on the clip and in its pop-up
+    // the agent's picks (lessons not in the Weekly Pacing, Tim round 2) keep their links, with no "check" tag, button or
+    // explanation on the clip or in its pop-up (Tim, 6 Dec: "get rid of the check buttons/explanations on the paperclips")
     const CJ = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/intervention/clips.json'), 'utf8')).clips;
-    const pk = await p.evaluate(() => [...document.querySelectorAll('.pw-body [data-clip]')].map(c => ({ k: c.dataset.clip, pick: c.dataset.clipPick === '1', tag: !!c.querySelector('.pwl-check') })));
-    const pkBad = pk.filter(x => !!(CJ[x.k] && CJ[x.k].pick) !== x.pick || x.pick !== x.tag);
-    ok(!pkBad.length, `${L}: every picked paperclip (and only those) has a "check" tag (${pk.filter(x => x.pick).length} picked; ${pkBad.slice(0, 3).map(x => x.k).join(', ')})`);
-    const pk1 = pk.find(x => x.pick);
+    const PK = JSON.parse(fs.readFileSync(path.join(ROOT, 'handoff/intervention-look/picked_clips.json'), 'utf8'));
+    ok(Object.values(CJ).every(c => !c.pick), `${L}: clips.json has no "check" marks`);
+    const pk = await p.evaluate(() => [...document.querySelectorAll('.pw-body [data-clip]')].map(c => ({ k: c.dataset.clip, mark: c.dataset.clipPick !== undefined || !!c.querySelector('.pwl-check') || /check/i.test(c.title + ' ' + c.getAttribute('aria-label') + ' ' + c.textContent) })));
+    const pkBad = pk.filter(x => x.mark);
+    ok(!pkBad.length, `${L}: no paperclip button has a "check" tag (${pkBad.slice(0, 3).map(x => x.k).join(', ')})`);
+    const pk1 = pk.find(x => PK[x.k]);
+    ok(pk1, `${L}: a picked lesson is on this strand`);
     if (pk1) { await p.click(`.pw-body [data-clip="${pk1.k}"]`);
-      const R = await p.evaluate(() => { const P = document.querySelector('.pwl-pop'); return P ? { tag: !!P.querySelector('[data-pick-check]'), txt: P.innerText, why: P.querySelectorAll('.pwl-pick li').length } : null; });
-      ok(R && R.tag && /Picked by agent, check/.test(R.txt) && R.why >= 3, `${L}: a picked paperclip says "Picked by agent, check" and why (${pk1.k})`);
+      const R = await p.evaluate(() => { const P = document.querySelector('.pwl-pop'); return P ? { mark: !!P.querySelector('[data-pick-check], .pwl-check, .pwl-pick, details'), txt: P.innerText, links: P.querySelectorAll('a').length } : null; });
+      ok(R && !R.mark && !/Picked by agent|check these links|Why these links/i.test(R.txt) && R.links > 0, `${L}: a picked paperclip keeps its links, with no check tag or explanation (${pk1.k})`);
       await p.keyboard.press('Escape'); }
     ok(!(await p.evaluate(() => document.querySelectorAll('.pw-body [data-clip-none]').length)), `${L}: every lesson has a paperclip`);
     ok(!clipForbidden.length, `${L}: no presentation, student sheet, print, extra practice or Tools in the paperclips; no em dash, no "TA" (${clipForbidden.slice(0, 3).join('; ')})`);

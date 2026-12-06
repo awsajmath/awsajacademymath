@@ -106,15 +106,6 @@
 .pwl-ws a.w small{margin-left:6px;font:600 11px "JetBrains Mono",ui-monospace,monospace;color:var(--ink-2,#4F473F)}
 .pwl-ws .pwl-c{min-height:32px}
 .pwl-pn{margin:12px 0 0;font-size:13px;color:var(--ink-2,#4F473F)}
-/* the agent's picks (lessons not in the Weekly Pacing): a small "check" tag on the clip and in the pop-up */
-.pwl-check{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:999px;font:700 11px/1.4 ui-monospace,monospace;font-style:normal;letter-spacing:.04em;text-transform:uppercase;color:#7A4B00;background:#FFE7A8;border:1px solid #E0B040;vertical-align:middle}
-.pwl .ll-b.pwl-clip .pwl-check{margin-left:2px;font-size:10px}
-.pwl-pick{background:#FFF8E1;border:1px solid #F0D58A;border-radius:8px;padding:8px 10px;color:#4F473F}
-.pwl-pick details{margin-top:6px}
-.pwl-pick summary{cursor:pointer;font-weight:600}
-.pwl-pick ul{margin:6px 0 0;padding-left:18px}
-.pwl-pick li{margin:2px 0}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pwl-pick{background:#3A3018;border-color:#6E5A22;color:#EDE3C8}}
 @media print{.pwl-pop,.pwl-ctl,.pwl .ll-lb,.pwl-fold{display:none !important}.pwl .pw-rung .pw-body{display:grid !important}}
 /* when to give the assessments (lessons/tests/assess.js), at the top of the ladder */
 .pwl .pw-when{border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);padding:12px 14px;margin:0 0 12px}

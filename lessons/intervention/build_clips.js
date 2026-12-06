@@ -4,7 +4,8 @@
 // Kept: the White Rose files (teach the lesson, pupil practice, instructional assistant, extra), the short White Rose PD
 // videos, the White Rose login, Twinkl, the MathWorksheets4Kids (WR4K) sheets, IXL skills and the standards.
 // Lessons that are not in the Weekly Pacing (Tim, round 2) get links picked from the site's own data (their own White
-// Rose step, the same title, or a reviewed same-standard pacing lesson), marked "pick": {check, why} for Tim to check.
+// Rose step, the same title, or a reviewed same-standard pacing lesson). They carry no "check" mark; why each link was
+// picked goes to handoff/intervention-look/picked_clips.json.
 // Left out: the READY box (presentation, student sheet, print, extra practice: already buttons on the row) and the Tools
 // (recorded in handoff/intervention-look/TOOLS.csv, as ideas for future lessons and problems).
 //   python3 -m http.server PORT   (at the repo root)   then   NODE_PATH=$(npm root -g) node lessons/intervention/build_clips.js PORT
@@ -45,13 +46,13 @@ const ONLY = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
   });
   // render the badge off screen, open its panel, open the MW4K list, and read the panel
   await p.evaluate(() => { const d = document.createElement('div'); d.id = 'clipHost'; d.style.cssText = 'position:fixed;left:20px;top:20px;z-index:99999;background:#fff'; document.body.appendChild(d); window.__clipRoot = ReactDOM.createRoot(d); });
-  const clips = {}, tools = [], missing = [], picks = [];
+  const clips = {}, tools = [], missing = [], picks = [], picked = {};
   for (const [id, lp] of want) {
     const k = lp.replace(/\/$/, '').split('/').pop();
     if (ONLY && k !== ONLY) continue;
     let props = map[k], pick = null;
     if (!props) {
-      // not in the Weekly Pacing (Tim, round 2): picked by the agent, from the site's own data only, and marked "check"
+      // not in the Weekly Pacing (Tim, round 2): picked by the agent, from the site's own data only
       pick = await p.evaluate(([l]) => {
         const m = /WRM Year (\d) · (Autumn|Spring|Summer) Block (\d+) · Step (\d+)/.exec(l.wrm || '');
         const bName = (gid, b) => { const g = RES[gid]; return g.yn + ', ' + String(g.b[b].n).replace(/^\d+\s*/, '').replace(/ - /, ': ') ; };
@@ -119,7 +120,7 @@ const ONLY = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
     if (!n) missing.push({ id, path: lp, why: 'its Weekly Pacing paperclip has no outside links (only the lesson, the Tools or nothing)' });
     clips[k] = { sub: R.sub, src: props.from + ' ' + props.wk + ': ' + props.title, notes: R.notes, secs: keep };
   }
-  // the agent's picks (lessons not in the Weekly Pacing). Each section says where it came from (pick.why), for Tim to check.
+  // the agent's picks (lessons not in the Weekly Pacing). Each section says where it came from (why, in picked_clips.json).
   // What is missing from the lesson's own render is borrowed from a Weekly Pacing lesson of the same grade with the same
   // first standard (the same skill elsewhere); nothing is typed by hand.
   const codesOf = id => String(ix[id].ccss || '').split(/,\s*/).filter(Boolean);
@@ -182,7 +183,10 @@ const ONLY = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
     else if (st) why.push('Standards: from its White Rose step.');
     const n = keep.reduce((a, s) => a + (s.links || []).length + (s.ws ? s.ws.c.length + s.ws.p.length + s.ws.r.length : 0), 0);
     if (!n) { missing.push({ id, path: lp, why: 'not in the Weekly Pacing, and no match found' }); continue; }
-    clips[k] = { sub: R.sub, src: 'picked by the agent, not in the Weekly Pacing', pick: { check: true, why }, notes: R.notes.filter(x => !/still needs to be made|This CCSS lesson is built/.test(x)), secs: keep };
+    // no "check" tag or explanation in the paperclip (Tim, 6 Dec: "get rid of the check buttons/explanations on the
+    // paperclips"); why each link was picked is kept for the record in handoff/intervention-look/picked_clips.json
+    clips[k] = { sub: R.sub, notes: R.notes.filter(x => !/still needs to be made|This CCSS lesson is built/.test(x)), secs: keep };
+    picked[k] = why;
   }
   await b.close();
   const out = path.join(__dirname, 'clips.json');
@@ -192,6 +196,7 @@ const ONLY = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
     const q = v => /[",\n]/.test(v) ? '"' + String(v).replace(/"/g, '""') + '"' : v;
     fs.writeFileSync(path.join(H, 'TOOLS.csv'), 'lesson_id,grade,lesson,tool,source,link\n' + tools.map(r => r.map(q).join(',')).join('\n') + '\n');
     fs.writeFileSync(path.join(H, 'missing_clips.json'), JSON.stringify(missing, null, 1) + '\n');
+    fs.writeFileSync(path.join(H, 'picked_clips.json'), JSON.stringify(picked, null, 1) + '\n');
   } else console.log(JSON.stringify(clips, null, 1));
   console.log(`clips: ${Object.keys(clips).length} lessons, ${tools.length} tools, ${missing.length} missing`);
 })();
