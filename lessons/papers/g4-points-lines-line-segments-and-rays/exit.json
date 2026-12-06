@@ -61,7 +61,8 @@
     "introduce": "Draw a line segment from R to S.",
     "ell": "Frame: “I drew line segment RS.”",
     "tier2": "Hold the ruler for the student."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

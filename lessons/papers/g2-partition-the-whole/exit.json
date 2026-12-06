@@ -38,7 +38,8 @@
     "introduce": "In this problem we find the missing part to 1.",
     "ell": "Read the task aloud once.",
     "tier2": "No adult prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Partition_the_whole-exit-2",

@@ -38,7 +38,8 @@
     "introduce": "Name each interval.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Fractions_on_a_number_line-exit-2",

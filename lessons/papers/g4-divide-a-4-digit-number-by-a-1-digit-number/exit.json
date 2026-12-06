@@ -38,7 +38,8 @@
     "introduce": "In this problem we divide 6,115 by 5.",
     "ell": "Read the prompt aloud. Frame: “There are ___ fives in ___.”",
     "tier2": "Allow a multiplication chart."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Divide_4digit_by_1digit-exit-2",

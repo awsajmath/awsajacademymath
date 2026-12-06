@@ -38,7 +38,8 @@
     "introduce": "In this problem we partition and divide.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Divide_2digit_by_1digit_flexible_partitioning-exit-2",

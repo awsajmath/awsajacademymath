@@ -40,7 +40,8 @@
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting.",
     "if_stuck": "Reteach the prerequisite: count back on a number track. Put a finger on each box and chant back."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_Count_backwards_within_10-exit-2",

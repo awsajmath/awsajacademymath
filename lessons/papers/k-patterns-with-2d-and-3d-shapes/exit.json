@@ -38,7 +38,8 @@
     "introduce": "In this problem 2 circles and a square repeat.",
     "ell": "Read it aloud once.",
     "tier2": "No prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_Patterns_with_2D_and_3D_shapes-exit-2",

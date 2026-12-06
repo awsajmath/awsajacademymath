@@ -104,7 +104,7 @@
   /* ---------- where a tap lands: the slide, the You Do pop-up, or a sheet page (inside its frame) ---------- */
   function locate(x, y) {
     const el = document.elementFromPoint(x, y); if (!el) return null;
-    if (el.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, #rgpop, #guide, .panel, #ydhead, #fbm, #more, #notes, #toast, #manip')) return null;
+    if (el.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, .pm, #rgpop, #guide, .panel, #ydhead, #fbm, #more, #notes, #toast, #manip')) return null;
     // the steps view (probsteps.js), in place or in its pop-up (also over the sheet): Magic color on its picture
     const ps = el.closest('.ps-layer');
     if (ps) return mode === 'color' && el.closest('.ps-parts') ? { doc: document, x, y, el, kind: 'steps', root: ps.querySelector('.ps-parts') } : null;
@@ -136,7 +136,7 @@
     if (!mode || !e.isPrimary || e.button > 0) { down = null; return; }
     // where the finger really is (a touch can be "adjusted" onto a nearby button: e.target may be that button)
     const at = document.elementFromPoint(e.clientX, e.clientY);
-    if (!at || at.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, #rgpop')) { down = null; return; }
+    if (!at || at.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, .pm, #rgpop')) { down = null; return; }
     down = { id: e.pointerId, x: e.clientX, y: e.clientY, t: performance.now() };
   }, true);
   window.addEventListener('pointerup', e => {
@@ -161,7 +161,7 @@
   window.addEventListener('click', e => {
     if (!mode || !swallow || performance.now() - swallow.t > 700) return;
     const near = Math.hypot(e.clientX - swallow.x, e.clientY - swallow.y) < 48;
-    if (near || !(e.target.closest && e.target.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, #rgpop'))) { e.stopPropagation(); e.preventDefault(); }
+    if (near || !(e.target.closest && e.target.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, .pm, #rgpop'))) { e.stopPropagation(); e.preventDefault(); }
   }, true);
 
   /* ---------- history (Undo) ---------- */

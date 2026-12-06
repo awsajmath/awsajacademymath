@@ -38,7 +38,8 @@
     "introduce": "In this problem we find obtuse angles in shapes.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

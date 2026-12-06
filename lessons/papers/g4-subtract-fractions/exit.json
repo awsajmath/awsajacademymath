@@ -38,7 +38,8 @@
     "introduce": "In this problem we find 4/6 − 1/3.",
     "ell": "Point to each denominator: “Same or different?” Frame: “I change 1/3 to 2/6.”",
     "tier2": "Shade 4 parts of a bar of 6. Cross out 2 parts. Count what is left."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Subtract_fractions-exit-2",

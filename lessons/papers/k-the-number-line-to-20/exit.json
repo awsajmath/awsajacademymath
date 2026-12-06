@@ -40,7 +40,8 @@
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; let them touch the marks.",
     "if_stuck": "Reteach the prerequisite: count on in 1s from a number. Walk a floor number track and say each number."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_The_number_line_to_20-exit-2",
@@ -64,7 +65,8 @@
     "ell": "Teach “before” as “to the left” once.",
     "tier2": "Read aloud; point to 20 first.",
     "if_stuck": "Reteach the prerequisite: count back in 1s. Chant 20 back to 10 along a big number line, finger on each mark."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

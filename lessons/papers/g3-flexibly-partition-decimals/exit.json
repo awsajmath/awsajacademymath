@@ -38,7 +38,8 @@
     "introduce": "Partition 0.62 in 2 ways.",
     "ell": "Read aloud. Frame: “0.62 = ___ + ___.”",
     "tier2": "Allow counters."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Flexibly_partition_decimals-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Find the missing number.",
     "ell": "Frame: “0.7 and ___ make 0.91.”",
     "tier2": "Allow a hundred grid."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

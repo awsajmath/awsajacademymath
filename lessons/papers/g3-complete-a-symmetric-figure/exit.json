@@ -38,7 +38,8 @@
     "introduce": "In this problem we reflect squares.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Complete_a_symmetric_figure-exit-2",

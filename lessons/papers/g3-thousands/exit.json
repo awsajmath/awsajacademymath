@@ -38,7 +38,8 @@
     "introduce": "In this problem we count back in 1,000s from 8,000.",
     "ell": "Read “count back” aloud once with the hand-down gesture.",
     "tier2": "No number line; no adult prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Thousands-exit-2",

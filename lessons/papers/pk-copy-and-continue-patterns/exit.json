@@ -38,7 +38,8 @@
     "introduce": "In this problem we copy red, blue, blue. We add 2 more.",
     "ell": "Frame: “The pattern is ___, ___, ___.”",
     "tier2": "Allow real beads."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

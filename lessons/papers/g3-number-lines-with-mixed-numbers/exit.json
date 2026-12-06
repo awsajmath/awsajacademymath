@@ -38,7 +38,8 @@
     "introduce": "In this problem we read an arrow in sixths.",
     "ell": "Read the task aloud once.",
     "tier2": "Line on the sheet; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Number_lines_with_mixed_numbers-exit-2",

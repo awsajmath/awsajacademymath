@@ -38,7 +38,8 @@
     "introduce": "In this problem we use the column method.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number-exit-2",

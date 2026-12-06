@@ -38,7 +38,8 @@
     "introduce": "Name each part of the rectangle.",
     "ell": "Read the task aloud once.",
     "tier2": "Shape on the sheet; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Partition_shapes_into_equal_areas-exit-2",

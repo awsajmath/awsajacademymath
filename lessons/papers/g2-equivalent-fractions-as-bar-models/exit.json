@@ -38,7 +38,8 @@
     "introduce": "Split each quarter into 2 equal parts. Complete.",
     "ell": "Read aloud once. Frame: “1/4 is equivalent to ___.”",
     "tier2": "Allow a paper strip."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Equivalent_fractions_as_bar_models-exit-2",

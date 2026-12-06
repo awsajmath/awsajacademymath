@@ -38,7 +38,8 @@
     "introduce": "We find 1/4 + 1/8.",
     "ell": "Point to each denominator: “Same or different?” Frame: “I change 1/4 to 2/8.”",
     "tier2": "Line up the bars: split each 1/4 into 2 equal parts to see 1/4 = 2/8."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Add_fractions_within_1-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "We find 2/3 + 2/9.",
     "ell": "Point to each denominator: “Same or different?” Frame: “I change 2/3 to 6/9.”",
     "tier2": "Line up the bars: split each 1/3 into 3 equal parts to see 2/3 = 6/9."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

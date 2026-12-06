@@ -40,7 +40,8 @@
     "ell": "Frame: “The ___ matches the ___.”",
     "tier2": "Allow the child to hold a real pencil next to each picture.",
     "if_stuck": "Reteach the prerequisite: same or different. Hold up 2 cups (same), then a cup and a ball (different)."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

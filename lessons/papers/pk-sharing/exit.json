@@ -38,7 +38,8 @@
     "introduce": "Share 8 cookies between 2 teddies.",
     "ell": "Frame: “There are ___ in each.”",
     "tier2": "Allow real counters."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

@@ -62,7 +62,8 @@
     "introduce": "In this problem we draw a shape with an area of 5.",
     "ell": "Read it aloud.",
     "tier2": "Allow tiles first."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }
