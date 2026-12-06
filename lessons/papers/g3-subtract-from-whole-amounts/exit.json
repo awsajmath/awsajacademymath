@@ -38,7 +38,8 @@
     "introduce": "In this problem we find 2 − 5 eighths.",
     "ell": "Read the task aloud once; point to “bars”.",
     "tier2": "Students may draw on the bars; no adult prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Subtract_from_whole_amounts-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "In this problem we find the missing fraction: 3 − ? = 2 and 3 tenths.",
     "ell": "Read it aloud once; point to “missing”.",
     "tier2": "No adult prompting."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

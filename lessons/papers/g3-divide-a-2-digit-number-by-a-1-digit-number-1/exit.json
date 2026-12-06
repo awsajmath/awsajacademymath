@@ -38,7 +38,8 @@
     "introduce": "In this problem we partition 63, then divide by 3.",
     "ell": "Read the prompt aloud once.",
     "tier2": "Counters allowed; no adult prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Divide_2digit_by_1digit_1-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "In this problem we divide 54 by 3. The parts are 30 and 24.",
     "ell": "Read the prompt aloud once.",
     "tier2": "Counters allowed; no adult prompting."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

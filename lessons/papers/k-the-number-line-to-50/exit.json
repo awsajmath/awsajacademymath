@@ -40,7 +40,8 @@
     "ell": "Read the numbers aloud.",
     "tier2": "Read aloud; let them touch the marks.",
     "if_stuck": "Reteach the prerequisite: count on in 1s from a number. Walk a floor number line and say each number."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_The_number_line_to_50-exit-2",

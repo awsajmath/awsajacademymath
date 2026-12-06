@@ -38,7 +38,8 @@
     "introduce": "Find the 4th vertex.",
     "ell": "Read aloud. Frame: “It is level with ___.”",
     "tier2": "Allow counting on the grid."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Problem_solving_with_coordinates-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Find the top right vertex.",
     "ell": "Frame: “4 across and 4 up from (2, 2).”",
     "tier2": "Allow counting on the grid."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

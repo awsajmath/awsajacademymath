@@ -38,7 +38,8 @@
     "introduce": "Write the coordinates of A.",
     "ell": "Read aloud. Frame: “A is at (___, ___).”",
     "tier2": "Allow a ruler."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Read_and_plot_coordinates-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Plot (0, 7).",
     "ell": "Frame: “0 across, ___ up.”",
     "tier2": "Point to the y-axis."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

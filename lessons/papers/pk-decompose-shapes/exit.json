@@ -38,7 +38,8 @@
     "introduce": "Cut the rectangle. What shapes do you make?",
     "ell": "Frame: “I cut the rectangle and made 2 ___.”",
     "tier2": "Allow real paper and scissors."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

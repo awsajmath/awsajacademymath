@@ -35,6 +35,8 @@ async function stroke(p, dy) {
 const stepInk = p => p.evaluate(() => { const c = document.querySelector('.ps-layer canvas.ps-ink'); if (!c || !c.width) return -1;
   const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i]) n++; return n; });
 const st = p => p.evaluate(() => window.AwsajSteps.state());
+// Steps on the sheet: in the problem's corner button (probmenu.js): a touch opens the group, then Steps
+async function sheetSteps(p, q) { await p.click(`#sheet .pm[data-q="${q}"] > .pm-b`); await wait(250); await p.click(`#sheet .pm[data-q="${q}"] .ps-sbtn`); }
 const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data-p="clear"]';
 
 (async () => {
@@ -52,15 +54,15 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     const sl = await p.evaluate(() => window.AwsajSteps.sheet());
     ok(sl.with.length > 0 && !sl.waiting.length, `${tag}: sheet problems with steps (${sl.with.length} with, ${sl.without.length} without, ${sl.waiting.length} waiting)`);
     ok(sl.buttons === sl.with.length, `${tag}: one Steps button per sheet problem with steps (${sl.buttons} of ${sl.with.length})`);
-    const small = await p.evaluate(() => [...document.querySelectorAll('#sheet .ps-sbtn')].map(b => b.getBoundingClientRect()).filter(r => r.width && Math.min(r.width, r.height) < 44).length);
-    ok(!small, `${tag}: the sheet's Steps buttons are at least 44 px on screen (${small} smaller)`);
+    const small = await p.evaluate(() => [...document.querySelectorAll('#sheet .pm > .pm-b')].map(b => b.getBoundingClientRect()).filter(r => r.width && Math.min(r.width, r.height) < 44).length);
+    ok(!small, `${tag}: the sheet's corner buttons are at least 44 px on screen (${small} smaller)`);
     const q = sl.slide.includes('youdo-1') ? 'youdo-1' : sl.slide[sl.slide.length - 1];
     // a pen mark on the sheet page of that problem (its own ink, which the steps must not touch)
     // the sheet goes to the problem (the player's own way: A+ moves its camera, classic scrolls)
     await p.evaluate(q => { const m = window.AwsajPlayer.sheetMap.find(x => x.q === q); window.AwsajPlayer.nav.sheet(m); }, q);
-    const inView = await p.waitForFunction(q => { const r = document.querySelector(`#sheet .ps-sbtn[data-q="${q}"]`).getBoundingClientRect(), s = document.getElementById('sheet').getBoundingClientRect(); return r.top >= s.top && r.bottom <= s.bottom; }, q, { timeout: 6000 }).then(() => true, () => false);
+    const inView = await p.waitForFunction(q => { const r = document.querySelector(`#sheet .pm[data-q="${q}"] > .pm-b`).getBoundingClientRect(), s = document.getElementById('sheet').getBoundingClientRect(); return r.top >= s.top && r.bottom <= s.bottom; }, q, { timeout: 6000 }).then(() => true, () => false);
     await wait(1200);
-    ok(inView, `${tag}: the sheet problem's Steps button is in view`);
+    ok(inView, `${tag}: the sheet problem's corner button is in view`);
     const pg = await p.evaluate(q => { const pages = window.AwsajPlayer.sheetPages(); const e = window.AwsajPlayer.sheetMap.find(m => m.q === q); return e ? e.p : 0; }, q);
     await p.click('#sbar [data-sb=pen]'); await wait(400);
     const pr = await p.evaluate(i => { const r = window.AwsajPlayer.sheetPages()[i].cv.getBoundingClientRect(), s = document.getElementById('sheet').getBoundingClientRect();
@@ -73,7 +75,7 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     const before = await sheetNow();
     ok(before.ink > 0, `${tag}: a pen mark on the sheet page (${before.ink} px)`);
     // Steps on the sheet: the pop-up with the matching slide problem
-    await p.click(`#sheet .ps-sbtn[data-q="${q}"]`);
+    await sheetSteps(p, q);
     await p.waitForFunction(() => window.AwsajSteps.state().open, null, { timeout: 9000 }); await wait(700);
     let s = await st(p);
     const pop = await p.evaluate(() => ({ pop: !!document.querySelector('#pspop .ps-layer'), sheetLayer: !!document.querySelector('#sheet .ps-layer'), svg: document.querySelectorAll('#pspop .ps-parts svg').length }));
@@ -94,11 +96,11 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     ok(under.top === before.top && under.p0 === before.p0 && under.mode === 'sheet', `${tag}: the sheet under the pop-up has not moved (${JSON.stringify(before)} -> ${JSON.stringify(under)})`);
     await p.click('#pspop .ps-x'); await wait(500);
     const after = await sheetNow();
-    const back = await p.evaluate(q => ({ gone: !document.getElementById('pspop'), focus: !!document.activeElement && document.activeElement.classList.contains('ps-sbtn') && document.activeElement.dataset.q === q }), q);
+    const back = await p.evaluate(q => ({ gone: !document.getElementById('pspop'), focus: !!document.activeElement && document.activeElement.classList.contains('pm-b') && document.activeElement.closest('.pm').dataset.q === q }), q);
     ok(back.gone && after.mode === 'sheet' && after.top === before.top && after.left === before.left && after.p0 === before.p0 && after.page === before.page,
       `${tag}: Close returns to the sheet at the same page and scroll (${JSON.stringify(before)} -> ${JSON.stringify(after)})`);
     ok(after.ink === before.ink, `${tag}: the sheet's pen marks are still there (${before.ink} -> ${after.ink} px)`);
-    ok(back.focus, `${tag}: the focus is back on the sheet's Steps button`);
+    ok(back.focus, `${tag}: the focus is back on the sheet problem's corner button`);
     // a sheet problem with no slide problem: built from its own data (when this lesson has one)
     if (sl.own.length) {
       const o = await p.evaluate(q => window.AwsajSteps.open(q), sl.own[0]); await wait(600);
@@ -108,14 +110,18 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     }
 
     /* ---------------- pen on the steps: the pop-up (from the sheet) */
-    await p.click(`#sheet .ps-sbtn[data-q="${q}"]`);
+    await sheetSteps(p, q);
     await p.waitForFunction(() => window.AwsajSteps.state().open, null, { timeout: 9000 }); await wait(600);
     await p.click('#pspop .ps-next'); await wait(400);
     // the pen menu: neither the stage nor the steps view moves
     const r0 = await rectOf(p, '.ps-layer'), g0 = await rectOf(p, '#stage');
     await p.click('#sbar [data-sb=pen]'); await wait(700);
     const r1 = await rectOf(p, '.ps-layer'), g1 = await rectOf(p, '#stage');
-    ok(r0 === r1 && g0 === g1, `${tag}: the pen menu moves neither the steps view nor the stage (${r0} -> ${r1}; ${g0} -> ${g1})`);
+    // (draw-tools, Tim 5 Dec night: the menu never covers the step, so the pop-up's bottom may rise above it; its top,
+    // left and width stay, and it ends above the menu)
+    const same3 = (a, b) => { const x = a.split(','), y = b.split(','); return x[0] === y[0] && x[1] === y[1] && x[2] === y[2]; };
+    const clearOfMenu = await p.evaluate(() => { const e = document.getElementById('apPen'), l = document.querySelector('.ps-layer'); return !e || !e.classList.contains('on') || l.getBoundingClientRect().bottom <= e.getBoundingClientRect().top + 8; });
+    ok(same3(r0, r1) && g0 === g1 && clearOfMenu, `${tag}: the pen menu moves neither the steps view nor the stage, and does not cover the step (${r0} -> ${r1}; ${g0} -> ${g1})`);
     if (lay === 'aplus') ok(await p.evaluate(() => { const e = document.getElementById('apPen'); return !!e && e.classList.contains('on'); }), `${tag}: the pen menu is open`);
     else ok(await p.evaluate(() => { const e = document.getElementById('penpal'); return !!e && e.classList.contains('show') && getComputedStyle(e).display !== 'none'; }), `${tag}: the pen palette is open`);
     await stroke(p);
@@ -147,7 +153,7 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     await p.click('#sbar [data-sb=eraser]'); await wait(300);
     // closing and opening the pop-up again: the marks are kept for this problem
     await p.click('#pspop .ps-x'); await wait(400);
-    await p.click(`#sheet .ps-sbtn[data-q="${q}"]`);
+    await sheetSteps(p, q);
     await p.waitForFunction(() => window.AwsajSteps.state().open, null, { timeout: 9000 }); await wait(500);
     await p.click('#pspop .ps-next'); await wait(300); await p.click('#pspop .ps-next'); await wait(400);
     const i3r = await stepInk(p);

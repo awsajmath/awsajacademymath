@@ -38,7 +38,8 @@
     "introduce": "Add 7/9 and 8/9.",
     "ell": "Read the answer aloud as a mixed number.",
     "tier2": "Allow a bar in ninths."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Add_subtract_fractions_same_denominator-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Find 3 − 5/7.",
     "ell": "Frame: “1 whole is 7 sevenths.”",
     "tier2": "Point to the crossed-out parts in the last bar."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

@@ -40,7 +40,8 @@
     "ell": "Frame: “1 less than 5 is ___.”",
     "tier2": "Fold the finger down with the child. Count the fingers up together.",
     "if_stuck": "Reteach the prerequisite: count back from 5: walk back along a floor track 5, 4, 3, 2, 1 and fold a finger with each step."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "PK_1_less-exit-2",

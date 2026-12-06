@@ -38,7 +38,8 @@
     "introduce": "In this problem we read the arrow.",
     "ell": "Read the question aloud.",
     "tier2": "Allow students to draw the jumps."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Number_line_to_10000-exit-2",

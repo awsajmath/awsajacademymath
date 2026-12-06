@@ -38,7 +38,8 @@
     "introduce": "Plot (5, 2).",
     "ell": "Read aloud. Frame: “I go across ___ and up ___.”",
     "tier2": "Allow a ruler."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Plot_coordinates-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Plot (0, 3).",
     "ell": "Frame: “0 across. Up ___.”",
     "tier2": "Point to the y-axis."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

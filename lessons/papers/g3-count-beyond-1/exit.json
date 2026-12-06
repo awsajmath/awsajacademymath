@@ -38,7 +38,8 @@
     "introduce": "Count on in eighths.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Count_beyond_1-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Count on in 3 sevenths.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

@@ -62,7 +62,8 @@
     "introduce": "In this problem we draw a solid of 11 cubes.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

@@ -66,7 +66,8 @@
     "ell": "Read aloud.",
     "tier2": "Read aloud.",
     "if_stuck": "Reteach the prerequisite: the 0 placeholder. Build 403,210 and 43,210 side by side. Point to the empty place."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

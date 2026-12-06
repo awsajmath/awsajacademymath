@@ -17,6 +17,10 @@ h1{display:flex;align-items:center;gap:12px;font-size:32px;margin:14px 0 6px}
 .pw-tile{display:flex;flex-direction:column;gap:6px;min-height:130px;padding:16px;border-radius:16px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none}
 .pw-tile b{font-size:19px}.pw-tile span{color:var(--ink2);font-size:15px}
 .pw-tile:hover{border:2px solid var(--ink)}
+/* the strand colours (pathway.js AwsajStrandCol): filled like the grade cards on the home page */
+.pw-tile.sc{background:var(--sc);color:var(--sc-ink);border-color:rgba(26,22,20,.18);box-shadow:0 1px 2px rgba(26,22,20,.08)}
+.pw-tile.sc span{color:var(--sc-ink);opacity:.82}
+.pw-sh.sc{display:flex;align-items:center;gap:10px;background:var(--sc);color:var(--sc-ink);border-radius:16px;padding:10px 18px}
 /* when to give the assessments (lessons/tests/assess.js) */
 .pw-when{border:1px solid var(--line);border-radius:16px;background:var(--paper);padding:12px 14px;margin:0 0 14px}
 .pw-when h2{display:flex;align-items:center;gap:8px;font-size:20px;margin:0 0 6px}.pw-when p{margin:4px 0;font-size:16px}

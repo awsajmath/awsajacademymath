@@ -1236,10 +1236,11 @@
     label: 'Decimals in tenths, hundredths and thousandths', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 3, G5: 4 },
     tiers: function () {
       return [{ ex: 1, simple: 1 }, { u: 1, dp: 1, w: 0, pic: 1, simple: 1 }, { u: 1, dp: 1, w: 1, pic: 0, simple: 1 }, { u: 2, dp: 1, w: 0, pic: 1, simple: 1 },
-        { u: 2, dp: 2, w: 0, pic: 0 }, { u: 3, dp: 2, w: 0, pic: 0 }];
+        { u: 2, dp: 2, w: 0, pic: 0 }, { u: 3, dp: 2, w: 0, pic: 0 }, { ex: 1, grid: 1, simple: 1 }];
     },
     pick: function (r, t) {
-      if (t.ex) return { ex: ri(r, 0, EXCH.length - 1) };
+      // the exchanges keep one picture: the tenths bar (tier 0) or the hundred square (the last tier)
+      if (t.ex) { var ok = []; EXCH.forEach(function (e, i) { if ((e.pic === 'bar') !== !!t.grid) ok.push(i); }); return { ex: pick(r, ok) }; }
       for (var tries = 0; tries < 500; tries++) {
         var dp = t.u === 3 ? ri(r, 1, 3) : t.dp, D = Math.pow(10, dp), f = ri(r, 1, D - 1), w = t.w ? ri(r, 1, 9) : (t.u >= 2 && !t.pic && r() < 0.3 ? 1 : 0);
         if (f % 10 === 0 && dp > 1) continue;
@@ -1357,7 +1358,8 @@
   var RULE_ADD = '#2E7D32', RULE_SUB = '#C62828';
   function ruleLine(terms, sub) {
     var n = terms.length + 1, long = Math.max.apply(null, terms.map(function (s) { return String(s).length; }));
-    var cw = Math.max(100, long * 20 + 28), nw = cw + 44, g = 48, x0 = 8, top = 124, ch = 72, H = top + ch + 8;
+    // long terms (5 characters) close the gaps a little, so the picture stays under about 660 wide (a practice page prints it)
+    var cw = Math.max(100, long * 20 + 28), nw = cw + 44, g = long >= 5 ? 30 : 48, x0 = 8, top = 124, ch = 72, H = top + ch + 8;
     var cx = function (i) { return x0 + i * (cw + g) + cw / 2; }, s = '', W = cx(n - 1) + nw / 2 + x0; // the next term's box is wider, centered on its place
     var hop = function (i, c, w, name) {
       var a = cx(i) + 14, b = cx(i + 1) - 14, y = top - 2;

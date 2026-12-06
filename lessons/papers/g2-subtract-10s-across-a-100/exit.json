@@ -39,7 +39,8 @@
     "introduce": "In this problem we work out 436 − 70.",
     "ell": "Read the prompt aloud once.",
     "tier2": "Number line only. This is the check."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Subtract_10s_across_a_100-exit-2",

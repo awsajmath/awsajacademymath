@@ -1,0 +1,51 @@
+/* The lesson sequence timeline (seqbar.js; Tim, 5 Dec, night, mockup B, centred): a thin row at the very bottom, under
+   the tool bar. The tool bar and the slide area move up by the row's height (--sq-h). */
+html.sq-on{--sq-h:44px}
+html.aplus.sq-on #apbar{bottom:var(--sq-h)!important;height:calc(var(--ap-bar) - var(--sq-h))!important}
+html.sq-on #sbar{bottom:var(--sq-h)}
+html.coach.coach-barfold.sq-on #coachBarH{bottom:calc(var(--sq-h) + 10px)}
+#seqbar{position:fixed;left:0;right:0;bottom:0;height:var(--sq-h,44px);z-index:42;display:none;align-items:center;justify-content:center;gap:8px;
+  padding:0 8px;box-sizing:border-box;background:var(--c-panel,#fff);border-top:1px solid var(--c-line,#e3e5ea);color:var(--c-ink,#1b1b1f);
+  font:13px/1 Lexend,'Segoe UI',system-ui,sans-serif;user-select:none;-webkit-user-select:none}
+html.sq-on #seqbar{display:flex}
+#seqbar .sq-nav{flex:none;display:inline-flex;align-items:center;justify-content:center;width:40px;height:34px;padding:0;border-radius:10px;
+  border:2px solid var(--c-line,#d4d6dc);background:var(--c-panel,#fff);color:inherit;font:700 20px/1 Lexend,system-ui,sans-serif;cursor:pointer;touch-action:manipulation}
+#seqbar .sq-nav.nx{background:#1F5FA8;border-color:#1F5FA8;color:#fff}
+#seqbar .sq-nav:disabled{opacity:.35;cursor:default}
+#seqbar .sq-nav:focus-visible,#seqbar .sq-i:focus-visible{outline:3px solid #F2A900;outline-offset:2px}
+#seqbar .sq-vp{position:relative;flex:none;height:100%;overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 40px,#000 calc(100% - 40px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 40px,#000 calc(100% - 40px),transparent 100%)}
+#seqbar .sq-tr{position:absolute;left:0;top:0;bottom:0;display:flex;align-items:center;gap:8px;white-space:nowrap;will-change:transform}
+#seqbar .sq-tr.anim{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+/* a unit (or rung) in a pill: the current one green, the ones after it blue, the next grade amber, the rest muted */
+#seqbar .sq-u{--uc:#2E7D32;--ub:#eef6ec;display:flex;align-items:center;gap:5px;height:28px;padding:0 10px;border-radius:999px;background:var(--ub);flex:none}
+#seqbar .sq-u.past{--uc:#4f7a52;--ub:#f0f4ef}
+#seqbar .sq-u.next{--uc:#1F5FA8;--ub:#e8f0fb}
+#seqbar .sq-u.ng{--uc:#9A4D00;--ub:#fcefdf}
+#seqbar .sq-u.other{--uc:#5b6170;--ub:#f0f1f3}
+#seqbar .sq-u.start{--uc:#6B4FBB;--ub:#f1edfa}
+#seqbar .sq-ul{font:700 12px/1 Lexend,system-ui,sans-serif;color:var(--uc);margin-right:2px}
+#seqbar .sq-gr{flex:none;font:800 11px/1 Lexend,system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--gc,#9A4D00);border-radius:6px;padding:4px 6px}
+#seqbar .sq-gr.past{--gc:#7a8a7b}#seqbar .sq-gr.now{--gc:#2E7D32}
+/* lessons: dots (filled = done, ring = current); assessments: diamonds */
+#seqbar .sq-i{position:relative;flex:none;display:inline-block;padding:0;margin:0;border:0;background:none;cursor:pointer;text-decoration:none}
+#seqbar .sq-i::before{content:'';position:absolute;inset:-8px -3px}   /* a bigger target than the mark */
+#seqbar .sq-d{width:12px;height:12px;border-radius:50%;border:2px solid var(--uc);background:var(--c-panel,#fff);box-sizing:border-box}
+#seqbar .sq-d.f{background:var(--uc)}
+#seqbar .sq-d.c{width:17px;height:17px;background:var(--uc);box-shadow:0 0 0 2px var(--c-panel,#fff),0 0 0 4px var(--uc);margin:0 3px}
+#seqbar .sq-d.nb{border-style:dashed;border-color:#9aa0aa;background:transparent;cursor:default}
+#seqbar .sq-a{width:12px;height:12px;transform:rotate(45deg);border-radius:2px;margin:0 2px;box-sizing:border-box}
+#seqbar .sq-a.s{background:#6B4FBB}#seqbar .sq-a.pre{background:#2E7D32}#seqbar .sq-a.post{background:#C0392B}
+#seqbar .sq-a.x{background:#fff;border:3px solid #C0392B}
+#seqbar .sq-a.f{opacity:.55}
+#seqbar .sq-a.c{width:15px;height:15px;box-shadow:0 0 0 2px var(--c-panel,#fff),0 0 0 4px #1b1b1f;margin:0 4px}
+#seqbar .sq-a.nb{background:transparent;border:2px dashed #9aa0aa}
+/* the tooltip: above the row */
+#sqTip{position:fixed;z-index:9000;max-width:300px;background:#1b1b1f;color:#fff;border-radius:10px;padding:8px 12px;font:13px/1.4 Lexend,'Segoe UI',system-ui,sans-serif;
+  box-shadow:0 6px 16px rgba(0,0,0,.27);pointer-events:none;box-sizing:border-box}
+#sqTip[hidden]{display:none}
+#sqTip b{display:block;color:#ffd54f;font-weight:700}
+#sqTip .t{display:block;font-weight:600}
+#sqTip small{display:block;color:#cfd3da;font-size:12px}
+#sqTip:after{content:'';position:absolute;left:var(--ax,20px);bottom:-7px;border:7px solid transparent;border-bottom:0;border-top-color:#1b1b1f;transform:translateX(-7px)}
+@media print{#seqbar,#sqTip{display:none!important}}

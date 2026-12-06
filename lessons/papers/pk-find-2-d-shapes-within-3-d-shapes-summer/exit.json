@@ -38,7 +38,8 @@
     "introduce": "Feel the cone. What shape is its flat face?",
     "ell": "Frame: “It is a ___ because it has ___ faces.”",
     "tier2": "Allow a real cone to feel."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

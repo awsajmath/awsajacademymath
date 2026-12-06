@@ -38,7 +38,8 @@
     "introduce": "Find the square. Where is it?",
     "ell": "Frame: “The square is ___ the ___.”",
     "tier2": "Allow pointing to word cards."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

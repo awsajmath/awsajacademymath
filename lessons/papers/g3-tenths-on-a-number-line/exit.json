@@ -38,7 +38,8 @@
     "introduce": "In this problem we label tenths from 1.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Tenths_on_a_number_line-exit-2",

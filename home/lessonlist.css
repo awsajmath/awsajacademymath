@@ -119,3 +119,24 @@
   .ll-lb{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;width:100%}
   .ll-lb .ll-b{flex-direction:column;gap:2px;min-height:54px;padding:4px 2px;font-size:13.5px}
 }
+/* The MathWorksheets4Kids (WR4K) sheets of a paperclip, with their page previews (home/wsprev.js): the same in the grade level
+   Weekly Pacing paperclip (index.html) and the Intervention pathway paperclip (lessons/intervention/pathway.js). */
+.ws-list{margin-top:7px}
+.ws-lh,.ws-pdf,.ws-g,.ws-tag,.ws-key,.ws-all{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+.ws-lh{font-size:8.5px;letter-spacing:.14em;font-weight:700;line-height:normal}
+.ws-none{font-size:11px;color:var(--ink-2,#3B322A);margin-top:6px;line-height:1.4}
+.ws-card{display:flex;gap:8px;align-items:center;margin-top:6px}
+.ws-list[data-ws-all="0"] .ws-card.ws-more{display:none}
+.ws-a{display:flex;gap:8px;align-items:center;flex:1;min-width:0;text-decoration:none;color:var(--ink,#1A1614)}
+.ws-th{width:46px;height:60px;flex:none;border-radius:4px;border:1px solid var(--line,#E5DED1);background:#F1EDE4;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.ws-th img{width:100%;height:100%;object-fit:cover;object-position:top}
+.ws-pdf{font-size:9px;font-weight:700;color:#B0463B}
+.ws-tx{font-size:11px;line-height:1.3;min-width:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ws-nt{display:block;font-size:9.5px;color:var(--ink-3,#6B6158);margin-top:2px;line-height:1.3}
+.ws-g{font-size:8px;color:var(--ink-3,#6B6158);margin-left:5px}
+.ws-tag{font-size:8px;font-weight:700;letter-spacing:.05em;color:#fff;border-radius:3px;padding:1px 4px;margin-left:4px}
+.ws-key{flex:none;font-size:8.5px;letter-spacing:.06em;padding:3px 5px;border-radius:4px;border:1px solid var(--line,#E5DED1);color:var(--ink-2,#3B322A);text-decoration:none;background:var(--paper,#fff)}
+.ws-all{margin-top:6px;font-size:9px;letter-spacing:.06em;border:1px solid var(--line,#E5DED1);background:var(--paper,#fff);color:var(--ink-2,#3B322A);border-radius:4px;padding:3px 7px;cursor:pointer}
+.ws-big{position:fixed;z-index:9700;padding:6px;pointer-events:none;overflow-y:auto;overscroll-behavior:contain;box-sizing:border-box;background:var(--paper,#fff);border:1px solid var(--line,#E5DED1);border-radius:10px;box-shadow:0 14px 40px rgba(26,22,20,.18);font-family:inherit}
+.ws-big img{display:block;width:100%;height:auto;border-radius:4px}
+.ws-bad{padding:30px 12px;font-size:11px;color:var(--ink-2,#3B322A);text-align:center;line-height:1.4}

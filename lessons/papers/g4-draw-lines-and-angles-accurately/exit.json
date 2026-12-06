@@ -38,7 +38,8 @@
     "introduce": "In this problem we draw 75° alone.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Draw_lines_and_angles_accurately-exit-2",

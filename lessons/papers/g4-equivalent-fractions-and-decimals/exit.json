@@ -60,7 +60,8 @@
     "introduce": "In this problem we read the first mark.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

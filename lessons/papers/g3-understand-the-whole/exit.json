@@ -38,7 +38,8 @@
     "introduce": "Name each part.",
     "ell": "Read the task aloud once.",
     "tier2": "No adult prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Understand_the_whole-exit-2",

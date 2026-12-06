@@ -38,7 +38,8 @@
     "introduce": "In this problem we write a mixed number.",
     "ell": "Read it aloud once.",
     "tier2": "Fraction strips stay on the table; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Convert_improper_fractions_to_mixed_numbers-exit-2",

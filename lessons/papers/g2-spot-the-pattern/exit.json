@@ -60,7 +60,8 @@
     "introduce": "In this problem we find the input.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

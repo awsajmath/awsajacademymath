@@ -38,7 +38,8 @@
     "introduce": "Show the pin data on the line plot.",
     "ell": "Read aloud. Frame: “___ pins are ___ inch long.”",
     "tier2": "Allow sticky dots."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Line_plots_with_fractions-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Find the difference between the longest and the shortest.",
     "ell": "Frame: “___ − ___ = ___.”",
     "tier2": "Finger on each end X."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

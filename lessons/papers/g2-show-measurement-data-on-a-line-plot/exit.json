@@ -39,7 +39,8 @@
     "introduce": "Draw an X for each brush.",
     "ell": "Read the list aloud.",
     "tier2": "Allow counters first."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Show_measurement_data_on_a_line_plot-exit-2",

@@ -40,7 +40,8 @@
     "ell": "Read the question aloud.",
     "tier2": "Read aloud.",
     "if_stuck": "Reteach the prerequisite: 1 counter for each object. Put a real counter on each picture, then slide them onto a ten frame."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_Represent_objects-exit-2",

@@ -38,7 +38,8 @@
     "introduce": "Write 4/6 as a sum in 2 ways.",
     "ell": "Read each sum aloud with “is the same as”.",
     "tier2": "Allow a blank bar to color."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Decompose_a_fraction-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Complete the sum for 1 2/5.",
     "ell": "Frame: “1 whole is ___ fifths.”",
     "tier2": "Point to the whole bar first."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

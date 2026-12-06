@@ -38,7 +38,8 @@
     "introduce": "In this problem we subtract 2 eighths from 6 eighths.",
     "ell": "Read the prompt aloud.",
     "tier2": "Allow a bar."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Subtract_fractions-exit-2",

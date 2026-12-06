@@ -40,7 +40,8 @@
     "ell": "Read the numbers aloud.",
     "tier2": "Allow a number track.",
     "if_stuck": "Reteach the prerequisite: count to 20 on a number track, finger on each box, then count back from 20."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_Count_within_20-exit-2",
