@@ -44,7 +44,7 @@ const geom = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
     const pv = await geom(p, '#seqbar .sq-nav.pv'), nx = await geom(p, '#seqbar .sq-nav.nx'), sb = await geom(p, '#sbar'), wrap = await geom(p, '#wrap');
     ok(row && row.d === 'flex' && Math.abs(row.b - h) < 1 && row.h <= 48 && row.w === w, `${tag}: a thin row at the very bottom ${JSON.stringify(row)}`);
     ok(sb && Math.abs(sb.b - row.t) <= 1, `${tag}: the tool bar sits right on top of the row ${JSON.stringify(sb)}`);
-    ok(wrap && wrap.b <= sb.t + 1, `${tag}: the slide area ends above the tool bar (nothing covered) ${JSON.stringify(wrap)}`);
+    ok(wrap && wrap.b <= row.t + 1, `${tag}: the slide area ends above the row (layout C: the tool bar is the side panel's foot, beside it) ${JSON.stringify(wrap)}`);
     ok(vp && Math.abs(vp.cx - w / 2) <= 2, `${tag}: the strip is centred (${vp && vp.cx})`);
     ok(cur && Math.abs(cur.cx - w / 2) <= 3, `${tag}: this lesson is at the centre (${cur && cur.cx})`);
     ok(pv && nx && vp.l - pv.r >= 0 && vp.l - pv.r <= 12 && nx.l - vp.r >= 0 && nx.l - vp.r <= 12, `${tag}: ‹ and › right beside the strip`);
@@ -99,7 +99,7 @@ const geom = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
   // ---- the Sheet view and a homework paper in the player
   p = await page(`lessons/g2-turns-and-angles/index.html${Q}&pw=grade#sheet`);
   s = { row: await geom(p, '#seqbar'), sheet: await geom(p, '#sheet'), sb: await geom(p, '#sbar'), mode: await p.evaluate(() => AwsajPlayer.nav.mode()) };
-  ok(s.mode === 'sheet' && s.row.d === 'flex' && s.sheet.b <= s.sb.t + 1 && Math.abs(s.sb.b - s.row.t) <= 1, 'the Sheet view: the row under the tool bar, the sheet above ' + JSON.stringify(s));
+  ok(s.mode === 'sheet' && s.row.d === 'flex' && s.sheet.b <= s.row.t + 1 && Math.abs(s.sb.b - s.row.t) <= 1, 'the Sheet view: the row under the tool bar, the sheet above ' + JSON.stringify(s));
   await p.close();
   p = await page(`lessons/paper/${Q}&src=lessons/papers/g2-use-arrays/homework-core.json&back=lessons/g2-use-arrays/`);
   s = await p.evaluate(() => { const q = AwsajSeq.seq(); return q && { k: q.kind, path: q.items[q.cur].it.l != null ? document.querySelector('#seqbar [aria-current]').getAttribute('href') : '' }; });

@@ -83,7 +83,7 @@ function common(it, L, tag, msg) {
     const { p, rec } = await open(b, { fb: 'ok' });
     await p.goto(`${SITE}/lessons/${slug}/index.html#slide=1`); await p.waitForTimeout(1200);
     const L = await p.evaluate(() => ({ id: LESSON.id, grade: LESSON.grade, title: LESSON.title }));
-    await p.evaluate(() => window.AwsajPlayer.guide(true));
+    await p.evaluate(() => { window.AwsajPlayer.guide(true); if (window.AwsajGuide3 && window.AwsajGuide3.more) window.AwsajGuide3.more(true); });   // Guide 3 folds the old guide: More help shows its problem headings (and their 💬)
 
     // 1. problem: 💬 on a problem heading in Guide D (a slide with one card per problem)
     const at = await p.evaluate(() => { const S = document.querySelectorAll('#stage section');
@@ -111,12 +111,12 @@ function common(it, L, tag, msg) {
     ok(tw && tw.k, `${slug}: a tool window opened from the guide`);
     if (tw) {
       await p.waitForTimeout(400);
-      await p.click('.panel .ph .pfb >> nth=-1'); await p.waitForTimeout(200);
+      await p.click('.panel .ph .pfb, .panel .wy-bar .wyfb >> visible=true >> nth=-1');   // the new tool windows (wy): the 💬 is on their bar await p.waitForTimeout(200);
       const d = await dlg(p);
-      ok(d.open && d.scope === 'tool' && /Tool:/.test(d.tool) && d.on.includes('Tool problem') && d.scopes.includes('general'), `${slug}: tool window 💬 ${JSON.stringify(d)}`);
+      ok(d.open && d.scope === 'tool' && /^(Tool|Settings):/.test(d.tool) && d.tags.includes('Love it') && d.scopes.includes('general'), `${slug}: tool window 💬 ${JSON.stringify(d)}`);
       await p.screenshot({ path: path.join(OUT, `${slug}_tool_dialog.png`) });
-      const it = await send(p, rec, 'Hard to use');
-      common(it, L, 'Hard to use', `${slug} tool window`);
+      const it = await send(p, rec, 'Too clunky / too many steps');
+      common(it, L, 'Too clunky / too many steps', `${slug} tool window`);
       ok(it && it.type === 'tool' && it.tool === tw.k && it.toolCfg && it.toolCfg.k && it.slide === tw.i + 1, `${slug}: tool payload ${it && JSON.stringify([it.tool, it.toolCfg, it.problemLabel])}`);
       await p.evaluate(() => document.querySelectorAll('.panel').forEach(x => x.remove()));
     }
@@ -152,6 +152,7 @@ function common(it, L, tag, msg) {
 
     // 4. magic pen: 💬 Magic pen while it is on
     await p.evaluate(() => window.AwsajMagic && window.AwsajMagic.set('color')); await p.waitForTimeout(150);
+    if (AP) await p.evaluate(() => window.AwsajAplus.fly('magic'));   // layout C: the magic pen's 💬 is in its flyout (the Magic pen on the rail, tapped again)
     ok(await p.evaluate(s => { const m = document.querySelector(s); return !!m && !m.hidden && m.getBoundingClientRect().width > 0; }, APMAP['#mgFb'] && AP ? APMAP['#mgFb'] : '#mgFb'), `${slug}: magic pen 💬 shows`);
     await p.click('#mgFb'); await p.waitForTimeout(200);
     d = await dlg(p);
@@ -182,20 +183,25 @@ function common(it, L, tag, msg) {
 
     // 6. student sheet: 💬 by each problem number
     await p.click('#modeSheet');
-    for (let i = 0; i < 60 && !(await p.$('.spage .sqfb')); i++) await p.waitForTimeout(200);
-    const sq = await p.evaluate(() => ({ n: document.querySelectorAll('.spage .sqfb').length, q: (document.querySelector('.spage .sqfb') || {}).dataset?.q }));
-    ok(sq.n > 3, `${slug}: sheet problem 💬 buttons ${JSON.stringify(sq)}`);
+    // the 💬 by each problem number, or (probmenu.js, Tim 5 Dec, night) the problem's corner button with its Feedback
+    const FB = '.spage .sqfb, .spage .pm';
+    for (let i = 0; i < 60 && !(await p.$(FB)); i++) await p.waitForTimeout(200);
+    const sq = await p.evaluate(FB => ({ n: document.querySelectorAll(FB).length, q: (document.querySelector(FB) || {}).dataset?.q }), FB);
+    ok(sq.n >= 3, `${slug}: sheet problem 💬 buttons ${JSON.stringify(sq)}`);
     if (sq.n) {
-      await p.locator('.spage .sqfb').first().scrollIntoViewIfNeeded(); await p.waitForTimeout(300);
+      await p.locator(FB).first().scrollIntoViewIfNeeded(); await p.waitForTimeout(300);
       await p.screenshot({ path: path.join(OUT, `${slug}_sheet_marks.png`) });
-      await p.locator('.spage .sqfb').first().click(); await p.waitForTimeout(200);
+      if (await p.$('.spage .sqfb')) await p.locator('.spage .sqfb').first().click();
+      else sq.pm = await p.evaluate(() => { const m = document.querySelector('.spage .pm'); m.querySelector('.pm-menu').click(); m.querySelector('[data-pm=feedback]').click(); let k = null; try { const r = window.AwsajPlayer.probOf(m.dataset.q); k = r && r.key; } catch (e) { } return { q: m.dataset.q, key: k, page: m._page }; });   // the A+ sheet moves its camera on a tap: pressed directly
+      await p.waitForTimeout(200);
       d = await dlg(p);
       ok(d.open && d.scope === 'problem', `${slug}: sheet 💬 opens problem feedback ${JSON.stringify(d)}`);
       it = await send(p, rec, 'Too hard');
       common(it, L, 'Too hard', `${slug} sheet problem`);
-      ok(it && it.type === 'problem' && it.view === 'sheet' && it.problem === sq.q && it.page >= 1, `${slug}: sheet payload ${it && JSON.stringify([it.view, it.problem, it.page, sq.q])}`);
+      const sqKey = await p.evaluate(q => { try { const r = window.AwsajPlayer.probOf && window.AwsajPlayer.probOf(q); return (r && r.key) || q; } catch (e) { return q; } }, sq.q);   // the player's own key for the problem
+      ok(it && it.type === 'problem' && it.view === 'sheet' && (it.problem === sq.q || it.problem === sqKey || (sq.pm && it.problem === sq.pm.key)) && it.page >= 1, `${slug}: sheet payload ${it && JSON.stringify([it.view, it.problem, it.page, sq.q, sq.pm])}`);
       await p.emulateMedia({ media: 'print' });
-      ok(await p.evaluate(() => [...document.querySelectorAll('.sqfb')].every(x => getComputedStyle(x).display === 'none')), `${slug}: sheet 💬 not printed`);
+      ok(await p.evaluate(() => [...document.querySelectorAll('.sqfb, .spage .pm')].every(x => getComputedStyle(x).display === 'none')), `${slug}: sheet 💬 not printed`);
       await p.emulateMedia({ media: 'screen' });
       // guide in the sheet view: "This problem: ..." has a 💬 too
       ok(await p.evaluate(() => !document.querySelector('#guideBody .gthis') || !!document.querySelector('#guideBody .gthis .gph .gqfb')), `${slug}: sheet guide heading 💬`);

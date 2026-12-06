@@ -361,7 +361,7 @@ async function shots(b) {
     // a slide with a problem (slide 4: Check A, 6 × 3), problem A picked, so the slide and the tool show together. The tool
     // loads that problem when the problem fits it (its ★ tools), else it opens empty (coordinator, 4 Dec)
     const { ctx, p } = await open(b, { hash: '#slide=4' });
-    await p.evaluate(() => { const r = [...document.querySelectorAll('#apCam button')].find(x => x.textContent.trim() === 'A'); if (r) r.click(); }); await p.waitForTimeout(500);
+    await p.evaluate(() => { const i = AwsajPlayer.probs().findIndex(x => ((x.querySelector('.badge') || {}).textContent || '').trim() === 'A'); if (i >= 0) AwsajAplus.focusBox(i); }); await p.waitForTimeout(500);
     await tool(p, k);
     await p.evaluate(([k, C]) => { const c = eval(C)(k); c._canLoad = null; c.draw(); const l = c.v.bar.querySelector('[data-t="load"]'); if (l && l.getAttribute('aria-disabled') !== 'true') l.click(); }, [k, C]);
     await p.waitForTimeout(2200);       // the "loaded" note has gone

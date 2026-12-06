@@ -287,15 +287,15 @@ async function features(browser, slug, W, H, theme) {
     // the Guide shows SAY / ASK / LOOK FOR and folds each box's note under More help (guide3.js): open it to see them
     await p.evaluate(() => { if (window.AwsajGuide3) window.AwsajGuide3.more(true); });
     for (let i = 0; i < Math.min(4, nb); i++) {
-      await p.click(`#apCam [data-cell="${i}"]`, { timeout: 6000 }); await settle(p);
+      await p.evaluate(i => AwsajAplus.focusBox(i), i); await settle(p);   // the camera column is gone (Tim, 6 Dec)
       const g = await p.evaluate(() => ({ pick: AwsajPlayer.pick(), pk: (document.querySelector('#guideBody .gq.gpick .gqh') || {}).textContent || '', shown: [...document.querySelectorAll('#guideBody .gthis .gq')].filter(x => x.offsetParent).length,
         pos: document.querySelector('#apPos span').textContent, sup: (document.querySelector('.appane[data-id=support] .ap-pp') || {}).textContent }));
       ok(g.pick === i && g.shown === 1 && g.pk.replace('💬', '').trim() === g.pos && g.sup === g.pos, `${label}: Guide / Support follow box ${i + 1} ${JSON.stringify(g)}`);
       await V('box ' + (i + 1));
     }
     // tap a box on the whole slide: it is focused (frame outside, rest dimmed)
-    await p.click('#apCam [data-cam=slide]', { timeout: 6000 }); await settle(p);
-    ok((await st(p)).released, `${label}: ⤢ Slide lets go of the box`);
+    await p.click('#apPen [data-pa=focus]', { timeout: 6000 }); await settle(p);
+    ok((await st(p)).released, `${label}: the rail's Focus lets go of the box`);
     const cell = await p.evaluate(() => { const r = AwsajPlayer.probs()[1].getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
     await p.mouse.click(cell[0], cell[1]); await settle(p);
     // the tap also opens the box in the big view (Tim, 5 Dec): it is open; close it, the box stays focused underneath
@@ -362,7 +362,7 @@ async function features(browser, slug, W, H, theme) {
     ok(Math.abs(r3[0] - r2[0] - 21) <= 3, `${label}: then the page follows the finger (${(r3[0] - r2[0]).toFixed(1)} of 21)`);
     for (let i = 1; i <= 6; i++) { await p.mouse.move(mid[0] + 30 - i * 25, mid[1] - i * 20); await p.waitForTimeout(16); }
     await p.mouse.up(); await settle(p);
-    await p.click('#apCam [data-cam=out]', { timeout: 6000 }); await settle(p);
+    await p.click('#apPen [data-pa=zout]', { timeout: 6000 }); await settle(p);
     if (SHOTS && big) await shot(p, `${tag}-${theme}-sheet-free`);
     // tap a problem on the free page: it is focused
     const tgt = await p.evaluate(() => { const pg = AwsajPlayer.sheetPages(); const m = (AwsajPlayer.sheetMap || []).find(x => x.p === AwsajAplus.cam().pageAt().pg && x !== AwsajPlayer.nav.sheetQ()) || (AwsajPlayer.sheetMap || [])[0]; if (!m || !pg[m.p]) return null;
@@ -375,16 +375,12 @@ async function features(browser, slug, W, H, theme) {
     }
     // camera buttons
     const sc0 = await p.evaluate(() => AwsajAplus.cam().pageAt().pg);
-    await p.click('#apCam [data-cam=in]', { timeout: 6000 }); await settle(p);
-    ok((await st(p)).free, `${label}: ＋ zooms (free)`);
-    await p.click('#apCam [data-cam=page]', { timeout: 6000 }); await settle(p);
-    const pa = await p.evaluate(() => AwsajAplus.cam().pageAt());
-    if (pa.n > 1) {
-      const dir = pa.pg < pa.n - 1 ? 'down' : 'up';
-      await p.click(`#apCam [data-cam=${dir}]`, { timeout: 6000 }); await settle(p);
-      ok(await p.evaluate(() => AwsajAplus.cam().pageAt().pg) === pa.pg + (dir === 'down' ? 1 : -1), `${label}: page ${dir} from p. ${pa.pg + 1}`);
-    }
-    await p.click('#apCam [data-cam=focus]', { timeout: 6000 }); await settle(p);
+    // the pen rail's ＋ keeps the problem focused; Focus toggles: the whole page, then the problem again
+    await p.click('#apPen [data-pa=zin]', { timeout: 6000 }); await settle(p);
+    ok(!(await st(p)).free, `${label}: ＋ zooms, the problem stays focused`);
+    await p.click('#apPen [data-pa=focus]', { timeout: 6000 }); await settle(p);
+    ok((await st(p)).free, `${label}: Focus: the whole page`);
+    await p.click('#apPen [data-pa=focus]', { timeout: 6000 }); await settle(p);
     ok(!(await st(p)).free, `${label}: ⊙ focus again`);
     await V('sheet focus again');
     if (SHOTS && big) await shot(p, `${tag}-${theme}-sheet-focus`);
