@@ -84,10 +84,15 @@
     { id: 'mganswer', label: 'Magic answer', ic: 'scan-eye', el: pick('#apTeach [data-ink="answer"]', '#mgAns'), title: 'Magic answer: tap an answer box to reveal its answer. Tap again to hide it' },
     { id: 'answer', label: 'Show answer', ic: 'eye', el: pick('#apHdrAns', '#ansBtn'), title: 'Show the answer to the problem on screen (A)', cls: 'ans',
       avail: () => { const a = P().answer; return a ? !!a.has() : shown(pick('#apHdrAns', '#ansBtn')()); },
-      word: () => ansOn() ? 'Hide answer' : 'Show answer', icw: () => ansOn() ? 'eye-off' : 'eye' }
+      // it toggles (Tim, 6 Dec): pressed while answers show, "Hide answer" then; a lesson Warm-up shows one box per press
+      active: () => ansOn(), word: () => ansWord(), icw: () => ansOn() ? 'eye-off' : 'eye',
+      tip: () => ansOn() && !/^Answer \d/.test(ansWord()) ? 'Hide the answer (A)' : 'Show the answer to the problem on screen (A)' }
     // Tools is not on the bottom bar (Tim, 5 Dec, night): the tools stay in More, the guide's best tools and the lesson menu
   ];
-  const ansOn = () => { try { const a = P().answer; return !!(a && a.has() && a.shown()); } catch (e) { return false; } };
+  // a lesson Warm-up slide (warmans.js): the answers one box at a time
+  const warm = () => { try { return window.AwsajWarmAns && window.AwsajWarmAns.ready ? window.AwsajWarmAns.state() : []; } catch (e) { return []; } };
+  const ansOn = () => { const w = warm(); if (w.length) return w.some(Boolean); try { const a = P().answer; return !!(a && a.has() && a.shown()); } catch (e) { return false; } };
+  const ansWord = () => { const w = warm(), n = w.filter(Boolean).length; if (w.length) return n >= w.length ? 'Hide answer' : n ? `Answer ${n + 1} of ${w.length}` : 'Show answer'; return ansOn() ? 'Hide answer' : 'Show answer'; };
   const ITEMS = [
     // Writing
     { id: 'point', g: 'Writing', label: 'Pointer', ic: 'pointer', el: inkSel('point'), title: 'Pointer (Esc)' },
@@ -237,6 +242,7 @@
     if (onBar && !ok && b.classList.contains('pinned')) b.hidden = true; else b.hidden = false;
     b.classList.toggle('on', ok && active(it));
     b.setAttribute('aria-pressed', String(ok && active(it)));
+    if (it.tip) { const t = it.tip(); if (b.title !== t) { b.title = t; b.setAttribute('aria-label', t); } }
     if (it.word) { const w = b.querySelector('.sb-w'), nw = it.word(el); if (w && w.textContent !== nw) { w.textContent = nw; const s = b.querySelector('svg'); if (s && it.icw) s.outerHTML = icon(it.icw(el)); } }
     if (it.id !== 'count' && onBar && it.id === 'answer') b.hidden = false;
   }

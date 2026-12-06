@@ -440,6 +440,54 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     await s.context().close();
   }
 
+  /* ---------------- 9. Show answer toggles (Tim, 6 Dec): a press shows the answer (the button pressed, "Hide answer", its
+     tip "Hide the answer"), a second press hides it; another slide or page and back: hidden again. A lesson slide, a
+     warm-up paper, a homework key view, the PDF view and a Check box shown big; a lesson Warm-up shows a box per press. */
+  {
+    const T = 'Show answer toggles';
+    const st = p => p.evaluate(() => { const bt = document.querySelector('#sbar [data-sb=answer]'), a = window.AwsajPlayer.answer;
+      return { shown: !!(a && a.shown()), word: bt.textContent.trim(), pressed: bt.getAttribute('aria-pressed') === 'true' && bt.classList.contains('on'), tip: bt.title }; });
+    const press = async p => { await p.click('#sbar [data-sb=answer]'); await wait(400); return st(p); };
+    const away = async p => {
+      if (await p.evaluate(() => window.AwsajPlayer.nav.mode() === 'sheet')) {
+        await p.evaluate(() => { const M = window.AwsajPlayer.sheetMap, m = M[3]; window.AwsajPlayer.nav.sheet(M.find(x => x.p !== m.p)); }); await wait(1500);
+        await p.evaluate(() => window.AwsajPlayer.nav.sheet(window.AwsajPlayer.sheetMap[3])); await wait(1500);
+      } else {
+        const c = await p.evaluate(() => { const P = window.AwsajPlayer, c = P.slides.indexOf(document.querySelector('#stage section.on')); P.show(c + 1); return c; }); await wait(600);
+        await p.evaluate(c => window.AwsajPlayer.show(c), c); await wait(600);
+      }
+      return st(p);
+    };
+    const PLACES = [
+      ['a lesson slide', 'lessons/g2-compare-numbers-to-1000/index.html', p => p.evaluate(() => window.AwsajPlayer.show(window.AwsajPlayer.slides.findIndex(s => s.dataset.sec === 'We Do')))],
+      ['a warm-up paper', 'lessons/paper/?src=lessons/papers/g3-understand-the-whole/warmup-core.json', async p => { await p.keyboard.press('ArrowRight'); await wait(300); await p.keyboard.press('ArrowRight'); await wait(400); }],
+      ['a homework key view', 'lessons/paper/?src=lessons/papers/g3-understand-the-whole/homework-core.json&view=key', p => p.evaluate(() => window.AwsajPlayer.show(2))],
+      ['the PDF view', 'lessons/g2-compare-numbers-to-1000/index.html', async p => { await p.evaluate(() => window.AwsajPlayer.setMode('sheet')); await wait(3000); await p.evaluate(() => window.AwsajPlayer.nav.sheet(window.AwsajPlayer.sheetMap[3])); await wait(1500); }],
+      ['a Check box shown big', 'lessons/g1-calculate-with-money/index.html', async p => { await p.evaluate(() => window.AwsajPlayer.show(window.AwsajPlayer.slides.findIndex(s => s.dataset.sec === 'Check' && s.querySelector('.ccell')))); await wait(800);
+        await tap(p, await mid(p, '#stage section.on .ccell .ctxt')); await wait(500); }]];
+    for (const [where, url, prep] of PLACES) {
+      const p = await open(b, url); await prep(p); await wait(400);
+      const s0 = await st(p), s1 = await press(p), s2 = await press(p);
+      ok(!s0.shown && !s0.pressed && s0.word === 'Show answer', `${T} (${where}): starts hidden ${JSON.stringify(s0)}`);
+      ok(s1.shown && s1.pressed && s1.word === 'Hide answer' && /^Hide the answer/.test(s1.tip), `${T} (${where}): a press shows it, the button pressed and "Hide answer" ${JSON.stringify(s1)}`);
+      ok(!s2.shown && !s2.pressed && s2.word === 'Show answer' && /^Show the answer/.test(s2.tip), `${T} (${where}): a second press hides it ${JSON.stringify(s2)}`);
+      if (where !== 'a Check box shown big') {
+        await press(p); const s3 = await away(p);
+        ok(!s3.shown && !s3.pressed, `${T} (${where}): another ${where === 'the PDF view' ? 'page' : 'slide'} and back: hidden again ${JSON.stringify(s3)}`);
+      }
+      ok(!p.errs.length, `${T} (${where}): no page errors ${p.errs.join(' | ')}`);
+      await p.context().close();
+    }
+    // a lesson Warm-up: one box per press ("Answer 2 of 4" ...), then Hide answer hides them all
+    const w = await open(b, 'lessons/g2-compare-numbers-to-1000/index.html');
+    await w.evaluate(() => window.AwsajPlayer.show(window.AwsajPlayer.slides.findIndex(s => s.dataset.sec === 'Warm-up' && s.querySelector('.wcell')))); await wait(800);
+    const n = await w.evaluate(() => window.AwsajWarmAns.state().length), seq = [];
+    for (let k = 0; k <= n; k++) { const s = await press(w); seq.push(s.word + (s.pressed ? '*' : '') + ':' + (await w.evaluate(() => window.AwsajWarmAns.state().filter(Boolean).length))); }
+    const want = [...Array(n).keys()].map(k => (k + 1 < n ? `Answer ${k + 2} of ${n}` : 'Hide answer') + '*:' + (k + 1)).concat(['Show answer:0']);
+    ok(n > 1 && seq.join() === want.join(), `${T} (a lesson Warm-up): a box per press, then all hidden (${seq})`);
+    await w.context().close();
+  }
+
   await b.close();
   console.log(`draw_tools_test: ${passes} passed, ${fails} failed`);
   process.exit(fails ? 1 : 0);
