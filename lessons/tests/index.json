@@ -5485,7 +5485,7 @@
         "paper": "g4-multiplication-and-division-a/standard-pre.pdf",
         "key": "g4-multiplication-and-division-a/standard-pre-key.pdf",
         "items": 7,
-        "pages": 3
+        "pages": 4
        },
        "post": {
         "paper": "g4-multiplication-and-division-a/standard-post.pdf",
@@ -5512,7 +5512,7 @@
         "paper": "g4-multiplication-and-division-a/priority-pre.pdf",
         "key": "g4-multiplication-and-division-a/priority-pre-key.pdf",
         "items": 7,
-        "pages": 3
+        "pages": 4
        },
        "post": {
         "paper": "g4-multiplication-and-division-a/priority-post.pdf",
@@ -5538,13 +5538,13 @@
         "paper": "g4-multiplication-and-division-a/essential-pre.pdf",
         "key": "g4-multiplication-and-division-a/essential-pre-key.pdf",
         "items": 6,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g4-multiplication-and-division-a/essential-post.pdf",
         "key": "g4-multiplication-and-division-a/essential-post-key.pdf",
         "items": 6,
-        "pages": 2
+        "pages": 3
        }
       }
      }
@@ -8360,7 +8360,7 @@
       "paper": "rung-multiplication-division-operations-g4/rung-pre.pdf",
       "key": "rung-multiplication-division-operations-g4/rung-pre-key.pdf",
       "items": 8,
-      "pages": 3
+      "pages": 4
      },
      "post": {
       "paper": "rung-multiplication-division-operations-g4/rung-post.pdf",
@@ -9801,12 +9801,12 @@
      "A_key": "strand-counting-place-value/A-key.pdf",
      "A_html": "strand-counting-place-value/A.html",
      "A_key_html": "strand-counting-place-value/A-key.html",
-     "A_pages": 6,
+     "A_pages": 7,
      "B": "strand-counting-place-value/B.pdf",
      "B_key": "strand-counting-place-value/B-key.pdf",
      "B_html": "strand-counting-place-value/B.html",
      "B_key_html": "strand-counting-place-value/B-key.html",
-     "B_pages": 6,
+     "B_pages": 7,
      "images": "strand-counting-place-value/img/",
      "image_count": 40,
      "items": "strand-counting-place-value/items.json"

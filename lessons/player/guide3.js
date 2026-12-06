@@ -335,7 +335,8 @@
   }
   window.addEventListener('awsaj-class', () => sched());                   // Class setup (home page) or another tab changed it
   window.addEventListener('storage', e => { if (e.key === 'awsaj_class' || e.key === 'awsajPlayer:npSwitch' || e.key === KEY) sched(); });
-  const npOn = () => LS.get('awsajPlayer:npSwitch', 'on') !== 'off';
+  // Tim, 5 Dec (night): No writing access lives under More help; Settings turns it on as the default (shown with each problem)
+  const npOn = () => LS.get('awsajPlayer:npSwitch', 'off') === 'on';
   const EARLY = /^(PK|PK4|K|G1|G2)$/i.test(String((window.LESSON || {}).grade || ''));
   let groupPick = false, npNote = 0, cvNote = 0;
   /* PK4, K, G1, G2 (Tim, 5 Dec): the Concrete/visual access directions (the support card: Concrete (hands-on), Visual and
@@ -389,14 +390,15 @@
   }
   function supports(h) {
     const host = h && h.host, hasNp = !!(host && host.querySelector('.gnopencil, .np-strip, .gsi-np'));
-    const gs = groups(), npShow = npOn() && (EARLY || hasNp);
+    const gs = groups(), npShow = (npOn() || moreOpen) && (EARLY || hasNp), npIs = npOn();
     const lines = gs.map(g => [g, supLines(h, g)]).filter(x => x[1].length);
     if (!npShow && !lines.length && !npNote && !cvNote) return null;
     const el = document.createElement('div'); el.className = 'g3sup';
     let html = '<div class="g3sh">Supports</div>';
-    if (npShow) html += `<div class="g3np"><span class="g3np-i" aria-hidden="true">✋</span><span class="g3np-t"><b>No writing access</b><small>On: students point or use answer cards</small></span>` +
-      '<button type="button" class="g3sw" role="switch" aria-checked="true" aria-label="No writing access: on. Tap to turn it off" title="On. Tap to turn it off (Settings brings it back)"><span class="g3sw-k" aria-hidden="true"></span></button></div>';
-    else if (npNote) html += '<p class="g3npnote" role="status">No writing access is off. Turn it back on in Settings.</p>';
+    // the switch is "Always show": on = it shows with every problem; off = it waits under More help
+    if (npShow) html += `<div class="g3np${npIs ? '' : ' g3np-off'}"><span class="g3np-i" aria-hidden="true">✋</span><span class="g3np-t"><b>No writing access</b><small>Students point or use answer cards. ${npIs ? 'Pinned: shows with every problem' : 'Under More help. Pin it to show it with every problem'}</small></span>` +
+      `<button type="button" class="g3sw" role="switch" aria-checked="${npIs}" aria-label="No writing access, pin: ${npIs ? 'pinned. Tap to put it under More help' : 'not pinned. Tap to show it with every problem'}" title="${npIs ? 'Pinned: shows with every problem. Tap to unpin' : 'Pin: show with every problem'}"><span class="g3pin" aria-hidden="true">📌</span><span class="g3pin-t">${npIs ? 'Pinned' : 'Pin'}</span></button></div>`;
+    else if (npNote) html += '<p class="g3npnote" role="status">No writing access is off. It is still under More help; Settings brings it back.</p>';
     if (cvNote) html += '<p class="g3npnote" role="status">Concrete/visual access is closed. It is still under More help; Settings brings it back.</p>';
     const names = gs.map(g => GROUPS.find(G => G[0] === g)[1]);
     html += `<div class="g3grp">Your groups: <b>${esc(names.join(' · '))}</b> <button type="button" class="g3chg" aria-expanded="${groupPick}">(change)</button></div>`;
@@ -407,7 +409,7 @@
       html += `<div class="g3gl g3gl-${g}"><span class="g3gk">${G[1]}</span><span class="g3gt">${items[0]}</span></div>`; });
     el.innerHTML = html;
     const sw = el.querySelector('.g3sw');
-    if (sw) sw.onclick = () => { LS.set('awsajPlayer:npSwitch', 'off'); syncSettings(); npNote = setTimeout(() => { npNote = 0; render(); }, 5000); render(); };
+    if (sw) sw.onclick = () => { if (!npOn()) { setNp(true); return; } LS.set('awsajPlayer:npSwitch', null); syncSettings(); npNote = setTimeout(() => { npNote = 0; render(); }, 5000); render(); };
     el.querySelector('.g3chg').onclick = e => { e.stopPropagation(); groupPick = !groupPick; render(); };
     el.querySelectorAll('[data-grp]').forEach(i => i.onchange = () => {
       setGroups([...el.querySelectorAll('[data-grp]:checked')].map(x => x.dataset.grp)); render(); });
@@ -415,7 +417,7 @@
     return el;
   }
   // Settings: "No writing access in the Guide" (A+ #apSet sheet, classic ⚙ #dockMenu): brings the switch back
-  function setNp(on) { LS.set('awsajPlayer:npSwitch', on ? null : 'off'); clearTimeout(npNote); npNote = 0; syncSettings(); render(); }
+  function setNp(on) { LS.set('awsajPlayer:npSwitch', on ? 'on' : null); clearTimeout(npNote); npNote = 0; syncSettings(); render(); }
   function syncSettings() {
     const on = npOn();
     document.querySelectorAll('[data-g3np]').forEach(b => { if (b.type === 'checkbox') b.checked = on; else { b.setAttribute('aria-checked', on); b.classList.toggle('on', on); } });
@@ -426,7 +428,7 @@
     const ap = document.querySelector('#apSet .cols > div');
     if (ap && !document.querySelector('#apSet [data-g3np]')) {
       const sec = document.createElement('div'); sec.className = 'sec g3set';
-      sec.innerHTML = '<h4>Guide</h4><div class="ap-sw-row"><span><b>No writing access in the Guide</b><small>The one-tap switch under LOOK FOR. Off: it is hidden.</small></span>' +
+      sec.innerHTML = '<h4>Guide</h4><div class="ap-sw-row"><span><b>No writing access in the Guide</b><small>On: shows with each problem, under LOOK FOR. Off: under More help.</small></span>' +
         '<button type="button" class="ap-tg" role="switch" data-g3np aria-checked="false" aria-label="No writing access in the Guide"></button></div>';
       sec.querySelector('[data-g3np]').onclick = e => { e.stopPropagation(); setNp(!npOn()); };
       if (EARLY) { sec.insertAdjacentHTML('beforeend', '<div class="ap-sw-row"><span><b>Concrete/visual access in the Guide</b><small>With each problem (PK4 to G2). Off: under More help.</small></span>' +
@@ -455,6 +457,7 @@
     if (document.querySelector('#guide .gbest-top')) bits.push('Best tools');
     if (h && own(h.host, '.tws-step, .gblk.k-do').length) bits.push('Steps');
     if (h && h.host.querySelector('.gsplit, .gsupport, .gblk.k-acc') && !(cvOn() && cvCards(h.host).length)) bits.push('Concrete/visual');
+    if (h && !npOn() && (EARLY || h.host.querySelector('.gnopencil, .np-strip, .gsi-np'))) bits.push('No writing access');
     if (gb.querySelector('.gpart')) bits.push('This part');
     bits.push('Whole guide');
     return bits.join(' · ');

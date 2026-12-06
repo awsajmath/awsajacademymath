@@ -47,6 +47,7 @@ CSS4 = """
 .bar.sec-grade { color: #111; border-width: 0; }
 .bar .gdot { display: inline-block; font: 700 9pt Lexend, sans-serif; margin-left: 3mm; color: #333; }
 .scorestrip .sc { margin-right: 2.2mm; } .scorestrip .sbox { width: 8mm; }
+.cell > .vis, .cell > .pw > .vis { align-items: flex-start; } .cell > .vis { margin-top: 0; }
 """
 
 
