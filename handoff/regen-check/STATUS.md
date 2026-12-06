@@ -1,6 +1,6 @@
 # regen-check: STATUS
 
-Branch `regen-check`, merged with origin/batch-6dec (10b05a90b: main plus papers-fix, draw-tools, sequence-timeline and wr-preview). The per-problem buttons now use papers-fix's corner button (`lessons/player/probmenu.js`, one "Options" button per problem); its placement is kept as it is.
+Branch `regen-check`, merged with origin/main (3f2516bec, which now includes batch-6dec: papers-fix, draw-tools, sequence-timeline and wr-preview). The per-problem buttons now use papers-fix's corner button (`lessons/player/probmenu.js`, one "Options" button per problem); its placement is kept as it is.
 
 The audit, its counts and the fixes by cause are in `AUDIT.md`. The hits left after the fixes are in `hits.csv` (none, just the header row). The hits before the fixes are in `hits-before-by-type.csv`.
 
@@ -71,21 +71,23 @@ The audit, its counts and the fixes by cause are in `AUDIT.md`. The hits left af
 
 ## Tests
 
-All tests were run on the merge of this branch with origin/batch-6dec (10b05a90b), served with `python3 -m http.server`. Each one had 0 failures.
+All tests were run on the merge of this branch with origin/main (3f2516bec), served with `python3 -m http.server`. Each one had 0 failures.
 
 | Test | Result |
 |---|---|
 | menus | 110 passed |
 | lessonlist | 3,057 passed |
-| paper_player | 134 passed |
+| paper_player | 161 passed |
 | papers_land | 8,156 passed |
 | home | 167 passed |
-| guide_tabs | 660 passed |
-| probsteps | 242 passed |
+| guide_tabs | 693 passed |
+| probsteps | 270 passed |
 | fullscreen_link | 77 passed |
 | station_timer | 87 passed |
-| regen_buttons (extended) | 186 passed |
-| intervention_look | 88 passed |
+| regen_buttons (extended) | 222 passed |
+| intervention_look | 97 passed |
+| draw_tools | 80 passed |
+| sequence_timeline | 48 passed |
 | check_guide3.py | 935 lessons, 0 failures |
 | escape_scan_test.py | 4,229 pages, 0 failed |
 | publish.py --check | OK (0.88 of 1 GB) |
@@ -112,9 +114,9 @@ All tests were run on the merge of this branch with origin/batch-6dec (10b05a90b
 2. Whole set: a small "same" tag on boxes that did not change. Done (item 4).
 3. Practice pages: number lines print full size, fewer per page if needed. Done (item 6).
 4. No whole-set controls on the warm-up paper yet. Not added.
-5. Final design: the whole-set controls are one gear button, not a bar. Done on the lesson slide (item 4). The 3 tiny icons per problem (gear, Steps, Feedback) are the follow-up job, not done here.
+5. Final design: the whole-set controls are one gear button, not a bar. A first version is done on the lesson slide (item 4) and tested. Follow-up job: place it right after the 1 min / 2 min timer in the warm-up header once that header exists, and the 3 tiny icons per problem (gear, Steps, Feedback), not done here.
 6. A problem's menu has Practice (a new tab, printable, with a key), not Print. Checked (item 3).
-7. The whole set's Print: "Only these problems" or "Fill the page", each with its key. Done (item 4).
+7. The whole set's Print: "Only these problems" or "Fill the page", each with its key. A first version is done (item 4) and tested; the follow-up job can restyle it with the gear.
 
 ## Open questions
 
