@@ -575,3 +575,7 @@ Every Steps run and every rewrite uses this style: a goal line, one short action
   This replaces the single "Options" corner button from papers-fix.
 - **PDF / paper view (Tim, 6 Dec):** the same design applies there. The warm-up header gets the tiny gear after the timer for the whole set; every problem gets the same 3 tiny icons (gear, Steps, Feedback); tap a problem to magnify it. When the icons would cover the problem, they sit just outside the page beside it, labelled "Q n". None of it prints.
 - **Single-problem gear menu (Tim, 6 Dec):** no Print button. It has Practice, which builds a whole practice set from that problem type at the difficulty level currently shown. The set opens in a NEW TAB as a printable page with its answer key, which the teacher can print or save as PDF. Print belongs only to the whole-set warm-up gear.
+- **Print choices (Tim, 6 Dec):** printing the whole warm-up set from its gear opens a print page in a new tab that offers two choices:
+  1. "Only these problems": just the set's own problems, at the level shown;
+  2. "Fill the page": the set's problems first, then similar problems of the same types and levels until the page is full.
+  Both print with a matching answer key.
