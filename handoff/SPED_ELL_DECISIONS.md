@@ -545,3 +545,7 @@ Tim picked design A1 ("my facts" strip). It is run whole class for now:
 - No personal data.
 - The teacher marks each fact for the class. A fact counts as known when at least a set share of the class gets it right: 90% by default, changeable in Settings.
 - A class facts chart and a class progress bar replace the personal ones.
+
+## Teaching rewrite approved for word problems (Tim, 6 Dec)
+
+Tim approved the rewrite look (mockup rewrite-2) for word problems. The rewrite starts with G1-G3 word problems (G2 first), in batches, on branch rewrite-wordprob. Steps code is changed separately by the Steps job.
