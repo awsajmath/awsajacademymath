@@ -53,6 +53,19 @@ page counts).
 - `k-addsub10-standard-pre-p1-before/after.png`: Kindergarten.
 - `g2-opsalg-standard-pre-p1-tight-before/after.png`: a tight page: no room, pictures stay packed.
 
+## Tests (on the merge with origin/main e01cb1982, repo served with python3 -m http.server)
+
+| Test | Result |
+|---|---|
+| menus / lessonlist / paper_player / papers_land | 110/0, 3057/0, 161/0, 8156/0 |
+| home / guide_tabs / probsteps | 167/0, 693/0, 270/0 |
+| fullscreen_link / station_timer / regen_buttons | 77/0, 87/0, 222/0 |
+| check_guide3.py | 935 lessons, 21,352 slides: 0 failures |
+| escape_scan_test.py | 4,229 pages, 0 failed |
+| publish.py --check | OK (0.883 of 1 GB) |
+
+(station_timer and regen_buttons were run again on a second server: the first stopped at its time limit mid-run.)
+
 ## Questions for Tim
 1. On some PK4/K pages pictures are up to about 11 mm smaller than on main (the real header height and the chip
    line in narrow boxes). OK?
