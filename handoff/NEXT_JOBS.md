@@ -213,7 +213,7 @@ Tim OK'd the PK4/K assessment pictures up to 11 mm smaller.
 ### State at ~78% (6 Dec, before the 1 PM reset)
 On main 1f83b2204: steps-audit batch 3, textsize-dots (Aa text size + PDF circles), papers-fix-3.
 Next after the reset, in order:
-1. Full layout C on pen-sidebar (merge main first; fix fb2_feedback_test; run the full test list).
+1. Full layout C on pen-sidebar (merge main first; fix fb2_feedback_test; run the full test list). Tim: the Pen and Magic color flyouts both use the SAME two sliders, Size and Transparency, laid out the same way (same order, labels and style).
 2. Bug: an empty Supports card in the Guide (Tim's screenshot: Guide D, Sheet page 1, Facts, Q4, "The missing part is 9", ELL + Tier 2-3). Not reproduced in g1-count-on-to-120/warmup-core. Suspect cvDecorate: a gsupport card with no Concrete/Visual H5 has every line hidden; leave such cards under More help.
 3. Bug: the focus frame is offset on the K Homework sheet (Q6 "How many more in row B?"); the frame drops ~30 px when the page is zoomed or scrolled sideways. The frame must track the problem rect; add a bigview_test check.
 4. Page numbers style B (number only, no "of N").
