@@ -212,6 +212,8 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
       await tap(p, qw);
       const nt = await p.evaluate(L => (document.querySelector(L + ' [data-mg=note]') || {}).textContent || '', L);
       ok(/^Answer: \S/.test(nt), `${T}: Steps: Magic answer shows the answer (${nt}) at ${await at(qw)} mode ${await p.evaluate(() => window.AwsajMagic.mode())}`);
+      const qwid = await p.evaluate(L => { const q = document.querySelector(L + ' .ps-qt'); return q ? Math.round(q.getBoundingClientRect().width) : 999; }, L);
+      ok(qwid > 300, `${T}: Steps: the problem's words keep their width (${qwid} px)`);
       await tap(p, qw);
       ok(await p.evaluate(L => !document.querySelector(L + ' [data-mg=note]'), L), `${T}: Steps: tapped again, it hides`);
     } else ok(false, `${T}: Steps: the problem's words`);

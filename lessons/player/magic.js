@@ -818,8 +818,11 @@
     const a = stepsAnswer();
     if (!a) { toast('No answer is stored for this problem.'); return true; }
     if (box) { showSlot(box, a); push(ctx, act(() => box.isConnected, () => hideSlot(box))); return true; }
-    const q = ctx.root.querySelector('.ps-q') || ctx.root.querySelector('.ps-scroll') || ctx.root;
-    const n = document.createElement('div'); n.className = 'mg-note'; n.dataset.mg = 'note'; n.textContent = 'Answer: ' + a; q.appendChild(n);
+    // under the problem's words (its own line, so the words keep their width)
+    const q = ctx.root.querySelector('.ps-q'), sc = ctx.root.querySelector('.ps-scroll') || ctx.root;
+    const n = document.createElement('div'); n.className = 'mg-note'; n.dataset.mg = 'note'; n.textContent = 'Answer: ' + a;
+    n.style.cssText = 'padding:0 .8em;font-size:var(--psf,28px)';
+    if (q) q.after(n); else sc.prepend(n);
     push(ctx, act(() => n.isConnected, () => n.remove()));
     return true;
   }
