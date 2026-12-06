@@ -197,7 +197,7 @@
     let bootQuiet = 0;
     function save() {
       if (quiet || restoring) return;
-      LS.set(KEY, { tabs: S.tabs.filter(t => isTool(t.id) && !/^tool:p-pc-/.test(t.id)).map(t => { const w = W[kOf(t.id)]; return w && w.el && w.el._tool ? { id: t.id, k: w.k, cfg: w.el._tool.cfg || null, where: w.where, tucked: !!w.tucked } : null; }).filter(Boolean),
+      LS.set(KEY, { tabs: S.tabs.filter(t => isTool(t.id) && !/^tool:p-pc-/.test(t.id)).map(t => { const w = W[kOf(t.id)]; return w && w.el && w.el._tool ? { id: t.id, k: w.k, cfg: w.el._tool.cfg || null, where: w.where, tucked: !!w.tucked, auto: w.el.dataset.tkAuto === '1' } : null; }).filter(Boolean),
         active: S.active, collapsed: S.collapsed, width: S.width, view, two: S.two, width2: S.width2 });
     }
     const isTool = id => !!id && id.startsWith('tool:'), kOf = id => id.slice(5);
@@ -1269,6 +1269,7 @@
       // already open with no set-up: show it (the player would close it)
       const open = Object.values(W).find(w => w.k === k && w.el.isConnected);
       if (open && !c) {
+        if (!o.auto && open.el.dataset.tkAuto) { delete open.el.dataset.tkAuto; save(); }    // the teacher clicked it: it is theirs now, kept at the next problem
         if (isOut(open)) { open.el.classList.remove('ap-pulse'); void open.el.offsetWidth; open.el.classList.add('ap-pulse'); }
         else if (open.tucked) sendOut(open.id);           // it came in from its place: back out there
         else activate('tool:' + open.id);
@@ -1652,6 +1653,8 @@
         const k = t.k; if (!TOOLS[k]) return;
         if (t.where === 'stage') LS.set('place:' + k, 'stage'); else if (t.where === 'float') LS.set('place:' + k, 'float'); else if (t.where === 'overlay') LS.set('place:' + k, 'overlay'); else LS.set('place:' + k, 'tab');
         try { TOOLS[k][1](t.cfg || undefined); } catch (e) { }
+        // a tool the player opened for the problem stays the player's: the next problem replaces it (tk.js problemChanged)
+        const pe = t.auto && document.getElementById(kOf(t.id)); if (pe) pe.dataset.tkAuto = '1';
         const w = Object.values(W).find(x => x.k === k); if (w && t.tucked && w.where === 'tab') w.tucked = true;
       });
       restoring = false; bootQuiet = performance.now() + 2500;
