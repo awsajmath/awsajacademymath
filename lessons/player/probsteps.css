@@ -146,3 +146,7 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-notes .ps-note.ps-fold{display:none}
 .ps-foldnote{list-style:none;padding:.05em .5em;color:var(--done,#5F6B7A);font-size:calc(var(--psf) * .7)}
 .ps-notes .ps-why.ps-whyoff{display:none}
+.ps-layer.ps-side.ps-cardsm .ps-cardpic .ps-qpic,.ps-layer.ps-side.ps-cardsm .ps-cardpic svg.ps-qpic{max-height:calc(var(--psf) * 3)}
+.ps-layer.ps-side.ps-cardoff .ps-cardpic{display:none}
+.ps-layer.ps-side.ps-cardoff .ps-scroll .ps-notes{grid-row:2 / 4}
+.ps-notes.ps-small .ps-note.ps-now{font-size:calc(var(--psf) * .68)}

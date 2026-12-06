@@ -2577,7 +2577,8 @@
     if (st.box.classList.contains('ps-side')) {
       const nl = sc.querySelector('.ps-notes'), note = nl && nl.querySelector('.ps-note.ps-now'); if (!note) return;
       // no room for every step: the earlier steps become one-liners (the goal line and this step stay whole)
-      nl.classList.remove('ps-tight'); nl.querySelectorAll('.ps-fold').forEach(x => x.classList.remove('ps-fold')); const fl = nl.querySelector('.ps-foldnote'); if (fl) fl.remove();
+      st.box.classList.remove('ps-cardsm', 'ps-cardoff');
+      nl.classList.remove('ps-tight', 'ps-small'); nl.querySelectorAll('.ps-fold').forEach(x => x.classList.remove('ps-fold')); const fl = nl.querySelector('.ps-foldnote'); if (fl) fl.remove();
       if (nl.scrollHeight > nl.clientHeight + 1) {
         nl.classList.add('ps-tight');
         // still no room: the first steps fold into one line ("Steps 1 to 3 done"), so nothing is cut under the goal line
@@ -2586,9 +2587,15 @@
           const li = document.createElement('li'); li.className = 'ps-foldnote'; const g = nl.querySelector('.ps-goal'); g ? g.after(li) : nl.prepend(li);
           while (n < was.length && nl.scrollHeight > nl.clientHeight + 1) { was[n].classList.add('ps-fold'); n++; li.textContent = n === 1 ? 'Step 1 done.' : `Steps 1 to ${n} done.`; }
         }
-        // still no room: the Why line gives way (it is also the last step's ASK in the Guide)
-        const fl1 = nl.querySelector('.ps-foldnote'); if (fl1 && nl.scrollHeight > nl.clientHeight + 1) fl1.remove();
-        const wy0 = nl.querySelector('.ps-why'); if (wy0) wy0.classList.toggle('ps-whyoff', nl.scrollHeight > nl.clientHeight + 1);
+        // still no room: the card's picture beside the steps gets smaller, then gives way (the drawing shows the problem)
+        const over = () => nl.scrollHeight > nl.clientHeight + 1;
+        if (over()) st.box.classList.add('ps-cardsm');
+        if (over()) st.box.classList.add('ps-cardoff');
+        // still no room: the fold line, then the Why line give way (the Why is also the last step's ASK in the Guide)
+        const fl1 = nl.querySelector('.ps-foldnote'); if (fl1 && over()) fl1.remove();
+        const wy0 = nl.querySelector('.ps-why'); if (wy0) wy0.classList.toggle('ps-whyoff', over());
+        // a very long step: its words a size smaller
+        if (over() || (wy0 && wy0.classList.contains('ps-whyoff'))) { nl.classList.add('ps-small'); if (wy0) { wy0.classList.remove('ps-whyoff'); wy0.classList.toggle('ps-whyoff', over()); } }
       }
       const kk = stageScale(nl) || 1, a = nl.getBoundingClientRect(), b = note.getBoundingClientRect(), wy = nl.querySelector('.ps-why'), e = wy ? wy.getBoundingClientRect() : b;
       const gl = nl.querySelector('.ps-goal'), top = a.top + (gl ? gl.getBoundingClientRect().height : 0);   // under the goal line (it stays at the top)
@@ -2602,6 +2609,8 @@
     const note = sc.querySelector('.ps-note.ps-now'), vis = sc.querySelector('.ps-part.ps-cur') || sc.querySelector('.ps-part:last-child');
     if (!note) return;
     const k = stageScale(sc) || 1, sr = sc.getBoundingClientRect();
+    // a last step too tall for the room with its Why line: the Why line gives way (it is also the step's ASK in the Guide)
+    const wyN = note.querySelector('.ps-why'); if (wyN) { wyN.classList.remove('ps-whyoff'); if (note.getBoundingClientRect().height / k > sc.clientHeight - 8) wyN.classList.add('ps-whyoff'); }
     const top = (vis ? Math.min(vis.getBoundingClientRect().top, note.getBoundingClientRect().top) : note.getBoundingClientRect().top), botN = note.getBoundingClientRect().bottom, botW = Math.max(botN, (sc.querySelector('.ps-why') || note).getBoundingClientRect().bottom), bot = (botW - top) / k <= sc.clientHeight - 8 ? botW : botN;
     const relTop = (top - sr.top) / k + sc.scrollTop, relBot = (bot - sr.top) / k + sc.scrollTop, h = sc.clientHeight;
     let want = sc.scrollTop;

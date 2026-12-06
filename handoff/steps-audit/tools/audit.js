@@ -42,7 +42,7 @@ const RUN = async ([q, vw]) => {
     if (k > 1) { A.next(); await raf(); await wait(vw > 1500 ? 30 : 30); }
     const st = A.state(), parts = box.querySelector('.ps-parts'), cur = parts.querySelector('.ps-part.ps-cur') || parts.querySelector('.ps-part:last-child');
     const svgs = [...parts.querySelectorAll('.ps-vis > svg')], svg = cur ? cur.querySelector('.ps-vis > svg') : svgs[0];
-    const texts = [...parts.querySelectorAll('svg text')].map(t => t.textContent.trim()).filter(Boolean);
+    const texts = [...parts.querySelectorAll('svg text')].filter(t => !t.classList.contains('ps-ctxl')).map(t => t.textContent.trim()).filter(Boolean);   // not the small context labels of a number line
     const allEls = svg ? [...svg.querySelectorAll('*')] : [];
     const fills = allEls.map(e => (e.getAttribute('fill') || '').toLowerCase());
     const grey = fills.filter(f => f === '#b8c2cf' || f === '#eee' || f === '#eeeeee').length;

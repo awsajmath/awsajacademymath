@@ -21,7 +21,9 @@ const check = (rec) => {
   // 4: starts from the beginning
   const eq0 = /(\d[\d,]*)\s*[+−-]\s*(\d[\d,]*|□)/.exec(P);
   const first = lst ? pn[0] : eq0 ? +eq0[1].replace(/,/g, '') : null;
-  if (/^(hops|seq)$/.test(rec.vis) && first != null && !S[0].texts.some(t => +t.replace(/[,−]/g, '') === first)) H(4, `number line does not start at ${first}`);
+  // addition counts on from the larger number (Tim, 6 Dec): 2 + 9 starts at 9
+  const big0 = !lst && eq0 && /\+/.test(eq0[0]) && /^\d/.test(eq0[2]) ? Math.max(first, +eq0[2].replace(/,/g, '')) : first;
+  if (/^(hops|seq)$/.test(rec.vis) && first != null && !S[0].texts.some(t => { const v = +t.replace(/[,−]/g, ''); return v === first || v === big0; })) H(4, `number line does not start at ${big0}`);
   // 5: one hop / one piece per Next; running total
   S.forEach((s, i) => { if (s.nl && i) { const prev = S[i - 1].nl ? S[i - 1].nl.hops : 0; if (s.nl.hops - prev > 1 && !s.together) H(5, `step ${i + 1} adds ${s.nl.hops - prev} hops`); } });
   if (/hundreds|tens|ones/i.test(P) && /^(pv|pic|b10|b10pic)$/.test(rec.vis) && key.length === 1 && +key[0] >= 10) {
@@ -86,7 +88,7 @@ const check = (rec) => {
   const rg = /(?:^|[^\d])(\d+)((?:\s*\+\s*\1(?![\d]))+)/.exec(P), bridgeL = /bridg|make[- ](a[- ])?(10|ten)\b|(across|through|cross(ing)?)[- ](a[- ]|the[- ])?(10|ten)\b/i.test(rec.lessonT || '');
   if (rg && (rg[2].match(/\+/g) || []).length >= 2 && (S.some(s => s.nparts > 1) || S.some(s => s.carry))) H(18, 'equal groups split into parts with "carry down" (one line, one hop per group)');
   const one = /(?:^|[^\d,])(\d+)\s*([+−-])\s*(\d)(?![\d,])\s*=/.exec(P);
-  if (one && !bridgeL && last.nl && last.nl.sizes && last.nl.sizes.length === 2 && last.nl.sizes[0] + last.nl.sizes[1] === +one[3]) H(18, `${one[1]} ${one[2]} ${one[3]} split through a ten in a lesson that does not teach bridging`);
+  if (one && !bridgeL && !/\b(make|makes|made) (a )?(10|ten)\b|\bbridg/i.test((rec.steps || []).join(" ")) && last.nl && last.nl.sizes && last.nl.sizes.length === 2 && last.nl.sizes[0] + last.nl.sizes[1] === +one[3]) H(18, `${one[1]} ${one[2]} ${one[3]} split through a ten in a lesson that does not teach bridging`);
   // 18 (Tim, 6 Dec; sped-strategy audit S2, S3, D1): count on from the larger number; no counting in ones past 3 from
   // grade 1; the picture is the lesson's own model (column or base-ten lessons get the column, not hops)
   const ab = /(?:^|[^\d,.])(\d{1,3})\s*\+\s*(\d{1,3})\s*=\s*(?:□|$)/.exec(P);

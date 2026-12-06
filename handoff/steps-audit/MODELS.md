@@ -191,6 +191,12 @@ Worked example for adding fractions (the house model above): goal "We find: 1/3 
 - [ ] Count the shaded parts, one per Next: the numerator.
 - [ ] Write the fraction; "So 3 quarters of the shape is shaded."
 
+## Fraction of an amount (1/4 of 16): next batch (Tim, 6 Dec)
+
+- [ ] Goal: "We find: 1/4 of 16".
+- [ ] A double bar: 16 on the top bar; under it the bar cut into 4 equal parts, each saying 4; one part highlighted (gold, then green). Or a circle cut into 4 equal parts with the 16 shared out.
+- [ ] Steps: look at the denominator: 4; split 16 into 4 equal parts; each part is 4; 1 part is 4; [Why?] Point to 1 of the 4 parts.
+
 ## Same amount? Equal parts of two wholes, equivalent shares (`amount`)
 
 Built in batch 2, on the card's own two shapes (Tim's spec, 5 Dec; g2-understand-the-whole wedo-2).
