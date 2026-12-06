@@ -602,3 +602,9 @@ In every problem box (slides, warm-ups, Checks and the big view), the picture ta
 - Text size: an "Aa" slider (100-160%) on the right panel, one setting for all lessons.
 - PDF progress: the top lesson nav circles. Focus = current ring, earlier = done, ink = done for that one and all before it, tapping a circle focuses its problem.
 - Printed student pages: page number = big white number in a blue circle, bottom right, number only, no "of N" (style B).
+
+## Rule: check every fix across the curriculum (Tim, 6 Dec)
+Whenever a bug or problem is found, fix the root cause. Then SPOT-CHECK the same issue across the curriculum in all its forms before calling it done:
+- every grade, PK4 to G5, and intervention;
+- every form: lesson slides, the sheet/PDF view, papers (warm-up, practice, homework, exit), assessments and keys, the big view, the Guide, and Steps.
+Spot-check a sample from each grade and each form (not only the example Tim showed). Report what was checked and the counts before and after. Keep any scan tool in lessons/_kit/handoff/team/tests/ so it can be re-run.

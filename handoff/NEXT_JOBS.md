@@ -220,3 +220,9 @@ Next after the reset, in order:
 5. The assessment key overflow on g4-fractions-a pre keys page 2 (pictures are not the cause).
 6. Small pictures: Check (49) and Learn (41) boxes.
 7. The Steps full pass, G1-G3 first, waits for Tim's go; plus the bar model for word problems, skip-count multiplication, DMSB division and fractions of an amount.
+
+## Rule: check every fix across the curriculum (Tim, 6 Dec)
+Whenever a bug or problem is found, fix the root cause. Then SPOT-CHECK the same issue across the curriculum in all its forms before calling it done:
+- every grade, PK4 to G5, and intervention;
+- every form: lesson slides, the sheet/PDF view, papers (warm-up, practice, homework, exit), assessments and keys, the big view, the Guide, and Steps.
+Spot-check a sample from each grade and each form (not only the example Tim showed). Report what was checked and the counts before and after. Keep any scan tool in lessons/_kit/handoff/team/tests/ so it can be re-run.
