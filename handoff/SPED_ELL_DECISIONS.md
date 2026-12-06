@@ -486,3 +486,17 @@ When a problem asks whether two shaded parts are the same amount, Steps shows th
 - **Main idea:** the Steps and visuals drive at the problem's main question, the idea the lesson teaches. The first step says what we are finding or deciding. The last step answers in the problem's own words and ties back to the idea.
 - **Atomized:** one small thinking move per step, with no skipped reasoning. For example, a fraction run goes: name the whole, check the parts are equal, count the parts, count the shaded parts, write the fraction. There is no jump from the picture straight to the answer, and no padding.
 - Each model's step sequence is written in MODELS.md, and the audit checks every run against it.
+
+## Pedagogy source for the whole site (Tim, 6 Dec)
+
+handoff/pedagogy/Atomisation_Lesson_Planner_V20.md holds the pedagogy every explanation, demonstration (visual and words) and support on the site follows. Follow its PEDAGOGY, not its lesson make-up: skip its T1-T6/S1-S5 page set, time budget, colour system and HTML. Key rules:
+- ELL/SPED students 1 to 3 years behind are the baseline.
+- Atomisation: one atom per step (Boulton; Barton).
+- Rosenshine, cognitive load (no split attention), dual coding (a visual with every worked example), CRA, faded worked examples, self-explanation.
+- Instructions have one action verb per line and at most 8 words.
+- Vocabulary is shown visually first.
+- Sentence frames don't give away the answer.
+- No idioms.
+- Work from the K-5 misconceptions list.
+- The word problem routine is Read, Circle, Draw, Write, Solve.
+The strategy audit checks both the Steps wording and the Steps demonstrations against it.
