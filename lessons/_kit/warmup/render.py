@@ -625,6 +625,41 @@ def _item(n, c, slug, kind):
     return it
 
 
+# the optional extra page (Tim, 6 Dec): a homework or warm-up that cannot fit one page at its smallest moves its last
+# question or questions to "Page 2: extra (optional)", with its own score and key, so the main paper is one page.
+# extra_page.json: {"<slug>|homework|Core": <how many of the last questions>}, set from the print audit (pack_audit.js).
+EXTRA_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'extra_page.json')
+
+
+def extra_page(P, k):
+    """Move the paper's last k questions (never a fluency row) into sections marked "extra": true, each under its own
+    section title (the paper player prints them on their own page). Returns P."""
+    secs = []
+    for s in P['sections']:      # already split: put them back first
+        if s.get('extra') and secs and secs[-1]['title'] == s['title']: secs[-1]['items'].extend(s['items'])
+        else: secs.append({k2: v for k2, v in s.items() if k2 != 'extra'})
+    moved = []
+    for s in reversed(secs):
+        while s['items'] and len(moved) < k and 'fluency' not in s['items'][-1]:
+            moved.insert(0, (s['title'], s.get('color'), s['items'].pop()))
+        if len(moved) >= k or (s['items'] and 'fluency' in s['items'][-1]):
+            break
+    out = [s for s in secs if s['items']]
+    for t, c, it in moved:
+        if out and out[-1].get('extra') and out[-1]['title'] == t: out[-1]['items'].append(it)
+        else: out.append({'title': t, 'color': c, 'extra': True, 'items': [it]})
+    P['sections'] = out
+    return P
+
+
+def extra_count(slug, kind, level):
+    try:
+        with open(EXTRA_FILE) as f: E = json.load(f)
+    except (OSError, ValueError):
+        return 0
+    return int(E.get(f'{slug}|{"warmup" if kind == "warm-up" else "homework"}|{level}', 0))
+
+
 def paper_json(kind, X, slug):
     """The paper player's generic shape (handoff/assessment-player/PAPER_ITEM_FORMAT.md, awsaj-paper/1)."""
     n = 0
@@ -655,11 +690,12 @@ def paper_json(kind, X, slug):
                 'access': 'Point, say or write: every answer counts.',
                 'going_over': 'Show answer for parts 2 and 3; reteach a missed prerequisite in the next warm-up.',
                 'next': ['Homework is optional: record nothing.']})
-    return {'format': 'awsaj-paper/1',
-            'paper': {'kind': kind, 'title': 'Warm-up' if kind == 'warm-up' else 'Homework', 'subtitle': f'{X["title"]} · {X["level"]}',
-                      'grade': X['grade'], 'level': X['level'], 'html': base, 'minutes': 5 if kind == 'warm-up' else 15,
-                      'fluency_week': X['week'], 'teacher': teacher},
-            'sections': sections}
+    P = {'format': 'awsaj-paper/1',
+         'paper': {'kind': kind, 'title': 'Warm-up' if kind == 'warm-up' else 'Homework', 'subtitle': f'{X["title"]} · {X["level"]}',
+                   'grade': X['grade'], 'level': X['level'], 'html': base, 'minutes': 5 if kind == 'warm-up' else 15,
+                   'fluency_week': X['week'], 'teacher': teacher},
+         'sections': sections}
+    return extra_page(P, extra_count(slug, kind, X['level']))
 
 
 # US spelling (handoff rules) for text the papers print; many lesson titles keep UK spelling ("Recognise a half"), and
