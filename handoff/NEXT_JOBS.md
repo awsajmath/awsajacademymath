@@ -140,3 +140,4 @@ Start from near zero. Add these strands to coverage.py, build generators, same m
   2. Merge the tested branches: batch-6dec, regen-check, assess-space-2, papers-fix-3, steps-audit and rewrite-wordprob.
   3. Ask Tim to pick a whole-set bar design: C1, C2 or C3 (mockups on branch mockups-teach).
   4. Build the A1 whole-class fact routine.
+- First job after the break: the warm-up and problem buttons in their final design (SPED_ELL_DECISIONS.md "Warm-up and problem buttons, final design"). Change probmenu.js from one Options button to the 3 tiny icons; add the warm-up header gear and tap-to-magnify; build the A1-class fact routine.

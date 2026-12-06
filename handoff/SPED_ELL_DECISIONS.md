@@ -562,3 +562,14 @@ Tim likes this example (fractions mockup):
   5. [Why?] Point to the 2 sixths in 1 third.
 
 Every Steps run and every rewrite uses this style: a goal line, one short action per numbered step, stacked fractions, and a Why pill on the last step.
+
+## Warm-up and problem buttons, final design (Tim, 6 Dec)
+
+- **Fact routine:** A1-class is approved: whole class, an optional 1/2 minute timer, the teacher marks each fact, a 90% threshold, and a class chart.
+- **Whole-set controls:** instead of the C1-C3 bars, use one tiny icon button (a gear) right after the timer and its 1 min / 2 min choice, on the right of the warm-up header. It opens Easier, Regenerate (Same), Harder, Print, back to Lesson, and so on. "Same" tags still mark boxes that did not change.
+- **Magnify:** tap a problem (not its icons) to open it big and centred, with arrows for next/previous and Esc or × to go back. This only works in the pointer mode, not while Pen or Magic color is on.
+- **On EVERY problem everywhere** (slides, sheets, papers, PDF and the magnified view): exactly 3 tiny icons in the top-right corner, the size of today's small feedback box:
+  1. ⚙ Settings: Easier, Regenerate, Harder, Practice, Answer and the other options;
+  2. Steps;
+  3. Feedback.
+  This replaces the single "Options" corner button from papers-fix.
