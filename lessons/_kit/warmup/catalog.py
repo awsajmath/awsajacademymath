@@ -58,7 +58,7 @@ def _infer_strand(title, ccss, grade):
              (r'fraction|half|halves|quarter|third|decimal|percent|tenths|hundredths|equivalen', 'Fractions, Decimals and Percentages'),
              (r'shape|symmetr|angle|line|turn|position|direction|coordinat|2d|3d|cube|cuboid|sphere|cylinder|cone|'
               r'pyramid|prism|polygon|triangle|quadrilateral|circle|square|rectangle|translation|reflect|pattern', 'Geometry'),
-             (r'multipl|divi|times table|group|share|array|factor|prime|square number|cube number|lots of|double|halve', 'Multiplication, Division, Operations'),
+             (r'multipl|divi|times table|group|share|array|factor|prime|square number|cube number|groups of|double|halve', 'Multiplication, Division, Operations'),
              (r'add|subtract|plus|minus|bond|sum|difference|inverse|fact famil|more than|less than|word problem', 'Addition and Subtraction'),
              (r'count|number|place value|round|compare|order|digit|partition|ten|hundred|thousand|million', 'Counting and Place Value')]
     for pat, s in rules:

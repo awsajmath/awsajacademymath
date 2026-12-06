@@ -152,7 +152,7 @@ attach(L, {
         N("In this problem we read one box.", "Row Banana, column Class 2: 8.", ["1. Find Banana.", "2. Find Class 2.", "3. Read the box."], "Frame: “8 children chose banana.”",
           "Use 2 strips.", "Reading 3. Response: “Class 2 is the second column.”", tell="“Read both labels.”", tools=[{"k": "datatable", "cols": ["Class 1", "Class 2"], "rows": ["Apple", "Banana"], "data": [[7, 5], [3, 8]]}, NL(0, 10)]),
         N("In this problem we find a total.", "Apple row: 7 + 5 = 12.", ["1. Find the Apple row.", "2. Add the boxes."], "Frame: “The total for Apple is 12.”",
-          "Count on 5 from 7.", "Writing 7. Response: “Add the whole row.”", tell="“Total: add the row.”", tools=[{"k": "datatable", "cols": ["Class 1", "Class 2"], "rows": ["Apple", "Banana"], "data": [[7, 5], [3, 8]], "totals": "rows", "hideTotals": True}, NL(0, 15)]),
+          "Count on 5 from 7.", "Writing 7. Response: “Add the whole row.”", tell="“Put together the row: add.”", tools=[{"k": "datatable", "cols": ["Class 1", "Class 2"], "rows": ["Apple", "Banana"], "data": [[7, 5], [3, 8]], "totals": "rows", "hideTotals": True}, NL(0, 15)]),
         N("In this problem we complete a table.", "Walk total 6 + 4 = 10. Bus Class A: 8 − 5 = 3.", ["1. Add the Walk row.", "2. Bus: total minus the part.", "3. Write both."],
           "Frame: “The missing number is 3 because 3 + 5 = 8.”", "Use a part-whole model for Bus.", "Writing 13 for Bus. Response: “The total is the whole.”",
           tell="“Some boxes add. Some boxes take away.”", tools=[{"k": "datatable", "cols": ["Class A", "Class B"], "rows": ["Walk", "Bus"], "data": [[6, 4], ["", 5]], "totals": "rows", "hideTotals": True}, PW(8, 5)]),

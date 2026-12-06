@@ -220,7 +220,7 @@ def _d50(v, what):
 
 sup(L, {
     "prereq": [
-        S(["Put a counter on 0 on a number line in 10s.", "Hop in 10s to the arrow: 10, 20 ... 60."], ["Draw the line. Write the missing 10s under the marks."],
+        S(["Put a counter on 0 on a number line in 10s.", "Jump in 10s to the arrow: 10, 20 ... 60."], ["Draw the line. Write the missing 10s under the marks."],
           "“Each jump is 10. Count the jumps.”", [NLn(0, 100, 10, marks=[60])]),
         S(["Lay out 50 dh coins (or bags of 50 g) one at a time.", "Count on: 100, 150, 200, 250, 300."], ["Draw jumps of 50 on a number line from 100."],
           "“Each jump is 50.”", [NLn(0, 300, 50, marks=[250, 300])]),

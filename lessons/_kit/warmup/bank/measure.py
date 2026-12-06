@@ -349,7 +349,7 @@ def units_us(g, lv, rng, title=''):
     return mk('units_us', g, lv, p, dig(ans, b), calc=dict(k=k, a=a), read=p.replace('?', 'how many').replace('=', 'equals'),
               mistakes=f'{k * 10}: thought 1 {a} is 10 {b}.', say=f'1 {a} is {f} {b}.', stuck=f'Lay {k} rulers end to end and count the {b}.',
               ell=f'Say: "1 {a} equals {f} {b}."', tier2='Use rulers and a yard stick to show it.',
-              steps=[(f'1 {a} = {f} {b}.', str(f)), (f'{k} lots of {f}.', f'{k} × {f} = {ans}'), (f'{p.split("=")[0].strip()} = {ans} {b}.', f'{ans} {b}')], focus=False)
+              steps=[(f'1 {a} = {f} {b}.', str(f)), (f'{k} groups of {f}.', f'{k} × {f} = {ans}'), (f'{p.split("=")[0].strip()} = {ans} {b}.', f'{ans} {b}')], focus=False)
 
 
 def _conv(skill, g, lv, rng, big_u, small_u, k_, pic_fn, money=False):
@@ -364,7 +364,7 @@ def _conv(skill, g, lv, rng, big_u, small_u, k_, pic_fn, money=False):
                   mistakes=f'{k}: did not change the unit. {k * 10}: used 10 {small_u}, not {k_:,}.',
                   say=f'1 {big_u} is {k_:,} {small_u}. Count in {k_:,}s.', stuck=f'Count the bars: {k_:,}, {2 * k_:,} …',
                   ell=f'Say: "1 {big_u} equals {k_:,} {small_u}."', tier2=f'Show 1 {big_u} with real objects; count {k_:,}s.',
-                  steps=[(f'1 {big_u} = {k_:,} {small_u}.', s(k_)), (f'Count {k} lots of {k_:,}.', ', '.join(f'{k_ * i:,}' for i in range(1, k + 1))),
+                  steps=[(f'1 {big_u} = {k_:,} {small_u}.', s(k_)), (f'Count {k} groups of {k_:,}.', ', '.join(f'{k_ * i:,}' for i in range(1, k + 1))),
                          (f'{q(k)} = {k * k_:,} {small_u}.', s(k * k_))], min_h=22)
     form = rng.choice(['mixed', 'back'])
     k = rng.randint(1, 4)
@@ -514,7 +514,7 @@ def mult_len(g, lv, rng, title=''):
     pic = D.strips(n, e) if sup(lv) else ''
     p = f'{n} ribbons of {e} cm: how long in all?'
     return mk('mult_len', g, lv, p, dig(n * e, 'cm'), pic, calc=dict(n=n, e=e), read=f'Each ribbon is {e} cm long. How long are {n} ribbons?',
-              mistakes=f'{n + e}: added {n} and {e}. {(n - 1) * e}: counted one ribbon too few.', say=f'{n} lots of {e} cm: {n} × {e}.',
+              mistakes=f'{n + e}: added {n} and {e}. {(n - 1) * e}: counted one ribbon too few.', say=f'{n} groups of {e} cm: {n} × {e}.',
               stuck=f'Count in {e}s, one ribbon at a time.', ell=f'Say: "{n} times {e} equals {n * e}."', tier2=f'Lay {n} real strips of {e} cubes; count in {e}s.',
               steps=[(f'{n} ribbons, {e} cm each.', f'{n} × {e}'), (f'Count in {e}s.', ', '.join(str(e * i) for i in range(1, n + 1))), (f'They are {n * e} cm long.', f'{n * e} cm')], min_h=24)
 

@@ -238,7 +238,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we solve a money story in 2 steps.",
         steps=["Step 1: Mona gets 20. 257 + 20 = 277.", "Step 2: Mona spends 40. 277 − 40 = 237.", "Write 237 dirhams."],
         tools=[PV(257), {"k": "coins", "coins": [10, 10, 10, 10]}],
-        point="★★★ Two steps: add tens, then subtract tens.", tell="“Gets means add. Spends means subtract. Do step 1 first.”",
+        point="★★★ Two steps: add tens, then subtract tens.", tell="“Gets means add. Take away: subtract the money spent. Do step 1 first.”",
         ell="Pre-teach “gets” (hand in) and “spends” (hand out). Frame: “Mona has ___ dirhams.”", tier2="Act it out with 10 dh coins next to 257 on the chart.",
         watch="Subtracting first and losing track. Response: “Step 1, then step 2.”",
         reveals="Applies tens in a 2-step story. Skip if overloaded."),
@@ -303,7 +303,7 @@ close_gaps(L, {
         S(["Build 736. Take 3 rods: 0 rods left: 706.", "Build 927. Add 6 rods: 987."], ["Draw both on the chart.", "Change only the T column."],
           "“Look at the tens column.”", [PV(736), PV(927)]),
         S(["Put out 257 dirhams. Add 2 tens: 277.", "Take away 4 tens: 237."], ["Draw a line: 257, 277, 237.", "Jump +20, then back −40."],
-          "“Gets means add. Spends means take away.”", [PV(257), NLJ(230, 280, 10, [[257, 277, "+20"], [277, 237, "−40"]], labels=[237, 257, 277])]),
+          "“Gets means add. Take away: the money spent goes.”", [PV(257), NLJ(230, 280, 10, [[257, 277, "+20"], [277, 237, "−40"]], labels=[237, 257, 277])]),
     ],
     "exit": [
         S(["Build 523. Add 4 rods: 563.", "Build 368. Take 5 rods: 318."], ["Draw both. Change the tens."],

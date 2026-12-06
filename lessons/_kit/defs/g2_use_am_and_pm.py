@@ -244,7 +244,7 @@ L["warm4_guides"] = [
 ]
 
 # ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
-# The clock first, then the day as a time line (am and pm), then hops of hours.
+# The clock first, then the day as a time line (am and pm), then jumps of hours.
 from lessons import set_best, set_support_tools  # noqa: E402
 set_best(L, {
     "warm": [

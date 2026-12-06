@@ -9,7 +9,7 @@
   {"n": 7, "say": "I go to the top of the bar and look across.", "ask": "How many children chose apple?", "look_for": {"right": "8 children", "mistake": "Reading 7: the gridline below."}},
   {"n": 8, "say": "How many more means find the difference.", "ask": "How many more chose apple than grapes?", "look_for": {"right": "8 − 4 = 4 more", "mistake": "Writes 12: adds 8 + 4, not finds the difference."}},
   {"n": 9, "say": "The tallest bar shows the most.", "ask": "Which day has the most children?", "look_for": {"right": "c) Wednesday (50)", "mistake": "Circles a) Mon: picks the first bar, not the tallest."}},
-  {"n": 10, "say": "How many more means subtract.", "ask": "How many more came on Wednesday than Tuesday?", "look_for": {"right": "50 − 30 = 20 more", "mistake": "Writing 80: adding."}},
+  {"n": 10, "say": "How many more is the gap between 2 bars.", "ask": "How many more came on Wednesday than Tuesday?", "look_for": {"right": "50 − 30 = 20 more", "mistake": "Writing 80: adding."}},
   {"n": 11, "say": "The scale goes up in 2s, so look between the marks.", "ask": "How many children chose running?", "look_for": {"right": "7 (halfway between 6 and 8)", "mistake": "Says 6: reads the mark below the bar, not halfway to 8."}},
   {"n": 12, "say": "Start at the first star and go as far as you can.", "ask": "How many children have a dog?", "look_for": {"right": "7", "mistake": "Writing 6 for the dog bar."}},
   {"n": 13, "say": "Find the shortest bar.", "ask": "Which pet has the fewest children?", "look_for": {"right": "c) bird (2)", "mistake": "Circles cat: picks the tallest bar, not the shortest."}},
@@ -17,9 +17,9 @@
   {"n": 15, "say": "Check what each mark on the scale is worth.", "ask": "Is Tiny right about Tuesday?", "look_for": {"right": "No. The scale goes up in 10s. The Tuesday bar reaches 30.", "mistake": "Circles Yes: counts each mark as 5, not 10."}},
   {"n": 16, "say": "Let's check your You Do answers.", "ask": "Is Tiny right that 25 children came on Tuesday?", "look_for": {"right": "1: 7 · 2: c) bird (2) · 3: 9 (halfway between 8 and 10) · 4: No. The scale goes up in 10s. The Tuesday bar reaches 30.", "mistake": "Agreeing with Tiny: counting the marks in 5s, not 10s."}},
   {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "How many points did Ali get?", "look_for": {"right": "45 (halfway between 40 and 50)", "mistake": "Writes 40: reads the mark below the bar, not halfway to 50."}},
-  {"n": 18, "say": "How many more means subtract.", "ask": "How many more children have a cat than a fish?", "look_for": {"right": "5 − 3 = 2 more", "mistake": "Writes 8: adds 5 + 3, not subtracts."}},
+  {"n": 18, "say": "How many more is the gap between 2 bars.", "ask": "How many more children have a cat than a fish?", "look_for": {"right": "5 − 3 = 2 more", "mistake": "Writes 8: adds 5 + 3, not subtracts."}},
   {"n": 19, "say": "Read both bars, then subtract.", "ask": "How many more books did Sara read than Mona?", "look_for": {"right": "10 − 4 = 6 more", "mistake": "Writes 14: adds 10 + 4, not subtracts."}},
   {"n": 20, "say": "Read each bar, then check each sentence.", "ask": "Did Mona read the most books?", "look_for": {"right": "True. False (Sara read the most). False (10 − 9 = 1 more).", "mistake": "Circles True for sentence 3: reads Omar as 8, not 9."}},
   {"n": 21, "say": "Add every bar to find the class.", "ask": "How many children are in the class?", "look_for": {"right": "8 + 6 + 4 + 3 = 21 children", "mistake": "Writes 18: misses the orange bar."}},
-  {"n": 22, "say": "How many more means subtract.", "ask": "How many more points did Sam get than Teddy?", "look_for": {"right": "70 − 40 = 30 more", "mistake": "Writing 110: adding."}}
+  {"n": 22, "say": "How many more is the gap between 2 bars.", "ask": "How many more points did Sam get than Teddy?", "look_for": {"right": "70 − 40 = 30 more", "mistake": "Writing 110: adding."}}
  ]}

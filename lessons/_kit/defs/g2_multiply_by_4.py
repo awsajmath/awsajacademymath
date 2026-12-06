@@ -150,8 +150,8 @@ for p, g in zip(L["ido"], [
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Each jump is 4; count the jumps.", say="“How many jumps of 4 to get to 20?”",
-        ell="Say “jump” with a hop of the hand. Frame: “5 jumps of 4 is ___.”",
-        tier2="Hop a finger along the line and say each number aloud before writing it.",
+        ell="Say “jump” with a jump of the hand. Frame: “5 jumps of 4 is ___.”",
+        tier2="Jump a finger along the line and say each number aloud before writing it.",
         watch="Writing 13 after 12 (counting in 1s). Response: “Each jump is 4. 12 and 4 more is…?”"),
     _gd(point="Read an array both ways.", say="“Rows or columns? Same total?”", student="“4 × 10 = 40 and 10 × 4 = 40.”",
         ell="Pre-teach “row” (sweep your arm across) and “column” (sweep down). Partners say both facts.",
@@ -204,7 +204,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Start at 0. 2. Add 4 for each jump. 3. Fill each box. 4. Count the jumps: “6 jumps of 4.”",
         tell="“Every jump is the same size: 4. Check the numbers you are given.”",
         ell="Students count aloud: “0, 4, 8…” Frame: “6 jumps of 4 is ___.”",
-        tier2="Give a 4s hundred square or counting strip. Fill one box at a time with a finger hop.",
+        tier2="Give a 4s hundred square or counting strip. Fill one box at a time with a finger jump.",
         watch="Steps of 2 or 3. Response: “Check: 4 to 12 is two jumps. What goes in between?”"),
     _gd(point="★★★ Test Ron's rule with 5 × 4.", student="“Ron is right. 5, 10, 20, and 5 × 4 = 20.”",
         steps="1. Double 5. 2. Double again. 3. Check 5 × 4 by counting in 4s. 4. Are they the same?",
@@ -337,7 +337,7 @@ _add_support(L, {
     ],
     "ido": [_groups(8), _dd(7)],
     "wedo": [
-        _S(["Hop a toy along a floor number line, 4 steps at a time.", "Count the hops: 5. Land on 20."], ["Draw the number line 0 to 20 with 5 jumps of 4."], "“5 jumps of 4 is 20.”", [NL4(5)]),
+        _S(["Jump a toy along a floor number line, 4 steps at a time.", "Count the jumps: 5. Land on 20."], ["Draw the number line 0 to 20 with 5 jumps of 4."], "“5 jumps of 4 is 20.”", [NL4(5)]),
         _S(["Build 4 rows of 10 cubes.", "Count the rows in 10s: 40.", "Turn the tray: 10 rows of 4. Still 40."], ["Draw the array. Ring a row of 10, then a column of 4."], "“Same counters, so same total.”",
            [{"k": "array", "rows": 4, "cols": 10, "showTotal": True}]),
         _S(["Put out 9 cards. Put 4 dh in coins on each card.", "Count the dirhams in 4s: 36."], ["Draw a bar with 9 parts of 4.", "Count in 4s along the bar."], "“9 cards, 4 dirhams each: 9 groups of 4.”",

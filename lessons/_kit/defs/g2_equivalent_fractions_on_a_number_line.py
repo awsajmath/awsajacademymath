@@ -185,7 +185,7 @@ finish(L, {
     "prereq": [
         dict(intro="In this problem we find the missing fraction on the line.", point="The line is in quarters: count 1/4, 2/4, 3/4.",
              steps=["Count the jumps from 0.", "Each jump is 1/4.", "The missing one is 2/4."],
-             ell="Frame: “The missing fraction is ___.”", tier2="Hop a finger along the line: 1 quarter, 2 quarters.",
+             ell="Frame: “The missing fraction is ___.”", tier2="Jump a finger along the line: 1 quarter, 2 quarters.",
              watch="Writing 2/2. Response: “Count the jumps from 0. How many jumps make 1? 4.”", tools=[NL(4, [2])],
              stuck="Gate: label quarters on a paper strip first."),
         dict(intro="In this problem we write 4/4 as a whole number.", point="4 quarters make 1 whole.",

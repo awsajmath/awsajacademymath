@@ -187,14 +187,14 @@ from defs._g2b import S, sup, W as Wn, warm, NL, EQ, BUN, SHARE, COL, CLK, CNT, 
 
 def _int(a, b, n):
     s = (b - a) // n
-    return S([f"Lay a paper strip from {a} to {b} on the floor. Mark {n} equal gaps.", f"Share {b - a} into {n} equal gaps: {s} each.", f"Hop along in {s}s to check you reach {b}."],
+    return S([f"Lay a paper strip from {a} to {b} on the floor. Mark {n} equal gaps.", f"Share {b - a} into {n} equal gaps: {s} each.", f"Jump along in {s}s to check you reach {b}."],
              [f"Draw the scale. Count the gaps: {n}.", f"{b - a} ÷ {n} = {s}."], "“Count the gaps, not the marks.”", [NL(a, b, s, labels="all"), SHARE(b - a, n, s)])
 
 
 def _arr(a, b, n, k, v=None):
     s = (b - a) // n
     v = v if v is not None else a + k * s
-    return S([f"Find what 1 gap is worth: {b - a} ÷ {n} = {s}.", f"Put a finger on {a}. Hop {k} gaps of {s}: {v}."],
+    return S([f"Find what 1 gap is worth: {b - a} ÷ {n} = {s}.", f"Put a finger on {a}. Jump {k} gaps of {s}: {v}."],
              [f"Draw the scale. Write {s}, {2 * s}, {3 * s} ... under the marks.", f"The arrow is at {v}."], f"“Each gap is {s}. Count the gaps to the arrow.”",
              [NL(a, b, s, labels=[a, b], marks=[v]), SHARE(b - a, n, s)])
 
@@ -203,19 +203,19 @@ sup(L, {
     "prereq": [
         S(["Share 10 rods (100) into 10 equal groups: 1 rod each.", "Each group is 10."], ["Draw a bar of 100 in 10 parts of 10."], "“100 shared into 10 is 10.”",
           [SHARE(100, 10, 10), BUN(100)]),
-        S(["Hop on a number line in 20s: 20, 40, 60, 80."], ["Draw jumps of 20. Write the next number."], "“Each jump is 20.”", [NL(0, 100, 20, labels="all", marks=[80])]),
+        S(["Jump on a number line in 20s: 20, 40, 60, 80."], ["Draw jumps of 20. Write the next number."], "“Each jump is 20.”", [NL(0, 100, 20, labels="all", marks=[80])]),
         S(["Put a finger on 0. Count the marks in 10s to the box: 70."], ["Draw 0 to 100 in 10s. Fill the missing 70."], "“Each mark is 10 more.”",
           [NL(0, 100, 10, labels="all", marks=[70])]),
     ],
     "ido": [_int(0, 100, 10), _arr(0, 100, 5, 3), _int(0, 200, 5)],
     "wedo": [_int(0, 100, 4),
-             S(["Find what 1 gap is worth: 100 ÷ 10 = 10.", "Hop 3 gaps of 10: 30. Hop on to 8 gaps: 80."], ["Draw the scale. Write 10, 20 ... under the marks.", "The arrows are at 30 and 80."],
+             S(["Find what 1 gap is worth: 100 ÷ 10 = 10.", "Jump 3 gaps of 10: 30. Jump on to 8 gaps: 80."], ["Draw the scale. Write 10, 20 ... under the marks.", "The arrows are at 30 and 80."],
                "“Each gap is 10. Count the gaps to each arrow.”", [NL(0, 100, 10, labels=[0, 100], marks=[30, 80]), SHARE(100, 10, 10)]),
              _arr(100, 200, 10, 5),
              S(["Count the gaps from 0 to 200: 10.", "200 ÷ 10 = 20: it counts in 20s, not 10s."], ["Draw the scale. Write 20, 40, 60 ... under the marks."],
                "“Count the gaps. Each gap is 20.”", [NL(0, 200, 20, labels="all"), SHARE(200, 10, 20)])],
     "youdo": [_int(0, 100, 2), _arr(0, 100, 10, 4),
-              S(["Count the gaps from 0 to 100: 5.", "100 ÷ 5 = 20. Write 20, 40, 60, 80 on the marks."], ["Draw the scale. Hop in 20s."], "“Each gap is 20.”",
+              S(["Count the gaps from 0 to 100: 5.", "100 ÷ 5 = 20. Write 20, 40, 60, 80 on the marks."], ["Draw the scale. Jump in 20s."], "“Each gap is 20.”",
                 [NL(0, 100, 20, labels="all"), SHARE(100, 5, 20)]),
               _arr(0, 100, 4, 3), _arr(0, 200, 10, 6),
               S(["Count the gaps from 0 to 100: 5.", "100 ÷ 5 = 20: it counts in 20s."], ["Draw the scale. Write 20, 40, 60, 80."], "“Count the gaps.”",

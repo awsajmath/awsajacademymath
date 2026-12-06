@@ -190,7 +190,7 @@ def _int(a, b, n):
 
 def _miss(a, b, step, vals):
     v = " and ".join(str(x) for x in vals)
-    return S([f"Put a counter on {a}. Hop along the marks in {step}s.", f"Say each number. Stop at {v}."],
+    return S([f"Put a counter on {a}. Jump along the marks in {step}s.", f"Say each number. Stop at {v}."],
              [f"Draw the line {a} to {b}. Write the {step}s under the marks.", f"Circle {v}."], f"“Each jump is {step}.”",
              [NL(a, b, step, labels=[a, b], marks=[{"at": x, "show": "?"} for x in vals]), PV(vals[0])])
 
@@ -208,7 +208,7 @@ def _arrow(a, b, step, v):
 
 sup(L, {
     "prereq": [
-        S(["Put a counter on 0. Hop in 10s to the arrow: 70."], ["Draw 0 to 100 in 10s. Write the 10s under the marks."], "“Each jump is 10.”",
+        S(["Put a counter on 0. Jump in 10s to the arrow: 70."], ["Draw 0 to 100 in 10s. Write the 10s under the marks."], "“Each jump is 10.”",
           [NL(0, 100, 10, labels=[0, 50, 100], marks=[{"at": 70, "show": "?"}]), BUN(70)]),
         S(["Lay out hundred flats one at a time: 100, 200, 300, 400."], ["Draw jumps of 100 on a line from 0 to 1,000."], "“Count in 100s.”",
           [NL(0, 1000, 100), PV(400)]),
@@ -220,7 +220,7 @@ sup(L, {
                "“Each jump is 1.”", [NL(210, 220, 1, labels="ends", marks=[{"at": 214, "show": "?"}]), PV(214)])],
     "youdo": [_miss(0, 1000, 100, [200, 500, 800]), _half(300, 400), _int(400, 500, 10), _miss(100, 200, 10, [130, 180]),
               _arrow(400, 500, 10, 480), _int(0, 200, 10),
-              S(["Count the gaps from 0 to 1,000: 20.", "1,000 ÷ 20 is 50, not 100.", "Hop in 50s to check."], ["Draw 0 to 1,000 with 20 gaps.", "Jump in 50s: 50, 100, 150 ..."],
+              S(["Count the gaps from 0 to 1,000: 20.", "1,000 ÷ 20 is 50, not 100.", "Jump in 50s to check."], ["Draw 0 to 1,000 with 20 gaps.", "Jump in 50s: 50, 100, 150 ..."],
                 "“Count the gaps. Each gap is 50.”", [NL(0, 1000, 50, labels=[0, 1000]), NL(0, 1000, 100)]),
               S(["Put a counter on 450.", "Jump back 100: 350."], ["Draw 0 to 1,000 in 50s. Mark 450. Jump back 2 marks to 350."], "“100 less: the hundreds go down by 1.”",
                 [NL(0, 1000, 50, labels=[0, 500, 1000], marks=[450, 350], jumps=[[450, 350, "−100"]]), PV(350)])],
@@ -232,9 +232,9 @@ warm(L, [
       "4 × 5 is 4 equal groups of 5.", "Frame: “4 groups of 5 is ___.”", "Hold up 4 hands. Count the fingers in 5s.",
       "Writing 9 (4 + 5). Response: “× means groups. Count in 5s.”", [EQ(4, 5), ARR(4, 5)],
       S(["Make 4 groups of 5 counters.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 rows of 5 dots."], "“4 fives is 20.”", [ARR(4, 5)])),
-    W("In this box we double 7.", ["Double means 2 lots of the same.", "7 + 7.", "Write 14."],
+    W("In this box we double 7.", ["Double means 2 groups of the same.", "7 + 7.", "Write 14."],
       "Double 7 is 7 + 7 = 14.", "Frame: “Double 7 is ___.”", "Show 7 fingers, then 7 more.",
-      "Writing 9 (7 + 2). Response: “Double is 2 lots of 7.”", [TF(7, 7)],
+      "Writing 9 (7 + 2). Response: “Double is 2 groups of 7.”", [TF(7, 7)],
       S(["Put 7 counters in each ten frame.", "Move 3 to fill the first frame: 10 and 4."], ["Draw 2 ten frames with 7 dots each. Count: 14."],
         "“7 and 7 is 14.”", [TF(7, 7)])),
     W("In this box we find 3 rows of 4.", ["Count one row: 4.", "There are 3 rows.", "4, 8, 12. Write 12."],
