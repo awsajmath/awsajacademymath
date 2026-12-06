@@ -40,7 +40,8 @@
     "ell": "Frame: “The ___ matches the picture.”",
     "tier2": "Allow the child to hold a real ball next to each card.",
     "if_stuck": "Reteach the prerequisite: match 2 real objects first. Put a spoon next to a spoon: “Same.”"
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

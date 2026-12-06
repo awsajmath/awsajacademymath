@@ -38,7 +38,8 @@
     "introduce": "We find 2 2/5 + 2 3/10.",
     "ell": "Frame: “I add the wholes. Then I add the parts.” Point to the denominators: “same or different?”",
     "tier2": "Bars: shade the parts in two colors and count them on a bar of 10."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Add_two_mixed_numbers-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "We find 3 2/3 + 2 7/12.",
     "ell": "Frame: “I add the wholes. Then I add the parts.” Point to the denominators: “same or different?”",
     "tier2": "Bars of 12: shade 15 parts, ring 12 of them (1 whole), count the 3 left."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

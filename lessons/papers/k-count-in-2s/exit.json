@@ -38,7 +38,8 @@
     "introduce": "In this problem we count on in 2s.",
     "ell": "Read the prompt aloud.",
     "tier2": "Allow the number line."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_Count_in_2s-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "In this problem we count back in 2s.",
     "ell": "Read the prompt aloud.",
     "tier2": "Allow the number line."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

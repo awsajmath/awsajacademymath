@@ -38,7 +38,8 @@
     "introduce": "In this problem we sort triangles and squares.",
     "ell": "Read the task aloud once.",
     "tier2": "Read aloud; no other help."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_Sort_2D_shapes-exit-2",

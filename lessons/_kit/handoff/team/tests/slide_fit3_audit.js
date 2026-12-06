@@ -32,7 +32,7 @@ const MEASURE = (RULE) => {
   const T = stage.getBoundingClientRect(), k = T.width / 1600;
   const R = r => ({ x: (r.left - T.left) / k, y: (r.top - T.top) / k, w: r.width / k, h: r.height / k });
   const vis = e => { if (!e) return false; const s = getComputedStyle(e); if (s.display === 'none' || s.visibility === 'hidden') return false; const r = e.getBoundingClientRect(); return r.width > 1 && r.height > 1; };
-  const SKIP = '.rgb, .psb, template, style, script, .fillwork, .ps-layer, #ydpop';
+  const SKIP = '.rgb, .psb, .pm, template, style, script, .fillwork, .ps-layer, #ydpop';
   // the ink of an element: its text lines, pictures, answer boxes (not inside svg)
   function ink(root, skip) {
     const rs = [], add = r => { if (r.width > 1 && r.height > 1) rs.push(r); };
@@ -61,8 +61,8 @@ const MEASURE = (RULE) => {
     if (w > 0 && h > 0) m = Math.max(m, Math.min(w, h)); })); return Math.round(m); };
   const out = (a, b, t) => a.x < b.x - t || a.y < b.y - t || a.x + a.w > b.x + b.w + t || a.y + a.h > b.y + b.h + t;
   const hits = [];
-  const btns = host => [...host.querySelectorAll('.rgb-b, .ps-btn')].filter(b => vis(b) && !b.closest('.rgb-all[style*="none"]') && !b.closest('.ps-layer'))
-    .filter(b => { const c = b.closest('.rgb, .psb'); const h = c && (c.parentElement.closest('.wcell, .ccell, .ecell, .acell, .ylist > li, section')); return h === host || (!h && host === sec); })
+  const btns = host => [...host.querySelectorAll('.rgb-b, .ps-btn, .pm-b')].filter(b => vis(b) && !b.closest('.rgb-all[style*="none"]') && !b.closest('.ps-layer'))
+    .filter(b => { const c = b.closest('.rgb, .psb, .pm'); const h = c && (c.parentElement.closest('.wcell, .ccell, .ecell, .acell, .ylist > li, section')); return h === host || (!h && host === sec); })
     .map(b => ({ kind: 'button', name: (b.textContent || b.title || '').trim().slice(0, 12), r: R(b.getBoundingClientRect()), el: b }));
   const blocks = (area, skip) => { const inn = area && (area.querySelector(':scope > .fillin') || area); if (!inn) return [];
     return [...inn.children].filter(e => vis(e) && !e.matches(SKIP)).map(e => ({ kind: e.matches('.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn') ? 'picture' : 'words', name: e.className.split(' ')[0] + ':' + txt(e), r: ink(e, skip), el: e })).filter(x => x.r); };
@@ -140,8 +140,8 @@ const MEASURE = (RULE) => {
   // the same in cells: every button inside its box
   cells.forEach((c, ci) => { const cr = R(c.getBoundingClientRect()); btns(c).forEach(b => { if (out(b.r, cr, 2)) hits.push({ check: 'button outside', where: 'box ' + (ci + 1), a: b.name }); }); });
   // nothing past the slide
-  const all = [...sec.querySelectorAll('.fillin > *, .wtag, .aval, .badge, .rgb-b, .ps-btn')].filter(e => vis(e) && !e.closest('.ps-layer, template'));
-  all.forEach(e => { const r = e.matches('.rgb-b, .ps-btn, .badge, .wtag') ? R(e.getBoundingClientRect()) : ink(e); if (r && out(r, S, 3)) hits.push({ check: 'past slide', where: 'slide', a: e.className.split(' ')[0] + ' ' + txt(e) }); });
+  const all = [...sec.querySelectorAll('.fillin > *, .wtag, .aval, .badge, .rgb-b, .ps-btn, .pm-b')].filter(e => vis(e) && !e.closest('.ps-layer, template'));
+  all.forEach(e => { const r = e.matches('.rgb-b, .ps-btn, .pm-b, .badge, .wtag') ? R(e.getBoundingClientRect()) : ink(e); if (r && out(r, S, 3)) hits.push({ check: 'past slide', where: 'slide', a: e.className.split(' ')[0] + ' ' + txt(e) }); });
   return { sec: sec.dataset.sec, hits, rules };
 };
 

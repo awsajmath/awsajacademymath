@@ -39,7 +39,8 @@
     "introduce": "In this problem we slide right and up.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Translation_with_coordinates-exit-2",
@@ -62,7 +63,8 @@
     "introduce": "In this problem we slide left and down.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

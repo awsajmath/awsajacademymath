@@ -61,7 +61,8 @@
     "introduce": "In this problem we compare.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

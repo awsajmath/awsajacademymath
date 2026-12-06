@@ -38,7 +38,8 @@
     "introduce": "In this problem we find a pattern and say it.",
     "ell": "Frame: “This is a ___ pattern.”",
     "tier2": "Allow pointing, then say it together."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

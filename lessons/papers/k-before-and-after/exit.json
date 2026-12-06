@@ -61,7 +61,8 @@
     "introduce": "In this problem we order a day.",
     "ell": "Read it aloud.",
     "tier2": "Read aloud."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

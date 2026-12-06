@@ -38,7 +38,8 @@
     "introduce": "In this problem we draw the way from the house to the school.",
     "ell": "Frame: “I go from the ___ to the ___.”",
     "tier2": "Allow tracing with a finger first."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "PK_Create_own_maps_from_familiar_places-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "In this problem we follow a map. What do we pass first?",
     "ell": "Frame: “First, I pass the ___. Next, I pass the ___.”",
     "tier2": "Allow pointing to each place first."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

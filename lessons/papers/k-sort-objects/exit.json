@@ -40,7 +40,8 @@
     "ell": "Read the prompt aloud.",
     "tier2": "Allow pointing first.",
     "if_stuck": "Reteach the prerequisite: same and different. Hold up 2 things: “Same color? Same shape? Same kind?”"
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_Sort_objects-exit-2",
@@ -64,7 +65,8 @@
     "ell": "Read the prompt aloud.",
     "tier2": "Give big and small real apples or balls.",
     "if_stuck": "Reteach the prerequisite: big and small. Hold up a big apple and a small apple."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

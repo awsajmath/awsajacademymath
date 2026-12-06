@@ -61,7 +61,8 @@
     "introduce": "In this problem we draw the hands.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

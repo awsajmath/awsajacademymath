@@ -38,7 +38,8 @@
     "introduce": "We write the point two ways.",
     "ell": "Frame: “This point is ___, which is the same as ___.” Point to the point on each line.",
     "tier2": "Lay a ruler down through the point on both lines. Count the gaps on each."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G5_Equivalent_fractions_on_a_number_line-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "We simplify 6/10.",
     "ell": "Frame: “Both 6 and 10 can be divided by ___.”",
     "tier2": "Multiplication chart: column 2."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

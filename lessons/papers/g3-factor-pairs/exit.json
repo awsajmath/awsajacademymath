@@ -60,7 +60,8 @@
     "introduce": "In this problem we complete the factor rainbow for 20.",
     "ell": "Read the problem aloud once.",
     "tier2": "Allow counters; no adult prompting."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

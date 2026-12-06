@@ -38,7 +38,8 @@
     "introduce": "In this problem we finish the bonds to 5, in order.",
     "ell": "Read the question aloud; show the staircase gesture for “in order”.",
     "tier2": "Read aloud; allow 5 real counters."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "K_Systematic_number_bonds_within_10-exit-2",

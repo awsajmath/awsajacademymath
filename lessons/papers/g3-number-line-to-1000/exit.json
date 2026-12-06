@@ -40,7 +40,8 @@
     "ell": "Read both questions aloud once. Point to “each interval”.",
     "tier2": "Allow a finger or pencil to hop; no adult prompting.",
     "if_stuck": "Reteach the prerequisite: divide the whole by the intervals. Share 10 hundred flats into 10 groups: 1,000 ÷ 10 = 100."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Number_line_to_1000-exit-2",

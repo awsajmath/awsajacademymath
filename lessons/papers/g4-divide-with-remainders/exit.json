@@ -38,7 +38,8 @@
     "introduce": "In this problem we divide 8,407 by 4.",
     "ell": "Read the prompt aloud. Frame: “The remainder is ___.”",
     "tier2": "Allow a multiplication chart."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Divide_with_remainders-exit-2",

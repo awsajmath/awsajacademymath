@@ -1,0 +1,384 @@
+/* Draw tools (Tim, 5 Dec, night; handoff/draw-tools/STATUS.md): the pen bar, Magic color, the bottom bar's Tools, Magic
+   color and Show answer buttons.
+     python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/draw_tools_test.js PORT
+   - pen bar (A+): black, blue, red, green + orange, yellow, pink on one row at 1366 wide; Size and Transparency sliders
+     in place of the hint; a stroke takes the slider's width and transparency; both remembered; a Settings size resets Size
+   - Magic color bar: its direction line, a Transparency slider under it
+   - Magic color fills: an answer box, a whole word, a number, a picture part (at half transparency), a choice card,
+     a round answer bubble, on the slides, the PDF view, the You Do pop-up (a picture shown big), the Steps view and the
+     Regenerate pop-up; the same colour again clears it; Clear and the Eraser clear it
+   - bottom bar: no Tools button (it is in More, and opens the tools menu); Magic color on the bar on a lesson, a homework
+     paper, a warm-up paper and the PDF view
+   - Show answer: on every slide and sheet page with an answer; a paper's student view opens its key view with the answer */
+'use strict';
+const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
+const { chromium } = require(PW);
+const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8982);
+const BASE = `http://127.0.0.1:${PORT}/`;
+let passes = 0, fails = 0;
+const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
+const wait = ms => new Promise(r => setTimeout(r, ms));
+
+async function open(b, url, opt) {
+  const ctx = await b.newContext(Object.assign({ viewport: { width: 1366, height: 768 } }, opt || {}));
+  const p = await ctx.newPage(); p.errs = [];
+  p.on('dialog', d => d.accept().catch(() => { }));                 // Clear on a sheet page asks first
+  p.on('pageerror', e => p.errs.push(String(e)));
+  const [u, h] = url.split('#'), lay = /[?&]layout=/.test(u) ? 'bar=simple' : 'layout=aplus&bar=simple';
+  await p.goto(BASE + u + (u.includes('?') ? '&' : '?') + lay + (h ? '#' + h : ''), { waitUntil: 'load' });
+  await p.waitForFunction(() => window.AwsajPlayer && window.AwsajMagic && window.AwsajBar && window.AwsajBar.ready, null, { timeout: 20000 }).catch(() => { });
+  await wait(1500);
+  return p;
+}
+// the middle of an element (in the page or, for the sheet, inside its page frame)
+const mid = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); if (!e) return null; const r = e.getBoundingClientRect(); return r.width ? [r.left + r.width / 2, r.top + r.height / 2] : null; }, sel);
+// the middle of a word in a root's text (not in a picture)
+const wordAt = (p, root, w) => p.evaluate(([root, w]) => {
+  const R = document.querySelector(root); if (!R) return null;
+  const tw = document.createTreeWalker(R, NodeFilter.SHOW_TEXT);
+  while (tw.nextNode()) {
+    const n = tw.currentNode, re = new RegExp('(^|[^A-Za-z0-9])(' + w + ')(?![A-Za-z0-9])'), m = re.exec(n.data);
+    if (!m || n.parentNode.closest('svg, button, .mg-a')) continue;
+    const k = m.index + m[1].length, r = document.createRange(); r.setStart(n, k); r.setEnd(n, k + m[2].length);
+    const b = r.getBoundingClientRect(), x = b.left + Math.min(b.width / 2, 6 + b.width / 4), y = b.top + b.height / 2;
+    const top = b.width && b.top > 0 && b.bottom < innerHeight - 100 && document.elementFromPoint(x, y);   // really on top (not under a bar)
+    if (top && (top === n.parentNode || n.parentNode.contains(top) || top.contains(n.parentNode))) return [x, y];
+  }
+  return null;
+}, [root, w]);
+const tap = async (p, pt) => { await p.mouse.click(pt[0], pt[1]); await wait(250); };
+const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r) || document; return {
+  bg: R.querySelectorAll('[data-mg-bg]').length, tx: [...R.querySelectorAll('.mg-tx')].map(s => s.dataset.mgTx + ':' + s.textContent),
+  fill: [...R.querySelectorAll('[data-mg-fill], [data-mg="cell"]')].map(s => +(s.getAttribute('data-mg-a') || s.getAttribute('fill-opacity') || 1)) }; }, root);
+
+(async () => {
+  const b = await chromium.launch();
+  const LES = 'lessons/g3-convert-improper-fractions-to-mixed-numbers/index.html';
+
+  /* ---------------- 1. the pen bar */
+  {
+    const T = 'pen bar';
+    const p = await open(b, LES + '#slide=10');
+    await p.evaluate(() => { localStorage.removeItem('awsajPlayer:penW'); localStorage.removeItem('awsajPlayer:penT'); });
+    await p.click('#sbar [data-sb=pen]'); await wait(400);
+    const bar = await p.evaluate(() => {
+      const pop = document.getElementById('apPen'), sw = [...pop.querySelectorAll('[data-col]')];
+      return { cols: sw.map(s => s.dataset.col), tops: [...new Set(sw.map(s => Math.round(s.getBoundingClientRect().top)))], right: Math.max(...sw.map(s => s.getBoundingClientRect().right)),
+        popR: pop.getBoundingClientRect().right, popL: pop.getBoundingClientRect().left, size: !!pop.querySelector('[data-sl=w]'), tr: !!pop.querySelector('[data-sl=t]'),
+        labels: [...pop.querySelectorAll('.ap-sl span')].map(s => s.textContent), text: pop.textContent, w: Math.round(sw[0].getBoundingClientRect().width) };
+    });
+    ok(bar.cols.join() === '#111111,#1F5FA8,#C0392B,#2E7D32,#FB8C00,#FDD835,#D81B60', `${T}: black, blue, red, green, orange, yellow, pink (${bar.cols})`);
+    ok(bar.tops.length === 1 && bar.popL >= 0 && bar.popR <= 1366, `${T}: one row, on screen at 1366 wide (${JSON.stringify(bar.tops)} ${bar.popL}..${bar.popR})`);
+    ok(bar.w <= 44, `${T}: smaller swatches (${bar.w} px)`);
+    ok(bar.size && bar.tr && bar.labels.join() === 'Size,Transparency', `${T}: Size and Transparency sliders (${bar.labels})`);
+    ok(!/Two fingers move the page|size: (thin|medium|thick)/.test(bar.text), `${T}: the old hint text is gone`);
+    const start = await p.evaluate(() => [+document.querySelector('#apPen [data-sl=w]').value, window.AwsajPlayer.size()]);
+    ok(start[0] === [4, 8, 14][start[1]], `${T}: Size starts at the Settings size (${start})`);
+    // set the sliders as a finger would (input events), then draw a stroke
+    const setSl = (k, v) => p.evaluate(([k, v]) => { const r = document.querySelector(`#apPen [data-sl=${k}]`); r.value = v; r.dispatchEvent(new Event('input', { bubbles: true })); }, [k, v]);
+    await setSl('w', 20); await setSl('t', 50); await wait(100);
+    await p.click('#apPen [data-col="#FB8C00"]'); await wait(150);
+    const ir = await p.evaluate(() => { const r = document.getElementById('ink').getBoundingClientRect(); return [r.left, r.top, r.width, r.height]; });
+    await p.mouse.move(ir[0] + ir[2] * 0.3, ir[1] + ir[3] * 0.75); await p.mouse.down();
+    await p.mouse.move(ir[0] + ir[2] * 0.5, ir[1] + ir[3] * 0.78, { steps: 8 }); await p.mouse.up(); await wait(200);
+    const st = await p.evaluate(() => { const L = window.LESSON; const k = Object.keys(localStorage).find(x => /:ink$/.test(x) && localStorage.getItem(x).includes('FB8C00')); const s = k ? Object.values(JSON.parse(localStorage.getItem(k))).flat().pop() : null; return s ? { c: s.c, w: s.w, a: s.a } : null; });
+    ok(st && st.c === '#FB8C00' && st.w === 20 && st.a === 0.5, `${T}: the stroke has the slider's size and transparency (${JSON.stringify(st)})`);
+    const px = await p.evaluate(() => { const c = document.getElementById('ink'), d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let mx = 0; for (let i = 3; i < d.length; i += 4) mx = Math.max(mx, d[i]); return mx; });
+    ok(px > 90 && px < 160, `${T}: the stroke is see-through on the canvas (alpha ${px})`);
+    await p.reload(); await p.waitForFunction(() => window.AwsajBar && window.AwsajBar.ready, null, { timeout: 20000 }); await wait(1500);
+    await p.click('#sbar [data-sb=pen]'); await wait(400);
+    const kept = await p.evaluate(() => [+document.querySelector('#apPen [data-sl=w]').value, +document.querySelector('#apPen [data-sl=t]').value]);
+    ok(kept.join() === '20,50', `${T}: slider values remembered on the device (${kept})`);
+    await p.evaluate(() => window.AwsajPlayer.setSize(2)); await wait(200);
+    const reset = await p.evaluate(() => [+document.querySelector('#apPen [data-sl=w]').value, window.AwsajPlayer.penW()]);
+    ok(reset[0] === 14 && reset[1] === 14, `${T}: a Settings size change sets Size again (${reset})`);
+    await p.click('#sbar [data-sb=eraser]'); await wait(300);
+    ok(await p.evaluate(() => !!document.querySelector('#apPen [data-sl=w]') && !document.querySelector('#apPen [data-sl=t]')), `${T}: the eraser has a Size slider`);
+    // classic layout: the same seven colours on its bar and in More's Color and size
+    const c = await open(b, LES + '?layout=classic');
+    ok(await c.evaluate(() => document.querySelectorAll('#bar .sw').length === 7 && document.querySelectorAll('#penpal .pc').length === 7), `${T}: classic bar and touch palette have the 7 colours`);
+    ok(!p.errs.length && !c.errs.length, `${T}: no page errors ${p.errs.concat(c.errs).join(' | ')}`);
+    await p.context().close(); await c.context().close();
+  }
+
+  /* ---------------- 2. Magic color on a slide: the bar, a box, a word, a number, a picture part */
+  {
+    const T = 'Magic color (slide)';
+    const p = await open(b, LES + '#slide=10');
+    await p.evaluate(() => { localStorage.removeItem('awsajPlayer:magicT'); localStorage.setItem('awsajPlayer:magicColor', '#E53935'); });
+    await p.click('#sbar [data-sb=mgcolor]'); await wait(400);
+    const bar = await p.evaluate(() => { const pop = document.getElementById('apPen'), h = pop.querySelector('.ap-sls.mgd .hint'), s = pop.querySelector('[data-sl=mt]');
+      return { text: h && h.textContent, under: !!(h && s) && s.getBoundingClientRect().top > h.getBoundingClientRect().bottom - 2, sw: pop.querySelectorAll('[data-mgc]').length, lab: (s && s.closest('label').textContent) || '' }; });
+    ok(bar.text === 'Tap part of a picture, a number, a box or a word to color it in', `${T}: the direction line (${bar.text})`);
+    ok(bar.under && /Transparency/.test(bar.lab), `${T}: a Transparency slider under it`);
+    ok(bar.sw === 6, `${T}: 6 colours (${bar.sw})`);
+    const S = '#stage section.on';
+    // an answer box: fill, then the same colour clears it
+    let pt = await mid(p, S + ' .sbox'); await tap(p, pt);
+    let m = await marks(p, S);
+    ok(m.bg === 1, `${T}: an answer box is filled (${JSON.stringify(m)})`);
+    const bgc = await p.evaluate(s => getComputedStyle(document.querySelector(s + ' [data-mg-bg]')).backgroundColor, S);
+    ok(/229, 57, 53/.test(bgc), `${T}: in the chosen colour (${bgc})`);
+    await tap(p, pt); m = await marks(p, S);
+    ok(m.bg === 0, `${T}: the same colour again clears it`);
+    await tap(p, pt);
+    // a word: the whole word
+    pt = await wordAt(p, S, 'remaining'); await tap(p, pt);
+    m = await marks(p, S);
+    ok(m.tx.includes('word:remaining'), `${T}: a word is highlighted whole (${m.tx})`);
+    // a number
+    await p.click('#apPen [data-mgc="#1E88E5"]'); await wait(150);
+    pt = await wordAt(p, S + ' .frame, ' + S, '5'); await tap(p, pt);
+    m = await marks(p, S);
+    ok(m.tx.some(t => /^num:\d+$/.test(t)), `${T}: a number's digits are coloured (${m.tx})`);
+    // a picture part at half transparency
+    await p.evaluate(() => { const r = document.querySelector('#apPen [data-sl=mt]'); r.value = 50; r.dispatchEvent(new Event('input', { bubbles: true })); });
+    await p.click('#apPen [data-mgc="#43A047"]'); await wait(150);
+    pt = await p.evaluate(s => { const c = [...document.querySelectorAll(s + ' svg circle')].find(c => c.getBoundingClientRect().width > 30); const r = c.getBoundingClientRect(); return [r.left + r.width * 0.2, r.top + r.height * 0.5]; }, S);
+    await tap(p, pt); m = await marks(p, S);
+    ok(m.fill.length === 1 && m.fill[0] === 0.5, `${T}: a picture part at half transparency (${JSON.stringify(m.fill)})`);
+    ok(await p.evaluate(() => localStorage.getItem('awsajPlayer:magicT') === '50'), `${T}: the transparency is remembered`);
+    // the Eraser rubs out a mark it passes over
+    const boxPt = await mid(p, S + ' [data-mg-bg]');
+    await p.click('#sbar [data-sb=eraser]'); await wait(300);
+    await p.mouse.move(boxPt[0] - 8, boxPt[1]); await p.mouse.down(); await p.mouse.move(boxPt[0] + 8, boxPt[1], { steps: 4 }); await p.mouse.up(); await wait(200);
+    m = await marks(p, S);
+    ok(m.bg === 0 && m.tx.length === 2, `${T}: the Eraser rubs out the box's colour only (${JSON.stringify(m)})`);
+    // Clear wipes the rest
+    await p.evaluate(() => document.getElementById('clear').click()); await wait(300);
+    m = await marks(p, S);
+    ok(!m.bg && !m.tx.length && !m.fill.length, `${T}: Clear wipes every Magic color mark (${JSON.stringify(m)})`);
+    ok(await p.evaluate(s => !/mg-tx/.test(document.querySelector(s).innerHTML) && document.querySelector(s).textContent.includes('fifths remaining'), S), `${T}: the words are back as they were`);
+    ok(!p.errs.length, `${T}: no page errors ${p.errs.join(' | ')}`);
+    await p.context().close();
+  }
+
+  /* ---------------- 3. choice cards and answer bubbles; the Picture pop-up (You Do shown big); the Steps view */
+  {
+    const T = 'Magic color (choices, pop-ups)';
+    const p = await open(b, 'lessons/g2-compare-numbers-to-1000/index.html');
+    await p.click('#sbar [data-sb=mgcolor]'); await wait(300);
+    // a slide with choice cards
+    await p.evaluate(() => { const S = window.AwsajPlayer.slides; window.AwsajPlayer.show(S.findIndex(s => s.querySelector('.choices .ch, .sch'))); }); await wait(500);
+    const ch = await p.evaluate(() => { const c = document.querySelector('#stage section.on .choices .ch, #stage section.on .sch'); const r = c.getBoundingClientRect(); return [r.left + 4, r.top + 4]; });
+    await tap(p, ch);
+    ok((await marks(p, '#stage section.on')).bg === 1, `${T}: a choice card is filled`);
+    // the Picture pop-up: a You Do problem with a picture, shown big
+    await p.evaluate(() => { const S = window.AwsajPlayer.slides; const i = S.findIndex(s => s.dataset.sec === 'You Do' && s.querySelector('.ylist > li svg, .ycell svg, .acell svg')); window.AwsajPlayer.show(i); }); await wait(400);
+    await p.click('#sbar [data-sb=mgcolor]'); await wait(200);
+    await p.evaluate(() => { window.AwsajPlayer.setPick(0); document.getElementById('pkBig').click(); }); await wait(800);
+    const popOpen = await p.evaluate(() => { const y = document.getElementById('ydpop'); return !!y && !y.hidden; });
+    ok(popOpen, `${T}: the problem opens big`);
+    await p.click('#sbar [data-sb=mgcolor]'); await wait(200);
+    if (popOpen) {
+      const sh = await p.evaluate(() => { const ss = [...document.querySelectorAll('#ydpop svg rect, #ydpop svg circle')].map(x => [x, x.getBoundingClientRect()]).filter(([, r]) => r.width > 16 && r.height > 16); ss.sort((a, b) => a[1].width * a[1].height - b[1].width * b[1].height); const r = ss[0][1]; return [r.left + r.width / 2, r.top + r.height / 2]; });
+      await tap(p, sh);
+      const m = await marks(p, '#ydpop');
+      ok(m.fill.length >= 1, `${T}: Picture pop-up: a picture part is filled (${JSON.stringify(m)})`);
+      const bx = await p.evaluate(() => { const e = [...document.querySelectorAll('#ydpop .sbox, #ydpop .box, #ydpop .mg-blank')].find(e => e.getBoundingClientRect().width); if (!e) return null; const r = e.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
+      const w = bx || await wordAt(p, '#ydpop', '[A-Za-z]{4,}');
+      await tap(p, w);
+      const m2 = await marks(p, '#ydpop');
+      ok(m2.bg + m2.tx.length >= 1, `${T}: Picture pop-up: ${bx ? 'an answer box' : 'a word'} is colored (${JSON.stringify(m2)})`);
+    }
+    await p.keyboard.press('Escape'); await wait(300);
+    // the Steps view (pop-up from the slide)
+    const q = await p.evaluate(() => (window.AwsajSteps.list().find(x => x.kind === 'slide') || {}).q);
+    await p.evaluate(q => window.AwsajSteps.open(q, { mode: 'popup' }), q); await wait(900);
+    for (let k = 0; k < 2; k++) { const nx = await p.$('.ps-layer .ps-next'); if (nx) { await nx.click().catch(() => { }); await wait(400); } }
+    await p.click('#sbar [data-sb=mgcolor]'); await wait(300);
+    if (!(await p.evaluate(() => window.AwsajMagic.mode() === 'color'))) { await p.click('#sbar [data-sb=mgcolor]'); await wait(300); }
+    const L = '.ps-layer';
+    const part = await p.evaluate(L => { const ss = [...document.querySelectorAll(L + ' .ps-parts svg rect, ' + L + ' .ps-parts svg circle')].map(x => [x, x.getBoundingClientRect()]).filter(([, r]) => r.width > 16 && r.height > 16 && r.top > 0 && r.bottom < innerHeight - 100);
+      if (!ss.length) return null; ss.sort((a, b) => a[1].width * a[1].height - b[1].width * b[1].height); const r = ss[0][1]; return [r.left + 3, r.top + r.height / 2]; }, L);
+    ok(!!part, `${T}: Steps: a picture part to color`);
+    if (part) { await tap(p, part); ok((await marks(p, L)).fill.length >= 1, `${T}: Steps: a picture part is filled`); }
+    const wd = await wordAt(p, L + ' .ps-scroll', '[A-Za-z]{4,}');
+    const at = pt => p.evaluate(([x, y]) => { const e = document.elementFromPoint(x, y); return e ? e.tagName + '.' + (typeof e.className === 'string' ? e.className : '') + ' ' + (e.textContent || '').slice(0, 30) : 'none'; }, pt);
+    if (wd) { const where = await at(wd); await tap(p, wd); const m = await marks(p, L); ok(m.tx.some(t => /^word:/.test(t)), `${T}: Steps: a word is highlighted (${where}: ${JSON.stringify(m)})`); } else ok(false, `${T}: Steps: a word to highlight`);
+    // a box: an HTML box of the step, else a box (cell) of its table or picture
+    const before = await marks(p, L);
+    const sbx = await p.evaluate(L => { const e = [...document.querySelectorAll(L + ' .ps-scroll .box, ' + L + ' .ps-scroll .sbox, ' + L + ' .ps-scroll svg rect')].map(x => [x, x.getBoundingClientRect()]).filter(([x, r]) => r.width > 40 && r.height > 40 && r.top > 60 && r.bottom < innerHeight - 160 && !x.hasAttribute('data-mg-fill'));
+      if (!e.length) return null; const r = e[e.length - 1][1]; return [r.left + 6, r.top + 6]; }, L);
+    if (sbx) { await tap(p, sbx); const a = await marks(p, L); ok(a.bg + a.fill.length > before.bg + before.fill.length, `${T}: Steps: a box is filled (${JSON.stringify(a)})`); } else ok(false, `${T}: Steps: a box to fill`);
+    await p.evaluate(() => document.getElementById('clear').click()); await wait(300);
+    const mc = await marks(p, L);
+    ok(!mc.bg && !mc.tx.length && !mc.fill.length, `${T}: Steps: Clear wipes the step's colors (${JSON.stringify(mc)})`);
+    // Magic answer in the Steps view: the problem's answer under its words, then hidden again
+    await p.click('#sbar [data-sb=mganswer]'); await wait(300);
+    await p.evaluate(L => { const s = document.querySelector(L + ' .ps-scroll'); if (s) s.scrollTop = 0; }, L); await wait(200);
+    const qw = await wordAt(p, L + ' .ps-q', '[A-Za-z]{4,}') || await wordAt(p, L + ' .ps-scroll', '[A-Za-z]{4,}');
+    if (qw) {
+      await tap(p, qw);
+      const nt = await p.evaluate(L => (document.querySelector(L + ' [data-mg=note]') || {}).textContent || '', L);
+      ok(/^Answer: \S/.test(nt), `${T}: Steps: Magic answer shows the answer (${nt}) at ${await at(qw)} mode ${await p.evaluate(() => window.AwsajMagic.mode())}`);
+      const qwid = await p.evaluate(L => { const q = document.querySelector(L + ' .ps-qt'); return q ? Math.round(q.getBoundingClientRect().width) : 999; }, L);
+      ok(qwid > 300, `${T}: Steps: the problem's words keep their width (${qwid} px)`);
+      await tap(p, qw);
+      ok(await p.evaluate(L => !document.querySelector(L + ' [data-mg=note]'), L), `${T}: Steps: tapped again, it hides`);
+    } else ok(false, `${T}: Steps: the problem's words`);
+    // the Steps pop-up ends above the tool bar (the bar never covers the step)
+    const cover = await p.evaluate(() => { const a = document.getElementById('apPen'), s = document.querySelector('#pspop .ps-layer'); return !a || !a.classList.contains('on') ? 0 : Math.max(0, s.getBoundingClientRect().bottom - a.getBoundingClientRect().top); });
+    ok(cover <= 8, `${T}: Steps: the Magic answer bar does not cover the step (${cover} px)`);
+    await p.evaluate(() => window.AwsajSteps.close()); await wait(300);
+    ok(!p.errs.length, `${T}: no page errors ${p.errs.join(' | ')}`);
+    await p.context().close();
+  }
+
+  /* ---------------- 4. the PDF view (a sheet page) and the Regenerate pop-up over it */
+  {
+    const T = 'Magic color (PDF view)';
+    const p = await open(b, 'lessons/g2-compare-numbers-to-1000/index.html');
+    await p.evaluate(() => window.AwsajPlayer.setMode('sheet')); await wait(3500);
+    await p.click('#sbar [data-sb=mgcolor]'); await wait(300);
+    const pt = await p.evaluate(() => {
+      for (const pg of document.querySelectorAll('#sheet .spage')) {
+        const fr = pg.querySelector('iframe.hframe'); if (!fr || !fr.contentDocument) continue;
+        const e = [...fr.contentDocument.querySelectorAll('.box')].find(x => x.getBoundingClientRect().width); if (!e) continue;
+        e.scrollIntoView({ block: 'center' });
+        const r = e.getBoundingClientRect(), f = fr.getBoundingClientRect(), k = f.width / fr.offsetWidth;
+        return [f.left + (r.left + r.width / 2) * k, f.top + (r.top + r.height / 2) * k];
+      }
+      return null;
+    });
+    if (pt) {
+      await wait(300);
+      const pt2 = await p.evaluate(() => { for (const pg of document.querySelectorAll('#sheet .spage')) { const fr = pg.querySelector('iframe.hframe'); const e = fr && fr.contentDocument && [...fr.contentDocument.querySelectorAll('.box')].find(x => x.getBoundingClientRect().width); if (!e) continue; const r = e.getBoundingClientRect(), f = fr.getBoundingClientRect(), k = f.width / fr.offsetWidth; const y = f.top + (r.top + r.height / 2) * k; if (y > 0 && y < innerHeight - 100) return [f.left + (r.left + r.width / 2) * k, y]; } return null; });
+      await tap(p, pt2 || pt);
+      const n = await p.evaluate(() => [...document.querySelectorAll('#sheet iframe.hframe')].reduce((s, f) => s + (f.contentDocument ? f.contentDocument.querySelectorAll('[data-mg-bg]').length : 0), 0));
+      ok(n === 1, `${T}: an answer box on the sheet is filled (${n})`);
+    } else ok(false, `${T}: a sheet answer box`);
+    // Regenerate over the PDF view: its card takes Magic color
+    // (Same is in the problem's corner button, probmenu.js; before it, the .rgb buttons)
+    await p.waitForFunction(() => document.querySelectorAll('.pm.pm-sheet[data-items~="same"], #sheet .rgb').length > 0, null, { timeout: 15000 }).catch(() => { });
+    const sq = await p.evaluate(() => { const c = document.querySelector('.pm.pm-sheet[data-items~="same"]') || document.querySelector('#sheet .rgb'); return c && c.dataset.q; });
+    if (sq) {
+      await p.evaluate(q => { const m = (window.AwsajPlayer.sheetMap || []).find(x => x.q === q); if (m) window.AwsajPlayer.nav.sheet(m); }, sq); await wait(1500);
+      const pm = `.pm.pm-sheet[data-q="${sq}"]`;
+      if (await p.$(pm)) {
+        if (!(await p.$(pm + '.open'))) { await p.click(pm + ' > .pm-b'); await wait(300); }
+        await p.click(`${pm} [data-pm="same"]`); await wait(2500);
+      } else {
+        const ss = `#sheet .rgb[data-q="${sq}"]`;
+        if (await p.$(ss + '.rgb-fold')) { await p.click(ss + ' .rgb-more'); await wait(250); }
+        await p.click(`${ss} [data-rg="same"]`); await wait(2500);
+      }
+      if (!(await p.evaluate(() => window.AwsajMagic.mode() === 'color'))) { await p.click('#sbar [data-sb=mgcolor]'); await wait(300); }
+      const tgt = await p.evaluate(() => { const i = document.querySelector('#rgpop .rgp-i'); const e = [...i.querySelectorAll('.rg-jb, .rg-dc, .rg-ch, svg rect, svg circle')].find(x => x.getBoundingClientRect().width > 10);
+        const r = (e || i).getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
+      await tap(p, tgt);
+      const m = await marks(p, '#rgpop');
+      ok(m.bg + m.tx.length + m.fill.length >= 1, `${T}: the Regenerate pop-up's problem takes Magic color (${JSON.stringify(m)})`);
+      await p.evaluate(() => document.getElementById('clear').click()); await wait(300);
+      const m2 = await marks(p, '#rgpop');
+      ok(!m2.bg && !m2.tx.length && !m2.fill.length, `${T}: Clear wipes it`);
+    } else ok(false, `${T}: a Regenerate button on the sheet`);
+    ok(!p.errs.length, `${T}: no page errors ${p.errs.join(' | ')}`);
+    await p.context().close();
+  }
+
+  /* ---------------- 5. paper choices and answer bubbles (a homework paper, key view) */
+  {
+    const T = 'Magic color (paper choices)';
+    const p = await open(b, 'lessons/paper/?src=lessons/papers/g1-10-more-10-less/homework-core.json&view=key');
+    const has = await p.evaluate(() => { const S = window.AwsajPlayer.slides; const i = S.findIndex(s => s.querySelector('.pp-choices li b, .pp-circle > span')); if (i >= 0) window.AwsajPlayer.show(i); return i; });
+    await wait(500);
+    if (has >= 0) {
+      await p.click('#sbar [data-sb=mgcolor]'); await wait(300);
+      const bub = await p.evaluate(() => { const e = document.querySelector('#stage section.on .pp-choices li b') || document.querySelector('#stage section.on .pp-circle > span'); const r = e.getBoundingClientRect(); return [r.left + 3, r.top + r.height / 2]; });
+      await tap(p, bub);
+      const m = await marks(p, '#stage section.on');
+      ok(m.bg + m.tx.length === 1, `${T}: an answer bubble or choice is colored (${JSON.stringify(m)})`);
+    } else ok(false, `${T}: a paper with choices`);
+    ok(!p.errs.length, `${T}: no page errors ${p.errs.join(' | ')}`);
+    await p.context().close();
+  }
+
+  /* ---------------- 6. the bottom bar: no Tools; Tools in More opens the tools menu; Magic color on every page type */
+  const PAGES = [['lesson', LES + '#slide=10'], ['homework paper', 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json'],
+    ['warm-up paper', 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/warmup-core.json'], ['PDF view', LES]];
+  for (const [name, url] of PAGES) {
+    const T = 'bottom bar (' + name + ')';
+    const p = await open(b, url);
+    if (name === 'PDF view') { await p.evaluate(() => window.AwsajPlayer.setMode('sheet')); await wait(2000); }
+    const bar = await p.evaluate(() => ({ tools: !!document.querySelector('#sbar .sb-in > [data-sb=tools]'), mg: (b => !!b && !b.disabled && !b.hidden && b.offsetWidth > 0)(document.querySelector('#sbar [data-sb=mgcolor]')) }));
+    ok(!bar.tools, `${T}: no Tools button on the bar`);
+    ok(bar.mg, `${T}: Magic color on the bar`);
+    await p.click('#sbMoreBtn'); await wait(300);
+    const it = await p.$('#sbMore [data-sb=tools]:not([disabled])');
+    ok(!!it, `${T}: Tools is in More`);
+    if (it) {
+      await it.click(); await wait(600);
+      const menu = await p.evaluate(() => { const a = document.getElementById('apTools'), m = document.getElementById('more'); return (!!a && a.classList.contains('on') && getComputedStyle(a).opacity > 0.5 && a.querySelectorAll('[data-tool]').length > 0) || (!!m && m.classList.contains('open')); });
+      ok(menu, `${T}: Tools opens the tools menu`);
+    }
+    ok(!p.errs.length, `${T}: no page errors ${p.errs.join(' | ')}`);
+    await p.context().close();
+  }
+
+  /* ---------------- 7. Show answer */
+  {
+    const T = 'Show answer';
+    for (const les of [LES, 'lessons/g2-compare-numbers-to-1000/index.html']) {
+      const p = await open(b, les);
+      const n = await p.evaluate(() => window.AwsajPlayer.slides.length);
+      let withKey = 0, off = 0, works = 0, bad = [];
+      for (let i = 0; i < n; i++) {
+        await p.evaluate(i => window.AwsajPlayer.show(i), i); await wait(200);
+        const s = await p.evaluate(() => { const M = window.AwsajMagic, sec = document.querySelector('#stage section.on');
+          if (/answers/i.test((sec.querySelector('.bar span') || {}).textContent || '')) return { key: false };
+          const cells = [...sec.querySelectorAll('.wcell, .acell, .ccell, .ylist > li, .ecell')], probs = cells.length ? cells : [sec];
+          const key = !!sec.querySelector('.answer') || probs.some(pr => { try { return !!M.slideAns({ kind: 'slide' }, pr); } catch (e) { return false; } });
+          const bt = document.querySelector('#sbar [data-sb=answer]'); return { key, off: !bt || bt.disabled || bt.hidden }; });
+        if (!s.key) continue;
+        withKey++; if (s.off) { off++; bad.push(i + 1); continue; }
+        await p.click('#sbar [data-sb=answer]'); await wait(250);
+        const shown = await p.evaluate(() => { const sec = document.querySelector('#stage section.on'), a = sec.querySelector('.answer');
+          if (sec.dataset.wans) return sec.querySelectorAll('.wcell.wshow').length === 1 ? 'one' : false;   // a Warm-up slide (warmans.js): one problem's answer per press
+          return (a && !a.hidden) || sec.getAttribute('data-mg-rev') === '1'; });
+        const word = await p.$eval('#sbar [data-sb=answer]', e => e.textContent);
+        if (shown === 'one' || (shown && /Hide answer/.test(word))) works++; else bad.push('works:' + (i + 1));
+        await p.click('#sbar [data-sb=answer]'); await wait(200);
+      }
+      ok(withKey > 5 && off === 0, `${T}: ${les}: on every slide with an answer (${withKey} slides, off on ${off}: ${bad})`);
+      ok(works === withKey, `${T}: ${les}: it shows the answer and says Hide answer (${works} of ${withKey}) ${bad}`);
+      // the PDF view: each sheet page with an answer
+      await p.evaluate(() => window.AwsajPlayer.setMode('sheet')); await wait(3000);
+      const pages = await p.evaluate(() => document.querySelectorAll('#sheet .spage').length);
+      let pk = 0, poff = 0, pw = 0;
+      for (let i = 0; i < pages; i++) {
+        await p.evaluate(i => { const m = (window.AwsajPlayer.sheetMap || []).find(x => x.p === i); if (m) window.AwsajPlayer.nav.sheet(m); else document.querySelectorAll('#sheet .spage')[i].scrollIntoView({ block: 'start' }); }, i); await wait(1200);
+        const s = await p.evaluate(i => { const fr = document.querySelectorAll('#sheet .spage')[i].querySelector('iframe.hframe'); if (!fr || !fr.contentDocument) return { key: false };
+          const key = [...fr.contentDocument.querySelectorAll('[data-q]')].some(q => { try { return !!window.AwsajMagic.sheetAns(q); } catch (e) { return false; } });
+          const bt = document.querySelector('#sbar [data-sb=answer]'); return { key, off: !bt || bt.disabled || bt.hidden }; }, i);
+        if (!s.key) continue; pk++; if (s.off) { poff++; continue; }
+        await p.click('#sbar [data-sb=answer]'); await wait(300);
+        const n2 = await p.evaluate(i => { const d = document.querySelectorAll('#sheet .spage')[i].querySelector('iframe.hframe').contentDocument; return d.querySelectorAll('[data-mg-on], .mg-circ, [data-mg=note]').length; }, i);
+        if (n2 > 0) pw++;
+        await p.click('#sbar [data-sb=answer]'); await wait(200);
+      }
+      ok(pk > 0 && poff === 0 && pw === pk, `${T}: ${les}: PDF view pages with an answer show it (${pk} pages, off on ${poff}, shown on ${pw})`);
+      ok(!p.errs.length, `${T}: ${les}: no page errors ${p.errs.join(' | ')}`);
+      await p.context().close();
+    }
+    // a homework paper's student view: Show answer opens the key view at the question, the answer shown
+    const p = await open(b, 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json');
+    ok(await p.evaluate(() => !document.documentElement.innerHTML.includes('pp-kp')), `${T}: homework student view holds no answers`);
+    await p.evaluate(() => window.AwsajPlayer.show(3)); await wait(400);
+    ok(await p.$eval('#sbar [data-sb=answer]', e => !e.disabled && !e.hidden), `${T}: homework student view: Show answer is on`);
+    await Promise.all([p.waitForNavigation({ timeout: 15000 }).catch(() => { }), p.click('#sbar [data-sb=answer]')]);
+    await p.waitForFunction(() => window.AwsajMagic && window.AwsajPlayer && window.AwsajPlayer.answer, null, { timeout: 20000 }).catch(() => { }); await wait(2500);
+    const kv = await p.evaluate(() => ({ key: /view=key/.test(location.search), cur: window.AwsajPlayer.nav.cur(), shown: window.AwsajPlayer.answer.shown(), reveal: /reveal=/.test(location.search) }));
+    ok(kv.key && kv.cur === 3 && kv.shown && !kv.reveal, `${T}: it opens the key view at the same question with the answer shown (${JSON.stringify(kv)})`);
+    // an assessment's student view stays without answers
+    const a = await open(b, 'lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre.pdf');
+    await a.evaluate(() => window.AwsajPlayer.show(2)); await wait(300);
+    ok(await a.$eval('#sbar [data-sb=answer]', e => e.disabled || e.hidden), `${T}: an assessment's student view has no Show answer`);
+    ok(!p.errs.length && !a.errs.length, `${T}: no page errors ${p.errs.concat(a.errs).join(' | ')}`);
+    await p.context().close(); await a.context().close();
+  }
+
+  await b.close();
+  console.log(`draw_tools_test: ${passes} passed, ${fails} failed`);
+  process.exit(fails ? 1 : 0);
+})().catch(e => { console.error(e); process.exit(1); });

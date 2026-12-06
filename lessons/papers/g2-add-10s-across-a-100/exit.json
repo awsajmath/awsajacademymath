@@ -39,7 +39,8 @@
     "introduce": "In this problem we jump past 400 to work out 376 + 50.",
     "ell": "Read it aloud. Frame: “I add ___ to get to ___.”",
     "tier2": "Allow base 10 or a 10s track."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Add_10s_across_a_100-exit-2",

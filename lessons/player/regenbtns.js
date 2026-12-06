@@ -1,18 +1,15 @@
-/* Regenerate buttons on the lesson problems (Tim, 5 Dec: "the regenerate, practice and the other buttons should be on
-   the problem on both PDF and slides").
-   Each lesson problem the Regenerate engine (lessons/regen/regen.js) can make again gets a small cluster of icon buttons
-   in its corner: Easier, Same (a new version), Harder, Practice page, Feedback. Which problems, and with what engine
-   params: lessons/player/regen_matches.json (built by build_regen_matches.py from lessons/regen/coverage*.py).
-     Slides: a box on a Check or Exit slide, a You Do list row: in the box's top-right corner (the box's own content
-       keeps clear of it); a one-problem slide (I Do, We Do, Extra Practice): a column at the slide's top-right, under
-       the title bar, in the slide's side margin. Where it would still touch the problem's words, picture or answer box,
-       it folds to one button that opens the five.
-     PDF (the player's sheet view): the same cluster on each sheet problem that is a matched slide problem (data-q).
+/* Regenerate on the lesson problems and the paper questions (Tim, 5 Dec: "the regenerate, practice and the other
+   buttons should be on the problem on both PDF and slides"; 5 Dec, night: "One corner button per problem").
+   Each problem the Regenerate engine (lessons/regen/regen.js) can make again gets Easier, Same (a new version), Harder
+   and Practice page in its corner button (probmenu.js: one small square button; touching it opens the group, with
+   Steps and Feedback). Which problems, and with what engine params:
+     lessons:  lessons/player/regen_matches.json (build_regen_matches.py, from lessons/regen/coverage*.py)
+     papers:   lessons/player/paper_matches/<slug>.json (build_paper_matches.py, the same sorting; lessons/paper/)
+   Slides: the problem's own menu (a box on a Warm-up, Check or Exit slide, a You Do list row, a one-problem slide, a
+   paper question); the PDF view: the sheet problem's menu (probmenu.js places both).
    Easier / Same / Harder show a generated problem big (the player's big view, #ydpop, with its own pen ink; in the PDF
    view an overlay with the same look over the sheet); its version code shows small; Easier / Harder there step from the
-   problem shown. Practice page: 8 problems, easy to hard, and a key, in a new tab with Print. Feedback: the player's
-   feedback dialog about this problem. Buttons are at least 44 x 44 px on screen at any zoom; they never print.
-   More > "Problem buttons" hides or shows them (remembered on this device: localStorage awsajPlayer:regenBtns).
+   problem shown. Practice page: 8 problems, easy to hard, and a key, in a new tab with Print.
    The engine (about 540 KB) loads on the first tap only. Drawing a problem: regenview.js (ported from the engine demo). */
 (function () {
   'use strict';
@@ -20,14 +17,10 @@
   const HERE = (document.currentScript && document.currentScript.src) || '';
   const DIR = HERE.slice(0, HERE.lastIndexOf('/') + 1);
   const L = window.LESSON || {};
-  const LSK = 'awsajPlayer:regenBtns';
   const R = window.AwsajRegen = { ready: false, list: [], clusters: [] };
-  const lsGet = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
-  const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { } };
-  let on = lsGet(LSK) !== 'off';
-  const root = document.documentElement;
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const TOUCH = 46;                                // screen px per button (44 px is the least for a touch target)
+  let PM = null;
 
   /* ---------------------------------------------------------------- icons: Lucide (vendor/lucide.js); the ones it lacks, from lucide-static 1.83.0 (ISC) */
   const OWN = {
@@ -48,6 +41,14 @@
     more: { ic: 'wand-sparkles', word: 'New', tip: 'New problems like this one: Easier, Same, Harder, Practice page, Feedback' }
   };
   const btnHTML = (k, extra) => `<button type="button" class="rgb-b rgb-${k}" data-rg="${k}" title="${esc(BTN[k].tip)}" aria-label="${esc(BTN[k].tip)}"${extra || ''}>${icon(BTN[k].ic)}<span class="rgb-c">${BTN[k].word}</span></button>`;
+  // the big view's own buttons (Easier, Same, Harder, Practice page from the problem shown): TOUCH px on screen at any scale
+  function sizeCluster(c) {
+    const r = [...c.querySelectorAll('.rgb-b')].map(b => b.getBoundingClientRect()).find(x => x.width > 0); if (!r) return false;
+    const u0 = +getComputedStyle(c).getPropertyValue('--rgu') || 1, s = r.width / (TOUCH * u0) || 1;
+    const u = Math.max(0.3, Math.min(8, 1 / s));
+    if (Math.abs(u - u0) / u0 < 0.03) return false;
+    c.style.setProperty('--rgu', u.toFixed(4)); return true;
+  }
 
   /* ---------------------------------------------------------------- the engine: loaded on the first tap */
   const ENGINE = ['pictures/objects.js', 'regen.js', 'banks/banks.js', 'types/truefalse.js', 'types/tiny.js', 'types/match.js', 'types/sort.js', 'types/estimate.js', 'types/story.js', 'types/check.js'];
@@ -101,167 +102,31 @@
     return at;
   }
 
-  /* ---------------------------------------------------------------- the clusters */
-  function makeCluster(m, kind) {
-    const el = document.createElement('div');
-    el.className = 'rgb rgb-' + kind; el.setAttribute('role', 'group'); el.setAttribute('aria-label', 'New problems like this one');
-    el.dataset.q = m.q;
-    const ks = ['easier', 'same', 'harder', 'practice', 'feedback'].filter(k => !(k === 'easier' && m.hide.includes('e')) && !(k === 'harder' && m.hide.includes('h')));
-    el.innerHTML = btnHTML('more', ' aria-expanded="false"') + '<div class="rgb-all">' + ks.map(k => btnHTML(k)).join('') + '</div>';
-    el._m = m;
-    // a tap here is never a tap on the problem (which opens it big) or on the sheet (which picks a problem)
-    ['pointerdown', 'mousedown', 'touchstart'].forEach(t => el.addEventListener(t, e => e.stopPropagation(), { passive: true }));
-    el.addEventListener('click', e => {
-      e.stopPropagation(); e.preventDefault();
-      const b = e.target.closest('[data-rg]'); if (!b) return;
-      const k = b.dataset.rg;
-      if (k === 'more') { const o = !el.classList.contains('open'); closeMenus(); el.classList.toggle('open', o); b.setAttribute('aria-expanded', String(o)); return; }
-      closeMenus(); act(m, k);
+  /* ---------------------------------------------------------------- the problem's corner button (probmenu.js): Easier, Same, Harder, Practice page */
+  // slides: the problem's menu (one per problem, shared with Steps and Feedback); the PDF view: the sheet problem's menu
+  // (probmenu.js places both)
+  function addItems(el, m) {
+    ['easier', 'same', 'harder', 'practice'].forEach(k => {
+      if ((k === 'easier' && m.hide.includes('e')) || (k === 'harder' && m.hide.includes('h'))) return;
+      PM.add(el, k, () => act(m, k));
     });
-    return el;
   }
-  const closeMenus = () => document.querySelectorAll('.rgb.open').forEach(c => { c.classList.remove('open'); const b = c.querySelector('.rgb-more'); if (b) b.setAttribute('aria-expanded', 'false'); });
-  document.addEventListener('pointerdown', e => { if (!e.target.closest || !e.target.closest('.rgb.open')) closeMenus(); }, true);
-
-  // the size of one local px on screen: buttons stay TOUCH px on screen whatever the slide's scale, A+ zoom or list zoom
-  function sizeCluster(c) {
-    const r = [...c.querySelectorAll('.rgb-b')].map(b => b.getBoundingClientRect()).find(x => x.width > 0); if (!r) return false;
-    // the button's width on screen against its width in its own px (46 x --rgu): works with transforms and CSS zoom alike
-    const u0 = +getComputedStyle(c).getPropertyValue('--rgu') || 1, s = r.width / (TOUCH * u0) || 1;
-    const u = Math.max(0.3, Math.min(8, 1 / s));
-    if (Math.abs(u - u0) / u0 < 0.03) return false;
-    c.style.setProperty('--rgu', u.toFixed(4)); return true;
-  }
-
-  // what the problem shows: text lines, pictures, answer boxes (the cluster must not cover any of them)
-  const CONTENT = 'img, svg, canvas, .sbox, .jbox, .kd, td, th, .sfrac, input';
-  function contentRects(host, skip) {
-    const out = [], add = r => { if (r.width > 1 && r.height > 1) out.push(r); };
-    const doc = host.ownerDocument, tw = doc.createTreeWalker(host, NodeFilter.SHOW_TEXT);
-    const hidden = e => e.closest('.rgb, template, .answer, style, script, #ydpop, #ydhead, .fillwork');
-    for (let n = tw.nextNode(); n; n = tw.nextNode()) {
-      if (!n.nodeValue.trim()) continue; const p = n.parentElement; if (!p || hidden(p) || p.closest('svg')) continue;
-      const rg = doc.createRange(); rg.selectNodeContents(n); [...rg.getClientRects()].forEach(add);
-    }
-    host.querySelectorAll(CONTENT).forEach(e => { if (hidden(e) || (e.tagName.toLowerCase() === 'svg' && e.parentElement.closest('svg')) || (skip && skip(e))) return;
-      if (getComputedStyle(e).visibility === 'hidden') return; add(e.getBoundingClientRect()); });
-    return out;
-  }
-  const hits = (a, list, pad) => list.filter(r => a.left < r.right + pad && a.right > r.left - pad && a.top < r.bottom + pad && a.bottom > r.top - pad);
-  // slides: does the cluster touch its problem? (-> folded, and checked again)
-  function overlapSlide(c) {
-    const host = c._host; if (!host || !c.offsetParent) return [];
-    const parts = [...c.querySelectorAll(':scope > .rgb-b:not([hidden]), :scope > .rgb-all')].filter(x => getComputedStyle(x).display !== 'none').map(x => x.getBoundingClientRect());
-    const list = contentRects(host);
-    return parts.reduce((a, r) => a.concat(hits(r, list, 2)), []);
-  }
-
-  /* slides */
   function placeSlides() {
-    const at = places();
+    const at = L.paper ? paperPlaces() : places();
     R.list.forEach(m => {
       const p = at[m.q.replace(/^pre-/, 'prereq-')]; m.slide = p || null; if (!p || !p.el) return;
-      const c = makeCluster(m, p.kind); c._host = p.el; m.cl = c;
-      p.el.appendChild(c);
-      p.el.classList.add('rgon', 'rgon-' + p.kind);
-      R.clusters.push(c);
+      const el = PM.get(p.el, m.q, p.kind); m.cl = el; addItems(el, m);
+      R.clusters.push(el);
+      // the PDF view: the same items on the sheet problem's menu
+      m.sc = PM.sheet(m.q); addItems(m.sc, m);
     });
     R.placed = R.clusters.length;
   }
-  // the title bar's bottom and the "I can" strip (stems.js): the column starts under them
-  function slideTop(sec) {
-    const v = parseFloat(sec.style.getPropertyValue('--st-top'));
-    if (v && root.classList.contains('stems') && sec.classList.contains('st')) return v;
-    const b = sec.querySelector(':scope > .bar'); return b ? b.offsetTop + b.offsetHeight + 14 : 40;
-  }
-  // a cluster on the slide shown now: its size, its room (the box's content keeps clear of it), folded if it still touches
-  let refitT = 0;
-  function layoutCurrent() {
-    if (!P || !on) return;
-    const sec = P.slides[P.nav.cur()]; if (!sec || P.nav.mode() !== 'slides') return;
-    let changed = false;
-    sec.querySelectorAll('.rgb').forEach(c => {
-      if (sizeCluster(c)) changed = true;
-      const u = +c.style.getPropertyValue('--rgu') || 1, host = c._host, kind = c._m.slide.kind;
-      const bw = TOUCH * u;                          // one button, in the slide's px
-      if (kind === 'slide') {
-        const top = slideTop(sec) + 'px'; if (c.style.top !== top) c.style.top = top;
-        const want = Math.max(110, Math.round(bw + 24)) + 'px';
-        if (sec.style.getPropertyValue('--rgr') !== want) { sec.style.setProperty('--rgr', want); changed = true; }
-      } else if (kind === 'cell') {
-        const want = Math.round(bw + 20 * u) + "px";
-        if (host.style.getPropertyValue('--rgw') !== want) { host.style.setProperty('--rgw', want); changed = true; }
-      }
-    });
-    if (changed) { clearTimeout(refitT); refitT = setTimeout(() => { try { P.refit(); } catch (e) { } checkFold(sec); }, 60); }
-    else checkFold(sec);
-  }
-  function checkFold(sec) {
-    sec.querySelectorAll('.rgb').forEach(c => {
-      if (c.classList.contains('open')) return;
-      let ov = overlapSlide(c);
-      if (ov.length && !c.classList.contains('rgb-fold')) { c.classList.add('rgb-fold'); ov = overlapSlide(c); }
-      else if (!ov.length && c.classList.contains('rgb-fold') && !c._foldTried) {   // try unfolded again once (the room may have grown)
-        c._foldTried = true; c.classList.remove('rgb-fold'); if (overlapSlide(c).length) c.classList.add('rgb-fold');
-      }
-      c.dataset.ov = ov.length ? String(ov.length) : '';
-    });
-  }
-
-  /* PDF (sheet view): a cluster on each sheet problem (data-q) that is a matched slide problem */
-  function placeSheet() {
-    if (!on || P.nav.mode() !== 'sheet') return;
-    const pages = P.sheetPages(), map = P.sheetMap || [], outs = new Map();
-    R.list.forEach(m => {
-      if (!m.slide) return;                        // only the problems that have their buttons on the slides
-      const e = map.find(x => x.q === m.q && pages[x.p]); if (!e) return;
-      const pg = pages[e.p].el;
-      let c = m.sc;
-      if (!c) { c = m.sc = makeCluster(m, 'sheet'); R.sheetClusters = (R.sheetClusters || []).concat(c);
-        const w = c.querySelector('.rgb-more .rgb-c'); if (w) w.textContent = ((GP[m.q] || {}).label || 'New').replace(/\s*★+$/, '').replace(/^Extra Practice/, 'Extra'); }
-      c._e = e;
-      if (c.classList.contains('open')) return;
-      sizeCluster(c);
-      // placing it again moves it in the page (which would take the focus from a button in it, e.g. Steps after Close)
-      const fo = c.contains(document.activeElement) ? document.activeElement : null;
-      if (foldSheet(c, pg, e) === 'out') { if (!outs.has(pg)) outs.set(pg, []); outs.get(pg).push(c); }
-      if (fo && document.activeElement !== fo) { try { fo.focus({ preventScroll: true }); } catch (x) { } }
-    });
-    // buttons beside the page: in the order of their problems, never on top of each other
-    outs.forEach(list => { list.sort((a, b) => a._top - b._top); let y = -1e9;
-      list.forEach(c => { const t = Math.max(c._top, y); c.style.top = t + 'px'; y = t + c.offsetHeight + 6; }); });
-  }
-  // the sheet problem's own content (inside its page frame) on screen
-  function sheetContent(pg, e) {
-    const f = pg.querySelector('iframe.hframe'), d = f && f.contentDocument; if (!d) return null;
-    const host = [...d.querySelectorAll('[data-q]')].find(x => x.dataset.q === e.q); if (!host) return null;
-    const fr = f.getBoundingClientRect(), k = fr.width / (f.offsetWidth || fr.width);
-    return contentRects(host).map(r => ({ left: fr.left + r.left * k, right: fr.left + r.right * k, top: fr.top + r.top * k, bottom: fr.top + r.bottom * k }));
-  }
-  // in the problem's top-right corner: the five, else one button that opens them; where even that touches the
-  // problem's words, picture or answer boxes (a small page), one button beside the page at the problem's top, named
-  // for the problem ("Check C")
-  function foldSheet(c, pg, e) {
-    const top = e.t * pg.offsetHeight + 4;
-    const inside = () => { if (c.parentElement !== pg) pg.appendChild(c);
-      c.classList.remove('rgb-out'); c.style.left = ''; c.style.top = top + 'px'; c.style.right = `calc(${((1 - e.r) * 100).toFixed(3)}% + 4px)`; };
-    const list = sheetContent(pg, e);
-    c.classList.remove('rgb-fold'); inside();
-    if (!list) { c.classList.add('rgb-fold'); c.dataset.ov = ''; return 'in'; }      // a PDF page (no text to check): one button
-    const ov = () => [...c.querySelectorAll(':scope > .rgb-b, :scope > .rgb-all')].filter(x => getComputedStyle(x).display !== 'none')
-      .reduce((a, x) => a.concat(hits(x.getBoundingClientRect(), list, 2)), []);
-    let o = ov(); if (o.length) { c.classList.add('rgb-fold'); o = ov(); }
-    if (o.length) {
-      const box = document.getElementById('sheet').getBoundingClientRect(), pr = pg.getBoundingClientRect(), u = +c.style.getPropertyValue('--rgu') || 1;
-      if (box.right - pr.right >= (TOUCH + 16) && pr.right > box.left) {
-        // beside the page: in the page's own container (the page clips what sticks out of it)
-        if (c.parentElement !== pg.parentElement) pg.parentElement.appendChild(c);
-        c.classList.add('rgb-out'); c.style.right = ''; c.style.left = (pg.offsetLeft + pg.offsetWidth + 8 * u) + 'px'; c._top = pg.offsetTop + top;
-        c.dataset.ov = ''; return 'out';
-      }
-    }
-    c.dataset.ov = o.length ? String(o.length) : '';
-    return 'in';
+  // a paper (lessons/paper/paper.js): one question per slide (section data-q="q-1" ...)
+  function paperPlaces() {
+    const at = {};
+    P.slides.forEach(s => { if (s.dataset.sec === 'Question' && s.dataset.q) at[s.dataset.q] = { el: s, kind: 'slide' }; });
+    return at;
   }
 
   /* ---------------------------------------------------------------- the actions */
@@ -288,6 +153,7 @@
     card.innerHTML = `<div class="rg-bar ${level}"><span>${LEVEL[level]} <small>${esc(p.gradeLabel)} · like ${esc((GP[m.q] || {}).label || 'this problem')}</small></span><span class="rg-code" title="Version code">${esc(p.code)}</span></div>` +
       `<div class="rg-body">${window.AwsajRegenView.problemHTML(p, { scale: 1, avail: 760 })}</div>`;
     card.dataset.type = m.type; card.dataset.level = level; card.dataset.code = p.code;
+    card._rg = p;                                   // Magic answer (magic.js) draws the key from it
     // the view's own buttons: step from the problem shown
     const tools = document.createElement('span'); tools.className = 'rgb rgb-head';
     tools.innerHTML = (Rg.canEasier(p) ? btnHTML('easier') : '') + btnHTML('same') + (Rg.canHarder(p) ? btnHTML('harder') : '') + btnHTML('practice');
@@ -363,41 +229,34 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
     toast('Allow pop-ups for this site to open the practice page.');
   }
 
-  /* ---------------------------------------------------------------- on / off (More > Problem buttons) */
-  function setOn(v) {
-    on = !!v; lsSet(LSK, on ? 'on' : 'off'); root.classList.toggle('rg-off', !on);
-    if (on) { layoutCurrent(); placeSheet(); }
-    try { P.refit(); } catch (e) { }
-    window.dispatchEvent(new Event('resize'));        // the PDF view's pages: their width with or without the gutter
-    toast(on ? 'Problem buttons are on.' : 'Problem buttons are off.');
-  }
-  R.set = setOn; R.on = () => on; R.engine = engine; R.act = (q, k) => { const m = R.list.find(x => x.q === q); if (m) act(m, k); };
+  /* ---------------------------------------------------------------- on / off (More > Problem buttons: probmenu.js) */
+  R.set = v => PM.set(v); R.on = () => PM.on(); R.engine = engine; R.act = (q, k) => { const m = R.list.find(x => x.q === q); if (m) act(m, k); };
 
   /* ---------------------------------------------------------------- start */
+  // the matches: a lesson's from regen_matches.json; a paper's from paper_matches/<slug>.json (build_paper_matches.py),
+  // by the question's item id (GP[q].pid)
+  async function matches() {
+    if (L.paper && L.paper.file) {
+      const [slug, name] = String(L.paper.file).split('/');
+      const r = await fetch(DIR + 'paper_matches/' + slug + '.json'); if (!r.ok) return [];
+      const d = await r.json(), mine = ((d && d.papers) || {})[name] || {};
+      return Object.keys(GP).filter(q => GP[q].pid && mine[GP[q].pid]).map(q => { const [type, params, hide] = mine[GP[q].pid];
+        return { part: 'q', n: +q.split('-')[1], type, params, hide: hide || '', tier: params.tier, q }; });
+    }
+    const d = await (await fetch(DIR + 'regen_matches.json')).json();
+    const ms = ((d && d.lessons) || {})[L.id] || [];
+    return ms.map(([part, n, type, params, hide]) => ({ part, n, type, params, hide: hide || '', tier: params.tier, q: QK[part] + '-' + n }));
+  }
   let tries = 0;
   (function wait() {
-    P = window.AwsajPlayer;
-    if (!(P && P.nav && P.slides && P.openGen) && tries++ < 200) return setTimeout(wait, 50);
-    if (!P || !P.nav || !L.id) return;
+    P = window.AwsajPlayer; PM = window.AwsajProbMenu;
+    if (!(P && P.nav && P.slides && P.openGen && PM && PM.ready) && tries++ < 300) return setTimeout(wait, 50);
+    if (!P || !P.nav || !PM || !L.id) { R.ready = true; return; }
     GP = L.guideProblems || {};
-    fetch(DIR + 'regen_matches.json').then(r => r.json()).then(d => {
-      const ms = ((d && d.lessons) || {})[L.id] || [];
-      R.list = ms.map(([part, n, type, params, hide]) => ({ part, n, type, params, hide: hide || '', tier: params.tier, q: QK[part] + '-' + n }));
-      if (!R.list.length) { R.ready = true; return; }
-      root.classList.toggle('rg-off', !on);
-      document.body.classList.add('rg-gutter');
-      placeSlides();
+    matches().then(list => {
+      R.list = list;
+      if (R.list.length) placeSlides();
       R.ready = true;
-      const tick = () => { if (!on) return; if (P.nav.mode() === 'sheet') placeSheet(); else layoutCurrent(); };
-      const mo = new MutationObserver(() => setTimeout(tick, 30));        // a new slide, the sheet view: place again
-      P.slides.forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
-      mo.observe(document.body, { attributes: true, attributeFilter: ['class'] });
-      window.addEventListener('resize', () => setTimeout(tick, 120));
-      setInterval(tick, 700);
-      tick();
-      const add = () => { if (!window.AwsajBar) return;
-        window.AwsajBar.add({ id: 'regen', g: 'Lesson', label: 'Problem buttons', ic: 'rotate-cw', title: 'Easier, Same, Harder, Practice page and Feedback on each problem: show or hide', run: () => setOn(!on), active: () => on, avail: () => true }); };
-      if (window.AwsajBar) add(); else setTimeout(add, 1500);
     }).catch(() => { R.ready = true; });
   })();
 })();

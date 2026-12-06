@@ -38,7 +38,8 @@
     "introduce": "In this problem we complete a fraction equal to 1/4.",
     "ell": "Read the instruction aloud. Point to “arrows” on the picture.",
     "tier2": "Times table square allowed. No other help: this is the check."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Equivalent_to_a_unit_fraction-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "In this problem we use bars to find a fraction equal to 1/3.",
     "ell": "Point to “equivalent” on the word wall. Students may use: “1/3 is equivalent to ___.”",
     "tier2": "Read the instruction aloud. Let them count the small parts with a pencil."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

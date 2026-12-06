@@ -38,7 +38,8 @@
     "introduce": "Find 3 sevenths × 4.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G5_Multiply_fractions_by_integers-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Find 1 and 3 quarters × 3.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

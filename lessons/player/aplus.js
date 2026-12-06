@@ -144,7 +144,7 @@
         ${vb('data-ink="pen"', 'pen', 'Pen', 'Pen (P). Two fingers move the page')}
         ${vb('data-ink="hl"', 'hl', 'Highlight', 'Highlighter (H)')}
         ${vb('data-ink="eraser"', 'eraser', 'Eraser', 'Eraser (E)')}
-        ${vb('data-ink="color"', 'wand', 'Color', 'Magic color: tap part of a picture to color it in (M)', ' ap-mgc')}
+        ${vb('data-ink="color"', 'wand', 'Color', 'Magic color: tap part of a picture, a number, a box or a word to color it in (M)', ' ap-mgc')}
         ${vb('data-ink="answer"', 'spark', 'Reveal', 'Magic answer: tap an answer box to reveal its answer', ' ap-mga')}
         ${vb('id="apUndo"', 'undo', 'Undo', 'Undo (Ctrl+Z)')}
         ${vb('data-tidy hidden', 'tidy', 'Tidy', 'Tidy: bring every tool back into its tab')}
@@ -1200,7 +1200,7 @@
       if (c === 'print') setTimeout(() => NAV.openPrint && NAV.openPrint(), 30);
       if (c === 'whole') { activate('guide'); const w = $('#gWhole'); if (w) w.click(); }
       if (c === 'notes') { if (view !== 'slides') setView('slides'); $('#notesBtn').click(); }
-      if (c === 'answer') { if (view === 'slides') $('#ansBtn').click(); else toast('The answer button is for the slides.'); renderPos(); }
+      if (c === 'answer') { $('#ansBtn').click(); renderPos(); }
       if (c === 'extra') { P.extraPractice(); setTimeout(renderBits, 60); }
       if (c === 'big') { if (view !== 'slides') setView('slides'); setTimeout(() => $('#pkBig').click(), 150); }
       if (c === 'pd') { let T = null; try { T = window.top !== window && window.top.AwsajPD; } catch (x) { } if (T) T.show('deck'); else location.href = new URL('../../pd-mode.html?show=site&u=' + encodeURIComponent(location.pathname + location.search + location.hash), location.href).href; }
@@ -1278,7 +1278,7 @@
       toolsPop.classList.toggle('on', !!show);
     }
     $('#apAll').onclick = e => { e.stopPropagation(); showTools(!toolsPop.classList.contains('on')); };
-    document.addEventListener('click', e => { if (!e.target.closest('#apTools, #apAll, [data-mm=tools]')) showTools(false); });
+    document.addEventListener('click', e => { if (!e.target.closest('#apTools, #apAll, [data-mm=tools], [data-sb=tools]')) showTools(false); });
 
     // Navigate: ◀ ▶ step through the problems (a slide's boxes too), in the sheet's order
     $('#apPrev').onclick = () => { released = false; P.step(-1); };
@@ -1297,9 +1297,10 @@
       $$('#apTeach .ap-mgc, #apTeach .ap-mga').forEach(b => { b.disabled = noMagic; b.dataset.t0 = b.dataset.t0 || b.title; b.title = noMagic ? 'Magic pens are off: this lesson\'s sheet is a PDF only' : b.dataset.t0; });
       if (noMagic && MG && MG.mode()) { MG.off(); syncInk(); }
       pdfNote.classList.toggle('on', noMagic);
-      const ans = $('#stage section.on .answer');
-      $('#apHdrAns').hidden = view !== 'slides' || !ans;
-      if (ans) $('#apHdrAns').innerHTML = ic(ans.hidden ? 'eye' : 'hide') + `<span class="bl">${ans.hidden ? 'Answer' : 'Hide'}</span>`;
+      // Show answer: any slide, pop-up or sheet (PDF view) page with an answer (player.js answer, magic.js)
+      const AN = P.answer, ansHas = AN ? AN.has() : !!$('#stage section.on .answer'), ansOn = ansHas && (AN ? AN.shown() : !$('#stage section.on .answer').hidden);
+      $('#apHdrAns').hidden = !ansHas;
+      if (ansHas) { const hh = ic(ansOn ? 'hide' : 'eye') + `<span class="bl">${ansOn ? 'Hide' : 'Answer'}</span>`; if ($('#apHdrAns').innerHTML !== hh) $('#apHdrAns').innerHTML = hh; }
       $('#apHdrXp').hidden = $('#xpBtn').hidden;
       const ct = ($('#fbCt') || {}).textContent || ''; $('#apFbB .ct').textContent = ct.trim();
     }
@@ -1330,20 +1331,44 @@
       const sbPen = root.classList.contains('sb') && $('#sbar [data-sb=pen]');
       const m = curInk(), cl = (sbPen || $('#apTeach')).getBoundingClientRect();
       let html = '';
-      if (m === 'pen') html = [...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw${b.dataset.col === P.color() ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" aria-label="Pen color"></button>`).join('');
-      // pen size lives in ⚙ Settings (one place; [ and ] still change it)
-      if (m === 'pen' || m === 'hl' || m === 'eraser') html += `<button class="ap-ib ap-vb" type="button" data-clear title="Clear the ink here" aria-label="Clear the ink">${ic('trash')}<span class="vw">Clear</span></button><span class="hint">${m === 'eraser' ? 'Rub out a line' : 'Two fingers move the page'} · size: ${['thin', 'medium', 'thick'][P.size()] || 'medium'} (Settings)</span>`;
+      // pen colours: the pen's four and the Magic color ones (smaller swatches, one row at 1366 wide; Tim, 5 Dec, night)
+      if (m === 'pen') html = [...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw sm${b.dataset.col === P.color() ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" title="${esc(b.title || 'Pen color')}" aria-label="${esc(b.title || 'Pen color')}"></button>`).join('');
+      // two small sliders where the hint was: Size and Transparency (the eraser: Size only). Two fingers still move the page;
+      // ⚙ Settings' thin / medium / thick is where the Size slider starts.
+      const R = P.penRange || { w: [2, 40], t: [0, 90] };
+      const sl = (k, lab, lo, hi, st) => `<label class="ap-sl"><span>${lab}</span><input type="range" data-sl="${k}" min="${lo}" max="${hi}" step="${st}" aria-label="${lab}"><output data-slo="${k}"></output></label>`;
+      if (m === 'pen' || m === 'hl' || m === 'eraser') html += `<button class="ap-ib ap-vb" type="button" data-clear title="Clear the ink here" aria-label="Clear the ink">${ic('trash')}<span class="vw">Clear</span></button>` +
+        `<span class="ap-sls" title="Two fingers move the page">${sl('w', 'Size', R.w[0], R.w[1], 1)}${m === 'eraser' ? '' : sl('t', 'Transparency', R.t[0], R.t[1], 5)}</span>`;
       const fbm = `<button class="ap-ib ap-vb" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">${ic('chat')}<span class="vw">Feedback</span></button>`;
-      if (m === 'color') html = `<span class="hint mgk">${ic('wand')}<b>Magic color</b></span>` + [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw${b.dataset.mgc === MG.color() ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" aria-label="${esc(b.title)}"></button>`).join('') + fbm + '<span class="hint">Tap part of a picture to color it in</span>';
+      if (m === 'color') html = `<span class="hint mgk">${ic('wand')}<b>Magic color</b></span>` + [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw sm${b.dataset.mgc === MG.color() ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" title="${esc(b.title)}" aria-label="${esc(b.title)}"></button>`).join('') + fbm +
+        `<span class="ap-sls mgd"><span class="hint">Tap part of a picture, a number, a box or a word to color it in</span>${sl('mt', 'Transparency', 0, MG.transMax ? MG.transMax() : 80, 5)}</span>`;
       if (m === 'answer') html = `<span class="hint mgk">${ic('spark')}<b>Magic answer</b></span><span class="hint" style="font-size:16px">Tap an answer box to reveal its answer. Tap again to hide it.</span>` + fbm;
-      penPop.innerHTML = html;
+      // the same buttons again (a class change, a click): keep the pop-up as it is, so a slider being dragged keeps going
+      if (penPop._html !== html) { penPop.innerHTML = html; penPop._html = html; }
+      slSync();
       penPop.style.left = Math.max(8, cl.left) + 'px';
       if (sbPen && penPop.offsetWidth) penPop.style.left = Math.max(8, Math.min(cl.left + cl.width / 2 - penPop.offsetWidth / 2, innerWidth - penPop.offsetWidth - 8)) + 'px';   // whole on screen
       const on = m !== 'point';
       penPop.classList.toggle('on', on);
+      // the Steps pop-up (probsteps.js) ends above this bar, so the bar never covers the step (Tim, 5 Dec, night)
+      if (on && penPop.offsetHeight) document.documentElement.style.setProperty('--ap-penpop-b', Math.round((parseFloat(getComputedStyle(penPop).bottom) || 0) + penPop.offsetHeight + 6) + 'px');
+      document.documentElement.classList.toggle('ap-penpop-on', on);
       const off = on && !sbPen ? PENOFF : 0;
       if (off !== penOff) { penOff = off; schedule(); }
     }
+    function slSync() {
+      const v = { w: P.penW ? P.penW() : 8, t: P.penT ? P.penT() : 0, mt: MG && MG.trans ? MG.trans() : 0 };
+      penPop.querySelectorAll('[data-sl]').forEach(r => { const k = r.dataset.sl; if (document.activeElement !== r || +r.value !== v[k]) r.value = v[k]; });
+      penPop.querySelectorAll('[data-slo]').forEach(o => { const k = o.dataset.slo; o.textContent = k === 'w' ? String(v.w) : v[k] + '%'; });
+    }
+    penPop.addEventListener('input', e => {
+      const r = e.target.closest && e.target.closest('[data-sl]'); if (!r) return;
+      const k = r.dataset.sl;
+      if (k === 'w' && P.setPenW) P.setPenW(r.value);
+      if (k === 't' && P.setPenT) P.setPenT(r.value);
+      if (k === 'mt' && MG && MG.setTrans) MG.setTrans(r.value);
+      slSync();
+    });
     penPop.addEventListener('click', e => {
       const c = e.target.closest('[data-col]'), s = e.target.closest('[data-sz]'), mg = e.target.closest('[data-mgc]');
       if (c) { const b = document.querySelector(`#bar .sw[data-col="${c.dataset.col}"]`); if (b) b.click(); }
@@ -1354,6 +1379,7 @@
       syncInk();
     });
     new MutationObserver(syncInk).observe(body, { attributes: true, attributeFilter: ['class'] });
+    window.addEventListener('awsaj:pensize', syncInk);       // [ and ] or Settings: the Size slider follows
     $('#apFbB').onclick = () => $('#fbBtn').click();
 
     /* ================================================================ header, drawer, settings */

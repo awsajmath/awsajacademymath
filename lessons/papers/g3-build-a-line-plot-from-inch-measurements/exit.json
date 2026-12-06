@@ -38,7 +38,8 @@
     "introduce": "Show the data on the line plot.",
     "ell": "Read aloud. Frame: “___ crayons are ___ inches long.”",
     "tier2": "Allow sticky dots before drawing."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Build_a_line_plot_from_inch_measurements-exit-2",

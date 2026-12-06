@@ -40,7 +40,8 @@
     "ell": "Frame: “I can see ___.”",
     "tier2": "Let the child touch each dot.",
     "if_stuck": "Reteach the prerequisite: zero means none: show an empty cup. “How many in the cup? None. Zero.”"
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

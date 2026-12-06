@@ -38,7 +38,8 @@
     "introduce": "Complete with the 4 number lines.",
     "ell": "Read aloud once. Frame: “1/2 = ___ = ___ = ___.”",
     "tier2": "Allow a ruler."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Equivalent_fractions_on_a_number_line-exit-2",

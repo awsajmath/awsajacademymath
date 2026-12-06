@@ -19,6 +19,10 @@
 .pp-box{display:inline-flex;border:4px solid #111;border-radius:8px;vertical-align:middle;background:#fff}
 .pp-box i{font-style:normal;width:92px;height:108px;display:flex;align-items:center;justify-content:center;font:700 76px Andika,sans-serif;color:#C62828}
 .pp-box i+i{border-left:3px dashed #888}
+/* a fraction answer is vertical (Tim, 5 Dec, night): the top box over a bar over the bottom box; a whole-number box before it */
+.pp-fbox{display:inline-flex;flex-direction:column;align-items:center;gap:10px;vertical-align:middle;margin-left:12px}
+.pp-fbox > b{display:block;align-self:stretch;border-top:7px solid #111;margin:0 -8px}
+.pp-fbox .pp-box i{height:92px}
 .pp-choices{list-style:none;margin:8px 0 0;padding:0;font:400 56px Andika,sans-serif}
 .pp-choices li{display:flex;align-items:center;gap:26px;margin:6px 0}
 .pp-choices b{flex:none;width:60px;height:60px;border-radius:50%;border:3px solid #1F4E8C;color:#1F4E8C;font:700 30px Lexend,sans-serif;display:flex;align-items:center;justify-content:center}

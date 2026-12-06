@@ -38,7 +38,8 @@
     "introduce": "In this problem we write <, > or =.",
     "ell": "Read the task aloud once.",
     "tier2": "No adult prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G3_Compare_and_order_non_unit_fractions-exit-2",

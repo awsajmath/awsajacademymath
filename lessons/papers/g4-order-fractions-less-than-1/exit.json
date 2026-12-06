@@ -38,7 +38,8 @@
     "introduce": "Write the fractions in ascending order.",
     "ell": "Read the answer aloud with “is less than”.",
     "tier2": "Allow a tenths number line."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G4_Order_fractions_less_than_1-exit-2",
@@ -60,7 +61,8 @@
     "introduce": "Write the fractions in descending order.",
     "ell": "Point to the caption: greatest first.",
     "tier2": "Give 24 as the common denominator."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

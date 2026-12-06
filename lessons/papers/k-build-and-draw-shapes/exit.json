@@ -61,7 +61,8 @@
     "introduce": "In this problem we draw a rectangle.",
     "ell": "Read the prompt aloud.",
     "tier2": "Allow 4 circled dots."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }

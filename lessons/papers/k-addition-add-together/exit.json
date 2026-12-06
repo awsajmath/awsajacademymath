@@ -62,7 +62,8 @@
     "introduce": "In this problem the parts are 4 and 5. We write the whole.",
     "ell": "Read the question aloud. Point: “top circle, whole”. Students point and say “whole”.",
     "tier2": "Read aloud; let them build 4 and 5 with cubes and push them together."
-   }
+   },
+   "inline_answer": true
   }
  ]
 }
