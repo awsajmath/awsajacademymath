@@ -42,6 +42,9 @@ const check = (rec) => {
   const last = S[M - 1];
   S.forEach((s, i) => { if (!s.nl) return; if (s.nl.unl) H(8, `step ${i + 1}: ${s.nl.unl} unlabelled ticks`); });
   if (last.nl) {
+    // a context range (Tim, 6 Dec): 0 to 10, 0 to 20 or the surrounding ten or hundred, not only the start and the end
+    const nlab = new Set(last.nl.labCol.map(x => x[0]).filter(t => /^[\d,.]+$/.test(t))).size;
+    if (nlab <= 2) H(8, `the line shows only ${nlab} numbers (the start and the end): no context range`);
     if (last.nl.rules < last.nl.hops) H(8, `${last.nl.hops - last.nl.rules} hops without a rule label`);
     const un = t => t.replace(/^[+−-]\s?/, '').replace(/,/g, ''), signed = t => /^[+−-]/.test(t);
     const givenNotBlue = last.nl.labCol.filter(([t, c]) => pn.includes(+un(t)) && !key.includes(un(t)) && c !== '#1565C0' && !(signed(t) && /^#(2E7D32|6E4300|C98A00)$/.test(c)));
@@ -92,6 +95,9 @@ const check = (rec) => {
   if (last.nl && last.nl.sizes && !/^(pk|k)$/.test(g0) && !/count/i.test(rec.lessonT || '') && last.nl.sizes.filter(x => x === 1).length > 3) H(18, 'counts in ones past 3');
   const big = /(\d{2,})\s*[+−-]\s*(\d{2,})/.exec(P);
   if (big && /^(column|pv)$/.test(rec.lmodel || '') && rec.vis === 'hops') H(18, `the lesson's model is ${rec.lmodel === 'pv' ? 'base ten / place value' : 'the column method'}, Steps draw a number line`);
+  // multiplication and division facts 0 to 12 (Tim, 6 Dec): skip counting, not anchor or derived facts
+  const mf = /\b(\d{1,2})\s*[×x]\s*(\d{1,2})\b/.exec(P);
+  if (mf && +mf[1] <= 12 && +mf[2] <= 12 && /\b(known fact|derive|double (it|the)|half of|use \d+\s*[×x]\s*\d+ to|\d+\s*[×x]\s*\d+ is \d+, so)\b/i.test((rec.steps || []).join(' ')) && !/skip|count in/i.test((rec.steps || []).join(' '))) H(18, `${mf[1]} × ${mf[2]}: a derived fact, not skip counting`);
   if (rec.lmodel === 'bar' && /^(hops|chips|groups)$/.test(rec.vis || '') && (P.match(/[a-z]{3,}/gi) || []).length >= 8) H(18, `the lesson's model is the bar model, Steps draw ${rec.vis}`);
   // 19: arrows: a filled head on each hop, ending within 2 px of its tick, inside the view, no labels overlapping
   S.forEach((s, i) => { const n = s.nl; if (!n || !n.hops) return;
@@ -157,6 +163,7 @@ function mainIdea(rec, W) {
   if (M > 1 && W.every(t => !/[a-z]{3,}/i.test(t.replace(EQ, '')))) return 'only computes: no step says what we find or why';
   // the run only describes: no step has a number, a sign or a verdict
   if (key.length && W.every(t => !/\d|[<>=≠]|\b(yes|no|true|false)\b/i.test(t))) return 'only describes: no step works toward the answer';
+  if (!rec.goal) return 'no "We find" goal line';   // the house style (Tim, 6 Dec): every run has one
   if (M > 1 && !rec.goal && !FIND.test(first) && !shares(first) && !/\d/.test(first)) return 'step 1 does not name what we find or decide';
   // the last step answers in the problem's own words: the answer (or verdict) and a word of the question, or "so"
   const verdict = /\b(yes|no|true|false)\b|[<>=≠]/i.test(last);
@@ -166,6 +173,8 @@ function mainIdea(rec, W) {
   const ex = /(\d[\d,.]*\s*[+−\-×x÷]\s*\d[\d,.]*)/.exec(P), flat = x => String(x).replace(/[\s,]/g, '');
   const ownSum = ex && flat(last).includes(flat(ex[1])) && /=/.test(last);
   if (M > 1 && !ownSum && !shares(last) && !/\bso\b|\bbecause\b/i.test(last)) return 'the last step gives the answer but does not tie it to the question';
+  // Tim, 6 Dec: every run ends with one Why prompt the student answers by pointing
+  if (!/^Why\?.*\b(point|show)\b/i.test(String(rec.why || ''))) return 'no Why prompt to answer by pointing at the end';
   return '';
 }
 function atoms(rec, W) {
@@ -183,13 +192,15 @@ function atoms(rec, W) {
   // readability (Atomisation planner): one action verb per line, at most 8 words per line (a line is a sentence)
   const VERB = /^(count|add|write|read|circle|draw|move|take|find|put|shade|fill|colou?r|start|stop|look|check|jump|hop|split|share|make|subtract|multiply|divide|line|compare|cross|ring|match|sort|order|round|measure|underline|exchange|carry|regroup|double|halve|try|show|use|work|say|point|tick|join|partition|swap|fold|mark)$/i;
   W.forEach((t, i) => String(t).replace(/\bSo\b[^]*$/, '').split(/(?<=[.!?])\s+/).forEach(line => {
-    const w = line.match(/[A-Za-z]+(?:['’][a-z]+)?/g) || [];
+    const w = line.match(/[A-Za-z]+(?:['’][a-z]+)?|\d[\d,.]*(?:\s*[+−\-×÷=<>]\s*[\d□?][\d,.]*)*/g) || [];   // an equation counts as one word (Tim, 6 Dec)
     if (w.length > 8) out.push(`step ${i + 1}: a line of ${w.length} words (at most 8)`);
     const v = line.split(/[,;:]?\s+(?:and|then)\s+|;\s*/i).filter(seg => VERB.test((seg.trim().match(/^[A-Za-z]+/) || [''])[0]));
     if (v.length >= 2) out.push(`step ${i + 1}: two actions on one line`);
   }));
   // house words (sped-strategy W6, W8): exchange, not carry or borrow; groups of, not lots of; no vague step
-  W.forEach((t, i) => { const m = /\b(carry|carried|borrow|bus stop|dmsb|lots of|magic|trick|crocodile|friendly number)\b/i.exec(t); if (m) out.push(`step ${i + 1}: "${m[1].toLowerCase()}" is not a house word`);
+  W.forEach((t, i) => { const m = /\b(carry|carried|borrow|bus stop|lots of|magic|trick|crocodile|friendly number|hop|hops|hopped|hopping)\b/i.exec(t); if (m) out.push(`step ${i + 1}: "${m[1].toLowerCase()}" is not a house word`);
+    if (/^\s*not this\b/i.test(t)) out.push(`step ${i + 1}: a "Not this" step (it belongs in the Guide card)`);
+    if (/\b(total|altogether|in all|left|fewer|more than|each|share) (means|tells us to) (add|subtract|take away|multiply|divide|times)/i.test(t)) out.push(`step ${i + 1}: a key-word rule`);
     if (/^\s*(work it out|solve it|check|the answer)\.?\s*$/i.test(t)) out.push(`step ${i + 1}: a vague step`); });
   // word problems (Read, Circle, Draw, Write, Solve): a number sentence is written before the answer
   const wp = (P.match(/[a-z]{3,}/g) || []).length >= 10 && (P.match(/\d[\d,.]*/g) || []).length >= 2 && /how many|how much|what is the (mass|length|total|cost|difference)|how (long|far|heavy)/.test(P) && !/says|agree|true or false|estimate|count in|shaded|jar|circle (yes|true)/.test(P);

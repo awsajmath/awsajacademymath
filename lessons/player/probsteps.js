@@ -164,6 +164,7 @@
   }
   function buildModel0(src) {
     const P = src.prompt || '', A = src.answer || '', S = src.steps.map(s => s.text + ' ' + (s.change || '')).join(' \n ');
+    CUR_S = S;
     const low = (P + ' ' + A).toLowerCase(), all = (P + ' ' + A + ' ' + S);
     const allLow = all.toLowerCase();
     const type = src.type || '';
@@ -852,7 +853,7 @@
     while (i < n) {
       if (isB(i)) {
         ticks[i] = 'q'; hops.push({ from: i - 1, to: i, role: 'dash', lab: ruleTxt });
-        step({ text: `What comes next? Each number is ${more}. ${fmt(vals[i - 1])} ${op} ${fmt(D)} = ?`, say: `What comes next? The rule is ${ruleTxt}, so we hop ${ruleTxt} from ${fmt(vals[i - 1])}.`,
+        step({ text: `What comes next? Each number is ${more}. ${fmt(vals[i - 1])} ${op} ${fmt(D)} = ?`, say: `What comes next? The rule is ${ruleTxt}, so we jump ${ruleTxt} from ${fmt(vals[i - 1])}.`,
           ask: 'What comes next? How do you know?', look: { right: `${fmt(vals[i])}, because ${fmt(vals[i - 1])} ${op} ${fmt(D)} = ${fmt(vals[i])}.`, mistake: `${fmt(vals[i - 1] + (d > 0 ? 1 : -1))}: counting on 1 instead of ${fmt(D)}.` }, lit: [vals[i - 1]] }, { predict: true });
         ticks[i] = 'now'; hops.push({ from: i - 1, to: i, role: 'now', lab: ruleTxt, ans: true });
         step({ text: `${fmt(vals[i - 1])} ${op} ${fmt(D)} = ${fmt(vals[i])}. Write ${fmt(vals[i])}.`, fill: [blanks.indexOf(i)], lit: [] });
@@ -872,7 +873,7 @@
         }
         ticks[q] = 'now'; hops.push({ from: q - 1, to: q, role: 'now', lab: ruleTxt, check: afterGap && q === i });
         step(afterGap && q === i ? { text: `Check: ${fmt(vals[q - 1])} ${op} ${fmt(D)} = ${fmt(vals[q])}. It fits.`, say: `Check it: ${fmt(vals[q - 1])} ${op} ${fmt(D)} = ${fmt(vals[q])}. It fits the rule.`, lit: [vals[q]] }
-          : { text: `${fmt(vals[q - 1])} ${op} ${fmt(D)} = ${fmt(vals[q])}.`, say: `${fmt(vals[q - 1])} ${op} ${fmt(D)} is ${fmt(vals[q])}. One hop of ${ruleTxt}.`, lit: [vals[q]] });
+          : { text: `${fmt(vals[q - 1])} ${op} ${fmt(D)} = ${fmt(vals[q])}.`, say: `${fmt(vals[q - 1])} ${op} ${fmt(D)} is ${fmt(vals[q])}. One jump of ${ruleTxt}.`, lit: [vals[q]] });
       }
       i = j;
     }
@@ -1399,6 +1400,7 @@
     return BRIDGE;
   }
   // hops for a ± b: the place-value chunks of b, biggest first (45 + 28: +20 then +8); a missing part: from a to the whole
+  let CUR_S = '';   // the steps being built (their own words can ask for a bridge through 10)
   function hopsPart(e) {
     let { a, op, b, r, blank } = e;
     let start = a, sign = op === '+' ? 1 : -1, amount = b;
@@ -1410,7 +1412,7 @@
     if (rest <= 10) chunks.push(rest);
     else { while (rest > 0 && p >= 1) { const c = Math.floor(rest / p) * p; if (c) chunks.push(c); rest -= c; p /= 10; } }
     // bridge through a ten (68 + 6: +2 then +4) when a one-digit jump crosses a ten
-    if (chunks.length === 1 && chunks[0] < 10 && chunks[0] > 1 && teachesBridge()) { const t = sign > 0 ? Math.ceil((start + 0.5) / 10) * 10 : Math.floor((start - 0.5) / 10) * 10, d = Math.abs(t - start);
+    if (chunks.length === 1 && chunks[0] < 10 && chunks[0] > 1 && (teachesBridge() || /\b(make|makes|made) (a )?(10|ten)\b|\bbridg/i.test(CUR_S))) { const t = sign > 0 ? Math.ceil((start + 0.5) / 10) * 10 : Math.floor((start - 0.5) / 10) * 10, d = Math.abs(t - start);
       if (d > 0 && d < chunks[0] && start % 10 !== 0) { chunks.splice(0, 1, d, chunks[0] - d); } }
     const hops = []; let x = start;
     chunks.forEach(c => { hops.push({ from: x, to: x + sign * c, size: c }); x += sign * c; });
@@ -1529,12 +1531,34 @@
 
   const lastTo0 = p => p.hops.length ? p.hops[p.hops.length - 1].to : p.start;
   // a number line with hops; st: { done: [hop indexes], now: [hop indexes], showStart, startRole, endRole, lit: [numbers] }
+  function nlRange(lo0, hi0, p) {
+    if (p && p.range && p.range[1] > p.range[0]) return lineSteps(p.range[0], p.range[1]);   // the problem's own line
+    if (lo0 >= 0 && hi0 <= 10) return { lo: 0, hi: 10, tick: 1, lab: 1 };
+    if (lo0 >= 0 && hi0 <= 20) return { lo: 0, hi: 20, tick: 1, lab: 1 };
+    const span = Math.max(1, hi0 - lo0); let u = Math.pow(10, Math.ceil(Math.log10(span + 1)));
+    u = Math.max(u, 10);
+    const rng = u => [Math.floor(lo0 / u) * u, Math.ceil(hi0 / u) * u];
+    while (u > 10 && rng(u)[1] - rng(u)[0] > 4 * span && rng(u / 10)[1] > rng(u / 10)[0]) u /= 10;
+    let [lo, hi] = rng(u); if (hi === lo) hi = lo + u;
+    return lineSteps(lo, hi);
+  }
+  function lineSteps(lo, hi) {
+    const w = hi - lo, u = Math.pow(10, Math.floor(Math.log10(w)));   // a ten, hundred or thousand
+    const units = w / u, tick = units * 10 <= 50 ? u / 10 : u / 5 * (units > 25 ? 5 : 1), lab = units <= 2 ? u / 2 : units <= 10 ? u : u * 2;
+    return { lo, hi, tick: w / tick <= 50 ? tick : w / 20, lab: lab < 1 ? 1 : lab };
+  }
   function drawHops(p, st, color) {
     const H = 230, vals = [p.start].concat(p.hops.map(h => h.to)), lo0 = Math.min(...vals), hi0 = Math.max(...vals);
-    let lo = lo0, hi = hi0; if (hi === lo) hi = lo + 1;   // the line spans the jumps (they fill the width)
+    // the line over a context range (Tim, 6 Dec): 0 to 10, 0 to 20, or the surrounding ten, hundred or thousand, so the
+    // numbers sit where they are in the number system; the jumps are drawn to scale inside it
+    const R = nlRange(lo0, hi0, p), lo = R.lo, hi = R.hi;
     const L0 = 50, R0 = 950, X = v => L0 + (v - lo) / (hi - lo) * (R0 - L0), Y = 150;
     let s = svgOpen(H, 'ps-hops', 'number line');
     s += `<line x1="${L0 - 30}" y1="${Y}" x2="${R0 + 30}" y2="${Y}" stroke="${C.line}" stroke-width="4"/>`;
+    const ctx = [];   // the context ticks and their small labels (a problem's own number gets its big label below)
+    for (let v = lo; v <= hi + 1e-9; v += R.tick) { const vv = Math.round(v * 1e6) / 1e6, major = Math.abs(vv / R.lab - Math.round(vv / R.lab)) < 1e-6;
+      s += `<line x1="${X(vv)}" y1="${Y - (major ? 12 : 8)}" x2="${X(vv)}" y2="${Y + (major ? 12 : 8)}" stroke="${C.line}" stroke-width="${major ? 3 : 2}" class="ps-ctx"/>`;
+      if (major) ctx.push(vv); }
     const shown = new Set([p.start]);
     p.hops.forEach((h, i) => {
       const isNow = st.now.includes(i), isDone = st.done.includes(i); if (!isNow && !isDone) return;
@@ -1559,12 +1583,15 @@
       let role = p.groups ? (v === p.start && st.showStart && st.startRole && st.startRole !== 'given' ? st.startRole : 'done') : v === p.start && st.showStart ? (st.startRole || 'given') : GIVEN.some(g => near(g, v)) && (p.blank === 'b' || !near(v, p.ans)) ? 'given' : 'done';
       if (st.lit.some(y => near(y, v))) role = role === 'given' ? 'givennow' : 'now';
       if (st.final && (p.blank === 'a' ? !hopIsAns(p) && near(v, p.ans) : !p.blank && near(v, lastTo))) role = 'res';
-      const hw = (fmt(v).length * 18 + 21) / 2 + 6;
+      const fs = (R0 - L0) / (hi - lo) < 70 ? 26 : 30, hw = (fmt(v).length * fs * 0.6 + (/^given/.test(role) ? 0 : 21)) / 2 + 4;   // tight ticks (0 to 20): a little smaller
       let row = 0; while (placed.some(([px, pw, r]) => r === row && Math.abs(px - x) < pw + hw)) row++;
       placed.push([x, hw, row]); const dy = row * 44;
       s += `<line x1="${x}" y1="${Y - 14}" x2="${x}" y2="${Y + 14}" stroke="${C.line}" stroke-width="4"/>`;
-      s += tag(x, Y + 52 + dy, fmt(v), role, 30);
+      s += tag(x, Y + 52 + dy, fmt(v), role, fs);
     });
+    // the context labels, small and grey, where no big label sits
+    ctx.forEach(v => { const x = X(v), w = fmt(v).length * 13 / 2 + 4; if (placed.some(([px, pw, r]) => r === 0 && Math.abs(px - x) < pw + w)) return;
+      s += T(x, Y + 44, fmt(v), ` text-anchor="middle" font-size="24" fill="${C.done}" class="ps-ctxl"`); });
     // labels moved a row lower: the drawing grows to hold them
     const rows = placed.reduce((m, q) => Math.max(m, q[2]), 0);
     if (rows) s = s.replace(`viewBox="0 0 1000 ${H}"`, `viewBox="0 0 1000 ${H + rows * 44}"`);
@@ -1594,10 +1621,11 @@
       let res = null, c = 0;
       if (p.op === '+') { const sum = (aj || 0) + (bj || 0) + carry; res = sum % 10; c = sum >= 10 ? 1 : 0; if (j === D - 1 && c) { res = sum; c = 0; } }
       else { res = dig(p.r, j); }
-      if (shown || (p.op === '-' && exOn(j))) {
+      const crossed = p.op === '-' && Object.values(ex).some(e => e.from === j && Object.keys(ex).some(k => +k < j && exOn(+k)));   // the exchanged digit is crossed out on the exchange step
+      if (shown || (p.op === '-' && exOn(j)) || crossed) {
         if (p.op === '+' && c && j + 1 < D && cOn(j)) s += `<circle cx="${X(j + 1) + 26}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j + 1) + 26, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
         if (p.op === '-' && ex[j] && exOn(j)) s += `<circle cx="${X(j) - 34}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j) - 34, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
-        if (p.op === '-' && Object.values(ex).some(e => e.from === j && Object.keys(ex).some(k => +k < j && exOn(+k)))) {
+        if (crossed) {
           s += `<line x1="${X(j) - 20}" y1="160" x2="${X(j) + 20}" y2="124" stroke="${C.carry}" stroke-width="4"/>` + T(X(j) + 28, 108, String((aj || 0) - 1), ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
         }
         if (shown && res != null && !(j >= String(p.r).length && res === 0)) out.push([j, res]);
@@ -1968,10 +1996,18 @@
 
   // one step (PAPER_ITEM_FORMAT steps: do / change / say / light; part 3 adds ask and look for the Guide panel):
   // look is a string (what is right) or {right, mistake}
+  // house words (Tim, 6 Dec): "jump" on number lines, never "hop"; "groups of", never "lots of"
+  const HW = { hop: 'jump', hops: 'jumps', hopped: 'jumped', hopping: 'jumping' };
+  const house = t => String(t).replace(/\b([Hh])(op|ops|opped|opping)\b/g, (m, h, r) => { const w = HW['h' + r]; return h === 'H' ? w[0].toUpperCase() + w.slice(1) : w; })
+    .replace(/\b([Ll])ots of\b/g, (m, l) => (l === 'L' ? 'Groups' : 'groups') + ' of')
+    .replace(/\b(\d+) over (\d+)\b/g, (m, n, d) => fracLesson() ? `${n}/${d}` : m);   // a fraction lesson's "1 over 4" is written 1/4 (stacked)
+  const fracLesson = () => { const L = window.LESSON || {}; return /fraction|half|halves|third|quarter|fourth|tenth|hundredth|equal parts|whole/i.test(String(L.title || '') + ' ' + String(L.slug || location.pathname)); };
+  // fractions in the notes stacked (numerator over denominator), the numbers keep their colours
+  const stackFr = h => String(h).replace(/((?:<(?:b|span)[^>]*>)?\d+(?:<\/(?:b|span)>)?)\/((?:<(?:b|span)[^>]*>)?\d+(?:<\/(?:b|span)>)?)(?![\d/])/g, (m, n, d) => `<span class="ps-fr"><span class="ps-fn">${n}</span><span class="ps-fd">${d}</span></span>`);
   function stepOf(s) {
     s = s || {};
-    const o = { text: s.text || s.do || '', change: s.change || '', say: s.say || '' };
-    if (s.ask) o.ask = String(s.ask);
+    const o = { text: house(s.text || s.do || ''), change: house(s.change || ''), say: house(s.say || '') };
+    if (s.ask) o.ask = house(String(s.ask));
     const lk = s.look || s.look_for;
     if (lk) o.look = typeof lk === 'string' ? { right: lk, mistake: '' } : { right: String(lk.right || ''), mistake: String(lk.mistake || '') };
     return o;
@@ -2080,7 +2116,7 @@
     }
     if (!src || !src.steps || !src.steps.length) return null;
     // one idea per step: the step's words, its number change beside them
-    src.steps = src.steps.map(s => Object.assign(stepOf(s), { text: String(s.text || s.do || '').trim(), change: String(s.change || '').trim() })).filter(s => s.text || s.change);
+    src.steps = src.steps.map(s => Object.assign(stepOf(s), { text: house(String(s.text || s.do || '').trim()), change: house(String(s.change || '').trim()) })).filter(s => s.text || s.change);
     // the last step states the answer: when its words do not give it, the answer goes beside them
     const lastS = src.steps[src.steps.length - 1], ansT = ansCore(src.answer);
     if (lastS && ansT && ansT.length <= 40) { const an = nums(ansT), ln = nums(lastS.text + ' ' + lastS.change), signs = ansT.match(/[<>=]/g) || [];
@@ -2099,6 +2135,7 @@
     it.data = { src, model, plan: plan(model, src.steps), it };
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
+    try { src.why = whyOf(it.data); const L = src.steps[src.steps.length - 1]; if (src.why && L && !L.ask) L.ask = src.why.replace(/^Why\? /, ''); } catch (e) { }
     try { src.goal = goalOf(src); const so = soOf(it.data), L = src.steps[src.steps.length - 1];
       if (so && L) { L.text = (L.text ? L.text.replace(/\s*$/, '') + ' ' : '') + so; if (L.say) L.say = L.say.replace(/\s*$/, '') + ' ' + so; L.so = so; } } catch (e) { }
     return it.data;
@@ -2120,7 +2157,48 @@
     const t = clean(P).replace(/true or false\??/ig, ' ').replace(/\b(true|false)\b/ig, ' ').replace(/□/g, ' ').replace(/^.*?\bsays?:\s*/i, '').replace(/[“”"]/g, '');
     return (qParts(t).sen.find(x => /[A-Za-z]{3,}|\d/.test(x) && !/^(circle|write|tick|explain)\b/i.test(x)) || '').replace(/[.?]$/, '').trim();
   }
-  function goalOf(src) {
+  /* one Why prompt at the end of every run, answered by pointing (Tim, 6 Dec: "Point to the 10 we made.") */
+  function whyOf(data) {
+    const m = data.model || {}, src = data.src, A = String(src.answer || '').trim();
+    const p = m.kind === 'parts' ? m.parts[m.parts.length - 1] || {} : m, v = p.vis || m.kind;
+    const W = x => 'Why? Point to ' + x + '.';
+    if (m.kind === 'column' && m.atoms) {
+      const cv = m.views.find(x => x.c && x.c.length), ev = m.views.find(x => x.ex && x.ex.length), j = cv ? cv.c[0] : ev ? ev.ex[0] : 0;
+      const up = ['ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand'][j] || 'ten';
+      return W(m.op === '+' ? `the 1 we wrote above the ${up}s` : `the ${up} we exchanged`);
+    }
+    if (v === 'hops' && p.hops && p.hops.length) {
+      if (p.seq) return W('one jump of the rule');
+      if (p.skip || p.groups) return W('one jump of ' + fmt(p.hops[0].size || p.b));
+      const mid = p.hops.slice(0, -1).find(h => h.to % 10 === 0 && h.to !== 0), all = src.steps.map(x => x.text + ' ' + (x.say || '')).join(' ');
+      if (mid) return W('the ' + fmt(mid.to) + ' we made');
+      const mk = /\b(?:make|makes|made|to) (\d+0)\b/.exec(all) || (/make (a )?ten\b/i.test(all) ? [0, '10'] : null);
+      if (mk) return W('the ' + mk[1] + ' we made');
+      if (p.blank) return W('the jump we found');
+      if (p.hops.length > 1 && p.hops.every(h => h.size && h.size === p.hops[0].size && h.size > 1)) return W('one jump of ' + fmt(p.hops[0].size));
+      if (p.op === '+' && p.eq && p.start === Math.max(p.eq.a, p.eq.b)) return W('the larger number');
+      return W('where we started');
+    }
+    if (v === 'column' || m.kind === 'pv' || m.kind === 'b10') return W('the tens');
+    if (v === 'split') return /^no/i.test(A) ? W('the part that is not the same size') : W('two parts that match');
+    if (v === 'amount') return W('the pieces that fit');
+    if (v === 'cmp') return /=/.test(A) ? W('the two bars') : W('the longer bar');
+    if (v === 'tally') return W('one group of 5');
+    if (v === 'rcgrid') return W('one row');
+    if (v === 'groups') return W('one group');
+    if (v === 'choice') return W('the right answer');
+    if (m.kind === 'clock') return W('the hour hand');
+    if (m.kind === 'seq' || v === 'seq') return W('one jump of the rule');
+    if (m.kind === 'round') return W('the halfway number');
+    if (m.kind === 'coins') return W('the coin worth the most');
+    if (m.kind === 'count') return W('the last one we counted');
+    if (m.kind === 'bar') return W('the whole bar');
+    if (m.kind === 'chips') return W('one group');
+    if (m.kind === 'pic' || m.kind === 'slide' || m.kind === 'cell') return W('the part of the picture that shows it');
+    return W('the step that found the answer');
+  }
+  function goalOf(src) { return goalOf0(src) || (src.example ? 'We look at a worked example.' : 'We find the answer.'); }   // every run has a goal line (Tim, 6 Dec)
+  function goalOf0(src) {
     if (src.example) return '';
     const P = src.prompt || '', { q, box, imp } = qParts(P);
     if (/<\s*,\s*>\s*,?\s*or\s*=/.test(P)) return 'We decide: <, > or =?';
@@ -2502,10 +2580,12 @@
     wrap.innerHTML = mg[k] || h; st.shown = k;
     if (!mg[k]) fitPics(st, wrap, now);
     // the notes: earlier ones muted, this one marked (its numbers in their colors)
-    const lines = (t, last) => String(t || '').split(/(?<=[.!?])\s+(?=(?:So\b|[A-Z][a-z]))/).map(x => `<span class="ps-l${last && /^So\b/.test(x) ? ' ps-so' : ''}">${noteHTML(x, st.given, ansNums, last, true)}</span>`).join(' ');
-    box.querySelector('.ps-notes').innerHTML = (data.src.goal ? `<li class="ps-goal">${esc(data.src.goal)}</li>` : '') + data.src.steps.slice(0, k + 1).map((s, i) => {
+    const lines = (t, last) => String(t || '').split(/(?<=[.!?])\s+(?=(?:So\b|[A-Z][a-z]))/).map(x => `<span class="ps-l${last && /^So\b/.test(x) ? ' ps-so' : ''}">${stackFr(noteHTML(x, st.given, ansNums, last, true))}</span>`).join(' ');
+    // the Why prompt: a pill on the last step (Tim, 6 Dec: "[Why?] Point to the 2 sixths in 1 third.")
+    const whyH = data.src.why ? `<span class="ps-why"><b class="ps-pill">Why?</b> ${stackFr(esc(data.src.why.replace(/^Why\?\s*/, '')))}</span>` : '';
+    box.querySelector('.ps-notes').innerHTML = (data.src.goal ? `<li class="ps-goal">${stackFr(esc(data.src.goal))}</li>` : '') + data.src.steps.slice(0, k + 1).map((s, i) => {
       const last = i === M - 1;
-      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}</span>${s.change ? `<span class="ps-c">${noteHTML(s.change, st.given, ansNums, last, true)}</span>` : ''}</li>`;
+      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}${last && i === k ? whyH : ''}</span>${s.change ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
     }).join('');
     box.querySelectorAll('.ps-tab').forEach(t => { const p = +t.dataset.p; t.classList.toggle('ps-on', p === part); t.classList.toggle('ps-done', p < part); t.setAttribute('aria-selected', String(p === part)); });
     box.querySelector('.ps-of').textContent = `${pl.parts.length > 1 ? `Part ${Math.min(part + 1, pl.parts.length)} of ${pl.parts.length} · ` : ''}Step ${k + 1} of ${M}`;
@@ -2530,14 +2610,33 @@
     const sc = st.box.querySelector('.ps-scroll'); if (!sc) return;
     if (st.box.classList.contains('ps-side')) {
       const nl = sc.querySelector('.ps-notes'), note = nl && nl.querySelector('.ps-note.ps-now'); if (!note) return;
-      const kk = stageScale(nl) || 1, a = nl.getBoundingClientRect(), b = note.getBoundingClientRect();
-      if (b.bottom > a.bottom) nl.scrollTop += (b.bottom - a.bottom) / kk + 4; else if (b.top < a.top) nl.scrollTop -= (a.top - b.top) / kk + 4;
+      // no room for every step: the earlier steps become one-liners (the goal line and this step stay whole)
+      nl.classList.remove('ps-tight'); nl.querySelectorAll('.ps-fold').forEach(x => x.classList.remove('ps-fold')); const fl = nl.querySelector('.ps-foldnote'); if (fl) fl.remove();
+      if (nl.scrollHeight > nl.clientHeight + 1) {
+        nl.classList.add('ps-tight');
+        // still no room: the first steps fold into one line ("Steps 1 to 3 done"), so nothing is cut under the goal line
+        const was = [...nl.querySelectorAll('.ps-note.ps-was')]; let n = 0;
+        if (nl.scrollHeight > nl.clientHeight + 1 && was.length > 1) {
+          const li = document.createElement('li'); li.className = 'ps-foldnote'; const g = nl.querySelector('.ps-goal'); g ? g.after(li) : nl.prepend(li);
+          while (n < was.length && nl.scrollHeight > nl.clientHeight + 1) { was[n].classList.add('ps-fold'); n++; li.textContent = n === 1 ? 'Step 1 done.' : `Steps 1 to ${n} done.`; }
+        }
+        // still no room: the Why line gives way (it is also the last step's ASK in the Guide)
+        const fl1 = nl.querySelector('.ps-foldnote'); if (fl1 && nl.scrollHeight > nl.clientHeight + 1) fl1.remove();
+        const wy0 = nl.querySelector('.ps-why'); if (wy0) wy0.classList.toggle('ps-whyoff', nl.scrollHeight > nl.clientHeight + 1);
+      }
+      const kk = stageScale(nl) || 1, a = nl.getBoundingClientRect(), b = note.getBoundingClientRect(), wy = nl.querySelector('.ps-why'), e = wy ? wy.getBoundingClientRect() : b;
+      const gl = nl.querySelector('.ps-goal'), top = a.top + (gl ? gl.getBoundingClientRect().height : 0);   // under the goal line (it stays at the top)
+      if (b.top < top) nl.scrollTop -= (top - b.top) / kk + 4;
+      else if (e.bottom > a.bottom) nl.scrollTop += Math.min(Math.max(b.bottom - a.bottom, e.bottom - a.bottom), Math.max(0, b.top - top - 2)) / kk + 4;
+      // never half a step under the goal line: scroll on to the next whole step (this step stays whole)
+      const cut = [...nl.querySelectorAll('.ps-note')].find(x => { const q = x.getBoundingClientRect(); return q.top < top - 1 && q.bottom > top + 1; });
+      if (cut && cut !== note) nl.scrollTop += Math.min(cut.getBoundingClientRect().bottom - top + 2, Math.max(0, note.getBoundingClientRect().top - top)) / kk;
       return;
     }
     const note = sc.querySelector('.ps-note.ps-now'), vis = sc.querySelector('.ps-part.ps-cur') || sc.querySelector('.ps-part:last-child');
     if (!note) return;
     const k = stageScale(sc) || 1, sr = sc.getBoundingClientRect();
-    const top = (vis ? Math.min(vis.getBoundingClientRect().top, note.getBoundingClientRect().top) : note.getBoundingClientRect().top), bot = note.getBoundingClientRect().bottom;
+    const top = (vis ? Math.min(vis.getBoundingClientRect().top, note.getBoundingClientRect().top) : note.getBoundingClientRect().top), botN = note.getBoundingClientRect().bottom, botW = Math.max(botN, (sc.querySelector('.ps-why') || note).getBoundingClientRect().bottom), bot = (botW - top) / k <= sc.clientHeight - 8 ? botW : botN;
     const relTop = (top - sr.top) / k + sc.scrollTop, relBot = (bot - sr.top) / k + sc.scrollTop, h = sc.clientHeight;
     let want = sc.scrollTop;
     if (relBot - relTop <= h - 8) { if (relTop < sc.scrollTop) want = relTop - 4; else if (relBot > sc.scrollTop + h) want = relBot - h + 4; }
@@ -2567,7 +2666,7 @@
   function state() {
     const st = S.open; if (!st) return { open: false };
     const pl = st.data.plan, part = partOfStep(pl, st.k);
-    return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, mode: st.mode, source: st.data.src.from,
+    return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, mode: st.mode, source: st.data.src.from, why: st.data.src.why || '',
       visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text), goal: st.data.src.goal || '', lmodel: lessonModel() };
   }
   document.addEventListener('keydown', e => {

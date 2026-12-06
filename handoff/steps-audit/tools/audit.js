@@ -56,7 +56,8 @@ const RUN = async ([q, vw]) => {
       const xs = [...new Set(lines.map(l => Math.round(+l.getAttribute('x1'))))];
       const labs = [...hs.querySelectorAll('text')].filter(t => /^[\d,.−-]+$|^\?$/.test(t.textContent.trim()));
       const labX = labs.map(t => Math.round(+t.getAttribute('x')));
-      const unl = xs.filter(x => !labX.some(y => Math.abs(y - x) < 4)).length;
+      const ctxX = [...hs.querySelectorAll('line.ps-ctx')].map(l => Math.round(+l.getAttribute('x1')));   // context ticks: minor ones are unlabelled on purpose
+      const unl = xs.filter(x => !labX.some(y => Math.abs(y - x) < 4) && !ctxX.includes(x)).length;
       const hops = hs.querySelectorAll('path.ps-hop').length, rules = [...hs.querySelectorAll('text')].filter(t => /^[+−-]\s?[\d,.]+$/.test(t.textContent.trim())).length;
       const labCol = [...hs.querySelectorAll('text')].map(t => [t.textContent.trim(), (t.getAttribute('fill') || '').toUpperCase()]);
       // arrows (check 19): each hop has a filled head; it ends within 2 px of a tick; the arc stays in the view; no two labels overlap
@@ -71,7 +72,7 @@ const RUN = async ([q, vw]) => {
       let lapLab = 0; for (let i = 0; i < tr.length; i++) for (let j = i + 1; j < tr.length; j++) { const a = tr[i], b = tr[j];
         if (Math.min(a.right, b.right) - Math.max(a.left, b.left) > 2 && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 2) lapLab++; }
       const sizes = [...hs.querySelectorAll('text')].map(t => t.textContent.trim()).filter(t => /^[+−-]\s?[\d,.]+$/.test(t)).map(t => +t.replace(/^[+−-]\s?/, '').replace(/,/g, ''));
-      nl = { unl, hops, rules, labCol, heads, endOff: +endOff.toFixed(1), outView, lapLab, sizes };
+      nl = { unl, ctx: ctxX.length, hops, rules, labCol, heads, endOff: +endOff.toFixed(1), outView, lapLab, sizes };
     }
     // how much of the drawing area the picture uses (Tim, 5 Dec: the picture fills the area): its content's box against the
     // area of the drawing (the chart of a base-ten step counts with the picture across)
@@ -113,7 +114,7 @@ const RUN = async ([q, vw]) => {
   window.removeEventListener('probsteps:step', on);
   const said = evs.map(e => (e.guide && e.guide.say) || '');
   const slugT = (location.pathname.match(/lessons\/([^/]+)/) || [])[1] + ' ' + document.title;
-  const rec = { q, opened: true, keys, hasPic, cardKind, lessonT: slugT, answer: (st0.answer || ''), cardArea: hr ? Math.round(hr.width * hr.height) : 0, prompt: qt, M, vis: st0.visual, source: st0.source, mode: st0.mode, steps: st0.steps, goal: st0.goal || '', lmodel: st0.lmodel || '', said, S };
+  const rec = { q, opened: true, keys, hasPic, cardKind, lessonT: slugT, answer: (st0.answer || ''), cardArea: hr ? Math.round(hr.width * hr.height) : 0, prompt: qt, M, vis: st0.visual, source: st0.source, mode: st0.mode, steps: st0.steps, goal: st0.goal || '', why: st0.why || '', lmodel: st0.lmodel || '', said, S };
   A.close();
   return rec;
 };
