@@ -2140,6 +2140,9 @@
     const model = buildModel(src);
     // a scripted model brings its own steps (the lesson's list is kept as src.lesson)
     if (model.script) { src.lesson = src.steps; src.steps = model.script.map(x => Object.assign(stepOf(x), { fill: x.fill || null, lit: x.lit || null })); if (!src.answer) src.answer = model.ans; }
+    // Tim, 6 Dec: addition counts on from the larger number, even when the lesson's (or the engine's) own steps start
+    // from the smaller one: those steps are rewritten from the jumps the model draws (the lesson's are kept as src.lesson)
+    try { const lf = largerFirst(src, model); if (lf) { src.lesson = src.steps; src.steps = lf; } } catch (e) { }
     it.data = { src, model, plan: plan(model, src.steps), it };
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
@@ -2204,6 +2207,17 @@
     if (m.kind === 'chips') return W('one group');
     if (m.kind === 'pic' || m.kind === 'slide' || m.kind === 'cell') return W('the part of the picture that shows it');
     return W('the step that found the answer');
+  }
+  function largerFirst(src, model) {
+    if (model.script || model.kind !== 'parts' || model.parts.length !== 1) return null;
+    const p = model.parts[0], e = p.eq;
+    if (p.vis !== 'hops' || p.op !== '+' || !e || e.op !== '+' || p.blank || !(e.b > e.a) || p.start !== e.b || !p.hops.length) return null;
+    const first = String((src.steps[0] || {}).text || '') + ' ' + String((src.steps[0] || {}).change || '');
+    if (!new RegExp('\\b(find|start at|start from|begin at|put your finger on|start)\\s+' + e.a + '\\b', 'i').test(first)) return null;
+    const out = [stepOf({ text: `Start at ${fmt(e.b)}.`, change: 'start at ' + fmt(e.b), say: `Put your finger on ${fmt(e.b)}. It is the larger number.` })];
+    p.hops.forEach(h => out.push(stepOf({ text: `Jump +${fmt(h.size)} to ${fmt(h.to)}.`, say: `Jump ${fmt(h.size)} more. We land on ${fmt(h.to)}.` })));
+    out.push(stepOf({ text: `${fmt(e.a)} + ${fmt(e.b)} = ${fmt(e.r)}.`, say: `${fmt(e.a)} + ${fmt(e.b)} is ${fmt(e.r)}.` }));
+    return out;
   }
   function goalOf(src) { return goalOf0(src) || (src.example ? 'We look at a worked example.' : 'We find the answer.'); }   // every run has a goal line (Tim, 6 Dec)
   function goalOf0(src) {

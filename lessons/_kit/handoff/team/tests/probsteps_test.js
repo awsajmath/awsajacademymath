@@ -388,7 +388,7 @@ const VIEW = () => {
     // count on from the larger number (Tim, 6 Dec): 7 + 9 starts at 9
     ({ v, errs } = await runIn('g2-add-10s-across-a-100', 'warm-0')); L = v[v.length - 1];
     ok(L && /^Start at 9\./.test(L.st.steps[0]) && v[0].texts.includes('9') && !v[0].texts.includes('7'), `larger first: 7 + 9 starts at 9 (${L && L.st.steps[0]})`);
-    ok(L && L.st.why === 'Why? Point to the 10 we made.' && L.why, `why: 7 + 9 ends with "Point to the 10 we made." shown under the last step (${L && L.st.why})`);
+    ok(L && /^Why\? Point to the (10 we made|larger number)\.$/.test(L.st.why) && L.why, `why: 7 + 9 ends with a pointing Why (the 10 we made where the steps make 10, else the larger number) shown on the last step (${L && L.st.why})`);
     // the number line over a context range (Tim, 6 Dec): 1 less than 7 on 0 to 10, every tick labelled
     ({ v, errs } = await runIn('k-1-less', 'ido-0')); L = v[v.length - 1];
     ok(L && L.st.visual === 'hops' && ['0', '1', '5', '10'].every(n => L.ctx.includes(n)), `context range: 1 less than 7 on a 0 to 10 line (${L && L.ctx.join(' ')})`);
