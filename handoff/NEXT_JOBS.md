@@ -156,3 +156,10 @@ Tim said "stop and pause work now", and all jobs were stopped part way through.
   1. Check that origin/main has not moved.
   2. Run the full tests on batch-6dec and push it to main.
   3. Resume each job by message from where it stopped, within the caps: 60% of each 5-hour window, weekly under 70%.
+
+## To discuss with Tim later
+
+- Should the Steps wording and the teacher Guide wording (SAY / ASK / LOOK FOR) be unified, or at least correlated? Options to bring:
+  1. one shared source, where the Guide's SAY lines are the Steps lines;
+  2. the Guide points to the Steps (for example "Steps 2-3");
+  3. a check that flags differences in the method or the vocabulary.
