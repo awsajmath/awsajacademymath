@@ -537,3 +537,11 @@ Source: handoff/sped-strategy/AUDIT.md on branch sped-strategy-audit.
 ## Number-line Steps show the number system around the jump (Tim, 6 Dec)
 
 A number line in Steps covers a meaningful range, not just the start and end. Use 0 to 10 for K and within-10 problems (every tick labelled), 0 to 20 within 20, and otherwise the surrounding decade, hundred or thousand. The jumps then show inside that range, at true scale. If the problem's own number line has a range, use it.
+
+## Daily fact routine (Tim, 6 Dec)
+
+Tim picked design A1 ("my facts" strip). It is run whole class for now:
+- An optional 1-2 minute timer, using A1's timer visual.
+- No personal data.
+- The teacher marks each fact for the class. A fact counts as known when at least a set share of the class gets it right: 90% by default, changeable in Settings.
+- A class facts chart and a class progress bar replace the personal ones.
