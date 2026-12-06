@@ -23,6 +23,7 @@ add(1, 'guide-1-lights-camera-lesson', 'Lights, camera, lesson!', 'A lesson on t
 <h2>1. Open today's lesson</h2>
 <ul>
 <li>The site opens on <b>Today</b>. The first time, type your name and tap your grade (tap two or more if you teach several). It stays on this device only.</li>
+<li>No pathway to pick at sign-up: every class starts on the Grade level pathway. An Intervention group is added later, after a unit's strand assessment, in More settings: each grade you teach has its own (Guide 2).</li>
 <li>Teach more than one grade? Tap the grade chip beside <b>Today</b> to switch.</li>
 <li><b>Teach</b> opens the lesson. <b>Parts</b> opens one part on its own. <b>Stations</b> plans a rotation. <b>Mark taught</b> when you are done.</li>
 <li>Another day's lesson: <b>Choose another lesson</b>, or <b>This week</b> under it.</li>
@@ -58,7 +59,8 @@ add(2, 'guide-2-pick-your-path', 'Pick your path', 'The two pathways, units and 
  'Every unit, each strand: the assessment recommends a stream, and you decide with the grade band teacher leaders.', f"""
 <h2>1. Grade level pathway</h2>
 <ul>
-<li>The default: the class's own unit, taught to the whole class. Home, then your grade.</li>
+<li>Where every class starts: the class's own unit, taught to the whole class. Home, then your grade.</li>
+<li>Nobody is placed in advance. The pathway is decided <b>per unit and per strand</b>, from the strand assessment at the start of the unit: a student can be Grade level in one strand and Intervention in another.</li>
 <li>Pacing: <b>Standard</b> (about 4 new steps a week), <b>Priority</b> (about 3) or <b>Essential</b> (2 grade level lessons a week).</li>
 <li>Flex one or two grades up or down for a group or a lesson.</li>
 <li>Assessed at grade level and marked on the report card.</li>
