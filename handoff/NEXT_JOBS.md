@@ -52,8 +52,20 @@ Checklist (each is a hit when it fails):
 14. Guide panel SAY / ASK / LOOK follows each step.
 Fix at the source (lessons/player/probsteps.js and its models; the steps data where it is wrong), grouped by cause, biggest groups first; re-audit to 0 or list what is left with reasons. Extend probsteps_test.js with a check per rule. Before/after screenshots of Tim's examples: G3 "Count in 5s. 35, 40, 45, [ ]" warm-up 2; G3 Check 6 "4 hundreds = [ ]"; G3 "Count the candies" I Do 1 (lesson g3 represent numbers to 1,000).
 
+## 1c-2. Steps: full audit of all 935 lessons, then fix: branch `steps-audit-2` (Tim, 5 Dec: "check the problems on every lesson because most likely there are errors on every lesson")
+After steps-audit merges. Run handoff/steps-audit/tools audit on ALL 935 lessons (not the 161 sample), split by grade into 4 parallel shards, run as a script in the background (no agent tokens while it runs), when fewer agents are running. Then fix every hit by cause, biggest first (per-lesson steps data included), re-run the full audit to 0 or list what is left with reasons. Include the picture-fill rule (problem's own picture fills the Steps area). Add these checks to the full audit (Tim, 5 Dec night: "check for these types of things in all of the step-by-step problems"):
+15. Picture placement: the problem's picture is in the centre and big; never a corner thumbnail with a "?" placeholder in the middle.
+16. Every step SHOWS what it SAYS: each noun in the step line ("the thin part", "the tens", "the 3rd jar", "the remainder", "the shaded parts", "the numerator") is highlighted / drawn / labelled in the picture at that step; a step whose words name something the picture does not show is a hit.
+17. Comparisons end with a clear visual verdict: side by side or overlaid, with a big =, ≠, <, > sign, before the answer.
+18. Strategy matches the lesson: no bridging through 10, partitioning or other method the lesson does not teach; repeated addition / equal groups as one hop per group on one line; no unneeded Part 1 / Part 2 splits.
+19. Arrows: filled arrowhead, ends on the target tick, arc inside the view, labels not overlapping.
+Group hits by problem type and by grade; for each type write the model step sequence (what each step shows) in handoff/steps-audit/MODELS.md and make the code follow it.
+
 ## 1d. Slide fit part 3: branch `slide-fit-3`
 New picture rule (fill height beside the words, or full width under), no overlaps anywhere on a slide (audit any two text/picture boxes that overlap, e.g. G3 "Count the candies" prompt over the I CAN line), Steps / Regenerate / Practice buttons inside their own problem box on slides, sheets and papers (PDF view side column stays), PK4-G2 Concrete/visual card shows only its Concrete and Visual lines, warm-up picture problems a full row, square/tall paper figures beside the words (pp-side). See handoff/slide-fit-2/STATUS.md.
+
+## 1d-2. Learn slides picture block: branch `learn-pictures` (Tim, 5 Dec: yes)
+Renderer change so the Learn slide picture is its own block and follows the picture rule (224 misses in handoff/slide-fit-3/STATUS.md); re-render every lesson; full tests; before/after screenshots. Words floor 0.75x.
 
 ## 1e. Intervention pathway redesign to match the grade level pathway: branch `intervention-look` (Tim, 5 Dec, night)
 Full plan: handoff/intervention-look/PLAN.md
@@ -94,6 +106,14 @@ Prompt:
 - warmups-all-2 (warm-ups and homework for every lesson, re-rendered on main; Phase B, homework to one page, in progress).
 - regen-practice-3 (sequence rule type, practice borrowing, True or False family, coverage 42% to 44%; questions in handoff/regen-practice-3/STATUS.md).
 
+Full ladder rule for 5, 5b, 5c: see SPED_ELL_DECISIONS "Easier / Harder: a full ladder for every problem".
+
+## 5b. Regen coverage, number strands: four branches `regen-cover-cpv`, `-addsub`, `-fdp`, `-multdiv` (after job 5 regen check)
+Coverage today 3,533 / 7,960 (44%): CPV 1,192/2,836 (picture, choose, two-ask items), add/sub 641/1,493 (G3 46, G4 69), FDP 1,201/2,274 (G2 6), mult/div 499/1,357 (PK 0, G1 8). Target 80%+ per strand, each new generator made-and-checked (same model, grade range, one step Easier/Harder, full-size picture, matching printed practice). One agent per strand.
+
+## 5c. Regen coverage, other strands: measurement, geometry, time, money, statistics (after 5b; two rounds)
+Start from near zero. Add these strands to coverage.py, build generators, same made-and-checked rules. Checkpoint with Tim at 55% weekly.
+
 ## 6. Needs Tim (no session until he decides)
 - Ops-algebra: review handoff/ops-algebra-strand/review/review.pdf (30 new strand items + 2 G3 replacements), then a session runs strand_items_build.py and render_strand_test.py; Record Sheet changes (SHEET_CHANGES.md); Google Forms for new/renamed assessments.
 - Printed steps key: not decided.
@@ -101,3 +121,108 @@ Prompt:
 
 ## 7. Later: help pages
 > Build a help page for each tool and each page of the site (SPED_ELL_DECISIONS.md "Help pages"). Only when the pages above are final.
+
+## Usage caps (Tim, 6 Dec)
+
+- Weekly: never over 70%. At 46% on 6 Dec with 64% of the 5-hour window used.
+- 5-hour window: the 6 Dec window (until about 05:00 UTC) may go to 90%. From the next window on, use at most 60% of each window.
+- Plan for the next windows:
+  1. Merge the nearly-done jobs: batch-6dec, regen-check, assess-space-2, papers-fix-3.
+  2. Mockups for Tim.
+  3. Steps full audit, grades 1-3 first.
+- The teaching rewrite and the queued jobs (1d-2, Guide section pins, 5b/5c and the rest) wait until next week.
+
+## Break (Tim, 6 Dec, about 03:30 UTC; usage was 70% of the 5-hour window and 47% weekly)
+
+- Tim takes a break after this 5-hour window ends (about 05:00 UTC). Every job pushes its work, reports and stops by about 04:50 UTC. The 05:10 wake-up was cancelled.
+- On return:
+  1. Ask Tim for his usage numbers.
+  2. Merge the tested branches: batch-6dec, regen-check, assess-space-2, papers-fix-3, steps-audit and rewrite-wordprob.
+  3. Ask Tim to pick a whole-set bar design: C1, C2 or C3 (mockups on branch mockups-teach).
+  4. Build the A1 whole-class fact routine.
+- First job after the break: the warm-up and problem buttons in their final design (SPED_ELL_DECISIONS.md "Warm-up and problem buttons, final design"). Change probmenu.js from one Options button to the 3 tiny icons; add the warm-up header gear and tap-to-magnify; build the A1-class fact routine.
+
+## Paused (Tim, 6 Dec, about 03:40 UTC)
+
+Tim said "stop and pause work now", and all jobs were stopped part way through.
+- **Done but not merged:** batch-6dec (3f2516bec). The jobs' own tests passed; it needs one full test run, then a push to main.
+- **Stopped mid-work, each in its own worktree:**
+  - steps-audit batch 3;
+  - regen-check (merging batch-6dec, Tim's answers);
+  - papers-fix-3 (the 18 two-page papers);
+  - assess-space-2 (centre pictures, header line);
+  - rewrite-wordprob (G2 word problems, first batch).
+- **On resume:**
+  1. Check that origin/main has not moved.
+  2. Run the full tests on batch-6dec and push it to main.
+  3. Resume each job by message from where it stopped, within the caps: 60% of each 5-hour window, weekly under 70%.
+
+## To discuss with Tim later
+
+- Should the Steps wording and the teacher Guide wording (SAY / ASK / LOOK FOR) be unified, or at least correlated? Options to bring:
+  1. one shared source, where the Guide's SAY lines are the Steps lines;
+  2. the Guide points to the Steps (for example "Steps 2-3");
+  3. a check that flags differences in the method or the vocabulary.
+
+## Resumed (Tim, 6 Dec; usage 3% of the 5-hour window and 50% weekly)
+
+- Caps for this run: at most 50% of the 5-hour window, and weekly at most 70%.
+- Resumed, each set to finish and stop:
+  - steps-audit batch 3;
+  - regen-check;
+  - assess-space-2;
+  - papers-fix-3;
+  - pen-colours (new, small).
+- Still held: rewrite-wordprob and the 3-icons/gear job.
+
+## Paused 6 Dec ~11:00 at 68% 5-hour / 58% weekly (caps: 75% 5-hour, 70% weekly; reset 1 PM)
+On main: bigview-fix (84b8467d7), assess-space-2 (08384aca0).
+Paused, branches pushed with work in progress. Resume each:
+- steps-audit: batch 3, merge when tests pass.
+- pen-sidebar (Tim picked mockup A, the slim icon rail on the LEFT):
+  - Instant clear with no pop-up, stroke eraser, clear basket, Undo/Redo.
+  - Colour flyout: 7 colours + 3 sizes.
+  - Focus button on the rail; it toggles.
+  - Zoom + and -, keeping the focused problem centred.
+  - Two-finger pan and pinch while one finger or the pen draws; wheel scrolls, Ctrl+wheel zooms, Space+drag pans.
+  - Remove the old left navigation (the top lesson nav replaces it).
+- bigview-fix agent (a2c7):
+  - Text size B: one "Aa" button on the right tabs panel with a 100-160% slider, ONE site-wide setting kept across all lessons.
+  - Then 3 mockups for removing the bottom menu: the remaining buttons go to the foot of the right panel.
+  - Then PDF circles (the top lesson-nav circles): focus = current ring, earlier = done, ink = done for that one and all before it, tapping a circle focuses its problem (slides and PDF).
+  - Then papers-fix-3.
+- assess keys: shrink the pictures on the g4-fractions-a priority/standard pre keys, page 2, which run 11 px into the margin.
+- Open: Check (49) and Learn (41) slides with small pictures (picfill_audit.js).
+Tim OK'd the PK4/K assessment pictures up to 11 mm smaller.
+
+### Layout decision (Tim, 6 Dec, before the reset): build full layout C
+- Left rail C, 48 px, one thin column: Pointer, Pen, Magic pen (each with a colour dot; each opens its own flyout with colours, size, Transparency, Eraser, Clear), Zoom + and -, Focus (toggle), Undo, Redo. NO page up/down or other navigation on the rail.
+- No bottom menu bar. Bottom-menu A: one compact icon row at the foot of the right panel (Full screen, Slides|PDF, Back, count, Next, Show answer, More).
+- Thin 24 px timeline strip at the very bottom.
+- "Aa" text size (B) in the right panel tab bar, site-wide.
+- Top lesson nav circles follow the PDF (branch textsize-dots).
+- "Page" button on the rail: Tim unsure, ignore for now.
+- Mockups: scratchpad rail2-C.png and rail2-C-pdf.png; script mock3.js.
+- Build on pen-sidebar after merging textsize-dots. Fix fb2_feedback_test. Run the full test list.
+
+### Page numbers on printed student pages (Tim, 6 Dec): style B
+- A big white number in a blue circle (about 12 mm, #2b6cb0) at the bottom right, with NO "of N" (Tim: take it out). Do not resize anything else.
+- Applies to student sheets, practice papers and homework (the .pfoot .pn "Page n of N"), then re-print the PDFs.
+- Mockup CSS: scratchpad pn/m.js; shots pn-B.png.
+
+### State at ~78% (6 Dec, before the 1 PM reset)
+On main 1f83b2204: steps-audit batch 3, textsize-dots (Aa text size + PDF circles), papers-fix-3.
+Next after the reset, in order:
+1. Full layout C on pen-sidebar (merge main first; fix fb2_feedback_test; run the full test list). Tim: the Pen and Magic color flyouts both use the SAME two sliders, Size and Transparency, laid out the same way (same order, labels and style).
+2. Bug: an empty Supports card in the Guide (Tim's screenshot: Guide D, Sheet page 1, Facts, Q4, "The missing part is 9", ELL + Tier 2-3). Not reproduced in g1-count-on-to-120/warmup-core. Suspect cvDecorate: a gsupport card with no Concrete/Visual H5 has every line hidden; leave such cards under More help.
+3. Bug: the focus frame is offset on the K Homework sheet (Q6 "How many more in row B?"); the frame drops ~30 px when the page is zoomed or scrolled sideways. The frame must track the problem rect; add a bigview_test check.
+4. Page numbers style B (number only, no "of N").
+5. The assessment key overflow on g4-fractions-a pre keys page 2 (pictures are not the cause).
+6. Small pictures: Check (49) and Learn (41) boxes.
+7. The Steps full pass, G1-G3 first, waits for Tim's go; plus the bar model for word problems, skip-count multiplication, DMSB division and fractions of an amount.
+
+## Rule: check every fix across the curriculum (Tim, 6 Dec)
+Whenever a bug or problem is found, fix the root cause. Then SPOT-CHECK the same issue across the curriculum in all its forms before calling it done:
+- every grade, PK4 to G5, and intervention;
+- every form: lesson slides, the sheet/PDF view, papers (warm-up, practice, homework, exit), assessments and keys, the big view, the Guide, and Steps.
+Spot-check a sample from each grade and each form (not only the example Tim showed). Report what was checked and the counts before and after. Keep any scan tool in lessons/_kit/handoff/team/tests/ so it can be re-run.
