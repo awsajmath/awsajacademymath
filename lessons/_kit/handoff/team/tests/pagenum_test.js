@@ -5,7 +5,7 @@
 //  - lesson sheets and Extra Practice (lessons/<slug>/sheet.html, extra.html, as printed to sheet.pdf / extra.pdf),
 //  - the paper player's print view: warm-ups and homework (Core and Support, student and key), an exit ticket, a homework
 //    with its optional extra page,
-//  - unit assessments and keys (must keep "Page n of N" and no circle).
+//  - unit assessments and keys, and intervention strand tests (must keep "Page n of N" and no circle).
 // Each page: the number alone, a 11.5 to 12 mm blue (#2b6cb0) circle, inside the page, overlapping nothing in the header
 // or the page body.
 'use strict';
@@ -37,6 +37,9 @@ kid.push('lessons/paper/?src=lessons/papers/k-part-whole-model/homework-core.jso
 const tests = fs.readdirSync(path.join(ROOT, 'lessons', 'tests')).filter(d => /^(pk|k|g[1-5])-/.test(d)).sort();
 for (const g of GR) { const t = tests.find(d => d.startsWith(g + '-') && fs.existsSync(path.join(ROOT, 'lessons', 'tests', d, 'standard-pre-key.html')));
   if (t) adult.push(`lessons/tests/${t}/standard-pre.html`, `lessons/tests/${t}/standard-pre-key.html`); }
+// intervention: its strand pre/post tests are assessments ("Page n of N"); its steps are the lessons' own sheets (above)
+fs.readdirSync(path.join(ROOT, 'lessons', 'tests')).filter(d => d.startsWith('strand-')).sort().slice(0, 3)
+  .forEach(d => adult.push(`lessons/tests/${d}/A.html`, `lessons/tests/${d}/B-key.html`));
 
 (async () => {
   const b = await chromium.launch();

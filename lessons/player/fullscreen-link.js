@@ -40,6 +40,7 @@
   }
   (function restoreKeys() {        // runs at once, before the page's own scripts read localStorage
     const u = new URL(location.href), st = u.searchParams.get('st'); if (!st) return;
+    window.AwsajStRestored = true;   // home.js's 'open on Today' check runs after ?st= is gone from the URL: it reads this
     try {
       const o = JSON.parse(b64d(st));
       Object.keys(o || {}).forEach(k => { const v = o[k]; if (!SAFE.test(k) || typeof v !== 'string' || v.length > 20000) return; if (FILL_ONLY.test(k) && lsGet(k) != null) return; try { localStorage.setItem(k, v); } catch (e) { } });
