@@ -198,7 +198,7 @@ L = dict(
         dict(prompt="Double 4.", svg=pair(tframes(4), tframes(4, 4), "double", v=True),
              work=frame(f'4 + 4 = {BOX}') + frame(f'4 × 2 = {BOX}') + frame(f'Double 4 = {BOX}'),
              a="4 + 4 = 8, 4 × 2 = 8, double 4 = 8",
-             notes="DO: Point to the 4 red counters. SAY: 'Double means the same amount again.' Add 4 yellow counters, one at a time. SAY: '4 and 4 more. 4 + 4 = 8. That is 2 lots of 4: 4 × 2 = 8. Double 4 is 8.' ASK: 'Did we add 2, or the same amount again?'"),
+             notes="DO: Point to the 4 red counters. SAY: 'Double means the same amount again.' Add 4 yellow counters, one at a time. SAY: '4 and 4 more. 4 + 4 = 8. That is 2 groups of 4: 4 × 2 = 8. Double 4 is 8.' ASK: 'Did we add 2, or the same amount again?'"),
         dict(prompt="Half of 8.", svg=pair(tframes(8), halves(8), "halve", v=True),
              work=frame(f'8 ÷ 2 = {BOX}') + frame(f'Halve 8 = {BOX}'),
              a="8 ÷ 2 = 4, half of 8 = 4",

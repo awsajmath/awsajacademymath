@@ -22,7 +22,7 @@ L = dict(
         dict(q=big("72 − 45 ="), a="27", slide="72 − 45 = ___", calc=True),
     ],
     intro=dict(
-        vocab=[("difference", "how much longer or shorter: subtract"), ("convert", "change to another unit: 10 mm = 1 cm"),
+        vocab=[("difference", "the gap between 2 lengths"), ("convert", "change to another unit: 10 mm = 1 cm"),
                ("shorter", "less long")],
         svg=diff_bars(74, "74 cm", 38, "38 cm", "?"),
         rule="Check the units. Convert first. Subtract to find the difference.",
@@ -114,7 +114,7 @@ N = note
 attach(L, {
     "prereq": [
         N("In this problem we say how many mm make 3 cm.", "1 cm is 10 mm, so 3 cm is 30 mm.", "Frame: “3 cm = 30 mm.”",
-          "Count 10, 20, 30 along a ruler, one jump per cm.", "Writing 3 or 300. Response: “Each cm has 10 mm. 3 lots of 10.”", tools=[CONV("cm-mm", [1, 2, 3])]),
+          "Count 10, 20, 30 along a ruler, one jump per cm.", "Writing 3 or 300. Response: “Each cm has 10 mm. 3 groups of 10.”", tools=[CONV("cm-mm", [1, 2, 3])]),
         N("In this problem we find a difference.", "The difference is the gap: count on from 2 to 6, or 6 − 2 = 4.", "Frame: “The difference is ___.”",
           "Number line 0 to 10: count the jumps from 2 to 6.", "Writing 8 (added). Response: “Difference means the gap. Count on.”", tools=[NL(0, 10, marks=[2, 6])]),
         N("In this problem we subtract with an exchange.", "2 − 5? Exchange 1 ten for 10 ones: 12 − 5 = 7. 6 − 4 = 2. 27.", "Frame: “Not enough ones, so I exchange.”",
@@ -135,7 +135,7 @@ attach(L, {
           steps="1. Units: cm and mm. 2. Convert: 10 mm = 1 cm. 3. Subtract: 3 − 1 = 2. 4. Write cm.", tools=[CONV("cm-mm", [1, 2, 3])]),
     ],
     "wedo": [
-        N("In this problem we find how much longer the rope is.", "How much longer means subtract: 74 − 38 = 36 cm.", "Frame: “The rope is ___ cm longer.”",
+        N("In this problem we find how much longer the rope is.", "Compare: find the gap: 74 − 38 = 36 cm.", "Frame: “The rope is ___ cm longer.”",
           "Bars: cover the part that matches. Count what is left.", "Adding (112 cm). Response: “Longer: the gap. Subtract.”",
           tools=[BAR_CMP("rope", 74, "string", 38, "?", "cm"), COL("-", 74, 38)]),
         N("In this problem we find how far Ali runs.", "Start 17, stop 54: the gap is 54 − 17 = 37 m.", "Frame: “Ali starts at ___. He stops at ___. He runs ___ m.”",
@@ -249,7 +249,7 @@ warm_guides(L, [
          watch="Writing 24 (added). Response: “Minus means take away.”", tools=[{"k": "tenframe", "count": 16, "frames": 2}],
          support=S(["Make 16 with counters in 2 ten frames.", "Take away 8 counters. Count what is left: 8."], ["Draw 16 dots. Cross out 8."],
                    "“8 + 8 = 16, so 16 − 8 = 8.”", [{"k": "tenframe", "count": 16, "frames": 2}])),
-    dict(intro="In this box we change cm to m.", steps=["100 cm is 1 m.", "300 cm is 3 lots of 100 cm.", "Write 3 m."],
+    dict(intro="In this box we change cm to m.", steps=["100 cm is 1 m.", "300 cm is 3 groups of 100 cm.", "Write 3 m."],
          point="Every 100 cm is 1 m, so 300 cm = 3 m.", ell="Frame: “300 cm = 3 m.”", tier2="Lay 3 meter sticks end to end.",
          watch="Writing 30 m. Response: “How many 100s in 300?”", tools=[CONV("m-cm", [1, 2, 3])],
          support=S(["Lay 3 meter sticks end to end.", "Count in 100s: 100, 200, 300 cm."], ["Draw 3 long bars. Write 100 cm in each."],

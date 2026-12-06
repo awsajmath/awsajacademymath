@@ -277,7 +277,7 @@ warm(L, [
       "Give 6 rods of 10.", "Writing 16 (10 + 6). Response: “6 groups of 10. Count in 10s.”", [BUN(60), EQ(6, 10)],
       S(["Lay out 6 rods. Count in 10s: 60."], ["Draw 6 sticks. Write 10, 20 ... 60."], "“6 tens is 60.”", [BUN(60)])),
     W("In this box we read a number line to 1,000.", ["The line goes 0 to 1,000 in 100s.", "Count the jumps to the arrow: 100, 200 ... 600.", "Write 600."],
-      "Count the gaps: 10 gaps, so each one is 100.", "Frame: “The arrow is at ___.”", "Hop a finger along the marks in 100s.",
+      "Count the gaps: 10 gaps, so each one is 100.", "Frame: “The arrow is at ___.”", "Jump a finger along the marks in 100s.",
       "Writing 6. Response: “Each mark is 100, not 1.”", [NL(0, 1000, 100, marks=[600]), PV(600)],
       S(["Lay 10 hundred flats in a row: 0 to 1,000.", "Count 6 flats: 600."], ["Draw the line. Write 100, 200 ... under the marks."], "“Each jump is 100.”",
         [NL(0, 1000, 100, marks=[600])])),

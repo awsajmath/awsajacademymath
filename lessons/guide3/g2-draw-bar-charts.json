@@ -22,6 +22,6 @@
   {"n": 20, "say": "Read across from the top of the bar to the scale.", "ask": "How many chose Dog?", "look_for": {"right": "7", "mistake": "Says 6: reads the line below the top of the bar."}},
   {"n": 21, "say": "The scale goes up in 2s, so find where 5 goes.", "ask": "Where does the Run bar stop?", "look_for": {"right": "a bar halfway between 4 and 6", "mistake": "Draws to 10: counts 5 lines, not 5 on the scale."}},
   {"n": 22, "say": "Check each bar against the table.", "ask": "Which bar is wrong?", "look_for": {"right": "Walk (it shows 5, the table says 3)", "mistake": "Circles Car: picks the tallest bar, not the one that does not match."}},
-  {"n": 23, "say": "In all means add; how many more means compare.", "ask": "How many votes are there in all?", "look_for": {"right": "20; 5", "mistake": "Adding 7 + 2 for how many more."}},
+  {"n": 23, "say": "Put together to find all; compare to find how many more.", "ask": "How many votes are there in all?", "look_for": {"right": "20; 5", "mistake": "Adding 7 + 2 for how many more."}},
   {"n": 24, "say": "How many more means find the difference.", "ask": "How many more chose Red than Blue?", "look_for": {"right": "3", "mistake": "Writing 11: adding."}}
  ]}

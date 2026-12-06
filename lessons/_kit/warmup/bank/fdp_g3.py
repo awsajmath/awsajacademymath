@@ -18,7 +18,7 @@ from . import fdp_draw3 as E
 
 SKILLS3 = {
     'whole3': 'the parts that make 1 whole (bar, or a part-whole equation)',
-    'numer3': 'what fraction is shaded; a/b is a lots of 1/b',
+    'numer3': 'what fraction is shaded; a/b is a groups of 1/b',
     'nl3': 'the fraction at the arrow on a 0 to 1 number line',
     'eqnl3': 'equivalent fractions on two number lines',
     'eqfam': 'equivalent fractions: split every part (two bars, or write in other parts)',
@@ -187,7 +187,7 @@ def make(skill, g, level, rng):
                       ell=F.ELL_SHADE, tier2=F.T2_STRIP, calc=dict(d=d, k=k, kind=kind),
                       steps=[S('Count all the equal parts: the denominator.', d), S('Count the shaded parts: the numerator.', k), S(f'{k}/{d} is shaded.', f'{k}/{d}')])
         parts = [(k, d), '=', '?', '×', (1, d)]
-        return mk(skill, g, level, 'How many lots of 1/' + str(d) + '?', DG(k), E.eqn(parts, 46), 'eq', 'num', read=f'{fw(k, d)} is how many lots of 1 {ORD[d][0]}?',
+        return mk(skill, g, level, 'How many groups of 1/' + str(d) + '?', DG(k), E.eqn(parts, 46), 'eq', 'num', read=f'{fw(k, d)} is how many groups of 1 {ORD[d][0]}?',
                   mistakes=f'{d}: used the denominator. 1: thought there is 1 part.',
                   say=f'{k}/{d} is {k} parts. Each part is 1/{d}.', stuck=f'Shade {k} parts of a bar in {d}; count them. Reteach: the numerator.',
                   ell='Point to the top number: "numerator", "how many parts". Students say "' + f'{k} {ORD[d][1]}".', tier2=T2_FR, calc=dict(d=d, k=k),

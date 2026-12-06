@@ -84,7 +84,7 @@ L["guide"] = {
 <h4>Routine</h4><p>Start at 0, find 1, count the jumps (the denominator), count on and back.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Count on in quarters: 1/4, 2/4, 3/4, 4/4 = 1.</li><li>Read an arrow: 3 jumps of 1/5 is 3/5.</li><li>Halfway: 4/8 is the middle; 3/8 is to the left.</li></ol>
 <h4>Watch for</h4><ul><li><b>Starts counting at 0 = 1/4:</b> “0 is the start. Jump first, then say 1/4.”</li></ul>""",
-    "We Do": """<h4>Partner talk</h4><p>A hops a finger along the line, B says the fraction at each mark. Swap to count back.</p>
+    "We Do": """<h4>Partner talk</h4><p>A jumps a finger along the line, B says the fraction at each mark. Swap to count back.</p>
 <h4>Watch for</h4><ul><li><b>Counts the marks to name the line:</b> “Count the jumps from 0 to 1.”</li></ul>
 <h4>If stuck</h4><p>Lay a fraction strip above the line and count the parts.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and rulers on the tables.</p>
@@ -92,13 +92,13 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/5, 4/5 (5/5 = 1). Shows: counts forward; knows the end is 1.</li><li>4/6: counts 4 jumps of 1/6 from 0. Shows: names a point from the intervals.</li></ul>
 <h4>Show call</h4><p>A line in tenths with an arrow at 9/10. “Kim says 8/9. Who is right?” (9/10: count the jumps from 0.)</p>""",
     "Sheet": sheet_guide("“The line is split into ___ equal parts, so it counts in ___.” “The next fraction is ___ because I count on one more part.”",
-                         "Fraction strips, a big floor number line from 0 to 1, rulers, counters to hop."),
+                         "Fraction strips, a big floor number line from 0 to 1, rulers, counters to jump."),
 }
 L["warm_guide"] = warm_guide(["multiply facts", "subtract 2-digit numbers", "money in dirhams", "halves"],
                              "Read the boxes aloud. Have a hundred square, plain dirham coins and a paper strip.")
 L["learn_guide"] = _gd(intro="In this lesson we will count on and back in fractions on a number line. We start at 0 and count the jumps.",
     point="Each mark tells how far from 0: 3/4 means 3 jumps of 1/4. At the end, 4 jumps of 1/4 is the whole line, so 4/4 = 1.",
-    ell="Pre-teach “count on” and “count back” with hops: forward and backward. Choral count: 1/4, 2/4, 3/4, 4/4.",
+    ell="Pre-teach “count on” and “count back” with jumps: forward and backward. Choral count: 1/4, 2/4, 3/4, 4/4.",
     student="“The line is split into ___ equal parts, so it counts in ___.”",
     tier2="A fraction strip in quarters above a 0 to 1 line: touch each part and say the fraction at its end.",
     watch="Students who say 1/4 at 0. Response: “0 is no jumps yet. Jump, then say 1/4.”")
@@ -112,19 +112,19 @@ finish(L, {
              ell="Frame: “___ parts are shaded.”", tier2="Touch and count.", watch="Writing 3/1. Response: “The bottom is ALL the parts.”",
              tools=[{"k": "fractionbar", "den": 4, "shaded": 3}]),
         dict(intro="In this problem we count on in equal steps.", point="Each step adds 2.",
-             ell="Choral count: 2, 4, 6, 8, 10.", tier2="Use a number track and hop 2 each time.", watch="Writing 7. Response: “Jump 2 each time.”",
+             ell="Choral count: 2, 4, 6, 8, 10.", tier2="Use a number track and jump 2 each time.", watch="Writing 7. Response: “Jump 2 each time.”",
              tools=[{"k": "numbertrack", "from": 0, "to": 12}]),
     ],
     "ido": [
         dict(intro="In this problem we count on in quarters.", point="Each jump is 1/4. 1 jump: 1/4, 2 jumps: 2/4, 3 jumps: 3/4, 4 jumps: 4/4 = 1.",
              steps=["Start at 0.", "Jump 1 interval: 1/4.", "Keep counting: 2/4, 3/4.", "The end is 4/4 = 1."],
              say="“How many equal intervals from 0 to 1? 4. So we count in quarters.”", student="“It is split into 4 equal parts, so it counts in quarters.”",
-             ell="Hop a finger and chorus each fraction.", tier2="A quarter strip above the line.",
+             ell="Jump a finger and chorus each fraction.", tier2="A quarter strip above the line.",
              watch="Writing 1/4 at 0. Response: “0 is the start. Jump, then count.”", tools=TL(4, [1, 2, 3])),
         dict(intro="In this problem we read the arrow.", point="5 equal parts, so we count in fifths. The arrow is 3 jumps from 0: 3/5.",
              steps=["Count the parts: 5.", "Start at 0. Count the jumps to the arrow: 3.", "Write 3/5."],
              say="“How many jumps from 0 to the arrow?”", student="“The arrow points to 3/5.”",
-             ell="Frame: “The arrow points to ___.”", tier2="Hop a counter from 0.",
+             ell="Frame: “The arrow points to ___.”", tier2="Jump a counter from 0.",
              watch="Writing 3/6 (counts marks). Response: “Count the gaps from 0 to 1: 5.”", tools=TL(5, [3])),
         dict(intro="In this problem we use halfway.", point="Halfway in eighths is 4/8. 3/8 is less than 4/8, so it is left of halfway.",
              steps=["Find halfway: the orange mark.", "Find 3/8.", "It is before halfway: left."],
@@ -135,10 +135,10 @@ finish(L, {
     "wedo": [
         dict(intro="In this problem we count on in sixths.", point="Each jump is 1/6: after 2/6 come 3/6, 4/6, 5/6, then 6/6 = 1.",
              steps=["Read the last fraction: 2/6.", "Count on 1 sixth each time.", "Write 3/6, 4/6, 5/6."],
-             ell="Partners: A hops, B writes.", tier2="Count on fingers in sixths.", watch="Writing 3/7. Response: “The line is in sixths. Keep the 6.”", tools=TL(6)),
+             ell="Partners: A jumps, B writes.", tier2="Count on fingers in sixths.", watch="Writing 3/7. Response: “The line is in sixths. Keep the 6.”", tools=TL(6)),
         dict(intro="In this problem we count back in sevenths.", point="Counting back, the numerator gets 1 smaller each time: 5/7, 4/7, 3/7, 2/7.",
              steps=["Start at 5/7.", "Count back 1 seventh.", "Write 4/7, 3/7, 2/7."],
-             ell="Frame: “Before 5/7 comes ___.”", tier2="Hop backward with a counter.", watch="Writing 6/7 (counts on). Response: “Back means smaller.”", tools=TL(7)),
+             ell="Frame: “Before 5/7 comes ___.”", tier2="Jump backward with a counter.", watch="Writing 6/7 (counts on). Response: “Back means smaller.”", tools=TL(7)),
         dict(intro="In this problem we read the arrow in tenths.", point="10 equal parts: tenths. The arrow is 7 jumps from 0: 7/10.",
              steps=["Count the parts: 10.", "Count the jumps to the arrow: 7.", "Write 7/10."],
              ell="Frame: “The arrow points to ___.”", tier2="Count back from 1: 10/10, 9/10, 8/10, 7/10.",
@@ -151,15 +151,15 @@ finish(L, {
         dict(intro="Count on in fifths.", point="Each jump is 1/5: 3/5, 4/5, then 5/5 = 1.",
              steps=["1. Read the last fraction: 2/5.", "2. Count on 1 fifth.", "3. Write 3/5 and 4/5."],
              tell="“Keep the bottom number the same.”", ell="Frame: “After 2/5 comes ___.”",
-             tier2="Hop with a finger.", watch="Writing 3/6. Response: “The line is in fifths.”", tools=TL(5)),
+             tier2="Jump with a finger.", watch="Writing 3/6. Response: “The line is in fifths.”", tools=TL(5)),
         dict(intro="Read the arrow.", point="4 parts, 3 jumps from 0: 3/4.",
              steps=["1. Count the parts.", "2. Count the jumps to the arrow.", "3. Write the fraction."],
              tell="“Start at 0, not at 1.”", ell="Frame: “The arrow points to ___.”",
-             tier2="Hop a counter.", watch="Writing 3/5. Response: “Count the gaps.”", tools=TL(4, [3])),
+             tier2="Jump a counter.", watch="Writing 3/5. Response: “Count the gaps.”", tools=TL(4, [3])),
         dict(intro="Count back in eighths.", point="Counting back from 6/8: 5/8, 4/8, 3/8.",
              steps=["1. Start at 6/8.", "2. Count back 1 eighth each time.", "3. Write 5/8, 4/8, 3/8."],
              tell="“Back means the top number gets smaller.”", ell="Frame: “Before 6/8 comes ___.”",
-             tier2="Hop backward with a counter.", watch="Writing 7/8. Response: “Go back, not on.”", tools=TL(8)),
+             tier2="Jump backward with a counter.", watch="Writing 7/8. Response: “Go back, not on.”", tools=TL(8)),
         dict(intro="Use halfway.", point="Halfway in sixths is 3/6. 5/6 is more, so it is right of halfway.",
              steps=["1. Find halfway.", "2. Find 5/6.", "3. Which side? Circle."],
              tell="“Halfway is the orange mark.”", ell="Frame: “5/6 is to the ___ of halfway.”",
@@ -167,7 +167,7 @@ finish(L, {
         dict(intro="Read the arrow in ninths.", point="9 parts, 5 jumps from 0: 5/9.",
              steps=["1. Count the parts: 9.", "2. Count the jumps to the arrow: 5.", "3. Write 5/9."],
              tell="“Touch each jump as you count.”", ell="Frame: “The arrow points to ___.”",
-             tier2="Hop a counter.", watch="Writing 5/10. Response: “Count the gaps: 9.”", tools=TL(9, [5])),
+             tier2="Jump a counter.", watch="Writing 5/10. Response: “Count the gaps: 9.”", tools=TL(9, [5])),
         dict(intro="Draw a line that counts in thirds.", point="3 equal parts need 2 lines inside. Label 1/3 and 2/3; the end is 3/3 = 1.",
              steps=["1. Draw a line at each dot: 2 lines.", "2. Label 1/3 and 2/3.", "3. Check: 3 equal jumps."],
              tell="“Draw at the dots. Use a ruler.”", ell="Frame: “It counts in thirds.”",
@@ -175,7 +175,7 @@ finish(L, {
         dict(intro="Decide who is right.", point="The line has 10 equal parts, so it counts in tenths: the arrow is at 9/10.",
              steps=["1. Count the parts: 10.", "2. Count the jumps to the arrow: 9.", "3. Circle Tom."],
              tell="“Count the gaps from 0 to 1 first.”", ell="Frame: “___ is right because ___.”",
-             tier2="Hop a counter.", watch="Choosing Kim. Response: “How many jumps make 1? 9 or 10?”", reveals="Finds the denominator from the intervals.", tools=TL(10, [9])),
+             tier2="Jump a counter.", watch="Choosing Kim. Response: “How many jumps make 1? 9 or 10?”", reveals="Finds the denominator from the intervals.", tools=TL(10, [9])),
         dict(intro="Count on in tenths.", point="Each step is 1/10: after 5/10 come 6/10 and 7/10.",
              steps=["1. Read the last fraction: 5/10.", "2. Count on 1 tenth.", "3. Write 6/10 and 7/10."],
              tell="“The bottom number stays 10.”", ell="Frame: “After 5/10 comes ___.”",
@@ -206,10 +206,10 @@ def _add_support(L, cards):
 
 
 FB = lambda d, n: {"k": "fractionbar", "den": d, "shaded": n}
-ON = lambda d, frm, to: _S([f"Fold a paper strip into {d} equal parts.", "Lay it above a 0 to 1 line.", f"Hop a counter one part at a time: say {frm} ... {to}."],
+ON = lambda d, frm, to: _S([f"Fold a paper strip into {d} equal parts.", "Lay it above a 0 to 1 line.", f"Jump a counter one part at a time: say {frm} ... {to}."],
                            [f"Draw a 0 to 1 line with {d} equal jumps.", "Write each fraction under its mark.", "Read the missing ones."],
                            f"“Each jump is 1 part of {d}. Count the jumps from 0.”", TL(d))
-ARR = lambda d, n: _S([f"Fold a strip into {d} equal parts.", f"Hop a counter from 0: {n} hops to the arrow."],
+ARR = lambda d, n: _S([f"Fold a strip into {d} equal parts.", f"Jump a counter from 0: {n} jumps to the arrow."],
                       [f"Draw {d} equal jumps from 0 to 1.", f"Count the jumps to the arrow: {n}.", f"Write {n} over {d}."],
                       "“Count the gaps from 0, not the marks.”", TL(d, [n]) + [FB(d, n)])
 HALF = lambda d, n: _S([f"Fold a strip into {d} parts, then fold it in half.", f"Shade {n} parts.", "Does the shading pass the fold?"],
@@ -218,18 +218,18 @@ _add_support(L, {
     "prereq": [
         _S(["Fold a strip in half, then in half again.", "Open it: count the parts: 4."], ["Draw a bar in 4 equal parts.", "Count the quarters: 4."], "“4 quarters make 1 whole.”", [FB(4, 4)]),
         _S(["Cut a paper circle into 4 equal parts.", "Color 3 parts."], ["Draw a bar in 4 parts.", "Shade 3.", "Write 3 over 4."], "“3 of 4 equal parts are shaded.”", [FB(4, 3)]),
-        _S(["Hop a counter along a number track in 2s.", "4, 6, then 8."], ["Draw jumps of 2 on a number line.", "Write the next number: 8."], "“Each jump adds 2.”",
+        _S(["Jump a counter along a number track in 2s.", "4, 6, then 8."], ["Draw jumps of 2 on a number line.", "Write the next number: 8."], "“Each jump adds 2.”",
            [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "jumps": [[4, 6, "+2"], [6, 8, "+2"]]}]),
     ],
     "ido": [ON(4, "1/4", "4/4"), ARR(5, 3), HALF(8, 3)],
     "wedo": [ON(6, "3/6", "5/6"),
-             _S(["Fold a strip into 7 parts.", "Start at 5/7.", "Hop back 1 part at a time: 4/7, 3/7, 2/7."], ["Draw a 0 to 1 line in 7 parts.", "Draw jumps back from 5/7."],
+             _S(["Fold a strip into 7 parts.", "Start at 5/7.", "Jump back 1 part at a time: 4/7, 3/7, 2/7."], ["Draw a 0 to 1 line in 7 parts.", "Draw jumps back from 5/7."],
                 "“Back means the numerator gets 1 smaller.”", TL(7, [5])),
              ARR(10, 7),
              _S(["Fold a strip into 4 parts.", "Lay one part on each jump.", "Every jump is the same: 1/4."], ["Draw a 0 to 1 line in 4 parts.", "Label every jump 1/4."],
                 "“Equal parts make equal jumps.”", TL(4, [1, 2, 3]))],
     "youdo": [ON(5, "3/5", "4/5"), ARR(4, 3),
-              _S(["Fold a strip into 8 parts.", "Start at 6/8.", "Hop back: 5/8, 4/8, 3/8."], ["Draw a 0 to 1 line in 8 parts.", "Draw jumps back from 6/8."],
+              _S(["Fold a strip into 8 parts.", "Start at 6/8.", "Jump back: 5/8, 4/8, 3/8."], ["Draw a 0 to 1 line in 8 parts.", "Draw jumps back from 6/8."],
                  "“Back means the numerator gets 1 smaller.”", TL(8, [6])),
               HALF(6, 5), ARR(9, 5),
               _S(["Fold a strip into 3 equal parts.", "Lay it on the line.", "Mark each fold: 1/3, 2/3."], ["Draw a line at each dot.", "Label 1/3 and 2/3. The end is 3/3 = 1."],

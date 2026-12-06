@@ -53,7 +53,7 @@ L = dict(
     wedo=[
         dict(prompt="A shop has 45 apples. It sells 18 in the morning and 12 in the afternoon. How many are left?", svg="",
              work=OPS() + S1("45 − 18 = {B}") + S2("{B} − 12 = {B}"), a="subtract, subtract · 27 · 15",
-             notes="Partners: A reads step 1, B reads step 2. ASK: 'Sells: add or subtract?' Both steps subtract. Draw a bar of 45 cut into 18, 12 and ?."),
+             notes="Partners: A reads step 1, B reads step 2. ASK: 'Sold: Put together or Take away?' Both steps subtract. Draw a bar of 45 cut into 18, 12 and ?."),
         dict(prompt="There are 32 red and 26 blue beads. Kim uses 20 beads. How many beads are left?", svg="",
              work=OPS() + S1("32 + 26 = {B}") + S2("{B} − 20 = {B}"), a="+, − · 58 · 38",
              notes="ASK: 'What must we find first?' (all the beads.) Add, then take the beads Kim uses from the whole. SAY: 'First I add because I need all the beads. Then I subtract because Kim uses some.'"),
@@ -152,7 +152,7 @@ for p, g in zip(L["ido"], [
         watch="Adding all three: 85. Response: “Can Mia spend more than 50 dirhams?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Two take-aways.", say="“Sells: add or subtract?”",
+    _gd(point="Two take-aways.", say="“Sold: Put together or Take away?”",
         student="“First I subtract. Then I subtract again.”",
         ell="Teach “morning” and “afternoon” as first and then.",
         tier2="Base 10: take 18 away, then 12.",
@@ -193,7 +193,7 @@ for p, g in zip(L["youdo"], [
         ell="Frame: “First I ___ because ___.”",
         tier2="Base 10.",
         watch="Stopping at 50. Response: “Then it sells 15.”"),
-    _gd(point="Two spends: subtract twice.",
+    _gd(point="Take away twice: subtract twice.",
         steps="1. 75 − 20. 2. Take 35 from that.",
         tell="“Spends twice: take away twice.”",
         ell="Teach “spends”.",

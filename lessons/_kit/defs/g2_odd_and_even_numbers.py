@@ -443,7 +443,7 @@ def _dbl(n):
 
 sup(L, {
     "prereq": [
-        S(["Hop a counter on a number line in 2s: 2, 4, 6, 8."], ["Draw jumps of 2. Write each number."], "“2 more each time.”",
+        S(["Jump a counter on a number line in 2s: 2, 4, 6, 8."], ["Draw jumps of 2. Write each number."], "“2 more each time.”",
           [NL(0, 10, jumps=[[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]), CNT(8, 2)]),
         S(["Show 5 fingers and 5 more.", "Count all: 10."], ["Draw 2 ten frame rows of 5. Count: 10."], "“5 and 5 is 10.”", [TF(5, 5)]),
         S(["Build 2 towers of 3 cubes.", "Stand them side by side: the same height."], ["Draw 2 groups of 3 dots. Match them in pairs."],
@@ -453,7 +453,7 @@ sup(L, {
             S(["Put 12 cubes in pairs: 6 pairs, none left. Even.", "Make 2 towers of 6: 6 + 6 = 12.", "Try 11: 1 cube has no partner."],
               ["Draw 12 dots in 2 rows of 6. Flat end: even."], "“Every cube has a partner: even.”", [CUBES([6, 6]), CNT(12, 2)])],
     "wedo": [_pairs(11),
-             S(["Hop on a number line in 2s from 0 to 20.", "Say the numbers you land on: the even numbers."], ["Shade every 2nd square on a 1 to 20 square.", "Look at the last digits: 0, 2, 4, 6, 8."],
+             S(["Jump on a number line in 2s from 0 to 20.", "Say the numbers you land on: the even numbers."], ["Shade every 2nd square on a 1 to 20 square.", "Look at the last digits: 0, 2, 4, 6, 8."],
                "“Even numbers end in 0, 2, 4, 6 or 8.”", [HUND(window=[1, 20], multiples=2), NL(0, 20, 2)]),
              _dbl(14), _dbl(16)],
     "youdo": [_pairs(7), _dbl(8),

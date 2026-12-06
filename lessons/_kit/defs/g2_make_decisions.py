@@ -197,7 +197,7 @@ for p, g in zip(L["youdo"], [
         ell="Teach “further” = longer way. Frame: “Car B goes ___ miles.”",
         tier2="Draw Car B's bar as Car A's bar plus a piece.",
         watch="Subtracting 45 − 26. Response: “Is Car B's bar longer or shorter?”"),
-    _gd(point="Spends: subtract. Quick way: − 40 + 1.",
+    _gd(point="Take away: subtract. Quick way: − 40 + 1.",
         steps="1. 92 is the whole. 2. Subtract 39. 3. Quick: 92 − 40 = 52, + 1 = 53.",
         tell="“39 is nearly 40.”",
         ell="Teach “spends” = money goes away.",

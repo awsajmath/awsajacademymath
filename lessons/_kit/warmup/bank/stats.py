@@ -142,7 +142,7 @@ def _question(kind, c, cats, vals, rng, read_step, noun, slip=1, slip_why='read 
         d = vals[i] - vals[j]
         p = c['more'].format(a=_w(c, cats[i]), b=_w(c, cats[j]))
         return (p, _digits(d), dict(q='more', a=cats[i], b=cats[j]),
-                [read_step(i), read_step(j), S('How many more: subtract the smaller from the greater.', f'{vals[i]} − {vals[j]} = {d}'),
+                [read_step(i), read_step(j), S('Compare: take the smaller from the greater.', f'{vals[i]} − {vals[j]} = {d}'),
                  S(f'{d} more.', str(d))],
                 [(vals[i], 'read one value, not the difference'), (vals[j], 'read one value, not the difference'), (vals[i] + vals[j], 'added')])
     if kind == 'total':

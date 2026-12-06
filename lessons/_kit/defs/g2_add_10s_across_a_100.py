@@ -272,7 +272,7 @@ close_gaps(L, {
           "“The parts make the whole. 20 and 30 make 50.”", [PWT(50, [20, "?"]), BUN(50)]),
     ],
     "ido": [
-        S(["Build 270: 2 flats, 7 rods.", "Add 6 rods, one at a time. At 10 rods, swap them for a flat.", "Now 3 flats, 3 rods: 330."], ["Draw a 10s track from 270.", "Hop 6 times: 280 ... 330. Ring 300."],
+        S(["Build 270: 2 flats, 7 rods.", "Add 6 rods, one at a time. At 10 rods, swap them for a flat.", "Now 3 flats, 3 rods: 330."], ["Draw a 10s track from 270.", "Jump 6 times: 280 ... 330. Ring 300."],
           "“We passed 300. The hundreds changed too.”", [PV(270), TRK(270, 330)]),
         S(["Build 583 with base 10.", "Add 2 rods: 10 rods, swap for a flat: 603.", "Add 3 more rods: 633."], ["Draw an empty line: 583, 600, 633.", "Jump +20 just past 600, then +30."],
           "“Get past the hundred first. Then add the rest.”", [PV(583), NLJ(580, 640, 10, [[583, 603, "+20"], [603, 633, "+30"]], labels=[583, 603, 633])]),
@@ -280,7 +280,7 @@ close_gaps(L, {
     "wedo": [
         S(["Build 380: 3 flats, 8 rods. Add 5 rods.", "13 rods: swap 10 rods for 1 flat.", "4 flats, 3 rods: 430."], ["Draw the H T O chart.", "Ring 10 tens and draw an arrow to the hundreds."],
           "“10 tens make 1 hundred.”", [PV(380), NLJ(380, 430, 10, [[380, 400, "+20"], [400, 430, "+30"]])]),
-        S(["Put out 25 rods. Add rods until you have 30 rods (3 hundreds).", "Count the rods you added: 5."], ["Draw a 10s track 250 to 300.", "Count the hops: 5 tens."],
+        S(["Put out 25 rods. Add rods until you have 30 rods (3 hundreds).", "Count the rods you added: 5."], ["Draw a 10s track 250 to 300.", "Count the jumps: 5 tens."],
           "“5 tens and 5 tens make 10 tens.”", [NLJ(250, 300, 10, [[250, 260, ""], [260, 270, ""], [270, 280, ""], [280, 290, ""], [290, 300, ""]])]),
         S(["Build 465. Add rods until you reach 525.", "Count the rods you added: 6 rods, 60."], ["Draw a line: 465, 505, 525.", "Jump +40, then +20. Add the jumps."],
           "“The jumps together are the missing number.”", [NLJ(460, 530, 10, [[465, 505, "+40"], [505, 525, "+20"]], labels=[465, 505, 525])]),
@@ -290,7 +290,7 @@ close_gaps(L, {
     "youdo": [
         S(["Build 261. Add 5 rods: 11 rods.", "Swap 10 rods for 1 flat: 311."], ["Draw the H T O chart with 261.", "Draw 5 more tens. Ring 10 tens."],
           "“11 tens is 1 hundred and 1 ten.”", [PV(261), NLJ(260, 320, 10, [[261, 301, "+40"], [301, 311, "+10"]], labels=[261, 301, 311])]),
-        S(["Build 490: 4 flats, 9 rods. Add 1 rod.", "10 rods: swap for a flat: 500."], ["Draw the track 470, 480, 490.", "Hop 1 ten to the next box."],
+        S(["Build 490: 4 flats, 9 rods. Add 1 rod.", "10 rods: swap for a flat: 500."], ["Draw the track 470, 480, 490.", "Jump 1 ten to the next box."],
           "“10 more than 490. 49 tens and 1 ten is 50 tens.”", [TRK(470, 510, [500])]),
         S(["Build 560. Add 4 rods: swap 10 for a flat: 600.", "Add 5 more rods: 650."], ["Draw the line 560 to 600 to 650.", "Write +40 and +50 over the jumps."],
           "“90 is 40 and 50.”", [PV(560), NLJ(560, 660, 10, [[560, 600, "+40"], [600, 650, "+50"]])]),
