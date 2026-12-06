@@ -1253,10 +1253,12 @@
   }
 
   /* ---------------------------------------------------------------- the problems on the page (as regenbtns.js places them, plus the warm-up boxes) */
-  let P = null, GP = {};
+  let P = null, GP = {}, PM = null;
   const QK = { prereq: 'pre', ido: 'ido', wedo: 'wedo', youdo: 'youdo', exit: 'exit' };
   function places() {
     const secs = P.slides, at = {};
+    // a paper (lessons/paper/paper.js): one question per slide; its steps are the paper item's own (GP[q].psteps)
+    if (L.paper) { secs.forEach(s => { if (s.dataset.sec === 'Question' && s.dataset.q) at[s.dataset.q] = { el: s, kind: 'slide', ans: (GP[s.dataset.q] || {}).pans || '' }; }); return at; }
     const bar = s => { const b = s.querySelector(':scope > .bar'); return b ? b.textContent.trim() : ''; };
     const keys = p => Object.keys(GP).filter(k => k.startsWith(p + '-')).map(k => +k.split('-')[1]).sort((a, b) => a - b);
     const num = (k, pre) => { const m = new RegExp('^' + pre + ' (\\d+)').exec((GP[k] || {}).label || ''); return m ? +m[1] - 1 : -1; };
@@ -1290,7 +1292,7 @@
     return at;
   }
   // the problem's own words (blanks as □; not the badge, tag, buttons, the hidden answer)
-  const SKIP = '.bar, .badge, .wtag, .rgb, .psb, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say';
+  const SKIP = '.bar, .badge, .wtag, .rgb, .psb, .pm, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say';
   function textOf(el) {
     if (!el) return '';
     const c = el.cloneNode(true);
@@ -1345,6 +1347,12 @@
       return out;
     })();
     return papers;
+  }
+  // a paper question's own steps (the paper player puts the item's steps_detail / steps in GP[q].psteps)
+  function ownPaper(q) {
+    const g = L.paper && GP[q]; if (!g || !g.psteps) return null;
+    const st = paperSteps({ steps_detail: Array.isArray(g.psteps) && g.psteps.length && typeof g.psteps[0] === 'object' ? g.psteps : null, steps: g.psteps });
+    return st ? { item: { paper_answer: g.pans || '', kind: g.pkind || '' }, steps: st } : null;
   }
   function paperSteps(it) {
     if (Array.isArray(it.steps_detail) && it.steps_detail.length) return it.steps_detail.map(s => stepOf(s));
@@ -1481,58 +1489,15 @@
     return it.data;
   }
 
-  /* ---------------------------------------------------------------- the buttons */
-  function btn() {
-    const b = document.createElement('button'); b.type = 'button'; b.className = 'rgb-b ps-btn';
-    b.title = 'Steps: show how to solve this problem, one step at a time'; b.setAttribute('aria-label', b.title);
-    b.innerHTML = icon('list-ordered') + '<span class="rgb-c">Steps</span>';
-    ['pointerdown', 'mousedown', 'touchstart'].forEach(t => b.addEventListener(t, e => e.stopPropagation(), { passive: true }));
-    return b;
-  }
+  /* ---------------------------------------------------------------- the button: Steps in the problem's corner button
+     (probmenu.js: one small square button per problem; touching it opens Steps, Easier, Same, Harder, Practice page,
+     Feedback; probmenu.js places it and keeps the problem clear of it) */
   function placeButton(it) {
-    const b = btn(); it.btn = b;
-    b.addEventListener('click', e => { e.stopPropagation(); e.preventDefault(); open(it.q); });
-    const rc = it.m && it.m.cl;
-    if (rc) { rc.insertBefore(b, rc.firstChild); rc.classList.add('ps-in'); return; }
-    // no Regenerate buttons here: our own corner, the same look and place
-    const c = document.createElement('div'); c.className = 'psb psb-' + it.kind; c.dataset.q = it.q;
-    ['pointerdown', 'mousedown', 'touchstart', 'click'].forEach(t => c.addEventListener(t, e => e.stopPropagation(), { passive: t !== 'click' }));
-    c.appendChild(b); it.cl = c;
-    it.el.appendChild(c); it.el.classList.add('ps-host', 'ps-host-' + it.kind);
+    const el = PM.get(it.el, it.q, it.kind); it.cl = el;
+    it.btn = PM.add(el, 'steps', () => open(it.q), { cls: 'ps-btn' });
   }
-  // the top of a one-problem slide's button column: under the title bar and the "I can" line (stems.js), the same place
-  // as the Regenerate column (regenbtns.js), so the button sits in the problem's own room, never on the "I can" line
-  function slideTop(sec) {
-    const v = parseFloat(sec.style.getPropertyValue('--st-top'));
-    if (v && document.documentElement.classList.contains('stems') && sec.classList.contains('st')) return v;
-    const bar = sec.querySelector(':scope > .bar'); return bar ? bar.offsetTop + bar.offsetHeight + 14 : 40;
-  }
-  // own corners: 46 px on screen whatever the slide's scale; on a one-problem slide under the title bar
+  // while the steps play in place, the layer follows the slide's size
   function sizeOwn() {
-    if (!P || P.nav.mode() !== 'slides') return;
-    const sec = P.slides[P.nav.cur()]; if (!sec) return;
-    sec.querySelectorAll('.psb').forEach(c => {
-      const b = c.querySelector('.rgb-b'), r = b.getBoundingClientRect(); if (!r.width) return;
-      const u0 = +getComputedStyle(c).getPropertyValue('--rgu') || 1, u = Math.max(0.3, Math.min(8, u0 * TOUCH / r.width));
-      if (Math.abs(u - u0) / u0 > 0.03) c.style.setProperty('--rgu', u.toFixed(4));
-      if (c.classList.contains('psb-slide')) { const t = slideTop(sec) + 'px'; if (c.style.top !== t) c.style.top = t; }
-    });
-    // a problem box with a Steps button (its own corner or the Regenerate cluster): the words, the picture and the topic label
-    // keep clear of the button column (--psw, in the box's own px); when that room changes, the slide fills again, so the
-    // problem is sized for the room it really has (it was sized before the button came, then ran past the box's edges)
-    let changed = false;
-    sec.querySelectorAll('.wcell, .cgrid > .ccell, .egrid > .ecell').forEach(cell => {
-      const b = [...cell.querySelectorAll('.ps-btn')].find(x => x.getBoundingClientRect().width); if (!b) return;
-      const cl = b.closest('.psb, .rgb') || b, k = stageScale(cell), cr = cell.getBoundingClientRect(), r = cl.getBoundingClientRect();
-      if (!k || r.left <= cr.left || r.top > cr.top + cr.height / 2) return;
-      const w = Math.round((cr.right - r.left) / k + 8), w0 = parseFloat(cell.style.getPropertyValue('--psw')) || 0;
-      if (!cell.classList.contains('ps-host-cell')) { cell.classList.add('ps-host-cell'); changed = true; }
-      if (Math.abs(w - w0) > 2) { cell.style.setProperty('--psw', w + 'px'); changed = true; }
-    });
-    // a one-problem slide: the problem keeps clear of the button column; when the column comes or moves, fill again
-    if (sec.dataset.fillcol !== undefined && P.btnCol && !sec.querySelector('.wcell, .cgrid > .ccell, .egrid > .ecell')) {
-      const x = P.btnCol(sec), x0 = +sec.dataset.fillcol || 0; if (Math.abs(x - x0) > 2) changed = true; }
-    if (changed && P.refit) P.refit();
     if (S.open && S.open.mode === 'inplace') sizeLayer(S.open);
   }
 
@@ -1549,7 +1514,7 @@
     if (S.open) close(true);
     // show the problem's slide first (the API may open a problem on another slide)
     if (!sheet && it.el.closest('section') && P.nav.mode() === 'slides') { const si = P.slides.indexOf(it.el.closest('section')); if (si >= 0 && si !== P.nav.cur()) { P.nav.go(si); await new Promise(r => setTimeout(r, 300)); } }
-    const wb = sheet ? opts.btn || null : it.btn;
+    const wb = sheet ? opts.btn || null : it.cl ? PM.corner(it.cl) : null;
     if (wb) wb.classList.add('ps-wait');
     const data = await resolve(it).catch(e => { console.warn('probsteps', e); return null; });
     if (wb) wb.classList.remove('ps-wait');
@@ -1823,7 +1788,7 @@
       const sb = document.getElementById('sheet');
       if (sb && st.sheetPos && (sb.scrollTop !== st.sheetPos[0] || sb.scrollLeft !== st.sheetPos[1])) { sb.scrollTop = st.sheetPos[0]; sb.scrollLeft = st.sheetPos[1]; }
       if (!quiet && st.sheetBtn && st.sheetBtn.offsetParent) { try { st.sheetBtn.focus({ preventScroll: true }); } catch (e) { } }
-    } else if (!quiet && st.it.btn && st.it.btn.offsetParent) { try { st.it.btn.focus({ preventScroll: true }); } catch (e) { } }
+    } else if (!quiet && st.it.cl && PM.corner(st.it.cl).offsetParent) { try { PM.corner(st.it.cl).focus({ preventScroll: true }); } catch (e) { } }
     window.dispatchEvent(new CustomEvent('probsteps:close', { detail: { problem: st.it.q } }));
     return true;
   }
@@ -1857,12 +1822,11 @@
   }
 
   /* ---------------------------------------------------------------- the PDF (sheet) view (PROBSTEPS_SPEC "Where it plays")
-     A Steps button on each sheet problem with steps, the same look and place as the Regenerate buttons there (inside
-     their cluster where the problem has one, first; else a corner of its own at the problem's top right, or beside the
-     page at the problem's top where it would touch the problem). It never draws on the sheet: it opens the matching slide
-     problem (the sheet's data-q is the slide problem's key, as regenbtns.js maps them) in the pop-up; a sheet problem
-     with no slide problem is built from its own data (the lesson's paper item, its guide steps, its Regenerate match). */
-  const SQ = /^(warm|pre|ido|wedo|youdo|exit)-\d+$/;
+     Steps in the corner button of each sheet problem with steps (probmenu.js places it). It never draws on the sheet:
+     it opens the matching slide problem (the sheet's data-q is the slide problem's key, as regenbtns.js maps them) in
+     the pop-up; a sheet problem with no slide problem is built from its own data (the lesson's paper item, its guide
+     steps, its Regenerate match). */
+  const SQ = /^(warm|pre|ido|wedo|youdo|exit|q)-\d+$/;
   const SH = { items: {}, own: {} };
   const frames = () => (P && P.sheetPages ? P.sheetPages() : []).map(pg => pg && pg.el && pg.el.querySelector('iframe.hframe')).filter(Boolean);
   function sheetHost(q) {
@@ -1873,10 +1837,10 @@
   // the sheet problem's own words and picture, in this page (no number badge, no tag, no answers)
   function sheetClone(host) {
     const c = document.importNode(host, true);
-    c.querySelectorAll('.num, .dtag, .stars, .cgrid, .gapfill, .wline, .sqfb').forEach(x => x.remove());
+    c.querySelectorAll('.num, .dtag, .stars, .cgrid, .gapfill, .wline, .sqfb, .pp-n, .knote, .pp-kd').forEach(x => x.remove());
     const ans = [...c.querySelectorAll('[data-an]')].map(b => b.getAttribute('data-an')).filter(Boolean);
     c.querySelectorAll('[data-an]').forEach(b => b.removeAttribute('data-an'));
-    c.querySelectorAll('.box').forEach(b => b.replaceWith(document.createTextNode(' □ ')));
+    c.querySelectorAll('.box, .pp-box').forEach(b => b.replaceWith(document.createTextNode(' □ ')));
     c.querySelectorAll('svg, img').forEach(x => x.removeAttribute('style'));
     c.removeAttribute('style');
     return { el: c, ans: ans.join(' ') };
@@ -1893,7 +1857,7 @@
     else if (frames().length || !(P.sheetPages && P.sheetPages().length)) return undefined;
     else { el = document.createElement('div'); el.innerHTML = String((GP[q] || {}).intro || ''); }      // a PDF page: the guide's words
     const R2 = window.AwsajRegen || { list: [] }, m = (R2.list || []).find(x => x.q === q) || null;
-    const paper = S.paperMap ? S.paperMap.get(normP(textOf(el))) || null : null, guide = guideSteps(q);
+    const paper = ownPaper(q) || (S.paperMap ? S.paperMap.get(normP(textOf(el))) || null : null), guide = guideSteps(q);
     return (SH.items[q] = m || paper || guide ? { q, el, kind: 'sheet', ans, tpl: null, m, guide, paper, sheet: true } : null);
   }
   function sheetList(qs0) {
@@ -1903,81 +1867,17 @@
     out.buttons = document.querySelectorAll('#sheet .ps-sbtn').length;
     return out;
   }
-  function sheetBtn(q) {
-    const b = btn(); b.classList.add('ps-sbtn'); b.dataset.q = q;
-    const lb = String((GP[q] || {}).label || '').replace(/\s*★+$/, '');
-    if (lb) { b.title = `Steps: show how to solve ${lb}, one step at a time`; b.setAttribute('aria-label', b.title); }
-    b.addEventListener('click', e => { e.stopPropagation(); e.preventDefault(); open(q, { btn: b }); });
-    return b;
-  }
-  const CONTENT = 'img, svg, canvas, .box, .sbox, .jbox, .kd, td, th, .sfrac, input';
-  function sheetContent(pg, e) {
-    const f = pg.querySelector('iframe.hframe'), d = f && f.contentDocument; if (!d) return null;
-    const host = [...d.querySelectorAll('[data-q]')].find(x => x.dataset.q === e.q); if (!host) return null;
-    const fr = f.getBoundingClientRect(), k = fr.width / (f.offsetWidth || fr.width), out = [];
-    const add = r => { if (r.width > 1 && r.height > 1) out.push({ left: fr.left + r.left * k, right: fr.left + r.right * k, top: fr.top + r.top * k, bottom: fr.top + r.bottom * k }); };
-    const tw = d.createTreeWalker(host, NodeFilter.SHOW_TEXT);
-    for (let n = tw.nextNode(); n; n = tw.nextNode()) { if (!n.nodeValue.trim() || !n.parentElement || n.parentElement.closest('svg, style, script')) continue;
-      const rg = d.createRange(); rg.selectNodeContents(n); [...rg.getClientRects()].forEach(add); }
-    host.querySelectorAll(CONTENT).forEach(x => { if (x.tagName.toLowerCase() === 'svg' && x.parentElement.closest('svg')) return; add(x.getBoundingClientRect()); });
-    return out;
-  }
-  const touches = (a, list) => list.some(r => a.left < r.right + 2 && a.right > r.left - 2 && a.top < r.bottom + 2 && a.bottom > r.top - 2);
-  function sizeSheetBtn(c) {
-    const b = c.querySelector('.rgb-b'), r = b && b.getBoundingClientRect(); if (!r || !r.width) return;
-    const u0 = +getComputedStyle(c).getPropertyValue('--rgu') || 1, u = Math.max(0.3, Math.min(8, u0 * TOUCH / r.width));
-    if (Math.abs(u - u0) / u0 > 0.03) c.style.setProperty('--rgu', u.toFixed(4));
-  }
-  // our own corner on the sheet: the problem's top right; beside the page where it would touch the problem (there,
-  // like the Regenerate buttons beside the page, the button is named for its problem: "Check 6")
-  const shortLabel = q => String((GP[q] || {}).label || '').replace(/\s*★+$/, '').replace(/^Extra Practice/, 'Extra').replace(/^Warm-up/, 'Warm') || 'Steps';
-  function nameOwn(c, out) { const w = c.querySelector('.rgb-c'), t = out ? shortLabel(c.dataset.q) : 'Steps'; if (w && w.textContent !== t) w.textContent = t; }
-  function placeOwnSheet(c, pg, e) {
-    const top = e.t * pg.offsetHeight + 4;
-    if (c.parentElement !== pg) pg.appendChild(c);
-    nameOwn(c, false);
-    c.classList.remove('psb-out'); c.style.left = ''; c.style.top = top + 'px'; c.style.right = `calc(${((1 - e.r) * 100).toFixed(3)}% + 4px)`;
-    sizeSheetBtn(c);
-    const list = sheetContent(pg, e);
-    if (!list || !touches(c.getBoundingClientRect(), list)) return 'in';
-    const box = document.getElementById('sheet').getBoundingClientRect(), pr = pg.getBoundingClientRect(), u = +c.style.getPropertyValue('--rgu') || 1;
-    if (box.right - pr.right >= TOUCH + 16 && pr.right > box.left) {
-      if (c.parentElement !== pg.parentElement) pg.parentElement.appendChild(c);
-      c.classList.add('psb-out'); nameOwn(c, true); c.style.right = ''; c.style.left = (pg.offsetLeft + pg.offsetWidth + 8 * u) + 'px'; c._top = pg.offsetTop + top;
-      return 'out';
-    }
-    return 'in';
-  }
+  // Steps in the sheet problem's corner button (probmenu.js makes and places the menu)
   function placeSheet() {
-    if (!P || !P.nav || P.nav.mode() !== 'sheet' || !P.sheetPages) return;
-    if (document.documentElement.classList.contains('rg-off')) return;          // More > Problem buttons: off
-    const pages = P.sheetPages(), map = P.sheetMap || [], R2 = window.AwsajRegen || { list: [] }, seen = new Set(), outs = [];
+    if (!P || !P.nav || P.nav.mode() !== 'sheet' || !P.sheetPages || !PM) return;
+    const pages = P.sheetPages(), map = P.sheetMap || [], seen = new Set();
     map.forEach(e => {
       if (!SQ.test(e.q) || seen.has(e.q) || !pages[e.p] || !pages[e.p].el) return;
-      const it = sheetItem(e.q); if (!it) return;
       seen.add(e.q);
-      const m = (R2.list || []).find(x => x.q === e.q && x.sc);
-      if (m) {                                       // in the Regenerate cluster, first (always shown, even when folded)
-        if (!m.sc.querySelector('.ps-sbtn')) { m.sc.insertBefore(sheetBtn(e.q), m.sc.firstChild); m.sc.classList.add('ps-in'); }
-        if (SH.own[e.q]) { SH.own[e.q].remove(); delete SH.own[e.q]; }
-        return;
-      }
-      let c = SH.own[e.q];
-      if (!c) {
-        c = SH.own[e.q] = document.createElement('div'); c.className = 'psb psb-sheet'; c.dataset.q = e.q;
-        ['pointerdown', 'mousedown', 'touchstart', 'click'].forEach(t => c.addEventListener(t, ev => ev.stopPropagation(), { passive: t !== 'click' }));
-        c.appendChild(sheetBtn(e.q));
-      }
-      if (placeOwnSheet(c, pages[e.p].el, e) === 'out') outs.push(c);
-    });
-    // beside the page: in the order of their problems, never on each other or on the Regenerate buttons there
-    outs.sort((a, b) => a._top - b._top);
-    let y = -1e9;
-    outs.forEach(c => {
-      const taken = [...c.parentElement.querySelectorAll(':scope > .rgb.rgb-out')].map(x => [x.offsetTop, x.offsetTop + x.offsetHeight]);
-      let t = Math.max(c._top, y), moved = true;
-      for (let g = 0; moved && g < 20; g++) { moved = false; for (const [a, b] of taken) if (t < b + 6 && t + c.offsetHeight + 6 > a) { t = b + 6; moved = true; } }
-      c.style.top = t + 'px'; y = t + c.offsetHeight + 6;
+      const el = PM.sheet(e.q); if (PM.has(el, 'steps')) return;
+      const it = sheetItem(e.q); if (!it) return;
+      const lb = String((GP[e.q] || {}).label || '').replace(/\s*★+$/, '');
+      PM.add(el, 'steps', () => open(e.q, { btn: PM.corner(el) }), { cls: 'ps-btn ps-sbtn', data: { q: e.q }, tip: lb ? `Steps: show how to solve ${lb}, one step at a time` : '' });
     });
   }
 
@@ -2065,17 +1965,17 @@
   if (!window.AwsajClock && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + '../_kit/clock.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
   let tries = 0;
   (function wait() {
-    P = window.AwsajPlayer;
+    P = window.AwsajPlayer; PM = window.AwsajProbMenu;
     const R = window.AwsajRegen;
-    if (!(P && P.nav && P.slides && ((R && R.ready) || !L.id)) && tries++ < 300) return setTimeout(wait, 50);
-    if (!P || !P.nav || !P.slides) return;
+    if (!(P && P.nav && P.slides && PM && PM.ready && ((R && R.ready) || !L.id)) && tries++ < 300) return setTimeout(wait, 50);
+    if (!P || !P.nav || !P.slides || !PM) return;
     GP = L.guideProblems || {};
     const at = places(), R2 = window.AwsajRegen || { list: [] };
     Object.keys(at).forEach(key => {
       const pl = at[key]; if (!pl || !pl.el) return;
       const q = key.replace(/^prereq-/, 'pre-');
       const m = (R2.list || []).find(x => x.q === q && x.cl);
-      const it = { q, el: pl.el, kind: pl.kind, ans: pl.ans || '', tpl: pl.tpl || null, m: m || null, guide: guideSteps(q), paper: null };
+      const it = { q, el: pl.el, kind: pl.kind, ans: pl.ans || '', tpl: pl.tpl || null, m: m || null, guide: guideSteps(q), paper: ownPaper(q) };
       S.byQ[q] = it; S.list.push(it);
     });
     const finish = () => {

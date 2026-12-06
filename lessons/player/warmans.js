@@ -55,5 +55,17 @@
     P.slides.forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
     label();
     API.ready = true;
+    // Answer in each box's corner button (probmenu.js): that box's answer, shown or hidden
+    const wk = Object.keys((window.LESSON || {}).guideProblems || {}).filter(k => /^warm-\d+$/.test(k)).sort((a, b) => a.split('-')[1] - b.split('-')[1]);
+    let t2 = 0;
+    (function menus() {
+      const PM = window.AwsajProbMenu;
+      if (!(PM && PM.ready) && t2++ < 300) return setTimeout(menus, 50);
+      if (!PM) return;
+      P.slides.forEach(s => cellsOf(s).forEach((c, k) => {
+        const el = PM.get(c, wk.length === cellsOf(s).length ? wk[k] : 'warm-' + k, 'cell');
+        PM.add(el, 'answer', () => { c.classList.toggle('wshow'); label(); }, { tip: 'Show or hide the answer to this warm-up problem' });
+      }));
+    })();
   })();
 })();

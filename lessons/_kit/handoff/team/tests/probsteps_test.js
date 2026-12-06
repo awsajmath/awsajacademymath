@@ -95,9 +95,12 @@ const VIEW = () => {
     const inq = await p.evaluate(() => (window.AwsajSteps.list().find(x => x.kind === 'slide') || {}).q);
     if (inq) {
       await p.evaluate(q => { const S = window.AwsajPlayer.slides, h = [...document.querySelectorAll('#stage .ps-btn')].find(b => (b.closest('[data-q]') || {}).dataset && b.closest('[data-q]').dataset.q === q); window.AwsajPlayer.nav.go(S.indexOf(h.closest('section'))); }, inq); await wait(1400);
-      const sz = await p.evaluate(q => { const b = [...document.querySelectorAll('#stage section.on .ps-btn')].find(x => x.closest('[data-q]').dataset.q === q); const r = b.getBoundingClientRect(); return Math.min(r.width, r.height); }, inq);
-      ok(sz >= 44, `${tag}: the Steps button is at least 44 px on screen (${sz.toFixed(1)})`);
-      await p.evaluate(q => [...document.querySelectorAll('#stage section.on .ps-btn')].find(x => x.closest('[data-q]').dataset.q === q).click(), inq); await wait(900);
+      // Steps is in the problem's corner button (probmenu.js): a touch opens the group, Steps is first
+      const pm = `#stage section.on .pm[data-q="${inq}"]`;
+      await p.click(pm + ' > .pm-b'); await wait(300);
+      const sz = await p.evaluate(s => { const b = document.querySelector(s + ' .ps-btn'), f = document.querySelector(s + ' .pm-g > [data-pm]'); const r = b.getBoundingClientRect(); return { min: Math.min(r.width, r.height), first: f === b }; }, pm);
+      ok(sz.min >= 44 && sz.first, `${tag}: the corner button opens its group, Steps first, at least 44 px on screen (${JSON.stringify(sz)})`);
+      await p.click(pm + ' .ps-btn'); await wait(900);
       let v = await p.evaluate(VIEW);
       ok(v && v.st.mode === 'inplace' && v.st.problem === inq, `${tag}: a big problem plays in place (${inq}: ${v && v.st.mode})`);
       const inside = await p.evaluate(() => { const l = document.querySelector('.ps-layer'); return !!l.closest('#stage section.on'); });
@@ -131,8 +134,8 @@ const VIEW = () => {
       await p.click('#pspop .ps-next'); await wait(250);
       if (SHOTS && !popShot && lay === 'aplus') { popShot = true; await wait(600); await p.screenshot({ path: path.join(SHOTS, '8-steps-popup-small.png') }); }
       await p.click('#pspop .ps-x'); await wait(400);
-      const back = await p.evaluate(q => ({ gone: !document.getElementById('pspop'), cur: window.AwsajPlayer.nav.cur(), focus: document.activeElement && document.activeElement.classList.contains('ps-btn') && document.activeElement.closest('[data-q]').dataset.q === q }), smq);
-      ok(back.gone && back.cur === si && back.focus, `${tag}: Close returns to the same slide and the Steps button (${JSON.stringify(back)} slide ${si})`);
+      const back = await p.evaluate(q => ({ gone: !document.getElementById('pspop'), cur: window.AwsajPlayer.nav.cur(), focus: !!document.activeElement && document.activeElement.classList.contains('pm-b') && document.activeElement.closest('.pm').dataset.q === q }), smq);
+      ok(back.gone && back.cur === si && back.focus, `${tag}: Close returns to the same slide and the problem's corner button (${JSON.stringify(back)} slide ${si})`);
     }
 
     // too tall: a short screen; the steps scroll and each Next brings the current step's note into view

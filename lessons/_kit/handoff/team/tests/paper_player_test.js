@@ -14,6 +14,7 @@ const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8982);
 const BASE = `http://127.0.0.1:${PORT}/`;
+const SHOTS = process.argv.slice(2).find(a => !/^\d+$/.test(a)) || '';      // a folder for the corner button screenshots
 const ROOT = path.resolve(__dirname, '../../../../..');
 let passes = 0, fails = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
@@ -365,6 +366,46 @@ const shown = p => p.evaluate(() => document.body.innerText);
     const shown = await p.evaluate(() => { const b = document.getElementById('ansBtn'); if (!b || getComputedStyle(b).display === 'none') return 'no button'; b.click();
       const s = document.querySelector('#stage section.on'), a = s && s.querySelector('.answer'); return a && !a.hidden ? a.textContent.replace(/\s+/g, ' ').trim() : 'hidden'; });
     ok(/^Answer/.test(shown), `warm-up paper: Show answer on question 1 shows its answer on that slide (${shown})`);
+    await p.context().close();
+  }
+  { // one corner button per question (probmenu.js, Tim 5 Dec, night): slides view and PDF view
+    const H = 'lessons/paper/?src=lessons/papers/g3-understand-the-whole/homework-core.json&layout=aplus';
+    const p = await open(b, H);
+    await p.waitForFunction(() => window.AwsajProbMenu && window.AwsajSteps && window.AwsajSteps.ready && window.AwsajRegen && window.AwsajRegen.ready, null, { timeout: 20000 }).catch(() => { });
+    await p.waitForTimeout(800);
+    const L = await p.evaluate(() => { const S = [...document.querySelectorAll('#stage section[data-sec="Question"]')];
+      return { n: S.length, one: S.every(s => s.querySelectorAll(':scope > .pm').length === 1), list: window.AwsajProbMenu.list().filter(m => m.kind === 'slide') }; });
+    ok(L.n > 0 && L.one, `paper slides: every question has one corner button (${L.n} questions)`);
+    ok(L.list.every(m => m.items.includes('steps') && m.items.includes('feedback')), `paper slides: every corner button has Steps and Feedback ${JSON.stringify(L.list.map(m => m.q + ':' + m.items.join('/')))}`);
+    ok(L.list.some(m => m.items.includes('same')), 'paper slides: questions the engine can make again have Easier / Same / Harder');
+    await p.evaluate(() => window.AwsajPlayer.nav.go(9)); await p.waitForTimeout(1200);
+    const sel = '#stage section.on .pm';
+    const c0 = await p.evaluate(s => { const c = document.querySelector(s), b = c.querySelector('.pm-b').getBoundingClientRect(), card = c.parentElement.querySelector('.pp-card, .pp-body > *');
+      const r = card ? card.getBoundingClientRect() : null; const hit = r && b.left < r.right && b.right > r.left && b.top < r.bottom && b.bottom > r.top && false;
+      return { open: c.classList.contains('open'), min: Math.min(b.width, b.height), q: c.dataset.q }; }, sel);
+    ok(!c0.open && c0.min >= 44 && c0.q === 'q-9', `paper slides: question 9's corner button, closed, 44 px or more ${JSON.stringify(c0)}`);
+    await p.click(sel + ' > .pm-b'); await p.waitForTimeout(300);
+    if (SHOTS) await p.screenshot({ path: path.join(SHOTS, 'corner-open-paper-slide.png') });
+    await p.click(sel + ' [data-pm="steps"]');
+    const st = await p.waitForFunction(() => window.AwsajSteps.state().open && window.AwsajSteps.state(), null, { timeout: 9000 }).then(h => h.jsonValue(), () => ({}));
+    ok(st.open && st.problem === 'q-9' && st.total >= 1, `paper slides: Steps from the corner button plays question 9's own steps ${JSON.stringify(st)}`);
+    await p.evaluate(() => window.AwsajSteps.close()); await p.waitForTimeout(300);
+    // the PDF view: the same corner button, Same shows a new version over the sheet
+    await p.evaluate(() => window.AwsajPlayer.setMode('sheet'));
+    await p.waitForFunction(() => document.querySelectorAll('#sheet .pm').length > 0, null, { timeout: 15000 }).catch(() => { }); await p.waitForTimeout(2500);
+    const sh = await p.evaluate(() => { const m = window.AwsajProbMenu.list().filter(x => x.kind === 'sheet' && document.querySelector(`#sheet .pm[data-q="${x.q}"]`));
+      return { n: m.length, steps: m.filter(x => x.items.includes('steps')).length, q9: (m.find(x => x.q === 'q-9') || {}).items, small: [...document.querySelectorAll('#sheet .pm > .pm-b')].filter(b => { const r = b.getBoundingClientRect(); return r.width && Math.min(r.width, r.height) < 44; }).length }; });
+    ok(sh.n >= 14 && sh.steps === sh.n && !sh.small, `paper PDF view: a corner button on every question, with Steps, 44 px or more ${JSON.stringify(sh)}`);
+    const ss = '#sheet .pm[data-q="q-9"]';
+    await p.evaluate(s => document.querySelector(s).scrollIntoView({ block: 'center' }), ss); await p.waitForTimeout(800);
+    await p.click(ss + ' > .pm-b'); await p.waitForTimeout(300);
+    if (SHOTS) await p.screenshot({ path: path.join(SHOTS, 'corner-open-paper-pdf.png') });
+    await p.click(ss + ' [data-pm="same"]');
+    const rg = await p.waitForFunction(() => { const o = document.getElementById('rgpop'); return o && !o.hidden && (document.querySelector('#rgpop .rg-code') || {}).textContent; }, null, { timeout: 15000 }).then(h => h.jsonValue(), () => '');
+    ok(/^v\d+$/.test(rg), `paper PDF view: Same from the corner button shows a new version over the sheet (${rg})`);
+    if (SHOTS) await p.screenshot({ path: path.join(SHOTS, 'regen-from-paper-pdf.png') });
+    await p.keyboard.press('Escape'); await p.waitForTimeout(300);
+    ok(!p.errs.length, `paper corner buttons: no console errors ${JSON.stringify(p.errs.slice(0, 5))}`);
     await p.context().close();
   }
 

@@ -431,7 +431,7 @@
       fillRows(sec, cells);
       return;
     }
-    const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge, .rgb, .psb, .ps-layer');   // .rgb, .psb: the Regenerate and Steps buttons (regenbtns.js, probsteps.js) stay in their corner
+    const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge, .rgb, .psb, .pm, .ps-layer');   // .pm: the problem's corner button (probmenu.js) stays in its corner
     if (!area) return;
     sec.classList.add('fillsec');
     const bar = sec.querySelector(':scope > .bar');
@@ -459,7 +459,7 @@
   }
   // one problem box (warm-up, check, exit, answers): its problem grows in the box, clear of its badge, label and answer
   function fillCell(c) {
-    c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script, .rgb, .psb, .ps-layer'); if (!a) return;
+    c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script, .rgb, .psb, .pm, .ps-layer'); if (!a) return;
     const av = c.querySelector(':scope > .aval');        // an answer stays pinned at the bottom: the question centers above it
     if (av) {                                            // a long answer ("= the heart (on the right): ...") takes at most 30% of the box
       av.style.zoom = ''; const lim = 0.3 * slideRect(c).h, h = slideRect(av).h;
@@ -516,7 +516,7 @@
   // the left edge (slide px) of the button column of a one-problem slide (Steps, Regenerate), or 0
   function btnCol(sec) {
     let x = 0;
-    sec.querySelectorAll(':scope > .psb, :scope > .rgb').forEach(c => { if (getComputedStyle(c).display === 'none') return;
+    sec.querySelectorAll(':scope > .pm').forEach(c => { if (getComputedStyle(c).display === 'none') return;
       const r = slideRect(c); if (r.w > 1 && r.x > 800) x = x ? Math.min(x, r.x) : r.x; });
     return x;
   }
@@ -1548,7 +1548,7 @@
   };
   // Lesson-specific tools can be added by a lesson: window.LESSON_TOOLS_EXTRA = { key: [label, fn] }
   Object.assign(TOOLS, window.LESSON_TOOLS_EXTRA || {});
-  window.AwsajPlayer = { panel, addPiece, TOOLS, guideBox, setGuidePos, guidePos: () => guidePos, guide: on => toggleGuide(on), currentProblem: () => currentProblem(), feedback: o => openFb(o) };
+  window.AwsajPlayer = { panel, addPiece, TOOLS, guideBox, setGuidePos, guidePos: () => guidePos, guide: on => toggleGuide(on), currentProblem: () => currentProblem(), feedback: o => openFb(o), probOf: k => probOf(k) };
   // every tool remembers what opened it (its key and set-up values), so its window's 💬 can say which tool and problem
   Object.keys(TOOLS).forEach(k => {
     const f = TOOLS[k][1]; if (typeof f !== 'function' || f._ctx) return;
@@ -2295,6 +2295,8 @@
   // 💬 by each problem number on the student sheet (on screen only, never printed)
   function fbSheetMarks() {
     if (!SMAP.length) return;
+    // the problem's corner button has Feedback (probmenu.js: one corner button per problem, Tim 5 Dec, night)
+    if (window.AwsajProbMenu) { document.querySelectorAll('.spage .sqfb').forEach(x => x.remove()); return; }
     const seen = new Set();
     SMAP.forEach(m => {
       const pg = sheetPages[m.p], id = m.p + '|' + m.q; if (!pg || !pg.el || seen.has(id)) return; seen.add(id);
@@ -2428,7 +2430,9 @@
   // "I can" under the title and the "Say it" stem strip (stems.js, Tim 4 Dec, Simplify item 9)
   if (PLAYER_DIR && !window.AwsajStems) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'stems.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'stems.js'; document.body.appendChild(sc); }
-  // Regenerate buttons in each matched problem's corner: Easier, Same, Harder, Practice page, Feedback (regenbtns.js)
+  // one corner button per problem (probmenu.js, Tim 5 Dec, night): Steps, Easier, Same, Harder, Practice page, Feedback
+  if (PLAYER_DIR && !window.AwsajProbMenu) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'probmenu.js'; document.body.appendChild(sc); }
+  // Regenerate on each matched problem: Easier, Same, Harder, Practice page in its corner button (regenbtns.js)
   if (PLAYER_DIR && !window.AwsajRegen) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'regenbtns.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'regenbtns.js'; document.body.appendChild(sc); }
   // Warm-up answers one problem at a time, in each box (warmans.js, Tim 5 Dec)

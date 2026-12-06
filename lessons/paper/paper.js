@@ -577,6 +577,16 @@
     const fr = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(a);
     return `<div class="answer pp-ans pp-wans" hidden><span>Answer</span> ${fr ? `<span class="pp-fr">${fr[1] ? esc(fr[1]) : ''}<span class="frac"><i>${esc(fr[2])}</i><u>${esc(fr[3])}</u></span></span>` : isDigits(a) ? digitBox(0, a) : `<b>${esc(a)}</b>`}</div>`;
   }
+  /* the question's corner button (lessons/player/probmenu.js, Tim 5 Dec, night, "One corner button per problem"): the
+     player's Steps (probsteps.js) plays the item's own steps (psteps), Easier / Same / Harder / Practice page come from
+     lessons/player/paper_matches/<slug>.json by the item's id (pid, regenbtns.js), Feedback names the question */
+  function paperProb(it, g) {
+    const st = Array.isArray(it.steps_detail) && it.steps_detail.length ? it.steps_detail : Array.isArray(it.steps) && it.steps.length ? it.steps : null;
+    const ch = Array.isArray(it.choices) ? it.choices : [], ai = typeof it.answer === 'number' ? it.answer : -1;
+    const ans = ch[ai] != null && !isSvg(ch[ai]) ? plain(ch[ai]) : plain(it.paper_answer != null && it.paper_answer !== '' ? it.paper_answer : it.answer == null ? '' : it.answer);
+    return Object.assign(g, { pid: it.id || '', pans: ans, pkind: it.kind || '' }, st ? { psteps: st } : {});
+  }
+  const paperFile = src => { const m = /(?:^|\/)lessons\/papers\/([^/]+)\/([^/]+)\.json$/.exec(src || ''); return m ? m[1] + '/' + m[2] : ''; };
   function build(d, F, isKey, srcPath, cells, nav, flu) {
     const A = about(d, F, isKey), K = kindOf(A.kind), col = K.col;
     const T = Object.assign({}, K, A.teacher || {});
@@ -606,7 +616,7 @@
       stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
         `<div class="pp-body">${vis}${isKey ? keyBlock(o) : wuAnswer(A, F.items[i])}</div></section>`);
       const g = guideFor(o, T, isKey, lab);
-      GS.push(g); GI.push(''); GP[k] = { label: lab, sec: 'Question', html: g, intro: words0(o) };
+      GS.push(g); GI.push(''); GP[k] = isKey || /warm|home|exit/i.test(A.kind || '') ? paperProb(F.items[i], { label: lab, sec: 'Question', html: g, intro: words0(o) }) : { label: lab, sec: 'Question', html: g, intro: words0(o) };      // an assessment's student view: no steps, no answers in the page
       notes.push(esc(o.read_aloud || words0(o)));
     });
     const L = {
@@ -614,7 +624,7 @@
       wrm: A.sub, ccss: '', enrichment: false, tools: ['counters', 'numberline', 'hundred'], notes,
       guide: { Title: launch }, guideSlides: GS, guideIntros: GI, guideProblems: GP,
       guideSrc: (isKey ? 'Key' : 'Student view') + ' · ' + esc(A.title),
-      parts: [['Question', 'Questions', 'q']], onePerSlide: ['q'], paper: { kind: A.kind, key: isKey },
+      parts: [['Question', 'Questions', 'q']], onePerSlide: ['q'], paper: { kind: A.kind, key: isKey, file: paperFile(srcPath) },
       studentIntro: ''
     };
     if (nav) L.partsNav = nav;
@@ -753,12 +763,12 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const A = about(d, F, isKey), G = F.generic || {};
     const g = String(A.grade || d.grade || '').toUpperCase(), dw = DIGIT_MM[g] || 12, young = /^(PK|K)$/.test(g);
     curGrade = g;
-    const items = F.items.map(it => pickItem(it, isKey));
+    const items = F.items.map((it, i) => Object.assign(pickItem(it, isKey), { _qi: i + 1 }));      // _qi: the slide key (q-1 ...), the same in the PDF view
     const pc = G.color || '#0F7C7A';
     const cellOf = o => {
       const vis = o.parts || !o.image ? card(o) : `<div class="pp-card"><div class="pp-pic">${o.image ? `<img src="${esc(cutSrc(o.image))}" alt="">` : ''}</div></div>`;
       const kn = isKey ? `<div class="knote">Answer: ${esc(o.answer_full || o.paper_answer || o.answer || '')}</div>` : '';
-      return vis.replace(/(<\/span><\/div>)/, '$1' + kn).replace('<div class="pp-card', `<div data-q="q-${esc(o.n)}" class="pp-card`);
+      return vis.replace(/(<\/span><\/div>)/, '$1' + kn).replace('<div class="pp-card', `<div data-q="q-${o._qi}" class="pp-card`);
     };
     const secs = [];
     items.forEach(o => { const last = secs[secs.length - 1]; if (last && last.t === o.sec) last.items.push(o); else secs.push({ t: o.sec, col: o.col, items: [o] }); });
@@ -1089,6 +1099,16 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const L = window.LESSON || {};
     window.AwsajPaper = { key: !!(L.paper && L.paper.key), items: (L.guideSlides || []).length - 1 };
     if (L.paper && L.paper.key) keyView();
+    // Answer in the question's corner button (lessons/player/probmenu.js): a question with its own answer on the slide
+    // (the key view; a warm-up's answer, also in the student view) shows or hides it, as the player's Answer button does
+    let tm = 0;
+    (function menus() {
+      const PM = window.AwsajProbMenu;
+      if (!(PM && PM.ready) && tm++ < 300) return setTimeout(menus, 50);
+      if (!PM) return;
+      document.querySelectorAll('#stage section.pp-q').forEach(S => { if (!S.querySelector('.pp-ans')) return;
+        PM.add(PM.get(S, S.dataset.q, 'slide'), 'answer', () => { const b = document.getElementById('ansBtn'); if (b && S.classList.contains('on')) b.click(); }); });
+    })();
     // grids and charts: the axis labels at least as big as the answer digits on the shown slide
     const sizeOn = () => { const S = document.querySelector('#stage section.on'); if (!S) return;
       const st = document.getElementById('stage'), k = st ? st.getBoundingClientRect().width / 1600 : 1, d = S.querySelector('.pp-box i');
