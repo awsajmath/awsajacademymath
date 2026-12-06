@@ -368,6 +368,34 @@ const shown = p => p.evaluate(() => document.body.innerText);
     ok(/^Answer/.test(shown), `warm-up paper: Show answer on question 1 shows its answer on that slide (${shown})`);
     await p.context().close();
   }
+  { // the optional extra page (Tim, 6 Dec): a paper that cannot fit one page moves its last questions to "Page 2: extra
+    // (optional)", with its own score and key; the main paper is one page and says nothing about the questions moved
+    const X = 'lessons/papers/k-part-whole-model/homework-core.json', d = JSON.parse(fs.readFileSync(path.join(ROOT, X), 'utf8'));
+    const xs = d.sections.filter(s => s.extra).flatMap(s => s.items), ms = d.sections.filter(s => !s.extra).flatMap(s => s.items.filter(it => it.n));
+    ok(xs.length >= 1 && d.sections[d.sections.length - 1].extra, `extra page: ${X} has its last question(s) marked extra (${xs.length})`);
+    const q = await (await b.newContext({ viewport: { width: 900, height: 1200 } })).newPage();
+    for (const key of [false, true]) {
+      await q.goto(BASE + 'lessons/paper/?src=' + X + (key ? '&view=key' : '') + '&print=sheet.html'); await q.waitForFunction(() => window.__done, null, { timeout: 20000 }).catch(() => { });
+      const r = await q.evaluate(() => { const pg = [...document.querySelectorAll('.page')], xp = document.querySelector('.page.pextra'), m = pg.filter(x => x !== xp);
+        const sc = x => (x.querySelector('.hsc') || {}).textContent || '', nums = x => [...x.querySelectorAll('.pp-card .pp-n, .pp-card .pp-num')].map(e => e.textContent.trim());
+        return { rep: window.__report, main: m.length, last: pg[pg.length - 1] === xp, mainScore: m.map(sc).join('|'), xScore: xp ? sc(xp) : '', xTitle: xp ? xp.querySelector('.ttl').textContent : '',
+          xFoot: xp ? xp.querySelector('.pn').textContent : '', mainNums: m.flatMap(nums), xNums: xp ? nums(xp) : [], over: xp ? xp.querySelector('.pbody').scrollHeight > xp.querySelector('.pbody').clientHeight + 2 : true,
+          mainText: m.map(x => x.innerText).join(' '), red: xp ? xp.querySelectorAll('.pp-key, .knote, .pp-kv, [class*="key"]').length : 0 }; });
+      const tag = key ? 'extra page (key)' : 'extra page';
+      ok(r.rep && r.rep.pages === 1 && r.rep.extra === 1 && r.main === 1 && r.last, `${tag}: the paper is one page, then its extra page ${JSON.stringify(r.rep)}`);
+      ok(new RegExp('/\\s*' + ms.length + '$').test(r.mainScore.trim()), `${tag}: the main paper's score counts its own ${ms.length} questions (${r.mainScore})`);
+      ok(new RegExp('/\\s*' + xs.length + '$').test(r.xScore.trim()), `${tag}: the extra page has its own score out of ${xs.length} (${r.xScore})`);
+      ok(/Page 2: extra \(optional\)/.test(r.xTitle) && /Page 2: extra \(optional\)/.test(r.xFoot) && (!key || /ANSWER KEY/.test(r.xTitle)), `${tag}: labelled "Page 2: extra (optional)" (${r.xTitle} / ${r.xFoot})`);
+      ok(!r.over, `${tag}: the extra page's questions fit on it`);
+      ok(!/extra|optional/i.test(r.mainText), `${tag}: the main paper says nothing about an extra page`);
+    }
+    await q.context().close();
+    const p = await open(b, 'lessons/paper/?src=' + X);
+    const t = await p.evaluate(() => [document.querySelector('#stage section[data-sec="Title"] .ican').textContent, [...document.querySelectorAll('#stage section[data-sec="Question"] .bar small')].map(s => s.textContent)]);
+    ok(t[0].startsWith(ms.length + ' questions') && /extra page \(optional\)/.test(t[0]), `extra page, slides: the title counts the paper's questions and names the extra page (${t[0]})`);
+    ok(t[1].slice(-xs.length).every(s => /extra page \(optional\)/.test(s)) && t[1][0].endsWith('1 of ' + ms.length), `extra page, slides: its questions come last, marked extra (${t[1].slice(-2)})`);
+    await p.context().close();
+  }
   { // one corner button per question (probmenu.js, Tim 5 Dec, night): slides view and PDF view
     const H = 'lessons/paper/?src=lessons/papers/g3-understand-the-whole/homework-core.json&layout=aplus';
     const p = await open(b, H);

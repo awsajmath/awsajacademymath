@@ -43,7 +43,7 @@
     const out = [];
     if (d.format === 'awsaj-paper/1' || (d.paper && typeof d.paper === 'object' && !d.forms && (d.items || d.sections))) {
       const p = d.paper || {}, items = [];
-      (d.sections || [{ items: d.items || [] }]).forEach(s => (s.items || []).forEach(it => items.push(Object.assign({}, it, { _sec: s.title || '', _col: s.color || '' }))));
+      (d.sections || [{ items: d.items || [] }]).forEach(s => (s.items || []).forEach(it => items.push(Object.assign({}, it, { _sec: s.title || '', _col: s.color || '', _extra: !!s.extra }))));
       out.push({ id: '', name: p.title || '', paper: p.pdf || '', key: p.key_pdf || '', items, generic: p });
       return out;
     }
@@ -593,15 +593,17 @@
     curGrade = String(A.grade || d.grade || (d.grades && d.grades.length === 1 ? d.grades[0] : '')).toUpperCase();
     const items = F.items.map(it => pickItem(it, isKey));
     const multi = new Set(items.map(o => o.sec)).size > 1;
-    const label = o => (multi && o.sec ? o.sec + ' · ' : '') + 'Question ' + o.n;
+    // an optional extra page (section "extra": true; Tim, 6 Dec): its questions come last, counted on their own
+    const xtra = F.items.map(it => !!it._extra), nMain = xtra.filter(x => !x).length, nX = items.length - nMain;
+    const label = (o, i) => (xtra[i] ? 'Extra page · ' : '') + (multi && o.sec ? o.sec + ' · ' : '') + 'Question ' + o.n;
     const stage = [], notes = [], GS = [], GI = [], GP = {};
     const grade = A.grade || (d.grades && d.grades.length === 1 ? d.grades[0] : '');
     // title slide
     stage.push(`<section data-sec="Title"><div class="titlebox long" style="background:${col}">${esc(A.title)}</div>` +
-      `<div class="ican">${esc(items.length + ' questions' + (A.minutes ? ' · about ' + A.minutes + ' minutes' : ''))}</div>` +
+      `<div class="ican">${esc(nMain + ' questions' + (A.minutes ? ' · about ' + A.minutes + ' minutes' : '') + (nX ? ` · extra page (optional): ${nX} more` : ''))}</div>` +
       `<div class="pp-view ${isKey ? 'pp-vkey' : ''}">${isKey ? 'Key: for the teacher' : 'Student view: no answers'}</div>` +
       `<div class="meta">${esc([gname(grade), A.sub].filter(Boolean).join(' · '))}</div>${fluencyBar(flu)}</section>`);
-    const launch = `<h4>Introduce</h4><p>${esc('This ' + K.name + ' has ' + items.length + ' questions.')}</p><h4>Teacher words</h4>${ul(T.launch)}<h4>The routine</h4>${ul(T.routine)}` +
+    const launch = `<h4>Introduce</h4><p>${esc('This ' + K.name + ' has ' + nMain + ' questions.' + (nX ? ` An optional extra page has ${nX} more, for students who finish (it has its own key).` : ''))}</p><h4>Teacher words</h4>${ul(T.launch)}<h4>The routine</h4>${ul(T.routine)}` +
       `<h4>No writing access</h4><p>${esc(T.access)}</p>` + (isKey ? `<h4>Going over the answers</h4><p>${esc(T.going_over)}</p><h4>What to do next</h4>${ul(T.next)}` : '');
     notes.push(list(T.launch).concat(list(T.routine)).map(esc).join('<br>'));
     GS.push(''); GI.push('');
@@ -609,11 +611,11 @@
       // the paper's own number (a strand paper numbers on across its grade sections)
       const pc = cells && cells[i];
       if (pc) { if (pc.num) o.n = pc.num; if (pc.parts.length) o.parts = pc.parts; }
-      const k = 'q-' + (i + 1), lab = label(o), c = o.col || col;
+      const k = 'q-' + (i + 1), lab = label(o, i), c = o.col || col;
       // a cut-out loads from GitHub (RAW_BASE); on a copy where it is not on main yet, the site's own file
       const cs = cutSrc(o.image), img = o.image ? `<img src="${esc(cs)}"${cs !== site(o.image) ? ` data-raw="${esc(cs)}" data-local="${esc(site(o.image))}" onerror="if(this.dataset.local){this.src=this.dataset.local;this.removeAttribute('data-local')}"` : ''} alt="${esc('Question ' + o.n + ': ' + o.prompt)}">` : '';
       const vis = o.parts || !o.image ? card(o) : `<div class="pp-pic vis">${img}</div>`;
-      stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
+      stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(xtra[i] ? `${A.title} · extra page (optional) · ${i - nMain + 1} of ${nX}` : `${A.title} · ${i + 1} of ${nMain}`)}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
         `<div class="pp-body">${vis}${isKey ? keyBlock(o) : wuAnswer(A, F.items[i])}</div></section>`);
       const g = guideFor(o, T, isKey, lab);
       GS.push(g); GI.push(''); GP[k] = isKey || /warm|home|exit/i.test(A.kind || '') ? paperProb(F.items[i], { label: lab, sec: 'Question', html: g, intro: words0(o) }) : { label: lab, sec: 'Question', html: g, intro: words0(o) };      // an assessment's student view: no steps, no answers in the page
@@ -776,24 +778,32 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       const kn = isKey ? `<div class="knote">Answer: ${esc(o.answer_full || o.paper_answer || o.answer || '')}</div>` : '';
       return vis.replace(/(<\/span><\/div>)/, '$1' + kn).replace('<div class="pp-card', `<div data-q="q-${o._qi}" class="pp-card`);
     };
-    const secs = [];
-    items.forEach(o => { const last = secs[secs.length - 1]; if (last && last.t === o.sec) last.items.push(o); else secs.push({ t: o.sec, col: o.col, items: [o] }); });
+    // the optional extra page (Tim, 6 Dec): the paper's last questions, on a page of their own with its own score and
+    // key; the main paper counts and scores only its own questions (nothing on it says anything is left out)
+    const isX = o => !!F.items[o._qi - 1]._extra, mainI = items.filter(o => !isX(o)), xI = items.filter(isX);
+    const secsOf = list => { const secs = [];
+      list.forEach(o => { const last = secs[secs.length - 1]; if (last && last.t === o.sec) last.items.push(o); else secs.push({ t: o.sec, col: o.col, items: [o] }); }); return secs; };
     // one line: Name, Class, Date and the score box; then the title (the read-aloud note sits on the title line)
-    const head = `<div class="hdr"><div>Name:<span style="width:56mm">&nbsp;</span></div><div>Class:<span style="width:16mm">&nbsp;</span></div><div>Date:<span style="width:22mm">&nbsp;</span></div>` +
-      `<div class="hsc"><b>Score</b><span class="sbox"></span>/ ${items.length}</div></div>` +
-      `<div class="ttl">${g ? `<span class="chip" style="background:#5B7F95">${esc(gname(g))}</span>` : ''}${esc(A.title)}${isKey ? ' <span class="keyc">· ANSWER KEY</span>' : ''}` +
-      `<small>${esc([A.sub, G.unit, 'Awsaj Academy'].filter(Boolean).join(' · '))} · ${G.read_aloud_all || young ? 'The teacher reads every question aloud.' : 'You may ask for any question to be read aloud.'}</small></div>`;
+    const headOf = (n, title, sub) => `<div class="hdr"><div>Name:<span style="width:56mm">&nbsp;</span></div><div>Class:<span style="width:16mm">&nbsp;</span></div><div>Date:<span style="width:22mm">&nbsp;</span></div>` +
+      `<div class="hsc"><b>Score</b><span class="sbox"></span>/ ${n}</div></div>` +
+      `<div class="ttl">${g ? `<span class="chip" style="background:#5B7F95">${esc(gname(g))}</span>` : ''}${esc(title)}${isKey ? ' <span class="keyc">· ANSWER KEY</span>' : ''}` +
+      `<small>${esc(sub)} · ${G.read_aloud_all || young ? 'The teacher reads every question aloud.' : 'You may ask for any question to be read aloud.'}</small></div>`;
+    const head = headOf(mainI.length, A.title, [A.sub, G.unit, 'Awsaj Academy'].filter(Boolean).join(' · '));
     const HINT = { 'This week': 'Show what you learned.', Review: 'Do you remember?' };
-    const body = secs.map((S, i) => (S.t ? `<div class="sbar" style="--sc:${esc(S.col || pc)}">${esc(S.t)}${HINT[S.t] ? `<span>${HINT[S.t]}</span>` : ''}</div>` : '') +
+    const bodyOf = list => secsOf(list).map((S, i) => (S.t ? `<div class="sbar" style="--sc:${esc(S.col || pc)}">${esc(S.t)}${HINT[S.t] ? `<span>${HINT[S.t]}</span>` : ''}</div>` : '') +
       `<div class="grid">${S.items.map(cellOf).join('')}</div>`).join('');
+    const body = bodyOf(mainI);
     // homework (Tim, 4 Dec, decision 7): the answers printed upside down in a small strip at the bottom, to check at home
     // ("1: 34 · 2: 83 ..."), on the student paper only (the key has them in red already)
     // a choice: the words or number to circle (a picture: "1st", "2nd"...), a lettered list: its letter
     const ansText = it => { const ch = Array.isArray(it.choices) ? it.choices : [], i = typeof it.answer === 'number' ? it.answer : -1;
       if (ch[i] != null) return it.kind === 'circle' ? (isSvg(ch[i]) ? plain(it.paper_answer || String(i + 1)) : plain(ch[i])) : String.fromCharCode(65 + i);
       const a = it.paper_answer != null && it.paper_answer !== '' ? it.paper_answer : it.answer; return a == null ? '' : plain(a); };
-    const strip = A.kind === 'homework' && !isKey ? `<div class="pans" aria-label="Answers (upside down)"><div><b>Answers</b> ${F.items.map(it => `<span>${esc(it.n)}: ${esc(ansText(it))}</span>`).join(' · ')}</div></div>` : '';
+    const stripOf = list => A.kind === 'homework' && !isKey ? `<div class="pans" aria-label="Answers (upside down)"><div><b>Answers</b> ${list.map(o => F.items[o._qi - 1]).map(it => `<span>${esc(it.n)}: ${esc(ansText(it))}</span>`).join(' · ')}</div></div>` : '';
+    const strip = stripOf(mainI);
     const foot = `<span>${esc([gname(g), A.title, A.sub].filter(Boolean).join(' · '))} · Awsaj Academy</span><span class="pn"></span>`;
+    const xpage = xI.length ? `<div class="page pextra"><div class="phead">${headOf(xI.length, 'Page 2: extra (optional)', [A.title, A.sub, 'Awsaj Academy'].filter(Boolean).join(' · ') + '. Do this page if you have time')}</div>` +
+      `<div class="pbody">${bodyOf(xI)}${stripOf(xI)}</div><div class="pfoot">${foot}</div></div>` : '';
     document.title = A.title + (isKey ? ' (key)' : '');
     document.querySelectorAll('link[rel="stylesheet"]').forEach(x => x.remove());      // the slide styles (paper.css) are not for paper
     const st = document.createElement('style');
@@ -801,10 +811,10 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     document.head.appendChild(st);
     document.body.className = 'pprint' + (isKey ? ' pkey' : '') + (young ? ' pyoung' : '') + (/^(PK|K|G1|G2)$/.test(g) ? ' pfside' : '');
     document.body.innerHTML = `<div class="ptools"><button type="button" onclick="print()">Print or save as PDF</button><span>${isKey ? 'The key: answers in red.' : 'The student paper.'} A4 or Letter.</span>${fluencyBar(flu, true)}</div>` +
-      `<div id="pages"><div class="page"><div class="phead">${head}</div><div class="pbody">${body}${strip}</div><div class="pfoot">${foot}</div></div></div>`;
+      `<div id="pages"><div class="page"><div class="phead">${head}</div><div class="pbody">${body}${strip}</div><div class="pfoot">${foot}</div></div>${xpage}</div>`;
     fitPrint();
     window.addEventListener('load', fitPrint);
-    (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(() => { fitPrint(); window.__report = { pages: document.querySelectorAll('.page').length }; window.__done = true; });
+    (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(() => { fitPrint(); window.__report = { pages: document.querySelectorAll('.page:not(.pextra)').length, extra: document.querySelectorAll('.page.pextra').length }; window.__done = true; });
   }
   /* the print fit (Tim, 4 Dec: homework and warm-ups are ONE page; "Clock size"): fit by layout, not by more pages.
      Quick facts 4 to a row (3 in PK4 and K) with 1.2 cm boxes (2 cm in PK4 and K), on one line with their fact. The other
@@ -816,10 +826,10 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
   function fitPrint() {
     const PX = 96 / 25.4, pagesEl = document.getElementById('pages'); if (!pagesEl) return;
     if (printOrig == null) {
-      const pg = pagesEl.querySelector('.page');
+      const pg = pagesEl;      // every page (the paper and its optional extra page)
       pg.querySelectorAll('.pp-card').forEach(c => {
         const f = c.querySelector('.pp-fig > svg'), ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 0;
-        const line = [...c.querySelectorAll('.pp-aline')].reduce((m, x) => Math.max(m, x.textContent.length + 4 * x.querySelectorAll('.pp-box i').length), 0);
+        const line = [...c.querySelectorAll('.pp-aline')].reduce((m, x) => Math.max(m, x.textContent.length - [...x.querySelectorAll('.pp-box i')].reduce((s, i) => s + i.textContent.length, 0) + 4 * x.querySelectorAll('.pp-box i').length), 0);
         c.dataset.wide = ar > 2.6 || line > 34 || c.querySelectorAll('.pp-choices li').length > 3 ? 1 : '';
         // a quick fact: one short line (1); a fact with its box inside a sentence ("Fill in the box." 54 + [ ] = 100,
         // warmups-all mental skills): two of the facts' columns (2), so the Facts block stays 4 to a row
@@ -973,7 +983,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       const res = { ok: !narrow && fits && pb.scrollHeight <= pb.clientHeight + 2, t: n ? grown / n : 1, need: total(0, true) / PX, room: room / PX };
       // the spare height goes into the last review block (cards taller, content spread), unless it is most of the page
       // (a page with more after it always fills to its foot: no part-empty page before the last)
-      if (gs.length && (room - total(h, capped) < 0.3 * room || (pg.nextElementSibling && pg.nextElementSibling.matches('.page')))) gs[gs.length - 1].classList.add('gstretch');
+      if (gs.length && (room - total(h, capped) < 0.3 * room || (pg.nextElementSibling && pg.nextElementSibling.matches('.page:not(.pextra)')))) gs[gs.length - 1].classList.add('gstretch');
       return res;
     };
     const best = pg => {           // every mix of 2 or 3 to a row for the review blocks; the one where the drawings grow most
@@ -1037,7 +1047,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
           });
           made.push(pg);
         }
-        made.forEach(pg => pagesEl.appendChild(pg));
+        const xp = pagesEl.querySelector('.pextra'); made.forEach(pg => pagesEl.insertBefore(pg, xp));
         const sa = pg1.querySelector('.pans'); if (sa && made.length) made[made.length - 1].querySelector('.pbody').appendChild(sa);
         const R = [pg1, ...made].map(best);
         return { ok: R.every(r => r.ok), pages: R, fill: Math.min(...R.map(r => r.need / r.room)) };
@@ -1061,7 +1071,8 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     pagesEl.querySelectorAll('.pp-side .pp-fig svg').forEach(sv => sizeAxisLabels(sv, 0.72 * dmm * PX));
     const all = pagesEl.querySelectorAll('.page');
     window.__fit = [...all].map(pg => { const r = best(pg); return { cols: r.cols, grow: +r.t.toFixed(2), need_mm: Math.round(r.need), room_mm: Math.round(r.room), text: tk }; });
-    all.forEach((pg, i) => { const pn = pg.querySelector('.pn'); if (pn) pn.textContent = `Page ${i + 1} of ${all.length}`; });
+    const mainP = [...all].filter(pg => !pg.matches('.pextra'));
+    all.forEach(pg => { const pn = pg.querySelector('.pn'), i = mainP.indexOf(pg); if (pn) pn.textContent = i < 0 ? 'Page 2: extra (optional)' : `Page ${i + 1} of ${mainP.length}`; });
   }
 
   /* ---------------------------------------------------------------- 7. key view: Show steps and Show answer */

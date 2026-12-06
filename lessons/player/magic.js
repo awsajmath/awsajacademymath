@@ -939,9 +939,10 @@
   const probAns = (S, p) => { try { return S.kind === 'sheet' ? sheetAns(p) : slideAns({ kind: S.kind }, p); } catch (e) { return ''; } };
   // a paper's student view (paper.js): Show answer opens the key view at this question, the answer shown there
   const keyUrl = () => { const pp = L.paper; return pp && !pp.key && pp.keyUrl && !isSheet() ? pp.keyUrl : ''; };
-  const onQuestion = () => { const sec = slides[cur()]; return !!sec && sec.dataset.sec === 'Question'; };
+  // a question slide with its own answer line (a warm-up paper: .pp-wans) shows it in place, in the student view too
+  const onQuestion = () => { const sec = slides[cur()]; return !!sec && sec.dataset.sec === 'Question' && !sec.querySelector('.answer'); };
   function ansHas() {
-    if (keyUrl()) return onQuestion();
+    if (keyUrl() && onQuestion()) return true;
     const S = ansScope(); if (!S) return false;
     if (S.line && S.kind === 'slide') return true;
     return S.probs.some(p => !!probAns(S, p));
@@ -981,7 +982,7 @@
     root.removeAttribute('data-mg-rev');
   }
   function ansToggle() {
-    if (keyUrl()) { if (onQuestion()) location.assign(keyUrl() + '&reveal=1#slide=' + (cur() + 1)); return false; }
+    if (keyUrl() && onQuestion()) { location.assign(keyUrl() + '&reveal=1#slide=' + (cur() + 1)); return false; }
     const S = ansScope(); if (!S) return false;
     if (S.line && S.kind === 'slide') { S.line.hidden = !S.line.hidden; return !S.line.hidden; }
     if (S.root.getAttribute('data-mg-rev') === '1') { hideIn(S.root); return false; }
