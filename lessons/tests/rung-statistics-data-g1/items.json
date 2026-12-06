@@ -180,7 +180,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-1.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -218,7 +218,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-2.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-2.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -256,7 +256,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-3.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-3.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -294,7 +294,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-4.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-4.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -332,7 +332,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-5.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-5.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -373,7 +373,7 @@
        "answer_line": "Yes No Sam needs ___ circles.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-6.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-6.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -418,7 +418,7 @@
        "answer_line": "rice salad fish",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-7.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-7.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -456,7 +456,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-8.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-8.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -503,7 +503,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-1.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -541,7 +541,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-2.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-2.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -579,7 +579,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-3.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-3.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -622,7 +622,7 @@
        "answer_line": "bird dog fish cat",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-4.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-4.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -660,7 +660,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-5.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-5.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -701,7 +701,7 @@
        "answer_line": "Yes No Sam needs ___ circles.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-6.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-6.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -742,7 +742,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-7.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-7.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -785,7 +785,7 @@
        "answer_line": "green yellow purple blue",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-8.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-8.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
