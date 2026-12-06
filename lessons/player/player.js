@@ -856,13 +856,18 @@
   let inkOv = null;
   const ovUndo = () => { const l = inkOv.get() || []; l.pop(); inkOv.set(l); inkOv.redraw(); inkOv.save(); };
   const ovClear = () => { inkOv.set([]); inkOv.redraw(); inkOv.save(); };
+  // the PDF view's Regenerate pop-up (regenbtns.js #rgpop) has its own ink: while it is open, Undo and Clear act on it
+  // (Tim, 6 Dec: Clear left its strokes, and asked to clear the sheet page under it instead)
+  const rgInk = () => { const o = document.getElementById('rgpop'); return o && !o.hidden && Array.isArray(o._ink) && typeof o._redraw === 'function' ? o : null; };
   $('undo').onclick = () => {
     if (inkOv) return ovUndo();
+    const rg = rgInk(); if (rg) { rg._ink.pop(); rg._redraw(); return; }
     if (mode === 'sheet') { (sheetInk[lastSheetPage] || []).pop(); redrawSheetPage(lastSheetPage); store('sheet', sheetInk); }
     else { (strokes[inkKey()] || []).pop(); redraw(); store('ink', strokes); }
   };
   $('clear').onclick = () => {
     if (inkOv) return ovClear();
+    const rg = rgInk(); if (rg) { rg._ink = []; rg._redraw(); return; }
     if (mode === 'sheet') { const p = visiblePage(); if (!confirm('Clear all marks on sheet page ' + (p + 1) + '?')) return; sheetInk[p] = []; redrawSheetPage(p); store('sheet', sheetInk); return; }
     if (pop >= 0) { strokes[inkKey()] = []; redraw(); store('ink', strokes); return; }
     strokes[cur] = []; pieces[cur] = []; redraw(); renderPieces(); store('ink', strokes); store('pieces', pieces);

@@ -9,7 +9,9 @@
      Regenerate pop-up; the same colour again clears it; Clear and the Eraser clear it
    - bottom bar: no Tools button (it is in More, and opens the tools menu); Magic color on the bar on a lesson, a homework
      paper, a warm-up paper and the PDF view
-   - Show answer: on every slide and sheet page with an answer; a paper's student view opens its key view with the answer */
+   - Show answer: on every slide and sheet page with an answer; a paper's student view opens its key view with the answer
+   - Clear: nothing left after Clear on the slide, a box or picture shown big, the Steps pop-up, a PDF view page and the
+     PDF view's Regenerate pop-up */
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -376,6 +378,66 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     ok(await a.$eval('#sbar [data-sb=answer]', e => e.disabled || e.hidden), `${T}: an assessment's student view has no Show answer`);
     ok(!p.errs.length && !a.errs.length, `${T}: no page errors ${p.errs.concat(a.errs).join(' | ')}`);
     await p.context().close(); await a.context().close();
+  }
+
+  /* ---------------- 8. Clear erases every pen stroke (Tim, 6 Dec: green strokes stayed after Clear): the slide, the Check
+     box shown big, a picture shown big, the Steps pop-up, a PDF view page and the PDF view's Regenerate pop-up. The pen
+     bar's Clear (the trash icon) is used where the pen bar is open; it is the same button as the toolbar's Clear. */
+  {
+    const T = 'Clear';
+    const inkPx = p => p.evaluate(() => { let n = 0; document.querySelectorAll('canvas').forEach(cv => { if (cv.closest('[hidden]')) return; try { const d = cv.getContext('2d').getImageData(0, 0, cv.width, cv.height).data; for (let k = 3; k < d.length; k += 4) if (d[k]) n++; } catch (e) { } }); return n; });
+    const penOn = async p => { if ((await p.evaluate(() => window.AwsajPlayer.tool())) !== 'pen') { await p.click('#sbar [data-sb=pen]'); await wait(400); } };
+    const scribble = async (p, sel) => { const g = await mid(p, sel); if (!g) return false;
+      await p.mouse.move(g[0] - 80, g[1]); await p.mouse.down(); for (let k = 0; k <= 10; k++) await p.mouse.move(g[0] - 80 + k * 16, g[1] + (k % 2) * 20); await p.mouse.up(); await wait(300); return true; };
+    const clearNow = async p => { if (await p.$('#apPen [data-clear]')) await p.click('#apPen [data-clear]'); else await p.evaluate(() => document.getElementById('clear').click()); await wait(500); };
+    const check = async (p, where, sel) => {
+      await penOn(p);
+      const drew = await scribble(p, sel), n0 = await inkPx(p);
+      ok(drew && n0 > 200, `${T} (${where}): the pen draws (${n0} px of ink)`);
+      await clearNow(p);
+      const n1 = await inkPx(p);
+      ok(n1 === 0, `${T} (${where}): nothing is left after Clear (${n1} px)`);
+    };
+    const p = await open(b, 'lessons/g1-calculate-with-money/index.html');
+    await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 15000 }).catch(() => { });
+    await p.evaluate(() => { const S = window.AwsajPlayer.slides; window.AwsajPlayer.show(S.findIndex(s => s.dataset.sec === 'Check' && s.querySelector('.ccell'))); }); await wait(800);
+    await check(p, 'the slide', '#stage section.on .cgrid');
+    // the Check box shown big ("How much money?"), with the pointer: a tap on the box
+    await p.click('#sbar [data-sb=pen]'); await wait(300);
+    if ((await p.evaluate(() => window.AwsajPlayer.tool())) === 'pen') { await p.keyboard.press('Escape'); await wait(300); }
+    await tap(p, await mid(p, '#stage section.on .ccell .ctxt'));
+    ok(await p.evaluate(() => !document.getElementById('ydpop').hidden), `${T}: the Check box opens big`);
+    await check(p, 'the Check box shown big', '#ydpop');
+    await p.keyboard.press('Escape'); await wait(400);
+    // a picture shown big
+    if ((await p.evaluate(() => window.AwsajPlayer.tool())) === 'pen') { await p.click('#sbar [data-sb=pen]'); await wait(300); }
+    if ((await p.evaluate(() => window.AwsajPlayer.tool())) === 'pen') { await p.keyboard.press('Escape'); await wait(300); }
+    await tap(p, await mid(p, '#stage section.on .ccell .cvis svg'));
+    ok(await p.evaluate(() => !document.getElementById('ydpop').hidden && document.getElementById('ydpop').classList.contains('yppic')), `${T}: the picture opens big`);
+    await check(p, 'a picture shown big', '#ydpop');
+    await p.keyboard.press('Escape'); await wait(400);
+    // the Steps pop-up of this Check problem
+    const q = await p.evaluate(() => { const sec = document.querySelector('#stage section.on'); const x = window.AwsajSteps.list().find(x => sec.querySelector('[data-q="' + x.q + '"]')); return x && x.q; });
+    if (q) { await p.evaluate(q => window.AwsajSteps.open(q, { mode: 'popup' }), q); await wait(1200); await check(p, 'the Steps pop-up', '#pspop .ps-layer'); await p.keyboard.press('Escape'); await wait(500); }
+    else ok(false, `${T}: a Check problem with Steps`);
+    ok(!p.errs.length, `${T}: no page errors ${p.errs.join(' | ')}`);
+    await p.context().close();
+    // the PDF view: a sheet page, and the Regenerate pop-up over it
+    const s = await open(b, 'lessons/g2-compare-numbers-to-1000/index.html');
+    await s.waitForFunction(() => window.AwsajRegen && window.AwsajRegen.ready, null, { timeout: 20000 }).catch(() => { });
+    await s.evaluate(() => window.AwsajPlayer.setMode('sheet')); await wait(3000);
+    const sq = await s.evaluate(() => { const c = document.querySelector('.pm.pm-sheet[data-items~="same"]'); return c && c.dataset.q; });
+    if (sq) await s.evaluate(q => { const m = (window.AwsajPlayer.sheetMap || []).find(x => x.q === q); if (m) window.AwsajPlayer.nav.sheet(m); }, sq);
+    await wait(1500);
+    const pg = await s.evaluate(() => { const v = [...document.querySelectorAll('#sheet .spage')].findIndex(x => { const r = x.getBoundingClientRect(); return r.top < innerHeight / 2 && r.bottom > innerHeight / 2; }); if (v >= 0) document.querySelectorAll('#sheet .spage')[v].id = 'dtPage'; return v; });
+    await check(s, 'a PDF view page', '#dtPage');
+    if (sq) {
+      await s.evaluate(q => document.querySelector(`.pm.pm-sheet[data-q="${q}"] [data-pm="same"]`).click(), sq); await wait(2500);
+      ok(await s.evaluate(() => !document.getElementById('rgpop').hidden), `${T}: the PDF view's Regenerate pop-up opens`);
+      await check(s, "the PDF view's Regenerate pop-up", '#rgpop');
+    } else ok(false, `${T}: a Regenerate menu on the sheet`);
+    ok(!s.errs.length, `${T}: no page errors ${s.errs.join(' | ')}`);
+    await s.context().close();
   }
 
   await b.close();
