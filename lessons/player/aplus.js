@@ -47,7 +47,7 @@
     menu: 'menu', x: 'x', check: 'check', down: 'chevron-down', up: 'chevron-up', prev: 'chevron-left', next: 'chevron-right',
     guide: 'notebook-text', support: 'puzzle', list: 'list', sun: 'sun', moon: 'moon', auto: 'sun-moon', print: 'printer', gear: 'settings',
     slides: 'presentation', sheet: 'file-text', pdf: 'file-down', point: 'pointer', pen: 'pen-line', hl: 'highlighter', eraser: 'eraser',
-    wand: 'paintbrush', spark: 'scan-eye', eye: 'eye', hide: 'eye-off', undo: 'undo-2', tidy: 'shrink', tools: 'toolbox', chat: 'message-square',
+    wand: 'paintbrush', spark: 'scan-eye', eye: 'eye', hide: 'eye-off', undo: 'undo-2', redo: 'redo-2', tidy: 'shrink', tools: 'toolbox', chat: 'message-square',
     plus: 'plus', notes: 'notepad-text', big: 'maximize-2', small: 'minimize-2', fs: 'maximize', book: 'book-open', two: 'columns-2',
     reset: 'rotate-ccw', layout: 'layout-dashboard', trash: 'trash-2', float: 'square-arrow-out-up-right', dockin: 'square-arrow-down-left',
     out: 'arrow-up-right', path: 'house', ptop: 'panel-top', pbottom: 'panel-bottom', pleft: 'panel-left', pright: 'panel-right', rot: 'rotate-cw', zin: 'zoom-in', zout: 'zoom-out', focus: 'focus', page: 'file', slide: 'maximize',
@@ -1337,12 +1337,19 @@
       // ⚙ Settings' thin / medium / thick is where the Size slider starts.
       const R = P.penRange || { w: [2, 40], t: [0, 90] };
       const sl = (k, lab, lo, hi, st) => `<label class="ap-sl"><span>${lab}</span><input type="range" data-sl="${k}" min="${lo}" max="${hi}" step="${st}" aria-label="${lab}"><output data-slo="${k}"></output></label>`;
-      if (m === 'pen' || m === 'hl' || m === 'eraser') html += `<button class="ap-ib ap-vb" type="button" data-clear title="Clear the ink here" aria-label="Clear the ink">${ic('trash')}<span class="vw">Clear</span></button>` +
+      // the pen and the Magic pen (Tim, 6 Dec): an Eraser (touch a stroke or a Magic mark to rub it out), the clear basket
+      // (everything here goes at once, no question), Undo and Redo (Undo brings back a Clear or an erase too)
+      const vb = (k, i, w, t, on) => `<button class="ap-ib ap-vb${on ? ' on' : ''}" type="button" data-pa="${k}"${k === 'clear' ? ' data-clear' : ''}${k === 'eraser' ? ` aria-pressed="${!!on}"` : ''} title="${t}" aria-label="${t}">${ic(i)}<span class="vw">${w}</span></button>`;
+      const fix = vb('eraser', 'eraser', 'Eraser', 'Eraser: touch a line or a Magic mark to rub it out (E)', m === 'eraser') +
+        vb('clear', 'trash', 'Clear', 'Clear all: the ink and the Magic marks here go at once (Undo brings them back)') +
+        vb('undo', 'undo', 'Undo', 'Undo (Ctrl+Z)') + vb('redo', 'redo', 'Redo', 'Redo (Ctrl+Y)');
+      if (m === 'pen' || m === 'hl' || m === 'eraser') html += fix +
         `<span class="ap-sls" title="Two fingers move the page">${sl('w', 'Size', R.w[0], R.w[1], 1)}${m === 'eraser' ? '' : sl('t', 'Transparency', R.t[0], R.t[1], 5)}</span>`;
       const fbm = `<button class="ap-ib ap-vb" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">${ic('chat')}<span class="vw">Feedback</span></button>`;
       if (m === 'color') html = `<span class="hint mgk">${ic('wand')}<b>Magic color</b></span>` + [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw sm${b.dataset.mgc === MG.color() ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" title="${esc(b.title)}" aria-label="${esc(b.title)}"></button>`).join('') + fbm +
+        fix +
         `<span class="ap-sls mgd"><span class="hint">Tap part of a picture, a number, a box or a word to color it in</span>${sl('mt', 'Transparency', 0, MG.transMax ? MG.transMax() : 80, 5)}</span>`;
-      if (m === 'answer') html = `<span class="hint mgk">${ic('spark')}<b>Magic answer</b></span><span class="hint" style="font-size:16px">Tap an answer box to reveal its answer. Tap again to hide it.</span>` + fbm;
+      if (m === 'answer') html = `<span class="hint mgk">${ic('spark')}<b>Magic answer</b></span><span class="hint" style="font-size:16px">Tap an answer box to reveal its answer. Tap again to hide it.</span>` + fix + fbm;
       // the same buttons again (a class change, a click): keep the pop-up as it is, so a slider being dragged keeps going
       if (penPop._html !== html) { penPop.innerHTML = html; penPop._html = html; }
       slSync();
@@ -1374,7 +1381,11 @@
       if (c) { const b = document.querySelector(`#bar .sw[data-col="${c.dataset.col}"]`); if (b) b.click(); }
       if (s) P.setSize(+s.dataset.sz);
       if (mg && MG) MG.setColor(mg.dataset.mgc);
-      if (e.target.closest('[data-clear]')) clearHere();
+      const pa = e.target.closest('[data-pa]'), k = pa && pa.dataset.pa;
+      if (k === 'clear') clearHere();
+      else if (k === 'undo') $('#undo').click();
+      else if (k === 'redo') $('#redo').click();
+      else if (k === 'eraser') { if (MG && MG.mode()) MG.off(); P.setTool(P.tool() === 'eraser' ? 'pen' : 'eraser'); }
       if (e.target.closest('[data-fbm]')) { const b = $('#mgFb'); if (b) b.click(); }
       syncInk();
     });
