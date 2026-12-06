@@ -333,7 +333,9 @@
     const over = () => { const r = slideRect(inn), i = inkBox(inn) || r;
       // the box and its ink together (stacked fractions hang past their line box), and nothing past the area's edges
       const span = Math.max(i.y + i.h, r.y + r.h) - Math.min(i.y, r.y), past = Math.max(0, i.y + i.h - (A.y + A.h), A.y - i.y);
-      return Math.max(span / H, (i.h + 2 * past) / H, i.w / W, kids.some(e => e.scrollWidth > e.clientWidth + 2) ? 1.02 : 0); };
+      // a picture's own box may be wider than what it draws (an svg sized by fitSvgs before the fill): its ink counts, not
+      // its scroll width (Tim, 6 Dec: Check pictures shrank to half size for it)
+      return Math.max(span / H, (i.h + 2 * past) / H, i.w / W, kids.some((e, k) => !isPic[k] && e.scrollWidth > e.clientWidth + 2) ? 1.02 : 0); };
     set(1, 1); if (over() <= 1.005) return;
     set(0, 1);
     // a sentence kept on one line (an answer box in it) that is wider than the box even at its own size: it may wrap
@@ -563,15 +565,39 @@
   // one problem on the slide (I Do, We Do, You Do one at a time): a square or tall picture (a grid, a clock, an array, a
   // shape) sits the full height beside the words (words left, picture right) when that makes it bigger; a wide strip
   // (a number line, a bar, a row of counters) stays under the words and grows to the full width (Tim, 4 and 5 Dec)
-  function fillOne(area) { fillPicture(area, [0.66, 0.74, 0.8]); }
+  function fillOne(area) {
+    area.querySelectorAll('.learn > .lvis [data-gl]').forEach(e => { e.style.cssText = e.dataset.gl; delete e.dataset.gl; });   // growLearn's size off first
+    fillPicture(area, [0.66, 0.74, 0.8]); growLearn(area); }
+  // a Learn slide (.learn: key words beside a picture): the block shrinks to fit the words' width, and its picture keeps
+  // its own size cap, leaving the slide's lower part empty. The picture grows into the free height and width, as big as
+  // still fits with the rule and "Say it" lines (Tim, 6 Dec: "the picture takes up most of the box")
+  function growLearn(area) {
+    const inn = area.querySelector(':scope > .fillin'), L = inn && inn.querySelector(':scope > .learn'); if (!L) return;
+    const pic = L.querySelector(':scope > .lvis'), sv = pic && [...pic.querySelectorAll('svg, img')].find(e => !e.parentElement.closest('svg')); if (!sv) return;
+    const A = slideRect(area), r0 = sv.getBoundingClientRect(); if (!r0.width || !r0.height) return;
+    const st = stage.getBoundingClientRect(), k = (st.width / 1600 || 1) * (parseFloat(L.style.zoom) || 1);
+    const w0 = r0.width / k, h0 = r0.height / k, ar = w0 / h0, keep = sv.style.cssText;
+    const fits = () => { const i = inkBox(inn), lr = slideRect(L); return i && i.y >= A.y - 1 && i.y + i.h <= A.y + A.h + 1 && i.w <= A.w + 1 && lr.x + lr.w <= A.x + A.w + 1 && !(L.scrollWidth > L.clientWidth + 2); };
+    const set = f => { sv.style.maxWidth = 'none'; sv.style.maxHeight = 'none'; sv.style.width = (w0 * f) + 'px'; sv.style.height = (h0 * f) + 'px'; };
+    let lo = 1, hi = Math.min(picCap(pic), 3);
+    for (let n = 0; n < 8; n++) { const m = (lo + hi) / 2; set(m); if (fits()) lo = m; else hi = m; }
+    if (lo > 1.04) { set(lo); sv.dataset.gl = keep; } else sv.style.cssText = keep;
+  }
   function fillAgain(sec) {      // pictures and fonts that arrive late change the size: fill again
     sec.querySelectorAll('img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { if (sec.classList.contains('on')) fitSlide(sec); }, { once: true }); });
+    // a font this slide is the first to use starts loading only now (the page's fonts.ready came earlier): the fill was
+    // measured with the fallback font, so fill again once it is in (Tim, 6 Dec: Check pictures and words at half size)
+    if (document.fonts && document.fonts.status === 'loading') document.fonts.ready.then(() => { if (sec.classList.contains('on')) fitSlide(sec); });
   }
   if (FILL && document.fonts && document.fonts.ready) document.fonts.ready.then(() => { const s = slides[cur]; if (s) fitSlide(s); });
 
   function fitSlide(sec) {
     if (!sec || !sec.classList.contains('on')) return;
-    if (FILL) { try { fillSlide(sec); fillAgain(sec); return; } catch (e) { } }
+    if (FILL) { try { fillSlide(sec); fillAgain(sec);
+      // the first fill of a slide can be measured before its pictures settle (fitSvgs, unclipSvgs on its first show):
+      // fill it once more on the next frame (Tim, 6 Dec: Check pictures and words at half size until the slide is revisited)
+      if (!sec.dataset.fill2) { sec.dataset.fill2 = '1'; requestAnimationFrame(() => requestAnimationFrame(() => fitSlide(sec))); }
+      return; } catch (e) { } }
     try {
       sec.querySelectorAll(PROB_SEL).forEach(c => fitBox(c, () => c.clientHeight, () => c.clientWidth));
       // the slide itself: everything inside 1600 × 900
