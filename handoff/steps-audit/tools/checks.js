@@ -14,6 +14,10 @@ const check = (rec) => {
   if (rec.hasPic && /^(chips|eq|count|groups|b10)$/.test(rec.vis)) H(3, `card picture, Steps draw ${rec.vis} instead`);
   if (rec.hasPic && rec.vis === 'pv' && /hundreds|tens|ones|flats?|rods?|cubes?|jars?|count/i.test(P)) H(3, 'card picture of pieces, Steps draw a generic chart and blocks');
   if (S[0].thumb && S[0].thumb < (rec.cardArea != null ? rec.cardArea * 0.8 : 60000)) H(3, 'the problem picture is a thumbnail in the problem line');
+  // 3b: the picture fills the drawing area (at least 80% of its width or of its height; Tim, 5 Dec)
+  // (the whole picture, as on the last step: step 1 of a number line shows only its start)
+  const fl = S.filter(s => s.fill).map(s => s.fill), fw = fl.length ? Math.max(...fl.map(f => f[0])) : 1, fh = fl.length ? Math.max(...fl.map(f => f[1])) : 1;
+  if (rec.vis !== 'chips' && Math.max(fw, fh) < 0.8) H(3, `the picture uses under 80% of the drawing area (${fw} x ${fh})`);
   // 4: starts from the beginning
   const eq0 = /(\d[\d,]*)\s*[+−-]\s*(\d[\d,]*|□)/.exec(P);
   const first = lst ? pn[0] : eq0 ? +eq0[1].replace(/,/g, '') : null;
@@ -65,7 +69,138 @@ const check = (rec) => {
   // 14: the guide follows each step
   const nosay = rec.said.map((x, i) => x ? -1 : i + 1).filter(i => i > 0);
   if (rec.said.length !== M) H(14, `guide got ${rec.said.length} of ${M} steps`); else if (nosay.length) H(14, `no SAY on step ${nosay.join(',')}`);
+  // 15: the problem's picture in the centre, big; never a thumbnail beside a dashed "?" stand-in
+  if (rec.hasPic && S.some(s => s.thumb) && S.some(s => s.qmark && s.dashed)) H(15, 'corner thumbnail of the picture and a "?" placeholder in the middle');
+  // (the whole picture, as on the last step: an early step draws part of a picture that keeps its place)
+  if (last.cen != null && last.cen > 0.12 && rec.vis !== 'chips') H(15, `the drawing is off centre (${last.cen} of the width)`);
+  // 16: every step shows what it says: a number the step names (new on that step, not the step number) is drawn on that step
+  if (!/^(chips|eq)$/.test(rec.vis)) S.forEach((s, i) => { const said = nums(noteOf(s, i)), before = new Set([].concat(...S.slice(0, i).map((x, j) => nums(noteOf(x, j)))));
+    const drawn = s.texts.join(' ').replace(/,/g, ''), miss = said.filter(x => !before.has(x) && x > 1 && !drawn.split(/[^\d.]+/).includes(String(x)));
+    if (miss.length && i < M - 1) H(16, `step ${i + 1} says ${miss.join(', ')} but does not draw it`); });
+  // 17: a comparison (same size? equal? <, > or =) ends with a clear visual verdict
+  if (/same size|are (the parts|they) equal|equal parts\?|<, > or =|compare|is it fair|does this show (a|one|1) /i.test(P) && !S.some(s => s.verdict)) H(17, 'comparison with no visual verdict (=, ≠, <, >)');
+  // 18: the strategy the lesson teaches: equal groups one hop each on one line; no split hop the lesson does not teach
+  const rg = /(?:^|[^\d])(\d+)((?:\s*\+\s*\1(?![\d]))+)/.exec(P), bridgeL = /bridg|make[- ](a[- ])?(10|ten)\b|(across|through|cross(ing)?)[- ](a[- ]|the[- ])?(10|ten)\b/i.test(rec.lessonT || '');
+  if (rg && (rg[2].match(/\+/g) || []).length >= 2 && (S.some(s => s.nparts > 1) || S.some(s => s.carry))) H(18, 'equal groups split into parts with "carry down" (one line, one hop per group)');
+  const one = /(?:^|[^\d,])(\d+)\s*([+−-])\s*(\d)(?![\d,])\s*=/.exec(P);
+  if (one && !bridgeL && last.nl && last.nl.sizes && last.nl.sizes.length === 2 && last.nl.sizes[0] + last.nl.sizes[1] === +one[3]) H(18, `${one[1]} ${one[2]} ${one[3]} split through a ten in a lesson that does not teach bridging`);
+  // 19: arrows: a filled head on each hop, ending within 2 px of its tick, inside the view, no labels overlapping
+  S.forEach((s, i) => { const n = s.nl; if (!n || !n.hops) return;
+    if (n.heads < n.hops) H(19, `step ${i + 1}: ${n.hops - n.heads} hops without a filled arrowhead`);
+    if (n.endOff > 2) H(19, `step ${i + 1}: an arrow ends ${n.endOff} px from its tick`);
+    if (n.outView) H(19, `step ${i + 1}: ${n.outView} arcs leave the view`);
+    if (n.lapLab) H(19, `step ${i + 1}: ${n.lapLab} labels overlap`); });
+  // 20: a placeholder run (Tim, 5 Dec: "placeholder step by step explanations that are really nothing"): a generic drawing
+  // (a row of counters or dots, a "?" box, a number badge) where the problem has its own picture, steps that never change the
+  // picture, or steps with no picture at all
+  const ph = placeholder(rec); if (ph) H(20, `placeholder (${ph}): ${typeOf(rec)}`);
+  // 21: visual mismatch (Tim, 5 Dec): the Steps picture is not the problem's own picture (another kind of drawing)
+  const mm = mismatch(rec); if (mm && !ph) H(21, `visual mismatch: ${mm}`);
+  // 22: the main idea (Tim, 5 Dec): step 1 names what we find or decide; the last step answers the question in its own words
+  const W = (rec.steps || []).map(String);
+  if (W.length) { const m = mainIdea(rec, W); if (m) H(22, m); }
+  // 23: atomized: one small thinking move per step, no skipped reasoning, no padding
+  if (W.length) atoms(rec, W).forEach(d => H(23, d));
   return hits;
 };
+// the Steps drawings that are the card's own picture; a drawing of the same kind as the card's (a number line, a clock)
+const OWN = /^(pic|b10pic|split|rcgrid|tally|plane)$/;
+function mismatch(rec) {
+  if (!rec.hasPic || OWN.test(rec.vis || '')) return '';
+  const k = rec.cardKind || '';
+  if (k === 'number line' && /^(hops|seq|round)$/.test(rec.vis)) return '';
+  if (k === 'clock' && rec.vis === 'clock') return '';
+  return `the card shows ${k || 'a picture'}, Steps draw ${rec.vis}`;
+}
+check.mismatch = mismatch;
+function placeholder(rec) {
+  const S = rec.S || [];
+  if (!S.length) return '';
+  if (S.every(s => !s.html || +String(s.html).split(':')[0] < 30)) return 'text only';
+  if (rec.hasPic && /^(chips|count|eq)$/.test(rec.vis)) return 'generic ' + rec.vis + ' drawing, not the problem picture';
+  if (S.some(s => s.qmark && s.dashed && s.vis === 'chips')) return '"?" box';
+  if (S.length > 1 && S.every((s, i) => !i || s.html === S[i - 1].html)) return 'the picture never changes';
+  if (rec.vis === 'chips' && S.every(s => s.texts.length <= 2)) return 'a number badge';
+  return '';
+}
+// the kind of problem, for the counts by type
+function typeOf(rec) {
+  const t = (rec.prompt + ' ' + (rec.steps || []).join(' ')).toLowerCase();
+  const T = [['tally', /tally/], ['clock', /clock|o'clock|half past|quarter (past|to)|minutes? past|\d:\d\d/], ['money', /coins?|notes?|dirhams?|cents?|\$|dollars?|fils/],
+    ['parts and fractions', /equal parts|same size|half|halves|third|quarter|fraction|shade/], ['rows, columns, arrays', /rows?|columns?|array/],
+    ['chart or graph', /chart|graph|pictogram|table|tally|block diagram/], ['shapes', /shape|triangle|square|circle|rectangle|sides?|corners?|vertices|faces|edges/],
+    ['measure', /length|cm\b|metres?|\bm\b|mass|kg\b|\bg\b|capacity|litres?|ml\b|ruler|scale/], ['base-ten', /hundreds|tens|ones|place value|base.ten/],
+    ['number line', /number line|jump|hop/], ['pattern', /pattern|comes next|sequence/], ['groups', /groups?|shares?|each/],
+    ['add or subtract', /[+−-]|add|sum|total|more|less|difference|take away/]];
+  for (const [n, r] of T) if (r.test(t)) return n;
+  return 'other';
+}
+// 22 and 23 (Tim, 5 Dec): the pedagogy of the step words
+const STOP = new Set('a an the is are was were be of in on at to and or for with this that these those it its how many much what which who do does did you we your our there here each one can will show write find look count number numbers answer box total same than then so'.split(' '));
+const words = t => (String(t).toLowerCase().match(/[a-z]{3,}/g) || []).filter(w => !STOP.has(w)).map(w => w.replace(/(es|s)$/, ''));
+const EQ = /\d[\d,.]*\s*[+−\-×x÷*/]\s*\d[\d,.]*\s*=\s*\d/g;
+const FIND = /\b(find|work out|decide|check|we need|how many|how much|what|which|is it|are (the|they|both)|does|do the|compare|question|ask|start|look at|count)\b/i;
+function mainIdea(rec, W) {
+  const P = String(rec.prompt || ''), M = W.length, last = W[M - 1], first = W[0];
+  const pw = new Set(words(P)), key = (rec.keys || []).map(k => String(k).replace(/,/g, '')).filter(Boolean);
+  const shares = t => words(t).some(w => pw.has(w));
+  // the run only computes: every step is an equation or a bare number
+  if (M > 1 && W.every(t => !/[a-z]{3,}/i.test(t.replace(EQ, '')))) return 'only computes: no step says what we find or why';
+  // the run only describes: no step has a number, a sign or a verdict
+  if (key.length && W.every(t => !/\d|[<>=≠]|\b(yes|no|true|false)\b/i.test(t))) return 'only describes: no step works toward the answer';
+  if (M > 1 && !rec.goal && !FIND.test(first) && !shares(first) && !/\d/.test(first)) return 'step 1 does not name what we find or decide';
+  // the last step answers in the problem's own words: the answer (or verdict) and a word of the question, or "so"
+  const verdict = /\b(yes|no|true|false)\b|[<>=≠]/i.test(last);
+  const hasKey = !key.length || key.some(k => last.replace(/,/g, '').includes(k)) || verdict;
+  if (!hasKey) return 'the last step does not give the answer';
+  // a number sentence: the last step writes the problem's own sum with its answer ("300 + 600 = 900")
+  const ex = /(\d[\d,.]*\s*[+−\-×x÷]\s*\d[\d,.]*)/.exec(P), flat = x => String(x).replace(/[\s,]/g, '');
+  const ownSum = ex && flat(last).includes(flat(ex[1])) && /=/.test(last);
+  if (M > 1 && !ownSum && !shares(last) && !/\bso\b|\bbecause\b/i.test(last)) return 'the last step gives the answer but does not tie it to the question';
+  return '';
+}
+function atoms(rec, W) {
+  const out = [], P = String(rec.prompt || '').toLowerCase(), M = W.length, all = W.join(' ').toLowerCase();
+  W.forEach((t, i) => {
+    const eqs = (String(t).replace(/(^|[.!?]\s+)So\b[^]*$/, '').match(EQ) || []).length;   // the "So ..." line ties back to the question: not a move
+    if (eqs >= 2) out.push(`step ${i + 1} makes ${eqs} moves (${eqs} sums in one step)`);
+    else if (/\b(and then|, then|then)\b/i.test(t) && /\d/.test(t) && (t.match(/\d+/g) || []).length >= 4) out.push(`step ${i + 1} makes two moves ("then")`);
+    if (i && t.trim().toLowerCase() === W[i - 1].trim().toLowerCase()) out.push(`step ${i + 1} repeats step ${i} (padding)`);
+  });
+  const key = (rec.keys || []).map(k => String(k).replace(/,/g, '')).filter(Boolean);
+  const opP = /\d\s*[+−\-×÷]\s*\d|how many|how much|total|altogether|left/.test(P);
+  if (M === 1 && opP) out.push('one step from the problem to the answer');
+  else if (M === 2 && opP && key.length === 1 && key.some(k => W[0].replace(/,/g, '').includes(k))) out.push('jumps from the picture to the answer in step 1');
+  // readability (Atomisation planner): one action verb per line, at most 8 words per line (a line is a sentence)
+  const VERB = /^(count|add|write|read|circle|draw|move|take|find|put|shade|fill|colou?r|start|stop|look|check|jump|hop|split|share|make|subtract|multiply|divide|line|compare|cross|ring|match|sort|order|round|measure|underline|exchange|carry|regroup|double|halve|try|show|use|work|say|point|tick|join|partition|swap|fold|mark)$/i;
+  W.forEach((t, i) => String(t).replace(/\bSo\b[^]*$/, '').split(/(?<=[.!?])\s+/).forEach(line => {
+    const w = line.match(/[A-Za-z]+(?:['’][a-z]+)?/g) || [];
+    if (w.length > 8) out.push(`step ${i + 1}: a line of ${w.length} words (at most 8)`);
+    const v = line.split(/[,;:]?\s+(?:and|then)\s+|;\s*/i).filter(seg => VERB.test((seg.trim().match(/^[A-Za-z]+/) || [''])[0]));
+    if (v.length >= 2) out.push(`step ${i + 1}: two actions on one line`);
+  }));
+  // word problems (Read, Circle, Draw, Write, Solve): a number sentence is written before the answer
+  const wp = (P.match(/[a-z]{3,}/g) || []).length >= 10 && (P.match(/\d[\d,.]*/g) || []).length >= 2 && /how many|how much|what is the (mass|length|total|cost|difference)|how (long|far|heavy)/.test(P) && !/says|agree|true or false|estimate|count in|shaded|jar|circle (yes|true)/.test(P);
+  if (wp && M > 1 && !W.some(t => /\d\s*[+−\-×÷]\s*\d[^=]*=/.test(t))) out.push('word problem: no number sentence (Write it) before the answer');
+  // misconception S6 (subtract the smaller digit from the larger): a column subtraction that needs an exchange shows it
+  const sub = /(\d{2,})\s*[−-]\s*(\d{2,})/.exec(P);
+  if (sub && +sub[1].slice(-1) < +sub[2].slice(-1) && +sub[1] > +sub[2] && !/exchange|regroup|borrow|trade|break|count on|count back|jump|hop|bridge|10 more|make/.test(all)) out.push('subtraction with an exchange: no exchange step (misconception S6)');
+  // the model's moves for the kind of problem
+  if (/fraction|half|halves|third|quarter|fourth|eighth|sixth/.test(P) && /shade|shaded|what fraction/.test(P)) {
+    const need = [['name the whole', /whole/], ['check the parts are equal', /equal|same size/], ['count the parts', /\bparts?\b/], ['count the shaded parts', /shaded/]];
+    need.filter(([, r]) => !r.test(all)).forEach(([n]) => out.push(`fraction: no step to ${n}`));
+  }
+  if (/<\s*,\s*>|\bcompare\b|which (is|are|one is) (the )?(greater|bigger|smaller|larger|less|more|heavier|lighter|longer|shorter|taller)|greater than or less than/.test(P)) {
+    if (!/[<>=]|greater|less|more|fewer|heavier|lighter|longer|shorter|taller/.test(W[M - 1].toLowerCase())) out.push('compare: the last step does not decide');
+    if (M < 3) out.push('compare: fewer than 3 moves (each amount, line up, decide)');
+  }
+  if (rec.vis === 'column' && /exchange|carry|regroup/.test(all)) {
+    const o = W.findIndex(t => /\bones\b/i.test(t)), tn = W.findIndex(t => /\btens\b/i.test(t));
+    if (o < 0 || (tn >= 0 && tn < o)) out.push('regrouping: the ones are not done first');
+  }
+  return out;
+}
+check.mainIdea = mainIdea; check.atoms = atoms;
+check.placeholder = placeholder; check.typeOf = typeOf;
 
 module.exports = check;

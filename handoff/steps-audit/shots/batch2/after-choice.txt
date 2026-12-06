@@ -1,0 +1,4 @@
+{"mode":"inplace","source":"guide","visual":"choice","total":3}
+1 Read the choices: a) noon, b) midnight, c) 8 in the morning.
+2 Think: 12 at night.
+3 Circle b) midnight.

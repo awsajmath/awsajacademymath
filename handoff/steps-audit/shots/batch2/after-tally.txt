@@ -1,0 +1,5 @@
+{"mode":"popup","source":"guide","visual":"tally","total":4}
+1 A gate is 5.
+2 Count on the single marks: 6.
+3 7.
+4 Write 7. So there are 7 tally marks.

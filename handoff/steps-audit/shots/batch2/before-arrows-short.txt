@@ -1,0 +1,6 @@
+{"mode":"popup","source":"guide","visual":"seq","total":5}
+1 Start at 35.
+2 35 + 5 = 40.
+3 40 + 5 = 45.
+4 What comes next? Each number is 5 more. 45 + 5 = ?
+5 45 + 5 = 50. Write 50.

@@ -1,0 +1,7 @@
+{"mode":"inplace","source":"guide","visual":"amount","total":6}
+1 Look at both wholes. Each has a shaded part.
+2 Fill the first shaded part with pieces: piece 1.
+3 Piece 2 fits.
+4 Move the same 2 pieces: they fit the second shaded part exactly.
+5 Each whole holds 4 of these parts: fourths (quarters).
+6 The same amount: =. True. So it is true: the shaded parts are the same amount.

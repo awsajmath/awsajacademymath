@@ -1,0 +1,4 @@
+{"mode":"popup","source":"guide","visual":"pic","total":3}
+1 A gate is 5.
+2 Count on the single marks: 6, 7.
+3 Write 7.

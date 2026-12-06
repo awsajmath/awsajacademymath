@@ -42,7 +42,8 @@ section.ps-playing>.ps-layer.ps-inplace{top:0;left:0;right:0;bottom:0;border-rad
 .ps-r-res{color:var(--res);border:.08em solid var(--res);border-radius:.25em;padding:0 .2em}
 .ps-r-carry{color:var(--carry);border-bottom:.1em dotted var(--carry)}
 .ps-parts{display:flex;flex-direction:column;gap:.1em}
-.ps-part{position:relative;border-left:.25em solid var(--pc,#1565C0);padding-left:.5em;margin:.1em 0}
+/* no coloured bar across the drawing (Tim, 5 Dec): the coloured bar is only beside the step list; a part's title keeps its colour */
+.ps-part{position:relative;margin:.1em 0}
 .ps-part.ps-was{opacity:.62}
 .ps-part.ps-was .ps-pt{color:var(--done)}
 .ps-pt{font:700 calc(var(--psf) * .78) Lexend,Andika,sans-serif;color:var(--pc,#1565C0)}
@@ -53,13 +54,19 @@ section.ps-playing>.ps-layer.ps-inplace{top:0;left:0;right:0;bottom:0;border-rad
 .ps-svg text{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
 .ps-svg rect+text{stroke-width:0}
 .ps-carry{font:700 calc(var(--psf) * .7)/1.1 Lexend,Andika,sans-serif;color:var(--res);border-left:.15em dashed var(--res);margin:-.4em 0 0 50%;padding:0 .4em}
-.ps-check{border-left-color:var(--res)}
 .ps-check .ps-pt{color:var(--res)}
 /* the notes: earlier ones muted, the one shown now marked (gold bar, number badge filled) */
 .ps-notes{list-style:none;margin:.3em 0 0;padding:0;display:flex;flex-direction:column;gap:.2em}
 .ps-note{display:flex;align-items:baseline;gap:.5em;padding:.25em .5em;border-radius:.3em;color:var(--done);font-size:calc(var(--psf) * .85)}
 .ps-note .ps-n{flex:none;display:inline-flex;align-items:center;justify-content:center;width:1.5em;height:1.5em;border-radius:50%;border:2px solid currentColor;font:700 .8em Lexend,sans-serif}
 .ps-note .ps-w{flex:1}
+/* what we find or decide (the main idea), above the steps */
+/* one sentence per line (one action per line) where there is room: the side column */
+.ps-layer.ps-side .ps-l{display:block}
+/* a very short single-column view has room for one line per note: the "So ..." line stays in the guide's SAY */
+@media (max-height:520px){.ps-layer:not(.ps-side) .ps-so{display:none}}
+.ps-layer.ps-side .ps-goal{position:sticky;top:0;z-index:1;background:#fff}
+.ps-goal{padding:.25em .5em;font-weight:700;color:var(--given,#1565C0);font-size:calc(var(--psf) * .85)}
 .ps-note .ps-c{flex:none;font-weight:700;color:inherit;white-space:nowrap}
 .ps-note.ps-was .ps-r-given,.ps-note.ps-was .ps-r-carry{color:inherit;text-decoration:none;border:0}
 .ps-note.ps-now{color:#111;font-size:var(--psf);background:#FFF6D6;border-left:.25em solid var(--now);animation:psIn .35s ease-out}

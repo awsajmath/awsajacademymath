@@ -1,0 +1,5 @@
+{"mode":"inplace","source":"guide","visual":"bar","total":4}
+1 Are the squares the same size?
+2 Count the equal parts in each: 4.
+3 1 shaded in each: 1 quarter and 1 quarter.
+4 Circle True.

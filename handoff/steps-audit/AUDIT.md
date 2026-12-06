@@ -68,7 +68,7 @@ be run on all lessons (see "How to run" below).
 The Steps/Regenerate/Practice buttons were not touched (branch `slide-fit-3` moves them); the changes are in step
 building and drawing.
 
-## Counts, before and after
+## Counts, before and after (batch 1)
 
 Problems audited: before 3729, after 3729 (lessons: before 161, after 161).
 Problems with at least one hit: before 3247, after 856.
@@ -174,7 +174,139 @@ After: what is left, by reason:
 | 13 | step #: runs past the Steps view | 1 |
 | 13 | step #: runs past the Steps view (#) | 1 |
 
-## What is left, and why
+## Batch 2 (6 Dec): Tim's models, the layout, checks 15 to 23
+
+All three columns below are the same 161-lesson sample (3,729 problems), audited again with the same audit script and
+`checks.js`, so the numbers compare: "main" is origin/main before this job (6e5fdaab3), "batch 1" is 3bbb085b0, and
+"batch 2" is this push. Checks 3 and 15 now also measure how much of the area the picture fills and whether it is
+centred (Tim, 5 Dec), so main's check 3 count is higher than in the batch 1 table below.
+
+Problems with at least one hit: main 3,664, batch 1 3,504, batch 2 2,960. (Checks 16 and 22 are new and strict; they
+are most of what is left.)
+
+| # | Check | Main | Batch 1 | Batch 2 |
+|---|---|---|---|---|
+| 1 | every problem has Steps | 343 | 197 | 197 |
+| 2 | every step changes the picture | 1010 | 5 | 5 |
+| 3 | the problem's own picture, at least 80% of the area | 1118 | 1176 | 294 |
+| 4 | starts at the beginning | 23 | 13 | 13 |
+| 5 | one hop / one piece per Next | 151 | 84 | 71 |
+| 6 | never the answer early | 395 | 57 | 56 |
+| 7 | sequences: predict, then fill | 47 | 4 | 4 |
+| 8 | number lines: labelled ticks, given blue, answer green | 645 | 190 | 210 |
+| 9 | shape and colour patterns | 25 | 29 | 29 |
+| 10 | art | 605 | 15 | 14 |
+| 11 | problem line: no glyph | 2040 | 39 | 39 |
+| 12 | last step fills the box with the key | 1820 | 197 | 118 |
+| 13 | fits 1366 and 1920 | 128 | 1 | 4 |
+| 14 | the guide follows each step | 0 | 0 | 0 |
+| 15 | centred and big; no thumbnail with a "?" stand-in | 46 | 18 | 14 |
+| 16 | every step shows what it says | 1722 | 1671 | 1711 |
+| 17 | comparisons end with a visual verdict | 43 | 47 | 32 |
+| 18 | the strategy the lesson teaches (4 + 4 + 4 on one line, bridging only where taught) | 45 | 46 | 9 |
+| 19 | arrows: filled heads ending on the tick | 702 | 778 | 6 |
+| 20 | placeholder runs | 653 | 361 | 279 |
+| 21 | visual mismatch (not the problem's own picture) | 764 | 732 | 729 |
+| 22 | the main idea | 2355 | 2447 | 1048 |
+| 23 | atomized | 284 | 311 | 307 |
+
+Check 8 rose by 20: equations written right to left ("10 = □ + 8") now get a number line (count on from 8 to 10)
+instead of chips; some of these lines still leave a given number black. Check 13 rose by 3 (long "So ..." lines in a
+1920 view); both are in the next batch.
+
+Checks 15 to 23 by grade (main / batch 1 / batch 2):
+
+| Grade | C15 | C16 | C17 | C18 | C19 | C20 | C21 | C22 | C23 |
+|---|---|---|---|---|---|---|---|---|---|
+| PK | 20 / 2 / 2 | 139 / 121 / 121 | 3 / 3 / 3 | 0 / 0 / 0 | 11 / 12 / 0 | 104 / 8 / 8 | 15 / 19 / 19 | 140 / 144 / 88 | 30 / 30 / 30 |
+| K | 7 / 3 / 3 | 165 / 178 / 179 | 0 / 0 / 0 | 1 / 1 / 0 | 120 / 137 / 0 | 100 / 28 / 23 | 110 / 122 / 122 | 284 / 293 / 109 | 19 / 21 / 18 |
+| G1 | 3 / 0 / 0 | 278 / 259 / 271 | 15 / 15 / 3 | 30 / 30 / 6 | 166 / 191 / 0 | 96 / 48 / 26 | 128 / 115 / 114 | 380 / 383 / 119 | 60 / 60 / 63 |
+| G2 | 4 / 5 / 1 | 282 / 280 / 293 | 9 / 9 / 1 | 13 / 14 / 2 | 121 / 137 / 2 | 83 / 59 / 34 | 127 / 109 / 107 | 378 / 389 / 138 | 37 / 46 / 43 |
+| G3 | 1 / 1 / 1 | 300 / 290 / 294 | 3 / 5 / 5 | 1 / 1 / 1 | 72 / 80 / 3 | 59 / 33 / 24 | 132 / 132 / 132 | 369 / 399 / 211 | 55 / 59 / 60 |
+| G4 | 8 / 4 / 4 | 331 / 312 / 317 | 5 / 5 / 10 | 0 / 0 / 0 | 114 / 120 / 0 | 102 / 77 / 69 | 159 / 158 / 158 | 429 / 442 / 192 | 52 / 54 / 53 |
+| G5 | 3 / 3 / 3 | 227 / 231 / 236 | 8 / 10 / 10 | 0 / 0 / 0 | 98 / 101 / 1 | 109 / 108 / 95 | 93 / 77 / 77 | 375 / 397 / 191 | 31 / 41 / 40 |
+
+### Placeholder runs (check 20) by type and grade, main and batch 2
+
+| | main | batch 2 |
+|---|---|---|
+| all runs | 653 of 3386 | 279 of 3532 |
+
+By type:
+
+| Type | Main | Batch 2 |
+|---|---|---|
+| shapes | 201 | 71 |
+| other | 121 | 54 |
+| rows, columns, arrays | 67 | 17 |
+| add or subtract | 61 | 29 |
+| groups | 57 | 16 |
+| measure | 50 | 46 |
+| parts and fractions | 44 | 21 |
+| clock | 12 | 7 |
+| money | 11 | 8 |
+| number line | 11 | 1 |
+| base-ten | 8 | 6 |
+| chart or graph | 4 | 2 |
+| tally | 4 | 0 |
+| pattern | 2 | 1 |
+
+By grade:
+
+| Grade | Main | Batch 2 |
+|---|---|---|
+| PK | 104 | 8 |
+| K | 100 | 23 |
+| G1 | 96 | 26 |
+| G2 | 83 | 34 |
+| G3 | 59 | 24 |
+| G4 | 102 | 69 |
+| G5 | 109 | 95 |
+
+### What batch 2 changed
+
+- Layout: no coloured bar across the drawing (only beside the step list); the picture fills at least 80% of the area;
+  step 1 is the problem's own picture, large and centred, and later steps draw on it.
+- Arrows: round arcs with filled heads ending on the landing tick (check 19: 778 to 6).
+- Strategy: 4 + 4 + 4 is one number line with one hop per group; a one-digit hop is split at the ten only in lessons
+  that teach bridging (check 18: 46 to 9).
+- New models drawn on the problem's own picture (see `MODELS.md`): "Are the parts the same size?" (split), rows and
+  columns (rcgrid), tally marks with a big running number, "same amount" (the same pieces fit both shaded parts),
+  compare two amounts with units (bars to scale, then the sign), choose an answer (wrong ones crossed out, the right
+  one ringed).
+- The main idea (check 22: 2447 to 1048): a goal line above the steps names what we find or decide, in the problem's
+  own words ("We find: how many tally marks?", "We decide: is it true? The shaded parts are the same amount."), and the
+  last step ends with a "So ..." line that answers in the problem's own words ("So there are 7 tally marks.", "So
+  10 = 2 + 8.", "So it is true: the shaded parts are the same amount.", "So 900 g < 1 kg.").
+- Readability: each sentence of a step on its own line in the side column (one action per line).
+- Fix: a count-on equation ("10 = □ + 8") drew the start 8 green as if it were the answer; now 8 and 10 are blue and
+  the jump +2 is the green answer.
+
+### Checks 22 and 23 (Tim, 6 Dec; Atomisation Lesson Planner V20)
+
+The checklists the generator follows are in `MODELS.md`. What the audit flags:
+
+- **22, the main idea:** a run that only computes or only describes; no goal line and a step 1 that does not name what
+  we find; a last step that does not give the answer, or gives it without tying it to the question. Left after batch 2
+  (1,048 problems): mostly last steps that give the answer in a form the "So ..." builder does not yet handle (two or
+  more answers in words, choice problems "Circle ...", "Write the time"), and runs with no goal because the problem
+  text has no question or instruction (a bare picture with a box).
+- **23, atomized:** two sums in one step; two actions on one line; a line over 8 words; a repeated step; one step from
+  problem to answer; the picture straight to the answer; a word problem with no number sentence (Read, Circle, Draw,
+  Write, Solve); a subtraction that needs an exchange with no exchange step (misconception S6); a fraction run that
+  skips the whole, equal parts, the parts or the shaded parts; a comparison that does not decide or has fewer than
+  3 moves; regrouping with the tens before the ones. Left after batch 2 (307): mostly the lessons' own steps that do
+  two sums in one step ("58 + 2 = 60, 60 + 3 = 63"), lines over 8 words, and fraction runs with no "name the whole"
+  step. These need the step words split (generator models for column, fractions and division are the next batch).
+
+### Screenshots (deviceScaleFactor 2): `shots/batch2/`
+
+`before-<name>-stepN.png` is batch 1 (3bbb085b0), `after-<name>-stepN.png` is batch 2: the first and the last step of
+each run (every step for the tally). Names: `tally`, `same-amount`, `same-size`, `quarter-yes`, `quarter-no`,
+`groups-4x4x4`, `rows-columns`, `compare-mass`, `choice`, `arrows-short`, `arrows-long`, `tim-g3-pre-1`,
+`tim-g3-ido-0`. The step lists are in the `.txt` file beside each.
+
+## What is left, and why (batch 1; see batch 2 above for what changed since)
 
 Grouped by cause, biggest first. Every hit is in `hits.csv` (phase, grade, lesson, problem, Steps kind, source, check,
 detail, prompt).

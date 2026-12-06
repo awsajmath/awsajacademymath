@@ -305,6 +305,81 @@ const VIEW = () => {
     ok(!errs.length, `${tag}: no page errors (${errs.slice(0, 3).join(' | ')})`);
     await ctx.close();
   }
+  // the Steps rules, batch 2 (job 1c, Tim 5 Dec): arrows, equal groups on one line, "same size?" on the shape, the picture fills the area
+  const ART = () => { const box = document.querySelector('.ps-layer'); if (!box) return null;
+    const svg = box.querySelector('.ps-part.ps-cur .ps-vis svg, .ps-part:last-child .ps-vis svg'), vis = svg ? svg.closest('.ps-vis') : null;
+    const hs = svg && svg.classList.contains('ps-hops') ? svg : null, ticks = hs ? [...hs.querySelectorAll('line')].filter(l => l.getAttribute('x1') === l.getAttribute('x2')).map(l => +l.getAttribute('x1')) : [];
+    const ends = hs ? [...hs.querySelectorAll('path.ps-hop')].map(e => { const m = [...(e.getAttribute('d') || '').matchAll(/(-?[\d.]+),(-?[\d.]+)/g)]; return m.length ? +m[m.length - 1][1] : NaN; }) : [];
+    let fill = 0; if (svg && vis) { const a = vis.getBoundingClientRect(), rs = [...svg.children].map(e => e.getBoundingClientRect()).filter(r => r.width > 1);
+      if (rs.length) fill = Math.max((Math.max(...rs.map(r => r.right)) - Math.min(...rs.map(r => r.left))) / a.width, (Math.max(...rs.map(r => r.bottom)) - Math.min(...rs.map(r => r.top))) / a.height); }
+    return { st: window.AwsajSteps.state(), texts: svg ? [...svg.querySelectorAll('text')].map(t => t.textContent.trim()) : [],
+      hops: ends.length, heads: hs ? hs.querySelectorAll('.ps-ah').length : 0, endOff: ends.length ? Math.max(...ends.map(x => Math.min(...ticks.map(t => Math.abs(t - x))))) : 0,
+      parts: box.querySelectorAll('.ps-part').length, carry: !!box.querySelector('.ps-carry'), thumb: !!box.querySelector('.ps-qpic'),
+      verdict: [...box.querySelectorAll('.ps-verdict')].map(t => t.textContent.trim()), fill,
+      filled: [...box.querySelectorAll('.ps-q .ps-abox.ps-filled')].map(b => b.textContent.replace(/\s/g, '')) }; };
+  const runIn = async (slug, q) => {
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); const errs = [];
+    p.on('pageerror', e => errs.push(e.message));
+    await p.goto(`http://127.0.0.1:${PORT}/lessons/${slug}/index.html`, { waitUntil: 'load' });
+    await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 30000 });
+    await p.evaluate(q => { const e = document.querySelector(`[data-q="${q}"]`), s = e && e.closest('section'), i = window.AwsajPlayer.slides.indexOf(s); if (i >= 0) window.AwsajPlayer.nav.go(i); }, q); await wait(400);
+    const v = [];
+    if (await p.evaluate(q => window.AwsajSteps.open(q), q) === true) {
+      await wait(400); const M = (await p.evaluate(ART)).st.total;
+      for (let k = 0; k < M; k++) { v.push(await p.evaluate(ART)); await p.evaluate(() => window.AwsajSteps.next()); await wait(120); }
+    }
+    await ctx.close(); return { v, errs };
+  };
+  {
+    // arrows: a filled head on every hop, each arrow ends on its tick
+    let { v, errs } = await runIn('g3-represent-numbers-to-1000', 'warm-1'), L = v[v.length - 1];
+    ok(L && L.hops >= 3 && L.heads >= L.hops, `arrows: every hop has a filled arrowhead (${L && L.heads} heads, ${L && L.hops} hops)`);
+    ok(L && L.endOff <= 2, `arrows: every arrow ends on its tick (${L && L.endOff})`);
+    ok(!errs.length, `arrows: no page errors (${errs.slice(0, 3).join(' | ')})`);
+    // "4 + 4 + 4 =": one number line from 0, one + 4 hop per group, no parts and no "carry down", 12 at the end
+    ({ v, errs } = await runIn('g2-partition-a-rectangle-into-rows-and-columns-of-squares', 'pre-1')); L = v[v.length - 1];
+    ok(L && v.every(x => x.parts <= 1 && !x.carry), `4 + 4 + 4: one number line, no Part 2 and no "carry down" (${v.map(x => x.parts)})`);
+    ok(L && L.texts.filter(t => /^\+\s?4$/.test(t)).length === 3 && ['0', '4', '8', '12'].every(n => L.texts.includes(n)) && !L.texts.includes('10'), `4 + 4 + 4: three + 4 hops landing on 4, 8, 12, no bridge through 10 (${L && L.texts.join(' ')})`);
+    ok(L && L.filled.join() === '12', `4 + 4 + 4: the last step writes 12 (${L && L.filled})`);
+    ok(!errs.length, `4 + 4 + 4: no page errors (${errs.slice(0, 3).join(' | ')})`);
+    // "Are the parts the same size?": the shape itself, big; the thin part, the wide part, side by side with ≠, then No
+    ({ v, errs } = await runIn('g2-partition-a-rectangle-into-rows-and-columns-of-squares', 'pre-2')); L = v[v.length - 1];
+    ok(v.length >= 4 && v.every(x => x.st.visual === 'split' && !x.thumb), `same size?: the shape in the middle, no thumbnail (${v.map(x => x.st.visual)})`);
+    ok(v.length >= 4 && v[1].texts.includes('thin') && v[2].texts.includes('wide'), `same size?: the thin part, then the wide part, each in its own step`);
+    ok(v.some(x => x.verdict.includes('≠')) && L.texts.includes('No') && /\bNo\b/.test(L.st.steps[L.st.steps.length - 1]), `same size?: side by side with a big ≠, then No`);
+    ok(v.length && Math.max(...v.map(x => x.fill)) >= 0.8, `same size?: the drawing fills the Steps area (${v.map(x => x.fill.toFixed(2))})`);
+    ok(!errs.length, `same size?: no page errors (${errs.slice(0, 3).join(' | ')})`);
+    ({ v, errs } = await runIn('g1-recognise-a-quarter', 'ido-2')); L = v[v.length - 1];
+    ok(L && L.st.visual === 'split' && v.some(x => x.verdict.includes('=')) && L.texts.includes('Yes'), `a quarter?: 4 equal parts side by side with =, then Yes`);
+    ({ v, errs } = await runIn('g1-recognise-a-quarter', 'wedo-1')); L = v[v.length - 1];
+    ok(L && L.st.visual === 'split' && v.some(x => x.verdict.some(t => /≠/.test(t))) && L.texts.includes('No'), `a quarter?: 5 parts ≠ 4 parts, then No`);
+    // tally marks: the card's own marks, a gate of 5, then each single mark, a big running number, 7 at the end
+    ({ v, errs } = await runIn('g2-partition-a-rectangle-into-rows-and-columns-of-squares', 'warm-1')); L = v[v.length - 1];
+    ok(v.length >= 3 && v.every(x => x.st.visual === 'tally'), `tally: drawn on the card's own tally marks (${v.map(x => x.st.visual)})`);
+    ok(v.length >= 3 && v[0].texts.includes('= 5') && v[1].texts.includes('= 6') && L.texts.includes('= 7') && L.filled.join() === '7', `tally: the big number goes 5, 6, 7 and 7 is written (${v.map(x => x.texts.filter(t => /^=/.test(t)).join()).join(' / ')})`);
+    ok(!errs.length, `tally: no page errors (${errs.slice(0, 3).join(' | ')})`);
+    // rows and columns: each line drawn one per Next on the card's rectangle, the rows counted, every square numbered
+    ({ v, errs } = await runIn('g2-partition-a-rectangle-into-rows-and-columns-of-squares', 'wedo-3')); L = v[v.length - 1];
+    ok(v.length >= 5 && v.every(x => x.st.visual === 'rcgrid') && /^Draw line 1/.test(v[0].st.steps[0]), `rows and columns: one line per Next on the card's rectangle (${v.length && v[0].st.steps.slice(0, 3).join(' / ')})`);
+    ok(L && ['1', '2', '3', '4', '5', '6', '7', '8'].every(n => L.texts.includes(n)) && L.filled.join() === '8', `rows and columns: every square numbered, 8 written`);
+    // compare two amounts: two bars to scale, one unit, a big sign
+    ({ v, errs } = await runIn('g2-compare-mass', 'exit-0')); L = v[v.length - 1];
+    ok(L && L.st.visual === 'cmp' && v.some(x => x.texts.some(t => /1,000 g/.test(t))) && L.verdict.join() === '<' && L.filled.join() === '<', `compare: 900 g and 1 kg in grams, a big < written (${L && L.verdict})`);
+    // a choice problem with no picture: the choices big, a wrong one crossed out, the right one ringed
+    ({ v, errs } = await runIn('g1-hours-in-a-day', 'wedo-0')); L = v[v.length - 1];
+    ok(L && L.st.visual === 'choice' && L.texts.includes('b) midnight') && /Circle b\) midnight/.test(L.st.steps[L.st.steps.length - 1]), `choice: the choices drawn, b) midnight circled`);
+    // the same amount: the same pieces fill both shaded parts exactly, = and True
+    ({ v, errs } = await runIn('g2-understand-the-whole', 'wedo-2')); L = v[v.length - 1];
+    ok(L && v.every(x => x.st.visual === 'amount' && !x.thumb) && L.verdict.join() === '=' && L.texts.includes('True'), `same amount: both wholes big, the same pieces fit both, = and True (${v.map(x => x.st.visual)})`);
+    ok(!errs.length, `same amount: no page errors (${errs.slice(0, 3).join(' | ')})`);
+    // the main idea (C22): the run names what we decide, and the last step answers in the problem's own words
+    ok(L && /^We decide: is it true\? The shaded parts are the same amount/.test(L.st.goal || '') && /So it is true: the shaded parts are the same amount\.$/.test(L.st.steps[L.st.steps.length - 1]), `main idea: the goal, then "So it is true: ..." (${L && L.st.goal} / ${L && L.st.steps[L.st.steps.length - 1]})`);
+    ({ v, errs } = await runIn('g2-partition-a-rectangle-into-rows-and-columns-of-squares', 'pre-1')); L = v[v.length - 1];
+    ok(L && L.st.goal === 'We find: 4 + 4 + 4 = ?' && /So 4 \+ 4 \+ 4 = 12\.$/.test(L.st.steps[L.st.steps.length - 1]), `main idea: "We find: 4 + 4 + 4 = ?", then "So 4 + 4 + 4 = 12." (${L && L.st.goal} / ${L && L.st.steps[L.st.steps.length - 1]})`);
+    // the picture fills the drawing area (at least 80% of its width or height) on Tim's three examples
+    for (const q of ['warm-1', 'pre-1', 'ido-0']) { ({ v } = await runIn('g3-represent-numbers-to-1000', q)); L = v[v.length - 1];
+      ok(L && L.fill >= 0.8, `picture fill: g3 ${q} uses ${L && L.fill.toFixed(2)} of the drawing area (at least 0.8)`); }
+  }
   await b.close();
   console.log(`probsteps: ${passes} passed, ${fails} failed`);
   process.exit(fails ? 1 : 0);

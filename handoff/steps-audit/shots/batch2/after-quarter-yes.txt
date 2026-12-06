@@ -1,0 +1,4 @@
+{"mode":"inplace","source":"guide","visual":"split","total":3}
+1 Look at each part: 4 parts.
+2 Side by side: all 4 parts are the same size.
+3 The parts are equal. Yes. So: does this show a quarter? Yes.

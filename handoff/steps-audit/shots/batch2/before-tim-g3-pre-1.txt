@@ -1,0 +1,6 @@
+{"mode":"popup","source":"guide","visual":"b10","total":5}
+1 Count the hundreds. 100.
+2 200.
+3 300.
+4 400. 4 hundreds.
+5 The number is 400. Write 400.
