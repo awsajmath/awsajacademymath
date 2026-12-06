@@ -1901,10 +1901,16 @@
     const pg = sheetPages[i], fr = pg && pg.el.querySelector('.hframe'), d = fr && fr.contentDocument;
     const page = d && d.querySelector('.page'); if (!page) return;
     const pr = page.getBoundingClientRect(); if (!pr.height || !pr.width) return;
+    // the map is in shares of the sheet page's box (pg.el: the frame, sheetSpotAt), so each problem is measured where it
+    // shows on screen: the frame's scale and offset inside pg.el (Tim, 6 Dec: the K Homework Q6 frame sat ~30 px low)
+    const ir = fr.getBoundingClientRect(), hr = pg.el.getBoundingClientRect(), k = fr.offsetWidth ? ir.width / fr.offsetWidth : 0;
+    const out = k && hr.width && hr.height;
     let moved = false;
     page.querySelectorAll('[data-q]').forEach(el => {
       const r = el.getBoundingClientRect(); if (!r.height) return;
-      const q = el.dataset.q, v = { t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width };
+      const q = el.dataset.q, v = out
+        ? { t: (ir.top + r.top * k - hr.top) / hr.height, b: (ir.top + r.bottom * k - hr.top) / hr.height, l: (ir.left + r.left * k - hr.left) / hr.width, r: (ir.left + r.right * k - hr.left) / hr.width }
+        : { t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width };
       let m = SMAP.find(x => x.p === i && x.q === q && !x._seen) || SMAP.find(x => x.q === q && !x._seen && !x._html);
       if (!m) { m = { q, p: i }; SMAP.push(m); }
       m._seen = true;
