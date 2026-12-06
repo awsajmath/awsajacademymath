@@ -84,6 +84,32 @@ async function load(p, url, si) {
     }
     ok(tested >= 3 && tested >= Math.min(qs.length, 8) - 2, `${url}: PDF view taps tested on ${tested} problems, the first included`);
   }
+  // Focus toggles: a press focuses (shown pressed), a second press goes back to the normal view
+  {
+    await load(p, `lessons/${LESSONS[0]}/index.html?layout=aplus`);
+    const wi = await p.evaluate(() => window.AwsajPlayer.slides.findIndex(s => s.dataset.sec === 'Warm-up' && s.querySelectorAll('.w4grid .wcell').length > 1));
+    await p.evaluate(i => window.AwsajPlayer.nav.go(i), wi); await p.waitForTimeout(1200);
+    const st = () => p.evaluate(() => ({ foc: document.getElementById('stage').classList.contains('ap-focus'), pr: (document.querySelector('#apCam [data-cell="1"]') || {}).getAttribute ? document.querySelector('#apCam [data-cell="1"]').getAttribute('aria-pressed') : null }));
+    await p.click('#apCam [data-cell="1"]'); await p.waitForTimeout(900); const a = await st();
+    ok(a.foc && a.pr === 'true', `slides: Focus box 2 focuses it and shows pressed ${JSON.stringify(a)}`);
+    await p.click('#apCam [data-cell="1"]'); await p.waitForTimeout(900); const b2 = await st();
+    ok(!b2.foc && b2.pr === 'false', `slides: a second press goes back to the whole slide ${JSON.stringify(b2)}`);
+    for (const how of ['button', 'tap']) {
+      await load(p, 'lessons/g3-understand-the-whole/index.html?layout=aplus', 1); await p.evaluate(() => window.AwsajPlayer.setMode('sheet')); await p.waitForTimeout(3000);
+      const cam = () => p.evaluate(() => { const c = document.querySelector('#sheet .ap-cam') || document.querySelector('#sheet > div'), m = getComputedStyle(c).transform.match(/matrix\(([^,]+)/);
+        const f = document.querySelector('#apCam [data-cam="focus"]'); return { s: m ? +m[1] : 1, pr: f && f.getAttribute('aria-pressed') }; });
+      const s0 = await cam();
+      if (how === 'button') await p.click('#apCam [data-cam="focus"]');
+      else { const pt = await p.evaluate(() => { const f = document.querySelector('#sheet iframe.hframe'), fr = f.getBoundingClientRect(), e = [...f.contentDocument.querySelectorAll('[data-q]')][1], r = e.getBoundingClientRect(), k = fr.width / f.offsetWidth;
+          return { x: fr.left + (r.left + r.width * 0.3) * k, y: fr.top + (r.top + Math.min(r.height * 0.5, 25)) * k }; }); await p.mouse.click(pt.x, pt.y); }
+      await p.waitForTimeout(1100); const s1 = await cam();
+      ok(s1.s > s0.s * 1.3 && s1.pr === 'true' && s0.pr === 'false', `PDF view (${how}): focuses the problem and the Focus button shows pressed (${s0.s.toFixed(2)} ${s0.pr} -> ${s1.s.toFixed(2)} ${s1.pr})`);
+      await p.click('#apCam [data-cam="focus"]'); await p.waitForTimeout(1100); const s2 = await cam();
+      ok(Math.abs(s2.s - s0.s) < 0.05 && s2.pr === 'false', `PDF view (${how}): a second press on Focus goes back to the whole page (${s2.s.toFixed(2)} ${s2.pr})`);
+      await p.click('#apCam [data-cam="focus"]'); await p.waitForTimeout(1100); const s3 = await cam();
+      ok(s3.s > s0.s * 1.3 && s3.pr === 'true', `PDF view (${how}): a third press focuses again (${s3.s.toFixed(2)})`);
+    }
+  }
   ok(!errs.length, `no page errors (${errs.slice(0, 3).join(' | ')})`);
   await b.close();
   console.log(`bigview: ${passes} passed, ${fails} failed`);
