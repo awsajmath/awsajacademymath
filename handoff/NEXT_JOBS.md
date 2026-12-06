@@ -125,7 +125,7 @@ Start from near zero. Add these strands to coverage.py, build generators, same m
 ## Usage caps (Tim, 6 Dec)
 
 - Weekly: never over 70%. At 46% on 6 Dec with 64% of the 5-hour window used.
-- 5-hour window: from the next window on, use at most 60% of each window.
+- 5-hour window: the 6 Dec window (until about 05:00 UTC) may go to 90%. From the next window on, use at most 60% of each window.
 - Plan for the next windows:
   1. Merge the nearly-done jobs: batch-6dec, regen-check, assess-space-2, papers-fix-3.
   2. Mockups for Tim.
