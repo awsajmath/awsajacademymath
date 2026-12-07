@@ -226,3 +226,9 @@ Whenever a bug or problem is found, fix the root cause. Then SPOT-CHECK the same
 - every grade, PK4 to G5, and intervention;
 - every form: lesson slides, the sheet/PDF view, papers (warm-up, practice, homework, exit), assessments and keys, the big view, the Guide, and Steps.
 Spot-check a sample from each grade and each form (not only the example Tim showed). Report what was checked and the counts before and after. Keep any scan tool in lessons/_kit/handoff/team/tests/ so it can be re-run.
+
+### Answer keys: re-render all to the student plan (found 6 Dec by keys-fit-2)
+- Of 642 assessment keys, 303 still have the taller header (" · ANSWER KEY" in the title) and 172 have blocks that don't match the student page plan. Scan: tests/key_plan_scan.py.
+- Fix: run assessment_space.py --pdf on each (about 20 s each). This gives the red "Answer key" pill on the subtitle line plus match_student. Only 2 keys have it so far (on main e1b1444e4).
+
+> **7 Dec: see handoff/NEXT_SESSION.md for the current job list and how to run it.**
