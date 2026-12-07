@@ -609,3 +609,7 @@ Whenever a bug or problem is found, fix the root cause. Then SPOT-CHECK the same
 - every form: lesson slides, the sheet/PDF view, papers (warm-up, practice, homework, exit), assessments and keys, the big view, the Guide, and Steps.
 Spot-check a sample from each grade and each form (not only the example Tim showed). Report what was checked and the counts before and after. Keep any scan tool in lessons/_kit/handoff/team/tests/ so it can be re-run.
 - Word-problem vocabulary lines such as 'Less means take away.', 'Difference: take away.' and '135 fewer: subtract.' are GOOD vocabulary instruction. Keep them (Tim, 6 Dec). 'No key-word tricks' does not mean removing these.
+
+## Concrete and visual in every K-3 problem; materials list (Tim, 7 Dec)
+- K to G3: the concrete step (manipulatives) and the visual step (picture, bar model, number line) are part of the normal progression of every problem (concrete, pictorial, abstract), not an optional support. Mockups first. PLAN.md L6.
+- Every lesson has a materials list (what the teacher must prepare, with amounts), opening near the front of the lesson: the Today screen, a pop-up at the start of the lesson, or similar. Mockups first. PLAN.md M9.

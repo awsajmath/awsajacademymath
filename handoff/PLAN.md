@@ -27,13 +27,16 @@ How to run it:
 - [ ] M7. G5 picture fixes (same route as G3/G4: source changes onto main, re-render, realign guide3) plus the shared picture patterns.
 - [ ] M8. The 1d-2 Learn slides job.
 
+- [ ] M9. Materials list for every lesson (Tim, 7 Dec): the specific materials the teacher must prepare (manipulatives with amounts per group, e.g. "base 10 rods: 10 per pair"; printed papers; tools; whiteboards). Built from the lesson's slides, guide, papers and tool data, checked by hand per grade. Shown near the front of the lesson: a "Materials" button on the Today screen lesson card and a pop-up at the start of the lesson (also on the lesson row and in the print pack). Ask Tim to pick the place from 2 or 3 quick mockups first.
+
 ## Large (a day or more each)
 - [ ] L1. Word-problem bank G1-G5 (NEXT_SESSION job 2): by schema (Put together / Take away / Compare / Equal groups / Times as many), Qatari names and settings, Read, Circle, Draw, Write, Solve; connect to Regenerate and Practice. Can run alongside L2.
 - [ ] L2. Regeneration coverage, number strands, 44% to 80%+ (NEXT_SESSION job 1, 4 agents, one per strand); fix the `{grade}`-only params gap; True/False follows the lesson's Yes/No wording.
 - [ ] L3. Word problems for G1 and G3, the same rewrite as G2 (branch rewrite-wordprob was the model).
 - [ ] L4. Regeneration coverage, other strands from near zero: measurement, geometry, time, money, statistics (NEXT_SESSION job 3).
 - [ ] L5. Steps full pass, G1-G3 first, plus the new Steps models (NEXT_SESSION job 4). WAITS FOR TIM'S GO: ask first.
-- [ ] L6. Help pages for each tool and page: last, when the pages are final.
+- [ ] L6. K-3 concrete and visual support inside every problem (Tim, 7 Dec): for K, G1, G2 and G3 the concrete step (manipulatives: counters, cubes, base 10, ten frames, bead strings, fraction pieces) and the visual step (picture, bar model, number line) are part of the normal progression of EACH problem, not an extra support option: concrete, then pictorial, then abstract, in the slides, the Steps and the guide SAY/ASK/LOOK lines. Start with 2 or 3 mockups on one G1 and one G3 problem for Tim, then roll out grade by grade (K, G1, G2, G3). Links with M9 (the materials list must list what these steps use) and with L5 (Steps).
+- [ ] L7. Help pages for each tool and page: last, when the pages are final.
 
 ## Needs Tim (no job until he decides)
 - Ops-algebra review (handoff/ops-algebra-strand/review/review.pdf), then the strand items build.
