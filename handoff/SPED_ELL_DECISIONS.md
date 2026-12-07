@@ -613,3 +613,4 @@ Spot-check a sample from each grade and each form (not only the example Tim show
 ## Concrete and visual in every K-3 problem; materials list (Tim, 7 Dec)
 - K to G3: the concrete step (manipulatives) and the visual step (picture, bar model, number line) are part of the normal progression of every problem (concrete, pictorial, abstract), not an optional support. Mockups first. PLAN.md L6.
 - Every lesson has a materials list (what the teacher must prepare, with amounts), opening near the front of the lesson: the Today screen, a pop-up at the start of the lesson, or similar. Mockups first. PLAN.md M9.
+- Keep the teacher wording mostly as is; add the concrete and visual steps in front of it. The default flow is concrete, then visual, then abstract/written; teachers can skip straight to the abstract step if they want (Tim, 7 Dec).
