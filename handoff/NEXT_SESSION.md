@@ -1,5 +1,7 @@
 # Next session: coordinator handoff (written 7 Dec 2026)
 
+**Job order: follow handoff/PLAN.md (smallest to largest, all jobs in one list). This file keeps the details, rules, tests and merge steps.**
+
 Read this first. It replaces the "what's next" parts of `handoff/NEXT_JOBS.md`. All teaching decisions are in `handoff/SPED_ELL_DECISIONS.md`. The repo guide is `lessons/HANDOFF.md`. The pedagogy source is `handoff/pedagogy/Atomisation_Lesson_Planner_V20.md`: follow its pedagogy, not its lesson make-up.
 
 ## Who and how

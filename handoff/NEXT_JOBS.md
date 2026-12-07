@@ -1,3 +1,5 @@
+**REPLACED (7 Dec): the job order is now handoff/PLAN.md. Kept for history only.**
+
 # Next jobs (written 5 Dec, for later this week)
 
 Run one session at a time, in this order. Start each as a NEW session with **awsajmath/awsajacademymath** as its source (old sessions cannot attach it). Paste the "Prompt" block as the first message.
