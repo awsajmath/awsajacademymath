@@ -76,8 +76,13 @@
     const css = sec.style.cssText;
     sec.style.cssText = css + ';display:block!important;visibility:hidden!important';
     const v = bar.offsetTop + bar.offsetHeight; sec.style.cssText = css;
-    return v || 20;
+    if (v) return v;
+    // the whole stage is hidden (the lesson opened in the PDF view): no layout to measure, so read the bar's own CSS
+    // (Tim, 6 Dec: on "Explore length" the I can line then sat on the first vocab card, its room reserved for a 20 px bar)
+    const cb = getComputedStyle(bar), cs = getComputedStyle(sec);
+    return (parseFloat(cs.paddingTop) || 0) + (parseFloat(cb.marginTop) || 0) + (parseFloat(cb.height) || 0) || 20;
   }
+  const topFor = bb => (icanOn ? bb + GEO.gap + GEO.ican + 8 : bb + 14) + 'px';
   // every slide that takes stems leaves their room (set before it is filled, so the fill counts it)
   function reserve() {
     (P.slides || []).forEach(sec => {
@@ -85,7 +90,7 @@
       sec.classList.toggle('st', !!u);
       if (!u) { sec.style.removeProperty('--st-top'); sec.style.removeProperty('--st-bot'); return; }
       const bb = barBottom(sec);
-      sec.style.setProperty('--st-top', (icanOn ? bb + GEO.gap + GEO.ican + 8 : bb + 14) + 'px');     // off: the fill's own top / bottom
+      sec.style.setProperty('--st-top', topFor(bb));     // off: the fill's own top / bottom
       sec.style.setProperty('--st-bot', (sayOn ? GEO.sayB + GEO.sayH + 12 : 14) + 'px');
     });
   }
@@ -94,6 +99,9 @@
     const sec = secOn(), mode = P && P.nav ? P.nav.mode() : 'slides';
     if (!on || mode !== 'slides' || !usable(sec)) { layer.hidden = true; return; }
     const bb = barBottom(sec);
+    // the room is the line's own: if it was set aside for another bar height (measured while the slides were hidden),
+    // set it again from the bar as drawn and fill the slide again, so the content starts below the line
+    if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-top') !== topFor(bb)) { sec.style.setProperty('--st-top', topFor(bb)); try { P.show(cur()); } catch (e) { } }
     const side = sec.querySelector(':scope > .badge.pb') ? 110 : 50;
     const ic = ican(), st = ellStem(cur(), P.pick ? P.pick() : -1);
     layer.hidden = false;
