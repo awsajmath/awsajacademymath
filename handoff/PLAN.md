@@ -10,6 +10,7 @@ How to run it:
 - When a job is merged, cross it out here, one by one: change "- [ ] S1. text" to "- [x] ~~S1. text~~ (merged <commit>, <date>)", then push.
 
 ## Small (minutes to an hour each)
+- [ ] S0. FIRST: K-3 concrete/visual/abstract audit, report only (no site changes). Read the K, G1, G2 and G3 lessons (slides, guide SAY/ASK/LOOK, papers, Steps data) and write handoff/cpa-audit/REPORT.md for Tim: per grade and per domain/lesson type, which problems get concrete + visual + abstract and which get visual + abstract only (numbers too large or topic not suited), which manipulatives (drawn style), where concrete stops being useful, how the added steps fit in front of the existing teacher wording (kept mostly as is, with a skip-to-abstract control), what each grade adds to the materials list (M9), and your recommendation with examples (2 or 3 per grade). Then discuss with Tim before L6 starts. See L6 and SPED_ELL_DECISIONS.md "Concrete and visual in every K-3 problem".
 - [ ] S1. Test branch `pen-rail-44` (44 px touch targets on the pen rail and panel row); show Tim; merge if he agrees.
 - [ ] S2. Ask Tim: is the Feedback corner button OK on Learn slides (takes ~60 px) and on PDF-only sheet pages (sits over the header)? Fix if not.
 - [ ] S3. K extra page `lessons/k-add-or-subtract-1-or-2/extra.html` page 1: card 2 runs past the right margin. Fix at the source, re-print.
