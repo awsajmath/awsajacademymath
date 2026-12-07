@@ -7,7 +7,7 @@ How to run it:
 - Every job: its own branch from origin/main; merge only after the full test list in NEXT_SESSION.md passes ON THE MERGE; show Tim screenshots before anything visual goes live; write handoff/<job>/STATUS.md.
 - Rules: never commit lessons/index.json; never touch lessons/tests/strand-measurement; "assessment" and "instructional assistant"; no em dashes; keep vocabulary lines like "Difference: take away."
 - Usage: stop starting new jobs at about 15% usage left; finish, merge and update this file.
-- When a job is merged, tick it here ([x]) with the commit and push.
+- When a job is merged, cross it out here, one by one: change "- [ ] S1. text" to "- [x] ~~S1. text~~ (merged <commit>, <date>)", then push.
 
 ## Small (minutes to an hour each)
 - [ ] S1. Test branch `pen-rail-44` (44 px touch targets on the pen rail and panel row); show Tim; merge if he agrees.
