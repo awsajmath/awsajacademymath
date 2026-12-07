@@ -83,6 +83,14 @@
   function get(host, q, kind) {
     let el = [...host.children].find(x => x.classList && x.classList.contains('pm') && x.dataset.q === q);
     if (el) return el;
+    // a corner button this file put there by itself (cover(): Feedback only) becomes the problem's own
+    el = [...host.children].find(x => x.classList && x.classList.contains('pm') && x._auto);
+    if (el) {
+      el._auto = false; el.dataset.q = q; el.classList.remove('pm-auto', 'pm-' + el._kind); el.classList.add('pm-' + kind);
+      host.classList.remove('pm-host-' + el._kind); host.classList.add('pm-host', 'pm-host-' + kind); el._kind = kind;
+      if (kind !== 'slide') el.style.top = '';
+      return el;
+    }
     el = make(q, kind, host);
     host.appendChild(el);
     host.classList.add('pm-host', 'pm-host-' + kind);
@@ -118,6 +126,8 @@
   function feedbackOn(el) {
     add(el, 'feedback', () => {
       const pp = P || window.AwsajPlayer; if (!pp || !pp.feedback) return;
+      if (el._auto === 'page') { try { pp.feedback({ type: 'slide' }); } catch (e) { } return; }      // a slide (or page) with no single problem
+      if (el._auto && el._prob) { try { pp.feedback({ type: 'problem', problem: el._prob }); } catch (e) { } return; }
       let pr = null; try { pr = pp.probOf ? pp.probOf(el.dataset.q) : null; } catch (e) { }
       const GP = (window.LESSON || {}).guideProblems || {}, g = GP[el.dataset.q] || {};
       pr = pr || { key: el.dataset.q, label: g.label || el.dataset.q, text: String(g.intro || '').replace(/<[^>]+>/g, '').slice(0, 240) };
@@ -180,16 +190,46 @@
     if (v && root.classList.contains('stems') && sec.classList.contains('st')) return v;
     const b = sec.querySelector(':scope > .bar'); return b ? b.offsetTop + b.offsetHeight + 14 : 40;
   }
+  /* Options everywhere (Tim, 6 Dec): every problem gets its corner button with Feedback even when nothing else (Steps,
+     Easier ...) fills it, and a slide with no single problem (title, Learn, vocab, I CAN, rule, answer slides) gets one
+     slide-level corner button with Feedback on the slide, in its bottom-right corner (pm-page: the slide's content does
+     not make room for it). A problem's own menu, made later by regenbtns.js / probsteps.js / warmans.js / paper.js,
+     takes this one over (get()). lessons/_kit/handoff/team/tests/options_scan.js checks it. */
+  const PROBS = '.w4grid > .wcell, .cgrid > .ccell, .egrid > .ecell, .ylist > li';
+  const txt = e => String(e.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 240);
+  function cover(sec, i) {
+    if (!sec) return false;
+    const bar = (sec.querySelector(':scope > .bar') || {}).textContent || '', ans = !!sec.querySelector('.aval, .ylist.ans') || /answers/i.test(bar);
+    let made = false;
+    const auto = (host, q, kind, how, prob) => { if ([...host.children].some(x => x.classList && x.classList.contains('pm'))) return;
+      const el = get(host, q, kind); el._auto = how; el._prob = prob || null; el.classList.add('pm-auto'); made = true; };
+    const cells = ans ? [] : [...sec.querySelectorAll(PROBS)].filter(x => !x.closest('template, .ylist.ans'));
+    const name = sec.dataset.sec || 'Slide';
+    cells.forEach((c, k) => auto(c, `auto-${i}-${k}`, c.tagName === 'LI' ? 'row' : 'cell', 'problem', { key: `slide-${i + 1}-${k + 1}`, label: `${name} · problem ${k + 1} (slide ${i + 1})`, text: txt(c) }));
+    if (!cells.length) {
+      const one = !ans && (sec.querySelector(':scope > .badge.pb') || sec.classList.contains('pp-q') || sec.dataset.sec === 'Question');
+      if (one) auto(sec, `auto-${i}`, 'slide', 'problem', { key: sec.dataset.q || `slide-${i + 1}`, label: `${name} (slide ${i + 1})`, text: txt(sec) });
+      else if (!sec.querySelector('.pm')) auto(sec, `page-${i}`, 'page', 'page');
+    }
+    return made;
+  }
   let refitT = 0;
   function layout() {
     if (!P || !P.nav || !on || P.nav.mode() !== 'slides') return;
     const sec = P.slides[P.nav.cur()]; if (!sec) return;
-    let changed = false;
+    let changed = cover(sec, P.nav.cur());
     sec.querySelectorAll('.pm:not(.pm-sheet)').forEach(el => {
       if (!el.offsetParent) return;
       if (size(el)) changed = true;
       const host = el._host || el.parentElement;
       if (el._kind === 'slide') { const t = slideTop(sec) + 'px'; if (el.style.top !== t) { el.style.top = t; changed = true; } }
+      else if (el._kind === 'page' && host) {
+        // the slide's content keeps clear of the bottom-right button (--pmh, in the slide's own px)
+        const k = scaleOf(host), hr = host.getBoundingClientRect(), r = el.getBoundingClientRect();
+        if (!k || !r.width) return;
+        const h = Math.round((hr.bottom - r.top) / k + 6), h0 = parseFloat(host.style.getPropertyValue('--pmh')) || 0;
+        if (Math.abs(h - h0) > 2) { host.style.setProperty('--pmh', h + 'px'); changed = true; }
+      }
       else if (el._kind === 'cell' && host) {
         // the box's content keeps clear of the corner button (--pmw, in the box's own px)
         const k = scaleOf(host), hr = host.getBoundingClientRect(), r = el.getBoundingClientRect();
@@ -253,6 +293,18 @@
         }
       }
       if (fo && document.activeElement !== fo) { try { fo.focus({ preventScroll: true }); } catch (x) { } }
+    });
+    // a page with no problem on it (a PDF-only sheet, an assessment's PDF, a cover page): Feedback on the page, in its
+    // top-right corner (Options everywhere, Tim 6 Dec)
+    pages.forEach((pg, i) => {
+      if (!pg || !pg.el || map.some(e => e.p === i)) return;
+      let el = sheetMenus.get('page-' + i);
+      if (!el) { el = make('page-' + i, 'sheet', null); el._auto = 'page'; el.classList.add('pm-auto'); sheetMenus.set('page-' + i, el); feedbackOn(el); }
+      el._page = i;
+      if (el.classList.contains('open')) return;
+      if (el.parentElement !== pg.el) pg.el.appendChild(el);
+      el.classList.remove('pm-out'); el.style.left = ''; el.style.top = '4px'; el.style.right = '4px';
+      size(el);
     });
     // beside the page: in the order of their problems, never on top of each other
     outs.sort((a, b) => a._top - b._top); let y = -1e9;

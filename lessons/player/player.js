@@ -558,7 +558,7 @@
   // the left edge (slide px) of the button column of a one-problem slide (Steps, Regenerate), or 0
   function btnCol(sec) {
     let x = 0;
-    sec.querySelectorAll(':scope > .pm').forEach(c => { if (getComputedStyle(c).display === 'none') return;
+    sec.querySelectorAll(':scope > .pm:not(.pm-page)').forEach(c => { if (getComputedStyle(c).display === 'none') return;
       const r = slideRect(c); if (r.w > 1 && r.x > 800) x = x ? Math.min(x, r.x) : r.x; });
     return x;
   }

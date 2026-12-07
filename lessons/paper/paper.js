@@ -639,7 +639,8 @@
     // the Sheet view and Print: the paper's PDF when it has one; otherwise the printable paper (or key) this player builds
     // from the same file (print view below; the URL ends in sheet.html so the player treats it as an HTML sheet)
     const pf = isKey ? F.key || F.paper : F.paper;
-    if (/\.pdf$/i.test(pf || '')) L.sheet = site(pf);
+    // a test folder's file names are relative to lessons/tests/ (as in paperCells); the Sheet view showed "Missing PDF"
+    if (/\.pdf$/i.test(pf || '')) L.sheet = site(/^(\/?lessons\/|https?:)/.test(pf) ? pf : 'lessons/tests/' + pf);
     else L.sheet = L.sheetHtml = printUrl(srcPath, F, isKey);
     // the page, written the way a lesson page is: the slides, window.LESSON, then the player's scripts in order (tools.js
     // adds its own scripts with document.write, so they must be parsed, not inserted)

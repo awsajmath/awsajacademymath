@@ -72,13 +72,13 @@ const MEASURE = sel => {
       const S = window.AwsajPlayer.slides, cl = [...document.querySelectorAll('#stage .pm')].filter(c => / same /.test(' ' + c.dataset.items + ' '));
       return { want: ms.map(m => ({ q: QK[m[0]] + '-' + m[1], hide: m[4] || '' })), have: cl.map(c => c.dataset.q),
         slides: [...new Set(cl.map(c => S.indexOf(c.closest('section'))))],
-        onAnswers: [...document.querySelectorAll('#stage .pm')].filter(c => c.closest('section').querySelector('.aval, .ylist.ans') || /Title|Learn/.test(c.closest('section').dataset.sec)).length,
+        onAnswers: [...document.querySelectorAll('#stage .pm')].filter(c => (c.closest('section').querySelector('.aval, .ylist.ans') || /Title|Learn/.test(c.closest('section').dataset.sec)) && (c.dataset.items || '') !== 'feedback').length,   // only Feedback there (Options everywhere, Tim 6 Dec)
         warm: cl.filter(c => /^warm-/.test(c.dataset.q) && c.closest('.w4grid > .wcell')).length, warmWant: ms.filter(m => m[0] === 'warm').length,
         pre: cl.filter(c => /^pre-/.test(c.dataset.q) && c.closest('.cgrid > .ccell')).length, ladders: ms.filter(m => m[5] && m[5].c).length };
     });
     ok(info.want.length > 0, `${tag}: the lesson has matched problems (${info.want.length})`);
     ok(info.have.length === info.want.length && info.want.every(w => info.have.includes(w.q)), `${tag}: every matched problem has Easier / Same / Harder in its corner button, and only those (${info.have.length} of ${info.want.length}: ${info.have.join(' ')})`);
-    ok(info.onAnswers === 0, `${tag}: no corner button on answer slides or the title (${info.onAnswers})`);
+    ok(info.onAnswers === 0, `${tag}: answer slides and the title: a corner button with Feedback only (${info.onAnswers})`);
     ok(info.warmWant > 0 && info.warm === info.warmWant, `${tag}: the warm-up boxes have Easier / Same / Harder in their corner button (${info.warm} of ${info.warmWant})`);
     if (g === 'g2') ok(info.pre > 0, `${tag}: the Check boxes have Easier / Same / Harder in their corner button (${info.pre})`);
     ok(info.ladders === info.want.length, `${tag}: every matched problem has its ladder (${info.ladders} of ${info.want.length})`);
