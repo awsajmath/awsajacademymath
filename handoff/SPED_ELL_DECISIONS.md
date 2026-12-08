@@ -634,3 +634,4 @@ Spot-check a sample from each grade and each form (not only the example Tim show
 8. Teachers have no manipulatives: a printable concrete library by grade, unit, lesson and intervention pathway; packs per lesson and per unit/rung, or one item alone; printouts in straight rows and columns for a paper cutter.
 9. Classes have 10 students: amounts per student, 10 sets plus 1 teacher demo set.
 10. Materials buttons for lesson, unit and pathway rung (also on the Today lesson card); a Materials page on by default in the print pack for instructional assistants; replaces the old "Support" line; no pop-up at lesson start.
+- Every lesson (grade level and intervention pathway, PK4-G5) opens with a slide that reviews what came before, states today's essential question and previews what comes next, at the students' level (Tim, 8 Dec). PLAN.md M15.
