@@ -636,3 +636,4 @@ Spot-check a sample from each grade and each form (not only the example Tim show
 10. Materials buttons for lesson, unit and pathway rung (also on the Today lesson card); a Materials page on by default in the print pack for instructional assistants; replaces the old "Support" line; no pop-up at lesson start.
 - Every lesson (grade level and intervention pathway, PK4-G5) opens with a slide that reviews what came before, states today's essential question and previews what comes next, at the students' level (Tim, 8 Dec). PLAN.md M15.
 - Opening slide frames (Tim, 8 Dec): "Last lesson we learned ...", "This lesson we will explore ...", "This will help us understand ...".
+- Money and decimal addition and subtraction: explain with the column method, points lined up, from the right, exchange shown; never show the answer early (Tim, 8 Dec). PLAN.md M16.
