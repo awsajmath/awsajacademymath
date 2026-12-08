@@ -14,18 +14,29 @@ Read-only report for Tim, 8 Dec 2026. Nothing on the site was changed. Built fro
 
 ## How this report is laid out
 
-- Parts 1 to 4, grade sections (Kindergarten, Grade 1, Grade 2, Grade 3). Each covers items 1, 2, 3, 5 and 6 of the brief: groups of lessons, manipulatives and where concrete stops, how the steps fit, worked examples, recommendation and open questions.
-- Part 5, the existing support card (item 4), across all four grades, with counts, quality and the keep / merge / split recommendation.
+1. Grade sections: Kindergarten, Grade 1, Grade 2, Grade 3. Each covers items 1, 2, 3, 5 and 6 of the brief: groups of lessons, manipulatives and where concrete stops, how the steps fit, worked examples, recommendation and open questions.
+2. The existing support card (item 4), across all four grades, with counts, quality and the keep / merge / split recommendation.
 
 The grade sections were written by separate readers working in parallel, so their wording differs a little ("Build it / See it", "Hands / Picture", "Build / Draw"). One set of names should be chosen before L6 (see the open questions).
 
-## Top open questions for Tim (Job 1)
+## Tim's decisions, 8 Dec 2026
 
-1. **How far into a lesson does concrete go when the switch is on?** Recommended: teacher-led on Learn, I Do and We Do 1, then "build it if you need to", never on the exit ticket. Or concrete on every problem?
-2. **Is the switch per class only, or per class and per unit?** G2 and G3 classes want concrete on for fractions but off for Mass and Capacity or Time.
-3. **Can the new Build and See steps be built from the existing card text (edited), rather than written fresh?** All four readers recommend yes.
-4. **School stock:** place value counters (and 0.1, 0.01) for G2-G3, 100 bead strings for G1, balance scales and pupil clocks per group in K. Buy, or print card versions?
-5. **Names and the old card:** pick one pair of names for the new steps, and confirm the old Concrete/visual card retires into the flow (and the per-device setting with it).
+These answer the open questions below in this report and in each grade section. Where a grade section's own question is answered here, this list wins.
+
+1. **How far concrete goes when the switch is on:** teacher-led on Learn, I Do and the first We Do. Tim added: "Concrete might also be on exit ticket to have students build or show something as an option ... and then record on paper." So the exit ticket gets an optional build or show step, then students record on paper.
+2. **The switch:** "Per class and unit." Each unit has a default (for example on for G2 Fractions, off for G2 Mass and Capacity), and a class can change it.
+3. **The old Concrete/visual card:** lift its text into the new steps and retire it: "lift and retire, although if they turn it off it will go back to the support tab/pill." When Concrete is off, the concrete step shows as a support pill on each problem.
+4. **Tier 2-3:** "redo Tier 2-3 to change task/work on prerequisite needs to access." It no longer repeats the concrete steps.
+5. **Stock:** "assume a teacher has nothing." Every concrete step must work with printouts from a printable concrete library (organized by grade, unit, lesson and intervention pathway), laid out for a paper cutter. See handoff/materials/DRAFT.md.
+6. **Class size:** 10 students per class. Amounts are per student, plus 1 teacher demo set.
+
+## Still open for Tim (Job 1)
+
+1. **Names for the two new steps.** The grade sections use "Build it / See it", "Hands / Picture" and "Build / Draw". Suggested: "Build" and "See".
+2. **K visual step:** point to the slide picture (no student drawing), or keep drawing as the bridge to paper? Suggested: point, with drawing as a choice in You Do.
+3. **Story objects in concrete lines** ("Count out 12 dates", "5 toy birds"): replace with counters plus the story ("These are the dates")? Suggested: yes.
+4. **G3 floor number line:** one whole-class routine at the start of the rounding and number line lessons, dropped from the 221 per-problem lines? Suggested: yes.
+5. **Possible slips to check:** G1 O'clock and half past, slide 7 answer key (6 or 2).
 
 
 ---

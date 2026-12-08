@@ -2,6 +2,23 @@
 
 For: handoff/teacher-wording/AUDIT.md. Report only; nothing on the site was changed. This replaces the K-G3 draft (/tmp/w/out/j4.md) and keeps its best parts, with every kept number checked again across all 935 lessons.
 
+## Tim's decisions, 8 Dec 2026
+
+1. **Which option:** "Yes, light touch." Option B (fix the faults, keep the structure) in every grade, PK4 to G5. Option C (one problem script) only for the K-3 Steps, inside L6. Option A (leave alone) for the guide card lines, More help and No writing access.
+2. **Tier 2-3:** "redo Tier 2-3 to change task/work on prerequisite needs to access." Tier 2-3 always changes the task (smaller numbers, fewer items, one-action tool, "do the first one with me") or works on the prerequisite the student needs to get in. It never repeats the concrete steps.
+3. **House word for place value:** "Exchange." It replaces swap, regroup and trade in every source and grade.
+4. **Quarter or fourth:** "they need both." Both words are taught as the same thing. Which word leads is still open (see below).
+5. **K-3 concrete and visual wording:** the Concrete/visual card text is lifted into the new steps and the card retires; "if they turn it off it will go back to the support tab/pill."
+
+## Still open for Tim (Job 4)
+
+1. **Which fraction word leads:** quarter (the site's word today, used most) or fourth (the CCSS word)? Suggested: quarter leads, with "quarter (fourth)" on first use in every G2-G5 fractions lesson.
+2. **ELL frames in PK4 and K:** keep the full-sentence echo, or move to frames with a blank as in G2-G5?
+3. **Teacher notes box (key N):** after the WATCH FOR bug is fixed, keep the yellow box or retire it?
+4. **Is "minus" allowed** beside "take away" and "subtract"?
+
+The "Open questions for Tim" list at the end is the original list; items 1, 2 (exchange) and 3 are answered above.
+
 ## Result in brief
 
 - The teacher wording is built the same way in every grade, PK4 to G5: three data sources feed the same six places on screen and on paper.

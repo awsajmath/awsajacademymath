@@ -1,5 +1,11 @@
 # Steps coverage count (Job 3)
 
+## Tim's decisions, 8 Dec 2026, that touch this count
+
+- The K-3 Steps become one problem script inside L6: the new Build (concrete) and See (visual) steps, lifted from the Concrete/visual card text, go in front of the existing steps, between the "We find" goal line and the Why. When the class or unit has Concrete off, the Build step moves to a support pill on the problem.
+- Place value Steps use the word "exchange" (not swap, regroup or trade).
+- The questions at the end of this report (Why as its own step, goal line form, fixing the two bugs first, worked-example runs, authored Why) are still open.
+
 Report only. Nothing in the site was changed.
 
 ## The target look
