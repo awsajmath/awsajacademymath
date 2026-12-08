@@ -641,3 +641,4 @@ Spot-check a sample from each grade and each form (not only the example Tim show
 - When no existing tool helps students see a problem's logic and the answer's logic, build a new tool for it (mockup first, the most-used ones first) (Tim, 8 Dec). PLAN.md M18.
 - Tools: "Load problem" button plus a tiny Auto-load switch beside it (green on, pink off). On: every tool loads the current problem automatically; off: only the button loads it. On by default (Tim, 8 Dec). PLAN.md S8.
 - Every visual tool has two modes: Demonstrate (this problem step by step to the answer and why) and Explore (free use). Same switch on every tool (Tim, 8 Dec). PLAN.md M18.
+- Step by step look LOCKED IN (Tim, 8 Dec): mockup A (handoff/mockups/steps-format/A.png) for all Steps and tool demonstrations, plus small A- / A+ buttons for the step text and auto-scroll to the current step. PLAN.md M11.
