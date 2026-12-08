@@ -638,3 +638,4 @@ Spot-check a sample from each grade and each form (not only the example Tim show
 - Opening slide frames (Tim, 8 Dec): "Last lesson we learned ...", "This lesson we will explore ...", "This will help us understand ...".
 - Money and decimal addition and subtraction: explain with the column method, points lined up, from the right, exchange shown; never show the answer early (Tim, 8 Dec). PLAN.md M16.
 - No pop-up tooltips anywhere; a small help (?) button per button/tool explains how to use it (Tim, 8 Dec). PLAN.md S7.
+- When no existing tool helps students see a problem's logic, build a new tool for it (mockup first, the most-used ones first) (Tim, 8 Dec). PLAN.md M18.
