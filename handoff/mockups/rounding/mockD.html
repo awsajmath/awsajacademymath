@@ -1,0 +1,64 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:#fff;color:#1d2433}
+.frame{width:1366px;height:768px;box-sizing:border-box;border:8px solid #f2c200;border-radius:14px;position:relative;overflow:hidden}
+.bar{background:#c0392b;color:#fff;height:50px;display:flex;align-items:center;padding:0 18px;font-weight:700;font-size:20px;gap:14px}
+.bar small{font-weight:400;font-size:16px}.bar .sp{flex:1}.btn{background:#fff;color:#c0392b;border-radius:8px;padding:6px 14px;font-size:16px}
+.tag{position:absolute;top:60px;right:18px;background:#1d2433;color:#fff;font-size:14px;font-weight:700;padding:4px 10px;border-radius:12px}
+.q{display:flex;align-items:center;gap:16px;padding:18px 26px 0}
+.badge{width:46px;height:46px;border-radius:50%;background:#24467f;color:#fff;font-weight:800;font-size:24px;display:flex;align-items:center;justify-content:center}
+.qt{font-size:34px;font-weight:700}
+.main{display:flex;gap:26px;padding:10px 26px}
+.left{flex:1.25}.right{flex:1;font-size:22px}
+.big{font-size:100px;font-weight:800;letter-spacing:10px;display:flex;justify-content:center;align-items:flex-end;gap:6px;line-height:1}
+.dg{position:relative;padding:0 10px}
+.circ{border:7px solid #2563c9;border-radius:50%;padding:4px 22px}
+.und{border-bottom:9px solid #e07b00}
+.lbl{font-size:18px;font-weight:700;text-align:center;letter-spacing:0;margin-top:6px}
+.blue{color:#2563c9}.orange{color:#e07b00}.green{color:#2e7d32}
+.steps div{padding:8px 12px;border-radius:8px;margin:6px 0}
+.steps .now{background:#fff4cc;border-left:6px solid #d9a400}
+.steps .done{color:#8a8f98}
+.decide{display:flex;gap:14px;margin:10px 0}.decide span{flex:1;text-align:center;font-weight:800;font-size:26px;padding:14px;border-radius:12px;border:4px solid}
+.down{border-color:#2563c9;color:#2563c9;background:#eaf1fc}.up{border-color:#e07b00;color:#e07b00;background:#fff1e0}
+svg text{font-family:inherit}
+.rule{border-radius:14px;padding:12px 16px;margin-top:8px}
+</style></head><body>
+<div class="frame" id="D3"><div class="bar">Steps <small>Facts · Question 4</small><span class="sp"></span><span class="btn">‹ Back</span><span style="font-size:16px">Step 3 of 5</span><span class="btn">Next ›</span></div>
+<div class="tag">MOCKUP D · combined (step 3)</div>
+<div class="q"><div class="badge">4</div><div class="qt">Round 88 to the nearest 10.</div></div>
+<div class="main" style="padding-top:4px"><div class="left">
+<div style="display:flex;align-items:center;gap:20px">
+<div class="big" style="font-size:88px"><div><div class="dg circ blue">8</div><div class="lbl blue">round this</div></div><div><div class="dg und orange">8</div><div class="lbl orange">decider</div></div></div>
+<div class="rule" style="background:#1d2433;color:#fff;font-size:24px;font-weight:800;line-height:1.35;flex:1">
+<span style="color:#ffb347">5 or more? Raise the score! ⬆</span><br><span style="color:#8db7ff">4 or less? Let it rest.</span></div></div>
+<svg width="640" height="230" viewBox="0 0 720 300"><path d="M40 250 Q360 -60 680 250" fill="#fff8e6" stroke="#8a6d00" stroke-width="5"/>
+<g font-size="34" font-weight="800" text-anchor="middle"><text x="70" y="232" fill="#2563c9">0</text><text x="120" y="182" fill="#2563c9">1</text><text x="180" y="135" fill="#2563c9">2</text><text x="248" y="100" fill="#2563c9">3</text><text x="318" y="82" fill="#2563c9">4</text><text x="400" y="82" fill="#e07b00">5</text><text x="470" y="100" fill="#e07b00">6</text><text x="540" y="135" fill="#e07b00">7</text><circle cx="600" cy="170" r="26" fill="#e07b00"/><text x="600" y="182" fill="#fff">8</text><text x="652" y="232" fill="#e07b00">9</text></g>
+<line x1="360" y1="40" x2="360" y2="260" stroke="#999" stroke-dasharray="8 8" stroke-width="3"/>
+<text x="360" y="22" font-size="24" font-weight="800" fill="#8a6d00" text-anchor="middle">Rounding mountain</text>
+<text x="180" y="290" font-size="26" font-weight="800" fill="#2563c9" text-anchor="middle">0 to 4: rest</text><text x="540" y="290" font-size="26" font-weight="800" fill="#e07b00" text-anchor="middle">5 to 9: roll over (up)</text></svg>
+<svg width="700" height="90" viewBox="0 0 700 90"><line x1="20" y1="40" x2="680" y2="40" stroke="#222" stroke-width="5"/><line x1="30" y1="25" x2="30" y2="55" stroke="#222" stroke-width="5"/><line x1="350" y1="28" x2="350" y2="52" stroke="#222" stroke-width="3"/><line x1="670" y1="25" x2="670" y2="55" stroke="#222" stroke-width="5"/><circle cx="542" cy="40" r="11" fill="#e07b00"/>
+<text x="30" y="85" font-size="24" text-anchor="middle" font-weight="700">80</text><text x="350" y="85" font-size="20" text-anchor="middle" fill="#888">85</text><text x="542" y="85" font-size="24" text-anchor="middle" font-weight="800" fill="#e07b00">88</text><text x="670" y="85" font-size="26" text-anchor="middle" font-weight="800" fill="#2e7d32">90</text></svg>
+</div><div class="right steps"><div style="font-weight:700;color:#2563c9;font-size:24px">We find: 88 to the nearest 10</div><div class="done">① Circle the tens digit: <b>8</b>.</div><div class="done">② Underline the decider next to it: <b>8</b>.</div>
+<div class="now">③ <b>You decide:</b> is 8 Rest or Up?<div class="decide"><span class="down">Rest</span><span class="up">Up</span></div></div>
+<div style="color:#bbb">④ 8 tens rolls up to 9 tens.</div><div style="color:#bbb">⑤ Check on the number line.</div></div></div></div>
+<div class="frame" id="D4"><div class="bar">Steps <small>Facts · Question 4</small><span class="sp"></span><span class="btn">‹ Back</span><span style="font-size:16px">Step 4 of 5</span><span class="btn">Next ›</span></div>
+<div class="tag">MOCKUP D · combined (step 4)</div>
+<div class="q"><div class="badge">4</div><div class="qt">Round 88 to the nearest 10.</div></div>
+<div class="main" style="padding-top:4px"><div class="left">
+<div style="display:flex;align-items:center;gap:20px">
+<div class="big" style="font-size:88px"><div><div class="dg circ blue">8</div><div class="lbl blue">round this</div></div><div><div class="dg und orange">8</div><div class="lbl orange">decider</div></div></div>
+<div class="rule" style="background:#1d2433;color:#fff;font-size:24px;font-weight:800;line-height:1.35;flex:1">
+<span style="color:#ffb347">5 or more? Raise the score! ⬆</span><br><span style="color:#8db7ff">4 or less? Let it rest.</span></div></div>
+<svg width="640" height="230" viewBox="0 0 720 300"><path d="M40 250 Q360 -60 680 250" fill="#fff8e6" stroke="#8a6d00" stroke-width="5"/>
+<g font-size="34" font-weight="800" text-anchor="middle"><text x="70" y="232" fill="#2563c9">0</text><text x="120" y="182" fill="#2563c9">1</text><text x="180" y="135" fill="#2563c9">2</text><text x="248" y="100" fill="#2563c9">3</text><text x="318" y="82" fill="#2563c9">4</text><text x="400" y="82" fill="#e07b00">5</text><text x="470" y="100" fill="#e07b00">6</text><text x="540" y="135" fill="#e07b00">7</text><circle cx="600" cy="170" r="26" fill="#e07b00"/><text x="600" y="182" fill="#fff">8</text><text x="652" y="232" fill="#e07b00">9</text></g>
+<line x1="360" y1="40" x2="360" y2="260" stroke="#999" stroke-dasharray="8 8" stroke-width="3"/>
+<text x="360" y="22" font-size="24" font-weight="800" fill="#8a6d00" text-anchor="middle">Rounding mountain</text>
+<text x="180" y="290" font-size="26" font-weight="800" fill="#2563c9" text-anchor="middle">0 to 4: rest</text><text x="540" y="290" font-size="26" font-weight="800" fill="#e07b00" text-anchor="middle">5 to 9: roll over (up)</text></svg>
+<svg width="700" height="90" viewBox="0 0 700 90"><line x1="20" y1="40" x2="680" y2="40" stroke="#222" stroke-width="5"/><line x1="30" y1="25" x2="30" y2="55" stroke="#222" stroke-width="5"/><line x1="350" y1="28" x2="350" y2="52" stroke="#222" stroke-width="3"/><line x1="670" y1="25" x2="670" y2="55" stroke="#222" stroke-width="5"/><circle cx="542" cy="40" r="11" fill="#e07b00"/>
+<text x="30" y="85" font-size="24" text-anchor="middle" font-weight="700">80</text><text x="350" y="85" font-size="20" text-anchor="middle" fill="#888">85</text><text x="542" y="85" font-size="24" text-anchor="middle" font-weight="800" fill="#e07b00">88</text><text x="670" y="85" font-size="26" text-anchor="middle" font-weight="800" fill="#2e7d32">90</text></svg>
+</div><div class="right steps"><div style="font-weight:700;color:#2563c9;font-size:24px">We find: 88 to the nearest 10</div><div class="done">① Circle the tens digit: 8.</div><div class="done">② Underline the decider: 8.</div><div class="done">③ You decide: 8 is 5 or more. <b class="orange">Up!</b></div>
+<div class="now">④ 8 tens rolls up to 9 tens. Every digit after it turns to 0.<table style="margin:8px 0;border-collapse:collapse;font-size:18px;text-align:center"><tr><th style="padding:2px 22px;border:3px solid #ccc">Tens</th><th style="padding:2px 22px;border:3px solid #ccc">Ones</th></tr>
+<tr style="font-size:44px;font-weight:800"><td style="border:3px solid #ccc"><span class="blue">8</span></td><td style="border:3px solid #ccc"><span class="orange">8</span></td></tr>
+<tr style="font-size:44px;font-weight:800" class="green"><td style="border:3px solid #ccc">9</td><td style="border:3px solid #ccc"><span style="border:3px dashed #2e7d32;border-radius:8px;padding:0 6px">0</span></td></tr></table></div>
+<div style="color:#bbb">⑤ Check on the number line: 88 is nearer 90.</div></div></div></div>
+</body></html>
