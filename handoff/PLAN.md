@@ -9,6 +9,26 @@ How to run it:
 - Usage: stop starting new jobs at about 15% usage left; finish, merge and update this file.
 - When a job is merged, cross it out here, one by one: change "- [ ] S1. text" to "- [x] ~~S1. text~~ (merged <commit>, <date>)", then push.
 
+## Duet reports and Tim's decisions (8 Dec): plan first, then build
+- [ ] D0. Read-and-report work from Claude Duet is on branch duet-reports of awsajmath/awsajacademymath. Fetch it and read these four files (do NOT merge the branch into main):
+  - handoff/cpa-audit/REPORT.md (K-3 concrete, visual, abstract audit, incl. the existing Concrete/visual support card)
+  - handoff/materials/DRAFT.md (materials lists K-G3: per unit, per strand, 5 sample lessons per grade)
+  - handoff/steps-style/COVERAGE.md (Steps coverage vs the "We find" / "Why" model; 94% have Steps, about a third near the model; 2 small bugs)
+  - handoff/teacher-wording/AUDIT.md (teacher wording PK4-G5: Steps, guide SAY/ASK/LOOK, supports)
+  Each report has a "Tim's decisions, 8 Dec" section. Tim's decisions:
+  1. Concrete is teacher-led on Learn, I Do and the first We Do. On the exit ticket it is an option: students build or show, then record on paper.
+  2. The Concrete switch is remembered per class and per unit, with a default per unit.
+  3. Build the new concrete and visual steps from the existing Concrete/visual card text (trimmed) and retire the card. When Concrete is off, the steps go back to the support pill.
+  4. Redo Tier 2-3 so it changes the task or works on the prerequisite needed to access it. Never repeat the concrete steps.
+  5. Teacher wording: light touch in every grade PK4-G5; one merged script only for the K-3 Steps.
+  6. House word: exchange (replace swap, regroup, trade).
+  7. Students need both quarter and fourth (which leads is still open).
+  8. Assume teachers have no manipulatives. Build a printable concrete library by grade, unit, lesson and intervention pathway, with packs per lesson and per unit/rung, or one item alone. Lay printouts out in straight rows and columns so a paper cutter does most of the cutting.
+  9. Classes have 10 students. Amounts are per student: 10 sets plus 1 teacher demo set.
+  10. Materials buttons for lesson, unit and pathway rung, including on the Today lesson card; a Materials page on by default in the print pack for instructional assistants; the new list replaces the old "Support" line; no pop-up at lesson start.
+  FIRST: read the reports and give Tim a short plan: the order to build these in, what each step changes, and any questions. Do not change site files until Tim says go. Rules as always: US spelling, no em dashes, "assessment" not "test", "instructional assistant" not "TA".
+  This D0 plan then replaces the build details of S0, M9, L5 and L6 above where they differ (S0 is done by the Duet audit).
+
 ## Small (minutes to an hour each)
 - [ ] S0. FIRST: K-3 concrete/visual/abstract audit, report only (no site changes). Read the K, G1, G2 and G3 lessons (slides, guide SAY/ASK/LOOK, papers, Steps data) and write handoff/cpa-audit/REPORT.md for Tim: per grade and per domain/lesson type, which problems get concrete + visual + abstract and which get visual + abstract only (numbers too large or topic not suited), which manipulatives (simple objects found in most elementary schools, drawn style, plus printouts and cards reused across a whole unit or strand), where concrete stops being useful, how the added steps fit in front of the existing teacher wording (kept mostly as is, with a skip-to-abstract control), what each grade adds to the materials lists (M9: per lesson, per unit and per strand), how the Concrete on/off switch works (remembered per class; when off, the concrete step leaves the flow and shows as an extra support button on each problem) (the problems stay the same, only the approach changes), and your recommendation with examples (2 or 3 per grade). ALSO audit the EXISTING concrete/visual support button in the lessons: what it gives on each kind of problem (a picture, a manipulative, does it open a visual tool, which one, is it the same for every problem), how often it is there and how good it is; then recommend whether to keep it as it is, merge it into the new flow, or split it into separate Concrete and Visual supports, and how it fits the Concrete on/off switch. Then discuss with Tim before L6 starts. See L6 and SPED_ELL_DECISIONS.md "Concrete and visual in every K-3 problem".
 - [ ] S1. Test branch `pen-rail-44` (44 px touch targets on the pen rail and panel row); show Tim; merge if he agrees.

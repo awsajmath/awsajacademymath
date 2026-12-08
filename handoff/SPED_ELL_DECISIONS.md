@@ -622,3 +622,15 @@ Spot-check a sample from each grade and each form (not only the example Tim show
 - Missing-number problems (a + ? = c and the like): solve with the inverse operation and column subtraction, then check by adding back; only when the difference is 8 or less, count on with hops (Tim, 8 Dec). PLAN.md M12.
 - Rounding (Tim, 8 Dec): every rounding problem shows the rule (circle the rounding digit, underline the decider, students decide Rest or Up first, 4 or less rests, 5 or more goes up, digits to the right become 0) AND the number line as a second way to check. Mockups A/B/C in handoff/mockups/rounding/; Tim to pick. PLAN.md M14.
 - Rounding look LOCKED IN (Tim, 8 Dec): mockup D (handoff/mockups/rounding/D3.png, D4.png).
+
+## Concrete, materials and wording decisions (Tim, 8 Dec, after the Duet reports)
+1. Concrete is teacher-led on Learn, I Do and the first We Do; on the exit ticket it is an option (students build or show, then record on paper).
+2. The Concrete switch is remembered per class and per unit, with a default per unit.
+3. New concrete and visual steps are built from the existing Concrete/visual card text (trimmed); the card is retired. When Concrete is off, the steps go back to the support pill.
+4. Tier 2-3 changes the task or works on the prerequisite needed to access it; it never repeats the concrete steps.
+5. Teacher wording: light touch in every grade PK4-G5; one merged script only for the K-3 Steps.
+6. House word: exchange (not swap, regroup or trade).
+7. Students need both quarter and fourth (which leads is open).
+8. Teachers have no manipulatives: a printable concrete library by grade, unit, lesson and intervention pathway; packs per lesson and per unit/rung, or one item alone; printouts in straight rows and columns for a paper cutter.
+9. Classes have 10 students: amounts per student, 10 sets plus 1 teacher demo set.
+10. Materials buttons for lesson, unit and pathway rung (also on the Today lesson card); a Materials page on by default in the print pack for instructional assistants; replaces the old "Support" line; no pop-up at lesson start.
