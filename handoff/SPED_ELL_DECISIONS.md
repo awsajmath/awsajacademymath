@@ -643,3 +643,4 @@ Spot-check a sample from each grade and each form (not only the example Tim show
 - Every visual tool has two modes: Demonstrate (this problem step by step to the answer and why) and Explore (free use). Same switch on every tool (Tim, 8 Dec). PLAN.md M18.
 - Step by step look LOCKED IN (Tim, 8 Dec): mockup A (handoff/mockups/steps-format/A.png) for all Steps and tool demonstrations, plus small A- / A+ buttons for the step text and auto-scroll to the current step. PLAN.md M11.
 - 8 Dec: Steps problem line: no underline on given numbers (plain bold blue), current-step number gets a soft padded yellow background, more spacing (PLAN M11).
+- 9 Dec: Page number stays the big blue circle, moved to the top right beside the date (date shifts left); no problem resized or moved. Every problem gets a big blue circle number (PLAN S10, S11).
