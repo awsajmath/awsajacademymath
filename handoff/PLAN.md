@@ -73,6 +73,8 @@ How to run it:
 
 - [ ] M19. Print menu: simplify and redo (Tim, 9 Dec). Today it has too many choices and is hard to read. First list every option the current print menu offers (screenshot it), group them, and show Tim 2 or 3 mockups of a simpler menu (for example: one big "Print this" button for what is on screen, then a short list: student sheet, answer key, warm-up/fluency page, whole lesson pack; less used options under "More"). Tim picks one, then build it in lessons/player/ and re-run the merge rule tests.
 
+- [ ] M20. "More" button on the lesson display area (Tim, 9 Dec): add a clear "More" button on the lesson itself (slide/PDF area, not hidden in the top bar) that opens the same items as the paperclip menu in the top bar, so the teacher finds them without hunting for the paperclip. First screenshot the paperclip menu and list its items, then show Tim a mockup of where the More button sits (bottom corner of the lesson, away from the problem and the Steps button). Do this with M19 (print menu) and S8 (tool button bar) so the buttons stay tidy and nothing is listed twice in a confusing way. No tooltips (S7): the button says "More" in words.
+
 ## Large (a day or more each)
 - [ ] L1. Word-problem bank G1-G5 (NEXT_SESSION job 2): by schema (Put together / Take away / Compare / Equal groups / Times as many), Qatari names and settings, Read, Circle, Draw, Write, Solve; connect to Regenerate and Practice. Can run alongside L2.
 - [ ] L2. Regeneration coverage, number strands, 44% to 80%+ (NEXT_SESSION job 1, 4 agents, one per strand); fix the `{grade}`-only params gap; True/False follows the lesson's Yes/No wording.
