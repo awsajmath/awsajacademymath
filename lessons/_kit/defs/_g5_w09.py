@@ -410,5 +410,7 @@ def num_rows(rows, ring=(), cell=56, fs=26, lw=64, gapx=6):
 
 
 def LIST(label="", n=20):
-    """a labeled write-on line for a list of numbers."""
-    return f'<p class="frame" style="line-height:11mm">{label} {"_" * n}</p>'
+    """a labeled write-on line for a list of numbers. S15: a drawn line, not n underscores (one long word that ran past
+    its card on g4-common-multiples): as long as the underscores were, but never wider than its card."""
+    return (f'<p class="frame" style="line-height:11mm">{label} <span class="wl" style="display:inline-block;width:{n * .5:g}em;'
+            f'max-width:75%;height:1em;border-bottom:1.5px solid currentColor"></span></p>')

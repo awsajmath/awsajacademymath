@@ -120,8 +120,8 @@ L = dict(
     prereq=[
         calc("6 + 7 + 4 =", "17", "Add", "check"),
         calc("40 − 37 =", "3", "Subtract", "check"),
-        dict(q="Circle what perimeter means." + choices(["the distance all the way around", "the space inside"]),
-             a="the distance all the way around", slide="Perimeter is: the distance all the way around, or the space inside?"),
+        dict(q="Circle what perimeter means." + choices(["the distance around", "the space inside"]),
+             a="the distance around", slide="Perimeter is: the distance around, or the space inside?"),
     ],
     intro=dict(
         vocab=[("perimeter", "the distance all the way around a shape"), ("regular polygon", "all sides equal and all angles equal"),
