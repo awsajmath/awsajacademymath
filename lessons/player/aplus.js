@@ -23,7 +23,7 @@
    - Dark mode: Auto / Light / Dark and Dim slides in ⚙ Settings (the one place). Slides and sheet stay white.
    - Two views, Slides | Sheet (Tim, 28 Nov): the Sheet is the interactive student sheet (sheet.html); the PDF is not a
      view any more: Print prints it and Lesson ▾ → Whole lesson → Open the PDF opens it. A lesson with only a sheet PDF
-     shows its pages in the Sheet view (the magic pens are off there, with a note).
+     shows its pages in the Sheet view (Magic answer is off there, with a note; Magic color fills pen shapes).
    - Menus (option A "One tidy sheet", lessons/_kit/handoff/fable/mockups/menus/a.html): ONE line-icon set (ICP) and a word on
      every header and bar button; the header is title · Answer · Extra · Lesson ▾ · Settings. Lesson ▾ is the one grouped menu
      (This slide · Side deck · Tools · Whole lesson; Settings and Feedback at its foot): it replaces the old ≡ drawer, the
@@ -185,7 +185,7 @@
 
     // the student sheet: its pages go into one column that the camera moves
     const sheetCam = h('div', 'apcam'); sheetEl.appendChild(sheetCam);
-    const pdfNote = h('div', 'ap-ui', 'This lesson\'s sheet is a PDF only: you can write on it, but the magic pens are off.'); pdfNote.id = 'apPdfNote'; body.appendChild(pdfNote);
+    const pdfNote = h('div', 'ap-ui', 'This lesson\'s sheet is a PDF only: you can write on it, and Magic color fills shapes you draw. Magic answer is off.'); pdfNote.id = 'apPdfNote'; body.appendChild(pdfNote);
     // the note sits in the gray margin beside the page (the wider side), never on the page (Tim, 10 Dec, S2)
     function placePdfNote() {
       if (!pdfNote.classList.contains('on')) return;
@@ -1367,10 +1367,11 @@
       $('#apPos').innerHTML = `<span>${esc(lab)}</span><small>${esc(sub)}</small>`;
       $('#apPos').title = cp && cp.text ? cp.text : lab;
       $$('#apViews button').forEach(b => { b.classList.toggle('on', b.dataset.v === view); if (b.dataset.v === 'sheet') b.disabled = !hasHtmlSheet && !L.sheet; });
-      // a lesson with only a sheet PDF: its pages are pictures, so the magic pens are off on the Sheet (a note says so)
+      // a lesson with only a sheet PDF: its pages are pictures, so Magic answer is off on the Sheet (a note says so);
+      // Magic color stays on there for the shapes drawn with the pen (S13, Tim 10 Dec)
       const noMagic = pdfOnly && view === 'sheet';
-      $$('#apTeach .ap-mgc, #apTeach .ap-mga').forEach(b => { b.disabled = noMagic; b.dataset.t0 = b.dataset.t0 || b.title; b.title = noMagic ? 'Magic pens are off: this lesson\'s sheet is a PDF only' : b.dataset.t0; });
-      if (noMagic && MG && MG.mode()) { MG.off(); syncInk(); }
+      $$('#apTeach .ap-mga').forEach(b => { b.disabled = noMagic; b.dataset.t0 = b.dataset.t0 || b.title; b.title = noMagic ? 'Magic answer is off: this lesson\'s sheet is a PDF only' : b.dataset.t0; });
+      if (noMagic && MG && MG.mode() === 'answer') { MG.off(); syncInk(); }
       pdfNote.classList.toggle('on', noMagic); placePdfNote();
       // Show answer: any slide, pop-up or sheet (PDF view) page with an answer (player.js answer, magic.js)
       const AN = P.answer, ansHas = AN ? AN.has() : !!$('#stage section.on .answer'), ansOn = ansHas && (AN ? AN.shown() : !$('#stage section.on .answer').hidden);

@@ -271,7 +271,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     if (wd) { const where = await at(wd); await tap(p, wd); const m = await marks(p, L); ok(m.tx.some(t => /^word:/.test(t)), `${T}: Steps: a word is highlighted (${where}: ${JSON.stringify(m)})`); } else ok(false, `${T}: Steps: a word to highlight`);
     // a box: an HTML box of the step, else a box (cell) of its table or picture
     const before = await marks(p, L);
-    const sbx = await p.evaluate(L => { const e = [...document.querySelectorAll(L + ' .ps-scroll .box, ' + L + ' .ps-scroll .sbox, ' + L + ' .ps-scroll svg rect')].map(x => [x, x.getBoundingClientRect()]).filter(([x, r]) => r.width > 40 && r.height > 40 && r.top > 60 && r.bottom < innerHeight - 160 && !x.hasAttribute('data-mg-fill'));
+    const sbx = await p.evaluate(L => { const e = [...document.querySelectorAll(L + ' .ps-scroll .box, ' + L + ' .ps-scroll .sbox, ' + L + ' .ps-scroll svg rect')].map(x => [x, x.getBoundingClientRect()]).filter(([x, r]) => r.width > 40 && r.height > 40 && r.top > 60 && r.bottom < innerHeight - 160 && !x.hasAttribute('data-mg-fill') && !x.closest('[data-mg]') && ![...document.querySelectorAll('g[data-mgk="part"]')].some(g => g._base === x));   // not a Magic mark, not one already colored (S13: a part fill)
       if (!e.length) return null; const r = e[e.length - 1][1]; return [r.left + 6, r.top + 6]; }, L);
     if (sbx) { await tap(p, sbx); const a = await marks(p, L); ok(a.bg + a.fill.length > before.bg + before.fill.length, `${T}: Steps: a box is filled (${JSON.stringify(a)})`); } else ok(false, `${T}: Steps: a box to fill`);
     await p.evaluate(() => document.getElementById('clear').click()); await wait(300);
