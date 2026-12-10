@@ -52,6 +52,8 @@ How to run it:
 - [ ] S15. Margins still past the edge: 15 sheet.pdf pages (same choices cause; re-print moves problems the lesson pages point to) and 36 cards.pdf files (nopencil_cards builder, e.g. "square" cut off on g2-number-line-to-100 cards p3). Scan: lessons/_kit/handoff/team/tests/right_margin_scan.py.
 - [ ] S16. Old Steps errors found 10 Dec: g1-add-and-subtract-10s We Do 2 shows "80 - 30 = 50" on a 60 - 40 card; odd "So" lines ("So: what fraction drink juice? 728.", "So eva's number is 23."); g5-divide-by-a-decimal guide typo "2. 2. 2. In 3".
 
+- [ ] S17. Fix Steps, then bring the button back (Tim, 10 Dec). The Steps button is hidden on the site (?steps=on shows it). Live random check, 12 problems: 3 right. Fix in order, pictures first, then a random check before turning it back on: (1) fractions and decimals flattened ("334" for 3 3/4, "2 . 48"), branch steps-guide-guard has a fix to take on its own; (2) Steps picture that does not fit the problem (tens and ones chart for decimals or area, number line jumps unrelated); (3) Steps for a different problem (g4-multiply-a-2-digit-number-by-a-2-digit-number youdo-2: card 24 x 12, Steps 38 x 47); (4) last step must show the whole answer (g3-compare-areas youdo-5). Then rename the button: it demonstrates the problem step by step (name options with mockups).
+
 ## Medium (a few hours each, smallest first)
 Keep M10 and M11 together, and do M11 before L5. Show Tim mockups first for M19, M20, M21.
 - [ ] M3. K/PK recheck (pictures and warm-up fit after all the picture work).
