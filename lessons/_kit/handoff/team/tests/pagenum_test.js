@@ -1,5 +1,6 @@
 // Kid-friendly page numbers (Tim, 6 Dec, style B; lessons/_kit/page_numbers.py): on printed STUDENT pages the page number
-// is the number alone (no "Page", no "of N") in a solid blue circle at the bottom right; assessments keep "Page n of N".
+// is the number alone (no "Page", no "of N") in a solid blue circle; assessments keep "Page n of N". S10 (Tim, 9 Dec): it
+// moves from the bottom right to the top right (pages printed before S10 still have it at the bottom right; both pass).
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/pagenum_test.js PORT
 // A sample from every grade (PK4 to G5) and every printed form:
 //  - lesson sheets and Extra Practice (lessons/<slug>/sheet.html, extra.html, as printed to sheet.pdf / extra.pdf),
@@ -52,8 +53,15 @@ fs.readdirSync(path.join(ROOT, 'lessons', 'tests')).filter(d => d.startsWith('st
       const mm = 96 / 25.4, P = pg.getBoundingClientRect(), pn = pg.querySelector('.pn'); if (!pn) return { t: null };
       const c = pn.getBoundingClientRect(), cs = getComputedStyle(pn);
       let hit = '';
-      pg.querySelectorAll('.pbody *, .phead *').forEach(e => { const q = e.getBoundingClientRect();
-        if (!hit && q.width && q.height && q.left < c.right - 0.5 && q.right > c.left + 0.5 && q.top < c.bottom - 0.5 && q.bottom > c.top + 0.5) hit = e.tagName + '.' + e.className; });
+      // S10 (Tim, 9 Dec): the number is now in the header (top right), so the header boxes that hold it are skipped, and a
+      // full-width title counts only by its ink (its text rects)
+      const ov = q => q.width && q.height && q.left < c.right - 0.5 && q.right > c.left + 0.5 && q.top < c.bottom - 0.5 && q.bottom > c.top + 0.5;
+      pg.querySelectorAll('.pbody *, .phead *').forEach(e => { if (hit || e === pn || e.contains(pn) || pn.contains(e)) return;
+        if (e.matches('.phead .title, .phead .ttl')) { const tw = document.createTreeWalker(e, NodeFilter.SHOW_TEXT), rg = document.createRange(), rs = []; while (tw.nextNode()) { rg.selectNodeContents(tw.currentNode); rs.push(...rg.getClientRects()); } if (rs.some(ov)) hit = 'text of ' + e.className; return; }
+        if (e.closest('.phead .title, .phead .ttl')) return;
+        if (ov(e.getBoundingClientRect())) hit = e.tagName + '.' + e.className; });
+      const top = pg.querySelector('.pbody').getBoundingClientRect().top;
+      if (pn.closest('.phead') && c.bottom > top) hit = hit || 'below the top of the page body';
       return { t: pn.textContent, d: +(c.width / mm).toFixed(1), bg: cs.backgroundColor, in: c.bottom <= P.bottom && c.right <= P.right, hit };
     }));
   };

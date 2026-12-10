@@ -4,9 +4,11 @@ Student sheets and Extra Practice (render_sheet_weasy.build_pdf), and the paper 
 and exit tickets (lessons/paper/paper.js, its own copy of this look), show the page number ALONE (no "Page", no
 "of N") as a big white bold number in a solid blue circle at the bottom right. Assessments keep "Page n of N".
 
-The circle sits in the bottom margin, over the right end of the footer line (the footer text stays where it is) and
-below the page body, so it covers no problem: the sheet body ends 13.2 mm above the page's bottom edge and the circle
-spans 1 to 12.5 mm. It is absolutely placed, so nothing else on the page moves and no page count changes.
+Where it sits (S10, Tim 9 Dec): at the TOP right, in the Name / Date line (render_sheet_weasy._page puts it there): its
+right edge on the problems' right edge, its bottom on the Name / Date line, and the Date moves left by the circle's width
+and a small gap (render_sheet2.LAYOUT_CSS). It is absolutely placed, so nothing else on the page moves and no page count
+changes. Pages printed before S10 have it in the footer (bottom right, over the right end of the footer line); this CSS
+still draws those, so restyling an older page in place keeps working.
 
     python3 page_numbers.py files...        restyles published sheet.html / extra.html pages in place (no re-render):
                                             "Page n of N" -> "n" with the circle's CSS. Safe to run twice.
@@ -16,10 +18,11 @@ spans 1 to 12.5 mm. It is absolutely placed, so nothing else on the page moves a
 import os, re, sys
 
 MARK = '/* kid page number (style B'
-PN_CSS = (MARK + ', Tim 6 Dec) */ .pfoot .pn.pnb { position: absolute; right: 0; bottom: -6mm; display: block;'
-          ' width: 11.5mm; height: 11.5mm; margin: 0; padding: 0; border-radius: 50%; background: #2b6cb0; color: #fff;'
+PN_CSS = (MARK + ', Tim 6 Dec) */ .pfoot .pn.pnb, .phead .hdr > .pn.pnb { position: absolute; right: 0; bottom: -6mm; display: block;'
+          ' width: 11.5mm; height: 11.5mm; margin: 0; padding: 0; border: 0; border-radius: 50%; background: #2b6cb0; color: #fff;'
           ' font: 700 7.5mm/11.5mm Lexend, Arial, sans-serif; text-align: center; white-space: nowrap; letter-spacing: -0.02em;'
-          ' -webkit-print-color-adjust: exact; print-color-adjust: exact; }')
+          ' -webkit-print-color-adjust: exact; print-color-adjust: exact; }'
+          ' /* S10, Tim 9 Dec: at the top right, its bottom on the Name / Date line */ .phead .hdr > .pn.pnb { bottom: -3px; }')
 PN_RE = re.compile(r'<span class="pn">Page (\d+) of \d+</span>')
 
 
