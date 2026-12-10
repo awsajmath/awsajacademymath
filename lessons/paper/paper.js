@@ -1089,7 +1089,13 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       pn.textContent = document.body.classList.contains('pkid') ? String(i < 0 ? mainP.length + 1 : i + 1) : i < 0 ? 'Page 2: extra (optional)' : `Page ${i + 1} of ${mainP.length}`;
       const slot = pg.querySelector('.pfoot .pnslot'); if (slot) slot.textContent = pn.textContent;
       // the score box moves left by the number's own width and a small gap (S10)
-      const sc = pn.parentElement.querySelector(':scope > .hsc'); if (sc) sc.style.marginRight = (pn.getBoundingClientRect().width + 22) + 'px'; });
+      const sc = pn.parentElement.querySelector(':scope > .hsc'); if (sc) sc.style.marginRight = (pn.getBoundingClientRect().width + 22) + 'px';
+      // a later page (title only): the number's bottom on the bottom of the title's first line (it reaches up into the
+      // page's top margin), so it stays clear of the line under the title
+      const ttl = pn.parentElement.matches('.phead') && pn.parentElement.querySelector(':scope > .ttl');
+      if (ttl) { const sm = ttl.querySelector(':scope > small'), ph = pn.parentElement.getBoundingClientRect();
+        const line = sm ? sm.getBoundingClientRect().top - parseFloat(getComputedStyle(ttl).rowGap || 0) : ttl.getBoundingClientRect().bottom;
+        pn.style.top = (line - ph.top - pn.getBoundingClientRect().height) + 'px'; } });
   }
 
   /* ---------------------------------------------------------------- 7. key view: Show steps and Show answer */

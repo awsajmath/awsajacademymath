@@ -34,7 +34,8 @@ html, body { margin: 0; padding: 0; background: #fff; }
 /* the page number at the top right (S10, Tim 9 Dec): the last thing in the Name / Date line, placed absolutely so nothing
    else moves; its right edge on the problems' right edge, its bottom on the Name / Date line; the Date moves left by its
    width and a small gap. A student page's number is the blue circle (page_numbers.PN_CSS); an assessment keeps
-   "Page n of N" (and a hidden copy in the footer, .pnslot, so the footer is the same height as before). */
+   "Page n of N" (and a hidden copy in the footer, .pn.pnslot, which keeps the footer's .pn rules, so the footer
+   is laid out exactly as before). */
 .phead .hdr { position: relative; }
 .phead .hdr > .pn { position: absolute; right: 0; bottom: 0; margin: 0; border: 0; white-space: nowrap; font: 7.5pt Andika, sans-serif; color: #777; }
 .phead .hdr > .hdate { margin-right: calc(14mm + 22px); }
@@ -123,11 +124,11 @@ function paginate(){
   const pool = document.getElementById('pool'), pages = document.getElementById('pages');
   const HEAD = document.getElementById('headTpl').innerHTML, FOOT = document.getElementById('footTpl').innerHTML;
   function newPage(){ const p = document.createElement('div'); p.className = 'page';
-    p.innerHTML = '<div class="phead">' + HEAD + '</div><div class="pbody"></div><div class="pfoot">' + FOOT + '<span class="pnslot"></span></div>';
+    p.innerHTML = '<div class="phead">' + HEAD + '</div><div class="pbody"></div><div class="pfoot">' + FOOT + '<span class="pn pnslot"></span></div>';
     // the page number at the top right (S10), after the Date, which moves left to make room (LAYOUT_CSS)
     const hd = p.querySelector('.phead .hdr'), dt = hd && [...hd.children].reverse().find(d => /^\s*Date:/.test(d.textContent));
     if (dt) { dt.classList.add('hdate'); hd.insertAdjacentHTML('beforeend', '<span class="pn"></span>'); }
-    else p.querySelector('.pfoot .pnslot').className = 'pn';
+    else p.querySelector('.pfoot .pnslot').className = 'pn';   // no Date: the number stays in the footer
     pages.appendChild(p); return p.querySelector('.pbody'); }
   const blocks = [...pool.children];
   // drawn pictures: when something in a picture reaches past the edge of its drawing (a label, the end of a bar,

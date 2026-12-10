@@ -210,7 +210,7 @@ def _page(head, foot, inner, pn='', fill=False, kid=False):
     copy in the footer, so the footer (and so every page's room for problems) stays exactly as it was."""
     span = f'<span class="pn{" pnb" if kid else ""}">{pn}</span>'
     head, moved = _DATE.subn(lambda m: f'<div class="hdate{" hkid" if kid else ""}">{m.group(1)}{span}{m.group(2)}', head, count=1)
-    tail = '' if kid else f'<span class="pnslot" aria-hidden="true">{pn}</span>'
+    tail = '' if kid else f'<span class="pn pnslot" aria-hidden="true">{pn}</span>'
     return (f'<div class="page"><div class="phead">{head}</div><div class="pbody{" fill" if fill else ""}">{inner}</div>'
             f'<div class="pfoot">{foot}{tail if moved else span}</div></div>')
 
