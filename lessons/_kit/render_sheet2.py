@@ -842,7 +842,11 @@ def _lettered(p_inner, bottom, width=None):
     cells = ''.join(f'<span class="lc"><span class="L">{AB[k]}</span><span class="v">{x}</span></span>' for k, x in enumerate(items))
     cls = 'lch' + (' pic' if pic else '') + (' bot' if bottom else ' mid') + (f' cols{cols}' if bottom and not pic else '')
     st = '' if pic else _lch_style(_lch_fit(items, width, cols=cols))
-    sty = f' style="grid-template-rows:repeat({rows}, auto){";" + st if st else ""}"' if bottom and not pic else ''
+    # S15: 2 or 3 columns get fixed column tracks (letter + widest choice, in em); with auto tracks WeasyPrint sized each
+    # column from its first choice, so a wider choice below it ran into the next column (g4-common-multiples p4: "10" over "E")
+    cw = max((_em(_text(x)) for x in items), default=1) + 2.1 * .575 + .55
+    gc = f';grid-template-columns:repeat({cols}, {cw * 1.05:.2f}em)' if cols > 1 else ''
+    sty = f' style="grid-template-rows:repeat({rows}, auto){gc}{";" + st if st else ""}"' if bottom and not pic else ''
     return f'<div class="{cls}"{sty}>{cells}</div>'
 
 
@@ -1189,8 +1193,11 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     if FULL_CHK >= 0:
         p0 = L['prereq'][FULL_CHK]; q0 = _vis(_pull(p0['q']))
         top = _num_space(_answers(f'<div data-q="pre-{FULL_CHK}" class="cell third full{" vcell" if 'class="vis"' in q0 else ""}"><span class="num">{CHKN(FULL_CHK)}</span>{q0}</div>', G_, 170, floor=True)[0], G_, avail=172, hmax=22)
-        rest = ''.join(chk(i, p) for i, p in enumerate(L['prereq']) if i != FULL_CHK)
-        checkrows = f'<div class="row checkrow">{top}</div><div class="row checkrow">{rest}</div>'
+        # S15: the checks keep their reading order (5, 6, 7): the checks before the full-row one, its row, then the rest
+        # (it went on top before, so "6" printed above "5" on g5-read-and-write-numbers-to-10000000)
+        pre = ''.join(chk(i, p) for i, p in enumerate(L['prereq']) if i < FULL_CHK)
+        post = ''.join(chk(i, p) for i, p in enumerate(L['prereq']) if i > FULL_CHK)
+        checkrows = ''.join(f'<div class="row checkrow">{r}</div>' for r in (pre, top, post) if r)
     else:
         checkrows = f'<div class="row checkrow">{"".join(chk(i, p) for i, p in enumerate(L["prereq"]))}</div>'
     blk(f'<div class="ican">I can: {ican}</div><div class="bar sec-warmup">Warm-up<span class="hint">{"Do 1. Then try 2." if len(wc) <= 2 else "Do 1 and 2. Then try 3 and 4."}</span></div>'

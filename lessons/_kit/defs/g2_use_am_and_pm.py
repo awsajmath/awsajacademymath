@@ -355,7 +355,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the card: a.m. or p.m?', choices=['a.m.', 'p.m'], answer='p.m', correct_when='Shows p.m: p.m.', tool={'k': 'clock', 'time': '12:30'}),
         dict(mode='tap', card='word', prompt='Point to the right time.', choices=['8:10 p.m.', '8:15 p.m.', '8:20 p.m.'], answer='8:15 p.m.', correct_when='Points to or taps 8:15 p.m.: 8:15 p.m.', tool={'k': 'clock', 'time': '8:15'}),
         dict(mode='say', prompt='Tell me your answer.', frame='It is ___.', correct_when='Says it (or points while the adult says it): a.m.', tool={'k': 'clock', 'time': '7:30'}),
-        dict(mode='tap', card='word', prompt='Point to the right answer.', choices=['9:13 p.m', '6:18 p.m', '10:11 p.m', '7:59 p.m'], answer='10:11 p.m', correct_when='Points to or taps 10:11 p.m: c) 10:11 p.m.', tool={'k': 'clock', 'time': '10:11'}),
+        dict(mode='tap', card='word', prompt='Point to the right answer.', choices=['9:13 p.m.', '6:18 p.m.', '10:11 p.m.', '7:59 p.m.'], answer='10:11 p.m.', correct_when='Points to or taps 10:11 p.m.: c) 10:11 p.m.', tool={'k': 'clock', 'time': '10:11'}),
         dict(mode='point', prompt='Point to the earliest time.', correct_when='Points to a) 12:13 a.m.', tool={'k': 'clock', 'time': '12:13'}),
         dict(mode='tap', card='word', prompt='Point to the clock that shows the time.', choices=['9:20 a.m.', '9:25 a.m.', '9:30 a.m.'], answer='9:25 a.m.', correct_when='Points to or taps 9:25 a.m.: 9:25 a.m.', tool={'k': 'clock', 'time': '9:25'}),
         dict(mode='say', prompt='Tell me the order, from the start.', frame='___, then ___, then ___.', correct_when='Says it (or points while the adult says it): 7:15 a.m., 12:10 p.m., 10:04 p.m.', tool={'k': 'clock', 'time': '7:15'}),
