@@ -471,7 +471,7 @@ W4_CSS = ('<style>.w4grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 24
 def guide_parts(g):
     """{heading: text} from a Guide D note (<h4>Heading</h4><p>..</p> or <ol><li>..</li></ol>)."""
     out = {}
-    for m in re.finditer(r"<h4[^>]*>(.*?)</h4>\s*(.*?)(?=<h4|$)", g or "", re.S):
+    for m in re.finditer(r"<h4[^>]*>(.*?)</h4>\s*(.*?)(?=<h4|<details|$)", g or "", re.S):
         body = m.group(2)
         items = re.findall(r"<li>(.*?)</li>", body, re.S)
         txt = " ".join(f"{k + 1}. {plain(x)}" for k, x in enumerate(items)) if items else plain(body)
