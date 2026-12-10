@@ -108,7 +108,6 @@
     { id: 'pkup', g: 'Lesson', label: 'Last problem', ic: 'chevron-up', el: () => $('#pkUp'), title: 'Pick the last problem (↑)' },
     { id: 'pkdn', g: 'Lesson', label: 'Next problem', ic: 'chevron-down', el: () => $('#pkDn'), title: 'Pick the next problem (↓)' },
     { id: 'big', g: 'Lesson', label: 'Show problem big', ic: 'maximize-2', el: () => $('#pkBig'), title: 'Show the picked You Do problem big (Enter)' },
-    { id: 'notes', g: 'Lesson', label: 'Teacher notes', ic: 'notepad-text', el: () => $('#notesBtn'), title: 'Teacher notes (N)' },
     { id: 'guide', g: 'Lesson', label: 'Guide', ic: 'notebook-text', el: () => $('#guideBtn'), title: 'Guide D teaching notes (G)', active: () => document.body.classList.contains('guideopen') },
     { id: 'xp', g: 'Lesson', label: 'Extra Practice', ic: 'plus', el: pick('#apHdrXp', '#xpBtn'), title: 'Extra Practice (X)' },
     { id: 'np', g: 'Lesson', label: 'No writing access', ic: 'hand', el: pick('#apNp', '#npBtn'), title: 'No writing access: answer this problem on the board (W)' },

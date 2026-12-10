@@ -646,4 +646,6 @@ Spot-check a sample from each grade and each form (not only the example Tim show
 - 9 Dec: Page number stays the big blue circle, moved to the top right beside the date (date shifts left); no problem resized or moved. Every problem gets a big blue circle number (PLAN S10, S11).
 - 10 Dec: Fraction word: "fourth" leads (the CCSS word); students still learn "quarter" as the same thing, e.g. "fourth (quarter)" on first use in each G2-G5 fractions lesson (D0 step 2).
 - 10 Dec: Steps must never show an answer that is not on the problem card. Guide steps written for two problems are used only when they fit the card (D0 step 1 redo, with a check in the probsteps assessment).
+- 10 Dec: Retire the yellow Teacher notes box (N key). All teacher notes live in the Guide panel, never one big block of text: the SAY, ASK, LOOK FOR cards per step (keep these, no new DO or WATCH FOR cards), and Watch for, ELL, Tier 2-3 under the support tabs.
 - 10 Dec (working rule): Before starting ANY job or part of a job, ask Tim questions about it (one at a time, each with a suggestion) and show mockups of anything new: before/after, or 2-3 options to pick from. Build only after Tim picks; merge only after Tim says yes.
+- 10 Dec: Extra pages: long answer choices shrink to fit the card (not below 55%). Later job: wrap long choices instead of shrinking (mockups first).
