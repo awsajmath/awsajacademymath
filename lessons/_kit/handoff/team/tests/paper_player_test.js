@@ -8,6 +8,8 @@
 //  - the strand (Form A) and rung shapes and the generic format (the warm-up sample) open too
 //  - the assessment strip on a strand page has Slides and Key slides links that open
 //  - no console errors or failed requests; no "test" in the shown text
+//  - S9: on a lesson's PDF (Sheet view) a top-bar problem dot stays on the PDF and focuses its problem (Learn and Extra Practice
+//    open their slides); the Slides switch then opens that problem's own slide
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -437,7 +439,53 @@ const shown = p => p.evaluate(() => document.body.innerText);
     await p.context().close();
   }
 
+  // S9 (Tim, 10 Dec): on the PDF (Sheet view), a top-bar problem dot stays on the PDF and focuses its problem; Learn (no
+  // problem on the PDF) and a We Do that is Extra Practice open their slide; the Slides switch opens the problem's own slide
+  {
+    const L = 'S9 top bar on the PDF';
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } });
+    const p = await ctx.newPage(); const errs = [];
+    p.on('pageerror', e => errs.push(String(e)));
+    await p.goto(BASE + 'lessons/g3-6-times-table-and-division-facts/index.html?layout=aplus&bar=simple', { waitUntil: 'load' });
+    await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && document.querySelector('#partbar .pb-dot') && document.querySelector('#sbView [data-v="pdf"]'), null, { timeout: 20000 }).catch(() => { });
+    const st = () => p.evaluate(() => { const N = window.AwsajPlayer.nav, q = N.sheetQ(); return { mode: N.mode(), q: q && q.q, slide: N.cur(), sheetView: document.body.classList.contains('ap-v-sheet') }; });
+    const toPdf = async () => { if ((await st()).mode !== 'sheet') { await p.click('#sbView [data-v="pdf"]'); await p.waitForTimeout(1500); } };
+    const badge = i => p.evaluate(i => { const s = window.AwsajPlayer.slides[i]; return s.dataset.sec + ' ' + ((s.querySelector('.badge') || {}).textContent || '').trim(); }, i);
+    // You Do 1 (its own slide, index 12) and You Do 3 (index 14): on the PDF as youdo-0 and youdo-6
+    for (const [dot, q] of [[12, 'youdo-0'], [14, 'youdo-6']]) {
+      await toPdf();
+      await p.click(`#partbar .pb-dot[data-go="${dot}"]`); await p.waitForTimeout(1200);
+      const a = await st();
+      ok(a.mode === 'sheet' && a.sheetView && a.q === q, `${L}: the dot of slide ${dot} stays on the PDF with ${q} in focus ${JSON.stringify(a)}`);
+      ok(await p.evaluate(() => !!document.querySelector('#sheet .sfocus')), `${L}: the problem's focus frame is drawn on the PDF`);
+      ok(await p.evaluate(d => !!document.querySelector(`#partbar .pb-dot.c[data-go="${d}"]`), dot), `${L}: the clicked dot ${dot} is the current dot`);
+      await p.click('#sbView [data-v="slides"]'); await p.waitForTimeout(1200);
+      const s = await st();
+      ok(s.mode === 'slides' && s.slide === dot, `${L}: the Slides switch opens the dot's own slide ${dot} ${JSON.stringify(s)} ${await badge(s.slide)}`);
+    }
+    // the problem in focus with no dot clicked (Next on the PDF): the Slides switch opens its own one-problem slide
+    await toPdf();
+    await p.evaluate(() => { const m = window.AwsajPlayer.sheetMap.find(x => x.q === 'youdo-3'); window.AwsajPlayer.nav.sheet(m); }); await p.waitForTimeout(1000);
+    await p.click('#sbView [data-v="slides"]'); await p.waitForTimeout(1200);
+    const y2 = await st();
+    ok(y2.mode === 'slides' && (await badge(y2.slide)) === 'You Do 2', `${L}: You Do 2 in focus on the PDF, Slides opens the You Do 2 slide ${JSON.stringify(y2)}`);
+    // no problem on the PDF: Learn (index 5) and We Do 4, an Extra Practice problem (index 11), open their slides
+    for (const dot of [5, 11]) {
+      await toPdf();
+      await p.click(`#partbar .pb-dot[data-go="${dot}"]`); await p.waitForTimeout(1200);
+      const a = await st();
+      ok(a.mode === 'slides' && a.slide === dot, `${L}: the dot of slide ${dot} (not on the PDF) opens its slide ${JSON.stringify(a)}`);
+    }
+    // the Warm-up answers slide (index 2): its problems are on the PDF, so it stays there
+    await toPdf();
+    await p.click('#partbar .pb-dot[data-go="2"]'); await p.waitForTimeout(1200);
+    const w = await st();
+    ok(w.mode === 'sheet' && w.q === 'warm-0', `${L}: Warm-up answers stays on the PDF at Warm-up 1 ${JSON.stringify(w)}`);
+    ok(!errs.length, `${L}: no page errors ${JSON.stringify(errs.slice(0, 5))}`);
+    await ctx.close();
+  }
+
   await b.close();
-  console.log(`paper_player_test: ${passes} passed, ${fails} failed`);
+  console.log(`paper_player_test:${passes} passed, ${fails} failed`);
   process.exit(fails ? 1 : 0);
 })();

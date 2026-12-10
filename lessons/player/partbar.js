@@ -47,12 +47,26 @@
     const it = items.find(x => x.sheet === m) || items.find(x => x.key && x.key === m.q) || items.find(x => x.key && m.q && m.q.startsWith(x.key + '-'));
     return it && it.slide != null ? it.slide : -1;
   }
+  // S9 (Tim, 10 Dec): every top-bar dot whose problem is on the PDF stays on the PDF. The problem map (AwsajNav.toc) points
+  // a part's problems at ONE slide (You Do 1, 2, 3 at the You Do slide that shows all three), so the one-problem slides
+  // (You Do 1, You Do 2 ...) and the answers slides (Warm-up answers, Check answers) found nothing and went to the slides.
+  // Now: the toc item of the slide itself; else the slide's first problem number (its badge) matched to the item with that
+  // number in the same part ("You Do 1", "Check 5"). A slide with no problem on the PDF (Learn, a We Do that is Extra
+  // Practice) still opens on the slides (Tim, 10 Dec, decision a).
   function sheetOfSlide(i) {
     const toc = (window.AwsajNav && window.AwsajNav.toc) || [], items = [].concat(...toc.map(pt => pt.items || []));
-    const it = items.find(x => x.slide === i && x.sheet); return it ? it.sheet : null;
+    const it = items.find(x => x.slide === i && x.sheet); if (it) return it.sheet;
+    const s = (P.slides || [])[i], pt = toc.find(p => !p.xp && (p.slides || []).includes(i));
+    const b = s && pt && s.querySelector('.badge'), n = b && (b.textContent || '').trim();
+    if (!n || !/^\d+$/.test(n)) return null;
+    const hit = pt.items.find(x => x.sheet && !/^Extra Practice/i.test(x.label || '') && ((x.label || '').match(/(\d+)\D*$/) || [])[1] === n);
+    return hit ? hit.sheet : null;
   }
   const sheetMode = () => { try { return P.nav.mode() === 'sheet'; } catch (e) { return false; } };
-  const cur = () => { try { return sheetMode() ? slideOfSheet(P.nav.sheetQ()) : P.nav.cur(); } catch (e) { return -1; } };
+  // the dot the teacher picked on the PDF stays ringed while its problem is in focus (You Do 1 is its own slide's dot,
+  // not the dot of the You Do slide that shows all three)
+  let picked = null;
+  const cur = () => { try { if (!sheetMode()) return P.nav.cur(); const q = P.nav.sheetQ(); return picked && picked.m === q ? picked.i : slideOfSheet(q); } catch (e) { return -1; } };
   // writing on a problem (pen or highlighter, on the slide or on the sheet) marks its dot and every dot before it done;
   // just focusing a problem does not (the dots before it fill, as on the slides). Kept for this visit (sessionStorage).
   const WK = 'awsajParts:written:' + (location.pathname || '');
@@ -123,6 +137,7 @@
     // the PDF view: the problem is focused on the sheet and zoomed in to, like a tap on the problem; a slide with no
     // problem on the sheet opens on the slides
     const m = sheetMode() && sheetOfSlide(i);
+    picked = m ? { i, m } : null;
     try { if (m) { P.nav.sheet(m); const A = window.AwsajAplus; if (A && A.refocus) setTimeout(() => A.refocus(), 60); } else P.nav.go(i); } catch (x) { }
     setTimeout(render, 30);
   }
@@ -156,5 +171,6 @@
     addEventListener('pointerup', e => { if (!down) return; const d = down; down = null;
       if (sheetMode()) noteWritten(slideOfSheet(sheetSpot(d.x, d.y) || P.nav.sheetQ())); else noteWritten(P.nav.cur()); }, true);
   })();
-  Object.assign(A, { render, decks: () => decks, plan: () => (P ? plan() : []), cur: () => (P ? cur() : -1), written: () => written });
+  Object.assign(A, { render, decks: () => decks, plan: () => (P ? plan() : []), cur: () => (P ? cur() : -1), written: () => written,
+    pickedSlide: q => (picked && q && picked.m === q ? picked.i : -1) });
 })();
