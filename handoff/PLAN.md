@@ -29,8 +29,9 @@ How to run it:
   FIRST: read the reports and give Tim a short plan: the order to build these in, what each step changes, and any questions. Do not change site files until Tim says go. Rules as always: US spelling, no em dashes, "assessment" not "test", "instructional assistant" not "TA".
   This D0 plan then replaces the build details of S0, M9, L5 and L6 above where they differ (S0 is done by the Duet audit).~~ (plan given to Tim, 10 Dec)
   D0 build order (Tim said go, 10 Dec): 1 Steps bugs, 2 light-touch teacher wording PK4-G5 (exchange, WATCH FOR bug, ELL frames, Tier 2-3), 3 card text edit pass K-3, 4 Build/See steps + Concrete switch (L6), 5 one materials list (M9), 6 printable concrete library, 7 L5 full Steps pass. Ask Tim the reports' open questions one at a time as each step starts.
-  - [x] ~~D0-1. Steps bugs: guideSteps() lost a step after a step ending in a number; textOf() dropped numbers like "than 45." from problem words.~~ (merged 7fc35c08e, 10 Dec)
-  - [ ] D0-2. Light-touch teacher wording PK4-G5 (next).
+  - [x] ~~D0-1a. Steps: textOf() dropped numbers like "than 45." from problem words.~~ (merged 7fc35c08e, 10 Dec)
+  - [ ] D0-1b. Steps: guideSteps() loses a step after a step ending in a number. First fix (7fc35c08e) showed answers from another problem ("30 and 45" on a 90 - 60 card) and was undone (44ded4194); redo with a guard (only use guide steps whose answers are on the card) plus an assessment check. In progress on branch steps-guide-guard.
+  - [ ] D0-2. Light-touch teacher wording PK4-G5. First part, the WATCH FOR bug in Teacher notes, in progress on branch watchfor-fix. Fraction word: fourth leads (Tim, 10 Dec).
 
 ## Small (minutes to an hour each, smallest first)
 - [ ] S1. Test branch `pen-rail-44` (44 px touch targets on the pen rail and panel row); show Tim; merge if he agrees.
