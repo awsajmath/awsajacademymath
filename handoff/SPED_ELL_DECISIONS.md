@@ -662,3 +662,4 @@ Spot-check a sample from each grade and each form (not only the example Tim show
 - 10 Dec (S4): every area-model problem, papers and screens: area model left, column addition of the parts right, then the equation line. Approved from mockup.
 - 10 Dec (S5): Warm-up option B: answer in the top strip; pictures beside words on question slides.
 - 10 Dec (S2, open): Tim wants a small Feedback button on every question (slides and PDFs); asked for one more mockup: a small feedback bubble plus a "+" for more options in the bottom right corner of each problem.
+- 10 Dec (intervention levels): lesson intervention (paperclip ladder), unit intervention (3-6 prerequisite lessons per unit) for 1-2 grades behind, intervention pathway (faster strand walk) for 3+ grades behind; tier cut stays at 3 grades. Unit pre-test starts at PK on the unit's own chains with a stop rule; unit post-test covers only the unit and matches the pre-test New items. Details in PLAN L8.
