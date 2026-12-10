@@ -797,16 +797,41 @@ def _top_spans(s):
 AB = 'ABCDEFGHIJKL'
 
 
-def _lettered(p_inner, bottom):
+# the choices' type size before --k: .lch is 20pt * --fs (each grade's --fs is in STYLE: body.g1 ... body.gpk)
+LCH_FS = {'PK4': 1.5, 'Kindergarten': 1.4, 'Grade 1': 1.3, 'Grade 2': 1.2, 'Grade 3': 1.12}
+# the text width (mm) inside a card: the page body is 188 mm, cards in a row have 3 mm gaps and 2.5 mm padding a side
+CELL_W = {'full': 183, 'half': 87.5, 'third': 55.5}
+
+
+def _lch_fit(items, width, lettered=True, cols=1, gap=7, pad=1):
+    """Width cap (S3, 10 Dec): the scale (<= 1) that keeps the widest choice on one line inside its card. Choices do
+    not wrap (white-space: nowrap), so a long one ("c) half past 10 at night" at G1 size) ran past its card and the
+    page margin (16 Extra Practice pages). 1 when it fits (most cards: nothing changes); 0.55 at the least."""
+    if not width: return 1
+    f = 20 * 25.4 / 72 * LCH_FS.get(GRADE, 1)
+    room = (width - pad - gap * (cols - 1)) / cols
+    need = max((_em(_text(x)) + (2.1 * .575 + .55 if lettered else 0)) * 1.05 for x in items) * f
+    return max(.55, min(1, room / need)) if need else 1
+
+
+def _lch_style(k):
+    return f'font-size:calc(20pt * var(--fs) * var(--k) * {k:.3f})' if k < 1 else ''
+
+
+def _lettered(p_inner, bottom, width=None):
     """a choice list (p.choices) as lettered choices (Tim, 4 Dec; handoff/mockups/stacking/option-5): numbers and words
     bare beside a blue letter circle (A, B, C, D); a picture choice keeps its box and gets a lettered bubble beside it
-    (option 4). bottom: the choices end the card, so they sit at its bottom and leave work room above them."""
+    (option 4). bottom: the choices end the card, so they sit at its bottom and leave work room above them.
+    width: the card's text width in mm (CELL_W): a list too wide for it gets a smaller type size (_lch_fit)."""
     items = [x for t, x in _top_spans(p_inner) if re.search(r'class="(?:ch|pick)\b', t)]
     if not items: return None
     if not bottom:
         # in the middle of a problem ("41 is [less than] [greater than] 38", "Circle <, > or ="): the choices ARE the
         # question, so they are circled in place, bare and big, with no letters (DESIGN_RULES 2, Tim, 4 Dec)
-        return '<div class="lch mid inplace">' + ''.join(f'<span class="lc"><span class="v">{x}</span></span>' for x in items) + '</div>'
+        pic = any('<svg' in x or '<img' in x for x in items)
+        st = '' if pic else _lch_style(_lch_fit(items, width, lettered=False, pad=0))
+        return (f'<div class="lch mid inplace"' + (f' style="{st}"' if st else '') + '>'
+                + ''.join(f'<span class="lc"><span class="v">{x}</span></span>' for x in items) + '</div>')
     pic = any('<svg' in x or '<img' in x for x in items)
     n = len(items)
     longest = max(len(_text(x)) for x in items)
@@ -816,7 +841,8 @@ def _lettered(p_inner, bottom):
     rows = -(-n // cols)
     cells = ''.join(f'<span class="lc"><span class="L">{AB[k]}</span><span class="v">{x}</span></span>' for k, x in enumerate(items))
     cls = 'lch' + (' pic' if pic else '') + (' bot' if bottom else ' mid') + (f' cols{cols}' if bottom and not pic else '')
-    sty = f' style="grid-template-rows:repeat({rows}, auto)"' if bottom and not pic else ''
+    st = '' if pic else _lch_style(_lch_fit(items, width, cols=cols))
+    sty = f' style="grid-template-rows:repeat({rows}, auto){";" + st if st else ""}"' if bottom and not pic else ''
     return f'<div class="{cls}"{sty}>{cells}</div>'
 
 
@@ -835,10 +861,12 @@ def lettered_choices(html):
         if 'class="choices' not in inner:
             out.append(html[pos:end]); pos = end; continue
         open_ = m.group(0)
+        kls = re.search(r'class="([^"]*)"', open_).group(1).split()
+        width = CELL_W['full' if 'full' in kls else 'third' if 'third' in kls else 'half']
         def one(c):
             rest = inner[c.end():]
             bottom = not re.sub(r'<div class="gapfill"></div>|</div>|\s', '', rest)
-            new = _lettered(c.group(1), bottom)
+            new = _lettered(c.group(1), bottom, width)
             if new is None: return c.group(0)
             return ('<div class="gapfill"></div>' + new) if bottom else new
         inner2 = re.sub(r'<p class="choices[^"]*">((?:(?!</p>).)*)</p>', one, inner, flags=re.S)
