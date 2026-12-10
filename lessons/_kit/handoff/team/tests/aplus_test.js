@@ -845,9 +845,10 @@ async function oneSheet(browser, slug, W, H, theme) {
     const fb = await p.evaluate(() => ({ view: AwsajAplus.view(), pdfPages: document.querySelectorAll('#sheet .spage:not(.hpage) canvas').length, html: document.querySelectorAll('#sheet iframe.hframe').length,
       mg: [...document.querySelectorAll('#apTeach .ap-mgc, #apTeach .ap-mga')].map(b => b.disabled), note: (() => { const n = document.getElementById('apPdfNote'); return n.classList.contains('on') && getComputedStyle(n).display !== 'none' ? n.textContent : ''; })() }));
     ok(fb.view === 'sheet' && fb.pdfPages >= 2 && !fb.html, `${label}: fallback: the PDF's pages in the Sheet view ${JSON.stringify(fb)}`);
-    ok(fb.mg.length === 2 && fb.mg.every(Boolean) && /PDF only/.test(fb.note), `${label}: fallback: magic pens off, with a note ${JSON.stringify(fb)}`);
-    await p.keyboard.press('m'); await p.waitForTimeout(200);
-    ok(await p.evaluate(() => !AwsajMagic.mode()), `${label}: fallback: M does not turn a magic pen on`);
+    // S13 (Tim, 10 Dec): Magic color stays on for pen shapes; Magic answer is off
+    ok(fb.mg.length === 2 && !fb.mg[0] && fb.mg[1] && /PDF only/.test(fb.note), `${label}: fallback: Magic answer off, Magic color on, with a note ${JSON.stringify(fb)}`);
+    await p.keyboard.press('Shift+M'); await p.waitForTimeout(200);
+    ok(await p.evaluate(() => !AwsajMagic.mode()), `${label}: fallback: Shift+M does not turn Magic answer on`);
     // the pen still writes on the PDF page
     await p.click('#apTeach [data-ink=pen]'); await settle(p);
     const ip = await p.evaluate(() => { const r = AwsajAplus.problemRect(); return [r.x + r.w * .3, r.y + r.h * .5]; });
