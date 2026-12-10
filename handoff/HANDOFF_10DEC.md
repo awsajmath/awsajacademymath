@@ -12,7 +12,7 @@ Tim's working rules (10 Dec): before ANY job, ask Tim questions ONE AT A TIME, e
 |---|---|---|
 | page-number-top | S10 page number top right on every paper (assessments keep small gray "Page n of N", moved top right) | 6 samples approved; full re-print of all papers in progress; check every page box unchanged. If s15-margins merges first, rebase and re-print those lessons. |
 | s15-margins | S15 right-edge fixes: cards shrink the long word; sheets re-printed only where no problem moves (others left for S14); "the distance around" wording; 3 non-choice pages fixed; "10:11 p.m." typo | building; Tim must see pictures of the 3 non-choice pages before merge |
-| s2-feedback-pair | S2 small 22 px pair bottom-right of every problem: feedback bubble + "+" for other options | building |
+| s2-feedback-pair | S2 small 22 px pair bottom-right of every problem: feedback bubble + "+" for other options | MERGED eeeb8d57b |
 | s13-magic-pen | S13 magic pen fills only the tapped part; see-through fills in pen shapes; plate open space only; 1 cm gap | building |
 If a branch is missing or half-done, check `git log origin/<branch>`; agent worktrees were under .claude/worktrees/ in the old session and are gone.
 
