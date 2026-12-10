@@ -111,3 +111,17 @@ html.sb.aplus #apdeck.collapsed > #sbar #sbCount{max-width:72px;text-align:cente
 html.sb.aplus #apdeck.collapsed > #sbar .sb-count span, html.sb.aplus #apdeck.collapsed > #sbar .sb-count b{max-width:72px}
 html.sb.aplus.sb-foot #apdeck.collapsed #apTabbar{bottom:var(--sb-colh,420px);overflow:hidden}
 html.aplus.sb-foot #toast{bottom:calc(var(--ap-bar) + 66px)}
+/* Clear on the bar (Tim, 10 Dec, S12): the icon and the word, also in the A+ icon row (its neighbors' height); a deck made
+   too narrow for the row drops the word (fitBar: .tight);
+   the deck folded to its thin rail, the word drops (the button keeps its name for screen readers) */
+html.sb.aplus #apdeck > #sbar .sb-b.clr{width:auto;padding:0 12px 0 10px;gap:6px}
+html.sb.aplus #apdeck > #sbar .sb-b.clr .sb-w{display:inline}
+html.sb.aplus #apdeck.collapsed > #sbar .sb-b.clr{width:42px;padding:0}
+html.sb.aplus #apdeck.collapsed > #sbar .sb-b.clr .sb-w{display:none}
+html.sb.aplus #apdeck > #sbar.tight .sb-b.clr{width:42px;padding:0}
+html.sb.aplus #apdeck > #sbar.tight .sb-b.clr .sb-w{display:none}
+/* a screen narrower than 1366 px (the classic bar): last, the spacing trims again and Clear keeps only its icon */
+#sbar.tightest .sb-b{padding:0 8px;gap:5px}
+#sbar.tightest .sb-in{gap:4px}
+#sbar.tightest .sb-gap{width:2px}
+#sbar.tightest .sb-b.clr .sb-w{display:none}
