@@ -1,7 +1,8 @@
-/* One corner button per problem (probmenu.js): one small square button in the problem's corner; touching it opens a
-   small group of small square icon buttons (Steps, Answer, Easier, Same, Harder, Practice page, Feedback).
-   --pmu = one screen px in the menu's own px (set by probmenu.js), so every button is 46 x 46 px on screen. */
-.pm{--pmu:1;position:absolute;z-index:3;display:block;width:calc(46px * var(--pmu));height:calc(46px * var(--pmu));font-family:Lexend,Andika,sans-serif;line-height:1}
+/* One corner pair per problem (probmenu.js, Tim 10 Dec, S2 size S): a Feedback bubble and a "+" in the problem's
+   bottom-right corner, 22 px on screen, a thin outline, 4 px apart. The "+" opens a small group of icon buttons
+   (Steps, Answer, Easier, Same, Harder, Practice page). --pmu = one screen px in the menu's own px (set by
+   probmenu.js), so the pair's buttons are 22 x 22 px on screen and the group's 46 x 46 px. */
+.pm{--pmu:1;position:absolute;z-index:3;display:flex;flex-direction:row;align-items:center;gap:calc(4px * var(--pmu));width:max-content;height:calc(22px * var(--pmu));font-family:Lexend,Andika,sans-serif;line-height:1}
 .pm-x{flex:none;box-sizing:border-box;width:calc(46px * var(--pmu));height:calc(46px * var(--pmu));padding:0;margin:0;border:calc(2px * var(--pmu)) solid currentColor;border-radius:calc(11px * var(--pmu));
   background:#fff;color:#1F4E8C;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(1px * var(--pmu));
   box-shadow:0 calc(1px * var(--pmu)) calc(4px * var(--pmu)) rgba(0,0,0,.22);-webkit-tap-highlight-color:transparent;touch-action:manipulation;font-family:inherit}
@@ -10,43 +11,46 @@
 .pm-x:hover{background:#FFF6CC}.pm-x:active{transform:scale(.96)}
 .pm-x:focus-visible{outline:calc(3px * var(--pmu)) solid #FFC400;outline-offset:calc(1px * var(--pmu))}
 .pm.open>.pm-b{background:#1F4E8C;color:#fff;border-color:#1F4E8C}
+/* the pair: small, a thin outline, a small icon; its tap area a little larger than what is drawn (invisible) */
+.pm>.pm-s{position:relative;width:calc(22px * var(--pmu));height:calc(22px * var(--pmu));border:calc(1px * var(--pmu)) solid #9fb0c6;border-radius:calc(6px * var(--pmu));box-shadow:none;gap:0}
+.pm>.pm-s::before{content:"";position:absolute;inset:calc(-6px * var(--pmu)) calc(-2px * var(--pmu))}
+.pm>.pm-s .lu{width:calc(13px * var(--pmu));height:calc(13px * var(--pmu));stroke-width:2}
+.pm>.pm-s .pm-w{display:none}
+.pm>.pm-fb{color:#455a75}
+.pm.open>.pm-b{border-color:#1F4E8C}
+.pm.pm-fbonly>.pm-b{display:none}
+.pm-g>[data-pm="feedback"]{display:none}
 .pm-steps{color:#7A4A00}.pm-answer{color:#C62828}.pm-easier{color:#2E7D32}.pm-harder{color:#B23B12}.pm-same{color:#1F4E8C}.pm-practice{color:#6A3FA0}.pm-feedback{color:#455a75}
 .pm-steps.ps-wait{opacity:.55;cursor:progress}
 /* the group: closed until the corner button is touched; beside it toward the inside of the screen */
 .pm>.pm-g{display:none;position:absolute;z-index:8;gap:calc(6px * var(--pmu));background:#fff;border:calc(2px * var(--pmu)) solid #1F4E8C;border-radius:calc(13px * var(--pmu));padding:calc(6px * var(--pmu));box-shadow:0 calc(4px * var(--pmu)) calc(16px * var(--pmu)) rgba(0,0,0,.3);flex-direction:row;width:max-content}
 .pm.open>.pm-g{display:flex}
-.pm.pm-at-l>.pm-g{top:calc(-8px * var(--pmu));right:calc(100% + 6px * var(--pmu))}
-.pm.pm-at-r>.pm-g{top:calc(-8px * var(--pmu));left:calc(100% + 6px * var(--pmu))}
+.pm.pm-at-l>.pm-g{bottom:calc(-8px * var(--pmu));right:calc(100% + 6px * var(--pmu))}
+.pm.pm-at-r>.pm-g{bottom:calc(-8px * var(--pmu));left:calc(100% + 6px * var(--pmu))}
 .pm.pm-at-d>.pm-g{top:calc(100% + 6px * var(--pmu));right:calc(-8px * var(--pmu))}
 .pm.pm-at-u>.pm-g{bottom:calc(100% + 6px * var(--pmu));right:calc(-8px * var(--pmu))}
 .pm.pm-at-dl>.pm-g{top:calc(100% + 6px * var(--pmu));left:calc(-8px * var(--pmu))}
 .pm.pm-at-ul>.pm-g{bottom:calc(100% + 6px * var(--pmu));left:calc(-8px * var(--pmu))}
 .pm.open{z-index:12}
-/* a one-problem slide: at the top right, under the title bar, in the slide's side margin */
-.pm.pm-slide{right:calc(12px * var(--pmu))}
-/* a slide with no single problem (title, Learn, answers ...): Feedback on the slide, in its bottom-right corner */
-.pm.pm-page{right:calc(12px * var(--pmu));bottom:calc(12px * var(--pmu))}
-body.fill section.pm-host-page>.fillarea{bottom:calc(var(--pmh, 60px) + 4px)}
-html.stems body.fill section.st.pm-host-page>.fillarea{bottom:max(var(--st-bot, 14px), calc(var(--pmh, 60px) + 4px))!important}
-/* a box (Warm-up, Check, Exit): the box's top-right corner; the box's content keeps clear of it (--pmw) */
-.pm.pm-cell{top:calc(8px * var(--pmu));right:calc(8px * var(--pmu))}
+/* a one-problem slide, and a slide with no single problem (title, Learn, answers ...): the slide's bottom-right corner;
+   the slide's content keeps clear of its band at the bottom (--pmh, set by probmenu.js) */
+.pm.pm-slide,.pm.pm-page{right:calc(5px * var(--pmu));bottom:calc(5px * var(--pmu))}
+body.fill section.pm-host-page>.fillarea,body.fill section.pm-host-slide>.fillarea{bottom:max(14px, calc(var(--pmh, 40px) + 2px))}
+html.stems body.fill section.st.pm-host-page>.fillarea,html.stems body.fill section.st.pm-host-slide>.fillarea{bottom:max(var(--st-bot, 14px), calc(var(--pmh, 40px) + 2px))!important}
+/* a box (Warm-up, Check, Exit): the box's bottom-right corner; the box's content keeps clear of its band (--pmh) */
+.pm.pm-cell{right:calc(4px * var(--pmu));bottom:calc(4px * var(--pmu))}
 .pm-host-cell{position:relative}
-body.fill .fillcell.pm-host-cell>.fillarea{right:calc(var(--pmw, 0px) + 10px)}
-body:not(.fill) .pm-host-cell{padding-right:calc(var(--pmw, 0px) + 10px)}
-.pm-host-cell.pm-host-cell>.wtag{right:calc(var(--pmw, 0px) + 6px)}
+body.fill .fillcell.pm-host-cell>.fillarea{bottom:max(16px, calc(var(--pmh, 0px) + 2px))}
+body:not(.fill) .pm-host-cell{padding-bottom:calc(var(--pmh, 0px) + 2px)}
 /* the big view of a box (player.js popMenu): small, in the box's top-right corner, above the scaled copy */
 .pm.pm-pop{z-index:20}
-/* a You Do list row: at the row's right end */
-.pm.pm-row{position:relative;flex:none;margin-left:auto;align-self:center}
-/* the PDF view: the problem's top-right corner on its page, or beside the page */
+/* a You Do list row: at the row's right end, at its bottom */
+.pm.pm-row{position:relative;flex:none;margin-left:auto;align-self:flex-end;margin-bottom:calc(3px * var(--pmu))}
+/* the PDF view: always in the problem's bottom-right corner on its page, sized with the page (probmenu.js cornerOf) */
 .pm.pm-sheet{z-index:6}
 .pm.pm-sheet.open{z-index:14}
-.pm.pm-out>.pm-b .pm-w{font-size:calc(8.5px * var(--pmu))}
-/* Steps playing in place: the corner button waits */
+/* Steps playing in place: the corner pair waits */
 .ps-playing>.pm{visibility:hidden}
 /* More > Problem buttons off; never printed */
 html.rg-off .pm{display:none!important}
 @media print{.pm{display:none!important}}
-/* the classic PDF view: a gutter right of the pages for the buttons that cannot sit on a small problem */
-html:not(.aplus) body.pm-gutter .spage{width:min(980px,calc(94% - 130px))}
-html.rg-off body.pm-gutter .spage{width:min(980px,94%)}

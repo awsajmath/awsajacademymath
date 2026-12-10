@@ -431,8 +431,9 @@ html.aplus #apBody.two.stack::after{top:calc(50% - 1px);bottom:auto;left:12px;ri
 html.aplus .ap-tab.second{background:var(--c-panel2);color:var(--c-ink);box-shadow:inset 0 -4px 0 var(--c-acc)}
 html.aplus #apTwo.on{background:var(--c-acc-soft);box-shadow:inset 0 0 0 2px var(--c-acc)}
 html.aplus #apdeck.collapsed #apTwo,html.aplus #apTwo[hidden]{display:none}
-/* a lesson with only a sheet PDF: a small note on the Sheet view (the magic pens are off there); classic's own note hides */
-html.aplus #apPdfNote{display:none;position:fixed;left:96px;top:calc(var(--ap-hdr) + 8px);z-index:30;max-width:min(560px,calc(100vw - 112px));padding:6px 12px;border-radius:8px;background:var(--c-panel);color:var(--c-ink);border:1px solid var(--c-line);font:13px Lexend,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+/* a lesson with only a sheet PDF: a small note on the Sheet view (the magic pens are off there), in the gray margin
+   beside the page (aplus.js placePdfNote sets left, top and max-width); classic's own note hides */
+html.aplus #apPdfNote{display:none;position:fixed;left:96px;top:calc(var(--ap-hdr) + 8px);z-index:30;max-width:200px;box-sizing:border-box;line-height:1.35;padding:6px 12px;border-radius:8px;background:var(--c-panel);color:var(--c-ink);border:1px solid var(--c-line);font:13px Lexend,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.12)}
 html.aplus body.ap-v-sheet #apPdfNote.on{display:block}
 html.aplus #sheet .sheetnote{display:none}
 

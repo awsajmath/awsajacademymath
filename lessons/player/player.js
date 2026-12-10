@@ -555,10 +555,12 @@
     const after = own.map(fit), grew = own.every((c, i) => !want[i] || (after[i] && after[i].a >= before[i].a * 1.25));
     if (!grew) apply(false);
   }
-  // the left edge (slide px) of the button column of a one-problem slide (Steps, Regenerate), or 0
+  // the left edge (slide px) of a button column on the right of a one-problem slide, or 0. The problem's corner pair
+  // (probmenu.js: Feedback and +) sits in the slide's bottom-right corner and keeps its own band at the bottom (--pmh),
+  // so it takes no column (Tim, 10 Dec, S2)
   function btnCol(sec) {
     let x = 0;
-    sec.querySelectorAll(':scope > .pm:not(.pm-page)').forEach(c => { if (getComputedStyle(c).display === 'none') return;
+    sec.querySelectorAll(':scope > .pm:not(.pm-page):not(.pm-slide)').forEach(c => { if (getComputedStyle(c).display === 'none') return;
       const r = slideRect(c); if (r.w > 1 && r.x > 800) x = x ? Math.min(x, r.x) : r.x; });
     return x;
   }
@@ -705,16 +707,17 @@
     popEl.hidden = false; popHead.hidden = false; document.body.classList.add('popopen');
     fitPop(); redraw(); return true;
   }
-  /* the big view of a box: a SMALL corner button in the box's top-right corner (Tim, 6 Dec), outside the scaled copy so
-     it keeps its size. Its buttons are the box's own corner menu (Steps, Answer, Easier, Same, Harder, Practice,
-     Feedback): a touch closes the big view and runs that button on the slide's box. */
-  const POPM = 34;                          // its size on screen (px)
+  /* the big view of a box: the box's corner pair (Feedback and +) in the box's top-right corner (Tim, 6 Dec), outside
+     the scaled copy so it keeps its size. Its buttons are the box's own (Feedback, and in the + group Steps, Answer,
+     Easier, Same, Harder, Practice): a touch closes the big view and runs that button on the slide's box. */
+  const POPM = 22, POPW = 2 * POPM + 4;     // one button's size on screen (px), and the pair's width
   let popM = null, popSrc = null;
   function popMenu(src) {
     if (popM) { popM.remove(); popM = null; }
     popSrc = src; const orig = src && src.querySelector(':scope > .pm'); if (!orig || !orig.querySelector('.pm-g [data-pm]')) return;
     popM = orig.cloneNode(true); popM.removeAttribute('id');
-    popM.className = 'pm pm-pop pm-at-l'; popM.style.cssText = `--pmu:${(POPM / 46 / (scale || 1)).toFixed(4)}`;      // the stage is scaled: POPM screen px
+    popM.className = 'pm pm-pop pm-at-d'; popM.style.cssText = `--pmu:${(1 / (scale || 1)).toFixed(4)}`;      // the stage is scaled: POPM screen px
+    const fb = popM.querySelector(':scope > .pm-fb'); if (fb) fb.onclick = e => { e.stopPropagation(); const t = orig.querySelector(':scope > .pm-fb'); closePop(); if (t) t.click(); };
     popM.querySelector('.pm-b').onclick = e => { e.stopPropagation(); const o = !popM.classList.contains('open'); popM.classList.toggle('open', o); popM.querySelector('.pm-b').setAttribute('aria-expanded', String(o)); };
     popM.querySelectorAll('.pm-g [data-pm]').forEach(b => b.onclick = e => {
       e.stopPropagation(); const k = b.dataset.pm, t = orig.querySelector(`.pm-g [data-pm="${k}"]`);
@@ -725,10 +728,8 @@
     if (!popM) return;
     const c = popEl.querySelector('.ypi .ypgrid > *'), bx = popEl.querySelector('.ypb'); if (!c) return;
     const r = c.getBoundingClientRect(), b = bx.getBoundingClientRect();
-    const z = scale || 1; popM.style.setProperty('--pmu', (POPM / 46 / z).toFixed(4));
-    popM.style.top = Math.max(4, (r.top - b.top) / z + 6) + 'px'; popM.style.left = Math.min(b.width / z - POPM / z - 4, (r.right - b.left) / z - POPM / z - 6) + 'px';
-    // the box's content keeps clear of it (--pmw is in the box's own px)
-    const k = r.width / (c.offsetWidth || 1); c.style.setProperty('--pmw', Math.round((POPM + 8) / (k || 1)) + 'px');
+    const z = scale || 1; popM.style.setProperty('--pmu', (1 / z).toFixed(4));
+    popM.style.top = Math.max(4, (r.top - b.top) / z + 6) + 'px'; popM.style.left = Math.min(b.width / z - POPW / z - 4, (r.right - b.left) / z - POPW / z - 6) + 'px';
   }
   popEl.addEventListener('click', e => { if (popM && popM.classList.contains('open') && !e.target.closest('.pm')) popM.classList.remove('open'); });
   function closePop(quiet) {

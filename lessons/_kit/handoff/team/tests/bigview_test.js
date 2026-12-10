@@ -49,7 +49,7 @@ async function load(p, url, si) {
       ok(r.out === 0, `${tag}: nothing sticks out of the box (${r.out})`);
       ok(r.tagIn, `${tag}: the topic label is inside the box, not on its border`);
       ok(r.copiedMenu === 0, `${tag}: the slide's corner button is not copied into the big view`);
-      ok(!r.menu || (r.menu.w <= 44 && r.menu.h <= 44 && r.menu.w >= 24 && r.menu.inCorner), `${tag}: its corner button is small, in the box's top-right corner ${JSON.stringify(r.menu)}`);
+      ok(!r.menu || (r.menu.w <= 26 && r.menu.h <= 26 && r.menu.w >= 18 && r.menu.inCorner), `${tag}: its corner + button is small (22 px), in the box's top-right corner ${JSON.stringify(r.menu)}`);
     }
     // the big view's corner button works: Steps from it plays the box's steps on the slide
     const hasSteps = await p.evaluate(() => !!document.querySelector('#ydpop .pm-pop [data-pm="steps"]'));

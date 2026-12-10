@@ -186,6 +186,20 @@
     // the student sheet: its pages go into one column that the camera moves
     const sheetCam = h('div', 'apcam'); sheetEl.appendChild(sheetCam);
     const pdfNote = h('div', 'ap-ui', 'This lesson\'s sheet is a PDF only: you can write on it, but the magic pens are off.'); pdfNote.id = 'apPdfNote'; body.appendChild(pdfNote);
+    // the note sits in the gray margin beside the page (the wider side), never on the page (Tim, 10 Dec, S2)
+    function placePdfNote() {
+      if (!pdfNote.classList.contains('on')) return;
+      const pg = document.querySelector('#sheet .spage'), sh = document.getElementById('sheet'); if (!pg || !sh) return;
+      const p = pg.getBoundingClientRect(), b = sh.getBoundingClientRect(), dk = document.getElementById('apdeck');
+      let r0 = b.right, l0 = b.left; if (dk && dk.offsetWidth) { const d = dk.getBoundingClientRect(); if (d.left > p.right) r0 = Math.min(r0, d.left); }
+      const rail = document.getElementById('apPen'); if (rail && rail.offsetWidth) { const r = rail.getBoundingClientRect(); if (r.right < p.left) l0 = Math.max(l0, r.right); }
+      // the left margin, or the right one when it is wider
+      const L = p.left - l0 - 24, R = r0 - p.right - 24, right = R > L + 20;
+      pdfNote.style.left = (right ? p.right + 12 : l0 + 12) + 'px';
+      pdfNote.style.maxWidth = Math.max(120, right ? R : L) + 'px';
+      pdfNote.style.top = Math.max(b.top + 8, p.top + 8) + 'px';
+    }
+    setInterval(placePdfNote, 600); window.addEventListener('resize', placePdfNote);
 
     /* ================================================================ state */
     const KEY = 'deck:' + LID;
@@ -1357,7 +1371,7 @@
       const noMagic = pdfOnly && view === 'sheet';
       $$('#apTeach .ap-mgc, #apTeach .ap-mga').forEach(b => { b.disabled = noMagic; b.dataset.t0 = b.dataset.t0 || b.title; b.title = noMagic ? 'Magic pens are off: this lesson\'s sheet is a PDF only' : b.dataset.t0; });
       if (noMagic && MG && MG.mode()) { MG.off(); syncInk(); }
-      pdfNote.classList.toggle('on', noMagic);
+      pdfNote.classList.toggle('on', noMagic); placePdfNote();
       // Show answer: any slide, pop-up or sheet (PDF view) page with an answer (player.js answer, magic.js)
       const AN = P.answer, ansHas = AN ? AN.has() : !!$('#stage section.on .answer'), ansOn = ansHas && (AN ? AN.shown() : !$('#stage section.on .answer').hidden);
       $('#apHdrAns').hidden = !ansHas;
