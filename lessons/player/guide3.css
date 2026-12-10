@@ -157,3 +157,8 @@ html.aplus[data-theme=dark] #guide .g3cvfb{background:#1b2433;color:#a5d6a7;bord
 #guide .g3np .g3sw[aria-checked="true"]{background:#f6c344;border-color:#a67c00;color:#3d2c00}
 #guide .g3np .g3sw[aria-checked="false"] .g3pin{opacity:.55;filter:grayscale(1)}
 #guide .g3pin{font-size:15px;line-height:1}
+
+/* a fraction in the SAY / ASK / LOOK FOR lines: stacked like the slide */
+.g3fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;font-size:.9em;margin:0 .12em}
+.g3fr .g3fn{border-bottom:2px solid currentColor;padding:0 .1em}
+.g3fr .g3fd{padding:0 .1em}

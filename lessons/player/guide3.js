@@ -53,6 +53,14 @@
     return e.textContent.replace(/\s+/g, ' ').replace(/\s+([,.;:?!)])/g, '$1').replace(/\(\s+/g, '(').trim(); };
   // house wording: no em dashes, never "test" (the word in a note: "check")
   const tidy = s => String(s || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/[★☆]+\s*/g, '').replace(/\s*[—–]\s*/g, ', ').replace(/\bTest\b/g, 'Check').replace(/\btest\b/g, 'check').replace(/\s+/g, ' ').trim();
+  // a line's html: its fractions (4/7, the mixed number 3 3/4 as 3 beside 3/4) stacked like the slide (Tim, 10 Dec)
+  const frHtml = s => esc(s).replace(/(^|[^\d/.,])(\d+)\s*\/\s*(\d+)(?![\d/])/g, (m, a, n, d) => `${a}<span class="g3fr" aria-label="${n}/${d}"><span class="g3fn">${n}</span><span class="g3fd">${d}</span></span>`);
+  // SAY is spoken: a decimal is read with its place value (4.62 "4 and 62 hundredths", 0.6 "6 tenths"); money as written
+  const PLACE = ['', 'tenth', 'hundredth', 'thousandth'];
+  const sayDec = s => String(s || '').replace(/(^|[^\d.,])((?:QR|AED|Dh|dh|\$|£|€)\s*)?(\d+)\.(\d{1,3})(?!\d|[.,]\d|\s*(?:dirhams?|fils|dh|AED|QR)\b)/g, (m, a, cur, w, f) => {
+    if (cur) return m;
+    const n = +f, u = PLACE[f.length] + (n === 1 ? '' : 's');
+    return a + (+w ? `${w} and ${n} ${u}` : `${n} ${u}`); });
   const unq = s => String(s || '').trim().replace(/^[“"]+|[”"]+$/g, '').trim();
   // sentences: split after . ! ? (not inside 2.5 or 6,058), keeping quoted parts whole enough for one line
   const sentences = s => String(s || '').replace(/[“”"]/g, ' ').replace(/\s+/g, ' ').trim()
@@ -501,12 +509,12 @@
     if (menuOpen) html += menuHtml(on);
     if (bar && L.stepLab) html += `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>`;
     let first = true; const tag = n => { const t = `<span class="g3k">${n}</span>` + (first ? lab : ''); first = false; return t; };
-    if (L.say) html += `<div class="g3l g3-say">${tag('Say')}<p>“${esc(L.say)}”</p></div>`;
-    if (L.ask) html += `<div class="g3l g3-ask">${tag('Ask')}<p>“${esc(L.ask)}”</p></div>`;
+    if (L.say) html += `<div class="g3l g3-say">${tag('Say')}<p>“${frHtml(sayDec(L.say))}”</p></div>`;
+    if (L.ask) html += `<div class="g3l g3-ask">${tag('Ask')}<p>“${frHtml(L.ask)}”</p></div>`;
     if (L.ok || L.no) html += `<div class="g3l g3-look">${tag('Look for')}` +
-      (L.ok ? `<p class="g3ok"><span class="g3i" aria-label="right">✓</span>${esc(L.ok)}</p>` : '') +
-      (L.ok2 ? `<p class="g3ok g3ok2"><span class="g3i" aria-label="right">✓</span>${esc(L.ok2)}</p>` : '') +
-      (L.no ? `<p class="g3no"><span class="g3i" aria-label="mistake">✗</span>${esc(L.no)}</p>` : '') + '</div>';
+      (L.ok ? `<p class="g3ok"><span class="g3i" aria-label="right">✓</span>${frHtml(L.ok)}</p>` : '') +
+      (L.ok2 ? `<p class="g3ok g3ok2"><span class="g3i" aria-label="right">✓</span>${frHtml(L.ok2)}</p>` : '') +
+      (L.no ? `<p class="g3no"><span class="g3i" aria-label="mistake">✗</span>${frHtml(L.no)}</p>` : '') + '</div>';
     card.innerHTML = html; card.dataset.askFrom = L.askFrom; card.dataset.okFrom = L.okFrom;
     if (bar) { card.classList.add('g3hasst'); card.dataset.step = SG.k >= 0 ? String(SG.k + 1) : ''; card.dataset.stage = SG.stage >= 0 ? String(SG.stage + 1) : ''; card.classList.toggle('g3onstep', !!L.step); }
     const more = document.createElement('button'); more.type = 'button'; more.className = 'g3more'; more.setAttribute('aria-expanded', moreOpen);
