@@ -1949,20 +1949,47 @@
     return [...c.querySelectorAll('.sbox, .jbox, .kd')].filter(b => !(b.parentElement && b.parentElement.closest('.sbox, .jbox, .kd')))
       .map(b => ({ an: b.dataset.an || '', cells: b.classList.contains('jbox') ? b.querySelectorAll(':scope > .jd').length : 0, html: b.classList.contains('jbox') ? b.outerHTML : '' }));
   }
-  // the steps the lesson guide gives for this problem ("How to do it")
-  function guideSteps(q) {
+  // the steps the lesson guide gives for this problem ("How to do it"); card: the problem ({el, tpl, ans}), to check they fit it
+  function guideSteps(q, card) {
     const h = (GP[q] || {}).html || '', m = /<h4>How to do it<\/h4>\s*<ol>([\s\S]*?)<\/ol>/.exec(h);
     if (!m) {
       // "How to do it" written as one paragraph: "1. Ones first: ... 2. Tens: ... 3. Read the answers."
       // (or under "Teaching point": "1. Find the 100 counters: 4. 2. Find the 10 counters: 1. ...")
       const pm = /<h4>How to do it<\/h4>\s*<p>([\s\S]*?)<\/p>/.exec(h) || /<h4>Teaching point<\/h4>\s*<p>(1\.\s[\s\S]*?)<\/p>/.exec(h); if (!pm) return null;
-      const t = clean(pm[1]), at = []; let want = 1, r; const re = /(?:^|\s)(\d{1,2})\.(?=\s+\S)/g;   // lookahead: "= 5. 2. Tens" keeps the space before "2." 
-      while ((r = re.exec(t))) if (+r[1] === want) { at.push([r.index + r[0].length, r.index]); want++; }
-      if (at.length < 2) return null;
-      return at.map(([a], i) => ({ text: t.slice(a, i + 1 < at.length ? at[i + 1][1] : t.length).trim(), change: '' })).filter(x => x.text);
+      const t = clean(pm[1]);
+      const split = re => { const at = []; let want = 1, r;
+        while ((r = re.exec(t))) if (+r[1] === want) { at.push([r.index + r[0].length, r.index]); want++; }
+        return at.length < 2 ? null : at.map(([a], i) => ({ text: t.slice(a, i + 1 < at.length ? at[i + 1][1] : t.length).trim(), change: '' })).filter(x => x.text); };
+      // a step number starts the paragraph or follows the end of a sentence: "= 5. 2. Tens" finds "2." (the older reading ate
+      // the space before it), "4 − 1 = 3. 3. Write 37." finds the second "3." (never the answer 3). Those steps only when they
+      // fit the card (a note often covers two problems: "Read the answers: 30 and 45" on the card 90 − 60 = 30); else, or
+      // when they are not there, the older reading (it stops at "= 5.")
+      const all = split(/(?<=^|[.?!)”"’']\s+)(\d{1,2})\.(?=\s+\S)/g);
+      if (all && (!card || guideFits(all, card))) return all;
+      if (all) S.unfit.push(q);
+      return split(/(?:^|\s)(\d{1,2})\.\s+(?=\S)/g);
     }
     const li = [...m[1].matchAll(/<li>([\s\S]*?)<\/li>/g)].map(x => clean(x[1])).filter(Boolean);
     return li.length ? li.map(t => ({ text: t, change: '' })) : null;
+  }
+  // guide steps fit the card when they work on the problem the Steps show and give only its answers (a note often covers two
+  // problems: "1. Ones first: 0 − 0 = 0 and 5 − 0 = 5. ... 3. Read the answers: 30 and 45." on the card 90 − 60 = 30).
+  // The card's numbers: its words, its answer boxes, the problem the Steps draw (on a card with two: the one drawn, its
+  // parts' numbers); a digit of one of those, and that digit in tens, hundreds (4 gives 40, 400) count too. Each equation
+  // of the steps uses only those (or an earlier step's result: its own result then counts too), and each number of the last
+  // step is one of them.
+  function guideFits(steps, card) {
+    const node = card.tpl ? (() => { const d = document.createElement('div'); d.appendChild(card.tpl.content.cloneNode(true)); return d; })() : card.el;
+    const text = textOf(node), keys = boxesOf(node).map(b => b.an).filter(Boolean);
+    const ans = (card.ans || (card.el ? (card.el.querySelector('.answer') || {}).textContent || '' : '')).replace(/^\s*answer:\s*/i, '');
+    let shown = nums(ans);
+    try { const m = buildModel({ prompt: text, answer: ans, steps, keys });
+      if (m && m.kind === 'parts') shown = [].concat(...m.parts.map(q => [q.a, q.b, q.c, q.r, q.ans, q.start, q.end].concat((q.hops || []).map(h => h.to)))).filter(x => typeof x === 'number'); } catch (e) { }
+    const own = nums(text + ' ' + keys.join(' ')).concat(shown);
+    const digits = new Set(own.join('').replace(/\D/g, '').split('').map(Number));
+    const fits = n => n == null || own.some(x => near(x, n)) || (Number.isInteger(n) && n >= 0 && digits.has(+String(n).replace(/0+$/, '') || 0) && /^\d0*$/.test(String(n)));
+    for (const s of steps) for (const e of equations(s.text)) { if (![e.a, e.b, e.c].every(fits)) return false; if (e.r != null) own.push(e.r); }
+    return nums(steps[steps.length - 1].text).every(fits);
   }
 
   /* ---------------------------------------------------------------- the lesson's papers (warm-up, homework, exit) */
@@ -2089,7 +2116,7 @@
   }
 
   /* ---------------------------------------------------------------- each problem: its steps */
-  const S = { list: [], byQ: {}, open: null };
+  const S = { list: [], byQ: {}, open: null, unfit: [] };   // unfit: problems whose guide steps did not fit the card
   // a problem with no steps of its own (no engine, paper or guide steps) that is a number sequence or base-ten pieces to count
   function ownSrc(it) {
     if (it.own !== undefined) return it.own ? Object.assign({}, it.own, { steps: it.own.steps.slice() }) : null;
@@ -2233,9 +2260,11 @@
   }
   function soOf(data) {
     const src = data.src; if (src.example) return '';
-    const P = src.prompt || '', { q, box, unit, imp } = qParts(P);
+    const P = src.prompt || '', { q, box, unit, imp, sen } = qParts(P);
     const nb = (data.it.boxes || []).length || 1, vals = []; for (let i = 0; i < nb; i++) vals.push(String(ansVal(data, i) || '').trim());
     if (!vals.length || !vals[0]) return '';
+    // two questions and one answer ("Find how many now. Find how many are left."): which one it answers is not known
+    if (nb < 2 && sen.filter(x => /\?$/.test(x) || /^(find|work out)\b/i.test(x)).length > 1) return '';
     const L = src.steps[src.steps.length - 1] || {}, lt = (L.text || '') + ' ' + (L.change || '');
     if (/(^|[.!?]\s+)so\b/i.test(L.text || '')) return '';
     const v = vals[0], vu = unit && !/[A-Za-z]/.test(v) ? v + ' ' + unit : v;
@@ -2717,7 +2746,7 @@
     else if (frames().length || !(P.sheetPages && P.sheetPages().length)) return undefined;
     else { el = document.createElement('div'); el.innerHTML = String((GP[q] || {}).intro || ''); }      // a PDF page: the guide's words
     const R2 = window.AwsajRegen || { list: [] }, m = (R2.list || []).find(x => x.q === q) || null;
-    const paper = ownPaper(q) || (S.paperMap ? S.paperMap.get(normP(textOf(el))) || null : null), guide = guideSteps(q);
+    const paper = ownPaper(q) || (S.paperMap ? S.paperMap.get(normP(textOf(el))) || null : null), guide = guideSteps(q, { el, ans });
     return (SH.items[q] = m || paper || guide ? { q, el, kind: 'sheet', ans, tpl: null, m, guide, paper, sheet: true } : null);
   }
   function sheetList(qs0) {
@@ -2816,6 +2845,7 @@
     has: q => !!(S.byQ[q] || SH.items[q]), sheet: () => sheetList(),
     // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
+    unfit: () => S.unfit.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
     _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _pic: el => picOf(el), _item: q => S.byQ[q], colors: C, ready: false
   };
@@ -2835,7 +2865,7 @@
       const pl = at[key]; if (!pl || !pl.el) return;
       const q = key.replace(/^prereq-/, 'pre-');
       const m = (R2.list || []).find(x => x.q === q && x.cl);
-      const it = { q, el: pl.el, kind: pl.kind, ans: pl.ans || '', tpl: pl.tpl || null, m: m || null, guide: guideSteps(q), paper: ownPaper(q) };
+      const it = { q, el: pl.el, kind: pl.kind, ans: pl.ans || '', tpl: pl.tpl || null, m: m || null, guide: guideSteps(q, pl), paper: ownPaper(q) };
       S.byQ[q] = it; S.list.push(it);
     });
     const finish = () => {
