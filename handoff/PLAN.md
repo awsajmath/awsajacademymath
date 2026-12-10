@@ -10,7 +10,7 @@ How to run it:
 - When a job is merged, cross it out here, one by one: change "- [ ] S1. text" to "- [x] ~~S1. text~~ (merged <commit>, <date>)", then push.
 
 ## Duet reports and Tim's decisions (8 Dec): plan first, then build
-- [ ] D0. Read-and-report work from Claude Duet is on branch duet-reports of awsajmath/awsajacademymath. Fetch it and read these four files (do NOT merge the branch into main):
+- [x] ~~D0. Read-and-report work from Claude Duet is on branch duet-reports of awsajmath/awsajacademymath. Fetch it and read these four files (do NOT merge the branch into main):
   - handoff/cpa-audit/REPORT.md (K-3 concrete, visual, abstract audit, incl. the existing Concrete/visual support card)
   - handoff/materials/DRAFT.md (materials lists K-G3: per unit, per strand, 5 sample lessons per grade)
   - handoff/steps-style/COVERAGE.md (Steps coverage vs the "We find" / "Why" model; 94% have Steps, about a third near the model; 2 small bugs)
@@ -27,7 +27,10 @@ How to run it:
   9. Classes have 10 students. Amounts are per student: 10 sets plus 1 teacher demo set.
   10. Materials buttons for lesson, unit and pathway rung, including on the Today lesson card; a Materials page on by default in the print pack for instructional assistants; the new list replaces the old "Support" line; no pop-up at lesson start.
   FIRST: read the reports and give Tim a short plan: the order to build these in, what each step changes, and any questions. Do not change site files until Tim says go. Rules as always: US spelling, no em dashes, "assessment" not "test", "instructional assistant" not "TA".
-  This D0 plan then replaces the build details of S0, M9, L5 and L6 above where they differ (S0 is done by the Duet audit).
+  This D0 plan then replaces the build details of S0, M9, L5 and L6 above where they differ (S0 is done by the Duet audit).~~ (plan given to Tim, 10 Dec)
+  D0 build order (Tim said go, 10 Dec): 1 Steps bugs, 2 light-touch teacher wording PK4-G5 (exchange, WATCH FOR bug, ELL frames, Tier 2-3), 3 card text edit pass K-3, 4 Build/See steps + Concrete switch (L6), 5 one materials list (M9), 6 printable concrete library, 7 L5 full Steps pass. Ask Tim the reports' open questions one at a time as each step starts.
+  - [x] ~~D0-1. Steps bugs: guideSteps() lost a step after a step ending in a number; textOf() dropped numbers like "than 45." from problem words.~~ (merged 7fc35c08e, 10 Dec)
+  - [ ] D0-2. Light-touch teacher wording PK4-G5 (next).
 
 ## Small (minutes to an hour each, smallest first)
 - [ ] S1. Test branch `pen-rail-44` (44 px touch targets on the pen rail and panel row); show Tim; merge if he agrees.
