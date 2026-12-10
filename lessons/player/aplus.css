@@ -565,9 +565,9 @@ html.aplus[data-theme=dark] .gbnp{background:#18301E;color:#8FE3B0;border-color:
 @media (max-width:1100px){html.aplus #aphdr #apNp .bl{font-size:0}html.aplus #aphdr #apNp .bl::after{content:'No writing';font-size:17px}}
 /* the pen rail (Tim, 6 Dec, layout C): one thin 48 px column at the left (aplus.js camW reserves it): Pointer, Pen and Magic
    pen (each with its colour dot; tapped again, its own flyout), Zoom + −, Focus, Undo, Redo */
-html.aplus #apPen.ap-rail{position:fixed;left:0;top:var(--ap-hdr);bottom:var(--ap-bar);width:48px;z-index:47;background:var(--c-panel);border-right:1px solid var(--c-line);display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 0;box-sizing:border-box;overflow-y:auto;scrollbar-width:none}
+html.aplus #apPen.ap-rail{position:fixed;left:0;top:var(--ap-hdr);bottom:var(--ap-bar);width:48px;z-index:47;background:var(--c-panel);border-right:1px solid var(--c-line);display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 0;box-sizing:border-box;overflow-y:auto;scrollbar-width:none}
 html.aplus #apPen hr{width:28px;border:0;border-top:1px solid var(--c-line);margin:3px 0;flex:none}
-html.aplus .ap-rb{position:relative;width:40px;height:40px;flex:none;padding:0;border-radius:11px;color:var(--c-ink)}
+html.aplus .ap-rb{position:relative;width:44px;height:44px;flex:none;padding:0;border-radius:11px;color:var(--c-ink)}
 html.aplus .ap-rb .ap-ic{width:21px;height:21px}
 html.aplus .ap-rb.on{background:var(--c-acc-soft);border-color:var(--c-acc)}
 html.aplus .ap-rb.open{border-color:var(--c-acc);box-shadow:0 0 0 2px var(--c-acc)}
