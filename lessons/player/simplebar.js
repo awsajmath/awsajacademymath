@@ -82,6 +82,10 @@
     // (player.js + magic.js decide); off only where none has one
     // Magic answer on the bar by default too (Tim, 5 Dec, night)
     { id: 'mganswer', label: 'Magic answer', ic: 'scan-eye', el: pick('#apTeach [data-ink="answer"]', '#mgAns'), title: 'Magic answer: tap an answer box to reveal its answer. Tap again to hide it' },
+    // Clear on the bar (Tim, 10 Dec, S12): one tap takes every mark off this slide or PDF page: pen and highlighter ink,
+    // Magic color fills and Magic answers. It presses the player's own Clear (player.js clears the ink and magic.js its
+    // marks in that same click), so one Undo brings it all back. A word and an icon, no tooltip (S7).
+    { id: 'clear', label: 'Clear', ic: 'trash-2', el: () => $('#clear'), avail: () => !!$('#clear'), noTip: true, cls: 'clr' },
     { id: 'answer', label: 'Show answer', ic: 'eye', el: pick('#apHdrAns', '#ansBtn'), title: 'Show the answer to the problem on screen (A)', cls: 'ans',
       avail: () => { const a = P().answer; return a ? !!a.has() : shown(pick('#apHdrAns', '#ansBtn')()); },
       // it toggles (Tim, 6 Dec): pressed while answers show, "Hide answer" then
@@ -99,7 +103,7 @@
     { id: 'hl', g: 'Writing', label: 'Highlight', ic: 'highlighter', el: inkSel('hl'), title: 'Highlighter (H)' },
     { id: 'colors', g: 'Writing', label: 'Color and size', ic: 'palette', special: 'colors', title: 'Pen color and pencil size ([ and ])' },
     { id: 'undo', g: 'Writing', label: 'Undo', ic: 'undo-2', el: pick('#apUndo', '#undo'), title: 'Undo (Ctrl+Z)' },
-    { id: 'clear', g: 'Writing', label: 'Clear', ic: 'trash-2', el: () => $('#clear'), title: 'Clear the ink on this slide or page' },
+    // Clear is on the bar itself now (S12), so it is not in More
     // Lesson
     { id: 'pkup', g: 'Lesson', label: 'Last problem', ic: 'chevron-up', el: () => $('#pkUp'), title: 'Pick the last problem (↑)' },
     { id: 'pkdn', g: 'Lesson', label: 'Next problem', ic: 'chevron-down', el: () => $('#pkDn'), title: 'Pick the next problem (↓)' },
@@ -139,7 +143,7 @@
 
   /* ---------------------------------------------------------------- build */
   let bar, menu;
-  const btnHtml = (it, extraCls) => `<button type="button" class="sb-b${it.cls ? ' ' + it.cls : ''}${extraCls || ''}" data-sb="${it.id}" title="${esc(it.title || it.label)}">${icon(it.ic)}<span class="sb-w">${esc(it.label)}</span></button>`;
+  const btnHtml = (it, extraCls) => `<button type="button" class="sb-b${it.cls ? ' ' + it.cls : ''}${extraCls || ''}" data-sb="${it.id}" ${it.noTip ? `aria-label="${esc(it.label)}"` : `title="${esc(it.title || it.label)}"`}>${icon(it.ic)}<span class="sb-w">${esc(it.label)}</span></button>`;
   function build() {
     if (!bar) {
       bar = document.createElement('div'); bar.id = 'sbar'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'Lesson toolbar');
@@ -147,6 +151,8 @@
       menu = document.createElement('div'); menu.id = 'sbMore'; menu.setAttribute('role', 'menu'); menu.setAttribute('aria-label', 'More buttons'); menu.hidden = true;
       document.body.appendChild(menu);
       bar.addEventListener('click', onBar); menu.addEventListener('click', onMenu);
+      // the A+ deck can be made narrower: refit the row (Clear drops its word first) whenever the bar's width changes
+      if (window.ResizeObserver) { let rw = 0; new ResizeObserver(() => { if (bar.clientWidth !== rw) { rw = bar.clientWidth; fitBar(); } }).observe(bar); }
     }
     // layout C (Tim, 6 Dec): no bottom bar in A+: the row is one compact icon row at the foot of the right panel (the side
     // deck); Pen, Eraser and Magic color are on the pen rail at the left, Magic answer is in More
@@ -165,7 +171,7 @@
     });
     // A+: a pinned No writing access goes up to the top bar, next to Print (its own button there)
     root.classList.toggle('sb-pin-np', pins.includes('np'));
-    pins.map(byId).filter(it => it && !(it.id === 'np' && AP())).forEach(it => { h += btnHtml(it, ' pinned'); });
+    pins.map(byId).filter(it => it && !CORE.includes(it) && !(it.id === 'np' && AP())).forEach(it => { h += btnHtml(it, ' pinned'); });
     h += `<button type="button" class="sb-b sb-more" id="sbMoreBtn" aria-haspopup="menu" aria-expanded="false" title="More buttons">${icon('ellipsis')}<span class="sb-w">More</span></button></div>`;
     bar.innerHTML = h;
     let m = '';
@@ -262,11 +268,12 @@
   }
   function fitBar() {
     if (!bar) return;
-    bar.classList.remove('tight', 'tighter');
+    bar.classList.remove('tight', 'tighter', 'tightest');
     const inn = bar.querySelector('.sb-in'); if (!inn) return;
     const cs = getComputedStyle(bar), room = () => bar.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
     if (inn.scrollWidth > room()) bar.classList.add('tight');
     if (inn.scrollWidth > room()) bar.classList.add('tighter');
+    if (inn.scrollWidth > room()) bar.classList.add('tightest');
   }
   addEventListener('resize', () => { fitBar(); if (menu && !menu.hidden) placeMenu(); later(); });
 
