@@ -1940,7 +1940,7 @@
     const c = el.cloneNode(true);
     c.querySelectorAll('.sbox, .jbox, .kd').forEach(b => b.replaceWith(' □ '));
     c.querySelectorAll(SKIP).forEach(x => x.remove());
-    return clean(c.innerHTML.replace(/<\/(div|p|li)>/g, ' ')).replace(/★/g, '').replace(/(^|\s)\d{1,2}\.(?=\s)/g, ' ').replace(/\s+/g, ' ').trim();   // no list numbers ("1.")
+    return clean(c.innerHTML.replace(/<\/(div|p|li)>/g, ' ')).replace(/★/g, '').replace(/(^|[.?!:]\s)\d{1,2}\.(?=\s)/g, '$1 ').replace(/\s+/g, ' ').trim();   // no list numbers ("1." at the start or after a sentence; keep "than 45.")
   }
   // the problem's answer boxes, in the order of its □ (the joined digit box, its key in data-an)
   function boxesOf(el) {
@@ -1956,7 +1956,7 @@
       // "How to do it" written as one paragraph: "1. Ones first: ... 2. Tens: ... 3. Read the answers."
       // (or under "Teaching point": "1. Find the 100 counters: 4. 2. Find the 10 counters: 1. ...")
       const pm = /<h4>How to do it<\/h4>\s*<p>([\s\S]*?)<\/p>/.exec(h) || /<h4>Teaching point<\/h4>\s*<p>(1\.\s[\s\S]*?)<\/p>/.exec(h); if (!pm) return null;
-      const t = clean(pm[1]), at = []; let want = 1, r; const re = /(?:^|\s)(\d{1,2})\.\s+(?=\S)/g;
+      const t = clean(pm[1]), at = []; let want = 1, r; const re = /(?:^|\s)(\d{1,2})\.(?=\s+\S)/g;   // lookahead: "= 5. 2. Tens" keeps the space before "2." 
       while ((r = re.exec(t))) if (+r[1] === want) { at.push([r.index + r[0].length, r.index]); want++; }
       if (at.length < 2) return null;
       return at.map(([a], i) => ({ text: t.slice(a, i + 1 < at.length ? at[i + 1][1] : t.length).trim(), change: '' })).filter(x => x.text);
