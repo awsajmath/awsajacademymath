@@ -2287,7 +2287,14 @@
   /* ---------------------------------------------------------------- the button: Steps in the problem's corner button
      (probmenu.js: one small square button per problem; touching it opens Steps, Easier, Same, Harder, Practice page,
      Feedback; probmenu.js places it and keeps the problem clear of it) */
+  // Steps are hidden on the site until they are fixed (Tim, 10 Dec): a random check found wrong Steps.
+  // ?steps=on turns them on in this browser (remembered), ?steps=off turns them off again.
+  const STEPS_ON = (() => { try { const q = (location.search.match(/[?&]steps=(on|off)\b/) || [])[1];
+    if (q) localStorage.setItem('awsajSteps', q); const v = localStorage.getItem('awsajSteps');
+    // automated test browsers keep Steps on (so the Steps assessments still run) unless a test asks for ?steps=off
+    return v ? v === 'on' : !!navigator.webdriver; } catch (e) { return false; } })();
   function placeButton(it) {
+    if (!STEPS_ON) return;
     const el = PM.get(it.el, it.q, it.kind); it.cl = el;
     it.btn = PM.add(el, 'steps', () => open(it.q), { cls: 'ps-btn' });
   }
@@ -2729,6 +2736,7 @@
   }
   // Steps in the sheet problem's corner button (probmenu.js makes and places the menu)
   function placeSheet() {
+    if (!STEPS_ON) return;
     if (!P || !P.nav || P.nav.mode() !== 'sheet' || !P.sheetPages || !PM) return;
     const pages = P.sheetPages(), map = P.sheetMap || [], seen = new Set();
     map.forEach(e => {
@@ -2811,8 +2819,8 @@
   function go(k) { if (S.open) show(S.open, (+k || 1) - 1); return state(); }
 
   window.AwsajSteps = {
-    open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go,
-    guide: q => guideOf(q), current,
+    open: (q, o) => STEPS_ON ? open(q, o) : false, next, back, startOver, close: () => close(), state, go,
+    guide: q => STEPS_ON ? guideOf(q) : Promise.resolve(null), current: () => STEPS_ON ? current() : null, on: STEPS_ON,
     has: q => !!(S.byQ[q] || SH.items[q]), sheet: () => sheetList(),
     // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
