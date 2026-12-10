@@ -1,9 +1,16 @@
-// Steps from the lesson guide fit the problem they play on (lessons/player/probsteps.js, guideSteps / guideFits):
+// Steps from the lesson guide fit the problem they play on (lessons/player/probsteps.js, guideSteps / guideMisfit):
 // - a guide note often covers two problems ("1. Ones first: ... 2. Tens: ... 3. Read the answers: 30 and 45.") while the
 //   Steps draw one of them (90 − 60 = 30): its steps are not used there (a teacher must never see another problem's answer);
-// - every guide Steps run, on its last step, names only numbers the run shows: the problem it draws, the card's words;
+// - every Steps run from a guide paragraph, on its last step, names only numbers the run shows: the problem it draws, the card's words;
 // - the guide reader finds a step number after a sentence ("= 5. 2. Tens"), never an answer ("= 3. 3. Write 37."): no step starts
-//   with a list number ("3. Write 37."), and the word problem You Do 3 of g1-add-and-subtract-10s gets its 4 steps.
+//   with a list number ("3. Write 37."); the older reading (kept, as on main, where the new one does not fit) is only noted;
+// - the whole answer: on a card with no answer boxes, every number of the answer key is in the last step (Tim, 10 Dec:
+//   g5-form-ordered-pairs-from-corresponding-terms You Do 3 ended "Make a pair from each column." with no pairs);
+// - fractions stay fractions (Tim, 10 Dec: g4-multiply-a-mixed-number-by-an-integer I Do 3 showed 1¼ as "1 1 4" and 3¾ as
+//   "334"): the problem line stacks each fraction of the card, the last step stacks the answer's, the Guide panel reads 3 3/4;
+// - the picture fits (Tim, 10 Dec: the area of a shape and groups to count drawn as a tens and ones chart): a guide run never
+//   draws the place value chart for a card with its own picture or with no tens and ones in its words, nor plain number
+//   chips for a card with its own picture.
 //   node lessons/_kit/handoff/team/tests/probsteps_guidefit_test.js PORT [lesson slug ...]
 // Serve the repo root first: python3 -m http.server PORT
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
@@ -13,7 +20,13 @@ let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 const wait = ms => new Promise(r => setTimeout(r, ms));
 // g1-add-and-subtract-10s (the two-problem notes) and lessons whose problems gained guide Steps with the "= 5. 2." reading
-const LESSONS = process.argv.length > 3 ? process.argv.slice(3) : ['g1-add-and-subtract-10s', 'g1-add-two-2-digit-numbers-not-across-a-10', 'g2-add-and-subtract-10s', 'g3-add-two-4-digit-numbers-one-exchange', 'g1-subtract-two-2-digit-numbers-not-across-a-10'];
+const LESSONS = process.argv.length > 3 ? process.argv.slice(3) : ['g1-add-and-subtract-10s', 'g1-add-two-2-digit-numbers-not-across-a-10', 'g2-add-and-subtract-10s', 'g3-add-two-4-digit-numbers-one-exchange', 'g1-subtract-two-2-digit-numbers-not-across-a-10',
+  'g4-multiply-a-mixed-number-by-an-integer', 'g3-what-is-area', 'g1-order-objects-and-numbers', 'g5-form-ordered-pairs-from-corresponding-terms',
+  'g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10', 'g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern',
+  'g1-add-to-the-next-10', 'g2-use-arrays', 'g2-what-is-perimeter', 'g4-percentages-as-fractions'];
+// problems whose guide steps do not fit the card (Tim's check of 10 random gains, 10 Dec), with why
+const MISFIT = { 'g1-add-to-the-next-10': { 'youdo-0': 'picture' }, 'g2-use-arrays': { 'youdo-4': 'picture' }, 'g2-what-is-perimeter': { 'youdo-5': 'answer' },
+  'g4-percentages-as-fractions': { 'ido-1': 'picture' } };
 
 // in the page: the numbers the open run shows (the model it draws, the Steps' own words and drawing, the card's words),
 // and the numbers its last step names (its words, not the Why pill)
@@ -36,7 +49,27 @@ const LAST = () => {
   const digits = new Set(shown.filter(x => x >= 0).join('').replace(/\D/g, '').split(''));
   const fits = n => shown.some(x => Math.abs(x - n) < 1e-9) || (/^\d0*$/.test(String(n)) && digits.has(String(n)[0]));
   const last = st.steps[st.steps.length - 1] || '';
-  return { q: st.problem, source: st.source, last, bad: nums(last).filter(n => !fits(n)), split: st.steps.filter((t, i) => t.startsWith((i + 1) + '. ')) };
+  // the whole answer: the answer key's numbers (not its notes in brackets) in the last step as shown (its words and the answer
+  // written beside them), on a card with no answer boxes
+  const frT = e => { if (!e) return ''; const x = e.cloneNode(true); x.querySelectorAll('.sfrac').forEach(f => f.replaceWith(' ' + f.querySelector('.fn').textContent + '/' + f.querySelector('.fd').textContent + ' ')); return x.textContent; };
+  const ansT = String(it.ans || frT(it.el.querySelector('.answer'))).replace(/^\s*answer:\s*/i, '');
+  const ln = layer.querySelector('.ps-note.ps-last'), lc = ln ? ln.cloneNode(true) : null; if (lc) lc.querySelectorAll('.ps-why, .ps-n').forEach(x => x.remove());
+  const lastShown = lc ? [...lc.querySelectorAll('.ps-fr')].map(f => f.textContent).join(' ') + ' ' + lc.textContent : '';
+  const ansRes = ansT.replace(/\([^)]*[A-Za-z][^)]*\)/g, ' ').split(/\s*·\s*/).map(x => /=/.test(x) && !/[<>]/.test(x) ? x.slice(x.lastIndexOf('=') + 1) : x).join(' · ');
+  const partial = (it.boxes || []).length ? [] : nums(ansRes).filter(n => !nums(lastShown).some(x => Math.abs(x - n) < 1e-9));
+  // fractions: the card's fractions (not the answer key) stacked in the problem line; the answer's stacked in the last step
+  const cardFr = card.querySelectorAll('.sfrac').length, qFr = layer.querySelectorAll('.ps-q .ps-fr').length;
+  // an answer fraction counts only where the last step names it flattened ("3 3/4" shown as "334"), not where it gives
+  // another part of the answer ("30%" for "3/10 = 30%")
+  const flat = [...it.el.querySelectorAll('.answer .sfrac')].map(f => f.textContent.replace(/\D/g, '')).filter(x => x.length > 1);
+  const ansFr = ln && flat.some(x => ln.textContent.replace(/\s/g, '').includes(x)) ? 1 : 0, lastFr = ln ? ln.querySelectorAll('.ps-fr').length : 0;
+  // the picture: the card's own picture and its words
+  const pic = [...card.querySelectorAll('.wvis, .pvis, .cvis, .evis, .vis, svg, img')].some(e => !e.closest('.pm, button, .badge, .wtag'));   // its own picture (not a menu icon)
+  const pvWords = /\b(tens?|ones|hundreds?|thousands?|place value|digits?|base[ -](?:10|ten)|rods?|flats?)\b/i.test(card.textContent + ' ' + st.steps.join(' '));
+  const mk = it.data && it.data.model ? it.data.model.kind : '';
+  const picBad = (mk === 'pv' && (pic || !pvWords)) || (mk === 'chips' && pic);
+  return { q: st.problem, source: st.source, gnew: S.guideNew().includes(st.problem), last, bad: nums(last).filter(n => !fits(n)), split: st.steps.filter((t, i) => t.startsWith((i + 1) + '. ')),
+    partial, ansT, fr: cardFr > qFr ? `${qFr} of ${cardFr} fractions stacked in the problem line` : ansFr && !lastFr ? 'the answer\'s fraction not stacked in the last step' : '', picBad: picBad ? `${mk} for a card ${pic ? 'with its own picture' : 'with no tens and ones'}` : '' };
 };
 
 (async () => {
@@ -47,7 +80,7 @@ const LAST = () => {
     await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=aplus&bar=simple`);
     await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 25000 }); await wait(600);
     const list = await p.evaluate(() => window.AwsajSteps.list().filter(x => x.sources.includes('guide') && !x.sources.includes('engine') && !x.sources.includes('paper')).map(x => x.q));
-    const bad = [];
+    const bad = [], part = [], frac = [], pics = [], older = [];
     for (const q of list) {
       const opened = await p.evaluate(q => window.AwsajSteps.open(q), q); await wait(200);
       if (!opened) { bad.push(q + ' (did not open)'); continue; }
@@ -55,19 +88,25 @@ const LAST = () => {
       for (let k = 1; k < M; k++) await p.evaluate(() => window.AwsajSteps.next());
       await wait(150);
       const r = await p.evaluate(LAST);
-      if (r.source === 'guide' && r.bad.length) bad.push(`${q}: "${r.last}" names ${r.bad.join(', ')}`);
-      if (r.source === 'guide' && r.split.length) bad.push(`${q}: a step starts with a list number (${r.split.join(' / ')})`);
+      if (r.source === 'guide' && r.bad.length) (r.gnew ? bad : older).push(`${q}: "${r.last}" names ${r.bad.join(', ')}`);
+      if (r.source === 'guide' && r.split.length) (r.gnew ? bad : older).push(`${q}: a step starts with a list number (${r.split.join(' / ')})`);
+      if (r.source === 'guide' && r.gnew && r.partial.length) part.push(`${q}: the last step "${r.last}" misses ${r.partial.join(', ')} of "${r.ansT}"`);
+      if (r.fr) frac.push(`${q}: ${r.fr}`);
+      if (r.source === 'guide' && r.gnew && r.picBad) pics.push(`${q}: ${r.picBad}`);
       await p.evaluate(() => window.AwsajSteps.close());
     }
     ok(list.length > 0, `${slug}: problems with guide steps (${list.length})`);
     ok(!bad.length, `${slug}: every guide Steps run's last step names only numbers the run shows; no step starts with its own list number (${bad.join(' | ')})`);
+    ok(!part.length, `${slug}: every Steps run from a guide paragraph reaches the whole answer (${part.join(' | ')})`);
+    ok(!frac.length, `${slug}: fractions stay fractions in the Steps (${frac.join(' | ')})`);
+    ok(!pics.length, `${slug}: every Steps run from a guide paragraph draws a picture that fits the card (${pics.join(' | ')})`);
     ok(!errs.length, `${slug}: no page errors (${errs.slice(0, 3).join(' | ')})`);
     if (slug === 'g1-add-and-subtract-10s') {
-      const r = await p.evaluate(() => ({ unfit: window.AwsajSteps.unfit(), y3: (window.AwsajSteps._item('youdo-3') || {}).guide }));
+      const r = await p.evaluate(() => ({ unfit: window.AwsajSteps.unfit(), why: window.AwsajSteps.unfitWhy(), y3: (window.AwsajSteps._item('youdo-3') || {}).guide }));
       ok(['youdo-0', 'youdo-2'].every(q => r.unfit.includes(q)), `${slug}: the two-problem notes (You Do 1, 2: "Read the answers: 30 and 45") do not fit their cards (${r.unfit.join(', ')})`);
-      ok(r.y3 && r.y3.length === 4 && /^Write both on the grid/.test(r.y3[3].text), `${slug}: You Do 3 (one problem) keeps its 4 guide steps (${r.y3 && r.y3.map(s => s.text).join(' / ')})`);
+      ok(r.why['youdo-3'] === 'answer' && !(r.y3 && /^Write both on the grid/.test(r.y3[r.y3.length - 1].text)), `${slug}: You Do 3 (answers 60 and 30; its guide's last step "Write both on the grid." names neither) does not take the guide steps (${r.why['youdo-3']})`);
       // two questions, one answer box ("Find how many now. Find how many are left."): no "So there are 30 now."
-      { await p.evaluate(() => window.AwsajSteps.open('youdo-3')); const M = (await p.evaluate(() => window.AwsajSteps.state())).total;
+      if (await p.evaluate(() => window.AwsajSteps.open('youdo-3'))) { const M = (await p.evaluate(() => window.AwsajSteps.state())).total;
         for (let k = 1; k < M; k++) await p.evaluate(() => window.AwsajSteps.next());
         const st = await p.evaluate(() => window.AwsajSteps.state());
         ok(!st.steps.some(t => /\bSo there are 30 now\b/.test(t)), `${slug} youdo-3: no "So" sentence that answers the wrong question (${st.steps[st.steps.length - 1]})`);
@@ -82,6 +121,26 @@ const LAST = () => {
         else ok(true, `${slug} ${q}: no Steps`);
       }
     }
+    // Tim's examples (10 Dec)
+    const runOf = async q => { if (!await p.evaluate(q => window.AwsajSteps.open(q), q)) return null; const M = (await p.evaluate(() => window.AwsajSteps.state())).total;
+      for (let k = 1; k < M; k++) await p.evaluate(() => window.AwsajSteps.next()); await wait(200);
+      const r = await p.evaluate(async () => { const st = window.AwsajSteps.state(), g = await window.AwsajSteps.guide(st.problem);
+        return { st, q: document.querySelector('.ps-layer .ps-q').textContent, qFr: [...document.querySelectorAll('.ps-layer .ps-q .ps-fr')].map(f => f.textContent), lastFr: [...document.querySelectorAll('.ps-layer .ps-note.ps-last .ps-fr')].map(f => f.textContent), guide: JSON.stringify(g) }; });
+      await p.evaluate(() => window.AwsajSteps.close()); return r; };
+    if (slug === 'g4-multiply-a-mixed-number-by-an-integer') { const r = await runOf('ido-2');
+      ok(r && r.qFr.includes('14') && r.lastFr.includes('34') && !/334/.test(r.st.steps.join(' ')) && /3 3\/4/.test(r.guide) && !/334/.test(r.guide),
+        `${slug} ido-2: 1 1/4 × 3 and 3 3/4 stay fractions in the problem line, the last step and the Guide panel (${r && r.q} / ${r && r.st.steps.slice(-1)} / ${r && r.lastFr})`); }
+    if (slug === 'g3-what-is-area' || slug === 'g1-order-objects-and-numbers') { const q = slug === 'g3-what-is-area' ? 'youdo-3' : 'youdo-0', r = await runOf(q);
+      ok(!r || r.st.source !== 'guide' || r.st.visual !== 'pv', `${slug} ${q}: no tens and ones chart from the guide steps (${r && r.st.source} ${r && r.st.visual})`); }
+    if (slug === 'g5-form-ordered-pairs-from-corresponding-terms') { const r = await runOf('youdo-2');
+      ok(!r || r.st.source !== 'guide' || /\(2, 8\)/.test(r.st.steps.join(' ')), `${slug} youdo-2: no guide run that stops before the pairs (${r && r.st.source}: ${r && r.st.steps.slice(-1)})`); }
+    if (slug === 'g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10') { await runOf('youdo-4');
+      const w = await p.evaluate(() => window.AwsajSteps.unfitWhy()['youdo-4']); ok(w === 'picture' || w === 'answer', `${slug} youdo-4: the guide steps (34 - 4, 30 - 3, last step "Tiny is wrong." for the answer "No") are not used with the number line of Tiny's 7 - 4 (${w})`); }
+    if (/^g5-multiply-and-divide-decimals-by-powers-of-10/.test(slug)) { const r = await runOf('ido-0');
+      ok(!r || r.st.source !== 'guide' || /600/.test(r.st.steps.join(' ')), `${slug} ido-0: no guide run whose last step ("Count the zeros.") and one box (60) leave out 600 and 6,000 (${r && r.st.source})`); }
+    for (const [q, want] of Object.entries(MISFIT[slug] || {})) { await runOf(q);
+      const w = await p.evaluate(q => window.AwsajSteps.unfitWhy()[q], q); ok(w === want, `${slug} ${q}: the guide steps do not fit (${want}): ${w}`); }
+    if (older.length) console.log(`  note ${slug}: the older guide reading, as on main: ${older.join(' | ')}`);
     console.log(`  ${slug}: ${list.length} guide runs checked`);
     await ctx.close();
   }
