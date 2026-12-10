@@ -644,3 +644,5 @@ Spot-check a sample from each grade and each form (not only the example Tim show
 - Step by step look LOCKED IN (Tim, 8 Dec): mockup A (handoff/mockups/steps-format/A.png) for all Steps and tool demonstrations, plus small A- / A+ buttons for the step text and auto-scroll to the current step. PLAN.md M11.
 - 8 Dec: Steps problem line: no underline on given numbers (plain bold blue), current-step number gets a soft padded yellow background, more spacing (PLAN M11).
 - 9 Dec: Page number stays the big blue circle, moved to the top right beside the date (date shifts left); no problem resized or moved. Every problem gets a big blue circle number (PLAN S10, S11).
+- 10 Dec: Fraction word: "fourth" leads (the CCSS word); students still learn "quarter" as the same thing, e.g. "fourth (quarter)" on first use in each G2-G5 fractions lesson (D0 step 2).
+- 10 Dec: Steps must never show an answer that is not on the problem card. Guide steps written for two problems are used only when they fit the card (D0 step 1 redo, with a check in the probsteps assessment).
