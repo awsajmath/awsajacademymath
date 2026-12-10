@@ -1210,7 +1210,6 @@
         try { if (localStorage.getItem('awsaj_pathway') === 'intervention') back = 'Back to the Intervention pathway'; } catch (e) { }
         m.innerHTML = `<div class="lm-c"><h6>This slide</h6>` +
           row('answer', ans && !ans.hidden ? 'hide' : 'eye', ans && !ans.hidden ? 'Hide the answer' : 'Answer on this slide', 'A', slides && ans ? '' : ' disabled') +
-          row('notes', 'notes', 'Teacher notes', 'N') +
           ($('#xpBtn') && !$('#xpBtn').hidden ? row('extra', 'plus', 'Extra Practice', 'X') : '') +
           row('big', 'big', 'You Do problem big', 'Enter') +
           `<h6>Side deck</h6>` + S.tabs.map(tabRow).join('') + `</div><div class="lm-c"><h6>Tools</h6>` +

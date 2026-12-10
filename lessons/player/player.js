@@ -83,7 +83,7 @@
   <span id="lessonTools" hidden></span>
   <button id="moreBtn" class="toolsbtn" title="Math tools for this lesson and the tool library">${LUW('toolbox', 'Tools')}${LU('chevron-down', 'lu-s')}</button>
   <span class="sep"></span>
-  <span class="grp" id="slideBtns"><button id="prtBtn" title="Print: the student sheet, the guide, the checklist">${LUW('printer', 'Print')}</button><button id="ansBtn">${LUW('eye', 'Answer')}</button><button id="notesBtn" title="Teacher notes (N)">${LU('notepad-text')}</button></span>
+  <span class="grp" id="slideBtns"><button id="prtBtn" title="Print: the student sheet, the guide, the checklist">${LUW('printer', 'Print')}</button><button id="ansBtn">${LUW('eye', 'Answer')}</button><button id="notesBtn" hidden title="Teacher notes (N)">${LU('notepad-text')}</button></span>
   <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">${LUW('printer', 'Print')}</button><a id="pdfLink" target="_blank" rel="noopener" title="Open the PDF: the blank student sheet, in a new tab"><button>${LUW('file-down', 'Open the PDF')}</button></a></span>
   <button id="xpBtn" hidden title="Extra Practice: the problems that did not fit on the sheet (X)">${LU('plus')}<span class="xl"> Extra</span></button>
   <button id="guideBtn" title="Guide D teaching notes (G)">${LUW('notebook-text', 'Guide')}</button>
@@ -2582,7 +2582,7 @@
     else if (e.key === 'PageUp') $('prev').click();
     else if (e.key === 'p') setTool('pen'); else if (e.key === 'h') setTool('hl'); else if (e.key === 'e') setTool('eraser');
     else if (e.key === 'Escape') { if (!closePop()) setTool('point'); }
-    else if (e.key === 'Enter' && mode === 'slides' && popList().length) { e.preventDefault(); $('pkBig').click(); } else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
+    else if (e.key === 'Enter' && mode === 'slides' && popList().length) { e.preventDefault(); $('pkBig').click(); }   // N (Teacher notes box) retired 10 Dec: notes live in the Guide panel
     else if (e.key === 'f') $('fs').click(); else if (e.key === 'a') ansToggle();
     else if (e.key === 's') $('modeBtn').click(); else if (e.key === 'g') toggleGuide(); else if (e.key === 'k') openFb(); else if (e.key === 'x') extraPractice();
     else if ((e.key === 'y' || e.key === 'Z') && (e.ctrlKey || e.metaKey)) { e.preventDefault(); $('redo').click(); }
