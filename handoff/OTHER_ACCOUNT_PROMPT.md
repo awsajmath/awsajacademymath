@@ -1,5 +1,7 @@
 **REPLACED (7 Dec): the job order is now handoff/PLAN.md. Kept for history only.**
 
+REPLACED again (10 Dec): use handoff/HANDOFF_PROMPT.md.
+
 # Prompt for the other account (paste as the first message of ONE new session on awsajmath/awsajacademymath)
 
 You are the coordinator for the Awsaj Academy K-5 math site (repo awsajmath/awsajacademymath; main is the source of truth; site https://awsajmath.github.io/awsajacademymath/).
