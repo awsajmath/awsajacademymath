@@ -1,4 +1,4 @@
-// Steps are hidden on the site until they are fixed (Tim, 10 Dec). With ?steps=off (what a teacher's browser gets by
+// The Steps button is hidden on the site until Steps are fixed (Tim, 10 Dec); the Guide panel step dots stay. With ?steps=off (what a teacher's browser gets by
 // default) no problem has a Steps button and AwsajSteps.open does nothing; ?steps=on brings them back.
 // node steps_hidden_test.js <port>
 const { chromium } = require('playwright');

@@ -2820,7 +2820,7 @@
 
   window.AwsajSteps = {
     open: (q, o) => STEPS_ON ? open(q, o) : false, next, back, startOver, close: () => close(), state, go,
-    guide: q => STEPS_ON ? guideOf(q) : Promise.resolve(null), current: () => STEPS_ON ? current() : null, on: STEPS_ON,
+    guide: q => guideOf(q), current, on: STEPS_ON,   // the Guide panel's step dots stay on (Tim, 10 Dec)
     has: q => !!(S.byQ[q] || SH.items[q]), sheet: () => sheetList(),
     // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
