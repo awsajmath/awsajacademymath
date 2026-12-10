@@ -10,10 +10,10 @@ Tim's working rules (10 Dec): before ANY job, ask Tim questions ONE AT A TIME, e
 ## Branches built, NOT merged (each needs: Tim sees the after pictures, says yes, full test list on the merge)
 | Branch | Job | State at handoff |
 |---|---|---|
-| page-number-top | S10 page number top right on every paper (assessments keep small gray "Page n of N", moved top right) | 6 samples approved; full re-print of all papers in progress; check every page box unchanged. If s15-margins merges first, rebase and re-print those lessons. |
-| s15-margins | S15 right-edge fixes: cards shrink the long word; sheets re-printed only where no problem moves (others left for S14); "the distance around" wording; 3 non-choice pages fixed; "10:11 p.m." typo | building; Tim must see pictures of the 3 non-choice pages before merge |
+| page-number-top | S10 page number top right on every paper (assessments keep small gray "Page n of N", moved top right) | DONE 6c4252c9d: 3,144 HTML / 3,128 PDF / 9,231 pages re-printed, every box unchanged, full tests pass. Pictures sent to Tim; waiting on his yes. If s15-margins merges first: rebase, then `python3 lessons/_kit/page_numbers.py --top --pdf <the re-printed sheet.html/extra.html files>` (skips pages already moved), then full tests. |
+| s15-margins | S15 right-edge fixes: cards shrink the long word; sheets re-printed only where no problem moves (others left for S14); "the distance around" wording; 3 non-choice pages fixed; "10:11 p.m." typo | DONE ffac43cfe (based on c096fb650, behind main): tests pass on branch; waiting on Tim's yes; full test list on the merge |
 | s2-feedback-pair | S2 small 22 px pair bottom-right of every problem: feedback bubble + "+" for other options | MERGED eeeb8d57b |
-| s13-magic-pen | S13 magic pen fills only the tapped part; see-through fills in pen shapes; plate open space only; 1 cm gap | building |
+| s13-magic-pen | S13 magic pen fills only the tapped part; see-through fills in pen shapes; plate open space only; 1 cm gap | DONE a34455d01: tests pass (draw_tools 1 fail also on main); pictures sent to Tim; waiting on his yes; rebase + full test list on the merge |
 If a branch is missing or half-done, check `git log origin/<branch>`; agent worktrees were under .claude/worktrees/ in the old session and are gone.
 
 ## Do NOT merge
