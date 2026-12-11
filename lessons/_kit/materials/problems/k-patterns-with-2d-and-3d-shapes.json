@@ -1,0 +1,28 @@
+{
+ "slug": "k-patterns-with-2d-and-3d-shapes",
+ "problems": {
+  "Warm-up 1": "7 counters",
+  "Warm-up 3": "8 counters, 1 ten frame",
+  "Warm-up 4": "10 linking cubes, 6 3D shapes per group",
+  "Check 5": "6 3D shapes per group",
+  "Check 6": "6 3D shapes per group",
+  "I Do (slide 7)": "4 plates or cups, 1 piece of string, 6 2D shapes",
+  "I Do (slide 8)": "10 linking cubes, 4 plates or cups, 1 piece of string, 6 2D shapes, 6 3D shapes per group",
+  "We Do (slide 9)": "4 plates or cups, 1 piece of string, 6 2D shapes, 6 3D shapes per group",
+  "We Do (slide 10)": "4 plates or cups, 1 piece of string, 6 2D shapes",
+  "We Do (slide 11)": "10 linking cubes, 4 plates or cups, 6 2D shapes, 6 3D shapes per group",
+  "You Do (slide 13)": "10 counters, 4 plates or cups, 1 piece of string, 6 2D shapes",
+  "You Do (slide 14)": "4 plates or cups, 1 piece of string, 6 2D shapes",
+  "You Do (slide 15)": "4 plates or cups, 1 piece of string, 6 2D shapes",
+  "You Do (slide 16)": "4 plates or cups, 1 piece of string, 6 2D shapes",
+  "1 · ★": "10 counters, 4 plates or cups, 1 piece of string, 6 2D shapes",
+  "2 · ★": "4 plates or cups, 1 piece of string, 6 2D shapes",
+  "3 · ★": "4 plates or cups, 1 piece of string, 6 2D shapes",
+  "4 · ★★": "4 plates or cups, 1 piece of string, 6 2D shapes",
+  "Exit 1": "4 plates or cups, 1 piece of string, 6 2D shapes",
+  "You Do (slide 20)": "10 linking cubes, 4 plates or cups, 1 piece of string, 6 2D shapes, 6 3D shapes per group",
+  "You Do (slide 22)": "6 2D shapes",
+  "You Do (slide 23)": "2 2D shapes",
+  "You Do (slide 24)": "4 plates or cups, 6 2D shapes"
+ }
+}

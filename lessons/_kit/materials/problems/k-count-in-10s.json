@@ -1,0 +1,29 @@
+{
+ "slug": "k-count-in-10s",
+ "problems": {
+  "Warm-up 1": "10 counters",
+  "Warm-up 3": "3 base 10 rods, 8 base 10 unit cubes",
+  "Warm-up 4": "9 linking cubes",
+  "Check 5": "10 counters, 1 ten frame",
+  "Check 6": "5 ten frames",
+  "Check 7": "1 base 10 rod, 1 base 10 unit cube",
+  "I Do (slide 7)": "1 bead string",
+  "We Do (slide 8)": "10 base 10 rods, 10 base 10 unit cubes",
+  "We Do (slide 9)": "10 base 10 rods, 10 base 10 unit cubes",
+  "We Do (slide 10)": "5 base 10 rods",
+  "You Do (slide 11)": "30 counters, 3 ten frames",
+  "You Do (slide 12)": "20 counters, 2 ten frames",
+  "You Do (slide 13)": "10 base 10 rods, 10 base 10 unit cubes",
+  "1 · ★": "30 counters, 3 ten frames",
+  "2 · ★": "20 counters, 2 ten frames",
+  "3 · ★★": "10 base 10 rods, 10 base 10 unit cubes",
+  "Exit 1": "10 base 10 rods, 10 base 10 unit cubes",
+  "You Do (slide 16)": "20 counters, 2 ten frames",
+  "You Do (slide 17)": "10 base 10 rods, 10 base 10 unit cubes",
+  "You Do (slide 18)": "5 base 10 rods, 1 base 10 unit cube",
+  "You Do (slide 19)": "50 linking cubes",
+  "You Do (slide 20)": "10 base 10 rods, 6 base 10 unit cubes",
+  "You Do (slide 21)": "5 base 10 rods",
+  "You Do (slide 22)": "30 counters, 3 ten frames"
+ }
+}

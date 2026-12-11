@@ -1,0 +1,29 @@
+{
+ "slug": "g4-estimate-capacity",
+ "problems": {
+  "Warm-up 1": "54 counters",
+  "Check 5": "1 jug or container per group",
+  "Check 6": "2 plates or cups",
+  "Check 7": "2 jugs or containers per group",
+  "I Do (slide 7)": "2 jugs or containers per group",
+  "I Do (slide 8)": "250 plates or cups, 2 jugs or containers per group",
+  "We Do (slide 9)": "2 jugs or containers per group",
+  "We Do (slide 10)": "2 jugs or containers per group",
+  "We Do (slide 11)": "2 jugs or containers per group",
+  "You Do (slide 12)": "2 jugs or containers per group",
+  "You Do (slide 13)": "1000 jugs or containers per group",
+  "You Do (slide 14)": "10 jugs or containers per group",
+  "You Do (slide 15)": "2 jugs or containers per group",
+  "You Do (slide 16)": "1 jug or container per group",
+  "1 · ★": "2 jugs or containers per group",
+  "2 · ★": "1000 jugs or containers per group",
+  "3 · ★": "10 jugs or containers per group",
+  "4 · ★★": "2 jugs or containers per group",
+  "5 · ★★★": "1 jug or container per group",
+  "Exit 1": "2 jugs or containers per group",
+  "Exit 2": "2 jugs or containers per group",
+  "You Do (slide 19)": "2 jugs or containers per group",
+  "You Do (slide 20)": "4 plates or cups, 2 jugs or containers per group",
+  "You Do (slide 21)": "2 jugs or containers per group"
+ }
+}

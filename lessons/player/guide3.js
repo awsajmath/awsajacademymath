@@ -78,6 +78,17 @@
       if (!j || !Array.isArray(j.slides)) return;
       j.slides.forEach(e => { if (e && +e.n > 0) HAND[+e.n] = e; }); sched();
     }).catch(() => { }).then(() => { handDone = true; });
+  // Materials line per problem (Tim, 11 Dec: "Materials: 10 counters, 1 ten frame"): lessons/_kit/materials/problems/<slug>.json
+  // (materials_problems.py, from the M9 lists), keyed like M9's sources: "Warm-up 2", "I Do (slide 7)"
+  let MATS = {};
+  if (SLUG && window.fetch) fetch('../_kit/materials/problems/' + encodeURIComponent(SLUG) + '.json', { cache: 'no-cache' })
+    .then(r => r.ok ? r.json() : null).then(j => { if (j && j.problems) { MATS = j.problems; sched(); } }).catch(() => { });
+  function matOf(h, label) {
+    if (label && MATS[label]) return MATS[label];
+    if (!slideMode() || !N().cur) return '';
+    const i = N().cur(), sl = (P.slides || [])[i];
+    return (sl && MATS[(sl.dataset.sec || 'lesson') + ' (slide ' + (i + 1) + ')']) || '';
+  }
 
   /* ---------- the picked problem's note, read from the guide (nav.js teacher script, or plain .gblk blocks) ---------- */
   function hostOf(gb) {
@@ -522,6 +533,9 @@
     if (menuOpen) html += menuHtml(on);
     if (bar && L.stepLab) html += `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>`;
     let first = true; const tag = n => { const t = `<span class="g3k">${n}</span>` + (first ? lab : ''); first = false; return t; };
+    // the problem's materials first, so they are out before the teacher starts it
+    const mat = matOf(h, label);
+    if (mat) html += `<p class="g3mat"><b>Materials:</b> ${esc(mat)}</p>`;
     if (L.say) html += `<div class="g3l g3-say">${tag('Say')}<p>“${frHtml(sayDec(L.say))}”</p></div>`;
     if (L.ask) html += `<div class="g3l g3-ask">${tag('Ask')}<p>“${frHtml(L.ask)}”</p></div>`;
     if (L.ok || L.no) html += `<div class="g3l g3-look">${tag('Look for')}` +

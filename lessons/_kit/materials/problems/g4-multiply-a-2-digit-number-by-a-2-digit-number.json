@@ -1,0 +1,28 @@
+{
+ "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+ "problems": {
+  "Warm-up 1": "70 counters",
+  "Warm-up 2": "1 clock",
+  "Warm-up 3": "10 counters",
+  "Warm-up 4": "3 coins and notes",
+  "Check 5": "21 base 10 rods",
+  "Check 6": "2 base 10 flats, 10 base 10 rods, 3 base 10 unit cubes",
+  "Check 7": "5 base 10 flats, 8 base 10 rods, 4 base 10 unit cubes",
+  "I Do (slide 7)": "30 base 10 rods, 2 base 10 unit cubes, 1 sheet of grid paper",
+  "I Do (slide 8)": "2 base 10 flats, 3 base 10 rods, 8 base 10 unit cubes",
+  "We Do (slide 9)": "30 base 10 rods, 5 base 10 unit cubes, 1 sheet of grid paper",
+  "We Do (slide 10)": "30 base 10 rods, 2 base 10 unit cubes, 1 sheet of grid paper",
+  "You Do (slide 11)": "30 base 10 rods, 9 base 10 unit cubes",
+  "You Do (slide 12)": "15 base 10 rods, 10 base 10 unit cubes, 1 sheet of grid paper",
+  "You Do (slide 13)": "30 base 10 rods, 6 base 10 unit cubes, 1 sheet of grid paper",
+  "1 · ★": "30 base 10 rods, 9 base 10 unit cubes",
+  "2 · ★★": "15 base 10 rods, 10 base 10 unit cubes, 1 sheet of grid paper",
+  "3 · ★★★": "30 base 10 rods, 6 base 10 unit cubes, 1 sheet of grid paper",
+  "Exit 1": "20 base 10 rods, 2 base 10 unit cubes, 1 sheet of grid paper",
+  "You Do (slide 16)": "30 base 10 rods, 2 base 10 unit cubes, 1 sheet of grid paper",
+  "You Do (slide 17)": "20 base 10 rods, 8 base 10 unit cubes, 1 sheet of grid paper",
+  "You Do (slide 18)": "24 base 10 rods, 8 base 10 unit cubes, 1 sheet of grid paper",
+  "You Do (slide 19)": "8 base 10 flats, 6 base 10 rods, 6 base 10 unit cubes",
+  "You Do (slide 21)": "10 base 10 flats, 10 base 10 rods, 10 base 10 unit cubes"
+ }
+}
