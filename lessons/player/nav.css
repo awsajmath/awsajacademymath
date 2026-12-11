@@ -170,3 +170,27 @@ body.navprint #printBtn{display:none}
 #guide .tws-chip .car .lu{width:14px;height:14px;vertical-align:-2px}
 #guide .tws-moreb .lu,#guide .tws-all .lu{width:16px;height:16px;vertical-align:-3px}
 #guide .gsp-t .lu{width:20px;height:20px;vertical-align:-4px}
+/* print menu (M19, Tim 11 Dec, mockup C2): two drop menus, a row per print-out, each with its own small drop menu */
+.pm-dd{display:flex;align-items:center;gap:10px;width:100%;margin:8px 0 6px;background:#fff;color:#1F4E8C;border:2px solid #1F4E8C;border-radius:12px;padding:9px 12px;cursor:pointer;text-align:left}
+.pm-dd:first-child{margin-top:2px}
+.pm-dd.on{background:#1F4E8C;color:#fff}
+.pm-dd .ic{width:28px;flex:none;display:grid;place-items:center}.pm-dd .ic .lu{width:24px;height:24px}
+.pm-dd b{display:block;font:700 17px Lexend,sans-serif}.pm-dd small{display:block;font:12.5px Lexend,sans-serif;opacity:.85}
+.pm-dd .cv{margin-left:auto}.pm-dd .cv .lu{width:22px;height:22px}
+.pm-row{display:flex;align-items:center;gap:8px;min-height:56px;box-sizing:border-box;background:#f3f6fb;border:2px solid #c9d6ea;border-radius:12px;padding:7px 10px;margin-top:6px;color:#1b1b1b}
+.pm-row.on{background:#e6f4ea;border-color:#2E7D32}
+.pm-row.off{opacity:.5}
+.pm-row>label{display:flex;align-items:center;gap:10px;flex:1;min-width:0;cursor:pointer}
+.pm-row input{width:24px;height:24px;flex:none;margin:0;accent-color:#1F4E8C}
+.pm-row .ic{width:28px;flex:none;display:grid;place-items:center}.pm-row .ic .lu{width:22px;height:22px}
+.pm-row b{display:block;font:700 16px Lexend,sans-serif}.pm-row small{display:block;font:12.5px Lexend,sans-serif;color:#555}
+.pm-ro{flex:none;display:flex;align-items:center;gap:4px;background:#fff;color:#1F4E8C;border:2px solid #1F4E8C;border-radius:9px;padding:5px 9px;font:700 14px Lexend,sans-serif;cursor:pointer;white-space:nowrap}
+.pm-ro.on{background:#1F4E8C;color:#fff}.pm-ro .lu{width:16px;height:16px}
+.pm-sub{margin:6px 0 2px 34px}
+.pm-chips{display:flex;flex-wrap:wrap;gap:6px}
+.pm-chip{display:inline-flex;align-items:center;gap:6px;border:2px solid #c9d6ea;background:#fff;border-radius:28px;padding:5px 14px;font:700 15px Lexend,sans-serif;color:#555;cursor:pointer;min-height:56px;box-sizing:border-box}
+.pm-chip:has(input:checked){border-color:#2E7D32;background:#e6f4ea;color:#1b1b1b}
+.pm-chip input{width:18px;height:18px;margin:0;accent-color:#2E7D32}
+.pp-go{text-align:center}.pp-go>.lu{width:20px;height:20px;vertical-align:-3px;margin-right:6px}
+/* M19: one way in to printing, the Print button at the top. The bar's 2nd printer and the Cards link go (both are in Print) */
+#prtBtn,#npCardsBtn{display:none!important}

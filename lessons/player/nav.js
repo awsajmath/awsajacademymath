@@ -164,10 +164,12 @@
     ['lesson', 'file-text', 'Lesson (student sheet)', 'I Do, We Do, You Do and the exit ticket'],
     ['extra', 'plus', 'Extra Practice', 'More problems for early finishers or another day'],
     ['twl', 'speech', 'Teacher wording: Lesson', 'Every problem, with the Concrete/visual access cards'],
-    ['twx', 'speech', 'Teacher wording: Extra Practice', 'The Extra Practice problems']];
+    ['twx', 'speech', 'Teacher wording: Extra Practice', 'The Extra Practice problems'],
+    ['cards', 'hand', 'Cards and manipulatives', 'Answer cards and the concrete/visual pages']];
   const hasStudent = !!(L.sheet || L.sheetHtml);
-  const canPart = k => k === 'warm' || k === 'lesson' ? hasStudent : k === 'extra' ? !!(extraUrl || L.extraHtml) : k === 'twx' ? hasXpWords : true;
+  const canPart = k => k === 'warm' || k === 'lesson' ? hasStudent : k === 'extra' ? !!(extraUrl || L.extraHtml) : k === 'twx' ? hasXpWords : k === 'cards' ? !!(L.cards || L.visual || L.visualHtml) : true;
   let pick = (() => { try { const v = JSON.parse(lsGet('printPick', 'null')); if (v && typeof v === 'object') return v; } catch (e) { } return { warm: true, lesson: true, extra: false, twl: false, twx: false }; })();
+  if (pick.lesson || pick.warm) pick.warm = pick.lesson = true;   // M19: one Student sheet row (warm-up + lesson)
   const savePick = () => lsSet('printPick', JSON.stringify(pick));
   /* ---------- student pages switches (printSt): which sections and support pages go in the document ---------- */
   const ST_SEC = [['warm', 'flame', 'Warm-up', 'The warm-up and the check'], ['ido', 'eye', 'I Do', 'The teacher shows'],
@@ -183,7 +185,7 @@
   const ST_SUP = [['nowrite', 'scissors', 'No writing access: answer cards', 'Cut-out cards to hold up instead of writing', () => !!L.cards],
     ['visual', 'shapes', 'Concrete/visual access: pages', 'Picture and hands-on versions of the problems', () => !!(L.visual || L.visualHtml)]];
   let st = (() => { try { const v = JSON.parse(lsGet('printSt', 'null')); if (v && typeof v === 'object') return v; } catch (e) { } return {}; })();
-  const stOn = k => k === 'nowrite' || k === 'visual' ? st[k] === true : st[k] !== false;
+  const stOn = k => k === 'nowrite' ? st[k] !== false : k === 'visual' ? st[k] === true : st[k] !== false;
   function stOptsHtml() {
     const rows = [], row = (k, ic, tt, sub) => `<label class="pp-row st-row"><input type="checkbox" data-st="${k}" ${stOn(k) ? 'checked' : ''}><span class="ic">${LU(ic)}</span><span><b>${tt}</b><small>${sub}</small></span></label>`;
     if (pick.warm && canPart('warm')) rows.push(row(...ST_SEC[0]));
@@ -216,19 +218,42 @@
       `<div class="tw-g"><div class="tw-gh">${LU('toolbox')} Tools</div>${TW_TOOLS.map(sw).join('')}</div>` +
       `<div class="tw-g"><div class="tw-gh">${LU('puzzle')} Supports</div>${TW_SUPS.map(sw).join('')}</div></div>`;
   }
+  /* Print menu (M19, Tim 11 Dec, mockup C2): two drop menus, "For students" and "For the teacher"; each row is a tick
+     box with its own small drop menu (Parts, Build, Choose, Cards / Table). One "Print what is ticked" button makes ONE
+     document with every ticked row (openCombined). The Student sheet row is the warm-up, the lesson and the exit ticket
+     (pick.warm + pick.lesson); its Parts switch sections off. Cards and manipulatives (pick.cards): answer cards
+     (no writing access) and the concrete/visual pages, printed on their own or with the rest. */
+  const ddOpen = { stu: true, tea: false };
+  const rowOpen = {};
   function renderPrint() {
     const sheetMode = mode() === 'sheet';
     const open = (url, t) => url ? `<a class="npo" href="${esc(url)}" target="_blank" rel="noopener">${t} ${LU('external-link', 'lu-s')}</a>` : '';
+    const chev = on => LU(on ? 'chevron-down' : 'chevron-right');
+    const dd = (k, ic, t, sub) => `<button class="pm-dd${ddOpen[k] ? ' on' : ''}" data-dd="${k}" aria-expanded="${!!ddOpen[k]}"><span class="ic">${LU(ic)}</span><span><b>${t}</b><small>${sub}</small></span><span class="cv">${chev(ddOpen[k])}</span></button>`;
+    // a row: tick box (data-k), icon, words, and its own drop menu button (data-ro) with what it opens below
+    const row = (k, ic, t, sub, menu, body) => { const ok = canPart(k), on = ok && (k === 'lesson' ? pick.lesson : pick[k]);
+      return `<div class="pm-row${on ? ' on' : ''}${ok ? '' : ' off'}"><label><input type="checkbox" data-k="${k}" ${on ? 'checked' : ''} ${ok ? '' : 'disabled'}><span class="ic">${LU(ic)}</span><span><b>${t}</b><small>${ok ? sub : 'Not in this lesson'}</small></span></label>` +
+        (menu && ok ? `<button class="pm-ro${rowOpen[k] ? ' on' : ''}" data-ro="${k}" aria-expanded="${!!rowOpen[k]}">${menu} ${LU(rowOpen[k] ? 'chevron-up' : 'chevron-down', 'lu-s')}</button>` : '') + '</div>' +
+        (menu && ok && rowOpen[k] ? `<div class="pm-sub">${body()}</div>` : ''); };
+    const sw = (k, t) => `<label class="pm-chip"><input type="checkbox" data-st="${k}" ${stOn(k) ? 'checked' : ''}><span>${t}</span></label>`;
     let h = `<div class="nph"><b>${LU('printer')} Print</b><button class="npx" data-x="1" title="Close (Esc)" aria-label="Close">${LU('x')}</button></div><div class="npb">`;
-    h += `<div class="pp-pre" role="group" aria-label="Presets"><button data-pre="lesson">Lesson only</button><button data-pre="all">Everything</button><button data-pre="none">Clear</button></div>`;
-    h += '<div class="pp-list">' + PPARTS.map(([k, ic, tt, sub]) => { const ok = canPart(k);
-      return `<label class="pp-row${ok ? '' : ' off'}"><input type="checkbox" data-k="${k}" ${pick[k] && ok ? 'checked' : ''} ${ok ? '' : 'disabled'}><span class="ic">${LU(ic)}</span><span><b>${tt}</b><small>${ok ? sub : 'Not in this lesson'}</small></span></label>`; }).join('') + '</div>';
-    h += stOptsHtml();
-    h += twOptsHtml();                                   // teacher wording switches (under the Teacher wording rows)
-    h += `<div class="twlay" role="group" aria-label="Teacher wording layout"><button data-l="cards" class="${twLayout === 'cards' ? 'on' : ''}"><b>${LU('layout-grid')} Cards</b><small>2 per row · portrait</small></button>` +
-      `<button data-l="table" class="${twLayout === 'table' ? 'on' : ''}"><b>${LU('table-2')} Table</b><small>a row per problem · landscape</small></button></div>`;
+    h += dd('stu', 'users', 'For students', 'Sheets, practice, cards');
+    if (ddOpen.stu) {
+      h += row('lesson', 'file-text', 'Student sheet', 'Warm-up, lesson and exit ticket', 'Parts',
+        () => `<div class="pm-chips">${ST_SEC.filter(([k]) => stHas(k)).map(([k, , t]) => sw(k, t)).join('')}</div>`);
+      h += row('extra', 'plus', 'Extra Practice', 'The problems that did not fit on the sheet', '', null);
+      h += row('cards', 'hand', 'Cards and manipulatives', 'Answer cards' + (L.visual || L.visualHtml ? ', concrete and visual pages' : ''), 'Choose',
+        () => `<div class="pm-chips">${ST_SUP.filter(r => r[4]()).map(([k, , t]) => sw(k, k === 'nowrite' ? 'Answer cards' : 'Concrete and visual pages')).join('')}</div>`);
+    }
+    h += dd('tea', 'user', 'For the teacher', 'Teacher wording, with the answers');
+    if (ddOpen.tea) {
+      const lay = () => `<div class="twlay" role="group" aria-label="Teacher wording layout"><button data-l="cards" class="${twLayout === 'cards' ? 'on' : ''}"><b>${LU('layout-grid')} Cards</b><small>2 per row · portrait</small></button>` +
+        `<button data-l="table" class="${twLayout === 'table' ? 'on' : ''}"><b>${LU('table-2')} Table</b><small>a row per problem · landscape</small></button></div>` + twOptsHtml(true);
+      h += row('twl', 'speech', 'Teacher wording: lesson', 'Every problem, with the access cards', 'Cards / Table', lay);
+      h += row('twx', 'speech', 'Teacher wording: Extra Practice', 'The Extra Practice problems', '', null);
+    }
     const n = PPARTS.filter(([k]) => pick[k] && canPart(k)).length;
-    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('external-link')} Open in new tab<small>${n ? n + ' part' + (n > 1 ? 's' : '') + ' in one document: print or save as PDF there' : 'Tick at least one part'}</small></button>`;
+    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print what is ticked<small>${n ? 'Opens in a new tab: print or save as PDF there' : 'Tick at least one row'}</small></button>`;
     h += `<div class="pp-more">Open the PDF: ${open(L.sheet, 'Student sheet')}${extraUrl ? ' · ' + open(extraUrl, 'Extra Practice') : ''}</div>`;
     if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">${LU('pen-line')}</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
     printBox.innerHTML = h + '</div>';
@@ -237,17 +262,16 @@
     /* student pages switches (printSt) */
     const sc = e.target.closest('input[data-st]'); if (sc) { st[sc.dataset.st] = sc.checked; lsSet('printSt', JSON.stringify(st)); return; }
     /* teacher wording switches */ const tc = e.target.closest('input[data-tw]'); if (tc) { twOpt[tc.dataset.tw] = tc.checked; saveTw(); return; }
-    const c = e.target.closest('input[data-k]'); if (!c) return; pick[c.dataset.k] = c.checked; savePick(); renderPrint(); });
+    const c = e.target.closest('input[data-k]'); if (!c) return;
+    const k = c.dataset.k; pick[k] = c.checked; if (k === 'lesson') pick.warm = c.checked;   // the Student sheet row is the warm-up and the lesson
+    savePick(); renderPrint(); });
   printBox.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     /* teacher wording presets */ if (b.dataset.twpre) { twPreset(b.dataset.twpre); return renderPrint(); }
     if (b.dataset.x) return closeAll();
+    if (b.dataset.dd) { ddOpen[b.dataset.dd] = !ddOpen[b.dataset.dd]; return renderPrint(); }
+    if (b.dataset.ro) { rowOpen[b.dataset.ro] = !rowOpen[b.dataset.ro]; return renderPrint(); }
     if (b.dataset.l) { twLayout = b.dataset.l; lsSet('twLayout', twLayout); return renderPrint(); }
-    if (b.dataset.pre) {
-      const P = b.dataset.pre;
-      pick = P === 'all' ? { warm: true, lesson: true, extra: true, twl: true, twx: true } : P === 'lesson' ? { warm: false, lesson: true, extra: false, twl: false, twx: false } : {};
-      savePick(); return renderPrint();
-    }
     if (b.dataset.go) { const sel = Object.assign({}, pick); closeAll(); return openCombined(sel, twLayout); }
     const a = b.dataset.a; closeAll();
     if (a === 'marked') $('printBtn').click();
@@ -342,7 +366,7 @@
         else (await pdfPages(extraUrl)).forEach(src => { main += `<div class="imgpage" data-st="extra"><img src="${src}" alt=""></div>`; });
       }
       /* student pages switches: support versions appended at the end (only with student pages in the document) */
-      if ((sel.warm || sel.lesson || sel.extra) && (hasStudent || L.extraHtml || extraUrl)) {
+      if (sel.cards && canPart('cards')) {
         if (stOn('nowrite') && L.cards) (await pdfPages(L.cards)).forEach(src => { main += `<div class="imgpage st-nowrite"><img src="${src}" alt="No writing answer cards"></div>`; });
         if (stOn('visual') && L.visualHtml) { const V = await loadSheetPages(L.visualHtml); if (!css.includes(V.css)) css += '\n' + V.css;
           main += `<div id="vpages" class="st-visual">${V.pages.map(x => x.outerHTML).join('')}</div>`; }
