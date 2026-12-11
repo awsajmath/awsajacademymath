@@ -2124,7 +2124,9 @@
   function noteHTML(text, given, ansNums, last, carry) {
     return esc(text).replace(new RegExp(NUM, 'g'), (m, at, all) => { const v = +m.replace(/,/g, '');
       const unit = /^\s*(ones?|tens?|hundreds?|thousands?)\b/.test(all.slice(at + m.length));
-      if (last && ansNums.some(a => near(a, v))) return `<b class="ps-r-res">${m}</b>`;
+      // the answer boxed; a given number that equals it ("Count back 4 ... 8 − 4 = 4") only where it is the result (round 8)
+      const isRes = !given.some(g => near(g, v)) || /(=|\bis|\bare|:|\bland(?:s|ed)? on|\bstop at|\bmakes?)\s*$/i.test(all.slice(Math.max(0, at - 12), at));
+      if (last && ansNums.some(a => near(a, v)) && isRes) return `<b class="ps-r-res">${m}</b>`;
       if (carry && unit && /exchange|regroup|carry|carried|become|make/i.test(text) && !given.some(g => near(g, v))) return `<b class="ps-r-carry">${m}</b>`;
       if (given.some(g => near(g, v))) return `<b class="ps-r-given">${m}</b>`;
       return m; });
