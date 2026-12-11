@@ -683,6 +683,8 @@
     const r = resolve(ctx.key, ctx.offer);
     if (!r) return ctx.toast('This problem has nothing to load in this tool');
     stopLoop(ctx); ctx.stp = null; ctx.save();
+    // a set-up that misses the problem's own numbers (7 + 3 = loads only 7): the tool fills them in from the sum (TOOLS_HANDOFF job 2)
+    if (ctx.def.fromSum) { try { const ex = probInfo().ex, c2 = ex && ctx.def.fromSum(Object.assign({}, r.cfg), ex); if (c2) r.cfg = Object.assign({ k: ctx.key }, c2); } catch (e) { } }
     const def = ctx.def, s1 = fresh(ctx, def.init(r.cfg, ctx) || {});
     ctx.loaded = r.cfg; ctx.ldSteps = r.steps; ctx.sel = null;
     restore(ctx, JSON.parse(snap(s1))); ctx.s.ink = []; ctx.start = snap(ctx.s);
@@ -775,7 +777,7 @@
   function probExpr(t) {
     // "12 − 5 =", "50 + = 100" (a missing number), "3 × 4 = ?" ; the first sum in the problem's text
     t = String(t || '').replace(/[□_]+/g, ' ? ');
-    const N = '(?<![\\d/])(?<!\\d[.,])(\\d[\\d,]*(?:\\.\\d+)?)(?![\\d/]|[,.]\\d)', O = '\\s*([+\\-−–×÷x])\\s*', m = t.match(new RegExp(N + O + N + '\\s*=\\s*(\\?|\\d[\\d,]*(?:\\.\\d+)?(?![\\d/]|[,.]\\d)(?!\\s*[+\\-−–×÷]))?'));
+    const N = '(?<![\\d/])(?<!\\d[.,])(\\d[\\d,]*(?:\\.\\d+)?)(?![\\d/]|[,.]\\d)', O = '\\s*([+\\-−–×÷x])\\s*', m = t.match(new RegExp('(?<![+\\-−–×÷]\\s*)' + N + O + N + '\\s*=\\s*(\\?|\\d[\\d,]*(?:\\.\\d+)?(?![\\d/]|[,.]\\d)(?!\\s*[+\\-−–×÷]))?'));
     if (m) return { a: parseNum(m[1]), op: OPS[m[2]], b: parseNum(m[3]), r: m[4] && m[4] !== '?' ? parseNum(m[4]) : null };
     const m2 = t.match(new RegExp(N + O + '\\?\\s*=\\s*' + N));
     if (m2) return { a: parseNum(m2[1]), op: OPS[m2[2]], b: null, r: parseNum(m2[3]), miss: 'b' };

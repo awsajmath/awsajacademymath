@@ -205,6 +205,16 @@
       set(k(1) > k2 * 1.05 ? 1 : 2);
     },
     demo,
+    // 7 + 3 = with only 7 loaded: 7 red and 3 yellow; 12 − 5 = with 10 + 2 loaded: 12 counters (the demo takes 5 away)
+    fromSum(c, ex) {
+      const ok = v => Number.isInteger(v) && v >= 0 && v <= 20;
+      if (!ok(ex.a) || !ok(ex.b) || (ex.op !== '+' && ex.op !== '-')) return null;
+      const n1 = int(c.count != null ? c.count : c.n, -1), n2 = Number.isFinite(num(c.count2, NaN)) ? int(c.count2, 0) : null;
+      if (ex.op === '+') { if (ex.a + ex.b > 20 || (n1 === ex.a && n2 === ex.b)) return null;
+        return { count: ex.a, count2: ex.b, frames: ex.a + ex.b > 10 || (ex.a > 5 && ex.b > 5) ? 2 : 1 }; }
+      if (ex.b > ex.a || n1 + (n2 || 0) === ex.a) return null;
+      return { count: Math.min(ex.a, 10), count2: ex.a > 10 ? ex.a - 10 : undefined, frames: ex.a > 10 ? 2 : 1 };
+    },
     winW: (ctx, AW) => Math.min(AW * 0.6, ctx.s.nf > 1 ? 1000 : 700),
     swatches: [['#e53935', 'Red'], ['#fdd835', 'Yellow']].concat(TK.util.COLORS.filter(c => !/E53935|FDD835/i.test(c[0]))),
     init(cfg) {

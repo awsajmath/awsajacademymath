@@ -437,6 +437,13 @@
     demo,
     winW: (ctx, AW) => Math.min(AW * 0.72, Math.max(760, geo(ctx.s).W * 0.62 + 80)),
     swatches: [['#f2d39b', 'Wood']].concat(TK.util.COLORS),
+    // 248 + 376 = with only 248 (or other numbers) loaded: both numbers, the sum's sign
+    fromSum(c, ex) {
+      if ((ex.op !== '+' && ex.op !== '-') || !(ex.a >= 0 && ex.b >= 0) || ex.a >= 1e4 || ex.b >= 1e4 || (ex.op === '-' && ex.b > ex.a)) return null;
+      const dp = v => (String(v).split('.')[1] || '').length; if (dp(ex.a) > 3 || dp(ex.b) > 3) return null;
+      if (TK.util.num(c.a, NaN) === ex.a && TK.util.num(c.b, NaN) === ex.b && c.op === ex.op) return null;
+      const o = Object.assign({}, c, { a: ex.a, b: ex.b, op: ex.op }); delete o.answer; delete o.start; return o;
+    },
     init(cfg, ctx) { const s = setup(cfg, ctx.grade ? W2.gradeNum(ctx.grade) : 99); s.rev = {}; return s; },
     onReset(ctx) { ctx.hl = null; },        // Start again: no digit's blocks stay lit (tool audit D16)
     fix(ctx) { const s = ctx.s; if (!Array.isArray(s.r)) s.r = [{}, {}]; s.log = s.log || []; s.carry = s.carry || {}; s.wk = s.wk || {}; },

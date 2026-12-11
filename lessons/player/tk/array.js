@@ -150,6 +150,13 @@
     ctrlAt: ctx => { const s = ctx.s, k = (w, h) => Math.max(...[false, true].map(fr => { const G = geo(s, fr); return Math.min(w / G.W, h / (G.H + 8)); })); return k(0.55, 0.75) > k(0.94, 0.36) ? 'side' : 'under'; },
     winId: 'p-array',
     demo: arrDemo,
+    // 6 × 7 = with another array loaded: 6 rows of 7; 42 ÷ 7 = : 42 in rows of 7, the rows to find (small facts only)
+    fromSum(c, ex) {
+      const ok = v => Number.isInteger(v) && v >= 1 && v <= 12, r0 = num(c.rows, NaN), c0 = num(c.cols, NaN);
+      if (ex.op === '*') { if (!ok(ex.a) || !ok(ex.b) || r0 * c0 === ex.a * ex.b) return null; return { rows: ex.a, cols: ex.b, showTotal: true }; }
+      if (ex.op === '/') { const q = ex.a / ex.b; if (!ok(ex.b) || !ok(q) || (ex.r != null && ex.r !== q) || (c0 === ex.b && (r0 === q || isQ(c.rows)))) return null; return { rows: '?', cols: ex.b, total: ex.a, answer: q, showTotal: true }; }
+      return null;
+    },
     winW: (ctx, AW) => Math.min(860, AW * 0.5),
     init(cfg) {
       const st = Object.assign({ rows: 3, cols: 4 }, cfg), rq = isQ(st.rows), cq = isQ(st.cols), tn = num(st.total, NaN);
