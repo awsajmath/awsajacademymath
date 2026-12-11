@@ -1,0 +1,30 @@
+{
+ "slug": "g2-multiply-by-8",
+ "scripts": {
+  "fe6dcfdefb": "5 × 4 is / *4 groups* of 5. | 5, 10, 15, 20. / 5 × 4 = [20].",
+  "7ae2a2a48f": "Counting in 10s / adds *1 ten* each time. | 30, 40, 50, / [60], [70].",
+  "027e330821": "*Double* is 2 groups / of the same number. | 6 + 6 = [12]. / Double 6 is [12].",
+  "a412d2939f": "12 ones is / *1 ten* and 2 ones. | 40 + 30 = [70]. / 7 + 5 = [12]. / 70 + 12 = [82].",
+  "f6beb7cfb1": "*Double* means / 2 times as many. | 4 + 4 = [8]. / Double 4 is [8].",
+  "2325cc0894": "3 × 4 is / *3 groups* of 4. | 4, 8, 12. / 3 × 4 = [12].",
+  "9d80805ab5": "5 × 2 is / *5 groups* of 2. | 2, 4, 6, 8, 10. / 5 × 2 = [10].",
+  "a9ec6240f7": "8 is double 4, / so × 8 is *double* × 4. | 3 groups of 8. / 3 × 8 = [24].",
+  "7c9221639f": "4 bags of 8 / is *4 groups* of 8. | 8, 16, 24, 32. / 4 × 8 = [32].",
+  "c5ca86d675": "5 parts of 8 / make the *whole*. | 5 × 8 = [40].",
+  "4d901447ba": "A group of 8 / is *2 groups* of 4. | 3 × 4 = [12]. / Double 12 is [24]. / 3 × 8 = [24].",
+  "52f74c0c86": "2 rows of 8 / is *2 groups* of 8. | 2 × 8 = [16].",
+  "a60e9d082f": "× 8 is / *double* × 4. | 6 × 4 = [24]. / Double 24 is [48]. / 6 × 8 = [48].",
+  "e559d7c676": "× 8 is *double* × 4. / 8 is 2 groups of 4. | 6 × 4 = [24]. / Double 24 is [48]. / Jack is right: [Yes].",
+  "a0aded9566": "*Step 1*: Ron's packets. / *Step 2*: the seeds. | 10 − 4 = [6] packets. / 6 × 8 = [48] seeds.",
+  "b90d2876d1": "2 groups of 8 / is *double* 8. | 2 × 8 = [16].",
+  "55f9ba1a63": "3 parts of 8 / make the *whole*. | 8, 16, 24. / 3 × 8 = [24].",
+  "2fd0cbf499": "× 8 is / *double* × 4. | 4 × 4 = [16]. / Double 16 is [32]. / 4 × 8 = [32].",
+  "6a34cb267a": "I find *each* answer, / then compare. | [True], [True], [False]. / 6 × 8 = [48], / not 42.",
+  "ef790641d3": "× 8 is *double* × 4. | 7 × 4 = 28. / Double 28 is [56]. / 7 × 8 = [56] dates.",
+  "4fa2c2f8bc": "× 8 is / *double* × 4. | 5 × 4 = [20]. / Double 20 is [40]. / 5 × 8 = [40].",
+  "61af020038": "3 spiders is / *3 groups* of 8. | 8, 16, 24. / 3 × 8 = [24] legs.",
+  "09548f1cd7": "I can multiply / in *any order*. | 7 × 8 = 8 × 7. / I circle [b].",
+  "3236f81809": "*Step 1*: multiply. / *Step 2*: take away. | 3 × 8 = [24] pens. / 24 − 5 = [19] pens.",
+  "de38b0ce68": "× 8 is / *double* × 4. | 9 × 4 = 36. / Double 36 is [72]. / 9 × 8 = [72]."
+ }
+}

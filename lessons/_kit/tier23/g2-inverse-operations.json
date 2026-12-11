@@ -1,0 +1,26 @@
+{
+ "slug": "g2-inverse-operations",
+ "lines": {
+  "603dd85e4d": "Prerequisite first: 14 − 4 = 10 alone. Then take 2 more from 10.",
+  "6006047613": "Smaller: 100 − ? = 90 first, then 100 − ? = 64. Count on to the next 10, then to 100.",
+  "9a89a2e656": "Smaller: 4 hundreds and 7 tens first (470), then 4 hundreds, 0 tens and 7 ones.",
+  "43f654c648": "Give the first step: 25 + 25 = 50 is written. Student adds the 10.",
+  "56981ecf80": "Smaller: 20 and 3 first, then 50 and 3.",
+  "877c9b327b": "Smaller: 2 + 3 = 5, so 5 − 3 = ? first. Then 5 + 8 = 13, so 13 − 8.",
+  "8988aba03d": "Smaller: 5 + 10 = 15, so 15 − 10 = ? first. Then 45 + 10, 55 − 10.",
+  "84476480d0": "Act it out: 3 steps forward (add 3), 3 steps back (subtract 3). Ask, where are you? Then 5 + 8 = 13, 13 − 5.",
+  "5eb3574120": "Fewer: write 5 + 8 = 13 and 13 − 5 = 8 only. Point to the whole, then each part.",
+  "b6b4c229ee": "Smaller: check 3 + 4 = 7 with 7 − 3 first. Then 82 − 39.",
+  "afb0fe61c4": "Smaller: whole 8, part 5, missing part first. Then whole 58, part 25.",
+  "b3277fc36a": "Prerequisite first: 10 − 7 = 3. Then 100 − 75. Ask, is it 35?",
+  "95f3d5c103": "Fewer: write 9 + 8 = 17 and 17 − 9 = 8 only. Then try the other 2.",
+  "e3e29c2251": "Smaller: 6 + 10 = 16, so 16 − 10 = ? first. Then 26 + 10, 36 − 10.",
+  "4bea397fc1": "Give the first step: 33 + 23 = 56 is written. Student says yes or no.",
+  "4cef708658": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0f3ee570c2": "Give the first step: 63 + 32 = 95 is written. Ask, is it 85? Then 85 − 32.",
+  "5ededb7747": "Give the first step: 74 − 46 = 28 is written. Ask, is it 38? Then 46 + 38.",
+  "992621bb23": "Choice of 2: show 22 + 28 and 50 − 28 again. Ask, which checks it? Then add.",
+  "a0c76cb4d5": "Smaller: 9 pages, read 3, then 2. How many are left? Then 90, 35 and 25.",
+  "4fb1a3ddcb": "Smaller: 3 numbers 2, 5, 7 first. Circle the whole, then write 4 facts."
+ }
+}

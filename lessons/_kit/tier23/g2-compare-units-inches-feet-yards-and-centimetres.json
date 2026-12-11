@@ -1,0 +1,30 @@
+{
+ "slug": "g2-compare-units-inches-feet-yards-and-centimetres",
+ "lines": {
+  "c166c048dc": "Smaller: count the sides of a triangle first (3). Then the hexagon.",
+  "137ee2b449": "Smaller: 2 groups of 5, then 4 groups of 5. Count in 5s each time.",
+  "a03d7b69f4": "Smaller: 40 + 6 first (46). Then put 300 in front.",
+  "a397a4fd9d": "Prerequisite first: 6 + 7 = 13. Ask, how many tens in 13? Then 46 + 27.",
+  "8af50ba380": "Point: student puts a finger on 0, slides to the end, and reads the number.",
+  "5068dee218": "Point: student puts a finger on 0, slides to the tip, and reads the number.",
+  "e182243c75": "Choice of 2: a foot ruler or a yardstick. Ask, which is 12 inches?",
+  "61e814144a": "Act it out: one pencil, count big steps then small steps. Ask, which number is greater?",
+  "aa8564965e": "Fewer: count the big cubes only (4). Then the small cubes.",
+  "62dd33cd60": "Fewer: read the inch ruler only (4). Then the cm ruler.",
+  "3c2eb60111": "Fewer: order 2 units first: inch and foot. Then add centimeter and yard.",
+  "9cd42a0fc5": "Fewer: count the big cubes only (5). Then the small cubes.",
+  "7d76599438": "Fewer: read the inch ruler only (6). Then the cm ruler.",
+  "c15d0c7a3e": "Act it out: lay 3 foot rulers beside a yardstick and count them.",
+  "8bdbc12da9": "Prerequisite first: which is smaller, 1 inch or 1 cm? Show both with fingers.",
+  "02b440a14f": "Fewer: read the inch ruler only (2). Then the cm ruler.",
+  "dc90d71123": "Fewer: count the big cubes only (3). Then the small cubes.",
+  "b62020db69": "Fewer: read the inch ruler only (3). Then the cm ruler.",
+  "296626dc32": "Give the fact: 12 inches = 1 foot. Student writes the length in feet.",
+  "6eb9448884": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2e46b56984": "Point: student counts the inches on a foot ruler.",
+  "2e99afeffb": "Give the fact: 1 foot = 12 inches. Student does 12 + 12.",
+  "5fe98e4a76": "Prerequisite first: which is smaller, a foot or a yard? Then bigger or smaller number.",
+  "316379cf1c": "Give the fact: 1 yard = 3 feet. Ask, is 3 feet longer, shorter or the same?",
+  "505be11fd5": "Choice of 2: inches or centimeters. Ask first, which unit is smaller?"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+ "scripts": {
+  "17b033c82d": "3 groups of 10 / is 3 *tens*. | 10, 20, 30. / 3 × 10 = [30].",
+  "332aa993a2": "The short hand / is *not yet* at 10, / so the hour is 9. | The long hand is on 10: / 50 minutes. / It is [9:50].",
+  "9786113d8a": "13 ones is / 1 ten and 3 ones. / I *exchange* 10 ones for 1 ten. | 4 + 9 = [13]. / 6 + 2 + 1 = [9]. / 64 + 29 = [93].",
+  "a3ff6fd344": "*Kilo* means 1,000. | 1 kg = [1,000] g.",
+  "561bc54005": "1,000 milliliters / make *1 liter*. | 1 liter = / [1,000] milliliters.",
+  "2f2d908c56": "10 ÷ 5 = 2. / 1,000 in 5 *equal parts*. | 1,000 ÷ 5 = [200].",
+  "604d03eb50": "I count in *250s*. / 750 and 250 more. | 250, 500, 750, [1,000].",
+  "59efd9d2c4": "1 L is *1,000 mL*. / I count the *intervals*. / Equal intervals, same value. | 10 intervals make 1,000 mL. / Each interval is [100] mL.",
+  "612a7f0b23": "5 *intervals* / share 1,000 mL. | 1,000 ÷ 5 = [200]. / 200, 400, 600, 800. / The volume is [800] mL.",
+  "1ae3368eaa": "4 *intervals* / share 1,000 mL. | 1,000 ÷ 4 = [250]. / 250, 500, 750. / The volume is [750] mL.",
+  "9d15e6e9e5": "I find *1 L*. / Each interval is 200 mL. / I count on. | 1 L, then 200, 400. / The volume is / [1 L 400 mL].",
+  "09d0beacda": "10 *intervals* / share 1,000 mL. | Each interval is [100] mL. / The volume is [400] mL.",
+  "a7b57249a6": "I find *1 L*. / Each interval is 200 mL. / I count on. | 1 L, then 200, 400, 600. / The volume is / [1 L 600 mL].",
+  "d0e7b2763b": "Each *interval* / is 200 mL. | 200, 400, 600. / I shade to / the [3rd] mark.",
+  "06dd4cf743": "1 L is *1,000 mL*. / 3 L is 3,000 mL. | 3 L = [3,000] mL. / 300 mL is *less*. / It is [false].",
+  "02ebe7101c": "Each *interval* / is 100 mL. | 100, 200, 300. / The volume is [300] mL.",
+  "49ff6d7a9a": "Each *interval* / is 250 mL. | 250, 500. / The volume is [500] mL.",
+  "2f34f7bc8b": "Each *interval* is 200 mL. / The water is *halfway* / between 200 and 400. | Halfway is [300]. / The volume is [300] mL.",
+  "e2f7fb11aa": "4 *intervals* / share 1,000 mL. | Each interval is [250] mL. / 250, 500, 750. / The volume is [750] mL.",
+  "c3bde2f982": "5 *intervals* / share 1,000 mL. | 1,000 ÷ 5 = [200]. / 200, 400, 600. / The volume is [600] mL.",
+  "038abadea0": "4 *intervals* / share 1,000 mL. | 1,000 ÷ 4 = [250]. / Each interval is [250] mL.",
+  "55f25dbd9d": "I find *1 L*. / Each interval is 200 mL. / I count on. | 200, 400, 600, 800. / The volume is / [1 L 800 mL].",
+  "4d0ebd390f": "Each *interval* / is 250 mL. | 250, 500, 750. / I shade to / the [3rd] mark.",
+  "2568f7f3da": "I read *both* jugs. / B is more than 1 L. | A is [700] mL. / B is [1 L 200 mL]. / [B] has more.",
+  "a68063fdf3": "I find *1 L*. / Each interval is 200 mL. / I count on. | 1 L, then 200. / The volume is / [1 L 200 mL]."
+ }
+}

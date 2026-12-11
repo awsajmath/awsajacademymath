@@ -1,0 +1,29 @@
+{
+ "slug": "g2-subtract-10s-across-a-100",
+ "scripts": {
+  "648bec4100": "8 is 5 and 3. / I take 5 / to *make 10*. | 15 − 5 = 10. / 10 − 3 = [7]. / 15 − 8 = [7].",
+  "cec16b31a8": "50 is *5 tens*. / The ones stay. | 3 tens + 5 tens / = [8] tens. / 38 + 50 = [88].",
+  "c4bf9945d7": "I start with / the *greatest* coin / and count on. | 50, 75, 85, [90]. / There are [90] dirhams.",
+  "1a58c09170": "10 less is / *1 ten less*. | 90, 80, 70, [60].",
+  "e353d9117c": "10 less than 300 / is in the *200s*. / The hundreds change. | 320, 310, [300], / [290].",
+  "7055f5a834": "4 and 6 *make 10*, / so 40 and 60 / make 100. | 100 − 40 = [60].",
+  "9c678f4fc4": "The *whole* is 80. / One part is 30. | 80 − 30 = [50]. / 80 is 30 and [50].",
+  "600376ee12": "I jump back / to the *hundred* first. / 80 is 30 and 50. | 430 − 30 = [400]. / 400 − 50 = [350].",
+  "fa902ab7a0": "Taking tens / can go *past a hundred*. / The hundreds change. | 320, 310, 300, / 290, 280, [270]. / 330 − 60 = [270].",
+  "d1442b88c6": "The hundred before / 430 is 400. / I *split* 80 into 30 and 50. | 430 − 30 = [400]. / 400 − 50 = [350]. / 430 − 80 = [350].",
+  "db90bedc8c": "I *split* 70 / into 40 and 30. / The ones stay 7. | 247 − 40 = [207]. / 207 − 30 = [177].",
+  "d2415630d3": "It *crosses a hundred* / when I take more tens / than the number has. | I circle [420 − 50] / and [610 − 20].",
+  "10f6b0ef88": "I count the *jumps back*. / 530 to 500 is 30. / 500 to 470 is 30. | 30 + 30 = [60]. / 530 − [60] = 470.",
+  "ced76acbd0": "50 is *5 tens*, / not 5 ones. | 728 − 20 = [708]. / 708 − 30 = [678]. / Nijah is wrong. I circle [No].",
+  "5edd2157c1": "10 less than 500 / is in the *400s*. / The hundreds change. | 520, 510, 500, / [490].",
+  "72c1ca6ad4": "I *split* 50 / into 10 and 40. / The ones stay 5. | 615 − 10 = [605]. / 605 − 40 = [565].",
+  "ddfd7f391e": "520 has only *2 tens*. / I take 7 tens, / so I go past 500. | 520 − 70 = [450].",
+  "4503655588": "I *split* 70 / into 30 and 40. / The ones stay 6. | 436 − 30 = [406]. / 406 − 40 = [366].",
+  "551aaf8af3": "I jump back / to the *hundred* first. / 60 is 40 and 20. | 340 − 40 = [300]. / 300 − 20 = [280].",
+  "5bb2517048": "I jump back / to the *hundred* first. / 30 is 10 and 20. | 210 − 10 = [200]. / 200 − 20 = [180].",
+  "70e78e4942": "403 has *0 tens*, / so I cross 400. | 403, 393, [383]. / 403 − 20 = 383 / is [true].",
+  "1775447986": "*Add undoes subtract*. / I work back. | 462 + 60 = [522]. / The missing digit / is [2].",
+  "f8fe705308": "I take away *two times*. / I start from / the last answer. | 325 − 40 = [285]. / 285 − 50 = [235]. / There are [235] pens.",
+  "e70f88d071": "I jump back / to the *hundred* first. / 90 is 60 and 30. | 260 − 60 = [200]. / 200 − 30 = [170]. / The [tens and hundreds] changed."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g2-measure-and-draw-accurately",
+ "scripts": {
+  "6138ab6fff": "6 groups of 10 / is 6 *tens*. | 10 × 6 = [60].",
+  "92bfdeb738": "1 circle is *2*. / I count in 2s. | 2, 4, 6, 8. / 4 circles is [8].",
+  "f31fbe5cf3": "100 is 10 *tens*. / 10 tens − 3 tens / = 7 tens. | 100 − 30 = [70].",
+  "13d6d23fec": "15 minutes is / 3 *jumps of 5*. | 2:35, 2:40, [2:45]. / The time is [2:45].",
+  "1e04f68684": "The line *starts at 0*. / I read the end. | The line is / [5] cm long.",
+  "ca27007613": "Each cm has / 10 small *mm* marks. | 1 cm = [10] mm.",
+  "2fd5cde489": "4 *tens* and 6 ones. | 40 + 6 = [46].",
+  "798998a6ed": "I line up the end / with *0*. / I read the other end. | 1 cm is [10] mm.",
+  "01e1df9dd3": "The line *starts at 0*. / I read the other end. | The line is / [8] cm long.",
+  "7ad5386114": "1 cm is *10 mm*. / 4 cm is 40 mm. | 40 + 5 = [45]. / The line is [45] mm.",
+  "94778d650b": "The line *starts at 2*, / not 0. / I count the spaces. | 8 − 2 = [6]. / It is [6] cm, not 8. / Tiny is [not right].",
+  "8e1c2f6700": "1 cm is *10 mm*. / 6 cm is 60 mm. | 60 + 3 = [63]. / The line is [63] mm.",
+  "bd6fcff40a": "I *start at 0* / and stop at 6. | My line is / [6] cm long.",
+  "865b26feb3": "10 mm is *1 cm*. / 40 mm is 4 cm. | I draw from 0 / to [4] cm.",
+  "6e812c9fd8": "The line *starts at 0*. / I read the other end. | The line is / [9] cm long.",
+  "f355fc0732": "1 cm is *10 mm*. / 5 cm is 50 mm. | 50 + 6 = [56]. / The line is [56] mm.",
+  "e7ab1bec3b": "A *rectangle* has / 2 long sides, / 2 short sides. | Long sides [6] cm. / Short sides [3] cm. / Square corners.",
+  "af5830c565": "The line *starts at 0*. / I read the other end. | The line is / [7] cm long.",
+  "1379920e32": "The line *starts at 0*. / I read the other end. | The line is / [3] cm long.",
+  "8c6269dfaf": "I *start at 0* / and stop at 7. | My line is / [7] cm long.",
+  "746fe98301": "The line *starts at 3*. / I count the spaces. | 7 − 3 = [4]. / The line is [4] cm.",
+  "b6893a332e": "10 mm is *1 cm*. / 80 mm is 8 cm. | I draw from 0 / to [8] cm.",
+  "d4901c282a": "1 cm is *10 mm*. / 4 cm is 40 mm. | 40 − 30 = [10]. / Line [A] is *longer* / by [10] mm.",
+  "709d1fe7c1": "I *start at 0* / and stop at 5. | My line is / [5] cm long."
+ }
+}

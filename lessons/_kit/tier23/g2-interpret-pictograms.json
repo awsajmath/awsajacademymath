@@ -1,0 +1,25 @@
+{
+ "slug": "g2-interpret-pictograms",
+ "lines": {
+  "3bdfa8df8d": "Smaller: 5 × 3 first (15). Then 5 × 6 is double 15.",
+  "27e5255081": "Smaller: 1 hour after 3:00 first (4:00). Then 1 hour after 3:15.",
+  "089e179947": "Prerequisite first: 4 + 3 = 7. Then 4 tens + 3 tens, so 45 + 30.",
+  "0a87fffe4a": "Prerequisite first: 25 + 25 = 50 alone. Then count on 10.",
+  "d0e85da03c": "Smaller: 10 × 2 first, counting 10, 20. Then 10 × 4.",
+  "7f626d2e7b": "Smaller: half of 4 first (2 and 2). Then half of 10.",
+  "38e1822d18": "Give the first step: 40 − 10 = 30 is written. Student takes away 5.",
+  "e914239dbe": "Prerequisite first: half of 10 is 5. Then fold a paper star in half and say 5.",
+  "53b9730348": "Partly done: 10 and 20 are written above the first 2 stars. Student counts on 30, 40.",
+  "464eecc18b": "Prerequisite first: half of 10 is 5. Then 1 star and half a star: 10 + 5.",
+  "df4df90486": "Choice of 2: show only Tuesday and Wednesday. Ask, which row is longer?",
+  "9c093fbcde": "Give the first step: Wednesday is 40, Tuesday is 20 is written. Student subtracts.",
+  "27693d7426": "Give the first step: 30 + 20 = 50 is written. Student compares 50 and 40.",
+  "f8c561fcfd": "Fewer: add Monday, Tuesday and Wednesday first (90). Then add the other 2 days.",
+  "e1d280fd24": "Fewer: read red only, counting in 2s: 2, 4, 6, 8, 10. Then blue.",
+  "b8c0b5bf37": "Give the first step: white is 12, red is 10 is written. Student subtracts.",
+  "460f5ec770": "Give the first step: 7 + 3 = 10 is written. Student adds 10 + 10 + 12.",
+  "1a6f005311": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e985e079df": "Fewer: check red and yellow only. Write each value at the end of the row first.",
+  "8bcb99f2c4": "Fewer: read Class 3 only with its key, 5, 10, 15, 20. Then Class 4 in 10s."
+ }
+}

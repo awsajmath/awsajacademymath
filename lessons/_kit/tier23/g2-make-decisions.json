@@ -1,0 +1,29 @@
+{
+ "slug": "g2-make-decisions",
+ "lines": {
+  "e5e64a48ac": "Prerequisite first: 7 + 3 = 10. Then 8 is 3 and 5, so 10 + 5.",
+  "7f3bed330b": "Smaller: half of 8 first (4 + 4). Then half of 18.",
+  "8358910c3b": "Smaller: compare 40 and 49 first. Then 409 and 490: hundreds the same, look at tens.",
+  "64d90d2181": "Pattern first: count in 5s to 20 on fingers. Ask, how many 5s?",
+  "0abc5fec22": "Act it out: push 2 piles of counters together. Ask, did we add or subtract?",
+  "7b51cf4291": "Choice of 2: hold up + or − card. Show 2 towers and point to the gap first.",
+  "a965f9e47f": "Smaller: 2 + ? = 10 first. Then 52 + ? = 60.",
+  "34b4d89580": "Choice of 2: point to the ? on the bar. Is it on the whole or a part? Then say add.",
+  "56a9b59aeb": "Smaller: 7 + 8 first. Then 67 + 28: point to the ? on the whole.",
+  "c546b066f0": "Give the first step: 64 − 20 = 44 is written. Student takes 6 more.",
+  "feff9f9e90": "Smaller: Filip has 6, 2 more than Nijah. How many has Nijah? Then 56 and 18.",
+  "d579c997ea": "Fewer: do A only. Then B. Hold up + or − card.",
+  "d9e32489ca": "Fewer: 2 parts first: 37 + 28. Then add 16.",
+  "277509ee02": "Give the first step: 62 + 30 = 92 is written. Student takes 1 back.",
+  "16fa288470": "Smaller: 5 + 2 first. Then 45 + 32.",
+  "4278e1b5ec": "Smaller: 8 − 3 first. Then 80 − 35: point to 80 as the whole.",
+  "8fcd604342": "Smaller: Car A goes 5, Car B goes 2 further. Then 45 and 26.",
+  "49990ed0e2": "Fewer: do step 1 only: 24 + 50. Then 74 − 15.",
+  "8c1e325b0e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8a0daf2b9d": "Choice of 2: 52 + 24 or 52 − 24. Point to the gap on 2 bars first.",
+  "6190fc1965": "Give the first step: 92 − 40 = 52 is written. Student adds 1 back.",
+  "4bbfbb23b1": "Fewer: do step 1 only: 31 + 46. Then take away 20.",
+  "d276596878": "Give the first step: 65 − 20 = 45 is written. Student adds 1 back.",
+  "1e79c1fd9a": "Give the first step: 58 + 20 = 78 is written. Student takes 1 back."
+ }
+}

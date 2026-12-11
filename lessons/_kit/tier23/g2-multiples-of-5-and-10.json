@@ -1,0 +1,30 @@
+{
+ "slug": "g2-multiples-of-5-and-10",
+ "lines": {
+  "7cb22f37cd": "Give the split: 8 is 7 and 1 is written. Student does 17 − 7, then 10 − 1.",
+  "6ed677dd3d": "Prerequisite first: count the 3 vertices of a triangle. Then the hexagon.",
+  "40c4a279ee": "Choice of 2: show a meter stick by the desk. Ask, is the desk 70 of these?",
+  "bd7c20879b": "Smaller: half of 4 first (2 and 2). Then half of 8.",
+  "9214d357b5": "Say it first: the class counts 5, 10, 15, 20 in 5s. Then says the next.",
+  "f68b1ac656": "Say it first: the class counts 10, 20, 30 in 10s. Then 60, 70 and the next.",
+  "83a9a7edde": "Choice of 2: 4 or 5? Point to the last digit.",
+  "675fe1642f": "Pattern first: jump 0, 5, 10 on the 5s line, then 0, 10 on the 10s line. Ask, where do they meet?",
+  "167f9d4365": "Smaller: 3 coins first, 15 dh. Then count on 3 more 5s.",
+  "4f297579bb": "Fewer: do the 5s track only. Then the 10s track.",
+  "6b933c585f": "Choice of 2: show only 70 and 35. Cover the tens digit and ask, which ends in 0?",
+  "36a76a716b": "Fewer: shade and circle 1 to 20 only. Ask, is every circle shaded?",
+  "25d9e543f6": "Fewer: do the 10s track only. Ask, is it 10 more or 10 less?",
+  "bd9759d576": "Prerequisite first: is 25 a multiple of 5? Of 10? Then read each sentence.",
+  "d928c8075d": "Fewer: count the 10 dh coins only (40). Then count on the 5s.",
+  "8d684c39ba": "Smaller: fill 20 and 25 only. Check with the 30.",
+  "95dd523e33": "Smaller: fill 30 only, then keep going in 10s.",
+  "63d1b4992a": "Pattern first: read the 10s track ones digits aloud, then the 5s track. Ask, what repeats?",
+  "856332eab6": "Fewer: circle the multiples of 5 only. Then pick the ones that end in 0.",
+  "bad855537c": "Prerequisite first: count 455, 460, 465 aloud. Ask, what comes next?",
+  "53bc84f0fc": "Fewer: sort 35, 60 and 82 only. Cover the tens digit.",
+  "be20ed5441": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4a4db170a4": "Fewer: count the 10 dh coins only (30). Then count on the 5s.",
+  "eb668abadc": "Give the first step: 60 + ? = 65 is written. Student finds 5, then tries 50.",
+  "28fbc96036": "Choice of 2: show only 45 and 52. Ask, which ends in 5 or 0?"
+ }
+}

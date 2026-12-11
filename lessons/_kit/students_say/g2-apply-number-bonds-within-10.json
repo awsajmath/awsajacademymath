@@ -1,0 +1,29 @@
+{
+ "slug": "g2-apply-number-bonds-within-10",
+ "scripts": {
+  "b94611db3e": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, 15. / 3 × 5 = [15].",
+  "7a523e65c2": "Count the *10s* first. / Then count on. | 10, 20, 25, 26. / There are [26] dirhams.",
+  "6b4df958d1": "4 *equal parts* / are fourths. | The bar is split / into [fourths].",
+  "f88443ae10": "*Even* numbers / make pairs, none left over. | 1 dot has no pair. / 7 is [odd].",
+  "37717b88e1": "7 and 3 *make 10*. | 10 − 7 = [3].",
+  "260a68046c": "The parts make / the *whole*. | 5 and [3] make 8. / 8 − 5 = [3].",
+  "663329cb16": "Each counter is *10*. | 10, 20, 30, 40. / 4 tens is [40].",
+  "88199160cd": "I use a *fact I know*. / 6 + 2 = 8. | So 6 tens + 2 tens / = [8] tens. / 60 + 20 = [80].",
+  "9eb6c1258f": "Same fact, / *bigger unit*. / 5 + 2 = 7. | 5 tens + 2 tens / = [7] tens = [70].",
+  "e478c7c9a2": "I know 2 + 4 = 6. / Same fact, *bigger unit*. | 20 + 40 = [60]. / 200 + 400 = [600].",
+  "fb952bf91b": "I know 3 + 1 = 4. / Same fact, *bigger unit*. | 30 + 10 = [40]. / 300 + 100 = [400].",
+  "971745f2ab": "I know 9 − 2 = 7. / Same fact, *bigger unit*. | 9 − 2 = [7]. / 90 − 20 = [70].",
+  "0e8c9212a3": "Kim gets more, / so I *add*. / 4 + 5 = 9. | 400 + 500 = [900]. / Kim has [900] pencils.",
+  "83d3fccb65": "7 and 3 *make 10*. / 10 tens is 100. | 70 and [30] / make 100.",
+  "2bca69081c": "I know 4 + 3 = 7. / Same fact, *bigger unit*. | 4 tens + 3 tens / = [7] tens. / 40 + 30 = [70].",
+  "0f3a6729b3": "6 and 4 *make 10*. / 10 tens is 100. | 60 and [40] make 100. / 20 and [70] make 90.",
+  "7b95db071f": "I use *bonds to 7*. / 7 tens is 70. | [10 + 60], [20 + 50], / [30 + 40] / make 70.",
+  "6f86f0fd38": "I know 7 + 2 = 9. / Same fact, *bigger unit*. | 7 hundreds + 2 hundreds / = 9 hundreds. / 700 + 200 = [900].",
+  "48bffb36a8": "I know 2 + 5 = 7. / Same fact, *bigger unit*. | 2 hundreds + 5 hundreds / = [7] hundreds. / 200 + 500 = [700].",
+  "a8f39cac55": "I know 8 − 5 = 3. / Same fact, *bigger unit*. | 80 − 50 = [30]. / 800 − 500 = [300].",
+  "0a02324471": "The parts make / the *whole*. | 20 + 40 = [60]. / 60 − 20 = [40].",
+  "8927766966": "I know 4 + 3 = 7. / Same fact, *bigger unit*. | [400] + 300 = 700. / 900 − [300] = 600.",
+  "85480165c7": "*Two steps*. / Find the boys, / then add. | Boys: 400 + 100 = [500]. / 400 + 500 = [900] children.",
+  "8e2117e224": "Both numbers / must be *tens*. | Tiny is [not right]. / 3 + 5 = 8, / so 30 + [50] = 80."
+ }
+}

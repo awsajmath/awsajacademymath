@@ -1,0 +1,31 @@
+{
+ "slug": "g2-complements-to-100",
+ "scripts": {
+  "ca4328fc74": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "3791df9eaa": "The bottom number is / all the *equal parts*. | [3] fourths / are shaded.",
+  "ac4c9c0293": "The digit's *place* / gives its value. | 3 hundreds, 4 tens, / 2 ones is [342].",
+  "55438a2e8d": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 13 − 7 = [6]. / 5 − 2 = [3]. / 63 − 27 = [36].",
+  "1e12c672b6": "The top number is / the *shaded parts*. | [3] fourths / are shaded.",
+  "b412dd1091": "4 and 6 *make 10*. | 4 + [6] = 10.",
+  "35b40be16a": "4 tens and 6 tens / *make 100*. | 40 + [60] = 100.",
+  "adfe24ea19": "Add *tens* like ones. / 7 + 2 = 9. | 7 tens + 2 tens / = [9] tens = [90].",
+  "da4497ba0b": "*Complements* make / 100 together. | Count on / to the [next ten], / then in [tens] to 100.",
+  "c23a501dac": "Count on / to the *next ten*, / then in tens to 100. | 7 + 70 = [77]. / 23 and [77] are / complements to 100.",
+  "ed6586194d": "I jump / to the *next ten*, / then in tens to 100. | 52 + [8] = 60. / 60 + [40] = 100. / 8 + 40 = [48].",
+  "19f09190ec": "The ones *make 10*, / so the tens / must make 9. | 33 + 77 = [110]. / Tiny is [not right]. / 33 + [67] = 100.",
+  "cd1493dda0": "34 and the missing part / make the *whole* 100. | 34 + [6] = 40. / 40 + [60] = 100. / The part is [66].",
+  "5a15acc9fb": "Ones *make 10*. / Tens make 9. | [Yes], [No], [Yes], [No]. / 64 + 46 = [110]. / 25 + 85 = [110].",
+  "63ba5604da": "19 needs 1 / to make the *next ten*. | 19 + [1] = 20. / 20 + [80] = 100. / 1 + 80 = [81].",
+  "e148292a1a": "*Count on* / from 62 to 100. | 62 + [8] = 70. / 70 + [30] = 100. / Noor needs [38] dirhams.",
+  "74b1f51325": "The two parts / make the *whole* 100. | 41 + [9] = 50. / 50 + [50] = 100. / 9 + 50 = [59].",
+  "d648d020f8": "I jump / to the *next ten*, / then in tens to 100. | 58 + [2] = 60. / 60 + [40] = 100. / 2 + 40 = [42].",
+  "c549442fc1": "*Complements* make / exactly 100. | 86 + 16 = [102]. / 47 + 43 = [90]. / 55 + 55 = [110].",
+  "841aafecb8": "Count on / to the *next ten*, / then in tens to 100. | 46 + [4] = 50. / 50 + [50] = 100. / 46 and [54] make 100.",
+  "61250fffd8": "The ones *make 10*, / so the tens / must make 9. | 18 + 92 = [110], / so [No]. / 18 + [82] = 100.",
+  "bd35589dc6": "Count on / to the *next ten*, / then in tens to 100. | 28 + [2] = 30. / 30 + [70] = 100. / 28 and [72] make 100.",
+  "e89ed7b571": "Count on / to the *next ten*, / then in tens to 100. | 5 + 30 = [35]. / 3 + 80 = [83].",
+  "76b5c80aab": "73 and the empty seats / make the *whole* 100. | 73 + [7] = 80. / 80 + [20] = 100. / [27] seats are empty.",
+  "d445a6e413": "The ones *make 10*, / so the tens / must make 9. | 42 + 68 = [110], / so [No]. / 42 + [58] = 100.",
+  "e194a67111": "Ones *make 10*, / then tens make 9. | 37 + [63] = 100. / 45 + [55] = 100. / [64] is left."
+ }
+}

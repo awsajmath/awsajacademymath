@@ -1,0 +1,29 @@
+{
+ "slug": "g2-compare-and-order-unit-fractions",
+ "scripts": {
+  "381c94f116": "9 needs 1 / to *make 10*. / 7 is 1 and 6. | 9 + 1 = 10. / 10 + 6 = [16]. / 9 + 7 = [16].",
+  "da7bd1fd40": "I start with / the *greatest* coin. | 50, 60, 70, 75. / There are [75] dirhams.",
+  "03359a8dc2": "The digit's *place* / gives its value. | 3 hundreds, 5 tens, 2 ones / is [352].",
+  "aaccb46192": "I take away 28 / in *parts*: 20, 3, 5. | 63 − 20 = 43. / 43 − 3 = 40. / 40 − 5 = [35].",
+  "a2a6ddfbf3": "The *denominator* is / all the equal parts. | 1 of 4 parts / is shaded. / The fraction is [1 fourth].",
+  "fc6568dabc": "The open side / faces the *greater* amount. | 5 is greater than 2. / 5 kg [>] 2 kg.",
+  "3349ed8d9a": "The *denominator* is / the equal parts in 1 whole. | 1, 2, 3, 4, 5, 6. / There are [6] equal parts.",
+  "eee8d2753d": "Same whole. / More equal parts / means *smaller parts*. | 1 seventh is [less] / than 1 fifth.",
+  "fa0f8cdaaf": "Same whole. / More equal parts / means *smaller parts*. | 1 sixth is [less] / than 1 fifth.",
+  "e151fd7ce9": "The greater the denominator, / the *smaller* the fraction. | 1 fourth is [less] / than 1 third.",
+  "69f339f312": "Same whole. / More equal parts / means *smaller parts*. | 1 seventh is [less] / than 1 fifth.",
+  "19affe62eb": "Halves are *bigger parts* / than fourths. | 1 half is [greater] / than 1 fourth.",
+  "205fc36cc6": "The denominator names / the *size of the parts*. / Eighths are smaller parts. | 1 eighth is [less] / than 1 third. / Tiny's idea is [false].",
+  "632b227d4d": "*Fewer parts* / means bigger parts. | [1 half], [1 fourth], / [1 sixth], [1 tenth].",
+  "0bc4b4a90c": "Thirds are *bigger parts* / than sixths. | 1 third is [greater] / than 1 sixth.",
+  "68f5a6fc32": "Ninths are *smaller parts* / than fourths. | 1 ninth is [less] / than 1 fourth.",
+  "b641b2acd4": "The greater the denominator, / the *smaller* the fraction. | 1 fifth [>] 1 eighth. / 1 tenth [<] 1 seventh.",
+  "8b8acb2f6d": "12 parts are *smaller* / than 11 parts. | [1 eleventh] is greater / than 1 twelfth.",
+  "4ac46a6e9e": "The missing denominator / is *between* 5 and 8. | It is [6] or [7].",
+  "7a35785c52": "Same whole. / More equal parts / means *smaller parts*. | 1 seventh [>] 1 eighth. / 1 tenth [<] 1 eighth.",
+  "273740be3d": "*Most parts* / means smallest part. | [1 ninth], [1 seventh], / [1 fifth], [1 half].",
+  "bd8c40ce5c": "Less than 1 fourth / means *more than 4* parts. | [1 sixth] and [1 tenth] / are less than 1 fourth.",
+  "05c5aaa882": "Tenths are *smaller parts* / than sixths. | 1 tenth is [less] / than 1 sixth. / Mo is [wrong].",
+  "64a8c42b7a": "*Most parts* / means smallest part. | [1 ninth], [1 seventh], / [1 third], [1 half]."
+ }
+}

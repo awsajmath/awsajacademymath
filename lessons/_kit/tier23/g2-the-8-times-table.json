@@ -1,0 +1,30 @@
+{
+ "slug": "g2-the-8-times-table",
+ "lines": {
+  "4b47b3b51d": "Smaller: 3 × 2 first (double 3 is 6), then 7 × 2.",
+  "d80168fd66": "Smaller: 20 ÷ 10 first (2 tens make 20), then 40 ÷ 10.",
+  "74f34b14b3": "Smaller: 2 groups of 5 first (10), then 3 groups.",
+  "5383a548cc": "Give the first step: 83 − 40 = 43 is written. Student takes away 3, then 3 more.",
+  "4434cac89c": "Smaller: 1 group of 8 first, then 2 groups of 8.",
+  "d26fe6e807": "Pair it: 2 × 8 = 16, then 16 ÷ 8. Ask, what is the same?",
+  "103d7b2c42": "Smaller: 2 groups of 4 first (8), then 4 groups of 4.",
+  "00b4b4f628": "Prerequisite first: 3 × 4 = 12 alone. Then double 12.",
+  "24e6f4970d": "Partly done: 32 is written. Student adds 8 each time: 40, 48.",
+  "ac2dbb86fa": "Fewer: write only 3 × 8 = 24 and 24 ÷ 8 = 3.",
+  "29cfd5f550": "Give the first step: 5 × 8 = 40 and 2 × 8 = 16 are written. Student adds.",
+  "1e54526a1b": "Smaller: 3 jumps of 8 first (24), then 7 jumps.",
+  "b8e6a04f52": "Fewer: do 6 × 8 only. 6 × 4 = 24 is written; student doubles it.",
+  "e5c4eb12d9": "Smaller: 2 boats of 8 first (16), then 5 boats.",
+  "fe233375ac": "Prerequisite first: count in 4s to 32, then in 8s to 32. Ask, is 32 in both?",
+  "3d23f8d420": "Partly done: 72 and 64 are written. Student takes away 8 for each next box.",
+  "eef7bc8cc4": "Fewer: do 8 × ? = 80 only. Ask, how many 8s make 80?",
+  "2bd85ce849": "Fewer: check 6 × 8 = 8 × 6 only. The parts change places; ask, is it the same?",
+  "1aad702b5a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8d7cb2a007": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "fced1d6a22": "Give the fact: 4 × 4 = 16 is written. Student doubles it for 4 × 8.",
+  "9b8c58053c": "Smaller: 2 groups of 8 first (16), then 4 groups.",
+  "369d8d7d6f": "Smaller: 2 rows of 4 first (8), then 8 rows of 4.",
+  "5173020213": "Choice of 2: show only 36 and 48. Count in 8s to see which one you say.",
+  "3636ee4e7b": "Fewer: do only the big boats first, 5 × 8 = 40. Then the small boats."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
+ "lines": {
+  "770fb12029": "Smaller: 2 coins first, 10 and 5 make 15. Then all 4 coins.",
+  "95d1ccd8d1": "Prerequisite first: count the 3 sides of a triangle. Then the pentagon.",
+  "e7768961be": "Smaller: 5 × 2 = 10 first, then keep counting in 5s to 6 groups.",
+  "0b5661c7f8": "Give the first step: 52 is 4 tens and 12 ones is written. Student does 12 − 8, then 4 − 2.",
+  "430ea86923": "Prerequisite first: count the inch spaces from 0 to 2. Then to the tip.",
+  "e4a69e8cca": "Choice of 2: point to 3, then 4. Ask, which is near the arrow?",
+  "d9608d1b79": "Prerequisite first: which is greater, 5 or 8? Then say which length is longer.",
+  "a98979e004": "Choice of 2: show only 2 marks, 4 and 5 or 5 and 6. Ask, which is closer to the end?",
+  "cd53381f11": "Choice of 2: fingers on 5 and 6. Ask, which finger is near the end?",
+  "e94212f8a7": "Choice of 2: 7 or 8? Point to the one near the end.",
+  "15d10bfe18": "Fewer: do A only. Then B.",
+  "32ed12e6af": "Choice of 2: 4 or 5? First show the middle mark between them.",
+  "0d2b87d655": "Choice of 2: 9 or 10? First show the middle mark between them.",
+  "8cd3ee54d3": "Fewer: do A only. Then B.",
+  "5081542daa": "Choice of 2: point to 5 and 6. Ask, which is near the end? Then yes or no.",
+  "e174f33853": "Choice of 2: 3 or 4? Point to the one near the end.",
+  "f8c5563917": "Choice of 2: 6 or 7? Point to the one near the end.",
+  "c31ad4a071": "Choice of 2: 4 or 5? Point to the one near the end.",
+  "a634ad366f": "Fewer: do A only. Then B.",
+  "cddf8874d1": "Choice of 2: 7 or 8? Point to the one near the end.",
+  "bfcaf78d9e": "Prerequisite first: a pencil from 0 to 4 is 4 inches. Then slide it to start at 2 and count 1, 2, 3, 4.",
+  "96fd31cf41": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b07a1827fd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a8b5ad7fb2": "Fewer: do A only. Then B.",
+  "4fd5abab10": "Partly done: A is 4 and B is 4 are written. Student measures C, then circles the longest."
+ }
+}

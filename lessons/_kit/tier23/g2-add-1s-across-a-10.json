@@ -1,0 +1,28 @@
+{
+ "slug": "g2-add-1s-across-a-10",
+ "lines": {
+  "0a4c8edd52": "Prerequisite first: bonds to 10 with 9 + 1 and 5 + 5. Then 6 + 4.",
+  "f76460216c": "Give the fact: 3 + 5 = 8 is written. Student says 43 + 5.",
+  "3b5a991e02": "Smaller: 40 + 2 first (42). Then 300 + 40 + 2.",
+  "4af97b958e": "Fewer: 2 coins only, 25 dh and 10 dh. Then add the 5 dh coin.",
+  "385747e745": "Prerequisite first: 7 + ? = 10. Then 27 + ? = 30.",
+  "5f1b4b37c7": "Smaller: 4 is 3 and ? first. Then 8 is 3 and ?",
+  "24d2f797a5": "Prerequisite first: 4 tens is 40. Then 40 + 6.",
+  "6d65a98d3a": "Prerequisite first: bonds to 10, 5 + 5 and 7 + 3. Then say: 25 needs 5 to make 30.",
+  "0635a86715": "Give the split: 7 is 5 and 2 is written. Student does 25 + 5, then 30 + 2.",
+  "143008f37d": "Smaller: 18 + 7 first (18 + 2 = 20, 20 + 5). Then 418 + 7.",
+  "b204890f61": "Give the split: 8 is 4 and 4 is written. Student does 36 + 4, then 40 + 4.",
+  "2781856306": "Give the first step: jump 1, + 4 to 540, is written. Student does jump 2.",
+  "06e62c09fc": "Prerequisite first: 5 + 7 = 12, a new ten. Then 385 + 7. Ask, did the tens change?",
+  "8a8ed43e23": "Give the first step: 47 + 3 = 50 is written. Student does 50 + 3.",
+  "ec7f51d51b": "Smaller: 45 + 7 first (45 + 5 = 50, then 2 more). Then 645 + 7.",
+  "6fea5211bf": "Fewer: do 57 + 6 only. Then give 63 and do 63 + 5.",
+  "c1e60219ee": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3dc529b174": "Give the split: 5 is 2 and 3 is written. Student does 58 + 2, then 60 + 3.",
+  "8333122259": "Prerequisite first: 3 + ? = 10, so 73 + ? = 80. Then 9 is 7 and ?",
+  "c6c583017f": "Choice of 2: show only b) 383 and a) 373. Do 378 + 2 = 380 first.",
+  "5f76f8dd20": "Fewer: show only a) 45 + 7 and b) 62 + 3. Ask, do the ones make 10 or more?",
+  "39c5c0d998": "Smaller: 45 + 9 first (45 + 5 = 50, then 4 more). Then 845 + 9. Ask, did the hundreds change?",
+  "ead9fc66e3": "Fewer: check 254 + 6 only. Give the fact: 4 + 6 = 10."
+ }
+}
