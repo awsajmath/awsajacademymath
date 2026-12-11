@@ -1,0 +1,29 @@
+{
+ "slug": "g5-solve-multi-step-problems",
+ "lines": {
+  "9b22666dc4": "Give the fact: 8 × 5 = 40 is written. Student adds 2 more 8s.",
+  "529eb68f85": "Choice of 2: 21 or 23. Ask, which has only the factors 1 and itself?",
+  "ec6035ddd5": "Smaller: 0.1 = 10 hundredths first. Then 0.3.",
+  "5c2b1657ce": "Give the first step: 90 − 30 = 60 is written. Student takes away 4 more.",
+  "0fbe9fd027": "Give the first step: 50 × 6 = 300 is written. Student does 5 × 6 and adds.",
+  "3fc0c7d3ca": "Choice of 2: + or ×. Ask, 4 boxes with 6 in each, is it equal groups?",
+  "8c0a040f1d": "Give the fact: 1 m = 100 cm is written. Student says 2 m, then 4 m.",
+  "69c9e972dc": "Fewer: do step 1 only (6 × 15 = 90). Then ask, what is left after 24?",
+  "4c0c181b17": "Give the first step: 300 ÷ 25 = 12 boxes of apples is written. Student finds the oranges.",
+  "877102929f": "Partly done: 55 × 6 = 330 and 17 × 8 = 136 are written. Student adds, then subtracts 431.",
+  "4593650cc0": "Give the first step: 1 tile is 8 cm long and 4 m = 400 cm are written. Student does 400 ÷ 8.",
+  "c90e7fc62d": "Give the first step: 16 − 9 = 7 bags is written. Student does 7 × 12.",
+  "3902521d9c": "Give the first step: 5 × 8 = 40 is written. Student does 40 − 26.",
+  "84934f682b": "Give the first step: 9 × 12 = 108 seats is written. Student does 108 − 85.",
+  "626661fb89": "Give the first step: 3 × 123 = 369 and 9 people are written. Student does 369 ÷ 9.",
+  "47478e142a": "Partly done: Book A holds 360 is written. Student finds Book B, then subtracts.",
+  "a96b5530c0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "221a964d35": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "87c73d96d0": "Give the first step: 6 apples cost QR 12 is written. Student finds the bananas, then adds.",
+  "2b85d05ee2": "Give the first step: 52 miles in 1 hour is written. Student does 52 × 3.",
+  "bffecffcfa": "Give the first step: pens cost QR 21 is written. Student finds the pencils, adds, then compares.",
+  "443594905f": "Give the first step: QR 7 a week is written. Student does 7 × 13.",
+  "9c081764df": "Give the first step: QR 7 a week is written. Student does 343 ÷ 7.",
+  "5e90737538": "Fewer: find packs of 9 only (268 ÷ 9 = 29 r 7, so 30 packs). Then the cost."
+ }
+}

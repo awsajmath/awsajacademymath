@@ -1,0 +1,32 @@
+{
+ "slug": "g5-read-and-write-numbers-to-10000000",
+ "scripts": {
+  "f85f6f4414": "I *split* 96 / into 80 and 16. | 80 ÷ 4 = 20. / 16 ÷ 4 = 4. / So 96 ÷ 4 = [24].",
+  "9beea40cb8": "A *factor* makes 12 / with none left over. | 1 × 12, 2 × 6. / I circle [1], [2], [6] and [12].",
+  "b5eebcc998": "*Kilo* means 1,000. / 1 kg is 1,000 g. | 2 × 1,000 = [2,000]. / 2 kg is [2,000] g.",
+  "da43bdbfb2": "I write both / as *hundredths*. | 0.5 is 50 hundredths. / 50 is greater than 45. / [0.5] is greater.",
+  "61b81217cd": "I say the hundreds, / then the *tens and ones*. | 326 is / [three hundred twenty-six].",
+  "f55f543367": "From the right, / a *comma* every 3 digits. | [4,326,509].",
+  "9e0f007e46": "The digit's *place* / gives its value. | The 2 is in the millions. / It is worth [2,000,000].",
+  "bf2098f757": "*Commas* split the number. / I read each part, / then its *label*. | 1,250,341: / the 1 is in the [millions].",
+  "0e84afdd60": "I read each part, / then its *label*. | [one million], / [two hundred fifty thousand], / [three hundred forty-one].",
+  "91d63fa34b": "Each part has / *3 digits*. / 0 holds the place. | Forty-six thousand is 046. / The number is [2,046,143].",
+  "e1dd598a86": "The *last part* / has no label. | Three million, / one hundred forty thousand, / [two hundred fifty-six].",
+  "b5a788a12e": "I split at the *commas*. | The part is [326,000]. / [four million, three hundred twenty-six thousand], / [five hundred nine].",
+  "099b75c8a0": "I write *3 digits* / for each part. | Millions [5]. / Thousands [317]. Ones [418]. / The number is [5,317,418].",
+  "8e9fad577b": "*Half* of 1,000,000 / is 500,000. | Half a million is [500,000]. / 3 and a half million / is [3,500,000].",
+  "2b165990a5": "I read each part, / then its *label*. / 010 is ten. 005 is five. | Seven million, / ten thousand, five. / Tiny is [true].",
+  "d573470467": "I read each part, / then its *label*. | [two million], / [six hundred fifteen thousand], / [three hundred seven].",
+  "302f061bfd": "I read each part, / then its *label*. | [five million], / [four hundred eight thousand], / [one hundred ninety].",
+  "c2ee433c73": "I read each part, / then its *label*. | [seven million], / [three hundred sixty-two thousand], / [forty-five].",
+  "0dfc75cf24": "Each part has / *3 digits*. / 0 holds the place. | Eighty-three thousand is 083. / The number is [2,083,012]. / Half a million is [500,000].",
+  "8524ef53e4": "I read each part, / then its *label*. | [four million], / [five hundred five thousand], / [six hundred four].",
+  "697ef7202d": "Each part has / *3 digits*. / 0 holds the place. | Sixty is 060. / The number is [4,200,060].",
+  "d983d2c20f": "The digit's *place* / gives its value. / A 0 has no part. | [3,000,000] + [700,000] / + [4,000] + [200] / + [10] + [5].",
+  "5a1d4ca147": "Each part has / *3 digits*. / 0 holds the place. | Thirteen thousand is 013. / Thirty is 030. / I circle [b) 6,013,030].",
+  "3377f3b13a": "*Half a million* / is 500,000. | [550,000] and [1,500,000] / are greater than 500,000.",
+  "d6ed8e33ad": "I read each part, / then its *label*. / I do not say the 0s. | [nine million], / [eighty thousand], / [eight hundred].",
+  "4663edea04": "Each part has / *3 digits*. / 0 holds the place. | Seventy thousand is 070. / Ali is [false]. / It is [1,070,012].",
+  "c3d9d4a319": "The 3 digits / between the commas / make *one number*. | 505 is one [thousands] part. / It is five hundred / five thousand."
+ }
+}

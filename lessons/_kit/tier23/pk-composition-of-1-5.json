@@ -1,0 +1,25 @@
+{
+ "slug": "pk-composition-of-1-5",
+ "lines": {
+  "c93ff30b7e": "Smaller: say 1, 2, 3, what comes next? Then 2, 3, 4, what comes next?",
+  "533f03fc87": "Smaller: cover 2 balls and count 2 first. Then count all 4.",
+  "591310cd98": "Choice of 2: show only the circle and the triangle. Ask, which is round?",
+  "f097479c9f": "Act it out: hold a real brick and a feather. Which hand goes down?",
+  "d7e6c826e9": "Point: child points to each red counter first. Then counts only the red: 1, 2, 3.",
+  "d588b3c434": "Smaller: count 2 beanbags first, then 4.",
+  "76dacb215b": "Act it out: 2 children in a hoop, 1 outside. Say each part, then count the whole: 3.",
+  "fd0c8cde59": "Smaller: throw 3 beanbags first. Count inside, outside, then all.",
+  "2dffe6e09e": "Pair it: 3 and 2, then 4 and 1. Ask, is the whole still 5?",
+  "164dd1c8ba": "Partly done: 2 inside is said. Student counts only outside: 1, 2, 3.",
+  "5ae581c9d7": "Fewer: throw 2 beanbags first (1 and 1). Then 4.",
+  "19bbd6d5d7": "Act it out: 3 children, 1 in the hoop and 2 outside. Count each part, then all.",
+  "37f57ac4d0": "Act it out: all 3 children step in the hoop. Point outside: none, 0.",
+  "0ff20332ec": "Fewer: 3 teddies, 1 hides. Count on from 2: 3, so 1 is hiding. Then 5 teddies.",
+  "223aae519e": "Point: child points outside the hoop first, then counts only there.",
+  "a8012a23e2": "Smaller: 1 inside and 1 outside first. Count all: 2. Then 3.",
+  "c878e93791": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "12da528f27": "Point: child points inside the hoop first, then counts only there.",
+  "f0b98fa9d1": "Partly done: 1 cube is red. Student colors the rest blue and says 1 and 3.",
+  "c66a04f851": "Smaller: whole of 3, 2 inside. Draw 1 outside. Then the whole of 5."
+ }
+}

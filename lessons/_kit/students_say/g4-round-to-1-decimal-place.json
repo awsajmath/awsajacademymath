@@ -1,0 +1,30 @@
+{
+ "slug": "g4-round-to-1-decimal-place",
+ "scripts": {
+  "cc07ae1fb5": "7 × 6 is 5 sixes / and *2 more* sixes. | 30 + 12 = [42]. / 7 × 6 = [42].",
+  "419ebdf995": "8.3 is between 8 and 9. / *Halfway* is 8.5. | 8.3 is before halfway. / 8.3 rounds to [8].",
+  "fc17531148": "I multiply the *tens*, / then the ones. | 30 × 6 = 180. / 4 × 6 = 24. / 34 × 6 = [204].",
+  "0720b59635": "*Tenths* are the first place / after the point. | 7 tenths is [0.7].",
+  "c60a3643a5": "Each mark is / *1 hundredth*. / I count 5 marks from 4.10. | The arrow is at [4.15].",
+  "8f0a90d76a": "12.30 has *0 hundredths*. / A 0 at the end / does not change the value. | 12.30 = 12.3. / I say [Yes].",
+  "5778463f5a": "*Halfway* is 4.5. / 4.7 is past halfway. | 4.7 rounds to [5].",
+  "ffc3704614": "*Round* means / find the closest. / Halfway is 3.75. | 3.72 is [before] halfway. / It is closer to [3.7].",
+  "87f5945888": "3.72 is between / 3.70 and 3.80. / *Halfway* is 3.75. | 3.72 is before halfway. / 3.72 rounds to [3.7].",
+  "04187b15e3": "3.48 is between / 3.40 and 3.50. / *Halfway* is 3.45. | 3.48 is past halfway. / 3.48 rounds to [3.5].",
+  "604287db31": "6.95 is *halfway* / between 6.90 and 7.00. / Halfway rounds up. | 6.95 rounds to [7.0]. / I keep 1 decimal place.",
+  "7a58ff0a63": "5.63 is between / 5.60 and 5.70. / *Halfway* is 5.65. | 5.63 is before halfway. / 5.63 rounds to [5.6].",
+  "e08aa19024": "3.75 is *halfway* / between 3.70 and 3.80. / Halfway rounds up. | 3.75 rounds to [3.8].",
+  "c185e83d99": "1 decimal place / keeps a *tenths digit*. | 34.04 rounds to [34.0], / not 34. / I circle [False].",
+  "f9b24e4068": "10.65 is *halfway* / between 10.60 and 10.70. / Halfway rounds up. | 10.65 rounds to [10.7]. / I circle [b].",
+  "2412a8aea0": "2.31 is between / 2.30 and 2.40. / *Halfway* is 2.35. | 2.31 is before halfway. / 2.31 rounds to [2.3].",
+  "4813028265": "8.57 is between / 8.50 and 8.60. / *Halfway* is 8.55. | 8.57 is past halfway. / 8.57 rounds to [8.6].",
+  "72849fa4fb": "I find the *halfway* / for each number. | 4.26 is past 4.25: [4.3]. / 7.92 is before 7.95: [7.9].",
+  "6c631776e5": "For 2.5, / *halfway* points are 2.45 and 2.55. / Halfway rounds up. | 2.56 rounds to 2.6. / I circle [a], [b] and [d].",
+  "4c34538f21": "The *hundredths* digit / tells me which way. / Halfway is 3,086.15. | 3,086.157 is past halfway. / It rounds to [3,086.2].",
+  "0413bbfcb8": "1.68 is between / 1.60 and 1.70. / *Halfway* is 1.65. | 1.68 is past halfway. / 1.68 L rounds to [1.7] L.",
+  "930c840a48": "*Halfway* rounds up. / 4.25 rounds up to 4.3. / 4.35 rounds up to 4.4. | The smallest is [4.25]. / The largest is [4.34].",
+  "08fb529cc3": "9.96 is between / 9.90 and 10.00. / *Halfway* is 9.95. | 9.96 rounds to [10.0], / not 9.10. / I circle [False].",
+  "442aa3efcf": "6.51 is between / 6.50 and 6.60. / *Halfway* is 6.55. | 6.51 is before halfway. / 6.51 rounds to [6.5].",
+  "fae20d2967": "8.45 is *halfway* / between 8.40 and 8.50. / Halfway rounds up. | 8.45 rounds to [8.5]."
+ }
+}

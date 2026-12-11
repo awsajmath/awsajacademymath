@@ -1,0 +1,27 @@
+{
+ "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+ "lines": {
+  "dbca5e4d3b": "Smaller: 2 × 5 = 10 first. Then count on 2 more 5s.",
+  "da219e1457": "Prerequisite first: count in 10s, 10, 20, 30, holding up a finger for each 10.",
+  "07443e9711": "Give the fact: X is 10 and I is 1 is written. Student adds 10 + 1.",
+  "853c6139cc": "Give the first step: 48 to 50 is 2 is written. Student counts on to 70, then to 72.",
+  "cdb65a65ec": "Prerequisite first: 3 × 3 = 9 alone. Then say it as tens: 3 × 3 tens.",
+  "8a31864e38": "Prerequisite first: build 24 with 2 rods and 4 cubes. Say tens, then ones.",
+  "0e63ebfa51": "Give the fact: 2 × 2 = 4 is written. Student doubles it for 2 × 4.",
+  "bbd6ddfca5": "Prerequisite first: 2 × 2 = 4. Then say it as tens: 2 × 2 tens = 4 tens.",
+  "9323cae075": "Prerequisite first: 3 × 3 = 9 alone. Then 3 × 3 tens.",
+  "a5f879c1d9": "Give the first step: 2 × 4 = 8 is written. Student does 2 × 20, then adds.",
+  "6eefb9e048": "Give the first step: 3 × 1 = 3 is written. Student does 3 × 30, then adds.",
+  "e7695d2cee": "Give the first step: 2 × 4 = 8 is written in the column. Student does 20 × 4, then adds.",
+  "ea29793a10": "Prerequisite first: 34 is 30 and 4. Then do 4 × 2 and 30 × 2.",
+  "6abc6fb56a": "Give the first step: 3 × 2 = 6 is written. Student does 3 × 30, then adds.",
+  "52701c0adf": "Choice of 2: show only b) 99 and a) 66. Do 3 × 3 first.",
+  "b04ce36350": "Give the first step: 13 × 3 = 39 is written. Student does 39 − 9.",
+  "beb88effff": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7ae3eaab3e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b4e57041a2": "Give the first step: 1 × 4 = 4 is written in the column. Student does 20 × 4, then adds.",
+  "7655b10249": "Fewer: do 43 × 2 only. Give the first step: 3 × 2 = 6.",
+  "1c00d6f8db": "Fewer: check 23 × 3 only. Give the first step: 3 × 3 = 9.",
+  "50a0441fea": "Choice of 2: try 2 and 3 in the box. Ask, which gives 69?"
+ }
+}

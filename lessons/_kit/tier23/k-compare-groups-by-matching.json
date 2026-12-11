@@ -1,0 +1,30 @@
+{
+ "slug": "k-compare-groups-by-matching",
+ "lines": {
+  "d74c48621d": "Smaller: count the top row of 5 first. Then count on 6, 7, 8, 9.",
+  "8a572f5c7a": "Prerequisite first: 1 more than 4, then 5, then 6. Then 4 and 3.",
+  "3a336f9ae6": "Prerequisite first: count 4 real cups as you pour each one. Then the picture.",
+  "9bbdf71ccc": "Prerequisite first: 10 and 1 is 11, 10 and 2 is 12. Then 10 and 4.",
+  "88c847a05b": "Smaller: count 3 birds first, then all 5. Say the last number again.",
+  "9b57cc68ce": "Smaller: count 2 apples first, then all 4. Say the last number again.",
+  "9056f694f4": "Smaller: count 3 dogs first, then all 6. Say the last number again.",
+  "ec220bd8b9": "Say it first: teach only match and each with real cups and lids. Then the picture.",
+  "9b2e5fd26d": "Smaller: match 2 birds and 2 worms first. Then all of them.",
+  "778178ce1b": "Smaller: 2 dogs and 1 bone first. Ask, who has no bone?",
+  "c5baf2a114": "Partly done: 3 lines are drawn. Student draws the last line from cat to ball.",
+  "3cec017d43": "Smaller: 2 children and 1 apple first. Ask, who has no apple?",
+  "d9ee43b5aa": "Smaller: 2 cats and 3 balls first. Ask, does each cat have a ball?",
+  "bc8e5d4b0d": "Prerequisite first: push 3 cubes apart. Ask, are there more now? Then match.",
+  "a07a0aca92": "Act it out: 2 children and 3 chairs first. Ask, can each child sit?",
+  "f7515be26d": "Smaller: match 2 bears and 2 cookies first. Then 3 and 3.",
+  "e711d178c1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "faea639f73": "Smaller: 2 children and 1 ball first. Ask, who has no ball?",
+  "434106f0fa": "Smaller: 2 dogs and 3 bones first. Ask, does each dog have a bone?",
+  "34e75ce3f7": "Partly done: 2 worms are drawn. Student draws 1 under each other bird.",
+  "32096743ce": "Prerequisite first: push 3 cubes apart. Ask, are there more now? Then match.",
+  "1a8cf6c05f": "Act it out: 3 children and 2 chairs first. Ask, who has no seat?",
+  "61794f11c9": "Prerequisite first: push 3 cubes apart. Ask, are there more now? Then match.",
+  "c062884f77": "Partly done: 1 ball is drawn. Student draws 1 under each other cat.",
+  "f92e5122dd": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

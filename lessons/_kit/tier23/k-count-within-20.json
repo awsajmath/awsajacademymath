@@ -1,0 +1,26 @@
+{
+ "slug": "k-count-within-20",
+ "lines": {
+  "af36937696": "Prerequisite first: show the full top row and say 5. Then count on: 6, 7.",
+  "7a0c540cf0": "Say it first: count 1 to 7 together. Ask, which did we say later, 3 or 7?",
+  "fe274b926e": "Choice of 2: show only the triangle and a square. Count the sides of each.",
+  "de47c02a8a": "Smaller: 4 and 1 more first: 5. Then 4 and 2 more.",
+  "256c3b01ec": "Smaller: count 4 stars first, then all 8.",
+  "d831fd37d3": "Say it first: count 7, 8, 9 together, then say the next number.",
+  "ae955311f7": "Choice of 2: show only 10 and 01. Ask, which one is ten? The 1 comes first.",
+  "c5cb95fe5e": "Prerequisite first: say 10 for a full frame. Then count on 1 more: 11. Then 4 more: 14.",
+  "eadddc6d4f": "Smaller: 10 and 1 more first: 11. Then 10 and 4 more.",
+  "03e612c6c2": "Smaller: 10 and 2 more first: 12. Then 10 and 6 more.",
+  "e2b07e0511": "Say it first: count back 3, 2, 1 together. Then 18, 17, 16, 15.",
+  "b3af18d508": "Smaller: 6, ?, 8 first. Then 16, ?, 18.",
+  "6bd0f73205": "Prerequisite first: say 10 for the full frame, no counting. Then count on 2.",
+  "1b58e3ea26": "Give the first step: 10 is said for the full frame. Student counts on 11, 12, 13.",
+  "ec1ecf1ba0": "Smaller: 10 and 3 more first: 13. Then 10 and 8 more. Write the 1 first.",
+  "30ca4a0ae0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f1f8742631": "Fewer: do the count on track only. Then the count back track.",
+  "8278af8f2b": "Smaller: count 5 spread out frogs first, crossing each off. Then all 11.",
+  "a91c2266e5": "Fewer: after 15 only. Then before 20.",
+  "54c41515c5": "Say it first: count back 16 to 10 together, slowly. Then check one card at a time.",
+  "f5f966c38e": "Smaller: 10 and 1 more first: 11. Then 10 and 5 more."
+ }
+}

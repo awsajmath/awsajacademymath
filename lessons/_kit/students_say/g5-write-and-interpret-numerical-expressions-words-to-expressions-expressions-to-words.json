@@ -1,0 +1,29 @@
+{
+ "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+ "scripts": {
+  "ae07a8147c": "*Divide undoes multiply*. / 9 × 9 = 81. | 81 ÷ 9 = [9].",
+  "5bd4979fbb": "A *prime number* has / only 2 factors: 1 and itself. | 21 = 3 × 7. / 27 = 3 × 9. / The prime number is [23].",
+  "2fbe75a87e": "4,850 is between 4,800 and 4,900. / A 5 *rounds up* / to the next hundred. | 4,850 rounds to [4,900].",
+  "55ccf0717f": "Not enough ones? / I *exchange* across the zeros. | 7,003 − 2,648 / = [4,355].",
+  "d36f74890f": "I work out the *parentheses first*. | 5 + 7 = [12]. / 12 × 2 = [24].",
+  "210d63d59f": "*Double* means × 2. | 9 × 2 = [18]. / Double 9 is [18].",
+  "e80e30d4eb": "*Sum* means add. | The sum of 4 and 5 / is [4 + 5].",
+  "e86a0dcbb8": "The *first step* goes in ( ). / Then the second step / goes outside. | 3 × ( ) is [3 times] as large / as what is inside.",
+  "fc0357659a": "The *first step* goes in ( ). / Then the second step / goes outside. | Add 8 and 7: (8 + 7). / Then multiply by 2: / [2 × (8 + 7)].",
+  "6862505317": "3 × ( ) is *3 of them*. / I do not work it out. | It is [3] times as large.",
+  "5019454c13": "Subtract 3 from 10 / is *10 − 3*. / It goes in ( ) first. | Then multiply by 4: / [4 × (10 − 3)].",
+  "73f8ee00ee": "The *first step* goes in ( ). / Then divide by 3 outside. | Add 6 and 9: (6 + 9). / Then divide by 3: / [(6 + 9) ÷ 3].",
+  "74257a332c": "I say the *inside* first, / then the outside. | Subtract 4 from 12, / then multiply by 5. / I circle [B].",
+  "96edc13a00": "÷ 2 makes it *half as large*. / I do not work it out. | It is [half as large]. / I circle [B].",
+  "d117a223fa": "The *first step* goes in ( ). / Then the second step / goes outside. | Add 4 and 5: (4 + 5). / Then multiply by 3: / [3 × (4 + 5)].",
+  "382644e2fa": "Subtract 2 from 9 / is *9 − 2*. / It goes in ( ) first. | Then multiply by 6: / [6 × (9 − 2)].",
+  "adb807b22a": "*Sum* means add: (20 + 30). / *Double* means × 2. | Double the sum: / [2 × (20 + 30)]. / I circle [B].",
+  "49d474b56a": "I say the *inside* first, / then the outside. | [Subtract 6 from 15], / then [multiply by 2].",
+  "4d49286fb2": "The bars show / *4 of them*. / I do not work it out. | It is [4] times as large.",
+  "dd238330f5": "The *first step* goes in ( ). / 12 and 8 more: (12 + 8). / Then share by 4 outside. | [(12 + 8) ÷ 4]. / 20 ÷ 4 = [5].",
+  "4eee64dc72": "The *first step* goes in ( ). / Then the second step / goes outside. | Add 9 and 6: (9 + 6). / Then multiply by 5: / [5 × (9 + 6)].",
+  "45a61ccd74": "2 × ( ) is *2 of them*. / I do not work it out. | It is [2] times as large.",
+  "68e2ae80ce": "The inside is *the same*. / 7 of them is more / than 5 of them. | The larger one is / [7 × (48 + 25)]. / I circle [A].",
+  "cb79768efc": "+ 3 only *adds 3*. / 3 times as large / means 3 × ( ). | Tiny is not right: [No]. / Fix: [3 × (1,250 + 375)]."
+ }
+}

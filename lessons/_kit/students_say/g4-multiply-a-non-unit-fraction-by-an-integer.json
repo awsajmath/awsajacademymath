@@ -1,0 +1,31 @@
+{
+ "slug": "g4-multiply-a-non-unit-fraction-by-an-integer",
+ "scripts": {
+  "893c8f0e63": "8 groups of 7 / is 5 sevens and 3 sevens. | 35 + 21 = [56]. / 8 × 7 = [56].",
+  "00ba2d5a6c": "4,628 is between / 4,600 and 4,700. / It is *before halfway*, 4,650. | 4,628 rounds / to [4,600].",
+  "0a00039a9f": "I jump to / the *next hour* first. | To 10:00 is [20] minutes. / Then [15] more minutes. / 20 + 15 = [35] minutes.",
+  "1831ae9bb2": "A *prime number* / has exactly 2 factors: / 1 and itself. | 29 = 1 × 29 only. / 29 is prime: [yes].",
+  "54397e1270": "× 3 means *3 groups* / of 1 fifth. | 1 fifth × 3 / = [3] fifths.",
+  "7141d43d7f": "*Lots of* means / equal groups. | 2 + 2 + 2 / is [3] lots of 2.",
+  "cd03d820b6": "*7 sevenths* make 1 whole. | 8 sevenths = / 1 and [1] seventh.",
+  "87ba3590df": "The *numerator* is how many parts. / The *denominator* is their size. | The denominator [stays the same]. / 2 ninths × 3 = [6] ninths.",
+  "20f2f32243": "3 groups of 2 ninths. / The *denominator stays* the same. | Adding: [6] ninths. / 2 ninths × 3 = [6] ninths.",
+  "42ac89542a": "Each jump is 2 sevenths. / 4 jumps is *× 4*. / 7 sevenths make 1 whole. | 2 sevenths × 4 = [8] sevenths / = [1 and 1 seventh].",
+  "649359ba41": "I multiply the *numerator*. / 6 sixths make 1 whole. | 5 sixths × 6 = [30] sixths / = [5] wholes.",
+  "bd3d058e51": "2 groups of 3 eighths. / The *denominator stays* the same. | 3 eighths × 2 / = [6] eighths.",
+  "7d274ab497": "I multiply the *numerator*. / 2 halves make 1 whole. | 1 half × 7 = [7] halves / = [3 and 1 half].",
+  "397a47d8f9": "The *denominator stays* the same. | 3 fifths × 2 = [6 fifths]. / Row 1 is [False]. / Row 2 is [True].",
+  "e1a6d79097": "I multiply / only the *numerator*. | 3 fourths × 3 / = [9] fourths. / I circle [b].",
+  "03f129426d": "3 groups of 2 sevenths. / The *denominator stays* the same. | 2 sevenths × 3 / = [6] sevenths.",
+  "a16b34efbe": "I multiply the *numerator*. / 8 eighths make 1 whole. | 3 × 5 eighths = [15] eighths / = [1 and 7 eighths].",
+  "6b8d111a35": "Tiny multiplied the denominator. / The parts *stay sevenths*. | 3 sevenths × 3 = [9 sevenths] / = [1 and 2 sevenths]. / I circle [No].",
+  "8ca9e26445": "I multiply the *numerator*. / The denominator stays the same. | 2 ninths × 4 / = [8] ninths.",
+  "14868129b0": "I multiply the *numerator*. / 5 fifths make 1 whole. | 4 fifths × 3 = [12] fifths / = [2 and 2 fifths].",
+  "598ed76ce3": "I multiply / only the *numerator*. | 3 fourths × 3 / = [9] fourths. / I circle [b].",
+  "87583d0836": "*2 groups* of 4 elevenths / is 4 elevenths × 2. | 4 elevenths × [2] / = [8] elevenths.",
+  "c723be424f": "I multiply the *numerator*. / The denominator stays the same. | 3 tenths × 3 / = [9] tenths.",
+  "392b17767b": "Each jump is 3 fifths. / 3 jumps is *× 3*. / 5 fifths make 1 whole. | 3 fifths × 3 = [9] fifths / = [1 and 4 fifths].",
+  "00403340bb": "5 pots means *× 5*. / 4 fourths make 1 whole. | 3 fourths × 5 = [15] fourths / = [3 and 3 fourths] cups.",
+  "45d267c0a5": "I use a *times table* fact. | [4] × 3 = 12. / 2 × [5] = 10. / The numbers are [4] and [5]."
+ }
+}

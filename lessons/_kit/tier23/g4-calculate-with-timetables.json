@@ -1,0 +1,30 @@
+{
+ "slug": "g4-calculate-with-timetables",
+ "lines": {
+  "5f40dcb8bd": "Give the fact: 8 × 5 = 40 is written. Student adds 8 × 2.",
+  "2b9036e521": "Pattern first: 1 kg = 1,000 g, 2 kg = 2,000 g. Then 3 kg.",
+  "cdfb8fe66f": "Smaller: 1 hour is 60 minutes first. Then add 1 more hour.",
+  "58795d0a70": "Partly done: 604 is shown as 5 hundreds, 9 tens, 14 ones. Student subtracts each place.",
+  "da9ec4c0fe": "Give the first step: 09:50 + 10 min = 10:00 is written. Student adds 10 more.",
+  "634cc8d00c": "Smaller: 09:58 to 10:00 first (2 minutes). Then 09:54.",
+  "c8fb0762e8": "Pattern first: 13:00 is 1 pm, 14:00 is 2 pm. Then 17:00.",
+  "890202b6cd": "Smaller: 09:54 to 10:00 only first (6 minutes). Then add the hour.",
+  "1736bbdada": "Partly done: the time line jumps are drawn and labeled. Student adds 6 min + 1 h + 12 min.",
+  "9215f2989b": "Fewer: cover all rows but Park. Student slides a finger across to Bus B.",
+  "da0972d75d": "Smaller: 08:10 to 08:20 first (10 minutes). Then to 08:37.",
+  "7b914d21b1": "Give the first step: 11:56 to 12:00 is 4 minutes is written. Student adds 25.",
+  "32d9b57d0c": "Choice of 2: point to a box with a time and the gray box. Ask, does the bus stop?",
+  "b94e31db0a": "Fewer: step 1 only, find the first School time after 08:00. Then give the Library row.",
+  "440cfad12f": "Prerequisite first: 08:40 to 09:00 is 20 minutes. Say: 1 hour is 60 minutes.",
+  "579f73e86a": "Give the first step: 10:45 to 11:00 is 15 minutes is written. Student adds 10.",
+  "294f773924": "Give the first step: 09:50 to 10:00 is 10 minutes is written. Student adds 35.",
+  "300de4834c": "Fewer: step 1 only. Cross out Stadium times after 11:10. Then give 10:20 to 11:05.",
+  "5b47a76004": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "95f9344069": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3e93407dcd": "Fewer: cover all rows but Museum. Student slides a finger across to Train 2.",
+  "8f94a478f4": "Give the first step: 13:50 to 14:00 is 10 minutes is written. Student does the rest.",
+  "354ce35b2c": "Fewer: show only the Airport row. Student points to the gray box.",
+  "d79116c1eb": "Give the first step: 08:35 to 09:00 is 25 minutes is written. Student adds 20.",
+  "6fcf7b5f29": "Fewer: find the next bus only: 07:50 + 10 = 08:00, then + 15."
+ }
+}

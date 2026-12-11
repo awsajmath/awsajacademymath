@@ -1,0 +1,29 @@
+{
+ "slug": "k-subtraction-find-a-part",
+ "scripts": {
+  "c80b04e32b": "A triangle has / *3 sides*, 3 corners. | The triangle is / [the 2nd shape].",
+  "8aff6158b9": "Line up the *ends*. / The longer one goes further. | The longer pencil is / [the bottom pencil].",
+  "48ad9d674d": "Both have 1 ten. / I compare the *ones*. | 11 is [less] / than 14.",
+  "f1e36d76c6": "Counting back, / each number is *1 less*. | 12, 11, [10].",
+  "94ce208cdb": "The *whole* is 6. / One part is 4. | 4 and [2] make 6.",
+  "4c036bfc5d": "The *whole* is all of it. / It joins both parts. | The whole is [9].",
+  "2aef66590f": "A tower of 5 / has *2 parts*. | There are [3] green cubes.",
+  "c00311e561": "Start with the *whole*. / Take away 1 part. / The other part is left. | 7 − 4 = [3].",
+  "82d6c86ae5": "Same picture, / *2 sentences*. | 2 + 4 = 6. / 6 − 2 = [4].",
+  "13952d091a": "*Whole* − part = part. / The whole goes first. | 8 take away 5. / 8 − 5 = [3].",
+  "8b95b4d29b": "The *whole* is all the tanks. / Fish tanks are 1 part. | 5 is 3 and [2]. / 5 − 3 = [2].",
+  "a757c5e857": "The *whole* comes first / in subtract. | I circle / [5 − 2 = 3].",
+  "2d5a354426": "The model is on its side. / The *whole* is still first. | 8 is 4 and [4]. / 8 − 4 = [4].",
+  "588f18340c": "*Not blue* / is the other part. | 6 is 4 and [2]. / 6 − 4 = [2].",
+  "7f2af8ba3d": "The *whole* is all the children. / Hats are 1 part. | 5 is 2 and [3]. / 5 − 2 = [3].",
+  "49b059466d": "The *whole* is 7. / Sprinkles are 1 part. | 7 is 4 and [3]. / 7 − 4 = [3].",
+  "1b77ceff0f": "The whole is 6. / I draw to *make 6*. | 4 and [2] make 6. / 6 − 4 = [2].",
+  "6e52f07c28": "I use the *bond*. / The whole is 8. | 8 is 7 and [1]. / 8 − 7 = [1].",
+  "a0e4bdbed0": "The *whole* can be / at the bottom. | 10 is 3 and [7]. / 10 − 3 = [7].",
+  "474a6020df": "The *whole* is 6. / Take away 2. | 6 is 2 and [4]. / 6 − 2 = [4].",
+  "f5adcce984": "The *whole* is 8. / Take away 1 part. | Triangles [5], squares [3]. / 8 − 5 = [3].",
+  "d1c3d49c7f": "One model, / *2 subtractions*. / Take away either part. | 9 − 6 = [3]. / 9 − 3 = [6].",
+  "43acb2470b": "The *whole* comes first. / The whole is 5. | I circle [False]. / 5 − 2 = [3].",
+  "d4fd6daee6": "*Whole* − part = part. / The whole goes first. | 5 − 3 = [2]."
+ }
+}

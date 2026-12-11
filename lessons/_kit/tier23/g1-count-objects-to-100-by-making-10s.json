@@ -1,0 +1,30 @@
+{
+ "slug": "g1-count-objects-to-100-by-making-10s",
+ "lines": {
+  "97369db735": "Prerequisite first: 10 + 1 = 11 and 10 + 2 = 12. Then 10 + 4.",
+  "b869e774d4": "Say it first: count 10, 20, 30 together. Student says the next ten.",
+  "fd07568e35": "Smaller: 9 + ? = 10 first, then 6 + ? = 10.",
+  "5e41966614": "Give the first step: say 10 for the full frame. Student counts on 11, 12, 13.",
+  "a61c7e7c9b": "Say it first: count in tens to 40 together. Student says the next ten.",
+  "48d098defe": "Give the first step: say 10 for the full frame. Student counts on 4.",
+  "113cd79fcf": "Smaller: 1 ten is 10, 2 tens is 20. Then 3 tens.",
+  "ed188b6219": "Smaller: 2 groups of 10 and 3 more first (23). Then 43.",
+  "9034b4b4ef": "Smaller: 1 bundle and 6 loose first (16). Then 3 bundles and 6.",
+  "700c92ea38": "Partly done: 1 group of 10 is circled. Student circles 1 more, then counts the 3 left.",
+  "04ea3c8a84": "Smaller: 2 groups of 10 and 7 more first (27). Then 47.",
+  "2ee65c6bca": "Give the first step: count the loops together, 10, 20, 30, 40. Student counts on 5.",
+  "f0d41b2856": "Fewer: count only the 4 full rows: 40. Then add the part row of 8.",
+  "490b14407b": "Prerequisite first: count the 4 bundles in tens: 40. Then ask, is it 24 or 42?",
+  "49ea527a77": "Smaller: 1 bundle and 7 more (17) first. Then 2 bundles and 7.",
+  "fce6264677": "Smaller: 3 bundles and 1 more (31) first. Then 6 bundles and 1.",
+  "b5f594af0c": "Give the first step: 5 groups of 10 is 50 is written. Student counts on 1.",
+  "a51a282433": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8fd456997a": "Fewer: cover the part row and count 3 full rows: 30. Then count on 5.",
+  "967f4a2739": "Partly done: 2 groups of 10 are circled. Student circles 1 more and counts the 2 left.",
+  "e2a2cff5ce": "Smaller: 2 bags and 4 more first (24). Then 6 bags and 4.",
+  "451a6e7cdb": "Pair it: 4 full rows, then 4 rows and 6 more. Say 40, then 46.",
+  "bd523b1533": "Prerequisite first: 9 groups of 10 is 90; 1 more group is 100. Then ask, is it 910?",
+  "fbc9848ee7": "Fewer: do 8 groups of 10 only. Count 10, 20 ... 80, then say true or false.",
+  "cea4a4a6f4": "Choice of 2: show only 67 and 76. Count the full rows first: 60."
+ }
+}

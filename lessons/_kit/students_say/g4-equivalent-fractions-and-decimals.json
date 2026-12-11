@@ -1,0 +1,30 @@
+{
+ "slug": "g4-equivalent-fractions-and-decimals",
+ "scripts": {
+  "60bd999087": "8 × 4 means / 8 equal *groups* of 4. | 8 × 4 = [32].",
+  "d7de32e1d2": "*Divide* undoes multiply. | 7 × 8 = 56, / so 56 ÷ 7 = [8].",
+  "71e1733f8e": "*Perimeter* is the distance / all the way around. / I add all 4 sides. | 9 + 4 + 9 + 4 / = [26] cm.",
+  "6cec8539ee": "*Half* of 8 eighths / is 4 eighths. | 1 half = [4 eighths]. / I circle [4 eighths], / not 3 or 5 eighths.",
+  "e340e93d28": "25 hundredths is / 2 tenths, 5 *hundredths*. | 25 hundredths = [0.25].",
+  "106c21c8c8": "I multiply top and bottom / by the *same number*. / 2 × 50 = 100. | 1 half = [50] hundredths.",
+  "f88738be53": "*Intervals* are the gaps / between the marks. | There are [4] intervals.",
+  "ee1a942ffc": "An *equivalent* fraction / names the same amount. | 1 half = [50] hundredths / = [0.5].",
+  "798f010d30": "Half of 100 is 50. / *Same amount*, / different form. | 1 half = [50] hundredths / = [0.5].",
+  "ce8f5a9382": "4 × 25 = 100, / so I multiply / the top by *25* too. | 1 fourth = [25] hundredths / = [0.25].",
+  "02433f1c65": "1 fifth = 0.2. / 3 fifths is / *3 lots* of 1 fifth. | 3 × 0.2 = [0.6]. / 3 fifths = [0.6].",
+  "a7654dfd7c": "1 fourth = 25 hundredths. / 3 fourths is *3 lots*. | 3 fourths = [75] hundredths / = [0.75].",
+  "2441413ab4": "5 *equal intervals* / from 0 to 1. / Each one is 1 fifth. | 1 fifth = [0.2].",
+  "75dfe5b6a1": "20 × 5 = 100, / so I multiply / the top by *5* too. | 3 twentieths = [15] hundredths / = [0.15], not 0.3. / I [disagree].",
+  "195c3d2f95": "I make each fraction / into *hundredths*. | 1 half = [0.5], / 1 fourth = [0.25], / 1 fifth = [0.2].",
+  "b81400f746": "5 × 2 = 10, / so I multiply / the top by *2* too. | 2 fifths = [4] tenths / = [0.4].",
+  "6047595701": "4 equal intervals / are *fourths*. | The mark is [2 fourths]. / 2 fourths = [0.5], / 3 fourths = [0.75].",
+  "a3f37bb620": "20 × 5 = 100, / so I multiply / the top by *5* too. | 9 twentieths = [45] hundredths / = [0.45].",
+  "d898226b07": "1 fifth = 20 hundredths. / A *0 in the hundredths* / changes nothing. | 1 fifth = 0.5 is [false]. / 2.50 = 2.5 is [true].",
+  "4d428e39aa": "I make *hundredths* first. | 1 fourth = [0.25]. / 3 fifths = [0.6].",
+  "add7e3248d": "5 × 20 = 100, / so I multiply / the top by *20* too. | 4 fifths = [80] hundredths / = [0.8].",
+  "2797ccbc02": "1 fourth = 0.25. / 3 fourths is *3 lots*. | 3 × 0.25 = [0.75]. / I circle [b].",
+  "c38f3c4338": "0.5 is 5 *tenths*. / I divide top and bottom / by 5. | 0.5 = [5] tenths / = [1 half].",
+  "adf025d43f": "1 fourth is / 25 *hundredths*. / Kim used the denominator. | 1 fourth = [0.25], / not 0.4.",
+  "6dfaac1245": "5 *equal intervals*, / so each one is / 1 fifth. | 1 fifth = [0.2]."
+ }
+}

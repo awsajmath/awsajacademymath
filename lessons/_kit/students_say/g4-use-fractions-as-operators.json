@@ -1,0 +1,30 @@
+{
+ "slug": "g4-use-fractions-as-operators",
+ "scripts": {
+  "201e835244": "7 × 8 is / 7 *groups* of 8. / 5 eights and 2 eights. | 40 + 16 = [56]. / 7 × 8 = [56].",
+  "6cccd9837f": "The tens digit is 8. / *5 or more* rounds up / to the next hundred. | 3,482 rounds / to [3,500].",
+  "d4580fc4e5": "4 fourths make *1 whole*. / 8 fourths make 2 wholes. | 1 fourth is left. / 9 fourths = [2 and 1 fourth].",
+  "f192a9595f": "No tens, no ones. / I *exchange* 1 hundred, / then 1 ten. | 10 − 5 = [5]. / 9 − 6 = [3]. / 400 − 165 = [235].",
+  "e2f3d90083": "4 fourths make *1 whole*. / 8 fourths make 2 wholes. | 1 fourth is left. / 9 fourths = [2 and 1 fourth].",
+  "3c954eb8e8": "*Divide* is sharing equally. / 3 × 4 = 12. | 12 ÷ 3 = [4].",
+  "24ed1e6ff9": "4 fourths make / *1 whole*. | 8 fourths / = [2] wholes.",
+  "80ffeb2ad4": "2 *lots of* 3 fifths. / The denominator stays 5. | 2 × 3 = [6]. / 2 × 3 fifths = [6] fifths.",
+  "ad9af2da16": "1 third × 6 / *is the same as* / 1 third of 6. | 6 thirds = [2]. / 6 ÷ 3 = [2].",
+  "4e7c5f3f6d": "6 lots of 1 third / is 6 thirds. / *Same as* 1 third of 6. | 6 thirds = [2]. / 6 ÷ 3 = [2].",
+  "4e11f8464f": "3 is a *factor* of 6, / so I can divide. / 1 part is 2. | 2 × 2 = [4]. / 12 thirds = [4]. / Both are [4].",
+  "c288a6c3cc": "1 fourth × 12 / *is the same as* / 1 fourth of 12. | 12 fourths = [3]. / 12 ÷ 4 = [3].",
+  "89a9e48571": "4 is a *factor* of 12, / so I divide first. | 12 ÷ 4 = 3. / 3 × 3 = [9]. / Both are [9].",
+  "9f2ddaa770": "5 is *not a factor* of 7, / so I multiply. | 1 fifth × 7 = [7 fifths]. / 7 fifths = [1 and 2 fifths].",
+  "089e309ac3": "I find *1 fifth*, / then 2 fifths. | 750 ÷ 5 = [150]. / 150 × 2 = [300]. / Mona drinks [300] ml.",
+  "bb52603299": "1 fourth of 20 / *is the same as* / 1 fourth × 20. | 20 ÷ 4 = [5]. / Both are [5].",
+  "0e616667dd": "I find *1 sixth*, / then 5 sixths. | 12 ÷ 6 = 2. / 2 × 5 = [10]. / Both are [10].",
+  "b72766cfd1": "I find *1 fourth*, / then 3 fourths. | 24 ÷ 4 = [6]. / 6 × 3 = [18]. / 3 fourths of 24 is [18].",
+  "855e577d8a": "2 thirds × 9 / = 18 thirds = 6. / The *same* answer is 6. | I circle [2 thirds of 9], / [9 × 2 thirds] / and [18 thirds].",
+  "bd9fc6fbb2": "Both ways / give the *same* answer. | 126 ÷ 7 = [18]. / 6 × 3 = [18]. / [Both] are right.",
+  "6c9aa27507": "3 fifths of 10 / *is the same as* / 10 × 3 fifths. | 10 ÷ 5 × 3 = [6]. / 30 fifths = [6]. / They are the [same].",
+  "0a8d07c9ce": "I work out / *each side*. | 1 fifth × 10 = 2: [True]. / 3 fourths of 8 is 6: [False]. / 12 tenths: [True].",
+  "02375fd7a3": "3 tenths of 5 / *is the same as* / 3 tenths × 5. | 15 tenths / = [1 and 1 half]. / I circle [c], both.",
+  "c17c13e78e": "I find *each day*, / then subtract. | 3 eighths of 120 = [45]. / 1 fourth of 120 = [30]. / 120 − 75 = [45] boxes left.",
+  "95962f0571": "I find *1 fifth*, / then 4 fifths. | 25 ÷ 5 = [5]. / 5 × 4 = [20]. / 4 fifths of 25 is [20]."
+ }
+}

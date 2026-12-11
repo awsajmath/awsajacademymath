@@ -1,0 +1,29 @@
+{
+ "slug": "g3-7-times-table-and-division-facts",
+ "scripts": {
+  "2b13a37ef1": "5 *groups* of 4 / is 4 groups of 5. | 5, 10, 15, 20. / 5 × 4 = [20].",
+  "67493c15b0": "*Half* is 1 of 2 / equal parts. | 9 + 9 = 18. / Half of 18 is [9].",
+  "b6555c428d": "× 10 makes each digit / *10 times* greater. | 8 ones become 8 tens. / 8 × 10 = [80].",
+  "5790c86ac6": "11 ones is 1 ten / and 1 one. / I *exchange* 10 ones for 1 ten. | 3 + 8 = 11. / 63 + 28 = [91].",
+  "8fe0501eb3": "6 × 7 is 5 × 7 / and *1 more 7*. | 35 + 7 = [42]. / 6 × 7 = [42].",
+  "6da71dd64e": "*Divide undoes multiply*. / 4 × 7 = 28. | 28 ÷ 7 = [4].",
+  "2438897d73": "× 10 makes each digit / *10 times* greater. | 28 ones become 28 tens. / 28 × 10 = [280].",
+  "3d1bb8e586": "7, 8 and 56 / are a *fact family*. / *Divide undoes multiply*. | 7 × 8 = 56, / so 56 ÷ 7 = [8] / and 56 ÷ 8 = [7].",
+  "cc1e497f8b": "8 rows of 7 / gives *4 facts*. | Both × facts are [56]. / 56 ÷ 7 = [8]. / 56 ÷ 8 = [7].",
+  "aee4485203": "70 is *10 times* 7. / 7 × 3 = 21. | 70 × 3 = 21 tens. / That is [210]. / 210 ÷ 7 = [30].",
+  "46b2a8f533": "Each jump is *7*. / Back 7, or on 7. | [14], 21, 28, / [35], 42, [49].",
+  "b4f11680a0": "I split 12 / into *10 and 2*. | 7 × 10 = [70]. / 7 × 2 = [14]. / 7 × 12 = [84].",
+  "5ddafdf446": "*Divide undoes multiply*. | 11 × [3] = 33. / 18 ÷ [2] = 9.",
+  "a66b36808d": "A *multiple* of 7 / is in the 7s count. | I circle [21], [49] / and [63]. / 27 is not.",
+  "526cf2a83e": "I count in *7s*. | 3 × 7 = [21]. / 9 × 7 = [63].",
+  "03e6b0c900": "*Divide undoes multiply*. | 7 × [10] = 70. / 48 ÷ [6] = 8. / [7] × 4 = 28.",
+  "f195fdad66": "First I *multiply*. / Then I take away 6. | 9 × 7 = [63]. / 63 − 6 = [57]. / [57] pencils are left.",
+  "b3a72c8f9f": "One fact gives *4 facts*. / 6 × 7 is 7 × 6. | Both × facts are [42]. / 42 ÷ 7 = [6]. / 42 ÷ 6 = [7].",
+  "fe6a3a01c6": "*Divide undoes multiply*. | 7 × [11] = 77. / 24 ÷ [3] = 8.",
+  "4697e0bfc6": "7, 5 and 35 / make *4 facts*. | 5 × 7 = [35]. / 7 × [5] = 35. / The ÷ blanks are [5].",
+  "f2d3ef4d48": "*Divide undoes multiply*. / I think of the 7s fact. | 14 ÷ 7 = [2]. / 63 ÷ 7 = [9].",
+  "bf683d9b19": "70 is *10 times* 7. / 7 × 4 = 28. | 70 × 4 = [280]. / 280 ÷ 7 = [40].",
+  "58cac8cd2e": "I check *each fact*. / The numbers change places, / the answer stays the same. | 7 × 7 = 49: [true]. / 56 ÷ 7 = 7: [false]. / Change places: [true].",
+  "f8af457b65": "*Divide undoes multiply*. / 35 shares into 7 groups. | 7 × [5] = 35. / 35 ÷ 7 = [5]. / Tiny is [wrong]."
+ }
+}

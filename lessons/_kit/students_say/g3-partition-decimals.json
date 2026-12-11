@@ -1,0 +1,30 @@
+{
+ "slug": "g3-partition-decimals",
+ "scripts": {
+  "7b127c6e92": "6 × 7 is / 6 *groups* of 7. | 7, 14, 21, 28, 35, 42. / 6 × 7 = [42].",
+  "396af5a27b": "The first place / after the point / is *tenths*. | 7 tenths = [0.7].",
+  "165f83173d": "347 is between / 340 and 350. / It is *closer* to 350. | 7 ones: round up. / 347 rounds to [350].",
+  "d6bdcdbec9": "I start with / the *greatest* coin / and count on. | 50, 75, 85. / The total is [85] dh.",
+  "38298c5d83": "Ones, then tenths, / then *hundredths*. | The [hundredths] column / is worth 0.01.",
+  "29666213a9": "The digit's *place* / gives its value. | The 6 is in the hundredths. / It is worth [6 hundredths].",
+  "026cad895d": "10 hundredths make / *1 tenth*. | 1 tenth = [10] hundredths.",
+  "45c6f3f305": "The digit's *place* / gives its value. / Ones, tenths, hundredths. | 3.45 is 3 ones, / [4] tenths and [5] hundredths. / 3.45 = 3 + [0.4] + [0.05].",
+  "609e8892c9": "I count each *column*. / The point goes after the ones. | [2] ones, [3] tenths, / [5] hundredths. / The number is [2.35].",
+  "06404b3d38": "A *0* at the end / does not change the value. | [4] ones, [2] tenths, / [0] hundredths. / 4.20 = [4.2].",
+  "bc9a7d81eb": "*Parts* make the whole. / 0.65 is 6 tenths / and 5 hundredths. | 0.65 = 0.6 + [0.05].",
+  "18d02efaf7": "The digit's *place* / gives its value. / The 3 is after the point. | It is worth [3 tenths]: [0.3]. / Tiny is [not] right.",
+  "9d5eb1c573": "A *0* holds / the tenths place. | 3 ones, 0 tenths, / 4 hundredths. / The number is [3.04].",
+  "c1c77955c2": "*Parts* make the whole. / 2 tenths and 9 hundredths. | 0.2 + 0.09 = [0.29].",
+  "543cf8bd50": "The digit's *place* / gives its value. / Ones, tenths, hundredths. | 8.75 = [8] + [0.7] / + [0.05].",
+  "5b08e9f6fb": "I count each *column*. / The point goes after the ones. | 1 one, 4 tenths, / 2 hundredths. / The number is [1.42].",
+  "90c669f6ee": "A *0* holds / the tenths place. | I write [0] tenths. / The number is [2.04].",
+  "b6efbe7611": "The digit's *place* / gives its value. / 0.7 is the tenths part. | 8.75 = [8] + 0.7 / + [0.05].",
+  "6666e3cae4": "The digit's *place* / gives its value. / Ones, tenths, hundredths. | 3.45 = [3] + [0.4] / + [0.05].",
+  "0a6e77b873": "I count each *column*. / 0 ones: I write 0. | 0 ones, 5 tenths, / 3 hundredths. / The number is [0.53].",
+  "e53298cf54": "The digit's *place* / gives its value. | The 3 is in the tenths. / It is worth [0.3].",
+  "c1ead7581d": "*Parts* make the whole. / 3 tenths and 7 hundredths. | 0.3 + 0.07 = [0.37].",
+  "dfe01dee25": "*Parts* make the whole. / 0.81 is 8 tenths / and 1 hundredth. | 0.81 = [0.8] + 0.01.",
+  "d3a3154d24": "A *0* holds / the tenths place. | 3 ones, 0 tenths, / 4 hundredths: [3.04]. / Tiny is [not] right.",
+  "1b7d6b365f": "A *0* holds / the tenths place. | 3 ones, 0 tenths, / 4 hundredths. / The number is [3.04]."
+ }
+}

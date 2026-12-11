@@ -1,0 +1,30 @@
+{
+ "slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
+ "lines": {
+  "060e6ef269": "Give the fact: 10 × 6 = 60 is written. Student takes away one 6.",
+  "e9a4a648f2": "Prerequisite first: write 2.5 as 2.50. Then compare 47 and 50 hundredths.",
+  "16b5722eae": "Partly done: 4,005 is rewritten as 3 thousands, 9 hundreds, 9 tens, 15 ones. Student subtracts each column.",
+  "c25fe726aa": "Give the fact: 4 × 7 = 28 is written. Student finds 28 ÷ 4.",
+  "aa592a055b": "Smaller: 10 × 10 = 100 first. Then 100 × 10.",
+  "6041c845e3": "Smaller: 3.9 × 10 = 39 first (1 place). Then × 100.",
+  "9d86db0776": "Choice of 2: 0.73 or 73? Ask first, does ÷ 10 make it greater or less?",
+  "21b8a2750e": "Prerequisite first: × 10 moves the digits 1 place left. Then × 10 × 10 moves them 2 places.",
+  "bc9d10aa62": "Fewer: do 6 × 10¹ and 6 × 10² only. Ask, how many zeros each time?",
+  "904cc179eb": "Smaller: 4.6 × 10 = 46 first. Then × 10 again.",
+  "8bd43ec7b1": "Pattern first: 52 ÷ 10 = 5.2, then 52 ÷ 100 = 0.52. Then 52 ÷ 1,000.",
+  "8da6b3a5a7": "Smaller: 10 and 100 first. Count the zeros: 1, then 2.",
+  "ee13b3f403": "Fewer: do 7.25 × 10¹ and 7.25 × 10² only. Ask, how many more places?",
+  "b734e64007": "Smaller: 380 ÷ 10 = 38 first. Then ÷ 10 again.",
+  "a1041d5726": "Fewer: do 450 ÷ 10¹ and 450 ÷ 10² only. Ask, which way did the digits move?",
+  "90124f739a": "Choice of 2: show only 30 and 1,000. Write 10 × 10 × 10 first.",
+  "f1202a64dc": "Fewer: do 0.75 × 10³ only. Give the first step: 10³ = 1,000, so 3 places left.",
+  "c75c99ffb2": "Fewer: do line 2 only. Ask first, does ÷ make it greater or less?",
+  "2e7f289deb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "35f87d9336": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4591c95f81": "Smaller: 3.4 × 10 = 34 first. Then one more place left.",
+  "14ed191a53": "Give the first step: the arrow for the 6 is drawn. Student draws the arrow for the 8.",
+  "34c29bd13a": "Fewer: do 0.08 × 10? = 0.8 only. Ask, how many places did the 8 move?",
+  "e5efdaba2e": "Fewer: find A and B only and say which is greater. Then add C.",
+  "96b1e5b35c": "Smaller: 640 ÷ 10 = 64 first. Then ÷ 100, then ÷ 1,000."
+ }
+}

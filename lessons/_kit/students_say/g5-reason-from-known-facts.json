@@ -1,0 +1,28 @@
+{
+ "slug": "g5-reason-from-known-facts",
+ "scripts": {
+  "aa1d9c7ad1": "6 sevens is / 5 sevens and *1 more seven*. | 5 × 7 = 35. / 35 + 7 = 42. / So 6 × 7 = [42].",
+  "39abe56aee": "*Divide* is sharing equally. / 3 tens will not share, / so I write 0. | 24 ÷ 6 = 4. / 36 ÷ 6 = 6. / 2,436 ÷ 6 = [406].",
+  "96405f2d79": "I multiply / *each place* by 3. | 12,000 + 600 + 30 + 9 / = [12,639].",
+  "0a1b141e35": "I *count on* / from QR 1.75 to QR 5. | 0.25 + 3 = 3.25. / The change is [QR 3.25].",
+  "d608ba1a1e": "*Multiply* is equal groups. / 3 groups of 4. | 3 × 4 = [12].",
+  "ff72197c82": "30 is *3 tens*. / 3 tens × 4 / = 12 tens. | 30 × 4 = [120].",
+  "e340e212eb": "*Divide undoes multiply*. / 3 × 4 = 12. | 12 ÷ 4 = [3].",
+  "9c45d78c1f": "I use a fact / I *know*. / 1 more group, I *adjust*. | I know 85 × 5 = 425. / 85 × 6 = 425 + 85. / So 85 × 6 = [510].",
+  "6a55ff6a3f": "The digits stay. / The *place* changes. | 3 × 40 = [120]. / 3 × 400 = [1,200]. / 0.3 × 4 = [1.2].",
+  "141bfdb314": "45 × 6 is / *1 more group* / of 45. | 45 × 6 = 225 + [45] / = [270].",
+  "5d4ab5c864": "*Divide undoes multiply*. / I think in tens. | 480 ÷ 8 = [60]. / 480 ÷ 6 = [80]. / 60 × 8 = [480].",
+  "3f2c9a6901": "64 × 4 is / *1 group less* / than 64 × 5. | 64 × 4 = 320 − [64] / = [256].",
+  "80ea9c9cbe": "Both numbers 1 less: / the *difference stays*. | 5,999 − 1,999 is [true]. / 6,000 − 1,999 = [4,001], / so it is [false].",
+  "8448b5b31c": "The digits stay. / The *place* changes. | 70 × 6 = [420]. / 7 × 600 = [4,200]. / 0.7 × 6 = [4.2].",
+  "07124c1eae": "*Divide undoes multiply*. / I think in tens. | 360 ÷ 4 = [90]. / 360 ÷ 9 = [40].",
+  "7693c11980": "25 × 5 is / *1 more group* / of 25. | 100 + 25 = [125].",
+  "9547eb4107": "9 groups is *1 group less*. / 11 groups is *1 more*. | 480 − [48] = [432]. / 480 + [48] = [528].",
+  "577bcc5f6b": "QR 0.99 is / *1 dirham less* / than QR 1. | 8 × QR 1 = [QR 8]. / 8 × 0.01 = [0.08]. / QR 8 − 0.08 = [QR 7.92].",
+  "e0d5f7855b": "*Divide undoes multiply*. / I think in tens. | 720 ÷ 9 = [80]. / 720 ÷ 8 = [90].",
+  "9a38ab2413": "85 × 6 is / *1 more group* / of 85. | 425 + 85 = [510].",
+  "296a3b248e": "12 × 16 is / *1 more group* / of 12. | 180 + 12 = [192]. / I circle [b)].",
+  "26ce2c7cd4": "Both numbers change / the same way: / the *difference stays*. | I circle [a)], [b)] and [c)]. / 6,000 − 1,999 = 4,001.",
+  "19c5d68fb1": "To keep the *difference*, / I change *both* numbers / the same way. | 834 − 9 = [825]. / 825 − 300 = [525]. / Tiny added 9 to one."
+ }
+}

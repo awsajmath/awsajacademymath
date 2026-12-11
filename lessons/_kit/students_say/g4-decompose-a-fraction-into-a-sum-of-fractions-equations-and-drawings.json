@@ -1,0 +1,31 @@
+{
+ "slug": "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+ "scripts": {
+  "3865e71975": "*Divide undoes multiply*. / 4 × 9 = 36. | 36 ÷ 4 = [9].",
+  "b332529526": "Each fourth is *2 eighths*. / Same amount, / more equal parts. | 3 fourths = [6] eighths.",
+  "12efb8a5a0": "Each fourth is *2 eighths*. / Same amount, / more equal parts. | 3 fourths = [6] eighths.",
+  "39f1b05986": "*Perimeter* is / all the way around. / I add all 4 sides. | 36 + 24 = [60]. / The perimeter is [60] cm.",
+  "a9c1ba63f6": "I *count on* / from QR 37 to QR 50. | 3 + 10 = [13]. / The change is [QR 13].",
+  "76d08e5c21": "I count the *unit fractions*. / 1 eighth, 2 eighths, 3 eighths. | [3] eighths are shaded.",
+  "7aeed6d0ad": "*5 fifths* make 1 whole. | 1 whole = [5] fifths.",
+  "bad5fc3c6b": "5 *splits* into 2 parts. | 5 = 2 + [3].",
+  "1b797d0d5e": "I *decompose*: / split the numerator. / The denominator stays. | 3 eighths = / 1 eighth + [2] eighths.",
+  "de06df56a2": "I split the numerator. / The *denominator stays*. / More than 1 way is right. | 3 eighths = / [1 + 1 + 1] eighths. / 3 eighths = [1 + 2] eighths.",
+  "d1116c79f5": "Each hop is / *part* of the sum. | 5 sixths = / [2] sixths + [3] sixths.",
+  "f8dd48b808": "1 whole is *8 eighths*. / 2 and 1 eighth / is 1 + 1 + 1 eighth. | 2 and 1 eighth = / [8] eighths + [8] eighths / + [1] eighth.",
+  "82a703aba9": "I split 5 sixths / into *2 colors*. / Many answers are right. | 5 sixths = / [2] sixths + [3] sixths.",
+  "0dcf02c599": "Each color is / *part* of the sum. | 4 fifths = / [1] fifth + [3] fifths.",
+  "79098dd2d4": "The numerators / add to *7*. / 3 + 2 + 2 = 7. | 7 tenths = 3 tenths / + [2] tenths + 2 tenths.",
+  "6b74e3756b": "1 whole is *4 fourths*. | 1 and 1 fourth = / [4] fourths + [1] fourth.",
+  "8e8df645bb": "Each color is / *part* of the sum. / 2 + 3 = 5. | 5 eighths = / [2] eighths + [3] eighths.",
+  "1eacbe1677": "Each color is / *part* of the sum. / 1 + 2 + 3 = 6. | 6 sevenths = [1] seventh / + [2] sevenths + [3] sevenths.",
+  "22a78834a0": "A *unit fraction* / has 1 on top. / 4 fifths is 4 of them. | 4 fifths = / [1] fifth + [1] fifth / + [1] fifth + [1] fifth.",
+  "7d28d90287": "1 whole is *5 fifths*. | 2 and 3 fifths = / [5] fifths + [5] fifths / + [3] fifths.",
+  "fd444b2bfa": "I split the numerator. / The *denominator stays*. | 4 sixths = / [1] sixth + [3] sixths. / Or [2] + [2] sixths.",
+  "1053acca34": "Each hop is / *part* of the sum. | 6 tenths = / [4] tenths + [2] tenths.",
+  "eeb99ed4e7": "I split 5 / in *2 ways*. / The denominator stays. | 5 sevenths = [1] + [4] sevenths. / 5 sevenths = [2] + [3] sevenths.",
+  "d2ec586603": "The numerators / *add* to the whole numerator. | 7 ninths = / 2 + [2] + 3 ninths. / 9 twelfths = [5] + 4 twelfths.",
+  "851263f1b7": "I split the numerator. / The *denominator stays* 10. | 4 tenths = / [1] tenth + [3] tenths.",
+  "ecbdd34d11": "1 whole is *5 fifths*. | 1 and 2 fifths = / [5] fifths + 2 fifths."
+ }
+}

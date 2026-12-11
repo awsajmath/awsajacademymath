@@ -1,0 +1,32 @@
+{
+ "slug": "g1-10s-on-the-number-line-to-100",
+ "scripts": {
+  "d9593c13ec": "7 and 3 *make 10*. | 7 + 3 = [10].",
+  "c9188db0c3": "A rod is *1 ten*. / A cube is *1 one*. | [5] tens and [2] ones / is [52].",
+  "c5d6896786": "A *hexagon* has / 6 straight sides. | I circle / the [hexagon].",
+  "2724b799be": "7 is 5 and 2. / Take 5 / to *get to 10*. | 15 − 5 = 10. / 10 − 2 = [8].",
+  "2a6b5e5fb6": "Each count is / *1 more ten*. | 10, 20, 30, / [40].",
+  "aef1867ef2": "10 more is / *1 more ten*. | 10 more than 60 / is [70].",
+  "ed75e49285": "An *interval* is the gap / between two marks. | From 0 to 50 / there are [5] intervals.",
+  "d2b53eb772": "10 tens make 100. / 10 equal *intervals*, / so each is worth 10. | Each interval / is worth [10].",
+  "2e48695c30": "10 tens make 100. / Each *interval* is worth 10. | The start is [0]. / The end is [100]. / [10] intervals, worth [10] each.",
+  "9857bfb971": "Each mark is / *10 more*. | 0, 10, 20, [30], [40], 50, / [60], [70], [80], [90], 100.",
+  "06687c4582": "I *count on* in 10s, / one mark each. | The arrow / is pointing to [60].",
+  "01c1cfc304": "Each *interval* is worth 10. / Count on from 60. | 70, 80. / The arrow / is pointing to [80].",
+  "7629636c9d": "Read the *start* first. / Count on in 10s. | 20, 30, [40], [50], 60, / [70], [80], [90], 100.",
+  "863f382757": "Use the nearest label. / Then *count on* in 10s. | The arrows show / [30] and [80].",
+  "145d324fad": "Read the *start* / and the end. / The start is 40. | 50, 60, 70. / The arrow is on [70]. / I circle [False].",
+  "4fdb042607": "40 is *4 tens*, / so it is 4 jumps from 0. | 40 is [4] jumps. / 70 is [7] jumps.",
+  "5d723abc5b": "Each *interval* is worth 10. | [10], 20, [30], 40, / [50], [60], [70], [80], [90].",
+  "0d910c6d72": "Each *interval* is worth 10. | [20], [30], [40], / [60], [70], [80], [90].",
+  "0d12bbe388": "Each *interval* is worth 10. / I count on from 0. | The arrow / is pointing to [70].",
+  "62caef30cd": "Each *interval* is worth 10. / I count on from 0. | 10, 20, 30, 40. / The arrow is on [40].",
+  "11a1f8e5fc": "1 interval before 100 / is *1 ten less*. | The arrow / is pointing to [90].",
+  "b8fd4badbb": "Read the *start* first. / The start is 30. | [40], [50], [60], / [70], [80], 90.",
+  "86137e97ab": "Count on from the *start*, / not from 0. | 20, 30, 40, 50. / The arrow is on [50].",
+  "00bb9ad7be": "Each *interval* is still 10. / Count to the end. | 60, 70, 80. / It ends at [80]. / I circle [False].",
+  "62bfc3c21e": "The line *starts* at 20. / Count on from 20. | 30, 40, 50, 60. / The arrow is on [60].",
+  "b540436cfc": "Read the *end* first. / The end is 60. | 10, 20, 30. / The arrow is on [30]. / I circle [False].",
+  "a30ae7dfba": "Each *interval* is 10. / Arrows go on marks. | 20 is [2] jumps. / 50 is [5] jumps. / 90 is [9] jumps."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-add-and-subtract-1s",
+ "scripts": {
+  "2dd339ef92": "I start at the *greater* number / and count on. | 7, 8, 9. / 6 + 3 = [9].",
+  "005bd7f4d6": "*The digit's place* / gives its value. | 400 + 70 + 3 / = [473].",
+  "7d9541b79a": "I start with the *greatest* coin / and count on. | 25, [35], [40]. / The total is [40] dirhams.",
+  "6b9f6dc5b4": "Each jump is *1 more*. / 5 jumps is 5 more. | 12 + 5 = [17]. / I end on [17].",
+  "8b943edef6": "I add *ones to ones*. / The tens stay. | 4 + 2 = [6]. / 34 + 2 = [36].",
+  "ce55c7ed5d": "I take away *ones from ones*. / The tens stay. | 6 − 3 = [3]. / 46 − 3 = [43].",
+  "ce0efad8db": "*The digit's place* / gives its value. / Hundreds, tens, ones. | 5 hundreds, 2 tens, 6 ones / is [526].",
+  "670809fd44": "I add or subtract 1s. / Only the *ones digit* changes. | 5 ones plus 2 ones / is [7] ones. / Only the [ones] column changes.",
+  "7cd2e7169a": "I know 5 + 2 = 7. / Only the *ones* change. | 25 + 2 = [27]. / 125 + 2 = [127].",
+  "44de87b94d": "1 one plus 3 ones / is 4 ones. / Only the *ones* change. | 421 + 3 = [424]. / The [ones] column changes.",
+  "0e5239f3d2": "4 ones take away 2 ones / is 2 ones. / Only the *ones* change. | 344 − 2 = [342]. / The [ones] column changes.",
+  "37193197a8": "2 − 2 = 0 ones. / The *0 holds* / the ones place. | 532 − 2 = [530], / not 53. / It is [false].",
+  "c400b090af": "Each jump is *1 more*. / Only the ones change. | 476, 477, 478, [479]. / I end on [479].",
+  "7d721546ee": "*Ones under ones*, / tens under tens. / 3 + 5 = 8. | 243 + 5 = [248].",
+  "c12508ce7e": "I look at / the *ones digits*. | 5 − [4] = 1, / so 645 − [4] = 641. / 143 + [5] = 148.",
+  "fcd44b2483": "2 ones plus 4 ones / is 6 ones. / Only the *ones* change. | 352 + 4 = [356].",
+  "8edf6586cb": "8 ones take away 3 ones / is 5 ones. / Only the *ones* change. | 768 − 3 = [765].",
+  "c99b79a0a1": "I use the *ones fact*. / I copy the tens / and hundreds. | 276 + 3 = [279]. / 311 − 1 = [310]. / 625 + 3 = [628].",
+  "2b6cc81510": "It gets more: I *add*. / Books are lost: / I subtract. | 526 + 3 = [529]. / 529 − 2 = [527]. / There are [527] books.",
+  "64d9fe0c74": "I add or subtract 1s. / Only the *ones* change. | 632 + 4 = [636]. / 857 − 5 = [852].",
+  "66e7201e05": "*Ones under ones*, / tens under tens. / 9 − 6 = 3. | 589 − 6 = [583].",
+  "70523c76f7": "Each jump back / is *1 less*. | 485, 484, 483, 482, [481]. / I end on [481].",
+  "390615e826": "Only the *ones digit* / should change. | 253 + 3 = 256 is true. / 647 − 4 = 643 is true. / I circle [a] and [c].",
+  "0b52f3d302": "I work back. / 5 − 5 = 0. / A number ending in 0 is *even*. | Omar's number ends in [0]. / It is [even].",
+  "c55ac3e5e2": "1 − 1 = 0 ones. / The *0 holds* / the ones place. | 461 − 1 = [460]. / I circle [b]."
+ }
+}

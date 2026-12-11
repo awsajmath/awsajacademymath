@@ -1,0 +1,30 @@
+{
+ "slug": "g3-factor-pairs",
+ "lines": {
+  "c4745141fd": "Give the first step: 90 is shown as 8 tens and 10 ones. Student subtracts.",
+  "53a90be94a": "Choice of 2: show only 2 fifths and 2 thirds. Count all the parts first.",
+  "a5cdc10158": "Prerequisite first: count in 5s from 12 to 3 on a clock. Then read the hour.",
+  "7019229b28": "Choice of 2: 36 or 306. Put each on a place value chart: which has 3 hundreds?",
+  "124659e31b": "Smaller: 2 × 6 first, then 3 × 6. Count in 6s.",
+  "f4741f2d7a": "Point: touch each row and say 5, 10. Then write 2 × 5.",
+  "8566cd2af1": "Give the fact: 4 × 6 = 24 is written. Student says 24 ÷ 4.",
+  "b3a3528a61": "Act it out: make 2 rows of 3 with counters, then turn it. Ask, is it a new pair?",
+  "d59ea8dfb8": "Partly done: 1 row of 6 gives 1 and 6, written. Student reads 2 rows of 3.",
+  "9eb6067655": "Fewer: find 1 × 24 and 2 × 12 only. Then try 3 rows.",
+  "5b2dc6cce7": "Point: trace each arc with a finger and say the 2 numbers.",
+  "65fb42b24a": "Point: count the rows of each array first, then the counters in 1 row.",
+  "13cf26f0d0": "Give the first step: 2 × 14 = 28 is written. Student tries 3, then 4.",
+  "e5e5de81df": "Act it out: put 20 counters in rows of 3. Ask, are any left over?",
+  "f0acc6b48c": "Choice of 2: show 2 and 2 and a half. Ask, which is a whole number?",
+  "660a2769b6": "Point: touch each row and count in 4s: 4, 8, 12.",
+  "69b2b87226": "Fewer: check 2 and 3 only with 8 counters. Ask, any left over?",
+  "3baac708dd": "Give the first step: count in 3s to 18 on fingers. Student counts the fingers.",
+  "dd8b9825db": "Fewer: do ? ÷ 7 = 10 only. Say: 10 groups of 7.",
+  "79e9a594f4": "Give the first step: 1 × 15 is written. Student tries 2, then 3.",
+  "84f2cb3f51": "Fewer: find the pairs of 14 and 16 only. Then compare.",
+  "620ac694ab": "Fewer: find 2 ways only: try 2 rows, then 3 rows.",
+  "c78c06b1e4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c82bd00203": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5a31c7aa91": "Fewer: find the pairs of 7 only (1 × 7). Then the pairs of 6."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "k-add-ones-using-number-bonds",
+ "scripts": {
+  "3427cc300d": "The last number / tells *how many*. | There are [9] dots.",
+  "796217c95b": "I *count on* / 1 more each time. | 12, 13, [14], [15].",
+  "b4d88c49e4": "2 parts / *make the whole*. | 5 and [2] / make 7.",
+  "bc3d3ff760": "A *triangle* has / 3 sides and 3 corners. | The triangle is / [in the middle].",
+  "7f19e2f6bb": "4 and 5 / *make 9*. | 4 + 5 = [9].",
+  "02e97b4812": "5 and 4 / *make 9*. | 5 and [4] / make 9.",
+  "d19c1a1b5d": "10 and some ones / is a *teen number*. | 10 and 5 / is [15].",
+  "149aee1e0c": "14 is 1 ten, 4 ones. / I add the ones. / The *ten stays*. | 4 + 5 = [9]. / So 14 + 5 = [19].",
+  "a76ac5d80d": "16 is 1 ten, 6 ones. / The *ten stays*. | 6 + 2 = [8]. / So 16 + 2 = [18].",
+  "fa8339de9d": "The rod is *1 ten*. / 4 and 5 make 9. | 4 + 5 = [9]. / So 14 + 5 = [19].",
+  "94b6b28c74": "3 and 4 make 7. / The *ten stays*. | 3 + 4 = [7]. / So 13 + 4 = [17].",
+  "7400d10c47": "15 is 1 ten, 5 ones. / The *ten stays*. | 5 + 3 = [8]. / So 15 + 3 = [18].",
+  "2bb73a5717": "*1 bond* / gives 2 facts. | 2 + 7 = 9. / 12 + 7 = [19]. / 17 + 2 = [19].",
+  "1a5048c915": "The ones / must *make 6*. | [14 + 2], [10 + 6] / and [13 + 3] / make 16.",
+  "ac9b96b422": "13 is 1 ten, 3 ones. / The *ten stays*. | 3 + 5 = [8]. / So 13 + 5 = [18].",
+  "5fdab4149e": "The rod is *1 ten*. / The ten stays. | 2 + 4 = [6]. / So 12 + 4 = [16].",
+  "8020bdbc36": "*Ones under ones*. / Add the ones first. | 4 + 3 = [7]. / So 14 + 3 = [17].",
+  "1a9349177c": "1 and 6 make 7. / The *ten stays*. | 1 + 6 = [7]. / So 11 + 6 = [17].",
+  "c20f862abe": "I add the ones. / The *ten stays*. | 3 + 6 = 9. / So 13 + 6 = [19]. / I circle [b].",
+  "42b96abaae": "I add the ones. / The *ten stays*. | 2 + 4 = 6. / So 12 + 4 = [16]. / Not 15. It is [false].",
+  "c1259c3efe": "I use the fact. / The *ten stays*. | 6 + 3 = 9. / So 16 + 3 = [19].",
+  "82c2752f43": "19 is 1 ten, 9 ones. / 4 and 5 *make 9*. | [14] + 5 = 19.",
+  "bc582df9cd": "15 is 10 and 5. / 5 and 4 *make 9*. | 15 + 4 / = 10 + [9].",
+  "88c5c93c9f": "18 is 1 ten, 8 ones. / 3 and 5 *make 8*. | 3 + [15] = 18."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-subtract-two-numbers-across-a-100",
+ "scripts": {
+  "842a2751a3": "Subtract *tens* like ones. / 9 − 4 = 5. | 9 tens − 4 tens / = [5] tens. / 90 − 40 = [50].",
+  "ee2e6a4b46": "*Multiply* is equal groups. / 6 groups of 10. | 10 × 6 = [60].",
+  "0ee5a1c860": "Subtract *tens* like ones. / 5 − 2 = 3. | 50 − 20 = [30]. / [30] dirhams are left.",
+  "4af703abff": "I count / the *hidden* faces too. | 3 I see / and 3 hidden. / A cube has [6] faces.",
+  "d06ec1b817": "Subtract *tens* like ones. / 13 − 5 = 8. | 13 tens − 5 tens / = [8] tens.",
+  "19d226af42": "*1 hundred* can be / 10 tens. / 130 is 13 tens. | 537 = 400 + [130] + 7.",
+  "366cfe8344": "1 − 5: not enough. / I *exchange* 1 ten / for 10 ones. | 11 − 5 = [6]. / 4 − 2 = [2]. / 451 − 325 = [126].",
+  "ba46a4d8bc": "Not enough tens? / I *exchange* 1 hundred / for 10 tens. | The number is / [the same].",
+  "32ced28376": "2 − 3: not enough tens. / I *exchange* 1 hundred / for 10 tens. | 12 − 3 = [9]. / 2 − 1 = [1]. / 326 − 134 = [192].",
+  "3edcba4b49": "I *check every column*: / ones, then tens. | 537 − 252 = [285]: / [1] exchange. / 531 − 252 = [279]: [2] exchanges.",
+  "ebee19a37c": "After the exchange, / the 6 hundreds / *become 5*. | 12 − 5 = [7]. / 5 − 3 = [2]. / 627 − 354 = [273]: [No].",
+  "b0ec73d1be": "4 − 6: not enough tens. / I *exchange* 1 hundred / for 10 tens. | 14 − 6 = [8]. / 3 − 2 = [1]. / 444 − 262 = [182].",
+  "8dd2a4702a": "I check the *ones*, / then the *tens*. | None: [563 − 213]. / A ten: [480]. A hundred: [628]. / Both: [752 − 168].",
+  "2c95579b92": "I *exchange* two times: / a ten, then a hundred. | 14 − 7 = [7]. / 12 − 5 = [7]. / 834 − 157 = [677].",
+  "dc17a56c7f": "Ali's bar / is *163 shorter*, / so I subtract. | 528 − 163 = [365]. / Ali has [365] stickers.",
+  "a7975dbfda": "1 − 4: not enough tens. / I *exchange* 1 hundred / for 10 tens. | 4 − 1 = [3]. / 11 − 4 = [7]. / 514 − 241 = [273].",
+  "0e26d2d52e": "*Taken out* means subtract. / I exchange two times. | 13 − 7 = [6]. / 11 − 5 = [6]. / [566] books are left.",
+  "c26278f3ba": "I think about / the *exchange*. / 14 − 8 = 6. | 546 − 283 = [263]. / The digits are [4] and [2].",
+  "892ad31744": "1 − 5: not enough tens. / I *exchange* 1 hundred / for 10 tens. | 8 − 3 = [5]. / 11 − 5 = [6]. / 418 − 153 = [265].",
+  "399f799c63": "4 − 7: not enough tens. / I *exchange* 1 hundred / for 10 tens. | 6 hundreds and [14] tens. / 14 − 7 = [7]. / 745 − 372 = [373].",
+  "1e6736f96b": "3 − 9: not enough tens. / I *exchange* 1 hundred / for 10 tens. | 13 − 9 = [4]. / 7 − 3 = [4]. / 836 − 396 = [440].",
+  "0529530b49": "I check the *ones*, / then the *tens*. | None: [672 − 301]. / A ten: [452]. A hundred: [835]. / Both: [532 − 247].",
+  "5eef8ff383": "I take away *two times*. / I start from / the last answer. | 852 − 167 = [685]. / 685 − 245 = [440]. / [440] dates are left.",
+  "11ab3ad0a7": "1 − 5: I exchange. / 1 − 4: I *exchange* again. | It needs [2] exchanges. / 621 − 245 = [376].",
+  "607df32bc8": "2 − 2 = 0 hundreds, / so the answer / is *less than 100*. | 315 − 221 = [94]. / Dana is wrong: [No]."
+ }
+}

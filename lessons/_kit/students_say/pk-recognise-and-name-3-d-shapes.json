@@ -1,0 +1,23 @@
+{
+ "slug": "pk-recognise-and-name-3-d-shapes",
+ "scripts": {
+  "89d77518a1": "Counting goes up / *1 more* each time. | 7, 8, 9, / [10].",
+  "3b972e57c5": "*Empty* means / nothing inside. | I circle / the [empty] cup.",
+  "fcf38e459d": "Apple, banana / *repeats*. | Apple, banana, apple, banana, / [apple].",
+  "73bb03ed14": "A *double* has / the same on both sides. | [3] and [3]. / I circle / that ladybug.",
+  "52086b558e": "*Round* things roll. / A box slides. | I circle / the [ball].",
+  "187140e65f": "A *circle* is round. / No corners. | I circle / the [circle].",
+  "70d54be1eb": "3-D shapes are *solid*. / We can hold them. | A curved surface / is a [round] part.",
+  "53d8df1c2d": "A *cube* has / flat faces. / It stacks. | This shape / is a [cube].",
+  "0231db858c": "A *cuboid* is / like a box. / It has flat faces. | This shape / is a [cuboid].",
+  "f1c78c2fe6": "A *sphere* is / curved all over. / It rolls. | This shape / is a [sphere].",
+  "6cf485e657": "Flat faces / and a *curved surface*. | This shape / is a [cylinder].",
+  "99d2215ace": "1 flat face, / a *curved surface* / and a point. | This shape / is a [cone].",
+  "a91920774f": "Only *flat faces* / and a point. | This shape / is a [pyramid].",
+  "064023ae38": "2 flat faces / and a *curved surface*. | I circle / the [cylinder].",
+  "2590df1cd1": "A *cube* has / flat faces. / It stacks. | I circle / the [cube].",
+  "a0691a24f0": "A *curved surface* / rolls. | I circle / the [sphere] / and the [cylinder].",
+  "233e3b9360": "A *sphere* is / curved all over. | This is / the [sphere]. / It [rolls].",
+  "0bdc3a70c0": "Things around us / are *3-D shapes*. | Can, [cylinder]. / Ball, [sphere]. / Box, [cuboid]."
+ }
+}

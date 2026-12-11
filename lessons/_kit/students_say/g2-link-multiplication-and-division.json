@@ -1,0 +1,28 @@
+{
+ "slug": "g2-link-multiplication-and-division",
+ "scripts": {
+  "6fa400ba62": "× 2 is *double*. / 8 and 8 more. | 8 × 2 = [16]. / Double 8 is [16].",
+  "dacd2550ce": "*Divide* is sharing equally. / 2 equal groups. | 10 ÷ 2 = [5]. / [5] in each group.",
+  "9d692ec6a5": "I start with the *greatest* coin. / Then I count on. | 50, [75], [85]. / There are [85] dirhams.",
+  "015eba83ef": "*Ones* with ones, / *tens* with tens. | 6 + 3 = [9]. / 3 + 2 = [5]. / 36 + 23 = [59].",
+  "af5469c3dc": "2 *rows* of 5. / Multiply is equal groups. | 2 × 5 = [10].",
+  "6964ed02fa": "3 *groups* of 4. / I count in 4s. | 4, 8, 12. / 3 × 4 = [12].",
+  "3d85e199dd": "*Divide undoes multiply*. / 3 × 4 = 12. | 12 ÷ 3 = [4].",
+  "368e6e3fcc": "An *array* shows / multiply and divide. / They are *related facts*. | 3 rows of 4 is 12. / 3 × 4 = 12, / so 12 ÷ 3 = [4].",
+  "a195ef4a6b": "3 rows of 4 is 12. / 1 *array* gives / 4 *related facts*. | 4 × 3 = [12]. / 12 ÷ 3 = [4]. / 12 ÷ 4 = [3].",
+  "38e49134fc": "Each counter is *1 ten*. / 3 × 4 tens = 12 tens. | 3 × 40 = [120]. / 120 ÷ 3 = [40].",
+  "2bf9f9776f": "2 rows of 6 is 12. / 1 *array* gives / 4 *related facts*. | 6 × 2 = [12]. / 12 ÷ 2 = [6]. / 12 ÷ 6 = [2].",
+  "cb3c782f47": "6 ÷ 3 = 2, / so 6 *tens* ÷ 3 / = 2 *tens*. | 6 ÷ 3 = [2]. / 60 ÷ 3 = [20].",
+  "821c2aecc0": "240 is 24 *tens*. / 80 is 8 *tens*. | 24 ÷ 8 = 3, / so 240 ÷ 80 = [3]. / It is [false], not 30.",
+  "8fffc70892": "5 rows of 4 is 20. / 1 *array* gives / 4 *related facts*. | 4 × 5 = [20]. / 20 ÷ 5 = [4]. / 20 ÷ 4 = [5].",
+  "c1e1544ae9": "5 × 4 = 20, / so 5 × 4 *tens* / = 20 *tens*. | 5 × 40 = [200]. / 50 × 4 = [200].",
+  "d518c858aa": "2 × 4 = 8, / so 2 *tens* × 4 / = 8 *tens*. | [20] × 4 = 80. / 6 ÷ 3 = 2, / so 60 ÷ [3] = 20.",
+  "bee09f2180": "150 is 15 *tens*. / 15 ÷ 5 = 3. | 15 tens ÷ 5 = [3] tens. / 150 ÷ 5 = [30]. / [30] pencils in 1 box.",
+  "f5f6da6a03": "8 ÷ 2 = 4, / so 8 *tens* ÷ 2 / = 4 *tens*. | 80 ÷ 2 = [40]. / 80 ÷ 4 = [20].",
+  "b5354aef6b": "240 is 24 *tens*. / 80 is 8 *tens*. | 24 ÷ 8 = 3, / so 240 ÷ 80 = [3]. / It is [false].",
+  "ec32511bb8": "9 ÷ 3 = 3, / so 9 *tens* ÷ 3 / = 3 *tens*. | 90 ÷ 3 = [30].",
+  "76ac0d1b2e": "8 ÷ 4 = 2, / so 8 *tens* ÷ 4 / = 2 *tens*. | 80 ÷ 4 = [20]. / I circle [b].",
+  "76ea1f3fa1": "3 × 6 = 18. / *Only 1 number* / is 10 times greater. | [a], [b] and [d] / are 180. / 30 × 60 = [1,800].",
+  "3fe1cec7d2": "4 × 3 = 12. / In 40 × 30, / *both numbers* are 10 times greater. | 40 × 3 = [120]. / 40 × 30 = [1,200]. / Amir is [wrong]."
+ }
+}

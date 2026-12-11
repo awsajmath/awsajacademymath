@@ -1,0 +1,30 @@
+{
+ "slug": "g5-use-scale-factors",
+ "scripts": {
+  "a597ecde44": "7 × 6 is 7 × 5 / and *one more 7*. | 35 + 7 = [42]. / 7 × 6 = [42].",
+  "f6acdc9b59": "1 fifth = *2 tenths*. / 2 fifths = 4 tenths. | 2 fifths = [0.4].",
+  "1e5aa567e7": "*Area* is the squares inside. / Area = length × width. | 6 × 4 = [24]. / The area is [24] square cm.",
+  "7bd3992fb1": "I multiply *each place* by 6. / I *exchange* 10 for 1. | 324 × 6 = [1,944].",
+  "d2d0df8aa0": "*3 times as big* / means I multiply by 3. | 5 × 3 = [15].",
+  "62859d37de": "*Divide undoes multiply*. / 6 × 4 = 24. | 24 ÷ 4 = [6].",
+  "a424150286": "I count the squares / along *each side*. | The rectangle is / [3] by [2].",
+  "6e3ba191f7": "*Scale factor* 2: / I multiply every side by 2. / Same shape, new size. | 3 × 2 = [6]. / 2 × 2 = [4]. / 3 by 2 becomes [6 by 4].",
+  "a89b0847f6": "*Scale factor 3*: / I multiply every side by 3. | 2 × 3 = [6] squares. / 1 × 3 = [3] squares.",
+  "c194318b4a": "The *scale factor* is / how many times as long. | 1 × [4] = 4. / The scale factor is [4].",
+  "109c8e59d5": "*Scale factor 4*: / I multiply every side by 4. | 6 × 4 = [24] cm. / 5 × 4 = [20] cm.",
+  "56090f0f73": "*Scale factor 2*: / I double every side. / Same shape, new size. | The sides are [2], [4], [4], / [2], [2] and [2] squares.",
+  "1be648450d": "The *scale factor* is / how many times as long. | 3 × [3] = 9. / 2 × [3] = 6. / The scale factor is [3].",
+  "a5cafbe660": "Scale factor 3 means *multiply* by 3, / not add 3. | 4 × 3 = [12] cm, / not 7 cm. / Tiny is not right: [No].",
+  "6381502de5": "1 and 1 half times / is *1 lot and a half lot*. | Half of 12 is [6]. / 12 + 6 = [18]. / The side is [18] cm.",
+  "c72b5ad2fc": "*Scale factor 2*: / I double every side. | 3 × 2 = [6]. / 1 × 2 = [2]. / I draw [6 by 2].",
+  "d930e294fe": "*Scale factor 3*: / I multiply every side by 3. | 7 × 3 = [21] cm. / 2 × 3 = [6] cm.",
+  "d8c2b52ce7": "I match the sides. / The *scale factor* is / how many times as long. | 20 ÷ 5 = [4]. / 2 × 4 = [8]. / The scale factor is [4].",
+  "6b392b52fa": "I *work backwards*. / Divide undoes multiply. / I divide each side by 5. | 30 ÷ 5 = [6] cm. / 15 ÷ 5 = [3] cm. / It was [6 cm by 3 cm].",
+  "d3383686de": "*Scale factor 4*: / I multiply every side by 4. | 5 × 4 = [20] cm. / 3 × 4 = [12] cm.",
+  "29485c5557": "I *work backwards*. / Divide undoes multiply. | 9 ÷ 3 = [3]. / The original side is [3] cm.",
+  "0f29ae9eb5": "The *scale factor* is / how many times as long. | 3 times as long: [3]. / 2 times as long: [2].",
+  "84fcf09166": "Scale factor 3 means *multiply* by 3. | 4 × 3 = [12]. / I circle [b], [12 cm].",
+  "d15311a711": "An enlargement multiplies / *both sides* by the same number. | 4 by 2, 6 by 3 / and 10 by 5. / I circle [a], [b] and [d].",
+  "614b4a1898": "*Scale factor 3*: / every side is 3 times as long. | A is [12] cm. / B is 12 by 6: [36] cm. / The perimeter is [3 times] as long."
+ }
+}

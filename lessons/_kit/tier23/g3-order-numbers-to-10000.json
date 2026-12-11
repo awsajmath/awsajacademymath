@@ -1,0 +1,30 @@
+{
+ "slug": "g3-order-numbers-to-10000",
+ "lines": {
+  "443113e05f": "Smaller: 32 − 8 first (exchange 1 ten). Then 72 − 38.",
+  "8dc2599f33": "Choice of 2: 40 or 50? Point to 46 on a 40 to 50 line, then say which is closer.",
+  "d222ad9db6": "Smaller: 100 more than 50 first, then 450. Ask, which digit changed?",
+  "8e1854747a": "Fewer: count 50 dh and 10 dh only (60). Then add the rest.",
+  "f3300e8db0": "Point: cover the thousands. Compare only 5 hundreds and 6 hundreds.",
+  "33a232c4d2": "Smaller: 8 and 5 first. Then 178 and 175. Ask, what is the same?",
+  "543945d3e0": "Choice of 2: 625 or 4,000? Ask, which has 0 thousands?",
+  "fc1988874a": "Smaller: order 3 whole numbers first: 5, 9, 2. Then 4-digit numbers.",
+  "f1805520a9": "Fewer: order 2,400 and 3,105 only. The thousands decide.",
+  "036607b80e": "Fewer: order 2,600 and 2,540 only. The hundreds decide.",
+  "5fd1d18409": "Prerequisite first: say how many thousands each has (0 and 2). Then agree or disagree.",
+  "4473d02134": "Fewer: circle the greater of 1,700 and 7,500 only. Say the thousands.",
+  "51f0b7902f": "Fewer: circle the least of 2,089 and 2,400 only. Say the hundreds.",
+  "b38a470a3c": "Choice of 2: Ali or Omar? Compare 1,138 and 1,150 only.",
+  "bd3497ff5c": "Fewer: order 1,750, 1,780 and 2,600 only. Thousands first.",
+  "59366716c1": "Fewer: order 1,230 and 3,020 only. Count the thousands.",
+  "dc32a03f70": "Fewer: order 8,200, 1,322 and 728 only. Thousands first.",
+  "05cc6ce505": "Partly done: 3,525 is written. Student fills the other 2 boxes and checks each pair.",
+  "935439680a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "444df3e1b5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "74f57cfe0d": "Fewer: circle the greater of 4,632 and 4,321 only. Say the hundreds.",
+  "289b1fd15c": "Fewer: circle the least of 6,180 and 6,175 only. Say the tens.",
+  "396bc1fa02": "Fewer: compare 3,190 and 3,109 only. Then ask, in order?",
+  "08c7711117": "Fewer: order 1,025 g and 1,520 g first. Then place 1,250 g.",
+  "8e2f34dd10": "Prerequisite first: can 0 go first? Then use the digits 2, 0, 6."
+ }
+}

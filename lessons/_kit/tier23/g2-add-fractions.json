@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-fractions",
+ "lines": {
+  "3476c1ba6d": "Smaller: 3 tens and 2 ones first (32). Then 6 hundreds, 3 tens, 2 ones.",
+  "a75ce9ea0c": "Prerequisite first: 5 + 8 = 13 is 1 ten and 3 ones. Then 45 + 38.",
+  "965d62ba70": "Fewer: 3 coins only, 50 dh, 10 dh, 10 dh. Then add 5 dh and 1 dh.",
+  "6db7d4b940": "Prerequisite first: count in 5s to 45, one number on the clock for each 5. Then read the short hand.",
+  "77b3716fd3": "Smaller: 1 apple + 1 apple first. Then 2 apples + 4 apples.",
+  "b58a5db2f8": "Prerequisite first: count all the equal parts (5). Then count the shaded parts.",
+  "1481b1908b": "Smaller: shade 1 seventh first. Then 3 sevenths.",
+  "8358a67732": "Pair it: 1 apple + 2 apples = 3 apples, then 1 seventh + 2 sevenths. Ask, what stays the same?",
+  "3210b822ef": "Pair it: 1 apple + 2 apples, then 1 seventh + 2 sevenths. Say: sevenths stay sevenths.",
+  "6356ae75fa": "Choice of 2: show 6 sevenths and 6 fourteenths. Ask, how many parts does the bar have?",
+  "0bea6e71f0": "Smaller: 1 ninth + 1 ninth first. Then 2 ninths + 4 ninths.",
+  "a7733e3b7f": "Pair it: whole of 2 apples and 1 apple first. Then 2 fifths and 1 fifth.",
+  "b630ebf016": "Fewer: do the first jump only, 3 eighths. Then jump 4 more.",
+  "b45ca66808": "Smaller: 1 twelfth + 1 twelfth first. Then 5 twelfths + 1 twelfth.",
+  "115cba0fd5": "Pair it: 1 apple + 1 apple, then 1 third + 1 third.",
+  "b082a7e572": "Prerequisite first: 4 + 3 = 7. Then 4 ninths + 3 ninths.",
+  "7fd570b066": "Prerequisite first: ? + 4 = 7. Then ? ninths + 4 ninths = 7 ninths.",
+  "0fee7e0674": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cd476c5d6d": "Pair it: 1 apple + 2 apples, then 1 fifth + 2 fifths.",
+  "46b3a04765": "Smaller: shade 1 sixth + 1 sixth first. Then 1 sixth + 4 sixths.",
+  "4805a55c1c": "Choice of 2: show only 3 fourths and 3 eighths. Ask, what stays the same?",
+  "3669b7264e": "Fewer: do the first jump only, 2 tenths. Then jump 5 more.",
+  "3892c3d303": "Fewer: add 2 fractions first, 2 sevenths + 3 sevenths. Then add 1 seventh.",
+  "4562a07aeb": "Pair it: 2 apples + 1 apple, then 2 fifths + 1 fifth. Ask, what stays the same?"
+ }
+}

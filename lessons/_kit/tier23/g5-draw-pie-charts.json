@@ -1,0 +1,26 @@
+{
+ "slug": "g5-draw-pie-charts",
+ "lines": {
+  "843d157b1c": "Give the fact: 9 × 4 = 36 is written. Student says 9 × 40.",
+  "cff4b79ec1": "Smaller: 1 fourth of 60 first (15). Then 3 fourths.",
+  "5272d44c18": "Prerequisite first: 1 fourth of 4, then of 40. Say: divide by 4.",
+  "614429938f": "Give the first step: 4 + 6 + 11 = 21 is written. Student does 21 ÷ 3.",
+  "faac3557fe": "Prerequisite first: 1 right angle is 90 degrees. Then 4 right angles.",
+  "ae4eb0e84a": "Give the fact: 36 × 10 = 360 is written. Student says 360 ÷ 36.",
+  "eb87ff8590": "Smaller: 1 out of 4 first. Then ask, how many 5s make 20?",
+  "c2565c5474": "Say it first: student says a full turn is 360 degrees. Then 360 ÷ 36.",
+  "bf06ceddd8": "Give the first step: 1 child = 10 degrees is written. Student multiplies each number by 10.",
+  "8555ca61f1": "Partly done: the 100 degree sector is drawn. Student draws only 50 degrees next.",
+  "730c6e6e3f": "Prerequisite first: 1 half of the circle is 4 of the 8 parts. Then the other sports.",
+  "c6899a091e": "Give the first step: 1 child = 12 degrees is written. Student does 17 × 12.",
+  "25d261051b": "Fewer: do apple only. 10 out of 40: ask, how many 10s make 40?",
+  "5bdc1592c4": "Give the first step: 1 child = 10 degrees is written. Student does swimming: 9 × 10.",
+  "dd730fff60": "Fewer: find the chicken angle only. Give the first step: 1 person = 6 degrees.",
+  "064cd8fad8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "532293e3c1": "Prerequisite first: a full turn is 360. Then fold a paper circle in half, then in fourths.",
+  "0c4b087848": "Prerequisite first: 1 fourth of 8 parts is 2 parts. Then color apple only.",
+  "0c04e37946": "Give the first step: 1 person = 6 degrees is written. Student does 15 × 6.",
+  "74c4ddf5e5": "Partly done: the 120 degree sector is drawn. Student draws only 90 degrees next.",
+  "275ca230d6": "Give the first step: 100 + 50 + 30 = 180 is written. Student adds 170 and compares to 360."
+ }
+}

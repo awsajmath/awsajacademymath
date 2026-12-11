@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-and-subtract-100s",
+ "scripts": {
+  "96e11e0913": "5 is 3 and 2. / 13 − 3 = 10. / Then I *take away* 2 more. | 10 − 2 = [8]. / 13 − 5 = [8].",
+  "8037f5b0dc": "A side is / a *straight line*. / I count each side once. | It has [5] sides. / It is a [pentagon].",
+  "68db073d6b": "I start with the *greatest* coin / and count on. | 25, [35], [45]. / The total is [45] dirhams.",
+  "1045aa15d1": "*Multiply* is equal groups. / 5 groups of 3. | 3, 6, 9, 12, 15. / 5 × 3 = [15].",
+  "17de326562": "*Take away* makes it less. | 8 − 5 = [3].",
+  "3d85da3c48": "*The digit's place* / gives its value. | 461 has / [4] hundreds.",
+  "017fafaa81": "I count the *hundreds* first, / then the tens. | 500, [510], [520]. / The number is [520].",
+  "11a113106a": "I add or subtract 100s. / Only the *hundreds digit* / changes. | 4 + 2 = 6, so / 4 hundreds plus 2 hundreds / is [6] hundreds.",
+  "89ce149687": "200 is 2 hundreds. / Only the *hundreds* change. / 4 + 2 = 6. | 4 hundreds plus 2 hundreds / is [6] hundreds. / 434 + 200 = [634].",
+  "f591e09e2d": "400 is 4 hundreds. / Only the *hundreds* change. / 6 − 4 = 2. | 6 hundreds take away 4 hundreds / is [2] hundreds. / 634 − 400 = [234].",
+  "90d8f31774": "523 is 500, 20 and 3. / I add 200 / to the *hundreds*. | 500 + 200 = [700]. / 523 + 200 = [723].",
+  "3a7993185f": "Whole take away a part / is the *other part*. / Only the hundreds change. | 412 − 300 = [112].",
+  "a555162b2e": "I take hundreds / from the *hundreds*. / The tens and ones stay. | 5 − 4 = 1. / 547 − 400 = [147]. / It is [false].",
+  "0b9ae4c858": "*Add undoes subtract*. / I add 200 back. | 721 + 200 = [921]. / Sara started with [921].",
+  "c664bbaeb2": "300 is 3 hundreds. / Only the *hundreds* change. / 3 + 3 = 6. | 351 + 300 = [651]. / Omar has [651] stickers.",
+  "2ea0a8d362": "The tens and ones / are the same. / Only the *hundreds* differ. | 8 − 5 = 3. / The part is [300].",
+  "14e4606576": "I find *Eva's number* first. / Then the missing hundreds. | 731 − 300 = [431]. / 231 + [200] = 431. / Tommy added [200].",
+  "b1a299daaf": "Only the *hundreds* change. / 0 hundreds: / no 0 in front. | 462 + 300 = [762]. / 845 − 800 = [45].",
+  "3c48f7b3eb": "I cross out 4 hundreds. / The *tens and ones stay*. | 7 − 4 = 3. / 726 − 400 = [326].",
+  "d405d5b4bf": "I know 4 + 3 = 7. / So 4 hundreds plus 3 hundreds / is *7 hundreds*. | 400 + 300 = [700].",
+  "3538e66127": "I compare the *hundreds digits*. / The tens and ones stay. | 148 + [500] = 648. / 397 − [200] = 197.",
+  "2cbe79897e": "7 − 7 = 0 hundreds. / I do not write / a *0 in front*. | 736 − 700 = [36], / not 036. / I circle [No].",
+  "a02487271b": "I add 100s, / then *subtract 100s*. / Only the hundreds change. | 295 + 400 = [695]. / 695 − 100 = [595]. / There are [595] cakes.",
+  "26b90a7e7e": "I know 9 − 5 = 4. / Only the *hundreds* change. | 963 − 500 = [463]. / I circle [hundreds]."
+ }
+}

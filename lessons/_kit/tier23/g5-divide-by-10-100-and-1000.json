@@ -1,0 +1,30 @@
+{
+ "slug": "g5-divide-by-10-100-and-1000",
+ "lines": {
+  "09dd61a87e": "Give the fact: 7 × 8 = 56 is written. Student says 56 ÷ 7.",
+  "ebe877a924": "Smaller: 34 × 10 = 340 first, then × 10 again.",
+  "be6343bbd5": "Give the first step: 368 to 370 is 2, 370 to 400 is 30. Student counts on to 1,000.",
+  "0649a5677b": "Choice of 2: show a right triangle and one with no square corner. Ask, which has a square corner?",
+  "357cea5019": "Smaller: 3.2 × 10 = 32 first, then × 10 again.",
+  "72169261ad": "Point: student points to each column of 5.06 and says ones, tenths, hundredths.",
+  "35c57f0a13": "Smaller: 4,200 ÷ 10 = 420 first, then ÷ 10 again.",
+  "be632dabf9": "Prerequisite first: 40 ÷ 10 = 4. Then 45 ÷ 10.",
+  "29799736c0": "Fewer: do 3 ÷ 10 only. Point to 3, then down 1 row.",
+  "63447a7463": "Smaller: 20 ÷ 10 = 2 first, then 210 ÷ 10.",
+  "575088f39d": "Smaller: 210 ÷ 10 first, then ÷ 100, then ÷ 1,000. Ask, what moves each time?",
+  "6b477b5b0a": "Give the first step: the arrow from the 4 tens is drawn. Student draws the other 2.",
+  "69a773be1e": "Fewer: do 123 ÷ 10 and 123 ÷ 100 only. Ask, what do you notice?",
+  "f8a63c55e3": "Give the first step: 40.8 ÷ 2 = 20.4 is written. Student does ÷ 10.",
+  "abe535ed03": "Fewer: do 5.7 ÷ 10 only first. Then 57 ÷ 100. Ask, same or not?",
+  "f29aa25d0d": "Prerequisite first: 60 ÷ 10 = 6. Then 64 ÷ 10.",
+  "bf75c86393": "Choice of 2: show only b) 0.48 and a) 4.8. Ask, how many places for ÷ 100?",
+  "cd3c4b07f4": "Give the first step: the arrow from the 3 is drawn. Student draws the 5.",
+  "176e89b6d9": "Fewer: do 29 ÷ 10 only, then 614 ÷ 1,000.",
+  "830eee3259": "Fewer: check 64 ÷ 10 = 6.4 only. Say the number of places first.",
+  "0e1d7ba579": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "777434e607": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "93a6ee2040": "Fewer: do 20.7 ÷ 100 only. Say the number of places first.",
+  "eeb94f487d": "Fewer: do the first 2 steps only: 586 ÷ 10, then ÷ 10.",
+  "1f719884a4": "Smaller: 306 ÷ 100 first (3.06). Then 3,006 ÷ 100."
+ }
+}

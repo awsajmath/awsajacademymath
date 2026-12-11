@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-lengths",
+ "lines": {
+  "459798e407": "Prerequisite first: say 1 m = 100 cm aloud. Then 2 groups of 100.",
+  "b3cd587e8e": "Smaller: double 4 first (8). Then double 8.",
+  "0c5e79a017": "Prerequisite first: 4 + 3 = 7, so 4 tens + 3 tens = 7 tens. Then 47 + 30.",
+  "381c738b50": "Give the fact: 1 m = 100 cm is written. Student compares 90 cm and 100 cm.",
+  "fb0503f87d": "Point: count the small marks from 0 to 1 cm on a ruler (10). Then say 1 cm = 10 mm.",
+  "daabb8453f": "Pair it: 1 cm = 10 mm is shown. Then 1 m = ? cm.",
+  "454c80a4d6": "Prerequisite first: 3 + 8 = 11 is 1 ten and 1 one. Then 53 + 18.",
+  "8ff373e2ba": "Choice of 2: show 45 cm + 63 cm and 20 mm + 10 cm. Ask, which has the same units?",
+  "82eb3f67c1": "Prerequisite first: 3 + 8 = 11 is 1 ten and 1 one. Then 53 + 18.",
+  "24fd5f7d8a": "Give the first step: 20 mm = 2 cm is written. Student adds 2 cm + 10 cm.",
+  "cf50d992b0": "Fewer: do 45 + 63 = 108 cm only. Then give: 100 cm is 1 m.",
+  "d52d341773": "Prerequisite first: 6 + 7 = 13 is 1 ten and 3 ones. Then 36 + 47.",
+  "a37cd41368": "Give the first step: 23 + 17 = 40 is written. Student does 40 + 12.",
+  "bceeb782a8": "Fewer: check the second one only. Give the fact: 80 + 20 = 100.",
+  "89ef943ae3": "Smaller: 34 + 5 first (39). Then 34 + 25.",
+  "22c1f1e1e0": "Prerequisite first: 8 + 5 = 13 is 1 ten and 3 ones. Then 48 + 35.",
+  "8fbe291f9b": "Fewer: do 85 + 47 = 132 cm only. Then split 132 into 100 and 32.",
+  "decdbcfa31": "Prerequisite first: 10 mm = 1 cm, so 30 mm = 3 cm. Then 3 cm + 6 cm.",
+  "bb434566ef": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d0da9bb142": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c3fb334ed2": "Prerequisite first: 6 + 4 = 10. Then 26 + 14.",
+  "eede7138af": "Give the first step: 40 mm = 4 cm is written. Student adds 4 cm + 5 cm.",
+  "17fcf1c06f": "Choice of 2: show only a) 1 m 10 cm and d) 11 cm. Do 60 + 50 first.",
+  "4e4e1eb86d": "Fewer: do the red sticks only, 9 + 9 + 9. Then give 24 cm for the blue sticks."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-draw-bar-charts",
+ "scripts": {
+  "a1beb4cd8f": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "47c82713d4": "The *key* says / 1 circle is 1 child. | [4] children / chose cat.",
+  "e3d0e5abf7": "I *count on* 5 / from 25. | 25 dh + 5 dh / = [30] dh.",
+  "692fc52094": "I take away 18 / in *parts*: / 10, then 8. | 52 − 10 = 42. / 42 − 8 = [34]. / So 52 − 18 = [34].",
+  "4ca5289d1a": "I *count in 2s*. / Each step is 2. | 2, 4, [6], [8].",
+  "1579997a3e": "A group is *5*. / Then count on. | 5, 6, 7, 8, 9. / There are [9] marks.",
+  "2ab54cacdc": "I read *across* / from the top of the bar. | [5] children / chose red.",
+  "3e98ae04fd": "The *scale* is / the numbers up the side. | The numbers up the side / are the [scale].",
+  "9ba6efa336": "I find 3 / on the *scale*. | The Green bar / reaches [3].",
+  "fc4a2782a5": "Each row of the table / is *one bar*. | The bars reach / [5], [2] and [4].",
+  "caf6f1e719": "The scale goes up in *2s*. / 7 is halfway / between 6 and 8. | The Car bar / reaches [7].",
+  "116c12bde6": "Each row / is *one bar*. / Same width, same gap. | Sun [3], Rain [5], / Wind [1].",
+  "d3fb50fd3e": "The scale goes up / in *2s*. | 0, [2], [4], [6], / [8], [10].",
+  "398c32d5a5": "The scale must reach / the *greatest* total. | 9 is greater than 5. / It is [False].",
+  "bfe0777be0": "Only the *height* / shows the total. | The bars are / the same width. / It is [True].",
+  "829ee0fcf2": "I find 4 / on the *scale*. | The Fish bar / reaches [4].",
+  "85e5b61911": "I find 2 / on the *scale*. | The Blue bar / reaches [2].",
+  "fe1f067a81": "Each row / is *one bar*. | Red [3], Blue [6], / Yellow [4], Green [1].",
+  "da32da2dcf": "Each row / is *one bar*. | Blue [6], Yellow [7], / Green [5], Red [2].",
+  "51ea4d1c57": "I find 5 / on the *scale*. | The Pear bar / reaches [5].",
+  "ba295d84b3": "I read *across* / from the top of the bar. | [7] children / chose dog.",
+  "d122d2b900": "The scale goes up in *2s*. / 5 is halfway / between 4 and 6. | The Run bar / reaches [5].",
+  "e50fe1af0f": "Each bar must match / the *table*. | Walk is 3, / not 5. / The wrong bar is [Walk].",
+  "eaa5b64158": "*In all* means add. / *How many more* / means compare. | 6 + 7 + 5 + 2 / = [20] votes. / 7 − 2 = [5] more.",
+  "b26e8effb5": "*How many more* / means find the difference. | 7 − 4 = [3]. / [3] more chose red."
+ }
+}

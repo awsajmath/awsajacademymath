@@ -1,0 +1,29 @@
+{
+ "slug": "g3-compare-areas",
+ "scripts": {
+  "c4fa55912d": "× 4 is *double*, / then double again. | Double 8 is [16]. / Double 16 is [32]. / 8 × 4 = [32].",
+  "5540983b02": "40 is *4 tens*. / 4 × 2 = 8. | 4 tens × 2 = [8] tens. / 40 × 2 = [80].",
+  "c735c6e194": "*Divide* undoes multiply. / 7 × what is 56? | 7 × [8] = 56, / so 56 ÷ 7 = [8].",
+  "a42996fea8": "I *exchange* 10 ones for 1 ten / and 10 tens for 1 hundred. | 5 + 7 = [12]. / 2 + 8 + 1 = [11]. / 325 + 487 = [812].",
+  "3ccef5282a": "I compare the *tens* first: / 2 tens > 1 ten. | 24 is [greater than] 18. / 24 [>] 18.",
+  "52042b89fb": "4 *groups* of 6. / Rows of squares count the same way. | 6, 12, 18, [24]. / 4 × 6 = [24].",
+  "9238c7a8c5": "*Smallest* first. | The order is [9], [12], [15].",
+  "9d9d0e138f": "*Area* is a count of squares. / More squares, greater area. / I do not judge by length. | B has [9], A has [7]. / B has the [greater] area.",
+  "167e6cabd7": "More squares means / a *greater area*. | A is [7]. B is [6]. / 7 > 6, so A [>] B.",
+  "1b93b7cdf2": "I *count* the squares, / not how tall it looks. | A is [8]. B is [10]. / [B] has the greater area.",
+  "0d21f88397": "More squares means / a *greater area*. | 3 rows of 3 = [9]. / 2 rows of 4 = [8]. / 9 > 8, so A [>] B.",
+  "b7a4babb56": "Different shapes / can have *equal areas*. | 3 × 4 = [12]. / 2 × 6 = [12]. / So A [=] B.",
+  "f1b24f534b": "I count each shape, / then order the numbers. / *Smallest* first. | C [8], A [10], B [12]. / The order is [C, A, B].",
+  "47aabc5fff": "Longer does not mean / a *greater area*. / I count the squares. | A is [7]. B is [9]. / Tiny is not right. I circle [No].",
+  "e8e72299bc": "More squares means / a *greater area*. | A is [6]. B is [8]. / I circle [B].",
+  "db591a00fe": "Fewer squares means / a *smaller area*. | A is [7]. B is [5]. / I circle [B].",
+  "cac1335674": "I count *row by row*, / then add the rows. | 3 + 5 + 8 = [16]. / 7 + 5 + 2 = [14]. / 16 + 14 = [30] square units.",
+  "24af7c22df": "Each plan is 25 squares. / I count the *green* squares. | High Street is [22]. / Main Road is [19]. / 22 − 19 = [3] square units.",
+  "724e6d11be": "More squares means / a *greater area*. | A is [9]. B is [7]. / 9 > 7, so A [>] B.",
+  "926d3c8e75": "Longer does not mean / a *greater area*. | A is [8]. B is [9]. / I circle [B].",
+  "803eaf1f85": "More squares means / a *greater area*. | 2 × 5 = [10]. / 3 × 4 = [12]. / 10 < 12, so A [<] B.",
+  "a70e6f865b": "I count each shape. / The most squares / is the *greatest area*. | a is [12], b is [9]. / c is [13], d is [12]. / I circle [c].",
+  "f3f8d8bba5": "I count A and B, / then check each *sentence*. | A is [6]. B is [5]. / [True]. [True]. [False].",
+  "c5031a1010": "*2 squares greater* / means add 2. | A is [11]. / 11 + 2 = [13]. / I draw [13] squares."
+ }
+}

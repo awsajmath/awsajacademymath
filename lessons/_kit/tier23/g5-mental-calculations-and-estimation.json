@@ -1,0 +1,30 @@
+{
+ "slug": "g5-mental-calculations-and-estimation",
+ "lines": {
+  "0e8bdbda35": "Give the fact: 10 × 7 = 70 is written. Student takes away one 7.",
+  "054a05895b": "Give the first step: 51 ÷ 3 = 17 is written. Ask, does 51 have only 2 factors?",
+  "459ccc4b37": "Smaller: 1 hour = 60 minutes, then 2 hours, then 3 hours.",
+  "a62ed99568": "Say it first: 1 apple and 3 apples is 4 apples. Then 1 fifth and 3 fifths.",
+  "0a5ba22654": "Choice of 2: 30 or 40? Count the steps from 39 to each.",
+  "c7db087c50": "Give the split: 18 is 10 and 8 is written. Student doubles each part, then adds.",
+  "69150bebc5": "Smaller: 40 + 10 first, then 40 + 13.",
+  "65216171f1": "Choice of 2: partition or round and adjust only, for 39 + 13. Student picks one.",
+  "8b15504fb3": "Give the first step: 40 + 13 = 53 is written. Ask, we added 1 too many; what now?",
+  "b4d9d86dc0": "Pattern first: 4 − 2, then 5 − 3. Ask, did the difference change? Then 34 − 29.",
+  "52a42006d5": "Pattern first: 4 × 5 = 20, then 2 × 10 = 20. Ask, what changed? Then 36 × 5.",
+  "ce7d349e74": "Give the first step: 38 + 20 = 58 is written. Student adds the 1 back.",
+  "08af7b16c6": "Smaller: 31 − 29 first by counting on. Then 3,001 − 2,999.",
+  "20c55a9cbb": "Give the first step: 680 ≈ 700 is written. Student rounds 410, then subtracts.",
+  "42c0da08ab": "Give the first step: 30 × 7 is written. Student finds 3 × 7 = 21, then 30 × 7.",
+  "e46dc07e0d": "Give the split: 25 is 20 and 5, 48 is 40 and 8. Student adds tens, then ones.",
+  "4a808a8d68": "Smaller: QR 49 + QR 10 first (50 + 10, take 1 off). Then QR 49 + QR 79.",
+  "fbc8f0b8b9": "Fewer: do line 2 only. Give the first step: 39 became 40, so we added 1 too many.",
+  "7135c55054": "Smaller: QR 10 − QR 6 = QR 4 first. Then count on from QR 5.99 to QR 6.",
+  "88c4cc71cd": "Give the first step: 4 × 5 = 20 is written. Student does 2 × 23 = 46, then × 10.",
+  "aafe642335": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "254d64d891": "Give the first step: 720 ≈ 700 is written. Student rounds 290, then subtracts.",
+  "9356d5267d": "Fewer: round and add the bike and boat only. Then add the car and truck.",
+  "79e6da16c2": "Smaller: compare 3 × 6 = 18 with 2 × 5 = 10 first. Ask, both numbers are less, so is the product less?",
+  "42c6085fd9": "Give the first step: 790 ≈ 800 is written. Student rounds 210, then subtracts."
+ }
+}

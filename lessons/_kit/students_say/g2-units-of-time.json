@@ -1,0 +1,30 @@
+{
+ "slug": "g2-units-of-time",
+ "scripts": {
+  "f9e4e3aeca": "I add *tens* like ones. / 6 + 3 = 9. | 6 tens + 3 tens / = [9] tens. / 60 + 30 = [90].",
+  "a9d8a7ee56": "The long hand / counts *minutes* in 5s. | The long hand is on 5: [25]. / It is [25] minutes / past [4].",
+  "6076f24404": "*Half* is / 2 equal parts. | 10 and 10 make 20. / Half of 20 is [10].",
+  "7a6f054509": "*Multiply* is equal groups. / 6 groups of 5. | 6 × 5 = [30].",
+  "7373932f24": "60 seconds / make *1 minute*. | 1 minute = [60] seconds.",
+  "b39b0431bb": "1 minute is / *60 seconds*. | 60 + 60 = [120]. / 2 minutes = [120] seconds.",
+  "918fdaf9d6": "1 hour is / *60 minutes*. | [1 hour] is longer / than 1 minute.",
+  "4e18316ab1": "60 seconds make *1 minute*. / 60 minutes make *1 hour*. / To compare, use the *same unit*. | For a long time, / I would use [hours].",
+  "f5f23906fb": "Quick or long? / A quick job takes *seconds*. | I write my name / in 30 [seconds].",
+  "cfb65c1be4": "I change to / the *same unit*. / 1 hour = 60 minutes. | 60 is greater than 24. / 1 hour [>] 24 minutes.",
+  "872df7fb1a": "I change to / the *same unit*. / 1 minute = 60 seconds. | 45, 60, 90 seconds. / The order is [C], [A], [B].",
+  "13248a65a8": "Quick or long? / A long time takes *hours*. | A night of sleep / takes [hours].",
+  "3942c60a25": "I change to / the *same unit*. / 1 hour = 60 minutes. | 100 is greater than 60. / 100 minutes [>] 1 hour.",
+  "2b35ccbdea": "I change to / the *same unit*. / 1 minute = 60 seconds. | 59 is less than 60. / Tiny is [false].",
+  "4feb41ec2f": "I change to / the *same unit*. / 2 minutes = 120 seconds. | 60, 100, 120 seconds. / The order is [C], [B], [A].",
+  "aa9b400d51": "Quick or long? / A shower takes *minutes*. | A shower takes / a few [minutes].",
+  "873f37e5f3": "1 minute is / *60 seconds*. | 60 + 60 = 120. / 2 minutes [=] 120 seconds.",
+  "1e54a12646": "I change to / the *same unit*. / The *shortest* time wins. | 1 minute 10 seconds = [70] seconds. / [Jo] wins. / 92 − 70 = [22] seconds faster.",
+  "219d72c217": "Quick or long? / A quick job takes *seconds*. | 5 star jumps / take 10 [seconds].",
+  "d8389420ef": "I change to / the *same unit*. / 1 day = 24 hours. | 24 is greater than 20. / 1 day [>] 20 hours.",
+  "ca240cb8a0": "Quick or long? / A grape takes *seconds*. | [Cook dinner] / takes longer.",
+  "61483576ce": "I change to / the *same unit*. / 1 hour = 60 minutes. | 60 minutes is the most. / The longest is [1 hour].",
+  "ca1292b47f": "I change to / the *same unit*. / Minutes. | 1, 60, 100 minutes. / The order is [C], [A], [B].",
+  "f8bd287d9f": "I change to / the *same unit*. / 1 day = 24 hours. | 24 + 24 + 24 = [72]. / 72 is greater than 70. / It is [true].",
+  "6789d96038": "I change to / the *same unit*. / 2 minutes = 120 seconds. | 90, 100, 120 seconds. / The order is [B], [C], [A]."
+ }
+}

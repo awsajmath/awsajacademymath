@@ -1,0 +1,30 @@
+{
+ "slug": "g1-minutes-in-an-hour",
+ "scripts": {
+  "6eba852e67": "9 needs 1 / to *make 10*. / 9 is 1 and 8. | 9 + 1 = 10. / 10 + 8 = [18]. / So 9 + 9 = [18].",
+  "76a4ec6a78": "Minute hand on 12 / means *o'clock*. | The hour hand is on 3. / It is [3] o'clock.",
+  "729937fd1e": "I count in *5s*. / Each count is 5 more. | 20, 25, 30, / [35].",
+  "c3fbc8fa19": "Take away / *tens* like ones. / 6 − 2 = 4. | 6 tens − 2 tens / = [4] tens / = [40].",
+  "88d9f85dd3": "Minute hand on 6 / means *half past*. | The hour hand is past 6. / It is half past [6].",
+  "f7e34552b6": "I count in *5s*. / Each count is 5 more. | 5, 10, 15, / [20].",
+  "5c099e4690": "An *hour* is / much longer / than a minute. | [1 hour] is longer.",
+  "003e308465": "Each number is / *5 minutes*. / 12 fives make 60. | Half an hour / is [30] minutes.",
+  "2fc0ded475": "Each number is / *5 minutes*. | 5, 10, [15], 20, 25, [30]. / 35, 40, [45], 50, 55, [60]. / 1 hour is [60] minutes.",
+  "4234e88653": "*Half* way round / is to the 6. / Half of 60 is 30. | Half an hour / is [30] minutes.",
+  "a12ba4303b": "1 *hour* / is 60 minutes. | 60 + 20 = [80]. / 1 hour 20 minutes / is [80] minutes.",
+  "cd772d54bd": "A *quarter* / of the way round / is to the 3. | 5, 10, 15. / A quarter of an hour / is [15] minutes.",
+  "1cae0dae2a": "*Three quarters* / of the way round / is to the 9. | Three quarters of an hour / is [45] minutes.",
+  "b3892131db": "1 *hour* / is 60 minutes. | 60 + 30 = [90]. / 1 hour 30 minutes / is [90] minutes.",
+  "b3a8f4ae38": "I count / round in *5s*. | 1 hour is [60] minutes, / not 100. / It is [False].",
+  "f4ef0d2de5": "The minute hand / goes *all the way round* / in 1 hour. | 1 hour / is [60] minutes.",
+  "cc266be612": "*Half* of 60 / is 30. | Half an hour / is [30] minutes.",
+  "bafd7744f2": "A *quarter* / of the way round / is to the 3. | A quarter of an hour / is [15] minutes. / I circle [b].",
+  "46937d54f6": "1 *hour* / is 60 minutes. | 60 + 10 = [70]. / 1 hour 10 minutes / is [70] minutes.",
+  "6abf0d8860": "1 *hour* / is 60 minutes. / 85 is 60 and 25. | 85 − 60 = [25]. / 85 minutes is / 1 hour [25] minutes.",
+  "0dbe8d4e13": "1 *hour* / is 60 minutes. | 60 is greater than 50. / 1 hour [>] 50 minutes.",
+  "889d0fdaea": "I change hours / to *minutes* first. | Amir: 60 + 5 = [65]. / 70 is greater than 65. / [Ann] reads for longer.",
+  "b7d57bf386": "*Half* of 60 / is 30. | 1 hour is [60] minutes. / Half of 60 / is [30].",
+  "052e283230": "1 hour is 60 minutes. / A *quarter* is to the 3. | 1 hour: [60] minutes. / A quarter of an hour: / [15] minutes.",
+  "525167e2bb": "1 *hour* / is 60 minutes. | 60 + 15 = [75]. / 1 hour 15 minutes / is [75] minutes."
+ }
+}

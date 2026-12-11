@@ -1,0 +1,30 @@
+{
+ "slug": "g3-efficient-multiplication",
+ "lines": {
+  "1b179282db": "Prerequisite first: 8 + 4 = 12 alone. Then 38 + 54, exchanging 10 ones for 1 ten.",
+  "e2f62ab0d2": "Choice of 2: 60 or 600. Point to the 6 on a place value chart.",
+  "cd1f0d30b0": "Fewer: count the notes only, QR 6. Then add the 2 coins.",
+  "8243e1db1f": "Prerequisite first: count in 5s from 12 to 2 on a clock. Then read the hour.",
+  "55b254a67f": "Smaller: 3 × 10 first, then 8 × 10. Count in 10s.",
+  "8aba503160": "Prerequisite first: double 6 = 12 and double 10 = 20. Then add: 32.",
+  "64b3bd5e15": "Act it out: share 8 counters into 2 equal groups. Count one group.",
+  "5155919982": "Say it first: partition, double, adjust. Show 6 × 8 split two ways; ask, same total?",
+  "eafe074174": "Give the split: 5 × 8 = 40 is written. Student does 1 × 8 and adds.",
+  "7fcedf46fa": "Prerequisite first: 6 × 4 = 24. Then double 24.",
+  "a48cda48e2": "Give the first step: 6 × 10 = 60 is written. Student takes away 2 columns of 6.",
+  "2ab5dcd10d": "Give the split: 5 × 6 = 30 is written. Student does 2 × 6 and adds.",
+  "d90571fed1": "Give the first step: 4 × 10 = 40 is written. Student takes away one 4.",
+  "12288d6730": "Fewer: do Omar's way only: 10 × 5 and 4 × 5. Then check Esther's answer.",
+  "a8759a978d": "Give the first step: half of 12 is 6 and double 5 is 10, written. Student does 6 × 10.",
+  "45878be400": "Give the split: 10 × 4 = 40 is written. Student does 8 × 4 and adds.",
+  "d885c3d372": "Give the first step: 7 × 10 = 70 is written. Student takes away one 7.",
+  "bc51cea8d9": "Fewer: do Ron's way only: 10 × 6 and 5 × 6. Then ask, how many steps did Amir use?",
+  "f972819069": "Smaller: 5 × 9 from 5 × 10 first (50 − 5). Then 15 × 9.",
+  "7e2eac3b6d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e118093486": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c220891088": "Give the first step: double 7 = 14 is written. Student doubles twice more.",
+  "7aa7bf2587": "Act it out: 20 groups of 3, then 1 more group. Ask, add or take away?",
+  "7db8a1455d": "Give the first step: 18 × 10 = 180 is written. Student halves 180.",
+  "fc69035ee9": "Fewer: do halve and double only: 8 × 10. Then say why it is easy."
+ }
+}

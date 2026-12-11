@@ -1,0 +1,28 @@
+{
+ "slug": "k-make-equal-groups-sharing",
+ "scripts": {
+  "149356172a": "The *last number* / tells how many. | There are [7] cubes.",
+  "9fcd82d0e8": "A square has *4 sides*, / all the same length. | The square is / [in the middle].",
+  "272358c28c": "18 comes *later* / when we count. | [18] is greater / than 15.",
+  "4ad7a216b6": "After 69 / I make a *new ten*. | After 69 comes [70].",
+  "21a17c0c8c": "I touch each one *once*. | There are [8] candies.",
+  "83b377beee": "*Equal groups* / have the same number. | 3 and 3 are the same. / I circle [Yes].",
+  "64e3c5e8ae": "4 and the *same again*. | Double 4 is [8].",
+  "0f7010253a": "To *share*, I give 1 / to each group at a time. | 6 cookies on 2 plates. / There are [3] on each plate.",
+  "6f916f931b": "I give *1 to each* plate / at a time. | 8 shared into 2 groups / is [4] in each group.",
+  "d8100f9cfd": "I give *1 to each* group / at a time. | 6 shared into 3 groups / is [2] in each group.",
+  "1c20fa0a2a": "*Equal* means / the same amount. | 3, 2, 3: / not the same. / I circle [No].",
+  "c00c8e75a3": "I give *1 to each* child / at a time. | 10 shared by 5 children / is [2] each.",
+  "076429c154": "I give *1 to each* plate / until none are left. | 12 shared into 2 groups / is [6] in each group.",
+  "7d0e85099d": "I give *1 to each* plate / at a time. | 4 shared into 2 groups / is [2] in each group.",
+  "fd6fc81250": "I give *1 to each* plate / at a time. | 6 shared into 2 groups / is [3] in each group.",
+  "7038b5cca1": "*Equal* means / the same amount. | 2, 2, 2: / all the same. / I circle [Yes].",
+  "45257bd887": "I give *1 to each* group / until none are left. | 12 shared into 3 groups / is [4] in each group.",
+  "0ebd53e9ba": "*Equal groups* / have the same number. | 10 shared into 2 groups / is [5] in each group.",
+  "062bc8f187": "I give *1 to each* group / at a time. | 9 shared into 3 groups / is [3] in each group.",
+  "ee8e8f5fd2": "I give *1 to each* group / at a time. | 8 shared into 4 groups / is [2] in each group. / I circle [a].",
+  "c0bae2f159": "I give *1 to each* box / at a time. | 20 shared into 5 boxes / is [4] in each box.",
+  "4de70c91df": "*Equal* means / the same amount. | 6 and 4 are not equal. / It is [false]. / Equal is [5] in each group.",
+  "a7f5f84c8a": "I give *1 to each* group / until none are left. | 15 shared into 5 groups / is [3] in each group."
+ }
+}

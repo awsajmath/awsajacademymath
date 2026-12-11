@@ -1,0 +1,29 @@
+{
+ "slug": "g1-recognise-equal-groups",
+ "scripts": {
+  "154cd40371": "7 and 3 *make 10*. | 7 + 3 = [10].",
+  "e61c2b406e": "I compare the *tens* first. / 6 tens is greater / than 4 tens. | [64] is greater than 46.",
+  "394e5318ca": "I count in *2s*. / 2 more each time. | 2, 4, 6, [8], [10].",
+  "754bc68fe3": "A *side* is / a straight line. / I count each side once. | It has [5] sides.",
+  "db53f772e3": "I say *one number* / for each counter. | There are [5] counters.",
+  "f9fd886ab1": "I count in *3s*. / 3 more each time. | 3, 6, 9, [12], [15].",
+  "5244448abe": "*Equal* means / the same amount. | 4 and 4 / are the same. / I circle [Yes].",
+  "3301e12c39": "*Equal groups* have / the same number / in each group. | [No]. One group has [2]. / The others have [3].",
+  "dc30ab2578": "*Equal groups* have / the same number / in each group. | One group has [2]. / It is [unequal].",
+  "afb0f7fc05": "Groups first, / then *in each*, / then altogether. | [3] equal groups / of [4]. / [12] altogether.",
+  "52407ec551": "The look does not / change the *number*. | It is [equal]. / [2] in each group.",
+  "0855571eb9": "*Equal groups* have / the same number / in each group. | I draw [3]. / [4] groups of [3].",
+  "65210c1aa1": "I count / *every* group / before I choose. | [C] has [4]. / The others have 5.",
+  "542843e7dd": "First, how many *groups*. / Then how many in each. | It is [2] equal groups / of [5]. / Tiny is [false].",
+  "e7877907b3": "Groups first, / then *in each*. | [4] equal groups. / [2] in each group.",
+  "b77bf7a7ac": "Equal groups let me / count in *5s*. | [3] groups, [5] in each. / 5, 10, 15. / [15] altogether.",
+  "9afe0e636e": "*Equal groups* have / the same number / in each group. | I circle [A] and [C].",
+  "6c3ddb9b00": "Different groups / can make the *same* / number altogether. | 4 groups of 2 is [8]. / 2 groups of 4 is [8]. / It is [true].",
+  "ee1f690035": "Groups first, / then *in each*. | [3] groups, [2] in each. / [6] altogether.",
+  "2dbaf2018c": "*Equal groups* have / the same number / in each group. | I draw [2]. / [5] groups of [2].",
+  "c86a879ad1": "Groups first, / then *in each*. | 2 groups, 4 in each. / I circle [A].",
+  "16934174f5": "Groups first, / then *fill each one*. | [2] circles, [5] in each. / [10] altogether.",
+  "99490d6568": "*Equal groups* have / the same number / in each group. | I circle [No]. / One group has [4]. / The others have 5.",
+  "c5af097971": "The look does not / change the *number*. | It is [equal]. / [3] in each group."
+ }
+}

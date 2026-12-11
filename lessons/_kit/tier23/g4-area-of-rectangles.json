@@ -1,0 +1,30 @@
+{
+ "slug": "g4-area-of-rectangles",
+ "lines": {
+  "82f811f326": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "b286105de6": "Choice of 2: acute or obtuse? Hold a right angle on it first.",
+  "45c510f94a": "Smaller: 0.3 is 3 tenths first. Then 0.7.",
+  "be0ccae100": "Give the split: 30 × 4 = 120 is written. Student finds 6 × 4 and adds.",
+  "63e69f2fad": "Smaller: 1 row of 4 first. Then 2 rows.",
+  "42ed8f7d41": "Give the fact: 6 × 2 = 12 is written. Student doubles it.",
+  "52e242eb9c": "Smaller: 1 row of 5, then 2 rows, then 3 rows. Count in 5s.",
+  "522c35bc1e": "Smaller: 1 row of 6 first, then 2 rows, then 3 rows.",
+  "c4afbe571e": "Give the first step: 1 row is 6 is written. Student counts the rows and multiplies.",
+  "f6f7a035cb": "Prerequisite first: draw the 6 by 4 grid lines. Then say 6 × 4.",
+  "7ba09eb07a": "Give the split: 10 × 4 = 40 is written. Student adds 2 × 4.",
+  "36855e2b4e": "Smaller: 1 row of 7 first, then 2 rows.",
+  "f393e4c3fa": "Pattern first: 8 × 1, 8 × 2, ... count in 8s to 8 × 5.",
+  "e7fdb47c74": "Fewer: area only first, 9 × 3. Then do perimeter.",
+  "2c411fb440": "Choice of 2: show 4 + 3 = 7 and 4 × 3 = 12 with the tiles. Ask, which counts the squares?",
+  "4c2cd8f7f4": "Smaller: 1 row of 4 first. Then 3 rows.",
+  "20cd104db3": "Give the fact: 9 × 2 = 18 is written. Student doubles it.",
+  "f071e7960e": "Fewer: step 1 only, 6 × 6 = 36. Then give 9 × ? = 36 with 36 tiles.",
+  "76ac431127": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c062eade63": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1a8bcf3e2f": "Prerequisite first: draw 2 rows of 5 squares. Then 5 × 2.",
+  "13d62ed9bf": "Prerequisite first: draw 3 rows of 6. Then say 3 × 6.",
+  "4e6242c7c7": "Fewer: area only first, 7 × 5. Then do perimeter.",
+  "e983b90e89": "Fewer: check a) and c) only. Ask, which makes 24?",
+  "653f7aff26": "Smaller: a 3 by 2 rug first. Then 9 by 8."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-represent-numbers-to-10000",
+ "lines": {
+  "ce6e302b04": "Give the first step: 50 + 30 = 80 and 8 + 7 = 15 are written. Student adds 80 + 15.",
+  "4aec0a90b5": "Smaller: half of 4 first, then half of 8, then half of 16. Ask, what do you notice?",
+  "40380211d4": "Pattern first: count in 3s to 18 on fingers: 3, 6, 9, 12, 15, 18. Then say 6 × 3.",
+  "7f0466f9bb": "Smaller: pay QR 1 for 75 dh first: count on to 100, change 25 dh. Then pay QR 2.",
+  "a89accdc37": "Prerequisite first: 10 ones make 1 ten, 10 tens make 100. Then ask, how many hundreds make 1,000?",
+  "7b865ce86b": "Smaller: read a chart with hundreds and tens only first: 410. Then add the ones.",
+  "59be78b16a": "Choice of 2: 0 or 8. Point to the middle place in an H | T | O chart first.",
+  "19d4970490": "Prerequisite first: read a 3-digit chart (235). Then add the thousands place on the left.",
+  "a1b49325bb": "Smaller: 235 on an H | T | O chart first. Then add 3 thousands.",
+  "061212fd43": "Pair it: 2,164 first, then take away the hundred. Ask, what goes in the hundreds place?",
+  "a8ce727a6c": "Choice of 2: 134 or 1,340. Count the places on the chart first: 4 places, 4 digits.",
+  "68f8e19a99": "Smaller: draw 25 first (2 tens, 5 ones). Then add 1 thousand and leave the hundreds empty.",
+  "8de1325145": "Smaller: read the thousands place only: 5 counters is 5,000. Then the next place.",
+  "7c47ea6ee3": "Pair it: 2,314 first, then take away the ten. Ask, what goes in the tens place?",
+  "3fcf241bdd": "Fewer: do 4,271 only. Write each digit in a chart box first.",
+  "815a2c1e39": "Smaller: 652 first (hundreds, tens, ones). Then add 1 thousand.",
+  "afe19ea080": "Pair it: 5,116 first, then take away the hundred. Ask, what goes in the hundreds place?",
+  "f554bdb24e": "Partly done: 3,000 and 600 are written. Student finds the tens and ones rows.",
+  "4f90553dda": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c3682813b7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5b28594f07": "Smaller: 365 first (hundreds, tens, ones). Then add 2 thousands.",
+  "9aea1a09c3": "Smaller: draw 42 first (4 tens, 2 ones). Then add the hundreds and thousands.",
+  "d1cb12a1ee": "Prerequisite first: say 3,250 as thousands, hundreds, tens, ones. Then compare Mo's chart one place at a time.",
+  "ac6d4efb33": "Fewer: do 6,037 only. Write each digit in a chart box, 0 in the empty place.",
+  "12919eec9e": "Fewer: make 1 number only. Give the first card (2); student places the other 3."
+ }
+}

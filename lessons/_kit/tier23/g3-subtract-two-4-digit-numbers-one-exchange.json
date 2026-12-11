@@ -1,0 +1,31 @@
+{
+ "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
+ "lines": {
+  "6876f8e4a8": "Give the fact: 10 × 6 = 60 is written. Student takes away 1 six.",
+  "4ef959be70": "Fewer: count the notes only: QR 2. Then the coins: 50, 60 dh.",
+  "27a79c7ed3": "Choice of 2: 5 sixths or 6 sixths. Ask, which one is all the parts?",
+  "72eb4ce4eb": "Partly done: the ones are done (13, exchange 1 ten). Student does the tens and hundreds.",
+  "8af84bb26d": "Prerequisite first: 17 − 8 = 9 alone. Then 57 − 28.",
+  "ab46bc05b4": "Say it first: count in ones to 10, then say, 10 ones make 1 ten.",
+  "e08d1c3f09": "Say it first: count in tens to 100, then say, 10 tens make 1 hundred.",
+  "0e3edf2512": "Smaller: 24 − 8 first. Exchange 1 ten: 14 − 8 = 6. Then 454 − 182.",
+  "8b86abe338": "Prerequisite first: 15 − 8 = 7 alone. Then 454 − 182, exchange 1 hundred.",
+  "58fda64c53": "Prerequisite first: 12 − 4 = 8 alone. Then 829 − 145.",
+  "fe7a5699cd": "Smaller: 72 − 38 first. Then 472 − 238.",
+  "6d35277fd4": "Fewer: check the ones only: 6 − 5, can I subtract? Then the tens, then the hundreds.",
+  "4b9348deab": "Smaller: 83 − 64 first. Then 583 − 264.",
+  "020b88ceda": "Prerequisite first: 16 − 8 = 8 alone. Then 364 − 82. Ask, how many hundreds are left?",
+  "404f6403fe": "Smaller: 45 − 28 first. Then QR 450 − QR 280.",
+  "256b5e1cb6": "Smaller: 76 − 58 first. Then 476 − 158.",
+  "800d892c20": "Prerequisite first: 12 − 7 = 5 alone. Then 629 − 472.",
+  "840b7dfec9": "Smaller: 35 − 16 first. Then 835 − 416.",
+  "b23a0ff060": "Smaller: 127 − 62 first. Then 527 − 62.",
+  "f9ff884107": "Give the first step: 852 − 226 = 626 is written. Student does 626 − 315.",
+  "cf1fb2f96c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5c27d0fd3e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0be4994835": "Choice of 2: show only 321 and 319. Do 17 − 8 first.",
+  "29d0790431": "Smaller: 36 − 18 first. Then 436 − 218, then say true or false.",
+  "9b8f19e05c": "Choice of 2: is the missing digit 7 or 8? Use ? − 3 = 5.",
+  "bc9f22f09e": "Smaller: 45 − 28 first. Then QR 450 − QR 280."
+ }
+}

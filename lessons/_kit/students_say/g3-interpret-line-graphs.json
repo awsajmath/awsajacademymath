@@ -1,0 +1,29 @@
+{
+ "slug": "g3-interpret-line-graphs",
+ "scripts": {
+  "7c881feff4": "*Multiply* is equal groups. / 6 groups of 4. | 4, 8, 12, 16, 20, 24. / 6 × 4 = [24].",
+  "2babe45753": "I *round* to / the closer ten. / 47 is 3 away from 50. | 47 rounds to [50].",
+  "c928eb1ae5": "1 *fourth* is / 1 of 4 equal parts. | 20 ÷ 4 = [5]. / 1 fourth of 20 / is [5].",
+  "d1e4dc2343": "Ones under ones, / *tens under tens*. | Ones [9], tens [9], / hundreds [4]. / 342 + 157 = [499].",
+  "6e1d5378e7": "I count in *5s*. / Each jump is 5 more. | 5, 10, [15].",
+  "64029a07c6": "The scale goes up / in *2s*. | 2, 4, [6].",
+  "21c18cc694": "I take away / the *tens*. | 3 tens − 2 tens / = 1 ten. / 35 − 20 = [15].",
+  "bc38c77486": "A *line graph* / shows change over time. / Time goes across. | I go [up] from the time / to the line, / then [across] to the scale.",
+  "b3a476c9f4": "I start at the *time*. / Up to the line, / then across. | Halfway between 20 and 30 / is [25]. / It is [25] °C.",
+  "19494c8478": "I start at the *amount*. / Across to the line, / then down. | 35 °C is at / [12] o'clock.",
+  "e98a675d74": "How much warmer / is the *difference*. | 12 o'clock is 35. / 8 o'clock is 20. / 35 − 20 = [15] °C.",
+  "2e3f18eff9": "An *estimate* is a good guess. / Day 5 is between / day 4 and day 6. | Day 4 is 8. / Day 6 is 12. / Day 5 is about [10] cm.",
+  "ed6f68204b": "The scale goes up / in *2s*. | Day 2 is [4] cm, not 3. / I circle [No].",
+  "d32d1ca1c8": "I start at the *amount*. / Across to the line, / then down. | 12 cm is at [day 6]. / I circle [c].",
+  "7b984d3850": "I start at the *time*. / Up to the line, / then across. | 11 o'clock is [30] °C.",
+  "4bb7b07832": "I start at the *time*. / Up to the line, / then across. | Day 3 is [6] cm.",
+  "411596cd24": "How much it grew / is the *difference*. | Day 7 is 14. / Day 1 is 2. / 14 − 2 = [12] cm.",
+  "d507181fad": "The line goes *down*, / so the tree got shorter. | 13 − 7 = [6]. / It went down [6] m. / Maybe a [storm] broke it.",
+  "a391dc4556": "I start at the *time*. / Up to the line, / then across. | Year 2 is [11] m.",
+  "df85c0b390": "I start at the *amount*. / Across to the line, / then down. | 7 m is at [year 4].",
+  "27abfefd39": "The *highest* point / is the hottest. | 35 °C is at / [12] o'clock. / I circle [c].",
+  "2221966357": "I read the graph, / then *check* each sentence. | Year 3 is 13 m: [true]. / Taller every year: [false]. / Year 4 is 7 m: [true].",
+  "c498f6d779": "A *flat* part / means it stays the same. / Across from 25. | It is 25 °C at / [9] and [10] o'clock.",
+  "cddfdecbb0": "Warmer is the *difference*. / Cooler means *take away*. | 35 − 20 = [15] °C warmer. / 35 − 5 = [30] °C now."
+ }
+}

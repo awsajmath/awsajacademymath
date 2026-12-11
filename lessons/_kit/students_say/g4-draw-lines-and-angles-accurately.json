@@ -1,0 +1,30 @@
+{
+ "slug": "g4-draw-lines-and-angles-accurately",
+ "scripts": {
+  "5b1f9146db": "8 sevens is / *double* 4 sevens. / 4 × 7 = 28. | 28 + 28 = [56]. / 8 × 7 = [56].",
+  "0e739ddd59": "An *obtuse* angle / is greater than / a right angle. | The obtuse angle / is [B].",
+  "f6436f2956": "*Perimeter* is / all the way around. / A square has 4 equal sides. | 4 × 5 = [20]. / The perimeter is [20] cm.",
+  "1cb0efb608": "10 ones make 1 ten. / 10 tens make 1 hundred. / I *exchange*. | 6 + 7 = 13. / 5 + 8 + 1 = 14. / 456 + 287 = [743].",
+  "fba1bbce4b": "A *right angle* is 90°. / 100 is greater than 90. | 100° is [bigger] / than a right angle.",
+  "236f02e326": "I read the scale / with *0 on the line*. | The angle is [50°].",
+  "174ecf23de": "The line starts at *0*. / It ends at 6. | The line is [6] cm.",
+  "3a5c336919": "I put the *center* on the vertex. / I count from / the 0 on my line. | The center goes / [at the vertex], / [on the end of the line].",
+  "c7f4003a1f": "I count from / the *0 on the line*. / 50 is less than 90. | 50° is [acute]. / I mark [50] and join.",
+  "3dcc5cc81b": "The vertex is on the right. / I count from / the *0 on the line*. | 100 is greater than 90. / 100° is [obtuse].",
+  "8cd23bf4d7": "Ruler, then *protractor*, / then ruler. | A [5] cm line, / a [70°] angle, / a [3] cm arm.",
+  "3cda129cf5": "I count from / the *0 on the line*. / 40 is less than 90. | I mark [40]. / 40° is [acute].",
+  "1997494b14": "30° is *acute*. / Tiny's angle is wide: / 150°. | Tiny read / [the wrong scale]. / I circle [a].",
+  "6c3d1e88ce": "I count from / the *0 on the line*. / 120 is greater than 90. | I mark [120]. / 120° is [obtuse].",
+  "3a7949a335": "*Acute* is less than 90°. / *Obtuse* is greater than 90°. | 65° is acute: [true]. / 130° less than 90°: [false]. / 90° is right: [true].",
+  "f01bca78df": "I count from / the *0 on the line*. / 60 is less than 90. | I mark [60]. / 60° is [acute].",
+  "e26fa32613": "A *right angle* is 90°. / It is a square corner. | I mark [90]. / It is a [right angle].",
+  "2bba6ee4c1": "*Acute* is less than 90°. / 35 is less than 90. | 35° is [acute].",
+  "7658affaff": "The vertex is on the right. / I count from / the *0 on the line*. | I mark [65]. / 65° is [acute].",
+  "16f5335915": "I count from / the *0 on the line*. / 140, then 5 more. | I mark [145]. / 145° is [obtuse].",
+  "d251d307d7": "Ruler, then *protractor*, / then ruler. | A [6] cm line, / a [50°] angle, / a [4] cm arm.",
+  "47963b5969": "I count from / the *0 on the line*. / 75 is less than 90. | I mark [75]. / 75° is [acute].",
+  "bef1baef56": "*Obtuse* is greater than 90°. / 110 is greater than 90. | 110° is [obtuse].",
+  "87b64dd5d9": "20° is *acute*. / The dot is at 160°. | Omar is [not right]. / The dot must be [near 20].",
+  "4356e4342e": "*Turning* the paper / does not change the angle. | Each angle is [55°]. / Each is [acute]."
+ }
+}

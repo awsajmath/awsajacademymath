@@ -1,0 +1,29 @@
+{
+ "slug": "g1-recognise-a-third",
+ "scripts": {
+  "cceb14110b": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "631e0c805c": "4 tens is 40. / 7 *ones* more. | 4 tens and 7 ones / is [47].",
+  "3babb1f914": "Counting in *10s* / adds 1 ten each time. | 20, 30, [40].",
+  "dba2d01e95": "Subtract *tens* like ones. / 7 − 3 = 4. | 7 tens − 3 tens / = [4] tens / = [40].",
+  "6399a62ca8": "*Equal parts* / are the same size. | The parts / are [not equal]. / I circle [no].",
+  "ee9835db0e": "A *half* is 1 / of 2 equal parts. | 1 half is shaded. / I circle [yes].",
+  "d20713f969": "*Equal parts* / are the same size. | There are [3] / equal parts.",
+  "f396be28f3": "A *third* is 1 / of 3 equal parts. | [No]. The parts / must be [equal].",
+  "c924bcc36e": "A *third* is 1 / of 3 equal parts. | [3] equal parts, / 1 shaded. / It is [1 third].",
+  "ae3329ae98": "A third needs / 3 *equal* parts. | The 3 parts / are not equal. / I circle [No].",
+  "00ae83dccd": "A *third* is 1 / of 3 equal parts. | I color [1] / of the 3 parts.",
+  "23e02394fa": "A third needs / *3* equal parts. | There are [4] equal parts. / It is [1 fourth]. / I circle [No].",
+  "c51eafd067": "I count the *equal parts* / to name them. | 3 equal parts / are [thirds].",
+  "9c4e4bc522": "A *third* is 1 / of 3 equal parts. | I circle [B], / [one third].",
+  "750dc5d330": "A *third* is 1 / of 3 equal parts. | I color [1] / of the 3 parts.",
+  "f04fd3e58b": "A *third* is 1 / of 3 equal parts. | 1 third is shaded. / I circle [yes].",
+  "6016dd6de1": "A third needs / 3 *equal* parts. / 1 is shaded. | I circle [A] and [C].",
+  "fe697469f0": "The whole / is *3 thirds*. | I draw [3] pieces / the same size.",
+  "806789316b": "A *third* is 1 / of 3 equal parts. | I circle [Yes]. / It is [1 third]: [1] over [3].",
+  "9f54067ea8": "A *half* is 1 / of 2 equal parts. | I circle [A], / [one half].",
+  "0d01dd315b": "I count the *equal parts* / to name them. | 4 equal parts / are [fourths].",
+  "722fa80055": "*Equal parts* / are the same size. | I draw [2 lines]: / [3] equal parts. / I color [1].",
+  "fd0be4023e": "More equal parts / means *smaller parts*. | 1 half is [bigger] / than 1 third. / I circle [No].",
+  "1bd158ab28": "A third needs / 3 *equal* parts. | The parts are not equal. / I circle [No]."
+ }
+}

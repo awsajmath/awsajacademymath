@@ -1,0 +1,30 @@
+{
+ "slug": "g3-find-the-rule-in-an-input-output-table",
+ "scripts": {
+  "e93e422b0d": "× 2 is *double*. / Double the tens, / then the ones. | 20 + 4 = 24. / So 12 × 2 = [24].",
+  "dcb1c84791": "*10 more* changes / the tens digit only. | 8 tens become [9] tens. / 10 more than 386 / is [396].",
+  "92931de7c9": "The minute hand on 6 / is *half past*. / 30 minutes. | It is [3:30], / half past [3].",
+  "274ed72e1e": "I *count up* / from 28 to 73. / The jumps are the difference. | 2 + 43 = [45]. / So 73 − 28 = [45].",
+  "0c078d5618": "I *count on* from 8 / to 12. | 8 and [4] more / is 12.",
+  "f57fd6f2fc": "7 needs 3 / to *make 10*. / 5 is 3 and 2. | 7 + 3 = 10. / 10 + 2 = [12].",
+  "58a10d36b7": "4 × 3 is / 4 *groups of* 3. | 3, 6, 9, [12]. / 4 × 3 = [12].",
+  "595bed6e3b": "A *rule* is one change / that works for every input. / I check every pair. | One pair can [fool us]. / The rule must work / for [every pair].",
+  "1c032849c8": "Each input / grows by the same amount. / That is the *rule*. | 2 + 4 = 6. / 3 + 4 = 7. / The rule is [add 4].",
+  "a9b54571e5": "A *rule* must work / for every pair. / 2 + 4 is 6, not 10. | 2 × 5 = 10. / The rule is [multiply by 5].",
+  "c49c088089": "The *rule* tells me / what to do / to each input. | 15 − 3 = [12]. / 20 − 3 = [17].",
+  "22fcb3c017": "Each output is / *10 more* / than its input. | The rule is [add 10]. / 9 + 10 = [19].",
+  "7280787acb": "3 + 4 is 7, not 9. / So I try *multiply*. | 3 × 3 = 9. / The rule is [multiply by 3]. / 6 × 3 = [18].",
+  "412548e65b": "A *rule* must work / for every pair. | 3 + 2 = [5], not 6. / Tiny is [not right]. / The rule is [multiply by 2].",
+  "9c560caf81": "Each table adds / *4 more* chairs. / Chairs = tables × 4. | 3 × 4 = [12] chairs. / 4 × 4 = [16] chairs.",
+  "d217173742": "Each output is / *2 more* than its input. | The rule is [add 2]. / 4 + 2 = [6].",
+  "12e0404723": "The *rule* is add 5. / I add 5 / to each input. | 6 + 5 = [11]. / 8 + 5 = [13].",
+  "a92b578150": "Each output is / *2 less* than its input. | The rule is [subtract 2]. / 7 − 2 = [5].",
+  "9d62162d2f": "3 + 8 is 11, not 15. / So I try *multiply*. | 3 × 5 = 15. / The rule is [multiply by 5]. / 5 × 5 = [25].",
+  "8b1e00193b": "Each output is / *half* its input. / 2 equal groups. | The rule is [divide by 2]. / 12 ÷ 2 = [6].",
+  "cb5bc237bd": "The rule is add 6. / To go back, / I *take away* 6. | 13 − 6 = [7]. / 20 − 6 = [14].",
+  "368a441be5": "A *rule* must work / for every pair. | 4 + 6 = [10], not 16. / Amal is [not right]. / The rule is [multiply by 4].",
+  "08382b68d4": "Each book adds / *QR 3 more*. / Cost = books × 3. | 4 × 3 = [12], QR [12]. / 5 × 3 = [15], QR [15].",
+  "fe2674c73f": "Each output is / *7 more* than its input. | The rule is [add 7]. / 7 + 7 = [14].",
+  "8029a0115b": "2 + 9 is 11, not 20. / So I try *multiply*. | The rule is [multiply by 10]. / 4 × 10 = [40]."
+ }
+}

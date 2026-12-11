@@ -1,0 +1,29 @@
+{
+ "slug": "k-count-objects",
+ "scripts": {
+  "f0dc9a9828": "I touch each star *once*. | There are [5] stars.",
+  "0dd1e98fdc": "A *corner* is where / 2 sides meet. | A triangle has / [3] corners.",
+  "ab94299362": "After 19, 10 ones / make a *new ten*. | 17, 18, 19, / [20].",
+  "aab04157f1": "A rod is *1 ten*. / Tens first, then ones. | 2 tens and 3 ones / is [23].",
+  "32f2c02681": "Numbers go *in order*. | After 8 comes [9].",
+  "14de177e32": "I touch each dot *once*. | There are [5] dots.",
+  "7c207dfd50": "I count from the *first* / to the last. | There are [4] cubes.",
+  "0e1792c282": "*Count* means / 1 number for each. | The *last* number / is the [total].",
+  "984ed12422": "One touch, *one number*. / Start at 1. | The last number is [6], / so 6 in total.",
+  "bce40e6128": "The order does *not change* / the total. | Left or right, / there are [4] apples.",
+  "380b2ecae6": "1 to 5 are done. / I *go on*: 6, 7, 8. | The last number is [8], / so 8 in total.",
+  "089a4539bb": "I start counting / at *1*, not 0. | There are [7] apples. / Tiny is [false].",
+  "01c3854c28": "*Top row*, then bottom row. / 1 space is empty. | There are [9] counters.",
+  "93da565352": "I touch each crayon *once*. | There are [8] crayons. / I write [8].",
+  "e8f1232bb3": "I count the *cars*, / not the spaces. | There are [9] cars. / Noor is [false].",
+  "948255a922": "One touch, *one number*. | There are [5] balls.",
+  "e0dd5bad43": "*Top row*, then go on / with the bottom row. | There are [7] bears.",
+  "88b105c36c": "The *last number* / is the total. | There are [7] crayons / in total.",
+  "0e415d59d9": "Every space / has a counter. / A *full* ten frame is 10. | There are [10] counters.",
+  "11a777172e": "One touch, *one number*. | There are [8] frogs.",
+  "cbe26afbc9": "I draw *1 for each* number. / I stop at 6. | I drew [6] counters.",
+  "bd4aede4eb": "I count *each group*. | A is [6], B is [7], / C is [8]. / I circle [B].",
+  "78c808165d": "This frame has / only *8 spaces*. / I count to check. | There are [8] cars. / Rami is [false].",
+  "6c7cb4b5e0": "I count the *counters*, / not the spaces. | There are [9] counters."
+ }
+}

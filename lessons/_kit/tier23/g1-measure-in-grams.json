@@ -1,0 +1,30 @@
+{
+ "slug": "g1-measure-in-grams",
+ "lines": {
+  "b83beaff59": "Give the split: 5 is 2 and 3 is written. Student does 8 + 2, then 10 + 3.",
+  "a8c98b6013": "Point: point to the side that is down. Say down is heavier, then name it.",
+  "b003a8e1d0": "Prerequisite first: compare 4 and 5. Then 4 tens and 5 tens: 45 and 54.",
+  "71f1f11326": "Give the first step: ones 6 + 2 = 8 is written. Student adds the tens, 3 + 2.",
+  "7c47408a7f": "Point: point to the side that is up. Say up is lighter, then name it.",
+  "ccee0b4f36": "Prerequisite first: 5 + 2 = 7. Then say it as tens: 5 tens + 2 tens.",
+  "d20ea9ee34": "Pattern first: say 2, 4, 6, 8 with claps. Then 10, 12, 14, what next?",
+  "702e4f2e38": "Act it out: hold a 1 g paper clip and say gram. Then read the 12 g mass.",
+  "598afeda27": "Smaller: add 10 + 2 first (12). Then add the 1.",
+  "0884517c2f": "Prerequisite first: count in 2s from 20: 22, 24. Then find 20 on the dial and count 1 mark.",
+  "d2d4679436": "Prerequisite first: halfway between 0 and 10 is 5. Then 50 and 60.",
+  "8947063bf7": "Give the first step: 50 + 20 = 70 is written. Student adds the 5.",
+  "4afe9002e5": "Pattern first: count in 2s from 30: 32, 34, 36. Then count the marks on the dial.",
+  "7c040a4f48": "Fewer: read A only (40 g). Then read B and ask, which is more?",
+  "528aa7f587": "Give the first step: 10 is circled on the dial. Student counts 12, 14, then says true or false.",
+  "6fc23cef38": "Prerequisite first: 1 + 1 = 2, so 1 ten + 1 ten = 2 tens. Then 10 + 10.",
+  "aef88cbdd2": "Pattern first: count in 2s from 40: 42, 44, 46. Then count the 3 marks.",
+  "6838cdcd03": "Fewer: compare A and C only (58 g, 38 g). Then add B.",
+  "98685755c7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e85dfc2a9d": "Point: point along the pointer to its number. Say the number, then g.",
+  "c3725bbd82": "Choice of 2: 1 g or 100 g only. Hold a paper clip: is it very light?",
+  "59f3237d46": "Give the first step: 50 + 10 = 60 is written. Student adds 2 and 1.",
+  "8a3121e823": "Choice of 2: 60 g or 65 g only. Say halfway between 60 and 70 first.",
+  "e447b55cb4": "Act it out: show a big cube and a small cube. Ask, same size? Then hold a 1 g clip.",
+  "d5bf013dcd": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

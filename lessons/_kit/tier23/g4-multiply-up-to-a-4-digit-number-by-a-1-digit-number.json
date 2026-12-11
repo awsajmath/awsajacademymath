@@ -1,0 +1,30 @@
+{
+ "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+ "lines": {
+  "1c80f8a3f6": "Give the fact: 4 × 6 = 24. Student doubles it for 8 × 6.",
+  "018433e2bd": "Give the split: 56 is 50 and 6 is written. Student does 50 × 3 and 6 × 3, then adds.",
+  "5b89f91965": "Smaller: 605 = 600 + 5 first. Ask, where are the tens? Then 34,605.",
+  "f12b0717b7": "Smaller: 26 + 18 first (1 exchange). Then 526 + 318.",
+  "bdcd50e595": "Smaller: 43 × 3 first (exchange 12 tens). Then 243 × 3.",
+  "23146ff144": "Prerequisite first: 10 ones = 1 ten. Then 10 tens = ? hundred.",
+  "10a0571fe2": "Prerequisite first: 4 × 2 = 8. Then 4 × 2 hundreds = 8 hundreds.",
+  "f30b3fa889": "Smaller: 4 × 5 = 20 ones first. Ask, how many tens is 20 ones? Then 3,504 × 5.",
+  "f8d4948f7b": "Smaller: 32 × 2 first (no exchange). Then 4,232 × 2.",
+  "885af95123": "Smaller: 14 × 3 first (12 ones, 1 exchange). Then 2,114 × 3.",
+  "6ddb24e1ea": "Partly done: the ones (20 ones: write 0, exchange 2 tens) are written. Student does the other columns.",
+  "7bec130293": "Smaller: 420 × 4 first. Then 2,420 × 4.",
+  "07a72b236a": "Smaller: 3 rows of 13 first: 9 ones, 3 tens. Then 3 rows of 2,213.",
+  "57de6435e3": "Give the first step: the estimate 1,400 × 4 = 5,600 is written. Ask, can 416,128 be right?",
+  "f8d70e4b0e": "Smaller: 93 × 4 first (2 exchanges). Then 5,193 × 4.",
+  "1b31cbfd2b": "Smaller: 26 × 3 first (1 exchange). Then 3,126 × 3.",
+  "1a3770e3f5": "Partly done: the ones (10 ones: write 0, exchange 1 ten) are written. Student does the other columns.",
+  "7d41edddc5": "Give the first step: 4,812 is about 5,000. Student does 5,000 × 2.",
+  "bfa6e4815c": "Smaller: 72 × 6 first (432). Then 872 × 6.",
+  "5f8b6e1b7b": "Give the first step: 1,265 × 3 = 3,795 is written. Student finds 5,000 − 3,795.",
+  "6b81d7f827": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ff9fb0b73e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d61c83ba43": "Smaller: 132 × 6 first (792). Then 4,132 × 6.",
+  "9ad73cb115": "Smaller: 2 matches first: 2,214 × 2 = 4,428. Then 4 matches.",
+  "0bc6103764": "Pattern first: 5 × 2 = 10, 5 × 1 = 5, 5 × 0 = 0. Then 7,423 × 0."
+ }
+}

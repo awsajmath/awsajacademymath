@@ -1,0 +1,30 @@
+{
+ "slug": "g2-use-am-and-pm",
+ "scripts": {
+  "3b819333f4": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, [15]. / 5 × 3 = [15].",
+  "f2faadb51c": "A foot ruler / has *12 inches*. | 1 foot = [12] inches.",
+  "84e781a85a": "*Tens* with tens, / ones with ones. | 40 + 30 = [70]. / 6 + 7 = [13]. / 70 + 13 = [83].",
+  "3dc999d068": "The long hand / counts *minutes* in 5s. | The short hand is past [4]. / The long hand is on 7: [35]. / It is [4:35].",
+  "7ad812c889": "The long hand / counts *minutes* in 5s. | The short hand is past [3]. / The long hand is on 2: [10]. / It is [3:10].",
+  "2a593139b7": "The hour hand / goes round *2 times* / in 1 day. | 12 + 12 = [24]. / 1 day is [24] hours.",
+  "583a433f9f": "*Morning* is / before noon. | I [eat breakfast] / in the morning.",
+  "f4a84f7ee3": "Before noon is *a.m.* / After noon is *p.m.* | After noon / is [p.m.]",
+  "e0d62766e0": "Before noon is *a.m.* / The sun is up: morning. | It is 7:00 [a.m.]",
+  "87c55ac99a": "After noon is *p.m.* / School ends / in the afternoon. | It is 3:10 [p.m.]",
+  "50ebc059bd": "*a.m.* comes first / in the day, / then p.m. | [10:00 a.m.], / [2:00 p.m.], / [8:00 p.m.]",
+  "781c19d027": "Before noon is *a.m.* / Night after midnight / is a.m. | It is 1:45 [a.m.]",
+  "5cdc57feaf": "All are a.m. / I compare the *hours*. | 6 is the earliest. / I circle [b], [6:18 a.m.]",
+  "44587a247d": "12:15 p.m. is / *just after noon*. | 12:15 p.m. is [earlier] / than 4:00 p.m. / Tiny is [false].",
+  "6918b56bfa": "The long hand / counts *minutes* in 5s. | The long hand is on [8]. / The short hand is / between [7] and [8].",
+  "0028a075ab": "After noon is *p.m.* / 12:30 is just after noon. | Lunch is 12:30 [p.m.]",
+  "a0546af680": "After noon is *p.m.* / Bed time is evening. | Noor goes to bed / at 8:15 [p.m.]",
+  "17bb26c594": "Before noon is *a.m.* / School starts / in the morning. | School starts / at 7:30 [a.m.]",
+  "1515e18d57": "All are p.m. / I compare the *hours*. | 10 is the latest. / I circle [c], [10:11 p.m.]",
+  "be3a1bf754": "*a.m.* comes first / in the day, / then p.m. | [7:15 a.m.], / [12:10 p.m.], / [10:04 p.m.]",
+  "b62e90f803": "Before noon is *a.m.* / Breakfast is in the morning. | Breakfast is / at 8:00 [a.m.]",
+  "782ac2ad76": "*12 midnight* / starts the day. | 12:13 a.m. is / the [earliest]. / I circle [a].",
+  "b7c60d0736": "The long hand / counts *minutes* in 5s. / Morning is a.m. | The long hand is on 5: [25]. / It is [9:25] [a.m.]",
+  "37b4eb39bc": "*a.m.* is / before noon. | a.m. is [before] noon. / 3:00 a.m. is / in the [night].",
+  "44ba2c2c6a": "*a.m.* comes / before p.m. | [10:00 a.m.] / is earlier."
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "pk-verbal-counting-beyond-20",
+ "scripts": {
+  "541d751ac5": "A full row / is *5*. | 5, 6, 7, 8, 9. / [9] counters.",
+  "903572f8e4": "A *square* / has 4 sides. | I circle / [the square].",
+  "0fd48900b5": "I line up / the *ends*. | The [red ribbon] / is longer.",
+  "b34e58eba3": "*10 and 6* / make 16. | 11, 12, 13, / 14, 15, 16. / I circle [16].",
+  "2e5693fe13": "*1 number* / for each fish. | [17] fish. / I circle [17].",
+  "0db1fb8125": "After 19 / is a *new ten*. | 16, 17, 18, 19, / [20].",
+  "55be60e692": "After 20 / we *keep counting*. | 20, 21, 22, / [23].",
+  "1885f977d2": "After 20 / we *keep counting*. | 20, 21, 22, / up to 27. / [27] fish.",
+  "908dae1fbd": "The last number / tells *how many*. | There are / [18] crabs.",
+  "22b2f8a664": "20 are counted. / I *count on*. | 21, 22, 23. / [23] crabs.",
+  "b54b828f31": "After 20 / comes *21*. | 20, / [21].",
+  "24109eaeec": "The *next number* / is 1 more. | 22, / [23].",
+  "c0e4dbdd40": "I *start* / at 23. | 23, 24, 25, 26, / 27, 28, 29, / [30].",
+  "d6a4733ef7": "*Count back*. / Each number / is 1 less. | 25, 24, 23, / 22, 21, / [20].",
+  "7ad8fe15cf": "After 20 / we *keep counting*. | 20, 21, / [22]. / I circle [22].",
+  "00cc03654a": "After 20 / we *keep counting*. | 20, 21, 22, / 23, 24, / [25].",
+  "e6ae9f5a98": "After 20 / we *keep counting*. | 24, / [25].",
+  "8fe9d397f9": "After 20 / we *keep counting*. | 21, 22, 23, / [24]. / I circle [24].",
+  "405b34b1b0": "Each step / is *1 more*. | 23, 24, 25, 26, / [27].",
+  "e32e9bef6c": "The gap / is the *next number*. | 22, 23, 24, / [25]."
+ }
+}

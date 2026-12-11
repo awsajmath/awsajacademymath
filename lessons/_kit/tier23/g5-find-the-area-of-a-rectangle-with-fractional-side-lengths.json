@@ -1,0 +1,30 @@
+{
+ "slug": "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
+ "lines": {
+  "626dd84ec2": "Give the split: 8 is 5 and 3 is written. Student does 5 × 6 and 3 × 6.",
+  "d5ce2d672a": "Smaller: 3 sixths − 1 sixth first. Then 5 sixths − 2 sixths.",
+  "6dd3f3afc3": "Smaller: 206 − 158 first, with 2 exchanges. Then 4,206 − 1,358.",
+  "4e537bc46f": "Give the first step: 5 + 3 = 8 is written. Student does 8 × 2.",
+  "c5a5dec01e": "Smaller: a 2 cm by 3 cm rectangle first. Then 4 cm by 3 cm.",
+  "d824d3216f": "Prerequisite first: 2 × 3 = 6 parts in the square. Then 1 × 1 = 1 is shaded.",
+  "e7915cf180": "Give the first step: 4 × 5 = 20 parts is written. Student does 3 × 2.",
+  "a8462e8269": "Smaller: 1 half × 1 half first (4 parts). Then 3 fourths × 2 thirds.",
+  "4afbb69e22": "Prerequisite first: count the 6 parts in the unit square. Then count the shaded part.",
+  "b7434f4c9a": "Smaller: 1 fourth × 1 third first (1 of 12 parts). Then 3 fourths × 2 thirds.",
+  "292930be54": "Prerequisite first: 1 and 1 half = 3 halves. Then count the parts in 1 unit square: 6.",
+  "a7c2000334": "Smaller: 1 third × 1 half first (1 of 6 parts). Then 2 thirds × 1 half.",
+  "e232bcb345": "Smaller: 1 fifth × 1 half first (1 of 10 parts). Then 3 fifths × 1 half.",
+  "0ee195c553": "Smaller: 1 fourth × 1 half first (1 eighth). Then 3 fourths × 1 half.",
+  "832cd1bf70": "Prerequisite first: 1 and 1 fourth = 5 fourths. Then 5 fourths × 1 half.",
+  "50f035f62e": "Prerequisite first: 2 × 4 = 8 parts in the square. Then count the shaded part.",
+  "1b1ff144f7": "Smaller: 1 third × 1 third first (1 ninth). Then 2 thirds × 1 third.",
+  "10ba218d6b": "Smaller: 1 fifth × 1 half first (1 tenth). Then 2 fifths × 1 half.",
+  "73ee9524c2": "Prerequisite first: 1 and 1 half = 3 halves. Then 3 halves × 1 half.",
+  "66f443a5f5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b8439cd26c": "Smaller: 1 fourth × 1 half first (1 eighth). Then 3 fourths × 1 half.",
+  "81864d7490": "Smaller: 1 fourth × 1 fourth first (1 sixteenth). Then 3 fourths × 3 fourths.",
+  "6ac4b77f83": "Give the first step: 5 × 3 = 15 parts is written. Student does 4 × 2.",
+  "74bf7e472b": "Fewer: find A only (1 half × 1 half). Then ask, is B 1 fourth × 1 the same?",
+  "7fd44d9ade": "Smaller: 1 fifth × 1 half first (1 tenth). Then 3 fifths × 1 half."
+ }
+}

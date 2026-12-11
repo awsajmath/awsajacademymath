@@ -1,0 +1,31 @@
+{
+ "slug": "k-partition-into-tens-and-ones",
+ "scripts": {
+  "bb04ed4c25": "The *last number* / tells how many. | There are [6] apples.",
+  "7cf47abad6": "10 ones make / *1 new ten*. | After 19 / comes [20].",
+  "f2db0bb2ce": "A quarter turn goes / *1 fourth* / of the way round. | It is a [quarter turn].",
+  "6dba456f36": "4 and 3 *make 7*. | 4 + 3 = [7].",
+  "5eabbf8b75": "A quarter turn goes / *1 fourth* / of the way round. | It is a [quarter turn].",
+  "e0650764f0": "A rod is *1 ten*. / 10, 20, / then count on. | 21, 22, 23, 24. / 2 tens and 4 ones / is [24].",
+  "26a8ed7ac8": "The *whole* is 10. / One part is 6. | 6 and [4] / make 10.",
+  "dfce7a8c66": "10 ones make *1 ten*. / A rod is 1 ten. | There are [10] ones / in 1 ten.",
+  "2091160179": "A rod is 1 ten. / 4 rods make *40*, / not 4. | Partition means / [split into parts].",
+  "c73667ef6f": "A rod is *1 ten*. / 4 rods make 40. | 47 is [40] / and [7].",
+  "9201070f78": "30 is the *tens* part. / 1 is the ones part. | 30 and 1 / make [31].",
+  "0c9f3cfbf0": "2 rods / make *20*. | 26 is 20 / and [6].",
+  "254e972891": "A *teen number* / is 1 ten and some ones. | 1 rod is [1] ten. / 6 cubes are [6] ones. / That is [16].",
+  "b345ceebda": "3 tens is *30*. / 5 ones is 5. | 35 is [30] / and [5].",
+  "d2f60ae67b": "3 tens is *30*, / not 3. | 32 is [30] and [2]. / It is [false].",
+  "3e13c113b9": "5 tens is *50*. / There are no ones. | 50 is [50] / and [0].",
+  "4933e09c3f": "2 tens is *20*. / 8 ones is 8. | 28 is [20] / and [8].",
+  "c975cdd763": "3 tens is *30*. / 5 ones is 5. | 35 is [30] and [5]. / [3] tens and [5] ones.",
+  "e00e365e82": "4 tens is *40*. / 1 one is 1. | 41 is [40] / and [1].",
+  "ae3ec36e5e": "3 tens is *30*. / 4 ones is 4. | 34 is [30] / and [4].",
+  "3544b03ca0": "A rod is *1 ten*. / A cube is 1 one. | [1] ten and [4] ones / is [14].",
+  "98b42643c6": "23 is 2 tens, 3 ones. / 20 is the *tens* part. | 23 is 20 / and [3].",
+  "625457da2a": "36 is 3 tens, 6 ones. / 3 tens is *30*. | 36 is [30] and [6]. / I circle [b].",
+  "ea2278d248": "2 tens is *20*, / not 2. | 28 is [20] and [8]. / [Rami] is right.",
+  "94396242ff": "30 is the *tens* part. | 30 and 4 / make [34].",
+  "e3dcf53b1d": "26 is 2 *tens* / and 6 ones. | I draw [2] rods / and [6] cubes. / 26 is [20] and [6]."
+ }
+}

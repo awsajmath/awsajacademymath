@@ -1,0 +1,28 @@
+{
+ "slug": "k-recognise-a-half-of-a-quantity",
+ "scripts": {
+  "ab21be8873": "The *last number* / tells how many. | There are [5] cubes.",
+  "a4c29ea553": "A *triangle* has / 3 sides and 3 corners. | The triangle is / [on the right].",
+  "a041662ed3": "21 has *2 tens*. / 12 has 1 ten. | [21] is greater / than 12.",
+  "2be2d950c5": "*Double* means / the same again. | 4 and 4 / make [8].",
+  "8e9b8c3f5d": "I touch each apple *once*. | There are [5] apples.",
+  "11e5c52e2e": "*Equal* means / the same amount. | 3 and 2 / are [not equal]. / I circle [No].",
+  "7b0ddbd756": "Each ring / is *1 group*. | There are [2] groups.",
+  "980b7833ce": "6 is 3 and 3: / 2 *equal* groups. / 2 and 4 are not halves. | Half means / [1 of 2 equal groups].",
+  "be58afd7a8": "3 and 3 / are *equal*. | Each group is / half of [6]. / I circle [Yes].",
+  "1da92c732e": "Halves are / 2 *equal* groups. | 2 and 4 / are [not equal]. / I circle [No].",
+  "9239172c63": "Halves are / 2 *equal* groups. | B has [3] and [3]. / I circle [B].",
+  "5f4b1e49ca": "Halves are / 2 *equal* groups. | [4] circled, [4] not. / I circle [Yes].",
+  "e895c5f97a": "Halves are / 2 *equal* groups. | 2 and 3 / are [not equal]. / I circle [No].",
+  "50f9232463": "Halves are / 2 *equal* groups. | 2 and 2 / are [equal]. / I circle [Yes].",
+  "137f2c35b9": "Halves are / 2 *equal* groups. | 1 and 3 / are [not equal]. / I circle [No].",
+  "a40e417067": "4 and 4 are *equal*. / Each plate is half. | 4 and 4 / make [8].",
+  "c4ad5dd12c": "Halves are / 2 *equal* groups. | A has [4] and [4]. / I circle [A].",
+  "59f52456dd": "Halves are / 2 *equal* groups. | [5] circled, [5] not. / I circle [Yes].",
+  "e696e11341": "Halves are / 2 *equal* groups. | [4] and [2] / are not equal. / I circle [No].",
+  "2047b16b5d": "Halves are / 2 *equal* groups. | 6 and 6 / are [equal]. / I circle [Yes].",
+  "5c1c8cfc3f": "Halves are / 2 *equal* groups. | 3 and 4 / are [not equal]. / I circle [No].",
+  "96a9905cee": "Half of 10 / is 2 *equal* groups. | I circle [5]. / [5] are left.",
+  "cd6ac9df2b": "Halves are / 2 *equal* groups. | 5 and 2 / are [not equal]. / I circle [No]."
+ }
+}

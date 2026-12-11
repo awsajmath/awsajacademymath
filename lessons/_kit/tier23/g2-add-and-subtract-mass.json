@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-and-subtract-mass",
+ "lines": {
+  "e082b289d1": "Prerequisite first: 4 + 3 = 7. Then say it in tens: 4 tens + 3 tens.",
+  "ca5e2e7031": "Prerequisite first: count in 100s to 600 aloud. Then point along the dial to the pointer.",
+  "7fce6fe82a": "Say it first: the class says 1 hour is 60 minutes. Then the student writes 60.",
+  "81c5e4c0af": "Prerequisite first: count in 5s: 5, 10. Then 3 groups of 5.",
+  "a72cc07c52": "Prerequisite first: 1 + 9 = 10. Then 1 hundred + 9 hundreds = 10 hundreds.",
+  "5ec9228c79": "Smaller: the difference between 4 and 7 first (3). Then 400 and 700.",
+  "98aaac6dee": "Pair it: 1 L = 1,000 mL is shown. Then 1 kg = ? g.",
+  "add7f8eaa8": "Prerequisite first: sort cards into a kg pile and a g pile. Then add the kg pile only.",
+  "2190b1bd2f": "Fewer: add the kg only, 1 kg + 2 kg. Then add the g.",
+  "44500a220b": "Smaller: the difference between 4 and 7 first (3). Then 400 g and 700 g.",
+  "10758ecc61": "Prerequisite first: 5 − 2 = 3. Then 500 − 200.",
+  "2f18d7484f": "Smaller: 400 g + 300 g first. Then 450 g + 300 g.",
+  "1f643202c6": "Fewer: subtract the kg only, 2 kg − 1 kg. Then the g.",
+  "63dc51c411": "Prerequisite first: 7 + 3 = 10, so 700 + 300 = 1,000. Say: 1,000 g is 1 kg.",
+  "de294eb12e": "Prerequisite first: 3 + 5 = 8. Then 3 hundreds + 5 hundreds.",
+  "dfb84d24a7": "Fewer: add 2 masses first, 4 kg + 2 kg. Then add 1 kg.",
+  "50cf5e6506": "Fewer: add the kg only, 1 kg + 5 kg. Then the g.",
+  "ba0e5a94d6": "Fewer: do step 1 only, add the 2 boxes. Then give 3 kg 700 g and take away 500 g.",
+  "c99a3a75ec": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d0a1013038": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f4045ab7e9": "Prerequisite first: 14 − 6 = 8 and 15 − 9 = 6. Then 164 − 96 in columns.",
+  "3f9b93a0e1": "Fewer: subtract the kg only, 15 − 11. Then the g.",
+  "b877eaafb6": "Choice of 2: show only 4 kg 800 g and 2 kg 400 g. Ask, add or take away?",
+  "855c6fb2c5": "Prerequisite first: 10 − 4 = 6, so 1,000 − 400 = 600. Then 1 kg − 400 g."
+ }
+}

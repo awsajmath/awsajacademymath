@@ -1,0 +1,29 @@
+{
+ "slug": "g2-measure-perimeter",
+ "scripts": {
+  "ed214b03e6": "*Double* 7 / is 7 + 7. / 7 and 3 make 10. | 7 + 7 = [14].",
+  "415a551808": "Same unit, cm, / so I *add*. / Add 2 tens to 36. | 36 + 20 = [56]. / It is [56] cm.",
+  "a8743b3f56": "Counting in 5s: / each number is *5 more*. | 5, 10, 15, [20].",
+  "f30c94999c": "The *ones digit* / tells odd or even. / 3 is odd. | 63 is [odd].",
+  "53718ca015": "A square has / 4 *equal sides*. | A square has [4] sides.",
+  "d5ce66f3c3": "*Double* 22 is 22 + 22. / Tens and tens, ones and ones. | 20 + 20 = 40. / 22 + 22 = [44].",
+  "2c612bfae0": "The length is / the space from *0* / to the end. | I start at [0].",
+  "65dbbabf6f": "*Perimeter* is all the sides / added together. / 0 sits on the corner. | 6 + 4 + 6 + 4 / = [20]. / The perimeter is [20] cm.",
+  "08bc7fa650": "*Opposite sides* are equal. / I add all 4 sides. | 6 + 4 + 6 + 4 / = [20]. / The perimeter is [20] cm.",
+  "812fedbeff": "The marks show / 4 *equal sides*. / Each side is 6 m. | 6, 12, 18, 24. / The perimeter is [24] m.",
+  "828abe4496": "*Perimeter* is all the sides / added together. | 5 + 3 + 5 + 3 / = [16]. / The perimeter is [16] cm.",
+  "da6c9cba5a": "I start at *0* / on the corner. / I add all 4 sides. | Each side is about [8] cm. / 8 + 8 + 8 + 8 / = about [32] cm.",
+  "a95f2bfe7c": "In a rectangle, / *opposite sides* are equal. | 8 and 6 are not equal. / Tiny is [not right].",
+  "4b4197ecae": "A square has / 4 *equal sides*. | 4 + 4 + 4 + 4 / = [16]. / I circle [c], [16] cm.",
+  "878d21fbe0": "*Opposite sides* are equal. / I add all 4 sides. | 4 + 2 + 4 + 2 / = [12]. / The perimeter is [12] cm.",
+  "4456a1d2e1": "The 2 sides I do not see / are the *same*. | 8 + 5 + 8 + 5 / = [26]. / The perimeter is [26] cm.",
+  "eeb9a664f5": "A square has / 4 *equal sides*. / 4 sides make 12. | 3 + 3 + 3 + 3 / = [12]. / Each side is [3] cm.",
+  "709f2e927c": "*Opposite sides* are equal. / I add all 4 sides. | 5 + 2 + 5 + 2 / = [14]. / The perimeter is [14] cm.",
+  "7693b29c3b": "A square has / 4 *equal sides*. / 4 sides make 16. | 4 + 4 + 4 + 4 / = 16. / Each side is [4] cm.",
+  "d949899e0b": "A square has / 4 *equal sides*. / Each side is 3 cm. | 3 + 3 + 3 + 3 / = [12]. / The perimeter is [12] cm.",
+  "8f82d4f9ea": "I add the *same numbers* first. | 7 + 7 = [14]. / 3 + 3 = [6]. / 14 + 6 = [20].",
+  "54c39f949b": "I start at *0*. / Perimeter is length + width / + length + width. | I measure 2 sides. / I add [all 4] sides.",
+  "e0f1460b13": "I label *every side*, / then add. | The square is [20] cm: [true]. / The rectangle is [16] cm, / not 8: [false].",
+  "cf2475f535": "Length + width / *must be 6*. / 6 + 6 = 12. | 1 and [5], / 2 and [4]. / 3 and 3 is a [square]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+ "scripts": {
+  "0a3d759b38": "3 × 8 means / 3 equal *groups* of 8. | 8, 16, 24. / 3 × 8 = [24].",
+  "02a223856f": "*Divide* finds / how many groups of 4. | 28 ÷ 4 = [7]. / They need [7] cars.",
+  "6d9415ca9d": "I compare from / the *greatest place*. / 0 tens is less than 3 tens. | 4,503 is [less] than 4,530. / 4,503 [<] 4,530.",
+  "10a3b1560c": "A *common multiple* / is in both / times tables. | 3, 6, 9, 12. / 4, 8, 12. / I circle [12].",
+  "f670353865": "A *non-unit* fraction / has more than 1 / on top. | I circle [3 fifths] / and [5 sixths].",
+  "fff2d2b008": "*Equivalent* means / the same amount. | 1 half = [2] fourths.",
+  "51785cb924": "*Divide* undoes multiply. | 3 × 3 = [9]. / 25 ÷ 5 = [5].",
+  "c2d0b39c4a": "*Whatever* I do / to the top, / I do to the bottom. | × 2 top and bottom. / 3 fifths = [6] tenths.",
+  "89d99da9ff": "Each fourth / splits into 2. / *Same amount*, more parts. | 2 fourths = [4] eighths.",
+  "9f59f49b11": "Each third / splits into *2 sixths*. | 2 thirds = [4] sixths.",
+  "44ddd264ec": "I multiply / top and bottom / by the *same number*. | 3 × 3 = [9]. / 5 × 3 = [15]. / 3 fifths = [9] fifteenths.",
+  "e1fd7916ab": "Each fifth / splits into 2. / *Same amount*, more parts. | 2 fifths = [4] tenths.",
+  "017b03c2ad": "Each fourth / is *3 small parts*. | I shade [9] parts. / 3 fourths = [9] twelfths.",
+  "1791c771c6": "I divide / top and bottom / by the *same number*. | 18 ÷ 3 = [6]. / 21 ÷ 3 = [7]. / 18 twenty-firsts = [6] sevenths.",
+  "a4be47b475": "I find / the *multiplier* first: / × 2, then × 6. | 3 sevenths = 6 [fourteenths]. / 5 eighths = [30] forty-eighths.",
+  "0fb3737e23": "Each third / splits into 3. / *Same amount*, more parts. | 2 thirds = [6] ninths.",
+  "005f5469ee": "Each fifth / splits into 2. / *Same amount*, more parts. | 4 fifths = [8] tenths.",
+  "0898945a8f": "Each fifth / splits into *3 steps*. | 2 fifths = [6] fifteenths.",
+  "e66e71e8d5": "I find / the *multiplier* first. / 7 × 3 = 21. | 4 × 3 = [12]. / 4 sevenths = [12] twenty-firsts.",
+  "684b327a57": "I find / the *multiplier* first. / Both are × 3. | 4 fifths = 12 [fifteenths]. / 7 ninths = 21 [twenty-sevenths].",
+  "cc26aca597": "I check / *both* arrows / use the same number. | 6 ninths = [2] thirds / = [12] eighteenths. / I circle [12 eighteenths] and [2 thirds].",
+  "33a4ef452f": "*Whatever* I do / to the top, / I do to the bottom. | 3 fourths = [6] eighths. / 4 ninths = 20 [forty-fifths].",
+  "4aeb13201d": "I multiply / top and bottom / by the *same number*. | × 2: [8] fourteenths. / × 3: [12] twenty-firsts. / × 4: [16] twenty-eighths.",
+  "1bcebc6a3c": "I check / *both* arrows. | 2 × 5 = 10, / 7 × 5 = [35], not 30. / [No]. 2 sevenths = 10 [thirty-fifths].",
+  "3cc8425a66": "I *multiply or divide*, / not add. | 8 twelfths = [2] thirds. / 10 fourteenths = [5] sevenths. / Tiny is [not] right."
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "slug": "g1-missing-number-problems",
+ "lines": {
+  "f5680e670e": "Give the split: 6 is 4 and 2 is written. Student does 6 + 4, then 10 + 2.",
+  "bcb14f633b": "Prerequisite first: compare 3 and 5. Then 3 tens and 5 tens: 35 and 53.",
+  "dc4e203159": "Prerequisite first: 7 − 2 = 5. Then say it as tens: 7 tens − 2 tens.",
+  "de5dbb3554": "Smaller: 1 ten and 2 ones first (12). Then 1 ten and 6 ones.",
+  "f016edd981": "Smaller: the missing part of 4 with 3 first (1). Then 7 with 3.",
+  "1e32babb55": "Give the split: 7 is 4 and 3 is written. Student does 14 − 4, then 10 − 3.",
+  "8b40364f26": "Fewer: work out 10 + 6 only (16). Then 12 + 4. Ask, the same?",
+  "1718976149": "Act it out: hands level for equal. Build 10 + 6 and 12 + 4 as two towers. Ask, same?",
+  "d7cfea7b7c": "Prerequisite first: 10 + 6 = 16. Then ask, 12 and what make 16?",
+  "1857a4aa8c": "Give the split: 7 is 3 and 4 is written. Student matches the 3 and writes the 4.",
+  "06e3c35cd8": "Give the split: 14 is 10 and 4 is written. Student partitions 8 into 4 and 4.",
+  "837314e127": "Smaller: 10 + 6 = 13 + ? first (3). Then 20 + 6 = 23 + ?.",
+  "344dcaa49c": "Give the split: 7 is 4 and 3 is written. Student takes away 3 from 30, then checks 27 = 27.",
+  "e63e261fbf": "Prerequisite first: 43 + 5 = 48. Then ask, 42 and what make 48?",
+  "a8efb5070e": "Prerequisite first: 10 + 4 = 14. Then ask, 12 and what make 14?",
+  "90b12b4c93": "Give the first step: 10 + 2 = 12 is written. Student finds 17 take away what is 12.",
+  "65a40c9273": "Give the first step: 32 + 17 = 49 is written. Student finds 35 and what make 49.",
+  "806154e243": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ba0644d35a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "26dd44d62a": "Give the split: 9 is 6 and 3 is written. Student takes away 3 from 50, then checks 47 = 47.",
+  "cdf881c2a6": "Give the first step: 28 + 43 = 71 is written. Student finds 41 and what make 71."
+ }
+}

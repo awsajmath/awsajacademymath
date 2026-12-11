@@ -1,0 +1,24 @@
+{
+ "slug": "g1-subtract-from-a-10",
+ "scripts": {
+  "57091810d9": "*Double* 4 / is 4 + 4. | 4 + 4 = [8].",
+  "b99c600fb5": "The days come / in the *same order*. | Sunday, Monday, / [Tuesday].",
+  "083ef15301": "I start with / the *greatest coin*. / Then I count on. | 10, 20, 25. / It is [25] dirhams.",
+  "f2e7497150": "47 needs 3 / to *make 50*. / 6 is 3 and 3. | 47 + 3 = 50. / 50 + 3 = [53].",
+  "0caeae10da": "4 and 6 *make 10*. | 4 + [6] = 10.",
+  "cf58e1e906": "*Take away* makes it less. | 10 − 5 = [5].",
+  "6a027299b0": "10 ones make *1 ten*. / I count in tens. | 10, 20, 30, 40, 50. / 50 is [5] tens.",
+  "51a8ca238b": "The *bond to 10* / gives the ones. / There is *1 ten fewer*. | If 10 − 4 = 6, / then 20 − 4 = [16].",
+  "106dbf49ec": "The *bond to 10* / gives the ones. / There is *1 ten fewer*. | If 10 − 4 = 6, / then 20 − 4 = [16].",
+  "aa8694ed9b": "The *bond to 10* / gives the ones. / There is *1 ten fewer*. | If 10 − 4 = 6, / then 80 − 4 = [76].",
+  "a965f13642": "*Take away* makes it less. / Tiny forgot the tens. / 10 − 7 = 3. | 20 − 7 = [13]. / 30 − 7 = [23].",
+  "90f2441d3c": "First I find / how many she *gives*. / Then I take away. | 3 + 4 = [7]. / 60 − 7 = [53].",
+  "5bce79dc9d": "The *bond to 10* / gives the ones. / There is *1 ten fewer*. | 20 − 2 = [18]. / 20 − 8 = [12].",
+  "5bd0d06793": "I *count back* / on the number line. | 40 − 1 = [39]. / 40 − 4 = [36].",
+  "9ad161947c": "The *bond to 10* / gives the ones. / There is *1 ten fewer*. | 10 − 6 = [4], / so 70 − 6 = [64].",
+  "8b979448d3": "*Take away* makes it less. / Tiny did not / take away a ten. | 10 − 4 = 6, / so 50 − 4 = [46].",
+  "0cb9a4c4aa": "The *bond to 10* / gives the ones. / There is *1 ten fewer*. | If 10 − 6 = [4], / then 50 − 6 = [44].",
+  "7a09e9fe5b": "5 boxes of 10 / is *5 tens*. / Then I take away 6. | 5 boxes = [50] pens. / 10 − 6 = 4, / so 50 − 6 = [44].",
+  "00750fff34": "*Take away* makes it less. / 39 is not less than 30. | 30 − 9 = 39 / is [wrong]. / 30 − 9 = [21]."
+ }
+}

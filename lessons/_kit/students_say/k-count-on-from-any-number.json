@@ -1,0 +1,32 @@
+{
+ "slug": "k-count-on-from-any-number",
+ "scripts": {
+  "502b221ae7": "The *last number* / tells how many. | There are [5] counters.",
+  "5ce5471f99": "A circle is *round*. / It has no corners. | The circle is / [on the right].",
+  "4d154cff98": "*Smaller* means less. | [4] is smaller than 9.",
+  "9920e8f999": "A *number word* / says the number. | [five] means 5.",
+  "3c05530333": "The *last number* / tells how many. | There are [3] counters.",
+  "d59ddcaf41": "Numbers go *in order*. | After 3 comes [4].",
+  "2fc1c6fdd8": "A *numeral* is the symbol / for a number. | I circle [7].",
+  "50f2fd1760": "I *start* at 4. / I *count on*: / the number after. | 4, then [5], [6], [7].",
+  "40312322f3": "5 are counted. / I *count on*: / the number after. | 5, then [6], [7].",
+  "b8aa46e112": "I *start* at 5 / and count on. | 5, [6], [7], [8], / [9], [10].",
+  "400c6b0a70": "*Count on* 4: / each hop is 1 more. | 3, then 4, 5, 6, 7. / I end at [7].",
+  "0881d7b1e7": "I start at 4. / 5 is the *number after*. | 4, 5, then [6], [7].",
+  "e6df6176c8": "I *count on* / from 5. | 3, 4, 5, / [6], [7], [8].",
+  "897507b629": "I say *every number*. | 2, 3, [4], [5], [6], / 7, [8], [9].",
+  "fcf45d748a": "I *start* at 6. / I count on 3. | 7, 8, 9. / I end at [9].",
+  "902d065251": "After 4 / comes *5*. | 3, 4, [5]. / Khalid skips 5. / Khalid is [false].",
+  "df19f08ff1": "I *start* at 6 / and count on. | 6, [7], [8], [9], [10].",
+  "912ebd0dac": "I *start* at 2 / and count on. | 2, [3], [4], [5], [6].",
+  "42957acbd9": "I *start* at 7 / and count on. | 7, [8], [9], [10].",
+  "5286496676": "I *start* at 3 / and count on. | 3, [4], [5], [6], [7].",
+  "e2bf491053": "1 more is / the *number after*. | 4 and 1 more / is [5].",
+  "a980b973e5": "I *start* at 4 / and count on. | 4, [5], [6], [7], / [8], [9], [10].",
+  "867560fd33": "*Count on* 5: / each hop is 1 more. | 2, then 3, 4, 5, 6, 7. / I end at [7].",
+  "b4d24033ba": "*three* is / the same as 3. | 3, [4], [5], [6].",
+  "937521ba7a": "*Count on* 3 / from 4. | 4, then 5, 6, 7. / I end at [7].",
+  "a7bac66e5e": "*Count on* 3 / from 7. | 7, then 8, 9, 10. / I end at [10].",
+  "5371399930": "Numbers go *in order*. | After 8 comes [9]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-round-to-1-decimal-place",
+ "lines": {
+  "cc07ae1fb5": "Give the fact: 5 × 6 = 30 is written. Student adds 2 × 6.",
+  "419ebdf995": "Give the first step: 8, 8.5 (halfway) and 9 are written. Student says which is closer.",
+  "fc17531148": "Give the first step: 30 × 6 = 180 is written. Student does 4 × 6, then adds.",
+  "0720b59635": "Pair it: 3 tenths is 0.3. Then 7 tenths.",
+  "c60a3643a5": "Smaller: count 1, 2, 3 marks first (4.11, 4.12, 4.13). Then 5 marks.",
+  "8f0a90d76a": "Pair it: 0.50 and 0.5 on a hundred square. Ask, same amount? Then 12.30 and 12.3.",
+  "5778463f5a": "Give the first step: 4, 4.5 (halfway) and 5 are written. Student says which is closer.",
+  "ffc3704614": "Smaller: round 3.7 to a whole first (halfway 3.5). Then 3.72 with halfway 3.75.",
+  "87f5945888": "Choice of 2: 3.7 or 3.8. Point to 3.72 and 3.75 on the line.",
+  "04187b15e3": "Choice of 2: 3.4 or 3.5. Point to 3.48 and 3.45 on the line.",
+  "604287db31": "Give the first step: halfway rounds up is written. Choice of 2: 6.9 or 7.0.",
+  "7a58ff0a63": "Give the first step: 5.60, 5.65 (halfway) and 5.70 are written. Student says which is closer.",
+  "e08aa19024": "Give the fact: halfway rounds up. Choice of 2: 3.7 or 3.8.",
+  "c185e83d99": "Choice of 2: 34 or 34.0. Ask, which has a tenths digit?",
+  "f9b24e4068": "Give the fact: halfway rounds up. Choice of 2: 10.6 or 10.7.",
+  "2412a8aea0": "Give the first step: 2.30, 2.35 (halfway) and 2.40 are written. Student says which is closer.",
+  "4813028265": "Give the first step: 8.50, 8.55 (halfway) and 8.60 are written. Student says which is closer.",
+  "72849fa4fb": "Fewer: round 4.26 only. Halfway 4.25 is written.",
+  "6c631776e5": "Fewer: test 2.45 and 2.56 only. Halfway rounds up.",
+  "4c34538f21": "Smaller: round 6.157 first (halfway 6.15). Then 3,086.157.",
+  "0413bbfcb8": "Give the first step: 1.60, 1.65 (halfway) and 1.70 are written. Student says which is closer.",
+  "930c840a48": "Fewer: find the smallest only. Give the fact: halfway 4.25 rounds up to 4.3.",
+  "08fb529cc3": "Give the first step: 9.90, 9.95 (halfway) and 10.00 are written. Student rounds 9.96.",
+  "442aa3efcf": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "fae20d2967": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}
