@@ -1918,11 +1918,13 @@
 
   /* ---------------------------------------------------------------- drawing (SVG, viewBox 1000 wide) */
   const T = (x, y, s, o) => `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}"${o || ''}>${esc(s)}</text>`;
-  const roleTxt = (role) => role === 'givennow' ? ` fill="${C.given}" font-weight="700" text-decoration="underline"` : role === 'resnow' ? ` fill="${C.res}" font-weight="700"` : role === 'now' ? ` fill="${C.nowText}" font-weight="700"` : role === 'res' ? ` fill="${C.res}" font-weight="700"` : role === 'given' ? ` fill="${C.given}" font-weight="700" text-decoration="underline"` : role === 'carry' ? ` fill="${C.carry}" font-weight="700"` : ` fill="${C.done}"`;
+  // Tim 11 Dec ("clunky"): no underlines and no gold boxes on numbers; a given number is bold, the one in use bold blue
+  const roleTxt = (role) => role === 'givennow' ? ` fill="${C.given}" font-weight="800"` : role === 'resnow' ? ` fill="${C.res}" font-weight="700"` : role === 'now' ? ` fill="${C.nowText}" font-weight="700"` : role === 'res' ? ` fill="${C.res}" font-weight="700"` : role === 'given' ? ` fill="#111" font-weight="700"` : role === 'carry' ? ` fill="${C.carry}" font-weight="700"` : ` fill="${C.done}"`;
   // a label in a rounded box (the current step: gold fill; the answer: green outline)
   function tag(x, y, s, role, size) {
     size = size || 30; const w = Math.max(size * 1.1, String(s).length * size * 0.6 + size * 0.7), h = size * 1.35;
-    const box = role === 'now' || role === 'givennow' || role === 'resnow' ? `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - h * 0.78).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="${(h / 4).toFixed(1)}" fill="${C.nowFill}" stroke="${C.now}" stroke-width="3"/>`
+    if (role === 'call') return `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - h * 0.78).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="${(h / 2).toFixed(1)}" fill="#EAF2FC" stroke="#1565C0" stroke-width="2.5"/>` + T(x, y, s, ` text-anchor="middle" font-size="${size}" fill="#0D47A1" font-weight="700"`);
+    const box = role === 'resnow' ? `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - h * 0.78).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="${(h / 4).toFixed(1)}" fill="${C.nowFill}" stroke="${C.now}" stroke-width="3"/>`
       : role === 'res' ? `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - h * 0.78).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="${(h / 4).toFixed(1)}" fill="#fff" stroke="${C.res}" stroke-width="3.5"/>` : '';
     return box + T(x, y, s, ` text-anchor="middle" font-size="${size}"` + roleTxt(role));
   }
@@ -1970,6 +1972,18 @@
       const x1 = X(h.from), x2 = X(h.to), mx = (x1 + x2) / 2, tiny = Math.abs(x2 - x1) < 34, nx = p.hops[i + 1];
       // tiny jumps (ones on a 0 to 100 line; round 8): only the last of a run gets its number and its label
       const runEnd = !(tiny && nx && Math.abs(X(nx.to) - X(nx.from)) < 34 && (st.now.includes(i + 1) || st.done.includes(i + 1)));
+      // a count run (3 or more equal small jumps, "count on 7"; Tim 11 Dec "clunky"): the jumps are numbered 1, 2, 3 so the
+      // class counts them, and only the start and the end of the run get big labels (the tick labels show the rest)
+      const same = j => p.hops[j] && p.hops[j].size === h.size && Math.abs(X(p.hops[j].to) - X(p.hops[j].from)) < 80 && Math.abs(X(p.hops[j].to) - X(p.hops[j].from)) >= 34;
+      let r0 = i; while (same(r0 - 1)) r0--; let r1 = i; while (same(r1 + 1)) r1++;
+      if (!tiny && same(i) && r1 - r0 >= 2) {
+        const drawnNext = st.now.includes(i + 1) || st.done.includes(i + 1);
+        if (i === r1 || !drawnNext) shown.add(h.to);
+        const col = isNow ? C.now : color, hh = Math.min(48, Math.abs(x2 - x1) * 0.75), d = x2 > x1 ? 1 : -1, top = Y - 4 - hh;
+        s += `<path class="ps-hop${isNow ? ' ps-now' : ''}" d="M${x1 + d * 3} ${Y - 4} C${x1 + d * 6} ${top} ${x2 - d * 6} ${top} ${x2 - d * 1} ${Y - 7}" fill="none" stroke="${col}" stroke-width="${isNow ? 4.5 : 4}" stroke-linecap="round"/>`
+          + `<path d="M${x2 - d * 10} ${Y - 17} L${x2 - d * 1} ${Y - 6} L${x2 + d * 3} ${Y - 19}" fill="none" stroke="${col}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`
+          + T(mx, top - 4, String(i - r0 + 1), ` text-anchor="middle" font-size="26" fill="${col}" font-weight="700" class="ps-cnt"`);
+        return; }
       if (!tiny || runEnd) shown.add(h.to);
       const col = isNow ? C.now : color, sw = isNow ? 6 : 5;
       const arc = hopArc(x1, x2, Y, col, sw, st.final && hopIsAns(p) ? 56 : 96, ` class="ps-hop${isNow ? ' ps-now' : ''}"`);
@@ -1989,7 +2003,9 @@
     const lastTo = p.hops.length ? p.hops[p.hops.length - 1].to : p.start;
     let placed = [];   // [x, half width, row]: a label that would touch one already placed goes a row lower
     // a tight line (0 to 20): the chips go under the small tick labels, so no tick number is hidden (round 7, 8)
-    const pxT = (R0 - L0) / ((hi - lo) / R.tick), dense = pxT < 60 && R.lab === R.tick, base = dense ? 40 : 0;
+    const pxT = (R0 - L0) / ((hi - lo) / R.tick), dense = pxT < 60 && R.lab === R.tick,
+      countRun = p.hops.length >= 3 && p.hops.every(h => h.size === p.hops[0].size && Math.abs(X(h.to) - X(h.from)) >= 34 && Math.abs(X(h.to) - X(h.from)) < 80),
+      base = dense && !countRun ? 40 : 0;   // a count run has no chips: its big labels take the tick labels' row
     [...shown].sort((a, b) => a - b).forEach(v => {
       const x = X(v);
       // equal groups: 0 and the running totals are not numbers the problem gives (only the group size is)
@@ -2000,7 +2016,7 @@
       let row = 0; while (placed.some(([px, pw, r]) => r === row && Math.abs(px - x) < pw + hw)) row++;
       placed.push([x, hw, row]); const dy = row * 44 + base;
       s += `<line x1="${x}" y1="${Y - 14}" x2="${x}" y2="${Y + 14}" stroke="${C.line}" stroke-width="4"/>`;
-      s += tag(x, Y + 52 + dy, fmt(v), role, fs);
+      s += tag(x, Y + (countRun && !dy ? 45 : 52) + dy, fmt(v), role, fs);
     });
     // the context labels, small and grey, where no big label sits
     const cfs = (R0 - L0) / ((hi - lo) / R.lab) >= 80 ? 32 : 24;
@@ -2547,7 +2563,7 @@
       // "Jump to 10." / "Count on to 20."
       if (!did && cur != null && (m = /\b(?:jump|hop|count on|count back|count up|go|move)\s+(?:back\s+|on\s+|forward\s+)?to\s+(\d+)\b/.exec(t))) { split(+m[1], k, d); did = true; }
       // "Jump 3 times." / "Jump back 1, 4 times."
-      if (!did && cur != null && (m = /\b(?:jump|hop|count)(?:\s+(back|on|forward|up))?\s+(?:1,\s*)?(\d+)\s+times\b/.exec(t))) { const n = +m[2], sg = BK.test(m[1] || '') || /\bback\b/.test(t) ? -1 : 1, sz = d || 1;
+      if (!did && cur != null && (m = /\b(?:jump|hop|count)(?:\s+(back|on|forward|up))?\s+(?:1(?:,|\s+each\s+time,)\s*)?(\d+)\s+times\b/.exec(t))) { const n = +m[2], sg = BK.test(m[1] || '') || /\bback\b/.test(t) ? -1 : 1, sz = d || 1;
         if (n > 20) return null; for (let i = 0; i < n; i++) push(cur + sg * sz, k, sz); did = true; }
       // "Draw 3 jumps back." / "Make 4 jumps of 5."
       if (!did && cur != null && (m = /\b(\d+)\s+(?:jumps|hops)\s*(back|on|forward)?(?:\s+of\s+(\d+))?/.exec(t)) && /\b(draw|make|jump|do|take|hop)\b/.test(t)) { const n = +m[1], sz = +m[3] || d || 1, sg = /back/.test(m[2] || '') || BK.test(t) ? -1 : 1;
@@ -3123,6 +3139,8 @@
     if (p.vis !== 'hops' || p.op !== '+' || !e || e.op !== '+' || p.blank || !(e.b > e.a) || p.start !== e.b || !p.hops.length) return null;
     const first = String((src.steps[0] || {}).text || '') + ' ' + String((src.steps[0] || {}).change || '');
     if (!new RegExp('\\b(find|start at|start from|begin at|put your finger on|start)\\s+' + e.a + '\\b', 'i').test(first)) return null;
+    // the problem itself says where to start ("Start at 5. Count on 7."): keep its start (Tim, 11 Dec mockups)
+    if (new RegExp('\\b(start at|start from|begin at|start on)\\s+' + e.a + '\\b', 'i').test(String(src.prompt || ''))) return null;
     const out = [stepOf({ text: `Start at ${fmt(e.b)}.`, change: 'start at ' + fmt(e.b), say: `Put your finger on ${fmt(e.b)}. It is the larger number.` })];
     p.hops.forEach(h => out.push(stepOf({ text: `Jump +${fmt(h.size)} to ${fmt(h.to)}.`, say: `Jump ${fmt(h.size)} more. We land on ${fmt(h.to)}.` })));
     out.push(stepOf({ text: `${fmt(e.a)} + ${fmt(e.b)} = ${fmt(e.r)}.`, say: `${fmt(e.a)} + ${fmt(e.b)} is ${fmt(e.r)}.` }));
@@ -3526,6 +3544,11 @@
   // what a step does, short, for its label in the picture: its change ("= 12", "4 tens") or the last number phrase of its words
   function calloutOf(s0) {
     const c = clean(s0.change || ''); if (c && c.length <= 28) return c;
+    const t0 = clean(s0.text || ''), ft = /\bfrom\s+(\d+)\s+to\s+(\d+)\b/i.exec(t0);
+    // "Count on in 1s from 6 to 11": the count itself, "6, 7, 8, 9, 10, 11" (Tim 11 Dec: a label that says what the step does)
+    if (ft) { const a = +ft[1], b = +ft[2], d = b >= a ? 1 : -1;
+      if (/\b(?:in 1s|ones|1 at a time|count (?:on|back))\b/i.test(t0) && Math.abs(b - a) <= 10) { const L = []; for (let v = a; v !== b + d; v += d) L.push(v); return L.join(', '); }
+      return `${a} → ${b}`; }
     const t = clean(s0.text || '').replace(/[.!?]+$/, ''), eq = /(?:[^.?!:]|(?<=\d)\.(?=\d))*=\s*(?:[^.?!]|(?<=\d)\.(?=\d))+$/.exec(t);
     if (eq && eq[0].trim().length <= 28) return eq[0].trim();
     const ns = t.match(new RegExp(`(?:${NUM})(?:\\s+[a-z]+)?`, 'gi')); if (ns && ns.length) return ns[ns.length - 1];
@@ -3535,7 +3558,7 @@
   function callout(svg, lab, role) {
     const m = /viewBox="([-\d.]+) ([-\d.]+) ([-\d.]+) ([-\d.]+)"/.exec(svg); if (!m) return svg;
     const [x, y, w, h] = m.slice(1).map(Number), sz = Math.max(w, h * 1.6) * 0.034, band = sz * 2.2;
-    return svg.replace(m[0], `viewBox="${x} ${y} ${w} ${(h + band).toFixed(1)}"`).replace(/<\/svg>\s*$/, `<g class="ps-callout">${tag(x + w / 2, y + h + band * 0.62, lab, role, sz)}</g></svg>`);
+    return svg.replace(m[0], `viewBox="${x} ${y} ${w} ${(h + band).toFixed(1)}"`).replace(/<\/svg>\s*$/, `<g class="ps-callout">${tag(x + w / 2, y + h + band * 0.62, lab, role === 'res' ? 'res' : 'call', sz)}</g></svg>`);
   }
   let GIVEN = [], AREA_R = 0;
   function show(st, k) {
@@ -3561,6 +3584,13 @@
     fillBoxes(st, k);
     const mg = MGC[st.it.q] || {};
     const prevK = st.shown; wrap.innerHTML = mg[k] || h; st.shown = k;
+    // the last step: a "?" in the picture (the bar's missing part) shows the answer, bold blue (Tim 11 Dec)
+    try { const qa = ansNums.length === 1 ? fmt(ansNums[0]) : null;
+      box.querySelectorAll('.ps-parts svg text, .ps-cardpic svg text').forEach(t => {
+        if (t.dataset.psQ == null && t.textContent.trim() === '?') t.dataset.psQ = t.getAttribute('fill') || '';
+        if (t.dataset.psQ == null) return;
+        if (qa && k === M - 1) { t.textContent = qa; t.setAttribute('fill', C.res); t.setAttribute('font-weight', '800'); }
+        else { t.textContent = '?'; if (t.dataset.psQ) t.setAttribute('fill', t.dataset.psQ); else t.removeAttribute('fill'); } }); } catch (e) { }
     if (!mg[k]) fitPics(st, wrap, now);
     // the jumps of this step play: a ball hops along each arc and bounces on landing (Tim, 11 Dec: "on all number line
     // problems and tools"; the shared motion in lessons/player/tk/hop.js), only going forward, one jump after another

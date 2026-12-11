@@ -294,3 +294,18 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-dfb.ps-dno{color:#B3261E}
 .ps-layer.ps-side.ps-rd .ps-scroll{grid-template-columns:minmax(0,1fr) minmax(0,clamp(300px,40%,640px))}
 .ps-rd .ps-decide{width:100%}
+/* Tim 11 Dec ("the yellow highlighting of the numbers, the outline of the answer, the squares look clunky"):
+   numbers in the problem are plain bold, the one in use turns blue (no gold box, no underline); the answer box is one
+   clean box with no digit cells; the answer in a step is bold blue with no box */
+.ps-layer .ps-r-given{color:inherit;text-decoration:none;font-weight:700}
+.ps-layer .ps-q .ps-r-given.ps-lit{background:none;box-shadow:none;color:var(--given);font-weight:800}
+.ps-layer .ps-r-res{border:0;padding:0;color:var(--res);font-weight:800}
+.ps-layer .ps-q .ps-abox{border:3px solid #9AA4B1;border-radius:.3em;background:#fff}
+.ps-layer .ps-q .ps-abox>.jd,.ps-layer .ps-q .ps-abox>.jd+.jd{border-left:0!important}
+.ps-layer .ps-q .ps-abox>.jd{width:.62em}
+.ps-layer .ps-q .ps-abox{padding:0 .18em}
+.ps-layer .ps-q .ps-abox.ps-fill-now{box-shadow:none;border-color:var(--res)}
+.ps-layer .ps-q .ps-abox.ps-filled{border-color:var(--res)}
+/* many steps (6+): one tidy column of short rows, like a checklist (Tim 11 Dec: the two-column cards wrapped and spilled) */
+.ps-layer.ps-new.ps-all .ps-notes:has(> .ps-note:nth-child(6)){display:flex;flex-direction:column;gap:.18em;align-self:center}
+.ps-layer.ps-new.ps-all .ps-notes:has(> .ps-note:nth-child(6)) > .ps-note{font-size:calc(var(--psf) * .66);padding:.12em .5em;border-width:2px;border-radius:.4em;line-height:1.25}
