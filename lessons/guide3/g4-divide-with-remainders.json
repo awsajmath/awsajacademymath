@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Ring as many groups of 4 as you can, then count what is left.",
+   "ask": "How many full groups of 4 are there?",
    "look_for": {
     "right": "27 ÷ 4 = 6 r 3",
-    "mistake": "Writes a remainder bigger than the divisor."
+    "mistake": "Writes 6 with no remainder: forgets the 3 left over."
    }
   },
   {
@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "8 does not go into 7, so exchange 7 thousands for 70 hundreds.",
+   "ask": "What is 7,415 ÷ 8?",
    "look_for": {
     "right": "7,415 ÷ 8 = 926 r 7",
-    "mistake": "Writes a remainder bigger than the divisor."
+    "mistake": "Writes 926: forgets the remainder of 7."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Divide 6,485 by 6 place by place, and write each 0.",
+   "ask": "How many full packs, and how many bottles are left?",
    "look_for": {
     "right": "1,080 full packs, 5 bottles not packed",
-    "mistake": "Writes a remainder bigger than the divisor."
+    "mistake": "Writes 108 r 5 or 18 r 5: drops a 0 in the answer."
    }
   },
   {

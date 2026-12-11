@@ -120,29 +120,29 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "36 went down 1, so 45 goes up 1.",
+   "ask": "What number goes in the box?",
    "look_for": {
     "right": "46",
-    "mistake": "1: writes 44: moves both numbers down 1, so the total changes."
+    "mistake": "Writes 44: moves both numbers down 1, so the total changes."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "105 went down 5, so 783 goes up 5.",
+   "ask": "What number goes in the box?",
    "look_for": {
     "right": "788",
-    "mistake": "1: writes 44: moves both numbers down 1, so the total changes."
+    "mistake": "Writes 778: takes 5 from both numbers, so the total changes."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "For a difference, both numbers must move the same way.",
+   "ask": "Is 5,238 − 199 = 5,237 − 200 true or false?",
    "look_for": {
     "right": "False. For the same difference, both go up 1: 5,239 − 200.",
-    "mistake": "1: writes 44: moves both numbers down 1, so the total changes."
+    "mistake": "Says true: sees 199 go up 1 but misses 5,238 going down 1."
    }
   },
   {

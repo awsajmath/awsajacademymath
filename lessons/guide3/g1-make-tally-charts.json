@@ -20,7 +20,7 @@
   {"n": 18, "say": "Show me what you learned today on your own.", "ask": "How many gates are in 14?", "look_for": {"right": "2 gates and 4 marks", "mistake": "Draws 14 marks with no gates."}},
   {"n": 19, "say": "Close the gate on the 5th mark.", "ask": "How many marks are left after 1 gate?", "look_for": {"right": "1 gate and 2 marks", "mistake": "Draws 7 marks with no gate."}},
   {"n": 20, "say": "Count in 5s to check.", "ask": "How many gates are in 13?", "look_for": {"right": "2 gates and 3 marks", "mistake": "Draws 3 gates: makes a gate for the 3 extra marks."}},
-  {"n": 21, "say": "In all means add every row.", "ask": "What is 6 + 8 + 4?", "look_for": {"right": "6 + 8 + 4 = 18 shapes", "mistake": "Writes 14: adds only the squares and triangles."}},
+  {"n": 21, "say": "Put together: add every row.", "ask": "What is 6 + 8 + 4?", "look_for": {"right": "6 + 8 + 4 = 18 shapes", "mistake": "Writes 14: adds only the squares and triangles."}},
   {"n": 22, "say": "Take away to find how many more.", "ask": "What is 6 − 4?", "look_for": {"right": "6 − 4 = 2 more", "mistake": "Writes 10: adds 6 and 4 instead of taking away."}},
   {"n": 23, "say": "Count the marks in the gate, then the extra mark.", "ask": "What is 5 + 1?", "look_for": {"right": "No. The gate is 5. 5 + 1 = 6.", "mistake": "Agrees with Sam that it is 5."}},
   {"n": 24, "say": "Count the gates in 5s, then the extra marks.", "ask": "How many gates are there?", "look_for": {"right": "11", "mistake": "Writes 3: counts each gate as 1."}}

@@ -129,29 +129,29 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Every child needs a tent, so the 2 left over need 1 more tent.",
+   "ask": "How many tents are needed for 17 children?",
    "look_for": {
     "right": "17 ÷ 3 = 5 r 2. Round up: 6 tents.",
-    "mistake": "Always drops the remainder, even when everyone must fit."
+    "mistake": "Writes 5 tents: drops the remainder, so 2 children have no tent."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The 1 cake left over can be shared in half.",
+   "ask": "How much cake does each child get?",
    "look_for": {
     "right": "7 ÷ 2 = 3 r 1. Share it: 3 1/2 cakes each.",
-    "mistake": "Always drops the remainder, even when everyone must fit."
+    "mistake": "Writes 3 cakes each: drops the 1 cake left over."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Check Tiny: 7 vans carry 7 × 5 = 35 people.",
+   "ask": "Is Tiny right, and how many vans are needed?",
    "look_for": {
     "right": "No. 7 vans carry 35 people, so 3 people are left. Round up: 8 vans.",
-    "mistake": "Always drops the remainder, even when everyone must fit."
+    "mistake": "Agrees with Tiny: drops the remainder, so 3 people have no van."
    }
   },
   {

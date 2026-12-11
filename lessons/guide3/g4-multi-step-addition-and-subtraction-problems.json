@@ -129,20 +129,20 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add each family's spending, then take it away from QR 1,800.",
+   "ask": "Which family has more money left, and how much more?",
    "look_for": {
     "right": "Family A has QR 60 more",
-    "mistake": "Writes 82 for problem 1: stops at the pages read, the hidden step."
+    "mistake": "Picks Family B: compares what each family spends, not what is left."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add the 100 to make 1,000, then share it into 4 equal bars.",
+   "ask": "How many stickers does each child have?",
    "look_for": {
     "right": "Whitney 250, Jack 500, Amir 150",
-    "mistake": "Writes 82 for problem 1: stops at the pages read, the hidden step."
+    "mistake": "Shares 900 into 4 bars to get 225: forgets to add the 100 first."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Find the children first: 15,600 − 9,050.",
+   "ask": "How many more adults than children are there?",
    "look_for": {
     "right": "Children 6,550. 2,500 more adults.",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Writes 6,550 as the answer: stops after step 1."
    }
   },
   {

@@ -120,47 +120,47 @@
   },
   {
    "n": 14,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "A line is straight and has an arrow at each end.",
+   "ask": "Which one has an arrow at both ends?",
    "look_for": {
     "right": "B",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles C: thinks a curve can be a line."
    }
   },
   {
    "n": 15,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Look at the ends: an arrow at each end means a line.",
+   "ask": "What do you see at each end of EF?",
    "look_for": {
     "right": "line (line EF)",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles line segment: sees the 2 points, not the arrows."
    }
   },
   {
    "n": 16,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Use a ruler and stop at E and at F.",
+   "ask": "Does a line segment need arrows?",
    "look_for": {
     "right": "A straight segment from E to F, no arrows",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Adds arrows: a line segment stops at both ends."
    }
   },
   {
    "n": 17,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "A line segment is named by its 2 endpoints.",
+   "ask": "What are the 2 endpoints?",
    "look_for": {
     "right": "line segment GH (or HG)",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Writes only G: a segment has 2 endpoints, so it needs 2 letters."
    }
   },
   {
    "n": 18,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Draw past J and past K, then add an arrow at each end.",
+   "ask": "How do we show that a line goes on forever?",
    "look_for": {
     "right": "A line through J and K with an arrow at each end",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Stops at J and K with no arrows: draws a line segment."
    }
   },
   {

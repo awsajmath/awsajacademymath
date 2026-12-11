@@ -120,38 +120,38 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the eighths of each color.",
+   "ask": "How many eighths are in each color?",
    "look_for": {
     "right": "5/8 = 2/8 + 3/8",
-    "mistake": "Writes 4/5 = 2/5 + 2/5 for problem 3: uses parts that are not unit fractions."
+    "mistake": "Writes 2/8 + 3/8 = 5/16: adds the denominators."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the sevenths of each color, then check they make 6.",
+   "ask": "How many sevenths are in each color?",
    "look_for": {
     "right": "6/7 = 1/7 + 2/7 + 3/7",
-    "mistake": "Writes 4/5 = 2/5 + 2/5 for problem 3: uses parts that are not unit fractions."
+    "mistake": "Writes 1/7 + 2/7 + 3/7 = 6/21: adds the denominators."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "A unit fraction has 1 on top, so use 1/5 four times.",
+   "ask": "How many fifths make 4/5?",
    "look_for": {
     "right": "4/5 = 1/5 + 1/5 + 1/5 + 1/5",
-    "mistake": "Writes 4/5 = 2/5 + 2/5 for problem 3: uses parts that are not unit fractions."
+    "mistake": "Writes 4/5 = 2/5 + 2/5: uses parts that are not unit fractions."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each whole bar is 5/5, so 2 wholes are 5/5 + 5/5.",
+   "ask": "How can you write 2 3/5 as a sum of fifths?",
    "look_for": {
     "right": "2 3/5 = 5/5 + 5/5 + 3/5",
-    "mistake": "Writes 4/5 = 2/5 + 2/5 for problem 3: uses parts that are not unit fractions."
+    "mistake": "Writes 2 3/5 = 2/5 + 3/5: treats each whole as 1/5."
    }
   },
   {

@@ -120,17 +120,17 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the shaded tenths, then count the tenths left.",
+   "ask": "What adds to 0.7 to make 1?",
    "look_for": {
     "right": "0.3",
-    "mistake": "Circles 0.45 + 0.65: makes each digit add to 10."
+    "mistake": "Writes 3 instead of 0.3: leaves out the zero and the point."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add each pair and check if it makes exactly 1.",
+   "ask": "Which pairs add up to 1?",
    "look_for": {
     "right": "0.12 + 0.88 and 0.21 + 0.79",
     "mistake": "Circles 0.45 + 0.65: makes each digit add to 10."
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add A, B and C with the points lined up, then take it from 1.",
+   "ask": "What is the length of piece D?",
    "look_for": {
     "right": "0.444 m; D = 0.556 m",
-    "mistake": "Circles 0.45 + 0.65: makes each digit add to 10."
+    "mistake": "Writes 0.12 for A + B + C: adds 4 + 4 + 4 and ignores place value."
    }
   },
   {

@@ -7,7 +7,7 @@
   {"n": 5, "say": "Let's check what we know.", "ask": "What is 3 thousands and 4 hundreds?", "look_for": {"right": "5: 400 · 6: 4,000 · 7: 3,400", "mistake": "Writes 34 for problem 7: drops the place values."}},
   {"n": 6, "say": "km to m: times 1,000; m to km: divide by 1,000.", "ask": "How many meters is 3 km?", "look_for": {"right": "3,000 m: 3 × 1,000 = 3,000.", "mistake": "Says 300 m: uses 100 m in 1 km."}},
   {"n": 7, "say": "Each km mark matches 1,000 more meters.", "ask": "How many meters is 2 km?", "look_for": {"right": "2,000 m; 3,000 m", "mistake": "Writes 200 m: uses 100 m in a km."}},
-  {"n": 8, "say": "5 km is 5 lots of 1,000 m.", "ask": "What is 5 × 1,000?", "look_for": {"right": "5,000 m", "mistake": "Writes 500 m: multiplies by 100, not 1,000."}},
+  {"n": 8, "say": "5 km is 5 groups of 1,000 m.", "ask": "What is 5 × 1,000?", "look_for": {"right": "5,000 m", "mistake": "Writes 500 m: multiplies by 100, not 1,000."}},
   {"n": 9, "say": "2 km is 2,000 m, then I add the 400 m.", "ask": "What is 2,000 + 400?", "look_for": {"right": "2,400 m", "mistake": "Writes 2,000,400: puts the numbers side by side."}},
   {"n": 10, "say": "Convert one way, then the other way.", "ask": "How many 1,000s are in 2,000?", "look_for": {"right": "6,000 m; 2 km", "mistake": "Writes 2,000 km: does not change the unit."}},
   {"n": 11, "say": "Fill the table in km and m.", "ask": "How many km is 8,000 m?", "look_for": {"right": "4,000 m; 8 km", "mistake": "Writes 4,000 km: uses the wrong unit."}},

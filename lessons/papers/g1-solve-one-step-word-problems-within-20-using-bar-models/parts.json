@@ -12,6 +12,14 @@
    }
   },
   {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g1-solve-one-step-word-problems-within-20-using-bar-models/exit.json"
+   }
+  },
+  {
    "key": "homework",
    "name": "Homework",
    "slides": 15,

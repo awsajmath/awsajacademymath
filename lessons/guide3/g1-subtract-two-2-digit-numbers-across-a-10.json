@@ -23,5 +23,5 @@
   {"n": 21, "say": "Use the same 3 numbers.", "ask": "What is 28 + 46?", "look_for": {"right": "28 + 46 = 74 · 46 + 28 = 74 · 74 − 46 = 28", "mistake": "Writes 46 + 74 = 28: mixes up the parts and the whole."}},
   {"n": 22, "say": "Look at the ones in 65 − 29.", "ask": "What is 15 − 9?", "look_for": {"right": "Tiny did 9 − 5. Exchange: 15 − 9 = 6. 65 − 29 = 36", "mistake": "Agrees with Tiny that it is 44."}},
   {"n": 23, "say": "A part is missing, so take away.", "ask": "What is 56 − 29?", "look_for": {"right": "56 − 29 = 27 orange", "mistake": "Writes 33, taking 6 from 9."}},
-  {"n": 24, "say": "Altogether means add, and how many more means take away.", "ask": "What is 33 + 19?", "look_for": {"right": "52 altogether · Mo has 14 more", "mistake": "Writes 26 for how many more, taking 3 from 9."}}
+  {"n": 24, "say": "Put together: add, and how many more: find the gap.", "ask": "What is 33 + 19?", "look_for": {"right": "52 altogether · Mo has 14 more", "mistake": "Writes 26 for how many more, taking 3 from 9."}}
  ]}

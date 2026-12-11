@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Line up the points and write 2.4 as 2.40.",
+   "ask": "What is 2.4 + 3.45?",
    "look_for": {
     "right": "5.85",
-    "mistake": "Lines up the last digits on the right, not the decimal points."
+    "mistake": "Writes 3.69: lines up the 4 with the 5, not the decimal points."
    }
   },
   {
@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Line up the points and write 1.73 as 1.730.",
+   "ask": "What is 0.591 + 1.73?",
    "look_for": {
     "right": "2.321",
-    "mistake": "Lines up the last digits on the right, not the decimal points."
+    "mistake": "Writes 0.764: lines up the last digits, not the decimal points."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Pick the 2 greatest cards first, then add them.",
+   "ask": "Which 2 cards make the greatest total?",
    "look_for": {
     "right": "11.46 + 4.19 = 15.65",
-    "mistake": "Lines up the last digits on the right, not the decimal points."
+    "mistake": "Writes 15.55: forgets to exchange 15 hundredths for 1 tenth and 5 hundredths."
    }
   },
   {

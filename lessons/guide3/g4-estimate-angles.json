@@ -120,56 +120,56 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "First decide if the angle is less than or more than a right angle.",
+   "ask": "Is the angle acute or obtuse?",
    "look_for": {
     "right": "a) 40°",
-    "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
+    "mistake": "Picks b) 90°: does not compare the angle with a right angle."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The angle is more than a right angle, so look for an obtuse number.",
+   "ask": "Is the angle more or less than 90°?",
    "look_for": {
     "right": "b) 120°",
-    "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
+    "mistake": "Picks c) 180°: thinks a wide angle is a straight line."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "A very thin angle is much less than 90°.",
+   "ask": "Is the angle close to 0° or close to 90°?",
    "look_for": {
     "right": "a) 10°",
-    "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
+    "mistake": "Picks c) 100°: reads the long arms as a big angle."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Compare it with a right angle: it is just a little less.",
+   "ask": "Is the angle more or less than 90°?",
    "look_for": {
     "right": "80 (accept 70 to 85)",
-    "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
+    "mistake": "Writes 100 or more: does not see the angle is acute."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "It is more than 90° and close to a straight line of 180°.",
+   "ask": "Is the angle closer to 90° or 180°?",
    "look_for": {
     "right": "150 (accept 140 to 160)",
-    "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
+    "mistake": "Writes 30: reads the small gap outside the angle."
    }
   },
   {
    "n": 19,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Draw almost a straight line, just 10° less than 180°.",
+   "ask": "How much less than a straight line is 170°?",
    "look_for": {
     "right": "An obtuse angle, a bit less than a straight line.",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Draws an acute angle near 10°: opens the wrong way."
    }
   },
   {

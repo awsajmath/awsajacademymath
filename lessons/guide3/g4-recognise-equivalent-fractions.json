@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "For 1/8 the denominator is 8 times the numerator, so check each card with × 8.",
+   "ask": "Which fractions are equivalent to 1/8?",
    "look_for": {
     "right": "4/32 , 100/800 , 5/40",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles 10/18 because 18 ends in 8, but 10 × 8 is 80."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Check each card: multiply or divide 9 and 12 by the same number.",
+   "ask": "Which fractions are equivalent to 9/12?",
    "look_for": {
     "right": "18/24 , 81/108 , 3/4",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles 12/15: adds 3 to both numbers, which does not keep the value."
    }
   },
   {

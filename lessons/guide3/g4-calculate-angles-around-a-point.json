@@ -120,65 +120,65 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Angles around a point add up to 360°.",
+   "ask": "What is 360° − 60°?",
    "look_for": {
     "right": "300",
-    "mistake": "5: Writes 330: takes 30 from 360°, not from the whole 70°."
+    "mistake": "Writes 120°: uses 180° instead of 360°."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Angles around a point add up to 360°.",
+   "ask": "What is 360° − 170°?",
    "look_for": {
     "right": "190",
-    "mistake": "5: Writes 330: takes 30 from 360°, not from the whole 70°."
+    "mistake": "Writes 10°: uses 180° instead of 360°."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add the 3 right angles, then take them from 360°.",
+   "ask": "What is angle c?",
    "look_for": {
     "right": "90",
-    "mistake": "5: Writes 330: takes 30 from 360°, not from the whole 70°."
+    "mistake": "Writes 270°: adds the three 90s and stops."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add 145° and 70°, then take the total from 360°.",
+   "ask": "What is angle w?",
    "look_for": {
     "right": "145 (145 + 70 = 215; 360 − 215 = 145)",
-    "mistake": "5: Writes 330: takes 30 from 360°, not from the whole 70°."
+    "mistake": "Writes 215°: adds 145 + 70 and stops."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The whole here is 70°, not 360°.",
+   "ask": "What is 70° − 30°?",
    "look_for": {
     "right": "70 − 30 = 40",
-    "mistake": "5: Writes 330: takes 30 from 360°, not from the whole 70°."
+    "mistake": "Writes 330°: takes 30 from 360°, not from the whole 70°."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add each set and look for a total of 360°.",
+   "ask": "Which sets add up to 360°?",
    "look_for": {
-    "right": "90",
-    "mistake": "5: Writes 330: takes 30 from 360°, not from the whole 70°."
+    "right": "90°, 90°, 180° and 200°, 160° and 120°, 120°, 120°",
+    "mistake": "Circles 100°, 100°, 100°: the total is 300°, not 360°."
    }
   },
   {
    "n": 20,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add the 3 angles you know, then take them from 360°.",
+   "ask": "What is angle y?",
    "look_for": {
-    "right": "190",
-    "mistake": "5: Writes 330: takes 30 from 360°, not from the whole 70°."
+    "right": "57 (190 + 65 + 48 = 303; 360 − 303 = 57)",
+    "mistake": "Writes 303°: adds the 3 angles but does not take them from 360°."
    }
   },
   {

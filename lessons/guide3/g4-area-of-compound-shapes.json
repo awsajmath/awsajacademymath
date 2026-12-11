@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find the area of A and B, then add them.",
+   "ask": "What are the areas of A and B?",
    "look_for": {
     "right": "A 24, B 12, total 36 cm²",
-    "mistake": "2: circles True: multiplies 8 × 8 and does not see the missing corner."
+    "mistake": "Writes 56: multiplies 7 × 8 and does not see the missing corner."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find the whole garden, then take away the pond.",
+   "ask": "What is the area of the grass?",
    "look_for": {
     "right": "96 − 12 = 84 m²",
-    "mistake": "2: circles True: multiplies 8 × 8 and does not see the missing corner."
+    "mistake": "Writes 108: adds the pond area instead of taking it away."
    }
   },
   {

@@ -120,29 +120,29 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Split 1 1/6 into 1 and 1/6, then multiply each part by 4.",
+   "ask": "What is 1 1/6 × 4?",
    "look_for": {
     "right": "4 4/6",
-    "mistake": "3: circles Yes: does not see that 9/5 is more than 1."
+    "mistake": "Writes 4 1/6: multiplies the 1 but not the 1/6."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Multiply the whole 2 by 4, then multiply 2/5 by 4.",
+   "ask": "How many meters of ribbon does Fatima need?",
    "look_for": {
     "right": "9 3/5 m",
-    "mistake": "3: circles Yes: does not see that 9/5 is more than 1."
+    "mistake": "Writes 8 8/5: does not change 8/5 into 1 3/5."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Check the fraction part: 9/5 is more than 5/5.",
+   "ask": "Is 6 9/5 finished, or can we change it?",
    "look_for": {
     "right": "No. 9/5 = 1 4/5, so 7 4/5.",
-    "mistake": "3: circles Yes: does not see that 9/5 is more than 1."
+    "mistake": "Circles Yes: does not see that 9/5 is more than 1."
    }
   },
   {
