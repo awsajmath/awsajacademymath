@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Write the value of each layer.",
-   "ask": "What is ( 6 + 4 )?",
+   "say": "Let's finish this one together.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "( ) = 10 · [ ] = 30 · Answer 25",
-    "mistake": "Writes 13: does 4 × 3 before 6 + 4."
+    "right": "( ) = 10; [ ] = 30; Answer 25",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 10,
-   "say": "Work from the inside out.",
-   "ask": "What is 2 × 5?",
+   "say": "Let's finish this one together.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "( ) = 5 · [ ] = 10 · Answer 4",
-    "mistake": "Writes 100: does 40 ÷ 2 first, then × 5."
+    "right": "( ) = 5; [ ] = 10; Answer 4",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -120,47 +120,47 @@
   },
   {
    "n": 14,
-   "say": "Start in the middle with the blue layer.",
+   "say": "Now try this one on your own.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "( ) = 5 · [ ] = 5 · Answer 20",
-    "mistake": "10 − 2 = 8 first, giving [8 + 3]."
+    "right": "( ) = 5; [ ] = 5; Answer 20",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
-   "say": "The 2 × waits outside.",
+   "say": "Now try this one on your own.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "( ) = 9 · [ ] = 3 · Answer 6",
-    "mistake": "2 × 12 first."
+    "right": "( ) = 9; [ ] = 3; Answer 6",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
-   "say": "After the brackets, check for a sign outside.",
+   "say": "Now try this one on your own.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "( ) = 6 · [ ] = 30 · Answer 10",
-    "mistake": "Forgetting the ÷ 3 and writing 30."
+    "right": "( ) = 6; [ ] = 30; Answer 10",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
-   "say": "Three layers: blue, green, purple, then outside.",
+   "say": "Now try this one on your own.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "( ) = 5 · [ ] = 20 · { } = 30 · Answer 10",
-    "mistake": "Dropping a number when rewriting."
+    "right": "( ) = 5; [ ] = 20; { } = 30; Answer 10",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
-   "say": "The braces are the outside layer.",
+   "say": "Now try this one on your own.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "( ) = 8 · [ ] = 16 · { } = 10 · Answer 50",
-    "mistake": "Removing the braces before they hold one number."
+    "right": "( ) = 8; [ ] = 16; { } = 10; Answer 50",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

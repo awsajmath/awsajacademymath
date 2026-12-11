@@ -17,6 +17,10 @@ C = lambda: fr("({B}, {B})")
 C3 = lambda: fr("({B}, {B}) &nbsp; ({B}, {B}) &nbsp; ({B}, {B})")
 C4 = lambda: frs("({B}, {B}) &nbsp; ({B}, {B})", "({B}, {B}) &nbsp; ({B}, {B})")
 Q = lambda **k: qgrid(n=6, cell=40, fs=20, **k)
+# picture fixes (G5): grids print large on paper (about 2.5 cm with 1 mm numbers before)
+from defs._yb56 import big_pic  # noqa: E402
+_Q0 = Q
+Q = lambda **k: big_pic(_Q0(**k), 5)
 
 WARM4 = [
     calc("12 × 6 =", "72", "Multiply", "fluency"),
@@ -36,7 +40,7 @@ L = dict(
     prereq=[
         dict(q="Which is further left? Circle." + choices([f"{M}3", "2"]), a="−3", slide="Which is further left on the number line: −3 or 2?"),
         dict(q='<p class="big">0 − 4 =</p>', a="−4", slide="0 − 4 = ___", calc=True),
-        dict(q=wq("Write the coordinates of B.", qgrid(n=3, cell=44, fs=22, pts=[(-2, 1, "B")])) + fr("({B}, {B})"), a="(−2, 1)",
+        dict(q=wq("Write the coordinates of B.", big_pic(qgrid(n=3, cell=44, fs=22, pts=[(-2, 1, "B")]), 4.5)) + fr("({B}, {B})"), a="(−2, 1)",
              slide="Write the coordinates of B: 2 left, 1 up."),
     ],
     intro=dict(
@@ -79,7 +83,7 @@ L = dict(
              a="y-axis: (−1, 2) (−4, 2) (−4, 5) (−1, 5); then x-axis: (−1, −2) (−4, −2) (−4, −5) (−1, −5)"),
     ],
     exit=[
-        dict(prompt="Reflect the triangle in the x-axis. Write the new vertices.", svg=qgrid(n=4, cell=44, fs=22, mirror="x", shapes=[([(1, 1), (3, 1), (1, 4)], BLU_F)]), work=C3(),
+        dict(prompt="Reflect the triangle in the x-axis. Write the new vertices.", svg=big_pic(qgrid(n=4, cell=44, fs=22, mirror="x", shapes=[([(1, 1), (3, 1), (1, 4)], BLU_F)]), 5), work=C3(),
              a="(1, −1) (3, −1) (1, −4)"),
         dict(prompt=f"({M}3, 2) is reflected in the y-axis. Write the new coordinates. Explain.", work=C() + lines(1), a="(3, 2). Only x changes sign."),
     ],

@@ -120,15 +120,78 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 3, start at ★, and go as far as you can.",
-   "ask": "What is 15 − 7?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 8 · 2: 7 · 3: 14 · 4: 7 (circle d, divide by 6) · 5: 18 · 6: 27 · 7: False. The inverse of − 8 is + 8: x = 28. · 8: 3b = 12; b = 4 kg",
-    "mistake": "Writing 6 for 3: takes 4 away again."
+    "right": "8",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "14",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "18",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "27",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "False. The inverse of − 8 is + 8: x = 28.",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "3b = 12",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 22,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is the inverse of − 8?",
    "look_for": {
@@ -137,7 +200,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 23,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is the inverse of × 3?",
    "look_for": {

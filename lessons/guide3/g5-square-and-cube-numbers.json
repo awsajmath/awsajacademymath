@@ -120,29 +120,92 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 3, start at ★, and go as far as you can.",
-   "ask": "What is 6 squared?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 36 · 2: 49 and 100 · 3: 64 · 4: 9 > 8 · 16 = 16 · 5: a) 1 and c) 27 · 6: b) 1 · 7: 100 and 1,000. 1,000 − 100 = 900. · 8: 121 (11²), 144 (12²), 169 (13²), 196 (14²)",
-    "mistake": "Writing 12 for 1: does 6 × 2."
+    "right": "36",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 1 × 1 × 1?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 36 · 2: 49 and 100 · 3: 64 · 4: 9 > 8 · 16 = 16 · 5: a) 1 and c) 27 · 6: b) 1 · 7: 100 and 1,000. 1,000 − 100 = 900. · 8: 121 (11²), 144 (12²), 169 (13²), 196 (14²)",
-    "mistake": "Choosing c) 3 for 6: does 1 × 3."
+    "right": "49 and 100",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "64",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "9 > 8",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "Which are cube numbers?",
+   "look_for": {
+    "right": "a) 1 and c) 27",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is 1³?",
+   "look_for": {
+    "right": "b) 1",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "100 and 1,000",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 1 × 1 × 1?",
+   "look_for": {
+    "right": "1: 36 · 2: 49 and 100 · 3: 64 · 4: 9 > 8 · 5: a) 1 and c) 27 · 6: b) 1 · 7: 100 and 1,000",
+    "mistake": "Choosing c) 3 for 6: does 1 × 3."
+   }
+  },
+  {
+   "n": 22,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 4 × 4?",
    "look_for": {
     "right": "1: 64 and 216 · 2: False. 4² = 4 × 4 = 16.",
     "mistake": "Writing 16 for 8²: does 8 × 2."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "121",
+    "mistake": "Guesses without looking at the picture."
    }
   }
  ]

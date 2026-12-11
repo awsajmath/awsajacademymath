@@ -120,38 +120,38 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 50 − 7?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the output?",
    "look_for": {
-    "right": "1: 43 · 2: 5 · 3: 21 + 2 = 23 · 4: × 5",
-    "mistake": "Going forwards (21 − 2 = 19) when the question asks for the input."
+    "right": "43",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What rule takes 2 to 10, 5 to 25 and 10 to 50?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the output?",
    "look_for": {
-    "right": "1: 43 · 2: 5 · 3: 21 + 2 = 23 · 4: × 5",
-    "mistake": "Writing + 8 from the first pair only."
+    "right": "5",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 50 × 2?",
-   "look_for": {
-    "right": "100",
-    "mistake": "Adding: 50 + 2 = 52."
-   }
-  },
-  {
-   "n": 17,
    "say": "Each bicycle has 2 wheels, so the rule is × 2.",
    "ask": "How many bicycles have 18 wheels?",
    "look_for": {
     "right": "4, 10, 9, 32",
     "mistake": "Writing 36 (18 × 2) instead of 18 ÷ 2 = 9."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the input?",
+   "look_for": {
+    "right": "21 + 2 = 23",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -174,6 +174,33 @@
   },
   {
    "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What rule works for both pairs?",
+   "look_for": {
+    "right": "× 5",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What rule takes 2 to 10, 5 to 25 and 10 to 50?",
+   "look_for": {
+    "right": "1: 43 · 2: 5 · 3: 4, 10, 9, 32 · 4: 21 + 2 = 23 · 5: 350 ÷ 10 = 35 · 6: 18 · 7: × 5",
+    "mistake": "Writing + 8 from the first pair only."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 50 × 2?",
+   "look_for": {
+    "right": "100",
+    "mistake": "Adding: 50 + 2 = 52."
+   }
+  },
+  {
+   "n": 23,
    "say": "Check both rules with the input 6.",
    "ask": "What is 6 × 2.5?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "The output is 45 and the rule is + 9, so we undo + 9.",
    "ask": "What is 45 − 9?",
    "look_for": {
