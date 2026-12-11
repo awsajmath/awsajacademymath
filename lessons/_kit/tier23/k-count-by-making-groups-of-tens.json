@@ -26,6 +26,7 @@
   "9148c51805": "Smaller: 1 full frame and 6 (16) first. Then 3 frames and 6.",
   "1623afad44": "Prerequisite first: is a frame of 8 a ten? Then check Tiny.",
   "e96d4fb9fa": "Smaller: 1 ten and 5 ones (15) first. Then 4 tens and 5.",
-  "971c7cd008": "Smaller: 1 rod and 5 cubes (15) first. Then 3 rods and 5."
+  "971c7cd008": "Smaller: 1 rod and 5 cubes (15) first. Then 3 rods and 5.",
+  "d69ac822ed": "Smaller: 1 pack and 2 loose, or 12 loose, first. Ask, the same? Then 24."
  }
 }

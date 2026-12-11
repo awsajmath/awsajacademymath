@@ -27,6 +27,7 @@
   "623e0fde3c": "30,000 means a 3 / in the *ten thousands*. / That is 5th from the right. | [2,437,105], [5,031,284] / and [8,130,562].",
   "fd0ebd8fe8": "I *partition*: / each digit times its place. | 6,040,300 = [6,000,000] / + 40,000 + [300].",
   "589a62c2d2": "I *partition*: / each digit times its place. / A 0 makes no part. | [7,000,000] + [300,000] / + [5,000] + [60] + [2].",
-  "f0e41bd1d0": "An empty place / still needs a *0*. / The 0s hold the places. | Without the 0s, / the 2 is in the [wrong place]."
+  "f0e41bd1d0": "An empty place / still needs a *0*. / The 0s hold the places. | Without the 0s, / the 2 is in the [wrong place].",
+  "29b4a5cc73": "I read millions, / then the *thousands group*, / then the ones group. | 3 millions, 020 thousands, / 503 ones. / The number is [3,020,503]."
  }
 }

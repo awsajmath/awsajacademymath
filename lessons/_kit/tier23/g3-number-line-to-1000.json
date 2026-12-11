@@ -27,6 +27,8 @@
   "8510ee3d97": "Smaller: 0 to 100 in 10 intervals first (10 each). Then 0 to 200.",
   "a2cf893ef0": "Fewer: read 1 arrow only (420). Count on in 10s from 400.",
   "c3125ba22c": "Choice of 2: is the first arrow nearer 0 or 500? Then halfway is 250.",
-  "0e0923965e": "Give the first step: each interval is 100 g is written. Student counts 3 jumps."
+  "0e0923965e": "Give the first step: each interval is 100 g is written. Student counts 3 jumps.",
+  "640f5e5208": "Give the first step: each interval is 100 is written. Student counts on to each arrow.",
+  "697b38f4f8": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

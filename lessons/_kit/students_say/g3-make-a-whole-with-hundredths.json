@@ -24,6 +24,7 @@
   "28579026e8": "1 bead is / 1 *hundredth*. | 52 + 48 = 100. / [0.52] + [0.48] = 1.",
   "2470249935": "I change each part / to *hundredths*. / 100 hundredths make 1. | 40 + 60 = 100: [yes]. / 37 + 63 = 100: [yes].",
   "0c3c14a0bb": "I add the parts / I *know* first. | 0.25 + 0.25 = [0.50]. / 50 + 50 = 100. / The missing part is [0.5].",
-  "1b839e24b4": "Tenths are not hundredths. / 0.8 is / *80 hundredths*. | 80 + 20 = 100. / 0.8 + [0.2] = 1. / Tiny is wrong: [No]."
+  "1b839e24b4": "Tenths are not hundredths. / 0.8 is / *80 hundredths*. | 80 + 20 = 100. / 0.8 + [0.2] = 1. / Tiny is wrong: [No].",
+  "bcdca171f7": "The bond to 100 / gives the *bond to 1*. | 81 + 19 = 100. / [0.81] + 0.19 = 1. / [0.99] + 0.01 = 1."
  }
 }

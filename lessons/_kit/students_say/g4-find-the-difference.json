@@ -25,6 +25,7 @@
   "9ca6fe432d": "I *jump to 0*, / then from 0. | 3 + 18 = [21]. / It is [21] floors up.",
   "6962675387": "I *jump to 0* / for each pair. | 4 + 6 = [10]. / I circle [a) −4 and 6].",
   "c48990efd4": "Counting back in 1s is slow. / I *jump to 0*, / then from 0. | 54 + 47 = [101]. / The difference is [101].",
-  "c7347193a9": "Both are *below 0*. / I count the jumps. | −11 to −7: / [4] jumps."
+  "c7347193a9": "Both are *below 0*. / I count the jumps. | −11 to −7: / [4] jumps.",
+  "17490170bb": "I *jump to 0*, / then from 0. | 32 + 65 = [97]. / The difference is [97]."
  }
 }

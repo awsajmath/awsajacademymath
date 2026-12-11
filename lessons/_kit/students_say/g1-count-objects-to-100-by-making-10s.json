@@ -25,6 +25,7 @@
   "451a6e7cdb": "A full row / is *1 ten*. | 4 full rows / and 6 more / is [46].",
   "bd523b1533": "10 more is / *1 more group* of 10. / 9 and 1 make 10 groups. | 10 groups of 10 / is [100], not 910. / I circle [No].",
   "fbc9848ee7": "I count in *tens*. | 5 tens and 3 is 53: [True]. / 8 groups of 10 / is [80]: [False].",
-  "cea4a4a6f4": "A full row / is *1 ten*. | 6 rows and 7 more / is [67]. / I circle [b]."
+  "cea4a4a6f4": "A full row / is *1 ten*. | 6 rows and 7 more / is [67]. / I circle [b].",
+  "31d9bca60b": "Count the groups / in *tens*. | [4] groups of 10 / and [5] more / is [45]."
  }
 }

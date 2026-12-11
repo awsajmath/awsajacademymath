@@ -24,6 +24,7 @@
   "92b9fb2e83": "Fewer: match the pyramid only first. Then the cube and the cuboid.",
   "a42892e1e8": "Fewer: sort 2 shapes first, one flat and one solid. Then the other 4.",
   "f26e173fb7": "Fewer: check A and C only. Count the sides. Then B and D.",
-  "e06332aba4": "Fewer: count the triangles and the circles only. Then the rest."
+  "e06332aba4": "Fewer: count the triangles and the circles only. Then the rest.",
+  "d9e2332d48": "Fewer: count the triangles and the circles only. Then the rest."
  }
 }

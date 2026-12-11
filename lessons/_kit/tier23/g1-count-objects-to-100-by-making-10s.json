@@ -25,6 +25,7 @@
   "451a6e7cdb": "Pair it: 4 full rows, then 4 rows and 6 more. Say 40, then 46.",
   "bd523b1533": "Prerequisite first: 9 groups of 10 is 90; 1 more group is 100. Then ask, is it 910?",
   "fbc9848ee7": "Fewer: do 8 groups of 10 only. Count 10, 20 ... 80, then say true or false.",
-  "cea4a4a6f4": "Choice of 2: show only 67 and 76. Count the full rows first: 60."
+  "cea4a4a6f4": "Choice of 2: show only 67 and 76. Count the full rows first: 60.",
+  "31d9bca60b": "Give the first step: count the loops together, 10, 20, 30, 40. Student counts on 5."
  }
 }

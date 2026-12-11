@@ -23,6 +23,7 @@
   "9a38ab2413": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "296a3b248e": "Choice of 2: show only a) 181 and b) 192. Ask, is 1 more group 1 or 12?",
   "26ce2c7cd4": "Fewer: test a) and d) only. Ask, did both numbers change?",
-  "19c5d68fb1": "Smaller: 43 − 19 = 44 − 20 (add 1 to both). Then 834 − 309."
+  "19c5d68fb1": "Smaller: 43 − 19 = 44 − 20 (add 1 to both). Then 834 − 309.",
+  "a008b77468": "Smaller: 213 × 3 first (639). Then 4,213 × 3."
  }
 }

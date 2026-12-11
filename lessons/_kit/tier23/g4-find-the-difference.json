@@ -25,6 +25,7 @@
   "9ca6fe432d": "Smaller: floor −3 to floor 2 first (3 + 2 = 5). Then floor 18.",
   "6962675387": "Fewer: check a) and c) only. Jump to 0 for a): 4 + 6.",
   "c48990efd4": "Smaller: 5 to −4 first. Count back in 1s, then jump: 5 + 4 = 9. Ask, which is faster?",
-  "c7347193a9": "Smaller: −3 to −1 first (2 jumps). Then −11 to −7."
+  "c7347193a9": "Smaller: −3 to −1 first (2 jumps). Then −11 to −7.",
+  "17490170bb": "Smaller: −3 and 6 first (3 + 6 = 9). Then −32 and 65."
  }
 }

@@ -27,6 +27,7 @@
   "f3d2374afb": "Choice of 2: for 1 more than ? is 24, show 23 and 25. Check each one.",
   "0c352649c6": "Pair it: 1 more than 4, then 1 more than 34. Ask, which digit changed?",
   "db08eed1c9": "Fewer: give clue 1 only: 3 tens. Then give clue 2 with a choice of 30 or 39.",
-  "ac595512b7": "Fewer: do 1 more than 36 only. Then 1 less than 41."
+  "ac595512b7": "Fewer: do 1 more than 36 only. Then 1 less than 41.",
+  "edc53f0e09": "Prerequisite first: 1 less than 10 is 9. Then 1 less than 20."
  }
 }

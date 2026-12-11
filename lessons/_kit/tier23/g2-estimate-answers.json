@@ -20,6 +20,7 @@
   "b4c9d4efae": "Give the first step: the estimate 800 − 500 = 300 is written. Ask, too close to tell?",
   "9119659530": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "7a40f18f4a": "Give the first step: 140 + 80 = 220 is written. Ask, is 220 more than 200?",
-  "2652bfc83e": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "2652bfc83e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ffc061bee4": "Fewer: do 486 only. Find the halfway mark 450 first."
  }
 }

@@ -25,6 +25,7 @@
   "6822468d3f": "Start at 8. / *Count back* 5. | 7, 6, 5, 4, [3]. / 8 − 5 = [3].",
   "d3bcb5be9b": "*Subtract* means take away. / Start at 9. / Jump back 5. | 8, 7, 6, 5, [4]. / 9 − 5 = [4].",
   "1e17963083": "The *jumps* from 10 to 4 / are the part taken away. | [6] jumps. / 10 − [6] = 4.",
-  "0d0e25fd08": "3 fly away. / *Subtract* means take away. / Start at 8, jump back 3. | 7, 6, [5]. / 8 − 3 = [5] birds."
+  "0d0e25fd08": "3 fly away. / *Subtract* means take away. / Start at 8, jump back 3. | 7, 6, [5]. / 8 − 3 = [5] birds.",
+  "e35922ce01": "Start at 8. / *Count back* 5. | 7, 6, 5, 4, [3]. / 8 − 5 = [3]."
  }
 }

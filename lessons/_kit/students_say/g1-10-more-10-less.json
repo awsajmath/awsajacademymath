@@ -24,6 +24,7 @@
   "e772cc5e14": "Down a column / is *10 more*. / The ones stay. | 16, [26], 36, [46], 56. / The ones digit / is always [6].",
   "ed2267390a": "10 more is *1 more ten*. / Keep the 6 ones. | 10 more than 36 / is [46], not 40. / I circle [No].",
   "0737a2ae3c": "10 more or 10 less: / only the *tens* change. / The ones stay. | 10 more than 56 is [66]. / I circle [True].",
-  "f145ebc9a5": "Find the *middle* number first. / Then 10 less and 10 more. | 38, [48], [58]. / [70], [80], 90."
+  "f145ebc9a5": "Find the *middle* number first. / Then 10 less and 10 more. | 38, [48], [58]. / [70], [80], 90.",
+  "9f6a761e61": "10 more or 10 less: / only the *tens* change. / The ones stay. | 10 more than 56 is [66]. / I circle [True]."
  }
 }
