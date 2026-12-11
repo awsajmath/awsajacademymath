@@ -200,10 +200,19 @@ def _doc(css, body):
     return f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{EXTRA_CSS}</style></head><body{cls}>{body}</body></html>'
 
 
+_DATE = re.compile(r'<div>(Date:.*?</div>)(</div>)', re.S)       # the Date, the last item of the Name / Date line
+
+
 def _page(head, foot, inner, pn='', fill=False, kid=False):
-    """kid: a student page (sheet, Extra Practice): pn is the page number alone, drawn as page_numbers.PN_CSS's circle"""
+    """kid: a student page (sheet, Extra Practice): pn is the page number alone, drawn as page_numbers.PN_CSS's circle.
+    The page number sits at the top right (S10, Tim 9 Dec): the last thing in the Name / Date line, placed absolutely
+    (render_sheet2.LAYOUT_CSS), and the Date moves left to make room. An assessment's "Page n of N" also keeps a hidden
+    copy in the footer, so the footer (and so every page's room for problems) stays exactly as it was."""
+    span = f'<span class="pn{" pnb" if kid else ""}">{pn}</span>'
+    head, moved = _DATE.subn(lambda m: f'<div class="hdate{" hkid" if kid else ""}">{m.group(1)}{span}{m.group(2)}', head, count=1)
+    tail = '' if kid else f'<span class="pn pnslot" aria-hidden="true">{pn}</span>'
     return (f'<div class="page"><div class="phead">{head}</div><div class="pbody{" fill" if fill else ""}">{inner}</div>'
-            f'<div class="pfoot">{foot}<span class="pn{" pnb" if kid else ""}">{pn}</span></div></div>')
+            f'<div class="pfoot">{foot}{tail if moved else span}</div></div>')
 
 
 # ---------------------------------------------------------------- box tree helpers
