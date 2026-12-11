@@ -1,0 +1,29 @@
+{
+ "slug": "k-subtract-ones-using-number-bonds",
+ "lines": {
+  "f68104e77d": "Smaller: count a row of 4 first, then 7.",
+  "0791048ff9": "Prerequisite first: count the empty boxes aloud. Then say the bond: 4 and 6 make 10.",
+  "fd7854bfbe": "Smaller: 1 less than 6, then 1 less than 16. Say the number before.",
+  "567c30ac6e": "Choice of 2: show only the circle and one shape with corners. Ask, which is round?",
+  "d20d3e48cd": "Smaller: 3 take away 1, then 6 take away 2.",
+  "b664065bce": "Pattern first: 3 take away 1, 5 take away 1, then 9 take away 1. Ask, what do you notice?",
+  "870dbd6b05": "Smaller: 3 take away 1, then 5 take away 3.",
+  "eaabb9cd7b": "Prerequisite first: 8 − 3 alone. Then show 18 as 10 and 8 and ask, what stays?",
+  "71f459f3a5": "Smaller: 4 take away 1, then 8 take away 3.",
+  "81d0d0177e": "Prerequisite first: say 18 is 10 and 8. Then do only the ones: 8 − 3.",
+  "bda08c4353": "Give the first step: 7 − 2 = 5 is written. Student says the teen answer.",
+  "26fe51fd5c": "Give the fact: I know 9 − 4 = 5. Student says only 19 − 4.",
+  "5d70969e96": "Do the fact first: 9 − 8. Then ask, true or false, 19 − 8 = 11?",
+  "2d73b46839": "Prerequisite first: 6 − 4 alone. Then 16 − 4.",
+  "1520c043af": "Smaller: 4 take away 1, then 7 take away 4.",
+  "628a62ad92": "Give the fact: 7 − 4 = 3 is written. Student finds 17 − 4.",
+  "0cdfdf35ea": "Give the fact: 5 − 2 = 3 is written. Student finds 15 − 2.",
+  "67410083fc": "Pair it: 8 − 1, then 18 − 1. Ask, what is the same?",
+  "06c93fda84": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1f0d28e254": "Pair it: 9 − 5, then 19 − 5. Ask, what is the same?",
+  "ec0b88680d": "Choice of 2: show only b and one wrong answer. Do 8 − 7 first.",
+  "68a401a259": "Pair it: 7 − 3, then 17 − 3. Ask, what is the same?",
+  "11d75ced31": "Prerequisite first: 3 − 3 = 0. Then ask, true or false, 13 − 3 = 10?",
+  "57d2ba1132": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}
