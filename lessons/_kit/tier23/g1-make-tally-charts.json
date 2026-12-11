@@ -1,0 +1,30 @@
+{
+ "slug": "g1-make-tally-charts",
+ "lines": {
+  "d9224439c3": "Say it first: 2, 4, 6 together. Student says the next two.",
+  "c646966e8d": "Prerequisite first: count the parts. Ask, are they equal? Then, is 1 shaded?",
+  "77f066d0ab": "Smaller: 1 ten and 7 ones first (17). Then 4 tens and 7 ones.",
+  "b2aa257c80": "Prerequisite first: 3 + 2 = 5. Then say it as tens: 3 tens and 2 tens.",
+  "68e40f7717": "Say it first: 5, 10 on 2 hands together. Student says the next one, then 20, 25.",
+  "662bc7ae0e": "Smaller: 1 more than 10 first (11). Then 2 more than 10.",
+  "0508df7e3e": "Fewer: cover all but 2 circles and 1 other shape. Count the circles, then uncover.",
+  "8c5bd5351b": "Smaller: draw 3 marks, 1 for each cube. Then 5 to close the gate, then 7.",
+  "c0623254ce": "Give the first step: the gate is 5 is written. Student counts on the 3 marks.",
+  "f371fb299b": "Smaller: tally 6 first (1 gate and 1). Then 12.",
+  "7d20ffcab0": "Fewer: the squares only. Then the triangles, then the circles.",
+  "11287dd239": "Smaller: 1 gate and 2 marks first (7). Then 3 gates and 2 marks.",
+  "e188fb1418": "Prerequisite first: draw 5 marks with the gate. Then add 1 more.",
+  "10506d3b1e": "Fewer: the squares only. Then the triangles, then the circles.",
+  "897a64b786": "Choice of 2: point to 8 and 6. Ask, which is greater? Then which shape.",
+  "290d787521": "Give the first step: the gate is 5 is written. Student counts on the 4 marks.",
+  "eec734b66c": "Fewer: the apple row only, cover the others. Then banana, then pear.",
+  "a562c64293": "Fewer: the circles only (5). Then the stars.",
+  "88e11cb3f3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8d13d38948": "Prerequisite first: draw 5 marks with the gate. Then add 2 more.",
+  "662a006dd4": "Smaller: tally 8 first (1 gate and 3). Then 13.",
+  "fb36c24016": "Fewer: squares and circles only, 6 + 4. Then add the 8 triangles.",
+  "c8aa9ca2b2": "Smaller: 4 and 2 first. How many more? Then 6 and 4.",
+  "a78396a43b": "Act it out: 5 cubes on the gate, 1 on the mark. Count all, then ask, is Sam right?",
+  "771c94874e": "Give the first step: the 2 gates are 5, 10 is written. Student counts on 1."
+ }
+}

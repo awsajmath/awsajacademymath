@@ -1,0 +1,30 @@
+{
+ "slug": "k-subtraction-on-a-number-line",
+ "lines": {
+  "ec776ee414": "Smaller: count 5 counters first, then 10. Stop on the last number and say it.",
+  "97aee8c71a": "Choice of 2: show only the bottom line and one short line, starts lined up. Ask, which goes further?",
+  "fab315f971": "Pattern first: 8, 9, 10, then 18, 19, 20. Then 27, 28, 29.",
+  "fc0449de87": "Smaller: count 10, 20 first. Then 10, 20, 30 to the arrow.",
+  "8bf2e4d5aa": "Smaller: count back 4, 3, 2 first. Then 8, 7, 6.",
+  "1bda1c6f38": "Smaller: find 3 on the line first, then 6. Start each time on 0.",
+  "87628327f8": "Smaller: 4 take away 1 first, then 7 take away 2.",
+  "0f72f2d25d": "Act it out: 7 children in a row, 3 sit down. Then walk 3 steps back from 7 on a floor line.",
+  "0ce02ef0a2": "Smaller: 4 − 1 first (1 jump back). Then 7 − 3.",
+  "eb47b92004": "Prerequisite first: say the number before 8, 7 and 6. Then 8 − 5, one finger up for each jump.",
+  "09e353c822": "Smaller: draw 1 jump for 6 − 1 first. Then 6 − 2.",
+  "20e451c2a7": "Smaller: 5 − 1 first, then 5 − 4. Ask, which leaves less?",
+  "4438d4dc27": "Choice of 2: is 5 − 2 equal to 7 or 3? Say: take away makes it less.",
+  "ea3ff5f602": "Partly done: 10 − ? = ? with 10 written. Student counts the jumps, then says where they land.",
+  "e17ae13423": "Act it out: hold 4 stickers, give 2 away, count what is left. Then show 4 − 2 on the line.",
+  "b758bb5091": "Smaller: 6 − 1 first, then 6 − 4.",
+  "6afc72e378": "Smaller: 9 − 1 first, then 9 − 2.",
+  "06d0db681c": "Partly done: 8 − ? = ? with 8 written. Student counts the 7 jumps, then says where they land.",
+  "1f0c6daf01": "Smaller: draw 1 jump back from 6 first (6 − 1). Then 3 jumps.",
+  "42c51c013d": "Smaller: 10 − 2 first, then 10 − 8. Ask, what is the same?",
+  "5ef3d1df69": "Pattern first: 3 − 3 = 0, 5 − 5 = 0. Then 7 − 7.",
+  "63e2c32028": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8e7c42380f": "Prerequisite first: 6 − 1 lands on 5. Then ask, is 6 − 2 also 5?",
+  "c2627d50fa": "Choice of 2: is the start 8 or 9? Try each: jump back 5, do you land on 4?",
+  "ae6c115f69": "Smaller: 8 − 1 first (1 jump), then 8 − 3. Point to where the last jump lands."
+ }
+}

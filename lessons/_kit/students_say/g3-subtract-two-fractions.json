@@ -1,0 +1,30 @@
+{
+ "slug": "g3-subtract-two-fractions",
+ "scripts": {
+  "686ade8803": "*Spend* means / take away. | 20 − 7 = [13]. / QR [13] is left.",
+  "e2faed192a": "9 × 3 is / 10 *groups* of 3, / take away 1 group. | 30 − 3 = [27]. / 9 × 3 = [27].",
+  "160786caaf": "Not enough? / I *exchange*: / first the ones, then the tens. | 12 − 7 = [5]. / 10 − 4 = [6]. / 612 − 347 = [265].",
+  "2b7f683fb7": "A *factor pair* / multiplies to make the number. | 4 × 5 = [20]. / I circle [4 × 5].",
+  "c8d55da205": "Same denominator: / add the *numerators*. / Keep the denominator. | 3 sevenths + 2 sevenths / = [5] sevenths.",
+  "84b4df602e": "*Take away*: / 4 parts, 3 crossed out. | 4 − 3 = [1]. / [1] part is left.",
+  "98f764caca": "The *numerator* tells / how many parts. / The denominator tells the size. | In 3 fifths, / the numerator is [3].",
+  "3345c07415": "The *denominator* is / the size of the parts. / It does not change. | 6 eighths − 2 eighths / = 4 eighths. / The parts are [the same size].",
+  "c36f1b0915": "I *take away* 1 eighth. / The parts stay eighths. | 7 eighths − 1 eighth / = [6] eighths.",
+  "765a017c7e": "The *difference* is the gap / between the 2 bars. | 7 eighths − 3 eighths / = [4] eighths.",
+  "847f2e7b1d": "I *count back* / on the number line, / 5 jumps of 1 sixth. | 7 sixths − 5 sixths / = [2] sixths.",
+  "9028618d20": "I *take away* 2 fifths. / The parts stay fifths. | 4 fifths − 2 fifths / = [2] fifths.",
+  "a093a7edc8": "The *difference* is the gap / between the 2 bars. | 9 tenths − 3 tenths / = [6] tenths.",
+  "722171e2f5": "Whole − part / = the *other part*. | 5 ninths − 1 ninth / = [4] ninths.",
+  "474afbe10e": "The parts are / still *tenths*. / I do not subtract the denominators. | Tiny is [not right]. / 7 tenths − 4 tenths / = [3] tenths.",
+  "7d84109c00": "I *take away* 1 fifth. / The parts stay fifths. | 4 fifths − 1 fifth / = [3] fifths.",
+  "c8f8e74079": "I subtract the numerators. / The *denominator stays* the same. | Row 1 is [true]. / Row 2 [false]: it is [5 tenths]. / Row 3 is [true].",
+  "a886862073": "The parts are / still *ninths*. / The denominator stays 9. | 8 ninths − 3 ninths / = [5 ninths], not 5. / Omar is [not right].",
+  "d958f72667": "*Two steps*: / all is 12 twelfths. / Take away adults, then glasses. | 12 − 7 = [5] twelfths. / 5 − 2 = [3] twelfths. / [3 twelfths] have no glasses.",
+  "1b105f35d2": "Same denominator: / subtract the *numerators*. / *6 sixths* make 1 whole. | 11 sixths − 5 sixths / = [6] sixths = [1].",
+  "c18e8e5551": "The *denominator stays* 9. | 7 ninths − 5 ninths / = [2] ninths.",
+  "beec670642": "I shade 7, / *cross out* 4. / The parts stay ninths. | 7 ninths − 4 ninths / = [3] ninths.",
+  "fbc718e7b1": "The *difference* is the gap. / The denominator stays 10. | 9 tenths − 4 tenths / = [5] tenths. / I circle [a].",
+  "258a6ed2a7": "I *count back* / 6 jumps of 1 eighth. | 13 eighths − 6 eighths / = [7] eighths.",
+  "4eaf7a3d26": "I find the *missing part*. / 2 wholes is 8 fourths. | 10 − [3] = 7. / 15 − [7] = 8. / The numerators are [3] and [7]."
+ }
+}

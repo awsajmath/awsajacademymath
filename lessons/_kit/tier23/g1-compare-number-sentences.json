@@ -1,0 +1,31 @@
+{
+ "slug": "g1-compare-number-sentences",
+ "lines": {
+  "4620d0886b": "Give the split: 7 is 2 and 5 is written. Student does 8 + 2, then 10 + 5.",
+  "012720f2a4": "Smaller: 1 ten and 2 ones first (12). Say tens, then ones. Then 36.",
+  "2e17834720": "Pattern first: 10 more than 7 is 17, 10 more than 17 is 27. Then 47.",
+  "ca9dba418b": "Choice of 2: show only the square and a triangle. Count the sides together.",
+  "10a63f926e": "Prerequisite first: compare 6 and 8. Then 26 and 28.",
+  "3aedac74e6": "Give the first step: ones 4 + 5 = 9 is written. Student adds the tens.",
+  "cf874527e5": "Prerequisite first: 4 tens and 5 ones is 45. Then 40 + 5.",
+  "7df045039f": "Say it first: point and say greater than, less than, equal to with 9 and 8. Then the bars.",
+  "ac1cb4845b": "Give the first step: 3 + 6 = 9 and 7 + 1 = 8 are written. Student says greater, less or equal.",
+  "52f9fdd25a": "Smaller: 4 + 7 and 4 + 9 first. Ask, what is the same? Then 14 + 7 and 14 + 9.",
+  "63e1e2f206": "Give the first step: 5 + 4 = 9 is written. Student finds 6 + 3, then compares.",
+  "329e81a6c3": "Fewer: do 9 − 3 = 6 only. Then 9 − 4, and compare 6 and 5.",
+  "32a477ed20": "Smaller: 5 − 1 and 5 − 2 first. Ask, which leaves more? Then 45 − 11 and 45 − 24.",
+  "d562ca6b2f": "Give the first step: 14 − 5 = 9 is written. Student finds 14 + 5, then says yes or no.",
+  "15f9435bca": "Give the first step: 4 + 3 = 7 is written. Student finds 4 + 5, then compares.",
+  "a46ade39f6": "Smaller: 7 + 2 and 4 + 2 first. Ask, what is the same? Then 7 + 22 and 4 + 22.",
+  "1d43487442": "Give the first step: 12 + 6 = 18 is written. Student compares 17 and 18.",
+  "6b1422b284": "Fewer: do 38 + 12 = 50 only. Ask, is 38 − 12 more or less than 50?",
+  "54c435e971": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "74b0511f3b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "bcbf7cc827": "Give the first step: 30 + 4 = 34 is written. Student finds 29 + 5, then compares.",
+  "6295a8cd85": "Fewer: do 10 − 5 = 5 only. Then 9 − 4, and compare 5 and 5.",
+  "b774a42148": "Smaller: 5 − 1 and 5 − 2 first. Ask, which leaves more? Then 20 − 5 and 20 − 6.",
+  "a6ba984ceb": "Give the first step: 10 + 5 = 15 is written. Student compares 16 and 15.",
+  "394e8bf168": "Give the first step: 20 − 7 = 13 is written. Student finds 8 + 5, then says true or false.",
+  "33da7da2e6": "Smaller: 5 + 7 and 5 + 6 first. Ask, what is the same? Then 65 + 17 and 65 + 16."
+ }
+}

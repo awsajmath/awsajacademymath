@@ -1,0 +1,23 @@
+{
+ "slug": "pk-order-and-sequence-time",
+ "scripts": {
+  "c8b3ed91da": "Touch each dot / *once*. | 1, 2, 3, 4. / [4] dots.",
+  "be8742f989": "A *triangle* has / 3 sides, 3 corners. | I circle / the [triangle].",
+  "8dbf6825df": "*Taller* / goes higher. | The [orange] tower / is taller.",
+  "734c4a6d6a": "The last number / is *how many*. | 1, 2, 3, 4, 5, 6. / [6] ducks.",
+  "d52f342184": "The flower grows / from the seed. / The seed is *first*. | I circle / the [seed].",
+  "3330e17751": "All the sand / at the bottom / means *finished*. | I circle / the [left] timer.",
+  "afff23ee05": "Things happen / in *order*. | First the [bread]. / Then the [cheese]. / Finally the [sandwich].",
+  "a50a2b5706": "Steps go / in *order*. | First the [bread]. / Then the [cheese]. / Finally the [sandwich].",
+  "20730bb14e": "The days go / in the *same order*. | On [Thursday] / Jo bakes cookies.",
+  "d95e67a38b": "*After* means / the next day. | [Saturday] comes / after Friday.",
+  "105bf0b64e": "A plant grows / in *order*. | First the [seed]. / Then the [sprout]. / Finally the [flower].",
+  "86ac2d4468": "The egg is *first*. / The chick is last. | First the [egg]. / Then the [crack]. / Finally the [chick].",
+  "c1f2c2277f": "I sing the days / in *order*. | We have P.E. / on [Tuesday].",
+  "5330929f43": "*First* means / at the start. | First the [bread]. / I circle it.",
+  "4ef3b0908d": "*Short* first, / then *tall*. | 1 cube, then 3, / then 5. / I write [3], [1], [2].",
+  "fe4e7a46df": "Things happen / in *order*. | First the [bread]. / Then the [cheese]. / Finally the [sandwich].",
+  "dee9c47665": "*Next* comes / after the sprout. | Next comes / the [flower].",
+  "048851866f": "*Finally* means / at the end. | Finally / the [chick] comes out."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g2-subtract-two-numbers-across-a-10",
+ "lines": {
+  "9bbe0585f8": "Give the split: 6 is 3 and 3 is written. Student does 13 − 3, then 10 − 3.",
+  "9e24092863": "Choice of 2: show only a half and a fourth. Ask, how many equal parts?",
+  "bc982e1210": "Prerequisite first: count in 5s: 5, 10, 15. Then 50, 100, 150.",
+  "fb0f745728": "Prerequisite first: 6 + 8 = 14 is 1 ten and 4 ones. Then 36 + 48.",
+  "4928e0f498": "Smaller: 6 − 5 first. Then 11 − 5.",
+  "c368dff541": "Prerequisite first: 562 = 500 + 60 + 2. Then show 1 ten as 10 ones.",
+  "b034d8f056": "Give the first step: the ones, 4 − 3 = 1, are done. Student does the tens and hundreds.",
+  "3af269a56f": "Prerequisite first: show 1 ten as 10 ones. Ask, is it the same amount?",
+  "a732a46f13": "Give the first step: the exchange is done, 4 tens and 11 ones. Student subtracts.",
+  "e2f6462742": "Choice of 2: point to the ones only, 4 − 3 and 4 − 5. Ask, which is not enough?",
+  "3c55789047": "Prerequisite first: 12 − 7 = 5. Then 362 − 147, the ones first.",
+  "4b1966e509": "Give the first step: the exchange is done, 7 tens and 10 ones. Student subtracts.",
+  "e740d345ce": "Prerequisite first: point to the bars. Ask, who has more? Then 243 − 135.",
+  "7749904eab": "Give the first step: the ones digit 2 is written. Student finds the tens digit.",
+  "b0dd3e271d": "Fewer: do 254 − 125 only. Give the fact: 14 − 5 = 9.",
+  "f14d490d86": "Fewer: show only 658 − 144 and 323 − 117. Compare the ones only.",
+  "5a32f8d8f6": "Give the first step: the ones, 12 − 7 = 5, are done. Student finds the tens digit.",
+  "da2a7854b7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cafb68d3d9": "Prerequisite first: 12 − 6 = 6. Then 482 − 136, the ones first.",
+  "e891800a52": "Give the first step: the exchange is done, 0 tens and 15 ones. Student subtracts.",
+  "8c960fa33a": "Choice of 2: show 245 and 235. Ask, which one used an exchange?",
+  "e8548c24d9": "Prerequisite first: 12 − 9 = 3. Then 262 − 129, the ones first.",
+  "a7555c501a": "Fewer: find 3B only, 426 − 118. Then add.",
+  "c00ec472fa": "Prerequisite first: point to the ones, 5 and 9. Ask, can I take 9 from 5?"
+ }
+}

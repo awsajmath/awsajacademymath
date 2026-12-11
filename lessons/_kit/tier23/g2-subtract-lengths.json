@@ -1,0 +1,30 @@
+{
+ "slug": "g2-subtract-lengths",
+ "lines": {
+  "95bcf9e53c": "Prerequisite first: double 8 is 16. Then 16 − 8.",
+  "9c205d53b0": "Smaller: 100 cm = ? m first. Then 200 cm, then 300 cm.",
+  "48f6b34a39": "Prerequisite first: 8 − 3 = 5. Then 83 − 30.",
+  "2c85997b1d": "Prerequisite first: 4 + 3 = 7. Then 45 cm + 30 cm.",
+  "83945bc6cd": "Smaller: 1 cm = ? mm first. Then 2 cm, then 3 cm.",
+  "0a0280dd48": "Smaller: the difference between 3 and 4 first. Count on from 3.",
+  "2dcfac5478": "Prerequisite first: 12 − 5 = 7. Then 72 − 45, the ones first.",
+  "86ba6da144": "Point: hold up a long and a short strip. Ask, where is the gap?",
+  "2c4b011678": "Prerequisite first: point to the start, 2, and the end, 5. Then 5 − 2.",
+  "5539fee449": "Give the first step: 4 m 50 cm = 450 cm is written. Student subtracts.",
+  "9bd35187ec": "Prerequisite first: say 10 mm is 1 cm. Then 3 cm − 1 cm.",
+  "703de14488": "Give the first step: 14 − 8 = 6 (after the exchange) is written. Student does the tens.",
+  "e3e4f35924": "Partly done: 17 to 20 (3) is drawn on the line. Student jumps 20 to 54.",
+  "42138c5562": "Prerequisite first: 12 − 6 = 6. Then 82 − 36, the ones first.",
+  "3b57815a17": "Fewer: do the first row only. Give the fact: 20 mm = 2 cm.",
+  "022e3ab9c2": "Prerequisite first: point to the start, 3, and the end, 7. Then 7 − 3.",
+  "fbf2885692": "Fewer: do the first cut only, 200 − 65. Give the fact: 2 m = 200 cm.",
+  "062a69a36e": "Prerequisite first: point to the start, 2. Ask, does it start at 0?",
+  "6351156859": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d17a2b9327": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5c59016baa": "Give the first step: the ones, 5 − 3 = 2, are done. Student does the tens.",
+  "5b6205ec19": "Prerequisite first: 14 − 7 = 7. Then 94 − 57, the ones first.",
+  "21f6ca3ee9": "Prerequisite first: say 10 mm is 1 cm, so 30 mm is 3 cm. Then 8 − 3.",
+  "82f95ca7d9": "Choice of 2: show only a) 75 cm and b) 125 cm. Ask, is cut off more or less?",
+  "801aa29247": "Partly done: the length is measured and written. Student measures the width, then subtracts."
+ }
+}

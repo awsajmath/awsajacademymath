@@ -1,0 +1,31 @@
+{
+ "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
+ "lines": {
+  "c5ef1bd32e": "Give the fact: 7 × 6 = 42 is written. Student says 42 ÷ 6.",
+  "e148acb8b4": "Say it first: count in 5s to 60 together. Then ask, how many minutes in 1 hour?",
+  "810e20ba37": "Prerequisite first: 1 half or 1 fourth, which is greater? Then 2 fifths and 2 ninths.",
+  "51192c7d2d": "Smaller: 51 + 26 first. Then 151 + 426.",
+  "fb4f676c0f": "Say it first: count in tens to 100 on fingers. Count the fingers.",
+  "d024769f1d": "Smaller: 12 tens first: 1 hundred and 2 tens. Then 16 tens.",
+  "bcac93ec59": "Partly done: the ones column is done (12, exchange 1 ten). Student does tens and hundreds.",
+  "70e6d72e5c": "Smaller: 1 exchange first: 15 + 7. Then 348 + 275.",
+  "351e718cb0": "Partly done: the ones column is done (13, exchange 1 ten). Student does tens and hundreds.",
+  "96feb8cb7c": "Smaller: 35 + 86 first. Then 735 + 86.",
+  "d85b78b5bb": "Point: point to each column and say 10 or more? Yes or no. Then add.",
+  "07ff64144b": "Prerequisite first: 4 + 5 + 1 = 10 tens is 1 hundred. Then 345 + 57.",
+  "b4ef954dff": "Partly done: the ones column is done (14, exchange 1 ten). Student does tens and hundreds.",
+  "6b10979d88": "Fewer: add the tens only: 6 + 4 + 1. Ask, is it 10 or more?",
+  "da51135543": "Partly done: the ones column is done (14, exchange 1 ten). Student does tens and hundreds.",
+  "5c07f5b930": "Partly done: the ones column is done (12, exchange 1 ten). Student does tens and hundreds.",
+  "414cc1216e": "Smaller: 79 + 48 first. Then 679 + 248.",
+  "4122446d03": "Partly done: the ones column is done (11, exchange 1 ten). Student does tens and hundreds.",
+  "ac4a320255": "Prerequisite first: 5 + 4 + 1 = 10 tens, write 0. Then 658 + 247.",
+  "29dea14def": "Fewer: do step 1 only, 285 + 346 = 631. Then give 631 + 268.",
+  "25d28b12dd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8fd2a9d4de": "Choice of 2: show only 278 + 456 and 105 + 204. Check the ones, then the tens.",
+  "4e6b3524d1": "Partly done: the ones column is done (15, exchange 1 ten). Student finishes, then says true or false.",
+  "b3fd03592a": "Give the first step: ones 14 and tens 12 are written. Student finds ? + 1 + 1 = 3.",
+  "f7ed879c52": "Fewer: check the ones only: 4 + 8 = 12. Then the tens.",
+  "eff8360f74": "Partly done: the ones column is done (14, exchange 1 ten). Student does tens and hundreds."
+ }
+}

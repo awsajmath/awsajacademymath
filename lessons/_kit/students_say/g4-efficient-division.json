@@ -1,0 +1,30 @@
+{
+ "slug": "g4-efficient-division",
+ "scripts": {
+  "f6835440bd": "6 sevens is 5 sevens / and *1 more seven*. | 35 + 7 = [42]. / 6 × 7 = [42].",
+  "6c5fbc8226": "*Divide undoes multiply*. / 8 × 7 = 56. | 56 ÷ 8 = [7].",
+  "d3fd733d7b": "I compare from / the *greatest place*. / 8 tens is more than 0 tens. | [580] is greater / than 508.",
+  "7c6db18780": "I make *1 riyal* first. / Then I add the rest. | QR 1 + QR 0.20 / = [QR 1.20].",
+  "26515d6a3c": "6 ÷ 3 = 2. / 6 tens ÷ 3 / is *2 tens*. | 60 ÷ 3 = [20].",
+  "e1daeceab8": "I *split* 8 with ×. | 8 = 2 × [4].",
+  "183f93e1e3": "I *divide* each place, / hundreds first. | 852 ÷ 4 = [213].",
+  "79413cefbe": "8 = 2 × 4. / I *split the divisor* with ×. | 32 ÷ 2 = 16. / 16 ÷ 4 = 4. / I divide by [2], then by [4].",
+  "c042e9573a": "8 = 2 × 4. / ÷ 8 is / *÷ 2, then ÷ 4*. | 40 ÷ 2 = [20]. / 20 ÷ 4 = [5]. / 40 ÷ 8 = [5].",
+  "c4168b12be": "6 = 2 × 3. / ÷ 6 is / *÷ 2, then ÷ 3*. | 138 ÷ 2 = [69]. / 69 ÷ 3 = [23]. / 138 ÷ 6 = [23].",
+  "227755b473": "I split with *×*, not +. / ÷ 3, then ÷ 3 / is ÷ 9. | 252 ÷ 2 = [126]. / 126 ÷ 3 = [42]. / Tiny is [not right].",
+  "e75dd4ca1a": "9 = 3 × 3. / ÷ 9 is / *÷ 3, then ÷ 3*. | 36 ÷ 3 = [12]. / 12 ÷ 3 = [4]. / 36 ÷ 9 = [4].",
+  "b798af4dba": "8 = 2 × 4 / = *2 × 2 × 2*. / Both ways work. | Mo: 84, then [21]. / Rosie: 84, 42, [21]. / [Both] are right.",
+  "fe1b27ded7": "15 ÷ 5 = 3. / 15 tens ÷ 5 / is *3 tens*. | 150 ÷ 5 = [30]. / 1,500 ÷ 5 = [300]. / 1,515 ÷ 5 = [303].",
+  "c5d96495c4": "4 = 2 × 2. / ÷ 4 is *halve, then halve*. | 468 ÷ 2 = [234]. / 234 ÷ 2 = [117]. / 468 ÷ 4 = [117].",
+  "44907e2e19": "6 = 2 × 3. / I cut the array *in half*, / then into 3 rows. | 24 ÷ 2 = [12]. / 12 ÷ 3 = [4]. / 24 ÷ 6 = [4].",
+  "24d18411ea": "I split the divisor / with *×*. / 2 × 4 = 8. | [÷ 2, then ÷ 4] / is the same as ÷ 8.",
+  "2abaf30459": "6 = 2 × 3. / ÷ 6 is / *÷ 2, then ÷ 3*. | 96 ÷ 2 = [48]. / 48 ÷ 3 = [16]. / 96 ÷ 6 = [16].",
+  "5bc7667a2a": "8 = 2 × 4. / ÷ 8 is / *÷ 2, then ÷ 4*. | 216 ÷ 2 = [108]. / 108 ÷ 4 = [27]. / 216 ÷ 8 = [27].",
+  "bed80dba9d": "4 = 2 × 2: *halve* twice. / 9 = 3 × 3: / ÷ 3 twice. | 3,224 ÷ 4: / [1,612], then [806]. / 567 ÷ 9: [189], then [63].",
+  "fd883792bb": "6 = 2 × 3. / ÷ 6 is / *÷ 2, then ÷ 3*. | 396 ÷ 2 = [198]. / 198 ÷ 3 = [66]. / 396 ÷ 6 = [66].",
+  "4fb0216dc3": "12 ÷ 4 = 3. / 12 hundreds ÷ 4 / is *3 hundreds*. | 1,200 ÷ 4 = [300].",
+  "0a12649120": "6 = 2 × 3. / ÷ 6 is / *÷ 2, then ÷ 3*. | 342 ÷ 2 = [171]. / 171 ÷ 3 = [57]. / 342 ÷ 6 = [57].",
+  "615afe34d0": "18 ÷ 3 = 6. / 18 tens ÷ 3 / is *6 tens*. | 180 ÷ 3 = [60]. / 1,800 ÷ 3 = [600]. / 1,818 ÷ 3 = [606].",
+  "e9afcbcb7d": "I *test* each divisor. / No remainder means / it divides. | [2], [3], [4], / [6] and [7]."
+ }
+}

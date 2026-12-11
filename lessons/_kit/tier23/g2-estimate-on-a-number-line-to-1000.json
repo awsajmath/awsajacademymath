@@ -1,0 +1,32 @@
+{
+ "slug": "g2-estimate-on-a-number-line-to-1000",
+ "lines": {
+  "4283c2eef3": "Give the split: 6 is 5 and 1 is written. Student does 15 − 5, then 10 − 1.",
+  "c0f0fbc12f": "Fewer: count only the 25 dh group first (50). Then the 10 dh group (40).",
+  "7bc88119f8": "Smaller: 2 rows of 4 first (8). Then add 1 more row.",
+  "9eb56520dc": "Say it first: count in 50s from 0 to 300 together. Then fill the box.",
+  "6b40fda163": "Act it out: share 10 cubes into 2 equal groups. Count one group.",
+  "354a7f35c9": "Prerequisite first: half of 10 is 5. Then 100 is 10 tens, half is 5 tens.",
+  "e3e007c43a": "Prerequisite first: half of 10 is 5. Then 1,000 is 10 hundreds, half is 5 hundreds.",
+  "2de8c2b0fa": "Say it first: estimate, halfway, closer to. Point to 500, then to 600, and ask, which end?",
+  "71d048641e": "Fewer: do the first arrow only. Halfway between 400 and 500 is 450.",
+  "dafb9fd889": "Give the first step: halfway 25 is marked. Ask, is 30 more or less than 25?",
+  "9377fb19b9": "Prerequisite first: half of 100 is 50. Then 600 + 50.",
+  "ff1b1542ae": "Fewer: do the first arrow only. Count 100, 110, 120 along the line.",
+  "466d30a742": "Fewer: place 251 only, next to the 250 mark. Then 220.",
+  "61855ffac1": "Fewer: do one arrow only. Find the two hundreds it is between, then halfway.",
+  "de0305ab29": "Choice of 2: point to the left and right of 500. Ask, is 300 less or more than 500?",
+  "41f475f9c7": "Pattern first: halfway between 6 and 8 is 7. Then between 600 and 800.",
+  "00c054b353": "Pattern first: halfway between 2 and 4 is 3. Then between 200 and 400.",
+  "02643c778d": "Prerequisite first: half of 100 is 50. Then 100 + 50.",
+  "1961239597": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0c0ae20fa6": "Give the first step: halfway 350 is marked. Ask, is the arrow before or after it?",
+  "7dc0c9fe66": "Choice of 2: point to the left and right of 500. Ask, is 99 less or more than 500?",
+  "f97f35a822": "Fewer: do one arrow only. Find the tens each side, then halfway.",
+  "c5c9f9080c": "Give the first step: the marks 250, 500, 750 are written. Student places 200 near 250.",
+  "856832eb64": "Fewer: place 506 and 599 only (near the ends). Then 545.",
+  "cbdd2fbcc5": "Choice of 2: point near 100 and near 200. Ask, where does 109 go?",
+  "4c6edea93b": "Give the first step: Huda's number is about 400. Student finds halfway on 0 to 500 (250).",
+  "2d362f1752": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

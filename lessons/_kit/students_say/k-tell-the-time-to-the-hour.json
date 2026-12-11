@@ -1,0 +1,29 @@
+{
+ "slug": "k-tell-the-time-to-the-hour",
+ "scripts": {
+  "db491f9242": "The *last number* / tells how many. | There are [7] cars.",
+  "49e575287e": "I count / *each side* once. | A square has [4] sides.",
+  "f6c660801f": "A rod is *1 ten*. / 1 ten and 7 ones / is a teen number. | 10 and 7 is [17].",
+  "2872e849b6": "5 and 5 / *make 10*. | 5 + 5 = [10].",
+  "12a4ed12e5": "The number *after* / is 1 more. | 9, 10, 11, [12].",
+  "c3cfb0ebfd": "A clock has / a *long* hand / and a short hand. | I circle [the red hand].",
+  "9123fd3772": "Breakfast is *earlier* / than lunch. | [Breakfast] comes first.",
+  "be9475f45d": "Long hand on 12 / is *o’clock*. / The short hand tells the hour. | Hour hand means / [the short hand].",
+  "34fca77d5b": "Long hand on 12 / is *o’clock*. | The hour hand points to [3]. / It is [3] o’clock.",
+  "56523d7b71": "*O’clock*: / long hand to 12. | Long hand to [12]. / Short hand to [10].",
+  "481266e0e6": "The *short hand* / tells the hour. | I circle [B].",
+  "d961da7a98": "Long hand on 12 / is *o’clock*. | It is [8] o’clock.",
+  "4558a6b822": "*O’clock*: / long hand to 12. | Long hand to [12]. / Short hand to [4].",
+  "daafce11b3": "The *short hand* / tells the hour. / It points to 5. | It is [5] o’clock. / I circle [False].",
+  "902949259c": "Long hand on 12 / is *o’clock*. | It is [2] o’clock.",
+  "c9393a66e0": "Long hand on 12 / is *o’clock*. | It is [6] o’clock.",
+  "3c1f52ec59": "*O’clock*: / long hand to 12. | Long hand to [12]. / Short hand to [1].",
+  "b46765361e": "The *short hand* / tells the hour. | It is [2] o’clock.",
+  "db254c9412": "The *short hand* / tells the hour. | It is [11] o’clock.",
+  "c1e41da323": "The hours go up / *1 each time*. | 1, 2, 3, / [4] o’clock.",
+  "2293d1b28d": "The *short hand* / tells the hour. / It points to 4. | It is [4] o’clock. / I circle [False].",
+  "29a8246f8f": "*O’clock* means / the long hand / is at the top. | It points to [12].",
+  "5b48dacf2e": "6 comes *before* 8. / 6 o’clock is earlier. | [Kay] goes to bed first.",
+  "d748907344": "We eat lunch / in the *middle of the day*. | Clock B is [12 o’clock]. / I circle [B]."
+ }
+}

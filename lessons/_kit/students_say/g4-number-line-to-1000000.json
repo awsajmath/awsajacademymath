@@ -1,0 +1,32 @@
+{
+ "slug": "g4-number-line-to-1000000",
+ "scripts": {
+  "8894f1f558": "9 × 7 is / 1 group of 7 / *less* than 10 × 7. | 70 − 7 = [63]. / 9 × 7 = [63].",
+  "2e276cfc55": "9 hundreds + 1 hundred / = 10 hundreds. / I *exchange* for 1 thousand. | 100 more than 83,950 / is [84,050].",
+  "79da07137e": "I add *hundreds* to hundreds. | 600 + 300 = [900]. / 900 + 50 = [950].",
+  "722079a157": "*Divide* is sharing equally. | 4 × [9] = 36. / So 36 ÷ 4 = [9].",
+  "5fc205956c": "÷ 10: each digit moves / *1 place right*. | 100,000 ÷ 10 = [10,000].",
+  "08188c3e3e": "*Half* of 10 is 5. | 10,000 ÷ 2 = [5,000].",
+  "d12d153488": "÷ 10: each digit moves / *1 place right*. | 1,000,000 ÷ 10 / = [100,000].",
+  "91c7bc8673": "An *interval* is the space / between 2 marks. / I count *spaces*, not marks. | The difference is [1,000,000]. / There are [10] intervals. / Each is [100,000].",
+  "38682c828a": "I count the *spaces*: 10. / The difference is 1,000,000. | 1,000,000 ÷ 10 / = [100,000].",
+  "bed1ae6ec6": "400,000 − 200,000 = [200,000]. / There are 10 *intervals*. | Each interval is [20,000]. / The arrow points to [260,000].",
+  "ddd56120f1": "The difference is [10,000]. / There are 5 *intervals*. | 10,000 ÷ 5 = [2,000]. / The arrow points to [64,000].",
+  "0ceb044990": "Each *interval* is 50,000. / I count up / to the arrow. | The arrow points / to [300,000].",
+  "e1a47676ca": "The difference is [1,000]. / There are 4 *intervals*. | 1,000 ÷ 4 = [250]. / The marks are [4,250], / [4,500] and [4,750].",
+  "cef8bc2141": "The *midpoint* of 30,000 / and 40,000 is 35,000. | The arrow is / about [35,000].",
+  "20eaaf8380": "I count the *spaces*: 5. / 1,000,000 ÷ 5 = [200,000]. | The arrow points to [600,000]. / Tiny is wrong: [False].",
+  "e195b86a05": "The *midpoint* is halfway. / Half of 100,000 is 50,000. | 400,000 + 50,000 = [450,000]. / I circle [b].",
+  "ac86511238": "There are 10 *intervals*. / 100,000 ÷ 10 = [10,000]. | 7 intervals: / the arrow points to [70,000].",
+  "a06106ffc2": "There are 10 *intervals*. / 1,000,000 ÷ 10 = [100,000]. | 4 intervals: / the arrow points to [400,000].",
+  "c655775ed8": "The difference is [100,000]. / 10 *intervals*: [10,000] each. | 6 intervals from 300,000: / the arrow points to [360,000].",
+  "51b7a86117": "The difference is 80,000. / There are 4 *intervals*. | 80,000 ÷ 4 = [20,000].",
+  "ba424972ab": "The difference is [100,000]. / 10 *intervals*: [10,000] each. | The marks are / [530,000] and [570,000].",
+  "e77c83dfc7": "There are 4 *intervals*. / 1,000,000 ÷ 4 = [250,000]. | 3 intervals: / the arrow points to [750,000].",
+  "aaf02c7fca": "Each *interval* is 100,000. / 550,000 is the *midpoint* / of 500,000 and 600,000. | I draw the arrow / [halfway] between / 500,000 and 600,000.",
+  "66862fbaef": "Each *interval* is 10,000. / I find the *nearest* mark. | The arrow is about [280,000]. / I circle [c].",
+  "bb0d37deac": "The difference is 1,000. / *Half* of 1,000 is 500. | 1,000 + 500 = [1,500]. / Noor is wrong: [False].",
+  "d0ccddc17f": "5 *intervals* of 20,000. / I count up in 20,000s. | 5 × 20,000 = [100,000]. / The end point is [100,000].",
+  "a9178861a5": "The difference is 10,000. / 10 *intervals*: 1,000 each. | 3 intervals from 50,000: / the arrow points to [53,000]."
+ }
+}

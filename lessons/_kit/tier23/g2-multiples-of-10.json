@@ -1,0 +1,30 @@
+{
+ "slug": "g2-multiples-of-10",
+ "lines": {
+  "99806db6af": "Prerequisite first: 6 + 2 = 8, so 6 tens + 2 tens = 8 tens. Then 63 + 20.",
+  "9aba3d68a8": "Smaller: 2 × 3 = 6 first. Then 3 more groups of 2.",
+  "cf0afaac5b": "Prerequisite first: count the 4 vertices of a square. Then the octagon.",
+  "d573995ecd": "Give the fact: half past means :30 is written. Student writes the hour, 7.",
+  "a0291a7212": "Smaller: 3 tens = 30 first. Then count on to 7 tens.",
+  "25af72aa0c": "Say it first: the class counts 10, 20, 30 together. Then fills the blanks.",
+  "b8bdfafe9b": "Point: lay 10 cubes by a rod and touch each cube as the class counts.",
+  "2b827b0a58": "Prerequisite first: count 1 ten, 2 tens, 3 tens: 10, 20, 30. Then write 3 × 10.",
+  "32f702194d": "Smaller: 1 box is 10 eggs first. Then 2 boxes, then 3.",
+  "09ac4f4fcc": "Give the first step: the full ten frame is 100 is written. Student counts the 6 tens, then adds.",
+  "d48aa20e48": "Fewer: sort 30 and 89 only. Ask, which ends in 0?",
+  "b3db7f19fe": "Prerequisite first: count 90, 100 in 10s. Then ask, what comes after 100?",
+  "ef4894a2e3": "Smaller: fill 100 only, then keep going in 10s.",
+  "4f772bb537": "Give the first step: 10 × 10 = 100 is written. Student does 8 × 10, then adds.",
+  "f9aae0905c": "Smaller: 20 pencils first, 2 packs. Then 40.",
+  "3e95ec9f89": "Prerequisite first: count 0, 10, 20, 30 in 10s. Then 200, 210, 220.",
+  "c0817c1c9d": "Give the first step: 20 × 10 = 200 is written. Student does 7 × 10, then adds.",
+  "bc73772eb5": "Fewer: do 23 × 10 only. Prerequisite first: 23 tens is 230.",
+  "f746982771": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "34fa46fe5d": "Smaller: 3 coins first, 30 dh. Then all 6.",
+  "d36a001618": "Choice of 2: show only 50 and 65. Ask, which ends in 0?",
+  "71aa18305d": "Smaller: fill 330 only, then keep going in 10s.",
+  "0899a4475b": "Fewer: do 42 × 10 only. Say 42 tens, then write it.",
+  "b9b0bcd6d6": "Smaller: 30 dh first, 3 weeks. Then count on in 10s to 120.",
+  "23a911c9c3": "Choice of 2: show only 70 and 55. Ask, which ends in 0?"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange",
+ "lines": {
+  "1ce9fee77e": "Prerequisite first: 5 + 5 = 10, so 45 + 5 = 50. Then 45 + 8.",
+  "1b6511e0b2": "Smaller: 1 hundred, 0 tens, 2 ones first (102). Then 4 hundreds, 0 tens, 6 ones.",
+  "9eaa1c1c8c": "Fewer: count 50 and 25 first (75). Then add the 5.",
+  "52b6dbf1b8": "Prerequisite first: show 2 o'clock, then move the long hand to 6. Say: half past 2.",
+  "89d457e7a5": "Smaller: 2 × 3 first (3, 6). Then 4 × 3.",
+  "1e68f15076": "Prerequisite first: 4 × 3 = 12. Then say it as tens: 4 × 3 tens = 12 tens.",
+  "ca066e3fae": "Give the first step: 3 × 2 = 6 is written. Student does 20 × 2, then adds.",
+  "33e75e4b46": "Prerequisite first: say 10 ones make 1 ten. Then 18 ones is 1 ten and 8 ones.",
+  "b118a922bf": "Give the split: 24 is 20 and 4 is written. Student does 4 × 4, then 20 × 4.",
+  "ee1bba9af8": "Prerequisite first: 18 ones is 1 ten and 8 ones. Then 26 × 3.",
+  "c6978710ed": "Smaller: 2 × 15 first (10 + 20 = 30). Then 4 × 15.",
+  "043d75bb23": "Point: cover all but one row and say 32. Then count the rows: 5 rows of 32.",
+  "0befdd1bf9": "Give the first step: 10 × 4 = 40 is written. Student does 4 × 4, then adds.",
+  "7bf6284421": "Prerequisite first: 60 + 15 = 75. Then ask, is 25 × 3 equal to 615 or 75?",
+  "87ee51e3bc": "Smaller: 2 jars of 23 first (46). Then 5 jars.",
+  "def8718344": "Give the split: 17 is 10 and 7 is written. Student multiplies each part by 3.",
+  "8e2bb1e6d3": "Choice of 2: is it 3 or 4? Try 22 × 3 = 66 first, then 22 × 4.",
+  "139f6e1931": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "76c5e028ab": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8ddcf3a945": "Give the first step: 3 × 4 = 12 is written. Student does 3 × 20, then adds.",
+  "bfcca6d892": "Prerequisite first: 4 × 3 = 12, so 4 × 30 = 120. Then 35 × 4.",
+  "43ef1195a3": "Smaller: 14 × 4 first (56). Then 34 × 4.",
+  "fb640be292": "Give the fact: 5 × 5 = 25 is written. Student does 20 × 5, then adds.",
+  "2c6d849cec": "Partly done: 12 × 5 is given. Student partitions 12 into 10 and 2 and finds 60."
+ }
+}

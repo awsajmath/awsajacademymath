@@ -1,0 +1,30 @@
+{
+ "slug": "g2-equivalent-capacities-and-volumes-litres-and-millilitres",
+ "scripts": {
+  "b6a811ffac": "6 needs 4 / to *make 10*. / 7 is 4 and 3. | 6 + 4 = 10. / 10 + 3 = [13].",
+  "fc19a51827": "1 kg is 1,000 g. / 10 *equal steps* / of 100 g. | 4 steps past 1 kg / is [1] kg [400] g.",
+  "99ca2a0d8f": "I take away *tens*, / then ones. | 93 − 40 = 53. / 53 − 8 = [45]. / So 93 − 48 = [45].",
+  "2f02e60e11": "The long hand / counts *5s*. / The short hand is the hour. | 5, 10 ... 35. / It is [1:35].",
+  "dba0b642c5": "100 is 10 *tens*. / 10 − 3 = 7. | 10 tens − 3 tens / = [7] tens. / 100 − 30 = [70].",
+  "91e3f5f595": "1 L is *equivalent* / to 1,000 mL. | 1 liter / = [1,000] milliliters.",
+  "20fca0ceb9": "÷ 4 is *half*, / then half again. | Half of 1,000 is [500]. / Half of 500 is [250]. / 1,000 ÷ 4 = [250].",
+  "6b9d7ac666": "1 L is *equivalent* / to 1,000 mL. / Same amount, 2 units. | 5 × 200 mL / = [1,000] mL / = [1] L.",
+  "a57cf81119": "I count / in *200s*. | 200, 400, 600, / 800, 1,000. / 5 × 200 mL = [1,000] mL.",
+  "02edcbb7c2": "1 L is / the *whole*: 1,000 mL. | 750 mL + [250] mL / = 1 L.",
+  "a48d47dcd0": "I use / the *bond to 100*. / 3 + 7 = 10. | 30 + 70 = 100. / So 300 + [700] / = 1,000.",
+  "c6d211935d": "I count on / to 1 L: *1,000 mL*. | 350 + [650] = 1,000. / I need [650] mL more.",
+  "13ad0419a6": "1 L is 1,000 mL. / 4 *equal parts*. | 1,000 ÷ 4 = [250]. / 1 fourth of 1 L / = [250] mL.",
+  "c728f36e30": "1 L is *1,000 mL*. / I add each pair. | 500 + 500 = 1,000. / 200 + 800 = 1,000. / I circle [a] and [c].",
+  "a8fbcb82bc": "1 L is *1,000 mL*. / 100 mL is only a cup. | 1 L = [1,000] mL. / It is [False].",
+  "5318137416": "1 L is / the *whole*: 1,000 mL. | 500 mL + [500] mL / = 1 L.",
+  "68eba6d45a": "I use / a *bond to 10*. / 6 + 4 = 10. | 600 + [400] = 1,000. / So 600 mL + [400] mL / = 1 L.",
+  "12964ca874": "1 L is 1,000 mL. / I add what she *pours out*, / then take away. | 200 + 300 = [500]. / 1,000 − 500 = [500]. / [500] mL is left.",
+  "fe8807bd41": "I count on / to 1 L: *1,000 mL*. | 350 + [650] = 1,000. / I need [650] mL more.",
+  "27c84c6aa5": "1 L is *1,000 mL*. / I add each pair. | 300 + 700 = 1,000. / 100 + 900 = 1,000. / I circle [a] and [c].",
+  "31a0f18ed4": "1 L is 1,000 mL. / *Half* is 2 equal parts. | Half of 1,000 = [500]. / Half of 1 L = [500] mL.",
+  "8382f32cf8": "2 bottles / of *500 mL*. | 500 + 500 = [1,000]. / 2 × 500 mL / = [1,000] mL.",
+  "64a8a8d5d0": "I count on / to 1 L: *1,000 mL*. | 450 + [550] = 1,000. / I need [550] mL more.",
+  "ac6fc8272a": "1 L is *1,000 mL*. / I add each pair. | 250 + 750 = 1,000. / 800 + 200 = 1,000. / I circle [a], [c] and [d].",
+  "944f27e475": "1 L is 1,000 mL. / 1 fourth is / 4 *equal parts*. | 1,000 ÷ 4 = [250]. / It is [True]."
+ }
+}

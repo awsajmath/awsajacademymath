@@ -1,0 +1,31 @@
+{
+ "slug": "k-sort-objects",
+ "scripts": {
+  "5692bb1d4c": "I touch each star *once*. / The *last number* tells how many. | There are [4] stars.",
+  "4c8f3a4501": "A circle is *round*. / It has no corners. | The circle is / [the 3rd shape].",
+  "3c91ded575": "I count *each* group. / More is the greater number. | [5] is more than 2. / I circle the [5 apples].",
+  "30c35d9464": "Counting forwards, / each number is *1 more*. | 6, 7, [8].",
+  "7f0ff06510": "*Color* is a rule / we sort by. | I circle / [the middle ball].",
+  "a47a788321": "*Same* means / it matches. | Apple, star, apple. / The [2 apples] are the same.",
+  "452975198c": "*Different* means / not the same. / The kind is the same. | 3 are blue. / The [red car] is different.",
+  "4940f4fafd": "Things in a group / are the same / in *1 way*: the rule. | Sort means put / the [same] things together.",
+  "37f8c1a026": "One *rule*: color. / Each hoop is one color. | Red with red, yellow with yellow. / I sorted by [color].",
+  "8c037b9553": "The same things / can be sorted / *more than one way*. | Red here, green here. / I circle [color].",
+  "0d3c6a575e": "Each hoop has *1 shape*. / The colors are mixed. | Circles and triangles. / The rule is [shape].",
+  "e879ec5455": "*One ring*, one group. | A ring round the [3] cars. / A ring round the [4] balls.",
+  "335e81f71d": "I find what is the same / in *every* hoop. | The colors are mixed. / The rule is [shape].",
+  "2258747e76": "*Color and shape* / both match the box. | [3] blue circles, [3] blue triangles, / [2] red circles.",
+  "17767fdb81": "A rule can be *hidden*. / I check one rule / at a time. | Not color, not shape. / 2 holes and 4 holes. / The rule is [holes].",
+  "f9fa6affc9": "I check *each rule*, / one at a time. | Big here, small here. / The rule is [size].",
+  "048b778d4f": "Each hoop has *1 kind*. | Dogs and cats. / The rule is [kind].",
+  "be157e1d60": "I check *each rule*, / one at a time. | Stars here, circles here. / The rule is [shape].",
+  "0ded00647d": "All are cars. / I look at the *color*. | Red here, blue here. / The rule is [color].",
+  "713d7fc8ef": "*One ring*, one group. | A ring round the [3] apples. / A ring round the [4] pears.",
+  "c2b3863bcf": "Every ball / in the red hoop / must be *red*. | The [blue ball] is / in the wrong hoop.",
+  "0bc5922c05": "I sort by *shape*. | [2] triangles, [3] circles.",
+  "1612af3700": "The same shapes / can be sorted / *more than one way*. | Red and blue. / The rule is [color].",
+  "60ce4ca758": "I check the rule / in *every* hoop. | All red, all blue. / I circle [True].",
+  "dba1d32157": "After we sort, / we *count* each group. | Green [4], orange [3].",
+  "0cd7205e2e": "The same things sort / *more than 1 way*. | Big and small. / The rule is [size]."
+ }
+}

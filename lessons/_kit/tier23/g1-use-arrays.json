@@ -1,0 +1,29 @@
+{
+ "slug": "g1-use-arrays",
+ "lines": {
+  "7428ea73cb": "Prerequisite first: bonds to 10 with 9 + 1 and 5 + 5. Then 7 + 3.",
+  "a497eeef01": "Smaller: 2 coins of 10 dh first, 10, 20. Then 3 coins.",
+  "9996463836": "Prerequisite first: compare 6 tens and 8 tens only. Then 68 and 86.",
+  "4bec5bd14b": "Prerequisite first: 3 + 4 = 7. Then say it as tens: 3 tens + 4 tens.",
+  "0ad275d79f": "Fewer: 5 + 5 only first. Then add 5 more.",
+  "8c8994e59a": "Smaller: 2 plates of 2 first, 2, 4. Then 3 plates.",
+  "0a51043c14": "Act it out: sweep an arm across for row, down for column. Then point to the line.",
+  "251f8bea9f": "Smaller: 2 rows of 5 first, 5 + 5 = 10. Then 3 rows.",
+  "6a72375cc1": "Smaller: cover all but 2 rows, 5 + 5 = 10. Then 3 rows.",
+  "e2ab3cb7d9": "Give the fact: 3 × 5 = 15 from the rows is written. Student counts the columns and checks.",
+  "780f2fbe25": "Smaller: 1 row of 6 first. Then 2 rows: 6 + 6.",
+  "c4a60a19c8": "Fewer: write the rows fact only, 3 × 4 = 12. Then turn the array for 4 × 3.",
+  "a5414bf62c": "Smaller: 3 + 3 is 2 rows of 3 first. Then 5 rows.",
+  "8bad5b08d2": "Smaller: draw 2 rows of 3 first, 2 × 3 = 6. Then 7 rows.",
+  "d9031bbb9d": "Smaller: 1 row of 5 first. Then 2 rows: 5 + 5.",
+  "2bcd9bf22a": "Smaller: cover all but 2 columns, 2 + 2 = 4. Then 4 columns.",
+  "99647c59f8": "Fewer: write the rows fact only, 2 × 9 = 18. Then turn the array.",
+  "fa42a473b3": "Give the first step: 3 × 4 = 12 is written. Student does 12 − 2.",
+  "82c6d03d69": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5524bb7921": "Smaller: 1 row of 3 first. Then 2 rows: 3 + 3.",
+  "4e8a56ccec": "Choice of 2: show only a) and b). Ask, how many rows of 3?",
+  "838160ac95": "Smaller: 2 + 2 is 2 rows of 2 first. Then 3 rows.",
+  "8a47b7d6b9": "Fewer: find 4 × 5 in the rows only. Then turn the array for 5 × 4.",
+  "36cba1f1e9": "Fewer: do 3 × 3 = 6 only. Build 3 rows of 3 and count."
+ }
+}

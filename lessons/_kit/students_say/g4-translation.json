@@ -1,0 +1,30 @@
+{
+ "slug": "g4-translation",
+ "scripts": {
+  "df61ed2207": "7 × 8 is / 7 *groups* of 8. / 5 eights and 2 eights. | 40 + 16 = [56]. / 7 × 8 = [56].",
+  "8f1a251bf2": "*Perimeter* is the distance around. / 6 equal sides of 4 cm. | 6 × 4 = [24]. / The perimeter is [24] cm.",
+  "e2f6efda14": "The last digit / is in the *hundredths*. | 0.35 is / [35 hundredths].",
+  "e0230e7b7d": "10 ones make 1 ten. / 10 tens make 1 hundred. / I *exchange* twice. | 456 + 378 = [834].",
+  "e003a4b00b": "I count the *jumps*, / not the dots. | B is [5] squares / from A.",
+  "4e02c84c9b": "I look at / the *arrow head*. | The arrow points [left].",
+  "ba524822a9": "I count / 3 *jumps* down. | A moves [3] squares [down].",
+  "8577fb63f2": "A *translation* moves / every point the same way. / Same size, same way up. | Every vertex moves / the [same] number of squares.",
+  "e88ecf5955": "I *translate* across first, / then up. | [4] squares right, / [2] squares up.",
+  "366bd97366": "*Every vertex* moves / 3 squares right. / Same size. | The square moves / [3] squares [right].",
+  "9b057129a3": "I count from / the *same vertex*. | A to B is [4] squares right / and [2] squares down.",
+  "ea752989cd": "*Every vertex* moves / 5 squares left. | Each vertex moves / [5] squares [left].",
+  "98ebf14e49": "*Every vertex* moves / right, then down. | [2] squares right / and [3] squares down.",
+  "4bbadbe8d4": "I count from / the *same vertex*. | A to B is [3] squares [left] / and [1] square [up].",
+  "cb9effeb63": "A *translation* keeps / the same size. / B is bigger. | It is not a translation. / I circle [No].",
+  "6c595701b1": "I *translate* across first, / then down. | [3] squares right, / [1] square down.",
+  "f927bdd403": "*Every vertex* moves / 4 squares left. | Each vertex moves / [4] squares [left].",
+  "39c13be0c0": "I count from / the *same vertex*. | A moves [5] squares right.",
+  "0c4b948d8f": "*Every vertex* moves / right, then up. | [3] squares right / and [2] squares up.",
+  "5603f2b96d": "I count from / the *same vertex*. | A to B is [2] squares [left] / and [3] squares [down].",
+  "d7f3f343b6": "A *translation* is / same shape, same size, / same way up. | C is flipped. / I circle [B] and [D].",
+  "452bc768b3": "4 right, 2 left / is *2 right*. / 1 up, 3 down is 2 down. | The whole move is / [2] squares [right] / and [2] squares [down].",
+  "434d043bb5": "Going back is / the same squares, / the *opposite way*. | B to A is [3] squares [left] / and [2] squares [up].",
+  "7a9198af56": "*Every vertex* moves / right, then down. | [5] squares right / and [3] squares down.",
+  "8e6b574f0b": "I count from / the *same vertex*. | A to B is [3] squares [right] / and [4] squares [down]."
+ }
+}

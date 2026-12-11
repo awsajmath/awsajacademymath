@@ -1,0 +1,29 @@
+{
+ "slug": "k-measure-capacity",
+ "lines": {
+  "47ef74d324": "Smaller: count 3 apples first, touching each one. Then all 6.",
+  "7ac66314dc": "Choice of 2: show a level scale and a tipped scale. Ask, which is level? Then count the cubes.",
+  "bf41275cfd": "Pattern first: say 8, 9, 10 together. Then 18, 19, 20.",
+  "77ae82ee9f": "Give the first step: say 5 for the top row. Student counts on 6, 7, 8.",
+  "ebe390f20e": "Choice of 2: show a full glass and a half full glass. Ask, which is full?",
+  "02dcc4f5ac": "Smaller: count 3 cups first, then all 5.",
+  "cd847e7016": "Act it out: pour a cup of water into a bucket. Ask, which holds more?",
+  "8da291fd43": "Act it out: fill a cup to the top, pour it into a jug. Say full. Repeat and count the cups.",
+  "fa64bb55d2": "Smaller: 2 full cups fill a small jug first. Count 1, 2. Then 4.",
+  "f3e52ac8f9": "Smaller: count 3 cups first, then all 6.",
+  "cfb167f5a5": "Point: student touches each full cup and says 1, 2, 3.",
+  "ec72a64687": "Choice of 2: show a full cup and a half full cup. Ask, which one counts?",
+  "54f4b41241": "Smaller: 1 cup fills 1 jug. How many for 2 jugs? Then 4 cups.",
+  "cad5628ebc": "Prerequisite first: which is more, 4 or 2? Then circle the one with more cups.",
+  "7661b6e824": "Smaller: count 3 cups first, then all 5.",
+  "0ba05b126d": "Choice of 2: show a full cup and a half full cup. Ask, which one counts?",
+  "5a647f5913": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9c6bfd7b46": "Point: student touches each full cup and says 1, 2.",
+  "5e7b408253": "Smaller: count the row of 5 first. Then count on 6, 7.",
+  "db12352988": "Smaller: 1 cup fills 1 bottle. How many for 2 bottles? Then 3 cups.",
+  "330bd636e8": "Fewer: show rows A and B only. Ask, which is full to the top? Then C.",
+  "deb028ac99": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6935ab6860": "Smaller: 2 jugs first: 5, 10. Then 3 jugs.",
+  "6f6c118ef2": "Prerequisite first: which is more, 9 or 4? Then circle the one with more cups."
+ }
+}

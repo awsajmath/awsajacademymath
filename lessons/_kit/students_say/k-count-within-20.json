@@ -1,0 +1,26 @@
+{
+ "slug": "k-count-within-20",
+ "scripts": {
+  "af36937696": "A full row is *5*. / Then I count on. | 5 and 2 more / is [7].",
+  "7a0c540cf0": "7 comes *after* 3 / when we count. | [7] is bigger than 3.",
+  "fe274b926e": "A triangle has / *3 sides* and 3 corners. | The triangle is / [the 2nd shape].",
+  "de47c02a8a": "I *count on* / from 4. | 4 and 2 more / make [6].",
+  "256c3b01ec": "One touch, *one number*. | There are [8] stars.",
+  "d831fd37d3": "*After* means / the next number. | After 9 comes [10].",
+  "ae955311f7": "*Ten* has 2 digits: / a 1 and a 0. | I circle [10].",
+  "c5cb95fe5e": "*10 and some ones* / is a teen number. / I start at 10. | 14 is 10 / and [4] more.",
+  "eadddc6d4f": "The full frame is *10*. / I count on. | 11, 12, 13, 14. / 10 and 4 more / is [14].",
+  "03e612c6c2": "The full frame is *10*. / I count on: 11 to 16. | 10 and 6 more / is [16].",
+  "e2b07e0511": "*Count back*: / each box is 1 less. | 18, 17, [16], / [15], 14.",
+  "b3af18d508": "Every number / comes *once*. | 16, [17], 18.",
+  "6bd0f73205": "The full frame is *10*. / I count on. | 10 and 2 more / is [12].",
+  "1b58e3ea26": "The full frame is *10*. / I count on. | 10 and 3 more / is [13].",
+  "ec1ecf1ba0": "10 and 8 more. / I write the *1 first*. | It is [18], / not 81.",
+  "30ca4a0ae0": "I *count on* / to 20. | 16, 17, [18], / [19], 20.",
+  "f1f8742631": "*On* is 1 more. / *Back* is 1 less. | 10, 11, 12, [13], [14]. / 20, 19, [18], [17], [16].",
+  "8278af8f2b": "I *cross off* each one / so I count it once. | There are [11] frogs.",
+  "a91c2266e5": "*After* is the next number. / *Before* is just behind. | After 15 is [16]. / Before 20 is [19].",
+  "54c41515c5": "Noor *counts back* / from 16 to 10. | 16, 15, 14, 13, / 12, 11, 10. / I circle [15], [13], [12].",
+  "f5f966c38e": "*10 and some ones* / is a teen number. | 10 and 5 more / is [15]."
+ }
+}

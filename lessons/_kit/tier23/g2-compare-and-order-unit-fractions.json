@@ -1,0 +1,29 @@
+{
+ "slug": "g2-compare-and-order-unit-fractions",
+ "lines": {
+  "381c94f116": "Give the split: 7 is 1 and 6 is written. Student does 9 + 1, then 10 + 6.",
+  "da7bd1fd40": "Fewer: start at 50 and add one 10 dh coin first (60). Then the rest.",
+  "03359a8dc2": "Smaller: 5 tens and 2 ones first (52). Then put 3 hundreds in front.",
+  "aaccb46192": "Give the first step: 63 − 20 = 43 is written. Student takes away 3, then 5.",
+  "a2a6ddfbf3": "Prerequisite first: count all the equal parts (4). Then count the shaded part.",
+  "fc6568dabc": "Prerequisite first: which is greater, 5 or 2? Then point the open side at 5.",
+  "3349ed8d9a": "Point: student touches each part as the class counts to 6.",
+  "eee8d2753d": "Act it out: fold one paper strip into 5 and one into 7. Ask, which part is bigger?",
+  "fa0f8cdaaf": "Smaller: 1 half and 1 fourth first. Then 1 sixth and 1 fifth.",
+  "e151fd7ce9": "Point: student points to the bigger shaded part, then says less or greater.",
+  "69f339f312": "Point: student points to the smaller shaded part, then says less.",
+  "19affe62eb": "Act it out: fold a strip in half, then in half again. Ask, which part is bigger?",
+  "205fc36cc6": "Prerequisite first: 1 half or 1 fourth, which is bigger? Then 1 eighth and 1 third.",
+  "632b227d4d": "Fewer: order 2 first: 1 half and 1 tenth. Then add 1 fourth.",
+  "0bc4b4a90c": "Point: student points to the bigger shaded part, then says greater.",
+  "68f5a6fc32": "Point: student points to the smaller shaded part, then says less.",
+  "b641b2acd4": "Fewer: do 1 fifth and 1 eighth only. Draw the 2 bars first.",
+  "8b8acb2f6d": "Smaller: 1 half or 1 third first. Then 1 eleventh or 1 twelfth.",
+  "4ac46a6e9e": "Choice of 2: 6 or 9. Ask, which fits between 5 and 8?",
+  "7a35785c52": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "273740be3d": "Fewer: order 3 fractions: 1 half, 1 ninth, 1 fifth.",
+  "bd8c40ce5c": "Choice of 2: 1 third or 1 sixth. Ask, which is less than 1 fourth?",
+  "05c5aaa882": "Say it first: tenths are smaller parts than sixths. Then say who is right.",
+  "64a8c42b7a": "Fewer: order 3 fractions: 1 half, 1 ninth, 1 third."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-count-through-zero-in-multiples",
+ "scripts": {
+  "3003d6793e": "8 is double 4. / So 7 × 8 is / *double* 7 × 4. | 7 × 4 = [28]. / Double 28 is [56]. / 7 × 8 = [56].",
+  "2a01386987": "I *exchange* 1 ten / for 10 ones. | Ones: 13 − 8 = [5]. / 653 − 248 = [405].",
+  "9e9d2c3d2b": "347 is between 340 and 350. / 7 ones is past halfway, / so I *round up*. | 347 rounds to [350].",
+  "b2a1cb1e74": "*Area* counts the squares inside. / 4 rows of 6. | 4 × 6 = [24]. / The area is [24] square cm.",
+  "0d5042e3d7": "I keep counting back / past 0. / After 0 comes *−1*. | 2, 1, 0, [−1].",
+  "ff298583a5": "I count in *3s*. / I add 3 each time. | 0, 3, 6, [9].",
+  "23bb019489": "*Divide* undoes multiply. / 4 × 5 = 20. | 20 ÷ 4 = [5].",
+  "9c81ed8409": "Keep the *same jump* / through 0. / Decreasing: count back. | 4, 2, 0, / [−2], [−4]. / −4 is [4] from 0.",
+  "2078e7befd": "Keep the *same jump* / of 2 through 0. | 6, 4, 2, 0, [−2], / [−4], [−6], [−8].",
+  "92a6c8dc07": "I find the *step* first. / 4 equal gaps from 0 to 20. | 20 ÷ 4 = [5]. / 0, [−5], [−10].",
+  "b7a2657d15": "I *split* 5 into 2 and 3. / 2 back lands on 0. | 3 more is [−3]. / Then [−8], [−13].",
+  "6d98eedaef": "*Left* of 0 is negative. / Keep the jump of 3. | 6, 3, 0, [−3], / [−6], [−9], [−12].",
+  "206ac731cf": "The numbers are *decreasing* by 2, / so I count back. | [−28], [−30], [−32]. / I circle [backwards].",
+  "16915143f7": "I find the jump / between each pair, / *through 0* too. | −7, −4, −1, / 2, 5: [+3] each time. / It is [true].",
+  "75e7bf5444": "*Up* 3 m every minute. / 1 jump is 1 minute. | −15, −12, −9, / −6, −3, 0. / It takes [5] minutes.",
+  "80e148c3c7": "Keep the *same jump* / of 2 through 0. | 6, 4, 2, [0], / [−2], [−4], [−6].",
+  "801a3dbc38": "The step is *6*. / The numbers go down. | 24, 18, 12, / [6], [0], [−6].",
+  "8bdb4c77be": "The jump is *4* every time, / also through 0. | 1 − 4 = [−3]. / −3 − 4 = [−7]. / Tiny jumped only [2].",
+  "05e16ee6d0": "Keep the *same jump* / of 4 through 0. | 8, 4, [0], / [−4], [−8], [−12].",
+  "098b9b84dc": "The numbers go *up* by 5. / I count on. | −20, −15, −10, / [−5], [0], [5].",
+  "fd4919d92b": "Counting on, / the numbers go *up* by 4. | −16, −12, [−8], / [−4], 0, [4], 8.",
+  "9e50ce49cb": "The numbers are *increasing* / by 2. / I count on. | −16, −14, −12, / [−10], [−8], [−6].",
+  "7ef29e89e2": "The step is *4*. / Keep the same jump through 0. | 1 − 4 = [−3]. / I circle [b].",
+  "9525999743": "I count back in *5s* / from 15. | 15, [10], 5, 0, / [−5], [−10].",
+  "f7eff0deaf": "2 is *2 away* from 0. / 2 back lands on 0, / then 3 more. | 2, [−3], [−8]."
+ }
+}

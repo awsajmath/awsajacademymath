@@ -1,0 +1,30 @@
+{
+ "slug": "g3-what-is-area",
+ "lines": {
+  "9b4bdf707e": "Give the fact: 5 × 4 = 20 is written. Student adds 2 more 4s.",
+  "de00a2105d": "Give the split: 23 = 20 + 3 is written. Student does 20 × 3, then 3 × 3.",
+  "e3fbc2fefb": "Pair it: 1 half and 1 fourth first. Ask, which part is smaller? Then 1 third and 1 fourth.",
+  "5e759bc08f": "Smaller: 62 − 38 with one exchange first. Then 562 − 238.",
+  "1c1de69fcc": "Pair it: 1 half and 1 fourth first. Ask, which part is smaller? Then 1 third and 1 fourth.",
+  "cdb7e6e3de": "Choice of 2: square or triangle? Count the sides first.",
+  "5c902660b6": "Prerequisite first: which is greater, 15 or 12? Then write the sign.",
+  "872229a3c0": "Smaller: 2 × 3 = 3 × 2 with an array first. Then 5 × 4.",
+  "1e4c68d4aa": "Smaller: a shape of 4 squares first. Count it. Then the 15 square shape.",
+  "178ef59a2a": "Smaller: count a shape of 3 squares first. Then 7.",
+  "3a2a8ece9f": "Fewer: count A only and say 4. Ask, will B be the same? Count it.",
+  "7eca2f3fd2": "Smaller: 2 rows of 5 first, 5, 10. Then 3 rows.",
+  "c838ac3b42": "Point: point to 1 gap between the counters. Ask, is the gap counted?",
+  "955493234c": "Fewer: count a and b only. Ask, which is 5? Then c and d.",
+  "bed71b0ce9": "Fewer: count A only and write 6. Then count B and compare.",
+  "0efd980e31": "Give the first step: the row counts 3, 5 and 1 are written. Student adds them.",
+  "f02c761a0a": "Smaller: 1 row of 6 first. Then 2 rows.",
+  "104c87e368": "Fewer: count the first 3 rows only (2, 4, 7). Then the next 3 rows.",
+  "8245db972c": "Smaller: shade an area of 4 squares first. Then add 4 more.",
+  "77adb79858": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e542f501a7": "Give the first step: A has 6 squares is written. Student counts B and compares.",
+  "eefb709503": "Fewer: count a and b only. Ask, which is 6? Then c and d.",
+  "729c6461fb": "Give the first step: A = 8 and B = 5 are written. Student checks each line.",
+  "27b07c8137": "Give the first step: A has 7 squares is written. Student counts B and compares.",
+  "5c875bcfb3": "Fewer: count A only and write 10. Then count B and compare."
+ }
+}

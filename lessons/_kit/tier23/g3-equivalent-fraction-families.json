@@ -1,0 +1,30 @@
+{
+ "slug": "g3-equivalent-fraction-families",
+ "lines": {
+  "ec792d1ecb": "Give the fact: 4 × 9 = 36 is written. Student says 36 ÷ 4.",
+  "ae05b757fb": "Prerequisite first: count in 5s from 12 to 3 on a clock. Then read the hour.",
+  "d4a336de7b": "Smaller: 64 − 28 first (one exchange). Then 604 − 258.",
+  "849fd2fdef": "Smaller: 2 tens and 4 ones first (24). Then add the 5 hundreds.",
+  "23016608bb": "Act it out: fold a paper strip in half, then in half again. Ask, is the shading the same?",
+  "d82b8af9a6": "Fewer: count all the parts only. Then count the shaded parts.",
+  "bf63275063": "Point: cover the top number. Ask, how many equal parts?",
+  "6c8a457308": "Act it out: fold a strip with 1 half shaded, then fold again. Ask, did the shading change?",
+  "e941372db4": "Smaller: split 1 fifth into 2 first. Then split every fifth.",
+  "11c82a9fe4": "Give the first step: every fifth is split into 3, 15 parts. Student counts the shaded parts.",
+  "52914f5023": "Point: touch each fourth and split it into 3. Then count all the parts.",
+  "7bba7a0ed7": "Fewer: do 2 fourths = ? eighths only. Split every fourth into 2.",
+  "8831ef8ef5": "Fewer: do 2 thirds = ? sixths only. Put a ruler straight down.",
+  "5f4f39c7f5": "Fewer: do 4 twelfths = ? sixths only. Put a ruler straight up.",
+  "0f3375905e": "Choice of 2: show 2 fifths and 2 fourths bars side by side. Ask, which has more shaded?",
+  "48d8eac542": "Partly done: 1 sixth under the half is shaded. Student shades the rest and counts.",
+  "88df3f9df1": "Fewer: do 1 half = ? fourths only. Put a ruler straight down.",
+  "7d76e63a41": "Choice of 2: show Mariam's bar and a bar with every third split. Ask, which is fair?",
+  "fd6021bd6f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a518a0e27e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c53f1087ef": "Partly done: 2 eighths under the half are shaded. Student shades the rest and counts.",
+  "0c0e93300e": "Smaller: 1 half = ? fourths first. Then 1 fourth = ? eighths.",
+  "8b97488145": "Fewer: do 1 fifth = ? tenths only. Put a ruler straight down.",
+  "cf04770c9f": "Fewer: do 2 fifths = ? tenths only. Split every fifth into 2.",
+  "4871da3b0a": "Act it out: split 1 third into 3 equal parts on a bar. Ask, did we halve?"
+ }
+}

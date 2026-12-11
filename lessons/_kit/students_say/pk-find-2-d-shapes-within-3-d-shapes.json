@@ -1,0 +1,23 @@
+{
+ "slug": "pk-find-2-d-shapes-within-3-d-shapes",
+ "scripts": {
+  "144ba10ed7": "One touch, / *one number*. | 1, 2, 3, 4, 5. / [5] dots.",
+  "be5c4ec769": "*Empty* means / nothing inside. | I circle / [the empty cup].",
+  "afc0ac42a5": "The last number / is *how many*. | 1, 2, 3 ... 10. / [10] apples.",
+  "74402fc0ce": "A *double* is the same / on each side. | 4 and 4. / [4 and 4] is the double.",
+  "acbf4cb2c7": "A cube has / *flat* faces. | I circle / [the cube].",
+  "aad64e68af": "A *square* has / 4 sides the same. | I circle / [the square].",
+  "ff498cb964": "A flat *face* / is a 2-D shape. | The print shows / [the flat face].",
+  "dc5ed83ffe": "A *face* is flat. / I print it. | This shape has / a [square] face.",
+  "b7474d3fcd": "The flat ends / are *faces*. / The side is curved. | This shape has / a [circle] face.",
+  "e1c18263af": "A *face* is flat. / Long and short sides. | This shape has / a [rectangle] face.",
+  "890353f307": "A cone has / 1 flat *face*. / The point is curved. | This shape has / a [circle] face.",
+  "97ef6bad61": "The print shows / the *face* / that touched it. | [The cube] / has a square face.",
+  "c07fd035ce": "2 shapes have / a circle *face*. | [The cylinder] / or [the cone].",
+  "c2c2f3dac9": "The print shows / the *face*. / It is a circle. | I circle / [the cylinder].",
+  "af044b6d81": "Each flat *face* / makes a print. | Cube to [square]. / Cylinder to [circle]. / Prism to [rectangle].",
+  "a118c3e479": "A flat *face* / is a 2-D shape. | The cube has / a [square] face. / [The cone] made the circle.",
+  "2027bac040": "A cube *face* / has 4 sides the same. | I circle / [the square].",
+  "9d0e4133fb": "Only the flat *face* / makes a print. | The cone / prints a [circle]."
+ }
+}

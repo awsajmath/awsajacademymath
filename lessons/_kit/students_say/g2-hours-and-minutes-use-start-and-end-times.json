@@ -1,0 +1,30 @@
+{
+ "slug": "g2-hours-and-minutes-use-start-and-end-times",
+ "scripts": {
+  "71d5f63db3": "*Multiply* is equal groups. / 8 groups of 5. | 5, 10, 15, 20, / 25, 30, 35, 40. / 8 × 5 = [40].",
+  "e0cc9f70d6": "*p.m.* is after midday. | 12:30 is after midday. / Lunch is at / 12:30 [p.m.].",
+  "933d1e11f8": "2 − 7? I cannot. / I *exchange* 1 ten / for 10 ones. | 12 − 7 = 5. / 8 − 4 = 4. / 92 − 47 = [45].",
+  "c69d01dff5": "The hour hand / goes around *twice* / in 1 day. | 12 + 12 = 24. / 1 day is [24] hours.",
+  "c88a13818b": "The minute hand / goes around *once*. | 1 hour is / [60] minutes.",
+  "58bbd17eaf": "*Half* an hour / is half way around. | 3:00 to 3:30 / is [30] minutes.",
+  "83298942fb": "I *count on* / from 35 to 60. | 35 and [25] / make 60.",
+  "567fbebefa": "*Duration* is start to end. / I count on / to the o'clock. | 3:35 to 4:00 / is [25] minutes.",
+  "702edc93ea": "I *count on* in 5s / from the start time. | 6 jumps of 5. / 2:10 to 2:40 / is [30] minutes.",
+  "c16911fb58": "I stop at / the *o'clock*. | 3:35 to 4:00 is 25. / 4:00 to 4:12 is 12. / 25 + 12 = [37] minutes.",
+  "5f22732a24": "I jump the *hour* first. | 1 hour to 2:20. / 25 more to 2:45. / [1] hour and [25] minutes.",
+  "e820e4e8cf": "I *count on* / from the start time. | 5:25 to 5:50 / is [25] minutes.",
+  "07c7a02421": "I stop at / the *o'clock*. | 3:50 to 4:00 is 10. / 4:00 to 4:20 is 20. / 10 + 20 = [30] minutes.",
+  "dfde4ed36f": "An hour has / *60 minutes*, not 100. | 9:45 to 10:00 is 15. / 15 more to 10:15. / [30] minutes: [false].",
+  "10bc94534a": "I find / each *duration* first. | 40 minutes and 35 minutes. / 40 [>] 35.",
+  "2a00908406": "*Half* an hour / is half way around. | 6:00 to 6:30 / is [30] minutes.",
+  "837cee323e": "I *count on* in 5s / from the start time. | 1:05 to 1:50 / is [45] minutes.",
+  "04c1962b4b": "I stop at / the *o'clock*. | 7:40 to 8:00 is 20. / 8:00 to 8:15 is 15. / 20 + 15 = [35] minutes.",
+  "1f1364e9e5": "I find / each *duration* first. | A is [1] hour [35] minutes. / B is [1] hour [45] minutes. / Film [B] is longer.",
+  "55a8641e64": "I stop at / the *o'clock*. | 7:35 to 8:00 is 25. / 8:00 to 8:21 is 21. / 25 + 21 = [46] minutes.",
+  "0b7df9143d": "I find / each *duration* first. | A is 40 minutes. / B is 35 minutes. / [A] is longer.",
+  "af3b7f809f": "One o'clock to the next / is *1 hour*. | 7:00 to 8:00 / is [1 hour]. / I circle [c].",
+  "1a527df656": "I stop at / the *o'clock*. | 11:45 to 12:00 is 15. / 12:00 to 12:30 is 30. / 15 + 30 = [45] minutes.",
+  "06eaae5733": "I jump the *hour* first. | 1 hour to 3:50. / 45 more to 4:35. / [1] hour and [45] minutes.",
+  "5bf31a14ce": "I stop at / the *o'clock*. | 4:50 to 5:00 is 10. / 10 more to 5:10. / [20] minutes, not 60: [No]."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "k-count-on-from-any-number",
+ "lines": {
+  "502b221ae7": "Smaller: count 3 counters first, then 5.",
+  "5ce5471f99": "Choice of 2: show the circle and one shape with corners. Ask, which is round?",
+  "4d154cff98": "Smaller: compare 2 and 5 first. Then 4 and 9. Ask, which is less?",
+  "9920e8f999": "Choice of 2: show only five and one other word. Say each, then circle five.",
+  "3c05530333": "Smaller: count 2 counters first, then 3.",
+  "d59ddcaf41": "Say it first: count 1, 2, 3 together, then say the next number.",
+  "2fc1c6fdd8": "Choice of 2: show only 7 and one other numeral. Say each, then circle 7.",
+  "50f2fd1760": "Smaller: start at 2 and count on 1: 3. Then start at 4.",
+  "40312322f3": "Smaller: start at 5, count on 1 yellow: 6. Then the next one.",
+  "b8aa46e112": "Smaller: start at 5, count on to 7. Then keep going to 10.",
+  "400c6b0a70": "Smaller: count on 1 from 3, then 2. Then all 4 hops.",
+  "0881d7b1e7": "Give the first step: 5 is said. Student says the next: 6, 7.",
+  "e6df6176c8": "Partly done: 6 is written. Student says 7, 8.",
+  "897507b629": "Fewer: fill 4, 5, 6 only. Then 8, 9.",
+  "fcf45d748a": "Smaller: start at 6, count on 1: 7. Then count on 3.",
+  "902d065251": "Say it first: count 3, 4, 5, 6 together. Then ask, did Khalid say 5?",
+  "df19f08ff1": "Fewer: write 7 and 8 only. Then 9, 10.",
+  "912ebd0dac": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "42957acbd9": "Give the first step: 8 is written. Student writes 9, 10.",
+  "5286496676": "Fewer: write 4 and 5 only. Then 6, 7.",
+  "e2bf491053": "Prerequisite first: after 2 comes 3, after 3 comes 4. Then 4 and 1 more.",
+  "a980b973e5": "Fewer: write 5, 6, 7 only. Then 8, 9, 10.",
+  "867560fd33": "Smaller: count on 2 from 2 first: 4. Then count on 5.",
+  "b4d24033ba": "Give the first step: three is shown as 3. Student counts on: 4, 5, 6.",
+  "937521ba7a": "Smaller: count on 1 from 4: 5. Then count on 3.",
+  "a7bac66e5e": "Smaller: count on 1 from 7: 8. Then count on 3 with fingers.",
+  "5371399930": "Say it first: count 5, 6, 7, 8 together. Then say the next number."
+ }
+}

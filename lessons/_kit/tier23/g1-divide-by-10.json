@@ -1,0 +1,33 @@
+{
+ "slug": "g1-divide-by-10",
+ "lines": {
+  "8a92a44a1b": "Give the split: 6 is 1 and 5 is written. Student makes 10, then adds 5.",
+  "25934824af": "Prerequisite first: 7 + ? = 10. Then say it as tens: 7 tens + ? tens = 10 tens.",
+  "c7ad4eb862": "Prerequisite first: which is less, 3 tens or 8 tens? Then 38 or 83.",
+  "700e1aa127": "Say it first: count 5, 10, 15 together on fingers. Student says the next 2.",
+  "015090f2b3": "Smaller: 2 groups of 10 first: 10, 20. Then 4 groups of 10.",
+  "a92fcc5c47": "Say it first: count 0, 10, 20 together. Student says the next ten.",
+  "82bb16c5c4": "Smaller: how many tens in 30 first (3). Then in 60.",
+  "3c41bb6c88": "Smaller: 20 ÷ 10 first: 20 is 2 tens. Then 40 ÷ 10.",
+  "ca08950f0d": "Smaller: 20 candies in jars of 10 first (2 jars). Then 40.",
+  "10e15ccdb1": "Smaller: share 20 between 10 plates first (2 each). Then 30.",
+  "d39df96629": "Smaller: tens in 30 first (3). Then tens in 80.",
+  "31b0661dc9": "Smaller: jumps of 10 to 30 first (3). Then to 90.",
+  "1dbb31946d": "Give the fact: 2 × 10 = 20 is written. Student says 20 ÷ 10.",
+  "1f6efcf5a6": "Give the fact: 7 × 10 = 70 is written. Student says 70 ÷ 10.",
+  "f1e6514ebe": "Smaller: 30 crayons in packs of 10 first (3). Then 60.",
+  "02a764ebde": "Fewer: do ? ÷ 10 = 2 only. Ask, 2 tens is what number?",
+  "57040ae3a0": "Fewer: check 2 only, 30 ÷ 10 and 40 ÷ 10. Ask, which equals 3?",
+  "0af0049861": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "33a5e303cd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b40d1ee4ca": "Smaller: share 20 counters between 10 boxes first (2 each). Then 40.",
+  "2375237653": "Smaller: 30 ÷ 10 first (3 tens). Then 50 ÷ 10.",
+  "5ccc3f0656": "Choice of 2: show only 10 and 1. Ask, how many tens in 100?",
+  "5eb5366835": "Fewer: do step 1 only, 80 − 20 = 60. Then 60 ÷ 10.",
+  "3f6a7edce2": "Fewer: work out 100 ÷ 10 only (10). Then 20 ÷ 2. Ask, the same?",
+  "d6749fc857": "Smaller: 20 candies in jars of 10 first (2 jars). Then 40.",
+  "ea12068ad8": "Give the fact: 7 × 10 = 70 is written. Student says 70 ÷ 10.",
+  "e9c3af4efa": "Smaller: 30 crayons in packs of 10 first (3). Then 60.",
+  "30693c3a1b": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g1-tell-the-time-to-5-minutes",
+ "lines": {
+  "700e1aa127": "Smaller: count 5, 10 on 2 hands first. Then 15, 20, 25.",
+  "8612ed5b5a": "Prerequisite first: 3 + 2 = 5. Then say it as tens: 3 tens + 2 tens.",
+  "50b64a2145": "Smaller: show 3 o'clock first. Then move the minute hand to 6.",
+  "030ae24885": "Choice of 2: show 2 equal parts and 2 unequal parts. Ask, which shows halves?",
+  "ee4a69251b": "Smaller: count 5, 10, 15, 20 first. Then from 30.",
+  "29dd09da8f": "Choice of 2: point to the long hand, then the short hand. Ask, which is the minute hand?",
+  "67eff5111f": "Prerequisite first: the minute hand on 6 is half past. Then on 3 is quarter past.",
+  "e9756e5599": "Say it first: student counts 5, 10 on the face with you. Then says past.",
+  "bf527baafb": "Give the first step: count 5, 10 is done. Student says past and the hour.",
+  "a4a50cc0d8": "Prerequisite first: the minute hand on 11 is 5 minutes to. Then on 8.",
+  "593b00b6b2": "Smaller: the minute hand on 1 first (5 minutes past). Then on 5.",
+  "c0c9d1e4ed": "Point: student points to 11, then jumps to 12. Then says 5 minutes to 7.",
+  "13b69f126c": "Give the first step: the short hand is drawn. Student draws the long hand on 4.",
+  "b64d81b289": "Prerequisite first: count 5, 10 on the face. Then ask, 2 minutes or 10 minutes?",
+  "e715b23633": "Point: student points to the minute hand on 1. Then says 5 minutes past.",
+  "3acf2f28c1": "Smaller: the minute hand on 2 first (10 minutes past). Then on 5.",
+  "21dcb25d61": "Give the first step: the short hand is drawn. Student draws the long hand on 2.",
+  "993934a7f3": "Prerequisite first: the minute hand on 11 is 5 minutes to. Then on 10.",
+  "6499f980ac": "Prerequisite first: count 5, 10, 15, 20 on the face. Then ask, 4 or 20 minutes?",
+  "a61e273af0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2e57c26200": "Choice of 2: cross out 4 minutes past 7. Then choose from the other 2.",
+  "f9e42a527e": "Give the first step: the short hand is drawn. Student counts back 5 fives from 12.",
+  "155277ae25": "Partly done: quarter to 6 is written. Student counts 5, 10, 15 to 12.",
+  "3aafc888fa": "Give the first step: the short hand is drawn. Student counts back 2 fives from 12."
+ }
+}

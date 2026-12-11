@@ -1,0 +1,30 @@
+{
+ "slug": "g3-complete-a-symmetric-figure",
+ "lines": {
+  "d836cc6f23": "Prerequisite first: 4 × 6 = 24. Then double it for 8 × 6.",
+  "0ed2ef44c8": "Smaller: 200 + 100 first. Then 50 + 25. Then put them together.",
+  "ed4954dc01": "Give the first step: 3:40 to 4:00 is 20 minutes is written. Student adds the last 5 minutes.",
+  "e1c865df07": "Smaller: 56 + 78 first, exchange 10 ones. Then 456 + 378.",
+  "9424163253": "Choice of 2: a rectangle folded on the vertical line, and one folded wrong. Ask, which halves match?",
+  "dd84d5b5c9": "Smaller: a dot 1 square from the line first. Then the dot 3 squares away.",
+  "beff18fe13": "Choice of 2: show a square and a rectangle. Ask, which has 4 equal sides?",
+  "3a4e70b4e5": "Prerequisite first: a dot 1 square from the line, its partner 1 square on the other side. Then 2.",
+  "b4110368b8": "Fewer: reflect 1 square first, then the other 2.",
+  "42fc223f31": "Fewer: reflect 1 vertex first, 2 squares right. Then the rest.",
+  "8695bcd411": "Give the first step: the vertices on the line are marked. Student reflects the top vertex 2 below.",
+  "bfdc7fb55d": "Fewer: reflect 1 square first, then the other 3.",
+  "842e5cd055": "Fewer: reflect the vertex 1 square away first. Then the vertex 2 squares away.",
+  "2f67ceb3db": "Point: point to the nearest square, 1 away, then its partner, 2 away. Ask, same or not?",
+  "14c4e1ee86": "Give the first step: A is 3 squares from the line is said. Student marks 3 on the other side.",
+  "f132c3b8ab": "Fewer: reflect 1 square first, then the other 2.",
+  "90568a73be": "Fewer: reflect 2 squares first, then the other 3.",
+  "cb81008781": "Smaller: reflect 1 square across the diagonal first, (0, 2). Then the other 3.",
+  "e1d8253aa5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d718a2a3b2": "Fewer: reflect 1 vertex first, 2 squares right. Then the other vertex.",
+  "8fa1d755f8": "Point: point to the vertex on the line; it stays. Then reflect only the bottom vertex.",
+  "314f008435": "Choice of 2: hexagon or pentagon? Reflect, then count the vertices.",
+  "ef63fd925c": "Fewer: check only A and B first. Ask, same distance from the line?",
+  "6ae92863ab": "Smaller: a dot 1 square from the line first. Ask, how far is its partner?",
+  "608e7bc347": "Fewer: reflect 1 vertex first, 2 squares right. Then the other vertex."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g3-make-a-whole-with-hundredths",
+ "scripts": {
+  "b8ecfcdd3c": "10 ones make 1 ten. / I *exchange* in the ones. | 5 + 8 = [13]. / 4 + 3 + 1 = [8]. / 45 + 38 = [83].",
+  "4c89a0a79a": "I read the *hour*, / then the minutes past. | The minute hand is on 3: / [15] minutes. / It is [8:15], quarter past 8.",
+  "a7a40e3184": "I count on / from the *greatest* coin. | 25, 50, 60, 65. / It is [65] dh.",
+  "72c3f9f8d7": "*Divide* is sharing equally. / 15 in 3 equal rows. | 1 row is [5]. / 15 ÷ 3 = [5].",
+  "0b9bb52e24": "6 and 4 *make 10*. / So 6 tens and 4 tens / make 10 tens. | 60 + [40] = 100.",
+  "d7e618f880": "*10 tenths* / make 1 whole. | 7 + 3 = 10. / 0.7 + [0.3] = 1.",
+  "20aeb62899": "*100 hundredths* / make 1 whole. | 10, 20, 30 ... 100. / [100] hundredths / make 1 whole.",
+  "bb0f6778c2": "The bond to 100 / gives the *bond to 1*. | 65 + 35 = 100. / So 0.65 + [0.35] = 1.",
+  "75cff8c6cf": "*100 hundredths* / make 1 whole. / 1 square is 1 hundredth. | Shaded is [0.91]. / Not shaded is [0.09]. / 91 + 9 = 100.",
+  "f063582bb7": "*100 hundredths* / make 1 whole. / I use the bond to 100. | Shaded is [0.23]. / 23 + 77 = 100. / Not shaded is [0.77].",
+  "354c933b76": "100 beads are 1 whole. / 1 bead is / 1 *hundredth*. | 34 + 66 = 100. / [34] hundredths + [66] hundredths / = 1 whole.",
+  "8e60ce2fa5": "1 whole is / *100 hundredths*. / 0.85 is 85 hundredths. | 85 + 15 = 100. / 0.85 + [0.15] = 1.",
+  "2fd9992756": "Tenths are not hundredths. / 0.6 is / *60 hundredths*. | 60 + 40 = 100. / 0.6 + [0.4] = 1. / Tiny is wrong: [No].",
+  "54c6e82361": "1 m is *100 cm*. / 1 cm is 1 hundredth / of 1 m. | 36 + 22 = 58. / 100 − 58 = [42]. / [42] cm is [0.42] m.",
+  "4239469d42": "Shaded and not shaded / make *1 whole*. | Shaded is [0.45]. / 45 + 55 = 100. / Not shaded is [0.55].",
+  "0039e47a1f": "The bond to 100 / gives the *bond to 1*. | 75 + [25] = 100. / So 0.75 + [0.25] = 1.",
+  "db3f221ea5": "The bond to 100 / gives the *bond to 1*. | 81 + 19 = 100. / [0.81] + 0.19 = 1. / [0.99] + 0.01 = 1.",
+  "b7e6c7ba98": "QR 1 is / *100 dirhams*. / I use the bond to 100. | 45 + 55 = 100. / QR 1 − 0.45 / = QR [0.55].",
+  "3c9714869a": "*100 hundredths* / make 1 whole. | 34 + 66 = 100. / 0.34 + [0.66] = 1. / [34] hundredths + [66] hundredths.",
+  "241a333cc1": "*100 hundredths* / make 1 whole. | 40 + 60 = 100. / 40 hundredths + [60] hundredths / = 1 whole.",
+  "28579026e8": "1 bead is / 1 *hundredth*. | 52 + 48 = 100. / [0.52] + [0.48] = 1.",
+  "2470249935": "I change each part / to *hundredths*. / 100 hundredths make 1. | 40 + 60 = 100: [yes]. / 37 + 63 = 100: [yes].",
+  "0c3c14a0bb": "I add the parts / I *know* first. | 0.25 + 0.25 = [0.50]. / 50 + 50 = 100. / The missing part is [0.5].",
+  "1b839e24b4": "Tenths are not hundredths. / 0.8 is / *80 hundredths*. | 80 + 20 = 100. / 0.8 + [0.2] = 1. / Tiny is wrong: [No]."
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "pk-grouping",
+ "scripts": {
+  "71b6994670": "Touch each dot / *once*. | 1, 2, 3, 4. / [4] dots.",
+  "8a22e62bbd": "A *triangle* / has 3 corners. | I circle / the [triangle].",
+  "f82efe0360": "Line up the ends. / The *longer* one / goes further. | The [pink] ribbon / is longer.",
+  "f097479c9f": "The *heavier* side / goes down. | The [brick] / is heavier.",
+  "6bdd8f15ff": "Touch each raisin / *once*. | 1, 2, 3, 4, 5, [6]. / [6] raisins.",
+  "9b910864d3": "*Equal* means / the same. | 3 and 3. / The [first] picture.",
+  "efd968e851": "The *same number* / in each group. | Then we count / the [groups].",
+  "0247dd4b0e": "*3 on each* cookie. / Count the cookies. | 1, [2]. / [2] groups of 3.",
+  "74bcf1f09c": "*3 on each* cookie. / Count the cookies. | 1, 2, [3]. / [3] groups of 3.",
+  "f3baaac536": "*2 on each* cookie. / Count the cookies. | 1, 2, 3, [4]. / [4] groups of 2.",
+  "6a5a93771c": "*3 in each* tower. / Count the towers. | [4] towers of 3. / Towers of 2 / make [6].",
+  "efa1f118ea": "*3 in each* pot. / 1 is not enough. | [2] pots of 3. / [1] is left over.",
+  "eff44f9649": "*4 in each* team. / Count the teams. | 1, [2]. / [2] teams of 4.",
+  "829fe6e82c": "*2 on each* cookie. / The same number. | 2, 2 and 2. / [2] on each cookie.",
+  "8f0d7dc62b": "*Groups of 3*. / 1 is not enough. | [2] loops of 3. / [1] is left over.",
+  "4bbb5513df": "*3 on each* cookie. / Count the cookies. | 1, 2, [3]. / [3] groups of 3.",
+  "cef45c46da": "*Groups of 2*. / Count the loops. | 1, 2, [3]. / [3] groups of 2. / I circle [3].",
+  "254e69690b": "*Groups of 4*. / Count the loops. | 1, 2, [3]. / [3] teams of 4. / I circle [3]."
+ }
+}

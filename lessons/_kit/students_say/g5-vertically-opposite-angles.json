@@ -1,0 +1,30 @@
+{
+ "slug": "g5-vertically-opposite-angles",
+ "scripts": {
+  "9ce99c74f8": "12 is *10 and 2*. / I multiply each part. | 7 × 10 = [70]. / 7 × 2 = [14]. / 7 × 12 = [84].",
+  "334e8f3393": "The *mean* is the total / shared equally. | 4 + 7 + 10 = [21]. / 21 ÷ 3 = [7].",
+  "2b877b8f22": "*Volume* = length × width × height. | 6 × 2 = [12]. / 12 × 3 = [36]. / The volume is [36] cubic cm.",
+  "02d0b8262b": "I divide by 4 / to find *1 fourth*. / Then I multiply by 3. | 8 ÷ 4 = [2]. / 2 × 3 = [6]. / 3 fourths × 8 = [6].",
+  "49a35d14ff": "I *count on* to 180. | 132 + 8 = 140. / 140 + 40 = 180. / 180 − 132 = [48].",
+  "84f09f1409": "Angles on a straight line / *make 180°*. | 180 − 70 = [110]. / a = [110°].",
+  "db5ffec2ec": "*Intersect* means / cross at one point. | The lines cross: [Yes].",
+  "f68769e451": "When 2 straight lines cross, / *vertically opposite* angles / are equal. | 50° faces [50°]. / 130° faces [130°].",
+  "f14b57cb49": "*Vertically opposite* angles / are equal. | b faces 62°. / b = [62°].",
+  "c9f32ec04c": "Angles on a straight line / *make 180°*. / Facing angles are equal. | 180 − 62 = [118]. / a = [118°]. / c faces a: c = [118°].",
+  "41dbcf0a03": "Vertically opposite angles / need *2 straight lines*. | One line is bent. / I circle [No].",
+  "e332a98072": "*Vertically opposite* angles / are equal. | b faces 35°. / b = [35°].",
+  "f3508fdb97": "*Vertically opposite* angles / are equal. | d faces 110°. / d = [110°].",
+  "b2cc1047bd": "*Vertically opposite* angles / face each other / across the point. | [a and c]. / [b and d].",
+  "f18e62181d": "A line *makes 180°*. / Facing angles are equal. | x = 180 − 125 = [55°]. / y = [125°]. / z = x = [55°].",
+  "ae49d52c7e": "*Vertically opposite* angles / are equal. | a faces 48°. / a = [48°].",
+  "62173c1b80": "*Vertically opposite* angles / are equal. | a faces 105°. / a = [105°].",
+  "dbe20fe8a0": "A line *makes 180°*. / Facing angles are equal. | a = 180 − 64 = [116°]. / b = [64°]. / c = [116°].",
+  "3e51a338a8": "The 2 a angles are *equal*. / a + a = 140. | 140 ÷ 2 = [70]. / a = [70°]. / b = 180 − 70 = [110°].",
+  "bb08fe07f8": "A line *makes 180°*. / Facing angles are equal. | x = 180 − 132 = [48°]. / y faces 132°: [132°].",
+  "19d374829c": "Angles on a straight line / *make 180°*. | 180 − 30 = [150]. / a = [150°].",
+  "1133b51589": "a and b do not face. / They are on a line: / they *make 180°*. | a + b = [180°]. / Tiny is [False].",
+  "3ccab840a0": "I need *2 straight lines* / that cross. | B has a bent line. / C does not cross. / I circle [A] only.",
+  "f1556312f0": "a + b = *180°*. / a is 1 part, b is 2. / That is 3 equal parts. | 180 ÷ 3 = [60]. / a = [60°]. / b = [120°].",
+  "ea1665626c": "*Vertically opposite* angles / are equal. | a faces 140°. / a = [140°]."
+ }
+}

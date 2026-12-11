@@ -1,0 +1,30 @@
+{
+ "slug": "g4-problem-solving-with-coordinates",
+ "lines": {
+  "0905ba1fb1": "Give the fact: 10 × 6 = 60 is written. Student takes away 6.",
+  "fe4bdd6345": "Give the first step: 4,800 and 4,900 are written, halfway 4,850. Student says which is closer.",
+  "949797f708": "Prerequisite first: 5 + 5 + 5 + 5 = 20. Then say it as 4 × 5.",
+  "7fa4ef4632": "Partly done: the ones (7 + 5 = 12) are done. Student adds the tens, then the hundreds.",
+  "c36f6ca687": "Pair it: in (3, 4), y = 4. Then in (6, 8), y = ?",
+  "4e148f28d0": "Choice of 2: x or y. Student points to the first numbers: 2 and 2.",
+  "55fb003570": "Smaller: 6 − 4 first, then 12 − 4.",
+  "3d07c74641": "Say it first: across keeps y the same, up keeps x the same. Then look at (2, 5) and (6, 5).",
+  "6e60378500": "Give the first step: y = 5 is written. Student finds x from (6, 8).",
+  "3813d3c718": "Fewer: find A only. Give the first step: y = 6 is written.",
+  "208840ae97": "Fewer: find the length only (10 − 3). Then the width.",
+  "874ee0da1b": "Fewer: find A only. Give the first step: x = 12 is written.",
+  "43ee799b4a": "Choice of 2: show only (2, 1) and (1, 2). Ask, which has x = 2?",
+  "fdcadcb728": "Give the first step: x = 2 is written. Student finds y from (6, 1).",
+  "c3b59c7833": "Partly done: (0, 6) and (1, 5) are plotted. Student plots (2, 4), then says the line's direction.",
+  "cc7e47911e": "Fewer: find the top left vertex only. Give the first step: y = 4.",
+  "032e1019db": "Fewer: find the top right vertex only. Give the first step: y = 7.",
+  "d9e193f88f": "Fewer: find P only. Give the first step: y = 3.",
+  "6cd91fc6b6": "Fewer: find A only. Give the first step: x = 2.",
+  "23f0e83cfd": "Give the first step: the vertical side is 16 − 4 = 12 is written. Student does 18 − 12.",
+  "6d7f17dd72": "Give the split: length 6, width 4 is written. Student adds 6 across and 4 up from (1, 1).",
+  "c60b4db95d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "aede27cc4c": "Give the first step: width 2, length 9 is written. Student does 3 + 9.",
+  "e7dd698b85": "Choice of 2: show only (8, 8) and (8, 2). Ask, which has y = 8?",
+  "1f2217090a": "Smaller: side 1 from (2, 2) first: (3, 3). Then side 4."
+ }
+}

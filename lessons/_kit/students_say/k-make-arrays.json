@@ -1,0 +1,25 @@
+{
+ "slug": "k-make-arrays",
+ "scripts": {
+  "4df0867c88": "The top row is *5*. / I count on: 6, 7. | There are [7] counters.",
+  "f46c626aa1": "A square has *4 sides*, / all the same length. | The square is / [the 3rd shape].",
+  "a5055e1731": "Both have 1 ten. / 9 ones is *more* than 5. | [19] is greater / than 15.",
+  "c4797b2b9c": "Counting in 10s / adds *1 ten* each time. | 50, 60, [70].",
+  "e0e5d4917e": "Count in 2s: / each step is *2 more*. | 2, 4, 6, [8].",
+  "8a209d8494": "Count in 5s: / each step is *5 more*. | 5, 10, 15, [20].",
+  "1a58588090": "I count *row by row*. / I touch each one once. | There are [6] counters.",
+  "7f2b23f263": "A *row* goes across. / A *column* goes down. | Equal rows and columns / make an [array].",
+  "9c00182a77": "*Rows* go across. / Each row has 5. | [3] rows of 5. / 5, 10, 15. / [15] in all.",
+  "53ab6f0c8d": "*Columns* go down. / It is the same array. | [5] columns of 3. / [15] in all.",
+  "5db41031df": "*Columns* go down. | There are [4] columns / of 3.",
+  "ca9fc772e4": "An *array* needs / equal rows. | 5 and 4 are not equal. / It is [not] an array.",
+  "3315ae671a": "Each tree is a *row*. / 2 birds in each row. | [5] rows of 2. / 2, 4, 6, 8, 10. / [10] in all.",
+  "fd7b59e1a9": "*Rows* go across. | There are [3] rows.",
+  "b9c924cc62": "I count the *rows*, / then in all. | [2] rows of 5. / [10] in all.",
+  "1fcd15181e": "*Equal rows* / make an array. | The [right] one / has 3 rows of 3.",
+  "f328b63a49": "I count the *rows*, / then each row, / then in all. | [2] rows of 4. / [8] in all.",
+  "5410bb2d25": "Rows of 10: / I count in *10s*. | [4] rows of 10. / 10, 20, 30, 40. / [40] in all.",
+  "5c9f2df008": "*Columns* go down. | There are [6] columns / of 2.",
+  "ea615c4312": "Each row has / the *same* number. | 3 rows of 2: / 2, 4, 6. / [6] in all."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+ "scripts": {
+  "e29ec1c46b": "8 sevens is / 10 sevens *take away 2 sevens*. | 7 × 10 = 70. / 70 − 14 = 56. / So 7 × 8 = [56].",
+  "3ea80c3d96": "The bottom number / counts the *equal parts*. / The top counts the shaded. | [3] out of [8] parts. / It is [3 eighths].",
+  "4991c33a3c": "I add each place. / 10 ones make 1 ten, / so I *exchange*. | 4,325 + 1,248 / = [5,573].",
+  "04324e980d": "*Area* is / length × width. | 6 × 4 = [24]. / The area is [24] cm².",
+  "ad499c8b57": "The first place / after the point / is *tenths*. | 7 tenths / is [0.7].",
+  "c725c01a9d": "The digit's *place* / gives its value. | The 4 is in the tenths. / It is worth [0.4].",
+  "62ea215685": "*Hundredths* is / the 2nd place / after the point. | 6 hundredths / is [0.06].",
+  "5407ed177d": "I say *and* / at the point. / I say the last place. | 2.345 is 2 and / 345 thousandths. / 2 + [0.3] + [0.04] + [0.005].",
+  "706e647aca": "The last place / is *thousandths*. | 0.456 is / [456 thousandths]. / It is [0.4] + [0.05] + [0.006].",
+  "7247ff2eb2": "*And* means / the decimal point. | 3.27 is / 3 and [27 hundredths]. / It is 3 + [0.2] + [0.07].",
+  "24d233768e": "No hundredths, / so I write *0* / to hold the place. | 5 + 0.3 + 0.008 / = [5.308].",
+  "3fd3cc1f23": "The last place / is *thousandths*. | 0.384 is / [384 thousandths].",
+  "6c960de126": "The digit's *place* / gives its value. | 4.62 = 4 + [0.6] / + [0.02].",
+  "93c8334622": "*And* means / the decimal point. / Hundredths is 2 places. | Two and fifteen hundredths / is [2.15].",
+  "bf4b57ccf6": "No tenths, / so I write *0* / to hold the place. | 6 + 0.04 + 0.009 / = [6.049].",
+  "8ed7d4df05": "1 place after the point / is *tenths*. | 0.7 is / [7 tenths].",
+  "9d7382aee1": "3 places after the point / is *thousandths*. | 0.637 is / [637 thousandths].",
+  "fc13387f99": "Each digit times / its *place value*. / The last place is thousandths. | The digits are [2], [1], [5]. / In words: / [six and two hundred fifteen thousandths].",
+  "515ee5b0cc": "Each digit times / its *place value*. / 0 tenths adds nothing. | 5 × 1 / + [9] × 1 hundredth / + [3] × 1 thousandth.",
+  "6740269015": "The digit's *place* / gives its value. | 0.25 = [0.2] + [0.05].",
+  "81c0d4e6ab": "Each digit times / its *place value*. / The last place is thousandths. | [4] × 1 tenth, / [6] × 1 hundredth, / [2] × 1 thousandth.",
+  "67f175e877": "*Hundredths* is / the 2nd place. / 0 holds the tenths. | Ali is [wrong]. / Five and six hundredths / is [5.06].",
+  "76273708a8": "Each digit times / its *place value*. | [3] × 1 tenth, / [7] × 1 hundredth, / [5] × 1 thousandth.",
+  "0834310bd1": "0 holds the tenths. / The last place / is *hundredths*. | 4.09 is / [four and nine hundredths].",
+  "7dcc5d7660": "*And* means / the decimal point. / Thousandths is 3 places. | Nine and forty-two thousandths / is [9.042].",
+  "4014eb6730": "0 hundredths / is worth *0*. | 8.502 = 8 + [0.5] / + [0.002].",
+  "4bfe8f6a27": "Each value goes / in its *place*. | 3 + 0.4 + 0.06 / = [3.46]."
+ }
+}

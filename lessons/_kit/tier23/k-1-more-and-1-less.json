@@ -1,0 +1,32 @@
+{
+ "slug": "k-1-more-and-1-less",
+ "lines": {
+  "f13783312c": "Give the first step: 5 in the full row is written. Student counts on 6, 7, 8.",
+  "cc4267f419": "Choice of 2: show only the circle and a square. Ask, which is round?",
+  "dfcdc5f8d3": "Smaller: compare 2 and 7 first. Then 12 and 17.",
+  "10cd4f2193": "Smaller: 2 and 1 first. Then 5 and 3, counting on from 5.",
+  "49c3c5954d": "Smaller: after 8 first, then after 18. Ask, what is the same?",
+  "687ccc6dc1": "Say it first: count 7, 8, 9, 10 aloud. Then ask, what came before 10?",
+  "0b77026cc8": "Smaller: 1 more than 2 first, then 1 more than 6.",
+  "da95fde040": "Smaller: within 5 first. 1 more than 2, 1 less than 2. Then the teen numbers.",
+  "6f3867c9c8": "Smaller: 1 more than 3 first, then 1 more than 13.",
+  "1c8ac9ae5b": "Smaller: 1 less than 4 first, then 1 less than 11.",
+  "9b6322076b": "Partly done: 16 balls are counted. Student touches the new ball and says 17.",
+  "a8f6df0321": "Smaller: 1 less than 9 first, then 1 less than 19. Ask, what is the same?",
+  "85c9415094": "Smaller: 1 more than 2 on the track first, then 1 more than 12.",
+  "6f70f603e0": "Say it first: count back 22, 21, 20, 19 aloud. Then ask, 1 less than 20?",
+  "e519c4e342": "Choice of 2: is it 13 or 15? Check 1 more than each one.",
+  "f2b5d4a2de": "Act it out: 3 children sit, 1 more sits. Then 13 and 1 more.",
+  "ae545f7939": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a1ed1669ec": "Smaller: 1 more than 1 first, then 1 more than 11.",
+  "cf20a38b7b": "Smaller: 1 more than 7 first, then 1 more than 17.",
+  "5a2c7dec8a": "Smaller: 1 less than 5 first, then 1 less than 15.",
+  "0bbdaa7226": "Say it first: count 12, 13, 14, 15 aloud. Then color 1 more than 14.",
+  "0c9c507eb9": "Smaller: 1 more than 7 first, then 1 more than 17.",
+  "16ce0aaae7": "Choice of 2: is it 14 or 16? Check 1 less than each one.",
+  "3ea29864d3": "Say it first: 1 more than 2 is 3, 2 is 1 less than 3. Then 12 and 13.",
+  "8e26328ba3": "Give the first step: 1 less than 12 is 11 is written. Student finds the number 1 more is 11.",
+  "99801b938a": "Smaller: 1 less and 1 more than 5 first. Then 15.",
+  "0afee5d809": "Prerequisite first: count back 20, 19, 18 aloud. Then write 1 less than 20."
+ }
+}

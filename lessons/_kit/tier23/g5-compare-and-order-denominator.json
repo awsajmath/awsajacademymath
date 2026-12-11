@@ -1,0 +1,30 @@
+{
+ "slug": "g5-compare-and-order-denominator",
+ "lines": {
+  "d1700b8996": "Give the split: 12 is 10 and 2 is written. Student does 7 × 10 and 7 × 2, then adds.",
+  "91617d9cac": "Give the first step: 12 − 4 = 8 is written. Student does 8 × 3.",
+  "5c1e856dbe": "Smaller: read a point at (2, 0) first, across only. Then point B, across then up.",
+  "02fe9fc2df": "Choice of 2: is 4.67 closer to 4.6 or 4.7? Point on a line with 4.65 marked.",
+  "d846e273d2": "Give the first step: × 4 arrows on top and bottom are drawn. Student does 2 × 4.",
+  "bc1409d357": "Fewer: list multiples of 4 to 12 together. Student circles the one that is also in 6, 12.",
+  "d349d300d0": "Smaller: 3 eighths and 4 eighths first. Cover the denominators, compare 3 and 4.",
+  "ca87ad57df": "Prerequisite first: 1 half = 2 fourths. Ask, same amount? Then 2 thirds = 8 twelfths.",
+  "f12b332963": "Give the first step: 2 thirds = 12 eighteenths is written. Student compares 12 and 11.",
+  "b9d915fe44": "Give the fact: 3 × 4 = 12. Student makes 2 thirds and 3 fourths into twelfths, then compares.",
+  "99cca28324": "Fewer: order 3 eighths and 1 half only. Give the first step: 1 half = 4 eighths.",
+  "76db646ef5": "Give the first step: 3 fifths = 6 tenths is written. Student compares 6 and 7.",
+  "231ad47ce7": "Give the first step: 5 sixths = 10 twelfths is written. Student compares 10 and 7.",
+  "abd71c1284": "Give the fact: 3 × 5 = 15. Student makes both into fifteenths, then compares 10 and 12.",
+  "03ea02da12": "Prerequisite first: compare 1 half and 1 fourth. Ask, is the greater numerator always greater? Then Tiny's claim.",
+  "f75970fc35": "Smaller: 1 half and 1 fourth first (1 half = 2 fourths). Then 1 half and 3 eighths.",
+  "176045bb66": "Give the first step: 2 fifths = 4 tenths is written. Student compares 4 and 3.",
+  "2ea77b4fbc": "Give the first step: 3 fourths = 6 eighths is written. Student compares 6 and 7.",
+  "85f9dce542": "Give the first step: 2 thirds = 4 sixths is written. Student compares 5 and 4.",
+  "760eeb5718": "Give the fact: 12 is in the 4s and the 6s. Student makes both into twelfths, then compares.",
+  "64f7785a16": "Fewer: order 5 ninths and 7 ninths first. Then place 2 thirds = 6 ninths between them.",
+  "4e5443d2cd": "Partly done: 5 sixths = 25 thirtieths is written. Student makes 4 fifths into thirtieths, then says who eats more.",
+  "1215633c8d": "Fewer: order 3 fourths and 5 eighths only (3 fourths = 6 eighths). Then add 7 twelfths.",
+  "81fe481a06": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7f452aee1d": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

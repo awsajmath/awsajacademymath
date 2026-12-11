@@ -1,0 +1,29 @@
+{
+ "slug": "g1-add-equal-groups",
+ "lines": {
+  "ce9546819a": "Give the split: 6 is 4 and 2 is written. Student makes 10, then adds 2.",
+  "faeceed65e": "Prerequisite first: 6 + 4 = 10. Then say it as tens: 6 tens + 4 tens.",
+  "0290657d4f": "Smaller: 1 more than 5 first. Then 1 more than 45.",
+  "0bc6a3aff7": "Fewer: count 10 dh and 5 dh only (15). Then add the 1 dh.",
+  "1a76776e5a": "Point: point to one plate and count it. Ask, is every plate the same?",
+  "5e9b938282": "Fewer: do 5 + 5 only. Then add one more 5.",
+  "4275e7be55": "Say it first: count 2, 4, 6 together twice. Then ask, what comes next?",
+  "045dd51e60": "Smaller: 2 groups of 4 first (4 + 4). Then 3 groups of 4.",
+  "c0fc8fcc36": "Fewer: 2 boxes first (6 + 6). Then add the third box.",
+  "891d2f1071": "Smaller: draw 3 + 3 first (2 groups). Then 3 + 3 + 3 + 3 + 3.",
+  "a0619d1005": "Fewer: 2 towers first (5 + 5). Then all 4 towers.",
+  "314603f9ab": "Act it out: 1 student shows 5 fingers, then 2, then 3. Count in 5s each time.",
+  "583e4c7c83": "Fewer: count 2 coins first (10 + 10). Then all 5 coins.",
+  "8ed12fd08f": "Fewer: find 5 + 5 only. Then ask, is 2 + 2 + 2 + 2 + 2 also 10?",
+  "da5934a3ed": "Fewer: 2 plates first (2 + 2). Then all 4 plates.",
+  "e32c481963": "Choice of 2: show only 4 + 4 + 4 and 3 + 4. Ask, how many plates?",
+  "1b1fcf85be": "Fewer: check 6 + 6 and 5 + 5 only. Ask, which makes 12?",
+  "6929329f49": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "432bff814b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0deebc7293": "Prerequisite first: doubles 2 + 2 and 5 + 5. Then 6 + 6.",
+  "9e0508a1b6": "Smaller: 10 + 10 first. Then 10 + 10 + 10.",
+  "fd4eb77e3b": "Point: point to each 3 and count the 3s aloud. Then say groups of 3.",
+  "9d104cdb80": "Fewer: do the 10 dh coins only. Then the 5 dh coins.",
+  "98c5c32ace": "Choice of 2: show 2, 2, 2, 2 and 2, 2, 2, 3. Ask, which are equal groups?"
+ }
+}

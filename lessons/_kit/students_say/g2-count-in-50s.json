@@ -1,0 +1,32 @@
+{
+ "slug": "g2-count-in-50s",
+ "scripts": {
+  "8853b39f61": "9 needs 1 / to *make 10*. / 6 is 5 and 1. | 9 + 1 = 10. / 10 + 5 = [15]. / 6 + 9 = [15].",
+  "b16204e9ea": "The long hand is on 6. / That is *half past*. | It is half past [4].",
+  "50af80c2d5": "*0 holds* / the tens place. | 3 hundreds, 0 tens, / 7 ones is [307].",
+  "d4fa697e01": "10 tens make / *1 hundred*. | 10 more than 295 / is [305].",
+  "39e7470536": "*Count in 5s* / adds 5 each time. | 5, 10, 15, 20, [25].",
+  "9f6d3d3a99": "5 tens and 5 tens / make *10 tens*. | 50 + 50 = [100].",
+  "d93e26d541": "*Count in 100s* / adds 1 hundred. | After 400 / comes [500].",
+  "258a5b920e": "2 fifties *make 100*. / Every second number / is a whole hundred. | 50 more than 100 / is [150].",
+  "49542f8578": "*Count in 50s*. / 2 boxes make 100. | 50, 100, 150, 200, / 250, 300, [350]. / There are [350] pencils.",
+  "8633a696a6": "The 50s are / the 5s *ten times* greater. | Under 15 is [150]. / Under 25 is [250].",
+  "8a42b858df": "Each box is *50 more*. | 50 more than 200 / is [250]. / There are [250] pencils.",
+  "ff12173ce7": "*Add 50* each time. / Every second number / is a whole hundred. | 0, 50, [100], 150, / [200], [250], 300, [350].",
+  "71d4be7831": "Each coin is 50 dh. / 2 coins *make 100*. | 100, 200, [300]. / There are [300] dirhams.",
+  "9179b0ce95": "*Take away 50* / each time. | 900, 850, [800], 750, / [700], [650], 600.",
+  "c1520ace66": "Each *step* is 50. | 200, 250, 300, 350, [400]. / The next arrow / points to [550].",
+  "92aee1d4be": "*Count in 50s*. / 2 packs make 100. | 50, 100, 150, [200]. / There are [200] cards.",
+  "1beec58dbb": "*Count in 50s*. / 2 packs make 100. | 50, 100, 150, 200, / 250, [300]. / There are [300] cards.",
+  "6e289b30a3": "*Count in 50s*. / 2 packs make 100. | 50, 100, [150]. / There are [150] cards.",
+  "3d4abe36f3": "*Add 50* each time. | 50, [100], 150, 200, / [250], [300], 350, / [400], 450.",
+  "8926cb0801": "*Add 50* each time. | 200, 250, 300, [350], / [400], [450], [500], 550.",
+  "0e3710f0ad": "*50 more* means add 50. / *50 less* means take away 50. | 150 + 50 = [200]. / 350 + 50 = [400]. / 600 − 50 = [550].",
+  "aa197bfa2f": "*Take away 50* / each time. | [650], 600, 550, [500], / 450, [400], [350], 300.",
+  "9cebb5ce5a": "In 50s we say / numbers ending in *50* or *00*. | We say [750], [350], / [800] and [950].",
+  "9f322de8c2": "2 coins *make 100*. / 10 coins make 500. | 500 + 50 = [550]. / There are [550] dirhams.",
+  "ad279baeaa": "*50 less* means take away 50. / *50 more* means add 50. | 50 less than 200 / is [150]. / 50 more than 950 is [1,000].",
+  "c7bc218454": "2 fifties *make 100*. / 900 and 100 / make 1,000. | Tiny is [not right]. / After 950 / comes [1,000].",
+  "f38db372a3": "Each *step* is 50. | 500, 550, 600, 650, [700]. / The next arrow / points to [850]."
+ }
+}

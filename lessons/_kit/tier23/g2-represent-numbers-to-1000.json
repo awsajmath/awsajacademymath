@@ -1,0 +1,30 @@
+{
+ "slug": "g2-represent-numbers-to-1000",
+ "lines": {
+  "8ba47cc4e3": "Prerequisite first: 4 + 3 = 7. Then say it as tens: 4 tens + 3 tens.",
+  "dc8724a27f": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
+  "1aed6cce3c": "Give the first step: start at 50 is written. Student counts on 60, 70, 75.",
+  "adc4e74621": "Prerequisite first: 14 − 9 alone. Then ask, how much longer is the pencil?",
+  "c4775c6245": "Smaller: count 3 boxes of 10 first (30), then all 6 boxes.",
+  "7d86ea8008": "Smaller: count 2 flats first (200), then all 4 flats.",
+  "92c14d902f": "Pattern first: count 10, 20, 30 aloud, then keep going to 10 tens.",
+  "f2259fe910": "Say it first: flat 100, rod 10, cube 1. Student points to each piece and says its value.",
+  "b3d35fc468": "Smaller: 2 hundreds, 1 ten, 3 ones (213) first, then 548.",
+  "839ce9d098": "Partly done: the flats are already sorted. Student sorts the rods and cubes, then counts 316.",
+  "3b3b471f9a": "Smaller: 1 hundred, 2 tens, 3 ones (123) first, then 362.",
+  "d39cd4bbc8": "Pair it: 65, then 605. Ask, which has hundreds? Where does the 0 go?",
+  "3d195eea74": "Say it first: 342 is 300, 40 and 2. Then circle the 3 hundreds only, then the rest.",
+  "d18e3f60f8": "Fewer: find only the hidden hundreds first (3 − 2 = 1). Then tens, then ones.",
+  "e1a0503468": "Smaller: 200 and 5 first (205). Then 200, 70 and 5.",
+  "ccc04f8821": "Smaller: 1 hundred, 3 tens, 1 one (131) first, then 431.",
+  "ea76c93c37": "Partly done: the 5 flats are already sorted. Student sorts the rest, then counts 529.",
+  "c77ec616ed": "Prerequisite first: 7 tens is 70. Then 2 hundreds and 7 tens is 270; the 0 holds the ones.",
+  "2fe84d12eb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "aa6453884e": "Smaller: 500 and 7 first (507). Then 500, 20 and 7.",
+  "6a93daff32": "Smaller: draw 140 first (1 square, 4 lines). Then 540.",
+  "bd3219d019": "Fewer: find only the hidden hundreds first (5 − 3 = 2). Then tens, then ones.",
+  "d15de10543": "Prerequisite first: exchange 10 rods for 1 flat. Then show 12 tens is 1 hundred and 2 tens.",
+  "4bdab6cc40": "Pattern first: 500 and 10 make 510, 500 and 20 make 520. Then 500 and ? make 540.",
+  "0e3015feaf": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

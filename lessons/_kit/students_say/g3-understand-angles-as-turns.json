@@ -1,0 +1,30 @@
+{
+ "slug": "g3-understand-angles-as-turns",
+ "scripts": {
+  "bde6d803b1": "× 4 is *double*, / then double again. | Double 7 is 14. / Double 14 is 28. / 7 × 4 = [28].",
+  "83b73e8736": "*Area* is the squares / that cover the shape. | 4 rows of 5. / 5 × 4 = [20]. / The area is [20] square cm.",
+  "654fcffb4b": "30 is 3 *tens*. / 3 × 4 = 12. | 3 tens × 4 = [12] tens. / 30 × 4 = [120].",
+  "7bc6a0e7ad": "481 is between / 400 and 500. / 8 tens is *past halfway*. | 481 rounds to [500].",
+  "29a8f879a4": "I look at the *tip* / of the arrow. | The arrow points [right].",
+  "e46a39f25b": "A *right angle* / is a quarter turn. / It is a square corner. | The right angle is [B].",
+  "109e2c39c2": "4 *equal parts* / make 1 whole. | [4] fourths / make 1 whole.",
+  "91627718c1": "A full turn is / 4 *quarter turns*. / Size first, then direction. | The arrow makes / a [quarter turn] / [clockwise].",
+  "2a81e464df": "Up to right / is 1 *quarter turn*. / The way a clock turns. | It is a [quarter turn] / [clockwise].",
+  "bc30eea693": "2 quarter turns / make a *half turn*. / Against the clock. | It is a [half turn] / [counterclockwise].",
+  "ea0c426ac1": "*Clockwise* is the way / a clock turns. / North, then east. | Mo faces [east].",
+  "c32eab69ed": "I count the *quarter turns*. / 1, 2, 3. | It is a / [three-quarter turn] / clockwise.",
+  "1d38b46af9": "Against the clock / is *counterclockwise*. / Left to down. | It is a quarter turn / [counterclockwise].",
+  "dff79fb7a2": "12 to 6 is / *half way* around. | It is a [half turn]. / I circle [b].",
+  "28c699decf": "A *half turn* either way / ends facing / the opposite way. | It is [true].",
+  "4380225dcd": "Up to down is / 2 *quarter turns*. | It is a [half turn].",
+  "9e61e807b7": "A *half turn* faces / the opposite way. / East, then west. | Sara faces [west].",
+  "fecf4cea17": "1 turn at a time. / A *half turn* faces / the opposite way. | After turn 1: [east]. / After turn 2: [west].",
+  "958bca99ac": "Size first, / then *direction*. / Up to right. | It is a [quarter turn] / [clockwise].",
+  "623f55ba85": "A *half turn* faces / the opposite way. | North, then [south]. / I face [south].",
+  "e429ae0410": "*Clockwise* is the way / a clock turns. / Down to left. | It is a quarter turn / [clockwise].",
+  "79fdaf862b": "Up, then a *quarter turn* / clockwise. | The arrow points [right].",
+  "cd4c3cb2f3": "A *half turn* either way / ends pointing down. | I circle [a] and [c].",
+  "56f3c9621e": "12 to 3, 3 to 6, / 6 to 9. / 3 *quarter turns*. | It is a / [three-quarter turn]. / I circle [c].",
+  "31f2b65b06": "3 quarters one way / and 1 quarter back / make a *full turn*. | Both end pointing [left]. / It is [true]."
+ }
+}

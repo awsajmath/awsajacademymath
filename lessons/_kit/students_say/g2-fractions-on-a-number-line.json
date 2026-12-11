@@ -1,0 +1,30 @@
+{
+ "slug": "g2-fractions-on-a-number-line",
+ "scripts": {
+  "72540895f0": "2 × 8 is / *double* 8. | 8 + 8 = 16. / 2 × 8 = [16].",
+  "9786113d8a": "13 ones is / 1 ten and 3 ones. / I *exchange*. | 4 + 9 = 13. / 6 + 2 + 1 = 9. / 64 + 29 = [93].",
+  "b313fc9a24": "I count the minutes / in *5s*. | The hour is 7. / The long hand is on 9: / 45 minutes. It is [7:45].",
+  "60bc1e83eb": "I count the *greatest* coins first. | 25, 50, 60, 65. / There are [65] dirhams.",
+  "231bce6ac7": "I count each part / *once*. | There are [5] / equal parts.",
+  "6162e64f39": "*Half* is 2 equal parts. / 7 tens is 6 tens / and 10 ones. | 35 and 35 make 70. / Half of 70 is [35].",
+  "63d54ff908": "8 eighths make / *1 whole*. | 3 and 5 make 8. / 1 whole = 3 eighths / + [5] eighths.",
+  "8c8c778c1a": "I count the *gaps*, / not the marks. | 4 equal gaps. / Each interval is [1 fourth].",
+  "49f965dc0a": "I count the *gaps*, / not the marks. | Split into 4 equal parts. / Each interval is [1 fourth].",
+  "dc0703a44d": "I count the *gaps*. / More equal parts / means smaller parts. | Split into 5 equal parts. / Each interval is [1 fifth].",
+  "0e6dc106b3": "0 and 1 are the ends. / 3 *lines inside* / make 4 parts. | To make 4 parts, / I draw [3] lines.",
+  "13ed5c0e9f": "The fraction goes / over the *gap*, / not on a mark. | 3 equal gaps. / Each interval is [1 third].",
+  "d5224dc9cc": "I count the *gaps*, / not the marks. | Split into 8 equal parts. / Each interval is [1 eighth].",
+  "41bd8a2e81": "1 sixth is / 1 *jump* from 0. | 1 sixth is at [A].",
+  "ae74f9f4b2": "Fourths must be / *equal parts*. | The gaps are not equal. / I circle [No].",
+  "e37193126a": "I count the *gaps*, / not the marks. | Split into [6] equal parts. / Each interval is [1 sixth].",
+  "e7048cd290": "Every interval is / the *same size*. | 2 equal gaps. / Each interval is [1 half].",
+  "1d3e477929": "0 and 1 are the ends. / Lines inside is / 1 *less* than parts. | 6 parts need / [5] lines inside.",
+  "0155f5ec84": "6 parts need 5 lines. / 5 sixths is / 5 *jumps* from 0. | I draw [5] lines. / A is on / the [5th] line from 0.",
+  "319612b9c6": "I count the *gaps*, / not the marks. | Split into 4 equal parts. / Each interval is [1 fourth].",
+  "bc48846f89": "Lines inside is / 1 *less* than parts. | 5 parts need / [4] lines inside.",
+  "8feb8d7ec9": "I count the *gaps*, / not the marks. | Split into 10 equal parts. / Each interval is [1 tenth].",
+  "19a2cf246a": "0 and 1 are the ends. / 3 *lines inside* / make 4 parts. | I draw [3] lines / at the dots.",
+  "030a8563e9": "1 fifth is / 1 *jump* from 0. | 1 fifth is at [B].",
+  "50679c3a6c": "I count the *gaps*, / not the marks. | 6 marks, 5 gaps. / Each interval is [1 fifth]. / Tom counted the [marks]."
+ }
+}

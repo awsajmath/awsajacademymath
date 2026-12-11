@@ -1,0 +1,29 @@
+{
+ "slug": "k-describe-turns",
+ "scripts": {
+  "514e5c6c61": "The *last number* / tells how many. | There are [9] apples.",
+  "72aa0546ac": "*Line up* the ends. / Shorter stops first. | The [top] ribbon / is shorter.",
+  "9bbdf71ccc": "A full ten frame / is *10*. | 10 and 4 make [14].",
+  "3030c1638e": "*Take away* makes it less. | 6 take away 4 / is [2].",
+  "b7f47a673e": "A *half* is 1 of / 2 equal parts. | I circle [A].",
+  "28b3735c55": "A *fourth* is 1 of / 4 equal parts. | I circle [B].",
+  "a509b17474": "The *point* / shows the way. | It points [up].",
+  "82008fabe1": "A *turn* moves round. / A *half turn* / faces the other way. | 2 quarter turns / make a [half turn].",
+  "992b5ff827": "Up to right / is a *small turn*. | It is a [quarter turn].",
+  "b921a6b38e": "Up to down / faces the *other way*. | It is a [half turn].",
+  "a33e79530c": "I count / the *quarter turns*. | 1, 2, 3. / It is a / [three-quarter turn].",
+  "b430273795": "It ends / where it *started*. | It is a [full turn].",
+  "a8e0d7dd27": "Up to down / faces the *other way*. | It is a [half turn].",
+  "2afb912336": "*Clockwise* is the way / a clock's hands go. | A quarter turn from up / points [right].",
+  "afc8b34f68": "Left to right / faces the *other way*. | It is a [half turn].",
+  "5ad54c3dd3": "Down to left / is a *small turn*. | It is a [quarter turn].",
+  "e55e9a8cba": "It ends / where it *started*. | It is a [full turn].",
+  "f71b9394eb": "I count / the *quarter turns*. | 1, 2, 3. / It is a / [three-quarter turn].",
+  "fa82d346ca": "Right to left / faces the *other way*. | It is a [half turn].",
+  "a891032de7": "Left to right / faces the *other way*. | It is a [half turn].",
+  "b32ed63960": "A *half turn* / faces the other way. | Up becomes [down].",
+  "da45d4b544": "2 *quarter turns* / make a half turn. | It faces the other way. / It is [true].",
+  "b3fde0ea1b": "Kim: 1 quarter turn. / Mo: 3 quarter turns / the *other way*. | Both end [right]. / [Yes].",
+  "8de6c7a80d": "Left to up / is a *small turn*. | It is a [quarter turn]."
+ }
+}

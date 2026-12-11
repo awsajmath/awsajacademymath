@@ -1,0 +1,28 @@
+{
+ "slug": "g2-interpret-bar-charts",
+ "lines": {
+  "8d5b9ba986": "Smaller: 5 × 2 first, counting 5, 10. Then 5 × 3.",
+  "3b7134d645": "Prerequisite first: count one gate, 1 to 5. Then say 5 and count on.",
+  "afa33bcada": "Give the first step: 60 − 20 = 40 is written. Student takes away 4.",
+  "c3c98b3236": "Give the first step: 45 + 30 = 75 is written. Student adds 8 as 5 and 3.",
+  "e5443e80c2": "Pattern first: count 1, 2, 3, 4, then 10, 20, 30, 40. Ask, what is the same?",
+  "155d1a94cd": "Prerequisite first: 5 − 3 = 2. Then say it as tens: 5 tens − 3 tens.",
+  "2c87372315": "Prerequisite first: count one gate, 1 to 5. Then say 5 and count on.",
+  "5152940755": "Act it out: build cube towers 8, 6, 4 and 3 beside the bars. Read the top of each across to the scale.",
+  "f57ad33d1a": "Smaller: read the orange bar first (3). Lay a ruler across from the top.",
+  "2cbce445b8": "Give the first step: apple is 8, grapes is 4 is written. Student subtracts.",
+  "1376e62a20": "Choice of 2: show only Tuesday and Wednesday. Ask, which bar is taller?",
+  "5bfd87ac0b": "Prerequisite first: 5 − 3 = 2. Then 5 tens − 3 tens.",
+  "c19e2fbef9": "Prerequisite first: count the scale in 2s: 2, 4, 6, 8. Then ask, what is between 6 and 8?",
+  "36db3bc8e5": "Smaller: read the bird bar first (2). Lay a ruler across from the top.",
+  "418f8907e5": "Choice of 2: show only cat and bird. Ask, which bar is shorter?",
+  "9a6bb82f28": "Prerequisite first: count the scale in 2s to 10. Then ask, what is between 8 and 10?",
+  "e6bcf1fed0": "Prerequisite first: count the scale in 10s: 10, 20, 30. Then read the Tuesday bar.",
+  "64598da35f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cae26a9067": "Give the first step: cat is 5, fish is 3 is written. Student subtracts.",
+  "624bd5381a": "Give the first step: Sara is 10, Mona is 4 is written. Student subtracts.",
+  "71190c9fef": "Fewer: check the first sentence only. Point to Ali's bar and read it across.",
+  "2d9b3baabd": "Fewer: add 2 bars first, 8 + 6 = 14. Then add the next bar.",
+  "58db82f978": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "g5-multi-step-problems",
+ "scripts": {
+  "0438ebd9f7": "11 is 10 and 1. / I multiply *each part*. | 12 × 10 = 120. / 12 × 1 = 12. / 12 × 11 = [132].",
+  "a0a34446fc": "Fifths are the *same size*, / so I count them. | 2 fifths + 1 fifth / = [3] fifths.",
+  "6c3f20c95a": "I multiply *each place* by 4. / 10 of a place / make 1 of the next. | 6 × 4 = 24: / I exchange 2 tens. / 1,236 × 4 = [4,944].",
+  "6eb60249a5": "1 whole is / *4 fourths*. | 2 wholes = [8] fourths. / 8 + 3 = [11]. / 2 and 3 fourths = [11] fourths.",
+  "7592320bad": "1 whole is / *4 fourths*. | 2 wholes = [8] fourths. / 8 + 3 = [11]. / 2 and 3 fourths = [11] fourths.",
+  "39ae8af3b3": "To add, the parts / must be the *same size*. / 6 is a multiple of 3. | 2 thirds = [4] sixths. / 4 sixths + 1 sixth / = [5 sixths].",
+  "169db36e07": "I make *fourths*. / I exchange 1 whole / for 4 fourths. | 2 and 5 fourths / − 1 and 2 fourths / = [1 and 3 fourths].",
+  "9e9a60d863": "To subtract, the parts / must be the *same size*. | 1 third = [2] sixths. / 5 sixths − 2 sixths / = [3 sixths] = [1 half].",
+  "2c1bdfea87": "I *plan the steps*. / Same size parts first: / a common denominator. | 6, 9 and 2 / all go into [18].",
+  "cb7109570b": "I make the denominators / the *same*. / 6, 9 and 2 go into 18. | In eighteenths: / 15 + 22 − 9 = [28]. / 28 eighteenths = [1 and 5 ninths].",
+  "ad51b0f753": "*3 steps*: green, purple, / then the difference. | Green: [19 fifteenths] L. / Purple: [5 twelfths] L. / More: [17 twentieths] L.",
+  "e519e73e40": "In all means *add*. / 20 is a common denominator. | 4 twentieths + 15 twentieths / = [19 twentieths] cup.",
+  "1bfb91559d": "Taller means *subtract*. / I make eighths. | 33 eighths − 20 eighths / = [13 eighths] / = [1 and 5 eighths] inches.",
+  "9abbe439f4": "*Subtract undoes add*. / 10 − 3 and 1 fourth. | 10 − 3 = 7. / 7 − 1 fourth / = [6 and 3 fourths].",
+  "aec55436c1": "I make *sixths*. / 4 and 1 half / is 27 sixths. | In sixths: / 27 − 8 − 13 = [6]. / 6 sixths = [1].",
+  "31181e7f5f": "2 thirds, 1 sixth, 1 twelfth: / *12* is the common denominator. | 8 + 2 + 1 = [11]. / The answer is [11 twelfths].",
+  "ed64bab302": "I make *fourths*. / Wholes, then parts. | Wholes: 3 − 1 = [2]. / Parts: 2 fourths − 1 fourth. / The answer is [2 and 1 fourth].",
+  "cecef09383": "I make *fourths*. / I work left to right. | In fourths: / 7 − 2 + 1 = [6]. / 6 fourths = [1 and 1 half].",
+  "189b7320e8": "Both sides have / *5 wholes* / and 1 third + 1 fourth. | 2 + 3 = 3 + 2. / It is [True].",
+  "604ee4a95e": "*Subtract undoes add*. / I make tenths. | 11 tenths − 4 tenths / = [7 tenths].",
+  "155822a78f": "Taller means *subtract*. / I make fourths. | 21 fourths − 10 fourths / = [11 fourths] / = [2 and 3 fourths] feet.",
+  "52cf07eafb": "I make *sixths*. / 1 half = 3 sixths. / 1 third = 2 sixths. | In sixths: / 3 + 2 + 1 = [6]. / 6 sixths = [1] whole.",
+  "59ae85e695": "In all means *add*. / 1 half = 2 fourths. | 1 and 2 fourths + 3 fourths / = [1 and 5 fourths] / = [2 and 1 fourth] km.",
+  "c9e08ddc60": "*2 steps*: / take away both. / I make eighths. | 28 − 6 − 9 = [13]. / [13 eighths] / = [1 and 5 eighths] m.",
+  "64a72c70f3": "I make *twelfths*. / Add, then subtract. | 9 + 16 − 6 = [19]. / 19 twelfths = [1 and 7 twelfths].",
+  "269b55c774": "How much more: *subtract*. / I make twentieths. | 15 twentieths − 4 twentieths / = [11 twentieths] cup.",
+  "33befdab97": "*Pours out* is take away. / Adds is add. / I make eighths. | 18 − 3 + 4 = [19]. / 19 eighths / = [2 and 3 eighths] L.",
+  "7cab2ebff0": "*2 steps*: add what is used, / then subtract from 5. | Used: [3 and 3 fourths] m. / 5 − 3 and 3 fourths / = [1 and 1 fourth] m."
+ }
+}

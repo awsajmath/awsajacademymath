@@ -1,0 +1,30 @@
+{
+ "slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+ "lines": {
+  "0a3d759b38": "Pattern first: count in 8s on 3 fingers: 8, 16, 24.",
+  "02a223856f": "Act it out: 28 counters into groups of 4. Count the groups.",
+  "6d9415ca9d": "Smaller: 503 and 530 first. Ask, which tens digit is greater?",
+  "10a3b1560c": "Fewer: check 12 only. Is 12 in the 3s? Is 12 in the 4s?",
+  "f670353865": "Choice of 2: 3 fifths or 1 eighth? Ask, is the top 1 or more than 1?",
+  "fff2d2b008": "Smaller: 1 half = ? tenths with 5 tenths shown first. Then 1 half = ? fourths.",
+  "51785cb924": "Give the fact: 5 × 5 = 25 is written. Student says 25 ÷ 5.",
+  "c2d0b39c4a": "Smaller: 1 fifth = 2 tenths first. Then 3 fifths.",
+  "89d99da9ff": "Smaller: 1 fourth = 2 eighths first. Then 2 fourths.",
+  "9f59f49b11": "Smaller: 1 third = 2 sixths first. Then 2 thirds.",
+  "44ddd264ec": "Smaller: 1 fifth × 3 = 3 fifteenths first. Then 3 fifths.",
+  "e1fd7916ab": "Smaller: 1 fifth = 2 tenths first. Then 2 fifths.",
+  "017b03c2ad": "Smaller: shade 1 fourth (3 twelfths) first. Then 3 fourths.",
+  "1791c771c6": "Give the fact: 18 ÷ 3 = 6 is written. Student finds 21 ÷ 3.",
+  "a4be47b475": "Fewer: do 3 sevenths only. The × 2 arrow is drawn.",
+  "0fb3737e23": "Smaller: 1 third = 3 ninths first. Then 2 thirds.",
+  "005f5469ee": "Smaller: 1 fifth = 2 tenths first. Then 4 fifths.",
+  "0898945a8f": "Smaller: 1 fifth = 3 fifteenths first. Then 2 fifths.",
+  "e66e71e8d5": "Give the first step: 7 × 3 = 21 is written. Student finds 4 × 3.",
+  "684b327a57": "Fewer: do 4 fifths only. The × 3 arrow is drawn.",
+  "cc26aca597": "Choice of 2: check 12 eighteenths and 8 elevenths only. Draw the arrows for each.",
+  "33a4ef452f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4aeb13201d": "Fewer: write 1 fraction only (× 2). Then × 3.",
+  "1bcebc6a3c": "Choice of 2: is 7 × 5 equal to 30 or 35? Then check the fraction.",
+  "3cc8425a66": "Prerequisite first: show 1 half = 2 fourths (both × 2), then 1 half and 3 fourths (both + 2) are not equal."
+ }
+}

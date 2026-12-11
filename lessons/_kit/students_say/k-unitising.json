@@ -1,0 +1,29 @@
+{
+ "slug": "k-unitising",
+ "scripts": {
+  "7fdc1bfcdc": "I touch each apple *once*. / The last number is how many. | There are [7] apples.",
+  "9fcd82d0e8": "A square has / *4 sides* / the same length. | I circle / [the square].",
+  "551f37e5f9": "After 19 / comes a *new ten*. | 17, 18, 19, [20].",
+  "947636dcbd": "*Add* makes it more. / I count on from 3. | 3 + 2 = [5].",
+  "c4fa071359": "I touch each dot *once*. / The last number is how many. | There are [4] dots.",
+  "60f498e5f8": "In *2s*, / each number is 2 more. | 2, 4, 6, [8].",
+  "b1a55cc953": "In *10s*, / each number is 10 more. | 10, 20, 30, [40].",
+  "6c5c1bda9f": "The *value* is / how much it is worth. / 1 counter can be worth 5. | 1 counter, / 5 dots. / The value is [5].",
+  "604afbbd0c": "1 counter, 5 dots. / The *value* is the dots. | The value is [5].",
+  "84d41c161e": "Each counter / is *worth 5*. / I count in 5s. | 5, 10, 15, 20. / The total is [20].",
+  "21d61e9e23": "The counter / is *worth 10*. | It is the same / as the [10 dh] coin.",
+  "205d0464a4": "Each counter / is *worth 2*. / I count in 2s. | 2, 4, 6. / The total is [6].",
+  "7cd281fd08": "Each counter / is *worth 10*. / I count in 10s. | 10, 20, 30. / The total is [30].",
+  "7a835ad1ce": "Each counter / is *worth 2*. / I count in 2s. | 2, 4, 6, 8. / Tiny is [false]. / The total is [8].",
+  "ce82b6ece0": "1 counter, 2 dots. / The *value* is the dots. | The value is [2].",
+  "062179ed37": "1 counter, 10 dots. / The *value* is the dots. | The value is [10].",
+  "5b58bcb873": "Each counter / is *worth 1*. / I count in 1s. | 1, 2, 3. / The total is [3].",
+  "6c05985a32": "Each counter / is *worth 2*. / I count in 2s. | 2, 4, 6, 8. / The total is [8].",
+  "047723f872": "Each counter / is *worth 5*. / I count in 5s. | 5, 10, 15. / The total is [15].",
+  "3f47ec33e5": "The counter / is *worth 5*. | It is the same / as the [5 dh] coin.",
+  "0e18428606": "Each counter / is *worth 2*. / I count in 2s. | 2, 4, 6, 8, 10. / The total is [10].",
+  "28925d1fd4": "Each coin / is *worth 10*. / I count in 10s. | 10, 20, 30, 40. / The total is [40] dirhams.",
+  "c3b80e863d": "I count / in the *value*. / A: 5, 10. B: 2, 4, 6. | [A] has a total / of 10.",
+  "f82defadff": "The counter / is *worth 1*. | It is the same / as the [1 dh] coin."
+ }
+}

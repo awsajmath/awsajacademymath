@@ -1,0 +1,25 @@
+{
+ "slug": "pk-composition-of-1-5",
+ "scripts": {
+  "c93ff30b7e": "The next number / is *1 more*. | 2, 3, 4, / [5].",
+  "533f03fc87": "One number / for each *ball*. | 1, 2, 3, 4. / [4] balls.",
+  "591310cd98": "A circle is *round*. / It has no corners. | I circle / [the circle].",
+  "f097479c9f": "The *heavier* one / goes down. | The [brick] / is heavier.",
+  "d7e6c826e9": "Red is / one *part*. | 1, 2, 3. / [3] is a part.",
+  "d588b3c434": "One touch, / *one number*. | 1, 2, 3, 4. / [4] beanbags.",
+  "76dacb215b": "The parts make / the *whole*. | The whole is / [all of them].",
+  "fd0c8cde59": "Inside is a *part*. / Outside is a *part*. | [3] is a part. / [2] is a part. / The whole is [5].",
+  "2dffe6e09e": "Same whole, / *new parts*. | [4] is a part. / [1] is a part. / The whole is [5].",
+  "164dd1c8ba": "The whole is 5. / 2 is a *part*. | 1, 2, 3. / [3] are outside.",
+  "5ae581c9d7": "The *whole* / is 4. | [2] is a part. / [2] is a part.",
+  "19bbd6d5d7": "The *whole* / is 3. | [1] is a part. / [2] is a part.",
+  "37f57ac4d0": "None is 0. / *0* is a part too. | 5 is a part. / [0] is a part.",
+  "0ff20332ec": "I see 3. / I *count on*: 4, 5. | [2] are hiding. / 3 and 2 / make 5.",
+  "223aae519e": "Outside is / one *part*. | [1] is outside.",
+  "a8012a23e2": "I count *all* / for the whole. | 1 and 2. / The whole is [3].",
+  "c878e93791": "I know 1. / I *count on*: / 2, 3, 4, 5. | [4] are outside. / The whole is 5.",
+  "12da528f27": "Inside is / one *part*. | 1, 2. / [2] are inside.",
+  "f0b98fa9d1": "Each *color* / is a part. | [1] and [3], / or [2] and [2]. / The whole is 4.",
+  "c66a04f851": "2 are inside. / I *count on*: / 3, 4, 5. | I draw [3] outside. / 2 and 3 / make 5."
+ }
+}

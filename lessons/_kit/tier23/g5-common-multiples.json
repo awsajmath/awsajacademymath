@@ -1,0 +1,30 @@
+{
+ "slug": "g5-common-multiples",
+ "lines": {
+  "55f9c48eb0": "Give the fact: 7 × 10 = 70 is written. Student takes away 7.",
+  "b599d70835": "Prerequisite first: compare 60 and 45. Then show 0.6 = 0.60 and compare 0.60 and 0.45.",
+  "cee2376247": "Partly done: ones and tens are done (5, then 12 tens: write 2, exchange). Student adds hundreds and thousands.",
+  "5fbc189364": "Choice of 2: show only 3 sixths and 3 fifths. Ask, is 3 half of 6? Is 3 half of 5?",
+  "5ffd92e2c9": "Prerequisite first: 7 + 7 = 14. Then add 7 more to 14.",
+  "600fdefc61": "Pattern first: count in 6s on fingers: 6, 12, 18, 24. Ask, do we land on 24?",
+  "affda53ae1": "Choice of 2: say 3, 6, 9, 12. Ask, is 12 in the 3s table? Then factor or multiple?",
+  "c15e69ffe3": "Partly done: the 4s and 6s lists are written. Student points to the first number in both.",
+  "841f5cb2d9": "Fewer: shade the 5s to 30 only. Ask, is 30 in the 6s? Then go on to 60.",
+  "15ce374e86": "Partly done: the 4s and 6s lists are written. Student rings the matches.",
+  "874b5003a3": "Partly done: the 5s and 8s lists are written. Student finds the first match.",
+  "91574e4993": "Fewer: sort 12, 28 and 35 only. Ask, multiple of 4? multiple of 7?",
+  "6672845c7f": "Partly done: the 5s are written to 35. Student counts in 7s to 35.",
+  "c5bf977804": "Partly done: the 4s and 6s lists are written to 36. Student rings every match.",
+  "9a2e8c6ec0": "Partly done: the 6s and 8s lists are written. Student rings the first match.",
+  "ceb07881b7": "Point: student points to each number in the 3 row and finds it in the 2 row.",
+  "15089720d1": "Fewer: check 4 × 9 = 36 only. Then 9 × 4.",
+  "6090d8ae7f": "Pattern first: count in 12s to 60. Then check 12 is in the 3s.",
+  "70ac5f6567": "Partly done: 24, 48, 72, 96 are written. Student keeps the ones between 50 and 100.",
+  "4f31bca82a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0ce5f95fe5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5c60f2b936": "Partly done: the 3s and 4s lists are written to 12. Student rings the first match.",
+  "90d690b8a9": "Fewer: sort 25, 16 and 20 only. Ask, multiple of 5? multiple of 4?",
+  "88de4295b4": "Fewer: check 18 and 27 only. Ask, is it in the 6 row?",
+  "44297e2820": "Partly done: the 10s and 8s lists are written. Student finds the first match, then the packs."
+ }
+}

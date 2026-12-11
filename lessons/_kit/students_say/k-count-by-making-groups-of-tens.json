@@ -1,0 +1,31 @@
+{
+ "slug": "k-count-by-making-groups-of-tens",
+ "scripts": {
+  "7f00901ed5": "The last number / tells *how many*. | There are [7] stars.",
+  "a4c29ea553": "A triangle has / *3 sides*. | I circle / [the triangle].",
+  "ea4ccdc5d5": "The *heavier* side / goes down. | The [book] / is heavier.",
+  "5686886bcd": "*Take away* makes it less. | 5 take away 2 / is [3].",
+  "8e3e8af70a": "A full ten frame / is *10*. | There are [10].",
+  "4c8a92be6e": "In *10s*, / each number is 10 more. | 10, 20, 30, [40].",
+  "64956369a1": "10 ones make / *1 ten*. | The loop has [10]. / That is 1 ten.",
+  "c31fc0afaa": "10 ones make / *1 ten*. / I count tens: 10, 20, 30. | Ten means / a group of [10].",
+  "237b836044": "I count *tens*, / then count on the ones. | [4] tens and [2] ones / is [42] in all.",
+  "57bc12be64": "10 ones make / *1 ten*. / I circle each ten. | 10, 20, / 21, 22, 23. / [23] in all.",
+  "313a90ba83": "I count *tens*, / then count on the ones. | 10, 20, / 21 to 26. / [26] in all.",
+  "e95862fc30": "Each pack is *1 ten*. | 10, 20, 30, / 31, 32, 33, 34. / [34] in all.",
+  "c00187133b": "10 ones make / *1 ten*. | 4 tens and 1 one / is [41].",
+  "5ce345cf47": "Tens and ones, / or all loose: / *same number*. | 2 tens, 4 ones / is [24]. / They are [the same].",
+  "ec6b62381a": "A ten / must have *10*. / 9 is not a ten. | Omar is [false]. / [23] in all.",
+  "7da8e99edc": "Each loop is *1 ten*. / The rest are ones. | [3] tens and [3] ones / is [33].",
+  "d513594d2c": "10 ones make / *1 ten*. | [3] tens and [4] ones / is [34].",
+  "6c8e2ebe6f": "Each loop is *1 ten*. / The rest are ones. | There are [2] tens.",
+  "06f722e7be": "Each group is *1 ten*. / No ones left. | 3 tens / is [30].",
+  "a95954bd98": "Each pack is *1 ten*. | 4 tens and 3 ones / is [43].",
+  "ffa3b80532": "10 ones make / *1 ten*. | 3 tens and 2 ones / is [32].",
+  "ceef9a6362": "10 ones make / *1 ten*. | 2 tens and 7 ones / is [27]. / I circle [b].",
+  "9148c51805": "A full ten frame / is *1 ten*. | 3 tens and 6 ones / is [36].",
+  "1623afad44": "A ten / must have *10*. / 8 and 9 are not tens. | Tiny is [false]. / [21] in all.",
+  "e96d4fb9fa": "I count *tens*, / then count on the ones. | 4 tens and 5 ones / is [45]. / I circle [b].",
+  "971c7cd008": "A rod is *1 ten*. | 3 tens and 5 ones / is [35]."
+ }
+}

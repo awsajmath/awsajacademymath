@@ -1,0 +1,31 @@
+{
+ "slug": "k-the-number-line-to-20",
+ "lines": {
+  "6412565f91": "Smaller: count the top row of 4 first. Then count on to 8.",
+  "2b0fc158c3": "Choice of 2: show only the circle and a square. Ask, which is round?",
+  "c31e8bfeda": "Smaller: 5 and 1 more first. Then 5 and 2 more.",
+  "85d81b53ef": "Say it first: echo 10, 20, 30, 40, 50. Then ask, what comes next?",
+  "843676f594": "Smaller: 4, 5, ? first. Then 14, 15, ?",
+  "e6e36ab11d": "Pair it: 1 less than 3, then 1 less than 13. Ask, what is the same?",
+  "8b11496821": "Choice of 2: 17 or 71? Say seven-teen is 10 and 7.",
+  "bb83d08752": "Say it first: echo first number, last number while you point to 0 and 20.",
+  "27578399ad": "Fewer: write 16 only. Count on from 15.",
+  "bc09779c7a": "Smaller: count back 4, 3, 2, 1 aloud first. Then 14, 13.",
+  "e8e5128a04": "Fewer: count on only: 14, 15, 16. Then count back.",
+  "000a65f42a": "Give the first step: 16 is written. Student counts on to 18.",
+  "bb7d8afc55": "Fewer: find 13 only. Count on from 11, 12.",
+  "5d9d55d2e9": "Choice of 2: show only 12 and 16. Ask, which is to the right of 13?",
+  "9d99bad142": "Fewer: find 6 only. 5, then 1 more.",
+  "1955bb4465": "Give the first step: count back 11, 10 together. Ask, is that the start?",
+  "9bf27612de": "Smaller: 0 to 5 first. Write 3, then the rest.",
+  "3f4149cac5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e23eb7357c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f09d077dbe": "Fewer: write 12 only. Count on from 11.",
+  "0868b46538": "Fewer: write 17 and 18 only. Count on from 16.",
+  "ca23cb44e3": "Pattern first: count back 7, 6, 5, 4. Then 17, 16, 15, 14.",
+  "4debc99226": "Fewer: count on only: 14, 15, 16. Then count back.",
+  "3fdc7c2440": "Smaller: a line 10 to 15 first. Count on to the arrow.",
+  "c99a39bcf4": "Fewer: find the start only. Count back from 11: 10, 9, 8, 7.",
+  "923fe7849b": "Fewer: write 19 and 18 only. Count back from 20."
+ }
+}

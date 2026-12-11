@@ -1,0 +1,33 @@
+{
+ "slug": "g4-read-and-write-numbers-to-1000000",
+ "scripts": {
+  "f44ed4bd00": "9 × 8 is 10 eights / *take away 1 eight*. | 80 − 8 = [72]. / 9 × 8 = [72].",
+  "286d12414b": "*Change* is what is left / of the money I pay. | 20 − 7 = [13]. / The change is QR [13].",
+  "0333005c0d": "1 meter is / *100 centimeters*. | 1 meter = [100] centimeters.",
+  "61d88834b7": "All the parts / make *1 whole*. | 4 fourths / is [1 whole].",
+  "f22e525b18": "All the parts / make *1 whole*. | 4 fourths / is [1 whole].",
+  "d942618312": "I say the *hundreds*, / then the tens and ones. | 384 is [three hundred] / [eighty-four].",
+  "fda7b33237": "The digit's *place* / gives its value. / The 2 is in the hundred thousands. | The 2 is worth [200,000].",
+  "0d1499648f": "*0s hold* the places / with nothing. | 4,000 + 10 = [4,010].",
+  "86e6052258": "The *comma* splits / thousands from ones. / 481 thousand and 384. | [Four hundred eighty-one thousand], / [three hundred eighty-four].",
+  "82638e76ea": "The *comma* splits / thousands from ones. / I say thousand at the comma. | [Four hundred eighty-one thousand], / [three hundred eighty-four].",
+  "fe484ddc08": "*0s hold* the places. / We do not say them. | [Five hundred six thousand], / [one hundred one]. / The 6 is worth [6,000].",
+  "49093ad9c1": "The *comma* splits / thousands from ones. / After the comma is 619. | Three hundred fifty-two thousand, / [six hundred nineteen].",
+  "8e8c2c0970": "*Expanded form*: / each digit times its place. | [100,000] + [30,000] + [4,000] / + [900] + [20] + [3].",
+  "17749ec78a": "Each part goes / in its *place*. | The number is [82,163].",
+  "a8ff83c6a6": "*Seventeen* is 17, / not 70. | Seventeen thousand / is [17,000].",
+  "060e69e9fd": "*Teen* or *ty*? / Seventeen is 17. / Thirteen is 13. | 317 thousand and 413. / The number is [317,413].",
+  "232aa3e2ad": "The *comma* splits / thousands from ones. | [Four hundred twenty-six thousand], / [two hundred eighty-one].",
+  "0907319a92": "The *comma* splits / thousands from ones. | [Seven hundred thirty-five thousand], / [one hundred forty-eight].",
+  "e8ee25ee60": "The *comma* splits / thousands from ones. | [Two hundred nineteen thousand], / [five hundred sixty-three].",
+  "7031381e4a": "*0s hold* the places. / We do not say them. | [200,000] + [7,000] / + [40] + [5]. / [Two hundred seven thousand, forty-five].",
+  "c11207a9bc": "*0s hold* the places / with nothing. | 306 thousand and 15. / The number is [306,015].",
+  "901befe88c": "Each part goes / in its *place*. | The number is [253,471].",
+  "0e726d86b4": "*Expanded form*: / each digit times its place. | [300,000] + [60,000] + [2,000] / + [500] + [10] + [9].",
+  "0fa8091a17": "*0s hold* the places / with nothing. / Eleven is 11. | Seven hundred thousand, eleven / is [700,011]. / I circle [b].",
+  "ddce3526ba": "*45,060* is / 45 thousand and 60. | I circle [40,000 + 5,000 + 60], / [forty-five thousand, sixty] / and [45 thousands, 6 tens].",
+  "7780ae808e": "*0s hold* the places. / We do not say them. | [Six hundred eight thousand], / [thirty].",
+  "6fd9d47c6d": "No hundreds, no tens: / *0s hold* those places. | 900,000 + 4,000 + 6 / = [904,006]. / I circle [False].",
+  "bbba7c3905": "The *comma* splits / thousands from ones. / I say thousand at the comma. | [Two hundred thirteen thousand], / [six hundred forty]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-solve-problems-with-time",
+ "scripts": {
+  "f5d497ea3f": "*Multiply* is equal groups. / 7 groups of 5. | I count in 5s / 7 times. / 7 × 5 = [35].",
+  "660b2c4489": "Only the *tens* change. / The 6 ones stay. | 5 tens − 2 tens / = [3] tens. / 56 − 20 = [36].",
+  "057874d2d5": "The long hand / counts *minutes* in 5s. | Past 4. / The long hand on 7 is [35]. / It is [4:35].",
+  "89b6f1c026": "*Half* means / 2 equal parts. | [15] + [15] = 30. / Half of 30 is [15].",
+  "a941e6bcc5": "The long hand goes / *all the way round* / in 1 hour. | 1 hour is / [60] minutes.",
+  "000c9f9525": "The short hand / shows the *hour*. / The long hand shows minutes. | Just past 10. / Long hand on 4 is [20]. / It is [10:20].",
+  "8c011819cb": "The second hand goes / *all the way round* / in 1 minute. | 1 minute is / [60] seconds.",
+  "a7e58ac261": "*Duration* is the gap / from the start to the end. / I count on in jumps. | 3:06 to 3:10 / is [4] minutes.",
+  "eaa2d4ca6c": "I count on / in *jumps*. / The jumps make the duration. | 4 + 30 + 5 = [39]. / Eva walks [39] minutes.",
+  "615a5b1df2": "70 minutes is / *1 hour* and 10 minutes. | 4:10 + 1 hour / is [5:10]. / 10 more minutes is [5:20].",
+  "38573d7f4f": "I change each one / to the *same unit*. | [45 seconds], [1 minute], / [quarter of an hour], / [1 hour].",
+  "7127afb7cb": "I count on / in *jumps*. | 12:25 + 5 is 12:30. / 12:30 + 20 is [12:50]. / It ends at [12:50] p.m.",
+  "4a9513c904": "I count on / in *jumps*. | 10:20 to 10:30 is 10. / 10 + 25 = [35]. / It lasts [35] minutes.",
+  "051f94255c": "TV is the *gap* / after the homework / until 5:15. | 3:45 + 50 = [4:35]. / 25 + 15 = [40]. / Sam watches TV [40] minutes.",
+  "f56fa16c07": "30 minutes is *half an hour*. / The long hand goes / half way round. | 3:20 + 30 = [3:50]. / The long hand is on [10].",
+  "e130fb1037": "A week is *7 days*. / Each day has 24 hours. | A [week] has more hours.",
+  "768ada271a": "The long hand / counts *minutes* in 5s. / The short hand shows the hour. | Long hand on [8]. / Short hand between [10] and [11].",
+  "302d00840b": "A *quarter* of an hour / is 15 minutes. | 15 + 15 + 15 = [45]. / 7:30 + 45 minutes / is [8:15] p.m.",
+  "0415c527cc": "90 minutes is / 1 hour and 30 minutes. / Then the *gap* to 6:00. | The film ends at [5:00]. / 5:00 to 6:00 / is [60] minutes.",
+  "bf6513454b": "I count on / in *jumps*. | 9:45 to 10:00 is 15. / 15 more is [10:15]. / It ends at [10:15] a.m.",
+  "e3bd8d97d8": "I count on / in *jumps*. | 1:30 to 2:30 is 60. / 60 + 15 = [75]. / It is [75] minutes.",
+  "5ed29c9721": "I count on / in *jumps*. | 2:15 to 2:30 is 15. / 15 more is [2:45].",
+  "6bdb397840": "I change to / the *same unit*. / 1 minute is 60 seconds. | 3 minutes is [180] seconds. / 180 is greater than 150. / I circle [a].",
+  "ae635de0a9": "1 hour is *60 minutes*, / not 100. | 60 + 10 = [70]. / It is [false].",
+  "0145e356ba": "The *first hour* is 12 dh. / Each extra half hour / is 5 dh. | It is [3] hours. / 4 × 5 = [20]. / 12 + 20 = [32] dh."
+ }
+}

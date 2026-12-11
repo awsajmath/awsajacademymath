@@ -1,0 +1,30 @@
+{
+ "slug": "k-tens-to-100",
+ "scripts": {
+  "fb8c5302ad": "The *last number* / tells how many. | There are [8] counters.",
+  "c80b04e32b": "A *triangle* has / 3 sides, 3 corners. | The triangle is / [in the middle].",
+  "e4fba199da": "Compare the *tens* first. / 6 tens is more / than 3 tens. | [63] is greater than 36.",
+  "c37483be80": "Count in tens: / *1 more ten* / each time. | 10, 20, [30], 40.",
+  "fac6f6cb6d": "I count in *tens*. | 10, 20, 30, 40, [50].",
+  "eb5a860f60": "A full ten frame / is *1 ten*. | A full ten frame / is [10].",
+  "505d7e3153": "*10 ones* / make 1 ten. | 1 ten is equal to / [10] ones.",
+  "1a8a900acc": "A bundle is *1 ten*. / I count bundles in tens. | 10, 20, 30, 40. / 4 tens is equal to [40].",
+  "459dbea18a": "A bundle is *1 ten*. / I count in tens. | [4] groups of 10 / is [40] straws.",
+  "b9f58918fc": "A multiple of 10 / has *no extra ones*. | 73 is 7 tens, 3 ones. / 73 is [not] a multiple of 10.",
+  "cc03762676": "6 bundles / are *6 tens*. | 10, 20, 30, 40, 50, [60]. / There are [60] straws.",
+  "bea612bb87": "*Tens* / and some more. | 5 tens and 5 / is [55].",
+  "e2d513b3be": "Count in *tens* / to 100. | 10 tens = [100].",
+  "a15f31bc48": "The tens and the number / *match*. | 6 tens is [60]. / 8 tens is [80]. / 90 is [9] tens.",
+  "fb7c7a3d0b": "A rod is *1 ten*. / I count in tens. | [5] tens / is [50].",
+  "5076db42a5": "A full ten frame / is *1 ten*. | [4] tens / is [40].",
+  "05882f54c3": "A rod is *1 ten*. | [6] tens / is [60].",
+  "9ad9688b4f": "A full ten frame / is *1 ten*. | There are [7] tens. / This is equal to [70].",
+  "267005ee5c": "Each tray is *10*. / I count in tens. | 10, 20, 30. / There are [30] apples.",
+  "39332740ba": "A multiple of 10 / has *no extra ones*. | [40], [90] and [100] / are multiples of 10.",
+  "44a419b951": "The *tens* and the number / match. | 6 tens is [60]. / 80 is [8] tens.",
+  "73409047c4": "Each bag is *10*. / I count in tens. | 10, 20 ... 80. / There are [80] candies.",
+  "53ec481e65": "Count the *tens*, / then the ones. | 8 tens and 1 one / is [81], not 9. / I circle [No].",
+  "00a9fefe96": "*10 ones* / make 1 ten. | 1 ten is 10 ones: / [True].",
+  "07dc9286cc": "Each dart is *10*. / 9 darts is 9 tens. | 10, 20 ... 90. / Rami scores [90]."
+ }
+}

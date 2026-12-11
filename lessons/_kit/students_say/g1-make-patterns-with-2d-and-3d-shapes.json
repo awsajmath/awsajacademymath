@@ -1,0 +1,29 @@
+{
+ "slug": "g1-make-patterns-with-2d-and-3d-shapes",
+ "scripts": {
+  "a71c29f50e": "4 and 6 *make 10*. / *Subtract* undoes add. | 10 − 4 = [6].",
+  "f4a68e0c2e": "Each step / adds *2 more*. | 14, 16, / then [18].",
+  "ec291cafe0": "2 tens is 20. / 6 *ones* more. | 2 tens and 6 ones / is [26].",
+  "53e68c2ab2": "I add *tens*. / The *ones stay*. | 3 tens + 4 tens / = [7] tens. / 32 + 40 = [72].",
+  "ce1edcfab6": "A *2D* shape is flat. / A 3D shape is solid. | The flat shape is [A], / the triangle.",
+  "6d04abd6d3": "A *cone* has / a round face and a point. | The cone is [B].",
+  "1c60e13270": "A pattern *repeats*: / up, down. | Up, down, up, down, / then [up].",
+  "7847ca729c": "A *pattern* has a part / that repeats in the same order. / I find it first. | Circle, triangle, circle. / Next is a [triangle].",
+  "d1b2f83ee6": "The *repeating part* / is square, circle. | Square, circle, / square, circle. / Next is a [circle].",
+  "60bb0ce041": "The *repeating part* / is cone, cuboid, pyramid. | After a cone / comes a [cuboid].",
+  "b448d31721": "I count *in order*: / first, second, third, fourth. | The 4th shape / is a [cube].",
+  "b960aa4fd5": "All the same color. / I look at the *shape*. | Rectangle, square, triangle. / Next is a [square], / then a [triangle].",
+  "c5a2aa11af": "I check each shape / with the *repeating part*: / cube, cone, sphere. | [E] is a pyramid, / not a cone.",
+  "ea679fda71": "A pattern can / change *size*. / Big, small, small. | The next shape / is a [big circle].",
+  "8f55a7118f": "The *repeating part* / is circle, rectangle. | The last is a circle. / Next is a [rectangle].",
+  "f0f7d766ce": "The *repeating part* / is cylinder, sphere, cone. | The missing shape / is a [sphere].",
+  "12a29fd3aa": "The *repeating part* / is hexagon, circle. / Every 2nd shape is a circle. | 2nd, 4th, 6th, / 8th, 10th. / The 10th is a [circle].",
+  "eb69210f2f": "The *repeating part* / is circle, triangle, square. | The last is a square. / Next is a [circle].",
+  "3653c9b67b": "The *repeating part* / is cone, cuboid, pyramid. | Cones are 1st, 4th, / 7th and [10th]. / The 10th is a [cone].",
+  "4929dabcd0": "The *repeating part* / is cube, sphere. | Cube, sphere, / cube, sphere. / Next is a [cube].",
+  "f9fe3684cd": "I find where / it *starts again*. | The repeating part is / [triangle, triangle, square].",
+  "37a7de1af1": "A pattern can / change *turn*. / Up, down. | The last points up. / Next points [down].",
+  "cf311a8e77": "A pattern can / change *color*. / Red, blue, yellow. | Red, blue, yellow, red. / Next is [blue].",
+  "1ef8af8d99": "I say / *each row* aloud. | Row [B] goes cylinder, / pyramid, pyramid."
+ }
+}

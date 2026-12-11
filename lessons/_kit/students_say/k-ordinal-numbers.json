@@ -1,0 +1,29 @@
+{
+ "slug": "k-ordinal-numbers",
+ "scripts": {
+  "bde3e937f9": "3 and 3 *make 6*. | 3 + 3 = [6].",
+  "fcd99ca851": "A circle is *round*. / It has no corners. | I circle [the circle].",
+  "ada3b38a0f": "The heavy side goes down. / The side that is *up* / is lighter. | The [apple] is lighter.",
+  "ee99458c2c": "*Take away* makes it less. | 9 take away 4 / is [5].",
+  "34c04753e5": "I touch each cube *once*. | There are [6] cubes.",
+  "2e326de0ae": "The next number / is *1 more*. | After 5 / comes [6].",
+  "85064be88a": "The flag shows / the *front*. | [The red car] / is at the front.",
+  "ca740ec580": "1st, 2nd, 3rd / tell the *place* in a line. / I start at the front. | 1st means first: / [at the front].",
+  "e2419caf71": "I start at the *front*. / 1st, 2nd, 3rd. | The [yellow] cube / is 3rd.",
+  "de66dbfc42": "The *last* one / is at the end, / far from the flag. | The [yellow] car / is last.",
+  "1ae3963422": "The number and the word / say the *same place*. | 1st is [first]. / 2nd is [second]. / 3rd is [third].",
+  "cea3fa9f3c": "I start at the *front*. / 1st, 2nd, / 3rd, 4th. | The [star] is 4th.",
+  "9605c56533": "I start at the *front*. / I color 1 cube. | 1st, 2nd, 3rd, / 4th, [5th].",
+  "c875456aa2": "The red cube goes. / *Blue* is 1st now. | Yellow is [2nd]. / I circle [b].",
+  "d835d92bfc": "I start at the *front*. | 1st, 2nd. / I circle the [2nd] apple.",
+  "ac577bac09": "The *last* one / is at the end. | The [blue] cube / is last.",
+  "634f5f307c": "I start at the *front*. / The circle is 1st. | The star is [2nd]. / I circle [b].",
+  "880a98f5fc": "I start at the *front*. / I color 1 cube. | 1st, 2nd, / 3rd, [4th].",
+  "34282abdc3": "I start at the *front*. / 1st, 2nd, 3rd. | The [apple] is 3rd.",
+  "f92f662c24": "I start at the *front*. | 1st, 2nd, 3rd, / 4th, [5th]. / I circle the [5th] ball.",
+  "4606f0326e": "The *flag* is on the right. / I start there. | 1st, 2nd, / 3rd, [4th]. / Green is [4th].",
+  "b7fd613cb5": "*1st* is next to the flag. | [Circle] 1st, / [square] 2nd, / [triangle] 3rd.",
+  "9eafcb02c1": "3rd is a *place*. / It is 1 cube. | 3rd is not 3 cubes. / It is [false].",
+  "2b343371bf": "There are 5 stars. / The 5th is the *last*. | I color the [5th] star. / It is last: [Yes]."
+ }
+}

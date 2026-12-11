@@ -1,0 +1,28 @@
+{
+ "slug": "g3-hundredths-as-fractions",
+ "scripts": {
+  "2b49e554bd": "8 × 7 is / *double* 4 × 7. / 4 × 7 = 28. | 28 + 28 = [56]. / So 8 × 7 = [56].",
+  "739ec12307": "Each count adds / *1 more tenth*. | 6 tenths, 7 tenths, / [8] tenths.",
+  "7777eb9e98": "Not enough ones: / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / 452 − 138 = [314].",
+  "a7d3d958c4": "*Divide undoes* multiply. | 9 × 4 = 36, / so 36 ÷ 4 = [9].",
+  "a50cb4c8de": "10 tenths / make *1 whole*. | 10 tenths = [1] whole.",
+  "fd8410d0ca": "4 of 10 / *equal parts* / are shaded. | [4/10] is shaded.",
+  "31c5ff2aaf": "*Tenths* means / 10 equal parts. / The bottom is 10. | 7 tenths / is [7/10].",
+  "366fee5785": "1 square is *1 hundredth*. / 1 column is 1 tenth. | 10 hundredths / = [1 tenth]. / 10/100 = [1/10].",
+  "45564c59fe": "1 column is 10 squares. / *10 hundredths* = 1 tenth. / Same amount, 2 ways. | 3 columns / is [30] hundredths. / 30/100 = [3/10].",
+  "28a297c668": "Full columns are *tenths*. / Extra squares are hundredths. | 32 hundredths is / [3] tenths / and [2] hundredths.",
+  "0da07e70c8": "Each row / is 10 beads, *1 tenth*. / The whole is 100 hundredths. | Left: [40] hundredths. / 100 − 40 = [60]. / Right: [60] hundredths.",
+  "5c16ac817b": "More equal parts / means *smaller parts*. / 1 tenth is a whole column. | 1/10 is [greater] / than 1/100. / Tiny is [not right].",
+  "d337b1f8c5": "6 tenths is / 6 columns, / *60 squares*. | [6/10], [60/100] / and [60 hundredths]. / 6/100 is only 6 squares.",
+  "4ac6d5fc8c": "I count columns / in *tens*, / then the squares. | 20, 21, 22, [23]. / [23/100] is shaded.",
+  "131d0a13a3": "45 is / 4 *tens* and 5. | I shade [4] columns / and [5] more squares.",
+  "378b9b0fec": "1 tenth is / *10 hundredths*. | 7/10 = [70]/100. / 80/100 = [8]/10.",
+  "3f1f9b600e": "I make both / *hundredths* first. / 4 tenths = 40 hundredths. | 40 hundredths is [more] / than 32 hundredths. / Eva is [not right].",
+  "8758116272": "I count / the *shaded squares*. | [7/100] is shaded.",
+  "db56d87612": "*Hundredths* means / the bottom is 100. | 8 hundredths = [8/100]. / 65 hundredths = [65/100].",
+  "266c54b26a": "Full columns are *tenths*. / Extra squares are hundredths. | 57/100 / = [5/10] + [7/100].",
+  "3fce827e97": "I picture it / on a *hundred square*. | 4/10 = 40/100: [true]. / 1/100 > 1/10: [false]. / 25/100 = 2/10 + 5/100: [true].",
+  "bd85fe6264": "I change / to *hundredths* first. / 3 tenths = 30 hundredths. | 45 − 30 = [15]. / Sara shades [15] hundredths more.",
+  "636653181e": "1 tenth is / *10 hundredths*. | 3/10 = [30]/100. / 20/100 = [2]/10."
+ }
+}

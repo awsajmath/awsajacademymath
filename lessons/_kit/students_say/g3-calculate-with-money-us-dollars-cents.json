@@ -1,0 +1,30 @@
+{
+ "slug": "g3-calculate-with-money-us-dollars-cents",
+ "scripts": {
+  "737a746d12": "6 × 8 is / 6 *groups* of 8. / Double 3 × 8 = 24. | 6 × 8 = [48].",
+  "7d758f0abd": "7 ones is 5 or more, / so I *round up*. | 347 is between 340 and 350. / 347 rounds to [350].",
+  "51465fe12f": "Not enough ones? / I *exchange* 1 ten. / Not enough tens? Exchange 1 hundred. | 13 − 8 = [5]. / 11 − 4 = [7]. / 523 − 248 = [275].",
+  "c167f8c4c9": "*Divide* undoes multiply. | 4 × [5] = 20, / so 20 ÷ 4 = [5].",
+  "a5f1af1eed": "*100 dh make QR 1*. / 135 is 100 and 35. | 135 dh = / QR [1] and [35] dh.",
+  "e139ee80a2": "QR 1 more changes / only the *riyals*. / The dirhams stay. | QR 5 + QR 1 / = QR [6]. / It is QR [6] and 42 dh.",
+  "c7e030196f": "I subtract by *counting up* / from 55 to 82. | 55 + [5] = 60. / 60 + [22] = 82. / 82 − 55 = [27].",
+  "ebf7aadb8f": "Money has 2 parts: / *riyals* and *dirhams*. / 100 dh make QR 1. | 3 + 1 = QR [4]. / 19 + 54 = [73] dh. / Total: QR [4] and [73] dh.",
+  "c8338e9878": "Riyals with *riyals*. / Dirhams with *dirhams*. | 3 + 1 = QR [4]. / 19 + 54 = [73] dh. / Total: QR [4] and [73] dh.",
+  "b354fc1a31": "*100 dh make QR 1*. / I exchange 100 dh / for QR 1. | 65 + 50 = [115] dh. / That is QR 1 and 15 dh. / Total: QR [4] and [15] dh.",
+  "7906ec0695": "I *count up* from 252 / to the next 10, / the next 100, then 500. | 8 + 40 + 200 = [248]. / 500 − 252 = [248] dh.",
+  "30eb447e8a": "Riyals from *riyals*. / Dirhams from *dirhams*. | 4 − 1 = QR [3]. / 80 − 30 = [50] dh. / QR [3] and [50] dh.",
+  "2e383b4308": "I change to *dirhams*: / 345 and 238. / Ones under ones. | 5 + 8 = [13], I exchange. / 345 + 238 = [583] dh. / That is QR [5] and [83] dh.",
+  "fce9fbf779": "*Change* is what I pay / take away the price. / I count up to QR 10. | + [25] dh to QR 7. / + QR [3] to QR 10. / Change: QR [3] and [25] dh.",
+  "2ba77cfe02": "Whole − part / = the *other part*. | 8 − 5 = QR [3]. / 50 − 20 = [30] dh. / QR [3] and [30] dh.",
+  "79f9e6b0fe": "Riyals with *riyals*. / Dirhams with *dirhams*. | 2 + 4 = QR [6]. / 30 + 50 = [80] dh. / QR [6] and [80] dh.",
+  "d78369071e": "Riyals from *riyals*. / Dirhams from *dirhams*. | 7 − 3 = QR [4]. / 60 − 20 = [40] dh. / QR [4] and [40] dh.",
+  "71b00d8122": "*100 dh make QR 1*. / I exchange 100 dh / for QR 1. | 75 + 50 = [125] dh. / That is QR 1 and 25 dh. / Total: QR [6] and [25] dh.",
+  "00fa0eb3b7": "2 steps: / add the *prices*, / then count up to QR 10. | Total: QR [6] and [25] dh. / Change: QR [3] and [75] dh.",
+  "70467e14f2": "Riyals with *riyals*. / Dirhams with *dirhams*. | 2 + 1 = QR [3]. / 36 + 42 = [78] dh. / QR [3] and [78] dh.",
+  "7312e79e23": "I *count up* / from QR 3 and 45 dh / to QR 6. | + [55] dh to QR 4. / + QR [2] to QR 6. / It is QR [2] and [55] dh.",
+  "589db6a745": "Not enough ones or tens? / I *exchange* from the next place. | 845 − 378 = [467] dh. / That is QR [4] and [67] dh.",
+  "34962289e4": "I *count up* / from QR 4 and 35 dh / to QR 10. | + [65] dh to QR 5. / + QR [5] to QR 10. / I circle [b].",
+  "7e0d3e2642": "*100 dh make QR 1*. / 60 + 50 = 110 dh. / That is QR 1 and 10 dh. | Total: QR [6] and [10] dh, / not QR 5 and 10 dh. / It is [False].",
+  "0ef48491e3": "I *count up* / from QR 4 and 65 dh / to QR 7. | + [35] dh to QR 5. / + QR [2] to QR 7. / It is QR [2] and [35] dh."
+ }
+}

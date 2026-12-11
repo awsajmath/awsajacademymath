@@ -1,0 +1,30 @@
+{
+ "slug": "g1-choose-notes-and-coins",
+ "lines": {
+  "b6b4904eac": "Give the split: 7 is 4 and 3 is written. Student does 6 + 4, then 10 + 3.",
+  "0a08e08fd2": "Smaller: 10 dh and 10 dh first (20). Then add the 5 dh coin.",
+  "831872a347": "Smaller: 1 gate first (5), then 1 gate and 1 more (6). Then 8.",
+  "2736898f5c": "Smaller: half of 4 first (2 and 2). Then half of 8.",
+  "d8b1076435": "Point: point to the number on the coin. Say it, then circle 25 dh or 5 dh.",
+  "9aab96dcc2": "Smaller: 10 dh and 10 dh first (20). Then add 5 dh, then 1 dh.",
+  "6dd1531b6d": "Pattern first: say 5, 10 with claps. Then 5, 10, 15, and the next.",
+  "f4838aad18": "Say it first: point and say coin, note, value. Then 25 dh and 10 dh.",
+  "a694e21843": "Choice of 2: show only QR 10 and QR 5 or QR 5 and QR 5. Ask, which makes QR 15?",
+  "f133a44c91": "Give the first step: 25 dh is circled. Student finds what makes 35.",
+  "bbc4c8dbeb": "Fewer: find 1 way only, all 10s: 10, 20, 30, 40.",
+  "4715f1f6a3": "Give the first step: 25 dh is circled. Student finds what makes 30.",
+  "0416145105": "Prerequisite first: 1 + 1 = 2, so 1 ten + 1 ten = 2 tens. Then QR 10 + QR 10.",
+  "d78d7354aa": "Prerequisite first: read each coin value aloud, 1, 5, 10. Then add.",
+  "62d928682e": "Fewer: count A and C only. Ask, which makes 60?",
+  "e77c6668b8": "Give the first step: 10 dh is circled. Student finds what makes 15.",
+  "a802a42f0f": "Give the first step: QR 5 is circled. Student finds what makes QR 6.",
+  "5ebdc82d1d": "Prerequisite first: 25 + 25 = 50 with no coins. Then circle the coins.",
+  "d3e5b0befc": "Fewer: count A and C only. Ask, which makes 75?",
+  "bab0e71a03": "Give the first step: 50 dh is written. Student finds what makes 60.",
+  "a0aa692236": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7b8525387c": "Fewer: find 1 way only, 10 + 10. Then try 10 and 5s.",
+  "6102d476d8": "Prerequisite first: read each coin value aloud, 25, 5, 1. Then add.",
+  "64652abec6": "Give the first step: Sara has QR 15 is written. Student counts up from 15 to 20.",
+  "4e32243c50": "Fewer: find 1 way only, one QR 10 note. Then try QR 5s."
+ }
+}

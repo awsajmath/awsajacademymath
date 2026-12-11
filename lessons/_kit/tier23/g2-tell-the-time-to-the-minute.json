@@ -1,0 +1,30 @@
+{
+ "slug": "g2-tell-the-time-to-the-minute",
+ "lines": {
+  "41110db611": "Smaller: 5 × 5 = 25 first. Then 2 more 5s.",
+  "510f08940e": "Pattern first: count in 5s with the numbers: 1 is 5, 2 is 10. Then the 4.",
+  "aaf70748c7": "Prerequisite first: 4 + ? = 6. Then 40 + ? = 60.",
+  "0d19c43c0c": "Prerequisite first: 12 − 4 = 8. Then 52 − 14, the ones first.",
+  "04bcb26ec0": "Choice of 2: quarter past 3 or quarter to 4. Point to the left side and say to.",
+  "8a37514716": "Give the first step: 41 to 50 is 9 is written. Student counts on 50 to 60.",
+  "804b6bb1cd": "Smaller: 1, 2, 3, then 11, 12, 13. Then 20, 21, 22.",
+  "a00466c27f": "Point: student touches 5 small marks one by one and counts 1 to 5. Then says 5 minutes.",
+  "60eb1ce1f4": "Give the first step: the 1 is 5 minutes is said. Student counts on the marks.",
+  "8f1f5857e3": "Give the first step: the 4 is 20 minutes is said. Student counts on the marks.",
+  "8733888a47": "Smaller: count back 2 marks to the 12 first. Then 8 marks.",
+  "b9d6e85f64": "Give the first step: the 2 is 10 minutes is said. Student counts on the marks.",
+  "fe65c04090": "Give the first step: count back in 5s to the 12 is done (10). Student counts the 3 marks.",
+  "ea7b0630d2": "Give the fact: 41 + 19 = 60 is written. Student fills the minutes to.",
+  "7aa326e769": "Give the first step: the minute hand on 8 is drawn. Student draws the hour hand.",
+  "e466389832": "Give the first step: the 2 is 10 minutes is said. Student counts on the marks.",
+  "89b84c18d1": "Smaller: count back 1 mark to the 12 first. Then 4 marks.",
+  "37fd1f70a4": "Prerequisite first: 35 + 25 = 60. Then read 35 past 10 as 25 to 11.",
+  "af5b3f1499": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "042a9ecb9c": "Point: student touches each mark after the 12 and counts 1, 2, 3.",
+  "9859ccadd9": "Choice of 2: show only a) and one wrong time. Count to 25 first.",
+  "477fc605a0": "Give the first step: count back in 5s to the 12 is done (20). Student counts the 2 marks.",
+  "75ea68180c": "Give the first step: the minute hand is drawn. Student draws the hour hand just past 2.",
+  "8337f43c70": "Choice of 2: 2 or 3. Point to the hour hand and ask, which number is it going to?",
+  "c066363a17": "Give the first step: count back in 5s to the 12 is done (5). Student counts 1 more mark."
+ }
+}

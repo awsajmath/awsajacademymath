@@ -1,0 +1,29 @@
+{
+ "slug": "g3-related-facts-multiplication-and-division",
+ "scripts": {
+  "83006b82c9": "7 groups of 6 is / *5 groups* and 2 more groups. | 30 + 12 = 42. / 7 × 6 = [42].",
+  "919bf073b9": "An *estimate* is a close answer. / I round each number. | 50 + 30 = [80]. / 49 + 32 is about [80].",
+  "75d15ec3b9": "*Area* is the squares / that cover the shape. / Rows times squares in a row. | 4 × 6 = [24]. / The area is [24] square units.",
+  "0530224b5a": "Ones under ones. / I *exchange* 10 ones / for 1 ten. | 345 + 428 = [773].",
+  "3e7a5e81a1": "× 10 makes each one / worth *10*. | 4 ones become 4 tens. / 4 × 10 = [40].",
+  "eb53414dee": "300 is *3 hundreds*. | There are [3] hundreds / in 300.",
+  "edaab9b2d8": "10 tens make 100. / 5 more *tens* make 50. | 15 tens is [150].",
+  "225fe29603": "The *array* stays the same. / Each counter is worth 10. | 3 × 5 = 15, / so 3 × 5 tens / = 15 tens = [150].",
+  "6181105d27": "Same array, / each answer is / *10 times the size*. | 3 × 5 = [15]. / 3 × 50 = [150]. / 3 × 500 = [1,500].",
+  "9cea773aeb": "*Divide* is sharing equally. / 18 ÷ 3 = 6. | 18 tens ÷ 3 = [6] tens. / 180 ÷ 3 = [60].",
+  "36a26f2669": "I know 4 × 6 = 24. / *Say the unit*: tens, hundreds. | 4 × 6 tens = [24] tens. / 4 × 60 = [240]. / 4 × 600 = [2,400].",
+  "5651a16d35": "I know 36 ÷ 4 = 9. / 360 is *36 tens*. | 360 ÷ 4 = [90]. / 3,600 ÷ 4 = [900].",
+  "22c442e16f": "12 ÷ 3 = 4. / 120 is *12 tens*. | 120 ÷ 3 = 40. / 12 ÷ 30 is not 40. / Tiny is [not right].",
+  "d0cfe78057": "30 is *3 tens*. / 7 × 3 = 21. | 7 × 30 = [210]. / 7 tickets cost QR [210].",
+  "d28b2f3408": "8 × 7 = 56. / 80 is *8 tens*. | 80 × 7 = [560]. / 800 × 7 = [5,600].",
+  "7c6d476c37": "21 ÷ 7 = 3. / 210 is *21 tens*. | 21 tens ÷ 7 = [3] tens. / That is [30].",
+  "524088ae30": "6 × 4 = 24. / One number is *10 or 100 times*. / The answer is too. | 60 × 4 = [240]. / 240 ÷ 6 = [40]. / 2,400 ÷ 4 = [600].",
+  "67e22f5b83": "9 × 7 and 7 × 9 / are both *63*. | Both are 63 hundreds / = [6,300]. / They are [both the same].",
+  "b86d872a2d": "8 × 6 = 48. / 80 is *8 tens*. | 80 × 6 = [480]. / 8 × 600 = [4,800].",
+  "099bc50a36": "42 ÷ 6 = 7. / 420 is *42 tens*. | 42 tens ÷ 6 = 7 tens. / 420 ÷ 6 = [70].",
+  "755481d959": "5 × 7 = 35. / 700 is *7 hundreds*. | 35 hundreds. / 5 × 700 = [3,500].",
+  "810cf075a7": "I find the fact. / I say each side / with its *unit*. | 48 hundreds, 48 hundreds: [True]. / 9 and 90: [False]. / 36 hundreds, 36 hundreds: [True].",
+  "ee396228a3": "First I *multiply*. / Then I *divide*. | 3 × 400 = [1,200] toys. / 1,200 ÷ 6 = [200] toys / in each box.",
+  "f9a43b0397": "I know 9 × 3 = 27. / *Divide undoes multiply*. | For example, / 90 × 3 = [270], / 270 ÷ 3 = [90]."
+ }
+}

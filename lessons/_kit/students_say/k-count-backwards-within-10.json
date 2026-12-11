@@ -1,0 +1,32 @@
+{
+ "slug": "k-count-backwards-within-10",
+ "scripts": {
+  "c77e22f3e7": "I touch each counter *once*. / The last number / tells how many. | There are [8] counters.",
+  "bc3d3ff760": "A triangle has / *3 sides*. | The triangle is / [in the middle].",
+  "d48dbaeb7c": "In *5s*, / each number is 5 more. | 5, 10, 15, [20].",
+  "29e4c93e2a": "*Add* makes it more. / I count on from 3. | 3 and 2 more / is [5].",
+  "e851d3df08": "*After* is 1 more. | After 8 is [9].",
+  "b796fb6cef": "I touch each cube *once*. | There are [6] cubes.",
+  "618319df12": "I count *on*: / 1, 2, 3. | After 3 comes [4].",
+  "0438488b4d": "*Backwards* means / 1 less each time. / None left is 0. | 5, 4, 3, / 2, 1, [0].",
+  "20a30f1449": "Each tower is / *1 less*. | 5, 4, 3, / [2], [1].",
+  "4bf3554346": "*Before* is / 1 step back. | Before 7 is [6].",
+  "01a25cc7db": "None left / is *0*. | 3, [2], [1], [0].",
+  "0db522d96a": "Each tower is / *1 less*. | 8, 7, 6, 5, / [4].",
+  "b8664aa042": "Counting *back*, / each number is 1 less. | 10, 9, 8, / [7], [6], [5].",
+  "1ddbb0ba3b": "Each frame has / *1 less*. | [4], [3], [2].",
+  "7d12eef1fd": "Counting *back*, / I say every number. | After 5 comes [4]. / Tiny is [false].",
+  "75e0cdf535": "Each tower is / *1 less*. | 4, 3, [2], [1].",
+  "474a821493": "Each tower is / *1 less*. | 7, 6, [5], [4].",
+  "93fd4c2896": "Each tower is / *1 less*. | 6, 5, 4, / [3], [2].",
+  "b143bc94c4": "Counting *back* / ends at 0. | 5, [4], [3], / [2], [1], [0].",
+  "619b396ae3": "*Before* is / 1 step back. | Before 8 is [7].",
+  "4e11bdbd51": "Counting *back*, / each number is 1 less. | 5, 4, [3], / 2, [1].",
+  "f432d1cb26": "*Before* is / 1 step back. | Before 4 is [3].",
+  "da580429d5": "Counting *back*, / each number is 1 less. | 9, 8, [7], / 6, [5], [4].",
+  "7b146bfe7a": "*1 less* is / 1 step back. | 1 less than 9 / is [8].",
+  "630beb5a4f": "Counting *back*, / each number is 1 less. | 7, [6], [5], / [4], 3.",
+  "85cf9db0f3": "*0* means none left. | 2, 1, 0. / Before 1 is 0. / Tiny is [true].",
+  "831cb6815a": "Counting *back* / from 10 to 0. | 10, [9], 8, / [7], 6, [5], / 4, [3], 2, [1], 0."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "k-count-from-20-to-50",
+ "scripts": {
+  "a88908d674": "The last number / tells *how many*. | There are [9] apples.",
+  "abff283969": "Same base line. / The higher tower / is *taller*. | The [1st tower] / is taller.",
+  "cbd9c69ab7": "I *match* in pairs. / Left over means more. | The [bottom row] / has fewer.",
+  "639d90e416": "Each mark is / *1 more*. | After 10 is [11].",
+  "ca04562c95": "*Count on*: / 1 more each time. | 15, 16, 17, / [18].",
+  "1140d4deaa": "10 ones make / a *new ten*. | After 19 / comes [20].",
+  "e625d9b320": "*Fourteen* is / 1 ten and 4 ones. | I circle [14].",
+  "97ede64148": "The ones go 1 to 9. / Then a *new ten* starts. / 29, then 30. | After means / [1 more].",
+  "bab58e4732": "10 ones make / a *new ten*. / Then the ones start again. | 19, 20, / [21], [22], [23].",
+  "597d887a4a": "*Backwards* is / 1 less each time. / 30 is 3 tens. | 32, 31, [30], / [29], [28], [27].",
+  "e9da2a02eb": "*1 more* each time. / After 39, / a new ten. | 40, 41, / [42].",
+  "b8b46ac64b": "Tiny says the numbers / *between* 24 and 40. | Tiny says / [29] and [39].",
+  "8cc3e9c706": "*Forty-one* is / 4 tens and 1 one. | I circle [41], / not 14.",
+  "419eeddf49": "I start from / the numbers I *know*. | [15], [16], [17], [18], / 19, 20, 21, / [22], [23], [24].",
+  "63b124585f": "I keep going / the *same way* / past a ten. | 43, 42, 41, 40, / then [39]. / Rami [turns around] at 40.",
+  "5a249ece6b": "I count *forwards* / past 30. | 27, [28], [29], / [30], [31].",
+  "4475fa384a": "*1 more* each time. / A new ten starts. | 38, 39, / [40], [41].",
+  "72f6344e2a": "*1 more* each time. | 46, [47], [48], [49], / 50.",
+  "9d45915732": "*1 more* each time. | 33, 34, / [35], [36], [37], [38].",
+  "7e4bf8cb48": "*Backwards* is / 1 less each time. | 27, [26], [25], / [24], [23].",
+  "ad64eefdf0": "*Before* is 1 less. / After is 1 more. | [40], 41, 42, 43, / [44], [45].",
+  "59334db555": "The track counts *back*. / Left is 1 more. / Right is 1 less. | [37], 36, 35, 34, / [33], [32].",
+  "6f1c211c04": "*Before* is 1 less. / After is 1 more. | Before 31 is [30]. / After 47 is [48]. / After 39 is [40].",
+  "1fea6932cd": "The track counts *back*. / Left is 1 more. / Right is 1 less. | [27], [26], [25], / 24, 23, / [22], [21], [20].",
+  "d059b6030d": "*Before* is 1 less. / After is 1 more. | Before 44 is [43]. / After 32 is [33].",
+  "720b4693ab": "Forwards or backwards, / the numbers are the *same*. | 29 is between / 21 and 36. / Both say 29: [yes] and [yes]."
+ }
+}

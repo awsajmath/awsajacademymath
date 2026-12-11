@@ -1,0 +1,25 @@
+{
+ "slug": "g1-add-and-subtract-10s",
+ "lines": {
+  "78b1ff97ad": "Prerequisite first: bonds to 10 with 9 + 1 and 8 + 2. Then 7 + 3.",
+  "edc72a5aac": "Smaller: compare 4 tens and 7 tens first (40 and 70). Then 47 and 74.",
+  "de5dbb3554": "Smaller: 1 ten and 2 ones first. Say 10, then count on 11, 12.",
+  "c99cf40362": "Give the split: 6 is 5 and 1 is written. Student does 15 − 5, then 10 − 1.",
+  "134651633c": "Smaller: 3 take away 1 first. Then 6 take away 3.",
+  "dc30c36353": "Say it first: count 10, 20, 30 together. Then count all 5 packs.",
+  "cbdf8bb33d": "Smaller: 10 less than 26 first. Then 10 less than 76.",
+  "6c2ab9ba51": "Prerequisite first: 4 + 2 = 6. Then say it as tens: 4 tens + 2 tens.",
+  "e95418c85a": "Smaller: 42 + 10 first (1 ten). Then 42 + 20.",
+  "43e7089271": "Smaller: 42 − 10 first (1 ten). Then 42 − 20.",
+  "66f3bbd715": "Fewer: do 93 − 30 only. Then ask, what is 13 + 50?",
+  "74e261e0f3": "Prerequisite first: 6 − 4 = 2. Then say it as tens: 6 tens − 4 tens.",
+  "01dc3a5090": "Smaller: 23 + 20 first (2 jumps). Then 23 + 50.",
+  "7aa3f4e1ae": "Fewer: do 90 − 60 only, with 9 − 6 = 3 first. Then 75 − 30.",
+  "553a2de3dd": "Fewer: do 31 + 20 only, with 3 + 2 = 5 first. Then 17 + 50.",
+  "a089380144": "Fewer: do step 1 only (4 packs and 2 more packs). Then the second step.",
+  "7e8e9dd755": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "150a893448": "Prerequisite first: 4 + 3 = 7. Then say it as tens: 4 tens + 3 tens.",
+  "fcd9629c53": "Fewer: do the first one only (triangle + square). Write 30 and 40 under the shapes.",
+  "15abc5387f": "Give the first step: 77 − 20 = 57 is written. Student finds 37 + 20 and compares."
+ }
+}

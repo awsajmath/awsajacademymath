@@ -1,0 +1,33 @@
+{
+ "slug": "k-1-less",
+ "lines": {
+  "53f75fb0c7": "Smaller: count 3 apples first, then 5. Touch and say one number for each.",
+  "245ee820e7": "Choice of 2: show only the square and a circle. Ask, which has 4 sides?",
+  "24a4eef22d": "Smaller: 1 more than 2 first, then 1 more than 4.",
+  "9f0a2a73ee": "Choice of 2: show only the words one and three. Ask, which says 3?",
+  "9d74ff828b": "Smaller: count back 3, 2, 1 first. Then 5, 4, ?, 2.",
+  "f1df79c149": "Smaller: 1 more than 1 first, then 1 more than 3.",
+  "11f85bc09e": "Say it first: count 1, 2, 3, 4, 5 aloud. Then ask, what did we say before 5?",
+  "c0fd1e5611": "Smaller: 1 less than 3 first, then 1 less than 7.",
+  "a8260d7290": "Smaller: a tower of 3, lift 1 off, then the tower of 7.",
+  "8c3cbee3b0": "Smaller: 4 counters, cross out 1, then 9.",
+  "541d813d6a": "Say it first: count back 3, 2, 1 aloud. Then ask, what is 1 less than 3?",
+  "b92f7723a4": "Partly done: the tower of 8 with 1 cube off is shown. Student counts what is left.",
+  "d9c39611b8": "Smaller: a dice with 3 dots first, then 5.",
+  "aeb17fb8d7": "Fewer: only 2 towers, 6 and 5. Then ask, what comes after 4?",
+  "ad9144ab10": "Say it first: count back 8, 7, 6 aloud. Then fill the box.",
+  "ec17bec442": "Prerequisite first: 1 less than 6 alone. Then ask, true or false, Tiny says 7?",
+  "975e7a6a4d": "Smaller: 1 less than 3 first, then 1 less than 5.",
+  "10a58e0c9c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c7ee9d15ff": "Smaller: 1 less than 4 first, then 1 less than 9.",
+  "b3867b4ab7": "Smaller: 1 less than 2 first, then 1 less than 3.",
+  "a87e0782f9": "Smaller: 2 counters, cross out 1, then 4.",
+  "3664cfe33d": "Say it first: count back 10, 9, 8, 7 aloud. Then ask, 1 less than 8?",
+  "6fb8855877": "Choice of 2: show only 9 and 11. Ask, which comes before 10?",
+  "a5d9f463cd": "Fewer: do only the 6 row. Then the 2 row.",
+  "b2b5b4d413": "Act it out: hold 1 cube, put it down, show empty hands. Then ask, true or false?",
+  "2f817c1752": "Smaller: 1 less than 4 first, then 1 less than 9.",
+  "c26d4515d8": "Fewer: say 10, 9, 8 only. Then go on to 5.",
+  "30540fc67d": "Say it first: 1 less than 3 is 2. Then say it the other way: 2 is 1 less than 3."
+ }
+}

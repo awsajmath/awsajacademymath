@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-money-us-dollars-cents",
+ "lines": {
+  "2f1aa32863": "Prerequisite first: 6 + 3 = 9. Then say it in tens: 6 tens + 3 tens.",
+  "776f55affa": "Prerequisite first: compare 84 and 48, tens first. Then 384 and 348.",
+  "e66eba3a72": "Fewer: 2 coins only, 25 dh and 25 dh. Then add the 10 dh coin.",
+  "f081018892": "Prerequisite first: count in 10s to 40 on fingers. Then 4 groups of 10.",
+  "d19932a3e1": "Fewer: 2 coins only, 50 dh and 25 dh. Then add the 10 dh coin.",
+  "80cfd108ba": "Prerequisite first: 5 + 3 = 8. Then 5 tens + 3 tens.",
+  "e5cbff9f96": "Smaller: QR 4 + QR 1 first. Then QR 4 + QR 3.",
+  "2804d825d9": "Prerequisite first: sort notes and coins into a riyals pile and a dirhams pile. Then add the riyals only.",
+  "c63d0566fa": "Fewer: add the riyals only, QR 2 + QR 2. Then add the dirhams.",
+  "cbce0cb385": "Prerequisite first: 5 + 5 = 10, so 50 + 50 = 100. Say: 100 dh is QR 1. Then add.",
+  "a727967c5b": "Fewer: add the riyals only, QR 3 + QR 5. Then add the dirhams.",
+  "7b7298d8f5": "Fewer: add the riyals only, QR 6 + QR 1. Then add the dirhams.",
+  "49e933461d": "Smaller: 55 + 5 first (60). Then 55 + 25. Then add the riyals.",
+  "25dcb45cd1": "Prerequisite first: 100 dh is QR 1, so 125 dh is QR 1 and 25 dh. Then add the riyals.",
+  "152a37318f": "Fewer: count the notes only first (QR 2). Then count the coins.",
+  "1d9713c421": "Fewer: add the riyals only, QR 2 + QR 3. Then add the dirhams.",
+  "b820324746": "Choice of 2: show only 2 pairs, 99 dh with QR 1 and 35 dh, and the ball with the cap. Ask, which is QR 6 or less?",
+  "498721bb33": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "48b2e66d71": "Fewer: add the riyals only, QR 3 + QR 2. Then add the dirhams.",
+  "d74385a9eb": "Fewer: add the riyals only, QR 5 + QR 3. Then add the dirhams.",
+  "e7b3bbf67a": "Prerequisite first: 5 + 5 = 10, so 50 + 50 = 100. Say: 100 dh is QR 1. Then add.",
+  "722c4147a4": "Fewer: check the riyals only, 2 + 1 = 3. Then check the dirhams.",
+  "79e7e3a673": "Fewer: do step 1 only, add the 2 prices. Then give QR 9 and 50 dh to compare.",
+  "1f3ac3ad81": "Fewer: count the note only first (QR 5). Then count the coins."
+ }
+}

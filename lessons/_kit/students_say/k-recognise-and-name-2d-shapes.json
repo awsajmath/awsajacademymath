@@ -1,0 +1,30 @@
+{
+ "slug": "k-recognise-and-name-2d-shapes",
+ "scripts": {
+  "97386d4045": "*Add* makes it more. | 3 and 2 / make [5]. / 3 + 2 = [5].",
+  "3cdf41e2d4": "I touch each counter *once*. / The last number / is how many. | There are [8] counters.",
+  "d6af446d01": "8 comes *after* 6, / so 8 is *greater*. | [8] is greater / than 6.",
+  "1e65a9cb17": "Count in 10s: / *add 1 ten* each time. | 10, 20, 30, [40].",
+  "c4195c27cd": "A 2D shape is *flat*. / The cube is solid. | [The square] / is flat.",
+  "4299ea0c87": "I count the *straight sides*. | 1, 2, 3. / It has [3] sides.",
+  "8b4069b68e": "I count the *straight sides*. | 1, 2, 3, 4. / It has [4] sides.",
+  "01e812df90": "I *count the sides* / to name a shape. / Turn does not change it. | A triangle / has [3] straight sides.",
+  "36165e3b0c": "Upside down / is still a *triangle*. | It has [3] sides. / It is [a triangle].",
+  "c69ed79835": "A turned square / is *still a square*. / 4 sides, all the same. | [A] and [C] / are squares.",
+  "a4406d59c5": "A circle is *round* / all the way. / It is not stretched. | [A] and [D] / are circles.",
+  "127dcbbc1d": "*3 sides* / make a triangle. | [A] and [C] / have 3 sides.",
+  "1a5ab0f25a": "A triangle has / *3 sides*. | It has [5] sides. / It is [false].",
+  "4102ef0943": "A *face* is flat. / The end of the can / is round. | I see / [a circle].",
+  "61c4492685": "A circle is *round* / all the way. | It is [a circle].",
+  "55d1f8c868": "A *rectangle* has 4 sides: / 2 long, 2 short. | It is [a rectangle].",
+  "26afc89fe4": "*3 sides* / make a triangle. | [A] and [C] / are triangles.",
+  "97c0544714": "A shape keeps its *name* / when it turns. | [3] triangles red, [3] squares blue. / [2] rectangles green. / [2] circles yellow.",
+  "81a4aa7ef7": "4 sides, all the same: / a *square*. | [4] sides. / It is [a square].",
+  "b132f03665": "A square has 4 sides, / *all the same*. | [B] and [C] / are squares.",
+  "9e3fc21a7e": "Sides give the *name*. / Turn does not change it. | [2] triangles, / [2] squares, / [2] rectangles, [2] circles.",
+  "9920f0946d": "A long thin triangle / is *still a triangle*. | It has [3] sides. / It is [a triangle].",
+  "ac4eb3fc73": "Turning does not / change the *name*. | [4] sides, all the same. / It is [a square]. / It is [false].",
+  "e8ebfe9091": "Count the sides. / *3 sides* make a triangle. | [B] and [C] / have 3 sides.",
+  "cf5e57ad5a": "The *faces* of a cube / are squares. | I see / [a square]."
+ }
+}

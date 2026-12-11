@@ -1,0 +1,31 @@
+{
+ "slug": "g4-convert-between-metric-and-imperial-units",
+ "lines": {
+  "d52ba2af6e": "Give the split: 5 × 6 = 30 and 3 × 6 = 18 are written. Student adds 30 + 18.",
+  "3ee5fd7f3a": "Smaller: a 2 cm by 1 cm rectangle first (2 + 1 + 2 + 1 = 6). Then 5 cm by 2 cm.",
+  "faf95f6a7e": "Prerequisite first: 1 half and 1 fourth. Ask, which part is bigger? Then 1 fourth and 1 sixth.",
+  "e6b72a3006": "Smaller: 70 − 36 first (one exchange). Then 700 − 365.",
+  "2561804854": "Prerequisite first: 0.5 + 0.5 = 1. Then 2.5 + 2.5.",
+  "ea1080a6e6": "Choice of 2: 1 meter = 10 cm or 100 cm? Show a meter stick.",
+  "11241d0f87": "Choice of 2: 1 foot = 10 inches or 12 inches? Show a foot ruler.",
+  "d3368e4ca4": "Say it first: student says 1 inch is about 2.5 cm. Then counts 2.5, 5 on the line for 2 inches.",
+  "7b7df11795": "Smaller: 2 inches first (2.5, 5). Then go on to 4 inches.",
+  "8d4717ac7c": "Smaller: 1 kg is about 2.2 pounds, 2 kg is about 4.4 pounds. Then 3 kg.",
+  "7b3f2005d8": "Give the first step: 4 feet = 48 inches is written. Student adds the 8 inches.",
+  "e895ba2dd5": "Give the first step: 2 inches is about 5 cm is written. Student counts on in 5s to 6 inches.",
+  "ebdc177846": "Prerequisite first: 22 × 10 = 220, so 2.2 × 10 = 22. Then say the pounds.",
+  "7d4395f22a": "Smaller: 5 cm to inches first (2 inches). Then 25 cm.",
+  "021d8a3d89": "Smaller: 2 miles first (1.6, 3.2). Then count on to 5 miles.",
+  "c00d3af98c": "Prerequisite first: 2.5 + 2.5 = 5. Then 2 inches.",
+  "570eba1349": "Give the first step: 2 kg is about 4.4 pounds is written. Student counts on to 5 kg.",
+  "8dab9843b9": "Smaller: 2 feet first (12, 24). Then 3 feet.",
+  "2ae4afc329": "Give the first step: 10 cm is about 4 inches is written. Student doubles it.",
+  "acbe4587dc": "Choice of 2: show only a) 2.2 pounds and c) 8.8 pounds. Ask, is 4 kg more than 1 kg?",
+  "5d3b00777a": "Partly done: 20 kg is about 44 pounds is written. Student finds 5 kg, then adds.",
+  "b8e2f5e684": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6e7a885ab9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "274a7b72d2": "Fewer: do the first line only. Give the fact: 1 mile is about 1.6 km.",
+  "7dbff3e747": "Give the first step: 4 feet 6 inches = 54 inches is written. Student finds 54 × 2.5.",
+  "f3ea1bbc5e": "Prerequisite first: 1 half and 1 fourth. Ask, which part is bigger? Then 1 fourth and 1 sixth."
+ }
+}
