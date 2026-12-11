@@ -404,7 +404,32 @@
     inn.querySelectorAll(':scope > .wside > *').forEach(e => { e.style.zoom = ''; e.style.width = ''; e.style.whiteSpace = ''; });
   }
   // the stacked layout, or the side layout when its picture is clearly bigger (and the words still read at full size)
-  function fillCellBox(area) { fillPicture(area, area.querySelector('.fillin > .wside') ? [0.6, 0.7, 0.8] : [0.6, 0.7]); }
+  function fillCellBox(area) {
+    fillPicture(area, area.querySelector('.fillin > .wside') ? [0.6, 0.7, 0.8] : [0.6, 0.7]);
+    if (area.parentElement && area.parentElement.matches('.cgrid:not(.fillone) > .ccell')) fillStack(area);
+  }
+  // a narrow Check box (three across) with one picture (Ana, 11 Dec, M3 option A, "the wording on the top"): the words
+  // wrap at their own size across the top, the picture fills the box's width under them, the answer box below. The
+  // layout fillPicture chose stays only when this one cannot fit.
+  function fillStack(area) {
+    const inn = area.querySelector(':scope > .fillin'); if (!inn) return;
+    const pic = [...inn.children].filter(e => e.matches(FILL_PIC));
+    if (pic.length !== 1 || inn.children.length < 2 || pic[0].matches('.wside')) return;
+    const P = pic[0], words = [...inn.children].filter(e => e !== P && !e.matches('style, script, template'));
+    const save = [inn, ...inn.children].map(e => [e, e.style.cssText]), cls = inn.className;
+    const pb0 = inkBox(P);
+    const A = slideRect(area), W = A.w, H = A.h; if (!W || !H || !pb0) return;
+    inn.classList.remove('fillside', 'wsplit'); inn.style.zoom = ''; inn.style.width = W + 'px';
+    words.forEach(e => { e.style.zoom = ''; e.style.width = W + 'px'; if (getComputedStyle(e).whiteSpace === 'nowrap') { e.style.whiteSpace = 'normal'; glue(e); } });
+    P.style.zoom = ''; P.style.width = '';
+    const fits = () => { const i = inkBox(inn), r = slideRect(inn); if (!i) return true;
+      return Math.max(i.y + i.h, r.y + r.h) - Math.min(i.y, r.y) <= H + 1 && i.y >= A.y - 1 && i.y + i.h <= A.y + A.h + 1 && i.w <= W + 1 && !words.some(e => e.scrollWidth > e.clientWidth + 2); };
+    const b = inkBox(P); let lo = 0, hi = b ? Math.min(picCap(P), (W * 0.95) / b.w) : 0, ok = 0;
+    const set = z => { P.style.zoom = z; P.style.width = (W / z) + 'px'; };
+    for (let n = 0; n < 9 && hi > 0; n++) { const m = (lo + hi) / 2 || hi; set(m); if (fits()) { ok = m; lo = m; } else hi = m; }
+    const pb = ok ? (set(ok), inkBox(P)) : null;
+    if (!pb || !fits()) { save.forEach(([e, c]) => { e.style.cssText = c; }); inn.className = cls; }
+  }
   // the picture rule (Tim, 5 Dec, night; replaces "40% of the card"): one picture with words either fills the height
   // beside the words (square and tall pictures) or the full width under them (wide pictures). Each layout is tried (under
   // the words; under them with the words nearer their own size; beside them at the widths given) and the one that meets
