@@ -53,15 +53,18 @@
   }
 
   // the common end of every build: story, prompt, choices, key
+  // params.ask 'yesno' (11 Dec, the lesson's own question, like the check_* family): "Tiny says the number is 63.
+  // Is Tiny correct?" regenerates as "Noor says: ... Is Noor right?" with A Yes, B No.
   function finishTF(v, P, statement, truth, steps, mistake, meta) {
-    var r = K.mulberry(v.ctx || 1), right = truth ? 0 : 1;
-    steps.push({ text: truth ? 'So the statement is true.' : 'So the statement is false.', change: ITEMS[right],
-      say: truth ? 'It matches. Circle True.' : 'It does not match. Circle False.' });
+    var r = K.mulberry(v.ctx || 1), right = truth ? 0 : 1, yn = P.ask === 'yesno', items = yn ? ['Yes', 'No'] : ITEMS;
+    var name = P.story || yn ? K.storyName(r) : '';
+    steps.push({ text: yn ? (truth ? 'So ' + name + ' is right.' : 'So ' + name + ' is not right.') : (truth ? 'So the statement is true.' : 'So the statement is false.'), change: items[right],
+      say: (truth ? 'It matches. ' : 'It does not match. ') + 'Circle ' + items[right] + '.' });
     var why = ['', ''];
     why[1 - right] = mistake;
     return {
-      prompt: 'True or False?', frame: statement, story: P.story ? K.storyName(r) + ' says:' : '', picture: '',
-      ans: [ITEMS[right]], choices: { items: ITEMS.slice(), right: right, why: why },
+      prompt: yn ? 'Is ' + name + ' right?' : 'True or False?', frame: statement, story: name ? name + ' says:' : '', picture: '',
+      ans: [items[right]], choices: { items: items.slice(), right: right, why: why },
       steps: steps, mistake: mistake, meta: meta
     };
   }

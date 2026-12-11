@@ -224,7 +224,7 @@ def wording_params(t, text):
                 if m:
                     v = m.group(how[1])
                     P[name] = int(v.replace(",", "")) if how[2] == "int" else v
-            return P
+            return ask_params(t, text, P)
     if t == "moreless":
         m = re.search(r"\b(1|10|100|1,000|10,000|100,000) (more|less)\b", text)
         if m:
@@ -262,6 +262,24 @@ def wording_params(t, text):
         P["form"] = "circle"
         if t == "compare":
             P["which"] = "smaller" if re.search(r"smaller|less|fewer", text, re.I) else "greater"
+    return P
+
+
+TF_RX = re.compile(r"True or False", re.I)
+YN_RX = re.compile(r"\bIs \w+ (?:right|correct)\?|\bYes or No\b|\| Yes No\b")
+
+
+def ask_params(t, text, P):
+    """the lesson's own question (11 Dec, like the strands' check_* types): a Tiny's-mistake problem that asks
+    "Circle True or False." keeps True / False (ask 'tf'), one that asks "Is Tiny right? Yes / No" keeps Yes / No
+    (ask 'yesno'); without either it stays "Tiny is wrong. Write ...". A True or False type takes Yes / No the same way."""
+    if t.startswith("tiny_"):
+        if TF_RX.search(text):
+            P["ask"] = "tf"
+        elif YN_RX.search(text):
+            P["ask"] = "yesno"
+    elif t.startswith("tf_") and YN_RX.search(text) and not TF_RX.search(text):
+        P["ask"] = "yesno"
     return P
 
 

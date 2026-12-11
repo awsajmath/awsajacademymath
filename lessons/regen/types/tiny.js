@@ -12,6 +12,12 @@
  *   tiny_compare    Tiny says 7,489 > 74,890 because 7 > 4.     (K to G5)
  *   tiny_count      Tiny counts 87, 88, 89, 91, 92 (missed one). (PK to G2, param step)
  *
+ * params.ask 'tf' or 'yesno' (11 Dec, the lesson's own question, like the check_* family): the lesson asks
+ * "Tiny says: 1 more than 5 is 4. Circle True or False." or "Is Tiny right? Circle Yes or No." Then the problem
+ * keeps that form: Tiny's claim, A True B False (or A Yes B No), and Tiny is right or wrong about evenly by the
+ * seed (a wrong claim is the same real mistake as above). Without params.ask Tiny is wrong and the student writes
+ * the right answer.
+ *
  * The number problems (moreless, tensones, round, numberline) use the base types' own tiers and
  * number picks, so their Easier / Same / Harder ladders match the base types exactly.
  * The checker is lessons/regen/types/tiny_solve.js.
@@ -26,6 +32,30 @@
   // the key's mistake line: "Tiny wrote the digits, not their values (43 = 4 + 3)."
   function said(claim, why) { return 'Tiny ' + why.replace(/\.$/, '') + ' (' + claim + ').'; }
   function tinyStep(wrong) { return lead('Tiny wrote ' + wrong + '. Find the mistake.', wrong + ' is wrong', 'Tiny made a mistake. Let us fix it.'); }
+
+  // ------------------------------------------------------------ the lesson's own question (params.ask)
+  var TF = ['True', 'False'], YN = ['Yes', 'No'];
+  function asks(P) { return P && (P.ask === 'tf' || P.ask === 'yesno'); }
+  // drawn after the numbers, so the numbers of a code stay the same; about half of Tiny's claims are right
+  function drawTruth(r, P, v) { if (asks(P)) v.truth = r() < 0.5; return v; }
+  // the choice problem: Tiny's claim (story), the question, A True B False (A Yes B No); work = the steps that work the
+  // problem out (no "Tiny wrote ..." step); claim = what Tiny says; right = the right claim's text (for the key)
+  function askForm(P, v, base, claim, work, rightText, why) {
+    var yn = P.ask === 'yesno', items = yn ? YN : TF, right = v.truth ? 0 : 1, it = items[right], whys = ['', ''];
+    whys[1 - right] = v.truth ? 'Checking too fast: ' + rightText + ' is right.' : 'Tiny ' + why.replace(/\.$/, '') + '.';
+    var steps = work.slice();
+    while (steps.length > 5) steps.splice(steps.length - 2, 1);   // the first and the last working step stay
+    steps.push(lead(yn ? (v.truth ? 'So Tiny is right.' : 'So Tiny is not right.') : (v.truth ? 'So it is true.' : 'So it is false.'),
+      it, (v.truth ? 'It matches. ' : 'It does not match. ') + 'Circle ' + it + '.'));
+    return {
+      // Tiny says: / the claim as its own line (the lessons' Tiny says: "1 more than 5 is 4."); a count is in the picture
+      story: base.story || 'Tiny says:', prompt: base.askPrompt || (yn ? 'Is Tiny right?' : 'True or False?'),
+      frame: base.story ? '' : claim.charAt(0).toUpperCase() + claim.slice(1) + '.',
+      picture: base.picture || '', focus: base.focus, ans: [it], choices: { items: items.slice(), right: right, why: whys }, steps: steps,
+      mistake: v.truth ? 'Choosing ' + items[1] + ' without checking: ' + rightText + '.' : said(claim, why) + ' Right: ' + rightText + '.',
+      meta: Object.assign({ truth: !!v.truth }, base.meta)
+    };
+  }
 
   // ------------------------------------------------------------ 1. more and less
   // mistakes: the opposite way, the wrong place changed, no exchange (wrote 10 in one place, or forgot the next place)
@@ -51,10 +81,14 @@
       var cross = dir === 'more' ? digitAt(v.n, k) === 9 : digitAt(v.n, k) === 0;
       var m = mlWrong(r, v.n, P.delta || 1, dir, cross);
       v.wrong = m.w; v.why = m.why;
-      return v;
+      return drawTruth(r, P, v);
     },
     build: function (v, P) {
       var d = P.delta || 1, dir = P.dir || 'more', base = T.moreless.build(v, Object.assign({}, P, { story: false }));
+      if (asks(P)) {
+        var q = fmt(d) + ' ' + dir + ' than ' + fmt(v.n) + ' is ';
+        return askForm(P, v, base, q + fmt(v.truth ? v.m : v.wrong), base.steps, q + fmt(v.m), v.why);
+      }
       var steps = [tinyStep(fmt(v.wrong))].concat(base.steps);
       return {
         story: 'Tiny says ' + fmt(d) + ' ' + dir + ' than ' + fmt(v.n) + ' is ' + fmt(v.wrong) + '.',
@@ -88,12 +122,13 @@
         var v = T.tensones.pick(r, t, P), m = toWrong(r, v.n, t.zero);
         if (!m || m.w === v.n) continue;
         v.wrong = m.w; v.why = m.why;
-        return v;
+        return drawTruth(r, P, v);
       }
       throw new Error('tiny_tensones');
     },
     build: function (v, P) {
       var base = T.tensones.build(v, P), steps = [tinyStep(fmt(v.wrong))].concat(base.steps);
+      if (asks(P)) return askForm(P, v, base, 'this shows ' + fmt(v.truth ? v.n : v.wrong), base.steps, 'it shows ' + fmt(v.n), v.why);
       if (steps.length > 6) steps.splice(1, steps.length - 6);
       return {
         story: 'Tiny says this shows ' + fmt(v.wrong) + '.', prompt: 'Tiny is wrong. Write the number shown.',
@@ -117,17 +152,17 @@
       return [{ D: 2, lo: 11, hi: 19, kind: 'digits', simple: 1 }, { D: 2, lo: 21, hi: 99, kind: 'digits', simple: 1 }, { D: 2, lo: 21, hi: 99, kind: 'flex' },
         { D: 3, kind: 'digits', simple: 1 }, { D: 3, kind: 'zero' }, { D: 4, kind: 'digits', simple: 1 }, { D: 4, kind: 'zero' }];
     },
-    pick: function (r, t) {
+    pick: function (r, t, P) {
       for (var tries = 0; tries < 400; tries++) {
         var n = t.lo ? ri(r, t.lo, t.hi) : K.randD(r, t.D), s = String(n), inner = s.slice(1, -1).indexOf('0') >= 0;
         if (n % 10 === 0) continue;
         if (t.kind === 'flex' && n < 20) continue;
         if (t.kind === 'zero' ? !inner : inner) continue;
-        return { n: n, kind: t.kind, pic: t.D <= 3 && t.kind !== 'flex' };
+        return drawTruth(r, P, { n: n, kind: t.kind, pic: t.D <= 3 && t.kind !== 'flex' });
       }
       throw new Error('tiny_partition');
     },
-    build: function (v) {
+    build: function (v, P) {
       var D = nd(v.n), parts = [], digs = [];
       for (var k = D - 1; k >= 0; k--) { var d = digitAt(v.n, k); if (d) { parts.push(d * Math.pow(10, k)); digs.push(d); } }
       var steps = [], tiny, frame, ans, why, o = v.n % 10;
@@ -150,6 +185,16 @@
         steps.push(lead('Say the value of each digit.', parts.map(fmt).join(', '), 'Each digit is worth its place.'));
         if (v.kind === 'zero') steps.push(lead('A 0 has no part.', 'skip the 0', 'Zero: we do not write a part.'));
         steps.push(lead('Write the parts with +.', fmt(v.n) + ' = ' + parts.map(fmt).join(' + '), fmt(v.n) + ' = ' + parts.map(fmt).join(' + ') + '.'));
+      }
+      if (asks(P)) {
+        // the right partition: the place value parts, or (flex) 1 ten moved to the ones
+        var good = fmt(v.n) + ' = ' + (v.kind === 'flex' ? fmt(v.n - o - 10) + ' + ' + (10 + o) : parts.map(fmt).join(' + '));
+        var work = [lead('Say the value of each digit.', parts.map(fmt).join(', '), 'Each digit is worth its place.')];
+        if (v.kind === 'flex') work.push(lead('Take 1 ten from the tens. Put it with the ones.', fmt(v.n - o - 10) + ' + ' + (10 + o), 'The ten we took goes to the ones.'));
+        if (v.kind === 'zero') work.push(lead('A 0 has no part.', 'skip the 0', 'Zero: we do not write a part.'));
+        work.push(lead('Add the parts. Is it the whole?', good, 'The parts must make ' + fmt(v.n) + '.'));
+        return askForm(P, v, { picture: v.pic ? K.numPicture(v.n) : '', meta: { n: v.n, kind: v.kind, max: v.n, pic: !!v.pic } },
+          v.truth ? good : tiny, work, good, why);
       }
       return {
         story: 'Tiny says ' + tiny + '.', prompt: 'Tiny is wrong. Write the missing part' + (ans.length > 1 ? 's.' : '.'),
@@ -180,10 +225,14 @@
     pick: function (r, t, P) {
       var v = T.round.pick(r, t, P), m = roundWrong(r, v.n, P.place || 10, v.ans);
       v.wrong = m.w; v.why = m.why;
-      return v;
+      return drawTruth(r, P, v);
     },
     build: function (v, P) {
       var p = P.place || 10, base = T.round.build(v, P);
+      if (asks(P)) {
+        var q = fmt(v.n) + ' rounded to the nearest ' + fmt(p) + ' is ';
+        return askForm(P, v, Object.assign({}, base, { picture: '', focus: fmt(v.n) }), q + fmt(v.truth ? v.ans : v.wrong), base.steps, q + fmt(v.ans), v.why);
+      }
       return {
         story: 'Tiny says ' + fmt(v.n) + ' rounded to the nearest ' + fmt(p) + ' is ' + fmt(v.wrong) + '.',
         prompt: 'Tiny is wrong. Round ' + fmt(v.n) + ' to the nearest ' + fmt(p) + '.', picture: '', focus: fmt(v.n),
@@ -207,9 +256,10 @@
   Regen.register('tiny_numberline', {
     label: "Tiny's mistake: the number at the arrow", grades: T.numberline.grades, defaults: T.numberline.defaults,
     tiers: function (P) { return T.numberline.tiers(P); },
-    pick: function (r, t, P) { var v = T.numberline.pick(r, t, P), m = nlWrong(r, v); v.wrong = m.w; v.why = m.why; return v; },
+    pick: function (r, t, P) { var v = T.numberline.pick(r, t, P), m = nlWrong(r, v); v.wrong = m.w; v.why = m.why; return drawTruth(r, P, v); },
     build: function (v, P) {
       var base = T.numberline.build(v, P);
+      if (asks(P)) return askForm(P, v, base, 'the arrow points to ' + fmt(v.truth ? v.a + v.at * v.step : v.wrong), base.steps, 'the arrow points to ' + base.ans[0], v.why);
       return {
         story: 'Tiny says the arrow points to ' + fmt(v.wrong) + '.', prompt: 'Tiny is wrong. What number is the arrow pointing to?',
         picture: base.picture, ans: base.ans, steps: [tinyStep(fmt(v.wrong))].concat(base.steps),
@@ -240,7 +290,7 @@
       for (var D = 3; D <= 7; D++) { list.push({ D: D, kind: 'digits', simple: 1 }); list.push({ D: D, kind: 'lead' }); list.push({ D: D, kind: 'inner' }); }
       return list;
     },
-    pick: function (r, t) {
+    pick: function (r, t, P) {
       for (var tries = 0; tries < 600; tries++) {
         var a, b, sa, sb;
         if (t.kind === 'digits') {
@@ -256,11 +306,11 @@
           if (sa[L] === sb[L] || (sa[j] > sb[j]) === (sa[L] > sb[L])) continue;
         }
         if (r() < 0.5) { var x = a; a = b; b = x; }
-        return { a: a, b: b, kind: t.kind };
+        return drawTruth(r, P, { a: a, b: b, kind: t.kind });
       }
       throw new Error('tiny_compare');
     },
-    build: function (v) {
+    build: function (v, P) {
       var sa = String(v.a), sb = String(v.b), sym = v.a > v.b ? '>' : '<', wrong = sym === '>' ? '<' : '>', steps = [], da, db, why;
       if (v.kind === 'digits') { da = sa[0]; db = sb[0]; why = 'compared the first digits, not the number of digits.'; }
       else { da = sa[sa.length - 1]; db = sb[sb.length - 1]; why = 'compared the ones, not the biggest place.'; }
@@ -275,6 +325,14 @@
         steps.push(lead('Compare the ' + PLACE[k] + '.', sa[j] + ' and ' + sb[j], (sa[j] > sb[j] ? sa[j] + ' is greater than ' + sb[j] : sa[j] + ' is less than ' + sb[j]) + '.'));
       }
       steps.push(lead('Write the sign.', fmt(v.a) + ' ' + sym + ' ' + fmt(v.b), fmt(v.a) + (sym === '>' ? ' is greater than ' : ' is less than ') + fmt(v.b) + '.'));
+      if (asks(P)) {
+        // a right claim gives a true reason: the place that decides (7,489 < 74,890 because 74,890 has more digits)
+        var good = fmt(v.a) + ' ' + sym + ' ' + fmt(v.b), j2 = 0;
+        if (sa.length === sb.length) { while (sa[j2] === sb[j2]) j2++; good += ' because ' + sa[j2] + ' ' + sym + ' ' + sb[j2]; }
+        else good += ' because ' + fmt(Math.max(v.a, v.b)) + ' has more digits';
+        return askForm(P, v, { picture: pair(v.a, v.b), meta: { a: v.a, b: v.b, max: Math.max(v.a, v.b), kind: v.kind } },
+          v.truth ? good : tiny + ' because ' + da + ' ' + wrong + ' ' + db, steps.slice(1), good.split(' because ')[0], why);
+      }
       return {
         story: 'Tiny says ' + tiny + ' because ' + da + ' ' + wrong + ' ' + db + '.', prompt: 'Tiny is wrong. Compare ' + fmt(v.a) + ' and ' + fmt(v.b) + '. Write <, > or =.',
         picture: pair(v.a, v.b), ans: [sym], steps: steps,
@@ -320,7 +378,10 @@
         if (t.back) seq.reverse();
         var gap = ri(r, 1, len - 2), m = seq[gap];
         if (crossAt(m, s) !== t.cross) continue;
-        return { seq: seq, gap: gap, back: t.back, step: s };
+        var v = drawTruth(r, P, { seq: seq, gap: gap, back: t.back, step: s });
+        // a right count shows every number: it goes to a new ten (hundred) inside the count only on a crossing tier
+        if (v.truth && !t.cross && seq.slice(1, len - 1).some(function (x) { return crossAt(x, s); })) continue;
+        return v;
       }
       throw new Error('tiny_count');
     },
@@ -333,6 +394,14 @@
         lead('Find the rule.', sgn + fmt(s) + ' each time', 'Look at two numbers next to each other.'),
         lead('Find the big jump.', fmt(a) + ' to ' + fmt(b) + ' is ' + sgn + fmt(2 * s), 'This jump is too big. A number is missing.'),
         lead('Count ' + (v.back ? 'back' : 'on') + ' ' + fmt(s) + ' from ' + fmt(a) + '.', fmt(m), 'The missing number is ' + fmt(m) + '.')];
+      if (asks(P)) {
+        var all = v.seq.map(fmt).join(', ');
+        var cw = v.truth ? [lead('Find the rule.', sgn + fmt(s) + ' each time', 'Look at two numbers next to each other.'),
+          lead('Check every jump.', 'all ' + sgn + fmt(s), 'No number is missing.')] : steps.slice(1);
+        return askForm(P, v, { story: 'Tiny ' + how + '.', picture: K.track(v.truth ? v.seq : shown), askPrompt: P.ask === 'yesno' ? 'Is Tiny right?' : 'Is Tiny right? True or False?',
+          meta: { seq: v.seq, m: m, back: v.back, cross: cross, max: Math.max.apply(null, v.seq) } },
+          (v.truth ? v.seq : shown).map(fmt).join(', '), cw, 'the count is ' + all, 'missed ' + fmt(m) + '.');
+      }
       return {
         story: 'Tiny ' + how + '.', prompt: 'Tiny missed a number. What number did Tiny miss?',
         picture: K.track(shown), ans: [fmt(m)], steps: steps,
