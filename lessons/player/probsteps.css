@@ -275,3 +275,6 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new .ps-prog > span:first-child{white-space:nowrap;flex:none}
 .ps-layer.ps-new .ps-prog .ps-bar{flex:1 1 auto;min-width:0;max-width:calc(var(--psf) * 8)}
 .ps-layer.ps-new .ps-prog .ps-bar i{flex:1 1 0;min-width:4px}
+/* round 6: a boxed answer on a wrapped line never touches the box on the line above */
+.ps-note.ps-last .ps-w{line-height:1.6}
+.ps-r-res{display:inline-block;line-height:1.15;white-space:nowrap}

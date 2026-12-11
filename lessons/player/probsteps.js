@@ -2325,6 +2325,11 @@
         const n = +m[3] * (/tens/.test(m[4] || '') ? 10 : /hundreds/.test(m[4] || '') ? 100 : 1), sg = BK.test(m[1] + ' ' + (m[2] || '') + ' ' + (m[4] || '')) ? -1 : 1, to = cur + sg * n;
         if (m[5] && !near(+m[5], to)) return null;
         split(to, k, d || (/tens/.test(m[4] || '') && /\b(?:jumps?|hops?|one at a time|in tens)\b/.test(t) ? 10 : null)); did = true; }
+      // "Step on 1.", "Move 1 step on.", "Step back 1.", "Step to the next number.", "Say the next number."
+      if (!did && cur != null && ((m = /\b(?:step|steps|move)\s+(on|back|forward)?\s*(\d+)\s*(?:steps?|boxe?s?)?\s*(on|back|forward)?\b/.exec(t)) && /\b(on|back|forward)\b/.test((m[1] || '') + ' ' + (m[3] || '') + ' ' + t))) { const n = +m[2], sg = /back/.test((m[1] || '') + (m[3] || '')) ? -1 : 1;
+        if (n <= 20) { for (let i = 0; i < n; i++) push(cur + sg, k, 1); did = true; } }
+      if (!did && cur != null && /\b(?:the )?next number\b/.test(t) && !/\d+\s+more/.test(t)) { push(cur + 1, k, 1); did = true; }
+      if (!did && cur != null && /\b(?:the )?number before\b/.test(t)) { push(cur - 1, k, 1); did = true; }
       // "1 more than 14 is 15."
       if (!did && (m = /\b(\d+)\s+(more|less)\s+than\s+(\d+)\s+is\s+(\d+)\b/.exec(t))) { const a = +m[3], r = +m[4];
         if (near(m[2] === 'more' ? a + +m[1] : a - +m[1], r)) { if (cur == null) { start = cur = a; startStep = k; } if (near(cur, a)) { split(r, k, d); did = true; } } }
@@ -2343,6 +2348,8 @@
     const BACK = /\b(back|take|takes|taking|subtract|minus|less|fewer|down|left|before)\b|−|-\s*\d/i, FWD = /\b(on|forward|add|adds|plus|more|up|right|after)\b|\+/i;
     for (let pi = 0; pi < parts.length; pi++) { const p = parts[pi]; if (!p || p.vis !== 'hops') continue;
       const H = p.hops || []; if (!H.length) return 'no jumps';
+      // the line starts where the problem or a step says (round 6: a line from 0 that no step names)
+      if (!p.groups && !p.skip && !p.seq && !nums(src.prompt + ' ' + src.steps.map(x => (x.text || '') + ' ' + (x.change || '')).join(' ')).some(x => near(x, p.start))) return `the line starts at ${p.start}, which nothing names`;
       if (H.some(h => h.to === h.from || !(Math.abs(h.size || (h.to - h.from)) > 0))) return 'a jump of 0';
       for (const e of P.evs.filter(e => e.part === pi && e.what === 'hop' && !p.words)) { const h = H[e.hop], m = ms[e.step], sz = Math.abs(h.to - h.from);
         const says = m.n.some(x => near(x, h.to)) || (m.n.some(x => near(x, sz)) && /\b(jump|jumps|hop|hops|count|counts|add|adds|take|takes|subtract|more|less|back|on|forward|times)\b/.test(m.t));
@@ -2360,6 +2367,9 @@
         // "Draw 3 jumps back." / "Jump back 4 times.": that many jumps
         const cm = /\b(\d+)\s+(?:jumps|hops)\b|\b(?:jump|hop|count)(?:\s+(?:back|on|forward|up))?\s+(?:1,\s*)?(\d+)\s+times\b/i.exec(t);
         if (cm && hk.length && hk.length !== +(cm[1] || cm[2]) && H.length !== +(cm[1] || cm[2])) return `step ${k + 1} says ${cm[1] || cm[2]} jumps, the line draws ${hk.length}`;
+        // a step that names a jump draws it on that step (round 6: "Step on 1." drew nothing, the hop came a step late)
+        if (!last && !hk.length && /\b(jump|jumps|hop|hops|step on|step back|step to|steps? (?:on|back|forward)|move (?:\d+ )?(?:steps? )?(?:on|back|forward)|next number|number before|count on|count back|count up|count down)\b/.test(t)) return `step ${k + 1} names a jump but draws none`;
+        if (/\bcount(?:ing)? (?:on|up)\b/.test(t) && !/\bback\b/.test(t) && H.length && H.every(h => h.to < h.from)) return `step ${k + 1} counts on, the jumps go back`;
         // "Count on: 8, 9." names a run of numbers the jumps should land on
         const run = /\bcount(?:s|ing)?\s+(?:on|back|up|down)\b[^.]*?(\d+(?:\s*,\s*\d+)+)/i.exec(t);
         if (run && !hk.length && !last) return `step ${k + 1} counts but draws no jumps`;
@@ -2690,6 +2700,7 @@
     // Tim, 6 Dec: addition counts on from the larger number, even when the lesson's (or the engine's) own steps start
     // from the smaller one: those steps are rewritten from the jumps the model draws (the lesson's are kept as src.lesson)
     try { const lf = largerFirst(src, model); if (lf) { src.lesson = src.steps; src.steps = lf; } } catch (e) { }
+    try { const ls = lineScript(src, model); if (ls) { src.lesson = src.lesson || src.steps; src.steps = ls; } } catch (e) { }
     it.data = { src, model, plan: plan(model, src.steps), it };
     // strict check (Tim, 11 Dec: "Strict check now, then rebuild"): a number line stays only when every jump it draws is
     // the jump its step says, in the step's direction, every jump a step names is drawn, and the line lands on the answer;
@@ -2822,6 +2833,28 @@
     if (m.kind === 'words') return m.html ? W('the part of the picture that shows it') : null;
     if (m.kind === 'pic' || m.kind === 'slide' || m.kind === 'cell') return W('the part of the picture that shows it');
     return W('the step that found the answer');
+  }
+  // a built-in (engine) run on a number line whose steps talk about counters, dots or cubes that are not drawn, or count
+  // all the jumps before "Stop at the ten" (round 6): its steps said again in number line words, one jump at a time, and
+  // a make 10 bridge in order (to the ten first, then the rest)
+  function lineScript(src, model) {
+    if (src.from !== 'engine' || model.script || model.kind !== 'parts' || model.parts.length !== 1) return null;
+    const p = model.parts[0], e = p.eq; if (!p || p.vis !== 'hops' || !e || p.groups || p.skip || p.seq || p.blank === 'a' || !p.hops.length) return null;
+    const all = src.steps.map(x => (x.text || '') + ' ' + (x.change || '')).join(' ');
+    if (!/\b(counters?|dots?|cubes?|fingers?|stop at the ten|times)\b/i.test(all)) return null;
+    const S = p.start, R = p.hops[p.hops.length - 1].to, A = Math.abs(R - S), sg = Math.sign(R - S); if (!A) return null;
+    const T = sg > 0 ? Math.ceil((S + 1) / 10) * 10 : Math.floor((S - 1) / 10) * 10, W = sg > 0 ? 'on' : 'back', O = sg > 0 ? '+' : '−';
+    const bridge = /\bten\b|\b10\b/i.test(all) && (sg > 0 ? T < R : T > R) && S % 10 !== 0, unit = !bridge && A <= 10;
+    const out = [stepOf({ text: `Find ${fmt(S)} on the number line.`, say: `Put your finger on ${fmt(S)}.` })]; let hops = [];
+    if (bridge) { const a = Math.abs(T - S), b = Math.abs(R - T); hops = [{ from: S, to: T, size: a, step: 1 }, { from: T, to: R, size: b, step: 2 }];
+      out.push(stepOf({ text: `Jump ${W} ${fmt(a)} to make ${fmt(T)}: ${fmt(S)} ${O} ${fmt(a)} = ${fmt(T)}.`, say: `${fmt(a)} more makes ${fmt(T)}.` }));
+      out.push(stepOf({ text: `Jump ${W} ${fmt(b)} more: ${fmt(T)} ${O} ${fmt(b)} = ${fmt(R)}.`, say: `Then ${fmt(b)} more. We land on ${fmt(R)}.` })); }
+    else if (unit) { const L = []; for (let i = 1; i <= A; i++) { hops.push({ from: S + sg * (i - 1), to: S + sg * i, size: 1, step: 1 }); L.push(fmt(S + sg * i)); }
+      out.push(stepOf({ text: `Count ${W} ${A}: ${L.join(', ')}.`, say: `Count ${W} ${A}. Say each number as you jump.` })); }
+    else { p.hops.forEach((h, i) => { hops.push(Object.assign({}, h, { step: i + 1 })); out.push(stepOf({ text: `Jump ${W} ${fmt(Math.abs(h.to - h.from))} to ${fmt(h.to)}.` })); }); }
+    if (p.blank === 'b') out.push(stepOf({ text: unit ? `That is ${A} jumps.` : `The jump is ${fmt(A)}.` }));
+    p.hops = hops; p.words = true; p.startStep = 0; p.end = R;
+    return out;
   }
   function largerFirst(src, model) {
     if (model.script || model.kind !== 'parts' || model.parts.length !== 1) return null;
