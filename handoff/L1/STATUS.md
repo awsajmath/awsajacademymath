@@ -1,6 +1,8 @@
 # L1: word-problem bank (Tim, 11 Dec)
 
-Branch `claude/project-thread-8q0x1t` (on top of L3). origin/main 085f8a0dbc had not moved, so no merge was needed.
+Branch `claude/project-thread-8q0x1t` (on top of L3). Merged origin/main 85a511873a. 41 G1 and G3 lesson files
+conflicted (L3 re-renders). They take main's copy, then render_site.py and render_group.py re-render them.
+lessons/index.json is restored. 2 guide3 files conflicted: they keep main's "fourths" and L3's "jump".
 
 ## What changed
 - **Story frames with number ranges** (Tim's decision 1). The engine fills the names, the numbers, the answer, the bar,
@@ -50,7 +52,7 @@ Total 276 frames in 23 cells (the scope's 21 cells plus K Put together and Take 
 
 Hand tags by grade: K 30, G1 7, G2 23, G3 12, G4 23, G5 7.
 
-## Tests
+## Tests (on the branch merged with origin/main 85a511873a)
 - regen_test 115125 problems, 0 failed. strands_test 72795 problems, 0 failed. wp_audit 0 failed.
 - Pass: menus 110/0, lessonlist 3057/0, paper_player 189/0, papers_land 8238/0, home 167/0, guide_tabs 693/0,
   simplify_guide 98/0, probsteps 279/0, probsteps2 74/0, probsteps3 66/0, fullscreen_link 77/0, station_timer 87/0,

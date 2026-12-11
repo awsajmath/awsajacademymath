@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "Count the wholes, then the quarters.",
+   "say": "Count the wholes, then the fourths.",
    "ask": "What is 1 1/4 × 3?",
    "look_for": {
     "right": "3 3/4 (15 quarters)",

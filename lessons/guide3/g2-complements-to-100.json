@@ -1,8 +1,8 @@
 {"slug": "g2-complements-to-100",
  "slides": [
   {"n": 1, "say": "Today we find the number that adds to a 2-digit number to make 100.", "ask": "What is the complement of 60 to make 100?", "look_for": {"right": "40", "mistake": "Says 4: gives the tens digit, not the number 40."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 9 + 6?", "look_for": {"right": "1: 15 · 2: 3 quarters · 3: 342 · 4: 36", "mistake": "Writes 14: counts on from 9 and counts the 9 too."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 63 − 27?", "look_for": {"right": "1: 15 · 2: 3 quarters · 3: 342 · 4: 36", "mistake": "Writing 44: taking 3 from 7."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 9 + 6?", "look_for": {"right": "1: 15 · 2: 3 fourths · 3: 342 · 4: 36", "mistake": "Writes 14: counts on from 9 and counts the 9 too."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 63 − 27?", "look_for": {"right": "1: 15 · 2: 3 fourths · 3: 342 · 4: 36", "mistake": "Writing 44: taking 3 from 7."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "What is 40 + ___ = 100?", "look_for": {"right": "5: 6 · 6: 60 · 7: 90", "mistake": "Writes 6 for 6: uses 4 + 6 = 10, not 4 tens + 6 tens."}},
   {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 70 + 20?", "look_for": {"right": "5: 6 · 6: 60 · 7: 90", "mistake": "Writes 72 for 7: adds 2 ones, not 2 tens."}},
   {"n": 6, "say": "Count on to the next ten, then count on in tens to 100.", "ask": "What is the next ten after 23?", "look_for": {"right": "30", "mistake": "Says 24: gives the next number, not the next ten."}},

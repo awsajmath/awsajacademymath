@@ -15,7 +15,7 @@
    "say": "Do the 4 warm-up boxes on your own.",
    "ask": "What is 9/12 in simplest form?",
    "look_for": {
-    "right": "1: 48 · 2: 3 quarters · 3: 4.65 · 4: 7 eighths",
+    "right": "1: 48 · 2: 3 fourths · 3: 4.65 · 4: 7 eighths",
     "mistake": "Writes 3/12: divides only the numerator by 3, not the denominator."
    }
   },
@@ -24,7 +24,7 @@
    "say": "Check each box and fix any mistake.",
    "ask": "What is 3.45 + 1.2?",
    "look_for": {
-    "right": "1: 48 · 2: 3 quarters · 3: 4.65 · 4: 7 eighths",
+    "right": "1: 48 · 2: 3 fourths · 3: 4.65 · 4: 7 eighths",
     "mistake": "Writes 3.57: lines up the last digits, not the decimal points."
    }
   },

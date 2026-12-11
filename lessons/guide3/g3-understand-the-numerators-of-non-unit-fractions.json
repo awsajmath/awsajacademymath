@@ -11,7 +11,7 @@
   {"n": 9, "say": "A unit fraction has a numerator of 1.", "ask": "Which fractions have a numerator more than 1?", "look_for": {"right": "4/6 and 5/8", "mistake": "Circles 1/6: looks at the big denominator."}},
   {"n": 10, "say": "Let's count all the parts, then the shaded parts.", "ask": "How many parts are shaded?", "look_for": {"right": "4 equal parts, 3 shaded: 3/4", "mistake": "Writes 3/1: puts the white part on the bottom."}},
   {"n": 11, "say": "Let's shade 3 of the 8 equal parts.", "ask": "How many parts do we shade?", "look_for": {"right": "Any 3 of the 8 parts shaded.", "mistake": "Shades 8 parts: reads the denominator."}},
-  {"n": 12, "say": "Each shaded part is 1 quarter.", "ask": "How many quarters are shaded?", "look_for": {"right": "3", "mistake": "Writes 4: counts all the parts."}},
+  {"n": 12, "say": "Each shaded part is 1 fourth.", "ask": "How many fourths are shaded?", "look_for": {"right": "3", "mistake": "Writes 4: counts all the parts."}},
   {"n": 13, "say": "Let's find the fraction with a numerator more than 1.", "ask": "Which one is not a unit fraction?", "look_for": {"right": "2/3, 5/9 and 7/10", "mistake": "Circles 1/9 or 1/3: looks at the denominator."}},
   {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "How many of the 8 equal parts are shaded?", "look_for": {"right": "5 out of 8", "mistake": "Writes 3 out of 8: counts the white parts."}},
   {"n": 15, "say": "Dot each part as you count.", "ask": "What fraction of the circle is shaded?", "look_for": {"right": "2/5", "mistake": "Writes 2/3: uses the 3 white parts as the denominator."}},

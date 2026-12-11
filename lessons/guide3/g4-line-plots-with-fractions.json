@@ -51,7 +51,7 @@
    "say": "Say each new word with me, then we read the rule.",
    "ask": "How do we compare two lengths?",
    "look_for": {
-    "right": "Subtract: longest minus shortest.",
+    "right": "Subtract: longest take away shortest.",
     "mistake": "Adds the two lengths."
    }
   },
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "Difference means subtract: longest minus shortest.",
+   "say": "Difference means subtract: longest take away shortest.",
    "ask": "What is the difference?",
    "look_for": {
     "right": "7/8 − 2/8 = 5/8 inch",
@@ -88,12 +88,12 @@
    "ask": "How many X marks go above each value?",
    "look_for": {
     "right": "1/4: 1 X",
-    "mistake": "Puts the X above the wrong quarter."
+    "mistake": "Puts the X above the wrong fourth."
    }
   },
   {
    "n": 11,
-   "say": "Subtract the wholes, then the quarters.",
+   "say": "Subtract the wholes, then the fourths.",
    "ask": "What is the difference?",
    "look_for": {
     "right": "1 3/4 − 1/4 = 1 2/4 inches",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Longest minus shortest.",
+   "say": "Longest take away shortest.",
    "ask": "What is the difference?",
    "look_for": {
     "right": "7/8 − 3/8 = 4/8 inch",
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "Subtract the wholes, then the quarters.",
+   "say": "Subtract the wholes, then the fourths.",
    "ask": "What is the difference?",
    "look_for": {
     "right": "2 3/4 − 1 1/4 = 1 2/4 inches",

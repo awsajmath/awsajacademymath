@@ -43,7 +43,7 @@
    "ask": "What is 180 − 70?",
    "look_for": {
     "right": "5: 48 · 6: 110° · 7: Yes",
-    "mistake": "Item 5: writes 58: regroups the ones but does not take 1 from the tens."
+    "mistake": "Item 5: writes 58: exchanges the ones but does not take 1 from the tens."
    }
   },
   {
