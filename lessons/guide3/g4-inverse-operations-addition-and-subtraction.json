@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "Whole minus part equals the other parts.",
+   "say": "Whole take away part equals the other parts.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "5,273",

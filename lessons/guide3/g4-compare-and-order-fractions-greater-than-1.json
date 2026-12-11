@@ -34,7 +34,7 @@
    "ask": "How many wholes in 9/4?",
    "look_for": {
     "right": "5: 14/10 · 6: 2 ( 9/4 = 2 1/4 ) · 7: 9/7 < 11/7",
-    "mistake": "Says 1: stops after the first 4 quarters."
+    "mistake": "Says 1: stops after the first 4 fourths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many wholes in 9/4?",
    "look_for": {
     "right": "5: 14/10 · 6: 2 ( 9/4 = 2 1/4 ) · 7: 9/7 < 11/7",
-    "mistake": "Says 1: stops after the first 4 quarters."
+    "mistake": "Says 1: stops after the first 4 fourths."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5/3 = 10/6 , so 5/3 > 9/6 · 2: 7/4 < 11/4 and 13/9 > 10/9 · 3: 7/4 = 21/12 , so 7/4 < 22/12 . 9/5 = 18/10 , so 18/10 = 9/5 · 4: Quarters are bigger than eighths. 7/4 = 14/8 , so 7/4 m > 7/8 m.",
+    "right": "1: 5/3 = 10/6 , so 5/3 > 9/6 · 2: 7/4 < 11/4 and 13/9 > 10/9 · 3: 7/4 = 21/12 , so 7/4 < 22/12 . 9/5 = 18/10 , so 18/10 = 9/5 · 4: Fourths are bigger than eighths. 7/4 = 14/8 , so 7/4 m > 7/8 m.",
     "mistake": "1: writes 5/3 < 9/6: compares only the numerators, 5 and 9."
    }
   },

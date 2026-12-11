@@ -15,7 +15,7 @@
   {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is 16 + 4?", "look_for": {"right": "20 · 21 · 22", "mistake": "Writes 19 for 16 + 4, counting 16 as the first jump."}},
   {"n": 14, "say": "Add the ones first, then the tens.", "ask": "What is 8 + 5 in the ones?", "look_for": {"right": "43", "mistake": "Writes 33, not moving the new ten to the tens."}},
   {"n": 15, "say": "Check Max with a jump to 20 first.", "ask": "How much do we add to 17 to make 20?", "look_for": {"right": "No. 17 + 3 = 20, 20 + 2 = 22.", "mistake": "Circles Yes, counting 17 as the first jump."}},
-  {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "What is 17 + 3?", "look_for": {"right": "1: 20 · 21 · 22 · 2: 43 · 3: No. 17 + 3 = 20, 20 + 2 = 22.", "mistake": "Writes 33 for 38 + 5, not regrouping the ten."}},
+  {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "What is 17 + 3?", "look_for": {"right": "1: 20 · 21 · 22 · 2: 43 · 3: No. 17 + 3 = 20, 20 + 2 = 22.", "mistake": "Writes 33 for 38 + 5, not exchanging the ten."}},
   {"n": 17, "say": "Show me what you learned today on your own.", "ask": "What goes with 8 to make 10?", "look_for": {"right": "2 · 10 + 3 = 13", "mistake": "Writes 10 + 5 = 15, forgetting 2 were used."}},
   {"n": 18, "say": "Fill the first frame, then count the rest.", "ask": "What goes with 7 to make 10?", "look_for": {"right": "7 + 3 = 10, 10 + 2 = 12", "mistake": "Writes 15: adds all 5 after making 10."}},
   {"n": 19, "say": "Fill the ten, and what is left goes in the box.", "ask": "For 8 + 7, how many are left after 8 + 2?", "look_for": {"right": "1 · 5 · 3", "mistake": "Writes 7 in the box for 8 + 7, not taking away the 2."}},

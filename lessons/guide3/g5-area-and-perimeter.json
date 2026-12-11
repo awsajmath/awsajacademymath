@@ -13,7 +13,7 @@
   {
    "n": 2,
    "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is 1 quarter as a decimal?",
+   "ask": "What is 1 fourth as a decimal?",
    "look_for": {
     "right": "1: 84 · 2: 36 · 3: 0.25 · 4: 2,070",
     "mistake": "Writes 0.4 for 3: sees the 4 in 1/4 and writes it as 4 tenths."

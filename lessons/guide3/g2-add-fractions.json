@@ -19,7 +19,7 @@
   {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "What is the total?", "look_for": {"right": "7 eighths", "mistake": "Writes 7 sixteenths: adds the denominators too."}},
   {"n": 18, "say": "The two parts make the whole.", "ask": "What is the whole?", "look_for": {"right": "3 fifths", "mistake": "Writes 3 tenths: adds the denominators too."}},
   {"n": 19, "say": "Shade the parts, then count them.", "ask": "How many sixths are shaded?", "look_for": {"right": "5 sixths (5 parts shaded)", "mistake": "Shades 6 parts: shades every part, not 1 + 4."}},
-  {"n": 20, "say": "Add the numerators and keep the quarters.", "ask": "What is the total?", "look_for": {"right": "b) 3 quarters", "mistake": "Circles a) 3 eighths: adds the denominators too."}},
+  {"n": 20, "say": "Add the numerators and keep the fourths.", "ask": "What is the total?", "look_for": {"right": "b) 3 fourths", "mistake": "Circles a) 3 eighths: adds the denominators too."}},
   {"n": 21, "say": "Start at the first fraction and jump on in tenths.", "ask": "Where do you land?", "look_for": {"right": "7 tenths", "mistake": "Says 8 tenths: counts the tick at 0 as 1."}},
   {"n": 22, "say": "Add all 3 fractions, not just 2.", "ask": "What is the total?", "look_for": {"right": "6 sevenths", "mistake": "Stopping after 2 fractions: 5 sevenths."}},
   {"n": 23, "say": "Add the numerators and keep the denominator.", "ask": "Is it true or false?", "look_for": {"right": "False. The total is 3 fifths: add the numerators, keep the denominator.", "mistake": "Circles True: adds the denominators too, 5 + 5 = 10."}}

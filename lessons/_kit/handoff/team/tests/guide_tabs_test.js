@@ -71,7 +71,7 @@ const G3 = `() => {
   const vtext = gb.innerText;                     // innerText: only what is on view (display:none parts are left out)
   const tab = [...document.querySelectorAll('.ap-tab')].find(t => /Additional/.test(t.textContent));
   return { card: !!card && vis(card), say: !!(card && card.querySelector('.g3-say')), ask: !!(card && card.querySelector('.g3-ask')), look: !!(card && card.querySelector('.g3-look')),
-    sup: !!sup && vis(sup), grp: sup ? (sup.querySelector('.g3grp') || {}).textContent || '' : '', ell: !!(sup && sup.querySelector('.g3gl-ell')), tier: !!(sup && sup.querySelector('.g3gl-tier23')),
+    sup: !!sup && vis(sup), grp: sup ? (sup.querySelector('.g3grp') || {}).textContent || '' : '', ell: !!(sup && sup.querySelector('.g3gl-ell')) || !!document.querySelector('#guide .g3-ss'),  /* D0-2: the ELL line is the Class echo card when the strip is off */ tier: !!(sup && sup.querySelector('.g3gl-tier23')),
     np: !!(sup && sup.querySelector('.g3sw[aria-checked="true"]')), moreShown: vis(more), moreText: more ? more.textContent : '',
     topFirst: !top || !vis(top) || (card && (top.compareDocumentPosition(card) & 4) !== 0),
     cardBeforeSup: !sup || (card && (card.compareDocumentPosition(sup) & 4) !== 0),

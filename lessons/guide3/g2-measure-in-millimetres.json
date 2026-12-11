@@ -1,7 +1,7 @@
 {"slug": "g2-measure-in-millimetres",
  "slides": [
   {"n": 1, "say": "Today we measure and draw lines in millimeters.", "ask": "How many mm are in 1 cm?", "look_for": {"right": "10 mm", "mistake": "Says 100 mm: mixes up mm in a cm with cm in a meter."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 36 + 47?", "look_for": {"right": "1: 55 · 2: 20 · 3: 6 · 4: 83", "mistake": "Writes 73 for box 4: does not regroup the 13 ones."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 36 + 47?", "look_for": {"right": "1: 55 · 2: 20 · 3: 6 · 4: 83", "mistake": "Writes 73 for box 4: does not exchange the 13 ones."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many sides does a hexagon have?", "look_for": {"right": "1: 55 · 2: 20 · 3: 6 · 4: 83", "mistake": "Says 7: counts the first side again at the end."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "How long is the line?", "look_for": {"right": "5: 9 cm · 6: 15 cm · 7: 70", "mistake": "5: writes 10: reads the last number on the ruler, not the line's end."}},
   {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What comes after 60 when we count in 10s?", "look_for": {"right": "5: 9 cm · 6: 15 cm · 7: 70", "mistake": "Writes 61 for 7: counts on in 1s, not 10s."}},

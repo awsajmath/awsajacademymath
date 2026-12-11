@@ -13,10 +13,10 @@
   {
    "n": 2,
    "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is 2 and 3 quarters as an improper fraction?",
+   "ask": "What is 2 and 3 fourths as an improper fraction?",
    "look_for": {
-    "right": "1: 132 · 2: 3 fifths · 3: 4,944 · 4: 11 quarters",
-    "mistake": "Writes 5 quarters for 4: adds 2 + 3 and forgets 2 wholes are 8 quarters."
+    "right": "1: 132 · 2: 3 fifths · 3: 4,944 · 4: 11 fourths",
+    "mistake": "Writes 5 fourths for 4: adds 2 + 3 and forgets 2 wholes are 8 fourths."
    }
   },
   {
@@ -24,7 +24,7 @@
    "say": "Check each box and fix any mistake.",
    "ask": "What is 1,236 × 4?",
    "look_for": {
-    "right": "1: 132 · 2: 3 fifths · 3: 4,944 · 4: 11 quarters",
+    "right": "1: 132 · 2: 3 fifths · 3: 4,944 · 4: 11 fourths",
     "mistake": "Writes 4,824 for 3: does not regroup the ones and the tens."
    }
   },

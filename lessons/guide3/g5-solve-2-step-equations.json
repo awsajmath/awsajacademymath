@@ -25,7 +25,7 @@
    "ask": "What is 2,406 × 3?",
    "look_for": {
     "right": "1: 63 · 2: 17 · 3: 20 · 4: 7,218",
-    "mistake": "Writing 7,208: forgets to regroup."
+    "mistake": "Writing 7,208: forgets to exchange."
    }
   },
   {

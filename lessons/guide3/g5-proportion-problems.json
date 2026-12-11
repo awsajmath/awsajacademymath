@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "2 stickers is a quarter of 8 stickers.",
+   "say": "2 stickers is a fourth (quarter) of 8 stickers.",
    "ask": "What do 2 stickers cost?",
    "look_for": {
     "right": "b) QR 1",
-    "mistake": "Chooses a) QR 2: halves QR 4, but 2 stickers are a quarter of 8."
+    "mistake": "Chooses a) QR 2: halves QR 4, but 2 stickers are a fourth of 8."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "2 stickers is a quarter of 8 stickers.",
+   "say": "2 stickers is a fourth of 8 stickers.",
    "ask": "What do 2 stickers cost?",
    "look_for": {
     "right": "b) QR 1",
-    "mistake": "Chooses a) QR 2: halves QR 4, but 2 stickers are a quarter of 8."
+    "mistake": "Chooses a) QR 2: halves QR 4, but 2 stickers are a fourth of 8."
    }
   },
   {

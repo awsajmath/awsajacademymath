@@ -13,7 +13,7 @@
   {
    "n": 2,
    "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
-   "ask": "What is 3 quarters as a decimal?",
+   "ask": "What is 3 fourths as a decimal?",
    "look_for": {
     "right": "1: 56 · 2: 180 · 3: 4 · 4: 0.75",
     "mistake": "Writes 0.34: uses the 3 and the 4."
@@ -22,7 +22,7 @@
   {
    "n": 3,
    "say": "Check each box and fix any mistake in that box.",
-   "ask": "What is 3 quarters as a decimal?",
+   "ask": "What is 3 fourths as a decimal?",
    "look_for": {
     "right": "1: 56 · 2: 180 · 3: 4 · 4: 0.75",
     "mistake": "Writes 0.34: uses the 3 and the 4."

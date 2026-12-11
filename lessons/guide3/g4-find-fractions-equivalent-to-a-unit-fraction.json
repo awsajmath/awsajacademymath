@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Each quarter is split into 2 eighths.",
+   "say": "Each fourth is split into 2 eighths.",
    "ask": "What fraction is equal to 1/4?",
    "look_for": {
     "right": "1/4 = 2/8",

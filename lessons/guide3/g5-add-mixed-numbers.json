@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Change 1/2 to quarters.",
+   "say": "Change 1/2 to fourths.",
    "ask": "Which answer is right?",
    "look_for": {
     "right": "3 3/4",

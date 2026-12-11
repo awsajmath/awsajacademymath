@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Each quarter is split into 2 eighths.",
+   "say": "Each fourth is split into 2 eighths.",
    "ask": "What fraction is equal to 2/4?",
    "look_for": {
     "right": "2/4 = 4/8",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Each quarter is 3 small parts.",
+   "say": "Each fourth is 3 small parts.",
    "ask": "What fraction is equal to 3/4?",
    "look_for": {
     "right": "Shade 9 small parts: 3/4 = 9/12",

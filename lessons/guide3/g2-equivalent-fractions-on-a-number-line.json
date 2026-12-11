@@ -6,7 +6,7 @@
   {"n": 4, "say": "Show me what you already know.", "ask": "What is the missing fraction?", "look_for": {"right": "5: 2/4 · 6: 1 · 7: the same amount", "mistake": "Writes 2/3 for 5: counts the 3 marks between 0 and 1 as thirds."}},
   {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 4 fourths the same as?", "look_for": {"right": "5: 2/4 · 6: 1 · 7: the same amount", "mistake": "Writes 4 for 6: reads the numerator, not 1 whole."}},
   {"n": 6, "say": "Fractions that are in line on the number lines are equivalent.", "ask": "Why must 0 and 1 line up?", "look_for": {"right": "So we can compare the fractions.", "mistake": "Reading across to the next mark."}},
-  {"n": 7, "say": "I look straight down from 1 half.", "ask": "Which quarter is in line with 1 half?", "look_for": {"right": "1/2 = 2/4", "mistake": "Reading 1 fourth: the first mark."}},
+  {"n": 7, "say": "I look straight down from 1 half.", "ask": "Which fourth is in line with 1 half?", "look_for": {"right": "1/2 = 2/4", "mistake": "Reading 1 fourth: the first mark."}},
   {"n": 8, "say": "I look straight down from 1 third and 2 thirds.", "ask": "Which ninths are in line with 1 third?", "look_for": {"right": "1/3 = 3/9 and 2/3 = 6/9", "mistake": "Writes 1/9 for 1 third: reads the first mark after 0."}},
   {"n": 9, "say": "Look straight down from 1 fifth.", "ask": "Which tenths are in line with 1 fifth?", "look_for": {"right": "1/5 = 2/10", "mistake": "Writes 1/10: reads the first mark, not the one in line."}},
   {"n": 10, "say": "Look straight down from 1 fourth.", "ask": "Which eighths are in line with 1 fourth?", "look_for": {"right": "1/4 = 2/8", "mistake": "Writes 1/8: reads the first mark, not the one in line."}},

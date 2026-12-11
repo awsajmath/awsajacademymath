@@ -3,10 +3,10 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today we learn to write halves, quarters and fifths as decimals by making hundredths.",
+   "say": "Today we learn to write halves, fourths and fifths as decimals by making hundredths.",
    "ask": "What will we learn today?",
    "look_for": {
-    "right": "We learn to write halves, quarters and fifths as decimals by making hundredths.",
+    "right": "We learn to write halves, fourths and fifths as decimals by making hundredths.",
     "mistake": "Copies the digits: writes 1/4 = 0.4 or 3/4 = 0.34."
    }
   },
