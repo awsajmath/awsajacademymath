@@ -2275,6 +2275,44 @@
   // passed the check (S.reading 'new') or the older reading are checked the same way. The whole answer is not asked here:
   // the last step gets it written beside it.
   // the card's own picture, for steps in words only (no ids; it fills the picture's place)
+  // why a number line does not match its steps (strict check), or '' when it does
+  function nlMisfit(data) {
+    const { src, plan: P } = data, ms = P.ms, parts = P.parts, M = P.M;
+    // a worked example on another card's numbers (round 5: A15, B14, B17) is not this problem's line
+    if (src.example) return 'a worked example, not the card';
+    const BACK = /\b(back|take|takes|taking|subtract|minus|less|fewer|down|left|before)\b|−|-\s*\d/i, FWD = /\b(on|forward|add|adds|plus|more|up|right|after)\b|\+/i;
+    for (let pi = 0; pi < parts.length; pi++) { const p = parts[pi]; if (!p || p.vis !== 'hops') continue;
+      const H = p.hops || []; if (!H.length) return 'no jumps';
+      if (H.some(h => h.to === h.from || !(Math.abs(h.size || (h.to - h.from)) > 0))) return 'a jump of 0';
+      for (const e of P.evs.filter(e => e.part === pi && e.what === 'hop')) { const h = H[e.hop], m = ms[e.step], sz = Math.abs(h.to - h.from);
+        const says = m.n.some(x => near(x, h.to)) || (m.n.some(x => near(x, sz)) && /\b(jump|jumps|hop|hops|count|counts|add|adds|take|takes|subtract|more|less|back|on|forward|times)\b/.test(m.t));
+        if (!says) return `jump ${h.from} to ${h.to} on step ${e.step + 1}, whose words do not say it`;
+        const bk = BACK.test(m.t), fw = FWD.test(m.t), dir = Math.sign(h.to - h.from);
+        if (bk && !fw && dir > 0) return `step ${e.step + 1} says back, the jump goes on`;
+        if (fw && !bk && dir < 0 && !/\bcount on\b/.test(m.t)) return `step ${e.step + 1} says on, the jump goes back`; }
+      // every jump a step names is drawn on that step ("Jump back 3.", "Count on 5.", "Add 3 tens.", "Draw 3 jumps back.")
+      const onK = k => P.evs.filter(e => e.part === pi && e.what === 'hop' && e.step === k).map(e => H[e.hop]);
+      for (let k = 0; k < M; k++) { const t = ms[k].t, hk = onK(k), last = k === M - 1;
+        const re = /\b(?:jump|jumps|hop|hops|count on|count back|count up|count down|add|take away|subtract)\s+(?:on\s+|back\s+|forward\s+|up\s+)?(\d+)(\s+(?:tens|hundreds|ones))?\b(?!\s*times)/gi; let m;
+        while ((m = re.exec(t))) { const n = +m[1] * (/tens/i.test(m[2] || '') ? 10 : /hundreds/i.test(m[2] || '') ? 100 : 1);
+          if (!H.some(h => near(Math.abs(h.to - h.from), n) || near(h.to, n)) && !(H.length >= 2 && near(Math.abs(H[H.length - 1].to - H[0].from), n))) return `step ${k + 1} says a jump of ${n} the line does not draw`;
+          if (!last && !hk.length && !P.evs.some(e => e.part === pi && e.what === 'hop' && e.step < k)) return `step ${k + 1} says a jump of ${n} but draws none`; }
+        // "Draw 3 jumps back." / "Jump back 4 times.": that many jumps
+        const cm = /\b(\d+)\s+(?:jumps|hops)\b|\b(?:jump|hop|count)(?:\s+(?:back|on|forward|up))?\s+(?:1,\s*)?(\d+)\s+times\b/i.exec(t);
+        if (cm && hk.length && hk.length !== +(cm[1] || cm[2]) && H.length !== +(cm[1] || cm[2])) return `step ${k + 1} says ${cm[1] || cm[2]} jumps, the line draws ${hk.length}`;
+        // "Count on: 8, 9." names a run of numbers the jumps should land on
+        const run = /\bcount(?:s|ing)?\s+(?:on|back|up|down)\b[^.]*?(\d+(?:\s*,\s*\d+)+)/i.exec(t);
+        if (run && !hk.length && !last) return `step ${k + 1} counts but draws no jumps`;
+        if (run) { const rn = nums(run[1]), d = Math.sign(rn[rn.length - 1] - rn[0]); if (d && H.some(h => Math.sign(h.to - h.from) === -d) && !H.some(h => Math.sign(h.to - h.from) === d)) return `step ${k + 1} counts one way, the jumps go the other`; } } }
+    // the line lands on the answer
+    const lp = parts[parts.length - 1], end = lp && lp.vis === 'hops' ? (lp.end != null ? lp.end : lp.hops[lp.hops.length - 1].to) : null;
+    const keyN = nums(src.keys && src.keys.length ? src.keys.join(' ') : ansNums(src.answer));
+    // a count of jumps ("That is 5 jumps.", round 5 B19) is the answer, not the landing
+    const nJ = lp && lp.vis === 'hops' && lp.hops.every(h => Math.abs(h.to - h.from) === 1) ? lp.hops.length : -1, lastT = ms[M - 1] ? ms[M - 1].t : '';
+    if (end != null && keyN.length === 1 && near(keyN[0], nJ) && /\bjumps?\b/.test(src.steps.map(x => x.text).join(' ').toLowerCase())) return '';
+    if (end != null && keyN.length && !data.model.check && !keyN.some(x => near(x, end))) return `the line lands on ${end}, the answer is ${keyN.join(', ')}`;
+    return '';
+  }
   function cardPicHTML(it) {
     const pic = it.el && it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .wvis svg, .ymini svg, .vis svg, .pvis img, .cvis img, .evis img, .wvis img, :scope > svg, :scope > img');
     if (!pic || pic.closest('.pm, button')) return '';
@@ -2593,6 +2631,12 @@
     // from the smaller one: those steps are rewritten from the jumps the model draws (the lesson's are kept as src.lesson)
     try { const lf = largerFirst(src, model); if (lf) { src.lesson = src.steps; src.steps = lf; } } catch (e) { }
     it.data = { src, model, plan: plan(model, src.steps), it };
+    // strict check (Tim, 11 Dec: "Strict check now, then rebuild"): a number line stays only when every jump it draws is
+    // the jump its step says, in the step's direction, every jump a step names is drawn, and the line lands on the answer;
+    // otherwise the steps are shown in words (beside the card's own picture, if it has one)
+    try { if (!window.AWSAJ_NLSTRICT_OFF && !model.script && model.kind === 'parts' && model.parts.some(p => p && p.vis === 'hops')) {
+      const bad = nlMisfit(it.data);
+      if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
     try { shown(it, src, text, ans, shownText, shownAns); } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
