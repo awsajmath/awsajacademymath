@@ -383,7 +383,9 @@ def _fill(M, pages, level, t):
         free = M.cap - sum(h(j) for j in pg)
         if M.exit in pg:                          # the exit ticket keeps its half page; the You Do above it grows
             out[M.exit] = h(M.exit)                # never more: it must not grow to fill a page
-        for j in grow: out[j] = h(j) + max(0, free) / len(grow)
+        # free < 0: the planner's natural heights add up to more than the page (the grid rows and gaps can still
+        # shrink): share the shortfall so the blocks never run past the page body (job 3, 11 Dec: 2 sheets ran past page 1)
+        for j in grow: out[j] = h(j) + free / len(grow)
         # a lone problem on a page (often the last Extra Practice page) takes at most half a page
         if len(grow) == 1 and sum(M.nprob[j] for j in pg) == 1 and M.exit not in pg:
             j = grow[0]; out[j] = max(h(j), min(out[j], M.cap / 2))
