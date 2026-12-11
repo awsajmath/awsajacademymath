@@ -1,0 +1,153 @@
+{
+ "slug": "k-recognise-numbers-as-words",
+ "title": "Recognize numbers as words",
+ "grade": "K",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "ten_frames",
+  "digit_cards",
+  "word_cards"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Find seven on the grid. Put 7 counters out.",
+   "sources": [
+    "Check 5",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 12 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build towers of 6, 7, ___, 9 cubes.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "Warm-up 4",
+    "You Do (slide 20)",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 6 counters on a ten frame.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 8)",
+    "We Do (slide 12)",
+    "You Do (slide 19)"
+   ]
+  },
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay digit cards 6, 9 and 3.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 7)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 21)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "word_cards",
+   "item": "Word or picture cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay word cards five, three, one.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 21)",
+    "You Do (slide 25)",
+    "Support line (Student sheet note)"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/k-recognise-numbers-as-words/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/k-recognise-numbers-as-words/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/k-recognise-numbers-as-words/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "numbertrack",
+   "name": "Number track"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  }
+ ],
+ "support_line": "A 0 to 10 grid (dots, numeral, word), word cards, digit cards, counters.",
+ "problems_scanned": 37
+}

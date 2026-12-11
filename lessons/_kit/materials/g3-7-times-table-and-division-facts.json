@@ -1,0 +1,222 @@
+{
+ "slug": "g3-7-times-table-and-division-facts",
+ "title": "7 times-table and division facts",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "counters",
+  "base10_rods",
+  "base10_units",
+  "cubes",
+  "number_track",
+  "mult_chart",
+  "plates",
+  "base10_flats",
+  "straws"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Counters, a multiplication chart, a 7s number track, place value counters for × 10.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 11 cups. Put 33 counters in them equally: 3 in each.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Check 5",
+    "Check 6",
+    "I Do (slide 7)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "... 14 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "30 rods per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 28 ten rods into 7 groups: 4 tens = 40.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 8)",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 28 with 2 ten rods and 8 cubes.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 8)",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 7 × 3 with 3 groups of 7 cubes: 21.",
+   "sources": [
+    "I Do (slide 8)"
+   ]
+  },
+  {
+   "id": "number_track",
+   "item": "Number track",
+   "amount": "1 track per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Counters, a multiplication chart, a 7s number track, place value counters for × 10.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Counters, a multiplication chart, a 7s number track, place value counters for × 10.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "11 plates per student (121 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 11,
+   "class_total": 121,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Make 11 cups. Put 33 counters in them equally: 3 in each.",
+   "sources": [
+    "Check 6",
+    "We Do (slide 9)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
+    "2 · ★★",
+    "Exit 2",
+    "You Do (slide 19)",
+    "You Do (slide 20)",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange each piece for one 10 times bigger: 2 flats and 8 rods: 280.",
+   "sources": [
+    "Check 7"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Take 8 bundles of 10 sticks.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-7-times-table-and-division-facts/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-7-times-table-and-division-facts/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "array",
+   "name": "Array"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  }
+ ],
+ "support_line": "Counters, a multiplication chart, a 7s number track, place value counters for × 10.",
+ "problems_scanned": 34
+}

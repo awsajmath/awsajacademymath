@@ -1,0 +1,202 @@
+{
+ "slug": "g4-kilograms-and-kilometres",
+ "title": "Kilograms and kilometers",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "number_line",
+  "nonstandard_units",
+  "weights",
+  "containers",
+  "counters",
+  "pv_chart",
+  "paper_to_fold",
+  "meter_stick"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 6 thousands counters on a place value chart.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "A conversion table, a double number line, a place value chart, a 1 kg bag of rice to hold.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "nonstandard_units",
+   "item": "Small objects to measure with (paper clips, blocks, hand spans)",
+   "amount": "5 objects per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
+   "print_instead": "paper clip strip cards",
+   "used_in": "lesson",
+   "example": "5 g is 5 paper clips: too light.",
+   "sources": [
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "weights",
+   "item": "Weights or mass objects (1 kg, 100 g ...)",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hold a 1 kg bag of rice: 1 kg = 1,000 g.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "Exit 1",
+    "You Do (slide 21)",
+    "You Do (slide 23)",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "containers",
+   "item": "Jugs, cups and containers with water or rice",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "picture card of the jug scale",
+   "used_in": "lesson",
+   "example": "Hold a 1 kg bag of rice: 1 kg = 1,000 g.",
+   "sources": [
+    "I Do (slide 7)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "Exit 1",
+    "You Do (slide 21)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 9 rows of 7 counters.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 6 thousands counters on a place value chart.",
+   "sources": [
+    "Check 5",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take a paper rectangle.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "meter_stick",
+   "item": "Meter stick or tape measure",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "paper meter strip (4 joined 25 cm strips)",
+   "used_in": "warm-up or check only",
+   "example": "Lay a meter stick on the table.",
+   "sources": [
+    "Check 7"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-kilograms-and-kilometres/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-kilograms-and-kilometres/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "convert",
+   "name": "Convert units"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "scale",
+   "name": "Weighing scale"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  }
+ ],
+ "support_line": "A conversion table, a double number line, a place value chart, a 1 kg bag of rice to hold.",
+ "problems_scanned": 35
+}

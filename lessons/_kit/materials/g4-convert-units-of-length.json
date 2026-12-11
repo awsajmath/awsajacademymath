@@ -1,0 +1,206 @@
+{
+ "slug": "g4-convert-units-of-length",
+ "title": "Convert units of length",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "ruler",
+  "meter_stick",
+  "string",
+  "pv_counters",
+  "counters",
+  "base10_rods",
+  "base10_units",
+  "straws",
+  "pv_chart"
+ ],
+ "materials": [
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay a real pencil on a cm ruler at 0.",
+   "sources": [
+    "I Do (slide 7)",
+    "We Do (slide 10)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 16)",
+    "1 · ★",
+    "3 · ★",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "meter_stick",
+   "item": "Meter stick or tape measure",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "paper meter strip (4 joined 25 cm strips)",
+   "used_in": "lesson",
+   "example": "How many 1,000s in 52,000? 52 meter sticks.",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "You Do (slide 17)",
+    "... 9 more"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay out 350 cm of string. Put meter sticks on it: 3 sticks and 50 cm more.",
+   "sources": [
+    "We Do (slide 10)",
+    "You Do (slide 18)",
+    "5 · ★★★",
+    "You Do (slide 21)",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 6 hundred counters on a place value chart.",
+   "sources": [
+    "Check 6"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 7 rows of 9 counters.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 7 ten rods (or 7 bundles of 10 straws).",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 7 ten rods (or 7 bundles of 10 straws).",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Make 7 ten rods (or 7 bundles of 10 straws).",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 6 hundred counters on a place value chart.",
+   "sources": [
+    "Check 6",
+    "Support line (Student sheet note)"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-convert-units-of-length/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-convert-units-of-length/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "convert",
+   "name": "Convert units"
+  },
+  {
+   "id": "ruler",
+   "name": "Ruler"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  }
+ ],
+ "support_line": "A fact table, rulers with mm, a meter stick, a place value chart with tenths.",
+ "problems_scanned": 36
+}

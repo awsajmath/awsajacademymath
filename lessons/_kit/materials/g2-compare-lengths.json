@@ -1,0 +1,186 @@
+{
+ "slug": "g2-compare-lengths",
+ "title": "Compare lengths",
+ "grade": "G2",
+ "class_size": 10,
+ "manipulatives": [
+  "paper_to_fold",
+  "ruler",
+  "meter_stick",
+  "cm_cubes",
+  "base10_rods",
+  "base10_units",
+  "cubes"
+ ],
+ "materials": [
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "2 pieces per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut 2 paper strips: 120 cm and 2 m.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "2 · ★★",
+    "Exit 1",
+    "... 3 more"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a ruler on the table. Find 6 cm.",
+   "sources": [
+    "Warm-up 2",
+    "Check 6",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 16)",
+    "1 · ★",
+    "3 · ★★★",
+    "You Do (slide 19)",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "meter_stick",
+   "item": "Meter stick or tape measure",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "paper meter strip (4 joined 25 cm strips)",
+   "used_in": "lesson",
+   "example": "Lay 1 cm cubes along a meter stick in tens.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "1 · ★",
+    "2 · ★★",
+    "... 5 more"
+   ]
+  },
+  {
+   "id": "cm_cubes",
+   "item": "Centimeter cubes",
+   "amount": "6 cubes per student (66 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 6,
+   "class_total": 66,
+   "type": "real",
+   "print_instead": "cube nets or 1 cm squares",
+   "used_in": "warm-up or check only",
+   "example": "Lay 1 cm cubes along a meter stick in tens.",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 90 with 9 rods.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take away 4 rods. Exchange 1 rod for 10 cubes. Take away 5 cubes.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Cut 2 strips: 6 cubes and 9 cubes long.",
+   "sources": [
+    "Check 7"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g2-compare-lengths/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g2-compare-lengths/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g2-compare-lengths/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "ruler",
+   "name": "Ruler"
+  },
+  {
+   "id": "convert",
+   "name": "Convert units"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  }
+ ],
+ "support_line": "Rulers (cm and mm), meter sticks, a fact card: 10 mm = 1 cm, 100 cm = 1 m.",
+ "problems_scanned": 34
+}

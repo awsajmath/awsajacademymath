@@ -1,0 +1,179 @@
+{
+ "slug": "g3-roman-numerals",
+ "title": "Roman numerals",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "base10_rods",
+  "base10_units",
+  "hundred_chart",
+  "dice",
+  "digit_cards",
+  "counters",
+  "coins_notes"
+ ],
+ "materials": [
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 94 with ten rods and ones: 90 and 4.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "1 · ★",
+    "3 · ★★",
+    "... 3 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 72 with 7 ten rods and 2 ones.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "1 · ★",
+    "3 · ★★",
+    "... 3 more"
+   ]
+  },
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "The I V X L C card on every table and a hundred square.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "dice",
+   "item": "Dice",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "printed spinner with a pencil and paper clip",
+   "used_in": "lesson",
+   "example": "Find 2 dice numbers that make 7: 6 and 1, 4 and 3.",
+   "sources": [
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Find the tens on the Roman numeral card, then the ones.",
+   "sources": [
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "1 · ★",
+    "3 · ★★",
+    "4 · ★★★",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take 48 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put out a 50 dh, a 10 dh and a 5 dh coin.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-roman-numerals/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-roman-numerals/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "hundred",
+   "name": "100 square / 120 chart"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "pv10",
+   "name": "Place value counter 10"
+  },
+  {
+   "id": "pv1",
+   "name": "Place value counter 1"
+  }
+ ],
+ "support_line": "The I V X L C card on every table and a hundred square.",
+ "problems_scanned": 36
+}
