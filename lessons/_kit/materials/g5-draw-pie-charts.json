@@ -28,8 +28,10 @@
     "Warm-up 4",
     "I Do (slide 7)",
     "We Do (slide 10)",
+    "You Do (slide 11)",
+    "You Do (slide 13)",
     "1 · ★",
-    "2 · ★★",
+    "3 · ★★",
     "Exit 1"
    ]
   },
@@ -64,11 +66,11 @@
     "I Do (slide 7)",
     "I Do (slide 8)",
     "We Do (slide 9)",
-    "2 · ★★",
-    "Exit 1",
-    "You Do (slide 14)",
-    "You Do (slide 15)",
-    "... 2 more"
+    "You Do (slide 12)",
+    "You Do (slide 13)",
+    "2 · ★",
+    "3 · ★★",
+    "... 4 more"
    ]
   },
   {
@@ -99,7 +101,7 @@
    "example": "Put the protractor center on the center dot, 0 on the first line.",
    "sources": [
     "I Do (slide 8)",
-    "You Do (slide 17)",
+    "You Do (slide 19)",
     "Support line (Student sheet note)"
    ]
   },
@@ -172,5 +174,5 @@
   }
  ],
  "support_line": "Protractors (and the Protractor tool), rulers, paper circles folded in halves and fourths, a circle in 8 equal parts, a multiplication chart.",
- "problems_scanned": 30
+ "problems_scanned": 31
 }

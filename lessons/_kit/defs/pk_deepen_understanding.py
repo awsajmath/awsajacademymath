@@ -125,7 +125,7 @@ L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["warm4"] = [
     dict(q=f'Circle the ball <b>under</b> the table.{V(side(F(pos("ball", "on", "table", W=170, H=140)), F(pos("ball", "under", "table", W=170, H=140)), gap=24))}',
          a="the second picture (the ball is under the table)", slide="Circle the ball under the table.", strand="Position", when="last week", calc=False),
-    dict(q=f'Circle the <b>triangle</b>.{V(stack(opts(shape("square", 90), shape("tri", 90), gap=24), opts(shape("circle", 90)), gap=18))}',
+    dict(q=f'Circle the <b>triangle</b>.{V(stack(opts(shape("square", 90), shape("tri", 90), gap=24), opts(shape("circle", 90), first=2), gap=18))}',
          a="the triangle (top right)", slide="Circle the triangle.", strand="Shape", when="last term", calc=False),
 ]
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][1])]

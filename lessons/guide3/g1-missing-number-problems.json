@@ -18,5 +18,5 @@
   {"n": 16, "say": "30 is 4 less than 34, so take away 4 less.", "ask": "What is 7 − 4?", "look_for": {"right": "3", "mistake": "Writes 11, adding 4 and 7."}},
   {"n": 17, "say": "42 is 1 less than 43, so add 1 more.", "ask": "What is 5 + 1?", "look_for": {"right": "6", "mistake": "Writes 4, taking 1 away."}},
   {"n": 18, "say": "50 is 6 less than 56, so take away 6 less.", "ask": "What is 9 − 6?", "look_for": {"right": "3", "mistake": "Writes 15, adding 6 and 9."}},
-  {"n": 19, "say": "The two totals are equal.", "ask": "What is 28 + 43?", "look_for": {"right": "30 dirhams", "mistake": "Writes 71 dirhams, the total."}}
+  {"n": 19, "say": "The two totals are equal.", "ask": "What is 28 + 43?", "look_for": {"right": "30 riyals", "mistake": "Writes 71 riyals, the total."}}
  ]}

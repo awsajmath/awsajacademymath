@@ -32,6 +32,7 @@
     "Warm-up 2",
     "Check 7",
     "I Do (slide 7)",
+    "You Do (slide 14)",
     "1 · ★",
     "Exit 1",
     "Support line (Student sheet note)"
@@ -57,7 +58,7 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 8 more"
+    "... 10 more"
    ]
   },
   {
@@ -78,9 +79,9 @@
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "1 · ★",
-    "2 · ★",
-    "... 3 more"
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 5 more"
    ]
   },
   {
@@ -96,8 +97,8 @@
    "example": "Make Kim's age: 7 cubes.",
    "sources": [
     "We Do (slide 13)",
-    "6 · ★★",
-    "Exit 2"
+    "Exit 2",
+    "You Do (slide 22)"
    ]
   },
   {
@@ -112,7 +113,8 @@
    "used_in": "lesson",
    "example": "Make a floor number line in 10s.",
    "sources": [
-    "4 · ★★",
+    "You Do (slide 16)",
+    "3 · ★★",
     "Support line (Student sheet note)"
    ]
   },
@@ -128,7 +130,8 @@
    "used_in": "lesson",
    "example": "Shade the 10s on a hundred square: 10, 20, 30 ...",
    "sources": [
-    "7 · ★★★",
+    "You Do (slide 17)",
+    "4 · ★★★",
     "Support line (Student sheet note)"
    ]
   },
@@ -235,5 +238,5 @@
   }
  ],
  "support_line": "Tens rods, jars or cups of 10 counters, a hundred square and number lines in 10s on the tables.",
- "problems_scanned": 38
+ "problems_scanned": 35
 }

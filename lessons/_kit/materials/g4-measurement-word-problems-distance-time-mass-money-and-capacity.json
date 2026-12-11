@@ -7,6 +7,7 @@
   "cubes",
   "number_line",
   "plates",
+  "paper_to_fold",
   "coins_notes",
   "clock",
   "containers",
@@ -20,16 +21,15 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "45 cubes per student (495 for the class with the teacher set)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 45,
-   "class_total": 495,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 4 rows of 45 cubes (or 4 strips of 45 minutes).",
+   "example": "Share 12 cubes (pounds) into 6 cups: 2 in each.",
    "sources": [
-    "We Do (slide 13)",
     "You Do (slide 17)",
     "4 · ★★★"
    ]
@@ -64,6 +64,21 @@
     "We Do (slide 11)",
     "You Do (slide 17)",
     "4 · ★★★"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "4 pieces per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Use 4 paper strips with 45 minutes written on each.",
+   "sources": [
+    "We Do (slide 13)"
    ]
   },
   {
