@@ -1,0 +1,189 @@
+{
+ "slug": "g4-find-the-whole",
+ "title": "Find the whole",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "cubes",
+  "mult_chart",
+  "fraction_pieces",
+  "paper_to_fold",
+  "containers",
+  "grid_paper",
+  "counters",
+  "clock"
+ ],
+ "materials": [
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "45 cubes per student (495 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 45,
+   "class_total": 495,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a strip of 6 equal paper parts. Put 45 cubes on the 5 parts we know.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 11 more"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Counters, fraction bars, a multiplication chart, grid paper.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "fraction_pieces",
+   "item": "Fraction strips or pieces",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Counters, fraction bars, a multiplication chart, grid paper.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Do each row with cubes on a paper strip.",
+   "sources": [
+    "You Do (slide 17)",
+    "5 · ★★"
+   ]
+  },
+  {
+   "id": "containers",
+   "item": "Jugs, cups and containers with water or rice",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "picture card of the jug scale",
+   "used_in": "lesson",
+   "example": "Use a jug strip in 4 equal parts. 3 parts are drunk.",
+   "sources": [
+    "You Do (slide 18)",
+    "6 · ★★"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Counters, fraction bars, a multiplication chart, grid paper.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "25 counters per student (275 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 25,
+   "class_total": 275,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take 24 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Set a clock to 3:15.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-find-the-whole/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-find-the-whole/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "fractionbar",
+   "name": "Fraction bars"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "Counters, fraction bars, a multiplication chart, grid paper.",
+ "problems_scanned": 37
+}

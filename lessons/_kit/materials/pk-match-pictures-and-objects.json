@@ -1,0 +1,107 @@
+{
+ "slug": "pk-match-pictures-and-objects",
+ "title": "Match pictures and objects",
+ "grade": "PK",
+ "class_size": 10,
+ "manipulatives": [
+  "word_cards",
+  "objects",
+  "cubes"
+ ],
+ "materials": [
+  {
+   "id": "word_cards",
+   "item": "Word or picture cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay 4 real picture cards: car, ball, cat, ball.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "Hold it next to a car, a ball and a cat toy.",
+   "sources": [
+    "Warm-up 4",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "... 5 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a red, a blue and a yellow cube on the table.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/pk-match-pictures-and-objects/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/pk-match-pictures-and-objects/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/pk-match-pictures-and-objects/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "objects",
+   "name": "Picture counters"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "timer",
+   "name": "Timer"
+  }
+ ],
+ "support_line": "Real objects to place on the pictures before drawing lines.",
+ "problems_scanned": 30
+}

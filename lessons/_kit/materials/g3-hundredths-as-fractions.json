@@ -1,0 +1,151 @@
+{
+ "slug": "g3-hundredths-as-fractions",
+ "title": "Hundredths as fractions",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "bead_string",
+  "hundred_chart",
+  "fraction_pieces",
+  "counters",
+  "plates",
+  "paper_to_fold"
+ ],
+ "materials": [
+  {
+   "id": "bead_string",
+   "item": "Bead string or rekenrek",
+   "amount": "1 string per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "bead strip card with a paper clip marker",
+   "used_in": "lesson",
+   "example": "Use a 100-bead string. Push 40 beads left.",
+   "sources": [
+    "We Do (slide 9)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Shade 3 columns of a hundred square.",
+   "sources": [
+    "I Do (slide 7)",
+    "We Do (slide 11)",
+    "You Do (slide 12)",
+    "You Do (slide 13)",
+    "1 · ★",
+    "2 · ★",
+    "Exit 1",
+    "You Do (slide 18)",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "fraction_pieces",
+   "item": "Fraction strips or pieces",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hundred squares, colored pencils, fraction bars in tenths, a 100-bead Rekenrek.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "40 counters per student (440 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 40,
+   "class_total": 440,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Share 36 counters into 4 cups, one at a time.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Share 36 counters into 4 cups, one at a time.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fold a strip into 10 parts. Touch each part: 1 tenth … 6, 7, 8 tenths.",
+   "sources": [
+    "Warm-up 2",
+    "Check 5",
+    "Check 6",
+    "Check 7"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-hundredths-as-fractions/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-hundredths-as-fractions/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "decimalgrid",
+   "name": "Decimal grid"
+  },
+  {
+   "id": "fractionbar",
+   "name": "Fraction bars"
+  },
+  {
+   "id": "rekenrek",
+   "name": "Rekenrek (bead string)"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  }
+ ],
+ "support_line": "Hundred squares, colored pencils, fraction bars in tenths, a 100-bead Rekenrek.",
+ "problems_scanned": 34
+}

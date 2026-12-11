@@ -60,7 +60,7 @@ Keep M10 and M11 together, and do M11 before L5. Show Tim mockups first for M19,
 - [ ] M3. K/PK recheck (pictures and warm-up fit after all the picture work).
 - [ ] M4. 35 G4 Guide lines.
 - [ ] M5. Guide section pins.
-- [ ] M1. Answer keys re-render (mostly machine time): `tests/key_plan_scan.py` finds 303 of 642 keys with the taller title and 172 with blocks off the student plan; run `assessment_space.py --pdf` on each (~20 s each).
+- [x] ~~M1. Answer keys re-render (mostly machine time): `tests/key_plan_scan.py` finds 303 of 642 keys with the taller title and 172 with blocks off the student plan; run `assessment_space.py --pdf` on each (~20 s each).~~ (merged 2bf04fa831, 11 Dec 2026: 632 keys re-printed, 0 taller titles, 0 off plan; strand-measurement left alone)
 - [ ] M8. The 1d-2 Learn slides job.
 - [ ] M13. Show where the missing number goes (Tim, 8 Dec). Picture: handoff/steps-style/sequence-missing-blank.png ("Fill in the box. 4,000, 5,000, 6,000," with the joined answer box on the next line: it is not clear which number goes in the box). Fix: put a blank line (or a small empty slot) in the sequence itself where the answer goes, for example "4,000, 5,000, 6,000, ____", and keep the joined digit boxes below for students to write it. Audit every problem where the answer box is not in the place of the missing number (sequences and counting patterns with a trailing comma, "Fill in the box" with no box in the text, number lines, missing numbers in the middle of a sequence, equations where the box sits on the next line): scan slides, papers and assessments in all grades, list them in handoff/missing-slot/LIST.md with counts per grade, fix at the source (generator/defs), re-render and re-check.
 - [ ] M6. Interactive strips.
@@ -81,7 +81,7 @@ Keep M10 and M11 together, and do M11 before L5. Show Tim mockups first for M19,
 
 ## Large (a day or more each, smallest first)
 L5 waits for Tim's go and for M11. L7 is last, when the pages are final.
-- [ ] L3. Word problems for G1 and G3, the same rewrite as G2 (branch rewrite-wordprob was the model).
+- [x] ~~L3. Word problems for G1 and G3, the same rewrite as G2 (branch rewrite-wordprob was the model).~~ (merged 1252f3f375, 11 Dec)
 - [ ] L1. Word-problem bank G1-G5 (NEXT_SESSION job 2): by schema (Put together / Take away / Compare / Equal groups / Times as many), Qatari names and settings, Read, Circle, Draw, Write, Solve; connect to Regenerate and Practice. Can run alongside L2.
 - [ ] L2. Regeneration coverage, number strands, 44% to 80%+ (NEXT_SESSION job 1, 4 agents, one per strand); fix the `{grade}`-only params gap; True/False follows the lesson's Yes/No wording.
 - [ ] L4. Regeneration coverage, other strands from near zero: measurement, geometry, time, money, statistics (NEXT_SESSION job 3).

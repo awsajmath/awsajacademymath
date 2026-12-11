@@ -20,5 +20,5 @@
   {"n": 18, "say": "Mark your own work with a colored pen.", "ask": "What is 1 fewer than 4?", "look_for": {"right": "1: 4 circles · 2: cat 3, dog 5 circles · 3: square 5, triangle 3 circles · 4: pencil 4, eraser 7, ruler 6 circles · 5: a key · 6: daisy: 3 stars", "mistake": "Draws 4 circles for daisies, missing 1 fewer."}},
   {"n": 19, "say": "Show me what you learned today on your own.", "ask": "How many circles show 8 votes?", "look_for": {"right": "1: blue 5, red 3 circles · 2: 8 circles", "mistake": "Draws 1 circle for 8 votes."}},
   {"n": 20, "say": "Count every circle.", "ask": "How many circles does Sam need?", "look_for": {"right": "No. 7 children: 7 circles, not 6.", "mistake": "Says Yes without counting the circles."}},
-  {"n": 21, "say": "In total means add every row.", "ask": "What is 4 + 3 + 5?", "look_for": {"right": "4 + 3 + 5 = 12 flowers", "mistake": "Writes 4 + 3 = 7: forgets the tulip row."}}
+  {"n": 21, "say": "Put together: add every row.", "ask": "What is 4 + 3 + 5?", "look_for": {"right": "4 + 3 + 5 = 12 flowers", "mistake": "Writes 4 + 3 = 7: forgets the tulip row."}}
  ]}

@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Measure in liters",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Measure_in_litres-exit-1",
+   "n": 1,
+   "prompt": "Each line is worth 2 L. Read the volume.",
+   "kind": "number",
+   "answer_line": "___ L",
+   "read_aloud": "Say: \"Each line is worth 2 L. Read the volume.\" Point to the picture.",
+   "ccss": "3.MD.A.2",
+   "source_lesson": {
+    "title": "Measure in liters",
+    "url": "lessons/g1-measure-in-litres/",
+    "problem": "Exit 1"
+   },
+   "answer": "4 L",
+   "answer_full": "4 L",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 363 334\" width=\"363\" height=\"334\"><path d=\"M299 64 C357 64 357 189.0 299 204.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"10\"/><path d=\"M299 64 C357 64 357 189.0 299 204.0\" fill=\"none\" stroke=\"#eef3f8\" stroke-width=\"5\"/><rect x=\"146\" y=\"214.4\" width=\"153\" height=\"109.6\" fill=\"#8cc8f0\" data-cell=\"0\"/><line x1=\"146\" y1=\"214.4\" x2=\"299\" y2=\"214.4\" stroke=\"#2f7fc0\" stroke-width=\"3\"/><path d=\"M138 24 L146 40 L146 324 L299 324 L299 24\" fill=\"none\" stroke=\"#222\" stroke-width=\"4\"/><line x1=\"146\" y1=\"269.2\" x2=\"182\" y2=\"269.2\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"136.0\" y=\"281.4\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">2 L</text><line x1=\"146\" y1=\"214.4\" x2=\"182\" y2=\"214.4\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"136.0\" y=\"226.6\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">4 L</text><line x1=\"146\" y1=\"159.6\" x2=\"182\" y2=\"159.6\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"136.0\" y=\"171.8\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">6 L</text><line x1=\"146\" y1=\"104.8\" x2=\"182\" y2=\"104.8\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"136.0\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">8 L</text><line x1=\"146\" y1=\"50.0\" x2=\"182\" y2=\"50.0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"136.0\" y=\"62.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">10 L</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> L</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we read a scale in 2s.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G1_Measure_in_litres-exit-2",
+   "n": 2,
+   "prompt": "Would you measure a bath in liters or milliliters? Circle it.",
+   "kind": "text",
+   "answer_line": "liters milliliters",
+   "read_aloud": "Say: \"Would you measure a bath in liters or milliliters? Circle it.\"",
+   "ccss": "3.MD.A.2",
+   "source_lesson": {
+    "title": "Measure in liters",
+    "url": "lessons/g1-measure-in-litres/",
+    "problem": "Exit 2"
+   },
+   "answer": "liters",
+   "answer_full": "liters",
+   "work": "<p class=\"choices\"><span class=\"ch\">liters</span><span class=\"ch\">milliliters</span></p>",
+   "teacher": {
+    "introduce": "In this problem we choose the unit.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

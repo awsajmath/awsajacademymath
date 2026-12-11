@@ -83,7 +83,7 @@ L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 3 · Step 7 · Interpret 
 L["guide_url"] = "https://drive.google.com/file/d/1jdwlOhCK5mnVd40yIeQ3She8pkmJfruU/view"
 L["guide"] = guide(
     one="We read a pictogram whose key is 2, 5 or 10 by skip counting the symbols by the key (half a symbol is half the key), then compare, total and find the most: “1 symbol = ___, so ___ symbols represent ___.”",
-    dnm="read the key before counting; never count symbols as 1s. How many more is the difference (extra symbols skip counted, or subtract). Total means add the row values.",
+    dnm="read the key before counting; never count symbols as 1s. How many more is the difference (extra symbols skip counted, or subtract). Put together: add the row values.",
     model="The pictogram and its key, with a number track in the key's steps; for how many more, ring the extra symbols in the gap.",
     avoid="The × sign; scaled bar charts (later).",
     strands=["addition (fluency)", "mass (last week)", "halves (last month)", "place value (last term)"],
@@ -94,7 +94,7 @@ L["guide"] = guide(
            "“Half a symbol: what is half of the key?”", "“Does the question want a total or a difference?”"],
     routine="Read the key, skip count the row, say the value; to compare, find the extra symbols.",
     route=["Read the key: 1 symbol is worth ___.", "Read one row by skip counting.", "Read a half symbol as half the key.",
-           "Compare: how many more or fewer (the difference).", "Total: add the row values."],
+           "Compare: how many more or fewer (the difference).", "Put together: add the row values."],
     ido_watch=["<b>Says Sam scored 4:</b> “Read the key. Each circle is 2 goals.”",
                "<b>Adds for how many more:</b> “More is the gap: the extra circles.”"],
     talk="Partner A reads the key. Partner B skip counts a row aloud. Swap for the next row.",

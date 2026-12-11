@@ -621,7 +621,7 @@ def scale(g, lv, rng, title=''):
     return mk('scale', g, lv, 'Read the scale.', dig(v), pic, calc=dict(), read='What number is the arrow pointing to?',
               mistakes=f'{k}: counted the intervals but not their value. {hi * k // (n + 1) if n > 2 else v + 10}: counted the marks, not the gaps.',
               say='Count the gaps, not the marks. The end ÷ the gaps = 1 interval.', stuck=f'{hi} ÷ {n} = {hi // n}. Count in {hi // n}s to the arrow.',
-              ell=f'Say: "Each interval is {hi // n}."', tier2='Use a floor number line; hop each interval.', steps=_scale_steps(0, hi, n, k, ''), min_h=20)
+              ell=f'Say: "Each interval is {hi // n}."', tier2='Use a floor number line; jump each interval.', steps=_scale_steps(0, hi, n, k, ''), min_h=20)
 
 
 def scale_g(g, lv, rng, title=''):

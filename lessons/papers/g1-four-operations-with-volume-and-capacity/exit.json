@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Four operations with volume and capacity",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Four_operations_with_volume_and_capacity-exit-1",
+   "n": 1,
+   "prompt": "A has 50 mL. B has 35 mL. Find the total. Find the difference.",
+   "kind": "text",
+   "answer_line": "Total: ___ mL\nDifference: ___ mL",
+   "read_aloud": "Say: \"A has 50 mL. B has 35 mL. Find the total. Find the difference.\"",
+   "ccss": "3.MD.A.2",
+   "source_lesson": {
+    "title": "Four operations with volume and capacity",
+    "url": "lessons/g1-four-operations-with-volume-and-capacity/",
+    "problem": "Exit 1"
+   },
+   "answer": "85 mL; 15 mL",
+   "answer_full": "85 mL; 15 mL",
+   "work": "<p class=\"frame\">Total: <span class=\"box\"></span> mL</p><p class=\"frame\">Difference: <span class=\"box\"></span> mL</p>",
+   "teacher": {
+    "introduce": "In this problem we find the total and the difference.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G1_Four_operations_with_volume_and_capacity-exit-2",
+   "n": 2,
+   "prompt": "4 bottles hold 2 L each. How much is there in all?",
+   "kind": "number",
+   "answer_line": "4 × 2 L = ___ L",
+   "read_aloud": "Say: \"4 bottles hold 2 L each. How much is there in all?\"",
+   "ccss": "3.MD.A.2",
+   "source_lesson": {
+    "title": "Four operations with volume and capacity",
+    "url": "lessons/g1-four-operations-with-volume-and-capacity/",
+    "problem": "Exit 2"
+   },
+   "answer": "8 L",
+   "answer_full": "8 L",
+   "work": "<p class=\"frame\">4 × 2 L = <span class=\"box\"></span> L</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we multiply.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

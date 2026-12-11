@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count in 3s",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Count_in_3s-exit-1",
+   "n": 1,
+   "prompt": "Count in 3s. Fill in the missing numbers.",
+   "kind": "text",
+   "answer_line": "63, 66, 69, ___ , ___ , 78",
+   "read_aloud": "Say: \"Count in 3s. Fill in the missing numbers.\"",
+   "ccss": "1.NBT.A.1",
+   "source_lesson": {
+    "title": "Count in 3s",
+    "url": "lessons/g1-count-in-3s/",
+    "problem": "Exit 1"
+   },
+   "answer": "72, 75",
+   "answer_full": "72, 75",
+   "work": "<p class=\"frame\">63, 66, 69, <span class=\"box sm\"></span>, <span class=\"box sm\"></span>, 78</p>",
+   "teacher": {
+    "introduce": "In this problem we count in 3s past 69.",
+    "say": "“Read it yourself. Add 3 each time.”",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting.",
+    "if_stuck": "Reteach the prerequisite: add 3 by counting on. Put up 3 fingers: 6, then 7, 8, 9."
+   }
+  },
+  {
+   "id": "G1_Count_in_3s-exit-2",
+   "n": 2,
+   "prompt": "Count back in 3s from 90.",
+   "kind": "text",
+   "answer_line": "90, ___ , ___ , ___",
+   "read_aloud": "Say: \"Count back in 3s from 90.\"",
+   "ccss": "1.NBT.A.1",
+   "source_lesson": {
+    "title": "Count in 3s",
+    "url": "lessons/g1-count-in-3s/",
+    "problem": "Exit 2"
+   },
+   "answer": "87, 84, 81",
+   "answer_full": "87, 84, 81",
+   "work": "<p class=\"frame\">90, <span class=\"box sm\"></span>, <span class=\"box sm\"></span>, <span class=\"box sm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we count back in 3s from 90.",
+    "say": "“Read it yourself. Take away 3 each time.”",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting.",
+    "if_stuck": "Reteach the prerequisite: take away 3 by counting back. Put up 3 fingers: 36, then 35, 34, 33."
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Four operations with lengths and heights",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Four_operations_with_lengths_and_heights-exit-1",
+   "n": 1,
+   "prompt": "A ribbon is 45 cm. Another is 30 cm. Find the length altogether.",
+   "kind": "number",
+   "answer_line": "45 + 30 = ___ cm",
+   "read_aloud": "Say: \"A ribbon is 45 cm. Another is 30 cm. Find the length altogether.\"",
+   "ccss": "1.MD.A.1, 2.MD.B.5",
+   "source_lesson": {
+    "title": "Four operations with lengths and heights",
+    "url": "lessons/g1-four-operations-with-lengths-and-heights/",
+    "problem": "Exit 1"
+   },
+   "answer": "75 cm",
+   "answer_full": "75 cm",
+   "work": "<p class=\"frame\">45 + 30 = <span class=\"box\"></span> cm</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find the length altogether.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "No help: this is the check."
+   }
+  },
+  {
+   "id": "G1_Four_operations_with_lengths_and_heights-exit-2",
+   "n": 2,
+   "prompt": "Tower A is 20 cm. Tower B is 14 cm. How much taller is A?",
+   "kind": "number",
+   "answer_line": "___ cm",
+   "read_aloud": "Say: \"Tower A is 20 cm. Tower B is 14 cm. How much taller is A?\"",
+   "ccss": "1.MD.A.1, 2.MD.B.5",
+   "source_lesson": {
+    "title": "Four operations with lengths and heights",
+    "url": "lessons/g1-four-operations-with-lengths-and-heights/",
+    "problem": "Exit 2"
+   },
+   "answer": "6 cm",
+   "answer_full": "6 cm",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cm</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find how much taller A is.",
+    "ell": "Frame: “A is ___ cm taller.”",
+    "tier2": "Cubes allowed."
+   }
+  }
+ ]
+}

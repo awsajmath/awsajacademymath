@@ -50,7 +50,7 @@ L = dict(
         dict(q=big("24 + 12 = {B}"), a="36", slide="24 + 12 = ___"),
     ],
     intro=dict(
-        vocab=[("mass", "how heavy something is, in g or kg"), ("total", "all of it together: we add"),
+        vocab=[("mass", "how heavy something is, in g or kg"), ("total", "all the parts together"),
                ("difference", "how much more or less: we subtract")],
         svg=CAR_ER,
         rule="To find the total mass, add. To find how much heavier or lighter, subtract. Always write g or kg.",
@@ -109,12 +109,12 @@ L["guide"] = guide(
     strands=["add within 20 (fluency)", "sharing (last week)", "halves (last month)", "add tens (last term)"],
     checks=["Read a scale: 70 g.", "24 g is heavier than 12 g.", "24 + 12 = 36."],
     gate="if reading a scale is not secure, stop: weigh 2 things on a real scale, write each mass, then ask for the total and the difference.",
-    vocab=[("mass", "how heavy something is, in g or kg"), ("total", "all of it together: we add"),
+    vocab=[("mass", "how heavy something is, in g or kg"), ("total", "all the parts together"),
            ("difference", "how much more or less: we subtract")],
     words=["“What is the total mass? Which operation gives a total?”", "“How much heavier? What does that tell you to do?”",
            "“4 bags, each 5 kg: count in 5s.”", "“40 what? Say g or kg every time.”"],
     routine="Read each mass. Say what the question asks: total or difference. Choose add or subtract. Calculate. Write the unit.",
-    route=["Read the masses on the scales; say g.", "Total: add (40 g + 20 g).", "How much heavier or lighter: subtract.",
+    route=["Read the masses on the scales; say g.", "Put together: add (40 g + 20 g).", "How much heavier or lighter: subtract.",
            "Equal bags: count in equal steps (4 lots of 5 kg).", "Share a mass into equal parts (30 g into 5).", "Word problems: draw a bar model."],
     ido_watch=["<b>Adds for “how much heavier”:</b> “Heavier by how much? Take the smaller from the bigger.”", "<b>Writes 60 with no unit:</b> “60 what? Write g.”"],
     talk="Partner A says “total” or “difference”. Partner B says “add” or “subtract” and the answer with g or kg.",
@@ -146,7 +146,7 @@ attach(L, {
     ],
     "ido": [
         N("In this problem we find a total mass.", "Total means both together. 40 g and 20 g together is 60 g, the same as putting both on 1 scale.",
-          ["Read: car 40 g, eraser 20 g.", "Total: add.", "40 + 20 = 60 g."], "Frame: “The total mass is ___ g.”",
+          ["Read: car 40 g, eraser 20 g.", "Put together: add.", "40 + 20 = 60 g."], "Frame: “The total mass is ___ g.”",
           "Put both on a real scale.", "Writing 20 (subtracted). Response: “Total: together. Add.”", say="“Which operation gives a total?”",
           tools=[BM("?", [40, 20])]),
         N("In this problem we find how much heavier.", "How much heavier is the gap between the 2 masses: 40 − 20 = 20 g.",
@@ -158,21 +158,21 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem we find a total.", "30 g and 50 g together: 80 g.", ["Read each scale.", "Add: 30 + 50 = 80.", "Write g."],
-          "Frame: “The total mass is ___ g.”", "Count on in 10s from 50.", "Writing 20. Response: “Total: add.”", tools=[BM("?", [30, 50])]),
+          "Frame: “The total mass is ___ g.”", "Count on in 10s from 50.", "Writing 20. Response: “Put together: add.”", tools=[BM("?", [30, 50])]),
         N("In this problem we find how much lighter.", "How much lighter is the difference: 50 − 30 = 20 g.", ["Bigger take smaller.", "50 − 30 = 20.", "Write g."],
           "Frame: “The spoon is ___ g lighter.”", "Bar model: 2 bars and the gap.", "Writing 80 (added). Response: “Lighter by how much: the gap.”",
           tools=[CMP(50, 30, "cup", "spoon")]),
         N("In this problem we share a mass.", "30 g shared into 5 equal parts: each part is 6 g, because 5 lots of 6 make 30.",
           ["Share 30 into 5.", "Try 6: 6, 12, 18, 24, 30.", "1 part = 6 g."], "Frame: “30 g shared into 5 is ___ g.”",
           "Share 30 counters onto 5 plates.", "Writing 25 (30 − 5). Response: “Share into 5 equal parts.”", tools=[EQ(5, "?", 30)]),
-        N("In this problem we subtract in columns.", "Left means take away: 64 − 23. Ones: 4 − 3 = 1. Tens: 6 − 2 = 4. 41 g.",
+        N("In this problem we subtract in columns.", "Take away: find the part left. 64 − 23. Ones: 4 − 3 = 1. Tens: 6 − 2 = 4. 41 g.",
           ["Write 64 over 23.", "Ones, then tens.", "41 g."], "Frame: “Noor has ___ g left.”", "Base ten: take away 2 tens and 3 ones.",
           "Writing 87 (added). Response: “She eats some. Is there more or less?”", tools=[COL("-", 64, 23)]),
     ],
     "youdo": [
         N("In this problem we find a total.", "10 g and 70 g together: 80 g.", ["1. Read each scale.", "2. Add.", "3. Write g."],
-          "Frame: “The total mass is ___ g.”", "Count on in 10s.", "Writing 60 (subtracted). Response: “Total: add.”",
-          tell="“Total means add.”", tools=[BM("?", [10, 70])]),
+          "Frame: “The total mass is ___ g.”", "Count on in 10s.", "Writing 60 (subtracted). Response: “Put together: add.”",
+          tell="“Put together: add.”", tools=[BM("?", [10, 70])]),
         N("In this problem we find how much heavier.", "50 − 20 = 30 g.", ["1. Read each scale.", "2. Subtract.", "3. Write g."],
           "Frame: “The car is ___ g heavier.”", "Bar model.", "Writing 70 (added). Response: “How much heavier: the difference.”",
           tell="“How much heavier means subtract.”", tools=[CMP(50, 20, "car", "spoon")]),
@@ -253,7 +253,7 @@ SUP = {
                 "“She eats some, so there is less. Take away.”", [COL("-", 64, 23), {"k": "bundles", "tens": 6, "ones": 4}])],
     "youdo": [TOT(10, 70, na="the pencil", nb="the apple"), DIF(50, 20, "car", "spoon"), EQB(5, 2),
               SP(["Build 45 and 32 with rods and cubes.", "Put the rods together: 7 tens. The cubes: 7 ones.", "77 kg."], ["Write 45 over 32 in columns.", "Add the ones, then the tens."],
-                 "“Total: add. Ones under ones, tens under tens.”", [COL("+", 45, 32), {"k": "bundles", "tens": 7, "ones": 7}]),
+                 "“Put together: add. Ones under ones, tens under tens.”", [COL("+", 45, 32), {"k": "bundles", "tens": 7, "ones": 7}]),
               SP(["Make a tower of 12 cubes (1 cube = 1 kg).", "Make a second tower 5 cubes taller.", "Count it: 17."], ["Draw a bar of 12. Draw a longer bar: 12 and 5 more.", "12 + 5 = 17."],
                  "“5 kg heavier means 5 kg more than 12 kg.”", [BM("?", [12, 5]), CMP(17, 12, "second bag", "first bag")]),
               SHR(40, 4),
@@ -333,3 +333,13 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the number cards): 12 kg', tool={'k': 'barmodel', 'mode': 'equal', 'groups': 6, 'each': 2, 'total': '?'}),
     ],
 })
+
+# ---------- L3 word problems (Tim, 11 Dec): Read, Circle, Draw, Write, Solve; G1 reads as a class echo ----------
+import defs._wordprob as WP  # noqa: E402
+_g = "g1"
+WP.rcdws(L, {"wedo": [None, None, ("Equal groups", "30 ÷ 5 = ? · ? = 6")],
+             "youdo": [None, None, None, None, None, ("Equal groups", "40 ÷ 4 = ? · ? = 10")]}, {
+    ("youdo", 6): dict(steps=WP.two(_g, "8 kg and 3 kg", "Compare", "8 − 3 = 5", "Put together", "8 + 5 = 13", "Point to the oranges bar.")),
+}, g=_g)
+WP.learn(L, _g, "Read, Circle, Draw, Write, Solve.<br>? on the whole: add. Find the gap: subtract.<br>Always write g or kg.")
+WP.vpics(L)

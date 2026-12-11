@@ -1324,7 +1324,7 @@
   // a choice problem with no frame keeps its claim in the story (Tiny says: "..."), so the story counts there
   function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) : ''); }
 
-  // items: [{type, params}] ; opts: {count: 4..12, level: same|easier|harder|mixed, layout: mixed|sections}
+  // items: [{type, params, level?}] ; opts: {count: 4..12, level: same|easier|harder|mixed, layout: mixed|sections}
   function practicePage(items, opts, seed) {
     opts = opts || {};
     var count = opts.count || 8, code = codeOf(seed == null ? 1 : seed), lay = opts.layout || 'mixed';
@@ -1337,7 +1337,9 @@
       items.forEach(function (it, j) { for (var i = 0; i < per + (j < extra ? 1 : 0); i++) order.push({ it: it, sec: j, i: i, n: per + (j < extra ? 1 : 0) }); });
     } else for (var i = 0; i < count; i++) order.push({ it: items[i % items.length], sec: 0, i: i, n: count });
     order.forEach(function (o, idx) {
-      var lv = levels || (lay === 'sections' ? (function (k, n) { var f = k / n; return f < 1 / 3 ? 'easier' : f < 2 / 3 ? 'same' : 'harder'; })(o.i, o.n) : mixedLevels(idx));
+      // M19 Extra Practice builder: an item can carry its own level (Tim, 11 Dec: easier or harder per problem type)
+      var itLv = o.it.level && o.it.level !== 'mixed' ? o.it.level : null;
+      var lv = itLv || levels || (lay === 'sections' ? (function (k, n) { var f = k / n; return f < 1 / 3 ? 'easier' : f < 2 / 3 ? 'same' : 'harder'; })(o.i, o.n) : mixedLevels(idx));
       var P = Object.assign({}, o.it.params, { avoid: seen.slice() }), v = 'v' + (fnv(code + '|' + idx) % 1000000), p = null;
       // a small level (1 more within 5, halfway on a 0 to 10 line) has only a few problems: when this level has none left
       // that are not already on the page, the problem comes from the nearest other level (the page never repeats a problem)
