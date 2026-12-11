@@ -790,7 +790,86 @@
   function paint(cv, list) {
     const c = cv.getContext('2d'); c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, cv.width, cv.height);
     c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0);
-    (list || []).forEach(s => drawStroke(c, s));
+    (list || []).forEach(s => { if (s.f) drawInkFill(c, s, list, cv._lw, cv._lh); });     // S13: Magic color fills, under the ink
+    (list || []).forEach(s => { if (!s.f) drawStroke(c, s); });
+  }
+  /* ---------- S13: Magic color inside a closed shape the teacher drew with the pen ----------
+     A fill is kept in the ink list as { f: 1, c, a, p: [[x, y]] } (the tap): its area is worked out from the pen strokes
+     around it each time it is drawn, so it is tiny to save, and Undo, Redo, Clear and the Eraser treat it as a stroke.
+     Gaps in the drawn line up to 2 × INK_GAP are closed (each stroke is drawn INK_GAP fatter on each side, the area is
+     flooded inside, then grown back by INK_GAP under the line). A tap where the flood reaches the edge is not inside.
+     Tim (10 Dec): a fill is always at least 50 % see-through (INK_A), so what is inside the shape stays in view; the gap
+     closed stays small (about 1 cm on the board). Slides, the You Do pop-up and the sheet / PDF view pages. */
+  const INK_GAP = 12, INK_Q = 0.5, INK_A = 0.5;    // logical px (a slide is 1600 wide); the area is worked out at half size
+  // a sheet page is 1240 wide and its pen is 1240 / 1600 × 1.1 of the slide's: its gap is the same share
+  const inkGap = lw => lw === 1600 ? INK_GAP : INK_GAP * 1240 / 1600 * 1.1;
+  function inkFillMask(list, x, y, lw, lh) {
+    const GAP = inkGap(lw);
+    const W = Math.round(lw * INK_Q), H = Math.round(lh * INK_Q), lines = list.filter(s => !s.f && !s.hl && s.p.length > 1);
+    if (!lines.length) return null;
+    const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+    const g = cv.getContext('2d'); g.setTransform(INK_Q, 0, 0, INK_Q, 0, 0);
+    lines.forEach(s => drawStroke(g, { c: '#000', w: s.w + 2 * GAP, p: s.p }));
+    const d = g.getImageData(0, 0, W, H).data;
+    const sx = Math.round(x * INK_Q), sy = Math.round(y * INK_Q); if (sx < 0 || sy < 0 || sx >= W || sy >= H) return null;
+    if (d[(sy * W + sx) * 4 + 3] > 100) return null;                     // on the line
+    const reg = new Uint8Array(W * H), st = [sy * W + sx]; reg[st[0]] = 1;
+    let x0 = W, y0 = H, x1 = 0, y1 = 0;
+    while (st.length) {
+      const i = st.pop(), px = i % W, py = (i - px) / W;
+      if (px === 0 || py === 0 || px === W - 1 || py === H - 1) return null;   // reaches the edge: not a closed shape
+      if (px < x0) x0 = px; if (px > x1) x1 = px; if (py < y0) y0 = py; if (py > y1) y1 = py;
+      for (const j of [i - 1, i + 1, i - W, i + W]) if (!reg[j] && d[j * 4 + 3] <= 100) { reg[j] = 1; st.push(j); }
+    }
+    // grow back under the line (a square of the gap: rows, then columns)
+    const r = Math.round(GAP * INK_Q), a = new Uint8Array(W * H), b = new Uint8Array(W * H);
+    for (let py = Math.max(0, y0 - 1); py <= Math.min(H - 1, y1 + 1); py++) for (let px = Math.max(0, x0 - 1); px <= Math.min(W - 1, x1 + 1); px++)
+      if (reg[py * W + px]) for (let k = Math.max(0, px - r); k <= Math.min(W - 1, px + r); k++) a[py * W + k] = 1;
+    for (let px = Math.max(0, x0 - r); px <= Math.min(W - 1, x1 + r); px++) for (let py = Math.max(0, y0 - 1); py <= Math.min(H - 1, y1 + 1); py++)
+      if (a[py * W + px]) for (let k = Math.max(0, py - r); k <= Math.min(H - 1, py + r); k++) b[k * W + px] = 1;
+    return { m: b, W, H };
+  }
+  const inkSig = list => list.filter(s => !s.f).map(s => s.p.length).join(',');
+  function inkMaskOf(s, list, lw, lh) {
+    const sig = inkSig(list) + '|' + lw;
+    if (!s._m || s._m.sig !== sig) Object.defineProperty(s, '_m', { value: { sig, v: inkFillMask(list, s.p[0][0], s.p[0][1], lw, lh) }, writable: true, configurable: true, enumerable: false });   // not saved
+    return s._m.v;
+  }
+  function drawInkFill(c, s, list, lw, lh) {
+    const v = inkMaskOf(s, list, lw, lh); if (!v) return;              // its line was rubbed out: the fill waits, unseen
+    const cv = document.createElement('canvas'); cv.width = v.W; cv.height = v.H;
+    const g = cv.getContext('2d'), im = g.createImageData(v.W, v.H), n = parseInt(s.c.slice(1), 16);
+    for (let i = 0; i < v.m.length; i++) if (v.m[i]) { im.data[i * 4] = n >> 16 & 255; im.data[i * 4 + 1] = n >> 8 & 255; im.data[i * 4 + 2] = n & 255; im.data[i * 4 + 3] = 255; }
+    g.putImageData(im, 0, 0);
+    c.save(); c.globalAlpha = Math.min(INK_A, s.a == null ? 1 : s.a); c.imageSmoothingEnabled = true; c.drawImage(cv, 0, 0, lw, lh); c.restore();
+  }
+  // a Magic color tap (magic.js): inside a closed pen shape on the slide, the You Do pop-up or a sheet / PDF view page,
+  // fill it (or clear or recolour the fill already there). Returns true when the tap was inside one.
+  function inkFillAt(clientX, clientY, col, a) {
+    if (inkOv || rgInk()) return false;
+    let cv, get, set, draw, save;
+    if (mode === 'sheet') {
+      const i = sheetPages.findIndex(pg => { if (!pg || !pg.cv) return false; const r = pg.cv.getBoundingClientRect(); return r.width && clientX >= r.left && clientX <= r.right && clientY >= r.top && clientY <= r.bottom; });
+      if (i < 0) return false;
+      cv = sheetPages[i].cv; get = () => sheetInk[i] || []; set = l => { sheetInk[i] = l; }; draw = () => redrawSheetPage(i); save = () => store('sheet', sheetInk);
+    } else {
+      const k = inkKey(); cv = ink; get = () => strokes[k] || []; set = l => { strokes[k] = l; }; draw = redraw; save = () => store('ink', strokes);
+    }
+    const r = cv.getBoundingClientRect(); if (!r.width) return false;
+    const x = (clientX - r.left) * cv._lw / r.width, y = (clientY - r.top) * cv._lh / r.height;
+    const list = get().slice();
+    const put = l => { set(l); draw(); save(); };
+    const at = list.filter(s => s.f).reverse().find(s => { const v = inkMaskOf(s, list, cv._lw, cv._lh); if (!v) return false;
+      const px = Math.round(x * INK_Q), py = Math.round(y * INK_Q); return !!v.m[py * v.W + px]; });
+    if (!at && !inkFillMask(list, x, y, cv._lw, cv._lh)) return false;
+    const before = list.slice();
+    let after;
+    if (at && at.c === col) after = list.filter(s => s !== at);                                   // same colour: clear it
+    else if (at) after = list.map(s => s === at ? Object.assign({}, at, { c: col, a }) : s);   // recolour
+    else after = list.concat([{ f: 1, c: col, a, p: [[Math.round(x * 10) / 10, Math.round(y * 10) / 10]] }]);
+    put(after.slice());
+    hpush(() => put(before.slice()), () => put(after.slice()));
+    return true;
   }
   function redraw() { paint(ink, strokes[inkKey()]); }
   function sizeInk() { if (sizeCanvas(ink)) redraw(); }
@@ -1804,13 +1883,13 @@
       try { await loadHtmlSheet(box, hsrc); } catch (e) { box.innerHTML = `<div class="sheetmsg">The student sheet could not be shown here (${e.message}).<br><a href="${L.sheet}" target="_blank">Open the student sheet</a></div>`; }
       return;
     }
-    // no sheet.html: the sheet PDF's pages are shown here instead (the pens write on them; the magic pens are off)
+    // no sheet.html: the sheet PDF's pages are shown here instead (the pens write on them; Magic answer is off, Magic color fills pen shapes)
     if (!window.pdfjsLib) { box.innerHTML = `<div class="sheetmsg">The sheet viewer could not load.<br><a href="${L.sheet}" target="_blank">Open the student sheet PDF</a></div>`; return; }
     box.innerHTML = '<div class="sheetmsg">Loading the student sheet…</div>';
     try {
       pdfjsLib.GlobalWorkerOptions.workerSrc = PLAYER_DIR + 'vendor/pdf.worker.min.js';
       const pdf = await pdfjsLib.getDocument(L.sheet).promise;
-      box.innerHTML = '<div class="sheetnote">This lesson\'s sheet is a PDF only: you can write on it, but the magic pens are off.</div>';
+      box.innerHTML = '<div class="sheetnote">This lesson\'s sheet is a PDF only: you can write on it, and Magic color fills shapes you draw. Magic answer is off.</div>';
       for (let n = 1; n <= pdf.numPages; n++) {
         const page = await pdf.getPage(n);
         const vp = page.getViewport({ scale: 1240 / page.getViewport({ scale: 1 }).width });
@@ -2620,7 +2699,7 @@
     openPop, closePop, openGen, fitPop: () => fitPop(), btnCol: sec => btnCol(sec), refit: () => { try { fitSlide(slides[cur]); } catch (e) { } }, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
     hist: { push: hpush, undo: () => hstep(true), redo: () => hstep(false), can: hasHist, scope: hscope },
-    inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; } }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
+    inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, fillAt: inkFillAt }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
     answer: { has: ansHas, shown: ansShown, toggle: ansToggle, sync: () => syncAns() },
     color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
