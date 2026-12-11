@@ -316,9 +316,9 @@ def arrow(w=70, h=40):
                           f'<polygon points="{w-20},{h/2-12} {w-2},{h/2} {w-20},{h/2+12}" fill="{INK}"/>')
 
 
-def opts(*svgs, gap=26, pad=10, write=False):
-    """pictures side by side, each in its own box (to circle one)."""
-    out = lettered(*[frame(s, pad=pad) for s in svgs], gap=gap)
+def opts(*svgs, gap=26, pad=10, write=False, first=0):
+    """pictures side by side, each in its own box (to circle one). first: the first letter (1 = B) for a second row."""
+    out = lettered(*[frame(s, pad=pad) for s in svgs], gap=gap, first=first)
     return _w(out) if write else out
 
 
