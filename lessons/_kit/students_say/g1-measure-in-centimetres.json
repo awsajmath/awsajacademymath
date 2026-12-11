@@ -1,0 +1,30 @@
+{
+ "slug": "g1-measure-in-centimetres",
+ "scripts": {
+  "e6f47d5fac": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "9e571e6750": "A side is / a *straight* edge. / I count each side once. | A hexagon has / [6] sides.",
+  "b067a54006": "A rod is *1 ten*. / A cube is *1 one*. | 5 tens and 7 ones / is [57].",
+  "64fb642537": "7 is 5 and 2. / Take 5 / to *get to 10*. | 15 − 5 = 10. / 10 − 2 = [8].",
+  "d1a032fb28": "Same-size cubes / *touch*: no gaps. / I count each cube once. | The pencil is / [4] cubes long.",
+  "8fd368430e": "*Length* is how long. / *Height* is how tall. | Bottom to top / is [height].",
+  "63afe3c390": "Each number / is *1 more*. | 1, 2, 3, 4, / [5].",
+  "ded4ccf414": "Same-size *units*. / The cubes touch: / *no gaps*. | The pencil is / [8] cubes long.",
+  "a9842def2a": "Different units give / *different numbers*. | Ali: [8]. Noor: [4]. / The cubes are / [not the same size].",
+  "57abe08783": "Line up / with the *start*. / Count each cube once. | The pencil is / [8] cubes long.",
+  "b8d1656ff5": "*Height* is / from the bottom / to the top. | The tower is / [5] cubes tall.",
+  "3adf83b767": "Line up / the *first cube*. / Count each cube once. | The crayon is / [6] cubes long.",
+  "e67e2fc95a": "*Height* is / from the table / to the top. | The plant is / [7] cubes tall.",
+  "c82ade5d3d": "I start / at the *dot*. / I stop after 5 cubes. | My line is / [5] cubes long.",
+  "c369856c0c": "I count only / the cubes *under* / the straw. | It starts over cube 3. / It is [9] cubes long. / Tiny is [wrong].",
+  "479aa37592": "Line up / the *first cube*. / Count each cube once. | The eraser is / [4] cubes long.",
+  "bcf95183e1": "*Height* is / from the table up. | The bottle is / [6] cubes tall.",
+  "8ca479d4bc": "I count / *past 10* carefully. / Each cube once. | The pencil is / [11] cubes long.",
+  "88cd7c0d4a": "I start / at the *dot*. / I stop after cube 7. | My line is / [7] cubes long.",
+  "a9e05ab1b6": "I measure each one / from its *own start*. | A is [3] cubes long. / B is [7] cubes long.",
+  "19a76fe204": "It starts / over *cube 2*. / I count only under it. | Kim is [wrong]. / The crayon is / [5] cubes long.",
+  "29b2bde3c4": "It starts / over *cube 4*. / I count only under it. | The stick is / [7] cubes long.",
+  "b6f338d952": "Line up / the *first cube*. / Count each cube once. | The marker is / [9] cubes long.",
+  "5a060368ff": "It starts / over *cube 3*. / I count only under it. | The line is / [6] cubes long.",
+  "9d7e998054": "*Longer than* 5 / and shorter than 9 / is 6, 7 or 8. | My line is / [6, 7 or 8] cubes long."
+ }
+}

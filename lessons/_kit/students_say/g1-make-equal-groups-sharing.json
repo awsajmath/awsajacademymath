@@ -1,0 +1,29 @@
+{
+ "slug": "g1-make-equal-groups-sharing",
+ "scripts": {
+  "b06e791f98": "9 and 9 is a *double*. / 9 needs 1 / to make 10. | 9 + 1 = 10. / 10 + 8 = [18]. / So 9 + 9 = [18].",
+  "9262433ad8": "Each step / adds *2 more*. | 2, 4, 6, / then [8], [10].",
+  "f5f948abcc": "1 *half* is 1 / of 2 equal parts. | 1 of 2 equal parts / is shaded: [yes].",
+  "89ccd04060": "17 is 1 ten, 7 ones. / The *ten stays*. | 7 − 5 = [2]. / So 17 − 5 = [12].",
+  "f15619a193": "*Equal groups* have / the same number in each. | 3, 3, 3. / The groups are equal: [yes].",
+  "070312d451": "12 in *groups of 3*. / I count the groups. | 3, 6, 9, 12. / There are [4] groups.",
+  "1d9650df5b": "10 ones make *1 ten*. | [10] ones / make 1 ten.",
+  "fc755e8996": "*Divide* is sharing equally. / I give 1 to each, / again and again. | There are [5] on each plate. / 15 ÷ 3 = [5].",
+  "36a65c91ed": "I *share* 1 at a time. / The plates stay equal. | There are [5] in each group. / 15 ÷ 3 = [5].",
+  "bd4dca58e4": "The whole is 12. / 4 *equal parts*. | 3, 6, 9, 12. / [3] in each part. / 12 ÷ 4 = [3].",
+  "ec506bae3e": "I *share* 1 at a time / until 20 are used. | There are [5] in each group. / 20 ÷ 4 = [5].",
+  "b823b7b528": "I share *tens* like ones. / 6 ÷ 3 = 2. | [2] tens in each group. / 2 tens is 20. / 60 ÷ 3 = [20].",
+  "caaf0edbd7": "I *share* 18 / onto 2 plates. | Each plate has [9]. / 18 ÷ 2 = [9], not 8. / It is [false].",
+  "e9b4e9a26a": "12 altogether, / 3 friends. / I *share* 1 at a time. | Each friend gets [4] dates. / 12 ÷ 3 = [4].",
+  "fea0fefb84": "I count / *1 group*. | There are [2] / in each group.",
+  "996ff41480": "I *share* 10 / onto 2 plates. | There are [5] in each. / 10 ÷ 2 = [5].",
+  "c0dd3b7d4e": "I *share* 1 at a time / until 9 are used. | There are [3] in each. / 9 ÷ 3 = [3].",
+  "9edbd5adaf": "The whole is 20. / 5 *equal parts*. | 4, 8, 12, 16, 20. / [4] in each part. / 20 ÷ 5 = [4].",
+  "5696751aa6": "I share *tens* like ones. / 4 ÷ 2 = 2. | [2] tens in each group. / 40 ÷ 2 = [20].",
+  "6159e14fe5": "I *share* 1 at a time / until 18 are used. | There are [6] in each group. / 18 ÷ 3 = [6].",
+  "eee7c7fd22": "*Equal groups* have / the same number in each. | A is 4, 4, 4. / B is 4, 4, 4. / I circle [A] and [B].",
+  "8bcdd12962": "15 altogether, / 5 pots. / I *share* 1 at a time. | There are [3] pencils / in each pot. / 15 ÷ 5 = [3].",
+  "426abc487a": "First the *total*. / Then I share / onto 4 plates. | 10 + 10 = [20]. / 20 ÷ 4 = [5]. / [5] cookies on each plate.",
+  "848171d247": "30 altogether, / 5 vases. / I *share* equally. | 30 ÷ 5 = [6]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g1-add-and-subtract-1s",
+ "lines": {
+  "ba105ad2d1": "Smaller: 6 + 1 first, then 6 + 2, then 6 + 3. Ask, what changed?",
+  "6b1c0b5fea": "Smaller: 5 take away 1 first. Then 9 take away 4.",
+  "6d4374f8ab": "Choice of 2: show only the triangle and one other shape. Ask, which has 3 sides?",
+  "6941c3cab2": "Say it first: count 45, 46, 47, 48 together. Then ask, what comes next?",
+  "ff311891b4": "Smaller: 1 ten and 4 ones first. Then 3 tens and 4 ones.",
+  "bfe7ca1bd7": "Smaller: 1 more than 5 first. Then 1 more than 25.",
+  "eea7677360": "Smaller: 1 less than 8 first. Then 1 less than 38.",
+  "04a3118c6f": "Prerequisite first: 5 + 2 = 7. Then 25 + 2. Ask, what stays?",
+  "cea0c330ed": "Smaller: 35 + 1 first (1 hop). Then 35 + 2.",
+  "80ff18eea2": "Prerequisite first: 5 + 4 = 9. Then 65 + 4. Ask, what stays?",
+  "a482dbcb1b": "Prerequisite first: 8 − 3 = 5. Then 38 − 3. Ask, what stays?",
+  "39244e7add": "Fewer: do 83 + 5 only. Point to the fact 3 + 5 = 8 first.",
+  "548d2ecd9d": "Smaller: start at 19, count back 3 first. Then count back 13.",
+  "edea650b37": "Give the first step: 3 + 5 = 8 is written. Student writes the tens.",
+  "615f3b3dae": "Prerequisite first: 3 + 1 = 4. Then ask, true or false, 23 + 1 = 33?",
+  "77e24acb2d": "Prerequisite first: 2 + 3 = 5. Then 42 + 3.",
+  "5ccfd0477b": "Give the first step: 9 − 4 = 5 is written. Student writes the tens.",
+  "89286306fe": "Fewer: do the first one only (2 + 47). Then 54 + 5.",
+  "4599cf74db": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "005a922c7a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e97b87f419": "Prerequisite first: 7 − 2 = 5. Then 57 − 2.",
+  "a425a98919": "Smaller: 1 more than 1 and 1 less than 6 first. Then 71 + 1 and 86 − 1.",
+  "4258a96a20": "Smaller: start at 5, count on 2 first. Then count on 7.",
+  "4ce6ca635c": "Choice of 2: show only b) 67 and a) 94. Do 4 + 3 first.",
+  "b35ff1189d": "Pair it: count on 2 from 47, then count on 47 from 2. Ask, which is quicker?"
+ }
+}

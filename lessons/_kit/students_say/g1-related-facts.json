@@ -1,0 +1,28 @@
+{
+ "slug": "g1-related-facts",
+ "scripts": {
+  "f235eb3b22": "9 and 1 *make 10*. | 9 + 1 = [10].",
+  "d6d5a79d07": "A rod is *1 ten*. / Count tens, then ones. | [2] tens and [0] ones / is [20].",
+  "24958c484c": "I compare the *tens* first. / 9 tens is more than 3 tens. | [93] is greater / than 39.",
+  "126ffa37fc": "6 and 4 make 10. / The ones make / a *new ten*. | 16 + 4 = [20].",
+  "ddccedf70f": "Add makes it *more*. / Start at 5, count on 3. | 3 + 5 = [8].",
+  "c11d1aea9e": "A rod is *1 ten*. / I count in tens. | 4 tens / is [40].",
+  "73fb8fbf1c": "*Take away* makes it less. / Count back 3. | 8 − 3 = [5].",
+  "aa16bdef33": "The ones fact / gives the *tens fact*. / Tens add like ones. | 2 + 5 = 7, / so 20 + 50 = [70].",
+  "4849c3063d": "3 tens + 5 tens / = 8 tens. / Tens add *like ones*. | 3 + 5 = [8], / so 30 + 50 = [80].",
+  "a31a14dc58": "*Take away* tens / like ones. / 7 tens take away 1 ten. | 7 − 1 = [6], / so 70 − 10 = [60].",
+  "f6df643713": "The ones fact / gives the *tens fact*. | 1 + 7 = [8], / so 10 + 70 = [80].",
+  "0f65714f5f": "The ones fact / gives the *tens fact*. | 1 + 8 = [9], / so 10 + [80] = 90.",
+  "9df71fd31b": "*Subtract undoes add*. / Same 3 numbers: / 13, 7 and 6. | [6] + 7 = 13. / 13 − 7 = [6].",
+  "96ce7f362a": "I count *tens*. / 3 tens + 1 ten / = 4 tens. | 30 + 10 = [40], not 400. / I circle [No].",
+  "f1d723d0d4": "The ones fact / gives the *tens fact*. | 4 + 2 = [6], / so 40 + 20 = [60].",
+  "62de994bbd": "*Subtract undoes add*. / Same 3 numbers. | [7] + 8 = 15, / so 15 − 8 = [7]. / [3] + 9 = 12, so [3].",
+  "c6cc156bd4": "First *add*, / then *take away*. / Use the tens facts. | 30 + 50 = [80]. / 80 − 10 = [70]. / Sara has [70] dates.",
+  "b23fc66ecb": "The ones fact / gives the *tens fact*. | 6 + 3 = [9], / so 60 + 30 = [90].",
+  "ef441bf0be": "5 tens take away 3 tens / is *2 tens*. | 5 − 3 = 2, / so 50 − 30 = [20].",
+  "a4d0a01a3c": "*Both numbers* / become tens. | 4 + 5 = 9, / so 40 + 50 = [90]. / I circle [a].",
+  "4e5500f3de": "I check the / *ones fact* first. | 20 + 70 = 90 is [true]. / 60 − 20 = 40, so [false]. / 80 − 30 = 50 is [true].",
+  "b6d9b4d862": "*Subtract undoes add*. / Same 3 numbers: / 11, 4 and 7. | [7] + 4 = 11. / 11 − 4 = [7].",
+  "535ca606d8": "The ones fact / gives the *tens fact*. | 6 + 2 = [8], / so 60 + 20 = [80]."
+ }
+}

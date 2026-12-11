@@ -1,0 +1,30 @@
+{
+ "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+ "lines": {
+  "2015699ebc": "Prerequisite first: 5 and 5 make 10, 9 and 1 make 10. Then 6 and 4.",
+  "817c6cc814": "Smaller: a full frame and 1 more first (11). Then a full frame and 4 more.",
+  "a6990a5cee": "Point: put a finger on each side and count 1, 2, 3.",
+  "f41f1c384d": "Fewer: add 2 + 3 only (5). Then 5 + 5.",
+  "46bee29b87": "Smaller: whole 5, one part 3 first. Then whole 9, one part 5.",
+  "d7722b58cf": "Give the split: 5 is 2 and 3 is written. Student does 8 + 2, then 10 + 3.",
+  "8b5499b610": "Give the split: 4 is 2 and 2 is written. Student does 12 − 2, then 10 − 2.",
+  "64fa0cbe1e": "Choice of 2: point to the ?. Ask, is it the whole or a part? Then add or subtract.",
+  "dfc6111aef": "Smaller: 3 pens and 2 pens first. Then 8 and 5.",
+  "c75fc83538": "Smaller: 5 dates, eat 2 first. Then 15, eat 6.",
+  "16ccbfc5f2": "Smaller: 5 and 3 stickers first. Then 12 and 7. Ask, how many more?",
+  "c339c5eef9": "Give the split: 7 is 1 and 6 is written. Student does 9 + 1, then 10 + 6.",
+  "ea1c3548df": "Smaller: 6 balloons, 2 pop first. Then 14 and 5.",
+  "0dc2bc3cca": "Smaller: has 2, now has 5 first. Then has 6, now has 11.",
+  "73e67c21e9": "Smaller: Ben has 3, Sam has 1 more first. Then 10 and 4 more.",
+  "c9b434d5fc": "Smaller: 3 apples and 2 apples first. Then 7 and 6.",
+  "8a32d06b69": "Smaller: 5 birds, 2 fly away first. Then 12 and 4.",
+  "cc650e9975": "Partly done: the bar is drawn, whole 17, part 8. Student finds the other part.",
+  "4a9706fa70": "Smaller: some fish, 2 go in, now 5 first. Then now 13, 6 went in.",
+  "650bd5df0e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1813fd6913": "Smaller: 3 cubes and 2 cubes first. Then 5 and 9.",
+  "456171d4b8": "Smaller: 3 and 5 stickers first. Then 9 and 16. Ask, how many fewer?",
+  "3eb3db91c9": "Give the first step: 7 and 8 are written in the parts. Student writes ? in the whole and adds.",
+  "4c212b29d8": "Say it first: the whole is the greatest number. Then ask, can a part be 27?",
+  "594b3aeee0": "Smaller: 6 cups, 2 break first. Then 16 and 7."
+ }
+}

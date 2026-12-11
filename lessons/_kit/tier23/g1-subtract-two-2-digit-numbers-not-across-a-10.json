@@ -1,0 +1,29 @@
+{
+ "slug": "g1-subtract-two-2-digit-numbers-not-across-a-10",
+ "lines": {
+  "96bc93aada": "Give the split: 6 is 1 and 5 is written. Student does 9 + 1, then 10 + 5.",
+  "658f4b5b37": "Smaller: after 19 first, then after 69. Choice of 2: 70 or 79.",
+  "b76c65b0a8": "Smaller: 10 dh + 5 dh first. Then add the other 10 dh.",
+  "b8d4aef7c0": "Prerequisite first: 6 − 2 = 4. Then say it as tens: 6 tens − 2 tens.",
+  "b5b1922949": "Smaller: 3 take away 2 first. Then 8 take away 7.",
+  "60563da370": "Give the fact: 8 − 7 = 1 is written. Student says 48 − 7.",
+  "c1b92a5c2f": "Prerequisite first: 5 − 2 = 3. Then 58 − 20. Ask, what stays?",
+  "25b6c3e729": "Say it first: student says the stem with you. Then take away the ones only.",
+  "b6d072188e": "Give the first step: 7 − 5 = 2 ones is written. Student does the tens.",
+  "cb21327214": "Choice of 2: build 45 only, or 45 and 13? Then take 13 away.",
+  "8ae8f3f47c": "Smaller: 16 − 3 first. Then 76 − 43.",
+  "4e20373b8b": "Smaller: 8 − 7 first. Then 68 − 47.",
+  "5c1905a08f": "Give the first step: 7 − 2 = 5 ones is written. Student does the tens.",
+  "ffd6c9e1b0": "Smaller: Tommy has 7 and gives away 6. Then 47 and 16.",
+  "b664fe040f": "Give the first step: 38 is written. Student counts the crossed out ones, then what is left.",
+  "03f40c27eb": "Choice of 2: whole or part missing? Then add the ones: 3 + 5.",
+  "3fede4e9d1": "Partly done: 4_ − 2_ with the bottom ones digit 0 given. Student finds the top ones digit: 3.",
+  "9d1157bcbd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "057871a32d": "Smaller: 45 − 4 first. Then take away 3 tens.",
+  "e8b25f6026": "Give the first step: 8 − 1 = 7 ones is written. Student does the tens.",
+  "8a2faedf06": "Smaller: 7 − 3 first. Then 87 − 53.",
+  "db0e670393": "Smaller: the difference between 9 and 3 first. Then 59 and 33.",
+  "41f70944e4": "Fewer: do 54 − 24 only. Check by adding with the teacher.",
+  "be9cf0c1b5": "Fewer: do step 1 only, 25 − 11. Then add for altogether."
+ }
+}

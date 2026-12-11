@@ -1,0 +1,29 @@
+{
+ "slug": "g1-doubling-and-halving",
+ "lines": {
+  "54fb15c097": "Prerequisite first: 9 + 1 = 10. Then split 5 into 1 and 4 and do 10 + 4.",
+  "56d7cbea74": "Smaller: 2 tens and 3 ones first, then 4 tens and 3 ones.",
+  "7a0a6ab45a": "Smaller: 1 ten and 2 ones first, then 1 ten and 7 ones. Say 10, then count on.",
+  "4c5eeb124c": "Point: student points to the hour hand first. Then say: 4 o'clock.",
+  "780312b888": "Smaller: 2 + 2 first, then 5 + 5.",
+  "6d0cd04560": "Smaller: 2 groups of 2 first, then 4 groups of 2. Count in 2s: 2, 4.",
+  "ec9ac2cfba": "Pair it: show 3 and 3, then 4 and 2. Ask, which parts are equal?",
+  "c3d446e5ea": "Say it first: double 2 is 4, half of 4 is 2. Then double 5 and half of 10.",
+  "e0e0c61702": "Smaller: double 2 first (2 + 2 = 4), then double 3.",
+  "c1dc8216d7": "Smaller: half of 4 first (2 and 2), then half of 10.",
+  "b35978bca6": "Pair it: show 2 and 2 more, then 2 and 1 more. Ask, which is the same again?",
+  "43d1c3bd6f": "Pattern first: double 3, double 4, then double 5. Ask, what do you notice?",
+  "3a87b4f40e": "Pair it: show 2 and 2, then 3 and 1. Ask, which is 2 equal parts?",
+  "338f9806a9": "Prerequisite first: double 2 = 4. Then say it as tens: 2 tens + 2 tens = 4 tens.",
+  "59dce66c5a": "Smaller: double 2 first, then double 4.",
+  "81c912ea5b": "Prerequisite first: half of 6 is 3, not 4. Then ask, is half of 12 equal to 10?",
+  "e227fabf54": "Give the first step: the 2 equal parts are 6 and 6. Student adds 6 + 6.",
+  "75e66aaed8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "129256c62e": "Smaller: double 3 first, then double 6.",
+  "62a1d578f4": "Smaller: half of 4 first, then half of 8.",
+  "023de1cc31": "Smaller: 8 ÷ 2 first, then 16 ÷ 2. Say: ÷ 2 means 2 equal parts.",
+  "65b85e1855": "Prerequisite first: double 3 = 6. Then say it as tens: 3 tens + 3 tens = 6 tens.",
+  "82f1cbaa62": "Fewer: do double ? = 14 only. Give the fact: half of 14 is 7.",
+  "49d3974111": "Smaller: half of 6 first, then half of 14."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+ "scripts": {
+  "6a1540864c": "I take away 1 / to *get to 10*. / 5 is 1 and 4. | 11 − 1 = 10. / 10 − 4 = [6].",
+  "3e7f801c56": "I look at the *tens* first, / then the ones. | 85 and 80 have 8 tens. / 5 is greater than 0. / [85] is the greatest.",
+  "5decd4af52": "I start with / the *greater* amount. / Then I count on. | 25 + 10 = [35]. / It is [35] dirhams.",
+  "f29e40ae00": "I take away *1 ten*. / The tens digit / goes down 1. | 7 tens take away 1 ten / is 6 tens. / 74 − 10 = [64].",
+  "5d6f22e861": "13 is 10 and 3. / I take away the *ones*. | 13 − 3 = [10].",
+  "2f292300ff": "10 ones make *1 ten*. | 1 ten = [10] ones.",
+  "ed37b58de6": "I take away 5 / to *get to 10*. / 6 is 5 and 1. | 15 − 5 = 10. / 10 − 1 = [9].",
+  "54da0c51c3": "There are *not enough* ones, / so I *exchange* / 1 ten for 10 ones. | 33 − 6: / 2 tens and 13 ones. / 13 − 6 = [7]. So [27].",
+  "7e6e7c789a": "There are *not enough* ones, / so I *exchange* / 1 ten for 10 ones. | 34 is 2 tens / and [14] ones. / 14 − 5 = [9]. So [29].",
+  "327b8a67d4": "There are *not enough* ones, / so I *exchange* / 1 ten for 10 ones. | 13 − 6 = [7] ones. / 3 − 1 = [2] tens. / 43 − 16 = [27].",
+  "ff0f9f628e": "Only the *ones* decide. / Not enough ones? / I exchange. | 6 − 2: enough, [no]. / 6 − 8: not enough, [yes].",
+  "d3f9fb3532": "There are *not enough* ones, / so I *exchange* / 1 ten for 10 ones. | 62 is [5] tens / and [12] ones. / 12 − 7 = 5. So [25].",
+  "a293bfec7b": "There are *0 ones*, / so I *exchange*. / 80 is 7 tens, 10 ones. | 10 − 6 = [4]. / 7 − 4 = [3]. / 80 − 46 = [34].",
+  "abd8c9a0c2": "56 is the *whole*. / 29 is a part. / I subtract to find the rest. | 56 − 29 = [27]. / [27] are orange.",
+  "3b548ff782": "An *exchange* / does not change the number. | 3 tens and 1 one is [31]. / 2 tens and 11 ones / is [31].",
+  "5220f073be": "64 is the *whole*, 18 a part. / I subtract. / 4 − 8: I *exchange*. | 14 − 8 = [6]. / 5 − 1 = [4]. / 64 − 18 = [46].",
+  "794d96cc76": "*Difference* means subtract. / 4 − 7: I exchange. | 14 − 7 = 7. / 8 − 3 = 5. / 94 − 37 = [57].",
+  "0688ec0dd8": "There are *not enough* ones, / so I *exchange* / 1 ten for 10 ones. | 13 − 5 = 8. / 3 − 2 = 1. / 43 − 25 = [18].",
+  "f576f715c5": "There are *not enough* ones, / so I *exchange* / 1 ten for 10 ones. | 52 is [4] tens / and [12] ones. / 12 − 7 = 5. So [25].",
+  "e476d63267": "There are *not enough* ones, / so I *exchange* / 1 ten for 10 ones. | 13 − 7 = [6]. / 2 − 1 = [1]. / 33 − 17 = [16].",
+  "920826b807": "53 is the *whole*. / 46 is a part. / I subtract to find it. | 13 − 6 = 7. / 4 − 4 = 0. / 53 − 46 = [7].",
+  "b0e605ffce": "74 is the *whole*. / 28 and 46 are the parts. / The facts are a *fact family*. | 28 + 46 = [74]. / 46 + 28 = [74]. / 74 − 46 = [28].",
+  "6a0bdc7da0": "Tiny did 9 − 5, / not 5 − 9. / Not enough ones: *exchange*. | 15 − 9 = [6]. / 5 − 2 = [3]. / 65 − 29 = [36].",
+  "6b3f0b749f": "*Altogether* means add. / *How many more* / means subtract. | 33 + 19 = [52]. / 33 − 19 = [14]. / Mo has [14] more."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g1-divide-by-5",
+ "scripts": {
+  "68513706c7": "I *count back* 3. | 9, 8, [7]. / 10 − 3 = [7].",
+  "414d8e9dd4": "*Divide* is / sharing equally. | 12 shared by 2 / is [6]. / 12 ÷ 2 = [6].",
+  "db6e702dee": "Each coin is *10*. / I count in 10s. | 10, 20, [30] dirhams.",
+  "0fec781c64": "Each step is / *1 more ten*. | 40, 50, 60, [70].",
+  "6a2fba4e67": "Count in 5s / is *5 more* each time. | 5, 10, 15, [20].",
+  "a925759f88": "*Multiply* is / equal groups. | 4 groups of 5. / 4 × 5 = [20].",
+  "3a2bdb4416": "*Equal groups* / have the same number. | There are [3] groups of 5.",
+  "200d581c5b": "*Divide undoes multiply*. | 4 × 5 = 20, / so 20 ÷ 5 = [4].",
+  "d005f076c8": "*Divide* by 5 asks: / how many groups of 5? | [3] groups of 5. / 15 ÷ 5 = [3].",
+  "48b4b1010e": "*Divide* is / sharing equally. | 10 shared by 5 / is [2] each. / 10 ÷ 5 = [2].",
+  "98b6c89fde": "Each jump is / *1 group of 5*. | [6] jumps of 5 / make 30. / 30 ÷ 5 = [6].",
+  "0f687d338d": "Each coin is *5 dh*. / I count in 5s. | 5, 10, 15, 20, 25. / [5] coins. / 25 ÷ 5 = [5].",
+  "00dc051e7c": "*Divide undoes multiply*. | 4 × 5 = [20], / so 20 ÷ 5 = [4].",
+  "015352476e": "I count in *5s* / to 35. | 35 ÷ 5 = [7], not 6. / I circle [False].",
+  "e69f9885d8": "*Divide* by 5 asks: / how many groups of 5? | [2] groups of 5. / 10 ÷ 5 = [2].",
+  "819224edf5": "Each hand / is *5 fingers*. | [6] hands. / 30 ÷ 5 = [6].",
+  "d55b3d8a19": "*Divide* is / sharing equally. | [10] × 5 = 50, / so 50 ÷ 5 = [10]. / [10] dirhams each.",
+  "65c6769ef9": "*2 steps*: / divide, then subtract. | 25 ÷ 5 = [5]. / 5 − 2 = [3] stickers.",
+  "c5ed649fd3": "*Divide* by 5 asks: / how many groups of 5? | [4] groups of 5. / 20 ÷ 5 = [4].",
+  "1bf70aa80d": "*Divide* is / sharing equally. | 40 ÷ 5 = [8]. / [8] each.",
+  "12b89350e0": "*Divide undoes multiply*. | [9] × 5 = 45, / so 45 ÷ 5 = [9].",
+  "99236b24ea": "*Divide undoes multiply*. | 6 × 5 = [30], / so 30 ÷ 5 = [6].",
+  "2d5f6b804b": "A fact with / the *same 3 numbers* / helps. | 7 × 5 = 35, / so 35 ÷ 5 = [7]. / I circle [a].",
+  "ffc7e1e3b3": "I check each / with a *5 times fact*. | [20 ÷ 5 = 4] is true. / [50 ÷ 5 = 10] is true. / The other 2 are [false]."
+ }
+}

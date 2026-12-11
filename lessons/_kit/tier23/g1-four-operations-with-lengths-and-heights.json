@@ -1,0 +1,30 @@
+{
+ "slug": "g1-four-operations-with-lengths-and-heights",
+ "lines": {
+  "ff23323ea1": "Smaller: double 3 first (3 + 3 = 6). Then double 6.",
+  "a1dd954fb0": "Choice of 2: show only 2 lines, one long and B. Ask, which is shortest?",
+  "d61875d141": "Say it first: class counts 5, 10, 15 together, clapping. Then the student says the next number.",
+  "4cf8525d09": "Give the first step: ones 7 − 2 = 5 is written. Student does the tens: 3 − 1.",
+  "9259e0fa3a": "Prerequisite first: 5 + 3 = 8. Then say it as tens: 5 tens + 3 tens.",
+  "2ca4da4a86": "Smaller: half of 2 first, then half of 4, then half of 6.",
+  "3c0259e169": "Smaller: 2 groups of 5 first (10). Then 3 groups of 5.",
+  "0a5793b2af": "Choice of 2: add or subtract only. Read 1 word (altogether), student points to + or −.",
+  "612f46453a": "Prerequisite first: 5 + 3 = 8, so 50 + 30 = 80. Then say: both pieces together.",
+  "9a50874097": "Smaller: towers of 3 cm and 2 cm first (gap 1). Then 7 cm and 3 cm.",
+  "b06319d648": "Smaller: 2 cubes of 5 cm first (10 cm). Then 3 cubes.",
+  "2ba5074c82": "Prerequisite first: 6 + 4 = 10. Then ask, 10 − 6 is?",
+  "2708b89d48": "Smaller: half of 4 cm first (2 cm). Then half of 12 cm.",
+  "b2845d6182": "Smaller: double 4 cm first (8 cm). Then double 8 cm.",
+  "2f2ff5e096": "Smaller: 4 cm in 2 equal blocks first (2 cm each). Then 12 cm in 6 blocks.",
+  "b4b1d4dafe": "Prerequisite first: 2 + 4 = 6. Then 2 tens + 4 tens: 20 + 40.",
+  "abc3f6d13b": "Prerequisite first: double 9 is 18. Then ask, half of 18 is?",
+  "a67a1bf81e": "Give the first step: Max is 6 cm and Ann is 15 cm are written. Student finds 15 − 6.",
+  "4f7ccea9fb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "40c4518cc8": "Smaller: 5 − 3 first. Then 15 − 9: 15 − 5 = 10, 10 − 4 = 6.",
+  "80c070bb3e": "Prerequisite first: double 5 is 10. Then double 7: 5 + 5 and 2 + 2.",
+  "8816a5b508": "Choice of 2: show only add and subtract. Read the words how much longer, then 20 − 12.",
+  "86a95fb7b1": "Smaller: 2 cubes of 5 cm first (10 cm). Then 4 cubes: 5, 10, 15, 20.",
+  "27227e817d": "Give the first step: 1 m = 100 cm is written. Student does 100 − 38.",
+  "2fd8ebcabe": "Smaller: 10 − 4 first (6). Then 20 − 14."
+ }
+}

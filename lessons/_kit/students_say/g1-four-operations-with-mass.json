@@ -1,0 +1,30 @@
+{
+ "slug": "g1-four-operations-with-mass",
+ "scripts": {
+  "a160e14c31": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "307d2f230d": "*Equal* groups / have the same number. | 5 and 5 make 10. / [5] in each group.",
+  "151cedf097": "*Half* means / 2 equal parts. | 6 + 6 = 12. / Half of 12 is [6].",
+  "99bd1f473b": "Add *tens* like ones. / 4 + 3 = 7. | 4 tens + 3 tens / = [7] tens / = [70].",
+  "7e8e838d1b": "The scale counts / in *10s*. / I read the arrow. | The apple is [70] g.",
+  "358e30a21d": "*Heavier* has / more grams. | 24 is greater than 12. / [24 g] is heavier.",
+  "7740e96501": "*Tens and ones*. / 2 tens and 1 ten / is 3 tens. | 4 + 2 = 6. / 24 + 12 = [36].",
+  "0bc0b793a0": "*Total* means add. / *Difference* means subtract. | 40 + 20 = [60] g. / 40 − 20 = [20] g.",
+  "1a3fe15cd0": "*Total* means / both together. | 40 + 20 = [60]. / The total is [60] g.",
+  "6ae8cfca80": "How much heavier / is the *difference*. / I subtract. | 40 − 20 = [20]. / The car is [20] g heavier.",
+  "e3c1a93c19": "4 bags of 5 kg. / *Equal* groups. | 5, 10, 15, 20. / The bags are [20] kg.",
+  "3371cf8257": "*Total* means / both together. | 30 + 50 = [80]. / The total is [80] g.",
+  "171c4d6092": "How much lighter / is the *difference*. / I subtract. | 50 − 30 = [20]. / It is [20] g lighter.",
+  "5042a4ce43": "30 g in 5 *equal* parts. / Divide is sharing equally. | 6, 12, 18, 24, 30. / 1 part is [6] g.",
+  "b121fc538d": "*Left* means take away. / Ones, then tens. | 4 − 3 = [1]. / 6 − 2 = [4]. / 64 − 23 = [41] g.",
+  "da16df97a6": "*Total* means / both together. | 10 + 70 = [80]. / The total is [80] g.",
+  "6dee45cba2": "*Total* means add. / Ones, then tens. | 5 + 2 = [7]. / 4 + 3 = [7]. / 45 + 32 = [77] kg.",
+  "6cf83f3b67": "3 kg *lighter*: subtract. / *Total*: add. | 8 − 3 = [5] kg. / 8 + 5 = [13] kg.",
+  "422dac12d8": "*Total* means / both together. | 40 + 50 = [90]. / The total is [90] g.",
+  "01399a84e7": "6 bags of 2 kg. / *Equal* groups. | 2, 4, 6, 8, 10, 12. / It is [12] kg.",
+  "6718e90507": "How much heavier / is the *difference*. / I subtract. | 50 − 20 = [30]. / It is [30] g heavier.",
+  "9ec62eabb9": "5 bags of 2 kg. / *Equal* groups. | 2, 4, 6, 8, 10. / The bags are [10] kg.",
+  "5cf04d1593": "5 kg *heavier* / means 5 kg more. / I add. | 12 + 5 = [17]. / I circle [b].",
+  "48c7356790": "40 g in 4 *equal* parts. / Divide is sharing equally. | 10, 20, 30, 40. / 1 part is [10] g.",
+  "5515050868": "It *balances* / when both sides / are equal. | 12 + 8 = [20] kg. / 5, 10, 15, [20] kg. / It is [true]."
+ }
+}

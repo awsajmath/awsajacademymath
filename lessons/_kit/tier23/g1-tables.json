@@ -1,0 +1,29 @@
+{
+ "slug": "g1-tables",
+ "lines": {
+  "50a8c1ecc4": "Give the split: 5 is 1 and 4 is written. Student does 9 + 1, then 10 + 4.",
+  "28304e7192": "Smaller: count 1 gate first: 5 marks. Then count on 6, 7.",
+  "3225d2bf6e": "Choice of 2: show 2 equal parts and 2 unequal parts. Ask, which shows halves?",
+  "d0aaef7c3d": "Prerequisite first: 5 − 2 = 3. Then say it as tens: 5 tens − 2 tens.",
+  "2c00d5d37f": "Smaller: 1 gate and 2 marks first (7). Then 2 gates and 2 marks.",
+  "32e767e2f5": "Give the split: 8 is 4 and 4 is written. Student does 14 − 4, then 10 − 4.",
+  "1efa5e13f8": "Smaller: compare 10 and 8 first. Then 16 and 8.",
+  "ed61c8a0a4": "Smaller: cover the sheep row. Read only the cow row: 2 cows.",
+  "6f0eadd411": "Fewer: count the cows only and write 2. Then the sheep.",
+  "37da1aef91": "Fewer: do the sun row only: 5, 6, 7, 8, 9.",
+  "1d40a89e5c": "Point: student points to tennis, then slides across. Cover the other rows.",
+  "3812bb299e": "Choice of 2: football 16 or running 3. Which is greater?",
+  "14d8135c91": "Prerequisite first: 6 − 3 with 2 cube towers. Then 16 − 8.",
+  "45c81a6136": "Fewer: count the squares only and write 7. Then the triangles.",
+  "f7a2ed31ac": "Point: student points to banana, then slides across. Cover the other rows.",
+  "ab87ce6821": "Choice of 2: banana 4 or orange 9. Which is less?",
+  "a86a61efbb": "Give the first step: 7 + 4 = 11 is written. Student adds 9, then 5.",
+  "952a5555f3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "16028b249b": "Choice of 2: orange 9 or apple 7. Which is greater?",
+  "e3772ef21e": "Fewer: count the stars only and write 4. Then the circles.",
+  "fa65db120b": "Prerequisite first: 5 − 2 with 2 cube towers. Then 9 − 4.",
+  "a3d3b3ae75": "Fewer: do the red row only: 5, 6.",
+  "40b1026cf6": "Choice of 2: 9 + 4 or 9 − 4 for how many more? Then work it out.",
+  "d7c2a1a311": "Choice of 2: cat 5 or dog 12. Which is greater?"
+ }
+}

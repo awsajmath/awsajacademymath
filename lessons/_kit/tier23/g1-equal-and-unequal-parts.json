@@ -1,0 +1,30 @@
+{
+ "slug": "g1-equal-and-unequal-parts",
+ "lines": {
+  "2615f26cfb": "Give the split: 4 is 1 and 3 is written. Student does 9 + 1, then 10 + 3.",
+  "2c2090b577": "Prerequisite first: line up the starts. Then point to the end that goes further.",
+  "249cb9ac6b": "Smaller: 20 + 3 first, then 40 + 3.",
+  "d2a472df9f": "Say it first: class counts 10, 20 on the line. Student counts on to the arrow.",
+  "b106c1e668": "Pair it: show 2 plates of 3, then plates of 3 and 1. Ask, which are equal?",
+  "63d6e0d50d": "Smaller: 2 on each plate first, then this one.",
+  "f845047ae8": "Fewer: show only 2 towers, 3 and 3. Ask, equal? Then add the 5 tower.",
+  "beeb146c2d": "Choice of 2: show A and B. Ask, which has equal parts?",
+  "62e0d35319": "Smaller: 2 plates of 3 first. Then 4 plates.",
+  "ea604f9929": "Fewer: 2 parts only. Lay one on the other: does it fit? Then the 4 parts.",
+  "4612ae1829": "Fewer: compare 2 parts only, the first and the last. Ask, same size?",
+  "bbb1dc4c7c": "Smaller: share 4 into 2 groups first, then 12.",
+  "323c0de8db": "Prerequisite first: lay 1 triangle on another. Ask, does it fit? Then all 4.",
+  "81da53a791": "Pair it: show a circle in 2 equal parts, then in 3. Ask, same size?",
+  "4b1ac01b19": "Partly done: a dot shows the middle. Student draws 1 line through it.",
+  "9df4424cda": "Fewer: look at A and B only. Ask, which has parts the same size?",
+  "9685aa0005": "Point: student points to each part as the class counts. 1, 2.",
+  "9afc6e8aad": "Fewer: 2 plates of 2 first. Then 3 plates.",
+  "40b94abf0c": "Pair it: draw 1 line in the middle first. Then 1 line near the edge.",
+  "57a7434ddc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5a9fa90f80": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "bd8f4149f2": "Smaller: count a shape with 3 equal parts first, then 5.",
+  "a246b697ca": "Choice of 2: show only B and one other circle. Ask, which has parts the same size?",
+  "7bd125f766": "Fewer: compare 2 pieces only. Ask, same length?",
+  "82bd972934": "Prerequisite first: count each plate, 4 and 4. Ask, same number?"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g1-four-operations-with-lengths-and-heights",
+ "scripts": {
+  "ff23323ea1": "*Double* means / 2 of the same. | 6 + 6 = [12]. / Double 6 is [12].",
+  "a1dd954fb0": "*Shortest* means / the least length. | Line [B] is the shortest.",
+  "d61875d141": "Count in 5s: / *5 more* each time. | 5, 10, 15, [20].",
+  "4cf8525d09": "*Ones*, then *tens*. | 7 − 2 = 5. / 3 − 1 = 2. / 37 − 12 = [25].",
+  "9259e0fa3a": "Add *tens* like ones. / 5 + 3 = 8. | 5 tens + 3 tens / = [8] tens / = [80].",
+  "2ca4da4a86": "*Half* means / 2 equal parts. | 3 and 3 make 6. / Half of 6 is [3].",
+  "3c0259e169": "3 groups of 5. / *Multiply* is equal groups. | 5, 10, 15. / 3 × 5 = [15].",
+  "0a5793b2af": "*Altogether* means add. / How much longer / means subtract. | It says altogether, / so I [add]. / 50 + 30 = [80] cm.",
+  "612f46453a": "The pieces are *parts*. / The whole is / both together. | It says the whole, / so I add. / 50 + 30 = [80] cm.",
+  "9a50874097": "How much taller / means *subtract*. / I find the gap. | 7 − 3 = [4]. / A is [4] cm taller.",
+  "b06319d648": "3 cubes of 5 cm. / *Equal* lengths. | 5, 10, 15. / The tower is [15] cm.",
+  "2ba5074c82": "How much longer / means *subtract*. / I find the gap. | 10 − 6 = [4]. / A is [4] cm longer.",
+  "2708b89d48": "*Half* means / 2 equal parts. | 6 and 6 make 12. / Half of 12 cm / is [6] cm.",
+  "b2845d6182": "*Double* means / 2 of the same. | 8 + 8 = [16]. / Double 8 cm / is [16] cm.",
+  "2f2ff5e096": "12 cm in 6 *equal* blocks. / Divide is sharing equally. | 12 ÷ 6 = [2]. / Each block is [2] cm.",
+  "b4b1d4dafe": "*Altogether* means add. | 20 + 40 = [60]. / The rope is [60] cm.",
+  "abc3f6d13b": "*Half* means / 2 equal parts. | 9 and 9 make 18. / Half of 18 cm / is [9] cm.",
+  "a67a1bf81e": "*Half* of 12 is 6. / 3 cm taller: add. / Difference: subtract. | Max is [6] cm. / Ann is [15] cm. / 15 − 6 = [9] cm.",
+  "4f7ccea9fb": "*Altogether* means add. | 45 + 30 = [75]. / It is [75] cm.",
+  "40c4518cc8": "*Difference* means / subtract. | 15 − 9 = [6]. / The difference is [6] cm.",
+  "80c070bb3e": "*Double* means / 2 of the same. | 7 + 7 = [14]. / Double 7 cm / is [14] cm.",
+  "8816a5b508": "How much longer / means *subtract*. | I circle [subtract]. / 20 − 12 = [8] cm.",
+  "86a95fb7b1": "4 cubes of 5 cm. / *Equal* lengths. | 5, 10, 15, 20. / It is [true].",
+  "27227e817d": "*1 m is 100 cm*. / The whole is 100. | 100 − 38 = [62]. / The other is [62] cm.",
+  "2fd8ebcabe": "How much taller / means *subtract*. | 20 − 14 = [6]. / A is [6] cm taller."
+ }
+}

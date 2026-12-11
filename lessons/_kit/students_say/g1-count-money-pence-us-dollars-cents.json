@@ -1,0 +1,29 @@
+{
+ "slug": "g1-count-money-pence-us-dollars-cents",
+ "scripts": {
+  "645056694c": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "f92dfbd7d5": "Count in *10s*: / the tens go up 1. | 10, 20, 30, / [40], [50].",
+  "a8e14cf7f7": "4 *equal parts*. / 3 parts are shaded. | [3 fourths] are shaded.",
+  "17cf9d4da3": "Add *tens* like ones. / 2 + 1 = 3. | 2 tens + 1 ten / = [3] tens / = [30].",
+  "57c6b45e8d": "Count in *5s*: / add 5 each time. | 5, 10, 15, / [20].",
+  "08fd812336": "The number on the coin / is its *value*. | The coin is [10 dh].",
+  "7a53dd57d7": "Count in *2s*: / add 2 each time. | 2, 4, 6, / [8].",
+  "f6a8813846": "I count the *value*, / not the coins. / I start with the greatest. | 10, 20, 30, [35]. / There is [35 dh].",
+  "2a000f315f": "Each coin is *10 dh*. / I count in 10s. | 10, 20, 30, [40]. / There is [40 dh].",
+  "fed2c5afff": "I count the *value*. / I start with / the greatest. | 10, 20, 30, / [35], [36]. / There is [36 dh].",
+  "a6ee1f6111": "Each coin is *5 dh*. / I count in 5s. | 5, 10, 15, / [20], [25], [30]. / There is [30 dh].",
+  "b9d233c77b": "I count the *value*. / I start with / the greatest. | 50, [75], / [85], [86]. / There is [86 dh].",
+  "468e542f2d": "I count the *value*. / 25 and 25 make 50. | 50, [60], / [65], [66]. / There is [66 dh].",
+  "8f69a8a32f": "More coins / is not *more money*. / I count the value. | A is [30 dh]. / B is [35 dh]. / It is [false].",
+  "3741760abe": "Each coin is *10 dh*. / I count in 10s. | 10, 20, 30, / [40], [50]. / There is [50 dh].",
+  "8217c131d2": "Each coin is *5 dh*. / I count in 5s. | 5, 10, 15, [20]. / There is [20 dh].",
+  "5c46f133ce": "The number on the coin / is its *value*. | 25 is the greatest. / I circle [25 dh].",
+  "6bf73f5378": "I count the *value*. / I start with / the greatest. | 25, [35], / [45], [46]. / There is [46 dh].",
+  "f2e39a147f": "I count the *value*. / I start with / the greatest. | 50, [75], [85], / [90], [95], [96]. / There is [96 dh].",
+  "34a7080317": "*Ones* under ones, / tens under tens. / I exchange 10 ones for 1 ten. | 5 + 6 = [11] ones. / 2 + 3 + 1 = [6]. / The total is [61 dh].",
+  "3121ce2a3a": "Same number of coins / is not *same money*. / I count the value. | Sara has [40 dh]. / Omar has [41 dh]. / [Omar] has more.",
+  "50d872acfe": "I count the *value*. / I start with / the greatest. | 25, [35], [45], / [50], [51]. / There is [51 dh].",
+  "7b81eda065": "I count the *value*, / then add / the new coin. | 10, 20, 30, [55]. / 55 + 5 = [60]. / Noor has [60 dh].",
+  "cef9178081": "The number is the *value*, / not the size. | 25 is greater than 5. / I circle [25 dh]."
+ }
+}

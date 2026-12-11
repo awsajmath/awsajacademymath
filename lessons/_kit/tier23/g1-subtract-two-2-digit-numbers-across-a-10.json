@@ -1,0 +1,29 @@
+{
+ "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+ "lines": {
+  "6a1540864c": "Give the split: 5 is 1 and 4 is written. Student does 11 − 1, then 10 − 4.",
+  "3e7f801c56": "Choice of 2: 58 or 85 first. Compare the tens. Then add 80.",
+  "5decd4af52": "Smaller: 5 + 10 first. Then 25 + 10.",
+  "f29e40ae00": "Smaller: 24 − 10 first. Then 74 − 10. Ask, what changed?",
+  "5d6f22e861": "Smaller: 11 − 1 first, then 13 − 3.",
+  "2f292300ff": "Prerequisite first: count 5 cubes, then 10 cubes. Then say 10 ones make 1 ten.",
+  "ed37b58de6": "Give the split: 6 is 5 and 1 is written. Student does 15 − 5, then 10 − 1.",
+  "54da0c51c3": "Say it first: student says the stem with you before any taking away.",
+  "7e6e7c789a": "Prerequisite first: 14 − 5 alone. Then show 34 as 2 tens and 14 ones.",
+  "327b8a67d4": "Give the first step: 43 is shown as 3 tens and 13 ones. Student does 13 − 6, then 3 − 1.",
+  "ff0f9f628e": "Fewer: do 56 − 32 only. Ask, can 6 take away 2?",
+  "d3f9fb3532": "Give the first step: 62 is shown as 5 tens and 12 ones. Student does 12 − 7, then 5 − 3.",
+  "a293bfec7b": "Smaller: 20 − 6 first. Then 80 − 46.",
+  "abd8c9a0c2": "Smaller: 16 counters, 9 are blue. How many are orange? Then 56 and 29.",
+  "3b548ff782": "Prerequisite first: 1 ten is 10 ones. Then count 2 tens and 11 ones.",
+  "5220f073be": "Give the first step: 64 is shown as 5 tens and 14 ones. Student does 14 − 8, then 5 − 1.",
+  "794d96cc76": "Smaller: the difference between 14 and 7 first. Then 94 and 37.",
+  "0688ec0dd8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f576f715c5": "Give the first step: 52 is drawn as 4 tens and 12 ones. Student does 12 − 7, then 4 − 2.",
+  "e476d63267": "Prerequisite first: 13 − 7 alone. Then 33 − 17.",
+  "920826b807": "Smaller: 13 − 6 first. Then 53 − 46.",
+  "b0e605ffce": "Partly done: 28 + 46 = 74 is written. Student writes the other 2 facts.",
+  "6a0bdc7da0": "Smaller: 15 − 9 first. Then 65 − 29. Ask, why exchange?",
+  "6b3f0b749f": "Fewer: do step 1 only, 33 + 19. Then 33 − 19."
+ }
+}

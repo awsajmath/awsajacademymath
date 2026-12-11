@@ -1,0 +1,29 @@
+{
+ "slug": "g1-the-2-times-table",
+ "lines": {
+  "c7183d49a0": "Give the split: 5 is 4 and 1 is written. Student does 6 + 4, then 10 + 1.",
+  "6f580cd21f": "Choice of 2: show only the triangle and the circle. Ask, which has 3 sides?",
+  "2e74fd7eb1": "Choice of 2: line up the 2 starts first. Ask, which goes further?",
+  "588b929f95": "Prerequisite first: 5 tens + 1 ten = 6 tens. Then 58 + 10.",
+  "856a5068be": "Smaller: count in 2s to 4 first, then to 8.",
+  "52c399b0f2": "Smaller: 2 plates of 2 first, then 4 plates.",
+  "a42988f92e": "Smaller: 2 + 2 is 2 × 2 first. Then 2 + 2 + 2.",
+  "15733c5f21": "Say it first: 2, 4, 6, 8, 10 together. Then 2 × 2 and 5 × 2 as groups of 2.",
+  "75a704b970": "Smaller: 2 groups of 2 first, 2 × 2 = 4. Then 3 × 2.",
+  "93a1205322": "Smaller: cover all but 2 columns, 2 × 2 = 4. Then all 4 columns.",
+  "3395f3b56c": "Smaller: 3 pairs first, 3 × 2 = 6. Then 7 pairs.",
+  "f93f9342ce": "Partly done: 6 and 8 are written. Student fills 10, 14, 16.",
+  "93fff4c4ed": "Smaller: cover all but 2 columns, 2 × 2 = 4. Then 5 columns.",
+  "0387ad3a57": "Smaller: how many 2s make 6? Then 18.",
+  "d29370ed30": "Smaller: 2 plates first, 2 × 2 = 4. Then 5 plates.",
+  "440a7d53a3": "Prerequisite first: 5 × 2 = 10. Then 10 × 2 is 10 + 10.",
+  "ed910e720f": "Smaller: Omar has 3, Sara has 2 times as many: 3 + 3 = 6. Then 8.",
+  "14d2dad14c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a43bd0c0d6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1d226fa737": "Smaller: 2 columns of 2 first, 2 × 2 = 4. Then 3 columns.",
+  "321c88a97d": "Give the fact: 5 × 2 = 10 is written. Student counts on 3 more 2s: 12, 14, 16.",
+  "dfddf1ad57": "Smaller: how many 2s make 4? Then 8.",
+  "be02cb5e43": "Pattern first: say 2, 4 ... 20 together. Then check 7 and 12 only.",
+  "b094e90ac5": "Smaller: is 3 × 2 odd or even? Build 3 pairs. Then 11 × 2."
+ }
+}

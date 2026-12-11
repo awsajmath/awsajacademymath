@@ -1,0 +1,30 @@
+{
+ "slug": "g1-count-objects-to-100-by-making-10s",
+ "scripts": {
+  "97369db735": "10 and some ones / is a *teen number*. | 10 + 4 = [14].",
+  "b869e774d4": "Each step is / *1 more ten*. | 20, 30, [40].",
+  "fd07568e35": "6 needs 4 / to *make 10*. | 6 + [4] = 10.",
+  "5e41966614": "A full ten frame / is *1 ten*. | 1 ten and 3 ones / is [13].",
+  "a61c7e7c9b": "Each step is / *1 more ten*. | 10, 20, 30, 40, [50].",
+  "48d098defe": "A full ten frame / is *1 ten*. | 10 and 4 more / is [14].",
+  "113cd79fcf": "*3 tens* is / 3 groups of 10. | 10, 20, 30. / 3 tens = [30].",
+  "ed188b6219": "A group of 10 / is *1 ten*. / Count tens, then ones. | 4 groups of 10 / and 3 more / is [43].",
+  "9034b4b4ef": "Count the bundles / in *tens*, / then count on the ones. | 3 groups of 10 / and 6 more / is [36].",
+  "700c92ea38": "I *circle groups* / of 10. | [2] groups of 10 / and [3] more / is [23].",
+  "04ea3c8a84": "Count the groups / in *tens*. | 4 groups of 10 / and 7 more / is [47].",
+  "2ee65c6bca": "Count the groups / in *tens*. | [4] groups of 10 / and [5] more / is [45].",
+  "f0d41b2856": "A full row / is *1 ten*. | 4 full rows / and 8 more / is [48].",
+  "490b14407b": "Count the *bundles* first, / then the ones. | 40 and 2 more / is [42], not 24. / I circle [No].",
+  "49ea527a77": "Count the groups / in *tens*. | [2] groups of 10 / and [7] more / is [27].",
+  "fce6264677": "Count the groups / in *tens*. | [6] groups of 10 / and [1] more / is [61].",
+  "b5f594af0c": "Count the groups / in *tens*. | [5] groups of 10 / and [1] more / is [51].",
+  "a51a282433": "Count the groups / in *tens*. | 5 groups of 10 / and 4 more / is [54].",
+  "8fd456997a": "A full row / is *1 ten*. | 3 full rows / and 5 more / is [35].",
+  "967f4a2739": "I *circle groups* / of 10. | [3] groups of 10 / and [2] more / is [32].",
+  "e2a2cff5ce": "1 bag is / *a group of 10*. | 6 groups of 10 / and 4 more / is [64] dates.",
+  "451a6e7cdb": "A full row / is *1 ten*. | 4 full rows / and 6 more / is [46].",
+  "bd523b1533": "10 more is / *1 more group* of 10. / 9 and 1 make 10 groups. | 10 groups of 10 / is [100], not 910. / I circle [No].",
+  "fbc9848ee7": "I count in *tens*. | 5 tens and 3 is 53: [True]. / 8 groups of 10 / is [80]: [False].",
+  "cea4a4a6f4": "A full row / is *1 ten*. | 6 rows and 7 more / is [67]. / I circle [b]."
+ }
+}

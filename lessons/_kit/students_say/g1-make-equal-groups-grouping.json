@@ -1,0 +1,29 @@
+{
+ "slug": "g1-make-equal-groups-grouping",
+ "scripts": {
+  "b7176532cc": "8 and 8 is a *double*. / 8 needs 2 / to make 10. | 8 + 2 = 10. / 10 + 6 = [16]. / So 8 + 8 = [16].",
+  "b4bc8d52db": "Each step / adds *5 more*. | 5, 10, 15, / then [20], [25].",
+  "acca0cd7e6": "The digit's *place* / gives its value. | 3 tens is 30. / 6 ones is 6. / The number is [36].",
+  "f4e546ebc5": "Subtract *tens* like ones. / 4 − 2 = 2. | 4 tens − 2 tens / = [2] tens. / 40 − 20 = [20].",
+  "ba6097c976": "*Equal groups* have / the same number in each. | 3, 2, 3. / The groups are equal: [no].",
+  "ff18c2019e": "Each step / adds *2*. | 2, 4, 6, / then [8].",
+  "5eb550f085": "I count / the *groups*. | There are [3] groups / of 2.",
+  "f43c377769": "I know how many / go *in each* group. / I count the groups. | 15 in groups of 3 / is [5] groups. / 15 ÷ 3 = [5].",
+  "29763126a2": "*2 on each* plate. / I count the plates. | There are [5] plates. / 10 ÷ 2 = [5].",
+  "352eed1512": "Each *jump of 10* / is 1 group of 10. | 10, 20, 30. / [3] jumps. / 30 ÷ 10 = [3].",
+  "783bd0a36b": "I circle *3* at a time / until none are left. | 3, 6, 9, 12, 15. / There are [5] groups. / 15 ÷ 3 = [5].",
+  "0c9fb033f4": "I circle *5* at a time / until none are left. | 5, 10, 15, 20. / There are [4] groups. / 20 ÷ 5 = [4].",
+  "6a4c0f80d5": "Each *jump of 5* / is 1 group of 5. | [6] jumps reach 30. / 30 ÷ 5 = [6].",
+  "2bb6bf7c44": "40 makes *equal groups* / of many sizes. | [No]. 40 makes groups / of [2], [5], [8] / and [20] too.",
+  "78c7ea687b": "I circle *2* at a time / until none are left. | 12 in groups of 2 / is [6] groups.",
+  "9c3888d8fb": "I count / the *groups* of 4. | 4, 8, 12. / 12 ÷ 4 = [3].",
+  "dc51159559": "Each *jump of 2* / is 1 group of 2. | [10] jumps reach 20. / 20 ÷ 2 = [10].",
+  "6e989ec7ea": "I count in *10s* to 50. / I count the groups. | 10, 20, 30, 40, 50. / 5 groups of 10 make 50. / It is [true].",
+  "dc71f222a1": "*2 on each* plate. / I count the plates. | There are [6] plates. / 12 ÷ 2 = [6].",
+  "50c9a762fd": "I circle *3* at a time / until none are left. | 18 in groups of 3 / is [6] groups. / 18 ÷ 3 = [6].",
+  "d7caa74a64": "*2 in each* pot. / I count in 2s to 24. | There are [12] pots. / 24 ÷ 2 = [12].",
+  "da4ecc9cb6": "I count in *5s* to 35. / I count the 5s. | 5, 10, 15, 20, 25, 30, 35. / [7] groups. / I circle [b].",
+  "271e42adc4": "First the *total*. / Then groups of 5. | 10 + 10 = [20]. / 20 ÷ 5 = [4]. / He makes [4] towers.",
+  "71e419bbe6": "I count in *4s* to 20. / I count the 4s. | 4, 8, 12, 16, 20. / There are [5] groups. / 20 ÷ 4 = [5]."
+ }
+}

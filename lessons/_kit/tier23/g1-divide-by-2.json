@@ -1,0 +1,28 @@
+{
+ "slug": "g1-divide-by-2",
+ "lines": {
+  "e9b9b477f4": "Smaller: 2 groups of 2 first (4). Then 5 groups of 2.",
+  "3ccfd5f2c9": "Say it first: count 2, 4, 6 together. Student says the next number.",
+  "4620d0886b": "Give the split: 7 is 2 and 5 is written. Student makes 10, then adds 5.",
+  "86fc95e7f5": "Prerequisite first: 4 + 2 = 6. Then say it as tens: 4 tens + 2 tens. The ones stay 3.",
+  "a8f44c78ee": "Say it first: count 0, 2, 4 together. Student says the next number.",
+  "60d5b276d6": "Smaller: 3 groups of 2 first (6). Then 6 groups of 2.",
+  "640dab0cb2": "Point: point to one ring and count 2. Then ask, does every ring have 2?",
+  "13b34d5b60": "Smaller: 4 ÷ 2 first: 2 groups of 2. Then 8 ÷ 2.",
+  "14efe4c18c": "Smaller: 4 apples in bags of 2 first (2 bags). Then 8.",
+  "a91e91b547": "Smaller: share 4 into 2 teams first (2 each). Then 6.",
+  "99b446ee04": "Smaller: jumps of 2 to 6 first (3 jumps). Then to 12.",
+  "815760fd96": "Smaller: 6 in groups of 2 first (3 groups). Then 14.",
+  "d04f26d45d": "Give the fact: 2 × 5 = 10 is written. Student says 10 ÷ 2.",
+  "11ba134e4e": "Smaller: 3 rings of 2 first (6 ÷ 2 = 3). Then 6 rings.",
+  "5770c0bb85": "Give the fact: 8 × 2 = 16 is written. Student says 16 ÷ 2.",
+  "118ac27f40": "Prerequisite first: count 9 jumps of 2 to 18. Then ask, is Tiny right?",
+  "99baa5512d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c9709c69f5": "Smaller: share 4 onto 2 plates first (2 each). Then 10.",
+  "8bb14e1de6": "Pattern first: 2 ÷ 2 = 1, 4 ÷ 2 = 2. Then 6 ÷ 2.",
+  "441246ce30": "Smaller: jumps of 2 to 8 first (4 jumps). Then to 18.",
+  "d812ba9dca": "Fewer: check 10 ÷ 2 = 5 only. Then 14 ÷ 2 = 6.",
+  "4333df6812": "Fewer: do step 1 only, 10 + 6 = 16. Then 16 ÷ 2.",
+  "18dec9e57b": "Choice of 2: grouping or sharing? Ask, are there 2 plates?"
+ }
+}

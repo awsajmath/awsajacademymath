@@ -1,0 +1,29 @@
+{
+ "slug": "g1-make-a-pound",
+ "scripts": {
+  "9a4a9cbb4a": "7 and 3 *make 10*. | 7 + 3 = [10].",
+  "d50218ee62": "Each step adds *1 ten*. | 40, 50, 60, / then [70], [80].",
+  "85a275805b": "I count the *value* / of each coin. / Greatest first. | 10, 20, 25, 26. / There is [26] dh.",
+  "c15077d995": "3 and 7 make 10, / so 3 tens and 7 tens / make *10 tens*, 100. | 3 + 7 = 10. / So 30 + [70] = 100.",
+  "c39e3b8da8": "6 and 4 *make 10*. | 6 + [4] = 10.",
+  "28e04c3f09": "6 and 4 make 10, / so 6 tens and 4 tens / make *10 tens*, 100. | 6 + 4 = 10. / So 60 + [40] = 100.",
+  "5331855d2d": "I count the *value*. / Greatest coin first. | 25, 35, 45. / There is [45] dh.",
+  "8be3fd5141": "100 dh is *equal to* / QR 1. | 50 + 50 = [100] dh. / It is [equal to] QR 1.",
+  "71a5feeb70": "Each coin is 10 dh. / I count in *10s*. | 10 coins make [100] dh. / [Yes], it makes QR 1.",
+  "0a5aac7097": "I count on / to the *next ten* first, / then in tens. | 32 + 8 = 40. / 40 + 60 = 100. / She needs [68] dh.",
+  "1b47fb8e86": "I count in *25s* / to 100. | 25, 50, 75, 100. / [4] coins make QR 1.",
+  "8fc1b3ddfd": "7 and 3 make 10, / so 70 and 30 / *make 100*. | 70 + [30] = 100. / I need [30] dh more.",
+  "29e097e297": "I count on / to the *next ten* first, / then in tens. | 56 + 4 = 60. / 60 + 40 = 100. / I need [44] dh.",
+  "4026f44379": "100 dh is *equal to* / QR 1. | 50 + 25 = [75]. / 75 + 25 = [100]. / It is [true].",
+  "45604ad481": "I count in *50s* / to 100. | 50, 100. / [2] coins make QR 1.",
+  "3efa55f31d": "2 and 8 make 10, / so 20 and 80 / *make 100*. | 20 + [80] = 100.",
+  "64b9563c82": "I count on / to the *next ten* first, / then in tens. | 45 + 5 = 50. / 50 + 50 = 100. / I need [55] dh.",
+  "b0f610592c": "I try the *greatest coin* / first: 50. / 25 and 25 make 50. | [50] dh, [25] dh / and [25] dh / make 100 dh.",
+  "ddd099216e": "Each coin is 10 dh. / I count in *10s*. | [10] coins / make QR 1.",
+  "9015a8b7a4": "I count on / to the *next ten* first, / then in tens. | 58 + 2 = 60. / 60 + 40 = 100. / He needs [42] dh.",
+  "98d5db3e4a": "I count the *value*. / Greatest coin first. | 25, 50, 75, / 85, 95, 100. / There is [100] dh.",
+  "ca3cfc9489": "I *add* each set. / Only one makes 100. | 50 + 25 + 25 = [100]. / I circle [b].",
+  "5a5ffb45ae": "I count on / to the *next ten* first, / then in tens. | 64 + 6 = 70. / 70 + 30 = 100. / He needs [36] dh.",
+  "984ce0909c": "2 balls cost *200* dh. / 57 needs 43 to make 100. / Then 100 more. | 57 + [43] = 100. / 43 + 100 = [143]. / He needs [143] dh."
+ }
+}

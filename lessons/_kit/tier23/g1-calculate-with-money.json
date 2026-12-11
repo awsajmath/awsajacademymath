@@ -1,0 +1,29 @@
+{
+ "slug": "g1-calculate-with-money",
+ "lines": {
+  "b83beaff59": "Give the split: 5 is 2 and 3 is written. Student does 8 + 2, then 10 + 3.",
+  "813bdee6dd": "Pattern first: say 2, 4, 6 with claps. Then 4, 6, 8, and the next.",
+  "bd7ce5999e": "Smaller: 2 tens and 1 one first (21). Say tens, then ones. Then 43.",
+  "ef2e464a59": "Prerequisite first: count in 10s to 100 aloud. Then count the marks to the arrow.",
+  "14fb64361b": "Smaller: 10 dh and 5 dh first (15). Then add the 1 dh coin.",
+  "f871edca72": "Smaller: QR 5 and QR 1 first (QR 6). Then QR 5 and QR 2.",
+  "00b7a9f286": "Prerequisite first: compare the numbers 25 and 10 with no coins. Then circle the coin.",
+  "e971dab8b4": "Say it first: point and say price, total, difference. Then QR 5 + QR 1.",
+  "f25c2c7aa5": "Smaller: QR 2 + QR 1 first. Then QR 5 + QR 2.",
+  "ecb3831249": "Fewer: count Sara only (30 dh), then Omar (22 dh). Ask, who has more?",
+  "8dd8a3c095": "Prerequisite first: 10 + 5 = 15 with no money. Then QR 10 + QR 5.",
+  "5b8edc1ffe": "Give the first step: 20 + 10 = 30 is written. Student adds the 5.",
+  "4f030289b7": "Prerequisite first: 5 − 2 = 3. Then 5 tens − 2 tens: 50 − 20.",
+  "5eb5a27e73": "Give the first step: cap QR 5 is chosen. Student adds one more price and checks, 9 or less?",
+  "1e28073d8e": "Smaller: QR 3 + QR 1 first. Then QR 3 + QR 4.",
+  "6b6da2dd1c": "Smaller: 25 dh and 10 dh first (35). Then add the 5 dh coin.",
+  "818776381a": "Fewer: count Ali only (QR 15), then Lina (QR 13). Ask, who has more?",
+  "0ea678f30a": "Give the first step: 20 + 15 = 35 is written. Student finds 50 − 35.",
+  "962912098c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b41622eab8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e65d53658d": "Give the first step: ones 5 + 3 = 8 is written. Student adds the tens.",
+  "38c6f27312": "Choice of 2: show only QR 9 and QR 63. Do 6 + 3 first.",
+  "59938684af": "Prerequisite first: 5 + 5 = 10 and 20 + 20 = 40. Then 25 + 25.",
+  "9048f88ff8": "Partly done: pencil QR 1 and book QR 4 are chosen. Student adds one more and checks, 10 or less?"
+ }
+}

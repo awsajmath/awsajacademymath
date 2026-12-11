@@ -1,0 +1,29 @@
+{
+ "slug": "g1-draw-2d-shapes",
+ "scripts": {
+  "5ce965e2e7": "7 and 3 *make 10*. | 10 − 3 = [7].",
+  "515c314f5a": "1 hour later, / the *short hand* / moves to the next number. | 1 hour after 5 o'clock / is [6] o'clock.",
+  "991d6d4f81": "Put them *in order*. / Tallest to shortest. | Ali, Omar, Sara. / [Sara] is the shortest.",
+  "5766f44ee3": "Compare the *tens* first, / then the ones. | [14], [40], [41].",
+  "300c26d646": "A turned square / is *still a square*. | I circle [Yes].",
+  "f99940fb02": "I count / the *sides*. | A hexagon has / [6] sides.",
+  "e042374f8d": "A *vertex* is where / 2 sides meet. | A triangle has / [3] vertices.",
+  "fc1ebdb7a4": "A *side* is straight. / 2 sides meet / at a *vertex*. | A rectangle has / [4] sides and [4] vertices.",
+  "0131ac8fe9": "A *rectangle* has / 2 long sides / and 2 short sides. | It has [4] sides / and [4] vertices.",
+  "08f65a2eed": "Big or small, / a *triangle* has / 3 straight sides. | Each has [3] sides / and [3] vertices.",
+  "cf76d3d086": "A *hexagon* has / 6 straight sides. | It has [6] sides / and [6] vertices.",
+  "27677f0ab7": "Sides must be *straight*. | The sides are not straight. / I circle [No].",
+  "2b865e2572": "*4 vertices* / means 4 sides. | It has [4] sides. / It is not a square.",
+  "6c74096b5c": "A triangle has / *3 sides*. | I can see 4 sides. / I circle [No].",
+  "fc55e92855": "A *square* has / 4 equal sides. | It has [4] sides / and [4] vertices.",
+  "00eecda6f6": "Big or small, / a *square* has / 4 equal sides. | Each square has / [4] equal sides.",
+  "7621252f4e": "*8 vertices* / means 8 sides. | It is an [octagon].",
+  "8023bac480": "*5 sides* / means 5 vertices. | It is a [pentagon].",
+  "76281ef99d": "A *rectangle* has / 2 long sides / and 2 short sides. | It has [4] sides / and [4] vertices.",
+  "64cf6adeb2": "Tall or thin, / a *triangle* has / 3 straight sides. | It has [3] sides / and [3] vertices.",
+  "c1ade78d2d": "Any shape with / 6 straight sides / is a *hexagon*. | Each has [6] sides / and [6] vertices.",
+  "62ed8856ef": "I read *one sentence*, / then I draw. | Rectangle in the [middle]. / Triangle [above]. / Square [below].",
+  "2fb261583f": "The *same shape* / can be drawn twice. | I circle [Yes].",
+  "8874b1dca7": "A triangle has / *3 sides*. | It has [4] sides. / I circle [No]."
+ }
+}

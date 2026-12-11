@@ -1,0 +1,29 @@
+{
+ "slug": "g1-calculate-with-money",
+ "scripts": {
+  "b83beaff59": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "813bdee6dd": "I count in *2s*. / Each number is 2 more. | 4, 6, 8, [10].",
+  "bd7ce5999e": "4 tens is 40. / 3 ones is 3. / The *tens* come first. | 4 tens and 3 ones / is [43].",
+  "ef2e464a59": "The line counts / in *10s*. | 0, 10, 20, / 30, 40, 50, [60]. / The arrow is on [60].",
+  "14fb64361b": "I count the *value*. / I start with / the greatest coin. | 10, 15, [16]. / There are [16] dirhams.",
+  "f871edca72": "I count the *value*. / I start at 5. | 5, then 6, 7. / 5 + 2 = 7. / I have [QR 7].",
+  "00b7a9f286": "The number is the *value*, / not the size. | 25 is greater than 10. / I circle [25 dh].",
+  "e971dab8b4": "The *total* is / the prices added together. | QR 5 + QR 2 / = [QR 7]. / The total is [QR 7].",
+  "f25c2c7aa5": "I *add* the prices / to find the total. | 5, then 6, 7. / 5 + 2 = [7]. / The total is [QR 7].",
+  "ecb3831249": "More coins / is not *more money*. / I count the value. | Sara [30] dh. / Omar [22] dh. / 30 − 22 = [8].",
+  "8dd8a3c095": "I *add* the prices. / 10 and 5 is 15. | QR 10 + QR 5 / = [QR 15].",
+  "5b8edc1ffe": "I add the *tens*, / then the ones. | 20 + 10 = 30. / 30 + 5 = [35]. / The total is [35 dh].",
+  "4f030289b7": "*Left* means / take away. | 50 − 20 = [30]. / Huda has [30 dh] left.",
+  "5eb5a27e73": "I add 2 prices. / The total is / *9 or less*. | Cap and pencil: / 5 + 2 = [7]. / [QR 7] is 9 or less.",
+  "1e28073d8e": "I *add* the prices / to find the total. | QR 3 + QR 4 / = [QR 7].",
+  "6b6da2dd1c": "I count the *value*. / I start with / the greatest coin. | 25, 35, [40]. / There are [40] dirhams.",
+  "818776381a": "More notes / is not *more money*. / I count the value. | Ali [QR 15]. / Lina [QR 13]. / 15 − 13 = [2].",
+  "0ea678f30a": "*Add* the prices. / Then take the total / away from 50. | 20 + 15 = [35]. / 50 − 35 = [15]. / [15 dh] is left.",
+  "962912098c": "I *add* the prices / to find the total. | QR 4 + QR 5 / = [QR 9].",
+  "b41622eab8": "I *count up* / from 22 to 30. | 30 − 22 = [8]. / [8 dh] more.",
+  "e65d53658d": "*Ones under ones*, / tens under tens. | 5 + 3 = [8]. / 2 + 1 = [3]. / 25 + 13 = [38 dh].",
+  "38c6f27312": "I *add* the prices. / I do not join the digits. | 6 + 3 = [9]. / I circle [QR 9].",
+  "59938684af": "I add tens, / then *ones*. | 20 + 20 = 40. / 5 + 5 = 10. / 25 + 25 = [50], [true].",
+  "9048f88ff8": "I add 3 prices. / The total is / *10 or less*. | Pencil, book, ball: / 1 + 4 + 3 = [8]. / [QR 8] is 10 or less."
+ }
+}
