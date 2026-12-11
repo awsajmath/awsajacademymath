@@ -2976,6 +2976,8 @@
           if (!nlMisfit(d2) || (wp.blank === 'b' && /lands on/.test(nlMisfit(d2)))) { model = m2; it.data = d2; S.rebuilt = S.rebuilt || {}; S.rebuilt[it.q] = bad; bad = ''; } } }
       if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
     try { shown(it, src, text, ans, shownText, shownAns); } catch (e) { }
+    try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
+      if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
     try { src.why = whyFit(it, whyOf(it.data)); if (src.steps.some(x => /\bwhy\?/i.test(x.text || ''))) src.why = null;   // the lesson asks its own Why
@@ -3073,6 +3075,33 @@
     if (!idea) return 'Why? Point to the step that found the answer.';
     if (L && !L.ask && !L.look) { L.ask = q; L.look = { right: '“' + idea + '”', mistake: '' }; }
     return 'Why? ' + q + ' ' + idea;
+  }
+  /* safety (Tim, 11 Dec, "Safety fix, then bars"): a Steps picture never shows a number that is not on the card, in the
+     answer or worked out in a step (8.5 on a remainder problem, 1,357.75 on "do not divide", 0.2 on a times table).
+     picBad(it) lists the numbers a picture draws that none of those give; the run then keeps the card's own picture and
+     the words. Number lines, columns, objects, patterns and rounding check themselves (their own guards). */
+  const GUARD_SKIP = /^(hops|column|pic|seq|round|words|coins)$/;   // coins: their count-on totals are checked in the coins round
+  function picBad(it, text, ans) {
+    const d = it.data; if (!d || !d.plan || !d.model) return [];
+    const m = d.model, kinds = m.kind === 'parts' ? m.parts.map(x => x && (x.vis || x.kind)) : [m.kind];
+    if (!kinds.length || kinds.every(k => !k || GUARD_SKIP.test(k)) || m.dec || m.atoms) return [];
+    const src = d.src, ok = new Set();
+    const add = t => nums(String(t || '').replace(/(\d)\s*[⁄\/]\s*(\d)/g, '$1 $2')).forEach(x => ok.add(Math.round(x * 1000) / 1000));
+    [text, ans, src.prompt, src.answer, src.goal, src.why, it.text].forEach(add);
+    src.steps.forEach(x => { add(x.text); add(x.change); add(x.say); });
+    const fixed = kinds.includes('clock') ? 12 : kinds.some(k => /^(count|groups|b10|tally|grid|plane|shape|split|coins|rcgrid|bar|amount)$/.test(k || '')) ? 10 : 1;   // counting labels and faces
+    // also fine: a skip count of a card number up to the card's largest (5, 10, 15 under groups of 5), a digit of a card
+    // number (a place value chart's 3, 5, 2 for 352), clock minutes, and the tens a count's rows add up to
+    const okL = [...ok], small = okL.filter(x => Number.isInteger(x) && x > 0 && x <= 100), top = Math.max(0, ...okL, ...small.flatMap(a => small.map(b => a * b))), digs = new Set(okL.flatMap(x => String(x).replace(/\D/g, '').split('').map(Number)));
+    const fine = r => Number.isInteger(r) && (digs.has(r) || (kinds.includes('clock') && r <= 60 && r % 5 === 0) || (kinds.includes('count') && r % 10 === 0 && r <= 100) || (kinds.some(k => /^(grid|plane)$/.test(k || '')) && r <= 20) ||
+      (r <= top && okL.some(a => Number.isInteger(a) && a > 1 && r % a === 0 && r / a <= 12)));
+    const bad = new Set();
+    for (let k = 0; k < d.plan.M; k++) {
+      let svg = ''; try { svg = picsAt(d.plan, k, d.plan.M).filter(x => !GUARD_SKIP.test(String(((d.model.kind === 'parts' ? d.model.parts[x.i] : d.model) || {}).vis || ''))).map(x => x.svg).join(''); } catch (e) { return []; }
+      (svg.match(/<text[^>]*>[\s\S]*?<\/text>/g) || []).forEach(t => { const v = t.replace(/<[^>]+>/g, ' '); nums(v.replace(/(\d)\s*[⁄\/]\s*(\d)/g, '$1 $2')).forEach(x => {
+        const r = Math.round(x * 1000) / 1000; if (ok.has(r) || (Number.isInteger(r) && r >= 0 && r <= fixed) || fine(r)) return; bad.add(r); }); });
+    }
+    return [...bad];
   }
   function whyOf(data) {
     const m = data.model || {}, src = data.src, A = String(src.answer || '').trim();
@@ -3967,6 +3996,7 @@
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
     hidden: () => Object.assign({}, S.hidden), skipped: () => Object.assign({}, S.skipped), words: () => Object.assign({}, S.words), rebuilt: () => Object.assign({}, S.rebuilt || {}),
     _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
+    picBad: () => Object.assign({}, S.picBad || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
     _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _round: { tasks: rpTasks, item: rpItem, model: roundModel }, _pic: el => picOf(el), _item: q => S.byQ[q], colors: C, ready: false
