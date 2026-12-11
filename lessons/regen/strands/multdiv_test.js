@@ -55,6 +55,16 @@ function shortDivExchanges(n, d) {
   return false;
 }
 
+const pcls = (w) => (w <= 20 ? 0 : w <= 40 ? 1 : w <= 72 ? 2 : 3);
+const cls = (a) => (a <= 5 ? 0 : a <= 10 ? 1 : 2);
+// an array's facts, rows first: rows x columns, columns x rows (then whole / rows, whole / columns)
+function arrayFactsSolve(p, four) {
+  const pts = circlesAt(p.picture, RED), rows = new Set(pts.map((q) => q[1])).size, cols = new Set(pts.map((q) => q[0])).size, w = pts.length;
+  check(rows * cols === w && rows !== cols, 'multdiv_twofacts: a full array, not a square');
+  check(p.frame === '[] × [] = []\n[] × [] = []' + (four ? '\n[] ÷ [] = []\n[] ÷ [] = []' : ''), 'multdiv_twofacts: one blank fact per line');
+  const a = [rows, cols, w, cols, rows, w].concat(four ? [w, rows, w / rows, w, cols, w / cols] : []);
+  return { answer: a.map(String), score: [pcls(w)] };
+}
 // ---------------------------------------------------------- independent solvers
 // Each returns { answer: [display strings], score: [difficulty tuple] }
 const raw = {
@@ -254,6 +264,86 @@ const raw = {
     const depth = /\{/.test(e) ? 3 : /\[/.test(e) ? 2 : /\(/.test(e) ? 1 : 0, ops = (e.match(/[+−×÷]/g) || []).length;
     return { answer: [fmt(v)], score: [depth, ops] };
   },
+  // ---- round 2 types (Dec 11): each reads the numbers in the prompt and frame, checks they fit together, works it out
+  multdiv_family(p) {
+    const L = p.frame.split('\n'), m = L.map((x) => /^(\d+) (×|÷) (\d+) = \[\]$/.exec(x));
+    check(m.every(Boolean) && m[0][2] === '×' && m[1][2] === '×' && m[2][2] === '÷' && m[3][2] === '÷', 'multdiv_family: 4 facts, 2 × then 2 ÷');
+    const a = +m[0][1], b = +m[0][3], w = +m[2][1];
+    check(+m[1][1] === b && +m[1][3] === a && a * b === w && +m[3][1] === w && +m[2][3] === a && +m[3][3] === b, 'multdiv_family: one family (the same 3 numbers)');
+    if (p.picture) { const pts = circlesAt(p.picture, RED); check(new Set(pts.map((q) => q[1])).size === a && new Set(pts.map((q) => q[0])).size === b && pts.length === w, 'multdiv_family: the array shows the facts'); }
+    return { answer: [String(a * b), String(b * a), String(w / a), String(w / b)], score: [pcls(a * b)] };
+  },
+  multdiv_divfacts(p) {
+    const g = /^(\d+) × (\d+) = (\d+)\. Write the 2 division facts\.$/.exec(p.prompt), L = p.frame.split('\n').map((x) => /^(\d+) ÷ (\d+) = \[\]$/.exec(x));
+    check(g && +g[1] * +g[2] === +g[3], 'multdiv_divfacts: the given fact is right');
+    check(L.length === 2 && L.every((x) => x && +x[1] === +g[3]) && +L[0][2] === +g[1] && +L[1][2] === +g[2], 'multdiv_divfacts: the divisions use the given whole and factors');
+    return { answer: [String(+L[0][1] / +L[0][2]), String(+L[1][1] / +L[1][2])], score: [pcls(+g[3])] };
+  },
+  multdiv_twofacts(p) { return arrayFactsSolve(p, false); },
+  multdiv_fourfacts(p) { return arrayFactsSolve(p, true); },
+  multdiv_doublefact(p) {
+    const q = /^Use the (\d+)s to find the (\d+)s\.$/.exec(p.prompt), L = p.frame.split('\n');
+    const x = /^(\d+) × (\d+) = \[\]$/.exec(L[0]), y = /^Double it: (\d+) × (\d+) = \[\]$/.exec(L[1]);
+    check(q && x && y && +q[2] === 2 * +q[1] && +x[2] === +q[1] && +y[2] === +q[2] && x[1] === y[1], 'multdiv_doublefact: the same number times h, then times double h');
+    const a = +x[1], h = +x[2];
+    return { answer: [String(a * h), String(a * 2 * h)], score: [cls(a)] };
+  },
+  multdiv_adjust(p) {
+    const q = /^Find ([\d,]+) × ([\d,]+)\. Use ([\d,]+) × ([\d,]+), then (add|take away) ([\d,]+)\.$/.exec(p.prompt), L = p.frame.split('\n');
+    check(!!q, 'multdiv_adjust: the prompt reads as expected');
+    const a = num(q[1]), m = num(q[2]), n = num(q[4]), up = q[5] === 'add';
+    check(num(q[3]) === a && num(q[6]) === a && [10, 100, 1000].includes(n) && m === (up ? n + 1 : n - 1), 'multdiv_adjust: near 10, 100 or 1,000, one group more or less');
+    const x = /^([\d,]+) × ([\d,]+) = \[\]$/.exec(L[0]), y = new RegExp('^' + q[1] + ' × ' + q[2] + ' = \\[\\] ' + (up ? '\\+' : '−') + ' ' + q[1] + ' = \\[\\]$').exec(L[1]);
+    check(x && num(x[1]) === a && num(x[2]) === n && !!y, 'multdiv_adjust: the frame uses the same numbers');
+    return { answer: [fmt(a * n), fmt(a * n), fmt(a * m)], score: [digits(a), a <= 5 ? 0 : a <= 10 ? 1 : a <= 12 ? 2 : a <= 30 ? 3 : 4] };
+  },
+  multdiv_split(p) {
+    const q = /^Split (\d+) into (\d+) \+ (\d+)\.$/.exec(p.prompt), L = p.frame.split('\n').map((x) => /^(\d+) × (\d+) = \[\]$/.exec(x));
+    check(q && +q[2] + +q[3] === +q[1], 'multdiv_split: the parts make the number');
+    check(L.length === 3 && L.every(Boolean) && +L[0][1] === +q[2] && +L[1][1] === +q[3] && +L[2][1] === +q[1] && L[0][2] === L[1][2] && L[1][2] === L[2][2], 'multdiv_split: each part, then the whole, times the same number');
+    const b = +L[0][2];
+    return { answer: L.map((x) => String(+x[1] * b)), score: [cls(b)] };
+  },
+  multdiv_related(p) {
+    let q = /^I know (\d+) × (\d+) = ([\d,]+)\. Complete\.$/.exec(p.prompt), mul = true;
+    if (!q) { q = /^I know ([\d,]+) ÷ (\d+) = (\d+)\. Complete\.$/.exec(p.prompt); mul = false; }
+    check(!!q, 'multdiv_related: the prompt reads as expected');
+    const A = num(q[1]), B = num(q[2]), C = num(q[3]);
+    check(mul ? A * B === C : B * C === A, 'multdiv_related: the known fact is right');
+    const L = p.frame.split('\n').map((x) => /^([\d,]+) (×|÷) (\d+) = \[\]$/.exec(x));
+    check(L.length === 2 && L.every((x) => x && x[2] === (mul ? '×' : '÷') && +x[3] === B) && num(L[0][1]) === 10 * A && num(L[1][1]) === 100 * A, 'multdiv_related: tens, then hundreds of the same fact');
+    const ans = L.map((x) => (mul ? num(x[1]) * B : num(x[1]) / B));
+    const big = mul ? Math.max(A, B) : Math.max(B, C);
+    return { answer: ans.map(fmt), score: [big <= 5 ? 0 : big <= 9 ? 1 : big <= 12 ? 2 : 3] };
+  },
+  multdiv_timesas(p) {
+    const q = /^(\d+) = (\d+) × (\d+)\. Write two sentences\.$/.exec(p.prompt), L = p.frame.split('\n').map((x) => /^(\d+) is \[\] times as many as (\d+)\.$/.exec(x));
+    check(q && +q[2] * +q[3] === +q[1], 'multdiv_timesas: the equation is right');
+    check(L.length === 2 && L.every((x) => x && +x[1] === +q[1]) && +L[0][2] === +q[3] && +L[1][2] === +q[2], 'multdiv_timesas: one sentence for each factor');
+    const w = +q[1];
+    return { answer: L.map((x) => String(w / +x[2])), score: [w <= 25 ? 0 : w <= 60 ? 1 : 2] };
+  },
+  multdiv_nextfact(p) {
+    const q = /^Use ([\d,]+) × ([\d,]+) = ([\d,]+) to find ([\d,]+) × ([\d,]+)\.$/.exec(p.prompt);
+    check(!!q, 'multdiv_nextfact: the prompt reads as expected');
+    const [x1, y1, P, x2, y2] = q.slice(1).map(num);
+    check(x1 * y1 === P, 'multdiv_nextfact: the known fact is right');
+    // one factor is the same (the group), the other changes by 1 or 2 (the number of groups)
+    const gFirst = x1 === x2, g = gFirst ? x1 : y1, k = gFirst ? y1 : x1, k2 = gFirst ? y2 : x2, d = k2 - k;
+    check((x1 === x2) !== (y1 === y2) && Math.abs(d) >= 1 && Math.abs(d) <= 2, 'multdiv_nextfact: one or two groups more or less');
+    const f = new RegExp('^' + q[4] + ' × ' + q[5] + ' = ' + q[3] + ' ' + (d > 0 ? '\\+' : '−') + ' \\[\\] = \\[\\]$').exec(p.frame);
+    check(!!f, 'multdiv_nextfact: the frame starts from the known answer');
+    const dg = Math.abs(d) * g;
+    const c = g <= 10 && k <= 10 && Math.abs(d) === 1 && [2, 5, 10].includes(g) ? 0 : g <= 10 && k <= 10 && Math.abs(d) === 1 ? 1 : g <= 12 ? 2 : k <= 9 ? 3 : 4;
+    return { answer: [fmt(dg), fmt(x2 * y2)], score: [c] };
+  },
+  multdiv_divfactors(p) {
+    const q = /^Find ([\d,]+) ÷ (\d+)\. Use (\d+) = (\d+) × (\d+)\.$/.exec(p.prompt), L = p.frame.split('\n');
+    check(q && +q[2] === +q[3] && +q[4] * +q[5] === +q[2] && num(q[1]) % +q[2] === 0, 'multdiv_divfactors: the factors make the divisor, no remainder');
+    const n = num(q[1]), x = +q[4], y = +q[5];
+    check(L[0] === q[1] + ' ÷ ' + x + ' = []' && L[1] === '[] ÷ ' + y + ' = []', 'multdiv_divfactors: divide by one factor, then the other');
+    return { answer: [fmt(n / x), fmt(n / x), fmt(n / x / y)], score: [+q[2] > 9 ? 1 : 0, digits(n)] };
+  },
   multdiv_machine(p) {
     const inp = texts(p.picture, 'data-m="in"')[0], out = texts(p.picture, 'data-m="out"')[0];
     const rules = texts(p.picture, 'data-m="rule"').map((s) => { const m = /^(×|\+|−) (\d+)$/.exec(s); return [m[1], +m[2]]; });
@@ -286,7 +376,11 @@ const PARAMS = {
   multdiv_groups: [{}], multdiv_array: [{}], multdiv_share: [{ kind: 'share' }, { kind: 'group' }], multdiv_double: [{ op: 'double' }, { op: 'half' }],
   multdiv_fact: tables('×').concat(tables('÷')), multdiv_missing: tables(), multdiv_compare: [{}], multdiv_tens: [{ op: '×' }, { op: '÷' }],
   multdiv_column: [{}], multdiv_area: [{}], multdiv_divide: [{}], multdiv_remainder: [{}], multdiv_factors: [{}], multdiv_orderops: [{}], multdiv_machine: [{}], multdiv_three: [{}], multdiv_primefactors: [{}],
-  multdiv_story: [{ kind: 'mul' }, { kind: 'share' }, { kind: 'group' }, { kind: 'needed' }, { kind: 'full' }]
+  multdiv_story: [{ kind: 'mul' }, { kind: 'share' }, { kind: 'group' }, { kind: 'needed' }, { kind: 'full' }],
+  multdiv_family: [{}], multdiv_divfacts: [{}], multdiv_twofacts: [{}], multdiv_fourfacts: [{}],
+  multdiv_doublefact: [{}, { h: 2 }, { h: 3 }, { h: 4 }], multdiv_split: [{}, { factor: 7, parts: [5, 2] }, { factor: 11, parts: [10, 1] }, { factor: 12, parts: [10, 2] }, { factor: 9, parts: [6, 3] }, { factor: 6, parts: [5, 1] }],
+  multdiv_adjust: [{}, { m: 9 }, { m: 11 }, { m: 99 }, { m: 101 }, { m: 999 }], multdiv_related: [{ op: '×' }, { op: '÷' }], multdiv_timesas: [{}],
+  multdiv_nextfact: [{ dir: '+' }, { dir: '−' }], multdiv_divfactors: [{}]
 };
 // practice pages to check (also run by the shared runner)
 const pages = [
@@ -299,7 +393,7 @@ const pages = [
 const BOX_CM = { PK: 2.0, K: 2.0, G1: 1.5, G2: 1.5, G3: 1.2, G4: 1.2, G5: 1.2 };
 const BANNED = /\btest\b|\bTA\b|—|colour|favourite|centre|metre|litre|grey|behaviour|neighbour/i;
 const NAMES = /^(Omar|Noor|Mariam|Ali|Fatima|Hamad|Aisha|Yousef|Sara|Khalid|Maha|Saad) /;
-const PICTURE = { multdiv_groups: 'always', multdiv_array: 'always', multdiv_share: 'always', multdiv_column: 'always', multdiv_area: 'always', multdiv_divide: 'always', multdiv_machine: 'always', multdiv_tens: 'never', multdiv_story: 'never', multdiv_missing: 'never', multdiv_compare: 'never', multdiv_factors: 'never', multdiv_orderops: 'never', multdiv_primefactors: 'never' };
+const PICTURE = { multdiv_groups: 'always', multdiv_array: 'always', multdiv_share: 'always', multdiv_column: 'always', multdiv_area: 'always', multdiv_divide: 'always', multdiv_machine: 'always', multdiv_tens: 'never', multdiv_story: 'never', multdiv_missing: 'never', multdiv_compare: 'never', multdiv_factors: 'never', multdiv_orderops: 'never', multdiv_primefactors: 'never', multdiv_twofacts: 'always', multdiv_fourfacts: 'always', multdiv_divfacts: 'never', multdiv_doublefact: 'never', multdiv_adjust: 'never', multdiv_split: 'never', multdiv_related: 'never', multdiv_timesas: 'never', multdiv_nextfact: 'never', multdiv_divfactors: 'never' };
 
 function lt(a, b) { for (let i = 0; i < Math.max(a.length, b.length); i++) { if ((a[i] || 0) < (b[i] || 0)) return true; if ((a[i] || 0) > (b[i] || 0)) return false; } return false; }
 
@@ -322,7 +416,7 @@ function checkProblem(p, what) {
   // the answer is not on the student page
   const text = R.studentText(p), toks = (text.match(/\d[\d,.]*\d|\d/g) || []).map((x) => x.replace(/,/g, ''));
   if (p.type === 'multdiv_compare') ok(!/[<>=]/.test(p.frame), what + ': answer not on the student page');
-  else if (p.type === 'multdiv_factors') ok(text.replace(/\s+/g, ' ').indexOf(p.answer) < 0, what + ': answer not on the student page');
+  else if (p.type === 'multdiv_factors' || p.leak === 'joined') ok(text.replace(/\s+/g, ' ').indexOf(p.answer) < 0, what + ': answer not on the student page');
   else ok(!s.answer.some((a) => toks.includes(a.replace(/,/g, ''))), what + ': answer not on the student page');
   // steps: 2 to 6, short, teacher words, the last one gives the answer
   ok(p.steps.length >= 2 && p.steps.length <= 6, what + ': 2 to 6 steps');
