@@ -28,6 +28,7 @@
     "Check 5",
     "Check 7",
     "We Do (slide 11)",
+    "You Do (slide 17)",
     "6 · ★★★"
    ]
   },
@@ -47,11 +48,11 @@
     "I Do (slide 8)",
     "We Do (slide 9)",
     "We Do (slide 10)",
-    "1 · ★",
-    "2 · ★",
-    "3 · ★",
-    "4 · ★★",
-    "... 4 more"
+    "You Do (slide 12)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 9 more"
    ]
   },
   {
@@ -66,7 +67,7 @@
    "used_in": "lesson",
    "example": "Make strips of paper for the 3 planks, labeled 0.56 m, 1.12 m and 0.975 m.",
    "sources": [
-    "You Do (slide 15)"
+    "You Do (slide 20)"
    ]
   },
   {

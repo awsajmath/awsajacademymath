@@ -26,15 +26,13 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make groups of 16 from 240 counters. Count the groups: 15.",
+   "example": "Make groups of 8 from 48 counters. Count the groups: 6.",
    "sources": [
     "Warm-up 1",
     "Check 5",
-    "I Do (slide 9)",
     "We Do (slide 10)",
     "You Do (slide 17)",
-    "4 · ★★",
-    "Exit 2"
+    "4 · ★★"
    ]
   },
   {

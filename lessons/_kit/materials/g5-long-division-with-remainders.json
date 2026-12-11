@@ -6,12 +6,12 @@
  "manipulatives": [
   "pv_counters",
   "counters",
+  "pv_chart",
   "grid_paper",
   "stickers",
   "base10_rods",
   "base10_units",
   "number_line",
-  "pv_chart",
   "ruler",
   "string",
   "geoboard"
@@ -36,8 +36,8 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "1 · ★",
-    "... 7 more"
+    "You Do (slide 14)",
+    "... 13 more"
    ]
   },
   {
@@ -60,7 +60,24 @@
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
-    "... 14 more"
+    "... 20 more"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 2,048,300 in a place value chart with counters.",
+   "sources": [
+    "Warm-up 3",
+    "You Do (slide 21)",
+    "8 · ★★★"
    ]
   },
   {
@@ -139,21 +156,6 @@
    ]
   },
   {
-   "id": "pv_chart",
-   "item": "Place value chart or mat",
-   "amount": "1 mat per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 2,048,300 in a place value chart with counters.",
-   "sources": [
-    "Warm-up 3"
-   ]
-  },
-  {
    "id": "ruler",
    "item": "Ruler (cm)",
    "amount": "1 ruler per student (11 for the class with the teacher set)",
@@ -204,6 +206,11 @@
    "item": "Student sheet",
    "file": "lessons/g5-long-division-with-remainders/sheet.pdf",
    "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-long-division-with-remainders/extra.pdf",
+   "amount": "1 per student who needs it"
   }
  ],
  "screen_tools": [

@@ -30,6 +30,7 @@
     "Warm-up 1",
     "Warm-up 2",
     "We Do (slide 12)",
+    "You Do (slide 19)",
     "You Do (slide 23)"
    ]
   },
@@ -50,7 +51,7 @@
     "We Do (slide 13)",
     "You Do (slide 15)",
     "2 · ★★",
-    "You Do (slide 19)"
+    "You Do (slide 25)"
    ]
   },
   {
@@ -70,7 +71,7 @@
     "We Do (slide 13)",
     "You Do (slide 15)",
     "2 · ★★",
-    "You Do (slide 19)"
+    "You Do (slide 25)"
    ]
   },
   {
@@ -129,8 +130,9 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "Exit 2",
+    "You Do (slide 19)",
     "You Do (slide 21)",
-    "You Do (slide 23)"
+    "... 1 more"
    ]
   },
   {
@@ -216,5 +218,5 @@
   }
  ],
  "support_line": "Real scales, gram and kilogram weights, cubes, a bar model strip, a 0 to 100 number line.",
- "problems_scanned": 35
+ "problems_scanned": 36
 }

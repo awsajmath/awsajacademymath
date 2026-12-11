@@ -49,7 +49,7 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 10 more"
+    "... 16 more"
    ]
   },
   {
@@ -79,7 +79,7 @@
    "used_in": "lesson",
    "example": "Only the water: 4 cm deep, not the 5 cm tank.",
    "sources": [
-    "You Do (slide 19)"
+    "You Do (slide 22)"
    ]
   },
   {
@@ -95,7 +95,8 @@
    "example": "Build each cuboid with 24 cubes if you can: 2 × 3 × 4, 6 × 2 × 2, 8 × 3 × 1.",
    "sources": [
     "We Do (slide 12)",
-    "You Do (slide 17)"
+    "You Do (slide 17)",
+    "5 · ★★"
    ]
   },
   {
@@ -175,5 +176,5 @@
   }
  ],
  "support_line": "Centimeter cubes, the volume explorer tool, a multiplication chart, a box to measure.",
- "problems_scanned": 34
+ "problems_scanned": 36
 }

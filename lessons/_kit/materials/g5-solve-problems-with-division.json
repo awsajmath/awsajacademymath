@@ -29,10 +29,10 @@
     "Check 7",
     "I Do (slide 7)",
     "We Do (slide 10)",
-    "1 · ★",
-    "2 · ★★",
-    "Exit 1",
-    "... 2 more"
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 16)",
+    "... 5 more"
    ]
   },
   {
@@ -55,7 +55,7 @@
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
-    "... 11 more"
+    "... 15 more"
    ]
   },
   {
@@ -100,7 +100,8 @@
    "used_in": "lesson",
    "example": "Share QR 960 in play notes into 8 piles: QR 120 each (1 football).",
    "sources": [
-    "3 · ★★★"
+    "You Do (slide 17)",
+    "5 · ★★★"
    ]
   },
   {
@@ -150,5 +151,5 @@
   }
  ],
  "support_line": "Part-whole mats, place value counters, a multiplication chart, grid paper for written methods.",
- "problems_scanned": 33
+ "problems_scanned": 35
 }

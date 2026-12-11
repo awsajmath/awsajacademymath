@@ -31,10 +31,10 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "2 · ★★",
-    "3 · ★★★",
-    "Exit 1",
-    "... 3 more"
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "3 · ★★",
+    "... 5 more"
    ]
   },
   {
@@ -52,12 +52,12 @@
     "Check 5",
     "I Do (slide 8)",
     "We Do (slide 12)",
-    "2 · ★★",
-    "3 · ★★★",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "3 · ★★",
+    "4 · ★★★",
     "Exit 1",
-    "Exit 2",
-    "You Do (slide 19)",
-    "... 1 more"
+    "... 3 more"
    ]
   },
   {
@@ -74,8 +74,10 @@
    "sources": [
     "I Do (slide 7)",
     "We Do (slide 10)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
     "1 · ★",
-    "You Do (slide 18)"
+    "2 · ★"
    ]
   },
   {
@@ -90,7 +92,7 @@
    "used_in": "lesson",
    "example": "Take 12 square tiles. Make rectangles: 1 by 12, 2 by 6, 3 by 4.",
    "sources": [
-    "You Do (slide 21)"
+    "You Do (slide 23)"
    ]
   },
   {
@@ -188,5 +190,5 @@
   }
  ],
  "support_line": "Rulers, protractors, squared paper, the protractor tool, a sketch with the order numbered 1, 2, 3.",
- "problems_scanned": 35
+ "problems_scanned": 36
 }

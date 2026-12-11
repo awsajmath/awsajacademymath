@@ -5,6 +5,7 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "base10_rods",
   "mult_chart",
   "plates",
   "cubes",
@@ -23,17 +24,35 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Share 300 counters into 10 equal piles: 30 in each. Each pile is 10%.",
+   "example": "Share 150 counters into 10 equal piles: 15 in each. Each pile is 10%.",
    "sources": [
     "Check 6",
     "Check 7",
     "I Do (slide 7)",
-    "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 9 more"
+    "You Do (slide 15)",
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "30 rods per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 30 ten rods (300) into 10 equal piles: 30 in each. Each pile is 10%.",
+   "sources": [
+    "I Do (slide 8)",
+    "We Do (slide 13)",
+    "Exit 1",
+    "You Do (slide 22)"
    ]
   },
   {
@@ -65,9 +84,10 @@
    "sources": [
     "I Do (slide 9)",
     "We Do (slide 11)",
+    "You Do (slide 16)",
     "3 · ★★★",
     "Exit 2",
-    "You Do (slide 19)"
+    "You Do (slide 21)"
    ]
   },
   {

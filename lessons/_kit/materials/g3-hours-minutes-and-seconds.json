@@ -7,7 +7,6 @@
   "counters",
   "base10_rods",
   "base10_units",
-  "cubes",
   "mult_chart",
   "plates",
   "clock",
@@ -25,37 +24,36 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 3 bags of 60 counters (or 3 cups with 6 ten rods each).",
+   "example": "Make 2 bags of 60 counters.",
    "sources": [
     "Warm-up 1",
-    "I Do (slide 7)",
-    "We Do (slide 10)",
     "You Do (slide 14)",
     "1 · ★",
     "Exit 1",
     "You Do (slide 21)",
-    "You Do (slide 23)",
-    "... 1 more"
+    "You Do (slide 24)"
    ]
   },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "amount": "25 rods per student (275 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 25,
+   "class_total": 275,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 3 bags of 60 counters (or 3 cups with 6 ten rods each).",
+   "example": "Make a pile of 25 ten rods: 250.",
    "sources": [
     "Check 6",
     "I Do (slide 7)",
     "I Do (slide 8)",
     "We Do (slide 10)",
+    "We Do (slide 11)",
     "You Do (slide 15)",
-    "2 · ★★"
+    "2 · ★★",
+    "You Do (slide 23)"
    ]
   },
   {
@@ -73,22 +71,9 @@
     "Check 6",
     "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 10)"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "50 cubes per student (550 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make 3 hours as 3 bars of 60 cubes in tens: 180.",
-   "sources": [
-    "We Do (slide 11)"
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 23)"
    ]
   },
   {
@@ -109,16 +94,17 @@
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "3 plates per student (33 for the class with the teacher set)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 4,
+   "class_total": 44,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Make 3 bags of 60 counters (or 3 cups with 6 ten rods each).",
+   "example": "Make 4 cups with 6 ten rods in each (60 in each cup).",
    "sources": [
-    "I Do (slide 7)"
+    "I Do (slide 7)",
+    "We Do (slide 10)"
    ]
   },
   {
