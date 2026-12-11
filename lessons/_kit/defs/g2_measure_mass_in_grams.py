@@ -222,7 +222,7 @@ sup(L, {
     "prereq": [
         S(["Put a counter on 0 on a number line in 10s.", "Jump in 10s to the arrow: 10, 20 ... 60."], ["Draw the line. Write the missing 10s under the marks."],
           "“Each jump is 10. Count the jumps.”", [NLn(0, 100, 10, marks=[60])]),
-        S(["Lay out 50 dh coins (or bags of 50 g) one at a time.", "Count on: 100, 150, 200, 250, 300."], ["Draw jumps of 50 on a number line from 100."],
+        S(["Lay out QR 50 notes (or bags of 50 g) one at a time.", "Count on: 100, 150, 200, 250, 300."], ["Draw jumps of 50 on a number line from 100."],
           "“Each jump is 50.”", [NLn(0, 300, 50, marks=[250, 300])]),
         S(["Share 50 cubes into 5 equal piles.", "Count one pile: 10."], ["Draw a bar of 50. Split it into 5 equal parts of 10."],
           "“50 shared into 5 groups is 10 each.”", [SHARE(50, 5, 10), EQ(5, 10)]),

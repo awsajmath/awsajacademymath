@@ -30,7 +30,8 @@
    "used_in": "lesson",
    "example": "3 bags of 123 counters (use place value counters): 369.",
    "sources": [
-    "3 · ★★"
+    "You Do (slide 14)",
+    "4 · ★★"
    ]
   },
   {
@@ -47,6 +48,7 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
+    "You Do (slide 12)",
     "2 · ★"
    ]
   },
@@ -77,7 +79,8 @@
    "used_in": "lesson",
    "example": "Put QR 2 notes for each apple: 6 × 2 = 12.",
    "sources": [
-    "You Do (slide 14)"
+    "You Do (slide 13)",
+    "3 · ★"
    ]
   },
   {
@@ -92,7 +95,8 @@
    "used_in": "lesson",
    "example": "A clock: 15 minutes is 1 quarter of an hour.",
    "sources": [
-    "You Do (slide 15)"
+    "You Do (slide 15)",
+    "5 · ★★"
    ]
   },
   {
@@ -233,5 +237,5 @@
   }
  ],
  "support_line": "I Do shows the step planner: one box per step, then the answer with its unit. Every problem has grid paper beside it: write one step on each line. The first two ★ problems have a line for each step.",
- "problems_scanned": 34
+ "problems_scanned": 36
 }

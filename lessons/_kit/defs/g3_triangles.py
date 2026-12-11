@@ -36,7 +36,7 @@ def opened(s=60):
 
 WARM4 = [
     calc("8 × 4 =", "32", "Multiplication", "fluency"),
-    Wm(big("500 dh − 275 dh =") + big("{B} dh"), "225 dh", "500 dh − 275 dh = ___ dh", "Money", "last week"),
+    Wm(big("QR 500 − QR 275 =") + big("QR {B}"), "QR 225", "QR 500 − QR 275 = QR ___", "Money", "last week"),
     Wm(wq("Find the perimeter.", tri(SQ, s=40, labels=["5 cm", None, None, None], ticks=[1, 1, 1, 1]), "{B} cm"), "20 cm",
        "Find the perimeter of a square with sides of 5 cm.", "Perimeter", "last month"),
     calc("24 ÷ 3 =", "8", "Division", "last term"),
@@ -102,7 +102,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will name triangles by their sides and angles."
-finish_warm(L, WARM4, "Count in 4s for 8 × 4; count up from 275 dh to 500 dh; add the 4 sides; share 24 into 3 groups.")
+finish_warm(L, WARM4, "Count in 4s for 8 × 4; count up from QR 275 to QR 500; add the 4 sides; share 24 into 3 groups.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 4 · Step 4 · Triangles"
 L["guide_url"] = "https://drive.google.com/file/d/1S-y1nIUUYkwhq0OhgHrAXHqCs4HR7vNV/view"

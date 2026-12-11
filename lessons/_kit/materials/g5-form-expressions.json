@@ -34,6 +34,7 @@
     "Check 5",
     "Check 7",
     "We Do (slide 9)",
+    "You Do (slide 15)",
     "3 · ★",
     "Support line (Student sheet note)"
    ]
@@ -55,10 +56,10 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "1 · ★",
-    "2 · ★",
-    "4 · ★★",
-    "... 6 more"
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 16)",
+    "... 11 more"
    ]
   },
   {
@@ -73,7 +74,7 @@
    "used_in": "lesson",
    "example": "Lay 2 long straws (a) and 2 short straws (b) as a rectangle.",
    "sources": [
-    "You Do (slide 17)"
+    "You Do (slide 22)"
    ]
   },
   {
@@ -90,6 +91,7 @@
    "sources": [
     "Check 7",
     "We Do (slide 9)",
+    "You Do (slide 15)",
     "3 · ★"
    ]
   },
@@ -121,7 +123,7 @@
    "example": "Put them side by side: different tiles.",
    "sources": [
     "We Do (slide 11)",
-    "You Do (slide 16)"
+    "You Do (slide 21)"
    ]
   },
   {
@@ -136,6 +138,7 @@
    "used_in": "lesson",
    "example": "Put a cup with a lid for Jo's stickers: s.",
    "sources": [
+    "You Do (slide 15)",
     "3 · ★"
    ]
   },

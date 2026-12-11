@@ -52,6 +52,34 @@
     {"id": "g5-eg-m4", "grade": "G5", "band": 1, "unknown": "groups", "text": "{t} fans go to a match. Each bus takes {e} fans. How many buses do they need?", "unit": "buses", "nums": {"g": [15, 60], "e": [24, 50]}},
     {"id": "g5-eg-m5", "grade": "G5", "band": 1, "unknown": "product", "text": "A truck carries {e} kg of rice. It makes {g} trips. How many kg in all?", "unit": "kg", "nums": {"g": [12, 40], "e": [120, 450]}},
     {"id": "g5-eg-h1", "grade": "G5", "band": 2, "unknown": "product", "text": "Each bottle holds {e} liters. A shop has {g} bottles. How many liters in all?", "unit": "liters", "nums": {"g": [3, 9], "e": [0.5, 2.5]}, "dec": 1},
-    {"id": "g5-eg-h2", "grade": "G5", "band": 2, "unknown": "share", "text": "{A} has {t} meters of rope. {A} cuts it into {g} equal pieces. How many meters long is each piece?", "unit": "meters", "nums": {"g": [3, 9], "e": [0.5, 2.5]}, "dec": 1}
+    {"id": "g5-eg-h2", "grade": "G5", "band": 2, "unknown": "share", "text": "{A} has {t} meters of rope. {A} cuts it into {g} equal pieces. How many meters long is each piece?", "unit": "meters", "nums": {"g": [3, 9], "e": [0.5, 2.5]}, "dec": 1},
+
+    {"id": "g1-eg-pic-1", "grade": "G1", "edge": "pic", "band": 0, "unknown": "product", "text": "{A} has {g} plates. Each plate has {e} dates. How many dates in all?", "unit": "dates", "nums": {"g": [2, 3], "e": [2, 5]}, "max": 10, "obj": "date"},
+    {"id": "g1-eg-pic-2", "grade": "G1", "edge": "pic", "band": 0, "unknown": "product", "text": "{A} has {g} bags. Each bag has {e} apples. How many apples in all?", "unit": "apples", "nums": {"g": [2, 3], "e": [2, 5]}, "max": 10, "obj": "apple"},
+    {"id": "g1-eg-pic-3", "grade": "G1", "edge": "pic", "band": 0, "unknown": "product", "text": "There are {g} nests in a tree. Each nest has {e} birds. How many birds in all?", "unit": "birds", "nums": {"g": [2, 3], "e": [2, 5]}, "max": 10, "obj": "bird"},
+    {"id": "g1-eg-pic-4", "grade": "G1", "edge": "pic", "band": 0, "unknown": "product", "text": "{A} has {g} boxes. Each box has {e} cookies. How many cookies in all?", "unit": "cookies", "nums": {"g": [2, 3], "e": [2, 5]}, "max": 10, "obj": "cookie"},
+    {"id": "g1-eg-pic-5", "grade": "G1", "edge": "pic", "band": 0, "unknown": "product", "text": "{A} sees {g} ponds at the farm. Each pond has {e} ducks. How many ducks in all?", "unit": "ducks", "nums": {"g": [2, 3], "e": [2, 5]}, "max": 10, "obj": "duck"},
+    {"id": "g1-eg-pic-6", "grade": "G1", "edge": "pic", "band": 0, "unknown": "product", "text": "{A} has {g} jars. Each jar has {e} shells. How many shells in all?", "unit": "shells", "nums": {"g": [2, 3], "e": [2, 5]}, "max": 10, "obj": "shell"},
+
+    {"id": "g2-eg-small-1", "grade": "G2", "edge": "small", "band": 0, "unknown": "product", "text": "{A} has {g} jars. Each jar has {e} sweets. How many sweets in all?", "unit": "sweets", "nums": {"g": [2, 4], "e": [2, 4]}, "max": 12},
+    {"id": "g2-eg-small-2", "grade": "G2", "edge": "small", "band": 0, "unknown": "product", "text": "{g} cars wait at the souq. Each car has {e} people. How many people in all?", "unit": "people", "nums": {"g": [2, 4], "e": [2, 4]}, "max": 12},
+    {"id": "g2-eg-small-3", "grade": "G2", "edge": "small", "band": 0, "unknown": "product", "text": "{A} sets {g} tables for iftar. Each table has {e} cups. How many cups in all?", "unit": "cups", "nums": {"g": [2, 4], "e": [2, 4]}, "max": 12},
+    {"id": "g2-eg-small-4", "grade": "G2", "edge": "small", "band": 0, "unknown": "share", "text": "{A} shares {t} cookies equally on {g} plates. How many cookies are on each plate?", "unit": "cookies", "nums": {"g": [2, 4], "e": [2, 4]}, "max": 12},
+    {"id": "g2-eg-small-5", "grade": "G2", "edge": "small", "band": 0, "unknown": "share", "text": "{A} puts {t} dates equally into {g} bags. How many dates are in each bag?", "unit": "dates", "nums": {"g": [2, 4], "e": [2, 4]}, "max": 12},
+    {"id": "g2-eg-small-6", "grade": "G2", "edge": "small", "band": 0, "unknown": "groups", "text": "{A} has {t} balls. {A} puts {e} balls in each box. How many boxes does {A} fill?", "unit": "boxes", "nums": {"g": [2, 4], "e": [2, 4]}, "max": 12},
+
+    {"id": "g5-eg-g6n-1", "grade": "G5", "edge": "g6n", "band": 0, "unknown": "product", "text": "A port loads {g} trucks. Each truck carries {e} kg of rice. How many kg in all?", "unit": "kg", "nums": {"g": [24, 85], "e": [125, 480]}},
+    {"id": "g5-eg-g6n-2", "grade": "G5", "edge": "g6n", "band": 0, "unknown": "product", "text": "A school buys {g} boxes of paper. Each box costs {e} riyals. How many riyals in all?", "unit": "riyals", "nums": {"g": [24, 85], "e": [125, 480]}},
+    {"id": "g5-eg-g6n-3", "grade": "G5", "edge": "g6n", "band": 0, "unknown": "share", "text": "{t} riyals are shared equally among {g} clubs. How many riyals does each club get?", "unit": "riyals", "nums": {"g": [21, 64], "e": [125, 480]}},
+    {"id": "g5-eg-g6n-4", "grade": "G5", "edge": "g6n", "band": 0, "unknown": "share", "text": "{t} dates go into {g} equal boxes. How many dates are in each box?", "unit": "dates", "nums": {"g": [21, 64], "e": [125, 480]}},
+    {"id": "g5-eg-g6n-5", "grade": "G5", "edge": "g6n", "band": 0, "unknown": "groups", "text": "A port has {t} boxes. Each ship takes {e} boxes. How many ships does the port need?", "unit": "ships", "nums": {"g": [32, 95], "e": [24, 75]}},
+    {"id": "g5-eg-g6n-6", "grade": "G5", "edge": "g6n", "band": 0, "unknown": "groups", "text": "{t} students go on a trip. Each bus carries {e} students. How many buses do they need?", "unit": "buses", "nums": {"g": [32, 95], "e": [24, 75]}},
+
+    {"id": "g5-eg-g6d-1", "grade": "G5", "edge": "g6d", "band": 0, "unknown": "product", "text": "A box of dates costs {e} riyals. {A} buys {g} boxes. How many riyals in all?", "unit": "riyals", "dec": 2, "nums": {"g": [3, 12], "e": [1.15, 4.85]}},
+    {"id": "g5-eg-g6d-2", "grade": "G5", "edge": "g6d", "band": 0, "unknown": "product", "text": "Each bag of rice weighs {e} kg. A shop has {g} bags. How many kg in all?", "unit": "kg", "dec": 2, "nums": {"g": [3, 12], "e": [1.15, 4.85]}},
+    {"id": "g5-eg-g6d-3", "grade": "G5", "edge": "g6d", "band": 0, "unknown": "share", "text": "{A} has {t} meters of ribbon. {A} cuts it into {g} equal pieces. How many meters long is each piece?", "unit": "meters", "dec": 2, "nums": {"g": [3, 12], "e": [1.15, 4.85]}},
+    {"id": "g5-eg-g6d-4", "grade": "G5", "edge": "g6d", "band": 0, "unknown": "share", "text": "{g} friends share {t} riyals equally. How many riyals does each friend get?", "unit": "riyals", "dec": 2, "nums": {"g": [3, 12], "e": [1.15, 4.85]}},
+    {"id": "g5-eg-g6d-5", "grade": "G5", "edge": "g6d", "band": 0, "unknown": "groups", "text": "{A} has {t} liters of karak. Each cup holds {e} liters. How many cups can {A} fill?", "unit": "cups", "dec": 2, "nums": {"g": [3, 12], "e": [0.15, 0.85]}},
+    {"id": "g5-eg-g6d-6", "grade": "G5", "edge": "g6d", "band": 0, "unknown": "groups", "text": "A rope is {t} meters long. {A} cuts pieces of {e} meters. How many pieces does {A} get?", "unit": "pieces", "dec": 2, "nums": {"g": [3, 12], "e": [1.15, 4.85]}}
   ]
 }

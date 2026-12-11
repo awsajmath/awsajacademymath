@@ -32,10 +32,10 @@
     "We Do (slide 9)",
     "We Do (slide 11)",
     "You Do (slide 13)",
-    "You Do (slide 15)",
+    "You Do (slide 14)",
+    "You Do (slide 16)",
     "1 · ★",
-    "3 · ★★★",
-    "... 4 more"
+    "... 5 more"
    ]
   },
   {
@@ -116,8 +116,8 @@
    "used_in": "lesson",
    "example": "Cut a 212 cm string (or use a 212 bar).",
    "sources": [
-    "You Do (slide 14)",
-    "2 · ★★"
+    "You Do (slide 15)",
+    "3 · ★★"
    ]
   },
   {
@@ -206,5 +206,5 @@
   }
  ],
  "support_line": "Base 10, place value counters and a place value chart.",
- "problems_scanned": 33
+ "problems_scanned": 34
 }

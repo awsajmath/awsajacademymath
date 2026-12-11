@@ -4,18 +4,34 @@
  "grade": "G5",
  "class_size": 10,
  "manipulatives": [
+  "pv_counters",
   "counters",
+  "base10_rods",
   "mult_chart",
   "plates",
   "coins_notes",
   "grid_paper",
-  "pv_counters",
-  "base10_rods",
   "base10_units",
   "pv_chart",
   "tiles"
  ],
  "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Show 7,205 with place value counters.",
+   "sources": [
+    "Warm-up 2",
+    "We Do (slide 11)"
+   ]
+  },
   {
    "id": "counters",
    "item": "Two-color counters",
@@ -26,17 +42,34 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 125 people counters in the first box: that is 1 part.",
+   "example": "Share 75 counters equally into the first 5 boxes: 15 in each.",
    "sources": [
     "Warm-up 1",
     "Check 5",
     "Check 7",
     "I Do (slide 7)",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
     "We Do (slide 10)",
-    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
     "... 10 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 10 ten rods (100) equally into the first 2 boxes: 50 in each.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 8)",
+    "I Do (slide 9)"
    ]
   },
   {
@@ -74,7 +107,7 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 8 more"
+    "... 11 more"
    ]
   },
   {
@@ -89,6 +122,7 @@
    "used_in": "lesson",
    "example": "Share QR 40 (QR 1 notes) into the 5 empty boxes: QR 8 each.",
    "sources": [
+    "You Do (slide 17)",
     "4 · ★★★"
    ]
   },
@@ -105,36 +139,6 @@
    "example": "Bar strips, a multiplication chart, grid paper.",
    "sources": [
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "pv_counters",
-   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Show 7,205 with place value counters.",
-   "sources": [
-    "Warm-up 2"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 5 groups of 5 ten rods.",
-   "sources": [
-    "Check 6"
    ]
   },
   {

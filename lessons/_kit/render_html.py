@@ -734,8 +734,9 @@ def build(L, youdo=None, extra=None, exits=None):
                     + '</div>' for k in key_words(L))
     chips = ('<style>.chip .arw{margin:6px 0 0 4px;font-size:30px;color:#1E6F66}.chip .arw span{font-family:"Noto Naskh Arabic","Geeza Pro",'
              '"Segoe UI","DejaVu Sans",sans-serif;font-size:34px}.chip .arw i{font-size:24px;color:#555}</style>' + chips)
+    # the key words and the picture are two blocks, so the player's picture rule sizes the picture on its own (job 1d-2, M8)
     S.append(slide("Learn", bar("Let's learn", T, "Learn") +
-                   f'<div class="learn"><div class="chips">{chips}</div>{visual({k: I[k] for k in ("img", "svg") if I.get(k)}, "lvis")}</div>'
+                   f'<div class="learn lsplit"><div class="chips">{chips}</div></div>{visual({k: I[k] for k in ("img", "svg") if I.get(k)}, "lvis")}'
                    f'<div class="rule">Rule: {I["rule"]}</div><div class="say">Say it: “{esc(I["stem"])}”</div>',
                    notes_text(L.get("student_intro", ""), say="Say each word; students repeat. Then the Arabic word, if it helps.",
                               do="Point to the picture as you say the rule.")))
