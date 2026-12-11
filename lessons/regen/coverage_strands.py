@@ -376,6 +376,10 @@ def params_for(t, text, grade, answer="", pic=()):
         P["n"] = cpv.key_number(t, text, "" if re.search(r"\d", text) else answer or "")  # the answer only when the words have no number
         return P
     P.update(wording_params(t, text))
+    if t in ("fractions_compare", "fractions_order"):
+        k = frac_kind(t, _fracs(text) if len(_fracs(text)) >= 2 else _fracs(answer or ""))
+        if k:
+            P["kind"] = k
     P["key"] = size_key(_size_text(t, text)) or size_key(" ".join(pic or ()) + " " + (answer or ""))
     if t == "fractions_dec_shaded" and answer:
         # the picture is the problem: its size is the answer's (a decimal, or a fraction when it asks for one), as
@@ -386,6 +390,27 @@ def params_for(t, text, grade, answer="", pic=()):
         k = size_key(" ".join(frac)) if P.get("as") == "fraction" and frac else size_key(" ".join(dec)) if dec else None
         P["key"] = k or P["key"]
     return P
+
+
+def frac_kind(t, fr):
+    """the kind of fractions compared or ordered (the tier field kind, so Same keeps it): the same denominator (3/10 and
+    7/10), the same numerator (2/9, 2/7), related denominators (3/4 and 5/8), any, or (compare) more than 1. From the words'
+    fractions, else the lesson's answer (a picture problem: "Use the bars. Write < or >.", answer 3/10 < 7/10)."""
+    fr = fr[:2] if t == "fractions_compare" else fr
+    if len(fr) < 2:
+        return None
+    if t == "fractions_compare" and any(w or n >= d for w, n, d in fr):
+        return "big"
+    if any(w for w, n, d in fr):
+        return None
+    ds, ns = {d for w, n, d in fr}, {n for w, n, d in fr}
+    if len(ds) == 1:
+        return "den"
+    if len(ns) == 1:
+        return "num"
+    if all(max(ds) % d == 0 for d in ds):
+        return "rel"
+    return "any" if t == "fractions_compare" else None
 
 
 # a whole-number fact or bond a decimal problem leans on ("I know 34 + 15 = 49. Use it to add. 0.34 + 0.15",
