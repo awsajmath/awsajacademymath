@@ -25,7 +25,7 @@
    "ask": "What is 1 L − 350 mL?",
    "look_for": {
     "right": "1: 4,306 · 2: 7,766 · 3: 1 7/8 · 4: 650 mL",
-    "mistake": "Writes 750 mL: regroups wrong in 1,000 − 350."
+    "mistake": "Writes 750 mL: exchanges wrong in 1,000 − 350."
    }
   },
   {

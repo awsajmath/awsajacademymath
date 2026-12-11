@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Find half first, then a quarter of what is left.",
+   "say": "Find half first, then a fourth of what is left.",
    "ask": "How much does Dora have now?",
    "look_for": {
     "right": "1/2 of 120 = 60, so 60 is left. 1/4 of 60 = 15. 60 − 15 = QR 45.",

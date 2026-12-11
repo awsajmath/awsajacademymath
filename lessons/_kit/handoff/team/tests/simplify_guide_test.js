@@ -54,7 +54,9 @@ const STATE = `(() => {
     pills: [...document.querySelectorAll('#guide .gsupstrip, #guide .gss-c, #guide .gbnp')].some(vis),
     supTab: vis(document.querySelector('.ap-tab[data-id="support"]')),
     np: vis(document.querySelector('#guide .g3np .g3sw[aria-checked="true"]')), note: t('#guide .g3npnote'),
-    groups: t('#guide .g3grp'), ell: vis(document.querySelector('#guide .g3gl-ell')), tier: vis(document.querySelector('#guide .g3gl-tier23')),
+    groups: t('#guide .g3grp'), ell: vis(document.querySelector('#guide .g3gl-ell')) || vis(document.querySelector('#guide .g3-ss')),
+    // D0-2: the ELL line is the Class echo card when the strip is off
+    tier: vis(document.querySelector('#guide .g3gl-tier23')),
     supAfterCard: !!card && !!card.nextElementSibling && card.nextElementSibling.matches('.g3sup') };
 })()`;
 

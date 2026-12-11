@@ -11,7 +11,7 @@
   {"n": 9, "say": "A non-unit fraction has a top number more than 1.", "ask": "Which fractions are non-unit fractions?", "look_for": {"right": "4/6 and 5/8", "mistake": "Circles 1/6: looks at the bottom number, not the top."}},
   {"n": 10, "say": "Count all the parts, then the shaded parts.", "ask": "What fraction is shaded?", "look_for": {"right": "4 equal parts. 3 are shaded. 3/4", "mistake": "Writes 3: forgets the bottom number."}},
   {"n": 11, "say": "The top number tells how many parts to shade.", "ask": "How many parts do we shade for 3/8?", "look_for": {"right": "Any 3 of the 8 parts shaded.", "mistake": "Shades all 8 parts: uses the bottom number, not the top."}},
-  {"n": 12, "say": "Each shaded part is 1 quarter.", "ask": "How many quarters are shaded?", "look_for": {"right": "3", "mistake": "Writes 4: counts all the parts."}},
+  {"n": 12, "say": "Each shaded part is 1 fourth.", "ask": "How many fourths are shaded?", "look_for": {"right": "3", "mistake": "Writes 4: counts all the parts."}},
   {"n": 13, "say": "Look at a fraction like 2/3.", "ask": "Can a fraction have more than 1 part shaded?", "look_for": {"right": "False. 2/3 has 2 parts shaded.", "mistake": "Circles True: thinks the top is always 1."}},
   {"n": 14, "say": "The numerator counts the shaded parts.", "ask": "How many parts are shaded?", "look_for": {"right": "5 out of 8", "mistake": "Writes 3 out of 8: counts the white parts."}},
   {"n": 15, "say": "Count the shaded parts, then all the parts.", "ask": "What fraction is shaded?", "look_for": {"right": "2/5", "mistake": "Writes 2/3: shaded over white."}},

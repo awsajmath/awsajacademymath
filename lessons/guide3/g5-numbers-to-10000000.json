@@ -15,7 +15,7 @@
    "say": "Do the 4 warm-up boxes on your own.",
    "ask": "What is 245 × 3?",
    "look_for": {
-    "right": "1: 735 · 2: 40 · 3: 2 quarters · 4: 7.25",
+    "right": "1: 735 · 2: 40 · 3: 2 fourths (quarters) · 4: 7.25",
     "mistake": "Writing 625 by forgetting to carry."
    }
   },
@@ -24,7 +24,7 @@
    "say": "Check each box and fix any mistake.",
    "ask": "What is QR 4.75 + QR 2.50?",
    "look_for": {
-    "right": "1: 735 · 2: 40 · 3: 2 quarters · 4: 7.25",
+    "right": "1: 735 · 2: 40 · 3: 2 fourths · 4: 7.25",
     "mistake": "Writing QR 6.25 by forgetting to carry."
    }
   },
