@@ -12,7 +12,7 @@
   {"n": 10, "say": "Let's check each shape for equal parts.", "ask": "Are all the parts the same size?", "look_for": {"right": "A and C", "mistake": "Circles B: it has 3 parts, but they are not the same size."}},
   {"n": 11, "say": "3 of 7 parts are shaded.", "ask": "How many more sevenths make 1 whole?", "look_for": {"right": "Shade 4 more: 3/7 + 4/7 = 1", "mistake": "Shades 7 more: adds the denominator."}},
   {"n": 12, "say": "The whole is 1 and one part is 5/9.", "ask": "What goes with 5/9 to make 9/9?", "look_for": {"right": "4/9", "mistake": "Writes 14/9: adds 9 + 5, not takes away."}},
-  {"n": 13, "say": "Tiny says 4 parts make quarters.", "ask": "Are the 4 parts equal?", "look_for": {"right": "No: the parts are not equal, so they are not quarters.", "mistake": "Says yes: counts 4 parts only."}},
+  {"n": 13, "say": "Tiny says 4 parts make fourths.", "ask": "Are the 4 parts equal?", "look_for": {"right": "No: the parts are not equal, so they are not fourths.", "mistake": "Says yes: counts 4 parts only."}},
   {"n": 14, "say": "Count the parts in 1 whole.", "ask": "How many equal parts make 1 whole?", "look_for": {"right": "6 equal parts. Each part is 1/6 .", "mistake": "Writes 7 (lines)."}},
   {"n": 15, "say": "Shade to make 1 whole.", "ask": "How many parts are still white?", "look_for": {"right": "Shade 3 more. 5/8 + 3/8 = 1", "mistake": "Writes 3 fifths."}},
   {"n": 16, "say": "Find all the fractions that could be shaded.", "ask": "What fractions could be shaded?", "look_for": {"right": "1/6 , 2/6 , 3/6 or 4/6", "mistake": "Circles one answer."}},

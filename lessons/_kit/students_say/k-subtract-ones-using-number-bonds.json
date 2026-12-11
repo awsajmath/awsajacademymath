@@ -1,0 +1,29 @@
+{
+ "slug": "k-subtract-ones-using-number-bonds",
+ "scripts": {
+  "f68104e77d": "I touch each counter *once*. | There are [7] counters.",
+  "0791048ff9": "I count the *empty* boxes. | 4 and [6] make 10.",
+  "fd7854bfbe": "1 *less* is 1 step back. | 1 less than 16 / is [15].",
+  "567c30ac6e": "A circle is *round*. / It has no corners. | The circle is / [the 2nd shape].",
+  "d20d3e48cd": "*Take away* makes it less. | 6 take away 2 / is [4].",
+  "b664065bce": "*Take away* 1 is 1 less. | 9 take away 1 / is [8].",
+  "870dbd6b05": "*Take away* makes it less. | 5 take away 3 / is [2].",
+  "eaabb9cd7b": "*Subtract* means take away. / The *ten stays*. | 8 − 3 = [5]. / So 18 − 3 = [15].",
+  "71f459f3a5": "I count what is *left*. | 8 take away 3 / is [5].",
+  "81d0d0177e": "18 is 1 ten, 8 ones. / The *ten stays*. | 8 − 3 = [5]. / So 18 − 3 = [15].",
+  "bda08c4353": "17 is 1 ten, 7 ones. / The *ten stays*. | 7 − 2 = [5]. / So 17 − 2 = [15].",
+  "26fe51fd5c": "19 is 1 ten, 9 ones. / The *ten stays*. | 9 − 4 = 5. / So 19 − 4 = [15].",
+  "5d70969e96": "I take away *ones*. / The *ten stays*. | 9 − 8 = 1. / So 19 − 8 = [11]. / Tiny is [false].",
+  "2d73b46839": "16 is 1 ten, 6 ones. / The *ten stays*. | 6 − 4 = [2]. / So 16 − 4 = [12].",
+  "1520c043af": "I count what is *left*. | 7 take away 4 / is [3].",
+  "628a62ad92": "I take away the *ones*. / The ten stays. | 7 − 4 = 3. / So 17 − 4 = [13].",
+  "0cdfdf35ea": "I take away the *ones*. / The ten stays. | 5 − 2 = 3. / So 15 − 2 = [13].",
+  "67410083fc": "18 is 1 ten, 8 ones. / The *ten stays*. | 8 − 1 = [7]. / So 18 − 1 = [17].",
+  "06c93fda84": "16 is 1 ten, 6 ones. / The *ten stays*. | 6 − 3 = [3]. / So 16 − 3 = [13].",
+  "1f0d28e254": "19 is 1 ten, 9 ones. / The *ten stays*. | 9 − 5 = [4]. / So 19 − 5 = [14].",
+  "ec0b88680d": "I use the fact. / The *ten stays*. | 8 − 7 = 1. / So 18 − 7 = [11]. / I circle [b].",
+  "68a401a259": "17 is 1 ten, 7 ones. / The *ten stays*. | 7 − 3 = [4]. / So 17 − 3 = [14].",
+  "11d75ced31": "I take away the *ones*. / The ten stays. | 3 − 3 = 0. / So 13 − 3 = [10]. / It is [true].",
+  "57d2ba1132": "I use the fact. / The *ten stays*. | 8 − 2 = 6. / So 18 − 2 = [16]."
+ }
+}

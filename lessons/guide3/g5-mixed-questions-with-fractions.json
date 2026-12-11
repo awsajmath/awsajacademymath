@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "In this problem we divide 3 quarters by 3.",
+   "say": "In this problem we divide 3 fourths by 3.",
    "ask": "What is your answer?",
    "look_for": {
     "right": "1/4",
@@ -142,7 +142,7 @@
    "ask": "How much flour does she need?",
    "look_for": {
     "right": "1 1/8 cups ( 9/4 × 1/2 = 9/8 )",
-    "mistake": "Writing 1 and 1 eighth as 1 and 1 quarter or 2 and 1 eighth (halving one part)."
+    "mistake": "Writing 1 and 1 eighth as 1 and 1 fourth or 2 and 1 eighth (halving one part)."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How many boys wear glasses?",
    "look_for": {
     "right": "2/3 × 24 = 16 boys. 1/4 × 16 = 4 boys wear glasses.",
-    "mistake": "Finding 1 quarter of 24 (6)."
+    "mistake": "Finding 1 fourth of 24 (6)."
    }
   },
   {

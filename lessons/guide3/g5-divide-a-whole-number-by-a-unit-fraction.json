@@ -6,7 +6,7 @@
    "say": "Today we divide a whole number by a unit fraction.",
    "ask": "What does 3 ÷ 1/4 mean?",
    "look_for": {
-    "right": "How many quarters are in 3? 12.",
+    "right": "How many fourths are in 3? 12.",
     "mistake": "Thinking the answer must be smaller than 3."
    }
   },
@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Answer the 3 checks on your own.",
-   "ask": "How many quarters make 1 whole?",
+   "ask": "How many fourths make 1 whole?",
    "look_for": {
     "right": "5: 4 · 6: 3 · 7: 15",
-    "mistake": "Says 1 for 5: counts the whole as 1 part, not 4 quarters."
+    "mistake": "Says 1 for 5: counts the whole as 1 part, not 4 fourths."
    }
   },
   {
@@ -49,9 +49,9 @@
   {
    "n": 6,
    "say": "Dividing by a unit fraction asks how many fit.",
-   "ask": "How many quarters are in 1 whole?",
+   "ask": "How many fourths are in 1 whole?",
    "look_for": {
-    "right": "4 quarters",
+    "right": "4 fourths",
     "mistake": "Halving or quartering the whole number."
    }
   },
@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "There are 4 quarters in each whole.",
-   "ask": "How many quarters are in 3?",
+   "say": "There are 4 fourths in each whole.",
+   "ask": "How many fourths are in 3?",
    "look_for": {
     "right": "12 · 12 × 1/4 = 3",
-    "mistake": "Writes 3/4: multiplies 3 × 1/4 instead of counting quarters in 3."
+    "mistake": "Writes 3/4: multiplies 3 × 1/4 instead of counting fourths in 3."
    }
   },
   {

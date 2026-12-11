@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we will partition numbers into tens and ones.", "ask": "What will we learn today?", "look_for": {"right": "I can partition a number into tens and ones.", "mistake": "Writes 4 and 7 for 47."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples are there?", "look_for": {"right": "1: 6 · 2: 20 · 3: quarter turn · 4: 7", "mistake": "1: says 7: counts an apple twice."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Is it a quarter or half turn?", "look_for": {"right": "1: 6 · 2: 20 · 3: quarter turn · 4: 7", "mistake": "3: says half turn: mixes up quarter and half."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Is it a fourth or half turn?", "look_for": {"right": "1: 6 · 2: 20 · 3: quarter turn · 4: 7", "mistake": "3: says half turn: mixes up fourth and half."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "What number is 2 tens and 4 ones?", "look_for": {"right": "5: 24 · 6: 4 · 7: 10", "mistake": "A: writes 6: adds 2 and 4."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "How many ones make 1 ten?", "look_for": {"right": "5: 24 · 6: 4 · 7: 10", "mistake": "C: writes 1: thinks 1 ten is 1 one."}},
   {"n": 6, "say": "Let's learn 3 words: partition, tens, ones.", "ask": "What does “partition” mean?", "look_for": {"right": "Partition means split into parts.", "mistake": "Writes 4 and 7 for 47."}},

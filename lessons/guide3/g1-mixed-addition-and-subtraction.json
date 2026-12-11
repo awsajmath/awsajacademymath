@@ -15,7 +15,7 @@
   {"n": 13, "say": "Jump on the number line to add or take away.", "ask": "Do we jump forward or back for 44 − 3?", "look_for": {"right": "39 · 41", "mistake": "Writes 47 for 44 − 3: jumps forward, not back."}},
   {"n": 14, "say": "The whole is 56 and one part is 23.", "ask": "Do we add or take away to find the part?", "look_for": {"right": "56 − 23 = 33", "mistake": "Writes 56 + 23 = 79: adds, but the whole is 56."}},
   {"n": 15, "say": "Green is 17 more than blue.", "ask": "What is 34 + 17?", "look_for": {"right": "34 + 17 = 51 green", "mistake": "Writes 34 − 17 = 17: takes away, but more means add."}},
-  {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "What is 56 − 23?", "look_for": {"right": "1: 39 · 41 · 2: 56 − 23 = 33 · 3: 34 + 17 = 51 green", "mistake": "Writes 41 for 34 + 17, forgetting to regroup."}},
+  {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "What is 56 − 23?", "look_for": {"right": "1: 39 · 41 · 2: 56 − 23 = 33 · 3: 34 + 17 = 51 green", "mistake": "Writes 41 for 34 + 17, forgetting to exchange."}},
   {"n": 17, "say": "Show me what you learned today on your own.", "ask": "What is 45 + 16?", "look_for": {"right": "61 · 29", "mistake": "Writes 31 for 45 − 16, taking 5 from 6."}},
   {"n": 18, "say": "Same numbers, two signs, so check each one.", "ask": "What is 36 − 21?", "look_for": {"right": "57 · 15", "mistake": "Writes 57 for both: adds without reading the sign."}},
   {"n": 19, "say": "The ones make more than 10.", "ask": "What is 6 + 5?", "look_for": {"right": "61", "mistake": "Writes 51, forgetting the new ten."}},

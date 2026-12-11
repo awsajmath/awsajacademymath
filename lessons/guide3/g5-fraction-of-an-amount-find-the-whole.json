@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "125 is one quarter of the town.",
+   "say": "125 is one fourth of the town.",
    "ask": "How many people are in the town?",
    "look_for": {
     "right": "125 × 4 = 500",

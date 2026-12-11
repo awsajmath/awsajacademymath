@@ -70,7 +70,7 @@
    "ask": "10 thousandths make how many hundredths?",
    "look_for": {
     "right": "1; 1; 1",
-    "mistake": "Says 10: copies the 10 instead of swapping 10 counters for 1."
+    "mistake": "Says 10: copies the 10 instead of exchanging 10 counters for 1."
    }
   },
   {

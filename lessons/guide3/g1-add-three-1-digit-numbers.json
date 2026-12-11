@@ -1,8 +1,8 @@
 {"slug": "g1-add-three-1-digit-numbers",
  "slides": [
   {"n": 1, "say": "Today we add three numbers and make 10 first.", "ask": "Which two numbers make 10: 3, 5 or 7?", "look_for": {"right": "3 and 7 make 10.", "mistake": "Picks 5 and 3, which make 8."}},
-  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "Which is greater, 56 or 65?", "look_for": {"right": "1: 10 · 2: 1 quarter · 3: 65 · 4: 34", "mistake": "Box 3: picks 56, looking at the ones digit."}},
-  {"n": 3, "say": "Let's check each box together.", "ask": "How many is 3 tens and 4 ones?", "look_for": {"right": "1: 10 · 2: 1 quarter · 3: 65 · 4: 34", "mistake": "Box 4: writes 7, adding 3 and 4."}},
+  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "Which is greater, 56 or 65?", "look_for": {"right": "1: 10 · 2: 1 fourth · 3: 65 · 4: 34", "mistake": "Box 3: picks 56, looking at the ones digit."}},
+  {"n": 3, "say": "Let's check each box together.", "ask": "How many is 3 tens and 4 ones?", "look_for": {"right": "1: 10 · 2: 1 fourth · 3: 65 · 4: 34", "mistake": "Box 4: writes 7, adding 3 and 4."}},
   {"n": 4, "say": "Show me what you already know about 10.", "ask": "Which two numbers make 10?", "look_for": {"right": "5: 10 · 6: 16 · 7: 4 and 6", "mistake": "7: picks 4 and 5, which make 9."}},
   {"n": 5, "say": "Tick each answer that matches.", "ask": "What is 10 + 6?", "look_for": {"right": "5: 10 · 6: 16 · 7: 4 and 6", "mistake": "6: writes 106, putting 10 and 6 side by side."}},
   {"n": 6, "say": "Find 2 numbers that make 10, then add the last number.", "ask": "What is 7 + 3 + 6?", "look_for": {"right": "16. 7 + 3 = 10, then 10 + 6 = 16.", "mistake": "Adds only two numbers and writes 10."}},

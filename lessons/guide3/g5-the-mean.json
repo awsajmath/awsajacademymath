@@ -16,7 +16,7 @@
    "ask": "Is a 130° angle acute or obtuse?",
    "look_for": {
     "right": "1: 8 · 2: obtuse · 3: 6,125 · 4: 15",
-    "mistake": "Writing 5 for box 4: finds only 1 quarter."
+    "mistake": "Writing 5 for box 4: finds only 1 fourth."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 4,250 + 1,875?",
    "look_for": {
     "right": "1: 8 · 2: obtuse · 3: 6,125 · 4: 15",
-    "mistake": "Writing 5,125: forgets to regroup."
+    "mistake": "Writing 5,125: forgets to exchange."
    }
   },
   {
