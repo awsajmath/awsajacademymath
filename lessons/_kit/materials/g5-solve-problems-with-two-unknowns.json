@@ -4,6 +4,8 @@
  "grade": "G5",
  "class_size": 10,
  "manipulatives": [
+  "base10_rods",
+  "base10_units",
   "cubes",
   "mult_chart",
   "word_cards",
@@ -16,6 +18,36 @@
  ],
  "materials": [
   {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 18 ten rods and 4 cubes (184). Build 2 towers: x is 56 taller than y.",
+   "sources": [
+    "You Do (slide 25)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 18 ten rods and 4 cubes (184). Build 2 towers: x is 56 taller than y.",
+   "sources": [
+    "You Do (slide 25)"
+   ]
+  },
+  {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
    "amount": "50 cubes per student (550 for the class with the teacher set)",
@@ -25,7 +57,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 184 cubes. Build 2 towers: x is 56 taller than y.",
+   "example": "Take 51 cubes. Build 2 towers: e is 13 taller than f.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -35,7 +67,7 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 8 more"
+    "... 12 more"
    ]
   },
   {
@@ -66,7 +98,7 @@
    "example": "Lay out the 2 shopping rows with picture cards and QR notes: QR 5 and QR 9.",
    "sources": [
     "I Do (slide 9)",
-    "You Do (slide 19)"
+    "You Do (slide 24)"
    ]
   },
   {
@@ -97,7 +129,7 @@
    "example": "Lay out the 2 shopping rows with picture cards and QR notes: QR 5 and QR 9.",
    "sources": [
     "I Do (slide 9)",
-    "You Do (slide 19)"
+    "You Do (slide 24)"
    ]
   },
   {
@@ -112,7 +144,7 @@
    "used_in": "lesson",
    "example": "2 extra rulers cost QR 6: QR 3 each. The pen: QR 6.",
    "sources": [
-    "You Do (slide 19)"
+    "You Do (slide 24)"
    ]
   },
   {
@@ -194,5 +226,5 @@
   }
  ],
  "support_line": "Paper strips, cubes to build bars, a bar model frame, a multiplication chart.",
- "problems_scanned": 35
+ "problems_scanned": 37
 }

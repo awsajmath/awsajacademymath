@@ -29,9 +29,8 @@
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 11)",
-    "You Do (slide 14)",
-    "2 · ★",
     "Exit 1",
+    "You Do (slide 19)",
     "You Do (slide 20)",
     "You Do (slide 21)"
    ]
@@ -51,8 +50,7 @@
     "Warm-up 2",
     "Check 7",
     "I Do (slide 9)",
-    "You Do (slide 14)",
-    "2 · ★",
+    "You Do (slide 19)",
     "You Do (slide 20)",
     "You Do (slide 23)"
    ]
@@ -72,9 +70,9 @@
     "Warm-up 1",
     "We Do (slide 10)",
     "We Do (slide 12)",
-    "You Do (slide 15)",
-    "3 · ★★",
-    "You Do (slide 19)"
+    "You Do (slide 14)",
+    "2 · ★★",
+    "You Do (slide 18)"
    ]
   },
   {
@@ -119,8 +117,8 @@
    "used_in": "lesson",
    "example": "Play money: 3 laptops at QR 2,000 = QR 6,000.",
    "sources": [
-    "You Do (slide 16)",
-    "4 · ★★★"
+    "You Do (slide 15)",
+    "3 · ★★★"
    ]
   },
   {
@@ -186,5 +184,5 @@
   }
  ],
  "support_line": "Grid paper (8 mm), a multiplication chart, a place value chart, bar model cards.",
- "problems_scanned": 35
+ "problems_scanned": 34
 }

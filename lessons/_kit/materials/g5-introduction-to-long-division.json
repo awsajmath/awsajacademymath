@@ -6,11 +6,11 @@
  "manipulatives": [
   "pv_counters",
   "base10_rods",
-  "base10_units",
   "coins_notes",
   "grid_paper",
   "stickers",
   "counters",
+  "base10_units",
   "pv_chart"
  ],
  "materials": [
@@ -32,9 +32,9 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 13)",
-    "1 · ★",
-    "2 · ★",
-    "... 4 more"
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 8 more"
    ]
   },
   {
@@ -47,27 +47,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make sticks of 23 cubes (or 2 ten rods and 3 ones).",
+   "example": "Make sticks of 23 with 2 ten rods and 3 ones.",
    "sources": [
     "Check 5",
     "Check 6",
-    "3 · ★"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "25 units per student (275 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 25,
-   "class_total": 275,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make sticks of 23 cubes (or 2 ten rods and 3 ones).",
-   "sources": [
-    "Check 5",
-    "Check 6",
+    "You Do (slide 16)",
     "3 · ★"
    ]
   },
@@ -131,6 +115,22 @@
     "Warm-up 1",
     "Warm-up 2",
     "Check 7"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make sticks of 13 cubes (or 1 ten rods and 3 ones).",
+   "sources": [
+    "Check 5",
+    "Check 6"
    ]
   },
   {

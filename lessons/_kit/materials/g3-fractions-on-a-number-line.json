@@ -23,7 +23,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Hop a counter along each part from 0 to 1.",
+   "example": "Jump a counter along each part from 0 to 1.",
    "sources": [
     "I Do (slide 7)",
     "I Do (slide 8)",
@@ -91,7 +91,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Paper strips to fold, rulers, a big 0 to 1 number line on the floor, counters to hop.",
+   "example": "Paper strips to fold, rulers, a big 0 to 1 number line on the floor, counters to jump.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -175,6 +175,6 @@
    "name": "Ruler"
   }
  ],
- "support_line": "Paper strips to fold, rulers, a big 0 to 1 number line on the floor, counters to hop.",
+ "support_line": "Paper strips to fold, rulers, a big 0 to 1 number line on the floor, counters to jump.",
  "problems_scanned": 35
 }

@@ -27,10 +27,11 @@
     "Check 6",
     "I Do (slide 9)",
     "We Do (slide 12)",
+    "You Do (slide 16)",
     "3 · ★★",
     "Exit 1",
-    "You Do (slide 20)",
-    "Support line (Student sheet note)"
+    "You Do (slide 22)",
+    "... 1 more"
    ]
   },
   {
@@ -46,8 +47,7 @@
    "example": "Exchange each QR 1 for 4 coins of 25 dirhams (QR 0.25).",
    "sources": [
     "We Do (slide 13)",
-    "You Do (slide 17)",
-    "You Do (slide 21)",
+    "You Do (slide 23)",
     "Support line (Student sheet note)"
    ]
   },
@@ -129,5 +129,5 @@
   }
  ],
  "support_line": "Tenths strips, hundredths grids, a place value chart, play coins.",
- "problems_scanned": 36
+ "problems_scanned": 35
 }
