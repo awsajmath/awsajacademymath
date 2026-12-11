@@ -1,0 +1,197 @@
+{
+ "slug": "g4-equivalent-fractions-and-decimals",
+ "title": "Equivalent fractions and decimals",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "cubes",
+  "number_line",
+  "hundred_chart",
+  "mult_chart",
+  "fraction_pieces",
+  "paper_to_fold",
+  "pv_counters",
+  "counters",
+  "pv_chart"
+ ],
+ "materials": [
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "50 cubes per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 100 cubes into 4 equal groups.",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "3 · ★★",
+    "... 6 more"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hundred squares, fraction strips, number lines, a multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut a paper hundred square in half.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 7)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hundred squares, fraction strips, number lines, a multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "fraction_pieces",
+   "item": "Fraction strips or pieces",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hundred squares, fraction strips, number lines, a multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fold a paper hundred square in half.",
+   "sources": [
+    "I Do (slide 7)"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 25 hundredths counters in the h column of a place value chart.",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Share 56 counters into 7 equal groups.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 25 hundredths counters in the h column of a place value chart.",
+   "sources": [
+    "Check 5"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-equivalent-fractions-and-decimals/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-equivalent-fractions-and-decimals/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "decimalgrid",
+   "name": "Decimal grid"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "fractionbar",
+   "name": "Fraction bars"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  }
+ ],
+ "support_line": "Hundred squares, fraction strips, number lines, a multiplication chart.",
+ "problems_scanned": 36
+}

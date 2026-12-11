@@ -1,0 +1,146 @@
+{
+ "slug": "g5-factors",
+ "title": "Factors",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "mult_chart",
+  "grid_paper",
+  "pv_counters",
+  "plates",
+  "containers"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Use 48 counters: make arrays in order 1 to 6, then 8.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "... 19 more"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Counters, squared paper, multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Counters, squared paper, multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 5,316 and 2,450 with place value counters.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Take 20 counters and 5 plates.",
+   "sources": [
+    "Check 7"
+   ]
+  },
+  {
+   "id": "containers",
+   "item": "Jugs, cups and containers with water or rice",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "picture card of the jug scale",
+   "used_in": "warm-up or check only",
+   "example": "Fill a jug to 1,000 mL.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-factors/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-factors/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "hundred",
+   "name": "100 square / 120 chart"
+  }
+ ],
+ "support_line": "Counters, squared paper, multiplication chart.",
+ "problems_scanned": 36
+}

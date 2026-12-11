@@ -1,0 +1,29 @@
+{
+ "slug": "k-describe-position-left-and-right",
+ "lines": {
+  "49fde932fe": "Smaller: 1 and 1 first, then 2 and 2.",
+  "50e64f54c4": "Point: touch one corner and say corner. Then count the 3 corners.",
+  "a473eafa32": "Prerequisite first: say 10 for the full frame. Then 10 and 1 more: 11. Then 15.",
+  "013c57f45f": "Smaller: 4 take away 1 first, then 8 take away 2.",
+  "c5a54bb792": "Choice of 2: show only the square and a triangle. Count the sides of each.",
+  "a5da0b7762": "Smaller: count 3 squares first, then all 5.",
+  "a93e7f5e62": "Smaller: count 2 cars first, then all 4.",
+  "b239958d0a": "Point: point with the left hand and say left. Then the right hand: right. Then the page.",
+  "173c50850b": "Choice of 2: left or right? Hold up the left hand on the page. Then circle.",
+  "43da81e840": "Smaller: move the star 1 square first. Then 3.",
+  "45509a8090": "Choice of 2: left or right? Point with the right hand on the page. Then circle.",
+  "e35802a34d": "Partly done: a dot is drawn left of the triangle. Student draws the circle on the dot.",
+  "1f2485d6a5": "Smaller: move 1 square left first. Then 2.",
+  "f028ceda33": "Prerequisite first: point to the circle, then the triangle. Ask, left or right? Then true or false.",
+  "811e145843": "Choice of 2: left or right? Hold up the left hand on the page. Then circle.",
+  "419b8f5717": "Choice of 2: left or right? Point with the right hand on the page. Then circle.",
+  "70050e44a5": "Smaller: move the circle 2 squares first. Then 4.",
+  "5a336fada2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "38c11dbccc": "Partly done: a dot is drawn right of the star. Student draws the square on the dot.",
+  "840ef3e4d8": "Smaller: move the triangle 1 square first. Then 3.",
+  "c151665cd0": "Smaller: count 1 hop first. Then hop to the dot: 1, 2, 3.",
+  "6b51301b1e": "Fewer: do the 3 to the right only. Then 1 back to the left.",
+  "ffc69098bb": "Fewer: cover the left side. Ask about one shape at a time: right side, yes or no?",
+  "13f4954238": "Smaller: move the triangle 1 square first. Then 2."
+ }
+}

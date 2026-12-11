@@ -1154,7 +1154,8 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
             continue
         c = f'<div data-q="warm-{i}" class="cell wcell"><span class="num">{i + 1}</span>{tag}{_vis(_pull(RH.frac_box(w["q"], w.get("a"))))}</div>'
         c, fits = _answers(gridify(c), G_, 84, .72, True)
-        if _half_too_small(c, G_):                         # Tim, Q2: a whole row only when the picture needs it
+        # PK4 (2-page sheet): warm-ups stay 2 per row, so page 1 keeps the Check with big pictures (Ana, 11 Dec)
+        if L.get('grade') != 'PK4' and _half_too_small(c, G_):   # Tim, Q2: a whole row only when the picture needs it
             c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)
             c = _answers(gridify(f'<div data-q="warm-{i}" class="cell wcell full"><span class="num">{i + 1}</span>{tag}{_vis(_pull(w["q"]))}</div>'), G_, 176, .72, True)[0]
             wc.append(_num_space(c, G_, avail=176, hmax=48))
@@ -1526,6 +1527,8 @@ def annotate_answers(p):
         for key in ('work', 'q'):
             if isinstance(p.get(key), str): p[key] = re.sub(r'(<span class="box(?: sm)?") data-aw="\d+"', r'\1', p[key])
     if not a or '/' in a or re.search(r'\d\s*[a-z]\b(?!\w)', a) and not re.search(r'\d\s*(?:cm|mm|km|kg|g|m|ml|l|h|r|s|a\.m|p\.m)\b', a): return p
+    # a letter for the unknown with no number before it ("x + 5 = 9"): the box holds the expression, not 5 (merge with main, 11 Dec)
+    if re.search(r"(?:^|[=+\-−×÷(]\s*)[a-fi-kn-qt-z](?![A-Za-z.])\s*[+\-−×÷=]", a): return p
     # an open answer ("Any number less than 48"): the number of digits is the student's choice, so no digit spaces
     # (the one exception to DESIGN_RULES 1: the box cannot know how many digits the answer has)
     if re.search(r'\bany (?:number|answer)\b|more than one answer', a + ' ' + str(p.get('prompt') or ''), re.I): return p

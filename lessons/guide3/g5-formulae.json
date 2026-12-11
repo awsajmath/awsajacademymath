@@ -13,7 +13,7 @@
   {
    "n": 2,
    "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is 3 quarters of 12?",
+   "ask": "What is 3 fourths of 12?",
    "look_for": {
     "right": "1: 63 · 2: 6,500 · 3: 50° · 4: 9",
     "mistake": "Writes 3 for 4: finds 1/4 of 12 and stops, not taking 3 parts."
@@ -120,15 +120,78 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 3, start at ★, and go as far as you can.",
-   "ask": "What is l when s = 3?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 24 · 2: 21 cm² · 3: 8 · 20 · 50 · 4: 6a · 5: 18; 21 · 6: 50; QR 70 · 7: 39 · False: 9 times 4 is 36, then add 3 · 8: P = 4t and A = t × t",
-    "mistake": "Writes 83 for 1: puts the 8 and the 3 side by side, not 8 × 3."
+    "right": "24",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "21 cm²",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "6a",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "18",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "50",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "39",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "P = 4t and A = t × t",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 22,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is c when h = 2?",
    "look_for": {
@@ -137,7 +200,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 23,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is c when h = 5?",
    "look_for": {

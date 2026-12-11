@@ -1,0 +1,158 @@
+{
+ "slug": "g3-multiply-by-100",
+ "title": "Multiply by 100",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "base10_flats",
+  "pv_chart",
+  "coins_notes",
+  "base10_rods",
+  "clock"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 10 rows of 6 counters: 60.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "2 · ★★",
+    "Exit 1",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "4 flats per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count 4 hundred flats: 100, 200, 300, 400.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 9)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 1,350 on a place value chart with counters.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "Exit 1",
+    "You Do (slide 19)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count 6 play QR 100 notes in 100s: 600.",
+   "sources": [
+    "Warm-up 3",
+    "We Do (slide 12)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay out 10 ten rods.",
+   "sources": [
+    "Check 6"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Set a clock to 2:50.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-multiply-by-100/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-multiply-by-100/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "pv100",
+   "name": "Place value counter 100"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "coins",
+   "name": "Money (QR notes, dh coins)"
+  }
+ ],
+ "support_line": "Place value charts (Th H T O) and counters, base ten flats, plain QR 100 notes.",
+ "problems_scanned": 34
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-describe-translation-on-a-grid",
+ "scripts": {
+  "9fd2d15532": "*Multiply* is / equal groups. | 7 groups of 6. / 7 × 6 = [42].",
+  "71f7039da3": "I *count on* / in 15s. | 3:30, 3:45, 4:00. / That is [45] minutes.",
+  "cab89bddb2": "Ones under ones, / *tens* under tens. | 250 + 125 = [375] dh.",
+  "0be2c4bb92": "367 is between / 360 and 370. / 7 ones *rounds up*. | 367 rounds to [370].",
+  "579d70f878": "*Across* first, / then up. | A is at [(3, 2)].",
+  "73b22f2b37": "Move right, / *x changes*. / y stays 3. | 1 + 2 = 3. / The new point is [(3, 3)].",
+  "c64e7af1f0": "I count the *jumps* / from A to B. | There are [4] squares.",
+  "41d6f64f0a": "A *translation* is a slide. / Every point moves / the same way. | [Across] first, / then [up or down].",
+  "438e83ac87": "I count the *jumps* / from A to B. | The translation is / [3] squares [right].",
+  "d3f86e1916": "*Across* first, / then down. | [3] squares [left] / and [2] squares [down].",
+  "98f0f5eee3": "Every corner moves / the *same way*. / I use one matching corner. | [4] squares right / and [2] squares up.",
+  "41e1eb9985": "I count the *jumps* / from P to Q. | The translation is / [4] squares [up].",
+  "642ab943c9": "*Across* first, / then down. | [3] squares right / and [3] squares down.",
+  "908ab07e65": "The way back / is the *opposite*. | B to A is [3 left] / and [2 down]. / Tiny is [false].",
+  "107609fa65": "*Across* first, / then up. | 4 right and 2 up. / I circle [a].",
+  "d9d9ef7b01": "I count the *jumps* / across. | A to B is / [4] squares [right].",
+  "69942c6235": "I count the *jumps* / down. | C to D is / [3] squares [down].",
+  "424fda8026": "*Across* first, / then up. | [2] squares right / and [3] squares up.",
+  "e5971b71d4": "*Across* first, / then down. | [4] squares left / and [2] squares down.",
+  "1a9d02b2d5": "The way back / is the *opposite*. / Same numbers. | X to Y: [2 right], [3 up]. / Y to X: [2 left], [3 down].",
+  "d84d62d42b": "I count the *jumps* / across. | [2] squares [right].",
+  "9d9a8cde48": "Every corner moves / the *same way*. / I use one matching corner. | [4] squares left / and [3] squares down.",
+  "94bccf2645": "The way back / is the *opposite*. | The first 3 are [true]. / C to A is [3 left] / and [3 down].",
+  "20e0774ab2": "Every corner moves / the *same way*. | [3] right and [2] up. / New corners [(5, 3)], / [(7, 3)] and [(6, 5)].",
+  "3ba2a6502a": "*Across* first, / then up. | [2] squares right / and [5] squares up."
+ }
+}

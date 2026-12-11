@@ -22,5 +22,5 @@
   {"n": 20, "say": "Count on 30 minutes from 2:15.", "ask": "When does the game end?", "look_for": {"right": "2:45", "mistake": "Writes 2:30: counts on 15 minutes, not 30."}},
   {"n": 21, "say": "Change 3 minutes into seconds, then compare.", "ask": "Which is longer?", "look_for": {"right": "a) 3 minutes (180 seconds)", "mistake": "Circling 150 seconds because 150 is more than 3."}},
   {"n": 22, "say": "Think about how many minutes are in 1 hour.", "ask": "Is 1 hour and 10 minutes 110 minutes?", "look_for": {"right": "False. 1 hour is 60 minutes, so 60 + 10 = 70 minutes.", "mistake": "Circles true: counts the hour as 100 minutes, not 60."}},
-  {"n": 23, "say": "Find how long Ali hires the bike, then find the cost of each part.", "ask": "How much does Ali pay?", "look_for": {"right": "32 dh", "mistake": "Writes 22 dh: pays 5 dh for each extra hour, not each half hour."}}
+  {"n": 23, "say": "Find how long Ali hires the bike, then find the cost of each part.", "ask": "How much does Ali pay?", "look_for": {"right": "QR 32", "mistake": "Writes QR 22: pays QR 5 for each extra hour, not each half hour."}}
  ]}

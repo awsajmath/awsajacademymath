@@ -1,0 +1,194 @@
+{
+ "slug": "g4-classify-angles",
+ "title": "Classify angles",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "straws",
+  "paper_to_fold",
+  "ruler",
+  "shapes_2d",
+  "grid_paper",
+  "angle_tools",
+  "counters",
+  "plates"
+ ],
+ "materials": [
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Make a triangle with 3 straws.",
+   "sources": [
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "4 · ★★",
+    "5 · ★★★",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a paper corner: fold a sheet of paper twice. It is a right angle (90°).",
+   "sources": [
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hold 2 rulers as the 2 lines.",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "You Do (slide 14)",
+    "2 · ★"
+   ]
+  },
+  {
+   "id": "shapes_2d",
+   "item": "2D shapes (pattern blocks, shape cut-outs)",
+   "amount": "6 shapes per student (66 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 6,
+   "class_total": 66,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a hexagon with pattern blocks: the corners are wider.",
+   "sources": [
+    "You Do (slide 17)",
+    "5 · ★★★"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Paper corners (right-angle checkers), straight edges, the angle maker tool and squared paper on the tables.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "angle_tools",
+   "item": "Right-angle checker or protractor",
+   "amount": "1 tool per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 2 paper corners side by side.",
+   "sources": [
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 16)",
+    "... 9 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 25 counters in each of 4 cups.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Put 25 counters in each of 4 cups.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-classify-angles/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-classify-angles/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "angle",
+   "name": "Angle maker"
+  },
+  {
+   "id": "protractor",
+   "name": "Protractor"
+  },
+  {
+   "id": "shapes2d",
+   "name": "2D shapes"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "Paper corners (right-angle checkers), straight edges, the angle maker tool and squared paper on the tables.",
+ "problems_scanned": 34
+}

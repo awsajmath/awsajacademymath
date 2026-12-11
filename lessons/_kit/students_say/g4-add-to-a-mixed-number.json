@@ -1,0 +1,30 @@
+{
+ "slug": "g4-add-to-a-mixed-number",
+ "scripts": {
+  "73b6c96fe4": "6 × 9 is the same / as 9 groups of 6. / *10 sixes* are 60. | 60 − 6 = 54. / 6 × 9 = [54].",
+  "68f44f4f25": "I find the *rule*: / add 4 each time. | 17 + 4 = 21. / The next term is [21].",
+  "16aae62fa7": "*Area* counts the squares inside. / 4 rows of 6. | 4 × 6 = [24]. / The area is [24] square units.",
+  "9ebfe1cd5e": "605 has *0 tens*. / I exchange 1 hundred for 10 tens, / then 1 ten for 10 ones. | 605 − 238 = [367].",
+  "e5e0a5a722": "A *mixed number* is / wholes and a fraction. | 2 and 1 third / = [2] + 1 third.",
+  "2cb7024bd6": "Same denominator: / I add the *numerators*. | 1 fifth + 3 fifths / = [4] fifths.",
+  "cbfd06b781": "5 × 2 = 10. / I multiply *top and bottom* by 2. | 1 fifth = [2] tenths.",
+  "6824b39bd3": "A *mixed number* is / wholes and a fraction. / I add wholes, then fractions. | 2 and 3 fifths / = [2] + [3 fifths].",
+  "984e56aa4b": "2 and 3 fifths / is 2 + 3 fifths. / I *add the wholes*, the fraction stays. | 2 + 5 = [7]. / The total is [7 and 3 fifths].",
+  "c38289cf0f": "I *keep the whole*: 4. / I add the fractions. / 1 + 4 = 5 sevenths. | 4 and 1 seventh + 4 sevenths / = [4 and 5 sevenths].",
+  "17284a0252": "I *keep the whole*: 2. / I make the same denominator. / 1 third = 3 ninths. | 2 and 3 ninths + 5 ninths / = [2 and 8 ninths].",
+  "7a5c447b37": "3 and 2 fifths / is 3 + 2 fifths. / I *add the wholes*, the fraction stays. | 3 + 4 = [7]. / The total is [7 and 2 fifths].",
+  "9b5d3c6ccc": "I *keep the whole*: 1. / I add the fractions. / 3 + 4 = 7 eighths. | 1 and 3 eighths + 4 eighths / = [1 and 7 eighths].",
+  "1eae80cf2a": "I *keep the whole*: 5. / I make the same denominator. / 1 fifth = 2 tenths. | 5 and 3 tenths + 2 tenths / = [5 and 5 tenths].",
+  "ac495fbafc": "Tiny dropped the *4 wholes*. / I keep the whole. / 2 + 5 = 7 ninths. | The total is [4 and 7 ninths], / not 7 ninths. / I circle [No].",
+  "b9d908b27b": "1 and 1 fourth / is 1 + 1 fourth. / I *add the wholes*, the fraction stays. | 1 + 2 = [3]. / The total is [3 and 1 fourth].",
+  "32e7e67fd1": "I *keep the whole*: 2. / I add the fractions. / 2 + 3 = 5 sixths. | 2 and 2 sixths + 3 sixths / = [2 and 5 sixths].",
+  "148bfb83b9": "I *keep the whole*: 1. / I make the same denominator. / 1 fourth = 2 eighths. | 1 and 2 eighths + 3 eighths / = [1 and 5 eighths].",
+  "ad8048bad1": "2 thirds = 4 sixths. / 4 + 5 = 9 sixths. / 9 sixths = *1 and 3 sixths*. | 1 and 4 sixths + 5 sixths / = [2 and 3 sixths].",
+  "f1628b1705": "I *keep the whole*: 3. / I add the fractions. / 4 + 2 = 6 sevenths. | 3 and 4 sevenths + 2 sevenths / = [3 and 6 sevenths].",
+  "c240024422": "I *keep the whole*: 2. / I make the same denominator. / 1 third = 3 ninths. | 2 and 3 ninths + 4 ninths / = [2 and 7 ninths].",
+  "e0cad4ee03": "I *keep the whole*: 3. / I add the fractions. / 1 + 2 = 3 fifths. | 3 and 1 fifth + 2 fifths / = [3 and 3 fifths].",
+  "f6f834f978": "I *keep the whole*: 6. / I make the same denominator. / 1 third = 2 sixths. | 6 and 2 sixths + 1 sixth / = [6 and 3 sixths].",
+  "e6630c62fa": "I *keep the whole*: 2. / 1 half = 2 fourths. | 2 and 2 fourths + 1 fourth / = [2 and 3 fourths]. / Sara runs [2 and 3 fourths] km.",
+  "7b20cf21de": "1 fourth = 2 eighths. / The *wholes* are the same: 3. | 2 + [5] = 7. / The missing fraction is [5 eighths]."
+ }
+}

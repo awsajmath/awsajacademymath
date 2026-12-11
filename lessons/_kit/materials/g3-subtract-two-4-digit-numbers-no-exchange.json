@@ -1,0 +1,182 @@
+{
+ "slug": "g3-subtract-two-4-digit-numbers-no-exchange",
+ "title": "Subtract two 4-digit numbers - no exchange",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "counters",
+  "cubes",
+  "pv_chart",
+  "grid_paper",
+  "coins_notes",
+  "clock"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make only 753 with place value counters on a Th H T O chart.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "... 8 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 6 rows of 8 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "... 17 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 2 cube trains: 8 (Ali, thousands) and 4 (Huda).",
+   "sources": [
+    "I Do (slide 9)"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make only 753 with place value counters on a Th H T O chart.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Place value counters (1, 10, 100, 1,000), a Th | H | T | O chart and squared paper.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay out the notes and the coins in 2 groups.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Set a clock to 3:00. Move the long hand round to 9.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-subtract-two-4-digit-numbers-no-exchange/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-subtract-two-4-digit-numbers-no-exchange/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "column",
+   "name": "Column method (+, −, ×, ÷)"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "partwhole",
+   "name": "Part-whole model (number bond)"
+  },
+  {
+   "id": "pv100",
+   "name": "Place value counter 100"
+  }
+ ],
+ "support_line": "Place value counters (1, 10, 100, 1,000), a Th | H | T | O chart and squared paper.",
+ "problems_scanned": 36
+}

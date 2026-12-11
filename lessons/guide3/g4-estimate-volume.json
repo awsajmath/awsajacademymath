@@ -129,38 +129,38 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Multiply the cubes in 1 layer by the number of layers.",
+   "ask": "What is 6 × 5?",
    "look_for": {
     "right": "30",
-    "mistake": "Counts only the cubes it can see, not the hidden layers."
+    "mistake": "Writes 11 cm³: adds 6 + 5 instead of multiplying."
    }
   },
   {
    "n": 16,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Cubes fit a flat box well, but not a round shape.",
+   "ask": "Which solid has curved sides?",
    "look_for": {
     "right": "C (the can has curved sides)",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles A or B: does not look for curved sides."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "12 cubes in each layer and 9 layers, so multiply 12 by 9.",
+   "ask": "What is 12 × 9?",
    "look_for": {
     "right": "about 108",
-    "mistake": "Counts only the cubes it can see, not the hidden layers."
+    "mistake": "Writes 21: adds 12 + 9, or counts only the top layer."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find 1 jug first, 250 × 4, then multiply by 3 jugs.",
+   "ask": "About how much does the bucket hold?",
    "look_for": {
     "right": "about 3,000 cm³ (250 × 4 = 1,000; 1,000 × 3 = 3,000)",
-    "mistake": "Counts only the cubes it can see, not the hidden layers."
+    "mistake": "Writes 1,000 cm³: stops after 1 jug and forgets the 3 jugs."
    }
   },
   {

@@ -1,0 +1,225 @@
+{
+ "slug": "g4-perimeter-of-rectangles",
+ "title": "Perimeter of rectangles",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "straws",
+  "mult_chart",
+  "paper_to_fold",
+  "string",
+  "grid_paper",
+  "counters",
+  "base10_rods",
+  "base10_units",
+  "cubes",
+  "ruler"
+ ],
+ "materials": [
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Use 4 straws of 7 cm. Lay them end to end: 28 cm.",
+   "sources": [
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "2 · ★"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Ruler, string to go around shapes, squared paper, multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "5 pieces per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay a ruler under a 5 cm strip of paper. Start at 0.",
+   "sources": [
+    "Warm-up 2",
+    "Check 5",
+    "I Do (slide 8)",
+    "You Do (slide 17)",
+    "4 · ★★★",
+    "Exit 2",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fold a 36 cm string into 4 equal parts. Measure 1 part.",
+   "sources": [
+    "I Do (slide 7)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "3 · ★★",
+    "4 · ★★★",
+    "Exit 2",
+    "You Do (slide 23)",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make an 8 by 5 rectangle on cm grid paper.",
+   "sources": [
+    "I Do (slide 7)",
+    "We Do (slide 10)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 16)",
+    "1 · ★",
+    "3 · ★★",
+    "Exit 1",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 6 rows of 9 counters.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 2 rods of 8 cubes and 2 rods of 3 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Check 6"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 2 rods of 8 cubes and 2 rods of 3 cubes.",
+   "sources": [
+    "Check 6"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 2 towers of 7 cubes.",
+   "sources": [
+    "Check 7"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay a ruler under a 5 cm strip of paper. Start at 0.",
+   "sources": [
+    "Check 5",
+    "Support line (Student sheet note)"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-perimeter-of-rectangles/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-perimeter-of-rectangles/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "ruler",
+   "name": "Ruler"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  }
+ ],
+ "support_line": "Ruler, string to go around shapes, squared paper, multiplication chart.",
+ "problems_scanned": 35
+}

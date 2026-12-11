@@ -1,0 +1,31 @@
+{
+ "slug": "g1-recognise-three-quarters",
+ "lines": {
+  "24678e7d10": "Give the split: 6 is 4 and 2 is written. Student does 14 − 4, then 10 − 2.",
+  "f79f993547": "Pattern first: 10 more than 4 is 14, than 14 is 24. Then 10 more than 34.",
+  "5706b52a2d": "Act it out: hold a cube and touch each face once: top, bottom, then 4 sides. Count aloud.",
+  "6b34137650": "Say it first: chant 2, 4, 6 together. Student says the next 2.",
+  "cbb1d24920": "Choice of 2: show A and B side by side. Ask, which parts are the same size?",
+  "322ddcefd8": "Fewer: look only at A. Count the parts (4), then the shaded part (1).",
+  "ca8a8dcdff": "Point: touch each shaded part and count 1, 2.",
+  "b9a0f6bfca": "Fewer: look only at A. Count the parts (4), then the shaded part (1).",
+  "87a7f96000": "Prerequisite first: 1 of 4 equal parts is 1 fourth. Then shade 2, then 3.",
+  "b49669a658": "Smaller: shade 1 of 4 first (1 fourth). Then 2, then 3 of 4.",
+  "b61427783e": "Give the first step: 4 is written at the bottom. Student counts the shaded parts for the top.",
+  "074d616260": "Pair it: show a bar with 4 equal parts next to this one. Ask, are the parts the same size?",
+  "af279731d9": "Choice of 2: 1 fourth or 3 fourths? Count the shaded parts first.",
+  "81d5b1d437": "Smaller: color 1 of 4 parts first. Then color 2 more and say 3 fourths.",
+  "f1fa857cef": "Say it first: 3 fourths is 3 shaded parts. Then count the shaded parts here.",
+  "1df7c9d60a": "Smaller: 1 of 4 cubes is red first. Then 3 of 4.",
+  "0a1f61ac82": "Smaller: 1 of 4 parts shaded first (1 fourth). Then 3 of 4.",
+  "2cb65b4aa5": "Partly done: 2 parts are colored. Student colors 1 more and says 3 fourths.",
+  "20ba024b5f": "Fewer: check only A and B. Ask, are the parts equal? Then count shaded.",
+  "d443afb1b6": "Smaller: 1 of 2 parts shaded; what is not shaded? Then 3 of 4.",
+  "2cd7247d13": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "561587ca12": "Choice of 2: 3 fourths or 1 whole? Count the shaded parts: 4 of 4.",
+  "b1741f74d9": "Choice of 2: 1 fourth or 3 fourths? Count the shaded parts first.",
+  "a1546c5610": "Give the first step: 4 is written at the bottom. Student counts the shaded parts for the top.",
+  "2f5c2a6c2f": "Pair it: show 4 equal parts next to Tiny's shape. Ask, are Tiny's parts the same size?",
+  "16ed3666cc": "Smaller: 1 of 2 parts shaded; what is not shaded? Then 3 of 4."
+ }
+}

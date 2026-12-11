@@ -1,0 +1,31 @@
+{
+ "slug": "g2-flexible-partitioning-of-numbers-to-1000",
+ "scripts": {
+  "3c1478ad41": "9 needs 1 / to *make 10*. / 5 is 1 and 4. | 9 + 1 = 10. / 10 + 4 = [14].",
+  "b467b971ed": "I count each side / *once*. | It has [6] sides.",
+  "c23b00978f": "I count the *greatest* coins first. | 10, 20, 25, 26, 27. / There are [27] dirhams.",
+  "01af6de696": "I take away *tens*. / The 5 ones stay. | 7 tens − 4 tens / = 3 tens. / So 75 − 40 = [35].",
+  "d1725169d2": "10 tens make / *1 hundred*. | 10, 20, ... 100. / [10] tens make 100.",
+  "d07ec3cc58": "The digit's *place* / gives its value. | The 3 is in the tens. / It is worth [30].",
+  "2f7c1b8560": "10 ones make / *1 ten*. | 1 ten is the same / as [10 ones].",
+  "6999077587": "I *exchange* 1 hundred / for 10 tens. / The *whole stays* the same. | 234 = 100 + [130] + 4.",
+  "228261575a": "I *exchange* 1 hundred / for 10 tens. / 3 tens become 13 tens. | 234 = 100 + [130] + 4.",
+  "d1e218c07d": "I *exchange* 1 ten / for 10 ones. / 6 ones become 16 ones. | 226 = 200 + 10 + [16].",
+  "7221dc1fcb": "10 tens is 100. / 8 tens is 80. / Each *ten* is worth 10. | 18 tens is [180].",
+  "60029d473c": "I *exchange* 1 hundred / for 10 tens. / The *whole stays* the same. | 461 = 300 + [160] + 1.",
+  "b0007c94b1": "The parts *add up* / to the whole. | 200 + [150] + 2 = 352.",
+  "781be45513": "12 tens is 120. / I *add* the values. | 100 + 120 + 3 = [223].",
+  "50a2f6a9db": "The parts change. / The *whole stays* the same. | [300 + 10 + 5] = 315. / [200 + 110 + 5] = 315.",
+  "9ea9721a27": "I *exchange* 1 hundred / for 10 tens. | 274 = 100 + [170] + 4.",
+  "8425e316ac": "I *exchange* 1 hundred / for 10 tens. | 538 = 400 + [130] + 8.",
+  "d11c90c59f": "I *exchange* 1 hundred / for 10 tens. | 365 = 200 + [160] + 5.",
+  "b1eb2ab5d8": "I *exchange* 2 hundreds / for 20 tens. | 345 = 100 + [240] + 5.",
+  "969ec1d00d": "The parts change. / The *whole stays* the same. | Both make 454. / It is [true].",
+  "43a3dbcfd6": "The parts *add up* / to the whole. | 243 = 100 + [140] + 3.",
+  "cce94bee28": "15 tens is 150. / I *add* the values. | 100 + 150 + 7 = [257].",
+  "96d962ccf5": "I *exchange* 1 ten / for 10 ones. | 427 = 400 + 10 + [17].",
+  "8665b64814": "20 tens is 200. / 5 tens is 50. / Each *ten* is worth 10. | 25 tens is [250].",
+  "8a0a8ef8b7": "*Tens* and ones / are different. | 180 is [18] tens, / not 18 ones. / I circle [No].",
+  "aada03c450": "The parts change. / The *whole stays* the same. | 352 = [200 + 150 + 2]. / 352 = [300 + 40 + 12]."
+ }
+}

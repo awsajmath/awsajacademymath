@@ -1,0 +1,30 @@
+{
+ "slug": "g4-calculate-angles-on-a-straight-line",
+ "lines": {
+  "8c71bc5592": "Give the fact: 6 × 4 = 24 is written. Student doubles it.",
+  "a2ad046e9e": "Pattern first: count right angles in 90s: 90, 180, 270, 360.",
+  "b194207280": "Smaller: a square with sides of 2 cm first: 2 + 2 + 2 + 2. Then 7 cm.",
+  "0a7e695989": "Smaller: 0.2 is 2 tenths first. Then 0.6.",
+  "4b403fbb94": "Choice of 2: 90° or 180°? Hold a paper corner on it.",
+  "9c9ebf130d": "Act it out: put 2 paper corners side by side. Say 90 + 90.",
+  "c51b80cdac": "Prerequisite first: 18 − 6 = 12. Then say it in tens.",
+  "6b73dca323": "Act it out: fold a paper circle in half. Open it: 2 right angles fill the line.",
+  "d60880249e": "Prerequisite first: 18 − 7 = 11, so 180 − 70 = 110.",
+  "3724a3f828": "Give the first step: 90 + 32 = 122 is written. Student does 180 − 122.",
+  "21f7e1a63b": "Prerequisite first: 18 ÷ 3 = 6, so 180 ÷ 3 = 60.",
+  "59796c6d0b": "Give the first step: 135 + 5 = 140 is written. Student counts on from 140 to 180.",
+  "3ae3cd3fc4": "Give the first step: 180 − 90 = 90 is written. Student does 90 − 40.",
+  "9ca938a4d9": "Choice of 2: is it a straight line (180°) or a full turn (360°)? Then 180 − 100.",
+  "6fc5b2d151": "Give the first step: 180 ÷ 2 = 90 is written. Student halves 90.",
+  "35f3a757c9": "Prerequisite first: 18 − 5 = 13, so 180 − 50 = 130.",
+  "c37cf18b22": "Give the first step: 75 + 25 = 100 is written. Student counts on from 100 to 180.",
+  "b4a1f56d89": "Give the first step: 90 + 25 = 115 is written. Student does 180 − 115.",
+  "f1c85c6f11": "Give the first step: a bar of 4 equal parts makes 180 is drawn. Student finds 1 part.",
+  "c64f2a8ab4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "fb840521f6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "44b1055c9f": "Choice of 2: show only 25° and 155°. Ask, is angle a more than 90°?",
+  "0af5b56ec4": "Give the first step: 35 + 60 = 95 is written. Student does 180 − 95.",
+  "e2d92ce147": "Pattern first: count in 36s: 36, 72, 108, 144, 180. Count the jumps.",
+  "bfa65f2461": "Point: student points to and counts each angle on the line. Then 180 − 90 − 30."
+ }
+}

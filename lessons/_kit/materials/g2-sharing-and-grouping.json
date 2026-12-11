@@ -1,0 +1,125 @@
+{
+ "slug": "g2-sharing-and-grouping",
+ "title": "Sharing and grouping",
+ "grade": "G2",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "base10_rods",
+  "base10_units"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "35 counters per student (385 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 35,
+   "class_total": 385,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 35 counters (counters).",
+   "sources": [
+    "Warm-up 3",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 17 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "30 cubes per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 30 cubes (counters).",
+   "sources": [
+    "Check 5",
+    "Check 7",
+    "You Do (slide 14)",
+    "2 · ★",
+    "Exit 1",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Count: 6 rods and 3 cubes is 63.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 36 and 27 with rods and cubes.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g2-sharing-and-grouping/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g2-sharing-and-grouping/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g2-sharing-and-grouping/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "equalgroups",
+   "name": "Equal groups"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "array",
+   "name": "Array"
+  }
+ ],
+ "support_line": "Counters, paper rings, cubes and bar model mats on the tables.",
+ "problems_scanned": 36
+}

@@ -1,0 +1,185 @@
+{
+ "slug": "pk-find-2-d-shapes-within-3-d-shapes-summer",
+ "title": "Find 2-D shapes within 3-D shapes",
+ "grade": "PK",
+ "class_size": 10,
+ "manipulatives": [
+  "base10_flats",
+  "cubes",
+  "word_cards",
+  "shapes_3d",
+  "tiles",
+  "bags_boxes",
+  "counters",
+  "ten_frames"
+ ],
+ "materials": [
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Give a real tin. Touch the top and the bottom: 2 flat circles.",
+   "sources": [
+    "We Do (slide 9)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Give a real tin, a cube and a cone.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "2 · ★★"
+   ]
+  },
+  {
+   "id": "word_cards",
+   "item": "Word or picture cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay the shape cards by the mark. Which is the same?",
+   "sources": [
+    "You Do (slide 17)"
+   ]
+  },
+  {
+   "id": "shapes_3d",
+   "item": "3D shapes (solids)",
+   "amount": "6 per group of 3 or 4 (24 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 6,
+   "class_total": 24,
+   "type": "real",
+   "print_instead": "nets printed on card",
+   "used_in": "lesson",
+   "example": "Give a real tin, a cube and a cone.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
+    "2 · ★★",
+    "Exit 1"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Feel it, print it, match a 2-D tile to the print, say it.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "bags_boxes",
+   "item": "Bags or boxes to sort into",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "sorting mat (2 or 3 squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Put a cube and a tin in a feely bag.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 9 counters in a real ten frame.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 9 counters in a real ten frame.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "shapes3d",
+   "name": "3D shapes"
+  },
+  {
+   "id": "shapes2d",
+   "name": "2D shapes"
+  },
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  }
+ ],
+ "support_line": "Feel it, print it, match a 2-D tile to the print, say it.",
+ "problems_scanned": 25
+}

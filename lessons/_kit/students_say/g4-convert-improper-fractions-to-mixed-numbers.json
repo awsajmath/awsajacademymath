@@ -1,0 +1,31 @@
+{
+ "slug": "g4-convert-improper-fractions-to-mixed-numbers",
+ "scripts": {
+  "cbfdda7c84": "8 × 6 is 5 sixes / and *3 sixes*. | 5 × 6 = [30]. / 3 × 6 = [18]. / 8 × 6 = [48].",
+  "3c130897c1": "A square has / 4 *equal sides*. | 9 + 9 + 9 + 9 / = [36] cm.",
+  "5903e112df": "A *prime* number / has only 2 factors, / 1 and itself. | 3 × 17 = [51]. / 51 is [not] prime.",
+  "8612ea807c": "I *exchange* 1 ten for 10 ones, / and 1 hundred for 10 tens. | Ones: 17 − 9 = [8]. / 567 − 289 = [278].",
+  "1e7e457215": "The denominator tells / how many parts / make *1 whole*. | [4] fourths / make 1 whole.",
+  "89c95709df": "A *mixed number* has / a whole number / and a fraction. | The mixed number / is [2 and 1 third].",
+  "d094e2a9ea": "The *remainder* is / what is left over. / 5, 10, 15, then 2 more. | 17 ÷ 5 = [3] / remainder [2].",
+  "df37191069": "The denominator tells / how many parts / make *1 whole*. | [4] fourths / make 1 whole.",
+  "16b4009e63": "I group the parts / into *wholes*. / The denominator stays the same. | 3 parts make 1 whole. / 2 groups of 3, 1 remaining. / 7 thirds = [2 and 1 third].",
+  "e1b61f937e": "3 thirds make / *1 whole*. / I circle groups of 3. | 2 groups of 3, / 1 remaining. / 7 thirds = [2 and 1 third].",
+  "cd3ef0b386": "6 sixths make / *1 whole*. | 3 full bars, / 5 sixths left. / 23 sixths = [3 and 5 sixths].",
+  "cca1b6f728": "I *divide* to find the wholes. / The remainder is the numerator. | 32 ÷ 7 = [4] r [4]. / 32 sevenths = [4 and 4 sevenths].",
+  "9d30c5b504": "2 halves make / *1 whole*. | 4 groups of 2, / 1 remaining. / 9 halves = [4 and 1 half].",
+  "65288968a1": "4 fourths make / *1 whole*. / The denominator stays 4. | 2 full bars, / 3 fourths left. / 11 fourths = [2 and 3 fourths].",
+  "715238a22a": "I *divide* to find the wholes. / The remainder is the numerator. | 22 ÷ 3 = [7] r [1]. / 22 thirds = [7 and 1 third].",
+  "5370a1273e": "I *divide* to find the wholes. / The remainder is the numerator. | 107 ÷ 10 = [10] r [7]. / 107 tenths = [10 and 7 tenths].",
+  "82fd9a6799": "4 fourths make / *1 whole*. | 1 full bar, / 3 fourths left. / 7 fourths = [1 and 3 fourths].",
+  "105acbda8f": "I count every fifth. / 5 fifths make *1 whole*. | There are [12] fifths. / 12 fifths = [2 and 2 fifths].",
+  "5aabe13592": "3 thirds make / *1 whole*. / I shade 8 thirds. | 2 full bars, / 2 thirds left. / 8 thirds = [2 and 2 thirds].",
+  "2a1100c9a6": "I *divide* to find the wholes. / The denominator stays 3. | 10 ÷ 3 = [3] r [1]. / 10 thirds = [3 and 1 third].",
+  "3f9c224ea4": "I *divide* to find the wholes. / The remainder is the numerator. | 27 ÷ 4 = [6] r [3]. / 27 fourths = [6 and 3 fourths].",
+  "c1edfe6a76": "I must *divide*, / not move the digits. | 43 ÷ 4 = [10] r [3]. / 43 fourths = [10 and 3 fourths]. / Dexter is [wrong].",
+  "30f813edf1": "5 fifths make / *1 whole*. | 1 whole, / 3 fifths left. / 8 fifths = [1 and 3 fifths].",
+  "d26bed8903": "2 halves make / *1 liter*. / 7 bottles is 7 halves. | 3 liters, / 1 half left. / That is [3 and 1 half] liters.",
+  "a77574321d": "I try a number / and *check* it. | 27 ÷ 5 = 5 r 2. / 27 fifths = 5 and 2 fifths. / The number is [5].",
+  "2a4fd40074": "I *divide* to find the wholes. / The *denominator stays* the same. | 31 ÷ 8 = [3] r [7]. / 31 eighths = [3 and 7 eighths]. / Did it change? [No]."
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "slug": "g5-form-equations",
+ "title": "Form equations",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "plates",
+  "coins_notes",
+  "ruler",
+  "balance",
+  "stickers",
+  "pv_counters",
+  "meter_stick"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "35 counters per student (385 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 35,
+   "class_total": 385,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 35 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "Check 5",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "... 9 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 4 cubes on one side, 12 counters on the other.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "I Do (slide 7)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Make 4 cups (4m), then add 3 counters.",
+   "sources": [
+    "I Do (slide 9)",
+    "You Do (slide 18)",
+    "5 · ★★",
+    "Exit 2",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put QR 18 in notes beside them.",
+   "sources": [
+    "You Do (slide 19)",
+    "6 · ★★"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Draw 5 pen cards labeled p and a ruler card labeled QR 3.",
+   "sources": [
+    "You Do (slide 19)",
+    "6 · ★★"
+   ]
+  },
+  {
+   "id": "balance",
+   "item": "Balance scale",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "picture card of the scale (no real weighing)",
+   "used_in": "lesson",
+   "example": "Interlocking cubes with letter stickers, yellow counters, a balance, bar model strips.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "stickers",
+   "item": "Stickers or sticky notes",
+   "amount": "5 stickers per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Interlocking cubes with letter stickers, yellow counters, a balance, bar model strips.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Show 4,862 with place value counters.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "meter_stick",
+   "item": "Meter stick or tape measure",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "paper meter strip (4 joined 25 cm strips)",
+   "used_in": "warm-up or check only",
+   "example": "Lay 3 meter sticks end to end.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-form-equations/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-form-equations/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "balance",
+   "name": "Balance (objects)"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "ruletable",
+   "name": "Rule table"
+  }
+ ],
+ "support_line": "Interlocking cubes with letter stickers, yellow counters, a balance, bar model strips.",
+ "problems_scanned": 38
+}

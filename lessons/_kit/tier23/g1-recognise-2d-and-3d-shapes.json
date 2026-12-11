@@ -1,0 +1,29 @@
+{
+ "slug": "g1-recognise-2d-and-3d-shapes",
+ "lines": {
+  "4620d0886b": "Give the split: 7 is 2 and 5 is written. Student makes 10, then adds 5.",
+  "c0b76e83da": "Prerequisite first: count 4, 5, 6. Then say it as tens: 40, 50, 60.",
+  "b73e06b312": "Smaller: 1 ten and 3 ones (13) first. Then 5 tens and 3 ones.",
+  "dad9011ddf": "Prerequisite first: 40 − 20 = 20. Then 46 − 20: the 6 ones stay.",
+  "d51678fcdb": "Choice of 2: show only the triangle and a circle. Ask, which has 3 sides?",
+  "37e3bc40b3": "Choice of 2: show only the sphere and one other solid. Ask, which is round all over?",
+  "1cb4f9de80": "Prerequisite first: say pentagon 5 sides, hexagon 6 sides. Then count the sides.",
+  "bd12510405": "Choice of 2: show a flat square and a solid cube. Ask, which one is flat?",
+  "aefbc2636e": "Fewer: do the square only first, flat or solid? Then the cube.",
+  "2ce72df9ec": "Fewer: count the sides of A and D only. Ask, which has 6? Then B and C.",
+  "ab571c82f7": "Fewer: sort 2 shapes first, one flat and one solid. Then the other 4.",
+  "0b89116ff3": "Fewer: match the sphere only first. Then the cone and the cylinder.",
+  "9997d87249": "Choice of 2: show only the triangle and one solid. Ask, which is flat?",
+  "16cddbf010": "Prerequisite first: a square is flat. Then ask, is this shape flat or solid?",
+  "3e9b243e05": "Fewer: match the circle and the hexagon first. Then the pentagon and the rectangle.",
+  "36133d57c4": "Choice of 2: show one square and the cube. Ask, which is solid?",
+  "581dfe4758": "Fewer: give one clue first, 2D only. Then add the clue, 5 sides.",
+  "4f911f9607": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "17ce3e8c53": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "972fd6a684": "Choice of 2: show only the cylinder and one flat shape. Ask, which is solid?",
+  "92b9fb2e83": "Fewer: match the pyramid only first. Then the cube and the cuboid.",
+  "a42892e1e8": "Fewer: sort 2 shapes first, one flat and one solid. Then the other 4.",
+  "f26e173fb7": "Fewer: check A and C only. Count the sides. Then B and D.",
+  "e06332aba4": "Fewer: count the triangles and the circles only. Then the rest."
+ }
+}

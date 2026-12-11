@@ -1,0 +1,30 @@
+{
+ "slug": "g2-add-and-subtract-capacity-and-volume",
+ "scripts": {
+  "6f0ea7dd5d": "I add *tens* like ones. / 7 + 2 = 9. | 7 tens + 2 tens / = [9] tens. / 70 + 20 = [90].",
+  "be7249af18": "*Divide* is sharing equally. / How many 5s make 15? | 5, 10, 15. / 15 ÷ 5 = [3].",
+  "f4716620e9": "*Kilo* means 1,000. | 1 kg = [1,000] g.",
+  "c17cb3a5a0": "I take away the *tens*, / then the ones. | 65 − 20 = [45]. / 45 − 1 = [44]. / 65 − 21 = [44].",
+  "4d2d0e45a7": "I find what *1 mark* / is worth. / 1 mark is 100 mL. | 100, 200, 300, 400. / The jug has [400] mL.",
+  "e93ef415d4": "*Milli* means / 1,000 parts. | 1 L = [1,000] mL.",
+  "cd685da328": "I know 3 + 6 = 9. / So 3 hundreds + 6 hundreds / is *9 hundreds*. | 300 + 600 = [900].",
+  "c0690c4434": "Liters with *liters*. / mL with *mL*. / Then I put them together. | 1 L = [1,000] mL.",
+  "598b45ab2d": "Both are in *mL*, / so I can add. / 3 + 6 = 9. | 300 mL + 600 mL / = [900] mL.",
+  "950ea4792a": "Liters with *liters*. / mL with *mL*. | 3 + 2 = [5] L. / 500 + 400 = [900] mL. / The total is [5 L 900 mL].",
+  "531881b3a1": "1 L is *1,000 mL*. / I take away 310. | 1,000 − 310 = [690]. / [690] mL is left.",
+  "e2cfaee16c": "Both are in *mL*, / so I can add. | 450 mL + 250 mL / = [700] mL.",
+  "8d5e30fa7f": "Liters with *liters*. / mL with *mL*. | 2 + 4 = [6] L. / 300 + 200 = [500] mL. / The total is [6 L 500 mL].",
+  "49296c7d28": "2 L is *not* 2 mL. / Liters and mL / stay apart. | The total is [2 L 300 mL]. / It is [false].",
+  "08bbdba8d9": "1 L is *1,000 mL*. / I take away 400. | 1,000 − 400 = [600]. / 1 L − 400 mL / = [600] mL.",
+  "290a36327e": "Both are in *mL*. / I know 2 + 5 = 7. | 200 mL + 500 mL / = [700] mL.",
+  "c19c08f002": "Both are in *mL*. / I take away hundreds, / then tens. | 450 mL − 150 mL / = [300] mL.",
+  "427e6a88f5": "Liters from *liters*. / mL from *mL*. | 3 − 2 = [1] L. / 600 − 400 = [200] mL. / It is [1 L 200 mL].",
+  "646822aa06": "How much more: / I *subtract*. / 7 − 3 = 4. | 700 mL − 300 mL / = [400] mL. / Jug M has [400] mL more.",
+  "0c9f782ba3": "Liters with *liters*. / mL with *mL*. | 2 + 1 = [3] L. / 600 + 300 = [900] mL. / It is [3 L 900 mL].",
+  "631225cca0": "1 L is *1,000 mL*. / I take away 450. | 1,000 − 450 = [550]. / [550] mL is left.",
+  "ff64181eeb": "Liters with *liters*. / mL with *mL*. | 1 + 3 = [4] L. / 200 + 500 = [700] mL. / It is [4 L 700 mL].",
+  "a587452be7": "1 L is *1,000 mL*. / I take away 250. | 1,000 − 250 = [750]. / I circle [a], 750 mL.",
+  "1eeb7301b8": "Uses means *subtract*. / Liters from liters. / mL from mL. | 5 − 2 = [3] L. / 800 − 300 = [500] mL. / [3 L 500 mL] is left.",
+  "38f5ba0b7b": "1 L is *1,000 mL*. / I add each pair. | 600 + 400 = [1,000]. / 750 + 250 = [1,000]. / I circle [a] and [c]."
+ }
+}

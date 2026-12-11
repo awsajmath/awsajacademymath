@@ -1,0 +1,30 @@
+{
+ "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+ "lines": {
+  "17b033c82d": "Pattern first: count in 10s on fingers: 10, 20, 30.",
+  "332aa993a2": "Give the first step: the hour is 9 is written. Student counts the minutes in 5s to the 10.",
+  "9786113d8a": "Give the first step: ones 4 + 9 = 13 is written. Student exchanges 10 ones and adds the tens.",
+  "a3ff6fd344": "Say it first: kilo means 1,000. Then 1 kg = 1,000 g.",
+  "561bc54005": "Say it first: 1 liter is 1,000 milliliters. Student says it back, then writes 1,000.",
+  "2f2d908c56": "Prerequisite first: 10 ÷ 5 = 2. Then 1,000 ÷ 5 = 200.",
+  "604d03eb50": "Pattern first: count in 25s to 100. Then 250, 500, 750, next?",
+  "59efd9d2c4": "Smaller: a scale with 2 intervals to 1,000 mL first. Each is 500 mL. Then 10 intervals.",
+  "612a7f0b23": "Give the first step: each interval is 200 mL is written. Student counts 200s to the water.",
+  "1ae3368eaa": "Prerequisite first: half of 1,000 is 500, half of 500 is 250. Then count 250, 500, 750.",
+  "9d15e6e9e5": "Fewer: cover the scale above 1 L. Then show 2 marks: count on 200, 400.",
+  "09d0beacda": "Give the first step: each interval is 100 mL is written. Student counts 100s to the water.",
+  "a7b57249a6": "Fewer: cover the scale above 1 L. Then show 3 marks: count on 200, 400, 600.",
+  "d0e7b2763b": "Partly done: marks are labeled 200, 400. Student finds 600 and shades.",
+  "06dd4cf743": "Prerequisite first: 1 L = 1,000 mL, so 3 L = 3,000 mL. Then compare 300 and 3,000.",
+  "02ebe7101c": "Partly done: marks are labeled 100, 200. Student counts on to the water.",
+  "49ff6d7a9a": "Give the first step: each interval is 250 mL is written. Student counts to the water.",
+  "2f34f7bc8b": "Prerequisite first: halfway between 2 and 4 is 3. Then 200 and 400.",
+  "e2f7fb11aa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c3bde2f982": "Give the first step: each interval is 200 mL is written. Student counts to the water.",
+  "038abadea0": "Prerequisite first: half of 1,000 is 500, half of 500 is 250.",
+  "55f25dbd9d": "Fewer: cover the scale above 1 L. Then count on in 200s to the water.",
+  "4d0ebd390f": "Partly done: marks are labeled 250, 500. Student finds 750 and shades.",
+  "2568f7f3da": "Fewer: read jug A only first. Then ask, is B more or less than 1 L?",
+  "a68063fdf3": "Point: student points to 1 L, then to the water 1 mark up. Each mark is 200 mL."
+ }
+}

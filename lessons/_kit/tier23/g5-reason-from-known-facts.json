@@ -1,0 +1,28 @@
+{
+ "slug": "g5-reason-from-known-facts",
+ "lines": {
+  "aa1d9c7ad1": "Give the fact: 5 × 7 = 35 is written. Student adds 1 more seven.",
+  "39abe56aee": "Smaller: 246 ÷ 6 first (41). Then 2,436 ÷ 6.",
+  "96405f2d79": "Smaller: 213 × 3 first (639). Then 4,213 × 3.",
+  "0a1b141e35": "Give the first step: QR 1.75 to QR 2 is QR 0.25 is written. Student counts on to QR 5.",
+  "d608ba1a1e": "Prerequisite first: count in 4s together: 4, 8, 12.",
+  "ff72197c82": "Prerequisite first: 3 × 4 = 12. Then say 3 tens × 4 = 12 tens.",
+  "e340e212eb": "Give the fact: 3 × 4 = 12 is written. Student says 12 ÷ 4.",
+  "9c45d78c1f": "Smaller: 10 × 5 = 50, so 10 × 6 = 50 + 10. Then 85.",
+  "6a55ff6a3f": "Fewer: do 3 × 40 only. Then 3 × 400.",
+  "141bfdb314": "Smaller: 10 × 5 = 50, so 10 × 6 = 50 + 10. Then 45 × 6.",
+  "5d4ab5c864": "Prerequisite first: 48 ÷ 8 = 6 and 48 ÷ 6 = 8. Then 480.",
+  "3f2c9a6901": "Smaller: 10 × 5 = 50, so 10 × 4 = 50 − 10. Then 64 × 4.",
+  "80ea9c9cbe": "Smaller: 10 − 4 and 9 − 3 first. Ask, is the difference the same?",
+  "8448b5b31c": "Fewer: do 70 × 6 only. Then 7 × 600.",
+  "07124c1eae": "Prerequisite first: 36 ÷ 4 = 9 and 36 ÷ 9 = 4. Then 360.",
+  "7693c11980": "Give the first step: 25 × 4 = 100 is written. Student adds 1 more group.",
+  "9547eb4107": "Fewer: do 48 × 9 only (480 − 48). Then 48 × 11.",
+  "577bcc5f6b": "Smaller: 2 pens at QR 0.99 first (QR 2 − 0.02). Then 8 pens.",
+  "e0d5f7855b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9a38ab2413": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "296a3b248e": "Choice of 2: show only a) 181 and b) 192. Ask, is 1 more group 1 or 12?",
+  "26ce2c7cd4": "Fewer: test a) and d) only. Ask, did both numbers change?",
+  "19c5d68fb1": "Smaller: 43 − 19 = 44 − 20 (add 1 to both). Then 834 − 309."
+ }
+}

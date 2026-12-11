@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Write 5.093 in expanded form with fractions.",
    "kind": "text",
-   "answer_line": "5 × 1\n+ ___ × 1/100\n+ ___ × 1/1,000",
+   "answer_line": "5 × 1\n+ ___ × 1/10\n+ ___ × 1/100\n+ ___ × 1/1000",
    "read_aloud": "Say: \"Write 5.093 in expanded form with fractions.\" Point to the picture.",
    "ccss": "5.NBT.A.3.A",
    "source_lesson": {
@@ -31,10 +31,10 @@
     "url": "lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
     "problem": "Exit 1"
    },
-   "answer": "5 × 1 + 9 × 1/100 + 3 × 1/1,000 (0 tenths)",
-   "answer_full": "5 × 1 + 9 × 1/100 + 3 × 1/1,000 (0 tenths)",
+   "answer": "5 × 1 + 0 × 1/10 + 9 × 1/100 + 3 × 1/1000",
+   "answer_full": "5 × 1 + 0 × 1/10 + 9 × 1/100 + 3 × 1/1000",
    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 424 112\" width=\"424\" height=\"112\"><rect x=\"4\" y=\"6\" width=\"104\" height=\"38\" fill=\"#fff3c4\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"56.0\" y=\"31.0\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Ones</text><rect x=\"4\" y=\"44\" width=\"104\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"56.0\" y=\"87.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"108\" y=\"6\" width=\"104\" height=\"38\" fill=\"#fde0c8\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"160.0\" y=\"31.0\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tenths</text><rect x=\"108\" y=\"44\" width=\"104\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"160.0\" y=\"87.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><rect x=\"212\" y=\"6\" width=\"104\" height=\"38\" fill=\"#f9d6e2\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"264.0\" y=\"31.0\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Hundredths</text><rect x=\"212\" y=\"44\" width=\"104\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"264.0\" y=\"87.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9</text><rect x=\"316\" y=\"6\" width=\"104\" height=\"38\" fill=\"#e2e2f6\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"368.0\" y=\"31.0\" font-family=\"Andika, sans-serif\" font-size=\"14.654545454545456\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Thousandths</text><rect x=\"316\" y=\"44\" width=\"104\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"368.0\" y=\"87.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><circle cx=\"108\" cy=\"94\" r=\"6\" fill=\"#222\"/></svg>",
-   "work": "<p class=\"frame\">5 × 1</p><p class=\"frame\">+ <span class=\"box\"></span> × 1/100</p><p class=\"frame\">+ <span class=\"box\"></span> × 1/1,000</p>",
+   "work": "<p class=\"frame\">5 × 1</p><p class=\"frame\">+ <span class=\"box\"></span> × 1/10</p><p class=\"frame\">+ <span class=\"box\"></span> × 1/100</p><p class=\"frame\">+ <span class=\"box\"></span> × 1/1000</p>",
    "teacher": {
     "introduce": "In this problem we write 5.093 with fractions. The 0 holds the tenths place.",
     "ell": "Read 1/100 as “one hundredth”.",

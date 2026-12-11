@@ -129,38 +129,38 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "1 week is 7 days, so multiply 4 by 7.",
+   "ask": "How many days are in 4 weeks?",
    "look_for": {
     "right": "28 (4 × 7).",
-    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+    "mistake": "Writes 11: adds 4 + 7 instead of multiplying."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "1 hour is 60 minutes, so multiply 3 by 60.",
+   "ask": "How many minutes are in 3 hours?",
    "look_for": {
     "right": "180 (3 × 60).",
-    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+    "mistake": "Writes 300: uses 1 hour = 100 minutes."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "60 seconds is 1 minute, so divide 240 by 60.",
+   "ask": "How many minutes are 240 seconds?",
    "look_for": {
     "right": "4 (240 ÷ 60).",
-    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+    "mistake": "Writes 2.4 or 24: divides by 100 or 10, not 60."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count in 7s to 52 and see what is left over.",
+   "ask": "How many weeks and days are in 52 days?",
    "look_for": {
     "right": "No. 52 days = 7 weeks and 3 days. Some days are left over.",
-    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+    "mistake": "Agrees with Jo: forgets that days left over can stay as days."
    }
   },
   {
@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count in 7s: 7, 14, 21, 28, then 2 days are left.",
+   "ask": "How many weeks and days are in 30 days?",
    "look_for": {
     "right": "4 weeks and 2 days.",
-    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+    "mistake": "Writes 3 weeks and 9 days: leaves more than 7 days over."
    }
   },
   {
    "n": 22,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Think about how long you stay at school each day.",
+   "ask": "Is a school day closer to 6 minutes or 6 hours?",
    "look_for": {
     "right": "c) 6 hours",
-    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+    "mistake": "Picks b) 6 minutes: does not picture how long the day is."
    }
   },
   {

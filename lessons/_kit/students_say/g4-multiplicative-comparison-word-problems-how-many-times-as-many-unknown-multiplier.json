@@ -1,0 +1,30 @@
+{
+ "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+ "scripts": {
+  "abd42b0491": "*Divide undoes multiply*. / 7 × 8 = 56. | 56 ÷ 7 = [8].",
+  "76877e681b": "362 is between / 360 and 370. / It is *closer* to 360. | 362 rounds / to [360].",
+  "2c52d2d4cd": "0 tens, so I *exchange* / 1 hundred for 10 tens. / Then 1 ten for 10 ones. | Ones [6], tens [4], / hundreds [3]. / 603 − 257 = [346].",
+  "1a01333827": "*Before* means earlier. / I count back / 15 minutes from 9:00. | 15 minutes before 9:00 / is [8:45].",
+  "63ea953e99": "How many 6s / make 24? / 6, 12, 18, 24. | 24 ÷ 6 = [4].",
+  "b772d98c4b": "What times 5 / is 30? / *Divide undoes multiply*. | [6] × 5 = 30.",
+  "c08235930b": "The long bar is / 3 *copies* of 5. | 15 is [3] times / as many as 5.",
+  "e5d9882ae0": "*Times as many*? / I divide: big ÷ small. / *More*? I subtract. | Times as many: / I [divide]. / More: I [subtract].",
+  "e2260dcfdd": "*Times as many* means / how many 6s fit in 18. / I divide: big ÷ small. | 18 = n × 6. / n = 18 ÷ 6 = [3]. / [3] times as long.",
+  "0dbcef4631": "*More*? I subtract. / *Times as many*? / I divide. | 12 − 4 = [8] more. / 12 ÷ 4 = [3]. / [3] times as many.",
+  "65ba229cb4": "8 copies of the ball / make QR 72. / I divide: big ÷ small. | 72 = 8 × b. / b = 72 ÷ 8 = [9]. / The ball costs QR [9].",
+  "170198c923": "*Times as tall* means / how many 5s fit in 35. / I divide. | 35 = n × 5. / n = 35 ÷ 5 = [7]. / [7] times as tall.",
+  "2ff9e478fe": "*More*? I subtract. / *Times as many*? / I divide. | 24 − 6 = [18] more laps. / 24 ÷ 6 = [4]. / [4] times as many.",
+  "92f2066224": "The times is known. / 4 *times as much* / means I multiply. | d = 4 × 12 = [48]. / The dog weighs [48] pounds.",
+  "265f19e4ad": "5 copies of the book / make QR 40. / I divide: big ÷ small. | 40 = 5 × b. / b = 40 ÷ 5 = [8]. / The book costs QR [8].",
+  "58c326cff4": "*Times as many*? / I divide: big ÷ small. | 20 ÷ 4 = [5]. / 20 is [5] times / as many as 4.",
+  "a3fa5f62c5": "*Times as many*? / I divide: big ÷ small. | 27 = n × 9. / n = 27 ÷ 9 = [3]. / Sam has [3] times as many.",
+  "7b9fa4bf97": "*Times as much*? / I divide: big ÷ small. | 56 ÷ 8 = [7]. / I circle [b], [7] times.",
+  "5ab75f2dfd": "24 is how many *more*. / Times as many? / I divide. | 32 ÷ 8 = [4]. / Ben has [4] times as many. / It is [false].",
+  "d112ec1c6e": "*Times as long*? / I divide: big ÷ small. | 45 = n × 9. / n = 45 ÷ 9 = [5]. / [5] times as long.",
+  "feecb87a0d": "4 copies of Sam's money / make QR 28. / I divide: big ÷ small. | 28 = 4 × s. / s = 28 ÷ 4 = [7]. / Sam has QR [7].",
+  "40d0696a4a": "*How many more*? / I subtract: big − small. | 15 − 5 = [10]. / Ty has [10] more cards.",
+  "240ce75d6f": "9 copies of the helmet / make QR 90. / I divide: big ÷ small. | 90 = 9 × h. / h = 90 ÷ 9 = [10]. / The helmet costs QR [10].",
+  "4f9e5ae6c2": "*Times as many*? / I divide: big ÷ small. | 42 = n × 6. / n = 42 ÷ 6 = [7]. / Tom read [7] times as many.",
+  "90bffdae06": "*More*? I subtract. / *Times as heavy*? / I divide. | 48 − 6 = [42] pounds more. / 48 ÷ 6 = [8]. / [8] times as heavy."
+ }
+}

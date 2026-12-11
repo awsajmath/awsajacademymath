@@ -1,0 +1,29 @@
+{
+ "slug": "g2-what-is-perimeter",
+ "scripts": {
+  "2feb203993": "I *count in 5s*. | 5, 10, 15, [20]. / 5 + 5 + 5 + 5 / = [20].",
+  "6ccd63a746": "*Double* 3 tens / is 6 tens. | 30 + 30 = [60]. / Double 30 is [60].",
+  "9863c06b1f": "The *ones digit* / tells odd or even. | 7 is odd, / so 47 is [odd].",
+  "8b7b79b47b": "I take away *tens*. / The 2 ones stay. | 80 − 40 = [40]. / 82 cm − 40 cm / = [42] cm.",
+  "8f2fdfc054": "Double 6 / is *6 + 6*. | 6 + 6 = [12].",
+  "ea7b7d70df": "I count / each side *once*. | A rectangle has [4] sides.",
+  "cfd2a9ce7e": "A *pentagon* has / 5 straight sides. | A pentagon has [5] sides.",
+  "d3ae88683d": "*Perimeter* is / the length all the way / around the edge. | 4 + 2 + 4 + 2 / = [12]. / The perimeter is [12] cm.",
+  "d9183beff7": "Only a *closed* shape / has a perimeter. | [B] is closed. / I circle [B].",
+  "aded5ec829": "*Perimeter*: I add / all the sides. | 2 + 2 + 2 + 2 / = [8]. / The perimeter is [8] cm.",
+  "984cf0269a": "I count each side / on the *edge* once. | 3 + 2 + 3 + 2 / = [10]. / The perimeter is [10] cm.",
+  "8b7ad2f05b": "*Perimeter*: I add / all the sides. | 5 + 3 + 5 + 3 / = [16]. / The perimeter is [16] cm.",
+  "d3e6d353fe": "I count each side / on the *edge* once. | The perimeter is [10] cm.",
+  "43fd3b8c36": "Only a *closed* shape / has a perimeter. | [A] and [C] are closed. / B and D have gaps.",
+  "d1b15ad4cf": "*Perimeter*: I add / all the sides. | 3 + 3 + 3 + 3 / = [12]. / The perimeter is [12] cm.",
+  "3f15dde81d": "*Perimeter*: I add / all the sides. | 4 + 3 = [7]. / 7 + 5 = [12]. / The perimeter is [12] cm.",
+  "75a67046f9": "*Around* means / all 4 sides. | 6 + 4 + 6 + 4 / = [20]. / Sara walks [20] m.",
+  "15e251e7e0": "*Perimeter*: I add / all the sides. | 4 + 4 + 4 + 4 / = [16]. / The perimeter is [16] cm.",
+  "9eda6e0b06": "I count each side / on the *edge* once. | 2 + 2 + 2 + 2 / = [8]. / The perimeter is [8] cm.",
+  "b82c8e24db": "A *closed* shape / has no gap. | [B] is closed. / I circle [B].",
+  "3dc95301af": "I count each side / on the *edge* once. | 4 + 2 + 4 + 2 / = [12]. / The perimeter is [12] cm.",
+  "e843236640": "*Perimeter* is the edge, / not the squares inside. | Max counted [inside]. / The edge is [10] cm. / I circle [No].",
+  "d92ea30ba6": "*Many shapes* / have a perimeter of 8. | A 2 by 2 square: / 2 + 2 + 2 + 2 / = [8] cm.",
+  "2f92a7c50c": "Only a *closed* shape / has a perimeter. | An open shape has a [gap]. / I cannot go all the way [around]."
+ }
+}

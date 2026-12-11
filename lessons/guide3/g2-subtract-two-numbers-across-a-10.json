@@ -1,7 +1,7 @@
 {"slug": "g2-subtract-two-numbers-across-a-10",
  "slides": [
   {"n": 1, "say": "Today we subtract in columns and exchange 1 ten for 10 ones.", "ask": "Which column do we start with?", "look_for": {"right": "The ones.", "mistake": "Taking the smaller digit from the bigger one."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 36 + 48?", "look_for": {"right": "1: 7 · 2: one half · 3: 150 · 4: 84", "mistake": "Writes 74 for box 4: forgets to regroup the 14 ones."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 36 + 48?", "look_for": {"right": "1: 7 · 2: one half · 3: 150 · 4: 84", "mistake": "Writes 74 for box 4: forgets to exchange the 14 ones."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What comes next: 50, 100?", "look_for": {"right": "1: 7 · 2: one half · 3: 150 · 4: 84", "mistake": "Writes 101 for box 3: counts on in 1s, not 50s."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "What is 11 ones − 5 ones?", "look_for": {"right": "5: 6 ones · 6: 12 · 7: 111", "mistake": "Writing 16: adding."}},
   {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 234 − 123?", "look_for": {"right": "5: 6 ones · 6: 12 · 7: 111", "mistake": "7: writes 357: adds 234 + 123 instead of subtracting."}},
@@ -22,6 +22,6 @@
   {"n": 20, "say": "Subtract each column, ones first.", "ask": "What is the answer?", "look_for": {"right": "306", "mistake": "Writes 36: leaves out the 0 in the tens."}},
   {"n": 21, "say": "Check the ones column first.", "ask": "Is Yousef right?", "look_for": {"right": "No", "mistake": "Circles Yes: takes 3 from 8 in the ones, not exchanging."}},
   {"n": 22, "say": "Take the shorter from the longer: 262 − 129.", "ask": "What is the difference?", "look_for": {"right": "133 cm (262 − 129)", "mistake": "Adding the lengths: 391."}},
-  {"n": 23, "say": "First find 3B: 426 − 118.", "ask": "What is the total for both classes?", "look_for": {"right": "3B collects 308 dirhams · 426 + 308 = 734 dirhams", "mistake": "Writes 308: finds 3B but does not add both classes."}},
+  {"n": 23, "say": "First find 3B: 426 − 118.", "ask": "What is the total for both classes?", "look_for": {"right": "3B collects 308 riyals · 426 + 308 = 734 riyals", "mistake": "Writes 308: finds 3B but does not add both classes."}},
   {"n": 24, "say": "Look at the ones first.", "ask": "What is 325 − 119?", "look_for": {"right": "Yes (5 − 9: not enough) · 206", "mistake": "Writing 26: leaving out the 0."}}
  ]}

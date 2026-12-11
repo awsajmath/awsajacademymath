@@ -1,8 +1,8 @@
 {"slug": "g1-order-objects-and-numbers",
  "slides": [
   {"n": 1, "say": "Today we put numbers in order from smallest to greatest.", "ask": "Which is smaller, 45 or 54?", "look_for": {"right": "45. 4 tens is less than 5 tens.", "mistake": "Picks 54 because 4 is less than 5."}},
-  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 6 + 4 + 3?", "look_for": {"right": "1: 13 · 2: 1 quarter · 3: 2 · 4: 40", "mistake": "Box 3: writes 18, adding 8 and 10."}},
-  {"n": 3, "say": "Let's check each box together.", "ask": "What goes with 8 to make 10?", "look_for": {"right": "1: 13 · 2: 1 quarter · 3: 2 · 4: 40", "mistake": "Box 4: reads the mark next to the arrow."}},
+  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 6 + 4 + 3?", "look_for": {"right": "1: 13 · 2: 1 fourth · 3: 2 · 4: 40", "mistake": "Box 3: writes 18, adding 8 and 10."}},
+  {"n": 3, "say": "Let's check each box together.", "ask": "What goes with 8 to make 10?", "look_for": {"right": "1: 13 · 2: 1 fourth · 3: 2 · 4: 40", "mistake": "Box 4: reads the mark next to the arrow."}},
   {"n": 4, "say": "Show me what you already know about numbers.", "ask": "Which is greater, 38 or 83?", "look_for": {"right": "5: 45 · 6: 83 · 7: 26", "mistake": "6: picks 38 because 8 is big."}},
   {"n": 5, "say": "Let's check each answer together.", "ask": "What is 2 tens and 6 ones?", "look_for": {"right": "5: 45 · 6: 83 · 7: 26", "mistake": "7: writes 62, swapping the digits."}},
   {"n": 6, "say": "Compare the tens first, then the ones.", "ask": "Which is smallest: 12, 25 or 31?", "look_for": {"right": "12. In order: 12, 25, 31. 1 ten is the fewest tens.", "mistake": "Picks 31: sees only 1 one and thinks it is smallest."}},

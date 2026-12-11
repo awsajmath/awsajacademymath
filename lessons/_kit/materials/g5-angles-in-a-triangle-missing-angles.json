@@ -1,0 +1,185 @@
+{
+ "slug": "g5-angles-in-a-triangle-missing-angles",
+ "title": "Angles in a triangle - missing angles",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "straws",
+  "coins_notes",
+  "ruler",
+  "angle_tools",
+  "stickers",
+  "cubes",
+  "fraction_pieces"
+ ],
+ "materials": [
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Cross 2 straws (or 2 pencils) like the picture.",
+   "sources": [
+    "Check 6",
+    "You Do (slide 15)",
+    "2 · ★",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Find the first angle with one fact: b on the line. Write it on a sticky note on the picture.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "3 · ★★",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay a ruler: the edge is a straight line, a half turn.",
+   "sources": [
+    "Check 5",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 12 more"
+   ]
+  },
+  {
+   "id": "angle_tools",
+   "item": "Right-angle checker or protractor",
+   "amount": "1 tool per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Open an angle maker to 137° on the ruler. The rest of the half turn is the missing angle.",
+   "sources": [
+    "Check 5",
+    "We Do (slide 10)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "Exit 1",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "stickers",
+   "item": "Stickers or sticky notes",
+   "amount": "5 stickers per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Find the first angle with one fact: b on the line. Write it on a sticky note on the picture.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "3 · ★★",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "30 cubes per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Stack 3 layers: 10, 20, 30 cubes.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "fraction_pieces",
+   "item": "Fraction strips or pieces",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take a fraction strip in 10 parts. Cover 9 parts.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-angles-in-a-triangle-missing-angles/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-angles-in-a-triangle-missing-angles/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "angle",
+   "name": "Angle maker"
+  },
+  {
+   "id": "protractor",
+   "name": "Protractor"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  }
+ ],
+ "support_line": "A fact card (line 180°, vertically opposite equal, triangle 180°, point 360°), colored pencils, an angle maker.",
+ "problems_scanned": 35
+}

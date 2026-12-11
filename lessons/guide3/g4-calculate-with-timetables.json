@@ -120,8 +120,8 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count on to 11:00 first, then on to 11:10.",
+   "ask": "How many minutes from 10:45 to 11:10?",
    "look_for": {
     "right": "15 + 10 = 25 minutes",
     "mistake": "Writes 65 minutes for 10:45 to 11:10: subtracts 1110 − 1045."
@@ -129,20 +129,20 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count on from 09:50 to 10:00, then on to 10:35.",
+   "ask": "How long does Train 1 take?",
    "look_for": {
     "right": "09:50 to 10:35: 10 + 35 = 45 minutes",
-    "mistake": "Writes 65 minutes for 10:45 to 11:10: subtracts 1110 − 1045."
+    "mistake": "Writes 85 minutes: subtracts 1035 − 950 like whole numbers."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Read the Stadium row and find the last time before 11:10.",
+   "ask": "Which is the latest train Sara can take?",
    "look_for": {
     "right": "Train 2 (gets there at 11:05). 10:20 to 11:05 is 45 minutes.",
-    "mistake": "Writes 65 minutes for 10:45 to 11:10: subtracts 1110 − 1045."
+    "mistake": "Picks Train 3: it gets to the Stadium at 11:33, too late."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Read the School row and find the first time after 08:00.",
+   "ask": "Which bus leaves School next after 08:00?",
    "look_for": {
     "right": "Bus B; 08:55",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Picks Bus A: it left at 07:45, before Laila got there."
    }
   },
   {

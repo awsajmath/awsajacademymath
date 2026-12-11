@@ -1,0 +1,28 @@
+{
+ "slug": "k-make-doubles",
+ "lines": {
+  "8046343483": "Smaller: count a tower of 3 first, touching each cube. Then 7.",
+  "12a2564a63": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
+  "d3d970052b": "Smaller: 4 or 9 first. Then 14 or 19. Ask, which comes after?",
+  "d7121c4c4a": "Pattern first: after 19 comes 20, after 29 comes 30. Then after 49.",
+  "0ca9f6940d": "Smaller: 2 and 2 first, then 3 and 2. Ask each time, the same?",
+  "b6dddf9b87": "Smaller: 1 and 1 first, then 2 and 2.",
+  "566f223f0b": "Give the first step: say 4 for the first hand. Student counts on 5, 6, 7.",
+  "92d1e51606": "Act it out: student shows 3 fingers, partner shows the same 3. Count them all: double 3 is 6.",
+  "424334332d": "Smaller: double 1 and double 2 on fingers first. Then double 3.",
+  "1f089556ec": "Smaller: double 2 first: 2 + 2 = 4. Then double 4.",
+  "54f3202fca": "Fewer: match double 2 only. Say: the same number twice. Then double 3.",
+  "6268fe1a2f": "Choice of 2: show 3 and 3, and 4 and 3. Ask, which is a double?",
+  "887380113e": "Prerequisite first: show 3 and 3 and count all. Then ask, true or false, double 3 is 4?",
+  "83af75c298": "Smaller: double 1 on fingers first. Then double 2.",
+  "575e374018": "Smaller: double 2 with dice first. Then double 4.",
+  "95ceb0dfda": "Fewer: match double 1 and double 4 only. Then double 6.",
+  "6667264a90": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6e831ad96a": "Smaller: double 2 on the plate first. Then double 3.",
+  "f6844c29c1": "Smaller: double 5 first: 10. Then double 7.",
+  "470842e122": "Smaller: the same number twice to make 4 first: 2 + 2. Then make 8.",
+  "386b0bcd2d": "Prerequisite first: double 1 is 2. Then 1 ten and 1 ten is 2 tens: 20.",
+  "7cbda4e42e": "Smaller: now there are 4. How many first? Double 2 is 4. Then 10.",
+  "057559cf46": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

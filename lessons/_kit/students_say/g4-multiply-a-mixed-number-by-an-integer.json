@@ -1,0 +1,30 @@
+{
+ "slug": "g4-multiply-a-mixed-number-by-an-integer",
+ "scripts": {
+  "01d5206030": "9 × 6 is / 1 group of 6 / *less* than 10 × 6. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "4256dba9af": "No tens, so I *exchange* / 1 hundred for 10 tens, / then 1 ten for 10 ones. | Ones [4], tens [5], / hundreds [3]. / 702 − 348 = [354].",
+  "9da435451d": "I jump to / the *next hour* first. | To 10:00 is [25] minutes. / Then [10] more minutes. / 25 + 10 = [35] minutes.",
+  "47ada341a8": "The hundreds digit is 5. / A *5 rounds up* / to the next thousand. | 34,567 rounds / to [35,000].",
+  "b515ac031a": "× 3 means *3 groups* / of 2 fifths. | 2 fifths × 3 / = [6] fifths.",
+  "575ea76c8b": "4 × 3 is / *4 groups* of 3. | 4 × 3 = [12].",
+  "166be33062": "*5 fifths* make 1 whole. | 6 fifths = / 1 and [1] fifth.",
+  "54f841f108": "A *mixed number* / is a whole and a fraction. / I *partition* it into 2 parts. | I multiply the [whole part], / then the [fraction part], / then I [add].",
+  "2f44bea165": "I *partition* 2 and 1 fifth / into 2 and 1 fifth. / I multiply *both parts*. | 2 × 3 = [6]. / 1 fifth × 3 = [3] fifths. / So [6 and 3 fifths].",
+  "fdffdc9789": "I multiply *both parts*. / 4 fifths × 4 = [16 fifths] / = [3 and 1 fifth]. | 1 × 4 = [4]. / 4 + 3 and 1 fifth / = [7 and 1 fifth].",
+  "3276207901": "I count the *fourths*. / 4 fourths make 1 whole. | 3 groups of 5 fourths / = [15] fourths / = [3 and 3 fourths].",
+  "96c7514ace": "I multiply *both parts*. | 1 × 3 = [3]. / 2 sevenths × 3 = [6] sevenths. / So [3 and 6 sevenths].",
+  "d8a89b37ea": "I multiply *both parts*. / 2 × 2 = [4]. / 3 fourths × 2 = [6] fourths. | 6 fourths = [1 and 2 fourths]. / 4 + 1 and 2 fourths / = [5 and 2 fourths].",
+  "524471e035": "I multiply *both parts*, / the whole and the fraction. | Row 1 is [True]. / Row 2 is [False]: / it is [6 and 3 fourths].",
+  "47e82fb8ce": "3 × 1 = [3]. / 3 × 3 eighths = [9] eighths. / *8 eighths* make 1 whole. | 9 eighths = [1 and 1 eighth]. / 3 + 1 and 1 eighth / = [4 and 1 eighth]: [b].",
+  "edcf90d71f": "I multiply *both parts*. | 1 × 4 = [4]. / 1 sixth × 4 = [4] sixths. / So [4 and 4 sixths].",
+  "36e3d5c38c": "4 ribbons means *× 4*. / I multiply *both parts*. / 2 × 4 = [8]. | 2 fifths × 4 = [8 fifths] / = [1 and 3 fifths]. / Total: [9 and 3 fifths] m.",
+  "106a92403f": "9 fifths is *more than 1*. / Not finished: I circle [No]. | 9 fifths = [1 and 4 fifths]. / 6 + 1 and 4 fifths / = [7 and 4 fifths].",
+  "6328618f07": "I multiply *both parts*. | 1 × 3 = [3]. / 1 seventh × 3 = [3] sevenths. / So [3 and 3 sevenths].",
+  "7c22886b97": "I multiply *both parts*. | 2 × 3 = [6]. / 1 ninth × 3 = [3] ninths. / So [6 and 3 ninths].",
+  "2669e88e2b": "I count the *halves*. / 2 halves make 1 whole. | 3 groups of 3 halves / = [9] halves / = [4 and 1 half].",
+  "4715cc4a99": "I multiply *both parts*. / 1 × 3 = [3]. / 3 fourths × 3 = [9] fourths. | 9 fourths = [2 and 1 fourth]. / 3 + 2 and 1 fourth / = [5 and 1 fourth].",
+  "49ea37198b": "4 × 1 = [4]. / 4 × 2 thirds = [8] thirds. / *3 thirds* make 1 whole. | 8 thirds = [2 and 2 thirds]. / 4 + 2 and 2 thirds / = [6 and 2 thirds]: [c].",
+  "9a0ed26ffd": "I work on / the *whole part* first. | [3] × 3 = 9. / 1 fourth × 3 = [3] fourths. / The missing number is [3].",
+  "92e81672db": "3 × 2 = [6]. / 3 × 2 fifths = [6] fifths. / *5 fifths* make 1 whole. | 6 fifths = [1 and 1 fifth]. / 6 + 1 and 1 fifth / = [7 and 1 fifth]."
+ }
+}

@@ -1,8 +1,12 @@
 /* Stems on the slide (Tim, 4 Dec, Simplify item 9; mockup handoff/simplify/09-stems.png).
    - "I can" under the slide title: the lesson's objective (its studentIntro "In this lesson we will ..."; else the Title
      slide's "I can"), small, the same place and style in every grade.
-   - "Say it" strip at the bottom: the general stem "I know ___ because ___." and this problem's stem from the Guide's
-     ELL access box (the quoted frame with a blank, e.g. “The tens digit goes up by ___.”).
+   - "Students say" strip at the bottom (Tim, 11 Dec; mockups /mnt/project-files/d0/mockups/students-say-*.png): this
+     problem's sentence from the Guide's ELL access box, numbers bold blue. Before Show answer its answers are blue blanks;
+     after Show answer they fill in (bold blue) and the class echoes the whole sentence. In the sentence an answer is
+     written in square brackets: “I know 9 − 4 = [5], so 19 − 4 = [15].” An old frame's ___ stays a blank; an old full
+     sentence (no blank, no [answer]) gives the answer away, so it shows only after Show answer. No general stem.
+     In the PDF view the same sentence is a blue "Students say" card in the Guide panel (guide3.js).
    Both sit in one layer over the slide (#stemLayer, no taps: the pens draw through it). The slide's fill area
    (player.js fillSlide) is told to leave their room (CSS variables on the section), so the problem still fills, large
    and centered, the rest of the slide. Grid slides (warm-up, check and exit boxes) keep their whole space: no stems.
@@ -16,10 +20,9 @@
   // two switches (Tim, 4 Dec): "I can" and "Say it". ?stems=1 / ?stems=0 sets both (tests).
   // I can: on by default. Say it: on by default when My class has the ELL group (awsaj_class.groups has "ell"), else off,
   // until the teacher sets it; then the teacher's choice is remembered. Automated browsers: both off unless ?stems=1.
-  const LSI = 'awsajPlayer:stemsIcan', LSS = 'awsajPlayer:stemsSay';
+  const LSI = 'awsajPlayer:stemsIcan', LSS = 'awsajPlayer:studentsSay';     // Students say: its own key (the old Say it choice does not carry over)
   const lsGet = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
   const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { } };
-  const hasEll = () => { try { const c = JSON.parse(localStorage.getItem('awsaj_class') || 'null'); return !!(c && Array.isArray(c.groups) && c.groups.includes('ell')); } catch (e) { return false; } };
   const Q = (location.search.match(/[?&]stems=(\w+)/) || [])[1];
   const WD = navigator.webdriver && Q !== 'auto';     // ?stems=auto: the teacher defaults, choices cleared (tests)
   (() => { const q = Q;
@@ -27,16 +30,15 @@
     if (q) { const v = q === '0' || q === 'off' ? 'off' : 'on'; lsSet(LSI, v); lsSet(LSS, v); }
     const old = lsGet(LSK); if (old && !lsGet(LSI)) lsSet(LSI, old); })();          // the one switch before: keeps its I can choice
   let icanOn = (() => { const v = lsGet(LSI); return v ? v === 'on' : !WD; })();
-  let sayOn = (() => { const v = lsGet(LSS); return v ? v === 'on' : !WD && hasEll(); })();
+  let sayOn = (() => { const v = lsGet(LSS); return v ? v === 'on' : !WD; })();     // on by default for every class (Tim, 11 Dec)
   let on = icanOn || sayOn;
   const S = window.AwsajStems = { on: () => on, ican: () => icanOn, say: () => sayOn };
   const L = window.LESSON || {};
   const CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   // ___ (any run of 2+ underscores) -> a blank to say aloud
-  const blanks = s => esc(s).replace(/_{2,}/g, '<span class="st-blank"></span>');
   const GEN = 'I know ___ because ___.';
-  const GEO = { gap: 8, ican: 46, sayH: 74, sayB: 14 };      // slide px (1600 x 900)
+  const GEO = { gap: 8, ican: 46, sayH: 88, sayB: 14 };      // sayH: room for a two-line Students say script      // slide px (1600 x 900)
 
   // the lesson's objective (studentIntro: "In this lesson we will find the heavier one and the lighter one." -> "find the
   // heavier one and the lighter one"), so it never contradicts a slide (the Title slide's line can name one side only:
@@ -59,11 +61,38 @@
       let n = h.tagName === 'H4' || h.tagName === 'H5' ? h.nextElementSibling : h.parentElement;
       for (let k = 0; n && k < 3 && !/^H[45]$/.test(n.tagName); k++, n = n.nextElementSibling) out.push(n.textContent);
     });
-    const txt = out.join(' ');
-    const quotes = [...txt.matchAll(/[“"]([^”"]{3,120})[”"]/g)].map(m => m[1].trim());
-    const q = quotes.find(x => /_{2,}/.test(x)) || '';          // a frame with a blank only: a full sentence can give the answer away
-    return q && q.replace(/\s+/g, ' ') !== GEN ? q : '';
+    return sayOf(out.join(' '));
   }
+  // the Students say sentence in an ELL line: the first quote with a blank or an [answer], else the first quote
+  function sayOf(txt) {
+    const quotes = [...String(txt || '').matchAll(/[“"]([^”"]{3,300})[”"]/g)].map(m => m[1].trim().replace(/\s+/g, ' ')).filter(q => q !== GEN);
+    return quotes.find(x => /_{2,}|\[[^\]]+\]/.test(x)) || quotes[0] || '';
+  }
+  // the sentence as HTML: numbers bold blue; [answer] a blank until shown; ___ a blank. '' when there is nothing to show yet
+  // (a full sentence with no blank and no [answer] waits for Show answer: it would give the answer away)
+  function sayHtml(q, shown) {
+    if (!q) return '';
+    if (!shown && !/_{2,}|\[[^\]]+\]/.test(q)) return '';
+    q = q.replace(/\s+/g, ' ');
+    const num = t => esc(t).replace(/\d+(?:[.,]\d+)*/g, n => `<span class="st-n">${n}</span>`);
+    // a script has two lines, the idea and then the answer, split by " | "; " / " splits a line into short echo chunks
+    // (the teacher says a chunk, the class echoes it); *word* is the key word, in bold
+    return q.split(/(\[[^\]]+\]|_{2,}|\s*\|\s*|\s+\/\s+|\*[^*]+\*)/).map(part => {
+      if (/^\s*\|\s*$/.test(part)) return '<br>';
+      if (/^\s+\/\s+$/.test(part)) return '<span class="st-cut"></span>';     // " / ": the next echo chunk (Tim: short chunks the class can echo)
+      if (/^\*[^*]+\*$/.test(part)) return `<b class="st-key">${num(part.slice(1, -1))}</b>`;
+      if (/^_{2,}$/.test(part)) return '<span class="st-blank"></span>';
+      const m = part.match(/^\[([^\]]+)\]$/);
+      if (m) return shown ? `<span class="st-n st-ans">${esc(m[1])}</span>` : '<span class="st-blank"></span>';
+      return num(part);
+    }).join('');
+  }
+  const ansOn = () => { try { const A = P && P.answer; return !!(A && A.has && A.has() && A.shown()); } catch (e) { return false; } };
+  // Next fills the answers in first (Tim, 11 Dec: "until show answer OR until you click through to the next problem"):
+  // the first Next on a problem whose script still has blanks reveals them; the next Next moves on
+  let revealedAt = '';
+  const where = () => { try { const m = P.nav.mode(); if (m === 'sheet') { const q = P.nav.sheetQ(); return 'sheet:' + (q ? q.q : ''); } return 'slide:' + cur() + ':' + (P.pick ? P.pick() : ''); } catch (e) { return ''; } };
+  const ansShown = () => ansOn() || (revealedAt && revealedAt === where());
 
   let layer, P;
   const cur = () => { try { return P.nav.cur(); } catch (e) { return 0; } };
@@ -82,41 +111,91 @@
     const cb = getComputedStyle(bar), cs = getComputedStyle(sec);
     return (parseFloat(cs.paddingTop) || 0) + (parseFloat(cb.marginTop) || 0) + (parseFloat(cb.height) || 0) || 20;
   }
+  // the Class echo strip's room at the bottom: only while the strip shows on the slide. A sentence with no blank shows
+  // once the answer is shown, so until then the problem keeps that height (the G1 mass bags shrank to 0.66 of the width
+  // under an empty band); draw() sets it again when the strip comes or goes, and the slide is filled again
+  const botFor = shown => (shown ? GEO.sayB + GEO.sayH + 12 : 14) + 'px';
+  const sayNow = i => { const raw = (L.guideSlides || [])[i] || ''; if (!raw) return false;
+    const n = (raw.match(/class="gq\b/g) || []).length;
+    for (let k = 0; k < Math.max(1, n); k++) if (sayHtml(ellStem(i, k), false)) return true;
+    return false; };
   const topFor = bb => (icanOn ? bb + GEO.gap + GEO.ican + 8 : bb + 14) + 'px';
   // every slide that takes stems leaves their room (set before it is filled, so the fill counts it)
   function reserve() {
-    (P.slides || []).forEach(sec => {
+    (P.slides || []).forEach((sec, i) => {
       const u = on && usable(sec);
       sec.classList.toggle('st', !!u);
       if (!u) { sec.style.removeProperty('--st-top'); sec.style.removeProperty('--st-bot'); return; }
       const bb = barBottom(sec);
       sec.style.setProperty('--st-top', topFor(bb));     // off: the fill's own top / bottom
-      sec.style.setProperty('--st-bot', (sayOn ? GEO.sayB + GEO.sayH + 12 : 14) + 'px');
+      sec.style.setProperty('--st-bot', botFor(sayOn && sayNow(i)));
     });
   }
+  // PDF view (Tim, 11 Dec): a large Students say banner for the focused problem (the yellow frame), over the PDF area,
+  // on the half away from that problem so it never covers it
+  let banner;
+  function drawBanner(mode) {
+    if (!banner) { banner = document.createElement('div'); banner.id = 'stemBanner'; banner.setAttribute('aria-live', 'polite'); banner.hidden = true; document.body.appendChild(banner); }
+    const q = mode === 'sheet' && sayOn ? sheetStem() : '', sh = q ? sayHtml(q, ansShown()) : '';
+    const sheet = document.getElementById('sheet');
+    if (!sh || !sheet || !sheet.offsetHeight) { banner.hidden = true; return; }
+    const a = sheet.getBoundingClientRect(), g = document.getElementById('guide'), gr = g && g.offsetWidth ? g.getBoundingClientRect() : null;
+    const right = gr && gr.left > a.left + 200 ? Math.min(a.right, gr.left) : a.right;
+    const f = document.querySelector('.sfocus'), fr = f && f.getBoundingClientRect();
+    const top = !!fr && (fr.top + fr.bottom) / 2 > (a.top + a.bottom) / 2;     // the problem is low: the banner goes up
+    banner.className = /<br>/.test(sh) ? 'sb-two' : '';
+    banner.style.cssText = `left:${Math.round(a.left + 16)}px;width:${Math.round(right - a.left - 32)}px;` + (top ? `top:${Math.round(a.top + 12)}px` : `bottom:${Math.round(innerHeight - a.bottom + 12)}px`);
+    banner.innerHTML = `<b>Class echo</b><span class="st-own">${sh}</span>`;
+    banner.hidden = false;
+  }
+  // change the class only when it differs: classList.remove always writes the attribute, and the slides' class observer
+  // would then call draw again, for ever
+  const setHas = (x, v) => { if (x && x.classList.contains('st-has') !== v) x.classList.toggle('st-has', v); };
   function draw() {
     if (!layer) return;
     const sec = secOn(), mode = P && P.nav ? P.nav.mode() : 'slides';
-    if (!on || mode !== 'slides' || !usable(sec)) { layer.hidden = true; return; }
+    drawBanner(mode);
+    (P.slides || []).forEach(x => x !== sec && setHas(x, false));
+    if (!on || mode !== 'slides' || !usable(sec)) { layer.hidden = true; if (sec) setHas(sec, false); return; }
     const bb = barBottom(sec);
     // the room is the line's own: if it was set aside for another bar height (measured while the slides were hidden),
     // set it again from the bar as drawn and fill the slide again, so the content starts below the line
     if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-top') !== topFor(bb)) { sec.style.setProperty('--st-top', topFor(bb)); try { P.show(cur()); } catch (e) { } }
     const side = sec.querySelector(':scope > .badge.pb') ? 110 : 50;
-    const ic = ican(), st = ellStem(cur(), P.pick ? P.pick() : -1);
+    const ic = ican(), st = ellStem(cur(), P.pick ? P.pick() : -1), sh = sayHtml(st, ansShown());
+    if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-bot') !== botFor(!!(sayOn && sh))) {
+      sec.style.setProperty('--st-bot', botFor(!!(sayOn && sh))); try { P.refit(); } catch (e) { } }
+    // the strip carries the answer: the green answer banner stays off this slide, so nothing covers the problem
+    setHas(sec, !!(sayOn && sh));
     layer.hidden = false;
     layer.innerHTML = (ic && icanOn ? `<div class="st-ican" style="top:${bb + GEO.gap}px;left:${side}px;right:50px;height:${GEO.ican}px"><b>I can</b><span>${esc(ic)}</span></div>` : '') +
-      (sayOn ? `<div class="st-say" style="bottom:${GEO.sayB}px;left:50px;right:50px;height:${GEO.sayH}px"><b>Say it</b><span class="st-gen">${blanks(GEN)}</span>` +
-      (st ? `<span class="st-own">${blanks(st)}</span>` : '') + '</div>' : '');
+      (sayOn && sh ? `<div class="st-say${/<br>/.test(sh) ? ' st-two' : ''}" style="bottom:${sayBottom(sec)}px;left:50px;right:50px;height:${GEO.sayH}px"><b>Class echo</b><span class="st-own">${sh}</span></div>` : '');
   }
+  // the green answer banner (Show answer) sits at the foot of the slide: the strip then goes just above it
+  function sayBottom(sec) {
+    const a = ansShown() && sec && [...sec.querySelectorAll('.answer')].find(e => !e.hidden && e.offsetHeight);
+    if (!a) return GEO.sayB;
+    const st = document.getElementById('stage').getBoundingClientRect(), k = st.width / 1600 || 1, r = a.getBoundingClientRect();
+    return Math.max(GEO.sayB, Math.round(900 - (r.top - st.top) / k + 8));
+  }
+  // the focused problem's script in the PDF view: its note in guideProblems (the same note the Guide shows there)
+  function sheetStem() {
+    try { const q = P.nav.sheetQ(), gp = q && (L.guideProblems || {})[q.q]; if (!gp || !gp.html) return '';
+      const box = document.createElement('div'); box.innerHTML = gp.html;
+      const h = [...box.querySelectorAll('h4')].find(x => /^\s*ell/i.test(x.textContent));
+      return h && h.nextElementSibling ? sayOf(h.nextElementSibling.textContent) : ''; } catch (e) { return ''; }
+  }
+  const curStem = () => { const m = P && P.nav ? P.nav.mode() : 'slides'; return m === 'sheet' ? sheetStem() : ellStem(cur(), P.pick ? P.pick() : -1); };
+  const hidden = () => { const q = curStem(); return !!q && /\[[^\]]+\]/.test(q) && !ansShown(); };
+  function reveal() { revealedAt = where(); draw(); if (window.AwsajGuide3 && window.AwsajGuide3.sched) window.AwsajGuide3.sched(); }
   function refill() { reserve(); try { P.show(cur()); } catch (e) { } draw(); }
   function set(which, v) {
     if (which === 'ican') { icanOn = !!v; lsSet(LSI, icanOn ? 'on' : 'off'); } else { sayOn = !!v; lsSet(LSS, sayOn ? 'on' : 'off'); }
     on = icanOn || sayOn;
     root.classList.toggle('stems', on); refill();
-    if (P && P.nav) P.nav.toast(which === 'ican' ? (icanOn ? '"I can" is on the slides.' : '"I can" is off.') : (sayOn ? '"Say it" is on the slides.' : '"Say it" is off.'));
+    if (P && P.nav) P.nav.toast(which === 'ican' ? (icanOn ? '"I can" is on the slides.' : '"I can" is off.') : (sayOn ? '"Class echo" is on the slides.' : '"Class echo" is off.'));
   }
-  Object.assign(S, { set, toggleIcan: () => set('ican', !icanOn), toggleSay: () => set('say', !sayOn), draw });
+  Object.assign(S, { set, toggleIcan: () => set('ican', !icanOn), toggleSay: () => set('say', !sayOn), draw, sayOf, sayHtml, ansShown, reveal, sheetStem });
 
   let tries = 0;
   (function wait() {
@@ -127,6 +206,19 @@
     layer = document.createElement('div'); layer.id = 'stemLayer'; layer.setAttribute('aria-live', 'polite'); layer.hidden = true;
     document.getElementById('stage').appendChild(layer);
     if (on) refill(); else draw();
+    // Next (button, arrow keys, Page Down) first fills in the answers of a script with blanks
+    const wantsReveal = () => { if (!sayOn) return false; const m = P.nav.mode();
+      if (m === 'sheet' ? !(banner && !banner.hidden) : !(document.querySelector('#stemLayer:not([hidden]) .st-say'))) return false; return hidden(); };
+    const step0 = P.step;
+    if (step0) P.step = d => { if (d > 0 && wantsReveal()) return reveal(); return step0(d); };
+    window.addEventListener('keydown', e => {
+      if (!['ArrowRight', 'ArrowDown', 'PageDown'].includes(e.key) || e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.target && e.target.closest && e.target.closest('input, textarea, select, [contenteditable]')) return;
+      if (wantsReveal()) { e.preventDefault(); e.stopImmediatePropagation(); reveal(); }
+    }, true);
+    document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#next') && wantsReveal()) { e.preventDefault(); e.stopImmediatePropagation(); reveal(); } }, true);
+    window.addEventListener('resize', () => draw());
+    (document.getElementById('sheet') || document).addEventListener('scroll', () => drawBanner(P.nav.mode()), { passive: true, capture: true });
     // a new slide or a new picked problem: draw again
     const mo = new MutationObserver(() => draw());
     P.slides.forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
@@ -135,7 +227,7 @@
     // More > Stems (simplebar.js)
     const add = () => { if (!window.AwsajBar) return;
       window.AwsajBar.add({ id: 'ican', g: 'Lesson', label: '"I can" line', ic: 'notepad-text', title: '"I can" under the slide title: show or hide', run: () => S.toggleIcan(), active: () => icanOn, avail: () => true });
-      window.AwsajBar.add({ id: 'sayit', g: 'Lesson', label: '"Say it" strip', ic: 'message-square', title: '"Say it" sentence stems at the bottom of the slide: show or hide', run: () => S.toggleSay(), active: () => sayOn, avail: () => true }); };
+      window.AwsajBar.add({ id: 'sayit', g: 'Lesson', label: '"Class echo" strip', ic: 'message-square', title: 'Teacher says it, students echo it: at the bottom of the slide: show or hide', run: () => S.toggleSay(), active: () => sayOn, avail: () => true }); };
     if (window.AwsajBar) add(); else setTimeout(add, 1500);
   })();
 })();

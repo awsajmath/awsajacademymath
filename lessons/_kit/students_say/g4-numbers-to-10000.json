@@ -1,0 +1,32 @@
+{
+ "slug": "g4-numbers-to-10000",
+ "scripts": {
+  "f170d8dd6c": "7 × 3 is / *7 groups* of 3. | 3, 6, 9, 12, 15, 18, [21]. / 7 × 3 = [21].",
+  "49da1440b7": "The long hand on 3 / is *15 minutes* past. | The short hand is past 3. / It is [3:15].",
+  "dfccb4212b": "*Perimeter* is the distance / all the way around. | 6 + 6 = [12]. / 4 + 4 = [8]. / The perimeter is [20] cm.",
+  "87863f0ab5": "*4 equal parts*. / 3 parts are *shaded*. | The fraction is / [3 fourths].",
+  "7fd44b1552": "I count *each place*. | [2] hundreds, [5] tens, [3] ones / is [253].",
+  "9c9c553973": "The digit's *place* / gives its value. | The 4 is in the [tens] place. / It is worth [40].",
+  "fbd42c5018": "I put the *parts together*. | 100 + 60 + 5 = [165].",
+  "815bdb71b7": "The digit's *place* gives its value. / Same digit, new place, new value. | There are [3] thousands, [7] hundreds, / [4] tens and [1] one. / The number is [3,741].",
+  "5dfb813090": "I count *each place*. / The comma goes after the thousands. | [5] thousands, [4] hundreds, / [4] tens, [2] ones. / The number is [5,442].",
+  "d95ae1800a": "+ 100: only the *hundreds* change. / No tens: a *0 holds* the place. | 3,741 + 100 = [3,841]. / 3,711 − 10 = [3,701].",
+  "6ae2db531e": "3 thousands, 2 hundreds, / 1 ten, 5 ones. / The *comma* goes after the thousands. | The number is [3,215].",
+  "829610799f": "The digit's *place* / gives its value. | 7,692: [7,000]. / 1,074: [70]. / 1,711: [700].",
+  "988ac34b77": "The 6 is in the *hundreds*. / 0 tens: no part. | 2,607 = 2,000 + [600] + 7.",
+  "92d9c1253c": "9 hundreds + 1 hundred / = 10 hundreds. / *10 hundreds* make 1 thousand. | 2,950 + 100 = [3,050].",
+  "6ea9c1a1e8": "6,510 − 10: / the tens are *empty*. / A *0 holds* the place. | 6,510 − 10 = [6,500]. / I circle [False].",
+  "0103b1e6df": "I count *each place*. | [2] thousands, [4] hundreds, / [1] ten, [6] ones. / The number is [2,416].",
+  "c78e7a1304": "I count *each place*. / No tens: a *0 holds* the place. | [3] thousands, [5] hundreds, / [0] tens, [8] ones. / The number is [3,508].",
+  "25e1576268": "I count *each place*. | [1] thousand, [7] hundreds, / [6] tens, [2] ones. / The number is [1,762].",
+  "8580ace39e": "The digit's *place* / gives its value. | The 7 is in the [thousands] place. / It is worth [7,000].",
+  "1dc48ed850": "+ 1,000 changes the *thousands*. / + 10 changes the *tens*. | 4,382 + 1,000 = [5,382]. / 4,382 + 10 = [4,392].",
+  "f2bdcc5b35": "The 6 is in / the *thousands* place. | It is worth [6,000]. / I circle [d].",
+  "b31886c1ab": "*Hundreds* is the 3rd place / from the right. | [295], [8,216] and [1,207]. / 2,095 has [2 thousands].",
+  "0e5cb75d6d": "The 5 is in / the *thousands* place. / 0 hundreds: no part. | 5,094 = [5,000] + 90 + 4.",
+  "d4e755346e": "9 hundreds + 1 hundred / = 10 hundreds. / *10 hundreds* make 1 thousand. | 6,904 + 100 = [7,004].",
+  "28a329ff13": "*Gets* means add. / *Gives away* means take away. | 4,250 + 100 = [4,350]. / 4,350 − 1,000 = [3,350]. / [3,350] books are left.",
+  "31be5598d6": "3,050 = 3,000 + 50. / There are *no hundreds*. / The *0 holds* the place. | The 0 shows / there are no [hundreds]. / So the 3 is worth [3,000].",
+  "8b8635a78a": "− 100 takes away / *1 hundred*. | 1,256 − 100 = [1,156]. / The [hundreds] change."
+ }
+}

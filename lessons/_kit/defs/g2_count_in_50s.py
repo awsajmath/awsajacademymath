@@ -251,10 +251,10 @@ for p, g in zip(L["prereq"], [
         watch="21 (adding 1). Response: “We count in 5s. 20 and 5 more.”",
         stuck="Gate: if counting in 5s is shaky, run the instructional assistant pre-teach (5s on fingers and a track) first."),
     _gd(intro="In this problem we add 50 and 50.",
-        steps=["Show 50 dh and 50 dh.", "2 fifties make 100.", "Write 100."],
-        tools=[{"k": "coins", "coins": [50, 50], "total": False}, NL50(0, 100, jumps=[[0, 50, "+50"], [50, 100, "+50"]])],
+        steps=["Show QR 50 and QR 50.", "2 fifties make 100.", "Write 100."],
+        tools=[{"k": "coins", "bills": [50, 50], "coins": [], "total": False}, NL50(0, 100, jumps=[[0, 50, "+50"], [50, 100, "+50"]])],
         point="2 fifties make 100: the key fact for counting in 50s.", say="“How many fifties make 100?”",
-        ell="Frame: “50 and 50 make ___.” Hold up two 50 dh coins.",
+        ell="Frame: “50 and 50 make ___.” Hold up two QR 50 notes.",
         tier2="Use 5 + 5 = 10 first: “5 tens and 5 tens make 10 tens.”",
         watch="1,000 or 55. Response: “50 is 5 tens. 5 tens and 5 tens make 10 tens: 100.”"),
     _gd(intro="In this problem we count in 100s.",
@@ -438,7 +438,7 @@ COINS = "Use 50 dh coins (or bags of 50 straws)."
 close_gaps(L, {
     "prereq": [
         S(["Make towers of 5 cubes: 4 towers.", "Add 1 more tower: 25."], ["Draw a line in 5s. Jump 5 from 20."], "“5 more than 20 is 25.”", [MULT(5), NLJ(0, 30, 5, [[20, 25, "+5"]])]),
-        S(["Use 2 coins of 50 dh.", "Count: 50, 100."], ["Draw a 100 bar split into 2 halves."], "“2 fifties make 100.”", [_c50(2)]),
+        S(["Use 2 notes of QR 50.", "Count: 50, 100."], ["Draw a 100 bar split into 2 halves."], "“2 fifties make 100.”", [_c50(2)]),
         S(["Put out 4 flats. Add 1 more flat.", "Count: 100, 200, 300, 400, 500."], ["Draw a line in 100s. Jump 100 from 400."], "“100 more than 400 is 500.”", [PV(500)]),
     ],
     "ido": [
@@ -493,7 +493,7 @@ set_best(L, {
     ],
     "prereq": [
         [{"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": [15, 20], "marks": [{"at": 25, "show": "?"}], "answer": 25}, {"k": "countingstick", "step": 5, "from": 0}, {"k": "hundred", "shade": [25]}],
-        [{"k": "numberline", "from": 0, "to": 100, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"]]}, {"k": "countingstick", "step": 50, "ask": [2]}, {"k": "coins", "coins": [50, 50], "total": False}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"]]}, {"k": "countingstick", "step": 50, "ask": [2]}, {"k": "coins", "bills": [50, 50], "coins": [], "total": False}],
         [{"k": "numberline", "from": 0, "to": 500, "step": 50, "labels": [300, 400], "marks": [{"at": 500, "show": "?"}], "answer": 500}, {"k": "countingstick", "step": 50, "from": 0}, {"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50, 50, 50, 50]}],
     ],
     "ido": [
@@ -531,7 +531,7 @@ set_support_tools(L, {
     ],
     "prereq": [
         ({"k": "multchart", "col": 5}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": [15, 20], "marks": [{"at": 25, "show": "?"}], "answer": 25}),
-        ({"k": "coins", "coins": [50, 50], "total": False}, {"k": "numberline", "from": 0, "to": 100, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"]]}),
+        ({"k": "coins", "bills": [50, 50], "coins": [], "total": False}, {"k": "numberline", "from": 0, "to": 100, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"]]}),
         ({"k": "pvchart", "digits": 500}, {"k": "numberline", "from": 0, "to": 500, "step": 50, "labels": [300, 400], "marks": [{"at": 500, "show": "?"}], "answer": 500}),
     ],
     "ido": [
@@ -640,7 +640,7 @@ _S5 = "Reteach the prerequisite: count in 5s, then in 50s. 2 fifties make 100: p
 _NL = "Reteach the prerequisite: find the size of one step. Read 2 labels next to each other, then count on in 50s."
 _BK = "Reteach the prerequisite: 50 less is one jump back. Count back in 50s on a line marked in 50s."
 fill_teacher(L, {
-    "prereq": [(None, None), (None, "Reteach the prerequisite: 5 + 5 = 10, so 50 + 50 = 100. Show 2 coins of 50 dh."),
+    "prereq": [(None, None), (None, "Reteach the prerequisite: 5 + 5 = 10, so 50 + 50 = 100. Show 2 notes of QR 50."),
                (None, "Reteach the prerequisite: count in 100s with flats: 100, 200, 300, 400, 500.")],
     "ido": [(None, _S5), (None, "Reteach the prerequisite: count in 5s to 30 on fingers, then say the 50s under them.")],
     "wedo": [(None, None), (None, _S5), (None, _S5), (None, _BK), (None, _NL)],

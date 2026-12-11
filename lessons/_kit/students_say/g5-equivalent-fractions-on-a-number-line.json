@@ -1,0 +1,30 @@
+{
+ "slug": "g5-equivalent-fractions-on-a-number-line",
+ "scripts": {
+  "7029ae8e00": "*Divide undoes multiply*. | 9 × 7 = 63. / So 63 ÷ 9 = [7].",
+  "50d848ee80": "1 kilogram is / *1,000 grams*. | 2 × 1,000 = [2,000]. / 2 kg is [2,000] grams.",
+  "adf9a9fe40": "The rule is / *add 3*. | 6 + 3 = [9]. / 9 + 3 = [12].",
+  "0e13a88405": "0.6 is 6 tenths. / 6 tenths is *60 hundredths*. | 60 hundredths is greater / than 58 hundredths. / 0.6 [>] 0.58.",
+  "f1184881fd": "I count the *gaps*, / not the marks. | There are [6] equal parts.",
+  "2a2d1f379f": "I multiply top and bottom / by the *same number*. | 1 third × 3 / = [3] ninths.",
+  "c8707dd641": "I divide top and bottom / by a *common factor*. | 4 tenths ÷ 2 / = [2] fifths.",
+  "b2052e2e46": "Same point, / same length from 0. / *Equivalent* fractions. | 2 sixths is / the same as [1 third].",
+  "7c2c3e5470": "6 equal parts. / Each *interval* is 1 sixth. | The point is [4 sixths].",
+  "c8fcdd8e03": "Same point, / same length from 0. / *Equivalent* fractions. | [2 sixths] = [1 third].",
+  "837ea7e7a9": "Same point, / same length from 0. / *Equivalent* fractions. | [1 third] = [3 ninths].",
+  "d4db06c801": "Same point, / same length from 0. / *Equivalent* fractions. | [3 fourths] = [6 eighths].",
+  "7028e407ef": "Same point, / same length from 0. / *Equivalent* fractions. | [2 fifths] = [4 tenths].",
+  "b36a081792": "Each hop adds *3 fifths*. / 5 fifths make 1 whole. | [3 fifths], / [6 fifths] = [1 and 1 fifth], / [9 fifths] = [1 and 4 fifths].",
+  "f03a22e850": "I count the *gaps*, / not the marks. | There are [5] gaps. / The point is [3 fifths]. / Tiny is [not right].",
+  "e767df6dc5": "Same point, / same length from 0. / *Equivalent* fractions. | [2 fourths] = [1 half].",
+  "6da6306ab7": "Same point, / same length from 0. / *Equivalent* fractions. | [2 thirds] = [4 sixths].",
+  "d69b3ba7f1": "12 equal parts. / I divide top and bottom / by a *common factor*, 3. | The point is [9 twelfths]. / 9 twelfths = [3 fourths].",
+  "35aebd34b0": "Each gap is 1 eighth. / *8 eighths make 1 whole*. | [12 eighths] = [1 and 4 eighths] / = [1 and 1 half].",
+  "b43e742023": "Same point, / same length from 0. / *Equivalent* fractions. | [4 sixths] = [2 thirds].",
+  "f0dd2b1e25": "I divide top and bottom / by a *common factor*. | 6 tenths ÷ 2 / = [3 fifths].",
+  "23665c1217": "8 equal parts. / I divide top and bottom / by a *common factor*, 2. | The point is [2 eighths]. / 2 eighths = [1 fourth].",
+  "ebc97940ec": "10 equal parts. / I divide top and bottom / by a *common factor*, 2. | The point is [8 tenths]. / 8 tenths = [4 fifths].",
+  "0d7f542157": "Each hop adds *2 thirds*. / 3 thirds make 1 whole. | [2 thirds], / [4 thirds] = [1 and 1 third], / [6 thirds] = [2].",
+  "eb9d5a61b0": "Each eighth is / *2 sixteenths*. | 1 eighth = [2] sixteenths. / 2 eighths = [4] sixteenths. / 3 sixteenths is [halfway between]."
+ }
+}

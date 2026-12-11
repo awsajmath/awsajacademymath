@@ -1,0 +1,30 @@
+{
+ "slug": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths",
+ "scripts": {
+  "b53a2ef2d8": "*Multiply* is equal groups. / 8 groups of 7. / 5 sevens and 3 sevens. | 35 + 21 = 56. / 8 × 7 = [56].",
+  "27ea5ec39a": "× 10 moves each digit / 1 *place* to the left. / The 0 holds the place. | 6 × 10 = [60]. / 60 × 10 = [600].",
+  "93220ad83d": "14 ones: I *exchange* / 10 ones for 1 ten. / 13 tens: exchange again. | 476 + 358 = [834].",
+  "31b1c1eabb": "1 fifth means 1 of / 5 *equal parts*. / 30 shared into 5 groups. | 30 ÷ 5 = 6. / 1 fifth of 30 = [6].",
+  "be2cea07b4": "*Hundredths* means / 100 equal parts. / The denominator is 100. | 23 hundredths / = [23 over 100].",
+  "31b35cd83b": "1 tenth is / *10 hundredths*. | 1 tenth = [10] hundredths.",
+  "0b6283210d": "Same denominator: / I add the *numerators*. | 3 tenths + 4 tenths / = [7] tenths.",
+  "6b1e3b98a0": "I add parts / of the *same size*. / 1 tenth = 10 hundredths. | 30 hundredths + 4 hundredths / = [34] hundredths.",
+  "6abc0afe88": "1 tenth = *10 hundredths*. / 3 tenths = 30 hundredths. | 30 hundredths + 4 hundredths / = [34] hundredths.",
+  "bf3100f78c": "1 tenth = *10 hundredths*. / 6 tenths = 60 hundredths. | 60 hundredths + 25 hundredths / = [85] hundredths.",
+  "a663b3900b": "1 tenth = *10 hundredths*. / 7 tenths = 70 hundredths. | 4 hundredths + 70 hundredths / = [74] hundredths.",
+  "4ba7d960d9": "1 tenth = *10 hundredths*. / 2 tenths = 20 hundredths. | 20 hundredths + 5 hundredths / = [25] hundredths.",
+  "52ec760ab6": "1 tenth = *10 hundredths*. / 5 tenths = 50 hundredths. | 50 hundredths + 32 hundredths / = [82] hundredths.",
+  "ea9cc7884f": "1 tenth = *10 hundredths*. / 1 tenths = 10 hundredths. | 9 hundredths + 10 hundredths / = [19] hundredths.",
+  "afa06dabe1": "I do not add / the *denominators*. / 3 tenths = 30 hundredths. | 30 + 4 = [34] hundredths, / not 7 over 110. / I circle [No].",
+  "2ba6df019d": "1 tenth = *10 hundredths*. / 1 tenths = 10 hundredths. | 10 hundredths + 6 hundredths / = [16] hundredths.",
+  "325a98df79": "1 tenth = *10 hundredths*. / 8 tenths = 80 hundredths. | 80 hundredths + 11 hundredths / = [91] hundredths.",
+  "05c206d870": "I add the *tenths* first. / 3 + 2 = 5 tenths. / 5 tenths = 50 hundredths. | 50 hundredths + 7 hundredths / = [57] hundredths.",
+  "461c730665": "1 tenth = *10 hundredths*. / 5 tenths = 50 hundredths. | 50 hundredths + 9 hundredths / = [59] hundredths.",
+  "2ae3e6a1b9": "1 tenth = *10 hundredths*. / 6 tenths = 60 hundredths. | 2 hundredths + 60 hundredths / = [62] hundredths.",
+  "c334b9e14f": "1 tenth = *10 hundredths*. / 4 tenths = 40 hundredths. | 40 hundredths + 3 hundredths / = [43] hundredths.",
+  "ed4bc154a1": "1 tenth = *10 hundredths*. / 7 columns of 10. | 7 tenths = [70] hundredths.",
+  "b6953631ef": "1 tenth = *10 hundredths*. / 6 tenths = 60 hundredths. | 15 hundredths + 60 hundredths / = [75] hundredths.",
+  "798bad411d": "1 tenth = *10 hundredths*. / 3 tenths = 30 hundredths. | 30 + [22] = 52. / The missing part is [22] hundredths.",
+  "bfcc8ac301": "*In all* means add. / 4 tenths = 40 hundredths. | 40 hundredths + 35 hundredths / = [75] hundredths. / Mona reads [75 hundredths] of the book."
+ }
+}

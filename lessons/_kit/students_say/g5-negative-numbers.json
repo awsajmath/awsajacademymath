@@ -1,0 +1,30 @@
+{
+ "slug": "g5-negative-numbers",
+ "scripts": {
+  "ce8434073c": "7 × 8 is / *double* 7 × 4. | 7 × 4 = 28. / 28 + 28 = [56]. / 7 × 8 = [56].",
+  "cef29b3b7d": "I look at the *tens*. / A 5 rounds up / to the next hundred. | 4,762 is between / 4,700 and 4,800. / It rounds to [4,800].",
+  "3582f93296": "Ones under ones. / I *exchange* 10 tens / for 1 hundred. | 5 + 8 = 13 tens. / 2,450 + 380 = [2,830].",
+  "99e0a63ed5": "I *count on* / from 1,250 to 6,000. | 750 + 4,000 = [4,750]. / 6,000 − 1,250 = [4,750].",
+  "82681e5633": "Left of 0 / is *negative*. | −4, −3, [−2], / −1, 0. / The missing number is [−2].",
+  "9ef50e02ae": "I cross 0 / in *2 jumps*: / to 0, then past it. | 5 back to 0 is 5. / 3 more back: [−3]. / 5 − 8 = [−3].",
+  "3526d65a14": "*Lower* is colder. / −3 °C is below 0. | [−3 °C] is colder / than 2 °C.",
+  "5ae298fc3d": "Left of 0 is *negative*. / Left is less: / −5 is less than −3. | 6 back to 0. / 3 more: [−3]. / 6 − 9 = [−3].",
+  "f66adfc612": "I cross 0 / in *2 jumps*: / to 0, then past it. | 1 back to 0. / 3 more back: [−3]. / 1 − 4 = [−3].",
+  "31375f01c9": "*Difference* is how far apart. / I find each part to 0. | 9 to 0 is [9]. / 0 to −4 is [4]. / 9 + 4 = [13] degrees.",
+  "e315624896": "I cross 0 / in *2 jumps*: / to 0, then past it. | −3 + 5 = [2]. / −4 + 4 = [0].",
+  "8bb82ef7a1": "I cross 0 / in *2 jumps*: / to 0, then past it. | −3 to 0 is 3. / 2 more: [2]. / −3 + 5 = [2].",
+  "aa5bdba5c1": "*Difference* is how far apart. / I find each part to 0. | 7 + 5 = [12] degrees. / 16 + 8 = [24] degrees.",
+  "8b722a6d6f": "Sea level is *0*. / I add the parts / below and above. | 5 + 11 = [16]. / The ship is [16] m tall.",
+  "569f74cf36": "*Left* is less. / I read left to right. | [−7], [−4], [−2], / [0], [3].",
+  "33939d8e07": "Left of 0 / is *negative*. / I count from 0. | The missing numbers are / [−5], [−3], / [−1] and [2].",
+  "db84be5d81": "I cross 0 / in *2 jumps*: / to 0, then past it. | 3 − 5 = [−2]. / −1 + 3 = [2].",
+  "7b137c6381": "*Higher* is warmer. / −2 is nearest 0. | [−2 °C] is the warmest. / I circle [b].",
+  "e1fa2f85f3": "I cross 0 / in *2 jumps*: / to 0, then past it. | −1 − 3 = [−4]. / −4 + 7 = [3].",
+  "1344ba4675": "Floor 0 is *ground*. / I go down to 0, / then past it. | 3 down 3 is 0. / 2 more down: [−2]. / It is on floor [−2].",
+  "21201d9959": "*Left* is less. / I check each one / on the line. | −5 > −3: [false]. / −2 + 6 = 4: [true]. / 0 − 7 = −7: [true].",
+  "98a8c43446": "I cross 0 / in *2 jumps*: / to 0, then past it. | 2 − 6 = [−4]. / −5 + 8 = [3].",
+  "d37b6ee5e7": "*Difference* is how far apart. / I find each part to 0. | 7 to 0 is [7]. / 0 to −3 is [3]. / 7 + 3 = [10] degrees.",
+  "e09eae6d07": "*Difference* is how far apart. / I find each part to 0. | −6 to 0 is [6]. / 0 to 8 is [8]. / 6 + 8 = [14] degrees.",
+  "23451b118d": "Warmer means *up*. / Colder means down. | −4 + 9 = [5] °C. / 5 − 6 = [−1] °C."
+ }
+}

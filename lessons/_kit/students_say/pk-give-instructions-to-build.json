@@ -1,0 +1,23 @@
+{
+ "slug": "pk-give-instructions-to-build",
+ "scripts": {
+  "a0b2d684cd": "Touch each apple / *once*. | 1, 2, 3, 4, 5, [6]. / [6] apples.",
+  "4aa781112f": "Line up the ends. / The *longer* one / goes further. | The [blue] pencil / is longer.",
+  "eac8c4b87d": "A *double* / is the same / in both parts. | 3 and 3. / The [left] domino.",
+  "b6847f306d": "*Fair* means / the same number. | 3 and 3. / The [top] plates / are fair.",
+  "069699ac4a": "*Under* means / below. | The cat is under / in picture [2].",
+  "2c98bac9ba": "The *same* colors / in the same place. | Blue, red, yellow. / The tower on the [right].",
+  "03941c9a1e": "An *instruction* / says what and where. | I put the hay / [next to] the fence.",
+  "36fd34e199": "Say *where*. / The builder cannot see. | I put the hay / [next to] the fence.",
+  "41ad2d0f32": "*One* step at a time, / then wait. | Put the cow / [under] the tree.",
+  "694f24e82b": "*Inside* means / the fence is all around. | The sheep goes / [inside] the fence.",
+  "69bba73180": "*On top of* / means up on it. | The hen goes / [on top of] the hay.",
+  "a611a5a500": "Say the *exact* word. | The cow is [next to] / the tree, / not under it.",
+  "656b6672d9": "One step / at a time, / *in order*. | [Blue] at the bottom. / [Red] on the blue. / [Yellow] on the red.",
+  "70ceffb166": "Find the tree. / Is the cow *under*? | The [top] picture. / The cow is / under the tree.",
+  "b5cda8bf2d": "*In front of* / is nearer to us. | The [bottom] picture. / The dog is / in front of the hay.",
+  "a8b7a92bb5": "Say *what* / and *where*. | Put the sheep / [inside] the fence. / Hen on top of the hay.",
+  "739f475fd8": "*On top of* / means up on it. | I draw the hen / [on top of] the hay.",
+  "6a202c5eb6": "Look for what is / *not the same*. | The [hen] / is different. / On top, then [in front]."
+ }
+}

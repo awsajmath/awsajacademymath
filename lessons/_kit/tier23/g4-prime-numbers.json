@@ -1,0 +1,30 @@
+{
+ "slug": "g4-prime-numbers",
+ "lines": {
+  "3332533a07": "Give the fact: 5 × 7 = 35 is written. Student adds 3 × 7.",
+  "985af5af24": "Smaller: 1,000 is 10 hundreds first. Then 3,000, then 3,600.",
+  "9b02a91134": "Prerequisite first: 7 + 6 = 13 alone. Say: 1 ten and 3 ones. Then 527 + 346.",
+  "99111cf50a": "Choice of 2: 100 g or 1,000 g. Student points to 1 kg.",
+  "7049aff753": "Choice of 2: 1 factor or 2 factors. Ask, what times what is 1?",
+  "c893cb1765": "Give the first step: 1 × 9 is written. Student finds 3 × 3.",
+  "97d92e5236": "Smaller: factors of 5 first (1 and 5). Then 17.",
+  "7cb28e9a05": "Say it first: prime means 2 factors (hold up 2 fingers). Then sort 2 and 4.",
+  "1e4967b465": "Smaller: factors of 3 first (1 and 3). Then 5.",
+  "1d4ffdc8bd": "Give the first step: 1 × 6 is written. Student finds 2 × 3, then counts factors.",
+  "508a8dafab": "Pair it: 2 has factors 1 and 2. 1 has only 1. Ask, how many factors?",
+  "4dbbe2da76": "Fewer: do 9 and 11 only. Count the factors of each.",
+  "6a69be0d1e": "Fewer: do 1 to 10 only. Prime: 2, 3, 5, 7.",
+  "aee959be6d": "Fewer: do 126 only. Ask, is it even? Then 175.",
+  "f75030bf81": "Give the fact: 2 = 1 × 2 is written. Ask, is 2 even? Is 2 prime?",
+  "77c6488f74": "Smaller: factors of 3 first (1 and 3). Then 7.",
+  "fb11ceeb10": "Give the first step: 1 × 25 is written. Student finds 5 × 5, then counts factors.",
+  "7bd374e4f1": "Fewer: give the list 13, 19, 31, 37. Student checks 3 less than a multiple of 10.",
+  "9daeb69220": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "66cf847450": "Give the first step: 1 × 14 and 2 × 7 are shown. Student lists the 4 factors.",
+  "9abf090875": "Fewer: do 13 and 2 only. Count the factors of each.",
+  "c236071f12": "Fewer: do the first row only. Test 14, 15, 16, 17.",
+  "cdcfa0bf60": "Fewer: do 51 to 60 only. Cross out even numbers first.",
+  "ed43df73e0": "Give the first step: 12, 23, 34 are 1 more than multiples of 11. Student adds 1 to each and checks: is it a factor of 48?",
+  "63b93f5ee9": "Choice of 2: show only 2 and 4. Ask, which has exactly 2 factors?"
+ }
+}

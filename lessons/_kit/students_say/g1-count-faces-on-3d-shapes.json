@@ -1,0 +1,29 @@
+{
+ "slug": "g1-count-faces-on-3d-shapes",
+ "scripts": {
+  "3bea92b5b8": "8 and 2 *make 10*. | 8 + 2 = [10].",
+  "98de8999d1": "A rod is *1 ten*. / Count tens, then ones. | 4 tens and 6 ones / is [46].",
+  "d5f6daf152": "I start at 14 / and *count on* 5. | 15, 16, 17, 18, 19. / 14 + 5 = [19].",
+  "5bc319dec4": "I look at the *tens* first. / 6 tens is less / than 7 tens. | 67 [<] 76. / 67 is [less] than 76.",
+  "e42d41a31d": "A *cube* has / all square faces. | The cube is [A].",
+  "22d60f89e7": "A *hexagon* has 6 sides. | The hexagon is [B].",
+  "2b48cab6c6": "I count each side *once*. | A pentagon has / [5] sides.",
+  "eb6c483c1e": "A *face* is flat. / A curved surface / is not a face. | I touch each face once. / There are [6] faces.",
+  "c6d4dfedb6": "I touch each face *once*. / I turn the shape. | A rectangular prism / has [6] faces.",
+  "3753b62e4d": "Count the face / on the *bottom* too. | 1 square and 4 triangles. / The pyramid has [5] faces.",
+  "cefe53bfec": "Some faces are *hidden* / at the back. | Tiny is [wrong]. / A cube has [6] faces.",
+  "db8aea317e": "Each face is / a *2D shape*. | [2] triangles and [3] rectangles. / That is [5] faces.",
+  "d341778712": "A face must be *flat*. / The curved side / is not a face. | A cylinder has [2] flat faces / and [1] curved surface.",
+  "19d0e08613": "I count the *flat* faces / on each shape. | The cone has 1 circle face. / It is [B].",
+  "d5ea8d6c27": "I touch each face *once*. / I turn the shape. | A cube has / [6] faces.",
+  "e15e9df2e4": "Standing up, / it *still* has 6 faces. | A rectangular prism / has [6] faces.",
+  "bd91f556d5": "Count the face / on the *bottom* too. | A triangular pyramid / has [4] faces.",
+  "928fd0f781": "A rectangular prism / has 6 faces *too*. | Tiny is wrong. / I circle [No].",
+  "4f9069c1c2": "A cylinder has / *2 circle faces*. / Count in 2s 5 times. | 2, 4, 6, 8, [10]. / Jo has 5 [cylinders].",
+  "f8266f8bfa": "A face is *flat*. / A curved surface / is not a face. | The prism has [6] faces. / The cylinder has [2] faces.",
+  "94d5788aab": "I check the faces / at the *back* too. | A [6], B [5], / C [6], D [5].",
+  "7f9954622d": "A cube has *6 faces*. / Count in 6s. | 6, 12, 18. / Dan can cover [3] cubes.",
+  "2e66109cd5": "Count the face / on the *bottom* too. | 1 + 4 = [5] faces. / It is [false].",
+  "cde693c29c": "The *curved* part / is not a face. | Cone [C], cylinder [A], / sphere [B]."
+ }
+}

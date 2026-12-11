@@ -1,0 +1,30 @@
+{
+ "slug": "k-find-a-quarter-of-a-quantity",
+ "scripts": {
+  "0f5ad2fc60": "*Take away* makes it less. | 5 take away 1 / is [4].",
+  "b8e78124fe": "The *smaller* number / comes first. | 8 is [smaller] than 12.",
+  "0b0828943b": "*Add* makes it more. / I count on from 6. | 6 + 2 = [8].",
+  "da0722d050": "A *double* is 2 groups / the same. | Double 3 is [6]. / 3 + 3 = [6].",
+  "2bffe33279": "A *fourth* is 1 of / 4 equal parts. | A has 4 equal parts. / I circle [A].",
+  "5cd8aeb8aa": "*Half* is 1 of / 2 equal groups. | 4 and 4 are equal. / Half of 8 is [4].",
+  "11b906ddf5": "*In all* means / all of them. | There are [12] / in all.",
+  "7faa1ad836": "A *fourth* is 1 of / 4 equal parts. | A has 4 equal parts. / I circle [A].",
+  "596896ada8": "I *share* equally / into 4 groups. / 1 group is a *fourth*. | Fourth means 1 of / [4 equal groups].",
+  "fde8df39a0": "12 shared into / 4 *equal* groups. / 1 group is a *fourth*. | 3 in each group. / A fourth of 12 / is [3].",
+  "13c5a4c515": "Half, then *half again* / makes a fourth. | Half of 8 is [4]. / Half of 4 is [2]. / A fourth of 8 is [2].",
+  "be766b4efa": "1 plate is a *fourth*. / 4 equal plates. | A fourth of 16 / is [4].",
+  "7f73619501": "I *share* 1 at a time / onto 4 plates. | [2] on each plate. / A fourth of 8 is [2].",
+  "f2475ebd6a": "A *fourth* is 1 of / 4 equal groups. / 4 is half of 8. | A fourth of 8 / is [2], not 4. / Tiny is [false].",
+  "324ed7337c": "20 in 4 *equal* parts. / Each part is the same. | 1 part is [5]. / A fourth of 20 is [5].",
+  "8cd0beb7f5": "1 on each plate. / 1 plate is a *fourth*. | A fourth of 4 / is [1].",
+  "1a90eb3695": "1 plate is a *fourth*. / 4 equal plates. | A fourth of 8 / is [2].",
+  "5bd5ec910b": "A fourth needs *equal* groups. / 1, 3, 1, 3 / are not the same. | Are they equal? [No].",
+  "e99563ce5f": "I *share* 1 at a time / onto 4 plates. | [3] on each plate. / A fourth of 12 is [3].",
+  "e1c1a5c2b2": "16 in 4 *equal* parts. / Each part is the same. | 1 part is [4]. / A fourth of 16 is [4].",
+  "e1db8d5a15": "16 shared into / 4 *equal* groups. | A fourth of 16 / is [4].",
+  "082898759e": "1 plate is a *fourth*. / 4 equal plates. | I circle [1 plate]. / A fourth of 8 is [2].",
+  "4b8ae7c040": "1 group is 2. / *4 equal* groups / make the whole. | 2, 4, 6, [8]. / 2 is a fourth of [8].",
+  "71c650aaf5": "Half, then *half again* / makes a fourth. | Half of 12 is [6]. / Half of 6 is [3]. / A fourth of 12 is [3].",
+  "32d03813fd": "5 is a *fourth*. / 4 groups of 5 / make the whole. | 5, 10, 15, [20]. / 5 is a fourth of [20]."
+ }
+}

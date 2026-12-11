@@ -1,0 +1,30 @@
+{
+ "slug": "g3-triangles",
+ "scripts": {
+  "dc5d308018": "*Multiply* is equal groups. / 8 groups of 4. | 8 × 4 = [32].",
+  "7ccbf978a3": "Not enough ones. / I *exchange* 1 hundred / for 10 tens. | 500 − 275 = [225]. / It is [225] dh.",
+  "8779cad067": "A square has / 4 *equal sides*. | 5 + 5 + 5 + 5 / = [20] cm.",
+  "1098b4c342": "*Divide undoes multiply*. / 8 × 3 = 24. | 24 ÷ 3 = [8].",
+  "e7f3c9eba3": "A triangle has / 3 *straight sides*. | It has [3] sides.",
+  "ed4e80369a": "A *right angle* / is a square corner. | It is a right angle: [yes].",
+  "a721022503": "A *vertex* is a corner / where 2 sides meet. | A square has / [4] vertices.",
+  "b88aa9d024": "The marks show / *equal sides*. / Turning does not change the name. | 3 equal sides: [equilateral]. / 2 equal sides: [isosceles]. / No equal sides: [scalene].",
+  "e2d1eaa396": "A triangle is *closed*. / It has 3 *straight sides* / and 3 vertices. | The triangle is [D].",
+  "7447e65e63": "The marks show / *equal sides*. | 2 sides are equal, / so it is [isosceles].",
+  "92b3418a03": "7 cm, 5 cm, 4 cm. / *No equal sides*. | No sides are equal, / so it is [scalene].",
+  "1d752b1c66": "*Turning* does not / change the shape. / 3 marks: 3 equal sides. | Ron is [not right]. / It is an [equilateral] triangle.",
+  "ce3d0887c0": "The square mark / shows a *right angle*. / 2 marks show 2 equal sides. | It is [right-angled] / and [isosceles].",
+  "86e93a0823": "I count the *marks*: / 3, 2 or none. | Equilateral: [B]. / Isosceles: [C]. / Scalene: [A] and [D].",
+  "8172936420": "Across and down / make a *right angle*. / Then I join the ends. | My triangle has / [1 right angle].",
+  "1b916c3716": "A triangle is *closed*, / with 3 *straight sides*. / Turning does not matter. | The triangles are / [A], [C] and [E].",
+  "5021b4ae2b": "3 marks show / 3 *equal sides*. | It is [equilateral].",
+  "b198aa5c2d": "Triangle sides / are *straight*. / One side is curved. | It is [false]. / It is [not a triangle].",
+  "55ab33fb02": "Each triangle needs / a *right angle*. / Different sizes make them different. | I draw [2 different] / right triangles.",
+  "ec52f4a865": "7 cm, 4 cm, 5 cm. / *No equal sides*. | It is [scalene]. / I circle [c].",
+  "fd26390ed9": "Triangle sides / are *straight*. | It is [false]. / A curved side / is [not allowed].",
+  "3fd97455af": "6 cm and 6 cm / are *equal*. / 2 equal sides. | It is [isosceles]. / I circle [b].",
+  "e816eff75a": "*Isosceles* means / 2 equal sides. / I look for 2 marks. | The isosceles triangles / are [A] and [C].",
+  "fca7ebaaec": "A triangle is *closed*. / The sides must meet. | It is not a triangle / because it is [not closed].",
+  "ad5ee8180e": "*Isosceles* means / 2 equal sides. | I draw a triangle / with [2 equal sides]."
+ }
+}

@@ -1,0 +1,244 @@
+{
+  "about": "Word-problem bank (L1, Tim 11 Dec): the shared style for every wp_*.json frame. types/wp.js fills the names; types/wp_solve.js checks every frame against these lists. A frame names a Qatar setting (settings) or a school or home thing (things).",
+  "boys": [
+    "Omar",
+    "Ali",
+    "Hamad",
+    "Yousef",
+    "Khalid",
+    "Saad",
+    "Jassim",
+    "Fahad",
+    "Nasser",
+    "Tamim",
+    "Abdullah",
+    "Hassan"
+  ],
+  "girls": [
+    "Noor",
+    "Mariam",
+    "Fatima",
+    "Aisha",
+    "Sara",
+    "Maha",
+    "Hessa",
+    "Latifa",
+    "Moza",
+    "Reem",
+    "Dana",
+    "Alanoud"
+  ],
+  "settings": [
+    "souq",
+    "Souq Waqif",
+    "Corniche",
+    "dhow",
+    "desert",
+    "dates",
+    "date palms",
+    "karak",
+    "iftar",
+    "Katara",
+    "Aspire Park",
+    "camel",
+    "falcon",
+    "beach",
+    "Eid",
+    "mosque",
+    "museum",
+    "Doha",
+    "Al Khor",
+    "Lusail",
+    "farm",
+    "school",
+    "class",
+    "library",
+    "park",
+    "shop",
+    "market",
+    "port",
+    "ship",
+    "stadium",
+    "match",
+    "race",
+    "club",
+    "city",
+    "town",
+    "garden",
+    "zoo",
+    "plane",
+    "bus",
+    "tower",
+    "trip",
+    "pond",
+    "tree",
+    "jar",
+    "jug",
+    "tank",
+    "rope",
+    "ribbon",
+    "box",
+    "bag",
+    "plate",
+    "tray",
+    "home",
+    "table",
+    "desk",
+    "roof",
+    "family",
+    "store",
+    "pool"
+  ],
+  "banned": [
+    "pork",
+    "ham",
+    "bacon",
+    "pig",
+    "wine",
+    "beer",
+    "alcohol",
+    "dirham",
+    "dirhams",
+    "minus",
+    "test",
+    "TA",
+    "lots of",
+    "hop"
+  ],
+  "max_words": 8,
+  "range": {
+    "K": 10,
+    "G1": 100,
+    "G2": 1000,
+    "G3": 1000,
+    "G4": 10000,
+    "G5": 1000000
+  },
+  "range_easy": {
+    "G1": 20,
+    "G2": 100
+  },
+  "schemas": {
+    "wp_puttogether": {
+      "schema": "Put together",
+      "grades": [
+        "K",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "vars": [
+        "a",
+        "b",
+        "w"
+      ],
+      "unknowns": {
+        "result": "w",
+        "part": "b"
+      }
+    },
+    "wp_takeaway": {
+      "schema": "Take away",
+      "grades": [
+        "K",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "vars": [
+        "a",
+        "b",
+        "r"
+      ],
+      "unknowns": {
+        "result": "r",
+        "change": "b",
+        "start": "a"
+      }
+    },
+    "wp_compare": {
+      "schema": "Compare",
+      "grades": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "vars": [
+        "a",
+        "b",
+        "d"
+      ],
+      "unknowns": {
+        "difference": "d",
+        "bigger": "a",
+        "smaller": "b"
+      }
+    },
+    "wp_equalgroups": {
+      "schema": "Equal groups",
+      "grades": [
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "vars": [
+        "g",
+        "e",
+        "t"
+      ],
+      "unknowns": {
+        "product": "t",
+        "share": "e",
+        "groups": "g"
+      }
+    },
+    "wp_timesmany": {
+      "schema": "Times as many",
+      "grades": [
+        "G4",
+        "G5"
+      ],
+      "vars": [
+        "k",
+        "e",
+        "t"
+      ],
+      "unknowns": {
+        "product": "t",
+        "one": "e",
+        "times": "k"
+      }
+    }
+  },
+  "things": [
+    "riyals",
+    "stickers",
+    "stamps",
+    "pages",
+    "books",
+    "points",
+    "marbles",
+    "beads",
+    "crayons",
+    "pencils",
+    "pens",
+    "seeds",
+    "cookies",
+    "shells",
+    "balloons",
+    "stars",
+    "balls",
+    "steps",
+    "seats",
+    "friends",
+    "children",
+    "students"
+  ]
+}

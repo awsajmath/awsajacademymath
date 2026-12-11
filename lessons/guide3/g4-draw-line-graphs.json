@@ -120,47 +120,47 @@
   },
   {
    "n": 14,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Time always goes across, on the horizontal axis.",
+   "ask": "Which axis shows time?",
    "look_for": {
     "right": "a) horizontal",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Picks b) vertical: mixes up across and up."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The scale goes up by 20 each time.",
+   "ask": "What comes after 40?",
    "look_for": {
     "right": "60, 80",
-    "mistake": "Plots up first, then across."
+    "mistake": "Writes 50, 60: counts in 10s, not 20s."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Go across to the time first, then up to the temperature.",
+   "ask": "Where does the 2 pm point go?",
    "look_for": {
     "right": "points 24, 27, 30, 33, 35, 34 joined",
-    "mistake": "Plots up first, then across."
+    "mistake": "Plots 27 on 26 or 28: does not go halfway between the marks."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The biggest number is 900, so choose a scale that reaches it in few steps.",
+   "ask": "Which scale fits 200 to 900?",
    "look_for": {
     "right": "c) 100s",
-    "mistake": "Plots up first, then across."
+    "mistake": "Picks a) 1s: the axis would need 900 steps."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Number the axis 0, 5, 10 up to 50, then plot each hour.",
+   "ask": "Where does the point for hour 2 go?",
    "look_for": {
     "right": "axis 0 to 50 in 5s, titles hour and water, points going down",
-    "mistake": "Plots up first, then across."
+    "mistake": "Numbers the axis in 1s, so 50 does not fit, or plots up first."
    }
   },
   {

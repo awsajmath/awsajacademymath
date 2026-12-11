@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Two-step problems (riyals and dirhams)",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Two_step_problems-exit-1",
+   "n": 1,
+   "prompt": "Lina has QR 30. Dad gives Lina QR 15. Lina spends QR 20. How much money does Lina have now?",
+   "kind": "text",
+   "answer_line": "30 + 15 = ___\n___ − 20 = ___",
+   "read_aloud": "Say: \"Lina has QR 30. Dad gives Lina QR 15. Lina spends QR 20. How much money does Lina have now?\"",
+   "ccss": "2.MD.C.8, 2.OA.A.1",
+   "source_lesson": {
+    "title": "Two-step problems (riyals and dirhams)",
+    "url": "lessons/g1-two-step-problems-us-dollars-cents/",
+    "problem": "Exit 1"
+   },
+   "answer": "QR 45; QR 25",
+   "answer_full": "QR 45; QR 25",
+   "work": "<p class=\"frame\">30 + 15 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> − 20 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem Lina gets money, then spends.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G1_Two_step_problems-exit-2",
+   "n": 2,
+   "prompt": "A book costs QR 8. A ruler costs QR 5. Ali pays with a QR 20 note. How much change does Ali get?",
+   "kind": "text",
+   "answer_line": "8 + 5 = ___\n20 − ___ = ___",
+   "read_aloud": "Say: \"A book costs QR 8. A ruler costs QR 5. Ali pays with a QR 20 note. How much change does Ali get?\"",
+   "ccss": "2.MD.C.8, 2.OA.A.1",
+   "source_lesson": {
+    "title": "Two-step problems (riyals and dirhams)",
+    "url": "lessons/g1-two-step-problems-us-dollars-cents/",
+    "problem": "Exit 2"
+   },
+   "answer": "QR 13; QR 7",
+   "answer_full": "QR 13; QR 7",
+   "work": "<p class=\"frame\">8 + 5 = <span class=\"box\"></span></p><p class=\"frame\">20 − <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem Ali gets change.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

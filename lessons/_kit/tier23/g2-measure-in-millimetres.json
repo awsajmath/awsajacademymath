@@ -1,0 +1,30 @@
+{
+ "slug": "g2-measure-in-millimetres",
+ "lines": {
+  "db9f1c3e6d": "Smaller: 10 more than 15 first. Then 10 more than 45. Ask, which digit changed?",
+  "86e85114c0": "Smaller: 2 groups of 5 first. Then 4 groups of 5.",
+  "f02bb68d3e": "Smaller: count the sides of a triangle first (3). Then the hexagon.",
+  "396b7833ad": "Give the first step: ones 6 + 7 = 13 is written. Student exchanges 10 ones and adds the tens.",
+  "5cb603806f": "Point: student points to 0, then to the end. Then reads the number.",
+  "4e34e5cad2": "Act it out: hold a pencil by a meter stick, then by a ruler. Ask, which is close?",
+  "f10424c1da": "Pattern first: count in 10s from 10 to 40 aloud. Then 40, 50, 60, next?",
+  "a4311dd4fc": "Point: student points to each of the 10 intervals in 1 cm and counts 1 to 10.",
+  "a3f3d2f368": "Smaller: a line to 20 mm first. Then 40 mm.",
+  "158920beca": "Give the first step: 6 cm = 60 mm is written. Student counts the 4 small marks.",
+  "0af706a250": "Smaller: an arrow at 3 mm first. Then find 10 and count on 5.",
+  "eb63633543": "Give the first step: 50 mm is marked. Student counts on 5 small marks.",
+  "977f716874": "Fewer: do B only, cover C. Then C: find 20 and count back 1.",
+  "93f02846f9": "Prerequisite first: a line from 10 mm to 30 mm is 20 mm. Then point to where this line starts.",
+  "02290d7570": "Partly done: 6 cm is marked with a sticker. Student counts on 8 small marks.",
+  "4f72f8fc1f": "Smaller: a line to 10 mm first. Then 30 mm.",
+  "dbc5b5e554": "Pattern first: count in 10s to 50 on the cm marks. Then read the tip.",
+  "e961677c46": "Give the first step: 4 cm = 40 mm is written. Student counts the 6 small marks.",
+  "6a60585a42": "Smaller: 3 cm in mm first (30). Then 9 cm.",
+  "ea1825c92a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5a7706e059": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2359e80fc1": "Point: student points to 1 small mark, then to 1 cm on the big picture. Ask, which is longer?",
+  "fbded6fb44": "Fewer: do A only, cover B. Then B: find 10 and count on.",
+  "4c297fb8f7": "Partly done: 3 cm is marked with a sticker. Student counts on 9 small marks.",
+  "4468b92d1b": "Prerequisite first: 1 cm = 10 mm, so 4 cm = 40 mm. Then compare."
+ }
+}

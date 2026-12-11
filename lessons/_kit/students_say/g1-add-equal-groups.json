@@ -1,0 +1,29 @@
+{
+ "slug": "g1-add-equal-groups",
+ "scripts": {
+  "ce9546819a": "6 needs 4 / to *make 10*. / 6 is 4 and 2. | 6 + 4 = 10. / 10 + 2 = [12]. / 6 + 6 = [12].",
+  "faeceed65e": "6 + 4 = 10, / so *6 tens + 4 tens* / = 10 tens. | 60 + [40] = 100.",
+  "0290657d4f": "1 *more* is / the next number. | 1 more than 45 / is [46].",
+  "0bc6a3aff7": "Start with the coin / worth the *most*. | 10, 15, 16. / There are [16] dirhams.",
+  "1a76776e5a": "*Equal groups* have / the same number / in each group. | 4 equal groups / of [3].",
+  "5e9b938282": "I add the *same number* / again. | 5 + 5 = 10. / 10 + 5 = [15].",
+  "4275e7be55": "Each step / is *2 more*. | 2, 4, 6, / [8], [10].",
+  "045dd51e60": "*Equal groups* / have the same number. / One number for each group. | 3 groups of 4. / 4 + 4 + 4 = [12].",
+  "c0fc8fcc36": "One 6 / for *each box*. | 3 groups of 6. / 6 + 6 + 6 = [18].",
+  "891d2f1071": "Each 3 / is *one group*. / Count the 3s. | There are [5] groups / of [3].",
+  "a0619d1005": "Equal towers / are *equal groups*. | 4 groups of 5. / 5 + 5 + 5 + 5 / = [20].",
+  "314603f9ab": "A hand is / a *group of 5*. | 3 groups of 5. / 5 + 5 + 5 = [15].",
+  "583e4c7c83": "Each coin / is a *group of 10*. / I count in 10s. | 10, 20, 30, 40, 50. / Max has [50] dirhams.",
+  "8ed12fd08f": "Different *equal groups* / can make / the same total. | 5 + 5 = [10]. / 5 groups of 2 is [10]. / It is [true].",
+  "da5934a3ed": "One 2 / for *each group*. | 4 groups of 2. / 2 + 2 + 2 + 2 / = [8].",
+  "e32c481963": "One number / for *each group*. | 3 groups of 4. / I circle [4 + 4 + 4].",
+  "1b1fcf85be": "12 can be / *different equal groups*. / 5 + 5 is 10. | [6 + 6], / [4 + 4 + 4], / [3 + 3 + 3 + 3].",
+  "6929329f49": "One 6 / for *each group*. | 3 groups of 6. / 6 + 6 + 6 = [18].",
+  "432bff814b": "One 5 / for *each group*. | 3 groups of 5. / 5 + 5 + 5 = [15].",
+  "0deebc7293": "2 *equal groups* / is a double. | 2 groups of 6. / 6 + 6 = [12].",
+  "9e0508a1b6": "Each 10 / is *1 ten*. / I count in 10s. | 10, 20, 30. / 10 + 10 + 10 = [30].",
+  "fd4eb77e3b": "Each 3 / is *one group*. | 3 + 3 + 3 + 3. / [4] groups of [3].",
+  "9d104cdb80": "Equal coins add to 20. / Coins worth *less*, / *more* coins. | [2] coins of 10 dh. / [4] coins of 5 dh.",
+  "98c5c32ace": "*Equal groups* have / the same number / every time. | One group has [3], / not 2. / I circle [No]."
+ }
+}

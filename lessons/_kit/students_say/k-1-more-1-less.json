@@ -1,0 +1,32 @@
+{
+ "slug": "k-1-more-1-less",
+ "scripts": {
+  "53d12fadc9": "The last number / tells *how many*. | There are [6] cars.",
+  "af0dc81918": "A *pattern* repeats / again and again. | Triangle, circle, / triangle, circle, / [triangle].",
+  "cc423b9c85": "9 comes after 6, / so 9 is *greater*. | [9] is greater / than 6.",
+  "7b00a8598e": "Each mark is / the *next* number. | 10, 11, 12, 13, / the arrow is on [14].",
+  "5b9f00a83d": "*1 more* is / the next number. | 1 more than 12 / is [13].",
+  "f2b11a472f": "A stick is *1 ten*. / A cube is 1 one. | 34 is [3] tens / and 4 ones.",
+  "c6cb008be1": "*After* is / the next number. | After 29 / comes [30].",
+  "11c78147c5": "*1 more* is / the number after. / *1 less* is the number before. | 1 more than 5 / is [6].",
+  "cea6f10135": "*1 more* changes / the ones. / The 3 tens stay. | 1 more than 35 / is [36].",
+  "6bd02b3ec4": "I take 1 counter. / It is *1 less*. | 1 less than 35 / is [34].",
+  "420567aa81": "*1 more* changes / the ones. / 6 ones become 7. | 1 more than 26 / is [27].",
+  "eb798990d6": "*1 more* is / 1 step right. | [47] is 1 more / than 46.",
+  "22df9b76b8": "*1 less* is / 1 step left. | [38] is 1 less / than 39.",
+  "cceef62da3": "10 ones make / *1 new ten*. | 1 more than 49 / is [50].",
+  "88d2521fa8": "20 is 2 tens. / 1 less is / *1 ten and 9 ones*. | 1 less than 20 / is [19].",
+  "5d03d93fbf": "*1 more* is / the next number. | 1 more than 17 / is [18].",
+  "b383570f5a": "*1 more* is / the next number. | 1 more than 13 / is [14].",
+  "420a7a09c5": "*1 more* is / the next number. | 1 more than 28 / is [29].",
+  "f0c0ca374b": "*1 less* than 40 / goes back past a ten. | 1 less than 40 / is [39].",
+  "23c75d5d0a": "1 crossed out / is *1 less*. | 1 less than 22 / is [21].",
+  "94475b2d52": "*1 more* is right. / *1 less* is left. | 1 more than 14 is [15]. / 1 less than 14 is [13].",
+  "50c97e11c5": "*1 less* is before. / *1 more* is after. | [44], 45, [46].",
+  "1505c510c8": "Take a cube / for *1 less*. / Add a cube for *1 more*. | [37], 38, [39].",
+  "f3d2374afb": "I *step the other way*. | 1 more than [23] is 24. / 1 less than [28] is 27.",
+  "0c352649c6": "Inside a ten, / only the *ones* change. | 1 more than 34 / is [35]. / The [ones] changed.",
+  "db08eed1c9": "3 tens is the 30s. / *1 more* has 1 one. | 1 more than 30 is 31. / Mariam's number is [30].",
+  "ac595512b7": "I *count on* / or *count back* 1. | 1 more than 36 is [37]. / 1 less than 41 is [40]."
+ }
+}

@@ -148,19 +148,19 @@
   {
    "n": 17,
    "say": "Write the fact first.",
-   "ask": "What is your answer?",
+   "ask": "How many quarts are in 5 gallons?",
    "look_for": {
     "right": "5 × 4 = 20; 20 quarts",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Writes 9 quarts: adds 5 + 4 instead of multiplying."
    }
   },
   {
    "n": 18,
    "say": "Two steps: quarts to pints, then pints to cups.",
-   "ask": "What is your answer?",
+   "ask": "How many cups are in 1 quart?",
    "look_for": {
     "right": "4 cups",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Writes 2 cups: stops at 2 pints and does not change pints to cups."
    }
   },
   {

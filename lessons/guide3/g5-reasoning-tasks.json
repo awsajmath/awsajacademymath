@@ -120,24 +120,51 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 3, start at ★, and go as far as you can.",
-   "ask": "Does an even number always end in 0, 2, 4, 6 or 8?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: always · 2: True. 3/4 = 9/12 and 2/3 = 8/12 . · 3: d) 32 (the others are multiples of 6) · 4: always (each even number has a factor 2, so 2 × 2 = 4 is a factor) · 5: False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths. · 6: 0.25, 25/100 and 2/8 · 7: 8 and 12 (8 + 12 = 20, 8 × 12 = 96)",
-    "mistake": "Says sometimes: checks the first digit, like the 3 in 34, not the ones digit."
+    "right": "always",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is 3/4 greater than 2/3?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: always · 2: True. 3/4 = 9/12 and 2/3 = 8/12 . · 3: d) 32 (the others are multiples of 6) · 4: always (each even number has a factor 2, so 2 × 2 = 4 is a factor) · 5: False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths. · 6: 0.25, 25/100 and 2/8 · 7: 8 and 12 (8 + 12 = 20, 8 × 12 = 96)",
-    "mistake": "Says false for 2: thinks 2/3 is greater because thirds are bigger than fourths."
+    "right": "True. 3/4 = 9/12 and 2/3 = 8/12 .",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "always (each even number has a factor 2, so 2 × 2 = 4 is a factor)",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "8 and 12",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 3/4 greater than 2/3?",
+   "look_for": {
+    "right": "1: always · 2: True. 3/4 = 9/12 and 2/3 = 8/12 . · 3: always (each even number has a factor 2, so 2 × 2 = 4 is a factor) · 4: 8 and 12",
+    "mistake": "Says false for 2: thinks 2/3 is greater because thirds are bigger than fourths."
+   }
+  },
+  {
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "Is the sum of 3 odd numbers always odd?",
    "look_for": {
@@ -146,7 +173,34 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "Which is the odd one out?",
+   "look_for": {
+    "right": "d) 32",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths.",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "0.25, 25/100 and 2/8",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 23,
    "say": "Try it with 1/2.",
    "ask": "Is Tiny right?",
    "look_for": {

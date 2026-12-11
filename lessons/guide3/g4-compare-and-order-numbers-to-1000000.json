@@ -120,29 +120,29 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Compare from the left: the ten thousands are the first digits that differ.",
+   "ask": "Which is greater, 365,008 or 356,008?",
    "look_for": {
-    "right": "1: > · 2: >; < · 3: >; =",
-    "mistake": "1: Writes <: compares the thousands, 5 and 6, not the ten thousands."
+    "right": ">",
+    "mistake": "Writes <: compares the thousands, 5 and 6, not the ten thousands."
    }
   },
   {
    "n": 15,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Compare from the left, and count the digits first.",
+   "ask": "Is 8,999 greater or less than 10,000?",
    "look_for": {
     "right": ">; <",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Writes 8,999 > 10,000: sees the 9s and does not count the digits."
    }
   },
   {
    "n": 16,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Compare from the left, and work out 40,000 + 6 first.",
+   "ask": "Which is greater, 600,000 or 599,999?",
    "look_for": {
     "right": ">; =",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Writes 600,000 < 599,999: thinks more 9s make a bigger number."
    }
   },
   {

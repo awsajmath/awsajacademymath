@@ -1,0 +1,30 @@
+{
+ "slug": "g3-years-months-weeks-and-days",
+ "scripts": {
+  "8b54e719d3": "*Multiply* is equal groups. / 5 × 7 = 35, / then 1 more 7. | 6 × 7 = [42].",
+  "500cd2379c": "I add masses / like numbers. / The unit *g stays*. | 400 + 300 = [700]. / 450 g + 300 g / = [750] g.",
+  "cc5d608795": "*Perimeter* is the distance / all the way around. | 6 + 3 + 6 + 3 / = [18] cm.",
+  "201b4272ad": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 14 − 8 = [6]. / 40 − 20 = [20]. / 54 − 28 = [26].",
+  "8f1b2d8760": "The months come / in the *same order*. | January, February, / [March], April.",
+  "603c8211c8": "1 week is / always *7 days*. | 1 week = [7] days.",
+  "05f3cfeb74": "*Multiply* is equal groups. / I count in 7s. | 7, 14, 21, 28. / 7 × 4 = [28].",
+  "2e847b1475": "7 days make *1 week*. / 12 months make *1 year*. / Weeks to days: multiply by 7. | 3 weeks = 7 × 3 / = [21] days.",
+  "7a169453f4": "1 week = 7 days. / Weeks to days: / *multiply* by 7. | 7 × 3 = [21]. / 3 weeks = [21] days.",
+  "f937bb93fd": "1 year = 12 months. / Years to months: / *multiply* by 12. | 12 × 2 = [24]. / 2 years = [24] months.",
+  "a6399829cd": "A *leap year* comes / every 4 years. | 2020 + 4 = [2024]. / 2024 is a leap year: [yes].",
+  "5ca1eaaacf": "I change to / the *same unit* first. / 1 week = 7 days. | 7 days [<] 8 days. / 12 months [=] 1 year.",
+  "d506840c65": "Fridays are / in *one column*. / 1st, 2nd, 3rd. | The third Friday / is [September 19].",
+  "24aa7fe6ff": "Months have / *different* numbers of days. | [May] and [July] / have 31 days.",
+  "d27a306a26": "*Step 1*: weeks to days. / *Step 2*: add the 3 days. | 7 × 2 = [14]. / 14 + 3 = [17]. / Amir goes for [17] days.",
+  "814c22b545": "Weeks to days: / *multiply* by 7. | 7 × 5 = [35]. / 5 weeks = [35] days.",
+  "4f6ba7ddac": "Months have / *different* numbers of days. | March has [31] days. / November has [30] days.",
+  "9628b1035c": "4 weeks = 28 days. / *Most* months have / 30 or 31 days. | It is [false].",
+  "ba03d114c9": "Weeks to days: / *multiply* by 7. | 2 weeks = [14] days. / 4 weeks = [28] days. / 6 weeks = [42] days.",
+  "580edb8140": "Leap years are / *4 years* apart. | 2032 − 2020 = [12]. / 12 ÷ 4 = [3]. / It is a leap year: [yes].",
+  "590f49145b": "Weeks to days: *multiply*. / Months to years: *divide*. | 6 × 7 = [42] days. / 60 ÷ 12 = [5] years.",
+  "16c58b0c65": "Leap years are / *4 years* apart. | 2040 − 2016 = [24]. / 24 ÷ 4 = [6]. / It is a leap year: [yes].",
+  "926685d20e": "Days to weeks: / *divide* by 7. | 56 ÷ 7 = [8]. / 56 days = [8] weeks.",
+  "315ca0742d": "I change to / the *same unit* first. / 2 weeks = 14 days. | 15 days [>] 2 weeks. / 2 years = 24 months, / so 20 months [<] 2 years.",
+  "0b18bd5e95": "Months have / *different* numbers of days. | 31 + 30 = [61]. / 31 + 31 = [62]. / It is [sometimes true]."
+ }
+}

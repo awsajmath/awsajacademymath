@@ -1,0 +1,29 @@
+{
+ "slug": "g3-add-and-subtract-1s-10s-100s-and-1000s",
+ "lines": {
+  "6d9f503dac": "Prerequisite first: count in 3s to 21 on fingers. Then say 7 × 3.",
+  "05e69358cd": "Give the fact: 4 × 9 = 36 is written. Student says 36 ÷ 9.",
+  "10bbe6156d": "Prerequisite first: 1/2 or 1/4, which part is greater? Then 3/5 and 3/8.",
+  "dcb220b618": "Choice of 2: is 462 closer to 400 or 500? Point on a line from 400 to 500.",
+  "4073c2a53e": "Smaller: 27 + 30 first, then 627 + 30. Ask, which digit changed?",
+  "f4335128e3": "Smaller: 1 hundred, 4 tens, 0 ones first: 140. Then 1,340.",
+  "741b2af32e": "Smaller: 830 = 800 + 30 first. Then 5,830.",
+  "e1eeff6939": "Smaller: add tens to a 2-digit number first: 24 + 30. Ask, which digit changed?",
+  "e9333dfb9a": "Smaller: 6,000 + 2,000 first. Then 6,347 + 2,000.",
+  "583935c1d8": "Give the split: 500 is 300 and 200 is written. Student makes 2 jumps.",
+  "81fd3f753c": "Smaller: 39 − 30 first. Then 8,039 − 30.",
+  "c5bc98a648": "Smaller: 378 + 200 first. Then 5,378 + 200.",
+  "d8cf6e56fb": "Fewer: do 6,058 + 30 only. Then 50 + 50 = 100 before 6,058 + 50.",
+  "5857629eb8": "Give the split: 70 is 40 and 30 is written. Student makes 2 jumps back.",
+  "0933c98801": "Smaller: count back in tens from 2,522 to 2,492. Ask, which digit changed?",
+  "1369b3ee16": "Smaller: 25 + 3 first. Then 3,425 + 3.",
+  "3eaa3ddf62": "Fewer: add 100 to 2,450 and 3,928 only. Ask, which one passes a thousand?",
+  "c4db312743": "Fewer: do step 1 only, 3,812 + 1,000. Then give 4,812 + 400.",
+  "a26cd525c7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "98d35afdf7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "948d57f953": "Fewer: do 5,378 + 20 and 5,378 + 2,000 only. Name the place first.",
+  "1a39bebf4a": "Smaller: 342 + 500 first. Then 1,342 + 500.",
+  "c6c4045eb5": "Fewer: do 1,706 + ? = 1,766 only. Write both numbers one above the other.",
+  "83f66aa0a9": "Prerequisite first: 50 + 50 = 100 and 900 + 100 = 1,000. Then 4,958 + 50."
+ }
+}

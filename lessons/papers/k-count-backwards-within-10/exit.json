@@ -34,14 +34,14 @@
    "answer": "4, 3, 2, 1, 0",
    "answer_full": "4, 3, 2, 1, 0",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 428 74\" width=\"428\" height=\"74\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"39.0\" y=\"49.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">5</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"144\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"214\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"284\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"354\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we count back from 5.",
     "say": "“Read it yourself. Count back to 0.”",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting.",
     "if_stuck": "Reteach the prerequisite: count back on a number track. Put a finger on each box and chant back."
-   },
-   "inline_answer": true
+   }
   },
   {
    "id": "K_Count_backwards_within_10-exit-2",

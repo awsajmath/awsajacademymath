@@ -1,0 +1,30 @@
+{
+ "slug": "g3-identify-angles",
+ "lines": {
+  "6876f8e4a8": "Give the fact: 10 × 6 = 60 is written. Student takes away 1 group of 6.",
+  "c0774806cc": "Give the first step: 7 + 2 = 9 is written. Student doubles it.",
+  "601f74ec6d": "Smaller: 60 ÷ 3 = 20 and 12 ÷ 3 = 4 first. Then put them together for 72 ÷ 3.",
+  "d42ce9ed0f": "Act it out: stand and face the front. Turn to face the right wall. Say, quarter turn.",
+  "edc2ce2e57": "Choice of 2: show only A and one wide angle. Ask, which has the square mark?",
+  "18c65c94b2": "Point: student touches each vertex of the rectangle and counts.",
+  "d32ddcd3f5": "Act it out: stand and face the front. Turn to face the back. Say, half turn.",
+  "929149bb90": "Act it out: show a right angle with arms. Then a small turn (acute) and a wide turn (obtuse). Students copy.",
+  "14e57c3e77": "Choice of 2: show this angle and one wide angle. Ask, which fits the checker?",
+  "e34eaa59ad": "Prerequisite first: show a right angle with arms. Then close the arms a little and say, acute.",
+  "3e7201d211": "Prerequisite first: show a right angle with arms. Then open the arms wider and say, obtuse.",
+  "81409bfb5a": "Fewer: test 2 angles only, A and B. Ask, which is less than a right angle?",
+  "c324e3cea2": "Fewer: find the right angles only (a and d). Then the others.",
+  "d7eb85a903": "Prerequisite first: show a right angle and an obtuse angle with arms. Then read the sentence.",
+  "9fa92d2f60": "Act it out: on a clock, move one hand from 12 to 3. Say, quarter turn.",
+  "b2cb0f1350": "Choice of 2: acute or obtuse? Hold the checker on the angle first.",
+  "8e5dff3c7a": "Give the first step: turn the paper so the angle looks upright. Student names it.",
+  "851c38fbcf": "Fewer: draw 1 acute angle only. Start from a right angle and turn the line in.",
+  "ec878f40cb": "Fewer: check the 2 bottom angles only. Then the 3 at the top.",
+  "f6c41b34a0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d3e074f146": "Choice of 2: acute or obtuse? Hold the checker on the angle first.",
+  "a18ed59359": "Fewer: draw 1 right angle only, along the dots.",
+  "44b613d0e4": "Fewer: test 2 angles only, A and B. Ask, which is greater than a right angle?",
+  "52c4ba91ba": "Point: cover the long lines. Student looks only near the point and says less or greater.",
+  "f1fd770691": "Prerequisite first: show a right angle and an acute angle with arms. Then read the sentence."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-write-money-using-decimals",
+ "scripts": {
+  "03610358f7": "*Multiply* is equal groups. / 6 groups of 9. | 6 × 9 = [54].",
+  "396af5a27b": "*Tenths* are the first place / after the point. | 7 tenths = [0.7].",
+  "4d05ac4ec1": "The minute hand / goes *all the way* round. / 5, 10, up to 60. | 1 hour is [60] minutes.",
+  "01feec81a1": "345 is between / 340 and 350. / *5 or more* rounds up. | 345 rounds to [350].",
+  "6d18d6c674": "*100 dirhams* / make QR 1. | [100] dirhams / make QR 1.",
+  "eb9d845990": "45 hundredths is / 4 *tenths* and 5 *hundredths*. | 45 hundredths = [0.45].",
+  "6eb053db9a": "*Tenths* first place, / *hundredths* second place. | 3 tenths and 2 hundredths / = [0.32].",
+  "7db96ac183": "100 dirhams make QR 1. / 1 dirham is *1 hundredth*. / Dirhams fill *2 places*. | QR 3 and 45 dh / is [QR 3.45].",
+  "fe085a23b4": "Riyals go *before* the point. / Dirhams fill *2 places* after. | QR [3] and [45] dh. / That is [QR 3.45].",
+  "51d31d3a7b": "QR 1 is *100 equal squares*. / 1 dh is 1 hundredth. | 45 dh is [45] hundredths. / That is [QR 0.45].",
+  "fda3a2e97d": "5 dh is 5 *hundredths*. / The tenths place / gets a *0*. | QR 2 and 5 dh / is [QR 2.05].",
+  "4754af38a6": "I count the *notes*, / then the coins, / 50, 75, 85, 90. | Notes: [QR 15]. / Coins: [90] dh. / That is [QR 15.90].",
+  "c08d6d40f8": "60 dh is 6 *tenths*. / 6 dh is 6 *hundredths*. | QR 8 and 60 dh: [QR 8.60]. / QR 8 and 6 dh: [QR 8.06].",
+  "fe1a8ea62b": "QR 1 is 10 equal jumps. / Each jump is *10 dh*. | 7 jumps is [70] dh. / A = [QR 0.70].",
+  "e6b16b19c6": "1 dh is *1 hundredth*. / It goes in / the *second* place. | QR 1 and 1 dh / = [QR 1.01]. / It is [false].",
+  "fe581419a3": "I count the *notes*, / then the coins, / 50, 60, 61, 62. | Notes: [QR 6]. / Coins: [62] dh. / That is [QR 6.62].",
+  "15ca90e8ff": "Dirhams fill *2 places*. / 9 dh is 9 hundredths. | QR 4 and 38 dh: [QR 4.38]. / QR 12 and 9 dh: [QR 12.09].",
+  "28f5d2ce98": "40 dh is / 4 *tenths*, 0 hundredths. | QR 7 and 40 dh / = [QR 7.40]. / I circle [b].",
+  "16402430ca": "100 dh make QR 1. / I *exchange* 100 dh / for QR 1. | He has [QR 5.75]. / 75 + 50 = [125] dh. / Now he has [QR 6.25].",
+  "b400d00e81": "Riyals *before* the point. / Dirhams fill *2 places*. | QR 6 and 30 dh / = [QR 6.30].",
+  "3dc1286c2a": "4 dh is 4 *hundredths*. / The tenths place / gets a *0*. | QR 9 and 4 dh / = [QR 9.04].",
+  "2123b75fe7": "Each square is *1 dh*. / 7 tens and 6. | [76] squares is [76] dh. / That is [QR 0.76].",
+  "89b2e93624": "25 dh is / *25 hundredths* of QR 1. | I circle [a] and [b]. / QR 0.25 = 25 dh.",
+  "97dcd5b0a3": "QR 6.46 is / QR 6 and *46 dh*. / Notes, then coins. | Notes: [QR 5] and [QR 1]. / Coins: [25, 10, 10, 1] dh.",
+  "53761496de": "3 coins of 50 dh. / 50, 100, 150. / *100 dh* make QR 1. | 150 dh = [QR 1.50]. / It is [true]."
+ }
+}

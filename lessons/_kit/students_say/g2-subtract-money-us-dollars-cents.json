@@ -1,0 +1,29 @@
+{
+ "slug": "g2-subtract-money-us-dollars-cents",
+ "scripts": {
+  "b2f10148cf": "Subtract *tens* like ones. / 9 − 3 = 6. | 9 tens − 3 tens / = [6] tens. / 90 − 30 = [60].",
+  "24b451bcbb": "I count the *riyals*, / then the dirhams. | 50 dirhams, [60] dirhams. / It is 2 riyals / and [60] dirhams.",
+  "e525894265": "35 and 65 / *make 100*. | 35 + 5 = 40. / 40 + 60 = 100. / 100 − 35 = [65].",
+  "88a60c4a91": "*Multiply* is equal groups. / 6 groups of 5. | 6 × 5 = [30].",
+  "e58375e5a2": "4 and 6 *make 10*, / so 40 and 60 / make 100. | 100 − 40 = [60].",
+  "9cd0d3f98f": "*1 riyal* / is 100 dirhams. | 1 riyal = [100] dirhams.",
+  "e9b60f2987": "I subtract *riyals* / like ones. / 7 − 3 = 4. | 7 riyals − 3 riyals / = [4] riyals.",
+  "263f7c6eac": "Riyals from riyals. / *Dirhams from dirhams*. / Too few dirhams? I exchange. | 50 dirhams − 10 dirhams / = [40] dirhams.",
+  "ade8f7607f": "Riyals from riyals. / *Dirhams from dirhams*. | 5 − 2 = [3] riyals. / 50 − 10 = [40] dirhams. / It is [3] riyals and [40] dirhams.",
+  "60c8923c90": "20 dirhams is less / than 50 dirhams. / I *exchange* 1 riyal for 100 dirhams. | 5 − 2 = [3] riyals. / 120 − 50 = [70] dirhams.",
+  "cfceaecb06": "The amounts are close, / so I *count on*. / The jumps are the difference. | 35 dirhams + 1 riyal. / The difference is [1] riyal / and [35] dirhams.",
+  "62a238074a": "I *count back*: / riyals, then dirhams. | 8 − 5 = [3] riyals. / 100 − 75 = [25]. / [2] riyals and [25] dirhams.",
+  "f18e17b3ee": "*Buys* means / take away. / Riyals, then dirhams. | 4 − 2 = [2] riyals. / 80 − 65 = [15] dirhams. / [2] riyals and [15] dirhams are left.",
+  "620e61a141": "50 dirhams is less / than 60 dirhams. / I *exchange* 1 riyal for 100 dirhams. | 2 − 1 = [1] riyal. / 150 − 60 = [90] dirhams.",
+  "e709870ff1": "Riyals from riyals. / *Dirhams from dirhams*. | 7 − 4 = [3] riyals. / 90 − 40 = [50] dirhams.",
+  "7fc35645fe": "*Whole* take away part / is the other part. / I count on. | 96 + 4 = 100. / 4 + 86 = [90]. / The missing part is [90] dirhams.",
+  "8099676f20": "Two steps: / *add* the prices, / then subtract from 10 riyals. | The prices are [6] riyals / and [75] dirhams. / [3] riyals and [25] dirhams are left.",
+  "996a83b067": "Riyals from riyals. / *Dirhams from dirhams*. | 6 − 2 = [4] riyals. / 75 − 40 = [35] dirhams.",
+  "6f7be5ce30": "I count her money: / 5 riyals and 75 dirhams. / Then I *take away*. | 5 − 2 = [3] riyals. / 75 − 50 = [25] dirhams.",
+  "4dab1e3827": "5 − 7: not enough. / I *exchange* 1 ten / for 10 ones. | 15 − 7 = [8]. / 7 − 3 = [4]. / 85 − 37 = [48] dirhams.",
+  "6d1abea935": "50 is less than 60. / I *exchange* 1 riyal / for 100 dirhams. | 150 − 60 = [90]. / It is [1] riyal and [90] dirhams. / I circle it.",
+  "e4974dd98f": "The 40 dirhams / come from a riyal too. / I *exchange* 1 riyal for 100 dirhams. | 5 − 2 = [3] riyals. / 100 − 40 = [60] dirhams. / It is [false].",
+  "c307d5a858": "The amounts are close, / so I *count on*. | 85 + [15] = 100. / The difference is [15] dirhams.",
+  "60c07d3fab": "80 is less than 90. / I *exchange* 1 riyal / for 100 dirhams. | 3 − 1 = [2] riyals. / 180 − 90 = [90] dirhams."
+ }
+}

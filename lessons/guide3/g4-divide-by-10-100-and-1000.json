@@ -111,20 +111,20 @@
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Dividing by 10 moves every digit 1 place right.",
+   "ask": "What is 260 ÷ 10?",
    "look_for": {
     "right": "26",
-    "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
+    "mistake": "Writes 2,600: moves the digits left, not right."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Move the digits 1, 2, then 3 places right.",
+   "ask": "What is 5,000 ÷ 100?",
    "look_for": {
     "right": "500, 50 and 5",
-    "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
+    "mistake": "Writes 500 for 5,000 ÷ 100: moves the digits only 1 place."
    }
   },
   {
@@ -138,8 +138,8 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each time, the number and the divisor are both 10 times bigger.",
+   "ask": "Why is every answer 32?",
    "look_for": {
     "right": "32, 32 and 32",
     "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "1,000 g is 1 kg, so divide 8,000 by 1,000.",
+   "ask": "How many kg is 8,000 g?",
    "look_for": {
     "right": "8 kg",
-    "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
+    "mistake": "Writes 80 kg or 800 kg: divides by 100 or 10."
    }
   },
   {

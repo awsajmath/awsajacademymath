@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Introduction to the ratio symbol",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Introduction_to_the_ratio_symbol-exit-1",
+   "n": 1,
+   "prompt": "For every 4 red, there are 5 yellow. Write red : yellow. Then write yellow : red.",
+   "kind": "text",
+   "answer_line": "red to yellow: ___ : ___\nyellow to red: ___ : ___",
+   "read_aloud": "Say: \"For every 4 red, there are 5 yellow. Write red : yellow. Then write yellow : red.\"",
+   "ccss": "6.RP.A.1",
+   "source_lesson": {
+    "title": "Introduction to the ratio symbol",
+    "url": "lessons/g5-introduction-to-the-ratio-symbol/",
+    "problem": "Exit 1"
+   },
+   "answer": "4 : 5 and 5 : 4",
+   "answer_full": "4 : 5 and 5 : 4",
+   "work": "<p class=\"frame\">red to yellow: <span class=\"box\"></span> : <span class=\"box\"></span></p><p class=\"frame\">yellow to red: <span class=\"box\"></span> : <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write a ratio 2 ways.",
+    "ell": "Read the problem aloud.",
+    "tier2": "Allow counters."
+   }
+  },
+  {
+   "id": "G5_Introduction_to_the_ratio_symbol-exit-2",
+   "n": 2,
+   "prompt": "Circle True or False: 4 : 1 is the same as 1 : 4. Explain.",
+   "kind": "text",
+   "answer_line": "True False\nbecause ___",
+   "read_aloud": "Say: \"Circle True or False: 4 : 1 is the same as 1 : 4. Explain.\"",
+   "ccss": "6.RP.A.1",
+   "source_lesson": {
+    "title": "Introduction to the ratio symbol",
+    "url": "lessons/g5-introduction-to-the-ratio-symbol/",
+    "problem": "Exit 2"
+   },
+   "answer": "False. The order shows which amount comes first.",
+   "answer_full": "False. The order shows which amount comes first.",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">because <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we explain the order.",
+    "ell": "Read the problem aloud.",
+    "tier2": "Allow a sentence frame."
+   }
+  }
+ ]
+}

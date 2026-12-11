@@ -1,0 +1,32 @@
+{
+ "slug": "g3-number-line-to-1000",
+ "lines": {
+  "971076fa97": "Give the first step: double 7 is 14 is written. Student doubles 14.",
+  "e24e14a966": "Smaller: 24 − 7 first (exchange 1 ten). Then 84 − 37.",
+  "14d16b9c93": "Choice of 2: point to the note, then the coin. Ask, which is riyals?",
+  "5408f78ad2": "Give the first step: the hour is 3 is written. Student counts the minutes in 5s.",
+  "2ca191dd74": "Smaller: 100 less than 300 first. Then 700. Ask, which digit changed?",
+  "04068ef48c": "Smaller: 100 ÷ 10 first (10 groups of 10). Then 1,000 ÷ 10.",
+  "f707d858aa": "Smaller: 0 to 10 in 5 intervals first (2 each). Then 0 to 100.",
+  "e2f76a3457": "Smaller: a 0 to 10 line with 10 intervals first (1 each). Then 0 to 1,000.",
+  "1fc7e0193f": "Prerequisite first: 100 ÷ 10 = 10, so 1,000 ÷ 10 = 100. Then count on in 100s.",
+  "4c14f92a27": "Give the first step: each interval is 100 is written. Student counts on to each arrow.",
+  "e716da7a3b": "Fewer: do the first arrow only. Give the marks 300 and 400.",
+  "d19f13d268": "Say it first: count in 100s from 500 to 900 together. Then write.",
+  "76722a4b72": "Prerequisite first: 100 ÷ 10 = 10. Then count on in 10s from 300.",
+  "c96ff053c6": "Choice of 2: is each interval 50 or 100? Then read 1 arrow only.",
+  "eb39b3603c": "Fewer: place 250 only. Give the marks 200 and 300.",
+  "82dafed4b5": "Prerequisite first: half of 100 is 50. Then 500 + 50.",
+  "37ff2a2dd4": "Give the first step: each interval is 100 is written. Student counts on to each arrow.",
+  "15b1e54385": "Give the first step: each interval is 100 is written. Student counts on from 500.",
+  "9d0e447437": "Give the first step: each interval is 100 is written. Student counts on to each arrow.",
+  "e9cf73afc7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "76ded3df7d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1d8437bf98": "Say it first: count in 100s from 0 to 300 together. Then write.",
+  "b721d64142": "Prerequisite first: halfway from 0 to 500 is 250. Then find B.",
+  "8510ee3d97": "Smaller: 0 to 100 in 10 intervals first (10 each). Then 0 to 200.",
+  "a2cf893ef0": "Fewer: read 1 arrow only (420). Count on in 10s from 400.",
+  "c3125ba22c": "Choice of 2: is the first arrow nearer 0 or 500? Then halfway is 250.",
+  "0e0923965e": "Give the first step: each interval is 100 g is written. Student counts 3 jumps."
+ }
+}

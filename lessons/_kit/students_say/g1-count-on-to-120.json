@@ -1,0 +1,32 @@
+{
+ "slug": "g1-count-on-to-120",
+ "scripts": {
+  "11bb2c6e33": "6 and 4 *make 10*. | 6 + 4 = [10].",
+  "100f611955": "A rod is *1 ten*. / A cube is *1 one*. | [4] tens / and [3] ones / is [43].",
+  "401b2e434c": "I look at the *tens* first. | 6 tens is the most. / [64] is the greatest.",
+  "92ed7bd24e": "5 is 3 and 2. / I *take away* to 10 first. | 13 − 3 = 10. / 10 − 2 = [8].",
+  "af4e91ccbe": "Each number is *1 more*. / 9 tens 9 ones and 1 more / is 10 tens. | 97, 98, 99, [100].",
+  "a4810d55df": "9 ones and 1 more / make a *new ten*. | 58, 59, [60].",
+  "98f4429692": "I count the bundles / in *tens*. | 10 tens = [100].",
+  "91ce5462a8": "After 100, / the *ones* go 1 to 9 again. | After 109 / comes [110], / one hundred ten.",
+  "225fcc5667": "Each step is *1 more*, / also past 100. | After 99 comes [100]. / Then [101], [102].",
+  "f3c513b6ff": "After 109 / comes a *new ten*. | After 109 comes [110]. / Then [111], [112].",
+  "a08ddfd830": "A bundle is *1 ten*. / Count tens, then ones. | [11] tens / and [4] ones / is [114].",
+  "5feb202961": "Each box is *1 more*. | 98, 99, 100, 101, / [102], [103].",
+  "159c7bfd3a": "Across is 1 more. / Down is *10 more*. | [104], [107], / [113], [116].",
+  "ea8f8f3ba0": "After 100, / the *ones* go 1, 2, 3 again. | 99, 100, [101], [102], / 103, [104].",
+  "fbacf15cf5": "One hundred seven / is *100 and 7*. / 0 tens, 7 ones. | I circle [107], / not 170.",
+  "785d39c2ef": "*Count on 7* / is 7 jumps of 1. / Do not count 89. | 90, 91, 92, 93, / 94, 95, [96].",
+  "430da0c426": "Each box is *1 more*. | 102, 103, / [104], [105], [106], / 107.",
+  "5cec5034e0": "Each box is *1 more*. | 115, 116, [117], / [118], [119], [120].",
+  "d6e2246aa9": "After 109 / comes a *new ten*. | 108, 109, / [110], [111], [112], / 113.",
+  "35f837d8dd": "Each step is *1 more*, / also past 100. | 96, 97, [98], [99], / [100], [101].",
+  "4294d381df": "A bundle is *1 ten*. / Count tens, then ones. | 11 tens and 3 ones / is [113].",
+  "dfb65d7d9d": "One hundred twelve / is *100 and 12*. | [112], / [120], / [105].",
+  "92d1b99594": "*Count back* / is 1 less each time. | 120, 119, / [118], [117], [116].",
+  "9df3c85793": "A bundle is *1 ten*. / Count tens, then ones. | [10] tens / and [6] ones / is [106].",
+  "9c369c8b52": "Across is 1 more. / Down is *10 more*. | [98], [100], [107], / [109], [118], [120].",
+  "a3dde98af7": "*1 more* than 109 / is the next number. | After 109 comes [110], / not 200.",
+  "57aee196bd": "*Count on 10* / is 1 more ten. | 100 and 10 more / is [110]. / I circle [110]."
+ }
+}

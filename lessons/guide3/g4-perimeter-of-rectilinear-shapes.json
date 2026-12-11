@@ -6,7 +6,7 @@
    "say": "Today we find the perimeter of rectilinear shapes and the missing sides.",
    "ask": "How do we find a side with no number?",
    "look_for": {
-    "right": "Use the sides across from it: whole minus part.",
+    "right": "Use the sides across from it: whole take away part.",
     "mistake": "Adds the 2 sides next to the unknown side."
    }
   },

@@ -1,0 +1,32 @@
+{
+ "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+ "lines": {
+  "e103b7d3bd": "Give the split: 12 is 10 and 2 is written. Student does 8 × 10 and 8 × 2, then adds.",
+  "703858c5a5": "Give the first step: 1 fourth of 20 is 5 is written. Student does 3 × 5.",
+  "afbad69c59": "Give the first step: 1 fourth of 20 is 5 is written. Student does 3 × 5.",
+  "f399fd77a3": "Smaller: 508 − 276 first (exchange 1 hundred). Then 3,508 − 1,276.",
+  "6d7b3fffae": "Smaller: 50 + ? = 90 first. Then 60 + ? = 90.",
+  "fa71b32155": "Choice of 2: 1 foot is 10 or 12 inches? Point to the 12 on a ruler.",
+  "eb903a1c48": "Choice of 2: 1 yard is 3 or 12 feet? Say: 1 yard is 3 feet.",
+  "435da6ab92": "Give the split: 12 is 10 and 2 is written. Student does 4 × 10 and 4 × 2, then adds.",
+  "f18f88d20a": "Say it first: student repeats, big to small, multiply. Then 1 yard = 3 feet, so 2 yards = 6 feet.",
+  "6eea4a8426": "Partly done: the table has 1 foot = 12 and 2 feet = 24. Student adds 12 more for 3 feet.",
+  "f80d98fcd5": "Smaller: 2 yards to feet first (2 × 3 = 6). Then 6 yards.",
+  "e270b92289": "Prerequisite first: 24 inches = 2 feet (count in 12s). Then 48 inches.",
+  "6128a32a36": "Pattern first: 1 foot = 12, 2 feet = 24, 3 feet = 36 inches. Then 5 feet.",
+  "cfbbc70048": "Smaller: 2 yards to feet first (2 × 3 = 6). Then 4 yards.",
+  "28eda98a1e": "Give the fact: 1 mile = 5,280 feet. Student adds 5,280 + 5,280.",
+  "20ebc652d2": "Prerequisite first: 6 feet = 2 yards (count in 3s). Then 9 feet.",
+  "3bf382d132": "Give the fact: 1 foot = 12 inches. Student says 12 + 12 for 2 feet.",
+  "6461848b6e": "Smaller: 1 yard = 3 feet, then 2 yards. Then 3 yards.",
+  "b55b453373": "Give the first step: 1 yard = 3 feet is written. Student adds 12 + 12 + 12.",
+  "768a4bee91": "Prerequisite first: 24 inches = 2 feet. Then count in 12s to 72.",
+  "e3cc0d99e6": "Prerequisite first: 6 feet = 2 yards. Then count in 3s to 15.",
+  "c46b67b4a8": "Fewer: do step 1 only, 6 + 5 = 11 feet. Then give the split 11 × 12 = 120 + 12.",
+  "ff4c49e80a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "04909ef938": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3ed68ba020": "Give the first step: 4 feet = 48 inches is written. Student compares 48 and 50.",
+  "f53800f6cf": "Give the first step: 7 yards = 21 feet is written. Student does 21 − 5.",
+  "d9ecdc0053": "Partly done: 440, 880 are written. Student counts on in 440s to 1,760."
+ }
+}

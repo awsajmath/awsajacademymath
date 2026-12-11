@@ -11,7 +11,7 @@
   {"n": 9, "say": "Start at 41, jump 2 tens, then 3 ones.", "ask": "What is 41 + 23?", "look_for": {"right": "64", "mistake": "Landing on 50 and 60: jumping to the tens marks."}},
   {"n": 10, "say": "Start at 74 and jump back 1 ten, then 2 ones.", "ask": "What is 74 − 12?", "look_for": {"right": "62", "mistake": "Writes 86: jumps forwards from 74, not back."}},
   {"n": 11, "say": "Look at where the jumps start and which way they go.", "ask": "What number sentence do the jumps show?", "look_for": {"right": "57 − 22 = 35", "mistake": "Writes 57 + 22 = 79: misses that the jumps go back."}},
-  {"n": 12, "say": "Ben gets 2 tens, so we draw 2 jumps of 10.", "ask": "How many dirhams does Ben have now?", "look_for": {"right": "72 dirhams", "mistake": "Drawing 20 small jumps."}},
+  {"n": 12, "say": "Ben gets 2 tens, so we draw 2 jumps of 10.", "ask": "How many riyals does Ben have now?", "look_for": {"right": "72 riyals", "mistake": "Drawing 20 small jumps."}},
   {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "What is 32 + 20?", "look_for": {"right": "52", "mistake": "Answering 34: jumps of 1, not 10."}},
   {"n": 14, "say": "Start at 14 and jump 2 tens.", "ask": "What is 14 + 20?", "look_for": {"right": "24, 34 · 14 + 20 = 34", "mistake": "Writes 30: jumps to the tens marks 20 and 30, not 24 and 34."}},
   {"n": 15, "say": "Count the jumps of 10, then the jumps of 1.", "ask": "What number sentence do the jumps show?", "look_for": {"right": "23 + 32 = 55", "mistake": "Writes 23 + 5 = 28: counts every jump as 1."}},
@@ -23,5 +23,5 @@
   {"n": 21, "say": "Jump 2 tens, then 2 ones.", "ask": "What is 37 + 22?", "look_for": {"right": "2 tens and 2 ones · 47, 57, 58, 59 · 37 + 22 = 59", "mistake": "Forgetting the ones and answering 57."}},
   {"n": 22, "say": "Jump back 2 tens, then 1 one.", "ask": "What is 49 − 21?", "look_for": {"right": "2 tens and 1 one · 39, 29, 28 · 49 − 21 = 28", "mistake": "Answering 38: jumping back only 1 ten."}},
   {"n": 23, "say": "Jump 2 tens, then 5 ones, past 60.", "ask": "What is 38 + 25?", "look_for": {"right": "2 tens and 5 ones · 48, 58, 59, 60, 61, 62, 63 · 38 + 25 = 63", "mistake": "Writes 513: adds 3 + 2 tens and 8 + 5 ones side by side."}},
-  {"n": 24, "say": "Ben gets 2 tens, so we draw 2 jumps of 10.", "ask": "How many dirhams does Ben have now?", "look_for": {"right": "2 jumps of 10: 62, 72 · 52 + 20 = 72 dirhams", "mistake": "Drawing 20 small jumps."}}
+  {"n": 24, "say": "Ben gets 2 tens, so we draw 2 jumps of 10.", "ask": "How many riyals does Ben have now?", "look_for": {"right": "2 jumps of 10: 62, 72 · 52 + 20 = 72 riyals", "mistake": "Drawing 20 small jumps."}}
  ]}

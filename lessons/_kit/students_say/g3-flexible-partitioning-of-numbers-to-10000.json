@@ -1,0 +1,30 @@
+{
+ "slug": "g3-flexible-partitioning-of-numbers-to-10000",
+ "scripts": {
+  "3ecea30aaf": "9 × 4 is / *1 group less* / than 10 × 4. | 10 × 4 = 40. / 40 − 4 = [36]. / So 9 × 4 = [36].",
+  "fd0e8c315f": "A *right angle* / is a quarter turn. / Turned, it is still a right angle. | It fits. / It is a right angle: [Yes].",
+  "27f363e120": "After noon / the clock *keeps counting*. / 1 pm is 13:00. | 3 + 12 = [15]. / 3:45 pm is [15:45].",
+  "837cb8f302": "No tens, so I *exchange* / 1 hundred first, / then 1 ten. | 5 hundreds, 9 tens, 12 ones. / 602 − 245 = [357].",
+  "7c363aaaeb": "10 hundreds / make *1 thousand*. | 10 hundreds = [1,000].",
+  "652a09a0f2": "10 ones make *1 ten*. | 10, 20, 30. / 30 ones = [3] tens.",
+  "81b1f3fb92": "The digit's *place* / gives its value. / The 6 is in the hundreds. | The 6 is worth [600].",
+  "7369db8ac4": "I *exchange* 1 hundred / for 10 tens. / The *total stays* the same. | 2,000 + 100 + [130] + 9 / is still [2,239].",
+  "98316258f2": "1 hundred is *10 tens*. / The total stays 2,239. | 3 tens and 10 tens / make [13] tens. / The tens part is [130].",
+  "ee738bf90f": "1 thousand is / *10 hundreds*. / The total stays 2,239. | 2 hundreds and 10 hundreds / make [12] hundreds. / The part is [1,200].",
+  "8e71940f04": "10 hundreds / is *1,000*. | 20 hundreds / is [2,000].",
+  "774337de74": "The parts / *add to* the whole. / 9,000 + 300 + 2 = 9,302. | 9,572 − 9,302 = [270]. / The part is [270].",
+  "3237c0def7": "The parts / *add to* the whole. / 4,000 + 5 = 4,005. | 6,405 − 4,005 = [2,400]. / The part is [2,400].",
+  "6248579e2a": "Dani *exchanged* 1 hundred / for 10 tens. | 2 hundreds is [200]. / 11 tens is [110]. / The total is still 2,315.",
+  "412e9027fe": "I find the *value* / of each side. | 32 hundreds = 3,200: [=]. / 30 tens + 2 ones = 302. / 302 is [greater] than 32.",
+  "9369844c5a": "1 ten became *10 ones*. / The known parts make 3,412. | 3,472 − 3,412 = [60]. / The tens part is [60].",
+  "237a15c6a1": "A part can be / *more than* 9 tens. / The known parts make 5,113. | 5,263 − 5,113 = [150]. / The tens part is [150].",
+  "aaa8ebba14": "1 thousand is / *10 hundreds*. | 1 hundred and 10 hundreds / make [11] hundreds. / 3,000 + [1,100] + 30 + 6.",
+  "38af621184": "I *exchange* / a different column each time. / I add back to check. | 3,000 + 400 + [72]. / 2,000 + [1,400] + 72.",
+  "4f0ba9332f": "19 ones is / *1 ten* and 9 ones. / The known parts make 2,319. | 2,339 − 2,319 = [20]. / The tens part is [20].",
+  "3c8f5f28fe": "10 tens = *100*. | 50 tens = [500], / not 5,000. / It is [false].",
+  "96fa8f7a9c": "13 hundreds / is *1,300*. | 1,000 + 1,300 + 40 + 2 / = [2,342].",
+  "a4f7bf24f1": "I find the *value* / of each one. / 46 hundreds is 4,600. | [46 hundreds], [4,000 + 600] / and [3 thousands, 16 hundreds]. / 460 ones is only 460.",
+  "3ddbade7f0": "*True* means / both sides are equal. | 20 hundreds = 2,000: [true]. / 32 tens is 320: [false]. / 6,000 + 1,500 = 7,500: [true].",
+  "9720ac8c32": "1,400 is 1 thousand / and *4 hundreds*. / Tiny joined the digits. | 5,000 + 1,400 = [6,400]. / 6,400 + 29 = [6,429]. / Tiny is [not right]."
+ }
+}

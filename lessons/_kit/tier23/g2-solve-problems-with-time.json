@@ -1,0 +1,30 @@
+{
+ "slug": "g2-solve-problems-with-time",
+ "lines": {
+  "f5d497ea3f": "Smaller: 3 × 5 first (5, 10, 15). Then keep counting to 7 fives.",
+  "660b2c4489": "Smaller: 56 − 10 first (46). Then 56 − 20.",
+  "057874d2d5": "Fewer: read the hour only first (past 4). Then count the 5s to the long hand.",
+  "89b6f1c026": "Smaller: half of 10 first (5), then half of 30.",
+  "a941e6bcc5": "Say it first: count round the clock in 5s together to 60.",
+  "000c9f9525": "Fewer: read the short hand only first (10). Then count the 5s to the 4.",
+  "8c011819cb": "Act it out: watch the second hand go round once and count with it in 10s.",
+  "a7e58ac261": "Act it out: move the clock hands from 3:06 to 3:10 and count the 4 minutes aloud.",
+  "eaa2d4ca6c": "Give the first step: the jump 3:06 to 3:10 (+4) is drawn. Student does the next 2 jumps.",
+  "615a5b1df2": "Smaller: 4:10 + 60 minutes first (5:10). Then add 10 more.",
+  "38573d7f4f": "Fewer: order 1 minute and 1 hour first. Then add 45 seconds and quarter of an hour.",
+  "7127afb7cb": "Give the first step: 12:25 + 5 = 12:30 is written. Student adds 20 more.",
+  "4a9513c904": "Give the first step: 10:20 to 10:30 is 10 is written. Student counts on to 10:55.",
+  "051f94255c": "Fewer: step 1 only, 3:45 + 50 minutes = 4:35. Then 4:35 to 5:15.",
+  "f56fa16c07": "Act it out: student moves the long hand 6 jumps of 5 from the 4. Then draws it.",
+  "e130fb1037": "Prerequisite first: a day is 24 hours, a week is 7 days. Ask, which is longer?",
+  "768ada271a": "Partly done: the long hand on 8 is drawn. Student draws the short hand between 10 and 11.",
+  "302d00840b": "Prerequisite first: a quarter of an hour is 15 minutes. Then 3 quarters: 15, 30, 45.",
+  "0415c527cc": "Fewer: step 1 only, when does the film end (5:00)? Then 5:00 to 6:00.",
+  "bf6513454b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e3bd8d97d8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5ed29c9721": "Smaller: 2:15 + 15 first (2:30). Then 15 more.",
+  "6bdb397840": "Prerequisite first: 1 minute is 60 seconds. Count 60, 120, 180 on fingers, then compare.",
+  "ae635de0a9": "Prerequisite first: 1 hour is 60 minutes. Then 60 + 10.",
+  "0145e356ba": "Fewer: count the hours from 10:30 to 1:30 first (3). Then find the cost."
+ }
+}

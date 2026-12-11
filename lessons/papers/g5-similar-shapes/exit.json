@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Similar shapes",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Similar_shapes-exit-1",
+   "n": 1,
+   "prompt": "Triangle A has sides 6 cm, 8 cm and 10 cm. Triangle B has sides 12 cm, 16 cm and 20 cm. Are they similar? Explain.",
+   "kind": "text",
+   "answer_line": "Yes No\nEvery side is × ___",
+   "read_aloud": "Say: \"Triangle A has sides 6 cm, 8 cm and 10 cm. Triangle B has sides 12 cm, 16 cm and 20 cm. Are they similar? Explain.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Similar shapes",
+    "url": "lessons/g5-similar-shapes/",
+    "problem": "Exit 1"
+   },
+   "answer": "Yes; 2",
+   "answer_full": "Yes; 2",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">Every side is × <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we test 2 triangles.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Similar_shapes-exit-2",
+   "n": 2,
+   "prompt": "2 rectangles are similar. The small one is 4 cm wide and 6 cm long. The big one is 12 cm wide. Find its length.",
+   "kind": "number",
+   "answer_line": "___ cm",
+   "read_aloud": "Say: \"2 rectangles are similar. The small one is 4 cm wide and 6 cm long. The big one is 12 cm wide. Find its length.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Similar shapes",
+    "url": "lessons/g5-similar-shapes/",
+    "problem": "Exit 2"
+   },
+   "answer": "18 cm (scale factor 3)",
+   "answer_full": "18 cm (scale factor 3)",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cm</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find a missing side.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

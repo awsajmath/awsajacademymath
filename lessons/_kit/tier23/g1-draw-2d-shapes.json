@@ -1,0 +1,29 @@
+{
+ "slug": "g1-draw-2d-shapes",
+ "lines": {
+  "5ce965e2e7": "Give the fact: 7 and 3 make 10. Student says 10 − 3.",
+  "515c314f5a": "Smaller: 1 hour after 1 o'clock first, then after 5 o'clock.",
+  "991d6d4f81": "Fewer: compare only Ali and Omar first. Ask, who is shorter? Then add Sara.",
+  "5766f44ee3": "Fewer: order only 14 and 40 first. Then place 41.",
+  "300c26d646": "Act it out: turn a paper square. Ask, is it still a square?",
+  "f99940fb02": "Smaller: count the sides of a triangle first, then the hexagon.",
+  "e042374f8d": "Point: student points to each vertex as the class counts. 1, 2, 3.",
+  "fc1ebdb7a4": "Point: student points to 1 side, then 1 vertex. Then count all 4 of each.",
+  "0131ac8fe9": "Partly done: 2 sides are drawn. Student draws the other 2 and joins to the start.",
+  "08f65a2eed": "Fewer: draw 1 triangle only. Count 3 sides.",
+  "cf76d3d086": "Partly done: 4 sides are drawn. Student draws 2 more and joins to the start.",
+  "27677f0ab7": "Choice of 2: show a triangle with straight sides and Tiny's shape. Ask, which is a triangle?",
+  "2b865e2572": "Choice of 2: show a kite and a square. Ask, which is not a square? Then draw a kite.",
+  "6c74096b5c": "Prerequisite first: a triangle has 3 sides. Count the sides you can see: 4.",
+  "fc55e92855": "Smaller: draw a 2 by 2 square first. Count each side.",
+  "00eecda6f6": "Fewer: draw 1 square only. Then a bigger one if time.",
+  "7621252f4e": "Prerequisite first: 8 vertices means 8 sides. Partly done: 4 sides are drawn.",
+  "8023bac480": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "76281ef99d": "Partly done: 2 sides are drawn. Student draws the other 2 and joins to the start.",
+  "64cf6adeb2": "Partly done: 1 tall side is drawn. Student draws 2 more sides.",
+  "c1ade78d2d": "Fewer: draw 1 hexagon only. Count 6 sides.",
+  "62ed8856ef": "Fewer: draw the rectangle in the middle first. Then 1 more shape.",
+  "2fb261583f": "Partly done: 1 rectangle is drawn. Student copies it.",
+  "8874b1dca7": "Prerequisite first: a triangle has 3 sides. Count the sides: 4."
+ }
+}

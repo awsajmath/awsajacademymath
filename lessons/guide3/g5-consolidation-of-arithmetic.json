@@ -120,15 +120,96 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 3, start at ★, and go as far as you can.",
-   "ask": "In 3 × (5 + 2), which part do you do first?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 21 · 2: 2,325 · 3: 2,052 · 4: 216 · 5: 3/5 · 6: (2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18) · 7: 9.15 · 8: 216 · 9: 558 (28 × 36 = 1,008; 1,008 − 450 = 558) · 10: (5 + 3) × 4 = 32. Without parentheses it is 17.",
-    "mistake": "Gets 17 for item 1: does 3 × 5 first, then adds 2."
+    "right": "21",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "2,325",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "2,052",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "216",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "3/5",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 =",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "9.15",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "216",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Now try this one on your own.",
+   "ask": "How many pencils are left?",
+   "look_for": {
+    "right": "558",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "(5 + 3) × 4 = 32. Without parentheses it is 17.",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 24,
    "say": "Check your answers and fix any mistakes.",
    "ask": "Which expressions make 24?",
    "look_for": {
@@ -137,7 +218,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 25,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is (6 + 9) ÷ 3?",
    "look_for": {
@@ -146,7 +227,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 26,
    "say": "Find the total cans, then subtract.",
    "ask": "How many cans are left?",
    "look_for": {

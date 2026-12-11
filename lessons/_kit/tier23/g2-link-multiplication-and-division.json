@@ -1,0 +1,28 @@
+{
+ "slug": "g2-link-multiplication-and-division",
+ "lines": {
+  "6fa400ba62": "Smaller: double 4 first, then double 8.",
+  "dacd2550ce": "Smaller: share 6 into 2 equal groups first, then 10.",
+  "9d692ec6a5": "Fewer: 50 dh and 25 dh only first. Then count on 10.",
+  "015eba83ef": "Give the first step: ones 6 + 3 = 9 is written. Student adds the tens.",
+  "af5469c3dc": "Smaller: 2 rows of 2 first, then 2 rows of 5.",
+  "6964ed02fa": "Prerequisite first: count in 4s to 12 aloud. Then say 3 × 4.",
+  "3d85e199dd": "Give the fact: 3 × 4 = 12 is written. Student finds 12 ÷ 3.",
+  "368e6e3fcc": "Smaller: 2 rows of 3 first. Say 2 × 3 = 6, so 6 ÷ 2 = 3. Then 3 rows of 4.",
+  "a195ef4a6b": "Fewer: write 3 × 4 = 12 and 12 ÷ 3 = 4 only. Then the other 2.",
+  "38e49134fc": "Prerequisite first: 3 × 4 = 12 with ones. Then say 3 × 4 tens = 12 tens.",
+  "2bf9f9776f": "Fewer: write 2 × 6 = 12 and 12 ÷ 2 = 6 only. Then the other 2.",
+  "cb3c782f47": "Give the fact: 6 ÷ 3 = 2 is written. Student says 6 tens ÷ 3 = 2 tens.",
+  "821c2aecc0": "Prerequisite first: 24 ÷ 8 = 3. Then ask, how many 80s make 240? Count 80, 160, 240.",
+  "8fffc70892": "Fewer: write 5 × 4 = 20 and 20 ÷ 5 = 4 only. Then the other 2.",
+  "c1e1544ae9": "Give the fact: 5 × 4 = 20 is written. Student says 5 × 4 tens = 20 tens.",
+  "d518c858aa": "Fewer: do ? × 4 = 80 only. Give the fact 2 × 4 = 8 first.",
+  "bee09f2180": "Prerequisite first: 15 ÷ 5 = 3. Then say 15 tens ÷ 5 = 3 tens.",
+  "f5f6da6a03": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b5354aef6b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ec32511bb8": "Give the fact: 9 ÷ 3 = 3 is written. Student says 9 tens ÷ 3 = 3 tens.",
+  "76ac0d1b2e": "Choice of 2: show only b) 20 and one wrong answer. Do 8 ÷ 4 first.",
+  "76ea1f3fa1": "Fewer: check a) and c) only. Ask, how many numbers are 10 times greater?",
+  "3fe1cec7d2": "Give the first step: 40 × 3 = 120 is written. Student finds 40 × 30."
+ }
+}

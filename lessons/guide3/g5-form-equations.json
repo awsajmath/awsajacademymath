@@ -120,33 +120,51 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What equation do 4 cubes and 12 make?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 4c = 12 · 2: x + 5 = 9 · 3: 4p = 32 · 4: a) 3a = 15 and c) 20 = b − 4 · 5: 3n − 4 = 11 · 6: 2x + 6 = 30 and 30 − 6 = 2x (or 30 = x + x + 6)",
-    "mistake": "Writes c + 4 = 12 for 1: adds 4 instead of writing 4 lots of c."
+    "right": "4c = 12",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Which are equations?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the equation?",
    "look_for": {
-    "right": "1: 4c = 12 · 2: x + 5 = 9 · 3: 4p = 32 · 4: a) 3a = 15 and c) 20 = b − 4 · 5: 3n − 4 = 11 · 6: 2x + 6 = 30 and 30 − 6 = 2x (or 30 = x + x + 6)",
-    "mistake": "Circles b) a + 7 for 4: it has a letter, but no = sign."
+    "right": "x + 5 = 9",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What equation does the bar model show?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the equation?",
    "look_for": {
-    "right": "1: 5b = 35 · 2: 4m + 3 = 23",
-    "mistake": "Writes b + 5 = 35 for 1: adds 5 instead of writing 5 lots of b."
+    "right": "4p = 32",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "a) 3a = 15 and c) 20 = b − 4",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "3n − 4 = 11",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
    "say": "5 pens and a ruler cost QR 18.",
    "ask": "What is the equation?",
    "look_for": {
@@ -155,7 +173,34 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "2x + 6 = 30 and 30 − 6 = 2x",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Which are equations?",
+   "look_for": {
+    "right": "1: 4c = 12 · 2: x + 5 = 9 · 3: 4p = 32 · 4: a) 3a = 15 and c) 20 = b − 4 · 5: 3n − 4 = 11 · 6: 5p + 3 = 18 · 7: 2x + 6 = 30 and 30 − 6 = 2x",
+    "mistake": "Circles b) a + 7 for 4: it has a letter, but no = sign."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What equation does the bar model show?",
+   "look_for": {
+    "right": "1: 5b = 35 · 2: 4m + 3 = 23",
+    "mistake": "Writes b + 5 = 35 for 1: adds 5 instead of writing 5 lots of b."
+   }
+  },
+  {
+   "n": 23,
    "say": "Tiny writes the 3 first in the equation.",
    "ask": "Is Tiny right?",
    "look_for": {

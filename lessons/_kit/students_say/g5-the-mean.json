@@ -1,0 +1,30 @@
+{
+ "slug": "g5-the-mean",
+ "scripts": {
+  "3840cd6c85": "*Divide undoes multiply*. / 7 × 8 = 56. | 56 ÷ 7 = [8].",
+  "79063f1318": "A right angle is 90°. / *Obtuse* is greater than 90°. | 130° is greater than 90°. / It is [obtuse].",
+  "89c2732f6d": "10 of a place / make 1 of the next place. / I *exchange*. | 4,250 + 1,875 / = [6,125].",
+  "edb9ba04fb": "I divide by 4 / to find *1 fourth*. / Then I multiply by 3. | 20 ÷ 4 = [5]. / 5 × 3 = [15]. / 3 fourths of 20 is [15].",
+  "8af4fde3f1": "I divide by 4 / to find *1 fourth*. / Then I multiply by 3. | 20 ÷ 4 = [5]. / 5 × 3 = [15]. / 3 fourths of 20 is [15].",
+  "5abe40dc7a": "7 and 3 *make 10*. | 7 + 3 = 10. / 10 + 5 = [15].",
+  "c03e7d5946": "*Divide undoes multiply*. / 3 × 5 = 15. | 15 ÷ 3 = [5].",
+  "db6f279ab5": "*6 groups of 4*. | 6 × 4 = [24].",
+  "2b130f713b": "The *mean* is the total / shared equally. / Mean = total ÷ number of items. | 7 + 3 + 5 = [15]. / 15 ÷ 3 = [5].",
+  "be135066eb": "I *level* the towers. / The total is shared equally. | 7 + 3 + 5 = [15]. / 15 ÷ 3 = [5]. / The mean is [5].",
+  "24111fe993": "I add *all the values*. / I divide by 4 numbers. | The total is [28]. / 28 ÷ 4 = [7].",
+  "9547666089": "The *mean* is the total / shared equally. | 2 + 6 + 4 = [12]. / 12 ÷ 3 = [4]. / The mean is [4].",
+  "0637a58cf7": "I add *all the values*. / I divide by 3 numbers. | 12 + 15 + 9 = [36]. / 36 ÷ 3 = [12].",
+  "8859206b6c": "*Multiply undoes divide*. / Total = mean × number of items. | 6 × 5 = [30]. / The total is [30].",
+  "e03baf17e5": "I divide by the *number of items*, / not the greatest number. | 3 + 5 + 10 = 18. / 18 ÷ 3 = [6]. / Tiny is [False].",
+  "5e6fa964a0": "The *mean* is the total / shared equally. | 6 + 2 + 4 = [12]. / 12 ÷ 3 = [4].",
+  "7d4bf17331": "I add *all the values*. / I divide by 3 numbers. | 10 + 20 + 30 = [60]. / 60 ÷ 3 = [20].",
+  "f641495bf8": "I add *all the values*. / I divide by 4 glasses. | The total is [800] mL. / 800 ÷ 4 = [200]. / The mean is [200] mL.",
+  "cf36255eb5": "*Total* = mean × number of items. / 8 × 3 = 24. | 6 + 10 = [16]. / 24 − 16 = [8]. / The third number is [8].",
+  "b21f1899f2": "I add *all the values*. / I divide by 4 numbers. | The total is [24]. / 24 ÷ 4 = [6].",
+  "17ba66533c": "*Total* = mean × number of items. | 11 × 4 = [44]. / The total is [44].",
+  "d85cac3f52": "I add *all the values*. / I divide by 4 numbers. | The total is [24]. / 24 ÷ 4 = [6].",
+  "db1d8e81b5": "The *mean* is the total / shared equally. / I divide by 3 weeks. | 3 + 5 + 4 = [12]. / QR 12 ÷ 3 = [QR 4].",
+  "fa0dfb3378": "I add *all the values*. / I divide by 4 numbers. | The total is [16]. / 16 ÷ 4 = [4]. / I circle [b].",
+  "e47b5c3b8b": "*Total* = mean × number of games. / 3 × 5 = 15. | The 4 games make [10]. / 15 − 10 = [5]. / Game 5 has [5] goals."
+ }
+}

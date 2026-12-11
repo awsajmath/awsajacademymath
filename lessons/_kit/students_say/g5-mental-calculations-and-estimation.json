@@ -1,0 +1,30 @@
+{
+ "slug": "g5-mental-calculations-and-estimation",
+ "scripts": {
+  "0e8bdbda35": "9 groups of 7 / is *1 group less* / than 10 groups of 7. | 10 × 7 = 70. / 70 − 7 = [63]. / 9 × 7 = [63].",
+  "054a05895b": "A *prime* number / has exactly 2 factors. | 51 = 3 × [17]. / 51 is [not prime]. / I circle [No].",
+  "459ccc4b37": "1 hour is / *60 minutes*. | 3 × 60 = [180]. / 3 hours = [180] minutes.",
+  "a62ed99568": "Fifths are the *same size*, / so I count them. | 1 fifth + 3 fifths / = [4] fifths.",
+  "0a5ba22654": "I look at the *ones*. / 9 is 5 or more, / so I round up. | 39 rounds to [40].",
+  "c7db087c50": "*Double* means 2 groups of. / 18 is 10 and 8. | 10 + 10 = 20. / 8 + 8 = 16. / Double 18 is [36].",
+  "69150bebc5": "I add the *tens*: / 4 tens + 1 ten / = 5 tens. | 40 + 13 = [53].",
+  "65216171f1": "I look at the numbers. / I choose the *quickest way*. / I estimate to check. | 39 + 13 = [52].",
+  "8b15504fb3": "39 is near 40. / I *round and adjust*. | 40 + 13 = 53. / 53 − 1 = [52]. / 39 + 13 = [52].",
+  "b4d9d86dc0": "*Same difference*: / I add 1 to both. / The gap stays the same. | 35 − 30 = [5]. / 34 − 29 = [5].",
+  "52a42006d5": "I *halve* 36 / and *double* 5. / The product stays the same. | 18 × 10 = [180]. / 36 × 5 = [180].",
+  "ce7d349e74": "21 is near 20. / I *round and adjust*. | 38 + 20 = 58. / 58 + 1 = [59].",
+  "08af7b16c6": "The numbers are close. / I *count on*. | 2,999 to 3,000 is 1. / 3,000 to 3,001 is 1. / 3,001 − 2,999 = [2].",
+  "20c55a9cbb": "I round to / the nearest *100*. | 680 is about [700]. / 410 is about [400]. / 700 − 400 = [300].",
+  "42c0da08ab": "I *double* 15 / and *halve* 14. / The product stays the same. | 30 × 7 = [210]. / 15 × 14 = [210].",
+  "e46dc07e0d": "I *partition*: / tens, then ones. | 20 + 40 = [60]. / 5 + 8 = [13]. / 25 + 48 = [73].",
+  "4a808a8d68": "I *round up*, / then take the extra off. / I added QR 2 too many. | QR 50 + QR 80 / = QR [130]. / Take off QR 2: QR [128].",
+  "fbc8f0b8b9": "If I round up, / I *take the extra off*. / Same difference: add 1 to both. | Line 1 [True]. Line 2 [False]. / Line 2 needs − 1. / Line 3 [True].",
+  "7135c55054": "I *count on* / from QR 5.99 to QR 10. | 5.99 to 6 is [0.01]. / 6 to 10 is [4]. / The answer is QR [4.01].",
+  "88c4cc71cd": "I can multiply / in *any order*. / 4 × 5 = 20 is easy. | 4 × 5 = [20]. / 20 × 23 = [460].",
+  "aafe642335": "I *partition*: / tens, then ones. | 50 + 30 = [80]. / 7 + 5 = [12]. / 57 + 35 = [92].",
+  "254d64d891": "I round to / the nearest *100*. | 720 is about [700]. / 290 is about [300]. / 700 − 300 = [400]: [b].",
+  "9356d5267d": "I round to the nearest *1,000*. / A 5 rounds up / to the next thousand. | [3,000] + [20,000] / + [25,000] + [45,000] / = QR [93,000].",
+  "79e6da16c2": "I round *both up*: / 30 × 60 = 1,800. | 29 and 59 are less, / so 29 × 59 is [less] / than 1,800.",
+  "42c6085fd9": "I round to / the nearest *100*. | 790 is about [800]. / 210 is about [200]. / 800 − 200 = [600]."
+ }
+}

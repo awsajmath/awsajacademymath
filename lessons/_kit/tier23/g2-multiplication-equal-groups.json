@@ -1,0 +1,29 @@
+{
+ "slug": "g2-multiplication-equal-groups",
+ "lines": {
+  "a62342d7ab": "Prerequisite first: build 4 tens and say 40. Then add 6 ones.",
+  "fed4b5f465": "Give the first step: 50 + 30 = 80 is written. Student does 7 + 6, then 80 + 13.",
+  "740a512618": "Give the first step: the long hand on 6 means :30 is written. Student reads the hour.",
+  "37942812d4": "Smaller: the two 25s first, 25 and 25 make 50. Then count on 10 and 5.",
+  "9992fae14d": "Point: move each counter as the class counts 1 to 6.",
+  "22f909c7e3": "Choice of 2: equal or not equal? Count each plate and write the number under it first.",
+  "b36949cff1": "Choice of 2: show 2 towers of 4, then 4 and 2. Ask, which pair is equal?",
+  "de5f09cd4b": "Prerequisite first: count one group of 5. Then check every group has 5.",
+  "01ea56775e": "Fewer: count one plate only, then check the others have the same.",
+  "9b0a29550d": "Partly done: 4 + 4 is written for 2 dice. Student adds one 4 for each other die.",
+  "50efb2a6a5": "Fewer: check A and B only. Write the number under each plate first.",
+  "054249efc4": "Fewer: match 4 groups of 5 only. Count groups, then count one group.",
+  "ce092eeb75": "Smaller: share 6 into 3 groups first (2 each). Then 12.",
+  "10a8f8353b": "Partly done: 3 + 3 is written for 2 bags. Student adds one 3 for each other bag.",
+  "694d6dd843": "Fewer: count the plates only first. Then count one plate.",
+  "ecbdcecd87": "Fewer: count the bags only first. Then count one bag.",
+  "578082b8e8": "Smaller: share 3 coins into 3 groups first (1 each). Then 6.",
+  "cc4147cd3f": "Act it out: show 5 empty cups. Ask, how many in this cup? And all together?",
+  "8e0d57a3e3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c324ec2c1a": "Fewer: do A only. Write the number under each plate first.",
+  "bd318d9e24": "Fewer: match 3 groups of 4 only. Count groups, then count one group.",
+  "cf3194e807": "Give the first step: one column of 2 is circled. Student circles the other 3.",
+  "dfd4bf4819": "Smaller: 2 rows of 3 to 2 rows of 4 first. Ask, how many did you add?",
+  "3e963d17bb": "Fewer: do A only. Write the number under each plate first."
+ }
+}

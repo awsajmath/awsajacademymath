@@ -1,0 +1,31 @@
+{
+ "slug": "g1-equal-and-unequal-parts",
+ "scripts": {
+  "2615f26cfb": "9 needs 1 / to *make 10*. / 4 is 1 and 3. | 9 + 1 = 10. / 10 + 3 = [13].",
+  "2c2090b577": "Line up the starts. / The one that goes further / is *longer*. | The [bottom] pencil / is longer.",
+  "249cb9ac6b": "40 is 4 *tens*. / 3 is 3 ones. | 40 + 3 = [43].",
+  "d2a472df9f": "Each step / is *10 more*. | 10, 20, 30, 40. / The arrow is on [40].",
+  "b106c1e668": "*Equal* groups have / the same number. | 3, 3, 3. / I circle [yes].",
+  "63d6e0d50d": "*Equal* groups have / the same number. | Each plate has [4].",
+  "f845047ae8": "*Equal* means / the same. | 3 and 3. / I circle the [1st] / and [3rd] towers.",
+  "beeb146c2d": "*Equal parts* are / the same size. | A has [4] equal parts. / B has [unequal] parts.",
+  "62e0d35319": "*Equal* groups have / the same number. | [4] equal groups. / [3] in each group.",
+  "ea604f9929": "Each part fits / on the others. / The parts are *equal*. | There are [4] / equal parts.",
+  "4612ae1829": "The last part / is bigger. / The parts are *unequal*. | I circle [unequal].",
+  "bbb1dc4c7c": "I give 1 to each, / *again and again*. | 6 and 6. / [6] in each group.",
+  "323c0de8db": "Triangles can be / *equal parts* too. | There are [4] / equal parts.",
+  "81da53a791": "Check the *size* first, / then count. | There are [3] / equal parts.",
+  "4b1ac01b19": "1 line / through the *middle* / makes 2 equal parts. | Down, across, / or [corner to corner].",
+  "9df4424cda": "*Equal parts* are / the same size. | I circle [A] and [C].",
+  "9685aa0005": "*Equal parts* are / the same size. | There are [2] / equal parts.",
+  "9afc6e8aad": "*Equal* groups have / the same number. | [3] equal groups. / Each group has [2].",
+  "40b94abf0c": "A line away / from the *middle* / makes unequal parts. | 1 [big] part / and 1 [small] part.",
+  "57a7434ddc": "1 line / through the *middle* / makes 2 equal parts. | Down, across, / or [corner to corner].",
+  "5a9fa90f80": "The parts are / *different sizes*. | I circle [unequal].",
+  "bd8f4149f2": "*Equal parts* are / the same size. | There are [5] / equal parts.",
+  "a246b697ca": "*Equal parts* are / the same size. | Only [B] has / equal parts.",
+  "7bd125f766": "The pieces are / *different lengths*. | I circle [unequal].",
+  "82bd972934": "Same number / means *equal*. | Each plate has 4. / I circle [No].",
+  "db901b09fb": "I give 1 to each, / *again and again*. / Equal groups are the same. | 6 and 6. / [6] in each group."
+ }
+}

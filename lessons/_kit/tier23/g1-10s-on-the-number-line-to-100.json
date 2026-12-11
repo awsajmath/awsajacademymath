@@ -1,0 +1,32 @@
+{
+ "slug": "g1-10s-on-the-number-line-to-100",
+ "lines": {
+  "d9593c13ec": "Prerequisite first: bonds to 10 with 9 + 1 and 8 + 2. Then 7 + 3.",
+  "c9188db0c3": "Smaller: 2 tens and 1 one first. Say tens, then ones. Then 52.",
+  "c5d6896786": "Choice of 2: show only the hexagon and the triangle. Ask, which has 6 sides?",
+  "2724b799be": "Give the split: 7 is 5 and 2 is written. Student does 15 − 5, then 10 − 2.",
+  "2a6b5e5fb6": "Say it first: count 10, 20, 30 together twice. Then ask, what comes next?",
+  "aef1867ef2": "Smaller: 10 more than 20 first. Then 10 more than 60.",
+  "ed75e49285": "Smaller: count the gaps from 0 to 20 first (2 gaps). Then 0 to 50.",
+  "d2b53eb772": "Prerequisite first: count 0 to 100 in 10s together. Then point to each interval.",
+  "2e48695c30": "Fewer: find only the start and the end first. Then count the intervals.",
+  "9857bfb971": "Partly done: 30 and 60 are written. Student counts on in 10s for the rest.",
+  "06687c4582": "Choice of 2: 60 or 70? Then count in 10s to check.",
+  "01c1cfc304": "Say it first: count 0 to 60 in 10s together. Then count on to the arrow.",
+  "7629636c9d": "Prerequisite first: point to the start and say 20. Then fill 40 and 50 only.",
+  "863f382757": "Fewer: read the arrow near 0 only. Then the arrow near 50.",
+  "145d324fad": "Prerequisite first: say the start (40) and the end (100). Then count on to the arrow.",
+  "4fdb042607": "Fewer: draw the arrow on 40 only. Then 70.",
+  "5d723abc5b": "Partly done: 10 and 50 are written. Student counts on in 10s for the rest.",
+  "0d910c6d72": "Fewer: fill the 10s up to 50 only. Then 60 to 90.",
+  "0d12bbe388": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "62caef30cd": "Smaller: an arrow on 20 first (2 jumps). Then this arrow.",
+  "11a1f8e5fc": "Smaller: an arrow 1 mark after 0 first (10). Then 1 mark before 100.",
+  "b8fd4badbb": "Fewer: fill 40 and 50 only. Say the start first: 30.",
+  "86137e97ab": "Prerequisite first: point to the start and say 10. Then count on 1 jump: 20.",
+  "00bb9ad7be": "Partly done: 60 is written. Student counts on in 10s to the end.",
+  "62bfc3c21e": "Choice of 2: say 30, 40 together from 20. Then choose 50 or 60.",
+  "b540436cfc": "Prerequisite first: say the start (0) and the end (60). Then count on to the arrow.",
+  "a30ae7dfba": "Fewer: draw the arrow on 20 only. Then 50 and 90."
+ }
+}

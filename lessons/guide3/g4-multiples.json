@@ -111,29 +111,29 @@
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count in 4s from 4 and stop at 20.",
+   "ask": "What are the multiples of 4 up to 20?",
    "look_for": {
     "right": "4, 8, 12, 16, 20",
-    "mistake": "2: circles 53: thinks a number with a 5 in it is a multiple of 5."
+    "mistake": "Writes 4, 8, 16, 20: skips 12 when counting in 4s."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Multiples of 5 end in 0 or 5.",
+   "ask": "Which numbers are multiples of 5?",
    "look_for": {
     "right": "25, 40, 70, 85",
-    "mistake": "2: circles 53: thinks a number with a 5 in it is a multiple of 5."
+    "mistake": "Circles 53: thinks a number with a 5 in it is a multiple of 5."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count in 15s and keep going past 100.",
+   "ask": "What are the multiples of 15 between 100 and 160?",
    "look_for": {
     "right": "105, 120, 135, 150",
-    "mistake": "2: circles 53: thinks a number with a 5 in it is a multiple of 5."
+    "mistake": "Writes 100 first: but 100 is not a multiple of 15."
    }
   },
   {

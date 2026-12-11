@@ -6,7 +6,7 @@
    "say": "Today we divide a whole number by a unit fraction.",
    "ask": "What does 3 ÷ 1/4 mean?",
    "look_for": {
-    "right": "How many quarters are in 3? 12.",
+    "right": "How many fourths are in 3? 12.",
     "mistake": "Thinking the answer must be smaller than 3."
    }
   },
@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Answer the 3 checks on your own.",
-   "ask": "How many quarters make 1 whole?",
+   "ask": "How many fourths make 1 whole?",
    "look_for": {
     "right": "5: 4 · 6: 3 · 7: 15",
-    "mistake": "Says 1 for 5: counts the whole as 1 part, not 4 quarters."
+    "mistake": "Says 1 for 5: counts the whole as 1 part, not 4 fourths."
    }
   },
   {
@@ -49,9 +49,9 @@
   {
    "n": 6,
    "say": "Dividing by a unit fraction asks how many fit.",
-   "ask": "How many quarters are in 1 whole?",
+   "ask": "How many fourths are in 1 whole?",
    "look_for": {
-    "right": "4 quarters",
+    "right": "4 fourths",
     "mistake": "Halving or quartering the whole number."
    }
   },
@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "There are 4 quarters in each whole.",
-   "ask": "How many quarters are in 3?",
+   "say": "There are 4 fourths in each whole.",
+   "ask": "How many fourths are in 3?",
    "look_for": {
     "right": "12 · 12 × 1/4 = 3",
-    "mistake": "Writes 3/4: multiplies 3 × 1/4 instead of counting quarters in 3."
+    "mistake": "Writes 3/4: multiplies 3 × 1/4 instead of counting fourths in 3."
    }
   },
   {
@@ -120,15 +120,42 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "How many fifths are in 1?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 5 · 2: 8 · 3: 12 · 4: 24 cups (4 ÷ 1/6 = 24)",
-    "mistake": "Writes 1/5 for 1: names one part, not how many fifths fit in 1."
+    "right": "5",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "24 cups",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many cups of 1/6 L are in 4 L?",
    "look_for": {
@@ -137,7 +164,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "How many fifths are in 3?",
    "look_for": {
@@ -146,7 +173,25 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "How many people can eat?",
+   "look_for": {
+    "right": "8 people",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 22,
    "say": "There are 2 halves in each whole.",
    "ask": "How many halves are in 3?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Find how many halves are in 6.",
    "ask": "What is 6 ÷ 1/2?",
    "look_for": {
@@ -164,7 +209,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 24,
    "say": "There are 5 fifths in each meter.",
    "ask": "How many pieces are there?",
    "look_for": {
@@ -173,7 +218,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 25,
    "say": "Work out both answers, then compare them.",
    "ask": "Which answer is greater?",
    "look_for": {
@@ -182,7 +227,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 26,
    "say": "Count the hops of 1/8.",
    "ask": "How many eighths are in 2?",
    "look_for": {
@@ -191,7 +236,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 27,
    "say": "There are 3 thirds in each cup.",
    "ask": "How many bowls are there?",
    "look_for": {
