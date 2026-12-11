@@ -20,9 +20,9 @@
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "What is the order in problem 3?", "look_for": {"right": "1: 125, 152, 215 · 2: 607, 670, 760 · 3: 156, 165, 516, 561", "mistake": "Writes 165 before 156: compares the ones, not the tens."}},
   {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is the order, smallest first?", "look_for": {"right": "405, 412, 429, 718", "mistake": "Ordering by the ones."}},
   {"n": 20, "say": "Same hundreds for 384 and 348, so compare the tens.", "ask": "What is the order, greatest first?", "look_for": {"right": "438, 384, 348", "mistake": "Writing the smallest first."}},
-  {"n": 21, "say": "Most to least means the biggest price first.", "ask": "What is the order, most first?", "look_for": {"right": "520, 250, 205 dirhams", "mistake": "Writing the least first."}},
+  {"n": 21, "say": "Most to least means the biggest price first.", "ask": "What is the order, most first?", "look_for": {"right": "520, 250, 205 riyals", "mistake": "Writing the least first."}},
   {"n": 22, "say": "Greater than 450 does not include 450.", "ask": "Which numbers are greater than 450?", "look_for": {"right": "504, 499 and 540", "mistake": "Circles 450: thinks equal to 450 counts as greater."}},
   {"n": 23, "say": "Look at how the tens change from 325 to 345.", "ask": "What is the missing digit?", "look_for": {"right": "3 (335)", "mistake": "Writes 5: copies the ones digit."}},
   {"n": 24, "say": "99 has no hundreds, then compare the tens.", "ask": "What is the order, smallest first?", "look_for": {"right": "99, 900, 909, 990. 99 has no hundreds; then compare the tens.", "mistake": "Putting 99 last."}},
-  {"n": 25, "say": "Compare the hundreds, then the tens, then the ones.", "ask": "What is the order, most first?", "look_for": {"right": "279, 199, 195, 179 dirhams", "mistake": "Writing the least first."}}
+  {"n": 25, "say": "Compare the hundreds, then the tens, then the ones.", "ask": "What is the order, most first?", "look_for": {"right": "279, 199, 195, 179 riyals", "mistake": "Writing the least first."}}
  ]}
