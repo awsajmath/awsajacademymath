@@ -39,11 +39,15 @@ _OPEN_A = re.compile(r"\b(?:any|Any|for example|For example|e\.g\.|answers? vary
 def kind(text, answer):
     """'draw', 'explain', 'open' (not checkable) or 'check'"""
     q = text.split(" | ")[0] if text.split(" | ")[0].strip() else text.split(" | ", 1)[-1]
-    if _EXPLAIN.search(text):
-        return "explain"
     frame = text.split(" | ", 1)[1] if " | " in text else ""
-    # many right answers (a filled-in frame "0.235 = 0.2 + 0.03 + []" has one; a True / False or Yes / No answer has one)
-    if (_OPEN_Q.search(text) and "=" not in frame) or (_OPEN_A.search(answer or "") and not re.match(r"\s*(?:True|False|Yes|No)\b", answer or "", re.I)):
+    # an Explain with a checkable core (Is Tiny right? Yes / No, True / False, a sum to fill in) is checkable: that core
+    core = re.search(r"True False|Yes No|\bYes or No\b|True or False", text, re.I) or "=" in frame
+    if _EXPLAIN.search(text) and not core:
+        return "explain"
+    # many right answers (a filled-in frame "0.235 = 0.2 + 0.03 + []" has one; a True / False or Yes / No answer has one;
+    # "Partition 0.35 in 2 ways" with half-filled models has one per model)
+    yn = re.match(r"\s*(?:True|False|Yes|No)\b", answer or "", re.I)
+    if (_OPEN_A.search(answer or "") and not yn) or (_OPEN_Q.search(text) and "=" not in frame and re.search(r"\bor\b", answer or "")):
         return "open"
     if _DRAW.search(q.strip()) and "=" not in frame:
         rest = _DRAW.sub("", q.strip(), count=1)

@@ -1680,6 +1680,48 @@
     }
   });
 
+  // ================================================================ 39. write the point two ways (double number line)
+  // G5 Equivalent fractions on a number line: "Write the point two ways." Two lines from 0 to 1, A and B, one cut into
+  // d parts and the other into f × d parts; an orange dot sits at the same place on both. Answer: the point on A, then on B.
+  function twoLines(dA, dB, atA) {
+    var L = 70, W = 470, Wl = W - L - 30, y0 = 50, gap = 120, s = '';
+    [[dA, atA, 'A'], [dB, atA * dB / dA, 'B']].forEach(function (ln, j) {
+      var d = ln[0], y = y0 + j * gap, u = Wl / d, name = j ? 'lineB' : 'lineA';
+      s += '<g data-part="' + name + '" data-d="' + d + '">' + txt(28, y + 13, ln[2], 36, ' fill="#1F4E8C" data-letter="1"') +
+        '<line x1="' + L + '" y1="' + y + '" x2="' + f2(L + Wl) + '" y2="' + y + '" stroke="' + INK + '" stroke-width="3"/>';
+      for (var i = 0; i <= d; i++) {
+        var x = L + i * u, big = i === 0 || i === d;
+        s += '<line data-tick="1" x1="' + f2(x) + '" y1="' + (y - (big ? 16 : 11)) + '" x2="' + f2(x) + '" y2="' + (y + (big ? 16 : 11)) + '" stroke="' + INK + '" stroke-width="' + (big ? 3 : 2.2) + '"/>';
+      }
+      s += txt(L, y + 52, '0', 32) + txt(L + Wl, y + 52, '1', 32);
+      s += '<circle data-dot="1" cx="' + f2(L + ln[1] * u) + '" cy="' + y + '" r="10" fill="' + ORNG + '" stroke="' + INK + '" stroke-width="1.5"/></g>';
+    });
+    return svgWrap(W, y0 + gap + 62, s, 'two number lines');
+  }
+  reg('fractions_numline_two', {
+    label: 'Write the point two ways', grades: ['G5'], defaults: { G5: 1 },
+    // one step each: halves, thirds and twice as many parts; quarters and fifths, twice; three times as many parts
+    tiers: function () { return [{ ds: [2, 3], f: 2, simple: 1 }, { ds: [4, 5], f: 2 }, { ds: [2, 3], f: 3 }, { ds: [4, 5], f: 3 }]; },
+    pick: function (r, t) {
+      var d = pick(r, t.ds), k = ri(r, 1, d - 1);
+      return { d: d, f: t.f, k: k, fineA: r() < 0.5 };
+    },
+    build: function (v) {
+      var D = v.d * v.f, K = v.k * v.f, A = v.fineA ? [K, D] : [v.k, v.d], B = v.fineA ? [v.k, v.d] : [K, D];
+      var txtA = F(A[0], A[1]), txtB = F(B[0], B[1]);
+      return {
+        prompt: 'Write the point two ways.', picture: twoLines(A[1], B[1], A[0]),
+        ans: [String(A[0]), String(A[1]), String(B[0]), String(B[1])], join: ', ', leak: 'joined',
+        steps: [{ text: 'Count the equal parts on line A.', change: A[1] + ' parts', say: 'Line A is cut into ' + denWord(A[1]) + '.' },
+          { text: 'Count the jumps to the dot on A.', change: 'A = ' + txtA, say: 'The dot is ' + A[0] + ' ' + denWord(A[1]) + ' from 0.' },
+          { text: 'Do the same on line B.', change: 'B = ' + txtB, say: 'Line B is cut into ' + denWord(B[1]) + '. The dot is ' + B[0] + ' jumps from 0.' },
+          { text: 'Write the point two ways.', change: txtA + ' = ' + txtB, say: txtA + ' and ' + txtB + ' are the same point. They are equal.' }],
+        mistake: F(A[0], B[1]) + ' = counted the jumps on one line and the parts on the other.',
+        meta: { format: 'fractions', groups: [[0, 1], [2, 3]], answerText: txtA + ', ' + txtB, n: 2, d: v.d, f: v.f }
+      };
+    }
+  });
+
   // ------------------------------------------------------------ the lesson's own problems for the demo
   var demo = function (type, list) { DEFS[type].demo = list; };
   demo('fractions_shaded', [{ label: 'G3, write the fraction shaded', params: { grade: 'G3', tier: 7 }, values: { d: 6, k: 5, shape: 'bar' }, src: 'G3 Understand the numerators of non-unit fractions · We Do (like)' }]);
