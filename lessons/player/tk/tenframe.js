@@ -12,16 +12,18 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1; if (!TK || !W1) return;
   const { clamp, int, num, icon, NS, P2S, R2S, elC, ellipse, HELPBTN, pt, size } = TK.util;
-  const B = 84, GX = 48, GY = 70;
+  const B = 84, GX = 48, GY = 70, BW = 190;
   const N = s => s.f.filter(Boolean).length, NC = (s, c) => s.f.filter(x => x === c).length;
   const per = s => s.five ? 5 : 10;
   function geo(s) {
     const z = per(s), cols = s.nf > 1 ? (s._cols || 2) : 1, rows = Math.ceil(s.nf / cols), fw = 5 * B, fh = (s.five ? 1 : 2) * B;
     // one frame has no label under it (the tab's title names it): the frame fills the picture (Tim, 4 Dec)
-    const gy = s.nf > 1 ? GY : 0, W = cols * fw + (cols - 1) * GX + 16, H = rows * (fh + gy) + (s.nf > 1 ? 4 : 0) + 16;
+    // Show me take-away (tool audit redesign 1, Tim 11 Dec): a label under each frame ("2 gone", "7 left") and a number bond on the right
+    const lab = s.nf > 1 || !!s.tag, bw = s.bond ? BW : 0;
+    const gy = lab ? GY : 0, W = cols * fw + (cols - 1) * GX + 16 + bw, H = rows * (fh + gy) + (lab ? 4 : 0) + 16;
     const F = fi => [8 + (fi % cols) * (fw + GX), 8 + Math.floor(fi / cols) * (fh + gy)];
     const box = i => { const fi = Math.floor(i / z), j = i % z, [x, y] = F(fi); return [x + (j % 5) * B, y + Math.floor(j / 5) * B, B, B]; };
-    return { z, cols, rows, fw, fh, W, H, F, box };
+    return { z, cols, rows, fw, fh, W, H, F, box, bx: cols * fw + (cols - 1) * GX + 16 };
   }
   function boxAt(s, G, x, y) { for (let i = 0; i < s.f.length; i++) if (W1.inRect(G.box(i), x, y)) return i; return -1; }
   const words = (n, c) => `${n} ${c === 2 ? 'yellow' : 'red'} counter${n === 1 ? '' : 's'}`;
@@ -83,6 +85,9 @@
   const put = (S, i, k, c, fv) => { for (let x = 0; x < k; x++) { S.f[i + x] = fv || 1; S.col[i + x] = DC[c]; } };
   const tint = (S, i, k, c) => { for (let x = 0; x < k; x++) if (S.f[i + x]) S.col[i + x] = DC[c]; };
   const take = (S, i, k) => { for (let x = 0; x < k; x++) { S.f[i + x] = 0; delete S.col[i + x]; } };
+  // take away, and leave a dashed crossed ring in the part's color where each counter was (the class sees what went)
+  const gone = (S, i, k, c) => { S.gone = S.gone || {}; for (let x = 0; x < k; x++) { if (S.f[i + x]) S.gone[i + x] = DC[c]; } take(S, i, k); };
+  const tag = (S, fi, parts) => { S.tag = Object.assign({}, S.tag || {}, { [fi]: parts }); };
   const upto = (from, to, last) => { const L = []; for (let x = from; x <= to; x++) L.push(x === to && last ? SP('a', x) : String(x)); return L.join(', '); };
   function demo(ctx, P) {
     if (!ctx.start) return null;
@@ -144,23 +149,33 @@
   function subSteps(Q, S0) {
     const { a, b, r } = Q, so = soSum(Q, '−'), st = [];
     if (a < 1) return null;
-    st.push({ say: `Put in ${SP('o', a)} counter${a === 1 ? '' : 's'}.`, run: S => { blank(S, S0, a <= 5 ? 5 : a); put(S, 0, a, 'o'); } });
+    const two = a > 10;
+    // the counters start red (no part color), so what is taken away shows in its own color, crossed out
+    const start = S => { blank(S, S0, a <= 5 ? 5 : a); put(S, 0, a); S.gone = {}; S.tag = null; S.bond = null; if (two) tag(S, 0, [['10']]), tag(S, 1, [[String(a - 10)]]); };
+    st.push({ say: `Put in ${SP('o', a)} counter${a === 1 ? '' : 's'}.`, run: start });
     if (Q.role === 'b') {      // a − ? = r
-      st.push({ say: `Take away counters until ${SP('y', r)} ${r === 1 ? 'is' : 'are'} left.`, run: S => { take(S, r, b); } });
+      st.push({ say: `Take away counters until ${SP('y', r)} ${r === 1 ? 'is' : 'are'} left.`, run: S => { gone(S, r, b, 'g'); leftTag(S, r, [[`${b} gone`, 'g']], a); } });
       st.push({ say: `${a} take away ${SP('a', b)} leaves ${r}.<br>${so}`, run: () => {} });
       return st;
     }
     const t = a - 10;
-    if (a > 10 && b > t) {     // across the ten: the ones first, then from the full frame
+    if (two && b > t) {     // across the ten: split b, take the ones to 10, then the rest from the full frame
       const u = b - t;
-      st.push({ say: `Take away ${SP('g', t)}. Now there are 10.`, run: S => { take(S, 10, t); } });
-      st.push({ say: `Take away ${SP('p', u)} more.`, run: S => { take(S, 10 - u, u); } });
-      st.push({ say: `${SP('g', t)} and ${SP('p', u)} make ${b}. ${SP('a', r)} ${r === 1 ? 'is' : 'are'} left.<br>${so}`, run: () => {} });
+      if (t > 0) st.push({ say: `Split ${SP('y', b)} into ${SP('o', t)} and ${SP('g', u)}. ${SP('o', t)} takes us to 10.`, run: S => { S.bond = { w: b, a: t, b: u }; } });
+      if (t > 0) st.push({ say: `Take away ${SP('o', t)}. Now there are 10.`, run: S => { gone(S, 10, t, 'o'); tag(S, 1, [[`${t} gone`, 'o']]); tag(S, 0, [['10']]); } });
+      st.push({ say: `Take away ${SP('g', u)} more.`, run: S => { gone(S, 10 - u, u, 'g'); tag(S, 0, [[`${u} gone`, 'g']]); } });
+      st.push({ say: `${leftWhy(r)}<br>${so}`, run: S => { leftTag(S, r, [[`${u} gone`, 'g']], a); } });
       return st;
     }
-    st.push({ say: `Take away ${SP('y', b)}.`, run: S => { take(S, r, b); } });
-    st.push({ say: `${leftWhy(r)}<br>${so}`, run: () => {} });
+    st.push({ say: `Take away ${SP('g', b)}.`, run: S => { gone(S, a - b, b, 'g'); leftTag(S, r, [[`${b} gone`, 'g']], a); } });
+    st.push({ say: `${leftWhy(r)}<br>${so}`, run: S => { leftTag(S, r, [[`${b} gone`, 'g']], a); } });
     return st;
+  }
+  // the label under the frame that holds what is left ("7 left" in blue), with what went from that frame (a: the start)
+  function leftTag(S, r, more, a) {
+    if (r > 10) { tag(S, 0, [['10']]); tag(S, 1, [[`${r - 10} left`, 'a']].concat(more)); return; }
+    if (a > 10 && r === 10) { tag(S, 0, [['10 left', 'a']]); tag(S, 1, more); return; }
+    tag(S, 0, [[`${r} left`, 'a']].concat(more));
   }
   function partSteps(Q, S0) {
     const { w, p, o } = Q;
@@ -298,7 +313,10 @@
         const [x, y] = G.F(fi);
         g += `<rect class="tf-frame${fsel === fi ? ' hi' : ''}" x="${x}" y="${y}" width="${G.fw}" height="${G.fh}" rx="6"/>`;
         const n = s.f.slice(fi * G.z, fi * G.z + G.z).filter(Boolean).length;
-        if (s.nf > 1) g += `<g class="tf-fl" data-frame="${fi}"><rect x="${x}" y="${y + G.fh + 6}" width="${G.fw}" height="52" rx="12" class="fb-bar"/>` +
+        const tg = s.tag && s.tag[fi];
+        if (tg) g += `<g class="tf-fl tf-tag" data-frame="${fi}"><text x="${x + G.fw / 2}" y="${y + G.fh + 36}" font-size="${Math.min(46, 34 * (ctx.z || 1))}" text-anchor="middle" dominant-baseline="middle" class="tf-lab">` +
+          tg.map(([t, c], k) => `<tspan${c ? ` class="tf-t${c}"` : ''}>${k ? ' · ' : ''}${t}</tspan>`).join('') + `</text></g>`;
+        else if (s.nf > 1) g += `<g class="tf-fl" data-frame="${fi}"><rect x="${x}" y="${y + G.fh + 6}" width="${G.fw}" height="52" rx="12" class="fb-bar"/>` +
           `<text x="${x + G.fw / 2}" y="${y + G.fh + 33}" font-size="${Math.min(40, 28 * (ctx.z || 1))}" text-anchor="middle" dominant-baseline="middle" class="tf-lab">${s.nf > 1 ? 'Frame ' + (fi + 1) : s.five ? 'Five frame' : 'Ten frame'}${n === G.z ? ' · full' : ''}</text></g>`;
       }
       s.f.forEach((c, i) => {
@@ -311,6 +329,14 @@
         g += `<g class="tf-ctr${sel.has(i) ? ' sel' : ''}" data-ctr="${i}"><rect class="hit" x="${bx + 4}" y="${by + 4}" width="${B - 8}" height="${B - 8}" rx="12"/>` +
           `<circle cx="${cx}" cy="${cy}" r="${r}" class="tf-c${c}"${cc ? ` style="fill:${cc}"` : ''}/><ellipse class="tf-shine" cx="${cx - r * 0.32}" cy="${cy - r * 0.38}" rx="${r * 0.34}" ry="${r * 0.2}" transform="rotate(-30 ${cx - r * 0.32} ${cy - r * 0.38})"/></g>`;
       });
+      if (s.gone) Object.keys(s.gone).forEach(k => { const i = +k; if (s.f[i] || i >= s.f.length) return; const [bx, by] = G.box(i), cx = bx + B / 2, cy = by + B / 2, r = B * 0.36, q = r * 0.62, c = s.gone[k];
+        g += `<g class="tf-gone" data-gone="${i}" style="stroke:${c}"><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke-width="4" stroke-dasharray="7 6"/>` +
+          `<path d="M${cx - q} ${cy - q}L${cx + q} ${cy + q}M${cx + q} ${cy - q}L${cx - q} ${cy + q}" stroke-width="6" stroke-linecap="round"/></g>`; });
+      if (s.bond) { const bd = s.bond, x0 = G.bx + 20, bs = 64, cy = Math.min(G.H / 2, 8 + G.fh / 2) , mx = x0 + BW / 2 - 10;
+        const bx = (x, y, t, c) => `<rect x="${x - bs / 2}" y="${y - bs / 2}" width="${bs}" height="${bs}" rx="12" class="tf-bd tf-bd${c}"/><text x="${x}" y="${y + 2}" text-anchor="middle" dominant-baseline="middle" font-size="38" class="tf-bdt">${t}</text>`;
+        const top = cy - 58, bot = cy + 46;
+        g += `<g class="tf-bond"><line x1="${mx}" y1="${top + bs / 2}" x2="${mx - 46}" y2="${bot - bs / 2}" class="tf-bdl"/><line x1="${mx}" y1="${top + bs / 2}" x2="${mx + 46}" y2="${bot - bs / 2}" class="tf-bdl"/>` +
+          bx(mx, top, bd.w, 'y') + bx(mx - 46, bot, bd.a, 'o') + bx(mx + 46, bot, bd.b, 'g') + `</g>`; }
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${s.five ? 'Five' : 'Ten'} frame">${g}</svg>`;
       if (s.nf > 1) ctx.minFs = Math.min(40, 28 * (ctx.z || 1)); size(ctx, G.W, G.H);
     },

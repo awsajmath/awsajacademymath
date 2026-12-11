@@ -626,3 +626,9 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .wyp > .ph { position: relative; }
 .wy-toast.wy-toast-ph { position: absolute; left: auto; right: 64px; top: 50%; bottom: auto; transform: translateY(-50%); font-size: 16px; padding: 8px 16px;
   max-width: calc(100% - 300px); animation: none; }
+/* ten frame Show me take-away (tool audit redesign 1, 11 Dec): what went is a dashed crossed ring; labels and a number bond */
+.wyt .tf-gone { fill: none; pointer-events: none; }
+.wyt .tf-tag .tf-lab { fill: #1d2733; font-weight: 800; }
+.wyt .tf-ta { fill: var(--dm-blue, #1857b8); } .wyt .tf-to { fill: var(--dm-ob, #e07a1f); } .wyt .tf-tg { fill: var(--dm-gb, #1e8a4c); }
+.wyt .tf-bd { stroke-width: 3; } .wyt .tf-bdy { fill: var(--dm-y); stroke: var(--dm-yb); } .wyt .tf-bdo { fill: var(--dm-o); stroke: var(--dm-ob); } .wyt .tf-bdg { fill: var(--dm-g); stroke: var(--dm-gb); }
+.wyt .tf-bdt { fill: #1d2733; font-weight: 800; } .wyt .tf-bdl { stroke: #1d2733; stroke-width: 3; }
