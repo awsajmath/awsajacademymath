@@ -32,8 +32,8 @@
     "Check 5",
     "Check 6",
     "We Do (slide 12)",
-    "You Do (slide 18)",
-    "6 · ★★★"
+    "You Do (slide 17)",
+    "5 · ★★★"
    ]
   },
   {
@@ -90,8 +90,8 @@
    "example": "Join the counters in order with string.",
    "sources": [
     "We Do (slide 12)",
-    "You Do (slide 18)",
-    "6 · ★★★"
+    "You Do (slide 17)",
+    "5 · ★★★"
    ]
   },
   {
@@ -213,5 +213,5 @@
   }
  ],
  "support_line": "Rulers, the coordinate grid tool, squared paper, a key card in 2 colors.",
- "problems_scanned": 36
+ "problems_scanned": 35
 }
