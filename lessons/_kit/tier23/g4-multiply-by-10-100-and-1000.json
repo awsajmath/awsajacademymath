@@ -1,0 +1,29 @@
+{
+ "slug": "g4-multiply-by-10-100-and-1000",
+ "lines": {
+  "1c80f8a3f6": "Give the fact: 4 × 6 = 24. Student doubles it for 8 × 6.",
+  "d9ec1697ca": "Point: cover the thousands. Compare 056 and 506: 0 hundreds or 5 hundreds?",
+  "2fa91fb5f7": "Choice of 2: 4,000 or 5,000? Give the halfway point, 4,500, first.",
+  "2c44067d45": "Smaller: QR 10 and QR 5 first (15). Then count on QR 1 and QR 1.",
+  "9907857657": "Pattern first: 1 × 10 = 10, 2 × 10 = 20, 3 × 10 = 30. Then 6 × 10.",
+  "40311be3f8": "Say it first: count 1 to 10 in ones, then say 10 ones make 1 ten. Then 1 ten = ? ones.",
+  "86ef716b43": "Smaller: the value of the 4 in 47 first (4 tens). Then the 4 in 3,470.",
+  "cfe979fd75": "Smaller: 3 × 10 = 30 first. Ask, where did the 3 go? Then 37 × 10.",
+  "2801438074": "Give the first step: 34 × 10 = 340 is written. Student does × 10 again.",
+  "79d3f983bc": "Smaller: 7 × 10 = 70 first, then 30 × 10 = 300. Then 37 × 10.",
+  "b23e2cd9e0": "Smaller: 45 × 10 = 450 first. Then 145 × 10.",
+  "6e003e6b84": "Pattern first: 6 × 10 = 60, 6 × 100 = 600. Then 6 × 1,000.",
+  "27d9a797bd": "Pair it: 38 × 100 = 3,800 and 38 × 1,000. Ask, how many places for each?",
+  "01fda9b577": "Choice of 2: × 10 or × 100? Try each on 26.",
+  "573a28c60a": "Smaller: 5 × 10 = 50 first, then 25 × 10.",
+  "ee3153eb40": "Fewer: do 7 × 10 only, then 7 × 100. Ask, what changed?",
+  "8887ea02cf": "Give the first step: 62 × 10 = 620 is written. Student does × 10 again.",
+  "466dc0c493": "Fewer: do 47 × 10 only, then 47 × 100. Ask, how many 0s?",
+  "cdf2490d14": "Smaller: 5 × 100 = 500 first. Then check 58 × 100 = 5,800.",
+  "742e77fff2": "Fewer: show only 65 × 10 and 65 × 100. Ask, which one is 6,500?",
+  "0846894b89": "Smaller: 2 m = 200 cm first. Then 13 m.",
+  "7c1ad6c8e4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "25e4dbbaf6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2bf73a0cc3": "Smaller: 10 times as tall first: 15 × 10 = 150. Then 100 times as tall."
+ }
+}

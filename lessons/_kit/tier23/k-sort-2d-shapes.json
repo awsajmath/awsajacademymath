@@ -1,0 +1,29 @@
+{
+ "slug": "k-sort-2d-shapes",
+ "lines": {
+  "ade147129e": "Smaller: 2 take away 1 first, then 5 take away 1.",
+  "0bc17381de": "Choice of 2: one very long and one very short line first. Then these 2 lines.",
+  "85cb12e666": "Pattern first: say 18, 19, 20 aloud. Then 28, 29, what comes next?",
+  "c658c71089": "Smaller: count back 10, 9, 8, 7 first. Then 50, 49, 48.",
+  "8cb6c3c1ea": "Choice of 2: show only the triangle and a square. Count the sides of each.",
+  "3250c23920": "Smaller: count the 3 sides of a triangle first. Then the rectangle.",
+  "d8a646b5bf": "Act it out: turn a paper square in your hands. Ask, is it still a square?",
+  "30c73ff45f": "Fewer: sort 4 shapes, 2 red and 2 blue, by color only. Then say the word rule.",
+  "c04bb3eadc": "Fewer: sort A and B only. Then C and D.",
+  "b74d102516": "Fewer: sort A and B only. Say the name first.",
+  "5eaa60ef7d": "Prerequisite first: count the sides in group 1 only. Ask, what is the same?",
+  "50688ca9d0": "Fewer: sort A and B only, one with 3 sides and one with 4. Then the rest.",
+  "6c912ecea8": "Choice of 2: a square and the rectangle. Ask, are all 4 sides the same?",
+  "6768d49886": "Choice of 2: ask only, same color? Yes or no. Then circle.",
+  "7519583ced": "Prerequisite first: count the sides of 1 shape aloud: 3. Then name the group.",
+  "974ee433c2": "Choice of 2: ask, same shape? Then ask, same color? Then circle.",
+  "6f9d706876": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "29f4676838": "Choice of 2: circles or squares. Ask, are there corners?",
+  "aa0d7b55c7": "Fewer: sort A and B only. Then C and D.",
+  "bd289a457c": "Fewer: sort A and B only. Then the rest.",
+  "aa94055ce2": "Prerequisite first: a triangle has 3 sides. Count A aloud, then sort.",
+  "af900ec72e": "Fewer: count the sides of 2 shapes only. Ask, triangle or not?",
+  "de46329145": "Act it out: turn a paper square. Ask, is it still a square? Then name the group.",
+  "37672769cb": "Partly done: 2 sides of a square are drawn. Student draws 2 more and counts 4."
+ }
+}

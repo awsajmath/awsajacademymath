@@ -1,0 +1,24 @@
+{
+ "slug": "k-related-facts",
+ "scripts": {
+  "cbde6274a8": "I touch each counter *once*. / 1 box is empty. | There are [9] counters.",
+  "2d0c647c07": "A circle is *round*. / It has no corners. | The circle is / [the 3rd shape].",
+  "bdcf77befc": "Both have 1 ten. / I compare the *ones*. | 12 is [less] / than 17.",
+  "b8f47eddbc": "Counting in 10s / adds *1 ten* each time. | 30, 40, [50].",
+  "e816ef1f91": "The parts change places. / The *whole stays* the same. | 4 + 5 = 9. / 5 + 4 = [9].",
+  "faa32dbec8": "The *whole* is / both parts together. | 3 and 4 / make [7].",
+  "d195cd66af": "15 is 10 and 5. / The *ten stays*. | 5 + 3 = 8. / So 15 + 3 = [18].",
+  "07c62ca8f4": "Part and part / make the *whole*. / *Fact family*: same 3 numbers. | Part means / [some] of it.",
+  "c3d7259427": "10 and 4 make 14. / *Same 3 numbers*, / 4 facts. | 4 + 10 = [14]. / 14 − 4 = [10]. / 14 − 10 = [4].",
+  "cc1f39d799": "The *whole* is on top. / The parts change places. | 11 + 6 = [17]. / 17 − 11 = [6]. / 17 − 6 = [11].",
+  "985591314e": "A subtract fact / starts with the *whole*. | [15 + 3 = 18] matches. / [18 − 15 = 3] matches.",
+  "180b07fdad": "The *whole* is / the parts together. | 4 and 8 / make [12]. / 4 + 8 = [12].",
+  "fdc04cf9a4": "*Same 3 numbers*, 4 facts. / Subtract starts / with the whole. | 8 + 10 = [18]. / 18 − 10 = [8].",
+  "4356e3bfac": "14 is 10 and 4. / The *ten stays*. | 4 + 3 = 7. / So 14 + 3 = [17].",
+  "cc74ed93d0": "*Take away* one part. / The other part is left. | 6 + 4 = 10. / So 10 − 4 = [6].",
+  "feba95f569": "*Subtract undoes add*. / Take away one part. / The other part is left. | 10 + 7 = 17. / So 17 − 7 = [10].",
+  "78f53d9b2a": "6 and 2 make 8. / Subtract starts / with the *whole*. | 2 + 6 = 8 is [true]. / 8 − 6 = 2 is [true]. / 6 − 8 = 2 is [false].",
+  "c602001fba": "Whole 17, parts 10 and 7. / Subtract starts / with the *whole*. | I circle [10 + 7 = 17], / [17 − 7 = 10] / and [7 + 10 = 17].",
+  "c5028d1e89": "Parts change places / in *add* facts, / not in subtract facts. | 13 − 4 = [9]. / The whole comes first. / I circle [No]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-convert-between-analogue-and-digital-times",
+ "lines": {
+  "ed74fd5840": "Prerequisite first: 4 × 6 = 24. Then double it for 8 × 6.",
+  "b0566a5779": "Smaller: 1 week is 7 days first. Then add 1 more week, 7 + 7.",
+  "cab89bddb2": "Smaller: 50 + 25 first. Then 250 + 125.",
+  "2bebbbbbfa": "Smaller: 106 − 48 first, exchange through the 0 tens. Then 706 − 348.",
+  "fd14930118": "Prerequisite first: count in 5s to the 5: 5, 10, 15, 20, 25. Then read the hour.",
+  "4602aa9e09": "Choice of 2: is lunch before or after 12 noon? Then circle a.m. or p.m.",
+  "b1ac4ebad9": "Smaller: the 1 is 5 minutes first. Then count on to the 3.",
+  "7ae12b3166": "Say it first: hands show the time, numbers show the time. Then match 5:10 to its clock.",
+  "cb79278513": "Give the first step: the hour 6 is written. Student counts the minutes in 5s.",
+  "ee3c51eda3": "Prerequisite first: 60 − 5 = 55. Then ask, has the hour hand reached 8?",
+  "4b46c9a667": "Give the first step: 1:40 to 2:00 is 20 minutes is written. Student adds the other 15.",
+  "508c733b23": "Choice of 2: is night before midnight a.m. or p.m.? Then read 11:40.",
+  "577edc260f": "Prerequisite first: count in 5s to the 3: 5, 10, 15. Then check Tiny.",
+  "b411edc4ef": "Fewer: draw only the minute hand on 8 first. Then the hour hand.",
+  "9498760cb0": "Give the first step: 9:40 to 10:00 is 20 minutes is written. Student adds the other 50.",
+  "0793620f01": "Prerequisite first: count in 5s to the 4: 5, 10, 15, 20. Then read the hour.",
+  "4d4eedc0ee": "Smaller: read 8:15 first. Then 8:45; ask, has the hour hand reached 9?",
+  "0e90b04416": "Fewer: draw only the minute hand on 6 first. Then the hour hand halfway.",
+  "4f44dc9aab": "Prerequisite first: 60 − 20 = 40. Then ask, is the hour 2 or 3?",
+  "a96cf5b9d5": "Say it first: quarter past is 15 minutes. Then write 9:15 and add p.m.",
+  "74f3cb9a17": "Give the first step: 2:50 to 3:00 is 10 minutes is written. Student adds the other 15.",
+  "10a7346b81": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6f53350b42": "Choice of 2: is just after midnight a.m. or p.m.? Then write 12:05.",
+  "4bb9d2c385": "Act it out: walk the hour hand around 2 times. Stop at 7 each time: morning, then evening.",
+  "32c50bc2ee": "Choice of 2: is 5 to 8 before or after 8:00? Then circle."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-and-subtract-10s",
+ "scripts": {
+  "f11d8155b9": "8 needs 2 / to *make 10*. / 6 is 2 and 4. | 8 + 2 = 10. / 10 + 4 = [14].",
+  "3dba02b49f": "I start with the *greatest* coins / and count on. | 10, 20, [25], [26]. / The total is [26] dirhams.",
+  "f81ebf5ffa": "The long hand on 6 / means *half past*. / The short hand is past 3. | It is [half past 3]. / It is [3:30].",
+  "ecf82e5ab8": "*Multiply* is equal groups. / 4 groups of 3. | 3, 6, 9, 12. / 4 × 3 = [12].",
+  "88d27086e3": "10 ones make 1 ten. / 40 is *4 tens*. | 10, 20, 30, 40. / 40 = [4] tens.",
+  "44bf42b961": "20 is 2 tens. / Only the *tens* change. | 45, 55, 65. / 45 + 20 = [65].",
+  "eafdbfe5a9": "*The digit's place* / gives its value. | 342 has / [4] tens.",
+  "0d0a43d667": "I add or subtract 10s. / Only the *tens digit* changes. | The [hundreds] and the [ones] / stay the same.",
+  "d81a294814": "20 is 2 tens. / Only the *tens* change. | 4 tens plus 2 tens / is [6] tens. / 342 + 20 = [362].",
+  "6c0ce29ea1": "30 is 3 tens. / Only the *tens* change. | 7 tens take away 3 tens / is [4] tens. / 275 − 30 = [245].",
+  "114e4c93f1": "5 tens take away 5 tens / is *0 tens*. / The 0 holds the tens place. | 153 − 50 = [103], / not 13. / I circle [No].",
+  "4640942b71": "I subtract, / so the tens *decrease*. / 60 is 6 tens. | 8 tens take away 6 tens / is [2] tens. / 687 − 60 = [627].",
+  "e1cea01ad0": "I add, / so the tens *increase*. / 90 is 9 tens. | 0 tens plus 9 tens / is [9] tens. / 504 + 90 = [594].",
+  "f33a29a2f8": "Only the *tens digit* changes. / The 7 and the 2 stay. | 742 + 30 = [772]. / 742 − 20 = [722].",
+  "ad7b041cf7": "3 rods are 3 tens. / Only the *tens* change. | 4 tens plus 3 tens / is [7] tens. / 146 + 30 = [176].",
+  "dae48712cc": "50 is *5 tens*, / not 5 ones. / 8 − 5 = 3. | 487 − 50 = [437], / not 482. / I circle [No].",
+  "60944617e8": "*0 tens*: the 0 / holds the tens place. | 736 − 30 = [706]. / 60 + 927 = [987].",
+  "b35e56c7c6": "I add or subtract 10s. / Only the *tens* change. | 523 + 40 = [563]. / 368 − 50 = [318].",
+  "96e143d37a": "Only the *tens* change. / 0 tens: / the 0 holds the place. | 412 + 40 = [452]. / 412 − 10 = [402].",
+  "f116942833": "40 is 4 tens. / Only the *tens* change. | Eva makes [463]. / 463 − 40 = [423].",
+  "9006a030ae": "*Add undoes subtract*. / I compare the tens digits. | [295] − 40 = 255. / 487 − [70] = 417.",
+  "66ecf35844": "I add tens, / then *subtract tens*. / Only the tens change. | 257 + 20 = [277]. / 277 − 40 = [237]. / Mona has [237] dirhams.",
+  "ba1c17f177": "70 is 7 tens. / Only the *tens* change. | 694 − 70 = [624]. / The [hundreds and ones] / stay the same.",
+  "996924cb1f": "30 is 3 tens. / Only the *tens digit* / should change. | 8 tens take away 3 tens / is [5] tens. / 282 − 30 = [252]."
+ }
+}

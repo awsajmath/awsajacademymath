@@ -1,0 +1,30 @@
+{
+ "slug": "g1-describe-movement",
+ "scripts": {
+  "79de49c767": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "c02aea2f36": "*Equal parts* / are the same size. | Shape [B] has / 2 equal parts.",
+  "b7e843a605": "The digit's place / gives its *value*. | 4 tens and 3 ones / is [43].",
+  "0150db6e09": "4 equal parts / are *fourths*. | 3 of 4 parts shaded / is [3 fourths]. / I circle [B].",
+  "fe40c01fbe": "4 equal parts / are *fourths*. | 3 of 4 parts shaded / is [3 fourths]. / I circle [B].",
+  "ee799d49f9": "*Left* is the side / of my left hand. | The circle is / on the [left].",
+  "2f3bef54d7": "I count each square *once*. | There are [6] squares.",
+  "fb900ac6fd": "The *point* of the arrow / shows the way. | It points [down].",
+  "0418d1adff": "A move is / *which way* and how many. / Do not count the start. | It moves [3] squares / to the [right].",
+  "3c01ce9a28": "I count the squares / it *moves into*. | [3] squares / to the [right].",
+  "4e3b8ae97f": "*Forwards* is / the way it faces. | It faces up. / 2 squares forwards / is 2 squares [up].",
+  "1475cf502c": "I count the squares / it *moves into*. | [3] squares [up].",
+  "c68aea47a2": "*Forwards* is / the way it faces. | It faces left. / 3 squares forwards / is 3 squares [left].",
+  "ae4fe80ac7": "*Forwards* is / the way it faces. | This counter faces down, / so forwards is down. / I circle [False].",
+  "5ef7f3dcd0": "A route can have / *2 moves*. | [3] squares right, / then [2] squares up.",
+  "78fe6f308f": "I look at the *way* / it goes. | It moves 3 squares / to the [right].",
+  "9b02479363": "I count the squares / it *moves into*. | [3] squares down.",
+  "106a06d1ca": "I count the squares / it *moves into*. | Left: 1, 2. / The dot is / [2 squares left].",
+  "1d0ed7385c": "*Forwards* is / the way it faces. | It faces right. / The dot is / [3 squares right].",
+  "916b851522": "*Forwards* is / the way it faces. | It faces up. / 2 up and 2 forwards / are the same: [both].",
+  "39a0a93dcc": "I do *1 move* / at a time. | Left: 1, 2. Up: 1. / The dot is / [2 left and 1 up].",
+  "170191caee": "*Backwards* is / the other way. | It faces left. / 2 squares backwards / is 2 squares [right].",
+  "f0913c079c": "A route can have / *2 moves*. | [3] squares up, / then [2] squares right.",
+  "6a75f9778f": "I do *1 move* / at a time. | Up: 1. Right: 1, 2, 3. / The dot is / [1 up and 3 right].",
+  "adc33ec9a9": "*Forwards* is / the way it faces. | It faces [down]. / I circle [b]."
+ }
+}

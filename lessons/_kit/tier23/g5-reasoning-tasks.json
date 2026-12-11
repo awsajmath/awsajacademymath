@@ -1,0 +1,30 @@
+{
+ "slug": "g5-reasoning-tasks",
+ "lines": {
+  "0e8bdbda35": "Give the fact: 10 × 7 = 70 is written. Student takes away 1 seven.",
+  "04d70aaa7d": "Choice of 2: show only rhombus and kite. Ask, which has 2 pairs of parallel sides?",
+  "0e2cfb6a40": "Smaller: 52 − 27 first (exchange 1 ten). Then 3,452 − 1,267.",
+  "646c12ad2c": "Smaller: 1 eighth + 2 eighths first. Then 3 eighths + 4 eighths.",
+  "e3e84458ac": "Give the first step: 0.5 = 0.50 is written. Student adds 0.25.",
+  "6af03a068a": "Smaller: is 5 odd or even? Then 15, look at the ones digit.",
+  "8c41b66002": "Pattern first: count in 4s to 32. Then ask, which of 18, 24, 30 did we say?",
+  "b45aea70cd": "Smaller: test 2 + 2, 4 + 6, 8 + 10. Ask, is even + even always even?",
+  "9a9ebafbf9": "Smaller: 1 + 1 and 3 + 3 first. Then 3 + 5. Ask, even?",
+  "f71f28282b": "Give the first step: 6 × 0.5 = 3 is written. Ask, is 3 greater than 6?",
+  "22f464d380": "Fewer: compare 0.5 and 0.05 only. Then check 1 half and 5 tenths.",
+  "d919b7d2c6": "Pattern first: list 6, 12, 18 and 3, 6, 9, 12, 15, 18. Ask, are all the 6s in the 3s?",
+  "3dcc77139f": "Choice of 2: show a square and a long rectangle. Ask, are both rectangles?",
+  "d5f8fea6a1": "Smaller: 3 × 10 first (30). Then 3.4 × 10.",
+  "41be0fd7f0": "Smaller: digits 1 and 2 only (12, 21). Then 1, 2, 3 with 1 first.",
+  "5a92159916": "Pattern first: count in 2s to 20. Ask, what digits do they end in?",
+  "96aa8c02bb": "Give the first step: 3 fourths = 9 twelfths is written. Student changes 2 thirds.",
+  "88f15108ec": "Pattern first: count in 6s to 36. Ask, which number did we not say?",
+  "f1f9c28744": "Smaller: 2 × 2, 2 × 4, 4 × 4 first. Ask, are they all in the 4s?",
+  "86022e251d": "Give the first step: 0.3 = 0.30 is written. Student compares 30 and 25.",
+  "0a7ebb5b7e": "Give the fact: 1 fourth = 0.25 is written. Student tests each number.",
+  "de74e1046a": "Partly done: 10 and 10 (100), 9 and 11 (99) are listed. Student tries 8 and 12.",
+  "4815c84e7d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c42149cd76": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "75a9f15f5a": "Prerequisite first: show 1 half and 2 thirds bars. Ask, are they equal?"
+ }
+}

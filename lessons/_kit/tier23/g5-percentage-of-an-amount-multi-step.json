@@ -1,0 +1,30 @@
+{
+ "slug": "g5-percentage-of-an-amount-multi-step",
+ "lines": {
+  "4ff8a9211c": "Give the split: 45 is 40 and 5 is written. Student does 6 × 40 and 6 × 5.",
+  "7e6bf54a24": "Prerequisite first: 1 tenth = 0.1. Then 3 tenths.",
+  "3ffd9d52e9": "Smaller: 4 red first (2 groups, so 6 blue). Then 10 red.",
+  "0b68e9bd73": "Point: cover the ones. Student compares only the tenths digits, 6 and 0.",
+  "169897d258": "Smaller: half of 60 first, then half of 620.",
+  "0477152b23": "Smaller: 10% of 60 first, then 10% of 620.",
+  "00bbf8f969": "Give the fact: 10% = 50 is written. Student doubles it.",
+  "a1b48497ea": "Smaller: 20% of 500 first (2 lots of 50). Then 30%.",
+  "4d363928d6": "Give the first step: 10% = 50 is written. Student does 3 lots.",
+  "9936e00a3c": "Give the first step: 10% of 80 = 8 is written. Student halves it, then adds.",
+  "ec534a4c29": "Prerequisite first: 1% of 8,000 = 80. Then take 80 from 8,000.",
+  "1e42997c0d": "Smaller: 75% of 40 first (10, then 30). Then 75% of 340.",
+  "39c7f86e63": "Give the first step: 50% = QR 250 and 10% = QR 50 are written. Student finds 5%, then subtracts.",
+  "8a7be5f351": "Fewer: find 60% of 80 only, then ask, what is 80% of 60?",
+  "d4dffddc48": "Fewer: check 9 × 10% and 50% + 40% only. Give 10% = 40 first.",
+  "158da5610d": "Give the fact: 10% = 50 is written. Student finds 20% only, then 70%.",
+  "5812778b2a": "Give the first step: 10% of 300 = 30 is written. Student halves, then adds.",
+  "2e42f54e65": "Give the fact: 10% = QR 120 is written. Student finds 60% only first.",
+  "ce8592304b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b431341fb9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "29f18dddd2": "Give the fact: 10% of 400 = 40 is written. Student halves it.",
+  "1a0e6605cf": "Smaller: 30% of 10 first (3). Then 30% of 90.",
+  "9b79a3b7e1": "Give the first step: 50% = 500 is written. Student finds 5% and adds.",
+  "b1556e16b6": "Act it out: fold 1 part of a 10-part strip in half. Ask, how many halves make the part?",
+  "9e07d80134": "Fewer: find 20% of 10 only (2 lots of 1). Then ask, what is 10% of 20?"
+ }
+}

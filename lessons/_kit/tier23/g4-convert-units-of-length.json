@@ -1,0 +1,30 @@
+{
+ "slug": "g4-convert-units-of-length",
+ "lines": {
+  "0448d89cf4": "Give the fact: 7 × 10 = 70 is written. Student takes away 7.",
+  "7c9da42708": "Smaller: 1 tenth = 0.1 first. Then 6 tenths.",
+  "d1f962b707": "Prerequisite first: write 0.7 as 0.70. Compare 63 hundredths and 70 hundredths.",
+  "43d0bcad00": "Smaller: 58 + 24 first (one exchange). Then 508 + 294.",
+  "a093d11f33": "Prerequisite first: 1 × 10 = 10, 2 × 10 = 20. Then 7 × 10.",
+  "ab891d06c2": "Prerequisite first: 6 × 10 = 60. Then 6 × 100.",
+  "519447fe0a": "Choice of 2: 1 km = 100 m or 1,000 m? Say kilo means 1,000.",
+  "1a771d4d74": "Say it first: student reads 10 mm = 1 cm from the fact table. Then highlights the fact for 1 problem.",
+  "fcad82f004": "Smaller: read 2 cm 4 mm first (24 mm). Then 7 cm 4 mm.",
+  "c57615eeb1": "Smaller: 1 m = 100 cm and 2 m = 200 cm first. Then 6 m.",
+  "2fe82010ed": "Smaller: 1,000 mm = 1 m and 2,000 mm = 2 m first. Then 4,000 mm.",
+  "8f9a2376ad": "Fewer: do 8 cm = ? mm only. Give the fact: 1 cm = 10 mm.",
+  "00ea0e718c": "Fewer: do 5 m = ? cm only. Count in 100s: 100, 200, 300, 400, 500.",
+  "aa41d2fa4c": "Choice of 2: show only a) 20 cm and b) 200 cm. Give the fact: 1 m = 100 cm.",
+  "67f9b60b7b": "Prerequisite first: 40 mm = 4 cm. Then ask, is 45 mm about 4 cm or about 450 cm?",
+  "20d87f4e13": "Smaller: 1 cm = 10 mm, 2 cm = 20 mm first. Then 9 cm.",
+  "328812dc34": "Smaller: 2 m = 200 cm first. Then 7 m.",
+  "6dcdea9b08": "Smaller: read a 2 cm length first (20 mm). Then the 6 cm pencil.",
+  "a4f8182a99": "Give the first step: 3 m = 300 cm is written. Student adds half a meter, 50 cm.",
+  "6f9548d06d": "Give the first step: 2 m = 200 cm is written. Student finds 200 − 45.",
+  "fa8e746fd9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f6447b752e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5c748e7608": "Fewer: do the first and last only. Use the fact table for each.",
+  "4463db08ea": "Partly done: 2 m = 200 cm and 1,800 mm = 180 cm are written. Student orders 150, 180, 200.",
+  "dca4efd9ac": "Choice of 2: 1 m = 100 mm or 1,000 mm? Count 10 mm in each cm on a meter stick."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "g3-count-squares",
+ "scripts": {
+  "3530854dab": "6 × 3 means / 6 *equal groups* of 3. | 6 × 3 = [18].",
+  "da93a88797": "*2 halves* / make 1 whole. | 1 half + 1 half / = [1] whole.",
+  "4eaebb7f23": "Adding the same number / is *multiplying*. | 5 + 5 + 5 / = [3] × 5.",
+  "00db537165": "Ones under ones. / Top take away bottom. / Here *no exchange*. | Ones [6], tens [3], hundreds [3]. / So 456 − 120 = [336].",
+  "46d70f25e4": "*Equal rows*: / I add the same number. | 4, 8, [12]. / 4 + 4 + 4 = [12].",
+  "eb0cf66a70": "Squares fit / with *no gaps*. | I circle [B]: / no gaps.",
+  "5a03a599a2": "2 *equal parts*: / each is 1 half. | [1 half] is shaded.",
+  "bb88cb9535": "*Area* is the space / a shape covers. / I count each square once. | The area is / the number of [squares] inside.",
+  "450ba387b8": "*Area* is the number / of squares inside. / I count row by row. | 5, 10, 15, [20]. / The area is [20] squares.",
+  "46b1a0ea06": "I *number* each square / so I count each once. | The last number is [13]. / The area is [13] squares.",
+  "fa65a1c096": "*2 half squares* / make 1 whole square. | 3 + 1 = [4]. / The area is [4] squares.",
+  "91197beae3": "A rectangle has / *equal rows*. | 3 rows of 5. / 5, 10, [15]. / The area is [15] squares.",
+  "570948c671": "I *number* each square, / row by row. | The area is [9] squares.",
+  "84cc056f0d": "I count *each shape*. / I look for 6. | A is [6]. / B is 5, C is 7. / I circle [A].",
+  "526b33ced8": "5 × 3 is for / a *whole rectangle*. / 2 squares are missing. | 15 − 2 = [13]. / The area is [13] squares. / Jack is [false].",
+  "2290e882a9": "*Equal rows*: / 3 rows of 4. | 4, 8, [12]. / The area is [12] squares.",
+  "9135d4ddfc": "1 *square unit* / is 1 square. / I count every shaded square. | The area is [18] square units.",
+  "3dc1d53f09": "Area needs squares / of the *same size*. | B's squares are [bigger]. / B has more area. / I circle [no].",
+  "a62d3d5fd5": "*Area* is the number / of squares inside. | The area is [11] squares.",
+  "43bc2560f2": "*Equal rows*: / 3 rows of 4. | 4, 8, [12]. / The area is [12] squares.",
+  "3ce58a8a2b": "I *number* each square, / row by row. | The area is [10] squares.",
+  "0658e96f1f": "*Equal rows*: / 2 rows of 6. | 6, [12]. / The area is [12] squares.",
+  "231af46296": "*2 half squares* / make 1 whole square. | 6 + 1 = [7]. / The area is [7] squares.",
+  "b8503cc775": "I count *each shape*. / I look for 8. | A is [8], B is [8]. / C is 7. / I circle [A] and [B].",
+  "e11bd00cc3": "Any *6 joined squares* / make an area of 6. | For example, / 2 rows of [3] / or a line of [6].",
+  "ae34e4b772": "Adding the same number / is *multiplying*. / Three 5s: 3 groups of 5. | 5 + 5 + 5 / = [3] × 5."
+ }
+}

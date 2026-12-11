@@ -1,0 +1,29 @@
+{
+ "slug": "k-subtraction-find-a-part",
+ "lines": {
+  "c80b04e32b": "Choice of 2: show only the triangle and a square. Count the sides of each.",
+  "8aff6158b9": "Choice of 2: one very long and one very short pencil first. Then these 2.",
+  "48ad9d674d": "Smaller: compare 1 and 4 first. Then 11 and 14.",
+  "f1e36d76c6": "Smaller: 3, 2, what comes next? Then 12, 11.",
+  "94ce208cdb": "Smaller: whole 3, part 2 first. Then whole 6, part 4.",
+  "4c036bfc5d": "Choice of 2: show 9 and one part only. Ask, which is all of it?",
+  "2aef66590f": "Smaller: a tower of 3 with 1 green first. Then the tower of 5.",
+  "c00311e561": "Fewer: teach whole and part first with 3 and 2 make 5. Then the − sign.",
+  "82d6c86ae5": "Give the fact: 2 + 4 = 6 is written. Student says 6 − 2.",
+  "13952d091a": "Smaller: whole 4, part 3 first. Then whole 8, part 5.",
+  "8b95b4d29b": "Smaller: 3 tanks, 2 with fish first. Then 5 and 3.",
+  "a757c5e857": "Prerequisite first: point to the whole, 5. Ask, which fact starts with 5?",
+  "2d5a354426": "Point: trace the 2 lines to the whole, 8. Then find the other part.",
+  "588f18340c": "Smaller: 3 shirts, 2 blue first. Then 6 and 4.",
+  "7f2af8ba3d": "Smaller: 3 children, 1 hat first. Then 5 and 2.",
+  "49b059466d": "Smaller: whole 4, part 3 first. Then whole 7, part 4.",
+  "1b77ceff0f": "Smaller: whole 3 with 2 counters first. Then whole 6 with 4.",
+  "6e52f07c28": "Pattern first: 8 − 8 = 0, then 8 − 7. Ask, what changed?",
+  "a0e4bdbed0": "Point: find the whole, 10, first. Then do 10 − 3 with 10 fingers.",
+  "474a6020df": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f5adcce984": "Give the first step: the whole, 8, is written. Student counts the triangles, then the squares.",
+  "d1c3d49c7f": "Fewer: write 9 − 6 = 3 only. Then say the other one aloud.",
+  "43acb2470b": "Choice of 2: 5 − 2 or 2 − 5. Ask, which starts with the whole?",
+  "d4fd6daee6": "Give the first step: 5 − is written. Student writes the part, then the answer."
+ }
+}

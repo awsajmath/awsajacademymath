@@ -1,0 +1,29 @@
+{
+ "slug": "g2-solve-longer-by-problems-using-bar-models",
+ "scripts": {
+  "4dc3c4e5f1": "*Make 10* first. / 7 needs 3. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13]. / 7 + 6 = [13].",
+  "2e84c81927": "A *vertex* / is a corner. | A triangle has / [3] vertices.",
+  "b1cfcfb992": "I make *pairs*. / Is 1 left over? | 8 pairs and [1] left over. / 17 is [odd].",
+  "d760189eb9": "I compare / the *tens* first. | 6 tens is less than 7 tens. / 67 is [less] than 76. / 67 [<] 76.",
+  "7418b5e0ed": "45 is 4 tens, 5 ones. / I take away *2 tens*. | 2 tens and 5 ones / is [25]. / 45 − 20 = [25].",
+  "ee262c80f5": "*Same unit*: / the greater number / is longer. | 12 is greater than 9. / I circle [12 cm].",
+  "80a89940cb": "The parts make the whole. / The missing part is / whole *take away* part. | 12 + [8] = 20. / 20 − 12 = [8].",
+  "6ee84b5ea2": "I draw / a *bar* for each length. | The gap is / [the difference].",
+  "924895af8b": "The *gap* / is the difference. / I subtract. | 45 − 28 = [17]. / The red ribbon is / [17] cm longer.",
+  "c6e9eda49d": "Blue is red / *plus the gap*. / I add. | 30 + 15 = [45]. / The blue rope is [45] inches.",
+  "15cca17356": "I read / *both lengths*. / The gap is the difference. | 9 − 5 = [4]. / The pencil is [4] inches longer.",
+  "10c3db27e5": "Same start: / the *gap* / is how much longer. | 52 − 36 = [16]. / Omar's stick is [16] cm longer.",
+  "9ff3f236e5": "Both start at 0. / The *gap* / is how much longer. | 7 − 2 = [5]. / The straw is [5] inches longer.",
+  "084ad99d57": "Yellow is green / *plus the gap*. / I add. | 24 + 18 = [42]. / The yellow ribbon is [42] cm.",
+  "c362fd4e4c": "The longer object / gets the *longer bar*. | Desk [48], table [60]. / 60 − 48 = [12]. / The table is [12] inches longer.",
+  "07dd7ed30b": "Same start: / the *gap* / is how much longer. | 15 − 8 = [7]. / The pencil is [7] cm longer.",
+  "1dd91b5421": "Both start at 0. / The *gap* / is how much longer. | 6 − 2 = [4]. / The marker is [4] inches longer.",
+  "6bed968c45": "How far is / the *gap* / from 17 to 54. | 17 + [37] = 54. / 54 − 17 = [37]. / Ali runs [37] m.",
+  "47cefe6973": "Yusuf's ribbon is / *9 cm shorter*. / I subtract. | 47 − 9 = [38]. / Yusuf's ribbon is [38] cm.",
+  "454f83956d": "Same start: / the *gap* / is how much longer. | 64 − 29 = [35]. / The black ribbon is [35] cm longer.",
+  "b4a41d1ad9": "Same start: / the *gap* / is how much longer. | 50 − 20 = [30]. / The red ribbon is [30] cm longer.",
+  "5180381416": "Same start: / the *gap* / is how much longer. | 61 − 34 = [27]. / Noor's rope is [27] inches longer.",
+  "00da508c88": "Red is blue / *plus the gap*. / I add. | 56 + 17 = [73]. / The red rope is [73] inches.",
+  "09cf0660ba": "The rug is the mat / *plus the gap*. / I add. | 40 + 26 = [66]. / The rug is [66] inches."
+ }
+}

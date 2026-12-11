@@ -1,0 +1,30 @@
+{
+ "slug": "k-compare-groups-by-matching",
+ "scripts": {
+  "d74c48621d": "A full row is 5. / I *count on*. | 5, 6, 7, 8, 9. / There are [9] dots.",
+  "8a572f5c7a": "I start at 4. / I *count on* 3. | 4 and 3 / make [7].",
+  "3a336f9ae6": "I count the cups / that *fill* the jug. | [4] cups / fill the jug.",
+  "9bbdf71ccc": "A full frame / is *10*. / I count on from 10. | 10 and 4 / is [14].",
+  "88c847a05b": "I touch / each bird *once*. | There are [5] birds.",
+  "9b57cc68ce": "I touch / each apple *once*. | There are [4] apples.",
+  "9056f694f4": "I touch / each dog *once*. | There are [6] dogs.",
+  "ec220bd8b9": "*Match* means 1 with 1. / No partner / means not enough. | Each bird / [can] have a worm.",
+  "9b2e5fd26d": "*Match* means 1 with 1. / None are left over. | Each bird / can have a worm. / I circle [Yes].",
+  "778178ce1b": "*Match* means 1 with 1. / 1 dog has no bone. | Each dog / [can not] have a bone. / I circle [No].",
+  "c5baf2a114": "*Match* means 1 with 1. / None are left over. | Each cat / can have a ball. / I circle [Yes].",
+  "3cec017d43": "*Match* means 1 with 1. / 1 child has no apple. | Each child / [can not] have an apple. / I circle [No].",
+  "d9ee43b5aa": "*Left over* balls / are OK. / Each cat has one. | Each cat / can have a ball. / I circle [Yes].",
+  "bc8e5d4b0d": "*Spread out* / is not more. / I match 1 with 1. | Each bird / can have a worm. / I circle [Yes].",
+  "a07a0aca92": "*Match* means 1 with 1. / 1 seat is empty. | Each child / can sit. / I circle [Yes].",
+  "f7515be26d": "*Match* means 1 with 1. / 3 and 3 all match. | Each bear / can have a cookie. / I circle [Yes].",
+  "e711d178c1": "*Match* means 1 with 1. / 2 bears have no apple. | I circle [No].",
+  "faea639f73": "*Match* means 1 with 1. / 1 child has no ball. | Each child / [can not] have a ball. / I circle [No].",
+  "434106f0fa": "*Left over* bones / are OK. / Each dog has one. | Each dog / can have a bone. / I circle [Yes].",
+  "34e75ce3f7": "I draw / *1 for each* bird. | Each bird / has a worm. / I draw [4] worms.",
+  "32096743ce": "*Spread out* / is not more. / I match 1 with 1. | Each child / can have a cookie. / I circle [Yes].",
+  "1a8cf6c05f": "*Match* means 1 with 1. / 1 child has no seat. | There is not / a seat for each. / I circle [No].",
+  "61794f11c9": "*Spread out* / is not more. / I match 1 with 1. | 1 bird has no worm. / Tiny is [wrong]. / I circle [No].",
+  "c062884f77": "I draw / *1 for each* cat. | Each cat / has a ball. / I draw [3] balls.",
+  "f92e5122dd": "*Match* means 1 with 1. / 1 cookie is left over. | Each frog has one. / I circle [Yes]."
+ }
+}

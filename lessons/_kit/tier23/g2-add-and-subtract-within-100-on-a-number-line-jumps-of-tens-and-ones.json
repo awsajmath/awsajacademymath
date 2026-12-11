@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+ "lines": {
+  "ce6cc81485": "Prerequisite first: count in 2s to 6 on fingers. Then 6 groups of 2.",
+  "6ea406259a": "Choice of 2: show a clock at 9 o'clock and one at half past 9. Ask, where is the long hand?",
+  "5e7795993c": "Smaller: color half of a bar with 2 parts first. Then the bar with 4 parts.",
+  "1c8f3eaa90": "Prerequisite first: double 4 is 8. Then double 8.",
+  "b9b3286889": "Smaller: 4 + 10 first (14). Then 44 + 10.",
+  "fa8759b009": "Smaller: 10 + 3 first (13). Then 20 + 3.",
+  "15258189d9": "Say it first: the class counts 36, 37, 38 aloud. Then the student makes the jump.",
+  "3264da3efd": "Act it out: students step forwards for + and backwards for −. Then say: start, tens, ones.",
+  "e083efd6f8": "Fewer: do the tens jumps only, 34 + 20. Then add the 3 ones.",
+  "9d4b58f17a": "Fewer: do the tens jumps back only, 68 − 20. Then the 5 ones.",
+  "774ff6f24a": "Give the split: 23 is 2 tens and 3 ones is written. Student draws 2 big jumps, then 3 small.",
+  "6187ef10c1": "Smaller: 74 − 10 first (64). Then 74 − 12.",
+  "e738dee79a": "Fewer: count the big jumps only first (20). Then the small jumps.",
+  "e15eb5b4ce": "Smaller: 52 + 10 first (62). Then 52 + 20.",
+  "00a4dc6d43": "Smaller: 32 + 10 first (42). Then 32 + 20.",
+  "e109413ebd": "Smaller: 14 + 10 first (24). Then 14 + 20.",
+  "e711ea2b41": "Fewer: count the big jumps only first (30). Then the small jumps.",
+  "3ed95878df": "Choice of 2: show jumps forwards and jumps back. Ask, which way does − go?",
+  "ce823d2c9b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "20d7291c05": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3c433f2ad9": "Smaller: 56 − 10 first (46). Then 56 − 20.",
+  "103b693f9f": "Give the split: 22 is 2 tens and 2 ones is written. Student draws the jumps.",
+  "28f01b1657": "Give the split: 21 is 2 tens and 1 one is written. Student draws the jumps back.",
+  "114c51b805": "Prerequisite first: 58 + 2 = 60, then 60 + 3. Then 38 + 25 with jumps."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-roman-numerals-to-12",
+ "lines": {
+  "2450b15b06": "Smaller: 2 × 4 first (4, 8), then 3 × 4.",
+  "02629981cf": "Give the first step: start at 50 is written. Student counts on 25, then 10.",
+  "311ba02d7e": "Partly done: the 4 sides 5, 3, 5, 3 are written. Student adds 5 + 5 and 3 + 3, then 10 + 6.",
+  "e89af730cd": "Prerequisite first: 6 + 7 = 13 alone. Then 50 + 30, then 80 + 13.",
+  "9d830e033c": "Choice of 2: 4 o’clock or 12 o’clock. Point to the short hand first.",
+  "0d82aa9355": "Choice of 2: half past 2 or half past 3. Point to the long hand on 6 first.",
+  "c7545b4b76": "Smaller: 1 less than 5 first, then 1 less than 10.",
+  "6cc11c25da": "Prerequisite first: I is 1, V is 5, X is 10 only. Then VI and IV.",
+  "72f6f68711": "Fewer: I, II, III and V first. Then IV and VI.",
+  "dfc9967fa2": "Act it out: show 5 fingers. Add 1 finger for VI, fold 1 down for IV.",
+  "88c6851a68": "Give the fact: III is 3 is written. Student reads the hour.",
+  "f864c4b13c": "Fewer: VII and VIII first (5 and more). Then IX to XII.",
+  "7342ba29ef": "Fewer: write 2 and 3 first (II, III). Then 10.",
+  "d59c94c6f9": "Choice of 2: IX or XI. Ask, is the I before or after the X?",
+  "6f4d2edef4": "Give the first step: the long hand on VI means half past is written. Student finds the hour.",
+  "7c6da5efa6": "Point: student points to II, V and X on the clock and says the number next to each.",
+  "ff3bbd2942": "Smaller: VI first (5 + 1), then VIII (5 + 3).",
+  "e74e76333c": "Fewer: write 6 first (VI), then 4 (IV). Then 11.",
+  "82aabaae4c": "Prerequisite first: I repeats only 3 times (III). Then ask, how do we write 4?",
+  "d8707db7b4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9538d82391": "Give the fact: IX is 9 is written. Student reads the hour.",
+  "363e4ed074": "Say it first: count I, II, III aloud. Then ask, what comes next?",
+  "054060802e": "Choice of 2: half past 11 or half past 12. Point to the short hand first.",
+  "477121b77f": "Partly done: the long hand on VI is drawn. Student draws the short hand between IV and V.",
+  "0aee043b49": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

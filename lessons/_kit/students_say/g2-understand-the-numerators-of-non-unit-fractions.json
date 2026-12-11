@@ -1,0 +1,31 @@
+{
+ "slug": "g2-understand-the-numerators-of-non-unit-fractions",
+ "scripts": {
+  "64d90d2181": "5 × 4 is / 5 *groups of 4*. | 5 × 4 = [20].",
+  "2063db79b9": "10 ones make / *1 new ten*. | 40 + 20 = [60]. / 6 + 7 = [13]. / 60 + 13 = [73].",
+  "071b6ba9e9": "I start with the *greatest* coin. / Then I count on. | 25, 35, 45, 50. / There are [50] dirhams.",
+  "a6c6fb7feb": "The long hand / counts *minutes* in 5s. | The short hand is past [3]. / The long hand is on 5: [25]. / It is [3:25].",
+  "e251a2d99f": "1 of 4 equal parts / is *1 fourth*. | [1 fourth] is shaded.",
+  "cc58e6a1b9": "I count the *parts*, / not the lines. | The bar has [6] equal parts.",
+  "b0c520b7b2": "Fractions need / *equal parts*. | The parts are [not] equal. / I say [No].",
+  "89c47cb13e": "1 of 4 equal parts / is *1 fourth*. | [1 fourth] is shaded.",
+  "13b2f82023": "The *denominator* counts all the parts. / The *numerator* counts the shaded parts. | 5 equal parts, 3 shaded. / It is [3 fifths].",
+  "28d7b664ee": "The *numerator* counts / the shaded parts. | [3] equal parts. / [2] are shaded. / It is [2 thirds].",
+  "516abd686f": "2 fifths is / *2 groups* of 1 fifth. | [5] equal parts. / [2] are shaded. / It is [2 fifths].",
+  "45c978de19": "A *non-unit* fraction / has a numerator / more than 1. | I circle [4 sixths] / and [5 eighths].",
+  "da90332b44": "The *numerator* counts / the shaded parts. | [4] equal parts. / [3] are shaded. / It is [3 fourths].",
+  "e7014ee707": "3 eighths is / *3* of 8 equal parts. | I shade [3] parts.",
+  "4cd8c2768d": "Each part is 1 fourth. / 3 of them make / *3 fourths*. | 1, 2, 3 fourths. / 3 fourths is [3] groups / of 1 fourth.",
+  "a7639912fd": "A *numerator* can be / more than 1. | 2 thirds has / [2] parts shaded. / It is [false].",
+  "5d4f28f723": "The *numerator* counts / the shaded parts. | [8] equal parts. / [5] are shaded. / It is [5 eighths].",
+  "d9b9536cbe": "The *numerator* counts / the shaded parts. | [5] equal parts. / [2] are shaded. / It is [2 fifths].",
+  "1c1bf58efc": "The *numerator* counts / the shaded parts. | [9] equal parts. / [4] are shaded. / It is [4 ninths].",
+  "bc34e05ae1": "2 fifths is / *2* of 5 equal parts. | I shade [2] parts / in each shape.",
+  "249ff4dc37": "A *non-unit* fraction / has a numerator / more than 1. | I circle [4 sevenths], / [3 tenths] and [6 ninths].",
+  "aec1e149e1": "The *denominator* counts / all the parts. | [8] equal parts. / [3] are shaded. / It is [3 eighths].",
+  "00daefec82": "The *numerator* counts / the shaded parts. | 7 equal parts, 5 shaded. / It is [5 sevenths].",
+  "81fab77174": "The *numerator* says / how many groups. | 5 sixths is [5] groups / of 1 sixth.",
+  "623c89066a": "The *numerator* says / how many groups. | 4 fifths is [4] groups / of 1 fifth.",
+  "8bdb09e5b0": "The *denominator* counts / *all* the parts. | Rosie counted / the parts [not shaded]. / It is [3 eighths]."
+ }
+}

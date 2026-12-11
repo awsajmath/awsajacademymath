@@ -1,0 +1,29 @@
+{
+ "slug": "g5-solve-problems-with-multiplication",
+ "lines": {
+  "08009ee36b": "Give the fact: 5 × 6 = 30 is written. Student adds 2 more 6s.",
+  "49178f7980": "Partly done: the ones (13: write 3, exchange 1) are written. Student does the tens next.",
+  "87bce485fc": "Choice of 2: is 3,748,215 nearer 3,700,000 or 3,800,000? Halfway is 3,750,000.",
+  "514b93cb9e": "Prerequisite first: 0.7 = 70 hundredths. Then compare 70 and 65 hundredths.",
+  "efff0fac65": "Smaller: 3 × 10 = 30 first. Then 34 × 10.",
+  "d8ae223740": "Prerequisite first: 6 × 10 = 60. Then × 10 again: 600.",
+  "65550ec6dc": "Give the fact: 4 × 5 = 20 is written. Student counts on in 4s to 28.",
+  "54d25dd47d": "Give the split: 12 is 10 and 2 is written. Student does 342 × 10, then 342 × 2.",
+  "10e4e19207": "Give the first step: 342 × 10 = 3,420 is written. Student does 342 × 2 and adds.",
+  "b80382e308": "Smaller: 5 × 99 first (500 − 5 = 495). Then 63 × 99.",
+  "caf2c4cb16": "Smaller: 8 × 5 as half of 80 first. Then 628 × 5.",
+  "fc4ef460a4": "Give the first step: 16 × 6 = 8 × 2 × 6 is written. Student does 2 × 6, then 8 × 12.",
+  "8807338cd2": "Give the first step: 24 × 20 = 480 is written. Student takes away 1 ticket.",
+  "630216bcaa": "Fewer: check the first statement only (64 × 10 = 640, then halve). Then the second.",
+  "283ebc9cd2": "Give the first step: 514 × 10 = 5,140 is written. Student doubles it, then adds 514.",
+  "56886e4ed0": "Give the first step: 86 × 10 = 860 is written. Student halves it.",
+  "7442f9f7f0": "Give the first step: 36 × 4 = 12 × 3 × 4 is written. Student does 3 × 4, then 12 × 12.",
+  "abeaba4165": "Give the first step: QR 2,000 × 3 = QR 6,000 is written. Student takes away QR 3.",
+  "f8c3746f74": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "09a6d0c720": "Give the first step: 126 × 10 = 1,260 is written. Student halves it.",
+  "281b392b2d": "Smaller: 4 × 99 = 400 − 4 first. Then 37 × 99.",
+  "cc52a3aa92": "Give the first step: 44 × 2 = 88 is written. Student does 88 × 3.",
+  "2bc151b0a2": "Prerequisite first: 4 × 25 = 100. Then 8 × 4 × 25 = 8 × 100.",
+  "683ea519e4": "Give the split: 1,010 is 1,000 and 10 is written. Student does 32 × 1,000 and 32 × 10."
+ }
+}

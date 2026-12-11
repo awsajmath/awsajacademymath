@@ -1,0 +1,31 @@
+{
+ "slug": "g3-9-times-table-and-division-facts",
+ "lines": {
+  "240d92bc62": "Prerequisite first: count in 5s to 30 on fingers. Then say 6 × 5.",
+  "999e70e4f1": "Pattern first: 2 × 10 = 20, 3 × 10 = 30. Then 8 × 10.",
+  "7e5efb0365": "Fewer: add the coins only, 50 dh + 25 dh. Then say QR 1 and 75 dh.",
+  "47386f1f31": "Give the first step: 18 + 6 is written. Student counts on 6 on fingers.",
+  "e4d9b3a09b": "Pattern first: 1 × 10 = 10, 2 × 10 = 20. Then 4 × 10.",
+  "455a25dce2": "Give the first step: 3 × 10 = 30 is written. Student takes away 3.",
+  "f4e09144f1": "Give the fact: 3 × 9 = 27 is written. Student says 27 ÷ 9.",
+  "c0870faf33": "Smaller: 2 × 9 first: 2 × 10 = 20, take away 2, 18. Then 4 × 9.",
+  "ffe250fbac": "Pattern first: say 9, 18, 27 and point to the tens and ones. Then write 36.",
+  "9092ab2735": "Smaller: 2 × 9 first: 20 − 2 = 18. Then 4 × 9.",
+  "2821948118": "Fewer: write 2 × 9 = 18 and 18 ÷ 9 = 2 only.",
+  "6ad70cea23": "Give the first step: 27 + 10 = 37 is written. Student takes away 1.",
+  "6c957f80aa": "Fewer: do 7 × 9 only (70 − 7). Then give 63 ÷ 9.",
+  "90b6395ed0": "Give the first step: 4 × 3 = 12 is written. Student adds 12 + 12 + 12.",
+  "b57c10712e": "Fewer: check 27 and 49 only. Count in 9s to 54.",
+  "3cd03e009c": "Fewer: do 10 × 9 only. Say 10 groups of 9 is 9 tens.",
+  "db30921faf": "Give the first step: 6 × 10 = 60 is written. Student takes away 6.",
+  "c382184a2d": "Fewer: do step 1 only, 6 × 9 = 54. Then give 54 − 10.",
+  "f4677bda70": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "939813b42b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "49b594160a": "Fewer: do 18 ÷ 9 only. Count in 9s: 9, 18.",
+  "1dad0b51bb": "Pattern first: 18, 27. Ask, what is added each time? Then fill the track.",
+  "a9a99c087c": "Fewer: do ? × 9 = 81 only. Count in 9s to 81 on fingers.",
+  "677158cd3b": "Fewer: check 1 × 9 = 9 only. Then 63 ÷ 9 = 7 with the chart.",
+  "a599703b36": "Give the first step: 10 × 5 = 50 is written. Student takes away 1 group of 5.",
+  "81fb8b3993": "Give the first step: 4 × 3 = 12 is written. Student adds 12 + 12 + 12."
+ }
+}

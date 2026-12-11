@@ -1,0 +1,30 @@
+{
+ "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+ "scripts": {
+  "92698b7956": "*Divide undoes multiply*. / 7 × 8 = 56. | 56 ÷ 7 = [8].",
+  "bffbff8c6b": "A *factor* makes / equal groups / with none left. | 7 × 6 = 42. / 7 is a factor of 42: [Yes].",
+  "e5e5a4ace6": "The digit's *place* / gives its value. / 0 holds the tens place. | The number is [3,405].",
+  "bd4c1f1ba5": "Both sides / are *equal*. / 47 + 3 = 50. | 38 − 3 = 35. / 47 + 38 = 50 + [35].",
+  "56149c5912": "3 groups of 4 is 12. / 2 are *left over*. | 14 ÷ 4 = [3] r [2].",
+  "97f600aa71": "4 groups of 6 is 24. / 5 are *left over*. | 29 ÷ 6 = [4] r [5].",
+  "abd871f1f3": "1 whole in 4 *equal parts* / is fourths. | Each person gets / [1 fourth].",
+  "9811176608": "I divide. / Then I read / the question *again*. | The remainder can mean / [round up], [drop it], / [the answer] or [share it].",
+  "297348c4fa": "*Needed* means / everyone must fit. / I *round up*. | 26 ÷ 4 = [6] r [2]. / [7] cars are needed.",
+  "20c6ff06b7": "*Full* boxes only. / I *drop* the remainder. | 32 ÷ 6 = [5] r [2]. / [5] full boxes.",
+  "201ab41fe3": "*Left over* means / the remainder. / The remainder is the answer. | 30 ÷ 4 = [7] r [2]. / [2] stickers are left over.",
+  "92bb7d09f9": "A pizza can be cut. / I *share* the remainder. | 5 ÷ 2 = [2] r [1]. / Each gets [2 and 1 half] pizzas.",
+  "04a28cd121": "*Needed* means / everyone must fit. / I *round up*. | 130 ÷ 40 = [3] r [10]. / [4] buses are needed.",
+  "bc4a6dd1e4": "First I find c. / Then I divide. / *Full* pages only. | 3 × 15 = [45]. / 45 ÷ 6 = [7] r [3]. / [7] full pages.",
+  "b41148f0fd": "First I find n. / *Needed* means / I round up. | 4 × 23 = [92]. / 92 ÷ 6 = [15] r [2]. / [16] tables are needed.",
+  "0eec3cf54f": "*Full* boxes only. / I *drop* the remainder. | 22 ÷ 6 = [3] r [4]. / [3] full boxes.",
+  "1f4ffb1b86": "*Needed* means / everyone must fit. / I *round up*. | 17 ÷ 3 = [5] r [2]. / [6] tents are needed.",
+  "fe8cebe05f": "A cake can be cut. / I *share* the remainder. | 7 ÷ 2 = [3] r [1]. / Each gets [3 and 1 half] cakes.",
+  "751ee27aa5": "7 vans carry 35. / 3 people are left. / *Everyone* must go. | 38 ÷ 5 = 7 r 3. / Tiny is [not right]. / [8] vans are needed.",
+  "1f761989d3": "*Needed* means / everyone must fit. / I *round up*. | 51 ÷ 6 = [8] r [3]. / [9] tables are needed.",
+  "b207ea8b63": "*Left over* means / the remainder. / The remainder is the answer. | 25 ÷ 4 = [6] r [1]. / [1] pencil is left over.",
+  "92ba511234": "*Needed* means / everyone must ride. / I *round up*. | 60 ÷ 8 = [7] r [4]. / [8] trips are needed.",
+  "7c0be145fd": "First I find b. / 2 beads cannot make / a bracelet. I *drop* it. | 5 × 10 = [50]. / 50 ÷ 8 = [6] r [2]. / [6] bracelets.",
+  "93e9b6ae28": "First I find all the children. / *Needed* means I round up. | 3 × 25 = 75. / 75 ÷ 30 = [2] r [15]. / [3] buses, [15] empty seats.",
+  "fffaabfd36": "First I find the cookies. / *Full* plates only. / I drop the remainder. | 4 × 12 = [48]. / 48 ÷ 5 = [9] r [3]. / [9] full plates."
+ }
+}

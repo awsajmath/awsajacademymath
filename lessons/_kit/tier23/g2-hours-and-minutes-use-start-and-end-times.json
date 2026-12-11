@@ -1,0 +1,30 @@
+{
+ "slug": "g2-hours-and-minutes-use-start-and-end-times",
+ "lines": {
+  "71d5f63db3": "Smaller: 4 × 5 first (20). Then 8 × 5 is double 20.",
+  "e0cc9f70d6": "Choice of 2: breakfast or lunch first. Ask, before midday or after midday?",
+  "933d1e11f8": "Give the first step: the exchange is written, 8 tens and 12 ones. Student does 12 − 7, then 8 − 4.",
+  "c69d01dff5": "Prerequisite first: a.m. is 12 hours. Then p.m. is 12 more.",
+  "c88a13818b": "Pattern first: count in 5s around the clock, one jump per number. Stop at 12: 60.",
+  "58bbd17eaf": "Smaller: 3:00 to 3:15 first (15 minutes). Then 15 more.",
+  "83298942fb": "Prerequisite first: 35 to 40 is 5, 40 to 60 is 20. Then add 5 + 20.",
+  "567fbebefa": "Act it out: move the minute hand from 3:35 to 4:00, counting in 5s. Say 25 minutes.",
+  "702edc93ea": "Smaller: 2:10 to 2:20 first (2 jumps, 10 minutes). Then on to 2:40.",
+  "c16911fb58": "Give the first step: 3:35 to 4:00 is 25 minutes is written. Student counts 4:00 to 4:12, then adds.",
+  "5f22732a24": "Give the first step: 1:20 to 2:20 is 1 hour is written. Student counts on to 2:45.",
+  "e820e4e8cf": "Smaller: 5:25 to 5:30 first (5 minutes). Then 5:30 to 5:50.",
+  "07c7a02421": "Give the first step: 3:50 to 4:00 is 10 minutes is written. Student counts on to 4:20, then adds.",
+  "dfde4ed36f": "Prerequisite first: 9:45 to 10:00 is 15 minutes. Then ask, is 10:15 really 70 minutes later?",
+  "10bc94534a": "Give the first step: 9:00 to 9:40 is 40 minutes is written. Student finds 2:10 to 2:45, then compares.",
+  "2a00908406": "Smaller: 6:00 to 6:15 first (15 minutes). Then 15 more.",
+  "837cee323e": "Smaller: 1:05 to 1:20 first (15 minutes). Then on to 1:50.",
+  "04c1962b4b": "Give the first step: 7:40 to 8:00 is 20 minutes is written. Student counts on to 8:15, then adds.",
+  "1f1364e9e5": "Fewer: find film A only (1 hour, then 35). Then film B.",
+  "55a8641e64": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0b7df9143d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "af3b7f809f": "Choice of 2: show only 1 hour and 10 minutes. Turn the minute hand once around.",
+  "1a527df656": "Give the first step: 11:45 to 12:00 is 15 minutes is written. Student counts on to 12:30, then adds.",
+  "06eaae5733": "Give the first step: 2:50 to 3:50 is 1 hour is written. Student counts on to 4:35.",
+  "5bf31a14ce": "Prerequisite first: 4:50 to 5:00 is 10 minutes. Then ask, is 5:10 an hour later?"
+ }
+}

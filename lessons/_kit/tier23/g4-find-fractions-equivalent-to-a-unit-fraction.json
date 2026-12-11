@@ -1,0 +1,30 @@
+{
+ "slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
+ "lines": {
+  "6fc39cc33f": "Partly done: the ones are done (exchange 1 ten, 12 − 8 = 4). Student does the tens and hundreds.",
+  "0ce4e488a3": "Pattern first: count in 6s on 5 fingers: 6, 12, 18, 24, 30.",
+  "fac4ed6b45": "Smaller: 1 half or 1 fourth first. Ask, which has bigger parts?",
+  "834fe32a55": "Smaller: is 7 prime? Say its factors, 1 and 7. Then 29.",
+  "ef9ad70375": "Choice of 2: 1 fourth or 3 fourths? Ask, is the top 1?",
+  "f733b53298": "Fewer: count all the parts only (6). Then the shaded part.",
+  "e639b843a0": "Act it out: fold a strip in half, then in half again. Ask, is 2 fourths the same as 1 half?",
+  "f078c0b6a8": "Say it first: point to 1 half and 2 fourths. Say, same amount, more parts.",
+  "c5f1b3d364": "Smaller: 1 half = 2 fourths first. Then 1 fourth = ? eighths.",
+  "3cf89bd44d": "Point: point to 1 third, then count the 2 sixths under it.",
+  "6d5c901530": "Smaller: × 2 first: 1 half = 2 fourths. Then × 3.",
+  "89b6e7c518": "Point: point to 1 sixth, then count the 2 twelfths under it.",
+  "60870c2568": "Point: point to the first third, then count the small parts under it.",
+  "4b0351ce84": "Give the first step: 5 × 4 = 20 is written. Student finds 1 × 4.",
+  "1561154ae6": "Smaller: 1 fifth = 2 tenths first (5 × 2). Then the top is 5.",
+  "8ce4489eed": "Smaller: 1 fourth = 2 eighths first. Then 1 fourth = ? sixteenths.",
+  "2554e80150": "Point: point to 1 fifth, then count the 2 tenths under it.",
+  "daf6925def": "Smaller: 1 half = 2 fourths first. Then count steps to 1 half in eighths.",
+  "2c0215520e": "Give the first step: 7 × 4 = 28 is written. Student finds 1 × 4.",
+  "3bc8338af8": "Fewer: do 1 ninth = ? twenty-sevenths only. The × 3 arrow is drawn.",
+  "e0ef3521e3": "Choice of 2: did Tiny add or multiply? Then 1 × 3 and 5 × 3.",
+  "a5706bf230": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "808a467636": "Fewer: write 1 fraction only (× 2). Then × 3.",
+  "c0c4d9c161": "Choice of 2: check 2 sixteenths and 3 tenths only. Ask, is the bottom 8 times the top?",
+  "c056623b92": "Smaller: match 1 half to sixths on the bars first (3 sixths), then 1 third to twelfths."
+ }
+}

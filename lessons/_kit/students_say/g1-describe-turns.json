@@ -1,0 +1,29 @@
+{
+ "slug": "g1-describe-turns",
+ "scripts": {
+  "a160e14c31": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "73a7c508a8": "The digit's place / gives its *value*. | 3 tens and 4 ones / is [34].",
+  "90df32c7a9": "4 equal parts / are *fourths*. | 3 parts are shaded: / [3 fourths].",
+  "82694f53fe": "Count in 5s / is *5 more* each time. | 5, 10, 15, / [20], [25].",
+  "3cbcd5f736": "*Half* is / 2 equal parts. | Shape [A] is / cut in half.",
+  "4853812d18": "*Left* is the side / of my left hand. | The pencil is / [left of] the lollipop.",
+  "dd0e44ba0f": "The *short hand* / shows the hour. | It is [3 o'clock].",
+  "e6fc35b9c9": "A turn has / a *size* and a way. | It is a [full] turn.",
+  "fe2ce5c391": "Back where it started / is *all the way* round. | It is a [full] turn.",
+  "3325d7c2a7": "Counterclockwise is / the *other way* / from the clock hands. | A [quarter] turn / [counterclockwise].",
+  "6c9eac9aa3": "A *half turn* / faces the opposite way. | Up turns to [down].",
+  "e156f3938c": "Up to down / is *halfway* round. | A [half] turn / [counterclockwise].",
+  "cfaa3341ae": "*Clockwise* is / the way clock hands go. | 12 to 3: / up turns to [right].",
+  "fb103c0ce4": "A *half turn* / faces the opposite way, / either way. | Both point down. / It is [True].",
+  "1fddb2b1bc": "Up to down / is *halfway* round. | It is a [half] turn.",
+  "b2d5d4f52c": "Counterclockwise is / the *other way* / from the clock hands. | It turns / [counterclockwise].",
+  "5f18f039a3": "A *full turn* / ends where it started. | It points [right].",
+  "b63a59f059": "*Clockwise* is / the way clock hands go. | Up to right: / a [quarter] turn / [clockwise].",
+  "773e952bb4": "Counterclockwise is / the *other way* / from the clock hands. | Up to left is / a quarter [counterclockwise]. / I circle [False].",
+  "292d22f2a3": "A *half turn* / faces the opposite way. | Up turns to [down]. / I circle [C].",
+  "47d97f904d": "A *full turn* / goes all the way round. | It ends where it started: / [True].",
+  "b91b694d6f": "A *half turn* / faces the opposite way. | Up turns to [down].",
+  "7fad71b326": "*Clockwise* is / the way clock hands go. | 3 to 6: / right turns to [down]. / I circle [C].",
+  "7bc2937eb7": "Turns the *other way* / can end the same. | A quarter clockwise / ends like a [three-quarter] turn / [counterclockwise]."
+ }
+}

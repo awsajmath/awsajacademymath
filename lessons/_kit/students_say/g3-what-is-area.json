@@ -1,0 +1,30 @@
+{
+ "slug": "g3-what-is-area",
+ "scripts": {
+  "9b4bdf707e": "*Multiply* is equal groups. / 7 groups of 4. | 7 × 4 = [28].",
+  "de00a2105d": "I multiply the *tens*, / then the *ones*, / then add. | 20 × 3 = [60]. / 3 × 3 = [9]. / 23 × 3 = [69].",
+  "e3fbc2fefb": "More equal parts / means *smaller parts*. | 1 fourth [<] 1 third. / 1 fourth is [less] / than 1 third.",
+  "5e759bc08f": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 562 − 238 = [324].",
+  "1c1de69fcc": "More equal parts / means *smaller parts*. | 1 fourth [<] 1 third. / 1 fourth is [less] / than 1 third.",
+  "cdb7e6e3de": "4 *equal sides*, / 4 square corners. | It is a [square].",
+  "5c902660b6": "The open side faces / the *greater* number. | 15 [>] 12. / 15 is [greater] than 12.",
+  "872229a3c0": "5 rows of 4 / and 4 rows of 5 / are the *same array*. | 5 × 4 = 4 × [5]. / Both are [20].",
+  "1e4c68d4aa": "*Area* is the space / a flat shape covers. / Equal squares, no gaps. | The area is / [15] square units.",
+  "178ef59a2a": "*Area* is the space / a flat shape covers. / I count the squares. | The area is / [7] square units.",
+  "3a2a8ece9f": "Moving squares / changes the shape, / *not the area*. | Each area is / [4] square units. / The areas are [equal].",
+  "7eca2f3fd2": "I count *row by row*. / 3 rows of 5. | 5, 10, 15. / The area is / [15] square units.",
+  "c838ac3b42": "Circles leave *gaps*. / Squares fit with no gaps. | The area is / exactly 20: [no].",
+  "955493234c": "I count the *squares* / in each shape. | Shape [a] has an area / of 5 square units.",
+  "bed71b0ce9": "I count the *squares* / in A, then B. | A = [6], B = [8]. / A [<] B.",
+  "0efd980e31": "I count the *squares* / row by row. | 3 + 5 + 1 = [9]. / The area is / [9] square units.",
+  "f02c761a0a": "I count *row by row*. / 2 rows of 6. | 6 + 6 = [12]. / The area is / [12] square units.",
+  "104c87e368": "I count only / the *shaded* squares, / row by row. | 2 + 4 + 7 = 13. / 6 + 4 + 3 = 13. / 13 + 13 = [26] square units.",
+  "8245db972c": "Squares touch / on a *full side*. / I shade 8 squares. | My shape has an area / of [8] square units.",
+  "77adb79858": "I count the *squares* / row by row. | 3 + 4 + 1 = [8]. / The area is / [8] square units.",
+  "e542f501a7": "*Longer* does not mean / greater area. / I count the squares. | A = [6], B = [9]. / [B] has the greater area.",
+  "eefb709503": "I count the *squares* / in each shape. | [a] and [c] / have an area of 6.",
+  "729c6461fb": "I count the *squares* / in A and B. / A is 8, B is 5. | [True], [false], [true].",
+  "27b07c8137": "*Length* does not tell / the area. / I count the squares. | A = [7], B = [9]. / Teddy is [not right].",
+  "5c875bcfb3": "I count the *squares* / in A and B. | A = [10], B = [9]. / [A] has the greater area."
+ }
+}

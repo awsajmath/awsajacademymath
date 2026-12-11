@@ -1,0 +1,30 @@
+{
+ "slug": "g1-order-lengths-and-heights",
+ "lines": {
+  "bea6319b80": "Give the split: 6 is 3 and 3 is written. Student makes 10, then adds 3.",
+  "6b34137650": "Pattern first: say 2, 4, 6 with claps. Then ask, what comes after 8?",
+  "922c54a47b": "Smaller: count the sides of a triangle (3) first. Then this shape.",
+  "f2e7bc6b14": "Prerequisite first: ask, are the 2 parts equal? Then count the shaded part.",
+  "cf7601049b": "Give the first step: point to 0 together. Student reads the end number.",
+  "2afbe82463": "Smaller: compare towers of 2 cubes and 5 cubes first. Ask, which top is higher? Then these towers.",
+  "474d283352": "Choice of 2: 8 and 5 first. Ask, which is greater? Then add 7.",
+  "3cc1902a5f": "Fewer: order 2 first, B (6 cm) and A (10 cm). Then place C (8 cm).",
+  "af4e73ce9f": "Fewer: compare B (5 cm) and A (8 cm) first. Then place C (7 cm).",
+  "255d27a222": "Fewer: compare 2 lines, A and B, first. Then place C.",
+  "ff08b953d9": "Fewer: compare B (8) and C (5) first. Then place A (6).",
+  "e1493b8c84": "Fewer: find only the shortest first. Then the longest. Then the one left.",
+  "752481bda7": "Prerequisite first: a line from 0 to 6 is 6 cm. Then the crayon from 3 to 9: is it 6 cm too?",
+  "893dd4b73b": "Fewer: order 9 cm and 12 cm first. Then place 15 cm.",
+  "01245a40ea": "Prerequisite first: show 1 m and 1 cm side by side. Then ask, which is longest: 9 cm, 12 cm or 2 m?",
+  "3e951920ba": "Fewer: compare A and B first. Then place C.",
+  "1551b38a1e": "Choice of 2: compare B with one other tower first. Count the cubes.",
+  "a590251dae": "Fewer: order 18 cm and 25 cm first. Then place 31 cm.",
+  "2eeaa242e6": "Give the first step: B is 11 m is written. Student orders 22 m, 14 m and 11 m.",
+  "2743e8a82f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "bdf3f24ba7": "Fewer: find only the longest first. Then order the other 2.",
+  "b2bee80835": "Prerequisite first: say 1 m is 100 cm. Then compare 15 and 100.",
+  "37df246fc5": "Fewer: check 8 cm and 12 cm only. Ask, longer than 10 cm? Then the rest.",
+  "fbfc0b9590": "Prerequisite first: say 1 m is 100 cm. Then compare 9 and 100.",
+  "71e8bb44d6": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

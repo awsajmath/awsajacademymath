@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-up-to-four-two-digit-numbers",
+ "scripts": {
+  "624cfc810f": "*Multiply* is equal groups. / 5 groups of 2. | 2, 4, 6, 8, 10. / 5 × 2 = [10].",
+  "0b058021cf": "The minute hand / goes *around once* / in 1 hour. | 1 hour is / [60] minutes.",
+  "1031b86bd8": "3 *equal parts* / are thirds. | Each part is / [a third].",
+  "1f2abb4f2d": "Long things / are measured in *meters*. | A bus is 12 [m] long.",
+  "d8daa2b356": "7 and 3 *make 10*. | 7 and [3] / make 10.",
+  "55f66ac19e": "Add *tens* like ones. / 4 + 3 + 2 = 9. | 9 tens / is [90].",
+  "b0f4c37605": "A rod is *1 ten*. / A cube is *1 one*. | 23 is [2] tens / and [3] ones.",
+  "5b6b6db24f": "*Tens join tens*. / Ones join ones. | 6 tens and 8 ones. / 23 + 14 + 31 = [68].",
+  "8ef73f398d": "*Tens join tens*. / Ones join ones. | Tens: [60]. Ones: [8]. / 60 + 8 = [68].",
+  "ea560dea76": "6 and 4 *make 10*. / 17 ones is 1 ten, 7 ones. | Tens: [70]. Ones: [17]. / 70 + 17 = [87].",
+  "b4e3f8180c": "*Tens join tens*. / Ones join ones. | Tens: [60]. Ones: [8]. / 32 + 15 + 21 = [68].",
+  "e009718994": "4 and 6 *make 10*. / 13 ones is 1 ten, 3 ones. | Tens: [60]. Ones: [13]. / 60 + 13 = [73].",
+  "dbf4ae9825": "10 ones make / *1 new ten*. | Ones: [18]. / I write 8, move 1 ten. / The total is [88].",
+  "2dfbc2c903": "I add the *dirhams*, / not the coins. | Tens: [70]. Ones: [15]. / There are [85] dirhams.",
+  "69f914240c": "*Tens join tens*. / Ones join ones. | Tens: [60]. Ones: [6]. / 12 + 23 + 31 = [66].",
+  "0d16895eb2": "7 and 3 *make 10*. | Tens: [40]. Ones: [15]. / 17 + 13 + 25 = [55].",
+  "625542cd4d": "I find each sum. / I look for *a 10* / in the ones. | [3] sums make 60. / 25 + 25 + 5 = [55].",
+  "fcc74fdd56": "*Tens join tens*. / Ones join ones. | Tens: [80]. Ones: [10]. / 80 + 10 = [90].",
+  "3a697cb9f0": "Add *tens* like ones. / 2 + 3 + 1 + 2 / = 8 tens. | 8 tens is 80. / It is [true].",
+  "19e347fb2d": "Ones under ones, / *tens under tens*. | Ones: [8]. Tens: [7]. / 41 + 15 + 22 = [78].",
+  "a3e00b8a48": "10 ones make / *1 new ten*. | Ones: [14]. Tens: [7]. / I circle [74].",
+  "bda16f6951": "How many in all / means I *add*. | Tens: [60]. Ones: [16]. / Noor plants [76] flowers.",
+  "b1f2b09488": "15 ones is / *1 ten* and 5 ones. | 26 + 14 + 35 = [75]. / Ray is [not right].",
+  "f432570758": "9 and 1 *make 10*. | Tens: [50]. Ones: [16]. / 19 + 11 + 36 = [66]."
+ }
+}

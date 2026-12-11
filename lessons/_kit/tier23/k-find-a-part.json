@@ -1,0 +1,25 @@
+{
+ "slug": "k-find-a-part",
+ "lines": {
+  "7fdc1bfcdc": "Smaller: count 3 apples first, then all 7. Say the last number.",
+  "b56ca430bf": "Fewer: cover 1 line. Compare 2 lines first, then add the third.",
+  "225a77a663": "Act it out: 1 child shows 10 fingers, then 2 children. Count 10, 20, then 30.",
+  "a4c29ea553": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
+  "18752e2ab4": "Give the fact: say double 2 is 4. Student finds the missing part.",
+  "e279c9960b": "Smaller: 2 red and 1 yellow first. Then 5 and 1.",
+  "7203c1cf1f": "Give the fact: say double 4 is 8. Student writes the whole.",
+  "33317f32b9": "Act it out: 3 counters, hide 1 in a hand. Say the whole is 3, I see 2, so 1 is hidden.",
+  "86fb907c5b": "Smaller: 3 coins, 2 out. Lift the cup. Then 5 coins.",
+  "db508bc039": "Give the fact: say 6 and 4 make 10. Student draws the 4 counters.",
+  "18097d5eb7": "Prerequisite first: bonds to 10 with 9 + 1 and 8 + 2. Then 3 and what make 10?",
+  "6f64ef7269": "Choice of 2 first: is 7 the whole or a part? Then 2 and what make 7?",
+  "8f36109eba": "Partly done: the model is drawn, 6 on top, 4 in one part. Student finds the other part.",
+  "5654c0e608": "Smaller: 4 marbles, 3 out. Lift the cup. Then 8 marbles.",
+  "70bb4d6a94": "Give the fact: say 6 and 2 make 8. Student says how many are blue.",
+  "3e0f8310fc": "Smaller: 3 = ? + 1 first. Then 5 = ? + 1.",
+  "05c3707646": "Prerequisite first: 2 more than 1 is 3. Then 2 more than what is 9? Draw the model.",
+  "4e0a204bcd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8f7a473ccb": "Give the first step: 3 + 5 = 8 is written. Student says true or false, then finds 3 and 6.",
+  "584b988454": "Assessment: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

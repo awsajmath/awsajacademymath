@@ -1,0 +1,29 @@
+{
+ "slug": "k-number-bonds-to-10",
+ "lines": {
+  "cc650dfca0": "Smaller: count 1 row of 3 first. Then count on 4, 5, 6.",
+  "e2d44c6b4e": "Smaller: 2 or 7 first. Then 12 or 17. Ask, which comes later?",
+  "fab77d7ed7": "Smaller: 1 more than 6 first. Then 1 more than 46.",
+  "a4c29ea553": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
+  "4893ae337f": "Smaller: count the top row of 5 first. Then count on to 10.",
+  "314a147f62": "Give the first step: say 3 for the red. Student counts on the yellow: 4, 5.",
+  "0d3f2c76fb": "Smaller: whole 4, one part 3 first. Then whole 8, one part 6.",
+  "2fd05fee4b": "Act it out: fill a ten frame with 6 red and 4 yellow. Point: the whole is 10, 6 is a part, 4 is a part.",
+  "03a2a4997f": "Smaller: a tower of 2 red and 3 green first: 2 and 3 make 5. Then the tower of 10.",
+  "2f1dfc9efc": "Act it out: student turns a real ten frame round. Ask, is it still 10? Then write both facts.",
+  "eae4609cd7": "Give the first step: the red is counted: 1. Student counts the yellow: 9.",
+  "e2d1adfb6a": "Smaller: 5 are red. How many empty? Then 2 are red.",
+  "5d5a1244ab": "Prerequisite first: point to the yellow. Ask, how many? None, that is 0. Then is it full?",
+  "2958fcbe75": "Act it out: 10 chairs, 5 students sit. Count the empty chairs.",
+  "a89f6c88af": "Give the first step: the red is counted: 9. Student counts the yellow: 1.",
+  "183906417f": "Smaller: a bar of 5 with 4 filled first. Then the bar of 10.",
+  "682f5f2c70": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "00ee4a6d47": "Prerequisite first: point to the red. Ask, how many? None, that is 0. Then count the yellow.",
+  "ab576072a4": "Smaller: the whole is 4, one part is 2 first. Then the whole is 10.",
+  "4db48afac9": "Give the fact: 6 and 4 make 10. Student puts 4 cubes beside the 6 to check.",
+  "3c1b0cf21c": "Act it out: share 10 cubes, 4 to Sam. Count the rest for Mo.",
+  "cb4daf9cf3": "Choice of 2: show a full frame and a frame with 1 gap. Ask, which is a bond to 10?",
+  "f40be54dae": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "691de04d72": "Partly done: 5 squares are red on frame 1. Student colors the rest yellow and says the bond."
+ }
+}

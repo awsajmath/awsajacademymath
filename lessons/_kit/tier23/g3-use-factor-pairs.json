@@ -1,0 +1,30 @@
+{
+ "slug": "g3-use-factor-pairs",
+ "lines": {
+  "233af6dca2": "Give the fact: 4 × 10 = 40 is written. Student takes away 4.",
+  "260e7a7dab": "Smaller: a factor pair of 6 first (2 × 3). Then 12.",
+  "d749eb120b": "Give the first step: 2 × 3 = 6 is written. Student does 6 × 4.",
+  "3aaf4f38aa": "Smaller: 6 + 8 = 14 first. Then 46 + 38.",
+  "e91cb27bc5": "Give the first step: 18 = 2 × ? is written. Student counts in 2s to 18.",
+  "52b9422285": "Smaller: 3 × 2 and 2 × 3 first with an array. Then 7 × 2.",
+  "1dd84a8494": "Smaller: 9 × 2 = 18 first. Then add 1 more 9.",
+  "b37bb7c9a8": "Smaller: split 4 into 2 × 2 first, 3 × 4 = 3 × 2 × 2. Then 7 × 6.",
+  "b62633e49b": "Give the split: 6 = 3 × 2 is written. Student does 7 × 3, then doubles.",
+  "f0b761803a": "Give the split: 16 = 8 × 2 is written. Student does 2 × 3, then 8 × 6.",
+  "9ba1028f02": "Give the split: 14 = 7 × 2 is written. Student does 2 × 6, then 7 × 12.",
+  "2015c63435": "Give the split: 6 = 3 × 2 is written. Student does 4 × 3, then doubles.",
+  "f901a5d88d": "Give the first step: 13 × 3 = 39 is written. Student doubles 39.",
+  "69a06696c5": "Choice of 2: ask, is 10 × 8 = 18 or 80? Then say true or false.",
+  "bb98dc24cf": "Smaller: 2 × 3 = 6 and 3 × 2 = 6 first. Ask, same answer? Then the 3 factors.",
+  "a1a2a7fd0c": "Give the split: 9 = 3 × 3 is written. Student does 7 × 3, then × 3.",
+  "c795f6e351": "Give the split: 16 = 8 × 2 is written. Student does 2 × 5, then 8 × 10.",
+  "2fb38218bb": "Fewer: write 1 way only, 6 × 2 first. Then try 2 × 3 first.",
+  "0f642378a5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d85bcca772": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f61166da3c": "Give the split: 12 = 2 × 6 is written. Student does 6 × 7, then doubles.",
+  "58dcd3288c": "Fewer: do 3 × ? = 18 only. Count in 3s to 18.",
+  "33778e830a": "Fewer: do 4 × ? = 32 only. Count in 4s to 32.",
+  "fa2f9dd9e1": "Give the first step: 15 × 2 = 30 is written. Student does 30 × 4.",
+  "a4ed75ecf1": "Smaller: 3 × 4 = b × 3 first. Ask, which factor is missing? Then the 3 factors."
+ }
+}

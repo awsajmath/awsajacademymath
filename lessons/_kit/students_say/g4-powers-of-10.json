@@ -1,0 +1,32 @@
+{
+ "slug": "g4-powers-of-10",
+ "scripts": {
+  "0289bf927a": "*Divide* undoes multiply. / 6 × 8 = 48. | 48 ÷ 6 = [8].",
+  "f58c805a8c": "I *count on* in 5s / from 7:15. | 7:15 to 7:45 is 30. / 7:45 to 7:50 is 5. / It is [35] minutes.",
+  "c7498f7e74": "*Perimeter* is all the way around. / A square has 4 equal sides. | 4 × 6 = [24]. / The perimeter is [24] cm.",
+  "bdd9dd64c3": "A square has / 4 *square corners*. | A square has / [4] right angles.",
+  "1f8f64a615": "*10 ones* make 1 ten. | [10] ones make 1 ten.",
+  "6ee5d6b421": "10 times the size: / the 6 moves to the *tens*. | 6 × 10 = [60].",
+  "6aed695a8e": "From the right: / ones, tens, *hundreds*, thousands. | The missing place / is [H], hundreds.",
+  "26d47fbad1": "10 of one place / make 1 of the *next place*. / 1 place left is 10 times. | 5,130 is [10] times / the size of 513.",
+  "acd8d30501": "Each digit moves / *1 place left*. / 0 holds the ones. | 513 × 10 = [5,130]. / 513 × 100 = [51,300].",
+  "425946705e": "Each row up / is *10 times the size*. | 6, [60], 600, [6,000]. / 6,000 is 1,000 times / the size of 6.",
+  "5b2c085b89": "100 times the size / is *2 places left*. / 0 holds the tens and ones. | 361 × 10 = 3,610. / 361 × 100 = [36,100].",
+  "b5102b75fc": "Each hundred / is *10 tens*. | 200 is [20] tens. / 1,000 is [100] tens.",
+  "2d4f800d18": "The digits moved / *1 place left*. | 430 is [10] times / the size of 43.",
+  "2e1c9a7546": "*One-tenth* the size / moves each digit / 1 place right. | One-tenth of 430 / is [43].",
+  "549d506a48": "× 10 twice / is *× 100*. / They multiply, they do not add. | 6 × 10 × 10 = [600], / not 120. / I circle [False].",
+  "2ca29e2ec5": "Each digit moves / *1 place left*. / 0 holds the ones. | 274 × 10 = [2,740].",
+  "966ebaf396": "Each digit moves / *1 place left*. / 0 holds the ones. | 58 × 10 = [580].",
+  "d13df577be": "Each digit moves / *1 place left*. / 0 holds the ones. | 1,306 × 10 = [13,060].",
+  "a425f75201": "Each hundred / is *10 tens*. / 2,000 is 20 hundreds. | 2,000 is [200] tens.",
+  "3bc1495e6b": "*One-tenth* the size / moves each digit / 1 place right. | 800 to 80, 30 to 3. / One-tenth of 830 / is [83].",
+  "c4fd69ec1f": "Each thousand / is *10 hundreds*. | 2,000 is [20] hundreds. / 5,200 is [52] hundreds.",
+  "ab9c0094b3": "*One-tenth* the size / moves each digit / 1 place right. | One-tenth of 7,200 / is [720].",
+  "816173904c": "100 times the size / is *2 places left*. | 35 × 100 = [3,500]. / I circle [b].",
+  "02de62894a": "The digit's *place* / gives its value. / The 5 in 3,452 is 50. | 10 times 50 is [500]. / The 5 is in the hundreds. / I circle [a], 2,561.",
+  "24d4b64541": "10 times the size / moves *1 place left*. / 18 is 10 more, not 10 times. | The answers are [80], / [150] and [1,200].",
+  "e8a5bf4cd6": "30 boxes of 100 / is *30 × 100*. / Digits move 2 places left. | 30 × 100 = [3,000]. / There are [3,000] pencils.",
+  "84108ab3b3": "× 10 twice / is *× 100*. / They multiply, they do not add. | 4 × 10 × 10 = [400]. / 4 × 20 = [80]."
+ }
+}

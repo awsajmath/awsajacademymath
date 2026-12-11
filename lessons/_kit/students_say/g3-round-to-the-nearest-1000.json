@@ -1,0 +1,32 @@
+{
+ "slug": "g3-round-to-the-nearest-1000",
+ "scripts": {
+  "a740341560": "*Multiply* is equal groups. / 8 groups of 5. | 8 × 5 = [40].",
+  "0d41808680": "100 dh make *QR 1*. | QR 2 is / [200] dirhams.",
+  "0985a3053a": "4 fourths make / *1 whole*. / 7 fourths is 4 fourths and 3. | 7 fourths is / [1] and [3] fourths.",
+  "4d07f4d62e": "I multiply *2 numbers first*, / then the third. | 2 × 3 = 6. / 6 × 4 = [24]. / 2 × 3 × 4 = [24].",
+  "c3f39063fc": "4 fourths make / *1 whole*. / 7 fourths is 4 fourths and 3. | 7 fourths is / [1] and [3] fourths.",
+  "7246b23197": "3 thousands and / *1 more thousand* / is 4 thousands. | 3,000 + 1,000 = [4,000].",
+  "892844c5e1": "583 is between / 500 and 600. / It is *after halfway*. | 583 rounds to [600].",
+  "5380d4179f": "4,823 has 4 thousands. / The *next thousand* is 5,000. | 4,823 is between / 4,000 and [5,000].",
+  "1a0a1c0fc5": "Halfway is *500*. / The hundreds digit / tells me the side. | 2,500 rounds to [3,000].",
+  "be7d55f827": "2,400 is between / 2,000 and 3,000. / It is *closer* to 2,000. | 2,400 rounds to [2,000].",
+  "af766231dc": "5,750 is between / 5,000 and 6,000. / It is *closer* to 6,000. | 5,750 rounds to [6,000].",
+  "93935d27d9": "I check the *hundreds digit*. / 3 is less than 5. | 4,351 rounds to [4,000].",
+  "a73b4a7c91": "7,800 is between / 7,000 and 8,000. / It is *closer* to 8,000. | 7,800 rounds to [8,000].",
+  "f3398a80e0": "I check the *hundreds digit*. / 6 is 5 or more. | 1,602 rounds to [2,000].",
+  "676b6c78ff": "3,500 to 4,499 / round to *4,000*. | I circle / [3,850] and [4,230].",
+  "06f3b45cd6": "6,432 is between / 6,000 and 7,000. / 4 hundreds is *less than 5*. | 6,432 rounds to [6,000]. / Tiny is [not correct].",
+  "b702dcb06e": "2,700 is between / 2,000 and 3,000. / It is *closer* to 3,000. | 2,700 rounds to [3,000].",
+  "12d9ba16c9": "I check the *hundreds digit*. / 5 or more rounds up. | 3,500 rounds to [4,000]. / 1,795 rounds to [2,000]. / 4,591 rounds to [5,000].",
+  "47865dcfe1": "To round up to 4,000, / the hundreds digit / is *5 or more*. | The digit can be / [5], [6], [7], [8] or [9].",
+  "c68ee1c4cb": "5,300 is between / 5,000 and 6,000. / It is *closer* to 5,000. | 5,300 rounds to [5,000].",
+  "261b4474ac": "10: check ones. / 100: check tens. / 1,000: check *hundreds*. | 2,904 rounds to / [2,900], [2,900] / and [3,000].",
+  "f227edb1c1": "9,200 is between / 9,000 and 10,000. / It is *closer* to 9,000. | 9,200 rounds to [9,000].",
+  "e9d32a871e": "I check the *hundreds digit*. / 2 is less than 5. | 3,260 rounds to [3,000].",
+  "1c74d69aaa": "8,500 to 9,499 / round to *9,000*. | I circle [8,600], / [8,590] and [9,105].",
+  "8e4efb1dc9": "10: check ones. / 100: check tens. / 1,000: check *hundreds*. | 2,463 rounds to / [2,460], [2,500] / and [2,000].",
+  "86ebe6261e": "2,500 to 3,499 / round to *3,000*. | I circle [2,500], / [2,950] and [3,499].",
+  "7df52d98fc": "100 dh make *QR 1*. / QR 2 is 2 groups of 100. | QR 2 is / [200] dirhams."
+ }
+}

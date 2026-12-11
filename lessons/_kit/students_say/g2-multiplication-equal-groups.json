@@ -1,0 +1,29 @@
+{
+ "slug": "g2-multiplication-equal-groups",
+ "scripts": {
+  "a62342d7ab": "*The digit's place* / gives its value. | 4 tens is 40. / 40 and 6 make [46].",
+  "fed4b5f465": "I add the tens, then the ones. / 13 ones is / *1 ten and 3 ones*. | 50 + 30 = [80]. / 7 + 6 = [13]. / 80 + 13 = [93].",
+  "740a512618": "The long hand on 6 / is *half past*: 30 minutes. | The short hand is past 10. / The time is [10:30].",
+  "37942812d4": "I count the *biggest coins* first, / then count on. | 25, 50, 60, 65. / It is [65] dirhams.",
+  "9992fae14d": "I touch each one *once*. | There are [6] / in the group.",
+  "22f909c7e3": "*Equal* means the same number / in every group. | 4, 4 and 3. / They are [not equal].",
+  "b36949cff1": "*Equal* means / the same. | Equal means [the same].",
+  "de5f09cd4b": "*Equal groups* have / the same number in each group. / I count each group. | There are [3] equal groups / of [5].",
+  "01ea56775e": "Every plate has 5. / They are *equal groups*. | [3] equal groups of [5]. / 5, 10, 15. / [15] altogether.",
+  "9b0a29550d": "Each die is / *a group of 4*. / I write one 4 for each die. | [5] equal groups of [4]. / 4, 8, 12, 16, 20. / [20] altogether.",
+  "50efb2a6a5": "I *count*, / I do not just look. / Color does not matter. | [A] and [C] / have equal groups.",
+  "054249efc4": "First: *how many groups*. / Then: how many in each. | 4 groups of 5: [middle]. / 4 groups of 4: [bottom]. / 5 groups of 4: [top].",
+  "ce092eeb75": "I *share* one at a time, / so every group / gets the same. | 3 equal groups / of [4].",
+  "10a8f8353b": "Each bag is / *a group of 3*. / I write one 3 for each bag. | [4] equal groups of [3]. / 3 + 3 + 3 + 3 / = [12].",
+  "694d6dd843": "The plates are / *the groups*. / Every plate has 3. | [4] equal groups of [3].",
+  "ecbdcecd87": "Each bag is / *one group*. / Every bag has 5. | [4] equal groups of [5].",
+  "578082b8e8": "I *share* one at a time, / so every group / gets the same. | [2] coins in each group.",
+  "cc4147cd3f": "Each plate is *empty*. / 5 groups of 0 / is 0. | There are [0] altogether. / I circle [a].",
+  "8e0d57a3e3": "*Equal groups* have / the same number in each group. | [3] in each group. / 3 + 3 + 3 + 3 / = [12] altogether.",
+  "c324ec2c1a": "I *count* each group. / Looking is not enough. | A is [equal]. / B is [not equal].",
+  "bd318d9e24": "First: *how many groups*. / Then: how many in each. | 3 groups of 4: [middle]. / 3 groups of 3: [bottom]. / 4 groups of 3: [top].",
+  "cf3194e807": "An array is made of / *equal groups*. / Each column is a group of 2. | 2 + 2 + 2 + 2 / = [8].",
+  "dfd4bf4819": "There are *still 5 groups*. / Each group gets 1 more. | 5 groups need [5] more. / 15 becomes [20].",
+  "3e963d17bb": "*Equal groups* need / the same number in each group. | A is [equal]: 5, 5, 5. / B is [not equal]: 4, 5, 4."
+ }
+}

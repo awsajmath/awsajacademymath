@@ -1,0 +1,30 @@
+{
+ "slug": "g2-years-months-and-days",
+ "scripts": {
+  "efc36137a1": "4 × 10 is / 4 *tens*. | 10, 20, 30, [40]. / 4 × 10 = [40].",
+  "c142496fb8": "The long hand / counts *minutes* in 5s. | The short hand is past [10]. / The long hand is on 8: [40]. / It is [10:40].",
+  "ab1a3dd985": "*Ones* from ones, / tens from tens. | 2 − 1 = [1]. / 7 − 3 = [4]. / 72 − 31 = [41].",
+  "98d04520ec": "*Half* is / 2 equal parts. | 4 and 4 make 8. / Half of 8 is [4].",
+  "183357ef9f": "The days come / in the *same order* / every week. | After Monday / comes [Tuesday].",
+  "6e524303a3": "*December* ends the year. / Then January starts again. | Before January / comes [December].",
+  "b279efaf36": "2 weeks is / *2 sevens*. | 7, [14]. / 2 × 7 = [14].",
+  "738dda8a6a": "A *year* is 12 months / or 365 days. / A *leap year* has 1 more. | A leap year has / [366] days.",
+  "f1581218fa": "1 week is / *7 days*. | 2 × 7 = [14]. / 2 weeks is [14] days.",
+  "72e87b466e": "Each month has / its *own number* of days. | April has [30] days.",
+  "0ba6191710": "1 week is *7 days*. / I change weeks to days. | 4 × 7 = [28]. / March has [31] days. / 28 is not 31: [No].",
+  "d2b0716e1f": "1 week is / *7 days*. | 7, 14, [21]. / 3 × 7 = [21]. / 3 weeks is [21] days.",
+  "46970255f9": "Each *column* / is a day of the week. | 7, 14, 21, 28. / There are [4] Mondays.",
+  "11636ec82f": "I change to / the *same unit*. / 1 week is 7 days. | 2 × 7 = [14]. / 2 weeks [=] 14 days.",
+  "a9e20a2c2d": "A *leap year* has / 1 extra day. | 365 + 1 = [366]. / It is [true].",
+  "3b26930cc2": "*12 months* / make 1 year. | 1 year has [12] months.",
+  "da40a4a1ee": "The months come / in the *same order*. | After June / comes [July].",
+  "04ad8a7081": "1 week is / *7 days*. | 7, 14, 21, [28]. / 4 × 7 = [28]. / 4 weeks is [28] days.",
+  "114f2dadef": "Each month has / its *own number* of days. | [April] and [June] / have 30 days.",
+  "2dc7e4113b": "1 week is / *7 days*. | 5 × 7 = [35]. / 35 days is [more] / than 30 days.",
+  "4b06ace4b9": "A *year* is 365 days. / A *leap year* has 1 more. | A year has [365] days. / A leap year has [366] days.",
+  "bcfb52dbb7": "I change to / the *same unit*. / No month has 35 days. | 5 × 7 = [35]. / 5 weeks [>] 1 month.",
+  "4ca85155a3": "Each *column* / is a day of the week. | 15 is under Tue. / June 15 is a [Tuesday].",
+  "7707da36ef": "A *leap year* has / 1 extra day. | 28 + 1 = [29]. / I circle [b].",
+  "a2bc407485": "1 week is *7 days*. / I change weeks to days. | 4 × 7 = [28]. / January has [31] days. / 31 is more than 28."
+ }
+}

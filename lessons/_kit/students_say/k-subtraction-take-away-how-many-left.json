@@ -1,0 +1,29 @@
+{
+ "slug": "k-subtraction-take-away-how-many-left",
+ "scripts": {
+  "fb8c5302ad": "The *last number* / tells how many. | There are [8] counters.",
+  "01dd45e234": "Both have *1 ten*. / 3 ones is less / than 6 ones. | [13] is less than 16.",
+  "66002ebeee": "After 39 / comes a *new ten*. | 38, 39, [40], 41.",
+  "78687afe30": "The 2 *parts* / make the whole. | 5 and [4] make 9.",
+  "f0035b00ac": "I count / only the ones *left*. | There are [4] left.",
+  "995a93e017": "The *last number* / tells how many. | There are [9] counters.",
+  "a6d99c8ea7": "+ is add. / − is *take away*. / = is equal to. | I circle [−].",
+  "f4eda0f862": "Start with the *whole*. / A part goes away. / The whole goes first. | First 4. Then 3 away. / 4 − 3 = [1].",
+  "d0e55f0678": "First 5. / Then 3 *flew away*. | 5 − 3 = [2]. / [2] birds are left.",
+  "1c6ad5371b": "Cross out 2. / Count the ones *left*. | 7 − 2 = [5].",
+  "6f85ed43df": "A full ten frame / is *10*. | 10 − 3 = [7].",
+  "3a3e0225b2": "*Equal* means / the same amount. / The answer can go first. | [2] = 6 − 4.",
+  "cdc09d2e86": "First 8. / Then 3 *got out*. | 8 − 3 = [5].",
+  "c77c8400bf": "3 and 2 make 5. / *5 were taken away*. | 7 − 5 = [2]. / [2] cookies are left.",
+  "97d15e0aa2": "The whole is 9. / *Take away* 4. | 9 − 4 = [5].",
+  "b6383dff7c": "Start with the *whole*: 10. / Cross out 4. | 10 − 4 = [6].",
+  "106a3f5ed4": "Cross out 2. / Count what is *left*. | 8 − 2 = [6].",
+  "8eadf3bda8": "The − sign means / *take away*. | 5 take away 4 / is [1]. / 5 − 4 = [1].",
+  "fda7e995a6": "Take away *all*: / none are left. | 4 − 4 = [0].",
+  "afa9fd406c": "*Equal* means / the same amount. | 7 take away 4 / is [3]. / [3] = 7 − 4.",
+  "90f77d21cf": "2 and 1 make 3. / *3 were taken away*. | 9 − 3 = [6]. / [6] balloons are left.",
+  "173a4dd571": "The *whole* goes first. / 7 is the whole. | 7 − 3 = [4]. / I circle [False].",
+  "f75aa81205": "The *whole* goes first. / 8 is the whole. | 8 − 3 = [5]. / I circle [No].",
+  "3765ad133a": "First 9. / Then 2 *fall down*. | 9 − 2 = [7]. / [7] apples are left."
+ }
+}

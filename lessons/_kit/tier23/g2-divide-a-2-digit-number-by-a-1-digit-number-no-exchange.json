@@ -1,0 +1,30 @@
+{
+ "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+ "lines": {
+  "4070649d75": "Smaller: 2 groups of 5 first (10). Then 3 groups of 5.",
+  "80e737c4f4": "Smaller: 2 groups of 10 first (20). Then 4 groups of 10.",
+  "ff291aec9a": "Prerequisite first: 4 and 6 make 10. So 4 tens and 6 tens make 10 tens.",
+  "f1f58aaad1": "Smaller: 4 tens and 6 ones first (46). Then add 3 hundreds: 346.",
+  "e7520faa1e": "Smaller: partition 23 first (20 and 3). Then 63.",
+  "dc84d539d0": "Act it out: 3 students share 6 counters, one at a time. Then say 6 ÷ 3.",
+  "feb5cb9fa1": "Give the fact: 6 ÷ 3 = 2 is written. Student says 6 tens ÷ 3.",
+  "b4bbe94d07": "Smaller: 33 ÷ 3 first (1 ten, 1 one each). Then 63 ÷ 3.",
+  "a39a9bc6a9": "Fewer: share the 3 tens only first. Then share the 9 ones.",
+  "3424a2a072": "Give the first step: 80 ÷ 4 = 20 is written. Student does 4 ÷ 4 and adds.",
+  "3839d9f6a4": "Smaller: 33 ÷ 3 first (11). Then 36 ÷ 3.",
+  "df2731af70": "Partly done: the tens are drawn. Student draws the 8 ones in 4 rows.",
+  "c9fcab1521": "Prerequisite first: half of 6 is 3, so half of 60 is 30. Then 6 ÷ 2.",
+  "9607078d7e": "Give the first step: 40 ÷ 4 = 10 is written. Student does 4 ÷ 4, then checks Tiny.",
+  "51891474be": "Choice of 2: show only a) and b). Ask, which one divides?",
+  "ccb89d4310": "Point: student covers 1 row and counts the tens, then the ones.",
+  "41a04b9dd4": "Give the first step: 60 ÷ 3 = 20 is written. Student does 9 ÷ 3 and adds.",
+  "4bc1b4f3ce": "Give the split: 96 is 90 and 6 is written. Student divides each part by 3.",
+  "bde87d7530": "Prerequisite first: Omar and 2 friends, how many children? Then 63 ÷ 3.",
+  "e5fcb14649": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3e94d638c1": "Give the split: 86 is 80 and 6 is written. Student halves each part.",
+  "b66eeb4598": "Fewer: do a) and c) only. Ask, which one is 11?",
+  "421f491055": "Smaller: 44 ÷ 4 first (11). Then 48 ÷ 4.",
+  "6d9f2cba8b": "Fewer: give 88 ÷ 4 = 22. Student finds 66 ÷ 3, then compares.",
+  "164d6fd3f6": "Choice of 2: point to the tens and the ones in 63. Ask, which do we share first?"
+ }
+}

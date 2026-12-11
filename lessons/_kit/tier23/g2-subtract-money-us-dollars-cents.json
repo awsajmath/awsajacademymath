@@ -1,0 +1,29 @@
+{
+ "slug": "g2-subtract-money-us-dollars-cents",
+ "lines": {
+  "b2f10148cf": "Prerequisite first: 9 − 3 = 6. Then say it as tens: 9 tens − 3 tens.",
+  "24b451bcbb": "Fewer: count the 2 coins only first (50, 60). Then say the riyals.",
+  "e525894265": "Give the first step: 35 to 40 is 5 is written. Student counts on 40 to 100.",
+  "88a60c4a91": "Smaller: 2 groups of 5 first (10). Then count on in 5s to 6 groups.",
+  "e58375e5a2": "Prerequisite first: 10 − 4 = 6. Then 100 − 40.",
+  "9cd0d3f98f": "Say it first: teacher says 1 riyal is 100 dirhams; student repeats, then writes 100.",
+  "e9b60f2987": "Prerequisite first: 7 − 3 = 4. Then say it in riyals.",
+  "263f7c6eac": "Prerequisite first: 5 − 1 = 4, so 50 − 10 = 40. Then say it in dirhams.",
+  "ade8f7607f": "Give the first step: the riyals, 5 − 2 = 3, are done. Student subtracts the dirhams.",
+  "60c8923c90": "Give the first step: the exchange is done, 5 riyals and 120 dirhams. Student subtracts.",
+  "cfceaecb06": "Prerequisite first: 65 + ? = 100. Then count on to 5 riyals.",
+  "62a238074a": "Give the first step: 8 riyals − 5 riyals = 3 riyals is written. Student takes away 75 dirhams.",
+  "f18e17b3ee": "Give the first step: the riyals, 4 − 2 = 2, are done. Student does 80 − 65.",
+  "620e61a141": "Give the first step: the exchange is done, 2 riyals and 150 dirhams. Student subtracts.",
+  "e709870ff1": "Give the first step: the riyals, 7 − 4 = 3, are done. Student subtracts the dirhams.",
+  "7fc35645fe": "Give the first step: 7 riyals 96 dirhams + 4 dirhams = 8 riyals is written. Student counts on 86.",
+  "8099676f20": "Fewer: do the book only, 10 riyals − 4 riyals 50 dirhams. Then the juice.",
+  "996a83b067": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6f7be5ce30": "Give the first step: Sara has 5 riyals and 75 dirhams is written. Student subtracts.",
+  "4dab1e3827": "Prerequisite first: 15 − 7 = 8. Then 85 − 37, the ones first.",
+  "6d1abea935": "Choice of 2: show only 1 riyal 90 dirhams and 2 riyals 10 dirhams. Do the exchange first.",
+  "e4974dd98f": "Prerequisite first: 1 riyal − 40 dirhams = 60 dirhams. Then 6 riyals − 2 riyals 40 dirhams.",
+  "c307d5a858": "Prerequisite first: 85 + ? = 100. Then say the difference in dirhams.",
+  "60c07d3fab": "Give the first step: the exchange is done, 3 riyals and 180 dirhams. Student subtracts."
+ }
+}

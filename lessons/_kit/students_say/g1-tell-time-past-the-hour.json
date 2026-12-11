@@ -1,0 +1,29 @@
+{
+ "slug": "g1-tell-time-past-the-hour",
+ "scripts": {
+  "0931fb1d4f": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "b19a59ebeb": "The long hand on 3 / means *quarter past*. / The short hand tells the hour. | It is quarter past [9].",
+  "9c57951d97": "A *half turn* / faces the other way. / 2 quarter turns make a half turn. | It is a [half turn].",
+  "e1820c7093": "I add *tens* / like ones. / 3 + 2 = 5. | 3 tens + 2 tens / = [5] tens / = [50].",
+  "3c2129bfb8": "The minute hand on 3 / means *quarter past*. | It is quarter past [6].",
+  "cdaac8424f": "I *count in 5s*. / 5 more each time. | 5, 10, 15, / [20], [25].",
+  "428110c7b5": "The *long hand* / is the minute hand. | The minute hand / is [long].",
+  "ec8cd048d4": "Each number is *5 minutes*. / 1 hour is 60 minutes. / I *count in 5s*. | The minute hand points to 4. / 5, 10, 15, 20. / It is [20] minutes past 10.",
+  "719213e68a": "Each number is *5 minutes*. / The minute hand on 1 / is 5 minutes, not 1. | It is [5] minutes / past [10].",
+  "4d9c32c0f9": "Each number is *5 minutes*. / I *count in 5s* / to the minute hand. | 5, 10, 15, 20. / It is [20] minutes / past [10].",
+  "3b6a370ac9": "Each number is *5 minutes*. / 25 minutes / is the 5. | 5, 10, 15, 20, 25. / I circle [A].",
+  "d8b6ca5f7c": "Each number is *5 minutes*. / I *count in 5s*. | 5, 10. / It is [10] minutes / past [7].",
+  "a57405980f": "Each number is *5 minutes*. / 20 minutes is the 4. | The long hand to [4]. / The short hand / just past [6].",
+  "a34fe532e3": "Each number is *5 minutes*. / The minute hand on 1 / is 5 minutes, not 1. | It is [false]. / It is [5] minutes / past [2].",
+  "cb1dbbd0a5": "Each number is *5 minutes*. / I *count in 5s*. | 5, 10. / It is [10] minutes / past [4].",
+  "5c010e0603": "Each number is *5 minutes*. / I *count in 5s* / to the minute hand. | 5, 10, 15, 20. / It is [20] minutes / past [11].",
+  "79cd3208c0": "Each number is *5 minutes*. / 10 minutes is 2 fives. / Not the number 10. | 5, 10. / The minute hand / must point to [2].",
+  "3108ca11aa": "Each number is *5 minutes*. / I *count in 5s*. | 5, 10, 15, 20. / It is [20] minutes / past [2].",
+  "e55089d4f6": "Each number is *5 minutes*. / I *count in 5s*. | 5, 10, 15, 20, 25. / It is [25] minutes / past [9].",
+  "8e205e0966": "Each number is *5 minutes*. / 5 minutes is the 1. | The long hand to [1]. / The short hand / just past [8].",
+  "18a6bd636c": "Each number is *5 minutes*. / The minute hand on 5 / is 25 minutes. | It is 25 minutes past 6. / I circle [a].",
+  "6bbf8c1038": "15 minutes past / is *quarter past*. / 2 answers are right. | 5, 10, 15. / I circle [a] and [b].",
+  "49d5e6a004": "30 minutes is / *half* of 60. / 30 minutes past is half past. | It is [the same] time.",
+  "9b0e03015d": "15 minutes past / is *quarter past*. | 15 minutes past 9 / is [quarter past 9]."
+ }
+}

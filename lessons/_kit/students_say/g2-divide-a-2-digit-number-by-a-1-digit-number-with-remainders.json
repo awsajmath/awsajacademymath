@@ -1,0 +1,30 @@
+{
+ "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+ "scripts": {
+  "620a642441": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, [20]. / 5 × 4 = [20].",
+  "82079c5adf": "*Half* means / 2 equal parts. | 8 + 8 = 16. / Half of 16 is [8].",
+  "79f9b68db0": "Tens with tens, / *ones with ones*. | 30 + 20 = [50]. / 5 + 4 = [9]. / 35 + 24 = [59].",
+  "b3ad566b77": "The hundreds are the same, / so the *tens* decide. | 4 tens is [less] / than 5 tens. / 345 [<] 354.",
+  "cd9efda40c": "Each group has 4. / I count the *groups*. | There are [5] groups. / 20 ÷ 4 = [5].",
+  "81b8f37f18": "*Divide* is sharing equally. / I count in 3s to 18. | 18 ÷ 3 = [6].",
+  "f88e7c7d5f": "*Count in 3s*. / Stop before 25. | 21, [24]. / [24] is just below 25.",
+  "a9e447f589": "The *remainder* is left over. / It cannot make a group. | 9 ÷ 4 = [2] r [1].",
+  "b96d3cb0d8": "The *remainder* is left over. / 1 cannot make a group of 4. | 2 groups of 4 / is 8, 1 left. / 9 ÷ 4 = [2] r [1].",
+  "f98f6a3b59": "8 jumps of 3 / land on 24. / 1 is the *remainder*. | 25 ÷ 3 = [8] r [1].",
+  "7554fb46d1": "I share the tens, / then the ones. / 3 is less than 4: *remainder*. | 1 ten, 1 one / in each row. / 47 ÷ 4 = [11] r [3].",
+  "c7ce64df33": "The *remainder* is / less than 5. | 3 groups of 5 is 15. / 17 ÷ 5 = [3] r [2].",
+  "28599630cf": "Jumps of 4 / to 20. / 2 is the *remainder*. | 4, 8, 12, 16, 20. / 22 ÷ 4 = [5] r [2].",
+  "b9aa54ac62": "8 is more than 5, / so it makes / *1 more group*. | Tiny is [false]. / 4 groups of 5 is 20. / 23 ÷ 5 = [4] r [3].",
+  "3dddcf61dd": "The *remainder* is / less than 4. / 5 makes another group. | [5] is not possible. / I circle [c].",
+  "8d01ab7251": "The *remainder* is / less than 3. | 4 groups of 3 is 12. / 14 ÷ 3 = [4] r [2].",
+  "94e1961705": "The *remainder* is / less than 5. | 5 groups of 5 is 25. / 26 ÷ 5 = [5] r [1].",
+  "ee8a12d30b": "6 is more than 4, / so it makes / *1 more group*. | Eva is [false]. / 8 groups of 4 is 32. / 34 ÷ 4 = [8] r [2].",
+  "5cd181d583": "The *remainder* is / less than 4. | 6 groups of 4 is 24. / 26 ÷ 4 = [6] r [2].",
+  "3f58103234": "The *remainder* is / less than 5. / 5 makes another group. | [No]. / 4 groups of 5 is 20. / 23 ÷ 5 = [4] r [3].",
+  "c8afa035d2": "The *remainder* is / less than 4. | 4 groups of 4 is 16. / 19 ÷ 4 = [4] r [3].",
+  "91d7e2c360": "6 jumps of 3 / land on 18. / 2 is the *remainder*. | 20 ÷ 3 = [6] r [2].",
+  "5063c2445e": "The *remainder* is / less than 4. | [1] and [3] / are possible. / 4 and 5 make another group.",
+  "3caa9e821a": "Groups of 3. / The *remainder* is left over. | 9 bags of 3 is 27. / 29 ÷ 3 = [9] r [2]. / [9] bags, [2] dates left.",
+  "876fa0ac82": "6 groups of 5 is 30. / Add the *remainder*, 2. | 30 + 2 = [32]. / [32] ÷ 5 = 6 r 2."
+ }
+}

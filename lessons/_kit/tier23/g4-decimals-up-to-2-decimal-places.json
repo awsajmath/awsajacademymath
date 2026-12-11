@@ -1,0 +1,29 @@
+{
+ "slug": "g4-decimals-up-to-2-decimal-places",
+ "lines": {
+  "61a89a3ba6": "Give the first step: 4 × 7 = 28 is written. Student doubles 28.",
+  "732482f70c": "Prerequisite first: 1 half and 1 fourth. Ask, which part is greater? Then 1 third and 1 fifth.",
+  "69c8dea503": "Give the split: 35 is 30 and 5 is written. Student does 30 × 4 and 5 × 4.",
+  "30c6f11785": "Prerequisite first: 106 − 8, exchanging through the zero. Then 406 − 258.",
+  "548fd3670f": "Smaller: a bar of 10 parts with 1 shaded first (1 tenth). Then 3 shaded.",
+  "3e2e37b877": "Choice of 2: 1 whole = 10 tenths or 100 tenths?",
+  "6f0884f2f7": "Smaller: 1 tenth = 0.1 first. Then 7 tenths.",
+  "ff0d394553": "Say it first: 10 tenths make 1 whole. 10 hundredths make 1 tenth.",
+  "ea27062274": "Smaller: 1 column and 2 squares first (0.12). Then 3 columns and 5 squares.",
+  "7ed447a6b2": "Smaller: 4 ones and 6 tenths first (4.6). Then 4 ones and 6 hundredths.",
+  "5fd6a8e2ce": "Smaller: 0.23 first: 2 tenths and 3 hundredths. Then 0.83.",
+  "ff5c5f195a": "Prerequisite first: 1 tenth = 10 hundredths. Then 8 tenths as 7 tenths and 10 hundredths.",
+  "331944ebf3": "Choice of 2: 7.2 or 7.02? Ask, which has 0 tenths?",
+  "9b598f5bc5": "Choice of 2: show only 0.53 and 0.35. Ask, which has 5 right after the point?",
+  "76c41e3fc1": "Partly done: 0. is written. Student writes the tenths, then the hundredths.",
+  "892a324b41": "Fewer: mark A (0.4) and B (0.53) only. Find the tenth first, then go a little past.",
+  "e49766f054": "Fewer: make the greatest number only. Put the greatest card in the ones first.",
+  "7b77858807": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0406b8e350": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "895e4380a9": "Smaller: 8 tenths first (8 columns). Then 8 squares only: 8 hundredths.",
+  "b1b357782d": "Fewer: do 3 tenths and 5 hundredths only. Write each digit in a chart.",
+  "87a012c6cf": "Fewer: do 14.8 only. Say the place of the 4.",
+  "f0d3220b31": "Fewer: do 0.5 = 0.50 only. Say 5 tenths is 50 hundredths.",
+  "9ec2a7d754": "Prerequisite first: name the place of each digit in 5.08. Then ask, is the 8 in the tenths?"
+ }
+}

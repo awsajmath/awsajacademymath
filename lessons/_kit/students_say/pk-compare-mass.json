@@ -1,0 +1,23 @@
+{
+ "slug": "pk-compare-mass",
+ "scripts": {
+  "e47893efee": "One number / for *each* dot. | 1, 2. / [2] dots.",
+  "a32be6db33": "*Same* means it looks / just like it. | It is [the duck].",
+  "5920e3fd68": "*Big* takes up / more space. | This ball / is [big].",
+  "d089051389": "*Fewer* means / not as many. | 4 and 2. / [2] fish is fewer.",
+  "401f5ca1b8": "*Bigger* takes up / more space. | The teddy / on the [right] / is bigger.",
+  "87c9dc4fb9": "*Heavy* is hard / to lift. | The suitcase is [heavy]. / The feather is [light].",
+  "0eddadaf44": "The *heavier* side / goes down. | The heavier side / goes [down].",
+  "ac1f3922e6": "*Heavier* pulls / my hand down. | The [bucket] / is heavier.",
+  "c55bb59b9f": "The *heavier* side / goes down. | The [bucket] / is heavier.",
+  "eb5b1ed6fb": "*Lighter* is easy / to lift. | The [letter] / is lighter.",
+  "080df73ab0": "The side that is *down* / is heavier. | The [bottle] / is heavier.",
+  "57eb5dbd37": "Big is *not always* heavy. | The [balloon] / is lighter.",
+  "c320e133ff": "I *test*. / I do not / just guess. | The [small box] / is heavier.",
+  "c548ecc8c2": "The side that is *down* / is heavier. | The [melon] / is heavier.",
+  "f5ce2dd776": "The side that is *up* / is lighter. | The [feather] / is lighter.",
+  "cff805a0b6": "Big is *not always* heavy. | The [key] / is heavier.",
+  "069c001536": "The *heavier* side / goes down. | The book / is [heavier] / than the pencil.",
+  "0a327574dc": "*Heavy* pulls / its side down. | I draw [a heavy thing] / on the low side."
+ }
+}

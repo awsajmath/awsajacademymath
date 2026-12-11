@@ -1,0 +1,30 @@
+{
+ "slug": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths",
+ "lines": {
+  "b53a2ef2d8": "Give the fact: 5 × 7 = 35 is written. Student adds 3 more sevens: 35 + 21.",
+  "27ea5ec39a": "Fewer: do 6 × 10 only. Say 6 ones become 6 tens. Then × 10 again.",
+  "93220ad83d": "Give the first step: the ones, 6 + 8 = 14, are done with the 1 ten written. Student adds the tens and hundreds.",
+  "31b1c1eabb": "Prerequisite first: 5 × 6 = 30. Then share 30 into 5 equal groups.",
+  "be2cea07b4": "Choice of 2: 23 over 10 or 23 over 100? Ask, how many equal parts in 1 whole?",
+  "31b35cd83b": "Point: student points to 1 column of the grid and counts the 10 small squares.",
+  "0b6283210d": "Prerequisite first: 3 + 4 = 7. Then say it in tenths.",
+  "6b1e3b98a0": "Say it first: student says 1 tenth = 10 hundredths. Then 3 tenths = 30 hundredths.",
+  "6abc0afe88": "Prerequisite first: 1 tenth = 10 hundredths, so 3 tenths = 30 hundredths. Then add 4 hundredths.",
+  "bf3100f78c": "Prerequisite first: 1 tenth = 10 hundredths, so 6 tenths = 60 hundredths. Then add 25 hundredths.",
+  "a663b3900b": "Point: student points to the tenths first, 7 tenths, and renames them as 70 hundredths. Then adds 4.",
+  "4ba7d960d9": "Prerequisite first: 1 tenth = 10 hundredths, so 2 tenths = 20 hundredths. Then add 5 hundredths.",
+  "52ec760ab6": "Prerequisite first: 1 tenth = 10 hundredths, so 5 tenths = 50 hundredths. Then add 32 hundredths.",
+  "ea9cc7884f": "Point: student points to the tenths first, 1 tenth, and renames it as 10 hundredths. Then adds 9.",
+  "afa06dabe1": "Prerequisite first: 3 tenths = 30 hundredths. Then add 4 hundredths and compare with Tiny.",
+  "2ba6df019d": "Prerequisite first: 1 tenth = 10 hundredths, so 1 tenths = 10 hundredths. Then add 6 hundredths.",
+  "325a98df79": "Prerequisite first: 1 tenth = 10 hundredths, so 8 tenths = 80 hundredths. Then add 11 hundredths.",
+  "05c206d870": "Fewer: add the tenths only first, 3 tenths + 2 tenths = 5 tenths. Then rename and add 7 hundredths.",
+  "461c730665": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2ae3e6a1b9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c334b9e14f": "Prerequisite first: 1 tenth = 10 hundredths, so 4 tenths = 40 hundredths. Then add 3 hundredths.",
+  "ed4bc154a1": "Smaller: 1 tenth = 10 hundredths, then 2 tenths, then 7 tenths. Count in 10s.",
+  "b6953631ef": "Point: student points to the tenths first, 6 tenths, and renames them as 60 hundredths. Then adds 15.",
+  "798bad411d": "Give the first step: 3 tenths = 30 hundredths is written. Student finds 30 + ? = 52.",
+  "bfcc8ac301": "Give the first step: 4 tenths = 40 hundredths is written. Student adds 35 hundredths."
+ }
+}

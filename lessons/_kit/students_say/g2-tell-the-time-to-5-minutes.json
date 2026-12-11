@@ -1,0 +1,29 @@
+{
+ "slug": "g2-tell-the-time-to-5-minutes",
+ "scripts": {
+  "e08b34ab7b": "*Multiply* is equal groups. / 8 groups of 5. | 8 × 5 = [40].",
+  "53a9f2ca39": "I start with / the *greatest* coin / and count on. | 50, 75, [85]. / There are [85] dirhams.",
+  "178380938b": "*Tens* add to tens. / *Ones* add to ones. | 30 + 20 = [50]. / 4 + 5 = [9]. / 34 + 25 = [59].",
+  "db45e1d4b2": "*Divide* is / sharing equally. / 2 equal groups. | 9 and 9 make 18. / 18 ÷ 2 = [9].",
+  "0341e559f6": "The minute hand / goes *once around*. / That is 1 hour. | 1 hour = [60] minutes.",
+  "4bfe9189e0": "*Multiply* is equal groups. / 7 groups of 5. | 7 × 5 = [35].",
+  "7136a95455": "*Quarter past*: / the minute hand / goes a fourth of the way. | The minute hand / points to [3].",
+  "1917fd6ab6": "Each number / is *5 minutes*. / 12 equal parts make 60. | The right side is [past]. / The left side is [to].",
+  "2729ea4a03": "Each number / is *5 minutes*. / Right side: past. | 2 × 5 = [10]. / It is [10] minutes past [2].",
+  "8ce7856758": "Left side: *to*. / I count the numbers / to the 12. | 5 × 5 = [25]. / It is [25] minutes to [5].",
+  "6a8307ea17": "Left side: *to*. / 2 numbers to the 12. | 2 × 5 = [10]. / It is [10] minutes to [9].",
+  "fa978cf469": "Each number / is *5 minutes*. / 40 is 8 fives. | The long hand / points to [8]. / Short hand [between 10 and 11].",
+  "3c949e83d3": "Each number / is *5 minutes*. / Right side: past. | 5 × 5 = [25]. / I circle [25 minutes past 3].",
+  "ba1c7ba5d4": "*Quarter to*: / the long hand on 9. / The short hand is nearly at 9. | Long hand on [9]. / Short hand [nearly at 9].",
+  "58d30deefc": "Each number / is *5 minutes*. / Right side: past. | 4 × 5 = [20]. / It is [20] minutes past [5].",
+  "adcdc9dab5": "Each number / is *5 minutes*. / Right side: past. | 1 × 5 = [5]. / It is [5] minutes past [11].",
+  "fe4ef46c0c": "Each number / is *5 minutes*. / 35 is 7 fives. | The long hand / points to [7]. / Short hand [between 7 and 8].",
+  "0ae23cc638": "The hand on 9 / is on the left: *to*. / 3 numbers to the 12. | 3 × 5 = [15]. / It is [15] minutes to [2], / [quarter to 2].",
+  "33f7d4121f": "The number 2 / means *2 fives*. | 2 × 5 = [10]. / It is [10] minutes past 5. / Tiny is [false].",
+  "e1c5bd9fa6": "20 minutes to: / I count back *4 numbers* / from the 12. | Long hand on [8]. / Short hand [nearly at 4].",
+  "c6890a0c7c": "50 + 10 = 60, / so both name / the *same time*. | 50 minutes past 5 / is 10 minutes to 6. / [Both] are correct.",
+  "34e95f118e": "Each number / is *5 minutes*. / 40 is 8 fives. | The long hand / points to [8]. / Short hand [between 10 and 11].",
+  "8d35d594ff": "30 minutes / is *6 jumps* of 5. / I start at 10 past 9. | It ends at / [40] minutes past 9, / [20] minutes to 10.",
+  "d13d92f622": "Each number / is *5 minutes*. / Right side: past. | 4 × 5 = [20]. / It is [20] minutes past [5]."
+ }
+}

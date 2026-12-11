@@ -1,0 +1,32 @@
+{
+ "slug": "k-understand-17-18-and-19",
+ "scripts": {
+  "93ba17ca3b": "I touch each apple *once*. / The last number is how many. | There are [8] apples.",
+  "14842fd905": "I count / each *side*. | A triangle / has [3] sides.",
+  "43472dea94": "The *heavier* side / goes down. | The [book] / is heavier.",
+  "e22b8d7370": "*Take away* 1 / is 1 less. | 6 − 1 = [5].",
+  "b3a119f554": "10 and some ones / is a *teen number*. | 1 full ten and 6 ones / is [16].",
+  "304a22d162": "No empty spaces / means *full*. / Full is 1 ten. | It is full. / I circle [Yes].",
+  "6f08bc93ab": "Each number / is *1 more*. | 10, 11, 12, [13].",
+  "df364bf55d": "A full frame / is *1 ten*. / The ones go next. | 17 is made up / of 1 full ten / and [7] ones.",
+  "fe62bb228a": "The full frame / is *1 ten*. / The 1 in 17 is the ten. | 17 is 1 ten / and [7] ones.",
+  "2c92a25c05": "The full frame is 10. / I *count on* the ones. | 11 to 18. / 1 ten and 8 ones / is [18].",
+  "a397774764": "The full frame / is *1 ten*. / The yellow are ones. | 19 is 1 ten / and [9] ones.",
+  "9a0188dc45": "The full frame / is *10*. / 7 more ones. | 10 + 7 = [17].",
+  "fe35a4064d": "10 red beads / are *1 ten*. / I count on the white. | 11 to 18. / There are [18].",
+  "7491802b4a": "1 full ten / and 9 ones. / *1 empty* space. | It is [19]. / I circle [c].",
+  "ffcc2d2cf2": "From 11 to 19, / each number comes *once*. | 17, [18], 19. / [18] is missing.",
+  "23010e24b5": "10 and some ones / is a *teen number*. | 18 is 1 ten / and [8] ones.",
+  "2d383d9053": "10 and some ones / is a *teen number*. | 19 is 1 ten / and [9] ones.",
+  "e8aea52e1a": "10 and some ones / is a *teen number*. | 17 is 1 ten / and [7] ones.",
+  "f48ea9b83b": "10 and some ones / is a *teen number*. | 19 is [1] ten / and [9] ones.",
+  "62675d845d": "The full frame is 10. / I *count on* the ones. | 11 to 17. / The number is [17].",
+  "8335014f07": "A frame has 10 spaces. / 9 ones, / so *1 space* is empty. | There is [1] / empty space.",
+  "4c7f5ea267": "The full frame / is *10*. / 9 more ones. | 10 + 9 = [19].",
+  "c227cf8f82": "A rod is *1 ten*. / A cube is 1 one. | 1 ten and 7 ones / is [17]. / I circle [b].",
+  "3e41233cfc": "The 1 is / the *ten*. / 1 ten and 8 ones. | Tiny is [false]. / It shows [18].",
+  "9e024642aa": "10 and some ones / is a *teen number*. | 1 ten and 8 ones / is [18].",
+  "9e89a14c46": "10 and 9 are / the *parts*. | 10 and 9 / make [19].",
+  "c6b852c3ee": "I fill / the *first frame*. / Then the ones. | [10] in the first frame. / [8] in the next. / 2 spaces are empty."
+ }
+}

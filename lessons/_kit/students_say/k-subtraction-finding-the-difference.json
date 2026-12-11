@@ -1,0 +1,28 @@
+{
+ "slug": "k-subtraction-finding-the-difference",
+ "scripts": {
+  "1078eeb146": "I touch each cube *once*. / The *last number* tells how many. | There are [6] cubes.",
+  "4c8f3a4501": "A circle is *round*. / It has no corners. | The circle is / [on the right].",
+  "4463136b6d": "Both have 1 ten. / I compare the *ones*. | 12 is [less] / than 17.",
+  "2f2f0a714b": "After 9 ones / comes a *new ten*. | 57, 58, 59, [60].",
+  "1619d08a61": "*Take away* makes it less. | 6 take away 2 / is [4].",
+  "658cda7466": "I line up the rows. / *No partner* means extra. | Row [B] has more.",
+  "1e81a2fc6b": "Start at 5. / *Count on* 3. | 6, 7, [8].",
+  "6d5442de0c": "I line up / one to one. / *No partner* is the difference. | The difference / between 5 and 3 / is [2].",
+  "cab7151c79": "I match *one to one*. / I count / the ones with no partner. | Fay has [2] more / than Mo.",
+  "fd2588fcd8": "I match *one to one*. / I count / the ones with no partner. | Ben has [4] fewer / than Jo.",
+  "05e80e6b9a": "The tall tower / has *extra* cubes. / That is the difference. | The difference is [3]. / 7 − 4 = [3].",
+  "b2f853a383": "I match 4 to 4. / The extras are / the *difference*. | 11 − 4 = [7]. / I circle [True].",
+  "8bb8addd8e": "Tiny has *more*, / so Kay has fewer. | 6 − 2 = [4]. / Kay has [4] marbles.",
+  "7739ef177b": "I match *one to one*. / I count / the ones with no partner. | B has [2] more.",
+  "52735779f4": "I match *one to one*. / I count / A's balls with no partner. | B has [2] fewer.",
+  "621661e4aa": "I match 5 to 5. / The extras are / the *difference*. | 9 − 5 = [4]. / I circle [a) 4].",
+  "4e32e5e7bd": "I match *one to one*. / I count the extra cars. | 9 − 5 = [4]. / Ali has [4] more.",
+  "d8b37e6f8a": "The tall tower / has *extra* cubes. | The difference / between 6 and 3 / is [3].",
+  "a60343a46c": "I match 7 to 7. / The extras are / the *difference*. | 10 − 7 = [3].",
+  "64ea55a3ab": "I match 12 to 12. / I count the crayons / with *no partner*. | The difference / between 15 and 12 / is [3].",
+  "7a461dcfd9": "Tiny has *more*, / so Kay has fewer. | 12 − 4 = [8]. / Kay has [8] marbles.",
+  "52d060e5b1": "I match 3 to 3. / The extras are / the *difference*. | 8 − 3 = [5]. / I circle [True].",
+  "d84bb4c720": "The *difference* is / the extra cubes, / not 6 + 10. | 10 − 6 = [4], not 16. / I circle [False]."
+ }
+}

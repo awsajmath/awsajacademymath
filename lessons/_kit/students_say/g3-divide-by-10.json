@@ -1,0 +1,29 @@
+{
+ "slug": "g3-divide-by-10",
+ "scripts": {
+  "763d827349": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 13 − 7 = [6]. / 83 − 47 = [36].",
+  "67493c15b0": "*Half* means / 2 equal parts. | Half of 18 / is [9]. / 9 + 9 = 18.",
+  "94a0c9dbe2": "I count each side / *once*. | A hexagon has / [6] sides.",
+  "5a88ec276a": "1 *meter* is / 100 centimeters. | 1 m = [100] cm.",
+  "b051139973": "10 tens make / *1 hundred*. | 100 = [10] tens.",
+  "4b5c437ab2": "*Multiply* is equal groups. / 4 groups of 10. | 4 × 10 = [40].",
+  "8ba14f1f42": "I count the *tens* / in 40. | 40 = [4] tens.",
+  "3769a5e415": "÷ 10 asks: / how many *tens*? / Digits move 1 place right. | 350 is [35] tens. / 350 ÷ 10 = [35].",
+  "0f0143a652": "1 hundred is 10 tens. / I *exchange* each hundred. | 2 hundreds = [20] tens. / 20 + 2 = [22] tens. / 220 ÷ 10 = [22].",
+  "490eb1d002": "÷ 10: every digit / moves *1 place right*. | 350 ÷ 10 = [35].",
+  "7d994f5532": "I count the / *rows of 10*. | There are [7] rows. / 70 ÷ 10 = [7].",
+  "8e59697356": "I *exchange* the hundred / for 10 tens. | 10 + 5 = [15] tens. / 150 ÷ 10 = [15].",
+  "2b75971153": "*Every digit* moves / 1 place right. | 250 ÷ 10 = [25], / not 205. / Tiny is [not correct].",
+  "c2425f6c60": "Bags of 10: / I count the *tens*. | 130 is [13] tens. / 130 ÷ 10 = [13]. / [13] bags.",
+  "0ad483cb17": "I count the *tens* / in 30. | 30 ÷ 10 = [3].",
+  "e63c1c155b": "*Every digit* moves / 1 place right. | 410 ÷ 10 = [41].",
+  "c87a632654": "QR 1 is 100 dh. / Each coin is *10 dh*. | QR 3 and 40 dh / is [340] dh. / 340 ÷ 10 = [34] coins.",
+  "545f600199": "÷ 10: I count / the *tens*. | 480 ÷ 10 = [48]. / 840 ÷ 10 = [84].",
+  "0b66d4bd3e": "Multiply *undoes* divide. | 36 × 10 = [360]. / [360] ÷ 10 = 36.",
+  "cb41368df3": "I count the / *rows of 10*. | There are [5] rows. / 50 ÷ 10 = [5].",
+  "5a76c588fd": "1 hundred is 10 tens. / I *exchange* the hundreds. | 2 hundreds = [20] tens. / 20 + 3 = [23] tens. / 230 ÷ 10 = [23].",
+  "3e233c0efa": "Same digits, / *different places*. | 270 ÷ 10 = [27]. / 720 ÷ 10 = [72].",
+  "ea9c57c8f1": "Multiply *undoes* divide. | 52 × 10 = [520]. / 9 × 10 = [90].",
+  "029a13e12b": "First ÷ 10, / then *÷ 3*. | 360 ÷ 10 = [36]. / 36 ÷ 3 = [12]."
+ }
+}

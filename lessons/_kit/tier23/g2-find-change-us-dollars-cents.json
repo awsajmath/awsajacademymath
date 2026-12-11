@@ -1,0 +1,29 @@
+{
+ "slug": "g2-find-change-us-dollars-cents",
+ "lines": {
+  "adcde96946": "Prerequisite first: 10 − 4 = 6. Then say it as tens: 10 tens − 4 tens.",
+  "95697dfbb1": "Prerequisite first: 5 and 5 make 10. Then 5 tens and 5 tens make 10 tens.",
+  "9232ea1001": "Smaller: compare 12 and 21 first. Then 512 and 521.",
+  "1dece9d687": "Smaller: 2 × 10 first, counting 10, 20. Then 5 × 10.",
+  "fbe0e638ad": "Prerequisite first: 5 and 5 make 10. Then 65 to 70 is 5, 70 to 100 is 30.",
+  "61f50564cd": "Prerequisite first: 4 and 6 make 10. Then QR 10 − QR 4.",
+  "9097ff9b12": "Smaller: count 50 and 25 first (75). Then add 10, then 5.",
+  "76e8fc3a83": "Act it out: buy a bag for QR 6 with QR 10. Count up 7, 8, 9, 10. Say: my change is QR 4.",
+  "5758dbf6ef": "Prerequisite first: 6 and 4 make 10. Then the change from QR 10 for QR 6.",
+  "5d048cde25": "Give the first step: 60 dh + 40 dh = QR 3 is written. Student counts QR 3 to QR 5.",
+  "4b5b48d0a6": "Prerequisite first: 2 and 8 make 10. Then the change from QR 10 for QR 2.",
+  "c912e9f0ad": "Smaller: change from QR 9 for QR 8 and 50 dh first (50 dh). Then from QR 10.",
+  "d31d62e1e9": "Prerequisite first: 25 and 75 make 100. Then ask, QR 5 and 25 dh + 75 dh = QR 6?",
+  "c3d747216b": "Give the first step: QR 3 and 40 dh to QR 4 is 60 dh is written. Student counts on to QR 5.",
+  "fdac9c0a85": "Prerequisite first: 4 and 6 make 10. Then the change from QR 10 for QR 4.",
+  "31f3e5be99": "Prerequisite first: 7 and 3 make 10, so 70 and 30 make 100. Then 100 − 70.",
+  "d5b28d9dae": "Prerequisite first: 100 as 9 tens and 10 ones. Then 10 − 5 and 9 − 3.",
+  "abbf60a149": "Prerequisite first: 75 and 25 make 100. Then count QR 9 to QR 10.",
+  "b15a4f6d07": "Choice of 2: show only QR 1 and 40 dh and QR 2 and 40 dh. Count up 60 dh to QR 4 first.",
+  "d414be5ab1": "Give the first step: QR 4 and 25 dh to QR 5 is 75 dh is written. Student counts on to QR 9.",
+  "9d3cf21dec": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c5da5c508b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "587fea4039": "Give the first step: QR 2 and 50 dh to QR 3 is 50 dh is written. Student counts on to QR 5.",
+  "edcf3946ba": "Fewer: find the total only, QR 6 and 45 dh. Then count up to QR 10."
+ }
+}

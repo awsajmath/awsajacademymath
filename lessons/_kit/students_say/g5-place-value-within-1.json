@@ -1,0 +1,28 @@
+{
+ "slug": "g5-place-value-within-1",
+ "scripts": {
+  "c7edbb879b": "7 × 8 is / 5 eights and *2 eights*. | 40 + 16 = [56]. / 7 × 8 = [56].",
+  "b93a68685c": "I share *each place*. / 3 tens ÷ 6 = 0, / so I write 0. | 42 ÷ 6 = 7. / 36 ÷ 6 = 6. / 4,236 ÷ 6 = [706].",
+  "bcafc498da": "Halfway is 3,500,000. / 3,748,215 is *past halfway*. | 3,748,215 rounds / to [4,000,000].",
+  "460855ad28": "3 tenths and 4 tenths / make *7 tenths*. | 0.3 + 0.4 = [0.7].",
+  "6b0bc40189": "10 of a place / make *1 of the place* / to its left. | 10 tenths = [1] one.",
+  "183206aba6": "The digit's place / gives its *value*. | 0.5 = [5] tenths.",
+  "716093c9d5": "The digit's place / gives its *value*. | 0.34 = 3 tenths / and [4] hundredths.",
+  "5522990f06": "10 of a place / make *1 of the place* / to its left. | [10] tenths = 1 one. / [10] hundredths = 1 tenth.",
+  "a7189ce433": "Each counter is worth / its *column*. | [0] ones, [3] tenths, / [5] hundredths, [2] thousandths. / The number is [0.352].",
+  "78d7504138": "10 counters make / *1 counter* to the left. | 10 thousandths = [1] hundredth. / 10 hundredths = [1] tenth. / 10 tenths = [1] one.",
+  "fd7dbf0fe6": "No tenths, / so I write *0* / in the tenths. | 0 ones, 0 tenths, / 6 hundredths, 3 thousandths. / The number is [0.063].",
+  "5dd9a8ea64": "The digit's place / gives its *value*. | 0.381 = [0.3] / + [0.08] / + [0.001].",
+  "bd7eeace8f": "1 digit / in each *column*. | 0.208 is [0] ones, [2] tenths, / [0] hundredths, / [8] thousandths.",
+  "28e4895fea": "Each counter is worth / its *column*. | 2 tenths, 5 hundredths, / 7 thousandths. / The number is [0.257].",
+  "2803427993": "No hundredths, / so I write *0* / in the hundredths. | 7 tenths, [0] hundredths, / 4 thousandths. / The number is [0.704].",
+  "a3a255ab5d": "The digit's place / gives its *value*. | 0.648 = 0.6 + [0.04] + 0.008. / 0.405 = [0.4] + 0.005.",
+  "ddde55d914": "Less than 1 means *0 ones*. / The smallest digit / goes in the greatest place. | 3, then 5, then 8. / The number is [0.358].",
+  "67d8fe5e51": "Each counter is worth / its *column*. | 4 tenths, 6 hundredths, / 3 thousandths. / The number is [0.463].",
+  "fe1938c92e": "The digit's place / gives its *value*. | 0.573 = [0.5] / + [0.07] / + [0.003].",
+  "787aa10ecb": "The digit's place / gives its *value*. | In 0.392, the 9 / is [9 hundredths], / [0.09].",
+  "aba829cd8e": "I look at / the *hundredths* column. | 0.135 and 0.03 / have 3 hundredths. / I circle [a] and [b].",
+  "aeaa842008": "The digit's place / gives its *value*. | 0.07 = 7 tenths: [false]. / 10 thousandths = 1 hundredth: [true]. / 0.4 = 0.400: [true].",
+  "866ec6bd0c": "I compare / the *same place*. | 0.1 = [10] hundredths. / 0.07 = [7] hundredths. / [0.1] is greater."
+ }
+}

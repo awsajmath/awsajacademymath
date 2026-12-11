@@ -1,0 +1,33 @@
+{
+ "slug": "g1-divide-by-2",
+ "scripts": {
+  "e9b9b477f4": "*Multiply* is / equal groups. | 2, 4, 6, 8, 10. / 5 × 2 = [10].",
+  "3ccfd5f2c9": "Count in 2s / is *2 more* each time. | 2, 4, 6, [8], / 10, [12].",
+  "4620d0886b": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "86fc95e7f5": "Add *tens*: / the ones stay 3. | 4 tens + 2 tens / = [6] tens. / 43 + 20 = [63].",
+  "a8f44c78ee": "Count in 2s / is *2 more* each time. | 0, 2, 4, [6].",
+  "60d5b276d6": "*Multiply* is / equal groups. | 6 groups of 2. / 6 × 2 = [12].",
+  "640dab0cb2": "*Equal groups* / have the same number. | Each ring has 2. / Groups of 2: [Yes].",
+  "13b34d5b60": "*Divide* is / sharing equally. / Groups of 2 or 2 groups. | 8 ÷ 2 = [4]. / 4 groups of 2, / or 2 groups of 4.",
+  "14efe4c18c": "*Divide* by 2 asks: / how many groups of 2? | [4] groups of 2. / 8 ÷ 2 = [4] bags.",
+  "a91e91b547": "*Divide* is / sharing equally. | 6 shared by 2 / is [3] each. / 6 ÷ 2 = [3].",
+  "99b446ee04": "Each jump is / *1 group of 2*. | [6] jumps of 2 / make 12. / 12 ÷ 2 = [6].",
+  "815760fd96": "*Divide* by 2 asks: / how many groups of 2? | [7] groups of 2. / 14 ÷ 2 = [7].",
+  "d04f26d45d": "*Divide undoes multiply*. | 2 × 5 = [10], / so 10 ÷ 2 = [5].",
+  "11ba134e4e": "*Divide* by 2 asks: / how many groups of 2? | [6] groups of 2. / 12 ÷ 2 = [6].",
+  "5770c0bb85": "*Divide undoes multiply*. | 8 × 2 = [16], / so 16 ÷ 2 = [8].",
+  "118ac27f40": "*Divide undoes multiply*. | 9 × 2 = 18, / so 18 ÷ 2 = [9]. / I circle [Yes].",
+  "99baa5512d": "I use / a *2 times fact*. | [8] × 2 = 16, / so 16 ÷ 2 = [8].",
+  "c9709c69f5": "*Divide* is / sharing equally. | 10 shared by 2 / is [5] each. / 10 ÷ 2 = [5].",
+  "8bb14e1de6": "*Divide undoes multiply*. | [3] × 2 = 6, / so 6 ÷ 2 = [3].",
+  "441246ce30": "Each jump is / *1 group of 2*. | [9] jumps of 2 / make 18. / 18 ÷ 2 = [9].",
+  "d812ba9dca": "I check with / a *2 times fact*. | 10 ÷ 2 = 5: [True]. / 14 ÷ 2 = [7]: [False]. / 20 ÷ 2 = 10: [True].",
+  "4333df6812": "*2 steps*: / add, then divide. | 10 + 6 = [16]. / 16 ÷ 2 = [8] pairs.",
+  "18dec9e57b": "*Divide* is / sharing equally. | [5] in each group. / It is [sharing].",
+  "2e102362c5": "*Divide* by 2 asks: / how many groups of 2? | [4] groups of 2. / 8 ÷ 2 = [4] bags.",
+  "42c123b820": "*Divide* is / sharing equally. | 6 shared by 2 / is [3] each. / 6 ÷ 2 = [3].",
+  "003b27ff3b": "Each jump is / *1 group of 2*. | [6] jumps of 2 / make 12. / 12 ÷ 2 = [6].",
+  "e380199ee7": "*Divide* by 2 asks: / how many groups of 2? | [6] groups of 2. / 12 ÷ 2 = [6].",
+  "7744834e92": "*Divide* is / sharing equally. | [5] in each group. / 10 ÷ 2 = [5]. / It is [sharing]."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "g1-estimate-numbers-on-a-number-line",
+ "scripts": {
+  "e76b21c8f2": "6 and 4 *make 10*. | 10 − 6 = [4].",
+  "7aa7d98be7": "A *corner* is where / 2 sides meet. | A square has / [4] corners.",
+  "13800a9dc6": "Long hand on 6 / means *half past*. | It is half past [7].",
+  "8b5d63f292": "A rod is *1 ten*. / Count tens, then ones. | 2 tens and 6 ones / is [26].",
+  "b71192d1b7": "*Closer to* means / fewer jumps away. | 9 is closer / to [10].",
+  "7951b3a6c9": "*Halfway* is / the middle. | Halfway between 0 and 10 / is [5].",
+  "52f258c7ab": "I count / in *10s*. | 10, 20, 30. / The arrow is on [30].",
+  "e5566c7e39": "Find the two 10s. / Find *halfway*. / Which 10 is closer? | 38 is past halfway. / It is closer to [40].",
+  "f3d73d1193": "45 is between / 40 and 50. / It is *halfway*. | 45 goes in the [middle] / of 40 and 50.",
+  "2af06f8718": "Find the two 10s. / Is it past *halfway*? | It is between [50] and [60]. / It is about [58].",
+  "3e0640d147": "Halfway is 75. / The arrow is before it, / *closer to* 70. | It is about [72].",
+  "86b15636f2": "The arrow is past *halfway*. / It is closer to 30. | [Amir] is right.",
+  "b815ae10e0": "Find the two 10s. / Which 10 / is *closer*? | 43 is just past [40]. / 97 is close to [100]. / 61 is just past [60].",
+  "425a6b44c7": "The line starts at 30 / and ends at 40. / Find *halfway*. | It is about [35].",
+  "4292cd0bc4": "The arrow is / *halfway* / between 20 and 30. | It is about [25]. / I circle [False].",
+  "8ccab43198": "*Halfway* is 5. / The arrow is past 5, / close to 10. | It is about [8].",
+  "bb82a90a6b": "Halfway is 55. / The arrow is before it, / *closer to* 50. | It is about [52].",
+  "8dedb22ad3": "Halfway is 85. / The arrow is past it, / *closer to* 90. | It is about [87].",
+  "d93c859b63": "65 is between / 60 and 70. / It is *halfway*. | The arrow goes in the [middle] / of 60 and 70.",
+  "f457db092f": "A 5 number / is *halfway* / between two 10s. | 15, 55 and 95 / go in the [middle].",
+  "ae2c6f5f8b": "Past *halfway* / is closer / to the next 10. | 38 is closer to [40]. / 62 is closer to [60].",
+  "648cae8bee": "Halfway is 35. / The arrow is before it, / *closer to* 30. | It is about [33].",
+  "c9a78cb258": "Find the two 10s / for each *number*. | 36 is [C]. / 63 is [A]. / 84 is [B].",
+  "a2f992b08b": "The paint covers / numbers *between* 40 and 60. | It could be [45] / or [52].",
+  "892638bb98": "57 is just past *halfway* / between 50 and 60. | Both are good. / I circle [Yes].",
+  "962634a6cf": "Find the two 10s. / Which 10 / is *closer*? | 23 is just past [20]. / 31 is just past [30]. / 98 is close to [100]."
+ }
+}
