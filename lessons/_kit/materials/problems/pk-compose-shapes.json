@@ -1,9 +1,27 @@
 {
  "slug": "pk-compose-shapes",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "1 counter",
-  "Warm-up 2": "10 counters, 1 ten frame",
-  "Warm-up 3": "9 counters",
-  "Check 6": "1 square tile"
- }
+  "Warm-up 1": "6 counters",
+  "Warm-up 2": "5 counters, 1 five frame",
+  "Warm-up 3": "16 counters",
+  "Warm-up 4": "1 ball",
+  "Check 5": "3 triangle pattern blocks",
+  "Check 6": "1 square tile cut into 2 triangles, 1 circle tile, 1 triangle tile, 1 rectangle tile",
+  "I Do (slide 7)": "1 trapezoid pattern block, 1 triangle pattern block",
+  "I Do (slide 8)": "2 triangle pattern blocks, 1 rhombus pattern block",
+  "We Do (slide 9)": "4 triangle pattern blocks",
+  "We Do (slide 10)": "1 hexagon pattern block, 3 triangle pattern blocks",
+  "We Do (slide 11)": "1 hexagon pattern block, 2 trapezoid pattern blocks",
+  "We Do (slide 12)": "2 hexagon pattern blocks, 3 rhombus pattern blocks, 6 triangle pattern blocks",
+  "You Do (slide 13)": "2 triangle pattern blocks, 1 rhombus pattern block",
+  "You Do (slide 14)": "1 trapezoid pattern block, 1 rhombus pattern block, 1 triangle pattern block",
+  "1 · ★": "2 triangle pattern blocks, 1 rhombus pattern block",
+  "2 · ★★": "1 trapezoid pattern block, 1 rhombus pattern block, 1 triangle pattern block",
+  "Exit 1": "1 trapezoid pattern block, 1 rhombus pattern block, 4 triangle pattern blocks",
+  "You Do (slide 17)": "1 hexagon pattern block, 6 triangle pattern blocks",
+  "You Do (slide 18)": "4 triangle pattern blocks"
+ },
+ "none": [],
+ "guessed": []
 }

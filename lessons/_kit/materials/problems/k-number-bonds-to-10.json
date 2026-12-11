@@ -1,9 +1,11 @@
 {
  "slug": "k-number-bonds-to-10",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "6 counters",
   "Warm-up 2": "29 linking cubes",
-  "Warm-up 3": "40 straws",
+  "Warm-up 3": "47 straws (4 bundles of 10 and 7)",
+  "Warm-up 4": "3 2D shapes (triangle, circle, square)",
   "Check 5": "10 counters, 1 ten frame",
   "Check 6": "5 counters, 1 ten frame",
   "Check 7": "8 counters, 1 part-whole mat",
@@ -12,6 +14,7 @@
   "We Do (slide 9)": "10 counters, 1 ten frame",
   "We Do (slide 10)": "10 counters, 1 ten frame",
   "We Do (slide 11)": "10 counters, 1 ten frame",
+  "We Do (slide 12)": "10 chairs",
   "You Do (slide 13)": "10 counters, 1 ten frame",
   "You Do (slide 14)": "10 counters, 1 ten frame",
   "1 · ★": "10 counters, 1 ten frame",
@@ -19,11 +22,14 @@
   "Exit 1": "10 counters, 1 ten frame",
   "You Do (slide 17)": "10 counters, 1 ten frame",
   "You Do (slide 18)": "10 counters, 1 ten frame",
-  "You Do (slide 19)": "10 base 10 rods, 6 base 10 unit cubes",
+  "You Do (slide 19)": "1 base 10 rod, 10 base 10 unit cubes",
   "You Do (slide 20)": "10 counters",
   "You Do (slide 21)": "10 counters, 1 ten frame",
   "You Do (slide 22)": "10 counters, 1 ten frame",
+  "You Do (slide 23)": "10 chairs",
   "You Do (slide 24)": "10 counters, 1 ten frame",
   "You Do (slide 25)": "10 counters, 1 ten frame"
- }
+ },
+ "none": [],
+ "guessed": []
 }

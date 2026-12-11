@@ -1,10 +1,11 @@
 {
  "slug": "g3-convert-between-analogue-and-digital-times",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "48 counters",
   "Warm-up 2": "14 linking cubes",
   "Warm-up 3": "3 base 10 flats, 7 base 10 rods, 5 base 10 unit cubes",
-  "Warm-up 4": "7 base 10 flats, 5 base 10 rods, 8 base 10 unit cubes",
+  "Warm-up 4": "7 base 10 flats, 10 base 10 rods, 16 base 10 unit cubes",
   "Check 5": "1 clock",
   "Check 7": "1 clock",
   "I Do (slide 7)": "1 clock",
@@ -30,5 +31,9 @@
   "You Do (slide 22)": "1 clock",
   "You Do (slide 23)": "1 clock",
   "You Do (slide 24)": "1 clock"
- }
+ },
+ "none": [
+  "Check 6"
+ ],
+ "guessed": []
 }

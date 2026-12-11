@@ -1,11 +1,14 @@
 {
  "slug": "g4-subtract-from-a-mixed-number",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "54 counters",
   "Warm-up 2": "42 counters",
   "Warm-up 3": "4 straws, 1 ruler",
-  "Warm-up 4": "7 base 10 flats, 2 base 10 rods, 3 base 10 unit cubes",
+  "Warm-up 4": "7 base 10 flats, 11 base 10 rods, 13 base 10 unit cubes",
   "Check 5": "1 set of fraction strips",
+  "Check 6": "1 set of fraction strips",
+  "Check 7": "1 set of fraction strips",
   "I Do (slide 7)": "1 set of fraction strips",
   "I Do (slide 8)": "1 set of fraction strips",
   "I Do (slide 9)": "1 set of fraction strips",
@@ -15,14 +18,19 @@
   "We Do (slide 13)": "1 set of fraction strips",
   "You Do (slide 14)": "1 set of fraction strips",
   "You Do (slide 15)": "1 set of fraction strips",
+  "You Do (slide 16)": "1 set of fraction strips",
   "1 · ★": "1 set of fraction strips",
   "2 · ★★": "1 set of fraction strips",
+  "3 · ★★★": "1 set of fraction strips",
   "Exit 1": "1 set of fraction strips",
   "Exit 2": "1 set of fraction strips",
   "You Do (slide 19)": "1 set of fraction strips",
   "You Do (slide 20)": "1 set of fraction strips",
   "You Do (slide 21)": "1 set of fraction strips",
   "You Do (slide 22)": "1 set of fraction strips",
-  "You Do (slide 23)": "1 set of fraction strips, 1 set of weights per group, 2 jugs or containers per group"
- }
+  "You Do (slide 23)": "1 set of fraction strips",
+  "You Do (slide 24)": "1 set of fraction strips"
+ },
+ "none": [],
+ "guessed": []
 }

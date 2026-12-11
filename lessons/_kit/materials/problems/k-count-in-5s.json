@@ -1,7 +1,9 @@
 {
  "slug": "k-count-in-5s",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "8 linking cubes",
+  "Warm-up 2": "1 circle, 1 triangle, 1 square",
   "Warm-up 3": "30 linking cubes",
   "Warm-up 4": "4 base 10 rods",
   "Check 6": "3 base 10 rods",
@@ -22,8 +24,12 @@
   "You Do (slide 18)": "15 linking cubes",
   "You Do (slide 19)": "50 linking cubes",
   "You Do (slide 20)": "35 linking cubes",
-  "You Do (slide 21)": "1 counter",
+  "You Do (slide 21)": "1 number square (1 to 30), 1 counter",
   "You Do (slide 22)": "25 linking cubes",
   "You Do (slide 23)": "20 linking cubes"
- }
+ },
+ "none": [
+  "Check 5"
+ ],
+ "guessed": []
 }

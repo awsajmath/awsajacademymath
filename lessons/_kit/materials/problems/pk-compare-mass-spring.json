@@ -1,20 +1,28 @@
 {
  "slug": "pk-compare-mass-spring",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "4 counters",
-  "Warm-up 2": "2 counters, 1 plate or cup",
-  "Warm-up 4": "12 square tiles",
-  "I Do (slide 7)": "1 balance scale per group",
-  "I Do (slide 8)": "1 balance scale per group",
-  "We Do (slide 9)": "1 balance scale per group, 10 small objects",
-  "We Do (slide 10)": "5 linking cubes, 1 balance scale per group",
-  "We Do (slide 11)": "1 balance scale per group, 10 small objects",
-  "You Do (slide 13)": "1 balance scale per group, 2 jugs or containers per group",
-  "You Do (slide 14)": "1 balance scale per group, 10 small objects",
-  "1 · ★": "1 balance scale per group, 2 jugs or containers per group",
-  "2 · ★★": "1 balance scale per group, 10 small objects",
-  "Exit 1": "1 balance scale per group",
-  "You Do (slide 17)": "1 balance scale per group, 10 small objects",
-  "You Do (slide 18)": "1 balance scale per group"
- }
+  "Warm-up 2": "2 counters, 2 plates",
+  "Warm-up 4": "1 circle tile, 1 triangle tile, 1 square tile",
+  "Check 5": "1 feather, 1 brick",
+  "Check 6": "1 big ball, 1 small ball",
+  "I Do (slide 7)": "1 balance scale per group, 1 apple, 1 strawberry",
+  "I Do (slide 8)": "1 balance scale per group, 1 feather, 1 brick",
+  "We Do (slide 9)": "1 balance scale per group, 1 button, 1 teddy",
+  "We Do (slide 10)": "1 balance scale per group, 5 linking cubes, 1 pencil",
+  "We Do (slide 11)": "1 balance scale per group, 1 feather, 1 shell",
+  "We Do (slide 12)": "1 balance scale per group, 3 apples",
+  "You Do (slide 13)": "1 balance scale per group, 1 bucket, 1 feather",
+  "You Do (slide 14)": "1 balance scale per group, 1 shell, 1 feather",
+  "1 · ★": "1 balance scale per group, 1 bucket, 1 feather",
+  "2 · ★★": "1 balance scale per group, 1 shell, 1 feather",
+  "Exit 1": "1 balance scale per group, 1 brick, 1 ball",
+  "You Do (slide 17)": "1 balance scale per group, 1 teddy, 1 brick",
+  "You Do (slide 18)": "1 balance scale per group, 1 feather, 1 book"
+ },
+ "none": [
+  "Warm-up 3"
+ ],
+ "guessed": []
 }

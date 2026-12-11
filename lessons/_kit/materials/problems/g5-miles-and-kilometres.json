@@ -1,12 +1,33 @@
 {
  "slug": "g5-miles-and-kilometres",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "56 counters",
-  "Warm-up 3": "20 place value counters",
-  "Warm-up 4": "1 ruler",
+  "Warm-up 3": "16 place value counters",
+  "Warm-up 4": "1 foot ruler",
   "Check 5": "20 linking cubes",
   "Check 6": "32 linking cubes",
-  "I Do (slide 7)": "5 pieces of paper to fold",
-  "You Do (slide 20)": "1 piece of paper to fold"
- }
+  "Check 7": "2 sign cards (= and ≈)",
+  "I Do (slide 7)": "13 paper strips (5 long, 8 short)",
+  "I Do (slide 8)": "6 paper strips",
+  "I Do (slide 9)": "10 paper strips",
+  "We Do (slide 10)": "4 paper strips",
+  "We Do (slide 11)": "2 paper strips",
+  "We Do (slide 12)": "4 paper strips",
+  "We Do (slide 13)": "12 paper strips",
+  "1 · ★": "2 paper strips",
+  "2 · ★★": "2 paper strips",
+  "3 · ★★★": "7 paper strips",
+  "Exit 1": "8 paper strips",
+  "Exit 2": "10 paper strips",
+  "You Do (slide 17)": "8 paper strips",
+  "You Do (slide 18)": "2 paper strips",
+  "You Do (slide 19)": "2 paper strips",
+  "You Do (slide 20)": "2 paper strips",
+  "You Do (slide 21)": "20 paper strips"
+ },
+ "none": [
+  "Warm-up 2"
+ ],
+ "guessed": []
 }

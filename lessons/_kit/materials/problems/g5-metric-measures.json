@@ -1,24 +1,32 @@
 {
  "slug": "g5-metric-measures",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "72 counters",
-  "Warm-up 2": "8 counters, 2 plates or cups",
-  "Warm-up 3": "14 place value counters",
-  "Warm-up 4": "2 base 10 flats, 3 base 10 rods, 4 base 10 unit cubes",
-  "Check 5": "1 plate or cup, 1 set of weights per group, 1 jug or container per group",
-  "Check 7": "1 ruler",
-  "I Do (slide 7)": "1 ruler, 1 set of weights per group, 1 jug or container per group",
-  "I Do (slide 8)": "1 set of weights per group",
-  "We Do (slide 9)": "1 jug or container per group",
-  "We Do (slide 10)": "1 meter stick per group",
-  "We Do (slide 11)": "1 meter stick per group",
-  "We Do (slide 12)": "2 jugs or containers per group",
-  "1 · ★": "1 ruler",
+  "Warm-up 2": "8 counters, 2 cups",
+  "Warm-up 3": "9 place value counters, 1 place value chart",
+  "Warm-up 4": "6 base 10 flats, 26 base 10 rods, 24 base 10 unit cubes",
+  "Check 5": "1 bag of rice (1 kg), 1 paper strip (1 m), 1 cup",
+  "Check 7": "1 paper strip, 1 ruler",
+  "I Do (slide 7)": "9 word cards, 1 ruler, 1 bag (1 kg), 1 bottle (1 L)",
+  "I Do (slide 8)": "1 apple, 1 bag (1 kg)",
+  "We Do (slide 9)": "1 glass, 1 jug (1 L) per group",
+  "We Do (slide 10)": "1 meter stick",
+  "We Do (slide 11)": "1 meter stick",
+  "We Do (slide 12)": "1 glass (300 mL)",
+  "1 · ★": "7 word cards, 1 ruler",
   "2 · ★": "1 ruler",
-  "3 · ★": "1 jug or container per group",
-  "4 · ★★": "1 set of weights per group",
-  "Exit 1": "1 jug or container per group",
-  "You Do (slide 16)": "1 meter stick per group, 2 jugs or containers per group",
-  "You Do (slide 18)": "1000000 paper clips or blocks"
- }
+  "3 · ★": "8 bottles (1 L), 1 bucket per group",
+  "4 · ★★": "1 apple, 1 bag (1 kg)",
+  "Exit 1": "1 glass, 1 jug (1 L) per group",
+  "You Do (slide 16)": "1 spoon (5 mL), 1 meter stick",
+  "You Do (slide 17)": "1 set of word cards",
+  "You Do (slide 18)": "1 paper clip"
+ },
+ "none": [
+  "5 · ★★★",
+  "Check 6",
+  "Exit 2"
+ ],
+ "guessed": []
 }

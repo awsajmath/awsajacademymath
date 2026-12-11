@@ -1,17 +1,31 @@
 {
  "slug": "g5-area-of-a-parallelogram",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "56 linking cubes",
-  "Warm-up 2": "1 ruler",
-  "Warm-up 3": "1 place value chart",
-  "Warm-up 4": "6 counters, 3 plates or cups",
+  "Warm-up 2": "3 rulers (12-inch)",
+  "Warm-up 3": "39 place value counters, 1 place value chart",
+  "Warm-up 4": "6 counters, 3 cups",
+  "Check 5": "24 paper squares (1 cm), 1 card (6 cm by 4 cm)",
   "Check 6": "36 counters",
   "Check 7": "24 square tiles",
+  "I Do (slide 7)": "1 sheet of grid paper (1 cm)",
+  "I Do (slide 8)": "1 sheet of grid paper (1 cm)",
   "I Do (slide 9)": "12 square tiles",
+  "We Do (slide 10)": "1 sheet of grid paper (1 cm)",
+  "We Do (slide 11)": "1 sheet of grid paper (1 cm)",
+  "We Do (slide 12)": "1 sheet of grid paper (1 cm)",
+  "1 · ★": "1 sheet of grid paper (1 cm)",
+  "2 · ★★": "1 sheet of grid paper (1 cm)",
   "3 · ★★★": "12 square tiles",
+  "Exit 1": "1 sheet of grid paper (1 cm)",
   "Exit 2": "12 square tiles",
-  "You Do (slide 17)": "2 base 10 flats, 6 base 10 rods, 10 base 10 unit cubes",
+  "You Do (slide 16)": "1 sheet of grid paper (1 cm)",
+  "You Do (slide 17)": "1 sheet of grid paper (1 cm)",
   "You Do (slide 18)": "48 square tiles",
-  "You Do (slide 20)": "40 square tiles"
- }
+  "You Do (slide 19)": "1 sheet of grid paper (1 cm), 1 ruler",
+  "You Do (slide 20)": "76 square tiles"
+ },
+ "none": [],
+ "guessed": []
 }

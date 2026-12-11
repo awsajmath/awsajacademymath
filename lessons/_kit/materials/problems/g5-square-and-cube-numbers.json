@@ -1,10 +1,11 @@
 {
  "slug": "g5-square-and-cube-numbers",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "49 counters",
   "Warm-up 2": "24 linking cubes",
-  "Warm-up 3": "13 counters",
-  "Warm-up 4": "18 place value counters",
+  "Warm-up 3": "15 counters",
+  "Warm-up 4": "32 place value counters",
   "Check 5": "16 square tiles",
   "Check 6": "8 linking cubes",
   "Check 7": "12 counters",
@@ -12,17 +13,20 @@
   "I Do (slide 8)": "8 linking cubes",
   "I Do (slide 9)": "27 linking cubes",
   "We Do (slide 10)": "9 square tiles",
-  "We Do (slide 11)": "25 linking cubes, 12 square tiles",
+  "We Do (slide 11)": "25 square tiles, 125 linking cubes",
   "We Do (slide 12)": "9 square tiles",
-  "We Do (slide 13)": "36 square tiles",
+  "We Do (slide 13)": "50 square tiles",
   "1 · ★": "36 square tiles",
-  "2 · ★": "1 hundred square, 7 square tiles",
+  "2 · ★": "100 square tiles",
   "3 · ★": "64 linking cubes",
-  "4 · ★★": "16 linking cubes, 16 square tiles",
-  "5 · ★★": "9 linking cubes",
-  "6 · ★★": "3 linking cubes",
-  "7 · ★★★": "2 base 10 flats, 6 3D shapes per group",
-  "Exit 1": "64 linking cubes",
+  "4 · ★★": "16 square tiles, 16 linking cubes",
+  "5 · ★★": "100 linking cubes",
+  "6 · ★★": "1 linking cube",
+  "7 · ★★★": "1 base 10 flat, 1 base 10 big cube",
+  "8 · ★★★": "196 square tiles",
+  "Exit 1": "64 square tiles, 216 linking cubes",
   "Exit 2": "16 square tiles"
- }
+ },
+ "none": [],
+ "guessed": []
 }

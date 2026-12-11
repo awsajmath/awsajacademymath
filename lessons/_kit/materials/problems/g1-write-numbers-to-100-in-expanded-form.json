@@ -1,7 +1,8 @@
 {
  "slug": "g1-write-numbers-to-100-in-expanded-form",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "10 counters, 1 ten frame",
+  "Warm-up 1": "13 counters, 2 ten frames",
   "Warm-up 2": "14 counters, 2 ten frames",
   "Warm-up 3": "6 base 10 rods, 2 base 10 unit cubes",
   "Warm-up 4": "3 base 10 rods, 5 base 10 unit cubes",
@@ -26,10 +27,12 @@
   "You Do (slide 19)": "6 base 10 rods, 7 base 10 unit cubes",
   "You Do (slide 20)": "5 base 10 rods, 2 base 10 unit cubes",
   "You Do (slide 21)": "4 base 10 rods, 7 base 10 unit cubes",
-  "You Do (slide 22)": "5 base 10 rods, 8 base 10 unit cubes",
+  "You Do (slide 22)": "8 base 10 rods, 13 base 10 unit cubes",
   "You Do (slide 23)": "4 base 10 rods, 5 base 10 unit cubes",
   "You Do (slide 24)": "9 base 10 rods, 3 base 10 unit cubes",
   "You Do (slide 25)": "8 base 10 rods, 4 base 10 unit cubes",
   "You Do (slide 26)": "4 base 10 rods, 4 base 10 unit cubes"
- }
+ },
+ "none": [],
+ "guessed": []
 }

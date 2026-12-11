@@ -1,14 +1,36 @@
 {
  "slug": "g4-multiply-a-non-unit-fraction-by-an-integer",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "56 counters",
   "Warm-up 2": "20 place value counters",
   "Warm-up 3": "1 clock",
   "Warm-up 4": "29 counters",
+  "Check 5": "1 set of fraction strips (1 whole, 3 fifths)",
   "Check 6": "6 counters",
-  "I Do (slide 8)": "1 counter, 1 piece of paper to fold",
-  "I Do (slide 9)": "1 set of fraction strips",
-  "You Do (slide 22)": "1 counter",
-  "You Do (slide 23)": "5 plates or cups"
- }
+  "Check 7": "1 set of fraction strips (1 whole, 8 sevenths)",
+  "I Do (slide 7)": "1 set of fraction strips (1 whole, 6 ninths)",
+  "I Do (slide 8)": "1 paper strip, 1 counter",
+  "I Do (slide 9)": "1 set of fraction strips (5 wholes, 30 sixths)",
+  "We Do (slide 10)": "1 set of fraction strips (6 eighths)",
+  "We Do (slide 11)": "1 set of fraction strips (3 wholes, 7 halves)",
+  "We Do (slide 12)": "1 set of fraction strips (6 fifths, 10 elevenths)",
+  "We Do (slide 13)": "1 set of fraction strips (9 fourths)",
+  "You Do (slide 14)": "1 set of fraction strips (6 sevenths)",
+  "You Do (slide 15)": "1 set of fraction strips (1 whole, 15 eighths)",
+  "You Do (slide 16)": "1 set of fraction strips (9 sevenths, 1 twenty-firsts strip)",
+  "1 · ★": "1 set of fraction strips (6 sevenths)",
+  "2 · ★★": "1 set of fraction strips (1 whole, 15 eighths)",
+  "3 · ★★★": "1 set of fraction strips (9 sevenths, 1 twenty-firsts strip)",
+  "Exit 1": "1 set of fraction strips (8 ninths)",
+  "Exit 2": "1 set of fraction strips (2 wholes, 12 fifths)",
+  "You Do (slide 19)": "1 set of fraction strips (9 fourths)",
+  "You Do (slide 20)": "1 set of fraction strips (8 elevenths)",
+  "You Do (slide 21)": "1 set of fraction strips (9 tenths)",
+  "You Do (slide 22)": "1 paper strip (0 to 2), 1 counter",
+  "You Do (slide 23)": "5 cups, 1 set of fraction strips (3 wholes, 15 fourths)",
+  "You Do (slide 24)": "1 set of fraction strips (12 sevenths, 10 ninths)"
+ },
+ "none": [],
+ "guessed": []
 }

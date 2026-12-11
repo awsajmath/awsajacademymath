@@ -1,11 +1,30 @@
 {
  "slug": "pk-explore-simple-patterns",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "2 counters",
-  "Warm-up 2": "10 small objects, 2 bags or boxes per group",
-  "Warm-up 3": "1 plate or cup, 4 small objects",
-  "Warm-up 4": "2 jugs or containers per group",
-  "You Do (slide 16)": "1 piece of paper to fold",
-  "4 · ★★★": "1 piece of paper to fold"
- }
+  "Warm-up 2": "2 socks, 1 shell, 1 leaf, 1 basket",
+  "Warm-up 3": "4 buttons, 1 hoop",
+  "Warm-up 4": "1 mug, 1 bucket per group",
+  "Check 5": "2 2D shapes (star, circle)",
+  "I Do (slide 7)": "1 piece of spotted fabric",
+  "I Do (slide 8)": "1 piece of striped fabric",
+  "We Do (slide 9)": "1 tea towel (check fabric)",
+  "We Do (slide 10)": "1 piece of star fabric",
+  "You Do (slide 13)": "3 pieces of fabric (spotted, plain, striped)",
+  "You Do (slide 14)": "3 fabric squares (striped, spotted, star)",
+  "You Do (slide 15)": "3 pieces of fabric (check, star, spotted)",
+  "You Do (slide 16)": "6 paper strips (3 red, 3 white)",
+  "1 · ★": "3 pieces of fabric (spotted, plain, striped)",
+  "2 · ★": "3 fabric squares (striped, spotted, star)",
+  "3 · ★★": "3 pieces of fabric (check, star, spotted)",
+  "4 · ★★★": "6 paper strips (3 red, 3 white)",
+  "Exit 1": "3 pieces of fabric (striped, spotted, flower)"
+ },
+ "none": [
+  "Check 6",
+  "We Do (slide 11)",
+  "We Do (slide 12)"
+ ],
+ "guessed": []
 }

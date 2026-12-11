@@ -1,5 +1,6 @@
 {
  "slug": "k-order-objects-and-numbers",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "6 counters",
   "Warm-up 2": "11 linking cubes",
@@ -25,8 +26,11 @@
   "You Do (slide 19)": "16 linking cubes",
   "You Do (slide 20)": "14 linking cubes",
   "You Do (slide 21)": "11 linking cubes",
-  "You Do (slide 23)": "9 linking cubes",
+  "You Do (slide 22)": "32 linking cubes",
+  "You Do (slide 23)": "14 linking cubes",
   "You Do (slide 24)": "20 linking cubes",
   "You Do (slide 25)": "14 linking cubes"
- }
+ },
+ "none": [],
+ "guessed": []
 }

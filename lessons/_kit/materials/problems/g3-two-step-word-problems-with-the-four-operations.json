@@ -1,22 +1,32 @@
 {
  "slug": "g3-two-step-word-problems-with-the-four-operations",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "6 linking cubes",
+  "Warm-up 1": "15 linking cubes",
   "Warm-up 2": "42 counters",
-  "Warm-up 3": "1 piece of paper to fold",
-  "Warm-up 4": "2 base 10 flats, 9 base 10 rods, 14 base 10 unit cubes",
+  "Warm-up 3": "1 paper strip",
+  "Warm-up 4": "9 base 10 rods, 14 base 10 unit cubes",
   "Check 5": "24 counters",
+  "Check 6": "3 base 10 rods, 5 base 10 unit cubes",
   "Check 7": "20 linking cubes",
-  "I Do (slide 7)": "15 counters, 3 plates or cups",
+  "I Do (slide 7)": "15 counters, 3 cups",
   "We Do (slide 8)": "24 counters",
   "We Do (slide 9)": "21 counters",
-  "We Do (slide 10)": "5 coins and notes",
-  "You Do (slide 13)": "1 coin or note",
+  "We Do (slide 10)": "5 notes (QR 10)",
+  "We Do (slide 11)": "32 counters, 4 boxes",
+  "You Do (slide 12)": "20 counters, 5 bags",
+  "You Do (slide 13)": "40 notes (QR 1)",
   "You Do (slide 14)": "23 linking cubes",
-  "2 · ★★": "1 coin or note",
+  "1 · ★": "20 counters, 5 bags",
+  "2 · ★★": "40 notes (QR 1)",
   "3 · ★★★": "23 linking cubes",
-  "Exit 1": "3 plates or cups",
-  "You Do (slide 17)": "5 coins and notes",
-  "You Do (slide 19)": "10 counters"
- }
+  "Exit 1": "21 counters, 3 plates",
+  "Exit 2": "30 notes (QR 1)",
+  "You Do (slide 17)": "5 notes (QR 10)",
+  "You Do (slide 18)": "32 counters, 4 boxes",
+  "You Do (slide 19)": "28 counters",
+  "You Do (slide 20)": "33 counters"
+ },
+ "none": [],
+ "guessed": []
 }

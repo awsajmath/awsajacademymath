@@ -1,25 +1,33 @@
 {
  "slug": "g5-introduction-to-long-division",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "72 counters",
   "Warm-up 2": "20 place value counters",
-  "Warm-up 3": "1 place value chart",
-  "Check 5": "1 base 10 flat, 9 base 10 rods, 13 base 10 unit cubes",
-  "Check 6": "5 base 10 flats, 2 base 10 rods, 4 base 10 unit cubes",
-  "Check 7": "28 place value counters",
+  "Warm-up 3": "25 place value counters, 1 place value chart",
+  "Warm-up 4": "54 square tiles (1 cm)",
+  "Check 5": "104 linking cubes",
+  "Check 6": "52 base 10 rods, 12 base 10 unit cubes",
+  "Check 7": "38 place value counters",
   "I Do (slide 7)": "22 place value counters",
   "I Do (slide 8)": "22 place value counters",
-  "I Do (slide 9)": "9 place value counters",
-  "We Do (slide 10)": "12 place value counters",
+  "I Do (slide 9)": "23 place value counters",
+  "We Do (slide 10)": "22 place value counters",
   "We Do (slide 11)": "20 place value counters",
-  "We Do (slide 12)": "5 stickers",
+  "We Do (slide 12)": "3 cards, 3 sticky notes",
   "We Do (slide 13)": "17 place value counters",
   "1 · ★": "12 place value counters",
-  "2 · ★": "10 place value counters",
-  "3 · ★": "1 base 10 flat, 9 base 10 rods, 23 base 10 unit cubes",
+  "2 · ★": "20 place value counters",
+  "3 · ★": "184 linking cubes",
   "4 · ★★": "16 place value counters",
-  "5 · ★★": "8 base 10 flats, 3 base 10 rods, 6 base 10 unit cubes",
+  "5 · ★★": "5 base 10 flats, 32 base 10 rods, 12 base 10 unit cubes",
   "6 · ★★": "15 place value counters",
-  "Exit 1": "12 place value counters"
- }
+  "7 · ★★★": "1,488 counters (589 stars, 899 hearts)",
+  "8 · ★★★": "3 cards, 1 place value chart",
+  "Exit 1": "22 place value counters"
+ },
+ "none": [
+  "Exit 2"
+ ],
+ "guessed": []
 }

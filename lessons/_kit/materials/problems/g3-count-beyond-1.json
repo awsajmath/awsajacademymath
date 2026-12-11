@@ -1,9 +1,35 @@
 {
  "slug": "g3-count-beyond-1",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "28 counters",
-  "Warm-up 3": "3 coins and notes",
+  "Warm-up 2": "30 place value counters",
+  "Warm-up 3": "2 notes and 1 coin",
   "Warm-up 4": "4 straws",
-  "Check 7": "1 piece of paper to fold"
- }
+  "Check 5": "1 paper strip (folded into fifths)",
+  "Check 6": "1 paper strip",
+  "Check 7": "1 paper strip",
+  "I Do (slide 7)": "1 fraction strip (fifths)",
+  "I Do (slide 8)": "2 fraction strips (1 whole, 1 in fourths)",
+  "I Do (slide 9)": "2 fraction strips (sixths)",
+  "We Do (slide 10)": "2 fraction strips (thirds)",
+  "We Do (slide 11)": "2 fraction strips (fifths)",
+  "We Do (slide 12)": "2 fraction strips (sixths)",
+  "We Do (slide 13)": "2 fraction strips (fourths)",
+  "You Do (slide 14)": "2 fraction strips (fifths)",
+  "You Do (slide 15)": "3 fraction strips (fifths)",
+  "You Do (slide 16)": "3 fraction strips (eighths)",
+  "1 · ★": "2 fraction strips (fifths)",
+  "2 · ★★": "3 fraction strips (fifths)",
+  "3 · ★★★": "3 fraction strips (eighths)",
+  "Exit 1": "2 fraction strips (eighths)",
+  "Exit 2": "3 fraction strips (sevenths)",
+  "You Do (slide 19)": "2 fraction strips (tenths)",
+  "You Do (slide 20)": "2 fraction strips (sixths)",
+  "You Do (slide 21)": "2 fraction strips (1 whole, 1 in fourths)",
+  "You Do (slide 22)": "3 fraction strips (eighths)",
+  "You Do (slide 23)": "2 fraction strips (fifths)"
+ },
+ "none": [],
+ "guessed": []
 }

@@ -6,7 +6,9 @@ problem, with the amount that problem needs (not the lesson's biggest build), an
 `sources` list stops at 8).
 
 Writes lessons/_kit/materials/problems/<slug>.json:
-  {"slug": ..., "problems": {"<where>": "10 counters, 1 ten frame", ...}}
+  {"slug": ..., "problems": {"<where>": "10 counters, 1 ten frame", ...}, "none": [...], "guessed": [...]}
+Every line there was written by reading the problem's steps (11 Dec). This script keeps them and only adds a
+rule-based guess for a problem that has no line yet.
 <where> is the same key as M9's `sources`: the problem's heading on a slide with several problems ("Warm-up 2",
 "Check 5"), else "<section> (slide N)" with N the 1-based slide number ("I Do (slide 7)").
 lessons/player/guide3.js reads it and shows "Materials: ..." under the problem's Look for line.
@@ -296,18 +298,28 @@ def lesson(path):
 
 
 def main():
+    """Keep every hand-checked line (11 Dec: each problem's steps read one by one). Only a problem that has no line
+    yet (a new or renamed problem after lesson edits) gets the rule-based guess, listed under "guessed" so it can be
+    checked by hand. Problems checked as needing nothing are listed under "none"."""
     os.makedirs(OUT, exist_ok=True)
-    n = withp = 0
+    n = added = 0
     for path in sorted(glob.glob(os.path.join(M.ROOT, 'lessons', '*', 'index.html'))):
         r = lesson(path)
         if not r:
             continue
-        with open(os.path.join(OUT, r['slug'] + '.json'), 'w') as f:
-            json.dump(r, f, indent=1, ensure_ascii=False)
+        fn = os.path.join(OUT, r['slug'] + '.json')
+        old = json.load(open(fn)) if os.path.exists(fn) else {'slug': r['slug'], 'problems': {}, 'none': [], 'guessed': []}
+        done = set(old['problems']) | set(old.get('none', []))
+        for k, v in r['problems'].items():
+            if k not in done:
+                old['problems'][k] = v
+                old.setdefault('guessed', []).append(k)
+                added += 1
+        with open(fn, 'w') as f:
+            json.dump(old, f, indent=1, ensure_ascii=False)
             f.write('\n')
         n += 1
-        withp += len(r['problems'])
-    print('wrote', n, 'lessons,', withp, 'problems with a materials line, to', OUT)
+    print('checked', n, 'lessons;', added, 'new problems got a guessed line (see "guessed" in each file)')
 
 
 if __name__ == '__main__':

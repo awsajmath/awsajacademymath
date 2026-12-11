@@ -1,19 +1,28 @@
 {
  "slug": "pk-explore-own-pattern-rules",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 2": "3 plates or cups, 2 jugs or containers per group",
-  "Warm-up 3": "6 linking cubes, 3 plates or cups",
-  "Check 5": "1 set of word cards",
-  "I Do (slide 7)": "4 plates or cups, 10 small objects",
-  "I Do (slide 8)": "10 small objects",
-  "We Do (slide 9)": "10 linking cubes, 1 bead string",
-  "We Do (slide 10)": "10 linking cubes, 10 small objects",
-  "We Do (slide 11)": "10 counters, 1 plate or cup",
-  "We Do (slide 12)": "10 small objects",
-  "You Do (slide 13)": "10 small objects",
-  "1 · ★": "10 small objects",
-  "Exit 1": "10 small objects",
-  "You Do (slide 17)": "4 plates or cups",
-  "You Do (slide 18)": "10 linking cubes"
- }
+  "Warm-up 2": "3 cups",
+  "Warm-up 3": "6 linking cubes, 3 plates",
+  "Check 5": "1 set of picture cards",
+  "Check 6": "4 flowers, 2 leaves",
+  "I Do (slide 7)": "2 stones, 2 shells, 1 sand tray",
+  "I Do (slide 8)": "2 stones, 2 shells",
+  "We Do (slide 9)": "6 beads (2 purple, 2 red, 2 green)",
+  "We Do (slide 10)": "2 shells, 1 stone, 6 linking cubes",
+  "We Do (slide 11)": "12 counters, 1 paper plate",
+  "We Do (slide 12)": "5 shells, 5 stones",
+  "You Do (slide 13)": "5 shells, 5 stones",
+  "You Do (slide 14)": "3 crayons (purple, red, green)",
+  "1 · ★": "5 shells, 5 stones",
+  "2 · ★★": "3 crayons (purple, red, green)",
+  "Exit 1": "3 stones, 6 shells",
+  "You Do (slide 17)": "4 cups, 4 spoons",
+  "You Do (slide 18)": "6 linking cubes"
+ },
+ "none": [
+  "Warm-up 1",
+  "Warm-up 4"
+ ],
+ "guessed": []
 }

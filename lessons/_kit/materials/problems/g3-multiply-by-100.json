@@ -1,25 +1,36 @@
 {
  "slug": "g3-multiply-by-100",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "60 counters",
-  "Warm-up 2": "10 counters",
-  "Warm-up 3": "6 coins and notes",
+  "Warm-up 2": "7 place value counters, 1 place value chart",
+  "Warm-up 3": "2 notes and 1 coin",
   "Warm-up 4": "1 clock",
   "Check 5": "4 base 10 flats",
   "Check 6": "10 base 10 rods",
-  "Check 7": "1 place value chart",
-  "I Do (slide 7)": "2 base 10 flats",
+  "Check 7": "9 place value counters, 1 place value chart",
+  "I Do (slide 7)": "4 base 10 flats",
   "I Do (slide 8)": "5 place value counters, 1 place value chart",
-  "I Do (slide 9)": "2 base 10 flats",
-  "We Do (slide 10)": "1 counter",
+  "I Do (slide 9)": "7 bags of 100",
+  "We Do (slide 10)": "1 place value counter, 1 place value chart",
   "We Do (slide 11)": "11 place value counters, 1 place value chart",
-  "We Do (slide 12)": "100 coins and notes",
-  "You Do (slide 14)": "2 base 10 flats",
-  "You Do (slide 15)": "11 place value counters",
-  "1 · ★": "2 base 10 flats",
-  "2 · ★★": "11 place value counters",
+  "We Do (slide 12)": "6 notes (QR 100)",
+  "We Do (slide 13)": "9 place value counters, 1 place value chart",
+  "You Do (slide 14)": "8 base 10 flats",
+  "You Do (slide 15)": "11 place value counters, 1 place value chart",
+  "1 · ★": "8 base 10 flats",
+  "2 · ★★": "11 place value counters, 1 place value chart",
   "Exit 1": "9 place value counters, 1 place value chart",
+  "Exit 2": "12 place value counters, 2 place value charts",
   "You Do (slide 19)": "5 place value counters, 1 place value chart",
-  "You Do (slide 22)": "2 base 10 flats"
- }
+  "You Do (slide 20)": "8 boxes of 100",
+  "You Do (slide 21)": "24 place value counters, 2 place value charts",
+  "You Do (slide 22)": "12 base 10 flats",
+  "You Do (slide 23)": "32 base 10 flats, 8 base 10 rods"
+ },
+ "none": [
+  "3 · ★★★",
+  "You Do (slide 16)"
+ ],
+ "guessed": []
 }

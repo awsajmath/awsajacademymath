@@ -1,12 +1,14 @@
 {
  "slug": "g5-factors",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "4 place value counters",
-  "Warm-up 2": "15 place value counters",
-  "Warm-up 4": "1 jug or container per group",
+  "Warm-up 1": "13 place value counters, 1 place value chart",
+  "Warm-up 2": "26 place value counters",
+  "Warm-up 3": "3 paper strips",
+  "Warm-up 4": "1 measuring jug (1,000 mL) per group",
   "Check 5": "24 counters",
   "Check 6": "12 counters",
-  "Check 7": "20 counters, 4 plates or cups",
+  "Check 7": "20 counters, 5 plates",
   "I Do (slide 7)": "6 counters",
   "I Do (slide 8)": "18 counters",
   "I Do (slide 9)": "24 counters",
@@ -23,6 +25,8 @@
   "Exit 2": "11 counters",
   "You Do (slide 17)": "11 counters",
   "You Do (slide 18)": "64 counters",
-  "You Do (slide 19)": "10 counters"
- }
+  "You Do (slide 19)": "90 counters"
+ },
+ "none": [],
+ "guessed": []
 }

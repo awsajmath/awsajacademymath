@@ -1,16 +1,32 @@
 {
  "slug": "g5-angles-in-quadrilaterals",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "96 linking cubes",
   "Warm-up 2": "2 straws",
   "Warm-up 3": "30 linking cubes",
   "Warm-up 4": "20 counters",
-  "Check 5": "1 ruler",
-  "Check 7": "3 base 10 flats, 9 base 10 rods, 5 base 10 unit cubes",
-  "I Do (slide 7)": "1 sheet of grid paper",
-  "We Do (slide 12)": "1 right-angle checker",
-  "We Do (slide 13)": "3 base 10 flats, 5 base 10 rods, 10 base 10 unit cubes",
-  "6 · ★★★": "1 piece of paper to fold",
-  "You Do (slide 18)": "4 straws"
- }
+  "Check 5": "1 paper triangle, 1 ruler",
+  "Check 6": "1 paper triangle",
+  "Check 7": "3 base 10 flats, 15 base 10 rods, 10 base 10 unit cubes",
+  "I Do (slide 7)": "4 paper squares",
+  "I Do (slide 8)": "1 paper quadrilateral",
+  "I Do (slide 9)": "1 paper quadrilateral",
+  "We Do (slide 10)": "1 paper quadrilateral",
+  "We Do (slide 11)": "1 paper parallelogram",
+  "We Do (slide 12)": "3 paper squares",
+  "We Do (slide 13)": "4 blank cards, 2 base 10 flats, 16 base 10 rods",
+  "1 · ★": "1 paper quadrilateral",
+  "2 · ★": "1 paper quadrilateral",
+  "3 · ★": "1 paper quadrilateral",
+  "4 · ★★": "1 paper parallelogram",
+  "5 · ★★": "4 blank cards",
+  "6 · ★★★": "1 paper kite",
+  "Exit 1": "1 paper quadrilateral",
+  "Exit 2": "1 paper quadrilateral",
+  "You Do (slide 17)": "1 paper quadrilateral",
+  "You Do (slide 18)": "4 straws (equal)"
+ },
+ "none": [],
+ "guessed": []
 }

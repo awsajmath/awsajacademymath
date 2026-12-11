@@ -1,9 +1,11 @@
 {
  "slug": "g3-area-as-multiplication",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "4 straws",
+  "Warm-up 1": "48 straws (4 bundles of 10 and 8)",
   "Warm-up 2": "12 base 10 rods",
-  "Warm-up 3": "1 piece of paper to fold",
+  "Warm-up 3": "1 paper strip",
+  "Warm-up 4": "5 base 10 rods, 12 base 10 unit cubes",
   "Check 5": "24 counters",
   "Check 6": "6 counters",
   "Check 7": "15 counters",
@@ -17,11 +19,11 @@
   "You Do (slide 14)": "10 square tiles",
   "You Do (slide 15)": "12 square tiles",
   "You Do (slide 16)": "14 square tiles",
-  "You Do (slide 17)": "15 square tiles",
+  "You Do (slide 17)": "12 square tiles",
   "1 · ★": "10 square tiles",
   "2 · ★": "12 square tiles",
   "3 · ★★": "14 square tiles",
-  "4 · ★★★": "15 square tiles",
+  "4 · ★★★": "12 square tiles",
   "Exit 1": "30 square tiles",
   "Exit 2": "1 sheet of grid paper",
   "You Do (slide 20)": "18 square tiles",
@@ -30,5 +32,7 @@
   "You Do (slide 23)": "24 square tiles",
   "You Do (slide 24)": "54 square tiles",
   "You Do (slide 25)": "20 square tiles"
- }
+ },
+ "none": [],
+ "guessed": []
 }

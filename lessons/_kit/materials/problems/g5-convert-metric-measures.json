@@ -1,31 +1,36 @@
 {
  "slug": "g5-convert-metric-measures",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "84 linking cubes",
-  "Warm-up 2": "1 paper clip or block, 1 set of weights per group, 2 jugs or containers per group",
-  "Warm-up 4": "1 place value chart",
-  "Check 5": "3 place value counters, 1 place value chart",
+  "Warm-up 2": "1 paper clip, 1 kg bag per group, 1 bag of rice per group",
+  "Warm-up 3": "1 set of fraction strips",
+  "Warm-up 4": "place value counters, 1 place value chart",
+  "Check 5": "7 place value counters, 1 place value chart",
   "Check 6": "7 place value counters, 1 place value chart",
-  "Check 7": "12 centimeter cubes, 1 ruler, 1 meter stick per group",
+  "Check 7": "1 meter stick per group, 1 centimeter cube, 1 ruler",
   "I Do (slide 7)": "1 meter stick per group",
-  "I Do (slide 8)": "10 linking cubes, 1 balance scale per group, 1 set of weights per group",
-  "We Do (slide 9)": "1 paper clip or block, 1 set of weights per group, 2 jugs or containers per group",
+  "I Do (slide 8)": "1 balance scale per group, 3 bags of 200 g, 1 bag of 1 kg",
+  "We Do (slide 9)": "1 bag of rice (1 kg) per group, 1 paper clip",
   "We Do (slide 10)": "1 meter stick per group",
   "We Do (slide 11)": "1 meter stick per group",
   "We Do (slide 12)": "1 meter stick per group",
   "You Do (slide 13)": "1 meter stick per group",
-  "You Do (slide 14)": "1 paper clip or block, 1 set of weights per group, 2 jugs or containers per group",
-  "You Do (slide 15)": "1 jug or container per group",
+  "You Do (slide 14)": "1 bag of rice (1 kg) per group, 1 paper clip",
   "1 · ★": "1 meter stick per group",
-  "2 · ★★": "1 paper clip or block, 1 set of weights per group, 2 jugs or containers per group",
-  "3 · ★★★": "1 jug or container per group",
+  "2 · ★★": "1 bag of rice (1 kg) per group, 1 paper clip",
   "Exit 1": "1 meter stick per group",
-  "Exit 2": "12 centimeter cubes, 1 meter stick per group",
+  "Exit 2": "1 meter stick per group, 1 centimeter cube",
   "You Do (slide 18)": "1 meter stick per group",
-  "You Do (slide 19)": "1 paper clip or block, 1 set of weights per group, 2 jugs or containers per group",
-  "You Do (slide 20)": "80 centimeter cubes, 1 ruler",
+  "You Do (slide 19)": "1 bag of rice (1 kg) per group, 1 paper clip",
+  "You Do (slide 20)": "1 centimeter cube, 1 ruler",
   "You Do (slide 21)": "1 meter stick per group",
-  "You Do (slide 22)": "12 centimeter cubes, 1 meter stick per group",
-  "You Do (slide 23)": "1 ruler, 1 meter stick per group"
- }
+  "You Do (slide 22)": "1 meter stick per group, 1 centimeter cube",
+  "You Do (slide 23)": "1 meter stick per group, 1 ruler"
+ },
+ "none": [
+  "3 · ★★★",
+  "You Do (slide 15)"
+ ],
+ "guessed": []
 }

@@ -1,15 +1,19 @@
 {
  "slug": "pk-conceptual-subitising-to-5",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "9 linking cubes",
-  "Warm-up 2": "2 counters, 1 plate or cup",
-  "Check 5": "10 counters, 2 plates or cups",
-  "Check 6": "5 small objects",
+  "Warm-up 1": "14 linking cubes",
+  "Warm-up 2": "2 counters, 2 plates",
+  "Warm-up 3": "1 square tile, 1 triangle tile, 1 circle tile",
+  "Warm-up 4": "1 ball, 1 brick",
+  "Check 5": "5 counters, 2 paper plates",
+  "Check 6": "5 toy apples",
   "I Do (slide 7)": "5 counters",
   "I Do (slide 8)": "4 counters",
   "We Do (slide 9)": "4 counters",
-  "We Do (slide 11)": "2 counters, 4 plates or cups",
-  "We Do (slide 12)": "4 counters, 2 dice per group",
+  "We Do (slide 10)": "5 card pancakes (light and dark sides)",
+  "We Do (slide 11)": "10 counters, 2 plates",
+  "We Do (slide 12)": "5 counters",
   "You Do (slide 13)": "3 counters",
   "You Do (slide 14)": "4 counters",
   "You Do (slide 15)": "5 counters",
@@ -18,6 +22,8 @@
   "3 · ★": "5 counters",
   "Exit 1": "5 counters",
   "You Do (slide 18)": "4 counters",
-  "You Do (slide 19)": "4 counters, 4 plates or cups"
- }
+  "You Do (slide 19)": "4 counters, 1 paper plate"
+ },
+ "none": [],
+ "guessed": []
 }

@@ -1,22 +1,33 @@
 {
  "slug": "pk-match-pictures-and-objects",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "10 linking cubes",
-  "Warm-up 4": "1 small object",
-  "I Do (slide 7)": "1 set of word cards",
-  "I Do (slide 8)": "1 set of word cards, 10 small objects",
-  "We Do (slide 9)": "1 set of word cards, 1 small object",
-  "We Do (slide 10)": "1 set of word cards, 10 small objects",
-  "We Do (slide 11)": "10 small objects",
-  "We Do (slide 12)": "1 set of word cards",
-  "You Do (slide 14)": "1 set of word cards, 10 small objects",
-  "You Do (slide 15)": "1 set of word cards, 10 small objects",
-  "You Do (slide 16)": "1 set of word cards, 10 small objects",
-  "1 · ★": "1 set of word cards, 10 small objects",
-  "2 · ★": "1 set of word cards, 10 small objects",
-  "3 · ★": "1 set of word cards, 10 small objects",
-  "You Do (slide 20)": "10 small objects",
-  "You Do (slide 21)": "10 small objects",
-  "You Do (slide 22)": "1 set of word cards"
- }
+  "Warm-up 1": "3 linking cubes, 1 crayon",
+  "Warm-up 3": "1 big ball, 1 small ball",
+  "Warm-up 4": "2 balls, 1 toy car, 1 toy cat",
+  "Check 5": "1 mug, 2 spoons, 1 key",
+  "Check 6": "1 pear",
+  "I Do (slide 7)": "1 pear, 1 set of picture cards",
+  "I Do (slide 8)": "1 toy sheep, 1 set of picture cards",
+  "We Do (slide 9)": "1 toy duck, 4 picture cards",
+  "We Do (slide 10)": "1 button, 1 set of picture cards",
+  "We Do (slide 11)": "1 flashlight, 1 teddy, 1 set of picture cards",
+  "We Do (slide 12)": "1 set of picture cards",
+  "We Do (slide 13)": "1 pencil, 3 boxes, 3 picture labels",
+  "You Do (slide 14)": "1 apple, 1 set of picture cards",
+  "You Do (slide 15)": "1 teddy, 1 set of picture cards",
+  "You Do (slide 16)": "1 key, 1 set of picture cards",
+  "1 · ★": "1 apple, 1 set of picture cards",
+  "2 · ★": "1 teddy, 1 set of picture cards",
+  "3 · ★": "1 key, 1 set of picture cards",
+  "Exit 1": "1 ball, 1 set of picture cards",
+  "You Do (slide 19)": "1 mug, 1 set of picture cards",
+  "You Do (slide 20)": "1 teddy, 1 toy duck, 1 mug, 1 set of picture cards",
+  "You Do (slide 21)": "1 apple, 1 toy car, 1 toy fish, 1 set of picture cards",
+  "You Do (slide 22)": "4 picture cards"
+ },
+ "none": [
+  "Warm-up 2"
+ ],
+ "guessed": []
 }

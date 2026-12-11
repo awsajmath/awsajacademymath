@@ -1,17 +1,27 @@
 {
  "slug": "pk-find-2-d-shapes-within-3-d-shapes-summer",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "9 counters, 1 ten frame",
   "Warm-up 2": "7 counters",
-  "Check 5": "3 3D shapes per group",
-  "I Do (slide 7)": "1 linking cube, 2 bags or boxes per group",
-  "I Do (slide 8)": "1 linking cube, 1 3D shape per group, 2 bags or boxes per group",
-  "We Do (slide 9)": "2 base 10 flats",
-  "We Do (slide 10)": "1 linking cube",
-  "You Do (slide 13)": "1 linking cube",
-  "You Do (slide 14)": "10 linking cubes, 6 3D shapes per group",
-  "1 · ★": "1 linking cube",
-  "2 · ★★": "10 linking cubes, 6 3D shapes per group",
-  "You Do (slide 17)": "1 set of word cards"
- }
+  "Warm-up 3": "5 socks",
+  "Warm-up 4": "2 ribbons",
+  "Check 5": "1 tin, 1 cube, 1 cone",
+  "Check 6": "3 shape cards (circle, square, triangle)",
+  "I Do (slide 7)": "1 cube, 1 tin, 1 feely bag, play dough",
+  "I Do (slide 8)": "1 box, 1 cube, 1 feely bag",
+  "We Do (slide 9)": "1 tin",
+  "We Do (slide 10)": "1 cube, paint",
+  "We Do (slide 11)": "1 cone, play dough",
+  "We Do (slide 12)": "1 tin, 1 box, play dough",
+  "You Do (slide 13)": "1 cube, play dough, 3 shape cards (circle, square, triangle)",
+  "You Do (slide 14)": "1 cube, 1 tin, 1 pyramid",
+  "1 · ★": "1 cube, play dough, 3 shape cards (circle, square, triangle)",
+  "2 · ★★": "1 cube, 1 tin, 1 pyramid",
+  "Exit 1": "1 cone, play dough",
+  "You Do (slide 17)": "1 tin, play dough, 3 shape cards (circle, square, triangle)",
+  "You Do (slide 18)": "1 box, play dough"
+ },
+ "none": [],
+ "guessed": []
 }

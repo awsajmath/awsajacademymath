@@ -1,29 +1,35 @@
 {
  "slug": "k-make-doubles",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "7 linking cubes",
+  "Warm-up 2": "3 2D shapes (circle, triangle, square)",
   "Warm-up 3": "33 linking cubes",
   "Warm-up 4": "5 base 10 rods, 10 base 10 unit cubes",
-  "Check 5": "5 counters, 1 plate or cup",
-  "Check 6": "4 counters",
+  "Check 5": "5 counters, 2 plates",
+  "Check 6": "4 counters, 2 hoops",
   "I Do (slide 7)": "6 linking cubes",
   "We Do (slide 8)": "8 linking cubes",
-  "We Do (slide 9)": "10 linking cubes",
-  "We Do (slide 10)": "1 plate or cup",
+  "We Do (slide 9)": "30 linking cubes",
+  "We Do (slide 10)": "7 counters, 2 plates",
   "We Do (slide 11)": "6 linking cubes",
   "You Do (slide 12)": "4 linking cubes",
   "You Do (slide 13)": "8 linking cubes",
-  "You Do (slide 14)": "10 linking cubes",
+  "You Do (slide 14)": "30 linking cubes",
   "1 · ★": "4 linking cubes",
   "2 · ★": "8 linking cubes",
-  "3 · ★★": "10 linking cubes",
+  "3 · ★★": "30 linking cubes",
   "Exit 1": "4 linking cubes",
   "You Do (slide 17)": "6 linking cubes",
   "You Do (slide 18)": "14 linking cubes",
   "You Do (slide 19)": "8 counters",
   "You Do (slide 20)": "2 base 10 rods",
-  "You Do (slide 21)": "10 counters",
+  "You Do (slide 21)": "10 counters, 2 hoops",
   "You Do (slide 22)": "10 linking cubes",
   "You Do (slide 23)": "6 linking cubes"
- }
+ },
+ "none": [
+  "Check 7"
+ ],
+ "guessed": []
 }

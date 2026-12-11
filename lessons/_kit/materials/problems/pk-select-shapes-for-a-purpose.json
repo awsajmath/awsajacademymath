@@ -1,22 +1,27 @@
 {
  "slug": "pk-select-shapes-for-a-purpose",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "4 counters",
-  "Warm-up 2": "5 small objects",
-  "Warm-up 4": "10 linking cubes",
-  "Check 5": "12 square tiles",
-  "Check 6": "3 square tiles",
-  "I Do (slide 7)": "2 square tiles",
-  "We Do (slide 9)": "4 square tiles",
-  "We Do (slide 10)": "1 square tile",
-  "We Do (slide 11)": "12 square tiles",
-  "We Do (slide 12)": "6 2D shapes",
-  "You Do (slide 13)": "12 square tiles",
-  "You Do (slide 14)": "12 square tiles",
-  "1 · ★": "12 square tiles",
-  "2 · ★★": "12 square tiles",
+  "Warm-up 2": "5 toy cars",
+  "Warm-up 3": "2 ribbons",
+  "Warm-up 4": "6 linking cubes",
+  "Check 5": "1 square tile, 1 circle tile, 1 triangle tile",
+  "Check 6": "5 small circle tiles, 1 big circle tile",
+  "I Do (slide 7)": "3 square tiles",
+  "I Do (slide 8)": "2 circle tiles, 1 triangle tile",
+  "We Do (slide 9)": "3 square tiles, 1 rectangle tile",
+  "We Do (slide 10)": "1 circle tile, 1 square tile, 1 triangle tile",
+  "We Do (slide 11)": "1 set of 2D shapes",
+  "We Do (slide 12)": "1 set of pattern blocks",
+  "You Do (slide 13)": "4 circle tiles",
+  "You Do (slide 14)": "1 set of 2D shapes",
+  "1 · ★": "4 circle tiles",
+  "2 · ★★": "1 set of 2D shapes",
   "Exit 1": "1 square tile",
-  "You Do (slide 17)": "4 square tiles",
-  "You Do (slide 18)": "1 square tile"
- }
+  "You Do (slide 17)": "4 triangle tiles",
+  "You Do (slide 18)": "1 triangle tile"
+ },
+ "none": [],
+ "guessed": []
 }

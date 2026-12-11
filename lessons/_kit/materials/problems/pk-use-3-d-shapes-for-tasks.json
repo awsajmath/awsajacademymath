@@ -1,20 +1,29 @@
 {
  "slug": "pk-use-3-d-shapes-for-tasks",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 3": "6 counters",
-  "Warm-up 4": "2 base 10 flats, 1 linking cube",
-  "Check 5": "2 bags or boxes per group",
-  "I Do (slide 7)": "6 3D shapes per group",
-  "I Do (slide 8)": "10 base 10 unit cubes, 6 3D shapes per group",
-  "We Do (slide 9)": "1 linking cube",
-  "We Do (slide 10)": "1 linking cube",
-  "We Do (slide 11)": "10 linking cubes, 6 2D shapes",
-  "You Do (slide 13)": "1 3D shape per group",
-  "You Do (slide 14)": "2 3D shapes per group",
-  "You Do (slide 15)": "6 2D shapes",
-  "1 · ★": "1 3D shape per group",
-  "2 · ★": "2 3D shapes per group",
-  "3 · ★★": "6 2D shapes",
-  "You Do (slide 18)": "10 linking cubes"
- }
+  "Warm-up 2": "1 sun card, 1 moon card",
+  "Warm-up 3": "15 counters",
+  "Warm-up 4": "1 tin, 1 cube, 1 ball",
+  "Check 5": "1 cube, 1 cone, 1 ball, 1 feely bag",
+  "Check 6": "1 tin, 1 box",
+  "I Do (slide 7)": "1 ball, 1 cone, 1 tin",
+  "I Do (slide 8)": "1 cube, 1 box, 1 pyramid",
+  "We Do (slide 9)": "1 book, 1 ball, 1 cube",
+  "We Do (slide 10)": "1 box, 2 cubes, 1 ball",
+  "We Do (slide 11)": "1 set of 3D shapes per group, 1 cube",
+  "We Do (slide 12)": "1 cone, 1 ball, 5 building blocks",
+  "You Do (slide 13)": "1 pyramid, 1 tin, 1 book",
+  "You Do (slide 14)": "1 cube, 1 pyramid, 1 ball",
+  "You Do (slide 15)": "1 set of 3D shapes per group, 1 roll card, 1 stack card",
+  "1 · ★": "1 pyramid, 1 tin, 1 book",
+  "2 · ★": "1 cube, 1 pyramid, 1 ball",
+  "3 · ★★": "1 set of 3D shapes per group, 1 roll card, 1 stack card",
+  "Exit 1": "1 ball, 1 cube, 1 cone, 1 box",
+  "You Do (slide 18)": "3 cubes, 3 boxes, 1 cone"
+ },
+ "none": [
+  "Warm-up 1"
+ ],
+ "guessed": []
 }

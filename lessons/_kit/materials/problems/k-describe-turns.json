@@ -1,10 +1,37 @@
 {
  "slug": "k-describe-turns",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "9 counters, 1 ten frame",
-  "Warm-up 3": "10 counters, 1 ten frame",
+  "Warm-up 2": "2 ribbons",
+  "Warm-up 3": "14 counters, 2 ten frames",
   "Warm-up 4": "6 linking cubes",
-  "Check 5": "1 piece of paper to fold",
-  "Check 6": "1 piece of paper to fold"
- }
+  "Check 5": "1 paper strip",
+  "Check 6": "1 paper strip",
+  "Check 7": "1 arrow card"
+ },
+ "none": [
+  "1 · ★",
+  "2 · ★",
+  "3 · ★",
+  "4 · ★★",
+  "Exit 1",
+  "I Do (slide 7)",
+  "I Do (slide 8)",
+  "We Do (slide 10)",
+  "We Do (slide 11)",
+  "We Do (slide 12)",
+  "We Do (slide 9)",
+  "You Do (slide 13)",
+  "You Do (slide 14)",
+  "You Do (slide 15)",
+  "You Do (slide 16)",
+  "You Do (slide 19)",
+  "You Do (slide 20)",
+  "You Do (slide 21)",
+  "You Do (slide 22)",
+  "You Do (slide 23)",
+  "You Do (slide 24)"
+ ],
+ "guessed": []
 }

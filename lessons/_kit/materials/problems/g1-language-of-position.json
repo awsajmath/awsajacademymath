@@ -1,16 +1,33 @@
 {
  "slug": "g1-language-of-position",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "15 counters, 2 ten frames",
-  "Warm-up 3": "20 straws, 6 2D shapes",
-  "Warm-up 4": "1 piece of paper to fold",
-  "Check 5": "1 piece of paper to fold",
-  "Check 6": "1 small object",
-  "I Do (slide 9)": "4 plates or cups, 2 jugs or containers per group",
-  "We Do (slide 13)": "1 counter",
-  "4 · ★★★": "10 linking cubes",
-  "You Do (slide 18)": "1 small object",
-  "You Do (slide 19)": "9 counters, 1 small object",
-  "You Do (slide 20)": "1 set of word cards"
- }
+  "Warm-up 3": "1 hexagon pattern block, 6 straws",
+  "Warm-up 4": "1 paper square",
+  "Check 5": "1 paper circle, 1 paper triangle, 1 paper square",
+  "Check 6": "1 toy cat",
+  "Check 7": "1 ball, 1 toy car, 1 toy cat",
+  "I Do (slide 7)": "4 2D shapes (circle, triangle, square, star)",
+  "I Do (slide 8)": "2 2D shapes (triangle, square)",
+  "I Do (slide 9)": "1 cup, 1 toy car, 1 bucket",
+  "We Do (slide 10)": "1 toy dog, 1 toy frog, 1 toy cat",
+  "We Do (slide 11)": "1 book, 1 ball",
+  "We Do (slide 12)": "1 pear, 1 ball",
+  "We Do (slide 13)": "1 paper 3 by 3 grid, 1 ball, 1 star counter",
+  "1 · ★": "1 apple, 1 ball, 1 toy car",
+  "2 · ★": "1 toy cat, 1 toy dog",
+  "3 · ★★": "2 2D shapes (square, circle)",
+  "4 · ★★★": "4 linking cubes",
+  "Exit 1": "1 apple, 1 banana",
+  "You Do (slide 17)": "1 toy cat, 1 toy bird, 1 toy frog",
+  "You Do (slide 18)": "1 toy cat",
+  "You Do (slide 19)": "1 paper 3 by 3 grid, 1 toy car, 1 counter",
+  "You Do (slide 20)": "5 shape cards",
+  "You Do (slide 21)": "1 book, 1 ball, 1 can"
+ },
+ "none": [
+  "Warm-up 2"
+ ],
+ "guessed": []
 }

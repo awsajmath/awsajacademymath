@@ -1,18 +1,29 @@
 {
  "slug": "pk-recognise-and-name-3-d-shapes",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 2": "4 plates or cups, 2 jugs or containers per group",
-  "Warm-up 4": "3 counters",
-  "I Do (slide 7)": "2 linking cubes, 2 dice per group",
-  "I Do (slide 8)": "1 linking cube",
-  "We Do (slide 11)": "2 base 10 flats, 1 3D shape per group",
-  "We Do (slide 12)": "1 3D shape per group",
-  "You Do (slide 13)": "2 base 10 flats, 1 linking cube",
-  "You Do (slide 14)": "2 dice per group, 1 3D shape per group",
-  "You Do (slide 15)": "2 dice per group",
-  "1 · ★": "2 base 10 flats, 1 linking cube",
-  "2 · ★": "2 dice per group, 1 3D shape per group",
-  "3 · ★★": "2 dice per group",
-  "Exit 1": "2 dice per group, 6 3D shapes per group"
- }
+  "Warm-up 2": "2 cups",
+  "Warm-up 3": "5 picture cards",
+  "Warm-up 4": "6 counters",
+  "Check 5": "1 box, 1 ball",
+  "Check 6": "3 shape cards",
+  "I Do (slide 7)": "2 cubes",
+  "I Do (slide 8)": "1 cube, 1 cereal box",
+  "We Do (slide 9)": "1 ball",
+  "We Do (slide 10)": "1 can",
+  "We Do (slide 11)": "1 cone",
+  "We Do (slide 12)": "1 pyramid",
+  "You Do (slide 13)": "1 cube, 1 can, 1 cone",
+  "You Do (slide 14)": "1 can, 1 pyramid, 1 dice",
+  "You Do (slide 15)": "1 ball, 1 dice, 1 box, 1 can",
+  "1 · ★": "1 cube, 1 can, 1 cone",
+  "2 · ★": "1 can, 1 pyramid, 1 dice",
+  "3 · ★★": "1 ball, 1 dice, 1 box, 1 can",
+  "Exit 1": "1 dice, 1 can, 1 ball, 1 cone",
+  "You Do (slide 18)": "1 can, 1 ball, 1 box, 1 set of 3D shapes"
+ },
+ "none": [
+  "Warm-up 1"
+ ],
+ "guessed": []
 }

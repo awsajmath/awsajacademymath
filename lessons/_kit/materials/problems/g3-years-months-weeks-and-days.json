@@ -1,20 +1,38 @@
 {
  "slug": "g3-years-months-weeks-and-days",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "42 counters",
   "Warm-up 2": "7 base 10 flats, 5 base 10 rods",
-  "Warm-up 4": "5 base 10 rods, 10 base 10 unit cubes",
-  "Check 5": "1 set of word cards",
+  "Warm-up 3": "4 paper strips (6, 3, 6 and 3 squares)",
+  "Warm-up 4": "5 base 10 rods, 14 base 10 unit cubes",
+  "Check 5": "12 month cards",
+  "Check 6": "1 week strip",
   "Check 7": "28 counters",
-  "I Do (slide 8)": "1 set of word cards",
-  "We Do (slide 11)": "1 calendar for the class",
-  "You Do (slide 16)": "1 calendar for the class",
-  "You Do (slide 18)": "1 number line",
-  "3 · ★": "1 calendar for the class",
-  "5 · ★★★": "1 number line",
-  "Exit 1": "1 set of word cards",
+  "I Do (slide 7)": "3 week strips",
+  "I Do (slide 8)": "24 month cards",
+  "We Do (slide 10)": "1 week strip, 1 strip of 8 days",
+  "We Do (slide 11)": "1 calendar",
+  "We Do (slide 13)": "2 week strips, 1 strip of 3 days",
+  "You Do (slide 14)": "5 week strips",
+  "You Do (slide 16)": "4 week strips, 1 calendar",
+  "You Do (slide 17)": "6 week strips",
+  "You Do (slide 18)": "1 number line (2020 to 2032)",
+  "1 · ★": "5 week strips",
+  "3 · ★": "4 week strips, 1 calendar",
+  "4 · ★★": "6 week strips",
+  "5 · ★★★": "1 number line (2020 to 2032)",
+  "Exit 1": "6 week strips, 60 month cards",
   "You Do (slide 21)": "56 counters",
-  "You Do (slide 22)": "10 linking cubes",
-  "You Do (slide 23)": "1 set of word cards"
- }
+  "You Do (slide 22)": "29 linking cubes",
+  "You Do (slide 23)": "12 month cards"
+ },
+ "none": [
+  "2 · ★",
+  "Exit 2",
+  "I Do (slide 9)",
+  "We Do (slide 12)",
+  "You Do (slide 15)"
+ ],
+ "guessed": []
 }

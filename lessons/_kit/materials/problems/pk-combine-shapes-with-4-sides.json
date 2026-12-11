@@ -1,21 +1,27 @@
 {
  "slug": "pk-combine-shapes-with-4-sides",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "5 counters",
-  "Warm-up 2": "1 counter",
-  "Warm-up 4": "1 balance scale per group",
-  "I Do (slide 7)": "2 pieces of paper to fold",
-  "I Do (slide 8)": "1 piece of paper to fold",
-  "We Do (slide 9)": "2 pieces of paper to fold",
-  "We Do (slide 10)": "1 piece of paper to fold",
-  "We Do (slide 11)": "1 piece of paper to fold",
-  "We Do (slide 12)": "1 piece of paper to fold",
-  "You Do (slide 13)": "2 pieces of paper to fold",
-  "You Do (slide 14)": "2 pieces of paper to fold",
-  "1 · ★": "2 pieces of paper to fold",
-  "2 · ★★": "2 pieces of paper to fold",
-  "Exit 1": "1 piece of paper to fold",
-  "You Do (slide 17)": "1 piece of paper to fold",
-  "You Do (slide 18)": "1 piece of paper to fold"
- }
+  "Warm-up 2": "4 counters",
+  "Warm-up 3": "1 ball",
+  "Warm-up 4": "1 balance scale per group, 1 feather, 1 brick",
+  "Check 5": "3 2D shapes (rectangle, square, circle)",
+  "Check 6": "3 2D shapes (triangle, square, rectangle)",
+  "I Do (slide 7)": "2 paper rectangles",
+  "I Do (slide 8)": "1 paper square",
+  "We Do (slide 9)": "2 paper squares",
+  "We Do (slide 10)": "1 paper rectangle",
+  "We Do (slide 11)": "1 paper square",
+  "We Do (slide 12)": "1 big square outline, 1 paper rectangle, 2 paper squares",
+  "You Do (slide 13)": "2 paper rectangles",
+  "You Do (slide 14)": "2 paper squares",
+  "1 · ★": "2 paper rectangles",
+  "2 · ★★": "2 paper squares",
+  "Exit 1": "1 paper square",
+  "You Do (slide 17)": "1 paper square",
+  "You Do (slide 18)": "1 paper square"
+ },
+ "none": [],
+ "guessed": []
 }

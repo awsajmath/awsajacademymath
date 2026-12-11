@@ -1,32 +1,37 @@
 {
  "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 2": "7 base 10 rods, 7 base 10 unit cubes",
-  "Warm-up 3": "3 square tiles",
+  "Warm-up 2": "11 base 10 rods, 11 base 10 unit cubes",
+  "Warm-up 3": "1 triangle tile",
   "Warm-up 4": "2 base 10 rods, 5 base 10 unit cubes",
-  "Check 5": "10 counters, 1 ten frame",
+  "Check 5": "6 counters, 1 ten frame",
   "Check 6": "10 counters, 1 part-whole mat",
-  "Check 7": "1 ten frame",
+  "Check 7": "10 counters, 1 ten frame",
   "I Do (slide 7)": "14 counters, 2 ten frames",
   "I Do (slide 8)": "9 counters",
   "We Do (slide 9)": "20 counters, 2 ten frames",
-  "We Do (slide 10)": "1 ten frame",
+  "We Do (slide 10)": "20 counters, 2 ten frames",
   "We Do (slide 11)": "12 counters, 2 ten frames",
-  "We Do (slide 12)": "9 linking cubes",
+  "We Do (slide 12)": "15 linking cubes",
   "You Do (slide 13)": "20 counters, 2 ten frames",
   "You Do (slide 14)": "17 counters",
-  "You Do (slide 15)": "10 linking cubes",
+  "You Do (slide 15)": "33 linking cubes",
   "1 · ★": "20 counters, 2 ten frames",
   "2 · ★★": "17 counters",
-  "3 · ★★★": "10 linking cubes",
+  "3 · ★★★": "33 linking cubes",
   "Exit 1": "17 counters, 2 ten frames",
   "You Do (slide 18)": "11 counters, 2 ten frames",
   "You Do (slide 19)": "17 counters, 2 ten frames",
-  "You Do (slide 20)": "7 counters, 1 ten frame",
+  "You Do (slide 20)": "10 counters, 1 ten frame",
   "You Do (slide 21)": "18 counters, 2 ten frames",
-  "You Do (slide 22)": "13 counters, 2 ten frames",
-  "You Do (slide 23)": "9 linking cubes",
+  "You Do (slide 22)": "15 counters, 2 ten frames",
+  "You Do (slide 23)": "15 linking cubes",
   "You Do (slide 24)": "12 counters, 2 ten frames",
-  "You Do (slide 25)": "1 ten frame"
- }
+  "You Do (slide 25)": "20 counters, 2 ten frames"
+ },
+ "none": [
+  "Warm-up 1"
+ ],
+ "guessed": []
 }

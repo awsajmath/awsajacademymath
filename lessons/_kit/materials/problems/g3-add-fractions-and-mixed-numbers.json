@@ -1,9 +1,38 @@
 {
  "slug": "g3-add-fractions-and-mixed-numbers",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "10 coins and notes",
-  "Warm-up 2": "42 counters, 7 plates or cups",
-  "Warm-up 3": "5 base 10 flats, 9 base 10 rods, 14 base 10 unit cubes",
-  "Warm-up 4": "24 counters, 3 plates or cups"
- }
+  "Warm-up 1": "3 notes",
+  "Warm-up 2": "42 counters, 7 cups",
+  "Warm-up 3": "6 base 10 flats, 10 base 10 rods, 14 base 10 unit cubes",
+  "Warm-up 4": "24 counters, 3 cups",
+  "Check 5": "3 whole fraction strips, 2 fifth pieces",
+  "Check 6": "1 fifths fraction strip, 4 fifth pieces",
+  "Check 7": "2 fifths fraction strips, 7 fifth pieces",
+  "I Do (slide 7)": "1 whole fraction strip, 2 fifth pieces",
+  "I Do (slide 8)": "1 whole fraction strip, 6 seventh pieces",
+  "I Do (slide 9)": "2 whole fraction strips, 11 eighth pieces",
+  "We Do (slide 10)": "3 whole fraction strips, 5 eighth pieces",
+  "We Do (slide 11)": "1 whole fraction strip, 4 fifth pieces",
+  "We Do (slide 12)": "1 whole fraction strip, 10 seventh pieces",
+  "We Do (slide 13)": "1 whole fraction strip, 6 ninth pieces",
+  "You Do (slide 14)": "1 whole fraction strip, 6 eighth pieces",
+  "You Do (slide 15)": "1 set of fraction strips",
+  "You Do (slide 16)": "2 whole fraction strips, 3 fourth pieces",
+  "You Do (slide 17)": "1 tenths fraction strip, 13 tenth pieces",
+  "You Do (slide 18)": "1 whole fraction strip, 9 sixth pieces",
+  "1 · ★": "1 whole fraction strip, 6 eighth pieces",
+  "2 · ★": "1 set of fraction strips",
+  "3 · ★": "2 whole fraction strips, 3 fourth pieces",
+  "4 · ★★": "1 tenths fraction strip, 13 tenth pieces",
+  "5 · ★★★": "1 whole fraction strip, 9 sixth pieces",
+  "Exit 1": "1 whole fraction strip, 7 fifth pieces",
+  "Exit 2": "2 whole fraction strips, 9 tenth pieces",
+  "You Do (slide 21)": "1 whole fraction strip, 6 ninth pieces",
+  "You Do (slide 22)": "4 whole fraction strips, 8 sixth pieces",
+  "You Do (slide 23)": "2 whole fraction strips, 7 eighth pieces",
+  "You Do (slide 24)": "1 whole fraction strip, 12 ninth pieces"
+ },
+ "none": [],
+ "guessed": []
 }

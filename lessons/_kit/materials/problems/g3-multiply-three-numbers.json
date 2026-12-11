@@ -1,25 +1,26 @@
 {
  "slug": "g3-multiply-three-numbers",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "2 base 10 flats, 9 base 10 rods, 12 base 10 unit cubes",
-  "Warm-up 2": "1 piece of paper to fold",
-  "Warm-up 3": "10 coins and notes",
+  "Warm-up 1": "9 base 10 rods, 12 base 10 unit cubes",
+  "Warm-up 2": "1 paper strip",
+  "Warm-up 3": "1 note and 2 coins",
   "Warm-up 4": "1 clock",
-  "Check 5": "30 counters, 4 plates or cups",
+  "Check 5": "30 counters, 1 tray",
   "Check 6": "12 counters",
   "Check 7": "24 counters",
   "I Do (slide 7)": "24 linking cubes",
-  "I Do (slide 8)": "15 linking cubes",
+  "I Do (slide 8)": "60 linking cubes",
   "I Do (slide 9)": "90 linking cubes",
   "We Do (slide 10)": "24 linking cubes",
   "We Do (slide 11)": "40 linking cubes",
-  "We Do (slide 12)": "48 linking cubes",
+  "We Do (slide 12)": "96 linking cubes",
   "We Do (slide 13)": "24 linking cubes",
   "You Do (slide 14)": "20 linking cubes",
-  "You Do (slide 15)": "18 linking cubes",
+  "You Do (slide 15)": "180 linking cubes",
   "You Do (slide 16)": "60 linking cubes",
   "1 · ★": "20 linking cubes",
-  "2 · ★★": "18 linking cubes",
+  "2 · ★★": "180 linking cubes",
   "3 · ★★★": "60 linking cubes",
   "Exit 1": "60 linking cubes",
   "You Do (slide 19)": "36 linking cubes",
@@ -27,6 +28,8 @@
   "You Do (slide 21)": "56 counters",
   "You Do (slide 22)": "90 linking cubes",
   "You Do (slide 23)": "30 linking cubes",
-  "You Do (slide 24)": "28 linking cubes"
- }
+  "You Do (slide 24)": "112 linking cubes"
+ },
+ "none": [],
+ "guessed": []
 }

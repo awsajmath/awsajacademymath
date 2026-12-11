@@ -1,22 +1,36 @@
 {
  "slug": "g2-right-angles",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "30 linking cubes",
   "Warm-up 3": "5 base 10 rods, 4 base 10 unit cubes",
   "Warm-up 4": "7 base 10 rods, 8 base 10 unit cubes",
-  "I Do (slide 7)": "1 piece of paper to fold, 1 right-angle checker",
-  "I Do (slide 9)": "1 piece of paper to fold, 1 right-angle checker, 5 stickers",
-  "We Do (slide 11)": "1 right-angle checker, 5 stickers",
-  "We Do (slide 12)": "1 piece of paper to fold, 1 right-angle checker",
-  "You Do (slide 13)": "1 piece of paper to fold, 1 right-angle checker",
-  "You Do (slide 14)": "1 piece of paper to fold, 1 right-angle checker",
-  "You Do (slide 15)": "1 piece of paper to fold, 1 right-angle checker, 5 stickers",
-  "You Do (slide 16)": "2 straws",
-  "1 · ★": "1 piece of paper to fold, 1 right-angle checker",
-  "2 · ★": "1 piece of paper to fold, 1 right-angle checker",
-  "3 · ★★": "1 piece of paper to fold, 1 right-angle checker, 5 stickers",
-  "4 · ★★★": "2 straws",
-  "You Do (slide 20)": "1 right-angle checker, 5 stickers",
-  "You Do (slide 23)": "1 piece of paper to fold, 1 right-angle checker"
- }
+  "Check 6": "1 book",
+  "I Do (slide 7)": "1 paper circle",
+  "I Do (slide 9)": "1 rectangle card, 1 right-angle checker, 4 stickers",
+  "We Do (slide 10)": "1 right-angle checker",
+  "We Do (slide 11)": "1 house-shape card, 1 right-angle checker, 2 stickers",
+  "We Do (slide 12)": "1 paper circle",
+  "You Do (slide 13)": "1 paper circle",
+  "You Do (slide 14)": "1 paper circle",
+  "You Do (slide 15)": "1 square card, 1 right-angle checker, 4 stickers",
+  "You Do (slide 16)": "5 straws, 1 grid mat, 1 right-angle checker",
+  "1 · ★": "1 paper circle",
+  "2 · ★": "1 paper circle",
+  "3 · ★★": "1 square card, 1 right-angle checker, 4 stickers",
+  "4 · ★★★": "5 straws, 1 grid mat, 1 right-angle checker",
+  "You Do (slide 19)": "1 right-angle checker",
+  "You Do (slide 20)": "1 triangle card, 1 right-angle checker, 1 sticker",
+  "You Do (slide 21)": "1 right-angle checker",
+  "You Do (slide 23)": "1 paper circle"
+ },
+ "none": [
+  "Check 5",
+  "Check 7",
+  "Exit 1",
+  "I Do (slide 8)",
+  "Warm-up 2",
+  "You Do (slide 22)"
+ ],
+ "guessed": []
 }

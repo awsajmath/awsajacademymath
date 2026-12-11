@@ -1,18 +1,39 @@
 {
  "slug": "k-count-backwards-within-10",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "8 counters, 1 ten frame",
+  "Warm-up 2": "1 circle, 1 triangle, 1 square",
   "Warm-up 4": "5 counters, 1 ten frame",
-  "Check 5": "1 number track",
+  "Check 5": "1 floor number track for the class",
   "Check 6": "6 linking cubes",
-  "Check 7": "1 set of number cards",
+  "Check 7": "5 number cards (1 to 5)",
   "I Do (slide 7)": "5 linking cubes",
-  "I Do (slide 8)": "1 number track",
+  "I Do (slide 8)": "1 floor number track for the class",
+  "I Do (slide 9)": "3 linking cubes",
   "We Do (slide 10)": "30 linking cubes",
   "We Do (slide 12)": "4 counters, 1 ten frame",
+  "We Do (slide 13)": "4 number cards",
+  "You Do (slide 14)": "4 linking cubes",
   "You Do (slide 15)": "22 linking cubes",
   "You Do (slide 16)": "20 linking cubes",
+  "1 · ★": "4 linking cubes",
   "2 · ★": "22 linking cubes",
-  "3 · ★": "20 linking cubes"
- }
+  "3 · ★": "20 linking cubes",
+  "Exit 2": "1 floor number track for the class",
+  "You Do (slide 19)": "4 number cards",
+  "You Do (slide 20)": "5 linking cubes",
+  "You Do (slide 21)": "1 floor number track for the class",
+  "You Do (slide 23)": "1 floor number track for the class",
+  "You Do (slide 25)": "2 linking cubes"
+ },
+ "none": [
+  "Exit 1",
+  "Warm-up 3",
+  "We Do (slide 11)",
+  "You Do (slide 22)",
+  "You Do (slide 24)",
+  "You Do (slide 26)"
+ ],
+ "guessed": []
 }

@@ -1,18 +1,36 @@
 {
  "slug": "g3-estimate-with-money-us-dollars-cents",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "56 counters",
-  "Warm-up 2": "2 coins and notes",
-  "Warm-up 4": "6 base 10 flats, 5 base 10 rods, 10 base 10 unit cubes",
-  "Check 6": "1 piece of paper to fold",
-  "Check 7": "3 coins and notes",
-  "I Do (slide 7)": "5 stickers",
-  "We Do (slide 10)": "5 stickers",
-  "You Do (slide 14)": "5 stickers",
-  "1 · ★": "5 stickers",
-  "Exit 1": "5 stickers",
-  "You Do (slide 19)": "5 stickers",
-  "You Do (slide 21)": "5 stickers",
-  "You Do (slide 23)": "10 coins and notes"
- }
+  "Warm-up 2": "2 notes and 3 coins",
+  "Warm-up 3": "1 floor number line (tape) for the class",
+  "Warm-up 4": "10 base 10 flats, 10 base 10 rods",
+  "Check 5": "1 floor number line (tape) for the class",
+  "Check 6": "1 floor number line (tape) for the class",
+  "Check 7": "3 notes and 3 coins",
+  "I Do (slide 7)": "1 floor number line (tape) for the class, 1 sticky note",
+  "I Do (slide 8)": "1 floor number line (tape) for the class",
+  "We Do (slide 10)": "1 floor number line (tape) for the class, 1 sticky note",
+  "We Do (slide 11)": "1 floor number line (tape) for the class",
+  "You Do (slide 14)": "1 floor number line (tape) for the class, 1 sticky note",
+  "1 · ★": "1 floor number line (tape) for the class, 1 sticky note",
+  "Exit 1": "1 floor number line (tape) for the class, 1 sticky note",
+  "You Do (slide 19)": "1 floor number line (tape) for the class, 1 sticky note",
+  "You Do (slide 20)": "1 floor number line (tape) for the class",
+  "You Do (slide 21)": "1 floor number line (tape) for the class, 1 sticky note",
+  "You Do (slide 22)": "1 floor number line (tape) for the class, 2 sticky notes",
+  "You Do (slide 23)": "11 notes"
+ },
+ "none": [
+  "2 · ★★",
+  "3 · ★★★",
+  "Exit 2",
+  "I Do (slide 9)",
+  "We Do (slide 12)",
+  "We Do (slide 13)",
+  "You Do (slide 15)",
+  "You Do (slide 16)"
+ ],
+ "guessed": []
 }

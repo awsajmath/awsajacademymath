@@ -1,19 +1,31 @@
 {
  "slug": "pk-sort-objects-to-a-type",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 4": "1 set of word cards",
-  "Check 5": "10 small objects",
-  "I Do (slide 7)": "2 plates or cups",
-  "I Do (slide 8)": "4 plates or cups",
-  "We Do (slide 9)": "2 plates or cups, 10 small objects",
-  "We Do (slide 10)": "4 plates or cups",
-  "We Do (slide 11)": "10 small objects",
-  "We Do (slide 12)": "10 small objects",
-  "We Do (slide 13)": "10 small objects",
-  "You Do (slide 15)": "10 small objects",
-  "2 · ★": "10 small objects",
-  "Exit 1": "4 plates or cups, 10 small objects",
-  "You Do (slide 19)": "2 plates or cups, 10 small objects",
-  "You Do (slide 20)": "1 plate or cup"
- }
+  "Warm-up 1": "3 crayons, 1 leaf",
+  "Warm-up 3": "1 lunch box, 1 apple, 1 ball",
+  "Warm-up 4": "3 picture cards",
+  "Check 5": "1 leaf, 1 stone",
+  "Check 6": "2 color cards, 4 leaves",
+  "I Do (slide 7)": "2 hoops, 1 set of leaves, stones and sticks",
+  "I Do (slide 8)": "2 hoops, 1 set of leaves, stones and sticks",
+  "We Do (slide 9)": "2 hoops, 1 leaf card, 3 leaves, 3 other objects (stone, acorn, stick)",
+  "We Do (slide 10)": "1 brown color card, 2 hoops, 1 set of nature objects",
+  "We Do (slide 11)": "1 red color card, 1 set of buttons",
+  "We Do (slide 12)": "1 set of toy animals, 1 set of toy cars, 2 boxes",
+  "We Do (slide 13)": "2 hoops, 1 set of nature objects",
+  "You Do (slide 14)": "1 acorn, 1 set of nature objects",
+  "You Do (slide 15)": "1 set of buttons",
+  "You Do (slide 16)": "1 leaf",
+  "1 · ★": "1 acorn, 1 set of nature objects",
+  "2 · ★": "1 set of buttons",
+  "3 · ★": "1 leaf",
+  "Exit 1": "1 set of toy cars and animals, 2 hoops",
+  "You Do (slide 19)": "2 hoops, 2 picture cards, 1 set of leaves and stones",
+  "You Do (slide 20)": "1 hoop, 4 pieces of fruit (apple, pear, banana and 1 more)"
+ },
+ "none": [
+  "Warm-up 2"
+ ],
+ "guessed": []
 }

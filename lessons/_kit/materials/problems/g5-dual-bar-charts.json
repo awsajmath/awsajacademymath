@@ -1,29 +1,34 @@
 {
  "slug": "g5-dual-bar-charts",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "48 counters",
-  "Warm-up 2": "12 linking cubes",
-  "Warm-up 3": "24 linking cubes",
-  "Warm-up 4": "24 place value counters",
-  "Check 5": "1 linking cube",
+  "Warm-up 2": "24 linking cubes",
+  "Warm-up 3": "48 linking cubes",
+  "Warm-up 4": "28 place value counters",
+  "Check 5": "8 linking cubes",
   "Check 6": "1 counter, 1 number line",
   "Check 7": "21 linking cubes",
-  "I Do (slide 7)": "1 linking cube",
+  "I Do (slide 7)": "13 linking cubes",
   "I Do (slide 8)": "41 linking cubes",
   "I Do (slide 9)": "20 linking cubes",
-  "We Do (slide 10)": "1 linking cube",
-  "We Do (slide 11)": "100 linking cubes",
+  "We Do (slide 10)": "10 linking cubes",
+  "We Do (slide 11)": "12 linking cubes",
   "We Do (slide 13)": "32 linking cubes",
-  "1 · ★": "1 linking cube",
+  "1 · ★": "14 linking cubes",
   "2 · ★★": "16 linking cubes",
-  "3 · ★★★": "8 linking cubes",
-  "Exit 1": "1 linking cube",
-  "You Do (slide 17)": "1 linking cube",
+  "3 · ★★★": "40 linking cubes",
+  "Exit 1": "15 linking cubes",
+  "You Do (slide 17)": "12 linking cubes",
   "You Do (slide 18)": "37 linking cubes",
-  "You Do (slide 19)": "4 linking cubes",
+  "You Do (slide 19)": "24 linking cubes",
   "You Do (slide 20)": "15 linking cubes",
   "You Do (slide 21)": "16 linking cubes",
-  "You Do (slide 22)": "100 linking cubes",
+  "You Do (slide 22)": "15 linking cubes",
   "You Do (slide 23)": "32 linking cubes"
- }
+ },
+ "none": [
+  "We Do (slide 12)"
+ ],
+ "guessed": []
 }

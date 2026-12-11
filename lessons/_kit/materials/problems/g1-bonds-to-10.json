@@ -1,29 +1,32 @@
 {
  "slug": "g1-bonds-to-10",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "9 counters, 1 ten frame",
-  "Warm-up 2": "1 piece of paper to fold",
-  "Warm-up 3": "4 base 10 rods, 4 base 10 unit cubes",
+  "Warm-up 2": "1 paper strip",
+  "Warm-up 3": "4 base 10 rods, 3 base 10 unit cubes",
   "Warm-up 4": "7 base 10 rods",
-  "Check 5": "3 counters, 1 ten frame",
+  "Check 5": "3 counters, 1 five frame",
   "Check 6": "6 counters, 1 ten frame",
-  "Check 7": "1 ten frame",
+  "Check 7": "12 counters, 2 ten frames",
   "I Do (slide 7)": "10 counters, 1 ten frame",
-  "I Do (slide 8)": "10 counters, 1 ten frame",
-  "We Do (slide 9)": "1 ten frame",
+  "I Do (slide 8)": "13 counters, 1 ten frame",
+  "We Do (slide 9)": "10 counters, 1 ten frame",
   "We Do (slide 10)": "10 counters, 1 ten frame",
   "We Do (slide 11)": "10 counters, 1 ten frame",
   "We Do (slide 12)": "10 counters, 1 ten frame",
   "1 · ★": "10 counters, 1 ten frame",
   "2 · ★★": "10 counters, 1 ten frame",
-  "3 · ★★★": "8 counters",
+  "3 · ★★★": "14 counters, 2 ten frames",
   "Exit 1": "10 counters, 1 ten frame",
   "You Do (slide 16)": "10 counters, 1 ten frame",
-  "You Do (slide 17)": "1 ten frame",
-  "You Do (slide 18)": "1 ten frame",
+  "You Do (slide 17)": "5 counters, 1 ten frame",
+  "You Do (slide 18)": "10 counters, 1 ten frame",
   "You Do (slide 19)": "10 counters, 1 ten frame",
   "You Do (slide 20)": "10 counters, 1 ten frame",
   "You Do (slide 21)": "10 counters, 1 ten frame",
-  "You Do (slide 22)": "1 ten frame"
- }
+  "You Do (slide 22)": "10 counters, 1 ten frame"
+ },
+ "none": [],
+ "guessed": []
 }

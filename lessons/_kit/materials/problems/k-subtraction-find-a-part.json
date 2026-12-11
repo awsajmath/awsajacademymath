@@ -1,11 +1,13 @@
 {
  "slug": "k-subtraction-find-a-part",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "10 counters, 12 square tiles",
-  "Warm-up 3": "1 ten frame",
+  "Warm-up 1": "1 square tile, 1 triangle tile, 1 circle tile, 7 counters",
+  "Warm-up 2": "2 pencils",
+  "Warm-up 3": "25 counters, 2 ten frames",
   "Warm-up 4": "12 linking cubes",
   "Check 5": "6 counters, 1 part-whole mat",
-  "Check 6": "9 counters",
+  "Check 6": "9 counters, 1 part-whole mat",
   "Check 7": "5 linking cubes",
   "I Do (slide 7)": "6 counters",
   "I Do (slide 8)": "8 counters, 1 part-whole mat",
@@ -25,9 +27,11 @@
   "5 · ★★": "10 counters, 1 part-whole mat",
   "Exit 1": "6 counters, 1 part-whole mat",
   "You Do (slide 20)": "8 linking cubes",
-  "You Do (slide 21)": "9 counters",
+  "You Do (slide 21)": "9 counters, 1 part-whole mat",
   "You Do (slide 22)": "5 counters",
   "You Do (slide 23)": "5 counters, 1 part-whole mat",
   "You Do (slide 24)": "6 linking cubes"
- }
+ },
+ "none": [],
+ "guessed": []
 }

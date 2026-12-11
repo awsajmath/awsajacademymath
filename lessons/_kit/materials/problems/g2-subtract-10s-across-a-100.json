@@ -1,9 +1,10 @@
 {
  "slug": "g2-subtract-10s-across-a-100",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "15 counters, 2 ten frames",
   "Warm-up 2": "8 base 10 rods, 8 base 10 unit cubes",
-  "Warm-up 3": "4 coins and notes",
+  "Warm-up 3": "1 note and 3 coins",
   "Warm-up 4": "9 base 10 rods",
   "Check 5": "3 base 10 flats, 10 base 10 rods",
   "Check 6": "10 base 10 rods",
@@ -11,8 +12,8 @@
   "I Do (slide 7)": "3 base 10 flats, 10 base 10 rods",
   "I Do (slide 8)": "4 base 10 flats, 10 base 10 rods",
   "We Do (slide 9)": "2 base 10 flats, 10 base 10 rods, 7 base 10 unit cubes",
-  "We Do (slide 10)": "10 base 10 rods",
-  "We Do (slide 11)": "5 base 10 flats, 3 base 10 rods",
+  "We Do (slide 10)": "1 base 10 flat, 10 base 10 rods",
+  "We Do (slide 11)": "5 base 10 flats, 10 base 10 rods",
   "We Do (slide 12)": "7 base 10 flats, 10 base 10 rods, 8 base 10 unit cubes",
   "You Do (slide 13)": "5 base 10 flats, 10 base 10 rods",
   "You Do (slide 14)": "6 base 10 flats, 10 base 10 rods, 5 base 10 unit cubes",
@@ -26,7 +27,9 @@
   "You Do (slide 20)": "2 base 10 flats, 10 base 10 rods",
   "You Do (slide 21)": "4 base 10 flats, 10 base 10 rods, 3 base 10 unit cubes",
   "You Do (slide 22)": "5 base 10 flats, 10 base 10 rods, 2 base 10 unit cubes",
-  "You Do (slide 23)": "3 base 10 flats, 8 base 10 rods, 5 base 10 unit cubes",
+  "You Do (slide 23)": "3 base 10 flats, 12 base 10 rods, 5 base 10 unit cubes",
   "You Do (slide 24)": "2 base 10 flats, 10 base 10 rods"
- }
+ },
+ "none": [],
+ "guessed": []
 }

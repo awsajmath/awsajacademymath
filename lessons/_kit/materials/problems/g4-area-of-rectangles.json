@@ -1,9 +1,11 @@
 {
  "slug": "g4-area-of-rectangles",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "56 counters",
-  "Warm-up 2": "1 piece of paper to fold, 1 right-angle checker",
-  "Warm-up 4": "1 base 10 flat, 2 base 10 rods, 4 base 10 unit cubes",
+  "Warm-up 2": "1 paper square",
+  "Warm-up 3": "1 paper strip",
+  "Warm-up 4": "14 base 10 rods, 24 base 10 unit cubes",
   "Check 5": "8 counters",
   "Check 6": "24 counters",
   "Check 7": "15 linking cubes",
@@ -12,7 +14,7 @@
   "I Do (slide 9)": "48 square tiles",
   "We Do (slide 10)": "14 square tiles",
   "We Do (slide 11)": "40 square tiles",
-  "We Do (slide 12)": "1 piece of string, 27 square tiles",
+  "We Do (slide 12)": "27 square tiles, 1 piece of string",
   "We Do (slide 13)": "12 square tiles",
   "You Do (slide 14)": "12 square tiles",
   "You Do (slide 15)": "36 square tiles",
@@ -25,7 +27,9 @@
   "You Do (slide 19)": "10 square tiles",
   "You Do (slide 20)": "18 square tiles",
   "You Do (slide 21)": "35 square tiles",
-  "You Do (slide 22)": "25 square tiles",
+  "You Do (slide 22)": "24 square tiles",
   "You Do (slide 23)": "72 square tiles"
- }
+ },
+ "none": [],
+ "guessed": []
 }

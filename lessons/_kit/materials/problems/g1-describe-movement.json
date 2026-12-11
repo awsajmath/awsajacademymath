@@ -1,23 +1,33 @@
 {
  "slug": "g1-describe-movement",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "10 counters, 1 ten frame",
-  "Warm-up 2": "1 piece of paper to fold",
+  "Warm-up 1": "15 counters, 2 ten frames",
+  "Warm-up 2": "1 paper strip",
   "Warm-up 3": "4 base 10 rods, 3 base 10 unit cubes",
-  "Warm-up 4": "1 piece of paper to fold",
-  "Check 6": "6 linking cubes",
-  "I Do (slide 7)": "4 plates or cups",
-  "I Do (slide 8)": "4 plates or cups",
-  "We Do (slide 9)": "4 plates or cups",
-  "We Do (slide 10)": "4 plates or cups",
-  "We Do (slide 12)": "4 plates or cups",
-  "1 · ★": "4 plates or cups",
-  "2 · ★": "4 plates or cups",
-  "3 · ★": "4 plates or cups",
-  "4 · ★★": "4 plates or cups",
-  "Exit 1": "4 plates or cups",
-  "You Do (slide 16)": "4 plates or cups",
-  "You Do (slide 18)": "4 plates or cups",
-  "You Do (slide 19)": "4 plates or cups"
- }
+  "Warm-up 4": "1 paper strip",
+  "Check 5": "1 ball, 1 box",
+  "Check 6": "6 linking cubes, 1 number track",
+  "Check 7": "1 arrow card",
+  "I Do (slide 7)": "1 floor grid (tape) for the class",
+  "I Do (slide 8)": "1 floor grid (tape) for the class",
+  "We Do (slide 9)": "1 floor grid (tape) for the class",
+  "We Do (slide 10)": "1 floor grid (tape) for the class",
+  "We Do (slide 12)": "1 floor grid (tape) for the class",
+  "1 · ★": "1 floor grid (tape) for the class",
+  "2 · ★": "1 floor grid (tape) for the class",
+  "3 · ★": "1 floor grid (tape) for the class",
+  "4 · ★★": "1 floor grid (tape) for the class",
+  "Exit 1": "1 floor grid (tape) for the class",
+  "You Do (slide 16)": "1 floor grid (tape) for the class",
+  "You Do (slide 18)": "1 floor grid (tape) for the class",
+  "You Do (slide 19)": "1 floor grid (tape) for the class"
+ },
+ "none": [
+  "5 · ★★★",
+  "We Do (slide 11)",
+  "You Do (slide 17)",
+  "You Do (slide 20)"
+ ],
+ "guessed": []
 }

@@ -1,17 +1,27 @@
 {
  "slug": "pk-patterns-in-the-environment",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "7 counters, 1 ten frame",
-  "Warm-up 3": "2 small objects",
-  "Warm-up 4": "3 counters",
-  "Check 5": "10 linking cubes",
-  "Check 6": "1 bead string, 1 piece of string",
-  "We Do (slide 9)": "1 piece of paper to fold",
-  "We Do (slide 10)": "1 counter",
-  "We Do (slide 11)": "10 counters, 4 plates or cups",
-  "You Do (slide 14)": "10 counters, 12 square tiles",
-  "2 · ★★": "10 counters, 12 square tiles",
-  "You Do (slide 17)": "1 piece of paper to fold",
-  "You Do (slide 18)": "10 counters, 1 plate or cup"
- }
+  "Warm-up 2": "1 box, 1 ball",
+  "Warm-up 3": "3 teddies, 1 balance scale per group",
+  "Warm-up 4": "6 counters",
+  "Check 5": "6 linking cubes",
+  "Check 6": "6 beads, 2 strings",
+  "I Do (slide 7)": "1 striped scarf",
+  "I Do (slide 8)": "4 picture cards",
+  "We Do (slide 9)": "6 paper squares",
+  "We Do (slide 10)": "6 counters",
+  "We Do (slide 11)": "10 counters, 1 paper plate",
+  "We Do (slide 12)": "1 star stamp, 1 heart stamp, 1 long paper strip",
+  "You Do (slide 13)": "1 set of 2D shapes",
+  "You Do (slide 14)": "12 counters",
+  "1 · ★": "1 set of 2D shapes",
+  "2 · ★★": "12 counters",
+  "Exit 1": "3 pieces of fabric",
+  "You Do (slide 17)": "6 paper strips",
+  "You Do (slide 18)": "9 counters, 1 paper plate"
+ },
+ "none": [],
+ "guessed": []
 }

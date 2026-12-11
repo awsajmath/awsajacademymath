@@ -1,17 +1,32 @@
 {
  "slug": "g5-solve-multi-step-problems",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "56 counters",
   "Warm-up 2": "23 counters",
-  "Warm-up 4": "1 piece of paper to fold",
-  "Check 5": "3 base 10 flats, 30 base 10 rods, 30 base 10 unit cubes",
-  "Check 6": "24 linking cubes",
+  "Warm-up 4": "1 sheet of paper, 1 protractor",
+  "Check 5": "30 base 10 rods, 30 base 10 unit cubes",
+  "Check 6": "24 linking cubes, 4 egg boxes",
   "Check 7": "1 meter stick per group",
-  "We Do (slide 9)": "8 square tiles, 1 sheet of grid paper",
-  "We Do (slide 10)": "4 plates or cups",
-  "2 · ★": "85 counters",
-  "3 · ★★": "20 place value counters",
-  "You Do (slide 14)": "3 coins and notes",
-  "You Do (slide 15)": "1 clock"
- }
+  "I Do (slide 7)": "37 blocks",
+  "We Do (slide 9)": "1 sheet of grid paper",
+  "We Do (slide 10)": "16 cups",
+  "1 · ★": "40 pencils",
+  "2 · ★": "108 counters",
+  "3 · ★★": "45 place value counters, 3 bags",
+  "You Do (slide 14)": "11 notes",
+  "You Do (slide 15)": "1 clock",
+  "You Do (slide 16)": "1 note (QR 20)"
+ },
+ "none": [
+  "4 · ★★★",
+  "Exit 1",
+  "Exit 2",
+  "I Do (slide 8)",
+  "Warm-up 3",
+  "You Do (slide 17)",
+  "You Do (slide 18)",
+  "You Do (slide 19)"
+ ],
+ "guessed": []
 }

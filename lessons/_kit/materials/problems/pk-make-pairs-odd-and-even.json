@@ -1,12 +1,32 @@
 {
  "slug": "pk-make-pairs-odd-and-even",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 2": "7 counters, 1 ten frame",
-  "Warm-up 3": "2 jugs or containers per group",
-  "Warm-up 4": "1 small object",
-  "Check 5": "1 counter",
-  "Exit 1": "6 linking cubes",
+  "Warm-up 3": "1 mug, 1 bucket",
+  "Warm-up 4": "1 big teddy, 1 small teddy",
+  "Check 5": "6 counters",
+  "Check 6": "3 socks",
+  "We Do (slide 9)": "7 socks",
+  "We Do (slide 11)": "5 socks",
+  "We Do (slide 12)": "6 shoes",
+  "You Do (slide 13)": "4 socks",
+  "You Do (slide 14)": "6 socks",
+  "You Do (slide 15)": "8 socks",
+  "1 · ★": "4 socks",
+  "2 · ★": "6 socks",
+  "3 · ★": "8 socks",
+  "Exit 1": "7 linking cubes",
+  "You Do (slide 18)": "6 socks",
+  "You Do (slide 19)": "5 socks",
   "You Do (slide 20)": "7 linking cubes",
-  "You Do (slide 21)": "10 counters"
- }
+  "You Do (slide 21)": "8 counters"
+ },
+ "none": [
+  "I Do (slide 7)",
+  "I Do (slide 8)",
+  "Warm-up 1",
+  "We Do (slide 10)"
+ ],
+ "guessed": []
 }

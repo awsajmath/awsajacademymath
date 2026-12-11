@@ -1,25 +1,30 @@
 {
  "slug": "pk-explore-sorting-techniques",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "10 linking cubes",
-  "Warm-up 3": "1 set of word cards",
-  "Warm-up 4": "4 plates or cups, 3 small objects",
-  "Check 5": "4 small objects",
-  "Check 6": "10 small objects",
-  "I Do (slide 7)": "4 plates or cups, 7 small objects",
-  "I Do (slide 8)": "1 plate or cup, 7 small objects",
-  "We Do (slide 9)": "2 plates or cups, 10 small objects",
-  "We Do (slide 10)": "4 plates or cups, 2 small objects",
-  "We Do (slide 11)": "4 plates or cups, 10 small objects",
-  "We Do (slide 12)": "1 plate or cup, 10 small objects",
-  "We Do (slide 13)": "2 plates or cups",
-  "You Do (slide 14)": "10 small objects",
-  "You Do (slide 15)": "10 small objects",
-  "1 · ★": "10 small objects",
-  "2 · ★": "10 small objects",
-  "Exit 1": "4 plates or cups, 6 small objects",
-  "You Do (slide 18)": "5 small objects",
-  "You Do (slide 19)": "2 small objects",
-  "You Do (slide 20)": "4 plates or cups, 2 small objects"
- }
+  "Warm-up 1": "3 toy apples (red, green, yellow), 1 green crayon",
+  "Warm-up 3": "1 set of picture cards",
+  "Warm-up 4": "3 stones, 1 leaf, 1 acorn, 1 tray",
+  "Check 5": "4 buttons, 1 pot",
+  "Check 6": "2 buttons",
+  "I Do (slide 7)": "7 buttons, 2 hoops",
+  "I Do (slide 8)": "7 buttons, 2 hoops",
+  "We Do (slide 9)": "7 buttons, 2 hoops",
+  "We Do (slide 10)": "1 button, 2 hoops",
+  "We Do (slide 11)": "7 buttons, 2 hoops",
+  "We Do (slide 12)": "6 toy animals (bird, cow, bee, dog, duck, cat), 1 hoop",
+  "We Do (slide 13)": "4 hoops",
+  "You Do (slide 14)": "2 buttons (1 big, 1 small)",
+  "You Do (slide 15)": "6 buttons",
+  "1 · ★": "2 buttons (1 big, 1 small)",
+  "2 · ★": "6 buttons",
+  "Exit 1": "6 buttons, 2 hoops",
+  "You Do (slide 18)": "5 buttons, 1 pot",
+  "You Do (slide 19)": "4 buttons",
+  "You Do (slide 20)": "6 buttons, 2 hoops"
+ },
+ "none": [
+  "Warm-up 2"
+ ],
+ "guessed": []
 }

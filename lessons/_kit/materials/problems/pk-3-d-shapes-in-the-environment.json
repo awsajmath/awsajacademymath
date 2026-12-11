@@ -1,13 +1,28 @@
 {
  "slug": "pk-3-d-shapes-in-the-environment",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 3": "1 balance scale per group",
-  "Check 6": "1 linking cube",
-  "I Do (slide 8)": "10 linking cubes, 6 3D shapes per group",
-  "We Do (slide 10)": "1 3D shape per group",
-  "We Do (slide 12)": "1 small object",
-  "Exit 1": "1 linking cube, 1 3D shape per group",
-  "You Do (slide 17)": "1 3D shape per group",
-  "You Do (slide 18)": "6 3D shapes per group"
- }
+  "Warm-up 2": "2 ribbons",
+  "Warm-up 3": "1 balance scale per group, 1 brick, 1 feather",
+  "Warm-up 4": "5 picture cards (3 stars, 2 balls)",
+  "Check 5": "1 cone, 1 cylinder",
+  "Check 6": "1 ball, 1 cube, 1 tray of paint",
+  "I Do (slide 7)": "1 tin, 1 cylinder",
+  "I Do (slide 8)": "1 cube-shaped box, 1 cube, 1 cereal box",
+  "We Do (slide 9)": "1 cylinder, 1 sphere, 4 objects (tin, drum, ball, orange)",
+  "We Do (slide 10)": "1 ball, 1 sphere",
+  "We Do (slide 11)": "1 party hat, 1 cone",
+  "We Do (slide 12)": "1 cylinder, 1 toy brick tower",
+  "You Do (slide 13)": "1 ball, 1 box, 1 orange, 1 tin",
+  "You Do (slide 14)": "3 objects (drum, party hat, orange), 3 3D shapes (cylinder, cone, sphere)",
+  "1 · ★": "1 ball, 1 box, 1 orange, 1 tin",
+  "2 · ★★": "3 objects (drum, party hat, orange), 3 3D shapes (cylinder, cone, sphere)",
+  "Exit 1": "1 tin, 1 cylinder, 1 cube",
+  "You Do (slide 17)": "1 cylinder, 1 drum",
+  "You Do (slide 18)": "1 cuboid"
+ },
+ "none": [
+  "Warm-up 1"
+ ],
+ "guessed": []
 }

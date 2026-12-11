@@ -1,19 +1,27 @@
 {
  "slug": "pk-copy-2-d-shape-pictures",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "1 counter",
-  "Warm-up 2": "5 small objects",
-  "Warm-up 3": "1 set of number cards",
-  "Warm-up 4": "1 small object",
-  "Check 6": "3 square tiles",
-  "I Do (slide 7)": "6 2D shapes",
-  "I Do (slide 8)": "6 2D shapes",
-  "We Do (slide 10)": "6 2D shapes",
-  "We Do (slide 12)": "6 2D shapes",
-  "You Do (slide 13)": "6 2D shapes",
-  "You Do (slide 14)": "6 2D shapes",
-  "1 · ★": "6 2D shapes",
-  "2 · ★★": "6 2D shapes",
-  "You Do (slide 18)": "6 2D shapes"
- }
+  "Warm-up 1": "6 counters",
+  "Warm-up 2": "5 toy ducks",
+  "Warm-up 3": "1 set of number cards (18 to 22)",
+  "Warm-up 4": "1 teddy, 1 feather",
+  "Check 5": "1 circle tile, 1 square tile, 1 triangle tile",
+  "Check 6": "1 triangle tile, 1 square tile, 1 circle tile",
+  "I Do (slide 7)": "1 set of 2D shapes for the dog picture",
+  "I Do (slide 8)": "1 set of 2D shapes for the dog picture",
+  "We Do (slide 9)": "1 circle, 6 triangles, 1 long thin rectangle",
+  "We Do (slide 10)": "1 circle, 6 triangles, 1 long thin rectangle",
+  "We Do (slide 11)": "1 triangle, 1 red bottom shape, 1 mast",
+  "We Do (slide 12)": "2 sets of 2D shapes for the rocket",
+  "You Do (slide 13)": "1 square, 1 triangle, 1 circle",
+  "You Do (slide 14)": "1 set of 2D shapes for the rocket",
+  "1 · ★": "1 square, 1 triangle, 1 circle",
+  "2 · ★★": "1 set of 2D shapes for the rocket",
+  "Exit 1": "1 square, 1 triangle, 1 circle",
+  "You Do (slide 17)": "1 set of boat shapes (red, brown, yellow)",
+  "You Do (slide 18)": "1 set of 2D shapes for the dog picture"
+ },
+ "none": [],
+ "guessed": []
 }

@@ -1,15 +1,16 @@
 {
  "slug": "k-understand-14-15-and-16",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "5 counters",
-  "Warm-up 2": "10 base 10 rods",
+  "Warm-up 2": "4 base 10 rods",
   "Warm-up 3": "7 counters, 1 ten frame",
   "Warm-up 4": "4 counters",
   "Check 5": "13 counters, 2 ten frames",
   "Check 6": "10 counters, 1 ten frame",
-  "Check 7": "10 counters, 1 ten frame",
+  "Check 7": "12 counters, 2 ten frames",
   "I Do (slide 7)": "14 counters, 2 ten frames",
-  "I Do (slide 8)": "1 bead string",
+  "I Do (slide 8)": "1 bead string (20 beads)",
   "We Do (slide 9)": "15 counters, 2 ten frames",
   "We Do (slide 10)": "15 counters, 2 ten frames",
   "We Do (slide 11)": "14 counters, 2 ten frames",
@@ -30,5 +31,7 @@
   "You Do (slide 24)": "16 counters, 2 ten frames",
   "You Do (slide 25)": "15 counters, 2 ten frames",
   "You Do (slide 26)": "16 counters, 2 ten frames"
- }
+ },
+ "none": [],
+ "guessed": []
 }

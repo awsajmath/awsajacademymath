@@ -1,18 +1,27 @@
 {
  "slug": "pk-explore-length",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "10 counters, 1 ten frame",
-  "Warm-up 4": "1 small object",
-  "I Do (slide 7)": "1 ruler",
-  "I Do (slide 8)": "1 paper clip or block",
-  "We Do (slide 9)": "1 piece of string",
-  "We Do (slide 10)": "1 paper clip or block",
-  "We Do (slide 11)": "20 straws, 4 plates or cups",
-  "We Do (slide 12)": "4 plates or cups",
-  "You Do (slide 13)": "1 piece of string",
-  "You Do (slide 14)": "4 plates or cups, 1 small object",
-  "1 · ★": "1 piece of string",
-  "2 · ★★": "4 plates or cups, 1 small object",
-  "Exit 1": "1 paper clip or block"
- }
+  "Warm-up 1": "7 counters, 1 ten frame",
+  "Warm-up 2": "3 shoes (2 red, 1 blue)",
+  "Warm-up 3": "7 pencils, 1 pot",
+  "Warm-up 4": "1 toy cat, 1 box",
+  "Check 5": "1 pencil",
+  "Check 6": "2 ribbons",
+  "I Do (slide 7)": "1 ruler, 1 feather",
+  "I Do (slide 8)": "1 stick, 1 paper clip",
+  "We Do (slide 9)": "1 stick, 1 ribbon",
+  "We Do (slide 10)": "1 paper clip, 1 pencil",
+  "We Do (slide 11)": "1 spoon, 1 straw, 2 hoops",
+  "We Do (slide 12)": "1 key, 1 spoon, 2 hoops",
+  "You Do (slide 13)": "2 ribbons (1 long, 1 short)",
+  "You Do (slide 14)": "1 toy train, 1 key, 2 hoops",
+  "1 · ★": "2 ribbons (1 long, 1 short)",
+  "2 · ★★": "1 toy train, 1 key, 2 hoops",
+  "Exit 1": "1 scarf, 1 paper clip",
+  "You Do (slide 17)": "1 pencil, 1 crayon",
+  "You Do (slide 18)": "play dough"
+ },
+ "none": [],
+ "guessed": []
 }

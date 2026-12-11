@@ -1,32 +1,37 @@
 {
  "slug": "g5-order-of-operations",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "70 counters",
   "Warm-up 2": "12 counters",
-  "Warm-up 3": "13 place value counters",
+  "Warm-up 3": "30 place value counters",
   "Check 5": "8 counters",
   "Check 6": "24 counters",
   "Check 7": "8 counters",
-  "I Do (slide 7)": "36 counters",
+  "I Do (slide 7)": "36 counters, 6 bags",
   "I Do (slide 8)": "12 counters",
   "I Do (slide 9)": "18 counters",
   "We Do (slide 10)": "9 counters",
   "We Do (slide 11)": "20 counters",
-  "We Do (slide 12)": "12 counters",
-  "We Do (slide 13)": "10 counters",
+  "We Do (slide 12)": "32 counters",
+  "We Do (slide 13)": "11 counters",
   "You Do (slide 14)": "19 counters",
   "You Do (slide 15)": "35 counters",
-  "You Do (slide 16)": "21 counters, 35 stickers",
+  "You Do (slide 16)": "35 counters",
   "1 · ★": "19 counters",
   "2 · ★★": "35 counters",
-  "3 · ★★★": "21 counters, 35 stickers",
-  "Exit 1": "1 base 10 flat, 1 base 10 rod, 9 base 10 unit cubes",
+  "3 · ★★★": "35 counters",
+  "Exit 1": "11 base 10 rods, 27 base 10 unit cubes, 1 base 10 flat",
   "Exit 2": "50 counters",
-  "You Do (slide 19)": "10 counters",
+  "You Do (slide 19)": "11 counters",
   "You Do (slide 20)": "45 counters",
   "You Do (slide 21)": "35 counters",
   "You Do (slide 22)": "18 counters",
   "You Do (slide 23)": "12 counters",
-  "You Do (slide 24)": "8 coins and notes"
- }
+  "You Do (slide 24)": "6 notes (1 of QR 100, 5 of QR 5)"
+ },
+ "none": [
+  "Warm-up 4"
+ ],
+ "guessed": []
 }

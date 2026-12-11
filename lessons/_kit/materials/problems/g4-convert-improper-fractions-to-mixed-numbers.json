@@ -1,9 +1,13 @@
 {
  "slug": "g4-convert-improper-fractions-to-mixed-numbers",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "48 counters",
+  "Warm-up 2": "4 paper strips (9 cm each)",
   "Warm-up 3": "51 counters",
-  "Warm-up 4": "5 base 10 flats, 6 base 10 rods, 7 base 10 unit cubes",
+  "Warm-up 4": "5 base 10 flats, 15 base 10 rods, 17 base 10 unit cubes",
+  "Check 5": "1 set of fraction circles",
+  "Check 6": "1 set of fraction circles, 2 cards",
   "Check 7": "17 counters",
   "I Do (slide 7)": "1 set of fraction strips",
   "I Do (slide 8)": "1 set of fraction strips",
@@ -25,8 +29,10 @@
   "5 · ★★": "27 counters",
   "6 · ★★★": "43 counters",
   "Exit 1": "1 set of fraction strips",
-  "You Do (slide 22)": "7 plates or cups",
+  "You Do (slide 22)": "7 half-liter cups",
   "You Do (slide 23)": "27 counters",
   "You Do (slide 24)": "31 counters"
- }
+ },
+ "none": [],
+ "guessed": []
 }

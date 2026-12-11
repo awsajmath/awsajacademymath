@@ -1,18 +1,32 @@
 {
  "slug": "g5-introduction-to-the-ratio-symbol",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "72 counters",
-  "Warm-up 4": "20 place value counters",
-  "Check 5": "10 linking cubes",
-  "Check 6": "8 linking cubes",
-  "Check 7": "6 counters",
-  "I Do (slide 7)": "5 linking cubes",
-  "We Do (slide 10)": "10 linking cubes",
-  "We Do (slide 11)": "5 linking cubes",
-  "5 · ★★★": "10 linking cubes",
-  "Exit 1": "9 linking cubes",
-  "Exit 2": "10 linking cubes",
-  "You Do (slide 16)": "3 linking cubes",
-  "You Do (slide 18)": "25 linking cubes"
- }
+  "Warm-up 2": "1 paper strip",
+  "Warm-up 3": "5 paper strips",
+  "Warm-up 4": "place value counters for both numbers",
+  "Check 5": "6 linking cubes (4 red, 2 yellow), 2 rings",
+  "Check 6": "12 linking cubes",
+  "Check 7": "9 counters",
+  "I Do (slide 7)": "5 linking cubes (3 red, 2 yellow), 2 cards",
+  "I Do (slide 8)": "10 picture cards",
+  "We Do (slide 9)": "2 cards",
+  "We Do (slide 10)": "27 linking cubes (12 red, 15 blue)",
+  "We Do (slide 11)": "5 linking cubes (2 red, 3 yellow)",
+  "1 · ★": "2 cards",
+  "5 · ★★★": "18 linking cubes",
+  "Exit 1": "9 linking cubes (4 red, 5 yellow)",
+  "Exit 2": "5 linking cubes (4 red, 1 yellow)",
+  "You Do (slide 16)": "28 linking cubes",
+  "You Do (slide 17)": "15 linking cubes",
+  "You Do (slide 18)": "40 linking cubes (15 red, 25 blue)"
+ },
+ "none": [
+  "2 · ★",
+  "3 · ★",
+  "4 · ★★",
+  "We Do (slide 12)"
+ ],
+ "guessed": []
 }

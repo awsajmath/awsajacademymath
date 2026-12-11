@@ -1,13 +1,35 @@
 {
  "slug": "g4-multiply-a-unit-fraction-by-an-integer",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "54 counters",
   "Warm-up 2": "1 clock",
   "Warm-up 3": "1 sheet of grid paper",
   "Warm-up 4": "21 place value counters",
+  "Check 5": "1 set of fraction strips (1 whole, 3 fifths)",
+  "Check 6": "1 set of fraction strips (1 whole, 7 fourths)",
   "Check 7": "12 counters",
-  "You Do (slide 15)": "1 counter",
-  "3 · ★★": "1 counter",
-  "You Do (slide 22)": "9 pieces of paper to fold, 1 meter stick per group"
- }
+  "I Do (slide 7)": "1 set of fraction strips (1 whole, 3 eighths)",
+  "I Do (slide 8)": "1 set of fraction strips (3 wholes, 7 halves)",
+  "We Do (slide 9)": "1 set of fraction strips (1 whole, 4 tenths)",
+  "We Do (slide 10)": "1 set of fraction strips (6 sevenths)",
+  "We Do (slide 11)": "1 set of fraction strips (1 whole, 15 eighths)",
+  "We Do (slide 12)": "1 set of fraction strips (1 whole, 5 tenths, 1 fiftieths strip)",
+  "You Do (slide 13)": "1 set of fraction strips (2 fifths)",
+  "You Do (slide 14)": "1 set of fraction strips (4 sevenths)",
+  "You Do (slide 15)": "1 paper strip (0 to 2), 1 counter",
+  "You Do (slide 16)": "1 set of fraction strips (1 whole, 6 fifths)",
+  "1 · ★": "1 set of fraction strips (2 fifths)",
+  "2 · ★": "1 set of fraction strips (4 sevenths)",
+  "3 · ★★": "1 paper strip (0 to 2), 1 counter",
+  "4 · ★★★": "1 set of fraction strips (1 whole, 6 fifths)",
+  "Exit 1": "1 set of fraction strips (1 whole, 5 thirds)",
+  "Exit 2": "1 set of fraction strips (2 wholes, 9 fourths)",
+  "You Do (slide 19)": "1 set of fraction strips (4 ninths)",
+  "You Do (slide 20)": "1 set of fraction strips (3 wholes, 7 thirds)",
+  "You Do (slide 21)": "1 set of fraction strips (4 wholes, 9 halves)",
+  "You Do (slide 22)": "9 paper strips (1 fourth m), 1 meter stick per group"
+ },
+ "none": [],
+ "guessed": []
 }

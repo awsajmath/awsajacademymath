@@ -1,17 +1,33 @@
 {
  "slug": "g5-understand-percentages",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "56 counters",
   "Warm-up 2": "42 counters",
-  "Warm-up 4": "13 place value counters",
+  "Warm-up 3": "1 set of fraction strips",
+  "Warm-up 4": "9 place value counters, 1 place value chart",
   "Check 5": "2 base 10 flats",
-  "Check 7": "1 hundred square",
-  "I Do (slide 7)": "100 linking cubes, 1 hundred square",
-  "We Do (slide 10)": "100 linking cubes, 1 hundred square",
-  "1 · ★": "100 linking cubes, 1 hundred square",
-  "2 · ★★": "100 linking cubes, 1 hundred square",
+  "Check 7": "1 tenths strip, 1 hundred square",
+  "I Do (slide 7)": "1 hundred square",
+  "I Do (slide 8)": "1 paper strip (100 cm)",
+  "We Do (slide 9)": "1 paper strip (100 cm)",
+  "We Do (slide 10)": "1 hundred square",
+  "We Do (slide 11)": "1 paper strip (100 cm)",
+  "We Do (slide 12)": "1 paper strip (100 cm)",
+  "1 · ★": "1 hundred square",
+  "2 · ★★": "1 hundred square",
   "3 · ★★★": "1 hundred square",
-  "Exit 1": "100 linking cubes, 1 hundred square",
+  "Exit 1": "1 hundred square",
+  "Exit 2": "1 paper strip (100 cm)",
+  "You Do (slide 16)": "1 paper strip (100 cm)",
+  "You Do (slide 17)": "1 paper strip (100 cm)",
+  "You Do (slide 18)": "1 paper strip",
+  "You Do (slide 19)": "1 paper strip (100 cm)",
+  "You Do (slide 20)": "1 paper strip",
   "You Do (slide 21)": "1 hundred square"
- }
+ },
+ "none": [
+  "Check 6"
+ ],
+ "guessed": []
 }

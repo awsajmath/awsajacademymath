@@ -1,23 +1,36 @@
 {
  "slug": "k-compare-lengths-and-heights",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "9 counters",
   "Warm-up 2": "5 counters",
   "Warm-up 3": "13 linking cubes",
+  "Warm-up 4": "1 circle, 1 triangle, 1 square",
   "Check 5": "10 linking cubes",
-  "Check 6": "1 piece of string",
-  "Check 7": "1 jug or container per group",
-  "We Do (slide 9)": "10 linking cubes",
+  "Check 6": "2 ribbons (1 short, 1 long)",
+  "Check 7": "1 bottle, 1 pencil",
+  "I Do (slide 7)": "1 pen, 1 pencil, masking tape",
+  "We Do (slide 9)": "11 linking cubes",
   "We Do (slide 10)": "10 linking cubes",
-  "We Do (slide 11)": "1 piece of string",
+  "We Do (slide 11)": "2 ribbons",
   "We Do (slide 12)": "10 linking cubes",
   "You Do (slide 13)": "10 linking cubes",
   "You Do (slide 14)": "10 linking cubes",
+  "You Do (slide 15)": "1 heavy book, 1 leaf",
   "1 · ★": "10 linking cubes",
   "2 · ★": "10 linking cubes",
+  "3 · ★★": "1 heavy book, 1 leaf",
+  "Exit 1": "1 leaf",
   "You Do (slide 18)": "10 linking cubes",
-  "You Do (slide 20)": "10 linking cubes",
-  "You Do (slide 21)": "2 jugs or containers per group",
-  "You Do (slide 23)": "1 piece of string"
- }
+  "You Do (slide 19)": "2 ribbons",
+  "You Do (slide 20)": "8 linking cubes",
+  "You Do (slide 21)": "1 small doll, 1 tall bottle",
+  "You Do (slide 22)": "2 pencils",
+  "You Do (slide 23)": "2 ribbons",
+  "You Do (slide 24)": "1 crayon, 1 pencil"
+ },
+ "none": [
+  "I Do (slide 8)"
+ ],
+ "guessed": []
 }

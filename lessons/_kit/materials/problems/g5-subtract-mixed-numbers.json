@@ -1,9 +1,14 @@
 {
  "slug": "g5-subtract-mixed-numbers",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "70 counters",
-  "Warm-up 3": "29 place value counters",
-  "Warm-up 4": "19 place value counters",
+  "Warm-up 1": "63 counters",
+  "Warm-up 2": "1 set of fraction strips",
+  "Warm-up 3": "39 place value counters",
+  "Warm-up 4": "72 place value counters",
+  "Check 5": "1 set of fraction strips",
+  "Check 6": "1 set of fraction strips",
+  "Check 7": "1 set of fraction strips",
   "I Do (slide 7)": "1 set of fraction strips",
   "I Do (slide 8)": "1 set of fraction strips",
   "I Do (slide 9)": "1 set of fraction strips",
@@ -13,8 +18,10 @@
   "We Do (slide 13)": "1 set of fraction strips",
   "You Do (slide 14)": "1 set of fraction strips",
   "You Do (slide 15)": "1 set of fraction strips",
+  "You Do (slide 16)": "1 set of fraction strips",
   "1 · ★": "1 set of fraction strips",
   "2 · ★★": "1 set of fraction strips",
+  "3 · ★★★": "1 set of fraction strips",
   "Exit 1": "1 set of fraction strips",
   "Exit 2": "1 set of fraction strips",
   "You Do (slide 19)": "1 set of fraction strips",
@@ -23,5 +30,7 @@
   "You Do (slide 22)": "1 set of fraction strips",
   "You Do (slide 23)": "1 set of fraction strips",
   "You Do (slide 24)": "1 set of fraction strips"
- }
+ },
+ "none": [],
+ "guessed": []
 }

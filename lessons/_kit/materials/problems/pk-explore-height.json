@@ -1,20 +1,27 @@
 {
  "slug": "pk-explore-height",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "10 counters",
-  "Warm-up 2": "1 balance scale per group",
+  "Warm-up 1": "5 counters",
+  "Warm-up 2": "1 balance scale per group, 1 feather, 1 brick",
   "Warm-up 3": "7 counters, 1 ten frame",
-  "Warm-up 4": "10 linking cubes, 1 set of dot cards",
+  "Warm-up 4": "10 linking cubes",
+  "Check 5": "2 pencils (1 long, 1 short)",
   "Check 6": "5 linking cubes",
-  "I Do (slide 8)": "2 linking cubes",
-  "We Do (slide 9)": "2 linking cubes",
-  "We Do (slide 10)": "6 linking cubes",
-  "We Do (slide 11)": "8 linking cubes",
-  "We Do (slide 12)": "3 linking cubes",
-  "You Do (slide 14)": "12 linking cubes",
-  "2 · ★★": "12 linking cubes",
+  "I Do (slide 7)": "2 flowers",
+  "I Do (slide 8)": "8 linking cubes",
+  "We Do (slide 9)": "8 linking cubes",
+  "We Do (slide 10)": "9 linking cubes",
+  "We Do (slide 11)": "8 linking cubes, 1 book",
+  "We Do (slide 12)": "7 linking cubes",
+  "You Do (slide 13)": "2 sticks",
+  "You Do (slide 14)": "12 linking cubes, 1 book",
+  "1 · ★": "2 sticks",
+  "2 · ★★": "12 linking cubes, 1 book",
   "Exit 1": "6 linking cubes",
-  "You Do (slide 17)": "2 jugs or containers per group",
-  "You Do (slide 18)": "3 linking cubes"
- }
+  "You Do (slide 17)": "2 bottles",
+  "You Do (slide 18)": "7 linking cubes"
+ },
+ "none": [],
+ "guessed": []
 }

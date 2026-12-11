@@ -1,12 +1,13 @@
 {
  "slug": "pk-how-many-did-i-take-away",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "10 counters, 1 ten frame",
-  "Warm-up 2": "1 piece of string",
-  "Warm-up 3": "2 3D shapes per group",
-  "Warm-up 4": "1 number track",
+  "Warm-up 1": "9 counters, 1 ten frame",
+  "Warm-up 2": "2 ribbons (1 long, 1 short)",
+  "Warm-up 3": "1 tin, 1 cone, 1 cube",
+  "Warm-up 4": "1 floor number track for the class",
   "Check 5": "7 counters, 1 ten frame",
-  "Check 6": "10 counters, 1 ten frame, 10 small objects",
+  "Check 6": "10 counters, 1 ten frame",
   "I Do (slide 7)": "10 counters, 1 ten frame",
   "I Do (slide 8)": "8 counters, 1 ten frame",
   "We Do (slide 9)": "6 linking cubes",
@@ -20,5 +21,7 @@
   "Exit 1": "5 counters, 1 ten frame",
   "You Do (slide 17)": "5 counters, 1 ten frame",
   "You Do (slide 18)": "10 counters, 1 ten frame"
- }
+ },
+ "none": [],
+ "guessed": []
 }

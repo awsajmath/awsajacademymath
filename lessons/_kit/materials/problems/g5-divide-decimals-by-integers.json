@@ -1,11 +1,32 @@
 {
  "slug": "g5-divide-decimals-by-integers",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "48 counters",
+  "Warm-up 2": "1 paper strip",
   "Warm-up 3": "1 clock",
+  "Warm-up 4": "4 sticks (7 cm), 1 ruler",
   "Check 5": "2 base 10 rods, 4 base 10 unit cubes",
-  "Check 6": "1 counter",
-  "I Do (slide 8)": "10 counters",
-  "You Do (slide 21)": "10 coins and notes"
- }
+  "Check 6": "10 place value counters, 1 place value chart",
+  "Check 7": "9 base 10 rods, 6 base 10 unit cubes",
+  "I Do (slide 7)": "6 place value counters",
+  "I Do (slide 8)": "18 place value counters",
+  "I Do (slide 9)": "24 place value counters",
+  "We Do (slide 10)": "12 place value counters",
+  "We Do (slide 11)": "24 place value counters",
+  "We Do (slide 12)": "24 place value counters",
+  "We Do (slide 13)": "36 place value counters",
+  "1 · ★": "12 place value counters",
+  "2 · ★★": "24 place value counters",
+  "3 · ★★★": "16 place value counters",
+  "Exit 1": "30 place value counters",
+  "Exit 2": "28 place value counters, 2 place value charts",
+  "You Do (slide 17)": "72 place value counters",
+  "You Do (slide 18)": "12 place value counters",
+  "You Do (slide 19)": "40 place value counters",
+  "You Do (slide 20)": "66 place value counters",
+  "You Do (slide 21)": "play notes and coins (QR 9.75)"
+ },
+ "none": [],
+ "guessed": []
 }

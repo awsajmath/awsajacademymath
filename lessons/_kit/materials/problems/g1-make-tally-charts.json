@@ -1,31 +1,36 @@
 {
  "slug": "g1-make-tally-charts",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "10 linking cubes",
-  "Warm-up 2": "1 piece of paper to fold",
+  "Warm-up 2": "1 paper circle",
   "Warm-up 3": "4 base 10 rods, 7 base 10 unit cubes",
   "Warm-up 4": "5 base 10 rods",
-  "Check 6": "12 counters, 2 ten frames",
-  "Check 7": "6 2D shapes",
+  "Check 6": "12 counters, 1 ten frame",
+  "Check 7": "4 circle tiles, 3 square tiles",
   "I Do (slide 7)": "8 linking cubes",
   "I Do (slide 8)": "12 linking cubes",
-  "I Do (slide 9)": "6 2D shapes, 1 square tile",
+  "I Do (slide 9)": "1 set of 2D shape tiles",
   "We Do (slide 10)": "17 linking cubes",
   "We Do (slide 11)": "6 linking cubes",
-  "We Do (slide 12)": "6 2D shapes, 1 square tile",
-  "We Do (slide 13)": "10 linking cubes",
+  "We Do (slide 12)": "1 set of 2D shape tiles",
+  "We Do (slide 13)": "14 linking cubes",
   "You Do (slide 14)": "9 linking cubes",
-  "You Do (slide 15)": "8 linking cubes",
-  "You Do (slide 16)": "6 2D shapes, 1 square tile",
+  "You Do (slide 15)": "25 linking cubes",
+  "You Do (slide 16)": "1 set of 2D shape tiles",
   "1 · ★": "9 linking cubes",
-  "2 · ★★": "8 linking cubes",
-  "3 · ★★★": "6 2D shapes, 1 square tile",
+  "2 · ★★": "25 linking cubes",
+  "3 · ★★★": "1 set of 2D shape tiles",
   "Exit 1": "14 linking cubes",
   "You Do (slide 19)": "7 linking cubes",
   "You Do (slide 20)": "13 linking cubes",
   "You Do (slide 21)": "18 linking cubes",
-  "You Do (slide 22)": "2 linking cubes",
+  "You Do (slide 22)": "10 linking cubes",
   "You Do (slide 23)": "6 linking cubes",
   "You Do (slide 24)": "11 linking cubes"
- }
+ },
+ "none": [
+  "Check 5"
+ ],
+ "guessed": []
 }

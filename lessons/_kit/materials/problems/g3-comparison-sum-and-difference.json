@@ -1,28 +1,36 @@
 {
  "slug": "g3-comparison-sum-and-difference",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "60 counters",
-  "Warm-up 3": "1 ruler",
-  "Check 5": "9 linking cubes",
+  "Warm-up 3": "4 rulers",
+  "Warm-up 4": "28 place value counters",
+  "Check 5": "13 linking cubes",
   "Check 6": "1 ruler",
-  "Check 7": "13 linking cubes",
-  "I Do (slide 7)": "7 linking cubes",
+  "Check 7": "19 linking cubes",
+  "I Do (slide 7)": "10 linking cubes",
   "I Do (slide 8)": "19 linking cubes",
   "We Do (slide 9)": "13 counters",
-  "We Do (slide 10)": "13 linking cubes",
+  "We Do (slide 10)": "19 linking cubes",
   "We Do (slide 11)": "32 linking cubes",
-  "We Do (slide 12)": "13 linking cubes",
+  "We Do (slide 12)": "21 linking cubes",
   "You Do (slide 13)": "1 ruler",
-  "You Do (slide 14)": "20 linking cubes",
+  "You Do (slide 14)": "32 linking cubes",
+  "You Do (slide 15)": "4 blank cards",
   "You Do (slide 16)": "46 counters",
   "1 · ★": "1 ruler",
-  "2 · ★": "20 linking cubes",
+  "2 · ★": "32 linking cubes",
+  "3 · ★★": "4 blank cards",
   "4 · ★★★": "46 counters",
-  "Exit 1": "5 linking cubes",
+  "Exit 1": "8 linking cubes",
   "Exit 2": "11 linking cubes",
-  "You Do (slide 19)": "8 linking cubes",
-  "You Do (slide 20)": "12 linking cubes",
-  "You Do (slide 21)": "10 linking cubes",
-  "You Do (slide 22)": "12 linking cubes"
- }
+  "You Do (slide 19)": "14 linking cubes",
+  "You Do (slide 20)": "20 linking cubes",
+  "You Do (slide 21)": "46 linking cubes",
+  "You Do (slide 22)": "26 linking cubes"
+ },
+ "none": [
+  "Warm-up 2"
+ ],
+ "guessed": []
 }

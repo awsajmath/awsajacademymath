@@ -1,17 +1,27 @@
 {
  "slug": "pk-shapes-in-the-environment",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "3 counters",
-  "Warm-up 2": "1 small object",
+  "Warm-up 2": "1 teddy, 1 balloon",
+  "Warm-up 3": "3 apples, 3 pears",
   "Warm-up 4": "3 counters",
-  "Check 5": "4 plates or cups, 2 bags or boxes per group",
-  "I Do (slide 7)": "1 plate or cup, 1 clock",
-  "We Do (slide 10)": "1 plate or cup, 10 small objects",
-  "We Do (slide 11)": "2 plates or cups, 2 bags or boxes per group",
-  "We Do (slide 12)": "2 bags or boxes per group",
-  "You Do (slide 13)": "1 small object",
-  "You Do (slide 14)": "1 small object",
-  "1 · ★": "1 small object",
-  "2 · ★★": "1 small object"
- }
+  "Check 5": "1 feely bag, 1 hoop, 1 triangle block",
+  "Check 6": "1 triangle block",
+  "I Do (slide 7)": "1 clock",
+  "I Do (slide 8)": "1 triangle block",
+  "We Do (slide 9)": "2 shape cards",
+  "We Do (slide 10)": "1 paper plate, 1 leaf",
+  "We Do (slide 11)": "2 hoops, 2 shape cards, 4 objects (jar lid, wheel, sandwich half, paper flag)",
+  "We Do (slide 12)": "1 jar lid, 1 triangle block, 1 ball of play dough",
+  "You Do (slide 13)": "1 button, 1 toy wheel",
+  "You Do (slide 14)": "1 orange, 1 triangle block, 1 toy tent",
+  "1 · ★": "1 button, 1 toy wheel",
+  "2 · ★★": "1 orange, 1 triangle block, 1 toy tent",
+  "Exit 1": "1 triangle block, 1 circle tile",
+  "You Do (slide 17)": "1 triangle block",
+  "You Do (slide 18)": "1 triangle block"
+ },
+ "none": [],
+ "guessed": []
 }

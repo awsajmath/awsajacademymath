@@ -1,25 +1,33 @@
 {
  "slug": "g5-primes-to-100",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "48 linking cubes",
   "Warm-up 2": "1 clock",
+  "Warm-up 3": "3 hundred squares",
   "Warm-up 4": "2 base 10 flats, 10 base 10 rods, 10 base 10 unit cubes",
   "Check 5": "8 counters",
   "Check 6": "12 counters",
+  "Check 7": "5 base 10 rods, 21 base 10 unit cubes",
   "I Do (slide 7)": "7 counters",
   "I Do (slide 8)": "2 counters",
-  "I Do (slide 9)": "10 counters, 1 hundred square",
+  "I Do (slide 9)": "71 counters, 1 hundred square",
   "We Do (slide 10)": "9 counters",
   "We Do (slide 11)": "2 counters",
   "We Do (slide 12)": "24 counters",
-  "1 · ★": "10 counters",
+  "We Do (slide 13)": "5 base 10 rods, 27 base 10 unit cubes",
+  "1 · ★": "7 counters",
   "2 · ★": "35 counters",
   "3 · ★★": "11 counters",
+  "4 · ★★★": "8 base 10 rods, 27 base 10 unit cubes",
   "Exit 1": "2 counters",
+  "You Do (slide 17)": "5 base 10 rods, 27 base 10 unit cubes",
   "You Do (slide 18)": "13 counters",
-  "You Do (slide 19)": "1 hundred square",
+  "You Do (slide 19)": "15 counters, 1 hundred square",
   "You Do (slide 20)": "45 counters",
   "You Do (slide 21)": "1 set of number cards",
   "You Do (slide 22)": "30 counters"
- }
+ },
+ "none": [],
+ "guessed": []
 }

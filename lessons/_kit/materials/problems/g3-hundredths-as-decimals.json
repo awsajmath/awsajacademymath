@@ -1,16 +1,18 @@
 {
  "slug": "g3-hundredths-as-decimals",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "63 counters",
   "Warm-up 2": "5 base 10 flats, 7 base 10 rods, 2 base 10 unit cubes",
-  "Warm-up 3": "1 piece of paper to fold",
+  "Warm-up 3": "1 paper strip",
   "Warm-up 4": "1 clock",
   "Check 5": "1 hundred square",
-  "Check 6": "1 piece of paper to fold",
-  "Check 7": "1 piece of paper to fold",
-  "I Do (slide 7)": "1 hundred square",
+  "Check 6": "1 paper strip",
+  "Check 7": "1 paper strip",
+  "I Do (slide 7)": "2 hundred squares",
   "I Do (slide 8)": "1 hundred square",
   "I Do (slide 9)": "1 hundred square",
+  "We Do (slide 10)": "1 hundred square",
   "We Do (slide 11)": "1 hundred square",
   "We Do (slide 12)": "1 hundred square",
   "We Do (slide 13)": "1 hundred square",
@@ -26,6 +28,9 @@
   "Exit 2": "1 hundred square",
   "You Do (slide 20)": "1 hundred square",
   "You Do (slide 21)": "3 base 10 flats, 1 hundred square",
-  "You Do (slide 22)": "1 hundred square"
- }
+  "You Do (slide 22)": "1 hundred square",
+  "You Do (slide 23)": "2 hundred squares"
+ },
+ "none": [],
+ "guessed": []
 }

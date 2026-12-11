@@ -1,8 +1,28 @@
 {
  "slug": "pk-rotate-shapes",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 2": "5 counters, 1 ten frame",
-  "Warm-up 3": "10 counters, 1 ten frame",
-  "We Do (slide 11)": "1 square tile"
- }
+  "Warm-up 2": "5 counters, 1 five frame",
+  "Warm-up 3": "13 counters, 1 ten frame",
+  "Warm-up 4": "1 balance scale per group, 1 sweet, 1 brick",
+  "Check 5": "1 circle block, 1 triangle block, 1 square block",
+  "Check 6": "1 hexagon pattern block",
+  "I Do (slide 7)": "1 triangle block",
+  "I Do (slide 8)": "1 square block",
+  "We Do (slide 9)": "1 triangle block",
+  "We Do (slide 10)": "1 triangle block",
+  "We Do (slide 11)": "1 triangle tile",
+  "We Do (slide 12)": "1 trapezoid pattern block",
+  "You Do (slide 13)": "1 square block, 1 circle block, 1 triangle block",
+  "You Do (slide 14)": "1 rectangle block",
+  "1 · ★": "1 square block, 1 circle block, 1 triangle block",
+  "2 · ★★": "1 rectangle block",
+  "Exit 1": "1 rectangle block",
+  "You Do (slide 17)": "3 triangle blocks",
+  "You Do (slide 18)": "1 triangle block"
+ },
+ "none": [
+  "Warm-up 1"
+ ],
+ "guessed": []
 }

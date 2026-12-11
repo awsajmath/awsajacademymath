@@ -1,20 +1,30 @@
 {
  "slug": "pk-verbal-counting-beyond-20",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "9 counters, 1 ten frame",
-  "Warm-up 2": "12 square tiles",
+  "Warm-up 2": "1 circle, 1 triangle, 1 square tile",
+  "Warm-up 3": "2 ribbons",
   "Warm-up 4": "16 linking cubes",
-  "Check 5": "10 counters, 1 ten frame, 10 small objects",
-  "Check 6": "1 number track",
-  "I Do (slide 7)": "10 counters, 1 ten frame, 10 small objects",
-  "I Do (slide 8)": "10 counters, 1 ten frame, 10 small objects",
+  "Check 5": "17 counters, 2 ten frames",
+  "Check 6": "1 floor number track for the class",
+  "I Do (slide 7)": "27 counters, 3 ten frames",
+  "I Do (slide 8)": "18 counters, 2 ten frames",
   "We Do (slide 9)": "23 counters, 3 ten frames",
-  "We Do (slide 10)": "10 counters, 1 ten frame, 10 small objects",
-  "You Do (slide 14)": "10 counters, 1 ten frame, 10 small objects",
-  "You Do (slide 15)": "10 counters, 1 ten frame, 10 small objects",
-  "1 · ★": "10 counters, 1 ten frame, 10 small objects",
-  "2 · ★": "10 counters, 1 ten frame, 10 small objects",
-  "You Do (slide 18)": "20 counters, 2 ten frames",
-  "You Do (slide 20)": "1 set of number cards"
- }
+  "We Do (slide 10)": "21 counters, 3 ten frames",
+  "We Do (slide 11)": "1 floor number track for the class",
+  "We Do (slide 13)": "1 floor number track for the class",
+  "You Do (slide 14)": "22 counters, 3 ten frames",
+  "You Do (slide 15)": "25 counters, 3 ten frames",
+  "1 · ★": "22 counters, 3 ten frames",
+  "2 · ★": "25 counters, 3 ten frames",
+  "Exit 1": "1 floor number track for the class",
+  "You Do (slide 18)": "24 counters, 3 ten frames",
+  "You Do (slide 19)": "1 floor number track for the class",
+  "You Do (slide 20)": "6 number cards (22 to 27)"
+ },
+ "none": [
+  "We Do (slide 12)"
+ ],
+ "guessed": []
 }

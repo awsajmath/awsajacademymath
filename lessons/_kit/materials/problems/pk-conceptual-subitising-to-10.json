@@ -1,8 +1,12 @@
 {
  "slug": "pk-conceptual-subitising-to-10",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "10 counters, 1 ten frame",
-  "Check 5": "10 counters, 2 dice per group",
+  "Warm-up 2": "1 circle tile, 1 square tile, 1 triangle tile",
+  "Warm-up 3": "2 picture cards (sun, moon)",
+  "Warm-up 4": "2 ribbons",
+  "Check 5": "4 counters",
   "Check 6": "5 counters",
   "I Do (slide 7)": "6 counters",
   "I Do (slide 8)": "8 counters",
@@ -15,10 +19,12 @@
   "You Do (slide 15)": "7 counters, 1 ten frame",
   "1 · ★": "6 counters",
   "2 · ★": "7 counters, 1 ten frame",
-  "Exit 1": "8 counters, 1 plate or cup",
+  "Exit 1": "8 counters, 1 plate",
   "Exit 2": "10 counters, 1 ten frame",
   "You Do (slide 18)": "9 counters",
-  "You Do (slide 19)": "8 counters, 3 plates or cups",
+  "You Do (slide 19)": "23 counters, 3 paper plates",
   "You Do (slide 20)": "10 counters"
- }
+ },
+ "none": [],
+ "guessed": []
 }

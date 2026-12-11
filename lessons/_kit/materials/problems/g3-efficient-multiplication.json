@@ -1,10 +1,13 @@
 {
  "slug": "g3-efficient-multiplication",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 2": "6 base 10 flats",
-  "Warm-up 3": "2 coins and notes",
+  "Warm-up 1": "9 base 10 rods, 12 base 10 unit cubes",
+  "Warm-up 2": "6 base 10 flats, 1 base 10 rod, 5 base 10 unit cubes",
+  "Warm-up 3": "2 notes and 2 coins",
   "Warm-up 4": "1 clock",
   "Check 5": "8 base 10 rods",
+  "Check 6": "2 base 10 rods, 12 base 10 unit cubes",
   "Check 7": "8 counters",
   "I Do (slide 7)": "48 counters",
   "I Do (slide 8)": "48 counters, 1 ruler",
@@ -16,17 +19,19 @@
   "You Do (slide 14)": "72 counters",
   "You Do (slide 15)": "70 counters",
   "You Do (slide 16)": "90 counters",
-  "You Do (slide 17)": "10 counters",
+  "You Do (slide 17)": "150 counters",
   "1 · ★": "72 counters",
   "2 · ★": "70 counters",
   "3 · ★★": "90 counters",
-  "4 · ★★★": "10 counters",
+  "4 · ★★★": "150 counters",
   "Exit 1": "68 counters",
-  "Exit 2": "2 base 10 flats, 26 base 10 rods",
+  "Exit 2": "26 base 10 rods",
   "You Do (slide 20)": "60 counters",
-  "You Do (slide 21)": "7 counters",
-  "You Do (slide 22)": "60 counters",
-  "You Do (slide 23)": "1 base 10 flat, 18 base 10 rods",
+  "You Do (slide 21)": "56 counters",
+  "You Do (slide 22)": "63 counters",
+  "You Do (slide 23)": "18 base 10 rods",
   "You Do (slide 24)": "80 counters"
- }
+ },
+ "none": [],
+ "guessed": []
 }

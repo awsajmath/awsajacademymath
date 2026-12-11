@@ -1,23 +1,28 @@
 {
  "slug": "pk-identify-and-name-shapes-with-4-sides",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "4 counters",
-  "Warm-up 3": "1 small object",
+  "Warm-up 2": "3 apples",
+  "Warm-up 3": "1 big teddy, 1 small teddy",
+  "Warm-up 4": "1 ball",
   "Check 5": "4 linking cubes",
-  "Check 6": "4 plates or cups, 1 ruler",
-  "I Do (slide 7)": "4 square tiles, 5 stickers",
-  "I Do (slide 8)": "4 square tiles",
-  "We Do (slide 9)": "4 plates or cups, 5 2D shapes",
-  "We Do (slide 10)": "2 plates or cups, 12 square tiles",
-  "We Do (slide 11)": "4 square tiles",
-  "We Do (slide 12)": "4 paper clips or blocks",
-  "You Do (slide 13)": "12 square tiles",
+  "Check 6": "1 ruler, 1 hoop",
+  "I Do (slide 7)": "1 square tile, 4 stickers",
+  "I Do (slide 8)": "1 rectangle tile",
+  "We Do (slide 9)": "5 2D shapes, 1 hoop",
+  "We Do (slide 10)": "2 hoops, 1 set of 2D shapes",
+  "We Do (slide 11)": "1 square tile",
+  "We Do (slide 12)": "4 craft sticks",
+  "You Do (slide 13)": "1 square tile",
   "You Do (slide 14)": "4 counters",
-  "You Do (slide 15)": "12 square tiles",
-  "1 · ★": "12 square tiles",
+  "You Do (slide 15)": "1 rectangle tile",
+  "1 · ★": "1 square tile",
   "2 · ★": "4 counters",
-  "3 · ★★": "12 square tiles",
-  "Exit 1": "12 square tiles",
-  "You Do (slide 18)": "4 paper clips or blocks"
- }
+  "3 · ★★": "1 rectangle tile",
+  "Exit 1": "1 set of 2D shapes",
+  "You Do (slide 18)": "4 craft sticks"
+ },
+ "none": [],
+ "guessed": []
 }

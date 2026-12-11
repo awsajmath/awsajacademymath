@@ -1,22 +1,32 @@
 {
  "slug": "g5-form-equations",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "72 counters",
   "Warm-up 2": "20 place value counters",
-  "Warm-up 3": "1 meter stick per group",
+  "Warm-up 3": "3 meter sticks per group",
   "Warm-up 4": "35 counters",
-  "Check 5": "10 counters, 2 linking cubes",
+  "Check 5": "2 linking cubes, 3 counters",
   "Check 6": "3 linking cubes",
   "Check 7": "23 counters",
-  "I Do (slide 7)": "11 counters, 2 linking cubes",
-  "I Do (slide 9)": "19 counters, 2 plates or cups",
+  "I Do (slide 7)": "14 counters, 2 linking cubes",
+  "I Do (slide 8)": "4 paper strips",
+  "I Do (slide 9)": "19 counters, 2 cups",
   "We Do (slide 10)": "18 counters, 3 linking cubes",
-  "We Do (slide 12)": "10 counters, 3 linking cubes",
+  "We Do (slide 11)": "4 paper strips",
+  "We Do (slide 12)": "4 linking cubes, 3 counters",
+  "We Do (slide 13)": "1 set of blank cards",
   "1 · ★": "12 counters, 4 linking cubes",
-  "2 · ★": "9 counters, 1 linking cube",
-  "5 · ★★": "11 counters, 3 plates or cups",
-  "Exit 2": "23 counters, 4 plates or cups",
-  "You Do (slide 17)": "10 coins and notes, 1 ruler",
-  "You Do (slide 18)": "3 counters, 2 plates or cups"
- }
+  "2 · ★": "14 counters, 1 linking cube",
+  "3 · ★": "5 paper strips",
+  "4 · ★★": "1 set of blank cards",
+  "5 · ★★": "15 counters, 3 cups",
+  "6 · ★★★": "4 paper strips",
+  "Exit 1": "6 paper strips",
+  "Exit 2": "23 counters, 4 cups",
+  "You Do (slide 17)": "6 picture cards, notes for QR 18",
+  "You Do (slide 18)": "17 counters, 2 cups"
+ },
+ "none": [],
+ "guessed": []
 }

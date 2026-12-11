@@ -1,22 +1,33 @@
 {
  "slug": "g5-formulae",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
   "Warm-up 1": "70 linking cubes",
   "Warm-up 2": "20 place value counters",
-  "Warm-up 3": "1 ruler, 1 right-angle checker",
-  "Warm-up 4": "12 counters, 4 plates or cups",
+  "Warm-up 3": "1 ruler, 1 angle maker",
+  "Warm-up 4": "12 counters, 4 cups",
   "Check 5": "34 counters",
-  "Check 6": "2 counters",
+  "Check 6": "3 square cards, 6 counters",
+  "Check 7": "24 square tiles (1 cm)",
+  "I Do (slide 7)": "3 square cards, 6 counters",
   "I Do (slide 8)": "40 counters",
   "I Do (slide 9)": "39 counters",
-  "We Do (slide 13)": "10 counters, 10 coins and notes",
+  "We Do (slide 10)": "4 sticks (6 cm each)",
+  "We Do (slide 11)": "4 word cards",
+  "We Do (slide 13)": "11 coins",
   "1 · ★": "24 counters",
+  "2 · ★": "21 square tiles",
   "3 · ★": "50 counters",
-  "4 · ★★": "10 counters, 10 coins and notes",
+  "4 · ★★": "18 coins",
   "5 · ★★": "21 counters",
   "6 · ★★": "70 counters",
   "7 · ★★★": "39 counters",
-  "Exit 1": "10 counters, 10 coins and notes",
+  "8 · ★★★": "4 sticks (3 cm each), 9 square tiles",
+  "Exit 1": "9 coins",
   "Exit 2": "48 counters"
- }
+ },
+ "none": [
+  "We Do (slide 12)"
+ ],
+ "guessed": []
 }

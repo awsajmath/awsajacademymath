@@ -1,21 +1,29 @@
 {
  "slug": "g5-draw-pie-charts",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
  "problems": {
-  "Warm-up 1": "19 place value counters",
+  "Warm-up 1": "36 place value counters",
   "Warm-up 2": "60 counters",
-  "Warm-up 3": "40 counters, 1 piece of paper to fold",
+  "Warm-up 3": "40 counters, 1 paper circle (to fold)",
   "Warm-up 4": "21 linking cubes",
   "Check 6": "9 place value counters",
   "Check 7": "20 counters",
-  "I Do (slide 7)": "100 linking cubes, 1 piece of paper to fold",
-  "I Do (slide 8)": "1 piece of paper to fold, 1 right-angle checker",
-  "We Do (slide 9)": "1 piece of paper to fold",
-  "We Do (slide 10)": "84 linking cubes",
+  "I Do (slide 7)": "36 linking cubes, 1 paper circle",
+  "I Do (slide 8)": "1 paper circle, 1 protractor",
+  "We Do (slide 9)": "1 paper circle",
+  "We Do (slide 10)": "30 linking cubes, 1 paper circle",
   "1 · ★": "40 linking cubes",
-  "2 · ★★": "90 linking cubes, 1 piece of paper to fold",
-  "Exit 1": "90 linking cubes, 1 piece of paper to fold",
-  "You Do (slide 14)": "1 piece of paper to fold",
-  "You Do (slide 15)": "1 piece of paper to fold",
-  "You Do (slide 17)": "1 piece of paper to fold, 1 right-angle checker"
- }
+  "2 · ★★": "36 linking cubes, 1 paper circle",
+  "Exit 1": "24 linking cubes, 1 paper circle",
+  "You Do (slide 14)": "1 paper circle",
+  "You Do (slide 15)": "1 paper circle",
+  "You Do (slide 17)": "1 paper circle, 1 protractor",
+  "You Do (slide 18)": "4 paper sectors, 1 paper circle"
+ },
+ "none": [
+  "3 · ★★★",
+  "Check 5",
+  "You Do (slide 16)"
+ ],
+ "guessed": []
 }
