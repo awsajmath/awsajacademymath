@@ -1,0 +1,29 @@
+{
+ "slug": "g4-efficient-strategies-for-adding-and-subtracting-decimals",
+ "scripts": {
+  "c5cb95f7c9": "6 eights is 5 eights / and *1 more eight*. | 40 + 8 = [48]. / 6 × 8 = [48].",
+  "3b9a5532a9": "I subtract *each place*. / No exchange here. | 845 − 321 = [524].",
+  "1764f14dc4": "682 is below 685. / I *round down* to 680. | 682 rounds / to [680].",
+  "93bca6c06f": "10 ones make 1 ten. / 10 tens make 1 hundred. / I *exchange*. | 6 + 5 = 11. / 0 + 9 + 1 = 10. / 406 + 295 = [701].",
+  "8307c90dea": "2.3 is 2 ones / and *3 tenths*. | 2.3 = 2 + [0.3].",
+  "4c0442a05c": "I add the *ones*. / The tenths stay. | 6 + 3 = 9. / 6 + 3.4 = [9.4].",
+  "355cd4f6ae": "0.5 is *half* of 1. / I jump back from 10. | 10 − 0.5 = [9.5].",
+  "1887ee9747": "I *look* at the numbers first. / Then I choose a method. | In my [head], / on a [number line], / or in [columns].",
+  "cd867f13cc": "1.76 is 1 + 0.7 + 0.06. / I jump *each part*. | 4, 4.7, [4.76]. / 3 + 1.76 = [4.76].",
+  "bb89470302": "I subtract the *ones* first. / Then the 0.33. | 16 − 6 = [10]. / 10 − 0.33 = [9.67].",
+  "9ff76a7a88": "I start with / the *greater number*. | 8 + 3 = [11]. / 11 + 0.1 = [11.1].",
+  "82e36b26cb": "I subtract 2, / *then* 0.7. | 8 − 2 = 6. / 6 − 0.7 = [5.3]. / Tiny is [not right].",
+  "49ea3abc02": "4.99 is close to 5. / I *round and adjust*. | 5 + 2.3 = [7.3]. / 7.3 − 0.01 = [7.29].",
+  "a20b9f6867": "Many exchanges, / no whole numbers: / I use *columns*. | The best way / is [the column method]. / I circle [c].",
+  "0329197a92": "I add the *ones*. / Then the tenths. | 6 + 3 = [9]. / 9 + 0.5 = [9.5].",
+  "04f6b50774": "I subtract the *ones* first. / Then the tenths. | 12 − 3 = [9]. / 9 − 0.6 = [8.4].",
+  "62129d288a": "QR 9.99 is close to QR 10. / I *round and adjust*. | The total is [QR 12.49]. / The change is [QR 7.51].",
+  "f58c21fb63": "I subtract the *ones* first. / Then the 0.25. | 15 − 4 = [11]. / 11 − 0.25 = [10.75].",
+  "ad45c01f09": "0.5 is *half* of 1. / I jump back from 7. | 7 − 0.5 = [6.5].",
+  "1af0b15a45": "I jump *3 ones*. / The tenths stay. | 4.2 + 3 = [7.2].",
+  "9d3917b50f": "5.99 is close to 6. / I *round and adjust*. | 6 + 3.2 = [9.2]. / 9.2 − 0.01 = [9.19].",
+  "978b6c865b": "I line up the points. / 10 hundredths make *1 tenth*. / I exchange. | 27.46 + 15.87 = [43.33].",
+  "2a29812821": "9.99 is 0.01 / *less than 10*. / So I take 0.01 off. | 10 + 4.5 = [14.5]. / 14.5 − 0.01 = [14.49]. / Amir is [right].",
+  "2e38b75b41": "2.99 is close to 3. / I *round and adjust*. | 3 + 1.4 = [4.4]. / 4.4 − 0.01 = [4.39]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g1-bonds-to-100-tens",
+ "lines": {
+  "89f626cff9": "Prerequisite first: 9 + 1 and 8 + 2 make 10. Then 7 + 3.",
+  "48ac87e77b": "Smaller: 1 rod first (10), then 2 rods (20). Then 3 rods.",
+  "fc553c84ff": "Smaller: 1 ten and 2 ones first (12). Say tens, then ones. Then 36.",
+  "61e5429804": "Pattern first: double 1 is 2, double 2 is 4, then double 4.",
+  "a85daa15e0": "Smaller: 9 + ? = 10 first. Then 3 + ? = 10.",
+  "b142918089": "Act it out: count 10 cubes into a tower. Say 10 ones make 1 ten.",
+  "5ce4ba024f": "Prerequisite first: count in 10s from 10 to 50 aloud. Then 60, 70, 80, and on.",
+  "55b55e9d3d": "Say it first: 3 + 7 = 10, so 3 tens + 7 tens = 10 tens. Then 6 + 4 and 60 + 40.",
+  "2f64e2e85e": "Prerequisite first: 3 + 7 = 10 alone. Then say it as tens: 3 tens + 7 tens.",
+  "097ace7b2c": "Prerequisite first: 1 + 9 = 10 alone. Then 1 ten + 9 tens.",
+  "d3f6b42251": "Give the fact: 7 + 3 = 10 is written. Student finds 70 + ? = 100.",
+  "105689680b": "Prerequisite first: 5 + 5 = 10. Then 5 tens + 5 tens.",
+  "c61074dd15": "Give the fact: 9 + 1 = 10 is written. Student finds 90 + ? = 100.",
+  "dbf4dffb40": "Choice of 2: show 30 + 7 and 30 + 70. Ask, which makes 100?",
+  "ab8d6bc01d": "Choice of 2: show only 30 + 70 and 20 + 90. Say each bond to 10 first.",
+  "08b74ba4ff": "Give the fact: 6 + 4 = 10 is written. Student finds 60 + ? = 100.",
+  "075175ef84": "Fewer: do ? + 10 = 100 only. Give the bond: 9 + 1 = 10.",
+  "8a8f346c1f": "Choice of 2: show 6 + 40 and 60 + 40. Ask, which makes 100?",
+  "30646a73e2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "76ce94d1dc": "Fewer: do 2 + 8 = 10 only. Then say it as tens: 2 tens + 8 tens.",
+  "9856842330": "Prerequisite first: 5 + 5 = 10 alone. Then 50 + ? = 100.",
+  "18d4472fd8": "Fewer: do 40 + 60 and 20 + 70 only. Say 4 + 6, then 2 + 7.",
+  "3b20635d38": "Pattern first: say 1 + 9, 2 + 8, 3 + 7 in ones. Then do 20 + ? only.",
+  "b42fa50ef1": "Give the fact: 1 + 9 = 10 is written. Student makes it tens: 10 + 90. Then one more.",
+  "5cb6fc1085": "Give the fact: 8 + 2 = 10 is written. Student says it as tens: 8 tens + 2 tens."
+ }
+}

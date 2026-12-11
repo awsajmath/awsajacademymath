@@ -1,0 +1,30 @@
+{
+ "slug": "g3-thousands",
+ "lines": {
+  "d2392048d4": "Give the fact: 5 × 8 = 40 is written. Student adds 1 more 8 for 6 × 8.",
+  "5ca3368137": "Fewer: add the hundreds only, 400 + 200. Then add 25 + 50.",
+  "5ed6a0cac4": "Smaller: a bar of 3 equal parts, 1 shaded first. Say 1 third. Then the fifths bar.",
+  "49c8ab0e86": "Prerequisite first: count in 5s to 40 with the 8 minute numbers. Then read the hour.",
+  "04d4e4a903": "Smaller: how many tens make 50? Count 10, 20 up to 50. Then to 100.",
+  "57e127d80b": "Pattern first: say 7, 8, 9. Then say 700, 800, 900.",
+  "fc291fd284": "Choice of 2: say 4 or 40? Point to each flat as you count.",
+  "a26e3cac0a": "Prerequisite first: 10 tens make 100. Then 10 hundreds make 1,000.",
+  "6d6a05fedd": "Pattern first: say 1, 2, up to 7. Then say 1 thousand, 2 thousand, up to 7 thousand.",
+  "102644571a": "Smaller: count 2 cubes, 1,000, 2,000. Ask, what comes next? Then 5 cubes.",
+  "3133a405a6": "Prerequisite first: count in 10s to 100. Then count in 100s to 1,000.",
+  "056638dbce": "Pattern first: count 1, 2, 3, 4, 5. Then 1 thousand, 2 thousand, up to 5 thousand.",
+  "0e070beeb6": "Pattern first: count back 7, 6, 5, 4. Then 7,000, 6,000, 5,000, 4,000.",
+  "48ce93b870": "Smaller: 1 frame only, 10 hundreds = 1 thousand. Then 2 frames, then 4.",
+  "007ac58c9f": "Choice of 2: show only A and C. Ask, which is 4,000?",
+  "eca3c26e81": "Smaller: count 1 cube, then 2 cubes: 1,000, 2,000. Then 3 cubes.",
+  "f0495b4395": "Pattern first: count back 10, 9, 8, 7, 6. Then say each with thousand.",
+  "7bc8cc5f34": "Prerequisite first: is 10 even? Is 20 even? Then look at the ones digit of 1,000 and 2,000.",
+  "0b61bea7ec": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6c540b1ab3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "87b7c8d5a9": "Pattern first: count 1 to 6. Then say 1 thousand up to 6 thousand.",
+  "26e96c6691": "Pattern first: count 2, 3, 4, 5, 6. Then say each with thousand.",
+  "f9aa5626cd": "Smaller: 10 hundreds = 1 thousand first. Then 20 hundreds, then 30.",
+  "1dd690633f": "Give the first step: 9 − 4 = 5 stickers is written. Student says the points for 9 and for 5.",
+  "5af53b07e3": "Fewer: do 6,000 only. Give the fact 1 thousand = 10 hundreds."
+ }
+}

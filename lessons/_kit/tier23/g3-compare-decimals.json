@@ -1,0 +1,29 @@
+{
+ "slug": "g3-compare-decimals",
+ "lines": {
+  "2b49e554bd": "Give the fact: 4 × 7 = 28 is written. Student doubles it.",
+  "600c868cd2": "Prerequisite first: write 3 tenths as 0.3. Then put 4 hundredths in the next place.",
+  "84a70f21b8": "Prerequisite first: compare 307 and 370 (0 tens and 7 tens). Then the 4 thousands.",
+  "3fd55896a2": "Smaller: 45 + 78 first (exchange ones, then tens: 123). Then 345 + 278.",
+  "a770247002": "Prerequisite first: compare 7 and 1. Then 27 and 21.",
+  "63fb6a3ad4": "Choice of 2: 0.5 or 0.05? Point to the first place after the point (tenths) first.",
+  "715068bb60": "Partly done: 4 and the point are written. Student writes 2 tenths, then 3 hundredths.",
+  "45de8b98fb": "Prerequisite first: compare 7 tenths and 4 tenths alone. Then 6.73 and 6.48, with the ones the same.",
+  "edc3cf43a8": "Point: student points to the ones in each chart and says 2 and 1. Then writes the sign.",
+  "4aba1e6ee8": "Prerequisite first: compare 4 tenths and 2 tenths alone. Then 3.42 and 3.27.",
+  "64d9e96f41": "Point: student points to the ones, then the tenths, saying same. Then compares 6 and 2 hundredths.",
+  "7d9dffc816": "Prerequisite first: write 0.3 as 0.30. Then compare 16 hundredths and 30 hundredths.",
+  "621be66478": "Prerequisite first: 4 tenths is 40 hundredths. Show both on a hundredths grid, then compare.",
+  "c9601ef376": "Fewer: do 3.16 and 2.76 only (the ones decide). Then 5.34 and 5.39.",
+  "bb8d65c69d": "Point: student points to the ones in each chart and says 1 and 0. Then writes the sign.",
+  "8d69301e4f": "Choice of 2: show only 0.75 and 0.8. Compare the tenths, 7 and 8.",
+  "cb03e00d4c": "Fewer: do the first one only. Ask, which digits are more than 4?",
+  "6e2e080e5c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a1a4916cf5": "Fewer: do 6.73 and 2.98 only (ones: 6 and 2). Then 4.5 and 4.8.",
+  "ba920a6b42": "Fewer: do 0.5 and 0.29 first (tenths: 5 and 2). Then the other 2.",
+  "cfca22f29e": "Fewer: check 3.1 and 2.48 only. Ask, ones first: which is greater than 2.5?",
+  "bb2ad008cd": "Fewer: do 0.5 < 0.72 only (tenths 5 and 7). Then 3.08 and 3.8.",
+  "05bc6b4d9b": "Smaller: a number between 3.0 and 3.2 first (3.1). Then check it is between 3.04 and 3.19.",
+  "5f9275c240": "Prerequisite first: compare 5 tenths and 7 tenths alone. Then read 0.5 < 0.72."
+ }
+}

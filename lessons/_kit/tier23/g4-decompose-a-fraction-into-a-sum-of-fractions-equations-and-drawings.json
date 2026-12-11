@@ -1,0 +1,31 @@
+{
+ "slug": "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+ "lines": {
+  "3865e71975": "Give the fact: 4 × 9 = 36 is written. Student says 36 ÷ 4.",
+  "b332529526": "Smaller: 1 fourth = ? eighths first (2). Then 3 fourths.",
+  "12efb8a5a0": "Smaller: 1 fourth = ? eighths first (2). Then 3 fourths.",
+  "39f1b05986": "Give the first step: all 4 sides 18, 12, 18, 12 are written. Student adds.",
+  "a9c1ba63f6": "Smaller: change from QR 40 for QR 37 first (3). Then from QR 50.",
+  "76d08e5c21": "Smaller: 1 eighth shaded first. Then count 3 eighths.",
+  "7aeed6d0ad": "Smaller: 1 whole = 2 halves first. Then 1 whole in fifths.",
+  "bad5fc3c6b": "Choice of 2: 5 = 2 + 3 or 5 = 2 + 4?",
+  "1b797d0d5e": "Prerequisite first: split 3 into 1 and 2. Then 3 eighths = 1 eighth + 2 eighths.",
+  "de06df56a2": "Fewer: do 1 way only, 3 eighths = 1 eighth + 2 eighths.",
+  "d1116c79f5": "Give the first step: the first hop, 2 sixths, is written. Student counts the second hop.",
+  "f8dd48b808": "Prerequisite first: 1 whole = 8 eighths. Then 2 wholes and 1 eighth.",
+  "82a703aba9": "Give the split: 5 is 2 and 3 is written. Student colors 2 sixths and 3 sixths.",
+  "0dcf02c599": "Smaller: 2 fifths in 2 colors first (1 + 1). Then 4 fifths.",
+  "79098dd2d4": "Choice of 2: is the missing hop 2 tenths or 3 tenths? Check 3 + ? + 2 = 7.",
+  "6b74e3756b": "Prerequisite first: 1 whole = 4 fourths. Then 1 and 1 fourth.",
+  "8e8df645bb": "Smaller: 3 eighths in 2 colors first (1 + 2). Then 5 eighths.",
+  "1eacbe1677": "Fewer: 2 colors only: 6 sevenths = 3 sevenths + 3 sevenths. Then 3 colors.",
+  "22a78834a0": "Smaller: 2 fifths = 1 fifth + 1 fifth first. Then 4 fifths.",
+  "7d28d90287": "Smaller: 1 and 3 fifths first (5 fifths + 3 fifths). Then 2 and 3 fifths.",
+  "fd444b2bfa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1053acca34": "Smaller: 3 tenths as 2 hops (1 + 2) first. Then 6 tenths.",
+  "eeb99ed4e7": "Give the first step: 5 sevenths = 1 seventh + ? is written. Student finds the second part.",
+  "d2ec586603": "Fewer: do 9 twelfths = ? + 4 twelfths only. Say 9 = ? + 4.",
+  "851263f1b7": "Prerequisite first: 4 tenths = 1 tenth + 3 tenths. Ask, did the denominator change?",
+  "ecbdd34d11": "Prerequisite first: 1 whole = 5 fifths. Then 1 and 2 fifths."
+ }
+}

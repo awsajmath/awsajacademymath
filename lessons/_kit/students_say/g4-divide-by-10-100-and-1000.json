@@ -1,0 +1,29 @@
+{
+ "slug": "g4-divide-by-10-100-and-1000",
+ "scripts": {
+  "23534e1e52": "9 × 7 is 10 sevens / *take away 1 seven*. | 70 − 7 = [63]. / 9 × 7 = [63].",
+  "65e13ea2a3": "46 is past 45. / I round up / to the *next ten*. | 46 rounds / to [50].",
+  "386b5a6c64": "I compare from / the *greatest place*. / 0 tens is less than 5 tens. | [7,005] is less / than 7,050.",
+  "07ea7f9200": "I count the *greatest notes* first. / 5, 10, 11, 12. | The total is [QR 12].",
+  "f518bf198e": "÷ 10: 6 tens / become *6 ones*. | 60 ÷ 10 = [6].",
+  "11fdc27edf": "*10 tens* make / 1 hundred. | 1 hundred = [10] tens.",
+  "8b5c11aebc": "The digit's *place* / gives its value. / The 5 is in the tens. | The 5 is worth [50], / [5 tens].",
+  "6cac813874": "÷ 10: every digit / moves *1 place right*. / ÷ 100 is 2 places. | 2,100 ÷ 100 = 21. / Every digit moves / [2] places right.",
+  "e6077a5834": "÷ 100: every digit / moves *2 places right*. | 2,400 ÷ 100 = [24].",
+  "ac9b4bbb03": "÷ 10: every digit / moves *1 place right*. / 3 hundreds become 3 tens. | 380 ÷ 10 = [38].",
+  "603b7f5ef8": "÷ 10: every digit / moves *1 place right*. | 150 ÷ 10 = [15].",
+  "9a88c8f572": "÷ 100: every digit / moves *2 places right*. / A 0 holds the ones. | 7,000 ÷ 100 = [70].",
+  "cd0d9932b1": "÷ 100 is 2 places, / *not 1*. | 5,000 ÷ 100 = [50], / not 500. / I circle [No].",
+  "2dfea214c1": "*Multiply undoes divide*. / × 10 moves the digits / 1 place left. | 23 × 10 = [230]. / [230] ÷ 10 = 23.",
+  "fa6d856454": "÷ 10: every digit / moves *1 place right*. | 260 ÷ 10 = [26].",
+  "139c88670f": "÷ 10, ÷ 100, ÷ 1,000: / *1, 2, 3 places* right. | 5,000 ÷ 10 = [500]. / 5,000 ÷ 100 = [50]. / 5,000 ÷ 1,000 = [5].",
+  "ee27fb55f7": "÷ 100: every digit / moves *2 places right*. | 3,600 ÷ 100 = [36].",
+  "5eb60b6267": "1, 2, 3 places right. / The answer *stays* 32. | 320 ÷ 10 = [32]. / 3,200 ÷ 100 = [32]. / 32,000 ÷ 1,000 = [32].",
+  "27ba81d5fc": "÷ 100 is 2 places, / *not 1*. | 4,000 ÷ 100 = [40]. / It is [false].",
+  "431f3022f7": "I *check* each one. / 6,000 ÷ 10 = 600. | [600 ÷ 10], [6,000 ÷ 100] / and [60,000 ÷ 1,000] / equal 60.",
+  "745df830d5": "1,000 g = 1 kg, / so I *divide* by 1,000. | 8,000 ÷ 1,000 = [8]. / 8,000 g = [8] kg.",
+  "807023e103": "÷ 100: every digit / moves *2 places right*. | 4,700 ÷ 100 = [47].",
+  "2148d31111": "100 cm = 1 m, / so I *divide* by 100. | 900 ÷ 100 = [9]. / 900 cm = [9] m.",
+  "8dda9a29d9": "÷ 10: every digit / moves *1 place right*. / The 0 holds the ones. | 4,500 ÷ 10 = [450]."
+ }
+}

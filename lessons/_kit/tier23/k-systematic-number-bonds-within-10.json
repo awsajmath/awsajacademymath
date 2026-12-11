@@ -1,0 +1,25 @@
+{
+ "slug": "k-systematic-number-bonds-within-10",
+ "lines": {
+  "16abe4d237": "Smaller: count 5 counters first, then 9. Stop on the last number and say it.",
+  "a11277007b": "Choice of 2: show only the square and a triangle. Ask, which has 4 sides the same?",
+  "aef4f03811": "Pair it: 2 cubes or 4 cubes first, which is less? Then 5 or 8.",
+  "1132866f7e": "Smaller: the number before 3 first, then before 7. Say: 1 less.",
+  "737f80de27": "Smaller: parts 2 and 1 first. Then parts 6 and 3.",
+  "1958673ed9": "Smaller: count 4 dots first, then 7. Touch each dot once.",
+  "4cba707439": "Smaller: 2 red and 1 yellow make 3 first. Then 5 red and 2 yellow.",
+  "07914a52de": "Act it out: 4 counters, all red. Turn over 1 at a time and say each bond aloud.",
+  "a5bc1b33e4": "Smaller: all the bonds to 2 first: 2 + 0, 1 + 1, 0 + 2. Then bonds to 4.",
+  "013991cc83": "Pattern first: 5 + 0, then 4 + 1. Ask, what changed? Then the next bond.",
+  "5ebd96ca33": "Fewer: do 1 + 7 only. Then ask, what is the last bond, all yellow?",
+  "489b3b31ef": "Pattern first: 7 + 0, 6 + 1, 5 + 2. Ask, what changes each time? Then the gap.",
+  "b02f490b3f": "Prerequisite first: say all red (3 + 0) and all yellow (0 + 3). Then check Tiny's list.",
+  "5bfeb0b97e": "Smaller: 2 counters, all yellow: 0 + 2 first. Then 7 counters.",
+  "ff800c8437": "Pattern first: 7 + 2, 6 + 3, 5 + 4. Ask, what comes next?",
+  "0f1c1dc908": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2278f122a8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e1411e1e46": "Prerequisite first: all red is 2 + 0, all yellow is 0 + 2. Then find the middle bond.",
+  "40d94ab972": "Fewer: do 1 + 5 only. Then ask, all yellow is what bond?",
+  "f837a9340b": "Partly done: Eva's list is put in order: 5 + 0, 4 + 1, 3 + 2, gap, 1 + 4, 0 + 5. Student finds the gap."
+ }
+}

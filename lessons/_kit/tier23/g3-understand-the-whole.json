@@ -1,0 +1,30 @@
+{
+ "slug": "g3-understand-the-whole",
+ "lines": {
+  "dc5d308018": "Give the fact: 4 × 4 = 16 is written. Double it for 8 × 4.",
+  "70da8627b9": "Smaller: 15 + 26 first, one exchange. Then 415 + 286.",
+  "55274c38d4": "Fewer: count the 2 coins only, 25 and 10. Then add the QR 1 note.",
+  "13bb2734c3": "Prerequisite first: count in 5s to 55 on the clock. Then read the hour hand.",
+  "757260d1c5": "Fewer: count all the parts only and say 5. Then count the shaded parts.",
+  "914ac94226": "Choice of 2: point to the top numbers. Ask, which one is 1?",
+  "a90f8e1b74": "Choice of 2: show this circle and a circle cut in equal halves. Ask, which has equal parts?",
+  "bb9b721b5c": "Smaller: a bar of 2 parts first, 2 halves make 1 whole. Then 6 sixths.",
+  "d7c784df84": "Smaller: a bar of 2 parts first, each is 1 half. Then 4 parts.",
+  "4ed10c161b": "Smaller: 2 halves, both shaded, first. Say 2 halves is 1 whole. Then 8 eighths.",
+  "09f3140d6e": "Prerequisite first: 3 and what make 5? Then shade that many parts.",
+  "3594953f47": "Fewer: check A and B only. Ask, same size parts? Then C and D.",
+  "e3890a89e3": "Prerequisite first: 3 and what make 7? Then shade that many parts.",
+  "6f841e9da6": "Prerequisite first: 5 and what make 9? Then say it in ninths.",
+  "16fc33207d": "Pair it: show this shape beside a square cut in 4 equal parts. Ask, what is different?",
+  "3465564292": "Smaller: a bar of 3 parts first, each is 1 third. Then 6 parts.",
+  "fd1113a3fd": "Prerequisite first: 5 and what make 8? Then shade that many parts.",
+  "353a4e1d00": "Fewer: ask, could it be 1 sixth? Could it be 5 sixths? Lift the paper to check.",
+  "6bf58ecbb6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0b0623945f": "Smaller: a grid of 4 squares, all shaded, first. 4 fourths is 1 whole. Then 9.",
+  "6ab367845f": "Fewer: do 2 sevenths only. Give the bond: 2 and 5 make 7.",
+  "34d6f55f01": "Smaller: 2 halves first, both shaded. Ask, is it less than 1 whole? Then 4 fourths.",
+  "fae9c4080b": "Prerequisite first: 6 and what make 10? Then say it in tenths.",
+  "b0a1dff0fe": "Give the first step: 3 tenths + 2 tenths = 5 tenths is written. Student finds what makes 10.",
+  "bf170c73c2": "Fewer: check A and B only. Ask, same size parts? Then C and D."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-find-emergent-features-e-g-units-digit-cycle",
+ "scripts": {
+  "3f18db49b4": "7 is 5 and 2. / 8 × 7 is / 8 *fives* and 8 twos. | 40 + 16 = [56]. / 8 × 7 = [56].",
+  "ea5a985114": "÷ 10: each digit / moves *1 place right*. | 350 is 35 tens. / 350 ÷ 10 = [35].",
+  "0c22e3ebd5": "3,749 is between / 3,740 and 3,750. / It is past *3,745*. | 3,749 rounds / to [3,750].",
+  "80e1b74ede": "*Perimeter* is the distance / all the way around. | 7 + 5 = 12. / 12 + 12 = [24]. / The perimeter is [24] cm.",
+  "400b663efa": "The *units digit* / tells odd or even. | 36 ends in 6, / so it is [even].",
+  "cc88d7d0b8": "The *units digit* / is the ones digit. | The units digit / of 274 is [4].",
+  "55b41127ec": "Each number / *adds 3*. | 1, 4, 7, [10].",
+  "f6cfc8207b": "I look at / the *units digits*. / I say what repeats. | 1, 4, 7, 10: / odd and even [alternate].",
+  "de861900be": "Adding 3 / changes odd to even / each time. | [O], [E], [O], [E], [O], [E]. / Odd and even [alternate].",
+  "3fdb5b46b9": "The *units digits* / repeat in a cycle. | 2, 6, [0], [4], [8], / then [2], [6] again.",
+  "acbfb866f9": "2 jumps of 5 / make *10*. | The units digit / is always [5] or [0].",
+  "4878ab7f58": "Odd + 2 / is still *odd*. | 3, 5, 7, [9], [11], [13]. / They are [all odd].",
+  "252e4245a0": "Even + 6 / is still *even*. | 4, 10, 16, [22], [28], [34]. / [All even]. / The units digits [repeat].",
+  "7d95ca36fd": "Adding 5 / changes odd to even / each time. | 7, 12, 17, [22], [27], [32]. / The units go 7, 2, 7, 2. / Odd and even [alternate].",
+  "4d6e30af01": "Odd and even / *alternate*. / Every 2nd number is even. | The 8th number is [22]. / Ann is [right].",
+  "c5aca5c995": "Even + 2 / is still *even*. | 2, 4, [6], [8], [10]. / They are [all even].",
+  "d255040924": "Odd + 4 / is still *odd*. | 1, 5, 9, [13], [17], [21]. / They are [all odd].",
+  "b89df8cd4a": "Even + 4 / is still *even*. / Every number is even. | 47 is odd, / so it is [not] in the pattern.",
+  "ef6a6fc509": "Adding 3 / changes even to odd / each time. | 2, 5, 8, [11], [14]. / Odd and even [alternate].",
+  "9fa976ad55": "Adding 5: / the units digits go / *3, 8, 3, 8*. | 3, 8, [13], [18], [23]. / I circle [13], [18] and [23].",
+  "bc3e2a491b": "Adding 10 / changes the tens, / *not the ones*. | The units digit / is always [4]. / I circle [b].",
+  "dc05641557": "Adding 3 / changes odd to even / each time. | 3, 6, 9, [12], [15], [18]. / Odd and even [alternate].",
+  "ddfc787044": "The *units digits* / repeat in a cycle. | 6, 10, 14, [18], [22], [26]. / Next is 30. / The next units digit is [0].",
+  "af23599394": "Adding 10 / does not change / the *units digit*. | It always ends in 5, / so it is always [odd]. / [No] even numbers.",
+  "a608bd8de8": "The *units digits* / repeat in a cycle. | 4, 8, [12], [16], [20]. / Units: [4], [8], [2], [6], [0]."
+ }
+}

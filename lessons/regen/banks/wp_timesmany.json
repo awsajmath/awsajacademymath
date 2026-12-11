@@ -1,0 +1,31 @@
+{
+  "type": "wp_timesmany", "schema": "Times as many",
+  "about": "Times as many story frames (L1, Tim 11 Dec): G4 and G5, 12 per grade (band 0 easy x5, band 1 medium x5, band 2 hard x2). Numbers: one bar is e, the other is k times as many, t = k x e. product: t unknown; one: e unknown (the text gives t and k); times: k unknown (the text gives t and e). types/wp.js fills the names and numbers; types/wp_solve.js checks every frame.",
+  "frames": [
+    {"id": "g4-tm-e1", "grade": "G4", "band": 0, "unknown": "product", "text": "{B} has {e} stickers. {A} has {k} times as many stickers. How many stickers does {A} have?", "unit": "stickers", "nums": {"k": [2, 5], "e": [3, 10]}},
+    {"id": "g4-tm-e2", "grade": "G4", "band": 0, "unknown": "product", "text": "A small jar has {e} dates. A big jar has {k} times as many. How many dates are in the big jar?", "unit": "dates", "nums": {"k": [2, 5], "e": [3, 10]}},
+    {"id": "g4-tm-e3", "grade": "G4", "band": 0, "unknown": "product", "text": "A young camel is {e} years old. Its mother is {k} times as old. How many years old is the mother?", "unit": "years", "nums": {"k": [3, 5], "e": [2, 5]}},
+    {"id": "g4-tm-e4", "grade": "G4", "band": 0, "unknown": "product", "text": "{B} reads {e} pages. {A} reads {k} times as many pages. How many pages does {A} read?", "unit": "pages", "nums": {"k": [2, 5], "e": [3, 10]}},
+    {"id": "g4-tm-e5", "grade": "G4", "band": 0, "unknown": "product", "text": "A red ribbon is {e} cm long. A blue ribbon is {k} times as long. How many cm long is the blue ribbon?", "unit": "cm", "nums": {"k": [2, 5], "e": [3, 10]}},
+    {"id": "g4-tm-m1", "grade": "G4", "band": 1, "unknown": "one", "text": "{A} has {t} shells. That is {k} times as many as {B}. How many shells does {B} have?", "unit": "shells", "nums": {"k": [2, 9], "e": [3, 10]}},
+    {"id": "g4-tm-m2", "grade": "G4", "band": 1, "unknown": "times", "text": "The big jar has {t} dates. The small jar has {e} dates. How many times as many dates?", "unit": "times", "nums": {"k": [2, 9], "e": [3, 10]}},
+    {"id": "g4-tm-m3", "grade": "G4", "band": 1, "unknown": "one", "text": "A tower is {t} meters tall. A house is next to it. The tower is {k} times as tall. How many meters tall is the house?", "unit": "meters", "nums": {"k": [2, 9], "e": [6, 12]}},
+    {"id": "g4-tm-m4", "grade": "G4", "band": 1, "unknown": "product", "text": "{B} has {e} riyals. {A} has {k} times as many riyals. How many riyals does {A} have?", "unit": "riyals", "nums": {"k": [2, 6], "e": [12, 40]}},
+    {"id": "g4-tm-m5", "grade": "G4", "band": 1, "unknown": "one", "text": "A pigeon flies some km. A falcon flies {k} times as far. The falcon flies {t} km. How many km does the pigeon fly?", "unit": "km", "nums": {"k": [2, 9], "e": [3, 10]}},
+    {"id": "g4-tm-h1", "grade": "G4", "band": 2, "unknown": "product", "text": "A dhow carries {e} kg of fish. A ship carries {k} times as much. How many kg does the ship carry?", "unit": "kg", "nums": {"k": [2, 9], "e": [120, 450]}},
+    {"id": "g4-tm-h2", "grade": "G4", "band": 2, "unknown": "one", "text": "A town has some trees. A city has {k} times as many. The city has {t} trees. How many trees does the town have?", "unit": "trees", "nums": {"k": [2, 9], "e": [120, 999]}, "max": 9999},
+
+    {"id": "g5-tm-e1", "grade": "G5", "band": 0, "unknown": "product", "text": "{B} saves {e} riyals. {A} saves {k} times as many riyals. How many riyals does {A} save?", "unit": "riyals", "nums": {"k": [3, 9], "e": [25, 99]}},
+    {"id": "g5-tm-e2", "grade": "G5", "band": 0, "unknown": "product", "text": "A small farm has {e} sheep. A big farm has {k} times as many. How many sheep are on the big farm?", "unit": "sheep", "nums": {"k": [3, 9], "e": [25, 99]}},
+    {"id": "g5-tm-e3", "grade": "G5", "band": 0, "unknown": "product", "text": "A bus carries {e} people. A plane carries {k} times as many. How many people does the plane carry?", "unit": "people", "nums": {"k": [3, 9], "e": [25, 60]}},
+    {"id": "g5-tm-e4", "grade": "G5", "band": 0, "unknown": "product", "text": "A tree is {e} meters tall. A tower is {k} times as tall. How many meters tall is the tower?", "unit": "meters", "nums": {"k": [3, 9], "e": [12, 40]}},
+    {"id": "g5-tm-e5", "grade": "G5", "band": 0, "unknown": "product", "text": "A shop sells {e} cups on Sunday. It sells {k} times as many on Friday. How many cups does it sell on Friday?", "unit": "cups", "nums": {"k": [3, 9], "e": [25, 99]}},
+    {"id": "g5-tm-m1", "grade": "G5", "band": 1, "unknown": "one", "text": "A dhow carries some boxes. A ship carries {k} times as many. The ship carries {t} boxes. How many boxes does the dhow carry?", "unit": "boxes", "nums": {"k": [3, 9], "e": [25, 99]}},
+    {"id": "g5-tm-m2", "grade": "G5", "band": 1, "unknown": "times", "text": "A city has {t} schools. A town has {e} schools. How many times as many schools?", "unit": "times", "nums": {"k": [3, 12], "e": [12, 40]}},
+    {"id": "g5-tm-m3", "grade": "G5", "band": 1, "unknown": "one", "text": "{A} runs {t} meters at Aspire Park. That is {k} times as far as {B}. How many meters does {B} run?", "unit": "meters", "nums": {"k": [3, 9], "e": [120, 450]}},
+    {"id": "g5-tm-m4", "grade": "G5", "band": 1, "unknown": "times", "text": "A big tank holds {t} liters. A small tank holds {e} liters. How many times as many liters?", "unit": "times", "nums": {"k": [3, 12], "e": [25, 99]}},
+    {"id": "g5-tm-m5", "grade": "G5", "band": 1, "unknown": "product", "text": "A school has {e} students. A city has {k} times as many students. How many students does the city have?", "unit": "students", "nums": {"k": [12, 25], "e": [120, 450]}},
+    {"id": "g5-tm-h1", "grade": "G5", "band": 2, "unknown": "product", "text": "A small jug holds {e} liters. A big tank holds {k} times as much. How many liters does the big tank hold?", "unit": "liters", "nums": {"k": [2, 9], "e": [0.5, 2.5]}, "dec": 1},
+    {"id": "g5-tm-h2", "grade": "G5", "band": 2, "unknown": "one", "text": "A red rope is short. A blue rope is {k} times as long. The blue rope is {t} meters long. How many meters long is the red rope?", "unit": "meters", "nums": {"k": [2, 9], "e": [0.5, 2.5]}, "dec": 1}
+  ]
+}

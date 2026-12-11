@@ -93,7 +93,7 @@ L = dict(
              svg=big(hstack(grid(cell=30, write=True), text_lines(["(0, 0)", "(3, 2)", "(6, 4)", "(9, 6)"], fs=30, gap=18), gap=24), 56),
              work="", a="(0, 0), (3, 2), (6, 4), (9, 6) make a straight line."),
         dict(stars=1, prompt="Fill in the table. Then write the pairs.",
-             svg=TP([("Add 1", [0, 1, None]), ("Add 4", [0, None, None])], [(None, None)] * 3), work="", a="x: 0, 1, 2 · y: 0, 4, 8 · (0, 0), (1, 4), (2, 8)"),
+             svg=TP([("Add 1", [0, 1, None]), ("Add 4", [0, None, None])], [(None, None)] * 3), work="", a="x: 0, 1, 2; y: 0, 4, 8; (0, 0), (1, 4), (2, 8)"),
         dict(stars=2, prompt="Read the points. Write the pairs. Write the two rules.",
              svg=big(hstack(grid(cell=30, pts=[(0, 0, ""), (2, 3, ""), (4, 6, ""), (6, 9, "")]), vstack(pairs_row([(0, 0)] + [(None, None)] * 3, per=1, fs=24, bw=36), gap=8), gap=24), 56),
              work=f'<p class="frame">x: add {SBOX} &nbsp; y: add {SBOX}</p>', a="(0, 0), (2, 3), (4, 6), (6, 9). x: add 2, y: add 3."),

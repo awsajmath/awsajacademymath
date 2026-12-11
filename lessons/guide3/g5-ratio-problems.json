@@ -120,15 +120,51 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "How many students go with 4 teachers?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 20 · 2: 8 red, 4 blue · 3: 8 · 15 · 4: 20 · 5: 20",
-    "mistake": "Writing 8 by adding 3 to both."
+    "right": "20",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "8 red, 4 blue",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "20",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "20",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many pencils go with 12 pens?",
    "look_for": {
@@ -137,7 +173,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 20,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "How many oranges go with 10 apples?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "6 cups of juice is 3 groups of 2.",
    "ask": "How many cups of water?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Multiply both numbers by the same amount.",
    "ask": "Which ratio is the same as 2 : 3?",
    "look_for": {
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Multiply both numbers by the same amount.",
    "ask": "Which ratios are the same as 1 : 4?",
    "look_for": {
@@ -173,7 +209,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 24,
    "say": "2 : 3 has 5 parts, so each part is 6.",
    "ask": "How many blue counters?",
    "look_for": {
@@ -182,7 +218,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 25,
    "say": "Let's check if adding keeps a ratio the same.",
    "ask": "Is Tiny right?",
    "look_for": {

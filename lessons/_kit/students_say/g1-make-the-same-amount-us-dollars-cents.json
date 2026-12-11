@@ -1,0 +1,29 @@
+{
+ "slug": "g1-make-the-same-amount-us-dollars-cents",
+ "scripts": {
+  "b7176532cc": "8 and 8 is a *double*. / 8 needs 2 / to make 10. | 8 + 2 = 10. / 10 + 6 = [16]. / So 8 + 8 = [16].",
+  "c8c5650314": "I count the *value* / of each note. | QR 10, then 5 more. / There is QR [15].",
+  "ef63196320": "Each step / adds *2 more*. | 12, 14, 16, / then [18], [20].",
+  "ac112b2163": "I compare / the *tens* first. / 5 tens, 4 tens. | 54 is [greater] than 45. / I circle [54].",
+  "dc404e36d1": "The number / is its *value*. | The coin is worth [25] dh.",
+  "9a02866413": "I count the *value*. / Greatest coin first. | 10, 20, 25. / There is [25] dh.",
+  "4115d19402": "20 is the *whole*. / 10 is a part. | 10 + [10] = 20. / 20 is 10 and [10].",
+  "e127d10ed9": "Different coins / can have the *same value*. / I exchange, the value stays. | 5, 10, 15, 20, 25. / [5] coins of 5 dh / make 25 dh.",
+  "190d8e6030": "Different coins / can have the *same value*. | A is [60] dh. / B is [60] dh. / They are [the same].",
+  "ede83fad4f": "I count in *5s* to 25. | 5, 10, 15, 20, 25. / 25 dh is worth / [5] coins of 5 dh.",
+  "1c728cc500": "I count the *value* / of each set. | A is 25, [30]. / I circle [A].",
+  "e0ce772270": "I count in *5s* to 10. | 5, 10. / QR 10 is worth / [2] notes of QR 5.",
+  "a3c8615f5c": "75 is the *whole*. / 50 is a part. | 50 + [25] = 75. / The missing coin / is [25] dh.",
+  "c2280972b2": "*More coins* can be / less money. / I count the value. | A is [5] dh. / B is [50] dh. / It is [false].",
+  "a0d2b0725f": "I count in *5s* to 10. | 5, 10. / 10 dh is worth / [2] coins of 5 dh.",
+  "f32d9ba9ec": "60 is the *whole*. / 50 is a part. | 50 + [10] = 60. / The missing coin / is [10] dh.",
+  "bdf8b1ccf1": "First I count / Mo's *money*. / Then 3 coins, same value. | 25, 50, 60, 70, 80. / That is [80] dh. / [50], [25] and [5] dh.",
+  "4e4f8a27fc": "Different coins / can make / the *same value*. | [25], [25], [10] and [10] / make 70 dh.",
+  "becd85da61": "I count the *value* / of each set. | A is 10, 15, [20]. / I circle [A].",
+  "f9e9ddb265": "I count in *10s* to 50. | 10, 20, 30, 40, 50. / QR 50 is worth / [5] notes of QR 10.",
+  "1d7dd641a0": "I *add* each one. / Three make 40. | 25 + 10 + 1 = [36]. / I circle [d].",
+  "2561d0a8d5": "Different notes / can make the *same total*. | QR 10 + QR 5 = [15]. / 3 notes of QR 5 = [15].",
+  "687079ddb6": "Small coins and big coins / can make the *same total*. | Ali: 5 coins of 10 = [50]. / Sara: 25 + 25 = [50].",
+  "2e77a5137c": "I count the *value* / of each set. | 25 + 25 = [50]. / I circle [A]."
+ }
+}

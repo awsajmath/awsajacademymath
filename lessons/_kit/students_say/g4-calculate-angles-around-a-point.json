@@ -1,0 +1,30 @@
+{
+ "slug": "g4-calculate-angles-around-a-point",
+ "scripts": {
+  "5f40dcb8bd": "8 × 7 is / 8 fives and 8 *twos*. | 40 + 16 = [56]. / 8 × 7 = [56].",
+  "27d662370d": "*Perimeter* is / the distance all the way around. | 9 + 4 + 9 + 4 / = [26]. / The perimeter is [26] cm.",
+  "45c510f94a": "The first place / after the point / is *tenths*. | 0.7 is / [7] tenths.",
+  "3573fec515": "I *exchange* 1 hundred / for 10 tens, / then 1 ten for 10 ones. | 502 is 4 hundreds, / 9 tens, 12 ones. / 502 − 148 = [354].",
+  "210a5be51d": "A *full turn* / is 4 right angles. | 4 × 90° = [360°].",
+  "2ddb248511": "Angles on a straight line / make *180°*. | 180° − 70° = [110°].",
+  "401417d075": "I *count on* / from 130 to 360. | 70 + 160 = [230]. / 360 − 130 = [230].",
+  "00328c7326": "A *full turn* is 360°. / Angles around a point / make 360°. | The sum is [360°].",
+  "49c780749f": "Angles around a point / make *360°*. | 360° − 130° = [230°].",
+  "3a2bdba8df": "I add the angles / I know. / Then I *subtract* from 360°. | 137 + 157 = [294]. / 360° − 294° = [66°].",
+  "2ec33d0e91": "3 *equal angles* / share 360°. | 360° ÷ 3 = [120°].",
+  "845626bff4": "Angles around a point / make *360°*. | 360° − 75° = [285°].",
+  "9844604247": "I add the angles / I know. / Then I *subtract* from 360°. | 100 + 80 + 110 = [290]. / 360° − 290° = [70°].",
+  "d7ba1717e3": "The parts *add* / to make the whole angle. | 155° − 75° = [80°].",
+  "b94ac663e1": "Angles around a point / make *360°*. / Not 180°. | 360° − 130° = [230°]. / It is [false].",
+  "bd40762de6": "Angles around a point / make *360°*. | 360° − 60° = [300°].",
+  "9fb23dc7a3": "Angles around a point / make *360°*. | 360° − 170° = [190°].",
+  "549a63b39c": "4 right angles / make a *full turn*. | 90 + 90 + 90 = [270]. / 360° − 270° = [90°].",
+  "5bdf60db4a": "I add the angles / I know. / Then I *subtract* from 360°. | 145 + 70 = [215]. / 360° − 215° = [145°].",
+  "390d86fcbe": "The parts *add* / to make the whole angle. | 70° − 30° = [40°].",
+  "fb5b30a88b": "A set goes around / a point / when its *sum is 360°*. | I circle [90, 90, 180], / [200, 160] / and [120, 120, 120].",
+  "b60db218fc": "I add the angles / I know. / Then I *subtract* from 360°. | 190 + 65 + 48 = [303]. / 360° − 303° = [57°].",
+  "eca2b45477": "Angles around a point / make *360°*. | 90 + 90 = [180]. / 360° − 180° = [180°].",
+  "cafa29ffa3": "Angles around a point / make *360°*. | 115 + 95 = [210]. / 360° − 210° = [150°].",
+  "cae3df48e1": "The *same letter* / means the same size. | 360° − 220° = [140°]. / 140° ÷ 2 = [70°]."
+ }
+}

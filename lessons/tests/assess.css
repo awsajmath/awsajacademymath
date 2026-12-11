@@ -77,3 +77,8 @@
 .as-stopline .as-btns { margin-left: auto; }
 @media (max-width: 560px) { .as-ckwrap { position: static; padding: 8px 12px 0; } .as-strip { grid-template-columns: 1fr; } }
 @media print { .as-ck, .as-ckwrap, .as-keys { display: none; } }
+/* the at-a-glance pop-ups (lessons/tests/assess.js printBtn / formBtn): Print is an outline button like Key; a Google Form
+   that is not live yet is a dashed "coming" pill (never a dead link) */
+button.as-b { font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; }
+.as-b.as-off { background: var(--as-card); color: var(--as-ink2) !important; border: 2px dashed currentColor; padding: 0 12px; cursor: default; }
+.as-b.as-off:hover { filter: none; }

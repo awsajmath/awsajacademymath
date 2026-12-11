@@ -93,38 +93,38 @@
   },
   {
    "n": 11,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "How many pencils are in 5 packs?",
+   "say": "Now try this one on your own.",
+   "ask": "How many are left?",
    "look_for": {
-    "right": "1: 5 × 8 = 40 · 40 − 26 = 14 pencils · 2: 9 × 12 = 108 · 108 − 85 = 23 seats · 3: 3 × 123 = 369 · 1 + 8 = 9 people · 369 ÷ 9 = 41 marbles · 4: 5 × 12 × 6 = 360 · 9 × 16 × 8 = 1,152 · 1,152 − 360 = 792 more",
-    "mistake": "Dividing by 8 for 3: forgets Noor."
+    "right": "5 × 8 = 40",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 12,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "How many people share the marbles?",
+   "say": "Now try this one on your own.",
+   "ask": "How many seats are empty?",
    "look_for": {
-    "right": "1: 5 × 8 = 40 · 40 − 26 = 14 pencils · 2: 9 × 12 = 108 · 108 − 85 = 23 seats · 3: 3 × 123 = 369 · 1 + 8 = 9 people · 369 ÷ 9 = 41 marbles · 4: 5 × 12 × 6 = 360 · 9 × 16 × 8 = 1,152 · 1,152 − 360 = 792 more",
-    "mistake": "Writing 108 for 2: stops after the first step."
+    "right": "9 × 12 = 108",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 13,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "Do they eat 9 candies or 9 bags?",
-   "look_for": {
-    "right": "1: 12 × 16 = 192 · 192 − 9 = 183 candies · 2: 561 − 45 = 516 · 516 ÷ 24 = 21 r 12, so 21 full boxes",
-    "mistake": "Writing 84 for 1: takes away 9 bags."
-   }
-  },
-  {
-   "n": 14,
    "say": "Find the cost of each fruit first.",
    "ask": "What do 6 apples cost?",
    "look_for": {
     "right": "6 × 2 = 12 · 5 × 1 = 5 · 12 + 5 = QR 17",
     "mistake": "Writing QR 3: adds the prices only."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Now try this one on your own.",
+   "ask": "How many does each person get?",
+   "look_for": {
+    "right": "3 × 123 = 369",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -138,6 +138,33 @@
   },
   {
    "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "How many more stickers does B hold?",
+   "look_for": {
+    "right": "5 × 12 × 6 = 360",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How many people share the marbles?",
+   "look_for": {
+    "right": "1: 5 × 8 = 40 · 2: 9 × 12 = 108 · 3: 6 × 2 = 12 · 4: 3 × 123 = 369 · 5: 13 × 4 = 52 miles in 1 hour · 6: 5 × 12 × 6 = 360",
+    "mistake": "Writing 108 for 2: stops after the first step."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "Do they eat 9 candies or 9 bags?",
+   "look_for": {
+    "right": "1: 12 × 16 = 192 · 192 − 9 = 183 candies · 2: 561 − 45 = 516 · 516 ÷ 24 = 21 r 12, so 21 full boxes",
+    "mistake": "Writing 84 for 1: takes away 9 bags."
+   }
+  },
+  {
+   "n": 19,
    "say": "Find the total cost, then compare with QR 20.",
    "ask": "What do 7 pens cost?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "Find what they save in 1 week first.",
    "ask": "How much do they save each week?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Find what they save in 1 week first.",
    "ask": "How many 7s are in 343?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Every child needs a bottle, so round the packs up.",
    "ask": "How many packs of 9 do we need?",
    "look_for": {

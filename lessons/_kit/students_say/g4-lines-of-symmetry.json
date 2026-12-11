@@ -1,0 +1,30 @@
+{
+ "slug": "g4-lines-of-symmetry",
+ "scripts": {
+  "c6dbbf54e4": "9 groups of 7 is / *1 seven less* / than 10 groups. | 70 − 7 = [63]. / 9 × 7 = [63].",
+  "ab1191a46e": "A square has / *4 equal sides*. | 4 × 5 = [20]. / The perimeter is [20] cm.",
+  "d650add460": "*Obtuse* is greater than 90° / and less than 180°. | 120° is [obtuse].",
+  "6da7f2da72": "25 out of 100 / is 25 *hundredths*. | 25 hundredths = [0.25].",
+  "034e0c71d1": "I fold on the line. / Do the *halves match*? | The halves [match]. / I circle [Yes].",
+  "f4bc80f0ea": "*Vertical* is / straight up and down. | Line [B] is vertical.",
+  "65c1b372eb": "I *count the sides* / once each. | A hexagon has [6] sides.",
+  "62d4c550f1": "A *line of symmetry* / folds a shape / into 2 matching halves. | Each half is / a [mirror image] / of the other.",
+  "e516523a57": "I try each fold. / *Corner to corner* / does not match. | A rectangle has [2] lines: / 1 vertical, 1 horizontal.",
+  "40649115e7": "In the middle / is not enough. / The halves must *match*. | The parts are not mirror images. / I circle [No].",
+  "9a911698ac": "A square folds *4 ways*: / vertical, horizontal / and 2 diagonals. | A square has [4] lines of symmetry.",
+  "756998e46c": "Each shaded square / has a *mirror square*, / the same distance from the line. | The shape is [the mirror image] / on the right.",
+  "6d0e871d48": "A line of symmetry makes / *2 matching halves*. | I circle [B], [C] and [E].",
+  "26787c3b39": "A line of symmetry makes / *2 matching halves*. | A: [any line through the center]. / B: [vertical]. C: [any of 8]. / D: [vertical or horizontal].",
+  "72f9f46e90": "2 equal parts / are not always / *mirror images*. | The corners do not meet. / I circle [No].",
+  "e457291c4f": "2 equal sides, / so the line goes / from the *top vertex* down. | The triangle has [1] line: / [vertical].",
+  "2da4bc9406": "The left and right halves / are *mirror images*. | The halves match. / I circle [Yes].",
+  "f09912ac35": "*3 lines* go vertex to vertex. / 3 lines go side to side. | 3 + 3 = [6]. / A hexagon has [6] lines.",
+  "eadf373714": "I draw the *line first*. / Then I mirror each side. | A kite has exactly / [1] line of symmetry.",
+  "dcdcc8e773": "I try each fold. / Only the *vertical* fold / through the roof point matches. | The house has [1] line / of symmetry.",
+  "5fbe0a03b3": "Each square has a *mirror square*, / the same rows below the line. | The shape is [the mirror image] / below the line.",
+  "4efee9ca51": "Each line goes from a vertex / to the middle / of the *opposite side*. | 5 vertices: [5] lines. / I circle [d) 5].",
+  "1a225c4850": "I *count the lines* / on each shape. | The square has [4]. / The hexagon has [6]. / I circle [B] and [D].",
+  "882a457aed": "Equal parts / are not always / *mirror images*. | When I fold, / the 2 parts do not [match].",
+  "75518a9058": "I fold in my head. / The 2 triangles / are not *mirror images*. | I circle [No]."
+ }
+}

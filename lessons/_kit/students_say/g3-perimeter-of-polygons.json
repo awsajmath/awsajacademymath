@@ -1,0 +1,29 @@
+{
+ "slug": "g3-perimeter-of-polygons",
+ "scripts": {
+  "1213ab96ac": "6 eights is 5 eights / and *1 more* eight. | 5 × 8 = [40]. / 40 + 8 = [48]. / 6 × 8 = [48].",
+  "8248d0ba64": "1 *meter* is 100 centimeters. | 1 m = [100] cm.",
+  "fd0e8c315f": "A *right angle* / is a square corner. / Turned, it is still a right angle. | It fits: [Yes].",
+  "1f34fdf8fc": "I *exchange* 10 ones for 1 ten / and 10 tens for 1 hundred. | 6 + 8 = [14]. / 5 + 4 + 1 = [10]. / 356 + 248 = [604].",
+  "bbca407b5e": "I add in an *easy order*. / 6 and 4 make 10. | 10 + 7 = [17]. / 6 + 7 + 4 = [17].",
+  "540d607138": "40 and 37 are close. / I *count on*. | 38, 39, 40. / 40 − 37 = [3].",
+  "150a5c4a96": "*Perimeter* is the edge, / not the space inside. | It is [the distance around].",
+  "4b2dc332e5": "*Perimeter* is the distance around. / I add every side once. | 3 + 10 + 6 + 10 / = [29] cm.",
+  "9b5edac47c": "*Regular* means equal sides / and equal angles. | [B] is regular. / A's angles are [not equal].",
+  "8daebd3d0e": "I start at the top. / I add *every side* once. | 3 + 10 + 6 + 10 / = [29] cm.",
+  "0171b2031d": "Perimeter is the *whole*. / The sides are the parts. | The known sides make [34]. / 38 − 34 = [4] cm.",
+  "4915519535": "A pentagon has *5 sides*. / I add 5 lengths. | 6 + 6 + 4 / + 8 + 4 / = [28] cm.",
+  "8d6dd37c93": "*Regular*: every side / is 5 cm. | 6 sides of 5 cm. / 6 × 5 = [30] cm.",
+  "4a8eb801c3": "Take away the 2 lengths, / then *halve*. | 9 + 9 = [18]. / 30 − 18 = [12]. / 12 ÷ 2 = [6] cm.",
+  "455476460b": "A triangle has *3 sides*. / I add all 3. | 5 + 7 + 7 / = [19] cm.",
+  "81b18325ee": "Sides with the same *mark* / are equal. | 12 + 4 + 4 / + 12 + 7 / = [39] cm.",
+  "3d0b8e0844": "Perimeter take away / the *known sides* / gives the missing side. | The known sides make [31]. / 34 − 31 = [3] cm.",
+  "926e85ce85": "A triangle has *3 sides*. / I add all 3. | 6 + 8 + 8 / = [22] cm.",
+  "1b40c342a9": "Take away the 2 lengths, / then *halve*. | 8 + 8 = [16]. / 26 − 16 = [10]. / 10 ÷ 2 = [5] cm.",
+  "e65478ebfb": "*Regular*: 5 equal sides / of 9 cm. | 5 × 9 = [45] cm. / I circle [c].",
+  "01e1f34f05": "*Irregular*: not all sides / or not all angles are equal. | B's angles are [not equal]. / I circle [B].",
+  "7490349edf": "Length + width is *half* / the perimeter. / Then I double. | 47 + 28 = [75]. / 75 + 75 = [150] cm.",
+  "1f1b63914e": "*Regular* means equal sides / and equal angles. | The angles are [not equal]. / It is [False].",
+  "0e3423c050": "First the *perimeter*, / then take away from 40. | 6 × 5 = [30] m. / 40 − 30 = [10] m left."
+ }
+}

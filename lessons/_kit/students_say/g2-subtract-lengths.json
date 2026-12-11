@@ -1,0 +1,30 @@
+{
+ "slug": "g2-subtract-lengths",
+ "scripts": {
+  "95bcf9e53c": "Double 8 is 16. / *Subtract undoes add*. | 8 + 8 = 16, / so 16 − 8 = [8].",
+  "9c205d53b0": "*100 cm* / is 1 m. | 300 cm = [3] m.",
+  "48f6b34a39": "I take away *tens*. / The ones stay 3. | 8 tens − 3 tens / = [5] tens. / 83 − 30 = [53].",
+  "2c85997b1d": "Both are cm, / so I *add*. / 30 is 3 tens. | 45 + 30 = [75]. / It is [75] cm.",
+  "83945bc6cd": "*1 cm* / is 10 mm. | 3 cm = [30] mm.",
+  "0a0280dd48": "The *difference* / is the gap. / I count on from 2. | 6 − 2 = [4]. / The difference is [4].",
+  "2dcfac5478": "2 − 5: not enough. / I *exchange* 1 ten / for 10 ones. | 12 − 5 = [7]. / 6 − 4 = [2]. / 72 − 45 = [27].",
+  "86ba6da144": "The *difference* is / the gap between 2 lengths. | I subtract: / [74 cm − 38 cm].",
+  "2c4b011678": "Length is / *end take away start*. | 5 − 2 = [3]. / It is [3] cm.",
+  "5539fee449": "*Same unit* first. / 4 m 50 cm is 450 cm. | 450 − 145 = [305]. / The difference is [305] cm, / [3] m and [5] cm.",
+  "9bd35187ec": "*Convert* first. / 10 mm is 1 cm. | 3 cm − [1] cm / = [2] cm.",
+  "703de14488": "*How much longer* / means the difference. / I subtract. | 74 − 38 = [36]. / The rope is [36] cm longer.",
+  "e3e4f35924": "The distance is / *stop take away start*. | 17 + [37] = 54. / 54 − 17 = [37]. / Ali runs [37] m.",
+  "42138c5562": "2 − 6: not enough. / I *exchange* 1 ten / for 10 ones. | 12 − 6 = [6]. / 7 − 3 = [4]. / 82 − 36 = [46] cm.",
+  "3b57815a17": "*Convert* first. / 20 mm is 2 cm. / 1 m is 100 cm. | 6 − 2 = 4 cm, / not 4 mm: [false]. / 100 − 30 = 70: [true].",
+  "022e3ab9c2": "Length is / *end take away start*. | 7 − 3 = [4]. / The pencil is [4] cm.",
+  "fbf2885692": "*Convert* first. / 2 m is 200 cm. / I take away two times. | 200 − 65 = [135]. / 135 − 40 = [95]. / [95] cm is left.",
+  "062a69a36e": "Length is / *end take away start*. / It starts at 2, not 0. | 7 − 2 = [5]. / The crayon is [5] cm. / Omar is wrong: [No].",
+  "6351156859": "*Convert* first. / 3 m 60 cm is 360 cm. | 360 − 125 = [235]. / The difference is [235] cm.",
+  "d17a2b9327": "*Convert* first. / 20 mm is 2 cm. | 5 cm − 2 cm / = [3] cm.",
+  "5c59016baa": "Both are cm. / *Ones* first, / then tens. | 5 − 3 = [2]. / 6 − 2 = [4]. / 65 − 23 = [42] cm.",
+  "5b6205ec19": "4 − 7: not enough. / I *exchange* 1 ten / for 10 ones. | 14 − 7 = [7]. / 8 − 5 = [3]. / 94 − 57 = [37] cm.",
+  "21f6ca3ee9": "*Convert* first. / 30 mm is 3 cm. | 8 cm − [3] cm / = [5] cm.",
+  "82f95ca7d9": "*Convert* first. / 1 m is 100 cm. | 100 − 25 = [75]. / I circle [a], 75 cm.",
+  "801aa29247": "I measure / *from 0*. / Difference is length − width. | For example, / 28 − 21 = [7]. / The difference is [7] cm."
+ }
+}

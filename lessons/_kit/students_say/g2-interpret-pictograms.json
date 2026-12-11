@@ -1,0 +1,25 @@
+{
+ "slug": "g2-interpret-pictograms",
+ "scripts": {
+  "3bdfa8df8d": "*Multiply* is equal groups. / 6 groups of 5. | 5, 10, 15, 20, 25, 30. / 5 × 6 = [30].",
+  "27e5255081": "In *1 hour*, / the hour is 1 more. / The minutes stay. | 1 hour after 3:15 / is [4:15].",
+  "089e179947": "30 is *3 tens*. / Only the tens digit changes. | 55, 65, 75. / 45 + 30 = [75].",
+  "0a87fffe4a": "25 and 25 / *make 50*. | 25 + 25 = 50. / 50 + 10 = [60]. / There are [60] dirhams.",
+  "d0e85da03c": "*Multiply* is equal groups. / 4 groups of 10. | 10, 20, 30, 40. / 10 × 4 = [40].",
+  "7f626d2e7b": "*Half* is 2 equal parts. | 5 and 5 make 10. / Half of 10 is [5].",
+  "38e1822d18": "15 is 10 and 5. / I take away / the *10*, then the 5. | 40 − 10 = 30. / 30 − 5 = [25].",
+  "e914239dbe": "I read the *key* first. / Half a symbol / is half the key. | 1 star is 10. / Half a star is [5].",
+  "53b9730348": "I read the *key* first. / 1 star is 10. / I count in 10s. | 10, 20, 30, 40. / 4 stars represent [40].",
+  "464eecc18b": "1 star is 10. / *Half* a star / is half of 10. | 10 + 5 = [15] ice creams.",
+  "df4df90486": "Same key, / so the *longest* row / shows the most. | [Wednesday] has the most.",
+  "9c093fbcde": "How many more / is the *difference*. | Wednesday 40, Tuesday 20. / 40 − 20 = [20] more.",
+  "27693d7426": "I *add* Monday and Tuesday. / Then I compare. | 30 + 20 = 50. / 50 > 40. / It is [true].",
+  "f8c561fcfd": "I *add* every day. | 30 + 20 + 40 = 90. / 15 + 25 = 40. / 90 + 40 = [130].",
+  "e1d280fd24": "I read the *key* first. / 1 square is 2. / Half a square is 1. | Red: 5 squares, [10] cars. / Blue: 6 and 1, [7] cars.",
+  "b8c0b5bf37": "How many more / is the *difference*. | White 12, red 10. / 12 − 10 = [2] more.",
+  "460f5ec770": "I *add* every row. / 7 and 3 make 10. | 10 + 10 + 12 / = [32] cars.",
+  "1a6f005311": "1 star is 10. / *Half* a star / is half of 10. | 10 + 10 + 5 / = [25] ice creams.",
+  "e985e079df": "I use the *key* first, / then compare with 8. | Red 10, white 12, / blue 7, yellow 3. / I circle [red] and [white].",
+  "8bcb99f2c4": "Same symbols, / different *key*, / different amount. | 4 × 5 = [20]. / 4 × 10 = [40]. / Jo is right: [No]."
+ }
+}

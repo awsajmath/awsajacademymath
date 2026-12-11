@@ -1,0 +1,30 @@
+{
+ "slug": "g3-equivalent-fraction-families",
+ "scripts": {
+  "ec792d1ecb": "*Divide undoes multiply*. | 4 × 9 = 36. / So 36 ÷ 4 = [9].",
+  "ae05b757fb": "The long hand / counts in *5s*. | 3 fives is [15]. / It is [6:15].",
+  "d4a336de7b": "0 tens: / I *exchange* a hundred first, / then a ten. | 14 − 8 = [6]. / 604 − 258 = [346].",
+  "849fd2fdef": "The digit's *place* / gives its value. | 5 hundreds, 2 tens, / 4 ones is [524].",
+  "23016608bb": "*Equivalent* means / the same amount. | 1 half = 2 fourths. / [Yes], the same amount.",
+  "d82b8af9a6": "I count *all* the parts, / then the shaded parts. | [6] equal parts. / [2] are shaded.",
+  "bf63275063": "The *denominator* / is the bottom number. / It counts the equal parts. | In 3 fifths, / the denominator is [5].",
+  "6c8a457308": "I split *every part* / equally. / The same amount is shaded. | The shaded amount / [stays the same]. / The fractions are [equivalent].",
+  "e941372db4": "I split *every fifth* / into 2. | 10 parts, 6 shaded. / 3 fifths = [6] tenths.",
+  "11c82a9fe4": "I split *every fifth* / into 3. | 15 parts, 9 shaded. / 3 fifths = [9] fifteenths.",
+  "52914f5023": "I split *every part*, / not only the shaded one. | 12 parts, 3 shaded. / 1 fourth = [3] twelfths.",
+  "7bba7a0ed7": "I split *every part* / equally. / The same amount is shaded. | 2 fourths = [4] eighths / = [6] twelfths.",
+  "8831ef8ef5": "A *family* / reads straight down / the wall. | 2 thirds = [4] sixths / = [8] twelfths.",
+  "5f4f39c7f5": "Up the wall: / *fewer*, bigger parts. / The same amount. | 4 twelfths = [2] sixths / = [1] third.",
+  "0f3375905e": "The same numerator / is *not* the same amount. / Fifths are smaller than fourths. | 2 fifths is [less] / than 2 fourths. / Ali is [not right].",
+  "48d8eac542": "I split *every part* / equally. / The same amount is shaded. | 1 half = [3] sixths.",
+  "88df3f9df1": "A *family* / reads straight down / the wall. | 1 half = [2] fourths / = [4] eighths.",
+  "7d76e63a41": "I split *every third*, / not only one. | Mariam split [only one part]. / 1 third = [2] sixths.",
+  "fd6021bd6f": "I split *every third* / into 3. | 2 thirds = [6] ninths.",
+  "a518a0e27e": "I split *every part* / or join them. / The same amount is shaded. | 4 sixths = [8] twelfths, / or [2] thirds.",
+  "c53f1087ef": "I split *every part* / equally. / The same amount is shaded. | 1 half = [4] eighths.",
+  "0c0e93300e": "I split *every part* / equally. / The same amount is shaded. | 1 fourth = [2] eighths.",
+  "8b97488145": "A *family* / reads straight down / the wall. | 1 fifth = [2] tenths / = [3] fifteenths.",
+  "cf04770c9f": "I split *every part* / equally. / The same amount is shaded. | 2 fifths = [4] tenths / = [6] fifteenths.",
+  "4871da3b0a": "I can split / into 2, *3*, 4 or more. | 1 third = [3] ninths: / each part split into 3. / Amir is [not right]."
+ }
+}

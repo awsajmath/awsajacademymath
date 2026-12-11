@@ -1,0 +1,30 @@
+{
+ "slug": "g1-language-of-position",
+ "scripts": {
+  "f9088d47cd": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "ed79f4b1c8": "Each step / adds *5 more*. | 5, 10, 15, / then [20].",
+  "3ebd5d7a52": "A *side* is a straight edge. / I count each side once. | A hexagon has / [6] sides.",
+  "cc03bcbfb8": "1 *fourth* is 1 / of 4 equal parts. | Shape [A] has / 1 fourth shaded.",
+  "d485631640": "A *triangle* / has 3 sides. | The triangle is [B].",
+  "c8a8b5e3c0": "*Under* means / lower down. | The cat is [under] / the table.",
+  "2d9051d2db": "The *middle* one / has 1 thing on each side. | The middle one is [B].",
+  "91bac6afd9": "The left hand / makes an *L*. / I say what it is next to. | [Left] is the L side. / Right is the other side.",
+  "1da91d7c75": "*Left* is / the side of the L hand. | The triangle is [left] / of the square. / I circle [B].",
+  "de82097702": "Higher up is *above*. / Lower down is below. | The triangle is [above] / the square.",
+  "523a9bc908": "*Between* means / in the middle of 2 things. | The car is between / the [cup] and the [bucket].",
+  "bff2480649": "*Right* is the side / that is not the L hand. | The [cat] is to the right / of the frog.",
+  "b91208c4be": "The top shelf / is *above* the bottom shelf. | The book is [above] / the ball.",
+  "e1188ce4f4": "*Left* is / the side of the L hand. | The pear is to the [left] / of the ball. / It is [false].",
+  "408a742ac4": "*Above* means / higher up. | I draw the star / [in the box above] the ball.",
+  "e472dae0b7": "*Left* is / the side of the L hand. | The [apple] is to the left / of the ball.",
+  "8196ae6984": "The top shelf / is *above*. | The cat is [above] / the dog.",
+  "5384b664e3": "*Right* is the side / that is not the L hand. | The circle is to the [right] / of the square. / It is [false].",
+  "5481d8431e": "Do the *clue we know* first. / Blue goes *between*. | Top to bottom: / [yellow], [red], / [blue], [green].",
+  "25c0e34925": "*Left* is / the side of the L hand. | The apple is to the [left] / of the banana. / It is [false].",
+  "f62a0f19b8": "*Between* means / in the middle of 2 things. | The [bird] is between / the cat and the frog.",
+  "32ed1af0fd": "*Below* means lower down. / Behind means at the back. | The cat is [below] / the table.",
+  "675741c71d": "*Right* is the side / that is not the L hand. | I draw the circle / [1 box right] of the car.",
+  "8e9f466c6d": "I use *both clues*. / Right of the circle. / Left of the star. | The shape is [C], / the [square].",
+  "d5843d16a1": "*Between* means / in the middle of 2 things. | The ball is between / the [book] and the [can]."
+ }
+}

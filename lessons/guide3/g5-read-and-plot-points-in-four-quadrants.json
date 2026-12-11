@@ -164,13 +164,13 @@
    }
   },
   {
+   "n": 19,
    "say": "Plot the 4 points, join them in order and name the shape.",
    "ask": "What shape do the 4 points make?",
    "look_for": {
     "right": "A rectangle.",
     "mistake": "Plots (3, −2) at (−2, 3): reads up first, then across."
-   },
-   "n": 19
+   }
   },
   {
    "n": 20,

@@ -111,15 +111,33 @@
   },
   {
    "n": 13,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 2 × 5 + 2?",
+   "say": "Do − 3 first, then ÷ 2.",
+   "ask": "What is 13 − 3?",
    "look_for": {
-    "right": "1: 10, then 12 · 2: 19 − 4 = 15, 15 ÷ 3 = 5. The input is 5. · 3: × 10 · + 10 · × 4",
-    "mistake": "Item 1: writes 20: does + 2 before × 5."
+    "right": "10, then 12",
+    "mistake": "Dividing first: 13 ÷ 2."
    }
   },
   {
    "n": 14,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "19 − 4 = 15, 15 ÷ 3 = 5",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "× 10",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How do you undo × 3 and + 4?",
    "look_for": {
@@ -128,7 +146,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 17,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 3 × 5 + 4?",
    "look_for": {
@@ -137,25 +155,25 @@
    }
   },
   {
-   "n": 16,
-   "say": "Do − 3 first, then ÷ 2.",
-   "ask": "What is 13 − 3?",
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "10, then 5",
-    "mistake": "Dividing first: 13 ÷ 2."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 17,
-   "say": "Use × 5, then + 4, for each input.",
-   "ask": "What input gives 39?",
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "9, 29, 44, 7",
-    "mistake": "For 39, doing 39 ÷ 5 before taking away 4."
+    "right": "9",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Undo × 4 first, then undo − 3.",
    "ask": "What is 40 ÷ 4?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Teddy thinks the order does not matter.",
    "ask": "What are the two outputs?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Each ticket is QR 3 and delivery is QR 2.",
    "ask": "How much does Ali pay for 4 tickets?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Undo − 4 first, then undo × 5.",
    "ask": "What is 51 + 4?",
    "look_for": {

@@ -1,0 +1,30 @@
+{
+ "slug": "k-subtraction-counting-back",
+ "lines": {
+  "767a77f3c2": "Give the first step: say 5 for the top row. Student counts on 6, 7, 8, 9.",
+  "ae659aef79": "Smaller: double 2 first, then double 5.",
+  "a4c29ea553": "Choice of 2: show only the triangle and a square. Count the sides of each.",
+  "5a5f58b336": "Pattern first: count in 10s to 30 aloud. Then count the marks.",
+  "27b8accf13": "Smaller: 3, 2, what comes next going back? Then 9, 8, 7.",
+  "2e2d7b1b45": "Pattern first: 1 less than 2, then 1 less than 3, then 1 less than 5.",
+  "a5530525aa": "Smaller: 4 take away 1 first, then 8 take away 3.",
+  "7d5c5c28e0": "Fewer: teach count back first: 5, 4, 3 aloud. Then show it on the number line.",
+  "c1d9e10164": "Smaller: 5 − 2 first, then 9 − 4.",
+  "6017666f6a": "Give the first step: 8 is circled and the first jump lands on 7. Student jumps 4 more.",
+  "a2a96e77a6": "Smaller: 10 − 2 first, then 10 − 6.",
+  "81062df312": "Smaller: 7 − 1 first, then 7 − 2.",
+  "de886ffb72": "Give the first step: 10 is circled and the first jump lands on 9. Student jumps 2 more.",
+  "b723e23aef": "Give the first step: the first jump from 8 to 7 is drawn. Student jumps 2 more.",
+  "a8e21095e8": "Smaller: 5 − ? = 4 first, just 1 jump. Then 9 − ? = 5.",
+  "773a4791d4": "Smaller: 5 − 1 first, then 9 − 3.",
+  "690f2c94d7": "Smaller: 6 − 1 first, then 6 − 2.",
+  "75983b4fdc": "Smaller: 7 − 2 first, then 7 − 4.",
+  "10d915477e": "Give the first step: 10 is circled and the first jump lands on 9. Student jumps 4 more.",
+  "a0eddfe724": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "72c4c3e9e4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6822468d3f": "Smaller: start at 4, count back 2. Then start at 8, count back 5.",
+  "d3bcb5be9b": "Smaller: 9 − 2 first, then 9 − 5.",
+  "1e17963083": "Smaller: 10 − ? = 8 first, just 2 jumps. Then 10 − ? = 4.",
+  "0d0e25fd08": "Act it out: 8 students are birds, 3 fly away. Then count back on the line."
+ }
+}

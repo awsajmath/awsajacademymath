@@ -1,0 +1,29 @@
+{
+ "slug": "g1-count-money-pounds-and-pence",
+ "scripts": {
+  "301d62ea51": "8 and 8 make 16. / It is a *double*. | 16 − 8 = [8].",
+  "3dde5079e2": "I count the *value*, / not the coins. | 10, 20, [25]. / There is [25 dh].",
+  "c298e0d682": "Count in *5s*: / add 5 each time. | 35, 40, 45, / [50], [55].",
+  "191ef75b0f": "3 and 7 *make 10*. | 3 + 7 = [10].",
+  "a2c100aca3": "I count the *value*. / I start with / the greatest. | 25, [35], / [40], [41]. / There is [41 dh].",
+  "7aa0b225e4": "I count the *value*. / I start with / the greatest. | 10, [15], [16]. / There is [QR 16].",
+  "97ba11abcd": "*Riyals* are the notes. / Dirhams are the coins. | I circle [QR 5].",
+  "9144552567": "Riyals and dirhams / are *different*. / I count them in 2 parts. | There is [QR 6] / and [80 dh] / altogether.",
+  "dc9402b6c1": "*Sort first*. / Count the riyals, / then the dirhams. | QR 5, QR 6. / 10, 20, 21. / [QR 6] and [21 dh].",
+  "c872b98b08": "*Sort first*. / Count the riyals, / then the dirhams. | QR 5, QR 6. / 50, 75, 80. / [QR 6] and [80 dh].",
+  "5559606aab": "*Sort first*. / Count the riyals, / then the dirhams. | QR 10, QR 11. / 50, 75. / [QR 11] and [75 dh].",
+  "ef912637c3": "*Sort first*. / Count the riyals, / then the dirhams. | QR 10, QR 15. / 25, 35, 36. / [QR 15] and [36 dh].",
+  "84254da5b5": "The riyals make *QR 15*. / 10 and 5 make 15. | QR 10 + [QR 5] / = QR 15. / The missing note is [QR 5].",
+  "4e79768b86": "Riyals and dirhams / are *not the same*. | It is QR 5 / and 10 dh. / Tiny is [false].",
+  "00c4cca239": "*Sort first*. / Count the riyals, / then the dirhams. | QR 5, QR 6. / 10, 15. / [QR 6] and [15 dh].",
+  "7f206d1429": "*Sort first*. / Count the riyals, / then the dirhams. | QR 10, QR 20. / 50, 51. / [QR 20] and [51 dh].",
+  "dd8645bc2f": "Riyals and dirhams / are *different*. / 25 and 25 make 50. | I circle / [QR 5 and 50 dh].",
+  "bd660b61f1": "*Sort first*. / Count the riyals, / then the dirhams. | QR 5, QR 6, QR 7. / 25, 35, 40. / [QR 7] and [40 dh].",
+  "a9a4bbea49": "*Sort first*. / Count the riyals, / then the dirhams. | QR 1, QR 2. / 25, 50, 60, 65, 66. / [QR 2] and [66 dh].",
+  "cf831a1375": "I compare / the *riyals* first. / 5 is greater than 3. | Huda: [QR 5] and [50 dh]. / Ali: [QR 3] and [75 dh]. / [Huda] has more.",
+  "ab13f738dd": "*Sort first*. / Count the riyals, / then the dirhams. | QR 5, QR 6, QR 7. / 25, 35, 36. / [QR 7] and [36 dh].",
+  "beeb375cbf": "The riyals make *QR 11*. / 10 and 1 make 11. | QR 10 + [QR 1] / = QR 11. / The missing note is [QR 1].",
+  "f06a0bc385": "I add the *riyals*, / then the dirhams. | 5 + 1 = [6]. / 20 + 30 = [50]. / [QR 6] and [50 dh].",
+  "65e0e53a8f": "The riyals make *QR 16*. / 10, 15, 16. | 10 + [5] + 1 = 16. / The missing note is [QR 5]."
+ }
+}

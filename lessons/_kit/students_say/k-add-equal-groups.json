@@ -1,0 +1,29 @@
+{
+ "slug": "k-add-equal-groups",
+ "scripts": {
+  "f0bd4624a7": "The last number / tells *how many*. | There are [6] dots.",
+  "9fcd82d0e8": "A *square* has 4 sides, / all the same. | I circle / [the square].",
+  "e5942f2cdd": "The *lighter* side / goes up. | The [cup] / is lighter.",
+  "4e0efdd1e5": "I start at 7 / and *count on* 2. | 8, 9. / 7 + 2 = [9].",
+  "2d4e87710d": "*Equal* means the same / in each group. | 3, 3, 2. / The plate with [2] / is not equal.",
+  "e444eb4221": "I *count in 2s*. | 2, 4, 6, [8].",
+  "442deca696": "I *count in 5s*. | 5, 10, 15, [20].",
+  "ac66707062": "*Equal groups* have / the same number / in each group. | 2 + 2 + 2 = [6] / in all.",
+  "cd03ebae80": "3 *equal groups* of 2. / One 2 for each plate. | 2, 4, 6. / 2 + 2 + 2 = [6].",
+  "2b435e3133": "One 5 / for each plate. / I *count in 5s*. | 5, 10, 15, 20. / 4 groups of 5 / is [20].",
+  "1d44ac76ef": "A rod / is a group of *10*. / I count in 10s. | 10, 20, 30. / 3 groups of 10 / is [30].",
+  "6ec6b49410": "3 + 3 is / *2 groups of 3*. | [B] has 2 plates / of 3.",
+  "981c2e729a": "One 2 / for each plate. / I *count in 2s*. | 2, 4, 6, 8, 10. / 5 groups of 2 / is [10].",
+  "ab8f23f6cc": "*Equal groups* have / the same number / in each group. | One plate has 3. / It is [false]. / The total is [9], not 8.",
+  "72ac4745a9": "I *count in 2s*. | 2, 4, 6, 8. / 4 groups of 2 / is [8].",
+  "893b0d25de": "5 and 5 / *make 10*. | 5, 10. / 2 groups of 5 / is [10].",
+  "90bb8a1853": "Each loop is *10*. / I count in 10s. | 10, 20, 30, 40. / 4 groups of 10 / is [40].",
+  "0fbfe50e77": "One 2 / for each plate. | 2 + 2 + 2 = [6].",
+  "df8c81a56c": "I count the plates, / then *one plate*. | [3] groups / of [3].",
+  "40f605e870": "One 5 / for each plate. | 5, 10, 15. / 5 + 5 + 5 = [15].",
+  "2e7bd4484b": "*Equal groups* have / the same number / in each group. | [A] and [C] / are equal.",
+  "62931725cd": "*Same total*, / different groups. | 10 + 10 = 20. / 4 groups of 5 = 20. / It is [true].",
+  "85a7e55eae": "1 hand / for each group. / I *count in 5s*. | 5, 10, 15, 20, 25, 30, 35. / 7 groups of 5 / is [35].",
+  "0b2b75cc10": "1 hand is 5. / I *count in 5s*. | 5, 10, 15, 20. / 4 groups of 5 / is [20]."
+ }
+}

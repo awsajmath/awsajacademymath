@@ -1,0 +1,30 @@
+{
+ "slug": "g5-divide-decimals-by-integers",
+ "scripts": {
+  "978ef9686d": "8 × 6 is *double* / 4 × 6. | 4 × 6 = 24. / 24 + 24 = [48]. / 8 × 6 = [48].",
+  "96eaa92b32": "I add the *numerators*. / The denominator stays 5. | 2 + 1 = 3. / 2 fifths + 1 fifth / = [3 fifths].",
+  "28a9e0e096": "I *bridge* to the hour. / An hour has 60 minutes. | 15 + 20 = [35] minutes.",
+  "4c4ee1558b": "*Perimeter* is the distance / all the way around. / A square has 4 equal sides. | 4 × 7 = [28] cm.",
+  "46c3b1d2ca": "*Divide* is sharing equally. | 24 ÷ 2 = [12].",
+  "16ab80717c": "I *exchange* 1 one / for 10 tenths. | 1 one = [10] tenths.",
+  "db9f7158b6": "I share each column / *equally*. | 9 ÷ 3 = 3. / 6 ÷ 3 = 2. / 96 ÷ 3 = [32].",
+  "26e12d866c": "I share each column. / I *exchange* what is left. / The point stays in line. | 0.24 ÷ 2 = [0.12].",
+  "26a341c65f": "2.4 is *10 times smaller* / than 24. / The answer is 10 times smaller. | 2.4 ÷ 2 = [1.2]. / 0.24 ÷ 2 = [0.12].",
+  "8397173fde": "I share *each column* / into 3. | 1 one, 3 tenths, / 2 hundredths. / 3.96 ÷ 3 = [1.32] m.",
+  "2992b41b9b": "1 one is left. / I *exchange* it / for 10 tenths. | 12 tenths ÷ 4 = 3. / 5.28 ÷ 4 = [1.32].",
+  "b296fe4d58": "0 tenths ÷ 4 is 0. / The *0 holds* the tenths place. | 4.08 ÷ 4 = [1.02].",
+  "c39a4ec0ae": "I share each column. / I *exchange* what is left. | 6.45 ÷ 3 = [2.15].",
+  "e4b169d2a9": "2 tenths are left. / I *exchange* them / for 20 hundredths. | 20 ÷ 4 = 5. / 4.2 ÷ 4 = [1.05].",
+  "2f008655af": "I use the fact / 36 ÷ 6 = 6. / The *place value* stays. | 3.6 ÷ 6 = [0.6]. / 0.36 ÷ 6 = [0.06].",
+  "9c594852e0": "I share *each column* / into 3. | 3 ÷ 3 = 1. / 9 tenths ÷ 3 = 3 tenths. / 3.9 ÷ 3 = [1.3].",
+  "e53ef1b5fe": "13 ÷ 6 = 2 r 1. / I *exchange* 1 one / for 10 tenths. | 12 tenths ÷ 6 = 2. / 13.2 ÷ 6 = [2.2].",
+  "a6731d3112": "1 tenth ÷ 2 is 0. / The *0 holds* the tenths place. | 4.12 ÷ 2 = [2.06], / not 2.6. / Jo is [not correct].",
+  "d9f394bc3c": "I share each column. / I *exchange* what is left. | 7.32 ÷ 3 = [2.44].",
+  "ee5a19facd": "82.4 is *10 times* 8.24. / The answer is 10 times greater. | 8.24 ÷ 4 = 2.06. / 82.4 ÷ 4 = [20.6].",
+  "fccd0f1f58": "I use the fact, / then keep the *place value*. | [True], [false], [true]. / 0.72 ÷ 9 = [0.08].",
+  "a53c973360": "I share *each column* / into 4. | 8 ÷ 4 = 2. / 4 tenths ÷ 4 = 1 tenth. / 8.4 ÷ 4 = [2.1].",
+  "3779525811": "25 ÷ 8 = 3 r 1. / I *exchange* 1 one / for 10 tenths. | 16 tenths ÷ 8 = 2. / 25.6 ÷ 8 = [3.2].",
+  "93b7fff065": "4 tenths ÷ 6 is 0. / The *0 holds* the tenths place. | 48 ÷ 6 = 8. / 18.48 ÷ 6 = [3.08]. / I circle [b].",
+  "e4496861c8": "First I *divide*. / Then I subtract. | 9.75 ÷ 5 = [1.95]. / 1.95 − 0.80 = [1.15]. / Each has QR [1.15] left."
+ }
+}

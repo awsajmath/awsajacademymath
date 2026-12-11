@@ -1,0 +1,31 @@
+{
+ "slug": "g3-estimate-answers",
+ "scripts": {
+  "d37183f3ee": "4 × 8 is / *double* 2 × 8. | 2 × 8 = [16]. / Double 16 = [32]. / 4 × 8 = [32].",
+  "00458cc2cf": "1,000 more: / only the *thousands* digit / changes. | 3 becomes 4. / 1,000 more than 3,450 / is [4,450].",
+  "33a5ad0b7c": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 11 − 5 = [6]. / 531 − 215 = [316].",
+  "f902a3b6b1": "Same size parts: / *more parts* is greater. | 3 fourths is [greater] / than 2 fourths.",
+  "a40486e922": "Same size parts: / *more parts* is greater. | 3 fourths is [greater] / than 2 fourths.",
+  "b547475c67": "437 is between / 400 and 500. / 3 tens: I *round down*. | 437 rounds to [400].",
+  "2b1f53eff8": "795 is between / 700 and 800. / 9 tens: I *round up*. | 795 rounds to [800].",
+  "4c5157c80a": "10 ones make *1 ten*. / I exchange in the ones. | 7 + 6 = [13]. / 37 + 26 = [63].",
+  "2e26fcf326": "An *estimate* / is a close answer. / I round, then add. | Round numbers are / [quick and easy] / to add.",
+  "ad2bf782d2": "I *round* each price. / Then I add. | 400 + 300 = [700]. / About QR 700 / is less than QR 900: [yes].",
+  "3b987b2988": "I *round* each number / to the nearest 1,000. | 6,000 − 2,000 = [4,000].",
+  "dc6033b4d3": "I *estimate* first, / then find the exact answer. | 400 + 600 = [1,000]. / 385 + 567 = [952]. / 952 is [close] to 1,000.",
+  "69f31ad4e6": "I *round* each number / to the nearest 1,000. | 2,000 + 4,000 = [6,000].",
+  "5dbb090d82": "I *round* each number. / Then I add. | 500 + 300 = [800]. / I circle [b].",
+  "d83b90dc57": "Rounding to 100 / is *closer* than / rounding to 1,000. | Kim: [5,900]. Mo: [5,000]. / [Kim] is closer to 5,845.",
+  "8fc93afe4c": "Add makes it *more*. / The estimate checks the answer. | 4,500 + 1,400 = [5,900]. / 3,141 is far away. / Ali is [not right].",
+  "56d68a63e3": "I *estimate* first, / then find the exact answer. | 700 + 200 = [900]. / 682 + 219 = [901]. / They are [close].",
+  "b163cf6ec6": "I *round* each number / to the nearest 100. | 1,500 + 2,300 = [3,800]. / Exact: [3,794] books.",
+  "c5982fadc6": "I *round* both numbers / in each one. | a) [600]. b) [600]. / c) [800]. d) [600]. / I circle [a, b and d].",
+  "a509f1645e": "I *round* each number / to the nearest 100. | 600 + 400 = [1,000].",
+  "ecf80db1ce": "An *estimate* / is a close answer. | 1,002 is close / to [1,000]. / So [yes].",
+  "5187f37fb3": "682 is between / 600 and 700. / 8 tens: I *round up*. | 682 rounds to [700].",
+  "2c95b08187": "I *round* each number. / Then I subtract. | 800 − 300 = [500].",
+  "63d2c6ed47": "I *round* each number / to the nearest 1,000. | 5,000 + 3,000 = [8,000].",
+  "1254fcf79a": "I *round* both numbers, / then check. | 600 + 300 = 900: [true]. / 4,000 − 1,000 = 3,000: / not 1,000, [false].",
+  "14ffe14cf6": "The *estimate* / checks the answer. | 2,600 + 1,700 = [4,300]. / 3,213 is [far away]. / Exact: [4,313]."
+ }
+}

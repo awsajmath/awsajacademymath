@@ -1,0 +1,30 @@
+{
+ "slug": "g2-partition-numbers-to-1000",
+ "lines": {
+  "caf8531740": "Give the split: 6 is 3 and 3 is written. Student makes 10, then adds 3.",
+  "e23682926a": "Prerequisite first: show 3 o’clock, then move the minute hand to 6. Say: half past 3.",
+  "cde80d0ebc": "Fewer: count 25 and 10 first (35). Then add 5.",
+  "5435312e2d": "Prerequisite first: 4 tens − 2 tens = 2 tens. Then 46 − 20.",
+  "1f4988d457": "Smaller: partition 14 first (10 and 4). Then 24.",
+  "9746edf53c": "Prerequisite first: say 38 is 3 tens and 8 ones. Ask, what are 3 tens worth?",
+  "205a9cd400": "Fewer: choose between 125 and 521 only. Point to the hundreds place first.",
+  "85ca5e04a0": "Smaller: partition 43 first (40 and 3). Then 343.",
+  "f13501e4ad": "Smaller: partition 43 first (40 + 3). Then add the 3 flats: 300.",
+  "d6f554b1a1": "Give the first step: 200 is written. Student writes 50 and 7.",
+  "57d15d4879": "Prerequisite first: say 406 is 4 hundreds, 0 tens, 6 ones. Ask, is there a tens part?",
+  "79828d4d7b": "Point: point to the 5 in 425. Ask, which place is it in?",
+  "398ad53e7e": "Fewer: count the hundreds and tens only first (260). Then add the 1.",
+  "4e1e1d4ddc": "Pair it: the 6 in 46, then the 6 in 462. Ask, which place is it in?",
+  "89625b5e9c": "Point: point to the 3 in 738. Ask, which place is it in?",
+  "3346494f20": "Smaller: partition 57 first (50 and 7). Then 157.",
+  "15e98c0213": "Fewer: count the hundreds first (300). Then the tens and ones.",
+  "c5c92c8265": "Fewer: count the flats first (200). Then the rods and cubes.",
+  "c799322abc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "92bb38b973": "Point: point to the 7 in 673. Ask, which place is it in?",
+  "32c14385a3": "Prerequisite first: say 206 is 2 hundreds, 0 tens, 6 ones. Ask, is there a tens part?",
+  "a3200fb63e": "Fewer: do 137 only first. Point to the place of the 3.",
+  "d2a0b766ae": "Prerequisite first: what is the 3 in 538 worth? Then check 500 + 3 + 8.",
+  "937759b807": "Fewer: do 700 + 5 only. Say 7 hundreds, 0 tens, 5 ones.",
+  "490296aab4": "Pair it: the 3 in 39, then the 3 in 390. Ask, which place is it in?"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g2-understand-the-denominators-of-unit-fractions",
+ "scripts": {
+  "ec9ec19a05": "The digit's *place* / gives its value. | 300 + 40 + 6 = [346].",
+  "6e23df13fa": "*Ones* from ones, / tens from tens. | 4 − 3 = [1]. / 6 − 2 = [4]. / 64 − 23 = [41].",
+  "aaf97b0731": "I start with the *greatest* coin. / Then I count on. | 50, 75, [85]. / There are [85] dirhams.",
+  "2a8753018a": "The long hand / counts *minutes* in 5s. | The short hand is past [4]. / The long hand is on 3: [15]. / It is [4:15].",
+  "9cac4de630": "*1 half* is 1 of / 2 equal parts. | Shape [A] has 1 half shaded.",
+  "ad8cd5a5b2": "Fractions need / *equal parts*. | The parts are [not] equal. / I say [No].",
+  "740b20c7bd": "I count the *parts*, / not the lines. | The bar has [4] equal parts.",
+  "5d4533f6d8": "The *denominator* is / how many equal parts / make the whole. | [4] equal parts. / The denominator is [4].",
+  "6fd05c3095": "I count *all* the equal parts. / That is the *denominator*. | [3] equal parts. / The denominator is [3]. / 1 part is 1 [third].",
+  "1fd55ff8d9": "6 equal triangles / make the *whole* hexagon. | The denominator is [6]. / 1 part is 1 [sixth].",
+  "6a82f3da2e": "The 4 triangles are / the *same size*. | The denominator is [4]. / 1 part is 1 [fourth].",
+  "c164f7a791": "3 equal parts / are *thirds*. | The parts are [thirds].",
+  "c73d464c18": "*Fourths* need / 4 equal parts. | I circle [A], [C] and [D]. / B is [not] equal.",
+  "fd9939d35c": "A fraction needs / *equal parts*. | The parts are [not] equal. / I circle [No].",
+  "701f8aa146": "4 equal parts / are *fourths*. | The parts are [fourths].",
+  "2033ac3a36": "I count *all* the equal parts. / That is the *denominator*. | [5] equal parts. / The denominator is [5].",
+  "15b65a359e": "*1 third* is 1 of / 3 equal parts. | I circle [A] and [C].",
+  "209348cf88": "I count *all* the parts. / 4 equal triangles. | 1 part is 1 [fourth], / not 1 third. / I circle [No].",
+  "6a127ef23d": "*Fourths* are / 4 equal parts. | I draw [2] lines / through the middle. / [4] equal parts.",
+  "c9e7311632": "*1 half* is 1 of / 2 equal parts. | The denominator is [2]. / It is 1 [half].",
+  "c036f174bb": "The *denominator* is / the number of equal parts. | 6 equal parts. / I circle [c], [6].",
+  "ad0ac679c2": "2 equal parts / are *halves*. | The parts are [halves].",
+  "af67df2167": "Fourths can look different. / Each part is the *same size*. | [4] equal parts. / 1 part is 1 [fourth].",
+  "93d2f0f608": "I count *all* the equal parts. / That is the *denominator*. | The denominator is [6]. / 1 [sixth] is shaded."
+ }
+}

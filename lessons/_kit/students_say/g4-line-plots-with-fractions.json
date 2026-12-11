@@ -1,0 +1,31 @@
+{
+ "slug": "g4-line-plots-with-fractions",
+ "scripts": {
+  "d861c27ded": "*Divide undoes multiply*. / 8 × 9 = 72. | 72 ÷ 8 = [9].",
+  "bfe399974a": "The first place / after the decimal point / is *tenths*. | 3 tenths = [0.3].",
+  "e2c24f8842": "There are no tens. / I *exchange* 1 hundred / for 10 tens first. | 12 − 6 = [6]. / 402 − 156 = [246].",
+  "6641180139": "1 fifth is 1 of / *5 equal parts*. | 35 ÷ 5 = [7]. / 1 fifth of 35 is [7].",
+  "80a31f3d75": "Same *denominator*: / I add the numerators. | 3 + 2 = [5]. / 3 eighths + 2 eighths / = [5 eighths].",
+  "328cf91732": "Each *X* is / 1 piece of data. | There are [3] X marks / above 2 fourths.",
+  "0a392cc39a": "Same *denominator*: / I subtract the numerators. | 7 − 3 = [4]. / 7 eighths − 3 eighths / = [4 eighths].",
+  "0635e98974": "One *X* for each measurement. / To compare, subtract. / To find a total, add. | Difference: / longest [take away] shortest.",
+  "31f3207773": "I draw *one X* / above each length. | 1 eighth: [1] X. / 3 eighths: [3] X. / 5 and 7 eighths: [1] X each.",
+  "ae317352dd": "Longest is farthest right. / Shortest is farthest left. / I *subtract*. | 7 eighths − 2 eighths / = [5 eighths] inch.",
+  "c14c02d5bf": "I *add* the 3 lengths. / 8 eighths make 1 whole. | 3 × 3 eighths = [9 eighths]. / It is [1 and 1 eighth] inches.",
+  "3f0ec8288a": "I draw *one X* / above each amount. | 2 fourths gets [2] X marks. / The others get [1] X each.",
+  "55861d99aa": "The difference is the distance / from the shortest X / to the *longest X*. | 1 and 3 fourths − 1 fourth / = [1 and 2 fourths] inches.",
+  "e368cb4a73": "*Longer than* 4 eighths / means to the right of it. | [4] leaves are longer.",
+  "2e3679d198": "Longest is *7 eighths*. / Shortest is 3 eighths. | 7 − 3 = [4]. / The difference is [4 eighths]. / Tiny is [wrong].",
+  "b3db6aa0cb": "I find *5 eighths*, / then count the X marks. | [3] shells are / 5 eighths inch long.",
+  "c1831699a1": "I draw *one X* / above each length. | 4 eighths gets [3] X marks. / The others get [1] X each.",
+  "fe53c66502": "Each X is *1 student*. / I add every X. / 8 eighths make 1 lap. | The numerators add to [24]. / 24 eighths = [3] laps.",
+  "473aa724ea": "I draw *one X* / above each length. | 4 eighths gets [2] X marks. / 1 and 6 eighths: [1] X each.",
+  "bbca3a9540": "Longest take away / *shortest*. | 6 eighths − 2 eighths / = [4 eighths] inch.",
+  "ead2062587": "I draw *one X* / above each amount. | 1 gets [3] X marks. / The others get [1] X each.",
+  "08b5b6fa16": "Longest take away / *shortest*. | 7 eighths − 3 eighths / = [4 eighths] inch.",
+  "b296b7e857": "I *add* the 4 lengths. / 8 eighths make 1 whole. | 4 × 2 eighths = [8 eighths]. / 8 eighths = [1] inch.",
+  "280db64ddd": "Longest take away / *shortest*. / Wholes, then fourths. | Wholes: 2 − 1 = [1]. / Fourths: 3 − 1 = [2]. / The difference is [1 and 2 fourths].",
+  "4301d46de1": "Each X is *1 student*. / I add every X, / both X marks at 3 eighths. | The numerators add to [14]. / 14 eighths is / [1 and 6 eighths] laps.",
+  "90a112a326": "The longest is / *farthest right*. | The longest is [7 eighths] inch. / 7 − 4 = [3]. / It is [3 eighths] inch longer."
+ }
+}

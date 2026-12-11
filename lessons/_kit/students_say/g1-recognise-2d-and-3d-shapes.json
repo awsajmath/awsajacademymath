@@ -1,0 +1,29 @@
+{
+ "slug": "g1-recognise-2d-and-3d-shapes",
+ "scripts": {
+  "4620d0886b": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "c0b76e83da": "Counting in *10s*: / the tens digit / goes up 1. | 40, 50, [60].",
+  "b73e06b312": "5 tens is 50. / 3 *ones* more. | 5 tens and 3 ones / is [53].",
+  "dad9011ddf": "I take away *tens*. / The ones stay 6. | 4 tens − 2 tens / = [2] tens. / 46 − 20 = [26].",
+  "d51678fcdb": "A *triangle* / has 3 sides. | The triangle / is [B].",
+  "37e3bc40b3": "A *sphere* is / round all over. | The sphere / is [B].",
+  "1cb4f9de80": "A *pentagon* / has 5 sides. | I count [5] sides. / It is a [pentagon].",
+  "bd12510405": "Flat is *2D*. / Solid is *3D*. | It is [2D]. / It is flat.",
+  "aefbc2636e": "Flat is *2D*. / Solid is *3D*. | A square is [2D]. / A cube is [3D].",
+  "2ce72df9ec": "A *hexagon* has 6 sides. / A turned hexagon / is still a hexagon. | I circle [A], [B] and [C]. / D has 5 sides.",
+  "ab571c82f7": "Flat is *2D*. / Solid is *3D*. | 2D: [A], [E], [F]. / 3D: [B], [C], [D].",
+  "0b89116ff3": "*3D* shapes: / sphere, cone, cylinder. | Cylinder is [C]. / Sphere is [A]. / Cone is [B].",
+  "9997d87249": "Flat is *2D*. / Solid is *3D*. | [C], the triangle, / is the only 2D shape.",
+  "16cddbf010": "A cube is *3D*. / Its faces are squares. | I circle [No]. / It is a [cube].",
+  "3e9b243e05": "I count the *sides* / to name the shape. | Hexagon [D], circle [A], / pentagon [C], rectangle [B].",
+  "36133d57c4": "Flat is *2D*. / Solid is *3D*. | [C], the cube, / is the only 3D shape.",
+  "581dfe4758": "I use *2 clues*: / 2D, then 5 sides. | Tiny's shape is [C], / the [pentagon].",
+  "4f911f9607": "A cube is *solid*. / Solid is 3D. | It is [true].",
+  "17ce3e8c53": "Flat is *2D*. / Solid is *3D*. | 2D: [A], [C]. / 3D: [B], [D].",
+  "972fd6a684": "Solid is *3D*. | [B], the cylinder, / is 3D.",
+  "92b9fb2e83": "*3D* shapes: / cube, cuboid, pyramid. | Cuboid is [C]. / Cube is [A]. / Pyramid is [B].",
+  "a42892e1e8": "Flat is *2D*. / Solid is *3D*. | 2D: [B], [D], [F]. / 3D: [A], [C], [E].",
+  "f26e173fb7": "A *triangle* has 3 sides. / Turned, it is / still a triangle. | I circle [A], [B] / and [D].",
+  "e06332aba4": "I *tick* each one / as I count it. | Triangles [5], circles [4], / squares [3], rectangles [2]."
+ }
+}

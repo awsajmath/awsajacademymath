@@ -1,0 +1,28 @@
+{
+ "slug": "g2-make-connections",
+ "scripts": {
+  "4324aa7e70": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
+  "9e9300b582": "I take 9 in 2 parts. / I *stop at 10* first. | 17 − 7 = 10. / 10 − 2 = [8]. / 17 − 9 = [8].",
+  "5f58bc9f14": "1 meter is *100 cm*. / 2 m is 200 cm. | 200 cm is *longer* / than 150 cm. / I circle [2 m].",
+  "6c2994a0c5": "In 50s, / each number is *50 more*. | 50, 100, 150, [200]. / 150 + 50 = [200].",
+  "980d4dd57f": "*Take away* makes it less. / I count back 3. | 8 − 3 = [5].",
+  "daea4baa48": "10 tens make / *1 hundred*. | [10] tens / make 100.",
+  "6dd94f14bd": "120 is 1 hundred / and 2 *tens*. | 120 = 100 + [20].",
+  "0fa8d5fae3": "*Same digits*, / bigger unit. / Subtract undoes add. | 5 + 3 = 8, / so 5 tens + 3 tens / = [8] tens = [80].",
+  "3b982833b6": "5 + 3 = 8. / *Same digits*, / bigger unit. | 5 tens + 3 tens / = 8 tens = [80]. / 8 hundreds = [800].",
+  "7b49c258c1": "900 is the *whole*. / 500 and 400 / are the *parts*. | 500 + 400 = [900]. / 900 − 500 = [400].",
+  "9b78824dcc": "83 − 5 = 78, / so 83 *tens* − 5 *tens* / = 78 *tens*. | 830 − 50 = [780].",
+  "39d11dd19a": "7 + 2 = 9. / *Same digits*, / bigger unit. | 70 + 20 = [90]. / 700 + 200 = [900].",
+  "dc99184cac": "I count the *tens*. / 5 tens + 6 tens / = 11 tens = 110. | 50 + 60 = 111 is [false]. / 70 − 30 = 40 is [true]. / 900 − 400 = 500 is [true].",
+  "8f90c70d52": "35 + 24 = 59. / *Same digits* in / the tens and hundreds. | 350 + 240 = [590].",
+  "5e0720d85f": "2 + 7 = 9. / *Same digits*, / bigger unit. | 20 + 70 = [90]. / 200 + 700 = [900].",
+  "6c9bb3e8c3": "15 − 8 = 7, / so 15 *tens* − 8 *tens* / = 7 *tens*. | 150 − 80 = [70]. / That is [7] tens.",
+  "62544ab9c2": "The digit's *place* / gives its *value*. | 325 has [3] hundreds, / [2] tens and [5] ones. / It is the [same] number.",
+  "6bbb7c8d3f": "6 + 4 = 10. / *Same digits*, / bigger unit. | 60 + 40 = [100]. / 600 + 400 = [1,000].",
+  "bf502794da": "70 is the *whole*. / Whole take away a part / is the other part. | 70 − 40 = [30]. / 70 − 30 = [40].",
+  "ef2ce08c30": "8 + 5 = 13. / 8 tens + 5 tens / = 13 *tens*. | 13 tens = [130]. / I circle [b].",
+  "f24504e864": "Subtract *undoes* add. / 5 + 4 = 9. / 7 − 3 = 4. | 500 + [400] = 900. / [700] − 300 = 400.",
+  "1617a54c95": "6 + 5 = 11. / 6 tens + 5 tens / = 11 *tens*. | 60 + 50 = [110], / not 1,100. / Tiny is [not right].",
+  "38e5612a12": "13 − 6 = 7, / so 13 *tens* − 6 *tens* / = 7 *tens*. | 130 − 60 = [70]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g5-percentage-of-an-amount-multi-step",
+ "scripts": {
+  "4ff8a9211c": "I split 45 / into *40 and 5*. | 6 × 40 = [240]. / 6 × 5 = [30]. / 6 × 45 = [270].",
+  "7e6bf54a24": "*Tenths* go / after the point. | 3 tenths / = [0.3].",
+  "3ffd9d52e9": "For every 2 red / there are *3 blue*. | 10 ÷ 2 = [5] groups. / 5 × 3 = [15] blue.",
+  "0b68e9bd73": "The ones are the same. / I compare the *tenths*. | 6 tenths is more / than 0 tenths. / [3.6] is greater.",
+  "169897d258": "50% is *half*. | 620 ÷ 2 = [310]. / 50% of 620 = [310].",
+  "0477152b23": "10% is *1 of 10* / equal parts. | 620 ÷ 10 = [62]. / 10% of 620 = [62].",
+  "00bbf8f969": "20% is / *2 lots* of 10%. | 10% is 50. / 50 × 2 = [100].",
+  "a1b48497ea": "30% is *made up of* / 3 lots of 10%. | 10% of 500 is 50. / 50 + 50 + 50 = [150].",
+  "4d363928d6": "30% is *made up of* / 3 lots of 10%. | 500 ÷ 10 = [50]. / 50 × 3 = [150].",
+  "9936e00a3c": "5% is *half* of 10%. / 15% = 10% + 5%. | 10% = [8]. 5% = [4]. / 8 + 4 = [12].",
+  "ec534a4c29": "99% is 1% / *less than the whole*. | 1% = [80]. / 8,000 − 80 = [7,920].",
+  "1e42997c0d": "75% is / *3 lots* of 25%. | 340 ÷ 4 = [85]. / 85 × 3 = [255].",
+  "39c7f86e63": "45% = 50% − 5%. / 5% is *half* of 10%. | 50% = QR [250]. / 5% = QR [25]. / 250 − 25 = QR [225].",
+  "8a7be5f351": "60% of 80 / and 80% of 60 / are *the same*. | 6 × 8 = [48]. / 8 × 6 = [48]. / It is [true].",
+  "d4dffddc48": "Every way that / *makes 90%* / gives the same answer. | 90% of 400 = [360]. / [100% − 10%], [9 × 10%], / [50% + 40%].",
+  "158da5610d": "*10%* is 50. / I multiply the 10%. | 20% = 50 × 2 = [100]. / 70% = 50 × 7 = [350].",
+  "5812778b2a": "5% is *half* of 10%. / 15% = 10% + 5%. | 10% = [30]. 5% = [15]. / 15% = [45].",
+  "2e42f54e65": "10% of QR 1,200 / is *QR 120*. | 60% = QR [720]. / 15% = QR [180]. / QR [300] is left.",
+  "ce8592304b": "30% is 3 lots of 10%. / 75% is *3 lots* of 25%. | 60 × 3 = [180]. / 80 × 3 = [240].",
+  "b431341fb9": "99% is 1% / *less than the whole*. | 1% = [60]. / 6,000 − 60 = [5,940].",
+  "29f18dddd2": "5% is *half* of 10%. | 10% = 40. / Half of 40 = [20].",
+  "1a0e6605cf": "30% is *made up of* / 3 lots of 10%. | 10% = [9]. / 9 × 3 = [27].",
+  "9b79a3b7e1": "55% = 50% + 5%. / 5% is *half* of 10%. | 500 + 50 = [550]. / I circle [b].",
+  "b1556e16b6": "2 lots of 5% / *make 10%*. | 5% is [half] of 10%.",
+  "9e07d80134": "The percent and the number / can *change places*. | 20% of 10 = [2]. / 10% of 20 = [2]. / It is [true]."
+ }
+}

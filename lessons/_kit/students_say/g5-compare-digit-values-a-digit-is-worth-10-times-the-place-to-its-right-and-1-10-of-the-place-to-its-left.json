@@ -1,0 +1,32 @@
+{
+ "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
+ "scripts": {
+  "a9bf839a14": "6 × 9 is 5 × 9 / and *1 more 9*. | 5 × 9 = 45. / 45 + 9 = [54]. / 6 × 9 = [54].",
+  "293ac58786": "I *share* each place equally. | 8 tens ÷ 4 = [2] tens. / 4 ones ÷ 4 = [1]. / 84 ÷ 4 = [21].",
+  "5b0351f9a1": "2 of 4 equal parts / is *half*. | [2 fourths] / is equal to 1 half.",
+  "3843fe0166": "A right angle is *90°*. / The 2 parts make 90°. | 90 − 35 = [55]. / The angle is [55°].",
+  "9fa0dcdd90": "The digit's *place* / gives its value. | The 4 is in the [hundreds]. / It is worth [400].",
+  "5412ec1b37": "× 10 makes each digit / *10 times* greater. | 3 tens × 10 = [30] tens. / 30 × 10 = [300].",
+  "5a04cdef40": "÷ 10 makes each digit / *1 tenth* as much. | 500 ÷ 10 = [50].",
+  "58aa20cad6": "Each place is *10 times* / the place to its right. | 1 place left / is [10 times] as much.",
+  "6ca1eda34c": "Each place is *10 times* / the place to its right. | The tens 3 is [30]. / The ones 3 is [3]. / 30 is [10] times 3.",
+  "2f44bc747b": "1 tenth is / *10 hundredths*. | 0.4 is [10] times 0.04. / 0.04 is 1 tenth of [0.4].",
+  "69eb867faf": "1 hundred is *10 tens*. | The 5s are worth / [500] and [50]. / 500 is [10] times 50.",
+  "474361fbba": "1 hundred is *10 tens*. | The 2s are worth / 200 and 20. / 200 is [10] times 20.",
+  "c793ba5bcc": "1 whole is *10 tenths*. / 1 place right / is 1 tenth as much. | The 6s are worth / 6 and 0.6. / 0.6 is [1 tenth of 6].",
+  "fcbb67601b": "10 hundredths make / *1 tenth*. | 10 × 7 hundredths / = [7] tenths. / 10 × 0.07 = [0.7].",
+  "aea3a67d7a": "1 thousand is / *10 hundreds*. | A: the 7 is worth [7,000]. / B: the 7 is worth [700]. / A is [10] times B.",
+  "2ed4d507c0": "The digit's *place* / gives its value. | 5 tens is [50]. / 5 ones is [5].",
+  "1dc374df3e": "× 10 makes each digit / *10 times* greater. | 4 tens × 10 = [40] tens. / 10 × 40 = [400].",
+  "71b70f22ff": "10 times is / *1 place left*. / The 5 in 345.29 is 5. | 10 times 5 is [50]: / the tens place. / I circle [b) 851.36].",
+  "01721eb934": "10 times is / *1 place left*. / The 3 in 527.31 is 0.3. | 10 times 0.3 is [3]: / the ones place. / I circle [4,613.82].",
+  "78e2dcdca1": "1 tenth as much is / *1 place right*. / The 8 in 157.82 is 0.8. | 1 tenth of 0.8 / is [0.08]. / I circle [b) 3.08].",
+  "0e28cb3792": "1 one is *10 tenths*. | The 4s are worth / [4] and [0.4]. / 4 is [10] times 0.4.",
+  "9201491055": "1 hundred is *10 tens*. | The 8s are worth / 800 and 80. / 800 is [10 times 80].",
+  "fb32aab5a1": "1 tenth is / *10 hundredths*. | The 3s are worth / [0.3] and [0.03]. / 0.3 is [10] times 0.03.",
+  "fd436f9482": "1 tenth as much is / *1 place right*. | 6 hundreds becomes / [6] tens. / 1 tenth of 600 is [60].",
+  "d228ab4f26": "1 tenth as much is / *1 place right*. | 5 tenths becomes / [5] hundredths. / 1 tenth of 0.5 is [0.05].",
+  "1757262e26": "1 tenth as much is / *1 place right*. / The 6 in 236.45 is 6. | 1 tenth of 6 / is [0.6]. / I circle [41.67].",
+  "4149c80dda": "Each place is *10 times* / the place to its right. | 0.7 is 1 tenth of 7. / Sami is [wrong]. / 7 is [10] times 0.7."
+ }
+}

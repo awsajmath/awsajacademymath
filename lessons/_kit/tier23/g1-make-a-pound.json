@@ -1,0 +1,29 @@
+{
+ "slug": "g1-make-a-pound",
+ "lines": {
+  "9a4a9cbb4a": "Prerequisite first: 9 + 1 and 8 + 2 make 10. Then 7 + 3.",
+  "d50218ee62": "Pattern first: 10, 20, 30 together. Then 40, 50, 60, and the next 2.",
+  "85a275805b": "Fewer: the two 10 dh coins only: 10, 20. Then add 5 dh, then 1 dh.",
+  "c15077d995": "Prerequisite first: 3 + 7 = 10. Then say it as tens: 3 tens and 7 tens make 10 tens.",
+  "c39e3b8da8": "Smaller: 9 + ? = 10 first, then 6 + ? = 10.",
+  "28e04c3f09": "Give the fact: 6 + 4 = 10 is written. Student says 60 + ? = 100.",
+  "5331855d2d": "Fewer: 25 dh and one 10 dh first: 25, 35. Then the last coin.",
+  "8be3fd5141": "Act it out: lay 10 coins of 10 dh on a ten frame. Full frame is 100 dh, exchange it for QR 1.",
+  "71a5feeb70": "Smaller: count 5 coins in 10s first (50 dh). Then all 10 to 100.",
+  "0a5aac7097": "Give the first step: 32 + 8 = 40 is written. Student counts 40 to 100 in tens.",
+  "1b47fb8e86": "Prerequisite first: 25 + 25 = 50. Then count on in 25s to 100.",
+  "8fc1b3ddfd": "Prerequisite first: 7 + 3 = 10. Then 70 + ? = 100.",
+  "29e097e297": "Give the first step: 56 + 4 = 60 is written. Student counts 60 to 100 in tens.",
+  "4026f44379": "Give the first step: 50 + 25 = 75 is written. Student adds the last 25, then says true or false.",
+  "45604ad481": "Say it first: 50 and 50 make 100. Then count the coins.",
+  "3efa55f31d": "Give the fact: 2 + 8 = 10 is written. Student says 20 + ? = 100.",
+  "64b9563c82": "Give the first step: 45 + 5 = 50 is written. Student counts 50 to 100 in tens.",
+  "b0f610592c": "Give the first step: the 50 dh coin is drawn. Student finds 2 coins that make 50.",
+  "ddd099216e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9015a8b7a4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "98d5db3e4a": "Fewer: the three 25 dh coins only: 25, 50, 75. Then the 10s and the 5.",
+  "ca3cfc9489": "Choice of 2: show only sets a and b. Add each one.",
+  "5a5ffb45ae": "Give the first step: 64 + 6 = 70 is written. Student counts 70 to 100 in tens.",
+  "984ce0909c": "Smaller: 1 ball first, 57 + ? = 100. Then add 100 dh for the second ball."
+ }
+}

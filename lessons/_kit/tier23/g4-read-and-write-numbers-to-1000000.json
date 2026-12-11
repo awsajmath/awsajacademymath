@@ -1,0 +1,33 @@
+{
+ "slug": "g4-read-and-write-numbers-to-1000000",
+ "lines": {
+  "f44ed4bd00": "Give the fact: 10 × 8 = 80 is written. Student takes away 8.",
+  "286d12414b": "Give the first step: 7 + 3 = 10 is written. Student counts on 10 more to 20.",
+  "0333005c0d": "Choice of 2: 10 or 100. Student counts the meter stick in 10s.",
+  "61d88834b7": "Choice of 2: show only 1 fourth and 4 fourths. Ask, which has all the parts?",
+  "f22e525b18": "Choice of 2: show only 1 fourth and 4 fourths. Ask, which has all the parts?",
+  "d942618312": "Smaller: 84 in words first (eighty-four). Then 384.",
+  "fda7b33237": "Smaller: the 2 in 214 first (200). Then the 2 in 214,254.",
+  "0d1499648f": "Smaller: 400 + 10 = 410 first. Then 4,000 + 10.",
+  "86e6052258": "Say it first: point to the comma and say thousand. Then read 481, then 384.",
+  "82638e76ea": "Partly done: four hundred eighty-one thousand is written. Student writes 384 in words.",
+  "fe484ddc08": "Smaller: 506 in words first (five hundred six). Then 506,101.",
+  "49093ad9c1": "Smaller: 619 in words first. Then join it to three hundred fifty-two thousand.",
+  "8e8c2c0970": "Smaller: 923 = 900 + 20 + 3 first. Then 134,923.",
+  "17749ec78a": "Partly done: 82, is written. Student writes the 163.",
+  "a8ff83c6a6": "Choice of 2: 17,000 or 70,000. Say seventeen and seventy slowly.",
+  "060e69e9fd": "Fewer: write 317 thousand only (317,000). Then add 413.",
+  "232aa3e2ad": "Smaller: 281 in words first. Then 426 thousand.",
+  "0907319a92": "Smaller: 148 in words first. Then 735 thousand.",
+  "e8ee25ee60": "Smaller: 563 in words first. Then 219 thousand.",
+  "7031381e4a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c11207a9bc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "901befe88c": "Smaller: 400 + 70 + 1 = 471 first. Then the thousands.",
+  "0e726d86b4": "Smaller: 519 = 500 + 10 + 9 first. Then 362,519.",
+  "0fa8091a17": "Choice of 2: show only 700,011 and 711,000. Ask, where is the 11?",
+  "ddce3526ba": "Fewer: check the first 2 cards only.",
+  "7780ae808e": "Smaller: 608 in words first (six hundred eight). Then 030 is thirty.",
+  "6fd9d47c6d": "Partly done: 900,000 + 4,000 + 6 is shown in a place chart. Student reads the number.",
+  "bbba7c3905": "Say it first: point to the comma and say thousand. Then read 213, then 640."
+ }
+}

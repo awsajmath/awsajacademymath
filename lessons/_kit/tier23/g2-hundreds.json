@@ -1,0 +1,32 @@
+{
+ "slug": "g2-hundreds",
+ "lines": {
+  "b2b3435a88": "Smaller: count the sides of a triangle first (3). Put a dot where you start.",
+  "c6a5fbd28e": "Fewer: count 25 and 10 only (35). Then count on 5, then 1.",
+  "5379a79c8c": "Choice of 2: show only 7 o'clock and half past 7. Ask, where is the long hand?",
+  "192a113a1c": "Give the split: 9 is 6 and 3 is written. Student does 26 − 6, then 20 − 3.",
+  "ffa87c5458": "Smaller: 2 tens first (10, 20). Then 4 tens.",
+  "67d2bf1606": "Prerequisite first: count in 10s to 90 on fingers. Then say 1 more ten.",
+  "ffa61e4d30": "Smaller: 1 flat, then 2 flats: 100, 200. Then 3 flats.",
+  "70ecd7655e": "Prerequisite first: count 1 rod as 10 ones. Then count rods in 10s to 100: 10 rods.",
+  "22a2309cf8": "Smaller: count 2 flats first (100, 200). Then all 5.",
+  "99be127994": "Fewer: do 100 = 10 tens only. Then ask, 2 flats is how many tens?",
+  "e9d265473a": "Smaller: count 2 flats first (100, 200). Then all 4.",
+  "f5379f1725": "Prerequisite first: count the rods in B in 10s (90). Then ask, how many more tens make 100?",
+  "70a3c4dece": "Partly done: 300 is written. Student finds 500 and 600.",
+  "44c7a99a3e": "Smaller: count 2 boxes first (100, 200). Then all 4.",
+  "c1e4ca4e2c": "Prerequisite first: 5 + 2 = 7. Then say it as hundreds: 500 + 200.",
+  "c59fdc3c28": "Smaller: count 3 bags first (100, 200, 300). Then all 6.",
+  "cb79567bf3": "Smaller: count 1 flat, then 2 flats (100, 200). Then all 3.",
+  "2c53cc34a0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6a0e79a1e7": "Smaller: count 3 flats first (100, 200, 300). Then all 7.",
+  "0108397ffe": "Partly done: 400 is written. Student finds 500 and 700.",
+  "c5b7d03c3f": "Smaller: 10 rods first; lay them on a flat. Then add 5 more rods and count what is left.",
+  "82b809655f": "Smaller: count back 300, 200, 100 first. Then 900, 800.",
+  "3696f39323": "Give the first step: 10 tens are circled. Student counts the tens left.",
+  "938060c56b": "Fewer: check 500 and 50 only. Ask, which ends in 00?",
+  "ca7088ffa7": "Prerequisite first: 4 and 3 make 7. Then say it as hundreds: 400 and 300 make 700.",
+  "9a80f36fce": "Pattern first: count 800, 900 on a 100s line. Then point to the next mark: 1,000.",
+  "c9e793a2a7": "Prerequisite first: 10 tens make 100. Then 10 hundreds make 1,000."
+ }
+}

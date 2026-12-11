@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-10s-across-a-100",
+ "scripts": {
+  "b6f1383f6d": "9 needs 1 / to *make 10*. / 7 is 1 and 6. | 9 + 1 = 10. / 10 + 6 = [16].",
+  "e75c33d893": "2 *equal parts* / are halves. | 1 of 2 equal parts / is [1 half].",
+  "a13b83f018": "The long hand on 12 / means *o'clock*. / The short hand shows the hour. | It is [9 o'clock].",
+  "a1c313a886": "I count in 3s. / Each number is *3 more*. | 12, 15, 18, / [21].",
+  "3fe5b0cb79": "7 and 3 make 10, / so *70 and 30* / make 100. | 100 − 70 = [30].",
+  "132af7c0f1": "I count in *10s* / across a hundred. | 280, 290, / [300], [310].",
+  "98e4c71fa4": "The *whole* is 50. / One part is 20. | 50 − 20 = [30]. / 50 is 20 and [30].",
+  "648f63bd67": "Adding tens can go / *past a hundred*. | 10 tens make / [1 hundred].",
+  "1c0a41f490": "I count on *6 tens*. / I go past 300. | 280, 290, 300, / 310, 320, [330]. / 270 + 60 = [330].",
+  "f5accdf35e": "The next hundred is 600. / I *split* 50 / into 20 and 30. | 583 + 20 = [603]. / 603 + 30 = [633].",
+  "7236876101": "*10 tens* make 1 hundred. / I exchange 10 tens / for 1 hundred. | 8 tens + 5 tens / = [13] tens. / 380 + 50 = [430].",
+  "6d479038ef": "5 tens and 5 tens / make *10 tens*. | 250 + [50] = 300. / It is [5] tens.",
+  "a9857b2a8e": "I *jump* past 500, / then to 525. / I add the jumps. | 465 + 40 = [505]. / 505 + 20 = 525. / 40 + 20 = [60].",
+  "2153318327": "7 tens + 5 tens / = 12 tens. / The *hundreds change* too. | 271 + 50 = [321]. / Amir is not correct. / I circle [No].",
+  "40cce09218": "*10 tens* make 1 hundred. / I exchange 10 tens / for 1 hundred. | 6 tens + 5 tens / = [11] tens. / 261 + 50 = [311].",
+  "7af5be0cc1": "384 needs 2 tens / to get *past 400*. / 60 is 20 and 40. | 384 + 20 = [404]. / 404 + 40 = [444].",
+  "34b90bb67e": "I *test* each choice. / I add the tens. | 772 + 30 = [802]. / 772 + 40 = [812]. / The digit is [4].",
+  "cea863d057": "376 needs 3 tens / to get *past 400*. / 50 is 30 and 20. | 376 + 30 = [406]. / 406 + 20 = [426].",
+  "69f00d7d42": "*10 more* than 490 / is the next hundred. | 470, 480, 490, / [500].",
+  "61cc9093eb": "560 needs 40 / to *make 600*. / 90 is 40 and 50. | 560 + 40 = 600. / 600 + 50 = [650].",
+  "e5d5371413": "*10 tens* make 1 hundred. / The hundreds digit / goes up by 1. | 5 tens + 7 tens / = [12] tens. / 452 + 70 = [522].",
+  "77e62e9451": "1 ten and 9 tens / make *10 tens*. | 610 + [90] = 700.",
+  "73a846fe1b": "I add *tens* twice. / The first add / goes past 200. | 175 + 40 = [215]. / 215 + 50 = [265] liters.",
+  "b1a03baaf2": "6 tens + 7 tens / = 13 tens. / The *hundreds change* too. | 568 + 70 = [638]. / [The tens and the hundreds] / changed."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-measure-in-millimetres",
+ "scripts": {
+  "db9f1c3e6d": "10 more changes / only the *tens* digit. | 4 tens + 1 ten / = 5 tens. / 10 more than 45 is [55].",
+  "86e85114c0": "4 *groups* of 5. / Multiply is equal groups. | 5, 10, 15, 20. / 4 × 5 = [20].",
+  "f02bb68d3e": "A *hexagon* has / 6 straight sides. | A hexagon has / [6] sides.",
+  "396b7833ad": "13 ones is / 1 ten and 3 ones. / I *exchange* 10 ones for 1 ten. | 6 + 7 = [13]. / 3 + 4 + 1 = [8]. / 36 + 47 = [83].",
+  "5cb603806f": "I *start at 0*. / I read the end. | The line is / [9] cm long.",
+  "4e34e5cad2": "A pencil is *short*. / 1 m is a meter stick. | A pencil is / about [15 cm].",
+  "f10424c1da": "Each number is / *1 ten* more. | 40, 50, 60, [70].",
+  "a4311dd4fc": "1 cm has 10 *equal intervals*. / Each interval is 1 mm. | There are [10] mm / in 1 cm.",
+  "a3f3d2f368": "Each cm is *10 mm*. / I count in 10s. | 10, 20, 30, 40. / The line is [40] mm long.",
+  "158920beca": "Each cm is *10 mm*. / 6 cm is 60 mm. / Then the small marks. | 60 + 4 = [64]. / The line is [64] mm long.",
+  "0af706a250": "I count to *10 mm*. / Then I count / the small marks. | 10 + 5 = [15]. / A is at [15] mm.",
+  "eb63633543": "I find the last *10s* mark. / Then I count / the small marks. | 50 + 5 = [55]. / The crayon is [55] mm long.",
+  "977f716874": "Each small interval / is *1 mm*. | B is at [4] mm. / C is 1 before 20. / C is at [19] mm.",
+  "93f02846f9": "The line *starts at 10 mm*, / not 0. | 62 − 10 = [52]. / It is [52] mm, not 62. / Tiny is [not right].",
+  "02290d7570": "68 mm is / *60 mm and 8 more*. | I draw to 6 cm, / then [8] small marks.",
+  "4f72f8fc1f": "It *starts at 0*. / I read the end. | The line is / [30] mm long.",
+  "dbc5b5e554": "Each cm is *10 mm*. / I count in 10s. | The pencil is / [50] mm long.",
+  "e961677c46": "Each cm is *10 mm*. / 4 cm is 40 mm. / Then the small marks. | 40 + 6 = [46]. / The line is [46] mm long.",
+  "6a60585a42": "Each cm is *10 mm*. / 9 cm is 9 tens of mm. | 10, 20, ... 90. / 9 cm is [90] mm.",
+  "ea1825c92a": "1 cm has 10 *equal intervals*. / Each interval is 1 mm. | There are [10] mm / in 1 cm.",
+  "5a7706e059": "Each cm is *10 mm*. / 7 cm is 70 mm. / Then the small marks. | 70 + 5 = [75]. / The line is [75] mm long.",
+  "2359e80fc1": "1 cm is *10 mm*. | [1 cm] is longer / than 1 mm.",
+  "fbded6fb44": "Each small interval / is *1 mm*. | A is at [8] mm. / 10 + 3 = 13. / B is at [13] mm.",
+  "4c297fb8f7": "39 mm is / *30 mm and 9 more*. | I draw to 3 cm, / then [9] small marks.",
+  "4468b92d1b": "1 cm is *10 mm*. / 4 cm is 40 mm. | 40 mm and 40 mm. / They are [the same]."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "g1-numbers-to-20",
+ "lines": {
+  "a7331f21a7": "Smaller: 4 + 1, then 4 + 2, then 4 + 3. Count on from 4 each time.",
+  "93f1f714d4": "Prerequisite first: show only the top row of 5. Then count on 6, 7, 8.",
+  "25a94e0bf1": "Pattern first: 1 more than 5, 1 more than 7, then 1 more than 9.",
+  "92fe657c9a": "Choice of 2: compare 2 and 9 first. Ask, which is greater? Then 6 and 9.",
+  "3e46781c60": "Partly done: 7 is written. Student says 5, 6, 7, 8 and finds 9.",
+  "625de06273": "Prerequisite first: after 4 comes 5. Then after 14.",
+  "274464daaf": "Choice of 2: show the numerals 7 and 3. Ask, which is seven?",
+  "f85ba1c5f7": "Say it first: student echoes ten, ones, numeral while pointing. Then says 1 ten and 6 ones.",
+  "2ad580ea3c": "Fewer: fill the first box only, after 11, 12. Then the next box.",
+  "87998becc3": "Partly done: the numeral 6 is written. Student copies the word six from a card.",
+  "5a72eef8a4": "Smaller: 10 + 2 first (11, 12), then 10 + 8.",
+  "6061137e05": "Give the first step: the full frame is labeled 10. Student counts on 5.",
+  "246a35eb81": "Prerequisite first: 10 cubes match 1 rod. Then 1 rod and 2 cubes is 12. Then 17.",
+  "32586db706": "Choice of 2: show only nineteen and nine. Ask, is it 1 ten and 9 ones, or 9?",
+  "bc6f97c7b4": "Prerequisite first: 1 bundle and 3 straws is thirteen. Then 1 bundle and 7: true or false?",
+  "dd8612bdcb": "Give the first step: the ones, 0 + 4 = 4, is written. Student writes the 1 ten.",
+  "49e946004e": "Smaller: 1 full frame and 1 more (11) first. Then count on to 13.",
+  "52c58e4296": "Pair it: 6 on one frame, then 16 with a full frame. Ask, what is the same?",
+  "08d2084ca4": "Give the first step: say 10 at the full frame together. Student counts on the 9 ones.",
+  "a57604fd51": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7d3c8db081": "Fewer: fill 12 and 13 only. Say 10, 11, 12, 13 aloud first.",
+  "3a03b9a263": "Prerequisite first: 6 − 6 = 0 alone. Then 16 − 6: the ten stays.",
+  "885ccd7b1d": "Smaller: 1 rod and 1 cube (11) first. Then 1 rod and 5 cubes.",
+  "5c2f282df4": "Choice of 2: show only 10 + 4 and 41. Ask, which is 14? Then the next 2.",
+  "0ae267a655": "Smaller: 1 full frame and 1 more (11) first. Then 2 more.",
+  "deca0e94ce": "Prerequisite first: 1 rod is 10, not 1. Then 2 rods: 10, 20. True or false?",
+  "3882621c74": "Fewer: do 10 + 5 only first. Then add 3 more.",
+  "39dfbeb914": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

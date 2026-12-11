@@ -1,0 +1,27 @@
+{
+ "slug": "k-count-in-10s",
+ "scripts": {
+  "184ed93a2b": "The last number / tells *how many*. | There are [7] stars.",
+  "cc4267f419": "A circle is *round*. / It has no corners. | The circle is / [the 3rd shape].",
+  "ab6cb47a83": "*Count on*: / 1 more each time. | 36, 37, 38, / [39].",
+  "110e55e927": "*More* means / the bigger amount. | [9] is more than 6. / I circle [the 2nd group].",
+  "eb5a860f60": "A full ten frame / is *10*. | It is full. / It is [10].",
+  "40da5f130b": "*Fifty* is 5 tens. / Fif-ty, not fif-teen. | I circle [50].",
+  "461e7be784": "In *10s*, / each number is 1 more ten. | 10, 20, 30, / [40], 50.",
+  "975cfeb661": "A full ten frame / is *10*. / I count the groups in 10s. | A ten frame / holds [10].",
+  "9b1e1637c8": "Each block / is *1 ten*. | [10], [20], [30], / [40], [50].",
+  "5405d38693": "Each step / is *1 more ten*. | After 10 comes [20]. / Then [30].",
+  "812fe90413": "Back in 10s: / *1 ten less* / each time. | 40, 30, / [20], [10], 0.",
+  "0816a88783": "In 10s from 50, / the ones digit / *stays 0*. | Tiny says [40], [30], / [20], [10], [0].",
+  "7df64d19be": "Each tray / is *1 ten*. | [3] trays. / 10, 20, [30].",
+  "b073c73edb": "Each group / is *1 ten*. | [2] groups of 10 / is [20].",
+  "0531ee2048": "Each step / is *1 more ten*. | 10, 20, / [30], [40], [50].",
+  "8bb03e4371": "Back in 10s: / *1 ten less* / each time. | [30], [20].",
+  "65512bea0f": "A full ten frame / is *1 ten*. | [2] frames. / 10, [20] in all.",
+  "0753177c1e": "Back in 10s: / *1 ten less* / each time. | [50], 40, [30], / 20, [10], 0.",
+  "cf4409cd59": "Each step adds / *1 whole ten*. | 20, 30, 40, / [50].",
+  "b0262ead07": "Each bag / is *1 ten*. | 10, 20, 30, 40, [50]. / 50 is more than 40. / Tom has enough: [yes].",
+  "d4b2695e3b": "In *10s*, / the ones digit / stays the same. | 6, [16], [26], [36], [46]. / The answer is [yes].",
+  "2be03997ae": "Each frame / is *1 ten*. | 10, 20, [30]. / I circle [No]."
+ }
+}

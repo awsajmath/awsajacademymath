@@ -1,0 +1,29 @@
+{
+ "slug": "k-measure-capacity",
+ "scripts": {
+  "47ef74d324": "The *last number* / tells how many. | There are [6] apples.",
+  "7ac66314dc": "*Level* means / the same mass. | The apple balances / [3] cubes.",
+  "bf41275cfd": "After 19 / comes a *new ten*. | 17, 18, 19, [20].",
+  "77ae82ee9f": "*Add* makes it more. / I count on from 5. | 5 and 3 make [8].",
+  "ebe390f20e": "*Full* means / to the top. | The glass is full. / I circle [Yes].",
+  "02dcc4f5ac": "I touch each cup *once*. | There are [5] cups.",
+  "cd847e7016": "A bucket holds / *more* than a cup. | The [bucket] / holds more.",
+  "8da291fd43": "*Capacity* is how much / a container holds / when it is full. | I count the [full] cups.",
+  "fa64bb55d2": "Each *full* cup / is 1 unit. | [4] cups fill the jug. / The capacity is [4] cups.",
+  "f3e52ac8f9": "I count the *full* cups. | [6] cups fill the bucket. / The capacity is [6] cups.",
+  "cfb167f5a5": "I count the *full* cups. | The capacity is [3] cups.",
+  "ec72a64687": "Only *full* cups count. | The cups are not full. / It is [false].",
+  "54f4b41241": "4 cups fill 1 jug. / *4 more* fill the next. | 4 and 4 more / is [8] cups.",
+  "cad5628ebc": "More cups means / *greater* capacity. | 4 cups is more / than 2 cups. / I circle [A].",
+  "7661b6e824": "I count the *full* cups. | The capacity is [5] cups.",
+  "0ba05b126d": "Only *full* cups count. | The cups are not full. / It is [false].",
+  "5a647f5913": "2 cups fill 1 glass. / *2 more* fill the next. | 2 and 2 more / is [4] cups.",
+  "9c6bfd7b46": "I count the *full* cups. | The capacity is [2] cups.",
+  "5e7b408253": "The top row is *5*. / I count on: 6, 7. | The capacity is [7] cups.",
+  "db12352988": "3 cups fill 1 bottle. / *3 more* fill the next. | 3 and 3 more / is [6] cups.",
+  "330bd636e8": "*Full* means / to the top. | Rows [A] and [C] are full.",
+  "deb028ac99": "Only *full* cups count. | The cups are not full. / I circle [No].",
+  "6935ab6860": "1 jug is 5 cups. / I count in *5s*. | 5, 10, 15. / [15] cups fill the bucket.",
+  "6f6c118ef2": "More cups means / *greater* capacity. | 9 cups is more / than 4 cups. / I circle [A]."
+ }
+}

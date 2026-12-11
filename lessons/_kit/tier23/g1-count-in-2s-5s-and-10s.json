@@ -1,0 +1,33 @@
+{
+ "slug": "g1-count-in-2s-5s-and-10s",
+ "lines": {
+  "df029cba9f": "Prerequisite first: bonds to 10 with 9 + 1 and 5 + 5. Then 7 and 3 make 10, so 10 − 7.",
+  "d45eee213d": "Choice of 2: show only the hexagon and a triangle. Ask, which has 6 sides?",
+  "6cc69c0b72": "Smaller: compare 4 tens and 6 tens first (40 and 60). Then 46 and 64.",
+  "388db13647": "Smaller: 1 ten and 5 ones first (15). Then 3 tens and 5 ones.",
+  "a3c3301368": "Say it first: count 5, 10 with the teacher. Then student says the next one.",
+  "ae47e21de0": "Smaller: say the number after 6, then after 86.",
+  "6903cd2a26": "Point: point to one plate and count it. Then ask, is the next plate the same?",
+  "3859f2f0cf": "Prerequisite first: 2 + 2 = 4 and 4 + 2 = 6. Then 6 + 2.",
+  "65f5d657d5": "Say it first: say 2, 4, 6 with the teacher. Then student says the next two.",
+  "79a203e9dc": "Say it first: say 5, 10 with the teacher. Then student says 15, 20.",
+  "d80f13e03e": "Say it first: say 10, 20 with the teacher. Then student says 30.",
+  "79ad0c0637": "Give the first step: 2, 4, 6, 8, 10 is said together. Student says only 2 more: 12.",
+  "e7e359750b": "Fewer: fill 8, 10, 12 only. Then keep going to 18.",
+  "bdf02f4d6a": "Fewer: fill 15, 20, 25 only. Then keep going to 40.",
+  "922257ace6": "Smaller: count back in 2s from 8 first: 8, 6, 4, 2. Then from 18.",
+  "4eccc18dcb": "Fewer: color the 5s in the first 2 rows only (5, 10, 15, 20). Ask, what do the 5s end in?",
+  "2b975669cf": "Say it first: say 2, 4 with the teacher. Then student says 6, 8.",
+  "eb7ecfe1f4": "Say it first: say 5, 10 with the teacher. Then student says 15.",
+  "f156dff8ac": "Smaller: count 3 rods first: 10, 20, 30. Then all 6.",
+  "37c1f4cb62": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9e682810b7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1aaa90670e": "Smaller: say 0, 2, 4 first. Then fill 6 and 10.",
+  "790704402e": "Pattern first: say 5, 10, 15, 20, 25 aloud. Then fill 30, 35, 45.",
+  "1761249ae0": "Prerequisite first: say 10, 20, 30, 40 together. Then fill 50, 60, 80.",
+  "589ad28bfa": "Smaller: count back in 5s from 20 first: 20, 15, 10. Then from 55.",
+  "c5455d1b40": "Fewer: do the 2s row only. Say 2, 4, 6, 8, 10 and find the odd one out.",
+  "e27ae7b033": "Fewer: forwards only: 37, 47. Ask, what stays the same? Then 57, 67.",
+  "0f8e24371f": "Pattern first: say the 5s to 35 and point to each last digit. Ask, is 32 said?"
+ }
+}

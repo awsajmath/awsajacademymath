@@ -1,0 +1,31 @@
+{
+ "slug": "g2-order-numbers-to-1000",
+ "scripts": {
+  "05e710b3d8": "7 needs 3 / to *make 10*. / 8 is 3 and 5. | 7 + 3 = 10. / 10 + 5 = [15].",
+  "dbca5e4d3b": "4 × 5 is / *4 equal groups* of 5. | 5, 10, 15, 20. / 4 × 5 = [20].",
+  "1cf9ec08f2": "I count *each side* once. | A hexagon has [6] sides.",
+  "1cee2c46dd": "Adding tens / changes only the *tens*. | 45, [55], [65], [75]. / 45 + 30 = [75].",
+  "cb5d18d16c": "The hundreds are the same. / I compare the *tens*: / 7 is greater than 6. | 476 is [greater than] 467.",
+  "6e757f8844": "I compare / the *hundreds* first. | 4 hundreds is the most. / [432] is the greatest.",
+  "865b04781c": "The digit's *place* / gives its value. | 538 has [5] hundreds, / 3 tens and 8 ones.",
+  "741d43fc06": "I compare the *hundreds* first. / Same hundreds: / I compare the *tens*. | [216] is the smallest: / it has 1 ten.",
+  "736fc094b9": "I compare the *hundreds* first, / then the tens. | [216], [241], [315].",
+  "85441d3716": "84 has *no hundreds*, / so it is the smallest. | [84], [348], [435], [438].",
+  "82fa32358d": "*Descending* is / greatest to smallest. / I compare the hundreds first. | [762], [726], [627].",
+  "4beda533f7": "Same hundreds: / I compare the *tens*. / 1 ten is less than 3 tens. | 341, [413], [431].",
+  "99b5534076": "95 has *no hundreds*. / 509 and 590: / I compare the tens. | [95], [509], [590].",
+  "cc7210672a": "Heaviest first. / I compare the *hundreds*, / then the tens. | [540] g, [450] g, [405] g.",
+  "c87a35b9b0": "84 has *no hundreds*. / I compare hundreds first, / not the greatest digit. | [435] is the greatest. / I circle [No].",
+  "3fa5599309": "*Ascending* is / smallest to greatest. | [a]: 123, 132, 213.",
+  "65be04ad8a": "I compare the *hundreds* first, / then the tens. | [125], [152], [215].",
+  "29a9dbc131": "I compare the *hundreds* first, / then the tens. | [607], [670], [760].",
+  "3071748925": "I group by *hundreds*, / then compare the tens. | [156], [165], [516], [561].",
+  "24a8e2557b": "I compare the *hundreds* first, / then the tens. | [405], [412], [429], [718].",
+  "b3d2e9b418": "*Descending* is / greatest to smallest. | [438], [384], [348].",
+  "ee160e915a": "Most to least. / I compare the *hundreds*, / then the tens. | [520], [250], [205] dirhams.",
+  "0e57d0edad": "I compare each with *450*. / 499 has 9 tens: / greater than 450. | [504], [499] and [540].",
+  "74c4babeb9": "Same hundreds. / The *tens* are / between 2 and 4. | The digit is [3]. / 325, [335], 345.",
+  "64f96877ec": "99 has *no hundreds*. / Then I compare the tens, / then the ones. | [99], [900], [909], [990].",
+  "3159a3a6a6": "Most to least. / I compare the *hundreds*, / then tens and ones. | [279], [199], [195], [179] dirhams."
+ }
+}

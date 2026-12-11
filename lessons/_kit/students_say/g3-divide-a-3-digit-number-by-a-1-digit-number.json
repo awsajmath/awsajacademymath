@@ -1,0 +1,28 @@
+{
+ "slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+ "scripts": {
+  "9dd541902c": "7 is 5 and 2. / I *split* the 7. | 5 × 8 = 40. / 2 × 8 = 16. / 7 × 8 = [56].",
+  "ec3a938e1a": "I compare from / the *greatest place*. / The first different digit decides. | 3 tens is less / than 5 tens. / 435 is [less] than 453.",
+  "6a0aec6282": "A *hexagon* has / 6 straight sides. | A hexagon has [6] sides.",
+  "dff218aa6a": "I *count on* / in 10s. | 3:40, 3:50. / 20 minutes after 3:30 / is [3:50].",
+  "68bc88d5ca": "I know 8 ÷ 4 = 2. / So *8 tens* ÷ 4 / is 2 tens. | 80 ÷ 4 = [20].",
+  "ff8fefd74a": "I know 6 ÷ 3 = 2. / So *6 hundreds* ÷ 3 / is 2 hundreds. | 600 ÷ 3 = [200].",
+  "3573dc840d": "The digit's *place* / gives its value. | 844 = [800] + [40] + [4].",
+  "6536ef49a4": "I share hundreds, / tens and ones. / Then I *add* the answers. | 844 = 800 + 40 + 4. / I [add] the 3 answers.",
+  "efa72198c1": "I *partition*, / divide each part, / then add. | [200] + [10] + [1] / = [211]. / 844 ÷ 4 = [211].",
+  "db3cc95a20": "I choose parts / that *4 divides*. / 400, 160 and 16. | [100] + [40] + [4] / = [144]. / 576 ÷ 4 = [144].",
+  "d23b99470b": "I *partition*, / divide each part, / then add. | 600 + 30 + 9. / 200 + 10 + 3. / 639 ÷ 3 = [213].",
+  "2f1b507d04": "15 tens ÷ 3 / is *5 tens*. | [100] + [50] + [2] / = [152]. / 456 ÷ 3 = [152].",
+  "fba4fc350e": "8 ÷ 3 leaves 2. / That is the *remainder*. | 200 + 10 + 2, r 2. / 638 ÷ 3 = [212 r 2].",
+  "8e6c8ebb6e": "I *partition*, / divide each part, / then add. | 400 + 80 + 6. / [200] + [40] + [3]. / 486 ÷ 2 = [243].",
+  "4c48f5197e": "I *partition*, / divide each part, / then add. | 963 ÷ 3 = [321]. / 884 ÷ 4 = [221].",
+  "de8a3ef184": "There are *0 tens*, / so I write 0. | 500 ÷ 5 = [100]. / 25 ÷ 5 = [5]. / 525 ÷ 5 = [105].",
+  "217262360f": "I partition / *700 + 28*. | 700 ÷ 7 = [100]. / 28 ÷ 7 = [4]. / I circle [b], [104].",
+  "1513fad908": "First *share*, / then take away 20. | 365 ÷ 5 = [73]. / 73 − 20 = [53] pencils.",
+  "8fc1c0a04c": "I *partition*, / divide each part, / then add. | 600 ÷ 6 = [100]. / 36 ÷ 6 = [6]. / 636 ÷ 6 = [106].",
+  "3f8e725f05": "4 *equal pieces* / means divide by 4. | 848 ÷ 4 = [212]. / 1 piece is [212] cm.",
+  "cc490fac15": "I *partition*, / divide each part, / then add. | 862 ÷ 2 = 431: [true]. / 369 ÷ 3 = 123: [true]. / 408 ÷ 4 = [102]: [false].",
+  "b00eed47fd": "I *partition*, / divide each part, / then add. | [100] + [20] + [5] / = [125]. / 375 ÷ 3 = [125].",
+  "e5f8872720": "*Multiply* undoes divide. / Then add the remainder. | 5 × 63 = [315]. / 315 + 2 = [317]. / Tiny is [true]."
+ }
+}

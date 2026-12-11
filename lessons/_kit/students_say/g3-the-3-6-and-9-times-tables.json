@@ -1,0 +1,29 @@
+{
+ "slug": "g3-the-3-6-and-9-times-tables",
+ "scripts": {
+  "37d2fad17f": "7 × 10 is *7 tens*. | 7 × 10 = [70].",
+  "2b778a961c": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / 50 − 20 = [30]. / 62 − 28 = [34].",
+  "7baa19e879": "I count the *riyals* first, / then the dirhams. | 25 + 10 = [35] dh. / It is [QR 1 and 35 dh].",
+  "724b2112b2": "I add the *tens*. / The ones stay. | 4 tens + 3 tens / = [7] tens. / 45 + 30 = [75].",
+  "552cf174f8": "I *count in 3s*. | 3, 6, 9, 12, 15. / 5 × 3 = [15].",
+  "be8b62b4c0": "*Double* means / 2 times as many. | 12 + 12 = [24]. / Double 12 is [24].",
+  "c436002b17": "A *multiple* of 3 / is in the 3s. | 3, 6, 9, 12, 15, 18. / 18 is a multiple of 3: [yes].",
+  "d70c1e03a6": "6s are *double* the 3s. / 9s are *treble* the 3s. | 4 × 3 = 12. / So 4 × 6 = [24] / and 4 × 9 = [36].",
+  "32f8ed17c9": "6s are *double* the 3s. / 9s are *treble* the 3s. | 4 × 3 = [12]. / 4 × 6 = [24]. / 4 × 9 = [36].",
+  "647f983558": "I *split* 9 / into 6 and 3. | 6 × 4 = [24]. / 3 × 4 = [12]. / So 9 × 4 = [36].",
+  "6aca99f7d5": "6s are *double* the 3s. / 9s are *treble* the 3s. | 5 × 3 = 15. / 5 × 6 = [30]. / 5 × 9 = [45].",
+  "ec2ced3a90": "*Divide undoes multiply*. | 8 × 6 = [48]. / So 48 ÷ 6 = [8].",
+  "2885664639": "I *count in 6s*. / 6, 12, 18, 24, 30. | The multiples of 6 / are [12] and [24].",
+  "23698f75ff": "9 is in the 3s, / but *not* in the 6s. | It is [false].",
+  "47779cda96": "2 × 3 = 6. / I *double*, then *treble*. | 2 × 6 = [12]. / 2 × 9 = [18].",
+  "b5829e726d": "*Double* 7 × 3 = 21. / *Treble* 3 × 3 = 9. | 7 × 6 = [42]. / 3 × 9 = [27].",
+  "124e9ce78f": "6s are *double* the 3s. / 9s are *treble* the 3s. | 10 × 3 = 30. / 10 × 6 = [60]. / 10 × 9 = [90].",
+  "1d26d9862c": "*Divide undoes multiply*. / 6 × 6 = 36. / 7 × 9 = 63. | 36 ÷ 6 = [6]. / 63 ÷ 9 = [7].",
+  "7f646b3a3c": "6 is 2 threes, / so 6 × 6 is / *double* 6 × 3. | I circle [b], / [6 × 6].",
+  "7f1057422a": "I *check* each fact. | 6 × 6 = 36 is [true]. / 4 × 9 = [36], so [false]. / 27 is in both: [true].",
+  "e334e15358": "*Multiply*, / then *subtract*. | 7 × 6 = [42]. / 42 − 12 = [30] muffins.",
+  "993bac4610": "9 × 3 = 27. / I *double*, then *treble*. | 9 × 6 = [54]. / 9 × 9 = [81].",
+  "516f777db9": "*Divide undoes multiply*. / 3 × 6 = 18. / 8 × 9 = 72. | 18 ÷ 6 = [3]. / 72 ÷ 9 = [8].",
+  "b9a6be5867": "6s are *double* the 3s, / not half. | Double 24 is [48]. / So 6 × 8 = [48]."
+ }
+}

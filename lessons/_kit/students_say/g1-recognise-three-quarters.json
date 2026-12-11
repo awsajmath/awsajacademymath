@@ -1,0 +1,31 @@
+{
+ "slug": "g1-recognise-three-quarters",
+ "scripts": {
+  "24678e7d10": "6 is 4 and 2. / I stop at *10* first. | 14 − 4 = 10. / 10 − 2 = [8].",
+  "f79f993547": "10 more / adds *1 ten*. / The ones stay the same. | 10 more than 34 / is [44].",
+  "5706b52a2d": "A *face* is flat. / Some faces are at the back. | A cube has / [6] faces.",
+  "6b34137650": "Counting in 2s / *adds 2* each time. | 2, 4, 6, 8, / [10].",
+  "cbb1d24920": "*Equal parts* / are the same size. | I circle [A].",
+  "322ddcefd8": "1 of 4 equal parts / is *1 fourth*. | I circle [A].",
+  "ca8a8dcdff": "I count the / *shaded* fourths. | [2] fourths / are shaded.",
+  "b9a0f6bfca": "1 of 4 equal parts / is *1 fourth*. | I circle [A].",
+  "87a7f96000": "*3 fourths* is / 3 of 4 equal parts. | It is / [3 fourths].",
+  "b49669a658": "Count the *equal parts*. / Then count the shaded parts. | [4] equal parts. / [3] are shaded. / It is [3 fourths].",
+  "b61427783e": "The bottom number / counts the *equal parts*. / The top counts the shaded parts. | It is / [3] over [4].",
+  "074d616260": "Fourths must be / *equal parts*. | The parts are / not equal. / I circle [no].",
+  "af279731d9": "3 of 4 *equal parts* / are shaded. | I circle / [3 fourths].",
+  "81d5b1d437": "*3 fourths* is / 3 of 4 equal parts. | I color / [any 3] parts.",
+  "f1fa857cef": "I count the / *shaded* parts. | 2 are shaded: / [2 fourths]. / I circle [False].",
+  "1df7c9d60a": "3 of 4 cubes / are red. / That is *3 fourths*. | [3] of the 4 cubes / are red.",
+  "0a1f61ac82": "3 of 4 *equal parts* / are shaded. | It is / [3] fourths.",
+  "2cb65b4aa5": "*3 fourths* is / 3 of 4 equal parts. | I color / [any 3] parts.",
+  "20ba024b5f": "Fourths must be / *equal parts*. / Then count 3 shaded. | I circle / [A] and [C].",
+  "d443afb1b6": "3 fourths and 1 fourth / make the *whole*. | [1 fourth] / is not shaded. / I circle [a].",
+  "2cd7247d13": "*3 fourths* is / 3 of 4 equal parts. | I color [3] parts. / It is [3] over [4].",
+  "561587ca12": "4 fourths make / *1 whole*. | All 4 are shaded. / I circle [d], / [1 whole].",
+  "b1741f74d9": "3 of the 4 *equal parts* / are shaded. | I circle [c], / [3 fourths].",
+  "a1546c5610": "Bottom: *equal parts*. / Top: shaded parts. | It is / [3] over [4].",
+  "2f5c2a6c2f": "Fourths must be / *equal parts*. | The parts are / not [equal].",
+  "16ed3666cc": "3 fourths and 1 fourth / make the *whole*. | [1 fourth] / is not shaded. / I circle [a]."
+ }
+}

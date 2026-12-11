@@ -1,0 +1,30 @@
+{
+ "slug": "g2-measure-in-metres-and-centimetres",
+ "scripts": {
+  "e6174db7d5": "The long hand on 6 / means *half past*. / The short hand is past 9. | It is / [half past 9].",
+  "9e0f7f4d07": "I count the *greatest* coins first. / Then I count on. | 10, 20, 25, [26]. / There are [26] dirhams.",
+  "27ab23bb87": "3 *rows* of 5. / Multiply is equal groups. | 5, 10, 15. / 3 × 5 = [15].",
+  "37aae82e37": "4 ones is not enough. / I *exchange* 1 ten / for 10 ones. | 14 − 7 = [7]. / 4 − 2 = [2] tens. / 54 − 27 = [27].",
+  "c8b6ecf96f": "I *start at 0*. / I read the end. | The pencil is / [6] cm long.",
+  "fdb93f2483": "100 cm / fit in *1 meter*. | [1 m] is longer / than 1 cm.",
+  "aa7fab9516": "A *meter* is / 100 centimeters. | 1 m = [100] cm.",
+  "a93abab612": "I measure from *0*. / 1 m is 100 cm. / Long things need a *meter stick*. | I use a / [meter stick].",
+  "8d0340144a": "I line up the start / with *0*. / Each space is 1 cm. | The line is / [7] cm long.",
+  "9ecf9b3b96": "The *big numbers* / are cm. | The line is / [13] cm long.",
+  "984ebca362": "I find *1 m*. / Then I count on / in 10s of cm. | 10, 20, ... 60. / The bookcase is / [1] m and [60] cm tall.",
+  "6dfce306ea": "It *starts at 0*. / I read the end. | The paintbrush is / [12] cm long.",
+  "542b37b757": "I *start at 0* / and stop at 9. | My line is / [9] cm long.",
+  "b35fab04b5": "The eraser *starts at 1*, / not 0. / I count the spaces. | 6 − 1 = [5]. / It is [5] cm, not 6. / Tiny is [not right].",
+  "d1a79957e0": "I find *1 m*. / Then I count on / in 10s of cm. | 10, 20, 30. / The plant is / [1] m and [30] cm tall.",
+  "a0cd2cef42": "It *starts at 0*. / Each space is 1 cm. | The line is / [5] cm long.",
+  "b4557802dc": "It *starts at 0*. / I read the big number. | The marker is / [11] cm long.",
+  "20ba965987": "A door is / *taller* than a child. / 2 meter sticks tall. | A door is / about [2 m] tall.",
+  "e9c9891563": "It *starts at 0*. / Each space is 1 cm. | The line is / [9] cm long.",
+  "8aaa5af8f8": "It *starts at 0*. / I read the end. | The crayon is / [8] cm long.",
+  "8399624a1a": "A door is *tall*. / A ruler is too short. | I use a / [meter stick].",
+  "ed6b72b63e": "I find *1 m*. / Then I count on / in 10s of cm. | 10, 20, ... 90. / The door is / [1] m and [90] cm tall.",
+  "4483e53fd0": "I *start at 0* / and stop at 12. | My line is / [12] cm long.",
+  "8a93fb455b": "The straw *starts at 4*, / not 0. / I count the spaces. | 13 − 4 = [9]. / The straw is / [9] cm long.",
+  "b58f915594": "A bookcase is *tall*. / A ruler is too short. | I use a / [meter stick]."
+ }
+}

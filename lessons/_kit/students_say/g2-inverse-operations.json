@@ -1,0 +1,26 @@
+{
+ "slug": "g2-inverse-operations",
+ "scripts": {
+  "603dd85e4d": "I take 6 in 2 parts. / I *stop at 10* first. | 14 − 4 = 10. / 10 − 2 = [8]. / So 14 − 6 = [8].",
+  "6006047613": "64 and the *missing part* / make 100. | 64 + 6 = 70. / 70 + 30 = 100. / The missing part is [36].",
+  "9a89a2e656": "There are no tens, / so the tens digit / is *0*. | 4 hundreds and 7 ones / is [407].",
+  "43f654c648": "2 coins of 25 / *make 50*. | 25 + 25 = 50. / 50 + 10 = [60]. / There are [60] dirhams.",
+  "56981ecf80": "The *parts* make / the *whole*. | 50 + 3 = [53]. / The whole is [53].",
+  "877c9b327b": "One fact gives / a *related fact*. | 5 + 8 = 13, / so 13 − 8 = [5].",
+  "8988aba03d": "− 10 *undoes* + 10. | 45 + 10 = 55, / so 55 − 10 = [45].",
+  "84476480d0": "Add puts the parts together. / Subtract takes a part away. / Each one *undoes* the other. | Subtract is the / *inverse* of add. / 13 − 5 = [8].",
+  "5eb3574120": "5 and 8 make 13. / The parts change places. / The *whole stays* the same. | 8 + 5 = [13]. / 13 − 5 = [8]. / 13 − 8 = [5].",
+  "b6b4c229ee": "I check with the *inverse*. / I take a part / from the whole. | 82 − 39 = [43], / so 39 + 43 = 82 / is [correct].",
+  "afb0fe61c4": "I find the *missing part* / with the *inverse*. | 58 − 25 = [33]. / The missing part is [33].",
+  "b3277fc36a": "I check with the *inverse*. / Whole take away a part. | 100 − 75 = [25], / not 35. / Teddy is [not correct].",
+  "95f3d5c103": "9 and 8 make 17. / The parts change places. / The *whole stays* the same. | 8 + 9 = [17]. / 17 − 9 = [8]. / 17 − 8 = [9].",
+  "e3e29c2251": "Subtract *undoes* add. / It gets me / back to the start. | 26 + 10 = 36, / so 36 − 10 = [26].",
+  "4bea397fc1": "I check a subtraction / with *addition*. | 33 + 23 = [56]. / 56 is the whole, / so it is [correct].",
+  "4cef708658": "45 is the *whole*. / 32 and 13 are the parts. | 45 − 32 = [13]. / 45 − 13 = [32].",
+  "0f3ee570c2": "I check a subtraction / with *addition*. | 63 + 32 = [95], not 85. / Sam is [not correct]. / 85 − 32 = [53].",
+  "5ededb7747": "I check an addition / with *subtraction*. | 74 − 46 = [28], not 38. / Teddy is [not correct]. / 46 + 38 = [84].",
+  "992621bb23": "I check a subtraction / with *addition*. | 22 + 28 = [50]. / 50 is the whole, / so Lee is [correct].",
+  "a0c76cb4d5": "I take away *both parts*. / Then I *add back* to check. | 90 − 35 = [55]. / 55 − 25 = [30] pages left. / 30 + 25 + 35 = 90.",
+  "4fb1a3ddcb": "The greatest number / is the *whole*. / 24 and 51 make 75. | 51 + 24 = [75]. / 75 − 24 = [51]. / 75 − 51 = [24]."
+ }
+}

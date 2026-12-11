@@ -1,0 +1,29 @@
+{
+ "slug": "g1-the-5-times-table",
+ "lines": {
+  "0e106e55c3": "Prerequisite first: bonds to 10 with 9 + 1 and 5 + 5. Then 8 + 2.",
+  "1ec9c42341": "Smaller: 1 coin of 10 dh first. Then 2 coins: 10, 20.",
+  "8ed09c4eeb": "Prerequisite first: compare 7 tens and 5 tens only. Then 75 and 57.",
+  "5a026b5d32": "Smaller: 2 rows of 2 first, 2, 4. Then 2 rows of 3.",
+  "f905ff3257": "Say it first: 5, 10 together. Then 5, 10, 15, and say the next one.",
+  "0dfd5f668f": "Smaller: 1 group of 5 first. Then 2 groups: 5, 10.",
+  "0ad275d79f": "Fewer: 5 + 5 only first. Then add 5 more.",
+  "fe7a66a66d": "Say it first: 5, 10, 15 together. Then 3 groups of 5 = 15.",
+  "90b4c78361": "Smaller: 2 hands first, 2 × 5 = 10. Then 3 hands.",
+  "cac132ec79": "Partly done: 10 is written. Student counts on 5s to fill 20 and 30.",
+  "f959a47d6e": "Smaller: 3 coins first, 5, 10, 15. Then 6 coins.",
+  "8f10a251dc": "Smaller: draw 2 groups of 5 first, 2 × 5 = 10. Then 4 groups.",
+  "18a1070e33": "Smaller: compare 2 × 5 and 3 × 5 first. Ask, which has more groups?",
+  "46805915b3": "Fewer: do 40 = 5 × ? only. Count 5s to 40 on fingers.",
+  "b0a0639275": "Smaller: 1 row of 5 first. Then 2 rows: 5, 10.",
+  "404f577669": "Smaller: 2 jumps first, 5, 10. Then 4 jumps.",
+  "c7abfe8d7b": "Fewer: do 10 = 5 × ? and 5 × 0 only. Ask, how many 5s make 10?",
+  "b1a41c675f": "Give the first step: 4 × 5 = 20 is written. Student does 50 − 20.",
+  "cbb67abb3b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "42641d7a3d": "Say it first: 5, 10, 15 together. Then say the next two.",
+  "1a6c7bf214": "Choice of 2: show only b) and c). Ask, how big is each jump?",
+  "cd5eb118e9": "Give the first step: 4 × 5 = 20 and 2 × 5 = 10 are written. Student adds, then finds 6 × 5.",
+  "63ad899a31": "Give the fact: 6 × 5 = 30 is written. Student adds 1 more 5 for 7 × 5.",
+  "cb53f963a2": "Smaller: 2 coins first, 5, 10. Then 5 coins."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "g4-complements-to-1",
+ "scripts": {
+  "e883b4e4ce": "8 × 7 is 8 × 5 / and *8 × 2*. | 8 × 5 = [40]. / 8 × 2 = [16]. / 8 × 7 = [56].",
+  "8123a87a2e": "1 hour is *60 minutes*. / 3 hours is 3 groups of 60. | 60 + 60 + 60 = [180]. / 3 hours = [180] minutes.",
+  "261d98d109": "A *line of symmetry* / folds a shape / into 2 matching halves. | A square has / [4] lines of symmetry.",
+  "4e51fa286b": "1 fourth of 1 whole / is *25 hundredths*. | 3 fourths is [75] hundredths. / 3 fourths = [0.75].",
+  "e37ce05fa2": "1 fourth of 1 whole / is *25 hundredths*. | 3 fourths is [75] hundredths. / 3 fourths = [0.75].",
+  "b7c8fd081e": "7 and 3 *make 10*. | 7 + [3] = 10.",
+  "16e87b84bc": "I count on to *100*. / 21 to 30 is 9. / 30 to 100 is 70. | 9 + 70 = 79. / 21 + [79] = 100.",
+  "036c8cfe6d": "1 tenth is / *10 hundredths*. | 0.2 is 2 tenths. / 2 tenths = [20] hundredths.",
+  "a5ca5da7f0": "The hundred square is *1 whole*. / The *complement* makes 1 whole. | 20 hundredths + [80] hundredths / = 100 hundredths. / 0.2 + [0.8] = 1.",
+  "9d42ae5993": "The square is *1 whole*. / 30 hundredths are shaded. | 30 + [70] = 100 hundredths. / 0.3 + [0.7] = 1.",
+  "cbc1bee649": "I use the *bond to 100*. / 100 hundredths make 1 whole. | 43 + [57] = 100. / 0.43 + [0.57] = 1.",
+  "28b47fdd90": "I use the *bond to 1,000*. / 1,000 thousandths make 1 whole. | 744 + [256] = 1,000. / 0.744 + [0.256] = 1.",
+  "96ad8b95ef": "The square is *1 whole*. / 35 hundredths are shaded. | 35 + [65] = 100. / 0.35 + [0.65] = 1.",
+  "a158164ac5": "The whole bar is *1*. / I find the missing part. | 49 + [51] = 100. / 0.49 + [0.51] = 1.",
+  "4aa8a618e7": "1 whole is / *100 hundredths*. / 22 + 88 = 110. | 0.22 + 0.88 is more than 1. / Tiny is [false]. / 0.22 + [0.78] = 1.",
+  "04ed7d9550": "0.6 is 6 *tenths*. / 10 tenths make 1 whole. | 6 + [4] = 10 tenths. / 0.6 + [0.4] = 1. / I circle [a].",
+  "2322b7e65a": "The square is *1 whole*. / 70 hundredths are shaded. | 70 + [30] = 100. / 0.7 + [0.3] = 1.",
+  "905c78b1a0": "Pairs that make 1 / make *100 hundredths*. / 12 + 88 and 21 + 79. | [0.12 + 0.88] = 1. / [0.21 + 0.79] = 1.",
+  "b91b4f8485": "First I *add* A, B and C. / Then I find the complement. | A, B and C: [0.444] m. / 444 + [556] = 1,000. / D is [0.556] m.",
+  "2eaf324789": "1 whole is / *100 hundredths*. | 58 + [42] = 100. / 0.58 + [0.42] = 1.",
+  "8d3a7a3cec": "1 m is *1,000 thousandths*. | 385 + [615] = 1,000. / The rest is [0.615] m.",
+  "1a70d56678": "The square is *1 whole*. / 25 hundredths are shaded. | 25 + [75] = 100. / 0.25 + [0.75] = 1.",
+  "ac81d4e563": "I use the *bond to 100*. | 64 + [36] = 100. / 0.64 + [0.36] = 1.",
+  "94f9e7318b": "I count the places / after the *point*. | 1 + 99 = 100: / 1 = 0.01 + [0.99]. / 1 = 0.999 + [0.001].",
+  "af6be85f78": "3 places after the point: / I make *1,000*. | 236 + [764] = 1,000. / 0.236 + [0.764] = 1.",
+  "2afccc0d74": "QR 1 is *the whole*. / I find the part left. | 65 + [35] = 100. / QR [0.35] is left."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g3-informal-written-methods-for-multiplication",
+ "scripts": {
+  "d69f628fca": "13 ones is / *1 ten* and 3 ones. | 50 + 30 = 80. / 6 + 7 = 13. / 80 + 13 = [93].",
+  "ed54016805": "Same denominator: / the parts are *the same size*. / More parts is greater. | 5 eighths is [greater] / than 3 eighths.",
+  "0e21092d5b": "The long hand / counts minutes / in *5s*. | 5, 10, 15, [20]. / It is [9:20].",
+  "35e117adde": "I start / with the *biggest coin*, / then count on. | 50 + 25 = 75. / 75 + 10 = [85]. / The total is [85] dh.",
+  "435079f1cc": "24 is / 2 *tens* and 4 ones. | 24 = [20] + 4.",
+  "f6384053c6": "2 tens × 3 / = *6 tens*. | 20 × 3 = [60].",
+  "2be5399465": "I add / the *tens*, / then the ones. | 60 + 10 = 70. / 70 + 2 = [72].",
+  "def6c3f7fc": "I *partition*, / multiply each part, / then add. | 24 = [20] + [4]. / 20 × 3 and 4 × 3.",
+  "66fe92ed7c": "3 groups of 24. / I multiply the *tens* / and the ones, then add. | 6 tens = [60]. / 12 ones = [12]. / 24 × 3 = [72].",
+  "4b577c4633": "42 has 4 *tens*. / 10 × 3 = 30 / for each ten. | 30, 60, 90, [120]. / 2 × 3 = [6]. / 42 × 3 = [126].",
+  "fc9e6b0648": "4 groups of 23. / I multiply the *tens* / and the ones, then add. | 8 tens = [80]. / 12 ones = [12]. / 23 × 4 = [92].",
+  "5d6383ac20": "34 has 3 *tens*. / 10 × 6 = 60 / for each ten. | 60, 120, [180]. / 4 × 6 = [24]. / 180 + 24 = [204].",
+  "163308773e": "34 has 3 *tens*, / so 3 jumps of 70. / Tiny made only 2. | 70, 140, [210]. / 210 + 28 = [238]. / Tiny is [not right].",
+  "68ca352065": "I *partition* 27, / multiply each part, / then add. | 20 × 6 = [120]. / 7 × 6 = [42]. / 120 + 42 = [162].",
+  "e50c5638b1": "I *partition* 32 / into 30 and 2. | 30 × 3 = [90]. / 2 × 3 = [6]. / 32 × 3 = [96].",
+  "036848ef2b": "32 has 3 *tens*. / 10 × 5 = 50 / for each ten. | 50, 100, [150]. / 2 × 5 = 10. / 32 × 5 = [160].",
+  "ac21e20bc8": "I *partition* 35 / into 30 and 5. | 30 × 6 = [180]. / 5 × 6 = [30]. / 180 + 30 = [210] seats.",
+  "4b9f749da4": "I *partition* 28 / into 20 and 8. | 20 × 3 = [60]. / 8 × 3 = [24]. / 28 × 3 = [84].",
+  "aeb9ae64d6": "I *partition* 46 / into 40 and 6. | 40 × 3 = [120]. / 6 × 3 = [18]. / 46 × 3 = [138] pens.",
+  "280cbe4296": "4 groups of 13. / I multiply the *tens* / and the ones, then add. | 4 tens = [40]. / 12 ones = [12]. / 13 × 4 = [52].",
+  "98f744b63f": "21 is / *20 and 1*. | 20 × 4 = [80]. / 1 × 4 = [4]. / 21 × 4 = [84].",
+  "0da9db2606": "I *partition* 31 / into 30 and 1. | 30 × 7 = [210]. / 1 × 7 = [7]. / 31 × 7 = [217].",
+  "e1cb215171": "I *partition* 36 / into 30 and 6. | 30 × 3 = [90]. / 6 × 3 = [18]. / 36 × 3 = [108].",
+  "1c74e23294": "The 3 in 35 / is *3 tens*. / 30 × 4, not 3 × 4. | 30 × 4 = [120]. / 120 + 20 = [140]. / Omar is [not right]."
+ }
+}
