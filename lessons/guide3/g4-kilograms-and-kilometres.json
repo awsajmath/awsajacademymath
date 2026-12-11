@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "m to km: divide by 1,000.",
-   "ask": "What is your answer?",
+   "ask": "How many km is 4,000 m?",
    "look_for": {
     "right": "4 km",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Writes 4,000,000 km: multiplies by 1,000 instead of dividing."
    }
   },
   {

@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "× 10 moves each digit 1 place to the left.",
+   "ask": "Where do the 2 and the 5 move?",
    "look_for": {
     "right": "250",
-    "mistake": "Writes 4,700 for 47 × 1,000: moves the digits only 2 places."
+    "mistake": "Writes 2,500: moves the digits 2 places, like × 100."
    }
   },
   {
@@ -138,8 +138,8 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Move the digits 1, then 2, then 3 places to the left.",
+   "ask": "How many places do the digits move for × 1,000?",
    "look_for": {
     "right": "470, 4,700 and 47,000",
     "mistake": "Writes 4,700 for 47 × 1,000: moves the digits only 2 places."
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each meter is 100 cm, so find 13 × 100.",
+   "ask": "What is 13 × 100?",
    "look_for": {
     "right": "1,300 cm",
-    "mistake": "Writes 4,700 for 47 × 1,000: moves the digits only 2 places."
+    "mistake": "Writes 130 cm: multiplies by 10, not 100."
    }
   },
   {

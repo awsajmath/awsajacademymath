@@ -120,8 +120,8 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Rename 1/10 as 10/100, then add the hundredths.",
+   "ask": "What is 1/10 + 6/100?",
    "look_for": {
     "right": "10/100 + 6/100 = 16/100",
     "mistake": "Adds the tops and the bottoms: writes 7/110 for 1/10 + 6/100."
@@ -129,20 +129,20 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Rename 8/10 as 80/100, then add 11/100.",
+   "ask": "What is 8/10 + 11/100?",
    "look_for": {
     "right": "80/100 + 11/100 = 91/100",
-    "mistake": "Adds the tops and the bottoms: writes 7/110 for 1/10 + 6/100."
+    "mistake": "Writes 19/100: does not rename 8/10 as 80/100."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add the tenths first, then rename 5/10 as 50/100.",
+   "ask": "What is 3/10 + 2/10 + 7/100?",
    "look_for": {
     "right": "5/10 + 7/100 = 50/100 + 7/100 = 57/100",
-    "mistake": "Adds the tops and the bottoms: writes 7/110 for 1/10 + 6/100."
+    "mistake": "Writes 12/100: adds 3 + 2 + 7 without renaming the tenths."
    }
   },
   {

@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Go up from week 4 to the line, then across to the scale.",
+   "ask": "What height is the line at week 4?",
    "look_for": {
     "right": "No. At week 4 it is 70 cm.",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Says Yes: reads between week 4 and week 5, where it is 75 cm."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Fewest means the lowest point on the line.",
+   "ask": "Which month has the lowest point?",
    "look_for": {
     "right": "a) Jan",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles May because the line goes down at the end, but Jan is lower."
    }
   },
   {

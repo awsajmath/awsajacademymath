@@ -120,56 +120,56 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Fill each box: 20 × 10, 1 × 10, 20 × 2 and 1 × 2.",
+   "ask": "What is 21 × 12?",
    "look_for": {
     "right": "252",
-    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
+    "mistake": "Writes 202: multiplies only 20 × 10 and 1 × 2."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find the two missing boxes: 10 × 4 and 3 × 4.",
+   "ask": "What is 13 × 24?",
    "look_for": {
     "right": "312",
-    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
+    "mistake": "Writes 212: multiplies only 10 × 20 and 3 × 4."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Split 27 into 20 and 7, and 34 into 30 and 4.",
+   "ask": "Which box is 20 × 4?",
    "look_for": {
     "right": "b) 80",
-    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
+    "mistake": "Circles a) 600: multiplies 20 × 30 instead of 20 × 4."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Split 45 into 40 and 5, and 32 into 30 and 2.",
+   "ask": "What is 45 × 32?",
    "look_for": {
     "right": "1,440 (1,200 + 150 + 80 + 10)",
-    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
+    "mistake": "Writes 1,210: multiplies only 40 × 30 and 5 × 2."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "32 rows of 26 chairs means 32 × 26.",
+   "ask": "How many chairs are in the hall?",
    "look_for": {
     "right": "832 chairs",
-    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
+    "mistake": "Writes 612: multiplies only 30 × 20 and 2 × 6."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Ask what times 20 makes 400 and what times 3 makes 6.",
+   "ask": "What is the missing number in 23 × □ = 506?",
    "look_for": {
     "right": "22",
-    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
+    "mistake": "Writes 2: finds only the ones part and forgets the 20."
    }
   },
   {

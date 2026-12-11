@@ -120,56 +120,56 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each inch is about 2.5 cm, so double 2.5.",
+   "ask": "About how many cm is 2 inches?",
    "look_for": {
     "right": "5 cm",
-    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
+    "mistake": "Writes 2.5 cm: converts 1 inch, not 2 inches."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each kg is about 2.2 lb, so multiply 2.2 by 5.",
+   "ask": "What is 5 × 2.2?",
    "look_for": {
     "right": "11 lb",
-    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
+    "mistake": "Writes 7.2 lb: adds 5 + 2.2 instead of multiplying."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each foot is 12 inches, so multiply 12 by 3.",
+   "ask": "What is 3 × 12?",
    "look_for": {
     "right": "36 inches",
-    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
+    "mistake": "Writes 15 inches: adds 3 + 12 instead of multiplying."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count how many 2.5 cm jumps make 20 cm.",
+   "ask": "About how many inches is 20 cm?",
    "look_for": {
     "right": "8 inches",
-    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
+    "mistake": "Writes 50 inches: multiplies 20 by 2.5 instead of dividing."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each kg is about 2.2 lb, so multiply 2.2 by 4.",
+   "ask": "What is 4 × 2.2?",
    "look_for": {
     "right": "c) 8.8 lb",
-    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
+    "mistake": "Circles d) 6.2 lb: adds 4 + 2.2 instead of multiplying."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Split 25 kg into 20 kg and 5 kg, then convert each part.",
+   "ask": "About how many pounds is 25 kg?",
    "look_for": {
     "right": "20 kg ≈ 44 lb and 5 kg ≈ 11 lb, so 25 kg ≈ 55 lb.",
-    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
+    "mistake": "Writes 27.2 lb: adds 25 + 2.2 instead of multiplying."
    }
   },
   {

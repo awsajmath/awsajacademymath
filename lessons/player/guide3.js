@@ -132,7 +132,14 @@
     const pr = c.querySelector('.prompt, .wtxt, .q, h2, h3, .qtext, .ctxt, .etxt');
     out.task = sentences(txt(pr) || all)[0] || '';
     if (!TASK_RE.test(out.task.replace(/^[★☆\s]+/, ''))) out.task = '';     // a task to turn into a question starts with a doing word
-    out.exprs = (all.replace(/[−–]/g, '-').match(/\d[\d,.]*\s*(?:[+\-×÷x*]\s*\d[\d,.]*\s*)+(?==)/g) || []).map(e => e.trim().replace(/\s*([+\-×÷x*])\s*/g, ' $1 '));
+    // the number sentences come from the words only: a picture's labels (an area model's 30, 1, 10, 2) read as text made
+    // "What is 31 x 12. x 30110231 x 12?" (S4, Tim 10 Dec)
+    // and the answer boxes' digits; each part of the slide is read apart ("31 × 12." then the boxes, never "12.300")
+    const w = c.cloneNode(true); w.querySelectorAll('svg, canvas, img, figure, .vis, .pic, .pvis').forEach(x => x.remove());
+    w.querySelectorAll('.jbox, .kd.ans, .box').forEach(x => { x.textContent = ' □ '; });
+    w.querySelectorAll('div, p, li, br').forEach(x => x.after(' '));
+    const wt = txt(w).replace(/[−–]/g, '-'), EX = '\\d[\\d,.]*\\s*(?:[+\\-×÷x*]\\s*\\d[\\d,.]*\\s*)+';
+    out.exprs = (wt.match(new RegExp(EX + '(?==)', 'g')) || wt.match(new RegExp(EX + '(?=[.?:](?:\\s|$))', 'g')) || []).map(e => e.trim().replace(/\s*([+\-×÷x*])\s*/g, ' $1 '));
     out.expr = out.exprs[0] || '';
     // the answer: the box's .aval, the slide's .answer ("Answer: a · b"), the answers slide that follows
     const av = [...scope.querySelectorAll('.aval, .ylist.ans .a')].map(txt).filter(Boolean);

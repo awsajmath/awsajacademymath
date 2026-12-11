@@ -93,29 +93,29 @@
   },
   {
    "n": 11,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the shaded squares out of 100, then write it 3 ways.",
+   "ask": "How many hundredths are shaded?",
    "look_for": {
     "right": "45/100 = 0.45 = 45%",
-    "mistake": "Copies the digits: writes 4/5 = 0.45 or 45%."
+    "mistake": "Writes 4.5 or 0.045: does not use hundredths."
    }
   },
   {
    "n": 12,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Change 4/5 to tenths first: 4/5 is 8/10.",
+   "ask": "What is 4/5 as a decimal?",
    "look_for": {
     "right": "c) 0.8",
-    "mistake": "Copies the digits: writes 4/5 = 0.45 or 45%."
+    "mistake": "Picks a) 0.45 or b) 45%: copies the digits of 4/5."
    }
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Change 2/5 to a percent, add 50%, then find what is left of 100%.",
+   "ask": "What percent of the class come by car?",
    "look_for": {
     "right": "10% come by car",
-    "mistake": "Copies the digits: writes 4/5 = 0.45 or 45%."
+    "mistake": "Writes 90%: gives walk and bus, not the rest by car."
    }
   },
   {
