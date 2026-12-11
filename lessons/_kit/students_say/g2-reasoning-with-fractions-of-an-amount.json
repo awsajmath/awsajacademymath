@@ -1,0 +1,30 @@
+{
+ "slug": "g2-reasoning-with-fractions-of-an-amount",
+ "scripts": {
+  "a04f4d2cd7": "*Multiply* is equal groups. / 6 groups of 5. | 5, 10, 15, 20, / 25, 30. / 5 × 6 = [30].",
+  "c46efecb47": "I count *each side* / once. | 1, 2, 3, 4, [5]. / It has [5] sides.",
+  "4bf9edb6e9": "I subtract the *ones*, / then the *tens*. | 6 − 3 = [3]. / 5 − 2 = [3]. / 56 − 23 = [33].",
+  "fab3ddcde3": "Long hand on 3 / is *15 minutes past*. / Short hand just past 4. | Quarter past 4 / is [4:15].",
+  "edde52f418": "I find *one part* first. / 15 ÷ 5 = 3. | 3 parts: 3 × 3 = [9]. / 3 fifths of 15 is [9].",
+  "b119466b3e": "5 fifths make / *the whole*. / 3 fifths are shaded. | [2] fifths / are not shaded.",
+  "6f2d59ad00": "*Divide* is sharing equally. / 100 into 2 equal parts. | 100 ÷ 2 = [50].",
+  "c115d816b7": "All the parts / make *the whole*. / I find one part first. | First I find / [one part].",
+  "8958a1b30f": "I find *one part* first. / The rest is the parts / not taken. | 15 ÷ 5 = [3]. / The rest is [2] parts. / 2 × 3 = [6] green.",
+  "ededc7a613": "I find *one part* first. / 4 fifths run, / 1 fifth is left. | 10 ÷ 5 = [2]. / [2] km is left.",
+  "1362d51a2c": "40 is not the whole. / 40 dirhams is *2 parts*. | 40 ÷ 2 = [20]. / 3 × 20 = [60]. / Sam had [60] dirhams.",
+  "c16b4d8fd8": "I find *one part* first. / 7 eighths do, / 1 eighth does not. | 32 ÷ 8 = [4]. / [4] children do not.",
+  "caac0cb71a": "4 parts is / the whole *take away 1 part*. | 4 fifths of 20 = [16]. / 20 − 4 = [16]. / It is [true].",
+  "4f78e1d63e": "The whole is / *all the votes*. | 2 + 6 + 3 = [11]. / [3] elevenths / chose juice.",
+  "00b09dc0dc": "I *split* 170 / into 100 and 70. / I halve each part. | 100 ÷ 2 = [50]. / 70 ÷ 2 = [35]. / 50 + 35 = [85] dirhams.",
+  "0e9f83be6c": "I find *one part* first. / 12 ÷ 4 = 3. | 1 part is eaten. / 3 parts are left. / 3 × 3 = [9] dates.",
+  "8ac66f4900": "I find *one part* first. / 2 thirds iced, / the rest is 1 third. | 18 ÷ 3 = [6]. / [6] plain cakes.",
+  "f8810b1485": "The rest is / the *new whole*. | 24 ÷ 4 = [6], / [18] left. / 18 ÷ 3 = [6], [12] left.",
+  "60210c3ca2": "I find *one part* first. / The rest is 3 parts. | 15 ÷ 5 = [3]. / 3 × 3 = [9]. / [9] plain cakes.",
+  "a93a6b2eec": "I find *one part* first. / 3 fourths walked, / 1 fourth is left. | 20 ÷ 4 = [5]. / [5] km is left.",
+  "fae10071c4": "The parts add / to *the whole*. | 6 + 2 = 8: [true]. / 3 + 6 = 9, not 6: / [false].",
+  "5440b7cfe3": "2 fifths and 3 fifths / make 5 fifths, / *the whole*. | 2 fifths of 20 is 8. / 3 fifths of 20 is [12]. / 8 + 12 = [20].",
+  "2d23f9ccbd": "8 is not the whole. / 8 dirhams is *2 parts*. | 8 ÷ 2 = [4]. / 3 × 4 = [12]. / Sam had [12] dirhams.",
+  "f27cc9c227": "30 is not the whole. / 30 dirhams is *3 parts*. | 30 ÷ 3 = [10]. / 4 × 10 = [40]. / I circle [a) 40].",
+  "19cf285821": "I find *one part* first. / 10 ÷ 5 = 2. | 3 fifths of 10 is [6]. / 1 fifth of 10 is [2]. / 6 + 2 = [8]."
+ }
+}

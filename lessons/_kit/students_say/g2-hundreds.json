@@ -1,0 +1,32 @@
+{
+ "slug": "g2-hundreds",
+ "scripts": {
+  "b2b3435a88": "I count each side / *once*. | A pentagon has / [5] sides.",
+  "c6a5fbd28e": "I count the *greatest* coins first. | 25, 35, 40, 41. / There are [41] dirhams.",
+  "5379a79c8c": "The long hand on 6 / is *half past*. | The short hand / is past 7. / It is [half past 7].",
+  "192a113a1c": "Gives away / means *take away*. | 26 − 6 = 20. / 20 − 3 = 17. / 26 − 9 = [17].",
+  "ffa87c5458": "A rod is *1 ten*. / I count in 10s. | 10, 20, 30, 40. / 4 tens is [40].",
+  "67d2bf1606": "10 tens make / *1 hundred*. | 9 tens + 1 ten / = 10 tens. / 10 more than 90 is [100].",
+  "ffa61e4d30": "A flat is / *1 hundred*. / I count in 100s. | 100, 200, 300. / There are [3] hundreds: [300].",
+  "70ecd7655e": "10 tens make / *1 hundred*. | There are [10] tens / in 100.",
+  "22a2309cf8": "A flat is / *1 hundred*. / I count in 100s. | 100, 200, 300, 400, 500. / 5 hundreds is [500].",
+  "99be127994": "A flat is *10 tens*. / 2 flats are 20 tens. | 100 = [10] tens. / 200 = [20] tens.",
+  "e9d265473a": "A flat is / *1 hundred*. / I count in 100s. | 100, 200, 300, 400. / 4 hundreds is [400].",
+  "f5379f1725": "10 tens make / *1 hundred*. | A has 10 tens. / B has 9 tens. / [A] shows 100.",
+  "70a3c4dece": "Each step is / *1 more hundred*. | 100, 200, [300], 400, / [500], [600], 700.",
+  "44c7a99a3e": "A box of 100 / is *1 hundred*. / I count in 100s. | 100, 200, 300, 400. / There are [400] pencils.",
+  "c1e4ca4e2c": "I add hundreds / like *ones*. / 5 + 2 = 7. | 5 hundreds + 2 hundreds / = 7 hundreds. / Aisha has [700].",
+  "c59fdc3c28": "A bag of 100 / is *1 hundred*. / I count in 100s. | 100, 200, 300, / 400, 500, 600. / There are [600] balloons.",
+  "cb79567bf3": "A flat is / *1 hundred*. / I count in 100s. | 100, 200, 300. / The number is [300].",
+  "2c53cc34a0": "10 tens make / *1 hundred*. | 100 = [10] tens. / 600 = [60] tens.",
+  "6a0e79a1e7": "A flat is / *1 hundred*. / I count in 100s. | 100, 200, 300, 400, / 500, 600, 700. / 7 hundreds is [700].",
+  "0108397ffe": "Each step is / *1 more hundred*. | 200, 300, [400], / [500], 600, [700].",
+  "c5b7d03c3f": "10 tens make / *1 hundred*. / 15 is 10 and 5. | [15] tens. / [1] group of 100 / and [5] tens left.",
+  "82b809655f": "I count back / in 100s. / Each step is *100 less*. | 900, [800], 700, / [600], 500.",
+  "3696f39323": "10 tens make / *1 hundred*. | 15 tens make / [1] hundred / and [5] tens left.",
+  "938060c56b": "Counting in 100s, / every number / ends in *00*. | Mona says [500], / [900] and [1,000].",
+  "ca7088ffa7": "4 hundreds and / 3 hundreds / make *7 hundreds*. | 500, 600, 700. / Amir needs [3] more bags.",
+  "9a80f36fce": "10 hundreds make / *1 thousand*. | After 900 / comes [1,000].",
+  "c9e793a2a7": "10 hundreds make / *1 thousand*. | 10 hundreds = [1,000]."
+ }
+}

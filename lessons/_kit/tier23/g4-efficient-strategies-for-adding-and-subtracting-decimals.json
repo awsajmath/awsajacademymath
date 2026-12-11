@@ -1,0 +1,29 @@
+{
+ "slug": "g4-efficient-strategies-for-adding-and-subtracting-decimals",
+ "lines": {
+  "c5cb95f7c9": "Give the first step: 5 × 8 = 40 is written. Student adds 1 more eight.",
+  "3b9a5532a9": "Smaller: 45 − 21 first. Then 845 − 321.",
+  "1764f14dc4": "Choice of 2: is 682 closer to 680 or 690? Point on a line from 680 to 690.",
+  "93bca6c06f": "Prerequisite first: 6 + 5 = 11 is 1 ten and 1 one. Then 406 + 295.",
+  "8307c90dea": "Smaller: 1.5 = 1 + 0.5 first. Then 2.3.",
+  "4c0442a05c": "Smaller: 6 + 3 first. Then 6 + 3.4: the 0.4 stays.",
+  "355cd4f6ae": "Smaller: 1 − 0.5 first (half). Then 10 − 0.5.",
+  "1887ee9747": "Choice of 2: 6 + 3.5 or 18.02 + 34.19: which is easy in your head?",
+  "cd867f13cc": "Fewer: 3 + 1.7 only (jump 1, then 0.7). Then add the 0.06.",
+  "bb89470302": "Give the first step: 16 − 6 = 10 is written. Student does 10 − 0.33.",
+  "9ff76a7a88": "Smaller: 8 + 3 first. Then 8 + 3.1.",
+  "82e36b26cb": "Give the first step: 8 − 2 = 6 is written. Student does 6 − 0.7.",
+  "49ea3abc02": "Prerequisite first: 5 − 0.01 = 4.99. Then 5 + 2.3, and take off 0.01.",
+  "a20b9f6867": "Choice of 2: in my head or the column method? Ask, are there many exchanges?",
+  "0329197a92": "Smaller: 6 + 3 first. Then 6 + 3.5.",
+  "04f6b50774": "Give the first step: 12 − 3 = 9 is written. Student does 9 − 0.6.",
+  "62129d288a": "Fewer: do step 1 only, the total QR 12.49. Then give QR 20 − QR 12.49.",
+  "f58c21fb63": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ad45c01f09": "Smaller: 1 − 0.5 first. Then 7 − 0.5.",
+  "1af0b15a45": "Smaller: 4 + 3 first. Then 4.2 + 3: the 0.2 stays.",
+  "9d3917b50f": "Give the first step: 6 + 3.2 = 9.2 is written. Student takes off 0.01.",
+  "978b6c865b": "Fewer: add the hundredths and tenths only (0.46 + 0.87). Then the ones and tens.",
+  "2a29812821": "Prerequisite first: 10 − 0.01 = 9.99. Then ask, why take 0.01 off 14.5?",
+  "2e38b75b41": "Give the first step: 3 + 1.4 = 4.4 is written. Student takes off 0.01."
+ }
+}

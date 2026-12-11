@@ -1,0 +1,30 @@
+{
+ "slug": "g5-add-mixed-numbers",
+ "lines": {
+  "112707ced4": "Give the fact: 10 × 4 = 40 is written. Student takes away 1 four.",
+  "6469a9998c": "Say it first: 3 apples + 4 apples = 7 apples. Then 3 eighths + 4 eighths.",
+  "345b314cae": "Give the first step: 0.60, 0.06 and 0.66 are written in a column. Student compares tenths.",
+  "ea798cecaf": "Give the first step: 36 × 4 = 144 is written. Student does 36 × 20, then adds.",
+  "f21da1a20e": "Smaller: 5 fourths as a mixed number first (1 and 1 fourth). Then 19 fifteenths.",
+  "b22f80a712": "Smaller: 1 third = ? twelfths first (4). Then 2 thirds.",
+  "86ea5c09e3": "Give the first step: 2 thirds = 8 twelfths and 1 fourth = 3 twelfths are written. Student adds.",
+  "73fd36b2c9": "Fewer: add the wholes only, 2 + 1. Then give 1 third = 2 sixths and 1 half = 3 sixths.",
+  "7078325f15": "Give the first step: 1 third = 2 sixths and 1 half = 3 sixths are written. Student adds.",
+  "8219da8afc": "Give the first step: 23 twentieths is written. Student says 1 and 3 twentieths, then adds 4.",
+  "eabdafe393": "Smaller: 5 sixths + 2 sixths first (1 and 1 sixth). Then 3 and 5 sixths + 2 and 1 fourth.",
+  "f843c1390a": "Give the first step: 1 half = 5 tenths and 1 fifth = 2 tenths are written. Student adds.",
+  "1efb1978cb": "Give the first step: 1 fourth = 3 twelfths and 1 third = 4 twelfths are written. Student adds.",
+  "389c543ee6": "Prerequisite first: 12 twelfths = 1 whole. Then ask, is 17 twelfths more than 1?",
+  "cacb48b300": "Give the first step: 11 tenths is written. Student says 1 and 1 tenth, then adds 5.",
+  "f9a5c84155": "Fewer: add the wholes only, 1 + 2. Then give 1 fourth = 3 twelfths and 1 third = 4 twelfths.",
+  "7b3e60b5ed": "Give the first step: 9 twelfths + 8 twelfths = 17 twelfths is written. Student makes 1 whole.",
+  "5b4a8babae": "Fewer: add 2 sides only, 2 and 1 half + 1 and 2 thirds. Then add the third side.",
+  "4f4aaaee3a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f23fe9b81d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "68259ca116": "Give the first step: 1 half = 3 sixths and 1 third = 2 sixths are written. Student adds.",
+  "a5ee5d1126": "Choice of 2: show only 3 and 3 fourths and 3 and 2 sixths. Give 1 half = 2 fourths.",
+  "ace412af0f": "Give the first step: 4 fifths = 12 fifteenths and 1 third = 5 fifteenths are written.",
+  "3ebcc52a89": "Smaller: 1 and 3 fourths + 2 and 1 fourth first (4). Then 2 and 1 third.",
+  "73ec7afd21": "Fewer: wholes only first, 1 + ? = 4. Then give 2 fifths = 4 tenths."
+ }
+}

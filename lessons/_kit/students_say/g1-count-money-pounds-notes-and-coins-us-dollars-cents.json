@@ -1,0 +1,29 @@
+{
+ "slug": "g1-count-money-pounds-notes-and-coins-us-dollars-cents",
+ "scripts": {
+  "22fc832c6c": "I *split* 5 / into 3 and 2. / 13 − 3 = 10. | 10 − 2 = [8]. / So 13 − 5 = [8].",
+  "a45d357e37": "4 *equal parts*. / 3 parts are shaded. | [A] has / 3 fourths shaded.",
+  "3341d84a4c": "Count in *10s*: / the tens go up 1. | 40, 50, 60, / [70], [80].",
+  "00f6382e64": "Add *tens* like ones. / 4 + 1 = 5. | 4 tens + 1 ten / = [5] tens / = [50].",
+  "2398e03dc6": "Count in *10s*: / add 10 each time. | 10, 20, 30, / [40].",
+  "d0b84b5cbc": "The number on the note / is its *value*. | The note is [QR 5].",
+  "57c6b45e8d": "Count in *5s*: / add 5 each time. | 5, 10, 15, / [20].",
+  "0d0aa35a82": "QR 5 means *5 riyals*. / The total is / all the money together. | 10, 15, [16]. / The total is [QR 16].",
+  "15f1c9ce69": "Each note is *QR 5*. / I count in 5s. | 5, 10, 15, [20]. / The total is [QR 20].",
+  "1329fb046c": "I count the *value*. / I start with / the greatest. | 10, 20, 30, / [35], [36]. / The total is [QR 36].",
+  "a2f79fcf4d": "Each note is *QR 10*. / I count in 10s. | 10, 20, [30]. / The total is [QR 30].",
+  "1ed444f7a5": "I count the *value*. / I start with / the greatest. | 50, [60], [70], / [75], [76], [77]. / The total is [QR 77].",
+  "719a5b41ab": "I count the *value*. / I start with / the greatest. | 50, [60], [65], / [70], [71]. / The total is [QR 71].",
+  "186006756c": "Different notes can / make the *same value*. | A: 5, 10, 15, [20]. / B: 10, [20]. / It is [true].",
+  "581b094d1d": "Each note is *QR 10*. / I count in 10s. | 10, 20, 30, / [40], [50]. / The total is [QR 50].",
+  "a7ce7fbc88": "Each note is *QR 5*. / I count in 5s. | 5, 10, [15]. / The total is [QR 15].",
+  "33a58092a1": "The number on the note / is its *value*. | 50 is the greatest. / I circle [QR 50].",
+  "67150c70ac": "I count the *value*. / I start with / the greatest. | 10, 20, [25], / [26], [27]. / The total is [QR 27].",
+  "10da9a8da9": "I count the *value*. / I start with / the greatest. | 50, [60], [70], / [80], [85]. / The total is [QR 85].",
+  "fdf89e29f6": "*Ones* under ones, / tens under tens. / I exchange 10 ones for 1 ten. | 5 + 8 = [13] ones. / 4 + 3 + 1 = [8]. / The total is [QR 83].",
+  "d798abee47": "A greater note / is not always *more money*. / I count the value. | Sara has [QR 16]. / Omar has [QR 15]. / [Sara] has more.",
+  "347e4f6be1": "I count the *value*. / I start with / the greatest. | 10, 20, [25], / [30], [31]. / The total is [QR 31].",
+  "acd307d035": "I count the *value*, / then add / the new note. | 10, 20, 25, 30, [35]. / 35 + 50 = [85]. / Mona has [QR 85].",
+  "13aa36f548": "I count *each* set, / then compare. | A is [QR 12]. / B is [QR 11]. / [A] has more."
+ }
+}

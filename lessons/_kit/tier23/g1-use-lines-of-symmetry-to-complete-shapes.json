@@ -1,0 +1,29 @@
+{
+ "slug": "g1-use-lines-of-symmetry-to-complete-shapes",
+ "lines": {
+  "944f005b1c": "Give the split: 6 is 3 and 3 is written. Student does 7 + 3, then 10 + 3.",
+  "0c7b0ff98d": "Smaller: count the sides of a triangle first (3). Then the hexagon, finger on the start.",
+  "45cd258f51": "Prerequisite first: 5 − 2 = 3. Then say it as tens: 5 tens − 2 tens.",
+  "ee68023d4a": "Say it first: 2, 4 together. Then 6, and say the next one.",
+  "d35389f90f": "Act it out: move a finger straight up and down. Ask, does the line go this way?",
+  "203773a5b0": "Act it out: fold a paper triangle on the line. Ask, do the halves land on top?",
+  "a42880f827": "Smaller: a dot 1 square from the line first. Then 3.",
+  "3933e3b8f2": "Smaller: one vertex 1 square from the line first. Then 2 squares.",
+  "e1a81f2fc1": "Partly done: one new vertex is marked. Student counts 2 squares and marks the other, then joins.",
+  "920a2b23c0": "Give the first step: the new vertex is marked. Student joins it to the top vertex.",
+  "f75755cf6d": "Partly done: half the new vertices are marked. Student counts and marks the rest, then joins.",
+  "3bf85ea1fc": "Act it out: fold a paper copy on the line. Ask, do the halves match?",
+  "f0fdb554ad": "Fewer: check B and D only. Fold paper cutouts. Ask, do the halves match?",
+  "8507e54417": "Fewer: do 1 shape only. Fold it first, then draw on the fold.",
+  "13f80e8230": "Partly done: one new vertex is marked. Student marks the other, then joins.",
+  "4820e96ba5": "Smaller: mark a dot 1 square from the line first. Then join it to the top.",
+  "e9fdd3b27b": "Fewer: do 2 of the 4 shapes. Fold each first, then draw on the fold.",
+  "68dca110ba": "Partly done: the vertex 2 squares away is marked. Student marks the 1 square one, then joins.",
+  "00a234b541": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f40361de0d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9fba349ed1": "Give the first step: the top vertex 1 square away is marked. Student marks the bottom, then joins.",
+  "3af6be5113": "Fewer: check A and B only. Fold paper cutouts. Ask, do the halves match?",
+  "55a946148a": "Partly done: the outside corners are marked. Student counts and marks the inside corners.",
+  "fba8c3c958": "Act it out: put a dot 2 squares from the line. Student counts 2 on the other side."
+ }
+}

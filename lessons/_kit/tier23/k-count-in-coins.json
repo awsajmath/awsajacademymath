@@ -1,0 +1,24 @@
+{
+ "slug": "k-count-in-coins",
+ "lines": {
+  "82707993a7": "Smaller: count 4 balls first, then all 8.",
+  "bc3d3ff760": "Choice of 2: show only the triangle and a circle. Ask, which has 3 sides?",
+  "34fb108c19": "Choice of 2: show only the 10 dh coin and a 1 dh coin. Ask, which says 10?",
+  "26e80ecb62": "Smaller: 2 or 4 first. Then 4 or 7. Ask, which comes later?",
+  "ffa32106f5": "Choice of 2: 31 or 40 only. Say 10, 20, 30 together first.",
+  "f8c1276e57": "Smaller: 5, 10 and the next first. Then 5, 10, 15 and the next.",
+  "31fa2ed49a": "Choice of 2: show only the 5 dh coin and a 10 dh coin. Ask, which says 5?",
+  "2bc6e8491b": "Fewer: teach coin first. Add value and total after.",
+  "9f3f6b7246": "Smaller: 2 coins first (5, 10). Then all 6.",
+  "6de1ef8f0d": "Smaller: 2 coins first (10, 20). Then all 4.",
+  "243d38eb65": "Fewer: count the three 1 dh coins first (3). Then compare with 5.",
+  "6f968f6f42": "Choice of 2: 2 coins or 20 coins. Count 10, 20 together first.",
+  "011b8c719a": "Smaller: 3 coins first (1, 2, 3). Then all 5.",
+  "fb01db5111": "Smaller: 1 coin, then 2 coins (10, 20). Then all 3.",
+  "2520886371": "Smaller: 2 coins first (5, 10). Then all 4.",
+  "9be27757aa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "87bc5a3866": "Fewer: find the 10 dh total first (20). Then the 5 dh total.",
+  "b96798b546": "Prerequisite first: count 2 coins in 5s (5, 10). Ask, 2 or 10? Then all 6.",
+  "26ed9e0d14": "Fewer: count the two 5 dh coins first (10). Then the 1 dh coins."
+ }
+}

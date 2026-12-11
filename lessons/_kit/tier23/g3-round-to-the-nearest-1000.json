@@ -1,0 +1,32 @@
+{
+ "slug": "g3-round-to-the-nearest-1000",
+ "lines": {
+  "a740341560": "Pattern first: count in 5s to 20 (4 × 5). Then count on 4 more fives to 8 × 5.",
+  "0d41808680": "Prerequisite first: QR 1 = 100 dh. Then ask, how many dirhams in 2 of them?",
+  "0985a3053a": "Smaller: 5 fourths first: 4 fourths make 1 whole, and 1 more. Then 7 fourths.",
+  "4d07f4d62e": "Give the first step: 2 × 3 = 6 is written. Student does 6 × 4.",
+  "c3f39063fc": "Smaller: 5 fourths first: 4 fourths make 1 whole, and 1 more. Then 7 fourths.",
+  "7246b23197": "Smaller: 3 + 1 first, then 3 hundreds + 1 hundred, then 3 thousands + 1 thousand.",
+  "892844c5e1": "Choice of 2: 500 or 600. Halfway is 550: before or after?",
+  "5380d4179f": "Pattern first: count in thousands: 3,000, 4,000, 5,000. Ask, which thousand comes after 4,823?",
+  "1a0a1c0fc5": "Prerequisite first: count in thousands to 10,000. Then find the 2 thousands around 2,400 on the line.",
+  "be7d55f827": "Choice of 2: 2,000 or 3,000. Count jumps of 100: 4 back, 6 on.",
+  "af766231dc": "Choice of 2: 5,000 or 6,000. Halfway is 5,500: before or after?",
+  "93935d27d9": "Choice of 2: 4,000 or 5,000. Cover the tens and ones; read only 4,3.",
+  "a73b4a7c91": "Choice of 2: 7,000 or 8,000. Count jumps of 100: 8 back, 2 on.",
+  "f3398a80e0": "Choice of 2: 1,000 or 2,000. Cover the tens and ones first.",
+  "676b6c78ff": "Fewer: check 3,300 and 3,850 only. Ask, closer to 3,000 or 4,000?",
+  "06f3b45cd6": "Choice of 2: 6,000 or 7,000. Ask first, is 5,000 one of the 2 thousands?",
+  "b702dcb06e": "Choice of 2: 2,000 or 3,000. Count jumps of 100: 7 back, 3 on.",
+  "12d9ba16c9": "Fewer: do 1,795 only. Underline the hundreds digit, 7, first.",
+  "47865dcfe1": "Pattern first: round 3,048, 3,448, 3,548 on a line. Ask, where does it change?",
+  "c68ee1c4cb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "261b4474ac": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f227edb1c1": "Choice of 2: 9,000 or 10,000. Count jumps of 100: 2 back, 8 on.",
+  "e9d32a871e": "Choice of 2: 3,000 or 4,000. Cover the tens and ones first.",
+  "1c74d69aaa": "Fewer: check 8,600, 8,340 and 9,105 only. Ask, closer to 9,000?",
+  "8e4efb1dc9": "Fewer: nearest 10 and 1,000 only. Say the column to check first.",
+  "86ebe6261e": "Fewer: check 2,400, 2,500 and 2,950 only. Ask, closer to 2,000 or 3,000?",
+  "7df52d98fc": "Prerequisite first: QR 1 = 100 dh. Then ask, how many dirhams in 2 of them?"
+ }
+}

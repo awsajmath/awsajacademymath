@@ -1,0 +1,30 @@
+{
+ "slug": "g3-multiply-three-numbers",
+ "scripts": {
+  "4369d0ad64": "*Ones under ones*. / I exchange 10 ones / for 1 ten. | 4 + 8 = 12. / 6 + 2 + 1 = [9]. / 64 + 28 = [92].",
+  "c2c645ca2c": "Same *equal parts*: / I add the parts. / They stay sevenths. | 2 + 3 = 5. / 2 sevenths + 3 sevenths / = [5 sevenths].",
+  "7585f2bfde": "I count the *note* first, / then the coins. | 25 + 10 = [35] dirhams. / It is [QR 1 and 35 dh].",
+  "c6c3e1e1aa": "The short hand / shows the *hour*. / I count the minutes in 5s. | The hour is [4]. / The minutes are [35]. / It is [4:35].",
+  "e20d70674c": "Multiply *turns around*. / Same factors, same product. | 5 × 6 = [30]. / 6 × 5 = [30].",
+  "e0e8c542db": "An *array* shows equal groups. / 3 rows of 4. | 4, 8, 12. / 3 × 4 = [12].",
+  "b8aa8d418c": "*Factors* multiply / to make the product. / I count in 4s to 24. | 4, 8, 12, 16, 20, 24. / 4 × [6] = 24.",
+  "dc1b1dbd2b": "I multiply *two* first, / then by the third. / The order does not change it. | 3 × 2 = [6]. / 6 × 4 = [24].",
+  "cc19ebd88e": "I multiply *two* first, / then by the third. / 4 groups of 3 × 2. | 3 × 2 = [6]. / 6 × 4 = [24]. / 3 × 2 × 4 = [24].",
+  "15c1f3163e": "The *order* does not change / the product. | 2 × 5 × 3 = [30]. / 3 × 5 × 2 = [30].",
+  "baf0bcb75c": "I find the *easiest pair*. / 2 and 5 make 10. | 2 × 5 = [10]. / 10 × 9 = [90].",
+  "41e835b5e9": "I multiply *two* first, / then by the third. / 3 groups of 2 × 4. | 2 × 4 = [8]. / 8 × 3 = [24].",
+  "6e9dc1159d": "I find the *easiest pair*. / 2 and 5 make 10. | 2 × 5 = [10]. / 10 × 4 = [40].",
+  "93b6c008fa": "2 × 6 = 12, / so both sides / are *12 × 4*. | Both are [48]. / It is [True].",
+  "418257cd20": "1 box is / 2 rows of 3. / Then *4 boxes*. | 2 × 3 = [6]. / 6 × 4 = [24]. / There are [24] eggs.",
+  "3d89a0de3e": "I multiply *two* first, / then by the third. / 2 groups of 2 × 5. | 2 × 5 = [10]. / 10 × 2 = [20].",
+  "2e391e456f": "I multiply *two* first. / × 10 moves each digit / 1 place to the left. | 3 × 6 = [18]. / 18 × 10 = [180].",
+  "ecc8cc6eda": "1 bookcase is / 4 shelves of 5. / Then *3 bookcases*. | 4 × 5 = [20]. / 20 × 3 = [60]. / There are [60] books.",
+  "57b4af1385": "I choose a *pair* first, / then multiply by the third. | 4 × 5 = [20]. / 20 × 3 = [60]. / 3 × 4 × 5 = [60].",
+  "67bc6bbfb3": "I multiply *two* first, / then by the third. | 2 × 3 = [6]. / 6 × 6 = [36]. / 2 × 3 × 6 = [36].",
+  "e1a6e98f1e": "I find the *easiest pair*. / 2 and 5 make 10. | 2 × 5 = [10]. / 10 × 7 = [70].",
+  "3172fd831e": "4 × 2 = 8, / so both sides / are *7 × 8*. | Both are [56]. / It is [True].",
+  "3f6007c410": "The *order* does not change / the product. | 3 × 5 × 6 = [90]. / 5 × 6 × 3 = [90].",
+  "5bea8da9af": "*Factors* multiply / to make the product. / 30 is 5 × 6. | 6 is 2 × 3. / [2] × [3] × [5] = 30. / [1] × [5] × [6] = 30.",
+  "ee7260afc4": "The *same 3 factors* / in a new order. / The product stays the same. | Both are [56]. / It is [True]."
+ }
+}

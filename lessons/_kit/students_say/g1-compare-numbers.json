@@ -1,0 +1,32 @@
+{
+ "slug": "g1-compare-numbers",
+ "scripts": {
+  "d72c4c6872": "A *square* / has 4 straight sides. | I circle / [the square].",
+  "30515f9ee5": "9 needs 1 / to *make 10*. / 4 is 1 and 3. | 9 + 1 = 10. / 10 + 3 = [13].",
+  "3ccbbdf9e2": "The *closer* ten / is fewer jumps away. | 38 to 40 is 2 jumps. / 38 to 30 is 8 jumps. / 38 is closer to [40].",
+  "b4fe497238": "A rod is *1 ten*. / Count tens, then ones. | 10, 20, / then on to [25]. / There are [25].",
+  "2e863403ed": "The *tens* digit / tells the tens. | 45 = [4] tens / and [5] ones.",
+  "f45f6710b2": "The line counts / in *1s*. | 30, 31, 32, [33]. / The arrow is on [33].",
+  "fe2f898548": "I compare / the *tens* first. | 2 tens is greater / than 1 ten. / [20] is greater than 14.",
+  "c8e7f0d09a": "I compare / the *tens* first. / If the same, the ones. | 6 tens is greater / than 3 tens. / [63] is greater than 36.",
+  "4c5bff71f0": "I compare / the *tens* first. | 6 tens is greater / than 2 tens. / 65 [>] 25.",
+  "6e640a2ebc": "I compare / the *tens* first. / Not the ones. | 8 tens is greater / than 1 ten. / 81 > 18. It is [False].",
+  "ee3aee7e3a": "I compare / the *tens* first. | 7 tens is greater / than 3 tens. / 73 [>] 37.",
+  "ca1d935d24": "Further along the line / is *greater*. | 41 is after 38. / 41 is [greater than] 38.",
+  "697e1a0a29": "I compare / the *tens* first. / If the same, the ones. | 47 [<] 91. / 47 [>] 39. / 47 [>] 45.",
+  "ab2aef0d02": "The tens are the same. / I compare / the *ones*. | 4 is greater than 2. / 54 [>] 52.",
+  "1cd8cecfc2": "I work out each number. / Then I *compare*. | 60 + 7 = [67]. / 67 [<] 87. / 51 [>] 28.",
+  "90b2c17a8c": "I compare / the *tens* first. | 4 tens is greater / than 2 tens. / 42 [>] 24.",
+  "cc82d9f649": "The tens are the same. / I compare / the *ones*. | 6 is less than 9. / 36 [<] 39.",
+  "33c26a5e74": "I compare / the *tens* first. / If the same, the ones. | 56 [<] 65. / 71 [>] 70. / 40 [=] 40.",
+  "3ccc61a5d7": "I compare / the *tens* first. / If the same, the ones. | 93 [>] 39. / 62 [<] 69.",
+  "5062fbc32c": "Further along the line / is *greater*. | 27 is after 23. / 27 is [greater than] 23.",
+  "d4ddba2b88": "I compare / the *tens* first. / If the same, the ones. | 31 is [less than] 34. / 16 is [greater than] 6. / 70 is [greater than] 17.",
+  "ad8585ded7": "I compare / the *tens* first. | 19 [<] 90. / 8 tens [>] 9 ones. / 30 ones [=] 3 tens.",
+  "7deae99c51": "*Between* means / greater than 32 / and less than 35. | I could be / [33] or [34].",
+  "d65e2db720": "9 tens is 90. / 9 ones is 9. | 90 > 9. / [9 tens] is greater.",
+  "5c1c6bb1a2": "10 ones make *1 ten*. / 13 ones is / 1 ten and 3 ones. | 2 tens and 13 ones / is [33]. / 33 > 30. It is [False].",
+  "0f789ee01a": "I work out each side. / Then I *compare*. | 50 [<] 57. / 45 [=] 45. / 30 [>] 26.",
+  "ba2b2e3476": "I compare / the *tens* first. / 6 tens is 60. | 48 > [40], for example. / [10] < 15, for example. / 6 tens = [60]."
+ }
+}

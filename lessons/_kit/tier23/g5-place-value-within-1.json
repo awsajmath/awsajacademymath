@@ -1,0 +1,28 @@
+{
+ "slug": "g5-place-value-within-1",
+ "lines": {
+  "c7edbb879b": "Give the split: 7 eights is 5 eights and 2 eights is written. Student adds 40 and 16.",
+  "b93a68685c": "Prerequisite first: 42 ÷ 6 and 36 ÷ 6 alone. Then 4,236 ÷ 6 place by place.",
+  "bcafc498da": "Choice of 2: 3,000,000 or 4,000,000? Mark halfway, 3,500,000, first.",
+  "460855ad28": "Smaller: 1 tenth + 2 tenths first. Then 3 tenths + 4 tenths.",
+  "6b0bc40189": "Say it first: count 0.1, 0.2, up to 1 together. Ask, how many tenths?",
+  "183206aba6": "Smaller: 0.2 first (2 tenths). Then 0.5.",
+  "716093c9d5": "Smaller: 0.04 first (4 hundredths). Then 0.34.",
+  "5522990f06": "Act it out: give 10 tenth counters and exchange them for 1 one. Then do hundredths.",
+  "a7189ce433": "Fewer: count the tenths and hundredths only (0.35). Then add the thousandths.",
+  "78d7504138": "Fewer: do 10 tenths = 1 one only. Then 10 hundredths.",
+  "fd7dbf0fe6": "Pair it: 0.63 beside 0.063 in a chart. Ask, which column is empty?",
+  "5dd9a8ea64": "Smaller: 0.38 = 0.3 + 0.08 first. Then 0.381.",
+  "bd7eeace8f": "Smaller: 0.28 first (2 tenths, 8 hundredths). Then 0.208.",
+  "28e4895fea": "Smaller: 2 tenths and 5 hundredths first (0.25). Then add the thousandths.",
+  "2803427993": "Pair it: 0.74 beside 0.704 in a chart. Ask, which column is empty?",
+  "a3a255ab5d": "Fewer: do 0.648 only. Ask, which column is missing?",
+  "ddde55d914": "Smaller: make the smallest with 2 digits first, 5 and 3 (0.35). Then add 8.",
+  "67d8fe5e51": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "fe1938c92e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "787aa10ecb": "Prerequisite first: say the columns after the point. Then point to the 9.",
+  "aba829cd8e": "Choice of 2: show only 0.03 and 0.3. Ask, which has 3 hundredths?",
+  "aeaa842008": "Fewer: do the first sentence only. Write 0.07 in a chart first.",
+  "866ec6bd0c": "Give the fact: 0.1 = 10 hundredths is written. Student compares 10 and 7 hundredths."
+ }
+}

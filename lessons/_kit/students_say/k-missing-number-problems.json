@@ -1,0 +1,26 @@
+{
+ "slug": "k-missing-number-problems",
+ "scripts": {
+  "cbff112e81": "The *last number* / tells how many. | There are [8].",
+  "d569bc0ddc": "The ends line up. / The *longer* line / goes further. | The [top] line / is longer.",
+  "96b03a2ce2": "Counting in 10s / adds *1 ten* each time. | 40, 50, 60, [70].",
+  "241f24fee2": "Each big step / is *10*. | The arrow is on / [90].",
+  "b3a4171e82": "*1 less* is / the number before. | 1 less than 6 / is [5].",
+  "557802f7ea": "2 parts together / make the *whole*. | 4 and 2 make [6].",
+  "6b2223b141": "The *whole* is / the 2 parts together. | 3 and 4 make [7]. / The whole is [7].",
+  "e21dfef700": "The box is a *part* / or the *whole*. / Find the whole first. | Missing number means / the number [in the box].",
+  "b6974d48a2": "8 is the *whole*. / 6 are left. / The other part is missing. | 8 and 6: / [2] flew away. / 8 − 2 = 6.",
+  "006041d314": "The *jumps* / are the missing part. | 3 + [6] = 9.",
+  "489c659eb9": "3 is a part. / 8 is the *whole*. / I count on from 3. | 4, 5, 6, 7, 8. / [5] jumped in. / 3 + 5 = 8.",
+  "f12b433fc1": "9 is the *whole*. / 5 is a part. | 5 and [4] make 9. / [4] + 5 = 9.",
+  "7bbbd6a895": "A *part* is never / greater than the whole. | 14 is greater than 9. / It is [false]. / 5 + [4] = 9.",
+  "c6894bd882": "8 is the *whole*. / 3 is a part. | 3 and [5] make 8. / Tiny's number is [5].",
+  "2464bfd47f": "5 is the *whole*. / 3 is a part. | 3 and [2] make 5.",
+  "9626a0264c": "6 is the *whole*. / 4 are left. / The other part is missing. | 6 and 4: / [2] were eaten. / 6 − 2 = 4.",
+  "1bbcbb6f87": "The *jumps* / are the missing part. | 4 + [6] = 10.",
+  "362f2a534c": "The box is the *whole*. / The parts are 2 and 5. | 2 and 5 make [7]. / [7] − 2 = 5.",
+  "e16de31ca3": "The *jumps* / are the missing part. | 2 + [7] = 9.",
+  "869183af1c": "10 is the *whole*. / 8 is a part. | 8 and [2] make 10. / Kim's number is [2].",
+  "ad5c967949": "9 is the *whole*. / 7 are left. / The other part is missing. | 9 and 7: / [2] flew away. / 9 − 2 = 7."
+ }
+}

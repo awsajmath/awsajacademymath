@@ -1,0 +1,25 @@
+{
+ "slug": "g1-add-and-subtract-10s",
+ "scripts": {
+  "78b1ff97ad": "7 and 3 *make 10*. | 7 + 3 = [10].",
+  "edc72a5aac": "Compare the *tens* first. / 7 tens is more / than 4 tens. | [74] is greater / than 47.",
+  "de5dbb3554": "A rod is *1 ten*. / Count tens, then ones. | 1 ten and 6 ones / is [16].",
+  "c99cf40362": "6 is 5 and 1. / Take 5 / to *get to 10*. | 15 − 5 = 10. / 10 − 1 = [9].",
+  "134651633c": "*Take away* makes it less. | 6 take away 3 / is [3].",
+  "dc30c36353": "Each pack is *1 ten*. / I count in 10s. | 10, 20, 30, 40, 50. / 5 packs is [50].",
+  "cbdf8bb33d": "10 less is *1 ten less*. / The ones stay. | 10 less than 76 / is [66].",
+  "6c2ab9ba51": "To add 20, / I add *2 tens*. / The *ones stay* the same. | 4 tens + 2 tens / = [6] tens. / 42 + 20 = [62].",
+  "e95418c85a": "To add 20, / I add *2 tens*. / The ones stay 2. | [6] tens and [2] ones. / 42 + 20 = [62].",
+  "43e7089271": "To subtract 20, / I take away *2 tens*. / The ones stay 2. | 4 tens − 2 tens / = [2] tens. / 42 − 20 = [22].",
+  "66f3bbd715": "Only the *tens* change. / The ones stay 3. | 93 − 30 = [63]. / 13 + 50 = [63]. / Both are [6] tens, [3] ones.",
+  "74e261e0f3": "*Tens under tens*. / 6 tens take away 4 tens / is 2 tens. | 60 − 40 = [20]. / 80 − 30 = [50].",
+  "01dc3a5090": "50 is *5 tens*. / I make 5 jumps of 10. | [33], [43], [53], [63], [73]. / 23 + 50 = [73].",
+  "7aa3f4e1ae": "*Tens under tens*. / 0 ones taken, / so the ones stay. | 90 − 60 = [30]. / 75 − 30 = [45].",
+  "553a2de3dd": "*Tens under tens*. / 0 ones added, / so the ones stay. | 31 + 20 = [51]. / 17 + 50 = [67].",
+  "a089380144": "Each pack is *1 ten*. / Tens add like ones. | 40 + 20 = [60]. / 60 − 30 = [30].",
+  "7e8e9dd755": "Add or take away *tens*. / The ones stay. | 24 + 20 = [44]. / 57 − 20 = [37].",
+  "150a893448": "Each box is *1 ten*. / 4 + 3 = 7. | 4 tens + 3 tens / = [7] tens. / 40 + 30 = [70].",
+  "fcd9629c53": "Tens add / *like ones*. / 3 + 4 = 7. | 30 + 40 = [70]. / 30 − 10 = [20]. / 40 − 30 = [10].",
+  "15abc5387f": "*Equal* means / the same amount. | 77 − 20 = [57]. / 37 + 20 = [57]. / It is [true]."
+ }
+}

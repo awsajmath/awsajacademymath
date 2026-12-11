@@ -1,0 +1,30 @@
+{
+ "slug": "g4-convert-mixed-numbers-to-improper-fractions",
+ "scripts": {
+  "9326affce3": "9 × 8 is / 10 groups of 8 / take away *1 group*. | 10 × 8 = [80]. / 80 − 8 = [72]. / 9 × 8 = [72].",
+  "3e537c5e37": "The pattern goes up / by the *same step*. / 11 − 7 = 4. | 15 + 4 = [19]. / 19 + 4 = [23].",
+  "a6b20771e8": "*Divide* finds how many / groups of 4 are in 24. | 24 ÷ 4 = [6]. / [6] tables are needed.",
+  "2d60075f5d": "Each part goes / in its own *place*. / An empty place needs a 0. | 300,000 + 40,000 + 5,000 + 20 / = [345,020].",
+  "6a7d5d7465": "The denominator tells / how many parts / make *1 whole*. | [6] sixths / make 1 whole.",
+  "b26b2dfcbc": "Each whole / is *6 parts*. / 5 wholes is 5 groups of 6. | 5 × 6 = [30].",
+  "c80babb365": "In an *improper fraction*, / the numerator is greater / than the denominator. | The improper fraction / is [7 halves].",
+  "b968797464": "I multiply the wholes / by the *denominator*. / Then I add the numerator. | Each whole is 5 fifths. / 5 + 5 + 1 = [11]. / 2 and 1 fifth = [11] fifths.",
+  "34c875730e": "Each cake is / *2 halves*. | 2, 4, [6]. / 3 = [6] halves.",
+  "2910f8f2cf": "I *exchange* each whole / for 3 thirds. / 2 wholes are 6 thirds. | 6 + 1 = [7]. / 2 and 1 third = [7] thirds.",
+  "22568566eb": "I *multiply*, then add. / The denominator stays 6. | 4 × 6 = [24]. / 24 + 1 = [25]. / 4 and 1 sixth = [25] sixths.",
+  "c6f5af0996": "Each whole is / *8 eighths*. | 8, 16, [24], then add 5. / 3 and 5 eighths = [29] eighths.",
+  "cd6480c693": "Each whole is / *4 fourths*. / The denominator stays 4. | 4, 8, [12], then add 1. / 3 and 1 fourth = [13] fourths.",
+  "c73ca21cd5": "I multiply the wholes / by the *denominator*. / Then I add the numerator. | 2 × 5 = [10]. / 10 + 4 = [14]. / 2 and 4 fifths = [14] fifths.",
+  "82e179bd7d": "10 wholes are / *60 sixths*. / Then I add 5. | 10 × 6 = [60]. / 60 + 5 = [65]. / 10 and 5 sixths = [65] sixths.",
+  "bef61c679f": "Each whole is / *4 fourths*. | 4, [8], then add 3. / 2 and 3 fourths = [11] fourths.",
+  "a33d55e32c": "Each whole is / *8 eighths*. | 8, [16], then add 3. / 2 and 3 eighths = [19] eighths.",
+  "efeb813a2f": "Each whole is / *5 fifths*. / I shade 3 wholes and 2 fifths. | 5, 10, [15], then add 2. / 3 and 2 fifths = [17] fifths.",
+  "b8b8f3d382": "I *multiply*, then add. / The denominator stays 3. | 3 × 3 = [9]. / 9 + 1 = [10]. / 3 and 1 third = [10] thirds.",
+  "e6b4697a92": "Multiply, then *add the numerator*. / 40 eighths is just 5. | 5 × 8 = 40. / 40 + 3 = [43]. / [43] eighths. I circle [No].",
+  "23ac308264": "Each whole is / *4 fourths*. / 2 wholes are 8 fourths. | 8 + 1 = [9]. / 2 and 1 fourth = [9] fourths.",
+  "5325feafab": "1 more seventh / makes the numerator *1 more*. | 15, 16, [17], [18]. / 2 and 3 sevenths = [17] sevenths. / 2 and 4 sevenths = [18] sevenths.",
+  "e733eb352c": "Each pizza is / *5 fifths*. / I count in 5s. | 5, 10, 15, [20], then add 3. / There are [23] fifths.",
+  "e8912bcbd9": "Multiply, then add. / *Backwards*: 88 − 3 = 85, / then divide by 5. | 1 and 3 fifths = [8] fifths. / 4 and 3 fifths = [23] fifths. / 85 ÷ 5 = [17].",
+  "62e2af075f": "I *multiply*, then add. / The *denominator stays* the same. | 5 × 6 + 1 = [31]. / 5 and 1 sixth = [31] sixths. / The denominator does [not] change."
+ }
+}

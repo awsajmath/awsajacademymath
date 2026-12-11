@@ -1,0 +1,29 @@
+{
+ "slug": "g1-the-5-times-table",
+ "scripts": {
+  "0e106e55c3": "8 and 2 *make 10*. | 8 + 2 = [10].",
+  "1ec9c42341": "Each coin is 10 dh. / I *count in 10s*. | 10, 20. / That is [20] dirhams.",
+  "8ed09c4eeb": "75 has 7 tens. / 57 has 5 tens. / *More tens* is greater. | [75] is greater / than 57.",
+  "5a026b5d32": "An *array* / has equal rows. | 2 rows of 3. / 3, 6. / 2 × 3 = [6].",
+  "f905ff3257": "I *count in 5s*. | 5, 10, 15, [20].",
+  "0dfd5f668f": "Each group has 5. / *Equal groups* of 5. | 5, 10. / 2 groups of 5 / is [10].",
+  "0ad275d79f": "*Add* 5 / three times. | 5 + 5 = 10. / 10 + 5 = [15].",
+  "fe7a66a66d": "*Multiply* is equal groups. / I count in 5s. | 5, 10, 15. / 3 groups of 5 = [15].",
+  "90b4c78361": "Each hand has 5. / 3 × 5 is / 3 *groups of 5*. | 5, 10, 15. / 3 × 5 = [15].",
+  "cac132ec79": "Each *jump* is 5. / 7 jumps is 7 × 5. | The gaps are / [10], [20] and [30]. / 7 × 5 = [35].",
+  "f959a47d6e": "Each coin is 5 dh. / I *count in 5s*. | 6 × 5 = [30]. / That is [30] dirhams.",
+  "8f10a251dc": "4 × 5 is / 4 *groups of 5*. | I draw [4] groups of 5. / 4 × 5 = [20].",
+  "18a1070e33": "7 fives or 8 fives. / *More groups* of 5 / is more. | 7 × 5 is [less] / than 5 × 8.",
+  "46805915b3": "*Equal* means / the same amount. | [45] = 9 × 5. / 40 = 5 × [8].",
+  "b0a0639275": "2 rows of 5 / are 2 *groups of 5*. | 5, 10. / 2 × 5 = [10].",
+  "404f577669": "Each *jump* is 5. / 4 jumps. | 5, 10, 15, 20. / 4 × 5 = [20].",
+  "c7abfe8d7b": "I count in 5s. / *0 groups* is 0. | The answers are / [55], [7], / [0] and [2].",
+  "b1a41c675f": "*Multiply*, / then take away. | 4 × 5 = [20]. / 50 − 20 = [30]. / Jack gets [30] dh change.",
+  "cbb67abb3b": "I *count in 5s*. | 10 × 5 = [50]. / [3] × 5 = 15.",
+  "42641d7a3d": "I *count in 5s*. | 5, 10, 15, / [20], [25], 30.",
+  "1a6c7bf214": "Each *jump* is 5. / The jump tells the table. | It is the [5 times-table]. / I circle [c)].",
+  "cd5eb118e9": "4 fives and 2 fives / make *6 fives*. | 20 + 10 = 30. / 6 × 5 = 30. / Both sides are [equal].",
+  "63ad899a31": "5 × 7 is / 7 *jumps of 5*. | 5 × 7 = [35], not 30. / I circle [No].",
+  "cb53f963a2": "Each coin is 5 dh. / I *count in 5s*. | 5 × 5 = [25]. / That is [25] dirhams."
+ }
+}

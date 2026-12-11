@@ -1,0 +1,28 @@
+{
+ "slug": "k-recognise-a-quarter-of-an-object-or-a-shape",
+ "scripts": {
+  "7c3fd138b8": "The top row is 5. / I *count on*. | 5, 6, 7. / There are [7].",
+  "2d0c647c07": "A circle is *round*. / It has no corners. | The circle is / [the 3rd shape].",
+  "cc9473f52f": "Both have 1 ten. / I compare the *ones*. | 2 is less than 6. / So [12] is less / than 16.",
+  "6e21682332": "Count in 10s: / *add 1 ten* each time. | 10, 20, 30, [40].",
+  "810b129e29": "Lines split the whole / into *parts*. | There are [4] parts.",
+  "ad50c96331": "*Equal* means / the same size. | The parts are / [not] the same size. / I circle [No].",
+  "c3ae77552c": "A half is 1 of / 2 *equal parts*. | 2 equal parts. / I circle [Yes].",
+  "2725dc3928": "A *fourth* is / 1 of 4 equal parts. | There are [4] fourths / in a whole.",
+  "65dc2d7ab9": "4 *equal parts*. / Each part is a fourth. | The parts are equal. / [Yes], the orange / is in fourths.",
+  "a510b07a94": "Fourths must be / *equal parts*. | 4 parts, / but [not equal]. / Tiny is [not right].",
+  "78634050a7": "Fourths are / 4 *equal parts*. | [A] and [C] / show fourths.",
+  "eeefb45573": "Look for / 4 *equal parts*. | The parts are equal. / [B] shows fourths.",
+  "54b12886cb": "1 of 4 *equal parts* / is one fourth. | [1] of 4 equal parts / is shaded. / I circle [Yes].",
+  "e272270fc7": "Fourths are / 4 *equal parts*. | Cake [A] has / 4 equal parts.",
+  "de1e143b93": "Fourths must be / 4 *equal parts*. | 4 parts, / but [not equal]. / Max is [not right].",
+  "26a75ab104": "Strips can be fourths / if they are *equal*. | Bar [B] has / 4 equal parts.",
+  "7e995e7317": "One fourth is / 1 of 4 *equal parts*. / 2 of 4 is a half. | [A] shows / one fourth shaded.",
+  "9c5fc5ee93": "Fourths are / 4 *equal parts*. | [B] is split / into fourths.",
+  "b2124d0e72": "A fourth is / 1 of 4 *equal parts*. | Fourths have [4] / equal parts.",
+  "9191c548aa": "Fourths can be / triangles or strips. / The parts must be *equal*. | [A] and [B] / show one fourth.",
+  "3c6d953f3e": "There are 4 fourths / in a *whole*. | [4] fourths / make 1 whole.",
+  "b57cb142b5": "4 *equal* small triangles / are fourths. | They are equal. / Tiny is [not right]. / I circle [No].",
+  "971a11d39a": "Fourths must be / 4 *equal parts*. | The bottom parts / are bigger. / It is [false]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-write-money-using-decimals",
+ "lines": {
+  "03610358f7": "Give the fact: 6 × 10 = 60 is written. Student takes away 6.",
+  "396af5a27b": "Smaller: 1 tenth = 0.1 first. Then 7 tenths.",
+  "4d05ac4ec1": "Pattern first: count in 5s to 30 on a clock. Then keep going to 60.",
+  "01feec81a1": "Choice of 2: 340 or 350? Show 345 on a number line, halfway.",
+  "6d18d6c674": "Prerequisite first: count 10 dh coins in 10s to 100. Say 100 dh make QR 1.",
+  "eb9d845990": "Smaller: 5 hundredths = 0.05 first. Then 45 hundredths.",
+  "6eb053db9a": "Fewer: write 3 tenths = 0.3 only. Then add 2 hundredths.",
+  "7db96ac183": "Smaller: QR 1 and 25 dh = QR 1.25 first. Then QR 3 and 45 dh.",
+  "fe085a23b4": "Fewer: count the notes only and say QR 3. Then count the coins.",
+  "51d31d3a7b": "Smaller: 10 dh is 10 squares = QR 0.10 first. Then 45.",
+  "fda3a2e97d": "Pair it: QR 2 and 50 dh = QR 2.50, then QR 2 and 5 dh. Ask, what is different?",
+  "4754af38a6": "Fewer: count the notes only and say QR 15. Then count the coins.",
+  "c08d6d40f8": "Fewer: do QR 8 and 60 dh only. Then QR 8 and 6 dh.",
+  "fe1a8ea62b": "Smaller: count 1 jump = 10 dh, 2 jumps = 20 dh first. Then 7 jumps.",
+  "e6b16b19c6": "Pair it: QR 1 and 10 dh = QR 1.10, then QR 1 and 1 dh. Ask, what is different?",
+  "fe581419a3": "Fewer: count the notes only and say QR 6. Then count the coins.",
+  "15ca90e8ff": "Fewer: do QR 4 and 38 dh only. Then QR 12 and 9 dh.",
+  "28f5d2ce98": "Choice of 2: show only a) QR 7.04 and b) QR 7.40. Ask, which is 40 dh?",
+  "16402430ca": "Give the first step: He has QR 5.75 is written. Student adds 50 dh.",
+  "b400d00e81": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3dc1286c2a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2123b75fe7": "Smaller: a square with 20 shaded first, QR 0.20. Then 76.",
+  "89b2e93624": "Fewer: check a) and c) only. Ask, which is 25 dh? Then b) and d).",
+  "97dcd5b0a3": "Fewer: draw the notes only for QR 6. Then the coins for 46 dh.",
+  "53761496de": "Smaller: 2 coins of 0.50 make QR 1 first. Then 3 coins."
+ }
+}

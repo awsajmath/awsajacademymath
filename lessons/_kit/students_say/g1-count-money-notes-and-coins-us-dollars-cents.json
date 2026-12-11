@@ -1,0 +1,29 @@
+{
+ "slug": "g1-count-money-notes-and-coins-us-dollars-cents",
+ "scripts": {
+  "79de49c767": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "4acfbae03f": "2 *equal parts*. / 1 part is shaded. | [1 half] is shaded.",
+  "c88482ad51": "Count in *5s*: / add 5 each time. | 5, 10, 15, / [20], [25].",
+  "4dd9fbc025": "Take away *tens* like ones. / 6 − 1 = 5. | 6 tens − 1 ten / = [5] tens / = [50].",
+  "4718aca0c7": "100 dh make *QR 1*. | 50, 100. / [2] coins make QR 1.",
+  "dc6172bf4b": "QR 1 is the *same value* / as 100 dh. | QR 1 = [100] dh.",
+  "817debbd1d": "Count in *25s*: / add 25 each time. | 25, 50, 75, / [100].",
+  "b82c4a74e6": "100 dh make *QR 1*. / Coins can make / a whole riyal. | 50 + 50 = [100] dh. / That is [QR 1].",
+  "8993d37be7": "*Notes first*, / then the coins. / 100 dh make QR 1. | 5, 6, then [7]. / The total is [QR 7].",
+  "e6c48f3634": "*Notes first*. / 25, 50, 75, 100 dh / make QR 1. | 10, 15, then [16]. / The total is [QR 16].",
+  "84e87add0d": "*Notes first*. / 50 dh and 50 dh / make QR 1. | 10, 20, then [21]. / The total is [QR 21].",
+  "5881d64d35": "*Notes first*. / 50, 75, 100 dh / make QR 1. | 10, 15, then [16]. / The total is [QR 16].",
+  "74b3866788": "*Notes first*. / 50, 75, 100 dh / make QR 1. | 5, 6, then [7]. / I circle [b], QR 7.",
+  "47aa3f1abf": "4 coins of 25 dh / make 100 dh. / That is *QR 1*. | QR 10 and QR 1 / is [QR 11]. / It is [false].",
+  "dda04b20fe": "*Notes first*. / 50 dh and 50 dh / make QR 1. | 5, then [6]. / The total is [QR 6].",
+  "71f90efe81": "*Notes first*. / 4 coins of 25 dh / make QR 1. | 10, 11, then [12]. / The total is [QR 12].",
+  "bfe84ac920": "I count each set / in dirhams. / 100 dh make *QR 1*. | A: 50, [100]. / C: 25, 50, 75, [100]. / I circle [A] and [C].",
+  "d76f548164": "*Notes first*. / 50 + 50 dh make QR 1. / The rest stays dirhams. | 10, 15, then [16]. / 10 + 5 = [15] dh left. / [QR 16] and [15 dh].",
+  "c8e7eb4b2d": "*Notes first*. / 50 + 50 dh make QR 1. / The rest stays dirhams. | 50, 60, then [61]. / [QR 61] and [25 dh].",
+  "080e2367d8": "I count *each* amount, / then compare. | Sara has [QR 6]. / Omar has QR 4 and 50 dh. / [Sara] has more.",
+  "41d66dbc89": "*Notes first*. / 50 + 25 + 25 dh / make QR 1. | 10, 11, 12, then [13]. / The total is [QR 13].",
+  "c16191e96d": "*Ones* under ones, / tens under tens. / I exchange 10 ones for 1 ten. | 6 + 7 = [13] ones. / 3 + 2 + 1 = [6]. / The total is [QR 63].",
+  "ba73189afb": "50 dh and 50 dh / make *QR 1*. / Then add the new note. | QR 10 and QR 1 / is [QR 11]. / Add QR 5: [QR 16].",
+  "a5396bebd3": "*Notes first*. / 50 + 50 dh make QR 1. / The rest stays dirhams. | 10, 20, then [21]. / [QR 21] and [25 dh]."
+ }
+}

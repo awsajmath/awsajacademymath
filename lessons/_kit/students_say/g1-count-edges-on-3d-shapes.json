@@ -1,0 +1,29 @@
+{
+ "slug": "g1-count-edges-on-3d-shapes",
+ "scripts": {
+  "b83beaff59": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "3589c2ca85": "A *vertex* is a corner. / I touch each corner once. | A hexagon has / [6] vertices.",
+  "80808b6aa5": "*Tens* first, / then ones. | 6 tens and 3 ones / is [63].",
+  "550df1d29d": "Count in *10s*: / the tens go up 1. / The ones stay 5. | 35, 45, / [55].",
+  "1b4d82a2a5": "A *face* is flat. / I count each face once. | A cuboid has / [6] faces.",
+  "ebe37e0a25": "A *cone* has / 1 circle face / and a point. | The cone is [B].",
+  "b7c732ac0a": "A *curved surface* / is not flat. | The curved shape / is [B].",
+  "4c0b28df63": "An *edge* is where / 2 faces meet. / I count each edge once. | A cube has / [12] edges.",
+  "aa8210d6e7": "I count the *top*, / the *bottom*, / then the sides. | 4 + 4 + 4 = [12]. / A cuboid has [12] edges.",
+  "ae6d6ceda4": "A sticker marks / each edge *once*. | 4 on the bottom, / 4 going up. / The pyramid has [8] edges.",
+  "093ced037f": "An *edge* is a line. / A vertex is a point. / A face is flat. | [B] shows the edges.",
+  "688acdb282": "I count the *dashed* edges / at the back too. | 9 + 3 = [12]. / Tiny is [wrong].",
+  "579fbfbadf": "I count the *bottom*, / then the edges going up. | 3 + 3 = [6]. / The pyramid has [6] edges.",
+  "4e9489fe32": "An *edge* is where / a flat face meets / the curved surface. | A cylinder has / [2] curved edges.",
+  "2c8149daa2": "I count the *top*, / the *bottom*, / then the sides. | 4 + 4 + 4 = [12]. / A cube has [12] edges.",
+  "e50331d87e": "A tall cuboid / *still* has 12 edges. | 4 + 4 + 4 = [12]. / A cuboid has [12] edges.",
+  "76e060588a": "An edge is where / 2 faces meet. / A sphere has *no faces*. | A sphere has / [0] edges.",
+  "8d668d4e35": "I count each shape, / then *compare*. | Cube [12], cuboid [12]. / Huda is right: [Yes].",
+  "beed9dfc30": "Count the *edges*, / not the faces. | 4 + 4 = [8], not 10. / I circle [No].",
+  "5ca56ed3de": "3 at the front, / 3 at the back, / 3 *long* edges. | 3 + 3 + 3 = [9]. / A triangular prism has [9] edges.",
+  "6e407847a4": "*Curved* edges count too. / I count each edge once. | A [8], B [1], / C [2], D [12].",
+  "47cb4aae1b": "I count each shape, / then *compare*. | 12 is greater than 6. / The cube has more: [A].",
+  "b3749fe6ed": "I write each number, / then order / from the *least*. | [B] 0, [D] 1, / [C] 8, [A] 12.",
+  "fd3998769d": "9 is *odd*. / A triangular prism / has 9 edges. | It is [false]."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "g2-order-numbers-to-1000",
+ "lines": {
+  "05e710b3d8": "Give the split: 8 is 3 and 5 is written. Student makes 10, then adds 5.",
+  "dbca5e4d3b": "Smaller: 2 × 5 first (10). Then 4 × 5.",
+  "1cf9ec08f2": "Smaller: count the sides of a triangle first (3). Then the hexagon.",
+  "1cee2c46dd": "Prerequisite first: 4 tens + 3 tens = 7 tens. Then 45 + 30.",
+  "cb5d18d16c": "Prerequisite first: compare 7 and 6. Then cover the hundreds and compare 76 and 67.",
+  "6e757f8844": "Fewer: compare 234 and 432 only. Ask, which has more hundreds?",
+  "865b04781c": "Smaller: 138 first (1 hundred). Point to the hundreds place. Then 538.",
+  "741d43fc06": "Fewer: compare 241 and 216 only. Ask, which has fewer tens?",
+  "736fc094b9": "Fewer: order 241 and 315 first (hundreds 2 and 3). Then place 216.",
+  "85441d3716": "Fewer: order 84 and 348 first. Ask, which has no hundreds? Then 435 and 438.",
+  "82fa32358d": "Fewer: order 762 and 627 first (hundreds 7 and 6). Then place 726.",
+  "4beda533f7": "Give the first step: 341 is written first. Student compares 431 and 413 by the tens.",
+  "99b5534076": "Prerequisite first: 95 has 0 hundreds. Then compare 509 and 590 by the tens.",
+  "cc7210672a": "Fewer: order 540 g and 450 g first. Then place 405 g.",
+  "c87a35b9b0": "Prerequisite first: say 84 is 0 hundreds, 8 tens, 4 ones. Then compare 84 and 435.",
+  "3fa5599309": "Choice of 2: show only a) and b). Ask, which list gets greater each time?",
+  "65be04ad8a": "Fewer: order 125 and 152 first (tens 2 and 5). Then place 215.",
+  "29a9dbc131": "Fewer: order 607 and 670 first (tens 0 and 7). Then place 760.",
+  "3071748925": "Partly done: 156 and 165 are given in order. Student orders 516 and 561.",
+  "24a8e2557b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b3d2e9b418": "Fewer: order 438 and 384 first (hundreds 4 and 3). Then place 348.",
+  "ee160e915a": "Fewer: order 520 and 250 first. Then place 205.",
+  "0e57d0edad": "Fewer: compare 405 and 504 with 450 only. Ask, greater or less than 450?",
+  "74c4babeb9": "Prerequisite first: count 25, 35, 45. Then 325, ?, 345.",
+  "64f96877ec": "Fewer: order 99 and 900 first. Then 909 and 990 by the tens.",
+  "3159a3a6a6": "Fewer: order 279 and 199 first. Then place 195 and 179."
+ }
+}

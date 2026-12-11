@@ -1,0 +1,30 @@
+{
+ "slug": "g3-perimeter-of-regular-polygons",
+ "scripts": {
+  "76ebfe9315": "7 groups of 8 is / 5 groups and *2 groups*. | 5 × 8 = [40]. / 2 × 8 = [16]. / 7 × 8 = [56].",
+  "0a11c24c73": "*Area* counts the squares inside. | 3 rows of 6. / 6 × 3 = [18] square cm.",
+  "be562f72c7": "*Divide* undoes multiply. | 3 × [9] = 27. / 27 ÷ 3 = [9].",
+  "8b1a1de4e3": "846 is between 840 and 850. / The ones digit 6 *rounds up*. | 846 rounds to [850].",
+  "4998660604": "Multiply is *equal groups*. | 5, 10, 15, 20, 25, [30]. / 5 × 6 = [30].",
+  "86711abca9": "Each straight edge / is *1 side*. | A hexagon has [6] sides.",
+  "a628420d21": "Length + width, / then *double*. | 5 + 2 = [7]. / 2 × 7 = [14] cm.",
+  "5dc2fff0c1": "A *regular* polygon / has equal sides. / Sides × 1 side. | 5 sides of 6 cm. / 5 × 6 = [30] cm.",
+  "1005c22e2d": "The marks show / 3 *equal sides*. | 5 + 5 + 5 / = [15] cm.",
+  "3a27165e82": "5 equal sides / is 5 *groups* of 4. | 4 + 4 + 4 / + 4 + 4 = [20] m. / 5 × 4 = [20] m.",
+  "8a61540fcf": "Number of sides / × *1 side*. | [6] sides of 4 cm. / 6 × 4 = [24] cm.",
+  "f2fcf35d3f": "Number of sides / × *1 side*. | [8] sides of 3 cm. / 8 × 3 = [24] cm.",
+  "cfd57887bf": "*Regular* means equal sides / and equal angles. | I circle [A] and [C].",
+  "bc9a975d86": "6 equal sides / *share* 24 cm. | 24 ÷ 6 = [4] cm.",
+  "c821a19834": "*Regular* means equal sides / and equal angles. | The angles are [not equal]. / It is [False].",
+  "46c334f72a": "3 *equal sides*. | 7 + 7 + 7 / = [21] cm.",
+  "8a8c04bb47": "Number of sides / × *1 side*. | 8 × 5 = [40] inches.",
+  "59267cec03": "*Divide* the perimeter / by the number of sides. | Square: 24 ÷ 4 = [6] cm. / Triangle: 24 ÷ 3 = [8] cm.",
+  "0638221646": "Number of sides / × *1 side*. | 8 × 4 = [32] inches.",
+  "6244ed58de": "6 equal sides / *share* 30 cm. | 30 ÷ 6 = [5] cm.",
+  "17ee05f268": "A square has / 4 *equal sides*. | 4 × 9 = [36] cm.",
+  "237f665f26": "Number of sides / × *1 side*. | [5] sides. / 5 × 8 = [40] cm.",
+  "8fa4b54592": "Number of sides / × *1 side*. | 6 × 5 = [30] cm. / I circle [c].",
+  "bc0866b1e0": "5 equal sides / *share* 35 cm. | 35 ÷ 5 = [7] cm.",
+  "19bdfacb38": "More sides does not / *always* mean more perimeter. | Octagon: 8 × 2 = [16] cm. / Square: 4 × 5 = [20] cm. / Tiny is [wrong]."
+ }
+}

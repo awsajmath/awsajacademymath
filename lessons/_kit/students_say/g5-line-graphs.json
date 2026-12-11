@@ -1,0 +1,29 @@
+{
+ "slug": "g5-line-graphs",
+ "scripts": {
+  "5b28742001": "11 groups of 7 is / 10 groups and *1 more* group. | 10 × 7 = 70. / 70 + 7 = [77]. / So 11 × 7 = [77].",
+  "147640d401": "Angles on a *straight line* / add to 180°. | 180 − 40 = [140]. / The angle is [140]°.",
+  "e58d7e9f61": "The *mean* shares / the total equally. | 10 + 20 + 30 = [60]. / 60 ÷ 3 = [20]. / The mean is [20].",
+  "2cc06a265f": "*Ones under ones*. / 10 in one place / make 1 of the next place. | 2,476 + 3,859 / = [6,335].",
+  "fb89aa482a": "*Across first*, / then up. | Across 2, up 5. / P = ([2], [5]).",
+  "a3ff1edb18": "The *interval* is / what one square is worth. / 20 in 5 squares. | 20 ÷ 5 = [4]. / One square is worth [4].",
+  "5799eb6a74": "I count on / to the *next ten*. | 18 to 20 is 2. / 20 to 32 is 12. / 2 + 12 = [14].",
+  "8514770fe5": "Each point is / a *pair* of values. / The line shows the change. | One square / is worth [4] km.",
+  "fbf068b657": "One square is *4 km*. / Up from 2 hours, / then *across*. | After 2 hours, / the distance is [8] km.",
+  "ae300cc27b": "A *flat line* / means no change. / The distance stays 8 km. | From 2 to 3 hours / [the bike stops]. / I circle [b].",
+  "f56e1c88a5": "One square is *1 cm*. / I go up from week 3. | After 3 weeks, / the plant is [9] cm.",
+  "671d4f5e74": "Labels go up in 10s. / One line is *5*. | After 1 minute, / there are [40] liters.",
+  "90f76e782c": "I go up from 3 minutes, / then *across*. | The line is at 30. / Tiny is [true].",
+  "f6ba196b63": "Each row is / *one point*: day and km. / I join them in order. | (1, [8]), (2, [6]), (3, [7]), / (4, [9]), (5, [5]).",
+  "01ccc0c842": "One square is *4 km*. / I go up from 1 hour. | After 1 hour, / the distance is [4] km.",
+  "263fe7665d": "I go up / from *5 weeks*, / then across. | After 5 weeks, / the plant is [14] cm.",
+  "9fb22a567a": "*Growth* is / the difference. / Week 4 take away week 1. | 9 − 4 = [5]. / It grew [5] cm.",
+  "2c31d73461": "A *flat line* / means no change. | From 2 to 3 minutes / no water is lost. / I circle [b].",
+  "c8183e93a8": "Each time and temp / is *one point*. / I join them in order. | [20], [24], [30], / [32], [28].",
+  "13321bbab1": "One square is *4 km*. / I go up from 5 hours. | After 5 hours, / the distance is [16] km.",
+  "7add8d71bd": "One square is *4 km*, / not 1 km. | After 4 hours / it is [12] km.",
+  "d79cedd9de": "The *key* tells me / which line. / Red is Doha. | In April, / Doha is [30]°C.",
+  "f16b5c0721": "I read *backwards*. / Find 15, across to blue, / then down. | London is 15°C / in [April]. / I circle [b].",
+  "102599ee2f": "*How much colder* / means the difference. | Doha 25, London 10. / 25 − 10 = [15]. / London is [15]°C colder."
+ }
+}

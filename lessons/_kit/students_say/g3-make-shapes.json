@@ -1,0 +1,29 @@
+{
+ "slug": "g3-make-shapes",
+ "scripts": {
+  "7c559d069a": "*Multiply* is equal groups. / 9 groups of 3. | 3, 6, 9 ... 27. / 9 × 3 = [27].",
+  "fafc83f3b7": "I multiply the *tens*, / then the ones, / then add. | 30 × 2 = [60]. / 4 × 2 = [8]. / 60 + 8 = [68].",
+  "7b3fe9dbbc": "*Divide undoes multiply*. | 8 × 5 = 40. / So 40 ÷ 5 = [8].",
+  "2bbc654872": "Ones under ones. / Not enough? / I *exchange* from the next place. | Ones: 16 − 8 = [8]. / Tens: 9 − 5 = [4]. / 406 − 158 = [248].",
+  "6893ea02a4": "*Equal groups* / add the same way. | 4, 8, 12. / 4 + 4 + 4 = [12].",
+  "344f850ddf": "3 rows of 4 / is 3 *equal groups*. | 4 + 4 + 4 = [12]. / 3 rows of 4 is [12].",
+  "4e514036ab": "*Multiply* is equal groups. / 2 groups of 6. | 6, 12. / 2 × 6 = [12].",
+  "a10f6a97e8": "*Area* is how many squares / a shape covers. / Many shapes, same area. | 6 squares make many shapes. / The area is always [6].",
+  "2523a3c094": "Squares join / *side to side*. / I count each square. | 1, 2, 3, 4, 5. / The area is [5] square units.",
+  "2d97990bb7": "*Different shapes* can have / the same area. | A is [6] squares. / B is [6] squares. / Both are [6] square units.",
+  "9ff3a177e6": "6 are shaded. / I need *11*. | 6 + [5] = 11. / I shade [5] more.",
+  "f9abce1d83": "Squares must share / a *full side*. / Corners do not count. | They only touch / at the [corners]. / Tiny is wrong: [No].",
+  "c0a590fc84": "*Area* is how many squares / a shape covers. | a is [10], b is [8]. / c is [10], d is [9]. / I circle [a] and [c].",
+  "83961b3d41": "Squares join / *side to side*. / I count to 7. | A row of 4 and 3 / is [7] squares. / The area is [7] square units.",
+  "ea885762ae": "Squares join / *side to side*. / I count to 6. | 1, 2, 3, 4, 5, 6. / The area is [6] square units.",
+  "1e93b9448f": "I count each shape. / *Area* is how many squares. | a, b and d are [8]. / c is [7]. / I circle [c].",
+  "759e092169": "*Turned* is still / the same shape. | Both are [6] square units. / Tommy's is Dora's, turned. / Tommy is wrong: [No].",
+  "79c09f94e1": "3 are shaded. / I need *8*. | 3 + [5] = 8. / I shade [5] more.",
+  "45077897b4": "4 are shaded. / I need *9*. | 4 + [5] = 9. / I shade [5] more.",
+  "d7ce4a928c": "*Area* is how many squares / a shape covers. / I count each row. | 3 + 4 + 1 = [8]. / The area is [8] square units.",
+  "3fdbd699a2": "A rectangle has / *equal rows*. / 12 squares in all. | [2] rows of [6] is 12. / [3] rows of [4] is 12.",
+  "e4f762e729": "A *square* has / equal rows and columns. / 3 rows of 3. | I shade [4] more. / 3 × 3 = [9]. / The area is [9] square units.",
+  "404f6a6a08": "*Odd* means / not 2 equal groups. / 9 is odd. | 3 rows of 3 is / a [square]. / Whitney is wrong: [No].",
+  "b7d63ed475": "Squares join / *side to side*. / I count to 5. | 1, 2, 3, 4, 5. / The area is [5] square units."
+ }
+}

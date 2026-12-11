@@ -1,0 +1,32 @@
+{
+ "slug": "k-fewer-more-same",
+ "scripts": {
+  "32e4df4195": "I touch each star *once*. / The last number is how many. | There are [6] stars.",
+  "5450b846ea": "Each number / has its own *shape*. | This is [7].",
+  "1c816b4904": "I count from the *left*. / I touch each cube once. | There are [8] cubes.",
+  "bc401085c2": "*1 more* is the next number. | 4 and 1 more / is [5].",
+  "dd906c9e96": "I touch each cube *once*. | There are [5] cubes.",
+  "820ec44914": "I count *each* box. | A has 3. / I circle [A].",
+  "4d102eae5e": "5 comes *after* 2 / when we count. | 5 is [bigger] than 2.",
+  "c33dae79f8": "I *match* them 1 to 1. / The group with extra / has *more*. | The other group / has [fewer].",
+  "330176846a": "I *match* them 1 to 1. / Sara has 2 extra. | Sara has [more]. / Ali has [fewer].",
+  "4db4dad2d7": "Every cube has a partner. / No extra is the *same*. | The rows are [the same].",
+  "bd1ca5b68e": "I match 3, / then draw *extra*. | More than 3 / is [4], [5] or [6].",
+  "f4c5847293": "Noor has 2 extra. / Noor has *more*. | Rami has [fewer].",
+  "49e93d8bbf": "*Spread out* does not mean more. / I count each box. | 8 is more than 5. / I circle [B].",
+  "8d8fbdb848": "Every star has a partner. / No extra is the *same*. | The stars are [the same].",
+  "fb069a00bd": "The top row is *5*. / 5 and 1 more. | I draw [6].",
+  "e202a190fd": "Khalid has 3 *extra*. / Khalid has more. | Yousef has [fewer]. / I circle [Yousef].",
+  "99358dbe1b": "Ali has 3 *extra*. / Ali has more. | Sara has [fewer].",
+  "5231ada914": "Khalid has 3 *extra*. / Khalid has more. | Mona has [fewer].",
+  "c6ddffb095": "The group with extra / has more. / The other has *fewer*. | A has [6]. / I circle [A].",
+  "1f2b84204c": "Every ball has a partner. / No extra is the *same*. | 5 and 5 / are [the same].",
+  "96a14e9a47": "I count *each* box. | 7 is [more] than 4. / I circle [B].",
+  "8c2b200282": "I count *each* box. | 6 is [fewer] than 8. / I circle [B].",
+  "0617774eaf": "I match 4, / then draw *extra*. | More than 4 / is [5], [6] or [7].",
+  "d6ab7d764a": "*Fewer* than 7 / means I stop before 7. | I draw [6] or less.",
+  "a5eb65d119": "More than 3 / and *fewer* than 6. | It is [4] or [5].",
+  "2a47f97754": "*Fewer* than 5 / means less than 5. | 3 and 2 are fewer. / I circle [A] and [C].",
+  "6afd868a16": "Every one has a partner. / No extra is the *same*. | They are [the same]."
+ }
+}

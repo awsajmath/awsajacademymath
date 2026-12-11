@@ -1,0 +1,30 @@
+{
+ "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+ "lines": {
+  "42e6c89360": "Give the first step: 40 + 30 = 70 is written. Student adds the ones, then 70 + 14.",
+  "652afba96e": "Smaller: 3 hundreds and 4 tens first (340). Then add 2 ones.",
+  "517e5f59d5": "Prerequisite first: 1 apple + 2 apples = 3 apples. Then 1 fifth + 2 fifths.",
+  "f840e74d59": "Smaller: 50 dh and 25 dh first. Then count on the 10s.",
+  "dddd647c57": "Smaller: 24 = 20 + 4 first. Then 84.",
+  "55ecfe7a4c": "Prerequisite first: 8 ÷ 4 = 2. Then say 8 tens ÷ 4.",
+  "3cf391a2c0": "Pattern first: count 10 ones in a row, then say 1 ten.",
+  "5caba39e6a": "Smaller: 26 ÷ 2 first, no exchange. Then a number with a ten left over.",
+  "8bc43c275a": "Smaller: 42 ÷ 2 first. Share tens, then ones.",
+  "5ed99820b1": "Give the first step: 2 tens in each row and 16 ones are given. Student shares the 16 ones.",
+  "12e212c183": "Give the first step: 1 ten in each row, 21 ones left, is given. Student shares 21 ones.",
+  "258eac27d4": "Smaller: 33 ÷ 3 first. Then 66 ÷ 3.",
+  "3f7fcc0359": "Prerequisite first: 12 ÷ 4 = 3. Then 52 ÷ 4 with the exchange.",
+  "b64335df43": "Give the split: 30 ÷ 3 = 10 is written. Student finds 27 ÷ 3, then adds.",
+  "215bd2f13e": "Give the fact: 60 ÷ 4 = 15 is written. Student finds 8 ÷ 4, then adds.",
+  "695c69e344": "Give the first step: 80 ÷ 2 = 40 is written. Student finds 6 ÷ 2, then adds.",
+  "3ce1f093ce": "Point: cover all rows but the ringed one. Count its tens, then ones.",
+  "3345650926": "Give the split: 69 is 60 and 9 is written. Student divides each part.",
+  "eaec025bc0": "Give the first step: 60 ÷ 3 = 20 is written. Student finds 12 ÷ 3, then adds.",
+  "056f4bfbb8": "Smaller: 52 ÷ 4 first (1 ten left). Then 92 ÷ 4.",
+  "c271ce439d": "Fewer: do 90 ÷ 6 = 15 only first. Then 64 ÷ 4, then compare.",
+  "ac19aa223b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c2e0a0b500": "Give the split: 84 is 60 and 24 is written. Student divides each part by 6.",
+  "077cdc974d": "Prerequisite first: say the 6s to 60. Ask, is 70 in the 6s? Is 60?",
+  "d970244e4e": "Give the first step: 30 ÷ 3 = 10 is written. Student finds 24 ÷ 3, then adds."
+ }
+}

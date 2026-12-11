@@ -1,0 +1,30 @@
+{
+ "slug": "g1-count-in-fractions-up-to-a-whole",
+ "lines": {
+  "a71c29f50e": "Prerequisite first: bonds to 10 with 9 + 1 and 5 + 5. Then 4 and 6 make 10, so 10 − 4.",
+  "dca94b6c29": "Prerequisite first: count the 4 equal parts aloud. Then say 1 of 4 is 1 fourth.",
+  "c0b76e83da": "Say it first: say 10, 20, 30, 40 together. Then student says the next one.",
+  "d36ae02e04": "Point: point to 60, then the next mark. Ask, what is 10 more?",
+  "69ed99af5b": "Prerequisite first: count the 4 equal parts aloud. Then say 1 of 4 is 1 fourth.",
+  "743eb824f6": "Smaller: 1 half first (2 equal parts, 1 shaded). Then 1 of 4 parts.",
+  "e06333256e": "Point: touch each part and say 1, 2, 3.",
+  "7f78819ea6": "Prerequisite first: ask, are all the parts shaded? Then say 2 halves make 1 whole.",
+  "39c7cd3818": "Smaller: 1 fourth shaded first. Then 2 fourths, then 3 fourths.",
+  "dfa84511b6": "Fewer: write 1 fourth and 2 fourths only. Ask, what stays the same?",
+  "0cb425962b": "Give the first step: 1 fourth is written. Student counts one more jump: 2 fourths.",
+  "71db954fbb": "Smaller: color 1 third first. Then 2 thirds.",
+  "4b8146e3f8": "Pattern first: say 1, 2, 3, 4 aloud. Then say it with fourths.",
+  "e9aec8dbda": "Smaller: 2 halves make 1 apple first. Then 4 halves, then 6.",
+  "728dcd0036": "Smaller: 2 halves shaded is 1 whole first. Then 4 fourths.",
+  "0b32ec6388": "Fewer: write 1 third and 2 thirds only. Then 0 thirds and 3 thirds.",
+  "7fd7b926e4": "Smaller: color 1 fourth first. Then 2, then 3.",
+  "d07775fa52": "Pattern first: count 1, 2, 3, 4, 5 on fingers. Then say it with fifths.",
+  "3e397a87e0": "Give the first step: 1 third is written. Student counts one more jump.",
+  "e8db5a9d5d": "Smaller: 4 halves make 2 apples first. Then 8 halves.",
+  "60455459a5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a2fba0229f": "Choice of 2: show only 4 fourths and 3 fifths. Ask, which has 4 at the bottom?",
+  "8151994495": "Prerequisite first: count 2, 3, 4, 5 up, then 5, 4, 3, 2 down. Then read the cards.",
+  "41e29f161b": "Smaller: 2 halves first: say all the parts are shaded. Then 3 thirds.",
+  "fec594e307": "Act it out: fold a paper in half. Count the parts."
+ }
+}

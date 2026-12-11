@@ -1,0 +1,30 @@
+{
+ "slug": "g3-divide-a-1-digit-number-by-10",
+ "lines": {
+  "9b4bdf707e": "Give the fact: 5 × 4 = 20 is written. Student adds 2 more groups of 4.",
+  "0f730e1f7a": "Prerequisite first: 1 tenth is 0.1. Then 3 tenths.",
+  "e3d2c9bbb1": "Prerequisite first: 6 + 8 = 14, 1 ten and 4 ones. Then the whole sum.",
+  "a7a40e3184": "Smaller: 25 dh and 10 dh first. Then all 4 coins.",
+  "6a05e11c9d": "Prerequisite first: say 30 is 3 tens. Then ask, 3 tens ÷ 10?",
+  "2307c0db49": "Act it out: fold a paper strip into 10 equal parts. Count the tenths.",
+  "41603f94e2": "Pair it: 30 ÷ 10 first, then 300 ÷ 10. Ask, what is the same?",
+  "a8d6f7877b": "Prerequisite first: 1 one is 10 tenths. Show 1 ÷ 10 = 0.1 before 3 ÷ 10.",
+  "8838016448": "Prerequisite first: count 10 tenths to make 1 one. Then share them into 10 groups.",
+  "bfa5850ae0": "Smaller: 1 ÷ 10 first (1 row). Then 5 rows.",
+  "3148ec4c60": "Pair it: 1 ÷ 10 = 0.1, then 3 ÷ 10. Ask, where did the digit go?",
+  "d20552dc01": "Smaller: 2 ÷ 10 first (2 rows), then 4 ÷ 10.",
+  "4b5d9f9120": "Give the first step: 0 in the ones is written. Student moves the 7.",
+  "abaefa7a57": "Fewer: try Dora's way only, then Alex's. Ask, same answer?",
+  "f37a02b196": "Give the first step: 2 ÷ 10 = 0.2 is written. Student finds 10 ÷ 2, then compares.",
+  "8b24b5af53": "Pair it: 1 ÷ 10 = 0.1, then 6 ÷ 10. Ask, where did the digit go?",
+  "cf4552bd26": "Smaller: 1 ÷ 10 first (1 row). Then 2 rows.",
+  "d2452ed1f5": "Fewer: do 7 ÷ 10 only. Then say 0.8 is 8 tenths.",
+  "d1607bdbe2": "Fewer: check 5 ÷ 10 and 5 tenths only.",
+  "5cfa8001a1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2dbf5aebbe": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "672bac4489": "Pair it: 1 ÷ 10 = 0.1, then 9 ÷ 10. Ask, where did the digit go?",
+  "56a48275eb": "Fewer: do 4 ÷ 10 and 6 ÷ 10 only. Ask, can 6 ÷ 10 be more than 6?",
+  "a2150b54c5": "Fewer: do 7 ÷ 10 and 3 ÷ 10 only. Give 0.7 and 0.3 first.",
+  "305ee0bdb9": "Give the first step: 4 + 3 = 7 kg is written. Student finds 7 ÷ 10."
+ }
+}

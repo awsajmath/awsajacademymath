@@ -1,0 +1,30 @@
+{
+ "slug": "g5-angles-in-polygons",
+ "lines": {
+  "b86b111728": "Give the fact: 9 × 10 = 90 is written. Student adds 9 × 2.",
+  "87146aa5c0": "Give the first step: 50 + 60 = 110 is written. Student finds 180 − 110.",
+  "ca056a1384": "Smaller: 2 kg = ? g first (2,000). Then add 500 g.",
+  "0d0d4d6a57": "Smaller: 456 + 789 first. Then add the thousands.",
+  "39985c7c30": "Act it out: tear the 3 corners of a paper triangle and line them up on a straight line.",
+  "c8a3d2912e": "Act it out: cut a paper square into 2 triangles. Ask, how many 180s?",
+  "4dcfc7027c": "Give the first step: 100 × 3 = 300 is written. Student adds 80 × 3.",
+  "62c0b7d1c2": "Act it out: draw lines from 1 corner of a paper pentagon and count the triangles.",
+  "b8879cb2ce": "Give the first step: the 2 lines are drawn. Student counts 3 triangles, then 3 × 180.",
+  "5f0cfe38d2": "Give the first step: 6 − 2 = 4 triangles is written. Student does 4 × 180.",
+  "d32be53289": "Prerequisite first: 540 is the sum. Then share 540 into 5 equal angles.",
+  "2e6f403cd9": "Fewer: do the heptagon row only (7 − 2 = 5). Then the octagon.",
+  "5a8a150105": "Give the first step: 3 triangles from 1 vertex are drawn. Student finds 3 × 180.",
+  "d021e4bc92": "Give the first step: 96 + 128 + 135 + 109 = 468 is written. Student finds 540 − 468.",
+  "7913520c8c": "Choice of 2: show only 540° and 720°. Give 6 − 2 = 4 first.",
+  "340bc82b07": "Smaller: split a square from 1 corner first (2 triangles). Then the hexagon.",
+  "cbaabf4927": "Give the first step: 8 × 180° = 1,440° is written. Student shares it into 10.",
+  "47803c3ffb": "Give the first step: 90 + 60 + 60 = 210 is written. Student finds 360 − 210.",
+  "92078096c4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "67b442b901": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7a82873760": "Give the first step: 7 − 2 = 5 triangles is written. Student does 5 × 180.",
+  "35dfc66f3e": "Prerequisite first: 6 × 120 = 720. Then 720 ÷ 6.",
+  "bda4bc4e16": "Give the first step: the 5 angles sum to 612° is written. Student finds 720 − 612.",
+  "3d6f482f1f": "Choice of 2: a or b? Ask, which shape has equal angles?",
+  "13a656f670": "Smaller: a square has 4 sides: 4 × 180 = 720, but it is 360. Then the decagon."
+ }
+}

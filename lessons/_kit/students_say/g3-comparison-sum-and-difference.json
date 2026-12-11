@@ -1,0 +1,31 @@
+{
+ "slug": "g3-comparison-sum-and-difference",
+ "scripts": {
+  "ba029d75f4": "9 groups of 6 / is *1 group less* / than 10 groups. | 10 × 6 = 60. / 60 − 6 = [54]. / So 9 × 6 = [54].",
+  "c91fc77380": "After 12:00, / I *subtract 12*. | 18 − 12 = [6]. / 18:00 is [6:00 p.m.]",
+  "e11d82910f": "*Perimeter* is the distance / all the way around. | 4 + 4 + 4 + 4 / = [16] cm.",
+  "51c802e616": "No tens, so I / *exchange* 1 hundred, / then 1 ten. | Ones [7], tens [2], hundreds [2]. / So 503 − 276 = [227].",
+  "d1e10cec3b": "How many more / is the *difference*. | 9 − 4 = [5]. / 9 is [5] more than 4.",
+  "25aa80a1b3": "I read the *scale*: / 0, 2, 4, 6. | The bar shows [6].",
+  "90a299c0b2": "13 is 1 ten, 3 ones. / 6 has no tens. | 13 is [greater than] 6. / 13 [>] 6.",
+  "d954b70eb3": "*Difference* means / how many more: subtract. / *Total* means in all: add. | For in all, / we [add].",
+  "3a10454e67": "How many more / is the *difference*, / the gap between 2 bars. | 7 − 3 = [4]. / The difference between 7 and 3 / is [4].",
+  "5dd303ff7b": "*In all* means / add every bar. / 7 and 3 make 10. | 4 + 5 = 9. / 10 + 9 = [19]. / [19] hours in all.",
+  "14a15f1780": "1 circle is *4 points*. / 1 fourth of a circle / is 1 point. | 3 circles are [12]. / 12 + 1 = [13]. / Team C has [13] points.",
+  "20554cb43b": "I *compare* / Team A and Team C. | 6 is [less than] 13. / 6 [<] 13.",
+  "d02357ef11": "*Total* means / add every team. | 6 + 6 = [12]. / 13 + 7 = [20]. / 12 + 20 = [32] points.",
+  "51c0f50b5f": "How many more / is the *difference*. | Green 13, Blue 8. / 13 − 8 = [5]. / [5] more votes for Green.",
+  "10b89cd5ce": "I read the *scale*, / then the bar. | [20] children / chose banana.",
+  "ea836fab6d": "How many more / is the *difference*. | 20 − 12 = [8]. / [8] more children.",
+  "7b004317c3": "*Total* means / add all 4 bars. / 12 and 8 make 20. | 20 + 20 + 6 = [46]. / [46] children in all.",
+  "136763a2b4": "*More than half* / means greater than / half the total. | Total [46], half [23]. / 20 is [less] than 23. / Tiny is [false].",
+  "fe3a4d4b03": "How many more / is the *difference*. | 5 − 3 = [2]. / [2] more hours.",
+  "4c7ff66f46": "*In all* means add. | 7 + 4 = [11]. / [11] hours in all.",
+  "27204ba1bb": "*How many fewer* / is also a difference. | 8 − 6 = [2]. / [2] fewer children.",
+  "6da60005e7": "I *compare* / apple and orange. | 12 is [greater than] 8. / 12 [>] 8.",
+  "dba9cb3c5b": "I add *each pair*. / I look for 20. | 12 + 8 = [20]. / I circle [a], apple and orange.",
+  "ff529e2f8a": "*First add*, / then subtract. | 12 + 6 = [18]. / 18 − 8 = [10]. / [10] more children.",
+  "d724aabe51": "How many more / is the *difference*, / the gap between 2 bars. | 7 − 3 = [4]. / The difference between 7 and 3 / is [4].",
+  "28efeff963": "*In all* means / add every bar. / 7 and 3 make 10. | 4 + 5 = 9. / 10 + 9 = [19]. / [19] hours in all."
+ }
+}

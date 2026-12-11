@@ -1,0 +1,30 @@
+{
+ "slug": "k-count-objects-from-a-larger-group",
+ "scripts": {
+  "75445155e0": "*Add 1* gives / the next number. | 3 and 1 make [4].",
+  "2b0fc158c3": "A circle is *round*. / It has no corners. | I circle / [the round shape].",
+  "5c53536468": "*Line up* the ends. / Longer goes further. | The [top] pencil / is longer.",
+  "ea4ccdc5d5": "The *heavier* side / goes down. | The [book] is heavier.",
+  "72df9ff8ee": "One touch, *one number*. | There are [5] balls.",
+  "d40e86e073": "Numbers go *in order*. | After 5 comes [6].",
+  "6da0bd7fcf": "I count from the *first* / to the last. | There are [4] cubes.",
+  "9c9c9ee812": "*Count out* means / take that many. / I count only red. | There are [4] red cubes.",
+  "abfae0a18b": "I touch only *red*. / I skip the yellow. | There are [4] red cubes.",
+  "afa9dd377b": "*Circle 3* means / a group of 3. / I stop at 3. | I circled [3] cars.",
+  "3f93d1d8bd": "1, 2 are done. / I touch only *red*. | 3, 4, [5]. / There are [5] red cubes.",
+  "5bfa0f8410": "I touch only *yellow*. / Red is not counted. | There are [5] yellow cubes.",
+  "0b110b6adb": "3 are in the ring. / The rest are *left*. | [5] are not circled.",
+  "275b72c8b6": "*Circle 5* means / a group of 5, / not the 5th frog. | Tiny is [false]. / I ring [5] frogs.",
+  "12f9126203": "I touch each bear *once*. | There are [6] bears. / I write [6].",
+  "a3c4558d9a": "I touch only *red*. / I skip the yellow. | There are [5] red cubes.",
+  "9d50cc1b3b": "A *group of 5*: / I stop at 5. | I circled [5] apples.",
+  "9cebc4f54b": "I touch only *yellow*. / Red is not counted. | There are [4] yellow cubes.",
+  "106cf94b64": "I touch only *yellow*. / Red is not counted. | There are [3] yellow counters.",
+  "c9531cb97a": "A *group of 4*: / I stop at 4. | I circled [4] balls.",
+  "f29c62efd3": "A *group of 6*: / I stop at 6. | I circled [6] cars.",
+  "e07c948816": "2 are in the ring. / The rest are *left*. | [4] are not circled.",
+  "edbc4ab4be": "4 are in the ring. / The rest are *left*. | [5] are not circled.",
+  "f8b05df092": "*Count out 4* means / take only 4. | Noor is [false]. / Noor needs [4] cubes.",
+  "8c9c76d35d": "I touch each apple *once*. | There are [7] apples. / I write [7]."
+ }
+}

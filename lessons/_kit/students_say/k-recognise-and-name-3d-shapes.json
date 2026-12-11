@@ -1,0 +1,29 @@
+{
+ "slug": "k-recognise-and-name-3d-shapes",
+ "scripts": {
+  "1725cf4be3": "*Add* makes it more. | 3 and 2 / make [5]. / 3 + 2 = [5].",
+  "ce253db70a": "*Above* means / higher up. | [The star] / is above the circle.",
+  "72be09f1dd": "*Full* means / up to the top. | Glass [B] / is full.",
+  "2b8174e734": "*Take away* makes it less. | 5 take away 2 / is [3]. / 5 − 2 = [3].",
+  "330e4b12a5": "A circle is / *flat* and round. | The circle / is [B].",
+  "63f319fa3a": "A 3D shape is *solid*. / I can hold it. | I can hold / [the cube], B.",
+  "af395ee59f": "A *curved surface* rolls. | [The sphere], B, / rolls.",
+  "e5ecd4e774": "A *3D shape* is solid. / Flat faces stack. / A curved surface rolls. | A cube has / [square] faces.",
+  "3e98da606f": "A *cube* has / only square faces. / Size and color do not matter. | [A] and [C] / are cubes.",
+  "12eec83bc2": "Objects have *3D shapes*. | A ball is a [sphere]. / A can is a [cylinder]. / A box is a [cuboid].",
+  "b7dd59e7c7": "A *cylinder* has / 2 flat circle faces / and a curved surface. | [A] and [C] / are cylinders.",
+  "da864a7e37": "Not all faces / are squares: *cuboid*. | Some faces are long. / It is a [cuboid].",
+  "ad4f2555a3": "A *sphere* is round / all over, like a ball. | The sphere / is [B].",
+  "f50837640c": "*Flat* shapes are on paper. / *Solid* shapes I can hold. | [A] and [C] are flat: blue. / [B] and [D] are solid: red.",
+  "fd0abc974b": "A *cube* has / only square faces. | [A] and [C] / are cubes.",
+  "8f5602c97f": "A *cone* has a point / and a round flat face. | The cone / is [B].",
+  "9d8e6c7b15": "All the faces / are squares: *cube*. | It is a [cube].",
+  "cc506645a0": "*Flat* shapes are on paper. / *Solid* shapes I can hold. | [A], [C] and [E] are flat: blue. / [B], [D] and [F] are solid: red.",
+  "d496dffa3e": "A *cylinder* is / like a can. | The cylinder / is [B].",
+  "16caeb5ad0": "A *pyramid* has a point / and flat triangle faces. | [A] and [C] / are pyramids.",
+  "90936ba845": "Objects have *3D shapes*. | A dice is a [cube]. / A hat is a [cone]. / A ball is a [sphere].",
+  "f8ab5ba4e2": "A cube has / *only* square faces. | Some faces are long. / It is a [cuboid]. / Tiny is [not right].",
+  "f535ae4501": "A *curved surface* rolls. / A cylinder has / 2 flat faces. | [B] rolls / and has 2 flat faces. / It is [a cylinder].",
+  "9d1281fcc7": "Not all faces / are squares: *cuboid*. | It is a [cuboid]."
+ }
+}

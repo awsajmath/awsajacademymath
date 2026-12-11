@@ -1,0 +1,29 @@
+{
+ "slug": "k-tell-the-time-to-the-hour",
+ "lines": {
+  "db491f9242": "Smaller: count 3 cars first, then 7. Stop on the last number and say it.",
+  "49e575287e": "Smaller: count the 3 sides of a triangle first. Then the square.",
+  "f6c660801f": "Prerequisite first: 10 and 1 is 11, 10 and 2 is 12. Then 10 and 7.",
+  "2872e849b6": "Smaller: 2 + 2 first, then 5 + 5. Show both hands.",
+  "12a4ed12e5": "Smaller: the number after 5 first, then after 11.",
+  "c3cfb0ebfd": "Choice of 2: hold up a long pencil and a short pencil. Ask, which is long? Then the clock.",
+  "9123fd3772": "Act it out: act eating breakfast, then lunch. Ask, which did we do first?",
+  "be9475f45d": "Prerequisite first: point to the short hand, then the long hand. Say: the short hand is the hour hand.",
+  "34fca77d5b": "Prerequisite first: find 3 on the clock face. Then say: short hand on 3, 3 o’clock.",
+  "56523d7b71": "Partly done: the long hand to 12 is drawn. Student draws the short hand to 10.",
+  "481266e0e6": "Fewer: show only A and B. Ask, which short hand points to 9?",
+  "d961da7a98": "Point: teacher points to the short hand. Student names the number, then says o’clock.",
+  "4558a6b822": "Partly done: the long hand to 12 is drawn. Student draws the short hand to 4.",
+  "daafce11b3": "Choice of 2: 12 o’clock or 5 o’clock? Point to the short hand first.",
+  "902949259c": "Point: teacher points to the short hand. Student names the number, then says o’clock.",
+  "c9393a66e0": "Point: teacher points to the short hand. Student names the number, then says o’clock.",
+  "3c1f52ec59": "Partly done: the long hand to 12 is drawn. Student draws the short hand to 1.",
+  "b46765361e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "db254c9412": "Prerequisite first: find 11 and 12 on the clock face. Then ask, where does the short hand point?",
+  "c1e41da323": "Pattern first: count 1, 2, 3, 4 on fingers. Then read the clocks.",
+  "2293d1b28d": "Choice of 2: 12 o’clock or 4 o’clock? Point to the short hand first.",
+  "29a8246f8f": "Choice of 2: 12 or 6? Show 3 o’clock and 5 o’clock. Ask, where is the long hand each time?",
+  "5b48dacf2e": "Prerequisite first: 6 or 8, which comes first when we count? Then the bedtimes.",
+  "d748907344": "Say it first: we eat lunch in the middle of the day. Then read A (3 o’clock) and B (12 o’clock)."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g2-measure-perimeter",
+ "lines": {
+  "ed214b03e6": "Prerequisite first: double 5 = 10. Then double 7 is 2 more on each 5.",
+  "415a551808": "Prerequisite first: 3 tens + 2 tens = 5 tens. Then 36 + 20.",
+  "a8743b3f56": "Say it first: the class counts 5, 10, 15 on hands. Then says the next number.",
+  "f30c94999c": "Prerequisite first: make 3 in pairs, 1 is left over, so 3 is odd. Then look at 63.",
+  "53718ca015": "Point: touch each side of a square card once as the class counts.",
+  "d5ce66f3c3": "Prerequisite first: 2 + 2 = 4, then 20 + 20 = 40. Then 22 + 22.",
+  "2c612bfae0": "Choice of 2: show a ruler with 0 and 1 marked. Ask, which is the start?",
+  "65dbbabf6f": "Prerequisite first: measure one side of a sticky note from 0. Then add the sides.",
+  "08bc7fa650": "Give the first step: 6, 4, 6, 4 is written on the sides. Student adds.",
+  "812fedbeff": "Prerequisite first: count in 6s, 6 and 12. Then add 2 more 6s.",
+  "828abe4496": "Pair it: 5 + 5 = 10, 3 + 3 = 6. Then 10 + 6.",
+  "da6c9cba5a": "Partly done: the teacher holds the ruler on 0. Student reads one side and writes it 4 times.",
+  "a95f2bfe7c": "Choice of 2: fold a paper rectangle so top meets bottom. Ask, same or not the same?",
+  "4b4197ecae": "Choice of 2: show only 8 cm and 16 cm. Write 4 on each side first.",
+  "878d21fbe0": "Pair it: 4 + 4 = 8, 2 + 2 = 4. Then 8 + 4.",
+  "4456a1d2e1": "Pair it: 8 + 8 = 16, 5 + 5 = 10. Then 16 + 10.",
+  "eeb9a664f5": "Smaller: a square with perimeter 8 first (2 cm sides). Then 12.",
+  "709f2e927c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7693b29c3b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d949899e0b": "Give the first step: 3 is written on every side. Student adds 3 + 3 + 3 + 3.",
+  "8f82d4f9ea": "Give the first step: 7 + 7 = 14 is written. Student does 3 + 3, then 14 + 6.",
+  "54c39f949b": "Partly done: the teacher measures the length. Student measures the width, then adds all 4 sides.",
+  "e0f1460b13": "Fewer: do the square only. Then the rectangle with all 4 sides labeled.",
+  "cf2475f535": "Give the fact: length + width = 6 is written. Student draws 1 by 5 and checks it is 12."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-divide-with-remainders",
+ "lines": {
+  "5b1f9146db": "Give the first step: 4 × 7 = 28 is written. Student doubles 28.",
+  "bda446d0a7": "Give the fact: 7 × 9 = 63 is written. Student says 63 ÷ 7.",
+  "32065491d5": "Choice of 2: is 785 closer to 700 or 800? Point on a line from 700 to 800.",
+  "d9d99f67cd": "Fewer: add QR 0.50 and QR 0.25 only (QR 0.75). Then add the small coins.",
+  "ecd157b35a": "Smaller: 9 ÷ 4 first (2 r 1). Then 13 ÷ 4.",
+  "81aa5b8c23": "Smaller: 84 ÷ 4 first (21). Then 848 ÷ 4.",
+  "9cf4ae6143": "Choice of 2: in 85 ÷ 5, is the divisor 85 or 5?",
+  "251a40fae4": "Smaller: 7 ÷ 2 = 3 r 1 first. Ask, can 1 make a group of 2?",
+  "80444cf8f8": "Smaller: 7 sticks first: 2 triangles, 1 left. Then 17 sticks.",
+  "26e1814a2c": "Smaller: 253 ÷ 4 first (63 r 1). Then 6,253 ÷ 4.",
+  "49c3247b54": "Prerequisite first: 8 ÷ 5 = 1 r 3. Ask, can the remainder be 8? Then redo 4,628 ÷ 5.",
+  "429e047ef9": "Give the first step: 23 ÷ 3 = 7 r 2 is written. Student does the tens and ones.",
+  "fb86a85c87": "Smaller: 43 ÷ 6 first (7 r 1). Then 9,743 ÷ 6.",
+  "60ac437540": "Fewer: do ÷ 4 only. Say the remainders 0, 1, 2, 3, then ask, can it be 4?",
+  "073f3a1cfc": "Smaller: 20 students, 8 in each minibus first (2 r 4, so 3). Then 254.",
+  "55e9dd8e21": "Smaller: 11 dots in groups of 4 first (2 r 3). Then 27.",
+  "ef578bbec8": "Smaller: 47 ÷ 3 first (15 r 2). Then 3,947 ÷ 3.",
+  "d92f33c1ec": "Give the first step: 74 ÷ 8 = 9 r 2 is written. Student does the tens and ones.",
+  "e6fabda93d": "Fewer: do the division only, 6,485 ÷ 6. Then say what r 5 means.",
+  "a4b9992262": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b257d50500": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8c2c00cf6b": "Smaller: 62 ÷ 5 first (12 r 2). Then 5,862 ÷ 5.",
+  "40ead499b3": "Fewer: look at B only. Ask, can the remainder be 5 when you divide by 3?",
+  "fffcb07c74": "Prerequisite first: 6 ÷ 5 and 11 ÷ 5 both leave 1. Then look at the ones digits.",
+  "71fd1da7f1": "Give the fact: 7 × 43 = 301 is written. Student adds 2 and checks."
+ }
+}

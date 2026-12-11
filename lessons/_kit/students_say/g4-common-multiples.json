@@ -1,0 +1,30 @@
+{
+ "slug": "g4-common-multiples",
+ "scripts": {
+  "a2dae6a9eb": "7 × 9 is / 7 *groups* of 9. / 7 × 10 = 70. | 70 − 7 = [63]. / 7 × 9 = [63].",
+  "819759aa57": "638 is between / 630 and 640. / It is *closer* to 640. | 638 rounds / to [640].",
+  "6ab15f1507": "I *exchange* 10 ones / for 1 ten. | 7 + 6 = 13. / 4 + 8 + 1 = 13. / 347 + 586 = [933].",
+  "280acd6330": "Every corner / of a rectangle / is a *right angle*. | A rectangle has / [4] right angles.",
+  "2b739dbed3": "I count in *9s*. / Each step is 9. | 9, 18, [27], / [36], [45].",
+  "51d5ed11c4": "A *multiple* of 6 / is in the 6s count. | I circle [12], [24] / and [36].",
+  "ca164a57e6": "I count in *4s*. | [4], [8], [12], / [16], [20].",
+  "b2ee089e0b": "A *common multiple* / is in both / times tables. | 10 is a common multiple / of 2 and [5].",
+  "64576cc65a": "Shaded *and* ringed / is a *common multiple*. | The common multiples are / [20, 40, 60, 80] / and [100].",
+  "aed86fb5ee": "A *common multiple* / is in both / times tables. | The common multiples / of 3 and 5 / are [15] and [30].",
+  "bfe72a1cea": "I start with / the *greater number*. / I count in 12s. | 12, 24. / 3 × 8 = 24. / The first is [24].",
+  "11a13bed23": "A *common multiple* / is in both / times tables. | The common multiples / of 3 and 7 / are [21] and [42].",
+  "1a87cca120": "The *middle* holds / multiples of both. | Both: [18] and [36]. / 2 only: [4, 14] and [40]. / 9 only: [9, 27] and [45].",
+  "d82b65d630": "The *first* common multiple / can be less / than 6 × 10. | 6 × 5 = 30. / 10 × 3 = 30. / The first is [30]. Tiny is [wrong].",
+  "82837c0186": "*Together* means / a common multiple / of 10 and 15. | 30 is the first. / They leave together / at [8:30].",
+  "ef6aedcd97": "A *common multiple* / is in both / times tables. | I circle [10], [20] / and [30].",
+  "817ca61322": "I count in *7s*. / Multiples of 2 are even. | The first 3 are / [14], [28] / and [42].",
+  "01cb1753d9": "*Same day* means / a common multiple / of 3 and 10. | 30 is the first. / 1 + 30 = [31]. / They swim on [31 March].",
+  "7c6acd8cba": "A *common multiple* / is in both / times tables. | The first 3 are / [6], [12] / and [18].",
+  "dfd0e4e4aa": "The *first* common multiple / can be less / than 8 × 10. | 8 × 5 = 40. / 10 × 4 = 40. / The first is [40]. Yusuf is [wrong].",
+  "416a1141bf": "A *common multiple* / is in both / times tables. | The common multiples / of 3 and 9 / are [9, 18] and [27].",
+  "9320579cfa": "A *common multiple* / is in *both* times tables. | 36 for 4 and 9: [true]. / 20 for 4 and 6: [false]. / 30 for 3 and 5: [true].",
+  "af18172bb8": "Shaded *and* ringed / is a *common multiple*. | The common multiples / of 6 and 9 / are [18, 36] and [54].",
+  "35260585ac": "I count in *12s*. / I stop at the first / in the 9s. | 12, 24, 36. / 9 × 4 = 36. / I circle [b], [36].",
+  "6f0856f91d": "I count in *9s* from 63. / Multiples of 5 / end in 0 or 5. | 63, 72, 81, / 90, 99. / The answer is [90]."
+ }
+}

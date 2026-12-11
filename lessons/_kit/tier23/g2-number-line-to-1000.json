@@ -1,0 +1,32 @@
+{
+ "slug": "g2-number-line-to-1000",
+ "lines": {
+  "d0f9ac47e1": "Smaller: 2 × 5 first (10). Then 4 × 5.",
+  "1e079a007f": "Prerequisite first: double 5 is 10. Then double 7 is 10 + 4.",
+  "f87bb7be55": "Smaller: 2 rows of 4 first (8). Then one more row.",
+  "d1a06ebb8e": "Give the first step: 4 + 5 = 9 is written. Student adds the tens.",
+  "12e8d50d0b": "Prerequisite first: count 10, 20, 30 on the line. Then count on to the arrow.",
+  "10a4804b81": "Prerequisite first: 2 + 1 = 3, so 2 hundreds + 1 hundred = 3 hundreds. Then 300 + 100.",
+  "a36b946b7e": "Prerequisite first: 50 + 50 = 100. Then 100 + 50.",
+  "1db3e82156": "Smaller: 0 to 100 with 10 intervals first (10 each). Then 0 to 1,000.",
+  "96ad713885": "Give the first step: each interval is 100 is written. Student counts in 100s.",
+  "df5802ff02": "Prerequisite first: half of 100 is 50. Then 600 + 50.",
+  "84bff363fd": "Prerequisite first: count in 50s to 500 together. Then fill the boxes.",
+  "4ffb9c15a4": "Say it first: each interval is 100. Then count 100, 200, 300.",
+  "19f1275811": "Give the first step: each interval is 10 is written. Student counts in 10s from 200.",
+  "426d48fef4": "Smaller: draw the arrow at 200 first (2 jumps). Then count on to 600.",
+  "1d4de489a3": "Prerequisite first: halfway between 5 and 9 is 7. Then 500 and 900.",
+  "c34bd03be1": "Smaller: count 211, 212 together first. Then count on to the arrow.",
+  "d046b97064": "Fewer: fill 200 only first. Count in 100s from 0.",
+  "34bf295a70": "Give the first step: each interval is 10 is written. Student counts in 10s from 100.",
+  "9193c5455b": "Fewer: fill 300 only first. Count in 100s from 0.",
+  "3eb5daf971": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cd797cb2b0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a5456b5a1f": "Prerequisite first: half of 100 is 50. Then 300 + 50.",
+  "28665c83a3": "Smaller: 0 to 100 with 10 intervals first (10 each). Then 400 to 500.",
+  "466014c974": "Smaller: draw the arrow at 420 first (2 jumps). Then count on to 480.",
+  "bd56ac958b": "Prerequisite first: count in 20s to 100 together. Then fill the line.",
+  "f8b21d6c16": "Prerequisite first: count in 50s to 200. Ask, how many intervals in 1,000?",
+  "f0e95da022": "Prerequisite first: 450 − 50 = 400. Then one more interval back."
+ }
+}

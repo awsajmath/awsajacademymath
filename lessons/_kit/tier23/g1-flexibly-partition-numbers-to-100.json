@@ -1,0 +1,31 @@
+{
+ "slug": "g1-flexibly-partition-numbers-to-100",
+ "lines": {
+  "3713bcd991": "Give the split: 6 is 3 and 3 is written. Student does 7 + 3, then 10 + 3.",
+  "f395c23320": "Smaller: double 5 first (10). Then double 8: 8 + 2 = 10, then 6 more.",
+  "b4fe497238": "Smaller: 1 rod and 5 ones first (15). Then 2 rods and 5 ones.",
+  "14a19cf234": "Choice of 2: show half past 9 and 9 o'clock. Ask, where is the long hand at half past?",
+  "62665d5a47": "Smaller: 2 rods and 1 cube first. Say tens, then ones. Then 4 rods and 5 cubes.",
+  "fbe9d58977": "Prerequisite first: 15 = 10 + 5. Then 45 = 40 + 5.",
+  "5669d13e7f": "Smaller: 1 ten and 2 ones first (12). Then 3 tens and 2 ones.",
+  "b01fe50257": "Prerequisite first: 1 ten is 10 ones (count a rod). Then 35 is 3 tens and 5 ones, and exchange 1 ten.",
+  "7020e56aca": "Smaller: 15 = 10 + 5 first. Then 35 = 30 + 5.",
+  "d2bb195a55": "Prerequisite first: 10 and 5 is 15. Then 2 tens and 15 ones is 35.",
+  "b082aeab9e": "Give the first step: 46 = 40 + 6 is written. Student moves 1 ten: 10 + 6 = 16.",
+  "3063ad11e4": "Prerequisite first: 10 + 7 = 17. Then 47 = 30 + 17.",
+  "aa8f9d2e42": "Smaller: 1 ten and 12 ones first (22). Then 3 tens and 12 ones.",
+  "081bdc09f2": "Give the first step: 64 = 60 + 4 is written. Student moves 1 ten: 10 + 4 = 14.",
+  "5eb0c00f12": "Prerequisite first: 40 + 6 = 46 alone. Then ask, true or false, 56 = 40 + 6?",
+  "1bd1880db5": "Smaller: 1 ten and 12 ones first (22). Then 1 ten and 17 ones.",
+  "f6d31a8a75": "Smaller: 1 ten and 16 ones first (26). Then 2 tens and 16 ones.",
+  "c468a62e4a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b55cad56ea": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "932ad1d499": "Give the first step: 38 = 30 + 8 is written. Student moves 1 ten: 10 + 8 = 18.",
+  "09adc4b683": "Fewer: do 45 = 40 + 5 only. Then ask, 1 ten moves to the ones: 30 and what?",
+  "db27282bda": "Fewer: do 63 = 50 + 13 only. Give 63 = 60 + 3 first.",
+  "dbd5a3ebe3": "Fewer: show 2 cards only, 40 + 12 and 50 + 20. Ask, which makes 52?",
+  "edf491c7e4": "Choice of 2: show only b) 35 and a) 215. Do 20 + 15 first.",
+  "bd646dad2a": "Smaller: 31 = ? + 21 first (10). Then 81 = ? + 21.",
+  "e7fd8d6ec4": "Prerequisite first: 20 + 13 = 33 alone. Then ask, true or false, it is 213?"
+ }
+}

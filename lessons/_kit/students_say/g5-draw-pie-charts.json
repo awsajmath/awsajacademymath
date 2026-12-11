@@ -1,0 +1,26 @@
+{
+ "slug": "g5-draw-pie-charts",
+ "scripts": {
+  "843d157b1c": "40 is 4 *tens*. / 9 × 4 = 36. | 9 × 40 = [360].",
+  "cff4b79ec1": "I divide by the *denominator*, / then multiply by the numerator. | 60 ÷ 4 = [15]. / 3 × 15 = [45]. / 3 fourths of 60 = [45].",
+  "5272d44c18": "The whole pie chart / is *all* 40 children. | 1 fourth of 40 = [10].",
+  "614429938f": "The *mean* levels / the numbers out. / I add, then share. | 4 + 6 + 11 = 21. / 21 ÷ 3 = [7].",
+  "faac3557fe": "A *full turn* / is 4 right angles. | 4 × 90 = [360] degrees.",
+  "ae4eb0e84a": "*Divide* undoes multiply. | 36 × 10 = 360, / so 360 ÷ 36 = [10].",
+  "eb87ff8590": "5 out of 20 / is 5 twentieths. / 4 groups of 5 make *20*. | 5 out of 20 = [1 fourth].",
+  "c2565c5474": "The whole is *360 degrees*. / 1 child is 360 ÷ 36 / = 10 degrees. | 100 + 50 + 30 + 180 / = [360] degrees.",
+  "bf06ceddd8": "The whole is *360 degrees*. / 1 child is 360 ÷ 36 / = 10 degrees. | Banana [50], / grapes [30], / orange [180] degrees.",
+  "8555ca61f1": "Each sector starts / where the *last one ends*. | 100 + 50 + 30 = 180. / Orange is [180] degrees, / [half] the circle.",
+  "730c6e6e3f": "360 ÷ 8 = 45. / 1 part is *45 degrees*. | Running [180], swimming [45], / cycling [90], rowing [45] degrees.",
+  "c6899a091e": "The total is 30, / so 1 child is *360 ÷ 30*. | 360 ÷ 30 = [12]. / 17 × 12 = [204] degrees. / Tiny is [false].",
+  "25d261051b": "The *total* is 40. / Each fraction is out of 40. | Apple [1 fourth], / orange [3 eighths], / pear [1 fourth].",
+  "5bdc1592c4": "360 ÷ 36 = 10. / 1 child is *10 degrees*. | Swimming [90], running [80], / basketball [70] degrees.",
+  "dd730fff60": "360 ÷ 60 = 6. / 1 person is *6 degrees*. | Chicken 20 × 6 = [120] degrees. / Fish 96 ÷ 6 = [16] people.",
+  "064cd8fad8": "360 ÷ 24 = 15. / 1 child is *15 degrees*. | Red [120], blue [150], / green [90] degrees.",
+  "532293e3c1": "A *full turn* / is 360 degrees. | Half is [180] degrees. / A fourth is [90] degrees.",
+  "0c4b087848": "The circle has *8 equal parts*. / 1 fourth is 2 parts. | Apple [2], banana [1], / orange [3], pear [2] parts.",
+  "0c04e37946": "360 ÷ 60 = 6. / 1 person is *6 degrees*. | 15 × 6 = [90] degrees. / I circle [c].",
+  "74c4ddf5e5": "Each sector starts / where the *last one ends*. | 120 + 90 + 80 + 70 / = [360] degrees.",
+  "275ca230d6": "The whole pie chart / is *360 degrees*. | 100 + 50 + 30 + 170 / = [350] degrees. / [10] degrees are missing."
+ }
+}

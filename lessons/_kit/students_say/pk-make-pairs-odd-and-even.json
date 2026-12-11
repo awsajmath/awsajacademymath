@@ -1,0 +1,24 @@
+{
+ "slug": "pk-make-pairs-odd-and-even",
+ "scripts": {
+  "dbf8c84673": "The last number / is *how many*. | 1, 2, 3, 4, 5, 6. / [6] fingers.",
+  "9ac86ce9b0": "The last number / is *how many*. | 1, 2, 3 ... 7. / [7] counters.",
+  "902511d4dd": "Holds *less* means / less water fits. | The [mug] / holds less.",
+  "7764c4054b": "*Big* takes up / more space. | The teddy / on the [right] / is big.",
+  "29cd339c3d": "The last number / is *how many*. | 1, 2, 3, 4, 5, 6. / [6] children.",
+  "db2a1235d0": "A *pair* is / 2 the same. | The 2 [red] socks / match.",
+  "60e2f72106": "None left over is *even*. / One left over is *odd*. | Odd is / [one left over].",
+  "af09ae0bce": "Everyone has / a partner. / That is *even*. | [3] pairs. / 6 is [even].",
+  "8ca8d3bb1a": "One is / *left over*. / That is *odd*. | [3] pairs, / [1] left over. / 7 is [odd].",
+  "078836f239": "One is / *left over*. / That is *odd*. | [3] pairs, / [1] left over. / 7 is [odd].",
+  "0c36032710": "Everyone has / a partner. / That is *even*. | [4] pairs. / 8 is [even].",
+  "816187a7e8": "One is / *left over*. / That is *odd*. | [2] pairs, / [1] left over. / 5 is [odd].",
+  "47bd2d508f": "Every shoe / has a partner. / That is *even*. | [3] pairs. / 6 is [even].",
+  "c9f600f389": "A *pair* is / 2 the same. | Each loop / has [2] socks / of one color.",
+  "2e0cad43e6": "Everyone has a partner: / *even*. / One left over: *odd*. | 6 is [even]. / 7 is [odd].",
+  "f4e7d15754": "A *pair* is / 2 the same. | [3] loops. / Each has [2] socks.",
+  "4e856e0788": "No partner / is *left over*. | The [green] sock / is left over.",
+  "ee528c2e40": "One is / *left over*. / That is *odd*. | [3] pairs, / [1] left over. / 7 is [odd].",
+  "fc2490df4d": "None left over. / That is *even*. | [4] pairs. / 8 is [even]."
+ }
+}

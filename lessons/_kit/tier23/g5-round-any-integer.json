@@ -1,0 +1,31 @@
+{
+ "slug": "g5-round-any-integer",
+ "lines": {
+  "659ad52976": "Give the fact: 10 × 6 = 60 is written. Student takes away 1 six.",
+  "613c0da4e4": "Smaller: compare 43 and 54 first. Then 543 and 554.",
+  "57ec33988e": "Smaller: 62 − 15 first (exchange 1 ten). Then 45,662 − 28,915.",
+  "5cbe35232a": "Prerequisite first: the midpoint of 40 and 50 is 45. Then ask, is 46 past it?",
+  "af66ab49ec": "Pattern first: count 41, 42, 43. Then 410,000, 420,000, ?",
+  "ac9d5b80a5": "Smaller: round 404 to the nearest 100 first. Then 3,404.",
+  "a153af085a": "Pattern first: half of 10, half of 100, half of 1,000. Then 10,000.",
+  "e51eb0302f": "Smaller: round 27 to the nearest 10 first (midpoint 25). Then 427,241.",
+  "4cd682c54e": "Give the first step: multiples 420,000 and 430,000, midpoint 425,000 are marked. Student places the number.",
+  "0ae7e2631d": "Give the first step: multiples 400,000 and 500,000 are marked. Student finds the midpoint.",
+  "6ad4b58ecb": "Point: underline the thousands, circle the hundreds digit. Ask, is 8 a 5 or more?",
+  "2c495d200e": "Choice of 2: 560,000 or 570,000? Ask, is 563,180 before or past 565,000?",
+  "b69fa2e372": "Smaller: round 8.9 to the nearest whole first. Then 8,982,604.",
+  "3ad9dceff6": "Fewer: round to the nearest 100 and 1,000 only. Circle the next digit each time.",
+  "8ef8c87c29": "Fewer: test 37,500 and 37,499 only. Ask, past the midpoint?",
+  "440c3ef7ad": "Prerequisite first: 65 to the nearest 10 is 70. Then 65,000.",
+  "f6587a2193": "Smaller: round 6,372 to the nearest 1,000 first. Then 46,372.",
+  "b0a4de99ca": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "001763e6bb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1a3f72a8f2": "Smaller: round 73,815 to the nearest 10,000 first. Then 273,815.",
+  "fbb1548ac5": "Choice of 2: 3,000,000 or 4,000,000? Ask, is the next digit less than 5?",
+  "be84356ec0": "Fewer: round to the nearest 10 and 100 only. Circle the next digit each time.",
+  "b7fdadb2a0": "Choice of 2: 400,000 or 500,000? Ask, is 428,513 before 450,000?",
+  "d907f41e89": "Prerequisite first: mark 450,000 and 550,000 on the line. Then place each number.",
+  "6c142439f7": "Pattern first: round 14,300 and 14,700. Ask, which digits round down?",
+  "904115bb86": "Smaller: the greatest number that rounds to 70 (nearest 10) is 74. Then 70,000."
+ }
+}

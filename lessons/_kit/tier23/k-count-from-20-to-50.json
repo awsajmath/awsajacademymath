@@ -1,0 +1,31 @@
+{
+ "slug": "k-count-from-20-to-50",
+ "lines": {
+  "a88908d674": "Smaller: count 5 apples first, then all 9.",
+  "abff283969": "Point: student touches both tops first. Ask, which is higher?",
+  "cbd9c69ab7": "Smaller: rows of 2 and 4 first. Match, then ask, which has fewer?",
+  "639d90e416": "Prerequisite first: say 8, 9, 10 together. Then the next mark.",
+  "ca04562c95": "Smaller: 5, 6, 7 and the next first. Then 15, 16, 17 and the next.",
+  "1140d4deaa": "Pattern first: after 9 is 10. Then ask, what comes after 19?",
+  "e625d9b320": "Choice of 2: 14 or 41 only. Say 1 ten and 4 ones first.",
+  "97ede64148": "Fewer: teach after and before first. Add forwards and backwards after.",
+  "bab58e4732": "Smaller: count on from 18 to 20 first. Then on to 23.",
+  "597d887a4a": "Smaller: count back from 32 to 30 first. Then on to 27.",
+  "e9da2a02eb": "Give the first step: say 38, 39, 40, 41 together. Student says the next number.",
+  "b8b46ac64b": "Fewer: ask about 29 only first. Is it between 24 and 40? Then 39.",
+  "8cc3e9c706": "Choice of 2: 14 or 41 only. Say 4 tens and 1 one first.",
+  "419eeddf49": "Fewer: fill 22, 23, 24 first (count on). Then count back for the left side.",
+  "63b124585f": "Say it first: 43, 42, 41, 40, 39 together. Then ask, where did Rami turn around?",
+  "5a249ece6b": "Smaller: 27, 28, 29 first. Then 30, 31.",
+  "4475fa384a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "72f6344e2a": "Partly done: 47 is written. Student writes 48 and 49.",
+  "9d45915732": "Fewer: write 35 and 36 first. Then 37 and 38.",
+  "7e4bf8cb48": "Smaller: 27 back to 25 first. Then 24, 23.",
+  "ad64eefdf0": "Fewer: fill the right end first (count on). Then the box before 41.",
+  "59334db555": "Fewer: fill the right end first (1 less). Then the box left of 36.",
+  "6f1c211c04": "Fewer: do 1 of the 3 first: after 47. Then the others.",
+  "1fea6932cd": "Fewer: fill the right side first (1 less): 22, 21, 20. Then the left side.",
+  "d059b6030d": "Fewer: after 32 first. Then before 44.",
+  "720b4693ab": "Fewer: ask about Mariam only first. Is 29 between 21 and 36? Then Yousef."
+ }
+}

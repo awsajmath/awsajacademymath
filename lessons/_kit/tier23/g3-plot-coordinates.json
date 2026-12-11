@@ -1,0 +1,30 @@
+{
+ "slug": "g3-plot-coordinates",
+ "lines": {
+  "560c37e1d6": "Give the fact: 5 × 6 = 30 is written. Student adds 2 more 6s.",
+  "1443871724": "Say it first: the first number is x, across. Student points to the 3 in (3, 5).",
+  "37fecd57c1": "Smaller: 13 − 7 first. Then 83 − 27 with 1 ten exchanged for 10 ones.",
+  "d6699f8481": "Prerequisite first: mark 600, 650 and 700 on a line. Ask, is 682 before or after 650?",
+  "fc51dae7d9": "Point: student runs a finger along the bottom line and says x-axis.",
+  "ddce8c5bfd": "Say it first: across 1, up 2. Student writes the numbers in that order.",
+  "9c7b79357b": "Say it first: across 3, up 1. Student writes the numbers in that order.",
+  "961a60d322": "Smaller: plot (1, 1) first. Then (3, 4).",
+  "42e9fb48a0": "Smaller: plot (3, 1) first. Then (3, 7), same across.",
+  "8d2ec7260f": "Choice of 2: the cross is (3, 4) or (4, 3). Student traces across, then up, then chooses.",
+  "a940fb3bef": "Fewer: plot D and E only. Ask, how many across and down from D to E?",
+  "0809047686": "Prerequisite first: put a finger on 0. Ask, where do you go for 0 across?",
+  "f203df1c61": "Fewer: plot (1, 3) and (2, 3) only. Ask, what stays the same?",
+  "54e2c9b1d9": "Give the first step: follow P down to the x-axis. Student reads the number.",
+  "5fa04227c7": "Fewer: plot (3, 4) first with the teacher. Then student plots (4, 3).",
+  "cc782e3320": "Smaller: plot (1, 1) first. Then (4, 2).",
+  "2246e64125": "Fewer: plot B only. Then C with the teacher.",
+  "deabc37e2a": "Fewer: plot D and E only.",
+  "1d1c7020da": "Fewer: plot J (7, 8) first, then G. Say: 0 across means on the y-axis.",
+  "a5ce348402": "Fewer: plot X and Y only. Ask, how many across and up?",
+  "668f4bd281": "Say it first: across 4, then up 3. Student plots it, then compares with Tiny's cross.",
+  "b92c96c563": "Give the first step: (1, 1) to (1, 5) is drawn. Student plots (3, 1) and (3, 5).",
+  "d855d09dac": "Partly done: (2, 1) is plotted. Student plots 2 more points, across 2.",
+  "457398bef4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c0195cdf37": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

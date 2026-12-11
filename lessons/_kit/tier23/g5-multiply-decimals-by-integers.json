@@ -1,0 +1,30 @@
+{
+ "slug": "g5-multiply-decimals-by-integers",
+ "lines": {
+  "30bc3e2734": "Give the fact: 7 × 5 = 35 is written. Student adds 2 more 7s.",
+  "5c8c39759f": "Prerequisite first: 3,762 is between 3,700 and 3,800. Ask, which is nearer?",
+  "d38dae9b23": "Give the first step: 47 × 6 = 282 is written. Student does 47 × 30, then adds.",
+  "aa490b4cd5": "Prerequisite first: 1 hour = 60 minutes. Then 2 groups of 60.",
+  "961f845c55": "Give the first step: 8 × 3 = 24 is written. Student does 20 × 3 and adds.",
+  "4e2bb9c07f": "Act it out: count 10 tenth counters into a pile, then exchange them for 1 one.",
+  "5c90d70d83": "Point: student points to the tenths column of 0.4 and says the digit.",
+  "e9c6872126": "Prerequisite first: 4 tenths + 4 tenths + 4 tenths. Then say 3 groups of 4 tenths.",
+  "7cc9af5480": "Smaller: 0.6 × 2 first (12 tenths = 1.2). Then 0.6 × 4.",
+  "c67b6b9f76": "Give the first step: 2 ones × 3 = 6 ones is written. Student does the tenths.",
+  "88ea9272a9": "Give the first step: 3 × 3 hundredths = 9 is written. Student does the tenths, then ones.",
+  "76f8f7ad9c": "Fewer: do 0.6 × 7 only. Say 42 tenths first.",
+  "f6a6694aea": "Smaller: 3 km × 3 first. Then 0.3 km × 3. Add them.",
+  "2ed0916b94": "Prerequisite first: 4 × 6 = 24 and 1 hundredth × 6 = 6 hundredths. Then put them together.",
+  "0eb3c12f83": "Fewer: do 21.3 × 4 only. Say 852 tenths first.",
+  "a46012d0af": "Smaller: 0.3 × 2 first (no exchange). Then 0.7 × 2.",
+  "05cce2d1a2": "Give the first step: 3 ones × 3 = 9 ones is written. Student does the tenths.",
+  "76f91e54b0": "Give the first step: 6 × 4 = 24 hundredths, write 4, exchange 2, is written. Student goes on.",
+  "f0c6707958": "Prerequisite first: estimate 3 × 4 = 12. Then ask, is 1,360 near 12?",
+  "e24dcb9152": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "724e479b43": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8209f23f5e": "Fewer: check 0.6 × 7 = 42 only. Say 6 × 7 = 42, so 42 tenths.",
+  "e6399760e2": "Give the first step: 9 × 6 = 54 hundredths, write 4, exchange 5, is written. Student goes on.",
+  "10960a6738": "Give the fact: 52 × 4 = 208 is written. Choice of 2: 20.8 or 208.",
+  "f82a6d17a2": "Give the first step: 4 jars = 13 kg is written. Student adds the 2.5 kg rice."
+ }
+}

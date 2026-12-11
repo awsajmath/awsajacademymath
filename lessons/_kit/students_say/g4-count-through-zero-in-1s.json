@@ -1,0 +1,29 @@
+{
+ "slug": "g4-count-through-zero-in-1s",
+ "scripts": {
+  "bd04c61ee2": "8 is double 4. / So 7 × 8 is / *double* 7 × 4. | 7 × 4 = [28]. / Double 28 is [56]. / 7 × 8 = [56].",
+  "9d81b7312b": "The minute hand / goes once around / in *1 hour*. | 1 hour = [60] minutes.",
+  "0a6de50992": "*Perimeter* is the distance / all the way around. / I add all 4 sides. | 6 + 4 + 6 + 4 / = [20] cm.",
+  "64545b6e82": "I *exchange* 1 ten for 10 ones, / and 1 hundred for 10 tens. | Ones: 15 − 8 = [7]. / 615 − 238 = [377].",
+  "702e1e0d74": "Counting back, / each number is *1 less*. | 5, 4, 3, 2, [1].",
+  "b9689d2b03": "On a number line, / *further left* is less. | [2] is less than 6.",
+  "d32b8bb08d": "1 less than 1 / is *nothing left*. | 1 less than 1 / is [0].",
+  "5fbe66b779": "*Zero* is between / positive and negative numbers. / Never skip 0. | 2, 1, 0, [−1], [−2]. / 1 less than 0 is [−1].",
+  "3e94b8eb6c": "Each jump back / is *1 less*. / After 0 comes −1. | 3, 2, 1, 0, / [−1], [−2], −3.",
+  "92ecb41779": "*Colder* means / count down. / 4 steps down from 2. | 2, 1, 0, −1, [−2]. / The temperature is [−2] °C.",
+  "5d9ab79660": "I count down 1 / at a time. / *Never skip 0*. | 2, 1, [0], / [−1], −2, −3.",
+  "c9bbbd1d5c": "Counting on, / each number is *1 more*. | −4, [−3], / −2, [−1], / 0, [1], 2.",
+  "0c8950fa4b": "I say every number. / *Never skip 0*. | Jack skipped [0]. / 1, 0, −1. / Jack is [false].",
+  "0b15373f5c": "Greater numbers / are at the *top*. / I count one step at a time. | 2, [1], 0, −1, [−2], / −3, −4.",
+  "0a386c3630": "I count back. / After 0 comes *−1*. | 3, 2, 1, [0], / [−1], −2.",
+  "30aea4109e": "Left of 0 / is *negative*. / I count left from 0. | [−1] and [−4].",
+  "5efc8feea4": "The numbers go *down* by 1. / They get less. | −8, −9, / [−10], [−11].",
+  "9815cf3f9b": "1 less than −3 / is −4. / −5 is 5 jumps from 0. | [True], [false], [true].",
+  "8e5c5f4c8e": "I count back. / After 0 comes *−1*. | 1, 0, [−1], / [−2], −3.",
+  "16aa768790": "Counting on, / each number is *1 more*. | −3, [−2], −1, / 0, [1].",
+  "237d2180d1": "Counting on, / each number is *1 more*. | −5, −4, [−3], / −2, [−1], 0.",
+  "6dc94c5a86": "*Colder* means / count down. / 5 steps down from 1. | 1, 0, −1, / −2, −3, [−4]. / It is [−4] °C.",
+  "6e800cbed1": "I count every jump. / *0 is a jump* too. | 4, 3, 2, 1, 0, / −1, [−2]. / I circle [a].",
+  "ab6e0cd030": "She spends more / than she has. / *Negative* means she owes. | 3, 2, 1, 0, / −1, [−2]. / She owes QR [2]."
+ }
+}

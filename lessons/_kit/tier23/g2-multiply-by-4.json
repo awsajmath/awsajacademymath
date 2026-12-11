@@ -1,0 +1,27 @@
+{
+ "slug": "g2-multiply-by-4",
+ "lines": {
+  "b768cf1527": "Prerequisite first: 3 tens + 2 tens = 5 tens. Then 36 + 20.",
+  "af2843a12b": "Smaller: 1 hundred, 1 ten, 2 ones first (112). Then 6 hundreds.",
+  "ea8d5ef6ee": "Fewer: count 50 and 10 first (60). Then count on the 1s.",
+  "60f11b8ed7": "Smaller: count the sides of a square first (4). Then the 8-sided shape.",
+  "a85c3131cd": "Prerequisite first: count 0, 4, 8 together. Then 8, 12 and the next.",
+  "559df80c68": "Smaller: double 3 first (6). Then double 6.",
+  "abdca4a9dd": "Smaller: 2 groups of 4 first. Ask, how many groups? Then the 3 groups.",
+  "363c0245d5": "Prerequisite first: double 3 is 6. Double 6 is 12. Then 3 × 4 = 12.",
+  "981128731c": "Give the first step: 5 × 4 = 20 is written. Student counts on 3 more 4s: 24, 28, 32.",
+  "90d811786d": "Give the first step: double 7 is 14 is written. Student doubles 14.",
+  "2fa9ec6aa5": "Smaller: 3 jumps of 4 first (12). Then 5 jumps.",
+  "5fa78793fb": "Fewer: write only 4 × 10 = 40 first. Then turn the array: 10 × 4.",
+  "aa081fa463": "Give the first step: 5 × 4 = 20 is written. Student counts on 4 more 4s: 24, 28, 32, 36.",
+  "e51ae4cc11": "Prerequisite first: 8 × 4 = 32 is given. Ask, is 32 greater than 29?",
+  "f7be5841e8": "Smaller: 2 boxes of 4 first (8). Then 5 boxes.",
+  "ebe3be4177": "Smaller: 2 towers of 3 first: 3 + 3 = 6. Then 4 towers.",
+  "960c6f4056": "Give the first step: 5 × 4 = 20 is written. Student counts on 2 more 4s: 24, 28.",
+  "e82906d27d": "Smaller: try Ron's way with 2 × 4 first: 2, 4, 8. Then 5 × 4.",
+  "3a262e8d98": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3074a34b32": "Give the first step: double 11 is 22 is written. Student doubles 22.",
+  "d2b27d7d96": "Give the first step: 7 × 4 = 28 is written. Ask, is 28 greater or less than 30?",
+  "a9f3295b91": "Give the first step: double 6 is 12 is written. Student doubles 12."
+ }
+}
