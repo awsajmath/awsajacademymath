@@ -122,8 +122,8 @@ const PAN = process.env.APLUS === '1' ? '.panel' : 'body > .panel'; const ok = (
     await q.waitForFunction(() => document.querySelectorAll('#sheet .spage canvas.sink').length > 1, null, { timeout: 15000 }).catch(() => { });
     const fb = await q.evaluate(() => ({ noHtml: !LESSON.sheetHtml, pages: document.querySelectorAll('#sheet .spage:not(.hpage)').length, html: document.querySelectorAll('#sheet iframe.hframe').length, note: (document.querySelector('#sheet .sheetnote') || {}).textContent || '' }));
     ok(fb.noHtml && fb.pages >= 2 && !fb.html && /PDF only/.test(fb.note), `classic: fallback: the PDF on the Sheet, with a note ${JSON.stringify(fb)}`);
-    await q.keyboard.press('m'); await q.waitForTimeout(200);
-    ok(await q.evaluate(() => !AwsajMagic.mode()), 'classic: fallback: magic pens off');
+    await q.keyboard.press('Shift+M'); await q.waitForTimeout(200);
+    ok(await q.evaluate(() => !AwsajMagic.mode()), 'classic: fallback: Magic answer off (S13: Magic color stays on for pen shapes)');
     await q.keyboard.press('p'); const c = await q.evaluate(() => { const r = document.querySelector('#sheet .spage canvas.sink').getBoundingClientRect(); return [r.left + r.width * .4, r.top + Math.min(r.height, innerHeight - r.top - 120) * .5]; });
     await q.mouse.move(c[0], c[1]); await q.mouse.down(); await q.mouse.move(c[0] + 80, c[1] + 20, { steps: 6 }); await q.mouse.up(); await q.waitForTimeout(200);
     ok(await q.evaluate(() => Object.values(JSON.parse(localStorage.getItem('lesson:' + (LESSON.id || location.pathname) + ':sheet') || '{}')).reduce((a, l) => a + (l || []).length, 0) >= 1), 'classic: fallback: the pen writes on the PDF');
