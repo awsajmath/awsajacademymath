@@ -76,7 +76,7 @@ L = dict(
         dict(stars=2, prompt="Find the area of the triangle.", svg=T(12, 5, 4, "12 cm", "5 cm", side="7 cm", unit=22, fill="p"), work=CALC + SQ(), a="12 × 5 ÷ 2 = 30 square cm"),
         dict(stars=2, prompt="Find the area of the triangle.", svg=T(9, 8, 6, "9 m", "8 m", unit=20, fill="v"), work=CALC + SQ("m"), a="9 × 8 ÷ 2 = 36 square m"),
         dict(stars=2, wide=True, prompt="A triangle has a base of 6 cm and a height of 4 cm. Circle True or False.",
-             work=tf_rows("The area is 24 square cm.", "The area is 12 square cm."), a="False · True"),
+             work=tf_rows("The area is 24 square cm.", "The area is 12 square cm."), a="False; True"),
         dict(stars=3, wide=True, work=True, prompt="A triangle has an area of 24 square cm. The base is 12 cm. Find the height.",
              a="The rectangle is 48 square cm. 12 × 4 = 48, so the height is 4 cm."),
         dict(stars=3, prompt="The height can be outside the triangle. Find the area.",

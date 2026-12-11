@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply decimals by integers",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Multiply_decimals_by_integers-exit-1",
+   "n": 1,
+   "prompt": "Use the column method. Work out 4.3 × 4.",
+   "kind": "text",
+   "answer_line": "4.3 × 4 = ___",
+   "read_aloud": "Say: \"Use the column method. Work out 4.3 × 4.\" Point to the picture.",
+   "ccss": "5.NBT.B.7",
+   "source_lesson": {
+    "title": "Multiply decimals by integers",
+    "url": "lessons/g5-multiply-decimals-by-integers/",
+    "problem": "Exit 1"
+   },
+   "answer": "17.2",
+   "answer_full": "17.2",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 246 154\" width=\"246\" height=\"154\"><rect x=\"8\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"8\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"8\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"54\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"54\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"54\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"146\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"146\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"146\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"192\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"192\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"192\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><text x=\"215.0\" y=\"41.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><circle cx=\"169.0\" cy=\"40.0\" r=\"4.5\" fill=\"#222\"/><text x=\"123.0\" y=\"41.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"215.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"31.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">×</text><line x1=\"8\" y1=\"100\" x2=\"238\" y2=\"100\" stroke=\"#222\" stroke-width=\"3\"/></svg>",
+   "work": "<p class=\"frame\">4.3 × 4 = <span class=\"box\" style=\"min-width:32mm;min-height:14mm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we multiply 4.3 by 4.",
+    "ell": "Read it aloud.",
+    "tier2": "Squared paper allowed. No other help."
+   }
+  },
+  {
+   "id": "G5_Multiply_decimals_by_integers-exit-2",
+   "n": 2,
+   "prompt": "5 × 3 = 15. Use it to work out 0.5 × 3 and 0.05 × 3.",
+   "kind": "text",
+   "answer_line": "0.5 × 3 = ___\n0.05 × 3 = ___",
+   "read_aloud": "Say: \"5 × 3 = 15. Use it to work out 0.5 × 3 and 0.05 × 3.\"",
+   "ccss": "5.NBT.B.7",
+   "source_lesson": {
+    "title": "Multiply decimals by integers",
+    "url": "lessons/g5-multiply-decimals-by-integers/",
+    "problem": "Exit 2"
+   },
+   "answer": "1.5 and 0.15",
+   "answer_full": "1.5 and 0.15",
+   "work": "<p class=\"frame\">0.5 × 3 = <span class=\"box\" style=\"min-width:32mm;min-height:14mm\"></span></p><p class=\"frame\">0.05 × 3 = <span class=\"box\" style=\"min-width:32mm;min-height:14mm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we use 5 × 3 to multiply decimals.",
+    "ell": "Read it aloud: “5 tenths times 3.”",
+    "tier2": "Allow a place value chart."
+   }
+  }
+ ]
+}

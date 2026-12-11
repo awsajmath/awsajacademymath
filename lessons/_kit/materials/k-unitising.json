@@ -33,7 +33,7 @@
     "We Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "... 16 more"
+    "... 13 more"
    ]
   },
   {
@@ -56,7 +56,7 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 16 more"
+    "... 13 more"
    ]
   },
   {
@@ -87,10 +87,9 @@
    "example": "Put play coins in a row: 1 dh, 5 dh, 10 dh.",
    "sources": [
     "We Do (slide 9)",
-    "You Do (slide 18)",
-    "6 · ★★",
     "You Do (slide 21)",
-    "You Do (slide 23)",
+    "You Do (slide 22)",
+    "You Do (slide 24)",
     "Support line (Student sheet note)"
    ]
   },
@@ -178,5 +177,5 @@
   }
  ],
  "support_line": "Dot counters, play dirham coins, a hundred square and a number track on the tables.",
- "problems_scanned": 36
+ "problems_scanned": 33
 }

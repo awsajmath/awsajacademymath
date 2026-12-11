@@ -111,33 +111,51 @@
   },
   {
    "n": 13,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 8,564 ÷ 4?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 2,141 · 2: 1,417 · 3: 127 r 2 · 4: 23,609 · 5: c) 758 ÷ 4 = 189 r 2 · 6: 163 rides (1,136 ÷ 7 = 162 r 2, so 1 more ride)",
-    "mistake": "Writing 162 rides for 6: forgets the last 2 people."
+    "right": "2,141",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 14,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "In 637 ÷ 5, can the remainder be 7?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 2,141 · 2: 1,417 · 3: 127 r 2 · 4: 23,609 · 5: c) 758 ÷ 4 = 189 r 2 · 6: 163 rides (1,136 ÷ 7 = 162 r 2, so 1 more ride)",
-    "mistake": "Writing 126 r 7 for 637 ÷ 5."
+    "right": "1,417",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What do we do with the 5 guests left over?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 1,563 · 2: 44 tables (349 ÷ 8 = 43 r 5, so 1 more table)",
-    "mistake": "Writing 43 tables: leaves 5 guests out."
+    "right": "127 r 2",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "23,609",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "Which division has a remainder of 2?",
+   "look_for": {
+    "right": "c) 758 ÷ 4 = 189 r 2",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
    "say": "Only full boxes count.",
    "ask": "What is 18,451 ÷ 8?",
    "look_for": {
@@ -146,7 +164,34 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "How many rides so all go once?",
+   "look_for": {
+    "right": "163 rides",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "In 637 ÷ 5, can the remainder be 7?",
+   "look_for": {
+    "right": "1: 2,141 · 2: 1,417 · 3: 127 r 2 · 4: 23,609 · 5: c) 758 ÷ 4 = 189 r 2 · 6: 2,306 full boxes · 7: 163 rides",
+    "mistake": "Writing 126 r 7 for 637 ÷ 5."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What do we do with the 5 guests left over?",
+   "look_for": {
+    "right": "1: 1,563 · 2: 44 tables (349 ÷ 8 = 43 r 5, so 1 more table)",
+    "mistake": "Writing 43 tables: leaves 5 guests out."
+   }
+  },
+  {
+   "n": 22,
    "say": "The remainder must be less than the divisor.",
    "ask": "Can another 3 fit in 5?",
    "look_for": {

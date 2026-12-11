@@ -5,6 +5,8 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "base10_rods",
+  "base10_units",
   "number_line",
   "clock",
   "calendar",
@@ -21,17 +23,49 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 240 counters (seconds).",
+   "example": "Take 52 counters (days).",
    "sources": [
     "Warm-up 1",
     "I Do (slide 9)",
-    "We Do (slide 12)",
-    "You Do (slide 17)",
     "You Do (slide 18)",
-    "4 · ★★",
     "5 · ★★★",
     "Exit 2",
-    "... 2 more"
+    "You Do (slide 21)",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make groups of 6 rods (60): each group is 1 hour.",
+   "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 17)",
+    "4 · ★★"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 18 ten rods for 180 minutes.",
+   "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 17)",
+    "4 · ★★"
    ]
   },
   {

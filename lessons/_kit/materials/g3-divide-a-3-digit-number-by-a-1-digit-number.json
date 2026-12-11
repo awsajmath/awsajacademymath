@@ -38,8 +38,8 @@
     "You Do (slide 12)",
     "You Do (slide 13)",
     "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 7 more"
+    "1 · ★",
+    "... 5 more"
    ]
   },
   {
@@ -58,9 +58,11 @@
     "Check 7",
     "We Do (slide 11)",
     "You Do (slide 14)",
+    "You Do (slide 16)",
     "3 · ★",
+    "5 · ★★★",
     "Exit 1",
-    "You Do (slide 19)"
+    "... 1 more"
    ]
   },
   {
@@ -97,8 +99,8 @@
     "You Do (slide 12)",
     "You Do (slide 13)",
     "You Do (slide 15)",
-    "1 · ★",
-    "... 4 more"
+    "You Do (slide 16)",
+    "... 6 more"
    ]
   },
   {
@@ -126,7 +128,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Share them into 5 cups: 73 each.",
+   "example": "Swap a counter for 10 smaller ones when you need to. Share into 5 cups: 73 each.",
    "sources": [
     "You Do (slide 16)",
     "5 · ★★★"

@@ -20,7 +20,7 @@
   {"n": 18, "say": "Change only the tens digit.", "ask": "What is 412 − 10?", "look_for": {"right": "452 · 402", "mistake": "Writing 42 and dropping the 0."}},
   {"n": 19, "say": "Take away 4 tens from the number.", "ask": "What is 463 − 40?", "look_for": {"right": "463 · 463 − 40 = 423", "mistake": "Writes 459: takes away 4 ones, not 4 tens."}},
   {"n": 20, "say": "Look at the tens digit to find what changed.", "ask": "What is the missing number in 487 − ___ = 417?", "look_for": {"right": "295 · 70", "mistake": "Answering 7 instead of 70."}},
-  {"n": 21, "say": "Add 20 first, then take away 40.", "ask": "How many dirhams does Mona have now?", "look_for": {"right": "277 · 277 − 40 = 237 dirhams", "mistake": "Writes 277 dirhams: stops after the first step."}},
+  {"n": 21, "say": "Add 20 first, then take away 40.", "ask": "How many riyals does Mona have now?", "look_for": {"right": "277 · 277 − 40 = 237 riyals", "mistake": "Writes 277 riyals: stops after the first step."}},
   {"n": 22, "say": "Take 7 tens away and look at each digit.", "ask": "What is 694 − 70?", "look_for": {"right": "624 · hundreds and ones", "mistake": "Circling tens as the digit that stays the same."}},
   {"n": 23, "say": "Change only the tens digit each time.", "ask": "What is 742 + 30?", "look_for": {"right": "772 · 722", "mistake": "Writes 1,042 for 742 + 30: adds 3 hundreds, not 3 tens."}},
   {"n": 24, "say": "Count back 3 tens from 282.", "ask": "What is 282 − 30?", "look_for": {"right": "252", "mistake": "Circles 279: counts back 3 ones, not 3 tens."}}

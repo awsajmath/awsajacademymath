@@ -34,9 +34,9 @@
     "We Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 12)",
-    "1 · ★",
-    "2 · ★★",
-    "... 8 more"
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "... 11 more"
    ]
   },
   {
@@ -69,12 +69,12 @@
     "I Do (slide 7)",
     "I Do (slide 8)",
     "We Do (slide 9)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
     "1 · ★",
     "2 · ★★",
     "Exit 1",
-    "You Do (slide 16)",
-    "You Do (slide 18)",
-    "... 1 more"
+    "... 3 more"
    ]
   },
   {
@@ -90,6 +90,7 @@
    "example": "Split a hundred square into 20 parts of 5 squares.",
    "sources": [
     "We Do (slide 11)",
+    "You Do (slide 15)",
     "3 · ★★★"
    ]
   },
@@ -220,5 +221,5 @@
   }
  ],
  "support_line": "Hundred squares, 100% bars, a multiplication chart (find × what = 100), the × arrow picture on the board.",
- "problems_scanned": 33
+ "problems_scanned": 34
 }

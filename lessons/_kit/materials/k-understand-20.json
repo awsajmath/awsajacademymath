@@ -33,10 +33,10 @@
     "Warm-up 3",
     "Warm-up 4",
     "Check 5",
-    "Check 7",
+    "Check 6",
     "I Do (slide 7)",
     "I Do (slide 8)",
-    "... 9 more"
+    "... 10 more"
    ]
   },
   {
@@ -120,14 +120,14 @@
    "example": "Put 19 counters on 2 ten frames.",
    "sources": [
     "Check 5",
-    "Check 7",
+    "Check 6",
     "I Do (slide 7)",
     "I Do (slide 8)",
     "We Do (slide 9)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "2 · ★",
-    "Exit 1",
-    "... 6 more"
+    "... 7 more"
    ]
   },
   {
@@ -228,5 +228,5 @@
   }
  ],
  "support_line": "Two ten frames, counters, ten rods and cubes, a bead string and a number track to 20.",
- "problems_scanned": 36
+ "problems_scanned": 37
 }

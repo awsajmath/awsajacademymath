@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Pie charts with percentages",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Pie_charts_with_percentages-exit-1",
+   "n": 1,
+   "prompt": "200 children chose an activity. Football is 20%. Find how many chose football.",
+   "kind": "number",
+   "answer_line": "___ children",
+   "read_aloud": "Say: \"200 children chose an activity. Football is 20%. Find how many chose football.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Pie charts with percentages",
+    "url": "lessons/g5-pie-charts-with-percentages/",
+    "problem": "Exit 1"
+   },
+   "answer": "40",
+   "answer_full": "40",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> children</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find a part.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Pie_charts_with_percentages-exit-2",
+   "n": 2,
+   "prompt": "A 10% part is worth 12. Find the total.",
+   "kind": "number",
+   "answer_line": "Total = ___",
+   "read_aloud": "Say: \"A 10% part is worth 12. Find the total.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Pie charts with percentages",
+    "url": "lessons/g5-pie-charts-with-percentages/",
+    "problem": "Exit 2"
+   },
+   "answer": "120",
+   "answer_full": "120",
+   "work": "<p class=\"frame\">Total = <span class=\"box\"></span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we find the total.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

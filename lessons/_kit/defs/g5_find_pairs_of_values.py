@@ -90,7 +90,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="a + b = 8. Find every pair in order.", svg=ptab("a", "b", list(range(9)), ["?"] * 9, cw=66), work="",
              a="8, 7, 6, 5, 4, 3, 2, 1, 0"),
-        dict(wide=True, prompt="ab = 24. Write 3 pairs.", work=P2("{B} × {B}", "{B} × {B}", "{B} × {B}"), a="e.g. 1 × 24, 2 × 12, 3 × 8, 4 × 6"),
+        dict(wide=True, prompt="ab = 24. Write 3 pairs.", work=P2("{B} × {B}", "{B} × {B}", "{B} × {B}"), a="e.g. 1 × 24, 2 × 12, 3 × 8, 4 × 6 (more than one answer)"),
     ],
 )
 L["student_intro"] = "In this lesson we will find pairs of values. We fix one number, then work out the other."

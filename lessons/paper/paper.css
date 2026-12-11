@@ -114,3 +114,7 @@
 /* a lesson-data fraction in a question's words or answer line: <span class="sfrac"><span class="fn">1</span><span class="fd">2</span></span>
    (5 Dec: the slides had no rule for it, so 1/2 showed as 12; the printed paper has its own, in paper.js PRINT_CSS) */
 .sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:3px solid currentColor}
+
+/* M13 (Tim, 10 Dec, option B): a sequence with a missing number keeps its answer box in the missing place, on one line
+   with the numbers (paper.js seqSplit, seqFact): the run of numbers and boxes never wraps */
+.pp-seq{display:inline-block;white-space:nowrap}.pp-seq .pp-box{margin:0 4px}

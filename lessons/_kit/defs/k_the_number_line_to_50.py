@@ -85,9 +85,9 @@ L = dict(
              work=yes_no() + fr("It goes up in {S}."), a="No. 10 is on the next mark, so it goes up in 10s."),
     ],
     exit=[
-        dict(wide=True, prompt="Complete the number line: 30, 31, ___, ___, ___, 35.", svg=nl(30, 35, 5, labels=[30, 31, 35], boxes=(32, 33, 34), W=560, fs=26),
+        dict(wide=True, prompt="Complete the number line from 30 to 35. Write the missing numbers.", svg=nl(30, 35, 5, labels=[30, 31, 35], boxes=(32, 33, 34), W=560, fs=26),
              work="", a="32, 33, 34"),
-        dict(wide=True, prompt="A number line goes 0, 10, ___, ___, 40, 50. Fill the gaps. What does it go up in?",
+        dict(wide=True, prompt="Fill the gaps on the number line. What does it go up in?",
              svg=nl(0, 50, 5, labels=[0, 10, 40, 50], boxes=(20, 30), W=560, fs=26), work=fr("It goes up in {S}."), a="20, 30. It goes up in 10s."),
     ],
 )

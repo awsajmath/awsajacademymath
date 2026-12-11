@@ -26,6 +26,7 @@
    "used_in": "lesson",
    "example": "Show 10² with a hundred flat: 100.",
    "sources": [
+    "You Do (slide 20)",
     "7 · ★★★"
    ]
   },
@@ -41,6 +42,7 @@
    "used_in": "lesson",
    "example": "Show 10³ with a thousand cube (10 flats): 1,000.",
    "sources": [
+    "You Do (slide 20)",
     "7 · ★★★"
    ]
   },
@@ -61,10 +63,10 @@
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 11)",
-    "3 · ★",
-    "4 · ★★",
-    "5 · ★★",
-    "... 3 more"
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "You Do (slide 18)",
+    "... 7 more"
    ]
   },
   {
@@ -79,6 +81,7 @@
    "used_in": "lesson",
    "example": "Make 10 rows of 10 (a hundred square): 100.",
    "sources": [
+    "You Do (slide 15)",
     "2 · ★"
    ]
   },
@@ -115,9 +118,9 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "1 · ★",
-    "2 · ★",
-    "... 2 more"
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 5 more"
    ]
   },
   {
@@ -130,8 +133,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Interlocking cubes, counters, squared paper, multiplication chart, array and volume tools.",
+   "example": "Draw each square on squared paper, a 10 by 10 square plus a border: 121, 144, 169, 196.",
    "sources": [
+    "You Do (slide 23)",
     "Support line (Student sheet note)"
    ]
   },
@@ -160,6 +164,11 @@
    "item": "Student sheet",
    "file": "lessons/g5-square-and-cube-numbers/sheet.pdf",
    "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-square-and-cube-numbers/extra.pdf",
+   "amount": "1 per student who needs it"
   }
  ],
  "screen_tools": [
@@ -177,5 +186,5 @@
   }
  ],
  "support_line": "Interlocking cubes, counters, squared paper, multiplication chart, array and volume tools.",
- "problems_scanned": 39
+ "problems_scanned": 38
 }

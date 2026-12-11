@@ -21,5 +21,5 @@
   {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is 120 ÷ 3?", "look_for": {"right": "1: 8. 80. · 2: 40. 12 tens ÷ 3 = 4 tens.", "mistake": "Writes 4 for 2: copies 12 ÷ 3 and forgets the tens."}},
   {"n": 20, "say": "4 × 80 is 10 times 4 × 8.", "ask": "Which is 4 × 80?", "look_for": {"right": "c) 320", "mistake": "Circles a) 32: copies 4 × 8 and forgets the tens."}},
   {"n": 21, "say": "Think of the times fact that makes 21.", "ask": "What number times 3 makes 210?", "look_for": {"right": "70. 40.", "mistake": "Writes 7: uses 3 × 7 = 21 and forgets the tens."}},
-  {"n": 22, "say": "Find the cost of 4 boxes first, then the change.", "ask": "How much change does he get?", "look_for": {"right": "4 × 30 = 120 dirhams; 200 − 120 = 80 dirhams change", "mistake": "Writes 120: finds the cost but not the change."}}
+  {"n": 22, "say": "Find the cost of 4 boxes first, then the change.", "ask": "How much change does he get?", "look_for": {"right": "4 × 30 = 120 riyals; 200 − 120 = 80 riyals change", "mistake": "Writes 120: finds the cost but not the change."}}
  ]}

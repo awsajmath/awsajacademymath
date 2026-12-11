@@ -24,7 +24,7 @@ L = dict(
     # warm-up: L["warm4"] at the end of the file (yb24 upgrade; the old US-coin warm rows are gone)
     prereq=[
         dict(q=f'<p class="big">12 tens − 4 tens = {SBOX} tens</p>', a="8 tens", slide="12 tens − 4 tens = ___ tens"),
-        dict(q=f'Count back in tens.<p class="big">150, 140, 130,</p><p class="big">{SBOX}</p>', a="120", slide="Count back in tens: 150, 140, 130, ___"),
+        dict(q=f'Count back in tens.<p class="big">150, 140, 130, {SBOX}</p>', a="120", slide="Count back in tens: 150, 140, 130, ___"),
         dict(q=f'<p class="big">372 − 145 = {SBOX}</p>', a="227", slide="372 − 145 = ___", calc=False),
     ],
     intro=dict(
