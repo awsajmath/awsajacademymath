@@ -56,6 +56,8 @@ def plain(s):
     s = re.sub(r"<[^>]+>", " ", s)
     s = H.unescape(s)
     s = "\n".join(re.sub(r"[ \t]+", " ", ln).strip() for ln in s.split("\n"))
+    # no space between an answer box and the comma or mark after it ("35, [box], 45", not "35, [box] , 45"; M13, Tim 10 Dec)
+    s = re.sub(r"(\u27e7|_{3,}) +(?=[,.;:?!])", r"\1", s)
     return re.sub(r"\n+", "\n", s).strip()
 
 # ---------- joined answer boxes on the slides (Tim, 4 Dec; DESIGN_RULES section 1, Option 2): the same boxes as the
