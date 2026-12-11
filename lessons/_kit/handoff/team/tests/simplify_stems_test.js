@@ -49,14 +49,15 @@ const meets = (a, b) => a && b && a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.
       if (g.grid) { ok(!g.layer, `${tag} s${s}: no stems on a grid slide`); continue; }
       if (!g.area) continue;
       checked++;
-      ok(g.layer && g.ican && g.say, `${tag} s${s}: I can and Say it shown`);
+      // Students say (Tim, 11 Dec): the strip shows only when the problem has an ELL sentence; no general stem
+      ok(g.layer && g.ican && (g.say || !n), `${tag} s${s}: I can and Students say shown`);
       ok(g.icanT === g.titleIcan && g.icanT.length > 3, `${tag} s${s}: the lesson's objective as I can (${g.icanT})`);
-      ok(/I know\s*because\s*\./.test(g.sayT.replace(/\s+/g, ' ')), `${tag} s${s}: general stem (${g.sayT})`);
+      ok(!/I know\s*because\s*\./.test(g.sayT.replace(/\s+/g, " ")), `${tag} s${s}: no general stem (${g.sayT})`);
       ok(!g.bar || g.ican.y >= g.bar.y + g.bar.h - 1, `${tag} s${s}: I can under the title bar`);
-      ok(g.say.y + g.say.h <= 900 && g.ican.y >= 0, `${tag} s${s}: inside the slide`);
-      ok(g.area.y >= g.ican.y + g.ican.h - 1 && g.area.y + g.area.h <= g.say.y + 1, `${tag} s${s}: the fill area leaves their room ${JSON.stringify([g.area, g.ican, g.say])}`);
+      ok((!g.say || g.say.y + g.say.h <= 900) && g.ican.y >= 0, `${tag} s${s}: inside the slide`);
+      ok(g.area.y >= g.ican.y + g.ican.h - 1 && g.area.y + g.area.h <= (g.say ? g.say.y : 900 - 14 - 74) + 1, `${tag} s${s}: the fill area leaves their room ${JSON.stringify([g.area, g.ican, g.say])}`);
       if (g.ink) {
-        ok(!meets(g.ink, g.say) && !meets(g.ink, g.ican), `${tag} s${s}: the problem does not touch the stems`);
+        ok(!(g.say && meets(g.ink, g.say)) && !meets(g.ink, g.ican), `${tag} s${s}: the problem does not touch the stems`);
         const cx = g.ink.x + g.ink.w / 2, ax = g.area.x + g.area.w / 2;
         ok(g.list || Math.abs(cx - ax) < g.area.w * 0.12, `${tag} s${s}: the problem is centered (${Math.round(cx)} vs ${Math.round(ax)})`);
         ok(g.ink.w >= g.area.w * 0.5 || g.ink.h >= g.area.h * 0.5, `${tag} s${s}: the problem fills the area (${Math.round(g.ink.w)}x${Math.round(g.ink.h)} of ${Math.round(g.area.w)}x${Math.round(g.area.h)})`);

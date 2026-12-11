@@ -1,8 +1,12 @@
 /* Stems on the slide (Tim, 4 Dec, Simplify item 9; mockup handoff/simplify/09-stems.png).
    - "I can" under the slide title: the lesson's objective (its studentIntro "In this lesson we will ..."; else the Title
      slide's "I can"), small, the same place and style in every grade.
-   - "Say it" strip at the bottom: the general stem "I know ___ because ___." and this problem's stem from the Guide's
-     ELL access box (the quoted frame with a blank, e.g. “The tens digit goes up by ___.”).
+   - "Students say" strip at the bottom (Tim, 11 Dec; mockups /mnt/project-files/d0/mockups/students-say-*.png): this
+     problem's sentence from the Guide's ELL access box, numbers bold blue. Before Show answer its answers are blue blanks;
+     after Show answer they fill in (bold blue) and the class echoes the whole sentence. In the sentence an answer is
+     written in square brackets: “I know 9 − 4 = [5], so 19 − 4 = [15].” An old frame's ___ stays a blank; an old full
+     sentence (no blank, no [answer]) gives the answer away, so it shows only after Show answer. No general stem.
+     In the PDF view the same sentence is a blue "Students say" card in the Guide panel (guide3.js).
    Both sit in one layer over the slide (#stemLayer, no taps: the pens draw through it). The slide's fill area
    (player.js fillSlide) is told to leave their room (CSS variables on the section), so the problem still fills, large
    and centered, the rest of the slide. Grid slides (warm-up, check and exit boxes) keep their whole space: no stems.
@@ -34,7 +38,6 @@
   const CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   // ___ (any run of 2+ underscores) -> a blank to say aloud
-  const blanks = s => esc(s).replace(/_{2,}/g, '<span class="st-blank"></span>');
   const GEN = 'I know ___ because ___.';
   const GEO = { gap: 8, ican: 46, sayH: 74, sayB: 14 };      // slide px (1600 x 900)
 
@@ -59,11 +62,27 @@
       let n = h.tagName === 'H4' || h.tagName === 'H5' ? h.nextElementSibling : h.parentElement;
       for (let k = 0; n && k < 3 && !/^H[45]$/.test(n.tagName); k++, n = n.nextElementSibling) out.push(n.textContent);
     });
-    const txt = out.join(' ');
-    const quotes = [...txt.matchAll(/[“"]([^”"]{3,120})[”"]/g)].map(m => m[1].trim());
-    const q = quotes.find(x => /_{2,}/.test(x)) || '';          // a frame with a blank only: a full sentence can give the answer away
-    return q && q.replace(/\s+/g, ' ') !== GEN ? q : '';
+    return sayOf(out.join(' '));
   }
+  // the Students say sentence in an ELL line: the first quote with a blank or an [answer], else the first quote
+  function sayOf(txt) {
+    const quotes = [...String(txt || '').matchAll(/[“"]([^”"]{3,160})[”"]/g)].map(m => m[1].trim().replace(/\s+/g, ' ')).filter(q => q !== GEN);
+    return quotes.find(x => /_{2,}|\[[^\]]+\]/.test(x)) || quotes[0] || '';
+  }
+  // the sentence as HTML: numbers bold blue; [answer] a blank until shown; ___ a blank. '' when there is nothing to show yet
+  // (a full sentence with no blank and no [answer] waits for Show answer: it would give the answer away)
+  function sayHtml(q, shown) {
+    if (!q) return '';
+    if (!shown && !/_{2,}|\[[^\]]+\]/.test(q)) return '';
+    const num = t => esc(t).replace(/\d+(?:[.,]\d+)*/g, n => `<span class="st-n">${n}</span>`);
+    return q.split(/(\[[^\]]+\]|_{2,})/).map(part => {
+      if (/^_{2,}$/.test(part)) return '<span class="st-blank"></span>';
+      const m = part.match(/^\[([^\]]+)\]$/);
+      if (m) return shown ? `<span class="st-n st-ans">${esc(m[1])}</span>` : '<span class="st-blank"></span>';
+      return num(part);
+    }).join('');
+  }
+  const ansShown = () => { try { const A = P && P.answer; return !!(A && A.has && A.has() && A.shown()); } catch (e) { return false; } };
 
   let layer, P;
   const cur = () => { try { return P.nav.cur(); } catch (e) { return 0; } };
@@ -103,20 +122,26 @@
     // set it again from the bar as drawn and fill the slide again, so the content starts below the line
     if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-top') !== topFor(bb)) { sec.style.setProperty('--st-top', topFor(bb)); try { P.show(cur()); } catch (e) { } }
     const side = sec.querySelector(':scope > .badge.pb') ? 110 : 50;
-    const ic = ican(), st = ellStem(cur(), P.pick ? P.pick() : -1);
+    const ic = ican(), st = ellStem(cur(), P.pick ? P.pick() : -1), sh = sayHtml(st, ansShown());
     layer.hidden = false;
     layer.innerHTML = (ic && icanOn ? `<div class="st-ican" style="top:${bb + GEO.gap}px;left:${side}px;right:50px;height:${GEO.ican}px"><b>I can</b><span>${esc(ic)}</span></div>` : '') +
-      (sayOn ? `<div class="st-say" style="bottom:${GEO.sayB}px;left:50px;right:50px;height:${GEO.sayH}px"><b>Say it</b><span class="st-gen">${blanks(GEN)}</span>` +
-      (st ? `<span class="st-own">${blanks(st)}</span>` : '') + '</div>' : '');
+      (sayOn && sh ? `<div class="st-say" style="bottom:${sayBottom(sec)}px;left:50px;right:50px;height:${GEO.sayH}px"><b>Students say</b><span class="st-own">${sh}</span></div>` : '');
+  }
+  // the green answer banner (Show answer) sits at the foot of the slide: the strip then goes just above it
+  function sayBottom(sec) {
+    const a = ansShown() && sec && [...sec.querySelectorAll('.answer')].find(e => !e.hidden && e.offsetHeight);
+    if (!a) return GEO.sayB;
+    const st = document.getElementById('stage').getBoundingClientRect(), k = st.width / 1600 || 1, r = a.getBoundingClientRect();
+    return Math.max(GEO.sayB, Math.round(900 - (r.top - st.top) / k + 8));
   }
   function refill() { reserve(); try { P.show(cur()); } catch (e) { } draw(); }
   function set(which, v) {
     if (which === 'ican') { icanOn = !!v; lsSet(LSI, icanOn ? 'on' : 'off'); } else { sayOn = !!v; lsSet(LSS, sayOn ? 'on' : 'off'); }
     on = icanOn || sayOn;
     root.classList.toggle('stems', on); refill();
-    if (P && P.nav) P.nav.toast(which === 'ican' ? (icanOn ? '"I can" is on the slides.' : '"I can" is off.') : (sayOn ? '"Say it" is on the slides.' : '"Say it" is off.'));
+    if (P && P.nav) P.nav.toast(which === 'ican' ? (icanOn ? '"I can" is on the slides.' : '"I can" is off.') : (sayOn ? '"Students say" is on the slides.' : '"Students say" is off.'));
   }
-  Object.assign(S, { set, toggleIcan: () => set('ican', !icanOn), toggleSay: () => set('say', !sayOn), draw });
+  Object.assign(S, { set, toggleIcan: () => set('ican', !icanOn), toggleSay: () => set('say', !sayOn), draw, sayOf, sayHtml, ansShown });
 
   let tries = 0;
   (function wait() {
@@ -135,7 +160,7 @@
     // More > Stems (simplebar.js)
     const add = () => { if (!window.AwsajBar) return;
       window.AwsajBar.add({ id: 'ican', g: 'Lesson', label: '"I can" line', ic: 'notepad-text', title: '"I can" under the slide title: show or hide', run: () => S.toggleIcan(), active: () => icanOn, avail: () => true });
-      window.AwsajBar.add({ id: 'sayit', g: 'Lesson', label: '"Say it" strip', ic: 'message-square', title: '"Say it" sentence stems at the bottom of the slide: show or hide', run: () => S.toggleSay(), active: () => sayOn, avail: () => true }); };
+      window.AwsajBar.add({ id: 'sayit', g: 'Lesson', label: '"Students say" strip', ic: 'message-square', title: '"Students say" sentence at the bottom of the slide: show or hide', run: () => S.toggleSay(), active: () => sayOn, avail: () => true }); };
     if (window.AwsajBar) add(); else setTimeout(add, 1500);
   })();
 })();

@@ -162,3 +162,10 @@ html.aplus[data-theme=dark] #guide .g3cvfb{background:#1b2433;color:#a5d6a7;bord
 .g3fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;font-size:.9em;margin:0 .12em}
 .g3fr .g3fn{border-bottom:2px solid currentColor;padding:0 .1em}
 .g3fr .g3fd{padding:0 .1em}
+
+/* Students say (Tim, 11 Dec): the ELL sentence in the PDF view, under Look for; numbers bold blue, answers after Show answer */
+#guide .g3-ss{border-color:#1565C0;background:#E3F0FD}#guide .g3-ss .g3k{background:#1565C0}
+#guide .g3-ss p{font-size:21px;font-weight:600;color:#0D2A4A;margin:4px 0 0}
+#guide .g3-ss .st-n{color:#1565C0;font-weight:800}
+#guide .g3-ss .st-blank{display:inline-block;width:2.4em;border-bottom:3px solid #1565C0;margin:0 .15em;vertical-align:-.1em}
+#guide .g3-ss small{display:block;font-size:14px;color:#3b5578;margin-top:4px}
