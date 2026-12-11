@@ -20,6 +20,8 @@
 #navbar .nb-res:hover{background:#eef4fc}#navbar .nb-res.on{background:#1f4e8c;color:#fff;border-color:#fff}
 @media (max-width:1100px){#navbar .nb-res .rl{display:none}#navbar .nb-res{padding:0 12px}}
 #navbar .nb-res ~ .nb-print,#navbar .nb-res ~ #stChip{margin-left:0}
+html.aplus #aphdr #apRes{color:#1f4e8c;border-color:#1f4e8c}html.aplus #aphdr #apRes.on{background:#1f4e8c;color:#fff}html.aplus[data-theme=dark] #aphdr #apRes{color:#a9c8ff;border-color:#a9c8ff}html.aplus[data-theme=dark] #aphdr #apRes.on{background:#a9c8ff;color:#0B0F13}
+@media (max-width:1240px){html.aplus #aphdr #apRes .bl{display:none}}
 #navResBox{position:fixed;top:62px;right:16px;width:min(520px,calc(100vw - 24px));max-height:calc(100vh - 150px);overflow:auto;z-index:9700;
  background:#fff;border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none;font:16px Lexend,'Segoe UI',sans-serif;color:#1a1614}
 #navResBox.open{display:block}
@@ -66,10 +68,10 @@
     if (data) return Promise.resolve(data);
     return fetch(DIR + 'res/' + encodeURIComponent(slug) + '.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => (data = d));
   }
-  function close() { if (box) box.classList.remove('open'); if (btn) btn.classList.remove('on'); }
+  function close() { if (box) box.classList.remove('open'); document.querySelectorAll('.res-btn').forEach(b => b.classList.remove('on')); }
   function open() {
     box.innerHTML = `<div class="rh">${LU('paperclip')} Resources for this lesson<button type="button" class="rx" aria-label="Close">✕</button></div><div class="rb"><div class="rsub">Loading…</div></div>`;
-    box.classList.add('open'); btn.classList.add('on');
+    box.classList.add('open'); document.querySelectorAll('.res-btn').forEach(b => b.classList.add('on'));
     box.querySelector('.rx').onclick = close;
     load().then(d => {
       const b = box.querySelector('.rb'); if (!b) return;
@@ -77,21 +79,40 @@
       const w = b.querySelector('[data-ws]'); if (w) w.onclick = () => b.querySelector('.rws').classList.toggle('on');
     });
   }
-  function init() {
-    const pr = $('navPrint'); if (!pr || $('navRes') || !slug) return;
-    const st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
-    pr.insertAdjacentHTML('beforebegin', `<button id="navRes" class="nb nb-res" title="Resources: White Rose files, pre-teach, Twinkl, MW4K, IXL, PD videos" aria-haspopup="true"><span class="ni">${LU('paperclip')}</span><span class="rl">Resources</span></button>`);
-    document.body.insertAdjacentHTML('beforeend', '<div id="navResBox" class="navpop" role="dialog" aria-label="Resources"></div>');
-    btn = $('navRes'); box = $('navResBox');
-    btn.onclick = e => { e.stopPropagation(); if (box.classList.contains('open')) close(); else { if (window.AwsajNav && window.AwsajNav.closeAll) window.AwsajNav.closeAll(); open(); } };
-    pr.addEventListener('click', close);
-    const toc = $('navToc'); if (toc) toc.addEventListener('click', close);
-    document.addEventListener('pointerdown', e => { if (box.classList.contains('open') && !box.contains(e.target) && !btn.contains(e.target)) close(); }, true);
-    window.addEventListener('keydown', e => {
-      const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
-      if (e.key === 'Escape' && box.classList.contains('open')) { e.stopImmediatePropagation(); close(); }
-    }, true);
+  let bound = false;
+  function toggle(e) { e.stopPropagation(); if (box.classList.contains('open')) close(); else { if (window.AwsajNav && window.AwsajNav.closeAll) window.AwsajNav.closeAll(); open(); } }
+  // a Resources button next to each Print: the classic top bar (#navPrint) and the A+ header (#apHdrPrint, aplus.js,
+  // which is built a moment later, so this looks again for a few seconds)
+  function place() {
+    if (!slug) return true;
+    if (!bound) {
+      const st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
+      document.body.insertAdjacentHTML('beforeend', '<div id="navResBox" class="navpop" role="dialog" aria-label="Resources"></div>');
+      box = $('navResBox'); bound = true;
+      document.addEventListener('pointerdown', e => { if (box.classList.contains('open') && !box.contains(e.target) && !e.target.closest('.res-btn')) close(); }, true);
+      window.addEventListener('keydown', e => {
+        const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+        if (e.key === 'Escape' && box.classList.contains('open')) { e.stopImmediatePropagation(); close(); }
+      }, true);
+    }
+    const tip = 'Resources: White Rose files, pre-teach, Twinkl, MW4K, IXL, PD videos';
+    const np = $('navPrint');
+    if (np && !$('navRes')) {
+      np.insertAdjacentHTML('beforebegin', `<button id="navRes" class="nb nb-res res-btn" title="${tip}" aria-haspopup="true"><span class="ni">${LU('paperclip')}</span><span class="rl">Resources</span></button>`);
+      $('navRes').onclick = toggle; np.addEventListener('click', close); const toc = $('navToc'); if (toc) toc.addEventListener('click', close);
+    }
+    const ap = $('apHdrPrint');
+    if (ap && !$('apRes')) {
+      ap.insertAdjacentHTML('beforebegin', `<button id="apRes" class="ap-btn res-btn" title="${tip}" aria-haspopup="true">${LU('paperclip')}<span class="bl">Resources</span></button>`);
+      $('apRes').onclick = toggle; ap.addEventListener('click', close);
+    }
+    btn = document.querySelector('.res-btn:not([hidden])');
+    return !!ap;
   }
-  window.AwsajRes = { open: () => { init(); if (box) open(); }, close, html };
+  function init() {
+    let n = 0; if (place()) return;
+    const t = setInterval(() => { if (place() || ++n > 30) clearInterval(t); }, 300);
+  }
+  window.AwsajRes = { open: () => { place(); if (box) open(); }, close, html };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
