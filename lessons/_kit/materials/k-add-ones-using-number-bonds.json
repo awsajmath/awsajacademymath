@@ -30,8 +30,8 @@
     "Check 5",
     "Check 6",
     "We Do (slide 9)",
-    "You Do (slide 16)",
-    "4 · ★★",
+    "You Do (slide 15)",
+    "3 · ★★",
     "... 1 more"
    ]
   },
@@ -51,6 +51,7 @@
     "We Do (slide 11)",
     "You Do (slide 14)",
     "2 · ★",
+    "You Do (slide 18)",
     "Support line (Student sheet note)"
    ]
   },
@@ -87,7 +88,8 @@
     "I Do (slide 8)",
     "We Do (slide 11)",
     "You Do (slide 14)",
-    "2 · ★"
+    "2 · ★",
+    "You Do (slide 18)"
    ]
   },
   {
@@ -109,7 +111,7 @@
     "We Do (slide 12)",
     "You Do (slide 13)",
     "1 · ★",
-    "You Do (slide 21)",
+    "You Do (slide 25)",
     "... 1 more"
    ]
   },
@@ -127,8 +129,8 @@
    "sources": [
     "Check 6",
     "We Do (slide 9)",
-    "You Do (slide 16)",
-    "4 · ★★",
+    "You Do (slide 15)",
+    "3 · ★★",
     "Support line (Student sheet note)"
    ]
   }
@@ -169,5 +171,5 @@
   }
  ],
  "support_line": "2 ten frames, red and yellow counters, tens rods and cubes, a part-whole mat.",
- "problems_scanned": 37
+ "problems_scanned": 35
 }

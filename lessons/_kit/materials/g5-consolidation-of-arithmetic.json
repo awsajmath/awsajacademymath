@@ -29,10 +29,12 @@
     "Check 6",
     "I Do (slide 8)",
     "We Do (slide 11)",
+    "You Do (slide 15)",
+    "You Do (slide 17)",
+    "You Do (slide 20)",
+    "You Do (slide 21)",
     "2 · ★",
-    "4 · ★★",
-    "7 · ★★",
-    "8 · ★★"
+    "... 3 more"
    ]
   },
   {
@@ -53,9 +55,9 @@
     "I Do (slide 7)",
     "We Do (slide 10)",
     "We Do (slide 12)",
-    "1 · ★",
-    "3 · ★",
-    "... 3 more"
+    "You Do (slide 14)",
+    "You Do (slide 16)",
+    "... 7 more"
    ]
   },
   {
@@ -101,6 +103,7 @@
    "example": "Take a fraction strip of 4 parts.",
    "sources": [
     "Warm-up 4",
+    "You Do (slide 18)",
     "5 · ★★"
    ]
   },

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Translations",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Translations-exit-1",
+   "n": 1,
+   "prompt": "(1, 4) is translated 3 squares right and 6 squares down. Write the new coordinates.",
+   "kind": "text",
+   "answer_line": "( ___ , ___ )",
+   "read_aloud": "Say: \"(1, 4) is translated 3 squares right and 6 squares down. Write the new coordinates.\"",
+   "ccss": "5.G.A.1",
+   "source_lesson": {
+    "title": "Translations",
+    "url": "lessons/g5-translations/",
+    "problem": "Exit 1"
+   },
+   "answer": "(4, −2)",
+   "answer_full": "(4, −2)",
+   "work": "<p class=\"frame\">(<span class=\"box\"></span>, <span class=\"box\"></span>)</p>",
+   "teacher": {
+    "introduce": "In this problem we translate a point.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G5_Translations-exit-2",
+   "n": 2,
+   "prompt": "Complete the translation from (−1, 2) to (3, −1).",
+   "kind": "text",
+   "answer_line": "___ squares right and ___ squares down",
+   "read_aloud": "Say: \"Complete the translation from (−1, 2) to (3, −1).\"",
+   "ccss": "5.G.A.1",
+   "source_lesson": {
+    "title": "Translations",
+    "url": "lessons/g5-translations/",
+    "problem": "Exit 2"
+   },
+   "answer": "4 squares right and 3 squares down",
+   "answer_full": "4 squares right and 3 squares down",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> squares right and <span class=\"box\"></span> squares down</p>",
+   "teacher": {
+    "introduce": "In this problem we describe a move.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -111,33 +111,15 @@
   },
   {
    "n": 13,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 800 ÷ 4?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 200; 10; 210 · 2: 700 ÷ 7 = 100; 252 ÷ 7 = 36; 136 · 3: QR 120; QR 600",
-    "mistake": "Writes QR 24 for 3: divides 120 by 5 and does not multiply."
+    "right": "200",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 14,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What does 1 football cost?",
-   "look_for": {
-    "right": "1: 200; 10; 210 · 2: 700 ÷ 7 = 100; 252 ÷ 7 = 36; 136 · 3: QR 120; QR 600",
-    "mistake": "Writing 1,036 for 2: writes 100 and 36 side by side."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 68 ÷ 4?",
-   "look_for": {
-    "right": "200; 17; 217",
-    "mistake": "Writing 2,017: writes 200 and 17 side by side."
-   }
-  },
-  {
-   "n": 16,
    "say": "Split 636 into 600 and 36.",
    "ask": "What is 36 ÷ 6?",
    "look_for": {
@@ -146,7 +128,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 15,
    "say": "Divide by 2, then by 3.",
    "ask": "What is 480 ÷ 2?",
    "look_for": {
@@ -155,7 +137,43 @@
    }
   },
   {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "700 ÷ 7 = 100",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "How much do the 5 footballs cost?",
+   "look_for": {
+    "right": "QR 120",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
    "n": 18,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What does 1 football cost?",
+   "look_for": {
+    "right": "1: 200 · 2: 100 · 3: 240 · 4: 700 ÷ 7 = 100 · 5: QR 120",
+    "mistake": "Writing 1,036 for 2: writes 100 and 36 side by side."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 68 ÷ 4?",
+   "look_for": {
+    "right": "200; 17; 217",
+    "mistake": "Writing 2,017: writes 200 and 17 side by side."
+   }
+  },
+  {
+   "n": 20,
    "say": "Check each one by multiplying back.",
    "ask": "What is 60 × 80?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Only full boxes count.",
    "ask": "What is left after 42 boxes?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Check Amir's division and think about every person.",
    "ask": "What is 22 × 24?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Divide 768 by 24.",
    "ask": "What is 24 × 30?",
    "look_for": {

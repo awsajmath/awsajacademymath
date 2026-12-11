@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare and order any integers",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Compare_and_order_any_integers-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "3,218,000 ___ 3,281,000",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "5.NBT.A.1, 4.NBT.A.2",
+   "source_lesson": {
+    "title": "Compare and order any integers",
+    "url": "lessons/g5-compare-and-order-any-integers/",
+    "problem": "Exit 1"
+   },
+   "answer": "<",
+   "answer_full": "<",
+   "work": "<p class=\"big\">3,218,000 <span class=\"box sm\"></span> 3,281,000</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 7-digit numbers.",
+    "say": "“Read it yourself. Line up the ones.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: compare from the greatest column. Put 45,312 and 45,321 in a chart with number cards; move right while the cards match."
+   }
+  },
+  {
+   "id": "G5_Compare_and_order_any_integers-exit-2",
+   "n": 2,
+   "prompt": "Order from smallest to greatest. Write the letters.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture.",
+   "ccss": "5.NBT.A.1, 4.NBT.A.2",
+   "source_lesson": {
+    "title": "Compare and order any integers",
+    "url": "lessons/g5-compare-and-order-any-integers/",
+    "problem": "Exit 2"
+   },
+   "answer": "B, D, A, C (342,110, 432,110, 3,402,110, 3,420,011)",
+   "answer_full": "B, D, A, C (342,110, 432,110, 3,402,110, 3,420,011)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1162.8 230.0\" width=\"1162.8\" height=\"230.0\"><rect x=\"4.0\" y=\"4\" width=\"275.2\" height=\"80\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"30.0\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">A</text><text x=\"164.6\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3,402,110</text><rect x=\"297.2\" y=\"4\" width=\"275.2\" height=\"80\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"323.2\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">B</text><text x=\"457.8\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">342,110</text><rect x=\"590.4\" y=\"4\" width=\"275.2\" height=\"80\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"616.4\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">C</text><text x=\"751.0\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3,420,011</text><rect x=\"883.6\" y=\"4\" width=\"275.2\" height=\"80\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"909.6\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">D</text><text x=\"1044.2\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">432,110</text><g transform=\"translate(316.4,110)\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"76\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"52.0\" y=\"110.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#666\" text-anchor=\"middle\">1st</text><text x=\"123.0\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"146\" y=\"4\" width=\"96\" height=\"76\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"194.0\" y=\"110.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#666\" text-anchor=\"middle\">2nd</text><text x=\"265.0\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"288\" y=\"4\" width=\"96\" height=\"76\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"336.0\" y=\"110.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#666\" text-anchor=\"middle\">3rd</text><text x=\"407.0\" y=\"72.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">,</text><rect x=\"430\" y=\"4\" width=\"96\" height=\"76\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"478.0\" y=\"110.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"400\" fill=\"#666\" text-anchor=\"middle\">4th</text></g></svg>",
+   "inline_answer": true,
+   "teacher": {
+    "introduce": "In this problem we order 4 numbers.",
+    "say": "“Read it yourself. Count the digits first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: compare 2 numbers first. Sort 2 cards, then add the next card in its place."
+   }
+  }
+ ]
+}

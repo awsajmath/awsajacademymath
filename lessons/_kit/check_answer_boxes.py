@@ -62,6 +62,7 @@ HAND = {
 
 def clean(t):
     t = re.sub(r'<svg\b.*?</svg>|<style\b.*?</style>', ' ', t, flags=re.S)
+    t = re.sub(r'<b class="gdp">\.</b>', '.', t)    # a decimal point drawn bold ("2<b class=gdp>.</b>55") is still 2.55
     t = html.unescape(re.sub(r'<[^>]+>', ' ', t)).replace(' ', ' ').replace('−', '-').replace('–', '-')
     return re.sub(r'\s+', ' ', t).strip()
 

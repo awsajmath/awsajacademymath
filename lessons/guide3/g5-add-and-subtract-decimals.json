@@ -102,15 +102,60 @@
   },
   {
    "n": 12,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 12.35 + 4.12?",
+   "say": "Now try this one on your own.",
+   "ask": "12 = ?",
    "look_for": {
-    "right": "1: 16.47 · 2: 14.31 · 3: 8.83 · 4: a) 6.85 (4.50 + 2.35) · 5: 22.36 · 6: No. Tiny lined up the last digits, not the decimal points. 11.84 − 5.30 = 6.54.",
-    "mistake": "Forgetting to exchange in 6.48 + 2.35 and writing 8.713."
+    "right": "16.47",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 13,
+   "say": "Now try this one on your own.",
+   "ask": "31 = ?",
+   "look_for": {
+    "right": "14.31",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Now try this one on your own.",
+   "ask": "35 = ?",
+   "look_for": {
+    "right": "8.83",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "a) 6.85",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "22.36",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "” Is Tiny correct?",
+   "look_for": {
+    "right": "No. Tiny lined up the last digits, not the decimal points. 11.84 − 5.30 = 6.54.",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 4.5 + 2.35?",
    "look_for": {
@@ -119,7 +164,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 12.25 + 3.09?",
    "look_for": {
@@ -128,7 +173,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 20,
    "say": "Find plank C first, then add all three.",
    "ask": "How long is plank C?",
    "look_for": {
@@ -137,7 +182,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 21,
    "say": "Exchange where the top digit is too small.",
    "ask": "What is 12.25 − 3.09?",
    "look_for": {

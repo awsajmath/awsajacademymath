@@ -34,12 +34,12 @@
    "answer": "The mirror image on the right: 4 more squares.",
    "answer_full": "The mirror image on the right: 4 more squares.",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 368 192\" width=\"368\" height=\"192\"><rect data-cell=\"1\" x=\"0\" y=\"0\" width=\"90.0\" height=\"60.0\" fill=\"white\" stroke=\"none\" opacity=\"0\"/><rect x=\"140\" y=\"140\" width=\"44\" height=\"44\" fill=\"#7fb2e8\" data-cell=\"0\"/><rect x=\"52\" y=\"96\" width=\"44\" height=\"44\" fill=\"#7fb2e8\" data-cell=\"0\"/><rect x=\"96\" y=\"52\" width=\"44\" height=\"44\" fill=\"#7fb2e8\" data-cell=\"0\"/><rect x=\"140\" y=\"8\" width=\"44\" height=\"44\" fill=\"#7fb2e8\" data-cell=\"0\"/><line x1=\"8\" y1=\"8\" x2=\"8\" y2=\"184\" stroke=\"#8a9bb0\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"8\" x2=\"52\" y2=\"184\" stroke=\"#8a9bb0\" stroke-width=\"1.6\"/><line x1=\"96\" y1=\"8\" x2=\"96\" y2=\"184\" stroke=\"#8a9bb0\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"8\" x2=\"140\" y2=\"184\" stroke=\"#8a9bb0\" stroke-width=\"1.6\"/><line x1=\"184\" y1=\"8\" x2=\"184\" y2=\"184\" stroke=\"#8a9bb0\" stroke-width=\"1.6\"/><line x1=\"228\" y1=\"8\" x2=\"228\" y2=\"184\" stroke=\"#8a9bb0\" stroke-width=\"1.6\"/><line x1=\"272\" y1=\"8\" x2=\"272\" y2=\"184\" stroke=\"#8a9bb0\" stroke-width=\"1.6\"/><line x1=\"316\" y1=\"8\" x2=\"316\" y2=\"184\" stroke=\"#8a9bb0\" stroke-width=\"1.6\"/><line x1=\"360\" y1=\"8\" x2=\"360\" y2=\"184\" stroke=\"#8a9bb0\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"8\" x2=\"360\" y2=\"8\" stroke=\"#8a9bb0\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"52\" x2=\"360\" y2=\"52\" stroke=\"#8a9bb0\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"96\" x2=\"360\" y2=\"96\" stroke=\"#8a9bb0\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"140\" x2=\"360\" y2=\"140\" stroke=\"#8a9bb0\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"184\" x2=\"360\" y2=\"184\" stroke=\"#8a9bb0\" stroke-width=\"1.6\"/><line x1=\"184\" y1=\"2\" x2=\"184\" y2=\"190\" stroke=\"#d62828\" stroke-width=\"5\" stroke-dasharray=\"12 7\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we reflect squares.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
-   },
-   "inline_answer": true
+   }
   },
   {
    "id": "G3_Complete_a_symmetric_figure-exit-2",

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Decimal and fraction equivalents",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Decimal_and_fraction_equivalents-exit-1",
+   "n": 1,
+   "prompt": "Write 17/20 as a decimal.",
+   "kind": "text",
+   "answer_line": "17/20 = ___ /100 = ___",
+   "read_aloud": "Say: \"Write 17/20 as a decimal.\"",
+   "ccss": "5.NF.B.3, 4.NF.C.6",
+   "source_lesson": {
+    "title": "Decimal and fraction equivalents",
+    "url": "lessons/g5-decimal-and-fraction-equivalents/",
+    "problem": "Exit 1"
+   },
+   "answer": "85/100 = 0.85",
+   "answer_full": "85/100 = 0.85",
+   "work": "<p class=\"frame\"><span class=\"sfrac\"><span class=\"fn\">17</span><span class=\"fd\">20</span></span> = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\">100</span></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write 17 over 20 as a decimal.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a multiplication chart."
+   }
+  },
+  {
+   "id": "G5_Decimal_and_fraction_equivalents-exit-2",
+   "n": 2,
+   "prompt": "Write 137/500 as a decimal.",
+   "kind": "text",
+   "answer_line": "137/500 = ___ /1,000 = ___",
+   "read_aloud": "Say: \"Write 137/500 as a decimal.\"",
+   "ccss": "5.NF.B.3, 4.NF.C.6",
+   "source_lesson": {
+    "title": "Decimal and fraction equivalents",
+    "url": "lessons/g5-decimal-and-fraction-equivalents/",
+    "problem": "Exit 2"
+   },
+   "answer": "274/1000 = 0.274",
+   "answer_full": "274/1000 = 0.274",
+   "work": "<p class=\"frame\"><span class=\"sfrac\"><span class=\"fn\">137</span><span class=\"fd\">500</span></span> = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\">1,000</span></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write 137 over 500 as a decimal.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a place value chart."
+   }
+  }
+ ]
+}

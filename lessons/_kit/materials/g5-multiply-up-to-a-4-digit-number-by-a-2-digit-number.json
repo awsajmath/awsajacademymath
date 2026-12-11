@@ -8,7 +8,6 @@
   "counters",
   "mult_chart",
   "pv_chart",
-  "tiles",
   "grid_paper",
   "cubes",
   "straws"
@@ -88,22 +87,6 @@
    ]
   },
   {
-   "id": "tiles",
-   "item": "Square tiles",
-   "amount": "48 tiles per student (528 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 48,
-   "class_total": 528,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Build a small 25 by 25 grid (or count rows of 25): 625 tiles.",
-   "sources": [
-    "You Do (slide 16)",
-    "5 · ★★★"
-   ]
-  },
-  {
    "id": "grid_paper",
    "item": "Grid or dot paper",
    "amount": "1 sheet per student (11 for the class with the teacher set)",
@@ -113,8 +96,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Grid paper (8 mm), place value headings, a multiplication chart, place value counters.",
+   "example": "Draw a 25 by 25 grid on squared paper (or count rows of 25): 625 squares.",
    "sources": [
+    "You Do (slide 16)",
+    "5 · ★★★",
     "Support line (Student sheet note)"
    ]
   },
