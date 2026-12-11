@@ -51,7 +51,7 @@
       // Tiny says: / the claim as its own line (the lessons' Tiny says: "1 more than 5 is 4."); a count is in the picture
       story: base.story || 'Tiny says:', prompt: base.askPrompt || (yn ? 'Is Tiny right?' : 'True or False?'),
       frame: base.story ? '' : claim.charAt(0).toUpperCase() + claim.slice(1) + '.',
-      picture: base.picture || '', focus: base.focus, ans: [it], choices: { items: items.slice(), right: right, why: whys }, steps: steps,
+      picture: base.picture || '', focus: '', ans: [it], choices: { items: items.slice(), right: right, why: whys }, steps: steps,
       mistake: v.truth ? 'Choosing ' + items[1] + ' without checking: ' + rightText + '.' : said(claim, why) + ' Right: ' + rightText + '.',
       meta: Object.assign({ truth: !!v.truth }, base.meta)
     };
