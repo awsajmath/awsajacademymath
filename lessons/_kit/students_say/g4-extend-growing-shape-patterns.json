@@ -25,6 +25,7 @@
   "3491dd154b": "Each step / *adds 3* squares. | 2, 5, 8, [11]. / Step 4 has [11] squares.",
   "9200157596": "Each step / *adds 3* squares. | 10 + 3 = [13]. / Step 4 has [13] squares.",
   "5565e8d12e": "It adds / *1 more* each time: / 2, 3, 4, then 5. | 10 + 5 = [15]. / Step 5 has [15] squares.",
-  "d840e17546": "Each step / *adds 2* squares. | 3, 5, 7, 9, [11]. / Step 5 has [11] squares."
+  "d840e17546": "Each step / *adds 2* squares. | 3, 5, 7, 9, [11]. / Step 5 has [11] squares.",
+  "949a0de910": "I *count on* / 25 minutes / in 5s. | 30 + 25 = 55. / The time is [6:55]."
  }
 }

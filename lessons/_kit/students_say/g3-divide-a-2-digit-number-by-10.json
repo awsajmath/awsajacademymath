@@ -25,6 +25,7 @@
   "d6a3aeca64": "× 10 *undoes* ÷ 10. / Digits move 1 place left. | [63] ÷ 10 = 6.3. / [2.9] = 29 ÷ 10.",
   "3b055fbfad": "Divide by 10: / *every digit* moves / 1 place right. | 1 ten becomes 1 one. / 1 one becomes 1 tenth. / 11 ÷ 10 = 1.1 is [true].",
   "6c10b6b8d4": "10 equal pieces / means *divide by 10*. | 68 ÷ 10 = [6.8]. / Each piece is [6.8] cm.",
-  "de838d8005": "Divide by 10: / *every digit* moves / 1 place right. | 47 ÷ 10 = [4.7]. / The 7 ones become / [7 tenths]."
+  "de838d8005": "Divide by 10: / *every digit* moves / 1 place right. | 47 ÷ 10 = [4.7]. / The 7 ones become / [7 tenths].",
+  "9b9a36c6f1": "I count the *greatest* coins first, / then count on. | 10, 20, 30, 35. / The total is [35] dh."
  }
 }

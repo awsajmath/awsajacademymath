@@ -24,6 +24,16 @@
   "9006a030ae": "*Add undoes subtract*. / I compare the tens digits. | [295] − 40 = 255. / 487 − [70] = 417.",
   "66ecf35844": "I add tens, / then *subtract tens*. / Only the tens change. | 257 + 20 = [277]. / 277 − 40 = [237]. / Mona has [237] dirhams.",
   "ba1c17f177": "70 is 7 tens. / Only the *tens* change. | 694 − 70 = [624]. / The [hundreds and ones] / stay the same.",
-  "996924cb1f": "30 is 3 tens. / Only the *tens digit* / should change. | 8 tens take away 3 tens / is [5] tens. / 282 − 30 = [252]."
+  "996924cb1f": "30 is 3 tens. / Only the *tens digit* / should change. | 8 tens take away 3 tens / is [5] tens. / 282 − 30 = [252].",
+  "511d8a3964": "30 is 3 tens. / Only the *tens* change. | 7 tens take away 3 tens / is [4] tens. / 275 − 30 = [245].",
+  "d5ec0ec6cb": "I subtract, / so the tens *decrease*. / 60 is 6 tens. | 8 tens take away 6 tens / is [2] tens. / 687 − 60 = [627].",
+  "09b91e6a66": "50 is *5 tens*, / not 5 ones. / 8 − 5 = 3. | 487 − 50 = [437], / not 482. / I circle [No].",
+  "f89c10c1fe": "*0 tens*: the 0 / holds the tens place. | 736 − 30 = [706]. / 60 + 927 = [987].",
+  "5f806a83bf": "I add or subtract 10s. / Only the *tens* change. | 523 + 40 = [563]. / 368 − 50 = [318].",
+  "a6070af47e": "Only the *tens* change. / 0 tens: / the 0 holds the place. | 412 + 40 = [452]. / 412 − 10 = [402].",
+  "4c68d7eeb4": "40 is 4 tens. / Only the *tens* change. | Eva makes [463]. / 463 − 40 = [423].",
+  "fb8c452e77": "I add tens, / then *subtract tens*. / Only the tens change. | 257 + 20 = [277]. / 277 − 40 = [237]. / Mona has [237] riyals.",
+  "2646ad0bac": "70 is 7 tens. / Only the *tens* change. | 694 − 70 = [624]. / The [hundreds and ones] / stay the same.",
+  "c0901e8adb": "30 is 3 tens. / Only the *tens digit* / should change. | 8 tens take away 3 tens / is [5] tens. / 282 − 30 = [252]."
  }
 }

@@ -26,6 +26,8 @@
   "bd523b1533": "Prerequisite first: 9 groups of 10 is 90; 1 more group is 100. Then ask, is it 910?",
   "fbc9848ee7": "Fewer: do 8 groups of 10 only. Count 10, 20 ... 80, then say true or false.",
   "cea4a4a6f4": "Choice of 2: show only 67 and 76. Count the full rows first: 60.",
-  "31d9bca60b": "Give the first step: count the loops together, 10, 20, 30, 40. Student counts on 5."
+  "31d9bca60b": "Give the first step: count the loops together, 10, 20, 30, 40. Student counts on 5.",
+  "6568fdd9d9": "Partly done: 1 group of 10 is circled. Student circles 1 more, then counts the 3 left.",
+  "fe4ee5ac16": "Prerequisite first: 9 groups of 10 is 90; 1 more group is 100. Then ask, is it 910?"
  }
 }

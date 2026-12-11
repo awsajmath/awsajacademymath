@@ -26,6 +26,8 @@
   "6f1c211c04": "*Before* is 1 less. / After is 1 more. | Before 31 is [30]. / After 47 is [48]. / After 39 is [40].",
   "1fea6932cd": "The track counts *back*. / Left is 1 more. / Right is 1 less. | [27], [26], [25], / 24, 23, / [22], [21], [20].",
   "d059b6030d": "*Before* is 1 less. / After is 1 more. | Before 44 is [43]. / After 32 is [33].",
-  "720b4693ab": "Forwards or backwards, / the numbers are the *same*. | 29 is between / 21 and 36. / Both say 29: [yes] and [yes]."
+  "720b4693ab": "Forwards or backwards, / the numbers are the *same*. | 29 is between / 21 and 36. / Both say 29: [yes] and [yes].",
+  "48e38a85b7": "I count *forwards* / past 30. | 27, [28], [29], / [30], [31].",
+  "cf3dadd09a": "The track counts *back*. / Left is 1 more. / Right is 1 less. | [27], [26], [25], / 24, 23, / [22], [21], [20]."
  }
 }

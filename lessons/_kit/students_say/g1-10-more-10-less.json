@@ -25,6 +25,8 @@
   "ed2267390a": "10 more is *1 more ten*. / Keep the 6 ones. | 10 more than 36 / is [46], not 40. / I circle [No].",
   "0737a2ae3c": "10 more or 10 less: / only the *tens* change. / The ones stay. | 10 more than 56 is [66]. / I circle [True].",
   "f145ebc9a5": "Find the *middle* number first. / Then 10 less and 10 more. | 38, [48], [58]. / [70], [80], 90.",
-  "9f6a761e61": "10 more or 10 less: / only the *tens* change. / The ones stay. | 10 more than 56 is [66]. / I circle [True]."
+  "9f6a761e61": "10 more or 10 less: / only the *tens* change. / The ones stay. | 10 more than 56 is [66]. / I circle [True].",
+  "5fe164b9d4": "10 more is *1 more ten*. / 10 less is *1 less ten*. / The *ones stay* the same. | 10 more than 56 is [66]. / 10 less than 56 is [46].",
+  "f6d499ead6": "Start at *27*. / 10 more is 1 more ten. / 10 less is 1 less ten. | Kim has [37] riyals. / Jo has [17] riyals."
  }
 }

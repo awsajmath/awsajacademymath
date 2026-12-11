@@ -22,6 +22,8 @@
   "7b9162fbd1": "*After* is 1 more. | 17, 18, 19, [20]. / [20] comes after 19.",
   "a514fae6ce": "*Before* is 1 less. | 20, step back. / [19] comes before 20.",
   "569370053d": "The missing tower / is *1 more* than 16. | It is [17]. / [10] yellow / and [7] blue.",
-  "e18ea5b5fd": "*1 more* is / the next number. | 12, 13, 14, [15]. / 1 more than 14 / is [15]."
+  "e18ea5b5fd": "*1 more* is / the next number. | 12, 13, 14, [15]. / 1 more than 14 / is [15].",
+  "9a866b7edd": "*After* is 1 more. / *Before* is 1 less. | 16 comes after [15] / and before [17].",
+  "f35516a09f": "*After* is 1 more. / *Before* is 1 less. | 12 comes after [11] / and before [13]."
  }
 }

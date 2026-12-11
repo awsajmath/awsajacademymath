@@ -19,6 +19,7 @@
   "feba95f569": "Give the fact: 10 + 7 = 17 is written. Cover the 7; student says what is left.",
   "78f53d9b2a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "c602001fba": "Fewer: check only 10 + 7 = 17 and 7 − 17 = 10. Ask, where is the whole?",
-  "c5028d1e89": "Choice of 2: 13 − 9 or 9 − 13. Ask, which starts with the whole?"
+  "c5028d1e89": "Choice of 2: 13 − 9 or 9 − 13. Ask, which starts with the whole?",
+  "9229127c65": "Give the first step: start at 8. Student counts on 4 more: 9, 10, 11, 12."
  }
 }

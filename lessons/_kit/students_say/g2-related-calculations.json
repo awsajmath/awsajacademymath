@@ -24,6 +24,7 @@
   "c1ad78e3f0": "I know 12 ÷ 3 = 4. / 120 is *12 tens*. | 12 tens ÷ 3 = [4] tens. / 120 ÷ 3 = [40].",
   "89fd90993d": "I know 4 × 8 = 32. / So 4 × 8 *tens* / = 32 *tens*. | 4 × 80 = [320]. / I circle [c].",
   "ecd63fe41e": "I say it in *tens*. / 210 is 21 tens. / 240 is 24 tens. | 3 × [70] = 210. / 240 ÷ 6 = [40].",
-  "68ede9983c": "*2 steps*: / first the cost, / then the change. | 4 × 30 = [120] dirhams. / 200 − 120 = [80]. / He gets [80] dirhams change."
+  "68ede9983c": "*2 steps*: / first the cost, / then the change. | 4 × 30 = [120] dirhams. / 200 − 120 = [80]. / He gets [80] dirhams change.",
+  "94db7026a0": "*2 steps*: / first the cost, / then the change. | 4 × 30 = [120] riyals. / 200 − 120 = [80]. / He gets [80] riyals change."
  }
 }

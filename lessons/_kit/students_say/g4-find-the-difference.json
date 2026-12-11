@@ -26,6 +26,9 @@
   "6962675387": "I *jump to 0* / for each pair. | 4 + 6 = [10]. / I circle [a) −4 and 6].",
   "c48990efd4": "Counting back in 1s is slow. / I *jump to 0*, / then from 0. | 54 + 47 = [101]. / The difference is [101].",
   "c7347193a9": "Both are *below 0*. / I count the jumps. | −11 to −7: / [4] jumps.",
-  "17490170bb": "I *jump to 0*, / then from 0. | 32 + 65 = [97]. / The difference is [97]."
+  "17490170bb": "I *jump to 0*, / then from 0. | 32 + 65 = [97]. / The difference is [97].",
+  "9dd066c060": "I count *jumps*, / not numbers. | 2 to 6 is [4] jumps.",
+  "e3d73cf950": "I count the *jumps* / from −3 to 2. | 3 + 2 = [5]. / The difference is [5].",
+  "eef32f0d31": "Both are *below 0*. / I count the jumps. | −11 to −7: / [4] jumps."
  }
 }

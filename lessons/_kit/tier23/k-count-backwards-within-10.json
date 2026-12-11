@@ -27,6 +27,7 @@
   "7b146bfe7a": "Choice of 2: 8 or 10. Ask, which is 1 less than 9?",
   "630beb5a4f": "Smaller: count back from 4 first. Then from 7.",
   "85cf9db0f3": "Prerequisite first: say 2, 1, 0 together. Then ask, is Tiny right?",
-  "831cb6815a": "Fewer: fill 10 to 5 only first. Then 5 to 0."
+  "831cb6815a": "Fewer: fill 10 to 5 only first. Then 5 to 0.",
+  "6e7c2bd687": "Pair it: say 6, 5, 4, 3 together first. Then read Tiny's track. Ask, what is missing?"
  }
 }

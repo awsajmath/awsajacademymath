@@ -27,6 +27,9 @@
   "90869561b9": "Smaller: jumps from 8 to 6 first (2 jumps). Then 8 to 2.",
   "d86b058ed7": "Smaller: jumps from 3 to 4 first (1 jump). Then 3 to 6.",
   "85ab5a44d7": "Pattern first: 1 more than 7, then 1 more than 8. Then 1 more than 9.",
-  "024c81fd8b": "Pair it: 4 or 6 first, which is greater? Then add 9."
+  "024c81fd8b": "Pair it: 4 or 6 first, which is greater? Then add 9.",
+  "32ee2bddc9": "Smaller: jumps from 8 to 7 first (1 jump). Then 8 to 5.",
+  "5d03ed037f": "Smaller: jumps from 1 to 3 first (2 jumps). Then 1 to 5.",
+  "36dfefd442": "Smaller: jumps from 8 to 6 first (2 jumps). Then 8 to 2."
  }
 }

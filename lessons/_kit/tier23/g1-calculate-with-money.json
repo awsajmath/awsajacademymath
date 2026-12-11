@@ -29,6 +29,8 @@
   "13c5672456": "Prerequisite first: 5 − 2 = 3. Then 5 tens − 2 tens: 50 − 20.",
   "03f58b46db": "Give the first step: 20 + 15 = 35 is written. Student finds 50 − 35.",
   "b8b6855a15": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "16c525f7c2": "Give the first step: ones 5 + 3 = 8 is written. Student adds the tens."
+  "16c525f7c2": "Give the first step: ones 5 + 3 = 8 is written. Student adds the tens.",
+  "c53ffcca79": "Smaller: QR 2 + QR 1 first. Then QR 5 + QR 2.",
+  "c4eb62f493": "Prerequisite first: 10 + 5 = 15 with no money. Then QR 10 + QR 5."
  }
 }

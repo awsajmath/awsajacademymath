@@ -27,6 +27,9 @@
   "00bb9ad7be": "Each *interval* is still 10. / Count to the end. | 60, 70, 80. / It ends at [80]. / I circle [False].",
   "62bfc3c21e": "The line *starts* at 20. / Count on from 20. | 30, 40, 50, 60. / The arrow is on [60].",
   "b540436cfc": "Read the *end* first. / The end is 60. | 10, 20, 30. / The arrow is on [30]. / I circle [False].",
-  "a30ae7dfba": "Each *interval* is 10. / Arrows go on marks. | 20 is [2] jumps. / 50 is [5] jumps. / 90 is [9] jumps."
+  "a30ae7dfba": "Each *interval* is 10. / Arrows go on marks. | 20 is [2] jumps. / 50 is [5] jumps. / 90 is [9] jumps.",
+  "0a0b49fb1e": "Each *interval* is worth 10. | [10], 20, [30], 40, / [50], [60], [70], [80], [90].",
+  "eb3f22a1d1": "Each *interval* is worth 10. | [20], [30], [40], / [60], [70], [80], [90].",
+  "38436ab5a2": "Each *interval* is 10. / Arrows go on marks. | 20 is [2] jumps. / 50 is [5] jumps. / 90 is [9] jumps."
  }
 }

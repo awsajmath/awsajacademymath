@@ -24,6 +24,7 @@
   "35a7c7661a": "*Equal* means / the same amount. / 3 + 6 is 9, not 10. | 4 + 6 = 10 is [True]. / 3 + 6 = 10 is [False]. / 10 = 2 + 8 is [True].",
   "7eaa4905c4": "10 is the *whole*. / 3 are left. | 3 and [7] make 10. / Ali ate [7].",
   "968cff8375": "2 and 8 *make 10*. / 6 and 4 *make 10*. | 2 + 8 = [10]. / 10 − 6 = [4].",
-  "e23a21d9c2": "I add each card. / Is it *10*? | [3 + 7], [8 + 2] / and [1 + 9] / make 10."
+  "e23a21d9c2": "I add each card. / Is it *10*? | [3 + 7], [8 + 2] / and [1 + 9] / make 10.",
+  "38deaf8e2a": "A full ten frame / is *10*. | 10, then 11, 12. / 10 and 2 is [12]."
  }
 }
