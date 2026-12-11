@@ -110,3 +110,7 @@
 /* when to give the assessments (lessons/tests/assess.js), at the top of the ladder */
 .pwl .pw-when{border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);padding:12px 14px;margin:0 0 12px}
 .pwl .pw-when h2{display:flex;align-items:center;gap:8px;font-size:20px;margin:0 0 6px}.pwl .pw-when p{margin:4px 0;font-size:15.5px}
+/* the at-a-glance pop-ups (pathway.js glancePop): the rung assessments in the ladder's green, as on the grade cards */
+.gl-pop.pwl{--as-t:var(--pwl-green);--as-t-bg:var(--pwl-green-bg)}
+.gl-pop.pwl .as-unit .as-when{color:var(--pwl-green-ink)}
+.gl-pop.pwl .as-unit .as-b.as-key,.gl-pop.pwl .as-unit .as-b.as-sl{color:var(--pwl-green-ink) !important}
