@@ -111,16 +111,24 @@
     const cb = getComputedStyle(bar), cs = getComputedStyle(sec);
     return (parseFloat(cs.paddingTop) || 0) + (parseFloat(cb.marginTop) || 0) + (parseFloat(cb.height) || 0) || 20;
   }
+  // the Class echo strip's room at the bottom: only while the strip shows on the slide. A sentence with no blank shows
+  // once the answer is shown, so until then the problem keeps that height (the G1 mass bags shrank to 0.66 of the width
+  // under an empty band); draw() sets it again when the strip comes or goes, and the slide is filled again
+  const botFor = shown => (shown ? GEO.sayB + GEO.sayH + 12 : 14) + 'px';
+  const sayNow = i => { const raw = (L.guideSlides || [])[i] || ''; if (!raw) return false;
+    const n = (raw.match(/class="gq\b/g) || []).length;
+    for (let k = 0; k < Math.max(1, n); k++) if (sayHtml(ellStem(i, k), false)) return true;
+    return false; };
   const topFor = bb => (icanOn ? bb + GEO.gap + GEO.ican + 8 : bb + 14) + 'px';
   // every slide that takes stems leaves their room (set before it is filled, so the fill counts it)
   function reserve() {
-    (P.slides || []).forEach(sec => {
+    (P.slides || []).forEach((sec, i) => {
       const u = on && usable(sec);
       sec.classList.toggle('st', !!u);
       if (!u) { sec.style.removeProperty('--st-top'); sec.style.removeProperty('--st-bot'); return; }
       const bb = barBottom(sec);
       sec.style.setProperty('--st-top', topFor(bb));     // off: the fill's own top / bottom
-      sec.style.setProperty('--st-bot', (sayOn ? GEO.sayB + GEO.sayH + 12 : 14) + 'px');
+      sec.style.setProperty('--st-bot', botFor(sayOn && sayNow(i)));
     });
   }
   // PDF view (Tim, 11 Dec): a large Students say banner for the focused problem (the yellow frame), over the PDF area,
@@ -155,6 +163,8 @@
     if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-top') !== topFor(bb)) { sec.style.setProperty('--st-top', topFor(bb)); try { P.show(cur()); } catch (e) { } }
     const side = sec.querySelector(':scope > .badge.pb') ? 110 : 50;
     const ic = ican(), st = ellStem(cur(), P.pick ? P.pick() : -1), sh = sayHtml(st, ansShown());
+    if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-bot') !== botFor(!!(sayOn && sh))) {
+      sec.style.setProperty('--st-bot', botFor(!!(sayOn && sh))); try { P.refit(); } catch (e) { } }
     // the strip carries the answer: the green answer banner stays off this slide, so nothing covers the problem
     setHas(sec, !!(sayOn && sh));
     layer.hidden = false;

@@ -19,7 +19,8 @@
  *   Regen.ladder.problem(level, level, seed) -> a problem at a ladder level ({type, params} with params.tier set)
  *   Regen.ladder.page(levels, at, opts, seed) -> a practice page CENTRED on level `at`: 8 problems, 2 from the level below,
  *                                              4 at the level, 2 from the level above (a neighbour only when it is the same
- *                                              type and model; otherwise the level itself), easy to hard, with its key.
+ *                                              type and model, or a word problem's edge tier; otherwise the level itself),
+ *                                              easy to hard, with its key.
  */
 (function (root) {
   'use strict';
@@ -102,7 +103,8 @@
   function page(levels, at, opts, seed) {
     opts = opts || {};
     var count = opts.count || 8, code = R.codeOf(seed == null ? 1 : seed), L = levels[at];
-    var ok = function (j) { var x = levels[j]; return x && x.kind === 'core' && L.kind === 'core' && x.type === L.type; };
+    // a word problem's edge tiers (wp_*: K within 3 and 5, Grade 6 above Grade 5) are the same type and routine: they are neighbours too
+    var ok = function (j) { var x = levels[j]; return x && x.type === L.type && (x.kind === 'core' && L.kind === 'core' || /^wp_/.test(L.type)); };
     var below = ok(at - 1) ? at - 1 : at, above = ok(at + 1) ? at + 1 : at;
     var q = Math.max(1, Math.round(count / 4)), plan = [];
     for (var i = 0; i < count; i++) plan.push(i < q ? below : i >= count - q ? above : at);

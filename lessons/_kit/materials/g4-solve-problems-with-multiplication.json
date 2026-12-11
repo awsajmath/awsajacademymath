@@ -6,10 +6,10 @@
  "manipulatives": [
   "pv_counters",
   "counters",
-  "cubes",
   "mult_chart",
   "coins_notes",
   "whiteboard",
+  "cubes",
   "pv_chart",
   "clock"
  ],
@@ -51,24 +51,6 @@
     "You Do (slide 16)",
     "1 · ★",
     "... 5 more"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "30 cubes per student (330 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 30,
-   "class_total": 330,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make 15 piles of 26 cubes: 390.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 2",
-    "Check 6",
-    "You Do (slide 24)"
    ]
   },
   {
@@ -115,6 +97,23 @@
    "example": "Times table square, place value chart, mini-whiteboards.",
    "sources": [
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "20 cubes per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take 18 cubes. Make towers of 4.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Check 6"
    ]
   },
   {

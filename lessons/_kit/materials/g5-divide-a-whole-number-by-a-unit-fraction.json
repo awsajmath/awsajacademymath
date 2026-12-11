@@ -28,8 +28,9 @@
    "example": "Put a counter on each third: 12 counters.",
    "sources": [
     "Warm-up 1",
+    "You Do (slide 16)",
     "3 · ★★",
-    "You Do (slide 21)"
+    "You Do (slide 26)"
    ]
   },
   {
@@ -45,8 +46,10 @@
    "example": "Count: 3, 6 ... 18 bowls.",
    "sources": [
     "We Do (slide 12)",
+    "You Do (slide 17)",
     "4 · ★★★",
-    "You Do (slide 22)"
+    "You Do (slide 20)",
+    "You Do (slide 27)"
    ]
   },
   {
@@ -84,7 +87,7 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 13)",
-    "... 9 more"
+    "... 12 more"
    ]
   },
   {
@@ -100,7 +103,9 @@
    "example": "Use 4 bottles of 1 liter and small cups of one sixth of a liter (or 4 strips folded into 6).",
    "sources": [
     "We Do (slide 12)",
-    "4 · ★★★"
+    "You Do (slide 17)",
+    "4 · ★★★",
+    "You Do (slide 20)"
    ]
   },
   {
@@ -195,5 +200,5 @@
   }
  ],
  "support_line": "Fraction bars and paper strips folded into halves, thirds, fourths and fifths.",
- "problems_scanned": 37
+ "problems_scanned": 39
 }

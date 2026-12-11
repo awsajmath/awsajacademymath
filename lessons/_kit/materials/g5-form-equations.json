@@ -35,7 +35,7 @@
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 12)",
-    "... 6 more"
+    "... 9 more"
    ]
   },
   {
@@ -55,9 +55,10 @@
     "I Do (slide 7)",
     "We Do (slide 10)",
     "We Do (slide 12)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
     "1 · ★",
-    "2 · ★",
-    "Support line (Student sheet note)"
+    "... 2 more"
    ]
   },
   {
@@ -73,9 +74,10 @@
    "example": "Make 4 cups (4m), then add 3 counters.",
    "sources": [
     "I Do (slide 9)",
+    "You Do (slide 18)",
     "5 · ★★",
     "Exit 2",
-    "You Do (slide 18)"
+    "You Do (slide 23)"
    ]
   },
   {
@@ -90,7 +92,8 @@
    "used_in": "lesson",
    "example": "Put QR 18 in notes beside them.",
    "sources": [
-    "You Do (slide 17)"
+    "You Do (slide 19)",
+    "6 · ★★"
    ]
   },
   {
@@ -105,7 +108,8 @@
    "used_in": "lesson",
    "example": "Draw 5 pen cards labeled p and a ruler card labeled QR 3.",
    "sources": [
-    "You Do (slide 17)"
+    "You Do (slide 19)",
+    "6 · ★★"
    ]
   },
   {
@@ -196,5 +200,5 @@
   }
  ],
  "support_line": "Interlocking cubes with letter stickers, yellow counters, a balance, bar model strips.",
- "problems_scanned": 37
+ "problems_scanned": 38
 }

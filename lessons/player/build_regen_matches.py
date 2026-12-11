@@ -514,7 +514,26 @@ def wp_ladder(t, P, g):
             pre = [lvl(x, gb, b, "pre") for b in (1, 2)]
     if i + 1 < len(WP_ORDER) and WP_ORDER[i + 1] in style[t]["grades"]:
         enr = [lvl(t, WP_ORDER[i + 1], b, "enr") for b in (0, 1)]
+    # no grade below or above with this schema (K; Equal groups starts in Grade 2; nothing above Grade 5): the schema's own
+    # EDGE TIERS, still word problems with the same Read, Circle, Draw, Write, Solve routine (Tim, 11 Dec: "This does not seem
+    # to be a word problem so should not be on the Harder"). wp_style.json edges: K within 3, then within 5; Grade 2 Equal
+    # groups with pictures (Grade 1 style), then small groups; above Grade 5: Grade 6 numbers, then Grade 6 decimals.
+    edges = json.loads((REGEN / "banks" / "wp_style.json").read_text(encoding="utf-8"))["edges"]
+    def edge(e, kind):
+        E = edges[e]
+        lg = E["ladderGrade"]
+        return dict(type=t, params={"grade": E["grade"], "edge": e, "tier": 0}, kind=kind, grade=lg, std=E.get("std", ""),
+                    label=("Prerequisite: " if kind == "pre" else "Enrichment: ") + style[t]["schema"] + " word problem, " + E["words"]
+                    + ("" if lg == "G6" else " (" + GNAME[lg] + ")"))
+    if len(pre) < 2 and (t, g) in WP_BELOW:
+        pre = [edge(e, "pre") for e in WP_BELOW[(t, g)]]
+    if len(enr) < 2 and g == "G5":
+        enr = [edge(e, "enr") for e in ("g6n", "g6d")]
     return {"p": pre, "c": [0, 1, 2], "a": P["tier"], "e": enr}
+
+
+# word-problem ladders with no grade below (easiest first): the schema's edge tiers (lessons/regen/banks/wp_style.json edges)
+WP_BELOW = {("wp_puttogether", "K"): ["w3", "w5"], ("wp_takeaway", "K"): ["w3", "w5"], ("wp_equalgroups", "G2"): ["pic", "small"]}
 
 
 def nums(s):
