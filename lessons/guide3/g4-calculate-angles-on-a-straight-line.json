@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "The big angle is 3 parts and the small angle is 1 part.",
-   "ask": "How many equal parts make 180°?",
+   "ask": "What are the 2 angles?",
    "look_for": {
     "right": "4 equal parts make 180°. 180 ÷ 4 = 45. The angles are 45° and 135°.",
     "mistake": "Divides 180 by 3, not 4: forgets to count the small angle as 1 part."

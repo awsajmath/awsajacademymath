@@ -141,7 +141,7 @@
    "say": "Find the area of A first, then think 9 × what = 36.",
    "ask": "What is the width of B?",
    "look_for": {
-    "right": "9 × 4 = 36. 36 square m.",
+    "right": "A: 36 square cm. B: 9 × 4 = 36, so the width is 4 cm.",
     "mistake": "Writes 27 cm: takes 9 from 36 instead of dividing."
    }
   },

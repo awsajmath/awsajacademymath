@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Start with the ones: 6 × 3 = 18, so exchange 10 ones for 1 ten.",
-   "ask": "What do you do with the 18 ones?",
+   "ask": "What is 3,126 × 3?",
    "look_for": {
     "right": "9,378",
     "mistake": "Writes 9,368: forgets the exchanged 1 ten."
@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Start with the ones: 2 × 5 = 10, so write 0 and exchange 1 ten.",
-   "ask": "What is 5 hundreds × 5, and what do you exchange?",
+   "ask": "What is 1,502 × 5?",
    "look_for": {
     "right": "7,510",
     "mistake": "Writes 5,510: forgets to add the 2 exchanged thousands."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "Write it in columns and start with 2 × 6 in the ones.",
-   "ask": "What do you exchange after 7 tens × 6?",
+   "ask": "What is 872 × 6?",
    "look_for": {
     "right": "5,232",
     "mistake": "Writes 4,822: writes each product's last digit but forgets the exchanges."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "First find the cost of 3 printers, then subtract it from 5,000.",
-   "ask": "How much do 3 printers cost?",
+   "ask": "How much change does the school get?",
    "look_for": {
     "right": "QR 1,205 (1,265 × 3 = 3,795; 5,000 − 3,795 = 1,205)",
     "mistake": "Writes QR 3,795: stops after multiplying and does not find the change."

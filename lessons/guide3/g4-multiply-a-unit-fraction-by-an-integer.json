@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "3 × 2 fifths is 6 fifths, and 5 fifths make 1 whole.",
-   "ask": "How many fifths are left after 1 whole?",
+   "ask": "What is the product as a mixed number?",
    "look_for": {
     "right": "6/5 = 1 1/5",
     "mistake": "Writes 6/15: multiplies the denominator by 3 too."

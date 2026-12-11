@@ -178,7 +178,7 @@
    "ask": "What is 0.78 + 0.47?",
    "look_for": {
     "right": "0.25; 1.25",
-    "mistake": "Writes 1.115 or 0.125: does not line up hundredths with hundredths."
+    "mistake": "Writes 1.15: does not exchange 10 hundredths for 1 tenth."
    }
   },
   {

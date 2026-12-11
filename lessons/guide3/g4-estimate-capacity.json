@@ -114,7 +114,7 @@
    "say": "The water level shows the volume; the full jug shows the capacity.",
    "ask": "How much water is in the jug now?",
    "look_for": {
-    "right": "600 mL",
+    "right": "Volume 600 mL; capacity 1,000 mL",
     "mistake": "Writes 1,000 mL for the volume: mixes up volume and capacity."
    }
   },
@@ -139,9 +139,9 @@
   {
    "n": 16,
    "say": "Find the water in the 3 glasses, then take it from 1,000 mL.",
-   "ask": "How much water is in 3 glasses?",
+   "ask": "How much water is left in the bottle?",
    "look_for": {
-    "right": "600 mL",
+    "right": "600 mL in the glasses; 400 mL left",
     "mistake": "Writes 600 mL as the answer: stops before taking it from 1,000 mL."
    }
   },

@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "1 digit in each square.",
-   "ask": "What is your answer?",
+   "ask": "What is 6.37 + 6.26?",
    "look_for": {
     "right": "12.63",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Writes 12.53: does not exchange 10 hundredths for 1 tenth."
    }
   },
   {

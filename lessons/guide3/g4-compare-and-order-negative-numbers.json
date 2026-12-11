@@ -132,7 +132,7 @@
    "say": "Every negative number is less than 0 and less than every positive number.",
    "ask": "Is −4 greater or less than 0?",
    "look_for": {
-    "right": "−3 < 2",
+    "right": "−3 < 2 · 0 > −4",
     "mistake": "Writes 0 < −4: thinks −4 is bigger because 4 is bigger."
    }
   },

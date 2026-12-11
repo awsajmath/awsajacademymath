@@ -133,7 +133,7 @@
    "ask": "What is 36,458 + 21,327?",
    "look_for": {
     "right": "57,785",
-    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
+    "mistake": "Writes 57,775: forgets the exchanged 1 ten."
    }
   },
   {

@@ -133,7 +133,7 @@
    "ask": "What comes after 1.236 when you count in thousandths?",
    "look_for": {
     "right": "1.237, 1.238, 1.239 or 1.240",
-    "mistake": "Writes 1.2365: adds a fourth decimal place instead of counting in thousandths."
+    "mistake": "Writes 1.241: the number must be less than 1.241, not equal to it."
    }
   },
   {

@@ -132,7 +132,7 @@
    "say": "Find 1/4 of 24 first, then multiply by 3.",
    "ask": "What is 3/4 of 24?",
    "look_for": {
-    "right": "6",
+    "right": "6, then 18",
     "mistake": "Writes 6: finds 1/4 but does not multiply by 3."
    }
   },

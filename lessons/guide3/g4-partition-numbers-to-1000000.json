@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Write the value of each digit in 74,182.",
-   "ask": "What is the 7 worth?",
+   "ask": "What is the value of each digit in 74,182?",
    "look_for": {
     "right": "70,000 + 4,000 + 100 + 80 + 2",
     "mistake": "Writes 7 + 4 + 1 + 8 + 2: writes the digits, not their values."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "Write the value of each digit, and leave out the 0 ones.",
-   "ask": "What is the 3 worth?",
+   "ask": "What is the value of each digit in 351,640?",
    "look_for": {
     "right": "300,000 + 50,000 + 1,000 + 600 + 40",
     "mistake": "Writes 30,000 for the 3: counts the columns wrong."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "Find the 2 missing parts: the thousands and the tens.",
-   "ask": "What is the 2 worth in 52,318?",
+   "ask": "What are the 2 missing parts?",
    "look_for": {
     "right": "2,000 and 10",
     "mistake": "Writes 2 and 1: writes the digits, not their values."

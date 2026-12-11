@@ -132,14 +132,14 @@
    "say": "Count the cubes in each shape and look for 4.",
    "ask": "Which shapes have 4 cubes?",
    "look_for": {
-    "right": "5 cm³",
-    "mistake": "Circles C: does not count it, but C has 5 cubes."
+    "right": "A, B and D (C has 5 cubes)",
+    "mistake": "Circles C: does not count its cubes, but C has 5."
    }
   },
   {
    "n": 16,
    "say": "Count 1 layer of 6, then double it for 2 layers.",
-   "ask": "How many cubes are in each layer?",
+   "ask": "What is the volume of the solid?",
    "look_for": {
     "right": "12 cm³ (2 layers of 6)",
     "mistake": "Writes 6 cm³: counts only the top layer, not both layers."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "Count 4 on the bottom and 2 on top, with the hidden one.",
-   "ask": "How many cubes are on the bottom layer?",
+   "ask": "What is the volume, with the hidden cube?",
    "look_for": {
     "right": "6 cm³",
     "mistake": "Writes 5 cm³: counts only the cubes it can see, not the hidden one."

@@ -96,7 +96,7 @@
    "say": "Use 8 × 7 = 56 to find 8 × 70, which is 10 times as big.",
    "ask": "What is 23 × 30?",
    "look_for": {
-    "right": "56",
+    "right": "56 · 560 · 69 · 690",
     "mistake": "Writes 69 for 23 × 30: forgets to multiply by 10."
    }
   },

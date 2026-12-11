@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Even + 2 is always even.",
-   "ask": "Is 2 + 2 odd or even?",
+   "ask": "Are the numbers all odd, all even, or do they alternate?",
    "look_for": {
     "right": "6, 8, 10: all even",
     "mistake": "Circles Alternate: does not check each number in the pattern."
@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Odd + 4 is always odd, because 4 is even.",
-   "ask": "Is 1 + 4 odd or even?",
+   "ask": "Are the numbers all odd, all even, or do they alternate?",
    "look_for": {
     "right": "13, 17, 21: all odd",
     "mistake": "Circles Alternate: thinks adding always changes odd to even."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "Look at the units digits: 2, 6, 0, 4, 8 are all even.",
-   "ask": "Is 47 odd or even?",
+   "ask": "Will 47 be in the pattern, and why?",
    "look_for": {
     "right": "No. Every number is even, and 47 is odd.",
     "mistake": "Circles Yes: thinks the pattern could reach any number."

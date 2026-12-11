@@ -160,7 +160,7 @@
    "ask": "How long is the ribbon now in cm?",
    "look_for": {
     "right": "200 cm; 155 cm",
-    "mistake": "Writes 165 cm: makes an exchange mistake in 200 − 45."
+    "mistake": "Writes 165 cm: does not take 1 ten away after the exchange."
    }
   },
   {
@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "Change all 3 lengths to cm before you order them.",
-   "ask": "How many cm is 1,800 mm?",
+   "ask": "What is the order from shortest to longest?",
    "look_for": {
     "right": "150 cm, 1,800 mm, 2 m",
     "mistake": "Writes 2 m first: orders by the numbers 2, 150, 1,800, not by length."

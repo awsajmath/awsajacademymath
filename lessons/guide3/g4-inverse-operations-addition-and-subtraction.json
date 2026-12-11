@@ -177,7 +177,7 @@
    "say": "3,000 is the whole, and 1,200 and 1,800 are the parts.",
    "ask": "What is 1,800 + 1,200?",
    "look_for": {
-    "right": "3,000",
+    "right": "3,000 · 1,800",
     "mistake": "Writes 2,000: does not exchange 10 hundreds for 1 thousand."
    }
   },

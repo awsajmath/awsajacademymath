@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "From 1, jump back 4 to land on −3.",
-   "ask": "What is 1 − 4?",
+   "ask": "What is Tiny's mistake, and what is the correct count?",
    "look_for": {
     "right": "−3, −7. 1 − 4 = −3: Tiny copied the positives (−1) instead of jumping 4.",
     "mistake": "Writes −1, −5 like Tiny: mirrors the positives instead of jumping 4."

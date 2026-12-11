@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "The squares go up by 4 each step.",
-   "ask": "How many squares are added each step?",
+   "ask": "How many squares are in step 4?",
    "look_for": {
     "right": "16",
     "mistake": "Writes 13 or 14: adds the wrong amount, not 4."
@@ -193,9 +193,9 @@
   {
    "n": 22,
    "say": "The pattern adds 3 squares each step.",
-   "ask": "What comes after 10?",
+   "ask": "How many squares are in step 4?",
    "look_for": {
-    "right": "b) 13",
+    "right": "13 (adds 3)",
     "mistake": "Writes 12 or 14: adds 2 or 4, not 3."
    }
   },

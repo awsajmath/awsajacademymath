@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "10 pieces take away 3 pieces leaves 7 tenths of a meter.",
-   "ask": "How many pieces are left?",
+   "ask": "How much ribbon is left?",
    "look_for": {
     "right": "7/10 m = 0.7 m",
     "mistake": "Writes 3/10: gives the part she used, not the part left."

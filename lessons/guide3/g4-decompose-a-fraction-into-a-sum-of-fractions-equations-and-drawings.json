@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "Each whole bar is 5/5, so 2 wholes are 5/5 + 5/5.",
-   "ask": "How many fifths are in 1 whole?",
+   "ask": "How can you write 2 3/5 as a sum of fifths?",
    "look_for": {
     "right": "2 3/5 = 5/5 + 5/5 + 3/5",
     "mistake": "Writes 2 3/5 = 2/5 + 3/5: treats each whole as 1/5."

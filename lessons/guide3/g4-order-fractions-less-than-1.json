@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "All are eighths, so compare the numerators: smallest first.",
-   "ask": "Which fraction is closest to 0?",
+   "ask": "What is the order, smallest first?",
    "look_for": {
     "right": "3/8, 5/8, 7/8",
     "mistake": "Writes 7/8, 5/8, 3/8: puts the greatest first, not ascending."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "All are ninths, so order them by the numerators.",
-   "ask": "Which fraction is the smallest?",
+   "ask": "What is the order, smallest first?",
    "look_for": {
     "right": "1/9, 2/9, 4/9, 7/9",
     "mistake": "Writes 4/9, 1/9, 7/9, 2/9: copies the cards in the given order."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "Same numerators: fifths are the biggest parts, so 4/5 is greatest.",
-   "ask": "Which fraction is the greatest?",
+   "ask": "What is the order, greatest first?",
    "look_for": {
     "right": "4/5, 4/7, 4/9, 4/11",
     "mistake": "Writes 4/11 first: thinks 11ths are big because 11 is big."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Change 3/5 to 9/15, then find numerators bigger than 9 but still below 9/10.",
-   "ask": "Is 14/15 less than 9/10?",
+   "ask": "Which fifteenths are greater than 3/5 but less than 9/10?",
    "look_for": {
     "right": "10/15, 11/15, 12/15, 13/15",
     "mistake": "Includes 9/15: it equals 3/5, so it is not greater."

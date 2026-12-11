@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "Find the first common multiple of 3 and 10, then count on from 1 March.",
-   "ask": "What is the first common multiple of 3 and 10?",
+   "ask": "On what date do they next swim on the same day?",
    "look_for": {
     "right": "31 March (30 is the first common multiple of 3 and 10)",
     "mistake": "Writes 30 March: lands 1 day early when counting on 30 days."

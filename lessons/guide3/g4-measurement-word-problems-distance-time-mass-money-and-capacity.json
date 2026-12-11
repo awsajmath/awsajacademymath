@@ -150,7 +150,7 @@
    "say": "Share 12 pounds into 6 equal parts, then change pounds to ounces.",
    "ask": "How many pounds and ounces does 1 book weigh?",
    "look_for": {
-    "right": "2 pounds",
+    "right": "2 pounds · 32 ounces",
     "mistake": "Writes 72 pounds: multiplies 12 × 6 instead of sharing 12 into 6."
    }
   },

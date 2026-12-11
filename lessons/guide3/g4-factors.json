@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "A factor of 35 divides into 35 with nothing left.",
-   "ask": "Does 10 divide into 35 exactly?",
+   "ask": "Which numbers are factors of 35?",
    "look_for": {
     "right": "1, 5, 7 and 35",
     "mistake": "Circles 70: mixes up factors and multiples."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "Check each number from 1 up to see if it divides 50 exactly.",
-   "ask": "What number goes with 2 to make 50?",
+   "ask": "What are all the factors of 50?",
    "look_for": {
     "right": "1, 2, 5, 10, 25, 50",
     "mistake": "Writes 1, 2, 5, 10, 50: forgets 25, the partner of 2."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "A number with exactly 2 factors has only 1 and itself.",
-   "ask": "What are the factors of 31?",
+   "ask": "Which numbers between 30 and 40 have exactly 2 factors?",
    "look_for": {
     "right": "31 or 37",
     "mistake": "Writes 39: but 39 = 3 × 13, so it has 4 factors."

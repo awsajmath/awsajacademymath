@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Find 1 jug first, 250 × 4, then multiply by 3 jugs.",
-   "ask": "How much does 1 jug hold?",
+   "ask": "About how much does the bucket hold?",
    "look_for": {
     "right": "about 3,000 cm³ (250 × 4 = 1,000; 1,000 × 3 = 3,000)",
     "mistake": "Writes 1,000 cm³: stops after 1 jug and forgets the 3 jugs."

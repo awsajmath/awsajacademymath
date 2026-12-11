@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "Rename one fraction so both have the same denominator.",
-   "ask": "What is 7/4 in twelfths?",
+   "ask": "Which sign goes in each circle?",
    "look_for": {
     "right": "7/4 = 21/12, so 7/4 < 22/12. 9/5 = 18/10, so 18/10 = 9/5",
     "mistake": "Writes 18/10 > 9/5: thinks bigger numbers make a bigger fraction."
@@ -150,7 +150,7 @@
    "say": "Same numerator, so compare the size of each part.",
    "ask": "Which is bigger, 1/4 or 1/8?",
    "look_for": {
-    "right": "Quarters are bigger than eighths. 7/4 = 14/8, so 7/4 m > 7/8 m.",
+    "right": "Fourths are bigger than eighths. 7/4 = 14/8, so 7/4 m > 7/8 m.",
     "mistake": "Agrees with Mona: sees the same numerator, 7, and stops."
    }
   },

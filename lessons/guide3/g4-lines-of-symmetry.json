@@ -150,7 +150,7 @@
    "say": "Think of a kite: one fold makes the two halves match.",
    "ask": "Where is the 1 line of symmetry on your shape?",
    "look_for": {
-    "right": "1 vertical line",
+    "right": "a kite or an isosceles trapezoid, with its 1 line drawn",
     "mistake": "Draws a square or rectangle: these have more than 1 line of symmetry."
    }
   },

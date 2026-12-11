@@ -120,8 +120,8 @@
   },
   {
    "n": 14,
-   "say": "2 wholes are 8 quarters, then add 3 more quarters.",
-   "ask": "How many quarters are in 2 3/4?",
+   "say": "2 wholes are 8 fourths, then add 3 more fourths.",
+   "ask": "How many fourths are in 2 3/4?",
    "look_for": {
     "right": "11/4",
     "mistake": "Writes 8/4: multiplies 2 × 4 but forgets to add the 3."

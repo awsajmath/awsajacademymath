@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "Find each group's total first, then add the 2 totals.",
-   "ask": "How much does each group raise?",
+   "ask": "How much do they raise altogether?",
    "look_for": {
     "right": "12 × 85 = 1,020. 8 × 40 = 320. 1,020 + 320 = QR 1,340.",
     "mistake": "Writes QR 1,020: forgets to add the QR 320 from the 8 children."

@@ -123,7 +123,7 @@
    "say": "Compare from the left: the ten thousands are the first digits that differ.",
    "ask": "Which is greater, 365,008 or 356,008?",
    "look_for": {
-    "right": "1: > · 2: >; < · 3: >; =",
+    "right": ">",
     "mistake": "Writes <: compares the thousands, 5 and 6, not the ten thousands."
    }
   },

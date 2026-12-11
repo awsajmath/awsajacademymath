@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Count the counters in each column, then write the digits in order.",
-   "ask": "How many counters are in the hundreds?",
+   "ask": "What number is shown?",
    "look_for": {
     "right": "2,416",
     "mistake": "Writes 6,142: writes the ones first and the thousands last."

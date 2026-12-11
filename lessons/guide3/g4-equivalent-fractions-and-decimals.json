@@ -142,7 +142,7 @@
    "ask": "How many hundredths is 9/20?",
    "look_for": {
     "right": "45/100 = 0.45",
-    "mistake": "Writes 0.9 or 0.20: copies a digit of 9/20, not making it over 100."
+    "mistake": "Writes 0.920 or 9.20: copies the digits of 9/20."
    }
   },
   {

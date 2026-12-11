@@ -124,7 +124,7 @@
    "ask": "How many full groups of 4 are there?",
    "look_for": {
     "right": "27 ÷ 4 = 6 r 3",
-    "mistake": "Writes 7 r 1: rings a group of 3 that is not full."
+    "mistake": "Writes 6 with no remainder: forgets the 3 left over."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 7,415 ÷ 8?",
    "look_for": {
     "right": "7,415 ÷ 8 = 926 r 7",
-    "mistake": "Writes 927: but 8 × 7 = 56 is more than 55."
+    "mistake": "Writes 926: forgets the remainder of 7."
    }
   },
   {

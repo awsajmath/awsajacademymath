@@ -150,7 +150,7 @@
    "say": "Change 2 L to 2,000 mL, then take away the 3 glasses.",
    "ask": "How much juice is left in the jug?",
    "look_for": {
-    "right": "900 mL; 1,100 mL",
+    "right": "900 mL; 1,100 mL left",
     "mistake": "Takes 900 from 2: does not change 2 L into 2,000 mL first."
    }
   },

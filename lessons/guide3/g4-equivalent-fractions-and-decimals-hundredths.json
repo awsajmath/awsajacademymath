@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "5 hundredths needs a 0 in the tenths place.",
-   "ask": "How many tenths are there in 5/100?",
+   "ask": "What is 5/100 as a decimal?",
    "look_for": {
     "right": "5/100 = 0.05",
     "mistake": "Writes 0.5 for 5/100: mixes up tenths and hundredths."

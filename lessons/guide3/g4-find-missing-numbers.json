@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "36 went down 1, so 45 goes up 1.",
-   "ask": "What is 36 + 45 = 35 + □?",
+   "ask": "What number goes in the box?",
    "look_for": {
     "right": "46",
     "mistake": "Writes 44: moves both numbers down 1, so the total changes."
@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "105 went down 5, so 783 goes up 5.",
-   "ask": "What is 105 + 783 = 100 + □?",
+   "ask": "What number goes in the box?",
    "look_for": {
     "right": "788",
     "mistake": "Writes 778: takes 5 from both numbers, so the total changes."

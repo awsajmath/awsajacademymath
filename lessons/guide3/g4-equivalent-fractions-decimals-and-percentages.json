@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Change 2/5 to a percent, add 50%, then find what is left of 100%.",
-   "ask": "What percent is 2/5?",
+   "ask": "What percent of the class come by car?",
    "look_for": {
     "right": "10% come by car",
     "mistake": "Writes 90%: gives walk and bus, not the rest by car."

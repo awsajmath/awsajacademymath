@@ -150,14 +150,14 @@
    "say": "5 goes into 9 once with 4 left, so exchange 4 thousands for 40 hundreds.",
    "ask": "What is 9,345 ÷ 5?",
    "look_for": {
-    "right": "9 ÷ 5 = 1 r 4, 43 ÷ 5 = 8 r 3, 34 ÷ 5 = 6 r 4, 45",
+    "right": "9,345 ÷ 5 = 1,869",
     "mistake": "Writes 1,001: drops the remainders instead of exchanging them."
    }
   },
   {
    "n": 18,
    "say": "First find the boxes, 8,532 ÷ 9, then share them by 4 trucks.",
-   "ask": "How many boxes are there in all?",
+   "ask": "How many boxes go on each truck?",
    "look_for": {
     "right": "237 boxes on each truck",
     "mistake": "Writes 948: stops after the first step and does not divide by 4."

@@ -141,7 +141,7 @@
    "say": "Add one fraction for each X, so add 3/8 twice.",
    "ask": "How many laps did all the students run?",
    "look_for": {
-    "right": "3 shells",
+    "right": "24/8 = 3 laps",
     "mistake": "Writes 21/8: adds 3/8 only once, not once for each X."
    }
   },
