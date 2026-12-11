@@ -47,7 +47,7 @@
    "n": 2,
    "prompt": "Order the prices from most to least.",
    "kind": "text",
-   "answer_line": "195 dirhams 179 dirhams 279 dirhams 199 dirhams\n___ , ___ , ___ , ___",
+   "answer_line": "195 riyals 179 riyals 279 riyals 199 riyals\n___ , ___ , ___ , ___",
    "read_aloud": "Say: \"Order the prices from most to least.\"",
    "ccss": "",
    "source_lesson": {
@@ -55,9 +55,9 @@
     "url": "lessons/g2-order-numbers-to-1000/",
     "problem": "Exit 2"
    },
-   "answer": "279, 199, 195, 179 dirhams",
-   "answer_full": "279, 199, 195, 179 dirhams",
-   "work": "<p class=\"choices\"><span class=\"ch\">195 dirhams</span><span class=\"ch\">179 dirhams</span><span class=\"ch\">279 dirhams</span><span class=\"ch\">199 dirhams</span></p><p class=\"frame\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "answer": "279, 199, 195, 179 riyals",
+   "answer_full": "279, 199, 195, 179 riyals",
+   "work": "<p class=\"choices\"><span class=\"ch\">195 riyals</span><span class=\"ch\">179 riyals</span><span class=\"ch\">279 riyals</span><span class=\"ch\">199 riyals</span></p><p class=\"frame\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
    "teacher": {
     "introduce": "In this problem we order prices.",
     "say": "“Read it yourself. Most first.”",
