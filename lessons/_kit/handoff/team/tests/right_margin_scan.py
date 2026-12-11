@@ -4,7 +4,9 @@
 A4 portrait pages (sheet.pdf, extra.pdf): the content box ends 11 mm from the right edge. Any dark pixel more than
 1 mm past it, above the footer band (the page-number circle sits there), counts. Needs pdftoppm and Pillow.
 10 Dec: extra.pdf 16 pages before, 0 after; sheet.pdf 15 (fixed by render_sheet2 _lch_fit on their next print).
-cards.pdf has its own layout (nopencil_cards): read its hits by eye."""
+S15, 10 Dec: sheet.pdf 16 pages in 14 files before, 4 pages in 2 files after (g2-turns-and-angles and
+g2-read-and-write-numbers-to-1000-...: a re-print would move problems, left for S14); cards.pdf 37 files (59 pages)
+before, 0 after (nopencil_cards _word_fit). cards.pdf has its own layout (nopencil_cards): read its hits by eye."""
 import json, os, subprocess, sys, tempfile, glob
 from PIL import Image
 root, lst, out = sys.argv[1:4]
