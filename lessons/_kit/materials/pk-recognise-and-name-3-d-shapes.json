@@ -1,0 +1,171 @@
+{
+ "slug": "pk-recognise-and-name-3-d-shapes",
+ "title": "Recognize and name 3-D shapes",
+ "grade": "PK",
+ "class_size": 10,
+ "manipulatives": [
+  "base10_flats",
+  "cubes",
+  "dice",
+  "shapes_3d",
+  "counters",
+  "plates",
+  "containers"
+ ],
+ "materials": [
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Rub the bottom: 1 flat face.",
+   "sources": [
+    "We Do (slide 11)",
+    "You Do (slide 13)",
+    "1 · ★"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Stack 2 cubes: they stack.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "You Do (slide 13)",
+    "1 · ★"
+   ]
+  },
+  {
+   "id": "dice",
+   "item": "Dice",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "printed spinner with a pencil and paper clip",
+   "used_in": "lesson",
+   "example": "Hold a real cube or a dice.",
+   "sources": [
+    "I Do (slide 7)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "2 · ★",
+    "3 · ★★",
+    "Exit 1"
+   ]
+  },
+  {
+   "id": "shapes_3d",
+   "item": "3D shapes (solids)",
+   "amount": "6 per group of 3 or 4 (24 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 6,
+   "class_total": 24,
+   "type": "real",
+   "print_instead": "nets printed on card",
+   "used_in": "lesson",
+   "example": "Hold a party hat or a cone.",
+   "sources": [
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "2 · ★",
+    "Exit 1"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 3 counters on each wing.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Fill one cup with water. Leave one empty.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "containers",
+   "item": "Jugs, cups and containers with water or rice",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "picture card of the jug scale",
+   "used_in": "warm-up or check only",
+   "example": "Fill one cup with water. Leave one empty.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/pk-recognise-and-name-3-d-shapes/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/pk-recognise-and-name-3-d-shapes/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/pk-recognise-and-name-3-d-shapes/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "shapes3d",
+   "name": "3D shapes"
+  },
+  {
+   "id": "shapes2d",
+   "name": "2D shapes"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  }
+ ],
+ "support_line": "",
+ "problems_scanned": 26
+}

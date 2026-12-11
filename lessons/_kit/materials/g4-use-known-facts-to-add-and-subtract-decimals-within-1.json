@@ -1,0 +1,162 @@
+{
+ "slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+ "title": "Use known facts to add and subtract decimals within 1",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "counters",
+  "number_line",
+  "hundred_chart",
+  "pv_chart",
+  "straws",
+  "ruler"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay 10 hundredths counters.",
+   "sources": [
+    "Check 6",
+    "You Do (slide 21)",
+    "You Do (slide 23)",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 8 rows of 7 counters.",
+   "sources": [
+    "Warm-up 1",
+    "I Do (slide 8)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "3 · ★★",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Place value chart and counters (ones, tenths, hundredths), hundred squares, a 0 to 1 number line in tenths.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Place value chart and counters (ones, tenths, hundredths), hundred squares, a 0 to 1 number line in tenths.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Place value chart and counters (ones, tenths, hundredths), hundred squares, a 0 to 1 number line in tenths.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Make the rectangle with straws: 2 of 8 cm, 2 of 5 cm.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay them end to end on a ruler: 26 cm.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-use-known-facts-to-add-and-subtract-decimals-within-1/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-use-known-facts-to-add-and-subtract-decimals-within-1/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "decimalgrid",
+   "name": "Decimal grid"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "column",
+   "name": "Column method (+, −, ×, ÷)"
+  }
+ ],
+ "support_line": "Place value chart and counters (ones, tenths, hundredths), hundred squares, a 0 to 1 number line in tenths.",
+ "problems_scanned": 35
+}
