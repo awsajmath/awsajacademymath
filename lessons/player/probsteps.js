@@ -1663,12 +1663,19 @@
       let res = null, c = 0;
       if (p.op === '+') { const sum = (aj || 0) + (bj || 0) + carry; res = sum % 10; c = sum >= 10 ? 1 : 0; if (j === D - 1 && c) { res = sum; c = 0; } }
       else { res = dig(p.r, j); }
-      const crossed = p.op === '-' && Object.values(ex).some(e => e.from === j && Object.keys(ex).some(k => +k < j && exOn(+k)));   // the exchanged digit is crossed out on the exchange step
+      const crossed = p.op === '-' && Object.entries(ex).some(([k, e]) => e.from === j && exOn(+k));   // only once its own exchange is done   // the exchanged digit is crossed out on the exchange step
       if (shown || (p.op === '-' && exOn(j)) || crossed) {
         if (p.op === '+' && c && j + 1 < D && cOn(j)) s += `<circle cx="${X(j + 1) + 26}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j + 1) + 26, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
-        if (p.op === '-' && ex[j] && exOn(j)) s += `<circle cx="${X(j) - 34}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j) - 34, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
+        // Tim, 11 Dec: an exchange crosses out the digit and writes the new amount above it (the 5 ones crossed out, 15
+        // written), not a small circled 1 beside it
+        const recv = p.op === '-' && ex[j] && exOn(j);
         if (crossed) {
-          s += `<line x1="${X(j) - 20}" y1="160" x2="${X(j) + 20}" y2="124" stroke="${C.carry}" stroke-width="4"/>` + T(X(j) + 28, 108, String((aj || 0) - 1), ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
+          s += `<line x1="${X(j) - 20}" y1="160" x2="${X(j) + 20}" y2="124" stroke="${C.carry}" stroke-width="4"/>` + T(X(j) - (recv ? 22 : 0), 108, String((aj || 0) - 1), ` text-anchor="middle" font-size="30"` + roleTxt('carry'));
+          if (recv) s += `<line x1="${X(j) - 34}" y1="112" x2="${X(j) - 10}" y2="86" stroke="${C.carry}" stroke-width="3"/>`;
+        }
+        if (recv) {
+          if (!crossed) s += `<line x1="${X(j) - 20}" y1="160" x2="${X(j) + 20}" y2="124" stroke="${C.carry}" stroke-width="4"/>`;
+          s += T(X(j) + (crossed ? 20 : 0), 108, String(ex[j].a[j]), ` text-anchor="middle" font-size="30"` + roleTxt('carry'));
         }
         if (shown && res != null && !(j >= String(p.r).length && res === 0)) out.push([j, res]);
       }
