@@ -31,7 +31,7 @@ Built to Tim's decisions of 11 Dec. Before/after pictures: /mnt/project-files/la
 - Papers and guide3: "groups of" (345) and "jump" (29) in G1 and G3 JSON. Warm-up bank measure.py: "jump each interval".
 - Re-rendered the 91 changed lessons (42 G1, 49 G3: index, sheet, extra, cards, group), land_papers.py --parts-only,
   then again after merging main (S10). guide3 realigned for 18 lessons whose slides changed (You Do now one problem
-  per slide with the current renderer); 46 new entries made from the old combined-slide entries.
+  per slide with the current renderer); about 60 new entries made from the old combined-slide entries.
 
 ## Counts
 | | problems with the routine | lessons | by the automatic pass | M12 count on | M12 inverse | Equal groups | Times as many |
@@ -66,5 +66,5 @@ Not run: simplify_bar and nopencil (known failures on main).
   page counts come out of main's own def, so it is renderer drift, not L3).
 - Not done by hand: stories whose numbers are only in a picture (scales, price tags), G3 correspondence (how many
   ways) problems, and stories with QR and dh outside the money lesson. They keep their old How to do it lines.
-- The 46 guide3 entries made for split-out You Do slides use generic lines for the 2nd and later problems
+- The guide3 entries made for split-out You Do slides use generic lines for the 2nd and later problems
   ("Now the next problem, on your own." / "What is your answer to problem N?"); worth a hand pass.
