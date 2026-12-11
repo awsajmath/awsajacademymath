@@ -194,11 +194,17 @@
       run.appendChild(n);
     });
     endRun();
+    // M13: a sequence line followed by a line with only its box ("2, 4, 6," / [box], data from before 10 Dec): one line
+    for (let i = 0; i + 1 < blocks.length; i++) { const a = blocks[i], b = blocks[i + 1];
+      if (a === pic || b === pic || a.tagName !== 'P' || b.tagName !== 'P' || !/(?:\d[\d,.]*\s*,\s*){2,}$/.test(a.textContent.trim())) continue;
+      if (!b.querySelector('.box') || b.textContent.trim() || [...b.children].some(c => !c.matches('.box'))) continue;
+      a.appendChild(doc.createTextNode(' ')); while (b.firstChild) a.appendChild(b.firstChild); a.normalize(); blocks.splice(i + 1, 1); }
     blocks.forEach(el => {
       if (el.matches('.vis') || el.matches('svg')) { (el.matches('svg') ? [el] : [...el.querySelectorAll('svg')].filter(sv => !sv.parentElement.closest('svg'))).forEach(sv => { const f = fitSvg(sv); if (f) parts.push(f); }); return; }
       if (el.matches('.choices')) { parts.push({ t: 'chs', list: [...el.querySelectorAll('.ch')].map(x => x.textContent.trim()) }); return; }
       if (el.matches('.wline')) { parts.push({ t: 'wl' }); return; }
       const cl = el.cloneNode(true);
+      seqWrapDom(cl, '.box');                       // M13: a sequence and its box in the missing place stay on one line
       cl.querySelectorAll('.box').forEach(b => {
         const n = +b.getAttribute('data-n') || 0, an = isKey ? String(BA[bi] || '') : null; bi++;
         const t = doc.createElement('span'); t.innerHTML = n ? digitBox(n, an || null, true) : wideBox(an || null);
@@ -325,7 +331,7 @@
       choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? clocksIn(c) : c) : [], boxes: it.boxes || 0, frac_boxes: Array.isArray(it.frac_boxes) ? it.frac_boxes : null, answer_line: it.answer_line || '',
       read_aloud: ra, ccss: it.ccss || [], source_lesson: it.source_lesson || null,
       teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '',
-      work: typeof it.work === 'string' ? it.work : null, pic_mm: +it.pic_mm || 0, pic_span: +it.pic_span || 0,
+      work: typeof it.work === 'string' ? it.work : null, pic_mm: +it.pic_mm || 0, pic_span: +it.pic_span || 0, display: it.display || '',
       inline: !!it.inline_answer && /\bdata-(?:qf?|write)="/.test(it.svg || '') };
     if (typeof o.source_lesson === 'string') o.source_lesson = { title: o.source_lesson.replace(/-/g, ' '), url: '/lessons/' + o.source_lesson + '/' };
     // a drawing's key-only parts (class "pp-add": the ten that is added on a step) are left out of the student view
@@ -391,6 +397,47 @@
   }
 
   /* ---------------------------------------------------------------- 3. drawing */
+  /* M13 (Tim, 10 Dec, option B): in a sequence or counting pattern with a missing number, the answer box sits IN the
+     sequence at the missing place ("4,000, 5,000, 6,000, [box]"; "35, [box], 45, 50") and stays on one line with the
+     numbers: the run of numbers and blanks is one unbreakable piece (.pp-seq, white-space: nowrap), so the box never
+     wraps off alone; a card too narrow for it takes more columns (lay() reads its min-content width), else the run goes
+     under the words as a whole. No space between a box and the comma after it ("[box], 45", not "[box] , 45").
+     warmup/fit.py Card measures the run the same way (('seq', ...) answer-line items). */
+  const SEQ_TOK = '(?:\\d{1,3}(?:,\\d{3})+|\\d+(?:\\.\\d+)?|_{3,})';
+  const SEQ_RUN = new RegExp(SEQ_TOK + '(?:\\s*,\\s*' + SEQ_TOK + ')+(?:\\s*,)?', 'g');
+  // a line split into [text, is a sequence run with a blank in it]
+  const seqSplit = line => { const out = []; let at = 0; String(line).replace(SEQ_RUN, (m, i) => {
+    if (!/_{3,}/.test(m)) return m;
+    if (i > at) out.push([line.slice(at, i), false]); out.push([m.replace(/(_{3,})\s+(?=,)/g, '$1'), true]); at = i + m.length; return m; });
+    if (at < line.length) out.push([line.slice(at), false]); return out; };
+  // a quick fact that is a sequence with its blank at the end ("20, 30, 40,": K warm-up facts, warmup/render.py form seq):
+  // its line with the blank, drawn in the question line itself (no answer line under it)
+  const seqFact = o => !o.choices.length && !o.svg && !o.image && !o.parts && !o.column && o.kind !== 'fraction' &&
+    (o.display === 'seq' && /_{3,}/.test(o.answer_line) ? o.answer_line : !o.answer_line && /^(?:\d[\d,.]*\s*,\s*){2,}$/.test(o.prompt) ? o.prompt + ' ___' : '');
+  // the same in a work line (the paper's own HTML, workParts): the run of numbers and boxes (boxSel) round each box
+  // becomes one span.pp-seq; player.js seqGlue does this on the slides
+  const SEQ_NUM = '(?:\\d{1,3}(?:,\\d{3})+|\\d+(?:\\.\\d+)?)';
+  const SEQ_BEFORE = new RegExp('(?:' + SEQ_NUM + '\\s*,\\s*)+$'), SEQ_AFTER = new RegExp('^(?:\\s*,\\s*' + SEQ_NUM + ')+(?:\\s*,)?');
+  function seqWrapDom(root, boxSel) {
+    const isBox = n => !!n && n.nodeType === 1 && n.matches(boxSel), isSep = n => !!n && n.nodeType === 3 && /^\s*,\s*$/.test(n.nodeValue);
+    root.querySelectorAll(boxSel).forEach(j => {
+      if (j.closest('.pp-seq, svg')) return;
+      const run = [j];
+      for (let t = j.nextSibling; isSep(t) && isBox(t.nextSibling); t = t.nextSibling.nextSibling) run.push(t, t.nextSibling);
+      for (let t = j.previousSibling; isSep(t) && isBox(t.previousSibling); t = t.previousSibling.previousSibling) run.unshift(t.previousSibling, t);
+      const pre = run[0].previousSibling, post = run[run.length - 1].nextSibling;
+      const mb = pre && pre.nodeType === 3 ? SEQ_BEFORE.exec(pre.nodeValue) : null, ma = post && post.nodeType === 3 ? SEQ_AFTER.exec(post.nodeValue) : null;
+      const prev = pre && pre.nodeType === 3 && !pre.nodeValue.trim() && pre.previousSibling && pre.previousSibling.nodeType === 1 && pre.previousSibling.classList.contains('pp-seq') ? pre.previousSibling : null;
+      if (!mb && !ma && !prev) return;
+      let g = prev;
+      if (g) g.appendChild(pre);
+      else { g = root.ownerDocument.createElement('span'); g.className = 'pp-seq'; run[0].before(g); }
+      if (mb) { pre.nodeValue = pre.nodeValue.slice(0, mb.index); g.appendChild(root.ownerDocument.createTextNode(mb[0])); }
+      run.forEach(n => g.appendChild(n));
+      if (ma) { post.nodeValue = post.nodeValue.slice(ma[0].length); g.appendChild(root.ownerDocument.createTextNode(ma[0])); }
+      g.childNodes.forEach(n => { if (n.nodeType === 3 && isBox(n.previousSibling)) n.nodeValue = n.nodeValue.replace(/^\s+(?=,)/, ''); });
+    });
+  }
   // the joined answer box (DESIGN_RULES 1, Option 2): one box, dashed dividers, one space per digit; keys in red
   function digitBox(n, digits, hide) {
     const d = digits == null ? [] : String(digits).replace(/,/g, '').split('');
@@ -423,7 +470,9 @@
     }
     // a fraction answer (frac_boxes: digits in the whole number, the top, the bottom): stacked boxes with a fraction bar
     const fb = o.kind === 'fraction' && o.frac_boxes, fk = key ? /^\s*(?:(\d+)\s+)?(\d+)\s*\/\s*(\d+)\s*$/.exec(String(o.paper_answer || o.answer || '')) || [] : [];
-    if (o.inline && !o.choices.length) ans = '';            // the picture holds the answer box: no second box
+    const sqf = seqFact(o);
+    if (sqf) ans = '';                                      // a sequence fact (M13): its box is in the question line
+    else if (o.inline && !o.choices.length) ans = '';            // the picture holds the answer box: no second box
     else if (fb) ans = `<div class="pp-aline">${fb[0] ? digitBox(fb[0], fk[1], true) : ''}<span class="pp-fbox">${digitBox(fb[1], fk[2], true)}<b></b>${digitBox(fb[2], fk[3], true)}</span></div>`;
     else if (o.column) {
       const C = o.column, kdig = kd ? String(kd).replace(/,/g, '') : '';
@@ -442,16 +491,20 @@
       const nb = (o.answer_line.match(/_{3,}/g) || []).length, nums = key ? String(o.paper_answer || o.answer || '').match(/\d[\d,]*/g) || [] : [];
       const xy = nb === 2 && /\(\s*_{3,}\s*,\s*_{3,}\s*\)/.test(o.answer_line);
       let bi = 0;
-      ans = `<div class="pp-aline${xy ? ' pp-xyline' : ''}">${esc(o.answer_line).replace(/_{3,}/g, () => { const i = bi++;
+      const boxes = t => esc(t).replace(/_{3,}/g, () => { const i = bi++;
         const n = Array.isArray(o.boxes) ? o.boxes[i] : i ? 1 : o.boxes, d = nb > 1 ? (nums.length === nb ? nums[i] : null) : kd;
         const b = digitBox(n || (d ? String(d).replace(/,/g, '').length : 1), d, true);
-        return xy ? `<span class="pp-xy ${i ? 'pp-y' : 'pp-x'}">${b}<small>${i ? 'y up' : 'x across'}</small></span>` : b; })}</div>`;
+        return xy ? `<span class="pp-xy ${i ? 'pp-y' : 'pp-x'}">${b}<small>${i ? 'y up' : 'x across'}</small></span>` : b; });
+      // a sequence with a blank (M13): the run of numbers and boxes is one unbreakable piece, the box in its place
+      const segs = xy ? [[o.answer_line, false]] : seqSplit(o.answer_line);
+      ans = `<div class="pp-aline${xy ? ' pp-xyline' : ''}">${segs.map(([t, q]) => q ? `<span class="pp-seq">${boxes(t)}</span>` : boxes(t)).join('')}</div>`;
     }
     else ans = `<div class="pp-aline">${digitBox(o.boxes, kd, true)}</div>`;
     if (o.side) cls += ' pp-side';
     if (o.inline && !ans) cls += ' pp-inl';           // the answer is written in the picture: the picture may grow more
     const pr = o.column ? (o.column.op === '+' ? 'Add.' : 'Subtract.') : o.prompt;
-    return `<div class="pp-card${cls}"${o.svg && o.pic_mm && o.pic_span > 1 ? ` data-span="${Math.round(o.pic_span)}"` : ''}><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(pr)}</span></div>` +
+    const prH = sqf ? `<span class="pp-seq">${esc(sqf.replace(/(_{3,})\s+(?=,)/g, '$1')).replace(/_{3,}/, () => digitBox(o.boxes, kd, true))}</span>` : esc(pr);
+    return `<div class="pp-card${cls}${sqf ? ' pp-seqf' : ''}"${o.svg && o.pic_mm && o.pic_span > 1 ? ` data-span="${Math.round(o.pic_span)}"` : ''}><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${prH}</span></div>` +
       // a quick fact's picture (pic_mm: its height): drawn small, so the card stays a quick fact; --pw its width at that
       // height (PK4 to G2 print it beside the answer box when both fit the card's width, else above it: PRINT_CSS .pfside);
       // pic_span 2 (data-span): the fact takes 2 columns of the facts grid, so a wide picture has its box beside it
@@ -713,6 +766,8 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
 .pbside > .pp-fig{flex:0 0 auto;width:calc(var(--fh,0px) * var(--far,1))}.pbside > .pp-aline,.pbside > .pp-choices,.pbside > .pp-circle{flex:1 1 0;min-width:0}.pbside > .pp-aline{justify-content:flex-start}
 .gstretch .pp-card.pbside{align-content:center}.gstretch .pp-card.pbside > *{margin-top:0;margin-bottom:0}
 .pp-aline{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1mm 2mm;font:400 var(--lf) Andika,sans-serif}
+/* M13: a sequence with its box in the missing place is one piece on one line (paper.js seqSplit, seqFact) */
+.pp-seq{display:inline-block;white-space:nowrap}.pp-seq .pp-box{margin:0 .3mm}.pp-seqf .pp-ch{align-items:center}
 .pp-fbox{display:inline-flex;flex-direction:column;align-items:center;gap:1mm;margin-left:1.5mm;vertical-align:middle}.pp-fbox b{display:block;width:100%;border-top:.6mm solid #111}
 /* a quick fact's fraction answer: the two boxes one over the other, a little smaller, so the facts row stays low */
 .gf .pp-fbox{gap:.5mm}.gf .pp-fbox .pp-box i{height:calc(var(--dw) * .78)}

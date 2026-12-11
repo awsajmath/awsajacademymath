@@ -358,6 +358,61 @@ def _text_item(s, font='andika-400', pt=17):
     return (tw(s, font, pt), lh(font, pt), s, font, pt) if s else None
 
 
+# M13 (Tim, 10 Dec, option B): a sequence with a missing number keeps its answer box in the missing place, on one line with
+# the numbers (paper.js SEQ_RUN, seqSplit, seqFact): the run of numbers and blanks is one unbreakable piece (.pp-seq)
+_SEQ_TOK = r'(?:\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?|_{3,})'
+_SEQ_RUN = re.compile(_SEQ_TOK + r'(?:\s*,\s*' + _SEQ_TOK + r')+(?:\s*,)?')
+
+
+def seq_split(line):
+    """[(text, a sequence run with a blank in it)], as paper.js seqSplit (no space between a blank and its comma)."""
+    out, at = [], 0
+    for m in _SEQ_RUN.finditer(line or ''):
+        if '___' not in m.group(0): continue
+        if m.start() > at: out.append((line[at:m.start()], False))
+        out.append((re.sub(r'(_{3,})\s+(?=,)', r'\1', m.group(0)), True)); at = m.end()
+    if at < len(line or ''): out.append((line[at:], False))
+    return out
+
+
+_SEQ_NUM = r'(?:\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)'
+_SEQ_BEFORE = re.compile(r'(?:' + _SEQ_NUM + r'\s*,\s*)+$')
+_SEQ_AFTER = re.compile(r'^(?:\s*,\s*' + _SEQ_NUM + r')+(?:\s*,)?')
+
+
+def _seq_items(items):
+    """A work line's items with each sequence run round a box ("2, 4, 6, <box>", "20, <box>, 40") made one ('seq', toks)
+    item, as paper.js seqWrapDom wraps it in a no-wrap span."""
+    out, i = list(items), 0
+    while i < len(out):
+        if out[i][0] != 'box': i += 1; continue
+        j = i                                            # boxes in a row with ", " between them
+        while j + 2 < len(out) and out[j + 1][0] == 't' and re.fullmatch(r'\s*,\s*', out[j + 1][1]) and out[j + 2][0] == 'box': j += 2
+        pre = out[i - 1] if i and out[i - 1][0] == 't' else None
+        post = out[j + 1] if j + 1 < len(out) and out[j + 1][0] == 't' else None
+        mb = _SEQ_BEFORE.search(pre[1]) if pre else None
+        ma = _SEQ_AFTER.match(post[1]) if post else None
+        if not mb and not ma: i = j + 1; continue
+        toks = ([('t', mb.group(0))] if mb else []) + [('box', x[1]) if x[0] == 'box' else ('t', x[1].lstrip()) for x in out[i:j + 1]] \
+            + ([('t', ma.group(0).lstrip())] if ma else [])
+        new = ([('t', pre[1][:mb.start()])] if mb else []) + [('seq', toks)] + ([('t', post[1][ma.end():])] if ma else [])
+        a, b = (i - 1 if mb else i), (j + 2 if ma else j + 1)
+        out[a:b] = new; i = a + len(new)
+    return out
+
+
+def seq_fact(it):
+    """A quick fact that is a sequence with its blank at the end ("20, 30, 40,"; warmup/render.py form seq): its line with
+    the blank, drawn in the question line (paper.js seqFact); else ''."""
+    if it.get('choices') or it.get('svg') or it.get('image') or it.get('work') is not None and isinstance(it.get('work'), str) \
+            or it.get('kind') == 'fraction':
+        return ''
+    al, pr = it.get('answer_line') or '', plain(it.get('prompt'))
+    if it.get('display') == 'seq' and '___' in al: return al
+    if not al and re.fullmatch(r'(?:\d[\d,.]*\s*,\s*){2,}', pr): return pr + ' ___'
+    return ''
+
+
 # ------------------------------------------------------------------------------------------------ one card
 class Card:
     """A question card as paper.js card() draws it, ready to be measured at any width."""
@@ -382,7 +437,14 @@ class Card:
         self.order = []           # the card's blocks after the question line, in order: 'fig' or an answer block's kind
         work = it.get('work') if isinstance(it.get('work'), str) else None
         svg = it.get('svg') or ''
-        if work is not None:
+        # a sequence fact (M13): its line with the box is the question line, no answer line under it
+        sq = seq_fact(it)
+        self.seqf = re.sub(r'(_{3,})\s+(?=,)', r'\1', sq) if sq else ''
+        try: self.seqn = max(int(float(it.get('boxes') or 0)), 1) if not isinstance(it.get('boxes'), list) else 1
+        except (TypeError, ValueError): self.seqn = 1
+        if sq:
+            self.head = [self.seqf]
+        elif work is not None:
             self._work(svg, work)
         else:
             ph = float(it.get('pic_mm') or 0)
@@ -444,7 +506,22 @@ class Card:
             try: n = max(int(float(it.get('boxes') or 0)), 1)
             except (TypeError, ValueError): n = 1
             al = it.get('answer_line') or ''
-            if al:
+            sg = seq_split(al) if al else []
+            if any(q for _, q in sg):
+                # a sequence with its box in the missing place (M13): the run is one unbreakable item (paper.js .pp-seq)
+                items, k = [], 0
+                for t, q in sg:
+                    if not q:
+                        if t.strip(): items.append(('t', t))
+                        continue
+                    toks = []
+                    for j, x in enumerate(re.split(r'(_{3,})', t)):
+                        if j % 2: toks.append(('box', n if k == 0 else 1)); k += 1
+                        elif x: toks.append(('t', x))
+                    items.append(('seq', toks))
+                self.ans.append(('aline', items))
+                self.line = len(re.sub(r'_{3,}', '', al)) + 4 * (max(n, 1) + max(k - 1, 0))
+            elif al:
                 parts = re.split(r'_{3,}', al, maxsplit=1)
                 items = []
                 if parts[0].strip(): items.append(('t', parts[0]))
@@ -510,6 +587,7 @@ class Card:
                         items.append(('vboxes', ns))
                     else: items.append(('t', k.textc()))
             if txt: items.append(('t', ''.join(txt)))
+            items = _seq_items(items)                         # M13: a sequence and its boxes, one unbreakable run
             items = [x for x in items if not (x[0] == 't' and not x[1].strip())]
             self.ans.append(('aline', items)); self.order.append('aline')
             text = el.textc()
@@ -561,6 +639,7 @@ class Card:
 
     def _head_lines(self, width):
         """Lines of the question line wrapped at width mm."""
+        if self.seqf: return 1                        # a sequence fact's line never wraps (paper.js .pp-seq)
         return sum(nlines(s, width, 'andika-700', self.pf) for s in self.head)
 
     def _head_h(self, L):
@@ -602,6 +681,12 @@ class Card:
                 out.append((tw(v, 'andika-700', self.lf) + 5.2 + 3 * PX + 1.6, self.lf * 1.5 * PT + 3 * PX, None, None, None))
             elif k == 'isvg':
                 out.append((12 * v, 12, None, None, None))
+            elif k == 'seq':                           # a sequence run with its boxes (M13): one piece, never wrapped
+                w, h = 0.0, lh('andika-400', self.lf)
+                for tk, tv in v:
+                    if tk == 'box': bw, bh = self.box(tv, dw, gf); w += bw + .6; h = max(h, bh)
+                    else: w += tw(tv, 'andika-400', self.lf)
+                out.append((w, h, None, None, None))
             elif k == 'vboxes':
                 bs = [self.box(n, dw, gf) for n in v]
                 out.append((sum(b[0] for b in bs) + 2 * PX * (len(bs) - 1), max(b[1] for b in bs) + .5, None, None, None))
@@ -761,7 +846,21 @@ class Card:
         if max(45 if f['clock'] else 15, f['lab'] * 3.5) * (f['ar'] or 1) > avail - .3: return None
         return aw, self.ans_h(self.ans[0], W - 7, self.dw, cw=W - 1)[0], avail
 
+    def _seq_wh(self, dw, gf):
+        """(width, height) of a sequence fact's line (M13, paper.js seqFact): the numbers in the question's font and the
+        joined box in the missing place (.3 mm margin each side), on one line."""
+        parts = re.split(r'(_{3,})', self.seqf)
+        w, h = 0.0, self.pf * 1.2 * PT
+        for i, t in enumerate(parts):
+            if not t: continue
+            if i % 2:
+                bw, bh = self.box(self.seqn if i == 1 else 1, dw, gf); w += bw + .6; h = max(h, bh)
+            else: w += tw(t, 'andika-700', self.pf)
+        return w, h
+
     def _fact1(self, inner, dw, gf, cgap, rgap):
+        if self.seqf:                                 # the number, then the sequence with its box (one line, M13)
+            return max(self._head_h(1), self._seq_wh(dw, gf)[1] + .5)
         chw = 8 + 2.5 + max(tw(s, 'andika-700', self.pf) for s in self.head)
         its = []
         for a in self.ans:
@@ -798,7 +897,7 @@ class Card:
         gives a card at least this width (2 quick-fact columns, or the full row)."""
         dw = (20 if young else 12) if gf else self.dw
         pad = 5 if gf else 4 if any(a[0] == 'clk' for a in self.ans) else 7
-        w = 8 + 2.5 + max([tw(x, 'andika-700', self.pf) for s in self.head for x in pieces(s)] or [0])
+        w = 8 + 2.5 + (self._seq_wh(dw, gf)[0] if self.seqf else max([tw(x, 'andika-700', self.pf) for s in self.head for x in pieces(s)] or [0]))
         for a in self.ans:
             if a[0] == 'aline':
                 for iw, _, t, f, p in self.aline_items(a[1], dw, gf):

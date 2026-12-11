@@ -36,7 +36,7 @@ L = dict(
     wrm="WRM Year 1 · Spring Block 1 · Step 6",
     prereq=[
         dict(q=wq("How many in a full ten frame?", tf1(10, cell=44), "{B}"), a="10", slide="How many counters fill a ten frame?"),
-        dict(q=f'What comes next?<p class="big">16, 17, 18,</p><p class="big">{SBOX}</p>', a="19", slide="16, 17, 18, ___"),
+        dict(q=f'What comes next?<p class="big">16, 17, 18, {SBOX}</p>', a="19", slide="16, 17, 18, ___"),
         dict(q=wq("Write the number.", teen_v(14, cell=40), "{B}"), a="14", slide="1 full ten and 4 ones. Write the number."),
     ],
     intro=dict(
