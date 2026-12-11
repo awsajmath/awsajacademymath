@@ -1565,6 +1565,9 @@
   function nlRange(lo0, hi0, p) {
     if (p && p.range && p.range[1] > p.range[0]) return lineSteps(p.range[0], p.range[1]);   // the problem's own line
     if (lo0 >= 0 && hi0 <= 10) return { lo: 0, hi: 10, tick: 1, lab: 1 };
+    // numbers within ten of each other (8 + 4): a ten-wide window round them (5 to 15), so the ticks and their labels are
+    // big (quality check, 11 Dec: 0 to 20 made every label tiny); else 0 to 20
+    if (lo0 >= 0 && hi0 <= 20 && hi0 - lo0 <= 9) { const a = Math.max(0, Math.floor((lo0 - 1) / 5) * 5); if (a + 10 >= hi0) return { lo: a, hi: a + 10, tick: 1, lab: 1 }; }
     if (lo0 >= 0 && hi0 <= 20) return { lo: 0, hi: 20, tick: 1, lab: 1 };
     const span = Math.max(1, hi0 - lo0); let u = Math.pow(10, Math.ceil(Math.log10(span + 1)));
     u = Math.max(u, 10);
@@ -1614,15 +1617,16 @@
       let role = p.groups ? (v === p.start && st.showStart && st.startRole && st.startRole !== 'given' ? st.startRole : 'done') : v === p.start && st.showStart ? (st.startRole || 'given') : GIVEN.some(g => near(g, v)) && (p.blank === 'b' || !near(v, p.ans)) ? 'given' : 'done';
       if (st.lit.some(y => near(y, v))) role = role === 'given' ? 'givennow' : 'now';
       if (st.final && (p.blank === 'a' ? !hopIsAns(p) && near(v, p.ans) : !p.blank && near(v, lastTo))) role = 'res';
-      const fs = (R0 - L0) / (hi - lo) < 70 ? 26 : 30, hw = (fmt(v).length * fs * 0.6 + (/^given/.test(role) ? 0 : 21)) / 2 + 4;   // tight ticks (0 to 20): a little smaller
+      const px = (R0 - L0) / ((hi - lo) / R.tick), fs = px < 50 ? 26 : px < 80 ? 32 : 38, hw = (fmt(v).length * fs * 0.6 + (/^given/.test(role) ? 0 : 21)) / 2 + 4;   // tight ticks (0 to 20): a little smaller
       let row = 0; while (placed.some(([px, pw, r]) => r === row && Math.abs(px - x) < pw + hw)) row++;
       placed.push([x, hw, row]); const dy = row * 44;
       s += `<line x1="${x}" y1="${Y - 14}" x2="${x}" y2="${Y + 14}" stroke="${C.line}" stroke-width="4"/>`;
       s += tag(x, Y + 52 + dy, fmt(v), role, fs);
     });
     // the context labels, small and grey, where no big label sits
-    ctx.forEach(v => { const x = X(v), w = fmt(v).length * 13 / 2 + 4; if (placed.some(([px, pw, r]) => r === 0 && Math.abs(px - x) < pw + w)) return;
-      s += T(x, Y + 44, fmt(v), ` text-anchor="middle" font-size="24" fill="${C.done}" class="ps-ctxl"`); });
+    const cfs = (R0 - L0) / ((hi - lo) / R.lab) >= 80 ? 32 : 24;
+    ctx.forEach(v => { const x = X(v), w = fmt(v).length * cfs * 0.55 / 2 + 2; if (placed.some(([px, pw, r]) => r === 0 && Math.abs(px - x) < pw + w)) return;
+      s += T(x, Y + 44, fmt(v), ` text-anchor="middle" font-size="${cfs}" fill="${C.done}" class="ps-ctxl"`); });
     // labels moved a row lower: the drawing grows to hold them
     const rows = placed.reduce((m, q) => Math.max(m, q[2]), 0);
     if (rows) s = s.replace(`viewBox="0 0 1000 ${H}"`, `viewBox="0 0 1000 ${H + rows * 44}"`);
@@ -2337,7 +2341,18 @@
       if (!an.every(x => ln.some(y => near(x, y))) || (signs.length && !an.length && !signs.every(g => (lastS.text + lastS.change).includes(g))) || (tf.length && tf.join(' ') !== tfL.slice(-tf.length).join(' '))) lastS.change = lastS.change ? lastS.change + ' · ' + ansT : ansT; }
     if (!src.example) cardExtras(src, it.el);
     if (!src.example) src.keys = it.boxes.map(b => b.an).filter(Boolean);
-    const model = words ? { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) } : buildModel(src);
+    let model = words ? { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) } : buildModel(src);
+    // a number line only for a number line problem (quality check, 11 Dec): its jumps must land on the card's answer, and the
+    // steps must not work on another model (a ten frame, a bar, counters, a clock, angles); else the steps in words beside
+    // the card's own picture
+    try { if (!window.AWSAJ_NLGUARD_OFF && !words && model && model.kind === 'parts' && model.parts.some(p => p && p.vis === 'hops') && !src.example) {
+      const keyN = nums(src.keys && src.keys.length ? src.keys.join(' ') : ansNums(src.answer)), land = [];
+      model.parts.forEach(p => { if (p && p.vis === 'hops') { land.push(p.ans, p.end, p.start); (p.hops || []).forEach(h => land.push(h.to, h.size)); } });
+      const other = /\b(ten[- ]?frames?|bar model|the bar|top bar|clock|o'clock|minutes?|angles?|degrees?|tally|domino(es)?|charts?|graphs?|pictograms?|triangles?)\b|°/i.test(src.steps.map(x => x.text + ' ' + (x.change || '')).join(' ') + ' ' + src.prompt);
+      const lands = keyN.length && keyN.every(n => land.some(x => x != null && near(x, n)));
+      const own = cardPicHTML(it);   // only when the card has its own picture to show instead (never a blank side)
+      if (own && (other || (keyN.length && !lands))) { model = { kind: 'words', ans: ansCore(src.answer), html: own }; S.words[it.q] = S.words[it.q] || 'not a number line'; }
+    } } catch (e) { }
     // the picture's answer label says the whole answer too ("True. True. False.", not "True. True")
     if (model.kind === 'pic' && model.ans === ansT0 && ansT !== ansT0) model.ans = ansT;
     // a scripted model brings its own steps (the lesson's list is kept as src.lesson)
@@ -2598,7 +2613,10 @@
       `<div class="ps-prog"></div><ol class="ps-prev" aria-hidden="true"></ol><div class="ps-big" aria-live="polite"></div><button type="button" class="ps-arr ps-next" title="Next step (→)" aria-label="Next step"><span class="ps-nt">Next step</span>${icon('chevron-right')}</button></div><div class="ps-dots" aria-hidden="true"></div>`);
     // the goal line at the top (Tim, 11 Dec: every step has a purpose): "We find how many now." gives "Goal: find how many now"
     let goal = String(data.src.goal || '').replace(/^\s*we\s+/i, '').replace(/[.\s]+$/, '').replace(/^find:\s*/i, 'find ');
-    if (/^find\b.*[?□].*=|^find\b.*=.*[?□]/i.test(goal)) goal = 'find the missing number';   // "find: 7 + ? = 10"
+    if ((goal.match(/=/g) || []).length > 1) goal = 'find the missing numbers';   // "find: 8 − 1 = ? 18 − 1 = ?"
+    const gEnd = /^find\s+(.+?)\s*=\s*[?□]$/i.exec(goal);
+    if (gEnd) goal = 'find ' + gEnd[1];   // "find: 4 + 8 = ?" gives "find 4 + 8"
+    else if (/^find\b.*[?□].*=|^find\b.*=.*[?□]/i.test(goal)) goal = 'find the missing number';   // "find: 7 + ? = 10"
     goal = goal.replace(/\?$/, '');
     if (goal && !/^(find the answer|work( it)? out|solve( it)?|answer)$/i.test(goal)) box.querySelector('.ps-head').insertAdjacentHTML('afterbegin', `<span class="ps-goalbar"><span class="ps-gi" aria-hidden="true">◎</span><b>Goal:</b> ${stackFr(esc(goal))}</span>`);
     box.querySelector('.ps-ctl').insertAdjacentHTML('afterbegin', `<button type="button" class="ps-allbtn" title="All steps">${icon('list')}<span>All steps</span></button>`);
@@ -2879,6 +2897,10 @@
       if (i < 0) { pre += n.nodeValue; if (pre.length > 26) return; continue; }
       const t = (pre + n.nodeValue.slice(0, i)).trim();
       if (!t || t.length > 26 || t.split(/\s+/).length > 4 || /\d.*\d/.test(t) || !/[A-Za-z]/.test(t) || pre) return;
+      // a title only when it helps: a word or more ("Ones", "Check"), over a real step (3 or more words, or some math);
+      // never one letter, never over a fragment ("COUNT / 7.", "SAME / circle Yes"; quality check, 11 Dec)
+      const rest = (n.nodeValue.slice(i + 1) + [...(function* () { let m; while ((m = tw.nextNode())) yield m.nodeValue; })()].join('')).trim();
+      if (t.length < 3 || !(rest.split(/\s+/).filter(x => /[A-Za-z0-9]/.test(x)).length >= 3 || /[=+−×÷<>]/.test(rest))) return;
       n.nodeValue = n.nodeValue.slice(i + 1).replace(/^\s+/, '');
       w.insertAdjacentHTML('afterbegin', `<span class="ps-st">${esc(t)}</span>`); return; }
   }

@@ -62,6 +62,8 @@ const VIEW = () => {
       await p.evaluate(() => { window.__ev = []; });
       const opened = await p.evaluate(q => window.AwsajSteps.open(q), it.q); await wait(250);
       if (!opened) { textOnly.push(it.q + ' (did not open)'); continue; }
+      // steps in words beside the card's own picture (Tim, 11 Dec: split; the quality check's number line rule): no drawing
+      if (await p.evaluate(q => !!window.AwsajSteps.words()[q], it.q)) { await p.evaluate(() => window.AwsajSteps.close()); continue; }
       let v = await p.evaluate(VIEW), M = v.st.total, prev = null, changes = 0;
       modes[v.st.mode] = (modes[v.st.mode] || 0) + 1; sources[v.st.source] = (sources[v.st.source] || 0) + 1;
       for (let k = 1; k <= M; k++) {
