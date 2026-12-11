@@ -1,0 +1,140 @@
+{
+ "slug": "g5-similar-shapes",
+ "title": "Similar shapes",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "mult_chart",
+  "geoboard",
+  "grid_paper",
+  "counters",
+  "cubes"
+ ],
+ "materials": [
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Squared paper, colored pens for matching sides, a multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "geoboard",
+   "item": "Geoboard and bands",
+   "amount": "1 board per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "dot paper",
+   "used_in": "lesson",
+   "example": "Build shape A on squared paper or a geoboard: sides 3, 2.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "... 15 more"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build shape A on squared paper or a geoboard: sides 3, 2.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "... 15 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "15 counters per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take 12 counters. Make groups of 4: 3 groups.",
+   "sources": [
+    "Check 7"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 7 rows of 12 cubes; split each row into 10 and 2.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "Check 6"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-similar-shapes/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-similar-shapes/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "ruletable",
+   "name": "Rule table"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "shapes2d",
+   "name": "2D shapes"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  }
+ ],
+ "support_line": "Squared paper, colored pens for matching sides, a multiplication chart.",
+ "problems_scanned": 37
+}

@@ -1,0 +1,217 @@
+{
+ "slug": "g2-solve-longer-by-problems-using-bar-models",
+ "title": "Solve 'longer by' problems using bar models",
+ "grade": "G2",
+ "class_size": 10,
+ "manipulatives": [
+  "straws",
+  "number_line",
+  "paper_to_fold",
+  "ruler",
+  "string",
+  "counters",
+  "base10_rods",
+  "base10_units",
+  "cubes",
+  "ten_frames"
+ ],
+ "materials": [
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Make a triangle with 3 straws. Put a counter where 2 straws meet.",
+   "sources": [
+    "Warm-up 2",
+    "We Do (slide 11)"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Walk a number line on the floor from 17 to 54.",
+   "sources": [
+    "You Do (slide 16)",
+    "3 · ★★",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cubes, paper strips, rulers, a number line to 100.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cubes, paper strips, rulers, a number line to 100.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut a strip of 24 cm for the green ribbon.",
+   "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 17)",
+    "4 · ★★★"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 17 counters in pairs.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "15 rods per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 67 and 76 with rods and cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 67 and 76 with rods and cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "20 cubes per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make a tower of 20 cubes. Break off 12.",
+   "sources": [
+    "Check 7",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "2 frames per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 7 and 6 counters in 2 ten frames.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g2-solve-longer-by-problems-using-bar-models/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g2-solve-longer-by-problems-using-bar-models/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g2-solve-longer-by-problems-using-bar-models/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  },
+  {
+   "id": "hundred",
+   "name": "100 square / 120 chart"
+  }
+ ],
+ "support_line": "Cubes, paper strips, rulers, a number line to 100.",
+ "problems_scanned": 34
+}

@@ -1,0 +1,118 @@
+{
+ "slug": "g5-divide-by-10-100-and-1000",
+ "title": "Divide by 10, 100 and 1,000",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "pv_chart",
+  "paper_to_fold",
+  "angle_tools"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 56 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "... 13 more"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 3.2 on a place value chart with counters.",
+   "sources": [
+    "Check 5",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "Exit 2",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fold a paper corner to make a square corner.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "angle_tools",
+   "item": "Right-angle checker or protractor",
+   "amount": "1 tool per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fold a paper corner to make a square corner.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-divide-by-10-100-and-1000/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-divide-by-10-100-and-1000/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "Place value chart (thousands to thousandths), counters, Gattegno chart.",
+ "problems_scanned": 34
+}

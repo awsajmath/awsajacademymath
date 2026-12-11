@@ -1,0 +1,31 @@
+{
+ "slug": "g2-number-line-to-100",
+ "lines": {
+  "9171a974d3": "Prerequisite first: 4 tens + 3 tens = 7 tens. Then 48 + 30.",
+  "750ef2237a": "Choice of 2: show only the triangle and the square. Count the sides of each.",
+  "62d16fa449": "Fewer: count 25 and 10 first (35). Then the two 5s.",
+  "f54f688eb3": "Prerequisite first: count in 5s round the clock from 12 to 9: 5, 10 ... 45. Then read the hour.",
+  "33ac8ed029": "Prerequisite first: count 10, 20, 30 together. Then 50, 60 and the next.",
+  "d9528ea013": "Smaller: 20 ÷ 10 first (2). Then 100 ÷ 10.",
+  "373efb8341": "Smaller: a line from 0 to 10 with 2 spaces first. Point to each space, not each mark.",
+  "813c1c3f0f": "Smaller: 0 to 20 with 2 intervals first (10 each). Then 0 to 40.",
+  "1477c14482": "Give the first step: 20 ÷ 10 = 2 is written. Student counts up in 2s.",
+  "ba81b7783d": "Prerequisite first: 40 − 20 = 20. Then 20 ÷ 4 = 5. Count up from 20.",
+  "eb9dcc5db3": "Prerequisite first: half of 10 is 5. Then 60 + 5.",
+  "283de56c09": "Say it first: each interval is worth 10. Then count 10, 20, 30.",
+  "5718aa0ca0": "Give the first step: each interval is worth 10 is written. Student counts up.",
+  "1c66f87d8d": "Prerequisite first: count in 5s to 50. Then count the 10 intervals.",
+  "b0707f9657": "Smaller: draw the arrow for 30 only first. Count 3 jumps of 10.",
+  "58a6624f6d": "Choice of 2: is it about 22 or about 28? Ask, which mark is it closer to?",
+  "e098b4d38d": "Fewer: fill 30 and 40 first. Count up in 10s from 20.",
+  "8535c91974": "Smaller: 20 to 25 first. Count up in 1s: 21, 22, 23.",
+  "36ad8cd329": "Give the first step: 100 ÷ 5 = 20 is written. Student counts in 20s.",
+  "59d2cf0fba": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b65b1dd3a9": "Fewer: read the arrow at 20 only first. Count 2 jumps of 10.",
+  "8ef0e6188f": "Give the first step: each interval is worth 1 is written. Student counts up from 60.",
+  "cb80f62303": "Fewer: place 10 only first. Count in 5s: 5, 10.",
+  "016e521f6e": "Fewer: do the first arrow only. Ask, it is halfway between which 2 marks?",
+  "8ccc1221ad": "Fewer: place 27 only first. Ask, is it closer to 20 or 30?",
+  "6357857ee2": "Prerequisite first: halfway between 0 and 10 is 5. Then halfway between 70 and 80."
+ }
+}

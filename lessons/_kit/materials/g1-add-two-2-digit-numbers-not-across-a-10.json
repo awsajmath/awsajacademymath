@@ -1,0 +1,150 @@
+{
+ "slug": "g1-add-two-2-digit-numbers-not-across-a-10",
+ "title": "Add two 2-digit numbers (not across a 10)",
+ "grade": "G1",
+ "class_size": 10,
+ "manipulatives": [
+  "base10_rods",
+  "base10_units",
+  "cubes",
+  "counters",
+  "ten_frames"
+ ],
+ "materials": [
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "15 rods per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 47 and 74 with rods and cubes.",
+   "sources": [
+    "Warm-up 2",
+    "Warm-up 3",
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "... 13 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 47 and 74 with rods and cubes.",
+   "sources": [
+    "Warm-up 2",
+    "Warm-up 3",
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "... 11 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put out 2 cubes and 3 cubes: 5 ones.",
+   "sources": [
+    "You Do (slide 16)",
+    "4 · ★★★"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 16 counters on two ten frames.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 8 and 7 counters on two ten frames.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "rod",
+   "name": "Ten rods (base-10)"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "hundred",
+   "name": "100 square / 120 chart"
+  }
+ ],
+ "support_line": "Base 10 and a Tens / Ones chart on the tables.",
+ "problems_scanned": 33
+}

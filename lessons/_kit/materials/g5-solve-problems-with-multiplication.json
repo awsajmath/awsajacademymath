@@ -1,0 +1,188 @@
+{
+ "slug": "g5-solve-problems-with-multiplication",
+ "title": "Solve problems with multiplication",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "counters",
+  "cubes",
+  "hundred_chart",
+  "mult_chart",
+  "coins_notes",
+  "grid_paper",
+  "pv_chart"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Think of 100 groups of 63: 6,300 (place value counters, each digit moved).",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "Exit 1",
+    "You Do (slide 19)",
+    "You Do (slide 20)",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 28 counters. Make 4 rows: 7 in each.",
+   "sources": [
+    "Warm-up 2",
+    "Check 7",
+    "I Do (slide 9)",
+    "You Do (slide 19)",
+    "You Do (slide 20)",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 7 rows of 6 cubes; split after 5 rows: 30 + 12.",
+   "sources": [
+    "Warm-up 1",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "2 · ★★",
+    "You Do (slide 18)"
+   ]
+  },
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "32 is 8 lots of 4, so we get 8 hundred squares: 800.",
+   "sources": [
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Grid paper (8 mm), a multiplication chart, a place value chart, bar model cards.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Play money: 3 laptops at QR 2,000 = QR 6,000.",
+   "sources": [
+    "You Do (slide 15)",
+    "3 · ★★★"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Grid paper (8 mm), a multiplication chart, a place value chart, bar model cards.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Show the number on a place value chart. Look at the ten thousands: 4, less than 5: round down.",
+   "sources": [
+    "Warm-up 3",
+    "Support line (Student sheet note)"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-solve-problems-with-multiplication/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-solve-problems-with-multiplication/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "column",
+   "name": "Column method (+, −, ×, ÷)"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "Grid paper (8 mm), a multiplication chart, a place value chart, bar model cards.",
+ "problems_scanned": 34
+}

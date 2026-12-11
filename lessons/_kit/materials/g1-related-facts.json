@@ -1,0 +1,182 @@
+{
+ "slug": "g1-related-facts",
+ "title": "Related facts",
+ "grade": "G1",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "base10_rods",
+  "base10_units",
+  "cubes",
+  "ten_frames",
+  "part_whole_mat"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 16 counters on 2 ten frames.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "Check 7",
+    "We Do (slide 11)",
+    "2 · ★★",
+    "You Do (slide 19)",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "30 rods per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "400 would be 40 rods: far too many.",
+   "sources": [
+    "Warm-up 2",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "1 · ★",
+    "... 8 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 39 and 93 with rods and cubes.",
+   "sources": [
+    "Warm-up 2",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "1 · ★",
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 1 cubes. Add 8 cubes: 9 ones.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "1 · ★",
+    "Exit 1",
+    "You Do (slide 16)",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "2 frames per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 16 counters on 2 ten frames.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "We Do (slide 11)",
+    "2 · ★★",
+    "You Do (slide 19)",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "part_whole_mat",
+   "item": "Part-whole mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Tens rods, cubes and a part-whole mat.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g1-related-facts/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g1-related-facts/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g1-related-facts/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "bundles",
+   "name": "Tens and ones bundles"
+  },
+  {
+   "id": "partwhole",
+   "name": "Part-whole model (number bond)"
+  },
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  },
+  {
+   "id": "rekenrek",
+   "name": "Rekenrek (bead string)"
+  },
+  {
+   "id": "hundred",
+   "name": "100 square / 120 chart"
+  }
+ ],
+ "support_line": "Tens rods, cubes and a part-whole mat.",
+ "problems_scanned": 32
+}

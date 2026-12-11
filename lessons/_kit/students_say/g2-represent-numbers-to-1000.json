@@ -1,0 +1,30 @@
+{
+ "slug": "g2-represent-numbers-to-1000",
+ "scripts": {
+  "8ba47cc4e3": "40 is 4 tens. / 30 is 3 tens. / I add the *tens*. | 4 tens + 3 tens / = [7] tens. / 40 + 30 = [70].",
+  "dc8724a27f": "A *triangle* has 3 sides / and 3 corners. | I circle / [the triangle].",
+  "1aed6cce3c": "I count the *biggest coins* first. / Then I count on. | 50, 60, 70, 75. / There are [75] dirhams.",
+  "adc4e74621": "How much longer / is the *difference*. | 14 − 9 = [5]. / The pencil is [5] cm longer.",
+  "c4775c6245": "Each box is *10*. / I count in 10s. | 10, 20, 30, / 40, 50, 60. / 6 tens is [60].",
+  "7d86ea8008": "Each flat is *100*. / I count in 100s. | 100, 200, 300, 400. / 4 hundreds is [400].",
+  "92c14d902f": "*10 tens* make / 1 hundred. | 10 tens is [100].",
+  "f2259fe910": "I count *hundreds*, / then tens, then ones. | A flat is [100]. / A rod is [10]. / A cube is [1].",
+  "b3d35fc468": "I count *hundreds*, / then tens, then ones. | [5] hundreds, [4] tens, / [8] ones make [548].",
+  "839ce9d098": "I *sort* the pieces. / The number stays the same. | [3] hundreds, [1] ten, / [6] ones make [316].",
+  "3b3b471f9a": "The digit's *place* / gives its value. | 3 hundreds, 6 tens, 2 ones / make [362].",
+  "d39cd4bbc8": "No tens means / a *0* / in the tens place. | 6 hundreds, 0 tens, 5 ones / make [605], / not 65.",
+  "3d195eea74": "Each digit tells / *how many* boxes. / 342 is 300, 40 and 2. | I circle [3] hundreds, / [4] tens and [2] ones.",
+  "d18e3f60f8": "327 is 3 hundreds, / 2 tens, 7 ones. / I take away what I *see*. | [1] hundred, [1] ten, / [3] ones are hidden.",
+  "e1a0503468": "The *parts* together / make the whole. | 200, 70 and 5 / make [275].",
+  "ccc04f8821": "A flat is *100*, / a rod is 10, / a cube is 1. | 4 hundreds, 3 tens, 1 one / make [431].",
+  "ea76c93c37": "Each piece / *keeps its value*. / I sort, then count. | 5 hundreds, 2 tens, 9 ones / make [529].",
+  "c77ec616ed": "No ones means / a *0* / in the ones place. | 2 hundreds, 7 tens, 0 ones / make [270] dates.",
+  "2fe84d12eb": "The digit's *place* / gives its value. | 200 + 50 + 8 / = [258].",
+  "aa6453884e": "The *parts* together / make the whole. | 500, 20 and 7 / make [527].",
+  "6a93daff32": "A square is *100*, / a line is 10, / a dot is 1. | 540 is [5] hundreds, / [4] tens and [0] ones.",
+  "bd3219d019": "573 is 5 hundreds, / 7 tens, 3 ones. / I take away what I *see*. | [2] hundreds, [2] tens, / [2] ones are hidden.",
+  "d15de10543": "*10 tens* make 1 hundred. / 12 tens is 1 hundred, 2 tens. | Aisha makes [222] too. / I circle [Yes].",
+  "4bdab6cc40": "The *parts* together / make the whole. | 500 and [40] / make 540.",
+  "0e3015feaf": "No tens means / a *0* / in the tens place. | 307 is [3] hundreds, / [0] tens and [7] ones."
+ }
+}

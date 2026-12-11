@@ -1,0 +1,178 @@
+{
+ "slug": "g5-draw-pie-charts",
+ "title": "Draw pie charts",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "cubes",
+  "mult_chart",
+  "paper_to_fold",
+  "ruler",
+  "angle_tools",
+  "pv_counters",
+  "counters"
+ ],
+ "materials": [
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "40 cubes per student (440 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 40,
+   "class_total": 440,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 40 cubes: 10 apple, 5 banana, 15 orange, 10 pear.",
+   "sources": [
+    "Warm-up 4",
+    "I Do (slide 7)",
+    "We Do (slide 10)",
+    "You Do (slide 11)",
+    "You Do (slide 13)",
+    "1 · ★",
+    "3 · ★★",
+    "Exit 1"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Protractors (and the Protractor tool), rulers, paper circles folded in halves and fourths, a circle in 8 equal parts, a multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 40 counters on a paper circle folded in 4.",
+   "sources": [
+    "Warm-up 3",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "You Do (slide 12)",
+    "You Do (slide 13)",
+    "2 · ★",
+    "3 · ★★",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Protractors (and the Protractor tool), rulers, paper circles folded in halves and fourths, a circle in 8 equal parts, a multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "angle_tools",
+   "item": "Right-angle checker or protractor",
+   "amount": "1 tool per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put the protractor center on the center dot, 0 on the first line.",
+   "sources": [
+    "I Do (slide 8)",
+    "You Do (slide 19)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 360 with place value counters: 3 hundreds, 6 tens.",
+   "sources": [
+    "Check 6"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take 60 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Warm-up 3",
+    "Check 7"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-draw-pie-charts/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-draw-pie-charts/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "protractor",
+   "name": "Protractor"
+  },
+  {
+   "id": "datatable",
+   "name": "Table"
+  },
+  {
+   "id": "fractionbar",
+   "name": "Fraction bars"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "Protractors (and the Protractor tool), rulers, paper circles folded in halves and fourths, a circle in 8 equal parts, a multiplication chart.",
+ "problems_scanned": 31
+}

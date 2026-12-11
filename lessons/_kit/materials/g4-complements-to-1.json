@@ -1,0 +1,230 @@
+{
+ "slug": "g4-complements-to-1",
+ "title": "Complements to 1",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "counters",
+  "base10_flats",
+  "number_line",
+  "hundred_chart",
+  "pv_chart",
+  "coins_notes",
+  "ten_frames",
+  "paper_to_fold",
+  "grid_paper"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 0.744 with place value counters (tenths, hundredths, thousandths).",
+   "sources": [
+    "I Do (slide 9)",
+    "You Do (slide 16)",
+    "3 · ★★★",
+    "Exit 2",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 8 rows of 7 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Use a hundred square (or a base-10 flat) as 1 whole.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "Exit 1",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hundred squares, colored pencils, a bar model card, a place value chart, a number line from 0 to 1.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cover 21 squares of a hundred square.",
+   "sources": [
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "... 8 more"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hundred squares, colored pencils, a bar model card, a place value chart, a number line from 0 to 1.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take QR 1 as 100 dirham coins (or 4 coins of 0.25).",
+   "sources": [
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 7 counters in a ten frame.",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fold a paper square 4 ways.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Split a hundred square into 4 equal parts (25 each).",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-complements-to-1/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-complements-to-1/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "decimalgrid",
+   "name": "Decimal grid"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  }
+ ],
+ "support_line": "Hundred squares, colored pencils, a bar model card, a place value chart, a number line from 0 to 1.",
+ "problems_scanned": 34
+}

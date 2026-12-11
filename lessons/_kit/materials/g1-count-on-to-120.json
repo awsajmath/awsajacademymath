@@ -1,0 +1,214 @@
+{
+ "slug": "g1-count-on-to-120",
+ "title": "Count on to 120",
+ "grade": "G1",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "straws",
+  "number_track",
+  "hundred_chart",
+  "digit_cards",
+  "base10_rods",
+  "base10_units",
+  "ten_frames",
+  "bead_string"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "15 counters per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 13 counters on two ten frames.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "I Do (slide 7)",
+    "We Do (slide 14)",
+    "Exit 1",
+    "You Do (slide 26)"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "50 straws per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Is that 200 straws? No.",
+   "sources": [
+    "Check 6",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "... 13 more"
+   ]
+  },
+  {
+   "id": "number_track",
+   "item": "Number track",
+   "amount": "1 track per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "A 120 chart, bundles of straws and number tracks. EE access: count on in 1s with a track; match a set of up to 10 objects to its numeral.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "A 120 chart, bundles of straws and number tracks. EE access: count on in 1s with a track; match a set of up to 10 objects to its numeral.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay number cards 103 to 107 and 113 to 117 in 2 rows.",
+   "sources": [
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 20)",
+    "You Do (slide 23)",
+    "You Do (slide 27)",
+    "You Do (slide 29)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 43 with 4 rods and 3 cubes.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay 10 cubes next to a rod: the same.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 6 red counters on a ten frame.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "bead_string",
+   "item": "Bead string or rekenrek",
+   "amount": "1 string per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "bead strip card with a paper clip marker",
+   "used_in": "warm-up or check only",
+   "example": "Push 1 more bead across.",
+   "sources": [
+    "Check 5"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g1-count-on-to-120/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g1-count-on-to-120/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g1-count-on-to-120/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "hundred",
+   "name": "100 square / 120 chart"
+  },
+  {
+   "id": "rod",
+   "name": "Ten rods (base-10)"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  }
+ ],
+ "support_line": "A 120 chart, bundles of straws and number tracks. EE access: count on in 1s with a track; match a set of up to 10 objects to its numeral.",
+ "problems_scanned": 40
+}

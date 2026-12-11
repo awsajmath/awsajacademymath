@@ -1,0 +1,30 @@
+{
+ "slug": "g4-common-factors",
+ "lines": {
+  "ad9233a8e4": "Give the fact: 5 × 8 = 40 is written. Student adds 1 more 8.",
+  "1cfad93a8e": "Smaller: the value of the 7 in 723 first. Then in 4,723.",
+  "899f6e84f9": "Partly done: the ones are done (14 − 7 = 7). Student does tens and hundreds.",
+  "89be1486ca": "Give the first step: 3 × 0.25 = 0.75 is written. Student adds 0.10 and 0.05.",
+  "9e83afe9ed": "Give the first step: 1 × 15 is written. Student tests 2, 3, 4 and 5.",
+  "943f0c0974": "Pattern first: count in 4s to 32. Ask, do we land on 30?",
+  "2b4ae4765c": "Pattern first: 1 × 5 = 5, 1 × 9 = 9. Then 1 × 13.",
+  "23fee3b1f0": "Smaller: common factors of 4 and 6 first (1 and 2). Then 12 and 16.",
+  "4152d22eaf": "Partly done: factors of 14 (1, 2, 7, 14) are written. Student lists 21 and rings.",
+  "110f044b83": "Fewer: sort 3 and 5 only. Ask, factor of 9? factor of 15?",
+  "e308ca427f": "Partly done: common factors 1, 2, 4, 8 are written. Student picks the greatest.",
+  "b13d19f1c4": "Partly done: factors of 10 are written. Student lists 15 and rings.",
+  "57a245be85": "Fewer: sort 4, 6 and 9 only. Ask, factor of 12? factor of 18?",
+  "240443905c": "Fewer: check 9 and 10, and 6 and 8 only. List the factors of each.",
+  "3ef08df501": "Fewer: test bag sizes 2 and 5 only with 20 and 28 counters.",
+  "cd2e19db69": "Partly done: factors of 6 (1, 2, 3, 6) are written. Student lists 15 and rings.",
+  "5fafc4c9ed": "Fewer: sort 2 and 7 only. Ask, factor of 8? factor of 14?",
+  "6e2ae9573f": "Fewer: do row 1 only: 3 into 21, then 3 into 27.",
+  "791e2e0aef": "Partly done: factors of 22 (1, 2, 11, 22) are written. Student lists 33 and rings.",
+  "606fadbbf9": "Choice of 2: 5 or 6? Test each on 30, then on 42.",
+  "fbbceb7926": "Partly done: factors of 27 (1, 3, 9, 27) are written. Student checks each on 36.",
+  "3caf627072": "Give the first step: common factors 1, 2, 4, 8 are written. Student picks the greatest.",
+  "438690963c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c11f103409": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5e8bbf7550": "Prerequisite first: 15 × 3 = 45, so 15 is a factor of 45. Then check 5."
+ }
+}

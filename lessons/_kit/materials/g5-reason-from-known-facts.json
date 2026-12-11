@@ -1,0 +1,150 @@
+{
+ "slug": "g5-reason-from-known-facts",
+ "title": "Reason from known facts",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "counters",
+  "number_line",
+  "mult_chart",
+  "coins_notes",
+  "cubes"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Place value counters and chart, multiplication chart, bar model strips.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 720 counters (as 72 tens). Share into 9 groups: 80 each.",
+   "sources": [
+    "Warm-up 2",
+    "Warm-up 3",
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "We Do (slide 9)",
+    "You Do (slide 12)",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Number line: put 1,999 and 5,999. Slide both 1 to the right: 2,000 and 6,000. The gap stays 4,000.",
+   "sources": [
+    "We Do (slide 11)",
+    "You Do (slide 20)",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Place value counters and chart, multiplication chart, bar model strips.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Play money: 8 pens at QR 1 = QR 8 (8 notes).",
+   "sources": [
+    "Warm-up 4",
+    "You Do (slide 16)",
+    "5 · ★★★"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 6 rows of 7 cubes. Split into 5 rows and 1 row: 35 + 7.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-reason-from-known-facts/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-reason-from-known-facts/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  }
+ ],
+ "support_line": "Place value counters and chart, multiplication chart, bar model strips.",
+ "problems_scanned": 34
+}

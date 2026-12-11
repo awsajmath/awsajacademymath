@@ -1,0 +1,182 @@
+{
+ "slug": "pk-verbal-counting-beyond-20",
+ "title": "Verbal counting beyond 20",
+ "grade": "PK",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "ten_frames",
+  "digit_cards",
+  "objects",
+  "cubes",
+  "number_track",
+  "tiles"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 20 counters in a ten frame pair (2 full ten frames).",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 3 more"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "2 frames per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 20 counters in a ten frame pair (2 full ten frames).",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 3 more"
+   ]
+  },
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay number cards 22 to 27 in a line with 25 turned over.",
+   "sources": [
+    "You Do (slide 20)"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "Put a counter on each fish, or use toy fish.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "2 · ★"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build a stick of 10 yellow cubes and 6 blue cubes.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "number_track",
+   "item": "Number track",
+   "amount": "1 track per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Stand on a floor number track at 16.",
+   "sources": [
+    "Check 6"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Hold a real circle, triangle and square tile.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/pk-verbal-counting-beyond-20/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/pk-verbal-counting-beyond-20/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/pk-verbal-counting-beyond-20/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "numbertrack",
+   "name": "Number track"
+  },
+  {
+   "id": "hundred",
+   "name": "100 square / 120 chart"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  }
+ ],
+ "support_line": "Play number ping pong and tap-a-leg every day for extra counting past 20.",
+ "problems_scanned": 27
+}

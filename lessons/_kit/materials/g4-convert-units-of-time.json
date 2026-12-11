@@ -1,0 +1,170 @@
+{
+ "slug": "g4-convert-units-of-time",
+ "title": "Convert units of time",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "base10_rods",
+  "base10_units",
+  "number_line",
+  "clock",
+  "calendar",
+  "straws"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 52 counters (days).",
+   "sources": [
+    "Warm-up 1",
+    "I Do (slide 9)",
+    "You Do (slide 18)",
+    "5 · ★★★",
+    "Exit 2",
+    "You Do (slide 21)",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make groups of 6 rods (60): each group is 1 hour.",
+   "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 17)",
+    "4 · ★★"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 18 ten rods for 180 minutes.",
+   "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 17)",
+    "4 · ★★"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "The unit ladder, a clock, a calendar, the convert tool, a number line in 7s.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Watch the second hand go once round a clock.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "We Do (slide 13)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "calendar",
+   "item": "Calendar",
+   "amount": "1 for the class",
+   "per": "class",
+   "per_amount": 1,
+   "class_total": 1,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Point to each day on a calendar row.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 7)",
+    "We Do (slide 13)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Lay straws of 7, 2, 7, 2 cm as a rectangle.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-convert-units-of-time/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-convert-units-of-time/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "convert",
+   "name": "Convert units"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "clock",
+   "name": "Clock"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  }
+ ],
+ "support_line": "The unit ladder, a clock, a calendar, the convert tool, a number line in 7s.",
+ "problems_scanned": 36
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g1-odd-and-even-numbers",
+ "scripts": {
+  "6409fcf13c": "*Multiply* is / equal groups. / 3 groups of 10. | 10, 20, 30. / 10 × 3 = [30].",
+  "0200fe91ec": "Minute hand on 6 / is *half past*. | It is [half past 6].",
+  "48222c6d63": "I start with / the *greatest* coin. / Then I count on. | 10, 20, 25, [26]. / It is [26] dirhams.",
+  "426221ffbc": "Take away 5 / to *get to 10*. / 7 is 5 and 2. | 15 − 5 = 10. / 10 − 2 = [8].",
+  "1bb2481569": "I count in *2s*. | 2, 4, 6. / 2 + 2 + 2 = [6].",
+  "9d2ee7ac96": "4 + 4 is a *double*: / 2 equal groups of 4. | 4 + 4 = [8].",
+  "2ecb22dc4f": "47 is 4 tens, 7 ones. / The *ones digit* / is on the right. | The ones digit / is [7].",
+  "47e77dba5c": "Groups of 2, / none left over: *even*. / 1 left over: *odd*. | 7 is [odd]. / [1] is left over.",
+  "0c89dd0185": "Groups of 2, / none left over / is *even*. | 12 is [even].",
+  "9997b2c3eb": "Groups of 2, / *1 left over* / is odd. | 13 is [odd].",
+  "97e5162d1f": "Even numbers end in / *0, 2, 4, 6 or 8*. | 38 ends in 8. / 38 is [even].",
+  "c1b393171d": "Groups of 2, / *1 left over* / is odd. | 9 is [odd].",
+  "24c35ac571": "Groups of 2, / none left over / is *even*. | 16 is [even].",
+  "ffacb0c5ca": "The *ones digit* / tells odd or even. / 1, 3, 5, 7, 9 are odd. | I circle [5], [13] / and [27].",
+  "b339868365": "Numbers ending in 0 / are *even*. | 70 is [even]. / Tiny is [false].",
+  "9a850b49b7": "Groups of 2, / none left over / is *even*. | 8 is [even].",
+  "440124e4d5": "Groups of 2, / *1 left over* / is odd. | 11 is [odd].",
+  "1c81e7ec16": "Even numbers end in / *0, 2, 4, 6 or 8*. | I circle [12], [26] / and [40].",
+  "502819992f": "Only the *ones digit* / tells odd or even. | 6 is even, / so ?6 is [even].",
+  "4de4086dfc": "Groups of 2, / none left over / is *even*. | [9] groups of 2. / 18 is [even].",
+  "747beca575": "Groups of 2, / none left over / is *even*. | 10 is [even].",
+  "c1cc5e9dec": "Only the *ones digit* / tells odd or even. | The ones digit is [5]. / 45 is [odd].",
+  "038c2486e8": "Even numbers / go up in *2s*. | 14, 16, [18], [20].",
+  "b6326d3b72": "*Odd + odd* / is even. | 3 + 5 = [8]. / 8 is [even].",
+  "2518a7e438": "A number ending in 5 / is *odd*. | It is [odd]."
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "slug": "g5-ratio-problems",
+ "title": "Ratio problems",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "mult_chart",
+  "containers",
+  "number_line"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "35 counters per student (385 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 35,
+   "class_total": 385,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 35 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Warm-up 4",
+    "Check 5",
+    "Check 6",
+    "I Do (slide 9)",
+    "Exit 2",
+    "You Do (slide 24)",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 3 equal towers with 12 cubes for pens: 4 in each.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "... 14 more"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Two-color counters, bar model strips, a multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "containers",
+   "item": "Jugs, cups and containers with water or rice",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "picture card of the jug scale",
+   "used_in": "lesson",
+   "example": "Make 5 towers of 3 for water.",
+   "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 3 on a floor number line.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-ratio-problems/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-ratio-problems/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "ruletable",
+   "name": "Rule table"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  }
+ ],
+ "support_line": "Two-color counters, bar model strips, a multiplication chart.",
+ "problems_scanned": 38
+}

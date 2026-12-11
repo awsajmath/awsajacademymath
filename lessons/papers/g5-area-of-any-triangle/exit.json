@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Area of any triangle",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Area_of_any_triangle-exit-1",
+   "n": 1,
+   "prompt": "Find the area of the triangle.",
+   "kind": "text",
+   "answer_line": "___ × ___ ÷ 2 = ___\nArea = ___ square cm",
+   "read_aloud": "Say: \"Find the area of the triangle.\" Point to the picture.",
+   "ccss": "3.MD.C.7",
+   "source_lesson": {
+    "title": "Area of any triangle",
+    "url": "lessons/g5-area-of-any-triangle/",
+    "problem": "Exit 1"
+   },
+   "answer": "8 × 6 ÷ 2 = 24 square cm",
+   "answer_full": "8 × 6 ÷ 2 = 24 square cm",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 332.0 216\" width=\"332.0\" height=\"216\"><polygon points=\"78.0,174.0 254.0,174.0 144.0,42.0\" fill=\"#f7b77a\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><line x1=\"144.0\" y1=\"42.0\" x2=\"144.0\" y2=\"174.0\" stroke=\"#222\" stroke-width=\"2.6\" stroke-dasharray=\"9,6\"/><path d=\"M160.0,174.0 L160.0,158.0 L144.0,158.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"235.1\" y=\"88.7\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7 cm</text><text x=\"166.0\" y=\"211.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8 cm</text><text x=\"154.0\" y=\"138.6\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\" stroke=\"white\" stroke-width=\"7\" paint-order=\"stroke\" stroke-linejoin=\"round\">6 cm</text></svg>",
+   "work": "<p class=\"big\"><span class=\"box sm\"></span> × <span class=\"box sm\"></span> ÷ 2 = <span class=\"box sm\"></span></p><p class=\"frame\">Area = <span class=\"box\"></span> square&nbsp;cm</p>",
+   "teacher": {
+    "introduce": "In this problem we use the formula alone.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Area_of_any_triangle-exit-2",
+   "n": 2,
+   "prompt": "A triangle has a base of 5 cm and a height of 4 cm. Find the area.",
+   "kind": "text",
+   "answer_line": "Area = ___ square cm",
+   "read_aloud": "Say: \"A triangle has a base of 5 cm and a height of 4 cm. Find the area.\"",
+   "ccss": "3.MD.C.7",
+   "source_lesson": {
+    "title": "Area of any triangle",
+    "url": "lessons/g5-area-of-any-triangle/",
+    "problem": "Exit 2"
+   },
+   "answer": "5 × 4 ÷ 2 = 10 square cm",
+   "answer_full": "5 × 4 ÷ 2 = 10 square cm",
+   "work": "<p class=\"frame\">Area = <span class=\"box\"></span> square&nbsp;cm</p>",
+   "teacher": {
+    "introduce": "In this problem there is no picture.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

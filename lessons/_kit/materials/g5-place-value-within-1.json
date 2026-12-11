@@ -1,0 +1,162 @@
+{
+ "slug": "g5-place-value-within-1",
+ "title": "Place value within 1",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "counters",
+  "hundred_chart",
+  "pv_chart",
+  "digit_cards",
+  "cubes"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 10 tenth counters in the tenths column.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 11)",
+    "You Do (slide 12)",
+    "You Do (slide 13)",
+    "... 5 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Exchange them for 1 one counter.",
+   "sources": [
+    "Warm-up 2",
+    "Check 5",
+    "You Do (slide 14)",
+    "3 · ★★",
+    "Exit 2",
+    "You Do (slide 18)",
+    "You Do (slide 19)"
+   ]
+  },
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Place value chart mats, place value counters (1, 0.1, 0.01, 0.001), a hundred square, digit cards.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Show 3,748,215 on a place value chart.",
+   "sources": [
+    "Warm-up 3",
+    "I Do (slide 7)",
+    "We Do (slide 9)",
+    "We Do (slide 11)",
+    "You Do (slide 12)",
+    "You Do (slide 13)",
+    "1 · ★",
+    "2 · ★",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Digit cards 0, 3, 5, 8.",
+   "sources": [
+    "You Do (slide 15)",
+    "4 · ★★★",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 7 rows of 8 cubes.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-place-value-within-1/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-place-value-within-1/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "decimalgrid",
+   "name": "Decimal grid"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  }
+ ],
+ "support_line": "Place value chart mats, place value counters (1, 0.1, 0.01, 0.001), a hundred square, digit cards.",
+ "problems_scanned": 33
+}

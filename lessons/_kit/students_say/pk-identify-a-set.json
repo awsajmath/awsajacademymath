@@ -1,0 +1,27 @@
+{
+ "slug": "pk-identify-a-set",
+ "scripts": {
+  "d0441a975a": "Only 1 balloon / is *red*. | I circle / the [red] balloon.",
+  "567a946a0e": "Touch each dot / *once*. | 1, [2]. / [2] dots.",
+  "7e257482b4": "A *match* / is the same thing. | Car and car. / I circle the [car].",
+  "95c8280ae4": "Match *same* / to same. | Fish and fish. / I circle the [fish] card.",
+  "9f3d3781d2": "Say the *name* / first. | I can see / a [sandwich].",
+  "00c189cc06": "Match *same* / to same. | I circle / the [drink].",
+  "134a4a9f01": "A *set* is things / that go together. | The sandwich / and the apple / are a [set].",
+  "2976241a75": "A *set* is things / that go together. | Sandwich, apple, drink. / It is a [lunch set].",
+  "07462e9e62": "*Match* each thing. | Sandwich, apple, drink. / [Yes], the sets / are the same.",
+  "79ac1f50e7": "We eat / *every* thing. / That is a set. | The [second] lunch box / is a set.",
+  "6624679790": "Do we *eat* it? | [No], it is not a set. / We do not eat / a [ball] or a [pencil].",
+  "fdea9214c2": "*Check* each thing. / What is not there? | The [apple] / is missing.",
+  "52a85d29c9": "A set: / red, blue, *yellow*. | I find [red], / [blue] and [yellow].",
+  "3c150b146d": "Check each *color*. / Red, blue, yellow? | The [last] set / has no blue.",
+  "2a43432daa": "A lunch set / has things we *eat*. | We do not eat / a pencil. / The [first] box is a set.",
+  "2d0da9f195": "A lunch set / has things we *eat*. | We do not eat / a duck. / The [second] box is a set.",
+  "697d667cc5": "A lunch set / has things we *eat*. | We do not eat / a teddy. / The [first] box is a set.",
+  "6330a7c479": "Do we *eat* it? | [No], it is not a set. / The [pencil] does not belong.",
+  "e33e127da2": "A lunch set / has things we *eat*. | We do not eat / a car. / The [second] box is a set.",
+  "927142233c": "*Check* each thing. / What is not there? | Sandwich, drink, / and an [apple]. / I draw the apple.",
+  "507f24c50a": "Do we *eat* it? | The [pencil] / does not belong.",
+  "fd1bfbc086": "Check each *color*. / Red, blue, yellow. | The set on the [right] / matches."
+ }
+}

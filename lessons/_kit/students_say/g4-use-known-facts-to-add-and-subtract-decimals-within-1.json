@@ -1,0 +1,30 @@
+{
+ "slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+ "scripts": {
+  "d715b07584": "8 × 7 is / 8 *groups* of 7. / 5 sevens and 3 sevens. | 35 + 21 = [56]. / 8 × 7 = [56].",
+  "79c4cd1100": "Halfway is 345. / 346 is *after halfway*. | 346 rounds / to [350].",
+  "a81650fad1": "*Perimeter* is the distance around. / I add all 4 sides. | 8 + 5 = 13. / 13 + 13 = [26]. / The perimeter is [26] cm.",
+  "e0230e7b7d": "10 ones make 1 ten. / 10 tens make 1 hundred. / I *exchange* twice. | 456 + 378 = [834].",
+  "ef59e9f83e": "The digit's *place* / gives its value. / The 3 is after the point. | The 3 is worth [3 tenths]. / I circle [b].",
+  "9064d950ff": "10 hundredths make / *1 tenth*. | [10] hundredths / make 1 tenth.",
+  "8d88887d18": "I add *tens*, / then *ones*. | 30 + 10 = [40]. / 4 + 5 = [9]. / 34 + 15 = [49].",
+  "4a4dc69c80": "*Tenths* with tenths, / *hundredths* with hundredths. | 34 + 15 = 49, / so 0.34 + 0.15 / = [0.49].",
+  "722f021e8a": "3 + 4 = 7, / so 3 tenths + 4 tenths / = 7 *tenths*. | 3 + 4 = [7]. / 0.3 + 0.4 = [0.7].",
+  "438c46a8be": "1 square is / *1 hundredth*. / 34 + 15 = 49. | 49 hundredths. / 0.34 + 0.15 = [0.49].",
+  "b5f265ad4c": "I subtract / *every place*. / 56 − 12 = 44. | 0.56 − 0.12 / = [0.44].",
+  "eb757a6039": "2 + 6 = 8. / *Hundredths* stay hundredths. | 2 hundredths + 6 hundredths / = [8] hundredths. / That is [0.08].",
+  "97f1c4ddfa": "*Whole* take away part / gives the other part. / 8 − 3 = 5. | 0.8 − 0.3 / = [0.5].",
+  "deb54d2738": "0.4 is 4 tenths, / = *40 hundredths*. | 15 + 40 = [55]. / 0.15 + 0.4 = [0.55]. / Tiny is [False].",
+  "2b98a854ab": "10 hundredths make / *1 tenth*. / I *exchange*. | 14 + 36 = [50] hundredths. / 0.14 + 0.36 = [0.5].",
+  "c2d090f7a5": "5 + 3 = 8, / so 5 tenths + 3 tenths / = 8 *tenths*. | 5 + 3 = [8]. / 0.5 + 0.3 = [0.8].",
+  "7b52f30ecf": "23 + 41 = 64. / *Hundredths* stay hundredths. | 0.23 + 0.41 / = [0.64].",
+  "4aca49bf9c": "I subtract / *every place*. / 67 − 25 = 42. | 0.67 − 0.25 / = [0.42].",
+  "049fe7d342": "I *take away* / one drink at a time. | 0.75 − 0.2 = [0.55]. / 0.55 − 0.15 = [0.4]. / [0.4] L is left.",
+  "b6c35c9ea8": "I know 56 + 12 = 68. / *Same digits*, same places. | 0.56 + 0.12 / = [0.68].",
+  "9158cab172": "9 − 4 = 5. / *Hundredths* stay hundredths. | 9 − 4 = [5]. / 0.09 − 0.04 = [0.05].",
+  "14d2e6b65f": "0.3 is / 3 *tenths*. / 4 + 3 = 7 tenths. | 0.45 + 0.3 = [0.75]. / I circle [b].",
+  "394cb1f14f": "I check / the *place* of every digit. | 0.2 + 0.4 = [0.6]. / 0.25 + 0.35 = [0.6]. / Not [0.61] or [0.33].",
+  "bbd7fdf7ad": "0.1 is *1 tenth*, / not 1 hundredth. / 6 − 1 = 5 tenths. | 0.63 − 0.1 = [0.53]. / Ron is [False].",
+  "0090fead10": "0.5 is 5 *tenths*. / Tenths with tenths. | 5 + 1 = [6] tenths. / 0.5 + 0.12 = [0.62]."
+ }
+}

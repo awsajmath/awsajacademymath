@@ -1,0 +1,30 @@
+{
+ "slug": "g1-describe-movement",
+ "lines": {
+  "79de49c767": "Give the split: 6 is 1 and 5 is written. Student makes 10, then adds 5.",
+  "c02aea2f36": "Say it first: equal parts are the same size. Then ask, are A's parts the same size?",
+  "b7e843a605": "Smaller: 2 tens and 3 ones (23) first. Then 4 tens and 3 ones.",
+  "0150db6e09": "Prerequisite first: count the 4 equal parts of one shape. Then count the shaded parts: 3 of 4?",
+  "fe40c01fbe": "Fewer: compare A and B only. Count the shaded parts of each: which is 3?",
+  "ee799d49f9": "Say it first: hold up the left hand and say left. Then ask, which side is the circle?",
+  "2f3bef54d7": "Smaller: count 3 squares first, then all 6.",
+  "fb900ac6fd": "Point: point to the tip of the arrow. Ask, up or down?",
+  "0418d1adff": "Act it out: step 3 squares right on a floor grid, counting only new squares. Then say it.",
+  "3c01ce9a28": "Smaller: move 1 square right first. Then 3 squares right.",
+  "4e3b8ae97f": "Say it first: it faces up, so forwards is up. Then count 2.",
+  "1475cf502c": "Smaller: 1 square up first. Then 3 squares up.",
+  "c68aea47a2": "Say it first: it faces left, so forwards is left. Then count 3.",
+  "ae4fe80ac7": "Pair it: a counter facing up, then one facing down. Ask, which way is forwards for each?",
+  "5ef7f3dcd0": "Fewer: do the right move only (3 squares). Then the up move.",
+  "78fe6f308f": "Choice of 2: left or right? Hold up the right hand first.",
+  "9b02479363": "Smaller: 1 square down first. Then count to 3.",
+  "106a06d1ca": "Smaller: move 1 square left first. Then 2 squares left.",
+  "1d0ed7385c": "Say it first: it faces right, so forwards is right. Then count 3.",
+  "916b851522": "Say it first: it faces up, so forwards is up. Then ask, are Sam and Ron the same?",
+  "39a0a93dcc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "170191caee": "Prerequisite first: backwards is the other way. Ask, it faces left, so backwards is? Then count 2.",
+  "f0913c079c": "Fewer: do the up move only (3 squares). Then the right move.",
+  "6a75f9778f": "Fewer: do the up move only and mark it. Then the 3 squares right.",
+  "adc33ec9a9": "Choice of 2: up or down only. Point to the tip of the arrow."
+ }
+}

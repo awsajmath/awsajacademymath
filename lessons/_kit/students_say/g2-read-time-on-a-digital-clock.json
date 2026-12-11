@@ -1,0 +1,30 @@
+{
+ "slug": "g2-read-time-on-a-digital-clock",
+ "scripts": {
+  "88a60c4a91": "*Multiply* is equal groups. / 6 groups of 5. | 5, 10, 15, 20, / 25, 30. / 6 × 5 = [30].",
+  "6ae52f974a": "Each number is / *5 more minutes*. / Long hand on 4. | 5, 10, 15, [20]. / It is [20] minutes past 4.",
+  "6f4dff5119": "I *count on* / from 45 to 60. | 50, 55, 60. / 45 + [15] = 60.",
+  "533efa9f8c": "I add the *tens*, / then the *ones*. | 3 tens + 4 tens / = [7] tens. / 30 + 45 = [75].",
+  "fa066ce737": "Long hand on 3 / is *quarter past*. | I circle / [quarter past 9].",
+  "a8b6a321be": "*60 minutes* / make 1 hour. | 1 hour is / [60] minutes.",
+  "fc59e49fd3": "I *count back* / from 60. | 60 − 5 = [55].",
+  "fafd1946e4": "A digital clock shows / the *hour*, then the minutes past. | 3:10 is 10 minutes past 3. / Before the colon / is [the hour].",
+  "0768ddb7d7": "*Hour*, colon, / then minutes past. | 20 minutes past 3 / is [3:20].",
+  "1f4d1917a4": "Minutes have / *2 digits*. / 7 minutes is 07. | 7 minutes past 8 / is [8:07].",
+  "382b12177e": "*Minutes past* / the hour. / The hour is still 5. | 60 − 5 = [55]. / 5 to 6 is [5:55].",
+  "6ba27713b9": "Half past is / *30 minutes past*. | Half past 11 / is [11:30].",
+  "3a1a133acc": "Quarter to 7 is / *45 minutes past* 6. | 60 − 15 = [45]. / It is [6:45].",
+  "926d28e8dc": "Each number is / *5 more minutes*. / 40 minutes: long hand on 8. | Long hand on [8]. / Short hand between [10 and 11].",
+  "4aeb3131f3": "The *hour* comes first, / then the minutes. | 20:4 is [false]. / 20 past 4 is [4:20].",
+  "c88445e4bc": "*Hour*, colon, / then minutes past. | 10 minutes past 7 / is [7:10].",
+  "b954506a03": "Minutes have / *2 digits*. / 5 minutes is 05. | 5 minutes past 8 / is [8:05].",
+  "356ee53969": "I check the *hour* / and the *minutes*. | [A] and [B] show 6:35.",
+  "7995b17b6e": "Quarter to 10 is / *45 minutes past* 9. | 60 − 15 = [45]. / It is [9:45].",
+  "15e582937d": "Half past is / *30 minutes past*. | Half past 2 / is [2:30].",
+  "fb1c5ff2d7": "The *hour* comes first, / then the minutes. | 9:15 is / [15 minutes past 9]. / I circle [a].",
+  "97915948f1": "*Minutes past* / the hour. / The hour is still 10. | 60 − 10 = [50]. / 10 to 11 is [10:50].",
+  "812329ee6f": "Each number is / *5 more minutes*. / 25 minutes: long hand on 5. | Long hand on [5]. / Short hand between [4 and 5].",
+  "9e78c6134d": "It is *not 6* yet. / The hour is still 5. | 60 − 5 = [55]. / It is [5:55], not 6:05.",
+  "626f572530": "Each number is / *5 more minutes*. / 40 minutes: long hand on 8. | Long hand on [8]. / Short hand between [10 and 11]."
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "slug": "pk-patterns-in-the-environment",
+ "title": "Patterns in the environment",
+ "grade": "PK",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "plates",
+  "paper_to_fold",
+  "tiles",
+  "cubes",
+  "ten_frames",
+  "bead_string",
+  "string",
+  "objects"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 7 counters on a ten frame.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
+    "2 · ★★",
+    "You Do (slide 18)"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Put red and yellow counters round a paper plate.",
+   "sources": [
+    "We Do (slide 11)",
+    "You Do (slide 18)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay blue and yellow paper squares on the floor.",
+   "sources": [
+    "We Do (slide 9)",
+    "You Do (slide 17)"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put red and green counters on the tiles.",
+   "sources": [
+    "You Do (slide 14)",
+    "2 · ★★"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make red, blue, red, blue, red with cubes.",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 7 counters on a ten frame.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "bead_string",
+   "item": "Bead string or rekenrek",
+   "amount": "1 string per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "bead strip card with a paper clip marker",
+   "used_in": "warm-up or check only",
+   "example": "Thread yellow, green, green beads on a string.",
+   "sources": [
+    "Check 6"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Thread yellow, green, green beads on a string.",
+   "sources": [
+    "Check 6"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "5 objects per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "warm-up or check only",
+   "example": "Put 2 teddies on one pan and 1 teddy on the other.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/pk-patterns-in-the-environment/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/pk-patterns-in-the-environment/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/pk-patterns-in-the-environment/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "patternmaker",
+   "name": "Pattern maker"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "shapes2d",
+   "name": "2D shapes"
+  }
+ ],
+ "support_line": "Give a short strip (red, yellow) to copy along the plate before free design.",
+ "problems_scanned": 25
+}

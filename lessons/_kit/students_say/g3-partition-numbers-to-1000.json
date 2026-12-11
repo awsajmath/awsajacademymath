@@ -1,0 +1,33 @@
+{
+ "slug": "g3-partition-numbers-to-1000",
+ "scripts": {
+  "abc6933520": "Not enough ones? / I *exchange* 1 ten / for 10 ones. | 13 − 8 = [5]. / 50 − 20 = [30]. / 63 − 28 = [35].",
+  "6c02423181": "*Half* is 1 of 2 equal parts. | Half of 16 is [8]. / [8] + [8] = 16.",
+  "ae82f27f48": "*100 dh* make QR 1. / I count riyals, then dirhams. | It is [QR 1 and 25 dh].",
+  "db8f60cbc3": "Use the *same unit*. / 1 m = 100 cm. | 100 cm is greater / than 45 cm. / I circle [1 m].",
+  "0aa3eed5c0": "The digit's *place* / gives its value. | 47 = 40 + [7].",
+  "a5662e83ee": "The *parts* make the whole. / The whole is 93. | 93 − 90 = [3]. / 93 = 90 + [3].",
+  "c7fcdee637": "The digit's *place* / gives its value. / The 3 is in the tens. | 3 tens = [30]. / I circle [30].",
+  "f9db7cf02c": "*Partition* means split into parts: / hundreds, tens and ones. | 259 is [2] hundreds, / [5] tens, [9] ones. / 259 = [200] + [50] + [9].",
+  "c9b31d02fb": "I count hundreds, / then tens, then ones. / Then I write the *values*. | 259 = [200] + [50] + [9].",
+  "873ccbdbe6": "The *whole* is on top. / The parts are below. | 182 = [100] + [80] + [2].",
+  "6dd04b0429": "The *zero* is a place holder. / There are no tens. | 609 = [600] + [9].",
+  "8b855a5d9c": "The digit's *place* / gives its value. | 538 = [500] + [30] + [8].",
+  "489749158d": "I *sort* the counters first: / hundreds, tens, ones. | 425 = [400] + [20] + [5].",
+  "0e1fd9850c": "The digit's *place* / gives its value. | The 3 is worth [30]. / The 5 is worth [5]. / 735 = 700 + [30] + [5].",
+  "cb462863c9": "I *count* each column. | [6] hundreds, [3] tens, [1] one. / The number is [631]. / 631 = [600] + [30] + [1].",
+  "479d92183a": "A flat is *1 hundred*. / A rod is 1 ten. / A cube is 1 one. | 283 = [200] + [80] + [3].",
+  "c7a77c4391": "I count the *flats*, / then rods, then cubes. | 364 = [300] + [60] + [4].",
+  "6b9f2c8232": "I count the *flats*, / then rods, then cubes. | 452 = [400] + [50] + [2].",
+  "b5494b8bec": "I count the *flats*, / then rods, then cubes. | 173 = [100] + [70] + [3].",
+  "4f41ebb7ca": "The digit's *place* / gives its value. | 486 = [400] + [80] + [6].",
+  "66652d0aff": "The *parts* make the whole. | 250 = 200 + [50]. / 405 = 400 + [5].",
+  "c0c4bae7eb": "The digit's *place* / gives its value. | 491 = 400 + [90] + [1].",
+  "cd5b43a40f": "I count the *100s*, / then 10s, then 1s. | The number is [216]. / 216 = [200] + [10] + [6].",
+  "206411b329": "I find the *missing place*. | 328 = [300] + 20 + 8. / 249 = 200 + [40] + 9. / 804 = [800] + 4.",
+  "a23586f55d": "No tens: the *zero* / is a place holder. | 507 = [500] + [7].",
+  "7e280870fd": "Tiny wrote *digits*, / not values. | 4 + 3 + 5 = [12], / so Tiny is [wrong]. / 435 = [400] + [30] + [5].",
+  "82299b894f": "The *hundreds* digit / must be greater than 5. | One answer is [638]. / 638 = [600] + [30] + [8].",
+  "04466e01eb": "I put the *parts* together / in order: hundreds, tens, ones. | 900 + 40 = [940]. / 700 + 5 = [705]. / 200 + 60 + 3 = [263]."
+ }
+}

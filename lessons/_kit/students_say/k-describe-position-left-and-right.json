@@ -1,0 +1,29 @@
+{
+ "slug": "k-describe-position-left-and-right",
+ "scripts": {
+  "49fde932fe": "*Add* makes it more. | 2 and 2 make [4].",
+  "50e64f54c4": "A *corner* is where / 2 sides meet. | A triangle has / [3] corners.",
+  "a473eafa32": "A full ten frame / is *1 ten*. | 10 and 5 more / is [15].",
+  "013c57f45f": "*Take away* makes it less. | 8 take away 2 / is [6].",
+  "c5a54bb792": "A square has *4 sides* / the same length. | I circle / [the square].",
+  "a5da0b7762": "I count each square / *once*. | There are [5] squares.",
+  "a93e7f5e62": "I count each car / *once*. | There are [4] cars.",
+  "b239958d0a": "*Left* and *right* / are the 2 sides / as we look. | To the left / is [this side].",
+  "173c50850b": "I look at / the *page*. | The triangle is / to the [left] / of the circle.",
+  "43da81e840": "I count the squares / I *move into*. | 1, 2, 3. / The star ends in / the [5th square].",
+  "45509a8090": "I look at / the *page*. | The heart is / to the [right] / of the square.",
+  "e35802a34d": "*Left* is this side. | I draw a circle / to the [left] / of the triangle.",
+  "1f2485d6a5": "I count the squares / I *move into*. | 1, 2. / It ends in / the [3rd square].",
+  "f028ceda33": "I look at / the *page*. | The triangle is / to the right. / It is [true].",
+  "811e145843": "I look at / the *page*. | The star is / to the [left] / of the circle.",
+  "419b8f5717": "I look at / the *page*. | The square is / to the [right] / of the heart.",
+  "70050e44a5": "I count the squares / I *move into*. | 1, 2, 3, 4. / It ends in / the [5th square].",
+  "5a336fada2": "I look at / the *page*. | The circle is / to the [left] / of the square.",
+  "38c11dbccc": "*Right* is that side. | I draw a square / to the [right] / of the star.",
+  "840ef3e4d8": "I count the squares / I *move into*. | 1, 2, 3. / It ends in / the [3rd square].",
+  "c151665cd0": "I count the squares / I *move into*. | 1, 2, 3. / It moves [3] squares / to the right.",
+  "6b51301b1e": "3 to the *right*, / then 1 to the *left*. | The star is / [2] squares / from the start.",
+  "ffc69098bb": "I look to / the *right* side. | The [star] and / the [triangle].",
+  "13f4954238": "I count the squares / I *move into*. | 1, 2. / It ends in / the [4th square]."
+ }
+}

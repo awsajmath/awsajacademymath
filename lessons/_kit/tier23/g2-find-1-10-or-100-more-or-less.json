@@ -1,0 +1,31 @@
+{
+ "slug": "g2-find-1-10-or-100-more-or-less",
+ "lines": {
+  "a48eeb4841": "Give the split: 6 is 2 and 4 is written. Student does 8 + 2, then 10 + 4.",
+  "4424236236": "Choice of 2: show only 9 o'clock and 3 o'clock. Ask, where does the short hand point?",
+  "932655e5aa": "Prerequisite first: 25 + 25 = 50 alone. Then count on 10 to 60.",
+  "b19bbae621": "Prerequisite first: 8 − 5 = 3. Then say it as tens: 80 − 50 = 30, so 83 − 50 = 33.",
+  "950402ea56": "Smaller: 1 more than 9 first, then 1 more than 49. Say the number after.",
+  "818f2206a7": "Prerequisite first: count back in tens 70, 60, 50. Then say 10 less than 70.",
+  "12ee687974": "Smaller: 4 tens and 1 one first (41). Then put 2 in the hundreds: 241.",
+  "2ee5e8ab43": "Pattern first: 1 more, 10 more, 100 more than 100. Ask, which digit changes each time?",
+  "ad2871435d": "Fewer: do 10 more than 132 only. Then 100 more, starting again from 132.",
+  "915687044b": "Fewer: do 1 less than 354 only. Then 10 less, starting again from 354.",
+  "ec523efa8f": "Prerequisite first: 1 more than 9 is 10, 1 more than 39 is 40. Then 239.",
+  "449d085cfb": "Partly done: 4 tens become 5 tens is written. Student writes the hundreds and ones: 255.",
+  "a3db4cd4a2": "Smaller: 10 more than 61 first, then 461. Ask, what stays the same?",
+  "eafb75e53c": "Smaller: 100 less than 500 first, then 586. Only the hundreds digit changes.",
+  "98307eca72": "Prerequisite first: 10 less than 108 is 98 on a number line. Then 208.",
+  "335d3066d7": "Prerequisite first: 1 less than 100 is 99, 1 less than 200 is 199. Then 400.",
+  "74a43c8f18": "Smaller: 1 more than 5, then 25, then 325. Ask, which digit changes?",
+  "a41c7e3fce": "Smaller: 10 less than 47 first, then 547. Ask, what stays the same?",
+  "1bf90e047c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "677f9873b3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0878c8b8db": "Smaller: 100 more than 300 first, then 362. Only the hundreds digit changes.",
+  "deeb1d3059": "Prerequisite first: 1 more than 99 is 100. Then 1 more than 299.",
+  "f4c570ca48": "Prerequisite first: 10 less than 104 is 94 on a number line. Then 504.",
+  "440eb89ae7": "Give the first step: 100 more than 718 is 818 is written. Student points to the digit that changed.",
+  "821f3a3959": "Prerequisite first: find 10 less than 297. Then ask, 10 more than 287 is?",
+  "16fe7b717d": "Give the first step: 9 ones and 1 one make 1 ten is written. Student finds 460, then says yes or no."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "k-full-and-empty",
+ "scripts": {
+  "b97d10a63b": "*1 more* is / the next number. | 4 and 1 more / is [5].",
+  "1d5f92c7e2": "The scale is *level*, / so they balance. | The pear balances / [4] cubes.",
+  "e60015a99a": "10 and some ones / is a *teen number*. | 10 + 8 = [18].",
+  "42f582e7d9": "The *heavier* side / goes down. | The [bucket] / is heavier.",
+  "0b41d7a270": "The bucket is / the *biggest* container. | I circle [C].",
+  "6418c73d7f": "*Full* means / water to the top. | I circle [A].",
+  "e15b6d7ea0": "*Empty* means / nothing inside. | I circle [B].",
+  "a7fb91fdd7": "*Capacity* is the most / a container can hold. | The same glass / can be [empty] / or [full].",
+  "b234b3292c": "The bath can hold / much more water. / It has a greater *capacity*. | I circle [A], / the bath.",
+  "30bc90e1aa": "Water to the top / is *full*. | The glass is [full].",
+  "825ecdb1a9": "Close to the top, / but not at the top, / is *nearly full*. | The glass is / [nearly full].",
+  "b87af5a5f9": "The jug can hold more. / It has a greater *capacity*. | I circle [B], / the jug.",
+  "d18e104288": "A little water / at the bottom / is *nearly empty*. | The glass is / [nearly empty].",
+  "dd6d20c33e": "Both are close / to the top, / so both are *nearly full*. | It is [false].",
+  "57f3043ceb": "*Nearly full* is / close to the top, / with a small gap. | I draw the water / [close to the top].",
+  "018eeffbc7": "The bucket / *holds more*. | I circle [A], / the bucket.",
+  "2254d6ce71": "Nothing inside / is *empty*. | The glass is [empty].",
+  "dcea0f7bc7": "Water to the top / is *full*. | The glass is [full].",
+  "d585011af2": "Close to the top / is *nearly full*. | The jug is / [nearly full].",
+  "fa35bf2b89": "The bucket / *holds the most*. | I circle [B], / the bucket.",
+  "2f2732b000": "A little water / at the bottom / is *nearly empty*. | I circle [B].",
+  "7a8e4daf09": "A big jug / can be *empty*. / I look inside. | The glass has [more water]. / It is [false].",
+  "c04392bf54": "*Nearly empty* is / a little water / at the bottom. | I draw [a little water] / at the bottom.",
+  "5772c96276": "Water to the top / is *full*. | I circle [A] / and [C].",
+  "b1570cbb4b": "Close to the top / is *nearly full*. | I circle [B]."
+ }
+}

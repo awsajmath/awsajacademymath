@@ -1,0 +1,29 @@
+{
+ "slug": "g4-count-through-zero-in-1s",
+ "lines": {
+  "bd04c61ee2": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "9d81b7312b": "Prerequisite first: count in 5s around a clock face to 60.",
+  "0a6de50992": "Smaller: a 2 cm by 1 cm rectangle first (2 + 1 + 2 + 1 = 6). Then 6 cm by 4 cm.",
+  "64545b6e82": "Smaller: 65 − 38 first (one exchange). Then 615 − 238.",
+  "702e1e0d74": "Act it out: hold up 5 fingers and put one down each time you say a number.",
+  "b9689d2b03": "Choice of 2: point to 2 and 6 on a number line. Ask, which is further left?",
+  "d32b8bb08d": "Act it out: hold up 1 finger, put it down. Ask, how many now?",
+  "5fbe66b779": "Act it out: walk a floor number line from 2 back to −2, saying each number.",
+  "3e94b8eb6c": "Smaller: count back from 1 to −1 first. Then 3 to −3.",
+  "92ecb41779": "Smaller: 1 degree colder from 2 first (1 °C). Then count on down to 4 degrees colder.",
+  "5d9ab79660": "Give the first step: 0 is written. Student writes the next number.",
+  "c9bbbd1d5c": "Smaller: count on from −2 to 0 first. Then from −4 to 2.",
+  "0c8950fa4b": "Prerequisite first: count back from 3 to −2 on the line. Then ask, did Jack say 0?",
+  "0b15373f5c": "Smaller: fill only the gap next to 2 first. Then the gap after −1.",
+  "0a386c3630": "Give the first step: 0 is written. Student writes −1.",
+  "30aea4109e": "Smaller: find −1 first, 1 step left of 0. Then count on to −4.",
+  "5efc8feea4": "Give the first step: 1 less than −9 is −10, written. Student finds the next number.",
+  "9815cf3f9b": "Fewer: do the first two only. Point to each number on the line first.",
+  "8e5c5f4c8e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "16aa768790": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "237d2180d1": "Smaller: count on from −2 to 0 first. Then from −5.",
+  "6dc94c5a86": "Smaller: 1 degree colder from 1 first (0 °C). Then count on down to 5 degrees colder.",
+  "6e800cbed1": "Smaller: count back 4 from 4 first (land on 0). Then 2 more.",
+  "ab6e0cd030": "Smaller: count back 3 from 3 first (0, nothing left). Then 2 more."
+ }
+}

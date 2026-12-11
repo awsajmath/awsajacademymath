@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-money-us-dollars-cents",
+ "scripts": {
+  "2f1aa32863": "I add *tens* like ones. / 6 + 3 = 9. | 6 tens + 3 tens / = [9] tens. / 60 + 30 = [90].",
+  "776f55affa": "I compare the *greatest place* first. / The hundreds are the same. | 8 tens is greater / than 4 tens. / So 384 [>] 348.",
+  "e66eba3a72": "I count the *value* / of each coin. / I start with the greatest. | 25, [50], [60]. / The total is [60] dh.",
+  "f081018892": "*Multiply* is equal groups. / 4 groups of 10. | 10, 20, 30, 40. / 4 × 10 = [40].",
+  "d19932a3e1": "I start with the *greatest* coin / and count on. | 50, [75], [85]. / The total is [85] dh.",
+  "80cfd108ba": "I add *tens* like ones. / 5 + 3 = 8. | 50 dh + 30 dh / = [80] dh.",
+  "e5cbff9f96": "I *count on* from 4. / 5, 6, 7. | QR 4 + QR 3 / = QR [7].",
+  "2804d825d9": "I add the *riyals*. / I add the *dirhams*. / 100 dh make QR 1. | 2 + 2 = [4] riyals. / 20 + 15 = [35] dh.",
+  "c63d0566fa": "I add the *riyals*, / then the *dirhams*. | 2 + 2 = [4] riyals. / 20 + 15 = [35] dh. / Total: QR [4] and [35] dh.",
+  "cbce0cb385": "50 and 50 make 100. / 100 dh is *QR 1*. / I exchange 100 dh for QR 1. | 2 + 7 = [9] riyals. / 9 + 1 = [10] riyals.",
+  "a727967c5b": "I add the *riyals*, / then the *dirhams*. | 3 + 5 = [8] riyals. / 12 + 20 = [32] dh. / Total: QR [8] and [32] dh.",
+  "7b7298d8f5": "I add the *riyals*, / then the *dirhams*. | 6 + 1 = [7] riyals. / 30 + 41 = [71] dh. / Total: QR [7] and [71] dh.",
+  "49e933461d": "Altogether means *add*. / Riyals, then dirhams. | 6 + 2 = [8] riyals. / 55 + 25 = [80] dh. / They have QR [8] and [80] dh.",
+  "25dcb45cd1": "125 dh is / *QR 1 and 25 dh*. / I add QR 1 to the riyals. | 4 + 5 + 1 = [10]. / Total: QR [10] and [25] dh.",
+  "152a37318f": "I count the *notes*, / then the coins. | 25, 50, 60, 65, 66. / It is QR [2] and [66] dh.",
+  "1d9713c421": "The *whole* bar is the total. / Riyals, then dirhams. | 2 + 3 = [5] riyals. / 50 + 40 = [90] dh. / Total: QR [5] and [90] dh.",
+  "b820324746": "I add 2 prices. / The total must be / *QR 6 or less*. | 99 dh + QR 1 35 dh / is QR [2] and [34] dh. / I can buy [these 2].",
+  "498721bb33": "I add the *riyals*, / then the *dirhams*. | 4 + 2 = [6] riyals. / 25 + 30 = [55] dh. / Total: QR [6] and [55] dh.",
+  "48b2e66d71": "I add the *riyals*, / then the *dirhams*. | 3 + 2 = [5] riyals. / 20 + 40 = [60] dh. / Total: QR [5] and [60] dh.",
+  "d74385a9eb": "I add the *riyals*, / then the *dirhams*. | 5 + 3 = [8] riyals. / 10 + 45 = [55] dh. / Total: QR [8] and [55] dh.",
+  "e7b3bbf67a": "50 and 50 make 100. / 100 dh is *QR 1*. | 2 + 1 = [3] riyals. / I circle [QR 3].",
+  "722c4147a4": "I add the *riyals*, / then the *dirhams*. | 2 + 1 = [3] riyals. / 60 + 30 = [90] dh. / It is [true].",
+  "79e7e3a673": "I add 2 prices, / then *compare* with QR 10. / 150 dh is QR 1, 50 dh. | Total: QR [9] and [50] dh. / It is [less] than QR 10. / She has [enough].",
+  "1f3ac3ad81": "I count the *note*, / then the coins. | 50, 75, 85. / It is QR [5] and [85] dh."
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "slug": "pk-composition",
+ "scripts": {
+  "c51ecf89db": "One number / for *each* dot. | 1, 2, 3, 4, 5. / [5] dots.",
+  "d46e671bd1": "*0* means none. | It is [0].",
+  "abc8ab96b6": "A *rectangle*: / 2 long sides, / 2 short sides. | It is the [rectangle].",
+  "c7cf3d601b": "*Full*: water / at the top. | This cup / is [full].",
+  "1829410996": "I *see* 3. / No counting. | It is [3].",
+  "3768bf5cfa": "One number / for *each* apple. | 1, 2, 3, 4, 5. / [5] apples.",
+  "a0273bc38b": "A *whole* is / made of parts. | A part is / [some] of the whole.",
+  "83f5c612e4": "The *whole* / is made of parts. | [2] is a part. / [3] is a part. / The whole is 5.",
+  "a3b099cf9a": "The *whole* is / all of them together. | [1] is a part. / [3] is a part. / The whole is 4.",
+  "762f2e6aa4": "The whole is 5. / One *part* is 4. | 4 and [1] / make 5.",
+  "35169b05eb": "In and out / are the *parts*. | [3] in, [2] out. / The whole is [5].",
+  "5646035845": "Colors show / the *parts*. | [4] red, [1] yellow. / The whole is 5.",
+  "d5ba4ce261": "A whole can have / *3 parts*. | [2], [2] and [1]. / The whole is [5].",
+  "ef994d5096": "*0* can be a part. | 4 is a part. / [0] is a part. / The whole is [4].",
+  "f90bda81eb": "The *whole* is / both parts together. | 1. / 2, 3. / The whole is [3].",
+  "2ae0cf7cae": "Count *all* / to find the whole. | 2 and 2. / The whole is [4].",
+  "4c6a6dfcd2": "The *whole* stays 5 / when the parts change. | [3] is a part. / [2] is a part. / The whole is 5.",
+  "483cd56475": "Count *all* / to find the whole. | 3 and 2. / The whole is [5].",
+  "b996c7d18f": "A loop / shows a *part*. | [2] is a part. / [2] is a part.",
+  "0773d19c05": "Colors show / *2 parts*. | 1 red, 4 yellow. / The whole is [5].",
+  "619c9efd81": "The *whole* is 5. / 1 is a part. | 1 and [4] / make 5."
+ }
+}

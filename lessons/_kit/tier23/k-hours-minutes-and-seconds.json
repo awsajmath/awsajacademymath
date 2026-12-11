@@ -1,0 +1,28 @@
+{
+ "slug": "k-hours-minutes-and-seconds",
+ "lines": {
+  "8a572f5c7a": "Smaller: 4 + 1 first, then 4 + 3. Count on from 4.",
+  "acc6316d40": "Smaller: after 4 first, then after 14. Ask, what is the same?",
+  "3a6e9528e9": "Give the first step: the long hand at 12 is pointed out. Student reads only the short hand.",
+  "6ae7bc64ab": "Prerequisite first: 10 + 1 = 11, 10 + 2 = 12. Then 10 + 4.",
+  "233d944521": "Choice of 2: breakfast or dinner? Ask, which do we eat in the morning?",
+  "6d71a42f6c": "Smaller: after 5 first, then 7, 8, 9, ?",
+  "79792c0c3a": "Pair it: hold up a short and a long pencil first. Then find the short hand.",
+  "934399c6ff": "Prerequisite first: teach seconds and hours only (short and long). Add minutes when those are secure.",
+  "d912a25742": "Choice of 2: seconds or hours? Clap once, then ask.",
+  "5ba968b15c": "Say it first: an hour is a school morning, a minute is sitting still. Then ask, which is longer?",
+  "ff4135309c": "Choice of 2: seconds or hours? Ask, is sleep short or long?",
+  "132cd97075": "Choice of 2: minutes or hours? Ask, is it short or long?",
+  "f21ddc8ff5": "Say it first: an hour is long, a minute is short. Then ask, is a minute longer?",
+  "1bc4852a08": "Prerequisite first: 9 or 12, which is less? Then say less time is faster.",
+  "2bbf174b53": "Choice of 2: seconds or hours? Blink once, then ask.",
+  "231cc06e57": "Choice of 2: seconds or hours? Ask, is a school day short or long?",
+  "058ba67f6b": "Choice of 2: minutes or hours? Ask, is lunch short or long?",
+  "1def4c2c08": "Say it first: a second is 1 clap, a minute is a lot of claps. Then ask, which is longer?",
+  "63deb2252b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "85b04920ec": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ff9aac40e2": "Point: student finds the s first, then reads the number above it.",
+  "d08ab15f1e": "Fewer: compare 2 times only, 9 and 12. Ask, which is less? Then add the third.",
+  "7ae3a2c4e3": "Fewer: show 2 cards only, clap and sleep. Ask, which is very short?"
+ }
+}

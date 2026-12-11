@@ -120,15 +120,42 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is each angle in an equilateral triangle?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: b) 60° · 2: 80 · 3: 62 · 4: 80° is the top angle: 50° and 50°. Or 80° is a base angle: 80° and 20°.",
-    "mistake": "Finding only one answer for the 80° triangle."
+    "right": "b) 60°",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "80",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "62",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "80° is the top angle: 50° and 50°",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What are the 2 ways for the 80° angle?",
    "look_for": {
@@ -137,7 +164,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is a?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "Both base angles are 35°.",
    "ask": "What is a?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Find the angle that matches 72°, then find b.",
    "ask": "What is b?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "The two equal angles share 90°.",
    "ask": "What is a?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Add the 3 angles Mo gives.",
    "ask": "What is 70 + 70 + 50?",
    "look_for": {

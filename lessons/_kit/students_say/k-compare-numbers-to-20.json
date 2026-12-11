@@ -1,0 +1,32 @@
+{
+ "slug": "k-compare-numbers-to-20",
+ "scripts": {
+  "f118c86b1b": "8 is 5 / and *3 more*. | There are [8] counters.",
+  "a7e64f7bc2": "A pattern *repeats*. / Circle, square, / circle, square. | Next is a [circle].",
+  "be73638418": "*Take away* 1 / is 1 less. | 9 take away 1 / is [8].",
+  "ff7828c2f2": "Each tick / is *1 more*. / I count on from 10. | 11 to 16. / The arrow is on [16].",
+  "dcf3066ade": "*10 and* some ones / is a teen number. | 1 ten and 6 ones / is [16].",
+  "b49cdfe784": "More cubes / makes a *taller* tower. | 8 is more than 3. / The [2nd] tower / has more.",
+  "99c0434e4e": "*Bigger* comes later / when we count. | [9] is bigger / than 6.",
+  "7a168ba27c": "Further along / is *greater*. / I compare tens, then ones. | 17 is [greater than] 13.",
+  "aed868b698": "Same ten, / so the *ones* tell. | 7 is more than 3. / 17 is [greater than] 13. / [Omar] has more.",
+  "b8882df034": "Further along / is *greater*. | 13 is [less than] 19. / 13 [<] 19.",
+  "3939209da2": "2 *tens* is more / than 1 ten. | 20 is greater than 15. / [Khalid] made / the greater number.",
+  "0d49feb263": "Both have 1 ten. / 18 has / *more ones*. | 18 is [greater than] 10.",
+  "4e75d75e20": "*Twenty* is 20. | Twenty is [equal to] 20.",
+  "197830e831": "Further along / is *greater*. | 19 is [less than] 20. / 19 [<] 20.",
+  "83868fe30f": "*Between* means / more than 12 / and fewer than 17. | For example, / Jar B has [14].",
+  "4e2dcf1bbd": "Same ten, / so the *ones* tell. | 18 is greater than 11. / [Noor] has more.",
+  "b3a429d0a8": "Same ten, / so the *ones* tell. | 19 is greater than 14. / [Rami] has more.",
+  "11fc7f91ce": "Same ten, / so the *ones* tell. | 16 is greater than 12. / [Salma] has more.",
+  "17fa1315dc": "Same ten, / so the *ones* tell. | 15 is greater than 13. / 15 [>] 13.",
+  "3e179f952c": "12 comes first, / so it is *less*. | 12 is [less than] 15.",
+  "5803c86412": "Further along / is *greater*. | [19] is greater / than 12.",
+  "41ed107c93": "*No ten* / is smaller / than a teen. | [8] is less / than 16.",
+  "55c9b89037": "1 ten and 3 ones / is *13*. | 13 is [less than] 14.",
+  "cc3ddb2f29": "Further along / is *greater*. | 9 is less than 11. / 9 [<] 11.",
+  "68fcbd9a3b": "Words are numbers too. / *Furthest along* / is greatest. | [Twenty] / is the greatest.",
+  "a7cfba651f": "*Many* answers / are true. | For example, / 17 is greater than [15]. / 13 is greater than [10].",
+  "7c457da4dd": "14 has a ten. / 8 has *no ten*. | 14 is [greater than] 8. / Tiny is wrong: [No]."
+ }
+}

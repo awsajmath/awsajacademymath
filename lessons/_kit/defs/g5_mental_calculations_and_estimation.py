@@ -47,7 +47,7 @@ L = dict(
              notes="THINK ALOUD: “Partition: 30 + 10 = 40, 9 + 3 = 12, 40 + 12 = 52.” Then: “39 is 1 less than 40. 40 + 13 = 53. I added 1 too many, so take 1 off: 52.” ASK: “Which was quicker?”"),
         dict(prompt="Work out 34 − 29 in your head.",
              svg=card(STRAT[2:3], hi="Same difference"),
-             work=S("34 − 29 = 35 − 30 = □"), a="5",
+             work=S('<span class="nw">34 − 29 = 35 − 30 = □</span>'), a="5",  # picture fixes (G5): one line
              notes="SAY: “Add 1 to both numbers. The difference stays the same. 35 − 30 = 5.” Or count on: “29 to 30 is 1, 30 to 34 is 4, so 5.”"),
         dict(prompt="Work out 36 × 5 in your head.",
              svg=card(STRAT[3:4], hi="Double and halve"),
@@ -63,7 +63,7 @@ L = dict(
              notes="SAY: “The numbers are close. Count on: 2,999 to 3,000 is 1, 3,000 to 3,001 is 1. So 2.” “Don't use a column method!”"),
         dict(prompt="Estimate 680 − 410. Round to the nearest 100.",
              svg=round_line(600, 700, 10, 680, near=700, blank=True),
-             work=S("680 − 410 ≈ □ − □ = □"), a="700 − 400 = 300",
+             work=S('<span class="nw">680 − 410 ≈ □ − □ = □</span>'), a="700 − 400 = 300",
              notes="ASK: “Is 680 closer to 600 or 700?” Ring 700 on the line. “410 is near 400. 700 − 400 = 300.” “≈ means about.” The exact answer is 270: close to 300."),
         dict(prompt="Work out 15 × 14. Use factors or double and halve.",
              work=S("15 × 14 = 30 × □ = □"), a="30 × 7 = 210",

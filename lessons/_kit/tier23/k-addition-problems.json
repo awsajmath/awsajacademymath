@@ -1,0 +1,29 @@
+{
+ "slug": "k-addition-problems",
+ "lines": {
+  "9a174e1d49": "Smaller: count a row of 5 first. Then count on: 6, 7, 8, 9.",
+  "aa52cc0ea8": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
+  "cd9cc93e83": "Smaller: count on from 0 first: 0, 1, 2, 3. Then from 60.",
+  "1d42199c6a": "Smaller: 1 less than 3 first, then 1 less than 9. Say the number before.",
+  "bf47dea3d8": "Smaller: the missing part of 3 first (2 and 1). Then of 5.",
+  "5b4330d662": "Prerequisite first: count on from 4 by 1 (5). Then count on 3 more: 5, 6, 7.",
+  "5f72d9e143": "Prerequisite first: 1 more than 7, then 1 more than 8. Then 7 + 2.",
+  "6c402eff77": "Say it first: teach only in all, with 2 hands sweeping together. Then one story: 3 and 2 more.",
+  "f594b3baa9": "Smaller: Kim has 2, Ron has 1 first. Then Ron has 4.",
+  "8c2def32c5": "Act it out: give a student 4 cookies, then 3 more. Count on: 5, 6, 7. Then the number line.",
+  "1f518d4264": "Smaller: Ann has 1, Ben has 1 first. Then 3 and 2.",
+  "d7e56f9756": "Fewer: do step 1 only (2 + 3 = 5). Then give 5 + 4.",
+  "757fd01204": "Prerequisite first: bonds to 10 with 9 + 1 and 8 + 2. Then 7 + 3.",
+  "200e4a74f6": "Give the first step: 5 + 2 = 7 is written. Student counts on from 7 to 9.",
+  "914ea42e93": "Prerequisite first: bonds to 10 with 9 + 1 and 5 + 5. Then 6 + 4.",
+  "03eae0ba68": "Prerequisite first: 1 more than 6. Then 6 + 1.",
+  "a988e73adb": "Smaller: 3 and 1 more first. Then 3 and 4 more.",
+  "8b54bdfb80": "Fewer: find Ann's total only first. Then Ben's, then add.",
+  "b08923abf9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d899ea2485": "Give the first step: Kay has 5 is written. Student adds 2 + 5.",
+  "9acc37cfa6": "Prerequisite first: 1 more than 7, then 1 more than 8. Then 7 + 2.",
+  "9b4e56fdc1": "Give the first step: 6 + 3 = 9 is written. Student finds what 9 needs to make 10.",
+  "7e235cb42d": "Prerequisite first: 1 more than 6, then 1 more than 7. Then 6 + 2.",
+  "efa7493e7d": "Fewer: find 7 + 1 only first. Then 2 + 6, and ask, the same?"
+ }
+}

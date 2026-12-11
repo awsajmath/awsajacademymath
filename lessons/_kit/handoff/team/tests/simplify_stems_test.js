@@ -8,8 +8,8 @@ const argv = process.argv.slice(2), si = argv.indexOf('--shots'), SHOTS = si >= 
 const PORT = +(argv[0] || 8977);
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
-// [slug, slide (1-based), its ELL frame or '' ]
-const CASES = [['pk-compare-mass', 9, 'is lighter than the'], ['g3-add-and-subtract-1s-10s-100s-and-1000s', 11, 'The tens digit goes up by'],
+// [slug, slide (1-based), text from its Class echo script (blanks hidden) or '' ]
+const CASES = [['pk-compare-mass', 9, 'is lighter.'], ['g3-add-and-subtract-1s-10s-100s-and-1000s', 11, 'I exchange.'],
   ['g1-add-across-a-10', 0, null], ['g5-multiply-fractions-by-fractions', 0, null], ['k-part-whole-model', 0, null]];
 const GEO = `() => {
   const st = document.querySelector('#stage').getBoundingClientRect(), k = st.width / 1600;

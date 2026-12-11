@@ -1,0 +1,28 @@
+{
+ "slug": "g2-interpret-bar-charts",
+ "scripts": {
+  "8d5b9ba986": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, 15. / 5 × 3 = [15].",
+  "3b7134d645": "A gate is *5*. / I count on. | 5, 6, 7, 8. / There are [8] marks.",
+  "afa33bcada": "I take away / *tens*, then ones. | 60 − 20 = 40. / 40 − 4 = [36]. / So 60 − 24 = [36].",
+  "c3c98b3236": "I add the *tens*, / then make the next ten. | 45 + 30 = 75. / 75 + 5 = 80. / 80 + 3 = [83].",
+  "e5443e80c2": "I count in 10s. / Each jump is *10 more*. | 10, 20, 30, [40].",
+  "155d1a94cd": "I take away *tens*. / 5 − 3 = 2. | 5 tens − 3 tens / = 2 tens. / 50 − 30 = [20].",
+  "2c87372315": "A gate is *5*. / I count on. | 5, 6, 7. / There are [7] marks.",
+  "5152940755": "The *scale* tells / what each mark is worth. / I read it first. | The scale is / [what each mark is worth].",
+  "f57ad33d1a": "I go to the *top* / of the bar / and look across. | The scale goes up in 1s. / The apple bar reaches [8].",
+  "2cbce445b8": "How many more / is the *difference*. | Apple 8, grapes 4. / 8 − 4 = [4] more.",
+  "1376e62a20": "The *tallest* bar / shows the most. | Wednesday is 50. / I circle [c], [Wednesday].",
+  "5bfd87ac0b": "How many more / is the *difference*. | Wednesday 50, Tuesday 30. / 50 − 30 = [20] more.",
+  "c19e2fbef9": "The scale goes up / in *2s*. / I look between the marks. | Halfway between 6 and 8 / is [7].",
+  "36db3bc8e5": "I go to the *top* / of the bar / and look across. | The dog bar / reaches [7].",
+  "418f8907e5": "The *shortest* bar / shows the fewest. | Bird is 2. / I circle [c], [bird].",
+  "9a6bb82f28": "The scale goes up / in *2s*. / I look between the marks. | Halfway between 8 and 10 / is [9]. / Omar read [9] books.",
+  "e6bcf1fed0": "I check what / each *mark* is worth. / The scale goes up in 10s. | Tuesday is [30], not 25. / Tiny is right: [No].",
+  "64598da35f": "The scale goes up / in *10s*. / I look between the marks. | Halfway between 40 and 50 / is [45].",
+  "cae26a9067": "How many more / is the *difference*. | Cat 5, fish 3. / 5 − 3 = [2] more.",
+  "624bd5381a": "How many more / is the *difference*. | Sara 10, Mona 4. / 10 − 4 = [6] more.",
+  "71190c9fef": "I read each bar, / then *check* each sentence. | Ali 6: [true]. / Mona most: [false]. / Sara 2 more: [false], 1 more.",
+  "2d9b3baabd": "I *add* every bar. | 8 + 6 = 14. / 14 + 4 = 18. / 18 + 3 = [21] children.",
+  "58db82f978": "How many more / is the *difference*. | Sam 70, Teddy 40. / 70 − 40 = [30] more."
+ }
+}

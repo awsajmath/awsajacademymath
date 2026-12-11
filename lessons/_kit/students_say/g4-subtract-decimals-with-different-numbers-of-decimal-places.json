@@ -1,0 +1,30 @@
+{
+ "slug": "g4-subtract-decimals-with-different-numbers-of-decimal-places",
+ "scripts": {
+  "60d5375615": "*Divide* undoes multiply. / 9 × 7 = 63. | 63 ÷ 7 = [9].",
+  "71cd714894": "1 hour is *60 minutes*. / 2 hours is 60 + 60. | 2 hours = [120] minutes.",
+  "33e0dfed41": "Nearest 10: / I check the *ones*. / 7 is 5 or more. | 367 rounds to [370].",
+  "c24e7e7c2e": "*Area* is the squares / that cover the shape. / 4 rows of 6. | 6 × 4 = [24]. / The area is [24] square cm.",
+  "abde31ed16": "*Points under points*. / I subtract each place. | 6 − 3 = 3 tenths. / 8 − 4 = 4 ones. / 8.6 − 4.3 = [4.3].",
+  "40de51ec17": "A *placeholder 0* / does not change the value. | 4.7 is the same as [4.70].",
+  "6f6258ba09": "1 tenth is / *10 hundredths*. | 0.1 = [10] hundredths.",
+  "6f96249790": "1.3 has 0 hundredths. / A *placeholder 0* / keeps the same value. | 1.3 is the same as 1.30. / The value is the same: [yes].",
+  "3e1aaccbe3": "1.3 is the same as 1.30. / I write a *placeholder 0*. / Points under points. | 6.73 − 1.30 = [5.43].",
+  "cc48aeaf71": "1.6 is the same as 1.60. / 1 − 6: I *exchange* / 1 one for 10 tenths. | 11 − 6 = [5] tenths. / 3.18 − 1.60 = [1.58].",
+  "5a0c0c5167": "7.2 is the same as 7.20. / I *exchange* 1 tenth / for 10 hundredths. | 7.20 − 2.27 = [4.93]. / Tiny is [false].",
+  "fd70995fb0": "1.2 is the same as 1.20. / *Points under points*. | 5.36 − 1.20 = [4.16].",
+  "d5d87076a4": "7.6 is the same as 7.60. / 0 − 8: I *exchange* / 1 tenth for 10 hundredths. | 7.60 − 2.38 = [5.22]. / Sami is [false].",
+  "8e92c235a5": "*Points under points* / puts ones under ones. / 5.72 is the same as 5.720. | I circle [B].",
+  "482f8e4d04": "QR 10 is QR 10.00. / Cost is the note / *take away* the change. | 10.00 − 5.55 = [4.45]. / The book costs QR [4.45].",
+  "732b840ea4": "3.5 is the same as 3.50. / 3 − 5: I *exchange* / 1 one for 10 tenths. | 13 − 5 = [8] tenths. / 5.36 − 3.50 = [1.86].",
+  "e81f0a62bd": "8 is the same as *8.00*. / Points under points. | 8.00 − 3.65 = [4.35]. / I circle [b].",
+  "5ea8d89743": "*Two steps*. / 47.1 is the same as 47.10. | 54.3 − 7.2 = [47.1]. / 47.10 − 14.54 = [32.56]. / The bag is [32.56] g.",
+  "4ac6366c75": "8.4 is the same as 8.40. / 0 − 5: I *exchange* / 1 tenth for 10 hundredths. | 8.40 − 2.15 = [6.25].",
+  "0225a16227": "4.7 is the same as 4.70. / 0 − 5: I *exchange* / 1 tenth for 10 hundredths. | 4.70 − 1.35 = [3.35].",
+  "de2d048c41": "1.8 is the same as 1.80. / I write a *placeholder 0*. / Points under points. | 9.59 − 1.80 = [7.79].",
+  "473f77d050": "I write the *placeholders*. / 2.2 is the same as 2.20. | 4.75 − 2.20 = 2.55. / I circle [a], [c] and [d].",
+  "fc0bd46a74": "2.6 is the same as 2.60. / 0 − 2: I *exchange* / 1 tenth for 10 hundredths. | 2.60 − 0.52 = [2.08]. / The plank is [2.08] m.",
+  "afb88dddef": "4.9 is the same as 4.90. / 0 − 4: I *exchange*. / Tiny took 0 from 4. | 4.90 − 3.84 = [1.06]. / Tiny is [false].",
+  "01a26e8277": "9.5 is the same as 9.50. / I *exchange* twice. / Points under points. | 9.50 − 3.82 = [5.68]."
+ }
+}

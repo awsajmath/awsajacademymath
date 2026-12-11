@@ -1,0 +1,29 @@
+{
+ "slug": "g2-subtract-fractions",
+ "scripts": {
+  "0c558824fc": "*Multiply* is equal groups. / 6 groups of 5. | 6 × 5 = [30].",
+  "93b15c65d5": "The digit's *place* / gives its value. / 0 ones still has a place. | 3 hundreds, 2 tens, / 0 ones = [320].",
+  "b7480319d4": "I count on / in *25s*. | 25, 50, [75]. / There are [75] dirhams.",
+  "8c3a4ae5a8": "1 hour is / *60 minutes*. | 1 hour = [60] minutes.",
+  "b332cf7969": "Same denominator: / I *add the numerators*. | 3 + 2 = [5]. / 3 sevenths + 2 sevenths / = [5] sevenths.",
+  "023b7e2695": "The *difference* is / how much more / 9 is than 3. | 9 − 3 = [6]. / The difference is [6].",
+  "366368b048": "The *numerator* counts / the shaded parts. / The denominator counts all parts. | [4] of 6 equal parts. / It is [4 sixths].",
+  "988abe56f2": "The parts stay / the *same size*. / Only the numerator changes. | 5 sevenths − 3 sevenths / = [2] sevenths. / The denominator [stays the same].",
+  "ce041868d8": "The parts / stay *sevenths*. / 5 − 3 = 2. | 5 sevenths − 3 sevenths / = [2] sevenths.",
+  "39dbd41e03": "The *difference* is / the gap between the bars. | 9 tenths − 3 tenths / = [6] tenths.",
+  "1c053ff596": "I *subtract the numerators*. / Ninths stay ninths. | 8 ninths − 5 ninths / = [3] ninths.",
+  "8cb0c41401": "The *difference* is / the gap between the bars. | 5 sixths − 2 sixths / = [3] sixths.",
+  "4e8d78bf9a": "*Whole* take away part / is the other part. | 7 elevenths − 2 elevenths / = [5] elevenths.",
+  "3e8e8fc7ab": "*Add undoes subtract*. / 5 + 4 = 9. | [9] tenths − 4 tenths / = 5 tenths.",
+  "586e799490": "I *subtract the numerators*. / Fifths stay fifths. | 3 fifths − 1 fifth / = [2] fifths.",
+  "715bb377ae": "*Whole* take away part / is the other part. | 4 fifths − 3 fifths / = [1] fifth.",
+  "ad3e29357a": "Both sides / are *equal*. / The right side is 5 ninths. | 8 ninths − [3] ninths / = 5 ninths.",
+  "1631c7bbf1": "I *subtract the numerators*. / Eighths stay eighths. | 6 eighths − 2 eighths / = [4] eighths.",
+  "e69779cf9b": "The *denominator* / stays 8. | 6 eighths − 1 eighth / = [5] eighths.",
+  "66448efff4": "The *difference* is / the gap between the bars. | 6 sevenths − 2 sevenths / = [4] sevenths.",
+  "b791eae204": "I *subtract the numerators*. / Elevenths stay elevenths. | 8 elevenths − 3 elevenths / = [5] elevenths.",
+  "ad6e8b7187": "*Eats* means / take away. | 7 eighths − 4 eighths / = [3] eighths.",
+  "ba053f8ba2": "*1 whole* is / 8 eighths. | 8 eighths − 3 eighths / = [5] eighths. / 1 − 3 eighths = [5] eighths.",
+  "5939ae1f62": "*1 whole* is / 5 fifths. | 5 fifths − 1 fifth / = 4 fifths. / It is [true]."
+ }
+}

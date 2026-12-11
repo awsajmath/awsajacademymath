@@ -1,0 +1,31 @@
+{
+ "slug": "g3-count-squares",
+ "lines": {
+  "3530854dab": "Prerequisite first: 3 × 3 = 9. Then double it for 6 × 3.",
+  "da93a88797": "Say it first: 2 halves make 1 whole. Then say 1 half + 1 half = 1.",
+  "4eaebb7f23": "Smaller: 5 + 5 = 2 × 5 first. Then 5 + 5 + 5.",
+  "00db537165": "Fewer: do the ones and tens first, 56 − 20 = 36. Then the hundreds.",
+  "46d70f25e4": "Smaller: 2 rows of 4 first, 4 + 4 = 8. Then 3 rows.",
+  "eb0cf66a70": "Point: point to a gap in A. Ask, does B have a gap?",
+  "5a03a599a2": "Choice of 2: 1 half or 1 third? Count the equal parts first.",
+  "bb88cb9535": "Smaller: count a shape of 4 squares first. Say, the area is 4 squares.",
+  "450ba387b8": "Fewer: count row 1 only, 5. Then count on in 5s.",
+  "46b1a0ea06": "Fewer: number the top row first. Then go on, row by row.",
+  "fa65a1c096": "Prerequisite first: 2 half squares make 1 square. Then count the 3 whole squares and add 1.",
+  "91197beae3": "Fewer: count 1 row first, 5. Then 3 rows of 5.",
+  "570948c671": "Fewer: number rows 1 and 2 first, 4 squares. Then rows 3 and 4.",
+  "84cc056f0d": "Fewer: count A and B only. Ask, which has 6?",
+  "526b33ced8": "Prerequisite first: 5 × 3 = 15 for a whole rectangle. Then count the missing squares.",
+  "2290e882a9": "Fewer: count 1 row first, 4. Then 3 rows of 4.",
+  "9135d4ddfc": "Fewer: count the top row first. Then go on, row by row.",
+  "3dc1d53f09": "Point: point to 1 square in A and 1 square in B. Ask, which is bigger?",
+  "a62d3d5fd5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "43bc2560f2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3ce58a8a2b": "Fewer: number the top row first. Then go on, row by row.",
+  "0658e96f1f": "Fewer: count 1 row first, 6. Then 2 rows.",
+  "231af46296": "Prerequisite first: 2 half squares make 1 square. Then count the 6 whole squares and add 1.",
+  "b8503cc775": "Fewer: count A and C only. Ask, which has 8?",
+  "e11bd00cc3": "Partly done: 2 rows of 3 are drawn. Student draws a line of 6.",
+  "ae34e4b772": "Smaller: 5 + 5 = 2 × 5 first. Then 5 + 5 + 5."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+ "lines": {
+  "620a642441": "Smaller: 2 groups of 5 first (10). Then 4 groups of 5.",
+  "82079c5adf": "Smaller: half of 6 first (3 and 3). Then half of 16.",
+  "79f9b68db0": "Give the first step: 30 + 20 = 50 is written. Student adds the ones.",
+  "b3ad566b77": "Smaller: compare 45 and 54 first. Then 345 and 354: the hundreds are the same.",
+  "cd9efda40c": "Point: student touches each loop and counts. Then says 5 groups of 4.",
+  "81b8f37f18": "Say it first: count in 3s to 18 on fingers. Count the fingers.",
+  "f88e7c7d5f": "Say it first: count in 3s to 15 together. Then go on and stop before 25.",
+  "a9e447f589": "Act it out: put 9 counters in cups of 4. Hold up the 1 left over.",
+  "b96d3cb0d8": "Smaller: 8 ÷ 4 first, no remainder. Then 9 ÷ 4: what is left?",
+  "f98f6a3b59": "Smaller: 24 ÷ 3 = 8 first. Then 25 ÷ 3: what is left?",
+  "7554fb46d1": "Smaller: 44 ÷ 4 = 11 first. Then 47 ÷ 4: what is left?",
+  "c7ce64df33": "Smaller: 15 ÷ 5 = 3 first. Then 17 ÷ 5: what is left?",
+  "28599630cf": "Smaller: 20 ÷ 4 = 5 first. Then 22 ÷ 4: what is left?",
+  "b9aa54ac62": "Prerequisite first: can 8 make a group of 5? Then fix Tiny's answer.",
+  "3dddcf61dd": "Choice of 2: show only b) 3 and c) 5. Ask, which can make a group of 4?",
+  "8d01ab7251": "Smaller: 12 ÷ 3 = 4 first. Then 14 ÷ 3: what is left?",
+  "94e1961705": "Smaller: 25 ÷ 5 = 5 first. Then 26 ÷ 5: what is left?",
+  "ee8a12d30b": "Prerequisite first: can 6 make a group of 4? Then fix Eva's answer.",
+  "5cd181d583": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3f58103234": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c8afa035d2": "Smaller: 16 ÷ 4 = 4 first. Then 19 ÷ 4: what is left?",
+  "91d7e2c360": "Smaller: 18 ÷ 3 = 6 first. Then 20 ÷ 3: what is left?",
+  "5063c2445e": "Fewer: test a) 1 and c) 4 only. Ask, can it make a group of 4?",
+  "3caa9e821a": "Smaller: 27 ÷ 3 = 9 first. Then 29 ÷ 3: what is left?",
+  "876fa0ac82": "Give the first step: 6 × 5 = 30 is written. Student adds the 2 left over."
+ }
+}

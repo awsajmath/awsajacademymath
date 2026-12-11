@@ -1,0 +1,23 @@
+{
+ "slug": "pk-shapes-in-the-environment",
+ "scripts": {
+  "d68665da1a": "The last number / is *how many*. | 1, 2, 3. / [3] dots.",
+  "4d96a9a5a1": "The *heavier* side / goes down. | The [teddy] / is heavier.",
+  "128080716c": "Apple, pear / *repeats*. | After apple / comes [pear].",
+  "281a8e24c2": "*1 more* is / the next number. | 1, 2, then [3]. / [3] apples.",
+  "288579f5ec": "A *circle* is / round all the way. | I color / the [circle].",
+  "34914d230f": "A *triangle* has / 3 sides, 3 corners. | 1, 2, 3 corners. / I circle / the [triangle].",
+  "063daf6fc0": "A circle is *round*. / A triangle has / 3 straight sides. | A triangle has / [3] straight sides.",
+  "6affc85641": "*Round* all the way. / No corners. | I can see / a [circle].",
+  "eb292efcec": "3 straight sides, / 3 *corners*. | 1, 2, 3. / I can see / a [triangle].",
+  "cfd6caf53b": "*Round* is a circle. / 3 corners / is a triangle. | Circles: [sun], [window]. / Triangles: [roof], [flag].",
+  "0804ea652e": "Bumpy is / *almost* a circle. | The plate / is a [circle]. / The slice is [almost] a circle.",
+  "cf2718f3da": "Sort by *shape*, / not by what it is. | Circles: [lid], [wheel]. / Triangles: [sandwich], [flag].",
+  "00f877f63c": "A round thing / makes a *circle*. | The [lid] / made the circle. / The [block] made the triangle.",
+  "f8ab20bab4": "*Round* all the way / is a circle. | The [wheel] / and the [button].",
+  "3e416eab05": "The *outside* / shows the shape. | Orange to [circle]. / Tent to [triangle].",
+  "7a7504dd1c": "I can *see* / a triangle / and a circle. | A [flag] is a triangle. / The [sign] is a circle.",
+  "3c6ca73b14": "3 straight sides / meet at / 3 *corners*. | I trace the [hat] / and the [sail].",
+  "437106cc85": "A triangle has / 3 *straight* sides. | The [cake slice]. / One side is curved."
+ }
+}

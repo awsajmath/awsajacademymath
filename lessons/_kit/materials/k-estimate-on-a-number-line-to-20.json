@@ -1,0 +1,184 @@
+{
+ "slug": "k-estimate-on-a-number-line-to-20",
+ "title": "Estimate on a number line to 20",
+ "grade": "K",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "bead_string",
+  "number_line",
+  "digit_cards",
+  "paper_to_fold",
+  "cubes",
+  "ten_frames"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 7 counters on a ten frame.",
+   "sources": [
+    "Warm-up 2",
+    "Warm-up 4",
+    "Check 7",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "... 5 more"
+   ]
+  },
+  {
+   "id": "bead_string",
+   "item": "Bead string or rekenrek",
+   "amount": "1 string per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "bead strip card with a paper clip marker",
+   "used_in": "lesson",
+   "example": "Slide 19 beads on a rekenrek.",
+   "sources": [
+    "We Do (slide 11)",
+    "We Do (slide 14)",
+    "You Do (slide 22)",
+    "You Do (slide 24)",
+    "You Do (slide 25)",
+    "You Do (slide 28)"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "A 0 to 10 line strip, a 0 to 20 number line, number cards, ten frames.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay number cards 0 to 10 in a line; turn 7 face down.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fold a 0 to 10 paper strip in half.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 13)",
+    "Exit 1",
+    "You Do (slide 21)",
+    "You Do (slide 23)",
+    "... 3 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build a tower of 6 cubes.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 7 counters on a ten frame.",
+   "sources": [
+    "Warm-up 2",
+    "Warm-up 4",
+    "Support line (Student sheet note)"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/k-estimate-on-a-number-line-to-20/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/k-estimate-on-a-number-line-to-20/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/k-estimate-on-a-number-line-to-20/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "numbertrack",
+   "name": "Number track"
+  },
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  },
+  {
+   "id": "numcards",
+   "name": "Number cards"
+  }
+ ],
+ "support_line": "A 0 to 10 line strip, a 0 to 20 number line, number cards, ten frames.",
+ "problems_scanned": 36
+}

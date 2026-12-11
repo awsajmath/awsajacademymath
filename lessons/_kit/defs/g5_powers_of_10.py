@@ -46,7 +46,7 @@ L = dict(
              a="4,831", notes="Every digit moves 1 place right. 4,831 is one-tenth the size of 48,310."),
     ],
     wedo=[
-        dict(prompt="Find 78,500 ÷ 100. Use the chart: down 2 rows.", svg=gat(GT, hl=[(10000, 7), (1000, 8), (100, 5)], ds=range(4, 10), fs=26),
+        dict(prompt="Find 78,500 ÷ 100. Use the chart: down 2 rows.", svg=gat((1, 10, 100, 1000, 10000), hl=[(10000, 7), (1000, 8), (100, 5)], ds=range(4, 10), fs=26),  # picture fixes (G5): tens and ones rows, so "down 2 rows" stays on the chart
              work=fr("78,500 ÷ 100 = {B}"), a="785"),
         dict(prompt="Complete.", work=frs("63 × {B} = 6,300", "9,000 ÷ {B} = 9"), a="100; 1,000"),
         dict(prompt="Start with 24. Do × 1,000, then ÷ 100. Find the output.", work=frs("24 × 1,000 = {B}", "{B} ÷ 100 = {B}"),

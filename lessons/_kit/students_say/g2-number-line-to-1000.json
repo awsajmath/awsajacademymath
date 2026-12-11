@@ -1,0 +1,32 @@
+{
+ "slug": "g2-number-line-to-1000",
+ "scripts": {
+  "d0f9ac47e1": "4 × 5 is / *4 equal groups* of 5. | 5, 10, 15, 20. / 4 × 5 = [20].",
+  "1e079a007f": "*Double* is 2 groups / of the same number. | 7 + 7 = [14]. / Double 7 is [14].",
+  "f87bb7be55": "3 rows of 4 / is *3 equal groups* of 4. | 4, 8, 12. / 3 × 4 = [12].",
+  "d1a06ebb8e": "I add the *ones*, / then the *tens*. | 4 + 5 = [9]. / 6 + 2 = [8]. / 64 + 25 = [89].",
+  "12e8d50d0b": "Each *interval* is 10. / I count in 10s. | The arrow points to [70].",
+  "10a4804b81": "Each step adds / *1 hundred*. | 200, 300, [400].",
+  "a36b946b7e": "Each step adds *50*. / 2 fifties make 100. | 50, 100, [150].",
+  "1db3e82156": "Each *interval* / is the same size. / 1,000 shared into 10 intervals. | Each interval is [100].",
+  "96ad713885": "Start 0, end 1,000. / *10 intervals*. | Each interval is [100]. / [400] and [700].",
+  "df5802ff02": "*Halfway* is the middle. / 600 to 700 is 100. | Half of 100 is [50]. / 600 + 50 = [650].",
+  "84bff363fd": "Start 0, end 500. / *10 intervals*. | Each interval is [50]. / [150] and [350].",
+  "4ffb9c15a4": "10 intervals share 1,000. / Each *interval* is 100. | [300], [600].",
+  "19f1275811": "200 to 300 is 100. / 10 intervals, / each *interval* is 10. | [240] and [270].",
+  "426d48fef4": "Each *interval* is 100. | 600 is [6] intervals from 0. / It is the [6th] mark.",
+  "1d4de489a3": "500 to 900 is *4 intervals*. / Halfway is 2 intervals. | 500, 600, [700]. / [700] is halfway.",
+  "c34bd03be1": "210 to 220 is 10. / Each *interval* is 1. | 211, 212, 213, [214].",
+  "d046b97064": "10 intervals share 1,000. / Each *interval* is 100. | [200], [500], [800].",
+  "34bf295a70": "100 to 200 is 100. / Each *interval* is 10. | [130] and [180].",
+  "9193c5455b": "10 intervals share 1,000. / Each *interval* is 100. | [300], [700].",
+  "3eb5daf971": "10 intervals share 1,000. / Each *interval* is 100. | Each interval is [100].",
+  "cd797cb2b0": "The arrow is / on the *middle* mark. | Halfway between 200 and 400 / is [300].",
+  "a5456b5a1f": "*Halfway* is the middle. / 300 to 400 is 100. | Half of 100 is [50]. / 300 + 50 = [350].",
+  "28665c83a3": "400 to 500 is 100. / *10 intervals*. | 100 ÷ 10 = [10]. / Each interval is [10].",
+  "466014c974": "Each *interval* is 10. | 410, 420 ... [480]. / It is the [8th] mark.",
+  "bd56ac958b": "200 shared into 10 intervals. / Each *interval* is 20. | Each interval is [20]. / 20, 40, [60].",
+  "f8b21d6c16": "I count the *intervals*. / 1,000 in 20 intervals. | Each interval is [50]. / Tiny is wrong: [No].",
+  "f0e95da022": "Each *interval* is 50. / 100 less is 2 intervals back. | 450 − 100 = [350]. / B = [350]."
+ }
+}

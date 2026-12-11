@@ -1,0 +1,30 @@
+{
+ "slug": "g5-add-mixed-numbers",
+ "scripts": {
+  "112707ced4": "9 groups of 4 / is 10 groups *take away 1 group*. | 40 − 4 = [36]. / 9 × 4 = [36].",
+  "6469a9998c": "The parts are the *same size*. / The denominator stays. | 3 eighths + 4 eighths / = [7 eighths].",
+  "345b314cae": "I compare the *tenths* first, / then the hundredths. / 0.6 is 0.60. | 0.66 is greater than 0.60. / The greatest is [0.66].",
+  "ea798cecaf": "24 is *20 and 4*. / I multiply by each part. | 36 × 4 = [144]. / 36 × 20 = [720]. / 144 + 720 = [864].",
+  "f21da1a20e": "15 fifteenths / make *1 whole*. | 19 − 15 = 4. / 19 fifteenths = [1 and 4 fifteenths].",
+  "b22f80a712": "3 × 4 = 12. / I multiply *top and bottom* by 4. | 2 thirds = [8] twelfths.",
+  "86ea5c09e3": "12 is a *common multiple*. / 2 thirds = 8 twelfths. / 1 fourth = 3 twelfths. | 8 twelfths + 3 twelfths / = [11 twelfths].",
+  "73fd36b2c9": "I add the *wholes*: / 2 + 1 = 3. / I add the *parts* in sixths. | 2 sixths + 3 sixths / = [5 sixths]. / The total is [3 and 5 sixths].",
+  "7078325f15": "I add the *wholes*: / 2 + 1 = 3. / I add the *parts* in sixths. | 2 sixths + 3 sixths / = [5 sixths]. / The total is [3 and 5 sixths].",
+  "8219da8afc": "I add the *wholes*: / 1 + 3 = 4. / Parts: 15 + 8 = 23 twentieths. | 23 twentieths = [1 and 3 twentieths]. / The total is [5 and 3 twentieths].",
+  "eabdafe393": "I add the *wholes*: / 3 + 2 = 5. / Parts: 10 + 3 = 13 twelfths. | 13 twelfths = [1 and 1 twelfth]. / The total is [6 and 1 twelfth].",
+  "f843c1390a": "I add the *wholes*: / 1 + 2 = 3. / I add the *parts* in tenths. | 5 tenths + 2 tenths / = [7 tenths]. / The total is [3 and 7 tenths].",
+  "1efb1978cb": "I add the *wholes*: / 2 + 1 = 3. / I add the *parts* in twelfths. | 3 twelfths + 4 twelfths / = [7 twelfths]. / The total is [3 and 7 twelfths].",
+  "389c543ee6": "17 twelfths is / *more than 1 whole*. / 12 twelfths make 1 whole. | 3 + 1 and 5 twelfths / = [4 and 5 twelfths]. / Max is not finished: [No].",
+  "cacb48b300": "I add the *wholes*: / 4 + 1 = 5. / Parts: 6 + 5 = 11 tenths. | 11 tenths = [1 and 1 tenth]. / The total is [6 and 1 tenth].",
+  "f9a5c84155": "I add the *wholes*: / 1 + 2 = 3. / I add the *parts* in twelfths. | 3 twelfths + 4 twelfths / = [7 twelfths]. / The total is [3 and 7 twelfths].",
+  "7b3e60b5ed": "I add the *wholes*: / 2 + 1 = 3. / Parts: 9 + 8 = 17 twelfths. | 17 twelfths = [1 and 5 twelfths]. / The total is [4 and 5 twelfths].",
+  "5b4a8babae": "I add *all 3 sides*. / The wholes make 6. / The parts make 17 twelfths. | 17 twelfths = [1 and 5 twelfths]. / The perimeter is / [7 and 5 twelfths] cm.",
+  "4f4aaaee3a": "I add the *wholes*: / 2 + 1 = 3. / 2 thirds = 4 sixths. | 4 sixths + 1 sixth / = [5 sixths]. / The total is [3 and 5 sixths].",
+  "f23fe9b81d": "Wholes: 7 + 1 = 8. / Parts in *twenty-fourths*: / 15 + 16 = 31. | 31 twenty-fourths = [1 7/24]. / The total is [9 7/24].",
+  "68259ca116": "I add the *wholes*: / 3 + 1 = 4. / I add the *parts* in sixths. | 3 sixths + 2 sixths / = [5 sixths]. / The total is [4 and 5 sixths].",
+  "a5ee5d1126": "I add the *wholes*: / 1 + 2 = 3. / 1 half = 2 fourths. | 2 fourths + 1 fourth / = [3 fourths]. / I circle [3 and 3 fourths].",
+  "ace412af0f": "I add the *wholes*: / 5 + 2 = 7. / Parts: 12 + 5 = 17 fifteenths. | 17 fifteenths = [1 and 2 fifteenths]. / The total is [8 and 2 fifteenths].",
+  "3ebcc52a89": "Total means *add*. / Wholes: 1 + 2 = 3. / Parts: 9 + 4 = 13 twelfths. | 13 twelfths = [1 and 1 twelfth]. / Ali walks [4 and 1 twelfth] km.",
+  "73ec7afd21": "I find the *missing part*. / 2 fifths = 4 tenths. / 1 half = 5 tenths. | Wholes: 1 + [3] = 4. / Tenths: 4 + [1] = 5. / It is [3 and 1 tenth]."
+ }
+}

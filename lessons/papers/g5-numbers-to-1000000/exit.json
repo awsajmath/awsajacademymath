@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Numbers to 1,000,000",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Numbers_to_1000000-exit-1",
+   "n": 1,
+   "prompt": "Write the value of the 4 in 472,692.",
+   "kind": "number",
+   "answer_line": "___",
+   "read_aloud": "Say: \"Write the value of the 4 in 472,692.\"",
+   "ccss": "5.NBT.A.1, 4.NBT.A.2",
+   "source_lesson": {
+    "title": "Numbers to 1,000,000",
+    "url": "lessons/g5-numbers-to-1000000/",
+    "problem": "Exit 1"
+   },
+   "answer": "400,000",
+   "answer_full": "400,000",
+   "work": "<p class=\"frame\"><span class=\"box\" data-aw=\"9\"></span></p>",
+   "boxes": 6,
+   "teacher": {
+    "introduce": "In this problem we find a value.",
+    "say": "“Read it yourself. Find the place first.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: the value of a digit. Build 42,305 with counters and point to each column: “The 3 is in the hundreds, so it is 300.”"
+   }
+  },
+  {
+   "id": "G5_Numbers_to_1000000-exit-2",
+   "n": 2,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "604,821 = 600,000 + ___ + ___ + 20 + 1",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "5.NBT.A.1, 4.NBT.A.2",
+   "source_lesson": {
+    "title": "Numbers to 1,000,000",
+    "url": "lessons/g5-numbers-to-1000000/",
+    "problem": "Exit 2"
+   },
+   "answer": "4,000 and 800",
+   "answer_full": "4,000 and 800",
+   "work": "<p class=\"frame\">604,821 = 600,000 + <span class=\"box\"></span> + <span class=\"box\"></span> + 20 + 1</p>",
+   "teacher": {
+    "introduce": "In this problem we partition.",
+    "say": "“Read it yourself. Write the value of each digit.”",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: partition a 5-digit number. Write 42,305 in a chart and write the value under each digit."
+   }
+  }
+ ]
+}

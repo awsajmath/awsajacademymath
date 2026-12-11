@@ -1,0 +1,29 @@
+{
+ "slug": "g1-tell-the-time-to-5-minutes",
+ "scripts": {
+  "700e1aa127": "I *count in 5s*. / 5 more each time. | 5, 10, 15, / [20], [25].",
+  "8612ed5b5a": "I add *tens* / like ones. / 3 + 2 = 5. | 3 tens + 2 tens / = [5] tens / = [50].",
+  "50b64a2145": "The minute hand on 6 / means *half past*. | It is half past [3].",
+  "030ae24885": "A *half* is 1 of 2 / *equal parts*. | I color [1] of 2 equal parts.",
+  "ee4a69251b": "I *count in 5s*. / 5 more each time. | 30, 35, 40, / [45], [50], [55].",
+  "29dd09da8f": "The *long hand* / is the minute hand. | The minute hand / is the [long hand].",
+  "67eff5111f": "The minute hand on 3 / means *quarter past*. | It is quarter past [4].",
+  "e9756e5599": "Each number is *5 minutes*. / Right side: *past*. / Left side: *to*. | The minute hand points to 2. / 5, 10. / It is [10 minutes past] 2.",
+  "bf527baafb": "Each number is *5 minutes*. / Right side: *past*. | 5, 10. / It is [10] minutes / past [2].",
+  "a4a50cc0d8": "Each number is *5 minutes*. / Left side: *to*. / I count on to 12. | 5, 10, 15, 20. / It is [20] minutes / to [4].",
+  "593b00b6b2": "Each number is *5 minutes*. / Right side: *past*. | 5, 10, 15, 20, 25. / It is [25] minutes / past [9].",
+  "c0c9d1e4ed": "Each number is *5 minutes*. / Left side: *to*. | 11 to 12 is 5. / It is [5] minutes / to [7].",
+  "13b69f126c": "Each number is *5 minutes*. / 20 minutes / is 4 fives. | The long hand on [4]. / The short hand / just after [3].",
+  "b64d81b289": "Each number is *5 minutes*. / 2 fives is 10. | It is [false]. / It is [10] minutes / past [6].",
+  "e715b23633": "Each number is *5 minutes*. / Right side: *past*. | 5. / It is [5] minutes / past [8].",
+  "3acf2f28c1": "Each number is *5 minutes*. / Right side: *past*. | 5, 10, 15, 20, 25. / It is [25] minutes / past [1].",
+  "21dcb25d61": "Each number is *5 minutes*. / 10 minutes / is 2 fives. | The long hand on [2]. / The short hand / just after [11].",
+  "993934a7f3": "Each number is *5 minutes*. / Left side: *to*. | 5, 10. / It is [10] minutes / to [5].",
+  "6499f980ac": "Each number is *5 minutes*. / not 1 minute. / 4 fives is 20. | Sam is [not] correct. / It is [20] minutes / past [10].",
+  "a61e273af0": "Each number is *5 minutes*. / Right side: *past*. | 5, 10, 15, 20. / It is [20] minutes / past [3].",
+  "2e57c26200": "Each number is *5 minutes*. / Right side: *past*. | 5, 10, 15, 20. / It is [20] minutes / past [7].",
+  "f9e42a527e": "Each number is *5 minutes*. / Left side: *to*. / 25 minutes is 5 fives. | The long hand on [7]. / The short hand / nearly at [6].",
+  "155277ae25": "The minute hand on 9 / means *quarter to*. / 3 fives is 15. | [Quarter to] 6 / is [15] minutes to 6.",
+  "3aafc888fa": "Each number is *5 minutes*. / Left side: *to*. / 10 minutes is 2 fives. | The long hand on [10]. / The short hand / nearly at [8]."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "g3-partition-numbers-to-1000",
+ "lines": {
+  "abc6933520": "Smaller: 23 − 8 first (exchange 1 ten for 10 ones). Then 63 − 28.",
+  "6c02423181": "Prerequisite first: half of 4, then half of 8. Then half of 16.",
+  "ae82f27f48": "Give the fact: 100 dh make QR 1 is written. Student names the note, then the coin.",
+  "db8f60cbc3": "Give the fact: 1 m = 100 cm is written. Student compares 45 cm and 100 cm.",
+  "0aa3eed5c0": "Smaller: 27 = 20 + ? first. Then 47 = 40 + ?",
+  "a5662e83ee": "Smaller: whole 23, one part 20 first. Then whole 93, one part 90.",
+  "c7fcdee637": "Prerequisite first: name the place of each digit in 38 (tens, ones). Then say what 3 tens is worth.",
+  "f9db7cf02c": "Prerequisite first: 59 = 50 + 9. Then add the hundreds: 259 = 200 + 50 + 9.",
+  "c9b31d02fb": "Partly done: 259 = 200 + ? + ? with 200 written. Student finds the tens and ones.",
+  "873ccbdbe6": "Prerequisite first: 82 = 80 + 2. Then 182 = 100 + 80 + 2.",
+  "6dd04b0429": "Pair it: 619 = 600 + 10 + 9, then 609. Ask, what part is missing?",
+  "8b855a5d9c": "Say it first: 5 hundreds is 500, 3 tens is 30, 8 ones is 8. Then write 538 = 500 + 30 + 8.",
+  "489749158d": "Give the first step: counters already sorted into 4 hundreds, 2 tens, 5 ones. Student writes the values.",
+  "0e1fd9850c": "Fewer: find only the tens part, 30. Then the ones part, 5.",
+  "cb462863c9": "Smaller: a chart with 1 hundred, 3 tens, 1 one (131) first. Then 631.",
+  "479d92183a": "Smaller: 1 flat, 2 rods, 3 cubes (123) first. Then 283.",
+  "c7a77c4391": "Pair it: 64 = 60 + 4, then 364. Ask, what part is new?",
+  "6b9f2c8232": "Give the first step: 400 is written. Student counts the rods, then the cubes.",
+  "b5494b8bec": "Smaller: 73 = 70 + 3 first. Then add 1 flat: 173.",
+  "4f41ebb7ca": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "66652d0aff": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c0c4bae7eb": "Prerequisite first: what is the 9 worth in 91? Then in 491.",
+  "cd5b43a40f": "Smaller: 1 hundred counter, 1 ten, 2 ones (112) first. Then 216.",
+  "206411b329": "Fewer: do 328 and 249 only. Say the place of the missing digit first.",
+  "a23586f55d": "Pair it: 517, then 507. Ask, what does the zero show?",
+  "7e280870fd": "Choice of 2: 435 = 4 + 3 + 5 or 435 = 400 + 30 + 5. Ask, which one makes 435?",
+  "82299b894f": "Choice of 2: 368 or 638. Ask, which is greater than 500? Then partition it.",
+  "04466e01eb": "Fewer: do 900 + 40 and 700 + 5 only. Write the parts in a place value chart first."
+ }
+}

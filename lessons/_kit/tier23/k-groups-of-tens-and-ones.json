@@ -1,0 +1,29 @@
+{
+ "slug": "k-groups-of-tens-and-ones",
+ "lines": {
+  "b7ffb3984d": "Smaller: count 3 balls first, then 6. Say the last number again.",
+  "2bf9b1c505": "Choice of 2: show only the circle and one shape with corners. Ask, which is round?",
+  "344345633a": "Smaller: 2 or 3 first, which comes later? Then 4 or 7.",
+  "c1fa88fc12": "Smaller: 1 and 1 make 2 first. Then 3 and 2.",
+  "64d52af1d3": "Prerequisite first: say 10, then count on 11, 12. Then count on to 14.",
+  "cbd055a5ba": "Pattern first: 18, 19, 20, then 28, 29, 30. Then 38, 39, ?",
+  "24fb4b9086": "Smaller: count 2 rods in 10s first: 10, 20. Then 5 rods.",
+  "075848b1c1": "Prerequisite first: count 10 ones, then say they make 1 ten. Then 1 ten and 2 ones.",
+  "dddfd0a5f5": "Smaller: 1 pack and 3 pencils first (13). Then 2 packs and 8.",
+  "9828ac80c3": "Smaller: 2 rods and 3 cubes first (23). Then 4 rods and 7 cubes.",
+  "144989710c": "Say it first: 10, 20, 30 is 3 tens. Student counts only the 7 single pencils.",
+  "9c57b7f0b1": "Smaller: 1 full frame and 5 more first (15). Then 3 frames and 5.",
+  "23cfa440f3": "Prerequisite first: 2 tens is 20. Then 20 and 3 more.",
+  "057d680577": "Prerequisite first: count the rod as 10 cubes once, then say 1 ten. Then 1 ten and 8 ones.",
+  "db66589b73": "Smaller: draw 12 first (1 rod, 2 squares). Then 23.",
+  "8cf6567f0c": "Smaller: 1 rod and 5 cubes first (15). Then 2 rods and 5 cubes.",
+  "8cbc21cc96": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "43be40e4d5": "Smaller: 1 rod and 6 cubes first (16). Then 3 rods and 6 cubes.",
+  "d3becff818": "Prerequisite first: say 10 and 6 is 16. Then show the rod as 1 ten.",
+  "7df8c2783f": "Pair it: 4 tens and 3 ones first, then 3 ones and 4 tens. Ask, what is the same?",
+  "4eae04bb5b": "Pair it: 3 tens and 9 ones = ? first. Then ? = 3 tens and 9 ones. Ask, what is the same?",
+  "95d025d711": "Prerequisite first: 10 ones make 1 ten. Then 2 tens and 1 more ten.",
+  "96e4342d78": "Prerequisite first: 2 tens is 20. Then 20 and 9 more.",
+  "48e5bace52": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

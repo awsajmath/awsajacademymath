@@ -1,0 +1,30 @@
+{
+ "slug": "g1-make-equal-groups",
+ "scripts": {
+  "520154b0ab": "*10 and* some ones / is a teen number. | 10 + 7 = [17].",
+  "9fdeb60f91": "I count the *value* / of each coin. | 10, 20, then 5 more. / There is [25] dh.",
+  "53aaa991b7": "Each step / adds *5 more*. | 10, 15, / then [20].",
+  "7c132f3733": "18 is 1 ten, 8 ones. / The *ten stays*. | 8 − 6 = [2]. / So 18 − 6 = [12].",
+  "1c87650a01": "*Equal groups* have / the same number in each. | Every plate has 3. / They are equal: [yes].",
+  "c645c092b7": "2 rows of 5. / I count *5*, then on. | 5, 6, 7, 8, 9, 10. / There are [10].",
+  "06fc1dd17a": "Each jump / adds *2*. | 2, 4, 6, / then [8], [10].",
+  "9ba038fcf5": "*Equal groups* have / the same number in each. / Groups first, then in each. | There are [3] equal groups / of [4].",
+  "c94ecd6cf1": "I count the *groups*, / then how many / *in each*. | There are [3] equal groups / of [5].",
+  "c1e944c769": "5 groups of 3 / means *5 groups*, / 3 in each. | [B] shows / 5 groups of 3.",
+  "83b207b4e1": "I ring *3* at a time / until none are left. | There are [4] equal groups / of 3.",
+  "5647a10a6a": "I count the *groups*, / then how many / *in each*. | There are [2] equal groups / of [4].",
+  "e7eda205ce": "4 groups means / *4 plates*. / 2 in each plate. | I draw [4] plates / with [2] on each.",
+  "879823a7dc": "*Equal groups* have / the same number in each. | 4, 4, [3]. / It is [false]. / The groups are [not] equal.",
+  "30f37e299b": "I count the *groups*, / then how many / *in each*. | There are [3] equal groups / of [10].",
+  "579773a57f": "I count the *groups*, / then how many / *in each*. | There are [5] equal groups / of [2].",
+  "db1233e170": "4 groups, / *3 in each*. / B is 3 groups of 4. | [A] and [C] / show 4 groups of 3.",
+  "5b3db09213": "2 bags and 2 bags / make *4 groups*. / I count in 5s. | [4] equal groups of 5. / 5, 10, 15, 20. / There are [20] dates.",
+  "80ec8d9154": "I count the *groups*, / then how many / *in each*. | There are [5] equal groups / of [4].",
+  "5ca0cc7ea1": "I count the *groups*, / then how many / *in each*. | There are [2] equal groups / of [5].",
+  "2d2e596fa1": "3 groups means / *3 plates*. / 4 in each plate. | I draw [3] plates / with [4] on each.",
+  "5bb71c0f41": "I ring *2* at a time / until none are left. | There are [5] equal groups / of 2.",
+  "5c9dd86f5c": "*Equal groups* have / the same number in each. / I move 1 from 4 to 2. | 3, 3, 3. / There are [3] equal groups / of [3].",
+  "4f1b869ba1": "Groups first, / then *in each*. | A has [3] groups of [5]. / B has [5] groups of [3]. / The groups are [different].",
+  "c6b7d68920": "2 groups means / *2 plates*. / 6 in each plate. | I draw [2] plates / with [6] on each."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "k-recognise-a-half-of-an-object-or-a-shape",
+ "scripts": {
+  "baaeb25802": "5 and 3 *make 8*. | 5 + 3 = [8].",
+  "bfb42f2c6a": "The *last number* / tells how many. | There are [9] counters.",
+  "348cc06d90": "A *triangle* has / 3 sides and 3 corners. | The [3rd shape] / is the triangle.",
+  "1e65a9cb17": "Counting in 10s / adds *1 ten* / each time. | 10, 20, 30, [40].",
+  "e478c9185d": "A line splits / the whole / into *parts*. | There are [2] parts.",
+  "31e721f1a6": "Are the parts / the *same size*? | One part is bigger. / I circle [No].",
+  "09e7e42ef1": "The *whole* is all of it. / A part is some of it. | The whole cookie / is [on the right].",
+  "676d40b58c": "A *half* is / 1 of 2 equal parts. | Whole means / [all of it].",
+  "08720d445e": "2 *equal* parts. / Each part is a half. | The parts match. / The orange is [cut in half].",
+  "c2eda12f92": "Halves are / 2 *equal* parts. | The parts are [not equal]. / It is [not] a half.",
+  "7757d63cfe": "*Equal* parts / make halves. | [B] has equal parts. / B is cut in half.",
+  "f92232c52c": "A half can be cut / in *different ways*. | Both have equal parts. / [Both] show a half.",
+  "d1b47ede5e": "I fold on the line. / If the parts *match*, / they are halves. | [A] and [C] / show a half.",
+  "5e14e92f06": "Halves are / 2 *equal* parts. | The parts are [not equal]. / I circle [No].",
+  "bd64edc6d0": "Halves are / 2 *equal* parts. | Cake [A] / has 2 equal parts.",
+  "1b4852e3c6": "The line makes / 2 *equal* parts. | Bar [B] / is cut in half.",
+  "f74efca163": "Corner to corner / makes 2 *equal* parts. | The parts match. / I circle [Yes].",
+  "c7611d39f9": "A half can be cut / in *different ways*. | [B] and [C] / show a half.",
+  "6396239393": "A half can be cut / in *different ways*. | [A] and [C] / show a half.",
+  "580025b9b4": "Top to the middle / makes 2 *equal* parts. | Triangle [B] / shows a half.",
+  "6fb716051d": "Halves are / 2 *equal* parts. | Circle [B] / shows a half.",
+  "a0d61e0893": "The shaded parts together / are the *same size* / as the white. | Half is shaded. / I circle [Yes].",
+  "ccfa1488b8": "2 parts are halves / only if *equal*. | These parts are not equal. / It is [false].",
+  "74d6e8974f": "Corner to corner / makes 2 *equal* parts. | I circle [Yes] / and [equal]."
+ }
+}

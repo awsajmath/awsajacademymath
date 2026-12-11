@@ -1,0 +1,178 @@
+{
+ "slug": "g5-area-of-a-parallelogram",
+ "title": "Area of a parallelogram",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "tiles",
+  "grid_paper",
+  "angle_tools",
+  "counters",
+  "cubes",
+  "pv_chart",
+  "plates",
+  "ruler"
+ ],
+ "materials": [
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "48 tiles per student (528 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 48,
+   "class_total": 528,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 48 square tiles.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 9)",
+    "You Do (slide 17)",
+    "You Do (slide 18)",
+    "5 · ★★",
+    "6 · ★★★",
+    "Exit 2",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Paper parallelograms and scissors, 1 cm grid paper, a right-angle checker (a folded paper corner).",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "angle_tools",
+   "item": "Right-angle checker or protractor",
+   "amount": "1 tool per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Paper parallelograms and scissors, 1 cm grid paper, a right-angle checker (a folded paper corner).",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Share 6 counters into 3 cups: 2 in each.",
+   "sources": [
+    "Warm-up 4",
+    "Check 6"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 8 rows of 7 cubes.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 2,645 and 1,378 as counters on a place value chart.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "3 plates per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Share 6 counters into 3 cups: 2 in each.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 3 foot rulers end to end.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-area-of-a-parallelogram/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-area-of-a-parallelogram/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "shapes2d",
+   "name": "2D shapes"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "timer",
+   "name": "Timer"
+  }
+ ],
+ "support_line": "Paper parallelograms and scissors, 1 cm grid paper, a right-angle checker (a folded paper corner).",
+ "problems_scanned": 36
+}

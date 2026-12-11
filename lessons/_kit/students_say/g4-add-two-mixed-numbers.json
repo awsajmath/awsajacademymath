@@ -1,0 +1,30 @@
+{
+ "slug": "g4-add-two-mixed-numbers",
+ "scripts": {
+  "913f47b5cb": "8 is 2 × 2 × 2. / I *double* 4 three times. | 8, 16, 32. / 8 × 4 = [32].",
+  "b4f8af5ca9": "*Factors* come in pairs / that multiply to 20. | 2 × [10] = 20. / 4 × 5 = 20. / The missing factors are [4] and [10].",
+  "196e96d5ce": "*Perimeter* is the distance around. / Long sides: 7 + 7 = 14. / Short sides: 3 + 3 = 6. | 14 + 6 = [20]. / The perimeter is [20] cm.",
+  "50959c946f": "13 ones: I *exchange* / 10 ones for 1 ten. / 13 tens: exchange again. | 547 + 286 = [833].",
+  "b1cd3de17e": "4 and 1 third / = 4 + 1 third. / I *add the wholes*, the fraction stays. | 4 + 2 = [6]. / The total is [6 and 1 third].",
+  "2312aed3e8": "Same denominator: / I add the *numerators*. | 2 sevenths + 3 sevenths / = [5] sevenths.",
+  "999fb2a315": "9 ninths make / *1 whole*. | 13 − 9 = 4. / 13 ninths = [1 and 4 ninths].",
+  "edfdc5b8bf": "I *partition* both. / I add wholes, then parts. / I put them together. | 2 + 3 = [5]. / 1 + 3 = [4] fifths. / The total is [5 and 4 fifths].",
+  "25bd5ed7ac": "I *add the wholes*, then the parts. | 2 + 3 = [5]. / 1 + 3 = [4] fifths. / The total is [5 and 4 fifths].",
+  "629cb3144a": "2 thirds = 6 ninths. / 6 + 7 = 13 ninths, / that is *1 and 4 ninths*. | 1 + 2 = [3] wholes. / 3 + 1 and 4 ninths / = [4 and 4 ninths].",
+  "b753edc1de": "4 fifths = 8 tenths. / 8 + 3 = 11 tenths, / that is *1 and 1 tenth*. | 1 + 2 = [3] wholes. / 3 + 1 and 1 tenth / = [4 and 1 tenth].",
+  "09793a0f2e": "I *add the wholes*, then the parts. | 1 + 2 = [3]. / 1 + 2 = [3] fourths. / The total is [3 and 3 fourths].",
+  "da77f9e8b9": "I *add the wholes*, then the parts. / 1 third = 2 sixths. | 3 + 1 = [4]. / 1 + 2 = [3] sixths. / The total is [4 and 3 sixths].",
+  "7f9605b45a": "I *add the wholes*, then the parts. / 3 + 3 = 6 fourths, / that is *1 and 2 fourths*. | 2 + 1 = [3] wholes. / 3 + 1 and 2 fourths / = [4 and 2 fourths].",
+  "d9461ba03b": "13 tenths is more than 1. / 13 tenths = *1 and 3 tenths*. | 3 + 1 and 3 tenths / = [4 and 3 tenths]. / Ron is not finished. I circle [No].",
+  "6a7751bd89": "I *add the wholes*, then the parts. | 1 + 2 = [3]. / 1 + 1 = [2] thirds. / The total is [3 and 2 thirds].",
+  "bb30c390ac": "I *add the wholes*, then the parts. / 1 fourth = 2 eighths. | 2 + 1 = [3]. / 2 + 3 = [5] eighths. / The total is [3 and 5 eighths].",
+  "a404a51f55": "2 thirds = 4 sixths. / 5 + 4 = 9 sixths, / that is *1 and 3 sixths*. | 2 + 1 = [3] wholes. / 3 + 1 and 3 sixths / = [4 and 3 sixths].",
+  "3f63a97049": "I *add the wholes*, then the parts. / 2 fifths = 4 tenths. | 2 + 2 = [4]. / 4 + 3 = [7] tenths. / The total is [4 and 7 tenths].",
+  "95116a7989": "2 thirds = 8 twelfths. / 8 + 7 = 15 twelfths, / that is *1 and 3 twelfths*. | 3 + 2 = [5] wholes. / 5 + 1 and 3 twelfths / = [6 and 3 twelfths].",
+  "b9d407283d": "I *add the wholes*, then the parts. | 2 + 1 = [3]. / 2 + 1 = [3] fifths. / The total is [3 and 3 fifths].",
+  "98e40ad775": "I *add the wholes*, then the parts. | 3 + 1 = [4]. / 1 + 4 = [5] eighths. / The total is [4 and 5 eighths].",
+  "c232f82fe4": "I *add the wholes*, then the parts. / 1 half = 5 tenths. | 4 + 2 = [6]. / 5 + 3 = [8] tenths. / The total is [6 and 8 tenths].",
+  "4a90d092c3": "I *add the wholes*, then the parts. / 3 fourths = 6 eighths. | 1 + 2 = [3]. / 6 + 1 = [7] eighths. / It is [3 and 7 eighths] m.",
+  "d3143e0f9d": "I find the *wholes*, / then the parts. | 1 + [3] = 4. / 2 + [2] = 4 fifths. / It is [3 and 2 fifths]."
+ }
+}

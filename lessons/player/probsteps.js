@@ -183,6 +183,241 @@
     script[script.length - 1].fill = [0];
     return { kind: 'column', vis: 'column', a, b, r, op, views, script, ans: String(r), atoms: true };
   }
+  /* ---------------------------------------------------------------- rounding (M14; Tim, 8 Dec: mockup D, locked in;
+     handoff/mockups/rounding/D3.png, D4.png). On every rounding problem: the number written large, the digit in the place
+     we round to circled, the digit next to it (the decider) underlined; the rhyme ("5 or more? Raise the score! 4 or less?
+     Let it rest."), the Rounding mountain (0 to 4 rest, 5 to 9 roll over), the student decides Rest or Up before anything
+     moves; then the digit rolls up (or rests) in a place value chart and every digit after it turns to 0; the number line is
+     the second way to check. Five steps a number; a problem with several numbers ("Round each number ...") gives the first
+     number all five and each next number three (circle and underline, decide, roll and check). */
+  const RP_WORD = { ten: 1, tens: 1, hundred: 2, hundreds: 2, thousand: 3, thousands: 3, 'ten thousand': 4, 'ten thousands': 4, 'hundred thousand': 5, 'hundred thousands': 5, million: 6,
+    'whole number': 0, whole: 0, one: 0, ones: 0, riyal: 0, dollar: 0, tenth: -1, tenths: -1, hundredth: -2, hundredths: -2 };
+  const RP_NAME = { '-3': ['thousandth', 'thousandths'], '-2': ['hundredth', 'hundredths'], '-1': ['tenth', 'tenths'], 0: ['one', 'ones'], 1: ['ten', 'tens'], 2: ['hundred', 'hundreds'], 3: ['thousand', 'thousands'], 4: ['ten thousand', 'ten thousands'], 5: ['hundred thousand', 'hundred thousands'], 6: ['million', 'millions'] };
+  const RP_SHORT = { '-3': 'th', '-2': 'h', '-1': 't', 0: 'O', 1: 'T', 2: 'H', 3: 'Th', 4: 'TTh', 5: 'HTh', 6: 'M' };
+  const RP_NEAR = '(1,?000,?000|100,?000|10,?000|1,?000|100|10|million|ten thousand|hundred thousand|ten|hundred|thousand|whole number|whole|one|tenth|hundredth|riyal|dollar)(?![\\d,]*\\d)';
+  const RP_NUM = '(QR\\s*\\d+\\s+and\\s+\\d+\\s*dh|QR\\s*\\d+(?:\\.\\d+)?|\\$\\s?\\d[\\d,]*(?:\\.\\d+)?|\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?)';
+  const rpPlace = s => { s = String(s).toLowerCase().replace(/,/g, ''); if (/^\d+$/.test(s)) { const e = Math.log10(+s); return Number.isInteger(e) && e >= 1 ? e : null; } return RP_WORD[s] != null ? RP_WORD[s] : null; };
+  const rpWord = (e, d) => (RP_NAME[e] || ['', ''])[d === 1 ? 0 : 1];
+  // one number to round: its digits by place (exponent), the decider, Rest or Up, the answer
+  function rpItem(raw, e) {
+    raw = String(raw).trim();
+    let pre = '', post = '', s = raw;
+    const qr = /^QR\s*(\d+)\s+and\s+(\d+)\s*dh$/i.exec(raw);
+    if (qr) { pre = 'QR '; s = qr[1] + '.' + ('0' + qr[2]).slice(-2); }
+    else if (/^QR\s*\d/i.test(raw)) { pre = 'QR '; s = raw.replace(/^QR\s*/i, ''); }
+    else if (/^\$/.test(raw)) { pre = '$'; s = raw.replace(/^\$\s?/, ''); }
+    const t = s.replace(/,/g, ''); if (!/^\d+(\.\d+)?$/.test(t)) return null;
+    const [ip, dp = ''] = t.split('.'), I = ip.replace(/^0+(?=\d)/, '');
+    const dig = {}; for (let i = 0; i < I.length; i++) dig[I.length - 1 - i] = +I[i]; for (let j = 0; j < dp.length; j++) dig[-(j + 1)] = +dp[j];
+    const top = I.length - 1, bot = dp.length ? -dp.length : 0;
+    if (e - 1 < bot) return null;                       // no digit after the place: nothing to round
+    if (e > top + 1) return null;                       // 46 to the nearest 1,000: not a rounding problem we draw
+    const at = x => dig[x] != null ? dig[x] : 0;
+    const r = at(e), dd = at(e - 1), up = dd >= 5;
+    // the answer, in units of 10^e: the digits from the place up, plus 1 when it rolls up
+    let units = 0; for (let x = Math.max(top, e); x >= e; x--) units = units * 10 + at(x);
+    units += up ? 1 : 0;
+    const uS = String(units), ansDig = {}; for (let i = 0; i < uS.length; i++) ansDig[e + uS.length - 1 - i] = +uS[i];
+    for (let x = e - 1; x >= Math.min(bot, e - 1); x--) ansDig[x] = 0;
+    const aTop = e + uS.length - 1;
+    const ansV = units * Math.pow(10, e), ansN = e >= 0 ? ansV : +ansV.toFixed(-e);
+    const ansS = e >= 0 ? fmt(ansN) : ansN.toFixed(-e);
+    const lo = Math.floor(+t / Math.pow(10, e) + 1e-9) * Math.pow(10, e), hi = lo + Math.pow(10, e), dec = Math.max(0, -e, dp.length);
+    const fx = v => e >= 0 ? fmt(v) : (+v.toFixed(dec)).toFixed(-e);
+    return { raw, pre, post, shown: qr ? raw : pre + raw.replace(/^\$\s?/, ''), n: +t, e, r, dd, up, half: dd === 5 && [...Array(Math.max(0, e - 1 - bot))].every((_, i) => at(e - 2 - i) === 0),
+      dig, ansDig, top: Math.max(top, e, aTop), aTop, bot: Math.min(bot, e - 1), ansN, ansS: pre + ansS, lo, hi, loS: pre + fx(lo), hiS: pre + fx(hi),
+      midS: pre + (e >= 1 ? fmt(lo + Math.pow(10, e) / 2) : (lo + Math.pow(10, e) / 2).toFixed(1 - e)), mid: lo + Math.pow(10, e) / 2,
+      pad: e > top };
+  }
+  const rpLabel = x => x.e === 0 && x.pre === 'QR ' ? 'riyal' : x.e === 0 ? (x.bot < 0 ? 'whole number' : 'one') : x.e > 0 ? fmt(Math.pow(10, x.e)) : rpWord(x.e, 1);
+  // the rounding tasks in a problem's words: [{raw, e}] (one, or each number of "Round each number ..."), or null
+  function rpTasks(P) {
+    const t = clean(P).replace(/−/g, '-').replace(/(\d) \. (\d)/g, '$1.$2');   // the slide's decimal point read raw: 6 . 7
+    if (!/\bround|\bnearest\b|decimal place/i.test(t)) return null;
+    // not a plain rounding: estimating a sum, which numbers round to a number, a yes or no about someone's answer
+    if (/estimat|\bfirst\b|then add|by rounding|\d\s*[+\-×÷x*]\s*\d|true or false|\bright\?|\bcorrect\?|\bsays?\b|\bexplain|rounds? to (?!\d+\s+decimal)(?:QR\s*)?\d|that rounds?\b|nearest:/i.test(t)) return null;
+    const NEAR = `(?:the\\s+)?nearest\\s+${RP_NEAR}\\b|\\b(1|2|one|two)\\s+decimal\\s+places?\\b`;
+    const placeOf = m => m[1] ? rpPlace(m[1]) : -({ 1: 1, one: 1, 2: 2, two: 2 })[m[2].toLowerCase()];
+    const nb = (t.match(/□/g) || []).length;
+    // one number to several places: "to the nearest 10: □ to the nearest 100: □", "nearest tenth: □", "to the nearest 10,
+    // 100 and 1,000. 10: □ 100: □ 1,000: □"
+    const mp = [...t.matchAll(new RegExp(`nearest\\s+${RP_NEAR}\\s*:\\s*□`, 'gi'))];
+    const lst = new RegExp(`nearest\\s+${RP_NEAR}((?:\\s*,\\s*(?:the\\s+nearest\\s+)?${RP_NEAR.replace(/\(\?!.*$/, '')})*\\s*,?\\s*(?:and|or)\\s+(?:the\\s+nearest\\s+)?${RP_NEAR.replace(/\(\?!.*$/, '')})`, 'i').exec(t);
+    const n0 = new RegExp(`round\\s+${RP_NUM}`, 'i').exec(t);
+    if (mp.length >= 2 && mp.length === nb) { const es = mp.map(m => rpPlace(m[1])); return n0 && es.every(e => e != null) ? es.map(e => ({ raw: n0[1], e })) : null; }
+    if (lst && n0) { const es = [lst[1]].concat((lst[2].match(new RegExp(RP_NEAR.replace(/\(\?!.*$/, ''), 'gi')) || [])).map(rpPlace);
+      if (es.length >= 2 && es.length === nb && es.every(e => e != null) && !new RegExp(`${RP_NUM}\\s*(?:→|rounds\\s+to)\\s*□`, 'i').test(t)) return es.map(e => ({ raw: n0[1], e })); }
+    const nearAll = [...t.matchAll(new RegExp(NEAR, 'gi'))]; if (!nearAll.length) return null;
+    const places = [...new Set(nearAll.map(placeOf))];
+    if (places.some(e => e == null)) return null;
+    // each number with its own box: "4.2 rounds to □ 13.7 rounds to □", "64,500 → □ 185,000 → □", "6.4: □ 6.85: □"; the place
+    // is the one named after the number ("Round 4,996 to the nearest 100 and 2,006 to the nearest 1,000. 4,996 → □ 2,006 → □")
+    const per = [...t.matchAll(new RegExp(`${RP_NUM}\\s*(?:rounds\\s+to|→|:)\\s*□`, 'gi'))].filter(m => !/nearest\s+$/i.test(t.slice(0, m.index)));
+    if (per.length && per.length === nb) {
+      const out = per.map(m => { const raw = m[1], at = t.indexOf(raw), nx = nearAll.find(n => n.index > at && n.index < m.index) || (places.length === 1 ? nearAll[0] : null);
+        return nx ? { raw, e: placeOf(nx) } : null; });
+      const firstBox = t.indexOf('□'), lead = t.slice(0, Math.min(per[0].index, firstBox));
+      if (out.every(Boolean) && (per.length > 1 || places.length === 1)) return out;
+      if (!out.every(Boolean) || !lead) return null;
+    }
+    if (places.length > 1) return null;                 // several places, not one box each
+    const e = places[0], m1 = nearAll[0];
+    if (/nearest\s+\S+?\s*(?:,|\band\b|\bor\b)\s+(?:the\s+)?(?:nearest\s+)?\d/i.test(t)) return null;
+    const before = t.slice(0, m1.index), after = t.slice(m1.index + m1[0].length);
+    // "Round each number to the nearest 10. 34 □ 145 □" (no arrows)
+    if (/\beach\b|\bthese\b|\bthe numbers\b/i.test(before)) {
+      const ns = [...after.matchAll(new RegExp(RP_NUM, 'g'))].map(x => x[1]);
+      return ns.length >= 2 && ns.length <= 6 ? ns.map(raw => ({ raw, e })) : null;
+    }
+    const nm = new RegExp(`${RP_NUM}\\s*(?:\\)\\s*)?(?:(?:dh|dirhams?|riyals?|cents?|dollars?)\\s+)?(?:rounded\\s+)?to\\s*$`, 'i').exec(before.replace(/\s+$/, ' '));
+    if (nm) return [{ raw: nm[1], e }];
+    // "Round to the nearest 10: 73" / "Round to the nearest 10. 73 rounds to □"
+    if (/round\s*$/i.test(before.replace(/\s*(it\s*)?$/i, '').trim()) || /^\s*round\b/i.test(before.replace(/^\s*\d+\s+/, ''))) {
+      const ns = [...after.matchAll(new RegExp(RP_NUM, 'g'))].map(x => x[1]);
+      if (ns.length === 1) return [{ raw: ns[0], e }];
+    }
+    // a story with one number in it ("36,482 people come to a match. Round the number of people to the nearest 1,000."); the
+    // same place said again is fine ("Round 427,241 to the nearest 10,000. Rounded to the nearest 10,000: □")
+    let rest = t; nearAll.forEach(n => { rest = rest.replace(n[0], ' '); });
+    const all = [...new Set([...rest.replace(/^\s*\d+\s+(?=round)/i, '').matchAll(new RegExp(RP_NUM, 'g'))].map(x => x[1]))];
+    if (all.length === 1 && /\bround/i.test(t)) return [{ raw: all[0], e }];
+    return null;
+  }
+  // the rounding model: its steps (script) and one view per step; null when the problem's own answer is not what we find
+  function roundModel(src) {
+    const P0 = src.shownPrompt || src.prompt || '', tasks = rpTasks(P0); if (!tasks) return null;
+    const its = tasks.map(x => rpItem(x.raw, x.e)); if (its.some(x => !x)) return null;
+    // the problem's own answer: its boxes' keys, else the page's answer, else the source's (an engine's answer can be off)
+    const boxes = (String(P0).match(/□/g) || []).length;
+    const keys = boxes ? (src.keys || []).filter(Boolean) : [], A = nums(ansCore(src.pageAns || '')).length ? ansCore(src.pageAns) : ansCore(src.answer || '');
+    if (its.length > 1) {
+      // one box per number, and the answers are the problem's own
+      if (boxes && boxes !== its.length) return null;
+      const want = keys.length === its.length ? keys.map(k => nums(k)[0]) : nums(A);
+      if (want.length && !its.every((x, i) => near(want[i], x.ansN))) return null;
+    } else {
+      const x = its[0], want = keys.length ? nums(keys[keys.length - 1]) : nums(A);
+      if (want.length && !want.some(v => near(v, x.ansN))) return null;
+    }
+    const script = [], views = [];
+    const step = (o, v) => { script.push(o); views.push(v); };
+    its.forEach((x, j) => {
+      const pw = rpWord(x.e, 2), D = x.dd, R = x.r, up = x.up, first = j === 0, fill = its.length > 1 ? { fill: [j] } : {};
+      const newR = up ? R + 1 : R, rowTo = up ? (newR === 10 ? `${R} ${rpWord(x.e, R)} rolls up to 10 ${rpWord(x.e, 10)}: exchange 10 ${rpWord(x.e, 10)} for 1 ${rpWord(x.e + 1, 1)}.` : `${R} ${rpWord(x.e, R)} rolls up to ${newR} ${rpWord(x.e, newR)}.`) : `${R} ${rpWord(x.e, R)} rests: it stays ${R} ${rpWord(x.e, R)}.`;
+      const decided = up ? `${D} is 5 or more: Up!` : `${D} is 4 or less: Rest.`;
+      const zeros = x.e > 0 ? 'Every digit after it turns to 0.' : x.e === 0 && x.bot < 0 ? 'Every digit after it turns to 0, so we drop them.' : 'Every digit after it turns to 0, so we drop them.';
+      const nearer = x.half ? `${x.shown} is halfway, and halfway goes up to ${x.ansS}.` : `${x.shown} is nearer ${x.ansS} than ${up ? x.loS : x.hiS}.`;
+      const lit = [x.n];
+      const V = (k, o) => Object.assign({ item: j, k, first }, o);
+      if (first) {
+        step({ text: `Circle the ${pw} digit: ${R}.`, say: `We round to the nearest ${rpLabel(x)}, so we circle the ${pw} digit: ${R}.`, ask: `Which digit is in the ${pw} place?`, look: { right: `${R} circled`, mistake: 'Circling the first digit instead of the digit in the place we round to.' }, lit }, V(0));
+        step({ text: `Underline the decider next to it: ${D}.`, say: `The digit next to it decides. We underline ${D}.`, ask: 'Which digit decides?', look: { right: `${D} underlined`, mistake: 'Looking at the wrong digit.' }, lit }, V(1));
+        step({ text: `You decide: is ${D} Rest or Up?`, say: `Say the rhyme: 5 or more? Raise the score! 4 or less? Let it rest. Is ${D} Rest or Up?`, ask: `Is ${D} Rest or Up? Point to ${D} on the Rounding mountain.`, look: { right: up ? 'Up' : 'Rest', mistake: up ? 'Rest: the decider was not compared with 5.' : 'Up: the decider was not compared with 5.' }, decide: { d: D, up }, lit: [] }, V(2));
+        step({ text: `${decided} ${rowTo}`, say: `${decided} ${rowTo}`, lit: [] }, V(3));
+        step(Object.assign({ text: `${zeros} So ${x.shown} rounds to ${x.ansS}.`, say: `${zeros} ${x.shown} rounds to ${x.ansS}. Check on the number line: ${nearer}`, lit: [] }, fill), V(4, { final: true }));
+      } else if (its[j - 1].raw === x.raw) {
+        step({ text: `Now to the nearest ${rpLabel(x)}: circle the ${pw} digit ${R}, underline the decider ${D}.`, say: `Now we round ${x.shown} to the nearest ${rpLabel(x)}. Circle the ${pw} digit, ${R}. Underline the decider, ${D}.`, lit }, V(1));
+      } else {
+        step({ text: `Next: ${x.shown}${its[j - 1].e !== x.e ? ` to the nearest ${rpLabel(x)}` : ''}. Circle the ${pw} digit ${R}, underline the decider ${D}.`, say: `Next number: ${x.shown}. Circle the ${pw} digit, ${R}. Underline the decider, ${D}.`, lit }, V(1));
+      }
+      if (!first) {
+        step({ text: `You decide: is ${D} Rest or Up?`, say: `Is ${D} Rest or Up?`, ask: `Is ${D} Rest or Up?`, look: { right: up ? 'Up' : 'Rest', mistake: 'The decider was not compared with 5.' }, decide: { d: D, up }, lit: [] }, V(2));
+        step(Object.assign({ text: `${decided} ${rowTo.replace(/\.$/, ',')} and every digit after it turns to 0: ${x.ansS}. Check: ${nearer}`, say: `${decided} ${x.shown} rounds to ${x.ansS}. ${nearer}`, lit: [] }, fill), V(4, { final: true, merged: true }));
+      }
+    });
+    const x0 = its[0], why = its.length > 1 ? 'Why? Point to each decider: 5 or more goes up, 4 or less rests.'
+      : `Why? Check on the number line: ${x0.half ? `${x0.shown} is halfway, and halfway goes up` : `${x0.shown} is nearer ${x0.ansS} than ${x0.up ? x0.loS : x0.hiS}`}.`;
+    const same = its.every(x => x.raw === x0.raw);
+    const goal = its.length === 1 ? `We find: ${x0.shown} to the nearest ${rpLabel(x0)}` : same ? `We find: ${x0.shown} to the nearest ${its.slice(0, -1).map(rpLabel).join(', ')} and ${rpLabel(its[its.length - 1])}` : `We find: each number to the nearest ${rpLabel(x0)}`;
+    return { kind: 'round', vis: 'round', items: its, views, script, ans: its.map(x => x.ansS).join(' · '), why, goal };
+  }
+  // the picture (viewBox 1000 wide): the number big (circled place, underlined decider), the rhyme card, the Rounding
+  // mountain, the place value chart (from the roll up step), the number line (the answer green on the last step)
+  const RD = { blue: '#1565C0', orange: '#C25E00', ball: '#E07B00', green: '#2E7D32', olive: '#6B5B00', ink: '#1F2937', soft: '#5F6B7A', hill: '#FFF6E0' };
+  function drawRound(p, st) {
+    const v = p.views[Math.min(st.k, p.views.length - 1)] || p.views[0], x = p.items[v.item], k = v.k;
+    const tx = (X, Y, s, o) => `<text x="${(+X).toFixed(1)}" y="${(+Y).toFixed(1)}"${o || ''}>${esc(s)}</text>`;
+    let s = svgOpen(690, 'ps-round', 'rounding: the number, the rhyme, the Rounding mountain, the number line');
+    /* the number, big: one slot per character, the place circled, the decider underlined */
+    const ds = []; const nTop = Math.max(x.e, ...Object.keys(x.dig).map(Number));
+    for (let e = nTop; e >= Math.min(...Object.keys(x.dig).map(Number), x.e - 1); e--) { ds.push({ e, d: x.dig[e] != null ? x.dig[e] : 0, ghost: x.dig[e] == null });
+      if (e > 0 && e % 3 === 0) ds.push({ sep: ',' }); if (e === 0 && Object.keys(x.dig).some(z => +z < 0)) ds.push({ sep: '.' }); }
+    const pre = x.pre ? x.pre.trim() : '';
+    const slot = c => c.sep ? 0.36 : c.e === x.e || c.e === x.e - 1 ? 1.12 : 0.72, units = ds.reduce((a, c) => a + slot(c), 0) + (pre ? 0.7 * pre.length + 0.3 : 0);
+    const fs = Math.min(124, 440 / units), y0 = 24 + fs * 0.92;
+    let cx = 20 + (pre ? (0.7 * pre.length + 0.3) * fs : 0);
+    if (pre) s += tx(20, y0, pre, ` font-size="${(fs * 0.7).toFixed(1)}" font-weight="700" fill="${RD.ink}"`);
+    ds.forEach(c => { const w = slot(c) * fs, mx = cx + w / 2; c.x = mx; cx += w;
+      if (c.sep) { s += tx(mx, y0, c.sep, ` text-anchor="middle" font-size="${fs.toFixed(1)}" font-weight="700" fill="${RD.ink}"`); return; }
+      const isR = c.e === x.e, isD = c.e === x.e - 1;
+      const col = isR ? RD.blue : isD && k >= 1 ? RD.orange : c.ghost ? '#B0B8C4' : c.e < x.e - 1 ? RD.soft : RD.ink;
+      s += tx(mx, y0, c.d, ` text-anchor="middle" font-size="${fs.toFixed(1)}" font-weight="800" fill="${col}"${isR ? ' class="rd-place"' : isD ? ' class="rd-decider"' : ''}`); });
+    const cR = ds.find(c => c.e === x.e), cD = ds.find(c => c.e === x.e - 1), lab = Math.max(22, Math.min(30, fs * 0.22));
+    s += `<circle cx="${cR.x.toFixed(1)}" cy="${(y0 - fs * 0.36).toFixed(1)}" r="${(fs * 0.52).toFixed(1)}" fill="none" stroke="${RD.blue}" stroke-width="${Math.max(5, fs * 0.05).toFixed(1)}" class="rd-circle"/>`;
+    // the two labels under their digits, pushed apart when they would touch
+    const lw = t => t.length * lab * 0.52, need = (lw('round this') + lw('decider')) / 2 + 12, gap = cD.x - cR.x;
+    let rX = cR.x, dX0 = cD.x; if (gap < need) { rX -= (need - gap) / 2; dX0 += (need - gap) / 2; if (rX - lw('round this') / 2 < 2) { rX = lw('round this') / 2 + 2; dX0 = rX + need; } }
+    const ly = y0 + fs * 0.14 + lab + 6;
+    s += tx(rX, ly, 'round this', ` text-anchor="middle" font-size="${lab.toFixed(1)}" font-weight="700" fill="${RD.blue}"`);
+    if (k >= 1) { s += `<line x1="${(cD.x - fs * 0.34).toFixed(1)}" y1="${(y0 + fs * 0.13).toFixed(1)}" x2="${(cD.x + fs * 0.34).toFixed(1)}" y2="${(y0 + fs * 0.13).toFixed(1)}" stroke="${RD.orange}" stroke-width="${Math.max(6, fs * 0.07).toFixed(1)}" class="rd-under"/>`;
+      s += tx(dX0, ly, 'decider', ` text-anchor="middle" font-size="${lab.toFixed(1)}" font-weight="700" fill="${RD.orange}"`); }
+    /* the rhyme card */
+    s += `<rect x="480" y="18" width="516" height="150" rx="18" fill="#1F2937"/>`;
+    s += tx(500, 80, '5 or more? Raise the score!', ` font-size="32" font-weight="800" fill="#FDBA4D" style="stroke:none"`);
+    s += `<path d="M962,52 l20,22 h-12 v18 h-16 v-18 h-12 z" fill="#FDBA4D"/>`;
+    s += tx(500, 138, '4 or less? Let it rest.', ` font-size="32" font-weight="800" fill="#9CC3FF" style="stroke:none"`);
+    /* the Rounding mountain: 0 to 9 over the top, the decider's ball on its number from the decide step */
+    const MX0 = 40, MX1 = 560, MY = 458, PK = 300, ay = X => MY - (PK > 0 ? (MY - PK) * (1 - Math.pow((X - (MX0 + MX1) / 2) / ((MX1 - MX0) / 2), 2)) : 0);
+    s += tx((MX0 + MX1) / 2, 240, 'Rounding mountain', ` text-anchor="middle" font-size="27" font-weight="800" fill="${RD.olive}"`);
+    let hp = `M${MX0},${MY}`; for (let X = MX0; X <= MX1; X += 10) hp += ` L${X},${ay(X).toFixed(1)}`;
+    s += `<path d="${hp} Z" fill="${RD.hill}"/><path d="${hp}" fill="none" stroke="#8A7300" stroke-width="5" stroke-linecap="round"/>`;
+    s += `<line x1="${(MX0 + MX1) / 2}" y1="${PK - 10}" x2="${(MX0 + MX1) / 2}" y2="${MY}" stroke="#9AA3AE" stroke-width="3" stroke-dasharray="8 7"/>`;
+    const dX = i => MX0 + 22 + (MX1 - MX0 - 44) * (i + 0.5) / 10;
+    for (let i = 0; i < 10; i++) { const X = dX(i), Y = ay(X); if (k >= 2 && i === x.dd) continue; s += tx(X - (i < 5 ? 14 : -14), Y - 16, i, ` text-anchor="middle" font-size="34" font-weight="800" fill="${i < 5 ? RD.blue : RD.orange}"`); }
+    s += tx(MX0 + (MX1 - MX0) * 0.25, MY + 36, '0 to 4: rest', ` text-anchor="middle" font-size="27" font-weight="800" fill="${RD.blue}"`);
+    s += tx(MX0 + (MX1 - MX0) * 0.75, MY + 36, '5 to 9: roll over (up)', ` text-anchor="middle" font-size="27" font-weight="800" fill="${RD.orange}"`);
+    if (k >= 2) { const X = dX(x.dd), Y = ay(X);
+      if (k >= 3) { const dir = x.up ? 1 : -1, X2 = x.up ? MX1 - 6 : MX0 + 6;
+        s += `<path d="M${(X + dir * 30).toFixed(1)},${(Y + 4).toFixed(1)} Q${((X + X2) / 2 + dir * 10).toFixed(1)},${(Y - 30).toFixed(1)} ${X2},${MY - 22}" fill="none" stroke="${x.up ? RD.ball : RD.blue}" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 10"/>`; }
+      s += `<circle cx="${X.toFixed(1)}" cy="${Y.toFixed(1)}" r="27" fill="${RD.ball}" stroke="#fff" stroke-width="4" class="rd-ball"/>` + tx(X, Y + 12, x.dd, ` text-anchor="middle" font-size="34" font-weight="800" fill="#fff" style="stroke:none"`); }
+    /* the place value chart: the number, then the rolled up (or resting) row; the digits after it turn to 0 */
+    if (k >= 3) {
+      const cols = []; for (let e = x.top; e >= x.bot; e--) { cols.push({ e }); if (e === 0 && x.bot < 0) cols.push({ pt: true }); }
+      const nC = cols.filter(c => !c.pt).length, ptW = 26, full = nC <= 2, cw = Math.min(120, (380 - (x.bot < 0 ? ptW : 0)) / nC), TX0 = 610, TY = 222, HH = 46, RH = 92;
+      let X = TX0; cols.forEach(c => { c.x = X; c.w = c.pt ? ptW : cw; X += c.w; });
+      const W = X - TX0;
+      s += `<rect x="${TX0}" y="${TY}" width="${W.toFixed(1)}" height="${HH + RH * 2}" fill="#fff" stroke="#B8C0CC" stroke-width="3" class="rd-chart"/>`;
+      s += `<line x1="${TX0}" y1="${TY + HH}" x2="${TX0 + W}" y2="${TY + HH}" stroke="#B8C0CC" stroke-width="3"/><line x1="${TX0}" y1="${TY + HH + RH}" x2="${TX0 + W}" y2="${TY + HH + RH}" stroke="#B8C0CC" stroke-width="3"/>`;
+      const dfs = Math.min(70, cw * 0.62);
+      cols.forEach((c, i) => {
+        if (i) s += `<line x1="${c.x.toFixed(1)}" y1="${TY}" x2="${c.x.toFixed(1)}" y2="${TY + HH + RH * 2}" stroke="#B8C0CC" stroke-width="${c.pt || (cols[i - 1] || {}).pt ? 1.5 : 3}"/>`;
+        const mx = c.x + c.w / 2;
+        if (c.pt) { s += tx(mx, TY + HH + RH * 0.7, '.', ` text-anchor="middle" font-size="${dfs}" font-weight="800" fill="${RD.ink}"`) + tx(mx, TY + HH + RH * 1.7, '.', ` text-anchor="middle" font-size="${dfs}" font-weight="800" fill="${RD.green}"`); return; }
+        const name = full ? rpWord(c.e, 2).replace(/^./, z => z.toUpperCase()) : RP_SHORT[c.e];
+        s += tx(mx, TY + HH * 0.7, name, ` text-anchor="middle" font-size="${full ? 26 : Math.min(26, cw * 0.38).toFixed(1)}" font-weight="700" fill="${RD.ink}"`);
+        const d1 = x.dig[c.e], isR = c.e === x.e, isD = c.e === x.e - 1;
+        if (d1 != null || isR) s += tx(mx, TY + HH + RH * 0.72, d1 != null ? d1 : 0, ` text-anchor="middle" font-size="${dfs.toFixed(1)}" font-weight="800" fill="${isR ? RD.blue : isD ? RD.orange : d1 == null ? '#B0B8C4' : RD.ink}"`);
+        if (isR) s += `<circle cx="${mx.toFixed(1)}" cy="${(TY + HH + RH * 0.5).toFixed(1)}" r="${Math.min(40, cw * 0.42).toFixed(1)}" fill="none" stroke="${RD.blue}" stroke-width="5"/>`;
+        if (isD) s += `<line x1="${(mx - dfs * 0.32).toFixed(1)}" y1="${(TY + HH + RH * 0.84).toFixed(1)}" x2="${(mx + dfs * 0.32).toFixed(1)}" y2="${(TY + HH + RH * 0.84).toFixed(1)}" stroke="${RD.orange}" stroke-width="6"/>`;
+        const a = x.ansDig[c.e], yy = TY + HH + RH * 1.72;
+        if (c.e >= x.e) { if (a != null) { const changed = a !== (x.dig[c.e] != null ? x.dig[c.e] : 0) || isR; s += tx(mx, yy, a, ` text-anchor="middle" font-size="${dfs.toFixed(1)}" font-weight="800" fill="${changed ? RD.green : RD.ink}"${isR ? ' class="rd-new"' : ''}`); } }
+        else { s += `<rect x="${(mx - cw * 0.36).toFixed(1)}" y="${(TY + HH + RH + 10).toFixed(1)}" width="${(cw * 0.72).toFixed(1)}" height="${RH - 20}" rx="6" fill="none" stroke="${RD.green}" stroke-width="4" stroke-dasharray="9 7"/>`;
+          if (v.final) s += tx(mx, yy, '0', ` text-anchor="middle" font-size="${dfs.toFixed(1)}" font-weight="800" fill="${RD.green}" class="rd-zero"`); }
+      });
+    }
+    /* the number line: the two ends, halfway, the number; on the last step the jump to the answer, green */
+    const L0 = 70, R0 = 930, NY = 572, NX = val => L0 + (val - x.lo) / (x.hi - x.lo) * (R0 - L0);
+    s += `<line x1="${L0 - 26}" y1="${NY}" x2="${R0 + 26}" y2="${NY}" stroke="${RD.ink}" stroke-width="5"/>`;
+    for (let i = 0; i <= 10; i++) { const X = L0 + i * (R0 - L0) / 10, big = i % 5 === 0; s += `<line x1="${X}" y1="${NY - (big ? 18 : 10)}" x2="${X}" y2="${NY + (big ? 18 : 10)}" stroke="${RD.ink}" stroke-width="${big ? 5 : 3}"/>`; }
+    const fin = !!v.final, ansHi = x.up, nX = NX(x.n);
+    s += tx((L0 + R0) / 2, NY - 30, 'halfway ' + x.midS, ` text-anchor="middle" font-size="24" fill="${RD.soft}"`);
+    const endLab = (X, str, isAns) => fin && isAns ? tag(X, NY + 56, str, 'res', 36) : tx(X, NY + 62, str, ` text-anchor="middle" font-size="36" font-weight="800" fill="${RD.ink}"`);
+    s += endLab(L0, x.loS, !ansHi) + endLab(R0, x.hiS, ansHi);
+    if (fin) { const arc = hopArc(nX, ansHi ? R0 : L0, NY, RD.green, 6, 60, ' class="ps-hop rd-ans"'); s += arc.svg; }
+    const nearEnd = Math.min(Math.abs(nX - L0), Math.abs(nX - R0)) < 26 * Math.max(3, x.shown.length) * 0.62;
+    s += `<circle cx="${nX.toFixed(1)}" cy="${NY}" r="15" fill="${RD.ball}" stroke="#fff" stroke-width="3"/>` + tx(nX, NY + (nearEnd ? 104 : 62), x.shown, ` text-anchor="middle" font-size="34" font-weight="800" fill="${RD.orange}"`);
+    return s + '</svg>';
+  }
   function buildModel0(src) {
     const P = src.prompt || '', A = src.answer || '', S = src.steps.map(s => s.text + ' ' + (s.change || '')).join(' \n ');
     CUR_S = S;
@@ -190,7 +425,11 @@
     const allLow = all.toLowerCase();
     const type = src.type || '';
     const picM = () => ({ kind: 'pic', pic: src.pic, acts: picActs(src.pic, src.steps, A), ans: ansCore(A) });
+    // rounding: mockup D on every rounding problem, whatever its source's own steps say (M14)
+    { const rm = roundModel(src); if (rm) return rm; }
     // scripted: a number sequence from its first number; base-ten pieces counted one by one (Tim, 5 Dec, night)
+    // 2D and 3D shapes: count the problem's own shape's edges, faces, vertices, sides or corners one per Next (M10; shapes3d.js)
+    if (!src.example && window.AwsajShapes) { const shm = window.AwsajShapes.model(src); if (shm) return shm; }
     if (!src.example) { const keys = src.keys || [];
       const sq = seqOf(src, P, keys); if (sq) return sq;
       const bt = b10Of(src, P, A, keys); if (bt) return bt;
@@ -265,10 +504,6 @@
     // more / less than
     const ml = /(\d[\d,]*)\s+(more|less|fewer)\s+than\s+(\d[\d,]*)/i.exec(P) || /(\d[\d,]*)\s+(more|less|fewer)\s+than\s+(\d[\d,]*)/i.exec(S);
     if (ml) { const d = nv(ml[1]), s0 = nv(ml[3]), op = /more/i.test(ml[2]) ? '+' : '-'; return { kind: 'parts', parts: [partOf({ a: s0, op, b: d, r: calc(s0, op, d) }, type, colSteps)] }; }
-    // rounding
-    const rd = /round(?:ed)?\s+(\d[\d,]*)\s+to\s+the\s+nearest\s+(10|100|1,?000|ten|hundred|thousand)/i.exec(P) || /(\d[\d,]*)\s+to\s+the\s+nearest\s+(10|100|1,?000|ten|hundred|thousand)/i.exec(S);
-    if (rd) { const n = nv(rd[1]), p = ({ ten: 10, hundred: 100, thousand: 1000 })[rd[2].toLowerCase()] || nv(rd[2]); const lo = Math.floor(n / p) * p;
-      return { kind: 'round', n, p, lo, hi: lo + p, ans: n - lo >= p / 2 ? lo + p : lo }; }
     const pn = nums(P), an = nums(A);
     // a counting sequence: equal jumps between the numbers shown
     if (pn.length >= 3) { const d = pn[1] - pn[0]; if (d && pn.every((x, i) => !i || near(x - pn[i - 1], d)) && Math.abs(d) <= 1000 && pn.length <= 12)
@@ -1735,18 +1970,6 @@
     else s += T(x0 + w / 2, 200, (sh ? (p.n + (sh2 && p.add ? p.add : 0)) : 0) + ' of ' + p.d + ' equal parts', ` text-anchor="middle" font-size="30"` + roleTxt(st.final ? 'res' : 'done'));
     return s + '</svg>';
   }
-  // rounding: the two tens (hundreds) either side, the number, halfway, the arrow to the nearest
-  function drawRound(p, st) {
-    const H = 230, L0 = 80, R0 = 920, X = v => L0 + (v - p.lo) / (p.hi - p.lo) * (R0 - L0), Y = 120;
-    let s = svgOpen(H, 'ps-round', 'number line');
-    s += `<line x1="${L0 - 30}" y1="${Y}" x2="${R0 + 30}" y2="${Y}" stroke="${C.line}" stroke-width="4"/>`;
-    for (let i = 0; i <= 10; i++) { const x = L0 + i * (R0 - L0) / 10; s += `<line x1="${x}" y1="${Y - (i % 5 ? 8 : 14)}" x2="${x}" y2="${Y + (i % 5 ? 8 : 14)}" stroke="${C.line}" stroke-width="${i % 5 ? 2 : 4}"/>`; }
-    if (st.reached('ends')) { s += tag(L0, Y + 56, fmt(p.lo), st.final && p.ans === p.lo ? 'res' : st.isNow('ends') ? 'now' : 'done', 30) + tag(R0, Y + 56, fmt(p.hi), st.final && p.ans === p.hi ? 'res' : st.isNow('ends') ? 'now' : 'done', 30); }
-    if (st.reached('half')) s += `<line x1="${X(p.lo + p.p / 2)}" y1="${Y - 30}" x2="${X(p.lo + p.p / 2)}" y2="${Y + 30}" stroke="${st.isNow('half') ? C.now : C.done}" stroke-width="5" stroke-dasharray="8 6"/>` + T(X(p.lo + p.p / 2), Y + 56, 'halfway ' + fmt(p.lo + p.p / 2), ` text-anchor="middle" font-size="24"` + roleTxt(st.isNow('half') ? 'now' : 'done'));
-    if (st.reached('mark')) s += `<path d="M${X(p.n)},${Y - 12} l-12,-26 h24 z" fill="${C.given}"/>` + tag(X(p.n), Y - 50, fmt(p.n), st.isNow('mark') ? 'now' : 'given', 30);
-    if (st.final) { const x1 = X(p.n), x2 = X(p.ans); s += hopArc(x1, x2, Y, C.res, 6, 70, ' class="ps-hop"').svg; }
-    return s + '</svg>';
-  }
   // counting: dots in rows of 10, each row counted at its step, the running count beside it
   function drawCount(p, st) {
     const rows = Math.ceil(p.n / 10), H = rows * 70 + 30; let s = svgOpen(H, 'ps-count', 'counters');
@@ -1899,6 +2122,7 @@
     if (v === 'cmp') return drawCmp(p, st);
     if (v === 'amount') return drawAmount(p, st);
     if (v === 'choice') return drawChoice(p, st);
+    if (v === 'shape' && window.AwsajShapes) return window.AwsajShapes.draw(p, st, { C, tag });
     if (v === 'b10' || v === 'b10pic') return drawB10(p, st);
     if (v === 'eq') return drawEq(p, st);
     return drawChips(p, st);
@@ -2126,10 +2350,17 @@
     try {
       const tnode = it.tpl ? (() => { const d = document.createElement('div'); d.appendChild(it.tpl.content.cloneNode(true)); return d; })() : it.el;
       const text = textOf(tnode, true), keys = boxesOf(tnode).map(b => b.an).filter(Boolean);
-      if (!keys.length) return null;
-      const own = { from: 'own', label: 'Steps', prompt: text, answer: (it.ans || '').replace(/^\s*answer:\s*/i, ''), steps: [{ text: '', change: '' }], keys };
+      // no answer box: a rounding problem whose answer the page gives (a paper's key view; never the student view)
+      // a paper's key view writes the answers into the question's lines: its question words only (.pp-pr)
+      let pr = !keys.length && it.el.querySelector ? it.el.querySelector('.pp-pr') : null;
+      const card = pr && pr.closest('.pp-card');
+      if (card && card.querySelector('.pp-box')) { pr = card.cloneNode(true); pr.querySelectorAll('.pp-box').forEach(b => b.replaceWith(' □ ')); pr.querySelectorAll('.pp-n').forEach(b => b.remove()); }
+      const shownP = pr ? textOf(pr) : textOf(tnode);
+      if (!keys.length && !(rpTasks(shownP) && /\d/.test(it.ans || ''))) return null;
+      const own = { from: 'own', label: 'Steps', prompt: pr ? textOf(pr, true) : text, shownPrompt: shownP, answer: (it.ans || '').replace(/^\s*answer:\s*/i, ''), steps: [{ text: '', change: '' }], keys };
       const pc = picOf(it.el.querySelector('.wvis, .pvis, .cvis, .evis, .vis')); if (pc) own.pic = pc;
       if (seqOf(own, own.prompt, keys) || b10Of(own, own.prompt, own.answer, keys)) it.own = own;
+      else if (roundModel(own)) it.own = own;   // a rounding problem: its own numbers in mockup D (M14), never a worked example of another one
     } catch (e) { }
     return ownSrc(it);
   }
@@ -2155,6 +2386,7 @@
       } catch (e) { }
     }
     if (!src || !src.steps || !src.steps.length) return null;
+    if (!src.example) { src.pageAns = ans.replace(/^\s*answer:\s*/i, ''); if (!src.shownPrompt) src.shownPrompt = shownText; }   // the problem as shown (a raw read can lose a decimal's digits)
     // one idea per step: the step's words, its number change beside them
     src.steps = src.steps.map(s => Object.assign(stepOf(s), { text: house(String(s.text || s.do || '').trim()), change: house(String(s.change || '').trim()) })).filter(s => s.text || s.change);
     // the last step states the answer: when its words do not give it, the answer goes beside them
@@ -2171,7 +2403,9 @@
     if (!src.example) src.keys = it.boxes.map(b => b.an).filter(Boolean);
     const model = buildModel(src);
     // a scripted model brings its own steps (the lesson's list is kept as src.lesson)
-    if (model.script) { src.lesson = src.steps; src.steps = model.script.map(x => Object.assign(stepOf(x), { fill: x.fill || null, lit: x.lit || null })); if (!src.answer) src.answer = model.ans; }
+    if (model.kind === 'round') src.answer = model.ans;   // the answer the steps find, as they write it (an engine's own can be off; the page's may be a sentence)
+    if (!model.script && !src.steps.length) return null;
+    if (model.script) { src.lesson = src.steps; src.steps = model.script.map(x => Object.assign(stepOf(x), { fill: x.fill || null, lit: x.lit || null }, x.decide ? { decide: x.decide } : {})); if (!src.answer) src.answer = model.ans; }
     // Tim, 6 Dec: addition counts on from the larger number, even when the lesson's (or the engine's) own steps start
     // from the smaller one: those steps are rewritten from the jumps the model draws (the lesson's are kept as src.lesson)
     try { const lf = largerFirst(src, model); if (lf) { src.lesson = src.steps; src.steps = lf; } } catch (e) { }
@@ -2180,7 +2414,7 @@
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
     try { src.why = whyOf(it.data); const L = src.steps[src.steps.length - 1]; if (src.why && L && !L.ask) L.ask = src.why.replace(/^Why\? /, ''); } catch (e) { }
-    try { src.goal = goalOf(src); const so = soOf(it.data), L = src.steps[src.steps.length - 1];
+    try { src.goal = model.kind === 'round' ? model.goal : goalOf(src); const so = soOf(it.data), L = src.steps[src.steps.length - 1];
       if (so && L) { L.text = (L.text ? L.text.replace(/\s*$/, '') + ' ' : '') + so; if (L.say) L.say = L.say.replace(/\s*$/, '') + ' ' + so; L.so = so; } } catch (e) { }
     // an improper fraction or mixed number answer: the last step shows it both ways (15/4 = 3 3/4; Tim, 10 Dec), after the
     // picture and the plan are made (they do not change)
@@ -2244,6 +2478,7 @@
     const m = data.model || {}, src = data.src, A = String(src.answer || '').trim();
     const p = m.kind === 'parts' ? m.parts[m.parts.length - 1] || {} : m, v = p.vis || m.kind;
     const W = x => 'Why? Point to ' + x + '.';
+    if (m.why) return m.why;
     if (m.kind === 'column' && m.atoms) {
       const cv = m.views.find(x => x.c && x.c.length), ev = m.views.find(x => x.ex && x.ex.length), j = cv ? cv.c[0] : ev ? ev.ex[0] : 0;
       const up = ['ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand'][j] || 'ten';
@@ -2271,7 +2506,7 @@
     if (v === 'choice') return W('the right answer');
     if (m.kind === 'clock') return W('the hour hand');
     if (m.kind === 'seq' || v === 'seq') return W('one jump of the rule');
-    if (m.kind === 'round') return W('the halfway number');
+    if (m.kind === 'round') return m.why;
     if (m.kind === 'coins') return W('the coin worth the most');
     if (m.kind === 'count') return W('the last one we counted');
     if (m.kind === 'bar') return W('the whole bar');
@@ -2393,7 +2628,8 @@
     if (S.open) close(true);
     const r = it.el.getBoundingClientRect();
     const small = r.width < SMALL_W || r.height < SMALL_H || it.kind === 'row';
-    const mode = sheet ? 'popup' : opts.mode || (data.src.example || small ? 'popup' : 'inplace');
+    // rounding plays full screen, as in mockup D (M14): the number, the rhyme, the mountain, the chart and the line need the room
+    const mode = sheet ? 'popup' : opts.mode || (data.src.example || small || data.model.kind === 'round' ? 'popup' : 'inplace');
     const sb = document.getElementById('sheet');
     const st = S.open = { it, data, k: 0, mode, from: sheet ? 'sheet' : 'slides', sheetBtn: sheet ? opts.btn || null : null,
       sheetPos: sheet && sb ? [sb.scrollTop, sb.scrollLeft] : null };
@@ -2406,7 +2642,7 @@
   function build(st) {
     const { it, data } = st, multi = data.plan.parts.length > 1 || data.model.check;
     const box = document.createElement('div');
-    box.className = 'ps-layer ps-' + st.mode + (multi ? ' ps-multi' : '');
+    box.className = 'ps-layer ps-' + st.mode + (multi ? ' ps-multi' : '') + (data.model.kind === 'round' ? ' ps-rd' : '');
     box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Steps for this problem');
     const title = (GP[it.q] || {}).label ? String(GP[it.q].label).replace(/\s*★+$/, '') : 'This problem';
     const tabs = multi ? `<div class="ps-tabs" role="tablist">${data.plan.parts.map((p, i) => `<span class="ps-tab" data-p="${i}" style="--pc:${C.part[i % 3]}"><span class="ps-tick" aria-hidden="true">✓</span>Part ${i + 1}: ${esc(partWord(p))}</span>`).join('')}${data.model.check ? `<span class="ps-tab ps-tab-check" data-p="${data.plan.parts.length}">Check</span>` : ''}</div>` : '';
@@ -2454,6 +2690,13 @@
   function ansVal(data, i) {
     const b = (data.src.example ? [] : data.it.boxes || [])[i], m = data.model;
     if (m.kind === 'cmp' && i === 0) return m.ans;      // the sign (a slide may key the box with a number)
+    if (m.kind === 'round' && !(b && b.an)) {           // rounding: each number's answer; "between □ and □" are its two ends
+      if (m.items.length > 1) return m.items[i] ? m.items[i].ansS : '';
+      const x = m.items[0], P = String(data.src.prompt || ''), at = [...P.matchAll(/□/g)][i], pre = at ? P.slice(0, at.index) : '';
+      if (/between\s*$/i.test(pre)) return x.loS;
+      if (/between\s*□\s*and\s*$/i.test(pre)) return x.hiS;
+      return x.ansS;
+    }
     if (b && b.an) return b.an;
     if (m.kind === 'seq' && m.blanks[i] != null) return fmt(m.vals[m.blanks[i]]);
     const a = ansCore(data.src.answer);
@@ -2647,8 +2890,9 @@
     const whyH = data.src.why ? `<span class="ps-why"><b class="ps-pill">Why?</b> ${stackFr(esc(data.src.why.replace(/^Why\?\s*/, '')))}</span>` : '';
     box.querySelector('.ps-notes').innerHTML = (data.src.goal ? `<li class="ps-goal">${stackFr(esc(data.src.goal))}</li>` : '') + data.src.steps.slice(0, k + 1).map((s, i) => {
       const last = i === M - 1;
-      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}${last && i === k ? whyH : ''}</span>${s.change ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
+      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}${s.decide && i === k ? decideHTML(st, k, s.decide) : ''}${last && i === k ? whyH : ''}</span>${s.change ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
     }).join('');
+    box.querySelectorAll('.ps-decide button').forEach(b => { b.onclick = e => { e.stopPropagation(); (st.choice = st.choice || {})[k] = b.dataset.v; show(st, k); }; });
     box.querySelectorAll('.ps-tab').forEach(t => { const p = +t.dataset.p; t.classList.toggle('ps-on', p === part); t.classList.toggle('ps-done', p < part); t.setAttribute('aria-selected', String(p === part)); });
     box.querySelector('.ps-of').textContent = `${pl.parts.length > 1 ? `Part ${Math.min(part + 1, pl.parts.length)} of ${pl.parts.length} · ` : ''}Step ${k + 1} of ${M}`;
     box.querySelector('.ps-back').disabled = k === 0;
@@ -2659,6 +2903,13 @@
     requestAnimationFrame(() => { layoutSide(st); sizeInk(st); into(st); });
     const gl = stepGuide(data)[k] || {};
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: gl.part || part + 1, step: k + 1, total: M, guide: gl } }));
+  }
+  // rounding's "You decide" (M14, mockup D from A step 3): Rest or Up, tapped before the next step shows what happens; the
+  // choice is answered (Yes, or Look again) and kept while the steps are open
+  function decideHTML(st, k, dc) {
+    const ch = (st.choice || {})[k], right = dc.up ? 'up' : 'rest';
+    const fb = !ch ? '' : ch === right ? `<span class="ps-dfb ps-dok" role="status">Yes! ${dc.d} is ${dc.up ? '5 or more' : '4 or less'}.</span>` : `<span class="ps-dfb ps-dno" role="status">Look again: ${dc.d} is ${dc.up ? '5 or more' : '4 or less'}. Say the rhyme.</span>`;
+    return `<span class="ps-decide" role="group" aria-label="Rest or Up"><button type="button" class="ps-dec ps-rest${ch === 'rest' ? ' ps-on' : ''}" data-v="rest" aria-pressed="${ch === 'rest'}">Rest</button><button type="button" class="ps-dec ps-up${ch === 'up' ? ' ps-on' : ''}" data-v="up" aria-pressed="${ch === 'up'}">Up</button></span>${fb}`;
   }
   // a wide steps view (Tim, 5 Dec, night: pictures fill the Steps area): the picture left, as big as the room, the notes in
   // a column on the right (they scroll there); a short or narrow view keeps one column that scrolls
@@ -2716,7 +2967,7 @@
   }
   function next() { if (S.open && S.open.k < S.open.data.plan.M - 1) show(S.open, S.open.k + 1); return state(); }
   function back() { if (S.open && S.open.k > 0) show(S.open, S.open.k - 1); return state(); }
-  function startOver() { if (S.open) show(S.open, 0); return state(); }
+  function startOver() { if (S.open) { S.open.choice = {}; show(S.open, 0); } return state(); }
   function close(quiet) {
     const st = S.open; if (!st) return false;
     S.open = null;
@@ -2901,17 +3152,19 @@
     // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
-    _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _pic: el => picOf(el), _item: q => S.byQ[q], colors: C, ready: false
+    _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _round: { tasks: rpTasks, item: rpItem, model: roundModel }, _pic: el => picOf(el), _item: q => S.byQ[q], colors: C, ready: false
   };
 
   /* ---------------------------------------------------------------- start */
   // the shared clock drawing (lessons/_kit/clock.js), for the clock steps
   if (!window.AwsajClock && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + '../_kit/clock.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
+  // the shape library (shapes3d.js): the shape counting Steps
+  if (!window.AwsajShapes && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + 'shapes3d.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
   let tries = 0;
   (function wait() {
     P = window.AwsajPlayer; PM = window.AwsajProbMenu;
     const R = window.AwsajRegen;
-    if (!(P && P.nav && P.slides && PM && PM.ready && ((R && R.ready) || !L.id)) && tries++ < 300) return setTimeout(wait, 50);
+    if (!(P && P.nav && P.slides && PM && PM.ready && ((R && R.ready) || !L.id) && (window.AwsajShapes || tries > 60)) && tries++ < 300) return setTimeout(wait, 50);
     if (!P || !P.nav || !P.slides || !PM) return;
     GP = L.guideProblems || {};
     const at = places(), R2 = window.AwsajRegen || { list: [] };

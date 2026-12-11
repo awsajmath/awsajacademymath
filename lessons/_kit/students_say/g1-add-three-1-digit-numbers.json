@@ -1,0 +1,31 @@
+{
+ "slug": "g1-add-three-1-digit-numbers",
+ "scripts": {
+  "12a165a7b8": "8 and 2 *make 10*. | 8 + 2 = [10].",
+  "2492615232": "4 *equal parts*. / 1 part is shaded. | It is [1 fourth].",
+  "a5c93294c5": "Compare the *tens* first. / 6 tens is more / than 5 tens. | [65] is greater / than 56.",
+  "e2109c6b9b": "A rod is *1 ten*. / Count tens, then ones. | 3 tens and 4 ones / is [34].",
+  "a1d232dc37": "4 *equal parts*. / 1 part is shaded. | It is [1 fourth].",
+  "d9b72b26c4": "7 and 3 *make 10*. | 7 + 3 = [10].",
+  "72129ce994": "*10 and* some ones / is a teen number. | 10 + 6 = [16].",
+  "3547afdddd": "I look for / a *bond to 10*. | [4] and [6] / make 10.",
+  "7e8e8394bc": "Find 2 numbers / that *make 10*. / Add them first. | 7 and 3 make 10. / 10 + 6 = [16].",
+  "806664a531": "9 and 1 *make 10*. / Add them first. | 9 + 1 = [10]. / 10 + 5 = [15]. / 5 + 9 + 1 = [15].",
+  "6855b48d59": "The parts change places. / The *whole stays* the same. | 1 + 5 + 9 = [15]. / 9 + 1 + 5 = [15].",
+  "1d328912bd": "6 and 4 *make 10*. / Add them first. | 6 + 4 = 10. / 10 + 5 = [15]. / Ali has [15] crayons.",
+  "0cb711c7c9": "7 and 3 *make 10*. / Add them first. | 7 + 3 = 10. / 10 + 6 = [16].",
+  "4ba7616c5d": "8 and 2 *make 10*. / Add them first. | 8 + 2 = 10. / 10 + 4 = [14]. / 4 + 8 + 2 = [14].",
+  "a05e7775b8": "3 and 7 *make 10*. / Add them first. | 3 + 7 = 10. / 10 + 5 = [15]. / Sara has [15] in all.",
+  "4e44fd3457": "The parts change places. / The *whole stays* the same. | Both sides are [13]. / It is [true].",
+  "930bdad6d8": "2 and 8 *make 10*. / Add them first. | 2 + 8 = 10. / 10 + 5 = [15].",
+  "fa4b11da93": "No pair *makes 10*. / Add 2 + 3 first. | 2 + 3 = [5]. / 9 + 5 = [14].",
+  "cd3e99dfa0": "5 and 5 *make 10*. / 3 and 7 make 10. | [18] = 18: [true]. / 3 + 7 + 4 = [14]. / 14 is not 15: [false].",
+  "99ef3e3dfe": "8 and 2 *make 10*. / Add them first. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "b519ff137d": "15 is the *whole*. / Find the missing part. | 8 + [7] = 15.",
+  "92b7ccf7b1": "9 and 1 *make 10*. / Add them first. | 9 + 1 = 10. / 10 + 2 = [12].",
+  "9d03ede2eb": "6 and 4 *make 10*. / Add them first. | 6 + 4 = 10. / 10 + 7 = [17].",
+  "6820da6ce4": "14 is the *whole*. / 9 needs 1 to make 10, / then 4 more. | 9 + [5] = 14.",
+  "b17a17b2a4": "6 + 6 is / a *double*. / Then add 5. | 6 + 6 = [12]. / 12 + 5 = [17]. / Ali has [17] crayons.",
+  "66437f816c": "9 and 1 *make 10*. / 10 + 5 = 15. | [9] + [1] + [5] = 15."
+ }
+}

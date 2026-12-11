@@ -54,7 +54,7 @@
   }
 
   /* ---------------------------------------------------------------- the engine: loaded on the first tap */
-  const ENGINE = ['pictures/objects.js', 'regen.js', 'banks/banks.js', 'types/truefalse.js', 'types/tiny.js', 'types/match.js', 'types/sort.js', 'types/estimate.js', 'types/story.js', 'types/check.js'];
+  const ENGINE = ['pictures/objects.js', 'regen.js', 'banks/banks.js', 'types/truefalse.js', 'types/tiny.js', 'types/match.js', 'types/sort.js', 'types/estimate.js', 'types/story.js', 'types/check.js', 'banks/wp_banks.js', 'types/wp.js'];
   const STRANDS = ['strands/addsub.js', 'strands/multdiv.js', 'strands/fractions.js', 'strands/grade6.js'];
   const loadScript = src => new Promise(res => { const s = document.createElement('script'); s.src = src; s.onload = () => res(true); s.onerror = () => res(false); document.head.appendChild(s); });
   let engineP = null;
@@ -261,7 +261,7 @@ html,body{margin:0;background:#eef1f5;font-family:Andika,sans-serif}
 </style></head><body><div class="rgpp-bar"><span>Practice page <small>${meta.level ? esc(meta.level) + ' · ' : ''}${esc(meta.title)} · ${esc(meta.sub)} · ${esc(meta.grade)} · version ${esc(pg.code)}. The key comes after the problems.</small></span><button type="button" onclick="window.print()">Print</button></div>
 <div class="rg-pages" id="pages" data-ladder-level="${Ld ? j + 1 : ''}" data-type="${esc(lvT)}">${V.pageHTML(pg, meta, false)}${V.pageHTML(pg, meta, true)}</div>
 <script src="regenview.js"><\/script><script>
-function fitAll(){var W=document.documentElement.clientWidth,H=innerHeight-110,s=Math.min(0.9,(W-60)/2/794,H/1123);if(W<900)s=Math.min(1,(W-40)/794);['pages','pagesFill'].forEach(function(id){document.getElementById(id).style.setProperty('--s',s.toFixed(3));});AwsajRegenView.fit(document);}
+function fitAll(){var W=document.documentElement.clientWidth,H=innerHeight-110,s=Math.min(0.9,(W-60)/2/794,H/1123);if(W<900)s=Math.min(1,(W-40)/794);['pages','pagesFill'].forEach(function(id){var e=document.getElementById(id);if(e)e.style.setProperty('--s',s.toFixed(3));});AwsajRegenView.fit(document);}
 [].forEach.call(document.querySelectorAll('.rgpp-ch'),function(b){b.onclick=function(){[].forEach.call(document.querySelectorAll('.rgpp-ch'),function(x){x.setAttribute('aria-pressed',String(x===b));document.getElementById(x.dataset.ch).hidden=x!==b;});fitAll();};});
 fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.ready.then(fitAll);setTimeout(fitAll,300);setTimeout(fitAll,1200);
 <\/script></body></html>`;
@@ -524,6 +524,88 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
   R.warm = { set: warmSet, name: setName, open: o => WS.open && WS.open(o !== false), state: () => ({ k: WS.k, n: WS.n, made: !!WS.made, level: WS.level || null, cur: Object.keys(WS.cur).map(q => ({ q, code: WS.cur[q].p.code, level: WS.cur[q].j == null ? null : WS.cur[q].j + 1, answer: WS.cur[q].p.answer, same: !!WS.cur[q].same })) }) };
 
   /* ---------------------------------------------------------------- on / off (More > Problem buttons: probmenu.js) */
+  /* ---------------------------------------------------------------- Extra Practice builder (M19, Tim 11 Dec, mockup
+     M19-C2-builder-level-per-type): the lesson's own problem types (the ones the problem maker can make again), each with
+     a small picture, its title and its own level (Easier / Same / Harder); Select all; layout One type (a page per type) /
+     Mixed / In sections; Set all levels (Easy to hard = each type easy to hard); also add the problems that did not fit
+     on the sheet (extra.html, from nav.js) and a key. New numbers every time. Opened from Print > Extra Practice > Build. */
+  const XB = { sel: null, lv: {}, lay: 'sections', left: true, key: false, n: 0 };
+  function xbTypes() {
+    const seen = new Map();
+    R.list.forEach(m => { const pr = Object.assign({}, m.params); delete pr.tier;
+      const k = m.type + '|' + JSON.stringify(pr); if (!seen.has(k)) seen.set(k, { k, type: m.type, params: m.params, part: m.part }); });
+    return [...seen.values()];
+  }
+  async function xbOpen() {
+    let Rg; try { Rg = await engine(); } catch (e) { return toast('The problem maker did not load: ' + (e.message || e)); }
+    const V = window.AwsajRegenView, types = xbTypes().filter(t => Rg.TYPES[t.type]);
+    if (!types.length) return toast('This lesson has no problem types the problem maker can make yet.');
+    if (!XB.sel) XB.sel = new Set(types.map(t => t.k));
+    let ov = document.getElementById('xbOv'); if (ov) ov.remove();
+    ov = document.createElement('div'); ov.id = 'xbOv'; ov.className = 'xb-ov'; document.body.appendChild(ov);
+    const ex = {}; types.forEach(t => { try { const p = Rg.example(t.type, t.params, 1); p.title = ''; ex[t.k] = { html: '<div class="xb-mini">' + V.problemHTML(p, { scale: 0.7, avail: 300, paper: true }) + '</div>', say: String(p.prompt || '').replace(/<[^>]+>/g, '') }; } catch (e) { ex[t.k] = { html: '', say: '' }; } });
+    const pic = t => ex[t.k].html;
+    const lvBtns = t => ['easier', 'same', 'harder'].map(l => `<button data-lv="${l}" data-t="${esc(t.k)}" class="${(XB.lv[t.k] || 'same') === l ? 'on' : ''}">${l[0].toUpperCase() + l.slice(1)}</button>`).join('');
+    const hasLeft = !!(L.extraHtml || (window.AwsajNav && window.AwsajNav.extraUrl));
+    const draw = () => {
+      const n = types.filter(t => XB.sel.has(t.k)).length;
+      ov.innerHTML = `<div class="xb" role="dialog" aria-label="Extra Practice: build a sheet"><div class="xb-hd">${icon('printer')}<b>Extra Practice: build a sheet</b><button class="xb-x" data-x="1" aria-label="Close">${icon('x')}</button></div><div class="xb-bd">
+<div class="xb-h1"><b>1. Pick the problem types, and the level for each</b><button class="xb-all" data-all="1">${icon('check')} ${n === types.length ? 'Clear all' : 'Select all'}</button></div>
+<div class="xb-types">${types.map(t => `<div class="xb-ty${XB.sel.has(t.k) ? ' on' : ''}"><label><input type="checkbox" data-k="${esc(t.k)}" ${XB.sel.has(t.k) ? 'checked' : ''}><span class="xb-pic">${pic(t)}</span><span class="xb-tt"><b>${esc(Rg.TYPES[t.type].label || t.type)}</b>${ex[t.k].say ? `<small>${esc(ex[t.k].say)}</small>` : ''}</span></label><div class="xb-lv">${lvBtns(t)}</div></div>`).join('')}</div>
+<div class="xb-opt"><span class="xb-lab">2. Layout</span><span class="xb-sg">${[['one', 'One type a page'], ['mixed', 'Mixed'], ['sections', 'In sections']].map(([k, t]) => `<button data-lay="${k}" class="${XB.lay === k ? 'on' : ''}">${t}</button>`).join('')}</span>
+<span class="xb-lab">3. Set all levels</span><span class="xb-sg">${[['easier', 'Easier'], ['same', 'Same'], ['harder', 'Harder'], ['mixed', 'Easy to hard']].map(([k, t]) => `<button data-setall="${k}">${t}</button>`).join('')}</span></div>
+<div class="xb-opt"><span class="xb-lab">4. Also add</span>${hasLeft ? `<label class="xb-ck${XB.left ? ' on' : ''}"><input type="checkbox" data-left="1" ${XB.left ? 'checked' : ''}><span><b>The problems that did not fit on the sheet</b><small>Today's Extra Practice page</small></span></label>` : ''}<label class="xb-ck${XB.key ? ' on' : ''}"><input type="checkbox" data-key="1" ${XB.key ? 'checked' : ''}><span><b>Answer key</b><small>After the problems</small></span></label></div>
+<div class="xb-foot"><span>${n} type${n === 1 ? '' : 's'} · ${XB.lay === 'one' ? 'a page each' : XB.lay === 'mixed' ? 'mixed' : 'in sections'} · new numbers each time</span><button class="xb-go" data-go="1" ${n ? '' : 'disabled'}>${icon('printer')} Make the sheet</button></div></div></div>`;
+      try { V.fit(ov); } catch (e) { }
+    };
+    draw();
+    ov.onchange = e => { const t = e.target;
+      if (t.dataset.k) { t.checked ? XB.sel.add(t.dataset.k) : XB.sel.delete(t.dataset.k); }
+      else if (t.dataset.left) XB.left = t.checked; else if (t.dataset.key) XB.key = t.checked; draw(); };
+    ov.onclick = e => { const b = e.target.closest('button'); if (e.target === ov) return ov.remove(); if (!b) return;
+      if (b.dataset.x) return ov.remove();
+      if (b.dataset.all) { if (XB.sel.size === types.length) XB.sel.clear(); else types.forEach(t => XB.sel.add(t.k)); }
+      else if (b.dataset.lv) XB.lv[b.dataset.t] = b.dataset.lv;
+      else if (b.dataset.lay) XB.lay = b.dataset.lay;
+      else if (b.dataset.setall) types.forEach(t => { XB.lv[t.k] = b.dataset.setall; });
+      else if (b.dataset.go) return xbMake(Rg, types.filter(t => XB.sel.has(t.k)));
+      draw(); };
+    ov.onkeydown = e => { if (e.key === 'Escape') ov.remove(); };
+  }
+  async function xbMake(Rg, types) {
+    const w = window.open('', '_blank');
+    if (!w) return toast('Allow pop-ups for this site to open the Extra Practice sheet.');
+    w.document.write('<!doctype html><title>Preparing…</title><body style="font:20px Lexend,sans-serif;padding:40px;color:#333">Making the Extra Practice sheet…</body>');
+    const V = window.AwsajRegenView, code = 'v' + ((++XB.n) * 1000 + Date.now() % 1000);
+    const item = t => ({ type: t.type, params: t.params, level: XB.lv[t.k] || 'same' });
+    const grade = Rg.GRADE_LABEL[(types[0].params || {}).grade] || '';
+    let pages = '', keys = '';
+    try {
+      const add = (pg, title) => { const meta = { heading: 'Extra Practice', title, sub: L.title || '', grade };
+        pages += V.pageHTML(pg, meta, false); if (XB.key) keys += V.pageHTML(pg, meta, true); };
+      if (XB.lay === 'one') types.forEach((t, i) => add(Rg.practicePage([item(t)], { count: 8, level: 'mixed' }, 'v' + (parseInt(code.slice(1)) * 10 + i)), Rg.TYPES[t.type].label || ''));
+      else { const n = Math.min(12, Math.max(types.length === 1 ? 8 : 6, types.length * 2));   // 2 a type, 6 to 12 on the page
+        add(Rg.practicePage(types.map(item), { count: n, level: 'mixed', layout: XB.lay }, code), types.length === 1 ? Rg.TYPES[types[0].type].label : 'This lesson\'s problems'); }
+    } catch (e) { console.warn('xb', e); w.close(); return toast('The sheet could not be made: ' + (e.message || e)); }
+    let left = '';
+    if (XB.left && window.AwsajNav && window.AwsajNav.extraPages) { try { left = await window.AwsajNav.extraPages(); } catch (e) { left = ''; } }
+    const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><base href="${esc(DIR)}"><title>Extra Practice · ${esc(L.title || '')}</title><link rel="stylesheet" href="regenview.css"><style>
+html,body{margin:0;background:#eef1f5;font-family:Andika,sans-serif}
+.rgpp-bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:14px;padding:10px 18px;background:#fff;border-bottom:1px solid #d6dce6;font:700 18px Lexend,Andika,sans-serif;color:#1F4E8C}
+.rgpp-bar span{flex:1}.rgpp-bar small{font:400 14px Andika,sans-serif;color:#555}
+.rgpp-bar button{font:700 18px Lexend,Andika,sans-serif;min-height:48px;padding:0 22px;border-radius:12px;border:2px solid #1F4E8C;background:#1F4E8C;color:#fff;cursor:pointer}
+.rg-pages{padding:16px}.xpold{background:#fff;margin:16px auto;width:210mm}
+@media print{.rgpp-bar{display:none}html,body{background:#fff}.rg-pages{display:block;padding:0}.rg-pagewrap{--s:1!important;box-shadow:none;page-break-after:always;break-after:page}.xpold{margin:0}@page{size:A4;margin:0}}
+</style>${left ? left.css : ''}</head><body><div class="rgpp-bar"><span>Extra Practice <small>${esc(L.title || '')} · ${types.length} type${types.length === 1 ? '' : 's'} · version ${esc(code)}${XB.key ? '. The key comes after the problems.' : ''}</small></span><button onclick="print()">Print</button></div>
+<div class="rg-pages" id="pages">${pages}</div>${left ? left.html : ''}${keys ? `<div class="rg-pages" id="keys">${keys}</div>` : ''}
+<script src="regenview.js"><\/script><script>
+function fitAll(){var W=document.documentElement.clientWidth,H=innerHeight-110,s=Math.min(0.9,(W-60)/794,H/1123);if(W<900)s=Math.min(1,(W-40)/794);['pages','keys'].forEach(function(id){var e=document.getElementById(id);if(e)e.style.setProperty('--s',s.toFixed(3));});if(window.AwsajRegenView)AwsajRegenView.fit(document);}
+fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.ready.then(fitAll);setTimeout(fitAll,300);setTimeout(fitAll,1200);
+<\/script></body></html>`;
+    w.document.open(); w.document.write(html); w.document.close();
+  }
+  R.xpBuilder = () => { if (!R.list.length) { toast('This lesson has no problem types the problem maker can make yet.'); return false; } xbOpen(); return true; };
+  R.xpTypes = () => xbTypes().length;
   R.set = v => PM.set(v); R.on = () => PM.on(); R.engine = engine; R.act = (q, k) => { const m = R.list.find(x => x.q === q); if (m) act(m, k); };
   R.ladder = async q => { const m = R.list.find(x => x.q === q); if (!m) return null; const Ld = ladderOf(m, await engine()); return Ld && { at: Ld.at, levels: Ld.levels.map(x => ({ kind: x.kind, type: x.type, label: x.label, grade: x.grade })) }; };
   R.practiceAt = (q, j) => { const m = R.list.find(x => x.q === q); if (m) practice(m, j); };

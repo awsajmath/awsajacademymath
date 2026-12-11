@@ -1,0 +1,29 @@
+{
+ "slug": "g2-find-change-us-dollars-cents",
+ "scripts": {
+  "adcde96946": "100 is 10 tens. / I take away *4 tens*. | 10 − 4 = 6. / So 100 − 40 = [60].",
+  "95697dfbb1": "5 and 5 make 10, / so 50 and 50 / *make 100*. | 50 and [50] / make 100.",
+  "9232ea1001": "Same hundreds, / so I compare the *tens*. | 1 ten is less / than 2 tens. / 512 [<] 521.",
+  "1dece9d687": "*Multiply* is equal groups. / 5 groups of 10. | 10, 20, 30, 40, 50. / 5 × 10 = [50].",
+  "fbe0e638ad": "I *count up* / from 65 to 100. | 65 to 70 is 5. / 70 to 100 is 30. / 65 + [35] = 100.",
+  "61f50564cd": "I *count up* / from 4 to 10. | QR 10 − QR 4 / = QR [6].",
+  "9097ff9b12": "I count from / the *greatest* coin. | 50, 75, 85, 90. / There are [90] dirhams.",
+  "76e8fc3a83": "*Change* is the difference. / I count up / from the cost. | It costs QR 6. / I pay QR 10. / My change is QR [4].",
+  "5758dbf6ef": "I *count up* / from the cost. | 7, 8, 9, 10. / QR 10 − QR 6 / = QR [4].",
+  "5d048cde25": "I *count up* / to the next riyal. / Then to QR 5. | 60 dh + [40] dh / = QR 3. / Change: QR [2] and [40] dh.",
+  "4b5b48d0a6": "I *count up* / from the cost. | QR 10 − QR 2 / = QR [8].",
+  "c912e9f0ad": "I *count up* / to the next riyal. | 50 dh to QR 9. / QR 1 to QR 10. / Change: QR [1] and [50] dh.",
+  "d31d62e1e9": "I *add* the change / to the cost. | 25 dh + 75 dh / = 100 dh. / It is [true].",
+  "c3d747216b": "Cost is money paid / *take away* the change. | Pay QR 5. / Change QR 3 and 40 dh. / Cost QR [1] and [60] dh.",
+  "fdac9c0a85": "I *count up* / from the cost. | QR 10 − QR 4 / = QR [6].",
+  "31f3e5be99": "QR 1 is *100 dh*. / I count up from 70. | 100 dh − 70 dh / = [30] dh.",
+  "d5b28d9dae": "0 ones, 0 tens. / I *exchange* 1 hundred, / then 1 ten. | 10 − 5 = 5. / 9 − 3 = 6. / 100 − 35 = [65] dh.",
+  "abbf60a149": "I *count up* / to the next riyal. | 75 dh + [25] dh / = QR 9. / Change: QR [1] and [25] dh.",
+  "b15a4f6d07": "I *count up* / to the next riyal. | 60 dh + 40 dh / = QR 4. / I circle QR [1] and [40] dh.",
+  "d414be5ab1": "Cost is money paid / *take away* the change. | Pay QR 9. / Change QR 4 and 25 dh. / Cost QR [4] and [75] dh: [waffles].",
+  "9d3cf21dec": "I *count up* / from the cost. | QR 10 − QR 6 / = QR [4].",
+  "c5da5c508b": "I *count up* / to the next riyal. / Then to QR 5. | 30 dh + 70 dh / = QR 2. / Change: QR [3] and [70] dh.",
+  "587fea4039": "I *count up* / to the next riyal. | 50 dh to QR 3. / QR 2 to QR 5. / It is [true].",
+  "edcf3946ba": "Two steps. / I *add* the costs, / then count up. | Total: QR [6] and [45] dh. / Change: QR [3] and [55] dh."
+ }
+}

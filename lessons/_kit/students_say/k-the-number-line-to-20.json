@@ -1,0 +1,31 @@
+{
+ "slug": "k-the-number-line-to-20",
+ "scripts": {
+  "6412565f91": "I touch each star *once*. / The last number is how many. | There are [8] stars.",
+  "2b0fc158c3": "A circle is *round*. / It has no corners. | The circle is / [in the middle].",
+  "c31e8bfeda": "*Add* makes it more. | 5 and 2 more / make [7].",
+  "85d81b53ef": "In *10s*, / each number is 10 more. | 30, 40, 50, / [60].",
+  "843676f594": "I *count on* / in 1s. | 14, 15, [16].",
+  "e6e36ab11d": "1 *less* is / the number before. | 1 less than 13 / is [12].",
+  "8b11496821": "Seven-*teen* / is 10 and 7. | Seventeen / is [17].",
+  "bb83d08752": "Each *mark* / is 1 number. / I read the first and last. | The first number / is [0]. / The last number is [20].",
+  "27578399ad": "I *count on* / 1 for each mark. | [16], [17], [18], / [19], [20]. / The last number is [20].",
+  "bc09779c7a": "I *count back* / 1 for each mark. | [13], [12], [11], [10]. / The first number / is [10].",
+  "e8e5128a04": "I *count on* / and count back. | [8], [9], [10]. / [14], [15], [16].",
+  "000a65f42a": "I *count on* / 1 for each mark. | 14, 15, [16], / [17], [18]. / The last number is [18].",
+  "bb7d8afc55": "I *count on* / from a number I see. | 11, 12, [13]. / 15, 16, [17].",
+  "5d9d55d2e9": "*After* 13 / means to the right. | 16 is after 13. / I circle [16].",
+  "9d99bad142": "I *count on* / from 5. | 5, [6], 7, 8, 9, / [10], [11], [12].",
+  "1955bb4465": "I *count back* / from 12. / 12, 11, 10, 9. | The start is [9]. / Tiny is [wrong].",
+  "9bf27612de": "I *count on* / 1 for each mark. | [3], [6], [9].",
+  "3f4149cac5": "I *count on* / 1 for each mark. | [9], [10], [12].",
+  "e23eb7357c": "I *count back* / from 20. | The 2 numbers / before 20 / are [18] and [19].",
+  "f09d077dbe": "I *count on* / 1 for each mark. | [12], [15], [18].",
+  "0868b46538": "I *count on* / to the end. | [17], [18], [19], [20]. / The last number is [20].",
+  "ca23cb44e3": "I *count back* / 1 for each mark. | [16], [15], [14], [13].",
+  "4debc99226": "I *count back*, / then count on. | [10], [11]. / [14], [15], [16].",
+  "3fdc7c2440": "I *count on* / from 10 to the arrow. | The arrow / is at [14].",
+  "c99a39bcf4": "I count back / to the *start*. / I count on to the *end*. | The start is [7]. / The end is [17].",
+  "923fe7849b": "I *count back* / from 20. | [19], [18], [17], [16]."
+ }
+}

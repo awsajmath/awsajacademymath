@@ -1,0 +1,33 @@
+{
+ "slug": "k-use-a-number-line-to-20",
+ "scripts": {
+  "16abe4d237": "I touch each counter *once*. / The last number is how many. | There are [9] counters.",
+  "93c5aba964": "Each number / is *1 more*. | 11, 12, 13, [14].",
+  "15fa8829ea": "8 is more than 5. / 8 is *greater*. | [8] is greater / than 5.",
+  "ef35169a92": "*Add* makes it more. / I count on from 4. | 5, 6, 7. / 4 + 3 = [7].",
+  "5982368e1b": "Each box / is *1 more*. | 10, 11, [12], / 13, [14].",
+  "78aeec7db1": "*1 more* / is the next number. | 1 more than 15 / is [16].",
+  "87dda67390": "*1 less* is / the number before. | 1 less than 15 / is [14].",
+  "8bf2205259": "1 jump forward / is *1 more*. / 1 jump back is *1 less*. | 1 more than 12 / is [13].",
+  "b4dd9f3b27": "Each mark is 1. / I *count* from 0. | The arrow / points to [8].",
+  "9cf6e51933": "1 jump forward / is *1 more*. | 1 more than 12 / is [13].",
+  "fa935fec36": "I *count on* / from 14. / 18 checks it. | The hidden numbers / are [15], [16], [17].",
+  "3020fdaa51": "Each mark is 1. / I *count on* from 4. | 5, 6. / The arrow / points to [6].",
+  "f8f54bd10e": "1 jump back / is *1 less*. | 1 less than 12 / is [11].",
+  "bb4a9a65e6": "I *count back* / from 20. | 19, 18. / The arrow / points to [18].",
+  "e61f97cf20": "I *count on* / 1 for each mark. | [12], [15], [18].",
+  "a164aa6512": "I *count* from 0. / 9 is 1 less than 10. | Tiny is [false]. / It points to [9].",
+  "42a543691d": "Each mark is 1. / I *count* from 0. | 1, 2, 3. / The arrow / points to [3].",
+  "5224a38351": "I touch each crayon *once*. / The last number is how many. | There are [9] crayons.",
+  "992d9b2722": "Each mark is 1. / I *count on* from 10. | The arrow / points to [11].",
+  "c7ec2cd183": "Each mark is 1. / I *count on* from 10. | 11, 12, 13. / The arrow / points to [13].",
+  "e79e477bf0": "I *count on* / 1 for each mark. | [3], [6], [8].",
+  "e6e20dd1a1": "1 jump forward / is *1 more*. | 1 more than 16 / is [17].",
+  "40c5ea8e87": "*Closer* means / fewer jumps. / 3 jumps to 10, 7 to 20. | 13 is closer / to [10].",
+  "36fee4816e": "Forward is *1 more*. / Back is *1 less*. | 1 more than 14 is [15]. / 1 less than 14 is [13].",
+  "67f1a3e5e1": "15 is the *middle*. / I count on 2. | 16, 17. / Tiny is [false]. / It points to [17].",
+  "2d1d05563c": "1 jump back / is *1 less*. | 1 less than 19 / is [18].",
+  "c4f10f88bc": "2 rows of 5 / *make 10*. / Then I count on. | 11, 12, 13, 14. / There are [14] crayons.",
+  "b94be70451": "I touch each crayon *once*. / The last number is how many. | There are [8] crayons."
+ }
+}
