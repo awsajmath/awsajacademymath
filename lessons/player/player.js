@@ -2215,8 +2215,37 @@
      The current problem's row goes at the TOP of the guide (side, top or bottom; one guide only). A note with no best
      uses its first 3 built tools ("Tools"). A planned tool (not built yet) is a grey "coming soon" chip: a tap shows what
      it will do and a 💬 button to ask for it (the feedback dialog, with the tool and problem filled in). */
+  /* M18 (11 Dec): 16 of the 32 "coming soon" tool names are jobs a built tool already does. Their set-ups are translated here
+     so the chip opens that tool with the problem's numbers (map and checks: handoff/tool-demos/SWAPS.md). A set-up the built
+     tool cannot show (a side over 10 pegs, a 3-rule Venn, "draw the other half") stays a coming-soon chip. */
+  const SWAP = {
+    flashdots: c => c.style === 'fingers' ? { k: 'fingers', n: c.n, flash: c.seconds }
+      : Object.assign({ k: 'dotcards', n: c.n, flash: c.seconds }, c.style ? { layout: { tenframe: 'frame', random: 'scatter' }[c.style] || c.style } : {}, c.parts ? { parts: c.parts } : {}),
+    percentgrid: c => ({ k: 'decimalgrid', grid: 100, shaded: c.shaded }),
+    thousandgrid: c => Object.assign({ k: 'decimalgrid', grid: 1000, shaded: c.shaded }, c.shaded2 != null ? { shaded2: c.shaded2 } : {}),
+    estimateline: c => { const f = +c.from, t = +c.to; if (!(t > f)) return null;
+      const m = c.n === '?' || c.n == null ? (c.at != null ? { at: c.at, show: '?' } : null) : { at: c.n, label: String(c.n) };
+      return Object.assign({ k: 'numberline', from: f, to: t, step: (t - f) / (c.ticks === 'none' ? 2 : 10), labels: 'ends' }, m ? { marks: [m] } : {}); },
+    thermometer: c => Object.assign({ k: 'numberline', from: c.min, to: c.max, step: c.step, marks: [{ at: c.value, show: '?' }] }, c.value2 != null ? { jumps: [[c.value, c.value + c.value2]] } : {}),
+    ratiotable: c => { const P = Array.isArray(c.pairs) ? c.pairs : [], R = Array.isArray(c.rows) ? c.rows : [];
+      if (!P.length || R.length < 2 || !(+P[0][0])) return null; return { k: 'convert', from: R[0], to: R[1], factor: P[0][1] / P[0][0], rows: P.map(p => p[0]) }; },
+    perimeter: c => { const S = (c.sides || []).map(Number); if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || !(Math.min(...S) > 0)) return null;
+      const a = S[0], b = S[1]; return { k: 'geoboard', shapes: [[[0, 0], [a, 0], [a, b], [0, b]]], show: c.show === 'both' ? ['perimeter', 'area'] : ['perimeter'] }; },
+    venn: c => { const R = c.rules || []; if (R.length !== 1 || !Array.isArray(c.items)) return null; return { k: 'sorter', items: c.items, groups: [R[0], 'not ' + R[0]] }; },
+    timeline: c => c.start && c.end ? { k: 'clock', time: c.start, to: c.end } : null,
+    fractionofset: c => +c.total > 0 && +c.total <= 100 && +c.den >= 2 ? { k: 'sharemat', total: +c.total, groups: +c.den, mode: 'share' } : null,
+    nets: c => c.shape ? { k: 'shapes3d', shape: c.shape, show: ['net'] } : null,
+    numrods: c => Array.isArray(c.rods) && !c.trains ? { k: 'cube', towers: c.rods } : null,
+    symmetry: c => c.shape && !c.complete && !c.cells ? { k: 'shapes2d', shape: c.shape, show: ['symmetry'] } : null,
+  };
+  const toolSwap = c => { if (!c || TOOLS[c.k] || !SWAP[c.k]) return c; let o = null; try { o = SWAP[c.k](c); } catch (e) { o = null; }
+    if (!o || !TOOLS[o.k]) return c; if (c.label) o.label = c.label; o.swapped = c.k; return o; };
   const bestParse = el => { let list = [], meta = {}; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
-    try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { } return { list: Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string') : [], meta, src: el.dataset.src || 'best' }; };
+    try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { }
+    list = Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string').map(toolSwap) : [];
+    // a swapped chip that repeats a tool already in the row adds nothing
+    list = list.filter((c, i) => !c.swapped || !list.some((d, j) => j !== i && d.k === c.k && (!d.swapped || j < i)));
+    return { list, meta, src: el.dataset.src || 'best' }; };
   // the button names the TOOL (its catalogue name); a set-up label (cfg.label, e.g. "Lunch things: apple, drink") is only
   // the small line under it (Tim, 27 Nov: a label shown as the tool's name)
   const bestName = (cfg, meta) => { const t = TOOLS[cfg.k]; return t ? t[0] : (meta[cfg.k] && meta[cfg.k].name) || cfg.k; };
@@ -2296,7 +2325,7 @@
     b.onclick = e => { e.stopPropagation(); const N = window.AwsajNav; if (N && N.openSupport) N.openSupport(host, 'np'); };
     (el.querySelector('.gbrow') || el).appendChild(b);
   }
-  Object.assign(window.AwsajPlayer, { bestFill, bestParse });
+  Object.assign(window.AwsajPlayer, { bestFill, bestParse, toolSwap });
   function renderGuide() {
     if (!$('guide').classList.contains('open')) return;
     const link = L.guideUrl ? ` <a href="${L.guideUrl}" target="_blank" rel="noopener">Open the Guide D PDF ↗</a>` : '';
