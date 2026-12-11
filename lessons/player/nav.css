@@ -194,3 +194,6 @@ body.navprint #printBtn{display:none}
 .pp-go{text-align:center}.pp-go>.lu{width:20px;height:20px;vertical-align:-3px;margin-right:6px}
 /* M19: one way in to printing, the Print button at the top. The bar's 2nd printer and the Cards link go (both are in Print) */
 #prtBtn,#npCardsBtn{display:none!important}
+.pm-build{display:flex;align-items:center;gap:10px;width:calc(100% - 34px);margin:6px 0 2px 34px;min-height:56px;box-sizing:border-box;background:#fff;border:2px dashed #1F4E8C;border-radius:12px;padding:7px 12px;color:#1F4E8C;cursor:pointer;text-align:left}
+.pm-build:hover{background:#e7f0fb}.pm-build>.lu{width:22px;height:22px;flex:none}.pm-build>span{flex:1}
+.pm-build b{display:block;font:700 15px Lexend,sans-serif}.pm-build small{display:block;font:12.5px Lexend,sans-serif;color:#555}

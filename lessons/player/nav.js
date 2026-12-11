@@ -242,6 +242,9 @@
       h += row('lesson', 'file-text', 'Student sheet', 'Warm-up, lesson and exit ticket', 'Parts',
         () => `<div class="pm-chips">${ST_SEC.filter(([k]) => stHas(k)).map(([k, , t]) => sw(k, t)).join('')}</div>`);
       h += row('extra', 'plus', 'Extra Practice', 'The problems that did not fit on the sheet', '', null);
+      // the builder (regenbtns.js): a new sheet from this lesson's problem types, each at its own level
+      const RG = window.AwsajRegen;
+      if (RG && RG.list && RG.list.length) h += `<button class="pm-build" data-build="1">${LU('sparkles')}<span><b>Build an Extra Practice sheet</b><small>Pick this lesson's problem types, easier or harder, new numbers</small></span>${LU('chevron-right', 'lu-s')}</button>`;
       h += row('cards', 'hand', 'Cards and manipulatives', 'Answer cards' + (L.visual || L.visualHtml ? ', concrete and visual pages' : ''), 'Choose',
         () => `<div class="pm-chips">${ST_SUP.filter(r => r[4]()).map(([k, , t]) => sw(k, k === 'nowrite' ? 'Answer cards' : 'Concrete and visual pages')).join('')}</div>`);
     }
@@ -269,6 +272,7 @@
     const b = e.target.closest('button'); if (!b) return;
     /* teacher wording presets */ if (b.dataset.twpre) { twPreset(b.dataset.twpre); return renderPrint(); }
     if (b.dataset.x) return closeAll();
+    if (b.dataset.build) { closeAll(); return window.AwsajRegen && window.AwsajRegen.xpBuilder(); }
     if (b.dataset.dd) { ddOpen[b.dataset.dd] = !ddOpen[b.dataset.dd]; return renderPrint(); }
     if (b.dataset.ro) { rowOpen[b.dataset.ro] = !rowOpen[b.dataset.ro]; return renderPrint(); }
     if (b.dataset.l) { twLayout = b.dataset.l; lsSet('twLayout', twLayout); return renderPrint(); }
@@ -861,5 +865,13 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   if (/(^#|&)print\b/.test(location.hash)) setTimeout(() => toggle('print'), 400);
   // lessons/<slug>/#extra (the site's Extra Practice link) opens the lesson at its first Extra Practice slide, in the presentation
   if (/(^#|&)extra\b/.test(location.hash)) setTimeout(() => { const n = nav(); if (XP0 >= 0 && n) n.go(XP0, -1); else if (extraUrl) location.replace(extraUrl); }, 300);
-  Object.assign(window.AwsajNav, { toc: TOC, teacherDoc, teacherParts, openCombined, openContents: () => toggle('toc'), openPrint: () => toggle('print'), printPdf, printWords });
+  // the Extra Practice page's own problems (extra.html) for the builder's "also add" (regenbtns.js): scoped CSS + pages
+  async function extraPages() {
+    if (L.extraHtml) { const X = await loadSheetPages(L.extraHtml);
+      return { css: `<style>${scopeCss(X.css, '.xpold')}\n.xpold .page{break-after:page;page-break-after:always}</style>`, html: `<div class="xpold ${esc(X.bodyClass)}"><div id="xpages" data-level="${esc(X.level)}">${X.pages.map(x => x.outerHTML).join('')}</div></div>` }; }
+    if (extraUrl) { const imgs = await pdfPages(extraUrl);
+      return { css: '<style>.xpold .imgpage{width:210mm;height:297mm;break-after:page}.xpold .imgpage img{width:100%;height:100%;object-fit:contain}</style>', html: `<div class="xpold">${imgs.map(src => `<div class="imgpage"><img src="${src}" alt=""></div>`).join('')}</div>` }; }
+    return null;
+  }
+  Object.assign(window.AwsajNav, { extraPages, extraUrl, toc: TOC, teacherDoc, teacherParts, openCombined, openContents: () => toggle('toc'), openPrint: () => toggle('print'), printPdf, printWords });
 })();
