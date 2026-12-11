@@ -3,6 +3,8 @@
 Branch `claude/project-thread-8q0x1t` (on top of L3). Merged origin/main 85a511873a. 41 G1 and G3 lesson files
 conflicted (L3 re-renders). They take main's copy, then render_site.py and render_group.py re-render them.
 lessons/index.json is restored. 2 guide3 files conflicted: they keep main's "fourths" and L3's "jump".
+Then merged origin/main 2eb2336784 (M4, S11). That merge was clean. After it, regen_test, check_guide3, escape_scan,
+wp_audit, publish.py --check, guide_tabs 693/0, menus 110/0 and regen_buttons 222/0 pass again.
 
 ## What changed
 - **Story frames with number ranges** (Tim's decision 1). The engine fills the names, the numbers, the answer, the bar,
