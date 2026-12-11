@@ -361,9 +361,10 @@
     }
     if (!near(valOf(X, rowU(X, 0)), R) || steps.length < 2) return null;
     const last = `Now we have ${parts(X, 0, sp)}.<br>So ${F(S0.aU)} ${add ? '+' : '−'} ${F(S0.bU)} = ${SP('a', F(rowU(X, 0)))}.`;
-    if (steps.length + 1 <= 6) steps.push({ say: last, run: () => {} });
+    // the answer gets its own step (one idea a step), even when that makes 7
+    if (steps.length + 1 <= 7) steps.push({ say: last, run: () => {} });
     else { const L = steps[steps.length - 1]; L.say += '<br>' + last; }
-    if (steps.length > 6) return null;
+    if (steps.length > 7) return null;
     const eq = done => `${TK.EQ.g(F(S0.aU))}${TK.EQ.op(S0.op)}${TK.EQ.g(F(S0.bU))}<span class="eq-op">=</span>${TK.EQ.a(F(rowU(X, 0)), done)}`;
     return { eq, steps };
   }

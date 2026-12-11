@@ -138,8 +138,8 @@
     return st;
   }
   function leftWhy(r) {
-    return r === 0 ? 'No counters are left.' : r <= 5 ? `Count what is left: ${upto(1, r, true)}.` : r < 10 ? `5 and ${r - 5} make ${SP('a', r)}. ${SP('a', r)} are left.`
-      : r === 10 ? `One full frame is left. That is ${SP('a', 10)}.` : r === 20 ? `Both frames are full: ${SP('a', 20)} are left.` : `10 and ${r - 10} make ${SP('a', r)}. ${SP('a', r)} are left.`;
+    return r === 0 ? 'No counters are left.' : r <= 5 ? `Count what is left: ${upto(1, r, true)}.` : r < 10 ? `5 and ${r - 5} are left. That is ${SP('a', r)}.`
+      : r === 10 ? `One full frame is left. That is ${SP('a', 10)}.` : r === 20 ? `Both frames are full: ${SP('a', 20)} are left.` : `10 and ${r - 10} are left. That is ${SP('a', r)}.`;
   }
   function subSteps(Q, S0) {
     const { a, b, r } = Q, so = soSum(Q, '−'), st = [];
