@@ -50,7 +50,7 @@
     wand: 'paintbrush', spark: 'scan-eye', eye: 'eye', hide: 'eye-off', undo: 'undo-2', redo: 'redo-2', tidy: 'shrink', tools: 'toolbox', chat: 'message-square',
     plus: 'plus', notes: 'notepad-text', big: 'maximize-2', small: 'minimize-2', fs: 'maximize', book: 'book-open', two: 'columns-2',
     reset: 'rotate-ccw', layout: 'layout-dashboard', trash: 'trash-2', float: 'square-arrow-out-up-right', dockin: 'square-arrow-down-left',
-    out: 'arrow-up-right', path: 'house', ptop: 'panel-top', pbottom: 'panel-bottom', pleft: 'panel-left', pright: 'panel-right', rot: 'rotate-cw', zin: 'zoom-in', zout: 'zoom-out', focus: 'focus', page: 'file', slide: 'maximize',
+    out: 'arrow-up-right', path: 'house', ptop: 'panel-top', pbottom: 'panel-bottom', pleft: 'panel-left', pright: 'panel-right', rot: 'rotate-cw', board: 'square-pen', zin: 'zoom-in', zout: 'zoom-out', focus: 'focus', page: 'file', slide: 'maximize',
     base: 'boxes', bars: 'rows-3', line: 'move-horizontal', grid: 'grid-3x3', clock: 'clock', coin: 'coins', shape: 'shapes', dots: 'grip', ruler: 'ruler'
   };
   const ic = n => `<svg class="ap-ic" data-lu="${ICP[n] || 'toolbox'}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${window.AwsajIcons ? window.AwsajIcons.inner(ICP[n] || 'toolbox') : ''}</svg>`;
@@ -1431,6 +1431,8 @@
       const html = rb('point', 'Pointer: stop drawing (Esc)', m === 'point', 'data-rk="point"') +
         rb('pen', 'Pen (P). Tap again for its colours, size, eraser and clear', penOn, `data-rk="pen" aria-expanded="${flyOpen === 'pen'}"`, ic('pen') + dot(pc)) +
         (MG ? rb('wand', 'Magic pen: tap part of a picture, a number, a box or a word to color it in (M). Tap again for its colours, size, eraser and clear', mgOn, `data-rk="color" aria-expanded="${flyOpen === 'magic'}"`, ic('wand') + dot(mc)) : '') +
+        // the Board (M21, Tim 11 Dec): a blank whiteboard over the stage, same pens (board.js)
+        (window.AwsajBoard ? rb('board', 'Board: a blank whiteboard to draw on (paper, pages), same pens', window.AwsajBoard.isOpen(), 'data-pa="board"') : '') +
         '<hr>' + rb('zin', 'Zoom in (Ctrl + wheel, two fingers)', false, 'data-pa="zin"') + rb('zout', 'Zoom out', false, 'data-pa="zout"') +
         `<button class="ap-ib ap-rb${focusedNow() ? ' on' : ''}" type="button" data-pa="focus" aria-pressed="${focusedNow()}" ${view === 'slides' && !slideCells() ? 'disabled' : ''} title="Focus: zoom to the problem; again: the whole slide or page" aria-label="Focus">${ic('focus')}</button>` +
         '<hr>' + rb('undo', 'Undo (Ctrl+Z)', false, 'data-pa="undo"') + rb('redo', 'Redo (Ctrl+Y)', false, 'data-pa="redo"') +
@@ -1444,6 +1446,7 @@
       if (flyOpen && fl && cb) { const r = cb.getBoundingClientRect(); fl.style.top = Math.max(HDR + 4, Math.min(innerHeight - BAR - fl.offsetHeight - 4, r.top - 8)) + 'px'; }
       penPop.classList.add('on');
     }
+    A.railRender = () => penPopRender();          // board.js: its rail button shows once it has loaded, and its on state
     // a tap outside the open flyout closes it
     addEventListener('pointerdown', e => { if (flyOpen && !e.target.closest('#apPen')) { flyOpen = null; penPopRender(); } }, true);
     function slSync() {
@@ -1477,6 +1480,7 @@
       }
       else if (k === 'zin' || k === 'zout') zoomHere(k === 'zin' ? 1.25 : 0.8);
       else if (k === 'focus') toggleFocus();
+      else if (k === 'board') { if (window.AwsajBoard) window.AwsajBoard.toggle(); }
       else if (k === 'fs') { if (window.AwsajFullLink) window.AwsajFullLink.open(); else { const f = $('#fs'); if (f) f.click(); } }
       if (rk) {
         const r = rk.dataset.rk, m = curInk();
