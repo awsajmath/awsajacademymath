@@ -34,14 +34,14 @@
    "answer": "18 and 19",
    "answer_full": "18 and 19",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 328 72\" width=\"328\" height=\"72\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"36.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">16</text><rect x=\"68\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"100.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">17</text><rect x=\"132\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"196\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"260\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"292.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">20</text></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we fill in the track.",
     "say": "“Read it yourself. Say each number.”",
     "ell": "Read the numbers aloud.",
     "tier2": "Allow a number track.",
     "if_stuck": "Reteach the prerequisite: count to 20 on a number track, finger on each box, then count back from 20."
-   },
-   "inline_answer": true
+   }
   },
   {
    "id": "K_Count_within_20-exit-2",
