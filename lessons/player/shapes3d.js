@@ -324,7 +324,7 @@
         if (x.dashBack && !now) g += `<path d="${x.dashBack}" fill="none" stroke="${col}" stroke-width="9" stroke-dasharray="14 11"/>`; }
       tags += tag(x.at[0], x.at[1] + 12, String(i + 1), v.final ? 'res' : now ? 'now' : 'done', 34); });
     // the running count, big, beside the shape
-    const run = `<text class="ps-run" x="${pr.W + 30}" y="${pr.H / 2 + 50}" font-size="140" font-weight="700" fill="${v.final ? C.res : C.nowText}">= ${n}</text>`;
+    const run = `<text class="ps-run" x="${pr.W + 30}" y="${pr.H / 2 + 50}" font-size="140" font-weight="700" fill="${C.given}">= ${n}</text>`;
     const Wt = pr.W + 60 + (String(n).length + 2) * 84;
     return `<svg class="ps-svg ps-shape" viewBox="0 0 ${Wt} ${pr.H}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${sg.nm}: count the ${sg.W}" font-family="Lexend, Andika, sans-serif">${g}${tags}${run}</svg>`;
   }
