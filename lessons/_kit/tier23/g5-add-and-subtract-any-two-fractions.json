@@ -1,0 +1,30 @@
+{
+ "slug": "g5-add-and-subtract-any-two-fractions",
+ "lines": {
+  "a48ef3608f": "Give the fact: 8 × 5 = 40 is written. Student adds 8 × 2.",
+  "724b102bec": "Smaller: simplify 2 fourths first (1 half). Then 8 twelfths.",
+  "ebab24dcb3": "Smaller: round 72 to the nearest 10 first. Then 4,672 to the nearest 100.",
+  "765b511d12": "Smaller: 48 ÷ 4 first (12). Then 1,248 ÷ 4.",
+  "d0cb0c3e70": "Pattern first: count in 4s to 12, then in 6s to 12. Ask, which number is in both?",
+  "3ac10dccbf": "Smaller: 1 third = ? sixths first (2). Then twelfths.",
+  "218e03e3bc": "Give the first step: 1 fourth = 2 eighths is written. Student adds the numerators.",
+  "7cc29b0bfa": "Prerequisite first: 1 fourth = 3 twelfths alone. Then 1 sixth = 2 twelfths, then add.",
+  "b107d25439": "Give the first step: 1 third = 4 twelfths and 1 fourth = 3 twelfths are written. Student adds.",
+  "a32b988f5c": "Give the first step: 3 twelfths + 10 twelfths is written. Student adds, then makes a mixed number.",
+  "3a29dbaf10": "Give the first step: 20 is the common multiple. Student changes 3 fourths, then 2 fifths.",
+  "c00690d668": "Give the first step: 2 thirds = 10 fifteenths is written. Student changes 1 fifth and adds.",
+  "a7edda2fe9": "Give the first step: 10 twelfths − 3 twelfths is written. Student subtracts the numerators.",
+  "50846b6bf5": "Prerequisite first: 1 fourth + 1 fourth = 2 fourths, not 2 eighths. Then check Tiny.",
+  "a5703ebafd": "Fewer: do Ron's way only (13 twelfths). Then show Eva's answer and ask, equal?",
+  "f321633933": "Smaller: 1 half + 1 fourth first (fourths). Then 1 half + 1 third in sixths.",
+  "af3b1e55db": "Give the first step: 12 is the common multiple. Student changes both fractions.",
+  "0572077fee": "Give the first step: 1 fourth = 3 twelfths is written. Student changes 5 sixths and adds.",
+  "cd219b2983": "Give the first step: 16 twentieths + 25 twentieths is written. Student adds, then makes a mixed number.",
+  "b2c752e963": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4a003b5a6a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ebb43f582c": "Choice of 2: 2 sevenths or 7 tenths? Give 1 half = 5 tenths first.",
+  "99edb60c33": "Give the first step: 21 twenty-fourths − 16 twenty-fourths is written. Student subtracts.",
+  "c6aa72424b": "Give the first step: 1 fifth = 4 twentieths and 3 fourths = 15 twentieths are written. Student adds.",
+  "335c5bf360": "Fewer: do step 1 only, 5 sixths − 1 fourth = 7 twelfths. Then add 4 twelfths."
+ }
+}

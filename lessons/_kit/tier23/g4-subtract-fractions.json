@@ -1,0 +1,31 @@
+{
+ "slug": "g4-subtract-fractions",
+ "lines": {
+  "cfad7c0b2c": "Give the fact: 10 × 6 = 60 is written. Student takes away 1 six.",
+  "43145dd2bb": "Smaller: round 86 to the nearest 10 first (90). Then 2,486.",
+  "32b3f3e922": "Act it out: shade 3 fifths and 4 fifths on 2 equal strips. Ask, which is greater?",
+  "3cff0017ea": "Smaller: 106 − 45 first (one exchange). Then 506 − 245.",
+  "5a09a7611d": "Give the fact: 7 − 3 = 4 is written. Student says it in tenths.",
+  "b2ab52322a": "Smaller: 1 fourth = ? eighths first (2). Then 3 fourths.",
+  "0de9cd7d43": "Pattern first: count in 5s to 15 on fingers. Ask, how many fives?",
+  "ed1d091fa6": "Smaller: 1 fourth = ? eighths first (2). Then 3 fourths.",
+  "c754dbc288": "Prerequisite first: show 1 fourth = 2 eighths on bars. Then 3 fourths = 6 eighths.",
+  "17dd81cb18": "Give the first step: 3 fourths = 6 eighths is written. Student does 6 eighths − 3 eighths.",
+  "0236889c20": "Give the first step: 1 fifth = 3 fifteenths is written. Student subtracts the numerators.",
+  "1ffed387d2": "Give the first step: 1 fifth = 2 tenths is written. Student does 7 − 2 tenths.",
+  "566333606a": "Give the first step: 1 third = 2 sixths is written. Student does 5 − 2 sixths.",
+  "86b0aa9977": "Give the first step: 1 fourth = 2 eighths is written. Student does 7 − 2 eighths.",
+  "4aac44f0af": "Prerequisite first: 1 third = 4 twelfths. Then 2 thirds = 8 twelfths, then subtract.",
+  "09fbb3fcf1": "Give the first step: 1 half = 3 sixths is written. Student does 5 sixths − 3 sixths, then says yes or no.",
+  "459b37d758": "Give the first step: 2 thirds = 4 sixths is written. Student subtracts the numerators.",
+  "a9bfee68fb": "Give the first step: 3 fourths = 6 eighths is written. Student subtracts the numerators.",
+  "1383cb81ee": "Give the first step: 2 fifths = 4 tenths is written. Student subtracts the numerators.",
+  "5e45725d90": "Prerequisite first: 1 fifth = 4 twentieths. Then 4 fifths = 16 twentieths, then subtract.",
+  "00f0299eca": "Give the first step: 5 sevenths = 15 twenty-firsts is written. Student finds 15 − 4.",
+  "61ca0a616c": "Give the first step: 2 thirds = 6 ninths is written. Student finds the difference.",
+  "ef87b4218e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e7f95b1780": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3fca56df68": "Fewer: do 2 of the 4 cards. Give 1 half = 4 eighths and 1 fourth = 2 eighths first.",
+  "4d41f41aa5": "Give the first step: 3 fourths = 9 twelfths is written. Student finds 9 − ? = 5."
+ }
+}

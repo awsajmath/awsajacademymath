@@ -1,0 +1,30 @@
+{
+ "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+ "scripts": {
+  "5bea40853c": "8 × 9 is / 8 *groups* of 9. / 8 × 10 = 80. | 80 − 8 = [72]. / 8 × 9 = [72].",
+  "65dbe07eb9": "I cut each half / into *2 equal parts*. | 1 half is / [2] fourths.",
+  "fffcf4e32f": "I *exchange* 10 ones / for 1 ten. | 6 + 8 = 14. / 5 + 7 + 1 = 13. / 456 + 278 = [734].",
+  "b57098e305": "I count on / to the *next hour* first. | 3:35 to 4:00 is 25. / 25 + 10 = [35]. / It is [35] minutes.",
+  "167adfd647": "I *count on* / from 35 to 90. | 5 + 50 = [55]. / 90 − 35 = [55].",
+  "38a9d1c6bf": "I add the *tens*. / The 5 ones stay. | 4 tens + 3 tens / = [7] tens. / 45 + 30 = [75].",
+  "e6aa3c5598": "A *right angle* / is a square corner. / It is 90°. | [B] is / a right angle.",
+  "770b5dce31": "The parts *add* / to make the whole angle. | Missing part = / whole − [part we know].",
+  "3e80155937": "The parts *add* / to make the whole angle. | 30° + 45° = [75°]. / The whole is [75°].",
+  "222da6cb3a": "A right angle is *90°*. / I subtract the part. | 90° − 60° = [30°].",
+  "64607e7947": "Whole − part / = *missing part*. | 120° − 85° = [35°]. / 85° + 35° = 120°.",
+  "7010285650": "The parts *add* / to make the whole angle. | 50° + 40° = [90°]. / It is a [right angle].",
+  "8d432f5ca0": "A right angle is *90°*. / I subtract the part. | 90° − 25° = [65°].",
+  "5bbbae1e2a": "Whole − part / = *missing part*. | 140° − 70° = [70°].",
+  "1c3ee19cc4": "The ? is a *part*. / I subtract from the whole. | 90° − 35° = [55°]. / Tiny is [wrong]. I circle [No].",
+  "22653870e2": "The parts *add* / to make the whole angle. | 20° + 60° = [80°].",
+  "f1f6e48851": "A right angle is *90°*. / I subtract the part. | 90° − 40° = [50°].",
+  "3709f48673": "The parts *add* / to make the whole angle. | 35° + 55° = [90°].",
+  "c37eb60467": "Whole − part / = *missing part*. | 150° − 90° = [60°].",
+  "8c781fea1b": "Whole − part / = *missing part*. | 110° − 45° = [65°].",
+  "c3505bf0cf": "I add the parts / I know. / Then I *subtract* from 90°. | 25° + 40° = [65°]. / 90° − 65° = [25°].",
+  "6d28070093": "The parts *add* / to make the whole angle. | 45° + 25° = [70°].",
+  "94f6e68a70": "A right angle is *90°*. / I subtract the part. | 90° − 30° = [60°].",
+  "26b82b6e30": "3 parts *add* / to make the whole angle. | 30° + 30° + 30° / = [90°].",
+  "b986d040cb": "More turn means *add*. | 35° + 40° = [75°]. / The fan turns [75°]."
+ }
+}

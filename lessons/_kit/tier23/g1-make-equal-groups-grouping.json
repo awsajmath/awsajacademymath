@@ -1,0 +1,32 @@
+{
+ "slug": "g1-make-equal-groups-grouping",
+ "lines": {
+  "b7176532cc": "Prerequisite first: 8 + 2 = 10. Then 10 + 6, then say 8 + 8 = 16.",
+  "b4bc8d52db": "Say it first: count 5, 10, 15 together on hands. Student says the next two.",
+  "acca0cd7e6": "Smaller: 1 ten and 6 ones first (16). Then 3 tens and 6 ones.",
+  "f4e546ebc5": "Prerequisite first: 4 − 2 = 2. Then say it as tens: 4 tens take away 2 tens.",
+  "ba6097c976": "Point: student touches and counts each plate aloud: 3, 2, 3. Then yes or no.",
+  "ff18c2019e": "Say it first: 2, 4 together. Student says 6, then the next one.",
+  "5eb550f085": "Point: student touches each ring and counts: 1, 2, 3.",
+  "f43c377769": "Smaller: 6 counters in groups of 3 first (2 groups). Then 15.",
+  "29763126a2": "Smaller: 4 apples, 2 on each plate first (2 plates). Then 10.",
+  "352eed1512": "Prerequisite first: count in 10s to 30 on fingers. Then count the jumps.",
+  "783bd0a36b": "Smaller: 6 counters in groups of 3 first. Then 15.",
+  "0c9fb033f4": "Smaller: 10 counters in groups of 5 first. Then 20.",
+  "6a4c0f80d5": "Prerequisite first: count in 5s to 30 together. Then count the jumps.",
+  "2bb6bf7c44": "Fewer: try groups of 5 only: 5, 10 ... 40. Ask, is Sam right?",
+  "78c7ea687b": "Smaller: 6 counters in groups of 2 first. Then 12.",
+  "9c3888d8fb": "Point: student touches each ring and counts: 1, 2, 3.",
+  "dc51159559": "Smaller: jump in 2s to 10 first (5 jumps). Then to 20.",
+  "6e989ec7ea": "Prerequisite first: count in 10s to 50 on fingers. Then ask, how many 10s?",
+  "dc71f222a1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "50c9a762fd": "Smaller: 9 counters in groups of 3 first. Then 18.",
+  "d7caa74a64": "Smaller: 8 pencils, 2 in each pot first (4 pots). Then 24.",
+  "da4ecc9cb6": "Choice of 2: show only a) 5 and b) 7. Count in 5s to 35 first.",
+  "271e42adc4": "Give the first step: 10 + 10 = 20 cubes is written. Student makes towers of 5.",
+  "71e419bbe6": "Smaller: 8 in groups of 4 first (2 groups). Then 20.",
+  "379d31ee7f": "Smaller: 4 apples, 2 on each plate first (2 plates). Then 10.",
+  "a215ae01ef": "Smaller: 8 pencils, 2 in each pot first (4 pots). Then 24.",
+  "c0152fcd41": "Choice of 2: show only a) 5 and b) 7. Count in 5s to 35 first."
+ }
+}

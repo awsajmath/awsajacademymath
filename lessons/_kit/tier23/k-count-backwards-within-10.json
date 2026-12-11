@@ -1,0 +1,32 @@
+{
+ "slug": "k-count-backwards-within-10",
+ "lines": {
+  "c77e22f3e7": "Smaller: count 5 counters first, then 8. Touch each once.",
+  "bc3d3ff760": "Choice of 2: show only the triangle and a circle. Ask, which has 3 sides?",
+  "d48dbaeb7c": "Prerequisite first: say 5, 10 together. Then 5, 10, 15 and the next.",
+  "29e4c93e2a": "Smaller: 3 and 1 more first, then 3 and 2 more.",
+  "e851d3df08": "Smaller: after 3 first, then after 8.",
+  "b796fb6cef": "Smaller: count 3 cubes first, then all 6.",
+  "618319df12": "Choice of 2: 4 or 6. Say 1, 2, 3 first.",
+  "0438488b4d": "Smaller: count back from 3 to 0 first. Then from 5.",
+  "20a30f1449": "Smaller: count back from 3 first: 3, 2, 1. Then from 5.",
+  "4bf3554346": "Prerequisite first: before 3 first. Then before 7.",
+  "01a25cc7db": "Say it first: none left is 0. Then 3, 2, 1, 0.",
+  "0db522d96a": "Give the first step: say 8, 7, 6, 5 together. Student says the next number.",
+  "b8664aa042": "Smaller: 10, 9, 8, 7 only first. Then on to 5.",
+  "1ddbb0ba3b": "Partly done: 4 is written. Student counts the next 2 frames.",
+  "7d12eef1fd": "Pair it: say 6, 5, 4, 3 together first. Then read Tiny's track. Ask, what is missing?",
+  "75e0cdf535": "Partly done: 4, 3 are said together. Student says 2, 1.",
+  "474a821493": "Smaller: count back from 4 first. Then from 7.",
+  "93fd4c2896": "Give the first step: say 6, 5, 4 together. Student finishes 3, 2.",
+  "b143bc94c4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "619b396ae3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4e11bdbd51": "Smaller: 3, 2, 1 first. Then fill the track from 5.",
+  "f432d1cb26": "Choice of 2: 3 or 5. Ask, which is 1 step back from 4?",
+  "da580429d5": "Partly done: 9, 8, 7 is filled. Student writes 5 and 4.",
+  "7b146bfe7a": "Choice of 2: 8 or 10. Ask, which is 1 less than 9?",
+  "630beb5a4f": "Smaller: count back from 4 first. Then from 7.",
+  "85cf9db0f3": "Prerequisite first: say 2, 1, 0 together. Then ask, is Tiny right?",
+  "831cb6815a": "Fewer: fill 10 to 5 only first. Then 5 to 0."
+ }
+}

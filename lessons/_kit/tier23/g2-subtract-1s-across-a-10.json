@@ -1,0 +1,28 @@
+{
+ "slug": "g2-subtract-1s-across-a-10",
+ "lines": {
+  "0992c41c6c": "Prerequisite first: bonds to 10 with 9 and 1, 8 and 2. Then 7 and 3.",
+  "31f7c7253a": "Prerequisite first: 6 − 4 = 2. Then 76 − 4.",
+  "cba96fc736": "Smaller: 52 = 50 + ? first. Then 520 = 500 + ?",
+  "2f823431ee": "Prerequisite first: 5 − 2 = 3. Then say it as tens: 5 tens − 2 tens.",
+  "4fd3e4cd87": "Smaller: 16 − ? = 10 first. Then 36 − ? = 30.",
+  "db22681506": "Smaller: 5 = 3 + ? first. Then 8 = 5 + ?",
+  "826200932e": "Prerequisite first: 10 − 3 = 7. Then 50 − 3.",
+  "0e592f9eb9": "Prerequisite first: 45 − 5 = 40. Then say 8 is 5 and 3.",
+  "9821128002": "Give the split: 5 is 2 and 3 is written. Student does 32 − 2, then 30 − 3.",
+  "fc04b8021b": "Give the split: 8 is 5 and 3 is written. Student does 245 − 5 first.",
+  "2f0e2f2595": "Give the split: 7 is 3 and 4 is written. Student does 43 − 3 first.",
+  "28e9319140": "Give the split: 5 is 1 and 4 is written. Student does 341 − 1 first.",
+  "5380a83c61": "Fewer: show only a) 95 − 8 and c) 238 − 7. Ask, are there enough ones?",
+  "5c3a0c190f": "Give the first step: 63 − 3 = 60 is written. Student jumps back 2.",
+  "113808e28a": "Give the split: 9 is 6 and 3 is written. Student does 526 − 6 first.",
+  "76707ed898": "Fewer: do the pen only, 72 − 5. Give the split: 5 is 2 and 3.",
+  "81be7b2829": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f2249328e9": "Give the split: 6 is 4 and 2 is written. Student does 24 − 4 first.",
+  "0e23610594": "Give the split: 4 is 1 and 3 is written. Student does 371 − 1 first.",
+  "ca8671cfa0": "Choice of 2: show only b) 247 and a) 253. Give the split: 7 is 4 and 3.",
+  "a4a7b4bed6": "Give the split: 8 is 5 and 3 is written. Student does 95 − 5, then 90 − 3.",
+  "bd16601692": "Prerequisite first: point to the ones digit, 1. Ask, can I take 3 ones from 1?",
+  "754ed69499": "Fewer: check 238 − 7 only. Give the fact: 8 − 7 = 1."
+ }
+}

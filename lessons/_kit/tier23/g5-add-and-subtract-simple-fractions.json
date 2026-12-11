@@ -1,0 +1,30 @@
+{
+ "slug": "g5-add-and-subtract-simple-fractions",
+ "lines": {
+  "9f6646ea45": "Give the fact: 10 × 8 = 80 is written. Student takes away 1 eight.",
+  "45df6fac9e": "Give the first step: 5 + 3 = 8 is written. Student does 8 × 2.",
+  "db977514fa": "Act it out: walk a finger across, then up, to C. Say the across number first.",
+  "d9c418f784": "Smaller: 500 − 368 first. Then 7,500 − 2,368.",
+  "9c03964a97": "Say it first: 7 apples − 4 apples = 3 apples. Then 7 ninths − 4 ninths.",
+  "254c59445a": "Smaller: 1 fourth = ? eighths first (2). Then twelfths.",
+  "7b1b3fcf6f": "Pattern first: count in 4s on fingers to 12. Ask, did we say 12?",
+  "e382a00f09": "Give the first step: 1 fourth = 3 twelfths is written. Student subtracts, then simplifies.",
+  "d376308175": "Give the first step: 1 fifth = 2 tenths is written. Student adds the numerators.",
+  "85a9ad62bc": "Give the first step: 7 twelfths − 3 twelfths is written. Student subtracts, then simplifies.",
+  "e0397ffd9c": "Give the first step: 7 twelfths + 3 twelfths is written. Student adds, then divides by 2.",
+  "5adaef8c8c": "Prerequisite first: 1 third = 2 sixths alone. Then add 1 sixth.",
+  "1b9bd72972": "Give the first step: 1 fourth = 2 eighths is written. Student subtracts the numerators.",
+  "8441adc18c": "Give the first step: 3 eighths = 9 twenty-fourths is written. Student finds 9 + ? = 13.",
+  "fa0ddb493a": "Prerequisite first: 1 fifth + 1 fifth = 2 fifths, not 2 tenths. Then check Tiny.",
+  "5d6b8c0250": "Act it out: fold a strip in half, then in fourths. Show 1 half = 2 fourths, then add 1 fourth.",
+  "d7507178bf": "Give the first step: 3 fourths = 6 eighths is written. Student subtracts 1 eighth.",
+  "b1c5cbfe1d": "Give the first step: 5 sixths − 2 sixths is written. Student subtracts, then simplifies.",
+  "57bff17395": "Fewer: do 1 half − 3 sixteenths only (5 sixteenths). Then take away 4 sixteenths.",
+  "2df5fee0df": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f9e0e95468": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "785afac73d": "Give the first step: 1 third = 3 ninths is written. Student adds the numerators.",
+  "c6407039bb": "Give the first step: 1 fifth = 2 tenths is written. Student subtracts, then simplifies.",
+  "83a4108a3b": "Give the first step: 3 fourths = 6 eighths is written. Student takes away 3 eighths.",
+  "c03b074d3f": "Give the first step: 2 fifths = 4 tenths is written. Student finds 9 tenths − 4 tenths."
+ }
+}

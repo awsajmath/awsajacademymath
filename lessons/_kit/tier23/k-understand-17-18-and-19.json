@@ -1,0 +1,32 @@
+{
+ "slug": "k-understand-17-18-and-19",
+ "lines": {
+  "93ba17ca3b": "Smaller: count 4 apples first, then all 8. Say the last number.",
+  "14842fd905": "Smaller: count the sides of a square first. Then the triangle.",
+  "43472dea94": "Act it out: hold a book and an apple. Ask, which hand goes down?",
+  "e22b8d7370": "Pattern first: 3 take away 1, 4 take away 1. Then 6 take away 1.",
+  "b3a119f554": "Prerequisite first: 11 is 1 ten and 1 one. Then 1 ten and 6 ones.",
+  "304a22d162": "Choice of 2: show a full frame and a frame with 1 gap. Ask, which is full?",
+  "6f08bc93ab": "Smaller: 0, 1, 2, ? first. Then 10, 11, 12, ?",
+  "df364bf55d": "Say it first: echo ten, ones and empty while you point to each.",
+  "fe62bb228a": "Prerequisite first: 11 is 1 ten and 1 one. Then 17.",
+  "2c92a25c05": "Give the first step: the full frame is 10 is said. Student counts on 11 to 18.",
+  "a397774764": "Give the first step: 1 ten is written. Student counts the yellow only.",
+  "9a0188dc45": "Pair it: 10 + 1 = 11, then 10 + 7.",
+  "fe35a4064d": "Give the first step: 10 red is said. Student counts on 11 to 18.",
+  "7491802b4a": "Choice of 2: 18 or 19? Count the empty space first.",
+  "ffcc2d2cf2": "Smaller: 1 to 9 with 8 missing first. Then 11 to 19.",
+  "23010e24b5": "Prerequisite first: 11 is 1 ten and 1 one. Then 18.",
+  "2d383d9053": "Prerequisite first: 11 is 1 ten and 1 one. Then 19.",
+  "e8aea52e1a": "Prerequisite first: 11 is 1 ten and 1 one. Then 17.",
+  "f48ea9b83b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "62675d845d": "Give the first step: the full frame is 10 is said. Student counts on to 17.",
+  "8335014f07": "Smaller: a frame with 8 first (2 empty). Then 9.",
+  "4c7f5ea267": "Pair it: 10 + 1 = 11, then 10 + 9.",
+  "c227cf8f82": "Choice of 2: show only 17 and 71. Ask, which is 1 ten and 7 ones?",
+  "3e41233cfc": "Choice of 2: 18 or 108? Lay card 8 over the 0 of 10 first.",
+  "9e024642aa": "Prerequisite first: 11 is 1 ten and 1 one. Then 18.",
+  "9e89a14c46": "Pair it: 10 and 1 make 11, then 10 and 9.",
+  "c6b852c3ee": "Partly done: the first frame is filled. Student draws 8 ones only."
+ }
+}

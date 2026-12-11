@@ -1,0 +1,32 @@
+{
+ "slug": "k-the-number-line",
+ "scripts": {
+  "9d2652ae1d": "The *last number* / tells how many. | 5, then 6, 7, 8, 9. / There are [9] counters.",
+  "fcd99ca851": "A circle is *round*. / It has no corners. | The circle is / [in the middle].",
+  "37c1bb1bf2": "*Count back*: / each number is 1 less. | 5, 4, 3, [2].",
+  "286e175bc0": "*Add* makes it more. / Start at 4, count on 2. | 5, 6. / 4 + 2 = [6].",
+  "485b6f9299": "The numbers go up / *1 each time*. | 0, 1, 2, [3].",
+  "961eb65afb": "1 more is / the *next number*. | 1 more than 8 / is [9].",
+  "b4f12f392b": "1 less is / the *number before*. | 1 less than 3 / is [2].",
+  "c96abfee6f": "Each number / sits on a mark. / Count the *jumps*, not the numbers. | I start at 2. / I count [3] jumps. / I land on 5.",
+  "d5a0a5c4f4": "The numbers are / *in order* / on the marks. | 0, 1, 2, 3, 4, 5, 6. / I circle [6].",
+  "f3f58d5ccf": "1 more is / 1 jump *right*. | 1 more than 6 / is [7].",
+  "8a23f2413f": "I count / when I *land*. | 7, 6, 5. / From 8 to 5 / is [3] jumps.",
+  "d5bb7a3dee": "I *count on* / from 5. | 6, 7, 8. / This mark is [8].",
+  "d2496b8628": "The numbers go up / *1 each mark*. | After 6 comes / [7], [8], [9], [10].",
+  "e876f7a63e": "1 less is / 1 jump *back*. | 1 less than 5 / is [4].",
+  "bbfc9949a8": "I count the *marks* / from 0. | The arrow is on [5]. / It is [True].",
+  "7b1d827ddf": "2 is / 2 *marks* from 0. | 0, 1, [2].",
+  "907d47ecc4": "7 is / 7 *marks* from 0. | I circle [7].",
+  "656073b4d5": "4 is / 4 *marks* from 0. | I circle [4].",
+  "90798afd82": "9 is / 9 *marks* from 0. | I circle [9].",
+  "bd20b38954": "*Greater* numbers / are further along. | [9] or [10] / is greater than 8.",
+  "8cacc415b3": "*1 more* / each mark. | 0, 1, 2, / [3], [4], [5].",
+  "aa290eeda0": "The line starts at 2. / Still *1 more* each mark. | 2, 3, / [4], [5], [6].",
+  "e71fd2444a": "I count / when I *land*. | 2, 3, 4, 5. / From 1 to 5 / is [4] jumps.",
+  "90869561b9": "I count / when I *land*. | 7, 6, 5, 4, 3, 2. / 8 to 2 is [6] jumps. / It is [True].",
+  "d86b058ed7": "I count / when I *land*. | 4, 5, 6. / From 3 to 6 / is [3] jumps.",
+  "85ab5a44d7": "1 more is / 1 jump *right*. | 1 more than 9 / is [10].",
+  "024c81fd8b": "The *greatest* number / is furthest along. | [9] is the greatest."
+ }
+}

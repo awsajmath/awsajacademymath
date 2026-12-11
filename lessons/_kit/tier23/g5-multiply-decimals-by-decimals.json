@@ -1,0 +1,25 @@
+{
+ "slug": "g5-multiply-decimals-by-decimals",
+ "lines": {
+  "2b961f2022": "Give the fact: 5 × 7 = 35 is written. Student adds 1 more 7.",
+  "3ba5c9775f": "Prerequisite first: write 0.8 as 0.80. Then compare 80 hundredths and 75 hundredths.",
+  "cdf4670e54": "Smaller: 345 × 6 = 2,070 first. Then 2,345 × 6.",
+  "fa0c1ea295": "Smaller: a 4 m by 3 m rectangle first. Then 8 m by 6 m.",
+  "f026ab93f3": "Pattern first: 3 × 2 = 6, 3 × 3 = 9. Then 3 × 4.",
+  "ccd377ded9": "Prerequisite first: 5 hundredths = 0.05. Then 12 hundredths.",
+  "3a13f7931b": "Give the fact: 3 × 4 = 12 is written. Student says 12 tenths as a decimal.",
+  "e714dea05c": "Prerequisite first: point to 1 column (1 tenth), then 1 small square (1 hundredth).",
+  "9943046858": "Smaller: 0.1 × 0.4 first (4 squares). Then 0.3 × 0.4.",
+  "93a66bb616": "Give the fact: 12 × 3 = 36 is written. Student writes it as hundredths.",
+  "e3b6e7ebb8": "Give the first step: estimate 2 × 0.2 = 0.4 is written. Student does 24 × 2.",
+  "f8c06fb4d6": "Give the fact: 12 × 25 = 300 is written. Student places the point.",
+  "32048029b5": "Fewer: check 0.1 × 0.1 = 0.01 only. Say: tenths × tenths = hundredths.",
+  "6de37e0268": "Give the fact: 13 × 2 = 26 is written. Student writes it as hundredths.",
+  "3fbb29c84d": "Prerequisite first: shade 0.3 × 0.2 on a grid and count 6 squares. Ask, 6 tenths or 6 hundredths?",
+  "10dcb3d4ea": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c82bc49160": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d84dd4bd06": "Smaller: 0.1 × 0.3 first (3 squares). Then 0.2 × 0.3.",
+  "e76ecc6555": "Give the fact: 35 × 4 = 140 is written. Choice of 2: 1.4 or 14.",
+  "aa365e981c": "Give the first step: the cost QR 3.60 is written. Student finds the change from QR 5."
+ }
+}

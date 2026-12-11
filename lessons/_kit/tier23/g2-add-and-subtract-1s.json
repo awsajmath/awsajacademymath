@@ -1,0 +1,30 @@
+{
+ "slug": "g2-add-and-subtract-1s",
+ "lines": {
+  "2dd339ef92": "Smaller: 6 + 1, then 6 + 2. Then 6 + 3.",
+  "005bd7f4d6": "Smaller: 70 + 3 first (73). Then 400 + 70 + 3.",
+  "7d9541b79a": "Fewer: 2 coins only, 25 dh and 10 dh. Then add the 5 dh coin.",
+  "6b9f6dc5b4": "Smaller: start at 12, count on 2 first (14). Then count on 5.",
+  "8b943edef6": "Give the fact: 4 + 2 = 6 is written. Student says 34 + 2.",
+  "ce55c7ed5d": "Give the fact: 6 − 3 = 3 is written. Student says 46 − 3.",
+  "ce0efad8db": "Smaller: 2 tens and 6 ones first (26). Then 5 hundreds, 2 tens, 6 ones.",
+  "670809fd44": "Prerequisite first: 5 + 2 = 7. Then say it in ones: 5 ones plus 2 ones is 7 ones.",
+  "7cd2e7169a": "Pair it: 5 + 2, then 25 + 2, then 125 + 2. Ask, what is the same?",
+  "44de87b94d": "Prerequisite first: 1 + 3 = 4. Then 21 + 3. Then 421 + 3.",
+  "0e5239f3d2": "Prerequisite first: 4 − 2 = 2. Then 44 − 2. Then 344 − 2.",
+  "37193197a8": "Prerequisite first: 2 − 2 = 0. Then 32 − 2 = 30. Then 532 − 2.",
+  "c400b090af": "Smaller: start at 475, count on 2 first (477). Then count on 4.",
+  "7d721546ee": "Prerequisite first: 3 + 5 = 8. Then 243 + 5. Say: the tens and hundreds stay.",
+  "c12508ce7e": "Fewer: do 143 + ? = 148 only. Give the fact: 3 + 5 = 8.",
+  "fcd44b2483": "Prerequisite first: 2 + 4 = 6. Then 52 + 4. Then 352 + 4.",
+  "8edf6586cb": "Prerequisite first: 8 − 3 = 5. Then 68 − 3. Then 768 − 3.",
+  "c99b79a0a1": "Fewer: do 276 + 3 and 311 − 1 only. Give the ones facts first: 6 + 3 and 1 − 1.",
+  "2b6cc81510": "Fewer: do step 1 only, 526 + 3. Then give 529 and do step 2.",
+  "64d9fe0c74": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "66e7201e05": "Prerequisite first: 9 − 6 = 3. Then 589 − 6. Say: the tens and hundreds stay.",
+  "70523c76f7": "Smaller: start at 486, count back 2 first (484). Then count back 5.",
+  "390615e826": "Fewer: show only a) and b). Give the fact: 3 + 3 = 6. Ask, which is true?",
+  "0b52f3d302": "Prerequisite first: say even numbers end in 0, 2, 4, 6 or 8. Then 5 − 5 = 0.",
+  "c55ac3e5e2": "Choice of 2: show only a) 46 and b) 460. Give the fact: 1 − 1 = 0."
+ }
+}

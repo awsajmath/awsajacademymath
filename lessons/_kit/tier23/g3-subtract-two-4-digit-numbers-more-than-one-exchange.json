@@ -1,0 +1,30 @@
+{
+ "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+ "lines": {
+  "cc879b0756": "Give the first step: double 8 = 16 is written. Student doubles 16.",
+  "9dff7011b1": "Smaller: the value of the 4 in 47 first (40). Then in 347.",
+  "f277620927": "Prerequisite first: 8 + 6 = 14 is 1 ten and 4 ones. Then 58 + 36.",
+  "6fcfc8341e": "Point: student points to each side as the class counts on: 5, 10, 15, 20.",
+  "2bf521dc17": "Prerequisite first: 12 − 8 = 4 alone. Then 42 − 18.",
+  "beaf2a02b8": "Say it first: count in tens to 100, then say, 1 hundred is 10 tens.",
+  "88dcebc062": "Say it first: say together, I start with the ones. Then student circles.",
+  "4600dc6cf2": "Smaller: one exchange first: 35 − 8 (15 − 8 = 7). Then 435 − 268.",
+  "b42c579d7f": "Partly done: the ones are done (15 − 8 = 7). Student does the tens exchange and the hundreds.",
+  "55dc2eaa7e": "Smaller: 102 − 9 first: exchange 1 hundred, then 1 ten. Then 402 − 119.",
+  "66a16fc146": "Smaller: 100 − 4 first (96). Then 500 − 174.",
+  "d0dd105a8f": "Partly done: the ones are done (11 − 8 = 3). Student does the tens and hundreds.",
+  "16fc0949f8": "Fewer: compare a) and b) only. Ask, in each column, is the top digit smaller?",
+  "f6c117f9b6": "Smaller: 13 − 4 first: can I take 4 from 3? Then 413 − 234.",
+  "a6fa2f0c10": "Give the fact: ? − 4 = 4 is written. Student finds ? with 4 + 4.",
+  "ef12996434": "Partly done: the ones are done (15 − 6 = 9). Student does the tens and hundreds.",
+  "5a092ba750": "Partly done: the ones are done (12 − 8 = 4). Student does the tens and hundreds.",
+  "26c67033f3": "Smaller: 54 − 8 first (one exchange). Then 654 − 178.",
+  "ab01c61fce": "Smaller: 102 − 3 first: exchange 1 hundred, then 1 ten. Then 502 − 263.",
+  "2007ab6068": "Give the first step: 258 + 258 = 516 ml is written. Student does 900 − 516.",
+  "000f381d43": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d24414550f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9098b29b10": "Partly done: the ones are done (10 − 6 = 4). Student does the tens and hundreds.",
+  "581b87e757": "Choice of 2: show only b) 356 and c) 366. Student checks each by adding 447.",
+  "2793018685": "Fewer: do the first line only, 803 − 456. Then say true or false."
+ }
+}

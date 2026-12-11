@@ -1,0 +1,29 @@
+{
+ "slug": "k-recognise-a-half-of-an-object-or-a-shape",
+ "lines": {
+  "baaeb25802": "Smaller: 2 and 1 first. Then 5 and 3.",
+  "bfb42f2c6a": "Smaller: count 5 counters first, then all 9.",
+  "348cc06d90": "Choice of 2: show only the triangle and one other shape. Ask, which has 3 corners?",
+  "1e65a9cb17": "Pattern first: count 1, 2, 3, 4. Then 10, 20, 30, 40: 1 ten each time.",
+  "e478c9185d": "Point: student touches each part and says 1, 2. Then writes the number.",
+  "31e721f1a6": "Pair it: show 2 parts the same size first. Then this one. Ask, the same?",
+  "09e7e42ef1": "Act it out: show a whole cracker, then a broken one. Ask, which is all of it?",
+  "676d40b58c": "Act it out: fold a paper square in half. Ask, do the parts match?",
+  "08720d445e": "Act it out: fold a paper circle so the parts match. Then look at the orange.",
+  "c2eda12f92": "Pair it: a cake cut in half first, then Tiny's cake. Ask, are the parts the same size?",
+  "7757d63cfe": "Point: student points to the bigger part in A first. Then looks at B.",
+  "f92232c52c": "Fewer: check Kim's circle only. Then Max's.",
+  "d1b47ede5e": "Fewer: check 2 shapes first. Then the rest.",
+  "5e14e92f06": "Pair it: a square with half shaded first. Then this square. Ask, same size?",
+  "bd64edc6d0": "Point: student points to a bigger part first. Then picks the cake with no bigger part.",
+  "1b4852e3c6": "Point: student puts a finger on the middle of each bar first. Then checks the line.",
+  "f74efca163": "Act it out: fold a paper square corner to corner. Ask, do the parts match?",
+  "c7611d39f9": "Fewer: check 2 circles first. Then the others.",
+  "6396239393": "Fewer: check 2 squares first. Then the others.",
+  "580025b9b4": "Point: student finds the middle of the bottom first. Then checks each line.",
+  "6fb716051d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a0d61e0893": "Smaller: a square with 1 shaded part and 1 white part first. Then 2 and 2.",
+  "ccfa1488b8": "Pair it: 2 equal parts, then 2 parts not equal. Ask, which is a half?",
+  "74d6e8974f": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

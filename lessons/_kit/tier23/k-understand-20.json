@@ -1,0 +1,32 @@
+{
+ "slug": "k-understand-20",
+ "lines": {
+  "7775252260": "Prerequisite first: say the top row is 5. Then count on 6, 7, 8, 9.",
+  "21e7bdd562": "Smaller: count the corners of a triangle first (3). Then the square.",
+  "7efcef6354": "Smaller: share 2 counters on 2 plates first. Then 4 on 4.",
+  "517805d8e9": "Smaller: 4 take away 2 first, then 7 take away 2.",
+  "9dbb12a692": "Smaller: count the top row of 5 first. Then count on to 10.",
+  "ee1518a1a8": "Smaller: 6, 7, 8, ? first. Then 16, 17, 18, ?",
+  "83f83bc7ae": "Prerequisite first: 11 is 1 ten and 1 one. Then 1 ten and 4 ones.",
+  "e271fb8226": "Say it first: echo ten with 1 full frame, twenty with 2 full frames.",
+  "fe363a022b": "Pattern first: 9 and 1 more is 10. Then 19 and 1 more.",
+  "3f42135773": "Fewer: say 2 tens only. Then count all the ones.",
+  "0e4e643637": "Give the first step: 10 is said for the first frame. Student counts on 11 to 20.",
+  "90a8b092fa": "Smaller: 1 rod first (10). Then 2 rods: 10, 20.",
+  "7bef75419b": "Point: touch the empty spaces in B first. Ask, which has none?",
+  "92ede248f2": "Pattern first: 8, 9, 10. Then 18, 19, what next?",
+  "d511437e87": "Choice of 2: show only 2 and 20. Ask, which is 2 tens?",
+  "7db5c40996": "Smaller: 1 pack first (1 ten). Then 2 packs.",
+  "c1cb5d2257": "Smaller: 1 rod first (1 ten). Then 2 rods.",
+  "82c3691003": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d94e43d944": "Smaller: 1 full frame first (1 ten). Then 2 frames.",
+  "b762e1686d": "Smaller: 1 full frame first (10). Then 2 frames: 10, 20.",
+  "d6ea39ce33": "Give the first step: 10 red is said. Student counts on 11 to 20.",
+  "f5031c795e": "Pattern first: 1 full frame is 10, 2 full frames is 20. Then draw.",
+  "01791f8bd8": "Fewer: check A and C only. Ask, which is 20?",
+  "ab084e2c9e": "Point: touch the empty space in A first. Ask, which has none?",
+  "b68b5a6f8a": "Choice of 2: Amir or both? Count Amir's 20 ones, then Noor's 10, 20.",
+  "2b87d1c959": "Say it first: each full frame is 10. Then 10 + ? = 20.",
+  "e4ac96ef4c": "Choice of 2: 2 or 20? Count the counters with a finger first."
+ }
+}

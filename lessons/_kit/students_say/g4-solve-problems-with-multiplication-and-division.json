@@ -1,0 +1,30 @@
+{
+ "slug": "g4-solve-problems-with-multiplication-and-division",
+ "scripts": {
+  "d01d1e1c49": "6 groups of 9 / is *5 groups* and 1 more. | 45 + 9 = [54]. / 6 × 9 = [54].",
+  "99f1c2593e": "*Equal* means / the same amount. / 47 + 38 = 85. | 50 + [35] = 85.",
+  "7da25134d1": "3,482 is between / 3,400 and 3,500. / *Halfway* is 3,450. | 3,482 is past halfway. / It rounds to [3,500].",
+  "4f54f9424c": "46 is 4 tens / and 6 ones. / I multiply *each part*. | 120 + 18 = [138]. / 46 × 3 = [138].",
+  "9f96be9f8d": "*Equal groups*, / find the total: / I multiply. | I choose [×]. / 4 × 6 = [24] candies.",
+  "6674f67cd9": "I *divide* each place / by 4. | 8 ÷ 4 = [2]. / 4 ÷ 4 = [1]. / 84 ÷ 4 = [21].",
+  "64adebda5e": "The *remainder* / is the amount left over. / 4 × 6 = 24. | 26 ÷ 4 = [6] r [2].",
+  "a8041d9c5f": "Equal groups, total unknown: / I *multiply*. / A total shared: I *divide*. | 4 bags of 6: / 4 × 6 = [24].",
+  "abc68df4b0": "*Equal groups*, / total unknown: / I multiply. | 15 × 32 = [480]. / There are [480] players.",
+  "0e86bc65cd": "A *part* is unknown, / so I subtract. | 480 − 378 = [102]. / [102] players scored 0.",
+  "ca23b72eb2": "I *divide* the total / into groups of 4. / 3 left over is not a bag. | 615 ÷ 4 = [153] r [3]. / Ron fills [153] bags.",
+  "ab92c17afb": "I *divide* the total / into groups of 6. / The *remainder* is left over. | 735 ÷ 6 = [122] r [3]. / [122] full boxes, / [3] pencils left over.",
+  "059bca46ce": "6 people still need a seat. / *Needed* means round up. | 150 ÷ 8 = 18 r 6. / They need [19] tables.",
+  "e0d3ea329d": "*Two steps*. / First 1 box, / then 24 boxes. | 6 × 3 = [18]. / 18 × 24 = [432] bottles.",
+  "8fd9801e2c": "*Two steps*: / multiply, then divide. / Needed means round up. | 13 × 5 = [65]. / 65 ÷ 8 = 8 r 1. / She needs [9] pots.",
+  "3f84b5c612": "*Equal groups*, / total unknown: / I multiply. | 140 + 28 = [168]. / 24 × 7 = [168] eggs.",
+  "3de632bd0a": "*Divide* is / sharing equally. | 96 ÷ 4 = [24]. / Each child gets [24] stickers.",
+  "d80c041c0f": "2 children still need a car. / *Needed* means round up. | 30 ÷ 4 = 7 r 2. / They need [8] cars.",
+  "d6bd02e254": "Amir and 3 friends / is *4 people*, not 3. | 60 ÷ 4 = [15]. / [15] cards each, not 20.",
+  "253cc84256": "3 people still need a seat. / *Needed* means round up. | 259 ÷ 8 = 32 r 3. / [33] tables. / 8 − 3 = [5] empty seats.",
+  "630d0b4447": "2 apples do not / fill a bag. / *Full bags*: I drop the remainder. | 47 ÷ 5 = 9 r 2. / [9] full bags.",
+  "882569ee73": "*Two steps*: / multiply, then subtract. | 8 × 25 = [200]. / 200 − 64 = [136] pens.",
+  "125ae3e798": "3 notebooks still need a pack. / *Needed* means round up. | 243 ÷ 5 = 48 r 3. / They need [49] packs.",
+  "0621ae63c8": "40 ÷ 6 = 6 r 4. / Sara needs 4 more cakes. / I *round up* to 7 boxes. | 7 × QR 4 = QR [28]. / Sara pays QR [28].",
+  "529b472b07": "*Two steps*: / multiply, then divide. / Divide is sharing equally. | 6 × 24 = [144]. / 144 ÷ 3 = [48] stickers each."
+ }
+}

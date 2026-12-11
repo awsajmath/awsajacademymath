@@ -1,0 +1,31 @@
+{
+ "slug": "k-represent-objects",
+ "scripts": {
+  "56a6fcc744": "I touch each star *once*. / The *last number* tells how many. | There are [7] stars.",
+  "de372bd9a6": "A *corner* is where / 2 sides meet. | A square has / [4] corners.",
+  "b2dd817b1a": "Each number is *1 more*. | 14, 15, 16, [17].",
+  "b6456eaf6c": "I *count on* from 3. | 3 and 2 / make [5].",
+  "bc71caef93": "Each number is *1 more*. | After 7 / comes [8].",
+  "109887a527": "I touch each counter *once*. / The top row is full. | There are [5] counters.",
+  "361bb18a4a": "1 number, *1 counter*. | I drew [4] counters.",
+  "194090c360": "1 sheep, *1 counter*. / 5 sheep, 5 counters. | Represent means / show the [same number] / another way.",
+  "20261a1d06": "1 bird, *1 counter*. | 4 birds, / [4] counters.",
+  "733351ce1a": "1 car, *1 counter*. / The ten frame shows / 5 and 2. | [7] cars, [7] counters. / They are the [same].",
+  "32abb31eee": "1 cookie, *1 counter*. / 3 are drawn. | I draw [4] more. / There are [7] counters.",
+  "9270b0d726": "1 apple, *1 counter*. / Fill the *top row*: 5. | 5 and 1 / make [6] counters.",
+  "e5bed99d4a": "I count *both* halves. / I count on from 4. | 4 and 5 / make [9] dots.",
+  "544de08dc0": "5 on top. / I count the *bottom* row. | A is 5 and 3, [8]. / B is 5 and 4, [9]. / Frame [B] shows 9.",
+  "26eba4a00a": "I touch each counter *once*. | There are [3] counters.",
+  "aa2e2ec3bf": "*5 on top* / and 2 more. | 5 and 2 / make [7].",
+  "cf195206ed": "The top row / is *not full*. | There are [4] counters.",
+  "59fdb4fa45": "Fill the *top row*: 5. / Then 2 more below. | 5 and 2 / make [7] counters.",
+  "3bb2f8ca4b": "1 star, *1 counter*. | 5 stars, / [5] counters. / That is the [top row].",
+  "b7091f182a": "I count *each* frame. | A is 5 and 1, [6]. / B is [4]. / Frame [A] shows 6.",
+  "7182af9c53": "I count on / from *6*. | 6 and 3 / make [9] dots.",
+  "6414ba12a5": "1 ball, *1 counter*. / Fill the top row: 5. | 5 and 3 / make [8] counters.",
+  "8e9ac3c14f": "I count on / from *5*. | 5 and 6 / make [11] dots.",
+  "f2a953b312": "I touch each counter *once*. | There are [5] counters.",
+  "2aee2aeb7e": "1 cookie, 1 counter. / *10 fill* the ten frame. | [10] cookies, [10] counters. / I circle [Yes].",
+  "e59a8b1edd": "*5 on top*, / then count on. | 5 and 3 make [8], / not 7. / I circle [False]."
+ }
+}

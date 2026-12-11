@@ -1,0 +1,29 @@
+{
+ "slug": "g1-introduce-the-multiplication-symbol",
+ "scripts": {
+  "d01ed67d50": "7 and 3 *make 10*. | 10 − 3 = [7].",
+  "6f863a5c41": "*Between* means / after 46, / before 48. | 46, 47, 48. / I circle [47].",
+  "ad89a4f2b6": "A *side* is / a straight line. | A triangle has [3] sides.",
+  "f3782ef20a": "Add *tens* like ones. / 3 + 2 = 5. | 3 tens + 2 tens / = [5] tens / = [50].",
+  "b7c76b9f7a": "Count in 5s: / *5 more* each time. | 5, 10, 15, [20].",
+  "e55e8cfc55": "*Equal groups* / have the same number. | [3] groups / of [2].",
+  "2391401eb9": "I add the *same number* / again. | 2 + 2 = 4. / 4 + 2 = [6].",
+  "4accb3ec5d": "*Multiply* is / equal groups. / × means groups of. | 3, 6, 9, [12]. / 4 × 3 = [12].",
+  "d115c0a99e": "4 is the *groups*. / 3 is in each group. | 3 + 3 + 3 + 3 / = [12]. / 4 × 3 = [12].",
+  "42ddbca1ab": "5 groups of 4. / *Multiply* is equal groups. | 4, 8, 12, 16, 20. / 5 × 4 = [20].",
+  "f10aac947c": "2 groups of 3. / *Multiply* is equal groups. | 3 + 3 = [6]. / 2 × 3 = [6].",
+  "a7381618ad": "A box is / a *group* too. / 3 groups of 6. | 6 + 6 + 6 = [18]. / 3 × 6 = [18].",
+  "4ed95c3d12": "5 is added / *3 times*. / 3 groups of 5. | 5 + 5 + 5 / is [3 × 5].",
+  "f0101d3a03": "2 × 10 is / 2 *groups* of 10. / One 10 for each group. | 2 × 10 / is [10 + 10].",
+  "c44938a028": "4 is the *groups*. / 5 is in each group. | [4] groups of [5]. / 4 × 5 = [20].",
+  "82dfdd699e": "3 × 10 is / 3 *groups* of 10. / One 10 for each group. | 3 × 10 / is [10 + 10 + 10].",
+  "8164f84b46": "2 groups, / *5* in each group. | I draw [2] groups / of [5]. / 2 × 5 = [10].",
+  "10fb83a56c": "3 groups of 4. / *Multiply* is equal groups. | 4 + 4 + 4 = [12]. / 3 × 4 = [12].",
+  "59d2351b8c": "2 groups of 4. / *Multiply* is equal groups. | 4 + 4 = [8]. / 2 × 4 = [8].",
+  "e3718c12b8": "2 is added / *4 times*. / 4 groups of 2. | 2 + 2 + 2 + 2 / is [4 × 2].",
+  "8c0285e2b7": "3 groups, 12 in all. / *Share* 12 equally. | 4 + 4 + 4 = 12. / 3 × [4] = 12.",
+  "8813d0e8f1": "4 in each group, / 8 in all. / I make *groups of 4*. | 4 + 4 = 8. / [2] × 4 = 8.",
+  "9fc0d900ee": "16 makes *equal groups* / in more than one way. | 2 groups of 8. / [2] × [8] = 16. / Or [4] × [4] = 16.",
+  "065e38e4a0": "2 is added / *5 times*. / I count five 2s. | 5 groups of 2 / is [5 × 2]."
+ }
+}

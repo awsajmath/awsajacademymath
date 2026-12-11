@@ -1,0 +1,30 @@
+{
+ "slug": "g4-reflection-in-horizontal-and-vertical-lines",
+ "scripts": {
+  "5e396e9317": "8 × 9 is 8 tens / *take away 8*. | 80 − 8 = [72]. / 8 × 9 = [72].",
+  "ba45923c90": "Up changes / only the *y-coordinate*. | 2 + 3 = [5]. / The point is [(5, 5)].",
+  "c7fd7c1936": "A *right angle* / is a square corner. | A right angle is [90]°.",
+  "f2d908487b": "Halfway is 6,500. / 6,482 is *before halfway*. | 6,482 rounds / to [6,000].",
+  "3faad5f296": "*Across* first, then up. | 3 across, 2 up. / A is [(3, 2)].",
+  "1eb8e57a36": "I *count the squares* / from A to the line. | A is [3] squares / from the line.",
+  "ae76bd961c": "A *line of symmetry* / makes 2 matching halves. | The halves match. / I circle [Yes].",
+  "27eb3d9ad5": "*Reflect* means flip / over a line. / Same distance, other side. | The image is / the [same] number of squares / on the [other side].",
+  "763b16ebde": "*Same distance* from the line, / on the other side. | A is 3 squares left. / The image is 3 squares right. / The image is [(8, 6)].",
+  "7e6729d10a": "*Same distance* from the line, / on the other side, / for each vertex. | [(9, 2)], [(7, 2)], / [(7, 5)].",
+  "3f7a602178": "Horizontal line: / I count *up and down*. / The x-coordinate stays the same. | [(2, 3)], [(5, 3)], / [(5, 1)], [(2, 1)].",
+  "c18f13e8ff": "A *reflection* flips. / The nearest vertex / stays nearest the line. | B is a slide, not a flip. / I circle [A].",
+  "07e3642664": "*Same distance* from the line, / on the other side. / (1, 1) is 4 left. | [(9, 1)], [(7, 1)], [(7, 2)], / [(8, 2)], [(8, 4)], [(9, 4)].",
+  "91dd21888b": "Horizontal line: / I count *up and down*. | (2, 5) is 1 above. / Its image is [(2, 3)]. / Then [(6, 3)] and [(2, 1)].",
+  "cee3625aa3": "Vertical line: / the point moves *across* only. | (2, 6) becomes (8, 6). / The y stays [6]. / I circle [True].",
+  "39ecb46089": "*Same distance* from the line, / on the other side. | B is 3 squares left. / The image is 3 squares right. / The image is [(7, 3)].",
+  "a82504b50a": "*Same distance* from the line, / on the other side. | [(9, 3)], [(7, 3)], / [(7, 7)], [(9, 7)].",
+  "3c355960a8": "*Same distance* from the line, / on the other side. | 2 to 5 is 3. / 5 + 3 = [8]. / I circle [a], (8, 3).",
+  "c5a04d3bd2": "The line is / *halfway* between / each vertex and its image. | 1 + 4 = 5. / 9 − 4 = 5. / The line is [x = 5].",
+  "16679a19ba": "*Same distance* from the line, / on the other side. | The image is / [3 squares right] / of the line.",
+  "2825658862": "Vertical line: / the point moves *across* only. | The [y-coordinate] / stays the same.",
+  "ff27eb37c4": "Horizontal line: / I count *up and down*. | (4, 5) is 1 above. / Its image is [(4, 3)]. / Then [(6, 3)], [(6, 1)], [(4, 1)].",
+  "165b6d8749": "Horizontal line: / I count *up and down*. | (5, 7) is 3 above. / Its image is [(5, 1)]. / Then [(3, 3)] and [(7, 3)].",
+  "a756bc1c94": "A vertex *on the line* / is 0 squares away. / It stays. | (3, 2) is 2 left. / Its image is [(7, 2)]. / (5, 2) and (5, 6) [stay].",
+  "dffcf3d024": "*Same distance* from the line, / on the other side. | (1, 5) is [4] squares away. / Its image is ([9], 5). / Mo [slid] the shape."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "k-subtraction-finding-the-difference",
+ "lines": {
+  "1078eeb146": "Smaller: count 3 cubes first, then 6.",
+  "4c8f3a4501": "Choice of 2: show only the circle and one shape with corners. Ask, which is round?",
+  "4463136b6d": "Smaller: compare 2 and 7 first. Then 12 and 17.",
+  "2f2f0a714b": "Pattern first: say 18, 19, 20 aloud. Then 58, 59, what comes next?",
+  "1619d08a61": "Smaller: 3 take away 1 first, then 6 take away 2.",
+  "658cda7466": "Smaller: rows of 2 and 3 first. Ask, which row has one with no partner?",
+  "1e81a2fc6b": "Smaller: start at 2, count on 1. Then start at 5, count on 3.",
+  "6d5442de0c": "Smaller: 3 and 2 first, 1 with no partner. Then 5 and 3.",
+  "cab7151c79": "Partly done: 3 apples are matched. Student counts the apples with no partner.",
+  "fd2588fcd8": "Smaller: Ben 1, Jo 3 first. Ask, how many fewer? Then the full rows.",
+  "05e80e6b9a": "Smaller: towers of 2 and 4 first. Then 4 and 7.",
+  "b2f853a383": "Smaller: 5 and 4 first, 1 extra. Then 11 and 4.",
+  "8bb8addd8e": "Act it out: 6 marbles, take away the 2 extra. Ask, how many does Kay have?",
+  "7739ef177b": "Fewer: show 2 stars in each row, then add 2 to B. Ask, how many more?",
+  "52735779f4": "Smaller: A 2, B 1 first. Ask, how many fewer? Then the full rows.",
+  "621661e4aa": "Choice of 2: show only a) 4 and b) 14. Match 5 to 5 first.",
+  "4e32e5e7bd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d8b37e6f8a": "Smaller: towers of 1 and 3 first. Then 3 and 6.",
+  "a60343a46c": "Give the first step: 7 are matched. Student counts the extra ones.",
+  "64ea55a3ab": "Smaller: 5 and 2 crayons first. Then 15 and 12.",
+  "7a461dcfd9": "Smaller: Tiny has 5, Kay has 1 fewer first. Then 12 and 4 fewer.",
+  "52d060e5b1": "Smaller: 4 and 3 first, 1 extra. Then 8 and 3.",
+  "d84bb4c720": "Pair it: 6 + 10 = 16, then 10 − 6 = 4. Ask, which one finds the difference?"
+ }
+}

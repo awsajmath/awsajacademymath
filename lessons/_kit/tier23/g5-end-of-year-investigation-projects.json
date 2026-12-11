@@ -1,0 +1,31 @@
+{
+ "slug": "g5-end-of-year-investigation-projects",
+ "lines": {
+  "6f2d441e49": "Pattern first: count in 25s to 100. Then say 25 × 4.",
+  "0315a2b0fe": "Prerequisite first: 1 half of 60 is 30. Half again is 1 fourth.",
+  "8ed8476999": "Smaller: count the cubes in 1 layer first. Then 2 layers.",
+  "af8bc7cd5b": "Prerequisite first: 1,000 − 346 = 654. Then 5,000 − 2,346.",
+  "c210a1b0d2": "Pattern first: count in 25s to 100. Then say 25 × 4.",
+  "c35f3296a5": "Give the first step: 4 × 2 = 8 is written. Student does 4 × 0.50.",
+  "637601c538": "Smaller: count the squares in 1 row first. Then 3 rows.",
+  "e9117b7276": "Smaller: 1 out of 4 first. Then ask, how many 6s make 24?",
+  "e7a85f4866": "Say it first: student says data, budget. Then reads the football row.",
+  "0ee4f62425": "Give the first step: 24 × 2 = 48 is written. Student does 24 × 0.50.",
+  "08a15757e9": "Give the first step: QR 140 left is written. Student finds how many 35s in 140.",
+  "bc13b6de89": "Give the first step: 2 × 3 = 6 is written. Ask, 6 × what = 24?",
+  "520bcf557c": "Smaller: 2 out of 4 first. Then 12 out of 24.",
+  "df53f67359": "Smaller: 1 out of 4 first. Then ask, how many 6s make 24?",
+  "2f898e4c4a": "Choice of 2: show only football 12 and swimming 4. Ask, which is greater?",
+  "7f705f97f4": "Prerequisite first: 4 fourths make 1. Then 4 fourths take away 1 fourth.",
+  "1bb43b3266": "Smaller: 3 × 4 first, then 6 × 4.",
+  "7d72c27884": "Give the first step: 6 + 4 = 10 is written. Student doubles it.",
+  "1ca8d1aba8": "Smaller: 2 meters first (QR 30). Then 20 meters.",
+  "029ad5b35b": "Pattern first: count in 3s to 24. Count the steps.",
+  "8669f4ac04": "Give the first step: the jumps +3, +4 are written. Student finds the next jump.",
+  "0f596ee388": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0ccffcdcc6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "32603453a4": "Give the first step: 8 × 4 = 32 is written. Student does 8 × 0.50.",
+  "ccb936391d": "Give the first step: 300 + 36 = 336 is written. Student does 350 − 336.",
+  "ca2eb23bef": "Fewer: compare 3 × 8 and 4 × 6 only. Find each perimeter."
+ }
+}

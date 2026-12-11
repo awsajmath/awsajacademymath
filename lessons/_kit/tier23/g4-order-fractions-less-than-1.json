@@ -1,0 +1,31 @@
+{
+ "slug": "g4-order-fractions-less-than-1",
+ "lines": {
+  "564b8b9360": "Give the fact: 6 × 10 = 60 is written. Student takes away 6.",
+  "49ca7718ea": "Give the first step: 4 × 3 = 12 is written. Student multiplies the top by 3.",
+  "fd1d53d48a": "Smaller: pay QR 10 for QR 7 first. Then count on from QR 13 to QR 20.",
+  "3ff8c564e7": "Smaller: 94 − 58 first, one exchange. Then 904 − 518.",
+  "067b43d729": "Give the first step: 4 × 3 = 12 is written. Student multiplies the top by 3.",
+  "0391c296e6": "Choice of 2: shade 3 twelfths and 9 twelfths on 2 bars. Ask, which is longer?",
+  "06cf2e6522": "Give the first step: 5 × 4 = 20 is written. Student multiplies the top by 4.",
+  "fa3fb96d66": "Act it out: 3 students stand in height order, shortest first. Say, this is ascending.",
+  "ae8690e8de": "Smaller: order 2 fractions with the same denominator, 1 third and 2 thirds, first.",
+  "43b63e92f5": "Fewer: order 1 ninth, 5 ninths and 8 ninths only. Then place 3 ninths.",
+  "38135ce5f2": "Prerequisite first: 1 half and 1 fourth. Ask, which part is greater? Then 5 sevenths and 5 ninths.",
+  "5e98c3f822": "Give the first step: 6, 4 and 15 twentieths are written. Student orders the numerators.",
+  "fef869d6ed": "Fewer: mark 2 eighths and 7 eighths only. Then place 5 eighths.",
+  "fed059eb93": "Fewer: order 3 fifths and 3 tenths only. Then place 3 eighths.",
+  "2833dba41f": "Give the first step: 10 twelfths and 9 twelfths are written. Student orders 10, 9 and 7.",
+  "7a84b2e26f": "Prerequisite first: 1 half = 5 tenths. Then compare 5 tenths and 1 tenth.",
+  "8aa4fcebb6": "Fewer: circle 3 eighths and 7 eighths only. Then place 5 eighths.",
+  "64dc41963e": "Fewer: shade 2 thirds and 2 sevenths only. Ask, which is shorter? Then add 2 fifths.",
+  "fe2adeffef": "Fewer: order 1 ninth, 4 ninths and 7 ninths only. Then place 2 ninths.",
+  "d0212f84e1": "Fewer: order 4 fifths, 4 sevenths and 4 ninths only. Then place 4 elevenths.",
+  "f798a9ee2f": "Give the first step: 3 fifths = 9 fifteenths is written. Student finds 1 numerator: 10.",
+  "e2b31a8694": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3f25bbd588": "Partly done: 2 thirds = 8 twelfths is written. Student does 5 sixths and 1 fourth, then orders.",
+  "2878aa8ed5": "Partly done: 3 fourths = 12 sixteenths is written. Student does 5 eighths and 1 half, then orders.",
+  "2b1f5eb2f5": "Give the first step: the denominator is between 5 and 10 is written. Student finds 1 answer.",
+  "88a5e45f2c": "Fewer: order 10 twelfths and 1 fourth only (20 and 6 twenty-fourths). Then the rest."
+ }
+}

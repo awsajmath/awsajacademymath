@@ -1,0 +1,30 @@
+{
+ "slug": "g3-describe-translation-on-a-grid",
+ "lines": {
+  "9fd2d15532": "Give the fact: 5 × 6 = 30 is written. Student adds 2 more groups of 6.",
+  "71f7039da3": "Smaller: 3:45 to 4:00 first (15 minutes). Then 3:15 to 4:00.",
+  "cab89bddb2": "Prerequisite first: 5 tens + 2 tens = 7 tens. Then 250 + 125.",
+  "0be2c4bb92": "Choice of 2: 360 or 370? Ask, which is nearer to 367?",
+  "579d70f878": "Give the first step: 3 across is written. Student counts up.",
+  "73b22f2b37": "Smaller: move 1 square right first. Ask, which number changed?",
+  "c64e7af1f0": "Smaller: count 2 jumps first, then A to B.",
+  "41d6f64f0a": "Act it out: slide a book 3 steps right, then 2 up. Say right, up. No turning.",
+  "438e83ac87": "Choice of 2: 3 right or 3 left? Then count.",
+  "d3f86e1916": "Give the first step: 3 squares left is written. Student counts down.",
+  "98f0f5eee3": "Point: put a dot on one corner of A and the same corner of B. Count only dot to dot.",
+  "41e1eb9985": "Choice of 2: 4 up or 4 down? Then count the jumps.",
+  "642ab943c9": "Give the first step: 3 squares right is written. Student counts down.",
+  "908ab07e65": "Act it out: walk 3 right and 2 up, then walk back. Ask, which way did you go back?",
+  "107609fa65": "Choice of 2: show only a) and one wrong choice. Count across first.",
+  "d9d9ef7b01": "Smaller: count 2 jumps right first, then A to B.",
+  "69942c6235": "Smaller: count 1 jump down first, then C to D.",
+  "424fda8026": "Give the first step: 2 squares right is written. Student counts up.",
+  "e5971b71d4": "Give the first step: 4 squares left is written. Student counts down.",
+  "1a9d02b2d5": "Partly done: X to Y, 2 right and 3 up, is written. Student says the way back.",
+  "d84d62d42b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9d9a8cde48": "Point: dot the corner (5, 4) and the matching corner (1, 1). Count only dot to dot.",
+  "94bccf2645": "Fewer: check the first 2 sentences only.",
+  "20e0774ab2": "Partly done: the move 3 right and 2 up is given. Student moves 1 more corner.",
+  "3ba2a6502a": "Give the first step: 2 squares right is written. Student counts up."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g5-negative-numbers",
+ "lines": {
+  "ce8434073c": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "cef29b3b7d": "Prerequisite first: 4,762 is between 4,700 and 4,800. Ask, which is nearer?",
+  "3582f93296": "Smaller: 450 + 380 first (exchange 10 tens). Then 2,450 + 380.",
+  "99e0a63ed5": "Give the first step: 1,250 to 2,000 is 750 is written. Student counts on to 6,000.",
+  "82681e5633": "Prerequisite first: count back aloud from 3 to 0. Then keep going: −1, −2.",
+  "9ef50e02ae": "Smaller: 5 − 6 first (1 past 0). Then 5 − 8.",
+  "3526d65a14": "Choice of 2: show 2 °C and −3 °C on a thermometer. Ask, which is lower?",
+  "5ae298fc3d": "Prerequisite first: count back from 3 past 0 to −3. Say each number.",
+  "f66adfc612": "Smaller: 1 − 2 first (1 past 0). Then 1 − 4.",
+  "31375f01c9": "Give the first step: 9 to 0 is 9 is written. Student counts 0 to −4, then adds.",
+  "e315624896": "Smaller: −1 + 2 first (1 to 0, 1 more). Then −3 + 5.",
+  "8bb82ef7a1": "Give the first step: −3 to 0 is 3 jumps is written. Student jumps 2 more.",
+  "aa5bdba5c1": "Fewer: do Madrid and Oslo only. Give the parts: 7 to 0 and 0 to −5.",
+  "8b722a6d6f": "Give the first step: base to sea level is 5 m is written. Student adds 11 m.",
+  "569f74cf36": "Fewer: order −2, 0 and 3 first. Then place −7 and −4.",
+  "33939d8e07": "Fewer: fill 2 first (right of 0). Then −1, next to 0.",
+  "db84be5d81": "Smaller: 3 − 4 first (1 past 0). Then 3 − 5.",
+  "7b137c6381": "Choice of 2: show only −6 °C and −2 °C on a thermometer. Ask, which is higher?",
+  "e1fa2f85f3": "Fewer: do −1 − 3 only. Count back 3 from −1 on the line.",
+  "1344ba4675": "Act it out: student steps down a floor line from 3, saying each floor.",
+  "21201d9959": "Fewer: check −5 > −3 only. Point to both on the line; ask, which is left?",
+  "98a8c43446": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d37b6ee5e7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e09eae6d07": "Give the first step: −6 to 0 is 6 is written. Student counts 0 to 8, then adds.",
+  "23451b118d": "Give the first step: −4 + 9 = 5 °C is written. Student goes down 6."
+ }
+}

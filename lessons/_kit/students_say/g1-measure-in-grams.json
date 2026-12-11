@@ -1,0 +1,30 @@
+{
+ "slug": "g1-measure-in-grams",
+ "scripts": {
+  "b83beaff59": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "a8c98b6013": "The *heavier* side / goes down. | The melon side is down. / The [melon] is heavier.",
+  "b003a8e1d0": "I compare / the *tens* first. | 4 tens is less / than 5 tens. / 45 [<] 54.",
+  "71f1f11326": "I add the *ones*, / then the *tens*. | Ones: 6 + 2 = 8. / Tens: 3 + 2 = 5. / 36 + 22 = [58].",
+  "7c47408a7f": "The *lighter* side / goes up. | The apple side is up. / The [apple] is lighter.",
+  "ccee0b4f36": "Add *tens* like ones. / 5 + 2 = 7. | 5 tens + 2 tens / = [7] tens / = [70].",
+  "d20ea9ee34": "I count in *2s*. / Each jump is 2. | 10, 12, 14, / [16].",
+  "702e4f2e38": "A *gram* is / the same for everyone. / g means gram. | The mass is / [12] g.",
+  "598afeda27": "*Level* means / the same mass. / I add the weights. | 10 + 2 + 1 = [13]. / The pencil is [13] g.",
+  "0884517c2f": "5 marks make 10, / so each mark / is *2 g*. | 20, then 1 mark more. / The mass is [22] g.",
+  "d2d4679436": "*Halfway* between / 50 and 60 / is 55. | The mass is [55] g.",
+  "8947063bf7": "*Level* means / the same mass. / I add the weights. | 50 + 20 = 70. / 70 + 5 = [75]. / The apple is [75] g.",
+  "4afe9002e5": "Each mark / is *2 g*. / I start at 30. | 32, 34, [36]. / The mass is [36] g.",
+  "7c040a4f48": "More grams / means *heavier*. | A is [40] g. / B is [70] g. / [B] is heavier.",
+  "528aa7f587": "The pointer is / *past 10*. / Each mark is 2 g. | 10, 12, [14]. / The mass is [14] g. / It is [False].",
+  "6fc23cef38": "*Add* the weights. | 10 + 10 = [20]. / The ball is [20] g.",
+  "aef88cbdd2": "Each mark / is *2 g*. / I start at 40. | 42, 44, [46]. / The mass is [46] g.",
+  "6838cdcd03": "The *lightest* / has the least mass. | 58 g, 85 g, 38 g. / [38] g is the least. / [C] is the lightest.",
+  "98685755c7": "Each mark / is *2 g*. / I start at 40. | 42, [44]. / The mass is [44] g.",
+  "e85dfc2a9d": "I read / the *pointer*. | It points to 30. / The mass is [30] g.",
+  "c3725bbd82": "A *gram* is / very light. | A paper clip is / about [1] g. / I circle [a].",
+  "59f3237d46": "I add / the *tens* first. | 50 + 10 = 60. / 60 + 2 + 1 = [63]. / The mass is [63] g.",
+  "8a3121e823": "*Halfway* between / 60 and 70 / is 65. | The mass is [65] g. / I circle [b].",
+  "e447b55cb4": "A gram is / *always the same*. | Cubes can be [different] sizes. / A gram is always / the [same].",
+  "d5bf013dcd": "I add / the *tens* first. | 50 + 20 = 70. / 70 + 2 = [72]. / The mass is [72] g."
+ }
+}

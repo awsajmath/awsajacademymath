@@ -1,0 +1,31 @@
+{
+ "slug": "g2-compare-numbers-to-1000",
+ "lines": {
+  "7fc49ccd51": "Prerequisite first: 4 + 3 = 7. Then 4 tens + 3 tens. Then 45 + 30.",
+  "76581152c3": "Smaller: 2 groups of 5, then 3 groups of 5. Count in 5s each time.",
+  "a7ec3610b0": "Prerequisite first: 50 + 50 = 100. Then 150 + 50.",
+  "9ecffe64bf": "Pattern first: 10 more than 6, 16, 26, then 46. Ask, what changes?",
+  "567ec3214d": "Prerequisite first: compare 4 and 6. Then 4 tens and 6 tens.",
+  "d33dfe162e": "Smaller: 3 hundreds, 5 ones first. Say: 0 tens holds the place.",
+  "9b3fb23546": "Prerequisite first: compare 3 and 8. Then 38 and 83, tens first.",
+  "f95e4f10f8": "Point: student points to the hundreds, then the tens, saying same or different.",
+  "10e6a86a5b": "Prerequisite first: compare 3 and 2. Then 3 hundreds and 2 hundreds.",
+  "025fa204af": "Give the first step: hundreds are the same is written. Student compares 0 tens and 2 tens.",
+  "2fbb66671d": "Choice of 2: show > and <. Ask, 3 tens or 1 ten, which is more?",
+  "d077ed8803": "Give the first step: hundreds are the same is written. Student compares 7 and 6.",
+  "235a25eb88": "Fewer: check 3 numbers only: 700, 299, 396.",
+  "fe658c253f": "Prerequisite first: compare 28 and 44. Then 328 and 344.",
+  "7c91edac4c": "Prerequisite first: compare 53 and 60. Then 153 and 160.",
+  "8c4d88e5ea": "Prerequisite first: compare 2 and 3. Then 295 and 372.",
+  "39047ce026": "Prerequisite first: compare 57 and 47. Then 757 and 747.",
+  "531d8fc6ab": "Prerequisite first: compare 14 and 41. Then 614 and 641.",
+  "77626abb21": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4011d4d0ca": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f384ace771": "Give the first step: A is 203 and B is 198 are written. Student compares the hundreds.",
+  "5d84c0ddf2": "Fewer: check 3 numbers only: 634, 800, 66.",
+  "e0f58ba537": "Give the first step: 300 + 90 + 2 = 392 is written. Student compares 392 and 392.",
+  "0235058c93": "Fewer: compare 2 only, 849 and 839.",
+  "e47b37926e": "Prerequisite first: compare 2 hundreds and 1 hundred. Then 200 and 185.",
+  "e53a072bde": "Choice of 2: 0 or 5. Ask, which makes 621 greater?"
+ }
+}

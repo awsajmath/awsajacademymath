@@ -1,0 +1,30 @@
+{
+ "slug": "k-recognise-notes-us-dollars-cents",
+ "scripts": {
+  "ea05b45b64": "I touch each cube *once*. / The last number / is how many. | There are [6] cubes.",
+  "2b0fc158c3": "A circle is *round*. / It has no corners. | The circle is / [in the middle].",
+  "f39480bb9c": "Each mark is / the *next number*. | 10, 11, 12, 13, 14. / The arrow is on [14].",
+  "a1b15407c3": "I look at the *tens*. / 2 tens is more / than 1 ten. | [23] is greater / than 19.",
+  "3765f354d6": "10 comes *after* 5, / so 10 is *greater*. | [10] is greater / than 5.",
+  "56e5059174": "Count in 5s: / *add 5* each time. | 5, 10, 15, [20].",
+  "e5804046aa": "10 comes *before* 50, / so 10 is *less*. | [10] is less / than 50.",
+  "bca604f8a4": "The *number* on a note / is its value. / Size does not matter. | QR 10 is / [10] riyals.",
+  "3c47907c2a": "The *number* on a note / is its value. | This is a QR [10] note. / It is 10 riyals.",
+  "cbf0c91391": "I count *only* / the QR 5 notes. | There are [3] / QR 5 notes.",
+  "615caf9546": "*Value* is the number, / not the size. | 50 is greater than 5. / [B] is worth more.",
+  "c2e486c494": "I order by *value*: / the number on each note. | [1], [5], [10], [50].",
+  "2623f87eda": "5 and 5 *make 10*. | Ron has 10. / Kim has 5, [10]. / They have [the same].",
+  "a266bd03ab": "5 and 5 *make 10*. | 2 QR 5 notes / are the same as / 1 QR [10] note.",
+  "eb30a64752": "I count *only* / the QR 10 notes. | There are [4] / QR 10 notes.",
+  "30c2fd6929": "I read the *number* / to find the note. | The QR 50 note / is [in the middle].",
+  "7d0c4b01e6": "*Value* is the number, / not the size. | 50 is greater than 10. / [B] is worth more.",
+  "2876de6928": "*Value* is the number, / not how many notes. | 10 riyals is more / than [3] riyals. / I circle [A].",
+  "0d43eded7e": "The *number* on a note / is its value. | This is a QR [5] note.",
+  "c9b3a4f3e2": "I count *only* / the QR 1 notes. | There are [3] / QR 1 notes.",
+  "4087a33121": "*Value* is the number, / not the size. | 1 is less than 10. / [B] is worth less.",
+  "e517209216": "I order by *value*. / Greatest first. | [50], [5], [1].",
+  "950463b7ae": "Riyal notes are / 1, 5, 10, 50, / 100, 200, 500. | There is [no] / QR 30 note.",
+  "64285775cd": "5 and 5 *make 10*. | 2 QR 5 notes / are [the same] as QR 10. / It is [false].",
+  "79bf8d7e0c": "I order by *value*. / Least first. | [1], [10], [50]."
+ }
+}

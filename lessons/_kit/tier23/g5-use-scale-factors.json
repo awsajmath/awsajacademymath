@@ -1,0 +1,30 @@
+{
+ "slug": "g5-use-scale-factors",
+ "lines": {
+  "a597ecde44": "Give the fact: 7 × 5 = 35 is written. Student adds one more 7.",
+  "f6acdc9b59": "Prerequisite first: 1 fifth = 2 tenths = 0.2. Then 2 fifths.",
+  "1e5aa567e7": "Smaller: a 3 cm by 2 cm rectangle first (6 square cm). Then 6 cm by 4 cm.",
+  "7bd3992fb1": "Smaller: 24 × 6 first (144). Then 324 × 6.",
+  "d2d0df8aa0": "Smaller: 2 times as big as 5 first (10). Then 3 times.",
+  "62859d37de": "Give the fact: 6 × 4 = 24 is written. Student says 24 ÷ 4.",
+  "a424150286": "Fewer: count the long side only first (3). Then the short side.",
+  "6e3ba191f7": "Act it out: build a 3 by 2 rectangle with tiles. Build a copy with every side 2 times as long.",
+  "a89b0847f6": "Smaller: scale factor 2 first (4 by 2). Then scale factor 3.",
+  "c194318b4a": "Point: put a finger on 1 side of P, then the same side of Q. Count both.",
+  "109c8e59d5": "Fewer: do the length only first, 6 × 4. Then the width.",
+  "56090f0f73": "Partly done: the first 2 doubled sides are drawn. Student doubles the rest.",
+  "1be648450d": "Give the first step: 3 × ? = 9 is written. Student finds 3, then checks 2 × 3 = 6.",
+  "a5cafbe660": "Pair it: 4 + 3 and 4 × 3. Ask, which one is 3 times as long?",
+  "6381502de5": "Prerequisite first: half of 12 is 6. Then 12 + 6.",
+  "c72b5ad2fc": "Fewer: double the long side only first (6). Then the short side.",
+  "d930e294fe": "Fewer: do the length only first, 7 × 3. Then the width.",
+  "d8c2b52ce7": "Give the first step: 5 and 20 are matched. Student finds 20 ÷ 5.",
+  "6b392b52fa": "Prerequisite first: 6 × 5 = 30. Then ask, what times 5 is 30?",
+  "d3383686de": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "29485c5557": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0f29ae9eb5": "Say it first: 3 times as long, scale factor 3. Then the second sentence.",
+  "84fcf09166": "Choice of 2: show only a) 7 cm and b) 12 cm. Ask, add 3 or multiply by 3?",
+  "d15311a711": "Fewer: test a) and c) only. Ask, is each side times the same number?",
+  "614b4a1898": "Give the first step: perimeter of A, 4 + 2 + 4 + 2 = 12 cm, is written. Student finds B."
+ }
+}

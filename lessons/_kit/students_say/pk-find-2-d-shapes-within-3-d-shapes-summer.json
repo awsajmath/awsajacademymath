@@ -1,0 +1,22 @@
+{
+ "slug": "pk-find-2-d-shapes-within-3-d-shapes-summer",
+ "scripts": {
+  "fbe92b8c05": "One touch, / *one number*. | 1, 2, 3 ... 9. / [9] counters.",
+  "2576f71f96": "*Take away* / the eaten ones. | 7 take away 3 / is [4]. / [4] apples left.",
+  "ce4fbdf033": "A *pair* is / 2 the same. | I circle / [the orange sock].",
+  "e277cb9698": "Ends together. / It stops first. / It is *shorter*. | [The purple ribbon] / is shorter.",
+  "9eeb448518": "A cube has / square *faces*. | I circle / [the cube].",
+  "12e8165787": "A *square* has / 4 sides the same. | I circle / [the square].",
+  "b01d1177b6": "A cube has / square *faces*. | It is a [cube]. / It has square faces.",
+  "7aec5f5aec": "A cuboid has / rectangle *faces*. | It is a [cuboid]. / It has rectangle faces.",
+  "e20f8100a7": "2 circle *faces*. / 1 curved side. | It is a [cylinder], / like a tin.",
+  "15fc281f00": "The print shows / the *face*. | The cube / prints a [square].",
+  "d19a98ff38": "Only the flat *face* / makes a print. | The cone / prints a [circle].",
+  "b2bfe8334b": "Each flat *face* / makes a print. | The tin prints a [circle]. / The box prints a [rectangle].",
+  "8e56b9189b": "A cube *face* / has 4 sides the same. | I circle / [the square].",
+  "91aa114930": "A pyramid has / *triangle* faces. | I circle / [the pyramid].",
+  "de212c1549": "A cone has / 1 flat *face*. | I circle [the circle]. / It is a cone. / It has a circle face.",
+  "3239f38d45": "A tin has / circle *faces*. | I circle / [the circle].",
+  "bea60d7bf8": "A box has / rectangle *faces*. | The box prints / a [rectangle]."
+ }
+}

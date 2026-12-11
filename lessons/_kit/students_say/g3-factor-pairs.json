@@ -1,0 +1,30 @@
+{
+ "slug": "g3-factor-pairs",
+ "scripts": {
+  "c4745141fd": "No ones in 90. / I *exchange* 1 ten / for 10 ones. | 10 − 6 = [4]. / 90 − 36 = [54].",
+  "53a90be94a": "The bottom number / counts the *equal parts*. / The top counts the shaded. | 5 parts, 2 shaded. / It is [2 fifths].",
+  "a5cdc10158": "The long hand on 3 / is *15 minutes* past. | 3 fives is [15]. / It is [9:15].",
+  "7019229b28": "A *0* holds / the tens place. | 3 hundreds, 0 tens, / 6 ones is [306].",
+  "124659e31b": "*Multiply* is equal groups. / 3 groups of 6. | 6, 12, 18. / 3 × 6 = [18].",
+  "f4741f2d7a": "I count the *rows*, / then the counters / in 1 row. | 2 rows of 5. / 2 × 5 = [10].",
+  "8566cd2af1": "*Divide undoes multiply*. | 4 × 6 = 24. / So 24 ÷ 4 = [6].",
+  "b3a3528a61": "Each array / is a *factor pair*. / I turn it: the same pair. | 2 × 3 and 3 × 2 / are [the same pair].",
+  "d59ea8dfb8": "Each array / is a *factor pair*. | 1 × 6 = 6. / 2 × 3 = 6. / Factors: [1, 2, 3 and 6].",
+  "9eb6067655": "I try 1, 2, 3 / *in order*. / I stop when a pair repeats. | [1 × 24], [2 × 12], / [3 × 8], [4 × 6]. / 5 is [not] a factor.",
+  "5b2dc6cce7": "Each arc joins / a *factor pair*. | 1 and 18, 2 and 9, / 3 and 6. / [3] pairs, [6] factors.",
+  "65fb42b24a": "Each array / is a *factor pair*. | 1 × [10] = 10. / 2 × [5] = 10.",
+  "13cf26f0d0": "I try 1, 2, 3 / *in order*. / 3, 5 and 6 leave counters over. | 2 × [14] = 28. / [4] × [7] = 28.",
+  "e5e5de81df": "A *factor* / leaves none over. | 3 rows of 6 is 18. / 2 are left over. / It is [false].",
+  "f0acc6b48c": "Factors are / *whole numbers*. | 2 and a half / is not a whole number. / So [No].",
+  "660a2769b6": "3 rows of 4 / make 12. / 3 and 4 are a *factor pair*. | 3 × 4 = [12].",
+  "69b2b87226": "A *factor* / leaves none over. | 1 × 8 = 8. / 2 × 4 = 8. / Factors: [1, 2, 4 and 8].",
+  "3baac708dd": "*Multiply* is equal groups. / 3 groups of what / make 18? | 3, 6, 9, 12, 15, 18. / 3 × [6] = 18.",
+  "dd8b9825db": "*Multiply undoes divide*. | 10 × 7 = [70]. / So [70] ÷ 7 = 10. / [45] ÷ 9 = 5.",
+  "79e9a594f4": "I try 1, 2, 3 / *in order*. / 2 and 4 leave counters over. | [1 and 15]. / [3 and 5].",
+  "84f2cb3f51": "Each array / is a *factor pair*. / I count the pairs. | 14 has 2. 21 has 2. / 16 has [3]. / [16] has the most.",
+  "620ac694ab": "Each way of / *equal rows* / is a factor pair. | [2 rows of 18]. / [3 rows of 12]. / [4 rows of 9].",
+  "c78c06b1e4": "*Multiply undoes divide*. | 5 × [7] = 35. / [32] ÷ 4 = 8.",
+  "c82bd00203": "I try 1, 2, 3 / *in order*. | 1 × 20 = 20. / 2 × [10] = 20. / [4] × [5] = 20.",
+  "5a31c7aa91": "A greater number / does *not always* / have more pairs. | 6 has [2] pairs. / 7 has [1] pair. / Ali is [wrong]."
+ }
+}

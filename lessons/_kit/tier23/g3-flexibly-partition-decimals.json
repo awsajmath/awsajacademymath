@@ -1,0 +1,31 @@
+{
+ "slug": "g3-flexibly-partition-decimals",
+ "lines": {
+  "dc5d308018": "Give the fact: 4 × 4 = 16 is written. Student doubles it for 8 × 4.",
+  "24820e0c64": "Partly done: 2 . _ 6 is written in a chart. Student says what goes in the empty tenths place.",
+  "eca307ba6a": "Give the first step: 6 + 8 = 14 ones, 1 ten and 4 ones, is written. Student adds the tens and hundreds.",
+  "21343e5403": "Smaller: 1 fourth of 8 first (2 each). Then 1 fourth of 20.",
+  "bd55f4c1fa": "Smaller: 1 fourth of 8 first (2 each). Then 1 fourth of 20.",
+  "3993c51f0a": "Smaller: 28 = 20 + ? first. Then 68.",
+  "f6bbdafc51": "Point: student points to the first digit after the point and says its place.",
+  "d2bfd79231": "Prerequisite first: 1 tenth = 10 hundredths, 2 tenths = 20. Then 7 tenths and 3 more.",
+  "9e22073510": "Act it out: exchange 1 tenth counter for 10 hundredths. Count 13 hundredths. Then say 0.6 + 0.13.",
+  "13e655edc3": "Fewer: count the tenths group only, then the hundredths group.",
+  "b09fea34f6": "Prerequisite first: 1 tenth = 10 hundredths, so 0.1 + 0.03 = 0.13. Then the 2 groups.",
+  "7c5b055cea": "Give the first step: the first group is 0.5 is written. Student counts the other group.",
+  "78eea8270d": "Fewer: do 0.3 + ? only. Then move 1 tenth for 0.2 + ?",
+  "9095b6afe2": "Fewer: do 0.5 + ? only. Then 0.51 + ?",
+  "f2b8a7454d": "Point: student points to each place in 3.06 and says ones, tenths, hundredths.",
+  "1051784cbf": "Fewer: do 0.6 + ? = 0.68 only. Then 0.15 + ?",
+  "844e4602df": "Give the first step: the first group is 0.7 is written. Student counts the second group.",
+  "334a3e430d": "Fewer: do 0.4 + ? only. Then move 1 tenth for 0.3 + ?",
+  "fde0411353": "Fewer: do 1.53 only. Give the first step: 1.1 + 0.03 = 1.13.",
+  "ca5997884e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2b7aab1903": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "582ca0d90f": "Give the first step: the first group is 0.4 is written. Student counts the second group.",
+  "e4953684d4": "Fewer: do 0.7 + ? only. Then move 1 tenth for 0.6 + ?",
+  "ecd44561ea": "Fewer: do 0.25 only. Count on from 0.1 in tenths, then hundredths.",
+  "93d8300fb5": "Fewer: do 0.86 only. Give the first step: 0.86 is 8 tenths and 6 hundredths.",
+  "fb8586eb70": "Prerequisite first: 0.1 or 0.01, which is 1 tenth? Then add Tiny's parts."
+ }
+}

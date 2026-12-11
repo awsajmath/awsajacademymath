@@ -1,0 +1,30 @@
+{
+ "slug": "g2-multiples-of-2",
+ "scripts": {
+  "d0cea9211c": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15]. / So 8 + 7 = [15].",
+  "fe76aad6db": "*Multiples of 10* / end in 0. | [30] and [70] end in 0. / 45 is [not].",
+  "8e07178c54": "6 and 4 *make 10*, / so 6 tens and 4 tens / make 100. | 60 + [40] = 100.",
+  "f7bcf8434d": "I count the *biggest coins* first, / then count on. | 25, 50, 60. / It is [60] dirhams.",
+  "9ec00612b0": "I add *three 2s*. / I count in 2s. | 2, 4, 6. / 2 + 2 + 2 = [6].",
+  "654bd6957a": "Each number is *2 more*. | 24, 26, 28, [30].",
+  "b27ad1101e": "I count the *groups*, / not the things. | There are [4] groups of 2.",
+  "e6f815449d": "Multiples of 2 are *even*. / The ones digit is / 0, 2, 4, 6 or 8. | It ends in [8], / so it [is] a multiple of 2.",
+  "efcb10bd47": "I count in *2s*. / Each jump is 2 more. | 10, [12], [14], / [16], [18], [20].",
+  "0b4e35eeed": "16 makes pairs / with *none left over*. / 16 is even. | There are [8] groups of 2. / 8 × 2 = [16].",
+  "fd306d1ad2": "Only the *ones digit* / can leave 1 over. / 4 is even. | The ones digit is [4]. / 194 [is] a multiple of 2.",
+  "21f1851b33": "*Count on* adds 2. / *Count back* takes away 2. | 72, [74], [76], [78], [80], 82. / 106, [104], [102], [100], 98.",
+  "6e236421ed": "Multiples of 2 / end in the *same digits*. | They end in [0], [2], / [4], [6] or [8].",
+  "541aa6781e": "I count on 2 / and *count back* 2. | 198 + 2 = [200]. / 198 − 2 = [196].",
+  "0f2710b5c8": "The *ones digit* / tells even or odd. | Even: [52], [772], [200]. / Odd: [9], [39], [261].",
+  "c6d53359e1": "Each number is *2 more*. | 6, [8], [10], 12, / [14], [16].",
+  "0d466846ca": "Each number is *2 less*. | 16, [14], 12, / [10], [8], 6, [4].",
+  "d2afc7e3cd": "The *ones digit* / is 0, 2, 4, 6 or 8. | [38], [102] and [636].",
+  "73d85b32ca": "I *test* with examples. / Odd + odd: the ones pair up. | 3 + 5 = [8]. / 7 + 9 = [16]. / Ron is [correct].",
+  "b7690e8276": "I count on 2 / and *count back* 2. | Next is [32]. / Before is [28].",
+  "b5de9ac279": "Each group has *2*. / I count in 2s. | 2, 4, 6, 8, 10, 12. / 6 × 2 = [12].",
+  "3e50cf635b": "Multiples of 2 / are *even*. / I start after 80. | For example, / [82], [84], [86].",
+  "e4c3b5253c": "I start with / the *fact I know*, / then add the 2s left. | 10 + [2] = [12]. / 20 + [10] = [30].",
+  "c926ea47bd": "A multiple of 2 / is *always even*. / 19 is odd. | 2 × 8 = 16 is [true]. / 2 × 9 = [18], not 19. / So it is [false].",
+  "283f6640b0": "The *ones digit* / tells even or odd. / 4 is even. | The ones digit is [4]. / 354 [is] a multiple of 2."
+ }
+}

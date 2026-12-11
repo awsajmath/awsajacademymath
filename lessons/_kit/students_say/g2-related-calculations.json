@@ -1,0 +1,29 @@
+{
+ "slug": "g2-related-calculations",
+ "scripts": {
+  "20fb703054": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, 20. / 4 × 5 = [20].",
+  "8df140bb18": "*Divide* undoes multiply. / How many 5s make 30? | 6 × 5 = 30. / 30 ÷ 5 = [6].",
+  "bdae8878ef": "*10 tens* / make 1 hundred. | 10, 20 ... 100. / 10 tens is [100].",
+  "73b5b59af7": "30 is 3 tens. / Only the *tens* change. | 66, 76, [86]. / 56 + 30 = [86].",
+  "5354d520ae": "10 ones make *1 ten*. / I count in 10s. | 10, 20, 30, 40, 50, 60. / 6 tens = [60].",
+  "2652e325f0": "*Multiply* is equal groups. / 4 groups of 3. | 3, 6, 9, 12. / 4 × 3 = [12].",
+  "e696e2f19a": "*Divide* undoes multiply. / How many 5s make 15? | 3 × 5 = 15. / 15 ÷ 5 = [3].",
+  "7eaea9dbaf": "I know 3 × 2 = 6. / So 3 × 2 *tens* / = 6 *tens*. | 6 tens is 60. / 3 × 20 = [60].",
+  "e2e2c216ab": "*Multiply* is equal groups. / 3 groups of 2 ones. | 3 × 2 = [6].",
+  "b87481a3c4": "The same 3 groups. / Each one is / a *ten*. | 3 × 2 tens = [6] tens. / 3 × 20 = [60].",
+  "5f38746d3a": "I know 14 ÷ 2 = 7. / 140 is *14 tens*. | 14 tens ÷ 2 = [7] tens. / 140 ÷ 2 = [70].",
+  "bb1d0ef630": "I know 4 × 3 = 12. / So 4 × 3 *tens* / = 12 *tens*. | 12 tens is 120. / 4 × 30 = [120].",
+  "0a42e5cea4": "I know 5 × 7 = 35. / 350 is *35 tens*. | 5 × 70 = [350]. / 350 ÷ 5 = [70]. / 350 ÷ 7 = [50].",
+  "9dec77a988": "3 × 20 is / 3 groups of 2 *tens*. | 3 × 2 tens = [6] tens. / 3 × 20 = [60], not 6. / Tiny is [not right].",
+  "c92527b6ed": "I know 2 × 4 = 8. / So 2 × 4 *tens* / = 8 *tens*. | 2 × 4 = [8]. / 2 × 40 = [80].",
+  "8cd20b4e0d": "I know 5 × 2 = 10. / So 5 × 2 *tens* / = 10 *tens*. | 5 × 2 = [10]. / 5 × 20 = [100].",
+  "ee052b8e3b": "I know 8 ÷ 2 = 4. / So 8 *tens* ÷ 2 / = 4 *tens*. | 8 ÷ 2 = [4]. / 80 ÷ 2 = [40].",
+  "3589c41af6": "I know 6 × 3 = 18. / So 6 × 3 *tens* / = 18 *tens*. | 6 × 3 = [18]. / 6 × 30 = [180].",
+  "94805e2655": "I say each one / in *tens*. | 4 × 90 = 360: [true]. / 120 ÷ 4 is 30: [false]. / Both are 180: [true].",
+  "8587fdf7ba": "I know 4 × 2 = 8. / So 4 × 2 *tens* / = 8 *tens*. | 4 × 2 = [8]. / 4 × 20 = [80].",
+  "c1ad78e3f0": "I know 12 ÷ 3 = 4. / 120 is *12 tens*. | 12 tens ÷ 3 = [4] tens. / 120 ÷ 3 = [40].",
+  "89fd90993d": "I know 4 × 8 = 32. / So 4 × 8 *tens* / = 32 *tens*. | 4 × 80 = [320]. / I circle [c].",
+  "ecd63fe41e": "I say it in *tens*. / 210 is 21 tens. / 240 is 24 tens. | 3 × [70] = 210. / 240 ÷ 6 = [40].",
+  "68ede9983c": "*2 steps*: / first the cost, / then the change. | 4 × 30 = [120] dirhams. / 200 − 120 = [80]. / He gets [80] dirhams change."
+ }
+}

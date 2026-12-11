@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-and-subtract-100s",
+ "lines": {
+  "96e11e0913": "Give the split: 5 is 3 and 2 is written. Student does 13 − 3 = 10, then 10 − 2.",
+  "8037f5b0dc": "Smaller: count the sides of a triangle first (3). Then the 5-sided shape.",
+  "68db073d6b": "Fewer: 2 coins only, 25 dh and 10 dh. Then add the last 10 dh.",
+  "1045aa15d1": "Prerequisite first: count in 3s: 3, 6, 9. Then 5 groups of 3.",
+  "17de326562": "Pair it: 5 + 3 = 8, then 8 − 5. Say: subtract undoes add.",
+  "3d85da3c48": "Prerequisite first: say 461 as 4 hundreds, 6 tens, 1 one. Then point to the hundreds digit.",
+  "017fafaa81": "Smaller: read 1 hundred and 2 tens first (120). Then 5 hundreds and 2 tens.",
+  "11a113106a": "Prerequisite first: 4 + 2 = 6. Then say it in hundreds: 4 hundreds plus 2 hundreds.",
+  "89ce149687": "Prerequisite first: 4 + 2 = 6. Then 400 + 200. Then 434 + 200.",
+  "f591e09e2d": "Prerequisite first: 6 − 4 = 2. Then 600 − 400. Then 634 − 400.",
+  "90d8f31774": "Give the split: 523 is 500, 20 and 3 is written. Student does 500 + 200 only, then puts it back.",
+  "3a7993185f": "Prerequisite first: 4 − 3 = 1. Then 400 − 300. Then 412 − 300.",
+  "a555162b2e": "Prerequisite first: 5 − 4 = 1, so 500 − 400 = 100. Then 547 − 400.",
+  "0b9ae4c858": "Prerequisite first: 7 − 2 = 5 and 5 + 2 = 7. Say: add undoes subtract. Then 721 + 200.",
+  "c664bbaeb2": "Prerequisite first: 3 + 3 = 6, so 300 + 300 = 600. Then 351 + 300.",
+  "2ea0a8d362": "Smaller: whole 800, one part 500 first. Then whole 872, part 572.",
+  "14e4606576": "Fewer: do step 1 only, 731 − 300. Then give 431 for step 2.",
+  "b1a299daaf": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3c48f7b3eb": "Prerequisite first: 7 − 4 = 3. Then 700 − 400. Then 726 − 400.",
+  "d405d5b4bf": "Prerequisite first: 4 + 3 = 7. Then 4 hundreds plus 3 hundreds.",
+  "3538e66127": "Fewer: do 148 + ? = 648 only. Ask, the hundreds went from 1 to what?",
+  "2cbe79897e": "Prerequisite first: 7 − 7 = 0. Then 700 − 700 = 0. Then 736 − 700.",
+  "a02487271b": "Fewer: do step 1 only, 295 + 400. Then give 695 and do step 2.",
+  "26b90a7e7e": "Smaller: 900 − 500 first. Then 963 − 500. Ask, which digit changed?"
+ }
+}

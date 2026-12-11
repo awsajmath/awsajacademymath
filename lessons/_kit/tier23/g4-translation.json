@@ -1,0 +1,30 @@
+{
+ "slug": "g4-translation",
+ "lines": {
+  "df61ed2207": "Give the fact: 5 × 8 = 40 is written. Student adds 2 more eights.",
+  "8f1a251bf2": "Smaller: perimeter of a square with 4 cm sides first (4 × 4). Then 6 sides.",
+  "e2f6efda14": "Smaller: 0.05 as a fraction first (5 hundredths). Then 0.35.",
+  "e0230e7b7d": "Give the first step: the ones, 6 + 8 = 14, are done with the 1 ten written. Student goes on.",
+  "e003a4b00b": "Smaller: count 2 jumps on the grid first. Then A to B.",
+  "4e02c84c9b": "Choice of 2: left or right? Student holds up the left hand L first.",
+  "ba524822a9": "Smaller: move A 1 square down first. Then 3.",
+  "8577fb63f2": "Act it out: slide a book 2 steps across the desk without turning it. Ask, did it change?",
+  "e88ecf5955": "Fewer: move 4 right only and mark it. Then 2 up.",
+  "366bd97366": "Fewer: move 1 vertex 3 right only. Then the other 3 vertices.",
+  "9b057129a3": "Give the first step: the top-left vertex of A and B are marked. Student counts right, then down.",
+  "ea752989cd": "Fewer: move 1 vertex 5 left only. Then the other 2.",
+  "98ebf14e49": "Give the first step: 1 vertex is moved 2 right, 3 down. Student moves the others.",
+  "4bbadbe8d4": "Choice of 2: left or right? Then up or down? Count from 1 marked vertex.",
+  "cb9effeb63": "Prerequisite first: is B the same size as A? Then count 1 vertex move.",
+  "6c595701b1": "Fewer: move 3 right only and mark it. Then 1 down.",
+  "f927bdd403": "Fewer: move 1 vertex 4 left only. Then the other 3.",
+  "39c13be0c0": "Give the first step: the same vertex is marked on A and B. Student counts.",
+  "0c4b948d8f": "Give the first step: 1 vertex is moved 3 right, 2 up. Student moves the others.",
+  "5603f2b96d": "Choice of 2: left or right? Then up or down? Count from 1 marked vertex.",
+  "d7f3f343b6": "Fewer: check B and C only. Ask, same way up or flipped?",
+  "452bc768b3": "Fewer: do the across moves only: 4 right, 2 left is 2 right. Then up and down.",
+  "434d043bb5": "Act it out: walk 3 steps right, then walk back. Ask, which way is back?",
+  "7a9198af56": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8e6b574f0b": "Choice of 2: left or right? Then up or down? Count from 1 marked vertex."
+ }
+}

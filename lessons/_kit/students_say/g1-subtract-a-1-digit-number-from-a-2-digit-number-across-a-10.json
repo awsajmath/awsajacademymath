@@ -1,0 +1,24 @@
+{
+ "slug": "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+ "scripts": {
+  "6d1522b203": "*Take away* makes it less. / 6 and 3 make 9. | 9 − 3 = [6].",
+  "3ddbdb754e": "A circle has / a curved edge / and *no corners*. | I circle / [the circle].",
+  "efb0f16153": "I count the *value* / of each coin. | 25 + 5 = [30]. / It is [30] dirhams.",
+  "a90abe9da8": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "7ac7f2432e": "10 − 6 = 4. / One *ten fewer*: / the 30s. | 40 − 6 = [34].",
+  "e338db8322": "8 is the *whole*. / 6 is a part. | 8 is 6 / and [2].",
+  "00ada6c3a5": "15 is 10 and 5. / Take away the ones / to *land on the ten*. | 15 − 5 = [10].",
+  "fd10922cc7": "I *split* the number / I take away. / Jump back to the ten first. | 35 − 5 = 30. / 30 − 2 = [28].",
+  "6bf5f41e39": "45 needs 5 / to *reach 40*. / 8 is 5 and 3. | 45 − 5 = [40]. / 40 − 3 = [37].",
+  "0d424df8de": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 13 − 7 = [6]. / So 23 − 7 = [16].",
+  "bc419965bf": "43 is 3 more / than 40. / 7 is 3 and 4. | 43 − 3 = [40]. / 40 − 4 = [36].",
+  "c538875692": "I jump back / to the *ten* first. / 5 is 2 and 3. | 32 − 2 = [30]. / 30 − 3 = [27].",
+  "94d11af212": "I jump back / to the *ten* first. / 7 is 2 and 5. | 22 − 2 = [20]. / 20 − 5 = [15].",
+  "35d6d114a2": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 11 − 4 = [7]. / So 31 − 4 = [27].",
+  "5c8380116c": "I jump back / to the *ten* first. / 7 is 4 and 3. | 34 − 4 = 30. / 30 − 3 = [27], not 33. / I circle [No].",
+  "665484ef60": "36 is 6 more / than 30. / 8 is *6 and 2*. | 36 − 6 = [30]. / 30 − 2 = [28].",
+  "2a3e78a189": "I *split* 9 / to reach 10 first. / 9 is 2 and 7. | 12 − 2 = [10]. / 10 − 7 = [3].",
+  "c398239fdd": "I jump back / to the *ten* first. / Then take away the rest. | The answers are / [24], [55], / [24] and [65].",
+  "f696bd86bc": "I jump back / to the *ten* first. / 9 is 6 and 3. | 46 − 6 = [40]. / 40 − 3 = [37]."
+ }
+}

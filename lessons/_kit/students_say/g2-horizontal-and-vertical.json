@@ -1,0 +1,29 @@
+{
+ "slug": "g2-horizontal-and-vertical",
+ "scripts": {
+  "2984b3408c": "*Multiply* is equal groups. / 6 groups of 4. | 3 × 4 = 12. / Double 12 is 24. / 6 × 4 = [24].",
+  "4825ef3f37": "The long hand / moves in *5s*. | 2 to 9 is 7 jumps. / 7 jumps of 5 / is [35] minutes.",
+  "65c3c2f8e5": "Tens with *tens*. / Ones with *ones*. | 30 + 20 = 50. / 4 + 5 = 9. / 34 + 25 = [59].",
+  "2c0eeeaca5": "A *corner* is where / 2 sides meet. | 4 sides, / so [4] corners.",
+  "18d3a829f3": "A *right angle* / is a square corner. | The corner fits. / It is a right angle: / [yes].",
+  "a1bc683d5f": "An *acute* angle / is less than / a right angle. | [B] is acute.",
+  "9891761975": "A *straight* line / does not bend. | This line curves. / It is straight: [no].",
+  "263d36f69b": "*Horizontal* goes across. / *Vertical* goes up and down. / A slope is *neither*. | Vertical is [straight up and down].",
+  "5078464d58": "*Horizontal* lines / go straight across, / long or short. | A slopes. D curves. / [B] and [C] are horizontal.",
+  "47d936da19": "*Vertical* lines / go straight up and down. | B slopes. D goes across. / [A] and [C] are vertical.",
+  "b74b2810aa": "I look at / *each side*. | A [both], B [neither], / C [both], D [H].",
+  "517d93aac2": "A line of symmetry / is a *fold line*. | A is [vertical]. / B is [horizontal]. / C is [neither].",
+  "391045bc61": "*Horizontal* goes / straight across. / I count the squares. | My line goes across / [4] squares.",
+  "f7a1124509": "*Vertical* goes / straight up and down. | O curves. S curves. / [T], [L] and [H] / have a vertical line.",
+  "fcf1d07a79": "*Horizontal* lines / go straight across, / long or short. | [A] and [D] / are horizontal.",
+  "76a98229e3": "*Vertical* lines / go straight up and down, / long or short. | [B] and [C] / are vertical.",
+  "da89c01684": "I look at the *direction*, / not the length. | A is [neither]. / B is [horizontal]. / C is [vertical].",
+  "62c0925b03": "2 sides across, / 2 sides *up and down*. | I drew a / [rectangle or square].",
+  "cf6e254f76": "*Horizontal* goes across. / *Vertical* goes up and down. | Across is [horizontal]. / Down is [vertical].",
+  "c6157d07e8": "*Vertical* goes / straight up and down. / I count the squares. | My line goes down / [3] squares.",
+  "931516b890": "I look at the *direction*, / not the length. | It slopes, so it is neither. / It is [false].",
+  "6961225e13": "I look for sides / *across* and *up and down*. | A slopes. C has only / a horizontal side. / I circle [B].",
+  "314e5600d4": "I fold the rectangle / in *half* two ways. | Line 1 is [vertical]. / Line 2 is [horizontal].",
+  "e408d685c6": "*Horizontal* goes across. / *Vertical* goes up and down. | [1 line across], / [1 line up and down]."
+ }
+}

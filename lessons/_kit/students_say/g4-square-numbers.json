@@ -1,0 +1,28 @@
+{
+ "slug": "g4-square-numbers",
+ "scripts": {
+  "d76b254adb": "6 groups of 8 / is *5 groups* and 1 more. | 40 + 8 = [48]. / 6 × 8 = [48].",
+  "e0a0067620": "A pint is smaller, / so *more pints*. / 1 quart is 2 pints. | 4 × 2 = [8]. / 4 quarts = [8] pints.",
+  "303312b517": "*Perimeter* is / the distance around. / I add all 4 sides. | 5 + 3 = 8. / 8 + 8 = [16]. / The perimeter is [16] cm.",
+  "0f20ef8267": "Nearest 100: / I check the *tens*. / 3 is less than 5. | 4,637 rounds to [4,600].",
+  "cd279f4ef7": "6 groups of 6 / is *5 groups* and 1 more. | 30 + 6 = [36]. / 6 × 6 = [36].",
+  "b61ed5320e": "3 *groups* of 3. | 3, 6, 9. / 3 × 3 = [9].",
+  "fb10333515": "4 rows of 4 / is *4 groups* of 4. | 4 × 4 = [16]. / There are [16] squares.",
+  "8321e30b06": "A *square number* / is a number times itself. / Its array is a square. | 4 × 4 = [16]. / So 16 is / a [square number].",
+  "512bdb0aa6": "3 rows of 3 / is a *square*. / 3 squared is 3 × 3. | 3 × 3 = [9]. / 3 squared = [9].",
+  "e3a25e63e5": "A square has / the *same rows and columns*. / 3 × 4 is a rectangle. | 12 is [not] a square number. / I circle [No].",
+  "cb2d73e24f": "*Squared* means / times itself. | 5 squared = 5 × 5 / = [25].",
+  "f766188185": "A *square number* / is a number times itself. | 4 × 4 = [16]. / 5 × 5 = [25]. / I circle [16] and [25].",
+  "c9a1844666": "*Squared* means times itself, / not times 2. | 4 squared = 4 × 4. / It is [16], not 8. / Tiny is [false].",
+  "f8d5ebbcff": "5 rows of 5 / is a *square*. / 5 squared is 5 × 5. | 5 × 5 = [25]. / 5 squared = [25].",
+  "3acdfb1c47": "*Squared* means / times itself. | 2 × 2 = [4]. / 7 × 7 = [49].",
+  "8480adc573": "1, 4, 9 are / *square numbers*. / The next is 4 × 4. | 4 × 4 = [16]. / 5 × 5 = [25].",
+  "868068a1bd": "*Squared* means / times itself. | 8 squared = 8 × 8 / = [64]. / I circle [b].",
+  "29054d18b5": "*Squared* means / times itself, / not times 2. | 9 × 9 = 81: [true]. / 10 × 10 = 100: [false]. / 1 × 1 = 1: [true].",
+  "62935bc373": "5 × 5 = 25. / 6 × 6 = 36. / 30 is *between* them. | 30 is [not] a square number. / I circle [No].",
+  "3aa3990224": "A 9 by 9 square / has *9 squared* tiles. | 9 × 9 = [81]. / 81 − 50 = [31]. / [31] more tiles.",
+  "1f44997436": "A *square number* / is a number times itself. | 25 = [5] × [5]. / 25 is 5 squared. / It is a square number: [yes].",
+  "bc9b6b61fc": "*Squared* means times itself, / not times 2. | 6 squared = 6 × 6. / It is [36]. / Tiny did [6 × 2].",
+  "777e427891": "A *square number* / is a number times itself. | 4 × 4 = [16]. / 4 rows of 4 / make a [square]."
+ }
+}

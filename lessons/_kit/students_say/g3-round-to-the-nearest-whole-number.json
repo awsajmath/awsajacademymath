@@ -1,0 +1,30 @@
+{
+ "slug": "g3-round-to-the-nearest-whole-number",
+ "scripts": {
+  "6876f8e4a8": "*Multiply* is equal groups. / 9 groups of 6. | 9 × 6 = [54].",
+  "396af5a27b": "Tenths are the first place / *after the point*. | 7 tenths is [0.7].",
+  "13891f3070": "40 is *4 tens*. / 3 × 4 = 12. | 3 × 4 tens = 12 tens. / 3 × 40 = [120].",
+  "db81be9842": "Ones under ones. / Not enough? / I *exchange* from the next column. | 500 − 236 = [264].",
+  "5c32ad657e": "32 is between / 30 and 40. / It is *closer* to 30. | 32 rounds to [30].",
+  "39c875af60": "4.3 is 3 tenths from 4 / and 7 tenths from 5. / *Fewer* tenths is closer. | 4.3 is closer to [4].",
+  "3646b6ceba": "The digit *after the point* / is the tenths. | The tenths digit / in 6.7 is [7].",
+  "0796a9dbb7": "*Halfway* is .5. / Halfway rounds up. | 6.5 rounds to [7].",
+  "7e4814d7f2": "6.7 is between / 6 and 7. / It is *after halfway*. | 6.7 rounds to [7].",
+  "4f4f57071b": "3.2 is between / 3 and 4. / It is *closer* to 3. | 3.2 rounds to [3].",
+  "7973b37cb0": "9.5 is *halfway*. / Halfway rounds up. | 9.5 rounds to [10].",
+  "39e62ed81e": "4.3 is between / 4 and 5. / It is *closer* to 4. | 4.3 rounds to [4].",
+  "6e054522be": "After 7.9 / comes *8*. / 7.4 is before halfway. | The ends are [7] and [8]. / 7.4 rounds to [7].",
+  "3fdffc7342": "8.2 is between / 8 and 9, not 7 and 8. / It is *closer* to 8. | 8.2 rounds to [8]. / Tiny is [False].",
+  "d7e4a95576": "21.8 is between / 21 and 22. / It is *after halfway*. | 21.8 rounds to [22]. / I circle [b].",
+  "71b497f24b": "2.4 is between / 2 and 3. / It is *closer* to 2. | 2.4 rounds to [2].",
+  "06a1f3b6f3": "4.5 to 5.4 / round to *5*. / 5.5 rounds up to 6. | I circle / [4.6] and [5.4].",
+  "26e804d745": "31.5 to 32.4 / round to *32*. | For example, / [31.8] and [32.3].",
+  "60e94ac541": "2 tenths rounds down. / 7 tenths *rounds up*. | 4.2 rounds to [4]. / 13.7 rounds to [14].",
+  "85b0be9f6b": "3.5 is *halfway*. / Halfway rounds up. | 3.5 rounds to [4]. / It rounds [up].",
+  "17adb0f945": "15.8 is between / 15 and 16. / It is *closer* to 16. | 15.8 rounds to [16].",
+  "b9e60e3b7c": "The *tenths digit* tells me. / 5 or more rounds up. | 1.8 rounds to [2]. / 4.2 rounds to [4].",
+  "db042de4fc": "0.9 is *closer* to 1. / 99.8 is closer to 100. | 0.9 rounds to [1]. / 99.8 rounds to [100].",
+  "efdb74f68f": "QR 3.60 is between / QR 3 and QR 4. / 6 tenths *rounds up*. | QR 3.60 rounds to QR [4].",
+  "865d69ed0d": "3.5 is *halfway*. / Halfway rounds up. | 3.5 rounds to [4]. / Rosie is [False]."
+ }
+}

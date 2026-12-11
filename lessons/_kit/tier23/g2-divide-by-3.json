@@ -1,0 +1,29 @@
+{
+ "slug": "g2-divide-by-3",
+ "lines": {
+  "8e787f100d": "Smaller: 2 groups of 5 first (10). Then 4 groups of 5.",
+  "a2f4ac2949": "Say it first: count in 3s to 9 with cube towers. Then go on to 15.",
+  "526f1291a7": "Give the split: 6 is 4 and 2 is written. Student does 14 − 4, then 10 − 2.",
+  "7d8934ad78": "Smaller: 46 + 10 first (56). Then add 2 more tens.",
+  "177967c3df": "Smaller: 2 groups of 3 first (6). Then count on in 3s to 6 groups.",
+  "6035970851": "Say it first: count in 3s to 15 together. Then check 6, 10, 14 and 15.",
+  "300967084c": "Point: student touches each ring and counts. Then says 4 groups of 3.",
+  "b630068b00": "Act it out: 3 students share 12 cubes, 1 at a time. Then make towers of 3.",
+  "1c321ce410": "Act it out: 3 students share 6 counters, 1 at a time. Count 1 team.",
+  "5658a037f5": "Smaller: 9 cakes in groups of 3 first (3). Then 21 cakes.",
+  "b93e49480a": "Smaller: jumps of 3 to 12 first (4 jumps). Then to 24.",
+  "6c56ac388c": "Smaller: 9 in groups of 3 first (3 groups). Then 18.",
+  "aded6fe5c6": "Prerequisite first: 3 ÷ 3 = 1, so 3 tens ÷ 3 = 1 ten. Then 30 ÷ 3.",
+  "b84912cda3": "Fewer: check 15 ÷ 3 = 5 only. Then 27 ÷ 3 = 8, count in 3s to 27.",
+  "9ef543b8b6": "Smaller: share 6 into 3 pots first (2). Then 15.",
+  "1d6529c65c": "Partly done: the first 3 jumps are drawn. Student draws on to 27 and counts.",
+  "ac18adf48f": "Prerequisite first: 15 in groups of 3 with cubes. Then ask, is 12 right?",
+  "d74277d5aa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b61922cbfc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a74ec64fa1": "Point: student touches each ring and counts. Then says 12 ÷ 3.",
+  "8995ec8e71": "Give the fact: 3 × 3 = 9 is written. Student says 9 ÷ 3.",
+  "033a02539e": "Smaller: 12 ÷ 3 first (4). Then count on in 3s to 24.",
+  "70a525e1e4": "Choice of 2: show only a) 5 and b) 6. Count in 3s to 18.",
+  "81ce2fd17f": "Give the first step: 15 + 12 = 27 children is written. Student makes teams of 3."
+ }
+}

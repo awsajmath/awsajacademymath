@@ -1,0 +1,24 @@
+{
+ "slug": "pk-conceptual-subitising-to-5",
+ "scripts": {
+  "0da75eb8de": "The next number / is *1 more*. | 2, 3, 4, / [5].",
+  "b3e0af53a9": "*Zero* means / none. | I circle / [the empty plate].",
+  "43c4b64487": "A *square* has / 4 sides the same. | I circle / [the square].",
+  "5effe25987": "The *heavier* side / goes down. | The [brick] / is heavier.",
+  "9f36cd4354": "I *see* 3 / without counting. | [The plate on the right] / has 3.",
+  "a7944a88a2": "The *whole* is / all of them. | 4 and 1 / make [5].",
+  "df85f8cdc4": "Each color / is a *part*. | In all means / [all of them] together.",
+  "e1ca101bc6": "I *see* the parts. / I do not count. | I see [2] red / and [3] yellow. / [5] in all.",
+  "5a03949a3d": "Each color / is a *part*. | I see [1] red / and [3] yellow. / [4] in all.",
+  "ebad6869fb": "3 and 1. / I put them *together*. | There are [4] in all.",
+  "45ec058f8b": "The parts change. / The *whole stays* 5. | [3] light / and [2] dark. / [5] in all.",
+  "504caece17": "I move the dots. / The *same* parts. | [Yes]. / 2 red and 3 yellow / on both plates.",
+  "2c9a32fd0e": "I find / a *group* I know. | I see [4] and [1]. / [5] in all.",
+  "239dc7bfde": "I see the *parts*, / then the whole. | 2 and 1. / [3] in all.",
+  "eb9b3af13f": "I see the *parts*, / then the whole. | 2 and 2. / [4] in all.",
+  "b4b07a7920": "I see the *parts*, / then the whole. | 3 and 2. / [5] in all.",
+  "e8fb60a03c": "I move the dots. / The *whole stays* / the same. | I see [1] and [4]. / [5] in all. / Still [5].",
+  "9bd6d6551d": "Each color / is a *part*. | 1 and 3. / [4] in all.",
+  "268b3c7f84": "Each color / stays *together*. | 2 and 2. / [4] in all."
+ }
+}

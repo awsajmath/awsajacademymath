@@ -1,0 +1,30 @@
+{
+ "slug": "g3-compare-numbers-to-10000",
+ "lines": {
+  "427a9b3f7d": "Give the first step: 40 + 30 = 70 is written. Student adds 6 + 7, then 70 + 13.",
+  "cdeb05f6ec": "Smaller: 3 tens, 0 ones first (30). Ask, why the 0? Then 3 thousands, 0 hundreds, 4 tens, 6 ones.",
+  "7d7d293fe0": "Choice of 2: 40 or 50? Show 47 on a number line from 40 to 50 first.",
+  "4eefb16607": "Smaller: 25 dh + 25 dh first (50 dh). Then add 10 dh.",
+  "c7098ae89b": "Prerequisite first: point to H, T, O over 509 and name each digit. Then say the hundreds.",
+  "ccab7cef48": "Prerequisite first: compare 5 and 3. Then 500 and 300, then 523 and 352.",
+  "6d240a5abc": "Prerequisite first: compare 45 and 29. Then put 1 hundred with each.",
+  "6c89563af7": "Point: student points along Th, H, T, saying same, same, same. Then compares the ones, 1 and 8.",
+  "3ce4077270": "Prerequisite first: compare 3 and 2. Then 3 thousands and 2 thousands.",
+  "b9a3a19dad": "Point: student points to Th, H, T, saying same. Then compares the ones, 1 and 8.",
+  "3c116a620a": "Prerequisite first: write 902 and 1,650 in a Th H T O chart. Ask, which one has thousands?",
+  "3005862ed6": "Prerequisite first: compare 7 and 5. Then 718 and 518, then the thousands.",
+  "a188fb13bb": "Fewer: check 7,000 and 985 first (thousands only). Then 4,499 and 4,526.",
+  "7920459086": "Choice of 2: say both sentences aloud. Compare the hundreds, 7 and 6, then choose.",
+  "1d39f2a22b": "Prerequisite first: compare 89 and 95. Then put QR 4,700 with each.",
+  "01b34feb8f": "Prerequisite first: compare 1 hundred and 5 hundreds. Then 3,195 and 3,591.",
+  "6de706e93f": "Prerequisite first: write 800 in a Th H T O chart with 0 thousands. Then compare.",
+  "d6a8ae29b5": "Choice of 2: try only 5 and 7. Ask, which makes it true? Then try 6.",
+  "6973b3d7ab": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3d684e6fdc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0f174fdba6": "Prerequisite first: count the thousands counters only, 1 and 2. Then write the sign.",
+  "e66c4f5e98": "Point: student points to Th and H, saying same. Then compares the tens, 0 and 3.",
+  "a3cc95da31": "Prerequisite first: compare 12 and 21. Then read 4,512 > 4,521 and check it.",
+  "dc9b5eb222": "Prerequisite first: compare 500 and 60. Then put 2 thousands with each.",
+  "dc658f52d3": "Smaller: make the greatest number with 2 cards first (7 and 4: 74). Then use all 4."
+ }
+}

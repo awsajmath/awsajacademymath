@@ -1,0 +1,31 @@
+{
+ "slug": "g3-multiples-of-3",
+ "lines": {
+  "6326e93afb": "Give the first step: 60 + 20 = 80 is written. Student adds the ones.",
+  "e1b1ee0320": "Smaller: 85 − 42 first (ones, then tens). Then 485 − 142.",
+  "f1539e691b": "Prerequisite first: compare 68 and 86. Then 468 and 486.",
+  "a43cf51bad": "Prerequisite first: count the minute numbers in 5s: 1 is 5, 2 is 10. Then read the hand on 5.",
+  "d2987aa545": "Prerequisite first: count 3, 6, 9 on fingers, 3 at a time. Then 1 more group.",
+  "335f3277d1": "Smaller: 2 groups of 3 first (3, 6). Then 4 groups.",
+  "823a3dfa63": "Give the fact: 4 × 3 = 12. Student says 12 ÷ 3.",
+  "e685eb1cbb": "Act it out: make 12 counters into groups of 3. Ask, any left over?",
+  "a41dcc5372": "Smaller: 2 groups of 3 first (3, 6). Then 4 groups.",
+  "8866d57e50": "Give the split: 19 is 10 and 9 is written. Student does 10 × 3, then 9 × 3.",
+  "cb72dab4a6": "Fewer: fill the first box only (12 + 3). Then the next.",
+  "1cae658b61": "Fewer: color the multiples of 3 to 15 only. Ask, what pattern do you see?",
+  "20240d9e36": "Give the fact: 11 × 3 = 33. Student says Eva's number.",
+  "c6ffe1929f": "Smaller: 2 weeks first (QR 3 + QR 3). Then 5 weeks.",
+  "79b8fe20cd": "Give the fact: 5 × 3 = 15. Student counts on 2 more threes.",
+  "c477d38f31": "Give the first step: 5 × 3 = 15 is written. Student adds 1 more 3.",
+  "de85f0d165": "Act it out: make 16 counters into groups of 3. Ask, any left over?",
+  "661062ee43": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e2be35c931": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f9780d22d4": "Fewer: fill the first box only (24 + 3). Then the next.",
+  "fa3f536a4c": "Prerequisite first: count in 3s to 21 aloud. Then circle each number you said.",
+  "39237ab9b4": "Give the split: 15 is 10 and 5 is written. Student does 10 × 3, then 5 × 3.",
+  "57d35c8b2b": "Fewer: check the first equation only (8 × 3 = 24). Then the second.",
+  "4402862eb7": "Fewer: step 1 only, 7 × 3 = 21 cm. Then ask, how much taller than 7?",
+  "9916674c43": "Smaller: 2 weeks first (QR 3 + QR 3). Then 5 weeks.",
+  "4d8a2ad55f": "Fewer: step 1 only, 7 × 3 = 21 cm. Then ask, how much taller than 7?"
+ }
+}

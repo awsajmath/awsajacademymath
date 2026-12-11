@@ -1,0 +1,30 @@
+{
+ "slug": "g4-add-whole-numbers-with-more-than-four-digits",
+ "scripts": {
+  "82f811f326": "8 is 2 fours. / 7 × 8 is / *double* 7 × 4. | 28 + 28 = 56. / 7 × 8 = [56].",
+  "5408c40323": "1,000 more changes / the *thousands* digit. | 3 + 1 = 4. / 1,000 more than 23,456 / is [24,456].",
+  "9c2dc00400": "46,382 is between / 46,000 and 47,000. / It is *closer* to 46,000. | 46,382 rounds to [46,000].",
+  "c4d6045e93": "*Perimeter* is the distance around. / Long sides: 6 + 6 = 12. / Short sides: 4 + 4 = 8. | 12 + 8 = [20]. / The perimeter is [20] cm.",
+  "bb5366ff3f": "*Ones under ones*. / I add each column. | 413 + 203 = [616].",
+  "6cee13734b": "10 ones make *1 ten*. | 12 ones = [1] ten / and [2] ones.",
+  "f296fe3fc7": "12 hundreds: I *exchange* / 10 hundreds for 1 thousand. | 4,714 + 4,561 = [9,275].",
+  "3f0dcd1951": "*Ones under ones*. / I start with the ones. / 10 ones make 1 ten. | 12 ones: I *exchange* / 10 ones for [1 ten]. / [2] ones are left.",
+  "ee94531a37": "*Ones under ones*. / Each column is less than 10. / No exchange. | 26,584 + 13,201 = [39,785].",
+  "669df458ec": "15 ones: I *exchange* / 10 ones for 1 ten. / 11 tens: exchange again. | 25,367 + 14,448 = [39,815].",
+  "e9f1dfaa6b": "*Ones under ones*. / 12,475 has 5 digits. / Its 1 is in the ten thousands. | 324,846 + 12,475 / = [337,321].",
+  "b7b8118404": "10 hundreds: I *exchange* / 10 hundreds for 1 thousand. | 8,113 + 3,926 = [12,039].",
+  "de0daf19bf": "Tiny did not *line up* / the digits. / *Ones under ones*. | 17,654 + 2,935 = [20,589]. / Tiny is [false].",
+  "6672acb321": "I *count on* to 10,000. / 2, then 30, / then 600, then 4,000. | 5,368 + [4,632] = 10,000. / I circle [a].",
+  "02a6989b86": "*Total* means add. / *Ones under ones*. / 15 hundreds: I exchange. | 53,640 + 12,930 = [66,570]. / There are [66,570] fans.",
+  "4480420796": "*Ones under ones*. / Each column is less than 10. / No exchange. | 43,215 + 25,432 = [68,647].",
+  "8bfe4ea366": "15 ones: I *exchange* / 10 ones for 1 ten. | 36,458 + 21,327 = [57,785].",
+  "0fe0283f30": "*Ones under ones*. / 8,349 has 4 digits. / Its 8 is under the 2. | 52,764 + 8,349 = [61,113].",
+  "054b8060cc": "10 or more in a column: / I *exchange*. / 3 exchanges here. | 245,768 + 132,453 / = [378,221].",
+  "7a688d5796": "I add each pair. / *Greater than* 50,000 / means more, not equal. | b) [51,050] and d) [51,100]. / I circle [b] and [d].",
+  "3e675d0a9d": "*Total* means add. / *Ones under ones*. | 23,450 + 8,675 = [32,125]. / The school spends QR [32,125].",
+  "3f7ebeb20a": "*Total* means add. / I add 2 numbers first, / then the third. | 35,480 + 32,490 = [67,970]. / 67,970 + 42,630 = [110,600].",
+  "6a5db96899": "14 ones: I *exchange* / 10 ones for 1 ten. / Kim forgot the 1 ten. | 46,375 + 28,519 = [74,894]. / Kim is [false].",
+  "c03afe6de0": "*Ones under ones*. / 4,352 has 4 digits. | 32,461 + 4,352 = [36,813].",
+  "8222203850": "12 tens: I *exchange*. / 15 hundreds: exchange again. | 54,937 + 23,592 = [78,529]."
+ }
+}

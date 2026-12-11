@@ -1,0 +1,30 @@
+{
+ "slug": "g1-make-tally-charts",
+ "scripts": {
+  "d9224439c3": "Each step / adds *2 more*. | 2, 4, 6, / then [8], [10].",
+  "c646966e8d": "1 *half* is 1 / of 2 equal parts. | 1 of 2 equal parts / is shaded: [yes].",
+  "77f066d0ab": "The digit's *place* / gives its value. | 4 tens is 40. / 7 ones is 7. / The number is [47].",
+  "b2aa257c80": "Add *tens* like ones. / 3 + 2 = 5. | 3 tens + 2 tens / = [5] tens. / 30 + 20 = [50].",
+  "68e40f7717": "Each step / adds *5 more*. | 5, 10, [15], / 20, [25].",
+  "662bc7ae0e": "*10 and* some ones / is a teen number. | 10 + 2 = [12].",
+  "0508df7e3e": "I count / *only the circles*, / each one once. | There are [4] circles.",
+  "8c5bd5351b": "*1 mark* for each thing. / The 5th mark / closes the gate. | 5 and 2 more / is [7].",
+  "c0623254ce": "The *gate* is 5. / I count on the rest. | 5, 6, 7, 8. / There are [8].",
+  "f371fb299b": "*1 mark* for each thing. / The 5th mark / closes the gate. | 5, 10, 11, 12. / [2] gates / and [2] marks.",
+  "7d20ffcab0": "*1 mark* for each shape. / I cross each one off. | Square [5], / triangle [7], / circle [3].",
+  "11287dd239": "Each *gate* is 5. / I count in 5s, then on. | 5, 10, 15, 16, 17. / There are [17].",
+  "e188fb1418": "6 is *5* and 1 more. | I draw [1] gate / and [1] mark.",
+  "10506d3b1e": "*1 mark* for each shape. / I cross each one off. | Square [6], / triangle [8], / circle [4].",
+  "897a64b786": "I *compare* the totals. | 8 is [greater] than 6. / There are more [triangles].",
+  "290d787521": "The *gate* is 5. / I count on the rest. | 5, 6, 7, 8, 9. / There are [9].",
+  "eec734b66c": "The tally and the total / show the *same number*. | Apple [11]. / Banana: [8] marks. / Pear [6].",
+  "a562c64293": "I *sort*, then tally / one shape at a time. | Star [9]: / 1 gate and 4. / Circle [5]: 1 gate.",
+  "88e11cb3f3": "14 is 5, 10 / and *4 more*. | I draw [2] gates / and [4] marks.",
+  "8d13d38948": "7 is *5* and 2 more. | I draw [1] gate / and [2] marks.",
+  "662a006dd4": "13 is 5, 10 / and *3 more*. | 5, 10, 11, 12, 13. / [2] gates / and [3] marks.",
+  "fb36c24016": "The *total* is / all the shapes together. | 6 + 8 = [14]. / 14 + 4 = [18]. / There are [18] shapes.",
+  "c8aa9ca2b2": "*How many more* / is the difference. | 6 − 4 = [2]. / There are [2] more squares.",
+  "a78396a43b": "The *gate* is 5. / 1 more mark makes 6. | 5 + 1 = [6]. / Sam is [not] right.",
+  "771c94874e": "Each *gate* is 5. / I count in 5s, then on. | 5, 10, 11. / There are [11]."
+ }
+}

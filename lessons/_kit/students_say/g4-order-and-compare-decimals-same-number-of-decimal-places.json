@@ -1,0 +1,29 @@
+{
+ "slug": "g4-order-and-compare-decimals-same-number-of-decimal-places",
+ "scripts": {
+  "9d7daab141": "*Divide* undoes multiply. / 7 times what is 63? | 7 × 9 = 63. / 63 ÷ 7 = [9].",
+  "cab72b5e4d": "The *0s hold* / the tenths and hundredths. | 9 thousandths / is [0.009].",
+  "6c25a17071": "1 third means / 1 of *3 equal parts*. | 18 ÷ 3 = [6]. / 1 third of 18 / is [6].",
+  "bca65806f9": "I multiply / *each part* by 3. / 46 is 40 and 6. | 40 × 3 = [120]. / 6 × 3 = [18]. / 46 × 3 = [138].",
+  "73a2b88f24": "I start at / the *greatest place*. / The first different digit decides. | 2 tens is less / than 4 tens. / 26 [<] 41.",
+  "a9bf6d5598": "*Tenths* is the first place / after the point. | In 8.63 / the tenths digit is [6].",
+  "d8a4084986": "*Fewest digits* / is the least. / Then I compare places. | [25], [52], [205].",
+  "7fba563141": "I line up / the *points*. / The left column decides first. | 7 tenths is more / than 1 tenth. / 0.712 [>] 0.199.",
+  "68aa92501b": "I start at / the *greatest place*. / The first different digit decides. | 7 tenths is more / than 1 tenth. / 0.712 [>] 0.199.",
+  "681b5d3522": "Tenths and hundredths / are the same. / The *thousandths* decide. | 4 thousandths is less / than 6 thousandths. / 0.814 [<] 0.816.",
+  "e72aa918a9": "Tenths are the same. / The *hundredths* decide. | 0 hundredths is less / than 4 hundredths. / [Sugar] has less mass.",
+  "97604c893e": "*Ascending* means / least first. / I compare the tenths first. | [0.358], [0.385], / [0.538], [0.853].",
+  "712ba6303e": "The *tenths* decide. / The 9s do not matter. | 3 tenths is more / than 2 tenths. / [0.312] is greater. Tiny is [wrong].",
+  "ec6dfdc325": "Numbers get greater / to the *right*. / Descending means greatest first. | [3.639], [3.631], / [3.628], [3.624].",
+  "b73b7b3605": "I start at / the *greatest place*. / The first different digit decides. | 9 tenths is more than 7. / 0.932 [>] 0.798. / 0.423 [>] 0.413.",
+  "42f8ed2aa8": "I start at / the *greatest place*. / The first different digit decides. | 0.026 [<] 0.206. / 1.208 [>] 1.198. / 3.087 [<] 3.102.",
+  "c64e10841a": "I count on / in *thousandths* / from 1.236. | 1.236 < [1.237] / < 1.241.",
+  "8a83c6c024": "I start at / the *greatest place*. / The first different digit decides. | 5 hundredths is more than 1. / 0.756 [>] 0.719. / 0.4 [=] 0.40.",
+  "550b2b2409": "*Ascending* means / least first. / I compare the tenths first. | [0.172], [0.209], / [0.379], [0.693].",
+  "bb29268527": "Tenths are the same. / The *hundredths* decide. | 5 hundredths is more / than 0 hundredths. / [0.458] is greater.",
+  "19d188b7a4": "A *zero at the end* / does not change the value. | 0.63 [<] 0.70. / 0.4 [=] 0.40. / 0.5 [>] 0.29.",
+  "8575087747": "I start at / the *greatest place*. / The first different digit decides. | [1.985 km], [2.002 km], / [2.212 km], [2.214 km].",
+  "be14af0d44": "The *tenths* decide. / 9 tenths is the most. | [0.917] is the greatest. / I circle [c].",
+  "1fdb77f05f": "Tenths are the same. / The *hundredths* decide. | 6 hundredths is more / than 5 hundredths. / [0.565] is greater."
+ }
+}

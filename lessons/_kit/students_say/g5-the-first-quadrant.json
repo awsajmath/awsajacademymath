@@ -1,0 +1,30 @@
+{
+ "slug": "g5-the-first-quadrant",
+ "scripts": {
+  "321f167cb9": "7 is *5 and 2*. / I multiply each part. | 8 × 5 = [40]. / 8 × 2 = [16]. / 8 × 7 = [56].",
+  "6c032287ef": "I *add the digits*. / If the sum divides by 3, / the number divides by 3. | 4 + 2 = 6. / 7 + 5 = 12. / [42] and [75] divide by 3.",
+  "7e6e8530b1": "I multiply *each place* by 3. / I *exchange* 10 for 1. | 1,245 × 3 / = [3,735].",
+  "69b53ca0d4": "The digit's *place* / gives its value. / After the point: tenths, hundredths. | The 6 is in the [hundredths]. / It is worth [0.06].",
+  "c7bbda6cf4": "I count *across* from 0. | The dot is [4] across.",
+  "eb014713bc": "x goes *across*. / y goes *up*. | The axis that goes up / is [the y-axis].",
+  "51e33ffa92": "In a pair, *x comes first*. / Across, then up. | In (5, 7), / [5] comes first.",
+  "6a37950a4b": "I start at the *origin*, (0, 0). / I go across first, / then up. | P is across [6], / up [3]. / P is [(6, 3)].",
+  "facde652e5": "I start at the *origin*. / Across first, then up. | Across [2], up [4]. / A is [(2, 4)].",
+  "458523268a": "No move is *0*. / Across first, then up. | B is [(0, 8)]. / C is [(9, 0)].",
+  "fe973e5e97": "I start at the *origin*. / Across first, then up. | A is [(6, 8)]. / B is [(3, 4)]. / C is [(0, 3)].",
+  "6dbf72e2b7": "A and B have / the same *y*: 4. / The line is y = 4. | A (1, 4), B (5, 4). / A new point is [(8, 4)].",
+  "94af0c5dd2": "I plot each pair: / *across* first, then up. / Then I join them. | A (7, 1), B (7, 4), / C (10, 1). / The shape is [a right triangle].",
+  "7b27c8099b": "The new corner is / *below* (9, 5): x is 9. / Across from (3, 1): y is 1. | The 4th corner / is [(9, 1)].",
+  "de4927b1f9": "I start at the *origin*. / Across first, then up. | A is [(4, 7)]. / B is [(8, 2)].",
+  "05621aa84f": "The first number is *across*. / The second number is up. | P: across [3], up [8]. / Q: across [6], up [2]. / R: across [5], up [5].",
+  "bbb0c17da5": "No move is *0*. / Across first, then up. | D is [(0, 7)]. / E is [(5, 0)].",
+  "80b69b4a06": "x goes *across*, y goes up. / The origin is (0, 0). | A: across [8], up [9]. / E is [on the y-axis], / up [5].",
+  "4df3c937f8": "A square has / *4 equal sides*. / 2 to 6 is 4. | 5 + 4 = [9]. / The corners are [(9, 2)] / and [(9, 6)].",
+  "bd10881f86": "Across first, / *then up*. | 3 across, 5 up / is [(3, 5)].",
+  "2a0838dca9": "On the *y-axis*, / x is 0. | 6 up on the y-axis / is [(0, 6)].",
+  "10e181ea91": "*Across* first, then up. / The order matters. | T is across 2, up 5: / [(2, 5)]. / Tiny is not right: [No].",
+  "0736e426bd": "A rectangle has / *4 right angles*. / I match the x and the y. | x is 3, y is 3. / The 4th corner is [(3, 3)].",
+  "b11cee2499": "J and K have / the same *x*: 4. / The line is x = 4. | J (4, 2), K (4, 7). / A new point is [(4, 9)].",
+  "8bd64f9c24": "The red corner has / the same *x* as (12, 10) / and the same *y* as (4, 6). | x is [12], y is [6]. / The red corner is [(12, 6)]."
+ }
+}

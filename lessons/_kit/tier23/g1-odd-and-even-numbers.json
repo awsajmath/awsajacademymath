@@ -1,0 +1,30 @@
+{
+ "slug": "g1-odd-and-even-numbers",
+ "lines": {
+  "6409fcf13c": "Smaller: 10 × 1 = 10, 10 × 2 = 20, then 10 × 3. Count in 10s each time.",
+  "0200fe91ec": "Prerequisite first: long hand on 12 is o’clock, long hand on 6 is half past. Then read this clock.",
+  "48222c6d63": "Fewer: count 10 dh and 10 dh first (20). Then add 5 dh and 1 dh.",
+  "426221ffbc": "Give the split: 7 is 5 and 2 is written. Student does 15 − 5, then 10 − 2.",
+  "1bb2481569": "Smaller: 2 + 2 first. Then add one more 2.",
+  "9d2ee7ac96": "Pattern first: 1 + 1, 2 + 2, 3 + 3, then 4 + 4.",
+  "2ecb22dc4f": "Choice of 2: point to the 4 and the 7. Ask, which digit tells the ones?",
+  "47e77dba5c": "Pair it: 2 counters, then 3. Ask, does every one have a partner? Then 6 and 7.",
+  "0c89dd0185": "Smaller: pair 4 first (even). Then 12. Ask, any left over?",
+  "9997b2c3eb": "Pair it: pair 12, then 13. Ask, what is different?",
+  "97e5162d1f": "Pattern first: 8, 18 and 28 are shaded. Then ask about 38.",
+  "c1b393171d": "Smaller: loop 3 in pairs first (odd). Then 9.",
+  "24c35ac571": "Pair it: 8 first, then 16. Ask, any left over each time?",
+  "ffacb0c5ca": "Fewer: check 5 and 10 only. Say the ones digit. Then the rest.",
+  "b339868365": "Pattern first: 10, 20 and 30 are even. Then ask, true or false, 70 is odd?",
+  "9a850b49b7": "Smaller: pair 4 first. Then 8. Ask, any left over?",
+  "440124e4d5": "Pair it: 10, then 11. Ask, what is different?",
+  "1c81e7ec16": "Fewer: check 12 and 15 only. Say the ones digit. Then the rest.",
+  "502819992f": "Pattern first: 16, 26 and 36 are all even. Then ask about ?6.",
+  "4de4086dfc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "747beca575": "Smaller: loop 4 in pairs first. Then 10.",
+  "c1cc5e9dec": "Pair it: 5 first, odd or even? Then 45. Ask, what is the same?",
+  "038c2486e8": "Prerequisite first: count in 2s from 2 to 12. Then go on from 14, 16.",
+  "b6326d3b72": "Smaller: 1 + 3 = 4 first. Is 4 even? Then 3 + 5.",
+  "2518a7e438": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

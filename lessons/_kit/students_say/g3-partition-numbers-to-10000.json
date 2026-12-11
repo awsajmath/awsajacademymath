@@ -1,0 +1,30 @@
+{
+ "slug": "g3-partition-numbers-to-10000",
+ "scripts": {
+  "87fb369b13": "8 *groups* of 6. / I split 8 into 5 and 3. | 5 × 6 = [30]. / 3 × 6 = [18]. / 8 × 6 = [48].",
+  "da39d08b17": "A *right angle* / is a square corner. | A square has / [4] right angles.",
+  "c489d60995": "The minute hand goes / *all the way* around. | 1 hour = [60] minutes.",
+  "0e0555cd02": "*Perimeter* is the distance / all around. | 6 + 3 + 6 + 3 / = [18] cm.",
+  "f4b050391a": "The digit's *place* / gives its value. | 342 = 300 + [40] + 2.",
+  "a66ec779d6": "The 2 is in / the *thousands* column. | The 2 is worth [2,000].",
+  "76db0f6e77": "*One digit* / in each column. | The number is [4,315].",
+  "f3f5ff00a0": "*Partition* means split / into parts. | 2 thousands is [2,000]. / 2,144 = [2,000] + [100] / + [40] + [4].",
+  "59cfc7f2f6": "Each *column* gives a part. | 2,144 = [2,000] + [100] / + [40] + [4].",
+  "7ba9730a49": "I add in *any order*. / The total is the same. | The missing parts / are [200] and [6,000].",
+  "378870d16e": "The *zero* holds the place. / There are no hundreds. | 6,038 = [6,000] + [30] + [8].",
+  "4466d65b1f": "Each *column* gives a part. | 4,516 = [4,000] + [500] / + [10] + [6].",
+  "e185dedcd7": "A *zero* column / gives no part. | 3,050 = [3,000] + [50].",
+  "12bc10a014": "*Expanded form* / shows each value. | 3,472 = [3,000] + [400] / + [70] + [2]. / [three thousand, four hundred seventy-two].",
+  "658d7e2c42": "Each part goes / in its *column*. | 8,000 + 200 + 60 + 3 / = [8,263].",
+  "47522cd3c0": "Each *column* gives a part. | 2,156 = 2,000 + [100] / + [50] + [6].",
+  "3509b21f65": "The digit's *place* / gives its value. | 2,348 is 2 thousands, / [3] hundreds, [4] tens / and [8] ones.",
+  "876cb495b8": "*Zero* hundreds: / no hundreds part. | 6,054 = [6,000] + [50] + [4]. / [six thousand, fifty-four].",
+  "7fae155062": "Each *column* gives a part. | 8,294 = [8,000] + [200] / + [90] + [4].",
+  "817287df0d": "Each *column* gives a part. | 3,421 = [3,000] + [400] / + [20] + [1].",
+  "343541fea4": "*Zero* hundreds: / no hundreds part. | 7,039 = [7,000] + [30] + [9].",
+  "b6d223bc3b": "The *column* gives the value, / not the color. | The number is [5,308]. / 5,308 = [5,000] + [300] + [8].",
+  "f767ce44f8": "The parts must be / the *column values*, / in any order. | [4,000 + 200 + 80 + 5] / [5 + 80 + 200 + 4,000] / make 4,285.",
+  "6b0b5e990b": "I put each part / in its *column*. / 700 is 7 hundreds. | Tiny is [wrong]. / The number is [7,723].",
+  "de509d0e52": "*Zero* tens: / no tens part. | 9,108 = 9,000 + 100 + 8. / I circle [b]."
+ }
+}

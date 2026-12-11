@@ -1,0 +1,30 @@
+{
+ "slug": "g2-hours-and-minutes-use-durations",
+ "scripts": {
+  "572f9a1100": "*Multiply* is equal groups. / 9 groups of 2 / is double 9. | 9 + 9 = 18. / 9 × 2 = [18].",
+  "039bc381b6": "The hour hand / goes around *twice* / in 1 day. | 12 + 12 = 24. / 1 day is [24] hours.",
+  "c126349bce": "13 ones is / 1 ten and 3 ones. / I *exchange*. | 6 + 7 = 13. / 5 + 3 + 1 = 9. / 56 + 37 = [93].",
+  "de0a99525c": "I compare in / the *same unit*. / 1 kg is 1,000 g. | 2 kg is 2,000 g. / [2 kg] is heavier.",
+  "0ed91ae42a": "I count on in *5s* / to the o'clock. | 45 to 60 / is [15] minutes.",
+  "883603e743": "The minute hand / goes around *once*. | 1 hour is / [60] minutes.",
+  "476f9e116f": "I take away / 1 ten, then 5 *ones*. | 45 − 10 = 35. / 35 − 5 = [30].",
+  "a943671c7d": "I *count on* for the end time. / I *count back* for the start time. | 6:45, 7:45, 8:00, / [8:08].",
+  "7c77f90957": "I *count on* / from the start time. | 4:10 + 25 minutes / = [4:35].",
+  "1617e0a34c": "I jump the *hour* first. / I stop at the o'clock. | 7:45, then 8:00. / 8 more is [8:08].",
+  "c34066de51": "I *count back* / for the start time. | Back 1 hour: 7:45. / Back 30 minutes: / [7:15].",
+  "0263c993d1": "I *count on* / from the start time. | 4:10 + 45 minutes / = [4:55].",
+  "ec7d6ad338": "I stop at / the *o'clock*. | 11 minutes to 12:00. / 41 more is [12:41].",
+  "bbb4a13992": "60 minutes / make *1 hour*. | 75 = 60 + 15. / 75 minutes is [1] hour / and [15] minutes.",
+  "0777fcc6f8": "60 minutes / make *1 hour*. | 75 minutes is / 1 hour and 15 minutes. / It ends at [6:15]: [false].",
+  "c9d98816be": "I *count on* / from the start time. | 9:15 + 30 minutes / = [9:45].",
+  "80645b37d9": "I stop at / the *o'clock*. | 1:30 to 2:00 is 30. / 15 more is [2:15].",
+  "c8b03bb031": "I *count back* / for the start time. | Back 1 hour: 6:10. / Back 10 minutes: / [6:00].",
+  "80acd1e4f3": "I stop at / the *o'clock*. | 3:40 to 4:00 is 20. / 25 more is [4:25].",
+  "f6d98d45c0": "I *count back* / for the start time. | Back 1 hour: 4:50. / Back 20 minutes: / [4:30].",
+  "eed13a2a25": "I *count on* / from the start time. | 3:10 + 20 minutes / = [3:30]. / The long hand is on [6].",
+  "df9a67c303": "I *count on* / from the start time. | 12:00 + 40 minutes / = [12:40]. / I circle [b].",
+  "ef8c1e77db": "I stop at / the *o'clock*. | 10 minutes to 11:00. / 25 more is [11:25].",
+  "8972f5e396": "I *count back* / for the start time. | 10:50 − 30 minutes / = [10:20].",
+  "b136443afb": "60 minutes / make *1 hour*. | 90 = 60 + 30. / 3:00 + 1 hour 30 / = 4:30. Omar is right: [yes]."
+ }
+}

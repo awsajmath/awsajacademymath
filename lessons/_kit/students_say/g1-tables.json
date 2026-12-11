@@ -1,0 +1,29 @@
+{
+ "slug": "g1-tables",
+ "scripts": {
+  "50a8c1ecc4": "9 needs 1 / to *make 10*. / 5 is 1 and 4. | 9 + 1 = 10. / 10 + 4 = [14].",
+  "28304e7192": "A gate is *5* marks. / I count on from 5. | 5, 6, 7. / There are [7] marks.",
+  "3225d2bf6e": "A *half* is 1 of 2 / *equal parts*. | It has 2 equal parts. / 1 half is shaded: [yes].",
+  "d0aaef7c3d": "I take away *tens* / like ones. / 5 − 2 = 3. | 5 tens − 2 tens / = [3] tens / = [30].",
+  "2c00d5d37f": "A gate is *5* marks. / I count the gates, / then the ones. | 5, 10, 11, 12. / There are [12] marks.",
+  "32e767e2f5": "I take away 4 / to *get to 10*. / 8 is 4 and 4. | 14 − 4 = 10. / 10 − 4 = [6].",
+  "1efa5e13f8": "I look at the *tens*. / 16 has 1 ten. / 8 has 0 tens. | [16] is greater / than 8.",
+  "ed61c8a0a4": "I put my finger on the word. / I slide *across the row*. / Greatest number: *most*. | The table shows animals. / There are [2] cows. / [Sheep] is the most.",
+  "6f0eadd411": "Each *row* / shows an animal / and its number. | cow [2], / sheep [6], / bird [3].",
+  "37da1aef91": "A gate is *5* marks. / I count the gates, / then the ones. | sun [9], / rain [8], / cloud [14].",
+  "1d40a89e5c": "I put my finger on the word. / I slide *across the row*. | Tennis has 8. / [8] children chose tennis.",
+  "3812bb299e": "The *greatest number* / is the *most* popular. | 16 is the greatest. / [Football] is most popular.",
+  "14d8135c91": "*How many more* / means subtract. | 16 − 8 = [8]. / [8] more chose football.",
+  "45c81a6136": "I count *one shape* / at a time. / Each total goes in its row. | square [7], / triangle [5], / circle [6].",
+  "f7a2ed31ac": "I put my finger on the word. / I slide *across the row*. | Banana has 4. / [4] children chose banana.",
+  "ab87ce6821": "The *least number* / is the *least* popular. | 4 is the least. / [Banana] is least popular.",
+  "a86a61efbb": "*In all* means / I add all the rows. | 7 + 4 = 11. / 11 + 9 = 20. / 20 + 5 = [25].",
+  "952a5555f3": "*How many more* / means subtract. | 13 − 7 = [6]. / [6] more chose chocolate.",
+  "16028b249b": "The *greatest number* / is the *most* popular. | 9 is the greatest. / [Orange] is most popular.",
+  "e3772ef21e": "I count *each kind* once. | star [4], / circle [6].",
+  "fa65db120b": "*How many more* / means subtract. | 9 − 4 = [5]. / [5] more chose orange.",
+  "a3d3b3ae75": "A gate is *5* marks. / I count the gates, / then the ones. | red [6], / blue [11], / green [3].",
+  "40b1026cf6": "*How many more* / means subtract, / not add. | 9 − 4 = [5]. / Tiny is wrong: [no].",
+  "d7c2a1a311": "The *greatest number* / is the *most* popular. | 12 is the greatest. / [Dog] is most popular."
+ }
+}

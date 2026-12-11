@@ -1,0 +1,30 @@
+{
+ "slug": "g2-add-and-subtract-capacity-and-volume",
+ "lines": {
+  "6f0ea7dd5d": "Prerequisite first: 7 + 2 = 9. Then say it in tens: 7 tens + 2 tens.",
+  "be7249af18": "Pattern first: count in 5s to 15 on fingers: 5, 10, 15. Ask, how many 5s?",
+  "f4716620e9": "Pair it: 1 L = 1,000 mL is shown. Then 1 kg = ? g.",
+  "c17cb3a5a0": "Give the split: 21 is 20 and 1 is written. Student does 65 − 20, then − 1.",
+  "4d2d0e45a7": "Prerequisite first: count in 100s to 500 aloud. Then count the marks up to the water.",
+  "e93ef415d4": "Pair it: 1 kg = 1,000 g is shown. Then 1 L = ? mL.",
+  "cd685da328": "Prerequisite first: 3 + 6 = 9. Then 3 hundreds + 6 hundreds.",
+  "c0690c4434": "Prerequisite first: sort cards into a liters pile and an mL pile. Then say: 1 L = 1,000 mL.",
+  "598b45ab2d": "Prerequisite first: 3 + 6 = 9, so 300 + 600 = 900. Then add the jugs.",
+  "950ea4792a": "Fewer: add the liters only, 3 L + 2 L. Then add the mL.",
+  "531881b3a1": "Prerequisite first: 1,000 − 300 = 700. Then 1,000 − 310.",
+  "e2cfaee16c": "Smaller: 400 mL + 200 mL first. Then 450 mL + 250 mL.",
+  "8d5e30fa7f": "Fewer: add the liters only, 2 L + 4 L. Then add the mL.",
+  "49296c7d28": "Prerequisite first: 1 L = 1,000 mL, so 2 L is 2,000 mL. Then ask, is 302 mL true?",
+  "08bbdba8d9": "Prerequisite first: 10 − 4 = 6, so 1,000 − 400 = 600.",
+  "290a36327e": "Prerequisite first: 2 + 5 = 7. Then 200 + 500.",
+  "c19c08f002": "Smaller: 400 − 100 first. Then 450 − 150.",
+  "427e6a88f5": "Fewer: subtract the liters only, 3 L − 2 L. Then the mL.",
+  "646822aa06": "Prerequisite first: 7 − 3 = 4, so 700 − 300 = 400. Then read the jugs.",
+  "0c9f782ba3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "631225cca0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ff64181eeb": "Fewer: add the liters only, 1 L + 3 L. Then the mL.",
+  "a587452be7": "Choice of 2: show only a) 750 mL and c) 1,250 mL. Ask, is the answer less than 1,000?",
+  "1eeb7301b8": "Fewer: subtract the liters only, 5 L − 2 L. Then the mL.",
+  "38f5ba0b7b": "Fewer: check a) and b) only. Give the fact: 6 + 4 = 10, so 600 + 400 = 1,000."
+ }
+}

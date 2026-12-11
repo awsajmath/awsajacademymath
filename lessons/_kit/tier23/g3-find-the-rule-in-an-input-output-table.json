@@ -1,0 +1,30 @@
+{
+ "slug": "g3-find-the-rule-in-an-input-output-table",
+ "lines": {
+  "e93e422b0d": "Prerequisite first: double 2 = 4 and double 10 = 20. Then 12 × 2.",
+  "dcb1c84791": "Smaller: 10 more than 86 first. Then 10 more than 386. Ask, which digit changed?",
+  "92931de7c9": "Choice of 2: 3:30 or 4:30. Point to the hour hand first: it is past 3.",
+  "274ed72e1e": "Give the first step: 28 to 30 is 2 is written. Student counts up from 30 to 73.",
+  "0c078d5618": "Smaller: 8 and how many make 10? Then 8 and how many make 12?",
+  "f57fd6f2fc": "Give the split: 5 is 3 and 2 is written. Student makes 10, then adds 2.",
+  "58a10d36b7": "Smaller: 2 × 3 first (3, 6). Then count on 2 more 3s for 4 × 3.",
+  "595bed6e3b": "Act it out: a student is the machine. Give 2 cubes; they add 4 and give back 6. Class says the rule.",
+  "1c032849c8": "Fewer: show only the first 2 pairs, 2 → 6 and 3 → 7. Ask, what do we add?",
+  "a9b54571e5": "Choice of 2: add 4 or multiply by 5? Student checks both on 2 → 10.",
+  "c49c088089": "Fewer: do 15 − 3 only. Then 20 − 3.",
+  "22fcb3c017": "Give the first step: the rule add 10 is written. Student finds 9 + 10.",
+  "7280787acb": "Choice of 2: add 4 or multiply by 3? Student checks both on 3 → 9.",
+  "412548e65b": "Fewer: check only 2 pairs, 2 → 4 and 3 → 6. Ask, does add 2 work for both?",
+  "9c560caf81": "Smaller: 2 tables first (4 + 4 = 8). Then 3 tables.",
+  "d217173742": "Give the first step: 1 → 3 is add 2 is written. Student checks one pair, then finds 4 + 2.",
+  "12e0404723": "Fewer: do 6 + 5 only. Then 8 + 5.",
+  "a92b578150": "Give the first step: 10 → 8 is subtract 2 is written. Student finds 7 − 2.",
+  "9d62162d2f": "Choice of 2: add 8 or multiply by 5? Student checks both on 3 → 15.",
+  "8b1e00193b": "Prerequisite first: half of 6 is 3, half of 8 is 4. Then say the rule and do 12.",
+  "cb5bc237bd": "Give the fact: ? + 6 = 13 is written. Student counts back 6 from 13.",
+  "368a441be5": "Choice of 2: add 6 or multiply by 4? Student checks both on 4 → 16.",
+  "08382b68d4": "Smaller: 2 books first (QR 3 + QR 3 = QR 6). Then 4 books.",
+  "fe2674c73f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8029a0115b": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

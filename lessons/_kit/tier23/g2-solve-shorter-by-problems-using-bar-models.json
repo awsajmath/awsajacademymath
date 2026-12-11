@@ -1,0 +1,30 @@
+{
+ "slug": "g2-solve-shorter-by-problems-using-bar-models",
+ "lines": {
+  "d804d82e07": "Give the first step: start at 50 is written. Student counts on 25.",
+  "b61e7de3f6": "Smaller: 3 groups of 10 first (30), then 6 groups.",
+  "d5456c545e": "Say it first: count 100, 200, 300 aloud with a finger on each mark. Then keep going to the arrow.",
+  "cafe60c5d6": "Prerequisite first: exchange 1 ten in 85 to show 7 tens and 15 ones. Then 15 − 7.",
+  "5637a0b363": "Prerequisite first: 5 − 3 = 2. Then say it as tens: 5 tens − 3 tens.",
+  "fd711b668e": "Prerequisite first: which number is less, 14 or 19? Then circle the shorter one.",
+  "8f5f0e0515": "Point: student points to the end of bar A, then counts the gap squares to the end of B.",
+  "c5cf46865e": "Act it out: build cube trains of 30 and 21 side by side. Point to the gap and count it.",
+  "13ca313cc8": "Smaller: 8 and 1 first (gap 7). Then 18 and 11.",
+  "758380c418": "Smaller: rope 10, string 2 shorter first (8). Then 40 and 12.",
+  "b8d3a36feb": "Point: student puts a finger at 3, then counts the inch spaces to 8.",
+  "e9828572c3": "Smaller: 13 and 7 first (gap 6). Then 43 and 27.",
+  "e0f25b989d": "Point: student puts a finger at 3, then counts the inch spaces to 7.",
+  "fc7d662dae": "Give the first step: the bar 35 − 14 = ? is drawn. Student solves it.",
+  "bc26fd5dbd": "Partly done: 55 is in the strip bar. Student writes 90 in the board bar, then finds the gap.",
+  "ad519f64b8": "Prerequisite first: count on from 5 to 12 on fingers. Then write 12 − 5.",
+  "71a24c10df": "Point: student puts a finger at 4, then counts the inch spaces to 6.",
+  "da565030ab": "Smaller: 7 and 4 first (3). Then 70 and 40.",
+  "823f8cd406": "Give the first step: 46 + 4 = 50 is written. Student counts on from 50 to 83.",
+  "b493520b65": "Smaller: table 9, bench 2 shorter first (7). Then 64 and 25.",
+  "10d37198a0": "Prerequisite first: point to the longer bar (blue). Ask, add or subtract? Then 52 + 16.",
+  "96d0adcf23": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b5859ce605": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "125b4b27b8": "Partly done: 38 is in the card bar. Student writes 75 in the poster bar, then finds the gap.",
+  "3ec7401bc6": "Fewer: cover the marker sentence. Student compares only 19 and 9."
+ }
+}

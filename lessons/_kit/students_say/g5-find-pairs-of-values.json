@@ -1,0 +1,28 @@
+{
+ "slug": "g5-find-pairs-of-values",
+ "scripts": {
+  "333b5e8607": "12 is 10 and 2. / I *split* the 12. | 10 × 12 = 120. / 2 × 12 = 24. / 12 × 12 = [144].",
+  "f8d78f1574": "The hundreds digit is 3. / *Less than 5* rounds down. | 7,350 rounds / to [7,000].",
+  "5aa5678f98": "1 kilogram is / *1,000 grams*. | 2 × 1,000 = [2,000]. / 2 kg is [2,000] grams.",
+  "bbdf1cf5cb": "A *right angle* is 90°. | 90 − 35 = [55]. / The angle is [55]°.",
+  "03154f9ad8": "*Divide undoes multiply*. | 3 × 6 = 18. / So 18 ÷ 3 = [6].",
+  "4004206d0d": "*Subtract undoes add*. | 10 − 3 = [7]. / So a = [7].",
+  "2a9f57b0ff": "A *factor pair* / multiplies to the number. | [3 × 4] = 12. / 5 × 2 and 6 + 6 / are [not 12].",
+  "2d3f8b6968": "I *fix* one unknown. / I work out the other. | a + b = 5. / If a = 2, / then b = [3].",
+  "71834619d2": "I go *in order* / from 0. / Then I find every pair. | b is [5], [4], [3], / [2], [1], [0]. / There are [6] pairs.",
+  "14f18433e6": "a × b = 15. / I use *factor pairs*. | 1 × [15], 3 × [5], / 5 × [3], 15 × [1].",
+  "a5928dd9fd": "f is always / *6 less* than e. | f is [0], [1], [2], / [3] and [4].",
+  "acef28d51d": "*ab means a × b*. | 1 × [18], 2 × [9], / 3 × [6] = 18.",
+  "776b628c86": "*2a means 2 × a*. / I multiply first, / then add b. | 2 × 3 + 4 / = 6 + 4 = [10]. / I circle [b].",
+  "335555fe2b": "I go *in order* / from 0. | b is [4], [3], [2], / [1] and [0].",
+  "b0af533039": "m × n = 12. / I use *factor pairs*. | 1 × [12], 2 × [6], / 3 × [4] = 12.",
+  "de29f0fd52": "I *fix* x. / Then I work out y. | If x = 3, y = [7]. / If x = 7, y = [3].",
+  "82264fead0": "I *test* each pair. / 4 − 9 is not 5. | 9 − 4, 5 − 0 / and 12 − 7 make 5. / I circle [a], [b] and [d].",
+  "88f25261ef": "I *test* each pair. | 4 + 5 = 9 is [true]. / 3 × 3 is 9, [false]. / 6 ÷ 2 = 3 is [true].",
+  "360dbe1081": "Pens cost 2. / I *fix* the pens. / Then I find the pencils. | 1 pen, [5] pencils. / 2 pens, [3] pencils. / 3 pens, [1] pencil.",
+  "edf2286f73": "I go *in order* / from 0. | b is [8], [7], [6], [5], [4], / [3], [2], [1] and [0].",
+  "e3e2966548": "*ab means a × b*. / I use factor pairs. | 1 × [24], 2 × [12], / 3 × [8], 4 × [6].",
+  "ade14f8788": "*3a means 3 × a*. / b = 12 − 3a. | b is [12], [9], [6], / [3] and [0].",
+  "8f275ca1dc": "I *test* a = 2 / and b = 6. | 2 × 6 + 6 = [18]. / 2 and 6 are even. / Tiny is [false]."
+ }
+}

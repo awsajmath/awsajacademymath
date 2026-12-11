@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+ "scripts": {
+  "ce6cc81485": "*Multiply* is equal groups. / 6 groups of 2. | 2, 4, 6, 8, 10, 12. / 6 × 2 = [12].",
+  "6ea406259a": "The long hand on 12 / means *o'clock*. | It is [9 o'clock].",
+  "5e7795993c": "*Half* is 2 equal parts. / 2 of 4 parts / is the same as 1 of 2. | I color [2] of the 4 parts.",
+  "1c8f3eaa90": "*Multiply* is equal groups. / 4 groups of 4. | 4, 8, 12, 16. / 4 × 4 = [16].",
+  "b9b3286889": "I add *1 ten*. / Only the tens change. | 44 + 10 = [54].",
+  "fa8759b009": "23 is *2 tens* / and 3 ones. | 20 + 3 = [23].",
+  "15258189d9": "+ means *forwards*. / 1 jump of +1 / is the next number. | 37 + 1 = [38]. / I land on [38].",
+  "3264da3efd": "I jump the *tens*, / then the ones. / + is forwards, − is backwards. | − means jump [backwards]. / Take away makes it [less].",
+  "e083efd6f8": "23 is 2 tens, 3 ones. / I jump the *tens*, / then the ones. | 44, 54, / 55, 56, 57. / 34 + 23 = [57].",
+  "9d4b58f17a": "− means jump *back*. / 25 is 2 tens, 5 ones. | 58, 48, / 47, 46, 45, 44, 43. / 68 − 25 = [43].",
+  "774ff6f24a": "23 is 2 tens, 3 ones. / I jump the *tens*, / then the ones. | [51], [61], / [62], [63], [64]. / 41 + 23 = [64].",
+  "6187ef10c1": "− means jump *back*. / 12 is 1 ten, 2 ones. | [64], [63], [62]. / 74 − 12 = [62].",
+  "e738dee79a": "The jumps go *back*, / so I subtract. / 2 tens and 2 ones is 22. | 57 − [22] = [35].",
+  "e15eb5b4ce": "Ben gets more: / I jump *forwards*. / 20 is 2 tens. | [62], [72]. / Ben has [72] dirhams.",
+  "00a4dc6d43": "20 is *2 tens*: / 2 big jumps. | 42, 52. / 32 + 20 = [52].",
+  "e109413ebd": "20 is *2 tens*. / The ones stay 4. | [24], [34]. / 14 + 20 = [34].",
+  "e711ea2b41": "The jumps go *forwards*, / so I add. / 3 tens and 2 ones is 32. | 23 + [32] = [55].",
+  "3ed95878df": "− means jump *back*. / Take away makes it less. | Sam is [not correct]. / 55, 54, 53, 52. / 65 − 13 = [52].",
+  "ce823d2c9b": "25 is 2 tens, 5 ones. / I jump the *tens*, / then the ones. | 53, 63, / 64, 65, 66, 67, 68. / 43 + 25 = [68].",
+  "20d7291c05": "− means jump *back*. / 34 is 3 tens, 4 ones. | 76, 66, 56, / 55, 54, 53, 52. / 86 − 34 = [52].",
+  "3c433f2ad9": "− means jump *back*. / 20 is 2 tens. | [46], [36]. / 56 − 20 = [36].",
+  "103b693f9f": "22 is 2 tens, 2 ones. / I jump the *tens*, / then the ones. | 47, 57, 58, 59. / 37 + 22 = [59].",
+  "28f01b1657": "− means jump *back*. / 21 is 2 tens, 1 one. | 39, 29, 28. / 49 − 21 = [28].",
+  "114c51b805": "58 needs 2 / to *make 60*. / Then 3 more. | 48, 58, / 59, 60, 61, 62, 63. / 38 + 25 = [63]."
+ }
+}

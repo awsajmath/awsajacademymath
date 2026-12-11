@@ -1,0 +1,27 @@
+{
+ "slug": "g4-multiply-and-divide-decimals-missing-values",
+ "scripts": {
+  "6b73e0a7f4": "9 is 1 *less* than 10. / 6 × 10 = 60. | 60 − 6 = [54]. / 6 × 9 = [54].",
+  "8ce5a4bc71": "× 10 makes each digit / *10 times greater*. / Each digit moves 1 place left. | 4.3 × 10 = [43].",
+  "aab89140f4": "I *exchange* 10 ones for 1 ten, / and 10 tens for 1 hundred. | 456 + 375 = [831].",
+  "026fe68f5d": "An *acute* angle / is less than a right angle. | The angle is [acute].",
+  "42d4a0d845": "1 place is 10. / *2 places* is 100. | × 100 moves the digits / [2] places.",
+  "e4eb02a7b7": "*Divide* makes the number less. | ÷ 10: the digits / move [right].",
+  "a61465e72c": "*Divide undoes* multiply. | [÷ 100] undoes × 100.",
+  "3f63e41de4": "Left is *multiply*. / Right is *divide*. / The *inverse* takes us back. | 1 place is [10], / 2 places is [100], / 3 places is [1,000].",
+  "14092cdf4d": "6 ones become *6 hundreds*. / That is 2 places left. | 6.2 × [100] = 620.",
+  "e1ae5b4e1d": "The start is missing, / so I use the *inverse*: / × 10 undoes ÷ 10. | 4.32 × 10 = [43.2]. / Check: 43.2 ÷ 10 = 4.32.",
+  "dcc799d154": "*Right* is divide. / 1 place is 10. | The digits moved / [1] place to the [right]. / It was [divided] by 10.",
+  "e163a85c4c": "I *count the places*: / 1 place 10, 2 places 100, / 3 places 1,000. | 4.3 × [1,000] = 4,300. / 43 ÷ [100] = 0.43.",
+  "d0c75fed07": "The start is missing, / so I use the *inverse*: / × 100 undoes ÷ 100. | 0.594 × 100 = [59.4].",
+  "2fdea4895b": "*Left* is multiply. / 1 place is 10. | The digits moved / [1] place to the [left]. / 8.1 × [10] = 81.",
+  "2d32bd841d": "5 ones become *5 hundreds*. / That is 2 places left. | 5.6 × [100] = 560.",
+  "809c4393ac": "The start is missing, / so I use the *inverse*: / ÷ 100 undoes × 100. | 380 ÷ 100 = [3.8]. / I circle [b].",
+  "320462c22d": "I *count the places* / for each one. | 3.4 × 100 = 340: [True]. / 9 ÷ 100 = [0.09]: [False]. / 0.5 × 1,000 = 500: [True].",
+  "5dd516ffb3": "7 ones become *7 hundreds*. / That is 2 places left. | 7.7 × [100] = 770.",
+  "34751b7cf9": "The start is missing, / so I use the *inverse*: / × 10 undoes ÷ 10. | 0.95 × 10 = [9.5].",
+  "83278123de": "7 tens become *7 ones*. / That is 1 place right. | 72 ÷ [10] = 7.2.",
+  "bccf92e666": "I use the *inverse*. / ÷ 10 undoes × 10. / × 1,000 undoes ÷ 1,000. | 6.5 ÷ 10 = [0.65]. / 0.024 × 1,000 = [24].",
+  "2a5be93810": "I *undo* the last step first. / × 100 undoes ÷ 100. / ÷ 1,000 undoes × 1,000. | 37.2 × 100 = [3,720]. / 3,720 ÷ 1,000 = [3.72]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-partition-decimals",
+ "lines": {
+  "7b127c6e92": "Give the fact: 5 × 7 = 35 is written. Student adds 1 more 7.",
+  "396af5a27b": "Smaller: 1 tenth = 0.1 first. Then 7 tenths.",
+  "165f83173d": "Choice of 2: 340 or 350? Point to 347 on a 340 to 350 line, then say which is closer.",
+  "d6bdcdbec9": "Fewer: count 50 dh and 25 dh only (75). Then add 10 dh.",
+  "38298c5d83": "Point: name each column aloud: ones, tenths, hundredths. Then ask, which is 0.01?",
+  "29666213a9": "Smaller: the 6 in 0.6 first (6 tenths). Then the 6 in 0.06.",
+  "026cad895d": "Prerequisite first: 10 ones make 1 ten. Then ask, how many hundredths make 1 tenth?",
+  "45c6f3f305": "Smaller: 3.4 = 3 + 0.4 first. Then 3.45.",
+  "609e8892c9": "Fewer: count the ones and tenths only (2.3). Then add the hundredths.",
+  "06404b3d38": "Give the first step: 4 ones and 2 tenths are written. Student writes 4.20.",
+  "bc9a7d81eb": "Smaller: 0.6 + ? = 0.65: say 6 tenths and 5 hundredths first.",
+  "18d02efaf7": "Point: put a finger on the 3 and read its column name. Then yes or no.",
+  "9d5eb1c573": "Prerequisite first: count each column aloud: 3, 0, 4. Then write 3.04.",
+  "c1c77955c2": "Say it first: 2 tenths and 9 hundredths. Then write the number.",
+  "543cf8bd50": "Smaller: 8.7 = 8 + 0.7 first. Then 8.75.",
+  "5b08e9f6fb": "Fewer: count the ones and tenths only (1.4). Then add the hundredths.",
+  "90c669f6ee": "Point: find the empty column first. Then write 0 in it.",
+  "b6efbe7611": "Give the first step: the ones part 8 is written. Student finds the hundredths part.",
+  "6666e3cae4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0a6e77b873": "Give the first step: 0 ones is written. Student counts the tenths and hundredths.",
+  "e53298cf54": "Point: put a finger on the 3 and read its column name.",
+  "c1ead7581d": "Say it first: 3 tenths and 7 hundredths. Then write the number.",
+  "dfe01dee25": "Smaller: 0.81 is 8 tenths and 1 hundredth: say it first. Then the missing part.",
+  "d3a3154d24": "Prerequisite first: count each column aloud: 3, 0, 4. Then is Tiny right?",
+  "1b7d6b365f": "Partly done: 3 ones is written. Student writes 0 tenths, then 4 hundredths."
+ }
+}

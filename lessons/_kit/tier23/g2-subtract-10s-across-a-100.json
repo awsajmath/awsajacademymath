@@ -1,0 +1,29 @@
+{
+ "slug": "g2-subtract-10s-across-a-100",
+ "lines": {
+  "648bec4100": "Give the split: 8 is 5 and 3 is written. Student does 15 − 5, then 10 − 3.",
+  "cec16b31a8": "Prerequisite first: 3 + 5 = 8. Then 38 + 50.",
+  "c4bf9945d7": "Fewer: count the 50 and the 25 only (75). Then add the 10 and the 5.",
+  "1a58c09170": "Smaller: count back 3 to 2 to 1 first. Then 9 tens, 8 tens, 7 tens.",
+  "e353d9117c": "Smaller: 120, 110, 100, then what? Then 320, 310.",
+  "7055f5a834": "Prerequisite first: 10 − 4 = 6. Then 100 − 40.",
+  "9c678f4fc4": "Prerequisite first: 8 is 3 and 5. Then 80 is 30 and ?",
+  "600376ee12": "Prerequisite first: 43 − 3 = 40. Then 430 − 30 = 400.",
+  "fa902ab7a0": "Smaller: 330 − 30 first (300). Then 3 tens more.",
+  "d1442b88c6": "Give the split: 80 is 30 and 50 is written. Student jumps to 400, then back 50.",
+  "db90bedc8c": "Give the split: 70 is 40 and 30 is written. Student does 247 − 40 first.",
+  "d2415630d3": "Fewer: show only 450 − 30 and 420 − 50. Ask, which takes more tens than it has?",
+  "10f6b0ef88": "Partly done: the jump 530 to 500 (30) is written. Student finds 500 to 470.",
+  "ced76acbd0": "Choice of 2: show 723 and 678. Ask, which takes 5 tens?",
+  "5edd2157c1": "Choice of 2: show only 499 and 490. Say 10 less, then circle.",
+  "72c1ca6ad4": "Give the split: 50 is 10 and 40 is written. Student does 615 − 10 first.",
+  "ddfd7f391e": "Prerequisite first: point to the 2 tens in 520. Ask, can I take 7 tens and stay in the 500s?",
+  "4503655588": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "551aaf8af3": "Give the first step: the jump 340 − 40 = 300 is drawn. Student jumps back 20.",
+  "5bb2517048": "Give the split: 30 is 10 and 20 is written. Student does 210 − 10 first.",
+  "70e78e4942": "Smaller: 403 − 10 first (393). Then 10 less again.",
+  "1775447986": "Give the first step: 462 + 40 = 502 is written. Student adds 20 more.",
+  "f8fe705308": "Fewer: do the first sale only, 325 − 40. Then the second.",
+  "e70f88d071": "Give the split: 90 is 60 and 30 is written. Student does 260 − 60 first."
+ }
+}

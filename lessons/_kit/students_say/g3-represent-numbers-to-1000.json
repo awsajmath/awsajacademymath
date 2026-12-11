@@ -1,0 +1,33 @@
+{
+ "slug": "g3-represent-numbers-to-1000",
+ "scripts": {
+  "b86129fb51": "Ones under ones. / 8 + 5 = 13. / I *exchange* 10 ones for 1 ten. | That makes 8 tens. / 48 + 35 = [83].",
+  "4a47072d04": "Counting in 5s / *adds 5* each time. | 35, 40, 45, [50].",
+  "5e9757d37c": "The long hand on 6 / is *half past*: 30 minutes. | The time is [6:30].",
+  "52244fc3e8": "1 kg is *1,000 g*. | 1,000 g is more than 800 g. / [1 kg] is heavier.",
+  "647e73bded": "10 rods make a flat. / *10 tens* make 100. | A flat is worth [100].",
+  "f9a33f5572": "I count in *100s*. / 100, 200, 300, 400. | 4 hundreds = [400].",
+  "5f5cea95dc": "I read the *value* / on each counter. / Tens, then ones. | 3 tens and 5 ones / is [35].",
+  "8ec4f89758": "The *column* gives the value. / An empty column gets a 0. | 2 hundreds, 5 tens, 8 ones. / The number is [258].",
+  "c1aeeacd96": "I count jars of 100, / jars of 10, / then *loose ones*. | 3 hundreds, 6 tens, 4 ones. / There are [364] candies.",
+  "65c796fc1c": "A flat is 100, / a rod is 10, / a cube is *1*. | 2 hundreds, 5 tens, 8 ones. / The number is [258].",
+  "e2b36172e1": "There are no tens. / *0 is a place holder*. | 2 hundreds, 0 tens, 4 ones. / The number is [204].",
+  "674afe1d9b": "*One digit* in each place. | 4 hundreds, 2 tens, 5 ones. / The number is [425].",
+  "ce1fb55dde": "I *sort* by value first. / Flats, rods, cubes. | 3 hundreds, 4 tens, 7 ones. / The number is [347].",
+  "ab252e9824": "There are no ones. / *0 is a place holder*. | 6 hundreds, 5 tens, 0 ones. / The number is [650].",
+  "d9d1dc2643": "I read the *value* / on each counter. | 5 hundreds, 2 tens, 3 ones. / The number is [523].",
+  "01786e874c": "340 is 3 hundreds, / 4 tens and *0 ones*. | I draw [3] flats, [4] rods / and [0] cubes.",
+  "2ee04edca6": "I count jars of 100, / jars of 10, / then *loose ones*. | 2 hundreds, 4 tens, 3 ones. / The number is [243].",
+  "843cd4fca8": "I count jars of 100, / jars of 10, / then *loose ones*. | 1 hundred, 5 tens, 2 ones. / The number is [152].",
+  "b8ba30ca75": "I count jars of 100, / jars of 10, / then *loose ones*. | 3 hundreds, 2 tens, 7 ones. / The number is [327].",
+  "9c4bccf7cc": "0 tens. / *0 is a place holder*. | 3 hundreds, 0 tens, 6 ones. / The number is [306].",
+  "ea7adc4519": "634 is 6 hundreds, / 3 tens, 4 ones. / I *compare* each column. | Rami needs [3] hundreds, / [2] tens and [1] one.",
+  "8637d9a04d": "*One digit* in each place. | 2 hundreds, 3 tens, 6 ones. / The number is [236].",
+  "af5ad0459b": "I read the *value* / on each counter. | 4 hundreds, 1 ten, 7 ones. / The number is [417].",
+  "7915ae54f5": "There are no ones. / *0 is a place holder*. | 3 hundreds, 1 ten, 0 ones. / The number is [310].",
+  "0b6e3edd4f": "I *sort* first. / No tens: *0 is a place holder*. | 5 hundreds, 0 tens, 8 ones. / The number is [508].",
+  "42b3bb764e": "The first 6 is *6 hundreds*. / The last 6 is 6 ones. | I draw [6] hundreds, / [0] tens / and [6] ones.",
+  "38c11a90e2": "The *value* of the counters / is what counts. | 4 hundreds, 0 tens, 6 ones / is 406. / [Amir] is right.",
+  "c7624a1796": "452 is 4 hundreds, / 5 tens, 2 ones. / I *compare* each column. | [2] hundreds, [0] tens / and [1] one are missing."
+ }
+}

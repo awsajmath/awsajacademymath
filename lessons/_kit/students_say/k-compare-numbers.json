@@ -1,0 +1,33 @@
+{
+ "slug": "k-compare-numbers",
+ "scripts": {
+  "ec017e6b7c": "The *last number* / tells how many. | There are [7] balls.",
+  "cc4267f419": "A circle is *round*. / It has no corners. | The circle is / [in the middle].",
+  "5775d39d6f": "1 *more* / is the next number. | 4 and 1 more / is [5].",
+  "0a5f5b09d5": "Each tick / is *1 more*. / I count on from 10. | 11, 12, 13. / The arrow is on [13].",
+  "7bdffda0cc": "The *last number* / tells how many. | There are [6] cubes.",
+  "ca441503f7": "More cubes / makes a *taller* tower. | 7 is more than 3. / The [2nd] tower / has more.",
+  "44d6476409": "*Less than* / opens away / from the smaller number. | Less than / is [<].",
+  "d1f8d753e6": "I compare by *counting*. / The open side faces / the greater number. | 4 is [less than] 7.",
+  "a379d54c37": "The open side / faces the *greater* number. | 4 is [less than] 7. / 4 [<] 7.",
+  "597df3dd35": "*Five* is 5. / Two is 2. | Five is [greater than] two. / 5 [>] 2.",
+  "29d44c02f0": "*Equal* means / the same amount. | 3 is [equal to] 3. / 3 [=] 3.",
+  "a7317c21a3": "The open side / faces the *greater* number. | 6 is less than 9. / 6 [<] 9.",
+  "1de2fed416": "The open side / faces the *greater* number. | 8 is [greater than] 6. / 8 [>] 6.",
+  "ad29c7160c": "A card is *true* / when the sign / matches the towers. | 3 is less than 6. / [3 > 6] is false.",
+  "e0736dfd00": "I *match* the cars. / 2 are left over. | 3 is [less than] 5. / 3 [<] 5.",
+  "3c98103ebe": "4 is greater / than every number / *before* it. | For example, / 4 is greater than [3].",
+  "7d67f2bfde": "The open side / faces the *greater* number. | 5 is [less than] 9. / 5 [<] 9.",
+  "0f98831682": "The open side / faces the *greater* number. | 8 is [greater than] 3. / 8 [>] 3.",
+  "c96080b142": "The open side / faces the *greater* number. | 2 is [less than] 6. / 2 [<] 6.",
+  "e5ed85a6b2": "The open side / faces the *greater* number. | 3 [<] 8. / 7 [=] 7.",
+  "abe07d6ddc": "Fewer cubes / is *less than*. | 4 is [less than] 5.",
+  "1970e9553e": "*Equal* means / the same amount. | 7 is equal to 7. / 7 [=] 7.",
+  "d48a9630c9": "*0* means none. | 6 is [greater than] 0. / 6 [>] 0.",
+  "35e1270114": "Further along / the track / is *greater*. | 1 [<] 2. / 9 [>] 4.",
+  "65740e40f9": "*Seven* is 7. | 7 is [equal to] seven.",
+  "c3123d064a": "5 is greater / than every number / *before* it. | [0], [1], [2], / [3] and [4].",
+  "ea4a7e9679": "*Less than* 2 / is 0 or 1. / *Equal* means the same. | [1] is less than 2. / 9 is equal to [9].",
+  "5f4ccda3d9": "8 is greater / than every number / *before* it. | [7] and [2] / are less than 8."
+ }
+}

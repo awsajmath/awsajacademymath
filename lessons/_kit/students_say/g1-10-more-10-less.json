@@ -1,0 +1,29 @@
+{
+ "slug": "g1-10-more-10-less",
+ "scripts": {
+  "3114a74457": "5 is 2 and 3. / Take 2 / to *get to 10*. | 12 − 2 = 10. / 10 − 3 = [7].",
+  "d3f1017987": "Each step / is *3 more*. | 3, 6, 9, / [12].",
+  "b40ece2362": "Line up the *starts*. / The one that goes further / is *longer*. | Pencil [B] / is longer.",
+  "fd3a676ff7": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "bcb9ab72df": "Each count is / *1 more ten*. | 10, 20, / [30].",
+  "6b8436a4f5": "A rod is *1 ten*. / A cube is *1 one*. | 56 is [5] tens / and [6] ones.",
+  "ccbcb30aee": "1 *less* is / the number before. | 1 less than 17 / is [16].",
+  "bc2e7a140e": "10 more is *1 more ten*. / 10 less is *1 less ten*. / The *ones stay* the same. | 10 more than 56 is [66]. / 10 less than 56 is [46].",
+  "09fa67ebdf": "The *tens* change by 1. / The *ones stay* 2. | 10 less than 32 is [22]. / 10 more than 32 is [42].",
+  "57109a54eb": "Up a row is *10 less*. / Down a row is *10 more*. | 10 less than 68 is [58]. / 10 more than 68 is [78].",
+  "6ac3b57cfa": "1 rod less, / *1 rod more*. / The 9 ones stay. | 10 less than 29 is [19]. / 10 more than 29 is [39].",
+  "5fdfd78b3b": "Left and right is *1*. / Up and down is *10*. | 10 more than 33 is [43]. / 10 less is [23]. / I circle [No].",
+  "db58a34978": "10 more: *tens go up* 1. / 10 less: *tens go down* 1. / Missing start? Think backward. | [33], [13], / [33], [83].",
+  "2ef8b5a5b1": "10 dh less / is *1 ten less*. / The ones stay. | [5] dh, [12] dh, / [25] dh, [76] dh.",
+  "db62a3886a": "10 less is *1 ten less*. / 10 more is *1 ten more*. | [14], 24, [34]. / [51], 61, [71].",
+  "daeae2f110": "Ones under ones, / *tens under tens*. / Only the tens change. | 15 + 10 = [25]. / 72 − 10 = [62].",
+  "c3fc984a3d": "Start at *27*. / 10 more is 1 more ten. / 10 less is 1 less ten. | Kim has [37] dh. / Jo has [17] dh.",
+  "8a72d03426": "10 more is *1 more ten*. / 10 less is *1 less ten*. | 10 more than 13 is [23]. / 10 less than 81 is [71].",
+  "5c0daa50f8": "Only the *tens* change. / The 5 ones stay. | 10 less than 45 is [35]. / 10 more than 45 is [55].",
+  "e3155d2b29": "Up a row is *10 less*. / Down a row is *10 more*. | 10 less than 47 is [37]. / 10 more than 47 is [57].",
+  "e772cc5e14": "Down a column / is *10 more*. / The ones stay. | 16, [26], 36, [46], 56. / The ones digit / is always [6].",
+  "ed2267390a": "10 more is *1 more ten*. / Keep the 6 ones. | 10 more than 36 / is [46], not 40. / I circle [No].",
+  "0737a2ae3c": "10 more or 10 less: / only the *tens* change. / The ones stay. | 10 more than 56 is [66]. / I circle [True].",
+  "f145ebc9a5": "Find the *middle* number first. / Then 10 less and 10 more. | 38, [48], [58]. / [70], [80], 90."
+ }
+}
