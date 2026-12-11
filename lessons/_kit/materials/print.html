@@ -42,6 +42,13 @@ tr.off td:not(.tick){opacity:.45}
 .kit b{color:#1F4E8C}
 .kit .real{color:#7a4b00}
 .kit .soon{color:#888}
+.one1{display:flex;align-items:center;gap:6px;margin-top:6px}
+.one1 .n{display:inline-flex;align-items:center;border:2px solid #999;border-radius:9px;overflow:hidden;background:#fff}
+.one1 .n button{font:700 16px Andika,Arial;border:0;background:#eef1f5;padding:3px 9px;cursor:pointer;min-width:30px}
+.one1 .n span{padding:2px 8px;font:700 15px Andika,Arial;min-width:26px;text-align:center}
+.one1 .pone{font:700 14px Andika,Arial;border:2px solid #1F4E8C;background:#fff;color:#1F4E8C;border-radius:9px;padding:4px 10px;cursor:pointer;min-height:32px}
+.one1 .pone:disabled{opacity:.6;cursor:wait}
+@media print{.one1{display:none}}
 h3{font-size:19px;margin:16px 0 4px}
 .note{font-size:13px;color:#555;margin-top:12px}
 @media print{body{background:#fff}.top,.how{display:none}.page{box-shadow:none;margin:0;max-width:none;padding:0}@page{size:A4;margin:12mm}
@@ -62,6 +69,8 @@ h3{font-size:19px;margin:16px 0 4px}
   const out = document.getElementById('out'), msg = document.getElementById('msg'), kitBtn = document.getElementById('kitBtn');
   if (!slugs.length) { out.innerHTML = '<div class="page">Add ?lesson=&lt;lesson&gt; to the address.</div>'; kitBtn.disabled = true; return; }
   const lessons = [];
+  // "Print this" (Tim, 11 Dec, option A): print only this page, as many copies as the number says (default: the copies to make)
+  const oneCtl = n => `<div class="one1"><span class="n"><button type="button" data-d="-1" aria-label="Fewer copies">−</button><span>${n}</span><button type="button" data-d="1" aria-label="More copies">+</button></span><button type="button" class="pone">Print this</button></div>`;
   let html = '';
   for (const slug of slugs) {
     let d;
@@ -75,6 +84,7 @@ h3{font-size:19px;margin:16px 0 4px}
       const pagesPer = pid ? P.pages(pid, variant).length : 0;
       const copies = pid ? P.sheetsFor(pid, m.class_total, variant) : 0;
       const row = { key: slug + ':' + i, item: m.item, amount: m.amount.split(' (')[0], pid, variant, copies, pagesPer,
+        url: pid ? `print/${pid}${variant ? '_' + variant : ''}.pdf` : '',
         real: m.type === 'real', on: !!pid && !standIn };
       L.rows.push(row);
       let kit;
@@ -82,6 +92,7 @@ h3{font-size:19px;margin:16px 0 4px}
       else if (standIn) kit = `<span class="real">Real object</span><div class="sub">No real one? Tick it and<br>make ${copies} cop${copies > 1 ? 'ies' : 'y'} of ${esc(P.ITEMS[pid].name.toLowerCase())}</div>`;
       else if (m.type === 'real') kit = `<span class="real">Real object</span>${m.print_instead ? `<div class="sub">No real one? ${esc(m.print_instead)}</div>` : ''}`;
       else kit = `<span class="soon">Printable coming soon</span>`;
+      if (pid) kit += oneCtl(copies);
       return `<tr class="${m.used_in === 'lesson' ? '' : 'wu'}${row.on ? '' : (pid ? ' off' : '')}" data-k="${esc(row.key)}"><td class="tick">${pid ? `<input type="checkbox"${row.on ? ' checked' : ''} aria-label="Print ${esc(m.item)}">` : '<span class="box"></span>'}</td>
       <td><b>${esc(m.item)}</b>${m.used_in === 'lesson' ? '' : '<span class="tag">warm-up / check</span>'}
       <div class="sub">Used in: ${esc((m.sources || []).filter(x => !/^Support/.test(x)).map(x => x.replace(/ \(slide (\d+)\)/, ', slide $1')).join(' · ') || 'the whole lesson')}</div></td>
@@ -90,10 +101,10 @@ h3{font-size:19px;margin:16px 0 4px}
     }).join('');
     const papers = (d.printouts || []).map((p, i) => { const key = slug + ':p' + i;
       const make = /per student/.test(p.amount) && !/needs/.test(p.amount) ? `Make ${d.class_size + 1} copies` : 'Copy as needed';
-      L.papers.push({ key, item: p.item, file: p.file, amount: p.amount, make, on: true });
-      return `<tr data-k="${esc(key)}"><td class="tick"><input type="checkbox" checked aria-label="Print ${esc(p.item)}"></td><td><b>${esc(p.item)}</b></td><td>${esc(p.amount)}</td><td class="kit"><b>${make}</b></td></tr>`; }).join('');
+      L.papers.push({ key, item: p.item, url: '../../../' + p.file, amount: p.amount, make, on: true });
+      return `<tr data-k="${esc(key)}"><td class="tick"><input type="checkbox" checked aria-label="Print ${esc(p.item)}"></td><td><b>${esc(p.item)}</b></td><td>${esc(p.amount)}</td><td class="kit"><b>${make}</b>${oneCtl(/Make (\d+)/.test(make) ? +make.match(/Make (\d+)/)[1] : 1)}</td></tr>`; }).join('');
     html += `<div class="page"><h2>${esc(d.title)}</h2><div class="meta">${esc(d.grade)} · Materials list · class of ${d.class_size} students + 1 teacher set</div>
-      <div class="how one"><b>The kit has only ONE copy of each page.</b> Photocopy as many as you need: the <b>Copies</b> column says how many.</div>
+      <div class="how one"><b>The kit has only ONE copy of each page.</b> Photocopy as many as you need (the <b>Copies</b> column says how many), or print more of one page with its <b>Print this</b> button.</div>
       <div class="how">Ticked items go into the kit PDF. <b>Untick what you already have.</b></div>
       <table><thead><tr><th></th><th>Item</th><th>How many</th><th>Copies</th></tr></thead><tbody>${rows}</tbody></table>
       ${papers ? `<h3>Lesson papers</h3><table><tbody>${papers}</tbody></table>` : ''}
@@ -105,6 +116,19 @@ h3{font-size:19px;margin:16px 0 4px}
   const find = k => { for (const L of lessons) for (const r of L.rows.concat(L.papers)) if (r.key === k) return r; };
   out.addEventListener('change', e => { const tr = e.target.closest('tr[data-k]'); if (!tr) return; const r = find(tr.dataset.k);
     if (r) { r.on = e.target.checked; tr.classList.toggle('off', !r.on); } });
+
+  out.addEventListener('click', async e => {
+    const tr = e.target.closest('tr[data-k]'); if (!tr) return; const r = find(tr.dataset.k); if (!r) return;
+    const st = e.target.closest('button[data-d]');
+    if (st) { const n = tr.querySelector('.one1 .n span'); n.textContent = Math.max(1, Math.min(60, +n.textContent + +st.dataset.d)); return; }
+    const b = e.target.closest('.pone'); if (!b) return;
+    const n = +tr.querySelector('.one1 .n span').textContent;
+    b.disabled = true; msg.textContent = 'Making the PDF...';
+    try { const res = await build([{ url: r.url, copies: n, item: r.item }]);
+      msg.textContent = res.missing.length ? 'Not found: ' + r.item + '.' : `Done: ${r.item}, ${n} cop${n > 1 ? 'ies' : 'y'} (${res.pages} pages).`; }
+    catch (err) { msg.textContent = err.message || 'The PDF could not be made.'; }
+    b.disabled = false;
+  });
 
   /* ---------- the one-PDF kit ---------- */
   let libP = null;
@@ -124,7 +148,7 @@ h3{font-size:19px;margin:16px 0 4px}
     t(`${L.grade} - Materials list - class of ${L.class_size} students + 1 teacher set`, M, y, 10.5, 0, rgb(0.3, 0.3, 0.3)); y -= 20;
     pg.drawRectangle({ x: M, y: y - 34, width: W, height: 44, color: rgb(1, 0.88, 0.54), borderColor: rgb(0.85, 0.64, 0), borderWidth: 1.5 });
     t('This kit has only ONE copy of each page.', M + 12, y - 8, 13, 1);
-    t('Photocopy as many as you need: the Copies column says how many.', M + 12, y - 25, 11.5, 0); y -= 64;
+    t('Photocopy as many as you need (see Copies), or use Print this on the materials page.', M + 12, y - 25, 11, 0); y -= 64;
     const head = () => { t('Item', M + 26, y, 9.5, 1, rgb(0.35, 0.35, 0.35)); t('How many', M + 270, y, 9.5, 1, rgb(0.35, 0.35, 0.35)); t('Copies', M + 400, y, 9.5, 1, rgb(0.35, 0.35, 0.35));
       pg.drawLine({ start: { x: M, y: y - 5 }, end: { x: M + W, y: y - 5 }, thickness: 1.2 }); y -= 22; };
     head();
@@ -137,24 +161,32 @@ h3{font-size:19px;margin:16px 0 4px}
     y -= 8; t('Copy at 100% (Actual size) so rulers and base 10 pieces stay true to size.', M, y, 10, 0, rgb(0.35, 0.35, 0.35));
   }
 
+  // parts: [{ list: L } | { url, copies, item }] -> one PDF, opened in a new tab
+  async function build(parts) {
+    const { PDFDocument, StandardFonts } = await loadLib();
+    const doc = await PDFDocument.create(), missing = [], cache = {};
+    let fonts = null;
+    for (const pt of parts) {
+      if (pt.list) { fonts = fonts || { r: await doc.embedFont(StandardFonts.Helvetica), b: await doc.embedFont(StandardFonts.HelveticaBold) }; listPage(doc, fonts, pt.list); continue; }
+      if (!(pt.url in cache)) { const b = await bytes(pt.url); cache[pt.url] = b ? await PDFDocument.load(b) : null; }
+      const src = cache[pt.url]; if (!src) { missing.push(pt.item); continue; }
+      for (let c = 0; c < pt.copies; c++) (await doc.copyPages(src, src.getPageIndices())).forEach(p => doc.addPage(p));
+    }
+    if (doc.getPageCount()) window.open(URL.createObjectURL(new Blob([await doc.save()], { type: 'application/pdf' })), '_blank');
+    return { pages: doc.getPageCount(), missing };
+  }
+
   kitBtn.onclick = async () => {
     kitBtn.disabled = true; msg.textContent = 'Making the PDF...';
     try {
-      const { PDFDocument, StandardFonts } = await loadLib();
-      const doc = await PDFDocument.create(), fonts = { r: await doc.embedFont(StandardFonts.Helvetica), b: await doc.embedFont(StandardFonts.HelveticaBold) };
-      const missing = [], cache = {};
-      const add = async (url, copies) => { if (!(url in cache)) { const b = await bytes(url); cache[url] = b ? await PDFDocument.load(b) : null; }
-        const src = cache[url]; if (!src) return false;
-        for (let c = 0; c < copies; c++) (await doc.copyPages(src, src.getPageIndices())).forEach(p => doc.addPage(p));
-        return true; };
+      const parts = [];
       for (const L of lessons) {
-        listPage(doc, fonts, L);
-        for (const r of L.rows) if (r.on && r.pid) { if (!await add(`print/${r.pid}${r.variant ? '_' + r.variant : ''}.pdf`, 1)) missing.push(r.item); }
-        for (const p of L.papers) if (p.on) { if (!await add('../../../' + p.file, 1)) missing.push(p.item); }
+        parts.push({ list: L });
+        L.rows.forEach(r => { if (r.on && r.pid) parts.push({ url: r.url, copies: 1, item: r.item }); });
+        L.papers.forEach(p => { if (p.on) parts.push({ url: p.url, copies: 1, item: p.item }); });
       }
-      const url = URL.createObjectURL(new Blob([await doc.save()], { type: 'application/pdf' }));
-      window.open(url, '_blank');
-      msg.textContent = `Done: ${doc.getPageCount()} pages.` + (missing.length ? ' Not found: ' + missing.join(', ') + '.' : '');
+      const res = await build(parts);
+      msg.textContent = `Done: ${res.pages} pages.` + (res.missing.length ? ' Not found: ' + res.missing.join(', ') + '.' : '');
     } catch (e) { msg.textContent = e.message || 'The PDF could not be made.'; }
     kitBtn.disabled = false;
   };
