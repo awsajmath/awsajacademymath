@@ -1,0 +1,30 @@
+{
+ "slug": "g5-generate-two-sequences-using-two-different-rules",
+ "scripts": {
+  "3771f01aac": "9 is 1 less than 10. / I *take away* 1 group of 6. | 6 × 10 = 60. / 60 − 6 = [54]. / So 6 × 9 = [54].",
+  "63e8e9d7c9": "5,349 is between / 5,300 and 5,400. / *Halfway* is 5,350. | 5,349 is before halfway. / It rounds to [5,300].",
+  "38e81d5334": "1 fifth of 35 / is 35 ÷ 5 = 7. / I need *2 fifths*. | 2 × 7 = [14]. / 2 fifths of 35 is [14].",
+  "72d233a9a9": "*Ones under ones*, / tens under tens. / 13 tens is 1 hundred, 3 tens. | 4,750 + 3,080 / = [7,830].",
+  "1e43bb5551": "I find the *jump*. / The jump is 4. | 4, 8, 12, [16].",
+  "3fcc106d52": "The *rule* is what I do / each time. / From 5 to 10, add 5. | The rule is [add 5].",
+  "c3031a9b9a": "How many 4s / make 12? / *4, 8, 12*. | 4 × [3] = 12.",
+  "0b8e99c28f": "A *rule* makes a pattern. / I compare terms / in the *same column*. | Each Add 2 term is / [2] times the Add 1 term.",
+  "2f8039b355": "I start at 0. / I *add 3* / again and again. | 0, 3, 6, / [9], [12].",
+  "f0f7fc8537": "*Two rules* / make two patterns. / Both start at 0. | Add 3: 0, [3], [6], [9], [12]. / Add 6: 0, [6], [12], [18], [24].",
+  "47e1882ccf": "I compare terms / in the *same column*. / 6 is 2 jumps of 3. | 3 to 6, 6 to 12. / Each Add 6 term is / [2] times the Add 3 term.",
+  "8f43906e01": "Both start at 0. / I compare terms / in the *same column*. | Add 2: 0, [2], [4], [6], [8]. / Add 4: 0, [4], [8], [12], [16]. / Each B term is [2] times A.",
+  "08c51b2ef4": "Both start at 0. / I compare terms / in the *same column*. | Add 1: 0, [1], [2], [3], [4]. / Add 5: 0, [5], [10], [15], [20]. / Each B term is [5] times A.",
+  "2b4d64b7d0": "A is *2 times* B. / So B is *half* of A. | Each A term is [2] times B. / Each B term is [half] / the A term.",
+  "0c29c5b319": "1 jump of QR 6 / is *3 jumps* of QR 2. | Sam: 0, [2], [4], [6], [8]. / Kim: 0, [6], [12], [18], [24]. / Kim has [3] times as much.",
+  "9831639ef6": "I start at 0. / I *add 5* / again and again. | 0, 5, 10, / [15], [20].",
+  "3469d10916": "Both start at 0. / 12 is *3 jumps* of 4. | Add 4: 0, [4], [8], [12], [16]. / Add 12: 0, [12], [24], [36], [48]. / Each B term is [3] times A.",
+  "a4a856ae19": "I compare terms / in the *same column*. / 10 is 2 jumps of 5. | 5 to 10, 10 to 20. / Each B term is / [2] times the A term.",
+  "eb188f63a6": "The *jump* is the rule. / Then I compare / the same column. | A is [add 6]. / B is [add 12]. / Each B term is [2] times A.",
+  "bd0486bfcc": "I compare columns I know: / 7 and 14. / *B = 2 × A*. | 2 × 35 = [70]. / The B term is [70].",
+  "13df258cbb": "Both start at 0. / I use each *rule* / again and again. | Add 4: 0, [4], [8], [12]. / Add 8: 0, [8], [16], [24].",
+  "13e6df0e7f": "I compare terms / in the *same column*. / 8 is 2 jumps of 4. | Each Add 8 term is / [2] times the Add 4 term.",
+  "5366492837": "*3 times*, not 3 more. / I check a column. | 9 is [3] times 3. / 18 is [3] times 6. / Tiny is [not] right.",
+  "f931c96762": "Each car / has *4 wheels*. | Cars: 0, 1, 2, [3], [4]. / Wheels: 0, 4, [8], [12], [16]. / Wheels = [4] × cars.",
+  "5ca85f4638": "B must be *4 times* A. / 4 × 2 = 8. / The jump is 8. | The rule is [add 8]. / 0, [8], [16], [24], [32]."
+ }
+}

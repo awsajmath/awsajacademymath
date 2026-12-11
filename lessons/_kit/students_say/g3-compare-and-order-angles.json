@@ -1,0 +1,30 @@
+{
+ "slug": "g3-compare-and-order-angles",
+ "scripts": {
+  "c60d49e35c": "8 *groups* of 6. / 8 × 5 = 40. / Then 1 more 8. | 40 + 8 = [48]. / 8 × 6 = [48].",
+  "9fb576257d": "Riyals with *riyals*. / The dirhams stay. | 3 + 2 = QR [5]. / QR [5] and [50] dh.",
+  "35342dc912": "*Area* is the squares inside. / 3 rows of 4. | 4 + 4 + 4 = [12]. / 3 × 4 = [12] squares.",
+  "704c97a608": "I *exchange* across the zeros: / 4 hundreds, 9 tens, 10 ones. | 10 − 5 = [5]. / 9 − 2 = [7]. / 500 − 125 = [375].",
+  "ddda505cb0": "A *right angle* / is a quarter turn. / This turns less. | It is [acute].",
+  "098071377f": "This turns more / than a *right angle*. | It is [obtuse].",
+  "29edd1a158": "A *right angle* / is a quarter turn. | [B] is a quarter turn. / A turns less. C turns more.",
+  "8f99ed8f05": "An *angle* is a turn. / The greater the turn, / the greater the angle. | Acute < right < obtuse. / [Obtuse] is the greatest.",
+  "3f8d8bab82": "*Obtuse* is always greater / than acute. | A is [acute]. B is [obtuse]. / I circle [B].",
+  "406add1a5b": "Same kind, / different *turns*. / I lay A on B. | B turns [less], / so I circle [B].",
+  "878c36b79e": "*Acute < right < obtuse*. | B is [acute], C is [right], / A is [obtuse]. / The order is [B, C, A].",
+  "45693c4c41": "An angle is a *turn*. / Longer lines do not / make a greater angle. | A and B turn the same. / They are [equal]. It is [False].",
+  "d3ca182c17": "I find the *greatest* turn. / I compare the obtuse ones. | [D] turns the most. / I circle [D].",
+  "5eeb074695": "Start with the *greatest*: / obtuse, right, then acute. / A is wider than D. | The order is [B, C, A, D].",
+  "72fae34a84": "Acute angles can be / *different sizes*. | A and B are acute. / B turns [more]. / It is [False].",
+  "6a940b1784": "*Obtuse* is greater / than acute. | A is [obtuse]. B is [acute]. / I circle [A].",
+  "0f2423c3d5": "Same kind, / different *turns*. / I lay one on the other. | B turns [less], / so I circle [B].",
+  "c84e5fab7e": "Obtuse is *last*. / Then I compare / the 2 acute angles. | B turns less than C. / The order is [B, C, A].",
+  "4f2c0321dd": "More than A, / *less than* a right angle. | My angle is [acute]. / It turns [more than A].",
+  "9ecda31e32": "*Acute < right < obtuse*. | C is [acute], A is [right], / B is [obtuse]. / The order is [C, A, B].",
+  "530170022d": "An angle is a *turn*. / Line length does not / change the angle. | It is [False].",
+  "2e245ebc8b": "A turned *right angle* / is still a right angle. / Obtuse is greater. | A is [right]. B is [obtuse]. / I circle [B].",
+  "95251102fb": "*Obtuse* turns more / than a right angle. | A and C are [obtuse]. / I circle [A and C].",
+  "1718780eb5": "An angle is a *turn*. / Longer lines do not / make a greater angle. | B turns [more]. / B is [greater]. It is [False].",
+  "0db7b54d6c": "The *right angle* / is in the middle. | Obtuse is [greater], / acute is [less]. / I circle [Yes]."
+ }
+}

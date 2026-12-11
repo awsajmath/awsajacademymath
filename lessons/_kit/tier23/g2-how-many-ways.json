@@ -1,0 +1,30 @@
+{
+ "slug": "g2-how-many-ways",
+ "lines": {
+  "6483579a92": "Give the first step: 4 + 5 = 9 is written. Student adds the tens: 3 + 2.",
+  "a4db4f9569": "Smaller: count the sides of a square first (4). Put a dot where you start.",
+  "74056316ab": "Fewer: count the two 10s only (20). Then count on 5, then 1.",
+  "e2733d5fb3": "Choice of 2: show only 7:30 and 6:30. Ask, which number has the short hand just passed?",
+  "e0a200c94a": "Smaller: 2 + 2 first (4). Then add 2 more.",
+  "843717d3de": "Prerequisite first: 2 + 2 + 2 = 6. Then say it as 3 groups of 2: 3 × 2.",
+  "9a9c90046b": "Pattern first: count in 2s to 8, clapping on every second number: 4, 8. Then 12, 16.",
+  "f4e2c3b21a": "Act it out: hold 1 hat, change the scarf twice. Then the next hat. Count the pairs.",
+  "19b4413ad3": "Fewer: 1 hat and 2 scarves first (2 ways). Then 3 hats: 2, 4, 6.",
+  "aaec7d403a": "Smaller: 2 hats and 3 scarves first (2 × 3 = 6). Then 4 hats.",
+  "d7e1059dd9": "Choice of 2: 8 × 2 or 8 × 3. Count in 8s: 8, 16, 24.",
+  "d2393eb116": "Smaller: 2 fruits and 2 drinks first (4 ways). Then 4 fruits.",
+  "eddda57d25": "Partly done: the red shirt row is filled (2 outfits). Student does the other 2 shirts.",
+  "095547d890": "Prerequisite first: the red shirt goes with 3 shorts, 3 outfits. Then ask, how many for 4 shirts?",
+  "72b0c35006": "Choice of 2: 2 × 4 or 2 × 5. Count in 2s to 10 on fingers.",
+  "d3324f0997": "Act it out: hold 1 hat, change the scarf. Then the next hat. Count the pairs.",
+  "38e7cc6716": "Smaller: 1 fruit and 2 drinks first (2 ways). Then 3 fruits.",
+  "7d9efc0d00": "Smaller: 2 shirts first (2 × 2 = 4). Then 4 shirts.",
+  "2442ce4697": "Prerequisite first: 1 shirt goes with 5 shorts, 5 outfits. Then ask, how many for 4 shirts?",
+  "eb793f2a9d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6a8276db31": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1f09eebb8b": "Partly done: the red rows are the model. Student copies the order for blue.",
+  "3601042795": "Smaller: 2 sandwiches and 3 juices first (6 ways). Then 5 sandwiches.",
+  "2c84122cf9": "Choice of 2: 3 × 3 or 3 × 4. Count in 3s to 12 on fingers.",
+  "98f325c138": "Fewer: drinks and fruits only first: 2 × 3 = 6. Then add a snack to each."
+ }
+}

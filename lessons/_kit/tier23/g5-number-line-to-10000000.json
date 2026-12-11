@@ -1,0 +1,32 @@
+{
+ "slug": "g5-number-line-to-10000000",
+ "lines": {
+  "7eca2850ee": "Give the fact: 8 × 4 = 32 is written. Student doubles it.",
+  "50408dbc10": "Pattern first: 1 hour = 60, 2 hours = 120. Then count on to 5 hours.",
+  "d69a83a94e": "Smaller: 108 − 59 first (exchange twice). Then 4,108 − 1,659.",
+  "bc6bc7e7b0": "Choice of 2: show only 120° and one acute angle. Ask, which is more than a square corner?",
+  "63c4b40b17": "Prerequisite first: 100 ÷ 10 = 10. Then 10,000,000 ÷ 10.",
+  "14c9422c3f": "Prerequisite first: half of 10 = 5 and half of 100 = 50. Then half of 1,000,000.",
+  "5603ddf6a5": "Prerequisite first: 1,000 ÷ 10 = 100. Then 1,000,000 ÷ 10.",
+  "523109873a": "Prerequisite first: 0 to 10 with 10 intervals; each is 1. Then 0 to 10,000,000.",
+  "5aeb1fde58": "Prerequisite first: 0 to 10 with 10 gaps, each is 1. Then 0 to 10,000,000.",
+  "9f44a80996": "Give the first step: each interval is 100,000 is written. Student counts on 7.",
+  "ae882ca715": "Give the first step: each interval is 2,000,000 is written. Student counts on 3.",
+  "433a2d335d": "Pattern first: count 2, 4, 6. Then 200,000, 400,000, 600,000.",
+  "75765a009b": "Give the first step: each interval is 1,250,000 is written. Student finds the middle mark, 7,500,000, first.",
+  "4eff56aa53": "Prerequisite first: halfway between 1 and 2 is 1 and a half. Then 1,000,000 and 2,000,000.",
+  "f72c7285b5": "Prerequisite first: half of 1,000,000 = 500,000. Then add it to 3,000,000.",
+  "c04a49d8a0": "Give the first step: each interval is 2,000,000 is written. Student counts on 4.",
+  "204d367513": "Smaller: count 1, 2, 3, 4 on the marks first. Then say each one in millions.",
+  "b44ceab812": "Give the first step: each interval is 100,000 is written. Student counts on 3.",
+  "8d168954ba": "Give the first step: each interval is 2,000,000 is written. Student counts on 2.",
+  "11f352b591": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7fcec6f3b2": "Give the first step: each interval is 100,000 is written. Student counts on from 2,000,000.",
+  "61bba240e2": "Give the first step: each interval is 2,500,000 is written. Student counts on 3.",
+  "d13b33f646": "Give the first step: arrows at 4,000,000 and 5,000,000 are drawn. Student marks halfway.",
+  "eef5c9ef40": "Choice of 2: show only a) 6,200,000 and c) 6,800,000. Ask, is the arrow nearer 6,000,000 or 7,000,000?",
+  "49c099c666": "Give the first step: A = 2,000,000 and B = 5,500,000 are written. Student subtracts.",
+  "796aa34f09": "Smaller: start 4, midpoint 6. Find the end (8). Then say it in millions.",
+  "1baaf5674e": "Prerequisite first: the midpoint of 3 and 4 is 3 and a half. Then 3,000,000 and 4,000,000."
+ }
+}

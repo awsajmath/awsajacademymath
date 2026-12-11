@@ -1,0 +1,29 @@
+{
+ "slug": "g1-multiplication-sentences",
+ "scripts": {
+  "364d125660": "7 needs 3 / to *make 10*. / 7 is 3 and 4. | 7 + 3 = 10. / 10 + 4 = [14]. / So 7 + 7 = [14].",
+  "be44cbd449": "A rod is *1 ten*. / I count in 10s. | 10, 20, 30, 40, 50, 60. / 60 is [6] tens.",
+  "ced666623c": "The *number* / on a coin / is its value. | 5, 25, 10. / [25] dh is worth the most.",
+  "8b0108bd4f": "15 is 10 and 5. / *Take away* the 5. | 15 − 5 = [10].",
+  "2348dfb4f1": "*Multiply* is / equal groups. | 3 + 3 + 3 + 3 / is [4] groups of 3. / So it is [4 × 3].",
+  "041a67dfbd": "× means / *groups of*. | × means [groups of].",
+  "6652ee37b6": "Count the *groups*. / Then count / in each group. | [3] groups of [4].",
+  "a2d87ce2e9": "*Multiply* is / equal groups. / Groups, in each, total. | 5 groups of 3 = [15]. / 5 × 3 = [15].",
+  "6c9fd2093d": "5 *groups*. / 3 in each. / I count in 3s. | 3, 6, 9, 12, 15. / 5 groups of 3 = [15]. / 5 × 3 = [15].",
+  "431f07cee6": "A pair is / a *group of 2*. | 6 groups of 2 = [12]. / 6 × 2 = [12].",
+  "ec3f5911d0": "Each box / is *1 group* of 6. | 6, 12. / 2 groups of 6 = [12]. / 2 × 6 = [12].",
+  "3987b3fc5d": "4 × 5 means / 4 *groups of* 5. | 5, 10, 15, 20. / 4 × 5 = [20].",
+  "966505ab76": "The numbers / change places. / The *total stays* the same. | 2 × 5 = [10]. / 5 × 2 = [10].",
+  "d37c5ad9d8": "Groups of *1*: / the total / is the number of groups. | 9 groups of 1. / 9 × 1 = [9].",
+  "de9b25059b": "*Groups*, then / how many in each, / then the total. | 3, 6, 9, 12. / 4 × 3 = [12].",
+  "c69fa4f0c9": "A pair is / a *group of 2*. | 2, 4, 6, 8, 10. / 5 × 2 = [10].",
+  "b99ee25f11": "Many × sentences / make *one total*. | [2 × 5] = 10. / [5 × 2] = 10.",
+  "73562ccbc2": "5 *groups*. / 4 in each. / I count in 4s. | 4, 8, 12, 16, 20. / 5 × 4 = [20].",
+  "08ff1e778a": "*Equal groups* / can make 12 / in many ways. | [2 × 6] = 12. / [3 × 4] = 12.",
+  "b454dc6fc5": "6 *groups*. / 5 in each. / I count in 5s. | 5, 10, 15, 20, 25, 30. / 6 × 5 = [30].",
+  "8468e11e7d": "2 × 4 means / 2 *groups of* 4. | 4, 8. / 2 × 4 = [8].",
+  "f244403b81": "3 groups of 5 / and 3 × 5 / say the *same thing*. | 5, 10, 15. / 3 groups of 5 = [15]. / 3 × 5 = [15].",
+  "edd009ded9": "The numbers / change places. / The *total stays* the same. | 2 × 3 = 6. / 3 × 2 = 6. / 2 × 3 [=] 3 × 2.",
+  "5c919f9c8d": "Many × sentences / make *one total*. | [3 × 5] = 15. / [5 × 3] = 15."
+ }
+}

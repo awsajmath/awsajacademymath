@@ -1,0 +1,29 @@
+{
+ "slug": "g1-interpret-pictograms-2-5-and-10",
+ "scripts": {
+  "f2b558ad52": "9 needs 1 / to *make 10*. / 8 is 1 and 7. | 9 + 1 = 10. / 10 + 7 = [17].",
+  "a5a61dc832": "The *heavier* side / goes down. | The [melon] is heavier.",
+  "463905294c": "*Half* means / 2 equal parts. | 5 and 5 make 10. / Half of 10 is [5].",
+  "f7bdc5c5ef": "5 tens is 50. / *Tens and ones* together. | 50 and 7 / is [57].",
+  "728a444bdf": "Count in 2s: / *2 more* each time. | 6, 8, [10].",
+  "fa6a171749": "Count in 5s: / *5 more* each time. | 10, 15, [20].",
+  "35a392d40f": "I count on / from 4 to 7. / *Subtract* finds the gap. | 5, 6, 7. / 7 − 4 = [3].",
+  "311ccea0d0": "The *key* tells / what 1 symbol is worth. / 1 circle is 2 goals. | 2, [4]. / 2 circles represent [4] goals.",
+  "db9eee559c": "1 circle is *2 goals*. / I count in 2s. | 2, 4, 6, 8. / Sam has [8] goals.",
+  "5bb8ec7a6f": "The *extra* circles / are the difference. / 1 circle is 2 goals. | 10 − 4 = [6]. / Tom has [6] more.",
+  "ca21429415": "1 triangle is *5*. / I count in 5s. | 5, 10, 15, 20, 25. / [25] children chose tuna.",
+  "6bff6a8cb8": "Same key, / so the longest row / is the *most*. | [Tuna] is the most popular.",
+  "302388f645": "The *extra* triangles / are the difference. | 25 − 10 = [15]. / [15] more chose tuna.",
+  "9dba458aad": "Read *each row*, / then add. | 4 + 8 = 12. / 12 + 10 = [22]. / [22] goals.",
+  "8d71a45a2c": "1 circle is *10*. / I count in 10s. | 10, 20, 30. / [30] children chose football.",
+  "487ec7daf4": "How many *fewer* / is the difference. | 30 − 20 = [10]. / [10] fewer chose tennis.",
+  "926e5f46d9": "The *total* / is every row added. | 30 + 20 = 50. / 15 + 25 = 40. / 50 + 40 = [90] children.",
+  "8231a06c14": "1 triangle is *5*. / I count in 5s. | 5, 10, 15, 20. / [20] children chose cheese.",
+  "029883c96d": "1 circle is *10*. / I count in 10s. | 10, 20. / [20] children chose tennis.",
+  "8a05c1eef2": "*Half* a circle / is half of 10. | 10 + 5 = [15]. / [15] children chose golf.",
+  "5fe87b78d9": "The *difference* / is how many more. | 25 − 15 = [10]. / [10] more chose rugby.",
+  "07980c3792": "*More than 20* / means 21 or more. / 20 is not more. | Football is 30. / Rugby is 25. / I circle [football] and [rugby].",
+  "717ea7dbb2": "1 symbol is / *2 big cats*. / I count in 2s. | 2, 4, 6, 8. / There are [8] tigers. / Tiny is [not right].",
+  "6e769f542e": "The *difference* / is how many more. | 25 − 20 = [5]. / [5] more chose tuna."
+ }
+}

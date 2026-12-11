@@ -1,0 +1,30 @@
+{
+ "slug": "g4-convert-units-of-time",
+ "lines": {
+  "e7dd823748": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "fb75a6414e": "Choice of 2: is 647 closer to 640 or 650? Point on a line with 645 marked.",
+  "89d931d1c6": "Smaller: a 2 cm by 1 cm rectangle first (2 + 1 + 2 + 1 = 6). Then 7 cm by 2 cm.",
+  "0d0fc40371": "Smaller: 72 − 38 first (one exchange). Then 702 − 358.",
+  "5326bb55c2": "Choice of 2: 1 minute = 60 seconds or 100 seconds? Watch a second hand go once around.",
+  "e4bf3bf958": "Choice of 2: 1 hour = 60 minutes or 100 minutes? Move the minute hand once around a clock.",
+  "b41a246e41": "Say it first: say the days of the week together, then count them on fingers.",
+  "179b7b063e": "Say it first: student says, smaller unit, I multiply. Then cover all but 2 units on the ladder card.",
+  "9c6e62cff9": "Fewer: learn 1 day = 24 hours and 1 year = 12 months first. Then the other 2 facts.",
+  "0db4ac0b3b": "Smaller: 1 week = 7 days, then 2 weeks = 14 days. Then 3 weeks.",
+  "eb54039bc0": "Smaller: 10 days first (1 week and 3 days). Then 52 days.",
+  "17290eef88": "Prerequisite first: count in 12s to 24 aloud. Then on to 36, 48.",
+  "21de3f5b42": "Smaller: 2 minutes first (60 + 60 = 120 seconds). Then 5 minutes.",
+  "136320a538": "Prerequisite first: 60 minutes = 1 hour, 120 minutes = 2 hours. Then 180.",
+  "9136f61f37": "Fewer: do the first two only. Give the facts: 1 hour = 60 minutes, 1 week = 7 days.",
+  "877ec224b3": "Give the fact: 1 day = 24 hours is written. Student adds 24 + 24.",
+  "2bcafa897e": "Smaller: 2 weeks first (14 days). Then double it for 4 weeks.",
+  "0038cd5919": "Smaller: 2 hours first (120 minutes). Then 3 hours.",
+  "227c2fae8e": "Prerequisite first: count in 60s to 240 on fingers. Count the fingers.",
+  "b11cd9cd95": "Smaller: 10 days first (1 week and 3 days). Then 52 days.",
+  "ee034b4e7d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "73a44c75e7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "686a21cce6": "Smaller: 10 days first (1 week and 3 days). Then 30 days.",
+  "8958b95052": "Choice of 2: show only b) 6 minutes and c) 6 hours. Ask, a lesson is about 1 hour, so which fits?",
+  "e12e75fb13": "Give the first step: Mo's time is 306 seconds, written. Student compares 306 and 298."
+ }
+}

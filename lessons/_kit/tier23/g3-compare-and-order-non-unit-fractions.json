@@ -1,0 +1,31 @@
+{
+ "slug": "g3-compare-and-order-non-unit-fractions",
+ "lines": {
+  "1954665072": "Prerequisite first: double 5 (10) and double 4 (8). Then 10 + 8 = 18 is double 9.",
+  "29d60c72f6": "Give the first step: 83 − 40 = 43 is written. Student takes away 3, then 4.",
+  "f461b1e3fb": "Choice of 2: 4 or 40? Show 247 as 2 hundreds, 4 tens, 7 ones first.",
+  "6bb9b421c2": "Smaller: count the 2 coins of 25 dh first (50). Then count on 10 and 5.",
+  "6ab7068532": "Prerequisite first: count all the equal parts (7) and write it at the bottom. Then count the shaded parts.",
+  "a7c6f8a891": "Smaller: a bar of 3 parts with 1 shaded first. Ask, how many are white? Then the 7 parts.",
+  "75ae8df128": "Choice of 2: point to the top number or the bottom number. Ask, which counts the parts we have?",
+  "e62d3976b4": "Prerequisite first: compare 5 parts and 2 parts on 2 bars of the same length. Then say sevenths.",
+  "98d67ab40a": "Smaller: compare 2 sevenths and 1 seventh first. Then 5 sevenths and 2 sevenths.",
+  "f65cf3ed7f": "Prerequisite first: compare 1 eighth and 1 seventh bars. Ask, which part is smaller? Then 5 of each.",
+  "5908f88678": "Fewer: order 1 ninth and 8 ninths first. Then place 3 ninths and 5 ninths between.",
+  "5acddfe4cc": "Prerequisite first: compare 3 and 7. Then say, tenths are the same size parts, so 3 tenths is less.",
+  "f31e155dc3": "Prerequisite first: compare 1 fifth and 1 sixth bars. Then shade 4 of each.",
+  "2576ee9d21": "Prerequisite first: compare 1 eighth and 1 sixth bars. Ask, which part is smaller? Then judge Dexter.",
+  "df8ed2f4be": "Fewer: order 2 ninths and 2 thirds first. Then place 2 sevenths and 2 fifths.",
+  "68150b1ffc": "Prerequisite first: compare 5 and 3. Then say it in eighths.",
+  "e891c540fa": "Prerequisite first: compare 2 and 5. Then say it in sixths.",
+  "425782926d": "Fewer: do 3 sixths and 4 sixths first. Then ask, are 5 eighths and 5 eighths the same?",
+  "6d09fb130f": "Prerequisite first: compare 1 fourth and 1 fifth bars. Then shade 3 of each.",
+  "d1b62e67c0": "Prerequisite first: compare 1 fourth and 1 fifth bars. Then shade 3 of each.",
+  "881c7f9036": "Fewer: order 3 tenths and 3 fourths first. Then place 3 eighths and 3 fifths.",
+  "0e41e72a54": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c8d34b322a": "Fewer: do 4 sixths and 4 tenths only. Ask, which parts are smaller?",
+  "88706e53a0": "Pattern first: order the numerators 1, 2, 4, 7 alone. Then write ninths with each.",
+  "f6899dfd71": "Choice of 2: show only cards 1 and 4. Ask, is it between 2 and 6?",
+  "c131feb78a": "Prerequisite first: compare 1 fifth and 1 seventh bars. Ask, which part is bigger? Then 4 of each."
+ }
+}

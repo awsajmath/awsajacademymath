@@ -1,0 +1,29 @@
+{
+ "slug": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
+ "lines": {
+  "44f9716fde": "Give the split: 6 is 4 and 2 is written. Student does 14 − 4, then 10 − 2.",
+  "02629981cf": "Fewer: count the 50 and the 25 only (75). Then add the 10.",
+  "0a80cb02a1": "Choice of 2: show 47 and 407. Ask, which has 4 hundreds?",
+  "1e8ff30f6e": "Give the first step: 40 + 30 = 70 is written. Student adds the ones.",
+  "ba4548a20c": "Prerequisite first: 12 − 4 = 8. Then say it as tens.",
+  "1a6a286be2": "Smaller: 50, 40, 30, then what? Then 150, 140, 130.",
+  "23b5c8458d": "Give the first step: the exchange is done, 12 − 5 = 7. Student does the tens, then the hundreds.",
+  "b00dc18a6b": "Prerequisite first: count 10 ones, then say: 1 ten is 10 ones.",
+  "c7aacfd6af": "Prerequisite first: 11 − 6 = 5. Then 351 − 26, the ones first.",
+  "3d805fbb56": "Give the first step: the exchanges are done, 1 hundred, 9 tens, 11 ones. Student subtracts.",
+  "4033e6a73a": "Prerequisite first: 13 − 7 = 6. Then 253 − 27, the ones first.",
+  "02101bd0b8": "Prerequisite first: write 31 under 526, ones under ones. Then subtract.",
+  "693159a4ea": "Give the first step: the ones, 11 − 2 = 9, are done. Student does the tens.",
+  "51043ee0f6": "Give the first step: the exchanges are done, 3 hundreds, 9 tens, 10 ones. Student subtracts.",
+  "326b2f30f7": "Prerequisite first: 12 − 8 = 4. Then 426 − 82, the ones first.",
+  "2cf6ef25ce": "Give the first step: the ones, 2 − 2 = 0, are done. Student exchanges for the tens.",
+  "d2b8468f59": "Choice of 2: show 332 and 328. Ask, which one used an exchange?",
+  "d4e6e13fbf": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "125f4aba10": "Prerequisite first: 15 − 8 = 7. Then 265 − 38, the ones first.",
+  "5c09b6ea5e": "Give the first step: the ones, 10 − 2 = 8, are done. Student does the tens.",
+  "9b662e3a2c": "Give the first step: the exchanges are done, 2 hundreds, 9 tens, 10 ones. Student subtracts.",
+  "b56149234f": "Choice of 2: show only 557 and 643. Do the ones first: 15 − 8 = 7.",
+  "e227017fcc": "Give the first step: the ones digit 5 is written. Student finds the 9.",
+  "5d04a7b111": "Give the first step: the exchanges are done, 2 hundreds, 9 tens, 12 ones. Student subtracts."
+ }
+}

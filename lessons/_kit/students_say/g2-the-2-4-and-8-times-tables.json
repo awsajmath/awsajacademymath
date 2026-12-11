@@ -1,0 +1,28 @@
+{
+ "slug": "g2-the-2-4-and-8-times-tables",
+ "scripts": {
+  "be36bf4e3c": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, 15. / 3 × 5 = [15].",
+  "8caf0edff4": "*Divide* by 10 / is how many tens. / 30 is 3 tens. | 30 ÷ 10 = [3].",
+  "496085cc4e": "Each square corner / is a *right angle*. | A square has / [4] right angles.",
+  "2ef7553d1e": "I start with / the *greatest* coins / and count on. | 25, 50, 60, [65]. / The total is [65] dirhams.",
+  "19fd5b4f2c": "*Multiply* is equal groups. / 5 groups of 2. | 2, 4, 6, 8, 10. / 5 × 2 = [10].",
+  "8fb0acb16a": "*Double* means / 2 times as many. | 6 + 6 = [12]. / Double 6 is [12].",
+  "6964ed02fa": "*Multiply* is equal groups. / 3 groups of 4. | 4, 8, 12. / 3 × 4 = [12].",
+  "34650693c0": "The 4s are *double* / the 2s. / The 8s double the 4s. | 5 × 4 = 20, / so 5 × 8 = [40].",
+  "8732ad1120": "4 rows is / *double* 2 rows. / 8 rows is double 4 rows. | 2 × 3 = [6]. / 4 × 3 = [12]. / 8 × 3 = [24].",
+  "86ec82be9b": "× 4 is *double* × 2. / × 8 is double × 4. | 7 × 2 = 14. / 7 × 4 = [28]. / 7 × 8 = [56].",
+  "56215d16b7": "× 4 is *double* × 2. / × 8 is double × 4. | 5 × 2 = 10. / 5 × 4 = [20]. / 5 × 8 = [40].",
+  "dc3d9487b2": "÷ 8 is / *halve* 3 times. | Halve 48: [24]. / Halve again: [12], [6]. / 48 ÷ 8 = [6].",
+  "f0241c4c70": "A *multiple* of 8 / is in the 8s. / 8, 16, 24, 32, 40. | I circle [16] / and [32].",
+  "8677560926": "× 4 is *double* × 2. / × 8 is double × 4. | 4 × 2 = 8. / 4 × 4 = [16]. / 4 × 8 = [32].",
+  "3836916be1": "8 groups is / *double* 4 groups. | Double 6 × 4 / is [6 × 8]. / I circle [b].",
+  "2c1f5e61d5": "6 packs of 8: / I *multiply*. / Uses means take away. | 6 × 8 = [48]. / 48 − 20 = [28]. / [28] stickers are left.",
+  "fa0948f253": "× 4 is *double* × 2. / × 8 is double × 4. | 6 × 2 = 12. / 6 × 4 = [24]. / 6 × 8 = [48].",
+  "a9fc095336": "I *double* / 3 times. | 5 × 2 = [10]. / 5 × 4 = [20]. / 5 × 8 = [40].",
+  "81bbe99a07": "× 4 is *double* × 2. / × 8 is double × 4. | 6 × 4 = [24]. / 9 × 4 = 36. / 9 × 8 = [72].",
+  "763ca56e2f": "× 4 is *double* × 2. / × 8 is double × 4. | 10 × 2 = 20. / 10 × 4 = [40]. / 10 × 8 = [80].",
+  "4fdc21635a": "I count in *8s* / to find / how many groups. | [5] × 8 = 40. / [8] × 8 = 64.",
+  "4e9729ff4e": "I *check* each fact. / 7 × 4 is / double 7 × 2. | 3 × 8 = 24: [true]. / 7 × 4 = [28], so [false]. / 10 × 8 = 80: [true].",
+  "eb1042e358": "8 groups is / *double* 4 groups. | 4 × 6 = [24]. / Double 24 is [48]. / 8 × 6 = [48], not 46."
+ }
+}

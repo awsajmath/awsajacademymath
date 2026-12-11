@@ -1,0 +1,30 @@
+{
+ "slug": "g3-patterns-on-the-multiplication-table",
+ "lines": {
+  "b9ce423e3b": "Pattern first: 2 × 0, 5 × 0, then 7 × 0. Ask, what do you notice?",
+  "bb63858fb2": "Smaller: 2 groups of 6 first (6, 12). Then 3 groups.",
+  "e48ad11f03": "Prerequisite first: count the equal parts (4). Then count the shaded part (1).",
+  "0ea8c01db4": "Smaller: 16 + 7 first (exchange 10 ones for 1 ten). Then 46 + 37.",
+  "28b44aa8c2": "Smaller: 2 more than 12 first. Then 4 more than 12.",
+  "e3a14179f7": "Pattern first: count in 2s to 14 aloud. Ask, did we say 14? Then it is even.",
+  "a1bc633be4": "Prerequisite first: count in 5s to 15. Then say 3 × 5 = 15.",
+  "6da1cddafe": "Smaller: the 2 column only: 2, 4, 6, 8. Ask, what is added each time?",
+  "7d85a26814": "Pattern first: count in 5s to 20 aloud. Then find those numbers in the 5 column.",
+  "7fd861aabc": "Give the first step: 2 × 3 = 6 is written. Student finds 4 × 3 and says double.",
+  "92346afacb": "Smaller: 3 × 3 = 9 and 2 × 3 = 6 only. Ask, which is odd?",
+  "2f581a326d": "Give the first step: 15 + 3 = 18 is written. Student adds 3 two more times.",
+  "d5c48e8752": "Prerequisite first: is 6 even or odd? Then decide for 6 × 7.",
+  "b0b363c8be": "Give the fact: 3 × 4 = 12 is written. Student finds 4 × 3, then 6 × 2 on the chart.",
+  "2841573048": "Give the fact: 5 × 4 = 20 is written. Student finds 10 × 4 and says if it is double.",
+  "8aa66692e4": "Pattern first: count in 2s to 8 aloud. Then fill the 2 column.",
+  "4c0c914e9d": "Fewer: read 10, 20, 30 only. Ask, what is the last digit?",
+  "38dc933d87": "Give the first step: 36 + 9 = 45 is written. Student adds 9 two more times.",
+  "d8b0cd6c82": "Give the fact: 3 × 4 = 12 is written. Student finds 6 × 4 and says if it is double.",
+  "ccdcb7268a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6d16c4859a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ab3e2c33cb": "Fewer: 3 × 7 and 4 × 7 only. Ask, is a factor even?",
+  "87c3a05c84": "Give the fact: 6 × 4 = 24 is written. Student finds 4 × 6, then 8 × 3.",
+  "31db2bf188": "Smaller: 3 × 3 = 9 first. Ask, odd or even? Then 7 × 9.",
+  "9c87caedff": "Fewer: show 5, 10, 15, 20 only. Student circles the even ones and says the last digit."
+ }
+}

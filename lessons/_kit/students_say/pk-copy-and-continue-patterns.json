@@ -1,0 +1,23 @@
+{
+ "slug": "pk-copy-and-continue-patterns",
+ "scripts": {
+  "62caa255b8": "One touch, / *one number*. | 1, 2, 3, 4, 5, 6. / [6] dots.",
+  "db077c06bf": "A triangle has / *3 corners*. | 1, 2, 3. / It is the [triangle].",
+  "d32373f9b4": "One touch, / *one number*. | 1 to 8. / [8] ducks.",
+  "348a536d94": "A *flat* face / is good to stand on. | The [cuboid] / goes at the bottom.",
+  "5ff2a84558": "The *same part* repeats. / Red, blue. | Red, blue, red, blue, / then [red].",
+  "cd5971423e": "The same part / *repeats*. / Red, blue. | Red, blue, red, blue. / The [5th] cube / is wrong.",
+  "4f6088a917": "I find the part / that *repeats*. | *Continue* means / keep it [going].",
+  "c283a76cdd": "The *same part* repeats: / blue, pink, pink. | After pink, pink, / [blue] comes next.",
+  "bc2b30e18c": "The *same part* repeats: / blue, blue, yellow. | After yellow, / [blue] comes next.",
+  "75db64250a": "The *same part* repeats: / blue, pink, yellow. | After blue, / [pink] comes next.",
+  "79f4f51883": "A *copy* is the same, / cube by cube. | [Red, blue, blue, red], / [red, blue, blue, red].",
+  "8e8b30b6d2": "The *same part* repeats: / shell, button, / flower, star. | After the shell, / the [button] comes next.",
+  "d5764c60dc": "Ball, ball, / block, block / *repeats*. | 1 ball is there. / A [ball] comes next.",
+  "3e9c9776d4": "Red, blue / *repeats*. | After red, / [blue] comes next.",
+  "0dcce67a1b": "Apple, banana, banana / *repeats*. | After apple, / [banana], [banana].",
+  "4ade8798b6": "Red, blue, blue / *repeats*. | I copy red, blue, blue. / Next: [red], [blue].",
+  "d6262f171d": "A *copy* is the same, / cube by cube. | [Red, yellow, yellow], / [red, yellow, yellow].",
+  "486ce8b5fe": "Red, blue, blue, red / *repeats*. | It starts again: / [red], [blue], [blue]."
+ }
+}

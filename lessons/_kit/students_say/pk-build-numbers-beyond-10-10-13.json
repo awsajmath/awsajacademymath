@@ -1,0 +1,26 @@
+{
+ "slug": "pk-build-numbers-beyond-10-10-13",
+ "scripts": {
+  "30f4e1f45f": "A *pattern* / goes again. | Red, blue, / red, blue, red, / [blue].",
+  "b8e99dc3b4": "The *taller* one / goes up higher. | The [green] tower / is taller.",
+  "cf4ccdd988": "A *cube* has / square faces. | I circle / the [cube].",
+  "cea24ee95a": "Count the *empty* boxes. | 7 and [3] / make 10.",
+  "abdb8a58f5": "A full ten frame / is *10*. | There are / [10] counters.",
+  "b4bf30bc5c": "Touch each one / *once*. | There are / [9] apples.",
+  "752617b465": "*10 and* / some more. | 13 has / 10 and [3].",
+  "1829dc19a8": "The full box / is *10*. / Count on. | 11, 12, 13. / 13 has / 10 and [3].",
+  "27aac54609": "The full box / is *10*. / Count on. | 11. / 11 has / 10 and [1].",
+  "ab2bfe8655": "The full box / is *10*. / Count on. | 11, 12, [13]. / 13 has / 10 and 3.",
+  "6dd25ae542": "The full box / is *10*. / Count on. | 11, 12. / 12 has / 10 and [2].",
+  "6ee8fbbcd7": "Each tower / is *1 more*. | 10, [11], / [12], [13].",
+  "4b3a64304f": "The full box / is *10*. / Count on. | 11, 12. / [12] has / 10 and 2.",
+  "2fb9b01fc7": "Each step / is *1 more*. | 8, 9, 10, / [11], [12], [13].",
+  "1c464158f9": "The full box / is *10*. / Count on. | 10 and 1 / is [11].",
+  "f9abf8b0d0": "The full box / is *10*. / Count on. | 11, 12, 13. / 10 and 3 / is [13].",
+  "02c1dda2a9": "Fill the frame. / That is *10*. | 13 has / 10 and [3].",
+  "280a8e3906": "The full box / is *10*. / Count on. | 11, 12. / 10 and 2 / is [12].",
+  "dcb140ab78": "The full box / is *10*. / Draw 2 more. | 11, 12. / 12 has / 10 and [2].",
+  "2aef7af664": "A full frame / is *10*. / Count on. | 10 and 3 / is [13]. / 10 and 1 is [11].",
+  "52427eb540": "Fill the first frame. / That is *10*. | 1 more. / 11 has / 10 and [1]."
+ }
+}

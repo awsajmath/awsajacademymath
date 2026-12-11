@@ -1,0 +1,30 @@
+{
+ "slug": "g2-how-many-ways",
+ "scripts": {
+  "6483579a92": "Ones with *ones*. / Tens with *tens*. | 4 + 5 = 9. / 3 + 2 = 5. / 34 + 25 = [59].",
+  "a4db4f9569": "I count each side / *once*. | It has [5] sides. / It is a [pentagon].",
+  "74056316ab": "I count the *greatest* coins first. | 10, 20, 25, 26. / There are [26] dirhams.",
+  "e2733d5fb3": "The long hand on 6 / is *half past*. | The short hand / is past 7. / It is [7:30].",
+  "e0a200c94a": "I add / *equal groups*. | 2 + 2 = 4. / 4 + 2 = [6].",
+  "843717d3de": "*Multiply* is equal groups. / 3 groups of 2. | 2, 4, 6. / 3 × 2 = [6].",
+  "9a9c90046b": "I count in *4s*. / Each time is 4 more. | 4, 8, 12, [16].",
+  "f4e2c3b21a": "For every hat, / there are 2 scarves. / *Multiply* is equal groups. | 3 × 2 = [6] / combinations.",
+  "19b4413ad3": "For every hat, / there are 2 scarves. / *Multiply* is equal groups. | 2 + 2 + 2 = 6. / 3 × 2 = [6] ways.",
+  "aaec7d403a": "For every hat, / there are 3 scarves. / *Multiply* is equal groups. | 3, 6, 9, 12. / 4 × 3 = [12] ways.",
+  "d7e1059dd9": "I find the *missing* group. / 8 times what / is 24? | 8, 16, 24. / 8 × [3] = 24. / There are [3] sauces.",
+  "d2393eb116": "For every fruit, / there are 2 drinks. / *Multiply* is equal groups. | 2, 4, 6, 8. / 4 × 2 = [8] ways.",
+  "eddda57d25": "For every shirt, / there are 2 shorts. / *Multiply* is equal groups. | 2, 4, 6. / 3 × 2 = [6] outfits.",
+  "095547d890": "For every shirt, / there are 3 shorts. / I *multiply*, not add. | 4 × 3 = [12], not 7. / Mo is correct: [No].",
+  "72b0c35006": "I find the *missing* group. / 2 times what / is 10? | 2, 4, 6, 8, 10. / 2 × [5] = 10. / There are [5] fillings.",
+  "d3324f0997": "For every hat, / there are 2 scarves. / *Multiply* is equal groups. | 2, 4. / 2 × 2 = [4] ways.",
+  "38e7cc6716": "For every fruit, / there are 2 drinks. / *Multiply* is equal groups. | 2, 4, 6. / 3 × 2 = [6] ways.",
+  "7d9efc0d00": "For every shirt, / there are 2 shorts. / *Multiply* is equal groups. | 2, 4, 6, 8. / 4 × 2 = [8] outfits.",
+  "2442ce4697": "For every shirt, / there are 5 shorts. / I *multiply*, not add. | 4 × 5 = [20], not 9. / Sam is correct: [No].",
+  "eb793f2a9d": "For every hat, / there are 2 scarves. / *Multiply* is equal groups. | [3] × [2] = [6].",
+  "6a8276db31": "For every fruit, / there are 3 drinks. / I *multiply*, not add. | 5 × 3 = [15], not 8. / Ali is correct: [No].",
+  "1f09eebb8b": "I keep the hat / the *same*. / I change the scarf. | Blue and [green], / blue and [yellow], / blue and [purple]: [6] ways.",
+  "3601042795": "For every sandwich, / there are 3 juices. / *Multiply* is equal groups. | 3, 6, 9, 12, 15. / 5 × 3 = [15] ways.",
+  "2c84122cf9": "I find the *missing* group. / 3 times what / is 12? | 3, 6, 9, 12. / 3 × [4] = 12. / There are [4] scarves.",
+  "98f325c138": "3 groups to pick from. / I *multiply* / all 3 sizes. | 2 × 3 = 6. / 6 × 2 = 12. / 2 × 3 × 2 = [12]."
+ }
+}

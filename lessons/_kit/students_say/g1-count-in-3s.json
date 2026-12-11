@@ -1,0 +1,33 @@
+{
+ "slug": "g1-count-in-3s",
+ "scripts": {
+  "2edf23208b": "9 is 5 and 4. / *Take away* makes it less. | 9 − 4 = [5].",
+  "0979e76453": "The *tens digit* / says how many tens. | 2 tens and 7 ones / is [27], not 72.",
+  "b9c41b6bff": "A triangle has *3 sides*. / I count each side once. | I circle / [the triangle].",
+  "4a33dfef63": "Add *tens* like ones. / 3 + 4 = 7. | 3 tens + 4 tens / = [7] tens / = [70].",
+  "da98db145f": "Count in *2s*: / add 2 each time. | 2, 4, 6, / [8].",
+  "badae2fa3f": "I start at 6 / and *count on* 3. | 7, 8, 9. / 6 + 3 = [9].",
+  "fd3bf5c324": "*Equal groups* / have the same amount. | Each plate has / [3] counters.",
+  "065298aa79": "Count in *3s*: / add 3 each time. | 3, 6, 9. / 9 + 3 = [12].",
+  "0dfbec1f1c": "Each tower is *3 more*. / Count in 3s. | 3, 6, 9, 12, 15, / [18], [21].",
+  "281085185f": "Each jump is *3*. / Count in 3s: / add 3 each time. | 0, 3, 6, / [9], [12], [15].",
+  "2a5080cbc4": "Count in *3s*: / add 3 each time. | 30, 33, 36, / [39], [42], [45].",
+  "cefb52ba53": "Each tower is *3 more*. / The last tower / is 3 more. | 3, 6, 9, 12, 15, / [18].",
+  "b01c0756d6": "Count in *3s*: / add 3 each time. | 3, 6, [9], [12], [15], / [18], [21], [24], 27.",
+  "88b34b76f3": "Count *back* in 3s: / take away 3 each time. | 39, 36, [33], [30], [27], / [24], [21], [18], 15.",
+  "a557bb52f4": "Count in *3s*. / Each 3s number / is colored. | 12, 15, [18]. / Tiny misses [18].",
+  "cde4c30ba4": "Each step must be *+3*. / 28 + 3 = 31. | [30] is wrong. / It should be [31].",
+  "c0b99d9779": "Each plate has *3*. / Count in 3s. | 3, [6], [9], / [12], [15].",
+  "6910ff4778": "Each tower is *3 more*. / Count in 3s. | 3, [6], [9], [12].",
+  "5baa4cad4e": "Each plate has *3*. / Count in 3s. | 3, 6, [9], / [12], [15], [18].",
+  "db8c2a0509": "Count in *3s*: / add 3 each time. | 63, 66, 69, / [72], [75], 78.",
+  "1278740144": "Count *back* in 3s: / take away 3 each time. | 90, [87], / [84], [81].",
+  "e51a91772b": "Count in *3s*: / add 3 each time. | 0, 3, [6], [9], / 12, [15], [18], 21.",
+  "4549af6a8d": "Each jump is *3*. / I circle where I land. | [3], [6], [9], / [12], [15].",
+  "ccfb652407": "Count *back* in 3s: / take away 3 each time. | 60, 57, [54], / [51], [48], 45.",
+  "7ab4bc2090": "Count in *3s*: / add 3 each time. | 18, 21, [24], / [27], [30], [33].",
+  "d0a7d0b98a": "Count in *3s*: / 3, 6, 9, 12. / 11 is not said. | 9: [Yes]. / 11: [No].",
+  "01e8baa8fd": "Each day is *3 more*. / 4 days is 4 jumps. | 12, [15], [18], [21], [24]. / Khalid has [24] stickers.",
+  "15bdaa0cfc": "Some numbers are / in *both* counts. | [6], [12] and [18] / are in both."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "k-recognise-a-quarter-of-a-quantity",
+ "scripts": {
+  "1205f8519e": "I touch each cube *once*. | There are [6] cubes.",
+  "363a1bb508": "A circle is *round*. / It has no corners. | The circle is / [in the middle].",
+  "013be12e54": "14 comes *before* 19, / so 14 is *less*. | [14] is less / than 19.",
+  "5abfeaf4df": "Count in 2s: / *add 2* each time. | 2, 4, 6, [8].",
+  "fc120cd521": "2 *equal groups* / are halves. | 3 and 3 are equal. / I circle [Yes].",
+  "0e802fa7d1": "Half is 1 of / 2 *equal groups*. | Half of 8 / is [4].",
+  "f37a2c79de": "Each ring / is *1 group*. | There are [4] groups.",
+  "fe2b906bc8": "4 *equal groups* / are fourths. | A fourth is [1] / of 4 equal groups.",
+  "ac81474447": "4 plates, 3 on each. / 4 *equal groups* are fourths. | A fourth of 12 / is [3].",
+  "03d4314199": "4 *equal groups* / are fourths. | 4 groups of 2. / I circle [Yes].",
+  "9b87721ae3": "Fourths are 4 / *equal groups*. | A has 2 groups. / C is not equal. / I circle [B].",
+  "c566894b0e": "16 in 4 *equal parts*. | Each part has [4]. / A fourth of 16 / is [4].",
+  "2e8420b43d": "A fourth is / *1 equal part*. | A fourth of 20 / is [5], not 4. / I circle [False].",
+  "e90478243f": "A fourth is / *1 of 4* equal groups. | A fourth of 4 / is [1].",
+  "551f13b851": "4 *equal groups* / are fourths. | 4 groups of 3. / I circle [Yes].",
+  "fb13a88d99": "A fourth is / *1 of 4* equal groups. | [2] on each plate. / A fourth of 8 / is [2].",
+  "bf6c529095": "2 equal groups / are *halves*. / Fourths need 4. | They are halves, / not fourths. / I circle [No].",
+  "385682639c": "Fourths are 4 / *equal groups*. | A has 4 groups of 3. / I circle [A].",
+  "6133d51a60": "A fourth is / *1 of 4* equal groups. | [5] on each plate. / A fourth of 20 / is [5].",
+  "7568a401bf": "12 in 4 *equal parts*. | Each part has [3]. / A fourth of 12 / is [3].",
+  "76ecb375d7": "Fourths need / *equal groups*. | 3, 3, 2, 4 are not equal. / The groups are not [equal]. / I circle [No].",
+  "20b27289a6": "A fourth is / *1 of 4* equal groups. / Half is 1 of 2. | A fourth of 8 / is [2], not 4. / I circle [False].",
+  "26ed65a38c": "Fourths need / *equal groups*. | 2, 2, 3, 1 / are not equal. / I circle [No]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+ "scripts": {
+  "bab9ab1b94": "*Add* puts 2 groups together. | 3 and 2 / make [5].",
+  "fd81429c9b": "Both have 1 ten. / I compare the *ones*. | 18 is [greater] / than 12.",
+  "237e156aaa": "Counting back, / each number is *1 less*. | 15, 14, 13, [12].",
+  "9bd8fcf3fc": "A full ten frame is *10*. / 10 and some ones / is a teen number. | 10 + 6 = [16].",
+  "348a516517": "I touch each bear *once*. | There are [6] bears.",
+  "d881bec1e5": "I look for / what is *different*. | The [car] / is not an apple.",
+  "f417671947": "I *count on* from 3. | 3 and 2 / make [5] balls.",
+  "b5546e9f98": "*Sort*, then count each group. / Then find the total. | Sort means put / the [same] things together.",
+  "e64293df03": "Sort, count each group, / then the *total*. | Apples [3], cars [2]. / The total is [5].",
+  "6f0a08594e": "I *count on* / from the first group. | Red [4], blue [3]. / The total is [7].",
+  "540a100241": "Sort by *color*. / Then count on. | Yellow [5], red [3]. / The total is [8].",
+  "52272e5cad": "I count each hoop. / I *count on* for the total. | Cookies [6], balls [4]. / The total is [10].",
+  "90bcbd88ad": "I count each group. / *Fewer* is the less number. | Cars [4], bears [6]. / 4 is fewer than 6. / I circle [cars].",
+  "2f6a598185": "Every thing in a hoop / must *match the label*. | The [ball] is / in the apples hoop.",
+  "8a5f61fec4": "Sort, count, / then the *total*. | Apples [3], balls [2]. / The total is [5].",
+  "a43719fc8e": "Each *color* / is one group. | Cars [3], balls [4]. / The total is [7].",
+  "2c246b0a02": "I count each hoop. / I *count on* for the total. | Frogs [4], birds [2]. / The total is [6].",
+  "88db471742": "Each thing gets / *one color*. / No thing is counted twice. | Cars [3], boats [4]. / 3 and 4 make [7] in all.",
+  "54b2c1e43b": "Sort, count, / then the *total*. | Balls [4], bears [3]. / The total is [7].",
+  "f39f111840": "Sort into *3 groups*. | Bears [3], balls [4], cars [2]. / The total is [9].",
+  "52e1be1e06": "I count each group. / *More* is the greater number. | Balloons [5], bananas [7]. / I circle [bananas].",
+  "b7d1dcaefb": "I *count on* from 7. | Cookies [7], stars [5]. / The total is [12].",
+  "3569cbab7a": "Every thing in a hoop / must *match the label*. | The [dog] is / in the cats hoop.",
+  "fff609db97": "Sort into *3 groups*. | Apples [5], pears [4], oranges [3]. / The total is [12].",
+  "d56227f96c": "I count each group. / Then the *total*. | Frogs [5], cats [3]. / The total is [8]."
+ }
+}

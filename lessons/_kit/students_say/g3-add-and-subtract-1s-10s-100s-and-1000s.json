@@ -1,0 +1,29 @@
+{
+ "slug": "g3-add-and-subtract-1s-10s-100s-and-1000s",
+ "scripts": {
+  "6d9f503dac": "7 *groups* of 3. | 3, 6, 9, 12, 15, 18, 21. / 7 × 3 = [21].",
+  "05e69358cd": "*Divide undoes multiply*. / 4 × 9 = 36. | 36 ÷ 9 = [4].",
+  "10bbe6156d": "*More equal parts* / means smaller parts. | 3/5 is [greater] / than 3/8.",
+  "dcb220b618": "462 is between / 400 and 500. / 6 tens: I *round up*. | 462 rounds to [500].",
+  "4073c2a53e": "I add 3 *tens*. / The tens digit goes up by 3. | 627 + 30 = [657].",
+  "f4335128e3": "The digit's *place* / gives its value. / No ones: I write 0. | The number is [1,340].",
+  "741b2af32e": "The 3 is in / the *tens* place. | The 3 is worth [30]. / 5,830 = 5,000 + 800 + [30].",
+  "e1eeff6939": "I change only / the digit in that *place*. | Past 9, / I *exchange* [10] for [1] / of the next place.",
+  "e9333dfb9a": "I add 2 *thousands*. / The thousands digit / goes up by 2. | 6,347 + 2,000 = [8,347].",
+  "583935c1d8": "I split 500 / into *300 and 200*. | 4,745 + 300 = 5,045. / 5,045 + 200 = [5,245].",
+  "81fd3f753c": "I take away 3 *tens*. / The tens digit / goes down by 3. | 8,039 − 30 = [8,009].",
+  "c5bc98a648": "I add 2 *hundreds*. / Only the hundreds digit changes. | 5,378 + 200 = [5,578].",
+  "d8cf6e56fb": "10 tens make / *1 hundred*. I exchange. | 6,058 + 30 = [6,088]. / 6,058 + 50 = [6,108].",
+  "5857629eb8": "I split 70 / into *40 and 30*. | 4,745 − 40 = 4,705. / 4,705 − 30 = [4,675].",
+  "0933c98801": "Taking away tens / can change the *hundreds* too. | 2,562 − 70 = [2,492]. / Noor is [not] correct.",
+  "1369b3ee16": "I add 3 *ones*. / Only the ones digit changes. | 3,425 + 3 = [3,428].",
+  "3eaa3ddf62": "10 hundreds make / *1 thousand*. | The hundreds digit is 9 / in [3,928], [5,905] / and [972].",
+  "c4db312743": "1,400 is *1,000 and 400*. | 3,812 + 1,000 = [4,812]. / 4,812 + 400 = [5,212].",
+  "a26cd525c7": "8 hundreds and 4 hundreds / is 12 hundreds. / I *exchange* 10 hundreds. | 3,825 + 400 = [4,225].",
+  "98d35afdf7": "2 tens take away 5 tens? / Not enough tens. / I *exchange* 1 hundred. | 3,825 − 50 = [3,775].",
+  "948d57f953": "I find the *place* / of each number first. | The answers are / [5,398], [7,378], / [5,318] and [5,078].",
+  "1a39bebf4a": "500 is 5 *hundreds*. / 3 + 5 = 8 hundreds. | 1,342 + 500 = [1,842]. / Ali has QR [1,842].",
+  "c6c4045eb5": "I find the digit / that *changes*. | 6,951 − [30] = 6,921. / 1,706 + [60] = 1,766.",
+  "83f66aa0a9": "10 tens make 1 hundred. / 10 hundreds make *1 thousand*. | 4,958 + 50 = [5,008]. / [Thousands], [hundreds] / and [tens] change."
+ }
+}

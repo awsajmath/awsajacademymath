@@ -1,0 +1,30 @@
+{
+ "slug": "g2-roman-numerals-to-12",
+ "scripts": {
+  "2450b15b06": "*Multiply* is equal groups. / 3 groups of 4. | 4, 8, 12. / 3 × 4 = [12].",
+  "02629981cf": "I start with / the *biggest coin*. / Then I count on. | 50, 75, 85. / There are [85] dirhams.",
+  "311ba02d7e": "*Perimeter* is the distance / all the way around. / I add all 4 sides. | 5 + 5 = 10. / 3 + 3 = 6. / 10 + 6 = [16] cm.",
+  "e89af730cd": "13 ones is / *1 ten* and 3 ones. | 50 + 30 = [80]. / 6 + 7 = [13]. / 56 + 37 = [93].",
+  "9d830e033c": "The minute hand on 12 / means *o’clock*. | The hour hand is on 4. / It is [4 o’clock].",
+  "0d82aa9355": "The minute hand on 6 / means *half past*. | The hour hand is past 2. / It is [half past 2].",
+  "c7545b4b76": "*1 less* / is 1 step back. | 1 less than 10 / is [9].",
+  "6cc11c25da": "*After* adds: / VI is 5 + 1. / *Before* takes away. | IV is 5 − 1. / IV is [4].",
+  "72f6f68711": "I repeat I / up to 3 times. / *Before* takes away, after adds. | [1], [2], [3], / [4], [5], [6].",
+  "dfc9967fa2": "The *place* of the I / changes the value. | IV is 5 − 1 = [4]. / VI is 5 + 1 = [6].",
+  "88c6851a68": "The minute hand on XII / means *o’clock*. | III is 3. / It is [3 o’clock].",
+  "f864c4b13c": "V and more I's *add*. / I before X / *takes away*. | [7], [8], [9], / [10], [11], [12].",
+  "7342ba29ef": "I, V and X / are the *anchors*. / I repeat I up to 3 times. | 2 is [II]. 3 is [III]. / 10 is [X].",
+  "d59c94c6f9": "*Before* takes away. / 9 is 1 less than 10. | I before X / is [IX].",
+  "6f4d2edef4": "The minute hand on VI / means *half past*. | The hour hand is past VII. / It is [half past 7].",
+  "7c6da5efa6": "I, V and X / are the *anchors*. | II is [2]. V is [5]. / X is [10].",
+  "ff3bbd2942": "*After* adds. / V is 5. | 5 + 3 = [8]. / VIII is [8].",
+  "e74e76333c": "*Before* takes away. / *After* adds. | 4 is [IV]. 6 is [VI]. / 11 is [XI].",
+  "82aabaae4c": "I repeat I / *only 3 times*. | IIII is [false]. / 4 is [IV].",
+  "d8707db7b4": "*Before* takes away. / *After* adds. | IX is 10 − 1 = [9]. / XI is 10 + 1 = [11].",
+  "9538d82391": "The minute hand on XII / means *o’clock*. | IX is 9. / It is [9 o’clock].",
+  "363e4ed074": "Roman numerals go / *in order*, / like numbers. | After III is [IV]. / After V is [VI].",
+  "054060802e": "The minute hand on VI / means *half past*. | The hour hand is past XI. / It is [half past 11].",
+  "477121b77f": "*Half past*: / the hour hand is / halfway to the next hour. | Long hand to [VI]. / Short hand halfway / between [IV] and [V].",
+  "0aee043b49": "*Before* takes away. / *After* adds. | 4 is [IV]. / 6 is [VI]."
+ }
+}

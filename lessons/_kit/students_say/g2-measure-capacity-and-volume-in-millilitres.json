@@ -1,0 +1,30 @@
+{
+ "slug": "g2-measure-capacity-and-volume-in-millilitres",
+ "scripts": {
+  "c1e78213bb": "4 groups of 10 / is 4 *tens*. | 10, 20, 30, 40. / 4 × 10 = [40].",
+  "858e9e1dbd": "*Divide* is sharing equally. / 2 equal groups. | 10 and 10 make 20. / 20 ÷ 2 = [10].",
+  "ac9c8d1d5c": "I compare the *hundreds* first, / then the *tens*. | 5 tens is greater / than 1 ten. / [651] is the greatest.",
+  "230be2450c": "11 ones is / 1 ten and 1 one. / I *exchange* 10 ones for 1 ten. | 5 + 6 = [11]. / 4 + 2 + 1 = [7]. / 45 + 26 = [71].",
+  "f4c81b6796": "1,000 milliliters / make *1 liter*. | 1 liter = / [1,000] milliliters.",
+  "6d19cd9689": "10 hundreds make 1,000. / 10 *equal parts*. | 1,000 ÷ 10 = [100].",
+  "2fc4777eac": "I count in *50s*. / Each is 50 more. | 50, 100, 150, [200].",
+  "91dd7329b9": "*Capacity* is the most / it can hold. / *Volume* is what is in it. | 10 equal parts, / so each interval is [100] mL. / The volume is [400] mL.",
+  "0518f327a9": "10 *equal parts* / share 1,000 mL. | Each interval is [100] mL. / 100, 200, ... 700. / The volume is [700] mL.",
+  "3b9ed44d05": "4 *equal parts* / share 1,000 mL. | Each interval is [250] mL. / 250, 500, 750. / The volume is [750] mL.",
+  "140e219531": "Each interval is 100 mL. / The water is *halfway* / between 600 and 700. | Half of 100 is 50. / 600 + 50 = [650]. / The volume is [650] mL.",
+  "4938c742fc": "5 *equal parts* / share 1,000 mL. | Each interval is [200] mL. / 200, 400, 600. / The volume is [600] mL.",
+  "dc397d70d0": "10 *equal parts* / share 200 mL. | 200 ÷ 10 = [20]. / 20, 40, 60, 80. / The volume is [80] mL.",
+  "02f3e4c44b": "Each *interval* / is 100 mL. | 100, 200, 300. / I shade to / the [3rd] mark.",
+  "ce0e4cee88": "4 *equal parts* / share 1,000 mL. | Each interval is [250] mL. / The volume is [500] mL. / It is [false].",
+  "7c1e5ee43d": "10 *equal parts*, / so each interval / is 100 mL. | 100, 200, 300. / The volume is [300] mL.",
+  "cdaa186b38": "10 *equal parts*, / so each interval / is 100 mL. | 100, 200, ... 800. / The volume is [800] mL.",
+  "a160d004b9": "4 *equal parts* / share 1,000 mL. | Each interval is [250] mL. / 250, 500. / The volume is [500] mL.",
+  "ea16c957b7": "Each interval is 200 mL. / The water is *halfway* / between 400 and 600. | Half of 200 is 100. / 400 + 100 = [500]. / The volume is [500] mL.",
+  "2c641453eb": "10 *equal parts*, / so each interval / is 100 mL. | 100, 200, 300, 400. / The volume is [400] mL.",
+  "d2397abb53": "5 *equal parts* / share 1,000 mL. | 1,000 ÷ 5 = [200]. / Each interval is [200] mL.",
+  "72cd228b2d": "10 *equal parts* / share 200 mL. | Each interval is [20] mL. / 20, 40, ... 140. / The volume is [140] mL.",
+  "fecab8a828": "4 *equal parts* / share 1,000 mL. | Half of 1,000 is 500. / Half of 500 is [250]. / I circle [b], 250 mL.",
+  "6c5c4e2913": "*Take away* makes it less. / Two steps. | 1,000 − 300 = [700]. / 700 − 200 = [500]. / [500] mL is left.",
+  "78a0fef578": "Each interval is 20 mL. / The water is *halfway* / between 60 and 80. | Half of 20 is 10. / 60 + 10 = [70]. / The volume is [70] mL."
+ }
+}

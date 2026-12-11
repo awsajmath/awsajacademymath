@@ -1,0 +1,30 @@
+{
+ "slug": "g3-understand-the-whole",
+ "scripts": {
+  "dc5d308018": "*Multiply* is equal groups. / 8 groups of 4. | 8 × 4 = [32].",
+  "70da8627b9": "Ones under ones. / 10 ones make 1 ten. / I *exchange* in ones and tens. | 415 + 286 = [701].",
+  "55274c38d4": "I count the *note*, / then the coins. | 25 + 10 = [35] dh. / It is [QR 1 and 35 dh].",
+  "13bb2734c3": "The hour hand is / *nearly* 9, so still 8. / I count the minutes in 5s. | It is [8:55].",
+  "757260d1c5": "5 *equal parts*. / 2 are shaded. | It is [2 fifths].",
+  "914ac94226": "A *unit fraction* / has numerator 1. | It is [1 sixth].",
+  "a90f8e1b74": "Fractions need / *equal parts*. | The parts are equal: [no].",
+  "bb9b721b5c": "The *denominator* tells / the parts in 1 whole. / *All the parts* make 1 whole. | [6] equal parts. / Each is [1 sixth]. / 6 sixths = [1] whole.",
+  "d7c784df84": "4 *equal parts* / make 1 whole. | There are [4] equal parts. / Each part is [1 fourth].",
+  "4ed10c161b": "*All the parts* / make 1 whole. | 8 eighths = [1] whole.",
+  "09f3140d6e": "5 parts make the whole. / 3 and 2 make 5. | I shade [2] more. / 3 fifths and [2 fifths] / make 1 whole.",
+  "3594953f47": "Only *equal parts* / name a fraction. | [A] and [C] / have equal parts.",
+  "e3890a89e3": "7 parts make the whole. / 3 and 4 make 7. | I shade [4] more. / 3 sevenths and [4 sevenths] / make 1 whole.",
+  "6f841e9da6": "The *whole* is 9 ninths. / 5 and 4 make 9. | 5 ninths and [4 ninths] / make 1 whole.",
+  "16fc33207d": "Fourths are / 4 *equal* parts. | These parts are [not equal]. / Tiny is [not right].",
+  "3465564292": "6 *equal parts* / make 1 whole. | There are [6] equal parts. / Each part is [1 sixth].",
+  "fd1113a3fd": "8 parts make the whole. / 5 and 3 make 8. | I shade [3] more. / 5 eighths and [3 eighths] / make 1 whole.",
+  "353a4e1d00": "1 part is shaded. / 3 parts are *hidden*. / 0, 1, 2 or 3 more. | It could be [1 sixth], / [2 sixths], [3 sixths] / or [4 sixths].",
+  "6bf58ecbb6": "5 *equal parts* / make 1 whole. | Each part is [1 fifth].",
+  "0b0623945f": "*All the parts* / make 1 whole. | 9 ninths = [1] whole.",
+  "6ab367845f": "The *denominator* / stays the same. / 2 and 5 make 7. | 2 sevenths + [5 sevenths] = 1. / 7 and 5 make 12. / 7 twelfths + [5 twelfths] = 1.",
+  "34d6f55f01": "4 fourths is / *all* 4 parts. | 4 fourths = [1 whole]. / It is [not less] than 1.",
+  "fae9c4080b": "The *whole* is 10 tenths. / 6 and 4 make 10. | 6 tenths + [4 tenths] = 1.",
+  "b0a1dff0fe": "The *whole* is 10 tenths. / 3 and 2 make 5. / 5 and 5 make 10. | The missing part / is [5 tenths].",
+  "bf170c73c2": "Only *equal parts* / name a fraction. | [A] and [C] / have equal parts."
+ }
+}

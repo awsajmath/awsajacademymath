@@ -1,0 +1,31 @@
+{
+ "slug": "g3-efficient-subtraction",
+ "scripts": {
+  "d34b9d57c9": "I split 7 / into *5 and 2*. | 5 × 8 = [40]. / 2 × 8 = [16]. / 7 × 8 = [56].",
+  "936e18c5f1": "1 *meter* is / 100 centimeters. | 1 m = [100] cm.",
+  "b5d6d587c9": "4 *fourths* / make 1 whole. | 4 fourths = [1] whole.",
+  "93740b247a": "The long hand / counts in *5s*. | 4 fives is [20]. / It is [7:20].",
+  "4c3ab49b0b": "4 *fourths* / make 1 whole. | 4 fourths = [1] whole.",
+  "00521a5953": "105 is 100 and 5. / I take away the *5*. | 105 − [5] = 100.",
+  "00127f2309": "1 *less* / is the number before. | 1 less than 2,000 / is [1,999].",
+  "4236a1fe2d": "Not enough ones. / I *exchange* twice. | 700 − 348 = [352].",
+  "ce17da6576": "Subtract finds / the *difference*. / The gap between 2 numbers. | The difference is / [the gap] between them.",
+  "5bf945414a": "Close numbers: / I *count on*. | 2,990 to 3,000 is [+10]. / 3,000 to 3,008 is [+8]. / 3,008 − 2,990 = [18].",
+  "e31a2efea9": "1 off each tower: / the *difference* / stays the same. | 6 − 4 = [2]. / 5 − 3 = [2]. / 4 − 2 = [2].",
+  "6048f28d07": "Both 1 less: / the *difference* / stays the same. | 699 − 347 = [352]. / So 700 − 348 = [352].",
+  "02ffa66677": "Close numbers: / I *count on*. | 696 to 700 is [+4]. / 700 to 704 is [+4]. / 704 − 696 = [8].",
+  "16cb627b4a": "Both 1 less: / the *difference* / stays the same. | 5,899 − 1,651 / = [4,248].",
+  "cb5eff0fce": "1,999 is 1 less / than *2,000*. / I add 1 back. | 7,385 − 2,000 = [5,385]. / 5,385 + 1 = [5,386].",
+  "6eb6cedb21": "Both 1 less: / the *difference* / stays the same. | 6,800 − 4,538 / = 6,799 − 4,537. / It is [true].",
+  "dcf370ad90": "Close numbers: / I *count on*. | 897 to 900 is [+3]. / 900 to 902 is [+2]. / 902 − 897 = [5].",
+  "3f3a62d68b": "Both 1 less: / the *difference* / stays the same. | 5,999 − 2,144 / = [3,855].",
+  "2acf348886": "Both 3 less: / the *difference* / stays the same. | 2,999 − 1,782 / = [1,217]. / [1,217] lights are not blue.",
+  "e5d4eda927": "1,999 is 1 less / than *2,000*. | 2,907 − 1,999 / = [908].",
+  "d7e0e4eda9": "Both 1 less: / the *difference* / stays the same. | It is [true].",
+  "e0a9d38574": "Close numbers: / I *count on*. | 1,894 to 1,900 is [+6]. / 1,900 to 1,902 is [+2]. / 1,902 − 1,894 = [8].",
+  "fc3ffbbd13": "1,999 is 1 less / than *2,000*. / I add 1 back. | 2,027 − 2,000 = [27]. / 27 + 1 = [28].",
+  "4fbe04a394": "Both change / the same way: / the *difference* stays. | I circle [2,999 − 1,275], / [3,001 − 1,277] / and [3,010 − 1,286].",
+  "4ab00cc080": "997 is 3 less / than *1,000*. / I add 3 back. | 5,147 − 1,000 = [4,147]. / 4,147 + 3 = [4,150].",
+  "90e2fd4917": "2,000 is 1 more / than *1,999*. / Eva took away 1 too many. | So Eva adds [1] back. / 4,562 − 1,999 = [2,563]."
+ }
+}

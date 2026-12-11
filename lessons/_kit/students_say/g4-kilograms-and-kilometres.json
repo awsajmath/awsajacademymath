@@ -1,0 +1,30 @@
+{
+ "slug": "g4-kilograms-and-kilometres",
+ "scripts": {
+  "7f4f4a3ec2": "9 sevens is / *1 seven less* than 10 sevens. | 70 − 7 = [63]. / 9 × 7 = [63].",
+  "b5318cdbca": "45 hundredths is 4 *tenths* / and 5 hundredths. | 45 hundredths = [0.45].",
+  "9a95244fd3": "A *right angle* / is a square corner. | A rectangle has / [4] right angles.",
+  "110c122b6c": "There are no tens. / I *exchange* 1 hundred / for 10 tens first. | 14 − 7 = [7]. / 504 − 167 = [337].",
+  "14a83cdb71": "× 1,000 makes each digit / *1,000 times* greater. | 6 × 1,000 = [6,000].",
+  "cc5e3d8f3d": "*Divide* by 1,000 asks, / how many 1,000s? | 4,000 ÷ 1,000 = [4].",
+  "fcb1b1449d": "A meter is / *100 centimeters*. | 1 m = [100] cm.",
+  "37148b9aac": "*Kilo* means 1,000. / Big unit to small: × 1,000. / Small to big: ÷ 1,000. | 1 kg = [1,000] g. / 3 kg = [3,000] g.",
+  "11b20b934c": "Each kg is *1,000 g*. / Big to small: × 1,000. | 4 × 1,000 = [4,000]. / 4 kg = [4,000] g.",
+  "8cbf9f8ff5": "Small to big: *÷ 1,000*. / 7,000 has 7 thousands. | 7,000 ÷ 1,000 = [7]. / 7,000 m = [7] km.",
+  "ed7d053c9e": "2 kg is *2,000 g*. / Then add 300 g. | 2,000 + 300 = [2,300]. / 2 kg 300 g = [2,300] g.",
+  "faaf5c3e4d": "kg to g: *× 1,000*. / g to kg: ÷ 1,000. | 3 kg = [3,000] g. / 8 kg = [8,000] g. / [5] kg = 5,000 g.",
+  "2f9b685a48": "km to m: *× 1,000*. / m to km: ÷ 1,000. | 9 km = [9,000] m. / 12,000 m = [12] km.",
+  "d2f26104ad": "I make the units *the same*. | 3 kg = [3,000] g. / 3,000 is greater than 2,800. / I circle [3 kg].",
+  "5f4d2374d5": "Small unit to big unit / gives *fewer* units: / divide by 1,000. | It is [false]. / Grams to kilograms: [÷ 1,000].",
+  "ec6c41048e": "Big to small: *× 1,000*. | 6 × 1,000 = [6,000]. / 6 kg = [6,000] g.",
+  "e440beef57": "Small to big: *÷ 1,000*. | 4,000 ÷ 1,000 = [4]. / 4,000 m = [4] km.",
+  "63340ff2fc": "I *convert* each one, / then check. | 2,000 g, not 200: [false]. / 8,000 g = 8 kg: [true]. / 1,000 + 500 = 1,500: [true].",
+  "5f74b5b96d": "I make the units *the same*. / 2 kg is 2,000 g. | 2,000 − 750 = [1,250]. / [1,250] g are left.",
+  "f756017652": "Big to small: *× 1,000*. | 5 × 1,000 = [5,000]. / 5 kg = [5,000] g.",
+  "0e8d6db4c1": "Small to big: *÷ 1,000*. | 3,000 ÷ 1,000 = [3]. / 3,000 m = [3] km.",
+  "81a218136a": "Big to small: *× 1,000*. | 15 × 1,000 = [15,000]. / 15 km = [15,000] m.",
+  "ba7435cce2": "1 kg is about / a *bag of sugar*. / I can lift a bag of rice. | It is about [5 kg]. / I circle [b)].",
+  "b8b8e47a8c": "1,000 g is *1 kg*. / 4,750 has 4 thousands. | 4,750 g = [4] kg / [750] g.",
+  "062de91234": "0.5 is *half*. / Half of 1 kg is / half of 1,000 g. | 0.5 kg = [500] g, / not 50 g. / Tiny is [wrong]."
+ }
+}

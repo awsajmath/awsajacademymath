@@ -1,0 +1,30 @@
+{
+ "slug": "g5-angles-in-a-triangle-special-cases",
+ "scripts": {
+  "0905c64c1f": "12 is *10 and 2*. / I multiply each part. | 10 × 8 = 80. / 2 × 8 = 16. / 80 + 16 = [96].",
+  "713800ca94": "1 kilogram / is *1,000 grams*. | 4 × 1,000 = [4,000]. / 4 kg = [4,000] g.",
+  "76ac5ed7a9": "The *mean* shares / the total equally. | 4 + 6 + 8 = [18]. / 18 ÷ 3 = [6]. / The mean is [6].",
+  "2382368cf0": "Not enough in a place: / I *exchange* 1 / from the next place. | 4,306 − 1,580 = [2,726].",
+  "021b827ba5": "The 3 corners / make a *straight line*. | Angles in a triangle / add to [180°].",
+  "79e042660f": "18 tens − 4 tens / = *14 tens*. | 180 − 40 = [140].",
+  "303d6e5995": "*Half* means 2 equal parts. / 70 + 70 = 140. | 140 ÷ 2 = [70].",
+  "721ebb2d6d": "*Equal sides* / face equal angles. / The base angles are equal. | 180 − 40 = [140]. / 140 ÷ 2 = [70]. / a = [70°].",
+  "02071ddd88": "*Equilateral*: / 3 equal angles / share 180°. | 180 ÷ 3 = [60]. / Each angle is [60°].",
+  "5d8c22c228": "*Isosceles*: / the 2 base angles / are equal. | 180 − 40 = [140]. / 140 ÷ 2 = [70]. / a = [70°].",
+  "10654728a8": "*Isosceles*: / the 2 base angles / are equal. | 65 + 65 = [130]. / 180 − 130 = [50]. / a = [50°].",
+  "88e0b027cc": "*Isosceles*: / the 2 base angles / are equal. | 180 − 100 = [80]. / 80 ÷ 2 = [40]. / a = [40°].",
+  "d43d507386": "*Isosceles*: / the 2 base angles / are equal. | 75 + 75 = [150]. / 180 − 150 = [30]. / a = [30°].",
+  "8bee590150": "Tiny used only / *1 base angle*. / Both base angles are 50°. | 50 + 50 = 100. / a = 180 − 100 = [80°]. / Tiny is [false].",
+  "50e0d61e73": "The right angle is 90°. / The other 2 angles / are *equal*. | 180 − 90 = [90]. / 90 ÷ 2 = [45]. / a = [45°].",
+  "357d0de3ab": "*Equilateral*: / 3 equal angles / share 180°. | 180 ÷ 3 = [60]. / I circle [b], 60°.",
+  "985dbd0d17": "*Isosceles*: / the 2 base angles / are equal. | 180 − 20 = [160]. / 160 ÷ 2 = [80]. / a = [80°].",
+  "1f85642085": "*Isosceles*: / the 2 base angles / are equal. | 180 − 56 = [124]. / 124 ÷ 2 = [62]. / a = [62°].",
+  "a42c0468d6": "80° can be the *top* / or a *base* angle. | Top: 100 ÷ 2 = [50]. / 50° and [50°]. / Base: [80°] and [20°].",
+  "78e8cbbc04": "*Isosceles*: / the 2 base angles / are equal. | 180 − 50 = [130]. / 130 ÷ 2 = [65]. / a = [65°].",
+  "4531122499": "*Equilateral*: / 3 equal angles / share 180°. | 180 ÷ 3 = [60]. / Each angle is [60°].",
+  "eb81201ba7": "*Isosceles*: / the 2 base angles / are equal. | 35 + 35 = [70]. / 180 − 70 = [110]. / a = [110°].",
+  "637ec005c3": "*Isosceles*: / the 2 base angles / are equal. | a = [72°]. / 72 + 72 = 144. / b = 180 − 144 = [36°].",
+  "bbf6c24617": "The right angle is 90°. / The other 2 angles / are *equal*. | 180 − 90 = [90]. / 90 ÷ 2 = [45]. / a = [45°].",
+  "682d061ab3": "The angles must / *add to 180°*. | 70 + 70 + 50 = [190]. / It must be [180]. / Mo is wrong."
+ }
+}

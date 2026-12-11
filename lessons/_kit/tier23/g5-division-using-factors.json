@@ -1,0 +1,30 @@
+{
+ "slug": "g5-division-using-factors",
+ "lines": {
+  "d226e4af22": "Give the fact: 8 × 5 = 40 is written. Student adds 8 × 2.",
+  "9c2659646b": "Give the first step: 9 + 6 = 15 is written. Student doubles it.",
+  "afb4f3a1e5": "Act it out: fold a paper square top to bottom first. Then find the other 3 folds.",
+  "9cee2b8783": "Choice of 2: is it closer to 3,400,000 or 3,500,000? Point to the 5 first.",
+  "ea110bcd09": "Fewer: do 3 × ? = 30 only. Then 2 × ? = 30.",
+  "671a43dccb": "Smaller: 90 ÷ 10 first, then 390 ÷ 10.",
+  "ece2a9ae9a": "Give the first step: 840 ÷ 2 = 420 is written. Student halves it again.",
+  "5268d8e4a8": "Say it first: student says 30 = 10 × 3. Then 390 ÷ 10.",
+  "55e32a8fdc": "Fewer: find 3 × 10 on the array only. Ask, is 10 easy to divide by?",
+  "50bd0085b9": "Give the first step: 390 ÷ 10 = 39 is written. Student does 39 ÷ 3.",
+  "6916b2d9a3": "Fewer: do route 1 only. Give the first step: 720 ÷ 6 = 120.",
+  "ef62bf3049": "Give the first step: 260 ÷ 10 = 26 is written. Student halves it.",
+  "e134f3eb26": "Prerequisite first: 10 × 4 = ? Ask, is it 14? Then find 2 × 7.",
+  "c3f16aa433": "Fewer: test 4 × 8 and 16 × 16 only. Ask, which makes 32?",
+  "a6763c93df": "Give the first step: 360 ÷ 10 = 36 is written. Student does 36 ÷ 4.",
+  "597017a98a": "Give the first step: 360 ÷ 10 = 36 is written. Student does 36 ÷ 3.",
+  "bfc1b80047": "Give the first step: 625 ÷ 5 = 125 is written. Student does 125 ÷ 5.",
+  "5fa992e2a7": "Fewer: find the cost of 1 laptop only. Give the first step: 7,200 ÷ 2 = 3,600.",
+  "6ad2962e40": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "68aa4743ec": "Give the first step: 480 ÷ 4 = 120 is written. Student does 120 ÷ 6.",
+  "dfb40ce632": "Give the first step: 240 ÷ 10 = 24 is written. Student does 24 ÷ 6.",
+  "de918784c8": "Give the first step: 1,275 ÷ 5 = 255 is written. Student does 255 ÷ 3.",
+  "8d5e1658ed": "Fewer: test 6 × 6 and 18 × 18 only. Ask, which makes 36?",
+  "c4f3afb3f0": "Prerequisite first: 4 × 4 = ? and 10 × 6 = ? Ask, which makes 16?",
+  "f0559578ec": "Choice of 2: show only a) and b). Ask, does 5 × 10 make 15?"
+ }
+}

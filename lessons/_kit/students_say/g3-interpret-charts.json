@@ -1,0 +1,28 @@
+{
+ "slug": "g3-interpret-charts",
+ "scripts": {
+  "086d7294c5": "8 is *double* 4. / So 7 × 8 / is double 7 × 4. | 7 × 4 = 28. / Double 28 is [56]. / 7 × 8 = [56].",
+  "4dd4fd6373": "The *24-hour clock* / keeps counting after 12. | 3 + 12 = [15]. / 3:00 p.m. is [15:00].",
+  "05f55075d3": "*Perimeter* is the distance / all the way around. / A square has 4 equal sides. | 4 sides of 5. / The perimeter is [20] cm.",
+  "7c00843499": "10 ones make 1 ten. / 10 tens make 1 hundred. / I *exchange* twice. | Ones: 6 + 8 = [14]. / 4 + 7 + 1 = [12]. / 346 + 278 = [624].",
+  "5de190b56a": "*Half* is 2 equal parts. | Half of 4 / is [2].",
+  "ca2e0a2b7e": "4 *equal parts*, / 1 in each part. | 3 fourths of 4 / is [3].",
+  "fef91aa60c": "A gate is *5*. / I count on. | 5, 10, 11, 12, 13. / There are [13].",
+  "ffb68829b0": "4 *equal parts*, / 1 in each part. | 3 fourths of 4 / is [3].",
+  "ca1d51ae13": "The *key* tells / what 1 symbol is worth. / The *scale* counts up the side. | 1 circle stands for / [4] T-shirts.",
+  "a0f2a894fb": "1 circle stands for 4. / *Half* a circle is 2. | 4, 8. / 8 + 2 = [10]. / [10] T-shirts on Tuesday.",
+  "bb52dbacf6": "The *scale* goes up in 2s. / I look between the lines. | Halfway between 2 and 4 / is [3]. / [3] children chose music.",
+  "f64eca2aa1": "I read the *key* first. | 1 circle stands for [2] children. / Tiny is [false].",
+  "a9455938b5": "The *scale* goes up in 2s. / Odd numbers are halfway / between the lines. | Blue to [8], Yellow to [5]. / Green to [13], Red to [12].",
+  "7b01266ba6": "The *key* says / 1 circle stands for 2. | 2, 4, 6, 8. / There are [8] children.",
+  "ea1f1b1b5b": "The *scale* goes up in 5s. | 0, 5, 10, 15. / The walk bar is [15].",
+  "98a74691b3": "3 circles are 30 cars. / So 1 circle is / *10 cars*. | 10, 20, 30. / I circle [c], [10 cars].",
+  "0df3975e70": "1 circle stands for 2. / *Half* a circle is 1. | 2, 4, 6. / 6 + 1 = [7]. / Sara read [7] books.",
+  "1026bc4780": "The *scale* goes up in 2s. / I look between the lines. | Halfway between 8 and 10 / is [9].",
+  "b7ceb66990": "How many more / is the *difference*. | Dates 6, pears 4. / 6 − 4 = [2] more.",
+  "70a8410e1e": "The *scale* goes up in 2s. / Odd numbers are halfway / between the lines. | Cats [6], Dogs [11]. / Fish [3], Birds [9].",
+  "07461979d2": "I *add* every number. / I make 10s first. | 11 + 9 = [20]. / 6 + 3 = [9]. / 20 + 9 = [29] children.",
+  "45da907d2a": "The *key* says / 1 circle stands for 2. | 2, 4, 6, 8. / There are [8] children.",
+  "af73e5969d": "I read the *key* first. | 1 circle stands for [2] children. / Tiny is [false]."
+ }
+}

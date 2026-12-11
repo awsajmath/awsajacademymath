@@ -1,0 +1,30 @@
+{
+ "slug": "g1-choose-notes-and-coins",
+ "scripts": {
+  "b6b4904eac": "6 needs 4 / to *make 10*. / 7 is 4 and 3. | 6 + 4 = 10. / 10 + 3 = [13].",
+  "0a08e08fd2": "I count the *value*. / I start with / the greatest. | 10, 20, [25]. / There is [25 dh].",
+  "831872a347": "A gate is *5*. / I count on from 5. | 5, then 6, 7, [8]. / There are [8].",
+  "2736898f5c": "*Half* is 1 of / 2 equal groups. | 4 and 4 make 8. / Half of 8 is [4].",
+  "d8b1076435": "The number on the coin / is its *value*. | The coin is [25 dh].",
+  "9aab96dcc2": "I count the *value*. / I start with / the greatest. | 10, 20, 25, [26]. / There is [26 dh].",
+  "6dd1531b6d": "I count in *5s*. | 5, 10, 15, [20].",
+  "f4838aad18": "I add the *values*, / not the number of coins. | 25 dh + 10 dh / = [35 dh].",
+  "a694e21843": "I choose the greatest / that fits. / I add the *values*. | QR 10 + QR 5 / = QR 15. / I circle [QR 10] and [QR 5].",
+  "f133a44c91": "I choose the greatest / that fits. / I add the *values*. | 25, then [35]. / I circle [25 dh] and [10 dh].",
+  "bbc4c8dbeb": "*Many sets* / can make the same value. | [25 + 10 + 5] = 40. / Or 10, 20, 30, [40].",
+  "4715f1f6a3": "I choose the greatest / that fits. / I add the *values*. | [25 + 5] = 30. / Or 10, 20, [30].",
+  "0416145105": "I add the *values*. | QR 10 + QR 10 / = QR 20. / I circle [2 QR 10 notes].",
+  "d78d7354aa": "I add the *values*, / not the coins. | 1 + 5 + 10 = [16]. / It is [False].",
+  "62d928682e": "I add the *values* / in each set. | A is [60]. B is [60]. / C is [50]. / I circle [A] and [B].",
+  "e77c6668b8": "I choose the greatest / that fits. / I add the *values*. | 10 + 5 = 15. / I circle [10 dh] and [5 dh].",
+  "a802a42f0f": "I choose the greatest / that fits. / I add the *values*. | QR 5 + QR 1 / = QR 6. / I circle [QR 5] and [QR 1].",
+  "5ebdc82d1d": "I add the *values*. | 25 + 25 = 50. / I circle [25 dh] and [25 dh].",
+  "d3e5b0befc": "I add the *values* / in each set. | A is [75]. B is [75]. / C is [70]. / I circle [A] and [B].",
+  "bab0e71a03": "I choose the greatest / that fits. / I add the *values*. | 50 + 10 = 60. / I pay [50 dh] and [10 dh].",
+  "a0aa692236": "I choose the greatest / that fits. / I add the *values*. | [25 + 10] = 35. / Or [25 + 5 + 5].",
+  "7b8525387c": "*Many sets* / can make the same value. | [10 + 10] = 20. / [10 + 5 + 5] = 20.",
+  "6102d476d8": "I add the *values*, / not the coins. | 25 + 5 + 1 = [31]. / It is [False].",
+  "64652abec6": "I add the *values*. / Then I count up to 20. | 10 + 5 = [15]. / 15 + [5] = 20. / Sara needs [QR 5].",
+  "4e32243c50": "*Many sets* / can make the same value. | Way 1: [QR 10]. / Way 2: [QR 5 + QR 5]."
+ }
+}

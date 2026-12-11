@@ -1,0 +1,30 @@
+{
+ "slug": "g3-divide-a-2-digit-number-by-10",
+ "lines": {
+  "e81f577639": "Give the fact: 5 × 4 = 20 is written. Student adds 1 more group of 4.",
+  "c74419a1a4": "Prerequisite first: 1 tenth is 0.1. Then 7 tenths.",
+  "ea6950624d": "Smaller: compare 405 and 450 first. Then 3,405 and 3,450.",
+  "6be7d09bf9": "Smaller: 10 dh and 5 dh first. Then all 4 coins.",
+  "0fe6e442a0": "Prerequisite first: say 40 is 4 tens. Then ask, 4 tens ÷ 10?",
+  "143778a60d": "Smaller: 17 = 10 + 7 first. Then 37.",
+  "05c85dd4d8": "Act it out: fold a paper strip into 10 equal parts. Count the tenths.",
+  "588e3d5554": "Prerequisite first: 30 ÷ 10 = 3 and 2 ÷ 10 = 0.2. Then 32 ÷ 10.",
+  "cfa6b2c119": "Pair it: 1 ÷ 10 = 0.1, then 4 ÷ 10. Ask, where did the digit go?",
+  "82db371fce": "Fewer: move the 3 only, then the 2.",
+  "8f20b4b0ed": "Give the split: 43 = 40 + 3 and 40 ÷ 10 = 4 are written. Student finds 3 ÷ 10, then adds.",
+  "29726a1aae": "Give the first step: the 3 is in the ones. Student moves the 5.",
+  "26e2441d37": "Prerequisite first: 10 ÷ 10 = 1 and 3 ÷ 10 = 0.3. Then 13 ÷ 10.",
+  "584be42062": "Give the split: 50 ÷ 10 = 5 is written. Student finds 6 ÷ 10, then adds.",
+  "e568241084": "Choice of 2: 3.7 or 370? Ask, which is less than 37?",
+  "8d388aa285": "Fewer: do 80 ÷ 10 only. Then 8 ÷ 10.",
+  "604886a04f": "Give the first step: the 2 is in the ones. Student moves the 4.",
+  "204f526bec": "Fewer: do 37 ÷ 10 only. Then 48 ÷ 10.",
+  "8e82ec465a": "Fewer: check 45 ÷ 10 and 54 ÷ 10 only.",
+  "55512c818d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f962d67e50": "Give the split: 70 ÷ 10 = 7 is written. Student finds 1 ÷ 10, then adds.",
+  "d6a3aeca64": "Fewer: do 29 ÷ 10 only. Then the missing number.",
+  "3b055fbfad": "Pair it: 10 ÷ 10 = 1 and 1 ÷ 10 = 0.1. Then 11 ÷ 10.",
+  "6c10b6b8d4": "Smaller: a 60 cm ribbon in 10 pieces first. Then 68 cm.",
+  "de838d8005": "Say it first: 7 ones ÷ 10 is 7 tenths. Then find 47 ÷ 10."
+ }
+}

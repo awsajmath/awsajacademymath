@@ -1,0 +1,27 @@
+{
+ "slug": "pk-match-pictures-and-objects",
+ "scripts": {
+  "e41fa9bcfe": "I look / at the *color*. | The [right] duck / is yellow.",
+  "2031dae57f": "The last number / is *how many*. | 1, 2. / [2] fingers.",
+  "5fabd46f9a": "*Small* takes up / less space. | The ball / on the [right] / is small.",
+  "3223c0e7c8": "Same color, / same shape. / They *match*. | The ball [matches] / the ball.",
+  "709d8350ae": "Same color, / same shape. / They *match*. | The spoon [matches] / the spoon.",
+  "41c42dd890": "I *name* it first. | I can see / a [pear].",
+  "458333d85c": "An object / can *match* / its picture. | The [pear] matches / the picture.",
+  "7fcbe2b1e3": "The picture / shows the *same* thing. | The pear [matches] / the picture.",
+  "06288e745e": "The picture / can be *smaller*. / It is still the same. | The sheep [matches] / the picture.",
+  "4c172fd832": "Not the same: / *no*. / The same: *yes*. | The duck [matches] / the picture.",
+  "538b6dc15e": "Same color, / same shape. / They *match*. | The button [matches] / the picture.",
+  "e33d30b258": "A *shadow* / has the same shape. / No color. | The teddy [matches] / the shadow.",
+  "76ab483fd5": "2 cards *match* / when they show / the same thing. | [Match!] / They are the [same].",
+  "24f19a0310": "The label shows / what is *inside*. | The pencil goes / in the [middle] box.",
+  "8bb9928515": "The picture / shows the *same* thing. | The apple [matches] / the picture.",
+  "7d5c05e11e": "The picture / shows the *same* thing. | The teddy [matches] / the picture.",
+  "94d2166a03": "The picture / shows the *same* thing. | The key [matches] / the picture.",
+  "41a4a7c8ff": "The picture / shows the *same* thing. | The ball [matches] / the picture.",
+  "57da4a699a": "The picture / shows the *same* thing. | The mug [matches] / the picture.",
+  "82c8a870d7": "A *shadow* / has the same shape. | Teddy to [teddy]. / Duck to [duck]. / Mug to [mug].",
+  "620ca99fc5": "Each object / has *one* card. | Apple to [apple]. / Car to [car]. / Fish to [fish].",
+  "71ce1e7ba9": "2 cards / show the *same* thing. | The 2 [ball] cards / match."
+ }
+}

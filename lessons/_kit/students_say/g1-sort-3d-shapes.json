@@ -1,0 +1,29 @@
+{
+ "slug": "g1-sort-3d-shapes",
+ "scripts": {
+  "a71c29f50e": "4 and 6 *make 10*. | 10 − 4 = [6].",
+  "e7ac18dc62": "A *triangle* has / 3 straight sides / and 3 corners. | It is a triangle. / I circle [Yes].",
+  "6cc05eeabf": "Counting in 5s / *adds 5* each time. | 30, 35, / [40].",
+  "0ebe65de28": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "e04079638c": "A *cone* has / 1 circle face / and a point. | I circle [B].",
+  "a0c576954f": "I touch / each *face* once. | A cube has / [6] faces.",
+  "6b5edd6604": "4 *vertices* at the bottom, / 1 at the top. | 4 + 1 = [5]. / It has [5] vertices.",
+  "73fed0c3a5": "I pick a *rule*. / I count or feel. / Put it where it fits. | [No]. It has / [no curved surface].",
+  "f7bbe76e9e": "*Curved* surface / or only flat faces? | Curved: [B], [C], [E]. / Not curved: [A], [D].",
+  "b3cb6b8948": "The *odd one out* / is the one / that is different. | [B], the cuboid. / It has [no curved surface].",
+  "ae41c8105f": "A *curved surface* rolls. / Flat faces slide. | Rolls: [B], [D], [F]. / Does not roll: [A], [C], [E].",
+  "d67d884f4f": "I count / the *vertices* / to check each group. | The pyramid has [5]. / It goes in fewer than 6. / I circle [No].",
+  "1e0d80d96c": "I count the *faces*. / A cube and a cuboid / both have 6. | 6 faces: [A], [C]. / Fewer than 6: [B], [D], [E].",
+  "00ae114a18": "I check each shape / against the *rule*. | [B], the cone, / has a curved surface.",
+  "4e1f2fa372": "The *odd one out* / is the one / that is different. | [D], the cone. / It has a curved surface.",
+  "957f995689": "What is *the same* / about all of them? | They all have / a [curved surface].",
+  "eeb81f8bf5": "I pick a *rule*. / Then I sort. | Triangle face: [B], [D], [E]. / No triangle face: [A], [C], [F].",
+  "a99afc35e9": "The *odd one out* / is the one / that is different. | [C], the sphere. / It is the only one / with a [curved surface].",
+  "bd5827bb5c": "The *odd one out* / is the one / that is different. | [C], the sphere. / It has a curved surface.",
+  "0c33cdf88d": "*Curved* surface / or only flat faces? | [A], the cylinder, / and [C], the cone.",
+  "a0beeb030b": "A *curved surface* rolls. / Flat faces slide. | The cube does not roll. / I circle [No].",
+  "777f97556d": "A cube and a cuboid / have *the same* / faces and vertices. | They both have [6] faces / and [8] vertices.",
+  "cab368fdb0": "A *curved surface* rolls. | [B], the cylinder, / rolls.",
+  "97d08fa671": "I count the *vertices*. / 3 at the front, / 3 at the back. | 3 + 3 = [6]. / It goes in / [6 or more]."
+ }
+}

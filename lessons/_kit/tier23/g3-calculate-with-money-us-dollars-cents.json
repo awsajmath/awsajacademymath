@@ -1,0 +1,30 @@
+{
+ "slug": "g3-calculate-with-money-us-dollars-cents",
+ "lines": {
+  "737a746d12": "Give the fact: 3 × 8 = 24 is written. Student doubles it for 6 × 8.",
+  "7d758f0abd": "Prerequisite first: round 47 to the nearest 10 (50). Then 347.",
+  "51465fe12f": "Smaller: 23 − 8 first (one exchange). Then 523 − 248.",
+  "c167f8c4c9": "Smaller: share 8 into 4 equal groups first (2). Then share 20.",
+  "a5f1af1eed": "Smaller: 100 dh first (QR 1), then 120 dh (QR 1 and 20 dh). Then 135 dh.",
+  "e139ee80a2": "Pattern first: QR 1 more than QR 2, QR 3, QR 4. Then QR 5 and 42 dh.",
+  "c7e030196f": "Smaller: 62 − 55 first (count up 5 to 60, then 2 more). Then 82 − 55.",
+  "ebf7aadb8f": "Prerequisite first: add the riyals only (QR 3 + QR 1), then the dirhams only (19 + 54). Then put them together.",
+  "c8338e9878": "Give the first step: QR 3 + QR 1 = QR 4 is written. Student adds 19 dh + 54 dh.",
+  "b354fc1a31": "Prerequisite first: say 100 dh make QR 1, so 115 dh is QR 1 and 15 dh. Then add the riyals.",
+  "7906ec0695": "Smaller: 300 − 252 first (+8 to 260, +40 to 300). Then on to 500.",
+  "30eb447e8a": "Give the first step: riyals 4 − 1 = 3 is written. Student subtracts 80 − 30 dh.",
+  "2e383b4308": "Prerequisite first: say QR 3 and 45 dh is 345 dh. Then 45 + 38 = 83 before the hundreds.",
+  "fce9fbf779": "Smaller: pay QR 10 for a QR 6 book first (change QR 4). Then the QR 6 and 75 dh book.",
+  "2ba77cfe02": "Smaller: whole QR 8, part QR 5 first (QR 3). Then the dirhams, 50 − 20.",
+  "79f9e6b0fe": "Give the first step: QR 2 + QR 4 = QR 6 is written. Student adds 30 + 50 dh.",
+  "d78369071e": "Fewer: the riyals only first (QR 7 − QR 3). Then the dirhams only (60 − 20).",
+  "71b00d8122": "Prerequisite first: change 125 dh to QR 1 and 25 dh. Then add QR 3 + QR 2 + QR 1.",
+  "00fa0eb3b7": "Fewer: do step 1 only, the total of the 2 prices. Then find the change from QR 10.",
+  "70467e14f2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7312e79e23": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "589db6a745": "Smaller: 45 − 38 first (one exchange). Then 845 − 378.",
+  "34962289e4": "Choice of 2: show only a) and b). Count up to QR 5 first, then to QR 10.",
+  "7e0d3e2642": "Prerequisite first: 60 + 50 = 110 dh, so QR 1 and 10 dh. Then add the riyals: 3 + 2 + 1.",
+  "0ef48491e3": "Smaller: QR 4 + ? = QR 7 first (QR 3). Then QR 4 and 65 dh + ? = QR 7."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-convert-mixed-numbers-to-improper-fractions",
+ "lines": {
+  "9326affce3": "Give the fact: 10 × 8 = 80 is written. Student takes away 1 group of 8.",
+  "3e537c5e37": "Give the first step: the step is + 4, written. Student adds 4 to 15.",
+  "a6b20771e8": "Prerequisite first: count in 4s to 24 on fingers. Then say how many 4s.",
+  "2d60075f5d": "Smaller: 5,000 + 20 = 5,020 first. Then add 300,000 + 40,000.",
+  "6a7d5d7465": "Act it out: put 6 sixth pieces together to make 1 whole. Count them.",
+  "b26b2dfcbc": "Smaller: 2 wholes of 6 parts first (6, 12). Then count on to 5 wholes.",
+  "c80babb365": "Choice of 2: point to 7 halves and 3 and 1 half. Ask, which has a whole number?",
+  "b968797464": "Say it first: student says 1 whole is 5 fifths. Then exchange 1 whole only for its parts.",
+  "34c875730e": "Act it out: cut 1 paper circle in half and count. Then 3 circles.",
+  "2910f8f2cf": "Smaller: 1 and 1 third first (3 + 1 = 4 thirds). Then 2 and 1 third.",
+  "22568566eb": "Give the first step: 4 × 6 = 24 is written. Student adds the 1 sixth.",
+  "c6f5af0996": "Give the first step: 3 wholes = 24 eighths is written. Student adds 5.",
+  "cd6480c693": "Smaller: 1 and 1 fourth first (5 fourths). Then 3 and 1 fourth.",
+  "c73ca21cd5": "Give the first step: 2 × 5 = 10 is written. Student adds the 4.",
+  "82e179bd7d": "Smaller: 2 and 5 sixths first (12 + 5 = 17 sixths). Then 10 and 5 sixths.",
+  "bef61c679f": "Give the first step: 2 wholes = 8 fourths is written. Student adds 3.",
+  "a33d55e32c": "Give the first step: 2 wholes = 16 eighths is written. Student adds 3.",
+  "efeb813a2f": "Partly done: 3 bars are shaded. Student shades 2 fifths and counts all the fifths.",
+  "b8b8f3d382": "Give the first step: 3 × 3 = 9 is written. Student adds 1.",
+  "e6b4697a92": "Choice of 2: is 40 eighths exactly 5, or 5 and a bit? Then add the 3 eighths.",
+  "23ac308264": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5325feafab": "Pattern first: say 15 sevenths, 16 sevenths. Ask, what comes next?",
+  "e733eb352c": "Give the first step: 4 pizzas = 20 fifths is written. Student adds the 3 slices.",
+  "e8912bcbd9": "Fewer: do the first two only. Then check 17 × 5 + 3.",
+  "62e2af075f": "Give the first step: 5 × 6 = 30 is written. Student adds 1."
+ }
+}

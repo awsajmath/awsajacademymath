@@ -1,0 +1,30 @@
+{
+ "slug": "g3-divide-a-2-digit-number-by-10",
+ "scripts": {
+  "e81f577639": "*Multiply* is / equal groups. | 6 groups of 4. / 6 × 4 = [24].",
+  "c74419a1a4": "*Tenths* are the first place / after the decimal point. | 7 tenths / is [0.7].",
+  "ea6950624d": "I compare from / the *greatest place*. / The first different digit decides. | 0 tens is less / than 5 tens. / [3,450] is greater.",
+  "6be7d09bf9": "I count the *greatest* coins first, / then count on. | 10, 20, 30, 35. / The total is [35] dh.",
+  "0fe6e442a0": "40 is 4 tens. / ÷ 10 moves the 4 / *1 place right*. | 4 tens ÷ 10 / is 4 ones. / 40 ÷ 10 = [4].",
+  "143778a60d": "37 is *3 tens* / and 7 ones. | 37 = 30 + [7].",
+  "05c85dd4d8": "1 one split / into 10 *equal parts*. / Each part is 1 tenth. | 1 one = [10] tenths.",
+  "588e3d5554": "Divide by 10: / *every digit* moves / 1 place right. | Tens become [ones]. / Ones become [tenths]. / The point [stays].",
+  "cfa6b2c119": "The 4 moves / *1 place right*. / 0 holds the ones. | 4 ones become [4 tenths]. / 4 ÷ 10 = [0.4].",
+  "82db371fce": "Divide by 10: / *every digit* moves / 1 place right. | 3 tens become [3 ones]. / 2 ones become [2 tenths]. / 32 ÷ 10 = [3.2].",
+  "8f20b4b0ed": "I split into / tens and ones. / I *divide each part* by 10. | 40 ÷ 10 = [4]. / 3 ÷ 10 = [0.3]. / 4 + 0.3 = [4.3].",
+  "29726a1aae": "Divide by 10: / *every digit* moves / 1 place right. | 3 tens become [3 ones]. / 5 ones become [5 tenths]. / 35 ÷ 10 = [3.5].",
+  "26e2441d37": "*Any number* / can be divided by 10. / The digits move right. | 13 ÷ 10 = [1.3]. / I circle [Disagree].",
+  "584be42062": "I split into / tens and ones. / I *divide each part* by 10. | 50 ÷ 10 = [5]. / 6 ÷ 10 = [0.6]. / 5 + 0.6 = [5.6].",
+  "e568241084": "Divide makes it *less*. / The digits move right, / not left. | 37 ÷ 10 = [3.7], / not 370. / I circle [No].",
+  "8d388aa285": "Divide by 10: / *every digit* moves / 1 place right. | 8 tens ÷ 10 = [8]. / 8 ones ÷ 10 = [0.8].",
+  "604886a04f": "Divide by 10: / *every digit* moves / 1 place right. | 2 tens become [2 ones]. / 4 ones become [4 tenths]. / 24 ÷ 10 = [2.4].",
+  "204f526bec": "Divide by 10: / *every digit* moves / 1 place right. | 37 ÷ 10 = [3.7]. / 48 ÷ 10 = [4.8]. / 99 ÷ 10 = [9.9].",
+  "8e82ec465a": "4.5 is 4 ones / and *5 tenths*. | 45 ÷ 10 is [yes]. / 4 + 0.5 is [yes]. / 54 ÷ 10 and 4.05 are [no].",
+  "55512c818d": "Divide by 10: / *every digit* moves / 1 place right. | 5 tens become [5 ones]. / 2 ones become [2 tenths]. / 52 ÷ 10 = [5.2].",
+  "f962d67e50": "I split into / tens and ones. / I *divide each part* by 10. | 70 ÷ 10 = [7]. / 1 ÷ 10 = [0.1]. / 7 + 0.1 = [7.1].",
+  "d6a3aeca64": "× 10 *undoes* ÷ 10. / Digits move 1 place left. | [63] ÷ 10 = 6.3. / [2.9] = 29 ÷ 10.",
+  "3b055fbfad": "Divide by 10: / *every digit* moves / 1 place right. | 1 ten becomes 1 one. / 1 one becomes 1 tenth. / 11 ÷ 10 = 1.1 is [true].",
+  "6c10b6b8d4": "10 equal pieces / means *divide by 10*. | 68 ÷ 10 = [6.8]. / Each piece is [6.8] cm.",
+  "de838d8005": "Divide by 10: / *every digit* moves / 1 place right. | 47 ÷ 10 = [4.7]. / The 7 ones become / [7 tenths]."
+ }
+}

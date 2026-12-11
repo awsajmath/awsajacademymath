@@ -1,0 +1,29 @@
+{
+ "slug": "g1-block-diagrams",
+ "lines": {
+  "94d17b0977": "Give the split: 7 is 2 and 5 is written. Student does 8 + 2, then 10 + 5.",
+  "9283697b18": "Smaller: count 1 gate first (5), then 1 gate and 1 more (6). Then 11.",
+  "79f28cafbe": "Give the split: 5 is 2 and 3 is written. Student does 12 − 2, then 10 − 3.",
+  "f8ae614752": "Pattern first: double 1 is 2, double 2 is 4, then double 4.",
+  "ce554e668c": "Smaller: count 3 blocks first, then 6. Touch and say each number.",
+  "7b93929eb5": "Choice of 2: show only B and the shortest tower. Ask, which is taller?",
+  "a0f8c05b24": "Smaller: 5 − 3 first (count on 4, 5). Then 9 − 7.",
+  "f30b09acbd": "Say it first: point and say column, scale, block. Then read 1 column with 3 blocks.",
+  "23b82218ff": "Smaller: read a column of 3 first, then strawberry (7).",
+  "30e84f14fa": "Give the first step: chocolate 9 and strawberry 7 are written. Student finds 9 − 7.",
+  "db98147df7": "Choice of 2: show only lemon and one shaded column. Ask, which has no blocks?",
+  "522b677094": "Choice of 2: show only yellow and red. Ask, which column is taller?",
+  "c16bf05061": "Give the first step: yellow 11 and red 5 are written. Student finds 11 − 5.",
+  "424e33da76": "Fewer: shade running (2) only, then tennis (5). Then football (8).",
+  "0c87185b59": "Smaller: read the fish column (2) first, then dog (8).",
+  "05661c19fa": "Choice of 2: show only fish and dog. Ask, which column is shorter?",
+  "b867e05b77": "Smaller: shade 2 blocks first, then 4. Say 1, 2, 3, 4 as you shade.",
+  "659a18cf97": "Give the first step: dog 8 and cat 6 are written. Student finds 8 − 6.",
+  "62d5984b14": "Fewer: add 2 columns first, cat and dog: 6 + 8 = 14. Then add bird, 5.",
+  "fb6d8b43b4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ccbf0dcdf2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "97daec0e32": "Partly done: the tally totals 4, 9, 6 are written. Student shades scissors (4) first.",
+  "592978ad3f": "Give the first step: a line is drawn at 5. Student circles each column above it.",
+  "3694112c26": "Give the first step: orange 9 and red 5 are written. Student finds 9 − 5, then says yes or no."
+ }
+}

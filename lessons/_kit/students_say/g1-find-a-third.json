@@ -1,0 +1,29 @@
+{
+ "slug": "g1-find-a-third",
+ "scripts": {
+  "d2c21cc8d9": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "67e2e2581f": "Count the *10s* first, / then count on. | 10, 20, 21. / There is [21] dh.",
+  "b1506eb4ef": "Long hand on 6 / means *half past*. | It is half past [3].",
+  "583587bf7d": "Subtract *tens* / like ones. / 7 − 4 = 3. | 7 tens − 4 tens / = [3] tens / = [30].",
+  "ca78e02d6c": "3 *equal parts* / are thirds. | The parts are equal. / I circle [yes].",
+  "5b0654659c": "I share 9 / into 3 *equal groups*. | [3] on each plate.",
+  "c1d5b295d1": "*Half* is 1 of / 2 equal groups. | 4 and 4. / Half of 8 is [4].",
+  "b626ade9a8": "A *third* is 1 of / 3 equal groups. | 3 in each group. / A third of 9 is [3].",
+  "de72755c00": "I *share* / into 3 equal groups. | 3 in each group. / A third of 9 is [3].",
+  "ca2b070022": "3 *equal parts* / make 15. | 5, 10, 15. / A third of 15 is [5].",
+  "cf167b37e0": "3 equal rows. / 1 row is / a *third*. | 4 in each row. / A third of 12 is [4].",
+  "56ee5c5dea": "I share / *one at a time*. | 2 on each plate. / A third of 6 is [2].",
+  "14a63c668e": "6 is *half* of 12, / not a third. | A third of 12 is [4]. / I circle [False].",
+  "3e544cff00": "1 part is 4. / All 3 parts / are *equal*. | 4, 8, 12. / The number is [12].",
+  "632bd430f0": "3 equal groups. / 1 plate is / a *third*. | 2 on each plate. / A third of 6 is [2].",
+  "8da4ccba4c": "3 equal rows. / 1 row is / a *third*. | 5 in each row. / A third of 15 is [5].",
+  "b3efc5ccc7": "3 *equal parts* / make 9. | 3, 6, 9. / A third of 9 is [3].",
+  "96897244fb": "I share / *one at a time*. | 6 on each plate. / A third of 18 is [6].",
+  "bb778be39e": "I share each amount / into 3 *equal groups*. | A third of 9 is [3]. / A third of 18 is [6]. / A third of 21 is [7].",
+  "dc6171b8a3": "A *third* needs / 3 equal groups. | Tiny made [4] groups. / A third of 12 is [4].",
+  "c09cc0caba": "I *share* / into 3 equal groups. | 8 in each group. / A third of 24 is [8].",
+  "1225dc2e0c": "3 *equal parts* / make 21. | 7, 14, 21. / A third of 21 is [7]. / I circle [b].",
+  "372b37ce07": "First find *a third*. / Then take away. | A third of 18 is [6]. / 18 − 6 = [12]. / [12] balls are not red.",
+  "de685f7b1b": "3 *equal parts* / make 18. | 6, 12, 18. / A third of 18 is [6]."
+ }
+}

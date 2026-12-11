@@ -1,0 +1,29 @@
+{
+ "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+ "lines": {
+  "38cb2c645d": "Prerequisite first: show 4 o’clock and half past 4 on a clock. Ask, where is the long hand?",
+  "9edb8fe12a": "Smaller: 5 marks (1 gate) first. Then count on 6, 7.",
+  "a8cf136411": "Fewer: count the two 10s first (20). Then add 5 and 1.",
+  "7d8f7df421": "Prerequisite first: 4 tens + 3 tens = 7 tens. Then 45 + 30.",
+  "12a43bd1f1": "Smaller: 1 row of 3 first. Then add the second row.",
+  "28d5b96dba": "Give the first step: 4 + 4 = 8 is written. Student adds one more 4.",
+  "2511000269": "Choice of 2: show a square cut into equal halves and this one. Ask, which has same-size parts?",
+  "006df8ba68": "Act it out: sweep an arm across for a row, down for a column. Then answer.",
+  "afa405da6d": "Smaller: 1 row of 4 first. Then add the second row: 4 + 4.",
+  "96946c9430": "Partly done: the lines across are drawn. Student joins the ticks down, then counts.",
+  "ca7d27b7aa": "Smaller: 2 rows of 5 first (10). Then add the third row.",
+  "96f012d848": "Partly done: the line across is drawn. Student draws 2 lines down, then counts.",
+  "2d8c72347d": "Point: point to 2 parts in the top row. Ask, are they the same width?",
+  "b9fcf56e21": "Partly done: 1 line across is drawn. Student draws 2 more, then counts 2 + 2 + 2 + 2.",
+  "6958356cdd": "Smaller: 1 row of 5 first. Then add the second row: 5 + 5.",
+  "9e749fb84c": "Partly done: the line across is drawn. Student draws the line down, then counts.",
+  "3b9eb5c6ab": "Partly done: the 2 lines across are drawn. Student draws 3 lines down, then counts 4 + 4 + 4.",
+  "972225571e": "Smaller: 2 rows of 5 tiles first (10). Then add the third row.",
+  "eea4d8c148": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e8dfd02fdb": "Smaller: 2 rows of 2 first (4). Then add the third row.",
+  "4a52e619dc": "Point: point to 2 squares. Ask, are they the same size? Then check the rest.",
+  "8a9806775d": "Partly done: 1 line down is drawn. Student draws the second, then counts 3 + 3 + 3 + 3.",
+  "85c3b28ce9": "Smaller: count 2 rows of 4 first (8). Ask, how many rows are there? Then add all 4.",
+  "606a1a5137": "Smaller: 2 rows of 3 first (6). Then add 2 more rows."
+ }
+}

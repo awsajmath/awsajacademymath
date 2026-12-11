@@ -1,0 +1,32 @@
+{
+ "slug": "g4-numbers-to-1000000",
+ "scripts": {
+  "7662ed0a01": "*Divide* undoes multiply. / 7 times what is 56? | 7 × 8 = 56. / 56 ÷ 7 = [8].",
+  "a08c37c686": "The long hand / goes *once round*. / 12 fives is 60. | 1 hour is / [60] minutes.",
+  "1539f79cd7": "*Area* is the squares / that cover the shape. | 3 rows of 4. / 3 × 4 = [12] squares.",
+  "16a41f22cb": "*Hexa* means 6. | A hexagon has / [6] sides.",
+  "416f4b9276": "The *0 holds* / the empty tens. | 4 ten thousands, 2 thousands, / 3 hundreds, 5 ones / is [42,305].",
+  "cf51a62341": "10 ten thousands make / *1 hundred thousand*. | After ten thousands / comes [hundred thousands].",
+  "d2ab186808": "The *0s hold* / the empty places. | 60,000 + 20 / = [60,020].",
+  "a073033f27": "10 ten thousands make / *1 hundred thousand*. | The thousands group / has hundreds, tens, ones. / Then I say [thousand].",
+  "7278c24a4d": "I read the *thousands* group, / say thousand, / then the ones group. | 406 thousand, 320 / is [406,320].",
+  "c0cd407954": "3 more ten thousands / is 30,000 more. / *Only that digit* changes. | 0 becomes 3. / The number is [436,320].",
+  "ac9ce67428": "The *comma* goes / between the 2 groups. | 325 thousand, 140 / is [325,140].",
+  "c409380e61": "The *0 holds* / the empty ten thousands. | It is [403,210], / not 43,210. / I circle [False].",
+  "5d65a27cb6": "The digit's *place* / gives its value. | In 472,692 it is [70,000]. / In 47,964 it is [7,000]. / In 23,671 it is [70].",
+  "a31920efd8": "*Thousands* is the 4th place / from the right. | [328,704] has / an 8 there.",
+  "a052f3beab": "One part / for *each place*. | The 2 is in / the ten thousands. / The part is [20,000].",
+  "8dcb2b1185": "I read the *thousands* group, / then the ones group. | 215 thousand, 403 / is [215,403].",
+  "e1bdcb6a2b": "The *0 holds* / the empty hundreds. | 132 thousand, 51 / is [132,051].",
+  "bd3921dcb4": "I read the *thousands* group, / then the ones group. | 241 thousand, 320 / is [241,320].",
+  "c76312d68c": "The digit's *place* / gives its value. | In 245,812, / the 4 is worth [40,000].",
+  "237da25bef": "The *0s hold* / the empty places. | 300 thousand, 42 / is [300,042].",
+  "da54953798": "The digit's *place* / gives its value. | In 124,306, / the 4 is worth [4,000]. / I circle [c].",
+  "7a09f6c3e3": "1 digit / in *each box*. / I write 0 in empty places. | 690,018 is / [6], [9], [0], / [0], [1], [8].",
+  "8d47964fa3": "*Hundred thousands* is / the 6th place from the right. | [512,064] and [500,300] / have a 5 there.",
+  "96b571de79": "*More digits* / means greater. | 99,999 has 5 digits. / 100,000 has 6. / 99,999 [<] 100,000.",
+  "f558d9f805": "2 more hundred thousands. / *Only that digit* changes. | 3 becomes 5. / The number is [504,521].",
+  "31b63e6fb8": "The digit's *place* / gives its value. | The 8 is worth [8,000]. / The 7 is worth [70,000]. / I circle [False].",
+  "ffa083f63d": "The least 6-digit number / is *100,000*. | 100,000 is [1] / more than 99,999. / So every one is [greater]."
+ }
+}

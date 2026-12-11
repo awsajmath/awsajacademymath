@@ -1,0 +1,30 @@
+{
+ "slug": "g5-solve-1-step-equations",
+ "scripts": {
+  "1ac0514ddb": "*Divide undoes* multiply. | 8 × [7] = 56. / 56 ÷ 8 = [7].",
+  "eb660ddfe4": "*Area* is rows / × squares in a row. | 6 × 4 = [24] cm².",
+  "361fdf740d": "3 times as many / cost *3 times* as much. | QR 6 × 3 / = QR [18].",
+  "9f6e4793cd": "Too few in a place? / I *exchange* 1 / from the next place. | 5,031 − 2,784 / = [2,247].",
+  "6c96739d36": "*Divide undoes* multiply. | The inverse of × 3 / is [÷ 3]. / I circle [b].",
+  "7fdd629853": "*Subtract undoes* add. | 12 − 5 = [7]. / Check: 7 + 5 = 12.",
+  "017dfe60be": "3 equal parts, / each part is a. / *3a* means 3 × a. | [3a] = 15.",
+  "6ce7562627": "An *equation* is balanced. / I do the inverse / to both sides. | Take 3 from both sides. / x = [5].",
+  "da7ff80837": "I take 3 off / *both sides*. / It still balances. | 8 − 3 = [5]. / x = [5]. / Check: 5 + 3 = 8.",
+  "681f07f724": "3c means 3 × c. / The *inverse* of × 3 / is ÷ 3. | 9 ÷ 3 = [3]. / c = [3]. / Check: 3 × 3 = 9.",
+  "97b3537176": "q is the *whole*. / The inverse of ÷ 4 / is × 4. | 5 × 4 = [20]. / q = [20].",
+  "41d5bb73b6": "The *inverse* of + 6 / is − 6. | 13 − 6 = [7]. / y = [7]. / Check: 7 + 6 = 13.",
+  "9578220620": "The *inverse* of × 4 / is ÷ 4. | 20 ÷ 4 = [5]. / a = [5].",
+  "d96cd27e4a": "The *inverse* of + 3 / is − 3. | 5 − 3 = [2]. / x = [2]. / Tiny is [false].",
+  "83b0449b09": "I start at the output. / The *inverse* of + 9 / is − 9. | 20 − 9 = [11]. / n = [11].",
+  "3a4f2e0bf2": "The *inverse* of + 7 / is − 7. | 15 − 7 = [8]. / a = [8].",
+  "2ac6b73f93": "5b means 5 × b. / The *inverse* of × 5 / is ÷ 5. | 35 ÷ 5 = [7]. / b = [7].",
+  "b39f2cd5d2": "m is the *whole*. / The inverse of − 4 / is + 4. | 10 + 4 = [14]. / m = [14].",
+  "619ff1e47c": "6n means 6 × n. / The *inverse* of × 6 / is ÷ 6. | I circle [d]. / 42 ÷ 6 = [7]. / n = [7].",
+  "a5fd694dad": "p is the *whole*. / The inverse of − 6 / is + 6. | 12 + 6 = [18]. / p = [18].",
+  "a4ff4a943b": "The *inverse* of ÷ 3 / is × 3. | 9 × 3 = [27]. / q = [27].",
+  "24a21b2b47": "The *inverse* of − 8 / is + 8. | 20 + 8 = [28]. / x = [28]. / Nijah is [false].",
+  "7220b46645": "3 bags of b kg / make 12 kg. / The *inverse* of × 3: ÷ 3. | [3b] = 12. / 12 ÷ 3 = [4]. / b = [4] kg.",
+  "19034d69d3": "The *inverse* of + 5 / is − 5. | 11 − 5 = [6]. / y = [6].",
+  "7f074905d2": "The *inverse* of × 3 / is ÷ 3. | 21 ÷ 3 = [7]. / x = [7]."
+ }
+}

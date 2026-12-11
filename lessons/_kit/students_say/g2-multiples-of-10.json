@@ -1,0 +1,30 @@
+{
+ "slug": "g2-multiples-of-10",
+ "scripts": {
+  "99806db6af": "Add tens: / only the *tens digit* changes. / The 3 ones stay. | 63, 73, 83. / 63 + 20 = [83].",
+  "9aba3d68a8": "2 × 6 is / 6 *groups of 2*. | 2, 4, 6, 8, 10, 12. / 2 × 6 = [12].",
+  "cf0afaac5b": "A *vertex* is where / 2 sides meet. / I count each one once. | An octagon has [8] vertices.",
+  "d573995ecd": "*Half past* means / 30 minutes after. | Half past 7 / is [7:30].",
+  "a0291a7212": "Each counter is *1 ten*. | 7 tens = [70].",
+  "25af72aa0c": "I count in *10s*. / Each number is 10 more. | 10, 20, [30], / 40, [50].",
+  "b8bdfafe9b": "10 ones make *1 ten*. | 1 ten = [10] ones.",
+  "2b827b0a58": "A *multiple of 10* / is made of only tens. / It ends in 0. | 3 tens is [30]. / 3 × 10 = [30].",
+  "32f702194d": "Each box is *10*. / I count in 10s. | [10], [20], [30] eggs. / They are [multiples of 10].",
+  "09ac4f4fcc": "16 × 10 is *16 tens*. / A full ten frame is 100. | 100 + 60 = [160]. / 16 × 10 = [160].",
+  "d48aa20e48": "A *multiple of 10* / ends in 0. | [30], [200] and [90] / are multiples of 10. / 1, 501 and 89 are [not].",
+  "b3db7f19fe": "I count in *10s*. / After 100 comes 110. | 50, 60, [70], 80, / [90], 100, [110].",
+  "ef4894a2e3": "Each mark is *10 more*. | 90, [100], [110], / [120], [130], 140, 150.",
+  "4f772bb537": "18 × 10 is *18 tens*. / A full ten frame is 100. | 100 + 80 = [180]. / 18 × 10 = [180].",
+  "f9aae0905c": "*How many tens* / make 40? | 10 × [4] = 40. / There are [4] packs.",
+  "3e95ec9f89": "I count in *10s* from 200. | 200, 210, [220], 230, / [240], [250], 260.",
+  "c0817c1c9d": "27 × 10 is *27 tens*. / Each full ten frame is 100. | 100 + 100 + 70 = [270]. / 27 × 10 = [270].",
+  "bc73772eb5": "*How many tens* / make 230? | [23] × 10 = 230. / 10 × [58] = 580.",
+  "f746982771": "24 × 10 is *24 tens*. | 24 × 10 = [240]. / 24 tens is [240].",
+  "34fa46fe5d": "Each coin is *10 dh*. / I count in 10s. | 10, 20, 30, 40, 50, 60. / It is [60] dh.",
+  "d36a001618": "A *multiple of 10* / ends in 0. | [50], [700], [120], [510].",
+  "71aa18305d": "Each mark is *10 more*. / I count on from 300. | The answers are / [330], [350] and [370].",
+  "0899a4475b": "× 10 gives / the number of *tens*. | 42 × 10 = [420]. / 10 × 35 = [350]. / [280] = 28 × 10.",
+  "b9b0bcd6d6": "Each week is *10 dh*. / How many tens make 120? | 10 × [12] = 120. / It is [12] weeks.",
+  "23a911c9c3": "A *multiple of 10* / is made of only tens. / It ends in 0. | [70] and [300] / end in 0."
+ }
+}

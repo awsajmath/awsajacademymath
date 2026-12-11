@@ -1,0 +1,30 @@
+{
+ "slug": "g2-measure-mass-in-grams",
+ "scripts": {
+  "f5606de76d": "5 × 4 is / 4 *groups of 5*. | 5, 10, 15, 20. / 5 × 4 = [20].",
+  "7952aef7e4": "I read the mark / at the *top of the water*. | 100, 200, 300. / It is [300] mL.",
+  "ab31791809": "30 ÷ 5 asks: / *how many 5s* make 30? | 5, 10, 15, 20, 25, 30. / 30 ÷ 5 = [6].",
+  "379d7fda91": "Add tens: / only the *tens digit* changes. | 5 tens + 4 tens / = [9] tens. / 52 + 40 = [92].",
+  "7e25e868f5": "0 to 100 has 10 gaps. / Each *gap is 10*. | 10, 20, 30, 40, 50, 60. / The arrow is on [60].",
+  "24dc791d7c": "Each step / *adds 50*. | 200, [250], [300].",
+  "ebaec8c47c": "*Divide* is sharing equally. / 5 × 10 = 50. | 50 ÷ 5 = [10].",
+  "b36ec99316": "*Mass* is how heavy it is. / I find 1 interval, / then count on. | The scale counts in [100]s. / The mass is [300] g.",
+  "6b6bcc11cf": "Each number is 100 g. / I count in *100s*. | 100, 200, 300. / The mass is [300] g.",
+  "b0d55d0e38": "The arrow is between 600 and 700, / in the *middle*. | Halfway is [650]. / The mass is [650] g.",
+  "86256aafc4": "0 to 50 has 5 gaps. / 50 ÷ 5 = 10. / *1 interval* is 10 g. | 10, 20, 30. / 1 interval is [10] g. / The mass is [30] g.",
+  "8d16c0a216": "Each number is 100 g. / I count in *100s*. | The mass is [800] g.",
+  "231d44f47b": "*1 interval* is 10 g. / I start at 150. | 160, 170. / The mass is [170] g.",
+  "b15129ee25": "650 is *halfway* / between 600 and 700. | I draw the arrow / in the [middle].",
+  "c6d71bf8a2": "*Level* means equal. / Same mass on both sides. | 100 + 50 + 50 + 50 / = [250]. / The apple is [250] g.",
+  "8c2a9d6e59": "I count in *100s*. | 100, 200. / The mass is [200] g.",
+  "f86e6c165c": "The arrow is *halfway* / between 400 and 500. | The mass is [450] g.",
+  "a607af4ea2": "0 to 50 has 5 gaps. / 50 ÷ 5 = 10. / *1 interval* is 10 g. | 1 interval is [10] g. / The mass is [60] g.",
+  "48df7d97f9": "A paper clip is about 1 g. / An apple is *much heavier*. | The best estimate / is [b], [200] g.",
+  "79d8a7b491": "The 3 boxes are *equal*. / I share the mass by 3. | 100 + 50 = [150] g. / 150 ÷ 3 = [50] g.",
+  "3c22b891c8": "0 to 50 has 5 gaps. / 50 ÷ 5 = 10. / *1 interval* is 10 g. | 1 interval is [10] g. / The mass is [40] g.",
+  "f7bf900d5b": "She eats some, / so I *subtract*. / I *exchange* when I need to. | 164 − 96 = [68]. / [68] g are left.",
+  "be649acfe6": "The arrow is *halfway* / between 600 and 700. | The mass is [650] g, not 700. / It is [false].",
+  "f8a7ad2638": "Buy more: *add*. / Use some: *subtract*. | 250 + 140 = [390]. / 390 − 90 = [300]. / [300] g are left.",
+  "c5a59719a8": "The arrow is *halfway* / between 600 and 700. | The mass is [650] g."
+ }
+}

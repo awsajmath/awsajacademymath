@@ -1,0 +1,23 @@
+{
+ "slug": "pk-patterns-and-relationships",
+ "scripts": {
+  "279a8d8059": "The last number / is *how many*. | 1, 2, 3, 4, 5, 6. / [6] dots.",
+  "e9c9257848": "The *lighter* side / goes up. | I circle / the [feather].",
+  "ab584174a1": "*Next to* means / right beside. | I circle / the tree [next to] the house.",
+  "651962816b": "Touch each duck / *once*. | 1 to 9. / [9] ducks.",
+  "844f22b06e": "Same start. / The end that sticks out / is *longer*. | I circle / the [yellow] rod.",
+  "029e0e7776": "*Same length* means / the ends match. | I circle / the [2 purple] rods.",
+  "3797ef7c55": "Same start. / Then *count*. | [4] small rods / measure the same / as 1 long rod.",
+  "a221b2c09d": "No gaps. / The ends *match*. | 1, 2, 3, 4. / [4] small rods / match 1 purple rod.",
+  "36e434be01": "*Double* means / 2 the same. | 2 red rods / match 1 purple rod. / Purple is [double] red.",
+  "d1e1533ef4": "No gaps. / The ends *match*. | 1, 2, 3, 4, 5, 6. / [6] small rods / match 1 green rod.",
+  "14da17425b": "Fair means / the *same start*. | It is [not fair]. / Lined up, / the [yellow] rod is longer.",
+  "840157e1fd": "Red rods are longer. / So we need *fewer*. | 1, 2, 3. / [3] red rods / match 1 green rod.",
+  "d27dda510f": "Each step is / *1 longer*. | 1, 2, [3], 4, 5. / The [light green] rod fits.",
+  "d865d70a74": "I count / only the *small* rods. | 1, 2, 3. / [3] small rods.",
+  "0a621be541": "Start and stop / where the long rod does. / The ends *match*. | I circle / the [bottom] row.",
+  "30d256d3f6": "*Double* means / 2 the same. | 2 red rods / match the [purple] rod.",
+  "16025b0fbd": "No gaps. / The ends *match*. | 1, 2, 3, 4. / [4] red rods / match 1 brown rod.",
+  "273231e391": "End to end / until the ends *match*. | I draw [2] more. / [3] red rods / match the long rod."
+ }
+}

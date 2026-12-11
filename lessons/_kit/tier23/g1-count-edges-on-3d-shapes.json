@@ -1,0 +1,29 @@
+{
+ "slug": "g1-count-edges-on-3d-shapes",
+ "lines": {
+  "b83beaff59": "Give the split: 5 is 2 and 3 is written. Student does 8 + 2, then 10 + 3.",
+  "3589c2ca85": "Smaller: count the 3 vertices of a triangle first. Then the hexagon.",
+  "80808b6aa5": "Smaller: 2 tens and 3 ones first (23). Then 6 tens and 3 ones.",
+  "550df1d29d": "Pattern first: say 5, 15, 25 together. Ask, what stays the same? Then 35, 45.",
+  "1b4d82a2a5": "Smaller: count the faces of a cube first (6). Then the cuboid.",
+  "ebe37e0a25": "Prerequisite first: say cone has a point and 1 circle face. Then point to it.",
+  "b7c732ac0a": "Prerequisite first: flat or curved? Sort 2 real objects. Then choose A or B.",
+  "4c0b28df63": "Smaller: count the 4 edges on the top face only. Then the whole cube.",
+  "aa8210d6e7": "Partly done: top 4 and bottom 4 are written. Student counts the sides and adds.",
+  "ae6d6ceda4": "Fewer: count the 4 bottom edges only. Then the 4 going up.",
+  "093ced037f": "Choice of 2: show only A and B. Ask, which shows lines?",
+  "688acdb282": "Give the first step: 9 edges seen is written. Student counts only the 3 dashed edges.",
+  "579fbfbadf": "Fewer: count the 3 bottom edges only. Then the 3 going up.",
+  "4e9489fe32": "Point: point to the top edge, then the bottom edge. Count 1, 2.",
+  "2c8149daa2": "Partly done: top 4 is written. Student counts the bottom and the sides.",
+  "e50331d87e": "Pair it: cube 12 edges first. Ask, does a tall box have the same?",
+  "76e060588a": "Prerequisite first: ask, does a sphere have a flat face? Then, can 2 faces meet?",
+  "8d668d4e35": "Give the fact: a cube has 12 edges is written. Student counts the cuboid only.",
+  "beed9dfc30": "Give the first step: 4 on the bottom is written. Student counts the 4 going up.",
+  "5ca56ed3de": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6e407847a4": "Fewer: do 2 of the 4 shapes: the cone and the cylinder.",
+  "47cb4aae1b": "Give the fact: the cube has 12 edges. Student counts the pyramid, then compares.",
+  "b3749fe6ed": "Fewer: order 2 shapes only: the sphere (0) and the cube (12).",
+  "fd3998769d": "Prerequisite first: say odd and even to 10. Then ask, is 9 even?"
+ }
+}

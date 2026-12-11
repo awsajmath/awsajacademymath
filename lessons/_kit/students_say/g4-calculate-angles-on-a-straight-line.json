@@ -1,0 +1,30 @@
+{
+ "slug": "g4-calculate-angles-on-a-straight-line",
+ "scripts": {
+  "8c71bc5592": "8 is 2 fours. / 6 × 8 is / *double* 6 × 4. | 24 + 24 = [48]. / 6 × 8 = [48].",
+  "a2ad046e9e": "Angles around a point / make a *full turn*. | 4 × 90° = [360°].",
+  "b194207280": "A square has / 4 *equal sides*. | 4 × 7 = [28]. / The perimeter is [28] cm.",
+  "0a7e695989": "The first place / after the point / is *tenths*. | 0.6 is / [6] tenths.",
+  "4b403fbb94": "A *right angle* / is a square corner. | A right angle / is [90°].",
+  "9c9ebf130d": "2 right angles / make a *straight line*. | 90° + 90° = [180°].",
+  "c51b80cdac": "I think in *tens*. / 18 tens − 6 tens. | 18 − 6 = [12]. / 180 − 60 = [120].",
+  "6b73dca323": "A straight line / is a *half turn*. | Angles on a straight line / make [180°].",
+  "d60880249e": "Angles on a straight line / make *180°*. | 180° − 70° = [110°]. / 110° + 70° = 180°.",
+  "3724a3f828": "I add the angles / I know. / Then I *subtract* from 180°. | 90 + 32 = [122]. / 180° − 122° = [58°].",
+  "21f7e1a63b": "3 *equal angles* / share 180°. | 180° ÷ 3 = [60°].",
+  "59796c6d0b": "Angles on a straight line / make *180°*. | 180° − 135° = [45°].",
+  "3ae3cd3fc4": "Angles on a straight line / make *180°*. | 180 − 90 = [90]. / 90° − 40° = [50°].",
+  "9ca938a4d9": "Angles on a straight line / make *180°*. / Not 360°. | 180° − 100° = [80°]. / It is [false].",
+  "6fc5b2d151": "4 *equal angles* / share 180°. | 180° ÷ 4 = [45°].",
+  "35f3a757c9": "Angles on a straight line / make *180°*. | 180° − 50° = [130°].",
+  "c37cf18b22": "Angles on a straight line / make *180°*. | 180° − 75° = [105°].",
+  "b4a1f56d89": "I add the angles / I know. / Then I *subtract* from 180°. | 90 + 25 = [115]. / 180° − 115° = [65°].",
+  "f1c85c6f11": "1 part and 3 parts / make *4 equal parts*. / 4 parts make 180°. | 180° ÷ 4 = [45°]. / 45° × 3 = [135°].",
+  "c64f2a8ab4": "Angles on a straight line / make *180°*. | 180° − 65° = [115°].",
+  "fb840521f6": "I add the angles / I know. / Then I *subtract* from 180°. | 90 + 42 = [132]. / 180° − 132° = [48°].",
+  "44b1055c9f": "Angle a is *obtuse*. / It is more than 90°. | 180° − 25° = [155°]. / I circle [b].",
+  "0af5b56ec4": "I add the angles / I know. / Then I *subtract* from 180°. | 35 + 60 = [95]. / 180° − 95° = [85°].",
+  "e2d92ce147": "5 *equal angles* / share 180°. | 180° ÷ 5 = [36°].",
+  "bfa65f2461": "I count *all the angles* / on the line. / Mo forgot the right angle. | 90 + 30 = [120]. / 180° − 120° = [60°]."
+ }
+}

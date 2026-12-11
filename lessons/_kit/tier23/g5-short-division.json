@@ -1,0 +1,29 @@
+{
+ "slug": "g5-short-division",
+ "lines": {
+  "d4c3cc6ce7": "Give the fact: 10 × 8 = 80 is written. Student takes away one 8.",
+  "157ecfdfc6": "Choice of 2: is 4,562,318 nearer 4 million or 5 million? Halfway is 4,500,000.",
+  "7cccd6014e": "Smaller: 45 − 18 first (exchange 1 ten). Then the 5-digit subtraction.",
+  "c52c96881b": "Give the first step: 12 + 12 = 24 is written. Student adds 7 + 7.",
+  "764b430dd9": "Give the fact: 6 × 7 = 42 is written. Student says 42 ÷ 6.",
+  "4e1a5a07f3": "Prerequisite first: 9 ÷ 3 = 3. Then say it as hundreds: 9 hundreds ÷ 3 = 3 hundreds.",
+  "bbe89f0ed3": "Act it out: exchange 1 thousands counter for 10 hundreds counters. Count them.",
+  "d15fff1cb5": "Prerequisite first: 5 ÷ 4 = 1 r 1 alone. Then say, 1 thousand left is 10 hundreds.",
+  "283e380829": "Smaller: 84 ÷ 4 first (2 tens, 1 one). Then 4,884 ÷ 4.",
+  "bc368dc98b": "Partly done: 5 ÷ 4 = 1 r 1 and 12 ÷ 4 = 3 are written. Student does the tens and ones.",
+  "7373bc7bcf": "Give the first step: 24 ÷ 6 = 4 and 6 ÷ 6 = 1 are written. Student does 4 ÷ 6, then 42 ÷ 6.",
+  "73ba7bf4ac": "Smaller: 69 ÷ 3 first (2 tens, 3 ones). Then 9,369 ÷ 3.",
+  "a9d4e96b61": "Give the first step: 26 ÷ 3 = 8 r 2 is written. Student does 22 ÷ 3.",
+  "64f2ed49f4": "Prerequisite first: 8 ÷ 4 = 2 and 0 ÷ 4 = 0. Then ask, true or false, 8,036 ÷ 4 = 209?",
+  "9830aacd7b": "Give the first step: 8 ÷ 4 = 2 and 5 ÷ 4 = 1 r 1 are written. Student does 16 ÷ 4 and 4 ÷ 4.",
+  "84502e6d47": "Give the first step: 7 ÷ 5 = 1 r 2 is written. Student does 20 ÷ 5 next.",
+  "405c3729de": "Smaller: 37 ÷ 5 first (7 r 2). Then 637 ÷ 5.",
+  "f296794a66": "Partly done: 7 ÷ 3 = 2 r 1 and 10 ÷ 3 = 3 r 1 are written. Student goes on.",
+  "0740780a0c": "Give the fact: 756 ÷ 4 = 189 r 0. Ask, what is the remainder for 757? For 758?",
+  "5b031eab2f": "Smaller: 15 people, 7 per ride (15 ÷ 7 = 2 r 1, so 3 rides). Then 1,136.",
+  "8c41e41dfa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1c6039c90a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "22e73e3989": "Smaller: 19 strawberries, 8 in a box (19 ÷ 8 = 2 r 3, so 2 full boxes). Then 18,451.",
+  "73dcd46c5b": "Prerequisite first: 5 counters, ring groups of 3. Ask, can 1 more group fit? Then fix 86 r 5."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-reasoning-about-multiplication",
+ "lines": {
+  "66e79db60f": "Give the split: 6 is 1 and 5 is written. Student makes 10, then adds 5.",
+  "6a17ce4ce7": "Fewer: 2 coins only, 50 dh and 10 dh (60). Then add the 5.",
+  "c7201a160c": "Prerequisite first: 7 and 3 make 10. Then 7 tens and 3 tens.",
+  "b899fcb3c7": "Give the first step: 73 − 30 = 43 is written. Student adds 2 back.",
+  "2aa385560e": "Act it out: 2 cups with 4 cubes each is 2 × 4. Then 5 × 4.",
+  "7f65651ea8": "Choice of 2: 2 × 5 or 2 × 4 only. Ask, how many in each row?",
+  "d67bbb571e": "Smaller: 2 × 5 first (5, 10). Then count on to 4 × 5.",
+  "52aad0c4ab": "Smaller: 1 × 2 and 2 × 1 first with 2 counters. Then 2 × 4 and 4 × 2.",
+  "17ac8320ec": "Smaller: 2 × 3 and 3 × 2 first. Ask, is the total the same?",
+  "b6a65f2234": "Smaller: 2 × 2 and 3 × 2 first. Ask, which has more groups?",
+  "7987dd76e9": "Smaller: 6 ÷ 2 and 6 ÷ 3 first. Ask, more parts, bigger or smaller?",
+  "59de97d1ef": "Smaller: 2 × 3 and 3 × 2 first. Then 3 × 5 and 5 × 3.",
+  "6aa1f09680": "Smaller: 2 × 6 and 3 × 6 first. Ask, which has more groups?",
+  "59ffff404c": "Smaller: 6 ÷ 2 and 6 ÷ 3 first. Then 18.",
+  "a30eb9279c": "Choice of 2: 2 or 4? Ask, is it fewer than 3 groups of 8?",
+  "6650f6aaf8": "Smaller: 2 × 3 and 3 × 2 first. Then 3 × 6 and 6 × 3.",
+  "62cea4e81c": "Fewer: do 4 × 3 and 2 × 6 only. Work out both totals.",
+  "b2296d8602": "Smaller: 2 × 4 and 4 × 2 first. Ask, does the first number make it more?",
+  "694f0c19c2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6995eb3d38": "Smaller: 2 × 2 and 1 × 2 first. Ask, which has more groups?",
+  "66ed3d1b2d": "Fewer: do 6 × 5 and 5 × 6 only. Ask, did the factors change places?",
+  "ddaeb64c02": "Fewer: do 24 ÷ 2 and 24 ÷ 3 only. Ask, which has more parts?",
+  "daa2420512": "Fewer: do 6 × 4 = 4 × ? only. Say: the factors change places.",
+  "297daf7e22": "Smaller: 6 ÷ 2 and 6 ÷ 3 first. Then 20 ÷ 4 and 20 ÷ 5.",
+  "95f2ef9892": "Smaller: share 6 into 2 and into 3 first. Ask, which share is bigger?"
+ }
+}

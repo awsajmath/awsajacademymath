@@ -1,0 +1,30 @@
+{
+ "slug": "g5-proportion-problems",
+ "scripts": {
+  "2013aed5ce": "9 sixes is / 10 sixes *take away 1 six*. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "d557a53231": "1 km is / *1,000 m*. | 3 × 1,000 = [3,000]. / 3 km = [3,000] m.",
+  "d905f2b831": "A *straight line* / is 180°. | 180 − 135 = [45]. / The angle is [45]°.",
+  "2a010f81cd": "Same size parts: / *fifths*. | 2 fifths + 1 fifth / = [3 fifths].",
+  "36e987dcd7": "The pairs / *line up* / on the 2 lines. | 1 pack is 10 pens. / 3 packs is [30] pens.",
+  "e16f42e537": "I count in 4s / to find the *multiplier*. | 4, 8, 12. / 4 × [3] = 12.",
+  "5d83bc1963": "I multiply the riyals, / then the *dirhams*. | 2 × 3 = 6. / 0.68 × 3 = 2.04. / 2.68 × 3 = [8.04].",
+  "b59ce54af2": "*Proportion*: / I do the same × / to both lines. | 1 pen is QR 0.50. / 4 pens cost / 4 × 0.50 = QR [2.00].",
+  "e194b9fd8c": "4 to 12 is *× 3*. / The price is × 3 too. | 2.68 × 3 = [8.04]. / 12 pens cost QR [8.04].",
+  "72035067b2": "3 to 5: no easy jump. / I *find 1 first*. | 0.75 ÷ 3 = [0.25]. / 5 × 0.25 = [1.25]. / 5 rolls cost QR [1.25].",
+  "2ad6e7c733": "I make the *units* / the same. / 6 to 2 is ÷ 3. | 0.3 kg = [300] g. / 300 ÷ 3 = [100] g.",
+  "c62090c2d9": "2 to 6 is *× 3*. / The price is × 3 too. | 18 × 3 = [54]. / 6 books cost QR [54].",
+  "1dafefbbe0": "5 to 2 is not ÷ 2. / I *find 1 first*. | 1.50 ÷ 5 = [0.30]. / 2 × 0.30 = [0.60]. / Tiny is [false].",
+  "9a96e4e98f": "I *find 1 first*. | 36 ÷ 3 = [12]. / 7 × 12 = [84] pencils.",
+  "92e5333d76": "8 to 2 is *÷ 4*. / The price is ÷ 4 too. | 4 ÷ 4 = [1]. / 2 stickers cost QR [1]. / I circle [b].",
+  "ddcd446598": "1 to 5 is *× 5*. / The price is × 5 too. | 3 × 5 = [15]. / 5 notebooks cost QR [15].",
+  "14fe18d849": "2 to 10 is *× 5*. / The liters are × 5 too. | 3 × 5 = [15]. / 10 bottles hold [15] liters.",
+  "efdb979a74": "3 to 5: no easy jump. / I *find 1 first*. | 45 ÷ 3 = [15]. / 5 × 15 = [75]. / 5 pizzas cost QR [75].",
+  "1ad2813278": "I make the *units* / the same. / Then I find 1 first. | 0.5 kg = [500] g. / 500 ÷ 5 = [100] g. / 3 × 100 = [300] g.",
+  "6bff0020e0": "3 to 5: no easy jump. / I *find 1 first*. | 2.40 ÷ 3 = [0.80]. / 5 × 0.80 = [4.00]. / 5 juices cost QR [4.00].",
+  "44b8b7d7d3": "5 to 15 is *× 3*. / The price is × 3 too. | 3.50 × 3 = [10.50]. / The cost is QR [10.50].",
+  "61f3581b99": "4 to 2 is *÷ 2*. / The price is ÷ 2 too. | 20 ÷ 2 = [10]. / The cost is QR [10].",
+  "58bab7223a": "1 kg is QR 6. / I *multiply by 6*. | 2 kg: QR [12]. / 10 kg: QR [60]. / 5 kg: QR [30].",
+  "60eee8b16f": "3 is a *helpful number*. / 3 eggs is half of 6. | 4.80 ÷ 2 = [2.40]. / 3 × 2.40 = [7.20]. / 9 eggs cost QR [7.20].",
+  "a569485d2d": "I *find 1 first* / in each shop. | A: 6 ÷ 4 = [1.50]. / B: 8.40 ÷ 6 = [1.40]. / Shop [B] is cheaper."
+ }
+}
