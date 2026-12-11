@@ -120,33 +120,51 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "How much does Ali have left?",
+   "say": "Now try this one on your own.",
+   "ask": "How much is left?",
    "look_for": {
-    "right": "1: QR 15.25 · 2: 50 cm (3 m = 300 cm; 300 ÷ 6 = 50) · 3: 8 (24 ÷ 3) · 4: QR 12.50 · 5: 28 cm (width 48 ÷ 8 = 6; 8 + 6 + 8 + 6 = 28) · 6: 2.55 liters (3.5 − 1.75 = 1.75; 1.75 + 0.8 = 2.55)",
-    "mistake": "Writes QR 16.25 for 1: regroups but does not take 1 from the 20."
+    "right": "QR 15.25",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
+   "say": "Now try this one on your own.",
    "ask": "How long is each piece in cm?",
    "look_for": {
-    "right": "1: QR 15.25 · 2: 50 cm (3 m = 300 cm; 300 ÷ 6 = 50) · 3: 8 (24 ÷ 3) · 4: QR 12.50 · 5: 28 cm (width 48 ÷ 8 = 6; 8 + 6 + 8 + 6 = 28) · 6: 2.55 liters (3.5 − 1.75 = 1.75; 1.75 + 0.8 = 2.55)",
-    "mistake": "Writes 0.5 for 2: divides 3 m by 6 and does not change to cm."
+    "right": "50 cm",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is the total cost?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: QR 22.50 · 2: 165 cm (200 − 35)",
-    "mistake": "Writes QR 21.50 for 1: does not regroup the 1 from 3 × 0.50 = 1.50."
+    "right": "8",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "How much does each friend get?",
+   "look_for": {
+    "right": "QR 12.50",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "28 cm",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
    "say": "2 weeks is 14 days.",
    "ask": "How many juices in 2 weeks?",
    "look_for": {
@@ -155,12 +173,39 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "How much water is in the tank now?",
+   "look_for": {
+    "right": "2.55 liters",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
    "say": "Find 1/4 of 240, then 1/3 of that.",
    "ask": "How many play football?",
    "look_for": {
     "right": "20 ( 1/4 of 240 = 60; 1/3 of 60 = 20)",
     "mistake": "Writes 60: finds the Grade 5 students and stops."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How long is each piece in cm?",
+   "look_for": {
+    "right": "1: QR 15.25 · 2: 50 cm · 3: 8 · 4: QR 12.50 · 5: 28 cm · 6: 1,750 · 7: 2.55 liters · 8: 20",
+    "mistake": "Writes 0.5 for 2: divides 3 m by 6 and does not change to cm."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is the total cost?",
+   "look_for": {
+    "right": "1: QR 22.50 · 2: 165 cm (200 − 35)",
+    "mistake": "Writes QR 21.50 for 1: does not regroup the 1 from 3 × 0.50 = 1.50."
    }
   }
  ]

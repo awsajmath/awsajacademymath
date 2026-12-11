@@ -111,15 +111,42 @@
   },
   {
    "n": 13,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 10 + 20 + 30?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 4 · 2: 60 ÷ 3 = 20 · 3: 800 ÷ 4 = 200 mL · 4: Total 8 × 3 = 24. 6 + 10 = 16. 24 − 16 = 8.",
-    "mistake": "Writing 60 for 2: stops at the total."
+    "right": "4",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 14,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "60 ÷ 3 = 20",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "800 ÷ 4 = 200 mL",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "Total 8 × 3 = 24",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is the total if the mean of 3 numbers is 8?",
    "look_for": {
@@ -128,7 +155,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 11 × 4?",
    "look_for": {
@@ -137,7 +164,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
    "say": "Add the 4 numbers, then share.",
    "ask": "What is 24 ÷ 4?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "Add the 3 weeks, then share.",
    "ask": "What is 3 + 5 + 4?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Add, then divide by 4.",
    "ask": "What is the mean of 1, 3, 5 and 7?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Find the total goals first.",
    "ask": "What is 3 × 5?",
    "look_for": {

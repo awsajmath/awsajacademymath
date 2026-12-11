@@ -177,7 +177,7 @@
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is (−3, 2) reflected in the y-axis?",
    "look_for": {
-    "right": "1: (1, −1) (3, −1) (1, −4) · 2: (3, 2). Only x changes sign.",
+    "right": "(1, −1) (3, −1) (1, −4)",
     "mistake": "Writes (−3, −2) for 2: changes y, not x."
    }
   },
@@ -206,6 +206,15 @@
    "look_for": {
     "right": "y-axis: (−1, 2) (−4, 2) (−4, 5) (−1, 5); then x-axis: (−1, −2) (−4, −2) (−4, −5) (−1, −5)",
     "mistake": "Doing only one reflection."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "(3, 2). Only x changes sign.",
+    "mistake": "Guesses without looking at the picture."
    }
   }
  ]

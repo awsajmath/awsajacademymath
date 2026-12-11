@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Which is smaller, 1/6 or 1/12?",
    "look_for": {
-    "right": "A: 2/9 · B: 4 · C: 1/12",
+    "right": "5: 2/9 · 6: 4 · 7: 1/12",
     "mistake": "Choosing 1/6 because 6 < 12."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 8/9 ÷ 4?",
    "look_for": {
-    "right": "A: 2/9 · B: 4 · C: 1/12",
+    "right": "5: 2/9 · 6: 4 · 7: 1/12",
     "mistake": "Writes 32/9 for A: multiplies the top by 4 instead of dividing."
    }
   },
@@ -120,15 +120,33 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 1/2 ÷ 3?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 1/6 · 2: 2/9 and 4/18 (they are equivalent). · 3: 1/3 + 1/3 = 2/3 . 2/3 ÷ 4 = 2/12 = 1/6 of a liter in each glass.",
-    "mistake": "Writes 3/2 for 1: multiplies the top by 3 instead of dividing."
+    "right": "1/6",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "Which are equal to 4 9 ÷ 2?",
+   "look_for": {
+    "right": "2/9 and 4/18",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "1/3 + 1/3 = 2/3",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much is in each glass?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 4/5 ÷ 3?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Split every seventh into 3.",
    "ask": "What is 2/7 ÷ 3?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Split every part into 2.",
    "ask": "What is 5/8 ÷ 2?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Check each one.",
    "ask": "Is 1/6 ÷ 2 = 1/3?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Work backwards from the answer.",
    "ask": "What fraction ÷ 3 makes 1/12?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Let's check Eva's reason with the size of the parts.",
    "ask": "Is Eva right?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Split every third into 3.",
    "ask": "What fraction does each child get?",
    "look_for": {
