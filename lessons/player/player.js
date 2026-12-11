@@ -2200,7 +2200,7 @@
     const { list, meta, src } = bestParse(el), sup = el.classList.contains('gstool');
     el.textContent = ''; if (!sup) el.dataset.src = src;
     const h = document.createElement('div'); h.className = 'gbh2';
-    h.textContent = sup ? (el.dataset.role === 'visual' ? '👁 Visual tool' : '✋ Concrete tool') : (src === 'best' ? '★ Best tools' : 'Tools') + (label ? ' · ' + label : '');
+    h.textContent = sup ? (el.dataset.role === 'visual' ? '👁 Visual tool' : '✋ Concrete tool') : (src === 'best' ? '★ Best tools for this problem' : 'Tools for this problem') + (label ? ' · ' + label : '');   // M18: the row says what it is
     el.appendChild(h);
     const row = document.createElement('div'); row.className = 'gbrow'; el.appendChild(row);
     list.slice(0, sup ? 2 : 3).forEach((cfg, i) => {
