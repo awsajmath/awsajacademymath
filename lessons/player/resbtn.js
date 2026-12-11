@@ -22,6 +22,9 @@
 #navbar .nb-res ~ .nb-print,#navbar .nb-res ~ #stChip{margin-left:0}
 html.aplus #aphdr #apRes{color:#1f4e8c;border-color:#1f4e8c}html.aplus #aphdr #apRes.on{background:#1f4e8c;color:#fff}html.aplus[data-theme=dark] #aphdr #apRes{color:#a9c8ff;border-color:#a9c8ff}html.aplus[data-theme=dark] #aphdr #apRes.on{background:#a9c8ff;color:#0B0F13}
 @media (max-width:1240px){html.aplus #aphdr #apRes .bl{display:none}}
+/* the Stations timer chip grows when it runs: Resources shows its paperclip only, so the lesson title still fits */
+html.aplus #aphdr:has(#stChip:not([data-st=off])) #apRes .bl{display:none}html.aplus #aphdr:has(#stChip:not([data-st=off])) #apRes{min-width:56px;padding-left:10px;padding-right:10px}
+#navbar:has(#stChip:not([data-st=off])) .nb-res .rl{display:none}
 #navResBox{position:fixed;top:62px;right:16px;width:min(520px,calc(100vw - 24px));max-height:calc(100vh - 150px);overflow:auto;z-index:9700;
  background:#fff;border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none;font:16px Lexend,'Segoe UI',sans-serif;color:#1a1614}
 #navResBox.open{display:block}
