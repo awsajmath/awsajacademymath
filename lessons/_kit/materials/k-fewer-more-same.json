@@ -1,0 +1,129 @@
+{
+ "slug": "k-fewer-more-same",
+ "title": "Fewer, more, same",
+ "grade": "K",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "ten_frames",
+  "number_track"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a row of 7 counters for Omar.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "We Do (slide 13)",
+    "You Do (slide 24)",
+    "You Do (slide 25)",
+    "You Do (slide 29)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a row of 9 cubes for Khalid and a row of 6 for Yousef, lined up from the left.",
+   "sources": [
+    "Warm-up 3",
+    "Check 5",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "... 16 more"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Move each counter to a ten frame as you count.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "We Do (slide 13)",
+    "You Do (slide 29)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "number_track",
+   "item": "Number track",
+   "amount": "1 track per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on 3 on a number track.",
+   "sources": [
+    "You Do (slide 25)"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/k-fewer-more-same/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/k-fewer-more-same/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/k-fewer-more-same/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "compare",
+   "name": "Compare (<, >, =)"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  },
+  {
+   "id": "objects",
+   "name": "Picture counters"
+  }
+ ],
+ "support_line": "Cubes, counters, ten frames, real objects to line up.",
+ "problems_scanned": 38
+}

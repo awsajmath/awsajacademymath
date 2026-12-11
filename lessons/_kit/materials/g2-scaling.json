@@ -1,0 +1,188 @@
+{
+ "slug": "g2-scaling",
+ "title": "Scaling",
+ "grade": "G2",
+ "class_size": 10,
+ "manipulatives": [
+  "cubes",
+  "mult_chart",
+  "objects",
+  "counters",
+  "base10_rods",
+  "base10_units",
+  "paper_to_fold",
+  "coins_notes"
+ ],
+ "materials": [
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "25 cubes per student (275 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 25,
+   "class_total": 275,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 24 cubes into 3 towers: 8 each. Amir has 2 towers: 16.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 8 more"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Counters, cubes, paper strips for bars, a multiplication chart (read down the columns).",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "Make a tower of 3 cubes for Teddy.",
+   "sources": [
+    "I Do (slide 7)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 3 groups of 5 counters. Count in 5s.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 63. Exchange 1 rod for 10 cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Check 6"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 63. Exchange 1 rod for 10 cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Check 6"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fold a strip into 3 equal parts.",
+   "sources": [
+    "Check 7",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay out the coins from biggest to smallest.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g2-scaling/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g2-scaling/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g2-scaling/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "equalgroups",
+   "name": "Equal groups"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  }
+ ],
+ "support_line": "Counters, cubes, paper strips for bars, a multiplication chart (read down the columns).",
+ "problems_scanned": 35
+}

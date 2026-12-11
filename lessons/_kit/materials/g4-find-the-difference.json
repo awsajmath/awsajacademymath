@@ -1,0 +1,102 @@
+{
+ "slug": "g4-find-the-difference",
+ "title": "Find the difference",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "number_line",
+  "thermometer",
+  "counters"
+ ],
+ "materials": [
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Walk back from 0 on a floor number line: −1, −2, −3.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "... 9 more"
+   ]
+  },
+  {
+   "id": "thermometer",
+   "item": "Thermometer",
+   "amount": "1 for the class",
+   "per": "class",
+   "per_amount": 1,
+   "class_total": 1,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Use a thermometer strip: put a peg at −7 and one at 8.",
+   "sources": [
+    "I Do (slide 9)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 9 rows of 6 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Check 6",
+    "Check 7",
+    "Support line (Student sheet note)"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-find-the-difference/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-find-the-difference/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "column",
+   "name": "Column method (+, −, ×, ÷)"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  }
+ ],
+ "support_line": "Number lines from −10 to 10 and −20 to 20, a thermometer, counters.",
+ "problems_scanned": 35
+}

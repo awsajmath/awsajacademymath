@@ -1,0 +1,246 @@
+{
+ "slug": "g1-count-sides-on-2d-shapes",
+ "title": "Count sides on 2D shapes",
+ "grade": "G1",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "straws",
+  "plates",
+  "nonstandard_units",
+  "shapes_2d",
+  "base10_rods",
+  "base10_units",
+  "ten_frames",
+  "ruler",
+  "tiles"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put shapes with 6 counters in a hoop.",
+   "sources": [
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
+    "2 · ★",
+    "Exit 1",
+    "You Do (slide 19)",
+    "... 3 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put out 6 hands of 5 cubes.",
+   "sources": [
+    "Warm-up 2",
+    "You Do (slide 16)",
+    "4 · ★★★"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "6 straws make a hexagon.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 9 more"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Run a finger round a plate: curved.",
+   "sources": [
+    "Check 6",
+    "You Do (slide 20)",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "nonstandard_units",
+   "item": "Small objects to measure with (paper clips, blocks, hand spans)",
+   "amount": "15 objects per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "real",
+   "print_instead": "paper clip strip cards",
+   "used_in": "lesson",
+   "example": "Use 15 craft sticks.",
+   "sources": [
+    "Check 7",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "shapes_2d",
+   "item": "2D shapes (pattern blocks, shape cut-outs)",
+   "amount": "6 shapes per student (66 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 6,
+   "class_total": 66,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Shape tiles, counters to place on sides, and a pencil to mark each side.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 35 and 53 with rods and cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 35 and 53 with rods and cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "2 frames per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Show 14 in 2 ten frames: 10 and 4.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Run a finger along a ruler: straight.",
+   "sources": [
+    "Check 6"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Hold a circle, a square and a triangle tile.",
+   "sources": [
+    "Check 5"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g1-count-sides-on-2d-shapes/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g1-count-sides-on-2d-shapes/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g1-count-sides-on-2d-shapes/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "dots",
+   "name": "Dot paper / dot cards"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "timer",
+   "name": "Timer"
+  }
+ ],
+ "support_line": "Shape tiles, counters to place on sides, and a pencil to mark each side.",
+ "problems_scanned": 35
+}

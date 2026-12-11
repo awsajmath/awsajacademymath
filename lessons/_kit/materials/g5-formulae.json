@@ -1,0 +1,175 @@
+{
+ "slug": "g5-formulae",
+ "title": "Formulae",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "mult_chart",
+  "coins_notes",
+  "pv_counters",
+  "cubes",
+  "plates",
+  "ruler",
+  "angle_tools"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count them: 50. Put 20 more counters to the side, once: 70.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5",
+    "Check 6",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 13)",
+    "1 · ★",
+    "3 · ★",
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "A word-to-letter strip, a substitution table, a multiplication chart, counters.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Act it out with play money or counters: 2 for every d, plus 5 once.",
+   "sources": [
+    "We Do (slide 13)",
+    "4 · ★★",
+    "Exit 1"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Show 6,482 with place value counters.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 7 rows of 10 cubes. Take 1 off each row.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Share 12 counters into 4 cups: 3 each.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay a ruler: a straight line.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "angle_tools",
+   "item": "Right-angle checker or protractor",
+   "amount": "1 tool per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Open an angle maker to 130° on it. The rest of the line is 50°.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-formulae/sheet.pdf",
+   "amount": "1 per student"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "ruletable",
+   "name": "Rule table"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "A word-to-letter strip, a substitution table, a multiplication chart, counters.",
+ "problems_scanned": 39
+}

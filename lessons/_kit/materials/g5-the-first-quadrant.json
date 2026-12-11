@@ -1,0 +1,153 @@
+{
+ "slug": "g5-the-first-quadrant",
+ "title": "The first quadrant",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "digit_cards",
+  "ruler",
+  "string",
+  "pv_counters",
+  "number_line"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "45 counters per student (495 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 45,
+   "class_total": 495,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 42 counters. Share into 3 groups: 14 each, none left.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Warm-up 4",
+    "Check 5",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "You Do (slide 17)",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay number cards 1 to 10 on the lines (on the lines, not in the squares).",
+   "sources": [
+    "You Do (slide 16)",
+    "4 · ★★"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay 2 rulers along the sides. Where do they meet? (9, 1).",
+   "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 21)",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on each point: A (7, 1), B (7, 4), C (10, 1). Join them with string: a right triangle.",
+   "sources": [
+    "We Do (slide 11)"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 1,245 with place value counters 3 times.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Hop a counter along a number line from 0: 1, 2, 3, 4.",
+   "sources": [
+    "Check 5"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-the-first-quadrant/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-the-first-quadrant/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "coordgrid",
+   "name": "Coordinate grid"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "timer",
+   "name": "Timer"
+  }
+ ],
+ "support_line": "Keep a large labeled grid and a counter on every table. x is blue, y is red everywhere.",
+ "problems_scanned": 36
+}

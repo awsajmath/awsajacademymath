@@ -1,0 +1,145 @@
+{
+ "slug": "pk-create-simple-patterns",
+ "title": "Create simple patterns",
+ "grade": "PK",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "bead_string",
+  "plates",
+  "objects",
+  "balance"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on each dot.",
+   "sources": [
+    "Warm-up 1",
+    "Exit 1"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build red, yellow, red, yellow with cubes.",
+   "sources": [
+    "Check 6",
+    "We Do (slide 11)",
+    "You Do (slide 12)",
+    "1 · ★"
+   ]
+  },
+  {
+   "id": "bead_string",
+   "item": "Bead string or rekenrek",
+   "amount": "1 string per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "bead strip card with a paper clip marker",
+   "used_in": "lesson",
+   "example": "Thread 6 real beads in 2 colors, again and again.",
+   "sources": [
+    "You Do (slide 14)",
+    "3 · ★★"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Put only a strawberry and a banana in a tray.",
+   "sources": [
+    "I Do (slide 7)"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "5 objects per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "Put 3 teddies and 1 ball in a line.",
+   "sources": [
+    "Warm-up 2",
+    "I Do (slide 8)"
+   ]
+  },
+  {
+   "id": "balance",
+   "item": "Balance scale",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "picture card of the scale (no real weighing)",
+   "used_in": "warm-up or check only",
+   "example": "Put a feather and a brick on a balance.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/pk-create-simple-patterns/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/pk-create-simple-patterns/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/pk-create-simple-patterns/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "objects",
+   "name": "Picture counters"
+  }
+ ],
+ "support_line": "Give only 2 colors or 2 objects. Start the pattern for the child (A, B), then they continue.",
+ "problems_scanned": 25
+}

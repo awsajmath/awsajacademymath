@@ -1,0 +1,188 @@
+{
+ "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+ "title": "Measure capacity and volume in liters and milliliters",
+ "grade": "G2",
+ "class_size": 10,
+ "manipulatives": [
+  "plates",
+  "containers",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "clock",
+  "balance",
+  "weights"
+ ],
+ "materials": [
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "12 plates per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Pour 3 L bottles into a big bowl. Then pour a 300 mL cup.",
+   "sources": [
+    "Check 5",
+    "We Do (slide 13)",
+    "You Do (slide 26)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "containers",
+   "item": "Jugs, cups and containers with water or rice",
+   "amount": "3 per group of 3 or 4 (12 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 3,
+   "class_total": 12,
+   "type": "real",
+   "print_instead": "picture card of the jug scale",
+   "used_in": "lesson",
+   "example": "Pour 3 L bottles into a big bowl. Then pour a 300 mL cup.",
+   "sources": [
+    "Check 5",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 17 more"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Share 10 flats into 5 equal groups: 2 flats each.",
+   "sources": [
+    "Check 6"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 64 and 29. Exchange 10 cubes for a rod: 93.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 64 and 29. Exchange 10 cubes for a rod: 93.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Set a clock to 9:00. Move the long hand to 10, counting in 5s: 50.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "balance",
+   "item": "Balance scale",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "picture card of the scale (no real weighing)",
+   "used_in": "warm-up or check only",
+   "example": "Put ten 100 g weights on a scale: 1 kg.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "weights",
+   "item": "Weights or mass objects (1 kg, 100 g ...)",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put ten 100 g weights on a scale: 1 kg.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "jug",
+   "name": "Measuring jug"
+  },
+  {
+   "id": "convert",
+   "name": "Convert units"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "Measuring jugs, water, 100 mL cups, a 1,000 bar, a jug scale strip.",
+ "problems_scanned": 36
+}

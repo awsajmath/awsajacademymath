@@ -1,0 +1,179 @@
+{
+ "slug": "k-count-in-10s",
+ "title": "Count in 10s",
+ "grade": "K",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "base10_rods",
+  "base10_units",
+  "cubes",
+  "ten_frames",
+  "bead_string"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Ten frames, bags of 10 counters and a 0 to 50 track on the tables.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "You Do (slide 11)",
+    "You Do (slide 12)",
+    "1 · ★",
+    "2 · ★",
+    "You Do (slide 16)",
+    "You Do (slide 22)",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 5 ten rods in a line: 50.",
+   "sources": [
+    "Warm-up 3",
+    "Check 7",
+    "We Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 13)",
+    "3 · ★★",
+    "Exit 1",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a bag of 10 cubes (or a ten rod) on each box you say.",
+   "sources": [
+    "Warm-up 3",
+    "We Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 13)",
+    "3 · ★★",
+    "Exit 1",
+    "You Do (slide 17)",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "40 cubes per student (440 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 40,
+   "class_total": 440,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Line up 40 cubes next to 50: 50 is more. Yes, enough.",
+   "sources": [
+    "Warm-up 3",
+    "Warm-up 4",
+    "Check 7",
+    "You Do (slide 18)",
+    "You Do (slide 19)"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "5 frames per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Show 5 full ten frames: fif-TY, 50.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "You Do (slide 11)",
+    "You Do (slide 12)",
+    "1 · ★",
+    "2 · ★",
+    "You Do (slide 16)",
+    "You Do (slide 22)",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "bead_string",
+   "item": "Bead string or rekenrek",
+   "amount": "1 string per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "bead strip card with a paper clip marker",
+   "used_in": "lesson",
+   "example": "Use a real bead string of 50 in color blocks of 10.",
+   "sources": [
+    "I Do (slide 7)"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/k-count-in-10s/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/k-count-in-10s/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/k-count-in-10s/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "hundred",
+   "name": "100 square / 120 chart"
+  },
+  {
+   "id": "rod",
+   "name": "Ten rods (base-10)"
+  }
+ ],
+ "support_line": "Ten frames, bags of 10 counters and a 0 to 50 track on the tables.",
+ "problems_scanned": 32
+}

@@ -1,0 +1,135 @@
+{
+ "slug": "g5-measure-and-classify-angles",
+ "title": "Measure and classify angles",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "straws",
+  "angle_tools",
+  "pv_counters",
+  "cubes",
+  "paper_to_fold"
+ ],
+ "materials": [
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Make the angle with 2 straws or 2 strips joined at the vertex.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 9)",
+    "We Do (slide 13)",
+    "1 · ★",
+    "3 · ★",
+    "5 · ★★★",
+    "Exit 1",
+    "You Do (slide 18)"
+   ]
+  },
+  {
+   "id": "angle_tools",
+   "item": "Right-angle checker or protractor",
+   "amount": "1 tool per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hold a paper right angle (a folded corner) in the vertex.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "1 · ★",
+    "2 · ★",
+    "... 8 more"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Count 3 bags of 1,000 cubes (or 3 thousand counters on a chart).",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "50 cubes per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Count 3 bags of 1,000 cubes (or 3 thousand counters on a chart).",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fold a paper circle in half, then in half again: a square corner.",
+   "sources": [
+    "Check 5"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-measure-and-classify-angles/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-measure-and-classify-angles/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "protractor",
+   "name": "Protractor"
+  },
+  {
+   "id": "angle",
+   "name": "Angle maker"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "Protractors, a paper right angle, the angle tool, angle cards to sort.",
+ "problems_scanned": 36
+}
