@@ -488,12 +488,8 @@
     if (!items.length && h) items = own(h.host, '.gblk.k-acc .gbl').filter(g => (k === 'ell') === !/tier|sped/i.test(txt(g.querySelector('.gsub')))).map(g => { const c = g.cloneNode(true); c.querySelectorAll('.gsub').forEach(x => x.remove()); return c.innerHTML; });
     return items.map(x => x.replace(/^\s*<b>Tier 2-3 access:<\/b>\s*/, '').trim()).filter(Boolean);
   }
-  // the element that gave the Class echo card its sentence (the first ELL line of the problem)
-  function ssSrc(h) {
-    if (!h) return null;
-    return h.host.querySelector('.gsi-ell .gsit') || own(h.host, '.gblk.k-acc .gbl').find(g => !/tier|sped/i.test(txt(g.querySelector('.gsub')))) || null;
-  }
-  let ssShown = '';                     // the Students say sentence shown in the card (its ELL line then leaves the ELL access section)
+  let ssShown = '';                     // the Class echo sentence shown in the card (M5: the ELL access section keeps the note's own
+                                        // ELL line, so the two parts still hold all the Guide D wording; before M5 the Supports line left)
   // Best tools in More help (switched off): the same buttons, each tap is the top row's button
   function bestCopy(body) {
     const t = bestTop(); if (!t) return false;
@@ -551,7 +547,7 @@
       (L.ok2 ? `<p class="g3ok g3ok2"><span class="g3i" aria-label="right">✓</span>${frHtml(L.ok2)}</p>` : '') +
       (L.no ? `<p class="g3no"><span class="g3i" aria-label="mistake">✗</span>${frHtml(L.no)}</p>` : '') + '</div>';
     // Students say (Tim, 11 Dec): in the PDF view the problem's ELL sentence sits here (on slides it is the strip,
-    // stems.js), numbers bold blue; its answers stay blanks until Show answer. Its ELL line then leaves ELL access.
+    // stems.js), numbers bold blue; its answers stay blanks until Show answer.
     ssShown = '';
     const SS = window.AwsajStems;
     // Class echo (Tim, 11 Dec): it is on the slide (strip) or over the PDF (banner) by default; turned off in Settings,
@@ -568,8 +564,6 @@
 
     // what each section holds; the rest of the note is hidden (everything of it is in a section)
     const C = collect(gb, h), best = bestNames(), top = bestTop();
-    // Class echo card on (the strip is off): its ELL line leaves the ELL access section (the rest of the section stays)
-    if (ssShown) { const src = ssSrc(h); if (src) C.ell = C.ell.map(it => Object.assign({}, it, { els: it.els.filter(e => e !== src) })).filter(it => it.els.length); }
     const head = (cls, name) => { const d = document.createElement('div'); d.className = 'g3own g3ph ' + cls;
       d.innerHTML = `<span class="g3pn" role="heading" aria-level="3">${name}</span><small>Always open</small>`; return d; };
     const gHead = head('g3ph-guide', 'Guide');
@@ -589,7 +583,7 @@
     const up = document.createElement('div'); up.className = 'g3own g3up';
     const has = {};
     const gs = groups();
-    if (C.ell.length || C.tier2.length || (ssShown && gs.includes('ell'))) {   // the ELL line moved into the Class echo card: Your groups stays
+    if (C.ell.length || C.tier2.length || (ssShown && gs.includes('ell'))) {   // a Class echo card (an ELL sentence) keeps Your groups on view
       const names = gs.map(g => GROUPS.find(G => G[0] === g)[1]);
       let gh = `<div class="g3grp">Your groups: <b>${esc(names.join(' · '))}</b> <button type="button" class="g3chg" aria-expanded="${groupPick}">(change)</button></div>`;
       if (groupPick) gh += '<div class="g3gpick" role="group" aria-label="Your groups">' + GROUPS.map(G => `<label class="g3mi"><input type="checkbox" data-grp="${G[0]}"${gs.includes(G[0]) ? ' checked' : ''}><span><b>${G[2]}</b></span></label>`).join('') +
