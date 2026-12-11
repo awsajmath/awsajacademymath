@@ -2234,6 +2234,7 @@
     const fair = t => { const c = {}; return t.every(x => (c[x] = (c[x] || 0) + 1) <= count[x]); };
     tries.sort((a, b) => fair(b) - fair(a));
     const strCombos = [[]]; strs.forEach(k => { const a = SWAP.find(p => p.includes(v0[k])); const n = strCombos.length; for (let i = 0; i < n; i++) a.forEach(x => strCombos.push(strCombos[i].concat(x))); });
+    let loose = null;
     for (const sc of strCombos.filter(c => c.length === strs.length)) for (const t of tries) {
       const v = JSON.parse(JSON.stringify(v0));
       leaves.forEach((lf, i) => { if (lf.length === 1) v[lf[0]] = t[i]; else v[lf[0]][lf[1]] = t[i]; });
@@ -2243,9 +2244,12 @@
       const shown = clean((p.prompt || '') + ' ' + String(p.frame || '').replace(/\[\]/g, ' □ ') + ' ' + (p.focus || ''));
       if (nums(shown).filter(x => x < 1e7).sort((a, b) => a - b).join(',') !== tkey) continue;
       if (sig(shown).join('') !== tsig) continue;
-      return { answer: String(p.answer == null ? '' : p.answer), steps: p.steps.map(s => ({ text: s.text, change: s.change || '', say: s.say || '', ask: s.ask || '', look: s.look || s.look_for || null })) };   // runs in the worker: stepOf is not there
+      const r = { answer: String(p.answer == null ? '' : p.answer), steps: p.steps.map(s => ({ text: s.text, change: s.change || '', say: s.say || '', ask: s.ask || '', look: s.look || s.look_for || null })) };   // runs in the worker: stepOf is not there
+      // the slide's numbers in the slide's order first: 7 + □ = 10 is not 10 + □ = 7 (its answer would be −3)
+      if (nums(shown).filter(x => x < 1e7).join(',') === target.join(',')) return r;
+      if (!loose) loose = r;
     }
-    return null;
+    return loose;
   }
   const ENGINE_FILES = ['pictures/objects.js', 'regen.js', 'banks/banks.js', 'types/truefalse.js', 'types/tiny.js', 'types/match.js', 'types/sort.js', 'types/estimate.js', 'types/story.js', 'strands/addsub.js', 'strands/multdiv.js', 'strands/fractions.js'];
   let workerURL = null;

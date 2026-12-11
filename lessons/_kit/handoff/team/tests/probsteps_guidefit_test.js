@@ -28,7 +28,7 @@ const LESSONS = process.argv.length > 3 ? process.argv.slice(3) : ['g1-add-and-s
   'g4-multiply-a-mixed-number-by-an-integer', 'g3-what-is-area', 'g1-order-objects-and-numbers', 'g5-form-ordered-pairs-from-corresponding-terms',
   'g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10', 'g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern',
   'g1-add-to-the-next-10', 'g2-use-arrays', 'g2-what-is-perimeter', 'g4-percentages-as-fractions',
-  'g4-area-of-compound-shapes', 'g3-compare-areas', 'g5-form-expressions', 'k-1-more-1-less'];
+  'g4-area-of-compound-shapes', 'g3-compare-areas', 'g5-form-expressions', 'g4-equivalent-fractions-and-decimals-hundredths', 'k-1-more-1-less'];
 // problems whose guide steps do not fit the card (Tim's check of 10 random gains, 10 Dec), with why
 const MISFIT = { 'g1-add-to-the-next-10': { 'youdo-0': 'picture' }, 'g2-use-arrays': { 'youdo-4': 'picture' }, 'g2-what-is-perimeter': { 'youdo-5': 'answer' },
   'g4-percentages-as-fractions': { 'ido-1': 'picture' } };
@@ -155,9 +155,13 @@ const LAST = () => {
     for (const [q, want] of Object.entries(MISFIT[slug] || {})) { await runOf(q);
       const w = await p.evaluate(q => window.AwsajSteps.unfitWhy()[q], q); ok(w === want, `${slug} ${q}: the guide steps do not fit (${want}): ${w}`); }
     // the split (Tim, 11 Dec)
-    if (slug === 'g1-add-to-the-next-10') { await p.waitForFunction(() => window.AwsajSteps.pruned, null, { timeout: 30000 }).catch(() => { });
-      const r = await p.evaluate(() => ({ h: window.AwsajSteps.hidden(), btn: !!(window.AwsajSteps._item('exit-0').cl || document).querySelector && !!window.AwsajSteps._item('exit-0').cl.querySelector('[data-pm="steps"]') }));
-      ok(r.h['exit-0'] && !r.btn, `${slug} exit-0: the engine's answer −3 for 67 + □ = 70 is not the card's: no Steps, no button (${JSON.stringify(r)})`); }
+    if (slug === 'g1-add-to-the-next-10') {
+      // 67 + □ = 70 is read in the slide's order (once read as 70 + □ = 67, the engine's answer was −3): Steps for 3
+      const r = await p.evaluate(async () => { const S = window.AwsajSteps; await S._resolve('exit-0'); const d = S._item('exit-0').data; return { h: S.hidden()['exit-0'] || '', a: d ? d.src.answer : null }; });
+      ok(!r.h && r.a === '3', `${slug} exit-0: 67 + □ = 70 gets the engine's Steps for 3, not −3 (${JSON.stringify(r)})`); }
+    if (slug === 'g4-equivalent-fractions-and-decimals-hundredths') { await p.waitForFunction(() => window.AwsajSteps.pruned, null, { timeout: 30000 }).catch(() => { });
+      const r = await p.evaluate(() => ({ h: window.AwsajSteps.hidden(), btn: !!window.AwsajSteps._item('pre-1').cl.querySelector('[data-pm="steps"]') }));
+      ok(r.h['pre-1'] && !r.btn, `${slug} pre-1: the engine's answer 10 for 1 whole = □ hundredths is not the card's 100: no Steps, no button (${JSON.stringify(r)})`); }
     if (slug === 'g4-area-of-compound-shapes') { const r = await runOf('ido-0'); const pic = await p.evaluate(async () => { await window.AwsajSteps.open('ido-0'); const v = document.querySelector('.ps-vis'); const o = { vis: v && v.dataset.vis, own: !!(v && v.querySelector('.ps-ownpic')) }; window.AwsajSteps.close(); return o; });
       ok(r && pic.vis === 'words' && pic.own, `${slug} ido-0: steps in words beside the card's own shape, no number line (${JSON.stringify(pic)})`); }
     if (slug === 'g3-compare-areas') { const r = await runOf('youdo-5'); const L = r && r.st.steps.slice(-1)[0];
