@@ -2366,7 +2366,16 @@
       const other = /\b(ten[- ]?frames?|bar model|the bar|top bar|clock|o'clock|minutes?|angles?|degrees?|tally|domino(es)?|charts?|graphs?|pictograms?|triangles?)\b|°/i.test(src.steps.map(x => x.text + ' ' + (x.change || '')).join(' ') + ' ' + src.prompt);
       const lands = keyN.length && keyN.every(n => land.some(x => x != null && near(x, n)));
       const own = cardPicHTML(it);   // only when the card has its own picture to show instead (never a blank side)
-      if (own && (other || (keyN.length && !lands))) { model = { kind: 'words', ans: ansCore(src.answer), html: own }; S.words[it.q] = S.words[it.q] || 'not a number line'; }
+      // a number line only where the lesson's method is one (quality check round 3, 11 Dec: 20 of 40 runs drew a line for a
+      // bar, column, part-whole, fraction or shape method): counting on or back, jumps, make 10, 1 more or less
+      const allT = src.steps.map(x => x.text + ' ' + (x.change || '')).join(' ') + ' ' + src.prompt, slug = String((window.LESSON || {}).slug || location.pathname);
+      const lineWay = /number ?line|\bjump|\bhop|count(?:s|ing)? (?:on|back|up|in \d|by \d)|skip[- ]count|make (?:a )?(?:10|ten)\b|next (?:10|ten|hundred|100)|bridg|\b\d+ (?:more|less) than\b|\b(?:more|less) than \d/i.test(allT)
+        || /number-line|counting|count-|1-more|1-less|more-and-less|more-or-less|across-a?-?10|making-10|make-10|add-10s|subtract-10s/.test(slug)
+        // equal jumps for repeated addition (4 + 4 + 4) unless the steps work with groups
+        || (model.parts.every(p => !p || p.vis !== 'hops' || p.groups || p.skip) && !/\bgroups?\b/i.test(allT));
+      const notLine = /\b(line up|columns?|place value|exchange|build \d|base[- ]?(?:10|ten)|rods?|bar model|compare bar|equal groups bar|part[- ]whole|the whole is|perimeter|area|sides?|pattern|step \d)\b/i.test(allT)
+        || (/\d\s*[⁄\/]\s*\d/.test(src.prompt + ' ' + (src.answer || '')) && !/number-line/.test(slug));
+      if (other || (keyN.length && !lands) || notLine || !lineWay) { model = { kind: 'words', ans: ansCore(src.answer), html: own || '' }; S.words[it.q] = S.words[it.q] || 'not a number line'; }
     } } catch (e) { }
     // draw what the words say (quality check, 11 Dec): "Count on 9, 10, 11, 12" is four jumps of 1, not one +4; "Get to
     // 10" breaks a jump across the ten at 10 (8 + 7: +2 to 10, then +5)
@@ -2404,7 +2413,10 @@
         // one clear last sentence (quality check, 11 Dec: "Write 17. So 8 − 1 = 7, 18 − 1 = 17. 7. 17."): a bare "Write 17."
         // gives way to the So sentence, and the key's echo goes when the So sentence holds every number of it
         const sn = nums(so), has = t => nums(t).every(x => sn.some(y => near(x, y))), bare = /^(write|circle)\s+[\d,.\s]+\.?$/i.test(String(L.text || '').trim()) && has(L.text);
-        L.text = bare ? so : (L.text ? L.text.replace(/\s*$/, '') + ' ' : '') + so; if (L.say) L.say = bare ? so : L.say.replace(/\s*$/, '') + ' ' + so; L.so = so;
+        // "Count back 1: 2. So 1 less than 3 is 2." / "46. So 40 + 6 = 46.": the bare answer before the So sentence goes (round 3)
+        if (!bare && L.text) { const t0 = L.text; L.text = L.text.replace(/:\s*([\d,.]+(?:\s*[⁄\/]\s*\d+)?)\s*\.?\s*$/, (m, v) => has(v) ? '.' : m).replace(/(^|[.!?]\s+)([\d,.]+)\.\s*$/, (m, pre, v) => has(v) ? pre : m).trim();
+          if (!L.text) L.text = ''; else if (L.text !== t0 && !/[.!?]$/.test(L.text)) L.text += '.'; }
+        L.text = bare || !L.text ? so : L.text.replace(/\s*$/, '') + ' ' + so; if (L.say) L.say = bare ? so : L.say.replace(/\s*$/, '') + ' ' + so; L.so = so;
         const aT = ansShow(src.answer); if (aT && L.change && L.change.includes(aT) && nums(aT).length && has(aT) && !/\b(true|false|yes|no)\b/i.test(aT)) L.change = L.change.replace(' · ' + aT, '').replace(aT, '').trim(); } } catch (e) { }
     // an improper fraction or mixed number answer: the last step shows it both ways (15/4 = 3 3/4; Tim, 10 Dec), after the
     // picture and the plan are made (they do not change)
@@ -2483,7 +2495,7 @@
       if (mk && p.hops.some(h => near(h.to, +mk[1]))) return W('the ' + mk[1] + ' we made');   // only a 10 the line shows (quality check, 11 Dec)
       if (p.blank) return W('the jump we found');
       if (p.hops.length > 1 && p.hops.every(h => h.size && h.size === p.hops[0].size && h.size > 1)) return W('one jump of ' + fmt(p.hops[0].size));
-      if (p.op === '+' && p.eq && p.eq.a !== p.eq.b && Math.min(p.eq.a, p.eq.b) > 2 && p.start === Math.max(p.eq.a, p.eq.b)) return W('the larger number');
+      if (p.op === '+' && p.eq && p.eq.a !== p.eq.b && Math.min(p.eq.a, p.eq.b) > 2 && p.start === Math.max(p.eq.a, p.eq.b) && /\b(larger|bigger|greater) number\b/i.test(all)) return W('the larger number');
       // a Why that fits the jumps (quality check, 11 Dec: "where we started" fit no problem); Tim, 6 Dec: every run ends with one
       return p.hops.length === 1 ? W('the jump of ' + fmt(Math.abs(p.hops[0].size || (p.hops[0].to - p.hops[0].from)))) : W('where we landed');
     }
@@ -2552,6 +2564,8 @@
     if (bx && /=|\bis\b/.test(bx) && /\d/.test(bx) && wds === 0 && (bx.match(/□/g) || []).length === vals.length && vals.every(Boolean)) { let i = 0; const f = bx.replace(/□/g, () => vals[i++]).replace(/[.]$/, '').replace(/(=\s*[\d,.]+(?:\s*[a-zA-Z]+)?)\s+(?=\d)(?![\d]*\s*\u2044)/g, '$1, ').replace(/(\d)\s+(?=\d+(?!\d*\s*[\u2044\/])\s*[+−\-×÷=])/g, '$1, ').trim(); if (/[+−\-×÷]\s*=|=\s*$/.test(f)) return ''; return lt.replace(/\s/g, '').includes(f.replace(/\s/g, '')) ? '' : 'So ' + f + '.'; }
     if (vals.length > 1 || /[A-Za-z]{3,}/.test(v)) return boxSo(box, vals, imp, lt);
     const Q = q || imp; let m;
+    // "How much longer is the pencil than the crayon?" gives "So the pencil is 5 cm longer than the crayon." (round 3)
+    if ((m = /^how (?:much|many \w+) (longer|shorter|taller|heavier|lighter|more|less|fewer|older|younger|further|farther|wider)\s+(?:is|are|was|were)\s+(.+?)(\s+than\s+.+?)?\?$/i.exec(Q))) return `So ${m[2]} ${/^(is|are)$/i.test(m[2]) ? '' : /s$/.test(m[2].split(' ').pop()) && !/ss$/.test(m[2]) ? 'are' : 'is'} ${vu} ${m[1].toLowerCase()}${m[3] || ''}.`.replace(/\s+/g, ' ');
     if ((m = /how (?:many|much)\s+([a-z]+)\s+(are there|is there|were there|was there)\s*(.*?)[?.]$/i.exec(Q))) return `So there ${m[2].split(' ')[0].toLowerCase()} ${v} ${m[1]}${m[3] ? ' ' + m[3] : ''}.`;
     if ((m = /how (?:many|much)\s+([a-z]+(?: [a-z]+)?)\s+(do|does|did)\s+(.+)\s+([a-z]+)\s*[?.]$/i.exec(Q))) { const d = m[2].toLowerCase(), w = m[4].toLowerCase(), vb = d === 'does' ? (w === 'have' ? 'has' : w.replace(/(s|sh|ch|x)$/, '$1e') + 's') : w; return `So ${m[3]} ${vb} ${v} ${m[1]}.`; }
     if ((m = /how (?:many|much)\s+(.+?)[?.]$/i.exec(Q)) && m[1].split(' ').length <= 3 && !/\b(are|is|were|was|have|has|had|do|does|did|can|will|make|makes|chose|like|likes|left|in|on|of|to|from|than)\b|ed\b/i.test(m[1])) return `So there ${/^(much)/i.test(Q.replace(/^.*?how /i, '')) ? 'is' : 'are'} ${v} ${m[1]}.`;
@@ -2567,6 +2581,8 @@
     if ((m = /^what time does (the clock|the watch|it) show\?$/i.exec(Q))) return `So ${m[1].toLowerCase()} shows ${vu}.`;
     // "What fraction drink juice?" gives "So 7/28 drink juice." (S16: never "So: what fraction drink juice? 7/28.")
     if ((m = /^what (?:fraction|part|decimal|percent(?:age)?)\s+(of [^?]+?\s+)?((?:is|are|was|were|drinks?|likes?|chose|choose|has|have|ate|eat|eats|walks?|plays?|got|gets?|did|do|does|took|takes?|reads?|uses?|went|go|goes)\b[^?]*)\?$/i.exec(Q))) return `So ${vu} ${m[1] || ''}${m[2]}.`;
+    // never "So: where do you end? 3." (round 3): a last step that already says the answer needs no echo of the question
+    if (q && /^(what|which|who|when|where|how)\b/i.test(q) && nums(v).length && nums(v).every(x => nums(lt).some(y => near(x, y)))) return '';
     if (q && /^(what|which|who|when|where|how)\b/i.test(q) && q.split(' ').length <= 10) return `So: ${lowF(q)} ${vu}.`;
     return boxSo(box, vals, imp, lt);
   }
@@ -2916,7 +2932,7 @@
     const all = st.view === 'all';
     box.querySelector('.ps-notes').innerHTML = (data.src.goal ? `<li class="ps-goal">${stackFr(esc(data.src.goal))}</li>` : '') + data.src.steps.slice(0, all ? M : k + 1).map((s, i) => {
       const last = i === M - 1;
-      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}${last && i === k ? whyH : ''}</span>${s.change ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
+      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}${last && i === k ? whyH : ''}</span>${s.change && (/[=+−×÷<>→]/.test(s.change) || /^[A-Z]/.test(s.change.trim())) ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
     }).join('');
     box.querySelectorAll('.ps-tab').forEach(t => { const p = +t.dataset.p; t.classList.toggle('ps-on', p === part); t.classList.toggle('ps-done', p < part); t.setAttribute('aria-selected', String(p === part)); });
     box.querySelector('.ps-of').textContent = `${pl.parts.length > 1 ? `Part ${Math.min(part + 1, pl.parts.length)} of ${pl.parts.length} · ` : ''}Step ${k + 1} of ${M}`;
@@ -2960,6 +2976,7 @@
       // never one letter, never over a fragment ("COUNT / 7.", "SAME / circle Yes"; quality check, 11 Dec)
       const rest = (n.nodeValue.slice(i + 1) + [...(function* () { let m; while ((m = tw.nextNode())) yield m.nodeValue; })()].join('')).trim();
       if (t.length < 3 || !(rest.split(/\s+/).filter(x => /[A-Za-z0-9]/.test(x)).length >= 3 || /[=+−×÷<>]/.test(rest))) return;
+      if (/^[\d,.\s⁄\/]+\.?$/.test(rest.split(/(?<=[.!?])\s+/)[0]) || /^[a-z]/.test(rest)) return;   // never over a bare number ("23.") or a lowercase fragment (round 3)
       n.nodeValue = n.nodeValue.slice(i + 1).replace(/^\s+/, '');
       w.insertAdjacentHTML('afterbegin', `<span class="ps-st">${esc(t)}</span>`); return; }
   }

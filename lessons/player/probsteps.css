@@ -246,7 +246,7 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new .ps-prev:empty{display:none}
 .ps-layer.ps-new .ps-prev li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ps-layer.ps-new .ps-pn{display:inline-flex;align-items:center;justify-content:center;width:1.3em;height:1.3em;border-radius:50%;border:2px solid #A9B3C1;font-size:.8em;font-weight:800}
-.ps-layer.ps-new .ps-st{display:block;color:#1565C0;font-size:.6em;font-weight:800;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.15em}
+.ps-layer.ps-new .ps-st{display:block;color:#1565C0;font-size:.7em;font-weight:800;margin-bottom:.15em}
 .ps-layer.ps-new:not(.ps-all) .ps-big .ps-note{border-left-width:.25em;border-radius:.4em;padding:.45em .7em}
 .ps-layer.ps-new:not(.ps-all) .ps-stepnav .ps-next{justify-self:start;width:auto;border-radius:999px;padding:0 .9em 0 1.1em;gap:.3em;font:800 calc(var(--psf) * .75) Lexend,Andika,sans-serif}
 .ps-layer.ps-new .ps-arr.ps-next .lu{width:1.1em;height:1.1em}
