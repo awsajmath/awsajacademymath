@@ -2777,7 +2777,7 @@
     // "What fraction drink juice?" gives "So 7/28 drink juice." (S16: never "So: what fraction drink juice? 7/28.")
     if ((m = /^what (?:fraction|part|decimal|percent(?:age)?)\s+(of [^?]+?\s+)?((?:is|are|was|were|drinks?|likes?|chose|choose|has|have|ate|eat|eats|walks?|plays?|got|gets?|did|do|does|took|takes?|reads?|uses?|went|go|goes)\b[^?]*)\?$/i.exec(Q))) return `So ${vu} ${m[1] || ''}${m[2]}.`;
     // never "So: where do you end? 3." (round 3): a last step that already says the answer needs no echo of the question
-    if (q && /^(what|which|who|when|where|how)\b/i.test(q) && nums(v).length && nums(v).every(x => nums(lt).some(y => near(x, y)))) return '';
+    if (q && /^(what|which|who|when|where|how)\b/i.test(q) && nums(v).length && nums(v).every(x => nums(L.text || '').some(y => near(x, y)))) return '';   // the words shown, not the key's echo (which may not show)
     if (q && /^(what|which|who|when|where|how)\b/i.test(q) && q.split(' ').length <= 10) return `So: ${lowF(q)} ${vu}.`;
     return boxSo(box, vals, imp, lt);
   }
@@ -3127,7 +3127,7 @@
     const all = st.view === 'all';
     box.querySelector('.ps-notes').innerHTML = (data.src.goal ? `<li class="ps-goal">${stackFr(esc(data.src.goal))}</li>` : '') + data.src.steps.slice(0, all ? M : k + 1).map((s, i) => {
       const last = i === M - 1;
-      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}${last && i === k ? whyH : ''}</span>${s.change && (/[=+−×÷<>→]/.test(s.change) || /^[A-Z]/.test(s.change.trim())) ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
+      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}${last && i === k ? whyH : ''}</span>${s.change && (last || /[=+−×÷<>→]/.test(s.change) || /^[A-Z]/.test(s.change.trim())) ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
     }).join('');
     box.querySelectorAll('.ps-tab').forEach(t => { const p = +t.dataset.p; t.classList.toggle('ps-on', p === part); t.classList.toggle('ps-done', p < part); t.setAttribute('aria-selected', String(p === part)); });
     box.querySelector('.ps-of').textContent = `${pl.parts.length > 1 ? `Part ${Math.min(part + 1, pl.parts.length)} of ${pl.parts.length} · ` : ''}Step ${k + 1} of ${M}`;
