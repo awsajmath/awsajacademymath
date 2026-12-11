@@ -7,7 +7,7 @@
   {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What number is 5 hundreds and 2 tens?", "look_for": {"right": "5: 3 · 6: 4 · 7: 520", "mistake": "Writes 52 for 7: forgets the 0 in the ones place."}},
   {"n": 6, "say": "To add or subtract 100s, change only the hundreds digit.", "ask": "What is 4 hundreds plus 2 hundreds?", "look_for": {"right": "6 hundreds", "mistake": "Says 6 tens: names the wrong place for the 6."}},
   {"n": 7, "say": "4 hundreds plus 2 hundreds is 6 hundreds.", "ask": "What is 434 + 200?", "look_for": {"right": "634", "mistake": "Writes 454: adds 2 tens, not 2 hundreds."}},
-  {"n": 8, "say": "6 hundreds minus 4 hundreds is 2 hundreds.", "ask": "What is 634 − 400?", "look_for": {"right": "234", "mistake": "Writes 630: takes away 4 ones, not 4 hundreds."}},
+  {"n": 8, "say": "6 hundreds take away 4 hundreds is 2 hundreds.", "ask": "What is 634 − 400?", "look_for": {"right": "234", "mistake": "Writes 630: takes away 4 ones, not 4 hundreds."}},
   {"n": 9, "say": "Split 523 into 500 and 23, then add 200 to the 500.", "ask": "What is 523 + 200?", "look_for": {"right": "700 · 723", "mistake": "Adding 200 to the tens: 543."}},
   {"n": 10, "say": "Take 3 hundreds away from 412.", "ask": "What is 412 − 300?", "look_for": {"right": "112", "mistake": "Writes 712: adds 300 to 412, not takes it away."}},
   {"n": 11, "say": "Only the hundreds digit changes when we take 400.", "ask": "What is 547 − 400?", "look_for": {"right": "False · 147", "mistake": "Circles True: takes away 4 tens, not 4 hundreds."}},

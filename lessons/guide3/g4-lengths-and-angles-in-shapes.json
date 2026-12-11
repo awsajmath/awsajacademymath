@@ -120,38 +120,38 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The whole angle is a right angle, so take 60° away from 90°.",
+   "ask": "What is angle a?",
    "look_for": {
     "right": "30",
-    "mistake": "Guesses from how the shape looks, not from facts."
+    "mistake": "Writes 120: takes 60 away from 180, not from 90."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Opposite sides of a rectangle are the same length.",
+   "ask": "What are the lengths a and b?",
    "look_for": {
     "right": "12; 5",
-    "mistake": "Guesses from how the shape looks, not from facts."
+    "mistake": "Measures the picture with a ruler: the picture is not to scale."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Use the long sides: a is 10 − 6 and b is 7 − 3.",
+   "ask": "What are the lengths a and b?",
    "look_for": {
     "right": "4; 4",
-    "mistake": "Guesses from how the shape looks, not from facts."
+    "mistake": "Writes 16 and 10: adds the two sides instead of subtracting."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count only the sides on the outside of the shape.",
+   "ask": "How many 6 cm sides go around the outside?",
    "look_for": {
-    "right": "30",
-    "mistake": "Guesses from how the shape looks, not from facts."
+    "right": "5 × 6 = 30 cm",
+    "mistake": "Writes 42: counts all 7 sides, but the shared side is inside the shape."
    }
   },
   {

@@ -255,11 +255,11 @@
   },
   {
    "n": 29,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "The 5 in 5,280 is worth 5,000, so look for a 5 worth 500.",
+   "ask": "What is the 5 worth in each number?",
    "look_for": {
     "right": "3,507 (its 5 is 500, one tenth of 5,000)",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles 1,452: its 5 is 50, one hundredth of 5,000."
    }
   },
   {

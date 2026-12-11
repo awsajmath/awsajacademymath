@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "50% is half and 25% is a quarter.",
+   "say": "50% is half and 25% is a fourth.",
    "ask": "How many chose apple and banana?",
    "look_for": {
     "right": "20; 10 (orange is also 10)",
@@ -183,10 +183,10 @@
   },
   {
    "n": 21,
-   "say": "25% is a quarter.",
+   "say": "25% is a fourth.",
    "ask": "Is Tiny right?",
    "look_for": {
-    "right": "False. 25% is a quarter of the total: 120 ÷ 4 = 30 people.",
+    "right": "False. 25% is a fourth of the total: 120 ÷ 4 = 30 people.",
     "mistake": "Agreeing that 25% means 25 people."
    }
   }

@@ -21,7 +21,7 @@
   {"n": 19, "say": "Mark your own work with a colored pen.", "ask": "How much money does Sara have?", "look_for": {"right": "1: QR 6 · 2: QR 12 · 3: A and C · 4: QR 16 and 15 dh · 5: QR 61 and 25 dh · 6: Sara (QR 6). Omar has QR 4 and 50 dh.", "mistake": "Says Omar has more because he has more notes and coins."}},
   {"n": 20, "say": "Show me what you learned today on your own.", "ask": "What do 50 dh and 2 coins of 25 dh make?", "look_for": {"right": "QR 13", "mistake": "Writes QR 15, counting each coin as QR 1."}},
   {"n": 21, "say": "Count the coins in 25s, then add the note.", "ask": "What is 25 + 25 + 25 + 25?", "look_for": {"right": "False. 4 coins of 25 dh make 100 dh, that is QR 1. QR 11.", "mistake": "Agrees with Tiny, counting each coin as QR 1."}},
-  {"n": 22, "say": "Add the ones first, then the tens.", "ask": "What is QR 36 + QR 27?", "look_for": {"right": "QR 63", "mistake": "Writes QR 53, forgetting to swap 10 ones for a ten."}},
+  {"n": 22, "say": "Add the ones first, then the tens.", "ask": "What is QR 36 + QR 27?", "look_for": {"right": "QR 63", "mistake": "Writes QR 53, forgetting to exchange 10 ones for a ten."}},
   {"n": 23, "say": "Count first, then add QR 5.", "ask": "What do 2 coins of 50 dh make?", "look_for": {"right": "QR 16 (QR 10 + QR 1 = QR 11, then QR 11 + QR 5)", "mistake": "Writes QR 17, counting each coin as QR 1."}},
   {"n": 24, "say": "Count the notes first, then the coins.", "ask": "What do 2 coins of 50 dh make?", "look_for": {"right": "QR 21 and 25 dh", "mistake": "Writes QR 20 and 125 dh, not making QR 1 with the coins."}}
  ]}

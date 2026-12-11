@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Compare each sector with half and a quarter.",
+   "say": "Compare each sector with half and a fourth.",
    "ask": "Did more than half choose football?",
    "look_for": {
     "right": "1. More. 2. Less.",
@@ -114,7 +114,7 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "Which fruit did the most children choose?",
    "look_for": {
-    "right": "1: a) banana · 2: 2/8 = 1/4 · 3: less than a quarter ( 1/8 ) · 4: 360 · 5: School A 10, School B 20. No: the totals are different, so 1/4 is a different number.",
+    "right": "1: a) banana · 2: 2/8 = 1/4 · 3: less than a fourth ( 1/8 ) · 4: 360 · 5: School A 10, School B 20. No: the totals are different, so 1/4 is a different number.",
     "mistake": "Choosing the smallest sector."
    }
   },
@@ -123,7 +123,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What fraction chose grapes?",
    "look_for": {
-    "right": "1: a) banana · 2: 2/8 = 1/4 · 3: less than a quarter ( 1/8 ) · 4: 360 · 5: School A 10, School B 20. No: the totals are different, so 1/4 is a different number.",
+    "right": "1: a) banana · 2: 2/8 = 1/4 · 3: less than a fourth ( 1/8 ) · 4: 360 · 5: School A 10, School B 20. No: the totals are different, so 1/4 is a different number.",
     "mistake": "Writes 2: counts the grape parts but does not write them out of 8 parts."
    }
   },

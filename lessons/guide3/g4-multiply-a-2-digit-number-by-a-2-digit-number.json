@@ -93,29 +93,29 @@
   },
   {
    "n": 11,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Use 8 × 7 = 56 to find 8 × 70, which is 10 times as big.",
+   "ask": "What is 23 × 30?",
    "look_for": {
-    "right": "56",
-    "mistake": "Writes 225 for 45 × 32: forgets the 0 placeholder."
+    "right": "56 · 560 · 69 · 690",
+    "mistake": "Writes 69 for 23 × 30: forgets to multiply by 10."
    }
   },
   {
    "n": 12,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Multiply 45 by 2, then by 30, then add the two rows.",
+   "ask": "What is 45 × 32?",
    "look_for": {
     "right": "90 + 1,350 = 1,440",
-    "mistake": "Writes 225 for 45 × 32: forgets the 0 placeholder."
+    "mistake": "Writes 225: forgets the 0 placeholder and adds 90 + 135."
    }
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "28 buses with 52 students on each means 52 × 28.",
+   "ask": "How many students can go on the trip?",
    "look_for": {
     "right": "1,456 students",
-    "mistake": "Writes 225 for 45 × 32: forgets the 0 placeholder."
+    "mistake": "Writes 80: adds 52 + 28 instead of multiplying."
    }
   },
   {

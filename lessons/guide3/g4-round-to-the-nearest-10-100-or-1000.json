@@ -255,11 +255,11 @@
   },
   {
    "n": 29,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "8,500 is exactly halfway, so it rounds up to 9,000.",
+   "ask": "Which 2 thousands is 8,500 between?",
    "look_for": {
     "right": "c) 9,000",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles a) 8,000: thinks halfway rounds down."
    }
   }
  ]

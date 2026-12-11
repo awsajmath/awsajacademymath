@@ -120,29 +120,29 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Read the thousands group, then the ones group: there are 0 tens.",
+   "ask": "How many tens are in the ones group?",
    "look_for": {
     "right": "215,403",
-    "mistake": "Leaves out a 0 placeholder."
+    "mistake": "Writes 21,543: leaves out the 0 for the empty tens."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "There are no hundreds in the ones group, so write 0 there.",
+   "ask": "How many hundreds are in the ones group?",
    "look_for": {
     "right": "132,051",
-    "mistake": "Leaves out a 0 placeholder."
+    "mistake": "Writes 13,251: leaves out the 0 for the empty hundreds."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "There are no ones, so the last digit is 0.",
+   "ask": "How many ones are there?",
    "look_for": {
     "right": "241,320",
-    "mistake": "Leaves out a 0 placeholder."
+    "mistake": "Writes 24,132: leaves out the 0 in the ones place."
    }
   },
   {

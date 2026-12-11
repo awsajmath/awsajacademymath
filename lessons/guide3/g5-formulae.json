@@ -13,7 +13,7 @@
   {
    "n": 2,
    "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is 3 quarters of 12?",
+   "ask": "What is 3 fourths of 12?",
    "look_for": {
     "right": "1: 63 · 2: 6,500 · 3: 50° · 4: 9",
     "mistake": "Writes 3 for 4: finds 1/4 of 12 and stops, not taking 3 parts."

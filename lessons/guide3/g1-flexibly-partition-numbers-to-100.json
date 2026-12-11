@@ -1,9 +1,9 @@
 {"slug": "g1-flexibly-partition-numbers-to-100",
  "slides": [
-  {"n": 1, "say": "Today we split a 2-digit number into tens and ones in different ways.", "ask": "What is 35 as tens and ones?", "look_for": {"right": "3 tens and 5 ones. 30 + 5.", "mistake": "Says 5 tens and 3 ones, swapping."}},
+  {"n": 1, "say": "Today we split a 2-digit number into tens and ones in different ways.", "ask": "What is 35 as tens and ones?", "look_for": {"right": "3 tens and 5 ones. 30 + 5.", "mistake": "Says 5 tens and 3 ones, exchanging."}},
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is double 8?", "look_for": {"right": "1: 13 · 2: 16 · 3: 25 · 4: 9", "mistake": "Box 3: writes 52, swapping tens and ones."}},
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 6 + 7?", "look_for": {"right": "1: 13 · 2: 16 · 3: 25 · 4: 9", "mistake": "Box 4: says half past 10, reading the next hour."}},
-  {"n": 4, "say": "Show me what you already know about tens and ones.", "ask": "What goes with 40 to make 45?", "look_for": {"right": "5: 4 tens and 5 ones · 6: 5 · 7: 32", "mistake": "5: writes 5 tens and 4 ones, swapping."}},
+  {"n": 4, "say": "Show me what you already know about tens and ones.", "ask": "What goes with 40 to make 45?", "look_for": {"right": "5: 4 tens and 5 ones · 6: 5 · 7: 32", "mistake": "5: writes 5 tens and 4 ones, exchanging."}},
   {"n": 5, "say": "Tick each answer that matches.", "ask": "What is 3 tens and 2 ones?", "look_for": {"right": "5: 4 tens and 5 ones · 6: 5 · 7: 32", "mistake": "6: writes 50, adding 45 and 5."}},
   {"n": 6, "say": "Break 1 ten into 10 ones, and the number stays the same.", "ask": "What is 35 as 20 plus ones?", "look_for": {"right": "20 + 15. 2 tens and 15 ones is still 35.", "mistake": "Writes 20 + 5, forgetting the broken ten."}},
   {"n": 7, "say": "Count the tens and the ones.", "ask": "How many ones are in 35?", "look_for": {"right": "5", "mistake": "Writes 3, giving the tens."}},

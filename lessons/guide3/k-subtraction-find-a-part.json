@@ -1,11 +1,11 @@
 {"slug": "k-subtraction-find-a-part",
  "slides": [
-  {"n": 1, "say": "Today we use minus to find a part.", "ask": "What will we learn today?", "look_for": {"right": "I can write a subtraction to find a part.", "mistake": "Adds instead and says 6 − 2 = 8."}},
+  {"n": 1, "say": "Today we use take away to find a part.", "ask": "What will we learn today?", "look_for": {"right": "I can write a subtraction to find a part.", "mistake": "Adds instead and says 6 − 2 = 8."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "Which one is the triangle?", "look_for": {"right": "1: the triangle (2nd shape) · 2: the bottom pencil · 3: 11 · 4: 10", "mistake": "Circles the square: does not count the 3 sides."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the smaller number: 14 or 11?", "look_for": {"right": "1: the triangle (2nd shape) · 2: the bottom pencil · 3: 11 · 4: 10", "mistake": "Circles 14: picks the bigger number."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "What is the other part?", "look_for": {"right": "5: 2 · 6: 9 · 7: 3", "mistake": "Writes 10: adds 6 and 4."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "How many green cubes are there?", "look_for": {"right": "5: 2 · 6: 9 · 7: 3", "mistake": "Counts all the cubes, not just the green ones."}},
-  {"n": 6, "say": "Let's learn 3 words: minus, whole and part.", "ask": "What does “minus −” mean?", "look_for": {"right": "Minus − means take a part away.", "mistake": "Writes the part first, like 4 − 7."}},
+  {"n": 6, "say": "Let's learn 3 words: minus, whole and part.", "ask": "What does “minus −” mean?", "look_for": {"right": "Take away − means take a part away.", "mistake": "Writes the part first, like 4 − 7."}},
   {"n": 7, "say": "Let's find the balloons that are not red.", "ask": "How many are not red?", "look_for": {"right": "4. 6 − 2 = 4", "mistake": "Writes 8: adds 6 and 2."}},
   {"n": 8, "say": "Let's read a part-whole model and write the subtraction.", "ask": "What is 8 − 5?", "look_for": {"right": "3. 8 − 5 = 3", "mistake": "Writes 5 − 8: starts with a part, not the whole."}},
   {"n": 9, "say": "Let's find the tanks with no fish.", "ask": "How many do not have fish?", "look_for": {"right": "2. 5 − 3 = 2", "mistake": "Writes 3: copies the tanks with fish."}},

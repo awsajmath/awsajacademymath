@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "You can only multiply when all the sides are the same length.",
+   "ask": "Which shapes have all sides equal?",
    "look_for": {
     "right": "A, C, E and F (all sides equal: the square, hexagon, pentagon and rhombus)",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles B, the rectangle: its long and short sides are not equal."
    }
   },
   {

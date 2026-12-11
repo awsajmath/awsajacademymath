@@ -111,38 +111,38 @@
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "2 groups of 1 fifth make 2 fifths.",
+   "ask": "What is 2 × 1/5?",
    "look_for": {
     "right": "2/5",
-    "mistake": "Multiplies the denominator too."
+    "mistake": "Writes 2/10: multiplies the denominator by 2 too."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the shaded sevenths: each one is 1/7.",
+   "ask": "How many sevenths are shaded?",
    "look_for": {
     "right": "4/7",
-    "mistake": "Multiplies the denominator too."
+    "mistake": "Writes 3 × 1/7: counts the white parts, not the shaded ones."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the jumps of 1/4, then see how far past 1 you land.",
+   "ask": "How many fourths is that, and how many wholes?",
    "look_for": {
     "right": "6/4 = 1 2/4",
-    "mistake": "Multiplies the denominator too."
+    "mistake": "Writes 6/24: multiplies the denominator by 6 too."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "3 × 2 fifths is 6 fifths, and 5 fifths make 1 whole.",
+   "ask": "What is the product as a mixed number?",
    "look_for": {
     "right": "6/5 = 1 1/5",
-    "mistake": "Multiplies the denominator too."
+    "mistake": "Writes 6/15: multiplies the denominator by 3 too."
    }
   },
   {

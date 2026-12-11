@@ -120,29 +120,29 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count 3 groups of 2 sevenths on the bar.",
+   "ask": "How many sevenths are there in all?",
    "look_for": {
     "right": "6/7",
-    "mistake": "Writes 6/21 for 2/7 × 3: multiplies the denominator too."
+    "mistake": "Writes 6/21: multiplies the denominator by 3 too."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "3 × 5 eighths is 15 eighths, and 8 eighths make 1 whole.",
+   "ask": "How many wholes are in 15/8?",
    "look_for": {
     "right": "15/8 = 1 7/8",
-    "mistake": "Writes 6/21 for 2/7 × 3: multiplies the denominator too."
+    "mistake": "Writes 15/24: multiplies the denominator by 3 too."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Multiply the numerator only: the parts stay sevenths.",
+   "ask": "Are the parts still sevenths?",
    "look_for": {
     "right": "No. Tiny multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7.",
-    "mistake": "Writes 6/21 for 2/7 × 3: multiplies the denominator too."
+    "mistake": "Circles Yes: thinks you multiply the top and the bottom by 3."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Multiply the numerator by 3 and keep the fourths.",
+   "ask": "What is 3/4 × 3?",
    "look_for": {
     "right": "b) 9/4",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles a) 9/12: multiplies the denominator by 3 too."
    }
   },
   {

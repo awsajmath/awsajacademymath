@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "1 part is 5 and there are 6 parts, so multiply 5 × 6.",
+   "ask": "If 1/6 of a number is 5, what is the whole?",
    "look_for": {
     "right": "30",
-    "mistake": "Divides the part by the denominator instead of finding 1 part and multiplying."
+    "mistake": "Writes 11: adds 5 + 6 instead of multiplying."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find 1 part first with 45 ÷ 5, then multiply by 6.",
+   "ask": "What is the whole if 5/6 of it is 45?",
    "look_for": {
     "right": "b) 54 (45 ÷ 5 = 9, 9 × 6 = 54)",
-    "mistake": "Divides the part by the denominator instead of finding 1 part and multiplying."
+    "mistake": "Circles a) 9: stops at 1 part, but the whole is 6 parts."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find 1 part and the whole for A, then for B.",
+   "ask": "Which whole is greater, A or B?",
    "look_for": {
     "right": "A: 1 part 10, whole 40. B: 1 part 6, whole 36. A is greater.",
-    "mistake": "Divides the part by the denominator instead of finding 1 part and multiplying."
+    "mistake": "Picks B because 5/6 is bigger: misses that 30 in 5 parts makes smaller parts."
    }
   },
   {

@@ -15,7 +15,7 @@
    "say": "Do the 4 warm-up boxes on your own.",
    "ask": "What is a if a + 15 = 42?",
    "look_for": {
-    "right": "1: 56 · 2: 27 · 3: 3 quarters · 4: 36",
+    "right": "1: 56 · 2: 27 · 3: 3 fourths · 4: 36",
     "mistake": "Writing 57 for box 2: adds 15."
    }
   },
@@ -24,7 +24,7 @@
    "say": "Check each box and fix any mistake.",
    "ask": "What is 3.6 × 10?",
    "look_for": {
-    "right": "1: 56 · 2: 27 · 3: 3 quarters · 4: 36",
+    "right": "1: 56 · 2: 27 · 3: 3 fourths · 4: 36",
     "mistake": "Writes 3.60 for 4: adds a zero instead of moving the digits."
    }
   },
@@ -88,7 +88,7 @@
    "ask": "What is 100% − 38%?",
    "look_for": {
     "right": "38%. 62%.",
-    "mistake": "Writes 72% for not shaded: does not regroup when taking 38 from 100."
+    "mistake": "Writes 72% for not shaded: does not exchange when taking 38 from 100."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 100% − 36%?",
    "look_for": {
     "right": "1: 81 parts. 81%. · 2: 3 columns and 6 squares shaded. 64% not shaded. · 3: 45% + 30% = 75%. 100% − 75% = 25% by car.",
-    "mistake": "Writes 74% not shaded for 2: does not regroup when taking 36 from 100."
+    "mistake": "Writes 74% not shaded for 2: does not exchange when taking 36 from 100."
    }
   },
   {

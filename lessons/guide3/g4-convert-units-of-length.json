@@ -120,47 +120,47 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "1 cm is 10 mm, so multiply 9 by 10.",
+   "ask": "How many mm are in 9 cm?",
    "look_for": {
     "right": "90 mm",
-    "mistake": "2: Writes 70 cm: uses 1 m = 10 cm."
+    "mistake": "Writes 900 mm: multiplies by 100, not 10."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "1 m is 100 cm, so multiply 7 by 100.",
+   "ask": "How many cm are in 7 m?",
    "look_for": {
     "right": "700 cm",
-    "mistake": "2: Writes 70 cm: uses 1 m = 10 cm."
+    "mistake": "Writes 70 cm: uses 1 m = 10 cm."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Read the cm number at the tip, then multiply by 10 for mm.",
+   "ask": "How long is the pencil in cm and in mm?",
    "look_for": {
     "right": "6 cm = 60 mm",
-    "mistake": "2: Writes 70 cm: uses 1 m = 10 cm."
+    "mistake": "Writes 6 cm = 600 mm: multiplies by 100, not 10."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "3.5 m is 3 m and half a meter, so 300 cm and 50 cm.",
+   "ask": "How many cm are in 3.5 m?",
    "look_for": {
     "right": "350 cm",
-    "mistake": "2: Writes 70 cm: uses 1 m = 10 cm."
+    "mistake": "Writes 35 cm: multiplies 3.5 by 10, not 100."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Change 2 m to cm first, then take away 45 cm.",
+   "ask": "How long is the ribbon now in cm?",
    "look_for": {
     "right": "200 cm; 155 cm",
-    "mistake": "2: Writes 70 cm: uses 1 m = 10 cm."
+    "mistake": "Writes 165 cm: does not take 1 ten away after the exchange."
    }
   },
   {
@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Check each fact: mm and m use 1,000, cm and m use 100.",
+   "ask": "Is 50 cm the same as 5 m?",
    "look_for": {
     "right": "True, False, True",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles True for 50 cm = 5 m: thinks 1 m is 10 cm, but 5 m is 500 cm."
    }
   },
   {
    "n": 22,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Change all 3 lengths to cm before you order them.",
+   "ask": "What is the order from shortest to longest?",
    "look_for": {
     "right": "150 cm, 1,800 mm, 2 m",
-    "mistake": "2: Writes 70 cm: uses 1 m = 10 cm."
+    "mistake": "Writes 2 m first: orders by the numbers 2, 150, 1,800, not by length."
    }
   },
   {
