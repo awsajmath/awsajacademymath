@@ -7,7 +7,7 @@ class echoes it. The label on the strip, the PDF banner and the Guide card is "C
   counts as a word), and a line has at most 3 chunks. `students_say.py check` enforces this.
 - Keep all the conceptual material: break a long idea into more chunks, never drop it.
   e.g. `18 is 1 ten, 8 ones. / The *ten stays*. | 8 − 3 = [5]. / So 18 − 3 = [15].`
-- On screen a chunk break is a small light blue bar.
+- On screen a chunk break is a wider space (Tim, 11 Dec: no bars).
 
 
 One script per problem, PK4 to G5. It replaces the problem's ELL frame and the old "Students say" line. It shows in the

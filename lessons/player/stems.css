@@ -23,5 +23,5 @@ html.stems body.fill section.st > .fillarea{top:var(--st-top)!important;bottom:v
 #stemBanner b.st-key{font-weight:800}
 #stemBanner .st-blank{display:inline-block;width:2.2em;border-bottom:3px solid #1565C0;margin:0 .15em;vertical-align:-.1em}
 
-/* Class echo (Tim, 11 Dec): " / " in a script is a pause between echo chunks, shown as a small blue bar */
-#stemLayer .st-cut,#stemBanner .st-cut,.g3-ss .st-cut{display:inline-block;width:4px;height:.8em;margin:0 .45em;border-radius:2px;background:#90CAF9;vertical-align:-.05em}
+/* Class echo (Tim, 11 Dec): " / " in a script is a pause between echo chunks, shown as a wider space (Tim, 11 Dec: no bars) */
+#stemLayer .st-cut,#stemBanner .st-cut,.g3-ss .st-cut{display:inline-block;width:1.6em}
