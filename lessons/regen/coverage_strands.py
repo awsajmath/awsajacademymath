@@ -413,6 +413,8 @@ def params_for(t, text, grade, answer="", pic=()):
     if t in cpv.GRADES or t.startswith("yn_"):  # a CPV type in a strand's rules (sequence, times10 ...) reads its wording like the CPV lessons do
         P.update(cpv.wording_params(t, text))
         P["n"] = cpv.key_number(t, text, "" if re.search(r"\d", text) else answer or "")  # the answer only when the words have no number
+        if t.startswith("yn_"):
+            P["key"] = None  # sized by n (Regen.tierFor), as the CPV types are
         return P
     P.update(wording_params(t, text))
     if t.startswith("multdiv_"):

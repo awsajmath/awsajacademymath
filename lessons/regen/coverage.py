@@ -90,6 +90,10 @@ for _f in sorted((Path(__file__).resolve().parent / "types").glob("*_rules.json"
         FAMILY_RULES.append(dict(_r, family=_f.stem.replace("_rules", ""), match_rx=re.compile(_r["match"], re.I),
                                  exclude_rx=re.compile(_r["exclude"], re.I) if _r.get("exclude") else None,
                                  answer_rx=re.compile(_r["answer"], re.I) if _r.get("answer") else None))
+# a rule marked "strands": true (the yesno family's routes to the strands' check_* types) is read for the strand lessons
+# only (coverage.yesno_rule); the CPV lessons size their problems another way (key_number), so it is left out here
+STRAND_ONLY_RULES = [r for r in FAMILY_RULES if r.get("strands")]
+FAMILY_RULES = [r for r in FAMILY_RULES if not r.get("strands")]
 FAMILY_BY_TYPE = {}
 for _r in FAMILY_RULES:
     FAMILY_BY_TYPE.setdefault(_r["type"], []).append(_r)
@@ -242,6 +246,9 @@ def _ints(s):
 def key_number(t, text, answer):
     """the lesson problem's own number, to pick its tier (the count, the start number, the number to round ...)"""
     m = None
+    if t == "yn_equiv":  # the bigger denominator (yesno.js sizes by it)
+        m = re.search(r"(\d+)/(\d+) equivalent to (\d+)/(\d+)", text)
+        return max(int(m.group(2)), int(m.group(4))) if m else None
     if t == "est_half":  # the halfway number itself (the lesson's line is in its picture)
         n = _ints(answer)
         return n[0] if n else None
@@ -397,13 +404,14 @@ def lead_params(t, text, P=None):
 # family_rule() here like every family, and by coverage_strands.classify for the strand lessons (yesno_rule: only this
 # family, after the strand's own rules found nothing), so a statement such as "Is 24 a multiple of 6?" is matched in
 # whatever strand its lesson is.
-YESNO_RULES = [r for r in FAMILY_RULES if r["family"] == "yesno"]
+YESNO_RULES = [r for r in FAMILY_RULES if r["family"] == "yesno"] + [r for r in STRAND_ONLY_RULES if r["family"] == "yesno"]
 
 
-def yesno_rule(text, grade, answer=""):
-    """the type of the first yesno rule that matches (with its grade), else None"""
+def yesno_rule(text, grade, answer=None):
+    """the type of the first yesno rule that matches (with its grade), else None. A strand row has no answer here
+    (coverage_strands.classify reads the words only): then the rule's answer test is left out, and its words decide."""
     for r in YESNO_RULES:
-        if _rule_ok(r, text, answer):
+        if _rule_ok(dict(r, answer_rx=None) if answer is None else r, text, answer):
             if grade in r["grades"].split():
                 return r["type"]
     return None
@@ -415,7 +423,13 @@ def strand_words(t, text, P):
     Q = {}
     for r in YESNO_RULES:
         if r["type"] == t and r["match_rx"].search(text):
-            Q.update({k: v for k, v in (r.get("params") or {}).items() if not isinstance(v, list)})
+            for name, how in (r.get("params") or {}).items():
+                if not isinstance(how, list):
+                    Q[name] = how
+                    continue
+                m = re.search(how[0], text, re.I)
+                if m:
+                    Q[name] = int(m.group(how[1]).replace(",", "")) if how[2] == "int" else m.group(how[1])
             break
     Q.update(lead_params(t, text, dict(P, **Q)))
     return Q
@@ -436,6 +450,10 @@ def ask_params(t, text, P):
             P["ask"] = "yesno"
     elif t.startswith("tf_") and YN_RX.search(text) and not TF_RX.search(text):
         P["ask"] = "yesno"
+    elif t == "yn_equiv":
+        m = re.search(r"(\d+)/(\d+) equivalent to (\d+)/(\d+)", text)
+        if m and int(m.group(2)) > int(m.group(4)):
+            P["dir"] = "down"  # the bigger fraction first: "Is 8/12 equivalent to 2/3?"
     return P
 
 
