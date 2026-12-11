@@ -133,7 +133,7 @@
   }
   /* ---------------------------------------------------------------- the model: what the visual shows */
   // src: { prompt (text, blanks as □), answer (text), steps: [{text, change}], kind (paper item kind), type (engine type) }
-  function buildModel(src) { const m = buildModel0(src); let c = null; try { c = colAtoms(src, m); } catch (e) { } return c || m; }
+  function buildModel(src) { const m = buildModel0(src); let c = null; try { c = decAtoms(src) || colAtoms(src, m); } catch (e) { } return c || m; }
   /* column addition and subtraction as atoms (Tim, 6 Dec; Atomisation planner): line up; for each column, add (or find
      that there are not enough ones and exchange first); make a ten and write the ones digit; carry the 1; then the next
      column with the carried 1; last, the answer and "So ...". One thinking move per step, on the same column drawing. */
@@ -192,6 +192,128 @@
     const L = views[views.length - 1]; L.final = true; L.now = []; L.done = done.slice();
     script[script.length - 1].fill = [0];
     return { kind: 'column', vis: 'column', a, b, r, op, views, script, ans: String(r), atoms: true };
+  }
+  /* M16 (Tim, 8 Dec): money and decimal addition and subtraction in columns. The points lined up (riyals under riyals,
+     dirhams under dirhams; or ones under ones, tenths under tenths), each place added (or taken away) from the right with
+     the exchange shown (the same atoms and the same crossed-out style as whole numbers), the point brought straight down,
+     then the last place and "So ..."; the answer box is filled on the last step only. Every money or decimal + / − with
+     two amounts, even with no exchange, unless the lesson's steps teach a mental strategy (count on, make 1, jumps,
+     round and adjust) or the lesson is about one; QR a and b dh (riyals and dirhams apart) keeps its own steps.
+     handoff/money-column/LIST.md; mockup /tmp/mk/m16all.png. */
+  function decAtoms(src) {
+    if (window.AWSAJ_DECCOL_OFF) return null;   // a worked example (the engine's twin) goes in columns too
+    const P = normOps(clean(src.decText || src.prompt || '')).replace(/(\d) \. (?=\d)/g, '$1.').replace(/(\d),(?=\d{3}\b)/g, '$1'), keys = src.keys || [];   // the slide's point read apart (5 . 75)
+    const skip = why => { src.decSkip = why; return null; };
+    if (!/\d\.\d|\bQR\b/i.test(P)) return null;
+    if (/\d\s*(dh|dirhams?)\b|□\s*(dh|dirhams?)\b/i.test(P)) return skip('riyals and dirhams written apart (QR 3 and 45 dh)');
+    if (/⁄/.test(P)) return skip('a fraction');
+    if ((P.match(/□/g) || []).length > 1 || keys.length > 1) return skip('more than one box');
+    if (/(^|\s)[a-d]\)\s|true or false|\bcircle\b|\bcorrect\b|\bright\?|says|[<>]|\bestimat|\bround|\bnearest|\bcompare|\bdigits?\b|[*/]|\beach\b|\btimes\b|\bhalf\b|\bper\b|\bsequence|\brule\b|\bterm\b/i.test(P)) return skip('not a plain + or − (a choice, a claim, a missing digit, × or ÷)');
+    const AM = /(QR\s*)?(\d+(?:\.\d+)?)/g, amts = [];
+    let mm; while ((mm = AM.exec(P))) amts.push({ s: mm[2], qr: !!mm[1], i: mm.index, end: mm.index + mm[0].length });
+    const money = amts.some(x => x.qr);
+    // the sum or difference written out ("QR 2.50 + QR 1.25 = □"), or two amounts in words and the key says which
+    const EXP = /(?:^|[^\d.+\-=])(QR\s*)?(\d+(?:\.\d+)?)\s*([+-])\s*(QR\s*)?(\d+(?:\.\d+)?)(?!\d|\.\d)(\s*[+-]\s*(?:QR\s*)?\d)?(\s*=\s*(?:QR\s*)?(□|\d|$))?/g;
+    const ex = []; while ((mm = EXP.exec(P))) ex.push(mm);
+    let A, B, op;
+    const key = keys.length ? keys[0] : ansCore(src.answer || ''), kn = nums(String(key).replace(/QR/gi, '')), kv = kn.length === 1 ? kn[0] : null;
+    if (ex.length) {
+      if (ex.length > 1 && ex.some(e => e[2] !== ex[0][2] || e[5] !== ex[0][5])) return skip('more than one calculation');
+      const e = ex[0]; if (e[6]) return skip('three amounts');
+      if (e[8] && e[8] !== '□') return skip('a calculation to check, not to work out');
+      if (!/□/.test(P) && e[8] !== '' && !/^\s*(add|subtract|find|work out|calculate|use)\b/i.test(P) && !src.answer) return skip('no answer to find');
+      A = e[2]; B = e[5]; op = e[3];
+      if (e[8] === '□' && P.slice(0, e.index).includes('□')) return skip('the missing number is not the answer');
+    } else {
+      // a word problem: exactly two amounts (riyals or decimals), the key is their sum or difference
+      const am = amts.filter(x => x.qr || /\./.test(x.s));
+      if (am.length !== 2 || amts.length !== 2 || kv == null) return skip('not two amounts');
+      const [x, y] = am.map(z => +z.s);
+      if (near(x + y, kv)) { A = am[0].s; B = am[1].s; op = '+'; }
+      else if (near(Math.abs(x - y), kv)) { [A, B] = x >= y ? [am[0].s, am[1].s] : [am[1].s, am[0].s]; op = '-'; }
+      else return skip('the key is not their sum or difference');
+    }
+    if (!/\./.test(A + B) && !(money && kv != null && !Number.isInteger(kv))) return skip('whole numbers');
+    // a strategy the lesson teaches (its steps or its title): its own steps stay
+    const LS = (src.steps || []).map(x => (x.text || '') + ' ' + (x.change || '')).join(' \n ') + ' \n ' + P;
+    const TT = ((location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1] || '').replace(/-/g, ' ') + ' ' + document.title;
+    if (/count(ing)? (on|up|back)|compensat|\bround|adjust|bridg|\bmake (a )?(1|one|whole|10|ten)\b(?!\s+(in|tenths?|hundredths?|ones?|tens?)\b)|\bjump|number line|close to|\bnear(ly)?\b|complement|inverse|\b(get|gets|back|down|up|jump) to 1\b|greater number|start (at|from) (QR\s*)?\d|estimat|double|halve/i.test(LS)) return skip('the lesson\'s steps teach a mental strategy');
+    if (/strateg|across 1|complements?|make a whole|mental|estimat|count up|known facts to add/i.test(TT)) return skip('a mental strategy lesson');
+    const dpOf = s => (s.split('.')[1] || '').length;
+    let dp = Math.max(dpOf(A), dpOf(B), kv != null ? dpOf(String(key).replace(/[^\d.]/g, '')) : 0);
+    if (money && dp) dp = Math.max(dp, 2);
+    if (!dp || dp > 3) return skip('no decimal places, or more than 3');
+    const sc = Math.pow(10, dp), ia = Math.round(+A * sc), ib = Math.round(+B * sc), ir = op === '+' ? ia + ib : ia - ib;
+    if (ir < 0) return skip('a negative answer');
+    if (kv != null && !near(kv * sc, ir)) return skip('the key (' + key + ') is not ' + (ir / sc).toFixed(dp));
+    const pad = s => { const [w, d = ''] = s.split('.'); return w + '.' + d.padEnd(dp, '0'); };
+    const sA = pad(A), sB = pad(B), sR = (ir / sc).toFixed(dp);
+    const D = Math.max(String(ia).length, String(ib).length, String(ir).length, dp + 1);
+    if (D - dp > 5) return skip('too many places');
+    const dig = (n, j) => Math.floor(n / Math.pow(10, j)) % 10, has = (s, j) => j < dp || j - dp < s.split('.')[0].length;
+    const DEC = ['tenths', 'hundredths', 'thousandths'], NM = j => j < dp ? DEC[dp - 1 - j] : PLACE[j - dp], one = j => NM(j).replace(/s$/, '');
+    const Cap = x => x[0].toUpperCase() + x.slice(1), Q = money ? 'QR ' : '', fA = Q + A, fB = Q + B;
+    const keyS = kv != null && /^\s*(QR\s*)?[\d.,]+\s*$/i.test(String(key)) ? String(key).replace(/QR\s*/i, '').trim() : sR;
+    const So = `So ${fA} ${OPS[op]} ${fB} = ${Q}${keyS}.`;
+    const padded = [[A, sA], [B, sB]].filter(([x, y]) => x.replace(/^.*?(\.|$)/, '').length < dp && /\./.test(y)).map(([x, y]) => `${x} as ${y}`);
+    // the drawing's state, copied into each step's view
+    const top = [], hist = [], res = {}, cAbove = {};
+    for (let j = 0; j < D; j++) { top[j] = dig(ia, j); hist[j] = []; }
+    let ptDown = false;
+    const script = [], views = [];
+    const step = (x, v) => { script.push(x); views.push(Object.assign({ top: top.slice(), hist: hist.map(h => h.slice()), res: Object.assign({}, res), cAbove: Object.assign({}, cAbove), ptDown }, v)); };
+    step({ text: `Line up the points. ${money ? 'Riyals under riyals, dirhams under dirhams.' : `Ones under ones, ${NM(dp - 1)} under ${NM(dp - 1)}.`}${padded.length ? ` Write ${padded.join(' and ')}.` : ''}`,
+      say: `We write ${fB} under ${fA}. The points go in one column${money ? ': riyals under riyals, dirhams under dirhams' : ': ones under ones, tenths under tenths'}.${padded.length ? ` A 0 holds the empty place: ${padded.join(', ')}.` : ''}`,
+      ask: 'Where do the points go?', look: { right: 'The points in one column.', mistake: 'Lining up the last digits, not the points.' }, lit: [+A, +B] }, { lit: 'pt', pads: true });
+    const pointStep = () => { ptDown = true; step({ text: 'Bring the point straight down.', say: 'The point in the answer goes straight under the other points.', ask: 'Where does the point go in the answer?', lit: [] }, { lit: 'pt' }); };
+    if (op === '+') {
+      let carry = 0;
+      for (let j = 0; j < D; j++) {
+        if (j === dp) pointStep();
+        const x = dig(ia, j), y = dig(ib, j), inA = has(sA, j), inB = has(sB, j), last = j === D - 1;
+        if (!inA && !inB && !carry) continue;
+        const sum = x + y + carry, terms = [inA ? x : null, inB ? y : null].filter(v => v != null).concat(carry ? [carry] : []);
+        if (sum >= 10 && !last) {
+          step({ text: `${Cap(NM(j))}: ${terms.join(' + ')} = ${sum}.`, say: `Add the ${NM(j)}: ${terms.join(' + ')} is ${sum}.`, ask: `Is ${sum} more than 9?`, lit: [] }, { lit: j, sum: [j, sum] });
+          res[j] = sum - 10;
+          step({ text: `Exchange 10 ${NM(j)} for 1 ${one(j + 1)}. Write ${sum - 10}.`, say: `${sum} ${NM(j)} make 1 ${one(j + 1)} and ${sum - 10} ${NM(j)}. We write ${sum - 10} in the ${NM(j)} column.`, ask: `How many ${NM(j)} are left after the exchange?`, look: { right: `Write ${sum - 10}, not ${sum}.`, mistake: `Writing ${sum} in one column.` }, lit: [] }, { lit: j });
+          cAbove[j + 1] = 1;
+          step({ text: `Write the new 1 above the ${NM(j + 1)}.`, say: `The new ${one(j + 1)} goes to the ${NM(j + 1)} column: a small 1 on top.`, ask: 'Where does the 1 go?', lit: [] }, { lit: j });
+          carry = 1;
+        } else {
+          res[j] = sum;
+          const t = terms.length > 1 ? `${Cap(NM(j))}: ${terms.join(' + ')} = ${sum}.` : carry ? `${Cap(NM(j))}: write the new 1.` : `${Cap(NM(j))}: bring down the ${sum}.`;
+          step({ text: t, say: terms.length > 1 ? `Add the ${NM(j)}${carry ? ', with the new 1' : ''}: ${terms.join(' + ')} is ${sum}.` : `Only one number has ${NM(j)}: we write ${sum}.`, ask: carry ? 'What do we do with the small 1?' : '', lit: [] }, { lit: j });
+          carry = 0;
+        }
+      }
+    } else {
+      const A2 = top.slice(), topJ = String(ia).length - 1;
+      for (let j = 0; j < D; j++) {
+        if (j === dp) pointStep();
+        const y = dig(ib, j), inB = has(sB, j);
+        if (j > topJ && j >= dp + 1) break;
+        if (A2[j] < y) {
+          let k = j + 1; while (k < D && A2[k] === 0) k++;
+          if (k >= D) return skip('nothing to exchange');
+          step({ text: `${Cap(NM(j))}: ${A2[j]} − ${y}. Not enough ${NM(j)}.${k > j + 1 ? ` No ${Array.from({ length: k - j - 1 }, (_, i) => NM(j + 1 + i)).join(' or ')} to exchange: go to the ${NM(k)}.` : ''}`, say: `${A2[j]} take away ${y}: there are not enough ${NM(j)}.`, ask: `Can we take ${y} from ${A2[j]}?`, look: { right: 'Exchange first.', mistake: `Taking ${A2[j]} from ${y} instead (${y - A2[j]}).` }, lit: [] }, { lit: j });
+          for (let q = k; q > j; q--) {
+            hist[q].push(A2[q]); A2[q]--; top[q] = A2[q]; hist[q - 1].push(A2[q - 1]); A2[q - 1] += 10; top[q - 1] = A2[q - 1];
+            step({ text: `Exchange 1 ${one(q)} for 10 ${NM(q - 1)}. Now ${A2[q - 1]} ${NM(q - 1)}.`, say: `We exchange 1 ${one(q)} for 10 ${NM(q - 1)}. ${A2[q] + 1} ${NM(q)} become ${A2[q]}; we have ${A2[q - 1]} ${NM(q - 1)}.`, ask: `How many ${NM(q - 1)} now?`, lit: [] }, { lit: q - 1, from: q });
+          }
+        }
+        const d = A2[j] - y; res[j] = d;
+        // a leading 0 left after an exchange (10.00 − 6.40: the tens) is not written
+        if (j > dp && j === topJ && d === 0 && !inB) { delete res[j]; continue; }
+        step({ text: inB ? `${Cap(NM(j))}: ${A2[j]} − ${y} = ${d}.` : `${Cap(NM(j))}: bring down the ${d}.`, say: inB ? `Take away the ${NM(j)}: ${A2[j]} − ${y} is ${d}.` : `Nothing to take from the ${NM(j)}: we write ${d}.`, lit: [] }, { lit: j });
+      }
+    }
+    const L = script[script.length - 1], LV = views[views.length - 1];
+    L.text = L.text.replace(/\s*$/, ' ') + So; L.say = (L.say || '').replace(/\s*$/, ' ') + So; L.fill = [0]; LV.final = true;
+    L.ask = op === '+' ? 'Why do we line up the points?' : 'How can we check the answer?';
+    const why = op === '+' ? (money ? 'We line up the points, so riyals add to riyals and dirhams to dirhams.' : `We line up the points, so ones add to ones and ${NM(dp - 1)} to ${NM(dp - 1)}.`)
+      : `Check: ${sR} + ${sB} = ${sA}.`;
+    return { kind: 'column', vis: 'column', dec: true, money, dp, D, op, a: +A, b: +B, r: ir / sc, sA, sB, sR, views, script, why, ans: Q + keyS };
   }
   function buildModel0(src) {
     const P = src.prompt || '', A = src.answer || '', S = src.steps.map(s => s.text + ' ' + (s.change || '')).join(' \n ');
@@ -1640,7 +1762,54 @@
     return s + '</svg>';
   }
   // column method: digits in place columns, the current column lit, carries / exchanges in red
+  // M16: the decimal (or money) column: the points in a column of their own, the place names over the digits (riyals over
+  // the ones, dirhams over the tenths and hundredths for money), the place of the step lit; exchanges cross the old digit
+  // out and write the new amount above it in red, as for whole numbers; the point comes down on its own step
+  function drawDecColumn(p, st) {
+    const v = p.views[Math.min(st.k, p.views.length - 1)], fin = !!v.final, D = p.D, dp = p.dp, Di = D - dp;
+    const cw = 112, pw = 46, sgw = 84, W = sgw + Di * cw + pw + dp * cw, x0 = 500 - W / 2, yo = p.money ? 26 : 0, H = 384 + yo;
+    const X = j => j >= dp ? x0 + sgw + (Di - 1 - (j - dp)) * cw + cw / 2 : x0 + sgw + Di * cw + pw + (dp - 1 - j) * cw + cw / 2, XP = x0 + sgw + Di * cw + pw / 2;
+    const parts = s => { const [w, d = ''] = s.split('.'); return { w, d }; }, PA = parts(p.sA), PB = parts(p.sB);
+    const own = (orig, j) => j >= dp || (dp - 1 - j) < (String(orig).split('.')[1] || '').length;   // a 0 written to hold the place
+    const dg = (P, j) => j < dp ? P.d[dp - 1 - j] : P.w[P.w.length - 1 - (j - dp)];
+    const DEC = ['tenths', 'hundredths', 'thousandths'], NM = j => j < dp ? DEC[dp - 1 - j] : PLACE[j - dp];
+    const lit = fin ? null : v.lit, lit2 = fin ? null : v.from;
+    let s = svgOpen(H, 'ps-col ps-deccol', 'column method with the points lined up');
+    const litRect = (x, w) => `<rect x="${(x - w / 2 + 4).toFixed(1)}" y="${40 + yo}" width="${w - 8}" height="${H - 54 - yo}" rx="12" fill="${C.nowFill}" stroke="${C.now}" stroke-width="4"/>`;
+    if (lit === 'pt') s += litRect(XP, pw + 8);
+    for (let j = 0; j < D; j++) if (lit === j || lit2 === j) s += litRect(X(j), cw);
+    // money: riyals over the whole places, dirhams over the decimal places
+    if (p.money) {
+      const band = (xa, xb, t, bg, fg) => `<rect x="${(xa + 6).toFixed(1)}" y="10" width="${(xb - xa - 12).toFixed(1)}" height="30" rx="8" fill="${bg}"/>` + T((xa + xb) / 2, 32, t, ` text-anchor="middle" font-size="21" font-weight="700" fill="${fg}"`);
+      s += band(X(D - 1) - cw / 2, X(dp) + cw / 2, 'riyals', '#FDECC8', '#7A4F00') + band(X(dp - 1) - cw / 2, X(0) + cw / 2, 'dirhams', '#DCEFD6', '#2A6320');
+    }
+    for (let j = 0; j < D; j++) s += T(X(j), 66 + yo, NM(j), ` text-anchor="middle" font-size="${NM(j).length > 9 ? 19 : 21}"` + (lit === j || lit2 === j ? ` fill="${C.nowText}"` : roleTxt('done')));   // not bold: "hundredths" stays inside its column
+    // the two numbers; a digit that was exchanged is crossed out, its new amount above it in red
+    const yT = 170 + yo, yB = 246 + yo, yL = 272 + yo, yR = 336 + yo, yC = 110 + yo;
+    const digit = (P, orig, j, y, row) => { const d = dg(P, j); if (d == null) return '';
+      let h = T(X(j), y, d, ` text-anchor="middle" font-size="50"` + (own(orig, j) ? roleTxt('given') : ` fill="${C.given}" font-weight="700"`));
+      if (row === 0 && v.hist[j] && v.hist[j].length) {
+        const seq = v.hist[j].slice(1).concat([v.top[j]]), n = seq.length, gap = 40;
+        h += `<line x1="${X(j) - 22}" y1="${y + 4}" x2="${X(j) + 22}" y2="${y - 38}" stroke="${C.carry}" stroke-width="4"/>`;
+        seq.forEach((t, i) => { const x = X(j) + (i - (n - 1) / 2) * gap * (String(t).length > 1 ? 1.2 : 1);
+          h += T(x, yC, String(t), ` text-anchor="middle" font-size="30"` + roleTxt('carry'));
+          if (i < n - 1) h += `<line x1="${(x - 18).toFixed(1)}" y1="${yC + 4}" x2="${(x + 18).toFixed(1)}" y2="${yC - 24}" stroke="${C.carry}" stroke-width="3"/>`; }); }
+      return h; };
+    for (let j = 0; j < D; j++) { s += digit(PA, p.a, j, yT, 0) + digit(PB, p.b, j, yB, 1);
+      if (v.cAbove[j]) s += `<circle cx="${X(j) + 30}" cy="${yC - 10}" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j) + 30, yC, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry')); }
+    const dot = (y, fill) => `<circle cx="${XP.toFixed(1)}" cy="${y - 7}" r="6.5" fill="${fill}"/>`;
+    s += dot(yT, C.line) + dot(yB, C.line);
+    s += T(x0 + sgw / 2, yB, OPS[p.op], ` text-anchor="middle" font-size="50" fill="${C.line}"`);
+    s += `<line x1="${x0.toFixed(1)}" y1="${yL}" x2="${(x0 + W).toFixed(1)}" y2="${yL}" stroke="${C.line}" stroke-width="4"/>`;
+    // the answer, written place by place; the point once it is brought down
+    for (let j = 0; j < D; j++) if (v.res[j] != null) s += T(X(j), yR, String(v.res[j]), ` text-anchor="middle" font-size="50"` + roleTxt(!fin && lit === j ? 'now' : 'res'));
+    if (v.ptDown) s += dot(yR, !fin && lit === 'pt' ? C.nowText : C.res);
+    if (v.sum) s += tag(X(v.sum[0]), yR - 8, String(v.sum[1]), 'now', 44);
+    if (fin) s += `<rect x="${(x0 + sgw - 10).toFixed(1)}" y="${yL + 12}" width="${(W - sgw + 20).toFixed(1)}" height="66" rx="10" fill="none" stroke="${C.res}" stroke-width="4"/>`;
+    return s + '</svg>';
+  }
   function drawColumn(p, st) {
+    if (p.dec) return drawDecColumn(p, st);
     if (p.views) { const v = p.views[Math.min(st.k, p.views.length - 1)]; st = Object.assign({}, st, { now: v.now || [], done: v.done || [], final: !!v.final, w: v.w, c: v.c, ex: v.ex, sum: v.sum }); }
     const wOn = j => st.w ? st.w.includes(j) : (st.done.includes(j) || st.now.includes(j)), cOn = j => st.c ? st.c.includes(j) : (st.done.includes(j) || st.now.includes(j)), exOn = j => st.ex ? st.ex.includes(j) : (st.done.includes(j) || st.now.includes(j));
     const D = String(Math.max(p.a, p.b, p.r)).length + (p.op === '+' ? 0 : 0), cw = 92, W = D * cw + cw, x0 = 500 - W / 2 + cw;
@@ -2302,10 +2471,11 @@
     try {
       const tnode = it.tpl ? (() => { const d = document.createElement('div'); d.appendChild(it.tpl.content.cloneNode(true)); return d; })() : it.el;
       const text = textOf(tnode, true), keys = boxesOf(tnode).map(b => b.an).filter(Boolean);
-      if (!keys.length) return null;
+      if (!keys.length && !/\d\s*\.\s*\d|\bQR\b/.test(text)) return null;
       const own = { from: 'own', label: 'Steps', prompt: text, answer: (it.ans || '').replace(/^\s*answer:\s*/i, ''), steps: [{ text: '', change: '' }], keys };
       const pc = picOf(it.el.querySelector('.wvis, .pvis, .cvis, .evis, .vis')); if (pc) own.pic = pc;
-      if (seqOf(own, own.prompt, keys) || b10Of(own, own.prompt, own.answer, keys)) it.own = own;
+      if (keys.length && (seqOf(own, own.prompt, keys) || b10Of(own, own.prompt, own.answer, keys))) it.own = own;
+      else { own.decText = textOf(tnode); if (decAtoms(Object.assign({}, own))) it.own = own; }   // M16: a money or decimal + / − of its own, in columns
     } catch (e) { }
     return ownSrc(it);
   }
@@ -2356,7 +2526,10 @@
       if ((!an.every(x => ln.some(y => near(x, y))) && !sameD) || (signs.length && !an.length && !signs.every(g => (lastS.text + lastS.change).includes(g))) || (tf.length && tf.join(' ') !== tfL.slice(-tf.length).join(' '))) lastS.change = lastS.change ? lastS.change + ' · ' + ansT : ansT; }
     if (!src.example) cardExtras(src, it.el);
     if (!src.example) src.keys = it.boxes.map(b => b.an).filter(Boolean);
-    let model = words ? { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) } : buildModel(src);
+    // M16: a money or decimal + / − goes in columns even where the lesson's own steps were kept in words
+    if (!src.example) src.decText = shownText;   // the problem as shown: its decimals whole (the main reading can drop the digits after a slide point)
+    let dcm = null; if (words) { try { dcm = decAtoms(src); } catch (e) { } if (dcm) { words = false; delete S.words[it.q]; } }
+    let model = words ? { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) } : dcm || buildModel(src);
     // a number line only for a number line problem (quality check, 11 Dec): its jumps must land on the card's answer, and the
     // steps must not work on another model (a ten frame, a bar, counters, a clock, angles); else the steps in words beside
     // the card's own picture
@@ -2480,6 +2653,7 @@
     const m = data.model || {}, src = data.src, A = String(src.answer || '').trim();
     const p = m.kind === 'parts' ? m.parts[m.parts.length - 1] || {} : m, v = p.vis || m.kind;
     const W = x => 'Why? Point to ' + x + '.';
+    if (m.kind === 'column' && m.dec) return 'Why? ' + m.why;   // M16: the points lined up; a subtraction is checked by adding back
     if (m.kind === 'column' && m.atoms) {
       const cv = m.views.find(x => x.c && x.c.length), ev = m.views.find(x => x.ex && x.ex.length), j = cv ? cv.c[0] : ev ? ev.ex[0] : 0;
       const up = ['ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand'][j] || 'ten';
@@ -2707,7 +2881,7 @@
     if (!data.src.example && !ownPic) { const pic = it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .ymini svg, .pvis img, .cvis img, :scope > svg, :scope > img');
       // a column problem drawn in its own place value grid (H T O): the steps draw that same column big, so not twice
       // (quality check, 11 Dec: the grid took the room and the column shrank)
-      if (pic && vis0 === 'column' && /^(Th\s*)?H\s*T\s*O|^T\s*O/.test(pic.textContent.replace(/\s+/g, ' ').trim())) { /* skip */ }
+      if (pic && vis0 === 'column' && /^(Th\s*)?H\s*T\s*O|^T\s*O|^O\s*(Tth|t\s*h(?![a-z]))/.test(pic.textContent.replace(/\s+/g, ' ').trim())) { /* skip */ }
       else if (pic) { const c = pic.cloneNode(true), w = document.createElement('div'), pr = pic.getBoundingClientRect(); c.removeAttribute('id'); c.classList.add('ps-qpic'); w.className = 'ps-cardpic'; w.appendChild(c); qline.after(w);
         // never smaller than on the card (a thumbnail): at least its size there, as far as the room allows
         if (pr.width) { const kk = st.mode === 'popup' ? 1 : stageScale(it.el) || 1; c.style.minWidth = `min(${Math.round(pr.width / kk)}px, 100%)`; c.style.minHeight = `min(${Math.round(pr.height / kk)}px, calc(var(--psf) * 9))`; } } }
