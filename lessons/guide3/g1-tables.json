@@ -10,7 +10,7 @@
   {"n": 8, "say": "One gate is 5, so count in 5s.", "ask": "How many is 2 gates and 4 marks?", "look_for": {"right": "sun 9, rain 8, cloud 14", "mistake": "Writes cloud 6: counts each gate as 1."}},
   {"n": 9, "say": "Find the word tennis, then slide across.", "ask": "How many chose tennis?", "look_for": {"right": "8 children", "mistake": "Writes 3: reads the number in the next row."}},
   {"n": 10, "say": "The biggest number is the most popular.", "ask": "Which is bigger, 16 or 8?", "look_for": {"right": "football (16 is the biggest)", "mistake": "Circles running: picks the smallest number."}},
-  {"n": 11, "say": "How many more means take away.", "ask": "What is 16 − 8?", "look_for": {"right": "16 − 8 = 8 more", "mistake": "Writes 24, adding."}},
+  {"n": 11, "say": "Compare: find the gap, subtract.", "ask": "What is 16 − 8?", "look_for": {"right": "16 − 8 = 8 more", "mistake": "Writes 24, adding."}},
   {"n": 12, "say": "Cross off each shape as you count.", "ask": "How many squares are there?", "look_for": {"right": "square 7, triangle 5, circle 6", "mistake": "Counts a shape twice."}},
   {"n": 13, "say": "Find the banana row in the table.", "ask": "How many children chose banana?", "look_for": {"right": "4", "mistake": "Writes 7: reads the first row, not the banana row."}},
   {"n": 14, "say": "The least popular has the smallest number.", "ask": "Which number is the smallest?", "look_for": {"right": "banana (4)", "mistake": "Circles orange: picks the biggest number, not the smallest."}},
@@ -19,8 +19,8 @@
   {"n": 17, "say": "Show me what you learned today on your own.", "ask": "What is 13 − 7?", "look_for": {"right": "13 − 7 = 6 more", "mistake": "Writes 20, adding."}},
   {"n": 18, "say": "Most popular means the biggest number.", "ask": "Which is the biggest number?", "look_for": {"right": "orange (9)", "mistake": "Circles the first fruit."}},
   {"n": 19, "say": "Cross off each picture as you count.", "ask": "How many stars are there?", "look_for": {"right": "star 4, circle 6", "mistake": "Writes circle 7: counts a circle twice."}},
-  {"n": 20, "say": "How many more means take away.", "ask": "What is 9 − 4?", "look_for": {"right": "9 − 4 = 5 more", "mistake": "Writes 13, adding."}},
+  {"n": 20, "say": "Compare: find the gap, subtract.", "ask": "What is 9 − 4?", "look_for": {"right": "9 − 4 = 5 more", "mistake": "Writes 13, adding."}},
   {"n": 21, "say": "Each gate is 5.", "ask": "How many is 2 gates and 1 mark?", "look_for": {"right": "red 6, blue 11, green 3", "mistake": "Writes blue 3: counts each gate as 1."}},
-  {"n": 22, "say": "How many more is the gap.", "ask": "What is 9 − 4?", "look_for": {"right": "No. How many more is the difference: subtract. 9 − 4 = 5.", "mistake": "Says Yes: adds 9 + 4 and gets 13."}},
+  {"n": 22, "say": "How many more is the gap.", "ask": "What is 9 − 4?", "look_for": {"right": "No. Compare: find the gap, subtract. 9 − 4 = 5.", "mistake": "Says Yes: adds 9 + 4 and gets 13."}},
   {"n": 23, "say": "The biggest number is the most popular.", "ask": "Which number is the biggest?", "look_for": {"right": "dog (12 is the biggest)", "mistake": "Circles cat: picks the smallest number."}}
  ]}

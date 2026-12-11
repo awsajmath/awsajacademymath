@@ -40,7 +40,7 @@ L = dict(
     ido=[
         dict(prompt="Ali buys a ball and a car. How much does Ali spend?", svg=shop([("ball", "QR 5"), ("car", "QR 2")]),
              work=fr("QR 5 + QR 2 = QR {B}"), a="QR 7",
-             notes="Read the 2 price tags. Spend means add. Count on from the bigger price: 5, then 6, 7. QR 7."),
+             notes="Read the 2 price tags. Put the prices together: add. Count on from the bigger price: 5, then 6, 7. QR 7."),
         dict(prompt="Who has more money? How much more?", svg=named_rows([("Sara", COINS(10, 10, 10)), ("Omar", COINS(10, 5, 5, 1, 1))]),
              work=frs("{B} has more.", "30 − 22 = {B} dh"), a="Sara 30 dh, Omar 22 dh. Sara has 8 dh more.",
              notes="Count each set. Sara: 10, 20, 30. Omar: 10, 15, 20, 21, 22. More coins does not mean more money. Count up from 22 to 30: 8."),
@@ -51,7 +51,7 @@ L = dict(
         dict(prompt="Find the total cost.", svg=shop([("juice", "20 dh"), ("apple", "15 dh")]),
              work=fr("20 dh + 15 dh = {B} dh"), a="35 dh", notes="20 + 10 = 30, then 5 more: 35 dh."),
         dict(prompt="Huda has 50 dh. She buys a juice. How much money is left?", svg=__import__("svg").side_by_side(COINS(50), shop([("juice", "20 dh")]), gap=30),
-             work=fr("50 dh − 20 dh = {B} dh"), a="30 dh", notes="Left means subtract. 50 take away 20 is 30 dh. Count back in 10s: 40, 30."),
+             work=fr("50 dh − 20 dh = {B} dh"), a="30 dh", notes="Take away: find the part left. 50 take away 20 is 30 dh. Count back in 10s: 40, 30."),
         dict(prompt="Noor has QR 9. Circle 2 things she can buy.", svg=shop([("cap", "QR 5"), ("bag", "QR 6"), ("pencil", "QR 2"), ("book", "QR 4")]),
              a="Any 2 that make QR 9 or less: cap and pencil (QR 7), cap and book (QR 9), bag and pencil (QR 8), pencil and book (QR 6).",
              notes="Try 2 prices. Add them. Is the total QR 9 or less? Cap and bag is QR 11: too much."),
@@ -92,12 +92,12 @@ L["guide"] = guide(
     vocab=[("price", "how much something costs"), ("total", "all the money added together"), ("difference", "how much more one has")],
     words=["“What is the price? Read the tag.”", "“Spend and total mean add.”", "“Who has more? How much more?”", "“Riyals or dirhams? Keep them apart.”"],
     routine="Read the tags, say the unit, add (or count up), say the total with the unit.",
-    route=["Read the 2 tags: QR 5 and QR 2.", "Spend means add: count on from 5.", "Say “The total is QR 7.”",
+    route=["Read the 2 tags: QR 5 and QR 2.", "Put the prices together. Add: count on from 5.", "Say “The total is QR 7.”",
            "Dirhams the same way: 25 dh + 10 dh.", "Who has more? Count each set, then count up from the smaller."],
     ido_watch=["<b>Says Omar has more (more coins):</b> “Count the value, not the coins.”",
                "<b>Writes 35 with no unit:</b> “35 what? Say dirhams.”"],
     talk="Partner A reads the tags and says the sum. Partner B counts on with coins or a number line. Swap.",
-    wedo_watch=["<b>Adds when it says left:</b> “Left means take away.”", "<b>Picks 2 items over QR 9:</b> “Add them. Is it 9 or less?”"],
+    wedo_watch=["<b>Adds when it says left:</b> “Take away: find the part left.”", "<b>Picks 2 items over QR 9:</b> “Add them. Is it 9 or less?”"],
     stuck="Give real (plain) coins and notes. Put the money on the price tag, then count it.",
     indep="Check every student's first ★ problem within 2 minutes. Keep plain coins, notes and a number line on the tables. Read each question aloud.",
     skip="Protect: add 2 prices with the unit. Leave the ★★★ two-step and the 3-item choice until adding is secure.",
@@ -126,7 +126,7 @@ attach(L, {
           stuck="Gate: if coin values are not secure, run the instructional assistant pre-teach first.", tools=[M(coins=[10, 25])]),
     ],
     "ido": [
-        N("In this problem Ali buys 2 toys.", "Spend means add the prices. Riyals add to riyals.", ["Read the tags: QR 5 and QR 2.", "Start at 5.", "Count on 2: 6, 7.", "QR 7."],
+        N("In this problem Ali buys 2 toys.", "Put the prices together: add. Riyals add to riyals.", ["Read the tags: QR 5 and QR 2.", "Start at 5.", "Count on 2: 6, 7.", "QR 7."],
           "Pre-teach “spend” = pay money. Frame: “The total is QR 7.”", "Put a QR 5 note and a QR 2 note on the tags; count.",
           "Writing 52 (joining digits). Response: “Add: 5 and 2 more.”", say="“The ball costs QR 5. The car costs QR 2. The total is QR 7.”",
           student="“The total is QR 7.”", tools=[M(bills=[5, 2], price="QR 7"), NL(0, 10, [[5, 7, "+2"]])]),
@@ -140,7 +140,7 @@ attach(L, {
           "Partner A reads the tags, B counts on.", "Use a QR 10 note and a QR 5 note.", "Writing 105. Response: “Add the numbers.”", tools=[M(bills=[10, 5])]),
         N("In this problem we add 2 dirham prices.", "20 + 15: add the tens, then the ones.", ["Start at 20.", "Add 10: 30.", "Add 5: 35.", "35 dh."],
           "Frame: “The total is 35 dirhams.”", "Use a 10 dh coin and a 5 dh coin for 15.", "Writing 25. Response: “15 is 10 and 5.”", tools=[M(coins=[10, 10, 10, 5])]),
-        N("In this problem Huda spends some money.", "Left means take away: 50 − 20 = 30.", ["Huda has 50 dh.", "She spends 20 dh.", "Count back 2 tens: 40, 30.", "30 dh left."],
+        N("In this problem Huda spends some money.", "Take away: find the part left. 50 − 20 = 30.", ["Huda has 50 dh.", "She spends 20 dh.", "Count back 2 tens: 40, 30.", "30 dh left."],
           "Pre-teach “left” = what she still has. Frame: “Huda has 30 dh left.”", "Show 5 tens; take away 2 tens.", "Adding (70). Response: “Did she get or spend?”",
           tools=[NL(0, 50, [[50, 30, "−20"]])]),
         N("In this problem Noor chooses 2 things.", "Add 2 prices. The total must be QR 9 or less.", ["Pick 2 tags.", "Add them.", "9 or less? Circle them.", "Too much? Try again."],
@@ -197,7 +197,7 @@ add_support(L, {
     ],
     "ido": [
         S(["Put out a QR 5 note and a QR 2 note.", "Start at 5. Count on 2: 7.", "Ali spends QR 7."], ["Draw a bar: 5 and 2.", "The whole bar is 7."],
-          "“Spend means add the prices.”", [COINS(bills=[5, 2]), BARPW("?", [5, 2], "QR")]),
+          "“Put the prices together: add.”", [COINS(bills=[5, 2]), BARPW("?", [5, 2], "QR")]),
         S(["Give Sara 3 coins of 10 dh. Give Omar 22 dh.", "Line up the coins. Count on from 22 to 30: 8."], ["Draw 2 bars: 30 and 22.", "The gap is 8 dh."],
           "“How much more? Count on from the smaller to the bigger.”", [BARCMP("Sara", 30, "Omar", 22, unit="dh"), NL(20, 30, [22, 30, "+8"])]),
     ],
@@ -207,7 +207,7 @@ add_support(L, {
         S(["Make 20 dh with 2 coins of 10 dh.", "Make 15 dh with 10 dh and 5 dh.", "Count in 10s, then on 5: 35."], ["Draw 20 and 15 as sticks and dots.", "3 tens and 5 ones: 35."],
           "“Add the tens, then the ones.”", [COINS([10, 10, 10, 5]), COL("+", 20, 15)]),
         S(["Make 50 dh with 5 coins of 10 dh.", "Take away 2 coins for the juice.", "Count what is left: 30."], ["Draw 5 coins of 10. Cross out 2.", "3 coins left: 30 dh."],
-          "“Left means take away.”", [COINS([10, 10, 10, 10, 10]), NL(0, 50, [50, 30, "−20"], step=10)]),
+          "“Take away: find the part left.”", [COINS([10, 10, 10, 10, 10]), NL(0, 50, [50, 30, "−20"], step=10)]),
         S(["Put out QR 9 in notes.", "Pick 2 things. Pay for them.", "Do you have enough? Try again."], ["Write the 2 prices.", "Add them. Is it 9 or less?"],
           "“Add the 2 prices. Is it QR 9 or less?”", [COINS(bills=[5, 2, 2]), NL(0, 10)]),
     ],
@@ -221,7 +221,7 @@ add_support(L, {
         S(["Give Ali QR 15 and Lina QR 13.", "Count on from 13 to 15: 2."], ["Draw 2 bars: 15 and 13.", "The gap is QR 2."],
           "“How much more? Find the gap.”", [BARCMP("Ali", 15, "Lina", 13, unit="QR"), NL(10, 16, [13, 15, "+2"])]),
         S(["Put out QR 6 and QR 3.", "Start at 6. Count on 3: 9."], ["Draw a bar: 6 and 3.", "The whole bar is 9."],
-          "“Total means add. Not 63: we add.”", [COINS(bills=[5, 1, 2, 1]), BARPW("?", [6, 3], "QR")]),
+          "“Put together: add. Not 63: we add.”", [COINS(bills=[5, 1, 2, 1]), BARPW("?", [6, 3], "QR")]),
         S(["Put out 2 coins of 25 dh.", "Make each 25 with 10, 10, 5.", "Count: 50."], ["Draw 2 bars of 25.", "Together they make 50."],
           "“25 and 25 make 50. True.”", [COINS([25, 25]), NL(0, 50, [0, 25, "+25"], [25, 50, "+25"], step=5)]),
         S(["Put out 50 dh in coins.", "Pay 20 dh, then 15 dh.", "Count what is left: 15."], ["Draw a bar of 50.", "Mark 20 and 15. The rest is 15."],
@@ -298,3 +298,13 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['7 dh', '8 dh', '9 dh'], answer='8 dh', correct_when='Points to or taps 8 dh: 8 dh', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Omar', 'value': 30}, {'label': 'Sara', 'value': 22}], 'diff': '?', 'unit': 'dh'}),
     ],
 })
+
+# ---------- L3 word problems (Tim, 11 Dec): Read, Circle, Draw, Write, Solve; G1 reads as a class echo ----------
+import defs._wordprob as WP  # noqa: E402
+_g = "g1"
+WP.rcdws(L, {}, {
+    ("wedo", 2): dict(steps=WP.R(_g, "50 dh and the juice price", "Draw a Take away bar.", "Write 50 − 20 = ?",
+                                 "Solve: 50 − 20 = 30.", "Check: 30 + 20 = 50.", "Why? Point to the part left.")),
+    ("youdo", 6): dict(steps=WP.two(_g, "50, 20 and 15", "Put together", "20 + 15 = 35", "Take away", "50 − 35 = 15", "Point to the 35 spent.")),
+})
+WP.learn(L, _g, "Read, Circle, Draw, Write, Solve.<br>Add the prices to find the total.")

@@ -1,7 +1,7 @@
 """Grade 3 · Comparison, sum and difference.
 Sources: WRM Y4 Summer Block 5 (Statistics) Step 2 teaching slides, worksheet, answers, TA pre-teach and its Guide D
 teaching guide (Curriculum Hub). Read the scale or the key first, then choose the operation: compare (greater than,
-less than), difference (how many more or fewer: subtract), total (in all: add). A bar model over the values shows
+less than), difference (how many more or fewer: subtract), total (put together: add). A bar model over the values shows
 which. Line graphs are the next step. Support-block lesson; the CCSS domain test item for 3.MD.B.3 is practised:
 total and "how many more" from a bar graph with a scale of 2. Multi-step problems get grid paper (work=True).
 Test formats practised: circle 1 answer (a, b, c), True / False with Explain why. Year build yb57."""
@@ -42,16 +42,16 @@ L = dict(
         dict(q=big("13 ○ 6") + CMPW(), a="> (13 is greater than 6)", slide="13 ___ 6: greater than, less than or equal to?"),
     ],
     intro=dict(
-        vocab=[("difference", "how many more or fewer: subtract"), ("total", "all of them added: add"), ("scale", "the numbers up the side of a bar graph")],
+        vocab=[("difference", "how many more or fewer: subtract"), ("total", "all the parts together"), ("scale", "the numbers up the side of a bar graph")],
         svg=SUN(),
         rule="Read the scale first. Read the values. Then choose: how many more or fewer, subtract; in all, add.",
         stem="The difference between ___ and ___ is ___. Altogether there are ___.",
     ),
     ido=[
         dict(prompt="How many more hours of sun on Monday than on Friday?", svg=SUN(), work=fr("{B} more hours"), a="4",
-             notes="Scale in 2s. Monday 7 (between 6 and 8), Friday 3 (between 2 and 4). How many more: subtract. 7 − 3 = 4."),
+             notes="Scale in 2s. Monday 7 (between 6 and 8), Friday 3 (between 2 and 4). Compare: find the gap, subtract. 7 − 3 = 4."),
         dict(prompt="How many hours of sun in all?", svg=SUN(), work=True, a="7 + 4 + 5 + 0 + 3 = 19 hours",
-             notes="In all: add every value. Make 10s first: 7 + 3 = 10, 4 + 5 = 9, 10 + 9 + 0 = 19."),
+             notes="Put together: add every value. Make 10s first: 7 + 3 = 10, 4 + 5 = 9, 10 + 9 + 0 = 19."),
     ],
     wedo=[
         dict(prompt="How many points did Team C score?", svg=PTS(), work=fr("{B} points"), a="13"),
@@ -77,25 +77,25 @@ L = dict(
         dict(prompt="How many hours of sun on Monday and Tuesday in all?", svg=SUN(), work=fr("{B} hours"), a="11"),
     ],
 )
-L["student_intro"] = "In this lesson we will find totals and differences from graphs. Difference: subtract. In all: add."
+L["student_intro"] = "In this lesson we will find totals and differences from graphs. Difference: subtract. Put together: add."
 finish_warm(L, WARM4, "Times table grid for box 1; a 24-hour clock line for box 2; a labeled square for box 3; base ten for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 5 · Step 2 · Comparison, sum and difference"
 L["guide_url"] = "https://drive.google.com/file/d/1F8bPOzP724bz7Gnk4Jc6l-BPFZ5D9Xz-/view"
 L["guide"] = guide(
     one="Read the scale or key first, then choose the operation: compare, difference (subtract) or total (add): “The difference between ___ and ___ is ___.” “Altogether there are ___.”",
-    dnm="read the scale or key BEFORE any calculation (a symbol or interval is not 1); underline the question word: how many more or fewer means subtract, in all or altogether means add.",
+    dnm="read the scale or key BEFORE any calculation (a symbol or interval is not 1); find the question, then draw the bar: Compare for how many more or fewer, Put together for in all.",
     model="Values read off the graph, then a bar model: 2 bars side by side for a difference, one long bar of parts for a total.",
     avoid="Reading symbols or intervals as 1. Mixing difference with total. Line graphs (next step).",
     strands=["times tables (fluency)", "24-hour time (last week)", "perimeter (last month)", "subtract 3-digit numbers (last term)"],
     checks=["9 is 5 more than 4.", "Reads a bar on a scale of 2.", "13 is greater than 6."],
     gate="if students read each interval or symbol as 1, stop: run the instructional assistant pre-teach (key = 4 cars) until they read values through the key or scale.",
-    vocab=[("difference", "how many more or fewer: subtract"), ("total", "all of them added: add"), ("scale", "the numbers up the side of a bar graph")],
+    vocab=[("difference", "how many more or fewer: subtract"), ("total", "all the parts together"), ("scale", "the numbers up the side of a bar graph")],
     words=["“What does one step on the scale stand for?”", "“How many more ___ than ___? Find the difference.”", "“What is the total? Add all the values.”"],
-    routine="Read the scale, read the values, underline the question word, choose add or subtract, draw a quick bar model, calculate, check on the graph.",
+    routine="Read the scale, read the values, find the question, draw a quick bar model (Compare or Put together), calculate, check on the graph.",
     route=["Read the scale or key.", "Read each value, also between gridlines.", "Underline the question word.", "Choose: compare, subtract or add.",
            "Draw a quick bar model, then calculate.", "Check the answer on the graph."],
-    ido_watch=["<b>Reads Monday as 6:</b> “Is it on 6 or between 6 and 8?”", "<b>Adds for “how many more”:</b> “More than means difference: subtract.”"],
+    ido_watch=["<b>Reads Monday as 6:</b> “Is it on 6 or between 6 and 8?”", "<b>Adds for “how many more”:</b> “Compare: find the gap, subtract.”"],
     talk="Partner A reads the values aloud; partner B says “add” or “subtract” and why. Swap.",
     wedo_watch=["<b>Team C = 3 symbols = 3:</b> “Read the key: 1 circle is 4.”", "<b>Leaves out Team B in the total:</b> “Tick each value as you add it.”"],
     stuck="Write each value on its bar first. Then draw 2 bars (difference) or 1 long bar (total).",
@@ -128,10 +128,10 @@ _NOTES = {
     ],
     "ido": [
         N("In this problem we find a difference.", "How many more is a difference: 7 − 3 = 4, the gap between the 2 bars.",
-          ["Read the scale: 2s.", "Monday 7, Friday 3.", "Question word: how many more: subtract.", "7 − 3 = 4."], "Point to the 2 bars, then to the gap.",
+          ["Read the scale: 2s.", "Monday 7, Friday 3.", "Compare: find the gap, subtract.", "7 − 3 = 4."], "Point to the 2 bars, then to the gap.",
           "Draw 2 bars of 7 and 3; shade the gap.", "Adding: 10. Response: " + TQ, say="“How many more? Find the difference.”",
           student="“The difference between 7 and 3 is 4.”", tools=[CMPT(7, "Mon", 3, "Fri"), BAR(DAYS, [7, 4, 5, 0, 3], 2)]),
-        N("In this problem we find a total.", "In all means add every value: 7 + 4 + 5 + 0 + 3 = 19.",
+        N("In this problem we find a total.", "Put together: add every value: 7 + 4 + 5 + 0 + 3 = 19.",
           ["Read every bar.", "Make 10: 7 + 3.", "4 + 5 = 9.", "10 + 9 = 19."], "Frame: “Altogether there are 19 hours.”",
           "Write each value on its bar; tick as you add.", "Forgetting Thursday is 0. Response: “Every day, even 0.”", tools=[BAR(DAYS, [7, 4, 5, 0, 3], 2)]),
     ],
@@ -206,7 +206,7 @@ _SUP = {
           ["Draw 2 bars: 7 and 3.", "Shade the gap: 4."], "“How many more: find the difference. Subtract 7 − 3.”", "Read each bar first and write the number on it.",
           [CMPT(7, "Mon", 3, "Fri"), SUNB]),
         S(["Make a cube tower for each day: 7, 4, 5, 0, 3.", "Join all the towers into 1 long train.", "Count: 19."],
-          ["Draw 1 long bar with 5 parts: 7, 4, 5, 0, 3.", "Add: 7 + 3 = 10, 4 + 5 = 9, 10 + 9 = 19."], "“In all means add every value, even 0.”",
+          ["Draw 1 long bar with 5 parts: 7, 4, 5, 0, 3.", "Add: 7 + 3 = 10, 4 + 5 = 9, 10 + 9 = 19."], "“Put together: add every value, even 0.”",
           "Tick each bar as you add it.", [TOT(7, 4, 5, 0, 3), SUNB]),
     ],
     "wedo": [
@@ -215,9 +215,9 @@ _SUP = {
         S(["Make Team A with 6 cubes and Team C with 13 cubes.", "Which tower is taller? Team C."], ["Write 6 and 13 by the rows.", "The shorter row is less."],
           "“6 is less than 13. The open side faces 13.”", "Point to the longer row first.", [CMPT(6, "A", 13, "C"), {"k": "compare", "a": 6, "b": 13}]),
         S(["Make each team with cubes: 6, 6, 13, 7.", "Join them all. Count: 32."], ["Write each value by its row.", "Add pairs: 6 + 6 = 12, 13 + 7 = 20, 12 + 20 = 32."],
-          "“In all means add every team.”", "Tick each team as you add it.", [TOT(6, 6, 13, 7), PG]),
+          "“Put together: add every team.”", "Tick each team as you add it.", [TOT(6, 6, 13, 7), PG]),
         S(["Make Green with 13 cubes and Blue with 8 cubes.", "Stand them side by side. Count the extra: 5."], ["Write 13 on Green and 8 on Blue.", "Draw 2 bars and shade the gap."],
-          "“Green ends between 12 and 14: 13. How many more: subtract 13 − 8.”", "Count on from 8 to 13.", [CMPT(13, "Green", 8, "Blue"), VOTE]),
+          "“Green ends between 12 and 14: 13. Compare: find the gap, subtract 13 − 8.”", "Count on from 8 to 13.", [CMPT(13, "Green", 8, "Blue"), VOTE]),
     ],
     "youdo": [
         S(["Put a ruler across the top of the banana bar.", "Read the scale: 20."], ["Follow the top of the bar to the scale with a finger.", "Write 20 on the bar."],
@@ -227,7 +227,7 @@ _SUP = {
         S(["Make orange with 8 cubes and grape with 6 cubes.", "Count the extra cubes: 2."], ["Draw 2 bars: 8 and 6.", "Shade the gap: 2."],
           "“How many fewer is also a difference: 8 − 6 = 2.”", "Point to the shorter bar: grape has fewer.", [CMPT(8, "Orange", 6, "Grape")]),
         S(["Write each value on a card: 12, 20, 6, 8.", "Put cards that make 20 together: 12 and 8.", "20 + 20 + 6 = 46."], ["Draw 1 long bar with 4 parts.", "Add: 12 + 8 = 20, 20 + 20 = 40, 40 + 6 = 46."],
-          "“In all means add every bar.”", "Tick each bar as you add it.", [TOT(12, 20, 6, 8), FR]),
+          "“Put together: add every bar.”", "Tick each bar as you add it.", [TOT(12, 20, 6, 8), FR]),
         S(["Make apple with 12 cubes and orange with 8 cubes.", "Which tower is taller? Apple."], ["Write 12 and 8 on the bars.", "The taller bar is greater."],
           "“12 is greater than 8. The open side faces 12.”", "Say it with arms: open arms toward 12.", [{"k": "compare", "a": 12, "b": 8}]),
         S(["Make each fruit with cubes.", "Join 2 towers at a time. Which pair makes 20?"], ["Write each value under its bar.", "Add each choice: 12 + 8, 6 + 8, 12 + 6."],
@@ -244,7 +244,7 @@ _SUP = {
         S(["Make Wednesday with 5 cubes and Friday with 3 cubes.", "Count the extra cubes: 2."], ["Draw 2 bars: 5 and 3.", "Shade the gap."],
           "“How many more: find the difference.”", "Exit ticket: support only after the student tries alone.", [CMPT(5, "Wed", 3, "Fri")]),
         S(["Make Monday with 7 cubes and Tuesday with 4 cubes.", "Join them. Count: 11."], ["Draw 1 bar with 2 parts: 7 and 4."],
-          "“In all means add.”", "Exit ticket: support only after the student tries alone.", [TOT(7, 4)]),
+          "“Put together: add.”", "Exit ticket: support only after the student tries alone.", [TOT(7, 4)]),
     ],
 }
 for _sec, _ss in _SUP.items():

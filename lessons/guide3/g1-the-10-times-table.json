@@ -13,8 +13,14 @@
   {"n": 11, "say": "Count the 10s in the bar.", "ask": "What is 7 × 10?", "look_for": {"right": "70 (the whole is 70)", "mistake": "Writes 17, adding."}},
   {"n": 12, "say": "Count in 10s to 80.", "ask": "How many 10s make 80?", "look_for": {"right": "8", "mistake": "Writes 70, taking away 10."}},
   {"n": 13, "say": "10 times as old means 7 × 10.", "ask": "What is 7 × 10?", "look_for": {"right": "70 years old", "mistake": "Writes 17, adding."}},
-  {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "What is 9 × 10?", "look_for": {"right": "1: 30 · 2: 20 · 3: 50 (the whole is 50) · 4: 20, 40, 50 · 5: 90 · 6: False. 0 groups of 10 is 0. · 7: 40, 70 and 100", "mistake": "Says True for 10 × 0 = 10."}},
-  {"n": 15, "say": "Mark your own work with a colored pen.", "ask": "What is 3 × 10?", "look_for": {"right": "1: 30 · 2: 20 · 3: 50 (the whole is 50) · 4: 20, 40, 50 · 5: 90 · 6: False. 0 groups of 10 is 0. · 7: 40, 70 and 100", "mistake": "Writes 13 for 3 × 10, adding."}},
-  {"n": 16, "say": "Show me what you learned today on your own.", "ask": "What is 4 × 10?", "look_for": {"right": "1: 40 · 2: 60 years old", "mistake": "Writes 16 for Gran, adding."}},
-  {"n": 17, "say": "Find Ali's pens, then Sara's, then add.", "ask": "What is 30 + 20?", "look_for": {"right": "30 + 20 = 50 pens", "mistake": "Writes 5 pens, adding the bags."}}
+  {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "What is 9 × 10?", "look_for": {"right": "30", "mistake": "Says True for 10 × 0 = 10."}},
+  {"n": 15, "say": "Now the next problem, on your own.", "ask": "What is your answer to problem 2?", "look_for": {"right": "20", "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."}},
+  {"n": 16, "say": "Now the next problem, on your own.", "ask": "What is your answer to problem 4?", "look_for": {"right": "20, 40, 50", "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."}},
+  {"n": 17, "say": "Now the next problem, on your own.", "ask": "What is your answer to problem 7?", "look_for": {"right": "40, 70 and 100", "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."}},
+  {"n": 18, "say": "Mark your own work with a colored pen.", "ask": "What is 3 × 10?", "look_for": {"right": "1: 30 · 2: 20 · 3: 20, 40, 50 · 4: 40, 70 and 100", "mistake": "Writes 13 for 3 × 10, adding."}},
+  {"n": 19, "say": "Show me what you learned today on your own.", "ask": "What is 4 × 10?", "look_for": {"right": "1: 40 · 2: 60 years old", "mistake": "Writes 16 for Gran, adding."}},
+  {"n": 20, "say": "Start at 1 star and go as far as you can.", "ask": "What is 9 × 10?", "look_for": {"right": "50 (the whole is 50)", "mistake": "Says True for 10 × 0 = 10."}},
+  {"n": 21, "say": "Now the next problem, on your own.", "ask": "What is your answer to problem 5?", "look_for": {"right": "90", "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."}},
+  {"n": 22, "say": "Now the next problem, on your own.", "ask": "What is your answer to problem 6?", "look_for": {"right": "False. 0 groups of 10 is 0.", "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."}},
+  {"n": 23, "say": "Find Ali's pens, then Sara's, then add.", "ask": "What is 30 + 20?", "look_for": {"right": "30 + 20 = 50 pens", "mistake": "Writes 5 pens, adding the bags."}}
  ]}

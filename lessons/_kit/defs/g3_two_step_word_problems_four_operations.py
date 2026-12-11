@@ -364,3 +364,23 @@ set_support_tools(L, {
         ({"k": "barmodel", "mode": "partwhole", "whole": 30, "parts": [7, 7, "?"], "answer": 16, "unit": "QR"}, {"k": "barmodel", "mode": "partwhole", "whole": 30, "parts": [7, 7, "?"], "answer": 16, "unit": "QR"}),
     ],
 })
+
+# ---------- L3 word problems (Tim, 11 Dec): Read, Circle, Draw, Write, Solve, the same routine as G2, one bar per
+# step, with Equal groups bars for × and ÷ ----------
+import defs._wordprob as WP  # noqa: E402
+_g = "g3"
+WP.rcdws(L, {}, {
+    ("ido", 0): dict(steps=WP.two(_g, "3, 5 and 4", "Equal groups", "3 × 5 = 15", "Take away", "15 − 4 = 11", "Point to 15 in both bars.")),
+    ("wedo", 0): dict(steps=WP.two(_g, "4, 6 and 5", "Equal groups", "4 × 6 = 24", "Take away", "24 − 5 = 19", "Point to 24 in both bars.")),
+    ("wedo", 1): dict(steps=WP.two(_g, "18, 3 and 3", "Put together", "18 + 3 = 21", "Equal groups", "21 ÷ 3 = 7", "Point to 21 in both bars.")),
+    ("wedo", 2): dict(steps=WP.two(_g, "QR 50, 2 and QR 15", "Equal groups", "2 × 15 = 30", "Take away", "50 − 30 = 20", "Point to the 30 spent.")),
+    ("wedo", 3): dict(steps=WP.R(_g, "4, 8 and 7", "Draw an Equal groups bar.", "Step 1: 4 × 8 = 32.", "Draw a Take away bar.",
+                                 "Step 2: 32 − 7 = 25.", "39 is more than 32: no sense.", "Why? Point to the 32 in all.")),
+    ("youdo", 0): dict(steps=WP.two(_g, "5, 4 and 6", "Equal groups", "5 × 4 = 20", "Take away", "20 − 6 = 14", "Point to 20 in both bars.")),
+    ("youdo", 1): dict(steps=WP.two(_g, "16, 12 and 4", "Put together", "16 + 12 = 28", "Equal groups", "28 ÷ 4 = 7", "Point to 28 in both bars.")),
+    ("youdo", 2): dict(steps=WP.two(_g, "QR 40, 3 and QR 8", "Equal groups", "3 × 8 = 24", "Take away", "40 − 24 = 16", "Point to the 24 spent.")),
+    ("exit", 0): dict(steps=WP.two(_g, "3, 7 and 4", "Equal groups", "3 × 7 = 21", "Take away", "21 − 4 = 17", "Point to 21 in both bars.")),
+    ("exit", 1): dict(steps=WP.two(_g, "QR 30, 2 and QR 7", "Equal groups", "2 × 7 = 14", "Take away", "30 − 14 = 16", "Point to the 14 spent.")),
+})
+WP.learn(L, _g, "Read, Circle, Draw, Write, Solve.<br>Step 1: find the hidden number.<br>Step 2: use that answer. Does it make sense?")
+WP.vpics(L)

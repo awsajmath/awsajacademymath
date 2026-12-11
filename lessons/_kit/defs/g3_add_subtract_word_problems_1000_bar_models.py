@@ -363,3 +363,14 @@ set_support_tools(L, {
         ({"k": "barmodel", "mode": "partwhole", "whole": 760, "parts": [385, "?"], "answer": 375}, {"k": "barmodel", "mode": "partwhole", "whole": 760, "parts": [385, "?"], "answer": 375}),
     ],
 })
+
+# ---------- L3 word problems (Tim, 11 Dec): Read, Circle, Draw, Write, Solve, the same as G2. The one-step stories get
+# their lines from the automatic pass (lessons.py, defs/_wordprob.auto); M12 for missing numbers ----------
+import defs._wordprob as WP  # noqa: E402
+_g = "g3"
+WP.rcdws(L, {"youdo": [None, None, ("Compare", "560 − 340 = ? · ? = 220")]}, {
+    ("youdo", 6): dict(steps=WP.two(_g, "450, 128 and 135", "Put together", "128 + 135 = 263", "Take away", "450 − 263 = 187",
+                                    "Point to 263 in both bars.")),
+}, g=_g)
+WP.learn(L, _g, "Read, Circle, Draw, Write, Solve.<br>? on the whole: add.<br>? on a part: subtract.")
+WP.vpics(L)
