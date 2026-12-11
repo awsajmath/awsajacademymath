@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Draw 2D shapes",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Draw_2D_shapes-exit-1",
+   "n": 1,
+   "prompt": "Draw a shape with 5 straight sides. Name it.",
+   "kind": "text",
+   "answer_line": "It is a ________",
+   "read_aloud": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture.",
+   "ccss": "1.G.A.1, 2.G.A.1, K.G.B.5",
+   "source_lesson": {
+    "title": "Draw 2D shapes",
+    "url": "lessons/g1-draw-2d-shapes/",
+    "problem": "Exit 1"
+   },
+   "answer": "pentagon (5 sides and 5 vertices)",
+   "answer_full": "pentagon (5 sides and 5 vertices)",
+   "svg": "<svg data-write=\"1\" style=\"min-height:30mm\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 324 204\" width=\"324\" height=\"204\"><line x1=\"12\" y1=\"12\" x2=\"12\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"42\" y1=\"12\" x2=\"42\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"12\" x2=\"72\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"102\" y1=\"12\" x2=\"102\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"132\" y1=\"12\" x2=\"132\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"162\" y1=\"12\" x2=\"162\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"192\" y1=\"12\" x2=\"192\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"222\" y1=\"12\" x2=\"222\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"252\" y1=\"12\" x2=\"252\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"282\" y1=\"12\" x2=\"282\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"312\" y1=\"12\" x2=\"312\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"12\" y1=\"12\" x2=\"312\" y2=\"12\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"12\" y1=\"42\" x2=\"312\" y2=\"42\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"12\" y1=\"72\" x2=\"312\" y2=\"72\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"12\" y1=\"102\" x2=\"312\" y2=\"102\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"12\" y1=\"132\" x2=\"312\" y2=\"132\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"12\" y1=\"162\" x2=\"312\" y2=\"162\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/><line x1=\"12\" y1=\"192\" x2=\"312\" y2=\"192\" stroke=\"#aab6c2\" stroke-width=\"1.4\"/></svg>",
+   "work": "<p class=\"frame\">It is a ________</p>",
+   "teacher": {
+    "introduce": "In this problem we draw a shape with 5 straight sides.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow a ruler and a shape tile to trace."
+   }
+  },
+  {
+   "id": "G1_Draw_2D_shapes-exit-2",
+   "n": 2,
+   "prompt": "Can you draw 2 rectangles that are the same?",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture.",
+   "ccss": "1.G.A.1, 2.G.A.1, K.G.B.5",
+   "source_lesson": {
+    "title": "Draw 2D shapes",
+    "url": "lessons/g1-draw-2d-shapes/",
+    "problem": "Exit 2"
+   },
+   "answer": "Yes (true): draw the same rectangle twice.",
+   "answer_full": "Yes (true): draw the same rectangle twice.",
+   "svg": "<svg data-write=\"1\" style=\"min-height:30mm\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 324 204\" width=\"324\" height=\"204\"><circle cx=\"12\" cy=\"12\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"12\" cy=\"42\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"12\" cy=\"72\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"12\" cy=\"102\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"12\" cy=\"132\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"12\" cy=\"162\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"12\" cy=\"192\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"42\" cy=\"12\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"42\" cy=\"42\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"42\" cy=\"72\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"42\" cy=\"102\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"42\" cy=\"132\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"42\" cy=\"162\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"42\" cy=\"192\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"72\" cy=\"12\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"72\" cy=\"42\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"72\" cy=\"72\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"72\" cy=\"102\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"72\" cy=\"132\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"72\" cy=\"162\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"72\" cy=\"192\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"102\" cy=\"12\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"102\" cy=\"42\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"102\" cy=\"72\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"102\" cy=\"102\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"102\" cy=\"132\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"102\" cy=\"162\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"102\" cy=\"192\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"132\" cy=\"12\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"132\" cy=\"42\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"132\" cy=\"72\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"132\" cy=\"102\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"132\" cy=\"132\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"132\" cy=\"162\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"132\" cy=\"192\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"162\" cy=\"12\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"162\" cy=\"42\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"162\" cy=\"72\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"162\" cy=\"102\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"162\" cy=\"132\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"162\" cy=\"162\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"162\" cy=\"192\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"192\" cy=\"12\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"192\" cy=\"42\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"192\" cy=\"72\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"192\" cy=\"102\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"192\" cy=\"132\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"192\" cy=\"162\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"192\" cy=\"192\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"222\" cy=\"12\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"222\" cy=\"42\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"222\" cy=\"72\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"222\" cy=\"102\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"222\" cy=\"132\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"222\" cy=\"162\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"222\" cy=\"192\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"252\" cy=\"12\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"252\" cy=\"42\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"252\" cy=\"72\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"252\" cy=\"102\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"252\" cy=\"132\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"252\" cy=\"162\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"252\" cy=\"192\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"282\" cy=\"12\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"282\" cy=\"42\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"282\" cy=\"72\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"282\" cy=\"102\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"282\" cy=\"132\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"282\" cy=\"162\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"282\" cy=\"192\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"312\" cy=\"12\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"312\" cy=\"42\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"312\" cy=\"72\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"312\" cy=\"102\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"312\" cy=\"132\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"312\" cy=\"162\" r=\"3.4\" fill=\"#56616c\"/><circle cx=\"312\" cy=\"192\" r=\"3.4\" fill=\"#56616c\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we draw 2 rectangles that are the same.",
+    "ell": "Teach “the same”: same size, same shape.",
+    "tier2": "Allow a geoboard to try it first."
+   }
+  }
+ ]
+}

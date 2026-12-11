@@ -11,7 +11,7 @@
   {"n": 9, "say": "I add 3/5 + 3/5 + 2/5.", "ask": "Is 8 fifths more than 1 whole?", "look_for": {"right": "8/5 = 1 3/5", "mistake": "Stops at 8/5 and does not see 1 whole and 3 fifths."}},
   {"n": 10, "say": "The whole is 6/9 and one part is 2/9.", "ask": "What is the missing part?", "look_for": {"right": "4/9", "mistake": "Writes 8/9: adds the parts instead of finding the missing one."}},
   {"n": 11, "say": "Let's add 2/5 + 4/5.", "ask": "How many fifths make 1 whole?", "look_for": {"right": "6/5 = 1 1/5", "mistake": "Writes 6/10: adds the denominators."}},
-  {"n": 12, "say": "Start at 4/9 and count on 8 ninths.", "ask": "Where do we land after 8 hops?", "look_for": {"right": "12/9 (= 1 3/9)", "mistake": "Says 11/9: counts the start mark as the first hop."}},
+  {"n": 12, "say": "Start at 4/9 and count on 8 ninths.", "ask": "Where do we land after 8 jumps?", "look_for": {"right": "12/9 (= 1 3/9)", "mistake": "Says 11/9: counts the start mark as the first jump."}},
   {"n": 13, "say": "Tiny says 4/10 + 5/10 = 9/20.", "ask": "Did the parts get smaller?", "look_for": {"right": "No. 4/10 + 5/10 = 9/10.", "mistake": "Agrees with Tiny because 10 + 10 = 20."}},
   {"n": 14, "say": "Add 1 fifth + 2 fifths.", "ask": "What is 5 + 2?", "look_for": {"right": "3/5", "mistake": "Writes 3 tenths."}},
   {"n": 15, "say": "Add 3 fractions.", "ask": "Then check: is the top bigger than the bottom?", "look_for": {"right": "14/11 = 1 3/11", "mistake": "Adds only two numerators (8 elevenths)."}},
