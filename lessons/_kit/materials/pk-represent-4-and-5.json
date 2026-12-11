@@ -1,0 +1,160 @@
+{
+ "slug": "pk-represent-4-and-5",
+ "title": "Represent 4 and 5",
+ "grade": "PK",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "straws",
+  "ten_frames",
+  "plates",
+  "paper_to_fold",
+  "objects"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 5 counters on a five frame: full.",
+   "sources": [
+    "Warm-up 1",
+    "Check 6",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "2 · ★",
+    "Exit 1",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Make 2 dough cakes: 5 straws and 4 straws.",
+   "sources": [
+    "We Do (slide 13)",
+    "You Do (slide 19)"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Move each shell into a five frame box as you count.",
+   "sources": [
+    "Check 5",
+    "We Do (slide 12)",
+    "Exit 1",
+    "You Do (slide 20)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Put 1 date on one plate and 3 on another.",
+   "sources": [
+    "We Do (slide 10)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fold some down: show 3 on one hand, 2 on the other.",
+   "sources": [
+    "We Do (slide 11)"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "5 objects per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "Put 5 real shells in a line.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "You Do (slide 18)"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/pk-represent-4-and-5/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/pk-represent-4-and-5/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/pk-represent-4-and-5/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "dots",
+   "name": "Dot paper / dot cards"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  }
+ ],
+ "support_line": "Counters to place on the pictures; a five frame to check 4 or 5.",
+ "problems_scanned": 28
+}

@@ -1,0 +1,168 @@
+{
+ "slug": "g5-compare-and-order-any-integers",
+ "title": "Compare and order any integers",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "number_line",
+  "pv_chart",
+  "digit_cards",
+  "pv_counters",
+  "paper_to_fold",
+  "meter_stick"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 7 rows of 9 counters.",
+   "sources": [
+    "Warm-up 1",
+    "We Do (slide 14)"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Mark 2,500,000 on a number line from 2,000,000 to 3,000,000.",
+   "sources": [
+    "You Do (slide 19)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 45,312 in a place value chart with number cards, ones under ones.",
+   "sources": [
+    "Check 5",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "... 8 more"
+   ]
+  },
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 45,312 in a place value chart with number cards, ones under ones.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "1 · ★",
+    "... 6 more"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Show both numbers with place value counters.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Give a paper rectangle and a folded square corner.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "meter_stick",
+   "item": "Meter stick or tape measure",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "paper meter strip (4 joined 25 cm strips)",
+   "used_in": "warm-up or check only",
+   "example": "Lay 3 meter sticks end to end.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-compare-and-order-any-integers/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-compare-and-order-any-integers/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "numcards",
+   "name": "Number cards"
+  }
+ ],
+ "support_line": "Place value charts to M, number cards, number lines.",
+ "problems_scanned": 35
+}

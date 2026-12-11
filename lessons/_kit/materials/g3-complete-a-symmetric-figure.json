@@ -1,0 +1,201 @@
+{
+ "slug": "g3-complete-a-symmetric-figure",
+ "title": "Complete a symmetric figure",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "straws",
+  "paper_to_fold",
+  "ruler",
+  "grid_paper",
+  "mirror",
+  "pv_counters",
+  "coins_notes",
+  "clock"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 6 rows of 8 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 15 more"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Make a square with 4 equal straws.",
+   "sources": [
+    "Check 7",
+    "We Do (slide 11)",
+    "You Do (slide 19)",
+    "You Do (slide 20)",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut out a paper rectangle.",
+   "sources": [
+    "Check 5",
+    "You Do (slide 16)",
+    "3 · ★★★"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a ruler on the desk as the mirror line.",
+   "sources": [
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fold the grid paper on the diagonal line.",
+   "sources": [
+    "You Do (slide 16)",
+    "3 · ★★★",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "mirror",
+   "item": "Mirror",
+   "amount": "1 mirror per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "fold the paper on the line",
+   "used_in": "lesson",
+   "example": "Put a mirror on the line.",
+   "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 22)",
+    "You Do (slide 23)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 456 and 378 with place value counters.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put out 250 dh: 2 notes of QR 1 and a 50 dh coin.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Set a clock to 3:40.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-complete-a-symmetric-figure/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-complete-a-symmetric-figure/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "shapes2d",
+   "name": "2D shapes"
+  },
+  {
+   "id": "dots",
+   "name": "Dot paper / dot cards"
+  }
+ ],
+ "support_line": "Square grid paper, small mirrors, tracing paper, colored counters for the squares, red pens for the mirror line.",
+ "problems_scanned": 34
+}

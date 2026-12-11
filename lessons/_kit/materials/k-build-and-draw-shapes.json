@@ -1,0 +1,194 @@
+{
+ "slug": "k-build-and-draw-shapes",
+ "title": "Build and draw shapes",
+ "grade": "K",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "straws",
+  "word_cards",
+  "geoboard",
+  "grid_paper",
+  "cubes",
+  "ten_frames",
+  "tiles"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 3 counters on a geoboard or dot paper.",
+   "sources": [
+    "Warm-up 3",
+    "Check 7",
+    "You Do (slide 18)",
+    "6 · ★★"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Give 6 straws and 6 balls of play dough.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "... 11 more"
+   ]
+  },
+  {
+   "id": "word_cards",
+   "item": "Word or picture cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Real sticks or straws and play dough; dot paper; a shape card to copy.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "geoboard",
+   "item": "Geoboard and bands",
+   "amount": "1 board per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "dot paper",
+   "used_in": "lesson",
+   "example": "Make a square on a geoboard with a band, 2 pegs each way.",
+   "sources": [
+    "We Do (slide 11)",
+    "You Do (slide 16)",
+    "You Do (slide 18)",
+    "4 · ★★",
+    "6 · ★★"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 3 counters on a geoboard or dot paper.",
+   "sources": [
+    "You Do (slide 18)",
+    "6 · ★★",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 4 cubes and 1 cube.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "2 frames per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Show 2 full ten frames: 20.",
+   "sources": [
+    "Warm-up 3",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on each corner of a square tile.",
+   "sources": [
+    "Check 7"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/k-build-and-draw-shapes/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/k-build-and-draw-shapes/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/k-build-and-draw-shapes/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "shapes2d",
+   "name": "2D shapes"
+  },
+  {
+   "id": "dots",
+   "name": "Dot paper / dot cards"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  }
+ ],
+ "support_line": "Real sticks or straws and play dough; dot paper; a shape card to copy.",
+ "problems_scanned": 36
+}

@@ -1,0 +1,138 @@
+{
+ "slug": "pk-give-instructions-to-build",
+ "title": "Give instructions to build",
+ "grade": "PK",
+ "class_size": 10,
+ "manipulatives": [
+  "cubes",
+  "objects",
+  "counters",
+  "ten_frames",
+  "plates"
+ ],
+ "materials": [
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 2 towers: 3 cubes and 3 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Check 6",
+    "We Do (slide 12)"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "Put a toy cat on a table, then under it.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 6 counters and 2 plates out.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Move the counters into a ten frame: 5 and 1 more.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Put 6 counters and 2 plates out.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/pk-give-instructions-to-build/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/pk-give-instructions-to-build/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/pk-give-instructions-to-build/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "objects",
+   "name": "Picture counters"
+  },
+  {
+   "id": "position",
+   "name": "Position"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  }
+ ],
+ "support_line": "Real small-world animals: place the animal first, then circle or draw.",
+ "problems_scanned": 25
+}

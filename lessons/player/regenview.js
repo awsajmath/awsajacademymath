@@ -101,7 +101,50 @@
       '<div class="rg-pic rg-focus" style="--fs:1.6"><div class="rg-frame rg-tf' + (tap ? ' rg-tftap' : '') + '" role="group" aria-label="Circle one on each line">' + cells + '</div></div>' +
       (key && p.key.mistake ? '<div class="rg-keynote">Key: ' + esc(p.key.mistake) + '</div>' : '');
   }
+  /* ================================================================ the word-problem bank (lessons/regen/types/wp.js; L1, Tim 11 Dec)
+     Read, Circle, Draw, Write, Solve. Easy and medium problems show every row; a hard problem (band 2) shows only the story
+     and the Write and Solve boxes (the scaffold fades). The vocabulary line ("How many more: find the difference.") shows
+     on screen and in the key, never on the printed student page. The key circles the numbers and the unit in red, fills
+     the bar, the number sentence and the answer, and names the common mistake. K: the teacher reads aloud; the objects
+     are the picture. */
+  function wpStory(p, key) {
+    var w = p.meta.wp, t = esc((p.story ? p.story + ' ' : '') + p.prompt);
+    if (!key) return t;
+    var done = {};
+    w.known.forEach(function (n) {                   // circle each number once, where the story gives it
+      if (done[n]) return; done[n] = 1;
+      t = t.replace(new RegExp('(^|[^\\d,.])(' + n.replace(/[.,]/g, '\\$&') + ')(?![\\d,]|\\.\\d)'), '$1<span class="rg-wp-c">$2</span>');
+    });
+    var u = esc(w.unit), i = t.lastIndexOf(u);       // and the unit in the question
+    return i >= 0 ? t.slice(0, i) + '<span class="rg-wp-c">' + u + '</span>' + t.slice(i + u.length) : t;
+  }
+  function wpHTML(p, opts) {
+    var w = p.meta.wp, key = !!opts.key, paper = !!opts.paper, faded = w.rows === 'faded', K = w.grade === 'K';
+    var row = function (tag, body, cls) { return '<div class="rg-wp-row' + (cls ? ' ' + cls : '') + '"><span class="rg-wp-tag">' + tag + '</span>' + body + '</div>'; };
+    var blankEq = '<span class="rg-wp-eq"><span class="rg-wp-ln"></span><span class="rg-wp-op"></span><span class="rg-wp-ln"></span><span>=</span><span class="rg-wp-ln"></span></span>';
+    var eq = key ? '<span class="rg-wp-eq rg-wp-key">' + esc(w.eq) + '</span>' : blankEq;
+    var cm = p.boxSize * (opts.scale || 1) * (paper ? 0.8 : 0.85);
+    var ans = '<span class="rg-ans rg-wp-ans">' + p.boxes.map(function (b, i) { return boxHTML(b, p.answerParts[i], cm, key); }).join('') + '<span class="rg-wp-unit">' + esc(w.unit) + '</span></span>';
+    // the Draw space: on screen the bar with its numbers and ?; on the student page an outline (easy) or an empty box
+    // (medium); the key fills it. K: the objects everywhere.
+    var pic = K ? p.picture : key ? w.pictureKey : !paper ? p.picture : w.band === 0 ? w.pictureBlank : '';
+    var read = K ? 'Teacher reads it two times. Class says it back.' : w.grade === 'G1' ? 'Read it two times. Class echo.' : 'Read it two times.';
+    var h = '<div class="rg-wp' + (faded ? ' rg-wp-faded' : '') + (K ? ' rg-wp-k' : '') + (paper ? ' rg-wp-paper' : '') + '">' +
+      '<div class="rg-wp-head">' + (opts.number != null ? '<span class="rg-n rg-wp-n">' + opts.number + '</span>' : '') +
+      '<div class="rg-wp-story">' + (K ? '<span class="rg-wp-ra">Teacher reads aloud.</span> ' : '') + wpStory(p, key) + '</div></div>' +
+      (!paper || key ? '<div class="rg-wp-vocab">' + esc(w.vocab) + '</div>' : '');
+    if (faded) h += '<div class="rg-wp-grid">' + row('Write', eq) + row('Solve', ans) + '</div>';
+    else h += '<div class="rg-wp-grid">' +
+      row('Read', '<span class="rg-wp-do">' + read + '</span><span class="rg-wp-tick"></span><span class="rg-wp-tick"></span>') +
+      row('Circle', '<span class="rg-wp-do">Circle the numbers and the unit.</span>') +
+      row('Write', eq) + row('Solve', ans) +
+      '<div class="rg-wp-draw"><span class="rg-wp-tag">Draw</span><span class="rg-wp-do">' + (K ? 'Show it with counters.' : 'Draw ' + (/^[AEIOU]/.test(w.schema) ? 'an ' : 'a ') + esc(w.schema) + ' bar.') + '</span>' +
+      '<div class="rg-wp-bar' + (pic ? '' : ' rg-wp-empty') + '">' + pic + '</div></div></div>';
+    if (key) h += '<div class="rg-keynote">' + (p.key.mistake ? 'Common mistake: ' + esc(p.key.mistake) + ' ' : '') + esc(w.why) + '</div>';
+    return h + '</div>';
+  }
   function problemHTML(p, opts) {
+    if (p.meta && p.meta.wp) return wpHTML(p, opts || {});
     if (p.choices && p.choices.style === 'rows') return rowsHTML(p, opts || {});
     if (STRAND[p.type]) return S.problemHTML(p, opts);
     opts = opts || {};
@@ -212,7 +255,30 @@
   // (Tim, 6 Dec), 3 problems to a page in one column
   var WIDE = 330, WIDE_PER = 3;
   function picWidth(p) { var m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(String((p && p.picture) || '')); return m ? +m[1] : 0; }
+  // word problems (meta.wp): one column; a problem with every row takes a quarter of the page, a faded (hard) one 3/16
+  function wpSheets(ps) {
+    var out = [], cur = [], used = 0;
+    ps.forEach(function (p) { var u = p.meta.wp.rows === 'faded' ? 3 : 4; if (used + u > 16) { out.push(cur); cur = []; used = 0; } cur.push(p); used += u; });
+    if (cur.length) out.push(cur);
+    return out;
+  }
   function pageHTML(pg, meta, key) {
+    if (pg.problems[0] && pg.problems[0].meta && pg.problems[0].meta.wp) {
+      var ws = wpSheets(pg.problems);
+      return ws.map(function (ps, si) {
+        var of = ws.length > 1 ? ' · page ' + (si + 1) + ' of ' + ws.length : '';
+        return '<div class="rg-pagewrap"><div class="rg-page rg-wpp">' +
+          '<div class="rg-top">Name:<span class="rg-l"></span>Date:<span class="rg-d"></span></div>' +
+          (key ? '<span class="rg-keytag">Key</span>' : '') + '<span class="rg-lvl">' + esc(pg.level === 'mixed' ? 'Mixed' : pg.level === 'ladder' ? (meta.level || 'Level') : LEVEL_NAME[pg.level]) + '</span>' +
+          '<h2>' + esc(meta.heading || 'Practice page') + '</h2><div class="rg-sub">' + esc(meta.title) + (meta.sub ? ' · ' + esc(meta.sub) : '') + ' · ' + pg.count + ' problems, easy to hard' + esc(of) + '</div>' +
+          '<div class="rg-rule"></div><div class="rg-grid" style="grid-template-columns:1fr;grid-template-rows:' + (function () {
+            var u = ps.map(function (p) { return p.meta.wp.rows === 'faded' ? 3 : 4; }), left = 16 - u.reduce(function (a, b) { return a + b; }, 0);
+            return u.map(function (x) { return x + 'fr'; }).join(' ') + (left > 0 ? ' ' + left + 'fr' : '');   // a short last page keeps the same cell size
+          })() + '">' +
+          ps.map(function (p) { return '<div class="rg-wpc"><span class="rg-stars">' + '★'.repeat(p.stars) + '</span>' + wpHTML(p, { key: key, paper: true, scale: 0.85, number: p.number }) + '</div>'; }).join('') +
+          '</div><div class="rg-foot"><span>' + esc(meta.grade || '') + ' · ' + esc(meta.heading || 'Practice page') + (key ? ' · Key' : '') + esc(of) + ' · version ' + esc(pg.code) + '</span><span>Awsaj Academy</span></div></div></div>';
+      }).join('');
+    }
     var wide = pg.problems.some(function (p) { return picWidth(p) > WIDE; });
     var per = wide ? WIDE_PER : pg.count, sheets = [];
     for (var i = 0; i < pg.problems.length; i += per) sheets.push(pg.problems.slice(i, i + per));
@@ -296,6 +362,14 @@
     for (var i = 0; box.scrollHeight > box.clientHeight + 1 && z > minZ && i < 16; i++) { z *= 0.92; setAll(box, z); }
     return z;
   }
+  // a word-problem cell (pageHTML, meta.wp): the whole problem shrinks together until it fits its share of the page
+  function fitWP(root) {
+    root.querySelectorAll('.rg-wpc').forEach(function (c) {
+      var w = c.querySelector('.rg-wp'); if (!w) return;
+      w.style.zoom = ''; var z = 1;
+      for (var i = 0; c.scrollHeight > c.clientHeight + 1 && i < 12; i++) { z *= 0.95; w.style.zoom = z.toFixed(3); }
+    });
+  }
   function fitBodies(root) {
     root.querySelectorAll('.rgv .rg-body').forEach(function (b) {
       kidsOf(b, []).forEach(function (k) { if (!k.matches('.rg-frame, .rg-ans')) k.style.zoom = ''; });
@@ -313,6 +387,6 @@
   window.AwsajRegenView = {
     problemHTML: problemHTML, pageHTML: pageHTML,
     strand: function (t, on) { if (on !== undefined) STRAND[t] = !!on; return !!STRAND[t]; },
-    fit: function (root) { root = root || document; fitPictures(root); fitLines(root); fitCells(root); fitBodies(root); }
+    fit: function (root) { root = root || document; fitPictures(root); fitLines(root); fitCells(root); fitWP(root); fitBodies(root); }
   };
 })();

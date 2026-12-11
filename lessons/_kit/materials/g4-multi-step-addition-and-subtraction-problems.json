@@ -1,0 +1,197 @@
+{
+ "slug": "g4-multi-step-addition-and-subtraction-problems",
+ "title": "Multi-step addition and subtraction problems",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "paper_to_fold",
+  "coins_notes",
+  "grid_paper",
+  "whiteboard",
+  "pv_counters",
+  "straws",
+  "fraction_pieces"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Use 123 counters (or a 123 strip).",
+   "sources": [
+    "Warm-up 1",
+    "You Do (slide 14)",
+    "1 · ★"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "45 cubes per student (495 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 45,
+   "class_total": 495,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a tower of 45 cubes and a tower of 30.",
+   "sources": [
+    "Warm-up 3",
+    "Check 6",
+    "Exit 1"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fold off 304 for Tuesday: the rest is 348.",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "You Do (slide 19)",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count out QR 1,000 in play notes.",
+   "sources": [
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "2 · ★★"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Bar model strips, mini whiteboards, place value counters and grid paper for the column method.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "whiteboard",
+   "item": "Mini whiteboard and pen",
+   "amount": "1 board per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "laminated blank card",
+   "used_in": "lesson",
+   "example": "Bar model strips, mini whiteboards, place value counters and grid paper for the column method.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 7,114 with place value counters.",
+   "sources": [
+    "Check 5",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Make the rectangle with 6 cm and 4 cm straws.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "fraction_pieces",
+   "item": "Fraction strips or pieces",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay a thirds fraction strip on a sixths strip.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-multi-step-addition-and-subtraction-problems/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-multi-step-addition-and-subtraction-problems/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "column",
+   "name": "Column method (+, −, ×, ÷)"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "partwhole",
+   "name": "Part-whole model (number bond)"
+  }
+ ],
+ "support_line": "Bar model strips, mini whiteboards, place value counters and grid paper for the column method.",
+ "problems_scanned": 36
+}

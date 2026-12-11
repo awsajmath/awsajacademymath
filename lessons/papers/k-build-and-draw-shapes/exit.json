@@ -57,12 +57,12 @@
    "answer": "any rectangle: 2 long sides, 2 short sides",
    "answer_full": "any rectangle: 2 long sides, 2 short sides",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 268 148\" width=\"268\" height=\"148\"><circle cx=\"14\" cy=\"14\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"14\" cy=\"54\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"14\" cy=\"94\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"14\" cy=\"134\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"54\" cy=\"14\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"54\" cy=\"54\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"54\" cy=\"94\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"54\" cy=\"134\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"94\" cy=\"14\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"94\" cy=\"54\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"94\" cy=\"94\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"94\" cy=\"134\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"134\" cy=\"14\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"134\" cy=\"54\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"134\" cy=\"94\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"134\" cy=\"134\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"174\" cy=\"14\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"174\" cy=\"54\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"174\" cy=\"94\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"174\" cy=\"134\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"214\" cy=\"14\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"214\" cy=\"54\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"214\" cy=\"94\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"214\" cy=\"134\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"254\" cy=\"14\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"254\" cy=\"54\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"254\" cy=\"94\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"254\" cy=\"134\" r=\"3.6\" fill=\"#56616c\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we draw a rectangle.",
     "ell": "Read the prompt aloud.",
     "tier2": "Allow 4 circled dots."
-   },
-   "inline_answer": true
+   }
   }
  ]
 }

@@ -45,11 +45,29 @@
     winW: (ctx, AW) => Math.min(AW, 1300),
     init(cfg) {
       const has = Object.keys(cfg).some(k => k !== 'k');
+      // a problem that compares, adds or subtracts 2 or more fractions loads ALL of them (M18, Tim 8 Dec): stacked bars of
+      // the same whole, lined up at the left, each with its own label and Parts / Shaded
+      const all = has && !Array.isArray(cfg.models) ? def.allFracs(cfg) : null;
+      if (all) { const M2 = all.models.slice(0, MAXB).map(bar); return { m: M2, b: 0, lab: cfg.labelParts === true, cap: cfg.caption ? String(cfg.caption) : '', rev: {}, cmp: all.cmp }; }
       const M = TK.models(has ? cfg : { den: 4, shaded: 3 });
       const m = M.list.slice(0, MAXB).map(bar);
       // the old one-bar set-up: its answer / answers belong to its only bar
       if (!Array.isArray(cfg.models) && m[0].tgt == null && W1.isQ(cfg.shaded)) m[0] = bar(cfg);
       return { m, b: 0, lab: cfg.labelParts === true, cap: cfg.caption ? String(cfg.caption) : '', rev: {} };
+    },
+    // the problem's own fractions, when it compares (greater, less, order, <, >) or adds / subtracts 2 or more of them
+    allFracs(cfg) {
+      let t = ''; try { t = TK.textOf(TK.probEl()) || ''; } catch (e) { return null; }
+      const seen = [], fr = [];
+      String(t).replace(/(?:^|[^\d\/])(\d{1,3})\s*\/\s*(\d{1,3})(?![\d\/])/g, (m, n, d) => { const k = n + '/' + d; if (+d >= 1 && +d <= 100 && !seen.includes(k)) { seen.push(k); fr.push([+n, +d]); } return m; });
+      if (fr.length < 2) return null;
+      const cmp = /\b(greater|greatest|less|least|smaller|smallest|larger|largest|bigger|biggest|compare|order|more|fewer|same|equal)\b|[<>]/i.test(t);
+      const op = /[+−–]|\badd\b|\bsubtract\b|\bsum\b|\bdifference\b|\btake away\b/i.test(t);
+      if (!cmp && !op) return null;
+      const models = fr.map(([n, d]) => ({ den: d, shaded: n, name: n + '/' + d }));
+      // the old set-up's answer bar (shaded "?") stays, under the problem's fractions
+      if (W1.isQ(cfg.shaded) && !cmp) models.push(Object.assign({}, cfg, { name: '?' }));
+      return { models, cmp: cmp && !op };
     },
     col0: () => ({}),
     fix(ctx) { const s = ctx.s; if (!Array.isArray(s.m) || !s.m.length) s.m = [bar({ den: 4, shaded: 0 })]; s.b = clamp(s.b || 0, 0, s.m.length - 1); },
@@ -59,7 +77,7 @@
       s.m.forEach((m, b) => { out.push(nameOf(m.d, 2), '1/' + m.d); if (m.name) out.push(m.name); if (!isHid(ctx, b)) out.push(cnt(m) + '/' + m.d); });
       return out;
     },
-    hasAnswer: ctx => ctx.s.m.some(m => m.tgt != null),
+    hasAnswer: ctx => !!ctx.s.cmp || ctx.s.m.some(m => m.tgt != null),
     read: () => [],
     controls(ctx) {
       // one row under the picture (Parts, Shaded) for the bar picked (tap a bar's fraction to pick it; it is outlined)
@@ -119,7 +137,23 @@
     },
     // its own steps: shade the answer bar one part at a time (up to 10 steps), each part lit, with the running total
     steps(ctx) {
-      const s = ctx.s, b = s.m.findIndex(m => m.tgt != null); if (b < 0) return [];
+      const s = ctx.s;
+      // compare: shade each fraction on its own bar, one bar per step, then point to the longer shaded part
+      if (s.cmp && s.m.length > 1) {
+        const want = s.m.map(m => cnt(m)), val = s.m.map((m, i) => want[i] / m.d), out = [];
+        const upTo = (S, k) => S.m.forEach((m, i) => this.setN({ s: S }, i, i <= k ? want[i] : 0));
+        s.m.forEach((m, i) => { const ids = []; for (let j = 0; j < want[i]; j++) ids.push(`[data-i="${i}:${j}"]`);
+          out.push({ say: `Bar ${i + 1}: ${m.d} equal parts. Shade ${want[i]} of them: ${want[i]}/${m.d}.`, run: S => upTo(S, i), hi: ids }); });
+        const mx = Math.max(...val), mn = Math.min(...val), top = val.map((v, i) => Math.abs(v - mx) < 1e-9 ? i : -1).filter(i => i >= 0);
+        const nm = i => `${want[i]}/${s.m[i].d}`, ids = [];
+        top.forEach(i => { for (let j = 0; j < want[i]; j++) ids.push(`[data-i="${i}:${j}"]`); });
+        const say = Math.abs(mx - mn) < 1e-9 ? `The shaded parts are the same length, so ${s.m.map((_, i) => nm(i)).join(' = ')}.`
+          : top.length === 1 ? `The ${nm(top[0])} bar has the longest shaded part, so ${nm(top[0])} is the greatest.`.replace('longest', s.m.length === 2 ? 'longer' : 'longest').replace('the greatest', s.m.length === 2 ? 'greater' : 'the greatest')
+          : `The longest shaded parts: ${top.map(nm).join(' and ')}.`;
+        out.push({ say, run: S => { upTo(S, S.m.length - 1); S.col = {}; top.forEach(i => { for (let j = 0; j < want[i]; j++) S.col[i + ':' + j] = '#2E7D32'; }); }, hi: ids });
+        return out;
+      }
+      const b = s.m.findIndex(m => m.tgt != null); if (b < 0) return [];
       const m = s.m[b], n = m.tgt, d = m.d, per = Math.max(1, Math.ceil(n / 10)), out = [];
       for (let p = 0; p < n; p += per) {
         const v = Math.min(n, p + per), add = v - p, ids = [];

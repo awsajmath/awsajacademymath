@@ -1,0 +1,148 @@
+{
+ "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+ "title": "Customary capacity: cups, pints, quarts and gallons",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "plates",
+  "containers",
+  "counters",
+  "cubes",
+  "clock",
+  "string"
+ ],
+ "materials": [
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Pour each pint into 2 cups: 4 cups.",
+   "sources": [
+    "Check 7",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "You Do (slide 18)",
+    "2 · ★",
+    "5 · ★★",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "containers",
+   "item": "Jugs, cups and containers with water or rice",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "picture card of the jug scale",
+   "used_in": "lesson",
+   "example": "Fill a cup with water. Pour cups into a gallon jug: it takes many cups.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 7)",
+    "We Do (slide 10)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 7 rows of 7 counters.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 4 groups of 5 cubes.",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Move the minute hand of a clock once around, from 1:00 to 2:00.",
+   "sources": [
+    "Check 6"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Hold a pencil at a dot on the desk and slide a string away in one direction: a ray.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "convert",
+   "name": "Convert units"
+  },
+  {
+   "id": "jug",
+   "name": "Measuring jug"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "ruletable",
+   "name": "Rule table"
+  }
+ ],
+ "support_line": "A fact card (1 gallon = 4 quarts, 1 quart = 2 pints, 1 pint = 2 cups), real cups and cartons, water if possible.",
+ "problems_scanned": 37
+}
