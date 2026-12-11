@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find pairs of values",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Find_pairs_of_values-exit-1",
+   "n": 1,
+   "prompt": "a + b = 8. Find every pair in order.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"a + b = 8. Find every pair in order.\" Point to the picture.",
+   "ccss": "4.OA.B.4, 6.EE.B.6",
+   "source_lesson": {
+    "title": "Find pairs of values",
+    "url": "lessons/g5-find-pairs-of-values/",
+    "problem": "Exit 1"
+   },
+   "answer": "8, 7, 6, 5, 4, 3, 2, 1, 0",
+   "answer_full": "8, 7, 6, 5, 4, 3, 2, 1, 0",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 694 136\" width=\"694\" height=\"136\"><rect x=\"4\" y=\"4\" width=\"92\" height=\"64\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"50.0\" y=\"49.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">a</text><rect x=\"96\" y=\"4\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"129.0\" y=\"49.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">0</text><rect x=\"162\" y=\"4\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"195.0\" y=\"49.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">1</text><rect x=\"228\" y=\"4\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"261.0\" y=\"49.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">2</text><rect x=\"294\" y=\"4\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"327.0\" y=\"49.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"360\" y=\"4\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"393.0\" y=\"49.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">4</text><rect x=\"426\" y=\"4\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"459.0\" y=\"49.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"492\" y=\"4\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"525.0\" y=\"49.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">6</text><rect x=\"558\" y=\"4\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"591.0\" y=\"49.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">7</text><rect x=\"624\" y=\"4\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"657.0\" y=\"49.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"4\" y=\"68\" width=\"92\" height=\"64\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"50.0\" y=\"113.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">b</text><rect x=\"96\" y=\"68\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"104.0\" y=\"76.0\" width=\"50.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"162\" y=\"68\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"170.0\" y=\"76.0\" width=\"50.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"228\" y=\"68\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"236.0\" y=\"76.0\" width=\"50.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"294\" y=\"68\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"302.0\" y=\"76.0\" width=\"50.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"360\" y=\"68\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"368.0\" y=\"76.0\" width=\"50.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"426\" y=\"68\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"434.0\" y=\"76.0\" width=\"50.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"492\" y=\"68\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"500.0\" y=\"76.0\" width=\"50.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"558\" y=\"68\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"566.0\" y=\"76.0\" width=\"50.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"624\" y=\"68\" width=\"66\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"632.0\" y=\"76.0\" width=\"50.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/></svg>",
+   "inline_answer": true,
+   "teacher": {
+    "introduce": "In this problem we list every pair.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Find_pairs_of_values-exit-2",
+   "n": 2,
+   "prompt": "ab = 24. Write 3 pairs.",
+   "kind": "text",
+   "answer_line": "___ × ___     ___ × ___     ___ × ___",
+   "read_aloud": "Say: \"ab = 24. Write 3 pairs.\"",
+   "ccss": "4.OA.B.4, 6.EE.B.6",
+   "source_lesson": {
+    "title": "Find pairs of values",
+    "url": "lessons/g5-find-pairs-of-values/",
+    "problem": "Exit 2"
+   },
+   "answer": "e.g. 1 × 24, 2 × 12, 3 × 8, 4 × 6 (more than one answer)",
+   "answer_full": "e.g. 1 × 24, 2 × 12, 3 × 8, 4 × 6 (more than one answer)",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> × <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;<span class=\"box\"></span> × <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;<span class=\"box\"></span> × <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem ab = 24.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

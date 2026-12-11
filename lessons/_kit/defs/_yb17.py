@@ -774,8 +774,10 @@ def dbl(d1, d2, hi=1, w=520, fs=26, lab1="all", lab2="all", marks1=(), marks2=()
 
 def coord(x, y, label, xmax=6, ymax=5, cell=34):
     """warm-up: a point on a first-quadrant grid and '(□, □)' to write its coordinates."""
-    from defs._g5_coordinates import grid, pair
-    return col(grid(xmax, ymax, cell=cell, pts=[(x, y, label)]), pair(label, None, None, fs=30, bw=46), gap=8)
+    from defs._g5_coordinates import grid, pair, hstack
+    # picture fixes (G5): grid and answer side by side with big axis numbers, so the warm-up card does not shrink
+    # the grid to a sliver (the card limits the picture's height)
+    return hstack(grid(xmax, ymax, cell=cell, pts=[(x, y, label)], fs=26, dot=9), pair(label, None, None, fs=34, bw=52), gap=24)
 
 
 def fl(d, hi=1, w=210, fs=34, k=None, box=True, lab=(), name=None, mixed=False, given=None):

@@ -1,0 +1,46 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Draw pie charts",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Draw_pie_charts-exit-1",
+   "n": 1,
+   "prompt": "24 children chose a color. Complete the table.",
+   "kind": "number",
+   "answer_line": "360° ÷ 24 = ___ °",
+   "read_aloud": "Say: \"24 children chose a color. Complete the table.\" Point to the picture.",
+   "ccss": "4.MD.C.6, 5.NF.B.4",
+   "source_lesson": {
+    "title": "Draw pie charts",
+    "url": "lessons/g5-draw-pie-charts/",
+    "problem": "Exit 1"
+   },
+   "answer": "15°. red 120°, blue 150°, green 90°.",
+   "answer_full": "15°. red 120°, blue 150°, green 90°.",
+   "svg": "<svg style=\"width:100%;height:auto;display:block\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 444 308\" width=\"444\" height=\"308\"><rect x=\"4.0\" y=\"4\" width=\"120.0\" height=\"60\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"64.0\" y=\"42.9\" font-family=\"Andika, sans-serif\" font-size=\"24.599999999999998\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Color</text><rect x=\"124.0\" y=\"4\" width=\"166.0\" height=\"60\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"207.0\" y=\"42.9\" font-family=\"Andika, sans-serif\" font-size=\"24.599999999999998\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Children</text><rect x=\"290.0\" y=\"4\" width=\"149.5\" height=\"60\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"364.8\" y=\"42.9\" font-family=\"Andika, sans-serif\" font-size=\"24.599999999999998\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Degrees</text><rect x=\"4.0\" y=\"64\" width=\"120.0\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"64.0\" y=\"104.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">red</text><rect x=\"124.0\" y=\"64\" width=\"166.0\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"207.0\" y=\"104.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"290.0\" y=\"64\" width=\"149.5\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect data-cell=\"0\" x=\"300.0\" y=\"75.0\" width=\"129.5\" height=\"38.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect x=\"4.0\" y=\"124\" width=\"120.0\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"64.0\" y=\"164.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">blue</text><rect x=\"124.0\" y=\"124\" width=\"166.0\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"207.0\" y=\"164.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">10</text><rect x=\"290.0\" y=\"124\" width=\"149.5\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect data-cell=\"0\" x=\"300.0\" y=\"135.0\" width=\"129.5\" height=\"38.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect x=\"4.0\" y=\"184\" width=\"120.0\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"64.0\" y=\"224.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">green</text><rect x=\"124.0\" y=\"184\" width=\"166.0\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"207.0\" y=\"224.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">6</text><rect x=\"290.0\" y=\"184\" width=\"149.5\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect data-cell=\"0\" x=\"300.0\" y=\"195.0\" width=\"129.5\" height=\"38.0\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect x=\"4.0\" y=\"244\" width=\"120.0\" height=\"60\" fill=\"#f4f6f8\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"64.0\" y=\"284.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Total</text><rect x=\"124.0\" y=\"244\" width=\"166.0\" height=\"60\" fill=\"#f4f6f8\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"207.0\" y=\"284.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">24</text><rect x=\"290.0\" y=\"244\" width=\"149.5\" height=\"60\" fill=\"#f4f6f8\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"364.8\" y=\"284.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">360°</text></svg>",
+   "work": "<p class=\"frame\">360° ÷ 24 = <span class=\"box\"></span>°</p><div style=\"width:95mm;margin:1mm auto\"></div>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find each angle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  }
+ ]
+}

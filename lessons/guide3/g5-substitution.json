@@ -120,33 +120,51 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 4 × 6?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 15 · 2: 24 · 3: 14 · 4: 11 · 17 · 35 · 5: 2y, y + 8 and 24 − y (y × y = 64) · 6: 5 · 9 · 41",
-    "mistake": "Writing 46 for 2: reads 4a as 46."
+    "right": "15",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is y × y when y = 8?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 15 · 2: 24 · 3: 14 · 4: 11 · 17 · 35 · 5: 2y, y + 8 and 24 − y (y × y = 64) · 6: 5 · 9 · 41",
-    "mistake": "Circling y × y for 5: thinks it is 8 + 8."
+    "right": "24",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 2 × 12?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 12; 13 · 2: 24; 19",
-    "mistake": "Writing 7 for 2: does 12 − 5 and forgets the 2."
+    "right": "14",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "11",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "2y, y + 8 and 24 − y",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
    "say": "Find 2p, then add q.",
    "ask": "What is 2 × 7?",
    "look_for": {
@@ -155,12 +173,39 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
    "say": "Check Tiny's value for a against the problem.",
    "ask": "What is 3 × 4 + 1?",
    "look_for": {
     "right": "13 · False: the value of a is given as 4",
     "mistake": "Saying True: thinks a letter is always 1."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is y × y when y = 8?",
+   "look_for": {
+    "right": "1: 15 · 2: 24 · 3: 14 · 4: 11 · 5: 2y, y + 8 and 24 − y · 6: 17 · 7: 5 · 8: 13",
+    "mistake": "Circling y × y for 5: thinks it is 8 + 8."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 2 × 12?",
+   "look_for": {
+    "right": "1: 12; 13 · 2: 24; 19",
+    "mistake": "Writing 7 for 2: does 12 − 5 and forgets the 2."
    }
   }
  ]

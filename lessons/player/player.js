@@ -301,8 +301,40 @@
   }
   const slideRect = el => { const t = stage.getBoundingClientRect(), k = t.width / 1600 || 1, r = el.getBoundingClientRect();
     return { x: (r.left - t.left) / k, y: (r.top - t.top) / k, w: r.width / k, h: r.height / k }; };
+  /* M13 (Tim, 10 Dec, option B): in a sequence or counting pattern with a missing number, the answer box sits IN the
+     sequence and stays on one line with the numbers ("3, 6, 9, [box]", "35, [box], 45, 50"): the run of numbers and
+     boxes is one no-wrap piece (.seqglue), so a line may break before the run ("Count in 3s:" / "3, 6, 9, [box]") but
+     never inside it; a run too wide for its box shrinks with the box's words (fillBlocks, fillSide). No space between a
+     box and the comma after it ("[box], 45", not "[box] , 45"). */
+  const SEQ_NUM = '(?:\\d{1,3}(?:,\\d{3})+|\\d+(?:\\.\\d+)?)';
+  const SEQ_BEFORE = new RegExp('(?:' + SEQ_NUM + '\\s*,\\s*)+$'), SEQ_AFTER = new RegExp('^(?:\\s*,\\s*' + SEQ_NUM + ')+(?:\\s*,)?');
+  function seqGlue(root) {
+    const isBox = n => !!n && n.nodeType === 1 && n.matches('.jbox, .sbox'), isSep = n => !!n && n.nodeType === 3 && /^\s*,\s*$/.test(n.nodeValue);
+    root.querySelectorAll('.jbox, .sbox').forEach(j => {
+      const nx = j.nextSibling;                          // any box: no space before the comma after it
+      if (nx && nx.nodeType === 3 && !j.closest('svg')) nx.nodeValue = nx.nodeValue.replace(/^[ \u00a0]+(?=,)/, '');
+      if (j.closest('.seqglue, svg, .ylist')) return;
+      const run = [j];                                   // the boxes in a row ("[ ], [ ]") and the commas between them
+      for (let t = j.nextSibling; isSep(t) && isBox(t.nextSibling); t = t.nextSibling.nextSibling) run.push(t, t.nextSibling);
+      for (let t = j.previousSibling; isSep(t) && isBox(t.previousSibling); t = t.previousSibling.previousSibling) run.unshift(t.previousSibling, t);
+      const pre = run[0].previousSibling, post = run[run.length - 1].nextSibling;
+      const mb = pre && pre.nodeType === 3 ? SEQ_BEFORE.exec(pre.nodeValue) : null, ma = post && post.nodeType === 3 ? SEQ_AFTER.exec(post.nodeValue) : null;
+      // a box after a run already glued ("10, 11, [ ], 13, [ ]"): it joins that run
+      const prev = pre && pre.nodeType === 3 && !pre.nodeValue.trim() && pre.previousSibling && pre.previousSibling.nodeType === 1 && pre.previousSibling.classList.contains('seqglue') ? pre.previousSibling : null;
+      if (!mb && !ma && !prev) return;                   // not a sequence ("12 - 5 = [ ]"): as before
+      let g = prev;
+      if (g) g.appendChild(pre);
+      else { g = document.createElement('span'); g.className = 'seqglue'; g.style.whiteSpace = 'nowrap'; run[0].before(g); }
+      if (mb) { pre.nodeValue = pre.nodeValue.slice(0, mb.index); g.appendChild(document.createTextNode(mb[0])); }
+      run.forEach(n => g.appendChild(n));
+      const m2 = ma || (post && post.nodeType === 3 ? /^[.;:?!)]+/.exec(post.nodeValue) : null);   // the mark after it stays with it
+      if (m2) { post.nodeValue = post.nodeValue.slice(m2[0].length); g.appendChild(document.createTextNode(m2[0])); }
+      g.childNodes.forEach(n => { if (n.nodeType === 3 && isBox(n.previousSibling)) n.nodeValue = n.nodeValue.replace(/^\s+(?=,)/, ''); });
+    });
+  }
   // move the flowing children of box into .fillarea > .fillin (once)
   function fillWrap(box, keep) {
+    seqGlue(box);
     let area = box.querySelector(':scope > .fillarea');
     if (area) return area;
     const kids = [...box.childNodes].filter(n => n.nodeType === 3 ? n.nodeValue.trim() : n.nodeType === 1 && !n.matches(keep));
@@ -454,7 +486,7 @@
   }
   // a box and the mark right after it ("□." "□?") stay on one line when the sentence wraps
   function glue(e) {
-    e.querySelectorAll('.jbox').forEach(j => { const n = j.nextSibling; if (!n || n.nodeType !== 3 || j.parentElement.classList.contains('fillglue')) return;
+    e.querySelectorAll('.jbox').forEach(j => { const n = j.nextSibling; if (!n || n.nodeType !== 3 || j.parentElement.classList.contains('fillglue') || j.closest('.seqglue')) return;
       const m = /^[.,;:?!)]+/.exec(n.nodeValue); if (!m) return;
       const g = document.createElement('span'); g.className = 'fillglue'; g.style.whiteSpace = 'nowrap';
       j.before(g); g.appendChild(j); g.appendChild(document.createTextNode(m[0])); n.nodeValue = n.nodeValue.slice(m[0].length); });
