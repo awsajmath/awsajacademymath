@@ -117,6 +117,8 @@ async function tool(p, k) {
   await p.evaluate(k => window.AwsajAplus.openTool(k), k);
   await p.waitForFunction(k => window.AwsajTK.live().some(x => x.def === window.AwsajTK.defs[k] && x.root.isConnected), k, { timeout: 8000 });
   await p.waitForTimeout(600);
+  // a tool that opens on the page's problem in Show me (Area tiles on a × problem): these checks are of Try it, the bar
+  await p.evaluate(k => { const c = window.AwsajTK.live().find(x => x.def === window.AwsajTK.defs[k]); const t = c && c.mode === 'show' && c.v.mrow.querySelector('[data-mode="try"]'); if (t) t.click(); }, k);
 }
 // in the page: the live tool
 const C = `(k => window.AwsajTK.live().find(x => x.def === window.AwsajTK.defs[k]))`;

@@ -19,7 +19,13 @@
   const N = s => Object.keys(s.on).length;
   // the area "?" stands beside the grid (or under a wide one), where the room has space
   const LW = 190, LH = 96;
+  const probNow = () => { const t = TK.textOf(TK.probEl()); return { text: t, ex: TK.probExpr(t) }; };
+  // Show me (Area tiles redesign, Tim 11 Dec, mockup 5): the side lengths as yellow chips at the left and under the
+  // rectangle, the rows lit one at a time (orange, green) with each row's count at the right, the area in blue at the end
+  const DX = 130, DR = 120, DB = 86;
   function geo(s) {
+    if (s.dm) { const q = Q(s), f = clamp(Math.max(s.R, s.C * 0.6) * q / 300, 1, 1.7), dx = DX * f, gw = dx + s.C * q + DR * f, gh = P + s.R * q + DB * f;
+      return { q, f, dx, dm: true, side: false, gw, gh, W: gw, H: gh, at: (r, c) => [dx + c * q, P + r * q] }; }
     const q = Q(s), gw = s.C * q + 2 * P + 30, gh = s.R * q + 2 * P + 30, side = s.C * q <= 2.2 * s.R * q;
     return { q, side, gw, gh, W: gw + (side ? LW : 0), H: gh + (side ? 0 : LH), at: (r, c) => [P + c * q, P + r * q] };
   }
@@ -28,6 +34,10 @@
     titleFor: k => k === 'areatiles' ? 'Area tiles' : 'Grid paper',
     winW: (ctx, AW) => Math.min(AW * 0.55, Math.max(600, geo(ctx.s).W * 0.9 + 60)),
     init(cfg) {
+      // a bare Area tiles chip (player.js gives 6 × 4 and _dflt): the problem's own rectangle when it has one
+      if (cfg._dflt) { try { const r = TK.resolve('grid'), rc = r && r.cfg;
+        const c2 = rc && (rc.cols != null || rc.w != null) ? Object.assign({}, rc, { k: cfg.k }) : { k: cfg.k }, c3 = this.fromProb(c2, probNow());
+        if (c3 || c2.cols != null || c2.w != null) cfg = c3 || c2; } catch (e) { /* keep 6 by 4 */ } }
       const tiles = cfg.k === 'areatiles', c0 = cfg.cols != null ? cfg.cols : cfg.w, r0 = cfg.rows != null ? cfg.rows : cfg.h;
       const cq = isQ(c0), rq = isQ(r0), ar = num(cfg.area != null ? cfg.area : cfg.total, NaN);
       let C = int(c0, NaN), R = int(r0, NaN);
@@ -37,7 +47,49 @@
       const sp = clamp(int(cfg.split, 0), 0, C), on = {};
       if (sp && sp < C) for (let r = 0; r < R; r++) for (let c = 0; c < sp; c++) on[key(r, c)] = 1;
       const rev = {}; if (!cq) rev.c = true; if (!rq) rev.r = true; if ((cq || rq) && Number.isFinite(ar)) rev.a = true;
-      return { C, R, on, style: 'sq', tap: 'one', tiles, rev };
+      const unit = typeof cfg.unit === 'string' && /^(cm|mm|km|m|in|ft|yd|units)$/.test(cfg.unit) ? cfg.unit : '';
+      return { C, R, on, style: 'sq', tap: 'one', tiles, rev, unit };
+    },
+    // a set-up with no size ("Area of a 5 cm by 3 cm rectangle", "3 rows of 5", "9 × 3 =" on Area tiles): the problem's
+    // own rectangle (tool audit grid_0 loaded a 6 by 4 grid and gave 24 for 15). Not for perimeter.
+    fromProb(c, P) {
+      const t = String(P && P.text || ''), U = '(cm|mm|km|m|in|ft|yd|units?)';
+      if ((c.k !== 'areatiles' && !/\barea\b/i.test(t)) || /perimeter/i.test(t)) return null;
+      let m = t.match(new RegExp('(?<![\\d.])(\\d{1,2})\\s*' + U + '?\\s*(?:by|×)\\s*(\\d{1,2})(?![\\d.])\\s*' + U + '?', 'i')), C, R, u = '';
+      if (m) { C = +m[1]; R = +m[3]; u = (m[2] || m[4] || '').toLowerCase(); }
+      else if ((m = t.match(/(?<![\d.])(\d{1,2})\s*rows?\s+of\s+(\d{1,2})(?![\d.])/i))) { R = +m[1]; C = +m[2]; }
+      else if (P.ex && P.ex.op === '*' && P.ex.a > 0 && P.ex.b > 0) { R = P.ex.a; C = P.ex.b; }
+      if (!(C >= 1 && R >= 1 && C <= 20 && R <= 12)) return null;
+      if (u === 'unit') u = 'units';
+      // a set-up with a size keeps it; the text only adds the unit when it names the same rectangle
+      const c0 = int(c.cols != null ? c.cols : c.w, NaN), r0 = int(c.rows != null ? c.rows : c.h, NaN);
+      if (Number.isFinite(c0) || Number.isFinite(r0)) return u && c.unit == null && ((c0 === C && r0 === R) || (c0 === R && r0 === C)) ? Object.assign(c, { unit: u }) : null;
+      return Object.assign(c, { cols: C, rows: R, unit: u });
+    },
+    demo(ctx, P) {
+      if (!ctx.start) return null;
+      const S0 = JSON.parse(ctx.start), C = S0.C, R = S0.R, A = C * R, t = String(P && P.text || '');
+      if (!(S0.tiles || /\barea\b|rows? of/i.test(t)) || /perimeter/i.test(t)) return null;
+      if (!S0.rev || !S0.rev.c || !S0.rev.r || C > 20 || R > 12) return null;       // a side is the answer: Try it only
+      const ans = (P.ans || []).map(Number).filter(Number.isFinite);
+      if (ans.length && !ans.includes(A)) return null;                               // never teach a number that is not the answer
+      const u = S0.unit || '', side = n => u ? `${n} ${u}` : String(n), sq = u ? `square ${u}` : 'squares', E = TK.EQ, B = E.b;
+      const SP = (c, x) => `<span class="dm-${c}">${x}</span>`, col = r => r % 2 ? 'g' : 'o', st = [];
+      st.push({ say: u ? `The rectangle is ${SP('y', side(C))} long and ${SP('y', side(R))} wide.<br>Each small square is 1 square ${u}.`
+        : `The rectangle is ${SP('y', C)} squares long and ${SP('y', R)} squares wide.`, run: S => { S.dm = 1; S.on = {}; S.col = {}; S.lit = 0; S.rev.a = false; } });
+      const row = r => ({ say: r === 0 ? `Count the first row: ${SP('o', C)} squares.` : `${r * C}, then ${SP(col(r), C)} more: ${(r + 1) * C}.`, run: S => { S.lit = r + 1; }, hi: `[data-r="${r}"]` });
+      if (R <= 5) for (let r = 0; r < R - 1; r++) st.push(row(r));
+      else {
+        st.push(row(0), row(1));
+        const on = []; for (let r = 1; r < R; r++) on.push(r * C);
+        st.push({ say: `Every row has ${C}. Count on in ${C}s:<br>${on.join(', ')}.`, run: S => { S.lit = R - 1; } });
+      }
+      st.push({ say: (R > 1 ? `${R} rows of ${C}.<br>${R} × ${C} = ${SP('a', A)}.<br>` : `1 row of ${C}.<br>`) + `The area is ${SP('a', A)} ${sq}.` +
+        E.end(R > 1 && R <= 6 ? `Check: ${Array(R).fill(C).join(' + ')} = ${A}.` : R > 1 ? `Check: ${C} rows of ${R} is ${A} too.` : `Check: count them, 1 to ${C}.`,
+          `${R} row${R > 1 ? 's' : ''} of ${C} is ${B(A)} ${sq}.`, 'Row by row, watch it grow!'),
+        run: S => { S.lit = R; S.rev.a = true; }, hi: `[data-r="${R - 1}"]` });
+      const eq = done => `<span class="eq-w">Area of</span>${E.g(side(C))}<span class="eq-w">by</span>${E.g(side(R))}<span class="eq-op">=</span>${E.a(A, done)}<span class="eq-w">${sq}</span>`;
+      return { eq, steps: st, hint: 'Drag the round corner to make the rectangle. Tap squares to shade them.' };
     },
     fix(ctx) { const s = ctx.s; s.on = s.on || {}; s.tap = s.tap || 'one'; },
     // no readings: columns and rows are the steppers under the picture, the area is a "?" on the picture
@@ -75,6 +127,8 @@
     // Show steps (Tim, 4 Dec): one row a step (a few rows a step in a tall grid), its squares lit, with the running count;
     // the last row gives the area
     steps(ctx) {
+      // a perimeter problem: no area steps (tool audit grid_3 counted 50 squares for a perimeter of 30 cm)
+      try { if (/perimeter/i.test(probNow().text)) return []; } catch (e) { /* */ }
       const s = ctx.s, out = [], g = Math.max(1, Math.ceil(s.R / 9)), C = s.C, A = C * s.R;
       for (let r0 = 0; r0 < s.R; r0 += g) {
         const rs = Array.from({ length: Math.min(g, s.R - r0) }, (_, k) => r0 + k), was = r0 * C, now = was + rs.length * C, last = r0 + g >= s.R;
@@ -85,9 +139,11 @@
       return out;
     },
     resize(s, C, R) { s.C = C; s.R = R; [s.on, s.col].forEach(o => Object.keys(o).forEach(k => { const [r, c] = k.split('_').map(Number); if (r >= R || c >= C) delete o[k]; })); },
-    note(ctx) { const s = ctx.s, n = N(s); return n && ctx.shown('a') ? `<span class="w2-big">${n} of ${s.C * s.R} squares shaded</span>` : ''; },
+    note(ctx) { if (ctx.s.dm && ctx.mode === 'show') return ''; const s = ctx.s, n = N(s); return n && ctx.shown('a') ? `<span class="w2-big">${n} of ${s.C * s.R} squares shaded</span>` : ''; },
     summary: ctx => { const s = ctx.s; return { cols: s.C, rows: s.R, shaded: N(s), style: s.style, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      if (ctx.s.dm && !(ctx.mode === 'show' && ctx.dplan)) { ctx.s.dm = 0; ctx.s.lit = 0; }      // Try it: the plain grid
+      if (ctx.s.dm) return this.drawDm(ctx);
       const { s, v } = ctx, G = geo(s), q = G.q, sel = ctx.sel || {}, dots = s.style === 'dots';
       let g = '';
       for (let r = 0; r < s.R; r++) for (let c = 0; c < s.C; c++) {
@@ -105,6 +161,24 @@
       g += G.side ? T(lx, ly + 16, lab, 32, 't-muted', 'middle', 700) + box(lx - bw / 2, ly + 40)
         : T(lx - 10, ly + 35, lab + ' =', 32, 't-muted', 'end', 700) + box(lx, ly + 2);
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Grid ${s.C} by ${s.R}">${g}</svg>`;
+      size(ctx, G.W, G.H);
+    },
+    drawDm(ctx) {
+      const { s, v } = ctx, G = geo(s), q = G.q, lit = s.lit || 0, u = s.unit, lab = n => u ? `${n} ${u}` : String(n);
+      let g = '';
+      for (let r = 0; r < s.R; r++) for (let c = 0; c < s.C; c++) {
+        const [x, y] = G.at(r, c);
+        g += `<rect class="gp-c${r < lit ? (r % 2 ? ' rg' : ' ro') : ''}" data-r="${r}" data-c="${c}" x="${x}" y="${y}" width="${q}" height="${q}"/>`;
+      }
+      const f = G.f, DXf = G.dx;
+      g += `<rect class="gp-edge" x="${DXf}" y="${P}" width="${s.C * q}" height="${s.R * q}"/>`;
+      const chip = (cx, cy, txt) => { const w = Math.max(64, String(txt).length * 19 + 30) * f, h = 50 * f; return `<rect class="gp-chip" x="${cx - w / 2}" y="${cy - h / 2}" width="${w}" height="${h}" rx="${10 * f}"/>` + T(cx, cy + 2, txt, 30 * f, 'gp-chipt', 'middle', 800); };
+      g += chip(DXf / 2 - 4, P + s.R * q / 2, lab(s.R)) + chip(DXf + s.C * q / 2, P + s.R * q + 44 * f, lab(s.C));
+      const nx = DXf + s.C * q + 34;
+      for (let r = 0; r < lit; r++) g += T(nx, P + r * q + q / 2 + 2, String(s.C), Math.min(34 * f, q * 0.7), 'gp-n ' + (r % 2 ? 'g' : 'o'), 'start', 800);
+      if (s.rev.a && s.R > 1) { const y = P + s.R * q + 10, val = String(s.C * s.R), bw = (val.length * 22 + 30) * f;
+        g += `<line class="gp-sum" x1="${nx - 6}" y1="${y}" x2="${nx - 8 + bw}" y2="${y}"/><rect class="abox" x="${nx - 8}" y="${y + 8}" width="${bw}" height="${50 * f}" rx="10"/>` + T(nx - 8 + bw / 2, y + 8 + 25 * f + 2, val, 32 * f, 'gp-ans', 'middle', 800); }
+      v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Rectangle ${s.C} by ${s.R}">${g}</svg>`;
       size(ctx, G.W, G.H);
     },
     setOn(s, k, val) { if (val) s.on[k] = 1; else { delete s.on[k]; delete s.col[k]; } },

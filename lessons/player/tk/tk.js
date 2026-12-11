@@ -709,6 +709,8 @@
     stopLoop(ctx); ctx.stp = null; ctx.save();
     // a set-up that misses the problem's own numbers (7 + 3 = loads only 7): the tool fills them in from the sum (TOOLS_HANDOFF job 2)
     if (ctx.def.fromSum) { try { const ex = probInfo().ex, c2 = ex && ctx.def.fromSum(Object.assign({}, r.cfg), ex); if (c2) r.cfg = Object.assign({ k: ctx.key }, c2); } catch (e) { } }
+    // def.fromProb(cfg, P): the same for a problem with no sum ("Area of a 5 cm by 3 cm rectangle", grid.js)
+    if (ctx.def.fromProb) { try { const c3 = ctx.def.fromProb(Object.assign({}, r.cfg), probInfo()); if (c3) r.cfg = Object.assign({ k: r.cfg.k || ctx.key }, c3); } catch (e) { } }
     const def = ctx.def, s1 = fresh(ctx, def.init(r.cfg, ctx) || {});
     ctx.loaded = r.cfg; ctx.ldSteps = r.steps; ctx.sel = null;
     restore(ctx, JSON.parse(snap(s1))); ctx.s.ink = []; ctx.start = snap(ctx.s);

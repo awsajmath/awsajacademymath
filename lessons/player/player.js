@@ -1849,7 +1849,7 @@
       showPieces('grid', [Object.assign({ k: 'gridp', c: cc, r: rr, sq, sh }, placeAt(cc * sq + 4, rr * sq + 4))], (c.label ? c.label + ': ' : '') + `Grid paper ${cc} × ${rr}: tap a square to shade it`);
     }],
     // area tiles: a grid of square tiles to shade (cols, rows; 6 × 4 when not given)
-    areatiles: ['▦ Area tiles', cfg => { const c = cfgOf(cfg) || {}; TOOLS.grid[1](Object.assign({ cols: c.w != null ? c.w : 6, rows: c.h != null ? c.h : 4 }, c, { k: 'areatiles' })); }],   // w, h: other names for cols, rows
+    areatiles: ['▦ Area tiles', cfg => { const c = cfgOf(cfg) || {}; TOOLS.grid[1](Object.assign({ cols: c.w != null ? c.w : 6, rows: c.h != null ? c.h : 4 }, c.w == null && c.h == null && c.cols == null && c.rows == null ? { _dflt: 1 } : {}, c, { k: 'areatiles' })); }],   // w, h: other names for cols, rows
     dots: ['⠿ Dot paper', () => { paper.className = paper.className === 'dots' ? '' : 'dots'; }],
   };
   // Lesson-specific tools can be added by a lesson: window.LESSON_TOOLS_EXTRA = { key: [label, fn] }

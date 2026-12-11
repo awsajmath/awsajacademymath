@@ -655,3 +655,12 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .dm-whyl { font-weight: 600; }
 .dm-whyl, .dm-echo { font-size: .8em; line-height: 1.3; }
 .wyt .wy-dm { min-height: 0; overflow-y: auto; }
+/* Area tiles Show me (redesign 5, Tim 11 Dec): rows lit orange / green, side chips yellow, row counts in the row's color */
+.wyt .gp-c.ro { fill: var(--dm-o); }
+.wyt .gp-c.rg { fill: var(--dm-g); }
+.wyt .gp-chip { fill: var(--dm-y); stroke: var(--dm-yb); stroke-width: 2.5; }
+.wyt .gp-chipt { fill: #1d2733; }
+.wyt .gp-n.o { fill: var(--dm-ob); }
+.wyt .gp-n.g { fill: var(--dm-gb); }
+.wyt .gp-sum { stroke: #1d2733; stroke-width: 3; }
+.wyt .gp-ans { fill: var(--dm-blue); }
