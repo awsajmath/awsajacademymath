@@ -505,7 +505,35 @@ def wp_ladder(t, P, g):
             pre = [lvl(x, gb, b, "pre") for b in (1, 2)]
     if i + 1 < len(WP_ORDER) and WP_ORDER[i + 1] in style[t]["grades"]:
         enr = [lvl(t, WP_ORDER[i + 1], b, "enr") for b in (0, 1)]
+    # no grade below or above with this schema (K; Equal groups starts in Grade 2; nothing above Grade 5): the fallback levels
+    # (ladder gaps, Tim 11 Dec: every problem 2 levels each way, audit_ladder.js LADDER)
+    if len(pre) < 2 and (t, g) in WP_BELOW:
+        pre = [dict(type=a, params=dict(b), kind="pre", grade=b["grade"], std="", label="Prerequisite: " + c + " (" + GNAME[b["grade"]] + ")")
+               for a, b, c in WP_BELOW[(t, g)]]
+    if len(enr) < 2 and g == "G5":
+        enr = [dict(type=a, params={"grade": "G5", "tier": b}, kind="enr", grade="G6", label="Enrichment: Grade 6, " + c, std=c.split(" ")[0])
+               for a, b, c in WP_G6[t]]
     return {"p": pre, "c": [0, 1, 2], "a": P["tier"], "e": enr}
+
+
+# word-problem ladders with no grade below (easiest first): a smaller number range with pictures (K: objects within 3, then
+# within 5), or the skill the schema builds on (Grade 2 Equal groups: count in 2s, then equal groups of counters)
+WP_BELOW = {
+    ("wp_puttogether", "K"): [("addsub_objects", {"grade": "K", "tier": 0, "op": "+"}, "Add with objects, within 3"),
+                              ("addsub_objects", {"grade": "K", "tier": 1, "op": "+"}, "Add with objects, within 5")],
+    ("wp_takeaway", "K"): [("addsub_objects", {"grade": "K", "tier": 0, "op": "\u2212"}, "Take away with objects, within 3"),
+                           ("addsub_objects", {"grade": "K", "tier": 1, "op": "\u2212"}, "Take away with objects, within 5")],
+    ("wp_equalgroups", "G2"): [("sequence", {"grade": "G1", "step": 2, "tier": 0}, "Count in 2s"),
+                               ("multdiv_groups", {"grade": "G2", "tier": 0}, "Equal groups with counters, within 10")],
+}
+# word-problem ladders above Grade 5 (no Grade 6 bank): Grade 6 CCSS levels with bigger numbers and decimals, easier first
+WP_G6 = {
+    "wp_puttogether": [("g6_equation", 0, "6.EE.B.7 Solve x + a = b"), ("g6_decimal", 0, "6.NS.B.3 Add decimals")],
+    "wp_takeaway": [("g6_equation", 0, "6.EE.B.7 Solve x + a = b"), ("g6_decimal", 1, "6.NS.B.3 Subtract decimals")],
+    "wp_compare": [("g6_equation", 0, "6.EE.B.7 Solve x + a = b"), ("g6_decimal", 1, "6.NS.B.3 Subtract decimals")],
+    "wp_equalgroups": [("g6_longdiv", 1, "6.NS.B.2 Long division"), ("g6_decimal", 2, "6.NS.B.3 Multiply decimals")],
+    "wp_timesmany": [("g6_equation", 1, "6.EE.B.7 Solve ax = b"), ("g6_decimal", 2, "6.NS.B.3 Multiply decimals")],
+}
 
 
 def nums(s):

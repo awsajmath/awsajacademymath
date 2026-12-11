@@ -41,6 +41,14 @@ wp_audit, publish.py --check, guide_tabs 693/0, menus 110/0 and regen_buttons 22
 - **Fix (also on main)**: `regenbtns.js` Practice page tab: `fitAll` stopped on a missing `#pagesFill`, so no
   Practice page was ever fitted. Now it skips the missing element.
 
+## Ladder gaps fixed (11 Dec)
+audit_ladder.js found 40 wp problems with fewer than 2 levels below or above (K: no grade below; Equal groups starts in
+Grade 2; nothing above Grade 5). build_regen_matches.py wp_ladder now falls back, with no new frames:
+- K Put together below: Prerequisite addsub_objects (Kindergarten) within 3, then within 5. K Take away: the same with take away.
+- G2 Equal groups below: Prerequisite Count in 2s (Grade 1), then Equal groups with counters, within 10 (Grade 2).
+- Grade 5, every schema, above: 2 Grade 6 CCSS levels (Equal groups: 6.NS.B.2 Long division, 6.NS.B.3 Multiply decimals).
+audit_ladder: 40 LADDER before, 0 after (5631 problems clean). Picture: /mnt/project-files/large/L1/ladder/.
+
 ## Frames per grade and schema (12 each: 5 easy, 5 medium, 2 hard)
 | Grade | Put together | Take away | Compare | Equal groups | Times as many |
 |---|---|---|---|---|---|
