@@ -336,3 +336,12 @@ set_support_tools(L, {
         ({"k": "equalgroups", "groups": 5, "each": 9, "total": "?", "answer": 45}, {"k": "array", "rows": 5, "cols": 9, "showTotal": True}),
     ],
 })
+
+# ---------- L3 word problems (Tim, 11 Dec): Read, Circle, Draw, Write, Solve with Equal groups bars; the one-step
+# stories get their lines from the automatic pass (lessons.py, defs/_wordprob.auto) ----------
+import defs._wordprob as WP  # noqa: E402
+_g = "g3"
+WP.rcdws(L, {}, {
+    ("youdo", 6): dict(steps=WP.two(_g, "4, 9 and 6", "Equal groups", "4 × 9 = 36", "Take away", "36 − 6 = 30", "Point to 36 in both bars.")),
+})
+WP.learn(L, _g, "Read, Circle, Draw, Write, Solve.<br>" + L["intro"]["rule"])

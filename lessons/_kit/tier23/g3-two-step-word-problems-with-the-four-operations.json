@@ -20,6 +20,16 @@
   "9e5236c986": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "76afeceb79": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "7df751b3fc": "Give the first step: 16 + 12 = 28 is written. Student does 28 ÷ 4.",
-  "d52dd8f897": "Give the first step: 27 ÷ 3 = 9 is written. Student adds 2 more."
+  "d52dd8f897": "Give the first step: 27 ÷ 3 = 9 is written. Student adds 2 more.",
+  "c0a99b4c44": "Give the first step: 3 × 5 = 15 is written. Student does 15 − 4.",
+  "727a62e4eb": "Give the first step: 4 × 6 = 24 is written. Student does 24 − 5.",
+  "b199c5b637": "Give the first step: 18 + 3 = 21 is written. Student does 21 ÷ 3.",
+  "b9ed8d74bf": "Give the first step: 2 books cost QR 30 is written. Student finds 50 − 30.",
+  "67d43271ff": "Choice of 2: say 4 × 8 = 32. Ask, is the number left more or less than 32?",
+  "02aff86136": "Give the first step: 5 × 4 = 20 is written. Student does 20 − 6.",
+  "bb429b6f3c": "Give the first step: 3 toys cost QR 24 is written. Student finds 40 − 24.",
+  "84cbf0b292": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5bbe3514b8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f3861cbec1": "Give the first step: 16 + 12 = 28 is written. Student does 28 ÷ 4."
  }
 }

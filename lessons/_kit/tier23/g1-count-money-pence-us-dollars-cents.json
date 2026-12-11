@@ -24,6 +24,7 @@
   "3121ce2a3a": "Fewer: count Sara only (40 dh). Then ask, does Omar have more than 40?",
   "50d872acfe": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "7b81eda065": "Smaller: 3 coins of 10 dh first (30 dh). Then add 25, then 5.",
-  "cef9178081": "Prerequisite first: compare 25 and 5 as numbers. Then point to the coin."
+  "cef9178081": "Prerequisite first: compare 25 and 5 as numbers. Then point to the coin.",
+  "e08a940b02": "Prerequisite first: 5 + 6 = 11 is 1 ten and 1 one. Then add the tens."
  }
 }

@@ -1,0 +1,166 @@
+{
+ "slug": "k-subtraction-take-away-how-many-left",
+ "title": "Subtraction - take away (How many left )",
+ "grade": "K",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "plates",
+  "objects",
+  "ten_frames",
+  "sign_cards"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "First: put out 10 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "Check 5",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "... 12 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hold 5 cubes. Take 2 away. Say: take away.",
+   "sources": [
+    "Check 7",
+    "You Do (slide 17)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Then: move 2 away into a cup.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "First: put out 10 toy cars.",
+   "sources": [
+    "I Do (slide 7)",
+    "You Do (slide 14)",
+    "2 · ★★"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 8 counters on a ten frame, 1 at a time.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Check 6",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "sign_cards",
+   "item": "Sign cards (<, >, =, +, -)",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Hold up the sign card that means take away: −.",
+   "sources": [
+    "Check 7"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/k-subtraction-take-away-how-many-left/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/k-subtraction-take-away-how-many-left/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/k-subtraction-take-away-how-many-left/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "partwhole",
+   "name": "Part-whole model (number bond)"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  }
+ ],
+ "support_line": "Ten frames, counters and cubes on the tables. Students cross out on the printed pictures.",
+ "problems_scanned": 34
+}

@@ -1,0 +1,161 @@
+{
+ "slug": "pk-1-more",
+ "title": "1 more",
+ "grade": "PK",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "ten_frames",
+  "plates",
+  "balance",
+  "objects"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "A five frame and counters: add a real counter before drawing.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make day 4: 3 cubes and 1 more.",
+   "sources": [
+    "We Do (slide 12)",
+    "We Do (slide 13)"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 3 counters on a five frame.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "Exit 1",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Put 3 counters on a plate.",
+   "sources": [
+    "You Do (slide 19)",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "balance",
+   "item": "Balance scale",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "picture card of the scale (no real weighing)",
+   "used_in": "warm-up or check only",
+   "example": "Put a teddy and a brick on a balance.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "warm-up or check only",
+   "example": "Put a teddy and a brick on a balance.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/pk-1-more/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/pk-1-more/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/pk-1-more/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  }
+ ],
+ "support_line": "A five frame and counters: add a real counter before drawing.",
+ "problems_scanned": 28
+}

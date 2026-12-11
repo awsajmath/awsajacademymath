@@ -25,6 +25,8 @@
   "8d5a7549e8": "I compare with / things I *know*. / A big bottle is about 1 L. | 100 L fills a bath. / I circle [1 L].",
   "a659394246": "*Light* things are grams. / *Heavy* things are kilograms. | 3 g is 3 paper clips. / A bag is about [3 kg]. / It is [false].",
   "f4a9f4da65": "Poured out is / a *part*. / What is left is the other part. | 900 − 350 = [550]. / [550] mL is left.",
-  "c46e8ee012": "*Divide* is sharing equally. | 20 ÷ 4 = [5]. / [5] L in each bucket."
+  "c46e8ee012": "*Divide* is sharing equally. | 20 ÷ 4 = [5]. / [5] L in each bucket.",
+  "c2c6f18d20": "Both are in kg, / so I *add*. | 5 + 3 = [8]. / The total is [8] kg.",
+  "46505804aa": "Poured out is / a *part*. / What is left is the other part. | 900 − 350 = [550]. / [550] mL is left."
  }
 }

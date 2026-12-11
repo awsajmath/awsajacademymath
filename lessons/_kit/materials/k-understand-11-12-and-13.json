@@ -1,0 +1,165 @@
+{
+ "slug": "k-understand-11-12-and-13",
+ "title": "Understand 11, 12 and 13",
+ "grade": "K",
+ "class_size": 10,
+ "manipulatives": [
+  "base10_rods",
+  "base10_units",
+  "cubes",
+  "ten_frames",
+  "bead_string",
+  "digit_cards"
+ ],
+ "materials": [
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Snap 10 cubes into a rod: 1 ten.",
+   "sources": [
+    "You Do (slide 20)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Snap 10 cubes into a rod: 1 ten.",
+   "sources": [
+    "You Do (slide 20)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fill a ten frame with 10 cubes.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "Warm-up 4",
+    "Check 5",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "... 15 more"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fill 1 ten frame with 10 cubes: that is 1 ten.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "... 10 more"
+   ]
+  },
+  {
+   "id": "bead_string",
+   "item": "Bead string or rekenrek",
+   "amount": "1 string per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "bead strip card with a paper clip marker",
+   "used_in": "lesson",
+   "example": "Use a 20-bead string: 10 red, then white.",
+   "sources": [
+    "We Do (slide 11)",
+    "Exit 1",
+    "You Do (slide 23)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Hold up the number card 10.",
+   "sources": [
+    "Check 7",
+    "Support line (Student sheet note)"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/k-understand-11-12-and-13/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/k-understand-11-12-and-13/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/k-understand-11-12-and-13/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  },
+  {
+   "id": "rekenrek",
+   "name": "Rekenrek (bead string)"
+  },
+  {
+   "id": "bundles",
+   "name": "Tens and ones bundles"
+  },
+  {
+   "id": "numcards",
+   "name": "Number cards"
+  }
+ ],
+ "support_line": "Two ten frames, cubes, a bead string, a ten rod, number cards 10 to 13.",
+ "problems_scanned": 35
+}

@@ -25,6 +25,23 @@
   "31e091ef65": "*Each*: 4 equal parts, / so I multiply. / 100 dh make QR 1. | 4 × QR 1 = QR [4]. / 4 × 25 dh = [100] dh. / Total: QR [5].",
   "75ce76b9de": "*Half* is 2 equal parts. / Half the riyals, / half the dirhams. | Half of 6 is [3]. / Half of 50 is [25]. / QR 3 and 25 dh: [false].",
   "059c1a4882": "I find each total. / Is it *less than* QR 10? | QR [9] and [60] dh: yes. / QR [10] and [25] dh: no. / QR [9] and [60] dh: yes.",
-  "a39a2a0575": "*Three steps*: / multiply, subtract, / then share. | 2 books: QR [9] and [50] dh. / Left: QR [5] and [50] dh. / Each gets QR [2] and [75] dh."
+  "a39a2a0575": "*Three steps*: / multiply, subtract, / then share. | 2 books: QR [9] and [50] dh. / Left: QR [5] and [50] dh. / Each gets QR [2] and [75] dh.",
+  "dcec39a249": "3 × QR 2 means / 3 equal *groups* of QR 2. | 2, 4, 6. / 3 × QR 2 = QR [6].",
+  "62e629418b": "*More than*: / the book bar is longer, / so I add. | 2 + 3 = [5] riyals. / The book is / QR [5] and [40] dh.",
+  "6f125c3b3c": "*Each*: 3 equal parts, / so I multiply. / 100 dh make QR 1. | 3 × QR 3 = QR [9]. / 3 × 60 dh = [180] dh. / Total: QR [10] and [80] dh.",
+  "c71be18b66": "*Difference*: I count up / from QR 3 and 70 dh. | + [30] dh, + QR [4], / + [45] dh. / QR [4] and [75] dh.",
+  "94704ef9e8": "*Two steps*: / multiply for 2 drinks, / then add the sandwich. | 2 drinks cost QR [3]. / Add QR 4 and 25 dh. / Total: QR [7] and [25] dh.",
+  "749fa3e6d1": "*Share equally*: / divide the riyals, / then the dirhams. | 15 ÷ 5 = [3]. / 50 ÷ 5 = [10]. / Each gets QR [3] and [10] dh.",
+  "cbdf82ffdc": "*Change* means subtract: / what I pay / take away the price. | I circle [b]: 1,000 − 675. / Change: QR [3] and [25] dh.",
+  "f61a41630e": "*Cheaper by* means / the difference. / Riyals, then dirhams. | 7 − 4 = [3]. / 95 − 50 = [45]. / Tiny is [right].",
+  "feec8a5dfc": "*Total* means add. / Riyals with riyals, / dirhams with dirhams. | 2 + 3 = [5]. / 25 + 50 = [75]. / QR [5] and [75] dh.",
+  "9cf9d5f349": "*Difference*: I count up / from QR 8 and 20 dh. / 100 dh make QR 1. | + [80] dh, + QR [6], / + [50] dh. / QR [7] and [30] dh.",
+  "f5b1ef8149": "*Two steps*: / multiply, / then take away QR 5. | 3 caps: QR [10] and [80] dh. / Take away QR 5. / Ali pays QR [5] and [80] dh.",
+  "66c84af0ba": "*Difference*: I count up / from QR 3 and 70 dh. | + [30] dh, + QR [4], / + [45] dh. / QR [4] and [75] dh.",
+  "9287dacd6a": "*Two steps*: / multiply for 2 drinks, / then add the sandwich. | 2 drinks cost QR [3]. / Add QR 4 and 25 dh. / Total: QR [7] and [25] dh.",
+  "2b2f4c4f8b": "*Left* means subtract. / I count up to QR 10. | + [60] dh to QR 7. / + QR [3] to QR 10. / QR [3] and [60] dh is left.",
+  "90d4f60df1": "*Each*: 4 equal parts, / so I multiply. / 100 dh make QR 1. | 4 × QR 1 = QR [4]. / 4 × 25 dh = [100] dh. / Total: QR [5].",
+  "bf33071d96": "*Half* is 2 equal parts. / Half the riyals, / half the dirhams. | Half of 6 is [3]. / Half of 50 is [25]. / QR 3 and 25 dh: [false].",
+  "ddbb5d6af8": "*Three steps*: / multiply, subtract, / then share. | 2 books: QR [9] and [50] dh. / Left: QR [5] and [50] dh. / Each gets QR [2] and [75] dh."
  }
 }

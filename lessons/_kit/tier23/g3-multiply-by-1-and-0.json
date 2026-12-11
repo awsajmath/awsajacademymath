@@ -25,6 +25,12 @@
   "36cbe04b23": "Smaller: (2 × 3) × 4 = b × (3 × 4) first. Match the factors with lines.",
   "f444067c2a": "Smaller: 3 × 0 first, then 3 × 4 × 0. Ask, what is the product?",
   "4128d2f703": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "d77a3473ad": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "d77a3473ad": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "95fb926c6e": "Smaller: 2 plates, 1 on each (2 × 1 = 2). Then take them off (2 × 0 = 0).",
+  "866324f780": "Smaller: 2 plates, 1 on each first (2 × 1 = 2). Then 4 plates.",
+  "5f293da5f0": "Smaller: 2 plates, 0 on each first (2 × 0 = 0). Then 4 plates.",
+  "468dd6275c": "Smaller: 2 × 0 first: 2 empty plates. Ask, how many? Then 9 × 0.",
+  "297dff6463": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d1320f2bde": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

@@ -25,6 +25,8 @@
   "3f7b78a3fc": "1 *kilometer* is / 1,000 meters. / Then I add *the meters*. | 1,000 + 600 = [1,600]. / 1 km 600 m = [1,600] m.",
   "31155bf7a9": "I find the *1,000s*. / The rest is meters. | 5,300 m = [5 km 300 m]. / I circle [c].",
   "f9898e8231": "I change to / the *same unit* first. | 2 km = [2,000] m. / 2,500 m is greater. / The [Beach] is farther.",
-  "2922c27af9": "1 *kilometer* is / 1,000 meters. / Not 400 m. | 4 km 70 m = [4,070] m. / Tiny is [wrong]."
+  "2922c27af9": "1 *kilometer* is / 1,000 meters. / Not 400 m. | 4 km 70 m = [4,070] m. / Tiny is [wrong].",
+  "3a404b9cb0": "*Multiply* is equal groups. / 4 groups of 100. | 4 × 100 = [400].",
+  "8e9b6fff53": "1 *kilometer* is / 1,000 meters. / km to m: *× 1,000*. | 5 × 1,000 = [5,000]. / 5 km = [5,000] m."
  }
 }

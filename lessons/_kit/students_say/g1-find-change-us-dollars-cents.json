@@ -24,6 +24,22 @@
   "7bd3a7fa72": "I *exchange* / 1 hundred for 10 tens, / then 1 ten for 10 ones. | 10 − 4 = [6]. / 9 − 6 = [3]. / The change is [36] dh.",
   "3b0441916a": "*Add* the prices. / Then count on to 100. | 36 + 18 = [54]. / 54 to 100 is [46]. / The change is [46] dh.",
   "449052716e": "I *count on* / from 65 to 100. | 65 to 70 is [5]. / 70 to 100 is [30]. / The change is [35] dh.",
-  "79117af46a": "5 − 4 = 1. / So 50 − 40 = 10. / *Tens* work like ones. | 50 − 40 = [10]. / The change is QR [10]."
+  "79117af46a": "5 − 4 = 1. / So 50 − 40 = 10. / *Tens* work like ones. | 50 − 40 = [10]. / The change is QR [10].",
+  "da5eabd53e": "I *take away* the cost. / Ali has 70 dh. | 70 − 63 = [7]. / Ali has [7] dh left.",
+  "64ab457bb5": "QR 1 is 100 dh. / I *count on* / from 28 to 100. | 28 to 30 is 2. / 30 to 100 is 70. / The change is [72] dh.",
+  "f3086d6aa4": "30 and 70 / *make 100*. | 100 − 30 = [70]. / The change is [70] dh.",
+  "caef578f0a": "6 and 4 / *make 10*. | 10 − 6 = [4]. / The change is QR [4].",
+  "2c5d5f8ba8": "I *exchange* / 1 hundred for 10 tens, / then 1 ten for 10 ones. | 10 − 5 = [5]. / 9 − 4 = [5]. / The change is [55] dh.",
+  "cbc6471faf": "35 and 65 / *make 100*. | The change is [65] dh. / It is [false].",
+  "3ea45a79d1": "4 and 6 make 10. / So 40 and 60 / *make 100*. | 100 − 40 = [60]. / The change is [60] dh.",
+  "d03cf13589": "I *count on* / from 72 to 100. | 72 to 80 is [8]. / 80 to 100 is [20]. / I circle [a], [28] dh.",
+  "10b669b091": "36 and 64 / *make 100*. | The change is [64] dh, / not 74. / It is [false].",
+  "b5248e2954": "QR 1 is 100 dh. / 40 and 60 *make 100*. | 100 − 40 = [60]. / The change is [60] dh.",
+  "c5fa29c554": "8 and 2 / *make 10*. | 10 − 8 = [2]. / The change is QR [2].",
+  "c04f76bf64": "I *count on* / from 56 to 100. | 56 to 60 is [4]. / 60 to 100 is [40]. / The change is [44] dh.",
+  "75f7de7d8e": "I *exchange* / 1 hundred for 10 tens, / then 1 ten for 10 ones. | 10 − 4 = [6]. / 9 − 6 = [3]. / The change is [36] dh.",
+  "7e576a3fff": "*Add* the prices. / Then count on to 100. | 36 + 18 = [54]. / 54 to 100 is [46]. / The change is [46] dh.",
+  "97301363d6": "I *count on* / from 65 to 100. | 65 to 70 is [5]. / 70 to 100 is [30]. / The change is [35] dh.",
+  "b25db642f3": "5 − 4 = 1. / So 50 − 40 = 10. / *Tens* work like ones. | 50 − 40 = [10]. / The change is QR [10]."
  }
 }

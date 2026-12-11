@@ -1,0 +1,97 @@
+{
+ "slug": "g4-estimate-capacity",
+ "title": "Estimate capacity",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "plates",
+  "containers",
+  "counters"
+ ],
+ "materials": [
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "12 plates per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Fill a 250 mL cup 4 times and pour each into a bottle.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 8)",
+    "You Do (slide 20)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "containers",
+   "item": "Jugs, cups and containers with water or rice",
+   "amount": "4 per group of 3 or 4 (16 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 4,
+   "class_total": 16,
+   "type": "real",
+   "print_instead": "picture card of the jug scale",
+   "used_in": "lesson",
+   "example": "Fill a 1,000 mL jug to 600 mL. Read the water: 600 mL (volume).",
+   "sources": [
+    "Check 5",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 12)",
+    "... 15 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 9 rows of 6 counters.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-estimate-capacity/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-estimate-capacity/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "jug",
+   "name": "Measuring jug"
+  },
+  {
+   "id": "convert",
+   "name": "Convert units"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  }
+ ],
+ "support_line": "Real containers, a 1 L bottle, a 250 mL cup, a measuring jug, water or rice.",
+ "problems_scanned": 34
+}

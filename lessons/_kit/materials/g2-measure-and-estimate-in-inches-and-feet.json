@@ -1,0 +1,233 @@
+{
+ "slug": "g2-measure-and-estimate-in-inches-and-feet",
+ "title": "Measure and estimate in inches and feet",
+ "grade": "G2",
+ "class_size": 10,
+ "manipulatives": [
+  "cubes",
+  "ruler",
+  "meter_stick",
+  "string",
+  "nonstandard_units",
+  "cm_cubes",
+  "base10_rods",
+  "base10_units",
+  "plates",
+  "clock"
+ ],
+ "materials": [
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 4 cubes on each of 3 plates. Count in 4s.",
+   "sources": [
+    "Warm-up 2",
+    "Warm-up 3",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "You Do (slide 18)",
+    "You Do (slide 19)",
+    "... 6 more"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay 2 rulers end to end. Count the inches: 12, 24.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "... 20 more"
+   ]
+  },
+  {
+   "id": "meter_stick",
+   "item": "Meter stick or tape measure",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "paper meter strip (4 joined 25 cm strips)",
+   "used_in": "lesson",
+   "example": "Show a 1 cm cube and a meter stick side by side.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 8)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "You Do (slide 18)",
+    "You Do (slide 19)",
+    "You Do (slide 20)",
+    "3 · ★",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay the ribbon on the ruler from 1 to 5.",
+   "sources": [
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "2 · ★"
+   ]
+  },
+  {
+   "id": "nonstandard_units",
+   "item": "Small objects to measure with (paper clips, blocks, hand spans)",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "paper clip strip cards",
+   "used_in": "lesson",
+   "example": "A real ruler, paper clips, a 1-foot strip. EE access: order 3 objects by length with paper clips first.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "cm_cubes",
+   "item": "Centimeter cubes",
+   "amount": "6 cubes per student (66 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 6,
+   "class_total": 66,
+   "type": "real",
+   "print_instead": "cube nets or 1 cm squares",
+   "used_in": "warm-up or check only",
+   "example": "Show a 1 cm cube and a meter stick side by side.",
+   "sources": [
+    "Check 7"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put out 7 rods. Add rods to make 10: 3 more.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put out 7 rods. Add rods to make 10: 3 more.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "3 plates per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Put 4 cubes on each of 3 plates. Count in 4s.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Set a clock to 3 o'clock, then to half past 3. Compare.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g2-measure-and-estimate-in-inches-and-feet/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g2-measure-and-estimate-in-inches-and-feet/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g2-measure-and-estimate-in-inches-and-feet/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "ruler",
+   "name": "Ruler"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "unitmeasure",
+   "name": "Measure with units"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "A real ruler, paper clips, a 1-foot strip. EE access: order 3 objects by length with paper clips first.",
+ "problems_scanned": 40
+}

@@ -6,7 +6,7 @@
   {"n": 4, "say": "Show me what you already know about tens and ones.", "ask": "What is 1 less than 38?", "look_for": {"right": "5: 34 · 6: 26 · 7: 37", "mistake": "5: writes 43, swapping tens and ones."}},
   {"n": 5, "say": "Tick each answer that matches.", "ask": "What is 1 more than 25?", "look_for": {"right": "5: 34 · 6: 26 · 7: 37", "mistake": "7: writes 39 for 1 less than 38."}},
   {"n": 6, "say": "Add or subtract 1s, and only the ones change.", "ask": "What is 25 + 2?", "look_for": {"right": "27. The 2 tens stay, the ones go up by 2.", "mistake": "Writes 45, adding 2 tens."}},
-  {"n": 7, "say": "To add 2 ones, I hop 1 two times.", "ask": "Where do we land after 2 hops from 35?", "look_for": {"right": "37", "mistake": "Counts 35 as the first hop and writes 36."}},
+  {"n": 7, "say": "To add 2 ones, I jump 1 two times.", "ask": "Where do we land after 2 jumps from 35?", "look_for": {"right": "37", "mistake": "Counts 35 as the first jump and writes 36."}},
   {"n": 8, "say": "Add the 4 ones and keep the 6 tens.", "ask": "What is 5 + 4?", "look_for": {"right": "69", "mistake": "Writes 105, adding the 4 to the tens."}},
   {"n": 9, "say": "Take away 3 ones and keep the 3 tens.", "ask": "What is 8 − 3?", "look_for": {"right": "35", "mistake": "Writes 8, taking 3 from the tens."}},
   {"n": 10, "say": "Use the fact 3 + 5 = 8.", "ask": "What is 83 + 5?", "look_for": {"right": "88; 58", "mistake": "Writes 133, adding 5 to the tens."}},
@@ -20,7 +20,7 @@
   {"n": 18, "say": "Show me what you learned today on your own.", "ask": "What is 78 − 6?", "look_for": {"right": "1: 39; 72 · 2: 13", "mistake": "Writes 18, taking 6 from the tens."}},
   {"n": 19, "say": "The tens stay 5.", "ask": "What is 7 − 2?", "look_for": {"right": "55", "mistake": "Writes 37, taking 2 tens."}},
   {"n": 20, "say": "Find the next number or the number before.", "ask": "What is 86 − 1?", "look_for": {"right": "72; 85", "mistake": "Writes 76, taking 1 ten."}},
-  {"n": 21, "say": "Count the hops, not the start.", "ask": "What is 5 + 7?", "look_for": {"right": "12", "mistake": "Counts 5 as a hop and ends on 11."}},
+  {"n": 21, "say": "Count the jumps, not the start.", "ask": "What is 5 + 7?", "look_for": {"right": "12", "mistake": "Counts 5 as a jump and ends on 11."}},
   {"n": 22, "say": "Only the ones change.", "ask": "What is 4 + 3?", "look_for": {"right": "b) 67", "mistake": "Circles 94, adding 3 to the tens."}},
   {"n": 23, "say": "Start with the bigger number.", "ask": "Which number should we start at?", "look_for": {"right": "Start at 47. Count on 2: 48, 49. 2 + 47 = 49.", "mistake": "Counts on 47 from 2, which takes a long time and loses count."}}
  ]}

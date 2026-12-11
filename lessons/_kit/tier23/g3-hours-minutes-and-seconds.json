@@ -25,6 +25,10 @@
   "c92876897a": "Choice of 2: 2 seconds or 2 minutes? Act out brushing first.",
   "0241d3de11": "Give the first step: 4 minutes = 240 seconds is written. Student compares 240 and 250.",
   "d52f30bde8": "Choice of 2: show only c) 120 minutes and one wrong choice. Say 60 + 60 first.",
-  "ead7b8a511": "Give the first step: 2 minutes = 120 seconds is written. Student compares 90 and 120."
+  "ead7b8a511": "Give the first step: 2 minutes = 120 seconds is written. Student compares 90 and 120.",
+  "33e7c05f11": "Pattern first: 1 minute = 60, 2 minutes = 120. Then 3 minutes.",
+  "672f9274dd": "Pattern first: 1 hour = 60, 2 hours = 120. Then 4 hours.",
+  "6364a8e379": "Prerequisite first: 1 minute = 60 seconds. Then 60 + 60 for 2 minutes.",
+  "3b674d0c46": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

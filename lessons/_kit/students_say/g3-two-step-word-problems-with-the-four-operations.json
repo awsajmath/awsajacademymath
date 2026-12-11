@@ -20,6 +20,16 @@
   "9e5236c986": "I find *all* the dates first. / Then I take away 4. | 3 × 7 = [21]. / 21 − 4 = [17]. / [17] dates are left.",
   "76afeceb79": "The pens are *one part*. / The money left / is the other part. | 2 × 7 = [14]. / 30 − 14 = [16]. / Huda has [QR 16] left.",
   "7df751b3fc": "I find *all* the children first. / Then I *divide* into 4s. | 16 + 12 = [28]. / 28 ÷ 4 = [7]. / There are [7] teams.",
-  "d52dd8f897": "*Divide* is sharing equally. / Then each shelf / gets 2 more. | 27 ÷ 3 = [9]. / 9 + 2 = [11]. / Each shelf has [11] books."
+  "d52dd8f897": "*Divide* is sharing equally. / Then each shelf / gets 2 more. | 27 ÷ 3 = [9]. / 9 + 2 = [11]. / Each shelf has [11] books.",
+  "c0a99b4c44": "I need *all* the dates first. / Then I take away 4. | 3 × 5 = [15]. / 15 − 4 = [11]. / [11] dates are left.",
+  "727a62e4eb": "I find *all* the chairs first. / Then I take away the empty ones. | 4 × 6 = [24]. / 24 − 5 = [19]. / [19] chairs have a student.",
+  "b199c5b637": "I find *all* the students first. / Then I *divide* into 3s. | 18 + 3 = [21]. / 21 ÷ 3 = [7]. / They need [7] cars.",
+  "b9ed8d74bf": "*n* is the money left. / Whole take away the books. | 2 × 15 = [30]. / n = 50 − 30 = [20]. / Omar has [QR 20] left.",
+  "67d43271ff": "Left must be *less* / than the start. | 4 × 8 = [32]. / 39 [does not make sense]. / 32 − 7 = [25].",
+  "02aff86136": "I find *all* the oranges first. / Then I take away 6. | 5 × 4 = [20]. / 20 − 6 = [14]. / [14] oranges are left.",
+  "bb429b6f3c": "The toys are *one part*. / *n* is the other part. | 3 × 8 = [24]. / 40 − 24 = [16]. / n = [QR 16].",
+  "84cbf0b292": "I find *all* the dates first. / Then I take away 4. | 3 × 7 = [21]. / 21 − 4 = [17]. / [17] dates are left.",
+  "5bbe3514b8": "The pens are *one part*. / The money left / is the other part. | 2 × 7 = [14]. / 30 − 14 = [16]. / Huda has [QR 16] left.",
+  "f3861cbec1": "I find *all* the children first. / Then I *divide* into 4s. | 16 + 12 = [28]. / 28 ÷ 4 = [7]. / There are [7] teams."
  }
 }

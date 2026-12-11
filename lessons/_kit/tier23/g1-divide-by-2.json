@@ -23,6 +23,11 @@
   "441246ce30": "Smaller: jumps of 2 to 8 first (4 jumps). Then to 18.",
   "d812ba9dca": "Fewer: check 10 ÷ 2 = 5 only. Then 14 ÷ 2 = 6.",
   "4333df6812": "Fewer: do step 1 only, 10 + 6 = 16. Then 16 ÷ 2.",
-  "18dec9e57b": "Choice of 2: grouping or sharing? Ask, are there 2 plates?"
+  "18dec9e57b": "Choice of 2: grouping or sharing? Ask, are there 2 plates?",
+  "2e102362c5": "Smaller: 4 apples in bags of 2 first (2 bags). Then 8.",
+  "42c123b820": "Smaller: share 4 into 2 teams first (2 each). Then 6.",
+  "003b27ff3b": "Smaller: jumps of 2 to 6 first (3 jumps). Then to 12.",
+  "e380199ee7": "Smaller: 6 cherries in groups of 2 first (3 groups). Then 12.",
+  "7744834e92": "Choice of 2: grouping or sharing? Ask, do we know the number of groups (2)?"
  }
 }

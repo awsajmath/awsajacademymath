@@ -242,7 +242,7 @@ _sup(L["youdo"][4], concrete=["Count each tally: scissors 4, eraser 9, pen 6.", 
 _sup(L["youdo"][5], concrete=["Build the 4 towers: 6, 8, 2, 5.", "Make a tower of 5 as a guide.", "Which towers are taller than 5? cat, dog."],
      visual=["Lay a ruler across at 5 on the scale.", "Circle the columns that go above the ruler."], say="“More than 5 means above 5. 5 is not more than 5.”", tools=[PET_T, CT(5)])
 _sup(L["youdo"][6], concrete=["Build towers for cat 6, dog 8, bird 5.", "Snap them into one long tower.", "Count: 19."],
-     visual=["Draw a bar model: 6, 8 and 5.", "Add: 6 + 8 = 14, 14 + 5 = 19."], say="“Altogether means add the 3 columns.”",
+     visual=["Draw a bar model: 6, 8 and 5.", "Add: 6 + 8 = 14, 14 + 5 = 19."], say="“Put together: add the 3 columns.”",
      tools=[PET_T, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 8, 5], "answer": 19}])
 _sup(L["youdo"][7], **_gap(9, "orange", 5, "red", COL_T))
 _sup(L["exit"][0], **_gap(11, "yellow", 5, "red", BC(["yellow", "red"], [11, 5], 12)))

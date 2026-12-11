@@ -25,6 +25,7 @@
   "1dad0b51bb": "I count in 9s. / Add 9 is / add 10, *take away 1*. | [9], 18, 27, / [36], 45, [54].",
   "a9a99c087c": "*Divide undoes multiply*. | [9] × 9 = 81. / 72 ÷ [9] = 8.",
   "677158cd3b": "I check *each fact* / with the 9s count. | 1 × 9 = 9: [true]. / 9 × 6 = 56: [false]. / 63 ÷ 9 = 7: [true].",
-  "a599703b36": "9 × 5 is / *1 group of 5 less* / than 10 × 5. | 10 × 5 = [50]. / 50 − 5 = [45]. / 9 × 5 = [45], not 50."
+  "a599703b36": "9 × 5 is / *1 group of 5 less* / than 10 × 5. | 10 × 5 = [50]. / 50 − 5 = [45]. / 9 × 5 = [45], not 50.",
+  "81fb8b3993": "9 is 3 × 3. / I *3 times* the 3s fact. | 4 × 3 = 12. / 12 + 12 + 12 = [36]. / 4 × 9 = [36]."
  }
 }

@@ -24,6 +24,7 @@
   "3121ce2a3a": "Same number of coins / is not *same money*. / I count the value. | Sara has [40 dh]. / Omar has [41 dh]. / [Omar] has more.",
   "50d872acfe": "I count the *value*. / I start with / the greatest. | 25, [35], [45], / [50], [51]. / There is [51 dh].",
   "7b81eda065": "I count the *value*, / then add / the new coin. | 10, 20, 30, [55]. / 55 + 5 = [60]. / Noor has [60 dh].",
-  "cef9178081": "The number is the *value*, / not the size. | 25 is greater than 5. / I circle [25 dh]."
+  "cef9178081": "The number is the *value*, / not the size. | 25 is greater than 5. / I circle [25 dh].",
+  "e08a940b02": "*Ones* first: 11 ones. / I exchange 10 ones / for 1 ten. | 5 + 6 = [11] ones. / 2 + 3 + 1 = [6]. / The total is [61 dh]."
  }
 }

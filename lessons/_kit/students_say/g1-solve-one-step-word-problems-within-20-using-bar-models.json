@@ -25,6 +25,22 @@
   "456171d4b8": "The bars start together. / The *gap* is / how many fewer. | 16 − 9 = [7]. / Lin has [7] fewer.",
   "3eb3db91c9": "Red and blue cars / are the *parts*. / The ? is the whole. | Parts: [7] and [8]. / 7 + 8 = [15]. / [15] cars.",
   "4c212b29d8": "18 is the *whole*. / A part is missing, / so I subtract. | 18 − 9 = [9], not 27. / I circle [False].",
-  "594b3aeee0": "The whole is 16. / A *part* is missing, / so I subtract. | 16 − 7 = [9]. / [9] cups are left."
+  "594b3aeee0": "The whole is 16. / A *part* is missing, / so I subtract. | 16 − 7 = [9]. / [9] cups are left.",
+  "6c0667c0f4": "The parts are 8 and 5. / The *whole* is missing, / so I add. | 8 + 5 = [13]. / There are [13] pens.",
+  "05949a7f84": "The whole is 15. / A *part* is missing, / so I subtract. | 15 − 6 = [9]. / [9] dates are left.",
+  "2d3dd2c6c5": "The bars start together. / The *extra piece* / is the difference. | 12 − 7 = [5]. / Omar has [5] more.",
+  "32876c7bbd": "The parts are 9 and 7. / The *whole* is missing, / so I add. | 9 + 1 = 10. / 10 + 6 = [16]. / [16] children.",
+  "03ed3e5601": "The whole is 14. / A *part* is missing, / so I subtract. | 14 − 5 = [9]. / [9] balloons.",
+  "8a469410b4": "The whole is 11. / A *part* is missing, / so I subtract. | 6 + [5] = 11. / 11 − 6 = [5]. / Huda got [5] books.",
+  "4dc47e4f2d": "Sam has / Ben's 10 / and *4 more*. | 10 + 4 = [14]. / Sam has [14] cars.",
+  "a4670d086a": "The parts are 7 and 6. / The *whole* is missing, / so I add. | 7 + 6 = [13]. / [13] apples.",
+  "d2b3ccdb79": "The whole is 12. / A *part* is missing, / so I subtract. | 12 − 4 = [8]. / [8] birds.",
+  "b85910a4a6": "17 children is the whole. / Boys and girls / are the *parts*. | 17 − 8 = [9]. / [9] girls.",
+  "b02ed1a9d3": "13 is the whole. / The first *part* is missing, / so I subtract. | 13 − 6 = [7]. / [7] fish at first.",
+  "dd8bb4b0cb": "The parts are 11 and 3. / The *whole* is missing, / so I add. | 11 + 3 = [14]. / [14] pencils.",
+  "203a793837": "The parts are 5 and 9. / The *whole* is missing, / so I add. | 5 + 9 = [14]. / [14] cubes.",
+  "072ca8dda5": "The bars start together. / The *gap* is / how many fewer. | 16 − 9 = [7]. / Lin has [7] fewer.",
+  "c808ef0410": "Red and blue cars / are the *parts*. / The ? is the whole. | Parts: [7] and [8]. / 7 + 8 = [15]. / [15] cars.",
+  "10d6ce02e2": "The whole is 16. / A *part* is missing, / so I subtract. | 16 − 7 = [9]. / [9] cups are left."
  }
 }

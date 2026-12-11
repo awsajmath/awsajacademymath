@@ -24,6 +24,9 @@
   "12b89350e0": "Give the fact: 9 × 5 = 45 is written. Student says 45 ÷ 5.",
   "99236b24ea": "Give the fact: 6 × 5 = 30 is written. Student says 30 ÷ 5.",
   "2d5f6b804b": "Choice of 2: show only a) and b). Ask, which uses 5 and 35 with ×?",
-  "ffc7e1e3b3": "Fewer: check 20 ÷ 5 = 4 and 15 ÷ 5 = 5 only. Count in 5s for each."
+  "ffc7e1e3b3": "Fewer: check 20 ÷ 5 = 4 and 15 ÷ 5 = 5 only. Count in 5s for each.",
+  "3d617e1162": "Smaller: share 5 onto 5 plates first (1 each). Then 10.",
+  "9c046c94e6": "Smaller: share 10 dirhams between 5 first (2 each). Then 50.",
+  "56aa6e119e": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

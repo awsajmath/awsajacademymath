@@ -25,6 +25,10 @@
   "a425a98919": "Smaller: 1 more than 1 and 1 less than 6 first. Then 71 + 1 and 86 − 1.",
   "4258a96a20": "Smaller: start at 5, count on 2 first. Then count on 7.",
   "4ce6ca635c": "Choice of 2: show only b) 67 and a) 94. Do 4 + 3 first.",
-  "b35ff1189d": "Pair it: count on 2 from 47, then count on 47 from 2. Ask, which is quicker?"
+  "b35ff1189d": "Pair it: count on 2 from 47, then count on 47 from 2. Ask, which is quicker?",
+  "42adc0c908": "Smaller: 35 + 1 first (1 jump). Then 35 + 2.",
+  "0ec4f26382": "Smaller: start at 19, count back 3 first. Then count back 13.",
+  "84fe3fd2b1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b19adf9eda": "Smaller: start at 5, count on 2 first. Then count on 7."
  }
 }

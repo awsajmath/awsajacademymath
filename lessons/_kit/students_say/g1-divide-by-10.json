@@ -24,6 +24,10 @@
   "2375237653": "*Divide* by 10 asks: / how many tens? | 50 is [5] tens. / 50 ÷ 10 = [5].",
   "5ccc3f0656": "*Divide* by 10 asks: / how many tens? | 100 is [10] tens. / 100 ÷ 10 = [10].",
   "5eb5366835": "*2 steps*: / subtract, then divide. | 80 − 20 = [60]. / 60 ÷ 10 = [6] coins.",
-  "3f6a7edce2": "*Equal* means / the same amount. | 100 ÷ 10 = [10]. / 20 ÷ 2 = [10]. / Both are 10: [True]."
+  "3f6a7edce2": "*Equal* means / the same amount. | 100 ÷ 10 = [10]. / 20 ÷ 2 = [10]. / Both are 10: [True].",
+  "d6749fc857": "*Divide* by 10 asks: / how many groups of 10? | [4] groups of 10. / 40 ÷ 10 = [4] jars.",
+  "ea12068ad8": "*10 in each* / means groups of 10. / Each jump is 10. | 7 × 10 = 70, / so 70 ÷ 10 = [7] bags.",
+  "e9c3af4efa": "*10 in each* / means groups of 10. | 60 is 6 tens. / 60 ÷ 10 = [6] packs.",
+  "30693c3a1b": "*10 on each page* / means groups of 10. | 100 is 10 tens. / 100 ÷ 10 = [10] pages."
  }
 }

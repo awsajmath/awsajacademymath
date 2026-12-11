@@ -26,6 +26,7 @@
   "e9d32a871e": "I check the *hundreds digit*. / 2 is less than 5. | 3,260 rounds to [3,000].",
   "1c74d69aaa": "8,500 to 9,499 / round to *9,000*. | I circle [8,600], / [8,590] and [9,105].",
   "8e4efb1dc9": "10: check ones. / 100: check tens. / 1,000: check *hundreds*. | 2,463 rounds to / [2,460], [2,500] / and [2,000].",
-  "86ebe6261e": "2,500 to 3,499 / round to *3,000*. | I circle [2,500], / [2,950] and [3,499]."
+  "86ebe6261e": "2,500 to 3,499 / round to *3,000*. | I circle [2,500], / [2,950] and [3,499].",
+  "7df52d98fc": "100 dh make *QR 1*. / QR 2 is 2 groups of 100. | QR 2 is / [200] dirhams."
  }
 }

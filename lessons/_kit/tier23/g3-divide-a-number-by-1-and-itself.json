@@ -25,6 +25,8 @@
   "f044c21e0e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "8e1a12d164": "Fewer: do ? ÷ 1 = 18 only. Say: divide by 1 stays the same.",
   "175fabfd44": "Smaller: 4 cards, 1 for each child, first. Then 16.",
-  "34539fb1fa": "Choice of 2: 14 ÷ 1 or 1 ÷ 14? Ask, which number is the whole?"
+  "34539fb1fa": "Choice of 2: 14 ÷ 1 or 1 ÷ 14? Ask, which number is the whole?",
+  "257430e1a8": "Smaller: 3 cookies, 1 on each plate, first. Then 5.",
+  "f58ca80f01": "Smaller: 4 cards, 1 for each child, first. Then 16."
  }
 }

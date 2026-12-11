@@ -11,7 +11,7 @@
   "89c47cb13e": "4 *equal parts*. / 1 is shaded. | It is [1 fourth].",
   "5df096936b": "The *denominator* counts / all the equal parts. / The *numerator* counts the parts we have. | 5 equal parts. / 3 are shaded. / It is [3 fifths].",
   "a74370b6c8": "The *denominator* counts / all the equal parts. / The *numerator* counts shaded parts. | 3 equal parts. / 2 are shaded. / It is [2 thirds].",
-  "502a709d3a": "Each shaded part / is *1 fifth*. | 5 equal parts, 2 shaded. / It is [2 fifths]. / That is [2] lots of 1 fifth.",
+  "502a709d3a": "Each shaded part / is *1 fifth*. | 5 equal parts, 2 shaded. / It is [2 fifths]. / That is [2] groups of 1 fifth.",
   "45c978de19": "A *unit* fraction / has numerator 1. / *Non-unit* is more than 1. | The non-unit fractions / are [4 sixths] / and [5 eighths].",
   "da90332b44": "The *denominator* counts / all the equal parts. / The *numerator* counts shaded parts. | 4 equal parts. / 3 are shaded. / It is [3 fourths].",
   "e7014ee707": "The 8 says *8 equal parts*. / The 3 says *shade 3*. | I shade [3] of the [8] parts.",
@@ -26,6 +26,10 @@
   "00daefec82": "The *denominator* counts / all the equal parts. / The *numerator* counts shaded parts. | 7 equal parts, 5 shaded. / It is [5 sevenths].",
   "fbee9fa5d7": "Each part / is *1 sixth*. | 5 sixths is [5] lots / of 1 sixth.",
   "de87ee861f": "The *denominator* is 6. / *Unit*: the numerator is 1. / *Non-unit*: more than 1. | Unit: [1 sixth]. / Non-unit: [5 sixths], / or 2, 3, 4 or 6 sixths.",
-  "1e394db801": "*Same numerator*: 3 shaded. / *Different denominators*: 6 and 4. | It is [3 sixths] / and [3 fourths]."
+  "1e394db801": "*Same numerator*: 3 shaded. / *Different denominators*: 6 and 4. | It is [3 sixths] / and [3 fourths].",
+  "76d6737da7": "The *denominator* counts / all the equal parts. / The *numerator* counts shaded parts. | 5 equal parts, 3 shaded. / 3 fifths is [3] groups / of 1 fifth.",
+  "bd775f892f": "Each shaded part / is *1 fifth*. | 5 equal parts, 2 shaded. / It is [2 fifths]. / That is [2] groups of 1 fifth.",
+  "4cd8c2768d": "Each shaded part / is *1 fourth*. | 1, 2, 3 fourths. / 3 fourths is [3] groups / of 1 fourth.",
+  "81fab77174": "Each part / is *1 sixth*. | 5 sixths is [5] groups / of 1 sixth."
  }
 }

@@ -25,6 +25,10 @@
   "c92876897a": "Seconds is *too short*. / Hours is too long. | Brushing teeth takes [2 minutes].",
   "0241d3de11": "I change both / to *one unit*. / 4 minutes = 240 seconds. | 240 is less than 250. / 4 minutes [<] 250 seconds.",
   "d52f30bde8": "1 hour is 60 minutes. / Big to small: / I *multiply*. | 60 × 2 = [120]. / I circle [c], 120 minutes.",
-  "ead7b8a511": "I change both / to *one unit*. / 2 minutes = 120 seconds. | 90 is less than 120. / 90 seconds is [shorter]. / Mo is [not right]."
+  "ead7b8a511": "I change both / to *one unit*. / 2 minutes = 120 seconds. | 90 is less than 120. / 90 seconds is [shorter]. / Mo is [not right].",
+  "33e7c05f11": "1 minute is 60 seconds. / Big to small: / I *multiply*. | 60 × 3 = [180]. / 3 minutes = [180] seconds.",
+  "672f9274dd": "1 hour is 60 minutes. / Big to small: / I *multiply*. | 60 × 4 = [240]. / 4 hours = [240] minutes.",
+  "6364a8e379": "1 minute is 60 seconds. / Big to small: / I *multiply*. | 60 × 2 = [120]. / 2 minutes = [120] seconds.",
+  "3b674d0c46": "1 minute is 60 seconds. / Big to small: / I *multiply*. | 60 × 4 = [240]. / 4 minutes = [240] seconds."
  }
 }
