@@ -221,3 +221,7 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 /* the picture keeps its size and place in all three views (nothing jumps) */
 .ps-layer.ps-new .ps-ownpic,.ps-layer.ps-new.ps-all .ps-ownpic{height:calc(var(--psf) * 10)!important;max-height:calc(var(--psf) * 10)!important}
 .ps-layer.ps-new.ps-all .ps-scroll{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:1.2em}
+/* the step's Back and Next stay above the pen layer, as the bar's buttons did; round icons 48 px square */
+.ps-layer.ps-new .ps-stepnav .ps-arr{position:relative;z-index:5}
+.ps-layer.ps-new .ps-ctl .ps-over,.ps-layer.ps-new .ps-ctl .ps-x,.ps-layer.ps-new .ps-head .ps-x,#pspop .ps-layer.ps-new .ps-head .ps-x{width:calc(50px * var(--psu));height:calc(50px * var(--psu));min-width:0;min-height:0;flex:none}
+.ps-layer.ps-new .ps-arr{width:max(calc(var(--psf) * 2.4), calc(54px * var(--psu)));height:max(calc(var(--psf) * 2.4), calc(54px * var(--psu)))}

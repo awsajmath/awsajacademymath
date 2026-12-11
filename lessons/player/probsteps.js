@@ -2109,6 +2109,8 @@
     const ansK = card.ans || (card.el ? (card.el.querySelector('.answer') || {}).textContent || '' : '');
     const own = nums(textOf(node, true) + ' ' + svgT + ' ' + keys.join(' ') + ' ' + ansK + ' ' + (src.from === 'guide' ? '' : ansCore(src.answer)));
     const ok = x => own.some(y => near(x, y));
+    // the result of the card's own sum (437 + 218 = on a card with no answer key gives 655)
+    try { for (const e of expressions(textOf(node, true))) { const v = e.a != null && e.b != null ? calc(e.a, e.op, e.b) : null; if (v != null && isFinite(v)) { own.push(v); if (e.op2 && e.c != null) { const w = calc(v, e.op2, e.c); if (isFinite(w)) own.push(w); } } } } catch (e) { }
     for (const s of steps) { for (const e of equations(s.text)) if (e.r != null) own.push(e.r);
       for (const e of expressions(s.text)) { const v = e.a != null && e.b != null ? calc(e.a, e.op, e.b) : null; if (v != null && isFinite(v) && ok(v)) own.push(e.a, e.b); } }
     const digits = new Set(own.join('').replace(/\D/g, '').split('').map(Number));
