@@ -691,7 +691,8 @@
     LS.set(ctx.store + ':ld', { cfg: r.cfg, steps: r.steps || null });
     if (def.onReset) def.onReset(ctx);
     closePops(); replan(ctx, keep); ctx.draw();
-    if (!ctx.dplan || ctx.mode !== 'show') ctx.toast('This problem is loaded. The answer is hidden.');
+    // plan.hidden === false: the problem hides nothing on the tool (which number is the whole?), so no toast saying it does
+    if ((!ctx.dplan || ctx.mode !== 'show') && !(ctx.dplan && ctx.dplan.hidden === false)) ctx.toast('This problem is loaded. The answer is hidden.');
   }
 
   /* ---------------- Show steps (Tim, 4 Dec): each tap shows the next step of how the answer is found, on the picture, with
@@ -845,7 +846,9 @@
       `<div class="wy-mode" role="group" aria-label="Show me or try it"><button type="button" data-mode="show" aria-pressed="${show}">${icon('play')}<span>Show me</span></button>` +
       `<button type="button" data-mode="try" aria-pressed="${!show}"><span class="wy-hand" aria-hidden="true">✋</span><span>Try it</span></button></div>` +
       (show ? `<button type="button" class="wy-mi" data-dm="fb" title="Feedback on this tool" aria-label="Feedback on this tool">${icon('chat')}</button>` +
-        `<button type="button" class="wy-mi" data-dm="gear" title="More: pen, bigger writing, help" aria-label="More">${icon('settings')}</button>` : '');
+        `<button type="button" class="wy-mi" data-dm="gear" title="More: pen, bigger writing, help" aria-label="More">${icon('settings')}</button>` : '') +
+      // plan.hint: one short line on what to try (Try it only), e.g. "Drag counters into the two parts."
+      (!show && p.hint ? `<div class="wy-hint">${icon('hand') || ''}<span>${p.hint}</span></div>` : '');
     if (!show) { v.dm.innerHTML = ''; return; }
     if (ctx.allOn) {
       v.dm.innerHTML = `<ol class="dm-all">${st.list.map((x, k) => `<li><button type="button" data-dm="go" data-i="${k + 1}" class="${k + 1 === i ? 'on' : ''}${k + 1 === n ? ' ans' : ''}"><span class="dm-n">${k + 1}</span><span class="dm-t">${x.say}</span></button></li>`).join('')}</ol>` +
