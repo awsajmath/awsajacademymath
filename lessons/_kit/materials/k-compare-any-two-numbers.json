@@ -1,0 +1,232 @@
+{
+ "slug": "k-compare-any-two-numbers",
+ "title": "Compare any two numbers",
+ "grade": "K",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "base10_rods",
+  "base10_units",
+  "cubes",
+  "number_line",
+  "hundred_chart",
+  "plates",
+  "digit_cards",
+  "straws",
+  "ten_frames"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 4 red counters on a ten frame.",
+   "sources": [
+    "Warm-up 4",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "20 rods per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 90 and 89: 9 rods and 8 rods. 90 is greater.",
+   "sources": [
+    "Warm-up 2",
+    "Check 5",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "... 16 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 34 and 36 with base 10: rods are tens, cubes are ones.",
+   "sources": [
+    "Warm-up 2",
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 14 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build a tower of 8 cubes and a tower of 3.",
+   "sources": [
+    "Warm-up 1",
+    "Check 7",
+    "You Do (slide 18)",
+    "5 · ★★"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Base 10, straw bundles, a Tens | Ones mat,   = cards, a 0 to 100 number line.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Shade 48 and 61 on a hundred square.",
+   "sources": [
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Put the ones greater than 45 in a hoop: 54 and 47.",
+   "sources": [
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Give digit cards 2 and 6.",
+   "sources": [
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Put a straw sign between them, open side to the taller tower.",
+   "sources": [
+    "Check 7",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 4 red counters on a ten frame.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/k-compare-any-two-numbers/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/k-compare-any-two-numbers/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/k-compare-any-two-numbers/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "compare",
+   "name": "Compare (<, >, =)"
+  },
+  {
+   "id": "bundles",
+   "name": "Tens and ones bundles"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "hundred",
+   "name": "100 square / 120 chart"
+  }
+ ],
+ "support_line": "Base 10, straw bundles, a Tens | Ones mat, < > = cards, a 0 to 100 number line.",
+ "problems_scanned": 37
+}

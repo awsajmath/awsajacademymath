@@ -215,7 +215,7 @@ for p, g in zip(L["youdo"], [
         ell="Frame: “There are 30 groups of 0.2 in 6.”", tier2="5 groups of 0.2 in 1, so 6 × 5.",
         watch="Writing 3 (6 ÷ 2). “Did you × 10 the 6 too?”"),
     _gd(point="★★★ ÷ by less than 1 gives a bigger answer.",
-        steps="1. How many 0.5 in 1? 2. 2. 2. In 3: 3 × 2 = 6. 3. Ben is wrong.",
+        steps="1. How many 0.5 in 1? Two. 2. In 3: 3 × 2 = 6. 3. Ben is wrong.",
         tell="“Dividing by a half: the answer gets bigger.”",
         ell="Frame: “Ben is not correct because ___.”", tier2="3 paper strips cut in halves; count.",
         watch="Agreeing (3 × 0.5). “That is 3 halves. How many halves in 3?”", reveals="Understands the size of the quotient. Skip if overloaded."),

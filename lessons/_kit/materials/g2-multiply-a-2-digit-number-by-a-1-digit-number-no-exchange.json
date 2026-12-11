@@ -1,0 +1,166 @@
+{
+ "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+ "title": "Multiply a 2-digit number by a 1-digit number - no exchange",
+ "grade": "G2",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "counters",
+  "mult_chart",
+  "base10_rods",
+  "base10_units",
+  "cubes"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 24 (2 tens, 4 ones) with place value counters, 2 times: 2 rows on a Tens | Ones chart.",
+   "sources": [
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 12)",
+    "You Do (slide 13)",
+    "1 · ★",
+    "2 · ★★",
+    "Exit 1",
+    "... 3 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "15 counters per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 3 boxes of 13 counters: 39.",
+   "sources": [
+    "I Do (slide 7)",
+    "You Do (slide 14)",
+    "3 · ★★★"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Place value counters, a Tens | Ones chart, base 10 blocks, a multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay a 10 rod and 1 cube under the X and the I.",
+   "sources": [
+    "Warm-up 2",
+    "Warm-up 3",
+    "Warm-up 4",
+    "Check 5",
+    "Check 6"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "30 units per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take 30 cubes. Make rods of 10.",
+   "sources": [
+    "Warm-up 2",
+    "Warm-up 3",
+    "Warm-up 4",
+    "Check 5",
+    "Check 6"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 4 towers of 5 cubes. Count in 5s.",
+   "sources": [
+    "Warm-up 1",
+    "Check 7"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "column",
+   "name": "Column method (+, −, ×, ÷)"
+  },
+  {
+   "id": "partwhole",
+   "name": "Part-whole model (number bond)"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "equalgroups",
+   "name": "Equal groups"
+  }
+ ],
+ "support_line": "Place value counters, a Tens | Ones chart, base 10 blocks, a multiplication chart.",
+ "problems_scanned": 31
+}

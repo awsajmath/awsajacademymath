@@ -1,0 +1,133 @@
+{
+ "slug": "g3-make-shapes",
+ "title": "Make shapes",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "tiles",
+  "grid_paper",
+  "counters",
+  "cubes",
+  "plates"
+ ],
+ "materials": [
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 12 tiles. Make a rectangle: 3 rows of 4.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "... 13 more"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Square tiles, squared paper, colored pencils.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "40 counters per student (440 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 40,
+   "class_total": 440,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Share 40 counters into 5 cups, one at a time.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "Check 6",
+    "Check 7"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 3 towers of 4 cubes.",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "5 plates per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Share 40 counters into 5 cups, one at a time.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-make-shapes/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-make-shapes/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "array",
+   "name": "Array"
+  },
+  {
+   "id": "patternblocks",
+   "name": "Pattern blocks"
+  },
+  {
+   "id": "shapes2d",
+   "name": "2D shapes"
+  }
+ ],
+ "support_line": "Square tiles, squared paper, colored pencils.",
+ "problems_scanned": 34
+}

@@ -1,0 +1,189 @@
+{
+ "slug": "g3-related-facts-multiplication-and-division",
+ "title": "Related facts - multiplication and division",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "counters",
+  "mult_chart",
+  "grid_paper",
+  "base10_flats",
+  "base10_rods",
+  "number_line",
+  "tiles"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "40 counters per student (440 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 40,
+   "class_total": 440,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 36 hundred counters into 4 rows: 9 hundreds = 900.",
+   "sources": [
+    "We Do (slide 10)",
+    "You Do (slide 16)",
+    "4 · ★★★",
+    "Exit 1",
+    "You Do (slide 21)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Exchange again for 100 counters: 15 hundreds = 1,500.",
+   "sources": [
+    "Warm-up 1",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "... 9 more"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Place value counters (1, 10, 100), a multiplication chart, grid paper.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Place value counters (1, 10, 100), a multiplication chart, grid paper.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "3 flats per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Count 3 hundred flats: 100, 200, 300.",
+   "sources": [
+    "Check 6",
+    "Check 7"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "15 rods per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Count 15 ten rods in 10s.",
+   "sources": [
+    "Check 5",
+    "Check 7"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Stand on 49 on a floor number line. Which ten is closer: 40 or 50?",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "24 tiles per student (264 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 24,
+   "class_total": 264,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Cover the rectangle with 24 square tiles.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-related-facts-multiplication-and-division/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-related-facts-multiplication-and-division/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "array",
+   "name": "Array"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "Place value counters (1, 10, 100), a multiplication chart, grid paper.",
+ "problems_scanned": 34
+}

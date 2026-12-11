@@ -159,7 +159,7 @@ L = dict(
              notes="DO: Point to the + sign. SAY: “This is an addition, so I add. I jump on.” Draw 5 jumps from 58 to 63. Then point to the − sign: “This is a subtraction, so I jump back.” 6 jumps back from 61 to 55."),
         dict(wide=True, prompt="Find the difference between 72 and 46.", svg=svg.side_by_side(svg.base10(7, 2, s=12), arrow(), b10(6, 12, s=12, cross_t=4, cross_o=6), gap=10),
              work=fr("72 − 46 = {B}"), a="26",
-             notes="SAY: “Difference means subtract.” Build ONLY 72. Ones first: “Can I take 6 from 2? No.” Exchange 1 ten for 10 ones: 6 tens and 12 ones. Cross out 6 ones, then 4 tens. 2 tens and 6 ones = 26."),
+             notes="SAY: “Difference: subtract.” Build ONLY 72. Ones first: “Can I take 6 from 2? No.” Exchange 1 ten for 10 ones: 6 tens and 12 ones. Cross out 6 ones, then 4 tens. 2 tens and 6 ones = 26."),
     ],
     wedo=[
         dict(wide=True, prompt="Use the number line.", svg=NL35, work=fr("37 + 6 = {B} &nbsp;&nbsp; 44 − 7 = {B}"), a="43 · 37",

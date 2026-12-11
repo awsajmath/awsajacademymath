@@ -120,29 +120,29 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find how many 4s fit into 20 with 20 ÷ 4.",
+   "ask": "How many times as many as 4 is 20?",
    "look_for": {
     "right": "20 is 5 times as many as 4",
-    "mistake": "4: Agrees with Tiny: subtracts 32 − 8 = 24 for times as many."
+    "mistake": "Writes 16: subtracts 20 − 4 instead of dividing."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find how many 9s make 27 with 27 ÷ 9.",
+   "ask": "How many times as many apples does Sam have?",
    "look_for": {
     "right": "3 times as many",
-    "mistake": "4: Agrees with Tiny: subtracts 32 − 8 = 24 for times as many."
+    "mistake": "Writes 18: subtracts 27 − 9 instead of dividing."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find how many 8s make 56 with 56 ÷ 8.",
+   "ask": "How many times as much does the jacket cost?",
    "look_for": {
     "right": "b) 7 times",
-    "mistake": "4: Agrees with Tiny: subtracts 32 − 8 = 24 for times as many."
+    "mistake": "Circles a) 48 times: subtracts 56 − 8 instead of dividing."
    }
   },
   {

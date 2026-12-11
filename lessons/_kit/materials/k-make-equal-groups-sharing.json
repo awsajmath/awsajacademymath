@@ -1,0 +1,160 @@
+{
+ "slug": "k-make-equal-groups-sharing",
+ "title": "Make equal groups - sharing",
+ "grade": "K",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "plates",
+  "objects",
+  "whiteboard",
+  "cubes",
+  "straws"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 5, 5 counters on 2 plates.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "We Do (slide 8)",
+    "Exit 1",
+    "You Do (slide 18)",
+    "You Do (slide 20)",
+    "You Do (slide 22)",
+    "You Do (slide 23)",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "5 plates per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Put 5 paper plates on the table and 15 counters in a pile.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 7)",
+    "We Do (slide 9)",
+    "We Do (slide 11)",
+    "You Do (slide 12)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "... 9 more"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "Counters, paper plates or hoops, toy fruit, mini whiteboards.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "whiteboard",
+   "item": "Mini whiteboard and pen",
+   "amount": "1 board per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "laminated blank card",
+   "used_in": "lesson",
+   "example": "Counters, paper plates or hoops, toy fruit, mini whiteboards.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build a tower of 7 cubes.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Lay 6 bundles of 10 straws and 9 straws.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/k-make-equal-groups-sharing/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/k-make-equal-groups-sharing/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/k-make-equal-groups-sharing/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "equalgroups",
+   "name": "Equal groups"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "objects",
+   "name": "Picture counters"
+  }
+ ],
+ "support_line": "Counters, paper plates or hoops, toy fruit, mini whiteboards.",
+ "problems_scanned": 33
+}

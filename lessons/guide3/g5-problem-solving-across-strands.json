@@ -52,7 +52,7 @@
    "ask": "What is 50 − 37.50?",
    "look_for": {
     "right": "12.50",
-    "mistake": "Writes QR 13.50: regroups but does not take 1 from the 50."
+    "mistake": "Writes QR 13.50: exchanges but does not take 1 from the 50."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How much does Ali have left?",
    "look_for": {
     "right": "1: QR 15.25 · 2: 50 cm (3 m = 300 cm; 300 ÷ 6 = 50) · 3: 8 (24 ÷ 3) · 4: QR 12.50 · 5: 28 cm (width 48 ÷ 8 = 6; 8 + 6 + 8 + 6 = 28) · 6: 2.55 liters (3.5 − 1.75 = 1.75; 1.75 + 0.8 = 2.55)",
-    "mistake": "Writes QR 16.25 for 1: regroups but does not take 1 from the 20."
+    "mistake": "Writes QR 16.25 for 1: exchanges but does not take 1 from the 20."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is the total cost?",
    "look_for": {
     "right": "1: QR 22.50 · 2: 165 cm (200 − 35)",
-    "mistake": "Writes QR 21.50 for 1: does not regroup the 1 from 3 × 0.50 = 1.50."
+    "mistake": "Writes QR 21.50 for 1: does not exchange the 1 from 3 × 0.50 = 1.50."
    }
   },
   {

@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Whole minus part gives the other part.",
+   "say": "Whole take away part gives the other part.",
    "ask": "What is 0.8 − 0.3?",
    "look_for": {
     "right": "0.5",

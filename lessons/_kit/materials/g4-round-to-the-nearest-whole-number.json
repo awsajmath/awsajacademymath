@@ -1,0 +1,114 @@
+{
+ "slug": "g4-round-to-the-nearest-whole-number",
+ "title": "Round to the nearest whole number",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "number_line",
+  "pv_chart",
+  "paper_to_fold"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 6 rows of 8 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Warm-up 4",
+    "Check 5",
+    "You Do (slide 17)",
+    "You Do (slide 20)",
+    "4 · ★★",
+    "7 · ★★★"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Number line strips, a place value chart with tenths and hundredths, a decimal grid.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 3,086.157 on a place value chart.",
+   "sources": [
+    "You Do (slide 18)",
+    "5 · ★★",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay a strip from 9 to 10 cut into 10 tenths. Fold it in half: 9.5 is halfway.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "... 9 more"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-round-to-the-nearest-whole-number/sheet.pdf",
+   "amount": "1 per student"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "decimalgrid",
+   "name": "Decimal grid"
+  }
+ ],
+ "support_line": "Number line strips, a place value chart with tenths and hundredths, a decimal grid.",
+ "problems_scanned": 39
+}

@@ -1,6 +1,6 @@
 {"slug": "g2-non-unit-fractions-of-a-set-of-objects",
  "slides": [
-  {"n": 1, "say": "Today we divide to find one part, then take more parts.", "ask": "What is 3/4 of 12?", "look_for": {"right": "9", "mistake": "Says 3: finds one quarter and stops."}},
+  {"n": 1, "say": "Today we divide to find one part, then take more parts.", "ask": "What is 3/4 of 12?", "look_for": {"right": "9", "mistake": "Says 3: finds one fourth and stops."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 45 + 32?", "look_for": {"right": "1: 20 · 2: 7:30 · 3: 77 · 4: 90 dirhams", "mistake": "Writes 14 for 45 + 32: adds all the digits."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How much money is there?", "look_for": {"right": "1: 20 · 2: 7:30 · 3: 77 · 4: 90 dirhams", "mistake": "Writing 4: counting the coins."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "What is 12 ÷ 4?", "look_for": {"right": "5: 3 · 6: 5 · 7: 4", "mistake": "Writing 8: subtracting."}},
@@ -14,7 +14,7 @@
   {"n": 12, "say": "Look at which number Tiny divides by.", "ask": "Do you agree with Tiny?", "look_for": {"right": "Disagree. Divide by 4 (the denominator): 3. Multiply by 3 (the numerator): 9.", "mistake": "Agrees: mixes up the numerator and the denominator."}},
   {"n": 13, "say": "Share 16 into 8 equal parts, then take 5 parts.", "ask": "What is 5/8 of 16?", "look_for": {"right": "16 ÷ 8 = 2. 5 × 2 = 10. 5/8 of 16 = 10.", "mistake": "Divides 16 by 5, the numerator, not by 8."}},
   {"n": 14, "say": "Share 12 into 3 equal groups, then take 2 groups.", "ask": "What is 2/3 of 12?", "look_for": {"right": "8", "mistake": "Writes 4: finds one third and stops."}},
-  {"n": 15, "say": "Divide 20 by 4, then multiply by 3.", "ask": "What is 3/4 of 20?", "look_for": {"right": "15 (20 ÷ 4 = 5, 3 × 5 = 15)", "mistake": "Writes 5: finds one quarter and stops."}},
+  {"n": 15, "say": "Divide 20 by 4, then multiply by 3.", "ask": "What is 3/4 of 20?", "look_for": {"right": "15 (20 ÷ 4 = 5, 3 × 5 = 15)", "mistake": "Writes 5: finds one fourth and stops."}},
   {"n": 16, "say": "Find each amount, then circle the ones that make 6.", "ask": "Which ones equal 6?", "look_for": {"right": "2/3 of 9, 3/4 of 8 and 3/5 of 10 ( 2/5 of 20 is 8)", "mistake": "Misses 3/5 of 10: stops after the first two."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "Which ones equal 6?", "look_for": {"right": "1: 8 · 2: 15 (20 ÷ 4 = 5, 3 × 5 = 15) · 3: 2/3 of 9, 3/4 of 8 and 3/5 of 10 (2/5 of 20 is 8)", "mistake": "3: misses 3/5 of 10: stops after the first two."}},
   {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 3/4 of 16?", "look_for": {"right": "16 ÷ 4 = 4. 3 × 4 = 12.", "mistake": "Writing 4: one part."}},

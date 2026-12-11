@@ -1,0 +1,189 @@
+{
+ "slug": "g4-perimeter-of-rectilinear-shapes",
+ "title": "Perimeter of rectilinear shapes",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cm_cubes",
+  "cubes",
+  "string",
+  "geoboard",
+  "grid_paper",
+  "paper_to_fold",
+  "angle_tools"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 8 rows of 7 counters.",
+   "sources": [
+    "Warm-up 1",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "cm_cubes",
+   "item": "Centimeter cubes",
+   "amount": "12 cubes per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "real",
+   "print_instead": "cube nets or 1 cm squares",
+   "used_in": "lesson",
+   "example": "Make a 6 by 4 rectangle with cm cubes or on a geoboard.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "20 cubes per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a train of 17 cubes.",
+   "sources": [
+    "Check 6",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "You Do (slide 20)",
+    "You Do (slide 21)",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make the shape with string round pegs on a geoboard.",
+   "sources": [
+    "I Do (slide 7)",
+    "You Do (slide 19)",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "geoboard",
+   "item": "Geoboard and bands",
+   "amount": "1 board per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "dot paper",
+   "used_in": "lesson",
+   "example": "Make a 6 by 4 rectangle with cm cubes or on a geoboard.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "You Do (slide 19)"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut the shape from grid paper (10 by 8).",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "2 · ★★",
+    "Exit 1",
+    "You Do (slide 22)",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fold a paper corner: a right angle.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "angle_tools",
+   "item": "Right-angle checker or protractor",
+   "amount": "1 tool per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fold a paper corner: a right angle.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-perimeter-of-rectilinear-shapes/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-perimeter-of-rectilinear-shapes/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "shapes2d",
+   "name": "2D shapes"
+  }
+ ],
+ "support_line": "Grid paper, colored pencils to mark sides, a bar model strip, shapes cut from card.",
+ "problems_scanned": 34
+}

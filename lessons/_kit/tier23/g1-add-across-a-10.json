@@ -1,0 +1,30 @@
+{
+ "slug": "g1-add-across-a-10",
+ "lines": {
+  "5a07415c6e": "Prerequisite first: bonds to 10 with 9 + 1 and 5 + 5. Then 6 + 4.",
+  "4da1f57cc6": "Smaller: 1 ten and 2 ones first, then 15. Count the ten as one: 10, then 11, 12.",
+  "036490b5ed": "Smaller: 2 tens and 1 one first. Say tens, then ones.",
+  "deca261e2d": "Prerequisite first: 4 + 3 = 7. Then say it as tens: 4 tens + 3 tens.",
+  "e1a3edbc44": "Smaller: the bond to 10 for 9 first, then for 8.",
+  "7dbe9b4a76": "Smaller: split 3 first (2 and 1), then 5.",
+  "63ead8d055": "Prerequisite first: say the teens, 10 + 1 = 11, 10 + 2 = 12. Then 10 + 3.",
+  "8e3587ed1d": "Give the first step: 8 + 2 = 10 is written. Student does 10 + 4.",
+  "76781e4d54": "Give the split: 5 is 4 and 1 is written. Student makes 10, then adds 1.",
+  "50e4453943": "Prerequisite first: 8 + 2 = 10, so 18 + 2 = 20. Then 18 + 7.",
+  "aa0ca6dc7a": "Give the split: 4 is 2 and 2 is written. Student does 8 + 2, then 10 + 2.",
+  "3c64e82d9b": "Prerequisite first: 7 + 6 = 13 alone. Then 27 + 6.",
+  "edf55a3ff8": "Prerequisite first: what does 25 need to make 30? Then 25 + 7.",
+  "42dcd6d684": "Smaller: 18 + 6 first, then 78 + 6. Ask, what is the same?",
+  "42c9a3f63b": "Fewer: do 16 + 4 only, then 16 + 5. Ask, what changed?",
+  "97e0993d5a": "Prerequisite first: 8 + 5 = 13. Then 38 + 5.",
+  "997a6eeec9": "Give the first step: 17 + 3 = 20 is written. Student finishes, then says yes or no.",
+  "874abb604e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b966a7de4f": "Give the split: 5 is 3 and 2 is written. Student makes 10, then adds 2.",
+  "5f39e9cbb5": "Fewer: do 5 + 6 = 10 + ? only. Say: both sides are equal.",
+  "3f03c38c7b": "Smaller: 6 + 8 first (make 10), then 76 + 8.",
+  "bbd66d6e71": "Prerequisite first: what does 18 need to make 20? Then 18 + 4.",
+  "d7607271a4": "Smaller: 7 + 5 first, then 47 + 5.",
+  "acc8343414": "Fewer: do 2 of the 4. Give the bond to 10 for each first number.",
+  "7735e2f7d9": "Give the split: 6 is 1 and 5 is written. Student makes 10, then adds 5."
+ }
+}

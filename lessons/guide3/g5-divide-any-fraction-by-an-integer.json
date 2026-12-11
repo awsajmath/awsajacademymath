@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "1 quarter will not share into 2.",
+   "say": "1 fourth will not share into 2.",
    "ask": "What is 1/4 ÷ 2?",
    "look_for": {
     "right": "1/8",

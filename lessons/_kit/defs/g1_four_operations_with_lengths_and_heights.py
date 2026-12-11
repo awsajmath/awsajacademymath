@@ -40,9 +40,9 @@ L = dict(
         dict(q=big("3 × 5 ="), a="15", slide="3 × 5 = ___", calc=True),
     ],
     intro=dict(
-        vocab=[("altogether", "all the lengths together: add"), ("difference", "how much longer: subtract"), ("half", "2 equal parts: share by 2")],
+        vocab=[("altogether", "all the lengths together"), ("difference", "how much longer: subtract"), ("half", "2 equal parts: share by 2")],
         svg=svg.bar_model([50, 30], whole="?", unit=4.6, h=56, fs=26),
-        rule="Read the words. Altogether: add. How much longer: subtract. Double: × 2. Half: ÷ 2. Write cm.",
+        rule="Read the words. Put together: add. Compare: find the gap, subtract. Double: × 2. Half: ÷ 2. Write cm.",
         stem="It says ___, so I ___. The answer is ___ cm.",
     ),
     ido=[
@@ -96,13 +96,13 @@ L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 3 · Step 5 · Four opera
 L["guide_url"] = "https://drive.google.com/file/d/1Adk41R1dqRW83mUaWQ4rIGvXF-Vv2VW1/view"
 L["guide"] = guide(
     one="Lengths and heights can be added, subtracted, doubled, halved, multiplied and divided like numbers; the unit stays the same: “It says ___, so I ___. The answer is ___ cm.”",
-    dnm="choose the operation from the words (altogether: add; how much longer or difference: subtract; double; half; each equal part: divide) and write cm on every answer.",
+    dnm="choose the operation from the bar, not from one word (Put together, Compare; double; half; each equal part: divide) and write cm on every answer.",
     model="A bar model: the whole on top, the parts below; comparison bars where the gap is the difference; cube towers for equal parts.",
     avoid="Column methods. Mixing m and cm without changing (1 m = 100 cm).",
     strands=["doubles", "order lengths", "count in 5s", "subtract"],
     checks=["50 + 30 = 80.", "Half of 6 = 3.", "3 × 5 = 15."],
     gate="if doubling and halving small numbers is not secure, build 6 cubes, copy it (double), split it in 2 (half) first.",
-    vocab=[("altogether", "all together: add"), ("difference", "how much longer: subtract"), ("half", "2 equal parts")],
+    vocab=[("altogether", "all the parts together"), ("difference", "how much longer: subtract"), ("half", "2 equal parts")],
     words=["“What does the question ask? Find the key word.”", "“Draw a bar. What do we know? What is missing?”",
            "“It says difference, so I subtract.”", "“Write cm on your answer.”"],
     routine="Read it, underline the key word, draw a bar, choose the operation, work it out, write cm. Choral, partner, alone.",
@@ -142,7 +142,7 @@ finish(L, {
           "Two paper strips joined end to end.", "Subtracting (20). Response: “Was the ribbon longer or shorter before?”", tools=[BAR("?", [50, 30])],
           say="“Join the parts.”", student="“It says the whole ribbon, so I add. The answer is 80 cm.”"),
         N("In this problem we find how much taller tower A is.", "Line the towers up: the gap above B is the difference: 7 − 3 = 4 cm.",
-          ["Find the gap.", "Taller means difference: subtract.", "7 − 3 = 4.", "Write 4 cm."], "Frame: “A is ___ cm taller.”",
+          ["Find the gap.", "Compare: find the gap, subtract.", "7 − 3 = 4.", "Write 4 cm."], "Frame: “A is ___ cm taller.”",
           "Cube towers of 7 and 3 side by side.", "Adding (10). Response: “Point to the gap.”", tools=[CMPT(7, 3)], student="“It says how much taller, so I subtract.”"),
         N("In this problem we find the height of a tower of 3 cubes.", "3 equal cubes of 5 cm: 5 + 5 + 5 = 3 × 5 = 15 cm.",
           ["Each cube is 5 cm.", "Count in 5s: 5, 10, 15.", "Write 15 cm."], "Frame: “3 cubes of 5 cm is ___ cm.”", "Point and count in 5s.",
@@ -159,7 +159,7 @@ finish(L, {
           "Frame: “Each block is ___ cm.”", "Share 12 cubes into 6 piles.", "Writing 6 (12 − 6). Response: “6 equal blocks: share.”", tools=[CU(12)]),
     ],
     "youdo": [
-        N("In this problem we add 20 cm and 40 cm.", "Altogether: join the parts: 60 cm.", ["1. Altogether: add.", "2. 20 + 40 = 60.", "3. Write 60 cm."],
+        N("In this problem we add 20 cm and 40 cm.", "Altogether: join the parts: 60 cm.", ["1. Put together: add.", "2. 20 + 40 = 60.", "3. Write 60 cm."],
           "Frame: “Altogether it is ___ cm.”", "Rods: 2 and 4.", "Writing 20. Response: “Join, do not take away.”", tell="“Look for the key word.”", tools=[BAR("?", [20, 40])]),
         N("In this problem we find the difference between 15 cm and 9 cm.", "The gap is 15 − 9 = 6 cm.", ["1. Difference: subtract.", "2. 15 − 9 = 6.", "3. Write 6 cm."],
           "Frame: “The difference is ___ cm.”", "Count on from 9 to 15.", "Writing 24. Response: “Difference means the gap.”", tell="“Write cm.”", tools=[CMPT(15, 9)]),
@@ -181,7 +181,7 @@ finish(L, {
           tell="“Change 1 m to cm first.”", tools=[BAR(100, [38, "?"])], reveals="Converts, then finds a missing part."),
     ],
     "exit": [
-        N("In this problem we find the length altogether.", "45 + 30 = 75 cm.", ["Altogether: add.", "75 cm."], "Read the prompt aloud once.", "No help: this is the check.",
+        N("In this problem we find the length altogether.", "45 + 30 = 75 cm.", ["Put together: add.", "75 cm."], "Read the prompt aloud once.", "No help: this is the check.",
           "Subtracting. Note it.", tools=[BAR("?", [45, 30])], reveals="Adds lengths."),
         N("In this problem we find how much taller A is.", "20 − 14 = 6 cm.", ["Taller: subtract.", "6 cm."], "Frame: “A is ___ cm taller.”", "Cubes allowed.",
           "Adding (34). Note it.", tools=[CMPT(20, 14)], reveals="Subtracts to find a difference."),
@@ -201,7 +201,7 @@ def _cmp(a, av, b, bv, word="longer"):
 
 def _join(a, b):
     return S([f"Cut strips of {a} cm and {b} cm (or use rods of 10).", "Lay them end to end.", f"Measure the whole: {a + b} cm."], ["Draw 2 bars end to end.", f"The whole bar is {a} + {b} = {a + b}."],
-             "“Altogether means add the parts.”", [BARPW("?", [a, b], "cm"), BUN(a + b)])
+             "“Put together: add the parts.”", [BARPW("?", [a, b], "cm"), BUN(a + b)])
 
 
 add_support(L, {
@@ -308,3 +308,19 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 cm', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'A', 'value': 20}, {'label': 'B', 'value': 14}], 'diff': '?', 'unit': 'cm'}),
     ],
 })
+
+# ---------- L3 word problems (Tim, 11 Dec): Read, Circle, Draw, Write, Solve; G1 reads as a class echo; no key-word
+# rules: the bar shows what to do ----------
+import defs._wordprob as WP  # noqa: E402
+_g = "g1"
+WP.rcdws(L, {}, {
+    ("ido", 0): dict(steps=WP.R(_g, "50 cm and 30 cm", "Draw a Put together bar.", "Write 50 + 30 = ?", "Solve: 50 + 30 = 80.",
+                                "Check: 80 − 30 = 50.", "Why? Point to the whole.")),
+    ("wedo", 1): dict(steps=WP.R(_g, "12 cm and half", "Draw a Times as many bar.", "Write 12 ÷ 2 = ?", "Solve: 12 ÷ 2 = 6.",
+                                 "Check: 6 + 6 = 12.", "Why? Point to one bar.")),
+    ("wedo", 2): dict(steps=WP.R(_g, "8 cm and double", "Draw a Times as many bar.", "Write 8 × 2 = ?", "Solve: 8 + 8 = 16.",
+                                 "Check: 16 ÷ 2 = 8.", "Why? Point to one bar.")),
+    ("youdo", 7): dict(steps=WP.mis(_g, 38, 100, "Put together", "1 m and 38 cm", ["1 m is 100 cm."])),
+})
+WP.learn(L, _g, "Read, Circle, Draw, Write, Solve.<br>? on the whole: add. Find the gap: subtract.<br>Double: × 2. Half: ÷ 2. Write cm.")
+WP.vpics(L)

@@ -1,0 +1,9 @@
+('fluency-bank', 'middle') total 103 {'G1': 56, 'G3': 47}
+('fluency-bank', 'no slot in text') total 348 {'K': 348}
+('fluency-bank', 'trailing') total 109 {'G1': 60, 'G3': 49}
+('papers', 'middle') total 247 {'K': 29, 'G1': 75, 'G2': 52, 'G3': 91}
+('papers', 'no slot in text') total 506 {'PK': 1, 'K': 505}
+('papers', 'trailing') total 287 {'K': 51, 'G1': 69, 'G2': 90, 'G3': 77}
+('slides', 'middle') total 50 {'K': 17, 'G1': 25, 'G2': 3, 'G3': 1, 'G4': 3, 'G5': 1}
+('slides', 'trailing') total 124 {'K': 59, 'G1': 37, 'G2': 20, 'G3': 2, 'G4': 3, 'G5': 3}
+('tests', 'trailing') total 6 {'K': 1, 'diagnostic': 5}

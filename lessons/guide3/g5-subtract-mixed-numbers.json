@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Answer the 3 checks on your own.",
-   "ask": "How many quarters are in 1 whole?",
+   "ask": "How many fourths are in 1 whole?",
    "look_for": {
     "right": "5: 2 5/4 · 6: 7/12 · 7: No ( 1/2 = 4/8 )",
-    "mistake": "Writing 2 1/4 for problem 5: forgets to add the 4 quarters."
+    "mistake": "Writing 2 1/4 for problem 5: forgets to add the 4 fourths."
    }
   },
   {
@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "How many quarters is 1/2?",
+   "ask": "How many fourths is 1/2?",
    "look_for": {
     "right": "1/2 = 2/4 ; 3 − 1 = 2; 3/4 − 2/4 = 1/4 ; 2 1/4",
     "mistake": "Writing 3 2/9 for 2: takes the parts the wrong way."
@@ -183,8 +183,8 @@
   },
   {
    "n": 21,
-   "say": "Change 1/2 into quarters.",
-   "ask": "How many quarters is 1/2?",
+   "say": "Change 1/2 into fourths.",
+   "ask": "How many fourths is 1/2?",
    "look_for": {
     "right": "3 1/4",
     "mistake": "Choosing 7 3/4: adds instead."

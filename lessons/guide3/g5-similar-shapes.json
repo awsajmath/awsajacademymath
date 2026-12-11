@@ -15,16 +15,16 @@
    "say": "Do the 4 warm-up boxes on your own.",
    "ask": "What is 360 − 90 − 90 − 100?",
    "look_for": {
-    "right": "1: 84 · 2: 4,700 · 3: 80° · 4: 3 quarters",
+    "right": "1: 84 · 2: 4,700 · 3: 80° · 4: 3 fourths",
     "mistake": "Writes 4,600 for 2: rounds down, but 50 rounds up."
    }
   },
   {
    "n": 3,
    "say": "Check each box and fix any mistake.",
-   "ask": "What is 1 quarter + 2 quarters?",
+   "ask": "What is 1 fourth + 2 fourths?",
    "look_for": {
-    "right": "1: 84 · 2: 4,700 · 3: 80° · 4: 3 quarters",
+    "right": "1: 84 · 2: 4,700 · 3: 80° · 4: 3 fourths",
     "mistake": "Writing 3 eighths: adds the denominators."
    }
   },

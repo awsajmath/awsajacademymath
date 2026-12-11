@@ -129,8 +129,8 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Check each angle against 90° and 180°.",
+   "ask": "Is 300° acute, obtuse or reflex?",
    "look_for": {
     "right": "45° acute, 120° obtuse, 300° reflex",
     "mistake": "Circles obtuse for 300°: thinks every big angle is obtuse, not reflex."
@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Use a paper corner to check each angle against 90°.",
+   "ask": "Is your obtuse angle between 90° and 180°?",
    "look_for": {
     "right": "3 labeled angles, for example 45° acute, 90° right and 135° obtuse",
-    "mistake": "Circles obtuse for 300°: thinks every big angle is obtuse, not reflex."
+    "mistake": "Draws the obtuse angle bigger than 180°: that makes a reflex angle."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Check each corner of your shape with a paper corner.",
+   "ask": "Which shape has at least 2 obtuse angles?",
    "look_for": {
     "right": "1. a triangle with 45°, 45° and 90°; 2. a hexagon",
-    "mistake": "Circles obtuse for 300°: thinks every big angle is obtuse, not reflex."
+    "mistake": "Draws a rectangle for part 2: its angles are right angles, not obtuse."
    }
   },
   {

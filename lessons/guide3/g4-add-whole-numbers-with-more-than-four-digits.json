@@ -129,56 +129,56 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Start with the ones: 8 + 7 = 15, so exchange 10 ones for 1 ten.",
+   "ask": "What is 36,458 + 21,327?",
    "look_for": {
     "right": "57,785",
-    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
+    "mistake": "Writes 57,775: forgets the exchanged 1 ten."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Line up the ones: put 8,349 under the right side of 52,764.",
+   "ask": "What is 52,764 + 8,349?",
    "look_for": {
     "right": "61,113",
-    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
+    "mistake": "Lines up the left digits: puts the 8 under the 5."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Start with the ones and watch for exchanges in 3 columns.",
+   "ask": "What is 245,768 + 132,453?",
    "look_for": {
     "right": "378,221",
-    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
+    "mistake": "Writes 377,111: forgets the exchanges from the ones, tens and hundreds."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find each sum, then check if it is more than 50,000.",
+   "ask": "Which sums are greater than 50,000?",
    "look_for": {
     "right": "b) 51,050 and d) 51,100",
-    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
+    "mistake": "Circles c): 40,009 + 9,991 is exactly 50,000, not greater."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add the 2 amounts with the column method.",
+   "ask": "How much does the school spend in total?",
    "look_for": {
     "right": "QR 32,125",
-    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
+    "mistake": "Writes 31,125: forgets the 1 thousand exchanged from the hundreds."
    }
   },
   {
    "n": 20,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add all 3 numbers in columns, starting with the ones.",
+   "ask": "How many fans come in total?",
    "look_for": {
     "right": "110,600",
-    "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
+    "mistake": "Writes 110,400: forgets the 2 hundreds exchanged from the tens."
    }
   },
   {

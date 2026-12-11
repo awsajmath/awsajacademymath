@@ -132,7 +132,14 @@
     const pr = c.querySelector('.prompt, .wtxt, .q, h2, h3, .qtext, .ctxt, .etxt');
     out.task = sentences(txt(pr) || all)[0] || '';
     if (!TASK_RE.test(out.task.replace(/^[★☆\s]+/, ''))) out.task = '';     // a task to turn into a question starts with a doing word
-    out.exprs = (all.replace(/[−–]/g, '-').match(/\d[\d,.]*\s*(?:[+\-×÷x*]\s*\d[\d,.]*\s*)+(?==)/g) || []).map(e => e.trim().replace(/\s*([+\-×÷x*])\s*/g, ' $1 '));
+    // the number sentences come from the words only: a picture's labels (an area model's 30, 1, 10, 2) read as text made
+    // "What is 31 x 12. x 30110231 x 12?" (S4, Tim 10 Dec)
+    // and the answer boxes' digits; each part of the slide is read apart ("31 × 12." then the boxes, never "12.300")
+    const w = c.cloneNode(true); w.querySelectorAll('svg, canvas, img, figure, .vis, .pic, .pvis').forEach(x => x.remove());
+    w.querySelectorAll('.jbox, .kd.ans, .box').forEach(x => { x.textContent = ' □ '; });
+    w.querySelectorAll('div, p, li, br').forEach(x => x.after(' '));
+    const wt = txt(w).replace(/[−–]/g, '-'), EX = '\\d[\\d,.]*\\s*(?:[+\\-×÷x*]\\s*\\d[\\d,.]*\\s*)+';
+    out.exprs = (wt.match(new RegExp(EX + '(?==)', 'g')) || wt.match(new RegExp(EX + '(?=[.?:](?:\\s|$))', 'g')) || []).map(e => e.trim().replace(/\s*([+\-×÷x*])\s*/g, ' $1 '));
     out.expr = out.exprs[0] || '';
     // the answer: the box's .aval, the slide's .answer ("Answer: a · b"), the answers slide that follows
     const av = [...scope.querySelectorAll('.aval, .ylist.ans .a')].map(txt).filter(Boolean);
@@ -343,6 +350,10 @@
     c.groups = list; LS.set('awsaj_class', JSON.stringify(c));             // only .groups changes; every other field stays
     try { window.dispatchEvent(new Event('awsaj-class')); } catch (e) { }
   }
+  // Show answer turned on or off (button, A key): the Students say card fills in or goes back to blanks
+  let ssOn = null, ssAns = null;           // set on the first check, so a first click (the groups picker) does not redraw the card
+  const ssCheck = () => setTimeout(() => { const S = window.AwsajStems, a = !!(S && S.ansShown && S.ansShown()), o = !!(S && S.say && S.say()); if (ssOn === null) { ssOn = o; ssAns = a; return; } if (a !== ssAns || o !== ssOn) { const so = o !== ssOn; ssAns = a; ssOn = o; if (so || ssShown || a) sched(); } }, 60);
+  document.addEventListener('click', ssCheck, true); document.addEventListener('keyup', ssCheck);
   window.addEventListener('awsaj-class', () => sched());                   // Class setup (home page) or another tab changed it
   window.addEventListener('storage', e => { if (e.key === 'awsaj_class' || e.key === 'awsajPlayer:npSwitch' || e.key === KEY) sched(); });
   // Tim, 5 Dec (night): No writing access lives under More help; Settings turns it on as the default (shown with each problem)
@@ -398,11 +409,13 @@
     if (!items.length && h) items = own(h.host, '.gblk.k-acc .gbl').filter(g => (k === 'ell') === !/tier|sped/i.test(txt(g.querySelector('.gsub')))).map(g => { const c = g.cloneNode(true); c.querySelectorAll('.gsub').forEach(x => x.remove()); return c.innerHTML; });
     return items.map(x => x.replace(/^\s*<b>Tier 2-3 access:<\/b>\s*/, '').trim()).filter(Boolean);
   }
+  let ssShown = '';                     // the Students say sentence shown in the card (its ELL line then leaves Supports)
   function supports(h) {
     const host = h && h.host, hasNp = !!(host && host.querySelector('.gnopencil, .np-strip, .gsi-np'));
     const gs = groups(), npShow = (npOn() || moreOpen) && (EARLY || hasNp), npIs = npOn();
-    const lines = gs.map(g => [g, supLines(h, g)]).filter(x => x[1].length);
-    if (!npShow && !lines.length && !npNote && !cvNote) return null;
+    const lines = gs.map(g => [g, supLines(h, g)]).filter(x => x[1].length && !(x[0] === 'ell' && ssShown));
+    // the ELL line moved into the Class echo card: the block stays for its groups line and (change)
+    if (!npShow && !lines.length && !npNote && !cvNote && !groupPick && !(ssShown && gs.includes('ell'))) return null;
     const el = document.createElement('div'); el.className = 'g3sup';
     let html = '<div class="g3sh">Supports</div>';
     // the switch is "Always show": on = it shows with every problem; off = it waits under More help
@@ -515,6 +528,19 @@
       (L.ok ? `<p class="g3ok"><span class="g3i" aria-label="right">✓</span>${frHtml(L.ok)}</p>` : '') +
       (L.ok2 ? `<p class="g3ok g3ok2"><span class="g3i" aria-label="right">✓</span>${frHtml(L.ok2)}</p>` : '') +
       (L.no ? `<p class="g3no"><span class="g3i" aria-label="mistake">✗</span>${frHtml(L.no)}</p>` : '') + '</div>';
+    // Students say (Tim, 11 Dec): in the PDF view the problem's ELL sentence sits here (on slides it is the strip,
+    // stems.js), numbers bold blue; its answers stay blanks until Show answer. The ELL line under Supports then goes.
+    ssShown = '';
+    const SS = window.AwsajStems;
+    // Class echo (Tim, 11 Dec): it is on the slide (strip) or over the PDF (banner) by default; turned off in Settings,
+    // it comes here instead, with a little switch to put it back on the slides
+    if (SS && SS.sayOf && SS.say && !SS.say()) {
+      const q = SS.sayOf((supLines(h, 'ell')[0] || '').replace(/<[^>]+>/g, '')), shown = SS.ansShown(), sh = SS.sayHtml(q, shown);
+      if (q) { ssShown = q;
+        html += `<div class="g3l g3-ss">${tag('Class echo')}` + (sh ? `<p>${sh}</p>` : '') +
+          (!shown ? `<small>${sh ? 'Answers fill in with Show answer.' : 'Shows with Show answer.'}</small>` : '') +
+          `<button type="button" class="g3-ss-sw" role="switch" aria-checked="false" onclick="window.AwsajStems.toggleSay()"><i></i>Show on the slides</button></div>`; }
+    }
     card.innerHTML = html; card.dataset.askFrom = L.askFrom; card.dataset.okFrom = L.okFrom;
     if (bar) { card.classList.add('g3hasst'); card.dataset.step = SG.k >= 0 ? String(SG.k + 1) : ''; card.dataset.stage = SG.stage >= 0 ? String(SG.stage + 1) : ''; card.classList.toggle('g3onstep', !!L.step); }
     const more = document.createElement('button'); more.type = 'button'; more.className = 'g3more'; more.setAttribute('aria-expanded', moreOpen);

@@ -120,47 +120,47 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Multiply 7 × 2 first, then multiply that by 10.",
+   "ask": "What is 7 × 20?",
    "look_for": {
     "right": "14, then 140",
-    "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
+    "mistake": "Writes 14 and stops: forgets the × 10 step."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "50 is 5 × 10, so multiply by 5, then by 10.",
+   "ask": "What goes in each blank for × 50, × 200 and × 7,000?",
    "look_for": {
-    "right": "10",
-    "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
+    "right": "10 · 2 and 100 · 1,000",
+    "mistake": "Writes 100 for 7,000: but 7,000 is 7 × 1,000."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "500 is 5 × 100.",
+   "ask": "Which one is equal to 7 × 500?",
    "look_for": {
     "right": "b) 7 × 5 × 100 = 3,500",
-    "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
+    "mistake": "Picks a) 7 × 5 × 10: that makes 7 × 50, not 7 × 500."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "6 × 8 = 48, so 6,000 × 8 = 48,000.",
+   "ask": "What is 300 × 90?",
    "look_for": {
     "right": "6,000 × 8 = 48,000 · 300 × 90: 2,700, then 27,000",
-    "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
+    "mistake": "Writes 2,700 for 300 × 90: forgets the × 10 step."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Use facts you know: 3 × 3 = 9 and 3 × 9 = 27.",
+   "ask": "What numbers go in the 2 boxes?",
    "look_for": {
-    "right": "30",
-    "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
+    "right": "30 · 300",
+    "mistake": "Writes 3: but 300 × 3 is only 900."
    }
   },
   {

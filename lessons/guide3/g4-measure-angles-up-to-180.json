@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Put the center on the corner and line up 0 with one arm.",
+   "ask": "Is the angle acute or obtuse, and what does it measure?",
    "look_for": {
     "right": "60°",
-    "mistake": "Reads the wrong scale on the protractor."
+    "mistake": "Writes 120°: reads the wrong scale on the protractor."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Estimate first: compare the angle with a right angle.",
+   "ask": "What is your estimate, and what do you measure?",
    "look_for": {
     "right": "Estimate about 70° to 80°. Measure: 75°.",
-    "mistake": "Reads the wrong scale on the protractor."
+    "mistake": "Writes 105°: reads the wrong scale, but the angle is acute."
    }
   },
   {

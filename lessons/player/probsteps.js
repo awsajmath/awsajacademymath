@@ -191,6 +191,8 @@
     const type = src.type || '';
     const picM = () => ({ kind: 'pic', pic: src.pic, acts: picActs(src.pic, src.steps, A), ans: ansCore(A) });
     // scripted: a number sequence from its first number; base-ten pieces counted one by one (Tim, 5 Dec, night)
+    // 2D and 3D shapes: count the problem's own shape's edges, faces, vertices, sides or corners one per Next (M10; shapes3d.js)
+    if (!src.example && window.AwsajShapes) { const shm = window.AwsajShapes.model(src); if (shm) return shm; }
     if (!src.example) { const keys = src.keys || [];
       const sq = seqOf(src, P, keys); if (sq) return sq;
       const bt = b10Of(src, P, A, keys); if (bt) return bt;
@@ -1899,6 +1901,7 @@
     if (v === 'cmp') return drawCmp(p, st);
     if (v === 'amount') return drawAmount(p, st);
     if (v === 'choice') return drawChoice(p, st);
+    if (v === 'shape' && window.AwsajShapes) return window.AwsajShapes.draw(p, st, { C, tag });
     if (v === 'b10' || v === 'b10pic') return drawB10(p, st);
     if (v === 'eq') return drawEq(p, st);
     return drawChips(p, st);
@@ -2231,7 +2234,9 @@
   }
   const mathOnly = x => /\d/.test(x) && /[+−\-×x÷=<>]/.test(x) && (x.match(/[A-Za-z]{2,}/g) || []).filter(w => !/^(mL|L|kg|g|cm|mm|m|km|min|h|s|p|AED|fils|cents?)$/i.test(w)).length === 0;
   const YESNO = /^(is|are|does|do|did|can|will|has|have|was|were|could|should)\b/i;
-  const lowF = x => x.replace(/^./, c => c.toLowerCase());
+  // lower case the first word only when it is an ordinary word: a name keeps its capital ("So Eva's number is 11", S16)
+  const LOWOK = /^(what|which|who|whom|whose|when|where|why|how|is|are|does|do|did|can|will|has|have|had|was|were|could|should|would|the|a|an|this|that|these|those|there|it|its|they|we|you|he|she|his|her|their|our|your|my|each|every|all|some|many|much|one|two|three|four|five|six|seven|eight|nine|ten|find|work|count|circle|shade|draw|show|measure|read|tell|match|sort|make|double|halve|halving|colou?r|order|round|estimate|share|split|add|subtract|multiply|divide|write|complete|fill|use|look|compare|choose|pick|put|start|in|on|at|of|to|for|from|by|with|if|then|so|and|or|but|not|no|yes|true|false|more|less|fewer|greater|smaller|larger|half|quarter|fourth|third|tick|label|join|name|list|explain|mark|check|solve|calculate|plot|partition|skip|jump|hop|take|give|buy|pay|cut|fold|build|model|convert|rewrite|simplify|describe|sketch|trace|cross|ring|underline|copy|record|say|think|decide|help|total|altogether|now|after|before|here|both|half|then|first|next|last|number|numbers)$/i;
+  const lowF = x => { const w = (/^[A-Za-z]+/.exec(x) || [''])[0]; return !w || LOWOK.test(w) || !/^[A-Z]/.test(w) ? x.replace(/^./, c => c.toLowerCase()) : x; };
   // the claim of a true or false problem ("Tiny says: “900 g is heavier than 1 kg.”" gives "900 g is heavier than 1 kg")
   function tfStmt(P) {
     const t = clean(P).replace(/true or false\??/ig, ' ').replace(/\b(true|false)\b/ig, ' ').replace(/□/g, ' ').replace(/^.*?\bsays?:\s*/i, '').replace(/[“”"]/g, '');
@@ -2242,6 +2247,7 @@
     const m = data.model || {}, src = data.src, A = String(src.answer || '').trim();
     const p = m.kind === 'parts' ? m.parts[m.parts.length - 1] || {} : m, v = p.vis || m.kind;
     const W = x => 'Why? Point to ' + x + '.';
+    if (m.why) return m.why;
     if (m.kind === 'column' && m.atoms) {
       const cv = m.views.find(x => x.c && x.c.length), ev = m.views.find(x => x.ex && x.ex.length), j = cv ? cv.c[0] : ev ? ev.ex[0] : 0;
       const up = ['ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand'][j] || 'ten';
@@ -2330,6 +2336,11 @@
     if ((m = /^what ([a-z]+) (?:is|are) ([a-z]+)\?$/i.exec(Q))) return `So the ${m[1]} ${m[2]} is ${vu}.`;
     if ((m = /^what is (.+?)\?$/i.exec(Q)) && m[1].split(' ').length <= 5) return `So ${m[1]} is ${vu}.`;
     if ((m = /^count the ([a-z ]+?)(?:[:.]|$)/i.exec(Q))) return unit && !m[1].toLowerCase().startsWith(unit.toLowerCase()) ? `So the ${m[1]} ${/s$/.test(m[1]) && !/ss$/.test(m[1]) ? 'are' : 'is'} ${vu}.` : /[^s]s$/.test(m[1]) ? `So there are ${v} ${m[1]}.` : '';
+    // "Which is greater?" gives "So 1/3 is greater." and "What time does the clock show?" gives "So the clock shows 4:25." (S16)
+    if ((m = /^which (?:number |fraction |one |amount )?is (greater|less|smaller|larger|bigger|more|heavier|lighter|longer|shorter|taller|the greatest|the least|the smallest|the largest)\?$/i.exec(Q))) return `So ${vu} is ${m[1].toLowerCase()}.`;
+    if ((m = /^what time does (the clock|the watch|it) show\?$/i.exec(Q))) return `So ${m[1].toLowerCase()} shows ${vu}.`;
+    // "What fraction drink juice?" gives "So 7/28 drink juice." (S16: never "So: what fraction drink juice? 7/28.")
+    if ((m = /^what (?:fraction|part|decimal|percent(?:age)?)\s+(of [^?]+?\s+)?((?:is|are|was|were|drinks?|likes?|chose|choose|has|have|ate|eat|eats|walks?|plays?|got|gets?|did|do|does|took|takes?|reads?|uses?|went|go|goes)\b[^?]*)\?$/i.exec(Q))) return `So ${vu} ${m[1] || ''}${m[2]}.`;
     if (q && /^(what|which|who|when|where|how)\b/i.test(q) && q.split(' ').length <= 10) return `So: ${lowF(q)} ${vu}.`;
     return boxSo(box, vals, imp, lt);
   }
@@ -2900,11 +2911,13 @@
   /* ---------------------------------------------------------------- start */
   // the shared clock drawing (lessons/_kit/clock.js), for the clock steps
   if (!window.AwsajClock && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + '../_kit/clock.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
+  // the shape library (shapes3d.js): the shape counting Steps
+  if (!window.AwsajShapes && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + 'shapes3d.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
   let tries = 0;
   (function wait() {
     P = window.AwsajPlayer; PM = window.AwsajProbMenu;
     const R = window.AwsajRegen;
-    if (!(P && P.nav && P.slides && PM && PM.ready && ((R && R.ready) || !L.id)) && tries++ < 300) return setTimeout(wait, 50);
+    if (!(P && P.nav && P.slides && PM && PM.ready && ((R && R.ready) || !L.id) && (window.AwsajShapes || tries > 60)) && tries++ < 300) return setTimeout(wait, 50);
     if (!P || !P.nav || !P.slides || !PM) return;
     GP = L.guideProblems || {};
     const at = places(), R2 = window.AwsajRegen || { list: [] };

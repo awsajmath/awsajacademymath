@@ -22,10 +22,10 @@
   {
    "n": 3,
    "say": "Check each box and fix any mistake.",
-   "ask": "What is 3 quarters of 24?",
+   "ask": "What is 3 fourths of 24?",
    "look_for": {
     "right": "1: 63 · 2: < · 3: 18 · 4: 2,632",
-    "mistake": "Writing 6: finds only 1 quarter."
+    "mistake": "Writing 6: finds only 1 fourth."
    }
   },
   {

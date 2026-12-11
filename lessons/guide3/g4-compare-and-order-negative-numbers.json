@@ -120,8 +120,8 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find both numbers on the number line: the one on the left is less.",
+   "ask": "Is −5 less than −2?",
    "look_for": {
     "right": "−5 < −2",
     "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
@@ -129,38 +129,38 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Every negative number is less than 0 and less than every positive number.",
+   "ask": "Is −4 greater or less than 0?",
    "look_for": {
-    "right": "−3 < 2",
-    "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
+    "right": "−3 < 2 · 0 > −4",
+    "mistake": "Writes 0 < −4: thinks −4 is bigger because 4 is bigger."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The warmer temperature is higher on the thermometer.",
+   "ask": "Which is warmer, −6 °C or −2 °C?",
    "look_for": {
     "right": "B: −2 °C",
-    "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
+    "mistake": "Circles A: thinks −6 °C is warmer because 6 is bigger."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Put the negative numbers first, starting with the one furthest from 0.",
+   "ask": "What is the order from smallest to greatest?",
    "look_for": {
     "right": "−8, −2, 1, 4",
-    "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
+    "mistake": "Writes 1, −2, 4, −8: orders the digits and ignores the minus signs."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Picture a number line and check each statement.",
+   "ask": "Is −45 less than −81?",
    "look_for": {
     "right": "True · False · False (−81, −45, 0, 56)",
-    "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
+    "mistake": "Circles True for the last one: thinks −45 is less than −81."
    }
   },
   {
