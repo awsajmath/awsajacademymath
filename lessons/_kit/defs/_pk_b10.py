@@ -234,7 +234,13 @@ def road(stops, W=560, H=220, gap_at=(), write=False, path=False, trace=False, s
         cx = 20 + step * (i + 0.5)
         cy = ry - rh / 2 - s / 2 - 4 if sd == "up" else ry + rh / 2 + s / 2 + 4
         if i in gap_at:
-            body += f'<rect x="{cx-s/2}" y="{cy-s/2}" width="{s}" height="{s}" rx="10" fill="#f4f9ff" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
+            # a box big enough to draw in (Ana, 11 Dec): the whole half above or below the road, about 1.6 stops wide
+            # (it grows into a neighbour's slot only when that slot is empty on this side of the road)
+            free = lambda j: 0 <= j < n and (stops[j][1] != sd or not stops[j][0]) and j not in gap_at
+            lft = cx - step * (0.5 + (0.3 if free(i - 1) else 0)) + 4; rgt = cx + step * (0.5 + (0.3 if free(i + 1) else 0)) - 4
+            gx, gw, gh = max(13, lft), min(W - 13, rgt) - max(13, lft), (H - rh) / 2 - 14
+            gy = 10 if sd == "up" else ry + rh / 2 + 4
+            body += f'<rect x="{gx}" y="{gy}" width="{gw}" height="{gh}" rx="10" fill="#f4f9ff" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
         elif kind:
             body += draw(kind, cx, cy, s)
     if trace:
@@ -284,7 +290,13 @@ def room(items, W=420, H=300, write=False):
     for kind, fx, fy, s in items:
         cx, cy = 10 + (W - 20) * fx, 10 + (H - 20) * fy
         if kind is None:
-            body += f'<rect x="{cx-s/2}" y="{cy-s/2}" width="{s}" height="{s}" rx="10" fill="#f4f9ff" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
+            # a box big enough to draw in (Ana, 11 Dec): the whole half above or below the road, about 1.6 stops wide
+            # (it grows into a neighbour's slot only when that slot is empty on this side of the road)
+            free = lambda j: 0 <= j < n and (stops[j][1] != sd or not stops[j][0]) and j not in gap_at
+            lft = cx - step * (0.5 + (0.3 if free(i - 1) else 0)) + 4; rgt = cx + step * (0.5 + (0.3 if free(i + 1) else 0)) - 4
+            gx, gw, gh = max(13, lft), min(W - 13, rgt) - max(13, lft), (H - rh) / 2 - 14
+            gy = 10 if sd == "up" else ry + rh / 2 + 4
+            body += f'<rect x="{gx}" y="{gy}" width="{gw}" height="{gh}" rx="10" fill="#f4f9ff" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
         elif kind == "carpet":
             body += f'<rect x="{cx-s*0.7}" y="{cy-s*0.45}" width="{s*1.4}" height="{s*0.9}" rx="10" fill="#f6b8d0" {SW}/><rect x="{cx-s*0.55}" y="{cy-s*0.32}" width="{s*1.1}" height="{s*0.64}" rx="8" fill="none" stroke="#c2185b" stroke-width="2"/>'
         elif kind == "table":
