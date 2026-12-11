@@ -120,29 +120,29 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the counters in each column, from ten thousands to ones.",
+   "ask": "How many ten thousands are there?",
    "look_for": {
     "right": "24,153",
-    "mistake": "Writes 3,125 for problem 2: leaves out the 0 in the tens place."
+    "mistake": "Writes 2,4153: puts the comma in the wrong place."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "There are no tens, so write 0 in the tens place.",
+   "ask": "How many tens are there?",
    "look_for": {
     "right": "31,205",
-    "mistake": "Writes 3,125 for problem 2: leaves out the 0 in the tens place."
+    "mistake": "Writes 3,125: leaves out the 0 in the tens place."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Read the part before the comma, say thousand, then read the rest.",
+   "ask": "How do we read 42,163?",
    "look_for": {
     "right": "42,163",
-    "mistake": "Writes 3,125 for problem 2: leaves out the 0 in the tens place."
+    "mistake": "Reads it digit by digit: four, two, one, six, three."
    }
   },
   {

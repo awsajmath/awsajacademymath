@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the copies of 7 in the long bar.",
+   "ask": "How many 7s make 28?",
    "look_for": {
     "right": "28 = 4 × 7",
-    "mistake": "Mixes up times as many and more."
+    "mistake": "Writes 28 = 7 × 7: does not count the 4 copies of 7."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "42 = 6 × 7 means 6 copies of 7 and also 7 copies of 6.",
+   "ask": "What two sentences can you write about 42 = 6 × 7?",
    "look_for": {
     "right": "42 is 6 times as many as 7. 42 is 7 times as many as 6.",
-    "mistake": "Mixes up times as many and more."
+    "mistake": "Writes 42 is 7 times as many as 7: mixes up the two numbers."
    }
   },
   {

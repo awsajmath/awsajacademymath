@@ -120,29 +120,29 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the counters in each column, then write the digits in order.",
+   "ask": "What number is shown?",
    "look_for": {
     "right": "2,416",
-    "mistake": "2: writes 358: leaves out the 0 for the empty tens."
+    "mistake": "Writes 6,142: writes the ones first and the thousands last."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "There are no tens, so write 0 in the tens place.",
+   "ask": "How many tens are there?",
    "look_for": {
     "right": "3,508",
-    "mistake": "2: writes 358: leaves out the 0 for the empty tens."
+    "mistake": "Writes 358: leaves out the 0 for the empty tens."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count each column: thousands, hundreds, tens, then ones.",
+   "ask": "How many hundreds, tens and ones are there?",
    "look_for": {
     "right": "1,762",
-    "mistake": "2: writes 358: leaves out the 0 for the empty tens."
+    "mistake": "Writes 17,62: puts the comma after 2 digits, not after the thousands."
    }
   },
   {

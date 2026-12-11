@@ -129,8 +129,8 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "10 more changes the tens digit, from 2 to 3.",
+   "ask": "What is 10 more than 45,627?",
    "look_for": {
     "right": "45,637",
     "mistake": "Writes 45,628: adds 1 to the ones, not the tens."
@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "100 less changes the hundreds digit, from 9 to 8.",
+   "ask": "What is 100 less than 83,950?",
    "look_for": {
     "right": "83,850",
-    "mistake": "Writes 45,628: adds 1 to the ones, not the tens."
+    "mistake": "Writes 83,940: takes 1 from the tens, not the hundreds."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "1,000 more changes the thousands digit, from 6 to 7.",
+   "ask": "What is 1,000 more than 256,301?",
    "look_for": {
     "right": "257,301",
-    "mistake": "Writes 45,628: adds 1 to the ones, not the tens."
+    "mistake": "Writes 256,401: adds 1 to the hundreds, not the thousands."
    }
   },
   {

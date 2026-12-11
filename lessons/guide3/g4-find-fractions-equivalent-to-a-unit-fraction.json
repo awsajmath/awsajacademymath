@@ -120,56 +120,56 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "4 × 4 = 16, so multiply the top by 4 too.",
+   "ask": "What is the missing numerator?",
    "look_for": {
     "right": "1/4 = 4/16",
-    "mistake": "Changes only the bottom, or adds instead of multiplying."
+    "mistake": "Writes 1/4 = 1/16 or 13/16: changes only the bottom, or adds 12."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "5 × 2 = 10, so the top is 1 × 2.",
+   "ask": "What is the missing numerator?",
    "look_for": {
     "right": "1/5 = 2/10",
-    "mistake": "Changes only the bottom, or adds instead of multiplying."
+    "mistake": "Writes 1/5 = 6/10: adds 5 to the top and the bottom."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each half is 4 eighths on the number line.",
+   "ask": "How many eighths make 1/2?",
    "look_for": {
     "right": "1/2 = 4/8",
-    "mistake": "Changes only the bottom, or adds instead of multiplying."
+    "mistake": "Writes 1/2 = 7/8: adds 6 to the top and the bottom."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "7 × 4 = 28, so multiply 1 by 4.",
+   "ask": "What is the missing top number?",
    "look_for": {
     "right": "× 4: 1/7 = 4/28",
-    "mistake": "Changes only the bottom, or adds instead of multiplying."
+    "mistake": "Writes 1/7 = 22/28: adds 21 to the top and the bottom."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "For 1/4, the top went from 1 to 6, so multiply the 4 by 6 too.",
+   "ask": "What are the 2 missing numbers?",
    "look_for": {
     "right": "1/4 = 6/24 and 1/9 = 3/27",
-    "mistake": "Changes only the bottom, or adds instead of multiplying."
+    "mistake": "Writes 1/4 = 6/9: adds 5 to the top and the bottom."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Check if Tiny added or multiplied.",
+   "ask": "What did Tiny do to the 1 and the 5?",
    "look_for": {
     "right": "Tiny added 2 to the top and the bottom. We must multiply: 1/5 = 3/15 (both × 3).",
-    "mistake": "Changes only the bottom, or adds instead of multiplying."
+    "mistake": "Says Tiny is right: does not see Tiny added 2 to the top and bottom."
    }
   },
   {

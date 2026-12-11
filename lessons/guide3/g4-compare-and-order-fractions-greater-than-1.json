@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Change 5/3 into sixths, then compare the numerators.",
+   "ask": "Is 5/3 greater than 9/6?",
    "look_for": {
     "right": "5/3 = 10/6, so 5/3 > 9/6",
-    "mistake": "1: writes 5/3 < 9/6: compares only the numerators, 5 and 9."
+    "mistake": "Writes 5/3 < 9/6: compares only the numerators, 5 and 9."
    }
   },
   {
@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Rename one fraction so both have the same denominator.",
+   "ask": "Which sign goes in each circle?",
    "look_for": {
     "right": "7/4 = 21/12, so 7/4 < 22/12. 9/5 = 18/10, so 18/10 = 9/5",
-    "mistake": "1: writes 5/3 < 9/6: compares only the numerators, 5 and 9."
+    "mistake": "Writes 18/10 > 9/5: thinks bigger numbers make a bigger fraction."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Same numerator, so compare the size of each part.",
+   "ask": "Which is bigger, 1/4 or 1/8?",
    "look_for": {
-    "right": "Quarters are bigger than eighths. 7/4 = 14/8, so 7/4 m > 7/8 m.",
-    "mistake": "1: writes 5/3 < 9/6: compares only the numerators, 5 and 9."
+    "right": "Fourths are bigger than eighths. 7/4 = 14/8, so 7/4 m > 7/8 m.",
+    "mistake": "Agrees with Mona: sees the same numerator, 7, and stops."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Same numerators, so look at the size of each part.",
+   "ask": "Which is bigger, 1/5 or 1/8?",
    "look_for": {
     "right": "No. Fifths are bigger than eighths, so 12/5 > 12/8 .",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Says yes: sees 12 on top of both and thinks they are equal."
    }
   },
   {

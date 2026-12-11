@@ -120,38 +120,38 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Start with the ones: 5 + 6 = 11, so exchange 10 ones for 1 ten.",
+   "ask": "What is 3,425 + 2,316?",
    "look_for": {
     "right": "5,741",
-    "mistake": "Picks b) 2,461 in problem 3: adds 1 instead of taking it away."
+    "mistake": "Writes 5,731: does not exchange 10 ones for 1 ten."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "6 + 3 = 9, so 6 hundreds + 3 hundreds = 9 hundreds.",
+   "ask": "What is 6,000 + 3,000?",
    "look_for": {
     "right": "900, 9,000",
-    "mistake": "Picks b) 2,461 in problem 3: adds 1 instead of taking it away."
+    "mistake": "Writes 90 for 600 + 300: forgets that hundreds plus hundreds make hundreds."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add 100, then take 1 away, because 99 is 1 less than 100.",
+   "ask": "What is 2,360 + 99?",
    "look_for": {
     "right": "a) 2,459",
-    "mistake": "Picks b) 2,461 in problem 3: adds 1 instead of taking it away."
+    "mistake": "Circles b) 2,461: adds 100, then adds 1 instead of taking it away."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Take away 2,000, give 1 back, then add 3,000.",
+   "ask": "How much money does the school have now?",
    "look_for": {
     "right": "QR 6,301",
-    "mistake": "Picks b) 2,461 in problem 3: adds 1 instead of taking it away."
+    "mistake": "Writes QR 6,300: takes away 2,000 but does not give 1 back."
    }
   },
   {

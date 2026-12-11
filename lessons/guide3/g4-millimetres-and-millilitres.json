@@ -120,38 +120,38 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "1 L is 1,000 mL, so multiply 8 by 1,000.",
+   "ask": "How many mL is 8 L?",
    "look_for": {
     "right": "8,000 mL",
-    "mistake": "Writes 800 mL for 8 L: multiplies by 100, not 1,000."
+    "mistake": "Writes 800 mL: multiplies by 100, not 1,000."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "1,000 mm make 1 m, so divide 3,000 by 1,000.",
+   "ask": "How many m is 3,000 mm?",
    "look_for": {
     "right": "3 m",
-    "mistake": "Writes 800 mL for 8 L: multiplies by 100, not 1,000."
+    "mistake": "Writes 30 m: divides by 100, not 1,000."
    }
   },
   {
    "n": 16,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "1 L is 1,000 mL and 1 m is 1,000 mm, so check each line.",
+   "ask": "Which line is false, and why?",
    "look_for": {
     "right": "False, True, True",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles True for 5 L = 500 mL: uses 100, not 1,000."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Change 2 L to 2,000 mL, then take away the 3 glasses.",
+   "ask": "How much juice is left in the jug?",
    "look_for": {
-    "right": "900 mL; 1,100 mL",
-    "mistake": "Writes 800 mL for 8 L: multiplies by 100, not 1,000."
+    "right": "900 mL; 1,100 mL left",
+    "mistake": "Takes 900 from 2: does not change 2 L into 2,000 mL first."
    }
   },
   {

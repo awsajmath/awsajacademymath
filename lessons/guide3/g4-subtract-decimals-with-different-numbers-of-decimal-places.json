@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Write 4.7 as 4.70 so both numbers have hundredths.",
+   "ask": "What digit goes in the empty hundredths place?",
    "look_for": {
     "right": "4.70 − 1.35 = 3.35",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Writes 3.45: does 5 − 0 in the hundredths instead of exchanging."
    }
   },
   {

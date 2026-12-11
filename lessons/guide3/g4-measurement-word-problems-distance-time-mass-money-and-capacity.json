@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "There and back means 25 km two times.",
+   "ask": "What is the total distance there and back?",
    "look_for": {
     "right": "50 km",
-    "mistake": "2: Writes 75 minutes: subtracts 1140 from 1215 as if 1 hour is 100 minutes."
+    "mistake": "Writes 25 km: counts only the trip to the museum."
    }
   },
   {
@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count on from 11:40 to 12:00, then from 12:00 to 12:15.",
+   "ask": "How many minutes is it from 11:40 a.m. to 12:15 p.m.?",
    "look_for": {
     "right": "35 minutes (20 + 15)",
-    "mistake": "2: Writes 75 minutes: subtracts 1140 from 1215 as if 1 hour is 100 minutes."
+    "mistake": "Writes 75 minutes: subtracts 1140 from 1215 as if 1 hour is 100 minutes."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Share 12 pounds into 6 equal parts, then change pounds to ounces.",
+   "ask": "How many pounds and ounces does 1 book weigh?",
    "look_for": {
-    "right": "2 pounds",
-    "mistake": "2: Writes 75 minutes: subtracts 1140 from 1215 as if 1 hour is 100 minutes."
+    "right": "2 pounds · 32 ounces",
+    "mistake": "Writes 72 pounds: multiplies 12 × 6 instead of sharing 12 into 6."
    }
   },
   {

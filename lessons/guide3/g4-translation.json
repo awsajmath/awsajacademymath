@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "A translation only slides: same shape, same way round.",
+   "ask": "Which shapes face the same way as A?",
    "look_for": {
     "right": "B and D (C is flipped)",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles C: it is flipped, not slid."
    }
   },
   {
