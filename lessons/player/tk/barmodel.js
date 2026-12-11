@@ -89,8 +89,181 @@
     return { it, R, H: H + 8, extra };
   }
 
+  /* Show me (M18, Tim 11 Dec): the problem worked on the bar, one move a step, with the problem's own numbers. Part-whole
+     (one "?": add the parts, or find the missing part), compare (two bars: the difference, or the "?" bar from the
+     difference), equal groups (the total), share (one group), group (how many groups). Anything else: null (Try it). */
+  const DM = { y: '#fde68a', o: '#ffd8b5', g: '#cdeedb', p: '#e6d9fb', a: '#dbe7fb' };
+  const DMS = { '#fde68a': '#d4a514', '#ffd8b5': '#e07a1f', '#cdeedb': '#1e8a4c', '#e6d9fb': '#7b4fd1', '#dbe7fb': '#1857b8' };
+  const PCS = ['o', 'g', 'p'];
+  const near = (a, b) => fin(a) && fin(b) && Math.abs(a - b) < 1e-6 * Math.max(1, Math.abs(b));
+  const rnd = v => Math.round(v * 1e6) / 1e6;
+  function demo(ctx, P) {
+    if (!ctx.start) return null;
+    const S0 = JSON.parse(ctx.start); S0.rev = S0.rev || {}; S0.hid = S0.hid || {}; S0.st = S0.st || {};
+    const it = solve(S0), T = v => txt(S0, v);
+    // the words say the unit (27 cm, 8 candies, 75°); the sums do not
+    const uw = W1.unitWord(S0.unit), U = v => { const t = typeof v === 'number' ? T(v) : String(v); return !uw || /[a-z°]/i.test(t) || num(v) === 1 ? t : uw === '°' ? t + '°' : t + ' ' + uw; };
+    const SP = (c, v, u) => `<span class="dm-${c}">${esc(u ? U(v) : typeof v === 'number' ? T(v) : String(v))}</span>`;
+    // the answer must be the problem's (when it says one), and not one step of a longer problem (526 + 3, then − 2)
+    const ansOk = v => {
+      const A = P.ans || []; if (!A.length) return true;
+      if (!A.some(a => near(a, v))) return false;
+      const z = A[A.length - 1], gv = it.filter(x => !x.q).map(x => num(x.v));
+      return z < 10 || near(z, v) || gv.some(g => near(g, z)) || [10, 100, 1000].some(k => near(z * k, v));
+    };
+    const col = (S, m) => { S.col = Object.assign({}, S.col, m); };
+    const hi = k => `[data-p="${k}"] > rect`;
+    const G = { T, SP, U_: v => esc(U(v)), ansOk, col, hi, it, S0, N: v => fmtU(num(v), '') };
+    // every number the demo starts from is one the problem shows (a straight line's 180 and a turn's 360 are known)
+    const text = String(P.text || ''), ang = S0.unit === '°' || /angle|°/i.test(text);
+    const WN = { 2: /\b(half|halves|double|twice)\b/i, 3: /\bthirds?\b/i, 4: /\b(fourths?|quarters?)\b/i, 5: /\bfifths?\b/i, 10: /\btenths?\b/i };
+    const inProb = x => {
+      if (x.q) return true;
+      const v = num(x.v); if (!fin(v)) return false;
+      if (ang && (v === 180 || v === 360)) return true;
+      if (WN[v] && WN[v].test(text)) return true;
+      const forms = [String(x.v).replace(/^[^\d]+|[^\d]+$/g, ''), String(v), fmtU(v, ''), Number.isInteger(v) ? '' : v.toFixed(2)].filter(f => f && /\d/.test(f));
+      return forms.some(f => new RegExp(f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?!\\d|[.,]\\d)').test(text));
+    };
+    if (!it.every(inProb)) return null;
+    // a step of a longer problem (the set-up says "Step 1"), or "3 fourths of 12" (one share is not the answer): no demo
+    if (ctx.loaded && /\bstep\b/i.test(String(ctx.loaded.label || ''))) return null;
+    if (S0.mode === 'share' && /(?<![\d.])([2-9]|[1-9]\d+)\s*(\/\s*\d+|halves|thirds|fourths|quarters|fifths|sixths|eighths|tenths)\b/i.test(text)) return null;
+    let r = null;
+    if (S0.mode === 'partwhole') r = pwDemo(G);
+    else if (S0.mode === 'compare') r = cmpDemo(G, P);
+    else r = grpDemo(G);
+    if (!r || r.steps.length < 2 || r.steps.length > 6) return null;
+    return r;
+  }
+  const andL = a => a.length < 3 ? a.join(' and ') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
+  const EQS = (parts, op, ans) => done => parts.map(x => TK.EQ.g(x)).join(TK.EQ.op(op)) + '<span class="eq-op">=</span>' + TK.EQ.a(ans, done);
+  // the last step: the answer shown blue on the bar
+  const ansRun = (k, pre) => S => { if (pre) pre(S); S.col = Object.assign({}, S.col, { [k === 'e' ? 'e*' : k]: DM.a }); S.dmA = k; S.rev[k] = true; };
+  function pwDemo(G) {
+    const { T, SP, ansOk, col, hi, it } = G, w = it[0], ps = it.slice(1), qp = ps.filter(p => p.q);
+    if (ps.some(p => !p.q && !fin(num(p.v)))) return null;
+    // values written with their money ("QR 0.50"): the answer is written the same way, else no demo
+    const strs = ps.concat([w]).filter(x => !x.q && typeof x.v === 'string' && /[a-z]/i.test(x.v));
+    const qr = strs.length && strs.every(x => /^QR \d/.test(x.v)), Ta = v => qr ? fmtU(v, 'QR') : T(v);
+    if (strs.length && !qr) return null;
+    if (w.q) {
+      // the whole is the "?": add the parts
+      if (qp.length || ps.length < 2 || ps.length > 6) return null;
+      const vals = ps.map(p => num(p.v)), W = rnd(sum(vals));
+      if (!near(num(w.v), W) || !ansOk(W)) return null;
+      const steps = [], c = i => PCS[i % 3], cm = {};
+      if (ps.length <= 3) {
+        const lead = ['One part is', ps.length === 2 ? 'The other part is' : 'Another part is', 'The last part is'];
+        ps.forEach((p, i) => { cm[p.k] = DM[c(i)]; const m = Object.assign({}, cm); steps.push({ say: `${lead[i]} ${SP(c(i), p.v, 1)}.`, hi: hi(p.k), run: S => col(S, m) }); });
+      } else {
+        // many parts: the same number, the same color (3 sticks of 9 orange, 2 of 12 green)
+        const dv = [...new Set(vals)], cv = i => c(dv.indexOf(vals[i]));
+        ps.forEach((p, i) => { cm[p.k] = DM[cv(i)]; });
+        const same = vals.every(v => v === vals[0]);
+        steps.push({ say: same ? `There are ${ps.length} parts of ${SP('o', ps[0].v, 1)}.` : `The parts are ${andL(ps.map((p, i) => SP(cv(i), p.v)))}.`, hi: ps.map(p => hi(p.k)), run: S => { if (same) ps.forEach(p => { cm[p.k] = DM.o; }); col(S, cm); } });
+      }
+      const sumT = ps.map(p => T(p.v)).join(' + ');
+      steps.push({ say: `Add the parts: ${sumT}.`, hi: hi('w'), run: S => col(S, cm) });
+      steps.push({ say: `The parts make the whole.<br>So ${sumT} = ${SP('a', Ta(W))}.`, hi: hi('w'), run: ansRun('w', S => col(S, cm)) });
+      return { eq: EQS(ps.map(p => T(p.v)), '+', Ta(W)), steps };
+    }
+    // one part is the "?": the whole take away the other parts
+    if (qp.length !== 1 || !fin(num(w.v)) || ps.length > 4 || qr) return null;
+    const kn = ps.filter(p => !p.q), q = qp[0], X = rnd(num(w.v) - sum(kn.map(p => num(p.v))));
+    if (!(X > 0) || !near(num(q.v), X) || !ansOk(X)) return null;
+    const steps = [], cm = { w: DM.y };
+    steps.push({ say: `The whole is ${SP('y', w.v, 1)}.`, hi: hi('w'), run: S => col(S, { w: DM.y }) });
+    kn.forEach((p, i) => { cm[p.k] = DM[PCS[i]]; const m = Object.assign({}, cm); steps.push({ say: `${i ? 'Another part is' : 'One part is'} ${SP(PCS[i], p.v, 1)}.`, hi: hi(p.k), run: S => col(S, m) }); });
+    const subT = [T(w.v)].concat(kn.map(p => T(p.v))).join(' − ');
+    steps.push({ say: `Find the missing part: ${subT}.`, hi: hi(q.k), run: S => col(S, cm) });
+    const ord = ps.map(p => p.q ? SP('a', X) : T(p.v)).join(' + ');
+    steps.push({ say: `${ord} = ${T(w.v)}. The parts make the whole.<br>So ${subT} = ${SP('a', X)}.`, hi: hi(q.k), run: ansRun(q.k, S => col(S, cm)) });
+    return { eq: EQS([T(w.v)].concat(kn.map(p => T(p.v))), '-', T(X)), steps };
+  }
+  function cmpDemo(G, P) {
+    const { T, SP, ansOk, col, hi, it } = G, bs = it.filter(x => x.k[0] === 'b'), d = it.find(x => x.k === 'd');
+    if (bs.length !== 2 || !d) return null;
+    const lab = b => { const l = String(b.label || '').trim(); return l && !/^\d/.test(l) ? l[0].toUpperCase() + l.slice(1) : null; };
+    const L0 = lab(bs[0]), L1 = lab(bs[1]); if (!L0 || !L1) return null;
+    if (d.q && !bs[0].q && !bs[1].q) {
+      // the difference: the longer bar take away the shorter
+      const a = num(bs[0].v), b = num(bs[1].v); if (!fin(a) || !fin(b) || a === b) return null;
+      const D = rnd(Math.abs(a - b)), big = a > b ? bs[0] : bs[1], sm = a > b ? bs[1] : bs[0];
+      if (!near(num(d.v), D) || !ansOk(D)) return null;
+      const cm = { b0: DM.o, b1: DM.g };
+      const steps = [
+        { say: `${L0}: ${SP('o', bs[0].v, 1)}.`, hi: hi('b0'), run: S => col(S, { b0: DM.o }) },
+        { say: `${L1}: ${SP('g', bs[1].v, 1)}.`, hi: hi('b1'), run: S => col(S, cm) },
+        { say: `Find the difference: ${T(big.v)} − ${T(sm.v)}.`, hi: hi('d'), run: S => col(S, cm) },
+        { say: `${T(sm.v)} + ${SP('a', D)} = ${T(big.v)}. The longer bar is ${SP('a', D, 1)} more.<br>So ${T(big.v)} − ${T(sm.v)} = ${SP('a', D)}.`, hi: hi('d'), run: ansRun('d', S => col(S, cm)) },
+      ];
+      return { eq: EQS([T(big.v), T(sm.v)], '-', T(D)), steps };
+    }
+    if (!d.q && bs.filter(b => b.q).length === 1) {
+      // a bar is the "?": the other bar and the difference (more or fewer: the problem's answer says which)
+      const j = bs[0].q ? 0 : 1, kb = bs[1 - j], qb = bs[j], k = num(kb.v), dn = num(d.v);
+      if (!fin(k) || !fin(dn) || !(dn > 0) || !(P.ans || []).length) return null;
+      const hits = [rnd(k + dn), rnd(k - dn)].filter(v => v > 0 && P.ans.some(a => near(a, v)));
+      if (hits.length !== 1) return null;
+      const X = hits[0], plus = X > k, Lq = j ? L1 : L0, Lk = j ? L0 : L1, cq = 'b' + (1 - j);
+      // the "?" bar drawn at its true length (hidden until the end)
+      const fixQ = S => { S.m.bars[j].value = X; S.hid = Object.assign({}, S.hid, { [qb.k]: true }); S.rev[qb.k] = false; };
+      const cm = { [cq]: DM.o, d: DM.g };
+      const op = plus ? '+' : '−';
+      const steps = [
+        { say: `${Lk}: ${SP('o', kb.v, 1)}.`, hi: hi(cq), run: S => { fixQ(S); col(S, { [cq]: DM.o }); } },
+        { say: `${Lq} has ${SP('g', d.v, 1)} ${plus ? 'more' : 'less'}.`, hi: hi('d'), run: S => { fixQ(S); col(S, cm); } },
+        { say: `Find ${Lq}: ${T(k)} ${op} ${T(dn)}.`, hi: hi(qb.k), run: S => { fixQ(S); col(S, cm); } },
+        { say: `The longer bar is ${SP('g', d.v, 1)} more.<br>So ${T(k)} ${op} ${T(dn)} = ${SP('a', X)}.`, hi: hi(qb.k), run: ansRun(qb.k, S => { fixQ(S); col(S, cm); S.hid[qb.k] = false; }) },
+      ];
+      return { eq: EQS([T(k), T(dn)], plus ? '+' : '-', T(X)), steps };
+    }
+    return null;
+  }
+  function grpDemo(G) {
+    const { T, SP, ansOk, col, hi, it, S0, N, U_ } = G, t = it.find(x => x.k === 't'), g = it.find(x => x.k === 'g'), e = it.find(x => x.k === 'e');
+    const nq = [t, g, e].filter(x => x.q).length; if (nq !== 1) return null;
+    const tn = num(t.v), gn = num(g.v), en = num(e.v);
+    if (![tn, gn, en].every(fin) || !Number.isInteger(gn) || gn < 1 || gn > 60 || !(en > 0)) return null;
+    if (!near(gn * en, tn)) return null;
+    // the words the picture writes under the brace: shares (Share) or groups
+    const un = S0.mode === 'share' ? 'share' : 'group', grp = `${N(gn)} ${gn === 1 ? un : un + 's'}`;
+    const why = gn <= 5 ? `${Array(gn).fill(T(e.v)).join(' + ')} = ${SP('a', tn)}.` : `${grp} of ${U_(e.v)} make ${SP('a', tn, 1)}.`;
+    const all = { 'e*': DM.o };
+    if (t.q) {
+      if (S0.mode !== 'equal' || !ansOk(tn)) return null;
+      const steps = [
+        { say: `One group is ${SP('o', e.v, 1)}.`, hi: hi('e0'), run: S => col(S, { e0: DM.o }) },
+        { say: `${SP('y', N(gn))} equal groups of ${SP('o', e.v, 1)}.`, hi: '[data-p^="e"] > rect', run: S => col(S, all) },
+        { say: `Find the total: ${N(gn)} × ${T(e.v)}.`, hi: hi('t'), run: S => col(S, all) },
+        { say: `${why}<br>So ${N(gn)} × ${T(e.v)} = ${SP('a', tn)}.`, hi: hi('t'), run: ansRun('t', S => col(S, all)) },
+      ];
+      return { eq: EQS([N(gn), T(e.v)], '*', T(tn)), steps };
+    }
+    if (e.q) {
+      if (S0.mode !== 'share' || !ansOk(en)) return null;
+      const steps = [
+        { say: `The whole is ${SP('y', t.v, 1)}.`, hi: hi('t'), run: S => col(S, { t: DM.y }) },
+        { say: `Share it into ${SP('y', N(gn))} equal shares.`, hi: '[data-p^="e"] > rect', run: S => col(S, Object.assign({ t: DM.y }, all)) },
+        { say: `Find one share: ${T(t.v)} ÷ ${N(gn)}.`, hi: hi('e0'), run: S => col(S, Object.assign({ t: DM.y }, all)) },
+        { say: `${grp} of ${SP('a', en, 1)} make ${U_(t.v)}.<br>So ${T(t.v)} ÷ ${N(gn)} = ${SP('a', en)}.`, hi: '[data-p^="e"] > rect', run: ansRun('e', S => col(S, { t: DM.y })) },
+      ];
+      return { eq: EQS([T(t.v), N(gn)], '/', T(en)), steps };
+    }
+    if (S0.mode !== 'group' || !ansOk(gn)) return null;
+    const steps = [
+      { say: `The whole is ${SP('y', t.v, 1)}.`, hi: hi('t'), run: S => col(S, { t: DM.y }) },
+      { say: `One group is ${SP('o', e.v, 1)}.`, hi: hi('e0'), run: S => col(S, { t: DM.y, e0: DM.o }) },
+      { say: `Fill the whole with groups of ${SP('o', e.v)}.`, hi: '[data-p^="e"] > rect', run: S => { S.gsh = true; col(S, Object.assign({ t: DM.y }, all)); } },
+      { say: `${SP('a', N(gn))} groups of ${U_(e.v)} make ${U_(t.v)}.<br>So ${T(t.v)} ÷ ${T(e.v)} = ${SP('a', N(gn))}.`, hi: '[data-p="g"]', run: ansRun('g', S => { S.gsh = true; col(S, Object.assign({ t: DM.y }, all)); }) },
+    ];
+    return { eq: EQS([T(t.v), T(e.v)], '/', N(gn)), steps };
+  }
+
   const def = {
     key: 'barmodel', aliases: ['bar'], title: 'Bar model', icon: '▭', place: 'band', kit: 'Bar', ctrlAt: 'under', headH: 0, winId: 'p-barmodel', fluid: 'both',
+    demo,
     winW: (ctx, AW) => Math.min(AW, 1300),
     init(cfg, ctx) {
       let c = Object.assign({}, cfg);
@@ -110,7 +283,7 @@
     },
     col0: () => ({}),
     fix(ctx) { const s = ctx.s; s.hid = s.hid || {}; s.st = s.st || {}; },
-    hidden(ctx, k) { const x = item(ctx.s, k); return !!x && (x.q || ctx.s.hid[k]) && !ctx.shown(k); },
+    hidden(ctx, k) { if (/^e\d+$/.test(k)) k = 'e'; const x = item(ctx.s, k); return !!x && (x.q || ctx.s.hid[k]) && !ctx.shown(k); },
     read(ctx) {
       const s = ctx.s, it = solve(s), firstQ = (it.find(x => x.q) || {}).k;
       return it.map(x => ({ k: x.k, label: x.label.length > 14 ? x.label.slice(0, 13) + '…' : x.label, val: txt(s, x.v), html: TK.util.fracText(txt(s, x.v)), big: x.k === firstQ, small: it.length > 4 && x.k !== firstQ && x.k !== 'w' }));
@@ -226,8 +399,10 @@
       let g = '', grips = '';
       const cell = (k, r, cls, val, showT) => {
         const hid = this.hidden(ctx, k), t = hid ? '?' : txt(s, val), c = s.col[k] || s.col[k.replace(/\d+$/, '') + '*'];
-        return `<g data-p="${k}"><rect class="bm-p ${hid ? 'q' : cls}${sel.k === k ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${c && !hid ? ` style="fill:${c}"` : ''}/>` +
-          (showT === false ? '' : W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 * tz * kz : W1.fitSize(t, r[2], Math.min(r[3] * 0.62, 36 * tz * kz)), hid ? 'qtxt' : 'bm-lab')) + '</g>';
+        // Show me's colors: a tint with its own edge; the answer's number blue
+        const ans = !hid && s.dmA && (s.dmA === k || (s.dmA === 'e' && /^e\d+$/.test(k)));
+        return `<g data-p="${k}"><rect class="bm-p ${hid ? 'q' : cls}${sel.k === k ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${c && !hid ? ` style="fill:${c}${DMS[c] ? ';stroke:' + DMS[c] : ''}"` : ''}/>` +
+          (showT === false ? '' : W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 * tz * kz : W1.fitSize(t, r[2], Math.min(r[3] * 0.62, 36 * tz * kz)), hid ? 'qtxt' : ans ? 'atxt' : 'bm-lab')) + '</g>';
       };
       const grip = (k, r) => `<rect class="bm-end" data-end="${k}" x="${r[0] + r[2] - 16}" y="${r[1] - 6}" width="32" height="${r[3] + 12}" rx="8"/><line class="bm-grip" x1="${r[0] + r[2] - 4}" x2="${r[0] + r[2] - 4}" y1="${r[1] + 26}" y2="${r[1] + r[3] - 26}"/><line class="bm-grip" x1="${r[0] + r[2] + 4}" x2="${r[0] + r[2] + 4}" y1="${r[1] + 26}" y2="${r[1] + r[3] - 26}"/>`;
       if (s.mode === 'partwhole') {
@@ -241,7 +416,7 @@
         if (L.R.d) {
           const r = L.R.d, d = L.it.find(x => x.k === 'd'), hid = this.hidden(ctx, 'd'), t = hid ? '?' : txt(s, d.v), lg = L.extra.long;
           g += `<line class="bm-dash" x1="${lg[0] + lg[2]}" x2="${lg[0] + lg[2]}" y1="16" y2="${L.H - 12}"/>`;
-          g += `<g data-p="d"><rect class="bm-gap${hid ? ' q' : ''}${sel.k === 'd' ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${s.col.d && !hid ? ` style="fill:${s.col.d};fill-opacity:.5"` : ''}/>` + W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 * tz * kz : W1.fitSize(t, r[2], 34 * tz * kz), hid ? 'qtxt' : 'atxt') + '</g>';
+          g += `<g data-p="d"><rect class="bm-gap${hid ? ' q' : ''}${sel.k === 'd' ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${s.col.d && !hid ? ` style="fill:${s.col.d};fill-opacity:.5"` : ''}/>` + W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 * tz * kz : W1.fitSize(t, r[2], 34 * tz * kz), hid ? 'qtxt' : ctx.mode === 'show' && !d.q ? 'bm-lab' : 'atxt') + '</g>';
         }
       } else {
         const t = L.it.find(x => x.k === 't'), gi = L.it.find(x => x.k === 'g'), e = L.it.find(x => x.k === 'e');
@@ -252,11 +427,13 @@
         const by = L.extra.by, bq = by + 20, ty = by + 64;
         g += `<path class="bm-br" d="M${X} ${by} v12 Q${X} ${bq} ${X + 10} ${bq} H${X + BW / 2 - 12} Q${X + BW / 2} ${bq} ${X + BW / 2} ${by + 32} Q${X + BW / 2} ${bq} ${X + BW / 2 + 12} ${bq} H${X + BW - 10} Q${X + BW} ${bq} ${X + BW} ${by + 12} v-12"/>`;
         const hid = this.hidden(ctx, 'g'), n = num(gi.v), wd = s.mode === 'share' ? (n === 1 ? 'share' : 'shares') : (n === 1 ? 'group' : 'groups');
-        g += `<g data-p="g">` + (hid ? `<rect class="qbox" x="${W / 2 - 140}" y="${ty - 22}" width="80" height="44" rx="10"/>` + W1.textSVG(W / 2 - 100, ty, '?', 32 * tz, 'qtxt') : W1.textSVG(W / 2 - 100, ty, txt(s, gi.v), 32 * tz, 'bm-lab')) +
+        g += `<g data-p="g">` + (hid ? `<rect class="qbox" x="${W / 2 - 140}" y="${ty - 22}" width="80" height="44" rx="10"/>` + W1.textSVG(W / 2 - 100, ty, '?', 32 * tz, 'qtxt') : W1.textSVG(W / 2 - 100, ty, txt(s, gi.v), 32 * tz, s.dmA === 'g' ? 'atxt' : 'bm-lab')) +
           `<text x="${W / 2 - 50 + 8 * (tz - 1)}" y="${ty + 1}" font-size="${30 * tz}" dominant-baseline="middle" class="t-muted" pointer-events="none">${wd}</text></g>`;
       }
       g += grips;      // the resize handles on top (the compare gap starts where a bar ends)
       const uw = W1.unitWord(s.unit) && !L.it.some(x => typeof x.v === 'string' && /[a-z]/i.test(x.v)) ? W1.unitWord(s.unit) : ''; if (uw) g += `<text x="${W / 2}" y="${L.H - 22}" font-size="${30 * tz}" text-anchor="middle" dominant-baseline="middle" class="t-muted">${esc(uw)}</text>`;
+      // the player's own .atxt rule (36px) would win over the drawing's size: keep each answer number at its size
+      g = g.replace(/font-size="([\d.]+)"([^>]*?)class="atxt"/g, (m, f, mid) => `font-size="${f}"${mid}class="atxt" style="font-size:${f}px"`);
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${L.H}" xmlns="${NS}" role="img" aria-label="Bar model">${g}</svg>`;
       ctx.minFs = 32 * tz; size(ctx, W, L.H);
     },

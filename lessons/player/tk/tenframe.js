@@ -26,6 +26,175 @@
   function boxAt(s, G, x, y) { for (let i = 0; i < s.f.length; i++) if (W1.inRect(G.box(i), x, y)) return i; return -1; }
   const words = (n, c) => `${n} ${c === 2 ? 'yellow' : 'red'} counter${n === 1 ? '' : 's'}`;
 
+  /* Show me (M18): the problem's own numbers on the frame, one move a step. Sums within 20 (+ and −, a missing part),
+     "1 more / less than", "double 3", "the whole is 5, one part is 2", "8 ... 3 were taken away", and "count / how many"
+     with the counters loaded in order. Parts are colored on the counters (orange, green, purple) like in the words; the
+     answer is blue. Anything else: null (the tool stays in Try it). */
+  const DC = { o: '#e07a1f', g: '#1e8a4c', p: '#7b4fd1', a: '#1857b8' };
+  const SP = (c, x) => `<span class="dm-${c}">${x}</span>`, PL = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+  const ints = (...v) => v.every(x => Number.isInteger(x) && x >= 0);
+  // the problem's sum: the frame's parser can glue the question's number onto the first number ("1" + "5 + 4 = 9" -> 15 + 4 = 9)
+  function fixEx(ex) {
+    if (!ex || (ex.op !== '+' && ex.op !== '-')) return null;
+    const f = (a, b) => ex.op === '+' ? a + b : a - b, s = String(ex.a);
+    if (!/^\d+$/.test(s)) return null;
+    for (let k = 0; k < s.length; k++) {
+      const t = s.slice(k); if (t.length > 1 && t[0] === '0') continue; const a = +t;
+      if (ex.miss === 'b') { if (!Number.isInteger(ex.r)) return null; const b = ex.op === '+' ? ex.r - a : a - ex.r; if (b >= 1) return { a, op: ex.op, b, r: ex.r, role: 'b' }; continue; }
+      if (!Number.isInteger(ex.b)) return null;
+      if (ex.r == null) return { a, op: ex.op, b: ex.b, r: f(a, ex.b) };
+      if (f(a, ex.b) === ex.r) return { a, op: ex.op, b: ex.b, r: ex.r };
+    }
+    return null;
+  }
+  function problemOf(P, S0) {
+    const text = String(P.text || '').replace(/Feedback[\s\S]*$/, ''), ans = P.ans || [], has = v => ans.some(x => Math.abs(x - v) < 1e-9);
+    const nums = [NC(S0, 1), NC(S0, 2), N(S0)], fits = (...v) => v.some(x => nums.includes(x));
+    const sum = (a, op, b, role, so) => { const r = op === '+' ? a + b : a - b; return ints(a, b, r) && b >= 1 && a <= 20 && r <= 20 && fits(a, b, r) ? { kind: 'sum', a, op, b, r, role, so } : null; };
+    let m;
+    if ((m = text.match(/whole is (\d+)\.?\s*one part is (\d+)(?!\d)/i))) { const w = +m[1], p = +m[2];
+      return ints(w, p) && p <= w && w >= 1 && w <= 20 && fits(w, p, w - p) ? { kind: 'part', w, p, o: w - p } : null; }
+    let ex = fixEx(P.ex);
+    // the frame's parser misses a sum right after a full stop ("Complete.8 − 3 = 5"): read it here
+    if (!P.ex && (m = text.match(/(\d+)\s*([+−–-])\s*(\d+)\s*=\s*(\d+)(?!\d)/))) ex = fixEx({ a: +m[1], op: m[2] === '+' ? '+' : '-', b: +m[3], r: +m[4] });
+    if (ex) {
+      // every number of the sum is an answer (fill in all three): the whole sum, unless the problem asks a question about a part
+      const all3 = has(ex.a) && has(ex.b) && has(ex.r), ask = /how many|find/i.test(text);
+      const role = ex.role || (!ans.length || (has(ex.r) && !(all3 && ask)) ? 'r' : has(ex.b) && !has(ex.a) ? 'b' : null);
+      return role ? sum(ex.a, ex.op, ex.b, role) : null;
+    }
+    if ((m = text.match(/(?<!\d)(\d+) (more|less) than (\d+)(?!\d)/i))) { const k = +m[1], n = +m[3], more = /more/i.test(m[2]);
+      return k <= 10 ? sum(n, more ? '+' : '-', k, 'r', r => `So ${k} ${more ? 'more' : 'less'} than ${n} is ${r}.`) : null; }
+    if ((m = text.match(/\bdouble (\d+)(?!\d)/i))) { const a = +m[1]; return a <= 10 && has(2 * a) ? sum(a, '+', a, 'r', r => `So double ${a} is ${r}.`) : null; }
+    if ((m = text.match(/(?<!\d)(\d+) [a-z ]+\.\s*(?:then )?(\d+) (?:were|was) taken away/i))) return sum(+m[1], '-', +m[2], 'r');
+    if ((m = text.match(/start at (\d+)\.\s*add (\d+)(?!\d)/i))) return sum(+m[1], '+', +m[2], 'r');
+    // count the counters (loaded in order, from the first box)
+    const n = N(S0);
+    if (P.ex || !n || n > 100 || !/count|how many|write the number/i.test(text) || /more|less|after|before|left|take|part|double|add|subtract|[+−=]|differen|compare|equal|bond|make/i.test(text)) return null;
+    if (!S0.f.slice(0, n).every(Boolean)) return null;
+    if (!(has(n) || (!ans.length && new RegExp(`(^|\\D)${n}\\s*$`).test(text.trim())))) return null;
+    return { kind: 'count', n };
+  }
+  // the picture: boxes for `need` counters (a five frame when the problem loaded one and it fits), every box empty
+  function blank(S, S0, need) {
+    const five = !!S0.five && need <= 5, z = five ? 5 : 10;
+    S.five = five; S.nf = clamp(Math.ceil(Math.max(1, need) / z), 1, 10); S.f = new Array(S.nf * z).fill(0); S.col = {}; S.two = true; S.sel = null;
+  }
+  const put = (S, i, k, c, fv) => { for (let x = 0; x < k; x++) { S.f[i + x] = fv || 1; S.col[i + x] = DC[c]; } };
+  const tint = (S, i, k, c) => { for (let x = 0; x < k; x++) if (S.f[i + x]) S.col[i + x] = DC[c]; };
+  const take = (S, i, k) => { for (let x = 0; x < k; x++) { S.f[i + x] = 0; delete S.col[i + x]; } };
+  const upto = (from, to, last) => { const L = []; for (let x = from; x <= to; x++) L.push(x === to && last ? SP('a', x) : String(x)); return L.join(', '); };
+  function demo(ctx, P) {
+    if (!ctx.start) return null;
+    const S0 = JSON.parse(ctx.start); if (!Array.isArray(S0.f)) return null;
+    const Q = problemOf(P, S0); if (!Q) return null;
+    const steps = Q.kind === 'sum' ? (Q.op === '+' ? addSteps(Q, S0) : subSteps(Q, S0)) : Q.kind === 'part' ? partSteps(Q, S0) : countSteps(Q, S0);
+    if (!steps || steps.length < 2 || steps.length > 6) return null;
+    const E = TK.EQ, eqOp = '<span class="eq-op">=</span>';
+    const eq = Q.kind !== 'sum' ? null : Q.role === 'b' ? done => `${E.g(Q.a)}${E.op(Q.op)}${E.a(Q.b, done)}${eqOp}${E.g(Q.r)}` : done => `${E.g(Q.a)}${E.op(Q.op)}${E.g(Q.b)}${eqOp}${E.a(Q.r, done)}`;
+    return { eq, steps };
+  }
+  const soSum = (Q, sg) => Q.so ? Q.so(SP('a', Q.r)) : Q.role === 'b' ? `So ${Q.a} ${sg} ${SP('a', Q.b)} = ${Q.r}.` : `So ${Q.a} ${sg} ${Q.b} = ${SP('a', Q.r)}.`;
+  function addSteps(Q, S0) {
+    const { a, b, r } = Q, so = soSum(Q, '+'), st = [];
+    const one = r <= 10, z = one ? 10 : 20;
+    if (Q.role === 'b') {      // a + ? = r: put in more to make r
+      if (a <= 10 && r > 10 && a < 10) {
+        const k = 10 - a, e = r - 10;
+        st.push({ say: `Put in ${SP('o', a)} counter${a === 1 ? '' : 's'}.`, run: S => { blank(S, S0, 20); put(S, 0, a, 'o'); } });
+        st.push({ say: `Make a ten. Put in ${SP('g', k)} more.`, run: S => { put(S, a, k, 'g', 2); } });
+        st.push({ say: `Put in ${SP('p', e)} more to make ${SP('y', r)}.`, run: S => { put(S, 10, e, 'p', 2); } });
+        st.push({ say: `${SP('g', k)} and ${SP('p', e)} make ${SP('a', b)}.<br>${so}`, run: () => {} });
+        return st;
+      }
+      if (b > 10) return null;
+      st.push({ say: `Put in ${SP('o', a)} counter${a === 1 ? '' : 's'}.`, run: S => { blank(S, S0, one ? (r <= 5 ? 5 : 10) : 20); put(S, 0, a, 'o'); } });
+      st.push({ say: r === 10 ? `Fill the frame. That makes ${SP('y', 10)}.` : `Put in more counters to make ${SP('y', r)}.`, run: S => { put(S, a, b, 'a', 2); } });
+      st.push({ say: `Count the blue ones: ${upto(1, b, true)}.<br>${so}`, run: () => {} });
+      return st;
+    }
+    if (a > 10 && b > 10) return null;
+    if (a < 10 && b > 10) return null;
+    const pa = { say: `Put in ${SP('o', a)} counter${a === 1 ? '' : 's'}.`, run: S => { blank(S, S0, a > 10 || r <= 10 ? (r <= 5 ? 5 : r) : 20); put(S, 0, a, 'o'); } };
+    st.push(pa);
+    const at = r <= 10 || a >= 10 ? a : 10;       // b goes straight after a, or in the next frame
+    st.push({ say: `Put in ${SP('g', b)} more.`, run: S => { put(S, at, b, 'g', 2); } });
+    const cnt = b <= 3 ? `Count on from ${a}: ${upto(a + 1, r, true)}.` : '';
+    if (r <= 10) {
+      const why = r === 10 ? `The frame is full. ${SP('o', a)} and ${SP('g', b)} make ${SP('a', 10)}.` : cnt || `${SP('o', a)} and ${SP('g', b)} make ${SP('a', r)}.`;
+      st.push({ say: `${why}<br>${so}`, run: () => {} });
+    } else if (a >= 10 || b === 10) {
+      const why = r === 20 ? `Both frames are full. 10 and 10 make ${SP('a', 20)}.` : cnt || `10 and ${r - 10} make ${SP('a', r)}.`;
+      st.push({ say: `${why}<br>${so}`, run: () => {} });
+    } else if (a >= b) {        // make a ten: fill the first frame from the second
+      const k = 10 - a, e = b - k;
+      st.push({ say: `Make a ten. Move ${SP('g', k)} green counter${k === 1 ? '' : 's'} to the first frame.`, run: S => { take(S, 10 + e, k); put(S, a, k, 'g', 2); } });
+      st.push({ say: `10 and ${SP('g', e)} make ${SP('a', r)}.<br>${so}`, run: () => {} });
+    } else {                    // make a ten: fill the second frame from the first
+      const k = 10 - b, e = a - k;
+      st.push({ say: `Make a ten. Move ${SP('o', k)} orange counter${k === 1 ? '' : 's'} to the second frame.`, run: S => { take(S, e, k); put(S, 10 + b, k, 'o'); } });
+      st.push({ say: `10 and ${SP('o', e)} make ${SP('a', r)}.<br>${so}`, run: () => {} });
+    }
+    return st;
+  }
+  function leftWhy(r) {
+    return r === 0 ? 'No counters are left.' : r <= 5 ? `Count what is left: ${upto(1, r, true)}.` : r < 10 ? `5 and ${r - 5} are left. That is ${SP('a', r)}.`
+      : r === 10 ? `One full frame is left. That is ${SP('a', 10)}.` : r === 20 ? `Both frames are full: ${SP('a', 20)} are left.` : `10 and ${r - 10} are left. That is ${SP('a', r)}.`;
+  }
+  function subSteps(Q, S0) {
+    const { a, b, r } = Q, so = soSum(Q, '−'), st = [];
+    if (a < 1) return null;
+    st.push({ say: `Put in ${SP('o', a)} counter${a === 1 ? '' : 's'}.`, run: S => { blank(S, S0, a <= 5 ? 5 : a); put(S, 0, a, 'o'); } });
+    if (Q.role === 'b') {      // a − ? = r
+      st.push({ say: `Take away counters until ${SP('y', r)} ${r === 1 ? 'is' : 'are'} left.`, run: S => { take(S, r, b); } });
+      st.push({ say: `${a} take away ${SP('a', b)} leaves ${r}.<br>${so}`, run: () => {} });
+      return st;
+    }
+    const t = a - 10;
+    if (a > 10 && b > t) {     // across the ten: the ones first, then from the full frame
+      const u = b - t;
+      st.push({ say: `Take away ${SP('g', t)}. Now there are 10.`, run: S => { take(S, 10, t); } });
+      st.push({ say: `Take away ${SP('p', u)} more.`, run: S => { take(S, 10 - u, u); } });
+      st.push({ say: `${SP('g', t)} and ${SP('p', u)} make ${b}. ${SP('a', r)} ${r === 1 ? 'is' : 'are'} left.<br>${so}`, run: () => {} });
+      return st;
+    }
+    st.push({ say: `Take away ${SP('y', b)}.`, run: S => { take(S, r, b); } });
+    st.push({ say: `${leftWhy(r)}<br>${so}`, run: () => {} });
+    return st;
+  }
+  function partSteps(Q, S0) {
+    const { w, p, o } = Q;
+    return [
+      { say: `The whole is ${SP('o', w)}. Put in ${w} counter${w === 1 ? '' : 's'}.`, run: S => { blank(S, S0, w <= 5 ? 5 : w); put(S, 0, w, 'o'); } },
+      { say: `One part is ${SP('g', p)}. Make ${p} counter${p === 1 ? '' : 's'} green.`, run: S => { tint(S, 0, p, 'g'); } },
+      { say: o ? `The blue ones are the other part. ${SP('g', p)} and ${SP('a', o)} make ${w}.<br>So the other part is ${SP('a', o)}.`
+        : `All ${w} are green. ${SP('g', p)} and ${SP('a', 0)} make ${w}.<br>So the other part is ${SP('a', 0)}.`, run: S => { tint(S, p, o, 'a'); } },
+    ];
+  }
+  function countSteps(Q, S0) {
+    const n = Q.n, so = `So there ${n === 1 ? 'is' : 'are'} ${SP('a', n)}.`, z = per(S0);
+    const keep = S => { S.f = S0.f.slice(); S.col = {}; S.five = S0.five; S.nf = S0.nf; S.sel = null; };
+    if (n <= 5) return [
+      { say: `Count the counters: ${upto(1, n, false)}.`, run: S => { keep(S); tint(S, 0, n, 'o'); } },
+      { say: `The last number is ${SP('a', n)}.<br>${so}`, run: () => {} }];
+    if (z === 5) return null;
+    if (n <= 10) {
+      const e = n - 5;
+      return [
+        { say: `The top row is full. That is ${SP('o', 5)}.`, run: S => { keep(S); tint(S, 0, 5, 'o'); } },
+        { say: `The bottom row has ${SP('g', e)}.`, run: S => { tint(S, 5, e, 'g'); } },
+        { say: `${SP('o', 5)} and ${SP('g', e)} make ${SP('a', n)}.<br>${so}`, run: () => {} }];
+    }
+    const t = Math.floor(n / 10), e = n % 10;
+    const st = [t === 1 ? { say: `The first frame is full. That is ${SP('o', 10)}.`, run: S => { keep(S); tint(S, 0, 10, 'o'); } }
+      : { say: `${SP('o', t)} frames are full. Count the tens: ${upto(1, t, false).split(', ').map(x => x * 10).join(', ')}.`, run: S => { keep(S); tint(S, 0, 10 * t, 'o'); } }];
+    if (e) {
+      st.push({ say: `The next frame has ${SP('g', e)}.`, run: S => { tint(S, 10 * t, e, 'g'); } });
+      st.push({ say: `${t === 1 ? '10' : `${t} tens`} and ${SP('g', e)}${t === 1 ? '' : ' ones'} make ${SP('a', n)}.<br>${so}`, run: () => {} });
+    } else st.push({ say: `${t} tens make ${SP('a', n)}.<br>${so}`, run: () => {} });
+    return st;
+  }
+
   const def = {
     key: 'tenframe', title: 'Ten frame', icon: '🔟', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-tenframe', fluid: 'both',
     // more frames: two to a row, or one under another when that draws them bigger in this room (kept off the saved state)
@@ -34,6 +203,17 @@
       set(2); if (s.nf < 2 || !(rm.w > 40 && rm.h > 40)) return;
       const k = c => { set(c); const G = geo(s); return Math.min(rm.w / G.W, rm.h / G.H); }, k2 = k(2);
       set(k(1) > k2 * 1.05 ? 1 : 2);
+    },
+    demo,
+    // 7 + 3 = with only 7 loaded: 7 red and 3 yellow; 12 − 5 = with 10 + 2 loaded: 12 counters (the demo takes 5 away)
+    fromSum(c, ex) {
+      const ok = v => Number.isInteger(v) && v >= 0 && v <= 20;
+      if (!ok(ex.a) || !ok(ex.b) || (ex.op !== '+' && ex.op !== '-')) return null;
+      const n1 = int(c.count != null ? c.count : c.n, -1), n2 = Number.isFinite(num(c.count2, NaN)) ? int(c.count2, 0) : null;
+      if (ex.op === '+') { if (ex.a + ex.b > 20 || (n1 === ex.a && n2 === ex.b)) return null;
+        return { count: ex.a, count2: ex.b, frames: ex.a + ex.b > 10 || (ex.a > 5 && ex.b > 5) ? 2 : 1 }; }
+      if (ex.b > ex.a || n1 + (n2 || 0) === ex.a) return null;
+      return { count: Math.min(ex.a, 10), count2: ex.a > 10 ? ex.a - 10 : undefined, frames: ex.a > 10 ? 2 : 1 };
     },
     winW: (ctx, AW) => Math.min(AW * 0.6, ctx.s.nf > 1 ? 1000 : 700),
     swatches: [['#e53935', 'Red'], ['#fdd835', 'Yellow']].concat(TK.util.COLORS.filter(c => !/E53935|FDD835/i.test(c[0]))),

@@ -56,12 +56,114 @@
   const fill = (s, i, j) => s.col[did(i, j)] || (on(s) && j >= s.split ? YEL : RED);
   function sync(s) { Object.keys(s.col).forEach(id => { const [i, j] = id.split('_').map(Number); if (i >= s.r || j >= s.c) delete s.col[id]; }); if (s.split > s.c) s.split = s.c; }
 
+  /* ---------------- Show me (M18, Tim 11 Dec; tk.js "Show me | Try it"): the problem's own array, 2 to 4 steps, one move a
+     step. The total to find: "3 rows of 4.", then count the rows in 4s (few rows), the columns (few columns), or split the
+     columns (5 + 2, 10 + 4, or the set-up's own split): "3 × 5 = 15 and 3 × 2 = 6.", "15 + 6 = 21.", "So 3 × 7 = 21."
+     A row or column "?" (division): "12 shared into 3 rows. Each row has 4." / "12 in rows of 4. Count in 4s ...".
+     null when the array is not the problem's sum (its numbers, its answer). */
+  const DM_O = '#e07a1f', DM_G = '#1e8a4c';
+  const dmS = (c, x) => `<span class="dm-${c}">${esc(String(x))}</span>`;
+  function arrDemo(ctx, P) {
+    if (!ctx.start) return null;
+    const S0 = JSON.parse(ctx.start), R = S0.r, C = S0.c, T = R * C, rv = S0.rev || {};
+    if (!(R >= 1 && C >= 1)) return null;
+    const U0 = !rv.r && !rv.c ? null : !rv.r ? 'r' : !rv.c ? 'c' : 't'; if (!U0) return null;
+    const eqv = (x, y) => Number.isFinite(x) && Math.abs(x - y) < 1e-9, ans = P.ans || [], gv = P.gives || [];
+    const H0 = U0 === 'r' ? R : U0 === 'c' ? C : T, K0 = U0 === 'r' ? C : R, last = ans.length ? ans[ans.length - 1] : NaN;
+    // what to find: the total, or the row / column "?"; the problem's sum (when it has one) must be this array's
+    // the problem's sum, when it is this array's (a sum read wrong from the words, or another part's, is left out)
+    const x0 = P.ex && (P.ex.op === '*' || P.ex.op === '/') ? P.ex : null, f0 = x0 ? [x0.a, x0.b].filter(Number.isFinite) : [];
+    const ex = !x0 ? null : x0.op === '*' ? ((f0.length === 2 ? (eqv(f0[0], R) && eqv(f0[1], C)) || (eqv(f0[0], C) && eqv(f0[1], R)) : f0.length === 1 && (eqv(f0[0], R) || eqv(f0[0], C))) && (x0.r == null || eqv(x0.r, T)) ? x0 : null)
+      : eqv(x0.a, T) && (eqv(x0.b, R) || eqv(x0.b, C)) && (x0.r == null || eqv(x0.r, T / x0.b)) ? x0 : null;
+    const full = !!ex && ex.op === '*' && !ex.miss && Number.isFinite(ex.b) && Number.isFinite(ex.r);
+    let U = U0;
+    if (ex && ex.op === '*') {
+      if (ex.miss === 'b') { if (U0 === 't' || !eqv(ex.a, K0)) return null; }
+      else if (ex.r == null || !ans.length || eqv(last, T)) U = 't';
+      else if (U0 === 't' || !eqv(last, H0)) return null;
+    } else if (ex) {
+      if (U0 === 't' || !eqv(ex.b, K0) || (ans.length && !ans.some(v => eqv(v, H0)))) return null;
+    } else {
+      // no sum: the last answer listed; none listed: the last number in its words (a warm-up's answer), its sides in the words too
+      const inG = v => gv.some(x => eqv(x, v));
+      if (ans.length) { if (eqv(last, T)) U = 't'; else if (U0 === 't' || !eqv(last, H0)) return null; }
+      else {
+        const tg = gv.length ? gv[gv.length - 1] : NaN;
+        if (eqv(tg, T)) U = 't'; else if (U0 === 't' || !eqv(tg, H0)) return null;
+        if (U === 't' ? !(inG(R) && inG(C)) : !(inG(K0) && inG(T))) return null;
+        if (R === 1 || C === 1) return null;
+      }
+    }
+    if (U !== 't' && (R === 1 || C === 1)) return null;
+    const H = U === 'r' ? R : U === 'c' ? C : T, K = U === 'r' ? C : R;       // the number to find, the known side
+    const cols = (S, f) => { S.col = Object.assign({}, S.col); for (let i = 0; i < R; i++) for (let j = 0; j < C; j++) S.col[did(i, j)] = f(i, j); };
+    const byRow = S => cols(S, i => i % 2 ? DM_G : DM_O), byCol = S => cols(S, (i, j) => j % 2 ? DM_G : DM_O);
+    const rowsOf = (r, c) => `${r} row${r === 1 ? '' : 's'} of ${c}`;
+    const count = (n, k, last) => Array.from({ length: n }, (_, x) => (x + 1) * k).map((v, x) => x === n - 1 && last ? dmS('a', v) : String(v)).join(', ');
+    const steps = [];
+    let eq, so;
+    if (U === 't') {
+      // the problem's order: its sum, or its words ("Find 13 × 24." on 24 rows of 13)
+      const tx = P.text || '', has = (x, y) => new RegExp(`(^|[^\\d.,])${x}\\s*[×x]\\s*${y}(?![\\d,]|\\.\\d)`).test(tx);
+      const [a, b] = ex && ex.op === '*' && Number.isFinite(ex.a) && Number.isFinite(ex.b) ? [ex.a, ex.b] : R !== C && has(C, R) && !has(R, C) ? [C, R] : [R, C];
+      so = `So ${a} × ${b} = ${dmS('a', T)}.`;
+      eq = done => `${TK.EQ.g(a)}${TK.EQ.op('*')}${TK.EQ.g(b)}<span class="eq-op">=</span>${TK.EQ.a(T, done)}`;
+      steps.push({ say: `${dmS('y', R)} ${R === 1 ? 'row' : 'rows'} of ${dmS('y', C)}.`, run: S => { S.rev.r = true; S.rev.c = true; } });
+      let sp = S0.split > 0 && S0.split < C ? S0.split : 0;
+      const tens = C % 10 === 0 && C <= 30;
+      if (R === 1) steps.push({ say: `1 row of ${C} is ${T}.<br>${so}`, run: S => { byRow(S); } });
+      else if (!sp && ((R <= 6 && (C <= 12 || tens)) || (C === 10 && R <= 10))) {
+        steps.push({ say: `Count the rows in ${C}s: ${count(R, C, true)}.`, run: S => { byRow(S); } });
+        steps.push({ say: `${rowsOf(R, C)} make ${T}.<br>${so}`, run: S => { S.rev.t = true; } });
+      } else if (!sp && C <= 5 && R <= 10) {
+        steps.push({ say: `Count the columns in ${R}s: ${count(C, R, true)}.`, run: S => { byCol(S); } });
+        steps.push({ say: `${C} column${C === 1 ? '' : 's'} of ${R} make ${T}.<br>${so}`, run: S => { S.rev.t = true; } });
+      } else {
+        if (!sp) sp = C < 6 ? 0 : C <= 10 ? (C === 10 ? 0 : 5) : C < 20 ? 10 : C % 10 ? C - C % 10 : 10;
+        if (!sp || sp >= C) return null;
+        const B = C - sp, x = R * sp, y = R * B;
+        steps.push({ say: `Split the ${C} columns into ${dmS('o', sp)} and ${dmS('g', B)}.`, run: S => { S.split = sp; cols(S, (i, j) => j < sp ? DM_O : DM_G); } });
+        steps.push({ say: `${R} × ${dmS('o', sp)} = ${dmS('o', x)} and ${R} × ${dmS('g', B)} = ${dmS('g', y)}.`, run: S => { S.rev.s1 = true; S.rev.s2 = true; } });
+        steps.push({ say: `${dmS('o', x)} + ${dmS('g', y)} = ${T}.<br>${so}`, run: S => { S.rev.t = true; } });
+      }
+    } else {
+      const div = ex ? ex.op === '/' || (full && /divi/i.test(P.text || '')) : /÷|divi|share/i.test(P.text || '');
+      // a × ? = T keeps the problem's order; else the division T ÷ K = H
+      if (div) { so = `So ${T} ÷ ${K} = ${dmS('a', H)}.`; eq = done => `${TK.EQ.g(T)}${TK.EQ.op('/')}${TK.EQ.g(K)}<span class="eq-op">=</span>${TK.EQ.a(H, done)}`; }
+      else {
+        // rows × columns (or the problem's order, a × ? = T), the hidden factor blue
+        const hf = ex && ex.op === '*' ? !eqv(ex.a, H) || eqv(ex.b, H) : U === 'c', f = done => hf ? [TK.EQ.g(K), TK.EQ.a(H, done)] : [TK.EQ.a(H, done), TK.EQ.g(K)];
+        so = hf ? `So ${K} × ${dmS('a', H)} = ${T}.` : `So ${dmS('a', H)} × ${K} = ${T}.`;
+        eq = done => `${f(done)[0]}${TK.EQ.op('*')}${f(done)[1]}<span class="eq-op">=</span>${TK.EQ.g(T)}`;
+      }
+      if (U === 'c') {
+        steps.push({ say: `${dmS('y', T)} ${div ? 'shared into' : 'in'} ${dmS('y', R)} ${R === 1 ? 'row' : 'rows'}.`, run: S => { S.rev.t = true; byRow(S); } });
+        steps.push({ say: `Each row has ${dmS('a', C)}.`, run: S => { S.rev.c = true; } });
+        steps.push({ say: (R <= 6 && C <= 12 && R > 1 ? `Check: count the rows in ${C}s: ${count(R, C, false)}.` : `${rowsOf(R, C)} make ${T}.`) + `<br>${so}`, run: () => {} });
+      } else {
+        if (R > 12) return null;
+        steps.push({ say: `${dmS('y', T)} in rows of ${dmS('y', C)}.`, run: S => { S.rev.t = true; } });
+        steps.push({ say: `Count in ${C}s to ${T}: ${count(R, C, false)}.`, run: S => { byRow(S); } });
+        steps.push({ say: `That is ${dmS('a', R)} ${R === 1 ? 'row' : 'rows'}.<br>${so}`, run: S => { S.rev.r = true; } });
+      }
+    }
+    return { eq, steps };
+  }
+
   const def = {
     key: 'array', title: 'Array', icon: '⠿', place: 'tab', kit: 'Cells', headH: 0, fluid: 'both',
     // the controls always under the picture (M18, Tim's 4th example: the side column of buttons was messy and squeezed
     // the array): one row of Rows and Columns steppers, the array above it as big as the room lets it be
     ctrlAt: 'under',
     winId: 'p-array',
+    demo: arrDemo,
+    // 6 × 7 = with another array loaded: 6 rows of 7; 42 ÷ 7 = : 42 in rows of 7, the rows to find (small facts only)
+    fromSum(c, ex) {
+      const ok = v => Number.isInteger(v) && v >= 1 && v <= 12, r0 = num(c.rows, NaN), c0 = num(c.cols, NaN);
+      if (ex.op === '*') { if (!ok(ex.a) || !ok(ex.b) || r0 * c0 === ex.a * ex.b) return null; return { rows: ex.a, cols: ex.b, showTotal: true }; }
+      if (ex.op === '/') { const q = ex.a / ex.b; if (!ok(ex.b) || !ok(q) || (ex.r != null && ex.r !== q) || (c0 === ex.b && (r0 === q || isQ(c.rows)))) return null; return { rows: '?', cols: ex.b, total: ex.a, answer: q, showTotal: true }; }
+      return null;
+    },
     winW: (ctx, AW) => Math.min(860, AW * 0.5),
     init(cfg) {
       const st = Object.assign({ rows: 3, cols: 4 }, cfg), rq = isQ(st.rows), cq = isQ(st.cols), tn = num(st.total, NaN);
