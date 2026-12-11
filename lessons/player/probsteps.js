@@ -1874,6 +1874,11 @@
       } else if (v === 'bar') {
         add(pi, 'split', [p.d, 'equal', 'split', 'parts']); add(pi, 'shade', [p.n, 'shade', 'one part', p.of ? p.of / p.d : null]);
         if (p.add) add(pi, 'shade2', [p.add, '+']);
+      } else if (v === 'pwb') {          // the lesson's bar model (pwbOf): each known part, then the whole; the ? is the answer
+        if (p.mode === 'eq') { add(pi, 'split', [p.k.unk ? null : p.k.v, 'equal', 'parts', 'split'], { i: 'split' }); add(pi, 'each', [p.e.unk ? null : p.e.v, 'each', 'one part'], { i: 'each' }); }
+        else p.parts.forEach((x, i) => { if (!x.unk) add(pi, 'part', [x.v], { i }); });
+        if (p.mode === 'pw' && !p.whole.unk) add(pi, 'whole', [p.whole.v, 'whole', 'total', 'altogether', 'in all'], { i: 'whole', lastOk: true });
+        if (p.mode === 'cmp') add(pi, 'gap', ['difference', 'gap', 'more than', 'less than', 'fewer', 'longer', 'shorter'], { i: 'gap', lastOk: true });
       } else if (v === 'round') {
         add(pi, 'ends', [p.lo, p.hi, 'between']); add(pi, 'mark', [p.n]); add(pi, 'half', [p.lo + p.p / 2, 'halfway', 'half']);
       } else if (v === 'count') {
@@ -2184,6 +2189,148 @@
     return s + '</svg>';
   }
   // bar model: split into equal parts, parts shaded, the answer under it
+  /* the lesson's own bar model (Tim, 11 Dec, "Safety fix, then bars"; plan guide-lines/pictures/PICTURE_PLAN.md): read from the
+     problem's Visual line in the Guide ("Draw a bar of 90. Split it into 62 and a.", "Bar of 1,000 in 4 equal parts.",
+     "Draw 2 bars: 70 and 40. Mark the gap."). Three kinds: part-whole (the whole on top, the parts under it), equal parts
+     (one bar cut into equal parts, each part's value in it) and compare (two bars from the same start, the gap marked).
+     Each part has its own shade; the part the step talks about is gold; the unknown is a ? that becomes the answer, bold
+     blue, on the last step. Only when the bar's numbers add up and the unknown is the card's answer; else nothing changes. */
+  const PWB_FILL = ['#D6E6FA', '#FBE3C2', '#E3D7F3', '#D3EFE9'], PWB_TXT = ['#0D47A1', '#7A4300', '#4A148C', '#00574F'];
+  function visualOf(q) {
+    const h = String((GP[q] || {}).html || ''), m = /<h5>Visual<\/h5>\s*(<ol>[\s\S]*?<\/ol>|<p>[\s\S]*?<\/p>)/.exec(h);
+    return m ? clean(m[1]) : '';
+  }
+  function pwbOf(it, src) {
+    const V = visualOf(it.q); if (!V || !/\bbars?\b/i.test(V)) return null;
+    if (/shade|fourths?|thirds?|halves|eighths?|sixths?|fifths?|tenths?|ninths?|sevenths?|\d\s*[⁄\/]\s*\d|number line|jump/i.test(V)) return null;   // fraction bars and lines: other pictures
+    const N = '(' + NUM + ')', U = '(' + NUM + '|\\?|[a-z])', v = x => x == null || x === '?' || /^[a-z]$/.test(x) ? null : +x.replace(/,/g, '');
+    const an = nums(ansCore(src.answer)); if (an.length !== 1) return null;
+    const A = an[0]; let m, spec = null;
+    const pw = (W, a, b) => {           // the whole W and parts a, b; one of them unknown (null)
+      const xs = [W, a, b], unk = xs.filter(x => x == null).length; if (unk > 1) return null;
+      if (W == null) W = a + b; else if (a == null) a = W - b; else if (b == null) b = W - a;
+      if (!near(W, a + b) || a <= 0 || b <= 0) return null;
+      const u = [W, a, b].findIndex(x => near(x, A)); if (u < 0) return null;
+      return { mode: 'pw', whole: { v: W, unk: u === 0 }, parts: [{ v: a, unk: u === 1 }, { v: b, unk: u === 2 }] };
+    };
+    const t = V.replace(/\s+/g, ' ');
+    if ((m = new RegExp('whole ' + U + ',? parts? ' + U + ' and ' + U, 'i').exec(t))) spec = pw(v(m[1]), v(m[2]), v(m[3]));
+    else if ((m = new RegExp('bar of ' + N + '\\.? (?:split|cut|break) it into ' + U + ' and ' + U, 'i').exec(t))) spec = pw(v(m[1]), v(m[2]), v(m[3]));
+    else if ((m = new RegExp(N + ' and ' + N + ' make ' + U, 'i').exec(t))) spec = pw(v(m[3]), v(m[1]), v(m[2]));
+    else if ((m = new RegExp(N + ' and ' + N + ' below,? \\? on top', 'i').exec(t))) spec = pw(null, v(m[1]), v(m[2]));
+    else if ((m = new RegExp(N + ' on top,? ' + N + ' in (?:a|one) part', 'i').exec(t))) spec = pw(v(m[1]), v(m[2]), null);
+    else if ((m = new RegExp('draw 2 bars:? ' + N + ' and ' + N, 'i').exec(t)) && /gap|difference|compare|more|less|longer|shorter/i.test(t)) {
+      const a = v(m[1]), b = v(m[2]), g = Math.abs(a - b);
+      if (near(g, A) && g > 0) spec = { mode: 'cmp', parts: [{ v: a }, { v: b }], gap: { v: g, unk: true } };
+    } else {
+      let W = null, K = null, E = null;
+      if ((m = new RegExp('bar of ' + N + ' in ' + N + ' (?:equal )?parts', 'i').exec(t))) { W = v(m[1]); K = v(m[2]); }
+      else if ((m = new RegExp('bar of ' + N + ' equal parts,? each ' + N, 'i').exec(t))) { K = v(m[1]); E = v(m[2]); }
+      else if ((m = new RegExp('draw ' + N + ' bars of ' + N, 'i').exec(t))) { K = v(m[1]); E = v(m[2]); }
+      else if ((m = new RegExp('bar of ' + N + '\\.? (?:split|cut) it into parts of ' + N, 'i').exec(t))) { W = v(m[1]); E = v(m[2]); }
+      if (W != null || E != null) {
+        if (W == null) W = K * E; else if (K == null) K = W / E; else if (E == null) E = W / K;
+        if (Number.isInteger(K) && K >= 2 && K <= 12 && near(W, K * E) && E > 0) {
+          const u = near(A, W) ? 'w' : near(A, E) ? 'e' : near(A, K) ? 'k' : '';
+          if (u) spec = { mode: 'eq', whole: { v: W, unk: u === 'w' }, k: { v: K, unk: u === 'k' }, e: { v: E, unk: u === 'e' } };
+        }
+      }
+    }
+    if (!spec) spec = pwbLoose(t, A);
+    if (!spec) return null;
+    // the ? must be the problem's final answer (not a first step's), and steps that work in columns keep their own picture
+    const aAll = nums(src.answer || ''), Ls = src.steps.length ? nums(src.steps[src.steps.length - 1].text || '') : [];
+    if (aAll.length && !near(aAll[aAll.length - 1], A)) return null;
+    if (Ls.length && !Ls.some(x => near(x, A))) return null;
+    if (/\bcolumns?\b|exchange|regroup/i.test([src.prompt, ...src.steps.map(x => x.text)].join(' '))) return null;
+    return Object.assign(spec, { kind: 'pwb', vis: 'pwb', ans: A, visual: V, why: 'Why? Point to ' + (spec.mode === 'cmp' ? 'the gap between the bars.' : spec.mode === 'eq' ? 'one equal part.' : 'the whole bar.') });
+  }
+  // the wider reader for bar Visual lines the fixed patterns miss: sentence by sentence from the first one that names a
+  // bar, it looks for equal parts, two bars to compare, or a whole and its parts; the sums must check out and the ? must be
+  // the answer A
+  function pwbLoose(t, A) {
+    if (/bar (?:graph|chart)|\bdh\b|pence|%|\bp\b|×|÷|\bx\b/i.test(t)) return null;
+    t = t.replace(/step \d+:?/ig, ' ').replace(/QR\s*/g, '').replace(/(\d)\s*(?:°|cm|mm|km|kg|g|ml|mL|l|L|m)\b/g, '$1');
+    const sents = t.split(/(?<=[.;])\s+/), i0 = sents.findIndex(x => /\bbars?\b/i.test(x)); if (i0 < 0) return null;
+    const num = x => +x.replace(/,/g, ''), R = new RegExp('(' + NUM + ')|\\?', 'g');
+    let seg = '';
+    for (let j = i0; j < Math.min(sents.length, i0 + 3); j++) {
+      seg += ' ' + sents[j];
+      const toks = []; let m; R.lastIndex = 0; while ((m = R.exec(seg))) toks.push(m[1] ? num(m[1]) : null);
+      if (toks.length < 2) continue;
+      const g = (re) => { const x = new RegExp(re, 'i').exec(seg); return x ? num(x[1]) : null; };
+      // equal parts
+      if (/equal parts|parts of|groups of|\beach\b|in \d+ parts/i.test(seg)) {
+        let K = g('(\\d+) (?:equal )?(?:parts|groups)\\b') ?? g('in (\\d+)\\b'), E = g('(?:parts|groups) of (' + NUM + ')') ?? g('each (?:part |group )?(?:is )?(' + NUM + ')') ?? g('(' + NUM + ') in each'),
+          W = g('bar (?:of|for) (' + NUM + ')') ?? g('(' + NUM + ') on top') ?? g('whole (' + NUM + ')') ?? g('bar:? (' + NUM + ')');
+        if (W != null && K != null && E == null) E = W / K; else if (W != null && E != null && K == null) K = W / E; else if (K != null && E != null && W == null) W = K * E;
+        if (K != null && E != null && W != null && Number.isInteger(K) && K >= 2 && K <= 12 && E > 0 && near(W, K * E)) {
+          const u = near(A, W) ? 'w' : near(A, E) ? 'e' : near(A, K) ? 'k' : '';
+          if (u) return { mode: 'eq', whole: { v: W, unk: u === 'w' }, k: { v: K, unk: u === 'k' }, e: { v: E, unk: u === 'e' } };
+        }
+        continue;
+      }
+      const ks = toks.filter(x => x != null);
+      // two bars to compare
+      if (/\b(?:2|two) bars|gap|difference|longer|shorter|\bmore\b|\bless\b|fewer/i.test(seg) && !/whole|\bparts?\b|on top/i.test(seg) && ks.length >= 2) {
+        const [a, b] = ks, gm = new RegExp('(' + NUM + ') (more|longer|taller|heavier|shorter|less|fewer|lighter)\\b', 'i').exec(seg);
+        if (gm) {       // "9 shorter", "18 more": that number is the gap, the ? bar is the answer
+          const gp = num(gm[1]), o = ks.find(x => !near(x, gp)), up = /more|longer|taller|heavier/i.test(gm[2]);
+          if (o != null && near(up ? o + gp : o - gp, A) && A > 0) return { mode: 'cmp', parts: [{ v: o }, { v: A, unk: true }], gap: { v: gp } };
+          continue;
+        }
+        if (near(Math.abs(a - b), A) && a !== b) return { mode: 'cmp', parts: [{ v: a }, { v: b }], gap: { v: Math.abs(a - b), unk: true } };
+        if (/\bmore\b|longer/i.test(seg) && near(a + b, A)) return { mode: 'cmp', parts: [{ v: a }, { v: A, unk: true }], gap: { v: b } };
+        if (/less|fewer|shorter/i.test(seg) && near(a - b, A) && a > b) return { mode: 'cmp', parts: [{ v: a }, { v: A, unk: true }], gap: { v: b } };
+        continue;
+      }
+      // a whole and its parts
+      const W = g('bar (?:of|for) (' + NUM + ')') ?? g('(' + NUM + ') on top') ?? g('whole (?:is )?(' + NUM + ')') ?? g('bar:? (' + NUM + ')');
+      if (W != null) {
+        const wi = toks.indexOf(W), P = toks.filter((x, k) => k !== wi).slice(0, 4), kn = P.filter(x => x != null), q = P.length - kn.length, sm = kn.reduce((a, b) => a + b, 0);
+        if (P.length < 1 || q > 1) continue;
+        if (q === 1 && near(W - sm, A) && W - sm > 0) return { mode: 'pw', whole: { v: W }, parts: P.map(x => x == null ? { v: A, unk: true } : { v: x }) };
+        if (q === 0 && near(sm, W)) { let ui = -1; P.forEach((x, k) => { if (near(x, A)) ui = k; });
+          if (ui >= 0) return { mode: 'pw', whole: { v: W }, parts: P.map((x, k) => ({ v: x, unk: k === ui })) };
+          if (near(W, A)) return { mode: 'pw', whole: { v: W, unk: true }, parts: P.map(x => ({ v: x })) }; }
+        if (q === 0 && near(W - sm, A) && W - sm > 0 && P.length <= 3) return { mode: 'pw', whole: { v: W }, parts: P.map(x => ({ v: x })).concat([{ v: A, unk: true }]) };
+      } else if (/\?/.test(seg) && ks.length >= 2 && ks.length <= 4 && near(ks.reduce((a, b) => a + b, 0), A) && /on top|whole|total|altogether/i.test(seg))
+        return { mode: 'pw', whole: { v: A, unk: true }, parts: ks.map(x => ({ v: x })) };
+    }
+    return null;
+  }
+  function drawPwb(p, st) {
+    const x0 = 70, w = 860, lit = i => st.now.includes(i), was = i => st.done.includes(i) || st.final;
+    const lab = (x) => x.unk && !st.final ? '?' : fmt(x.v);
+    const box = (x, y, bw, bh, i, val, unk, fillI) => {
+      const on = lit(i), seen = on || was(i) || unk;
+      const fill = on ? C.nowFill : unk && st.final ? '#fff' : seen ? PWB_FILL[fillI % 4] : '#fff';
+      const tc = unk && st.final ? C.res : on ? C.nowText : seen ? PWB_TXT[fillI % 4] : '#9AA5B4';
+      return `<rect x="${x.toFixed(1)}" y="${y}" width="${bw.toFixed(1)}" height="${bh}" fill="${fill}" stroke="${on ? C.now : C.line}" stroke-width="${on ? 5 : 3}"/>` +
+        T(x + bw / 2, y + bh / 2 + 14, unk && !st.final ? '?' : val, ` text-anchor="middle" font-size="${bw < 90 ? 28 : 40}" fill="${tc}" font-weight="${unk && st.final ? 800 : 700}"`);
+    };
+    let s;
+    if (p.mode === 'eq') {
+      const K = p.k.v, pw = w / K, H = 300; s = svgOpen(H, 'ps-pwb', 'bar model in equal parts');
+      for (let i = 0; i < K; i++) s += box(x0 + i * pw, 60, pw, 110, i === 0 ? 'each' : 'split', p.e.unk && i > 0 && !st.final ? '' : fmt(p.e.v), p.e.unk && i === 0, 0);
+      s += `<path d="M${x0},40 v-14 h${w} v14" fill="none" stroke="${C.given}" stroke-width="3"/>` + T(x0 + w / 2, 22, lab(p.whole), ` text-anchor="middle" font-size="34"` + roleTxt(p.whole.unk ? (st.final ? 'res' : 'done') : 'given'));
+      s += T(x0 + w / 2, 230, `${p.k.unk && !st.final ? '?' : K} equal parts`, ` text-anchor="middle" font-size="30"` + roleTxt(lit('split') ? 'now' : 'done'));
+      return s + '</svg>';
+    }
+    if (p.mode === 'cmp') {
+      const a = p.parts[0].v, b = p.parts[1].v, mx = Math.max(a, b), sc = w / mx, H = 330; s = svgOpen(H, 'ps-pwb', 'two bars to compare');
+      s += box(x0, 40, a * sc, 100, 0, fmt(a), !!p.parts[0].unk, 0) + box(x0, 160, b * sc, 100, 1, fmt(b), !!p.parts[1].unk, 1);
+      const lo = Math.min(a, b) * sc, gOn = lit('gap');
+      s += `<rect x="${(x0 + lo).toFixed(1)}" y="${a < b ? 40 : 160}" width="${((mx - Math.min(a, b)) * sc).toFixed(1)}" height="100" fill="${gOn ? C.nowFill : '#fff'}" stroke="${gOn ? C.now : '#8A96A8'}" stroke-width="3" stroke-dasharray="10 7"/>`;
+      s += T(x0 + lo + (mx - Math.min(a, b)) * sc / 2, (a < b ? 40 : 160) + 64, lab(p.gap), ` text-anchor="middle" font-size="40" fill="${!p.gap.unk ? PWB_TXT[2] : st.final ? C.res : C.nowText}" font-weight="800"`);
+      return s + '</svg>';
+    }
+    const W = p.whole.v, H = 330, sc = w / W; s = svgOpen(H, 'ps-pwb', 'part-whole bar model');
+    s += box(x0, 30, w, 110, 'whole', fmt(W), p.whole.unk, 2);
+    let x = x0; const minW = w * 0.16, ws = p.parts.map(x => Math.max(minW, x.v * sc)), tot = ws.reduce((a, b) => a + b, 0);
+    p.parts.forEach((pt, i) => { const bw = ws[i] * w / tot; s += box(x, 160, bw, 110, i, fmt(pt.v), pt.unk, i); x += bw; });
+    return s + '</svg>';
+  }
   function drawBar(p, st) {
     const H = 230, x0 = 60, w = 880, pw = w / p.d; let s = svgOpen(H, 'ps-bar', 'bar model');
     const split = st.reached('split'), sh = st.reached('shade'), sh2 = st.reached('shade2');
@@ -2333,6 +2480,7 @@
     const v = p.vis || p.kind;
     if (v === 'hops') return drawHops(p, st, color);
     if (v === 'column') return drawColumn(p, st);
+    if (v === 'pwb') return drawPwb(p, st);
     if (v === 'groups') return drawGroups(p, st);
     if (v === 'shift') return drawShift(p, st);
     if (v === 'pv') return drawPV(p, st);
@@ -2976,6 +3124,8 @@
           if (!nlMisfit(d2) || (wp.blank === 'b' && /lands on/.test(nlMisfit(d2)))) { model = m2; it.data = d2; S.rebuilt = S.rebuilt || {}; S.rebuilt[it.q] = bad; bad = ''; } } }
       if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
     try { shown(it, src, text, ans, shownText, shownAns); } catch (e) { }
+    try { const mk = it.data && it.data.model ? it.data.model.kind : ''; if (/^(words|chips|eq|choice|groups)$/.test(mk) || (mk === 'parts' && it.data.model.parts.every(x => /^(chips|eq|choice|groups)$/.test(x.vis || x.kind || '')))) {
+      const pb0 = pwbOf(it, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.mode; } } } catch (e) { }
     try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
       if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
@@ -3088,6 +3238,7 @@
     const src = d.src, ok = new Set();
     const add = t => nums(String(t || '').replace(/(\d)\s*[⁄\/]\s*(\d)/g, '$1 $2')).forEach(x => ok.add(Math.round(x * 1000) / 1000));
     [text, ans, src.prompt, src.answer, src.goal, src.why, it.text].forEach(add);
+    if (m.kind === 'pwb') add(m.visual);   // the lesson's own bar drawing (its Visual line)
     src.steps.forEach(x => { add(x.text); add(x.change); add(x.say); });
     const fixed = kinds.includes('clock') ? 12 : kinds.some(k => /^(count|groups|b10|tally|grid|plane|shape|split|coins|rcgrid|bar|amount)$/.test(k || '')) ? 10 : 1;   // counting labels and faces
     // also fine: a skip count of a card number up to the card's largest (5, 10, 15 under groups of 5), a digit of a card
@@ -3996,7 +4147,7 @@
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
     hidden: () => Object.assign({}, S.hidden), skipped: () => Object.assign({}, S.skipped), words: () => Object.assign({}, S.words), rebuilt: () => Object.assign({}, S.rebuilt || {}),
     _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
-    picBad: () => Object.assign({}, S.picBad || {}),
+    picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
     _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _round: { tasks: rpTasks, item: rpItem, model: roundModel }, _pic: el => picOf(el), _item: q => S.byQ[q], colors: C, ready: false
