@@ -74,7 +74,7 @@ def problems(slug):
             lf = g3.get(n, {}).get('look_for') or {}
             out[k] = {'key': k, 'slides': [n], 'label': plain(head.group(1)) if head else '',
                       'intro': sec.get('Introduce', ''), 'point': sec.get('Teaching point', ''), 'how': sec.get('How to do it', ''),
-                      'ell': sec.get('ELL access', ''), 'students_say': sec.get('Students say', ''),
+                      'ell': sec.get('ELL access', ''), 'tier': sec.get('Tier 2-3 access', ''), 'students_say': sec.get('Students say', ''),
                       'slide_answer': lf.get('right', ''), 'say': g3.get(n, {}).get('say', '')}
     return list(out.values())
 

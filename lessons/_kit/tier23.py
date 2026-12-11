@@ -1,6 +1,7 @@
 """Tier 2-3 lines (Tim, 11 Dec, D0-2): change the task or teach the prerequisite first; never repeat the concrete steps.
 Data: lessons/_kit/tier23/<slug>.json {"slug": ..., "lines": {"<key>": "<line>"}}; keys as in students_say.py.
     python3 lessons/_kit/tier23.py apply [<slug> ...]
+    python3 lessons/_kit/tier23.py check [<slug> ...]   every problem has a line; form checks
 """
 import glob, html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -45,8 +46,29 @@ def apply(slug):
     return done
 
 
+def form_errors(t):
+    e = []
+    if '—' in t: e.append('em dash')
+    if re.search(r'\b(swap|regroup|minus|colour|centre|metre|litre)\b', t, re.I): e.append('house word / US spelling')
+    if len(t) > 170: e.append('too long (170 characters)')
+    if not re.match(r'(Smaller|Fewer|Give the|Choice of|Prerequisite first|Pair it|Pattern first|Exit|Assessment|Partly done|Say it first|Act it out|Point)', t):
+        e.append('should start with how the task changes (Smaller:, Fewer:, Give the first step:, Choice of 2:, Prerequisite first:, Pair it:, ...)')
+    return e
+
+
+def check(slugs):
+    bad = 0
+    for s in slugs:
+        f = os.path.join(DATA, s + '.json'); ln = json.load(open(f))['lines'] if os.path.exists(f) else {}
+        for pr in S.problems(s):
+            v = ln.get(pr['key']); errs = form_errors(v) if v else ['no line']
+            if errs: bad += 1; print(f"{s} {pr['key']} s{pr['slides'][0]} {pr['label']}: {'; '.join(errs)}")
+    print('problems with a fault:', bad); return bad
+
+
 if __name__ == '__main__':
     a = sys.argv[1:]
+    if a and a[0] == 'check': sys.exit(1 if check(a[1:] or sorted(os.path.basename(f)[:-5] for f in glob.glob(os.path.join(DATA, '*.json')))) else 0)
     if not a or a[0] != 'apply': print(__doc__); sys.exit()
     for s in a[1:] or sorted(os.path.basename(f)[:-5] for f in glob.glob(os.path.join(DATA, '*.json'))):
         print(s, apply(s), 'blocks written')

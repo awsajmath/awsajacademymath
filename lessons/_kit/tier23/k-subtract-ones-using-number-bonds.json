@@ -13,7 +13,7 @@
   "81d0d0177e": "Prerequisite first: say 18 is 10 and 8. Then do only the ones: 8 − 3.",
   "bda08c4353": "Give the first step: 7 − 2 = 5 is written. Student says the teen answer.",
   "26fe51fd5c": "Give the fact: I know 9 − 4 = 5. Student says only 19 − 4.",
-  "5d70969e96": "Do the fact first: 9 − 8. Then ask, true or false, 19 − 8 = 11?",
+  "5d70969e96": "Prerequisite first: 9 − 8. Then ask, true or false, 19 − 8 = 11?",
   "2d73b46839": "Prerequisite first: 6 − 4 alone. Then 16 − 4.",
   "1520c043af": "Smaller: 4 take away 1, then 7 take away 4.",
   "628a62ad92": "Give the fact: 7 − 4 = 3 is written. Student finds 17 − 4.",
