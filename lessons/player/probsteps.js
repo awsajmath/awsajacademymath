@@ -1732,14 +1732,20 @@
     const shown = new Set([p.start]);
     p.hops.forEach((h, i) => {
       const isNow = st.now.includes(i), isDone = st.done.includes(i); if (!isNow && !isDone) return;
-      shown.add(h.to);
-      const x1 = X(h.from), x2 = X(h.to), mx = (x1 + x2) / 2;
+      const x1 = X(h.from), x2 = X(h.to), mx = (x1 + x2) / 2, tiny = Math.abs(x2 - x1) < 34, nx = p.hops[i + 1];
+      // tiny jumps (ones on a 0 to 100 line; round 8): only the last of a run gets its number and its label
+      const runEnd = !(tiny && nx && Math.abs(X(nx.to) - X(nx.from)) < 34 && (st.now.includes(i + 1) || st.done.includes(i + 1)));
+      if (!tiny || runEnd) shown.add(h.to);
       const col = isNow ? C.now : color, sw = isNow ? 6 : 5;
       const arc = hopArc(x1, x2, Y, col, sw, st.final && hopIsAns(p) ? 56 : 96, ` class="ps-hop${isNow ? ' ps-now' : ''}"`);
       s += arc.svg;
       const lab = (p.op === '-' ? '−' : '+') + fmt(h.size);
       // a jump of a size the problem gives ("24 − 10": the 10) is labelled in the given blue
       if (st.final && hopIsAns(p) && p.hops.length === 1) return;   // one jump that is the answer: the green label below names it
+      if (tiny && !runEnd) return;
+      if (tiny) { let j = i, n = 0; while (j >= 0 && Math.abs(X(p.hops[j].to) - X(p.hops[j].from)) < 34 && p.hops[j].size === h.size) { n++; j--; }
+        const tl = (p.op === '-' ? '−' : '+') + fmt(h.size * n), cx = (X(p.hops[j + 1].from) + x2) / 2;
+        s += isNow ? tag(cx, arc.top - 12, tl, 'now', 30) : T(cx, arc.top - 8, tl, ` text-anchor="middle" font-size="28" fill="${color}" font-weight="700"`); return; }
       s += isNow ? tag(mx, arc.top - 12, lab, 'now', 30) : T(mx, arc.top - 8, lab, ` text-anchor="middle" font-size="28" fill="${GIVEN.some(g => near(g, h.size)) ? C.given : color}" font-weight="700"`);
     });
     // a missing jump: its size is the answer, green over the hops
@@ -1747,6 +1753,8 @@
     // tick labels: the start (given), landings, the answer
     const lastTo = p.hops.length ? p.hops[p.hops.length - 1].to : p.start;
     let placed = [];   // [x, half width, row]: a label that would touch one already placed goes a row lower
+    // a tight line (0 to 20): the chips go under the small tick labels, so no tick number is hidden (round 7, 8)
+    const pxT = (R0 - L0) / ((hi - lo) / R.tick), dense = pxT < 60 && R.lab === R.tick, base = dense ? 40 : 0;
     [...shown].sort((a, b) => a - b).forEach(v => {
       const x = X(v);
       // equal groups: 0 and the running totals are not numbers the problem gives (only the group size is)
@@ -1755,17 +1763,17 @@
       if (st.final && (p.blank === 'a' ? !hopIsAns(p) && near(v, p.ans) : !p.blank && near(v, lastTo))) role = 'res';
       const px = (R0 - L0) / ((hi - lo) / R.tick), fs = px < 50 ? 26 : px < 80 ? 32 : 38, hw = (fmt(v).length * fs * 0.6 + (/^given/.test(role) ? 0 : 21)) / 2 + 4;   // tight ticks (0 to 20): a little smaller
       let row = 0; while (placed.some(([px, pw, r]) => r === row && Math.abs(px - x) < pw + hw)) row++;
-      placed.push([x, hw, row]); const dy = row * 44;
+      placed.push([x, hw, row]); const dy = row * 44 + base;
       s += `<line x1="${x}" y1="${Y - 14}" x2="${x}" y2="${Y + 14}" stroke="${C.line}" stroke-width="4"/>`;
       s += tag(x, Y + 52 + dy, fmt(v), role, fs);
     });
     // the context labels, small and grey, where no big label sits
     const cfs = (R0 - L0) / ((hi - lo) / R.lab) >= 80 ? 32 : 24;
-    ctx.forEach(v => { const x = X(v), w = fmt(v).length * cfs * 0.55 / 2 + 2; if (placed.some(([px, pw, r]) => r === 0 && Math.abs(px - x) < pw + w)) return;
+    ctx.forEach(v => { const x = X(v), w = fmt(v).length * cfs * 0.55 / 2 + 2; if (dense ? placed.some(([px]) => Math.abs(px - x) < 1) : placed.some(([px, pw, r]) => r === 0 && Math.abs(px - x) < pw + w)) return;
       s += T(x, Y + 44, fmt(v), ` text-anchor="middle" font-size="${cfs}" fill="${C.done}" class="ps-ctxl"`); });
     // labels moved a row lower: the drawing grows to hold them
     const rows = placed.reduce((m, q) => Math.max(m, q[2]), 0);
-    if (rows) s = s.replace(`viewBox="0 0 1000 ${H}"`, `viewBox="0 0 1000 ${H + rows * 44}"`);
+    if (rows || base) s = s.replace(`viewBox="0 0 1000 ${H}"`, `viewBox="0 0 1000 ${H + rows * 44 + base}"`);
     return s + '</svg>';
   }
   // column method: digits in place columns, the current column lit, carries / exchanges in red
@@ -2362,7 +2370,8 @@
       for (let k = 0; k < M; k++) { const t = ms[k].t, hk = onK(k), last = k === M - 1;
         const re = /\b(?:jump|jumps|hop|hops|count on|count back|count up|count down|add|take away|subtract)\s+(?:on\s+|back\s+|forward\s+|up\s+)?(\d+)(\s+(?:tens|hundreds|ones))?\b(?!\s*times)/gi; let m;
         while ((m = re.exec(t))) { const n = +m[1] * (/tens/i.test(m[2] || '') ? 10 : /hundreds/i.test(m[2] || '') ? 100 : 1);
-          if (!H.some(h => near(Math.abs(h.to - h.from), n) || near(h.to, n)) && !(H.length >= 2 && near(Math.abs(H[H.length - 1].to - H[0].from), n))) return `step ${k + 1} says a jump of ${n} the line does not draw`;
+          const hkSum = hk.reduce((a, h) => a + Math.abs(h.to - h.from), 0);   // "Count on 3: 62, 63, 64." draws 3 jumps of 1
+          if (!H.some(h => near(Math.abs(h.to - h.from), n) || near(h.to, n)) && !(H.length >= 2 && near(Math.abs(H[H.length - 1].to - H[0].from), n)) && !near(hkSum, n)) return `step ${k + 1} says a jump of ${n} the line does not draw`;
           if (!last && !hk.length && !P.evs.some(e => e.part === pi && e.what === 'hop' && e.step < k)) return `step ${k + 1} says a jump of ${n} but draws none`; }
         // "Draw 3 jumps back." / "Jump back 4 times.": that many jumps
         const cm = /\b(\d+)\s+(?:jumps|hops)\b|\b(?:jump|hop|count)(?:\s+(?:back|on|forward|up))?\s+(?:1,\s*)?(\d+)\s+times\b/i.exec(t);
@@ -2860,7 +2869,11 @@
       out.push(stepOf({ text: `Jump ${W} ${fmt(b)} more: ${fmt(T)} ${O} ${fmt(b)} = ${fmt(R)}.`, say: `Then ${fmt(b)} more. We land on ${fmt(R)}.` })); }
     else if (unit) { const L = []; for (let i = 1; i <= A; i++) { hops.push({ from: S + sg * (i - 1), to: S + sg * i, size: 1, step: 1 }); L.push(fmt(S + sg * i)); }
       out.push(stepOf({ text: `Count ${W} ${A}: ${L.join(', ')}.`, say: `Count ${W} ${A}. Say each number as you jump.` })); }
-    else { p.hops.forEach((h, i) => { hops.push(Object.assign({}, h, { step: i + 1 })); out.push(stepOf({ text: `Jump ${W} ${fmt(Math.abs(h.to - h.from))} to ${fmt(h.to)}.` })); }); }
+    else { let k = 0; for (let i = 0; i < p.hops.length; i++) { const h = p.hops[i], z = Math.abs(h.to - h.from);
+        if (z === 1) { const L = []; while (i < p.hops.length && Math.abs(p.hops[i].to - p.hops[i].from) === 1) { hops.push(Object.assign({}, p.hops[i], { step: k + 1 })); L.push(fmt(p.hops[i].to)); i++; } i--;
+          out.push(stepOf({ text: L.length > 1 ? `Count ${W} ${L.length}: ${L.join(', ')}.` : `Jump ${W} 1 to ${L[0]}.` })); }
+        else { hops.push(Object.assign({}, h, { step: k + 1 })); out.push(stepOf({ text: `Jump ${W} ${fmt(z)} to ${fmt(h.to)}.` })); }
+        k++; } }
     if (p.blank === 'b') out.push(stepOf({ text: unit ? `That is ${A} jumps.` : `The jump is ${fmt(A)}.` }));
     else { const L = out[out.length - 1], so = e && e.r != null && !e.blank ? `So ${fmt(e.a)} ${e.op === '-' ? '−' : '+'} ${fmt(e.b)} = ${fmt(e.r)}.` : `So ${fmt(S)} ${O} ${fmt(A)} = ${fmt(R)}.`;
       L.text = L.text.replace(/\s*$/, ' ') + so; L.say = (L.say || '').replace(/\s*$/, ' ') + so; }
