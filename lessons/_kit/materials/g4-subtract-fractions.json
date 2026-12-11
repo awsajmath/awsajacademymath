@@ -1,0 +1,131 @@
+{
+ "slug": "g4-subtract-fractions",
+ "title": "Subtract fractions",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "mult_chart",
+  "fraction_pieces",
+  "pv_counters",
+  "counters",
+  "cubes"
+ ],
+ "materials": [
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fraction strips or a fraction wall, colored pencils, multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "fraction_pieces",
+   "item": "Fraction strips or pieces",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay out   7  10   with fraction strips.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "... 14 more"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 2,486 with place value counters.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "15 counters per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take 15 counters.",
+   "sources": [
+    "Warm-up 2",
+    "Check 7"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 10 rows of 6 cubes: 60.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-subtract-fractions/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-subtract-fractions/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "fractionbar",
+   "name": "Fraction bars"
+  },
+  {
+   "id": "fractionlines",
+   "name": "Compare fraction lines"
+  },
+  {
+   "id": "fractionstrips",
+   "name": "Fraction wall / strips"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  }
+ ],
+ "support_line": "Fraction strips or a fraction wall, colored pencils, multiplication chart.",
+ "problems_scanned": 37
+}

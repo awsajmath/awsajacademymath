@@ -1,0 +1,232 @@
+{
+ "slug": "g2-make-3d-shapes",
+ "title": "Make 3D shapes",
+ "grade": "G2",
+ "class_size": 10,
+ "manipulatives": [
+  "cubes",
+  "straws",
+  "shapes_3d",
+  "counters",
+  "base10_rods",
+  "base10_units",
+  "ten_frames",
+  "dice",
+  "coins_notes",
+  "stickers"
+ ],
+ "materials": [
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a cube on each dog picture. Count the cubes.",
+   "sources": [
+    "Warm-up 2",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 19)",
+    "You Do (slide 20)",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Count: 12 straws, 8 balls. Find that kit.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "1 · ★",
+    "2 · ★★",
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "shapes_3d",
+   "item": "3D shapes (solids)",
+   "amount": "6 per group of 3 or 4 (24 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 6,
+   "class_total": 24,
+   "type": "real",
+   "print_instead": "nets printed on card",
+   "used_in": "lesson",
+   "example": "Build a square-based pyramid with straws and clay balls (or use the 3D tool).",
+   "sources": [
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "1 · ★",
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 9 and 6 counters in 2 ten frames. Move 1 over: 10 and 5.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 34 and 25. Push the rods together, then the cubes.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 34 and 25. Push the rods together, then the cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "2 frames per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 9 and 6 counters in 2 ten frames. Move 1 over: 10 and 5.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "dice",
+   "item": "Dice",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "printed spinner with a pencil and paper clip",
+   "used_in": "warm-up or check only",
+   "example": "Hold a cube (a dice). Feel the flat faces and straight edges.",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put out five 10 dh coins. Take 2 away: 30.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "stickers",
+   "item": "Stickers or sticky notes",
+   "amount": "5 stickers per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Hold a cube. Put a sticker on each face as you count: 6.",
+   "sources": [
+    "Check 6"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g2-make-3d-shapes/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g2-make-3d-shapes/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g2-make-3d-shapes/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "shapes3d",
+   "name": "3D shapes"
+  },
+  {
+   "id": "volume",
+   "name": "Volume explorer"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  },
+  {
+   "id": "shapes2d",
+   "name": "2D shapes"
+  }
+ ],
+ "support_line": "Straws, modeling clay, interlocking cubes, plastic 3D shapes.",
+ "problems_scanned": 34
+}

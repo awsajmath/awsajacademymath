@@ -1,0 +1,114 @@
+{
+ "slug": "g4-compare-volume",
+ "title": "Compare volume",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "cubes",
+  "mult_chart",
+  "counters",
+  "tiles"
+ ],
+ "materials": [
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "25 cubes per student (275 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 25,
+   "class_total": 275,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 24 cubes.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "... 19 more"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Interlocking cubes, isometric pictures of each shape, a multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 6 rows of 4 counters.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Cover a 6 by 4 rectangle with square tiles.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-compare-volume/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-compare-volume/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "volume",
+   "name": "Volume explorer"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  },
+  {
+   "id": "compare",
+   "name": "Compare (<, >, =)"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  }
+ ],
+ "support_line": "Interlocking cubes, isometric pictures of each shape, a multiplication chart.",
+ "problems_scanned": 38
+}

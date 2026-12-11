@@ -1,0 +1,187 @@
+{
+ "slug": "g3-tenths-on-a-number-line",
+ "title": "Tenths on a number line",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "number_line",
+  "paper_to_fold",
+  "coins_notes",
+  "ruler",
+  "stickers",
+  "pv_counters",
+  "counters",
+  "clock"
+ ],
+ "materials": [
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "A 0 to 1 number line strip in tenths, a ruler in cm and mm, a 10-part decimal grid, place value counters.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fold a strip into 10 parts. Shade 9: 0.9.",
+   "sources": [
+    "Check 6",
+    "Check 7",
+    "You Do (slide 17)",
+    "4 · ★★★"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a floor line from 0 to 1. Put a sticky note at each mark.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "... 6 more"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "A 0 to 1 number line strip in tenths, a ruler in cm and mm, a 10-part decimal grid, place value counters.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "stickers",
+   "item": "Stickers or sticky notes",
+   "amount": "5 stickers per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a floor line from 0 to 1. Put a sticky note at each mark.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "... 5 more"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 2 one counters and 3 tenth counters in an O t chart.",
+   "sources": [
+    "Warm-up 2",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 7 rows of 8 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Turn the minute hand of a real clock once round.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-tenths-on-a-number-line/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-tenths-on-a-number-line/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "decimalgrid",
+   "name": "Decimal grid"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  }
+ ],
+ "support_line": "A 0 to 1 number line strip in tenths, a ruler in cm and mm, a 10-part decimal grid, place value counters.",
+ "problems_scanned": 35
+}

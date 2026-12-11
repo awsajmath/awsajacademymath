@@ -1,0 +1,180 @@
+{
+ "slug": "g5-fraction-of-an-amount",
+ "title": "Fraction of an amount",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "base10_flats",
+  "mult_chart",
+  "coins_notes",
+  "grid_paper",
+  "pv_counters",
+  "clock",
+  "weights"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 63 counters into 7 groups: 9 each.",
+   "sources": [
+    "Warm-up 1",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "1 · ★",
+    "You Do (slide 17)",
+    "You Do (slide 18)",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "3 flats per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Show 300 with 3 hundred flats.",
+   "sources": [
+    "We Do (slide 11)"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Bar strips, a multiplication chart, grid paper, play riyal notes.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share QR 176 in play notes into 8 piles (exchange notes as needed): QR 22 each.",
+   "sources": [
+    "I Do (slide 9)",
+    "We Do (slide 13)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Bar strips, a multiplication chart, grid paper, play riyal notes.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Show 21 hundreds with place value counters.",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Set a clock to 2:45.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "weights",
+   "item": "Weights or mass objects (1 kg, 100 g ...)",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Hold three 1 kg bags.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-fraction-of-an-amount/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-fraction-of-an-amount/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "fractionbar",
+   "name": "Fraction bars"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "column",
+   "name": "Column method (+, −, ×, ÷)"
+  }
+ ],
+ "support_line": "Bar strips, a multiplication chart, grid paper, play riyal notes.",
+ "problems_scanned": 34
+}

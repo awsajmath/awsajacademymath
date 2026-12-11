@@ -1,0 +1,131 @@
+{
+ "slug": "g3-solve-problems-with-money-us-dollars-cents",
+ "title": "Solve problems with money (US: dollars & cents)",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "number_line",
+  "coins_notes",
+  "counters",
+  "plates",
+  "meter_stick"
+ ],
+ "materials": [
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Plain QR notes and coins, bar model strips, blank number lines.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Exchange a QR 1 note for 2 coins of 50 dh.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "... 16 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "40 counters per student (440 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 40,
+   "class_total": 440,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Share 36 counters into 4 cups, one at a time.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Share 36 counters into 4 cups, one at a time.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "meter_stick",
+   "item": "Meter stick or tape measure",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "paper meter strip (4 joined 25 cm strips)",
+   "used_in": "warm-up or check only",
+   "example": "Lay a meter stick on the floor.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-solve-problems-with-money-us-dollars-cents/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-solve-problems-with-money-us-dollars-cents/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "coins",
+   "name": "Money (QR notes, dh coins)"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "column",
+   "name": "Column method (+, −, ×, ÷)"
+  }
+ ],
+ "support_line": "Plain QR notes and coins, bar model strips, blank number lines.",
+ "problems_scanned": 36
+}

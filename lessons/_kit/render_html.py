@@ -127,11 +127,18 @@ def fitwrap(body):
     return body
 
 
+# an answer with a letter for the unknown: "x + 5 = 9", "2x + 3 = 11", "4c = 12" (not units: "5 m", "2 h"; not "3 x 4")
+ALGEBRA = re.compile(r"(?:^|[=+\-−×÷(]\s*)\d*[a-fi-kn-qt-z](?![A-Za-z.])\s*[+\-−×÷=]|\d[a-fi-kn-qt-z](?![A-Za-z])")
+
+
 def map_blanks(t, a):
     """the number for each "___" in the text t, read from the answer a by the words around each blank (Tim, 4 Dec:
     "78 is between ___ and ___. 78 rounds to ___" with "78 is between 70 and 80. ... 78 rounds to 80." gives 70, 80, 80).
     None if a blank cannot be matched to a number."""
     parts = re.split(r"_{3,}", t or ""); a = H.unescape(a or ""); pos = 0; out = []
+    # an equation with a letter for the unknown ("2x + 3 = 11" for "___ = 11"): the blank holds the expression, not a
+    # number, so no blank gets a number ("3" was read from "+ 3 = 11"; check_answer_boxes, merge with main 11 Dec)
+    if ALGEBRA.search(a): return None
     words = lambda s: re.sub(r"[^\w]+", " ", s.lower()).split()
     num = r"(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)"
     for i in range(len(parts) - 1):
@@ -155,7 +162,8 @@ def _blank_fallback(parts, a):
     the sentence itself, in order, when there is exactly one per blank ("35,000 · 30,000")."""
     n = len(parts) - 1
     if n == 1 and num_of(a): return [num_of(a)]
-    num = r"(?<![\w.,])(\d{1,3}(?:,\d{3})+|\d+)(?![\w,]\d)"
+    # a decimal is one number ("0.56", not "0" for the box after "56/100 ="; merge with main, 11 Dec)
+    num = r"(?<![\w.,])(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)(?![\w,.]\d)"
     have = set(re.findall(num, " ".join(parts)))
     ns = [x for x in re.findall(num, a) if x not in have]
     return ns if len(ns) == n else None

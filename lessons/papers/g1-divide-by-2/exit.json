@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide by 2",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Divide_by_2-exit-1",
+   "n": 1,
+   "prompt": "Find 16 ÷ 2. Show jumps of 2 or a 2 times fact.",
+   "kind": "number",
+   "answer_line": "16 ÷ 2 = ___",
+   "read_aloud": "Say: \"Find 16 ÷ 2. Show jumps of 2 or a 2 times fact.\"",
+   "ccss": "2.OA.C.3, 3.OA.A.2",
+   "source_lesson": {
+    "title": "Divide by 2",
+    "url": "lessons/g1-divide-by-2/",
+    "problem": "Exit 1"
+   },
+   "answer": "8",
+   "answer_full": "8",
+   "work": "<p class=\"frame\">16 ÷ 2 = <span class=\"box\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we divide 16 by 2.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G1_Divide_by_2-exit-2",
+   "n": 2,
+   "prompt": "10 counters. 2 equal groups. How many in each group? Circle grouping or sharing.",
+   "kind": "text",
+   "answer_line": "There are ___ in each group.\ngrouping sharing",
+   "read_aloud": "Say: \"10 counters. 2 equal groups. How many in each group? Circle grouping or sharing.\" Point to the picture.",
+   "ccss": "2.OA.C.3, 3.OA.A.2",
+   "source_lesson": {
+    "title": "Divide by 2",
+    "url": "lessons/g1-divide-by-2/",
+    "problem": "Exit 2"
+   },
+   "answer": "5 in each group. Sharing.",
+   "answer_full": "5 in each group. Sharing.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 481.0 210.0\" width=\"468.0\" height=\"210.0\"><svg x=\"0\" y=\"0\" width=\"479.0\" height=\"54.0\" viewBox=\"-5.5 0.0 479.0 54.0\"><circle cx=\"27.0\" cy=\"27.0\" r=\"14.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><circle cx=\"73.0\" cy=\"27.0\" r=\"14.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><circle cx=\"119.0\" cy=\"27.0\" r=\"14.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><circle cx=\"165.0\" cy=\"27.0\" r=\"14.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><circle cx=\"211.0\" cy=\"27.0\" r=\"14.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><circle cx=\"257.0\" cy=\"27.0\" r=\"14.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><circle cx=\"303.0\" cy=\"27.0\" r=\"14.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><circle cx=\"349.0\" cy=\"27.0\" r=\"14.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><circle cx=\"395.0\" cy=\"27.0\" r=\"14.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><circle cx=\"441.0\" cy=\"27.0\" r=\"14.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/></svg><svg x=\"0\" y=\"78.0\" width=\"370.0\" height=\"132.0\" viewBox=\"0 0 370 132.0\"><ellipse cx=\"90\" cy=\"66.0\" rx=\"80\" ry=\"56.0\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.6\"/><ellipse cx=\"90\" cy=\"66.0\" rx=\"56.0\" ry=\"36.8\" fill=\"none\" stroke=\"#c9b98a\" stroke-width=\"2\"/><ellipse cx=\"280\" cy=\"66.0\" rx=\"80\" ry=\"56.0\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.6\"/><ellipse cx=\"280\" cy=\"66.0\" rx=\"56.0\" ry=\"36.8\" fill=\"none\" stroke=\"#c9b98a\" stroke-width=\"2\"/></svg></svg>",
+   "work": "<p class=\"frame\">There are <span class=\"box\"></span> in each group.</p><p class=\"frame\"><span class=\"pick\">grouping</span> <span class=\"pick\">sharing</span></p>",
+   "teacher": {
+    "introduce": "In this problem we share 10 into 2 groups.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

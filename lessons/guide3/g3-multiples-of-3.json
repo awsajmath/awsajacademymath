@@ -9,7 +9,7 @@
   {"n": 7, "say": "I point to each group and count in 3s.", "ask": "How many in 4 groups of 3?", "look_for": {"right": "12: 4 × 3 = 12", "mistake": "Counts every dot in 1s and loses count."}},
   {"n": 8, "say": "I partition 19 into 10 and 9, then add 30 + 27.", "ask": "What is 19 × 3?", "look_for": {"right": "57", "mistake": "Writes 30 + 9 = 39: forgets to multiply the 9 by 3."}},
   {"n": 9, "say": "Let's jump in 3s along the number line.", "ask": "What comes after 12?", "look_for": {"right": "15, 21, 24", "mistake": "Writes 13 or 14: counts in 1s."}},
-  {"n": 10, "say": "Let's hop 3 squares each time on the grid.", "ask": "Is 13 a multiple of 3?", "look_for": {"right": "3, 6, 9, 12, 15, 18, 21, 24, 27, 30", "mistake": "Colors 13 or 16: picks numbers that end in 3 or 6."}},
+  {"n": 10, "say": "Let's jump 3 squares each time on the grid.", "ask": "Is 13 a multiple of 3?", "look_for": {"right": "3, 6, 9, 12, 15, 18, 21, 24, 27, 30", "mistake": "Colors 13 or 16: picks numbers that end in 3 or 6."}},
   {"n": 11, "say": "Eva multiplies her number by 3 and gets 33.", "ask": "How many groups of 3 make 33?", "look_for": {"right": "11: 33 ÷ 3 = 11", "mistake": "Writes 30: takes away 3 instead of dividing."}},
   {"n": 12, "say": "Hamad gets QR 3 each week for 5 weeks.", "ask": "How much money in all?", "look_for": {"right": "5 × 3 = 15, so QR 15.", "mistake": "Writes QR 8: adds 5 + 3."}},
   {"n": 13, "say": "In this problem we find 7 × 3.", "ask": "What is 7 × 3?", "look_for": {"right": "21", "mistake": "Writes 10 (7 + 3)."}},

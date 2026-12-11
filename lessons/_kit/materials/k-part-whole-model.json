@@ -1,0 +1,127 @@
+{
+ "slug": "k-part-whole-model",
+ "title": "Part-whole model",
+ "grade": "K",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "part_whole_mat",
+  "objects",
+  "tiles"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 9 counters in the whole circle of a paper part-whole mat.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "We Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 11)",
+    "... 11 more"
+   ]
+  },
+  {
+   "id": "part_whole_mat",
+   "item": "Part-whole mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 7 counters in the whole circle of a paper part-whole mat.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 7)",
+    "We Do (slide 8)",
+    "We Do (slide 10)",
+    "You Do (slide 11)",
+    "You Do (slide 12)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "... 5 more"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "5 objects per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "Put 5 toy animals in the whole circle of a paper part-whole mat.",
+   "sources": [
+    "I Do (slide 7)"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Hold a square, a triangle and a circle tile.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/k-part-whole-model/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/k-part-whole-model/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/k-part-whole-model/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  },
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  },
+  {
+   "id": "dots",
+   "name": "Dot paper / dot cards"
+  }
+ ],
+ "support_line": "Counters on the tables. Students can put real counters in the printed circles before they draw or write.",
+ "problems_scanned": 29
+}

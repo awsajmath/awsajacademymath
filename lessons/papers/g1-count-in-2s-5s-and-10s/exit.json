@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count in 2s, 5s and 10s",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Count_in_2s_5s_and_10s-exit-1",
+   "n": 1,
+   "prompt": "Count in 5s. Fill in the missing numbers.",
+   "kind": "text",
+   "answer_line": "60, 65, 70, ___ , ___ , 85",
+   "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\"",
+   "ccss": "1.NBT.A.1, 2.NBT.A.2",
+   "source_lesson": {
+    "title": "Count in 2s, 5s and 10s",
+    "url": "lessons/g1-count-in-2s-5s-and-10s/",
+    "problem": "Exit 1"
+   },
+   "answer": "75, 80",
+   "answer_full": "75, 80",
+   "work": "<p class=\"frame\">60, 65, 70, <span class=\"box sm\"></span>, <span class=\"box sm\"></span>, 85</p>",
+   "teacher": {
+    "introduce": "In this problem we count in 5s from 60.",
+    "say": "“Read it yourself. Add 5 each time.”",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting.",
+    "if_stuck": "Reteach the prerequisite: count in 5s with hands. Hold up a hand for each 5: 5, 10, 15."
+   }
+  },
+  {
+   "id": "G1_Count_in_2s_5s_and_10s-exit-2",
+   "n": 2,
+   "prompt": "Count back in 10s from 82.",
+   "kind": "text",
+   "answer_line": "82, ___ , ___ , ___",
+   "read_aloud": "Say: \"Count back in 10s from 82.\"",
+   "ccss": "1.NBT.A.1, 2.NBT.A.2",
+   "source_lesson": {
+    "title": "Count in 2s, 5s and 10s",
+    "url": "lessons/g1-count-in-2s-5s-and-10s/",
+    "problem": "Exit 2"
+   },
+   "answer": "72, 62, 52",
+   "answer_full": "72, 62, 52",
+   "work": "<p class=\"frame\">82, <span class=\"box sm\"></span>, <span class=\"box sm\"></span>, <span class=\"box sm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we count back in 10s from 82.",
+    "say": "“Read it yourself. Take away 10 each time.”",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting.",
+    "if_stuck": "Reteach the prerequisite: 10 less on a hundred square: up 1 row."
+   }
+  }
+ ]
+}

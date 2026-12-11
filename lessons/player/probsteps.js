@@ -428,6 +428,8 @@
     // rounding: mockup D on every rounding problem, whatever its source's own steps say (M14)
     { const rm = roundModel(src); if (rm) return rm; }
     // scripted: a number sequence from its first number; base-ten pieces counted one by one (Tim, 5 Dec, night)
+    // 2D and 3D shapes: count the problem's own shape's edges, faces, vertices, sides or corners one per Next (M10; shapes3d.js)
+    if (!src.example && window.AwsajShapes) { const shm = window.AwsajShapes.model(src); if (shm) return shm; }
     if (!src.example) { const keys = src.keys || [];
       const sq = seqOf(src, P, keys); if (sq) return sq;
       const bt = b10Of(src, P, A, keys); if (bt) return bt;
@@ -2120,6 +2122,7 @@
     if (v === 'cmp') return drawCmp(p, st);
     if (v === 'amount') return drawAmount(p, st);
     if (v === 'choice') return drawChoice(p, st);
+    if (v === 'shape' && window.AwsajShapes) return window.AwsajShapes.draw(p, st, { C, tag });
     if (v === 'b10' || v === 'b10pic') return drawB10(p, st);
     if (v === 'eq') return drawEq(p, st);
     return drawChips(p, st);
@@ -2475,6 +2478,7 @@
     const m = data.model || {}, src = data.src, A = String(src.answer || '').trim();
     const p = m.kind === 'parts' ? m.parts[m.parts.length - 1] || {} : m, v = p.vis || m.kind;
     const W = x => 'Why? Point to ' + x + '.';
+    if (m.why) return m.why;
     if (m.kind === 'column' && m.atoms) {
       const cv = m.views.find(x => x.c && x.c.length), ev = m.views.find(x => x.ex && x.ex.length), j = cv ? cv.c[0] : ev ? ev.ex[0] : 0;
       const up = ['ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand'][j] || 'ten';
@@ -3154,11 +3158,13 @@
   /* ---------------------------------------------------------------- start */
   // the shared clock drawing (lessons/_kit/clock.js), for the clock steps
   if (!window.AwsajClock && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + '../_kit/clock.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
+  // the shape library (shapes3d.js): the shape counting Steps
+  if (!window.AwsajShapes && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + 'shapes3d.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
   let tries = 0;
   (function wait() {
     P = window.AwsajPlayer; PM = window.AwsajProbMenu;
     const R = window.AwsajRegen;
-    if (!(P && P.nav && P.slides && PM && PM.ready && ((R && R.ready) || !L.id)) && tries++ < 300) return setTimeout(wait, 50);
+    if (!(P && P.nav && P.slides && PM && PM.ready && ((R && R.ready) || !L.id) && (window.AwsajShapes || tries > 60)) && tries++ < 300) return setTimeout(wait, 50);
     if (!P || !P.nav || !P.slides || !PM) return;
     GP = L.guideProblems || {};
     const at = places(), R2 = window.AwsajRegen || { list: [] };

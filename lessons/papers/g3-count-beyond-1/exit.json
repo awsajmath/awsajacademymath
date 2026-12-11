@@ -34,12 +34,12 @@
    "answer": "1 and 1 eighth, 1 and 2 eighths, 1 and 3 eighths",
    "answer_full": "1 and 1 eighth, 1 and 2 eighths, 1 and 3 eighths",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 598 94\" width=\"598\" height=\"94\"><rect x=\"4\" y=\"4\" width=\"90\" height=\"84\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><line x1=\"36.8\" y1=\"46.0\" x2=\"61.2\" y2=\"46.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"49.0\" y=\"40.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">6</text><text x=\"49.0\" y=\"69.52\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">8</text><rect x=\"104\" y=\"4\" width=\"90\" height=\"84\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><line x1=\"136.8\" y1=\"46.0\" x2=\"161.2\" y2=\"46.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"149.0\" y=\"40.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">7</text><text x=\"149.0\" y=\"69.52\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">8</text><rect x=\"204\" y=\"4\" width=\"90\" height=\"84\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"249.0\" y=\"56.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><rect x=\"304\" y=\"4\" width=\"90\" height=\"84\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect x=\"404\" y=\"4\" width=\"90\" height=\"84\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect x=\"504\" y=\"4\" width=\"90\" height=\"84\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "Count on in eighths.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   },
-   "inline_answer": true
+   }
   },
   {
    "id": "G3_Count_beyond_1-exit-2",
@@ -57,12 +57,12 @@
    "answer": "2, 2 and 3 sevenths",
    "answer_full": "2, 2 and 3 sevenths",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 422 94\" width=\"422\" height=\"94\"><rect x=\"4\" y=\"4\" width=\"96\" height=\"84\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"32.0\" y=\"56.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"52.239999999999995\" y1=\"46.0\" x2=\"76.64\" y2=\"46.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"64.44\" y=\"40.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"64.44\" y=\"69.52\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">7</text><rect x=\"110\" y=\"4\" width=\"96\" height=\"84\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"138.0\" y=\"56.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"158.24\" y1=\"46.0\" x2=\"182.64\" y2=\"46.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"170.44\" y=\"40.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"170.44\" y=\"69.52\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">7</text><rect x=\"216\" y=\"4\" width=\"96\" height=\"84\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect x=\"322\" y=\"4\" width=\"96\" height=\"84\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "Count on in 3 sevenths.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   },
-   "inline_answer": true
+   }
   }
  ]
 }

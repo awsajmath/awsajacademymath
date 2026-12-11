@@ -18,9 +18,10 @@
   {"n": 16, "say": "450 pens, sold 128 and 135.", "ask": "What do you do first?", "look_for": {"right": "128 + 135 = 263. 450 − 263 = 187 pens.", "mistake": "Writes 322 (one day only)."}},
   {"n": 17, "say": "Let's check your answers.", "ask": "What do you do first?", "look_for": {"right": "1: 377 cars · 2: 126 seats · 3: 128 + 135 = 263. 450 − 263 = 187 pens.", "mistake": "Subtracting."}},
   {"n": 18, "say": "Do the exit ticket on your own.", "ask": "Do we add or subtract to find the children?", "look_for": {"right": "1: 663 books · 2: 375 children", "mistake": "Writes 1,145 for 2: adds 760 + 385."}},
-  {"n": 19, "say": "690 seats, 250 full.", "ask": "What do you do first?", "look_for": {"right": "440 seats", "mistake": "Writes 940 (adds)."}},
-  {"n": 20, "say": "Work on your own, then check with a partner.", "ask": "How many more?", "look_for": {"right": "220 more", "mistake": "Writes 900."}},
-  {"n": 21, "say": "Line up the digits and subtract in columns.", "ask": "What is 837 − 659?", "look_for": {"right": "178", "mistake": "Writes 222: takes the smaller digit from the bigger."}},
-  {"n": 22, "say": "Khalid has 147 more than Ali's 386.", "ask": "What is 386 + 147?", "look_for": {"right": "533 marbles", "mistake": "Writes 239: subtracts instead of adds."}},
-  {"n": 23, "say": "Huda says 703 − 348 = 455; round to check.", "ask": "What is 700 − 350?", "look_for": {"right": "About 350, so 455 does not make sense; 703 − 348 = 355.", "mistake": "Says it makes sense: does not estimate first."}}
+  {"n": 19, "say": "Work on your own, then check with a partner.", "ask": "What do you do first?", "look_for": {"right": "400 + 300 = 700. 609 does not make sense. 412 + 297 = 709.", "mistake": "Subtracting."}},
+  {"n": 20, "say": "690 seats, 250 full.", "ask": "What do you do first?", "look_for": {"right": "440 seats", "mistake": "Writes 940 (adds)."}},
+  {"n": 21, "say": "Work on your own, then check with a partner.", "ask": "How many more?", "look_for": {"right": "220 more", "mistake": "Writes 900."}},
+  {"n": 22, "say": "Line up the digits and subtract in columns.", "ask": "What is 837 − 659?", "look_for": {"right": "178", "mistake": "Writes 222: takes the smaller digit from the bigger."}},
+  {"n": 23, "say": "Khalid has 147 more than Ali's 386.", "ask": "What is 386 + 147?", "look_for": {"right": "533 marbles", "mistake": "Writes 239: subtracts instead of adds."}},
+  {"n": 24, "say": "Huda says 703 − 348 = 455; round to check.", "ask": "What is 700 − 350?", "look_for": {"right": "About 350, so 455 does not make sense; 703 − 348 = 355.", "mistake": "Says it makes sense: does not estimate first."}}
  ]}
