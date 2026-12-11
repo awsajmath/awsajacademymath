@@ -28,7 +28,8 @@
    "sources": [
     "We Do (slide 12)",
     "Exit 1",
-    "You Do (slide 19)"
+    "You Do (slide 24)",
+    "You Do (slide 26)"
    ]
   },
   {
@@ -66,7 +67,7 @@
     "We Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "... 5 more"
+    "... 7 more"
    ]
   },
   {
@@ -83,8 +84,9 @@
    "sources": [
     "I Do (slide 7)",
     "We Do (slide 9)",
+    "You Do (slide 13)",
     "1 · ★",
-    "You Do (slide 18)",
+    "You Do (slide 23)",
     "Support line (Student sheet note)"
    ]
   },
@@ -117,11 +119,13 @@
    "sources": [
     "I Do (slide 7)",
     "We Do (slide 9)",
+    "You Do (slide 13)",
+    "You Do (slide 16)",
     "1 · ★",
-    "3 · ★",
-    "5 · ★★★",
-    "You Do (slide 18)",
-    "Support line (Student sheet note)"
+    "4 · ★★★",
+    "You Do (slide 20)",
+    "You Do (slide 23)",
+    "... 1 more"
    ]
   },
   {
@@ -187,5 +191,5 @@
   }
  ],
  "support_line": "Paper shapes (square, rectangle, rhombus, parallelogram, trapezoid, kite), a paper corner to test right angles, a ruler.",
- "problems_scanned": 36
+ "problems_scanned": 37
 }

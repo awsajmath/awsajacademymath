@@ -51,7 +51,8 @@
     "I Do (slide 9)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "5 · ★★★",
+    "You Do (slide 16)",
+    "3 · ★★★",
     "Exit 1",
     "Support line (Student sheet note)"
    ]
@@ -87,9 +88,9 @@
     "Check 5",
     "I Do (slide 7)",
     "I Do (slide 8)",
-    "3 · ★",
-    "You Do (slide 17)",
-    "You Do (slide 18)",
+    "You Do (slide 20)",
+    "You Do (slide 21)",
+    "You Do (slide 22)",
     "Support line (Student sheet note)"
    ]
   },
@@ -137,9 +138,10 @@
    "example": "Take 24 square tiles.",
    "sources": [
     "Check 6",
+    "You Do (slide 14)",
     "1 · ★",
-    "2 · ★",
-    "You Do (slide 19)"
+    "You Do (slide 19)",
+    "You Do (slide 23)"
    ]
   },
   {
@@ -219,5 +221,5 @@
   }
  ],
  "support_line": "Play QR notes and coins, squared paper, cubes, a data table, a multiplication chart.",
- "problems_scanned": 36
+ "problems_scanned": 34
 }

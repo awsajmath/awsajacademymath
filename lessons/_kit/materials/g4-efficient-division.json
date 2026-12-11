@@ -6,10 +6,10 @@
  "manipulatives": [
   "counters",
   "base10_flats",
-  "mult_chart",
-  "pv_counters",
   "base10_rods",
   "base10_units",
+  "mult_chart",
+  "pv_counters",
   "coins_notes"
  ],
  "materials": [
@@ -23,17 +23,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "168 counters (base 10): halve: 84; halve: 42; halve: 21.",
+   "example": "Share 56 counters into 8 groups.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
     "Check 6",
     "I Do (slide 7)",
     "I Do (slide 8)",
-    "I Do (slide 9)",
     "We Do (slide 10)",
-    "We Do (slide 11)",
-    "... 13 more"
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 6 more"
    ]
   },
   {
@@ -48,7 +48,59 @@
    "used_in": "lesson",
    "example": "12 hundred flats shared into 4 groups: 3 flats each.",
    "sources": [
-    "Exit 2"
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 17)",
+    "4 · ★★",
+    "Exit 1",
+    "Exit 2",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Base 10 for 396 (3 flats, 9 rods, 6 cubes): share into 2 equal groups: 198 in each.",
+   "sources": [
+    "Warm-up 3",
+    "Check 5",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 17)",
+    "4 · ★★",
+    "Exit 1",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 508 and 580 with base 10: same flats, compare the rods.",
+   "sources": [
+    "Warm-up 3",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 17)",
+    "4 · ★★",
+    "Exit 1",
+    "You Do (slide 21)"
    ]
   },
   {
@@ -61,8 +113,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Dot arrays, counters, multiplication chart.",
+   "example": "Check Tiny with a multiplication chart: 28 groups of 6 is only 168.",
    "sources": [
+    "I Do (slide 9)",
     "Support line (Student sheet note)"
    ]
   },
@@ -79,37 +132,6 @@
    "example": "Place value counters for 852: share each column into 4 rows.",
    "sources": [
     "Check 7"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 508 and 580 with base 10: same flats, compare the rods.",
-   "sources": [
-    "Warm-up 3",
-    "Check 5"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 508 and 580 with base 10: same flats, compare the rods.",
-   "sources": [
-    "Warm-up 3"
    ]
   },
   {

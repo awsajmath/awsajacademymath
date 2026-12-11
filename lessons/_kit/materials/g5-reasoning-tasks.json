@@ -31,9 +31,11 @@
     "Check 6",
     "I Do (slide 7)",
     "We Do (slide 12)",
+    "You Do (slide 14)",
+    "You Do (slide 17)",
     "1 · ★",
-    "7 · ★★★",
-    "Exit 1"
+    "4 · ★★★",
+    "... 1 more"
    ]
   },
   {
@@ -51,7 +53,7 @@
     "Check 7",
     "I Do (slide 8)",
     "We Do (slide 10)",
-    "3 · ★"
+    "You Do (slide 20)"
    ]
   },
   {
@@ -68,8 +70,8 @@
    "sources": [
     "Check 5",
     "I Do (slide 9)",
-    "5 · ★★",
-    "6 · ★★",
+    "You Do (slide 21)",
+    "You Do (slide 22)",
     "Support line (Student sheet note)"
    ]
   },
@@ -117,7 +119,7 @@
    "example": "Shade 1 half of a fraction bar, 50 squares of a hundred square, and 5 squares.",
    "sources": [
     "I Do (slide 9)",
-    "You Do (slide 17)",
+    "You Do (slide 23)",
     "Support line (Student sheet note)"
    ]
   },
@@ -198,5 +200,5 @@
   }
  ],
  "support_line": "Counters, place value charts, fraction bars, a hundred square.",
- "problems_scanned": 38
+ "problems_scanned": 35
 }

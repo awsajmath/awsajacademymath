@@ -34,9 +34,9 @@
     "I Do (slide 8)",
     "We Do (slide 9)",
     "We Do (slide 11)",
-    "1 · ★",
-    "3 · ★★★",
-    "... 4 more"
+    "You Do (slide 13)",
+    "You Do (slide 15)",
+    "... 5 more"
    ]
   },
   {
@@ -52,7 +52,7 @@
    "example": "Lay 6 cubes in a row for a long side, 2 cubes for a short side.",
    "sources": [
     "Warm-up 3",
-    "You Do (slide 16)"
+    "You Do (slide 19)"
    ]
   },
   {
@@ -87,11 +87,11 @@
     "I Do (slide 8)",
     "We Do (slide 9)",
     "We Do (slide 11)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
     "1 · ★",
-    "2 · ★★",
-    "3 · ★★★",
-    "Exit 1",
-    "... 6 more"
+    "... 8 more"
    ]
   },
   {
@@ -109,8 +109,8 @@
     "Check 5",
     "Check 7",
     "We Do (slide 12)",
-    "You Do (slide 19)",
-    "You Do (slide 21)"
+    "You Do (slide 18)",
+    "You Do (slide 23)"
    ]
   },
   {
@@ -222,5 +222,5 @@
   }
  ],
  "support_line": "Rulers, geoboards and elastic bands, shape tiles to trace.",
- "problems_scanned": 35
+ "problems_scanned": 34
 }

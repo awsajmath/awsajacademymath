@@ -29,8 +29,8 @@
    "example": "Show 680 and 410 with place value counters.",
    "sources": [
     "We Do (slide 12)",
-    "You Do (slide 17)",
-    "You Do (slide 20)"
+    "You Do (slide 21)",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -47,7 +47,8 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
-    "5 · ★★★"
+    "You Do (slide 17)",
+    "4 · ★★★"
    ]
   },
   {
@@ -67,6 +68,7 @@
     "Check 7",
     "I Do (slide 7)",
     "We Do (slide 10)",
+    "You Do (slide 14)",
     "1 · ★",
     "Exit 1"
    ]
@@ -88,6 +90,7 @@
     "Check 7",
     "I Do (slide 7)",
     "We Do (slide 10)",
+    "You Do (slide 14)",
     "1 · ★",
     "Exit 1"
    ]
@@ -152,8 +155,10 @@
    "used_in": "lesson",
    "example": "Pay QR 50 + QR 80 in play notes: QR 130.",
    "sources": [
+    "You Do (slide 15)",
+    "You Do (slide 16)",
     "2 · ★",
-    "4 · ★★"
+    "3 · ★★"
    ]
   },
   {
@@ -166,9 +171,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Draw a 30 by 60 rectangle on grid paper: 1,800.",
+   "example": "Draw an array of 5 rows of 36 on squared paper.",
    "sources": [
-    "You Do (slide 19)"
+    "I Do (slide 9)",
+    "We Do (slide 13)",
+    "You Do (slide 23)"
    ]
   },
   {
@@ -218,5 +225,5 @@
   }
  ],
  "support_line": "Strategy card, number line, hundred square.",
- "problems_scanned": 36
+ "problems_scanned": 35
 }

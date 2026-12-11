@@ -27,10 +27,11 @@
     "Check 7",
     "I Do (slide 7)",
     "We Do (slide 9)",
+    "You Do (slide 13)",
     "1 · ★",
-    "2 · ★",
-    "3 · ★",
-    "Exit 1"
+    "Exit 1",
+    "You Do (slide 18)",
+    "You Do (slide 19)"
    ]
   },
   {
@@ -53,7 +54,7 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 11 more"
+    "... 14 more"
    ]
   },
   {
@@ -86,11 +87,12 @@
     "Check 7",
     "I Do (slide 7)",
     "We Do (slide 9)",
+    "You Do (slide 13)",
     "1 · ★",
-    "2 · ★",
-    "3 · ★",
     "Exit 1",
-    "Support line (Student sheet note)"
+    "You Do (slide 18)",
+    "You Do (slide 19)",
+    "... 1 more"
    ]
   },
   {
@@ -160,5 +162,5 @@
   }
  ],
  "support_line": "Hundred squares, a place value chart (ones, tenths, hundredths), a multiplication chart, the table on the board.",
- "problems_scanned": 36
+ "problems_scanned": 33
 }
