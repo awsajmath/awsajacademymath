@@ -36,7 +36,7 @@ SWAP_TO = {'swap': 'exchange', 'swaps': 'exchanges', 'swapped': 'exchanged', 'sw
            'regroup': 'exchange', 'regroups': 'exchanges', 'regrouped': 'exchanged', 'regrouping': 'exchanging'}
 
 QUARTER = re.compile(r'(?<!\()\b(quarter|quarters)\b(?!\))', re.I)     # not the "(quarter)" this script adds
-Q_KEEP_AFTER = re.compile(r'^\W*(past|to|turns?|of an hour|hours?|circles?|inch|mile|full|turn|clockwise|anticlockwise|counter|'
+Q_KEEP_AFTER = re.compile(r'^[ \-]*(past|to|turns?|of an hour|hours?|circles?|inch|mile|full|turn|clockwise|anticlockwise|counter|'
                           r'right|left)\b', re.I)
 Q_MONEY = re.compile(r'¢|\bcents?\b|\bcoins?\b|\bdimes?\b|\bnickels?\b|\bpennies\b|\bdollars?\b|\$', re.I)
 
