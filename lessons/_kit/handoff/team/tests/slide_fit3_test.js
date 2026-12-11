@@ -21,7 +21,9 @@ const LESSONS = ['g3-represent-numbers-to-1000', 'g3-represent-numbers-to-10000'
   'g5-add-and-subtract-simple-fractions', 'g4-follow-a-given-rule-to-extend-a-number-pattern'];
 // named slides: the picture at least this share of the height (beside the words) or of the width (under them); on main
 // (5 Dec) Count the candies was 0.68 of the height under the words, the bags 0.83 of the width; the dice slide meets the rule
-const RULE = [['g3-represent-numbers-to-1000', 7, 0.76], ['g1-four-operations-with-mass', 9, 0.83], ['pk-compare-length', 7, 0.85]];
+// the bags: 0.655 since its Class echo strip shows from the start (11 Dec, a sentence with a blank); the bags sit beside
+// the words, words at full size (Ana, 11 Dec)
+const RULE = [['g3-represent-numbers-to-1000', 7, 0.76], ['g1-four-operations-with-mass', 9, 0.655], ['pk-compare-length', 7, 0.85]];
 
 async function open(b, slug, w, h) {
   const ctx = await b.newContext({ viewport: { width: w, height: h } }); const p = await ctx.newPage(); const errs = [];
