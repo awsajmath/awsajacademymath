@@ -273,7 +273,6 @@ body.fillg p.ans { min-width: 100%; box-sizing: border-box; }
 body.fillg .pwork > p.ans { min-width: 0; }
 /* a wrapped number sentence's last line in a warm-up box (fixed height): its glyph box (Andika's tall descent) hangs below the line; hold it in the unit */
 body.fillg .warmrow p.ans .u.wd.ns { padding-bottom: 0.1em; }
-p.ans .u.wd.ns { line-height: 2.1; }   /* a long equation that wraps keeps its two lines apart (Tim, 11 Dec) */
 body.fillg p.ans .u { white-space: nowrap; } body.fillg p.ans.tight { column-gap: 0.5em; } body.fillg p.ans.tight .u:not(.wd) { word-spacing: -0.12em; } body.fillg p.ans .u.wd { white-space: normal; max-width: 100%; } body.fillg p.ans .nw { white-space: nowrap; }
 body.fillg p.ans .box, body.fillg p.ans .box.sm { height: 1.35em; margin: 0 0.1em; vertical-align: middle; }
 body.fillg .cell > p.frame:not(.ans), body.fillg .cell > p.big:not(.ans), body.fillg .choices { text-align: center; }
