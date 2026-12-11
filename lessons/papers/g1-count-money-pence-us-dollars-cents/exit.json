@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count money - dirhams",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Count_money_pence-exit-1",
+   "n": 1,
+   "prompt": "How much money?",
+   "kind": "number",
+   "answer_line": "___ dh",
+   "read_aloud": "Say: \"How much money?\" Point to the picture.",
+   "ccss": "2.MD.C.8",
+   "source_lesson": {
+    "title": "Count money - dirhams",
+    "url": "lessons/g1-count-money-pence-us-dollars-cents/",
+    "problem": "Exit 1"
+   },
+   "answer": "51 dh",
+   "answer_full": "51 dh",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 329.0 221.2\" width=\"329.0\" height=\"221.2\"><circle cx=\"51.6\" cy=\"55.0\" r=\"47.6\" fill=\"#efefef\" stroke=\"#222\" stroke-width=\"2.5\" data-cell=\"0\"/><text x=\"51.6\" y=\"69.3\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">10 dh</text><circle cx=\"161.1\" cy=\"55.0\" r=\"45.9\" fill=\"#efefef\" stroke=\"#222\" stroke-width=\"2.5\" data-cell=\"0\"/><text x=\"161.1\" y=\"68.8\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">5 dh</text><circle cx=\"274.0\" cy=\"55.0\" r=\"51.0\" fill=\"#efefef\" stroke=\"#222\" stroke-width=\"2.5\" data-cell=\"0\"/><text x=\"274.0\" y=\"70.3\" font-family=\"Andika, sans-serif\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">25 dh</text><circle cx=\"46.5\" cy=\"169.6\" r=\"42.5\" fill=\"#efefef\" stroke=\"#222\" stroke-width=\"2.5\" data-cell=\"0\"/><text x=\"46.5\" y=\"182.3\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">1 dh</text><circle cx=\"152.6\" cy=\"169.6\" r=\"47.6\" fill=\"#efefef\" stroke=\"#222\" stroke-width=\"2.5\" data-cell=\"0\"/><text x=\"152.6\" y=\"183.9\" font-family=\"Andika, sans-serif\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">10 dh</text></svg>",
+   "work": "<p class=\"big\"><span class=\"box sm\"></span> dh</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we count mixed coins.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G1_Count_money_pence-exit-2",
+   "n": 2,
+   "prompt": "Circle the coin worth more. Explain.",
+   "kind": "text",
+   "answer_line": "5 dh 25 dh\nI know because ___.",
+   "read_aloud": "Say: \"Circle the coin worth more. Explain.\" Point to the picture.",
+   "ccss": "2.MD.C.8",
+   "source_lesson": {
+    "title": "Count money - dirhams",
+    "url": "lessons/g1-count-money-pence-us-dollars-cents/",
+    "problem": "Exit 2"
+   },
+   "answer": "25 dh: its value is more, size does not matter.",
+   "answer_full": "25 dh: its value is more, size does not matter.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 217.8 110.0\" width=\"217.8\" height=\"110.0\"><circle cx=\"55.0\" cy=\"55.0\" r=\"51.0\" fill=\"#efefef\" stroke=\"#222\" stroke-width=\"2.5\" data-cell=\"0\"/><text x=\"55.0\" y=\"70.3\" font-family=\"Andika, sans-serif\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">25 dh</text><circle cx=\"167.9\" cy=\"55.0\" r=\"45.9\" fill=\"#efefef\" stroke=\"#222\" stroke-width=\"2.5\" data-cell=\"0\"/><text x=\"167.9\" y=\"68.8\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">5 dh</text></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">5 dh</span><span class=\"ch\">25 dh</span></p><p class=\"frame\">I know because ___.</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 2 coins.",
+    "ell": "Read the choices aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

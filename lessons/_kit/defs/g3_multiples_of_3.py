@@ -380,3 +380,8 @@ set_support_tools(L, {
 # Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
 from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402
 _clocks(L)
+
+# ---------- L3 word problems (Tim, 11 Dec): Read, Circle, Draw, Write, Solve; a Times as many bar for step 1 ----------
+import defs._wordprob as WP  # noqa: E402
+WP.rcdws(L, {}, {("youdo", 7): dict(steps=WP.two("g3", "7 cm and 3 times", "Times as many", "7 × 3 = 21", "Compare", "21 − 7 = 14", "Point to the gap."))})
+WP.put_pic(L["youdo"][7], WP.bar_svg("Times as many", 3, 7, "?", ("Omar", "Mariam")))

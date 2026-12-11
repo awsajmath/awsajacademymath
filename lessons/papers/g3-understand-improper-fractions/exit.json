@@ -58,12 +58,12 @@
    "answer": "5/5 and 7/4",
    "answer_full": "5/5 and 7/4",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 378 112\" width=\"378\" height=\"112\"><rect x=\"4\" y=\"4\" width=\"79.0\" height=\"104\" rx=\"12\" fill=\"#f4f8fc\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"27.700000000000003\" y1=\"56.0\" x2=\"59.3\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"43.5\" y=\"47.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"43.5\" y=\"91.28\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">5</text><rect x=\"101.0\" y=\"4\" width=\"79.0\" height=\"104\" rx=\"12\" fill=\"#f4f8fc\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"124.7\" y1=\"56.0\" x2=\"156.3\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"140.5\" y=\"47.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"140.5\" y=\"91.28\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">5</text><rect x=\"198.0\" y=\"4\" width=\"79.0\" height=\"104\" rx=\"12\" fill=\"#f4f8fc\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"221.7\" y1=\"56.0\" x2=\"253.3\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"237.5\" y=\"47.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">7</text><text x=\"237.5\" y=\"91.28\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">4</text><rect x=\"295.0\" y=\"4\" width=\"79.0\" height=\"104\" rx=\"12\" fill=\"#f4f8fc\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"318.7\" y1=\"56.0\" x2=\"350.3\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"334.5\" y=\"47.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"334.5\" y=\"91.28\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">9</text></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we find the improper fractions.",
     "ell": "Frame: “It is improper because ___.”",
     "tier2": "Forced choice per card."
-   },
-   "inline_answer": true
+   }
   }
  ]
 }
