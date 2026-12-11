@@ -92,7 +92,8 @@
       hi: [`.pv-col[data-col="${p}"]`, `[data-dg="${p}"] rect`], run: S => { S.rev['d' + p] = true; dimLead.forEach(q => { S.rev['d' + q] = true; }); } }));
     steps.push({ say: `${use.map(p => `${c(p)} ${nm(p, c(p))}`).join(', ')}.<br>The number is ${SP('a', txt)}.`, run: S => { cols.forEach(p => { S.rev['d' + p] = true; }); S.rev.n = true; S.dmA = 'n'; } });
     if (steps.length < 2 || steps.length > 6) return null;
-    const giv = cols.filter(p => c(p)).map(p => `${E.g(c(p))}<span class="eq-w">${nm(p, c(p))}</span>`).join('<span class="eq-w">and</span>');
+    const gl = cols.filter(p => c(p)).map(p => `<span class="eq-pv">${E.g(c(p))}<span class="eq-w">${nm(p, c(p))}</span></span>`);
+    const giv = gl.length > 2 ? gl.join('') : gl.join('<span class="eq-w">and</span>');
     return { eq: done => `${giv}${eqOp}${E.a(txt, done)}`, steps };
   }
   const def = {

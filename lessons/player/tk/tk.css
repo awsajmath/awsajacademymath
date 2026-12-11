@@ -643,3 +643,6 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 /* place value chart Show me (redesign 3): the digits written under the places are the answer, so blue */
 .wyt.wy-dmon .pv-dig:not(.q) rect.pv-card { stroke: var(--dm-blue, #1857b8); stroke-width: 4; }
 .wyt.wy-dmon .pv-dig:not(.q) text { fill: var(--dm-blue, #1857b8); font-weight: 900; }
+/* a long words-and-numbers equation (2 ones 3 tenths 5 hundredths = ?) wraps instead of running off the window */
+.wy-eqn:has(.eq-pv) { flex-wrap: wrap; row-gap: 6px; flex-shrink: 1; font-size: calc(30px * var(--z, 1)); }
+.eq-pv { display: inline-flex; align-items: center; white-space: nowrap; }
