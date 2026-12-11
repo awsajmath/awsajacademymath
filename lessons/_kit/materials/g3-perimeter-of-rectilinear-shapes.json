@@ -1,0 +1,188 @@
+{
+ "slug": "g3-perimeter-of-rectilinear-shapes",
+ "title": "Perimeter of rectilinear shapes",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "straws",
+  "string",
+  "geoboard",
+  "grid_paper",
+  "cubes",
+  "number_line",
+  "tiles"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 28 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "Check 6",
+    "Exit 2",
+    "You Do (slide 20)"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Cut 6 straws: 4, 2, 2, 3, 2 and 5 cm.",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "2 · ★★",
+    "... 5 more"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay a string around the edge.",
+   "sources": [
+    "I Do (slide 7)",
+    "We Do (slide 10)",
+    "You Do (slide 14)",
+    "1 · ★"
+   ]
+  },
+  {
+   "id": "geoboard",
+   "item": "Geoboard and bands",
+   "amount": "1 board per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "dot paper",
+   "used_in": "lesson",
+   "example": "Make the shape on a geoboard or grid paper.",
+   "sources": [
+    "I Do (slide 7)",
+    "We Do (slide 10)",
+    "You Do (slide 14)",
+    "1 · ★"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make the shape on a geoboard or grid paper.",
+   "sources": [
+    "I Do (slide 7)",
+    "We Do (slide 10)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 8, 3 and 5 with cubes.",
+   "sources": [
+    "Check 7"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Walk a floor number line from 700 to 800.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Cover the rectangle with 10 square tiles.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-perimeter-of-rectilinear-shapes/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-perimeter-of-rectilinear-shapes/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "shapes2d",
+   "name": "2D shapes"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  }
+ ],
+ "support_line": "Grid paper, colored pencils to tick sides, shapes cut from card.",
+ "problems_scanned": 34
+}

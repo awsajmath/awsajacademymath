@@ -1,0 +1,178 @@
+{
+ "slug": "k-subtraction-take-away-cross-out-how-many-left",
+ "title": "Subtraction - take away cross out (How many left )",
+ "grade": "K",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "plates",
+  "objects",
+  "straws",
+  "ten_frames",
+  "tiles"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "First: put out 10 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "... 11 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build a train of 5 cubes.",
+   "sources": [
+    "You Do (slide 15)",
+    "3 · ★★"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Then: move 3 into a cup.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 10 more"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "First: put out 7 toy cars.",
+   "sources": [
+    "I Do (slide 7)",
+    "We Do (slide 10)"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Lay out 7 bundles of 10 straws.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 8, 13 and 20 with ten frames.",
+   "sources": [
+    "Warm-up 3",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Hold a square, a circle and a triangle tile.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/k-subtraction-take-away-cross-out-how-many-left/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/k-subtraction-take-away-cross-out-how-many-left/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/k-subtraction-take-away-cross-out-how-many-left/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  },
+  {
+   "id": "objects",
+   "name": "Picture counters"
+  },
+  {
+   "id": "partwhole",
+   "name": "Part-whole model (number bond)"
+  }
+ ],
+ "support_line": "Counters, ten frames and a cup to hide the ones taken away.",
+ "problems_scanned": 33
+}

@@ -1,0 +1,173 @@
+{
+ "slug": "k-doubles",
+ "title": "Doubles",
+ "grade": "K",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "ten_frames",
+  "plates",
+  "dice",
+  "dot_cards",
+  "straws"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fill a ten frame with 10 counters.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "I Do (slide 7)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "... 12 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build a tower of 9 cubes and a tower of 6.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "I Do (slide 8)"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 5 counters on the top row of a ten frame.",
+   "sources": [
+    "I Do (slide 7)",
+    "You Do (slide 20)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "2 plates per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Hold 2 empty cups.",
+   "sources": [
+    "You Do (slide 16)",
+    "4 · ★★"
+   ]
+  },
+  {
+   "id": "dice",
+   "item": "Dice",
+   "amount": "4 per group of 3 or 4 (16 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 4,
+   "class_total": 16,
+   "type": "real",
+   "print_instead": "printed spinner with a pencil and paper clip",
+   "used_in": "lesson",
+   "example": "Counters, ten frames and dice on the tables.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "dot_cards",
+   "item": "Dot cards or dominoes",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put counters on each domino.",
+   "sources": [
+    "You Do (slide 14)",
+    "2 · ★★"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Make 7 bundles of 10 straws and 9 ones.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/k-doubles/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/k-doubles/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/k-doubles/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "dotcards",
+   "name": "Dot cards"
+  },
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "dice",
+   "name": "Dice"
+  }
+ ],
+ "support_line": "Counters, ten frames and dice on the tables.",
+ "problems_scanned": 33
+}

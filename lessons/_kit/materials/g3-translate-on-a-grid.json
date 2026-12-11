@@ -1,0 +1,130 @@
+{
+ "slug": "g3-translate-on-a-grid",
+ "title": "Translate on a grid",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "grid_paper",
+  "straws",
+  "plates",
+  "coins_notes"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 72 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "... 11 more"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut out the shape from grid paper.",
+   "sources": [
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "You Do (slide 21)",
+    "You Do (slide 23)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Lay all 4 straws in a line and measure: 16 cm.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "8 plates per student (88 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 8,
+   "class_total": 88,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Share them into 8 cups.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Add a 50 dh coin.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-translate-on-a-grid/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-translate-on-a-grid/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "coordgrid",
+   "name": "Coordinate grid"
+  },
+  {
+   "id": "gridmap",
+   "name": "Grid map moves"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "Grid paper, counters, tracing paper, the grid map tool, red and green pens for the across and up moves.",
+ "problems_scanned": 35
+}

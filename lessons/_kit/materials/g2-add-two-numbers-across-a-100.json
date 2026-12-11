@@ -1,0 +1,211 @@
+{
+ "slug": "g2-add-two-numbers-across-a-100",
+ "title": "Add two numbers (across a 100)",
+ "grade": "G2",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "counters",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "cubes",
+  "straws",
+  "pv_chart",
+  "coins_notes"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Base 10, place value counters and a place value chart on the tables.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 371 and 263 with counters.",
+   "sources": [
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 17)",
+    "4 · ★★★",
+    "You Do (slide 26)",
+    "You Do (slide 27)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "3 flats per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 257 and 161. 11 tens: exchange for 1 flat.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 7)",
+    "We Do (slide 13)",
+    "You Do (slide 25)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "15 rods per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 13 rods on a place value chart.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "Check 6",
+    "I Do (slide 7)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put out 9 rods and 4 rods.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "I Do (slide 7)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 6 towers of 5 cubes.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Make a triangle with 3 straws.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 13 rods on a place value chart.",
+   "sources": [
+    "Check 6",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Use play coins: 25, 10, 5.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g2-add-two-numbers-across-a-100/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g2-add-two-numbers-across-a-100/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g2-add-two-numbers-across-a-100/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "pv100",
+   "name": "Place value counter 100"
+  },
+  {
+   "id": "pv10",
+   "name": "Place value counter 10"
+  },
+  {
+   "id": "pv1",
+   "name": "Place value counter 1"
+  },
+  {
+   "id": "flat",
+   "name": "Hundred flat (base-10)"
+  }
+ ],
+ "support_line": "Base 10, place value counters and a place value chart on the tables.",
+ "problems_scanned": 38
+}
