@@ -28,7 +28,13 @@ module.exports = {
       return { answer: [String(ans)], score: [[3, 5, 10, 20].findIndex((x) => whole <= x), cross ? 1 : 0] };
     },
     addsub_bond(p, H) {
-      const m = /^([\d,]+|\[\]) \+ ([\d,]+|\[\]) = ([\d,]+)$/.exec(p.frame), w = n(m[3]), known = m[1] === '[]' ? n(m[2]) : n(m[1]);
+      // the forms: 6 + [] = 8, [] + 6 = 8; the whole first 8 = 6 + [] (addsub_bondwf); 6 and [] make 8. (addsub_bondmake)
+      let m = /^([\d,]+|\[\]) \+ ([\d,]+|\[\]) = ([\d,]+)$/.exec(p.frame);
+      if (!m && (m = /^([\d,]+) = ([\d,]+|\[\]) \+ ([\d,]+|\[\])$/.exec(p.frame))) m = [m[0], m[2], m[3], m[1]];
+      if (!m && (m = /^([\d,]+) and \[\] make ([\d,]+)\.$/.exec(p.frame))) m = [m[0], m[1], '[]', m[2]];
+      H.ok(p.type !== 'addsub_bondwf' || /^[\d,]+ = /.test(p.frame), 'addsub_bondwf: the whole is first');
+      H.ok(p.type !== 'addsub_bondmake' || / make /.test(p.frame), 'addsub_bondmake: the words "and [] make"');
+      const w = n(m[3]), known = m[1] === '[]' ? n(m[2]) : n(m[1]);
       const tx = (name) => texts(H.part(p.picture, name))[0];
       H.ok(tx('whole') === H.fmt(w), 'addsub_bond: the whole circle shows the whole');
       H.ok(tx('part1') === (m[1] === '[]' ? '?' : m[1]) && tx('part2') === (m[2] === '[]' ? '?' : m[2]), 'addsub_bond: the parts match the number sentence');
@@ -36,6 +42,15 @@ module.exports = {
       return { answer: [H.fmt(w - known)], score: [bucket, w === 100 && known % 10 ? 1 : 0] };
     },
     addsub_numberline(p, H) {
+      const st = /^Start at ([\d,]+)\. Count (on|back) (\d+)\. Where do you end\?$/.exec(p.prompt);
+      if (st) {
+        // addsub_counton, addsub_countback: the words only, no picture
+        const a = n(st[1]), b = +st[3], at = st[2] === 'on' ? a + b : a - b;
+        H.ok(p.frame === 'I end at [].' && !p.picture, 'addsub_counton/back: the lesson form, no picture');
+        H.ok(p.type === 'addsub_numberline' || (p.type === 'addsub_counton') === (st[2] === 'on'), 'addsub_counton/back: on adds, back takes away');
+        const lo = Math.min(a, at), hi = Math.max(a, at), cross = Math.floor(lo / 10) !== Math.floor(hi / 10) && hi % 10 !== 0;
+        return { answer: [H.fmt(at)], score: [hi <= 10 ? 0 : hi <= 20 ? 1 : hi <= 99 ? 2 : hi <= 999 ? 3 : 4, cross ? 1 : 0] };
+      }
       const m = /^([\d,]+) (\+|−) (\d+) = \[\]$/.exec(p.frame), a = n(m[1]), op = m[2], b = +m[3];
       const svg = p.picture;
       const labels = [...svg.matchAll(/<text x="([\d.]+)"[^>]*>([\d,]+)<\/text>/g)].map((x) => ({ x: +x[1], v: n(x[2]) }));
@@ -119,8 +134,13 @@ module.exports = {
       return { answer: [String(nums.reduce((a, b) => a + b))], score: [d, nums.length, hard ? 1 : 0] };
     },
     addsub_double(p, H) {
-      const m = /^(\d+) \+ (\d+) = \[\]$/.exec(p.frame), a = +m[1];
+      // the forms: 4 + 4 = []; Double 4 is []. (addsub_doubleis); Double 4 is []. and 4 + 4 = [] (addsub_doubleis2)
+      const w = /^Double (\d+) is \[\]\.(?:\n(\d+) \+ (\d+) = \[\])?$/.exec(p.frame);
+      const m = w ? [w[0], w[1], w[2] || w[1]] : /^(\d+) \+ (\d+) = \[\]$/.exec(p.frame), a = +m[1];
+      if (w && w[2]) H.ok(+w[2] === a && +w[3] === a, 'addsub_doubleis2: the same number in both sentences');
       H.ok(+m[2] === a, 'addsub_double: both numbers the same');
+      H.ok(p.type === 'addsub_double' ? !w : p.type === 'addsub_doubleis' ? w && !w[2] : w && !!w[2], 'addsub_double: the lesson form');
+      if (w) return { answer: w[2] ? [String(2 * a), String(2 * a)] : [String(2 * a)], score: [[3, 6, 10, 20, 99].findIndex((x) => a <= x)] };
       if (p.picture) H.ok(H.countFill(H.part(p.picture, 'left'), RED) === a && H.countFill(H.part(p.picture, 'right'), YEL) === a, 'addsub_double: two equal groups drawn');
       return { answer: [String(2 * a)], score: [[3, 6, 10, 20, 99].findIndex((x) => a <= x)] };
     },
@@ -230,6 +250,61 @@ module.exports = {
       }
       H.ok(x > 0, 'addsub_balance: a positive missing number');
       return { answer: [H.fmt(x)], score: [nd(a), op === '+' ? 0 : 1] };
+    },
+    addsub_add(p, H) {
+      // a bare calculation (Find 38 + 5.) or "The difference between 7 and 4 is []." (addsub_diffis)
+      let m = /^([\d,]+) (\+|−) ([\d,]+) = \[\]$/.exec(p.frame), a, b, op;
+      if (m) {
+        a = n(m[1]); op = m[2]; b = n(m[3]);
+        H.ok(p.prompt === 'Find ' + m[1] + ' ' + op + ' ' + m[3] + '.' && !p.picture, 'addsub_add: the lesson form, one line');
+        H.ok(/^addsub_add/.test(p.type) ? op === '+' : op === MINUS, 'addsub_add/sub: the operation of the type');
+      } else {
+        m = /^The difference between ([\d,]+) and ([\d,]+) is \[\]\.$/.exec(p.frame);
+        H.ok(p.type === 'addsub_diffis' && p.prompt === 'Find the difference.', 'addsub_diffis: the lesson form');
+        a = Math.max(n(m[1]), n(m[2])); b = Math.min(n(m[1]), n(m[2])); op = MINUS;
+      }
+      const ans = calc(a, op, b), add = op === '+', top = add ? ans : a, other = add ? Math.min(a, b) : b;
+      H.ok(ans >= 0 && b > 0, 'addsub_add: a whole-number answer');
+      let rank;
+      if (top <= 5) rank = 0; else if (top <= 10) rank = 1;
+      else if (top <= 20) { rank = 2; H.ok(add ? a < 10 && b < 10 : a - b < 10, 'addsub_add: a fact within 20 crosses 10'); }
+      else if (other < 10) rank = 3 + ((add ? Math.max(a, b) % 10 + other >= 10 : a % 10 < b) ? 1 : 0);
+      else if (other % 10 === 0 || add && Math.max(a, b) % 10 === 0) rank = 5;
+      else if (Math.max(a, b) > 99) {
+        rank = 8;
+        const t1 = Math.floor(a / 10) % 10, t2 = Math.floor(b / 10) % 10;
+        H.ok(Math.min(a, b) <= 99 && (add ? a % 10 + b % 10 >= 10 && t1 + t2 + 1 < 10 : a % 10 < b % 10 && t1 - 1 >= t2), 'addsub_add: a 3-digit and a 2-digit number, one exchange in the ones');
+      } else rank = 6 + ((add ? a % 10 + b % 10 >= 10 : a % 10 < b % 10) ? 1 : 0);
+      const fam = p.type.replace(/^addsub_/, '');
+      if (/2x?$/.test(fam)) H.ok(rank >= 5, 'addsub_add2: two 2-digit numbers');
+      else if (fam !== 'diffis') H.ok(rank <= 4, 'addsub_add: a fact, or a 2-digit number and ones');
+      H.ok(Math.max(a, b, ans) <= 999, 'addsub_add: 3-digit numbers at most (bigger ones are column problems)');
+      return { answer: [H.fmt(ans)], score: [rank] };
+    },
+    addsub_whole(p, H) {
+      const tx = (name) => texts(H.part(p.picture, name))[0];
+      H.ok(tx('whole') === '?', 'addsub_whole: the whole circle shows ?');
+      const a = n(tx('part1')), b = n(tx('part2')), w = a + b;
+      if (p.type === 'addsub_wholefirst') H.ok(p.frame === '[] = ' + tx('part1') + ' + ' + tx('part2') && p.prompt === 'Put the whole first. Complete.', 'addsub_wholefirst: the whole first, the parts of the picture');
+      else if (p.type === 'addsub_wholeparts') H.ok(p.frame === 'The whole is [].' && p.prompt === 'The parts are ' + tx('part1') + ' and ' + tx('part2') + '. Write the whole.', 'addsub_wholeparts: the parts in the words match the picture');
+      else H.ok(p.frame === 'The whole is [].' && p.prompt === 'Find the whole.', 'addsub_whole: the lesson form');
+      H.ok(a > 0 && b > 0 && a !== b, 'addsub_whole: two different parts');
+      const rank = w <= 5 ? 0 : w <= 10 ? 1 : w <= 20 ? 2 : w <= 99 ? 3 : a % 10 === 0 && b % 10 === 0 ? 4 : 5;
+      return { answer: [H.fmt(w)], score: [rank] };
+    },
+    addsub_kcolumn(p, H) {
+      const top = texts(H.part(p.picture, 'ctop')), bot = texts(H.part(p.picture, 'cbot')), a = +top[0], op = bot[0], b = +bot[1];
+      H.ok(top.length === 1 && bot.length === 2 && (op === '+' || op === MINUS), 'addsub_kcolumn: the column shows a, the sign and b');
+      const pic = p.picture.indexOf('data-part="row1"') >= 0;
+      H.ok(p.prompt === (pic ? 'Count. Write the answer.' : 'Write the answer.'), 'addsub_kcolumn: the lesson words');
+      let ans = calc(a, op, b);
+      if (pic) {
+        const r1 = H.part(p.picture, 'row1'), r2 = H.part(p.picture, 'row2'), red = H.countFill(r1, RED), xs = H.countFill(r1, XS), yel = H.countFill(r2, YEL);
+        H.ok(red === a && (op === '+' ? yel === b && xs === 0 : xs === b && yel === 0), 'addsub_kcolumn: the objects show the column sum');
+        ans = op === '+' ? red + yel : red - xs;
+      }
+      H.ok(Math.max(a, b, ans) <= 5 && ans >= 0, 'addsub_kcolumn: within 5');
+      return { answer: [String(ans)], score: [pic ? (Math.max(a, ans) <= 3 ? 0 : 1) : 2] };
     }
   },
   params: {
@@ -264,4 +339,62 @@ module.exports = {
     [[{ type: 'addsub_estimate', params: { grade: 'G4' } }, { type: 'addsub_balance', params: { grade: 'G4' } }], { count: 8, level: 'mixed' }],
     [[{ type: 'addsub_numberline', params: { grade: 'G1', op: '−' } }, { type: 'addsub_missing', params: { grade: 'G1' } }, { type: 'addsub_three', params: { grade: 'G1' } }], { count: 9, layout: 'sections' }]
   ]
+};
+
+// ------------------------------------------------------------ round 1 (L2, 11 Dec): the variants share their base's solver
+const S = module.exports.solve;
+S.addsub_bondwf = S.addsub_bondmake = S.addsub_bond;
+S.addsub_doubleis = S.addsub_doubleis2 = S.addsub_double;
+S.addsub_counton = S.addsub_countback = S.addsub_numberline;
+S.addsub_sub = S.addsub_diffis = S.addsub_add2 = S.addsub_add2x = S.addsub_sub2 = S.addsub_sub2x = S.addsub_add;
+S.addsub_wholefirst = S.addsub_wholeparts = S.addsub_whole;
+
+// True or False / Yes or No for a fact said in words (check_asdiff, check_asbond). The solver reads the
+// claim and works out whether it is true; the choices (A True, B False or A Yes, B No) must have exactly that one right.
+function solveTF(p) {
+  const f = p.frame;
+  let m, truth, score;
+  if ((m = /^The difference between ([\d,]+) and ([\d,]+) is ([\d,]+)\.$/.exec(f))) {
+    const a = n(m[1]), b = n(m[2]), hi = Math.max(a, b);
+    truth = Math.abs(a - b) === n(m[3]); score = [hi <= 10 ? 0 : hi <= 20 ? 1 : 2];
+  } else if ((m = /^([\d,]+) and ([\d,]+) (?:are a bond to (5|10)|are complements to (100|1,000))\.$/.exec(f))) {
+    const a = n(m[1]), b = n(m[2]), N = n(m[3] || m[4]);
+    truth = a + b === N; score = [N === 5 ? 0 : N === 10 ? 1 : N === 1000 ? 4 : a % 10 === 0 ? 2 : 3];
+  } else throw new Error('check_as: unknown claim ' + f);
+  const items = p.choices.items, right = items.indexOf(truth ? items[0] : items[1]);
+  return { truth, right, answer: [['A', 'B'][right]], correct: [right], score };
+}
+S.check_asdiff = S.check_asbond = solveTF;
+// the choice cards are checked here (strands_test.js checkProblem has digit boxes only): params [] keeps them out of its loop
+Object.assign(module.exports.params, { check_asdiff: [], check_asbond: [] });
+const extra0 = module.exports.extra;
+module.exports.extra = function (H, runs) {
+  const R = H.R, BANNED = /\btest\b|\bTA\b|—|colour|favourite|centre|metre|litre|grey|behaviour|neighbour/i;
+  extra0.call(this, H, runs);
+  for (const type of ['check_asdiff', 'check_asbond']) for (const grade of R.TYPES[type].grades) for (const ask of [undefined, 'yesno']) {
+    const P = ask ? { grade, ask } : { grade }, what = type + ' ' + grade + ' ' + (ask || 'tf');
+    const lv = R.levelTier(type, P, 'same'), nT = R.tiers(type, P).length;
+    let truths = 0;
+    for (let seed = 1; seed <= runs; seed++) {
+      const ps = ['easier', 'same', 'harder'].map((l) => R.generate(type, P, l, seed)), ss = ps.map(solveTF);
+      ps.forEach((p, i) => {
+        const s = ss[i], c = p.choices;
+        H.ok(c.style === 'list' && c.items.join() === (ask ? 'Yes,No' : 'True,False') && c.letters.join() === 'A,B', what + ': A ' + c.items[0] + ', B ' + c.items[1]);
+        H.ok(s.right === c.right && p.answer === s.answer[0] && p.boxes.length === 0, what + ': exactly the one right choice');
+        H.ok(p.prompt === (ask ? 'Is ' + /^(\w+) says:$/.exec(p.story)[1] + ' right?' : 'True or False?'), what + ': the lesson question');
+        H.ok(R.kit.NAMES.some((x) => p.story === x + ' says:'), what + ': a checked Qatar name says it');
+        H.ok(c.why[1 - c.right] && !c.why[c.right], what + ': the wrong choice names the mistake');
+        H.ok(p.steps.length >= 2 && p.steps.length <= 6 && p.steps.every((st) => st.text.split(' ').length <= 12 && st.say && st.change != null), what + ': short steps with teacher words');
+        H.ok(p.steps[p.steps.length - 1].change === c.items[c.right], what + ': the last step gives the answer');
+        H.ok(!BANNED.test([p.prompt, p.story, p.frame, p.key.mistake].concat(p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)).join(' ')), what + ': US spelling, no banned words');
+        if (i === 1 && s.truth) truths++;
+      });
+      if (lv.same > 0) H.ok(H.lt(ss[0].score, ss[1].score), what + ': easier is easier than same');
+      if (lv.same < nT - 1) H.ok(H.lt(ss[1].score, ss[2].score), what + ': harder is harder than same');
+      if (seed <= 5) H.ok(JSON.stringify(R.generate(type, P, 'same', 'v' + seed)) === JSON.stringify(ps[1]), what + ': same code, same problem');
+    }
+    H.ok(truths > runs * 0.2 && truths < runs * 0.8, what + ': true and false mixed');
+    const sigs = new Set(); for (let seed = 1; seed <= 20; seed++) sigs.add(R.signature(R.generate(type, P, 'same', seed)));
+    H.ok(sigs.size >= 3, what + ': codes give new problems');
+  }
 };
