@@ -111,29 +111,29 @@
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add the whole number 3 first, then add 0.5.",
+   "ask": "What is 6 + 3.5?",
    "look_for": {
     "right": "9, then 9.5",
-    "mistake": "2: Writes 9.6: takes 3 from 12 and keeps the 0.6."
+    "mistake": "Writes 9: forgets to add the 0.5 after the jump of 3."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Take away 3 to get 9, then take away 0.6 more.",
+   "ask": "What is 12 − 3.6?",
    "look_for": {
     "right": "9, then 8.4",
-    "mistake": "2: Writes 9.6: takes 3 from 12 and keeps the 0.6."
+    "mistake": "Writes 9.6: takes 3 from 12 and keeps the 0.6."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "QR 9.99 is QR 0.01 less than QR 10, so add QR 10 first.",
+   "ask": "What is the total cost?",
    "look_for": {
     "right": "QR 12.49 total; change QR 7.51",
-    "mistake": "2: Writes 9.6: takes 3 from 12 and keeps the 0.6."
+    "mistake": "Writes QR 12.50: adds QR 10 + QR 2.50 and forgets to take off QR 0.01."
    }
   },
   {

@@ -111,29 +111,29 @@
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the tenths, then the hundredths, and write 0 in the ones.",
+   "ask": "How many tenths and hundredths are on the chart?",
    "look_for": {
     "right": "0.23",
-    "mistake": "Writes 0.52 as the greatest in problem 3: does not put the 5 in the ones."
+    "mistake": "Writes .23 or 23: leaves off the 0 ones or the point."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each big mark is 1 tenth, so find the tenth first, then the hundredths.",
+   "ask": "Where does 0.02 go on the line?",
    "look_for": {
     "right": "A on the 0.4 mark. B just past 0.5 (3 hundredths). C just after 0. D just before 0.9.",
-    "mistake": "Writes 0.52 as the greatest in problem 3: does not put the 5 in the ones."
+    "mistake": "Puts 0.02 at 0.2: mixes up 2 hundredths and 2 tenths."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "For the greatest, put the biggest card in the ones.",
+   "ask": "What is the greatest number you can make?",
    "look_for": {
     "right": "5.20. 0.25.",
-    "mistake": "Writes 0.52 as the greatest in problem 3: does not put the 5 in the ones."
+    "mistake": "Writes 5.02 as the greatest: puts 0 in the tenths, not 2."
    }
   },
   {

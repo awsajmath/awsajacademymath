@@ -120,56 +120,56 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The whole angle is the 2 parts added together.",
+   "ask": "What is 20° + 60°?",
    "look_for": {
     "right": "80°",
-    "mistake": "Adds when it should subtract the part from the whole."
+    "mistake": "Writes 40°: subtracts 20 from 60 instead of adding."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The whole is 90°, so take away the 40° part.",
+   "ask": "What is 90° − 40°?",
    "look_for": {
     "right": "50°",
-    "mistake": "Adds when it should subtract the part from the whole."
+    "mistake": "Writes 130°: adds 40 and 90 instead of subtracting."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The whole angle is the 2 parts added together.",
+   "ask": "What is 35° + 55°?",
    "look_for": {
     "right": "90°",
-    "mistake": "Adds when it should subtract the part from the whole."
+    "mistake": "Writes 20°: subtracts 35 from 55 instead of adding."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The whole is 150°, so take away the 90° part.",
+   "ask": "What is 150° − 90°?",
    "look_for": {
     "right": "60°",
-    "mistake": "Adds when it should subtract the part from the whole."
+    "mistake": "Writes 240°: adds 90 and 150 instead of subtracting."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The whole is 110°, so take away the 45° part.",
+   "ask": "What is 110° − 45°?",
    "look_for": {
     "right": "110° − 45° = 65°",
-    "mistake": "Adds when it should subtract the part from the whole."
+    "mistake": "Writes 155°: adds 45 and 110 instead of subtracting."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add the 2 parts you know, then take them from 90°.",
+   "ask": "What is the missing angle?",
    "look_for": {
     "right": "25°",
-    "mistake": "Adds when it should subtract the part from the whole."
+    "mistake": "Writes 65°: adds 25 + 40 but does not take it from 90."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Add all 3 parts to find the whole angle.",
+   "ask": "What is 30° + 30° + 30°?",
    "look_for": {
     "right": "90°",
-    "mistake": "Adds when it should subtract the part from the whole."
+    "mistake": "Writes 60°: adds only 2 of the 3 parts."
    }
   },
   {

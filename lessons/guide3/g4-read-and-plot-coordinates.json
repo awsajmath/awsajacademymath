@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Go across 7 first, then up 2.",
+   "ask": "Which point is 7 across and 2 up?",
    "look_for": {
     "right": "Q",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Writes P: goes 2 across and 7 up, the wrong order."
    }
   },
   {

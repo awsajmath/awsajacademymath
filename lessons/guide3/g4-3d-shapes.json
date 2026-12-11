@@ -120,20 +120,20 @@
   },
   {
    "n": 14,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Look at the faces: they are rectangles, not all squares.",
+   "ask": "Are all the faces of this shape squares?",
    "look_for": {
     "right": "rectangular prism",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Writes cube: does not check if all the faces are squares."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the base, then the 3 triangle faces that meet at the top.",
+   "ask": "How many faces, edges and vertices does it have?",
    "look_for": {
     "right": "4, 6, 4",
-    "mistake": "Calls the cuboid a cube: does not check if all the faces are squares."
+    "mistake": "Writes 3 faces: counts only the faces they can see, not the base."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "Picture a shape with 2 triangle ends and 3 rectangle sides.",
+   "ask": "Which shape has 2 triangles and 3 rectangles?",
    "look_for": {
     "right": "triangular prism",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Writes square-based pyramid: it has 5 faces too, but 4 are triangles."
    }
   },
   {

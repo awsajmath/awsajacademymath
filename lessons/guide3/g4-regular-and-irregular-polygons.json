@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "A regular polygon has all sides equal and all angles equal.",
+   "ask": "Are all the sides and all the angles equal?",
    "look_for": {
     "right": "A and C",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles B: the rhombus has equal sides, but its angles are not equal."
    }
   },
   {

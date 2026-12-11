@@ -120,20 +120,20 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the whole squares, then join part squares to make wholes.",
+   "ask": "About how many squares does the shape cover?",
    "look_for": {
     "right": "Area about 30 cm² (accept 28 to 32).",
-    "mistake": "3: picks c) 20 cm²: counts every square the shape touches as 1 whole square."
+    "mistake": "Writes about 40: counts every square the shape touches as 1 whole square."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Draw on the grid and check whole and part squares make about 10.",
+   "ask": "About how many squares does your shape cover?",
    "look_for": {
     "right": "Area about 10 cm² (accept 8 to 12).",
-    "mistake": "3: picks c) 20 cm²: counts every square the shape touches as 1 whole square."
+    "mistake": "Draws a shape of 10 squares that touch it, but most are small parts."
    }
   },
   {
@@ -156,20 +156,20 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the whole squares, then 2 half squares make 1 whole.",
+   "ask": "How many whole and half squares are there?",
    "look_for": {
     "right": "3 whole squares. 3 half squares. Area = 3 + 1 and a half = 4 and a half cm².",
-    "mistake": "3: picks c) 20 cm²: counts every square the shape touches as 1 whole square."
+    "mistake": "Writes 6 cm²: counts each half square as 1 whole square."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count whole squares, then put part squares together.",
+   "ask": "About how many whole squares are inside?",
    "look_for": {
     "right": "b) 12 cm²",
-    "mistake": "3: picks c) 20 cm²: counts every square the shape touches as 1 whole square."
+    "mistake": "Picks c) 20 cm²: counts every square the shape touches as 1 whole square."
    }
   },
   {

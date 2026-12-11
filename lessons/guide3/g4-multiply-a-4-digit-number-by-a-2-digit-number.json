@@ -129,56 +129,56 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Multiply 3,204 by 2, then by 10, then add the two rows.",
+   "ask": "What is 3,204 × 12?",
    "look_for": {
     "right": "38,448",
-    "mistake": "Forgets the 0 placeholder in the tens row."
+    "mistake": "Writes 9,612: forgets the 0 placeholder, so adds 6,408 + 3,204."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Write a 0 in the ones place, then multiply 1,423 by 2.",
+   "ask": "What is 1,423 × 20?",
    "look_for": {
     "right": "28,460",
-    "mistake": "Forgets the 0 placeholder in the tens row."
+    "mistake": "Writes 2,846: forgets the 0 placeholder."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Multiply 3,516 by 4, then by 20, then add the two rows.",
+   "ask": "What is 3,516 × 24?",
    "look_for": {
     "right": "84,384",
-    "mistake": "Forgets the 0 placeholder in the tens row."
+    "mistake": "Writes 21,096: forgets the 0 placeholder, so adds 14,064 + 7,032."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Work out each product, then compare it with 100,000.",
+   "ask": "Which products are greater than 100,000?",
    "look_for": {
     "right": "a) 120,000 and c) 107,100",
-    "mistake": "Forgets the 0 placeholder in the tens row."
+    "mistake": "Writes 12,000 for 4,000 × 30: drops a 0, so misses a)."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "24 boxes at QR 1,250 each means 1,250 × 24.",
+   "ask": "How much does the school pay?",
    "look_for": {
     "right": "QR 30,000",
-    "mistake": "Forgets the 0 placeholder in the tens row."
+    "mistake": "Writes QR 7,500: forgets the 0 placeholder, so adds 5,000 + 2,500."
    }
   },
   {
    "n": 20,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find each plane's total distance, then subtract to compare.",
+   "ask": "Which plane flies farther, and how much farther?",
    "look_for": {
     "right": "Plane A, 3,070 km farther",
-    "mistake": "Forgets the 0 placeholder in the tens row."
+    "mistake": "Stops at 32,830 and 29,760: does not subtract to find how much farther."
    }
   },
   {

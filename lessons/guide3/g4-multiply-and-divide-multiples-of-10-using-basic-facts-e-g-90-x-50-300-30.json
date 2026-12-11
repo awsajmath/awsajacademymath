@@ -129,29 +129,29 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "20 is 2 tens, so 3 × 2 tens is 6 tens.",
+   "ask": "What number is 6 tens?",
    "look_for": {
     "right": "6 tens; 60",
-    "mistake": "Forgets the place: writes 6 for 3 × 20."
+    "mistake": "Writes 6: forgets the answer is 6 tens, which is 60."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Use 6 × 4 = 24, so 6 tens × 4 is 24 tens.",
+   "ask": "What number is 24 tens?",
    "look_for": {
     "right": "24; 24 tens; 240",
-    "mistake": "Forgets the place: writes 6 for 3 × 20."
+    "mistake": "Writes 24: forgets that 24 tens is 240."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Use 4 × 7 = 28, so 4 × 7 tens is 28 tens.",
+   "ask": "What number is 28 tens?",
    "look_for": {
     "right": "28; 28 tens; 280",
-    "mistake": "Forgets the place: writes 6 for 3 × 20."
+    "mistake": "Writes 28: forgets that 28 tens is 280."
    }
   },
   {

@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Partition first.",
-   "ask": "What is your answer?",
+   "say": "Partition 444 into 400, 40 and 4 first.",
+   "ask": "How do you write 400, 40 and 4 in Roman numerals?",
    "look_for": {
     "right": "b) CDXLIV",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Circles a) CCCCXXXXIIII: repeats a numeral 4 times."
    }
   },
   {
