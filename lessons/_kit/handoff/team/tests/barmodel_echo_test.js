@@ -27,7 +27,7 @@ const CASES = [
       return { n: says.length, last: says[says.length - 1], early: says.slice(0, -1).join(' | ') };
     }, [text, ans, cfg]);
     ok(r, `${text}: Show me has a plan`); if (!r) continue;
-    ok(r.last.includes('Class echo ' + echo), `${text}: echo "${echo}" in "${r.last}"`);
+    ok(r.last.includes('Class echo') && r.last.includes(echo), `${text}: echo "${echo}" in "${r.last}"`);
     ok(new RegExp(`= ${ans}\\b`).test(r.last), `${text}: the last step lands on ${ans}`);
     ok(!/Class echo/.test(r.early), `${text}: the echo is only on the answer step`);
   }

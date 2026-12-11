@@ -907,6 +907,12 @@
     g: x => `<span class="eq-g">${esc(x)}</span>`,
     a: (x, on) => on ? `<span class="eq-a">${esc(x)}</span>` : `<span class="eq-box" aria-label="the answer"></span>`,
     op: o => `<span class="eq-op">${o === '-' ? '−' : o === '*' ? '×' : o === '/' ? '÷' : o}</span>`,
+    // the end of a Show me (Tim, 11 Dec): a Why line (why the answer is right) and a Class echo line (short, numbers bold blue)
+    why: x => `<span class="dm-whyl"><span class="dm-tag dm-why-t">Why?</span> ${x}</span>`,
+    // rhyme: a short catchy line first (Tim, 11 Dec: "memorable, rhymes and phrases easy to remember"), then the fact
+    echo: (x, rhyme) => `<span class="dm-echo"><span class="dm-tag dm-echo-t">Class echo</span> ${rhyme ? `<span class="dm-rhyme">${rhyme}</span><br>` : ''}${x}</span>`,
+    b: x => `<b>${x}</b>`,
+    end: (why, echo, rhyme) => (why ? EQ.why(why) : '') + (echo ? EQ.echo(echo, rhyme) : ''),
   };
 
   /* ---------------- models (TOOLS_PLAN decision 5): a set-up with models: [cfg, cfg, ...] and align: 'stack' | 'side' |
@@ -1321,7 +1327,7 @@
     const band = def.place === 'band';
     // wide by default (tool audit fault 5, 11 Dec): at half the screen the picture was a thumbnail and the buttons wrapped
     let w = clamp(def.winW ? def.winW(ctx, AW) : (band ? Math.min(1400, AW) : Math.min(1120, AW * 0.7)), 420, AW);
-    if (!band && !def.small) w = Math.max(w, Math.min(AW, 900, AW * 0.62));   // never a thumbnail window (def.small: a timer, dice)
+    if (!band && !def.small) w = Math.max(w, Math.min(AW, 1000, AW * 0.75));   // never a thumbnail window (def.small: a timer, dice)
     p.style.width = Math.round(w) + 'px'; fit(ctx);
     let h = clamp(naturalH(p, ctx, w), 260, AH);
     const pr = problemRect(), MINH = Math.min(AH, band ? 380 : 420);
