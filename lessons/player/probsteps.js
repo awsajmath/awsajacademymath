@@ -2734,7 +2734,7 @@
         const aT = ansShow(src.answer); if (aT && L.change && L.change.includes(aT) && nums(aT).length && has(aT) && !/\b(true|false|yes|no)\b/i.test(aT)) L.change = L.change.replace(' · ' + aT, '').replace(aT, '').trim(); } } catch (e) { }
     // a number line run never says "track" or "box" for the line it shows (round 6)
     try { if (it.data.model && it.data.model.kind === 'parts' && it.data.model.parts.some(p => p && p.vis === 'hops'))
-      src.steps.forEach(x => { ['text', 'say'].forEach(f => { if (x[f]) x[f] = x[f].replace(/\bnumber track\b/gi, 'number line').replace(/\bon the track\b/gi, 'on the number line').replace(/\b(\d+) box(es)?\b/gi, (m, n) => n + (n === '1' ? ' jump' : ' jumps')); }); }); } catch (e) { }
+      src.steps.forEach(x => { ['text', 'say'].forEach(f => { if (x[f]) x[f] = x[f].replace(/\bnumber track\b/gi, 'number line').replace(/\b(take|takes)\s+(?!away\b)(?=\d)/gi, (m, w) => w + ' away ').replace(/\bon the track\b/gi, 'on the number line').replace(/\b(\d+) box(es)?\b/gi, (m, n) => n + (n === '1' ? ' jump' : ' jumps')); }); }); } catch (e) { }
     // an improper fraction or mixed number answer: the last step shows it both ways (15/4 = 3 3/4; Tim, 10 Dec), after the
     // picture and the plan are made (they do not change)
     try { const both = src.example ? '' : bothWays(ansCore(src.answer)), L = src.steps[src.steps.length - 1];
@@ -2842,10 +2842,15 @@
   // all the jumps before "Stop at the ten" (round 6): its steps said again in number line words, one jump at a time, and
   // a make 10 bridge in order (to the ten first, then the rest)
   function lineScript(src, model) {
-    if (src.from !== 'engine' || model.script || model.kind !== 'parts' || model.parts.length !== 1) return null;
-    const p = model.parts[0], e = p.eq; if (!p || p.vis !== 'hops' || !e || p.groups || p.skip || p.seq || p.blank === 'a' || !p.hops.length) return null;
+    if (model.script || model.kind !== 'parts' || model.parts.length !== 1 || src.example) return null;
+    const p = model.parts[0], e = p.eq; if (!p || p.vis !== 'hops' || p.groups || p.skip || p.seq || p.blank === 'a' || !p.hops.length) return null;
     const all = src.steps.map(x => (x.text || '') + ' ' + (x.change || '')).join(' ');
-    if (!/\b(counters?|dots?|cubes?|fingers?|stop at the ten|times)\b/i.test(all)) return null;
+    // built-in runs: counters, or all the jumps before "Stop at the ten"; any run (round 7): fingers, bears, dots, coins
+    // or boxes the number line does not show
+    const OFF = /\b(counters?|dots?|cubes?|fingers?|apples?|bears?|stars?|beads?|dh|dirhams? coins?|cross(?:es)? out|in the box)\b/i;
+    const keyOnly = src.steps.length && src.steps.every(x => /^\s*(box \d+|the answer|answer)\s*[.:]?\s*[\d,.\s]*$/i.test(String(x.text || '')));   // "Box 1. The answer." (round 7)
+    if (!keyOnly && (src.from === 'engine' ? !(e && (OFF.test(all) || /\b(stop at the ten|times)\b/i.test(all))) : !OFF.test(all))) return null;
+    if (src.from !== 'engine' && p.hops.some(h => Math.sign(h.to - h.from) !== Math.sign(p.hops[0].to - p.hops[0].from))) return null;
     const S = p.start, R = p.hops[p.hops.length - 1].to, A = Math.abs(R - S), sg = Math.sign(R - S); if (!A) return null;
     const T = sg > 0 ? Math.ceil((S + 1) / 10) * 10 : Math.floor((S - 1) / 10) * 10, W = sg > 0 ? 'on' : 'back', O = sg > 0 ? '+' : '−';
     const bridge = /\bten\b|\b10\b/i.test(all) && (sg > 0 ? T < R : T > R) && S % 10 !== 0, unit = !bridge && A <= 10;
@@ -2857,6 +2862,8 @@
       out.push(stepOf({ text: `Count ${W} ${A}: ${L.join(', ')}.`, say: `Count ${W} ${A}. Say each number as you jump.` })); }
     else { p.hops.forEach((h, i) => { hops.push(Object.assign({}, h, { step: i + 1 })); out.push(stepOf({ text: `Jump ${W} ${fmt(Math.abs(h.to - h.from))} to ${fmt(h.to)}.` })); }); }
     if (p.blank === 'b') out.push(stepOf({ text: unit ? `That is ${A} jumps.` : `The jump is ${fmt(A)}.` }));
+    else { const L = out[out.length - 1], so = e && e.r != null && !e.blank ? `So ${fmt(e.a)} ${e.op === '-' ? '−' : '+'} ${fmt(e.b)} = ${fmt(e.r)}.` : `So ${fmt(S)} ${O} ${fmt(A)} = ${fmt(R)}.`;
+      L.text = L.text.replace(/\s*$/, ' ') + so; L.say = (L.say || '').replace(/\s*$/, ' ') + so; }
     p.hops = hops; p.words = true; p.startStep = 0; p.end = R;
     return out;
   }
@@ -2874,8 +2881,13 @@
   // a problem's own choices at the end of its line ("5 + 5 + 5 = □ 10 15 555", "Yes No"; round 6): the line without them,
   // the choices, and which one is the answer
   function chSplit(src) {
-    const ch = (src.choices || []).map(t => String(t).replace(/\s+/g, ' ').trim()).filter(Boolean); if (ch.length < 2 || ch.length > 6) return null; if (src.chFrac) return null;
-    const p = String(src.prompt || '').replace(/\s+/g, ' ').trim(), tail = ch.join(' '), i = p.lastIndexOf(tail); if (i < 0) return null;
+    let ch = (src.choices || []).map(t => String(t).replace(/\s+/g, ' ').trim()).filter(Boolean); if (src.chFrac) return null;
+    const p = String(src.prompt || '').replace(/\s+/g, ' ').trim();
+    let tail = ch.join(' '), i = ch.length >= 2 ? p.lastIndexOf(tail) : -1;
+    // choices written in the line ("13 − 3: circle 10, 13 or 16."; round 7)
+    if (ch.length < 2) { const m = /\bcircle\s+((?:[\w,.]+\s*,\s*)+[\w,.]+?\s+or\s+[\w.,]+?)(?=[.?!]?\s*$|[.?!]\s)/i.exec(p);
+      if (!m) return null; ch = m[1].split(/\s*,\s*|\s+or\s+/).map(x => x.trim()).filter(Boolean); tail = m[1]; i = m.index + m[0].length - m[1].length; }
+    if (ch.length < 2 || ch.length > 6 || i < 0) return null;
     const a = String(ansCore(src.answer || '') || (src.keys || [])[0] || '').toLowerCase().replace(/[.“”"']/g, '').trim(), norm = t => t.toLowerCase().replace(/^[a-f]\)\s*/, '').replace(/[.“”"']/g, '').trim();
     let right = ch.findIndex(t => norm(t) === a); if (right < 0) { const h = ch.map((t, j) => [j, norm(t)]).filter(([, t]) => t && new RegExp('(^|\\s)' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[\\s.,])').test(a)); if (h.length === 1) right = h[0][0]; }
     return { stem: p.slice(0, i).trim(), after: p.slice(i + tail.length).trim(), ch, right };
@@ -2883,11 +2895,11 @@
   const noChoices = (src, cs) => Object.assign({}, src, { prompt: (cs.stem + ' ' + cs.after).trim() });
   function goalOf(src) { const g = goalOf1(src); if (g !== 'We find the answer.') return g;
     // round 6: never the empty "We find the answer." when the line has a number sentence or an order to follow
-    const P = clean(src.prompt || ''), e = /(\d[\d,.]*(?:\s*[+−\-×÷x*\/]\s*\d[\d,.]*)+)\s*=\s*(?:□|$)/.exec(P);
-    if (e) return 'We find: ' + e[1].trim() + ' = ?';
+    const eg = eqGoal(src.prompt); if (eg) return eg; const P = clean(src.prompt || '');
     const m = /(?:^|[.!?]\s+)((?:write|find|work out|count|say|draw|show|make)\b[^.!?□]{3,60})[.!?]/i.exec(P);
     return m ? 'We ' + lowF(m[1]).trim() + '.' : g; }
-  function goalOf1(src) { const cs = chSplit(src); if (cs) { const g = goalOf0(noChoices(src, cs)); return g ? (/\?$/.test(g) ? g : g.replace(/[.]?$/, '.')) + (cs.right >= 0 ? ' Then we circle it.' : '') : 'We find the answer and circle it.'; } return goalOf0(src) || (src.example ? 'We look at a worked example.' : 'We find the answer.'); }   // every run has a goal line (Tim, 6 Dec)
+  function eqGoal(P0) { const e = /(\d[\d,.]*(?:\s*[+−\-×÷x*\/]\s*\d[\d,.]*)+)\s*(?:=\s*(?:□|$)|:)/.exec(clean(P0 || '')); return e ? 'We find: ' + e[1].trim() + ' = ?' : ''; }
+  function goalOf1(src) { const cs = chSplit(src); if (cs) { const g = goalOf0(noChoices(src, cs)) || eqGoal(cs.stem); return g ? (/\?$/.test(g) ? g : g.replace(/[.]?$/, '.')) + (cs.right >= 0 ? ' Then we circle it.' : '') : 'We find the answer and circle it.'; } return goalOf0(src) || (src.example ? 'We look at a worked example.' : 'We find the answer.'); }   // every run has a goal line (Tim, 6 Dec)
   function goalOf0(src) {
     if (src.example) return '';
     const P = src.prompt || '', { q, box, imp } = qParts(P);
@@ -3045,11 +3057,12 @@
       `<div class="ps-prog"></div><ol class="ps-prev" aria-hidden="true"></ol><div class="ps-big" aria-live="polite"></div><button type="button" class="ps-arr ps-next" title="Next step (→)" aria-label="Next step"><span class="ps-nt">Next step</span>${icon('chevron-right')}</button></div><div class="ps-dots" aria-hidden="true"></div>`);
     // the goal line at the top (Tim, 11 Dec: every step has a purpose): "We find how many now." gives "Goal: find how many now"
     let goal = String(data.src.goal || '').replace(/^\s*we\s+/i, '').replace(/[.\s]+$/, '').replace(/^find:\s*/i, 'find ');
+    const circ = /\s*then we circle it$/i.test(goal); goal = goal.replace(/\s*then we circle it$/i, '').replace(/[.\s]+$/, '');   // "find 15 − 6, then circle it"
     if ((goal.match(/=/g) || []).length > 1) goal = 'find the missing numbers';   // "find: 8 − 1 = ? 18 − 1 = ?"
     const gEnd = /^find\s+(.+?)\s*=\s*[?□]$/i.exec(goal);
     if (gEnd) goal = 'find ' + gEnd[1];   // "find: 4 + 8 = ?" gives "find 4 + 8"
     else if (/^find\b.*[?□].*=|^find\b.*=.*[?□]/i.test(goal)) goal = 'find the missing number';   // "find: 7 + ? = 10"
-    goal = goal.replace(/\?$/, '');
+    goal = goal.replace(/\?$/, '').trim(); if (circ && goal) goal += ', then circle it';
     if (goal && !/^(find the answer|work( it)? out|solve( it)?|answer)$/i.test(goal)) box.querySelector('.ps-head').insertAdjacentHTML('afterbegin', `<span class="ps-goalbar"><span class="ps-gi" aria-hidden="true">◎</span><b>Goal:</b> ${stackFr(esc(goal))}</span>`);
     box.querySelector('.ps-ctl').insertAdjacentHTML('afterbegin', `<button type="button" class="ps-allbtn" title="All steps">${icon('list')}<span>All steps</span></button>`);
     box.insertAdjacentHTML('beforeend', '<div class="ps-say" hidden></div>');
