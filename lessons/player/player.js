@@ -404,7 +404,32 @@
     inn.querySelectorAll(':scope > .wside > *').forEach(e => { e.style.zoom = ''; e.style.width = ''; e.style.whiteSpace = ''; });
   }
   // the stacked layout, or the side layout when its picture is clearly bigger (and the words still read at full size)
-  function fillCellBox(area) { fillPicture(area, area.querySelector('.fillin > .wside') ? [0.6, 0.7, 0.8] : [0.6, 0.7]); }
+  function fillCellBox(area) {
+    fillPicture(area, area.querySelector('.fillin > .wside') ? [0.6, 0.7, 0.8] : [0.6, 0.7]);
+    if (area.parentElement && area.parentElement.matches('.cgrid:not(.fillone) > .ccell')) fillStack(area);
+  }
+  // a narrow Check box (three across) with one picture (Ana, 11 Dec, M3 option A, "the wording on the top"): the words
+  // wrap at their own size across the top, the picture fills the box's width under them, the answer box below. The
+  // layout fillPicture chose stays only when this one cannot fit.
+  function fillStack(area) {
+    const inn = area.querySelector(':scope > .fillin'); if (!inn) return;
+    const pic = [...inn.children].filter(e => e.matches(FILL_PIC));
+    if (pic.length !== 1 || inn.children.length < 2 || pic[0].matches('.wside')) return;
+    const P = pic[0], words = [...inn.children].filter(e => e !== P && !e.matches('style, script, template'));
+    const save = [inn, ...inn.children].map(e => [e, e.style.cssText]), cls = inn.className;
+    const pb0 = inkBox(P);
+    const A = slideRect(area), W = A.w, H = A.h; if (!W || !H || !pb0) return;
+    inn.classList.remove('fillside', 'wsplit'); inn.style.zoom = ''; inn.style.width = W + 'px';
+    words.forEach(e => { e.style.zoom = ''; e.style.width = W + 'px'; if (getComputedStyle(e).whiteSpace === 'nowrap') { e.style.whiteSpace = 'normal'; glue(e); } });
+    P.style.zoom = ''; P.style.width = '';
+    const fits = () => { const i = inkBox(inn), r = slideRect(inn); if (!i) return true;
+      return Math.max(i.y + i.h, r.y + r.h) - Math.min(i.y, r.y) <= H + 1 && i.y >= A.y - 1 && i.y + i.h <= A.y + A.h + 1 && i.w <= W + 1 && !words.some(e => e.scrollWidth > e.clientWidth + 2); };
+    const b = inkBox(P); let lo = 0, hi = b ? Math.min(picCap(P), (W * 0.95) / b.w) : 0, ok = 0;
+    const set = z => { P.style.zoom = z; P.style.width = (W / z) + 'px'; };
+    for (let n = 0; n < 9 && hi > 0; n++) { const m = (lo + hi) / 2 || hi; set(m); if (fits()) { ok = m; lo = m; } else hi = m; }
+    const pb = ok ? (set(ok), inkBox(P)) : null;
+    if (!pb || !fits()) { save.forEach(([e, c]) => { e.style.cssText = c; }); inn.className = cls; }
+  }
   // the picture rule (Tim, 5 Dec, night; replaces "40% of the card"): one picture with words either fills the height
   // beside the words (square and tall pictures) or the full width under them (wide pictures). Each layout is tried (under
   // the words; under them with the words nearer their own size; beside them at the widths given) and the one that meets
@@ -507,7 +532,7 @@
       av.style.zoom = ''; const lim = 0.3 * slideRect(c).h, h = slideRect(av).h;
       if (h > lim) av.style.zoom = Math.max(0.35, lim / h).toFixed(3);
     }
-    a.style.top = a.style.bottom = a.style.left = '';
+    a.style.top = a.style.bottom = a.style.left = a.style.right = '';
     // the problem starts under the box's number badge and topic label (nothing on top of them; Tim, 5 Dec, night); a box
     // that takes the full row (short and wide) keeps its height: the problem starts right of the badge, under the label
     const cr = slideRect(c), low = r => Math.ceil(r.y + r.h - cr.y + 6);
@@ -523,8 +548,20 @@
     fillCellBox(a);                                      // centered in the whole box, like the warm-up (the picture beside the words when that makes it bigger)
     if (av) {                                            // only if it would touch the answer: keep clear of its band at the bottom
       const i = inkBox(a), r = slideRect(av);
-      if (i && i.x < r.x + r.w && i.x + i.w > r.x && i.y < r.y + r.h + 8 && i.y + i.h > r.y - 8) {
-        a.style.bottom = (Math.round(r.h) + (c.matches('.ccell') ? 56 : 30)) + 'px'; fillCellBox(a); }
+      const hits = (i, r) => i && i.x < r.x + r.w && i.x + i.w > r.x && i.y < r.y + r.h + 8 && i.y + i.h > r.y - 8;
+      if (hits(i, r)) {
+        // a band clear of the answer at the bottom; or, when the answer is short and sits in the bottom-right corner
+        // (warm-up answers: "= 7"), a column left of it, so the problem keeps the box's full height (M3, 11 Dec: K and
+        // PK answer boxes shrank their problem to a third). The layout with the bigger problem is kept.
+        const size = () => { const p = a.querySelector(':scope > .fillin > :is(' + FILL_PIC + ')'), b = inkBox(p || a); return b ? b.w * b.h : 0; };
+        a.style.bottom = (Math.round(r.h) + (c.matches('.ccell') ? 56 : 30)) + 'px'; fillCellBox(a);
+        const ai = inkBox(av) || r, cr2 = slideRect(c);
+        if (a.querySelector(':scope > .fillin > :is(' + FILL_PIC + ')') && ai.w < 0.35 * cr2.w && ai.x > cr2.x + 0.5 * cr2.w) {
+          const s1 = size(), keepB = a.style.bottom;
+          a.style.bottom = ''; a.style.right = Math.ceil(cr2.x + cr2.w - ai.x + 14) + 'px'; fillCellBox(a);
+          if (hits(inkBox(a), ai) || size() <= s1 * 1.05) { a.style.right = ''; a.style.bottom = keepB; fillCellBox(a); }
+        }
+      }
     }
   }
   // warm-up boxes (Tim, 5 Dec, night): a picture problem whose picture cannot fill its half box (a number line, a strip of

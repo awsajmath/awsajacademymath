@@ -1,0 +1,179 @@
+{
+ "slug": "g4-subtract-from-a-mixed-number",
+ "title": "Subtract from a mixed number",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "mult_chart",
+  "fraction_pieces",
+  "weights",
+  "containers",
+  "whiteboard",
+  "counters",
+  "straws",
+  "ruler"
+ ],
+ "materials": [
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fraction strips, the Mixed numbers tool, mini whiteboards, a multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "fraction_pieces",
+   "item": "Fraction strips or pieces",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build  3   4  5   with fraction strips: 3 whole strips and 4 fifths.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "... 12 more"
+   ]
+  },
+  {
+   "id": "weights",
+   "item": "Weights or mass objects (1 kg, 100 g ...)",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Use a 1 kg bag drawing: the rice is  5   3  4   bags.",
+   "sources": [
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "containers",
+   "item": "Jugs, cups and containers with water or rice",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "picture card of the jug scale",
+   "used_in": "lesson",
+   "example": "Use a 1 kg bag drawing: the rice is  5   3  4   bags.",
+   "sources": [
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "whiteboard",
+   "item": "Mini whiteboard and pen",
+   "amount": "1 board per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "laminated blank card",
+   "used_in": "lesson",
+   "example": "Fraction strips, the Mixed numbers tool, mini whiteboards, a multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "45 counters per student (495 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 45,
+   "class_total": 495,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take 42 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Make a square with 4 straws of 5 cm.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay the straws end to end on a ruler: 20 cm.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-subtract-from-a-mixed-number/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-subtract-from-a-mixed-number/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "mixedfrac",
+   "name": "Mixed numbers"
+  },
+  {
+   "id": "fractionbar",
+   "name": "Fraction bars"
+  },
+  {
+   "id": "fractionlines",
+   "name": "Compare fraction lines"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  }
+ ],
+ "support_line": "Fraction strips, the Mixed numbers tool, mini whiteboards, a multiplication chart.",
+ "problems_scanned": 35
+}

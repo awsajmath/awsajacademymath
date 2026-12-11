@@ -1,0 +1,196 @@
+{
+ "slug": "g2-years-months-and-days",
+ "title": "Years, months and days",
+ "grade": "G2",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "word_cards",
+  "calendar",
+  "base10_rods",
+  "base10_units",
+  "plates",
+  "clock"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 8 counters into 2 cups.",
+   "sources": [
+    "Warm-up 4",
+    "We Do (slide 11)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "35 cubes per student (385 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 35,
+   "class_total": 385,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 5 weeks with trains of 7 cubes: 35 cubes.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "You Do (slide 18)",
+    "3 · ★",
+    "... 3 more"
+   ]
+  },
+  {
+   "id": "word_cards",
+   "item": "Word or picture cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 12 month cards in a circle.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "I Do (slide 8)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 17)",
+    "1 · ★",
+    "2 · ★",
+    "... 3 more"
+   ]
+  },
+  {
+   "id": "calendar",
+   "item": "Calendar",
+   "amount": "1 for the class",
+   "per": "class",
+   "per_amount": 1,
+   "class_total": 1,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Find the Mon column on the calendar.",
+   "sources": [
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "Exit 1",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 72: 7 rods, 2 cubes.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 72: 7 rods, 2 cubes.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "2 plates per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Share 8 counters into 2 cups.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Set a clock to 10:00.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g2-years-months-and-days/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g2-years-months-and-days/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g2-years-months-and-days/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "calendar",
+   "name": "Calendar"
+  },
+  {
+   "id": "convert",
+   "name": "Convert units"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  }
+ ],
+ "support_line": "A months chart, a real calendar, month cards, rows of 7 squares for weeks.",
+ "problems_scanned": 36
+}

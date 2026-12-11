@@ -1,0 +1,220 @@
+{
+ "slug": "g1-four-operations-with-mass",
+ "title": "Four operations with mass",
+ "grade": "G1",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "base10_rods",
+  "base10_units",
+  "cubes",
+  "number_line",
+  "plates",
+  "balance",
+  "weights",
+  "ten_frames"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "40 counters per student (440 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 40,
+   "class_total": 440,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count out 40 counters (1 counter = 1 g).",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "We Do (slide 12)",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 45 and 32 with rods and cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Check 7",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "2 · ★★",
+    "You Do (slide 19)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 45 and 32 with rods and cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Check 7",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "2 · ★★",
+    "You Do (slide 19)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "25 cubes per student (275 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 25,
+   "class_total": 275,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a tower of 12 cubes and a tower of 24 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
+    "... 10 more"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Real scales, gram and kilogram weights, cubes, a bar model strip, a 0 to 100 number line.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "5 plates per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Deal them onto 5 plates.",
+   "sources": [
+    "Warm-up 2",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "Exit 2",
+    "You Do (slide 21)",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "balance",
+   "item": "Balance scale",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "picture card of the scale (no real weighing)",
+   "used_in": "lesson",
+   "example": "Put an apple on a kitchen scale.",
+   "sources": [
+    "Check 5",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "weights",
+   "item": "Weights or mass objects (1 kg, 100 g ...)",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Real scales, gram and kilogram weights, cubes, a bar model strip, a 0 to 100 number line.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 9 counters in a ten frame.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g1-four-operations-with-mass/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g1-four-operations-with-mass/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g1-four-operations-with-mass/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "scale",
+   "name": "Weighing scale"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "column",
+   "name": "Column method (+, −, ×, ÷)"
+  }
+ ],
+ "support_line": "Real scales, gram and kilogram weights, cubes, a bar model strip, a 0 to 100 number line.",
+ "problems_scanned": 35
+}

@@ -55,3 +55,30 @@ section:has(.answer:not([hidden])) .rgw-p .rgw-key{display:block}
 .spage .rgw-ssame{position:absolute;font:700 10px Lexend,Andika,sans-serif;color:#5b6573;background:#eef1f5;border:1px solid #9aa7b6;border-radius:5px;padding:1px 5px;line-height:1.2;z-index:2}
 html.rg-off .rgw{display:none!important}
 @media print{.rgw{display:none!important}}
+/* Extra Practice builder (M19, Tim 11 Dec): Print > For students > Build an Extra Practice sheet */
+.xb-ov{position:fixed;inset:0;z-index:10050;background:rgba(10,14,22,.55);display:grid;place-items:center}
+.xb{width:min(1180px,96vw);max-height:94vh;display:flex;flex-direction:column;background:#fff;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.5);overflow:hidden;color:#1a1614;font-family:Lexend,'Segoe UI',sans-serif}
+.xb-hd{display:flex;align-items:center;gap:10px;background:#1a1614;color:#fff;padding:12px 16px;font-size:19px}.xb-hd .lu{width:24px;height:24px}
+.xb-x{margin-left:auto;width:44px;height:40px;border-radius:9px;border:0;background:#333;color:#fff;cursor:pointer;display:grid;place-items:center}
+.xb-bd{padding:12px 18px 16px;overflow:auto}
+.xb-h1{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-size:16px}
+.xb-all{margin-left:auto;display:flex;align-items:center;gap:6px;min-height:44px;font:700 15px Lexend,sans-serif;color:#1F4E8C;background:#fff;border:2px solid #1F4E8C;border-radius:10px;padding:4px 12px;cursor:pointer}.xb-all .lu{width:18px;height:18px}
+.xb-types{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:8px}
+.xb-ty{border:2px solid #c9d6ea;background:#fff;border-radius:12px;padding:6px 10px}
+.xb-ty.on{border-color:#2E7D32;background:#f3faf3}
+.xb-ty label{display:flex;align-items:center;gap:10px;cursor:pointer}
+.xb-ty input,.xb-ck input{width:24px;height:24px;flex:none;margin:0;accent-color:#1F4E8C}
+.xb-pic{width:130px;height:72px;flex:none;overflow:hidden;background:#fff;border:1px solid #ddd;border-radius:8px;display:grid;place-items:center;pointer-events:none}
+.xb-pic{place-items:start center}.xb-mini{zoom:.36;width:360px;padding:6px}
+.xb-tt b{font:700 15px Lexend,sans-serif}
+.xb-lv,.xb-sg{display:inline-flex;border:2px solid #1F4E8C;border-radius:10px;overflow:hidden;margin-top:6px}
+.xb-lv{margin-left:34px}
+.xb-lv button,.xb-sg button{border:0;background:#fff;color:#1F4E8C;font:700 14px Lexend,sans-serif;padding:0 13px;min-height:40px;cursor:pointer}
+.xb-lv button.on,.xb-sg button.on{background:#1F4E8C;color:#fff}
+.xb-opt{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:12px}
+.xb-lab{font:800 12.5px Lexend,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#1F4E8C;min-width:110px}
+.xb-ck{display:flex;align-items:center;gap:10px;border:2px solid #c9d6ea;border-radius:12px;padding:6px 12px;min-height:56px;box-sizing:border-box;cursor:pointer}
+.xb-ck.on{border-color:#2E7D32;background:#f3faf3}.xb-ck b{display:block;font:700 15px Lexend,sans-serif}.xb-ck small{display:block;font:12.5px Lexend,sans-serif;color:#555}
+.xb-foot{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:15px;color:#444}
+.xb-go{margin-left:auto;display:flex;align-items:center;gap:8px;min-height:56px;background:#1F4E8C;color:#fff;border:0;border-radius:12px;padding:0 26px;font:700 19px Lexend,sans-serif;cursor:pointer}.xb-go:disabled{background:#9aa7b8}.xb-go .lu{width:22px;height:22px}
+.xb-tt small{display:block;font:13px Lexend,sans-serif;color:#555;margin-top:2px}

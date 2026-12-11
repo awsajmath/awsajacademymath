@@ -1,0 +1,246 @@
+{
+ "slug": "g3-thousands",
+ "title": "Thousands",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "cubes",
+  "ten_frames",
+  "pv_chart",
+  "plates",
+  "stickers",
+  "counters",
+  "base10_flats",
+  "base10_rods",
+  "coins_notes",
+  "clock"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "40 counters per student (440 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 40,
+   "class_total": 440,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Keep 100 place value counters, ten frames and a thousand cube on the tables.",
+   "sources": [
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "Exit 2",
+    "You Do (slide 21)",
+    "You Do (slide 23)",
+    "You Do (slide 24)",
+    "You Do (slide 25)",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put out 10 thousand cubes.",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 10 more"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "7 frames per student (77 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 7,
+   "class_total": 77,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 7 ten frames of hundred counters.",
+   "sources": [
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "Exit 2",
+    "You Do (slide 21)",
+    "You Do (slide 24)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put each in a place value chart.",
+   "sources": [
+    "We Do (slide 13)",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "7 plates per student (77 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 7,
+   "class_total": 77,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Put 7 cups in a row; each cup holds a card “1,000”.",
+   "sources": [
+    "I Do (slide 7)",
+    "You Do (slide 19)"
+   ]
+  },
+  {
+   "id": "stickers",
+   "item": "Stickers or sticky notes",
+   "amount": "10 stickers per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put out 9 stickers; each is 1,000 points.",
+   "sources": [
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 6 rows of 8 counters.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "7 flats per student (77 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 7,
+   "class_total": 77,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay out 7 hundred flats: 700.",
+   "sources": [
+    "Check 6",
+    "Check 7"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 100 with 10 ten rods.",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put out 250 dh: 2 notes and a 50 dh coin.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Set a clock to 7:00.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-thousands/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-thousands/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "pv100",
+   "name": "Place value counter 100"
+  },
+  {
+   "id": "flat",
+   "name": "Hundred flat (base-10)"
+  },
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  }
+ ],
+ "support_line": "Keep 100 place value counters, ten frames and a thousand cube on the tables.",
+ "problems_scanned": 36
+}

@@ -1,0 +1,201 @@
+{
+ "slug": "g3-years-months-weeks-and-days",
+ "title": "Years, months, weeks and days",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "number_line",
+  "mult_chart",
+  "word_cards",
+  "calendar",
+  "base10_flats",
+  "base10_rods",
+  "base10_units"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 56 counters. Make groups of 7.",
+   "sources": [
+    "Warm-up 1",
+    "Check 7",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 15 days and 2 weeks (14 days) with cubes.",
+   "sources": [
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count on in 4s from 2020 on a number line: 2024, 2028, 2032.",
+   "sources": [
+    "You Do (slide 18)",
+    "5 · ★★★",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Week strips, months chart, a real calendar, multiplication chart, number line counting in 4s.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "word_cards",
+   "item": "Word or picture cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 60 month cards into groups of 12.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 8)",
+    "Exit 1",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "calendar",
+   "item": "Calendar",
+   "amount": "1 for the class",
+   "per": "class",
+   "per_amount": 1,
+   "class_total": 1,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a finger on Fri at the top of the calendar.",
+   "sources": [
+    "We Do (slide 11)",
+    "You Do (slide 16)",
+    "3 · ★",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "4 flats per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 450 with 4 flats and 5 rods. Add 3 flats.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 450 with 4 flats and 5 rods. Add 3 flats.",
+   "sources": [
+    "Warm-up 2",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 rod for 10 cubes.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-years-months-weeks-and-days/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-years-months-weeks-and-days/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "calendar",
+   "name": "Calendar"
+  },
+  {
+   "id": "datatable",
+   "name": "Table"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "clock",
+   "name": "Clock"
+  }
+ ],
+ "support_line": "Week strips, months chart, a real calendar, multiplication chart, number line counting in 4s.",
+ "problems_scanned": 36
+}

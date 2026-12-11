@@ -1,0 +1,237 @@
+{
+ "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+ "title": "Measurement word problems: distance, time, mass, money and capacity",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "cubes",
+  "number_line",
+  "plates",
+  "coins_notes",
+  "clock",
+  "containers",
+  "counters",
+  "base10_flats",
+  "balance",
+  "weights",
+  "tiles"
+ ],
+ "materials": [
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "45 cubes per student (495 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 45,
+   "class_total": 495,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 4 rows of 45 cubes (or 4 strips of 45 minutes).",
+   "sources": [
+    "We Do (slide 13)",
+    "You Do (slide 17)",
+    "4 · ★★★"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fact card, bar model frames, a time number line, play money (QR notes, dh coins), a measuring jug.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "12 plates per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Fill a 250 mL cup from a 1 L jug: 4 cups empty it.",
+   "sources": [
+    "We Do (slide 11)",
+    "You Do (slide 17)",
+    "4 · ★★★"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Pay QR 3.75: change a QR 1 note for 100 dh, pay 75 dh and QR 3.",
+   "sources": [
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "You Do (slide 21)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Move the minute hand of a clock once around from 3:00.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 8)",
+    "You Do (slide 16)",
+    "3 · ★★",
+    "Exit 2"
+   ]
+  },
+  {
+   "id": "containers",
+   "item": "Jugs, cups and containers with water or rice",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "picture card of the jug scale",
+   "used_in": "lesson",
+   "example": "2 L is 2 jugs: 4 + 4 = 8 cups.",
+   "sources": [
+    "Check 5",
+    "We Do (slide 11)",
+    "Exit 1",
+    "You Do (slide 20)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 6 rows of 7 counters.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "5 flats per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 500 with 5 hundred flats.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "balance",
+   "item": "Balance scale",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "picture card of the scale (no real weighing)",
+   "used_in": "warm-up or check only",
+   "example": "Put 10 bags of 100 g on a balance: they match 1 kg.",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "weights",
+   "item": "Weights or mass objects (1 kg, 100 g ...)",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Hold a 1 kg bag of rice.",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Cover a 7 by 4 rectangle with square tiles.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "clock",
+   "name": "Clock"
+  },
+  {
+   "id": "coins",
+   "name": "Money (QR notes, dh coins)"
+  },
+  {
+   "id": "convert",
+   "name": "Convert units"
+  }
+ ],
+ "support_line": "Fact card, bar model frames, a time number line, play money (QR notes, dh coins), a measuring jug.",
+ "problems_scanned": 35
+}
