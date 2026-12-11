@@ -3,61 +3,154 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Materials list</title>
-<!-- M9: printable materials list. Open with ?lesson=<slug> (or several: ?lesson=a,b,c for a week).
-     Reads lessons/_kit/materials/<slug>.json. Link here from the print menu or a Materials button. -->
+<title>Materials list and lesson kit</title>
+<!-- M9 materials list + one-PDF lesson kit (Ana, 11 Dec). Open with ?lesson=<slug> (or several: ?lesson=a,b,c for a week).
+     Every printable item is ticked; the teacher unticks what they already have. "Print kit" makes ONE PDF:
+     the materials list, then each ticked printable (enough copies for 10 students + 1 teacher set), then the lesson's
+     sheet.pdf, cards.pdf and extra.pdf (the ticked ones). Real objects stay on the list only.
+     Reads lessons/_kit/materials/<slug>.json; printables from printables.js, pre-rendered to print/<id>[_<variant>].pdf
+     by render_printables.js. pdf-lib from home/vendor (loaded only when building). -->
 <style>
 @font-face{font-family:Andika;src:url(../../player/fonts/andika-400.woff) format('woff');font-weight:400}
 @font-face{font-family:Andika;src:url(../../player/fonts/andika-700.woff) format('woff');font-weight:700}
 *{box-sizing:border-box}
 body{font-family:Andika,Arial,sans-serif;margin:0;background:#eef1f5;color:#111}
-.top{position:sticky;top:0;background:#1F4E8C;color:#fff;display:flex;align-items:center;gap:16px;padding:10px 20px}
+.top{position:sticky;top:0;z-index:2;background:#1F4E8C;color:#fff;display:flex;align-items:center;gap:12px;padding:10px 20px}
 .top h1{font-size:22px;margin:0;flex:1}
-.pbtn{font:700 22px Andika,Arial,sans-serif;background:#FFD23F;color:#111;border:0;border-radius:12px;padding:10px 26px;cursor:pointer;min-height:44px}
+.pbtn{font:700 21px Andika,Arial,sans-serif;background:#FFD23F;color:#111;border:0;border-radius:12px;padding:10px 22px;cursor:pointer;min-height:44px}
+.pbtn.alt{background:#fff;color:#1F4E8C;font-size:17px;padding:8px 16px}
+.pbtn:disabled{opacity:.6;cursor:wait}
+#msg{font-size:15px;color:#fff;min-width:0}
 .page{background:#fff;max-width:210mm;margin:18px auto;padding:14mm 14mm 12mm;box-shadow:0 2px 8px #0002}
 .page+.page{page-break-before:always}
 h2{font-size:26px;margin:0 0 2px}
-.meta{color:#444;font-size:15px;margin-bottom:10px}
+.meta{color:#444;font-size:15px;margin-bottom:8px}
+.how{background:#fff8d6;border-radius:10px;padding:8px 12px;font-size:16px;margin:0 0 10px}
 table{width:100%;border-collapse:collapse;font-size:18px}
 th{text-align:left;font-size:14px;color:#555;border-bottom:2px solid #333;padding:4px 6px}
 td{border-bottom:1px solid #ccc;padding:7px 6px;vertical-align:top}
-td.tick{width:34px}td.tick span{display:inline-block;width:22px;height:22px;border:2px solid #333;border-radius:4px}
+td.tick{width:38px}
+td.tick input{width:24px;height:24px;margin:2px 0 0;accent-color:#1F4E8C;cursor:pointer}
+td.tick .box{display:inline-block;width:22px;height:22px;border:2px solid #333;border-radius:4px}
 .sub{font-size:14px;color:#555}
 tr.wu td{color:#555}
+tr.off td:not(.tick){opacity:.45}
 .tag{display:inline-block;font-size:12px;border:1px solid #888;border-radius:8px;padding:0 6px;margin-left:4px;color:#444}
+.kit{font-size:15px;white-space:nowrap}
+.kit b{color:#1F4E8C}
+.kit .real{color:#7a4b00}
+.kit .soon{color:#888}
 h3{font-size:19px;margin:16px 0 4px}
-ul{margin:4px 0 0;padding-left:22px;font-size:17px}
 .note{font-size:13px;color:#555;margin-top:12px}
-@media print{body{background:#fff}.top{display:none}.page{box-shadow:none;margin:0;max-width:none;padding:0}@page{size:A4;margin:12mm}}
+@media print{body{background:#fff}.top,.how{display:none}.page{box-shadow:none;margin:0;max-width:none;padding:0}@page{size:A4;margin:12mm}
+  td.tick input{display:none}td.tick::before{content:"";display:inline-block;width:20px;height:20px;border:2px solid #333;border-radius:4px}tr.off td:not(.tick){opacity:1}}
 </style>
 </head>
 <body>
-<div class="top"><h1 id="head">Materials list</h1><button class="pbtn" onclick="window.print()">Print</button></div>
+<div class="top"><h1 id="head">Materials list</h1><span id="msg"></span>
+  <button class="pbtn alt" onclick="window.print()">Print list only</button>
+  <button class="pbtn" id="kitBtn">Print kit (one PDF)</button></div>
 <div id="out"></div>
+<script src="printables.js"></script>
 <script>
 (async function () {
+  const P = window.AwsajPrintables;
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'})[c]);
   const slugs = (new URLSearchParams(location.search).get('lesson') || '').split(',').map(s => s.trim()).filter(s => /^[a-z0-9-]+$/.test(s));
-  const out = document.getElementById('out');
-  if (!slugs.length) { out.innerHTML = '<div class="page">Add ?lesson=&lt;lesson&gt; to the address.</div>'; return; }
+  const out = document.getElementById('out'), msg = document.getElementById('msg'), kitBtn = document.getElementById('kitBtn');
+  if (!slugs.length) { out.innerHTML = '<div class="page">Add ?lesson=&lt;lesson&gt; to the address.</div>'; kitBtn.disabled = true; return; }
+  const lessons = [];
   let html = '';
   for (const slug of slugs) {
     let d;
     try { d = await (await fetch(slug + '.json')).json(); } catch (e) { html += `<div class="page">No materials list for ${esc(slug)}.</div>`; continue; }
-    const rows = d.materials.map(m => `<tr class="${m.used_in === 'lesson' ? '' : 'wu'}"><td class="tick"><span></span></td>
+    const L = { slug, grade: d.grade, title: d.title, class_size: d.class_size, rows: [], papers: [] };
+    lessons.push(L);
+    const rows = d.materials.map((m, i) => {
+      // what the kit prints for this row: its own printable, or (for a real object) a paper stand-in the teacher can tick
+      const pid = P.mapId(m.id), standIn = m.type === 'real' && !!pid;
+      const variant = pid ? P.variantFor(pid, { grade: d.grade, title: d.title, text: m.example }) : '';
+      const pagesPer = pid ? P.pages(pid, variant).length : 0;
+      const copies = pid ? P.sheetsFor(pid, m.class_total, variant) : 0;
+      const row = { key: slug + ':' + i, item: m.item, amount: m.amount.split(' (')[0], pid, variant, copies, pagesPer,
+        real: m.type === 'real', on: !!pid && !standIn };
+      L.rows.push(row);
+      let kit;
+      if (pid && !standIn) kit = `<b>${copies * pagesPer} page${copies * pagesPer > 1 ? 's' : ''}</b><div class="sub">${esc(P.ITEMS[pid].name)}${variant ? ' ' + esc(variant.replace('-', ' to ')) : ''}</div>`;
+      else if (standIn) kit = `<span class="real">Real object</span><div class="sub">No real one? Tick it:<br>${copies * pagesPer} page${copies * pagesPer > 1 ? 's' : ''} of ${esc(P.ITEMS[pid].name.toLowerCase())}</div>`;
+      else if (m.type === 'real') kit = `<span class="real">Real object</span>${m.print_instead ? `<div class="sub">No real one? ${esc(m.print_instead)}</div>` : ''}`;
+      else kit = `<span class="soon">Printable coming soon</span>`;
+      return `<tr class="${m.used_in === 'lesson' ? '' : 'wu'}${row.on ? '' : (pid ? ' off' : '')}" data-k="${esc(row.key)}"><td class="tick">${pid ? `<input type="checkbox"${row.on ? ' checked' : ''} aria-label="Print ${esc(m.item)}">` : '<span class="box"></span>'}</td>
       <td><b>${esc(m.item)}</b>${m.used_in === 'lesson' ? '' : '<span class="tag">warm-up / check</span>'}
-      ${m.print_instead ? `<div class="sub">No real one? Print: ${esc(m.print_instead)}</div>` : ''}
       <div class="sub">Used in: ${esc((m.sources || []).filter(x => !/^Support/.test(x)).map(x => x.replace(/ \(slide (\d+)\)/, ', slide $1')).join(' · ') || 'the whole lesson')}</div></td>
-      <td>${esc(m.amount.split(' (')[0])}<div class="sub">${esc((m.amount.match(/\((.*)\)/) || ['', ''])[1])}</div></td>
-      <td>${m.type === 'print' ? 'Print' : 'Real'}</td></tr>`).join('');
-    const papers = (d.printouts || []).map(p => `<li>${esc(p.item)}: ${esc(p.amount)}</li>`).join('');
+      <td>${esc(row.amount)}<div class="sub">${esc((m.amount.match(/\((.*)\)/) || ['', ''])[1])}</div></td>
+      <td class="kit">${kit}</td></tr>`;
+    }).join('');
+    const papers = (d.printouts || []).map((p, i) => { const key = slug + ':p' + i;
+      L.papers.push({ key, item: p.item, file: p.file, amount: p.amount, on: true });
+      return `<tr data-k="${esc(key)}"><td class="tick"><input type="checkbox" checked aria-label="Print ${esc(p.item)}"></td><td><b>${esc(p.item)}</b></td><td>${esc(p.amount)}</td><td class="kit"><b>1 copy</b><div class="sub">copy it for the class</div></td></tr>`; }).join('');
     html += `<div class="page"><h2>${esc(d.title)}</h2><div class="meta">${esc(d.grade)} · Materials list · class of ${d.class_size} students + 1 teacher set</div>
-      <table><thead><tr><th></th><th>Item</th><th>How many</th><th>Type</th></tr></thead><tbody>${rows}</tbody></table>
-      ${papers ? `<h3>Printouts</h3><ul>${papers}</ul>` : ''}
-      <div class="note">Tick each item when it is ready. Grey rows are only for the warm-up or check.</div></div>`;
+      <div class="how">Ticked items go into the kit PDF. <b>Untick what you already have.</b> Real objects stay on the list.</div>
+      <table><thead><tr><th></th><th>Item</th><th>How many</th><th>In the kit</th></tr></thead><tbody>${rows}</tbody></table>
+      ${papers ? `<h3>Lesson papers</h3><table><tbody>${papers}</tbody></table>` : ''}
+      <div class="note">Grey rows are only for the warm-up or check. Print at 100% (Actual size) so rulers and base 10 pieces are true to size.</div></div>`;
   }
   out.innerHTML = html;
-  document.getElementById('head').textContent = slugs.length > 1 ? 'Materials lists (' + slugs.length + ' lessons)' : 'Materials list';
+  document.getElementById('head').textContent = slugs.length > 1 ? 'Materials and kits (' + slugs.length + ' lessons)' : 'Materials list and lesson kit';
+
+  const find = k => { for (const L of lessons) for (const r of L.rows.concat(L.papers)) if (r.key === k) return r; };
+  out.addEventListener('change', e => { const tr = e.target.closest('tr[data-k]'); if (!tr) return; const r = find(tr.dataset.k);
+    if (r) { r.on = e.target.checked; tr.classList.toggle('off', !r.on); } });
+
+  /* ---------- the one-PDF kit ---------- */
+  let libP = null;
+  const loadLib = () => libP || (libP = new Promise((ok, no) => { if (window.PDFLib) return ok(window.PDFLib);
+    const s = document.createElement('script'); s.src = '../../../home/vendor/pdf-lib.min.js';
+    s.onload = () => ok(window.PDFLib); s.onerror = () => { libP = null; no(new Error('The PDF tool could not load.')); }; document.head.appendChild(s); }));
+  const bytes = async u => { try { const r = await fetch(u, { cache: 'no-cache' }); return r.ok ? await r.arrayBuffer() : null; } catch (e) { return null; } };
+  // Helvetica only knows Latin-1: swap the few other characters the lists use
+  const plain = s => String(s).replace(/[−–—]/g, '-').replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/·/g, '-').replace(/[^\x20-\xFF]/g, '');
+
+  function listPage(doc, fonts, L) {
+    const { rgb } = window.PDFLib, pg = doc.addPage([595.28, 841.89]), M = 42, W = 595.28 - 2 * M;
+    let y = 790;
+    const t = (s, x, yy, size, bold, col) => pg.drawText(plain(s), { x, y: yy, size, font: bold ? fonts.b : fonts.r, color: col || rgb(0.07, 0.07, 0.07) });
+    const fit = (s, size, max, bold) => { s = plain(s); const f = bold ? fonts.b : fonts.r; while (s.length > 3 && f.widthOfTextAtSize(s, size) > max) s = s.slice(0, -2); return s; };
+    t(L.title, M, y, 20, 1, rgb(0.12, 0.31, 0.55)); y -= 18;
+    t(`${L.grade} - Materials list - class of ${L.class_size} students + 1 teacher set`, M, y, 10.5, 0, rgb(0.3, 0.3, 0.3)); y -= 26;
+    const head = () => { t('Item', M + 26, y, 9.5, 1, rgb(0.35, 0.35, 0.35)); t('How many', M + 270, y, 9.5, 1, rgb(0.35, 0.35, 0.35)); t('Where from', M + 400, y, 9.5, 1, rgb(0.35, 0.35, 0.35));
+      pg.drawLine({ start: { x: M, y: y - 5 }, end: { x: M + W, y: y - 5 }, thickness: 1.2 }); y -= 22; };
+    head();
+    const row = (item, amount, where) => {
+      pg.drawRectangle({ x: M + 2, y: y - 3, width: 13, height: 13, borderWidth: 1.2, borderColor: rgb(0.2, 0.2, 0.2) });
+      t(fit(item, 11.5, 238, 1), M + 26, y, 11.5, 1); t(fit(amount, 10.5, 125), M + 270, y, 10.5); t(fit(where, 10, W - 400), M + 400, y, 10, 0, rgb(0.25, 0.25, 0.25));
+      pg.drawLine({ start: { x: M, y: y - 9 }, end: { x: M + W, y: y - 9 }, thickness: 0.4, color: rgb(0.75, 0.75, 0.75) }); y -= 25; };
+    L.rows.forEach(r => row(r.item, r.amount, r.on ? `In this kit (${r.copies * r.pagesPer} pages)` : r.real ? 'Real object: get it out' : r.pid ? 'You have it' : 'Get it out (no printable yet)'));
+    if (L.papers.length) { y -= 10; t('Lesson papers', M, y, 13, 1); y -= 22; L.papers.forEach(p => row(p.item, p.amount, p.on ? 'In kit: 1 copy to photocopy' : 'Not in this kit')); }
+    y -= 8; t('Tick each item when it is ready. Print at 100% (Actual size).', M, y, 10, 0, rgb(0.35, 0.35, 0.35));
+  }
+
+  kitBtn.onclick = async () => {
+    kitBtn.disabled = true; msg.textContent = 'Making the PDF...';
+    try {
+      const { PDFDocument, StandardFonts } = await loadLib();
+      const doc = await PDFDocument.create(), fonts = { r: await doc.embedFont(StandardFonts.Helvetica), b: await doc.embedFont(StandardFonts.HelveticaBold) };
+      const missing = [], cache = {};
+      const add = async (url, copies) => { if (!(url in cache)) { const b = await bytes(url); cache[url] = b ? await PDFDocument.load(b) : null; }
+        const src = cache[url]; if (!src) return false;
+        for (let c = 0; c < copies; c++) (await doc.copyPages(src, src.getPageIndices())).forEach(p => doc.addPage(p));
+        return true; };
+      for (const L of lessons) {
+        listPage(doc, fonts, L);
+        for (const r of L.rows) if (r.on && r.pid) { if (!await add(`print/${r.pid}${r.variant ? '_' + r.variant : ''}.pdf`, r.copies)) missing.push(r.item); }
+        for (const p of L.papers) if (p.on) { if (!await add('../../../' + p.file, 1)) missing.push(p.item); }
+      }
+      const url = URL.createObjectURL(new Blob([await doc.save()], { type: 'application/pdf' }));
+      window.open(url, '_blank');
+      msg.textContent = `Done: ${doc.getPageCount()} pages.` + (missing.length ? ' Not found: ' + missing.join(', ') + '.' : '');
+    } catch (e) { msg.textContent = e.message || 'The PDF could not be made.'; }
+    kitBtn.disabled = false;
+  };
 })();
 </script>
 </body>
