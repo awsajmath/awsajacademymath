@@ -85,7 +85,7 @@ def collect():
         srows, sk = cs.strand_rows(strand)
         skipped += sk
         for r in srows:
-            t = cs.classify(r["text"], r["grade"], nyet, rules)
+            t = cs.classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
             k = (r["lesson"], r["part"], r["n"])
             if not t or k in seen:
                 continue
@@ -109,7 +109,7 @@ def collect():
             k = (r["lesson"], "warm", r["n"])
             if k in seen:
                 continue
-            t = cs.classify(r["text"], r["grade"], nyet, rules)
+            t = cs.classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
             if t:
                 seen.add(k)
                 out.append((r["grade"], r["lesson"], "warm", r["n"], t, cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ())), r["text"]))

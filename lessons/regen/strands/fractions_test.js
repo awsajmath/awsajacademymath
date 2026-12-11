@@ -166,7 +166,7 @@ const solve = {
     return { answer: [String(a.at), String(a.d), String(b.at), String(b.d)], score: [f, lo] };
   },
   fractions_order(p) {
-    const fr = p.frame.split(/,\s+/).map((s) => parseQ(s)), up = /smallest to greatest/.test(p.prompt);
+    const fr = p.frame.split(/,\s+/).map((s) => parseQ(s)), up = /smallest to greatest|ascending order/.test(p.prompt);
     const s = fr.slice().sort((a, b) => (up ? 1 : -1) * (a[0] * b[1] - b[0] * a[1]));
     const rank = fr.every((f) => f[1] === fr[0][1]) ? 0 : fr.every((f) => f[0] === fr[0][0]) ? 1 : 2;
     return { answer: s.flatMap((f) => [String(f[0]), String(f[1])]), score: [rank, fr.length] };
@@ -530,7 +530,7 @@ leak.fractions_order = (p, text) => { const a = solve.fractions_order(p).answer,
 
 const G = ['G3', 'G4', 'G5'];
 const params = {
-  fractions_order: [{ dir: 'up' }, { dir: 'down' }],
+  fractions_order: [{ dir: 'up' }, { dir: 'down' }, { dir: 'up', word: 'order' }, { dir: 'down', word: 'order' }],
   fractions_dec_order: [{ dir: 'up' }, { dir: 'down' }],
   fractions_addsub: [{ op: '+' }, { op: '−' }],
   fractions_dec_addsub: [{ op: '+' }, { op: '−' }],

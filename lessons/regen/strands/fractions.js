@@ -452,7 +452,7 @@
       }
       throw new Error('order');
     },
-    build: function (v) {
+    build: function (v, P) {
       var list = v.sorted.map(function (f) { return F(f[0], f[1]); }), ans = [], groups = [];
       v.sorted.forEach(function (f, i) { ans.push(String(f[0]), String(f[1])); groups.push([2 * i, 2 * i + 1]); });
       var sameD = v.sorted.every(function (f) { return f[1] === v.sorted[0][1]; }), sameN = v.sorted.every(function (f) { return f[0] === v.sorted[0][0]; });
@@ -460,7 +460,8 @@
         change: sameD ? 'look at the tops' : sameN ? 'bigger bottom, smaller parts' : 'all in ' + denWord(v.sorted.reduce(function (L, f) { return lcm(L, f[1]); }, 1)),
         say: sameD ? 'The parts are the same size. Compare how many.' : sameN ? 'Fewer parts in the whole means bigger parts.' : 'Change them to the same denominator first.' };
       return {
-        prompt: 'Write the fractions from ' + (v.up ? 'smallest to greatest.' : 'greatest to smallest.'), frame: v.shown.map(function (f) { return F(f[0], f[1]); }).join(',  '),
+        // params.word 'order': the lesson's own words, "in ascending order" / "in descending order"
+        prompt: P && P.word === 'order' ? 'Write the fractions in ' + (v.up ? 'ascending' : 'descending') + ' order.' : 'Write the fractions from ' + (v.up ? 'smallest to greatest.' : 'greatest to smallest.'), frame: v.shown.map(function (f) { return F(f[0], f[1]); }).join(',  '),
         ans: ans, join: ', ', leak: 'joined',
         steps: [first, { text: v.up ? 'Find the smallest.' : 'Find the greatest.', change: list[0], say: (v.up ? 'The smallest is ' : 'The greatest is ') + list[0] + '.' },
           { text: 'Write them in order.', change: list.join(', '), say: 'In order: ' + list.join(', ') + '.' }],

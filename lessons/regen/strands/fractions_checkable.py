@@ -62,7 +62,7 @@ def report(json_out=None, list_kind=None):
     tot, by_grade = Counter(), {}
     listed = []
     for r in rows:
-        t = cs.classify(r["text"], r["grade"], nyet, rules)
+        t = cs.classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
         k = kind(r["text"], r["answer"])
         g = by_grade.setdefault(r["grade"], Counter())
         for c in (tot, g):

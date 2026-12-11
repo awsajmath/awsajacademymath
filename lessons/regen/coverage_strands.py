@@ -23,6 +23,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 import coverage as cpv  # noqa: E402  (read only: KIT path; its reader is copied below)
+sys.path.insert(0, str(HERE / "strands"))
+import multdiv_params  # noqa: E402  (the Multiplication and Division types' own wording and size-class params)
 
 GRADE_ORDER = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 
@@ -67,19 +69,35 @@ def strand_rows(strand_id):
                 if not isinstance(p, dict):
                     continue
                 t = _text(p.get("prompt")) + " | " + _text(p.get("work") or p.get("q"))
-                pic = pic_numbers(_text(p.get("svg")) + " " + " ".join(re.findall(r"<svg.*?</svg>", t, flags=re.S)))
+                svg = _text(p.get("svg")) + " " + " ".join(re.findall(r"<svg.*?</svg>", t, flags=re.S))
+                pic = pic_numbers(svg)
                 t = re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)
                 t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
                 ans = p.get("a")
                 out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t, answer="" if ans is None else html.unescape(_text(ans) if not isinstance(ans, (int, float)) else str(ans)),
-                                pic=pic))
+                                pic=pic, pictext=pic_text(svg)))
     return out, skipped
+
+
+class PicRule:
+    """a rule that also reads the lesson problem's picture: "pattern" on the words and "pic" on the picture's own text
+    (its SVG labels in order, pic_text: "1 3 6 = × 2 × 2" for 1/3 = ?/6). Its search() on the words alone never matches,
+    so a caller that has no picture (a paper problem) never gets it; classify(..., pic=row["pictext"]) does."""
+    def __init__(self, pattern, pic):
+        self.rx, self.pic = re.compile(pattern, re.I), re.compile(pic)
+
+    def search(self, text):
+        return None
+
+    def match(self, text, pic):
+        return bool(pic) and self.rx.search(text) is not None and self.pic.search(pic) is not None
 
 
 def load_rules(f):
     d = json.loads(f.read_text())
     nyet = re.compile(d["not_yet"], re.I) if d.get("not_yet") else None
-    rules = [(r["type"], re.compile(r["pattern"], re.I), set(r.get("grades", " ".join(GRADE_ORDER)).split())) for r in d["rules"]]
+    rules = [(r["type"], PicRule(r["pattern"], r["pic"]) if r.get("pic") else re.compile(r["pattern"], re.I),
+              set(r.get("grades", " ".join(GRADE_ORDER)).split())) for r in d["rules"]]
     return d["strand"], nyet, rules
 
 
@@ -194,10 +212,16 @@ def story_kind(text, grade):
     return None
 
 
-def classify(text, grade, nyet, rules):
+def classify(text, grade, nyet, rules, pic=""):
+    """pic: the picture's own text (row["pictext"]), for the rules with a "pic" pattern (read first: they are narrow, the
+    words alone are only "Complete. [PIC]")"""
     fe = for_each(text, grade)
     if fe:
         return fe
+    if pic:
+        for t, rx, grades in rules:
+            if isinstance(rx, PicRule) and grade in grades and rx.match(text, pic):
+                return t
     story = "multdiv_story" if any(t == "multdiv_story" for t, rx, g in rules) and story_kind(text, grade) else None
     if nyet and nyet.search(text):
         return story
@@ -225,6 +249,12 @@ def pic_numbers(svg):
     none ("What fraction is shaded?", a part-whole model)"""
     labels = re.findall(r"<text\b[^>]*>(.*?)</text>", svg or "", flags=re.S)
     return [x for lab in labels for x in NUM_RX.findall(html.unescape(re.sub(r"<[^>]+>", " ", lab)))]
+
+
+def pic_text(svg):
+    """the picture's own text, its SVG labels in order ("1 3 6 = × 2 × 2"), for the rules with a "pic" pattern"""
+    labels = re.findall(r"<text\b[^>]*>(.*?)</text>", svg or "", flags=re.S)
+    return " ".join(x for x in (re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", lab))).strip() for lab in labels) if x)
 
 
 def size_key(text):
@@ -288,6 +318,8 @@ def wording_params(t, text):
     elif t in ("fractions_order", "fractions_dec_order"):
         if re.search(r"greatest to (smallest|least)|largest to smallest|greatest first|descending", text, re.I):
             P["dir"] = "down"
+        if t == "fractions_order" and re.search(r"\b(?:ascending|descending) order", text, re.I):
+            P["word"] = "order"  # keep the lesson's word: "Write the fractions in ascending order."
     elif t == "fractions_dec_convert":
         if re.search(r"as a fraction|to a fraction|fraction form", text, re.I):
             P["dir"] = "tofrac"
@@ -295,6 +327,8 @@ def wording_params(t, text):
         # the lesson's own words (Tim, 5 Dec): "Is Tiny right?" regenerates as Yes / No, otherwise True or False
         if re.search(r"\bIs \w+ (right|correct)\?", text) and not re.search(r"True or False", text, re.I):
             P["ask"] = "yesno"
+        elif t.startswith("check_as") and re.search(r"\bYes\b", text):
+            P["ask"] = "yesno"  # "Are 18 and 92 complements to 100? | Yes / No"
         if t.endswith("_fraction") and re.search(r"\d+ \d+/\d+ × \d", text):
             P["k"] = "mixtimes"  # a mixed number times a whole number
         elif t.endswith("_fraction") and re.search(r"\d/\d+ ÷ \d", text):
@@ -376,6 +410,8 @@ def params_for(t, text, grade, answer="", pic=()):
         P["n"] = cpv.key_number(t, text, "" if re.search(r"\d", text) else answer or "")  # the answer only when the words have no number
         return P
     P.update(wording_params(t, text))
+    if t.startswith("multdiv_"):
+        P.update(multdiv_params.wording(t, text))  # h, m, factor/parts, op, dir and the size class (c, k, big)
     if t in ("fractions_compare", "fractions_order"):
         k = frac_kind(t, _fracs(text) if len(_fracs(text)) >= 2 else _fracs(answer or ""))
         if k:
@@ -419,6 +455,7 @@ _WHOLE_SENTENCE = re.compile(r"(?<![\d.,])\d[\d,]*(?: [+−×÷] (?:\d[\d,]*(?![
 
 
 def _size_text(t, text):
+    text = re.sub(r"\b(?:next|missing|first|last) \d (?:terms|numbers)\b", " ", text)  # "Find the next 2 terms": a count, not a size
     if t.startswith("fractions_dec_") and re.search(r"\d\.\d", text):
         cut = _WHOLE_SENTENCE.sub(" ", text)
         if re.search(r"\d", cut):
@@ -450,7 +487,7 @@ def run(f, nsamples):
     by_type, by_grade, total_grade, lessons = Counter(), defaultdict(Counter), Counter(), defaultdict(set)
     samples = defaultdict(list)
     for r in rs:
-        t = classify(r["text"], r["grade"], nyet, rules)
+        t = classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
         key = t or "not yet"
         total_grade[r["grade"]] += 1
         by_type[key] += 1

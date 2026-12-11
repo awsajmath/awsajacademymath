@@ -4,6 +4,13 @@
  "not_yet_note": "Starts with an exception for the check_* rules (True or False for one number sentence, lessons/regen/types/check.js): those problems are matched, the rest of not_yet is unchanged.",
  "rules": [
   {
+   "type": "fractions_equiv",
+   "grades": "G3 G4 G5",
+   "pattern": "^\\| Complete\\. \\[PIC\\]$",
+   "pic": "^(\\d+) ([2-9]|\\d\\d+) (?:(\\d+) = × (\\d+) × \\4|= (\\d+))$",
+   "note": "a Check whose problem is all in the picture: a/b = ?/c (its labels '1 3 6 = × 2 × 2' or '1 2 = 4'); coverage_strands.PicRule"
+  },
+  {
    "type": "multdiv_fact",
    "grades": "G3 G4 G5",
    "pattern": "^\\| (?:Complete\\. )?(?:(?:[2-9]|1[0-2]) × (?:[2-9]|1[12])|(?:[2-9]|[1-9]\\d|1[0-4]\\d) ÷ (?:[2-9]|1[12])) =\\s*$"

@@ -58,7 +58,7 @@ def audit(before=False):
         strand, nyet, rules = cs.load_rules(f)
         rs, _ = cs.strand_rows(strand)
         for r in rs:
-            t = cs.classify(r["text"], r["grade"], nyet, rules)
+            t = cs.classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
             if t and t not in cpv.GRADES:
                 items.append((t, r, cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ()))))
     params = [dict(grade=r["grade"]) for t, r, P in items] if before else cs.tiers_for([(t, P) for t, r, P in items])

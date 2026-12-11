@@ -50,7 +50,7 @@ if __name__ == "__main__":
     rs, _ = cs.strand_rows(strand)
     n = ck = cov = covck = 0
     for r in rs:
-        t = cs.classify(r["text"], r["grade"], nyet, rules)
+        t = cs.classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
         c = checkable(r["text"], r["answer"], r["grade"])
         n += 1; ck += c; cov += bool(t); covck += bool(t) and c
     print(f"addition-subtraction: covered {cov} of {n} ({100 * cov / n:.0f}%); checkable {ck}; covered checkable {covck} of {ck} "

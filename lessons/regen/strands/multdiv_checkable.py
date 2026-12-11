@@ -83,7 +83,7 @@ def main():
         strand, nyet, rules = cs.load_rules(HERE / "multdiv_rules.json")
         rs, _ = cs.strand_rows(strand)
         for r in rs:
-            r["type"] = cs.classify(r["text"], r["grade"], nyet, rules)
+            r["type"] = cs.classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
     tot = {"check": 0, "draw": 0, "explain": 0, "open": 0, "pk_open": 0}
     cov = dict.fromkeys(tot, 0)
     for r in rs:

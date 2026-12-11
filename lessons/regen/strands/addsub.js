@@ -376,8 +376,8 @@
     return out;
   }
   Regen.register('addsub_column', {
-    label: 'Column addition and subtraction', grades: ['G2', 'G3', 'G4'],
-    defaults: { G2: { D: 3, ex: 1 }, G3: { D: 3, ex: 2 }, G4: { D: 5, ex: 1 } },
+    label: 'Column addition and subtraction', grades: ['G2', 'G3', 'G4', 'G5'],
+    defaults: { G2: { D: 3, ex: 1 }, G3: { D: 3, ex: 2 }, G4: { D: 5, ex: 1 }, G5: { D: 6, ex: 2 } },
     tiers: function () {
       var list = [{ D: 2, ex: 0, simple: 1 }, { D: 2, ex: 1 }];
       for (var D = 3; D <= 6; D++) { list.push({ D: D, ex: 0, simple: 1 }); list.push({ D: D, ex: 1 }); list.push({ D: D, ex: 2 }); }

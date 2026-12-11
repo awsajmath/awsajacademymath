@@ -365,8 +365,8 @@ function solveTF(p) {
   return { truth, right, answer: [['A', 'B'][right]], correct: [right], score };
 }
 S.check_asdiff = S.check_asbond = solveTF;
-// the choice cards are checked here (strands_test.js checkProblem has digit boxes only): params [] keeps them out of its loop
-Object.assign(module.exports.params, { check_asdiff: [], check_asbond: [] });
+// strands_test.js checkProblem checks choice cards too (solver's right === choices.right); the extra checks below add the card's own rules
+Object.assign(module.exports.params, { check_asdiff: [{}, { ask: 'yesno' }], check_asbond: [{}, { ask: 'yesno' }] });
 const extra0 = module.exports.extra;
 module.exports.extra = function (H, runs) {
   const R = H.R, BANNED = /\btest\b|\bTA\b|—|colour|favourite|centre|metre|litre|grey|behaviour|neighbour/i;

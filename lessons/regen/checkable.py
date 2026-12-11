@@ -112,7 +112,7 @@ def strand_tables(which):
             if which not in ("all", f.stem.replace("_rules", "")):
                 continue
             rows, _ = cs.strand_rows(strand)
-            out.append((strand, [(r, bool(cs.classify(r["text"], r["grade"], nyet, rules))) for r in rows]))
+            out.append((strand, [(r, bool(cs.classify(r["text"], r["grade"], nyet, rules, r.get("pictext", "")))) for r in rows]))
     return out
 
 

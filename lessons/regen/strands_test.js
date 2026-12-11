@@ -84,9 +84,13 @@ function checkProblem(mod, p, what) {
   const s = mod.solve[p.type](p, H);
   const strip = (a) => String(a).replace(/[,.]/g, '');
   ok(JSON.stringify(s.answer.map(strip)) === JSON.stringify(p.answerParts), what + ': answer is correct');
-  ok(p.answerDigits.length === p.boxes.length && p.boxes.length === p.answerParts.length, what + ': answerDigits matches boxes');
+  // a choice card (A True / B False, circle one): no digit boxes; the solver's own right choice must be the card's
+  if (p.choices) {
+    ok(p.boxes.length === 0 && p.answerDigits.length === 0, what + ': a choice card has no digit boxes');
+    if (p.choices.style !== 'rows') ok(s.right === p.choices.right, what + ': exactly the one right choice');
+  } else ok(p.answerDigits.length === p.boxes.length && p.boxes.length === p.answerParts.length, what + ': answerDigits matches boxes');
   // joined boxes: one space per digit, commas between spaces, decimal circles only for a point
-  p.answerParts.forEach((pt, i) => {
+  if (!p.choices) p.answerParts.forEach((pt, i) => {
     const shown = String(s.answer[i] || ''), b = p.boxes[i];
     if (b.symbol) { ok(b.n === 1 && /^[<>=]$/.test(pt), what + ': symbol box'); return; }
     // an optional empty box: a part of spaces only, blank in the key too (meta.emptyOk; e.g. a G5 factor-pair row not needed)
@@ -99,7 +103,8 @@ function checkProblem(mod, p, what) {
   ok(p.boxSize === BOX_CM[p.grade], what + ': box size for the grade');
   // no answer on the student page
   const text = R.studentText(p);
-  if (mod.leak && mod.leak[p.type]) ok(!mod.leak[p.type](p, text, H), what + ': answer not on the student page');
+  if (p.choices) { /* the choices are on the page by design (regen.js leaks); the solver proves exactly one is right */ }
+  else if (mod.leak && mod.leak[p.type]) ok(!mod.leak[p.type](p, text, H), what + ': answer not on the student page');
   else if (p.boxes.some((b) => b.symbol)) ok(!/[<>=]/.test(p.frame), what + ': answer not on the student page');
   else if (p.leak === 'joined') ok(text.replace(/\s+/g, ' ').indexOf(p.answer) < 0, what + ': answer not on the student page');
   else {
@@ -109,7 +114,8 @@ function checkProblem(mod, p, what) {
   // steps: 2 to 6 short steps with teacher words; the last one gives the answer
   ok(p.steps.length >= 2 && p.steps.length <= 6, what + ': 2 to 6 steps');
   ok(p.steps.every((st) => st.text && st.text.split(' ').length <= 12 && st.say && st.change != null), what + ': each step is short, with teacher words');
-  ok(String(p.steps[p.steps.length - 1].change).indexOf(s.answer[s.answer.length - 1]) >= 0, what + ': the last step fills the answer');
+  const lastAns = p.choices && p.choices.style === 'list' ? p.choices.items[p.choices.right] : s.answer[s.answer.length - 1];
+  ok(String(p.steps[p.steps.length - 1].change).indexOf(lastAns) >= 0, what + ': the last step fills the answer');
   // wording
   const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
   ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
