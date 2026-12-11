@@ -1,4 +1,4 @@
-/* Printable materials library (top 15, Ana's order, 11 Dec).
+/* Printable materials library (top 15, Ana's order, 11 Dec; items 16 and up from TODO.md added after).
    One A4 page per call, drawn as plain SVG in millimetres, so it prints true to size at 100% ("Actual size").
    Rules (Ana / Tim): A4; straight dashed cut lines that run edge to edge (one pass on a paper cutter);
    round pieces sit inside square cells; enough for 10 students + 1 teacher set (the kit works out the copies).
@@ -221,6 +221,284 @@
     return [page(b, { title: 'Grid paper (1 cm squares)' })];
   }
 
+  /* ---------- items 16 and up (materials TODO list, 11 Dec) ---------- */
+  const FOLD = '#2f6fc4';
+  const foldLn = (x1, y1, x2, y2) => ln(x1, y1, x2, y2, { s: FOLD, sw: 0.5, dash: '4 1.4 0.8 1.4' });
+  const poly = (pts, o = {}) => `<polygon points="${pts.map(p => r1(p[0]) + ',' + r1(p[1])).join(' ')}" fill="${o.f || 'none'}" stroke="${o.s || C.ink}" stroke-width="${o.sw == null ? 0.5 : o.sw}"${o.dash ? ` stroke-dasharray="${o.dash}"` : ''}/>`;
+  const sector = (cx, cy, r, a0, a1, o = {}) => { // angles in degrees, 0 = up, clockwise
+    const p = a => [cx + Math.sin(a * Math.PI / 180) * r, cy - Math.cos(a * Math.PI / 180) * r], [x0, y0] = p(a0), [x1, y1] = p(a1);
+    return `<path d="M${r1(cx)} ${r1(cy)} L${r1(x0)} ${r1(y0)} A${r1(r)} ${r1(r)} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${r1(x1)} ${r1(y1)} Z" fill="${o.f || 'none'}" stroke="${o.s || C.ink}" stroke-width="${o.sw == null ? 0.5 : o.sw}"/>`; };
+  const at = (cx, cy, r, a) => [cx + Math.sin(a * Math.PI / 180) * r, cy - Math.cos(a * Math.PI / 180) * r];
+  const ccut = (x, y, r) => circ(x, y, r, { s: C.cut, sw: 0.35 }).replace('/>', ' stroke-dasharray="2.2 1.6"/>');
+  const FOLDCUT = 'Cut on the gray dashed lines. Fold on the blue lines.';
+
+  // 16. Place value counters: v = "whole" (1,000s, 100s, 10s, 1s) or "decimal" (1s, tenths, hundredths, thousandths)
+  const PVC = { '1,000': [C.grn, '#fff'], '100': [C.blue, '#fff'], '10': [C.red, '#fff'], '1': [C.yel, C.ink],
+    '0.1': ['#8e5bb5', '#fff'], '0.01': ['#1f9aa0', '#fff'], '0.001': ['#6b7280', '#fff'] };
+  function pvCounters(v) {
+    const vals = v === 'decimal' ? ['1', '0.1', '0.01', '0.001'] : ['1,000', '100', '10', '1'];
+    const { cols, rows, cell } = COUNTER, x0 = (210 - cols * cell) / 2;
+    return [page(cells(x0, 22, cols, rows, cell, cell, (x, y, i, c, r) => { const t = vals[Math.floor(r / 3)], [f, ink] = PVC[t];
+      return circ(x + cell / 2, y + cell / 2, 8.2, { f, sw: 0.6 }) + tx(x + cell / 2, y + cell / 2 + 1.8, t, t.length > 3 ? 4.4 : 5.6, { b: 1, f: ink }); }),
+      { title: v === 'decimal' ? 'Place value counters: 1, 0.1, 0.01, 0.001' : 'Place value counters: 1,000s, 100s, 10s, 1s', how: CUT })];
+  }
+  // 17. Fraction circles in square cells: whole, halves, thirds, fourths, sixths, eighths (same colors as the fraction strips)
+  function fractionCircles() {
+    const ds = [1, 2, 3, 4, 6, 8], col = { 1: '#f7d6d2', 2: '#fbe5c8', 3: '#fdf3cf', 4: '#e0f0d9', 6: '#e2dcf2', 8: '#f6d9ea' };
+    const w = 92, h = 86, x0 = (210 - 2 * w) / 2;
+    return [page(cells(x0, 24, 2, 3, w, h, (x, y, i) => { const d = ds[i], cx = x + w / 2, cy = y + h / 2, R = 38; let b = '';
+      if (d === 1) return circ(cx, cy, R, { f: col[1], sw: 0.8 }) + tx(cx, cy + 2.5, '1 whole', 7, { b: 1 });
+      for (let k = 0; k < d; k++) { b += sector(cx, cy, R, k * 360 / d, (k + 1) * 360 / d, { f: col[d], sw: 0.8 });
+        const [lx, ly] = at(cx, cy, R * 0.6, (k + 0.5) * 360 / d); b += frac(lx, ly - 1.6, 1, d, d > 4 ? 4.2 : 5.2); }
+      return b; }), { title: 'Fraction circles', how: 'Cut out each square, then cut on the lines of the circle' })];
+  }
+  // 18. 2D shape cards, cut on straight lines (name on every card)
+  const SHAPES = [
+    ['circle', '#f5c8b8', null], ['square', '#bcd8ef', [[-20, -20], [20, -20], [20, 20], [-20, 20]]],
+    ['rectangle', '#c9e5c5', [[-26, -14], [26, -14], [26, 14], [-26, 14]]], ['triangle', '#f2e1a8', [[0, -22], [23, 18], [-23, 18]]],
+    ['right triangle', '#d9c4e8', [[-18, -20], [-18, 18], [22, 18]]], ['pentagon', '#f6d9ea', [0, 1, 2, 3, 4].map(k => at(0, 0, 22, k * 72))],
+    ['hexagon', '#e0f0d9', [0, 1, 2, 3, 4, 5].map(k => at(0, 0, 22, 30 + k * 60))], ['octagon', '#fbe5c8', [0, 1, 2, 3, 4, 5, 6, 7].map(k => at(0, 0, 22, 22.5 + k * 45))],
+    ['rhombus', '#d6ebf5', [[0, -22], [16, 0], [0, 22], [-16, 0]]], ['parallelogram', '#f7d6d2', [[-16, -14], [28, -14], [16, 14], [-28, 14]]],
+    ['trapezoid', '#e2dcf2', [[-14, -14], [14, -14], [26, 14], [-26, 14]]], ['kite', '#d9efe9', [[0, -22], [14, -8], [0, 22], [-14, -8]]]];
+  function shapeCards() {
+    const w = 62, h = 64, x0 = (210 - 3 * w) / 2;
+    return [page(cells(x0, 24, 3, 4, w, h, (x, y, i) => { const [nm, f, pts] = SHAPES[i], cx = x + w / 2, cy = y + 28;
+      return (pts ? poly(pts.map(p => [cx + p[0], cy + p[1]]), { f, sw: 0.9 }) : circ(cx, cy, 21, { f, sw: 0.9 })) + tx(cx, y + h - 6, nm, 5, { b: 1 }); }),
+      { title: '2D shape cards', how: CUT })];
+  }
+  // 19. 3D shape nets (one landscape page each). Edges used once are cut lines (gray dashes), edges shared by two faces are folds (blue).
+  function net(faces, title, extra) {
+    const key = (a, b) => [a, b].map(p => r1(p[0]) + ',' + r1(p[1])).sort().join('|'), n = {}, ends = {};
+    faces.forEach(f => f.pts.forEach((p, k) => { const q = f.pts[(k + 1) % f.pts.length], kk = key(p, q); n[kk] = (n[kk] || 0) + 1; ends[kk] = [p, q]; }));
+    let b = faces.map(f => poly(f.pts, { f: f.tab ? '#eeeeee' : f.f || '#e2edf9', s: 'none', sw: 0 }) + (f.tab ? tx(f.pts.reduce((s, p) => s + p[0], 0) / f.pts.length, f.pts.reduce((s, p) => s + p[1], 0) / f.pts.length + 1, 'glue', 2.8, { f: '#777' }) : '')).join('');
+    Object.keys(n).forEach(k => { const [p, q] = ends[k]; b += n[k] > 1 ? foldLn(p[0], p[1], q[0], q[1]) : ln(p[0], p[1], q[0], q[1], { s: C.cut, sw: 0.45, dash: '2.2 1.6' }); });
+    return page(b + (extra || ''), { land: 1, title, how: FOLDCUT });
+  }
+  const R = (x, y, w, h, f) => ({ pts: [[x, y], [x + w, y], [x + w, y + h], [x, y + h]], f });
+  const tab = (p, q, away, d = 7) => { // a glue tab on edge p-q, on the side away from the point "away" (the face's middle)
+    const dx = q[0] - p[0], dy = q[1] - p[1], L = Math.hypot(dx, dy), k = Math.min(0.25, d / L);
+    let nx = dy / L * d, ny = -dx / L * d; const mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2;
+    if ((away[0] - mx) * nx + (away[1] - my) * ny > 0) { nx = -nx; ny = -ny; }
+    return { tab: 1, pts: [p, q, [q[0] - dx * k + nx, q[1] - dy * k + ny], [p[0] + dx * k + nx, p[1] + dy * k + ny]] }; };
+  const mid = f => [f.pts.reduce((s, p) => s + p[0], 0) / f.pts.length, f.pts.reduce((s, p) => s + p[1], 0) / f.pts.length];
+  // box net: a row of 4 side faces (widths w0, w1, w0, w1, height c) with the top and bottom on the 2nd face; 7 glue tabs
+  function boxNet(x, y, w0, w1, c, title) {
+    const F1 = '#e2edf9', F2 = '#fdf3cf', y1 = y + w0, y2 = y1 + c, xs = [x, x + w0, x + w0 + w1, x + 2 * w0 + w1, x + 2 * w0 + 2 * w1];
+    const f = [R(xs[0], y1, w0, c, F2), R(xs[1], y1, w1, c, F1), R(xs[2], y1, w0, c, F2), R(xs[3], y1, w1, c, F1), R(xs[1], y, w1, w0, F2), R(xs[1], y2, w1, w0, F2)];
+    const t = (i, p, q) => tab(p, q, mid(f[i]));
+    f.push(t(3, [xs[4], y1], [xs[4], y2]), t(0, [xs[0], y1], [xs[1], y1]), t(0, [xs[0], y2], [xs[1], y2]), t(2, [xs[2], y1], [xs[3], y1]),
+      t(2, [xs[2], y2], [xs[3], y2]), t(3, [xs[3], y1], [xs[4], y1]), t(3, [xs[3], y2], [xs[4], y2]));
+    return net(f, title);
+  }
+  function nets() {
+    const out = [], F1 = '#e2edf9', F2 = '#fdf3cf';
+    out.push(boxNet(60, 34, 44, 44, 44, 'Net of a cube (4.4 cm)'));
+    out.push(boxNet(40, 34, 36, 70, 46, 'Net of a cuboid (7 cm by 3.6 cm by 4.6 cm)'));
+    { const s = 50, L = 110, th = s * Math.sqrt(3) / 2, x = (297 - L) / 2, y = 30; // triangular prism: 3 rectangles stacked, a triangle left and right of the middle one
+      const f = [R(x, y, L, s, F1), R(x, y + s, L, s, F2), R(x, y + 2 * s, L, s, F1),
+        { pts: [[x, y + s], [x, y + 2 * s], [x - th, y + 1.5 * s]], f: F2 }, { pts: [[x + L, y + s], [x + L, y + 2 * s], [x + L + th, y + 1.5 * s]], f: F2 }];
+      const a = mid(f[0]), c = mid(f[2]);
+      f.push(tab([x, y + 3 * s], [x + L, y + 3 * s], c), tab([x, y], [x, y + s], a), tab([x + L, y], [x + L, y + s], a), tab([x, y + 2 * s], [x, y + 3 * s], c), tab([x + L, y + 2 * s], [x + L, y + 3 * s], c));
+      out.push(net(f, 'Net of a triangular prism')); }
+    { const s = 60, hgt = 56, cx = 148.5, cy = 114, h2 = s / 2; // square-based pyramid
+      const A = [cx - h2, cy - h2], B = [cx + h2, cy - h2], Cc = [cx + h2, cy + h2], D = [cx - h2, cy + h2];
+      const T = [[A, B, [cx, cy - h2 - hgt]], [B, Cc, [cx + h2 + hgt, cy]], [Cc, D, [cx, cy + h2 + hgt]], [D, A, [cx - h2 - hgt, cy]]].map(p => ({ pts: p, f: F1 }));
+      const f = [{ pts: [A, B, Cc, D], f: F2 }].concat(T);
+      T.forEach(t => f.push(tab(t.pts[1], t.pts[2], mid(t), 6)));
+      out.push(net(f, 'Net of a square-based pyramid')); }
+    { const r = 20, Cf = 2 * Math.PI * r, hh = 70, x = (297 - Cf) / 2 - 4, y = 26 + 2 * r + 2; // cylinder: curved face + 2 circles
+      const rc = R(x, y, Cf, hh, F1), f = [rc, tab([x + Cf, y], [x + Cf, y + hh], mid(rc))];
+      const ex = circ(x + Cf / 2, y - r, r, { f: F2, s: 'none' }) + circ(x + Cf / 2, y + hh + r, r, { f: F2, s: 'none' }) + ccut(x + Cf / 2, y - r, r) + ccut(x + Cf / 2, y + hh + r, r) +
+        tx(148.5, 196, 'Roll the rectangle into a tube and glue the tab. Tape a circle on each end.', 4.2);
+      out.push(net(f, 'Net of a cylinder', ex)); }
+    { const l = 80, rb = 26, ang = 360 * rb / l, cx = 110, cy = 40; // cone: a sector (120°) + the circle base
+      const [x0, y0] = at(cx, cy, l, 180 + ang / 2), [x1, y1] = at(cx, cy, l, 180 - ang / 2);
+      let ex = `<path d="M${r1(cx)} ${r1(cy)} L${r1(x0)} ${r1(y0)} A${l} ${l} 0 0 0 ${r1(x1)} ${r1(y1)} Z" fill="${F1}" stroke="${C.cut}" stroke-width="0.45" stroke-dasharray="2.2 1.6"/>`;
+      ex += circ(225, 110, rb, { f: F2, s: 'none' }) + ccut(225, 110, rb) + tx(148.5, 196, 'Roll the curved piece into a cone and tape it. Tape the circle on the bottom.', 4.2);
+      out.push(page(ex, { land: 1, title: 'Net of a cone', how: 'Cut on the gray dashed lines' })); }
+    return out;
+  }
+  // 20. Geoboard dot paper: 6 boards of 5 by 5 dots (1.5 cm apart)
+  function geoboardDots() {
+    const w = 92, h = 86, x0 = (210 - 2 * w) / 2, g = 15;
+    return [page(cells(x0, 24, 2, 3, w, h, (x, y) => { let b = ''; const ox = x + (w - 4 * g) / 2, oy = y + (h - 4 * g) / 2;
+      for (let r = 0; r < 5; r++) for (let c = 0; c < 5; c++) b += circ(ox + c * g, oy + r * g, 1.1, { f: C.ink, sw: 0 });
+      return b; }), { title: 'Geoboard dot paper', how: 'Draw with a ruler from dot to dot' })];
+  }
+  // 21. Right-angle checkers (square corner cards) or paper protractors: v = "checker" | "protractor"
+  function angleTools(v) {
+    if (v === 'protractor') {
+      const w = 180, h = 124, x0 = 15;
+      return [page(cells(x0, 24, 1, 2, w, h, (x, y) => { const cx = x + w / 2, cy = y + h - 22, R = 80; let b = sector(cx, cy, R, -90, 90, { f: '#fff9dc', sw: 0.7 });
+        for (let d = 0; d <= 180; d++) { const a = d - 90, long = d % 10 === 0, mid = d % 5 === 0, L = long ? 7 : mid ? 5 : 3;
+          const [p, q] = [at(cx, cy, R, a), at(cx, cy, R - L, a)]; b += ln(p[0], p[1], q[0], q[1], { sw: long ? 0.45 : 0.22 });
+          if (long) { const [ox, oy] = at(cx, cy, R - 11, a), [ix, iy] = at(cx, cy, R - 18, a);
+            b += tx(ox, oy + 1.2, d, 3.4, { b: 1 }) + tx(ix, iy + 1.2, 180 - d, 3, { f: C.red }); } }
+        return b + ln(cx - R, cy, cx + R, cy, { sw: 0.6 }) + ln(cx, cy, cx, cy - 6, { sw: 0.6 }) + circ(cx, cy, 1.2, { f: C.ink }) + tx(cx, cy + 8, 'Put this dot on the corner of the angle', 3.6); }),
+        { title: 'Paper protractors (0° to 180°)', how: CUT })];
+    }
+    const s = 44, x0 = (210 - 4 * s) / 2;
+    return [page(cells(x0, 24, 4, 5, s, s, (x, y) => rect(x + 3, y + 3, 14, 14, { f: '#fdf3cf', sw: 0 }) + rect(x + 3, y + 3, 8, 8, { sw: 0.7 }) +
+        ln(x + 3, y + 3, x + s - 3, y + 3, { sw: 1.4, s: C.red }) + ln(x + 3, y + 3, x + 3, y + s - 3, { sw: 1.4, s: C.red }) + tx(x + s / 2 + 5, y + s / 2 + 6, 'right angle', 3.4)),
+      { title: 'Right-angle checkers', how: 'Cut on the dashed lines. Use the red corner.' })];
+  }
+  // 22. Paper thermometer (−20 °C to 50 °C) with a red and white sliding strip
+  function thermometer() {
+    const lo = -20, hi = 50, mm = 3, X = 96, top = 34, bot = top + (hi - lo) * mm, w = 10;
+    let b = rect(X - w / 2, top - 8, w, bot - top + 14, { f: '#fff', sw: 0.8, rx: 5 }) + circ(X, bot + 14, 10, { f: C.red, sw: 0.8 });
+    for (let t = lo; t <= hi; t++) { const y = bot - (t - lo) * mm, ten = t % 10 === 0, five = t % 5 === 0;
+      b += ln(X + w / 2, y, X + w / 2 + (ten ? 8 : five ? 5.5 : 3), y, { sw: ten ? 0.5 : 0.25 });
+      if (ten) b += tx(X + w / 2 + 10, y + 1.6, (t < 0 ? '−' + (-t) : t) + ' °C', 4.4, { a: 'start', b: 1 }); }
+    b += ln(X - 6, top - 6, X + 6, top - 6, { s: C.red, sw: 0.7 }) + ln(X - 6, bot + 3, X + 6, bot + 3, { s: C.red, sw: 0.7 }) +
+      tx(X - 10, top - 5, 'cut slit', 3.2, { a: 'end', f: C.red }) + tx(X - 10, bot + 4, 'cut slit', 3.2, { a: 'end', f: C.red });
+    const L = bot - top + 6, sx = 150; // two strips: red half and white half, glue end to end
+    b += cells(sx, 30, 2, 1, 14, L, (x, y, i) => rect(x + 3, y + 2, 8, L - 4, { f: i ? '#fff' : C.red, sw: 0.4 }) + tx(x + 7, y + L / 2, i ? 'white' : 'red', 3, { f: i ? C.ink : '#fff' }).replace('<text', `<text transform="rotate(-90 ${r1(x + 7)} ${r1(y + L / 2)})"`));
+    b += tx(105, 286 - 12, 'Cut the 2 slits. Glue the red strip to the white strip, end to end.', 3.8) + tx(105, 286 - 6, 'Push the strip through the slits. Slide it to show the temperature.', 3.8);
+    return [page(b, { title: 'Paper thermometer', how: 'Cut on the dashed lines' })];
+  }
+  // 23. Calendar: a month of 31 days that starts on Sunday, and a blank month to fill in (week starts on Sunday)
+  const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  function calendar() {
+    const mk = filled => { const w = 39, h = 28, x0 = (297 - 7 * w) / 2, y0 = 40; let b = tx(x0, 33, 'Month: ______________   Year: ________', 6, { a: 'start', b: 1 });
+      DAYS.forEach((d, i) => { b += rect(x0 + i * w, y0, w, 10, { f: i === 5 || i === 6 ? '#fbe3e0' : '#e2edf9', sw: 0.6 }) + tx(x0 + i * w + w / 2, y0 + 7, d, 4.4, { b: 1 }); });
+      for (let r = 0; r < 5; r++) for (let c = 0; c < 7; c++) { const n = r * 7 + c + 1;
+        b += rect(x0 + c * w, y0 + 10 + r * h, w, h, { sw: 0.5 }) + (filled && n <= 31 ? tx(x0 + c * w + 4, y0 + 10 + r * h + 7, n, 5.5, { a: 'start', b: 1 }) : ''); }
+      return page(b + rect(x0, y0, 7 * w, 10 + 5 * h, { sw: 1.2 }), { land: 1, title: filled ? 'Calendar: a month with 31 days' : 'Calendar: blank month' }); };
+    return [mk(1), mk(0)];
+  }
+  // 24. Word cards: v = "days-months" (7 days + 12 months), "shapes" (shape name cards), "blank" (write-on cards)
+  function wordCards(v) {
+    const w = 62, h = 40, x0 = (210 - 3 * w) / 2;
+    const deck = (words, title) => page(cells(x0, 24, 3, 6, w, h, (x, y, i) => rect(x + 3, y + 3, w - 6, h - 6, { rx: 2, sw: 0.5, f: '#fff' }) +
+      (words[i] ? tx(x + w / 2, y + h / 2 + 2.5, words[i], words[i].length > 10 ? 6 : 7.5, { b: 1 }) : ln(x + 10, y + h / 2 + 6, x + w - 10, y + h / 2 + 6, { s: '#bbb', sw: 0.4 }))),
+      { title, how: CUT });
+    if (v === 'shapes') return shapeCards();
+    if (v === 'blank') return [deck([], 'Word cards (blank, write a word on each)')];
+    return [deck(DAYS.concat(['yesterday', 'today', 'tomorrow', 'week', 'weekend']), 'Word cards: days'), deck(MONTHS, 'Word cards: months')];
+  }
+  // 25. Spinner (stands in for dice): 1 to 6, with a pencil and a paper clip
+  function spinners() {
+    const w = 92, h = 128, x0 = (210 - 2 * w) / 2, cols = ['#f7d6d2', '#fbe5c8', '#fdf3cf', '#e0f0d9', '#d6ebf5', '#e2dcf2'];
+    return [page(cells(x0, 24, 2, 2, w, h, (x, y) => { const cx = x + w / 2, cy = y + 58, R = 38; let b = '';
+      for (let k = 0; k < 6; k++) { b += sector(cx, cy, R, k * 60, (k + 1) * 60, { f: cols[k], sw: 0.8 }); const [lx, ly] = at(cx, cy, R * 0.66, k * 60 + 30); b += tx(lx, ly + 3.5, k + 1, 10, { b: 1 }); }
+      return b + circ(cx, cy, 1.4, { f: C.ink }) + tx(cx, y + h - 14, 'Put a pencil on the dot through', 3.8) + tx(cx, y + h - 8, 'a paper clip. Flick the clip.', 3.8); }),
+      { title: 'Spinners 1 to 6 (instead of dice)', how: CUT })];
+  }
+  // 26. Paper to fold: 3 strips, 2 squares, 2 circles in square cells
+  function paperToFold() {
+    let b = cells(15, 24, 1, 3, 180, 24, (x, y) => rect(x + 3, y + 3, 174, 18, { f: '#fff9dc', sw: 0.4 }));
+    b += cells(20, 102, 2, 1, 85, 85, (x, y) => rect(x + 3, y + 3, 79, 79, { f: '#e2edf9', sw: 0.4 }));
+    b += cells(20, 194, 2, 1, 85, 85, (x, y) => circ(x + 42.5, y + 42.5, 39, { f: '#e0f0d9', sw: 0.6 }));
+    return [page(b, { title: 'Paper strips, squares and circles to fold', how: CUT })];
+  }
+  // 27. Group mats (for plates, cups or hoops): 6 plates on a sheet, no cutting
+  function groupMats() {
+    const w = 92, h = 84, x0 = (210 - 2 * w) / 2; let b = '';
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 2; c++) { const x = x0 + c * w, y = 26 + r * h;
+      b += rect(x + 2, y + 2, w - 4, h - 4, { sw: 0.8, rx: 3 }) + circ(x + w / 2, y + h / 2, 36, { f: '#f4f7fb', s: '#9cc3ee', sw: 1.2 }); }
+    return [page(b, { title: 'Group mats (6 plates)', how: 'One plate for each group. Print more for more groups.' })];
+  }
+  // 28. Multiplication chart 12 by 12
+  function multChart() {
+    const n = 12, s = 14, x0 = (210 - (n + 1) * s) / 2, y0 = 30; let b = '';
+    for (let r = 0; r <= n; r++) for (let c = 0; c <= n; c++) { const x = x0 + c * s, y = y0 + r * s, head = !r || !c, sq = r && r === c;
+      b += rect(x, y, s, s, { sw: 0.4, f: head ? '#1F4E8C' : sq ? '#fdf3cf' : 'none' }) +
+        (r || c ? tx(x + s / 2, y + s * 0.68, !r ? (c ? c : '') : !c ? r : r * c, head ? 5.4 : 4.8, { b: head, f: head ? '#fff' : C.ink }) : tx(x + s / 2, y + s * 0.68, '×', 6, { b: 1, f: '#fff' })); }
+    return [page(b + rect(x0, y0, (n + 1) * s, (n + 1) * s, { sw: 1.2 }), { title: 'Multiplication chart' })];
+  }
+  // 29. Picture counters (small objects to count and sort): 4 shapes x 3 colors
+  const ICON = {
+    star: (x, y, f) => poly([0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(k => at(x, y, k % 2 ? 3.6 : 8, k * 36)), { f, sw: 0.5 }),
+    heart: (x, y, f) => `<path d="M${r1(x)} ${r1(y + 7)} C${r1(x - 11)} ${r1(y - 1)} ${r1(x - 6)} ${r1(y - 9)} ${r1(x)} ${r1(y - 3.5)} C${r1(x + 6)} ${r1(y - 9)} ${r1(x + 11)} ${r1(y - 1)} ${r1(x)} ${r1(y + 7)} Z" fill="${f}" stroke="${C.ink}" stroke-width=".5"/>`,
+    fish: (x, y, f) => `<path d="M${r1(x - 7)} ${r1(y)} Q${r1(x)} ${r1(y - 7)} ${r1(x + 5)} ${r1(y)} Q${r1(x)} ${r1(y + 7)} ${r1(x - 7)} ${r1(y)} Z M${r1(x + 4)} ${r1(y)} l5 -4 v8 z" fill="${f}" stroke="${C.ink}" stroke-width=".5"/>` + circ(x - 3.5, y - 1, 0.8, { f: C.ink, sw: 0 }),
+    flower: (x, y, f) => [0, 1, 2, 3, 4].map(k => { const [px, py] = at(x, y, 4.4, k * 72); return circ(px, py, 3.4, { f, sw: 0.5 }); }).join('') + circ(x, y, 2.4, { f: C.yel, sw: 0.5 })
+  };
+  function pictureCounters() {
+    const { cols, rows, cell } = COUNTER, x0 = (210 - cols * cell) / 2, kinds = ['star', 'heart', 'fish', 'flower'], fills = [C.red, C.blue, C.grn];
+    return [page(cells(x0, 22, cols, rows, cell, cell, (x, y, i, c, r) => ICON[kinds[r % 4]](x + cell / 2, y + cell / 2, fills[Math.floor(r / 4)])),
+      { title: 'Picture counters to count and sort', how: CUT })];
+  }
+  // 30. Jug scale picture cards (0 to 1,000 ml): color in the water
+  function jugCards() {
+    const w = 92, h = 128, x0 = (210 - 2 * w) / 2;
+    return [page(cells(x0, 24, 2, 2, w, h, (x, y) => { const jx = x + 22, jy = y + 18, jw = 42, jh = 92; let b = '';
+      b += `<path d="M${jx} ${jy} h${jw} v${jh} q0 4 -4 4 h${-jw + 8} q-4 0 -4 -4 z" fill="#fff" stroke="${C.ink}" stroke-width=".8"/>` +
+        `<path d="M${jx + jw} ${jy + 12} q16 0 16 22 q0 22 -16 22" fill="none" stroke="${C.ink}" stroke-width="2.4"/>`;
+      for (let ml = 0; ml <= 1000; ml += 50) { const ty = jy + jh - ml / 1000 * (jh - 6), big = ml % 100 === 0;
+        b += ln(jx, ty, jx + (big ? 8 : 5), ty, { sw: big ? 0.5 : 0.3 }); if (big) b += tx(jx + 10, ty + 1.3, ml === 1000 ? '1,000 ml' : ml, 3.2, { a: 'start' }); }
+      return b + tx(x + w / 2, y + h - 6, 'Color the water up to the line.', 3.6); }), { title: 'Jug picture cards (0 to 1,000 ml)', how: CUT })];
+  }
+  // 31. Balance scale picture cards (no real weighing): a pan balance and a kitchen scale (0 to 1 kg)
+  function balanceCards() {
+    const w = 92, h = 128, x0 = (210 - 2 * w) / 2;
+    return [page(cells(x0, 24, 2, 2, w, h, (x, y, i, c) => { const cx = x + w / 2; let b = '';
+      if (c === 0) { b += poly([[cx - 14, y + 104], [cx + 14, y + 104], [cx + 3, y + 96], [cx - 3, y + 96]], { f: '#bbb' }) + rect(cx - 1.5, y + 40, 3, 56, { f: '#bbb' }) +
+          ln(cx - 38, y + 40, cx + 38, y + 40, { sw: 1.6 }) + circ(cx, y + 40, 2, { f: C.ink });
+        [-1, 1].forEach(sd => { const px = cx + sd * 30; b += ln(px - 13, y + 76, px, y + 40, { sw: 0.4 }) + ln(px + 13, y + 76, px, y + 40, { sw: 0.4 }) +
+          `<path d="M${px - 17} ${y + 76} h34 q-4 9 -17 9 q-13 0 -17 -9 z" fill="#e2edf9" stroke="${C.ink}" stroke-width=".6"/>`; });
+        b += tx(cx, y + h - 8, 'balance scale', 4.4, { b: 1 }); }
+      else { const cy = y + 56, R = 32; b += rect(cx - 38, y + 18, 76, 80, { f: '#f4f4f4', rx: 5, sw: 0.7 }) + circ(cx, cy, R, { f: '#fff', sw: 0.7 });
+        for (let g = 0; g <= 1000; g += 50) { const a = -150 + g / 1000 * 300, big = g % 100 === 0, [p, q] = [at(cx, cy, R, a), at(cx, cy, R - (big ? 5 : 3), a)];
+          b += ln(p[0], p[1], q[0], q[1], { sw: big ? 0.5 : 0.3 }); if (g % 200 === 0) { const [lx, ly] = at(cx, cy, R - 10, a); b += tx(lx, ly + 1.2, g === 1000 ? '1 kg' : g, 3.2); } }
+        b += tx(cx, cy + 14, 'g', 3.4) + circ(cx, cy, 1.4, { f: C.ink }) + tx(cx, y + h - 8, 'kitchen scale: draw the pointer', 4, { b: 1 }); }
+      return b; }), { title: 'Scale picture cards', how: CUT })];
+  }
+  // 32. Blank write-on card (laminate it for a mini whiteboard): 2 per page
+  function blankCards() {
+    return [page(cells(12, 24, 1, 2, 186, 128, (x, y) => rect(x + 5, y + 5, 176, 118, { rx: 4, sw: 0.8 })),
+      { title: 'Write-on cards', how: 'Laminate to use as a mini whiteboard. ' + CUT })];
+  }
+  // 33. Bead strips: v = "20" (8 strips of 2 tens, 5 red then 5 white) or "100" (a rekenrek of 10 rows of 10)
+  function beadStrips(v) {
+    const bead = (x, y, k, r) => circ(x, y, r, { f: Math.floor(k / 5) % 2 ? '#fff' : C.red, sw: 0.5 });
+    if (v === '100') { const s = 15, x0 = (210 - 10 * s) / 2 - 6; let b = rect(x0 - 6, 30, 10 * s + 24, 10 * s + 10, { sw: 1.2, rx: 3 });
+      for (let r = 0; r < 10; r++) { const y = 40 + r * s; b += ln(x0 - 6, y, x0 + 10 * s + 18, y, { sw: 0.6 }); for (let k = 0; k < 10; k++) b += bead(x0 + k * s + s / 2, y, k + (r >= 5 ? 5 : 0), 6.2); }
+      return [page(b + tx(105, 210, 'Push beads to the left with a finger or a paper clip.', 4.4), { title: 'Bead frame (rekenrek) to 100' })]; }
+    const n = 20, s = 9, w = n * s + 16, x0 = (210 - w) / 2;
+    return [page(cells(x0, 24, 1, 8, w, 30, (x, y) => { let b = ln(x + 4, y + 15, x + w - 4, y + 15, { sw: 0.6 });
+      for (let k = 0; k < n; k++) b += bead(x + 8 + k * s + s / 2, y + 15, k, 4.2); return b + tx(x + 8, y + 27, 'Slide a paper clip along to mark a number.', 3, { a: 'start', f: '#555' }); }),
+      { title: 'Bead strips to 20', how: CUT })];
+  }
+  // 34. Paper clip strips (non-standard units): 90 paper clips to cut and lay end to end
+  function clipCards() {
+    const w = 36, h = 14, cols = 5, rows = 18, x0 = (210 - cols * w) / 2;
+    const clip = (x, y) => `<path d="M${x + 4} ${y + 5} h22 a3 3 0 0 1 0 6 h-19 a2 2 0 0 1 0 -4 h17" fill="none" stroke="#5a6b7a" stroke-width=".9"/>`;
+    return [page(cells(x0, 24, cols, rows, w, h, (x, y) => clip(x + 2, y - 1)), { title: 'Paper clips to measure with', how: CUT })];
+  }
+  // 35. Sorting mats: v = "2" or "3" boxes, with a label line on each (landscape, no cutting)
+  function sortMats(v) {
+    const n = v === '3' ? 3 : 2, gap = 6, w = (297 - 24 - gap * (n - 1)) / n; let b = '';
+    for (let i = 0; i < n; i++) { const x = 12 + i * (w + gap); b += rect(x, 24, w, 172, { sw: 1, rx: 3 }) + ln(x + 10, 40, x + w - 10, 40, { s: '#999', sw: 0.4 }) + tx(x + 10, 38, 'label:', 4.4, { a: 'start', f: '#777' }); }
+    return [page(b, { land: 1, title: `Sorting mat (${n} boxes)` })];
+  }
+  // 36. Dot cards (1 to 10, two of each) and paper dominoes (with 2 blank ones)
+  const DOT5 = { 1: [[0, 0]], 2: [[-1, -1], [1, 1]], 3: [[-1, -1], [0, 0], [1, 1]], 4: [[-1, -1], [1, -1], [-1, 1], [1, 1]], 5: [[-1, -1], [1, -1], [0, 0], [-1, 1], [1, 1]], 6: [[-1, -1], [1, -1], [-1, 0], [1, 0], [-1, 1], [1, 1]] };
+  const pips = (cx, cy, n, g, r, f) => (DOT5[n] || []).map(p => circ(cx + p[0] * g, cy + p[1] * g, r, { f, sw: 0 })).join('');
+  function dotCards() {
+    const w = 46, h = 51, x0 = (210 - 4 * w) / 2;
+    const p1 = page(cells(x0, 22, 4, 5, w, h, (x, y, i) => { const n = (i % 10) + 1, cx = x + w / 2, cy = y + h / 2; let b = rect(x + 3, y + 3, w - 6, h - 6, { rx: 3, sw: 0.6, f: '#fff' });
+      if (n <= 6) return b + pips(cx, cy, n, 10, 3.6, C.blue);
+      for (let k = 0; k < n; k++) b += circ(cx - 16 + (k % 5) * 8, cy + (k < 5 ? -6 : 6), 3, { f: k < 5 ? C.blue : C.red, sw: 0 }); // 7 to 10: 5 blue on top, the rest red below
+      return b; }), { title: 'Dot cards 1 to 10', how: CUT });
+    const pairs = [[1, 2], [2, 2], [3, 1], [3, 3], [4, 2], [4, 5], [5, 1], [5, 5], [6, 2], [6, 4], [0, 3], [6, 6], [0, 0], [0, 0]], w2 = 88, h2 = 36, x2 = (210 - 2 * w2) / 2;
+    const p2 = page(cells(x2, 24, 2, 7, w2, h2, (x, y, i) => { const [a, bq] = pairs[i], mx = x + w2 / 2, cy = y + h2 / 2;
+      return rect(x + 4, y + 3, w2 - 8, h2 - 6, { rx: 3, sw: 0.7, f: '#fff' }) + ln(mx, y + 6, mx, y + h2 - 6, { sw: 0.7 }) + pips(x + w2 / 4 + 2, cy, a, 7.5, 2.6, C.ink) + pips(x + 3 * w2 / 4 - 2, cy, bq, 7.5, 2.6, C.ink); }),
+      { title: 'Paper dominoes (2 blank ones to fill in)', how: CUT });
+    return [p1, p2];
+  }
+  // 37. Mirror stand-in: half shapes on a fold line. Fold on the blue line, cut out the half shape, open it.
+  function foldHalves() {
+    const w = 92, h = 128, x0 = (210 - 2 * w) / 2, halves = [
+      [[0, -40], [-30, -8], [-20, -8], [-20, 40], [0, 40]], // house
+      [[0, -44], [-14, -20], [-7, -20], [-26, 6], [-14, 6], [-34, 34], [-5, 34], [-5, 46], [0, 46]], // tree
+      [[0, -30], [-12, -42], [-32, -34], [-34, -8], [-14, 0], [-30, 16], [-22, 38], [-6, 26], [0, 34]], // butterfly
+      [[0, -44], [-10, -14], [-40, -12], [-16, 8], [-26, 40], [0, 22]]]; // star
+    return [page(cells(x0, 24, 2, 2, w, h, (x, y, i) => { const cx = x + w / 2 + 8, cy = y + h / 2;
+      return poly(halves[i].map(p => [cx + p[0], cy + p[1]]), { f: '#e2edf9', sw: 0.9 }) + foldLn(cx, y + 6, cx, y + h - 6) + tx(cx + 4, y + h - 8, 'fold', 3.4, { a: 'start', f: FOLD }); }),
+      { title: 'Fold and cut halves', how: 'Fold on the blue line. Cut out the half shape. Open it.' })];
+  }
+
   /* ---------- catalogue ---------- */
   // perSheet: how many pieces one copy of the page set gives (null = 1 copy per student, the page itself is the item)
   const ITEMS = {
@@ -241,10 +519,34 @@
     fraction_pieces:{ name: 'Fraction strips', pages: fractionStrips, perSheet: 1, unit: 'sets' },
     ruler:        { name: '25 cm ruler strips', pages: ruler, perSheet: 5, unit: 'rulers' },
     tiles:        { name: 'Square tiles (2 cm)', pages: squareTiles, perSheet: 88, unit: 'tiles' },
-    grid_paper:   { name: 'Grid paper (1 cm)', pages: gridPaper, perSheet: 1, unit: 'sheets' }
+    grid_paper:   { name: 'Grid paper (1 cm)', pages: gridPaper, perSheet: 1, unit: 'sheets' },
+    // items 16 and up
+    pv_counters:  { name: 'Place value counters', pages: pvCounters, perSheet: 108, unit: 'counters', variants: ['whole', 'decimal'] },
+    fraction_circles: { name: 'Fraction circles', pages: fractionCircles, perSheet: 1, unit: 'sets' },
+    shapes_2d:    { name: '2D shape cards', pages: shapeCards, perSheet: 12, unit: 'shapes' },
+    shapes_3d:    { name: '3D shape nets', pages: nets, perSheet: 6, unit: 'shapes', note: '6 nets: cube, cuboid, prism, pyramid, cylinder, cone. Print on card.' },
+    geoboard:     { name: 'Geoboard dot paper', pages: geoboardDots, perSheet: 6, unit: 'boards' },
+    angle_tools:  { name: 'Right-angle checkers / paper protractors', pages: angleTools, perSheet: v => v === 'protractor' ? 2 : 20, unit: 'tools', variants: ['checker', 'protractor'] },
+    thermometer:  { name: 'Paper thermometer', pages: thermometer, perSheet: 1, unit: 'thermometers' },
+    calendar:     { name: 'Calendar', pages: calendar, perSheet: 1, unit: 'calendars', note: 'a filled 31-day month + a blank month' },
+    word_cards:   { name: 'Word cards', pages: wordCards, perSheet: 1, unit: 'sets', variants: ['days-months', 'shapes', 'blank'] },
+    dice:         { name: 'Spinners 1 to 6 (instead of dice)', pages: spinners, perSheet: 4, unit: 'spinners' },
+    paper_to_fold:{ name: 'Paper strips, squares and circles to fold', pages: paperToFold, perSheet: 7, unit: 'pieces' },
+    plates:       { name: 'Group mats (6 plates)', pages: groupMats, perSheet: 6, unit: 'plates' },
+    mult_chart:   { name: 'Multiplication chart', pages: multChart, perSheet: 1, unit: 'charts' },
+    objects:      { name: 'Picture counters to count and sort', pages: pictureCounters, perSheet: 108, unit: 'objects' },
+    containers:   { name: 'Jug picture cards', pages: jugCards, perSheet: 4, unit: 'cards' },
+    balance:      { name: 'Scale picture cards', pages: balanceCards, perSheet: 2, unit: 'scales', note: '2 balance scales + 2 kitchen scales a page' },
+    whiteboard:   { name: 'Write-on cards (laminate)', pages: blankCards, perSheet: 2, unit: 'cards' },
+    bead_string:  { name: 'Bead strips / bead frame', pages: beadStrips, perSheet: v => v === '100' ? 1 : 8, unit: 'strings', variants: ['20', '100'] },
+    nonstandard_units: { name: 'Paper clips to measure with', pages: clipCards, perSheet: 90, unit: 'clips' },
+    bags_boxes:   { name: 'Sorting mat', pages: sortMats, perSheet: 1, unit: 'mats', variants: ['2', '3'] },
+    dot_cards:    { name: 'Dot cards and paper dominoes', pages: dotCards, perSheet: 1, unit: 'sets', note: 'dot cards page + dominoes page' },
+    mirror:       { name: 'Fold and cut halves (instead of a mirror)', pages: foldHalves, perSheet: 4, unit: 'shapes' }
   };
   // materials-list ids (materials_build.py ITEMS) that print as one of the pages above
-  const MAP = { meter_stick: 'ruler', sign_cards: 'digit_cards', nonstandard_units: null, cm_cubes: 'base10_units', straws: 'base10_rods' };
+  // string, stickers, weights and timer have no stand-in: they stay on the list only
+  const MAP = { meter_stick: 'ruler', sign_cards: 'digit_cards', cm_cubes: 'base10_units', straws: 'base10_rods' };
   const mapId = id => (id in MAP) ? MAP[id] : (ITEMS[id] ? id : null);
 
   const gnum = g => g === 'PK' ? -1 : g === 'K' ? 0 : +String(g).replace(/\D/g, '') || 0;
@@ -256,6 +558,11 @@
     if (id === 'number_track') return g <= 0 && !/\b(1[1-9]|20)\b/.test(t) ? '1-10' : '1-20';
     if (id === 'hundred_chart') return g === 1 ? '120' : '100';
     if (id === 'pv_chart') return /thousand|10,?000|\b\d{4}\b/i.test(t) || g >= 4 ? 'ThHTO' : /hundred|\b\d{3}\b/i.test(t) || g >= 2 ? 'HTO' : 'TO';
+    if (id === 'pv_counters') return /tenth|hundredth|thousandth|decimal|\b0\.\d/i.test(t) ? 'decimal' : 'whole';
+    if (id === 'angle_tools') return /protractor|degree|°/i.test(t) ? 'protractor' : 'checker';
+    if (id === 'word_cards') return /\bdays?\b|month|week|sunday|monday|calendar/i.test(t) ? 'days-months' : /shape/i.test(t) ? 'shapes' : 'blank';
+    if (id === 'bead_string') return /\b100\b|\b[3-9]\d\b/.test(t) || g >= 2 ? '100' : '20';
+    if (id === 'bags_boxes') return /\b3\b|three/i.test(t) ? '3' : '2';
     return ITEMS[id] && ITEMS[id].variants ? ITEMS[id].variants[0] : '';
   }
   function sheetsFor(id, classTotal, v) {
