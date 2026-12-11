@@ -695,8 +695,16 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
    footer that then wrapped pushed the last cards past the page body (warmups-all-2) */
 .pfoot > span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.pfoot .pn{white-space:nowrap;flex:none;margin-left:3mm}
 /* student papers (warm-ups, homework, exit tickets; Tim, 6 Dec, style B; not assessments): the page number alone, big and
-   white in a blue circle at the bottom right, over the footer line's right end and below the page body (lessons/_kit/page_numbers.py) */
-.pkid .pfoot{position:relative;padding-right:14mm}.pkid .pfoot .pn{position:absolute;right:0;bottom:-6.5mm;width:12mm;height:12mm;margin:0;border-radius:50%;background:#2b6cb0;color:#fff;font:700 7.5mm/12mm Lexend,Arial,sans-serif;text-align:center;letter-spacing:-0.02em;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+   white in a blue circle (lessons/_kit/page_numbers.py); assessments keep "Page n of N".
+   S10 (Tim, 9 Dec): the page number at the TOP right: the last thing in the Name / Date line, placed absolutely so nothing
+   else moves, its right edge on the cards' right edge and its bottom on the Name / Date line; the score box moves left by
+   its width and a small gap. A later page (title only) has it at the top right of its title. The footer keeps a hidden
+   copy of the number (.pnslot), so the footer, and so the room for the cards, is exactly as before. */
+.pfoot .pnslot{white-space:nowrap;flex:none;margin-left:3mm;visibility:hidden}.pkid .pfoot .pnslot{display:none}
+.pkid .pfoot{position:relative;padding-right:14mm}
+.phead,.phead .hdr{position:relative}.phead .pn{position:absolute;right:0;bottom:0;margin:0;border:0;white-space:nowrap;font:400 8pt Lexend,sans-serif;color:#555}.phead > .pn{top:0;bottom:auto}
+.phead .hdr .hsc{margin-right:calc(14mm + 22px)}.pkid .phead .hdr .hsc{margin-right:calc(12mm + 22px)}
+.pkid .phead .pn{bottom:-3px;width:12mm;height:12mm;border-radius:50%;background:#2b6cb0;color:#fff;font:700 7.5mm/12mm Lexend,Arial,sans-serif;text-align:center;letter-spacing:-0.02em;-webkit-print-color-adjust:exact;print-color-adjust:exact}.pkid .phead > .pn{top:0;bottom:auto}
 .pp-card{border:0.5mm solid #1F4E8C;border-radius:2mm;padding:2mm 3mm;display:flex;flex-direction:column;gap:1.2mm;break-inside:avoid;min-width:0}
 .pp-card.full{grid-column:1 / -1}
 .pp-ch{display:flex;align-items:flex-start;gap:2.5mm}
@@ -789,7 +797,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       list.forEach(o => { const last = secs[secs.length - 1]; if (last && last.t === o.sec) last.items.push(o); else secs.push({ t: o.sec, col: o.col, items: [o] }); }); return secs; };
     // one line: Name, Class, Date and the score box; then the title (the read-aloud note sits on the title line)
     const headOf = (n, title, sub) => `<div class="hdr"><div>Name:<span style="width:56mm">&nbsp;</span></div><div>Class:<span style="width:16mm">&nbsp;</span></div><div>Date:<span style="width:22mm">&nbsp;</span></div>` +
-      `<div class="hsc"><b>Score</b><span class="sbox"></span>/ ${n}</div></div>` +
+      `<div class="hsc"><b>Score</b><span class="sbox"></span>/ ${n}</div><span class="pn"></span></div>` +
       `<div class="ttl">${g ? `<span class="chip" style="background:#5B7F95">${esc(gname(g))}</span>` : ''}${esc(title)}${isKey ? ' <span class="keyc">· ANSWER KEY</span>' : ''}` +
       `<small>${esc(sub)} · ${G.read_aloud_all || young ? 'The teacher reads every question aloud.' : 'You may ask for any question to be read aloud.'}</small></div>`;
     const head = headOf(mainI.length, A.title, [A.sub, G.unit, 'Awsaj Academy'].filter(Boolean).join(' · '));
@@ -805,7 +813,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       const a = it.paper_answer != null && it.paper_answer !== '' ? it.paper_answer : it.answer; return a == null ? '' : plain(a); };
     const stripOf = list => A.kind === 'homework' && !isKey ? `<div class="pans" aria-label="Answers (upside down)"><div><b>Answers</b> ${list.map(o => F.items[o._qi - 1]).map(it => `<span>${esc(it.n)}: ${esc(ansText(it))}</span>`).join(' · ')}</div></div>` : '';
     const strip = stripOf(mainI);
-    const foot = `<span>${esc([gname(g), A.title, A.sub].filter(Boolean).join(' · '))} · Awsaj Academy</span><span class="pn"></span>`;
+    const foot = `<span>${esc([gname(g), A.title, A.sub].filter(Boolean).join(' · '))} · Awsaj Academy</span><span class="pnslot" aria-hidden="true"></span>`;
     const xpage = xI.length ? `<div class="page pextra"><div class="phead">${headOf(xI.length, 'Page 2: extra (optional)', [A.title, A.sub, 'Awsaj Academy'].filter(Boolean).join(' · ') + '. Do this page if you have time')}</div>` +
       `<div class="pbody">${bodyOf(xI)}${stripOf(xI)}</div><div class="pfoot">${foot}</div></div>` : '';
     document.title = A.title + (isKey ? ' (key)' : '');
@@ -1040,7 +1048,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
         const pg1 = pagesEl.querySelector('.page'), cs = [...pg1.querySelectorAll('.pp-card')], B = [0, ...bounds, cs.length], made = [];
         for (let p = 1; p < B.length - 1; p++) {
           const pg = pg1.cloneNode(false);
-          pg.innerHTML = `<div class="phead">${pg1.querySelector('.ttl').outerHTML}</div><div class="pbody"></div>${pg1.querySelector('.pfoot').outerHTML}`;
+          pg.innerHTML = `<div class="phead">${pg1.querySelector('.ttl').outerHTML}<span class="pn"></span></div><div class="pbody"></div>${pg1.querySelector('.pfoot').outerHTML}`;
           const pb = pg.querySelector('.pbody');
           [...pg1.querySelectorAll('.pbody > .grid')].forEach(g => {
             const bar = g.previousElementSibling && g.previousElementSibling.matches('.sbar') ? g.previousElementSibling : null;
@@ -1076,9 +1084,18 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const all = pagesEl.querySelectorAll('.page');
     window.__fit = [...all].map(pg => { const r = best(pg); return { cols: r.cols, grow: +r.t.toFixed(2), need_mm: Math.round(r.need), room_mm: Math.round(r.room), text: tk }; });
     const mainP = [...all].filter(pg => !pg.matches('.pextra'));
-    all.forEach(pg => { const pn = pg.querySelector('.pn'), i = mainP.indexOf(pg); if (!pn) return;
+    all.forEach(pg => { const pn = pg.querySelector('.phead .pn'), i = mainP.indexOf(pg); if (!pn) return;
       // a student paper: the number alone (the extra page is 2; its title says it is optional); an assessment: Page n of N
-      pn.textContent = document.body.classList.contains('pkid') ? String(i < 0 ? mainP.length + 1 : i + 1) : i < 0 ? 'Page 2: extra (optional)' : `Page ${i + 1} of ${mainP.length}`; });
+      pn.textContent = document.body.classList.contains('pkid') ? String(i < 0 ? mainP.length + 1 : i + 1) : i < 0 ? 'Page 2: extra (optional)' : `Page ${i + 1} of ${mainP.length}`;
+      const slot = pg.querySelector('.pfoot .pnslot'); if (slot) slot.textContent = pn.textContent;
+      // the score box moves left by the number's own width and a small gap (S10)
+      const sc = pn.parentElement.querySelector(':scope > .hsc'); if (sc) sc.style.marginRight = (pn.getBoundingClientRect().width + 22) + 'px';
+      // a later page (title only): the number's bottom on the bottom of the title's first line (it reaches up into the
+      // page's top margin), so it stays clear of the line under the title
+      const ttl = pn.parentElement.matches('.phead') && pn.parentElement.querySelector(':scope > .ttl');
+      if (ttl) { const sm = ttl.querySelector(':scope > small'), ph = pn.parentElement.getBoundingClientRect();
+        const line = sm ? sm.getBoundingClientRect().top - parseFloat(getComputedStyle(ttl).rowGap || 0) : ttl.getBoundingClientRect().bottom;
+        pn.style.top = (line - ph.top - pn.getBoundingClientRect().height) + 'px'; } });
   }
 
   /* ---------------------------------------------------------------- 7. key view: Show steps and Show answer */
