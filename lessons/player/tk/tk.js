@@ -911,8 +911,8 @@
     op: o => `<span class="eq-op">${o === '-' ? '−' : o === '*' ? '×' : o === '/' ? '÷' : o}</span>`,
     // the end of a Show me (Tim, 11 Dec): a Why line (why the answer is right) and a Class echo line (short, numbers bold blue)
     why: x => `<span class="dm-whyl"><span class="dm-tag dm-why-t">Why?</span> ${x}</span>`,
-    // rhyme: a short catchy line first (Tim, 11 Dec: "memorable, rhymes and phrases easy to remember"), then the fact
-    echo: (x, rhyme) => `<span class="dm-echo"><span class="dm-tag dm-echo-t">Class echo</span> ${rhyme ? `<span class="dm-rhyme">${rhyme}</span><br>` : ''}${x}</span>`,
+    // Tim (11 Dec, later): plain Class echo wording, no rhymes; a rhyme argument is ignored
+    echo: x => `<span class="dm-echo"><span class="dm-tag dm-echo-t">Class echo</span> ${x}</span>`,
     b: x => `<b>${x}</b>`,
     end: (why, echo, rhyme) => (why ? EQ.why(why) : '') + (echo ? EQ.echo(echo, rhyme) : ''),
   };

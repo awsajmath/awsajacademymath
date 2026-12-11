@@ -1,5 +1,5 @@
 // Area tiles Show me (tool audit redesign 5, Tim 11 Dec): the problem's own rectangle from its words, counted row by row,
-// the area only at the last step, a Why line and a rhyming Class echo; no area plan on a perimeter problem or when the
+// the area only at the last step, a Why line and a plain Class echo; no area plan on a perimeter problem or when the
 // rectangle does not match the answer.
 //   python3 -m http.server PORT (repo root), then: node lessons/_kit/handoff/team/tests/areatiles_demo_test.js PORT
 'use strict';
@@ -38,7 +38,7 @@ const CASES = [
     ok(r.n >= 2 && r.n <= 6, `${text}: 2 to 6 steps (${r.n})`);
     ok(r.seen.slice(0, -1).every(x => !x.a), `${text}: the area stays hidden until the last step`);
     ok(r.seen[r.n - 1].a && r.seen[r.n - 1].lit === want.R, `${text}: the last step lights every row and shows the area`);
-    ok(/Why\?/.test(r.last) && /Class echo/.test(r.last) && r.last.includes('Row by row, watch it grow!') && r.last.includes(echo), `${text}: Why + echo "${echo}" in "${r.last}"`);
+    ok(/Why\?/.test(r.last) && /Class echo/.test(r.last) && r.last.includes(echo), `${text}: Why + echo "${echo}" in "${r.last}"`);
     ok(!/eq-a/.test(r.eq0) && /eq-a/.test(r.eq1), `${text}: equation answer box empty, then filled`);
   }
   console.log(`areatiles_demo_test: ${pass} passed, ${fail} failed`); await b.close(); process.exit(fail ? 1 : 0);

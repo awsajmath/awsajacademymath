@@ -160,7 +160,7 @@
       const youngWhy = `Check: ${Q > 0 && (share ? D : Q) <= 6 ? Array(share ? D : Q).fill(share ? Q : D).join(' + ') : `${share ? D : Q} groups of ${share ? Q : D}`} = ${D * Q}${R ? `, and ${R} more make ${N0}` : ''}.`;
       const end = TK.EQ.end(young ? youngWhy : share ? `Check: ${D} × ${Q} = ${D * Q}${R ? `, and ${D * Q} + ${R} = ${N0}` : ''}.` : `Check: ${Q} × ${D} = ${Q * D}${R ? `, and ${Q * D} + ${R} = ${N0}` : ''}.`,
         share ? `${N0} shared by ${D} is ${B(Q)} each${R ? `, ${B(R)} left` : ''}.` : `${B(Q)} groups of ${D} in ${N0}${R ? `, ${B(R)} left` : ''}.`,
-        share ? 'Fair share, the same everywhere!' : 'Group by group, count them up!');
+        share ? '' : '');
       steps.push({ say: share ? `${SP('a', Q)} on each plate.${tail}<br>${N0}${dv}${D} = ${SP('a', A)}.${end}` : `${SP('a', Q)} groups of ${D}.${tail}<br>${N0}${dv}${D} = ${SP('a', A)}.${end}`,
         run: X => { reset(X); all(X); X.dmHide = !share; X.dmA = true; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); } });
       if (steps.length < 2 || steps.length > 6) return null;

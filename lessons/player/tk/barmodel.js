@@ -250,7 +250,7 @@
         { say: `One group is ${SP('o', e.v, 1)}.`, hi: hi('e0'), run: S => col(S, { e0: DM.o }) },
         { say: `${SP('y', N(gn))} equal groups of ${SP('o', e.v, 1)}.`, hi: '[data-p^="e"] > rect', run: S => col(S, all) },
         { say: `Find the total: ${N(gn)} × ${T(e.v)}.`, hi: hi('t'), run: S => col(S, all) },
-        { say: `So ${N(gn)} × ${T(e.v)} = ${SP('a', tn)}.${end(`${N(gn)} groups of ${T(e.v)}: ${why.replace(/<[^>]+>/g, '')}`, echoMake, 'Equal groups? Count them up!')}`, hi: hi('t'), run: ansRun('t', S => col(S, all)) },
+        { say: `So ${N(gn)} × ${T(e.v)} = ${SP('a', tn)}.${end(`${N(gn)} groups of ${T(e.v)}: ${why.replace(/<[^>]+>/g, '')}`, echoMake, '')}`, hi: hi('t'), run: ansRun('t', S => col(S, all)) },
       ];
       return { eq: EQS([N(gn), T(e.v)], '*', T(tn)), steps };
     }
@@ -260,7 +260,7 @@
         { say: `The whole is ${SP('y', t.v, 1)}.`, hi: hi('t'), run: S => col(S, { t: DM.y }) },
         { say: `Cut the bar into ${SP('y', N(gn))} equal ${un}s.<br>Each ${un} is the same.`, hi: '[data-p^="e"] > rect', run: S => col(S, Object.assign({ t: DM.y }, all)) },
         { say: `Find one ${un}: ${T(t.v)} ÷ ${N(gn)}.`, hi: hi('e0'), run: S => col(S, Object.assign({ t: DM.y }, all)) },
-        { say: `So ${T(t.v)} ÷ ${N(gn)} = ${SP('a', en)}.${end(`${N(gn)} equal ${un}s of ${T(en)} make the whole: ${N(gn)} × ${T(en)} = ${T(tn)}.`, echoIn, 'Share it fair, the same in every share!')}`, hi: '[data-p^="e"] > rect', run: ansRun('e', S => col(S, { t: DM.y })) },
+        { say: `So ${T(t.v)} ÷ ${N(gn)} = ${SP('a', en)}.${end(`${N(gn)} equal ${un}s of ${T(en)} make the whole: ${N(gn)} × ${T(en)} = ${T(tn)}.`, echoIn, '')}`, hi: '[data-p^="e"] > rect', run: ansRun('e', S => col(S, { t: DM.y })) },
       ];
       return { eq: EQS([T(t.v), N(gn)], '/', T(en)), steps };
     }
@@ -269,7 +269,7 @@
       { say: `The whole is ${SP('y', t.v, 1)}.`, hi: hi('t'), run: S => col(S, { t: DM.y }) },
       { say: `One group is ${SP('o', e.v, 1)}.`, hi: hi('e0'), run: S => col(S, { t: DM.y, e0: DM.o }) },
       { say: `Fill the whole with groups of ${SP('o', e.v)}.`, hi: '[data-p^="e"] > rect', run: S => { S.gsh = true; col(S, Object.assign({ t: DM.y }, all)); } },
-      { say: `${SP('a', N(gn))} groups of ${U_(e.v)} make ${U_(t.v)}.<br>So ${T(t.v)} ÷ ${T(e.v)} = ${SP('a', N(gn))}.${end(`${N(gn)} × ${T(e.v)} = ${T(tn)}.`, echoIn, 'Fit the groups, then count them up!')}`, hi: '[data-p="g"]', run: ansRun('g', S => { S.gsh = true; col(S, Object.assign({ t: DM.y }, all)); }) },
+      { say: `${SP('a', N(gn))} groups of ${U_(e.v)} make ${U_(t.v)}.<br>So ${T(t.v)} ÷ ${T(e.v)} = ${SP('a', N(gn))}.${end(`${N(gn)} × ${T(e.v)} = ${T(tn)}.`, echoIn, '')}`, hi: '[data-p="g"]', run: ansRun('g', S => { S.gsh = true; col(S, Object.assign({ t: DM.y }, all)); }) },
     ];
     return { eq: EQS([T(t.v), T(e.v)], '/', N(gn)), steps };
   }

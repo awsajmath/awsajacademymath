@@ -91,7 +91,7 @@
     const steps = use.map(p => ({ say: `${SP('y', c(p))} ${nm(p, c(p))}.<br>Write ${c(p)} in the ${place(p)}s place.`,
       hi: [`.pv-col[data-col="${p}"]`, `[data-dg="${p}"] rect`], run: S => { S.rev['d' + p] = true; dimLead.forEach(q => { S.rev['d' + q] = true; }); } }));
     const lst = use.filter(p => c(p)).map(p => `${c(p)} ${nm(p, c(p))}`), B = TK.EQ.b;
-    const end = TK.EQ.end('Each digit tells how many are in its place.', `${lst.length <= 2 ? lst.join(' and ') : lst.join(', ')} is ${B(txt)}.`, 'Place by place, each digit in its space!');
+    const end = TK.EQ.end('Each digit tells how many are in its place.', `${lst.length <= 2 ? lst.join(' and ') : lst.join(', ')} is ${B(txt)}.`, '');
     steps.push({ say: `${use.map(p => `${c(p)} ${nm(p, c(p))}`).join(', ')}.<br>The number is ${SP('a', txt)}.${end}`, run: S => { cols.forEach(p => { S.rev['d' + p] = true; }); S.rev.n = true; S.dmA = 'n'; } });
     if (steps.length < 2 || steps.length > 6) return null;
     const gl = cols.filter(p => c(p)).map(p => `<span class="eq-pv">${E.g(c(p))}<span class="eq-w">${nm(p, c(p))}</span></span>`);
@@ -184,7 +184,7 @@
       const pl = ex.op === '+', B = TK.EQ.b, moved = pl ? ex1.length > 0 : steps.length > 2;
       const end = TK.EQ.end(pl ? `Check: ${fmt(r)} − ${fmt(b)} = ${fmt(a)}.` : `Check: ${fmt(r)} + ${fmt(b)} = ${fmt(a)}.`,
         pl ? `${fmt(a)} plus ${fmt(b)} is ${B(fmt(r))}.` : `${fmt(a)} take away ${fmt(b)} is ${B(fmt(r))}.`,
-        pl ? (moved ? 'Ten in a place? Swap it up a space!' : 'Add place by place, every space!') : (steps.length > 2 ? 'Not enough? Break one up!' : 'Take place by place, every space!'));
+        pl ? (moved ? '' : '') : (steps.length > 2 ? '' : ''));
       steps.push({ say: `Read the chart: ${ways(r)}.<br>So ${fmt(a)} ${ex.op === '+' ? '+' : '−'} ${fmt(b)} = ${SP('a', fmt(r))}.${end}`, run: S => { S.n = {}; cols.forEach(q => { S.n[q] = q >= 0 ? dig(r, q) : 0; }); S.rev.n = true; cols.forEach(q => { S.rev['d' + q] = true; }); } });
       if (steps.length < 2 || steps.length > 6) return null;
       return { eq: done => `${E.g(fmt(a))}${E.op(ex.op)}${E.g(fmt(b))}${eqOp}${E.a(fmt(r), done)}`, steps };

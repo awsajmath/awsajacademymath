@@ -97,11 +97,11 @@
     if (!steps || steps.length < 2 || steps.length > 6) return null;
     // the end (Tim, 11 Dec): why the answer is right, and a Class echo with a rhyme to remember
     const B = TK.EQ.b, endOf = () => {
-      if (Q.kind === 'part') return [`The parts make the whole: ${Q.p} + ${Q.o} = ${Q.w}.`, `${Q.p} and ${B(Q.o)} make ${Q.w}.`, 'Part and part make the whole!'];
-      if (Q.kind === 'count') return ['The last number we say tells how many.', `There are ${B(Q.n)}.`, 'Touch and count: the last tells the amount!'];
+      if (Q.kind === 'part') return [`The parts make the whole: ${Q.p} + ${Q.o} = ${Q.w}.`, `${Q.p} and ${B(Q.o)} make ${Q.w}.`, ''];
+      if (Q.kind === 'count') return ['The last number we say tells how many.', `There are ${B(Q.n)}.`, ''];
       const { a, b, r } = Q, ans = x => Q.role === 'b' ? (x === b ? B(x) : x) : (x === r ? B(x) : x);
-      if (Q.op === '+') return [`Check: ${r} − ${b} = ${a}.`, `${ans(a)} and ${ans(b)} make ${ans(r)}.`, a < 10 && r > 10 ? 'Make a ten, then add again!' : 'Join them up, the total grows!'];
-      return [`Check: ${r} + ${b} = ${a}.`, `${ans(a)} take away ${ans(b)} is ${ans(r)}.`, a > 10 && r < 10 ? 'Back to ten, then take again!' : 'Take some away, see what will stay!'];
+      if (Q.op === '+') return [`Check: ${r} − ${b} = ${a}.`, `${ans(a)} and ${ans(b)} make ${ans(r)}.`, a < 10 && r > 10 ? '' : ''];
+      return [`Check: ${r} + ${b} = ${a}.`, `${ans(a)} take away ${ans(b)} is ${ans(r)}.`, a > 10 && r < 10 ? '' : ''];
     }, en = endOf(), last = steps[steps.length - 1];
     steps[steps.length - 1] = Object.assign({}, last, { say: last.say + TK.EQ.end(en[0], en[1], en[2]) });
     const E = TK.EQ, eqOp = '<span class="eq-op">=</span>';

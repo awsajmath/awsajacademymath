@@ -86,7 +86,7 @@
       }
       st.push({ say: (R > 1 ? `${R} rows of ${C}.<br>${R} × ${C} = ${SP('a', A)}.<br>` : `1 row of ${C}.<br>`) + `The area is ${SP('a', A)} ${sq}.` +
         E.end(R > 1 && R <= 6 ? `Check: ${Array(R).fill(C).join(' + ')} = ${A}.` : R > 1 ? `Check: ${C} rows of ${R} is ${A} too.` : `Check: count them, 1 to ${C}.`,
-          `${R} row${R > 1 ? 's' : ''} of ${C} is ${B(A)} ${sq}.`, 'Row by row, watch it grow!'),
+          `${R} row${R > 1 ? 's' : ''} of ${C} is ${B(A)} ${sq}.`, ''),
         run: S => { S.lit = R; S.rev.a = true; }, hi: `[data-r="${R - 1}"]` });
       const eq = done => `<span class="eq-w">Area of</span>${E.g(side(C))}<span class="eq-w">by</span>${E.g(side(R))}<span class="eq-op">=</span>${E.a(A, done)}<span class="eq-w">${sq}</span>`;
       return { eq, steps: st, hint: 'Drag the round corner to make the rectangle. Tap squares to shade them.' };
