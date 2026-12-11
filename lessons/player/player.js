@@ -660,7 +660,11 @@
     // and the key words' column at half the width, or wider (fewer lines, so more height for the picture)
     const zw = (z, cw) => { inn.style.zoom = z; inn.style.width = (A.w / z) + 'px'; L.style.maxWidth = (A.w * cw / z) + 'px'; };
     let best = null;
-    if (w0 && h0) for (const z of [1, 0.9, 0.8, 0.75]) for (const cw of [0.5, 0.6, 0.7]) {
+    // a slide whose key words do not fit at the floor beside any picture (many words, Arabic lines, a long rule): the
+    // words go smaller, as on the old Learn block, so the picture keeps its size there (Ana, 11 Dec: G3 numerators)
+    const zs = [1, 0.9, 0.8, 0.75, 0.65, 0.55, 0.45, 0.38];
+    if (w0 && h0) for (const z of zs) for (const cw of [0.5, 0.6, 0.7]) {
+      if (z < 0.75 && best && best.sz > s0 + 0.01) break;
       zw(z, cw); set(0.05); if (!fits()) continue;
       let lo = 0.05, hi = Math.min(picCap(pic), 6) / z;
       for (let n = 0; n < 10; n++) { const m = (lo + hi) / 2; set(m); if (fits()) lo = m; else hi = m; }
