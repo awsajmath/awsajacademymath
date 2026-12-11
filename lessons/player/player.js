@@ -283,7 +283,7 @@
   const picCap = e => e.querySelector('img') && !e.querySelector('svg') ? FILL_MAX : FILL_PICMAX;
   // .wside: a warm-up picture with its choice cards beside it ("Circle the time.": the clock, "9 o'clock", "half past 9"):
   // the picture rule grows them together, so the cards scale with the picture (Tim, 6 Dec)
-  const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn, .wside';
+  const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn:has(> .lvis), .wside';
   const FILL_CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
   const FILL_SKIP = '.badge, .wtag, .answer, template, style, script, .fillwork, .enrbadge';
   // the content's own box (text lines, pictures, answer boxes, table cells), in slide px
@@ -637,8 +637,45 @@
   // shape) sits the full height beside the words (words left, picture right) when that makes it bigger; a wide strip
   // (a number line, a bar, a row of counters) stays under the words and grows to the full width (Tim, 4 and 5 Dec)
   function fillOne(area) {
+    area.querySelectorAll(':scope > .fillin.fillearn').forEach(e => { e.classList.remove('fillearn'); e.style.zoom = ''; e.style.width = ''; e.querySelectorAll(':scope > .learn').forEach(x => { x.style.maxWidth = ''; }); const v = e.querySelector(':scope > .lvis'), sv = v && [...v.querySelectorAll('svg, img')].find(x => !x.parentElement.closest('svg'));
+      if (sv && sv.dataset.ls != null) { sv.style.cssText = sv.dataset.ls; delete sv.dataset.ls; } });
     area.querySelectorAll('.learn > .lvis [data-gl]').forEach(e => { e.style.cssText = e.dataset.gl; delete e.dataset.gl; });   // growLearn's size off first
-    fillPicture(area, [0.66, 0.74, 0.8]); growLearn(area); }
+    fillPicture(area, [0.66, 0.74, 0.8]); growLearn(area); learnSide(area); }
+  // a Learn slide built with the picture as its own block (.learn.lsplit, M8): besides the picture rule's layouts, try the
+  // key words beside the picture with the rule and "Say it" lines under both, the picture grown into all the room left.
+  // The layout with the bigger picture is kept (the rule's layouts keep the words big, but leave the picture small when
+  // there are many key words)
+  function learnSide(area) {
+    const inn = area.querySelector(':scope > .fillin'), L = inn && inn.querySelector(':scope > .learn.lsplit'), pic = inn && inn.querySelector(':scope > .lvis');
+    const sv = pic && [...pic.querySelectorAll('svg, img')].find(e => !e.parentElement.closest('svg')); if (!L || !sv) return;
+    const A = slideRect(area); if (!A.w || !A.h) return;
+    const size = () => { const r = slideRect(sv); return r.w && r.h ? Math.min(1, Math.max(r.h / A.h, r.w / A.w)) : 0; };
+    const s0 = size(), side = [...inn.classList].filter(c => /^fill(side|split)$/.test(c)), z = [...inn.children].map(e => [e, e.style.cssText]), keep = sv.style.cssText;
+    unSide(area); inn.classList.add('fillearn'); [...inn.children].forEach(e => { e.style.zoom = ''; e.style.width = ''; });
+    inn.style.zoom = ''; inn.style.width = A.w + 'px'; sv.style.maxWidth = 'none'; sv.style.maxHeight = 'none';
+    const r0 = sv.getBoundingClientRect(), k = (stage.getBoundingClientRect().width / 1600) || 1, w0 = r0.width / k, h0 = r0.height / k;
+    const fits = () => { const i = inkBox(inn); return i && i.y >= A.y - 1 && i.y + i.h <= A.y + A.h + 1 && i.w <= A.w + 1 && !(L.scrollWidth > L.clientWidth + 2); };
+    const set = f => { sv.style.width = (w0 * f) + 'px'; sv.style.height = (h0 * f) + 'px'; };
+    // the words at their own size, or smaller down to the 0.75x floor; for each, the biggest picture that still fits
+    // and the key words' column at half the width, or wider (fewer lines, so more height for the picture)
+    const zw = (z, cw) => { inn.style.zoom = z; inn.style.width = (A.w / z) + 'px'; L.style.maxWidth = (A.w * cw / z) + 'px'; };
+    let best = null;
+    // a slide whose key words do not fit at the floor beside any picture (many words, Arabic lines, a long rule): the
+    // words go smaller, as on the old Learn block, so the picture keeps its size there (Ana, 11 Dec: G3 numerators)
+    const zs = [1, 0.9, 0.8, 0.75, 0.65, 0.55, 0.45, 0.38];
+    if (w0 && h0) for (const z of zs) for (const cw of [0.5, 0.6, 0.7]) {
+      if (z < 0.75 && best && best.sz > s0 + 0.01) break;
+      zw(z, cw); set(0.05); if (!fits()) continue;
+      let lo = 0.05, hi = Math.min(picCap(pic), 6) / z;
+      for (let n = 0; n < 10; n++) { const m = (lo + hi) / 2; set(m); if (fits()) lo = m; else hi = m; }
+      set(lo); const sz = fits() ? size() : 0;
+      if (sz && (!best || sz > best.sz + 0.02)) best = { sz, z, cw, lo };
+    }
+    if (best && best.sz > s0 + 0.01) { zw(best.z, best.cw); set(best.lo); sv.dataset.ls = keep; return; }
+    inn.style.zoom = ''; inn.style.width = ''; L.style.maxWidth = '';
+    // the rule's layout was bigger: put it back
+    inn.classList.remove('fillearn'); side.forEach(c => inn.classList.add(c)); z.forEach(([e, c]) => { e.style.cssText = c; }); sv.style.cssText = keep;
+  }
   // a Learn slide (.learn: key words beside a picture): the block shrinks to fit the words' width, and its picture keeps
   // its own size cap, leaving the slide's lower part empty. The picture grows into the free height and width, as big as
   // still fits with the rule and "Say it" lines (Tim, 6 Dec: "the picture takes up most of the box")
