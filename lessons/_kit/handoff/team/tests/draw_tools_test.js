@@ -88,9 +88,9 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     const foot = await p.evaluate(() => { const s = document.getElementById('sbar'), d = document.getElementById('apdeck'), r = s.getBoundingClientRect(), dr = d.getBoundingClientRect();
       return { inDeck: s.parentElement === d, l: r.left, r: r.right, bt: r.bottom, dl: dr.left, dr: dr.right, db: dr.bottom, h: r.height,
         ids: [...s.querySelectorAll('.sb-in > [data-sb], .sb-in > #sbView, .sb-in > #sbCount, .sb-in > #sbMoreBtn')].map(x => x.dataset.sb || x.id),
-        words: [...s.querySelectorAll('.sb-w')].filter(w => w.offsetWidth).length, bar: getComputedStyle(document.documentElement).getPropertyValue('--ap-bar').trim() }; });
+        words: [...s.querySelectorAll('.sb-w')].filter(w => w.offsetWidth && !w.closest('[data-sb=clear]')).length, bar: getComputedStyle(document.documentElement).getPropertyValue('--ap-bar').trim() }; });
     ok(foot.inDeck && foot.l >= foot.dl && foot.r <= foot.dr + 1 && Math.abs(foot.bt - foot.db) < 2 && foot.h <= 60, `${T}: the buttons are one row at the foot of the right panel (${JSON.stringify(foot)})`);
-    ok(foot.ids.join() === 'sbView,back,sbCount,next,answer,sbMoreBtn' && !foot.words, `${T}: Slides|PDF, Back, the count, Next, Show answer, More, icons only (${foot.ids}, ${foot.words} words)`);
+    ok(foot.ids.join() === 'sbView,back,sbCount,next,clear,answer,sbMoreBtn' && !foot.words, `${T}: Slides|PDF, Back, the count, Next, Clear (S12, Tim 10 Dec: the word Clear), Show answer, More, icons only (${foot.ids}, ${foot.words} words)`);
     ok(parseFloat(foot.bar) <= 44, `${T}: no bottom bar: only the timeline strip at the bottom (--ap-bar ${foot.bar})`);
     // the two flyouts: the same sliders, laid out the same way
     const flyOf = w => p.evaluate(w => { window.AwsajAplus.fly(w); const pop = document.querySelector('#apPen .ap-fly'), b = pop.getBoundingClientRect();
