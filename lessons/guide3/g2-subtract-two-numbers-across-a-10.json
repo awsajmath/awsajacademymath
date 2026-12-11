@@ -22,6 +22,6 @@
   {"n": 20, "say": "Subtract each column, ones first.", "ask": "What is the answer?", "look_for": {"right": "306", "mistake": "Writes 36: leaves out the 0 in the tens."}},
   {"n": 21, "say": "Check the ones column first.", "ask": "Is Yousef right?", "look_for": {"right": "No", "mistake": "Circles Yes: takes 3 from 8 in the ones, not exchanging."}},
   {"n": 22, "say": "Take the shorter from the longer: 262 − 129.", "ask": "What is the difference?", "look_for": {"right": "133 cm (262 − 129)", "mistake": "Adding the lengths: 391."}},
-  {"n": 23, "say": "First find 3B: 426 − 118.", "ask": "What is the total for both classes?", "look_for": {"right": "3B collects 308 dirhams · 426 + 308 = 734 dirhams", "mistake": "Writes 308: finds 3B but does not add both classes."}},
+  {"n": 23, "say": "First find 3B: 426 − 118.", "ask": "What is the total for both classes?", "look_for": {"right": "3B collects 308 riyals · 426 + 308 = 734 riyals", "mistake": "Writes 308: finds 3B but does not add both classes."}},
   {"n": 24, "say": "Look at the ones first.", "ask": "What is 325 − 119?", "look_for": {"right": "Yes (5 − 9: not enough) · 206", "mistake": "Writing 26: leaving out the 0."}}
  ]}

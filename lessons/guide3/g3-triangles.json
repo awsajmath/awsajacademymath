@@ -1,8 +1,8 @@
 {"slug": "g3-triangles",
  "slides": [
   {"n": 1, "say": "Today we name triangles by their sides and angles.", "ask": "How many equal sides does an isosceles triangle have?", "look_for": {"right": "2 equal sides.", "mistake": "Thinks a triangle must point up to be a triangle."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 8 × 4?", "look_for": {"right": "1: 32 · 2: 225 dh · 3: 20 cm · 4: 8", "mistake": "Writes 375 dh for 500 − 275: takes the smaller digit from the bigger."}},
-  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 500 dh − 275 dh?", "look_for": {"right": "1: 32 · 2: 225 dh · 3: 20 cm · 4: 8", "mistake": "Writes 10 cm for the square: adds only 2 sides."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 8 × 4?", "look_for": {"right": "1: 32 · 2: QR 225 · 3: 20 cm · 4: 8", "mistake": "Writes QR 375 for 500 − 275: takes the smaller digit from the bigger."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is QR 500 − QR 275?", "look_for": {"right": "1: 32 · 2: QR 225 · 3: 20 cm · 4: 8", "mistake": "Writes 10 cm for the square: adds only 2 sides."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "How many sides does a triangle have?", "look_for": {"right": "5: 3 · 6: yes · 7: 4", "mistake": "Says no to the right angle because it is turned."}},
   {"n": 5, "say": "Let's check what we know.", "ask": "How many vertices does a square have?", "look_for": {"right": "5: 3 · 6: yes · 7: 4", "mistake": "Writes 8 vertices: counts each corner twice."}},
   {"n": 6, "say": "The marks show equal sides.", "ask": "What do we call a triangle with no equal sides?", "look_for": {"right": "Scalene.", "mistake": "Mixes up isosceles and equilateral."}},

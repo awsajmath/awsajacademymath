@@ -51,7 +51,7 @@ HAND = {
     'g4-count-through-zero-in-1s': {20: {1: '-4'}},
     'g4-multi-step-addition-and-subtraction-problems': {18: {1: '53', 2: '98', 4: '1,700'}},
     'g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier': {23: {3: '7'}},
-    'g4-multi-step-word-problems-divide-and-interpret-the-remainder': {21: {2: '8'}},
+    'g4-multi-step-word-problems-divide-and-interpret-the-remainder': {21: {3: '8'}},
     'g4-solve-problems-with-multiplication-and-division': {22: {2: '136'}},
     'g4-round-to-the-nearest-10-100-or-1000': {10: {1: '100'}, 27: {1: '0'}},
     'g4-round-within-1000000': {27: {3: '9'}},

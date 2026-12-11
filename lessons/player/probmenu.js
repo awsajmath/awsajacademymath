@@ -216,6 +216,17 @@
     }
     return made;
   }
+  // does the content of a slide or box (its words, pictures and answer boxes, not their outer boxes) touch the pair's rect?
+  function reaches(host, r) {
+    const a = host.querySelector(':scope > .fillarea') || host, R = { l: r.left - 4, t: r.top - 4, r: r.right + 4, b: r.bottom + 4 };
+    const hit = q => q.width >= 1 && q.height >= 1 && q.left < R.r && q.right > R.l && q.top < R.b && q.bottom > R.t;
+    const tw = document.createTreeWalker(a, NodeFilter.SHOW_TEXT);
+    for (let n = tw.nextNode(); n; n = tw.nextNode()) {
+      const e = n.parentElement; if (!n.nodeValue.trim() || !e || e.closest('.pm, svg, template, style, script')) continue;
+      const rg = document.createRange(); rg.selectNodeContents(n); if ([...rg.getClientRects()].some(hit)) return true;
+    }
+    return [...a.querySelectorAll('img, svg, canvas, .jbox, .sbox, td, th')].some(e => !e.closest('.pm') && !(e.tagName.toLowerCase() === 'svg' && e.parentElement.closest('svg')) && hit(e.getBoundingClientRect()));
+  }
   let refitT = 0;
   function layout() {
     if (!P || !P.nav || !on || P.nav.mode() !== 'slides') return;
@@ -230,8 +241,11 @@
         // the slide's or the box's content keeps clear of the pair's band at its bottom (--pmh, in the host's own px)
         const k = scaleOf(host), hr = host.getBoundingClientRect(), r = el.getBoundingClientRect();
         if (!k || !r.width) return;
-        const h = Math.round((hr.bottom - r.top) / k + 4), h0 = parseFloat(host.style.getPropertyValue('--pmh')) || 0;
-        if (Math.abs(h - h0) > 2) { host.style.setProperty('--pmh', h + 'px'); changed = true; }
+        // only when the content reaches the pair: the band is kept from then on (a slide or box whose content leaves the
+        // corner free keeps its full height, so a wide picture under the words is not made smaller; slide_fit3 bags)
+        if (host.dataset.pmband !== '1' && reaches(host, r)) host.dataset.pmband = '1';
+        const h = host.dataset.pmband === '1' ? Math.round((hr.bottom - r.top) / k + 4) : 0, v = host.style.getPropertyValue('--pmh');
+        if (!v || Math.abs(h - (parseFloat(v) || 0)) > 2) { host.style.setProperty('--pmh', h + 'px'); changed = true; }
       }
     });
     if (sec.dataset.fillcol !== undefined && P.btnCol && !sec.querySelector('.wcell, .cgrid > .ccell, .egrid > .ecell')) {

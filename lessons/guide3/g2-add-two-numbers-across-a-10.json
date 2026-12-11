@@ -6,7 +6,7 @@
   {"n": 4, "say": "Show me what you already know.", "ask": "What is 7 + 6?", "look_for": {"right": "5: 13 · 6: 4 · 7: 37", "mistake": "Writing 12: counting 7 as the first number."}},
   {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What is 23 + 14?", "look_for": {"right": "5: 13 · 6: 4 · 7: 37", "mistake": "Writes 64: adds 2 + 4 and 3 + 1, mixing tens and ones."}},
   {"n": 6, "say": "Add the ones first, and exchange 10 ones for 1 ten.", "ask": "What is 10 ones the same as?", "look_for": {"right": "1 ten", "mistake": "Writing 10 in the ones column."}},
-  {"n": 7, "say": "8 + 4 = 12 ones, so I exchange 10 ones for 1 ten.", "ask": "What is the total?", "look_for": {"right": "262 dirhams", "mistake": "Writing 2512: putting 12 in the ones."}},
+  {"n": 7, "say": "8 + 4 = 12 ones, so I exchange 10 ones for 1 ten.", "ask": "What is the total?", "look_for": {"right": "262 riyals", "mistake": "Writing 2512: putting 12 in the ones."}},
   {"n": 8, "say": "3 + 8 = 11 ones, so I exchange and add the new ten.", "ask": "What is 243 + 108?", "look_for": {"right": "Ones: 3 + 8 = 11: exchange · Tens: 4 + 0 + 1 = 5 · Hundreds: 2 + 1 = 3 · 351", "mistake": "Writing 341: forgetting the new ten."}},
   {"n": 9, "say": "Tiny says 256 + 128 = 374, so let's check the ones first.", "ask": "Is Tiny correct?", "look_for": {"right": "No. 6 + 8 = 14 ones: exchange. Tens: 5 + 2 + 1 = 8. 256 + 128 = 384", "mistake": "Agrees with Tiny's 374: forgets to add the exchanged ten."}},
   {"n": 10, "say": "5 + 7 = 12 ones, so we exchange.", "ask": "What is 225 + 147?", "look_for": {"right": "Ones: 5 + 7 = 12: exchange · Tens: 2 + 4 + 1 = 7 · Hundreds: 3 · 372", "mistake": "Writing 362: forgetting the new ten."}},

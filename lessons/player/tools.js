@@ -630,6 +630,7 @@
       const r = Math.floor(dh / 100), d = dh % 100;
       if (G() >= 4) return 'QR ' + r.toLocaleString('en-US') + (d ? '.' + String(d).padStart(2, '0') : '');
       if (G() === 3) return r && d ? 'QR ' + r.toLocaleString('en-US') + ' and ' + d + ' dh' : r ? 'QR ' + r.toLocaleString('en-US') : d + ' dh';
+      if (items.length && items.every(it => it.note) && !d) return qr(r);   // only notes: riyals (QR 30), not 3,000 dirhams
       return dh.toLocaleString('en-US') + (dh === 1 ? ' dirham' : ' dirhams');
     };
     const setup = () => {

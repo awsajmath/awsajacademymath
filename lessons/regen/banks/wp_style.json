@@ -240,5 +240,75 @@
     "friends",
     "children",
     "students"
-  ]
+  ],
+  "edges_about": "Edge tiers (Tim, 11 Dec: every Easier and Harder step from a word problem stays a word problem of the same schema, with the same Read, Circle, Draw, Write, Solve routine). A frame with \"edge\" is never in its grade's own bands; params.edge picks it. build_regen_matches.py wp_ladder puts these tiers below K (within 3, within 5), below Grade 2 Equal groups (pictures, small groups) and above Grade 5 (Grade 6 numbers, Grade 6 decimals to hundredths). 6 frames each; range: the biggest number; one: numbers that may be 1.",
+  "edges": {
+    "w3": {
+      "grade": "K",
+      "schemas": [
+        "wp_puttogether",
+        "wp_takeaway"
+      ],
+      "range": 3,
+      "words": "within 3",
+      "ladderGrade": "K"
+    },
+    "w5": {
+      "grade": "K",
+      "schemas": [
+        "wp_puttogether",
+        "wp_takeaway"
+      ],
+      "range": 5,
+      "words": "within 5",
+      "ladderGrade": "K"
+    },
+    "pic": {
+      "grade": "G1",
+      "schemas": [
+        "wp_equalgroups"
+      ],
+      "range": 10,
+      "words": "with pictures, within 10",
+      "ladderGrade": "G1"
+    },
+    "small": {
+      "grade": "G2",
+      "schemas": [
+        "wp_equalgroups"
+      ],
+      "range": 12,
+      "words": "small groups, within 12",
+      "ladderGrade": "G2"
+    },
+    "g6n": {
+      "grade": "G5",
+      "schemas": [
+        "wp_puttogether",
+        "wp_takeaway",
+        "wp_compare",
+        "wp_equalgroups",
+        "wp_timesmany"
+      ],
+      "range": 999999,
+      "words": "Grade 6 numbers",
+      "ladderGrade": "G6",
+      "std": "6.EE.B.7"
+    },
+    "g6d": {
+      "grade": "G5",
+      "schemas": [
+        "wp_puttogether",
+        "wp_takeaway",
+        "wp_compare",
+        "wp_equalgroups",
+        "wp_timesmany"
+      ],
+      "range": 1000,
+      "words": "Grade 6 decimals to hundredths",
+      "ladderGrade": "G6",
+      "std": "6.NS.B.3"
+    }
+  },
+  "edge_frames": 6
 }
