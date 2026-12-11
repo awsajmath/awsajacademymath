@@ -57,12 +57,12 @@
    "answer": "= (6,000 = 6,000)",
    "answer_full": "= (6,000 = 6,000)",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 404 98\" width=\"404\" height=\"98\"><text x=\"85.80000000000001\" y=\"60.1\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">60 × 100</text><circle cx=\"202.0\" cy=\"48.2\" r=\"23.1\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"318.1\" y=\"60.1\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">600 × 10</text></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we compare.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   },
-   "inline_answer": true
+   }
   }
  ]
 }
