@@ -1,0 +1,366 @@
+{
+ "note": "L2 round 1 (11 Dec): types in pv.js, and new wordings for count and numwords. check: a test in coverage.py CHECKS on the problem and its answer (the parts are place values, or a flexible partition).",
+ "rules": [
+  {
+   "type": "pv_parts",
+   "match": "^(?:Complete the sentences?\\.|Write the tens and ones in \\d+\\.)? ?\\|? ?(?:\\[PIC\\] )?(\\d{2,3}) (?:has|is) (?:hundreds?,? )?tens?,? (?:and )?ones?\\.?(?: \\[PIC\\])?$",
+   "grades": "K G1 G2 G3",
+   "number": "(\\d{2,3}) (?:has|is)",
+   "params": {
+    "ask": "split"
+   }
+  },
+  {
+   "type": "pv_parts",
+   "match": "^Write the tens and ones in (\\d+)\\. \\[PIC\\] tens ones$",
+   "grades": "G1 G2",
+   "number": "in (\\d+)",
+   "params": {
+    "ask": "split",
+    "pic": 1
+   }
+  },
+  {
+   "type": "pv_parts",
+   "match": "\\| (?:The red frame is full: 1 ten\\. )?(\\d{2}) (?:is|has|is made of) (?:1 full ten|[1-9] tens?) and ones\\.$",
+   "grades": "K G1",
+   "exclude": "Draw|Show|Build|Make",
+   "number": "\\| (?:The red frame is full: 1 ten\\. )?(\\d{2})",
+   "params": {
+    "ask": "ones"
+   }
+  },
+  {
+   "type": "pv_parts",
+   "match": "^(?:Write the number\\.|Complete\\.)? ?\\| ?([1-9]) tens? and ([1-9]) ones? (?:is|=) ?\\.?$",
+   "grades": "K G1 G2",
+   "params": {
+    "ask": "join",
+    "sign": [
+     "ones? (is|=)",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "pv_parts",
+   "match": "^Complete\\. The ones come first\\. \\| ([1-9]) ones? and ([1-9]) tens? =\\s*$",
+   "grades": "K G1",
+   "params": {
+    "ask": "swap",
+    "sign": "="
+   }
+  },
+  {
+   "type": "pv_parts",
+   "match": "^Complete\\.(?: Use the picture to help\\.)? \\| ([1-9]) tens? and (1[0-9]) ones =\\s*$",
+   "grades": "K G1 G2",
+   "params": {
+    "ask": "exch",
+    "sign": "="
+   }
+  },
+  {
+   "type": "pv_missing",
+   "match": "^(?:(Find the whole|Write the number in standard form|Write the number|Complete)\\. ?)?\\|? ?(?:Complete\\. |Write the number\\. )?[1-9]0?0?(?:,000)*(?: \\+ [1-9]0?0?(?:,000)*)+ =\\s*$",
+   "grades": "K G1 G2 G3 G4 G5",
+   "check": "place_whole",
+   "params": {
+    "ask": "whole",
+    "q": [
+     "^(Find the whole|Write the number in standard form|Write the number|Complete)\\.",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "pv_missing",
+   "match": "^(?:(Find the missing part|Find the missing number|Complete)\\. ?)?\\|? ?(?:Complete\\. )?[\\d,]+ = (?:[\\d,]+ \\+ |\\+ )*(?:[\\d,]+)?(?: \\+ [\\d,]+)*\\s*\\+?\\s*$",
+   "grades": "K G1 G2 G3 G4 G5",
+   "check": "place_part",
+   "params": {
+    "ask": "part",
+    "q": [
+     "^(Find the missing part|Find the missing number|Complete)\\.",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "pv_missing",
+   "match": "^(Find the missing number|Find the missing part|Complete)\\.? \\| 10 \\+ = (1[1-9])\\s*$",
+   "grades": "K G1",
+   "check": "place_part",
+   "number": "= (1[1-9])",
+   "params": {
+    "ask": "part",
+    "side": "right",
+    "q": [
+     "^(Find the missing number|Find the missing part|Complete)",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "pv_missing",
+   "match": "^(?:1 ten is broken into 10 ones\\. Complete\\.|Count\\. Complete\\.|Complete\\.|Break 1 ten into 10 ones\\. Partition \\d+ a new way\\.|Partition \\d+ a different way\\.|Exchange 1 ten for 10 ones\\. Complete\\.|Exchange 1 thousand for 10 hundreds\\. Complete\\.|Count the tens and ones\\. Complete\\.) \\| [\\d,]+ = (?:[\\d,]+ \\+ |\\+ )*(?:[\\d,]+)?(?: \\+ [\\d,]+)*\\s*\\+?\\s*$",
+   "grades": "G1 G2 G3 G4 G5",
+   "check": "flex_part",
+   "params": {
+    "ask": "flex",
+    "q": "Complete."
+   }
+  },
+  {
+   "type": "pv_units",
+   "match": "^(?:Count in tens to 100\\. |Count in 100s\\. )?\\|? ?(?:\\[PIC\\] )?(?:Count in 100s\\. )?(\\d+) tens =\\s*$",
+   "grades": "K G1 G2 G3 G4 G5",
+   "number": "(\\d+) tens",
+   "params": {
+    "ask": "make",
+    "u": 10
+   }
+  },
+  {
+   "type": "pv_units",
+   "match": "^\\|? ?(?:Count in 100s\\. )?(\\d+) hundreds =\\s*$",
+   "grades": "G2 G3 G4 G5",
+   "number": "(\\d+) hundreds",
+   "params": {
+    "ask": "make",
+    "u": 100
+   }
+  },
+  {
+   "type": "pv_units",
+   "match": "^Circle the value of (\\d+) tens\\. \\| \\d+ tens [\\d, ]+$",
+   "grades": "G1 G2 G3 G4 G5",
+   "number": "of (\\d+) tens",
+   "params": {
+    "ask": "make",
+    "u": 10,
+    "form": "circle"
+   }
+  },
+  {
+   "type": "pv_units",
+   "match": "^\\|? ?How many tens are in ([\\d,]+)\\? (?:\\| )?tens$",
+   "grades": "G2 G3 G4 G5",
+   "number": "are in ([\\d,]+)",
+   "params": {
+    "ask": "in",
+    "u": 10
+   }
+  },
+  {
+   "type": "pv_frames",
+   "match": "^\\| (?:How many\\? )?Count (?:in 10s|the tens)\\. \\[PIC\\]$",
+   "grades": "K G1 G2",
+   "params": {
+    "ask": "count",
+    "model": "rods"
+   }
+  },
+  {
+   "type": "pv_frames",
+   "match": "^\\| (?:How many\\? )?Count in 100s\\. \\[PIC\\]$",
+   "grades": "G2 G3",
+   "params": {
+    "ask": "count",
+    "model": "flats"
+   }
+  },
+  {
+   "type": "pv_frames",
+   "match": "^We put the counters in ten frames\\. How many tens\\? What number\\? \\| tens =\\s*$",
+   "grades": "K G1",
+   "params": {
+    "ask": "both",
+    "model": "frames"
+   }
+  },
+  {
+   "type": "num_next",
+   "match": "^(?:Circle the number that comes (after|before) (\\d+)\\.|\\| Circle the number (?:that comes )?(after|before) (\\d+)\\.(?: \\d+)+|\\| What number comes (after|before) (\\d+)\\? Circle\\.(?: \\d+)+|What comes (after|before) (\\d+)\\? Circle it\\.|Which number is (before|after) (\\d+)\\? Circle it\\.) ?\\|?(?: \\d+)*\\s*$",
+   "grades": "PK K G1",
+   "number": "(?:after|before) (\\d+)",
+   "params": {
+    "form": "circle",
+    "dir": [
+     "\\b(after|before) \\d",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "num_next",
+   "match": "^(?:\\| Write the number (after|before) (\\d+)\\.(?: \\[PIC\\])?|\\| (After|Before) (\\d+) is)\\s*$",
+   "grades": "PK K G1",
+   "number": "(?:after|before) (\\d+)",
+   "params": {
+    "dir": [
+     "\\b(after|before) \\d",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "num_find",
+   "match": "^(?:Circle the number (\\d{1,2})\\.|\\| Circle (?:the (?:number )?)?(\\d{1,2}) ?\\.(?: \\[PIC\\])+|\\| Circle (\\d{1,2})\\.(?: \\d+)+|Circle the (\\d)\\.)(?: \\|)?\\s*$",
+   "grades": "PK K",
+   "number": "Circle (?:the (?:number )?)?(\\d{1,2})",
+   "params": {
+    "say": "num"
+   }
+  },
+  {
+   "type": "num_find",
+   "match": "^\\| Circle (?:the number )?((?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)) \\.(?: \\[PIC\\]| [\\d ]+)$",
+   "grades": "PK K",
+   "params": {
+    "say": "word"
+   }
+  },
+  {
+   "type": "cmp_most",
+   "match": "^(?:Circle the (greatest|smallest) number\\.|Which number is the (greatest|smallest)\\? Circle(?: it)?\\.|\\| Circle the (greatest|smallest)(?: number)?\\.)(?: \\|)?(?: [\\d,]+){3,4}\\s*$",
+   "grades": "K G1 G2 G3 G4 G5",
+   "params": {
+    "which": [
+     "(greatest|smallest)",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "cmp_most",
+   "match": "^Which (?:number )?is (?:the )?(greatest|smallest)\\? Circle(?: it)?\\. \\| a\\) [\\d,]+ b\\) [\\d,]+ c\\) [\\d,]+(?: d\\) [\\d,]+)?\\s*$",
+   "grades": "G1 G2 G3 G4 G5",
+   "params": {
+    "which": [
+     "(greatest|smallest)",
+     1,
+     "str"
+    ],
+    "form": "list"
+   }
+  },
+  {
+   "type": "tf_frame",
+   "match": "^(?:Is the ten frame full\\? Circle yes or no\\. \\| yes no|\\| Is the ten frame full\\? \\[PIC\\] Yes No)\\s*$",
+   "grades": "K G1",
+   "params": {
+    "ask": "full",
+    "tier": 0
+   }
+  },
+  {
+   "type": "tf_frame",
+   "match": "^Does the ten frame show 10\\? Circle yes or no\\. \\| yes no\\s*$",
+   "grades": "K G1",
+   "params": {
+    "ask": "full",
+    "q": "ten",
+    "tier": 0
+   }
+  },
+  {
+   "type": "tf_frame",
+   "match": "^\\w+ says the ten frame shows (\\d+)\\. Circle True or False\\. \\| True False\\s*$",
+   "grades": "K G1",
+   "number": "shows (\\d+)",
+   "params": {
+    "ask": "shows"
+   }
+  },
+  {
+   "type": "round_range",
+   "match": "^A number rounds to ([\\d,]+) (?:\\(nearest ([\\d,]+)\\)|to the nearest ([\\d,]+))\\. (?:What are|Write) the smallest and (?:the )?greatest whole numbers",
+   "grades": "G4 G5",
+   "number": "rounds to ([\\d,]+)",
+   "params": {
+    "place": [
+     "nearest ([\\d,]+)",
+     1,
+     "int"
+    ]
+   }
+  },
+  {
+   "type": "round_range",
+   "match": "^Find the greatest whole number that rounds to ([\\d,]+) \\(nearest ([\\d,]+)\\)\\.",
+   "grades": "G4 G5",
+   "number": "rounds to ([\\d,]+)",
+   "params": {
+    "place": [
+     "nearest ([\\d,]+)",
+     1,
+     "int"
+    ],
+    "ask": "greatest"
+   }
+  },
+  {
+   "type": "pv_times",
+   "match": "^Compare the (\\d) in (?:[\\d,]+ and the \\1 in [\\d,]+|the \\w+ place and the \\1 in the \\w+ place)\\. \\| (?:[^|]*\\. )?([\\d,]+) is times ([\\d,]+)\\.\\s*$",
+   "grades": "G4 G5",
+   "number": "([\\d,]+) is times"
+  },
+  {
+   "type": "pv_times",
+   "match": "^Complete\\. \\| ([\\d,]+) is times the size of ([\\d,]+)\\.\\s*$",
+   "grades": "G4 G5",
+   "number": "([\\d,]+) is times",
+   "params": {
+    "q": "size"
+   }
+  },
+  {
+   "type": "pv_commas",
+   "match": "^(?:Write the number with commas\\. \\| (\\d{4,7}) =|\\| Write (\\d{4,7}) with commas\\.)\\s*$",
+   "grades": "G4 G5",
+   "number": "(\\d{4,7})"
+  },
+  {
+   "type": "count",
+   "match": "^(?:Count all the (?:apples|beanbags|counters|dots|ducks|stars|cubes|cars)\\.|How many counters\\?|Look at the dots\\.) Circle the number\\.(?: \\|)?(?: \\[PIC\\])?\\s*$",
+   "grades": "PK K",
+   "params": {
+    "form": "circle"
+   },
+   "answer": "^\\s*\\d+(?: \\(\\d and \\d\\))?\\s*$",
+   "soft": true
+  },
+  {
+   "type": "count",
+   "match": "^\\|? ?(?:Circle how many (?:dots|candles)\\.|Look at the dots\\. Circle how many\\.)(?: \\|)?(?: \\[PIC\\])?\\s*$",
+   "grades": "PK K",
+   "params": {
+    "form": "circle"
+   },
+   "soft": true,
+   "answer": "^\\s*\\d+\\s*$"
+  },
+  {
+   "type": "count",
+   "match": "^(?:How many counters\\?|Count all the dots\\.) Write the number\\. \\|\\s*$",
+   "grades": "PK K G1",
+   "soft": true,
+   "answer": "^\\s*\\d+\\s*$"
+  },
+  {
+   "type": "numwords",
+   "match": "^(?:Write ((?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and)(?:,? (?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and))*) as a numeral\\.|Write the numeral\\. \\| ((?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and)(?:,? (?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and))*) =|\\| Write ((?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and)(?:,? (?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and))*) \\.|Write ((?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and)(?:,? (?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and))*) in standard form\\.|Write the numeral: ((?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and)(?:,? (?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and))*)\\.|Write ((?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and)(?:,? (?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and))*) in digits\\.|Write in digits\\. \\| ((?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and)(?:,? (?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and))*)|Write the number in standard form\\. \\| ((?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and)(?:,? (?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and))*)|Write the numeral\\. \\| ((?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and)(?:,? (?:(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety))?|hundred|thousand|million|and))*))(?: \\||\\s)*$",
+   "grades": "K G1 G2 G3 G4 G5",
+   "soft": true,
+   "answer": "^\\s*(?:1[1-9]|[2-9]\\d|\\d{1,3}(?:,\\d{3})+|\\d{3,})\\s*$"
+  }
+ ]
+}

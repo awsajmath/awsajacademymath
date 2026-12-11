@@ -81,7 +81,9 @@ EXCLUDE_ANSWER = {"tensones": re.compile(r"^\s*0 tens", re.I)}
 #   {"rules": [{"type": t, "match": regex, "exclude"?: regex, "grades": "K G1 ...",
 #               "number"?: regex with one group (the problem's own number, for its tier),
 #               "params"?: {name: [regex, group, "int" | "str"]} (or a fixed value),
-#               "answer"?: a regex the lesson's own answer must match}]}
+#               "answer"?: a regex the lesson's own answer must match,
+#               "check"?: a name in CHECKS, a test on the problem and its answer (the parts are place values ...),
+#               "soft"?: true when a match that fails its answer or check should let the rules below try}]}
 FAMILY_RULES = []
 for _f in sorted((Path(__file__).resolve().parent / "types").glob("*_rules.json")):
     for _r in json.loads(_f.read_text())["rules"]:
@@ -93,11 +95,85 @@ for _r in FAMILY_RULES:
     FAMILY_BY_TYPE.setdefault(_r["type"], []).append(_r)
 
 
+def _nums(s):
+    return [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", s)]
+
+
+def _place(n):
+    """80 and 700 and 5,000 are place values (one digit, then zeros); 0 is not"""
+    return n > 0 and str(n).rstrip("0") in "123456789" and len(str(n).rstrip("0")) == 1
+
+
+def _eq_sides(text):
+    """the work line '738 = 700 + + 8' or '10 + = 15' -> (the whole's numbers, the part terms, blanks among the parts)"""
+    w = text.split(" | ")[-1].strip()
+    if w.count("=") != 1:
+        return None
+    left, right = w.split("=", 1)
+    if "+" in left and "+" not in right:
+        left, right = right, left  # '10 + = 15': the whole is on the right
+    terms = [x.strip() for x in right.split("+")]
+    return _nums(left), [x for x in terms if x], sum(1 for x in terms if not x)
+
+
+def place_whole(text, answer):
+    """'50 + 9 =': distinct place values, biggest first, and the lesson's answer is their sum"""
+    w = text.split(" | ")[-1].strip().rstrip("=").strip()
+    parts = _nums(w)
+    a = _nums(answer)
+    return (len(parts) >= 2 and all(_place(p) for p in parts) and parts == sorted(parts, reverse=True)
+            and len({len(str(p)) for p in parts}) == len(parts) and len(a) == 1 and a[0] == sum(parts))
+
+
+def _missing(text, answer):
+    e = _eq_sides(text)
+    if not e:
+        return None
+    left, terms, blanks = e
+    a = _nums(answer)
+    if len(left) != 1 or blanks != 1 or len(a) != 1 or not all(re.fullmatch(r"[\d,]+", x) for x in terms):
+        return None
+    parts = [int(x.replace(",", "")) for x in terms]
+    if left[0] != sum(parts) + a[0]:
+        return None
+    return left[0], parts, a[0]
+
+
+def place_part(text, answer):
+    """'738 = 700 + + 8': the parts with the answer are the number's own place values"""
+    m = _missing(text, answer)
+    if not m:
+        return False
+    n, parts, a = m
+    want = [int(d) * 10 ** i for i, d in enumerate(reversed(str(n))) if d != "0"]
+    return sorted(parts + [a]) == sorted(want)
+
+
+def flex_part(text, answer):
+    """'53 = 40 + ': a partition that is not the place-value one (one part took a ten or a hundred)"""
+    m = _missing(text, answer)
+    if not m:
+        return False
+    n, parts, a = m
+    want = [int(d) * 10 ** i for i, d in enumerate(reversed(str(n))) if d != "0"]
+    return sorted(parts + [a]) != sorted(want) and len(parts) + 1 <= len(str(n)) and all(_place(p) for p in parts)
+
+
+CHECKS = {"place_whole": place_whole, "place_part": place_part, "flex_part": flex_part}
+
+
+def _rule_ok(r, text, answer):
+    """a rule's match, exclude, lesson answer and check (CHECKS) all hold (the grade is checked by the caller)"""
+    if r["answer_rx"] and not r["answer_rx"].search(answer or ""):
+        return False  # the rule also reads the lesson's own answer (part-whole: "40 · 8")
+    if not r["match_rx"].search(text) or (r["exclude_rx"] and r["exclude_rx"].search(text)):
+        return False
+    return not r.get("check") or CHECKS[r["check"]](text, answer or "")
+
+
 def family_rule(text, grade, answer=""):
     for r in FAMILY_RULES:
-        if r["answer_rx"] and not r["answer_rx"].search(answer or ""):
-            continue  # the rule also reads the lesson's own answer (part-whole: "40 · 8")
-        if r["match_rx"].search(text) and not (r["exclude_rx"] and r["exclude_rx"].search(text)):
+        if _rule_ok(r, text, answer):
             return r if grade in r["grades"].split() else None
     return None
 
@@ -145,8 +221,8 @@ def classify(text, grade, answer=""):
     fr = family_rule(text, grade, answer)
     if fr:
         return fr["type"]
-    if any(r["match_rx"].search(text) for r in FAMILY_RULES):
-        return None  # a family's wording, but not its grade or excluded
+    if any(r["match_rx"].search(text) and not (r.get("check") or r.get("soft")) for r in FAMILY_RULES):
+        return None  # a family's wording, but not its grade or excluded (a rule with a check, or "soft", lets the rules below try)
     if NOT_YET.search(text):
         return None
     for t, rx in RULES:
@@ -170,7 +246,7 @@ def key_number(t, text, answer):
         n = _ints(answer)
         return n[0] if n else None
     for r in FAMILY_BY_TYPE.get(t, []):
-        if r.get("number") and r["match_rx"].search(text):
+        if r.get("number") and _rule_ok(r, text, answer):
             m = re.search(r["number"], text + " | " + (answer or ""), re.I)  # the text first, then the lesson's answer
             if m:
                 return int(m.group(1).replace(",", ""))
@@ -211,11 +287,12 @@ CIRCLE = re.compile(r"\bCircle\b|\bPoint to\b", re.I)
 CIRCLE_NOT = re.compile(r"Write <|Write the sign|or =", re.I)
 
 
-def wording_params(t, text):
-    """the parameters the wording gives: 10 more, nearest 100, × 1,000, count in 5s, greatest first"""
+def wording_params(t, text, answer=None):
+    """the parameters the wording gives: 10 more, nearest 100, × 1,000, count in 5s, greatest first
+    (with the lesson's answer, a family rule's answer test and check pick the rule, as in family_rule)"""
     P = {}
     for r in FAMILY_BY_TYPE.get(t, []):
-        if r["match_rx"].search(text):
+        if r["match_rx"].search(text) if answer is None else _rule_ok(r, text, answer):
             for name, how in (r.get("params") or {}).items():
                 if not isinstance(how, list):
                     P[name] = how
@@ -287,7 +364,7 @@ def params_for(t, text, grade, answer):
     """the regen params for one lesson problem: grade, the wording's parameters and n, its own number
     (tiers_for() turns n into params.tier)"""
     P = dict(grade=grade)
-    P.update(wording_params(t, text))
+    P.update(wording_params(t, text, answer or ""))
     P["n"] = key_number(t, text, answer)
     return P
 

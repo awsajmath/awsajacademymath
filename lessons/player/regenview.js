@@ -103,7 +103,7 @@
   }
   function problemHTML(p, opts) {
     if (p.choices && p.choices.style === 'rows') return rowsHTML(p, opts || {});
-    if (STRAND[p.type]) return S.problemHTML(p, opts);
+    if (STRAND[p.type] && !(p.choices && p.choices.style === 'circle')) return S.problemHTML(p, opts);  // a boxed type's circle form draws the circle way
     opts = opts || {};
     var cm = opts.scale || 1;
     // with no picture, the numbers are the focus: big and centered (DESIGN_RULES 3)

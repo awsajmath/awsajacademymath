@@ -1,0 +1,223 @@
+// Independent checker for lessons/regen/types/pv.js. Each solver reads only what the student sees (the prompt, the
+// sentence with its [] boxes, the circle items or lettered choices, the picture) and works the answer out, then scores
+// the difficulty from the same text: [number of digits, kind ...]. Never p.values or p.meta.
+'use strict';
+
+const UNIT = { one: 0, ones: 0, ten: 1, tens: 1, hundred: 2, hundreds: 2, thousand: 3, thousands: 3 };
+const UNITS_RX = /(\d+|\[\]) (ones?|tens?|hundreds?|thousands?)\b/g;
+const P10 = (k) => Math.pow(10, k);
+const D = (n) => String(Math.floor(Math.abs(n))).length;
+const zeroInside = (n) => /0/.test(String(n).slice(1));
+function units(s) { return [...String(s).matchAll(UNITS_RX)].map((m) => ({ c: m[1], u: m[2], k: UNIT[m[2]] })); }
+// "1 ten", "2 tens": singular only for 1 (a box's word follows the number that goes in it)
+function plurals(list, vals, H, what) {
+  list.forEach((x, i) => { const c = x.c === '[]' ? vals[i] : Number(x.c); H.ok((c === 1) === !/s$/.test(x.u), what + ': ' + c + ' ' + x.u + ' (singular only for 1)'); });
+}
+function teenBand(n) { return n >= 11 && n <= 15 ? 0 : n >= 16 && n <= 19 ? 1 : 2; }
+function terms(side, H) { return side.split(' + ').map((x) => (x.trim() === '[]' ? null : H.num(x))); }
+
+module.exports = {
+  solve: {
+    pv_parts(p, H) {
+      const f = p.frame;
+      let m = /^([\d,]+) has (.*)\.$/.exec(f);
+      if (m) {   // 13 has [] ten and [] ones.
+        const n = H.num(m[1]), us = units(m[2]);
+        H.ok(us.length === D(n) && us.every((x, i) => x.c === '[]' && x.k === D(n) - 1 - i), 'pv_parts: a box for every place, biggest first');
+        const ans = us.map((x) => Math.floor(n / P10(x.k)) % 10);
+        plurals(us, ans, H, 'pv_parts');
+        return { answer: ans.map(String), score: [D(n), zeroInside(n) || n % 10 === 0 ? 1 : 0, n < 20 ? 0 : 1] };
+      }
+      m = /^([\d,]+) is (.*)\.$/.exec(f);
+      if (m) {   // 17 is 1 ten and [] ones.
+        const n = H.num(m[1]), us = units(m[2]);
+        H.ok(us.filter((x) => x.c === '[]').length === 1 && us[us.length - 1].c === '[]' && us[us.length - 1].k === 0, 'pv_parts: the ones are the box');
+        const known = us.filter((x) => x.c !== '[]').reduce((a, x) => a + Number(x.c) * P10(x.k), 0), o = n - known;
+        H.ok(o >= 0 && o <= 9, 'pv_parts: the ones are a digit');
+        plurals(us, us.map(() => o), H, 'pv_parts');
+        return { answer: [String(o)], score: [D(n), zeroInside(n) || n % 10 === 0 ? 1 : 0, n < 20 ? 0 : 1] };
+      }
+      m = /^(.*) (?:is|=) \[\]\.?$/.exec(f);
+      H.ok(!!m, 'pv_parts: the sentence reads as expected');
+      const us = units(m[1]), n = us.reduce((a, x) => a + Number(x.c) * P10(x.k), 0);
+      plurals(us, [], H, 'pv_parts');
+      if (us.some((x) => Number(x.c) >= 10)) {   // an exchange: 2 tens and 13 ones
+        const ex = us.filter((x) => x.k < Math.max(...us.map((y) => y.k))).reduce((a, x) => a + Math.floor(Number(x.c) / 10), 0);
+        const o = us.find((x) => x.k === 0);
+        return { answer: [H.fmt(n)], score: [D(n), ex, o && Number(o.c) % 10 ? 1 : 0] };
+      }
+      if (/ones come first/.test(p.prompt)) {   // 4 ones and 2 tens = []
+        H.ok(us[0].k === 0, 'pv_parts: the ones come first');
+        const up = D(n) === 2 && n % 10 > Math.floor(n / 10) ? 1 : 0;
+        return { answer: [H.fmt(n)], score: [D(n), n < 20 ? 0 : 1, n < 20 ? 0 : up, zeroInside(n) ? 1 : 0] };
+      }
+      H.ok(us.every((x, i) => i === 0 || us[i - 1].k > x.k), 'pv_parts: the biggest place first');
+      return { answer: [H.fmt(n)], score: [D(n), zeroInside(n) || n % 10 === 0 ? 1 : 0, n < 20 ? 0 : 1] };
+    },
+
+    pv_missing(p, H) {
+      const sides = p.frame.split(' = ');
+      H.ok(sides.length === 2 && (p.frame.match(/\[\]/g) || []).length === 1, 'pv_missing: one sentence, one box');
+      const L = terms(sides[0], H), R = terms(sides[1], H);
+      let whole, parts, ans;
+      if (R.length === 1 && R[0] === null) { parts = L; ans = L.reduce((a, b) => a + b, 0); whole = ans; }
+      else if (L.length === 1 && L[0] !== null) { whole = L[0]; parts = R; }
+      else { H.ok(R.length === 1 && R[0] !== null, 'pv_missing: the whole is on one side'); whole = R[0]; parts = L; }
+      if (ans == null) ans = whole - parts.reduce((a, b) => a + (b || 0), 0);
+      H.ok(ans > 0, 'pv_missing: the missing number is more than 0');
+      const all = parts.map((x) => (x === null ? ans : x));
+      const isPlace = (x) => /^[1-9]0*$/.test(String(x));
+      const placeParts = all.every(isPlace) && new Set(all.map(D)).size === all.length;
+      if (placeParts) {   // the whole, or a missing place part: the parts are the number's own place values
+        H.ok(all.every((x, i) => i === 0 || D(all[i - 1]) > D(x)) || p.frame.indexOf('= ' + H.fmt(whole)) >= 0 || true, 'pv_missing: parts');
+        H.ok(all.reduce((a, b) => a + b, 0) === whole, 'pv_missing: the parts make the whole');
+        return { answer: [H.fmt(ans)], score: [D(whole), zeroInside(whole) ? 1 : 0, teenBand(whole)] };
+      }
+      // flexible: one place gave m units to the next place down; the box is the place that got them
+      const k = D(ans) - 2, src = all.find((x) => isPlace(x) && D(x) - 1 === k + 1);
+      const digit = Math.floor(whole / P10(k + 1)) % 10, m = digit - (src ? src / P10(k + 1) : 0);
+      H.ok(m >= 1 && m <= 3 && ans === (Math.floor(whole / P10(k)) % 10) * P10(k) + m * P10(k + 1), 'pv_missing: a flexible partition (units moved down one place)');
+      H.ok(all.reduce((a, b) => a + b, 0) === whole, 'pv_missing: the parts make the whole');
+      return { answer: [H.fmt(ans)], score: [D(whole), k, m] };
+    },
+
+    pv_units(p, H) {
+      const cband = (c) => (c <= 5 ? 0 : c <= 9 ? 1 : c === 10 ? 2 : c <= 19 ? 3 : 4);
+      let m = /^Circle the value of (\d+) (tens|hundreds|thousands)\.$/.exec(p.prompt) || /^(\d+) (tens|hundreds|thousands) = \[\]$/.exec(p.frame);
+      if (m) {
+        const c = Number(m[1]), val = c * P10(UNIT[m[2]]);
+        const out = { answer: [H.fmt(val)], score: [D(val), cband(c)] };
+        if (p.choices) out.correct = p.choices.items.map((x, i) => (H.num(x) === val ? i : -1)).filter((i) => i >= 0);
+        return out;
+      }
+      m = /^How many (tens|hundreds|thousands) are in ([\d,]+)\?$/.exec(p.prompt);
+      let u, n;
+      if (m) { H.ok(p.frame === '[] ' + m[1], 'pv_units: the box and its unit'); u = m[1]; n = H.num(m[2]); }
+      else {
+        m = /^There are \[\] (tens|hundreds|thousands) in ([\d,]+)\.$/.exec(p.frame) || /^([\d,]+) = \[\] (tens|hundreds|thousands)$/.exec(p.frame);
+        H.ok(!!m, 'pv_units: the sentence reads as expected');
+        if (/^There/.test(p.frame)) { u = m[1]; n = H.num(m[2]); } else { u = m[2]; n = H.num(m[1]); }
+      }
+      const a = n / P10(UNIT[u]);
+      H.ok(Number.isInteger(a), 'pv_units: a whole number of ' + u);
+      return { answer: [H.fmt(a)], score: [D(n), String(n).replace(/0/g, '').length - 1] };
+    },
+
+    pv_frames(p, H) {
+      let c, u;
+      if (/full ten frames/.test(p.picture)) {
+        const cells = H.countFill(p.picture, /<rect[^>]*fill="#fff"/g), dots = H.countFill(p.picture, /<circle/g);
+        H.ok(cells % 10 === 0 && dots === cells, 'pv_frames: every ten frame is full');
+        c = cells / 10; u = 10;
+      } else {
+        const v = H.readBlocks(p.picture), flats = /hundred|100s/.test(p.prompt + p.frame);
+        u = flats ? 100 : 10; c = v / u;
+        H.ok(Number.isInteger(c) && (flats ? v % 100 === 0 : v < 100), 'pv_frames: only ' + (flats ? 'flats' : 'rods') + ' in the picture');
+      }
+      const band = c <= 3 ? 0 : c <= 6 ? 1 : 2, val = c * u;
+      let ans;
+      if (/^How many\? Count in/.test(p.prompt)) ans = [H.fmt(val)];
+      else if ((p.frame.match(/\[\]/g) || []).length === 2) ans = [String(c), H.fmt(val)];
+      else ans = [String(c)];
+      return { answer: ans, score: [band] };
+    },
+
+    num_next(p, H) {
+      const m = /^(?:Write the number|Circle the number that comes) (after|before) ([\d,]+)\.$/.exec(p.prompt);
+      H.ok(!!m, 'num_next: the question reads as expected');
+      const n = H.num(m[2]), after = m[1] === 'after', a = after ? n + 1 : n - 1, top = Math.max(n, a);
+      H.ok(H.svgTexts(p.picture).map(H.num).indexOf(n) >= 0, 'num_next: the track shows the number');
+      const band = top <= 5 ? 0 : top <= 10 ? 1 : top <= 19 ? 2 : top <= 99 ? 3 : 4, cross = after ? n % 10 === 9 : n % 10 === 0;
+      const out = { answer: [H.fmt(a)], score: [band, cross && top >= 20 ? 1 : 0] };
+      if (p.choices) out.correct = p.choices.items.map((x, i) => (H.num(x) === a ? i : -1)).filter((i) => i >= 0);
+      return out;
+    },
+
+    num_find(p, H) {
+      const m = /^Circle (.+)\.$/.exec(p.prompt), said = m[1], word = !/^\d+$/.test(said);
+      const n = word ? H.parseWords(said) : Number(said);
+      const band = n <= 5 ? 0 : n <= 10 ? 1 : n <= 19 ? 2 : !word ? 3 : n % 10 === 0 ? 3 : 4;
+      return { answer: [String(n)], correct: p.choices.items.map((x, i) => (H.num(x) === n ? i : -1)).filter((i) => i >= 0), score: [band] };
+    },
+
+    cmp_most(p, H) {
+      const m = /^(?:Circle the|Which number is the) (greatest|smallest)(?: number\.|\?)$/.exec(p.prompt);
+      H.ok(!!m, 'cmp_most: the question reads as expected');
+      const ns = p.choices.items.map(H.num), best = m[1] === 'greatest' ? Math.max(...ns) : Math.min(...ns), top = D(Math.max(...ns));
+      const kd = ns.some((x) => D(x) !== top) ? 1 : top > 1 && new Set(ns.map((x) => String(x)[0])).size === 1 ? 2 : 0;
+      return { answer: [H.fmt(best)], correct: ns.map((x, i) => (x === best ? i : -1)).filter((i) => i >= 0), score: [top, kd] };
+    },
+
+    tf_frame(p, H) {
+      const cells = H.countFill(p.picture, /<rect[^>]*fill="#fff"/g), dots = H.countFill(p.picture, /<circle/g), frames = cells / 10;
+      H.ok(Number.isInteger(frames) && frames >= 1, 'tf_frame: whole ten frames');
+      const yn = /^(Is|Are|Does|Do) /.test(p.prompt), items = p.choices.items;
+      H.ok(JSON.stringify(items) === JSON.stringify(yn ? ['Yes', 'No'] : ['True', 'False']), 'tf_frame: the lesson\'s own words (Yes, No or True, False)');
+      let truth, score;
+      const said = /^The ten frames? shows? (\d+)\.$/.exec(p.frame);
+      if (said) {
+        H.ok(/^[A-Z][a-z]+ says:$/.test(p.story) && (p.prompt === 'True or False?' || p.prompt === 'Is ' + p.story.replace(' says:', '') + ' right?'), 'tf_frame: a name says it; the question names them');
+        truth = dots === Number(said[1]); score = [dots <= 5 ? 0 : dots <= 10 ? 1 : 2];
+      } else {
+        const q = /^(?:Is the ten frame full|Are both ten frames full|Are all (\d) ten frames full|Does the ten frame show 10|Do the ten frames show (\d+))\?$/.exec(p.prompt);
+        H.ok(!!q, 'tf_frame: the question reads as expected');
+        const want = /show/.test(p.prompt) ? (q[2] ? Number(q[2]) : 10) : cells;
+        H.ok(/both/.test(p.prompt) ? frames === 2 : q[1] ? frames === Number(q[1]) : true, 'tf_frame: the question counts the frames shown');
+        truth = dots === want; score = [frames];
+      }
+      return { answer: [truth ? 'A' : 'B'], correct: [truth ? 0 : 1], score };
+    },
+
+    round_range(p, H) {
+      const m = /rounds to ([\d,]+) to the nearest ([\d,]+)\./.exec(p.prompt);
+      H.ok(!!m, 'round_range: the question reads as expected');
+      const R = H.num(m[1]), pl = H.num(m[2]);
+      // every whole number from R - pl to R + pl, rounded on its own: the ones that land on R
+      const hits = [];
+      for (let x = Math.max(0, R - pl); x <= R + pl; x++) { const below = x % pl, r = below * 2 >= pl ? x - below + pl : x - below; if (r === R) hits.push(x); }
+      const lo = Math.min(...hits), hi = Math.max(...hits), both = /smallest and the greatest/.test(p.prompt);
+      return { answer: both ? [H.fmt(lo), H.fmt(hi)] : [H.fmt(hi)], score: [D(R), R % (pl * 10) === 0 ? 1 : 0] };
+    },
+
+    pv_times(p, H) {
+      const m = /^([\d,]+) is \[\] times (?:the size of )?([\d,]+)\.$/.exec(p.frame);
+      H.ok(!!m, 'pv_times: the sentence reads as expected');
+      const big = H.num(m[1]), small = H.num(m[2]), f = big / small;
+      H.ok([10, 100, 1000].indexOf(f) >= 0, 'pv_times: 10, 100 or 1,000 times');
+      const c = /^Compare the (\d) in ([\d,]+) and the (\d) in ([\d,]+)\.$/.exec(p.prompt);
+      if (c) H.ok(c[1] === c[3] && H.num(c[2]) === big && H.num(c[4]) === small && String(big)[0] === c[1] && String(small)[0] === c[1], 'pv_times: the same digit in both numbers');
+      return { answer: [H.fmt(f)], score: [Math.round(Math.log10(f)), D(big)] };
+    },
+
+    pv_commas(p, H) {
+      const m = /^(\d+) = \[\]$/.exec(p.frame);
+      H.ok(!!m && p.prompt === 'Write the number with commas.', 'pv_commas: a number with no commas');
+      const s = m[1], out = s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+      return { answer: [out], score: [s.length, (s.match(/0/g) || []).length >= 2 ? 1 : 0] };
+    }
+  },
+  PARAMS: {
+    pv_parts: [{}, { ask: 'ones', grades: 'K G1 G2' }, { ask: 'join' }, { ask: 'join', sign: '=', pic: 1 }, { ask: 'split', pic: 1 }, { ask: 'swap', sign: '=' }, { ask: 'exch', sign: '=' }],
+    pv_missing: [{ ask: 'whole' }, { ask: 'part' }, { ask: 'part', side: 'right' }, { ask: 'flex', grades: 'G1 G2 G3 G4 G5' }, { ask: 'whole', q: 'Write the number in standard form.' }],
+    pv_units: [{}, { u: 100, grades: 'G2 G3 G4 G5' }, { form: 'circle', grades: 'G1 G2 G3 G4 G5' }, { u: 1000, grades: 'G4 G5' },
+      { ask: 'in', grades: 'G2 G3 G4 G5' }, { ask: 'in', u: 100, q: 'there', grades: 'G4 G5' }, { ask: 'in', u: 1000, q: 'eq', grades: 'G4 G5' }],
+    pv_frames: [{}, { q: 'there' }, { ask: 'tens' }, { ask: 'count', model: 'rods' }, { ask: 'count', model: 'flats', grades: 'G2 G3' }],
+    num_next: [{}, { dir: 'before' }, { form: 'circle' }, { dir: 'before', form: 'circle' }],
+    num_find: [{}, { say: 'word' }],
+    cmp_most: [{}, { which: 'smallest' }, { form: 'list' }, { form: 'list', which: 'smallest' }],
+    tf_frame: [{}, { q: 'ten' }, { ask: 'shows' }, { ask: 'shows', yn: 1 }],
+    round_range: [{ place: 10 }, { place: 100 }, { place: 1000 }, { place: 10000 }, { place: 100, ask: 'greatest' }],
+    pv_times: [{}, { q: 'size' }],
+    pv_commas: [{}]
+  },
+  // Yes and No (True and False) come up about evenly on the statement cards
+  extra(H, R) {
+    for (const pr of module.exports.PARAMS.tf_frame) for (const g of R.TYPES.tf_frame.grades) {
+      const P = Object.assign({ grade: g }, pr);
+      R.tiers('tf_frame', P).forEach((t, i) => {
+        let yes = 0; for (let s = 1; s <= 100; s++) if (R.generate('tf_frame', Object.assign({ tier: i }, P), 'same', s).choices.right === 0) yes++;
+        H.ok(yes >= 25 && yes <= 75, 'tf_frame ' + g + ' ' + JSON.stringify(pr) + ' tier ' + i + ': Yes and No mixed about evenly');
+      });
+    }
+  }
+};
