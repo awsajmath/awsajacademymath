@@ -13,7 +13,7 @@
   {"n": 11, "say": "Count the tens in each fact before you circle.", "ask": "Is 50 + 60 = 111 true?", "look_for": {"right": "False (5 tens + 6 tens = 11 tens = 110). True. True.", "mistake": "Circles True for 50 + 60 = 111: thinks 11 tens is 111."}},
   {"n": 12, "say": "Use 35 + 24 = 59 to help you add in columns.", "ask": "What is 350 + 240?", "look_for": {"right": "590", "mistake": "Lining up 240 under the wrong columns."}},
   {"n": 13, "say": "Use 7 + 2 = 9 to help with the tens and hundreds.", "ask": "What is 70 + 20?", "look_for": {"right": "90. 900.", "mistake": "Writing 9, not 90."}},
-  {"n": 14, "say": "Use 13 − 6 = 7 to help you.", "ask": "What is 130 − 60?", "look_for": {"right": "70. 7 tens.", "mistake": "Writes 124: takes away 6 ones, not 6 tens."}},
+  {"n": 14, "say": "Use 15 − 8 = 7 to help you.", "ask": "What is 130 − 60?", "look_for": {"right": "70. 7 tens.", "mistake": "Writes 124: takes away 6 ones, not 6 tens."}},
   {"n": 15, "say": "Say the value of each digit in 325.", "ask": "What is the value of the 2 in 325?", "look_for": {"right": "3 hundreds, 2 tens, 5 ones. The same number (the same value).", "mistake": "Writing 3, 2, 5 without the values."}},
   {"n": 16, "say": "Let's check your You Do answers.", "ask": "What is 150 − 80?", "look_for": {"right": "1: 90. 900. · 2: 70. 7 tens. · 3: 3 hundreds, 2 tens, 5 ones. The same number (the same value).", "mistake": "Writing 3, 2, 5 without the values."}},
   {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "What is 60 + 40?", "look_for": {"right": "100. 1,000.", "mistake": "Writes 1,000 for 60 + 40: mixes it up with 600 + 400."}},
