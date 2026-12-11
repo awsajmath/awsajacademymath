@@ -12,6 +12,10 @@
 //   draws the place value chart for a card with its own picture or with no tens and ones in its words, nor plain number
 //   chips for a card with its own picture.
 //   node lessons/_kit/handoff/team/tests/probsteps_guidefit_test.js PORT [lesson slug ...]
+// - the split (Tim, 11 Dec): a source whose answer is not the card's is skipped, and with none left the Steps button goes
+//   (g1-add-to-the-next-10 Exit 1: the engine's "70 + −3 = 67"); a picture that does not fit gives steps in words beside the
+//   card's own picture (g4-area-of-compound-shapes I Do 1: no number line for an area); the last step shows the whole
+//   answer (g3-compare-areas Extra Practice 3: True. True. False.); no step lost (g5-form-expressions You Do 3: 3 steps)
 // Serve the repo root first: python3 -m http.server PORT
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -23,7 +27,8 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 const LESSONS = process.argv.length > 3 ? process.argv.slice(3) : ['g1-add-and-subtract-10s', 'g1-add-two-2-digit-numbers-not-across-a-10', 'g2-add-and-subtract-10s', 'g3-add-two-4-digit-numbers-one-exchange', 'g1-subtract-two-2-digit-numbers-not-across-a-10',
   'g4-multiply-a-mixed-number-by-an-integer', 'g3-what-is-area', 'g1-order-objects-and-numbers', 'g5-form-ordered-pairs-from-corresponding-terms',
   'g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10', 'g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern',
-  'g1-add-to-the-next-10', 'g2-use-arrays', 'g2-what-is-perimeter', 'g4-percentages-as-fractions'];
+  'g1-add-to-the-next-10', 'g2-use-arrays', 'g2-what-is-perimeter', 'g4-percentages-as-fractions',
+  'g4-area-of-compound-shapes', 'g3-compare-areas', 'g5-form-expressions', 'k-1-more-1-less'];
 // problems whose guide steps do not fit the card (Tim's check of 10 random gains, 10 Dec), with why
 const MISFIT = { 'g1-add-to-the-next-10': { 'youdo-0': 'picture' }, 'g2-use-arrays': { 'youdo-4': 'picture' }, 'g2-what-is-perimeter': { 'youdo-5': 'answer' },
   'g4-percentages-as-fractions': { 'ido-1': 'picture' } };
@@ -54,8 +59,9 @@ const LAST = () => {
   const frT = e => { if (!e) return ''; const x = e.cloneNode(true); x.querySelectorAll('.sfrac').forEach(f => f.replaceWith(' ' + f.querySelector('.fn').textContent + '/' + f.querySelector('.fd').textContent + ' ')); return x.textContent; };
   const ansT = String(it.ans || frT(it.el.querySelector('.answer'))).replace(/^\s*answer:\s*/i, '');
   const ln = layer.querySelector('.ps-note.ps-last'), lc = ln ? ln.cloneNode(true) : null; if (lc) lc.querySelectorAll('.ps-why, .ps-n').forEach(x => x.remove());
-  const lastShown = lc ? [...lc.querySelectorAll('.ps-fr')].map(f => f.textContent).join(' ') + ' ' + lc.textContent : '';
-  const ansRes = ansT.replace(/\([^)]*[A-Za-z][^)]*\)/g, ' ').split(/\s*·\s*/).map(x => /=/.test(x) && !/[<>]/.test(x) ? x.slice(x.lastIndexOf('=') + 1) : x).join(' · ');
+  const lastShown = lc ? [...lc.querySelectorAll('.ps-fr')].map(f => f.textContent).join(' ') + ' ' + [...lc.childNodes].map(e => e.textContent).join(' ') + ' ' + [...lc.querySelectorAll('.ps-w > *, .ps-c')].map(e => e.textContent).join(' ') : '';   // its parts apart ("count on 1." then "44", never 1.44)
+  const ansRes = ansT.replace(/\([^)]*\)/g, ' ')   // its notes in brackets ("(6 > 5)") are not the answer (S17 fix 4)
+    .split(/\s*·\s*/).map(x => /=/.test(x) && !/[<>]/.test(x) ? x.slice(x.lastIndexOf('=') + 1) : x).join(' · ');
   const partial = (it.boxes || []).length ? [] : nums(ansRes).filter(n => !nums(lastShown).some(x => Math.abs(x - n) < 1e-9));
   // fractions: the card's fractions (not the answer key) stacked in the problem line; the answer's stacked in the last step
   const cardFr = card.querySelectorAll('.sfrac').length, qFr = layer.querySelectorAll('.ps-q .ps-fr').length;
@@ -86,7 +92,7 @@ const LAST = () => {
       if (!opened) { bad.push(q + ' (did not open)'); continue; }
       const M = (await p.evaluate(() => window.AwsajSteps.state())).total;
       for (let k = 1; k < M; k++) await p.evaluate(() => window.AwsajSteps.next());
-      await wait(150);
+      await wait(450);
       const r = await p.evaluate(LAST);
       if (r.source === 'guide' && r.bad.length) (r.gnew ? bad : older).push(`${q}: "${r.last}" names ${r.bad.join(', ')}`);
       if (r.source === 'guide' && r.split.length) (r.gnew ? bad : older).push(`${q}: a step starts with a list number (${r.split.join(' / ')})`);
@@ -140,6 +146,17 @@ const LAST = () => {
       ok(!r || r.st.source !== 'guide' || /600/.test(r.st.steps.join(' ')), `${slug} ido-0: no guide run whose last step ("Count the zeros.") and one box (60) leave out 600 and 6,000 (${r && r.st.source})`); }
     for (const [q, want] of Object.entries(MISFIT[slug] || {})) { await runOf(q);
       const w = await p.evaluate(q => window.AwsajSteps.unfitWhy()[q], q); ok(w === want, `${slug} ${q}: the guide steps do not fit (${want}): ${w}`); }
+    // the split (Tim, 11 Dec)
+    if (slug === 'g1-add-to-the-next-10') { await p.waitForFunction(() => window.AwsajSteps.pruned, null, { timeout: 30000 }).catch(() => { });
+      const r = await p.evaluate(() => ({ h: window.AwsajSteps.hidden(), btn: !!(window.AwsajSteps._item('exit-0').cl || document).querySelector && !!window.AwsajSteps._item('exit-0').cl.querySelector('[data-pm="steps"]') }));
+      ok(r.h['exit-0'] && !r.btn, `${slug} exit-0: the engine's answer −3 for 67 + □ = 70 is not the card's: no Steps, no button (${JSON.stringify(r)})`); }
+    if (slug === 'g4-area-of-compound-shapes') { const r = await runOf('ido-0'); const pic = await p.evaluate(async () => { await window.AwsajSteps.open('ido-0'); const v = document.querySelector('.ps-vis'); const o = { vis: v && v.dataset.vis, own: !!(v && v.querySelector('.ps-ownpic')) }; window.AwsajSteps.close(); return o; });
+      ok(r && pic.vis === 'words' && pic.own, `${slug} ido-0: steps in words beside the card's own shape, no number line (${JSON.stringify(pic)})`); }
+    if (slug === 'g3-compare-areas') { const r = await runOf('youdo-5'); const L = r && r.st.steps.slice(-1)[0];
+      const last = await p.evaluate(async () => { await window.AwsajSteps.open('youdo-5'); const M = window.AwsajSteps.state().total; for (let k = 1; k < M; k++) window.AwsajSteps.next(); const t = document.querySelector('.ps-note.ps-last').textContent; window.AwsajSteps.close(); return t; });
+      ok(/True\. True\. False\./.test(last), `${slug} youdo-5: the last step shows the whole answer True. True. False. (${last})`); }
+    if (slug === 'g5-form-expressions') { const r = await runOf('youdo-2');
+      ok(r && r.st.steps.length === 3 && !r.st.steps.some(t => /\b3\. Write/.test(t)), `${slug} youdo-2: 3 steps, none lost (${r && r.st.steps.join(' / ')})`); }
     if (older.length) console.log(`  note ${slug}: the older guide reading, as on main: ${older.join(' | ')}`);
     console.log(`  ${slug}: ${list.length} guide runs checked`);
     await ctx.close();

@@ -2301,12 +2301,18 @@
     // one idea per step: the step's words, its number change beside them
     src.steps = src.steps.map(s => Object.assign(stepOf(s), { text: house(String(s.text || s.do || '').trim()), change: house(String(s.change || '').trim()) })).filter(s => s.text || s.change);
     // the last step states the answer: when its words do not give it, the answer goes beside them
-    const lastS = src.steps[src.steps.length - 1], ansT = ansCore(src.answer);
-    if (lastS && ansT && ansT.length <= 40) { const an = nums(ansT), ln = nums(lastS.text + ' ' + lastS.change), signs = ansT.match(/[<>=]/g) || [];
-      if (!an.every(x => ln.some(y => near(x, y))) || (signs.length && !an.length && !signs.every(g => (lastS.text + lastS.change).includes(g)))) lastS.change = lastS.change ? lastS.change + ' · ' + ansT : ansT; }
+    // the whole key without its notes in brackets ("True. True (6 > 5). False (B is 5)." gives "True. True. False.", not
+    // only "True. True"; "2; 28 cm" not only "2"; S17 fix 4)
+    const lastS = src.steps[src.steps.length - 1], ansT0 = ansCore(src.answer), whole = clean(src.answer).replace(/^answer:\s*/i, '').replace(/\s*\([^)]*\)/g, '').replace(/\s+([.,;])/g, '$1').replace(/\s+/g, ' ').trim(), ansT = !/[·=<>]/.test(whole) && whole.length <= 40 && whole.length > ansT0.length ? whole : ansT0;
+    if (lastS && ansT && ansT.length <= 40) { const an = nums(ansT), lt = lastS.text + ' ' + lastS.change, ln = nums(lt), signs = ansT.match(/[<>=]/g) || [];
+      // a word answer (true, false, yes, no), each one in order, must be said too
+      const tf = (ansT.match(/\b(true|false|yes|no)\b/gi) || []).map(w => w.toLowerCase()), tfL = (lt.match(/\b(true|false|yes|no)\b/gi) || []).map(w => w.toLowerCase());
+      if (!an.every(x => ln.some(y => near(x, y))) || (signs.length && !an.length && !signs.every(g => (lastS.text + lastS.change).includes(g))) || (tf.length && tf.join(' ') !== tfL.slice(-tf.length).join(' '))) lastS.change = lastS.change ? lastS.change + ' · ' + ansT : ansT; }
     if (!src.example) cardExtras(src, it.el);
     if (!src.example) src.keys = it.boxes.map(b => b.an).filter(Boolean);
     const model = words ? { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) } : buildModel(src);
+    // the picture's answer label says the whole answer too ("True. True. False.", not "True. True")
+    if (model.kind === 'pic' && model.ans === ansT0 && ansT !== ansT0) model.ans = ansT;
     // a scripted model brings its own steps (the lesson's list is kept as src.lesson)
     if (model.script) { src.lesson = src.steps; src.steps = model.script.map(x => Object.assign(stepOf(x), { fill: x.fill || null, lit: x.lit || null })); if (!src.answer) src.answer = model.ans; }
     // Tim, 6 Dec: addition counts on from the larger number, even when the lesson's (or the engine's) own steps start
