@@ -617,11 +617,16 @@
     return cells.length === 1 ? cells[0] : sec;
   }
   // text with stacked fractions written a/b (nav.js cleanText loses the slash)
-  function textOf(el, keepAns) {
+  function textOf(el, keepAns, noPic) {
     if (!el) return '';
     const c = el.cloneNode(true);
-    c.querySelectorAll('style, script').forEach(x => x.remove());      // a problem's own styles are not its words
+    // a picture's own labels ("6 7 8 9 10 +1 +1") run into the words ("+1" + "7 + 3 =" reads as 17 + 3)
+    if (noPic) c.querySelectorAll('svg, canvas').forEach(x => x.remove());
+    // a problem's own styles, its number badge and the player's buttons are not its words ("1" + "5 + 4 =" is not 15 + 4)
+    c.querySelectorAll('style, script, .badge, .wtag, .ps-btn, .psb, .pm, .kd, .np-strip').forEach(x => x.remove());
     if (!keepAns) c.querySelectorAll('.answer').forEach(x => x.remove());
+    // blocks are separate lines ("Find 7 + 3." then "7 + 3 =" is not 3.7 + 3)
+    c.querySelectorAll('div, p, li, td, th, h1, h2, h3, h4, br, button').forEach(x => x.after(document.createTextNode(' ')));
     c.querySelectorAll('.sfrac, .fr, .frac').forEach(f => { const p = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (p.length >= 2) f.textContent = ' ' + p[0] + '/' + p[p.length - 1] + ' '; });
     return c.textContent.replace(/\s+/g, ' ').trim();
   }
@@ -770,7 +775,7 @@
   function probExpr(t) {
     // "12 − 5 =", "50 + = 100" (a missing number), "3 × 4 = ?" ; the first sum in the problem's text
     t = String(t || '').replace(/[□_]+/g, ' ? ');
-    const N = '(?<![\\d/.,])(\\d[\\d,]*(?:\\.\\d+)?)(?![\\d/]|[,.]\\d)', O = '\\s*([+\\-−–×÷x])\\s*', m = t.match(new RegExp(N + O + N + '\\s*=\\s*(\\?|\\d[\\d,]*(?:\\.\\d+)?(?![\\d/]|[,.]\\d)(?!\\s*[+\\-−–×÷]))?'));
+    const N = '(?<![\\d/])(?<!\\d[.,])(\\d[\\d,]*(?:\\.\\d+)?)(?![\\d/]|[,.]\\d)', O = '\\s*([+\\-−–×÷x])\\s*', m = t.match(new RegExp(N + O + N + '\\s*=\\s*(\\?|\\d[\\d,]*(?:\\.\\d+)?(?![\\d/]|[,.]\\d)(?!\\s*[+\\-−–×÷]))?'));
     if (m) return { a: parseNum(m[1]), op: OPS[m[2]], b: parseNum(m[3]), r: m[4] && m[4] !== '?' ? parseNum(m[4]) : null };
     const m2 = t.match(new RegExp(N + O + '\\?\\s*=\\s*' + N));
     if (m2) return { a: parseNum(m2[1]), op: OPS[m2[2]], b: null, r: parseNum(m2[3]), miss: 'b' };
@@ -779,8 +784,8 @@
     return null;
   }
   function probInfo() {
-    const rec = probRec(), el = probEl(), text = textOf(el);
-    return { text, ex: probExpr(text), ans: answersOf(rec), gives: givensOf(rec), grade: grade() };
+    const rec = probRec(), el = probEl(), text = textOf(el), words = textOf(el, false, true);
+    return { text, ex: probExpr(words) || probExpr(text), ans: answersOf(rec), gives: givensOf(rec), grade: grade() };
   }
   function replan(ctx, keep) {
     stopAnim(ctx);

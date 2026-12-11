@@ -148,12 +148,38 @@
     const S0 = JSON.parse(ctx.start), ex = P.ex && P.ex.op !== '*' && P.ex.op !== '/' ? P.ex : null, F = v => fmtV(S0, v);
     let J = (S0.jumps || []).map(j => ({ a: j.a, b: j.b, t: j.t }));
     if (!J.length && !(S0.marks || []).some(m => m.q)) { const sj = sumJumps(S0, ex, P.grade); if (sj) J = sj.map(([a, b]) => ({ a, b, t: '' })); }
+    if (!(S0.jumps || []).length && /\bround/i.test(P.text || '')) { const rd = roundDemo(S0, P, F); if (rd) return rd; }
     if (J.length) return jumpDemo(ctx, P, S0, J, ex, F);
     const qm = (S0.marks || []).map((m, i) => Object.assign({ i }, m)).filter(m => m.q);
     if (qm.length === 1) return markDemo(ctx, S0, qm[0], F);
     const hv = Object.keys(S0.hide || {}).map(k => +k / 1e6).filter(v => v >= S0.a - 1e-9 && v <= S0.z + 1e-9).sort((x, y) => x - y);
     if (hv.length && !qm.length && /complete|fill|missing/i.test(P.text || '')) return fillDemo(ctx, S0, hv, F);
     return null;
+  }
+  // rounding (46,382 to the nearest 1,000): find it, the two numbers it is between, halfway, then hop to the nearer one
+  const PLACE = { ten: 10, tens: 10, hundred: 100, hundreds: 100, thousand: 1000, thousands: 1000, 'ten thousand': 1e4, 'hundred thousand': 1e5, whole: 1, 'whole number': 1, one: 1, ones: 1, tenth: 0.1, tenths: 0.1, hundredth: 0.01, hundredths: 0.01 };
+  function roundDemo(S0, P, F) {
+    const t = P.text.replace(/\s+/g, ' '), m = t.match(/nearest\s+(\d[\d,]*(?:\.\d+)?|ten thousand|hundred thousand|whole number|[a-z]+)/i);
+    if (!m) return null;
+    const pl = /^\d/.test(m[1]) ? parseNum(m[1]) : PLACE[m[1].toLowerCase()];
+    if (!(pl > 0)) return null;
+    const near = v => Math.abs(v / pl - Math.round(v / pl)) < 1e-6, fx = v => +v.toFixed(6);
+    // the number to round: a mark that is not a multiple of the place or its half (46,500 is the halfway dot)
+    const mk = (S0.marks || []).map((x, i) => Object.assign({ i }, x)).filter(x => !x.q && !near(x.v) && !near(x.v * 2));
+    if (mk.length !== 1) return null;
+    const v = mk[0].v, lo = fx(Math.floor(v / pl + 1e-9) * pl), hi = fx(lo + pl), half = fx(lo + pl / 2), up = v >= half - 1e-9, r = up ? hi : lo;
+    if (lo < S0.a - 1e-9 || hi > S0.z + 1e-9) return null;
+    const exact = Math.abs(v - half) < 1e-9;
+    const hm = (S0.marks || []).findIndex(x => Math.abs(x.v - half) < 1e-9);
+    const steps = [
+      { say: `Find ${SP('y', F(v))} on the line.`, run: S => { S.col = Object.assign({}, S.col, { ['m' + mk[0].i]: C_Y }); } },
+      { say: `It is between ${SP('o', F(lo))} and ${SP('o', F(hi))}.`, run: S => { S.col['v' + key(lo)] = C_P[0]; S.col['v' + key(hi)] = C_P[0]; S.flip = Object.assign({}, S.flip); [lo, hi].forEach(x => { if (S.hide) delete S.hide[key(x)]; }); } },
+      { say: `Halfway is ${SP('g', F(half))}.`, run: S => { S.col['v' + key(half)] = C_P[1]; if (hm >= 0) S.col['m' + hm] = C_P[1]; S.marker = half; } },
+      { say: exact ? `${F(v)} is exactly halfway. We round up to ${SP('a', F(r))}.` : `${F(v)} is ${up ? 'after' : 'before'} halfway. It is closer to ${SP('a', F(r))}.`,
+        run: S => { S.jumps = [{ a: v, b: r, t: '' }]; S.shown = 1; S.col['j0'] = C_A; S.col['v' + key(r)] = C_A; }, anim: c => hopJ(c, [0]) },
+      { say: `So ${F(v)} rounds to ${SP('a', F(r))}.`, run: S => { S.col['v' + key(r)] = C_A; } },
+    ];
+    return { eq: null, steps };
   }
   // a line with numbers to fill in (20, ?, 22, ?, 24): count by the line's step and say each missing number
   function fillDemo(ctx, S0, hv, F) {
@@ -180,7 +206,8 @@
     J.forEach((j, k) => { const L = j.t && !/^[+−-]?\s*\d/.test(j.t) ? j.t : '';
       if (unit) { const sg = Math.sign(j.b - j.a); for (let x = j.a; x !== j.b; x += sg) { D.push({ a: x, b: x + sg, t: '' }); of.push(k); } }
       else { D.push({ a: j.a, b: j.b, t: L || j.t || diffTxt(S0, j.b - j.a) }); of.push(k); } });
-    const split = !!E && !E.miss && J.length >= 2 && J.length <= 3 && sizes.every(x => Math.sign(x) === dir) && Math.abs(Math.abs(rEnd - a0) - E.b) < 1e-9;
+    const ones = J.every(j => Math.abs(Math.abs(j.b - j.a) - 1) < 1e-9);
+    const split = !!E && !E.miss && !ones && J.length >= 2 && J.length <= 3 && sizes.every(x => Math.sign(x) === dir) && Math.abs(Math.abs(rEnd - a0) - E.b) < 1e-9;
     const pc = k => split || (J.length <= 3 && !same) ? PC[k % 3] : 'o', col = k => C_P[['o', 'g', 'p'].indexOf(pc(k))];
     const steps = [], hid = S0.hide || {};
     const upto = k => D.reduce((n, x, i) => of[i] <= k ? i + 1 : n, 0);    // the drawn jumps up to jump k
@@ -212,7 +239,7 @@
     // the last step: why, then the answer (blue)
     if (E) {
       const parts = J.map((j, k) => SP(pc(k), F(Math.abs(j.b - j.a)))), opw = E.op === '+' ? 'on' : 'back';
-      const why = E.miss ? `The jump is ${SP('a', F(E.b))}.` : split ? `${parts.join(' + ')} = ${F(E.b)}. We jumped ${opw} ${F(E.b)}.` : `We jumped ${opw} ${F(E.b)} from ${F(E.a)}.`;
+      const why = E.miss ? `The jump is ${SP('a', F(E.b))}.` : split ? `${parts.join(' + ')} = ${F(E.b)}. We jumped ${opw} ${F(E.b)}.` : ones && J.length === E.b ? `We counted ${opw} ${F(E.b)}.` : `We jumped ${opw} ${F(E.b)} from ${F(E.a)}.`;
       const so = E.miss ? `So ${F(E.a)} ${E.op === '+' ? '+' : '−'} ${SP('a', F(E.b))} = ${F(E.r)}.` : `So ${F(E.a)} ${E.op === '+' ? '+' : '−'} ${F(E.b)} = ${SP('a', F(E.r))}.`;
       steps.push({ say: `${why}<br>${so}`, run: S => { set(S, J.length - 1); S.col['v' + key(rEnd)] = C_A; } });
     } else if (chained && ansHit) { const L = steps[steps.length - 1], r0 = L.run; L.say += ' That is the answer.'; L.run = S => { r0(S); S.col['v' + key(rEnd)] = C_A; }; }
@@ -224,7 +251,8 @@
   function markDemo(ctx, S0, m, F) {
     const st = stepOf(S0), v = m.v, ansT = m.ans != null ? String(m.ans) : F(v);
     // count from the nearer end the line writes (or the nearest written number before the mark)
-    const fromA = v - S0.a <= S0.z - v, from = fromA ? S0.a : S0.z, k = Math.round(Math.abs(v - from) / st), sg = fromA ? 1 : -1;
+    // a mark on an end of the line (5, 10, 15, ? on 0 to 20) is counted to from the other end
+    const fromA = Math.abs(v - S0.z) < 1e-9 ? true : Math.abs(v - S0.a) < 1e-9 ? false : v - S0.a <= S0.z - v, from = fromA ? S0.a : S0.z, k = Math.round(Math.abs(v - from) / st), sg = fromA ? 1 : -1;
     if (!(k >= 1) || k > 400) return null;
     const unitHops = k <= 10, D = unitHops ? Array.from({ length: k }, (_, x) => ({ a: from + sg * x * st, b: from + sg * (x + 1) * st, t: '' })) : [{ a: from, b: v, t: (sg > 0 ? '+' : '−') + F(k * st).replace('−', '') }];
     const part = S0.D ? `Each whole has ${SP('o', S0.D)} equal parts. Each part is ${SP('o', '1/' + S0.D)}.` : `Each step is ${SP('o', F(st))}.`;
@@ -233,7 +261,7 @@
       { say: part, run: S => { S.jumps = [{ a: S0.a, b: S0.a + st, t: '' }]; S.shown = 1; S.col['j0'] = C_P[0]; }, anim: c => hopJ(c, [0]) },
       { say: unitHops ? `Count ${fromA ? 'on' : 'back'} from ${F(from)}: ${D.map(x => F(x.b)).slice(0, -1).concat([SP('a', ansT)]).join(', ')}.` : `Count ${F(k)} steps ${fromA ? 'on' : 'back'} from ${F(from)}.`,
         run: S => { S.jumps = D.map(x => Object.assign({}, x)); S.shown = D.length; D.forEach((_, i) => { S.col['j' + i] = C_P[0]; }); }, anim: c => hopJ(c, D.map((_, i) => i)) },
-      { say: `The arrow is at ${SP('a', ansT)}.`, run: S => { S.rev['m' + m.i] = true; } },
+      { say: `The missing number is ${SP('a', ansT)}.`, run: S => { S.rev['m' + m.i] = true; } },
     ];
     return { eq: null, steps };
   }
@@ -385,7 +413,7 @@
           `<line class="nl-tick" x1="${p.x}" y1="${G.lineY - t}" x2="${p.x}" y2="${G.lineY + t}" stroke-width="${t >= 22 ? 4 : 3}" pointer-events="none"/>`;
         // a "?" mark on a number the line writes (3 when the answer is 12/4): the number goes over the line
         const qm = qAt.has(p.key) && base(p) && s.marks.find(m => m.q && key(m.v) === p.key);
-        if (qm && String(qm.ans) !== fmtV(s, p.v)) { g += `<text x="${p.x}" y="${G.lineY - 30}" font-size="${G.fs}" text-anchor="middle" class="t-ink" font-weight="700" pointer-events="none">${esc(fmtV(s, p.v))}</text>`; SH.push(fmtV(s, p.v)); }
+        if (qm && qm.ans != null && String(qm.ans) !== fmtV(s, p.v)) { g += `<text x="${p.x}" y="${G.lineY - 30}" font-size="${G.fs}" text-anchor="middle" class="t-ink" font-weight="700" pointer-events="none">${esc(fmtV(s, p.v))}</text>`; SH.push(fmtV(s, p.v)); }
         if (isHid(ctx, p.key) && !qAt.has(p.key)) g += `<rect class="qbox" data-q="v${p.key}" x="${p.x - 34}" y="${G.y0 - 4}" width="68" height="${G.LH + 8}" rx="10"/><text x="${p.x}" y="${G.y0 + G.LH / 2 + 2}" font-size="32" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text>`;
         else if (!qAt.has(p.key) && (base(p) !== !!s.flip[p.key] || (s.hide[p.key] && ctx.shown('v' + p.key)))) { g += `<g pointer-events="none" class="nl-lab">${label(s, G, p.v, p.x, G.y0)}</g>`; SH.push(fmtV(s, p.v)); }
         g += '</g>';
