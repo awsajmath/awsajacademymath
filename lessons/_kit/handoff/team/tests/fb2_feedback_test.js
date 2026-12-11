@@ -93,7 +93,7 @@ function common(it, L, tag, msg) {
     ok(at, `${slug}: a guide problem heading with 💬`);
     if (at) {
       await p.waitForTimeout(200);
-      await p.click('#guideBody .gthis .gqfb >> nth=0'); await p.waitForTimeout(200);
+      await p.click('#guide .g3fb, #guideBody .gthis .gqfb >> visible=true >> nth=0');   // M5: the note's heading is hidden; the Guide heading's 💬 clicks it await p.waitForTimeout(200);
       const d = await dlg(p);
       ok(d.open && d.scope === 'problem' && d.tags.includes('Wrong answer') && d.tags.includes('Love it') && d.tags.includes('Picture problem'), `${slug}: guide 💬 opens problem feedback ${JSON.stringify(d)}`);
       await p.screenshot({ path: path.join(OUT, `${slug}_problem_dialog.png`) });

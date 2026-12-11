@@ -168,3 +168,4 @@ html.aplus[data-theme=dark] #guide .g3besth,html.aplus[data-theme=dark] #guide.g
 html.aplus[data-theme=dark] #guide .g3sec :is(.tws-say,h5){color:#E6EDF7}
 /* Settings: the Guide rows */
 .g3set .g3seth{margin:0 0 4px;font-size:13px;color:#4a5a70}
+#guide .g3ph .g3fb{margin-left:auto;align-self:center}

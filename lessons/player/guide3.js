@@ -535,6 +535,12 @@
     const head = (cls, name) => { const d = document.createElement('div'); d.className = 'g3own g3ph ' + cls;
       d.innerHTML = `<span class="g3pn" role="heading" aria-level="3">${name}</span><small>Always open</small>`; return d; };
     const gHead = head('g3ph-guide', 'Guide');
+    // 💬 Feedback on this problem: the note's own button (player.js fbGuideMarks) sits on a heading that is hidden now,
+    // so the Guide heading carries one that clicks it
+    const fb0 = h.host.querySelector('.gqfb') || h.th.querySelector('.gqfb');
+    if (fb0) { const fb = document.createElement('button'); fb.type = 'button'; fb.className = 'gqfb g3fb'; fb.innerHTML = fb0.innerHTML;
+      fb.title = fb0.title; fb.setAttribute('aria-label', fb0.getAttribute('aria-label') || 'Feedback');
+      fb.onclick = e => { e.stopPropagation(); fb0.click(); }; gHead.appendChild(fb); }
     // Best tools: up = its heading over the top row; off = the row waits in Class and tools
     const bestUp = showOn('best') && !!top;
     if (top && !bestUp) addCls(top, 'g3x');
