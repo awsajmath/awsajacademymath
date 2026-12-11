@@ -1,0 +1,123 @@
+"""The lesson's own wording, as params for the Multiplication and Division types (lessons/regen/strands/multdiv.js).
+
+coverage_strands.params_for reads the wording of the shared types (an op, 1/10/100 more ...). These are the params of
+the round 2 types (Dec 11), so that Easier / Same / Harder keep the lesson's own kind of problem:
+    multdiv_doublefact  h      the table that is doubled: the 2s to find the 4s (2), the 3s for the 6s (3), the 4s for the 8s (4)
+    multdiv_adjust      m      the near number: × 9 (from × 10), × 11, × 99, × 101, × 999
+    multdiv_split       factor, parts   the factor split (not n: tier_for keeps n for the CPV key number): 7 = 5 + 2, 11 = 10 + 1, 12 = 10 + 2, 9 = 6 + 3, 6 = 5 + 1
+    multdiv_related     op     × or ÷ (the known fact's operation)
+    multdiv_nextfact    dir    + (more groups) or − (fewer groups)
+and the size class of the lesson's own numbers (c, k or big: a tier field, see size_class below).
+
+    wording(type, text) -> dict of params (empty when the words say nothing)
+"""
+import re
+
+SPLITS = {6: (5, 1), 7: (5, 2), 8: (5, 3), 9: (6, 3), 11: (10, 1), 12: (10, 2)}
+
+
+def _pairs(text):
+    return [(int(a), int(b)) for a, b in re.findall(r"(?<![\d,])(\d+) × (\d+)(?![\d,])", text)]
+
+
+def wording(t, text):
+    P = {}
+    if t == "multdiv_doublefact":
+        m = re.search(r"Use the (\d+)s to find the (\d+)s|Double the (\d+)s fact|Use a (\d+)s fact", text)
+        h = next((int(g) for g in (m.groups() if m else ()) if g), None)
+        if h is None:
+            ps = _pairs(text)
+            for a, b in ps:
+                if (a, 2 * b) in ps:
+                    h = b
+                    break
+        if h in (2, 3, 4):
+            P["h"] = h
+    elif t == "multdiv_adjust":
+        m = re.search(r"\d × (9|11|99|101|999)\b", text.replace(",", ""))
+        if m:
+            P["m"] = int(m.group(1))
+    elif t == "multdiv_split":
+        m = re.search(r"(?:Split|Partition) (\d+) into (\d+) (?:\+|and) (\d+)|\b(\d+) = (\d+) \+ (\d+)\.", text)
+        if m:
+            g = [int(x) for x in m.groups() if x]
+            n, x, y = g[0], g[1], g[2]
+            if x + y == n and n in SPLITS:
+                P.update(factor=n, parts=[max(x, y), min(x, y)])
+        elif re.search(r"\b10 and 1\b|into 10 and 1|10 \+ 1", text):
+            P.update(factor=11, parts=[10, 1])
+    elif t == "multdiv_related":
+        m = re.search(r"(?:I know|Use) [\d,]+ (×|÷) \d|^[\d,]+ (×|÷) \d+ = [\d,]+\. Use (?:it|this)", text)
+        if m:
+            P["op"] = m.group(1) or m.group(2)
+    elif t == "multdiv_nextfact":
+        work = text.split(" | ", 1)[-1]
+        if re.search(r"= [\d,]+ −", work):
+            P["dir"] = "−"
+    P.update(size_class(t, text))
+    return P
+
+
+# ---------------------------------------------------------------- the size class of the lesson's own numbers
+# The tiers of these types carry a class field (c, k or big). The size key that coverage_strands reads from all the
+# numbers in the text cannot tell 4 × 9 from 11 × 9 here (the lesson's frame often prints a part answer: "6 × 10 = 60"),
+# so the class is read from the one number that sets the level, and tier_for keeps only the tiers of that class.
+def _cls(a):
+    return 0 if a <= 5 else 1 if a <= 10 else 2
+
+
+def _pcls(p):
+    return 0 if p <= 20 else 1 if p <= 40 else 2 if p <= 72 else 3
+
+
+def size_class(t, text):
+    nums = lambda rx: [int(x.replace(",", "")) for x in re.search(rx, text).groups()] if re.search(rx, text) else None
+    if t == "multdiv_family":
+        g = nums(r"(\d+) × (\d+) =")
+        return {"c": _pcls(g[0] * g[1])} if g else {}
+    if t == "multdiv_divfacts":
+        g = nums(r"\d+ × \d+ = (\d+)\. Write")
+        return {"c": _pcls(g[0])} if g else {}
+    if t in ("multdiv_twofacts", "multdiv_fourfacts"):
+        g = nums(r"(\d+) (?:rows|groups) of (\d+)")
+        return {"c": min(2 if t == "multdiv_twofacts" else 2, _pcls(g[0] * g[1]))} if g else {}
+    if t == "multdiv_doublefact":
+        for a, b in _pairs(text):
+            if (a, 2 * b) in _pairs(text):
+                return {"c": _cls(a)}
+        return {}
+    if t == "multdiv_adjust":
+        g = nums(r"(\d+) × (9|11|99|101|999)\b")
+        if not g:
+            g = nums(r"(\d+) × (10)\b")
+        if not g:
+            return {}
+        a, m = g
+        return {"c": _cls(a) if m in (9, 10, 11) else 0 if a <= 30 else 1 if a <= 99 else 2}
+    if t == "multdiv_split":
+        ps = _pairs(text)
+        return {"c": _cls(ps[0][1])} if ps else {}
+    if t == "multdiv_related":
+        g = nums(r"(?:I know |Use |^)([\d,]+) (?:×|÷) (\d+) = ([\d,]+)")
+        if not g:
+            return {}
+        a, b, c = g
+        big = max(a, b) if re.search(r"(?:I know |Use |^)[\d,]+ × ", text) else max(b, c)
+        return {"c": 0 if big <= 5 else 1 if big <= 9 else 2 if big <= 12 else 3}
+    if t == "multdiv_timesas":
+        g = nums(r"(\d+) = \d+ × \d+")
+        return {"c": 0 if g[0] <= 25 else 1 if g[0] <= 60 else 2} if g else {}
+    if t == "multdiv_nextfact":
+        g = nums(r"(\d+) × (\d+) = [\d,]+(?:\.| to find)(?: Use (?:it|this) to (?:find|work out)| Work out)? (\d+) × (\d+)")
+        if not g:
+            return {}
+        x1, y1, x2, y2 = g
+        gfirst = x1 == x2
+        gg, k, k2 = (x1, y1, y2) if gfirst else (y1, x1, x2)
+        d = abs(k2 - k)
+        c = 0 if gg <= 10 and k <= 10 and d == 1 and gg in (2, 5, 10) else 1 if gg <= 10 and k <= 10 and d == 1 else 2 if gg <= 12 else 3 if k <= 9 else 4
+        return {"k": c}
+    if t == "multdiv_divfactors":
+        g = nums(r"÷ (\d+)")
+        return {"big": 1 if g[0] > 9 else 0} if g else {}
+    return {}
