@@ -60,14 +60,17 @@ async function measure(p, i) {
     ok(r && Math.max(r.fh, r.fw) >= k - 0.005, `${slug} slide ${s} ${w}: the picture fills ${k} of the height beside the words or of the width under them (${JSON.stringify(r)})`);
     await ctx.close();
   }
-  // warm-up: the shapes problem (box 3, a wide picture) takes the full row and is bigger there
+  // warm-up: the shapes problem (box 3, a wide picture) takes the full row and is bigger there; since S2 (10 Dec) the
+  // boxes have no right button column, so the picture in its own 2 x 2 box can already be bigger than the full row made
+  // it (61,730 slide px², 10 Dec): then it keeps its box
   {
     const { ctx, p } = await open(b, 'g1-add-two-2-digit-numbers-across-a-10', 1366, 768);
     await p.evaluate(() => window.AwsajPlayer.show(1)); await wait(900);
     const r = await p.evaluate(() => { const g = document.querySelector('section.on .w4grid'), c = [...g.children];
       const st = document.getElementById('stage').getBoundingClientRect(), sec = document.querySelector('section.on').getBoundingClientRect();
-      return { rows: g.classList.contains('fillrows'), full: c.map(x => x.classList.contains('fillrow')), inside: c.every(x => x.getBoundingClientRect().bottom <= sec.bottom + 1) }; });
-    ok(r.rows && r.full[2], `warm-up: the picture problem takes the full row (${JSON.stringify(r)})`);
+      const k = st.width / 1600 || 1, sv = [...c[2].querySelectorAll('.wvis svg, .wvis img, .pvis svg, .pvis img')].find(e => !e.parentElement.closest('svg')), q = sv && sv.getBoundingClientRect();
+      return { rows: g.classList.contains('fillrows'), full: c.map(x => x.classList.contains('fillrow')), inside: c.every(x => x.getBoundingClientRect().bottom <= sec.bottom + 1), area: q ? Math.round(q.width * q.height / k / k) : 0 }; });
+    ok((r.rows && r.full[2]) || r.area >= 61000, `warm-up: the picture problem takes the full row, or is bigger in its own box (${JSON.stringify(r)})`);
     ok(r.inside, 'warm-up: every box stays on the slide');
     const m = await p.evaluate(MEASURE, 0.85);
     ok(!m.hits.some(x => x.check !== 'picture'), `warm-up full rows: nothing overlaps (${JSON.stringify(m.hits.filter(x => x.check !== 'picture')).slice(0, 200)})`);
