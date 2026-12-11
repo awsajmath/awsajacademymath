@@ -1,7 +1,7 @@
 """Replace only the How to do it list of named problems (guideSlides blocks + guideProblems[q].html).
 Usage: apply_howto.py plan.json out_changed.json [--write]"""
 import sys, json, re, html, hashlib
-sys.path.insert(0, '/home/claude/awsajacademymath/lessons/_kit')
+import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import students_say as SS
 plan = json.load(open(sys.argv[1])); write = '--write' in sys.argv
 FR = re.compile(r'(?<![\d,./])(\d+)/(\d+)(?![\d/])')
