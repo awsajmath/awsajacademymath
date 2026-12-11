@@ -57,47 +57,47 @@
   },
   {
    "n": 7,
-   "say": "Count A, then count B.",
+   "say": "Watch me solve this one.",
    "ask": "How many cubes are in A?",
    "look_for": {
-    "right": "Total: 16 cubes (A: 12, B: 4)",
-    "mistake": "Writes 8: counts only the front cubes, not the back row."
+    "right": "A: 12 cubes",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 8,
-   "say": "Find A and B, then add.",
-   "ask": "What is 3 × 4 × 5?",
+   "say": "Watch me solve this one.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "Total: 60 + 32 = 92 cm³",
-    "mistake": "Writes 140: uses A's height of 5 cm for B too."
+    "right": "A: 3 × 4 × 5 = 60 cm³",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 9,
-   "say": "Count A, then count B.",
-   "ask": "How many cubes are in B?",
+   "say": "Let's finish this one together.",
+   "ask": "How many cubes are in A?",
    "look_for": {
-    "right": "Total: 18 cubes (A: 12, B: 6)",
-    "mistake": "Writes 9: counts only the front cubes, not the back row."
+    "right": "A: 12 cubes",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 10,
-   "say": "Find A and B, then add.",
-   "ask": "What is 5 × 3 × 2?",
+   "say": "Let's finish this one together.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "Total: 54 cm³ (A: 24, B: 30)",
-    "mistake": "Writes 84: uses A's height of 4 cm for B too."
+    "right": "A: 2 × 3 × 4 = 24 cm³",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 11,
-   "say": "Find A and B, then add.",
-   "ask": "What is 2 × 3 × 2?",
+   "say": "Let's finish this one together.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "Total: 42 cm³ (A: 30, B: 12)",
-    "mistake": "Writes 360: multiplies all 6 lengths instead of adding 2 volumes."
+    "right": "A: 5 × 3 × 2 = 30 cm³",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -111,15 +111,60 @@
   },
   {
    "n": 13,
-   "say": "Turn to page 3, start at ★, and go as far as you can.",
-   "ask": "What is the volume of A in 2?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 8 + 4 = 12 cubes · 2: 12 + 6 = 18 cm³ · 3: 8 + 8 = 16 cm³ · 4: 60 + 40 = 100 cm³ · 5: 40 + 30 = 70 m³ · 6: 24 + 18 = 42 cm³",
-    "mistake": "Using 5 cm for the top prism in 6: forgets 5 − 2."
+    "right": "A: 8 cubes",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 14,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "A: 2 × 2 × 3 = 12 cm³",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "A: 4 × 2 × 1 = 8 cm³",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "A: 3 × 5 × 4 = 60 cm³",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "A: 5 × 4 × 2 = 40 m³",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "Bottom prism: 4 × 3 × 2 = 24 cm³",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How tall is the top prism in 6?",
    "look_for": {
@@ -128,16 +173,16 @@
    }
   },
   {
-   "n": 15,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is the volume of B in 1?",
+   "n": 20,
+   "say": "Work on your own now.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: Total: 24 + 8 = 32 cm³ · 2: Total: 30 + 18 = 48 cm³",
-    "mistake": "Writing 60 for 2: does 5 × 3 × 4 as one box."
+    "right": "1: A: 3 × 2 × 4 = 24 cm³ · 2: A: 5 × 3 × 2 = 30 cm³",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 16,
+   "n": 21,
    "say": "Find A and B, then add.",
    "ask": "What is 5 × 2 × 2?",
    "look_for": {
@@ -146,7 +191,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "Omar used one big box.",
    "ask": "What is 4 × 3 × 5?",
    "look_for": {

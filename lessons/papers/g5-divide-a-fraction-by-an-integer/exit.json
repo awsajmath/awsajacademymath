@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Find the answer.",
    "kind": "text",
-   "answer_line": "6/7 ÷ 3 = ___ ___",
+   "answer_line": "6/7 ÷ 3 = ___ / ___",
    "read_aloud": "Say: \"Find the answer.\"",
    "ccss": "5.NF.B.7",
    "source_lesson": {
@@ -45,7 +45,7 @@
    "n": 2,
    "prompt": "Find the answer.",
    "kind": "text",
-   "answer_line": "1/9 ÷ 3 = ___ ___",
+   "answer_line": "1/9 ÷ 3 = ___ / ___",
    "read_aloud": "Say: \"Find the answer.\"",
    "ccss": "5.NF.B.7",
    "source_lesson": {

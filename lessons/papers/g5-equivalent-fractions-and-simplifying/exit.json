@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Equivalent fractions and simplifying",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Equivalent_fractions_and_simplifying-exit-1",
+   "n": 1,
+   "prompt": "Simplify 9/12.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Simplify 9/12.\" Point to the picture.",
+   "ccss": "4.NF.A.1",
+   "source_lesson": {
+    "title": "Equivalent fractions and simplifying",
+    "url": "lessons/g5-equivalent-fractions-and-simplifying/",
+    "problem": "Exit 1"
+   },
+   "answer": "÷ 3: 9/12 = 3/4",
+   "answer_full": "÷ 3: 9/12 = 3/4",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 124\" width=\"196\" height=\"124\"><line x1=\"8.0\" y1=\"61.2\" x2=\"70.8\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"39.4\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">9</text><text x=\"39.4\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">12</text><text x=\"97.9\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"125.0\" y1=\"61.2\" x2=\"187.8\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"128.9\" y=\"10.0\" width=\"55.0\" height=\"46.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\" data-cell=\"1\"/><rect x=\"128.9\" y=\"66.2\" width=\"55.0\" height=\"46.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\" data-cell=\"1\"/></svg>",
+   "inline_answer": true,
+   "teacher": {
+    "introduce": "We simplify 9/12.",
+    "ell": "Frame: “Both 9 and 12 can be divided by 3.”",
+    "tier2": "Multiplication chart: find 9 and 12 in the 3 column."
+   }
+  },
+  {
+   "id": "G5_Equivalent_fractions_and_simplifying-exit-2",
+   "n": 2,
+   "prompt": "Can 7/10 be simplified? Circle Yes or No.",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Can 7/10 be simplified? Circle Yes or No.\" Point to the picture.",
+   "ccss": "4.NF.A.1",
+   "source_lesson": {
+    "title": "Equivalent fractions and simplifying",
+    "url": "lessons/g5-equivalent-fractions-and-simplifying/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. 7 and 10 have no common factor but 1.",
+   "answer_full": "No. 7 and 10 have no common factor but 1.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 438 118\" width=\"438\" height=\"118\"><svg x=\"58.5\" y=\"0\" width=\"321.0\" height=\"57.0\" viewBox=\"0 0 321 57\"><text x=\"6.0\" y=\"37.5\" font-family=\"Andika, sans-serif\" font-size=\"24.0\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"start\">Factors of 7:</text><text x=\"236.5\" y=\"37.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"287.5\" y=\"37.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text></svg><svg x=\"0.0\" y=\"61.0\" width=\"438.0\" height=\"57.0\" viewBox=\"0 0 438 57\"><text x=\"6.0\" y=\"37.5\" font-family=\"Andika, sans-serif\" font-size=\"24.0\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"start\">Factors of 10:</text><text x=\"251.5\" y=\"37.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"302.5\" y=\"37.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"353.5\" y=\"37.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"404.5\" y=\"37.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text></svg></svg>",
+   "work": "<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p>",
+   "teacher": {
+    "introduce": "We decide if 7/10 can be simplified.",
+    "ell": "Frame: “No, because the only common factor is ___.”",
+    "tier2": "Read the two factor lists aloud."
+   }
+  }
+ ]
+}

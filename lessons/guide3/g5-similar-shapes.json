@@ -120,15 +120,60 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What times 4 makes 8?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 2 · 2: Similar · 3: Not similar · 4: 12 cm and 6 cm · 5: 4 by 6, 6 by 9 and 10 by 15 · 6: 40 cm (B is 12 cm by 8 cm)",
-    "mistake": "Writing 10 cm for 6: finds the perimeter of A only."
+    "right": "2",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "Are A and B similar?",
+   "look_for": {
+    "right": "Similar",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "Are A and B similar?",
+   "look_for": {
+    "right": "Not similar",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "12 cm and 6 cm",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "4 by 6, 6 by 9 and 10 by 15",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "40 cm",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
    "say": "Check your answers and fix any mistakes.",
    "ask": "Is 3 cm by 4 cm similar to 2 cm by 3 cm?",
    "look_for": {
@@ -137,16 +182,16 @@
    }
   },
   {
-   "n": 16,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is the scale factor from 4 cm to 12 cm?",
+   "n": 21,
+   "say": "Work on your own now.",
+   "ask": "Are they similar?",
    "look_for": {
-    "right": "1: Yes · 2 · 2: 18 cm (scale factor 3)",
-    "mistake": "Writing 14 cm for 2: adds 8."
+    "right": "1: Yes; 2 · 2: 18 cm",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "Compare the 6 cm side of A with the 3 cm side of B.",
    "ask": "What is half of 8 cm?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Every side of a square is the same length.",
    "ask": "If one side of a square is × 3, what are the others?",
    "look_for": {

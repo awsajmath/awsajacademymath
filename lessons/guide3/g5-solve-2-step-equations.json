@@ -120,24 +120,60 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 14 − 2?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 12; 4 · 2: 12; 6 · 3: 15; 5 · 4: 48; 4.8 · 5: 2x + 1 = 9, 3x − 2 = 10 and 4x − 6 = 10 (5 × 4 + 4 = 24) · 6: x = 7 (2 × (2x + 1) + 10 = 40, so 2x + 1 = 15); area = 15 × 5 = 75 cm²",
-    "mistake": "Writing 44 for 4: takes 2 away instead of adding."
+    "right": "12",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 10g if 10g − 2 = 46?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 12; 4 · 2: 12; 6 · 3: 15; 5 · 4: 48; 4.8 · 5: 2x + 1 = 9, 3x − 2 = 10 and 4x − 6 = 10 (5 × 4 + 4 = 24) · 6: x = 7 (2 × (2x + 1) + 10 = 40, so 2x + 1 = 15); area = 15 × 5 = 75 cm²",
-    "mistake": "Missing 4x − 6 = 10 for 5: does not check each equation."
+    "right": "12",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "15",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "48",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "x = 7",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 10g if 10g − 2 = 46?",
+   "look_for": {
+    "right": "1: 12 · 2: 12 · 3: 15 · 4: 48 · 5: x = 7",
+    "mistake": "Missing 4x − 6 = 10 for 5: does not check each equation."
+   }
+  },
+  {
+   "n": 20,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 19 − 4?",
    "look_for": {
@@ -146,7 +182,16 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "2x + 1 = 9, 3x − 2 = 10 and 4x − 6 = 10",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 22,
    "say": "Write the steps as an equation.",
    "ask": "What is the equation for double n plus 3 is 15?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Brett is y + 3.",
    "ask": "What is y + y + 3?",
    "look_for": {
@@ -164,7 +209,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 24,
    "say": "Take 2 from both sides, then divide by 4.",
    "ask": "What is 26 − 2?",
    "look_for": {
