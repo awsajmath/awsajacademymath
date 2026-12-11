@@ -213,6 +213,11 @@ def story_kind(text, grade):
 
 
 def classify(text, grade, nyet, rules, pic=""):
+    """the strand's own rules (_classify), then the shared Yes / No and True / False family (coverage.yesno_rule, L2 round 2)"""
+    return _classify(text, grade, nyet, rules, pic) or cpv.yesno_rule(text, grade)
+
+
+def _classify(text, grade, nyet, rules, pic=""):
     """pic: the picture's own text (row["pictext"]), for the rules with a "pic" pattern (read first: they are narrow, the
     words alone are only "Complete. [PIC]")"""
     fe = for_each(text, grade)
@@ -405,13 +410,14 @@ def params_for(t, text, grade, answer="", pic=()):
     sum drawn as an SVG), the size is read from the picture's numbers and the lesson's own answer, as CPV reads its
     answer (coverage.key_number) and as regen.js sizeKey falls back to a generated problem's answer."""
     P = dict(grade=grade)
-    if t in cpv.GRADES:  # a CPV type in a strand's rules (sequence, times10 ...) reads its wording like the CPV lessons do
+    if t in cpv.GRADES or t.startswith("yn_"):  # a CPV type in a strand's rules (sequence, times10 ...) reads its wording like the CPV lessons do
         P.update(cpv.wording_params(t, text))
         P["n"] = cpv.key_number(t, text, "" if re.search(r"\d", text) else answer or "")  # the answer only when the words have no number
         return P
     P.update(wording_params(t, text))
     if t.startswith("multdiv_"):
         P.update(multdiv_params.wording(t, text))  # h, m, factor/parts, op, dir and the size class (c, k, big)
+    P.update(cpv.strand_words(t, text, P))  # a yesno rule's own params, the lesson's own instruction (L2 round 2)
     if t in ("fractions_compare", "fractions_order"):
         k = frac_kind(t, _fracs(text) if len(_fracs(text)) >= 2 else _fracs(answer or ""))
         if k:

@@ -38,6 +38,10 @@ module.exports = {
       const tx = (name) => texts(H.part(p.picture, name))[0];
       H.ok(tx('whole') === H.fmt(w), 'addsub_bond: the whole circle shows the whole');
       H.ok(tx('part1') === (m[1] === '[]' ? '?' : m[1]) && tx('part2') === (m[2] === '[]' ? '?' : m[2]), 'addsub_bond: the parts match the number sentence');
+      // the lesson's own instruction (params.lead) names this problem's whole and part
+      const pw = /^The whole is ([\d,]+)\. (?:One part is ([\d,]+)|([\d,]+) is a part)\. Find the other part\.$/.exec(p.prompt);
+      const pb = /^Find (?:the bond to|the missing bond to|how many more make) ([\d,]+)\.$/.exec(p.prompt);
+      H.ok(pw ? n(pw[1]) === w && n(pw[2] || pw[3]) === known : pb ? n(pb[1]) === w : !/\d/.test(p.prompt), 'addsub_bond: the prompt names this whole and part');
       const bucket = w <= 5 ? 0 : w <= 9 ? 1 : w === 10 ? 2 : w <= 20 ? 3 : w <= 100 ? 4 : 5;
       return { answer: [H.fmt(w - known)], score: [bucket, w === 100 && known % 10 ? 1 : 0] };
     },
@@ -52,6 +56,9 @@ module.exports = {
         return { answer: [H.fmt(at)], score: [hi <= 10 ? 0 : hi <= 20 ? 1 : hi <= 99 ? 2 : hi <= 999 ? 3 : 4, cross ? 1 : 0] };
       }
       const m = /^([\d,]+) (\+|−) (\d+) = \[\]$/.exec(p.frame), a = n(m[1]), op = m[2], b = +m[3];
+      // the lesson's own instruction (params.lead): its numbers and its operation are this problem's
+      const lf = /(?:Count on from ([\d,]+)\. )?(?:Find|Work out) ([\d,]+) (\+|−) (\d+)\.$/.exec(p.prompt);
+      H.ok(lf ? n(lf[2]) === a && lf[3] === op && +lf[4] === b && (!lf[1] || n(lf[1]) === a) : !/\d/.test(p.prompt) && !(/subtraction|Count back/.test(p.prompt) && op === '+') && !(/addition|Count on/.test(p.prompt) && op === '−'), 'addsub_numberline: the prompt fits the sentence');
       const svg = p.picture;
       const labels = [...svg.matchAll(/<text x="([\d.]+)"[^>]*>([\d,]+)<\/text>/g)].map((x) => ({ x: +x[1], v: n(x[2]) }));
       const l0 = labels[0], l1 = labels[labels.length - 1], val = (x) => l0.v + (x - l0.x) * (l1.v - l0.v) / (l1.x - l0.x);
@@ -309,8 +316,9 @@ module.exports = {
   },
   params: {
     addsub_objects: [{ op: '+' }, { op: '−' }],
-    addsub_numberline: [{ op: '+' }, { op: '−' }, { op: '+', tier: 5, grades: ['G2'] }, { op: '−', tier: 5, grades: ['G2'] }],
-    addsub_bond: [{}, { tier: 5, grades: ['G2'] }],
+    addsub_numberline: [{ op: '+' }, { op: '−' }, { op: '+', tier: 5, grades: ['G2'] }, { op: '−', tier: 5, grades: ['G2'] },
+      { op: '−', lead: 'Use the number line. Complete the subtraction.' }, { op: '+', lead: 'Count on from {a}. Find {a} + {b}.' }, { op: '−', lead: 'Use the number line. Find {a} − {b}.' }],
+    addsub_bond: [{}, { tier: 5, grades: ['G2'] }, { lead: 'The whole is {w}. One part is {a}. Find the other part.' }, { lead: 'Find how many more make {w}.', tier: 5, grades: ['G2'] }],
     addsub_missing: [{}, { tier: 9, grades: ['G4'] }],
     addsub_three: [{}, { tier: 4, grades: ['G2'] }],
     addsub_compare: [{}, { tier: 1, grades: ['G1'] }],

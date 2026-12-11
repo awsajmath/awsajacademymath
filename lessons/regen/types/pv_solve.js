@@ -77,6 +77,8 @@ module.exports = {
       const k = D(ans) - 2, src = all.find((x) => isPlace(x) && D(x) - 1 === k + 1);
       const digit = Math.floor(whole / P10(k + 1)) % 10, m = digit - (src ? src / P10(k + 1) : 0);
       H.ok(m >= 1 && m <= 3 && ans === (Math.floor(whole / P10(k)) % 10) * P10(k) + m * P10(k + 1), 'pv_missing: a flexible partition (units moved down one place)');
+      const pn = /^Partition ([\d,]+) a (?:different|new) way\.$/.exec(p.prompt);
+      H.ok(pn ? H.num(pn[1]) === whole : !/\d/.test(p.prompt), 'pv_missing: the lesson\'s own words name this number (params.lead)');
       H.ok(all.reduce((a, b) => a + b, 0) === whole, 'pv_missing: the parts make the whole');
       return { answer: [H.fmt(ans)], score: [D(whole), k, m] };
     },
@@ -198,7 +200,7 @@ module.exports = {
   },
   PARAMS: {
     pv_parts: [{}, { ask: 'ones', grades: 'K G1 G2' }, { ask: 'join' }, { ask: 'join', sign: '=', pic: 1 }, { ask: 'split', pic: 1 }, { ask: 'swap', sign: '=' }, { ask: 'exch', sign: '=' }],
-    pv_missing: [{ ask: 'whole' }, { ask: 'part' }, { ask: 'part', side: 'right' }, { ask: 'flex', grades: 'G1 G2 G3 G4 G5' }, { ask: 'whole', q: 'Write the number in standard form.' }],
+    pv_missing: [{ ask: 'whole' }, { ask: 'part' }, { ask: 'part', side: 'right' }, { ask: 'flex', grades: 'G1 G2 G3 G4 G5' }, { ask: 'flex', lead: 'Partition {n} a different way.', grades: 'G1 G2 G3 G4 G5' }, { ask: 'whole', q: 'Write the number in standard form.' }],
     pv_units: [{}, { u: 100, grades: 'G2 G3 G4 G5' }, { form: 'circle', grades: 'G1 G2 G3 G4 G5' }, { u: 1000, grades: 'G4 G5' },
       { ask: 'in', grades: 'G2 G3 G4 G5' }, { ask: 'in', u: 100, q: 'there', grades: 'G4 G5' }, { ask: 'in', u: 1000, q: 'eq', grades: 'G4 G5' }],
     pv_frames: [{}, { q: 'there' }, { ask: 'tens' }, { ask: 'count', model: 'rods' }, { ask: 'count', model: 'flats', grades: 'G2 G3' }],

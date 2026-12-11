@@ -1201,7 +1201,20 @@
       return tk.indexOf(String(Number(v))) >= 0 || tk.indexOf(v) >= 0;
     });
   }
+  // params.lead (round 2, 11 Dec): the lesson's own instruction, when the type's own prompt is a general one ("Complete.",
+  // "Find the missing part.") and the lesson says more ("Partition 67 a different way."). The matcher (coverage.py LEADS)
+  // writes it as a template: {w}, {a}, {n} ... are the regenerated problem's own numbers (core.meta), so the words always
+  // fit the new numbers. A template whose number the problem does not have keeps the type's own prompt.
+  function leadText(lead, meta) {
+    var bad = false, out = String(lead).replace(/\{(\w+)\}/g, function (m, k) {
+      var v = meta ? meta[k] : null;
+      if (v == null || typeof v === 'object') { bad = true; return m; }
+      return typeof v === 'number' ? fmt(v) : String(v);
+    });
+    return bad ? null : out;
+  }
   function finish(type, P, level, tierIdx, code, core) {
+    if (P.lead) { var ld = leadText(P.lead, core.meta); if (ld) core = Object.assign({}, core, { prompt: ld }); }
     var a = answerFrom(core.ans, core.join);
     var p = {
       type: type, grade: P.grade, gradeLabel: T[type].gradeLabel || GRADE_LABEL[P.grade], level: level, tier: tierIdx, code: code,

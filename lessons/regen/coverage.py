@@ -287,7 +287,7 @@ CIRCLE = re.compile(r"\bCircle\b|\bPoint to\b", re.I)
 CIRCLE_NOT = re.compile(r"Write <|Write the sign|or =", re.I)
 
 
-def wording_params(t, text, answer=None):
+def _wording_params(t, text, answer=None):
     """the parameters the wording gives: 10 more, nearest 100, × 1,000, count in 5s, greatest first
     (with the lesson's answer, a family rule's answer test and check pick the rule, as in family_rule)"""
     P = {}
@@ -340,6 +340,85 @@ def wording_params(t, text, answer=None):
         if t == "compare":
             P["which"] = "smaller" if re.search(r"smaller|less|fewer", text, re.I) else "greater"
     return P
+
+
+def wording_params(t, text, answer=None):
+    """the wording's parameters (_wording_params) and the lesson's own instruction (lead_params)"""
+    P = _wording_params(t, text, answer)
+    P.update(lead_params(t, text, P))
+    return P
+
+
+# The lesson's own instruction (round 2, 11 Dec): a type whose own prompt is a general one ("Complete.", "Find the missing
+# part.", "Use the number line.") takes the lesson's instruction when it is one of these (params.lead; regen.js leadText).
+# (lesson instruction, the lead): None keeps the lesson's words as they are; a template puts the regenerated problem's
+# own numbers in ({w} the whole, {a} a part ...: the type's meta), so "Partition 67 a different way." regenerates as
+# "Partition 37 a different way.". "op" limits a lead to the lesson's own operation.
+LEADS = {
+    "pv_missing": [(r"Partition [\d,]+ a different way\.", "Partition {n} a different way."),
+                   (r"Partition [\d,]+ a new way\.", "Partition {n} a new way.")],
+    "addsub_bond": [(r"Find the other part\.", None), (r"Find the part\.", None), (r"Complete the part-whole model\.", None),
+                    (r"The whole is \d+\. One part is \d+\. Find the other part\.", "The whole is {w}. One part is {a}. Find the other part."),
+                    (r"The whole is \d+\. \d+ is a part\. Find the other part\.", "The whole is {w}. {a} is a part. Find the other part."),
+                    (r"Find the bond to \d+\.", "Find the bond to {w}."), (r"Find the missing bond to \d+\.", "Find the missing bond to {w}."),
+                    (r"Find how many more make [\d,]+\.", "Find how many more make {w}.")],
+    "addsub_numberline": [(r"Use the number line\. Complete the subtraction\.", None, "−"), (r"Use the number line\. Complete the addition\.", None, "+"),
+                          (r"Count back on the number line\. Complete\.", None, "−"), (r"Count on on the number line\. Complete\.", None, "+"),
+                          (r"Count on from \d+\. Find \d+ \+ \d+\.", "Count on from {a}. Find {a} + {b}.", "+"),
+                          (r"Use the number line\. Find \d+ − \d+\.", "Use the number line. Find {a} − {b}.", "−"),
+                          (r"Use the number line\. Find \d+ \+ \d+\.", "Use the number line. Find {a} + {b}.", "+"),
+                          (r"Use the number line\. Work out [\d,]+ \+ [\d,]+\.", "Use the number line. Work out {a} + {b}.", "+"),
+                          (r"Use the number line\. Work out [\d,]+ − [\d,]+\.", "Use the number line. Work out {a} − {b}.", "−")],
+    "numwords": [(r"Write the numeral\.", None), (r"Write in digits\.", None), (r"Write the number in standard form\.", None),
+                 (r"Write the numeral(?: for|:) [a-z ,-]+\.", "Write the numeral."), (r"Write [a-z ,-]+ in standard form\.", "Write the number in standard form."),
+                 (r"Write [a-z ,-]+ in digits\.", "Write in digits.")],
+    "multdiv_missing": [(r"Fill in the missing number\.", None), (r"Work out the missing value\.", None)],
+    "fractions_dec_partwhole": [(r"Complete the part-whole model\.", None)],
+    "multdiv_doublefact": [(r"Double, then double again: \d+ × 4\.", "Double, then double again: {a} × 4."),
+                           (r"Use doubling\.", None), (r"Use doubling to find \d+ × \d+\.", "Use doubling to find {a} × {h2}."),
+                           (r"Find \d+ × \d+\. Double it to find \d+ × \d+\.", "Find {a} × {h}. Double it to find {a} × {h2}."),
+                           (r"Find \d+ × \d+\. Use a \d+s fact\.", "Find {a} × {h2}. Use a {h}s fact."),
+                           (r"Double the \d+s fact\.", "Double the {h}s fact.")],
+}
+
+
+def lead_params(t, text, P=None):
+    """{"lead": ...} when the lesson's instruction (the text before " | ") is one of LEADS[t], else {}"""
+    bits = [b.replace("[PIC]", " ").strip() for b in text.split("|")]
+    first = re.sub(r"\s+", " ", bits[0] or (bits[1] if len(bits) > 1 else ""))  # "| Find the other part. [PIC]": the words after the bar
+    for x in LEADS.get(t, []):
+        rx, tpl, op = (x + (None,))[:3]
+        if re.fullmatch(rx, first) and (op is None or (P or {}).get("op", op) == op):
+            return {"lead": tpl or first}
+    return {}
+
+
+# The shared Yes / No and True / False family (lessons/regen/types/yesno.js, rules in types/yesno_rules.json): read by
+# family_rule() here like every family, and by coverage_strands.classify for the strand lessons (yesno_rule: only this
+# family, after the strand's own rules found nothing), so a statement such as "Is 24 a multiple of 6?" is matched in
+# whatever strand its lesson is.
+YESNO_RULES = [r for r in FAMILY_RULES if r["family"] == "yesno"]
+
+
+def yesno_rule(text, grade, answer=""):
+    """the type of the first yesno rule that matches (with its grade), else None"""
+    for r in YESNO_RULES:
+        if _rule_ok(r, text, answer):
+            if grade in r["grades"].split():
+                return r["type"]
+    return None
+
+
+def strand_words(t, text, P):
+    """coverage_strands.params_for: the yesno rule's own params for a strand type it routes to (check_multdiv ...: Yes / No
+    as the lesson asks), and the lesson's own instruction"""
+    Q = {}
+    for r in YESNO_RULES:
+        if r["type"] == t and r["match_rx"].search(text):
+            Q.update({k: v for k, v in (r.get("params") or {}).items() if not isinstance(v, list)})
+            break
+    Q.update(lead_params(t, text, dict(P, **Q)))
+    return Q
 
 
 TF_RX = re.compile(r"True or False", re.I)

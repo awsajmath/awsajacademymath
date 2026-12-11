@@ -5,7 +5,7 @@ the round 2 types (Dec 11), so that Easier / Same / Harder keep the lesson's own
     multdiv_doublefact  h      the table that is doubled: the 2s to find the 4s (2), the 3s for the 6s (3), the 4s for the 8s (4)
     multdiv_adjust      m      the near number: × 9 (from × 10), × 11, × 99, × 101, × 999
     multdiv_split       factor, parts   the factor split (not n: tier_for keeps n for the CPV key number): 7 = 5 + 2, 11 = 10 + 1, 12 = 10 + 2, 9 = 6 + 3, 6 = 5 + 1
-    multdiv_related     op     × or ÷ (the known fact's operation)
+    multdiv_related     op     × or ÷ (the known fact's operation); tens 1 (a first line in tens: 4 × 6 tens = [] tens); side b (4 × 60)
     multdiv_nextfact    dir    + (more groups) or − (fewer groups)
 and the size class of the lesson's own numbers (c, k or big: a tier field, see size_class below).
 
@@ -50,6 +50,12 @@ def wording(t, text):
         m = re.search(r"(?:I know|Use) [\d,]+ (×|÷) \d|^[\d,]+ (×|÷) \d+ = [\d,]+\. Use (?:it|this)", text)
         if m:
             P["op"] = m.group(1) or m.group(2)
+        work = text.split(" | ", 1)[-1]
+        if re.match(r"[\d,]+(?: tens)? [×÷] \d+(?: tens)? = tens", work):
+            P["tens"] = 1  # the lesson's first line counts in tens: "4 × 6 tens = [] tens", "21 tens ÷ 7 = [] tens"
+        k = re.search(r"(?:I know|Use) (\d+) × (\d+) =", text)
+        if k and re.search(r"(?<![\d,])" + k.group(1) + r" × " + k.group(2) + r"0\b", work) and k.group(1) != k.group(2):
+            P["side"] = "b"  # the tens on the second factor, as the lesson writes them: 4 × 60, 4 × 600
     elif t == "multdiv_nextfact":
         work = text.split(" | ", 1)[-1]
         if re.search(r"= [\d,]+ −", work):
