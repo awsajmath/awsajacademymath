@@ -66,9 +66,10 @@
     equalgroups: { name: 'Equal groups mat', per: '1 per pair', page: () => { let b = '';
       for (let i = 0; i < 6; i++) b += `<circle cx="${55 + (i % 2) * 100}" cy="${65 + Math.floor(i / 2) * 80}" r="34" fill="#fff" stroke="${C.ink}" stroke-dasharray="3 2"/>`;
       return svg(b, 'Equal groups'); } },
-    ruler: { name: 'Paper ruler (30 cm)', per: '1 per student', page: () => { let b = '';
-      for (let k = 0; k < 5; k++) { const y = 30 + k * 50; b += rect(5, y, 200, 22, { f: '#fffbe6' }); for (let i = 0; i <= 30 * 2; i++) { const x = 5 + i * 5 * 0.66; if (x > 204) break; b += line(x, y, x, y + (i % 2 ? 4 : 7), 0.3); } }
-      return svg(b, 'Paper rulers (print at 100%; check: 10 cm = 10 cm)'); } },
+    ruler: { name: 'Paper ruler (19 cm)', per: '1 per student', page: () => { let b = '';   // true size: 1 unit = 1 mm (viewBox 210 x 297 at 210 mm)
+      for (let k = 0; k < 5; k++) { const y = 30 + k * 50; b += rect(5, y, 200, 22, { f: '#fffbe6' });
+        for (let i = 0; i <= 38; i++) { const x = 10 + i * 5; b += line(x, y, x, y + (i % 2 ? 4 : 8), 0.3) + (i % 2 ? '' : txt(x, y + 13, i / 2, 3.4)); } }
+      return svg(b + txt(105, 285, 'Check: from 0 to 10 is 10 cm on a real ruler', 4), 'Paper rulers (print at 100%, actual size)'); } },
     base10: { name: 'Base 10 cut-outs', per: '1 set per pair', page: () => { let b = '';
       for (let i = 0; i < 2; i++) b += rect(20 + i * 85, 25, 80, 80, { f: '#fde7a8', sw: 0.6 }) + [...Array(9)].map((_, j) => line(20 + i * 85 + (j + 1) * 8, 25, 20 + i * 85 + (j + 1) * 8, 105, 0.2) + line(20 + i * 85, 25 + (j + 1) * 8, 100 + i * 85, 25 + (j + 1) * 8, 0.2)).join('');
       for (let i = 0; i < 10; i++) b += rect(20 + i * 12, 115, 8, 80, { f: '#f6c343' }) + [...Array(9)].map((_, j) => line(20 + i * 12, 115 + (j + 1) * 8, 28 + i * 12, 115 + (j + 1) * 8, 0.2)).join('');
