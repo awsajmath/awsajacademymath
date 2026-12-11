@@ -12,8 +12,13 @@ N = r"\d[\d,]*"                      # a whole number (4,000)
 D = r"\d[\d,]*(?:\.\d+)?"           # a whole number or a decimal (3.5)
 TU = r"(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)"
 MU = r"(?:mm|cm|m|km|g|kg|mL|L)"
-U = rf"(?:{TU}|{MU})"
-W = r"(?:seconds|minutes|hours|days|weeks|months|years|millimeters|centimeters|meters|kilometers|grams|kilograms|milliliters|liters)"
+CU = r"(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?)"
+U = rf"(?:{TU}|{MU}|{CU})"
+W = r"(?:seconds|minutes|hours|days|weeks|months|years|millimeters|centimeters|meters|kilometers|grams|kilograms|milliliters|liters|inches|feet|yards|ounces|pounds|cups|pints|quarts|gallons)"
+# amounts of one kind (for < > =): two amounts whose units can be compared
+FAM = [r"(?:mm|cm|m|km)", r"(?:g|kg)", r"(?:mL|L)", r"(?:seconds?|minutes?|hours?|days?|weeks?)", r"(?:months?|years?)",
+       r"(?:inch(?:es)?|foot|feet|yards?)", r"(?:ounces?|pounds?)", r"(?:cups?|pints?|quarts?|gallons?)"]
+PAIR = "(?:" + "|".join(rf"{N} {f} {N} {f}" for f in FAM) + ")"
 EQ = rf"{D} {U} = {U}"               # "3 minutes = seconds" (the box is gone)
 QD = r"QR \d+ and \d+ dh"
 T12 = r"\d{1,2}:\d\d [ap]\.m\."
@@ -29,6 +34,13 @@ MEASURE = [
     ("measure_convert", "G1 G2 G3 G4 G5", rf"^Find the {TU} in {N} {TU}\. \| {N} {TU} = {TU}$", "Find the hours in 2 days. | 2 days = hours"),
     ("measure_convert", "G1 G2 G3 G4 G5", rf"^(?:Change|Convert) {N} {TU} to {TU}\. \| {TU}$", "Change 2 minutes to seconds. | seconds"),
     ("measure_convert", "G1 G2 G3 G4 G5", rf"^How many {TU} in {N} {TU}\? \| {TU}$", "How many hours in 1 day? | hours"),
+    ("measure_convert", "G1 G2 G3 G4 G5", rf"^(?:\| )?(?:How many {U} are in {N} {U}\?|Write how many (?:{U}|{W}) are in {N} (?:{U}|meter|centimeter)\.) (?:\| )?{U}$", "How many cm are in 1 m? | cm"),
+    ("measure_convert", "G2 G3 G4 G5", r"^(?:\| )?How many dirhams make QR \d+\? (?:\| )?dh$", "How many dirhams make QR 1? | dh"),
+    ("measure_convert", "G2 G3 G4 G5", r"^\| QR \d+ = dh$", "| QR 1 = dh"),
+    ("measure_convert", "G4 G5", rf"^Convert {W} to {W}\. \| {N} {U} = {U}$", "Convert inches to feet. | 48 inches = feet"),
+    # compare two amounts: Write <, > or =. | 3 m 30 cm ; Compare. Write <, > or =. | 4 minutes 250 seconds ; money
+    ("measure_compare", "K G1 G2 G3 G4 G5", rf"^(?:Compare\. )?Write <, > or =\. \| {PAIR}$", "Write <, > or =. | 3 m 3 cm"),
+    ("measure_compare", "G2 G3", rf"^(?:Compare\. )?Write <, > or =\. \| {QD} {QD}$", "Write <, > or =. | QR 7 and 43 dh QR 7 and 34 dh"),
     # two units to one: Convert QR 3 and 7 dh to dirhams. | QR 3 and 7 dh = dh ; Convert to dirhams. | QR 3 and 52 dh = dh ;
     # Convert 2 kg 300 g to grams. | 2 kg 300 g = g ; Change 2 minutes and 17 seconds to seconds. | seconds ;
     # 1 hour and 20 minutes. How many minutes? | minutes
@@ -58,9 +70,25 @@ MEASURE = [
     ("measure_perimeter", "G3 G4", rf"^A (?:regular )?{POLY} has a perimeter of \d+ (cm|m)\. Find the length of 1 side\. \| (?:\d+ ÷ \d+ = |1 side is )\1\.?$", "1 side from the perimeter"),
 ]
 STATS = [
-    ("stats_mean", "G5", r"^Find the mean of \d+(?:, \d+)* and \d+\. \| (?:Mean = )?$", "Find the mean of 2, 6 and 4."),
-    ("stats_mean", "G5", r"^The mean of (\d+) numbers is \d+\. What is the total of the \1 numbers\? \| Total =$", "the total from the mean"),
+    ("stats_mean", "G5", r"^Find the mean of \d+(?:, \d+)* and \d+\. \|(?: Mean =)?\s*$", "Find the mean of 2, 6 and 4."),
+    ("stats_mean", "G5", r"^The mean of (\d+) numbers is \d+\. What is (?:the total of the \1 numbers|their total)\? \| Total =$", "the total from the mean"),
 ]
+
+
+# The plain warm-ups of the measurement lessons ("| 7 × 5 =", "| 72 − 45 =", "| Write <, > or =. 9 6") are add / subtract /
+# multiply / compare problems: they regenerate with the add-subtract and multiply-divide strands' own types. Each of those
+# strands' rules is borrowed in its own order, but only for a row that is a bare sum in the work line (the lookahead).
+PLAIN = r"^(?=\| (?:Complete\. )?(?:[\d,]+ [+−×÷] )+[\d,]+ =\s*$|\| Write <, > or =\. [\d,]+ [\d,]+$)"
+
+
+def borrowed():
+    out = []
+    for f in ("addsub", "multdiv"):
+        for r in json.loads((HERE / f"{f}_rules.json").read_text())["rules"]:
+            if r.get("pic") or r["type"].startswith("check") or r["type"] == "multdiv_story":
+                continue
+            out.append((r["type"], r["grades"], PLAIN + ".*?(?:" + r["pattern"] + ")", f"borrowed from {f}_rules.json: a bare sum"))
+    return out
 
 
 def write(name, strand, about, rules):
@@ -71,6 +99,6 @@ def write(name, strand, about, rules):
 
 write("measure_rules.json", "measurement",
       "Coverage rules for the Measurement strand (lessons/regen/strands/measure.js), round 1: the kinds with no picture. "
-      "Built by measure_rules_build.py. First match wins; case-insensitive; each pattern is the whole row text.", MEASURE)
+      "Built by measure_rules_build.py. First match wins; case-insensitive; each pattern is the whole row text.", MEASURE + borrowed())
 write("statistics_rules.json", "statistics-data",
       "Coverage rules for Statistics and Data: the mean (stats_mean in lessons/regen/strands/measure.js). Built by measure_rules_build.py.", STATS)

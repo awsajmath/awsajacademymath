@@ -161,7 +161,8 @@
           var h = line.split('[]').length - 1;
           var sub = Object.assign({}, p, { frame: line, boxes: p.boxes.slice(k, k + h), answerParts: p.answerParts.slice(k, k + h), answer: '', meta: Object.assign({}, p.meta, { format: 'number' }) });
           k += h;
-          return '<div class="rg-fl">' + frameS(sub, key, cm, avail) + '</div>';
+          // a line with no box (the sum above its answer line: "QR 3 and 60 dh + QR 3 and 10 dh =") keeps the frame's size
+          return '<div class="rg-fl">' + (h ? frameS(sub, key, cm, avail) : '<div class="rg-frame">' + textHTML(line) + '</div>') + '</div>';
         }).join('') + '</div>';
       }
       var holes = p.frame.split('[]').length - 1, bits;
@@ -184,6 +185,14 @@
       }
       return '<div class="rg-frame' + (p.frame.length > 28 ? ' rg-words' : '') + '">' + textHTML(p.frame) + '</div>';
     }
+    // a writing line (the Harder rung of the answer-style ladder: p.line.accept = every right way to write it); the key
+    // writes the usual way on the line and lists the other right ways under it
+    function lineHTML(p, key, cm) {
+      var a = p.line.accept, fs = (p.boxSize * cm * 22).toFixed(1);
+      return '<div class="rg-ans rg-wline" style="display:block;width:100%;max-width:14em;margin:.5em auto 0;font-size:' + fs + 'px">' +
+        '<div style="border-bottom:2px solid #1f2d3d;min-height:1.5em;text-align:center;line-height:1.5em' + (key ? ';color:#c62828;font-weight:700' : '') + '">' + (key ? esc(a[0]) : '&nbsp;') + '</div>' +
+        (key && a.length > 1 ? '<div class="rg-keynote" style="font-size:.6em;text-align:center">Also right: ' + a.slice(1).map(esc).join(' · ') + '</div>' : '') + '</div>';
+    }
     function inFrameS(p) { var h = p.frame ? p.frame.split('[]').length - 1 : 0; return h === 1 || (h > 1 && h === p.boxes.length); }
     function problemS(p, opts) {
       opts = opts || {};
@@ -200,7 +209,8 @@
         // several lines of facts with a picture (a fact family and its part-whole model): lines left, picture right, both big
         (side ? '<div class="rg-side">' + fr + '<div class="rg-pic">' + p.picture + '</div></div>' : (big ? '' : fr) +
         (p.picture ? '<div class="rg-pic">' + p.picture + '</div>' : '<div class="rg-pic rg-focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="rg-frame">' + textHTML(p.focus) + '</div>' : '') + '</div>')) +
-        (inFrameS(p) || slotted ? '' : '<div class="rg-ans">' + answerS(p, opts.key, cm, null) + '</div>') +
+        (p.choices ? '<div class="rg-ans rg-list">' + choicesHTML(p, opts.key, p.boxSize * cm / 1.2) + '</div>' : p.line ? lineHTML(p, opts.key, cm) :
+          inFrameS(p) || slotted ? '' : '<div class="rg-ans">' + answerS(p, opts.key, cm, null) + '</div>') +
         (opts.key && p.key.mistake ? '<div class="rg-keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '') + '</div>';
     }
     return { problemHTML: problemS };

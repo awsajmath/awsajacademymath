@@ -8,11 +8,12 @@
 // ---------------------------------------------------------- this checker's own facts and readers
 const PER = {          // how many of the small unit in 1 of the big unit
   'minute>second': 60, 'hour>minute': 60, 'day>hour': 24, 'week>day': 7, 'year>month': 12, 'year>week': 52, 'year>day': 365,
-  'cm>mm': 10, 'm>cm': 100, 'm>mm': 1000, 'km>m': 1000, 'kg>g': 1000, 'L>mL': 1000, 'QR>dh': 100
+  'cm>mm': 10, 'm>cm': 100, 'm>mm': 1000, 'km>m': 1000, 'kg>g': 1000, 'L>mL': 1000, 'QR>dh': 100,
+  'foot>inch': 12, 'yard>foot': 3, 'yard>inch': 36, 'pound>ounce': 16, 'gallon>quart': 4, 'gallon>pint': 8, 'quart>pint': 2, 'pint>cup': 2, 'quart>cup': 4
 };
 const WORD = { seconds: 'second', minutes: 'minute', hours: 'hour', days: 'day', weeks: 'week', months: 'month', years: 'year',
   millimeters: 'mm', centimeters: 'cm', meters: 'm', kilometers: 'km', grams: 'g', kilograms: 'kg', milliliters: 'mL', liters: 'L',
-  riyals: 'QR', dirhams: 'dh', riyal: 'QR', dirham: 'dh' };
+  riyals: 'QR', dirhams: 'dh', riyal: 'QR', dirham: 'dh', inches: 'inch', feet: 'foot' };
 const unitOf = (w) => { w = String(w).trim(); if (WORD[w]) return WORD[w]; const s = w.replace(/s$/, ''); return PER[s + '>second'] || Object.keys(PER).some((k) => k.split('>').includes(s)) ? s : w; };
 function rel(a, b) { if (PER[a + '>' + b]) return { big: a, small: b, f: PER[a + '>' + b] }; if (PER[b + '>' + a]) return { big: b, small: a, f: PER[b + '>' + a] }; return null; }
 const num = (s) => Number(String(s).replace(/,/g, ''));
@@ -69,9 +70,12 @@ const solve = {
     let rows = lines.map((x) => /^(QR )?([\d,.]+)(?: (\w+))? = (QR )?\[\](?: (\w+))?$/.exec(x));
     if (rows.length === 1 && !rows[0]) {
       // "[] seconds" under "Find the seconds in 3 minutes." / "How many seconds are in 3 minutes?" / "Convert 3 minutes to seconds."
-      const q = /^(?:Find the (\w+) in|How many (\w+) in|Convert|Change) ([\d,.]+) (\w+)(?: to (\w+))?[.?]$/.exec(p.prompt), u = /^\[\] (\w+)$/.exec(p.frame);
+      let q = /^(?:Find the (\w+) in|How many (\w+)(?: are)? in|Write how many (\w+) are in|Convert|Change) ([\d,.]+) (\w+)(?: to (\w+))?[.?]$/.exec(p.prompt);
+      const u = /^\[\] (\w+)$/.exec(p.frame);
+      if (q) q = [q[4], q[5]];
+      else { q = /^How many (\w+) make QR ([\d,]+)\?$/.exec(p.prompt); if (q) q = [q[2], 'QR']; }
       H.ok(!!(q && u), 'measure_convert: reads the question');
-      rows = [[null, null, q[3], q[4], null, u[1]]];
+      rows = [q[1] === 'QR' ? [null, 'QR ', q[0], null, null, u[1]] : [null, null, q[0], q[1], null, u[1]]];
     }
     H.ok(rows.every(Boolean), 'measure_convert: every line reads "amount = [] unit"');
     let dp = 0, sz = 0;
@@ -81,7 +85,7 @@ const solve = {
       const bigN = from === r.big ? x : x / r.f, a = from === r.big ? x * r.f : x / r.f;
       H.ok(Math.abs(a * 1000 - Math.round(a * 1000)) < 1e-6 && a > 0, 'measure_convert: an exact answer');
       const d = (String(bigN).split('.')[1] || '').length; dp = Math.max(dp, d); sz = Math.max(sz, band(Math.floor(bigN)));
-      H.ok(Number.isInteger(from === r.big ? a : x), 'measure_convert: whole small units');
+      H.ok(Number.isInteger(+(from === r.big ? a : x).toFixed(6)), 'measure_convert: whole small units');
       return comma(+a.toFixed(6));
     });
     if (/^Convert \d/.test(p.prompt)) H.ok(/ to (\w+)\.$/.test(p.prompt) && unitOf(/ to (\w+)\.$/.exec(p.prompt)[1]) === (rows[0][4] ? 'QR' : unitOf(rows[0][5])), 'measure_convert: the question names the frame\'s unit');
@@ -190,8 +194,31 @@ const solve = {
     const s = +m[2] / SIDES[m[1]]; H.ok(Number.isInteger(s), 'measure_perimeter: a whole side');
     return { answer: [String(s)], score: [cls(s)] };
   },
+  measure_compare(p, H) {
+    H.ok(/^(?:Compare\. )?Write <, > or =\.$/.test(p.prompt), 'measure_compare: the question');
+    const sides = p.frame.split(' [] ');
+    H.ok(sides.length === 2, 'measure_compare: two amounts and a box');
+    const qd = sides.map((x) => /^QR (\d+) and (\d+) dh$/.exec(x));
+    if (qd[0] && qd[1]) {
+      const a = money(sides[0]), b = money(sides[1]), ra = +qd[0][1], rb = +qd[1][1], da = +qd[0][2], db = +qd[1][2];
+      H.ok(da < 100 && db < 100, 'measure_compare: dirhams under 100');
+      const trap = ra === rb && (da * 10 === db || db * 10 === da);
+      return { answer: [a < b ? '<' : a > b ? '>' : '='], score: [ra !== rb ? 2 : trap ? 1 : 0] };
+    }
+    const am = sides.map((x) => /^([\d,]+) (\w+)$/.exec(x));
+    H.ok(am[0] && am[1], 'measure_compare: reads the amounts');
+    const ua = unitOf(am[0][2]), ub = unitOf(am[1][2]), x = num(am[0][1]), y = num(am[1][1]);
+    // the singular and plural agree with the number
+    H.ok(am.every((m) => (num(m[1]) === 1) === !/(s|feet)$/.test(m[2]) || /^(mm|cm|m|km|g|kg|mL|L)$/.test(m[2])), 'measure_compare: unit words agree with the numbers');
+    if (ua === ub) return { answer: [x < y ? '<' : x > y ? '>' : '='], score: [Math.max(x, y) <= 10 ? 0 : 1] };
+    const r = rel(ua, ub); H.ok(!!r, 'measure_compare: the units belong together');
+    const A = ua === r.big ? x * r.f : x, B = ub === r.big ? y * r.f : y, bigN = ua === r.big ? x : y, smN = ua === r.big ? y : x;
+    // s3: close amounts (within one big unit, not equal); s2: far apart
+    const close = Math.abs(smN - bigN * r.f) > 0 && Math.abs(smN - bigN * r.f) < r.f;
+    return { answer: [A < B ? '<' : A > B ? '>' : '='], score: [close ? 3 : 2] };
+  },
   stats_mean(p, H) {
-    let m = /^The mean of (\d+) numbers is (\d+)\. What is the total of the \1 numbers\?$/.exec(p.prompt);
+    let m = /^The mean of (\d+) numbers is (\d+)\. What is (?:the total of the \1 numbers|their total)\?$/.exec(p.prompt);
     if (m) return { answer: [String(+m[1] * +m[2])], score: [+m[1], band(+m[2])] };
     m = /^Find the mean of ([\d, ]+) and (\d+)\.$/.exec(p.prompt);
     H.ok(!!m, 'stats_mean: reads the numbers');
@@ -211,7 +238,10 @@ const params = {
     { pairs: [['week', 'day']], ask: 'complete', grades: ['G2', 'G3', 'G4'] }, { pairs: [['year', 'month']], ask: 'complete', grades: ['G3', 'G4'] }, { pairs: [['h', 'day']], ask: 'find', grades: ['G2', 'G3', 'G4'] },
     { pairs: [['h', 'min']], ask: 'howmany', grades: ['G1', 'G2'] }, { pairs: [['m', 'cm']], ask: 'convert', grades: ['G2', 'G3', 'G4', 'G5'] }, { pairs: [['cm', 'mm']], ask: 'bare', grades: ['G2', 'G4', 'G5'] },
     { pairs: [['kg', 'g']], ask: 'bare', grades: ['G4', 'G5'] }, { pairs: [['mm', 'm']], ask: 'convert', grades: ['G4', 'G5'] }, { pairs: [['L', 'mL']], ask: 'change', grades: ['G4', 'G5'] },
-    { pairs: [['km', 'm'], ['m', 'km']], ask: 'bare', grades: ['G4', 'G5'] }, { pairs: [['kg', 'g'], ['L', 'mL'], ['g', 'kg']], ask: 'bare', grades: ['G5'] }, { pairs: [['m', 'cm']], fr: 'unit', ask: 'convert', grades: ['G4'] }
+    { pairs: [['km', 'm'], ['m', 'km']], ask: 'bare', grades: ['G4', 'G5'] }, { pairs: [['kg', 'g'], ['L', 'mL'], ['g', 'kg']], ask: 'bare', grades: ['G5'] }, { pairs: [['m', 'cm']], fr: 'unit', ask: 'convert', grades: ['G4'] },
+    { pairs: [['m', 'cm']], ask: 'arein', grades: ['G2'] }, { pairs: [['cm', 'mm']], ask: 'writehow', grades: ['G2'] }, { pairs: [['QR', 'dh']], ask: 'make', grades: ['G3'] },
+    { pairs: [['QR', 'dh']], ask: 'none', grades: ['G3'] }, { pairs: [['inch', 'ft']], ask: 'units', grades: ['G5'] }, { pairs: [['ft', 'yd']], ask: 'units', grades: ['G5'] },
+    { pairs: [['ft', 'inch']], ask: 'complete', grades: ['G2', 'G4'] }
   ],
   measure_join: [{ pair: ['min', 's'], ask: 'change' }, { pair: ['h', 'min'], ask: 'howmany', grades: ['G1', 'G2', 'G3'] }, { pair: ['QR', 'dh'], ask: 'convert', grades: ['G2', 'G3'] },
     { pair: ['QR', 'dh'], ask: 'tounit', grades: ['G2', 'G3'] }, { pair: ['kg', 'g'], and: false, grades: ['G4', 'G5'] }, { pair: ['L', 'mL'], and: false, grades: ['G4', 'G5'] },
@@ -221,7 +251,10 @@ const params = {
   measure_money: [{ op: '+' }, { op: '+', ask: 'short' }, { op: '−' }, { op: '−', ask: 'short' }, { op: 'change' }],
   measure_time24: [{ dir: 'to24' }, { dir: 'from24' }, { dir: 'to24', k: 'am', af: 'box' }, { dir: 'from24', k: 'twelve', af: 'box' }],
   measure_perimeter: [{ kind: 'rect' }, { kind: 'regular' }, { kind: 'side' }, { kind: 'width' }, { kind: 'rect', unit: 'm' }],
-  stats_mean: [{ kind: 'mean' }, { kind: 'total' }]
+  measure_compare: [{ pair: ['m', 'cm'], grades: ['G1', 'G2', 'G3'] }, { pair: ['cm', 'cm'], grades: ['K', 'G1'] }, { pair: ['cm', 'mm'], grades: ['G2'] }, { pair: ['min', 's'], ask: 'compare', grades: ['G2', 'G3'] },
+    { pair: ['week', 'day'], grades: ['G2', 'G3'] }, { pair: ['h', 'day'], ask: 'compare', grades: ['G2'] }, { pair: ['lb', 'oz'], ask: 'compare', grades: ['G5'] }, { pair: ['gal', 'pt'], ask: 'compare', grades: ['G5'] },
+    { pair: ['ft', 'inch'], ask: 'compare', grades: ['G4', 'G5'] }, { pair: ['cup', 'cup'], grades: ['K'] }, { money: true, grades: ['G3'] }, { pair: ['kg', 'g'], grades: ['G4', 'G5'] }],
+  stats_mean: [{ kind: 'mean' }, { kind: 'total' }, { kind: 'total', ask: 'their' }, { kind: 'mean', fr: 'bare' }]
 };
 const pages = [
   [[{ type: 'measure_convert', params: { grade: 'G3', pairs: [['min', 's']], ask: 'convert' } }], { count: 8, level: 'mixed' }],

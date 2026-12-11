@@ -314,6 +314,8 @@ G6 = {  # Grade 6 CCSS levels: (type, tier, label)
     "addsub": [("g6_decimal", 0, "6.NS.B.3 Add decimals"), ("g6_decimal", 1, "6.NS.B.3 Subtract decimals"), ("g6_equation", 0, "6.EE.B.7 Solve x + a = b")],
     "multdiv": [("g6_longdiv", 1, "6.NS.B.2 Long division"), ("g6_gcf", 0, "6.NS.B.4 Greatest common factor"), ("g6_exponent", 1, "6.EE.A.1 Exponents")],
     "fractions": [("g6_fracdiv", 1, "6.NS.A.1 Divide fractions by fractions"), ("g6_percent", 0, "6.RP.A.3c Percent of a number"), ("g6_ratio", 0, "6.RP.A.3a Equivalent ratios")],
+    "measure": [("g6_ratio", 0, "6.RP.A.3a Equivalent ratios"), ("g6_decimal", 2, "6.NS.B.3 Multiply decimals")],
+    "stats": [("g6_mean", 0, "6.SP.B.5c The mean of a data set"), ("g6_mean", 1, "6.SP.B.5c The mean of a data set")],
 }
 G6_TYPE = {
     "multdiv_area": [("g6_triangle", 0, "6.G.A.1 Area of a triangle"), ("g6_triangle", 1, "6.G.A.1 Area of a triangle")],
@@ -339,10 +341,16 @@ FALLBACK = {  # when the chain has no Prerequisite that can be made: (type, para
     "multdiv": [("multdiv_groups", {"grade": "G2", "tier": 0}, "Equal groups"), ("sequence", {"grade": "G1", "step": 2, "tier": 0}, "Count in 2s"),
                 ("count", {"grade": "K", "tier": 2}, "Count objects to 10")],
     "fractions": [("fractions_parts", {"grade": "G1", "tier": 0}, "Equal parts"), ("multdiv_share", {"grade": "G2", "tier": 0}, "Share equally")],
+    "measure": [("count", {"grade": "K", "tier": 2}, "Count objects to 10"), ("compare", {"grade": "PK", "tier": 0}, "Which group has more?")],
+    "stats": [("addsub_three", {"grade": "G1", "tier": 0}, "Add three numbers"), ("multdiv_share", {"grade": "G2", "tier": 0}, "Share equally")],
 }
 
 
 def family(t):
+    if t.startswith("measure_"):
+        return "measure"
+    if t.startswith("stats_"):
+        return "stats"
     if t.startswith("addsub_") or t in ("check_addsub", "checkall_addsub"):
         return "addsub"
     if t.startswith("multdiv_") or t in ("check_multdiv", "checkall_multdiv"):

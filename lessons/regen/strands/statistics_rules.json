@@ -5,13 +5,13 @@
   {
    "type": "stats_mean",
    "grades": "G5",
-   "pattern": "^Find the mean of \\d+(?:, \\d+)* and \\d+\\. \\| (?:Mean = )?$",
+   "pattern": "^Find the mean of \\d+(?:, \\d+)* and \\d+\\. \\|(?: Mean =)?\\s*$",
    "note": "Find the mean of 2, 6 and 4."
   },
   {
    "type": "stats_mean",
    "grades": "G5",
-   "pattern": "^The mean of (\\d+) numbers is \\d+\\. What is the total of the \\1 numbers\\? \\| Total =$",
+   "pattern": "^The mean of (\\d+) numbers is \\d+\\. What is (?:the total of the \\1 numbers|their total)\\? \\| Total =$",
    "note": "the total from the mean"
   }
  ]

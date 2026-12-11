@@ -10,6 +10,7 @@
  *   measure_money     add, subtract and give change in riyals and dirhams: QR [] and [] dh                        G2 to G3
  *   measure_time24    a.m. and p.m. times on the 24-hour clock, and back                                         G3
  *   measure_perimeter the perimeter from given side lengths (rectangle, regular polygon), and back to a side   G3 to G4
+ *   measure_compare   compare two amounts with < > =: 3 m [] 30 cm, 4 minutes [] 250 seconds, QR 7 and 43 dh [] QR 7 and 34 dh  K to G5
  *   stats_mean        the mean of a list of numbers, and the total from the mean                                 G5
  * Answers that are not one plain number (a time, an amount in riyals and dirhams, weeks and days) climb Tim's answer-style
  * ladder (11 Dec; handoff mockup q2b-answer-style-by-level.png): Easier = lettered choices whose wrong options are real
@@ -33,14 +34,18 @@
     month: ['month', 'months'], year: ['year', 'years'],
     mm: ['mm', 'mm', 'millimeters'], cm: ['cm', 'cm', 'centimeters'], m: ['m', 'm', 'meters'], km: ['km', 'km', 'kilometers'],
     g: ['g', 'g', 'grams'], kg: ['kg', 'kg', 'kilograms'], mL: ['mL', 'mL', 'milliliters'], L: ['L', 'L', 'liters'],
-    dh: ['dh', 'dh', 'dirhams'], QR: ['QR', 'QR', 'riyals']
+    dh: ['dh', 'dh', 'dirhams'], QR: ['QR', 'QR', 'riyals'],
+    inch: ['inch', 'inches'], ft: ['foot', 'feet'], yd: ['yard', 'yards'], oz: ['ounce', 'ounces'], lb: ['pound', 'pounds'],
+    cup: ['cup', 'cups'], pt: ['pint', 'pints'], qt: ['quart', 'quarts'], gal: ['gallon', 'gallons']
   };
   // big unit > small unit: how many small units make 1 big unit
   var FACT = {
     'min>s': 60, 'h>min': 60, 'day>h': 24, 'week>day': 7, 'year>month': 12, 'year>week': 52, 'year>day': 365,
-    'cm>mm': 10, 'm>cm': 100, 'm>mm': 1000, 'km>m': 1000, 'kg>g': 1000, 'L>mL': 1000, 'QR>dh': 100
+    'cm>mm': 10, 'm>cm': 100, 'm>mm': 1000, 'km>m': 1000, 'kg>g': 1000, 'L>mL': 1000, 'QR>dh': 100,
+    'ft>inch': 12, 'yd>ft': 3, 'yd>inch': 36, 'lb>oz': 16, 'gal>qt': 4, 'gal>pt': 8, 'qt>pt': 2, 'pt>cup': 2, 'qt>cup': 4
   };
   var TIME = { s: 1, min: 1, h: 1, day: 1, week: 1, month: 1, year: 1 };
+  var CUST = { inch: 1, ft: 1, yd: 1, oz: 1, lb: 1, cup: 1, pt: 1, qt: 1, gal: 1 };
   function factor(a, b) { return FACT[a + '>' + b] || FACT[b + '>' + a] || 0; }
   function big(a, b) { return FACT[a + '>' + b] ? a : b; }
   function un(u, n) { return n === 1 ? U[u][0] : U[u][1]; }        // the unit beside a number
@@ -64,7 +69,8 @@
   function choicesOf(r, right, wrong) {
     var seen = {}, items = [[right, '']];
     seen[right] = 1;
-    wrong.forEach(function (w) { if (w && w[0] && !seen[w[0]] && items.length < 3) { seen[w[0]] = 1; items.push(w); } });
+    // a wrong choice reads like an amount a child would write: no "QR 0 and ...", "... and 0 days"
+    wrong.forEach(function (w) { if (w && w[0] && !seen[w[0]] && !/(?:^|\s)0 [a-z]|QR 0\b/.test(w[0]) && items.length < 3) { seen[w[0]] = 1; items.push(w); } });
     if (items.length < 2) throw new Error('measure: no wrong choice');
     var order = shuffle(r, items.map(function (x, i) { return i; }));
     return { items: order.map(function (i) { return items[i][0]; }), right: order.indexOf(0), why: order.map(function (i) { return items[i][1]; }) };
@@ -74,6 +80,8 @@
 
   // ================================================================ 1. one unit to another (plain numbers)
   // params.pairs = [[from, to], ...] (1 to 3 lines); params.ask: convert | bare (Convert.) | complete | find | change | howmany
+  //   | arein (How many cm are in 3 m?) | writehow (Write how many cm are in 3 m.) | make (How many dirhams make QR 3?)
+  //   | units (Convert inches to feet.) | none (no words: the frame alone)
   var CONV_SIZES = [{ s: 0, lo: 2, hi: 5, dp: 0 }, { s: 1, lo: 6, hi: 10, dp: 0 }, { s: 2, lo: 11, hi: 20, dp: 0 }, { s: 3, lo: 21, hi: 99, dp: 0 },
     { s: 4, lo: 1, hi: 20, dp: 1 }, { s: 5, lo: 1, hi: 9, dp: 2 }];
   function pairsOf(P) {
@@ -86,7 +94,7 @@
     tiers: function (P) {
       // decimals only where every line is metric and the decimal makes whole small units (cm>mm: tenths only)
       var ps = pairsOf(P), minF = Math.min.apply(null, ps.map(function (q) { return factor(q[0], q[1]); }));
-      var metric = ps.every(function (q) { return !TIME[q[0]] && q[0] !== 'QR' && q[1] !== 'QR'; });
+      var metric = ps.every(function (q) { return !TIME[q[0]] && !CUST[q[0]] && q[0] !== 'QR' && q[1] !== 'QR'; });
       return CONV_SIZES.filter(function (t) { return !t.dp || metric && (gi(P.grade) >= 5) && minF >= Math.pow(10, t.dp); })
         .map(function (t) { return Object.assign({ simple: 1 }, t); });
     },
@@ -118,8 +126,14 @@
           v.ask === 'find' ? 'Find the ' + U[one.to][1] + ' in ' + side(one.give, one.from) + '.' :
           v.ask === 'change' ? 'Change ' + side(one.give, one.from) + ' to ' + word(one.to) + '.' :
           v.ask === 'howmany' ? 'How many ' + U[one.to][1] + ' in ' + side(one.give, one.from) + '?' :
+          v.ask === 'arein' ? 'How many ' + U[one.to][1] + ' are in ' + side(one.give, one.from) + '?' :
+          v.ask === 'writehow' ? 'Write how many ' + U[one.to][1] + ' are in ' + side(one.give, one.from) + '.' :
+          v.ask === 'make' ? 'How many ' + word(one.to) + ' make ' + side(one.give, one.from) + '?' :
+          v.ask === 'units' ? 'Convert ' + word(one.from) + ' to ' + word(one.to) + '.' :
+          v.ask === 'none' ? '' :
           'Convert ' + side(one.give, one.from) + ' to ' + word(one.to) + '.';
-        frame = v.ask === 'howmany' || (v.fr === 'unit' && v.ask !== 'bare' && v.ask !== 'complete') ? '[] ' + U[one.to][1] : lineOf(one);
+        var unitOnly = { howmany: 1, arein: 1, writehow: 1, make: 1 };
+        frame = unitOnly[v.ask] || (v.fr === 'unit' && v.ask !== 'bare' && v.ask !== 'complete' && v.ask !== 'units' && v.ask !== 'none') ? '[] ' + U[one.to][1] : lineOf(one);
       }
       var steps = [], facts = {};
       L.forEach(function (x) {
@@ -320,14 +334,14 @@
           if (ds > 100) steps.push({ text: 'Exchange 100 dh for QR 1.', change: ds + ' dh = QR 1 and ' + (ds - 100) + ' dh', say: '100 dirhams make 1 riyal.' });
           steps.push({ text: 'Put them together.', change: qr(res), say: 'The total is ' + qr(res) + '.' });
           M = [ds > 100 ? [qrRaw(A + B, ds - 100), 'exchanged 100 dh but did not add the QR 1'] : [qr((A + B) * 100 + a), 'did not add the dirhams'],
-            [qr(Math.abs(A - B) * 100 + Math.abs(a - b)), 'subtracted, not added']];
+            [qr(Math.abs(A - B) * 100 + Math.abs(a - b)), 'subtracted, not added'], [qr((A + B) * 100 + b), 'added only one of the dirham amounts']];
         } else {
           res = v.a - v.b; expr = qr(v.a) + ' ' + MINUS + ' ' + qr(v.b);
           if (a >= b) {
             steps = [{ text: 'Take away the riyals.', change: 'QR ' + A + ' − QR ' + B + ' = QR ' + (A - B), say: 'Riyals first.' },
               { text: 'Take away the dirhams.', change: a + ' dh − ' + b + ' dh = ' + (a - b) + ' dh', say: 'Now the dirhams.' },
               { text: 'Put them together.', change: qr(res), say: 'The answer is ' + qr(res) + '.' }];
-            M = [[qr((A - B) * 100 + a), 'did not take away the dirhams'], [qr(v.a + v.b), 'added, not subtracted']];
+            M = [[qr((A - B) * 100 + a), 'did not take away the dirhams'], [qr(v.a + v.b), 'added, not subtracted'], [qr((A - B) * 100 + a + b), 'added the dirhams, not took them away']];
           } else {
             steps = [{ text: 'Exchange QR 1 for 100 dh.', change: qr(v.a) + ' = QR ' + (A - 1) + ' and ' + (a + 100) + ' dh', say: 'There are not enough dirhams to take away ' + b + '.' },
               { text: 'Take away the riyals and the dirhams.', change: 'QR ' + (A - 1 - B) + ' and ' + (a + 100 - b) + ' dh', say: (a + 100) + ' − ' + b + ' = ' + (a + 100 - b) + '.' },
@@ -341,7 +355,8 @@
       var q1 = v.op === 'change' ? 'A ' + v.thing + ' costs ' + qr(v.a) + '. You pay with QR ' + v.pay + '. How much change?' : '';
       if (v.af === 'abc') {
         core.prompt = v.op === 'change' ? q1.replace('How much change?', 'Circle the change.') : expr + '. Circle the ' + (v.op === '+' ? 'total' : 'answer') + '.';
-        core.ans = [ans]; core.choices = choicesOf(K.mulberry(res * 13 + v.a), ans, M);
+        // a wrong choice reads like money a child would write: no "QR 0 and ..." or "... and 0 dh"
+        core.ans = [ans]; core.choices = choicesOf(K.mulberry(res * 13 + v.a), ans, M.filter(function (w) { return !/QR 0 and|and 0 dh/.test(w[0]); }));
       } else if (v.af === 'line') {
         core.prompt = v.op === 'change' ? q1 : (v.op === '+' ? 'Add the money.' : 'Subtract the money.');
         if (v.op !== 'change') core.frame = expr + ' =';
@@ -349,7 +364,7 @@
       } else {
         if (v.op === 'change') { core.prompt = q1; core.frame = 'QR [] and [] dh'; }
         else if (v.ask === 'short') { core.prompt = (v.op === '+' ? 'Add. ' : 'Subtract. ') + expr; core.frame = 'QR [] and [] dh'; }
-        else { core.prompt = v.op === '+' ? 'Add the money.' : 'Subtract the money.'; core.frame = expr + ' = QR [] and [] dh'; }
+        else { core.prompt = v.op === '+' ? 'Add the money.' : 'Subtract the money.'; core.frame = expr + ' =\nQR [] and [] dh'; }
         core.ans = [String(Math.floor(res / 100)), String(res % 100)]; core.leak = 'joined'; core.meta.answerText = ans;
       }
       core.mistake = M[0][0] + ' = ' + M[0][1] + '.';
@@ -477,8 +492,106 @@
     }
   };
 
+  // ================================================================ 6b. compare two amounts (a symbol box)
+  // params.pair = [left unit, right unit] (the same unit, or two with a fact: m and cm, hours and minutes, pounds and ounces);
+  // params.money: true for "QR 37 and 40 dh [] QR 37 and 4 dh"; params.ask: write (Write <, > or =.) | compare (Compare. Write ...)
+  // Sizes: s0 the same unit up to 10, s1 the same unit 11 to 99, s2 two units far apart (3 m and 500 cm, 3 m and 9 cm),
+  // s3 two units, close amounts (4 minutes and 250 seconds: within one big unit, not equal). Grade 1: 1 or 2 big units. Money: s0 dh differ in the tens, s1 a dh trap
+  // (7 dh and 70 dh), s2 the riyals differ too.
+  var CMP_SIZES = [{ s: 0 }, { s: 1 }, { s: 2 }, { s: 3 }];
+  function cmpPair(P) {
+    var q = P.pair && P.pair.length === 2 ? P.pair : ['m', 'cm'];
+    if (!U[q[0]] || !U[q[1]] || (q[0] !== q[1] && !factor(q[0], q[1]))) q = ['m', 'cm'];
+    return q;
+  }
+  function sym(a, b) { return a < b ? '<' : a > b ? '>' : '='; }
+  D.measure_compare = {
+    label: 'Compare amounts: 3 m [] 30 cm', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    defaults: { K: 0, G1: 0, G2: 2, G3: 2, G4: 3, G5: 3 },
+    tiers: function (P) {
+      if (P.money) return [0, 1, 2].map(function (s) { return { s: s, simple: 1 }; });
+      var q = cmpPair(P), two = q[0] !== q[1] || factor(q[0], q[1]);
+      return CMP_SIZES.filter(function (t) { return t.s < 2 || two; }).map(function (t) { return Object.assign({ simple: 1 }, t); });
+    },
+    pick: function (r, t, P) {
+      var want = pick(r, ['<', '>', '<', '>', '=']);
+      if (P.money) {
+        if (t.s === 1 || r() < 0.5) want = pick(r, ['<', '>']);
+        for (var i = 0; i < 400; i++) {
+          var qa = ri(r, 1, t.s === 2 ? 49 : 40), qb = t.s === 2 ? qa + pick(r, [-1, 1]) : qa, da, db;
+          if (qb < 1) continue;
+          if (t.s === 0) { da = ri(r, 1, 9) * 10 + ri(r, 1, 9); db = ri(r, 1, 9) * 10 + ri(r, 1, 9); if (Math.floor(da / 10) === Math.floor(db / 10)) continue; }
+          else if (t.s === 1) { var d = ri(r, 1, 9); da = d; db = d * 10; if (r() < 0.5) { var x = da; da = db; db = x; } }
+          else { da = ri(r, 10, 99); db = ri(r, 10, 99); if ((qa > qb) === (da > db)) continue; }
+          if (want === '=' && t.s < 2) { db = da; }
+          var A = qa * 100 + da, B = qb * 100 + db;
+          return { money: true, a: [qa, da], b: [qb, db], A: A, B: B, ask: P.ask || 'write' };
+        }
+        throw new Error('measure_compare money');
+      }
+      var q = cmpPair(P), L = q[0], R = q[1];
+      if (t.s < 2) {
+        var lo = t.s ? 11 : 1, hi = t.s ? 99 : 10, u = L === R ? L : pick(r, [L, R]);
+        var a = ri(r, lo, hi), b;
+        do { b = want === '=' ? a : ri(r, lo, hi); } while (want !== '=' && b === a);
+        return { L: u, R: u, a: a, b: b, A: a, B: b, f: 1, ask: P.ask || 'write' };
+      }
+      var bigU = big(L, R), smU = bigU === L ? R : L, f = factor(L, R);
+      if (L === R) { bigU = L; smU = L; f = 1; }
+      if (t.s === 3 && want === '=') want = pick(r, ['<', '>']);
+      for (var k = 0; k < 400; k++) {
+        // s2: the small amount is whole big units (3 m and 500 cm); s3: close, not whole (4 minutes and 250 seconds)
+        var young = gi(P.grade) <= 2, n = young ? ri(r, 1, 2) : t.s === 2 ? ri(r, 1, 5) : ri(r, 2, 9), m;
+        if (t.s === 2) {
+          // far apart: whole big units (3 m and 500 cm), or a few small units (3 m and 9 cm)
+          if (want === '>' && (young || r() < 0.5)) { m = ri(r, 1, Math.min(9, f - 1)); if (n * f - m < f) continue; }
+          else m = (want === '=' ? n : want === '<' ? ri(r, n + 1, n + (young ? 1 : 4)) : ri(r, 1, n - 1)) * f;
+        } else m = n * f + (want === '<' ? 1 : -1) * (f >= 100 ? 10 * ri(r, 1, f / 10 - 1) : ri(r, 1, f - 1));
+        if (m < 1 || m === n) continue;
+        // the big amount on the side of the lesson's big unit
+        var bigLeft = bigU === L;
+        return { L: L, R: R, a: bigLeft ? n : m, b: bigLeft ? m : n, A: bigLeft ? n * f : m, B: bigLeft ? m : n * f, f: f, big: bigU, sm: smU, ask: P.ask || 'write' };
+      }
+      throw new Error('measure_compare');
+    },
+    build: function (v) {
+      var prompt = (v.ask === 'compare' ? 'Compare. ' : '') + 'Write <, > or =.', ans = sym(v.A, v.B), steps, mistake, frame;
+      if (v.money) {
+        var sa = 'QR ' + v.a[0] + ' and ' + v.a[1] + ' dh', sb = 'QR ' + v.b[0] + ' and ' + v.b[1] + ' dh';
+        frame = sa + ' [] ' + sb;
+        steps = [];
+        if (v.a[0] !== v.b[0]) steps.push({ text: 'Compare the riyals first.', change: 'QR ' + v.a[0] + ' ' + sym(v.a[0], v.b[0]) + ' QR ' + v.b[0], say: 'The riyals are not the same, so they decide.' });
+        else {
+          steps.push({ text: 'The riyals are the same.', change: 'QR ' + v.a[0] + ' = QR ' + v.b[0], say: 'Now compare the dirhams.' });
+          steps.push({ text: 'Compare the dirhams.', change: v.a[1] + ' dh ' + sym(v.a[1], v.b[1]) + ' ' + v.b[1] + ' dh', say: v.a[1] + ' and ' + v.b[1] + ': look at the tens.' });
+        }
+        steps.push({ text: 'Write the sign.', change: sa + ' ' + ans + ' ' + sb, say: 'The mouth opens to the bigger amount.' });
+        mistake = v.a[0] !== v.b[0] ? 'Compared the dirhams, not the riyals first.' : 'Compared the digits, not the values (' + Math.min(v.a[1], v.b[1]) + ' dh is less).';
+        return { prompt: prompt, frame: frame, picture: '', ans: [ans], steps: steps, mistake: mistake, meta: { max: Math.max(v.A, v.B) } };
+      }
+      var left = amt(v.a, v.L), right = amt(v.b, v.R);
+      frame = left + ' [] ' + right;
+      if (v.L === v.R) {
+        steps = [{ text: 'The units are the same.', change: U[v.L][1] + ' and ' + U[v.R][1], say: 'Compare the numbers.' },
+          { text: 'Compare the numbers.', change: v.a + ' ' + ans + ' ' + v.b, say: v.a + (ans === '=' ? ' is equal to ' : ans === '<' ? ' is less than ' : ' is greater than ') + v.b + '.' },
+          { text: 'Write the sign.', change: left + ' ' + ans + ' ' + right, say: 'The mouth opens to the bigger amount.' }];
+        mistake = 'Turned the sign the wrong way.';
+      } else {
+        var bigLeft = v.big === v.L, bn = bigLeft ? v.a : v.b, cv = bn * v.f;
+        var fact = amt(1, v.big) + ' = ' + fmt(v.f) + ' ' + U[v.sm][1];
+        steps = [{ text: 'Use the fact.', change: fact, say: 'Make the units the same.' },
+          { text: 'Change ' + amt(bn, v.big) + ' to ' + word(v.sm) + '.', change: bn + ' × ' + fmt(v.f) + ' = ' + fmt(cv), say: amt(bn, v.big) + ' = ' + fmt(cv) + ' ' + U[v.sm][1] + '.' },
+          { text: 'Compare.', change: (bigLeft ? fmt(cv) + ' ' + U[v.sm][1] + ' ' + ans + ' ' + amt(v.b, v.R) : amt(v.a, v.L) + ' ' + ans + ' ' + fmt(cv) + ' ' + U[v.sm][1]), say: 'Now the units are the same.' },
+          { text: 'Write the sign.', change: left + ' ' + ans + ' ' + right, say: 'The mouth opens to the bigger amount.' }];
+        mistake = sym(v.a, v.b) !== ans ? 'Compared ' + v.a + ' and ' + v.b + ', not the amounts (' + fact + ').' : 'Forgot to change the units first (' + fact + ').';
+      }
+      return { prompt: prompt, frame: frame, picture: '', ans: [ans], steps: steps, mistake: mistake, meta: { max: Math.max(v.A, v.B) } };
+    }
+  };
+
   // ================================================================ 7. the mean (Statistics and Data; plain number)
-  // params.kind: mean (Find the mean of 7, 3 and 5.) | total (The mean of 5 numbers is 6. What is the total?)
+  // params.kind: mean (Find the mean of 7, 3 and 5.) | total (The mean of 5 numbers is 6. What is the total?);
+  // params.fr: bare (the lesson's answer line has no words: [] alone); params.ask: their (What is their total?)
   var MEAN_SIZES = [{ s: 0, n: 3, hi: 10 }, { s: 1, n: 3, hi: 20 }, { s: 2, n: 4, hi: 20 }, { s: 3, n: 4, hi: 50 }, { s: 4, n: 5, hi: 99 }];
   function list(xs) { return xs.slice(0, -1).join(', ') + ' and ' + xs[xs.length - 1]; }
   D.stats_mean = {
@@ -487,12 +600,12 @@
     tiers: function () { return MEAN_SIZES.map(function (t) { return Object.assign({ simple: 1 }, t); }); },
     pick: function (r, t, P) {
       var kind = P.kind === 'total' ? 'total' : 'mean';
-      if (kind === 'total') { var mm = ri(r, [2, 6, 6, 11, 11][t.s], [5, 10, 10, 20, 20][t.s]); return { kind: kind, xs: new Array(t.n).fill(mm), s: mm * t.n, m: mm }; }
+      if (kind === 'total') { var mm = ri(r, [2, 6, 6, 11, 11][t.s], [5, 10, 10, 20, 20][t.s]); return { kind: kind, xs: new Array(t.n).fill(mm), s: mm * t.n, m: mm, ask: P.ask }; }
       for (var i = 0; i < 800; i++) {
         var xs = []; for (var j = 0; j < t.n; j++) xs.push(ri(r, 1, t.hi));
         var s = xs.reduce(function (a, b) { return a + b; }, 0), m = s / t.n;
         if (s % t.n || new Set(xs).size < t.n || xs.indexOf(m) >= 0 || Math.max.apply(null, xs) <= t.hi / 2) continue;
-        return { kind: kind, xs: xs, s: s, m: m };
+        return { kind: kind, xs: xs, s: s, m: m, fr: P.fr };
       }
       throw new Error('stats_mean');
     },
@@ -500,14 +613,14 @@
       var n = v.xs.length;
       if (v.kind === 'total') {
         return {
-          prompt: 'The mean of ' + n + ' numbers is ' + v.m + '. What is the total of the ' + n + ' numbers?', frame: 'Total = []', picture: '', ans: [String(v.s)],
+          prompt: 'The mean of ' + n + ' numbers is ' + v.m + '. ' + (v.ask === 'their' ? 'What is their total?' : 'What is the total of the ' + n + ' numbers?'), frame: 'Total = []', picture: '', ans: [String(v.s)],
           steps: [{ text: 'The mean is the fair share of each number.', change: n + ' numbers of ' + v.m, say: 'If each number were the mean, they would all be ' + v.m + '.' },
             { text: 'Multiply the mean by how many numbers.', change: v.m + ' × ' + n + ' = ' + v.s, say: 'The total is ' + v.s + '.' }],
           mistake: (v.m + n) + ' = added, not multiplied.', meta: { max: v.s }
         };
       }
       return {
-        prompt: 'Find the mean of ' + list(v.xs) + '.', frame: 'Mean = []', picture: '', ans: [String(v.m)],
+        prompt: 'Find the mean of ' + list(v.xs) + '.', frame: v.fr === 'bare' ? '[]' : 'Mean = []', picture: '', ans: [String(v.m)],
         steps: [{ text: 'Add all the numbers.', change: v.xs.join(' + ') + ' = ' + v.s, say: 'Find the total.' },
           { text: 'Divide by how many numbers there are.', change: v.s + ' ÷ ' + n + ' = ' + v.m, say: 'There are ' + n + ' numbers.' },
           { text: 'The mean is the fair share.', change: 'Mean = ' + v.m, say: 'The mean is ' + v.m + '.' }],

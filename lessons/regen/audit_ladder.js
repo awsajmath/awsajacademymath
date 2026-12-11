@@ -43,7 +43,8 @@ const data = JSON.parse(fs.readFileSync(SRC, 'utf8'));
 const SPECS = data.specs || [];
 
 const check = (p) => (T1.has(p.type) ? T1.checkOne(p) : T2.checkOne(p));
-const modelOf = LD.modelOf;
+// a formLadder type (the answer-style ladder: choices, boxes, a line) keeps its model when only the answer form changes
+const modelOf = (p) => { const s = LD.modelOf(p); return R.TYPES[p.type] && R.TYPES[p.type].formLadder ? s.split('+')[0] : s; };
 
 // ---------------------------------------------------------------- the key's common mistakes make sense
 const NUMV = (s) => Number(String(s).replace(/,/g, ''));

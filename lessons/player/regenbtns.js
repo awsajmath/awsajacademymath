@@ -55,7 +55,7 @@
 
   /* ---------------------------------------------------------------- the engine: loaded on the first tap */
   const ENGINE = ['pictures/objects.js', 'regen.js', 'banks/banks.js', 'types/truefalse.js', 'types/tiny.js', 'types/match.js', 'types/sort.js', 'types/estimate.js', 'types/story.js', 'types/check.js', 'types/pv.js'];
-  const STRANDS = ['strands/addsub.js', 'strands/multdiv.js', 'strands/fractions.js', 'strands/grade6.js'];
+  const STRANDS = ['strands/addsub.js', 'strands/multdiv.js', 'strands/fractions.js', 'strands/grade6.js', 'strands/measure.js'];
   const loadScript = src => new Promise(res => { const s = document.createElement('script'); s.src = src; s.onload = () => res(true); s.onerror = () => res(false); document.head.appendChild(s); });
   let engineP = null;
   function engine() {
