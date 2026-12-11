@@ -52,7 +52,7 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     ok(/<script src="lessons\/player\/stationtimer\.js"><\/script><script src="home\/stations\.js">/.test(idx), 'index.html loads the shared timer before home/stations.js');
     ok(/stationtimer\.js/.test(pl), 'the player loads the shared timer (player.js)');
     ok(/AwsajStationTimer/.test(st) && !/endAt|clearInterval\(tick|setT\(function \(x\)/.test(st), 'home/stations.js uses the shared timer and has no timer of its own');
-    ok(!/new Audio|AudioContext|speechSynthesis|<audio/.test(src), 'no sound');
+    ok(/AudioContext/.test(src) && !/new Audio\(|speechSynthesis|<audio|\.mp3|\.wav/.test(src), 'the sound is made in the page (Web Audio), no sound files');
     ok(!/\u2014/.test(src) && !/\bTA\b/.test(src), 'no em dashes, no "TA"');
   }
 
@@ -136,8 +136,12 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     ok(offR && offR.w >= 44 && offR.h >= 44 && offR.w <= 52, `the Stations timer button is small and 44 px ${JSON.stringify(offR && [offR.w, offR.h])}`);
     await p.click('#stChip'); await p.clock.runFor(300);
     ok(await p.evaluate(() => !document.getElementById('stPanel').hidden && /15:00/.test(document.querySelector('#stPanel .st-time').textContent)), 'a tap opens the panel: 15:00');
+    const R0 = await p.evaluate(() => [...document.querySelectorAll('#stPanel .st-rot li')].map(x => x.innerText.replace(/\s+/g, ' ')));
+    await p.click('#stPanel [data-st-act=setup]'); await p.clock.runFor(300);
     const P0 = await p.evaluate(() => ({ mins: [...document.querySelectorAll('#stPanel [data-st-min]')].map(x => x.textContent + (x.getAttribute('aria-pressed') === 'true' ? '*' : '')).join(), groups: [...document.querySelectorAll('#stPanel [data-st-groups]')].map(x => x.textContent + (x.getAttribute('aria-pressed') === 'true' ? '*' : '')).join(), rot: [...document.querySelectorAll('#stPanel .st-rot li')].map(x => x.innerText.replace(/\s+/g, ' ')), text: document.getElementById('stPanel').innerText }));
-    ok(P0.mins === '15*,18,20' && P0.groups === '2,3*', 'minutes 15 / 18 / 20 (15), groups 2 / 3 (3) ' + P0.mins + ' ' + P0.groups);
+    ok(P0.mins === '1,3,5,10,15*,18,20,30,45' && P0.groups === '1,2,3*', 'Set up: minutes 1 to 45 (15), groups 1 / 2 / 3 (3) ' + P0.mins + ' ' + P0.groups);
+    await p.click('#stPanel [data-st-act=done]'); await p.clock.runFor(300);
+    P0.rot = R0; P0.text = await p.evaluate(() => document.getElementById('stPanel').innerText) + ' ' + P0.text;
     ok(P0.rot.length === 3 && /Group 1 Lesson/.test(P0.rot[0]) && /Group 2 Independent practice/.test(P0.rot[1]) && /Group 3 Small group instruction/.test(P0.rot[2]), 'round 1: which group goes where ' + JSON.stringify(P0.rot));
     ok(/instructional assistant/.test(P0.text) && !/\u2014|\bTA\b|\btest\b/i.test(P0.text), 'panel wording: instructional assistant, no em dashes, "TA" or "test"');
     const small = await p.evaluate(() => [...document.querySelectorAll('#stPanel button, #stChip')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 40 || r.width < 40); }).map(e => e.textContent.trim() || e.getAttribute('aria-label')));
@@ -174,10 +178,85 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     await p.click('#stPanel [data-st-act=start]'); await p.clock.runFor(15 * 60000 + 500);
     ok(await p.evaluate(() => document.getElementById('stChip').dataset.st === 'done' && /Rotation done/.test(document.getElementById('stChip').textContent) && document.querySelector('#stPanel [data-st-act=start]').disabled), 'after round 3: "Rotation done"');
     // 2 groups: about 22 minutes
+    await p.click('#stPanel [data-st-act=setup]'); await p.clock.runFor(300);
     await p.click('#stPanel [data-st-groups="2"]'); await p.clock.runFor(300);
-    const two = await p.evaluate(() => ({ t: document.querySelector('#stPanel .st-time').textContent, mins: [...document.querySelectorAll('#stPanel [data-st-min]')].map(x => x.textContent + (x.getAttribute('aria-pressed') === 'true' ? '*' : '')).join(), rot: [...document.querySelectorAll('#stPanel .st-rot li')].length }));
+    const mins2 = await p.evaluate(() => [...document.querySelectorAll('#stPanel [data-st-min]')].map(x => x.textContent + (x.getAttribute('aria-pressed') === 'true' ? '*' : '')).join());
+    await p.click('#stPanel [data-st-act=done]'); await p.clock.runFor(300);
+    const two = await p.evaluate(mins => ({ t: document.querySelector('#stPanel .st-time').textContent, mins, rot: [...document.querySelectorAll('#stPanel .st-rot li')].length }), mins2);
     ok(two.t === '22:00' && /22\*/.test(two.mins) && two.rot === 2, '2 groups: 22 minutes, 2 rows ' + JSON.stringify(two));
     ok(await p.evaluate(() => JSON.parse(localStorage.getItem('awsaj_stations')).groups === 2), 'the settings are the Stations page\'s (awsaj_stations)');
+    await ctx.close();
+  }
+
+
+  // ---------- Tim, 11 Dec: names kept, Repeat, the bell and the ding, section timers, 1 group
+  {
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } });
+    const p = await newPage(ctx, errs);
+    // count the sounds: a stand-in AudioContext that notes each tone's pitch
+    await p.addInitScript(() => {
+      window.__tones = [];
+      class FakeAC { constructor() { this.currentTime = 0; this.state = 'running'; this.destination = {}; }
+        resume() { } createGain() { return { gain: { setValueAtTime() { }, exponentialRampToValueAtTime() { } }, connect() { } }; }
+        createOscillator() { const o = { frequency: {}, connect() { }, start() { window.__tones.push(o.frequency.value); }, stop() { } }; return o; } }
+      window.AudioContext = FakeAC;
+    });
+    await p.clock.install({ time: new Date('2026-12-09T08:00:00') });
+    await p.goto(`${LESSON}?layout=aplus&bar=simple#slide=3`);
+    ok(await fakeWait(p, () => !!(window.AwsajPlayer && document.getElementById('stChip') && document.getElementById('stChip').isConnected), 60000), 'new options: the player loads');
+    await fakeWait(p, () => document.getElementById('stChip').getClientRects().length > 0, 30000); await p.clock.runFor(1500);
+    await p.click('#stChip'); await p.clock.runFor(300);
+    await p.click('#stPanel [data-st-act=setup]'); await p.clock.runFor(300);
+    // names: type, Enter, kept
+    await p.fill('#stPanel [data-st-name="0"]', 'Stars'); await p.press('#stPanel [data-st-name="0"]', 'Enter');
+    await p.fill('#stPanel [data-st-name="2"]', 'Rainbows'); await p.press('#stPanel [data-st-name="2"]', 'Enter'); await p.clock.runFor(300);
+    ok(await p.evaluate(() => JSON.stringify(JSON.parse(localStorage.getItem('awsaj_stations')).names) === '["Stars","Group 2","Rainbows"]'), 'group names are kept on this device');
+    ok(await p.evaluate(() => (document.querySelector('#stPanel [data-st-sw=sound]') || {}).getAttribute('aria-checked') === 'true' && document.querySelector('#stPanel [data-st-sw=repeat]').getAttribute('aria-checked') === 'false'), 'Sound on and Repeat off by default');
+    await p.click('#stPanel [data-st-min="1"]'); await p.clock.runFor(200);
+    await p.click('#stPanel [data-st-sw=repeat]'); await p.clock.runFor(200);
+    await p.click('#stPanel [data-st-act=test]'); await p.clock.runFor(200);
+    ok(await p.evaluate(() => window.__tones.length >= 9), 'Hear the bell rings ' + await p.evaluate(() => window.__tones.length));
+    await p.click('#stPanel [data-st-act=done]'); await p.clock.runFor(300);
+    const rn = await p.evaluate(() => [...document.querySelectorAll('#stPanel .st-rot li b')].map(x => x.textContent));
+    ok(rn.join() === 'Stars,Group 2,Rainbows', 'the run face shows the names ' + rn.join());
+    await p.evaluate(() => { window.__tones = []; });
+    await p.click('#stPanel [data-st-act=start]'); await p.clock.runFor(60 * 1000 + 1500);
+    const r1 = await p.evaluate(() => ({ s: AwsajStationTimer.state(), chip: document.getElementById('stChip').className, n: window.__tones.length }));
+    ok(r1.s.run && r1.s.round === 1 && /flash/.test(r1.chip) && r1.n >= 9, 'Repeat: round 2 starts by itself, the chip flashes "Rotate!", the bell rings ' + JSON.stringify({ run: r1.s.run, round: r1.s.round, chip: r1.chip, n: r1.n }));
+    await p.clock.runFor(12000);
+    ok(await p.evaluate(() => !/flash/.test(document.getElementById('stChip').className)), 'the flash ends after 10 seconds');
+    await p.clock.runFor(2 * 60 * 1000);
+    ok(await p.evaluate(() => { const s = AwsajStationTimer.state(); return s.run && s.round === 0; }), 'Repeat: after the last round, round 1 again');
+    // reload: no bell for a round that ended before the page opened
+    await p.reload(); await fakeWait(p, () => !!(document.getElementById('stChip') && document.getElementById('stChip').isConnected), 60000); await p.clock.runFor(1500);
+    ok(await p.evaluate(() => window.__tones.length === 0), 'a reload does not ring for the past');
+    // section timers for 1 group, 5 minutes: Warm-up 1, I Do 2, We Do 1, You Do 1, Exit 0
+    await p.evaluate(() => { const T = AwsajStationTimer; T.setOpt('repeat', false); T.setOpt('groups', 1); T.setOpt('min', 5); T.setSecs({ on: true, who: [0], list: [['Warm-up', 1], ['I Do', 2], ['We Do', 1], ['You Do', 1], ['Exit', 0]] }); T.setVis('open'); });
+    await p.clock.runFor(300);
+    if (await p.evaluate(() => document.getElementById('stPanel').hidden)) { await p.click('#stChip'); await p.clock.runFor(300); }
+    const one = await p.evaluate(() => ({ h: document.querySelector('#stPanel .st-h b').textContent, rot: document.querySelectorAll('#stPanel .st-rot li').length, t: document.querySelector('#stPanel .st-time').textContent, bar: [...document.querySelectorAll('#stPanel .st-bar i')].length }));
+    ok(one.h === 'Timer' && one.rot === 0 && one.t === '5:00' && one.bar === 4, '1 group: "Timer", no rotation, 5:00, 4 sections (0 minutes skipped) ' + JSON.stringify(one));
+    await p.evaluate(() => { window.__tones = []; });
+    await p.click('#stPanel [data-st-act=start]'); await p.clock.runFor(30 * 1000);
+    ok(await p.evaluate(() => /Warm-up/.test(document.querySelector('#stPanel .st-sec').textContent) && /Warm-up/.test(document.getElementById('stChip').textContent)), 'section: Warm-up first (panel and chip)');
+    await p.clock.runFor(31 * 1000);
+    const sec2 = await p.evaluate(() => ({ t: document.querySelector('#stPanel .st-sec').textContent, now: (document.querySelector('#stPanel .st-bar i.now') || {}).textContent, n: window.__tones.length }));
+    ok(/I Do (2:00|1:5\d) left/.test(sec2.t) && sec2.now === 'I Do' && sec2.n === 2, 'after 1 minute: I Do, a soft ding (2 tones, not the bell) ' + JSON.stringify(sec2));
+    await p.clock.runFor(4 * 60 * 1000);
+    const end = await p.evaluate(() => ({ t: document.querySelector('#stPanel .st-time').textContent, st: document.getElementById('stChip').dataset.st }));
+    ok(end.t === 'Time is up' && end.st === 'done', '1 group: "Time is up" at 0 ' + JSON.stringify(end));
+    // sound off: nothing rings
+    await p.evaluate(() => { AwsajStationTimer.setOpt('sound', false); AwsajStationTimer.reset('open'); window.__tones = []; });
+    await p.clock.runFor(300); await p.click('#stPanel [data-st-act=start]'); await p.clock.runFor(5 * 60 * 1000 + 2000);
+    ok(await p.evaluate(() => window.__tones.length === 0), 'Sound off: no bell, no ding');
+    const small = await p.evaluate(() => [...document.querySelectorAll('#stPanel button')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 40 || r.width < 40); }).map(e => e.textContent.trim() || e.getAttribute('aria-label')));
+    ok(!small.length, 'touch targets 40 px or more (run face) ' + small.join(', '));
+    await p.click('#stPanel [data-st-act=setup]'); await p.clock.runFor(300);
+    await p.evaluate(() => AwsajStationTimer.setOpt('groups', 3)); await p.clock.runFor(300);
+    const small2 = await p.evaluate(() => [...document.querySelectorAll('#stPanel button')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 40 || r.width < 40); }).map(e => e.textContent.trim() || e.getAttribute('aria-label')));
+    ok(!small2.length, 'touch targets 40 px or more (Set up) ' + small2.join(', '));
+    const txt = await p.evaluate(() => document.getElementById('stPanel').innerText);
+    ok(!/—|\bTA\b/.test(txt), 'Set up wording: no em dashes or "TA"');
     await ctx.close();
   }
 
