@@ -108,7 +108,11 @@ def write_blocks(s, sc):
 
             def ell(m):
                 old = plain(m.group(2))
-                tip = '' if re.search(r'[“"]', old) or old.startswith('Students say:') else ' ' + html.escape(old, quote=False)   # a teacher tip with no frame stays
+                if old.startswith('Students say:'):   # written before: keep the teacher tip after the script
+                    t = old.rsplit('”', 1)[-1].strip() if '”' in old else ''
+                    tip = ' ' + html.escape(t, quote=False) if t else ''
+                else:
+                    tip = '' if re.search(r'[“"]', old) else ' ' + html.escape(old, quote=False)   # a teacher tip with no frame stays
                 return f'{m.group(1)}<p>Students say: “{q}”{tip}</p>'
             blk2 = re.sub(r'(<h4>ELL access</h4>)<p>(.*?)</p>', ell, blk, count=1, flags=re.S)
             blk2 = re.sub(r'(<h4>Students say</h4>)<p>(.*?)</p>', lambda m: f'{m.group(1)}<p>“{flat}”</p>', blk2, count=1, flags=re.S)
