@@ -1,0 +1,30 @@
+{
+ "slug": "g3-plot-coordinates",
+ "scripts": {
+  "560c37e1d6": "7 sixes is 5 sixes / and *2 more* sixes. | 5 × 6 = [30]. / 2 × 6 = [12]. / 7 × 6 = [42].",
+  "1443871724": "The *first* number is x: / how far across. | In (3, 5), x = [3].",
+  "37fecd57c1": "Not enough ones? / I *exchange* 1 ten / for 10 ones. | 13 − 7 = [6]. / 70 − 20 = [50]. / 83 − 27 = [56].",
+  "d6699f8481": "Halfway is 650. / 682 is past *halfway*. | 682 is closer to 700. / 682 rounds to [700].",
+  "fc51dae7d9": "The *x-axis* is the number line / across the bottom. | It is [across the bottom].",
+  "ddce8c5bfd": "*Across* first, then up. | 1 across, 2 up. / A is [(1, 2)].",
+  "9c7b79357b": "*Across* first, then up. | 3 across, 1 up. / B is [(3, 1)].",
+  "961a60d322": "The first number is *across*. / The second number is up. | To plot (3, 4), / I go across [3] / and up [4].",
+  "42e9fb48a0": "*Across* first, then up. / The cross goes / where the lines meet. | I go across [3] / and up [7]. / I label it A.",
+  "8d2ec7260f": "*Across* first, then up. / The order matters. | Tiny went [up] first. / The cross is (3, 4). / I write [No].",
+  "a940fb3bef": "Each point is / *2 across* and 2 down / from the last. | It is a [straight line]. / The next point is [(7, 2)].",
+  "0809047686": "*0 across*: on the y-axis. / 0 up: on the x-axis. | G is on the [y-axis]. / H is on the [x-axis].",
+  "f203df1c61": "The *y-coordinate* / stays the same. | y is [3] every time. / It is a [horizontal] line.",
+  "54e2c9b1d9": "x is how far *across*. | P is [(1, 4)]. / x = [1]. / [Omar] is right.",
+  "5fa04227c7": "The *order* matters. / Across first, then up. | (3, 4) and (4, 3) / are [different] points. / I write [No].",
+  "cc782e3320": "*Across* first, then up. | I go across [4] / and up [2].",
+  "2246e64125": "The *order* matters. | B: across [3], up [1]. / C: across [1], up [3].",
+  "deabc37e2a": "*Across* first, then up. / One point at a time. | D: across [4], up [4]. / E: across [2], up [3]. / F: across [6], up [5].",
+  "1d1c7020da": "*0 across*: on the y-axis. / 0 up: on the x-axis. | G is on the [y-axis]. / H is on the [x-axis]. / J: across [7], up [8].",
+  "a5ce348402": "Each point is / 1 across and *2 up* / from the last. | It is a [straight line].",
+  "668f4bd281": "*Across* first, then up. | Tiny went [up 4] first. / (4, 3) is across [4], / up [3].",
+  "b92c96c563": "On a *vertical* line, / x stays the same. | For example, / [(3, 1)] and [(3, 5)].",
+  "d855d09dac": "x is 2: I go / *across 2* each time. | For example, [(2, 1)], / [(2, 3)], [(2, 5)]. / It is a [vertical] line.",
+  "457398bef4": "*Across* first, then up. | I go across [5] / and up [2].",
+  "c0195cdf37": "*0 across*: on the y-axis. | Q is on the [y-axis] / at [3]."
+ }
+}

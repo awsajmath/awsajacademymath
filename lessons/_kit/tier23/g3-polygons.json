@@ -1,0 +1,29 @@
+{
+ "slug": "g3-polygons",
+ "lines": {
+  "fede4fc861": "Give the split: 8 is 5 and 3 is written. Student says 5 × 7 and 3 × 7, then adds.",
+  "20666fac6c": "Smaller: 10 minutes after 4:10 first. Then 20 minutes after.",
+  "7dc580b746": "Give the first step: 12 + 8 = 20 is written. Student adds 6.",
+  "54413c79bf": "Smaller: 3 + 9 = 12 first (exchange 10 ones for 1 ten). Then 63 + 29.",
+  "c5ac5164ab": "Smaller: count a triangle's sides first (3). Then the hexagon.",
+  "ba2206d062": "Partly done: all 4 sides are labeled (5, 2, 5, 2). Student adds.",
+  "b32f627e68": "Point: student points to each side of A, then B, and says equal or not.",
+  "367f11af5a": "Choice of 2: a square and a rectangle. Ask, which has all sides equal?",
+  "6cef58347e": "Fewer: check A, B and C only. Ask, closed? Straight sides?",
+  "1963b28553": "Prerequisite first: compare a square's angles, then the rhombus's angles.",
+  "07ec7f41f2": "Pattern first: 5 sides is a pentagon, 6 sides a hexagon. Then 8 sides, octagon.",
+  "4c56280da6": "Choice of 2: a square and the plus shape. Ask, which has all angles equal?",
+  "054023f76e": "Fewer: test A and B only. Ask, sides equal? Angles equal?",
+  "1c51717281": "Pattern first: count in 4s 6 times: 4, 8, 12, 16, 20, 24.",
+  "781d3a781e": "Choice of 2: pentagon or hexagon. Student counts the sides, then chooses.",
+  "07493f3d2b": "Point: student runs a finger along each side and stops at the curve.",
+  "31cb9d27d0": "Partly done: each side has a tick. Student counts the ticks and names the shape.",
+  "a960aabcfb": "Choice of 2: show only a) hexagon and b) octagon. Say 6 and 8 first.",
+  "7f3039d616": "Prerequisite first: compare a square and this rectangle. Ask, are all the sides equal?",
+  "1940e9e344": "Partly done: one square is drawn. Student draws a different shape with 4 sides.",
+  "61c2c5c299": "Partly done: one triangle is drawn. Student draws one more shape that does not have 4 sides.",
+  "adfde771b2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e7a0a81cd7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "bb521dc389": "Pattern first: count in 4s 8 times to 32. Then say 8 × 4 = 32."
+ }
+}

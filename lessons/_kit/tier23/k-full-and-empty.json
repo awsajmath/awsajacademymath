@@ -1,0 +1,30 @@
+{
+ "slug": "k-full-and-empty",
+ "lines": {
+  "b97d10a63b": "Smaller: 2 and 1 more first, then 4 and 1 more. Say the next number.",
+  "1d5f92c7e2": "Say it first: level means they balance. Then count the 4 cubes together.",
+  "e60015a99a": "Prerequisite first: 10 + 1 = 11, 10 + 2 = 12. Then 10 + 8.",
+  "42f582e7d9": "Act it out: student holds a book and a pencil, one in each hand, and says which hand goes down.",
+  "0b41d7a270": "Choice of 2: show only the cup and the bucket. Ask, which is bigger?",
+  "6418c73d7f": "Choice of 2: show only the full glass and an empty glass. Ask, which is full?",
+  "e15b6d7ea0": "Choice of 2: show only the empty glass and the full glass. Ask, which is empty?",
+  "a7fb91fdd7": "Prerequisite first: teach only full and empty. Add nearly and capacity when those are secure.",
+  "b234b3292c": "Say it first: a bath is big, a bottle is small. Then ask, which holds more water?",
+  "30bc90e1aa": "Choice of 2: full or empty? Point to the top of the glass first.",
+  "825ecdb1a9": "Choice of 2: full or nearly full? Point to the top, then to the water.",
+  "b87af5a5f9": "Pair it: a cup and a bath first. Then a cup and a jug. Ask, which holds more?",
+  "d18e104288": "Choice of 2: empty or nearly empty? Point to the bottom, then to the water.",
+  "dd6d20c33e": "Fewer: check glass A only. Ask, is it nearly full? Then glass B.",
+  "57f3043ceb": "Partly done: the top is marked. Student draws the water line a little below it.",
+  "018eeffbc7": "Say it first: a bucket is big, a spoon is small. Then ask, which holds more?",
+  "2254d6ce71": "Choice of 2: full or empty? Ask, is there water inside?",
+  "dcea0f7bc7": "Choice of 2: full or empty? Point to the top of the glass first.",
+  "d585011af2": "Choice of 2: full or nearly full? Point to the top, then to the water.",
+  "fa35bf2b89": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2f2732b000": "Choice of 2: show only A and B. Ask, which has a little water?",
+  "7a8e4daf09": "Say it first: look inside, not at the size. Then ask, which has water?",
+  "c04392bf54": "Partly done: the bottom is marked. Student draws a low line just above it.",
+  "5772c96276": "Fewer: check A and B only. Ask, which is right to the top? Then check C.",
+  "b1570cbb4b": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

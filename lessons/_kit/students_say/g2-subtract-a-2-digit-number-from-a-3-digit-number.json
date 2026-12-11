@@ -1,0 +1,29 @@
+{
+ "slug": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
+ "scripts": {
+  "44f9716fde": "6 is 4 and 2. / I take 4 / to *make 10*. | 14 − 4 = 10. / 10 − 2 = [8]. / 14 − 6 = [8].",
+  "02629981cf": "I start with / the *greatest* coin / and count on. | 50, 75, [85]. / There are [85] dirhams.",
+  "0a80cb02a1": "The *0* holds / the tens place. | 4 hundreds, 0 tens, / 7 ones = [407].",
+  "1e8ff30f6e": "*Tens* add to tens. / *Ones* add to ones. | 40 + 30 = [70]. / 5 + 2 = [7]. / 45 + 32 = [77].",
+  "ba4548a20c": "Subtract *tens* like ones. / 12 − 4 = 8. | 12 tens − 4 tens / = [8] tens.",
+  "1a6a286be2": "I count back in *10s*. / 1 ten less each time. | 150, 140, 130, / [120].",
+  "23b5c8458d": "2 − 5: not enough. / I *exchange* 1 ten / for 10 ones. | 12 − 5 = [7]. / 6 − 4 = [2]. / 372 − 145 = [227].",
+  "b00dc18a6b": "An *exchange* keeps / the value the same. / 1 ten is 10 ones. | I exchange 1 ten / for [10] ones.",
+  "c7aacfd6af": "1 − 6: not enough. / I *exchange* 1 ten / for 10 ones. | 11 − 6 = [5]. / 4 − 2 = [2]. / 351 − 26 = [325].",
+  "3d805fbb56": "There are *no tens*. / I exchange 1 hundred, / then 1 ten. | 11 − 7 = [4]. / 9 − 3 = [6]. / 201 − 37 = [164].",
+  "4033e6a73a": "3 − 7: not enough. / I *exchange* 1 ten / for 10 ones. | 13 − 7 = [6]. / 4 − 2 = [2]. / 253 − 27 = [226].",
+  "02101bd0b8": "*Ones under ones*, / tens under tens. / Tiny did not line up. | 526 − 31 = [495]. / Tiny is wrong. / I circle [No].",
+  "693159a4ea": "I *exchange* two times: / for the ones, / then for the tens. | 11 − 2 = [9]. / 12 − 4 = [8]. / 531 − 42 = [489] is [true].",
+  "51043ee0f6": "There are no tens / and *no ones*. / I exchange 1 hundred, then 1 ten. | 10 − 6 = [4]. / 9 − 2 = [7]. / 400 − 26 = [374].",
+  "326b2f30f7": "2 − 8: not enough tens. / I *exchange* 1 hundred / for 10 tens. | 6 − 2 = [4]. / 12 − 8 = [4]. / 426 − 82 = [344].",
+  "2cf6ef25ce": "*Cut off* means subtract. / I exchange 1 hundred / for 10 tens. | 212 − 42 = [170]. / The rope is [170] cm.",
+  "d2b8468f59": "7 − 9: not enough. / I *exchange*, / not 9 − 7. | 17 − 9 = [8]. / 357 − 29 = [328]. / Fatima did [9 − 7].",
+  "d4e6e13fbf": "3 − 8: not enough. / I *exchange* 1 ten / for 10 ones. | 13 − 8 = [5]. / 463 − 38 = [425].",
+  "125f4aba10": "5 − 8: not enough. / I *exchange* 1 ten / for 10 ones. | 5 tens and [15] ones. / 15 − 8 = [7]. / 265 − 38 = [227].",
+  "5c09b6ea5e": "*How many more* / means I subtract. / 0 − 2: I exchange. | 10 − 2 = [8]. / 180 − 72 = [108]. / Layla has [108] more.",
+  "9b662e3a2c": "There are no tens / and *no ones*. / I exchange 1 hundred, then 1 ten. | 10 − 7 = [3]. / 9 − 4 = [5]. / 300 − 47 = [253] chairs.",
+  "b56149234f": "605 has *no tens*. / I exchange 1 hundred, / then 1 ten. | 15 − 8 = [7]. / 9 − 4 = [5]. / 605 − 48 = [557].",
+  "e227017fcc": "I think about / the *exchanges*. / 15 − 9 = 6. | 455 − 79 = [376]. / The digits are [5] and [9].",
+  "5d04a7b111": "302 has *no tens*. / I exchange 1 hundred, / then 1 ten. | 12 − 5 = [7]. / 9 − 4 = [5]. / 302 − 45 = [257]."
+ }
+}

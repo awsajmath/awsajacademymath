@@ -1,0 +1,22 @@
+{
+ "slug": "pk-explore-grouping",
+ "scripts": {
+  "71b6994670": "I touch each / dot *once*. | 1, 2, 3, 4. / [4] dots.",
+  "a2f913ac23": "The *same*: / every shape is there. | The house / on the [right]. / It has the window.",
+  "cdbe126ffd": "The *next* number / is 1 more. | 20, 21, [22], / 23, 24.",
+  "546643bb69": "A *double* has / the same on both sides. | [2 and 2]. / The middle domino.",
+  "e84ce17dfa": "*Equal* means / the same in each. | 3 and 3. / Equal: [yes].",
+  "6564d7f0dc": "I touch each / sheep *once*. | 1, 2, 3, 4, / 5, 6, 7, 8. / [8] sheep.",
+  "28ee23c013": "*2 in each* field. / I count the fields. | [4] groups of 2. / [8] sheep in all.",
+  "47328cbdc0": "*Equal* groups / have the same number. | 3 and 1. / They are [not equal].",
+  "5b24c241ee": "*4 in each* field. / I count the fields. | [2] groups of 4. / 8 cows in all.",
+  "f19801a223": "*3 in each* group. / 1 is *left over*. | [3] groups of 3. / [1] left over.",
+  "b2598c19d6": "*3 on each* plate. / I count the plates. | [2] plates. / 2 groups of 3.",
+  "10f89f0ac2": "*Smaller* groups / make *more* groups. | Groups of 2: [3] groups. / Groups of 3: [2] groups.",
+  "7a58494177": "Each loop / is *one group*. | 1, 2, 3 loops. / [3] groups of 2.",
+  "a62c8e0b06": "*Equal* groups / have the same in each. | 2, 2, 2. / The [top] fields.",
+  "f3bd6c921b": "*2 in each* field. / I count the fields. | [3] groups of 2. / 6 sheep in all.",
+  "da01f10b7e": "*2 in each* loop. | [3] groups of 2. / 6 balls in all.",
+  "157b0b45b1": "*3 in each* loop. / 1 is *left over*. | [2] groups of 3. / [1] left over."
+ }
+}

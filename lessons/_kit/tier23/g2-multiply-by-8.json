@@ -1,0 +1,30 @@
+{
+ "slug": "g2-multiply-by-8",
+ "lines": {
+  "fe6dcfdefb": "Smaller: 2 groups of 5 first (10). Then 4 groups.",
+  "7ae2a2a48f": "Pattern first: say 3 tens, 4 tens, 5 tens. Then the next 2 tens.",
+  "027e330821": "Smaller: double 3 first (6). Then double 6.",
+  "a412d2939f": "Give the first step: 40 + 30 = 70 is written. Student adds the ones, then 70 + 12.",
+  "f6beb7cfb1": "Smaller: double 2 first (4). Then double 4.",
+  "2325cc0894": "Smaller: 2 × 4 first (4, 8). Then one more 4.",
+  "9d80805ab5": "Smaller: 3 × 2 first (2, 4, 6). Then 2 more 2s.",
+  "a9ec6240f7": "Prerequisite first: 3 × 4 = 12. Then double 12 is 24.",
+  "7c9221639f": "Smaller: 2 bags of 8 first (16). Then 4 bags.",
+  "c5ca86d675": "Give the first step: 4 × 8 = 32 is written. Student adds one more 8.",
+  "4d901447ba": "Give the first step: 3 × 4 = 12 is written. Student doubles 12.",
+  "52f74c0c86": "Prerequisite first: double 8 is 16. Then 2 × 8.",
+  "a60e9d082f": "Give the first step: 6 × 4 = 24 is written. Student doubles 24.",
+  "e559d7c676": "Give the first step: 6 × 4 = 24 is written. Student doubles it, then circles yes or no.",
+  "a0aded9566": "Give the first step: Ron has 6 packets is written. Student does 6 × 8.",
+  "b90d2876d1": "Prerequisite first: 8 + 8 = 16. Then 2 × 8.",
+  "55f9ba1a63": "Give the first step: 2 × 8 = 16 is written. Student adds one more 8.",
+  "2fd0cbf499": "Give the first step: 4 × 4 = 16 is written. Student doubles 16.",
+  "6a34cb267a": "Fewer: do 2 × 8 = 16 only first. Then 6 × 8 = 42, with 6 × 4 = 24 given.",
+  "ef790641d3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4fa2c2f8bc": "Give the first step: 5 × 4 = 20 is written. Student doubles 20.",
+  "61af020038": "Smaller: 2 spiders first (16 legs). Then add one more 8.",
+  "09548f1cd7": "Choice of 2: show only a) 7 + 8 and b) 8 × 7. Turn an array round first.",
+  "3236f81809": "Give the first step: 3 × 8 = 24 is written. Student does 24 − 5.",
+  "de38b0ce68": "Prerequisite first: double 30 is 60, double 6 is 12. Then 60 + 12 = 72."
+ }
+}

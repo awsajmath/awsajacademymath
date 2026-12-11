@@ -1,0 +1,33 @@
+{
+ "slug": "g3-represent-numbers-to-1000",
+ "lines": {
+  "b86129fb51": "Give the first step: ones 8 + 5 = 13, with 1 ten exchanged, is written. Student adds the tens.",
+  "4a47072d04": "Pattern first: count in 5s from 0 to 20 together. Then 35, 40, 45.",
+  "5e9757d37c": "Choice of 2: 6:30 or 7:30. Look at the short hand first: it is past 6.",
+  "52244fc3e8": "Give the fact: 1 kg = 1,000 g is written. Student compares 800 and 1,000.",
+  "647e73bded": "Prerequisite first: count 10 rods in tens: 10, 20 ... 100. Then ask, what is a flat worth?",
+  "f9a33f5572": "Smaller: 2 hundreds first (100, 200). Then 4 hundreds.",
+  "5f5cea95dc": "Smaller: 1 ten and 2 ones first: 10, 11, 12. Then 3 tens and 5 ones.",
+  "8ec4f89758": "Say it first: point to each column and say hundreds, tens, ones. Then read 1 number together.",
+  "c1aeeacd96": "Smaller: 1 jar of 100 and 2 jars of 10 first: 120. Then this one.",
+  "65c796fc1c": "Smaller: 1 flat, 2 rods, 3 cubes first: 123. Then 258.",
+  "e2b36172e1": "Pair it: 214 first, then take away the ten. Ask, what goes in the tens place?",
+  "674afe1d9b": "Give the first step: the 4 is written in the hundreds place. Student writes the tens and ones.",
+  "ce1fb55dde": "Partly done: the flats are already sorted. Student sorts the rods and cubes, then counts.",
+  "ab252e9824": "Pair it: 651 first, then take away the 1. Ask, what goes in the ones place?",
+  "d9d1dc2643": "Smaller: 1 hundred, 1 ten, 1 one first: 111. Then this one.",
+  "01786e874c": "Say it first: 340 is 3 hundreds, 4 tens, 0 ones. Then draw the hundreds only, then the tens.",
+  "2ee04edca6": "Smaller: 1 jar of 100 and 4 jars of 10 first: 140. Then 243.",
+  "843cd4fca8": "Smaller: count the jars of 10 first: 50. Then add the 100, then the ones.",
+  "b8ba30ca75": "Smaller: 3 jars of 100 first: 300. Then add 2 tens, then 7 ones.",
+  "9c4bccf7cc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ea7adc4519": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8637d9a04d": "Smaller: 2 flats and 3 rods first: 230. Then add 6 cubes.",
+  "af5ad0459b": "Smaller: 4 hundreds and 1 ten first: 410. Then add 7 ones.",
+  "7915ae54f5": "Pair it: 311 first, then take away the cube. Ask, what goes in the ones place?",
+  "0b6e3edd4f": "Partly done: the counters are sorted into columns. Student counts each column and writes the 0.",
+  "42b3bb764e": "Smaller: draw 106 first (1 hundred, 0 tens, 6 ones). Then 606.",
+  "38c11a90e2": "Choice of 2: Amir (406) or Noor (460). Count the 1 counters: are they tens or ones?",
+  "c7624a1796": "Fewer: compare the hundreds only: 4 needed, 2 there. Then tens, then ones."
+ }
+}

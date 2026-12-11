@@ -1,0 +1,30 @@
+{
+ "slug": "g4-read-and-interpret-timetables",
+ "lines": {
+  "cc07ae1fb5": "Give the fact: 5 × 6 = 30 is written. Student adds 2 × 6.",
+  "cbd317f897": "Prerequisite first: 9 + 9 = 18. Then 18 + 18 = 36.",
+  "a97c4dd897": "Choice of 2: acute or obtuse. Ask, is 45 less than 90?",
+  "eb53d067eb": "Pattern first: 13:00 is 1 p.m., 14:00 is 2 p.m. Then 15:40.",
+  "c9fcb77a69": "Choice of 2: 60 or 100. Student points to the clock face.",
+  "e9e45fff6a": "Smaller: 8:15 to 8:30 first (15 minutes). Then on to 8:50.",
+  "2a53c7b6fe": "Point: student puts a finger on 09:40 and slides across.",
+  "b903c6d662": "Point: student puts a finger on 12:30 and slides down to Pool.",
+  "5a41ab6954": "Point: student puts a finger on 12:30 and slides down to Pool.",
+  "3688cd1c11": "Fewer: find the next bus only. Choice of 2: 13:20 or 14:20.",
+  "ac6e4ee529": "Give the first step: 14:37 to 15:00 is 23 minutes is written. Student adds 35.",
+  "78a0aa3d78": "Point: student puts a finger on Souq Road, slides across and finds the dash.",
+  "c9d4b4420e": "Point: student puts a finger on 10:01 and slides down to Museum.",
+  "2661d75fba": "Give the first step: 08:10 to 09:10 is 1 hour is written. Student counts 09:10 to 09:16.",
+  "006743165c": "Fewer: find the 08:30 trip only (1 hour 19 minutes). Then the 09:30.",
+  "a993dc665a": "Point: student puts a finger on 07:00 and slides down to School.",
+  "cc950a6906": "Point: student puts a finger on 06:40 and slides down to Market.",
+  "f97f6a1302": "Smaller: 07:20 to 07:50 first (30 minutes). Then 5 more.",
+  "be0ea58589": "Choice of 2: the 07:12 bus (School 07:35) or the 07:32 (School 07:55). Ask, which is before 07:40?",
+  "d0e010b7a6": "Give the first step: 09:10 to 10:10 is 1 hour is written. Student counts to 10:31.",
+  "f997248f72": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a4f23337e1": "Smaller: 10:22 to 10:50 first (28 minutes). Then 3 more.",
+  "c8ad731f4a": "Fewer: check the first sentence only. Find the 08:30 column at the Museum.",
+  "0181c0f1c6": "Point: student points to the dashes in the 08:30 column and counts them.",
+  "28475cd3a9": "Give the first step: 12:15 to 14:15 is 2 hours is written. Student counts to 14:31."
+ }
+}

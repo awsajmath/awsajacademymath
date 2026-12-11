@@ -1,0 +1,30 @@
+{
+ "slug": "g4-factors",
+ "scripts": {
+  "1e54da64bb": "9 × 6 is / 1 *group of 6* less / than 10 × 6. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "cbebfc13fc": "× 10: each digit / moves *1 place left*. / A 0 holds the ones. | 47 × 10 = [470].",
+  "eb290f50ef": "I *exchange* when a column / does not have enough. | 16 − 8 = [8]. / 12 − 5 = [7]. / 736 − 258 = [478].",
+  "9ede4c9751": "I add the *greatest* coin / first, then count on. | 0.50 + 0.25 = [0.75]. / 0.75 + 0.20 = [0.95]. / The total is QR [0.95].",
+  "5394e442ec": "9 × 3 means / 9 equal *groups* of 3. | 9 × 3 = [27].",
+  "44822a3110": "A *factor pair* / multiplies to make / the number. | 2 × 7 = [14]. / I circle [2 × 7].",
+  "6c23a3edaf": "A *remainder* is / what is left over. | 4 × 4 = 16. / 18 ÷ 4 = [4] r [2]. / [Yes], it has a remainder.",
+  "9e1780ba89": "A *factor* divides / a number exactly. / Factors come in pairs. | 2 × 4 = 8, / so [2] and [4] / are a factor pair of 8.",
+  "5acb19f2e8": "*Equal rows* / show factor pairs. | 1 × 21 and 3 × 7. / The factors are [1], [3], / [7] and [21].",
+  "2170e7abe1": "I start at 1 / and *work up*. / I stop when pairs repeat. | [1] × [28], [2] × [14], / [4] × [7].",
+  "c2b926b8f0": "6 × 6 = 36, / so 6 is the *middle* factor. / I write it once. | [1], [2], [3], [4], [6], / [9], [12], [18], [36].",
+  "e5d897a94f": "I start at 1 / and *work up*. | [1] × [22], [2] × [11]. / The factors are [1], [2], / [11] and [22].",
+  "412532d57e": "A *factor* divides / with no remainder. | 6 × [7] = 42. / [Yes], 6 is a factor of 42.",
+  "7696671558": "45 is odd, / so *2 is not* a factor. | 3 × 15 and 5 × 9. / The factors are [1], [3], [5], / [9], [15] and [45].",
+  "2486c72088": "*Factors* divide 9. / *Multiples* are in / the 9 times table. | 18, 27 and 36 / are [multiples]. / The factors are [1], [3] and [9].",
+  "517bfec6f8": "3 rows of 5. / The *array* shows / a factor pair. | 3 × 5 = [15]. / [3] and [5] are factors of 15.",
+  "271dda2364": "I start at 1 / and *work up*. | [1] × [26], [2] × [13]. / The factors are [1], [2], / [13] and [26].",
+  "7e2e428ead": "A *factor* divides / with no remainder. | 1 × 35 and 5 × 7. / I circle [1], [5], / [7] and [35].",
+  "8af742156b": "I start at 1 / and *work up*. | [2] × [25], [5] × [10]. / The factors are [1], [2], [5], / [10], [25] and [50].",
+  "bf801b3afd": "It has only / *2 factors*: / 1 and itself. | [31] = 1 × 31. / [37] = 1 × 37.",
+  "fd1be61977": "I start at 1 / and *work up*. | [1], [2], [3], [6], / [9], [18], [27], [54].",
+  "ece87cbdbc": "1 and the number / are *always* factors. | 1 × 17 = [17]. / Tiny is [not] right. / 17 has [2] factors.",
+  "9e51e62545": "A *factor* divides / with no remainder. | 7 × [8] = 56. / [Yes], 7 is a factor of 56.",
+  "286eea23db": "A *factor* divides / with no remainder. | 3 × 9 = 27: [true]. / 32 ÷ 5 has a remainder: [false]. / 8 × 6 = 48: [true].",
+  "1f405e77a2": "2, 3 and 7 / are all *factors*, / so I multiply them. | 2 × 3 × 7 = [42]. / 42 × 2 = [84]. / The number is [42] or [84]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-convert-between-analogue-and-digital-times",
+ "scripts": {
+  "ed74fd5840": "8 × 6 means / 8 *equal groups* of 6. | 8 × 6 = [48].",
+  "b0566a5779": "1 week is *7 days*. | 7 + 7 = [14]. / 2 weeks is [14] days.",
+  "cab89bddb2": "Ones under ones. / Add ones, then tens, / then *hundreds*. | 250 + 125 = [375] dh.",
+  "2bebbbbbfa": "No tens, so I / *exchange* 1 hundred, / then 1 ten. | Ones [8], tens [5], hundreds [3]. / So 706 − 348 = [358].",
+  "fd14930118": "The *hour hand* is past 2. / I count the minutes in 5s. | The time is [2:25].",
+  "4602aa9e09": "*p.m.* means / after 12 noon. | Lunch is after noon, / so [p.m.]",
+  "b1ac4ebad9": "Each number is / *5 minutes*. | 5, 10, [15]. / The 3 is [15] minutes past.",
+  "7ae12b3166": "2 clocks show / the *same time*. / a.m. before noon, p.m. after. | 10 minutes past 5 / is [5:10].",
+  "cb79278513": "I read the *hour hand*, / then count minutes in 5s. / Morning is a.m. | 10 minutes past 6 / is [6:10 a.m.]",
+  "ee3c51eda3": "The hour hand / is *before 8*, / so the hour is 7. | 5 to 8 is / [55] minutes past 7. / It is [7:55 p.m.]",
+  "4b46c9a667": "*Jump to* 2:00 first, / then the rest. | 1:40 to 2:00 is [20]. / 35 − 20 = [15]. / It ends at [2:15 p.m.]",
+  "508c733b23": "Night before *midnight* / is p.m. | 40 minutes past 11 / is [11:40 p.m.]",
+  "577edc260f": "The 3 on the clock / means *15 minutes*. | The time is [5:15], / not 5:03. / Tiny is [false].",
+  "b411edc4ef": "40 minutes: / the long hand is *on 8*. | Long hand on [8]. / Short hand between [10] and [11].",
+  "9498760cb0": "*Jump to* 10:00 first, / then the rest. | 9:40 to 10:00 is [20]. / 70 − 20 = [50]. / It ends at [10:50 a.m.]",
+  "0793620f01": "I read the *hour hand*, / then count minutes in 5s. | 20 minutes past 3 / is [3:20].",
+  "4d4eedc0ee": "The hour hand / is *before 9*, / so the hour is 8. | 45 minutes past 8 / is [8:45 a.m.]",
+  "0e90b04416": "30 minutes: / the long hand is *on 6*. | Long hand on [6]. / Short hand [halfway] / between 4 and 5.",
+  "4f44dc9aab": "20 to 3 / is *before 3*. / 60 − 20 = 40. | 40 minutes past 2 / is [2:40]. / I circle [b].",
+  "a96cf5b9d5": "*Quarter past* / is 15 minutes. / Evening is p.m. | Quarter past 9 / is [9:15 p.m.]",
+  "74f3cb9a17": "*Jump to* 3:00 first, / then the rest. | 2:50 to 3:00 is [10]. / 25 − 10 = [15]. / It arrives at [3:15 p.m.]",
+  "10a7346b81": "The 3 means *15 minutes*. / Evening is p.m. | It is [5:15 p.m.]",
+  "6f53350b42": "Just after *midnight* / is a.m. | 5 minutes past 12 / is [12:05 a.m.]",
+  "4bb9d2c385": "The hour hand goes around / *2 times* a day. | 7:00 happens [2] times. / a.m. is the [morning] one.",
+  "32c50bc2ee": "5 to 8 / is *before 8*. | 5 to 8 is [7:55], / not 8:05."
+ }
+}

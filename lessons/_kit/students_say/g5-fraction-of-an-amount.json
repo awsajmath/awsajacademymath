@@ -1,0 +1,31 @@
+{
+ "slug": "g5-fraction-of-an-amount",
+ "scripts": {
+  "14a24de6c7": "*Divide undoes multiply*. / 8 times what is 56? | 8 × 7 = 56. / So 56 ÷ 8 = [7].",
+  "986058a1ac": "1 kg is *1,000 g*. / 3 kg is 3 groups / of 1,000 g. | 3 × 1,000 = [3,000]. / 3 kg = [3,000] g.",
+  "9d00a75f7d": "*4 fourths* make 1 whole. / 8 fourths make 2 wholes. | 11 fourths is / [2] wholes and [3] fourths. / 11 fourths = [2 and 3 fourths].",
+  "bf31309328": "*4 fourths* make 1 whole. / 8 fourths make 2 wholes. | 11 fourths is / [2] wholes and [3] fourths. / 11 fourths = [2 and 3 fourths].",
+  "2f21ac6179": "1 hour is *60 minutes*. / I count on to 3:00 first. | 2:45 to 3:00 / is [15] minutes. / 15 + 30 = [45] minutes.",
+  "46ece53fb1": "2,100 is 21 *hundreds*. / 21 ÷ 7 = 3. | 21 hundreds ÷ 7 / = [3] hundreds. / 2,100 ÷ 7 = [300].",
+  "ef6a43b425": "1 third is 1 of / *3 equal parts*. / I divide by 3. | 12 ÷ 3 = [4]. / 1 third of 12 is [4].",
+  "3b71ef6aec": "The *denominator* is / the number of equal parts. / It is the bottom number. | In 5 sixths, / the denominator is [6].",
+  "225e09e1d4": "Divide by the *denominator* / to find one part. / Multiply by the *numerator*. | 30 ÷ 6 = [5]. / 1 part is [5].",
+  "ab9ae49ef8": "6 *equal parts*. / I divide by 6. | 30 ÷ 6 = [5]. / 1 sixth of 30 is [5].",
+  "dee542f4b6": "1 part: 30 ÷ 6 = 5. / I need *5 parts*. | 5 × 5 = [25]. / 5 sixths of 30 is [25].",
+  "9fb0a4c773": "1 part is 176 ÷ 8. / I need *3 parts*. | 176 ÷ 8 = [22]. / 22 × 3 = [66]. / 3 eighths is QR [66].",
+  "b7298d8bb4": "1 part is 36 ÷ 3. / I need *2 parts*. | 36 ÷ 3 = [12]. / 12 × 2 = [24]. / 2 thirds of 36 is [24].",
+  "ed860a7886": "1 part is 300 ÷ 5. / I need *4 parts*. | 300 ÷ 5 = [60]. / 60 × 4 = [240]. / 4 fifths of 300 is [240].",
+  "7dae814081": "1 part is 490 ÷ 10. / I need *7 parts*. | 490 ÷ 10 = [49]. / 49 × 7 = [343]. / 7 tenths is [343] g.",
+  "301b31d70c": "The second fraction / is of what is *left*. | 1 half of 120 = [60]. / 1 fourth of 60 = [15]. / 60 − 15 = QR [45].",
+  "9534bc648a": "4 *equal parts*. / I divide by 4. | 28 ÷ 4 = [7]. / 1 fourth of 28 is [7].",
+  "1cd1db58e8": "1 part is 96 ÷ 8. / I need *5 parts*. | 96 ÷ 8 = [12]. / 12 × 5 = [60]. / 5 eighths of 96 is [60].",
+  "9e40923bc4": "Find the girls, / then the boys, / then *half* of the boys. | 4 ninths of 540 = [240] girls. / 540 − 240 = [300] boys. / 1 half of 300 = [150].",
+  "8b829a9a80": "1 part: 200 ÷ 5 = 40. / I need *3 parts*. | 40 × 3 = [120]. / 3 fifths of 200 is [120].",
+  "9ed07a5b9e": "1 part is 240 ÷ 6. / I need *5 parts*. | 240 ÷ 6 = [40]. / 40 × 5 = [200]. / 5 sixths is [200] m.",
+  "9abea82f93": "1 part: 28 ÷ 4 = 7. / I need *3 parts*. | 3 × 7 = [21]. / 3 fourths of 28 is [21].",
+  "80fbe451aa": "1 part is 45 ÷ 5. / I need *2 parts*. | 45 ÷ 5 = [9]. / 9 × 2 = [18]. / 2 fifths of 45 is [18].",
+  "cd18d97d3a": "*Divide first*, / then multiply. | 63 ÷ 7 = [9]. / 9 × 3 = [27]. / I circle [a].",
+  "00a1b363aa": "I work *backwards*. / 1 part is 960 ÷ 12. | 960 ÷ 12 = [80]. / 560 ÷ 80 = [7]. / The numerator is [7].",
+  "82c358aa82": "I find 1 part, / then the *parts I need*. | 2 thirds of 18 = 12: [true]. / 3 fourths of 20 = [15]. / 16 is [false]."
+ }
+}

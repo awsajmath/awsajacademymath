@@ -1,0 +1,30 @@
+{
+ "slug": "g3-understand-improper-fractions",
+ "lines": {
+  "c1dcacbf92": "Smaller: 7 + 6 = 13 first. Then 57 + 26.",
+  "0e8683d3d7": "Prerequisite first: count 10 dirham coins in 10s to 100. Say 100 dirhams make QR 1.",
+  "e9b9e75e40": "Choice of 2: show 1 sixth and 5 sixths on the same strip. Ask, which has more parts?",
+  "26f26c6846": "Smaller: 2 rows of 4 first, 2 × 4 = 8. Then 3 rows of 4.",
+  "c6542d8522": "Smaller: count the halves in 1 whole first (2). Then the thirds.",
+  "f31251ce76": "Smaller: 2 halves is 1 whole first. Then 4 fourths.",
+  "613ad94153": "Pattern first: count 1, 2, 3, 4. Then say each with fourths.",
+  "1450c6a211": "Smaller: count the thirds in 1 whole (3), then 2 wholes (6). Then 3 wholes.",
+  "80e705f589": "Smaller: count the fourths in 1 whole (4), then 2 wholes (8). Then 3 wholes.",
+  "94b6f4fa80": "Fewer: compare 2 rows only, 9 thirds and 15 fifths. Ask, how many wholes in each?",
+  "8bdfe20581": "Give the first step: 4 fourths is 1 whole is marked. Student counts 1 more fourth.",
+  "b03beb6e99": "Smaller: count the thirds in 2 wholes first (6). Then 4 wholes.",
+  "045d794ba9": "Fewer: do the halves picture only. Count the parts in 1 bar first.",
+  "3b6a0b6784": "Prerequisite first: find 6 sixths, 1 whole. Ask, where is 2 wholes? Then find 7 sixths.",
+  "e71f64007b": "Choice of 2: show 4 sevenths and 7 fourths. Ask, which numerator is greater? Then check the rest.",
+  "fe79d84568": "Fewer: do 4 fourths only. Then 8 fourths.",
+  "c3da6f0715": "Fewer: shade 5 thirds only. Shade 3 thirds first, then 2 more.",
+  "919dbbade8": "Fewer: count the full bars only and say 3 wholes. Then count all the thirds.",
+  "6dc90fc32b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7903a36e02": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9611335377": "Fewer: do 12 halves only. Count in 2s to 12 and count the groups.",
+  "de99bcc62b": "Fewer: do the thirds picture only. Count the parts in 1 bar first.",
+  "3a871c60fc": "Pattern first: count 1 third, 2 thirds, 3 thirds aloud. Then keep going past 1.",
+  "ae428206c4": "Fewer: do 15 thirds only. Count in 3s to 15 and count the groups.",
+  "e0ff1f604d": "Give the fact: 1 = 6 sixths and 3 = 18 sixths are written. Student checks each numerator."
+ }
+}

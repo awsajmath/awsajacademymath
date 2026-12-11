@@ -1,0 +1,30 @@
+{
+ "slug": "g4-read-and-interpret-tables",
+ "scripts": {
+  "ef86d1f320": "8 × 7 is 5 sevens / and *3 more* sevens. | 35 + 21 = [56]. / 8 × 7 = [56].",
+  "61ea0a6b50": "*Perimeter* is all the way around. / Sides 6, 4, 6, 4. | 6 + 4 = 10. / 10 + 10 = [20]. / The perimeter is [20] cm.",
+  "316c005ceb": "More than 90° / and less than 180° / is *obtuse*. | 120° is [obtuse].",
+  "81fe51f503": "I *exchange* 1 hundred / for 10 tens, / then 1 ten for 10 ones. | 14 − 5 = 9. / 604 − 275 = [329].",
+  "d30f470ee8": "I find the *row*, / then read across. | [12] children / chose banana.",
+  "1dca1ee9fd": "Not enough ones? / I *exchange* 1 ten / for 10 ones. | 12 − 4 = 8. / 32 − 14 = [18].",
+  "560b2cce68": "Ones first. / I *exchange* 10 ones / for 1 ten. | 5 + 7 = 12. / 45 + 27 = [72].",
+  "cbf0b34095": "A *row* goes across. / A *column* goes down. / Each cell has one meaning. | I find the Friday row. / On Friday there were [62].",
+  "53de99ebcd": "The *row* and the *column* / meet at one cell. | On Thursday / there were [37] people.",
+  "490ce4729b": "Total take away / the part I know / gives the *missing part*. | 103 − 41 = [62]. / There were [62] people.",
+  "a945ed3d2b": "I find Running / in *both tables*. / Grade 4: 11. Grade 2: 3. | 11 − 3 = [8]. / [8] more children.",
+  "39bdea9281": "I *add* each sport / across both grades. | Swimming: 32 + 14 = [46]. / [Swimming] is the most.",
+  "5b526d37bc": "I add every number / in the *Grade 2 column*. | 5 + 3 = 8. / 32 + 18 = 50. / 8 + 50 = [58] children.",
+  "d5073e4f58": "The unit is *seconds*. / Less time is faster. | Tiny is [False]. / [Rami] wins / with 8 seconds.",
+  "13c70d03e6": "Total take away / the part I know / gives the *missing part*. | Sunday to Wednesday is 94. / 145 − 94 = [51]. / [51] lunches on Thursday.",
+  "4b48cdb264": "The *row* and the *column* / meet at one cell. | On Tuesday / there are [17] books.",
+  "0e4f36a2ae": "I find the *row* / and add across. | 14 + 11 = [25]. / 4B has [25] children.",
+  "e3c8094aa1": "First the *cost*, / then the *change*. | 6 + 6 + 3 = [15]. / 20 − 15 = [5]. / His change is QR [5].",
+  "6f31e8ecea": "*How many more* / means subtract. | 17 − 3 = [14]. / [14] more children.",
+  "3a9d4eb190": "The *most* is / the greatest number. | 30 is the greatest. / I circle [d], [Thursday].",
+  "7749ecdfee": "*How many more* / means subtract. | 30 − 14 = [16]. / [16] more books.",
+  "895539d67e": "I compare in each *row*. | 4A: 13 is greater than 12. / 4C: 15 is greater than 10. / I circle [4A] and [4C].",
+  "8a995fec66": "*More than 3* means / 4, and 5 or more. | 2 + 3 = [5]. / [5] children.",
+  "77b3673cc4": "*5 or more* means / 5 birds or more. / We do not know the exact number. | 5 birds or [more] birds.",
+  "97b5e47cc7": "The unit is *seconds*. / Less time is faster. | 8 is the least time. / I circle [Rami]."
+ }
+}

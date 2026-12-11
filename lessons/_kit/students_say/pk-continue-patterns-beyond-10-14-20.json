@@ -1,0 +1,26 @@
+{
+ "slug": "pk-continue-patterns-beyond-10-14-20",
+ "scripts": {
+  "1997b73310": "*On* means / on top of. | The ball is / [on] the table. / It is [the right picture].",
+  "3e3becbf41": "A *cylinder* / is like a tin. / 2 flat circles. | I circle / the [cylinder].",
+  "82b6b5dc9a": "A full ten frame / is *10*. | 10, 11, 12, 13. / 10 and 3 / is [13].",
+  "07ad9851ed": "I count the *empty* boxes. | 7 and [3] / make 10.",
+  "ced67cee63": "The yellow is *10*. / I count on. | 11, 12, 13, 14, 15. / The tower is [15].",
+  "47f22e2de2": "*1 more* is / the next number. | 12, 13, 14, [15]. / 1 more than 14 / is [15].",
+  "b5bcbe44a0": "Each tower is / *1 more* / than the one before. | 15 comes [before] 16.",
+  "8a4fe291af": "The count jumps. / A number is *missing*. | [15] comes after 14 / and before 16.",
+  "43ff7fb0f8": "17, then 19. / A number is *missing*. | [18] comes after 17 / and before 19.",
+  "bcfd6b1329": "10, 11, 12, / then a gap. / A number is *missing*. | [13] comes after 12 / and before 14.",
+  "d0e0ccf463": "*After* is 1 more. / *Before* is 1 less. | 16 comes after [15] / and before [17].",
+  "0430acf90e": "*After* is 1 more. / *Before* is 1 less. | 12 comes after [11] / and before [13].",
+  "a5a39804eb": "Shortest *first*. / Each tower is 1 more. | [14], [15], [16], [17].",
+  "e6aace1fb3": "The cards go / *1 more* each time. | [16] is missing. / 16 comes after 15 / and before 17.",
+  "912ba5c306": "Each tower is *1 more*. / I find the *jump*. | 12, 13, [14]. / [14] is missing.",
+  "f065bf0a40": "I count *in order*. | 15, [16], 17. / [16] is missing.",
+  "9f393022c3": "*After* is 1 more. / *Before* is 1 less. | [13] comes after 12 / and before 14.",
+  "b1fe154db5": "I count *in order*. | 18, [19], 20. / [19] is missing.",
+  "7b9162fbd1": "*After* is 1 more. | 17, 18, 19, [20]. / [20] comes after 19.",
+  "a514fae6ce": "*Before* is 1 less. | 20, step back. / [19] comes before 20.",
+  "569370053d": "The missing tower / is *1 more* than 16. | It is [17]. / [10] yellow / and [7] blue."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-unit-fractions-of-a-set-of-objects",
+ "scripts": {
+  "23bb05b36b": "15 ÷ 5 asks: / how many *5s* make 15? | 5, 10, 15. / 15 ÷ 5 = [3].",
+  "6ff2c855d9": "3 equal parts / are *thirds*. | 1 part is shaded. / It is 1 [third].",
+  "7b9864428d": "6 × 2 is / *double* 6. | 6 × 2 = [12].",
+  "ead0aa0f4c": "I add *tens*. / The 5 ones stay. | 55, 65, [75]. / 45 + 30 = [75].",
+  "7e8fb4b2a0": "Divide is / *sharing equally*. / 12 into 4 groups. | 12 ÷ 4 = [3].",
+  "487162af01": "I share *1 at a time*. / The groups are equal. | 12 ÷ 3 = [4]. / [4] on each plate.",
+  "a4e4872dbe": "The *bottom number* / tells how many equal parts. | 1 fourth: the whole / is in [4] equal parts.",
+  "4083495545": "The *bottom number* / tells how many equal parts. / I divide by it. | 12 ÷ 4 = [3]. / 1 fourth of 12 is [3].",
+  "5e6ebde2dd": "1 fourth is / *4 equal parts*. / I divide by 4. | 12 ÷ 4 = [3]. / 1 fourth of 12 is [3].",
+  "c393729a50": "1 third is / *3 equal parts*. / I divide by 3. | 12 ÷ 3 = [4]. / 1 third of 12 is [4].",
+  "893dfa2136": "I share the *tens*, / then the *ones*. | 8 tens ÷ 2 = [4] tens. / 4 ones ÷ 2 = [2] ones. / 1 half of 84 is [42].",
+  "764190a7f8": "1 fifth is / *5 equal parts*. / I divide by 5. | 15 ÷ 5 = [3]. / 1 fifth of 15 is [3].",
+  "cd367ff585": "1 fourth is / *4 equal parts*. / I divide by 4. | 8 ÷ [4] = [2]. / 1 fourth of 8 is [2].",
+  "b28b554ca1": "*Half* is / 2 equal parts. / I divide by 2. | 6 ÷ 2 = [3]. / Dexter is right: [Yes].",
+  "78bd731ef0": "*Fewer* equal parts / means *greater* parts. | 15 ÷ 3 = [5]. / 15 ÷ 5 = [3]. / [1 third] is greater.",
+  "23421cc81d": "1 third is / *3 equal parts*. / I divide by 3. | 9 ÷ 3 = [3]. / 1 third of 9 is [3].",
+  "7b9147c5e8": "1 fifth is / *5 equal parts*. / I divide by 5. | 30 ÷ 5 = [6]. / 1 fifth of 30 is [6].",
+  "cc202cb69b": "*Fewer* equal parts / means *greater* parts. | 24 ÷ 3 = [8]. / 24 ÷ 4 = [6]. / [1 third] is greater.",
+  "ed2d44a7fd": "1 fifth is / *5 equal parts*. / I divide by 5. | 20 ÷ 5 = [4]. / 1 fifth of 20 is [4].",
+  "7c3ffe7c3e": "*Half* is / 2 equal parts. / I divide by 2. | 16 ÷ 2 = [8]. / 1 half of 16 is [8].",
+  "5644db9884": "1 fourth is / *4 equal parts*. / I divide by 4. | 20 ÷ 4 = [5]. / 1 fourth of 20 is [5].",
+  "1216a2a3e2": "I share the *tens*, / then the *ones*. | 3 tens ÷ 3 = [1] ten. / 6 ones ÷ 3 = [2] ones. / 1 third of 36 is [12].",
+  "21ee823fac": "1 part is 30. / *2 halves* / make the whole. | 30 + 30 = [60]. / 1 half of [60] is 30.",
+  "a93356d8ce": "I find *each part*, / then add. | 24 ÷ 3 = [8]. / 24 ÷ 4 = [6]. / 8 + 6 = [14] counters.",
+  "199b848fac": "1 part is 6. / *3 thirds* / make the whole. | 3 × 6 = [18]. / 1 third of [18] is 6."
+ }
+}

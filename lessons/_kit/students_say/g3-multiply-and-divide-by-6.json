@@ -1,0 +1,31 @@
+{
+ "slug": "g3-multiply-and-divide-by-6",
+ "scripts": {
+  "7e557ddc7a": "4 × 3 is / 4 *groups* of 3. | 3, 6, 9, 12. / 4 × 3 = [12].",
+  "9e7bd5aeef": "The digit's *place* / gives its value. | 3 hundreds, 4 tens, 5 ones. / 300 + 40 + 5 = [345].",
+  "34138eb0ec": "I *exchange* 10 ones / for 1 ten. | 6 + 7 = 13. / 4 + 2 + 1 = [7]. / 46 + 27 = [73].",
+  "ce8aa88b28": "I work out / each side *first*. | 5 × 10 = [50]. / 50 is [greater than] 45.",
+  "62b7ccf8fa": "5 *groups* of 3. | 3, 6, 9, 12, 15. / 5 × 3 = [15].",
+  "7648ff71b1": "8 × 3 is / *double* 4 × 3. | 4 × 3 = 12. / Double 12 is [24]. / 8 × 3 = [24].",
+  "f63e31798a": "I make *groups* of 3. | 12 in groups of 3 / is [4] groups. / 4 × 3 = 12.",
+  "552d857482": "An *array* shows equal groups. / 3 rows of 6. / Turn it: 6 columns of 3. | 3 × 6 = [18]. / 6 × 3 = [18]. / 18 ÷ 6 = [3].",
+  "709a7d562f": "Each box is / a *group* of 6. | 6, 12, 18, 24. / [4] boxes, [6] in each. / 4 × 6 = [24].",
+  "2d6beb62dd": "6 is *double* 3. / I double the 3s fact. | 9 × 3 = [27]. / Double 27 is [54]. / 9 × 6 = [54].",
+  "288434020c": "*Divide* is sharing equally. / 6 plates, 1 at a time. | 6 × 4 = 24, / so 24 ÷ 6 = [4]. / Each plate has [4].",
+  "db4735e037": "*Divide undoes multiply*. / 6 rows of 7. / 6 × 7 = 7 × 6. | 6 × 7 = [42]. / 42 ÷ 6 = [7]. / 42 ÷ 7 = [6].",
+  "d6ba0f9a7e": "Multiply *turns around*. / Divide does *not*. | 3 × 6 = 6 × 3. / That is [True]. / The ÷ fact is [False].",
+  "ef27b8b34b": "5 dice, / 6 dots on each. / 5 *groups* of 6. | 6, 12, 18, 24, 30. / 5 × 6 = [30].",
+  "1a85902745": "I make *groups* of 6. / Each bag has 6. | 6, 12, 18, 24, 30. / 30 ÷ 6 = [5] bags.",
+  "a1f8775e00": "6 is *double* 3. / I double the 3s fact. | 7 × 3 = 21. / Double 21 is [42]. / 7 × 6 = [42].",
+  "f1db6c9469": "*Divide undoes multiply*. / 4 rows of 6. / 4 × 6 = 6 × 4. | 4 × 6 = [24]. / 24 ÷ 4 = [6]. / 24 ÷ 6 = [4].",
+  "86f1a40333": "7 *times as long* / is 7 × 6. / Then I add the red. | 7 × 6 = [42] cm. / 42 + 6 = [48] cm.",
+  "640db6cde1": "6 is *double* 3. / I double the 3s fact. | 6 × 3 = [18]. / Double 18 is [36]. / 6 × 6 = [36].",
+  "68cdd4f992": "*Divide undoes multiply*. | 6 × 10 = 60, / so 60 ÷ 6 = [10].",
+  "bc4273f854": "6 is *double* 3. / I double the 3s fact. | 8 × 3 = 24. / Double 24 is [48]. / I circle [c].",
+  "acb586a695": "I make *groups* of 6. / 10 × 6 = 60, / then 1 more 6. | 11 × 6 = 66, / so 66 ÷ 6 = [11]. / There are [11] rows.",
+  "7e1e60c0a7": "25 is *between* / 24 and 30. / It is not in the 6s. | 6 × 4 = [24]. / 6 × 5 = [30]. / [1] counter is left over.",
+  "060dc1294a": "*Divide* is sharing equally. / 6 groups, 1 at a time. | 6 × 4 = 24, / so 24 ÷ 6 = [4]. / Each group has [4].",
+  "f6f093cd88": "7 *times as long* / is 7 × 6. / Then I add the red. | 7 × 6 = [42] cm. / 42 + 6 = [48] cm.",
+  "6ae28f4b2f": "I make *groups* of 6. / 10 × 6 = 60, / then 1 more 6. | 11 × 6 = 66, / so 66 ÷ 6 = [11]. / There are [11] rows."
+ }
+}

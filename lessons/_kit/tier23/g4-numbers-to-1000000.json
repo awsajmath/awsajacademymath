@@ -1,0 +1,32 @@
+{
+ "slug": "g4-numbers-to-1000000",
+ "lines": {
+  "7662ed0a01": "Give the fact: 7 × 8 = 56 is written. Student says 56 ÷ 7.",
+  "a08c37c686": "Pattern first: count 5, 10, 15, 20 on the clock to 3. Then count on to 12 fives.",
+  "1539f79cd7": "Smaller: 2 rows of 4 first, 2 × 4 = 8. Then 3 rows of 4.",
+  "16a41f22cb": "Prerequisite first: a triangle has 3 sides, a square has 4. Then count the hexagon's sides.",
+  "416f4b9276": "Smaller: 305 first, 3 hundreds, 0 tens, 5 ones. Then 42,305.",
+  "cf51a62341": "Pattern first: say the places ones, tens, hundreds, thousands, ten thousands. Ask, what comes next?",
+  "d2ab186808": "Smaller: 600 + 20 = 620 first. Then 60,000 + 20.",
+  "a073033f27": "Pattern first: read 406, then 406 thousand. Point to the comma each time.",
+  "7278c24a4d": "Say it first: read the ones group 320. Then read 406 thousand and put them together.",
+  "c0cd407954": "Smaller: add 3 counters to the tens of 320 first: 350. Then to the ten thousands.",
+  "ac9ce67428": "Give the first step: 325 and the comma are written. Student writes 140.",
+  "c409380e61": "Prerequisite first: 4,321 has no 0, 4,021 has a 0 hundreds. Ask, what holds the empty place?",
+  "5d65a27cb6": "Fewer: do 23,671 only, the 7 is 70. Then 47,964.",
+  "a31920efd8": "Fewer: only 6,207 and 328,704. Count 4 places from the right.",
+  "a052f3beab": "Smaller: 24,306 = 20,000 + 4,000 + 300 + 6 first. Then 124,306.",
+  "8dcb2b1185": "Give the first step: the thousands group 215 is written. Student reads the ones group.",
+  "e1bdcb6a2b": "Prerequisite first: 51 written in 3 places is 051. Then 132,051.",
+  "bd3921dcb4": "Give the first step: the thousands group 241 is written. Student reads the ones group.",
+  "c76312d68c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "237da25bef": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "da54953798": "Choice of 2: 4,000 or 40,000 only. Count the places from the right.",
+  "7a09f6c3e3": "Partly done: 6, 9, 0 are in the chart. Student writes 018.",
+  "8d47964fa3": "Fewer: only 512,064 and 152,064. Count 6 places from the right.",
+  "96b571de79": "Smaller: compare 99 and 100 first. Ask, which has more digits?",
+  "f558d9f805": "Smaller: add 2 counters to the hundreds of 521 first: 721. Then to the hundred thousands.",
+  "31b63e6fb8": "Smaller: in 78, which digit has the greater value? Then 578,620.",
+  "ffa083f63d": "Prerequisite first: 99 + 1 = 100, 999 + 1 = 1,000. Then 99,999 + 1."
+ }
+}

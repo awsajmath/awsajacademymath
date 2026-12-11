@@ -1,0 +1,31 @@
+{
+ "slug": "g2-measure-and-estimate-in-inches-and-feet",
+ "scripts": {
+  "0212129c36": "The long hand on 12 / means *o'clock*. / The short hand is on 3. | It is [3 o'clock].",
+  "e94e3a5e3c": "*Even* numbers make pairs / with none left over. | 7 has 1 left over. / [12] is even.",
+  "1a6c5aa551": "3 *groups* of 4. / Multiply is equal groups. | 4, 8, 12. / 3 × 4 = [12].",
+  "acdbd4b5f6": "7 and 3 *make 10*, / so 7 tens and 3 tens / make 10 tens. | 70 + [30] = 100.",
+  "3a9a094141": "I line up the ends. / The one that goes further / is *longer*. | [The pencil] / is longer.",
+  "400b48e147": "A ruler counts / from *0*. | I start at [0].",
+  "11487350b9": "1 m is 100 cm. / The *meter* is the longer unit. | [1 m] is longer / than 1 cm.",
+  "cf73054542": "I measure from *0*. / Small things: inches. / Big things: feet. | It is about / [4] inches long.",
+  "9f3bdbc183": "I line up the end / with *0*. / I read the other end. | The pencil is / [5] inches long.",
+  "d0561fae71": "A door is *big*. / Big things: feet. | I circle [feet].",
+  "1366ba5a6f": "A ruler is *1 foot* long. / It has 12 inch spaces. | 1 foot is / [12] inches.",
+  "eda18d688a": "I line up the end / with *0*. / I read the other end. | The crayon is / [3] inches long.",
+  "3f9d057cb3": "The key *starts at 0* / and ends at 2. | The key is / [2] inches long.",
+  "9ee838eaf0": "All say 7. / The *unit* decides the size. / 7 rulers is about a door. | A door is about / [7 feet] tall. / I circle [c].",
+  "7a4c4fdfd2": "The ribbon *starts at 1*. / I count the spaces. | 5 − 1 = [4]. / The ribbon is / [4] inches long.",
+  "1338a16a71": "I line up the end / with *0*. / I read the other end. | The eraser is / [2] inches long.",
+  "d211555f80": "I line up the end / with *0*. / I read the other end. | The ribbon is / [6] inches long.",
+  "c49b6699cc": "A pencil is *shorter* / than 1 foot. / Small things: inches. | I circle [inches].",
+  "151721e362": "The spoon *starts at 2*. / I count the spaces. | 5 − 2 = [3]. / The spoon is / [3] inches long.",
+  "aca8ab7258": "A desk is *big*. / About 4 rulers long. | It is about / [4 feet] long.",
+  "fa6f66d752": "A pencil is *small*. / It is shorter than 1 ruler. | It is about / [6 inches] long.",
+  "3e38d071a9": "All say 3. / The *unit* decides the size. / 3 rulers is about a guitar. | It is about / [3 feet] long.",
+  "ad600b426d": "The pencil *starts at 1*, / not 0. / I count the spaces. | 6 − 1 = [5]. / It is [5] inches, not 6. / It is [false].",
+  "acf21111da": "All say 3. / The *unit* decides the size. / 3 rulers is about a guitar. | It is about / [3 feet] long. / I circle [c].",
+  "24d1c80dd5": "Each foot is / *12 inches*. | 12 + 12 = [24]. / 2 feet is [24] inches.",
+  "4977c30583": "I line up the end / with *0*. / I read the other end. | The crayon is / [4] inches long."
+ }
+}

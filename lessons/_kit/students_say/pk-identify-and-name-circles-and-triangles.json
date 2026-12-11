@@ -1,0 +1,23 @@
+{
+ "slug": "pk-identify-and-name-circles-and-triangles",
+ "scripts": {
+  "516e1756ec": "Counting goes up / *1 more* each time. | 1, 2, / [3].",
+  "b07ede4f65": "*Full* means / filled to the top. | The [middle] bottle / is full.",
+  "5f1ce19df6": "Touch each duck / *once*. | 1, [2]. / I circle [2].",
+  "2f7f83af2e": "The *heavier* side / goes down. | The [dog] / is heavier.",
+  "147ba05b15": "*Same* means / they look alike. | The 2 [stars] / are the same.",
+  "97ec5d07f6": "Touch each dot / *once*. | 1, 2, [3]. / [3] dots.",
+  "30529a701a": "A *circle* is round. / A *triangle* has 3 corners. | A circle is [round], / with [no corners].",
+  "8d37c08b1f": "A *circle* / is round. / No corners. | This shape / is a [circle]. / It is [round].",
+  "134040a0a8": "A *triangle* / has 3 sides, / 3 corners. | 1, 2, [3] corners. / It is a [triangle].",
+  "541b3043a3": "A *circle* is round. / No corners. | The [ears] / and the [nose] / are circles.",
+  "680f97cae3": "A triangle / can point down. / It is still a *triangle*. | The [face] / is a triangle.",
+  "b0577ba733": "*Round* is a circle. / 3 corners is a triangle. | The middle / is a [circle]. / The rays are [triangles].",
+  "4c72a213c0": "I feel / for *corners*. | I feel [3] corners. / It is a [triangle].",
+  "bd03ebc869": "A *triangle* / has 3 corners. | The [1st] and [3rd] / are triangles.",
+  "4e560b1677": "Big or small, / *round* is a circle. | I color / the [round] shapes.",
+  "5eb78ef2da": "A *triangle* / has 3 sides, / 3 corners. | The [middle] shape / is a triangle.",
+  "6bee46245c": "A *circle* / is round all the way. | I go around. / [No] corners.",
+  "e66cad3062": "3 *straight* sides / join at 3 corners. | 1, 2, [3] sides. / It is a [triangle]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-convert-units-of-time",
+ "scripts": {
+  "e7dd823748": "8 is double 4. / So 7 × 8 is / *double* 7 × 4. | 7 × 4 = [28]. / Double 28 is [56]. / 7 × 8 = [56].",
+  "fb75a6414e": "647 is between 640 and 650. / 7 ones is past halfway, / so I *round up*. | 647 rounds to [650].",
+  "89d931d1c6": "*Perimeter* is the distance / all the way around. | 7 + 2 + 7 + 2 / = [18] cm.",
+  "0d0fc40371": "702 has no tens. / I *exchange* 1 hundred for 10 tens, / then 1 ten for 10 ones. | Ones: 12 − 8 = [4]. / Tens: 9 − 5 = [4]. / 702 − 358 = [344].",
+  "5326bb55c2": "The second hand / goes once around / in *1 minute*. | 1 minute = [60] seconds.",
+  "e4bf3bf958": "The minute hand / goes once around / in *1 hour*. | 1 hour = [60] minutes.",
+  "b41a246e41": "I say the days / of the *week*. | Sunday to Saturday. / 1 week = [7] days.",
+  "179b7b063e": "To a *smaller* unit, / multiply. / To a *larger* unit, divide. | Time does not use tens: / [60], [60], [24], [7], [12].",
+  "9c6e62cff9": "Time does not / count in *tens*. / Each unit has its own fact. | 1 day = [24] hours. / 1 year = [12] months, / [52] weeks, [365] days.",
+  "0db4ac0b3b": "Days are a *smaller* unit, / so I multiply by 7. | 7, 14, [21]. / 3 × 7 = [21]. / 3 weeks = [21] days.",
+  "eb54039bc0": "Weeks are a *larger* unit. / I count in 7s. / Some days are *left over*. | 7 × 7 = [49]. / 52 − 49 = [3]. / [7] weeks and [3] days.",
+  "17290eef88": "1 year is *12 months*. / I count on 12. | 12, 24, [36], [48]. / 4 years = [48] months.",
+  "21de3f5b42": "Seconds are a *smaller* unit, / so I multiply. | 5 × 60 = [300]. / 5 minutes = [300] seconds.",
+  "136320a538": "Hours are a *larger* unit, / so I divide by 60. | 60, 120, 180. / 180 ÷ 60 = [3]. / 180 minutes = [3] hours.",
+  "9136f61f37": "Time does not use 100. / 1 hour is *60 minutes*. | 1 hour = 100 minutes: [false]. / 2 weeks = 14 days: [true]. / 2 days = 48 hours: [true].",
+  "877ec224b3": "1 day is *24 hours*. / Hours are smaller, so I multiply. | 2 × 24 = [48]. / 2 days = [48] hours.",
+  "2bcafa897e": "1 week is *7 days*. / Days are smaller, so I multiply. | 4 × 7 = [28]. / 4 weeks = [28] days.",
+  "0038cd5919": "1 hour is *60 minutes*. / Minutes are smaller, so I multiply. | 3 × 60 = [180]. / 3 hours = [180] minutes.",
+  "227c2fae8e": "1 minute is *60 seconds*. / Minutes are larger, so I divide. | 60, 120, 180, 240. / 240 ÷ 60 = [4]. / 240 seconds = [4] minutes.",
+  "b11cd9cd95": "Days can be *left over*. / 7 × 7 = 49. / 52 − 49 = 3. | 52 days = [7] weeks, [3] days. / Jo is [not] right.",
+  "ee034b4e7d": "Seconds are a *smaller* unit, / so I multiply. | 7 × 60 = [420]. / 7 minutes = [420] seconds.",
+  "73a44c75e7": "Weeks are a *larger* unit. / I count in 7s. | 6 × 7 = 42. / 45 − 42 = [3]. / 45 days = [6] weeks, [3] days.",
+  "686a21cce6": "Weeks are a *larger* unit. / I count in 7s. | 4 × 7 = [28]. / 30 − 28 = [2]. / 30 days = [4] weeks, [2] days.",
+  "8958b95052": "Seconds and minutes / are too short. / Weeks are *too long*. | A school day is about / [6 hours]. I circle [c].",
+  "e12e75fb13": "I change to the *same unit* first. / Fewer seconds is faster. | 5 × 60 = [300]. / 300 + 6 = [306] seconds. / 298 is less, so [Eva] is faster."
+ }
+}

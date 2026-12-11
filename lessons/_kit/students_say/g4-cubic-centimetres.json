@@ -1,0 +1,29 @@
+{
+ "slug": "g4-cubic-centimetres",
+ "scripts": {
+  "35d80d78d9": "9 × 6 is 10 sixes / take away *1 six*. | 10 × 6 = [60]. / 60 − 6 = [54]. / 9 × 6 = [54].",
+  "22e4bbe05f": "*Area* is how many squares / cover the shape. / Each square is 1 cm². | 4 + 4 + 2 = [10]. / The area is [10] cm².",
+  "2971aaab9f": "I *exchange* 10 ones for 1 ten, / and 10 tens for 1 hundred. | Ones: 5 + 8 = [13]. / 345 + 278 = [623].",
+  "c5c2a28acd": "I add the *fifths*. / The denominator stays 5. | 2 fifths + 1 fifth / = [3] fifths.",
+  "13d5f4cb15": "I touch each cube *once*. | 1, 2, 3, 4. / There are [4] cubes.",
+  "bd77b1e1f0": "3 × 4 is / *3 groups* of 4. | 4, 8, 12. / 3 × 4 = [12].",
+  "93ae295caa": "*Area* is flat. / I count the squares. | There are [6] squares. / The area is [6] cm².",
+  "7570e02e81": "*Volume* is the space / a 3D shape takes up. / 1 cube is 1 cm³. | The volume is [6] cubes. / That is [6] cm³.",
+  "57ef81922c": "*Volume* is how many cubes / make the shape. | 1, 2, 3, 4, 5. / The volume is [5] cubes.",
+  "54eafa3da4": "Same cubes, / different shapes: / the *volume stays* the same. | A is [4], B is [4], / C is [4] cubes.",
+  "1a33cdfbc0": "I count by *layers*. / 1 cube is hidden / under the top layer. | 4 + 4 = [8]. / The volume is [8] cm³.",
+  "5f6d261995": "Each cube is *1 cm³*. / I count each cube once. | The volume is [5] cm³.",
+  "bb72095a9f": "Some cubes are *hidden* / under the top layer. | Bottom [6] + top [4] = [10]. / The volume is [10] cm³. / Tiny is [not] right.",
+  "efcd6365b9": "*Taller* does not mean / greater volume. / I count the cubes. | A is [6] cm³. / B is [5] cm³. / [A] has the greater volume.",
+  "b9c069ef9b": "Each cube is *1 cm³*. / I touch each cube once. | The volume is [5] cm³.",
+  "e6424e8b00": "I count each cube *once*. / Front row, back, then top. | 3 + 2 + 1 = [6]. / The volume is [6] cm³.",
+  "d51b214dff": "I count / the cubes in *each shape*. / C has 5 cubes. | A, B and D / have [4] cubes. / I circle [A], [B] and [D].",
+  "c529a0ae90": "I count by *layers*. / The top layer has 6. / There are 2 layers. | 6 + 6 = [12]. / The volume is [12] cm³.",
+  "e136cc7363": "1 cube is *hidden* / under the top. | 4 on the bottom, / 2 on top. / 4 + 2 = [6] cm³.",
+  "77d711aa97": "*Volume* is in cm³. / Area is in cm². | 1 cm cube is 1 cm³: [true]. / Volume in cm²: [false]. / Same cubes, same volume: [true].",
+  "ff087ff93f": "I build it first, / then draw. / *8 cubes* is the volume. | My solid has / [8] cubes, / like 2 by 2 by 2.",
+  "3c82eb9f7a": "The towers join, / so the cubes *add*. | 6 + 9 = [15]. / The volume is [15] cm³.",
+  "f4de7820f8": "I count *layer* by layer. / Each cube is 1 cm³. | The volume is [10] cm³.",
+  "85a61add1b": "I build it first, / then draw. / *11 cubes* is the volume. | My solid has [11] cubes."
+ }
+}

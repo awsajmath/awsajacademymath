@@ -1,0 +1,30 @@
+{
+ "slug": "g5-compare-and-order-denominator",
+ "scripts": {
+  "d1700b8996": "12 is 10 and 2. / I multiply *each part*. | 7 × 10 = [70]. / 7 × 2 = [14]. / 7 × 12 = [84].",
+  "91617d9cac": "I do the *parentheses* first. | 12 − 4 = [8]. / 8 × 3 = [24].",
+  "5c1e856dbe": "First *across*, / then *up*. | Across [5], up [1]. / B is [(5, 1)].",
+  "02fe9fc2df": "4.67 is between / 4.6 and 4.7. / A 5 or more *rounds up*. | 7 hundredths rounds up. / 4.67 rounds to [4.7].",
+  "d846e273d2": "I multiply top and bottom / by the *same number*. | 5 × 4 = 20. / 2 × 4 = [8]. / 2 fifths = [8] twentieths.",
+  "bc1409d357": "A *common multiple* / is in both lists. | 4, 8, 12. / 6, 12. / The first is [12].",
+  "d349d300d0": "Same denominator: / I compare the *numerators*. | 3 is less than 5. / 3 eighths is [less] / than 5 eighths.",
+  "ca87ad57df": "I make the *denominators the same*. | 2 thirds = [8] twelfths. / 3 fourths = [9] twelfths. / 2 thirds is [less] than 3 fourths.",
+  "f12b332963": "18 is a *multiple* of 3. / I change 2 thirds. | 2 thirds = [12] eighteenths. / 12 is greater than 11. / 2 thirds is [greater] than 11 eighteenths.",
+  "b9d915fe44": "12 is a *common multiple* / of 3 and 4. / I change both. | 2 thirds = [8] twelfths. / 3 fourths = [9] twelfths. / 2 thirds is [less] than 3 fourths.",
+  "99cca28324": "I use *eighths*. / Then I order / least to greatest. | 1 half = [4] eighths. / 3 fourths = [6] eighths. / Order: [3 eighths, 1 half, 3 fourths].",
+  "76db646ef5": "10 is a *multiple* of 5. / I change 3 fifths. | 3 fifths = [6] tenths. / 6 is less than 7. / 3 fifths is [less] than 7 tenths.",
+  "231ad47ce7": "12 is a *multiple* of 6. / I change 5 sixths. | 5 sixths = [10] twelfths. / 10 is greater than 7. / 5 sixths is [greater] than 7 twelfths.",
+  "abd71c1284": "15 is a *common multiple* / of 3 and 5. / I change both. | 2 thirds = [10] fifteenths. / 4 fifths = [12] fifteenths. / 2 thirds is [less] than 4 fifths.",
+  "03ea02da12": "I make the *denominators the same* / before I compare. | 2 thirds = [8] twelfths. / 7 twelfths is [less] than 2 thirds. / Tiny is [not right]: [No].",
+  "f75970fc35": "8 is a *multiple* of 2. / I change 1 half. | 1 half = [4] eighths. / 4 is greater than 3. / 1 half is [greater] than 3 eighths.",
+  "176045bb66": "10 is a *multiple* of 5. / I change 2 fifths. | 2 fifths = [4] tenths. / 4 is greater than 3. / 2 fifths is [greater] than 3 tenths.",
+  "2ea77b4fbc": "8 is a *multiple* of 4. / I change 3 fourths. | 3 fourths = [6] eighths. / 6 is less than 7. / 3 fourths is [less] than 7 eighths.",
+  "85f9dce542": "6 is a *multiple* of 3. / I change 2 thirds. | 2 thirds = [4] sixths. / 5 is greater than 4. / 5 sixths is [greater] than 2 thirds.",
+  "760eeb5718": "12 is a *common multiple* / of 4 and 6. / I change both. | 3 fourths = [9] twelfths. / 5 sixths = [10] twelfths. / 3 fourths is [less] than 5 sixths.",
+  "64f7785a16": "I make the *denominators the same*. / I use ninths. | 2 thirds = [6] ninths. / Least to greatest: / [5 ninths, 2 thirds, 7 ninths].",
+  "4e5443d2cd": "30 is a *common multiple* / of 6 and 5. / I change both. | 5 sixths = [25] thirtieths. / 4 fifths = [24] thirtieths. / [Amir] eats more.",
+  "1215633c8d": "24 is a *common multiple* / of 4, 8 and 12. / Then least to greatest. | [18], [15], [14] twenty-fourths. / Order: [7 twelfths, 5 eighths, 3 fourths].",
+  "81fe481a06": "15 is a *common multiple* / of 5 and 3. / I change both. | 3 fifths = [9] fifteenths. / 2 thirds = [10] fifteenths. / 3 fifths is [less] than 2 thirds.",
+  "7f452aee1d": "Same denominator / means same size parts. / More parts is *greater*. | 3 fifths is greater / than 2 fifths. / It is [true]."
+ }
+}

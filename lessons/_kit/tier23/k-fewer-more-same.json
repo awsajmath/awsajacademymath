@@ -1,0 +1,32 @@
+{
+ "slug": "k-fewer-more-same",
+ "lines": {
+  "32e4df4195": "Smaller: count 3 stars first, then all 6. Say the last number.",
+  "5450b846ea": "Choice of 2: show only the 7 card and the 1 card. Ask, which is 7?",
+  "1c816b4904": "Smaller: count 4 cubes first, then all 8.",
+  "bc401085c2": "Smaller: 1 more than 2 first, then 1 more than 4.",
+  "dd906c9e96": "Smaller: count 3 cubes first, then 5.",
+  "820ec44914": "Choice of 2: cover one box. Ask, which shows 3?",
+  "4d102eae5e": "Act it out: show 2 fingers, then 5 fingers. Ask, which has more?",
+  "c33dae79f8": "Say it first: 3 cubes and 2 cubes. Match them and echo \"extra means more\".",
+  "330176846a": "Smaller: 3 cubes and 2 cubes first. Match them; ask, who has extra?",
+  "4db4dad2d7": "Smaller: 2 and 2 first. Match them; ask, any extra?",
+  "bd1ca5b68e": "Partly done: 3 are drawn to match. Student draws 1 more and counts 4.",
+  "f4c5847293": "Choice of 2: point to the rows. Ask, who has extra? The other has fewer.",
+  "49e93d8bbf": "Prerequisite first: put the counters in 2 rows and match. Then ask, which has more?",
+  "8d8fbdb848": "Smaller: 2 and 2 first. Match them; ask, any extra?",
+  "fb069a00bd": "Partly done: the top row of 5 is drawn. Student draws 1 more below.",
+  "e202a190fd": "Choice of 2: point to the rows. Ask, who has extra? The other has fewer.",
+  "99358dbe1b": "Smaller: 3 cubes and 2 cubes first. Match them; ask, who has fewer?",
+  "5231ada914": "Choice of 2: point to the rows. Ask, who has extra? The other has fewer.",
+  "c6ddffb095": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1f2b84204c": "Smaller: 2 and 2 first. Match them; ask, any extra?",
+  "96a14e9a47": "Smaller: 2 and 3 first. Match them; ask, which has more?",
+  "8c2b200282": "Smaller: 3 and 2 first. Match them; ask, which has fewer?",
+  "0617774eaf": "Partly done: 4 are drawn to match. Student draws 1 more and counts 5.",
+  "d6ab7d764a": "Give the first step: count to 7 aloud and stop at 6. Student draws up to 6.",
+  "a5eb65d119": "Fewer: 1 clue only, more than 3, on a number track. Then add, fewer than 6.",
+  "2a47f97754": "Fewer: check 1 box at a time. Ask, is it fewer than 5? yes or no.",
+  "6afd868a16": "Assessment: no change to the task. Read it aloud; student points or says."
+ }
+}

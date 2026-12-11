@@ -1,0 +1,31 @@
+{
+ "slug": "g3-hundredths-on-a-place-value-chart",
+ "scripts": {
+  "6481d5093f": "7 × 8 is / 7 *groups of* 8. | 5 × 8 = 40. / 40 + 16 = [56]. / So 7 × 8 = [56].",
+  "38c6cbf0fa": "*Halfway* splits the gap / into 2 equal parts. | Half of 100 is 50. / 400 + 50 = [450].",
+  "df81d13969": "Same numerator: / fewer equal parts / means *bigger parts*. | 3 fourths is [greater] / than 3 eighths.",
+  "4929149fbc": "100 dh / make *QR 1*. | 50 + 50 = 100 dh. / 100, 125, [130]. / QR [1] and [30] dh.",
+  "4b55aab32d": "Same numerator: / fewer equal parts / means *bigger parts*. | 3 fourths is [greater] / than 3 eighths.",
+  "233586d4f4": "1 tenth is / *1 column*. / 1 column has 10 squares. | 1 tenth / = [10] hundredths.",
+  "ff87bbbc97": "*Tenths* are / the first place / after the point. | 8 tenths / is [0.8].",
+  "e60829a84c": "*Hundredths* are / the second place / after the point. | 0 tenths, 7 hundredths. / 7 hundredths is [0.07].",
+  "9192b97560": "The digit's *place* / gives its value. / Ones, tenths, hundredths. | An empty place / gets a [0], / like [3.03].",
+  "63bff3c0cb": "Each column tells / *how many* / of that value. | 3 ones, 2 tenths, 5 hundredths / is [3.25].",
+  "26399c7d7b": "A *placeholder 0* / keeps each digit / in its place. | 0 tenths, so I write a 0. / The number is [3.03].",
+  "d29e500116": "I *exchange* / 10 hundredths / for 1 tenth. | 87 hundredths is [8] tenths / and [7] hundredths. / It is [0.87].",
+  "48131a9691": "A 0 at the end / adds *no value*. | 3.50 = [3.5]. / I [disagree] with Ron.",
+  "dda22d39dd": "Each digit tells / *how many* counters / go in its column. | 0.24 is [2] tenths / and [4] hundredths.",
+  "8d452bb4d3": "A decimal splits / into *tenths* / and hundredths. | 0.96 = 0.9 + [0.06].",
+  "e9b4df7058": "Each tenth / is *10 hundredths*. | 10, 20, 30, 40, 50, 60, [70]. / 7 tenths = [70] hundredths.",
+  "a592a13b87": "I read / each *column* / in order. | 1 one, 3 tenths, 4 hundredths / is [1.34].",
+  "2b8af714f3": "0 ones still gets / a *0* / before the point. | 0 ones, 5 tenths, 6 hundredths / is [0.56].",
+  "da80f1fe5d": "A *placeholder 0* / holds the tenths place. | 0 tenths, so I write a 0. / The number is [2.06].",
+  "6dde13c02c": "Each digit tells / *how many* counters / go in its column. | 1.72 is [1] one, / [7] tenths / and [2] hundredths.",
+  "2bcbf87ab5": "A decimal splits / into *tenths* / and hundredths. | 0.47 = 0.07 + [0.4].",
+  "f2c98faf03": "Each tenth / is *10 hundredths*. | 10 + 10 = [20]. / 2 tenths = [20] hundredths.",
+  "1b6b39cf47": "10 hundredths / make *1 tenth*. / 26 = 20 + 6. | 26 hundredths is [2] tenths / and [6] hundredths.",
+  "4b29d3f39b": "A *placeholder 0* / holds the tenths place. | 3 ones, 0 tenths, 8 hundredths / is [3.08].",
+  "4a872f2898": "Each tenth / is *10 hundredths*. | 7 tenths = 70 hundredths. / 70 + 4 = [74] hundredths.",
+  "5baa29c621": "The *ones place* / is worth the most. / The greatest digit goes there. | 6 ones, 3 tenths, 0 hundredths. / The greatest is [6.30]."
+ }
+}

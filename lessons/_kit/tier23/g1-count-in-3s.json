@@ -1,0 +1,33 @@
+{
+ "slug": "g1-count-in-3s",
+ "lines": {
+  "2edf23208b": "Prerequisite first: say 9 is 5 and 4. Then take away the 4.",
+  "0979e76453": "Choice of 2: show only 27 and 72. Ask, which has 2 tens?",
+  "b9c41b6bff": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
+  "4a33dfef63": "Prerequisite first: 3 + 4 = 7. Then say it as tens: 3 tens + 4 tens.",
+  "da98db145f": "Say it first: say 2, 4 with the teacher. Then student says 6, 8.",
+  "badae2fa3f": "Smaller: 2 + 3 first by counting on 3, 4, 5. Then 6 + 3.",
+  "fd3bf5c324": "Point: point to one plate and count it. Then ask, is each plate the same?",
+  "065298aa79": "Prerequisite first: 3 + 3 = 6 and 6 + 3 = 9. Then 9 + 3.",
+  "0dfbec1f1c": "Say it first: say 3, 6, 9 with the teacher. Then student says the next one.",
+  "281085185f": "Give the first step: 0, 3, 6 is said together. Student does one more jump: 9.",
+  "2a5080cbc4": "Smaller: count in 3s from 0 to 9 first. Then 36 + 3 = 39 on 3 fingers.",
+  "cefb52ba53": "Give the first step: 3, 6, 9, 12, 15 is said together. Student says only 3 more: 18.",
+  "b01c0756d6": "Fewer: fill 9, 12, 15 only. Then keep going to 24.",
+  "88b34b76f3": "Smaller: count back in 3s from 12 first: 12, 9, 6, 3. Then from 39.",
+  "a557bb52f4": "Smaller: count in 3s to 12 first, a finger on each. Then go on to 15, 18.",
+  "cde4c30ba4": "Fewer: check only 25 and 28, then 28 and 30. Ask, is it 3 more?",
+  "c0b99d9779": "Say it first: say 3, 6 with the teacher. Then student says 9, 12.",
+  "6910ff4778": "Say it first: say 3, 6 with the teacher. Then student says 9.",
+  "5baa4cad4e": "Fewer: count 4 plates first: 3, 6, 9, 12. Then all 6.",
+  "db8c2a0509": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1278740144": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e51a91772b": "Smaller: say 0, 3, 6, 9 first. Then fill 15, 18.",
+  "4549af6a8d": "Fewer: circle 3, 6, 9 only. Then go on to 15.",
+  "ccfb652407": "Smaller: count back in 3s from 15 first: 15, 12, 9. Then from 60.",
+  "7ab4bc2090": "Prerequisite first: 21 + 3 = 24 on 3 fingers. Then keep going to 33.",
+  "d0a7d0b98a": "Fewer: do 9 only. Say 3, 6, 9 and ask, did we say 9?",
+  "01e8baa8fd": "Smaller: 2 days first: 12, 15, 18. Then 4 days.",
+  "15bdaa0cfc": "Fewer: count in 2s and 3s to 6 only. Ask, which number is in both? Then go on to 18."
+ }
+}

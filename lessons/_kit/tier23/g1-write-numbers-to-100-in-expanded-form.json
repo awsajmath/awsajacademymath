@@ -1,0 +1,30 @@
+{
+ "slug": "g1-write-numbers-to-100-in-expanded-form",
+ "lines": {
+  "c19120c83a": "Give the split: 5 is 2 and 3 is written. Student does 8 + 2, then 10 + 3.",
+  "719945efbf": "Give the split: 6 is 4 and 2 is written. Student does 14 − 4, then 10 − 2.",
+  "d8da0ffbb3": "Smaller: 2 tens and 2 ones first (22). Then 6 tens: 62.",
+  "388db13647": "Smaller: 1 ten and 5 ones first (15). Then 3 tens: 35.",
+  "819cc81212": "Smaller: 2 rods and 3 cubes first. Say tens, then ones.",
+  "1903e0b772": "Prerequisite first: 50 is 5 tens. Then 5 tens and 3 ones.",
+  "35950a0e1f": "Smaller: 2 tens first, 10, 20. Then 4 tens.",
+  "6ac7c10aee": "Prerequisite first: 5 tens is 50. Then 53 = 50 + 3.",
+  "e1693a9859": "Give the first step: 5 tens + 3 ones is written. Student writes 50 + 3.",
+  "a951f363f7": "Prerequisite first: 7 tens is 70. Then 76 = 70 + 6.",
+  "512266823c": "Give the first step: 6 tens + 4 ones is written. Student writes 60 + 4.",
+  "b729be0853": "Smaller: 2 rods and 1 cube first, 20 + 1 = 21. Then 8 rods.",
+  "b8473e450e": "Point: point to each part, 40 and 4. Then say 44 = 40 + 4.",
+  "9aeabc57e8": "Prerequisite first: 80 is 8 tens, 4 is 4 ones. Then ask, is it 48 or 84?",
+  "fc922c9eea": "Prerequisite first: 3 tens is 30. Then 36 = 30 + 6.",
+  "8a88c624f5": "Prerequisite first: 4 tens is 40. Then 42 = 40 + 2.",
+  "bdf3835dde": "Point: point to each part, 20 and 9. Then say 29 = 20 + 9.",
+  "a2368c1fbc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5908700845": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c323112886": "Prerequisite first: 60 is 6 tens. Then 6 tens and 7 ones.",
+  "7d8afaf1e3": "Prerequisite first: 5 tens is 50. Then 52 = 50 + 2.",
+  "480af75665": "Give the split: 47 is 4 tens and 7 ones is written. Student draws, then writes 40 + 7.",
+  "485ce59dc2": "Fewer: check 50 + 8 and 5 + 8 only. Ask, which is 58?",
+  "f0e03f6f06": "Give the first step: 45 is 4 tens and 5 ones is written. Student says 4 tens is 40.",
+  "f096d43e59": "Choice of 2: show only a) 9 + 3 and b) 90 + 3. Ask, what is 9 tens worth?"
+ }
+}

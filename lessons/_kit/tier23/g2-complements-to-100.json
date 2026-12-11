@@ -1,0 +1,31 @@
+{
+ "slug": "g2-complements-to-100",
+ "lines": {
+  "ca4328fc74": "Give the split: 6 is 1 and 5 is written. Student does 9 + 1, then 10 + 5.",
+  "3791df9eaa": "Smaller: 1 of 2 equal parts shaded first (1 half). Then 3 of 4 parts.",
+  "ac4c9c0293": "Smaller: 4 tens and 2 ones first (42). Then add 3 hundreds: 342.",
+  "55438a2e8d": "Prerequisite first: 13 − 7 = 6 alone. Then show 63 as 5 tens and 13 ones.",
+  "1e12c672b6": "Point: student points to each part as you count 1, 2, 3, 4. Then the 3 shaded ones.",
+  "b412dd1091": "Pattern first: 9 and 1, 8 and 2, 7 and 3 make 10. Then 4 and ?.",
+  "35b40be16a": "Prerequisite first: 4 and 6 make 10. So 4 tens and 6 tens make 10 tens, 100.",
+  "adfe24ea19": "Prerequisite first: 7 + 2 = 9. Then say it as tens: 7 tens + 2 tens.",
+  "da4497ba0b": "Say it first: student echoes complement, next ten, count on with a gesture. Then 70 and 30 make 100.",
+  "c23a501dac": "Smaller: 20 + ? = 100 first (80). Then 23 + ? = 100.",
+  "ed6586194d": "Give the first step: 52 + 8 = 60 is written. Student jumps from 60 to 100.",
+  "19f09190ec": "Prerequisite first: 3 + 7 = 10 in the ones makes a new ten. Then add the tens: 3 + 7 + 1.",
+  "cd1493dda0": "Smaller: 30 and ? make 100 first (70). Then 34 and ?.",
+  "5a15acc9fb": "Fewer: check only 45 + 55 and 64 + 46. Ask, do the tens make 9?",
+  "63ba5604da": "Give the first step: 19 + 1 = 20 is written. Student counts on in tens to 100.",
+  "e148292a1a": "Smaller: 60 dirhams first, how many more to 100? Then 62 dirhams.",
+  "74b1f51325": "Give the first step: 41 to 50 is 9 is written. Student counts 50 to 100 in tens.",
+  "d648d020f8": "Prerequisite first: what is the next ten after 58? Then the 2 jumps.",
+  "c549442fc1": "Fewer: check only 23 + 77 and 55 + 55. Ask, do the ones make 10 and the tens make 9?",
+  "841aafecb8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "61250fffd8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "bd35589dc6": "Smaller: 20 and ? make 100 first. Then 28 and ?.",
+  "e89ed7b571": "Fewer: do 65 only. Give the first step: 65 + 5 = 70.",
+  "76b5c80aab": "Smaller: 70 seats taken first, how many empty? Then 73 taken.",
+  "d445a6e413": "Prerequisite first: 2 + 8 = 10 makes a new ten. So the tens must make 9: 4 and ?.",
+  "e194a67111": "Give the first step: 37 and 63 is done. Student finds the pair for 45."
+ }
+}

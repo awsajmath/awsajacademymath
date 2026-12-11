@@ -1,0 +1,28 @@
+{
+ "slug": "k-introduce-parts-and-wholes",
+ "lines": {
+  "155aa6c404": "Smaller: count 5 first, a full row. Then count on 6, 7, 8.",
+  "bc3d3ff760": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
+  "f7c0d89fb4": "Smaller: 2 or 4 first, which tower is taller? Then 6 or 9.",
+  "3b409eb5d6": "Smaller: count back 4, 3, 2 first. Then 9, 8, 7, ?",
+  "e14474a4bf": "Smaller: count 3 first, touching each once. Then 7.",
+  "4db9f43a18": "Smaller: 2 red and 1 yellow first. Ask, how many red? Then this group.",
+  "7d82b73fd9": "Smaller: 3 is 2 and ? first. Then 5 is 2 and ?",
+  "eafeaebd1c": "Say it first: point to all of it, say whole; point to some, say part. Then add numbers.",
+  "c6a44d7937": "Smaller: 1 and 2, then 2 and 1 first. Ask, is the whole the same? Then 2 and 3.",
+  "7973ece065": "Smaller: drop 4 counters first and name the 2 parts. Then 8.",
+  "80271c221d": "Smaller: 3 bean bags first, in and out. Then 7.",
+  "bfba143207": "Smaller: sort 3 fruits into 2 hoops first. Then 7.",
+  "8b72c2c7db": "Prerequisite first: show an empty hoop. Ask, how many? 0. Then sort the 8.",
+  "1b00feaf0f": "Fewer: ask 3 children first and make 2 parts. Then 5.",
+  "9b230ba9af": "Give the first step: 6 red is counted together. Student counts the yellow, then all.",
+  "d6bc069576": "Give the first step: 2 dogs is said. Student counts the cats, then all.",
+  "93cbf9b852": "Give the first step: 2 on the log is said. Student counts the pond, then all.",
+  "7d02b8d686": "Smaller: 3 counters in 2 groups first. Then 5.",
+  "62b519d9a1": "Fewer: do row 1 only, 1 and 5 make 6. Then row 2.",
+  "b3686d37b7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3941efe4ae": "Smaller: 2 red and 1 yellow first. Ask, is the whole 2? Then 7 and 2.",
+  "6c4394f604": "Smaller: all 2 balls in the hoop first, 2 and 0. Then all 6.",
+  "478240e06d": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

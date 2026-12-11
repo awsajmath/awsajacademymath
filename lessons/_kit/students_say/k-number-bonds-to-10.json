@@ -1,0 +1,29 @@
+{
+ "slug": "k-number-bonds-to-10",
+ "scripts": {
+  "cc650dfca0": "2 rows of 3. / *3 and 3* is 6. | There are [6] dots.",
+  "e2d44c6b4e": "17 comes *later* / when we count. | [17] is greater / than 12.",
+  "fab77d7ed7": "*1 more* is / the next number. | 1 more than 46 / is [47].",
+  "a4c29ea553": "A triangle has / *3 sides* and 3 corners. | The triangle is / [the 2nd shape].",
+  "4893ae337f": "A *full* ten frame / is 10. | It is full. / It is [10].",
+  "314a147f62": "*In all* means / both parts together. | 3 and 2 make [5].",
+  "0d3f2c76fb": "8 is the *whole*. / 6 is a part. / I count on from 6. | 6 and [2] make 8.",
+  "2fd05fee4b": "2 parts make / the *whole*. / The whole is 10. | 6 and 4 / are a number bond / to [10].",
+  "03a2a4997f": "2 colors / are 2 *parts* of 10. | 4 and 6 make 10. / 4 + 6 = [10].",
+  "2f1dfc9efc": "The parts change places. / The *whole stays* the same. | 7 + 3 = [10]. / 3 + 7 = [10].",
+  "eae4609cd7": "The frame is *full*. / 1 and 9 make 10. | 1 + [9] = 10.",
+  "e2d1adfb6a": "The *empty* squares / are the other part. | 2 and [8] make 10. / 2 + 8 = 10.",
+  "5d5a1244ab": "*0* is a part too. | The frame is full. / I circle [Yes]. / 10 + 0 = [10].",
+  "2958fcbe75": "10 is the *whole*. / 5 children sit. | 5 and [5] make 10. / [5] swings are empty.",
+  "a89f6c88af": "The frame is *full*. / 9 and 1 make 10. | 9 + [1] = 10.",
+  "183906417f": "10 is the *whole*. / 7 is a part. / The empty squares are the other part. | 7 and [3] make 10. / 7 + 3 = 10.",
+  "682f5f2c70": "10 is the *whole*. / 3 is a part. | 3 and [7] make 10. / 3 + 7 = 10.",
+  "00ee4a6d47": "*0* is a part too. | 0 and 10 make 10. / 0 + [10] = 10.",
+  "ab576072a4": "10 is the *whole*. / 5 is a part. | 5 and [5] make 10. / 5 + 5 = 10.",
+  "4db48afac9": "A ten rod / is *10 cubes*. / I count on from 6. | 6 and [4] make 10. / 6 + 4 = 10.",
+  "3c1b0cf21c": "10 is the *whole*. / Sam has 4. | 4 and [6] make 10. / Mo has [6] candies.",
+  "cb4daf9cf3": "A bond to 10 / fills the *frame*. | 5 and 4 make 9, not 10. / I circle [No]. / 5 + [5] = 10.",
+  "f40be54dae": "A bond to 10 / fills the *frame*. | 8 + 2 = 10. / It is [true].",
+  "691de04d72": "2 colors fill / the *frame*. / The parts make 10. | For example, / [3 + 7 = 10] / and [5 + 5 = 10]."
+ }
+}

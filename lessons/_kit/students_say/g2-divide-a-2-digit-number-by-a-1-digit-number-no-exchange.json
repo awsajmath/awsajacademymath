@@ -1,0 +1,30 @@
+{
+ "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+ "scripts": {
+  "4070649d75": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, [15]. / 5 × 3 = [15].",
+  "80e737c4f4": "4 groups of 10 / is *4 tens*. | 10, 20, 30, [40]. / 10 × 4 = [40].",
+  "ff291aec9a": "4 tens and 6 tens / *make 100*. | 40 + [60] = 100.",
+  "f1f58aaad1": "The digit's *place* / gives its value. | 3 hundreds, 4 tens, / 6 ones is [346].",
+  "e7520faa1e": "*Partition* means / split into parts. | 63 is [6] tens / and [3] ones. / 63 = [60] + [3].",
+  "dc84d539d0": "*Divide* is sharing equally. / 6 into 3 groups. | 6 ÷ 3 = [2].",
+  "feb5cb9fa1": "6 ÷ 3 = 2, / so 6 tens ÷ 3 / is *2 tens*. | 60 ÷ 3 = [20].",
+  "b4bbe94d07": "I share the *tens*, / then the *ones*. | 6 tens ÷ 3 = [2] tens. / 3 ones ÷ 3 = [1]. / 63 ÷ 3 = [21].",
+  "a39a9bc6a9": "I share the *tens*, / then the *ones*. | 1 ten, [3] ones / in each row. / 39 ÷ 3 = [13].",
+  "3424a2a072": "84 is 80 and 4. / I divide *each part*. | 80 ÷ 4 = [20]. / 4 ÷ 4 = [1]. / 84 ÷ 4 = [21].",
+  "3839d9f6a4": "*Share equally* / means divide. | 30 ÷ 3 = [10]. / 6 ÷ 3 = [2]. / Each friend gets [12].",
+  "df2731af70": "I share the *tens*, / then the *ones*. | [1] ten, [2] ones / in each row. / 48 ÷ 4 = [12].",
+  "c9fcab1521": "66 is 60 and 6. / I divide *each part*. | 60 ÷ 2 = [30]. / 6 ÷ 2 = [3]. / 66 ÷ 2 = [33].",
+  "9607078d7e": "4 tens ÷ 4 / is *1 ten*. / 4 ones ÷ 4 is 1 one. | 44 ÷ 4 = [11], not 22. / Tiny is [false].",
+  "51891474be": "60 is *6 tens*. / 6 ÷ 3 = 2, / so 2 tens. | I circle [b]. / 60 ÷ 3 = [20].",
+  "ccb89d4310": "Each row / is *equal*. | 1 row is 3 tens, / 4 ones. / 68 ÷ 2 = [34].",
+  "41a04b9dd4": "69 is 60 and 9. / I divide *each part*. | 60 ÷ 3 = [20]. / 9 ÷ 3 = [3]. / 69 ÷ 3 = [23].",
+  "4bc1b4f3ce": "96 is 90 and 6. / I divide *each part*. | 90 ÷ 3 = [30]. / 6 ÷ 3 = [2]. / 96 ÷ 3 = [32].",
+  "bde87d7530": "Omar and 2 friends / are *3 children*. | 60 ÷ 3 = [20]. / 3 ÷ 3 = [1]. / Each child gets [21].",
+  "e5fcb14649": "64 is 60 and 4. / I divide *each part*. | 60 ÷ 2 = [30]. / 4 ÷ 2 = [2]. / 64 ÷ 2 = [32].",
+  "3e94d638c1": "86 is 80 and 6. / I divide *each part*. | 80 ÷ 2 = [40]. / 6 ÷ 2 = [3]. / 86 ÷ 2 = [43].",
+  "b66eeb4598": "*1 ten and 1 one* / is 11. | [22 ÷ 2], [55 ÷ 5], / [88 ÷ 8] are 11. / 64 ÷ 4 = [16].",
+  "421f491055": "*Share equally* / means divide. | 40 ÷ 4 = [10]. / 8 ÷ 4 = [2]. / Each teacher gets [12].",
+  "6d9f2cba8b": "I work out / *both sides*. | 88 ÷ 4 = [22]. / 66 ÷ 3 = [22]. / They are [equal].",
+  "164d6fd3f6": "I share the *tens* first, / then the ones. | I circle [a], / [the tens]."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "g5-round-any-integer",
+ "scripts": {
+  "659ad52976": "9 sixes is / 10 sixes *take away 1 six*. | 10 × 6 = 60. / 60 − 6 = 54. / So 9 × 6 = [54].",
+  "613c0da4e4": "I compare from / the *greatest place*. / The first different place decides. | 4 tens is less than 5 tens. / 543 [<] 554.",
+  "57ec33988e": "Too few in a place, / I *exchange* 1 / from the next place. | 45,662 − 28,915 / = [16,747].",
+  "5cbe35232a": "The *midpoint* is 45. / 46 is past it. | 46 rounds / to [50].",
+  "af66ab49ec": "Each step adds / *1 ten thousand*. | 410,000, 420,000, / [430,000].",
+  "ac9d5b80a5": "I look at the *tens*. / 0 tens rounds down. | 3,404 rounds / to [3,400].",
+  "a153af085a": "*Half* of 10 thousand / is 5 thousand. | 10,000 ÷ 2 / = [5,000].",
+  "e51eb0302f": "To *round*, I find / the nearest multiple. / The *midpoint* is halfway. | 427,241 is past 425,000: [yes]. / It rounds up / to [430,000].",
+  "4cd682c54e": "The *midpoint* is 425,000. / 427,241 is past it. | 427,241 rounds / to [430,000].",
+  "0ae7e2631d": "New place, / new *multiples*. / The midpoint is 450,000. | 427,241 is before it. / It rounds / to [400,000].",
+  "6ad4b58ecb": "For 1,000s, / I look at the *hundreds*. / A 5 or more rounds up. | The hundreds digit is 8. / 32,847 rounds / to [33,000].",
+  "2c495d200e": "The *midpoint* is 565,000. / 563,180 is before it. | Past the midpoint? [No]. / It rounds down / to [560,000].",
+  "b69fa2e372": "For millions, / I look at the / *hundred thousands*. | The digit is 9. / 8,982,604 rounds / to [9,000,000].",
+  "3ad9dceff6": "Each place has / its own *multiples*. / I look at the next digit. | [547,600], [548,000], / [550,000], / [500,000].",
+  "8ef8c87c29": "*Halfway* rounds up. / 37,500 to 38,499 / round to 38,000. | I circle [37,500], / [38,499] and [38,050].",
+  "440c3ef7ad": "65,000 is *halfway*. / Halfway rounds up. | It rounds to 70,000. / I circle [b)].",
+  "f6587a2193": "For 1,000s, / I look at the *hundreds*. / 3 rounds down. | 46,372 rounds / to [46,000].",
+  "b0a4de99ca": "I look at / the *next digit* down. | To 1,000: 6, so [35,000]. / To 10,000: 4, so [30,000].",
+  "001763e6bb": "For millions, / I look at the / *hundred thousands*. | The digit is 7, / past the midpoint. / It rounds to [5,000,000].",
+  "1a3f72a8f2": "For 10,000s, / I look at the *thousands*. / 3 rounds down. | 273,815 rounds / to [270,000].",
+  "fbb1548ac5": "For millions, / I look at the / *hundred thousands*. | The digit is 2. / 3,250,000 rounds / to [3,000,000].",
+  "be84356ec0": "Each place has / its own *multiples*. / I look at the next digit. | [68,550], [68,500], / [69,000], / [70,000].",
+  "b7fdadb2a0": "Rounding finds / the *nearest multiple*. / It does not take away. | 428,513 rounds to [400,000]. / Ali is [false].",
+  "d907f41e89": "450,000 to 549,999 / round to *500,000*. | 512,300 rounds to 500,000. / I circle [c)].",
+  "6c142439f7": "The *midpoint* is 14,500. / Hundreds less than 5 / round down. | The digit can be / [0, 1, 2, 3 or 4].",
+  "904115bb86": "75,000 is *halfway*. / Halfway rounds up. | The greatest number / is [74,999]."
+ }
+}

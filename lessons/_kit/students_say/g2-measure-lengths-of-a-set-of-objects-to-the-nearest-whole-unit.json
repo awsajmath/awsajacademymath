@@ -1,0 +1,30 @@
+{
+ "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
+ "scripts": {
+  "770fb12029": "I count the *10s* first, / then count on the 5s. | 10, 20, 25, 30. / It is [30] dirhams.",
+  "95d1ccd8d1": "I count each side *once*. | A pentagon has [5] sides.",
+  "e7768961be": "5 × 6 is / 6 *groups of 5*. | 5, 10, 15, 20, 25, 30. / 5 × 6 = [30].",
+  "0b5661c7f8": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / 4 − 2 = [2] tens. / 52 − 28 = [24].",
+  "430ea86923": "I start at *0*. / The end number / is the length. | The pencil is [4] inches.",
+  "e4a69e8cca": "The arrow is between 3 and 4. / I find the *closer* number. | It is closer to [3].",
+  "d9608d1b79": "Same unit: / the *greater* number / is longer. | 8 is greater than 5. / [8 inches] is longer.",
+  "a98979e004": "I start at *0*. / I find the *closest* / whole number. | The end is closer to [5]. / It is about [5] inches.",
+  "cd53381f11": "The end is between 5 and 6. / I find the *closer* number. | It is closer to [5]. / It is about [5] inches.",
+  "e94212f8a7": "The end is between 7 and 8. / I find the *closer* number. | It is closer to [8]. / It is about [8] centimeters.",
+  "15d10bfe18": "Each object *starts at 0*. / I follow its own line. | A is about [3], / B is about [6], / C is about [2] inches.",
+  "32ed12e6af": "The end is between 4 and 5, / past the *middle*. | It is closer to [5]. / It is about [5] inches.",
+  "0d2b87d655": "The end is between 9 and 10, / before the *middle*. | It is closer to [9]. / It is about [9] centimeters.",
+  "8cd3ee54d3": "Each object *starts at 0*. / I follow its own line. | A is about [4], / B is about [7], / C is about [8] centimeters.",
+  "5081542daa": "Yusuf says about 6. / I find the *closer* number. | It is closer to [5], not 6. / I circle [No].",
+  "e174f33853": "The end is just past 3, / before the *middle*. | It is closer to [3]. / It is about [3] inches.",
+  "f8c5563917": "The end is just past 6, / before the *middle*. | It is closer to [6]. / It is about [6] centimeters.",
+  "c31ad4a071": "The end is just before 5, / past the *middle*. | It is closer to [5]. / It is about [5] inches.",
+  "a634ad366f": "Each object *starts at 0*. / I follow its own line. | A is about [3], / B is about [5], / C is about [4] inches.",
+  "cddf8874d1": "The end is just past 7, / before the *middle*. | It is closer to [7]. / It is about [7] centimeters.",
+  "bfcaf78d9e": "It starts at 2, not 0. / I *count the spaces* / from 2. | It ends at about [6]. / From 2 to 6 is [4]. / It is about [4] inches.",
+  "96fd31cf41": "The end is just past 6, / before the *middle*. | It is closer to [6]. / It is about [6] inches.",
+  "b07a1827fd": "The end is between 8 and 9, / past the *middle*. | It is closer to [9]. / It is about [9] centimeters.",
+  "a8b5ad7fb2": "Each object *starts at 0*. / I follow its own line. | A is about [3], / B is about [9], / C is about [7] centimeters.",
+  "4fd5abab10": "I measure each one. / The *greatest* number / is the longest. | A is [4], B is [4], / C is [5] inches. / [C] is the longest."
+ }
+}

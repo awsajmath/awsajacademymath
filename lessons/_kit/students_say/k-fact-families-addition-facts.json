@@ -1,0 +1,25 @@
+{
+ "slug": "k-fact-families-addition-facts",
+ "scripts": {
+  "da01f8c9ed": "Counting forwards, / each number is *1 more*. | 4, 5, 6, / [7].",
+  "aa86e74b3d": "I *match* them 1 to 1. / Some are left over. | The [top row] / has more.",
+  "a1b680a855": "Both have *1 ten*. / The ones decide. | 7 ones is more / than 2 ones. / [17] is bigger.",
+  "7884ac5c37": "Each mark is *10 more*. / I count in 10s. | 10, 20, 30, 40, / 50, 60, [70].",
+  "1f47ba291e": "The *whole* is all of it. / It is the biggest number. | 4 and 2 make [6]. / The whole is [6].",
+  "0ddba5a03e": "*Add* makes it more. / I count on from 3. | 3 + 1 = [4].",
+  "34088411ea": "*Equal* means / the same amount. | 5 and 1 make 6. / 6 = 5 + 1 is [true].",
+  "853241a2f8": "2 *parts* make a *whole*. / 1 model makes 4 facts. | That is a [fact family].",
+  "575eaf250f": "The parts change places. / The *whole stays* the same. | 4 + 1 = 5. / So 1 + 4 = [5].",
+  "0de07aea63": "The *whole* can go first. / 1 model makes 4 facts. | 5 + 3 = 8. / So [8] = 5 + 3, / and 8 = 3 + 5.",
+  "c37df7d59c": "The parts change places. / The *whole stays* 9. | 5 + 4 = 9. / So 4 + 5 = [9].",
+  "55b27ffe29": "The *whole* is on top. / The parts are below. | 10 = 6 + [4]. / 10 = 4 + 6.",
+  "1be7bbf905": "The *whole* is the biggest. / 9 is the whole, not 4. | Is Tiny right? [No]. / [9] = 5 + 4.",
+  "41258b7b2c": "The parts are the *same*. / Changing places looks the same. | 5 + 5 = [10]. / 10 = 5 + 5. / Only [2] facts.",
+  "10cc2865ca": "The parts change places. / The *whole stays* 6. | 4 + 2 = 6. / So 2 + 4 = [6].",
+  "7cd7cbca7e": "The *whole* is on top. / The parts are below. | 2 + 1 = [3]. / 1 + 2 = [3].",
+  "ca5faaa534": "The *whole* can go first. / 4 facts make a family. | [3] = 2 + 1. / [3] = 1 + 2.",
+  "6227a47fea": "The *whole* goes first. / The parts change places. | [7] = 6 + 1. / [7] = 1 + 6.",
+  "4927f7a808": "The *whole* is the biggest. / 9 is the whole. | 6 and 3 make 9. / [9] = 6 + 3.",
+  "fee37d61d5": "The *whole* is the biggest. / 5 is the whole, not 3. | Is it right? [No]. / [5] = 3 + 2."
+ }
+}

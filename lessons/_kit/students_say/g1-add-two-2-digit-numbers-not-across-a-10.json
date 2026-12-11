@@ -1,0 +1,27 @@
+{
+ "slug": "g1-add-two-2-digit-numbers-not-across-a-10",
+ "scripts": {
+  "4620d0886b": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "b73e06b312": "*Tens* first, / then ones. | 5 tens and 3 ones / is [53].",
+  "a1077e24e4": "Compare the *tens* first. / 7 tens is more / than 4 tens. | [74] is greater / than 47.",
+  "9eb7436f8b": "9 is 6 and 3. / Take 6 / to *get to 10*. | 16 − 6 = 10. / 10 − 3 = [7].",
+  "ba0a8515fd": "The digit's place / gives its *value*. | 42 is [4] tens / and [2] ones.",
+  "c4279a9587": "Add *tens* like ones. / 3 + 4 = 7. | 3 tens + 4 tens / = [7] tens.",
+  "ec9a77fbac": "Add 30 / means add *3 tens*. / The ones stay. | 42 + 30 = [72].",
+  "57dfe72dea": "*Ones with ones*, / tens with tens. / Then put them together. | 4 + 5 = [9] ones. / 3 + 2 = [5] tens. / So [59].",
+  "19789eb2f4": "*Ones* first, / then tens. | 4 + 5 = [9] ones. / 3 + 2 = [5] tens. / 34 + 25 = [59].",
+  "b0e5715ac9": "*Ones with ones*, / tens with tens. | 1 + 6 = 7 ones. / 2 + 4 = 6 tens. / 21 + 46 = [67], not 58.",
+  "806b257124": "*Ones* first, / then tens. | 1 + 5 = [6] ones. / 4 + 3 = [7] tens. / 41 + 35 = [76].",
+  "42f221b72a": "A pack is *1 ten*. / A pencil is 1 one. | 6 tens and 9 ones. / 46 + 23 = [69] pencils.",
+  "2ecee8f23b": "The parts change places. / The *whole stays* the same. | 11 + 36 = [47]. / 36 + 11 = [47].",
+  "f4c16e475f": "*13 more than* 12 / is 12 + 13. / Then add both. | Khalid has [25]. / 12 + 25 = [37] / altogether.",
+  "d510fbe81d": "*Ones* first, / then tens. | 2 + 5 = [7] ones. / 3 + 1 = [4] tens. / 32 + 15 = [47].",
+  "2e4203b4f2": "*Ones with ones*, / tens with tens. | 1 + 4 = 5 ones. / 3 + 1 = 4 tens. / 31 + 14 = [45], not 54.",
+  "59ecbff1ba": "2 + 3 = 5 ones. / The *tens* must make 6. | [1]2 + [5]3 = 65. / Or [3]2 + [3]3 = 65.",
+  "bbb0132ad5": "*Ones* first, / then tens. | 3 + 5 = [8] ones. / 4 + 2 = [6] tens. / 43 + 25 = [68].",
+  "15dcc974c7": "*Ones with ones*, / tens with tens. | 21 + 13 = [34]. / 17 + 32 = [49].",
+  "3cc1690e5b": "*14 more than* 11 / is 11 + 14. / Then add both. | Noor has [25]. / 11 + 25 = [36] / altogether.",
+  "774b3ead4c": "Find the *missing* ones, / then the missing tens. | 4 and [2] make 6. / 3 and [4] make 7. / 34 + [42] = 76.",
+  "f29e7003c2": "A pack is *1 ten*. / A pencil is 1 one. | 6 tens and 9 ones. / 46 + 23 = [69] pencils."
+ }
+}

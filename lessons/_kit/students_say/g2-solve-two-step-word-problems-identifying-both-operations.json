@@ -1,0 +1,28 @@
+{
+ "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+ "scripts": {
+  "2f248bbdd6": "2 × 6 / is *double* 6. / 6 groups of 2. | 2, 4, 6, 8, 10, 12. / 2 × 6 = [12].",
+  "1b815ebd6b": "*10 more* / changes only the tens. | 4 tens and 1 ten / is [5] tens. / 10 more than 46 is [56].",
+  "ace40b56a7": "I count the *biggest coin* first. / Then I count on. | 50, 60, 70, 75. / There are [75] dirhams.",
+  "4d496270c3": "*Fourths* means / 4 equal parts / of 1 whole. | I circle [the second shape]. / It has [4] equal parts.",
+  "b0fb46da96": "*Fourths* means / 4 equal parts / of 1 whole. | I circle [the second shape]. / It has [4] equal parts.",
+  "653e0abda1": "The whole is missing, / so I *add* the parts. | 40 + 25 = [65].",
+  "872219cf27": "How many are *left*? / The ? is a part. | Some went away, / so I [subtract].",
+  "5981bc47e5": "Only the *tens* / change. | 70, 60, 50, 40. / I took away [3] tens. / 70 − [30] = 40.",
+  "2e44f6f45b": "*Step 1* makes a new number. / Step 2 starts / from that number. | I [add]: 28 + 15 = [43]. / Then step 2 is 43 − 9.",
+  "12aa5827cf": "Step 1 makes / a *new whole*. / Step 2 starts from it. | Add: 28 + 15 = [43]. / Subtract: 43 − 9 = [34]. / [34] are on the bus now.",
+  "036214ae05": "First I find / what Mia *spends*. / Then I take it from 50. | Add: 20 + 15 = [35]. / Subtract: 50 − 35 = [15]. / [15] dirhams are left.",
+  "10c0416767": "Selling *takes away*. / I subtract 2 times. | 45 − 18 = [27]. / 27 − 12 = [15]. / [15] apples are left.",
+  "a69cca8c50": "First I find / *all the beads*. / Then I take away 20. | 32 + 26 = [58]. / 58 − 20 = [38]. / [38] beads are left.",
+  "23c9d97a85": "Sam has 13 *more* than Ben. / First I find Sam. / Then I add both. | 24 + 13 = [37]. / 24 + 37 = [61]. / They have [61] cards.",
+  "d758ff2a0a": "Finds *adds*. / Gives away *subtracts*. / I go in story order. | 36 + 17 = [53]. / 53 − 20 = [33]. / Jo has [33] shells.",
+  "0c0c1eec87": "Boys and girls / make the *whole*. / Then 10 leave. | 21 + 14 = [35]. / 35 − 10 = [25]. / [25] children are left.",
+  "6307e1154c": "Gets more *adds*. / Sells *subtracts*. | I circle [+ then −]. / 30 + 20 = [50]. / 50 − 15 = [35].",
+  "21cb9b40fb": "Kim's bar is Tom's bar / *and 9 more*. / Then I add both. | 18 + 9 = [27]. / 18 + 27 = [45]. / They have [45] marbles.",
+  "51676df916": "First I find / *all the people*. / Then I take them from 90. | 38 + 27 = [65]. / 90 − 65 = [25]. / [25] seats are empty.",
+  "716a6aeab0": "Taken *subtracts*. / Put back *adds*. / I go in story order. | 46 − 18 = [28]. / 28 + 25 = [53]. / [53] books are on the shelf.",
+  "0b90ab1a9b": "I work it out / *first*, / then compare. | 62 − 25 = [37]. / 37 + 14 = [51]. / It is [true].",
+  "96066877fa": "I *work back*. / I undo each step. | 41 + 20 = [61]. / 61 − 16 = [45]. / There were [45] birds at first.",
+  "416aa90ea2": "Amy's bar is Sara's bar / *and 15 more*. / Then I add both. | 34 + 15 = [49]. / 34 + 49 = [83]. / They have [83] beads."
+ }
+}

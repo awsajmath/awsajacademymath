@@ -1,0 +1,29 @@
+{
+ "slug": "g4-fraction-of-an-amount",
+ "lines": {
+  "bfb7f81dfe": "Give the first step: 8 × 5 = 40 is written. Student adds 8 × 2 = 16.",
+  "3a0bd70df1": "Pattern first: count in 5s: 5, 10, 15, 20, one count for each side.",
+  "6f8dc4c307": "Partly done: the ones are done (exchange, 16 − 8 = 8). Student does the tens and hundreds.",
+  "4c40444436": "Pattern first: count in 6s to 36 aloud. Then check each choice.",
+  "5da08064b4": "Pattern first: count in 5s to 35 and count the jumps (7). Then say 35 ÷ 5.",
+  "9294c0c785": "Pattern first: count in 7s: 7, 14, 21. Count 3 jumps.",
+  "2d40b499d4": "Choice of 2: point to 3 or 4. Say, the bottom number names the parts.",
+  "0ea3d7d290": "Smaller: 1 fifth of 10 first (10 ÷ 5 = 2). Then 3 fifths of 10 (2 × 3 = 6).",
+  "3219425916": "Smaller: 1 fifth of 10 first (10 ÷ 5 = 2). Then 1 fifth of 35.",
+  "1d648407a2": "Give the first step: 7 is written in each part. Student counts 3 parts: 7, 14, 21.",
+  "0e15344234": "Give the first step: 27 ÷ 3 = 9 is written. Student does 9 × 2.",
+  "abc2ddbcd1": "Smaller: 3 fourths of 8 first (8 ÷ 4 = 2, 2 × 3 = 6). Then 3 fourths of 48.",
+  "5751e529c9": "Choice of 2: divide 20 by 2 or by 5? Point to the number of parts first.",
+  "4bb42305c5": "Give the first step: 24 ÷ 6 = 4 is written. Student does 4 × 5.",
+  "0b7e10b718": "Smaller: 1 fourth of 8 first (8 ÷ 4 = 2). Then 1 fourth of 28.",
+  "00c2250767": "Choice of 2: show only a) 8 and b) 40. Give 48 ÷ 6 = 8 first.",
+  "1f8d4fb627": "Fewer: find 2 thirds of 30 first (30 ÷ 3 = 10, 10 × 2 = 20). Then 4 fifths of 20.",
+  "dba44dc95b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d535c2f6f9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c720791d64": "Give the first step: 18 ÷ 3 = 6 is written. Student writes 6 in each part, then does 6 × 2.",
+  "77845909e0": "Smaller: 1 eighth of 40 first (40 ÷ 8 = 5). Then 3 eighths: 5 × 3.",
+  "2fa6a3de1b": "Fewer: check the first two only. 1 third of 33 is 33 ÷ 3. Then 2 fifths of 25.",
+  "049509f3f5": "Smaller: 6 people, 2 thirds are students (4). How many adults? Then 165 people.",
+  "a9eb85e447": "Give the first step: 1 eighth = 240 ÷ 8 = 30 is written. Student finds 3 parts, then what is left."
+ }
+}

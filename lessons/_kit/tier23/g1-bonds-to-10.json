@@ -1,0 +1,29 @@
+{
+ "slug": "g1-bonds-to-10",
+ "lines": {
+  "ba105ad2d1": "Smaller: 6 + 1 first, then 6 + 2. Then 6 + 3.",
+  "dae79e6e7b": "Choice of 2: show the half and a shape cut into 2 unequal parts. Ask, which is equal parts?",
+  "5aa9a79379": "Smaller: 2 tens and 1 one first (21). Say tens, then ones. Then 43.",
+  "ba3ee44a28": "Prerequisite first: count in 10s to 100 aloud. Then count the marks to the arrow.",
+  "d86b379657": "Smaller: 4 and 1 make 5 first. Then 3 and what make 5?",
+  "afedae887e": "Smaller: 2 red and 1 yellow first (3). Then 4 red and 2 yellow.",
+  "776fdb5978": "Prerequisite first: point to a full ten frame and say 10. Then 10 and 1 is 11. Then 10 and 2.",
+  "b88fc8471e": "Say it first: point and say part, part, whole. Then 9 needs 1 to make 10 before 7.",
+  "4389d9e067": "Smaller: 9 red and 1 yellow first. Then 7 and 3.",
+  "eb378c5af3": "Pattern first: say 10 + 0 and 9 + 1 only. Ask, what changed? Then 8 + 2.",
+  "57748febf0": "Fewer: do 8 + ? = 10 only. Then 10 = 5 + ?.",
+  "d18538ae98": "Prerequisite first: 1 + 0 = 1 alone. Then 1 and what make 10?",
+  "c2d83a06e4": "Give the fact: 8 and 2 make 10 is written. Student says how many Kim has.",
+  "b650c477b4": "Fewer: do 6 + 4 only. Then 10 − 3: 3 and what make 10?",
+  "df511a20f7": "Smaller: 9 + ? = 10 first. Then 6 + ? = 10.",
+  "86c0438a53": "Prerequisite first: 8 + 2 = 10. Then turn it: 2 + ? = 10.",
+  "9279d120a6": "Fewer: do 6 + 2 and 7 − 4 only. Leave 14 − 8.",
+  "2eeaead065": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "755eabc18d": "Point: point to the 1 empty square. Say 9 and 1 make 10.",
+  "237b16c69e": "Fewer: do 5 + ? = 10 only. Then 3 + ? = 10.",
+  "35a7c7661a": "Fewer: do 4 + 6 = 10 and 3 + 6 = 10 only. Ask, is it 10?",
+  "7eaa4905c4": "Smaller: 10 dates, 9 are left. How many did Ali eat? Then 3 are left.",
+  "968cff8375": "Fewer: do 2 + 8 only. Then 10 − 6: 6 and what make 10?",
+  "e23a21d9c2": "Choice of 2: show only 3 + 7 and 5 + 4. Ask, which makes 10?"
+ }
+}

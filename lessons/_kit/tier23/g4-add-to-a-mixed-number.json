@@ -1,0 +1,30 @@
+{
+ "slug": "g4-add-to-a-mixed-number",
+ "lines": {
+  "73b6c96fe4": "Give the fact: 10 × 6 = 60 is written. Student takes away one 6.",
+  "68f44f4f25": "Pattern first: say 5, 9, 13 and ask, how much more each time? Then 17 + 4.",
+  "16aae62fa7": "Smaller: count the squares in 1 row first: 6. Then 4 rows of 6.",
+  "9ebfe1cd5e": "Partly done: 605 is written as 5 hundreds, 9 tens, 15 ones. Student subtracts each column.",
+  "e5e0a5a722": "Point: student points to the whole number, then to the fraction, and says 2 and 1 third.",
+  "2cb7024bd6": "Prerequisite first: 1 + 3 = 4. Then say it in fifths.",
+  "cbfd06b781": "Prerequisite first: 5 × 2 = 10. Then 1 × 2 = 2, so 2 tenths.",
+  "6824b39bd3": "Say it first: student says 2 and 3 fifths is 2 wholes and 3 fifths. Then points to each.",
+  "984e56aa4b": "Smaller: 2 + 5 first. Then put the 3 fifths back on: 7 and 3 fifths.",
+  "c38289cf0f": "Fewer: cover the whole 4. Add 1 seventh + 4 sevenths only, then uncover the 4.",
+  "17284a0252": "Give the first step: 1 third = 3 ninths is written. Student keeps the 2 and adds 3 ninths + 5 ninths.",
+  "7a5c447b37": "Smaller: 3 + 4 first. Then put the 2 fifths back on: 7 and 2 fifths.",
+  "9b5d3c6ccc": "Fewer: cover the whole 1. Add 3 eighths + 4 eighths only, then uncover the 1.",
+  "1eae80cf2a": "Give the first step: 1 fifth = 2 tenths is written. Student keeps the 5 and adds 3 tenths + 2 tenths.",
+  "ac495fbafc": "Prerequisite first: 2 ninths + 5 ninths = 7 ninths. Then ask, where did the 4 wholes go?",
+  "b9d908b27b": "Smaller: 1 + 2 first. Then put the 1 fourth back on: 3 and 1 fourth.",
+  "32e7e67fd1": "Fewer: cover the whole 2. Add 2 sixths + 3 sixths only, then uncover the 2.",
+  "148bfb83b9": "Give the first step: 1 fourth = 2 eighths is written. Student keeps the 1 and adds 2 eighths + 3 eighths.",
+  "ad8048bad1": "Give the first step: 2 thirds = 4 sixths is written. Student adds 4 sixths + 5 sixths, then makes 1 whole.",
+  "f1628b1705": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c240024422": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e0cad4ee03": "Fewer: cover the whole 3. Add 1 fifth + 2 fifths only, then uncover the 3.",
+  "f6f834f978": "Give the first step: 1 third = 2 sixths is written. Student keeps the 6 and adds 2 sixths + 1 sixth.",
+  "e6630c62fa": "Give the first step: 1 half = 2 fourths is written. Student keeps the 2 and adds 1 fourth.",
+  "7b20cf21de": "Give the first step: 3 and 1 fourth = 3 and 2 eighths is written. Student finds 2 + ? = 7."
+ }
+}

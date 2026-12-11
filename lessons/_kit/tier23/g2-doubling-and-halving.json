@@ -1,0 +1,29 @@
+{
+ "slug": "g2-doubling-and-halving",
+ "lines": {
+  "0987c370d3": "Prerequisite first: 9 + 1 = 10. Then 10 + 5 = 15. Then 9 + 6.",
+  "33711c325a": "Smaller: 2 tens and 6 ones first, then 5 tens and 6 ones.",
+  "38e9d6d20a": "Fewer: count the two 10 dh coins first (20). Then add the 5 dh and the 1 dh.",
+  "6301899937": "Give the first step: the long hand on 6 means half past. Student reads the short hand: 7.",
+  "c903395607": "Pattern first: 4 ÷ 2, then 8 ÷ 2, then 16 ÷ 2.",
+  "50a00bf1fe": "Prerequisite first: 5 + 5 = 10. Then 6 + 6 is 2 more.",
+  "8138ec4154": "Choice of 2: show 3 and 3, then 4 and 3. Ask, which is equal?",
+  "2cb1c99829": "Say it first: double, half. Point to 3 + 3 = 6, then 6 split into 3 and 3.",
+  "cd798aded6": "Smaller: double 2 first (2 + 2 = 4). Then double 4.",
+  "07987fd1d0": "Smaller: half of 4 first (2 and 2). Then half of 8.",
+  "a2f55b98e8": "Prerequisite first: double 5 is 10. Then double 6 is 2 more.",
+  "af869bc882": "Smaller: half of 4 is 2, so double 2 is 4. Then half of 12.",
+  "cb2628c763": "Prerequisite first: double 4 = 8. Then say it in tens: double 4 tens is 8 tens.",
+  "c1676b867b": "Choice of 2: cover the second group in A and B. Ask, which one adds 3 more?",
+  "ba32e7e129": "Smaller: double 2 first, draw 2 more. Then double 5.",
+  "9d67964293": "Give the split: 18 is 10 and 8. Half of 10 is 5, half of 8 is 4. Student says 9.",
+  "b136e3edaa": "Prerequisite first: half of 8 = 4. Then ask, half of what is 4?",
+  "1801bc383f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b2d1a3a2a6": "Prerequisite first: double 5 is 10. Then double 7: 7 + 7 = 14.",
+  "8ec43bc28d": "Smaller: half of 4 first, deal 2 and 2. Then half of 6.",
+  "4811ad9bd8": "Fewer: half of 4 first. Then 14 ÷ 2: half of 10 is 5, half of 4 is 2.",
+  "e1fb7fed61": "Prerequisite first: double 2 = 4, half of 6 = 3, double 5 = 10. Then say each in tens.",
+  "b21611ce4b": "Choice of 2: double what is 10, 5 or 20? Check with counters, then do the next one.",
+  "15ca30d083": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

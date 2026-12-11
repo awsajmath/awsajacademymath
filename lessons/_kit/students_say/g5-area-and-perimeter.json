@@ -1,0 +1,31 @@
+{
+ "slug": "g5-area-and-perimeter",
+ "scripts": {
+  "a2b9885cce": "12 × 7 is 10 sevens / and *2 more* sevens. | 70 + 14 = [84]. / 12 × 7 = [84].",
+  "44781c6397": "1 foot is *12 inches*. / 3 feet is 3 groups of 12. | 3 × 12 = [36]. / 3 feet = [36] inches.",
+  "9504c61588": "1 whole is 100 hundredths. / 1 *fourth* of 100 is 25. | 1 fourth = [25] hundredths / = [0.25].",
+  "db796112a6": "I multiply each place. / I *exchange* 10 tens / for 1 hundred. | 5 × 6 = 30. / 40 × 6 = 240. / 345 × 6 = [2,070].",
+  "2defbf341f": "1 whole is 100 hundredths. / 1 *fourth* of 100 is 25. | 1 fourth = [25] hundredths / = [0.25].",
+  "f4ff4e95a2": "*Area* is rows / times squares in a row. | 5 × 4 = [20]. / The area is [20] square cm.",
+  "397ead0e05": "*Perimeter* is the distance / around the shape. | 5 + 4 + 5 + 4 / = [18] cm.",
+  "b2d2e5f923": "*Perimeter* is around. / *Area* is inside. | Around is [perimeter].",
+  "30b3ec7e4f": "*Area* counts squares inside. / *Perimeter* is the length around. / Area is in square units. | 6 × 4 = [24]. / The area is [24] square cm.",
+  "356f441ad6": "*Area* is inside: multiply. / *Perimeter* is around: add. | 6 × 4 = [24] square cm. / 6 + 4 + 6 + 4 / = [20] cm.",
+  "f4e9d7de6f": "I *split* the shape / into 2 rectangles. / Each side counts once. | 21 + 9 = [30] square cm. / The 6 sides / add to [26] cm.",
+  "1393e4abe2": "*Divide* undoes multiply. / 8 × 4 = 32. | 32 ÷ 8 = [4] cm wide. / 8 + 4 + 8 + 4 / = [24] cm.",
+  "588ab36339": "*Area* is inside: multiply. / *Perimeter* is around: add. | 7 × 5 = [35] square cm. / 7 + 5 + 7 + 5 / = [24] cm.",
+  "319e179857": "I *split* the shape / into 2 rectangles. / Each side counts once. | 24 + 12 = [36] square cm. / The 6 sides / add to [28] cm.",
+  "dd9381680a": "Both have an area / of 12 square cm. / The *perimeters* are different. | A is [16] cm. / B is [14] cm.",
+  "fb4853a0e6": "Same area can have / *different perimeters*. | Same area means same perimeter: / [false]. / 5 × 5 = 25: [true].",
+  "d323df5fb9": "*Area* is inside: multiply. / *Perimeter* is around: add. | 8 × 3 = [24] square cm. / 8 + 3 + 8 + 3 / = [22] cm.",
+  "4104741a72": "I *split* the shape / into 2 rectangles. / Each side counts once. | 27 + 15 = [42] square m. / The 6 sides / add to [30] m.",
+  "ca5c54f00c": "Half of 20 is 10. / Length + width = 10. / Closer to a *square*, greater area. | 9 by 1 = [9]. / 7 by 3 = [21]. / 5 by 5 = [25] is greatest.",
+  "e2beab5c90": "*Area* is inside: multiply. / *Perimeter* is around: add. | 7 × 4 = [28] square cm. / 7 + 4 + 7 + 4 / = [22] cm.",
+  "c73f804aaf": "A *square* has / 4 equal sides. | 5 × 5 = [25] square m. / 4 × 5 = [20] m.",
+  "df39087420": "A fence goes *around*. / Around is perimeter. | I circle [perimeter].",
+  "f7624faed3": "*Divide* undoes multiply. / 9 × 4 = 36. | 36 ÷ 9 = [4] cm wide. / 9 + 4 + 9 + 4 / = [26] cm.",
+  "72fd12c09f": "I check the *area* / and the *perimeter*. | 6 by 4: area 24, / perimeter 20. / I circle [a] and [d].",
+  "61bd284cb2": "*Area* is inside: multiply. / *Perimeter* is around: add. | 9 × 8 = [72] square feet. / 9 + 8 + 9 + 8 / = [34] feet.",
+  "d585e8a6e6": "I *split* the shape / into 2 rectangles. / Each side counts once. | 30 + 9 = [39] square cm. / The 6 sides / add to [28] cm."
+ }
+}

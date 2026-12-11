@@ -1,0 +1,30 @@
+{
+ "slug": "g3-estimate-on-a-number-line-to-10000",
+ "scripts": {
+  "7c559d069a": "*Multiply* is equal groups. / 9 groups of 3. | 9 × 3 = [27].",
+  "83b7064dbf": "I read the *hour*, / then the minutes. / The long hand counts in 5s. | The minute hand on 9 / is [45] minutes. / It is [9:45].",
+  "28bf07ba61": "I count *all* the parts. / Then the parts not shaded. | 10 − 6 = [4]. / [4 tenths] are not shaded.",
+  "6a2360e571": "I count the *notes* first, / then the coins. | The notes: [QR 2]. / The coins: 25, [35] dh. / [QR 2 and 35 dh].",
+  "bac2e47f2f": "*Half* means / 2 equal parts. / Half of 10 is 5. | Half of 1,000 / is [500]. / 1,000 ÷ 2 = [500].",
+  "2c4888d59d": "*Half* means / 2 equal parts. / Half of 10 is 5. | Half of 10,000 / is [5,000]. / 10,000 ÷ 2 = [5,000].",
+  "b63b701ec3": "1 *fourth* is / half of a half. | Half of 100 is [50]. / Half of 50 is [25]. / 1 fourth of 100 is [25].",
+  "ee1c5da245": "I find the *midpoint* first. / Then the fourth marks. / Then I say an about number. | The midpoint is / [the end ÷ 2].",
+  "81a36153bd": "The *midpoint* / is halfway. / I divide the end by 2. | 100 ÷ 2 = [50]. / The midpoint is [50].",
+  "133cb0bdce": "Each jump is 1,000. / The arrow is *halfway* / from 1,000 to 2,000. | It is about [1,500].",
+  "c69bc4b545": "I check / the *jumps* first. / Each jump is 2,000. | The arrow is about [7,000], / not 6,500. / Teddy is [not right].",
+  "93ae541aea": "The *midpoint* / is halfway. / 4,500 is less than 5,000. | 4,500 is closer to [5,000] / than 2,500. / Just [left] of the midpoint.",
+  "a2efd46c07": "The *midpoint* / is halfway. / 7,300 is more than 5,000. | 7,300 is closer to [7,500] / than 5,000. / Just [left] of 7,500.",
+  "53fa7668dc": "I use the *midpoint* / and the ends. / 9,900 is nearly 10,000. | A = [1,200]. / B = [2,900]. / C = [9,900].",
+  "6fecdb398a": "The *midpoint* / is halfway. / The end is double. | 4,000 + 4,000 = [8,000]. / The end is [8,000].",
+  "1f99d731fb": "The *midpoint* / is halfway. / I divide the end by 2. | 1,000 ÷ 2 = [500]. / The midpoint is [500].",
+  "3e7f17786e": "Each jump is *100*. / I find the mark before / the arrow. | About [6,250]. / About [6,800].",
+  "1970c22e5b": "The *midpoint* is 5,000. / The arrow is past it, / nearly at 10,000. | It is about [9,000]. / 900 is near 0. / [Huan] is better.",
+  "1d29789175": "The *midpoint* / is halfway. | The midpoint is [5,000]. / 7,500 is halfway / from [5,000] to 10,000.",
+  "51e33e0471": "Each jump is *1,000*. / I count the jumps. | It is about [3,000].",
+  "d5ed2a4256": "The *midpoint* is 5,000. / Less is left. / More is right. | 3,000 is [left]. / 9,000 is [right].",
+  "033ecdc46a": "The *midpoint* is 3,500. / I use it to place / the numbers. | 3,450 is just [left] / of 3,500. / 3,900 is close to [4,000].",
+  "f59e9fd4b8": "The *midpoint* is 5,000. / The fourth marks are / 2,500 and 7,500. | A is about [1,000]. / B is about [7,000]. / C is about [9,900].",
+  "f82e2a81ef": "The *midpoint* / is halfway. / The end is double. | 3,000 + 3,000 = [6,000]. / The end is [6,000].",
+  "8592e010d9": "The *midpoint* / is halfway. / The arrow is just past 5,000. | It is closer to [5,000]. / It is about [6,000]."
+ }
+}

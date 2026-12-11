@@ -1,0 +1,31 @@
+{
+ "slug": "g5-fraction-line-plots",
+ "scripts": {
+  "590b188c86": "7 × 8 is / *double* 7 × 4. | 7 × 4 = 28. / Double 28 is [56]. / So 7 × 8 = [56].",
+  "ae217c76e2": "I count *1 layer*, / then the layers. | 1 layer: 4 × 2 = [8]. / 2 layers: 8 + 8 = [16]. / There are [16] cubes.",
+  "17ae23bd0e": "1 third of 12 / is 12 ÷ 3 = 4. / I need *2 thirds*. | 2 × 4 = [8]. / 2 thirds of 12 is [8].",
+  "6d0efb3343": "6,750 is between / 6,000 and 7,000. / *Halfway* is 6,500. | 6,750 is past halfway. / It rounds to [7,000].",
+  "28ba083739": "The line is in *fourths*. / I count 3 spaces / from 0. | The X is at / [3 fourths] inch.",
+  "7bf19c5a79": "The line is in *fourths*. / I count 3 spaces / from 0. | The X is at / [3 fourths] inch.",
+  "e6eaf077ca": "I count the *fourths*. / The part size stays. | 1 fourth, 2 fourths, / [3] fourths. / The sum is [3 fourths].",
+  "a7f46a0179": "I cut each half / into *4 equal parts*. | 1 half is / [4] eighths.",
+  "1c653af370": "Each X is / *one* piece of data. | There are [3] X's, / so [3] cups.",
+  "7a2171da4a": "Each X is *one* crayon. / I count the X's above 2. | There are [3] X's / above 2. / [3] crayons are 2 inches long.",
+  "81509bb604": "*One card, one X*, / above its fraction. | 1 fourth: [1] X. / 1 half: [2] X's. / 3 fourths: [3] X's, 1: [1] X.",
+  "b14b22b50e": "Each X is *1 half* liter. / 3 cups of 1 half liter. | 3 × 1 half = [3] halves. / 3 halves = [1 1/2] liters.",
+  "286560c992": "Each step is *1 eighth*. / 5 eighths is 5 steps / from 0. | There are [3] X's / above 5 eighths. / [3] ribbons.",
+  "5835a9a6ae": "*One card, one X*. / Each step is 1 half. | 1 half: [1] X. 1: [2] X's. / 1 and 1 half: [3] X's. / 2: [1] X.",
+  "63a85fe78b": "*Difference* means how much more. / Heaviest take away lightest. | 1 and 1 half − 1 half / = [1] kg.",
+  "27fa54744c": "Each X is *1 fourth* liter. / 4 fourths make 1 whole. | 4 × 1 fourth / = [4] fourths. / 4 fourths = [1] liter.",
+  "3c4cfad611": "Each X is *one* strip. / I count the X's above 1. | There are [3] X's / above 1. / [3] strips are 1 inch long.",
+  "46051152d8": "*Difference* means how much more. / Longest take away shortest. | 1 and 3 fourths − 3 fourths / = [1] inch.",
+  "b57b93738f": "Each X is *one* cup. / I add every X. / 2 fourths make 1 half. | 3 halves = [1 1/2]. / 1 half + 1 1/2 = [2]. / 2 + 1 = [3] liters.",
+  "ddc63b3db8": "Each X is *one* string. / I count the X's / above 3 fourths. | There are [3] X's. / [3] strings are 3 fourths inch.",
+  "6ad397cd5f": "Each X is *one* day. | There are [7] X's, / so [7] days.",
+  "588cd6d19d": "*One card, one X*, / above its number. | 1 half: [2] X's. / 1: [1] X. / 1 and 1 half: [3] X's.",
+  "8b91dfda5d": "Each X is *1 half* kg. / 2 halves make 1 whole. | 4 × 1 half = [4] halves. / 4 halves = [2] kg.",
+  "aa86eeb4ef": "*How many more* / means compare. / I subtract. | 4 X's above 3 eighths. / 2 X's above 1 eighth. / 4 − 2 = [2] more.",
+  "ad6dfd2fce": "I find the *total*. / Then I *share equally* / into 8 beakers. | 1 half + 2 + 1 1/2 / = [4] liters. / 4 ÷ 8 = [1 half] liter.",
+  "d8cd65d34a": "*Difference* means how much more. / Longest take away shortest. | 1 and 3 fourths − 1 fourth / = [1 and 1 half] feet."
+ }
+}

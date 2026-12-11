@@ -1,0 +1,29 @@
+{
+ "slug": "g5-understand-percentages",
+ "scripts": {
+  "e406f07ed7": "7 × 4 = 28. / 7 × 8 is *double* that. | Double 28 is [56]. / 7 × 8 = [56].",
+  "eb270830a8": "*Subtract undoes add*. / I undo + 15. | 42 − 15 = [27]. / a = [27].",
+  "c1029b4fc1": "I *divide* the top and bottom / by the same number, 2. | 6 ÷ 2 = [3]. / 8 ÷ 2 = [4]. / 6 eighths = [3 fourths].",
+  "40dcb97622": "Times 10: every digit / is worth *10 times* as much. | 3 ones become [3 tens]. / 3.6 × 10 = [36].",
+  "a53a1b63fc": "*Divide undoes multiply*. / 100 × 2 = 200. | 200 ÷ 100 = [2].",
+  "52a0864b98": "23 out of 100 / is 23 *hundredths*. | 23 hundredths = [0.23].",
+  "ef9e1b4964": "10 × 10 = 100. / I do the *same to the top*. | 6 × 10 = [60]. / 6 tenths = [60] hundredths.",
+  "84ea31de60": "*Percent* means out of 100. / Each small square is 1%. | The whole is [100%].",
+  "ae7d9d02e4": "*Percent* means out of 100. / I count tens, then ones. | 49 out of 100 / is [49%].",
+  "d5c88a6c7b": "The whole is *100%*. / I share it into 4 equal parts. | 100 ÷ 4 = [25]. / Each part is [25%].",
+  "d503f1ba31": "The bar is 100%. / It has 10 parts. / Each part is *10%*. | 6 parts is [60%], not 6%. / Tiny is not right: [No].",
+  "e5dedfcae4": "The whole is *100%*. / Shaded and not shaded make 100%. | [38%] is shaded. / 100 − 38 = [62]. / [62%] is not shaded.",
+  "bda986d0ff": "5 equal parts. / 100 ÷ 5 = 20. / Each part is *20%*. | 20, 40, [60]. / I circle [d], [60%].",
+  "7d0971650c": "I work out *each side*. / Is it 75%? | 50 + 25 = 75: [True]. / 3 × 25 = 75: [True]. / 100 − 20 = 80: [False].",
+  "77433b052f": "*Percent* means out of 100. / I count tens, then ones. | [81] out of 100 / is [81%].",
+  "dc182ef16c": "36% is 3 columns / and *6 squares*. | 100 − 36 = [64]. / [64%] is not shaded.",
+  "a11700527a": "The whole class is *100%*. / I add the parts I know. | 45 + 30 = [75]. / 100 − 75 = [25]. / [25%] come by car.",
+  "c9ab9e72ee": "*Percent* means out of 100. / Shaded and not shaded make 100%. | [54%] is shaded. / 100 − 54 = [46]. / [46%] is not shaded.",
+  "e1b9b1981c": "5 equal parts. / 100 ÷ 5 = 20. / Each part is *20%*. | 20, [40]. / [40%] is shaded.",
+  "61c41e14f8": "Each part is *10%*. / I count in tens. | 9 parts is [90%].",
+  "302d5518bf": "8 parts is 80%. / *Half a part* is 5%. | I shade [8] parts / and [half] of the next part.",
+  "d16a6679e1": "The bar has *10 parts*. / 100 ÷ 10 = 10. | 1 part is [10%], not 1%. / I circle [No].",
+  "34c6f655f2": "I work out *each one*. / Is it 80%? | 4 × 20%, 100% − 20% / and 50% + 30% are [80%]. / 8 × 1% is [8%].",
+  "620e3d1d56": "I start from a *friendly* %: / 50% or 100%. | 65% = 50% + [15%]. / 65% = 100% − [35%]."
+ }
+}

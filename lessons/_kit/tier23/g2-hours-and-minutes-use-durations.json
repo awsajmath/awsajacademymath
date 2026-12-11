@@ -1,0 +1,30 @@
+{
+ "slug": "g2-hours-and-minutes-use-durations",
+ "lines": {
+  "572f9a1100": "Smaller: 4 × 2 first (double 4). Then 9 × 2 as double 9.",
+  "039bc381b6": "Prerequisite first: morning to noon is 12 hours. Then noon to midnight is 12 more.",
+  "c126349bce": "Give the first step: 6 + 7 = 13, exchange for 1 ten, is written. Student adds the tens.",
+  "de0a99525c": "Prerequisite first: 1 kg = 1,000 g. Then compare 1,000 g and 900 g, then 2 kg.",
+  "0ed91ae42a": "Smaller: 4:55 to 5:00 first (5 minutes). Then 4:45 to 5:00.",
+  "883603e743": "Pattern first: count in 5s around the clock, one jump per number. Stop at 12: 60.",
+  "476f9e116f": "Give the first step: 45 − 10 = 35 is written. Student takes away 5.",
+  "a943671c7d": "Act it out: walk a floor time line from 6:45. Jump 1 hour, then 15, then 8.",
+  "7c77f90957": "Smaller: 4:10 + 10 minutes first (4:20). Then count on 15 more.",
+  "1617e0a34c": "Give the first step: 6:45 + 1 hour = 7:45 is written. Student jumps 15 to 8:00, then 8.",
+  "c34066de51": "Give the first step: back 1 hour is 7:45 is written. Student counts back 30 minutes.",
+  "0263c993d1": "Smaller: 4:10 + 20 minutes first (4:30). Then count on 25 more.",
+  "ec7d6ad338": "Give the first step: 11:49 to 12:00 is 11 minutes is written. Student counts on 41.",
+  "bbb4a13992": "Prerequisite first: 60 minutes is 1 hour. Then ask, 75 is 60 and how many more?",
+  "0777fcc6f8": "Give the first step: 75 minutes = 1 hour and 15 minutes is written. Student counts on from 5:00.",
+  "c9d98816be": "Smaller: 9:15 + 15 minutes first (9:30). Then 15 more.",
+  "80645b37d9": "Give the first step: 1:30 to 2:00 is 30 minutes is written. Student counts on 15.",
+  "c8b03bb031": "Give the first step: back 1 hour is 6:10 is written. Student counts back 10 minutes.",
+  "80acd1e4f3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f6d98d45c0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "eed13a2a25": "Smaller: 3:10 + 10 minutes first (3:20). Then 10 more. Then draw the hands.",
+  "df9a67c303": "Choice of 2: show only b and c. Count on 40 minutes from 12:00.",
+  "ef8c1e77db": "Give the first step: 10:50 to 11:00 is 10 minutes is written. Student counts on 25.",
+  "8972f5e396": "Smaller: count back 10 minutes from 10:50 first (10:40). Then 20 more.",
+  "b136443afb": "Give the first step: 90 minutes = 1 hour and 30 minutes is written. Student counts on from 3:00."
+ }
+}

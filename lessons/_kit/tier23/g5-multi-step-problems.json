@@ -1,0 +1,33 @@
+{
+ "slug": "g5-multi-step-problems",
+ "lines": {
+  "0438ebd9f7": "Give the split: 12 × 10 = 120 is written. Student adds one more 12.",
+  "a0a34446fc": "Say it first: 2 apples and 1 apple is 3 apples. Then 2 fifths and 1 fifth.",
+  "6c3f20c95a": "Smaller: 236 × 4 first (944). Then add 1,000 × 4.",
+  "6eb60249a5": "Smaller: 1 and 3 fourths first (7 fourths). Then 2 and 3 fourths.",
+  "7592320bad": "Give the first step: 2 wholes = 8 fourths is written. Student adds 3 fourths.",
+  "39ae8af3b3": "Give the first step: 2 thirds = 4 sixths is written. Student adds 1 sixth.",
+  "169db36e07": "Give the first step: 3 and 1 fourth = 2 and 5 fourths is written. Student subtracts.",
+  "9e9a60d863": "Give the first step: 1 third = 2 sixths is written. Student subtracts, then simplifies.",
+  "2c1bdfea87": "Smaller: a common denominator for 2 and 6 first (6). Then add 9: count in 9s, 9, 18.",
+  "cb7109570b": "Give the first step: 15/18, 22/18 and 9/18 are written. Student adds, then subtracts.",
+  "ad51b0f753": "Fewer: do step 1 only (green: 2 thirds + 3 fifths). Then give the purple total, 5 twelfths.",
+  "e519e73e40": "Give the first step: 1 fifth = 4 twentieths and 3 fourths = 15 twentieths are written. Student adds.",
+  "1bfb91559d": "Give the first step: 2 and 1 half = 2 and 4 eighths is written. Student exchanges 1 whole, then subtracts.",
+  "9abbe439f4": "Smaller: 3 + ? = 10 first (7). Then 3 and 1 fourth + ? = 10.",
+  "aec55436c1": "Give the first step: 27 sixths, 8 sixths and 13 sixths are written. Student subtracts.",
+  "31181e7f5f": "Give the first step: 2 thirds = 8 twelfths and 1 sixth = 2 twelfths are written. Student adds.",
+  "ed64bab302": "Give the first step: 1 half = 2 fourths is written. Student subtracts the wholes, then the parts.",
+  "cecef09383": "Give the first step: 7 fourths, 2 fourths and 1 fourth are written. Student works left to right.",
+  "189b7320e8": "Pair it: 2 + 3 and 3 + 2 first. Then ask, are the parts the same on both sides?",
+  "604ee4a95e": "Give the first step: 2 fifths = 4 tenths and 1 and 1 tenth = 11 tenths are written. Student subtracts.",
+  "155822a78f": "Give the first step: 2 and 1 half = 2 and 2 fourths is written. Student exchanges, then subtracts.",
+  "52cf07eafb": "Give the first step: 3 sixths and 2 sixths are written. Student adds 1 sixth.",
+  "59ae85e695": "Give the first step: 1 and 1 half = 1 and 2 fourths is written. Student adds 3 fourths.",
+  "c9e08ddc60": "Fewer: take away 3 fourths only first (28 eighths − 6 eighths). Then take away the rest.",
+  "64a72c70f3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "269b55c774": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "33befdab97": "Fewer: do the pour out only first (18 eighths − 3 eighths). Then add 4 eighths.",
+  "7cab2ebff0": "Give the first step: used = 3 and 3 fourths m is written. Student subtracts from 5."
+ }
+}

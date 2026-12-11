@@ -1,0 +1,30 @@
+{
+ "slug": "g4-equivalent-fractions-and-decimals-hundredths",
+ "lines": {
+  "bb510fa28d": "Give the first step: 6 × 10 = 60 is written. Student takes away 1 six.",
+  "a49529ba8e": "Pattern first: count in 7s to 42 on fingers: 7, 14, 21, 28, 35, 42. Ask, is 42 in the count?",
+  "a7e88241ec": "Smaller: 1 fifth or 2 fifths first. Ask, which has more parts?",
+  "533a8a2b68": "Smaller: a 2 by 8 rectangle first (16). Then 6 rows of 8.",
+  "4b5f724188": "Choice of 2: 0.4 or 0.04? Say 4 tenths has 1 place after the point.",
+  "88353bdd0e": "Prerequisite first: 1 column is 10 squares. Count 10 columns in tens: 10, 20 ... 100.",
+  "ea43e47ab8": "Smaller: 0.08 first. Which digit is in the hundredths place? Then 19.08.",
+  "2567d2190f": "Prerequisite first: 1 square = 0.01, 1 column = 0.1. Then 47 hundredths.",
+  "9ee4d0f2e4": "Choice of 2: 0.9 or 0.09? Say 9 hundredths has no full column.",
+  "b6a4ca436c": "Smaller: 1 column and 1 square first (11 hundredths). Then 41.",
+  "41fc0fdaf4": "Smaller: 51 hundredths = 0.51 first. Then add the full square: 1.51.",
+  "c24be1afe4": "Smaller: 1 column and 7 squares first (0.17). Then 27 hundredths.",
+  "a647c55d63": "Pair it: 7 columns = 0.7, then 7 squares = 0.07. Ask, which is less?",
+  "6ff462e665": "Smaller: halfway between 3 and 4 is 3.5 first. Then halfway between 0.3 and 0.4.",
+  "e0433adfc8": "Fewer: do 40 hundredths = 0.4 only. Ask, how many full columns?",
+  "730e5d582f": "Smaller: 6 columns only first (0.6). Then add 3 squares.",
+  "0ab9034984": "Choice of 2: 0.5 or 0.05? Say 5 hundredths has no full column.",
+  "92f8495172": "Fewer: do 0.39 only. Then 0.04.",
+  "0fafcfbbc8": "Fewer: do 0.6 = 60 hundredths only. Ask, how many full columns?",
+  "b8a60ec7bf": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f88fb3790c": "Fewer: do 7 tenths only (1 place). Then 52 hundredths (2 places).",
+  "6b1b12a1f8": "Smaller: 23 hundredths = 0.23 first. Then add 2 full squares.",
+  "e199fa0e94": "Choice of 2: 0.7 or 0.07? Say 7 hundredths has 2 places after the point.",
+  "075d119180": "Smaller: 0.27 first (2 tenths, 7 hundredths). Then 4.27.",
+  "d91453cb0a": "Partly done: give 2.__ with the wholes written; the student writes the 55 hundredths."
+ }
+}
