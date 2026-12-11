@@ -148,7 +148,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Two steps for × 600.", say="“600 is 6 × 100.”", student="“12 times 600 is 7,200.”",
         ell="Frame: “600 is ___ times ___.”", tier2="Multiplication chart for 12 × 6.",
         watch="Splitting 600 as 60 × 100. Response: “60 × 100 is 6,000.”"),
-    _gd(point="Two steps for ÷ 200.", say="“200 is 2 × 100.”", student="“6,400 divided by 200 is 32.”",
+    _gd(point="Two steps for ÷ 200.", steps="1. Split 200 = 2 × 100. 2. 6,400 ÷ 100 = 64. 3. 64 ÷ 2 = 32.", say="“200 is 2 × 100.”", student="“6,400 divided by 200 is 32.”",
         ell="Frame: “To divide by 200, I divide by ___ and then by ___.”", tier2="Halve 64 with counters.",
         watch="Writing 64 and stopping. Response: “Is there a second step?”"),
     _gd(point="Both division steps divide (Jack).", say="“What did Jack do in step 2?”", student="“Brett is right. Jack multiplied instead of dividing.”",

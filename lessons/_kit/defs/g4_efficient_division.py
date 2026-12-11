@@ -149,7 +149,7 @@ for p, g in zip(L["ido"], [
         watch="Agreeing with Tiny. Response: “Does 28 × 6 make 252?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="÷ 9 is ÷ 3, then ÷ 3.", say="“What times what makes 9?”", student="“9 = 3 × 3, so I divide by 3, then by 3.”",
+    _gd(point="÷ 9 is ÷ 3, then ÷ 3.", steps="1. 9 = 3 × 3, so divide by 3, then by 3. 2. 36 ÷ 3 = 12. 3. 12 ÷ 3 = 4.", say="“What times what makes 9?”", student="“9 = 3 × 3, so I divide by 3, then by 3.”",
         ell="Partner A says step 1, partner B says step 2.", tier2="Counters.",
         watch="Splitting 9 as 4 + 5. Response: “Split with ×.”"),
     _gd(point="Two ways to split 8.", say="“Why do both work?”", student="“Both are right because 2 × 4 and 2 × 2 × 2 make 8.”",
