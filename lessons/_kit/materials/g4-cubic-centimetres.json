@@ -1,0 +1,243 @@
+{
+ "slug": "g4-cubic-centimetres",
+ "title": "Cubic centimeters",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "cm_cubes",
+  "base10_flats",
+  "base10_units",
+  "cubes",
+  "plates",
+  "paper_to_fold",
+  "shapes_3d",
+  "grid_paper",
+  "counters",
+  "fraction_pieces",
+  "tiles"
+ ],
+ "materials": [
+  {
+   "id": "cm_cubes",
+   "item": "Centimeter cubes",
+   "amount": "12 cubes per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "real",
+   "print_instead": "cube nets or 1 cm squares",
+   "used_in": "lesson",
+   "example": "Give centimeter cubes.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "... 16 more"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "The cube fills space (cm³); the square is flat (cm²).",
+   "sources": [
+    "You Do (slide 18)",
+    "6 · ★★"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "The cube fills space (cm³); the square is flat (cm²).",
+   "sources": [
+    "You Do (slide 18)",
+    "6 · ★★"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build any solid with 11 cubes (e.g. 4 by 2 and 3 on top).",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 17)",
+    "You Do (slide 18)",
+    "You Do (slide 19)",
+    "... 5 more"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Take it apart and count into a cup: 5.",
+   "sources": [
+    "I Do (slide 7)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hold 1 cube and 1 paper square.",
+   "sources": [
+    "You Do (slide 18)",
+    "6 · ★★"
+   ]
+  },
+  {
+   "id": "shapes_3d",
+   "item": "3D shapes (solids)",
+   "amount": "6 per group of 3 or 4 (24 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 6,
+   "class_total": 24,
+   "type": "real",
+   "print_instead": "nets printed on card",
+   "used_in": "lesson",
+   "example": "Build a solid with 8 cubes, e.g. 2 by 2 by 2.",
+   "sources": [
+    "You Do (slide 19)",
+    "7 · ★★★",
+    "Exit 2"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Draw one cube on the dot paper, then add the others.",
+   "sources": [
+    "You Do (slide 19)",
+    "7 · ★★★",
+    "Exit 2",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 9 rows of 6 counters.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "fraction_pieces",
+   "item": "Fraction strips or pieces",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fraction strips: lay 2 fifth pieces and 1 more fifth piece.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "6 tiles per student (66 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 6,
+   "class_total": 66,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Cover the rectangle with 1 cm square tiles: 6 tiles.",
+   "sources": [
+    "Warm-up 2",
+    "Check 7"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-cubic-centimetres/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-cubic-centimetres/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "volume",
+   "name": "Volume explorer"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  },
+  {
+   "id": "shapes3d",
+   "name": "3D shapes"
+  },
+  {
+   "id": "dots",
+   "name": "Dot paper / dot cards"
+  }
+ ],
+ "support_line": "Centimeter cubes, isometric dot paper, a 2 by 2 by 2 cube to take apart.",
+ "problems_scanned": 38
+}

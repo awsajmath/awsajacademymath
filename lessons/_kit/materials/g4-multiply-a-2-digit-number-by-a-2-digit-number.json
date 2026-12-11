@@ -1,0 +1,209 @@
+{
+ "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+ "title": "Multiply a 2-digit number by a 2-digit number",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "cubes",
+  "mult_chart",
+  "grid_paper",
+  "counters",
+  "coins_notes",
+  "clock"
+ ],
+ "materials": [
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Round: 28 is about 30, 41 is about 40. Make 30 × 40 = 1,200 with base 10 flats (12 hundreds).",
+   "sources": [
+    "I Do (slide 8)",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "On squared paper, outline a 32 by 21 rectangle (or lay base 10 rods and cubes in an area model).",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 11)",
+    "You Do (slide 12)",
+    "You Do (slide 13)",
+    "1 · ★",
+    "... 6 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 7 groups of 3 tens rods: 21 tens.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 7)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 11)",
+    "You Do (slide 12)",
+    "You Do (slide 13)",
+    "1 · ★",
+    "... 6 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 8 groups of 7 cubes: 56.",
+   "sources": [
+    "You Do (slide 11)",
+    "1 · ★"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Squared paper grids (write exchanged digits small in the dashed strip under each row), area model, multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "On squared paper, outline a 32 by 21 rectangle (or lay base 10 rods and cubes in an area model).",
+   "sources": [
+    "I Do (slide 7)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 12)",
+    "You Do (slide 13)",
+    "2 · ★★",
+    "3 · ★★★",
+    "Exit 1",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 7 rows of 9 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put out 3 coins of QR 0.50 and 1 coin of QR 0.10.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Set a clock to 3:40.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  }
+ ],
+ "support_line": "Squared paper grids (write exchanged digits small in the dashed strip under each row), area model, multiplication chart.",
+ "problems_scanned": 31
+}

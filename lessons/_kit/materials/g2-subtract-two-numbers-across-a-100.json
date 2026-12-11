@@ -1,0 +1,214 @@
+{
+ "slug": "g2-subtract-two-numbers-across-a-100",
+ "title": "Subtract two numbers (across a 100)",
+ "grade": "G2",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "counters",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "pv_chart",
+  "cubes",
+  "coins_notes",
+  "stickers"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 451 with place value counters (only 451).",
+   "sources": [
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 537 with counters.",
+   "sources": [
+    "Check 6",
+    "We Do (slide 11)",
+    "You Do (slide 16)",
+    "3 · ★★★",
+    "You Do (slide 21)",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 2 cube towers: Hamad 528 (5 flats, 2 rods, 8 cubes) and Ali shorter.",
+   "sources": [
+    "We Do (slide 13)",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "15 rods per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay out 13 ten rods.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Check 5",
+    "We Do (slide 13)",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 2 cube towers: Hamad 528 (5 flats, 2 rods, 8 cubes) and Ali shorter.",
+   "sources": [
+    "We Do (slide 13)",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Place value counters, base 10 and a place value chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a sticker on each face of a real cube.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay out five 10 dh coins.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "stickers",
+   "item": "Stickers or sticky notes",
+   "amount": "5 stickers per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a sticker on each face of a real cube.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g2-subtract-two-numbers-across-a-100/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g2-subtract-two-numbers-across-a-100/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g2-subtract-two-numbers-across-a-100/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "pv100",
+   "name": "Place value counter 100"
+  },
+  {
+   "id": "pv10",
+   "name": "Place value counter 10"
+  },
+  {
+   "id": "pv1",
+   "name": "Place value counter 1"
+  },
+  {
+   "id": "flat",
+   "name": "Hundred flat (base-10)"
+  }
+ ],
+ "support_line": "Place value counters, base 10 and a place value chart.",
+ "problems_scanned": 35
+}

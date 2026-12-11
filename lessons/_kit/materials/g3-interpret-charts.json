@@ -1,0 +1,210 @@
+{
+ "slug": "g3-interpret-charts",
+ "title": "Interpret charts",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "hundred_chart",
+  "paper_to_fold",
+  "ruler",
+  "grid_paper",
+  "straws",
+  "clock",
+  "nonstandard_units"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 10 counters on each paper circle.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "Check 6",
+    "I Do (slide 7)",
+    "We Do (slide 9)",
+    "You Do (slide 11)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "... 8 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build towers of cubes: 6, 3, 8, 5.",
+   "sources": [
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "You Do (slide 12)",
+    "You Do (slide 15)",
+    "You Do (slide 17)",
+    "You Do (slide 18)",
+    "2 · ★",
+    "5 · ★★",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Rulers, squared paper, counters for the key, a hundred square to count in 2s and 4s.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 4 counters on each paper circle. Count all the counters.",
+   "sources": [
+    "I Do (slide 7)",
+    "We Do (slide 9)",
+    "You Do (slide 11)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 16)",
+    "1 · ★",
+    "3 · ★",
+    "... 3 more"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Stand a ruler next to the scale.",
+   "sources": [
+    "I Do (slide 8)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Rulers, squared paper, counters for the key, a hundred square to count in 2s and 4s.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Make a square with 4 straws, each 5 cm.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Use a clock.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "nonstandard_units",
+   "item": "Small objects to measure with (paper clips, blocks, hand spans)",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "paper clip strip cards",
+   "used_in": "warm-up or check only",
+   "example": "Make tally marks with lolly sticks: 2 gates of 5 and 3 more.",
+   "sources": [
+    "Check 7"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-interpret-charts/sheet.pdf",
+   "amount": "1 per student"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "barchart",
+   "name": "Bar graph"
+  },
+  {
+   "id": "tally",
+   "name": "Tally chart"
+  },
+  {
+   "id": "datatable",
+   "name": "Table"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "fractionbar",
+   "name": "Fraction bars"
+  }
+ ],
+ "support_line": "Rulers, squared paper, counters for the key, a hundred square to count in 2s and 4s.",
+ "problems_scanned": 36
+}

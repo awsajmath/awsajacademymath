@@ -1,0 +1,143 @@
+{
+ "slug": "g4-percentages-as-fractions",
+ "title": "Percentages as fractions",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "hundred_chart",
+  "paper_to_fold",
+  "grid_paper",
+  "counters",
+  "plates"
+ ],
+ "materials": [
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Shade each pair on 2 hundred squares.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "... 6 more"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Shade 50 squares. Fold the square in half.",
+   "sources": [
+    "I Do (slide 7)",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "3 · ★★★",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fold a hundred square into 5 equal strips.",
+   "sources": [
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "3 · ★★★",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Share 20 counters into 4 cups.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "Check 5"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Share 20 counters into 4 cups.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-percentages-as-fractions/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-percentages-as-fractions/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "decimalgrid",
+   "name": "Decimal grid"
+  },
+  {
+   "id": "fractionbar",
+   "name": "Fraction bars"
+  },
+  {
+   "id": "fractionlines",
+   "name": "Compare fraction lines"
+  },
+  {
+   "id": "hundred",
+   "name": "100 square / 120 chart"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "Hundred squares, tenths and fifths bars, a decimal grid on the board.",
+ "problems_scanned": 34
+}

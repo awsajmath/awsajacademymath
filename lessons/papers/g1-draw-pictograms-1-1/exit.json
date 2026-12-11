@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Draw pictograms (1-1)",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Draw_pictograms_1_1-exit-1",
+   "n": 1,
+   "prompt": "Complete the pictogram. Use the numbers.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture.",
+   "ccss": "1.MD.C.4, 2.MD.D.10",
+   "source_lesson": {
+    "title": "Draw pictograms (1-1)",
+    "url": "lessons/g1-draw-pictograms-1-1/",
+    "problem": "Exit 1"
+   },
+   "answer": "blue 5, red 3 circles",
+   "answer_full": "blue 5, red 3 circles",
+   "svg": "<svg data-write=\"1\" data-track=\"0\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 554.0 269.0\" width=\"554\" height=\"252\"><g transform=\"translate(311.0,0)\"><text x=\"6.0\" y=\"39.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">Key:</text><circle cx=\"88.4\" cy=\"30.0\" r=\"18.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"120.4\" y=\"39.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">= 1 vote</text></g><rect x=\"2\" y=\"68\" width=\"130\" height=\"60\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"67.0\" y=\"107.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Color</text><rect x=\"132\" y=\"68\" width=\"102\" height=\"60\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"183.0\" y=\"107.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Votes</text><rect x=\"234\" y=\"68\" width=\"316\" height=\"60\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"392.0\" y=\"107.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Pictogram</text><rect x=\"2\" y=\"128\" width=\"130\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"67.0\" y=\"167.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">blue</text><rect x=\"132\" y=\"128\" width=\"102\" height=\"60\" fill=\"#f7f7f7\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"183.0\" y=\"167.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">5</text><rect x=\"238\" y=\"129\" width=\"117\" height=\"78\" fill=\"white\" fill-opacity=\"0\" stroke=\"none\" data-cell=\"1\"/><rect x=\"234\" y=\"128\" width=\"316\" height=\"60\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><rect x=\"2\" y=\"188\" width=\"130\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"67.0\" y=\"227.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">red</text><rect x=\"132\" y=\"188\" width=\"102\" height=\"60\" fill=\"#f7f7f7\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><text x=\"183.0\" y=\"227.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">3</text><rect x=\"238\" y=\"189\" width=\"117\" height=\"78\" fill=\"white\" fill-opacity=\"0\" stroke=\"none\" data-cell=\"1\"/><rect x=\"234\" y=\"188\" width=\"316\" height=\"60\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/></svg>",
+   "inline_answer": true,
+   "teacher": {
+    "introduce": "In this problem we draw from a table.",
+    "ell": "Read the table aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G1_Draw_pictograms_1_1-exit-2",
+   "n": 2,
+   "prompt": "1 circle = 1 vote. How many circles do you draw for 8 votes?",
+   "kind": "number",
+   "answer_line": "___ circles",
+   "read_aloud": "Say: \"1 circle = 1 vote. How many circles do you draw for 8 votes?\"",
+   "ccss": "1.MD.C.4, 2.MD.D.10",
+   "source_lesson": {
+    "title": "Draw pictograms (1-1)",
+    "url": "lessons/g1-draw-pictograms-1-1/",
+    "problem": "Exit 2"
+   },
+   "answer": "8 circles",
+   "answer_full": "8 circles",
+   "work": "<p class=\"big\"><span class=\"box sm\"></span> circles</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we use the key.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

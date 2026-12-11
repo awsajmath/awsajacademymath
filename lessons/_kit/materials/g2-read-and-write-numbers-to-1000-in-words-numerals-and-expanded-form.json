@@ -1,0 +1,209 @@
+{
+ "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+ "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+ "grade": "G2",
+ "class_size": 10,
+ "manipulatives": [
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "pv_chart",
+  "word_cards",
+  "paper_to_fold",
+  "clock",
+  "objects"
+ ],
+ "materials": [
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "4 flats per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 406 with blocks: 4 flats, 0 rods, 6 cubes.",
+   "sources": [
+    "Check 6",
+    "We Do (slide 10)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "2 · ★",
+    "3 · ★",
+    "You Do (slide 28)",
+    "You Do (slide 29)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay 10 rods on a hundred flat. They cover it exactly.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5",
+    "Check 6",
+    "We Do (slide 10)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "2 · ★",
+    "3 · ★",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 56. Take away 2 rods and 3 cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5",
+    "We Do (slide 10)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "2 · ★",
+    "3 · ★",
+    "You Do (slide 28)"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put the pieces on a place value chart.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "Exit 1",
+    "Exit 2",
+    "... 9 more"
+   ]
+  },
+  {
+   "id": "word_cards",
+   "item": "Word or picture cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Base-ten blocks, a place value chart, number word cards. EE access: read and match numerals 1 to 30 first.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fold a paper shape. Lay one part on the other.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Set a toy clock to 7 o’clock.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "warm-up or check only",
+   "example": "Set a toy clock to 7 o’clock.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "flat",
+   "name": "Hundred flat (base-10)"
+  },
+  {
+   "id": "rod",
+   "name": "Ten rods (base-10)"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  },
+  {
+   "id": "hundred",
+   "name": "100 square / 120 chart"
+  }
+ ],
+ "support_line": "Base-ten blocks, a place value chart, number word cards. EE access: read and match numerals 1 to 30 first.",
+ "problems_scanned": 42
+}

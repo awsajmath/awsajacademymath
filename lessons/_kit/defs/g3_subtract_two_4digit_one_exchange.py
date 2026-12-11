@@ -54,7 +54,7 @@ L = dict(
         dict(prompt="Sam says 364 − 82 = 382. True or false?", svg=colm("364", "  82", M), work=TF, a="False. 364 − 82 = 282",
              notes="ASK: 'Tens: 6 − 8? Exchange 1 hundred for 10 tens: 16 − 8 = 8.' SAY: 'A hundred was exchanged, so there are only 2 hundreds left.' 282."),
         dict(prompt="A school has QR 450. It spends QR 280 on books. How much money is left?", svg="", work=fr("QR 450 − QR 280 = QR {B}"), a="QR 170", calc=False,
-             notes="ASK: 'Spends: subtract.' Ones 0 − 0 = 0. Tens 5 − 8: exchange 1 hundred, 15 − 8 = 7. Hundreds 3 − 2 = 1. QR 170."),
+             notes="ASK: 'Take away: the money spent goes.' Ones 0 − 0 = 0. Tens 5 − 8: exchange 1 hundred, 15 − 8 = 7. Hundreds 3 − 2 = 1. QR 170."),
     ],
     youdo=[
         dict(stars=1, prompt="Complete the column subtraction.", svg=colm("476", "158", M), work="", a="318"),
@@ -157,7 +157,7 @@ for p, g in zip(L["wedo"], [
         point="When a hundred is exchanged, the hundreds digit is 1 less.", student="“False. A hundred was exchanged, so the answer is 282.”",
         ell="Pre-teach “true” and “false” with a thumbs up and down.", tier2="Counters for 364: swap a hundred.",
         watch="Agreeing with Sam. Response: “How many hundreds are left after the exchange?”"),
-    _gd(intro="In this problem a school spends money on books.", steps=["Spends: subtract.", "Tens: 5 − 8? Exchange: 15 − 8 = 7.", "Hundreds: 3 − 2 = 1.", "QR 170 is left."], tools=[C(450, 280), {"k": "barmodel", "mode": "partwhole", "whole": 450, "parts": [280, "?"]}],
+    _gd(intro="In this problem a school spends money on books.", steps=["Take away: the money spent goes.", "Tens: 5 − 8? Exchange: 15 − 8 = 7.", "Hundreds: 3 − 2 = 1.", "QR 170 is left."], tools=[C(450, 280), {"k": "barmodel", "mode": "partwhole", "whole": 450, "parts": [280, "?"]}],
         point="Left after spending: the whole minus the part spent.", student="“QR 170 is left.”",
         ell="Pre-teach “spends” and “left” with play money.", tier2="Bar model: QR 450 split into 280 and ?.",
         watch="Adding. Response: “Does the school have more or less money now?”"),

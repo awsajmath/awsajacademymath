@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Four operations with mass",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Four_operations_with_mass-exit-1",
+   "n": 1,
+   "prompt": "A toy car is 40 g. A toy bus is 50 g. Find the total mass.",
+   "kind": "number",
+   "answer_line": "___ g",
+   "read_aloud": "Say: \"A toy car is 40 g. A toy bus is 50 g. Find the total mass.\"",
+   "ccss": "3.MD.A.2",
+   "source_lesson": {
+    "title": "Four operations with mass",
+    "url": "lessons/g1-four-operations-with-mass/",
+    "problem": "Exit 1"
+   },
+   "answer": "90 g",
+   "answer_full": "90 g",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> g</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find a total.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G1_Four_operations_with_mass-exit-2",
+   "n": 2,
+   "prompt": "There are 6 bags of flour. Each bag is 2 kg. Find the total mass.",
+   "kind": "number",
+   "answer_line": "___ kg",
+   "read_aloud": "Say: \"There are 6 bags of flour. Each bag is 2 kg. Find the total mass.\"",
+   "ccss": "3.MD.A.2",
+   "source_lesson": {
+    "title": "Four operations with mass",
+    "url": "lessons/g1-four-operations-with-mass/",
+    "problem": "Exit 2"
+   },
+   "answer": "12 kg",
+   "answer_full": "12 kg",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> kg</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we count equal bags.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}
