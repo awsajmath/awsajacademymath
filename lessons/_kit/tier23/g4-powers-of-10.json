@@ -1,0 +1,32 @@
+{
+ "slug": "g4-powers-of-10",
+ "lines": {
+  "0289bf927a": "Give the fact: 6 × 8 = 48 is written. Student says 48 ÷ 6.",
+  "f58c805a8c": "Smaller: 7:15 to 7:45 first (30 minutes). Then 5 more to 7:50.",
+  "c7498f7e74": "Prerequisite first: 6 + 6 + 6 + 6 = 24. Then say it as 4 × 6.",
+  "bdd9dd64c3": "Point: student points to each square corner and counts 1, 2, 3, 4.",
+  "1f8f64a615": "Pattern first: 10 ones make 1 ten, 10 tens make 1 hundred. Then fill the blank.",
+  "6ee5d6b421": "Smaller: 2 × 10 = 20 first, then 6 × 10.",
+  "6aed695a8e": "Say it first: say ones, tens, hundreds, thousands from the right. Then point to the gap.",
+  "26d47fbad1": "Smaller: 5 × 10 = 50 first. Then 513 × 10 = 5,130.",
+  "acd8d30501": "Smaller: 13 × 10 = 130 first. Then 513 × 10, then × 100.",
+  "425946705e": "Pattern first: 1, 10, 100, 1,000. Then 6, 60, 600, 6,000.",
+  "5b2c085b89": "Give the first step: 361 × 10 = 3,610 is written. Student moves 1 more place.",
+  "b5102b75fc": "Smaller: 100 is 10 tens first. Then 200, then 1,000.",
+  "2d4f800d18": "Smaller: 4 and 40 first. Ask, how many times the size? Then 43 and 430.",
+  "2e1c9a7546": "Smaller: one-tenth of 40 is 4 first. Then 430.",
+  "549d506a48": "Give the first step: 6 × 10 = 60 is written. Student does 60 × 10, then compares with 120.",
+  "2ca29e2ec5": "Smaller: 74 × 10 = 740 first. Then 274 × 10.",
+  "966ebaf396": "Smaller: 8 × 10 = 80 first. Then 58 × 10.",
+  "d13df577be": "Smaller: 306 × 10 = 3,060 first. Then 1,306 × 10.",
+  "a425f75201": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3bc1495e6b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c4fd69ec1f": "Smaller: 1,000 is 10 hundreds first. Then 2,000, then 5,200.",
+  "ab9c0094b3": "Smaller: one-tenth of 7,000 is 700 first. Then 7,200.",
+  "816173904c": "Choice of 2: show only 350 and 3,500. Student moves 2 places left.",
+  "02de62894a": "Give the first step: the 5 in 3,452 is worth 50 is written. Student finds 500.",
+  "24d4b64541": "Fewer: do 8 only (8 × 10 = 80). Then 15.",
+  "e8a5bf4cd6": "Smaller: 3 boxes of 100 = 300 first. Then 30 boxes.",
+  "84108ab3b3": "Give the first step: 4 × 10 = 40 is written. Student does 40 × 10, then 4 × 20."
+ }
+}

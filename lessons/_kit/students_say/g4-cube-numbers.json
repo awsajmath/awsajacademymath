@@ -1,0 +1,31 @@
+{
+ "slug": "g4-cube-numbers",
+ "scripts": {
+  "53cdd28dd6": "8 is double 4. / So 7 × 8 is / *double* 7 × 4. | 7 × 4 = [28]. / Double 28 is [56]. / 7 × 8 = [56].",
+  "e56da1f199": "6 *squared* is / 6 × 6: / 6 rows of 6. | 6 squared = [36].",
+  "2fd0412fb3": "10 ones make 1 ten. / I *exchange* 10 ones for 1 ten. | 6 + 5 = 11. / 476 + 315 = [791].",
+  "1934ac9484": "1 *fourth* is 1 of 4 / equal parts. / I divide by 4. | 20 ÷ 4 = [5]. / 1 fourth of 20 is [5].",
+  "fae4c61b4f": "1 *fourth* is 1 of 4 / equal parts. / I divide by 4. | 20 ÷ 4 = [5]. / 1 fourth of 20 is [5].",
+  "11c7ce5f97": "3 *squared* means / 3 × 3: / 3 rows of 3. | 3 × 3 = [9]. / 3 squared is [9].",
+  "6f6e28d4bb": "6 × 6 is / *6 rows* of 6. | 6 × 6 = [36].",
+  "0074a223e8": "I *split* 16 / into 10 and 6. | 10 × 4 = [40]. / 6 × 4 = [24]. / 16 × 4 = [64].",
+  "487ffa8466": "A *cube number* is / a number × itself × itself. / The small 3 never means × 3. | 2 squared = [4]. / 2 × 2 × 2 = [8]. / 4 × 4 × 4 = [64].",
+  "e4e14e2f60": "A cube has / the *same number* / along each edge. | 2 × 2 × 2 = [8]. / [8] is a cube number.",
+  "477060cc67": "1 layer is 4 × 4. / There are *4 layers*. | 4 × 4 = [16]. / 16 × 4 = [64]. / 4 cubed = [64].",
+  "4ebcb06629": "I find 8 × 8 first, / then *× 8 again*. | 8 × 8 = [64]. / 64 × 8 = [512]. / 8 cubed = [512].",
+  "c367a438e2": "1 layer is 3 × 3. / There are *3 layers*. | 3 × 3 = [9]. / 9 × 3 = [27]. / 3 cubed = [27].",
+  "90558f2006": "The small 3 means / *3 fives* multiplied, / not 5 × 3. | 5 × 5 = [25]. / 25 × 5 = [125]. / Tiny is [false].",
+  "783f8abd0f": "2 *cubed* means / 3 twos multiplied. | It is [2 × 2 × 2]. / I circle [c].",
+  "16ac851e55": "3 *squared* is 3 × 3. / 2 *cubed* is / 2 × 2 × 2. | 3 squared = [9]. / 2 cubed = [8]. / 9 is [greater] than 8.",
+  "cdb0458077": "I count *1 layer*, / then all 3 layers. | 1 layer: [9] cubes. / 9 × 3 = [27] cubes.",
+  "b4239c5054": "I *multiply*, / I do not add. | 1 × 1 × 1 = [1]. / 1 is a cube number.",
+  "c4f0f5b188": "I use my *first answer* / in the next step. | 5 × 5 = [25]. / 25 × 5 = [125]. / 5 cubed = [125].",
+  "1d35c4252d": "2 steps: / 6 × 6, / then *× 6 again*. | 6 × 6 = [36]. / 36 × 6 = [216]. / 6 cubed = [216].",
+  "632e26c9ed": "A *cube number* is / a number × itself × itself. | 2 × 2 × 2 = [8]. / 3 × 3 × 3 = [27]. / I circle [8] and [27].",
+  "bad0c142c3": "The small 3 means / *3 threes* multiplied. | 1 cubed = 1 is right. / 3 × 3 × 3 = [27]. / Kim is [false].",
+  "5c9a52f11b": "1 layer is 7 × 7. / There are *7 layers*. | 7 × 7 = [49]. / 49 × 7 = [343]. / [343] is a cube number.",
+  "e150f86247": "The small 3 / never means *× 3*. | 4 × 4 × 4 = [64]. / 4 cubed = 12 is [false].",
+  "9919495442": "1 layer is 5 × 5. / There are *5 layers*. | 5 × 5 = [25]. / 25 × 5 = [125]. / [125] small cubes.",
+  "4bad8755e3": "I *guess* a number, / then check it. | 10 × 10 = 100. / 100 × 10 = 1,000. / [10] cubed = 1,000."
+ }
+}

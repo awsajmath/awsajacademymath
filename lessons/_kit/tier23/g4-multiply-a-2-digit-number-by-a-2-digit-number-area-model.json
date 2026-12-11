@@ -1,0 +1,30 @@
+{
+ "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+ "lines": {
+  "abb57887bf": "Give the fact: 5 × 7 = 35 is written. Student adds 1 more 7.",
+  "f047eec541": "Give the split: 46 is 40 and 6 is written. Student multiplies each part by 3.",
+  "7fb307e3d6": "Choice of 2: is 4,368 closer to 4,300 or 4,400? Point on a line from 4,300 to 4,400.",
+  "424804a5a7": "Smaller: 46 + 78 first (exchange 1 ten). Then 246 + 178.",
+  "1000727e88": "Fewer: add 200 + 100 only (300). Then add the tens.",
+  "6a12ef41d0": "Prerequisite first: 3 × 4 = 12 and 3 × 40 = 120. Then 30 × 40.",
+  "edc279fffb": "Smaller: 16 = 10 + ? first. Then 26 = 20 + ?.",
+  "a3d461caef": "Prerequisite first: 12 × 5 with 1 split (50 + 10). Then split both numbers in 26 × 15.",
+  "de2a86b8a7": "Give the split: 12 is 10 and 2 is written. Student multiplies each part by 5.",
+  "5f5636d232": "Partly done: 20 × 10 = 200 is in the area model. Student finds the other 3 parts.",
+  "cdf94a8a0f": "Partly done: 200 and 80 are in the area model. Student finds 10 × 1 and 4 × 1.",
+  "5730e25854": "Partly done: 40 × 30 = 1,200 is written. Student finds the other 3 parts.",
+  "200ea44bcb": "Fewer: find 4 × 20 only (80). Then 30 × 3 and 4 × 3.",
+  "7136ca4674": "Prerequisite first: draw the 2 by 2 area model for 23 × 57. Ask, how many parts? Then find the missing 2.",
+  "06fb62f96f": "Give the split: 32 is 30 and 2, 46 is 40 and 6. Student finds the 4 parts.",
+  "da014133c6": "Partly done: 20 × 10 = 200 is written. Student finds the other 3 parts.",
+  "b4d62ca1b0": "Fewer: find 10 × 4 only (40). Then 3 × 4.",
+  "7669f36dab": "Choice of 2: show only b) 80 and d) 28. Ask, which is 2 tens × 4?",
+  "13943ccf33": "Give the split: 45 is 40 and 5, 32 is 30 and 2. Student finds the 4 parts.",
+  "882aa23e50": "Smaller: 2 rows of 26 first (52). Then 32 rows in the area model.",
+  "706adad058": "Give the first step: 400 = 20 × 20 is written. Student finds the 2 from 6 = 3 × 2.",
+  "5cfd438fb4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "bb42a9a0bf": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "42a5ff8950": "Give the split: 38 is 30 and 8, 27 is 20 and 7. Student finds the 4 parts.",
+  "bb88847e13": "Fewer: find the tickets only (15 × 24 = 360). Then the drinks."
+ }
+}

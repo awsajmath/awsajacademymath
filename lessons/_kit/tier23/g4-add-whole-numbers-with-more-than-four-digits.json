@@ -1,0 +1,30 @@
+{
+ "slug": "g4-add-whole-numbers-with-more-than-four-digits",
+ "lines": {
+  "82f811f326": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "5408c40323": "Point: student points to the thousands digit 3 first. Then says 1 more: 4.",
+  "9c2dc00400": "Choice of 2: is 46,382 closer to 46,000 or to 47,000? Point to 46,500 as the middle first.",
+  "c4d6045e93": "Fewer: add the 2 long sides only, 6 + 6 = 12. Then the 2 short sides.",
+  "bb5366ff3f": "Fewer: add the ones only, 3 + 3. Then the tens, then the hundreds.",
+  "6cee13734b": "Prerequisite first: 10 ones make 1 ten. Then 12 is 10 and 2.",
+  "f296fe3fc7": "Give the first step: the ones and tens, 75, are done. Student adds the hundreds and exchanges.",
+  "3f0dcd1951": "Say it first: student says ones under ones, start with the ones. Then 12 ones is 1 ten and 2 ones.",
+  "ee94531a37": "Fewer: add the ones and tens only, 84 + 01. Then the rest of the columns.",
+  "669df458ec": "Give the first step: the ones, 7 + 8 = 15, are done with the 1 ten written. Student adds the next columns.",
+  "e9f1dfaa6b": "Partly done: 12,475 is written in the chart, ones under ones. Student adds each column.",
+  "b7b8118404": "Give the first step: the ones and tens, 39, are done. Student adds the hundreds and exchanges.",
+  "de0daf19bf": "Prerequisite first: write 2,935 in the chart, ones under ones. Then add.",
+  "6672acb321": "Choice of 2: show only a) 4,632 and b) 5,632. Add each to 5,368 and check.",
+  "02a6989b86": "Give the first step: 53,640 and 12,930 are written in columns. Student adds from the ones.",
+  "4480420796": "Fewer: add the ones and tens only, 15 + 32. Then the rest of the columns.",
+  "8bfe4ea366": "Give the first step: the ones, 8 + 7 = 15, are done with the 1 ten written. Student adds the rest.",
+  "0fe0283f30": "Partly done: 8,349 is written under 52,764, ones under ones. Student adds each column.",
+  "054b8060cc": "Give the first step: the ones, 8 + 3 = 11, are done with the 1 ten written. Student adds the next columns.",
+  "7a688d5796": "Fewer: do a) and b) only. Add each, then ask, is it greater than 50,000?",
+  "3e675d0a9d": "Partly done: 8,675 is written under 23,450, ones under ones. Student adds with exchanges.",
+  "3f7ebeb20a": "Fewer: do match 1 + match 2 only, 35,480 + 32,490. Then add match 3.",
+  "6a5db96899": "Give the first step: the ones, 5 + 9 = 14, are done with the 1 ten written. Student adds the tens: 7 + 1 + 1.",
+  "c03afe6de0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8222203850": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
+ "lines": {
+  "18526edc81": "Give the fact: 7 × 8 = 56 is written. Student says 56 ÷ 7.",
+  "c582388931": "Fewer: do the ones and tens only, 72 + 65 = 137. Then add the hundreds.",
+  "d3d4b333e7": "Smaller: round 67 to the nearest ten first (70). Then 67,450 to the nearest ten thousand.",
+  "e62a6b3d99": "Give the fact: 1 hour = 60 minutes is written. Student adds 60 + 60.",
+  "90a2f681f7": "Give the first step: the exchange is done, 4 thousands and 18 hundreds written. Student subtracts each column.",
+  "1ebf785976": "Prerequisite first: 1 ten = 10 ones, 1 hundred = 10 tens. Then 1 thousand = ? hundreds.",
+  "42d139dc82": "Smaller: name the places in 382 first. Then add Th and TTh for 47,382.",
+  "45278ca224": "Smaller: 130 − 70 first. Ask, are there enough tens? Exchange 1 hundred for 10 tens.",
+  "83e2efd65e": "Smaller: 582 − 201 first, no exchange. Then the full 36,582 − 13,201.",
+  "f2bde253a1": "Smaller: 534 − 274 first (one exchange). Then 31,534 − 3,274.",
+  "79becbcb9c": "Smaller: 703 − 46 first, exchange across a 0. Then 30,723 − 4,516.",
+  "d06f7961bf": "Give the first step: the ones, 14 − 9 = 5, are done with the exchange written. Student goes on.",
+  "c8dfd44373": "Prerequisite first: 15 − 8 with an exchange. Then ask, did Amir take top subtract bottom?",
+  "cf8a111045": "Smaller: 2,658 − 600 first. Then 22,658 − 3,600.",
+  "484b5c9a33": "Smaller: 100 − 27 first by counting on. Then 10,000 − 6,727.",
+  "07529d12e3": "Smaller: 315 − 104 first. Then the full 57,315 − 22,104.",
+  "678d276e27": "Smaller: 832 − 24 first (exchange in the ones). Then 46,832 − 19,024.",
+  "87ae8b60be": "Give the first step: 679 is written in columns under 34,520. Student subtracts.",
+  "cf52fd660f": "Smaller: 630 − 415 first. Then the full 6-digit subtraction.",
+  "eada5395eb": "Fewer: do a and b only, 45 − 26 and 63 − 41 thousand. Ask, less than 20 thousand?",
+  "fb3be9d2da": "Fewer: find Jack's score only, 55,890 − 36,475. Then the total.",
+  "7bef38c0f7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ab23c9f987": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "95ba835f9d": "Smaller: 825 − 568 first. Then 14,825 − 9,968.",
+  "f052b5472d": "Prerequisite first: 11 − 5 with an exchange. Then ask, did Rosie take top subtract bottom?"
+ }
+}

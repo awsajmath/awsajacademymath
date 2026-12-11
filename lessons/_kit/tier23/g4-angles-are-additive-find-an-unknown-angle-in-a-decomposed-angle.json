@@ -1,0 +1,30 @@
+{
+ "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+ "lines": {
+  "5bea40853c": "Give the fact: 8 × 10 = 80 is written. Student takes away 1 eight.",
+  "65dbe07eb9": "Act it out: fold a strip in half, then in half again. Count the fourths in 1 half.",
+  "fffcf4e32f": "Partly done: the ones are done (14: write 4, exchange 1 ten). Student adds tens and hundreds.",
+  "b57098e305": "Give the first step: 3:35 to 4:00 is 25 minutes is written. Student adds 10 more.",
+  "167adfd647": "Smaller: 40 − 35 first, then 90 − 40. Add the 2 jumps.",
+  "38a9d1c6bf": "Prerequisite first: 4 tens + 3 tens = 7 tens. Then 45 + 30.",
+  "e6aa3c5598": "Choice of 2: show only B and C. Ask, which is a square corner?",
+  "770b5dce31": "Smaller: whole 10, part 4. Ask, what is the missing part? Then say it with angles.",
+  "3e80155937": "Smaller: 30° + 40° first, then 30° + 45°.",
+  "222da6cb3a": "Prerequisite first: say a right angle is 90°. Then 9 tens − 6 tens.",
+  "64607e7947": "Smaller: 85 + ? = 100 first. Then count on 20 more to 120.",
+  "7010285650": "Prerequisite first: 5 + 4 = 9, so 50 + 40 = 90. Then name the right angle.",
+  "8d432f5ca0": "Give the first step: 25 + 5 = 30 is written. Student counts on from 30 to 90.",
+  "5bbbae1e2a": "Prerequisite first: 14 − 7 = 7. Then 140° − 70°.",
+  "1c3ee19cc4": "Choice of 2: add or subtract? The ? is a part, so subtract. Then 90° − 35°.",
+  "22653870e2": "Prerequisite first: 2 + 6 = 8, so 20 + 60 = 80.",
+  "f1f6e48851": "Prerequisite first: 9 − 4 = 5, so 90 − 40 = 50.",
+  "3709f48673": "Give the first step: 35 + 5 = 40 is written. Student adds the other 50.",
+  "c37eb60467": "Prerequisite first: 15 − 9 = 6, so 150 − 90 = 60.",
+  "8c781fea1b": "Give the first step: whole 110°, part 45° are written. Student counts on from 45 to 110.",
+  "c3505bf0cf": "Fewer: 2 parts only first: 65° + ? = 90°. Then show the 65° is 25° + 40°.",
+  "6d28070093": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "94f6e68a70": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "26b82b6e30": "Smaller: 30° + 30° first. Then add 1 more 30°.",
+  "b986d040cb": "Act it out: turn a paper arm 35°, then 40° more. Then add 35 + 40."
+ }
+}

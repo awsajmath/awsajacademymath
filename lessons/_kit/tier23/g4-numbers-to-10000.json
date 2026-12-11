@@ -1,0 +1,32 @@
+{
+ "slug": "g4-numbers-to-10000",
+ "lines": {
+  "f170d8dd6c": "Give the fact: 5 × 3 = 15. Student counts on 2 more 3s: 18, 21.",
+  "49da1440b7": "Prerequisite first: count 5, 10, 15 on the clock to the 3. Then read the hour.",
+  "dfccb4212b": "Smaller: a 2 cm by 1 cm rectangle first: 2 + 1 + 2 + 1 = 6. Then 6 cm by 4 cm.",
+  "87863f0ab5": "Give the first step: the denominator 4 (all the parts) is written. Student counts the shaded parts.",
+  "7fd44b1552": "Smaller: 2 hundreds and 5 tens first (250). Then add the 3 ones.",
+  "9c9c553973": "Smaller: the value of the 4 in 48 first (40). Then the 4 in 348.",
+  "fbd42c5018": "Smaller: 100 + 60 first (160). Then add 5.",
+  "815bdb71b7": "Smaller: 741 first: 7 hundreds, 4 tens, 1 one. Then add the 3 thousands.",
+  "5dfb813090": "Smaller: 442 first (hundreds, tens, ones). Then add the 5 thousands.",
+  "d95ae1800a": "Fewer: do 3,741 + 100 only. Ask, which place changed?",
+  "6ae2db531e": "Give the first step: the digits 3, 2, 1, 5 are written. Student puts the comma after the thousands.",
+  "829610799f": "Fewer: do 7,692 only, then 1,711. Name the place first.",
+  "988ac34b77": "Smaller: 607 = 600 + 7 first. Then 2,607.",
+  "92d9c1253c": "Prerequisite first: 90 + 10 = 100 (10 tens make 1 hundred). Then 2,950 + 100.",
+  "6ea9c1a1e8": "Smaller: 510 − 10 = 500 first. Then 6,510 − 10.",
+  "0103b1e6df": "Smaller: 416 first (hundreds, tens, ones). Then add the 2 thousands.",
+  "c78e7a1304": "Smaller: 508 first: 5 hundreds, 0 tens, 8 ones. Then add the 3 thousands.",
+  "25e1576268": "Smaller: 762 first. Then add the 1 thousand.",
+  "8580ace39e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1dc48ed850": "Fewer: do 4,382 + 1,000 only. Ask, which place changed?",
+  "f2bdcc5b35": "Choice of 2: show only c) 600 and d) 6,000. Name the place of the 6 first.",
+  "b31886c1ab": "Fewer: check only 295 and 2,095. Point to the hundreds place in each.",
+  "0e5cb75d6d": "Smaller: 594 = 500 + 90 + 4 first. Then 5,094.",
+  "d4e755346e": "Prerequisite first: 900 + 100 = 1,000. Then 6,904 + 100.",
+  "28a329ff13": "Give the first step: 4,250 + 100 = 4,350 is written. Student takes away 1,000.",
+  "31be5598d6": "Pair it: read 3,050 and 350. Ask, what is the 3 worth in each?",
+  "8b8635a78a": "Smaller: 256 − 100 = 156 first. Then 1,256 − 100."
+ }
+}

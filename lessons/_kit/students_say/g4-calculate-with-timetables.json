@@ -1,0 +1,30 @@
+{
+ "slug": "g4-calculate-with-timetables",
+ "scripts": {
+  "5f40dcb8bd": "8 × 7 is / 8 fives and 8 *twos*. | 40 + 16 = [56]. / 8 × 7 = [56].",
+  "2b9036e521": "1 kg is / *1,000 g*. | 3 × 1,000 = [3,000]. / 3 kg is [3,000] g.",
+  "cdfb8fe66f": "1 hour is / *60 minutes*. | 60 + 60 = [120]. / 2 hours is [120] minutes.",
+  "58795d0a70": "I *exchange* 1 hundred / for 10 tens, / then 1 ten for 10 ones. | 604 is 5 hundreds, / 9 tens, 14 ones. / 604 − 275 = [329].",
+  "da9ec4c0fe": "I count on / to the *o'clock* first. | 09:50 + 10 = 10:00. / 10:00 + 10 = [10:10].",
+  "634cc8d00c": "1 hour is / *60 minutes*. / 54 to 60. | From 09:54 to 10:00 / is [6] minutes.",
+  "c8fb0762e8": "*After 12:00*, / I take away 12. | 17 − 12 = [5]. / 17:00 is [5 pm]. / I circle [a].",
+  "890202b6cd": "*Duration* is / how long something takes. / 1 hour is 60 minutes. | 6 min + 1 h / + 12 min / = [1 h 18 min].",
+  "1736bbdada": "I count on / to the *o'clock* first. / Then I add the minutes. | 6 min + 1 h / + 12 min / = [1 h 18 min].",
+  "9215f2989b": "A *row* is a place. / A *column* is a bus. | Bus B gets to the Park / at [08:37].",
+  "da0972d75d": "I *count on* / from 08:10 to 08:37. | 37 − 10 = [27]. / It takes [27] minutes.",
+  "7b914d21b1": "I count on / to the *o'clock* first. / Then I add the minutes. | 4 + 25 = [29]. / It is [29] minutes.",
+  "32d9b57d0c": "A *gray box* / has no time. | Bus C [does not stop] / at the Souq.",
+  "b94e31db0a": "I find the *first bus* / after 08:00. | The next bus is [Bus B]. / It gets to the Library / at [08:55].",
+  "440cfad12f": "1 hour is *60 minutes*, / not 100. | 20 + 20 = [40] minutes. / It is [false].",
+  "579f73e86a": "I count on / to the *o'clock* first. / Then I add the minutes. | 15 + 10 = [25]. / It is [25] minutes.",
+  "294f773924": "I count on / to the *o'clock* first. / Then I add the minutes. | 10 + 35 = [45]. / It is [45] minutes.",
+  "300de4834c": "I find the *latest train* / before 11:10. | Sara takes [Train 2]. / 10:20 to 11:05 / is [45] minutes.",
+  "5b47a76004": "I count on / to the *o'clock* first. / Then I add the minutes. | 12 min + 1 h / + 5 min / = [1 h 17 min].",
+  "95f9344069": "I find the *first bus* / after 08:20. | The next bus is / at [08:23].",
+  "3e93407dcd": "I find the *row*, / then the *column*. | Train 2 gets to the Museum / at [10:48].",
+  "8f94a478f4": "I count on / to the *o'clock* first. / Then I add the minutes. | 10 min + 1 h / + 5 min / = [1 h 15 min].",
+  "354ce35b2c": "A *gray box* / has no time. | [Train 3] does not stop / at the Airport. / I circle [c].",
+  "d79116c1eb": "I count on / to the *o'clock* first. / Then I add the minutes. | 25 + 20 = [45]. / The lesson is [45] minutes.",
+  "6fcf7b5f29": "I *add 25 minutes* / each time. / 1 hour is 60 minutes. | [08:15], [08:40], / [09:05]."
+ }
+}

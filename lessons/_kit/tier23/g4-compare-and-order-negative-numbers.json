@@ -1,0 +1,30 @@
+{
+ "slug": "g4-compare-and-order-negative-numbers",
+ "lines": {
+  "3abe91d18c": "Give the fact: 10 × 6 = 60 is written. Student takes away 1 six.",
+  "f795285b5e": "Smaller: 1 hour is 60 minutes first. Then add 1 more hour.",
+  "ce67699e99": "Smaller: 1 row of 5 first, then 2 rows, then 3 rows.",
+  "ba73932e7a": "Partly done: the ones are done (13: write 3, exchange 1 ten). Student adds tens and hundreds.",
+  "7117ddbb77": "Prerequisite first: 2 tens and 4 tens. Ask, which is less? Then 24 and 42.",
+  "d2c6e9d95d": "Act it out: step back on a floor line: 2, 1, 0, then 1 more step.",
+  "cd926c3ed4": "Fewer: compare 35 and 53 only. Look at the tens.",
+  "b8365ab578": "Smaller: compare 4 and 7 first, then −4 and −7 on the line. Ask, which is further right?",
+  "f7a767cfbd": "Point: student puts one finger on −7 and one on −4. Ask, which is further left?",
+  "1cbc975f8c": "Act it out: turn the line upright. Student points to the higher number.",
+  "b5f3f280d7": "Fewer: order −5, 0 and 3 only. Then place −1.",
+  "12d2f9cb57": "Fewer: do −2 and 1 only. Ask, which side of 0?",
+  "b52b8f6239": "Point: student points to −10 and 5 on the line. Ask, which is further left?",
+  "3dd854ee66": "Fewer: order 6, 0 and −7 only. Then place 3 and −4.",
+  "9c5f741793": "Fewer: check −1 and −8 only. Ask, is it left of −3?",
+  "4fc78b3bb4": "Point: student puts one finger on −5 and one on −2. Ask, which is further left?",
+  "4cadc32897": "Fewer: do −3 and 2 only. Ask, which side of 0?",
+  "f5fb7be939": "Choice of 2: point to the higher one on the thermometer. Higher is warmer.",
+  "2045ff849b": "Fewer: order −8, 1 and 4 only. Then place −2.",
+  "d5502d671e": "Fewer: do row 1 only, −8 and −3 on the line. Then row 2.",
+  "4fabbc5b85": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "16dd6d4159": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8b07d08488": "Fewer: order 5, −1 and −9 only. Then place −3.",
+  "5465fbc7c0": "Choice of 2: −4 or −10? Ask, which is further left?",
+  "224175a9a1": "Fewer: find 1 number between −4 and 0 on the line. Then find 2 more."
+ }
+}
