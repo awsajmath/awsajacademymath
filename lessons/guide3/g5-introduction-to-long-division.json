@@ -120,15 +120,78 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 3, start at ★, and go as far as you can.",
-   "ask": "What is 273 ÷ 13?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 21 · 2: 34 · 3: 92, 115, 138, 161, 184 · 4: 41 · 5: True: 16 × 52 = 832 · 6: QR 102 (3,264 ÷ 32) · 7: 29 flags (stars: 589 ÷ 19 = 31; hearts: 899 ÷ 31 = 29) · 8: b) 23 (124 × 23 = 2,852)",
-    "mistake": "Item 1: writes 2 r 1: divides 27 by 13 and forgets to bring down the 3."
+    "right": "21",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "34",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "92, 115, 138, 161, 184",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "41",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "True: 16 × 52 = 832",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "How much does each student pay?",
+   "look_for": {
+    "right": "QR 102",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "How many flags can Amir make?",
+   "look_for": {
+    "right": "29 flags",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "b) 23",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 22,
    "say": "Check your answers and fix any mistakes.",
    "ask": "Is 832 ÷ 16 equal to 52?",
    "look_for": {
@@ -137,7 +200,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 23,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 714 ÷ 42?",
    "look_for": {

@@ -19,14 +19,14 @@
   "8ed7d4df05": "Point: point to the 7 and say its column. Then circle.",
   "9d7382aee1": "Smaller: 0.63 first (63 hundredths). Then 0.637.",
   "fc13387f99": "Fewer: do part 1 only (the 3 digits). Then the words.",
-  "515ee5b0cc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "6740269015": "Smaller: 0.2 first. Then 0.25 = 0.2 + ?",
-  "81c0d4e6ab": "Fewer: do part 1 only. Point to each column and say its digit.",
   "67f175e877": "Choice of 2: is six hundredths 0.6 or 0.06? Then write 5.06.",
   "76273708a8": "Partly done: the 3 is written. Student writes 7 and 5.",
   "0834310bd1": "Smaller: 4.9 first (four and nine tenths). Then 4.09.",
   "7dcc5d7660": "Prerequisite first: 42 thousandths is 0.042. Then 9 and 0.042.",
   "4014eb6730": "Smaller: 8.5 first (8 + 0.5). Then 8.502.",
-  "4bfe8f6a27": "Smaller: 3 + 0.4 first (3.4). Then add 0.06."
+  "4bfe8f6a27": "Smaller: 3 + 0.4 first (3.4). Then add 0.06.",
+  "e8568bd1b2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2d125c71b9": "Fewer: do part 1 only. Point to each column and say its digit."
  }
 }

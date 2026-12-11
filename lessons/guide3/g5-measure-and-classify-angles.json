@@ -120,15 +120,51 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What type of angle is 89°?",
+   "say": "Now try this one on your own.",
+   "ask": "What type of angle is it?",
    "look_for": {
-    "right": "1: obtuse · 2: 60 · 3: acute (less than 90°) · 4: 150 · 5: 360 − 70 = 290°",
-    "mistake": "Circles right for 3: thinks 89° is close enough to 90°."
+    "right": "obtuse",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the angle?",
+   "look_for": {
+    "right": "60",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "acute (less than 90°)",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the angle?",
+   "look_for": {
+    "right": "150",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "360 − 70 = 290°",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is the reflex angle when the small one is 70°?",
    "look_for": {
@@ -137,16 +173,16 @@
    }
   },
   {
-   "n": 16,
+   "n": 20,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What type of angle is 122°?",
    "look_for": {
-    "right": "1: obtuse · 2: 40",
+    "right": "obtuse",
     "mistake": "Writes 140 for 2: reads the outer scale, not the one that starts at 0."
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Acute is less than 90°.",
    "ask": "Which angles are acute?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Line up 0 on one arm.",
    "ask": "Where do you mark 65°?",
    "look_for": {
@@ -164,12 +200,21 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Let's remember how big an acute angle can be.",
    "ask": "Why is Mo wrong?",
    "look_for": {
     "right": "90; scale (the angle is 40°)",
     "mistake": "Writes 180 in the first box: mixes up an acute angle with a straight line."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Now try this one on your own.",
+   "ask": "What is the angle?",
+   "look_for": {
+    "right": "40",
+    "mistake": "Guesses without looking at the picture."
    }
   }
  ]

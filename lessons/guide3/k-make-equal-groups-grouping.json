@@ -13,14 +13,13 @@
   {"n": 11, "say": "Let's circle groups of 5.", "ask": "How many groups of 5 are there?", "look_for": {"right": "4", "mistake": "Rings 10 as 1 group."}},
   {"n": 12, "say": "Count the rings.", "ask": "How many groups of 2 are there?", "look_for": {"right": "3", "mistake": "Writes 6: counts the objects, not the groups."}},
   {"n": 13, "say": "Count the rings.", "ask": "How many groups of 3 are there?", "look_for": {"right": "3", "mistake": "Writes 9: counts the objects, not the groups."}},
-  {"n": 14, "say": "Count every group.", "ask": "Are the groups equal?", "look_for": {"right": "No. One group has 2.", "mistake": "Circles Yes: sees the rings, does not count each."}},
-  {"n": 15, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 3 · 2: 3 · 3: No. One group has 2.", "mistake": "Writes 6: counts the objects, not the groups."}},
-  {"n": 16, "say": "Show me what you learned today.", "ask": "How many groups of 5 are there?", "look_for": {"right": "3", "mistake": "Writes 15: counts the counters, not the groups."}},
-  {"n": 17, "say": "Let's circle groups of 5.", "ask": "How many groups of 5 are there?", "look_for": {"right": "4", "mistake": "Rings 10 as 1 group."}},
-  {"n": 18, "say": "Let's circle groups of 5.", "ask": "How many groups of 5 are there?", "look_for": {"right": "2", "mistake": "Rings 4 or 6 in a group, not 5."}},
-  {"n": 19, "say": "Let's circle groups of 3.", "ask": "How many groups of 3 are there?", "look_for": {"right": "4", "mistake": "Writes 12: counts the objects, not the groups."}},
-  {"n": 20, "say": "Let's make groups of 2 with 10 counters.", "ask": "How many groups of 2 are there?", "look_for": {"right": "b) 5", "mistake": "Circles 10: counts the counters, not the groups."}},
-  {"n": 21, "say": "Let's circle groups of 10.", "ask": "How many groups of 10 are there?", "look_for": {"right": "2", "mistake": "Writes 20: counts the objects, not the groups."}},
-  {"n": 22, "say": "Tiny says 8 counters make 4 groups of 2.", "ask": "Is Tiny right?", "look_for": {"right": "True. Circle groups of 2: 4 groups.", "mistake": "Circles False without grouping."}},
-  {"n": 23, "say": "Let's circle groups of 10.", "ask": "How many groups of 10 are there?", "look_for": {"right": "3", "mistake": "Writes 30: counts the counters, not the groups."}}
+  {"n": 14, "say": "Let's circle groups of 5.", "ask": "How many groups of 5 are there?", "look_for": {"right": "2", "mistake": "Rings 4 or 6 in a group, not 5."}},
+  {"n": 15, "say": "Count every group.", "ask": "Are the groups equal?", "look_for": {"right": "No. One group has 2.", "mistake": "Circles Yes: sees the rings, does not count each."}},
+  {"n": 16, "say": "Let's circle groups of 5.", "ask": "How many groups of 5 are there?", "look_for": {"right": "4", "mistake": "Rings 10 as 1 group."}},
+  {"n": 17, "say": "Let's make groups of 2 with 10 counters.", "ask": "How many groups of 2 are there?", "look_for": {"right": "b) 5", "mistake": "Circles 10: counts the counters, not the groups."}},
+  {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 3 · 2: 3 · 3: 2 · 4: No. One group has 2. · 5: 4 · 6: b) 5", "mistake": "Writes 6: counts the objects, not the groups."}},
+  {"n": 19, "say": "Show me what you learned today.", "ask": "How many groups of 5 are there?", "look_for": {"right": "3", "mistake": "Writes 15: counts the counters, not the groups."}},
+  {"n": 20, "say": "Let's circle groups of 10.", "ask": "How many groups of 10 are there?", "look_for": {"right": "2", "mistake": "Writes 20: counts the objects, not the groups."}},
+  {"n": 21, "say": "Tiny says 8 counters make 4 groups of 2.", "ask": "Is Tiny right?", "look_for": {"right": "True. Circle groups of 2: 4 groups.", "mistake": "Circles False without grouping."}},
+  {"n": 22, "say": "Let's circle groups of 10.", "ask": "How many groups of 10 are there?", "look_for": {"right": "3", "mistake": "Writes 30: counts the counters, not the groups."}}
  ]}

@@ -111,15 +111,87 @@
   },
   {
    "n": 13,
-   "say": "Turn to page 3, start at ★, and go as far as you can.",
-   "ask": "What is 8/12 + 2/12 + 1/12?",
+   "say": "Now try this one on your own.",
+   "ask": "How much more water than milk?",
    "look_for": {
-    "right": "1: 8/12 + 2/12 + 1/12 = 11/12 · 2: 2 1/4 · 3: 7/4 − 2/4 + 1/4 = 6/4 = 1 1/2 · 4: True. Both sides have 5 wholes and 1/3 + 1/4 . · 5: 7/10 · 6: 21/4 − 10/4 = 11/4 = 2 3/4 feet · 7: 3/6 + 2/6 + 1/6 = 6/6 = 1 · 8: 1 2/4 + 3/4 = 1 5/4 = 2 1/4 km · 9: 28/8 − 6/8 − 9/8 = 13/8 = 1 5/8 m",
-    "mistake": "Adding the denominators too."
+    "right": "8/12 + 2/12 + 1/12 = 11/12",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 14,
+   "say": "Now try this one on your own.",
+   "ask": "How much more water than milk?",
+   "look_for": {
+    "right": "2 1/4",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "How much more water than milk?",
+   "look_for": {
+    "right": "7/4 − 2/4 + 1/4 = 6/4 = 1 1/2",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "True. Both sides have 5 wholes and 1/3 + 1/4 .",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "7/10",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "How much taller is the sunflower?",
+   "look_for": {
+    "right": "21/4 − 10/4 = 11/4 = 2 3/4 feet",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "How much more water than milk?",
+   "look_for": {
+    "right": "3/6 + 2/6 + 1/6 = 6/6 = 1",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "How far does Sam walk in all?",
+   "look_for": {
+    "right": "1 2/4 + 3/4 = 1 5/4 = 2 1/4 km",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Now try this one on your own.",
+   "ask": "How much rope is left?",
+   "look_for": {
+    "right": "28/8 − 6/8 − 9/8 = 13/8 = 1 5/8 m",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 22,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much taller is the sunflower?",
    "look_for": {
@@ -128,7 +200,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 23,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "How much more water than milk?",
    "look_for": {
@@ -137,7 +209,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 24,
    "say": "Subtract, then add.",
    "ask": "How much water is in the jug now?",
    "look_for": {
@@ -146,7 +218,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 25,
    "say": "Add what Lina uses, then subtract from 5.",
    "ask": "How much ribbon is left?",
    "look_for": {

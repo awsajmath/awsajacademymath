@@ -35,7 +35,7 @@ L = dict(
     intro=dict(
         vocab=[("convert", "change a measure to another unit"), ("total", "all the parts added together"),
                ("bar model", "a drawing of bars that shows the parts and the whole")],
-        svg=mbar("2 L = 2,000 mL", [(1, "200 mL"), (9, "?")], w=600),
+        svg=mbar("2 L = 2,000 mL", [(1.5, "200 mL"), (8.5, "?")], w=760),
         rule="Same unit before you calculate. Convert, draw a bar model, choose +, −, × or ÷, calculate, then answer in the unit asked for.",
         stem="First I convert to ___. The bar model shows ___, so I ___.",
     ),

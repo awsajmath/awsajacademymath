@@ -120,24 +120,42 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is the area of a 6 m by 4 m bed?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 24 m² · 2: 20 m · 3: QR 300 · 4: 8 · 5: 20 cm (+3, +4, +5, +6: week 4 is 14, week 5 is 20)",
-    "mistake": "Writing 20 m², the perimeter."
+    "right": "24 m²",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "How tall is the plant in week 5?",
+   "say": "Now try this one on your own.",
+   "ask": "How many packets do we need for 24 m²?",
    "look_for": {
-    "right": "1: 24 m² · 2: 20 m · 3: QR 300 · 4: 8 · 5: 20 cm (+3, +4, +5, +6: week 4 is 14, week 5 is 20)",
-    "mistake": "Adding 3 every week."
+    "right": "8",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "How tall in week 5?",
+   "look_for": {
+    "right": "20 cm",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How tall is the plant in week 5?",
+   "look_for": {
+    "right": "1: 24 m² · 2: 8 · 3: 20 cm",
+    "mistake": "Adding 3 every week."
+   }
+  },
+  {
+   "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What fraction is 5 out of 20?",
    "look_for": {
@@ -146,7 +164,25 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "20 m",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "QR 300",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
    "say": "Multiply the price by 8.",
    "ask": "What is QR 4.50 × 8?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Add the costs, then subtract from QR 350.",
    "ask": "How much is left?",
    "look_for": {
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "Find pairs that make 24 and check the fence.",
    "ask": "Which bed has the shortest fence?",
    "look_for": {

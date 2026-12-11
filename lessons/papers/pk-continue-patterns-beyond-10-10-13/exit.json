@@ -21,10 +21,10 @@
   {
    "id": "PK_Continue_patterns_beyond_10_10_13-exit-1",
    "n": 1,
-   "prompt": "Count on: 10, 11, 12, ___. Say what comes next.",
+   "prompt": "Count on: 10, 11, 12. Say what comes next.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Count on: 10, 11, 12, ___. Say what comes next.\" Point to the picture.",
+   "read_aloud": "Say: \"Count on: 10, 11, 12. Say what comes next.\" Point to the picture.",
    "ccss": "K.CC.A.2, K.CC.B.4",
    "source_lesson": {
     "title": "Continue patterns beyond 10 (10-13)",

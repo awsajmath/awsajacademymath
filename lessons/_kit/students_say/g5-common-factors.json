@@ -23,8 +23,8 @@
   "0392e13eac": "*Factors* come in pairs. / 1 × 24, 2 × 12, / 3 × 8, 4 × 6. | The factors of 24 / are [1, 2, 3, 4], / [6, 8, 12] and [24].",
   "733feabf5e": "A *common factor* / is a factor / of both numbers. | The common factors / of 24 and 30 / are [1, 2, 3] and [6].",
   "7319932c2d": "A *common factor* / is a factor / of both numbers. | 32 ÷ 4 = [8]. / 44 ÷ 4 = [11]. / 4 [is] a common factor.",
-  "174d921bb3": "A *common factor* / is a factor / of both numbers. | 6 is a factor of 60, / not of 20. / I circle [c].",
   "89ce79dc98": "A *common factor* / is a factor / of both numbers. | 5 for 15 and 20: [true]. / 4 for 12 and 18: [false]. / 1 for 7 and 9: [true].",
-  "361b67ed74": "The *greatest common factor* / is the greatest / that divides both. | The greatest is [6]. / [6] bags, each with / [4] pencils and [3] erasers."
+  "361b67ed74": "The *greatest common factor* / is the greatest / that divides both. | The greatest is [6]. / [6] bags, each with / [4] pencils and [3] erasers.",
+  "1f99651974": "A *common factor* / is a factor / of both numbers. | 6 is a factor of 60, / not of 20. / I circle [c]."
  }
 }

@@ -1,8 +1,7 @@
-// Guide, option C (Tim, 4 Dec; handoff/SPED_ELL_DECISIONS.md "Simplify" 2 and "Supports in the Guide"; lessons/player/guide3.js):
-// the best tool buttons at the very top, then SAY / ASK / LOOK FOR, then Supports (the No writing access switch, "Your groups"
-// and one line per group), then "More help" holding ALL the original Guide D wording of the slide, unchanged. No support
-// pills and no "Additional supports" tab. Every part can be pinned to show while More help is folded. Print still prints
-// every section of every note.
+// Guide (Tim, 4 Dec, option C; Tim, 11 Dec, M5 V1; lessons/player/guide3.js): Best tools at the very top, then SAY / ASK /
+// LOOK FOR, then the Guide part ("Your groups", ELL access and Tier 2-3 access by default) and More help, both always open,
+// together holding ALL the original Guide D wording of the slide, unchanged. No support pills and no "Additional supports"
+// tab. Every section's "Always show" switch moves it up into the Guide part. Print still prints every section of every note.
 //   node lessons/_kit/handoff/team/tests/guide_tabs_test.js [PORT] [--shots DIR] [slug ...]
 // Serves the repo root itself when no PORT is given.
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
@@ -51,9 +50,8 @@ async function open(b, base, slug, ap, vp, theme) {
   await pg.goto(`${base}/lessons/${slug}/index.html#slide=1`); await pg.waitForTimeout(1200);
   if (ap) await pg.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 8000 }).catch(() => { });
   await pg.evaluate(() => { if (!document.getElementById('guide').classList.contains('open')) window.AwsajPlayer.guide(true); });
-  // the guide shows SAY, ASK, LOOK FOR first and folds the rest under More help (guide3.js): open it to check the whole note
+  // the guide shows SAY, ASK, LOOK FOR first, then the Guide part and More help, both always open (guide3.js)
   await pg.waitForFunction(() => window.AwsajGuide3, null, { timeout: 5000 }).catch(() => { });
-  await pg.evaluate(() => { if (window.AwsajGuide3) window.AwsajGuide3.more(true); });
   await pg.waitForTimeout(300);
   return { ctx, pg };
 }
@@ -64,15 +62,16 @@ const opened = pg => pg.evaluate(() => document.querySelectorAll('.panel, .ap-to
 const G3 = `() => {
   const al = s => (s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
   const gb = document.getElementById('guideBody'), vis = e => !!e && e.getClientRects().length > 0 && getComputedStyle(e).display !== 'none' && getComputedStyle(e).visibility !== 'hidden';
-  const card = gb.querySelector(':scope > .g3'), sup = gb.querySelector(':scope > .g3sup'), more = gb.querySelector(':scope > .g3more, .g3more');
+  const card = gb.querySelector(':scope > .g3'), sup = gb.querySelector(':scope > .g3up'), more = gb.querySelector(':scope > .g3mh');
   const top = document.querySelector('#guide .gbest-top');
   const kids = [...gb.children].filter(vis).map(e => e.className.split(' ')[0]);
   const th = gb.querySelector('.gthis'), host = th && (th.querySelector('.gq.gpick') || (th.querySelectorAll('.gq').length > 1 ? null : (th.querySelector('.gq') || th)));
   const vtext = gb.innerText;                     // innerText: only what is on view (display:none parts are left out)
   const tab = [...document.querySelectorAll('.ap-tab')].find(t => /Additional/.test(t.textContent));
   return { card: !!card && vis(card), say: !!(card && card.querySelector('.g3-say')), ask: !!(card && card.querySelector('.g3-ask')), look: !!(card && card.querySelector('.g3-look')),
-    sup: !!sup && vis(sup), grp: sup ? (sup.querySelector('.g3grp') || {}).textContent || '' : '', ell: !!(sup && sup.querySelector('.g3gl-ell')) || !!document.querySelector('#guide .g3-ss'),  /* D0-2: the ELL line is the Class echo card when the strip is off */ tier: !!(sup && sup.querySelector('.g3gl-tier23')),
-    np: !!(sup && sup.querySelector('.g3sw[aria-checked="true"]')), moreShown: vis(more), moreText: more ? more.textContent : '',
+    sup: !!sup && vis(sup), grp: sup ? (sup.querySelector('.g3grp') || {}).textContent || '' : '', ell: !!(sup && sup.querySelector('.g3sec-ell')) || !!document.querySelector('#guide .g3-ss'),  /* D0-2: the ELL line is the Class echo card when the strip is off */ tier: !!(sup && sup.querySelector('.g3sec-tier2')),
+    np: !!(sup && sup.querySelector('.g3sec-np')), npMore: !!(more && more.querySelector('.g3sec-np')), hasNp: !!(host && host.querySelector('.gnopencil, .np-strip')) || !!gb.querySelector('.g3sec-np'),
+    moreShown: vis(more), moreText: more ? more.textContent : '', btn: !!gb.querySelector('.g3more, .g3opt, .g3menu'),
     topFirst: !top || !vis(top) || (card && (top.compareDocumentPosition(card) & 4) !== 0),
     cardBeforeSup: !sup || (card && (card.compareDocumentPosition(sup) & 4) !== 0),
     pills: [...document.querySelectorAll('#guideBody .gss-c, #guideBody .gsupstrip')].filter(vis).length, supTab: !!(tab && vis(tab)),
@@ -89,48 +88,46 @@ async function lesson(b, base, slug, ap, vp, shot) {
     ok(cand.length > 0, `${tag}: a slide with ELL / Tier 2 notes (${n} slides)`);
     if (!cand.length) return;
     const one = cand.find(c => !c[1]) || cand[0], multi = cand.find(c => c[1]);
-    await pg.evaluate(() => { window.AwsajGuide3.setPins([]); window.AwsajGuide3.setGroups([]); window.AwsajGuide3.more(false); });
+    await pg.evaluate(() => { Object.keys(localStorage).filter(k => /^awsajPlayer:guideShow:/.test(k)).forEach(k => localStorage.removeItem(k)); window.AwsajGuide3.setGroups([]); });
     await goto(pg, one[0], one[1] ? 0 : null);
     if (ap) ok(await pg.evaluate(() => window.AwsajAplus.state().active === 'guide'), `${tag}: the Guide tab is the default`);
     let A = await pg.evaluate(`(${G3})()`);
     // top to bottom: best tools, SAY / ASK / LOOK FOR, Supports, More help (folded)
     ok(A.card && A.say && A.ask && A.look, `${tag}: SAY, ASK and LOOK FOR are on view (${A.say}/${A.ask}/${A.look})`);
     ok(A.topFirst, `${tag}: the best tool buttons are above the three lines`);
-    ok(A.sup && A.cardBeforeSup, `${tag}: Supports under the three lines`);
-    ok(/Your groups/.test(A.grp) && A.ell && A.tier, `${tag}: "Your groups" with an ELL line and a Tier 2-3 line (${A.grp.trim()})`);
-    ok(!A.np, `${tag}: No writing access is under More help by default (Tim, 5 Dec)`);
-    if (/^(pk|k|g1|g2)-/.test(slug)) ok(/No writing access/.test(A.moreText), `${tag}: More help lists No writing access (${A.moreText.trim().slice(0, 60)})`);
-    ok(A.moreShown && /More help/.test(A.moreText), `${tag}: "More help" (${A.moreText.trim().slice(0, 40)})`);
-    ok(!A.hostShown, `${tag}: the rest of the note is folded under More help`);
+    ok(A.sup && A.cardBeforeSup, `${tag}: the Guide part under the three lines`);
+    ok(/Your groups/.test(A.grp) && A.ell && A.tier, `${tag}: "Your groups" with ELL access and Tier 2-3 access (${A.grp.trim()})`);
+    ok(!A.np, `${tag}: No writing access is in More help by default (Tim, 5 Dec)`);
+    if (A.hasNp) ok(A.npMore, `${tag}: More help holds No writing access (the problem has one)`);
+    ok(A.moreShown && /More help/.test(A.moreText) && /Always open/.test(A.moreText) && !A.btn, `${tag}: "More help", always open (no button) (${A.moreText.trim().slice(0, 40)})`);
+    ok(!A.hostShown, `${tag}: the note's old box is hidden (its parts are in the sections)`);
     ok(A.pills === 0, `${tag}: no support pills (${A.pills})`);
     if (ap) ok(!A.supTab, `${tag}: no "Additional supports" tab`);
     if (shot) await pg.screenshot({ path: path.join(SHOTS, `${ap ? 'aplus_' + shot.theme : 'classic_light'}_${vp.width}_guide.png`) });
-    // More help holds ALL the original wording of the slide, unchanged
-    await pg.evaluate(() => window.AwsajGuide3.more(true)); await pg.waitForTimeout(300);
-    A = await pg.evaluate(`(${G3})()`);
+    // the two parts hold ALL the original wording of the slide, unchanged
     const pick = await pg.evaluate(() => { const th = document.querySelector('#guideBody .gthis'), q = th && [...th.querySelectorAll('.gq')]; const p = q && q.findIndex(x => x.classList.contains('gpick')); return p >= 0 ? p : null; });
     const secs = await pg.evaluate(`(${SECTIONS})(${one[0]}, ${pick})`);
     ok(secs.length >= 4, `${tag}: the note has sections (${secs.length})`);
     const lost = secs.filter(s => !A.vis.includes(s.snip));
-    ok(!lost.length, `${tag}: More help shows every part of the note (missing: ${lost.map(s => s.h).join(', ')})`);
-    ok(A.hostShown, `${tag}: More help open -> the note is on view`);
+    ok(!lost.length, `${tag}: the two parts show every part of the note (missing: ${lost.map(s => s.h).join(', ')})`);
     if (shot) await pg.screenshot({ path: path.join(SHOTS, `${ap ? 'aplus_' + shot.theme : 'classic_light'}_${vp.width}_more.png`) });
-    // pins: Point and Steps show while More help is folded; remembered
-    await pg.evaluate(() => { window.AwsajGuide3.setPins(['point', 'steps']); window.AwsajGuide3.more(false); }); await pg.waitForTimeout(300);
+    // Always show: Point and Steps move up into the Guide part; remembered
+    const had = await pg.evaluate(() => ({ pt: !!document.querySelector('#guideBody .g3mh .g3sec-point'), st: !!document.querySelector('#guideBody .g3mh .g3sec-steps') }));
+    await pg.evaluate(() => { window.AwsajGuide3.setShow('point', true); window.AwsajGuide3.setShow('steps', true); }); await pg.waitForTimeout(300);
     const pinned = await pg.evaluate(() => { const vis = e => e.getClientRects().length > 0 && getComputedStyle(e).display !== 'none';
-      const host = document.querySelector('#guideBody .gthis');
-      const pt = [...(host || document).querySelectorAll('.tws-pt, .gblk.k-pt')].some(vis), st = [...(host || document).querySelectorAll('.tws-step, .tws-do, .gblk.k-do')].some(vis);
-      const ell = [...(host || document).querySelectorAll('.gblk.k-acc, .tws-acc')].some(vis);
-      return { pt, st, ell, has: { pt: !!(host && host.querySelector('.tws-pt, .gblk.k-pt')), st: !!(host && host.querySelector('.tws-step, .tws-do, .gblk.k-do')) }, saved: localStorage.getItem('awsajPlayer:guidePins') }; });
-    if (pinned.has.pt) ok(pinned.pt, `${tag}: a pinned Point shows with More help folded`);
-    if (pinned.has.st) ok(pinned.st, `${tag}: pinned Steps show with More help folded`);
-    ok(/point/.test(pinned.saved || '') && /steps/.test(pinned.saved || ''), `${tag}: pins remembered (${pinned.saved})`);
+      const up = document.querySelector('#guideBody .g3up');
+      const pt = [...(up || document.createElement('i')).querySelectorAll('.g3sec-point .tws-pt, .g3sec-point .gbl')].some(vis), st = [...(up || document.createElement('i')).querySelectorAll('.g3sec-steps .tws-step, .g3sec-steps .gbl')].some(vis);
+      return { pt, st, more: !!document.querySelector('#guideBody .g3mh .g3sec-point, #guideBody .g3mh .g3sec-steps'), saved: ['point', 'steps'].map(k => localStorage.getItem('awsajPlayer:guideShow:' + k)).join(',') }; });
+    if (had.pt) ok(pinned.pt, `${tag}: Point switched on shows in the Guide part`);
+    if (had.st) ok(pinned.st, `${tag}: Steps switched on show in the Guide part`);
+    ok(!pinned.more, `${tag}: and they are no longer in More help`);
+    ok(pinned.saved === 'on,on', `${tag}: switches remembered (${pinned.saved})`);
     if (shot) await pg.screenshot({ path: path.join(SHOTS, `${ap ? 'aplus_' + shot.theme : 'classic_light'}_${vp.width}_pinned.png`) });
-    await pg.evaluate(() => window.AwsajGuide3.setPins([]));
+    await pg.evaluate(() => { window.AwsajGuide3.setShow('point', false); window.AwsajGuide3.setShow('steps', false); });
     // groups: ELL only -> only the ELL line
     await pg.evaluate(() => window.AwsajGuide3.setGroups(['ell'])); await pg.waitForTimeout(250);
     A = await pg.evaluate(`(${G3})()`);
-    ok(A.ell && !A.tier && /ELL/.test(A.grp), `${tag}: groups ELL only -> only the ELL line`);
+    ok(A.ell && !A.tier && /ELL/.test(A.grp), `${tag}: groups ELL only -> only ELL access in the Guide part`);
     await pg.evaluate(() => window.AwsajGuide3.setGroups([]));
     // a best tool opens from the top row
     const bsel = '.gbest-top .gbb:not(.planned)';
