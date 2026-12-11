@@ -1,6 +1,7 @@
 # Materials lists (M9)
 
 One JSON file per lesson: `lessons/_kit/materials/<slug>.json` (935 lessons, PK to G5).
+Print page: `lessons/_kit/materials/print.html?lesson=<slug>` (several: `?lesson=a,b,c`), with a Print button; A4, tick boxes.
 `index.json` has the item catalogue and, per lesson, the list of manipulative ids.
 
 Rebuild after lesson changes: `python3 -I lessons/_kit/materials_build.py`
