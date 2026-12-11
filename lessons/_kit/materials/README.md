@@ -33,6 +33,6 @@ Items named only in the Support line get a default amount.
 - `print/<id>[_<variant>].pdf`: the pages, pre-rendered. Rebuild after changing printables.js:
   `node lessons/_kit/materials/render_printables.js` (Playwright).
 - `print.html`: every printable item ticked; the teacher unticks what they have. **Print kit (one PDF)** builds one
-  PDF in the browser (pdf-lib from home/vendor): the materials list, the ticked printables (class copies), then the
-  ticked lesson papers. Real objects stay on the list; ones with a paper stand-in can be ticked to print it.
+  PDF in the browser (pdf-lib from home/vendor): the materials list, one copy of each ticked printable, then one copy
+  of each ticked lesson paper. The list says how many copies to make (Tim, 11 Dec). Real objects stay on the list; ones with a paper stand-in can be ticked to print it.
 - `TODO.md`: the printables still to make.

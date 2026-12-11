@@ -6,7 +6,8 @@
 <title>Materials list and lesson kit</title>
 <!-- M9 materials list + one-PDF lesson kit (Ana, 11 Dec). Open with ?lesson=<slug> (or several: ?lesson=a,b,c for a week).
      Every printable item is ticked; the teacher unticks what they already have. "Print kit" makes ONE PDF:
-     the materials list, then each ticked printable (enough copies for 10 students + 1 teacher set), then the lesson's
+     the materials list, then ONE copy of each ticked printable (Tim, 11 Dec: the list says how many copies to make for
+     10 students + 1 teacher set), then one copy of the lesson's
      sheet.pdf, cards.pdf and extra.pdf (the ticked ones). Real objects stay on the list only.
      Reads lessons/_kit/materials/<slug>.json; printables from printables.js, pre-rendered to print/<id>[_<variant>].pdf
      by render_printables.js. pdf-lib from home/vendor (loaded only when building). -->
@@ -76,8 +77,8 @@ h3{font-size:19px;margin:16px 0 4px}
         real: m.type === 'real', on: !!pid && !standIn };
       L.rows.push(row);
       let kit;
-      if (pid && !standIn) kit = `<b>${copies * pagesPer} page${copies * pagesPer > 1 ? 's' : ''}</b><div class="sub">${esc(P.ITEMS[pid].name)}${variant ? ' ' + esc(variant.replace('-', ' to ')) : ''}</div>`;
-      else if (standIn) kit = `<span class="real">Real object</span><div class="sub">No real one? Tick it:<br>${copies * pagesPer} page${copies * pagesPer > 1 ? 's' : ''} of ${esc(P.ITEMS[pid].name.toLowerCase())}</div>`;
+      if (pid && !standIn) kit = `<b>${copies > 1 ? `Make ${copies} copies` : '1 is enough'}</b><div class="sub">${esc(P.ITEMS[pid].name)}${variant ? ' ' + esc(variant.replace('-', ' to ')) : ''}${pagesPer > 1 ? ` (${pagesPer} pages)` : ''}</div>`;
+      else if (standIn) kit = `<span class="real">Real object</span><div class="sub">No real one? Tick it and<br>make ${copies} cop${copies > 1 ? 'ies' : 'y'} of ${esc(P.ITEMS[pid].name.toLowerCase())}</div>`;
       else if (m.type === 'real') kit = `<span class="real">Real object</span>${m.print_instead ? `<div class="sub">No real one? ${esc(m.print_instead)}</div>` : ''}`;
       else kit = `<span class="soon">Printable coming soon</span>`;
       return `<tr class="${m.used_in === 'lesson' ? '' : 'wu'}${row.on ? '' : (pid ? ' off' : '')}" data-k="${esc(row.key)}"><td class="tick">${pid ? `<input type="checkbox"${row.on ? ' checked' : ''} aria-label="Print ${esc(m.item)}">` : '<span class="box"></span>'}</td>
@@ -87,10 +88,11 @@ h3{font-size:19px;margin:16px 0 4px}
       <td class="kit">${kit}</td></tr>`;
     }).join('');
     const papers = (d.printouts || []).map((p, i) => { const key = slug + ':p' + i;
-      L.papers.push({ key, item: p.item, file: p.file, amount: p.amount, on: true });
-      return `<tr data-k="${esc(key)}"><td class="tick"><input type="checkbox" checked aria-label="Print ${esc(p.item)}"></td><td><b>${esc(p.item)}</b></td><td>${esc(p.amount)}</td><td class="kit"><b>1 copy</b><div class="sub">copy it for the class</div></td></tr>`; }).join('');
+      const make = /per student/.test(p.amount) && !/needs/.test(p.amount) ? `Make ${d.class_size + 1} copies` : 'Copy as needed';
+      L.papers.push({ key, item: p.item, file: p.file, amount: p.amount, make, on: true });
+      return `<tr data-k="${esc(key)}"><td class="tick"><input type="checkbox" checked aria-label="Print ${esc(p.item)}"></td><td><b>${esc(p.item)}</b></td><td>${esc(p.amount)}</td><td class="kit"><b>${make}</b></td></tr>`; }).join('');
     html += `<div class="page"><h2>${esc(d.title)}</h2><div class="meta">${esc(d.grade)} · Materials list · class of ${d.class_size} students + 1 teacher set</div>
-      <div class="how">Ticked items go into the kit PDF. <b>Untick what you already have.</b> Real objects stay on the list.</div>
+      <div class="how">Ticked items go into the kit PDF, one copy each. <b>Untick what you already have.</b> The list says how many copies to make.</div>
       <table><thead><tr><th></th><th>Item</th><th>How many</th><th>In the kit</th></tr></thead><tbody>${rows}</tbody></table>
       ${papers ? `<h3>Lesson papers</h3><table><tbody>${papers}</tbody></table>` : ''}
       <div class="note">Grey rows are only for the warm-up or check. Print at 100% (Actual size) so rulers and base 10 pieces are true to size.</div></div>`;
@@ -118,16 +120,16 @@ h3{font-size:19px;margin:16px 0 4px}
     const fit = (s, size, max, bold) => { s = plain(s); const f = bold ? fonts.b : fonts.r; while (s.length > 3 && f.widthOfTextAtSize(s, size) > max) s = s.slice(0, -2); return s; };
     t(L.title, M, y, 20, 1, rgb(0.12, 0.31, 0.55)); y -= 18;
     t(`${L.grade} - Materials list - class of ${L.class_size} students + 1 teacher set`, M, y, 10.5, 0, rgb(0.3, 0.3, 0.3)); y -= 26;
-    const head = () => { t('Item', M + 26, y, 9.5, 1, rgb(0.35, 0.35, 0.35)); t('How many', M + 270, y, 9.5, 1, rgb(0.35, 0.35, 0.35)); t('Where from', M + 400, y, 9.5, 1, rgb(0.35, 0.35, 0.35));
+    const head = () => { t('Item', M + 26, y, 9.5, 1, rgb(0.35, 0.35, 0.35)); t('How many', M + 270, y, 9.5, 1, rgb(0.35, 0.35, 0.35)); t('Copies', M + 400, y, 9.5, 1, rgb(0.35, 0.35, 0.35));
       pg.drawLine({ start: { x: M, y: y - 5 }, end: { x: M + W, y: y - 5 }, thickness: 1.2 }); y -= 22; };
     head();
     const row = (item, amount, where) => {
       pg.drawRectangle({ x: M + 2, y: y - 3, width: 13, height: 13, borderWidth: 1.2, borderColor: rgb(0.2, 0.2, 0.2) });
       t(fit(item, 11.5, 238, 1), M + 26, y, 11.5, 1); t(fit(amount, 10.5, 125), M + 270, y, 10.5); t(fit(where, 10, W - 400), M + 400, y, 10, 0, rgb(0.25, 0.25, 0.25));
       pg.drawLine({ start: { x: M, y: y - 9 }, end: { x: M + W, y: y - 9 }, thickness: 0.4, color: rgb(0.75, 0.75, 0.75) }); y -= 25; };
-    L.rows.forEach(r => row(r.item, r.amount, r.on ? `In this kit (${r.copies * r.pagesPer} pages)` : r.real ? 'Real object: get it out' : r.pid ? 'You have it' : 'Get it out (no printable yet)'));
-    if (L.papers.length) { y -= 10; t('Lesson papers', M, y, 13, 1); y -= 22; L.papers.forEach(p => row(p.item, p.amount, p.on ? 'In kit: 1 copy to photocopy' : 'Not in this kit')); }
-    y -= 8; t('Tick each item when it is ready. Print at 100% (Actual size).', M, y, 10, 0, rgb(0.35, 0.35, 0.35));
+    L.rows.forEach(r => row(r.item, r.amount, r.on ? (r.copies > 1 ? `In kit: make ${r.copies} copies` : 'In kit: 1 is enough') : r.real ? 'Real object: get it out' : r.pid ? 'You have it' : 'Get it out (no printable yet)'));
+    if (L.papers.length) { y -= 10; t('Lesson papers', M, y, 13, 1); y -= 22; L.papers.forEach(p => row(p.item, p.amount, p.on ? 'In kit: ' + p.make.toLowerCase() : 'Not in this kit')); }
+    y -= 8; t('One copy of each is in this kit: make the copies above. Print at 100% (Actual size).', M, y, 10, 0, rgb(0.35, 0.35, 0.35));
   }
 
   kitBtn.onclick = async () => {
@@ -142,7 +144,7 @@ h3{font-size:19px;margin:16px 0 4px}
         return true; };
       for (const L of lessons) {
         listPage(doc, fonts, L);
-        for (const r of L.rows) if (r.on && r.pid) { if (!await add(`print/${r.pid}${r.variant ? '_' + r.variant : ''}.pdf`, r.copies)) missing.push(r.item); }
+        for (const r of L.rows) if (r.on && r.pid) { if (!await add(`print/${r.pid}${r.variant ? '_' + r.variant : ''}.pdf`, 1)) missing.push(r.item); }
         for (const p of L.papers) if (p.on) { if (!await add('../../../' + p.file, 1)) missing.push(p.item); }
       }
       const url = URL.createObjectURL(new Blob([await doc.save()], { type: 'application/pdf' }));
