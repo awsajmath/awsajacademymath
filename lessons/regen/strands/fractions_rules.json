@@ -4,6 +4,21 @@
  "not_yet_note": "Starts with an exception for the check_* rules (True or False for one number sentence, lessons/regen/types/check.js): those problems are matched, the rest of not_yet is unchanged.",
  "rules": [
   {
+   "type": "multdiv_fact",
+   "grades": "G3 G4 G5",
+   "pattern": "^\\| (?:Complete\\. )?(?:(?:[2-9]|1[0-2]) × (?:[2-9]|1[12])|(?:[2-9]|[1-9]\\d|1[0-4]\\d) ÷ (?:[2-9]|1[12])) =\\s*$"
+  },
+  {
+   "type": "multdiv_tens",
+   "grades": "G5",
+   "pattern": "^(?:\\||Complete\\. \\|) (?:10|[2-9]) × [1-9]0 =\\s*$"
+  },
+  {
+   "type": "round",
+   "grades": "G3 G4 G5",
+   "pattern": "^\\| Round [\\d,]+ to the nearest (?:10|100)\\.\\s*$"
+  },
+  {
    "type": "check_fraction",
    "grades": "G4 G5",
    "pattern": "^(?=.*(?:True or False|Is \\w+ (?:right|correct)\\?))(?!.*(?:for each|Estimate|\\bso\\b|fact family|Find|mistake|\\bthen\\b|because|Fix|Try|Color|Has \\w+|think|Look at|always|bond|whole|part|difference|double|counters|left|more than|less than|Now|Ron has|eats|eaten|drive|check|\\d [+−×÷] [\\d,]+ = [\\d,]+ [+−×÷]|(?!x)x))(?=(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*$)"
@@ -16,7 +31,7 @@
   {
    "type": "fractions_dec_digit",
    "grades": "G3 G4 G5",
-   "pattern": "value of (the|each) \\d|is the \\d worth|the \\d is worth|Compare the (two \\d+s|\\d in the \\w+ place|2 in the)|value of each \\d"
+   "pattern": "^(?=[\\s\\S]*(?:\\d\\.\\d|tenths|hundredths|thousandths))(?=[\\s\\S]*?(?:value of (the|each) \\d|is the \\d worth|the \\d is worth|Compare the (two \\d+s|\\d in the \\w+ place|2 in the)|value of each \\d))"
   },
   {
    "type": "fractions_dec_missing",
@@ -56,7 +71,7 @@
   {
    "type": "fractions_dec_sequence",
    "grades": "G3 G4",
-   "pattern": "Find the (next|missing) (\\d )?terms?|The rule is (add|subtract)|Count in tenths\\. Complete the number track"
+   "pattern": "^(?![\\s\\S]*(?:^\\| Find the next term\\. \\[PIC\\]))(?=[\\s\\S]*?(?:Find the (next|missing) (\\d )?terms?|The rule is (add|subtract)|Count in tenths\\. Complete the number track))"
   },
   {
    "type": "fractions_decompose",
@@ -75,7 +90,7 @@
   },
   {
    "type": "fractions_dec_round",
-   "pattern": "Round \\d+\\.\\d|rounds to|nearest whole|decimal place|nearest (tenth|hundredth)",
+   "pattern": "^(?![\\s\\S]*(?:Use the cards|Use each digit|A number has|could be|smallest and the largest|with \\d decimal places))(?=[\\s\\S]*?(?:Round \\d+\\.\\d|rounds to|nearest whole|decimal place|nearest (tenth|hundredth)))",
    "grades": "G3 G4 G5"
   },
   {
@@ -100,7 +115,7 @@
   },
   {
    "type": "fractions_dec_order",
-   "pattern": "(ascending|descending) order|Order .*\\d\\.\\d",
+   "pattern": "^(?![\\s\\S]*(?:fractions|\\d/\\d|^Write in (?:a|de)scending order))(?=[\\s\\S]*?(?:(ascending|descending) order|Order .*\\d\\.\\d))",
    "grades": "G3 G4 G5"
   },
   {
@@ -110,17 +125,17 @@
   },
   {
    "type": "fractions_dec_numline",
-   "pattern": "number (at|the) .*arrow|arrow pointing|decimal for each arrow|number at the arrow|Count in tenths\\. Complete the number line",
+   "pattern": "number (at|the) .*arrow|arrow pointing|decimal for each arrow|number at the arrow",
    "grades": "G3 G4 G5"
   },
   {
    "type": "fractions_dec_pv",
-   "pattern": "Write the number shown|number on the (place value )?chart|The number is|Write the number\\.? \\|",
+   "pattern": "^(?![\\s\\S]*(?:same number goes in every box|Use each digit|Use the cards))(?=[\\s\\S]*?(?:Write the number shown|number on the (place value )?chart|The number is|Write the number\\.? \\|))",
    "grades": "G3 G4 G5"
   },
   {
    "type": "fractions_dec_convert",
-   "pattern": "Write \\d+/\\d+ as a decimal|Write [\\d.]+ as a fraction|Write \\d+ (tenths|hundredths|thousandths) as a decimal|as a decimal\\. Make the denominator|Write \\d+ \\d+ as a decimal|Write as (a )?decimals?\\b|Write as a fraction",
+   "pattern": "^(?![\\s\\S]*(?:Write as a decimal or a fraction|Write as a fraction\\. \\| \\d+ (?:tenths|hundredths)))(?=[\\s\\S]*?(?:Write \\d+/\\d+ as a decimal|Write [\\d.]+ as a fraction|Write \\d+ (tenths|hundredths|thousandths) as a decimal|as a decimal\\. Make the denominator|Write \\d+ \\d+ as a decimal|Write as (a )?decimals?\\b|Write as a fraction))",
    "grades": "G3 G4 G5"
   },
   {
@@ -150,7 +165,7 @@
   },
   {
    "type": "fractions_of_amount",
-   "pattern": "\\b(\\d+/\\d+|half|a quarter|1 2|1 4) of \\d",
+   "pattern": "^(?![\\s\\S]*(?:Compare the two))(?=[\\s\\S]*?(?:\\b(\\d+/\\d+|half|a quarter|1 2|1 4) of \\d(?![\\d,]*\\.\\d)))",
    "grades": "G1 G2 G3 G4 G5"
   },
   {
@@ -160,12 +175,12 @@
   },
   {
    "type": "fractions_mixed_to_improper",
-   "pattern": "improper fraction|Convert \\d+ \\d+/\\d+|Multiply, then add",
+   "pattern": "^(?![\\s\\S]*(?:^Write the improper fraction\\. Then convert))(?=[\\s\\S]*?(?:improper fraction|Convert \\d+ \\d+/\\d+|Multiply, then add))",
    "grades": "G4 G5"
   },
   {
    "type": "fractions_improper_to_mixed",
-   "pattern": "to a mixed number|as a mixed number|Convert \\d+/\\d+|Find how many wholes|Write the improper fraction shown",
+   "pattern": "to a mixed number|(?<!decimal and )as a mixed number|Convert \\d+/\\d+|Find how many wholes|Write the improper fraction shown",
    "grades": "G3 G4 G5"
   },
   {
@@ -180,17 +195,17 @@
   },
   {
    "type": "fractions_equiv",
-   "pattern": "equivalent fraction|Complete the equivalent|missing (numerators?|denominators?)|Multiply the numerator and the denominator|equivalent to \\d+/\\d+|Complete \\d+/\\d+ = \\?/\\d+|Find the fraction equal to",
+   "pattern": "^(?![\\s\\S]*(?:Write (?:a|one|two|three|2|3) fractions?|Write all|more than one answer| of \\d))(?=[\\s\\S]*?(?:equivalent fraction|Complete the equivalent|Multiply the numerator and the denominator|equivalent to \\d+/\\d+|Complete \\d+/\\d+ = \\?/\\d+|Find the fraction equal to))",
    "grades": "G3 G4 G5"
   },
   {
    "type": "fractions_compare",
-   "pattern": "Write <|Write >|or =|Compare \\d+/\\d+",
+   "pattern": "^(?![\\s\\S]*(?:^\\| Write < or >\\. \\d+ \\d+\\s*$))(?=[\\s\\S]*?(?:Write <|Write >|or =|Compare \\d+/\\d+))",
    "grades": "G3 G4 G5"
   },
   {
    "type": "fractions_order",
-   "pattern": "\\bOrder\\b|smallest to greatest|greatest to smallest|Start with the (smallest|greatest)",
+   "pattern": "^(?![\\s\\S]*(?:distances|heights|masses|lengths|Find A, B|^Write in (?:a|de)scending order|\\| Order from smallest\\. \\d+, \\d))(?=[\\s\\S]*?(?:\\bOrder\\b|smallest to greatest|greatest to smallest|Start with the (smallest|greatest)|(?:ascending|descending) order))",
    "grades": "G3 G4 G5"
   },
   {
@@ -208,5 +223,6 @@
    "pattern": "fraction (that )?is shaded|What fraction is shaded|Write the fraction shaded|fraction shaded",
    "grades": "G1 G2 G3 G4"
   }
- ]
+ ],
+ "cross_strand_note": "The first rules are other strands' types for a bare whole-number fact or rounding in a fractions lesson's Check (audited 11 Dec: each regenerates the same question at the lesson's size)."
 }
