@@ -133,7 +133,7 @@
    "ask": "What number is shown in problem 2?",
    "look_for": {
     "right": "374",
-    "mistake": "Writing 473: hundreds and ones exchanged."
+    "mistake": "Writing 473: hundreds and ones reversed."
    }
   },
   {

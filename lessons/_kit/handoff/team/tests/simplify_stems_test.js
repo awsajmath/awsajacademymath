@@ -100,15 +100,15 @@ const meets = (a, b) => a && b && a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.
       await p.click('#sbar [data-sb=ican]'); await p.waitForTimeout(400);
       ok((await st()).ican, `${tag}: the pinned I can button works`);
       await p.click('#sbMoreBtn'); await p.click('#sbReset'); await p.keyboard.press('Escape');
-      // Say it starts ON with the ELL group in My class, OFF without, until the teacher sets it
-      for (const [groups, want] of [[['ell', 'tier23'], true], [['tier23'], false], [[], false]]) {
+      // Class echo (Tim, 11 Dec) starts ON for every class, whatever the groups, until the teacher sets it
+      for (const [groups, want] of [[['ell', 'tier23'], true], [['tier23'], true], [[], true]]) {
         await p.evaluate(g => localStorage.setItem('awsaj_class', JSON.stringify({ grade: 'G3', groups: g })), groups);
         await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple&stems=auto&g=${groups.join('-') || 'none'}#slide=${n}`); await p.waitForTimeout(2600);   // a new URL each time: a full load
         const s3 = await st(); ok(s3.ican && s3.say === want, `${tag}: groups ${groups.join(',') || 'none'} -> I can on, Say it ${want ? 'on' : 'off'} ${JSON.stringify(s3)}`);
       }
-      await p.click('#sbMoreBtn'); await p.click('#sbMore [data-sb=sayit]'); await p.waitForTimeout(400);       // the teacher sets it: no ELL, but on
+      await p.click('#sbMoreBtn'); await p.click('#sbMore [data-sb=sayit]'); await p.waitForTimeout(400);       // the teacher sets it: off
       await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple&again=1#slide=${n}`); await p.waitForTimeout(2600);
-      ok((await st()).say, `${tag}: the teacher's choice wins after that`);
+      ok(!(await st()).say, `${tag}: the teacher's choice (off) wins after that`);
       await p.evaluate(() => localStorage.removeItem('awsaj_class'));
       // the pen still draws through the layer
       await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple&stems=1#slide=${n}`); await p.waitForTimeout(2600);
