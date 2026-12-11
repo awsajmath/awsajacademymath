@@ -2978,7 +2978,7 @@
     try { shown(it, src, text, ans, shownText, shownAns); } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
-    try { src.why = whyOf(it.data); if (src.steps.some(x => /\bwhy\?/i.test(x.text || ''))) src.why = null;   // the lesson asks its own Why
+    try { src.why = whyFit(it, whyOf(it.data)); if (src.steps.some(x => /\bwhy\?/i.test(x.text || ''))) src.why = null;   // the lesson asks its own Why
       const L = src.steps[src.steps.length - 1]; if (src.why && L && !L.ask && !/\bwhy\?/i.test(L.text || '')) L.ask = src.why.replace(/^Why\? /, ''); } catch (e) { }
     try { src.goal = model.kind === 'round' ? model.goal : goalOf(src); const so = soOf(it.data), L = src.steps[src.steps.length - 1];
       const flat = t => String(t || '').toLowerCase().replace(/^so\s+/, '').replace(/[^a-z0-9=+−×÷]+/g, ' ').trim();
@@ -3053,6 +3053,27 @@
     return (qParts(t).sen.find(x => /[A-Za-z]{3,}|\d/.test(x) && !/^(circle|write|tick|explain)\b/i.test(x)) || '').replace(/[.?]$/, '').trim();
   }
   /* one Why prompt at the end of every run, answered by pointing (Tim, 6 Dec: "Point to the 10 we made.") */
+  /* the Why fits the steps (Tim, 11 Dec): "Point to one jump of 8" on a doubling run, "Point to one group" on a ruler.
+     A Why that names jumps or groups the steps' words never use gives way to "How do we know?" and the problem's Class
+     echo idea (the first line of its Students say), which the Guide shows as Look for. */
+  function echoIdea(q) {
+    const m = /Students say:\s*[“"]([^”"]+)[”"]/.exec(String((GP[q] || {}).html || '')); if (!m) return '';
+    const t = m[1].split('|')[0].replace(/\s*\/\s*/g, ' ').replace(/\*/g, '').replace(/\[([^\]]*)\]/g, '$1').replace(/\s+/g, ' ').trim();
+    return /_{2,}/.test(t) || t.length > 70 ? '' : t.replace(/[.!]?$/, '.');
+  }
+  function whyFit(it, why) {
+    const data = it.data, src = data.src; if (!why) return why;
+    const said = [src.prompt, ...src.steps.map(x => (x.text || '') + ' ' + (x.change || '') + ' ' + (x.say || ''))].join(' ');
+    const jumps = /jump/i.test(why) && !/jump|number line|count(?:ing)? (?:on|back|up|in)|skip|hop|\bin \d+s\b|\d+s\b|track|interval/i.test(said);
+    const groups = /\bone group\b/i.test(why) && ((data.model || {}).kind === 'chips' || !/group|lots? of|share|×|÷|\btimes\b|array|equal/i.test(said));   // number chips are never groups
+    if (!jumps && !groups) return why;
+    const idea = echoIdea(it.q), pe = probExpr(data), an = nums(ansCore(src.answer));
+    const q = pe && an.length === 1 && near(an[0], pe.v) ? `How do we know ${pe.t} = ${fmt(an[0])}?` : 'How do we know?';
+    const L = src.steps[src.steps.length - 1];
+    if (!idea) return 'Why? Point to the step that found the answer.';
+    if (L && !L.ask && !L.look) { L.ask = q; L.look = { right: '“' + idea + '”', mistake: '' }; }
+    return 'Why? ' + q + ' ' + idea;
+  }
   function whyOf(data) {
     const m = data.model || {}, src = data.src, A = String(src.answer || '').trim();
     const p = m.kind === 'parts' ? m.parts[m.parts.length - 1] || {} : m, v = p.vis || m.kind;
@@ -3847,23 +3868,58 @@
   }
   const partRes = p => !p ? null : (p.vis || p.kind) === 'hops' ? (p.end != null ? p.end : p.hops && p.hops.length && !p.seq ? p.hops[p.hops.length - 1].to : p.ans) : p.r != null ? p.r : p.ans;
   const partCount = pl => pl.parts.length + (pl.model.check ? 1 : 0);
+  /* Guide lines are checked (Tim, 11 Dec: "What is 8 + 8?" and "8 + 8 = 64" on an 8 × 8 card). The picture's part
+     ("8 + 8" for 8 jumps of 8, "72 + 8" for a count up to 72 ÷ 8, "6 × " with no second number) is used only when its sign
+     is one the problem or its steps use and its number sentence is true; else the problem's own number sentence (the
+     "We find" line) and its answer. A part result is never shown with the answer in brackets. */
+  const OPSY = { '+': '+', '-': '−', '*': '×', '/': '÷' };
+  function opsOf(t) {
+    t = String(t || ''); const o = new Set();
+    if (/[×*]|\d\s*x\s*\d|\b(times|multipl|groups? of|lots of|rows? of|array|double)/i.test(t)) o.add('*');
+    if (/[÷]|\b(divid|share|halve|half|groups? of|how many (?:groups|bags|boxes|packs|teams))/i.test(t)) o.add('/');
+    if (/\+|\b(add|more than|more|altogether|total|sum|plus|in all|both|count on|double)\b/i.test(t)) o.add('+');
+    if (/[−–]|\d\s+-\s+\d|\b(less|fewer|difference|left|take|subtract|minus|complement|change|rest|count back|how many more|remain)/i.test(t)) o.add('-');
+    return o;
+  }
+  // "8 × 8" (or "") from the problem: the We find line, else the prompt; only one number sentence with one sign
+  function probExpr(data) {
+    const src = data.src; let g = ''; try { g = src.goal || goalOf(src); } catch (e) { }
+    for (const t of [g, src.prompt]) {
+      const m = new RegExp('(?:^|[^\\d.,/])(' + NUM + ')\\s*([+−×÷])\\s*(' + NUM + ')\\s*(?:=\\s*[?□]|\\?|[.]?\\s*$)').exec(clean(t).replace(/-(?=\s*\d)/g, '−'));
+      if (m) { const op = { '+': '+', '−': '-', '×': '*', '÷': '/' }[m[2]], a = +m[1].replace(/,/g, ''), b = +m[3].replace(/,/g, '');
+        return { t: `${fmt(a)} ${OPSY[op]} ${fmt(b)}`, op, v: calc(a, op, b) }; }
+    }
+    return null;
+  }
+  function partOK(data, p) {
+    const t = partTitle(p), r = partRes(p); if (!t || !(typeof r === 'number' && isFinite(r))) return false;
+    const m = new RegExp('^(' + NUM + ') ([+−×÷]) (' + NUM + ')$').exec(t.replace(/−(?=\d)/, '')); if (!m) return false;   // "6 × " has no second number
+    const op = { '+': '+', '−': '-', '×': '*', '÷': '/' }[m[2]];
+    if (!near(calc(+m[1].replace(/,/g, ''), op, +m[3].replace(/,/g, '')), r)) return false;   // "72 + 8 = 72" is not true
+    const src = data.src, said = [src.prompt, src.goal, ...src.steps.map(x => (x.text || '') + ' ' + (x.change || '') + ' ' + (x.say || ''))].join(' ');
+    return opsOf(said).has(op);                                                    // a + the problem and its steps never use: no
+  }
   function stepGuide(data) {
     if (data.guide) return data.guide;
     const pl = data.plan, steps = data.src.steps, M = pl.M, NP = partCount(pl), ans = ansCore(data.src.answer), chk = pl.model.check;
     const at = []; for (let k = 0; k < M; k++) at.push(Math.max(k ? at[k - 1] : 0, Math.min(NP - 1, partOfStep(pl, k))));
     const num = x => x != null && typeof x === 'number' && !isNaN(x);
+    const one = pl.parts.length === 1 && !chk, pe = probExpr(data), an = nums(ans), bare = /^\s*[\d,.]+\s*$/.test(ans);
+    const peOK = pe && (!an.length || an.length === 1 && near(an[0], pe.v));          // the problem's sentence, true with its answer
     const right = i => {
       if (i >= pl.parts.length) return `${fmt(chk.a)} ${chk.sign} ${fmt(chk.b)}`;
       const p = pl.parts[i], t = partTitle(p), r = partRes(p), last = i === pl.parts.length - 1 && !chk;
-      if (t && num(r)) return `${t} = ${fmt(r)}` + (last && ans && !nums(ans).some(x => near(x, r)) ? ` (${ans})` : '');
+      if (last && peOK && bare) return `${pe.t} = ${ans.trim()}`;
+      if (partOK(data, p) && num(r) && (!last || !an.length || an.some(x => near(x, r)))) return `${t} = ${fmt(r)}`;
       return last ? ans : '';
     };
     const ask = i => {
       if (i >= pl.parts.length) return `Which is greater, ${fmt(chk.a)} or ${fmt(chk.b)}? Which sign goes between them?`;
-      const p = pl.parts[i], t = partTitle(p), r = i > 0 ? partRes(pl.parts[i - 1]) : null;
-      if (i > 0 && chk) return t ? `Now the other side. What is ${t}?` : 'Now the other side. What do we do first?';
+      const p = pl.parts[i], t = partTitle(p), r = i > 0 ? partRes(pl.parts[i - 1]) : null, ok = partOK(data, p);
+      if (i > 0 && chk) return t && ok ? `Now the other side. What is ${t}?` : 'Now the other side. What do we do first?';
       if (i > 0 && num(r)) return `We have ${fmt(r)}. What do we do next?` + (p.op === '+' || p.op === '-' ? ' Will we have more or less?' : '');
-      return t ? `What is ${t}? What do we do first?` : 'What do we do first?';
+      if (one && peOK) return `What is ${pe.t}? What do we do first?`;
+      return t && ok && (!one || !an.length || an.some(x => near(x, partRes(p)))) ? `What is ${t}? What do we do first?` : 'What do we do first?';
     };
     const mis = i => { if (i > 0 && i < pl.parts.length && !chk) { const r = partRes(pl.parts[i - 1]); if (num(r)) return `Stopping at ${fmt(r)}, the Part ${i} answer.`; } return ''; };
     return (data.guide = steps.map((s, k) => {
