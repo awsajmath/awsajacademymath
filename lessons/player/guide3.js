@@ -344,8 +344,8 @@
     try { window.dispatchEvent(new Event('awsaj-class')); } catch (e) { }
   }
   // Show answer turned on or off (button, A key): the Students say card fills in or goes back to blanks
-  let ssOn = true, ssAns = null;
-  const ssCheck = () => setTimeout(() => { const S = window.AwsajStems, a = !!(S && S.ansShown && S.ansShown()), o = !!(S && S.say && S.say()); if (a !== ssAns || o !== ssOn) { const so = o !== ssOn; ssAns = a; ssOn = o; if (so || ssShown || a) sched(); } }, 60);
+  let ssOn = null, ssAns = null;           // set on the first check, so a first click (the groups picker) does not redraw the card
+  const ssCheck = () => setTimeout(() => { const S = window.AwsajStems, a = !!(S && S.ansShown && S.ansShown()), o = !!(S && S.say && S.say()); if (ssOn === null) { ssOn = o; ssAns = a; return; } if (a !== ssAns || o !== ssOn) { const so = o !== ssOn; ssAns = a; ssOn = o; if (so || ssShown || a) sched(); } }, 60);
   document.addEventListener('click', ssCheck, true); document.addEventListener('keyup', ssCheck);
   window.addEventListener('awsaj-class', () => sched());                   // Class setup (home page) or another tab changed it
   window.addEventListener('storage', e => { if (e.key === 'awsaj_class' || e.key === 'awsajPlayer:npSwitch' || e.key === KEY) sched(); });
@@ -407,7 +407,8 @@
     const host = h && h.host, hasNp = !!(host && host.querySelector('.gnopencil, .np-strip, .gsi-np'));
     const gs = groups(), npShow = (npOn() || moreOpen) && (EARLY || hasNp), npIs = npOn();
     const lines = gs.map(g => [g, supLines(h, g)]).filter(x => x[1].length && !(x[0] === 'ell' && ssShown));
-    if (!npShow && !lines.length && !npNote && !cvNote) return null;
+    // the ELL line moved into the Class echo card: the block stays for its groups line and (change)
+    if (!npShow && !lines.length && !npNote && !cvNote && !groupPick && !(ssShown && gs.includes('ell'))) return null;
     const el = document.createElement('div'); el.className = 'g3sup';
     let html = '<div class="g3sh">Supports</div>';
     // the switch is "Always show": on = it shows with every problem; off = it waits under More help
