@@ -2600,7 +2600,7 @@
     let goal = String(data.src.goal || '').replace(/^\s*we\s+/i, '').replace(/[.\s]+$/, '').replace(/^find:\s*/i, 'find ');
     if (/^find\b.*[?□].*=|^find\b.*=.*[?□]/i.test(goal)) goal = 'find the missing number';   // "find: 7 + ? = 10"
     goal = goal.replace(/\?$/, '');
-    if (goal && !/^find the answer$/i.test(goal)) box.querySelector('.ps-head').insertAdjacentHTML('afterbegin', `<span class="ps-goalbar"><span class="ps-gi" aria-hidden="true">◎</span><b>Goal:</b> ${stackFr(esc(goal))}</span>`);
+    if (goal && !/^(find the answer|work( it)? out|solve( it)?|answer)$/i.test(goal)) box.querySelector('.ps-head').insertAdjacentHTML('afterbegin', `<span class="ps-goalbar"><span class="ps-gi" aria-hidden="true">◎</span><b>Goal:</b> ${stackFr(esc(goal))}</span>`);
     box.querySelector('.ps-ctl').insertAdjacentHTML('afterbegin', `<button type="button" class="ps-allbtn" title="All steps">${icon('list')}<span>All steps</span></button>`);
     box.insertAdjacentHTML('beforeend', '<div class="ps-say" hidden></div>');
     st.view = 'step'; st.fromAll = false;

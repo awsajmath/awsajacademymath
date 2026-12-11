@@ -262,3 +262,11 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new:not(.ps-all) .ps-big .ps-w,.ps-layer.ps-new:not(.ps-all) .ps-big .ps-c{grid-column:2;margin:0}
 .ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-w::after{content:none}
 .ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-note > :last-child::after{content:" ✔";color:#2E7D32;font-weight:800;font-size:.8em}
+/* Tim, 11 Dec: the model fills its side, as big as it fits (never a small picture in white space) */
+.ps-layer.ps-new .ps-parts{align-self:stretch!important;display:flex;flex-direction:column;min-height:0;height:100%}
+.ps-layer.ps-new .ps-parts > .ps-part{flex:1 1 0;min-height:0;display:flex;flex-direction:column}
+.ps-layer.ps-new .ps-parts > .ps-part:not(.ps-cur){flex:0 1 auto;max-height:40%}
+.ps-layer.ps-new .ps-part > .ps-vis{flex:1 1 0;min-height:0;display:flex;align-items:center;justify-content:center}
+.ps-layer.ps-new .ps-part > .ps-vis > svg{width:100%!important;height:100%!important;max-height:none!important;max-width:100%}
+.ps-layer.ps-new .ps-svg{max-height:none}
+.ps-layer.ps-new .ps-ownpic,.ps-layer.ps-new.ps-all .ps-ownpic{height:100%!important;max-height:100%!important;width:100%!important}
