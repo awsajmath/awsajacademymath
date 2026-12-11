@@ -181,15 +181,15 @@
   }
   // the name tells you about the shape (Ana, 11 Dec): short, kid and ELL friendly word help on the last step
   const WORDHELP = {
-    'triangle': 'Tri means three and angle means corner: three corners, three sides.',
-    'quadrilateral': 'Quad means four and lateral means side: four sides.',
+    'triangle': 'Tri means 3, angle means corner. A triangle has 3 angles.',
+    'quadrilateral': 'Quad means 4, lateral means side. A quadrilateral has 4 sides.',
     'square': 'All its sides are the same length and all its corners are square corners.',
     'rectangle': 'All its corners are square corners.',
     'rhombus': 'All its sides are the same length.',
-    'pentagon': 'Pent means five and gon means corner: five corners, five sides.',
-    'hexagon': 'Hex means six and gon means corner: six corners, six sides.',
-    'heptagon': 'Hept means seven and gon means corner: seven corners, seven sides.',
-    'octagon': 'Oct means eight (an octopus has eight arms) and gon means corner: eight corners, eight sides.',
+    'pentagon': 'Penta means 5, gon means angle (corner). A pentagon has 5 angles.',
+    'hexagon': 'Hexa means 6, gon means angle (corner). A hexagon has 6 angles.',
+    'heptagon': 'Hepta means 7, gon means angle (corner). A heptagon has 7 angles.',
+    'octagon': 'Octa means 8 (an octopus has 8 arms), gon means angle (corner). An octagon has 8 angles.',
     'circle': 'A circle is round: one curved side, no corners.',
     'semicircle': 'Semi means half: half a circle.',
     'cube': 'Every face of a cube is a square, all the same size.',
