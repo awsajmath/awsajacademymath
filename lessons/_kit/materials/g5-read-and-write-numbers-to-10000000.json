@@ -1,0 +1,231 @@
+{
+ "slug": "g5-read-and-write-numbers-to-10000000",
+ "title": "Read and write numbers to 10,000,000",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "number_line",
+  "pv_chart",
+  "part_whole_mat",
+  "digit_cards",
+  "word_cards",
+  "ruler",
+  "whiteboard",
+  "counters",
+  "hundred_chart",
+  "weights"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 1,250,341 with place value counters on a grouped chart (millions, thousands, ones).",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "1 · ★",
+    "2 · ★",
+    "... 8 more"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay a 0 to 1 million number line on the floor. Stand at halfway: 500,000.",
+   "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 20)"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "A grouped place value chart, a part-whole model, a number word card, mini whiteboards.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "part_whole_mat",
+   "item": "Part-whole mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "A grouped place value chart, a part-whole model, a number word card, mini whiteboards.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put each number card on the line. Which are to the right?",
+   "sources": [
+    "You Do (slide 20)"
+   ]
+  },
+  {
+   "id": "word_cards",
+   "item": "Word or picture cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "A grouped place value chart, a part-whole model, a number word card, mini whiteboards.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a ruler at each comma to split the parts.",
+   "sources": [
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "1 · ★",
+    "2 · ★",
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "whiteboard",
+   "item": "Mini whiteboard and pen",
+   "amount": "1 board per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "laminated blank card",
+   "used_in": "lesson",
+   "example": "A grouped place value chart, a part-whole model, a number word card, mini whiteboards.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "15 counters per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take 12 counters.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Shade 45 squares on one hundred square and 50 on another.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "weights",
+   "item": "Weights or mass objects (1 kg, 100 g ...)",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Hold two 1 kg bags.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-read-and-write-numbers-to-10000000/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-read-and-write-numbers-to-10000000/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "partwhole",
+   "name": "Part-whole model (number bond)"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "A grouped place value chart, a part-whole model, a number word card, mini whiteboards.",
+ "problems_scanned": 36
+}

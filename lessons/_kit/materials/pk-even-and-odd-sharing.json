@@ -1,0 +1,127 @@
+{
+ "slug": "pk-even-and-odd-sharing",
+ "title": "Even and odd sharing",
+ "grade": "PK",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "plates",
+  "cubes",
+  "containers"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count out 9 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "2 plates per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Deal them onto 2 plates: one to you, one to me.",
+   "sources": [
+    "Warm-up 2",
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 12)",
+    "... 6 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make the pattern with red and blue cubes: red, blue, red, blue.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "containers",
+   "item": "Jugs, cups and containers with water or rice",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "picture card of the jug scale",
+   "used_in": "warm-up or check only",
+   "example": "Pour water into a cup up to the top: full.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/pk-even-and-odd-sharing/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/pk-even-and-odd-sharing/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/pk-even-and-odd-sharing/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "equalgroups",
+   "name": "Equal groups"
+  },
+  {
+   "id": "numcards",
+   "name": "Number cards"
+  },
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  }
+ ],
+ "support_line": "",
+ "problems_scanned": 24
+}

@@ -1,0 +1,219 @@
+{
+ "slug": "g3-partition-shapes-into-equal-areas",
+ "title": "Partition shapes into equal areas",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "paper_to_fold",
+  "shapes_2d",
+  "tiles",
+  "grid_paper",
+  "counters",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "coins_notes",
+  "clock"
+ ],
+ "materials": [
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "2 pieces per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut 2 paper squares the same size.",
+   "sources": [
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 17)",
+    "1 · ★",
+    "... 5 more"
+   ]
+  },
+  {
+   "id": "shapes_2d",
+   "item": "2D shapes (pattern blocks, shape cut-outs)",
+   "amount": "6 shapes per student (66 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 6,
+   "class_total": 66,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cover a hexagon pattern block with 6 green triangles.",
+   "sources": [
+    "We Do (slide 11)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "18 tiles per student (198 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 18,
+   "class_total": 198,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 18 square tiles in a 3 by 6 rectangle.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "3 · ★★",
+    "Exit 2",
+    "... 3 more"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Squared paper, scissors, paper shapes to fold, pattern blocks, colored pencils.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 4 groups of 9 counters.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 flat for 10 rods.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 flat for 10 rods.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take 1 rod away: 493.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put out a play QR 1 note and 50, 25 and 10 dh coins.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Set a clock to 6:40.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-partition-shapes-into-equal-areas/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-partition-shapes-into-equal-areas/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "dots",
+   "name": "Dot paper / dot cards"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  }
+ ],
+ "support_line": "Squared paper, scissors, paper shapes to fold, pattern blocks, colored pencils.",
+ "problems_scanned": 35
+}
