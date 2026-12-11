@@ -83,11 +83,22 @@
   let MATS = {};
   if (SLUG && window.fetch) fetch('../_kit/materials/problems/' + encodeURIComponent(SLUG) + '.json', { cache: 'no-cache' })
     .then(r => r.ok ? r.json() : null).then(j => { if (j && j.problems) { MATS = j.problems; sched(); } }).catch(() => { });
+  // a slide's key: its problem's heading when it has several ("Warm-up 2"), else "I Do (slide 7)"
+  function matKey(i, k) {
+    const sl = (P.slides || [])[i]; if (!sl) return '';
+    const heads = [...String(((window.LESSON || {}).guideSlides || [])[i] || '').matchAll(/class="gqh">([^<]*)</g)].map(m => m[1].trim());
+    return heads.length ? heads[Math.max(0, k)] || '' : (sl.dataset.sec || 'lesson') + ' (slide ' + (i + 1) + ')';
+  }
   function matOf(h, label) {
     if (label && MATS[label]) return MATS[label];
-    if (!slideMode() || !N().cur) return '';
-    const i = N().cur(), sl = (P.slides || [])[i];
-    return (sl && MATS[(sl.dataset.sec || 'lesson') + ' (slide ' + (i + 1) + ')']) || '';
+    if (slideMode()) return N().cur ? MATS[matKey(N().cur(), -1)] || '' : '';
+    // the PDF view (coordinator for Tim, 11 Dec): the focused problem's slide from the lesson's problem map (nav.js toc),
+    // and its place among that slide's problems
+    const q = N().sheetQ && N().sheetQ(); if (!q) return '';
+    const items = [].concat(...(((window.AwsajNav || {}).toc) || []).map(pt => pt.items || []));
+    const it = items.find(x => x.sheet === q) || items.find(x => x.key && x.key === q.q); if (!it || it.slide == null) return '';
+    if (MATS[it.label]) return MATS[it.label];
+    return MATS[matKey(it.slide, items.filter(x => x.slide === it.slide).indexOf(it))] || '';
   }
 
   /* ---------- the picked problem's note, read from the guide (nav.js teacher script, or plain .gblk blocks) ---------- */
