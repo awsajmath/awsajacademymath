@@ -46,7 +46,8 @@ ul{margin:4px 0 0;padding-left:22px;font-size:17px}
     try { d = await (await fetch(slug + '.json')).json(); } catch (e) { html += `<div class="page">No materials list for ${esc(slug)}.</div>`; continue; }
     const rows = d.materials.map(m => `<tr class="${m.used_in === 'lesson' ? '' : 'wu'}"><td class="tick"><span></span></td>
       <td><b>${esc(m.item)}</b>${m.used_in === 'lesson' ? '' : '<span class="tag">warm-up / check</span>'}
-      ${m.print_instead ? `<div class="sub">No real one? Print: ${esc(m.print_instead)}</div>` : ''}</td>
+      ${m.print_instead ? `<div class="sub">No real one? Print: ${esc(m.print_instead)}</div>` : ''}
+      <div class="sub">Used in: ${esc((m.sources || []).filter(x => !/^Support/.test(x)).map(x => x.replace(/ \(slide (\d+)\)/, ', slide $1')).join(' · ') || 'the whole lesson')}</div></td>
       <td>${esc(m.amount.split(' (')[0])}<div class="sub">${esc((m.amount.match(/\((.*)\)/) || ['', ''])[1])}</div></td>
       <td>${m.type === 'print' ? 'Print' : 'Real'}</td></tr>`).join('');
     const papers = (d.printouts || []).map(p => `<li>${esc(p.item)}: ${esc(p.amount)}</li>`).join('');
