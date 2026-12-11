@@ -2,9 +2,9 @@
  "slug": "g3-thousands",
  "problems": {
   "Warm-up 1": "48 counters",
-  "Warm-up 2": "50 coins and notes",
+  "Warm-up 2": "8 coins and notes",
   "Warm-up 4": "1 clock",
-  "Check 5": "10 base 10 rods",
+  "Check 5": "1 base 10 flat, 10 base 10 rods",
   "Check 6": "7 base 10 flats",
   "Check 7": "4 base 10 flats",
   "I Do (slide 7)": "7 plates or cups",
@@ -12,7 +12,7 @@
   "I Do (slide 9)": "10 place value counters, 1 ten frame, 6 3D shapes per group",
   "We Do (slide 10)": "1 3D shape per group",
   "We Do (slide 11)": "1 linking cube, 7 3D shapes per group",
-  "We Do (slide 12)": "20 place value counters, 4 ten frames, 1 3D shape per group",
+  "We Do (slide 12)": "14 place value counters, 4 ten frames, 1 3D shape per group",
   "We Do (slide 13)": "4 place value counters, 1 place value chart, 4 3D shapes per group",
   "You Do (slide 14)": "3 3D shapes per group",
   "You Do (slide 15)": "1 linking cube, 10 3D shapes per group",
@@ -21,13 +21,13 @@
   "2 · ★★": "1 linking cube, 10 3D shapes per group",
   "3 · ★★★": "10 linking cubes",
   "Exit 1": "1 linking cube, 8 3D shapes per group",
-  "Exit 2": "20 place value counters, 7 ten frames",
+  "Exit 2": "7 place value counters, 7 ten frames",
   "You Do (slide 19)": "6 plates or cups",
   "You Do (slide 20)": "1 linking cube, 2 3D shapes per group",
-  "You Do (slide 21)": "20 place value counters, 3 linking cubes, 3 ten frames, 1 3D shape per group",
+  "You Do (slide 21)": "13 place value counters, 3 linking cubes, 3 ten frames, 1 3D shape per group",
   "You Do (slide 22)": "9 stickers",
   "You Do (slide 23)": "4 place value counters, 1 place value chart, 4 3D shapes per group",
-  "You Do (slide 24)": "20 place value counters, 4 ten frames, 1 3D shape per group",
-  "You Do (slide 25)": "20 place value counters"
+  "You Do (slide 24)": "14 place value counters, 4 ten frames, 1 3D shape per group",
+  "You Do (slide 25)": "6 place value counters"
  }
 }

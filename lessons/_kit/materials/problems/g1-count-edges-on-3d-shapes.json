@@ -1,18 +1,18 @@
 {
  "slug": "g1-count-edges-on-3d-shapes",
  "problems": {
-  "Warm-up 1": "10 counters, 1 ten frame",
+  "Warm-up 1": "10 counters, 2 ten frames",
   "Warm-up 2": "6 counters",
   "Warm-up 3": "6 base 10 rods, 6 base 10 unit cubes",
-  "Warm-up 4": "3 base 10 rods, 5 base 10 unit cubes",
-  "Check 5": "10 coins and notes, 6 3D shapes per group, 5 stickers",
-  "Check 6": "6 3D shapes per group",
-  "Check 7": "10 linking cubes, 6 3D shapes per group",
+  "Warm-up 4": "4 base 10 rods, 5 base 10 unit cubes",
+  "Check 5": "6 3D shapes per group, 5 stickers",
+  "Check 6": "1 3D shape per group",
+  "Check 7": "3 3D shapes per group",
   "I Do (slide 8)": "6 3D shapes per group, 5 stickers",
-  "We Do (slide 9)": "10 linking cubes",
+  "We Do (slide 9)": "1 linking cube",
   "We Do (slide 10)": "9 linking cubes",
   "We Do (slide 11)": "6 3D shapes per group, 5 stickers",
-  "We Do (slide 12)": "6 3D shapes per group",
+  "We Do (slide 12)": "1 3D shape per group",
   "You Do (slide 13)": "4 linking cubes",
   "You Do (slide 14)": "6 3D shapes per group",
   "You Do (slide 15)": "6 3D shapes per group",
@@ -23,12 +23,12 @@
   "3 · ★": "6 3D shapes per group",
   "4 · ★★": "12 linking cubes",
   "5 · ★★★": "6 3D shapes per group",
-  "Exit 1": "6 3D shapes per group",
+  "Exit 1": "1 3D shape per group",
   "You Do (slide 20)": "6 3D shapes per group, 5 stickers",
-  "You Do (slide 21)": "6 3D shapes per group",
+  "You Do (slide 21)": "1 3D shape per group",
   "You Do (slide 22)": "6 3D shapes per group",
-  "You Do (slide 23)": "12 linking cubes, 6 3D shapes per group",
-  "You Do (slide 24)": "10 linking cubes, 6 3D shapes per group",
-  "You Do (slide 25)": "12 linking cubes, 6 3D shapes per group"
+  "You Do (slide 23)": "12 linking cubes, 1 3D shape per group",
+  "You Do (slide 24)": "12 linking cubes, 6 3D shapes per group",
+  "You Do (slide 25)": "12 linking cubes, 1 3D shape per group"
  }
 }

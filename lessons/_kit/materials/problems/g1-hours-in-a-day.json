@@ -3,24 +3,24 @@
  "problems": {
   "Warm-up 1": "2 base 10 rods, 4 base 10 unit cubes",
   "Warm-up 2": "1 clock, 60 small objects",
-  "Warm-up 3": "20 linking cubes",
+  "Warm-up 3": "24 linking cubes",
   "Warm-up 4": "2 base 10 rods, 4 base 10 unit cubes",
-  "Check 5": "1 clock, 8 small objects",
-  "Check 6": "1 clock, 5 small objects",
+  "Check 5": "1 clock, 1 small object",
+  "Check 6": "1 clock, 60 small objects",
   "I Do (slide 7)": "1 clock, 24 small objects",
-  "I Do (slide 8)": "1 clock, 8 small objects",
-  "I Do (slide 9)": "1 clock, 12 small objects",
-  "We Do (slide 10)": "1 clock, 12 small objects",
+  "I Do (slide 8)": "1 clock, 1 small object",
+  "I Do (slide 9)": "1 clock, 1 small object",
+  "We Do (slide 10)": "1 clock, 1 small object",
   "We Do (slide 11)": "24 linking cubes",
   "We Do (slide 13)": "1 clock, 12 small objects",
   "You Do (slide 15)": "12 linking cubes",
   "You Do (slide 16)": "24 linking cubes",
   "2 · ★★": "12 linking cubes",
   "3 · ★★★": "24 linking cubes",
-  "Exit 2": "1 clock, 12 small objects",
+  "Exit 2": "1 clock, 1 small object",
   "You Do (slide 19)": "1 clock, 12 small objects",
-  "You Do (slide 20)": "1 clock, 12 small objects",
+  "You Do (slide 20)": "1 clock, 1 small object",
   "You Do (slide 21)": "1 timer for the class",
-  "You Do (slide 22)": "1 clock, 2 small objects"
+  "You Do (slide 22)": "1 clock, 1 small object"
  }
 }

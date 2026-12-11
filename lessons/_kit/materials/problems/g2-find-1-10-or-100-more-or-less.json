@@ -1,7 +1,7 @@
 {
  "slug": "g2-find-1-10-or-100-more-or-less",
  "problems": {
-  "Warm-up 1": "10 counters, 1 ten frame",
+  "Warm-up 1": "14 counters, 2 ten frames",
   "Warm-up 2": "1 clock",
   "Warm-up 3": "3 coins and notes",
   "Warm-up 4": "8 base 10 rods, 3 base 10 unit cubes",
@@ -11,7 +11,7 @@
   "I Do (slide 7)": "1 base 10 flat, 3 base 10 rods, 2 base 10 unit cubes",
   "I Do (slide 8)": "3 base 10 flats, 5 base 10 rods, 4 base 10 unit cubes",
   "I Do (slide 9)": "2 base 10 flats, 3 base 10 rods, 9 base 10 unit cubes",
-  "We Do (slide 10)": "10 counters",
+  "We Do (slide 10)": "11 place value counters",
   "We Do (slide 11)": "4 base 10 flats, 6 base 10 rods, 1 base 10 unit cube",
   "We Do (slide 12)": "5 base 10 flats, 8 base 10 rods, 6 base 10 unit cubes",
   "We Do (slide 13)": "2 base 10 flats, 1 base 10 rod, 8 base 10 unit cubes",
@@ -27,7 +27,7 @@
   "You Do (slide 21)": "2 base 10 flats, 9 base 10 rods, 9 base 10 unit cubes",
   "You Do (slide 22)": "5 base 10 flats, 1 base 10 rod, 4 base 10 unit cubes",
   "You Do (slide 23)": "7 base 10 flats, 1 base 10 rod, 8 base 10 unit cubes",
-  "You Do (slide 24)": "29 base 10 rods",
+  "You Do (slide 24)": "2 base 10 flats, 9 base 10 rods",
   "You Do (slide 25)": "4 base 10 flats, 5 base 10 rods, 9 base 10 unit cubes"
  }
 }

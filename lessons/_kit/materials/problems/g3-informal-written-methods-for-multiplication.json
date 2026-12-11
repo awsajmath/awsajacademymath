@@ -1,7 +1,7 @@
 {
  "slug": "g3-informal-written-methods-for-multiplication",
  "problems": {
-  "Warm-up 1": "5 base 10 rods, 9 base 10 unit cubes",
+  "Warm-up 1": "8 base 10 rods, 13 base 10 unit cubes",
   "Warm-up 3": "1 clock",
   "Warm-up 4": "10 coins and notes",
   "Check 5": "2 base 10 rods, 4 base 10 unit cubes",
@@ -10,17 +10,17 @@
   "I Do (slide 7)": "7 base 10 rods, 4 base 10 unit cubes",
   "We Do (slide 9)": "9 base 10 rods, 3 base 10 unit cubes",
   "We Do (slide 11)": "10 base 10 rods",
-  "We Do (slide 12)": "16 base 10 rods, 7 base 10 unit cubes",
+  "We Do (slide 12)": "1 base 10 flat, 6 base 10 rods, 7 base 10 unit cubes",
   "You Do (slide 13)": "9 base 10 rods, 6 base 10 unit cubes",
   "1 · ★": "9 base 10 rods, 6 base 10 unit cubes",
   "Exit 1": "8 base 10 rods, 8 base 10 unit cubes",
-  "Exit 2": "13 base 10 rods, 8 base 10 unit cubes",
+  "Exit 2": "1 base 10 flat, 4 base 10 rods, 8 base 10 unit cubes",
   "You Do (slide 18)": "10 base 10 rods",
-  "You Do (slide 19)": "16 base 10 rods, 7 base 10 unit cubes",
+  "You Do (slide 19)": "1 base 10 flat, 6 base 10 rods, 7 base 10 unit cubes",
   "You Do (slide 20)": "5 base 10 rods, 3 base 10 unit cubes",
   "You Do (slide 21)": "8 base 10 rods, 4 base 10 unit cubes",
-  "You Do (slide 22)": "21 base 10 rods, 7 base 10 unit cubes",
-  "You Do (slide 23)": "10 base 10 rods, 8 base 10 unit cubes",
-  "You Do (slide 24)": "12 base 10 rods, 5 base 10 unit cubes"
+  "You Do (slide 22)": "2 base 10 flats, 3 base 10 rods, 7 base 10 unit cubes",
+  "You Do (slide 23)": "1 base 10 flat, 9 base 10 rods, 8 base 10 unit cubes",
+  "You Do (slide 24)": "1 base 10 flat, 3 base 10 rods, 5 base 10 unit cubes"
  }
 }

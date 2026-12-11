@@ -1,14 +1,14 @@
 {
  "slug": "pk-compare-capacity",
  "problems": {
-  "Warm-up 2": "10 small objects",
+  "Warm-up 2": "1 small object",
   "Warm-up 4": "4 counters",
-  "Check 5": "4 plates or cups",
-  "I Do (slide 7)": "10 small objects",
+  "Check 5": "1 plate or cup",
+  "I Do (slide 7)": "1 small object",
   "I Do (slide 8)": "2 jugs or containers per group, 10 small objects",
   "We Do (slide 9)": "2 jugs or containers per group",
-  "We Do (slide 10)": "4 plates or cups, 2 jugs or containers per group",
-  "We Do (slide 11)": "2 jugs or containers per group",
+  "We Do (slide 10)": "1 plate or cup, 1 jug or container per group",
+  "We Do (slide 11)": "1 jug or container per group",
   "We Do (slide 12)": "4 plates or cups, 2 jugs or containers per group",
   "You Do (slide 13)": "4 plates or cups, 2 jugs or containers per group",
   "You Do (slide 14)": "10 small objects",
@@ -16,6 +16,6 @@
   "2 · ★★": "10 small objects",
   "Exit 1": "4 plates or cups, 2 jugs or containers per group",
   "You Do (slide 17)": "3 plates or cups",
-  "You Do (slide 18)": "10 small objects"
+  "You Do (slide 18)": "1 small object"
  }
 }

@@ -1,19 +1,19 @@
 {
  "slug": "pk-visualise-from-different-positions",
  "problems": {
-  "Warm-up 1": "4 counters",
+  "Warm-up 1": "1 counter",
   "Warm-up 2": "4 plates or cups",
   "Warm-up 3": "9 linking cubes",
   "Warm-up 4": "1 counter, 2 plates or cups",
   "Check 6": "10 small objects",
-  "I Do (slide 7)": "4 plates or cups, 10 small objects",
-  "I Do (slide 8)": "10 small objects",
-  "We Do (slide 9)": "4 plates or cups, 10 small objects",
-  "We Do (slide 10)": "10 small objects",
-  "We Do (slide 11)": "4 plates or cups",
-  "You Do (slide 12)": "4 plates or cups, 10 small objects",
-  "1 · ★": "4 plates or cups, 10 small objects",
-  "Exit 1": "4 plates or cups, 10 small objects",
-  "You Do (slide 17)": "4 plates or cups, 10 small objects"
+  "I Do (slide 7)": "4 plates or cups, 1 small object",
+  "I Do (slide 8)": "1 small object",
+  "We Do (slide 9)": "4 plates or cups, 1 small object",
+  "We Do (slide 10)": "1 small object",
+  "We Do (slide 11)": "1 plate or cup",
+  "You Do (slide 12)": "4 plates or cups, 1 small object",
+  "1 · ★": "4 plates or cups, 1 small object",
+  "Exit 1": "4 plates or cups, 1 small object",
+  "You Do (slide 17)": "4 plates or cups, 1 small object"
  }
 }

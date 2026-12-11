@@ -12,12 +12,12 @@
   "I Do (slide 8)": "4 base 10 flats, 10 base 10 rods",
   "We Do (slide 9)": "2 base 10 flats, 10 base 10 rods, 7 base 10 unit cubes",
   "We Do (slide 10)": "10 base 10 rods",
-  "We Do (slide 11)": "30 base 10 rods",
+  "We Do (slide 11)": "5 base 10 flats, 3 base 10 rods",
   "We Do (slide 12)": "7 base 10 flats, 10 base 10 rods, 8 base 10 unit cubes",
-  "You Do (slide 13)": "30 base 10 rods",
+  "You Do (slide 13)": "5 base 10 flats, 10 base 10 rods",
   "You Do (slide 14)": "6 base 10 flats, 10 base 10 rods, 5 base 10 unit cubes",
   "You Do (slide 15)": "5 base 10 flats, 10 base 10 rods",
-  "1 · ★": "30 base 10 rods",
+  "1 · ★": "5 base 10 flats, 10 base 10 rods",
   "2 · ★★": "6 base 10 flats, 10 base 10 rods, 5 base 10 unit cubes",
   "3 · ★★★": "5 base 10 flats, 10 base 10 rods",
   "Exit 1": "4 base 10 flats, 10 base 10 rods, 6 base 10 unit cubes",
@@ -26,7 +26,7 @@
   "You Do (slide 20)": "2 base 10 flats, 10 base 10 rods",
   "You Do (slide 21)": "4 base 10 flats, 10 base 10 rods, 3 base 10 unit cubes",
   "You Do (slide 22)": "5 base 10 flats, 10 base 10 rods, 2 base 10 unit cubes",
-  "You Do (slide 23)": "3 base 10 flats, 5 base 10 rods, 5 base 10 unit cubes",
+  "You Do (slide 23)": "3 base 10 flats, 8 base 10 rods, 5 base 10 unit cubes",
   "You Do (slide 24)": "2 base 10 flats, 10 base 10 rods"
  }
 }

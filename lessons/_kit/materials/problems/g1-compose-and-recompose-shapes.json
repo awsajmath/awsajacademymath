@@ -1,15 +1,15 @@
 {
  "slug": "g1-compose-and-recompose-shapes",
  "problems": {
-  "Warm-up 1": "10 counters, 1 ten frame",
+  "Warm-up 1": "10 counters, 2 ten frames",
   "Warm-up 3": "4 base 10 rods, 7 base 10 unit cubes",
   "Warm-up 4": "8 base 10 rods",
   "Check 6": "6 counters, 6 2D shapes",
-  "Check 7": "6 base 10 flats, 10 base 10 unit cubes, 10 linking cubes, 6 3D shapes per group",
+  "Check 7": "6 base 10 flats, 10 base 10 unit cubes, 4 3D shapes per group",
   "I Do (slide 7)": "1 piece of paper to fold",
-  "I Do (slide 8)": "4 linking cubes, 4 3D shapes per group",
+  "I Do (slide 8)": "4 linking cubes",
   "We Do (slide 10)": "2 2D shapes",
-  "We Do (slide 13)": "5 linking cubes, 5 3D shapes per group",
+  "We Do (slide 13)": "5 linking cubes",
   "We Do (slide 14)": "1 piece of paper to fold",
   "You Do (slide 16)": "1 piece of paper to fold",
   "You Do (slide 17)": "1 piece of paper to fold",
@@ -17,10 +17,10 @@
   "3 · ★★": "1 piece of paper to fold",
   "Exit 1": "1 piece of paper to fold",
   "You Do (slide 21)": "1 piece of paper to fold",
-  "You Do (slide 22)": "5 linking cubes, 5 3D shapes per group",
+  "You Do (slide 22)": "5 linking cubes",
   "You Do (slide 23)": "1 piece of paper to fold",
   "You Do (slide 24)": "1 piece of paper to fold",
   "You Do (slide 26)": "1 piece of paper to fold",
-  "You Do (slide 27)": "4 linking cubes, 4 3D shapes per group"
+  "You Do (slide 27)": "4 linking cubes"
  }
 }

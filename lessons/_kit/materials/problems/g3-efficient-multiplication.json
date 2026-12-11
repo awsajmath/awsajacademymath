@@ -2,7 +2,7 @@
  "slug": "g3-efficient-multiplication",
  "problems": {
   "Warm-up 2": "6 base 10 flats",
-  "Warm-up 3": "25 coins and notes",
+  "Warm-up 3": "2 coins and notes",
   "Warm-up 4": "1 clock",
   "Check 5": "8 base 10 rods",
   "Check 7": "8 counters",
@@ -22,11 +22,11 @@
   "3 · ★★": "90 counters",
   "4 · ★★★": "10 counters",
   "Exit 1": "68 counters",
-  "Exit 2": "26 base 10 rods",
+  "Exit 2": "2 base 10 flats, 26 base 10 rods",
   "You Do (slide 20)": "60 counters",
   "You Do (slide 21)": "7 counters",
   "You Do (slide 22)": "60 counters",
-  "You Do (slide 23)": "18 base 10 rods",
+  "You Do (slide 23)": "1 base 10 flat, 18 base 10 rods",
   "You Do (slide 24)": "80 counters"
  }
 }

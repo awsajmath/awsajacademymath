@@ -3,7 +3,7 @@
  "problems": {
   "Warm-up 1": "8 counters, 1 ten frame",
   "Warm-up 3": "9 counters, 1 ten frame",
-  "Check 5": "16 counters, 2 ten frames",
+  "Check 5": "11 counters, 2 ten frames",
   "Check 6": "11 linking cubes",
   "Check 7": "15 linking cubes",
   "I Do (slide 7)": "2 ten frames",
@@ -12,7 +12,6 @@
   "We Do (slide 10)": "2 ten frames",
   "We Do (slide 11)": "1 ten frame, 1 set of number cards, 1 set of word cards",
   "We Do (slide 12)": "1 ten frame",
-  "We Do (slide 13)": "6 3D shapes per group",
   "You Do (slide 14)": "2 ten frames",
   "You Do (slide 15)": "2 ten frames",
   "You Do (slide 16)": "2 ten frames",
@@ -26,8 +25,7 @@
   "You Do (slide 21)": "1 base 10 rod, 4 base 10 unit cubes",
   "You Do (slide 22)": "2 ten frames",
   "You Do (slide 23)": "1 set of number cards",
-  "You Do (slide 24)": "10 counters",
-  "You Do (slide 25)": "1 ten frame",
-  "You Do (slide 26)": "6 3D shapes per group"
+  "You Do (slide 24)": "1 counter",
+  "You Do (slide 25)": "1 ten frame"
  }
 }

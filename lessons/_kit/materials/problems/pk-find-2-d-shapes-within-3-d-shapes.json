@@ -1,21 +1,18 @@
 {
  "slug": "pk-find-2-d-shapes-within-3-d-shapes",
  "problems": {
-  "Warm-up 1": "1 counter",
+  "Warm-up 1": "5 counters",
   "Warm-up 2": "4 plates or cups, 2 jugs or containers per group",
   "Warm-up 3": "10 counters, 1 ten frame",
   "Warm-up 4": "4 linking cubes",
-  "Check 5": "10 base 10 unit cubes, 6 3D shapes per group",
-  "I Do (slide 7)": "6 3D shapes per group",
-  "We Do (slide 10)": "6 3D shapes per group",
+  "Check 5": "10 base 10 unit cubes, 10 linking cubes",
+  "I Do (slide 7)": "10 base 10 unit cubes",
   "We Do (slide 11)": "10 linking cubes, 6 2D shapes",
-  "We Do (slide 12)": "6 3D shapes per group",
-  "You Do (slide 13)": "6 3D shapes per group",
+  "You Do (slide 13)": "1 linking cube",
   "You Do (slide 14)": "10 linking cubes",
-  "1 · ★": "6 3D shapes per group",
+  "1 · ★": "1 linking cube",
   "2 · ★★": "10 linking cubes",
-  "Exit 1": "6 3D shapes per group",
-  "You Do (slide 17)": "6 3D shapes per group",
-  "You Do (slide 18)": "6 3D shapes per group"
+  "Exit 1": "1 linking cube, 1 3D shape per group",
+  "You Do (slide 17)": "1 linking cube"
  }
 }

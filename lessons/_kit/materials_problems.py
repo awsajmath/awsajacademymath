@@ -93,7 +93,7 @@ def phrase(iid, need):
     return s
 
 
-LOOSE = ('counters', 'cubes', 'objects', 'tiles')   # things counted one by one: the problem needs as many as its biggest count
+LOOSE = ('counters', 'cubes', 'objects', 'tiles', 'straws', 'cm_cubes')   # things counted one by one: the problem needs as many as its biggest count
 
 
 def base10(low, found):
@@ -109,14 +109,22 @@ def base10(low, found):
         r'(?:build|show|make|count[^.:]*:|=)\s*(\d{1,3}(?:,\d{3})?)(?!\d|[.,/]\d)', low)]
     for m in re.finditer(r'count[^.:]*:\s*((?:\d+(?:,| \.\.\.)? )+\d+)', low):
         vals += [int(x) for x in re.findall(r'\d+', m.group(1))]
+    vals += [int(m.group(1)) for m in re.finditer(r'(?:add|take away|take) \d+ (?:ten )?(?:rods?|cubes?)\s*:\s*(\d+)(?!\d|[.,/]\d)', low)]
     vals = [v for v in vals if v < 1000]
+    # "Build 56 and 37", "Build 435 and 287 with base 10 blocks": both at once
+    pairs = []
+    for m in re.finditer(r'(?:build|make|show)\s+(\d{1,3}) and (\d{1,3})\b', low):
+        a, b = int(m.group(1)), int(m.group(2))
+        pairs.append((a // 100 + b // 100, (a // 10) % 10 + (b // 10) % 10, a % 10 + b % 10))
+    if (any(v >= 100 for v in vals) or any(p[0] for p in pairs)) and 'base10_rods' in found and 'base10_flats' not in found:
+        found['base10_flats'] = {'need': 0, 'where': found['base10_rods']['where'], 'example': ''}
     flats = 'base10_flats' in found
-    rods = max([((v // 10) % 10) + (0 if flats else 10 * (v // 100)) for v in vals] or [0])
-    units = max([v % 10 for v in vals] or [0])
+    rods = max([((v // 10) % 10) + (0 if flats else 10 * (v // 100)) for v in vals] + [p[1] for p in pairs] or [0])
+    units = max([v % 10 for v in vals] + [p[2] for p in pairs] or [0])
     said_r = [int(m.group(1)) for m in re.finditer(r'(\d+) (?:ten |tens )?rods?\b', low)]
     said_r += [int(m.group(1)) * int(m.group(2)) for m in re.finditer(r'(\d+) (?:groups?|rows?|piles?) of (\d+) (?:ten |tens )?rods?\b', low)]
     if 'base10_flats' in found:          # flats: the hundreds of the biggest number built
-        f = max([v // 100 for v in vals] + [int(m.group(1)) for m in re.finditer(r'(\d+) (?:hundred |hundreds )?flats?\b', low)] + [0])
+        f = max([v // 100 for v in vals] + [p[0] for p in pairs] + [int(m.group(1)) for m in re.finditer(r'(\d+) (?:hundred |hundreds )?flats?\b', low)] + [0])
         if f:
             found['base10_flats']['need'] = min(f, 10)
     if 'base10_units' in found and not re.search(r'cubes?\b|units?\b|\bones?\b', low):
@@ -137,7 +145,7 @@ def counts_up(raw, found):
     text = ' '.join(M.clean(x) for x in raw)
     low = text.lower()
     base10(low, found)
-    have = [k for k in LOOSE if k in found]
+    have = [k for k in LOOSE if k in found and (k != 'straws' or 'bundle' in low or len(found) == 1)]
     if not have:
         return
     # one counter hopped along a track or line ("Hop a counter on a number track: 5, 7, 9"): 1, whatever is counted
@@ -151,25 +159,98 @@ def counts_up(raw, found):
     nums = []
     for m in re.finditer(r'(\d+) (?:rows?|groups?|columns?|plates?|towers?|bags?|cups?) of (\d+)', low):
         nums.append(int(m.group(1)) * int(m.group(2)))
+    for m in re.finditer(r'towers?[^.:]*?(?:of|:) ((?:\d+|_+)(?:(?:,| and) (?:\d+|_+))+)', low):   # towers of 6, 7, ___, 9: all of them
+        got = [int(x) for x in re.findall(r'\d+', m.group(1))]
+        if '_' in m.group(1) and len(got) >= 2:
+            got.append(got[-1] - 1)
+        nums.append(sum(got))
     for m in re.finditer(r'towers? of ((?:\d+)(?:(?:,| and) \d+)+)', low):
         nums.append(sum(int(x) for x in re.findall(r'\d+', m.group(1))))
     for m in re.finditer(r'(?:tower|line|row|stick|train|group|pile) of (\d+)', low):
         nums.append(int(m.group(1)))
     # "Put 5 counters on one plate and 5 on another"
-    m = re.search(r'(\d+) (?:\w+ ){0,2}(?:counters|cubes|objects)? ?on (?:one|a|the first) \w+ and (\d+) on (?:another|the other|a second)', low)
-    if m:
-        nums.append(int(m.group(1)) + int(m.group(2)))
     # counts said aloud: "Count: 9", "Count on: 6 to 10", "1, 2, 3, 4, 5", "= 48"
-    for m in re.finditer(r'(?:count[^.:]*:|=|\bto)\s*(\d+)(?!\d|[.,/]\d)', low):
+    for m in re.finditer(r'(?:count[^.:]*:|=|count[^.]*?\bto)\s*(\d+)(?!\d|[.,/]\d)', low):
         nums.append(int(m.group(1)))
+    for m in re.finditer(r'count[^.:]*:\s*((?:\d+(?:,| \.\.\.)? )+\d+)', low):   # "Count on from 6: 7, 8, 9, 10"
+        nums += [int(x) for x in re.findall(r'\d+', m.group(1))]
+    for m in re.finditer(r':\s*((?:\d+, ){2,}\d+)', low):                    # "Add one tower at a time: 3, 6, 9, 12"
+        nums += [int(x) for x in re.findall(r'\d+', m.group(1))]
+    for m in re.finditer(r'(\d+) ?(?:[×x]|by) ?(\d+)(?! ?[×x])', low):                    # "Build 3 × 8, 7 × 4 and 10 × 8"
+        nums.append(int(m.group(1)) * int(m.group(2)))
+    # "5 red and 3 blue counters", "6 in one ten frame and 6 in another"
+    for m in re.finditer(r'(\d+) (?:\w+ ){0,2}and (\d+) \w+ (?:counters|cubes|straws)', low):
+        nums.append(int(m.group(1)) + int(m.group(2)))
+    for m in re.finditer(r'(\d+) (?:\w+ ){0,2}(?:on|in) (?:one|a|the first) [\w ]{1,15}? and (\d+) (?:on|in) (?:another|the other|a second)', low):
+        nums.append(int(m.group(1)) + int(m.group(2)))
+    if 'ten_frames' in found and re.search(r'\band (?:\d+ )?(?:in|on) another\b|\btwo ten|\b2 ten', low):
+        found['ten_frames']['need'] = max(found['ten_frames']['need'] or 0, 2)
     if 'ten_frames' in found and re.search(r'fill|full|make 10|to 10\b', low):
-        nums.append(10 * max(1, found['ten_frames']['need'] or 1))
+        # one full frame; every frame only when the steps fill them all ("Fill ten frames one at a time")
+        allf = re.search(r'fill (?:the |both |all )?(?:\w+ )?frames|fill ten frames|frames are full', low)
+        nums.append(10 * (max(1, found['ten_frames']['need'] or 1) if allf else 1))
     nums = [n for n in nums if 0 < n <= 100]
     if not nums:
         return
     top = max(nums)
     k = have[0] if len(have) == 1 else max(have, key=lambda x: found[x]['need'] or 0)
     found[k]['need'] = max(found[k]['need'] or 0, top)
+
+
+SINGLE = {'counters': 'counter', 'cubes': 'cube', 'tiles': 'tile', 'plates': 'plate|cup|hoop|bowl', 'objects': 'toy|ball|teddy',
+          'nonstandard_units': 'paper ?clip|block|hand ?span|pencil', 'straws': 'straw', 'shapes_2d': 'shape|pattern block',
+          'shapes_3d': 'solid|cube|cone|cylinder|sphere|pyramid|prism', 'containers': 'jug|container|bottle|cup|tank'}
+
+
+def adjust(raw, found):
+    """Clean-up rules from hand checks of random problems (Tim, 11 Dec: fix the wrong amounts by rule)."""
+    low = ' '.join(M.clean(x) for x in raw).lower()
+    money = re.search(r'\bcoins?\b|\bqr\b|\bdh\b|dirham|\$|\bcents?\b|\bdollars?\b|play money|bank ?notes?', low)
+    # "sticky note", "read the note": not money
+    if 'coins_notes' in found and not money:
+        found.pop('coins_notes')
+    if 'coins_notes' in found:
+        # "Put out 2 QR 1 notes and a 50 dh coin": 3; "Put out the 3 coins": 3
+        W = {'a': 1, 'an': 1, 'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5}
+        cs = [W.get(m.group(1), None) or int(m.group(1)) for m in re.finditer(
+            r'\b(\d+|a|an|one|two|three|four|five) (?:(?:qr|aed|\$) ?)?(?:\d+ (?:dh|fils|c|cents?) )?(?:\d+ )?(?:play |real )?(?:notes?|coins?)\b', low)]
+        cs = [c for c in cs if c <= 30]
+        if cs:
+            found['coins_notes']['need'] = sum(cs)
+    if 'shapes_3d' in found and 'cubes' in found and re.search(r'cubes?(?:,| and| or) (?:a |an )?(?:pyramid|cylinder|sphere|cone|cuboid|prism)|(?:pyramid|cylinder|sphere|cone|cuboid|prism)s?(?:,| and| or) (?:a |an )?cubes?', low):
+        found.pop('cubes')               # "Hold a cube, a pyramid and a cylinder": 3D shapes, not linking cubes
+        found['shapes_3d']['need'] = max(found['shapes_3d']['need'] or 0, len(re.findall(r'\b(?:cube|pyramid|cylinder|sphere|cone|cuboid|prism)s?\b', low)))
+    if 'straws' in found and not found['straws']['need']:
+        k = [int(x) for x in re.findall(r'(\d+) of \d+ ?cm', low)]   # "2 of 8 cm and 2 of 3 cm"
+        if k:
+            found['straws']['need'] = sum(k)
+    # "Put a cone on halfway": a floor marker, not a 3D shape to study
+    if 'shapes_3d' in found and not re.search(r'3-?d|solid|faces?|edges?|vertices|roll|stack|net', low):
+        found.pop('shapes_3d')
+    # "Lay it on the scale. Shade up to the arrow": a number scale, not a balance
+    if 'balance' in found and not re.search(r'heav|light|weigh|balance|\bkg\b|\d ?g\b|mass|pan', low):
+        found.pop('balance')
+    # "Build 406 with counters: 4 hundreds, 0 tens, 6 ones": place value counters, one per digit
+    if 'counters' in found and 'bundle' not in low and (re.search(r'\d+ hundreds?\b|\d+ tens\b|\d+ thousands?\b|place value|\bones counters?|\b(?:th|h|t|o)(?:, | )(?:h|t|o)\b', low)
+                                or re.search(r'(?:build|make|show) \d{1,3},\d{3}|(?:build|make|show) [1-9]\d{2,} with counters', low)):
+        c = found.pop('counters')
+        built = [int(x.replace(',', '')) for x in re.findall(r'(?:build|show|make|put)\s+(\d{1,3}(?:,\d{3})*)', low)]
+        need = max([sum(int(d) for d in str(v)) for v in built] + [0])
+        if need and 'exchange' in low:
+            need += 10
+        pv = found.setdefault('pv_counters', {'need': 0, 'where': c['where'], 'example': c['example']})
+        pv['need'] = max(pv['need'] or 0, need) if need else pv['need']
+    elif 'pv_counters' in found:
+        built = [int(x.replace(',', '')) for x in re.findall(r'(?:build|show|make|put)\s+(\d{1,3}(?:,\d{3})*)', low)]
+        need = max([sum(int(d) for d in str(v)) for v in built] + [0])
+        if need:
+            found['pv_counters']['need'] = need + (10 if 'exchange' in low else 0)
+    # "Hold a square tile", "a paper clip", "round a plate": one, when no number is given
+    for k, words in SINGLE.items():
+        if k in found and not found[k]['need'] and not re.search(r'\beach\b|\bevery\b', low):
+            if re.search(r'\b(?:a|an|one) (?:\w+ ){0,2}(?:%s)\b(?!s)' % words, low) and \
+                    not re.search(r'\d+ (?:\w+ ){0,2}(?:%s)s\b' % words, low):
+                found[k]['need'] = 1
 
 
 def lesson(path):
@@ -194,14 +275,15 @@ def lesson(path):
                 continue
             found = {}
             raw = [re.sub(r'\bsticky notes?', 'stickers', x) for x in re.findall(r'<li>(.*?)</li>', b, re.S)]
-            raw = [re.sub(r'\bbundles? of (\d+ counters)', r'groups of \1', x) for x in raw]
+            raw = [re.sub(r'\bbundles? of (\d+ (?:counters|straws|sticks))', r'groups of \1', x) for x in raw]
             # "Build 524 with base 10 (blocks)": rods and cubes (and flats past 99)
             raw = [re.sub(r'with base[- ]?10(?: blocks)?', lambda m: 'with hundred flats, ten rods and cubes', x, flags=re.I) for x in raw]
-            raw = [re.sub(r'\b(?:thousand|3d|real) cubes?|\b\d+ cubes? and \d+ (?:sphere|cone|cylinder)s?', 'solids',
+            raw = [re.sub(r'\b(?:thousand|3d) cubes?|\b\d+ cubes? and \d+ (?:sphere|cone|cylinder)s?', 'solids',
                           re.sub(r'\bdice (?=pattern|arrangement|dots?)', 'dot ', x))
                    for x in raw]
             M.scan_problem(raw, found, where)
             counts_up(raw, found)
+            adjust(raw, found)
             if 'ten_frames' in found:
                 # n counters on ten frames need n/10 frames, rounded up ("Put 12 counters on two ten frames" is 2,
                 # "Fill ten frames" with 30 counters is 3); the M9 reading gives 1 when no number sits before "ten frame"

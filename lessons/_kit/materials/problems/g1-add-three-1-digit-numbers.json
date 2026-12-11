@@ -3,14 +3,14 @@
  "problems": {
   "Warm-up 1": "10 counters, 1 ten frame",
   "Warm-up 2": "1 piece of paper to fold",
-  "Warm-up 3": "5 base 10 rods, 6 base 10 unit cubes",
+  "Warm-up 3": "11 base 10 rods, 11 base 10 unit cubes",
   "Warm-up 4": "3 base 10 rods, 4 base 10 unit cubes",
   "Check 5": "10 counters, 1 ten frame",
-  "Check 6": "16 counters, 2 ten frames",
+  "Check 6": "11 counters, 2 ten frames",
   "Check 7": "10 counters, 1 ten frame",
   "I Do (slide 7)": "10 counters, 1 ten frame",
-  "I Do (slide 8)": "10 counters, 1 set of number cards",
-  "I Do (slide 9)": "10 linking cubes",
+  "I Do (slide 8)": "9 counters, 1 set of number cards",
+  "I Do (slide 9)": "9 linking cubes",
   "We Do (slide 10)": "10 counters, 1 ten frame",
   "We Do (slide 11)": "10 counters",
   "We Do (slide 12)": "10 linking cubes",
@@ -26,6 +26,6 @@
   "You Do (slide 19)": "10 counters",
   "You Do (slide 20)": "10 counters",
   "You Do (slide 21)": "9 counters, 1 ten frame",
-  "You Do (slide 22)": "10 linking cubes"
+  "You Do (slide 22)": "11 linking cubes"
  }
 }
