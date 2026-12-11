@@ -13,6 +13,7 @@ Built:
   3 + 3 + 3 = 9 edges (3 on each triangle end and 3 joining them)"). Several boxes in one problem ("faces □ edges □
   vertices □", "A pentagon has □ sides. A triangle has □ sides.") count one after the other.
 - Word help on the last step (Ana, 11 Dec): what the name tells you, kid and ELL friendly ("Penta means 5, gon means angle (corner). A pentagon has 5 angles.", "Semi means half", prisms and pyramids described in plain words).
+- One library (Tim, 11 Dec): the 3D shapes come from the 3D shapes touch tool's own solids (lessons/player/tools3d.js, same view and colours as the tool); only the pentagonal prism and pyramid, which the tool does not have, are built in shapes3d.js.
 - probsteps.js: 4 small hooks (load the file, try the shape model first, draw it, use its Why).
 
 Scan (92 lessons that ask about edges, faces, vertices, corners or sides; 400 problems): 84 problems now use the

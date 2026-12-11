@@ -68,7 +68,7 @@
   Object.keys(LIB).forEach(k => { LIB[k].name = k; });
 
   /* the view: turned 30 degrees, tipped 20 degrees so the top shows; x right, y up */
-  const YAW = -30 * R2, PITCH = 20 * R2;
+  const YAW = -32 * R2, PITCH = 22 * R2;   // the same view as the 3D shapes tool (tk/shapes3d.js)
   const view = ([x, y, z]) => { const x1 = x * Math.cos(YAW) + z * Math.sin(YAW), z1 = -x * Math.sin(YAW) + z * Math.cos(YAW);
     return [x1, y * Math.cos(PITCH) - z1 * Math.sin(PITCH), y * Math.sin(PITCH) + z1 * Math.cos(PITCH)]; };
   const sub = (a, b) => a.map((v, i) => v - b[i]), cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
@@ -94,10 +94,28 @@
     if (s.dim === 3 && s.build) out = polyParts(s);
     else if (s.dim === 3) out = roundParts(s);
     else out = flatParts(s);
-    out.shape = s; return (cache[name] = out);
+    out.shape = s; if (window.AwsajTools3d || s.dim === 2) cache[name] = out; return out;
+  }
+  // the shape from the shared 3D library (tools3d.js, the 3D shapes touch tool's own solids), so the Steps and the tool show
+  // the same shape (Tim, 11 Dec: one library); a shape it does not have (pentagonal prism, pentagonal pyramid) is built here
+  function fromTool(s) {
+    const T3 = window.AwsajTools3d; if (!T3 || !T3.solid) return null;
+    let m = null; try { m = T3.solid(s.name === 'cuboid' ? 'cuboid' : s.name); } catch (e) { m = null; }
+    if (!m || m.sphere || !m.V || !m.V.length || m.F.some(f => f.flat === false)) return null;
+    const P = m.V, ys = P.map(p => p[1]), xs = P.map(p => p[0]), y0 = Math.min(...ys), y1 = Math.max(...ys), x0 = Math.min(...xs), x1 = Math.max(...xs);
+    const lying = s.name === 'triangular prism', pyr = s.kind === 'pyramid', eq = (a, b) => Math.abs(a - b) < 1e-6;
+    const grp = (a, b) => { const A = P[a], B = P[b];
+      if (pyr) return eq(A[1], y0) && eq(B[1], y0) ? 'base' : 'slant';
+      if (lying) return eq(A[0], B[0]) ? 'end' : 'long';
+      return eq(A[1], B[1]) ? (eq(A[1], y1) ? 'top' : 'bottom') : 'side'; };
+    const F = m.F.map(f => { const v = f.v, ally = v.every(i => eq(P[i][1], P[v[0]][1])), allx = v.every(i => eq(P[i][0], P[v[0]][0]));
+      const name = pyr ? (ally ? 'base' : 'triangle') : lying ? (allx ? 'end' : 'rectangle') : ally ? (eq(P[v[0]][1], y1) ? 'top' : 'bottom') : 'side';
+      return { v, name }; });
+    void x0; void x1;
+    return { P, F, grp, color: m.color };
   }
   function polyParts(s) {
-    const g = s.build(), P3 = g.P, C3 = mean(P3);
+    const g = fromTool(s) || s.build(), P3 = g.P, C3 = mean(P3);
     // outward normals, seen from the front (+z after the view)
     const faces = g.F.map(f => { const p = f.v.map(i => P3[i]); let n = cross(sub(p[1], p[0]), sub(p[2], p[0]));
       if (dot(n, sub(mean(p), C3)) < 0) n = n.map(x => -x);
@@ -114,7 +132,7 @@
     // count order: the ring we can see first, then the next; hidden ones last (Tim: dashed, counted last)
     const order = L => L.map((x, i) => [x, i]).sort((u, w) => (u[0].hidden - w[0].hidden) || (rank(u[0].label) - rank(w[0].label)) || (u[1] - w[1])).map(u => u[0]);
     const rank = l => ['top', 'end', 'side', 'rectangle', 'long', 'base', 'triangle', 'slant', 'bottom', ''].indexOf(l);
-    return { edges: order(E), faces: order(F), vertices: order(V), outline: F.filter(f => !f.hidden), lines: E, W: W0, H: H0 };
+    return { edges: order(E), faces: order(F), vertices: order(V), outline: F.filter(f => !f.hidden), lines: E, W: W0, H: H0, color: g.color || null };
   }
   // cylinder, cone, sphere: drawn by hand in the same view
   function roundParts(s) {
@@ -287,7 +305,8 @@
   /* ---------------------------------------------------------------- draw step st.k */
   function draw(m, st, H) {
     const C = H.C, tag = H.tag, v = m.views[Math.min(st.k, m.views.length - 1)], sg = m.segs[v.sg], pr = sg.pr, s = pr.shape, n = v.n, L = sg.list;
-    const fillC = s.dim === 3 ? '#CDE8C2' : '#D6E6FA', topC = '#E4F3DD';
+    // the tool's own colour for the shape (tools3d.js), lighter on top
+    const fillC = pr.color || (s.dim === 3 ? '#CDE8C2' : '#D6E6FA'), topC = pr.color ? 'rgba(255,255,255,0.35)' : '#E4F3DD';
     let g = '';
     // the shape: visible faces, then every line (hidden ones dashed)
     (pr.outline || []).forEach(o => { g += `<path d="${o.d}" fill="${o.lid ? topC : fillC}" stroke="none"/>`; });
