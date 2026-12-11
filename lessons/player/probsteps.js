@@ -2858,7 +2858,7 @@
     const all = src.steps.map(x => (x.text || '') + ' ' + (x.change || '')).join(' ');
     // built-in runs: counters, or all the jumps before "Stop at the ten"; any run (round 7): fingers, bears, dots, coins
     // or boxes the number line does not show
-    const OFF = /\b(counters?|dots?|cubes?|fingers?|apples?|bears?|stars?|beads?|dh|dirhams? coins?|cross(?:es)? out|in the box)\b/i;
+    const OFF = /\b(counters?|dots?|cubes?|fingers?|apples?|bears?|stars?|beads?|dogs?|cats?|cars?|frogs?|marbles?|rows?|dh|dirhams? coins?|cross(?:es)? out|in the box|the (?:red|blue|yellow|green|white|brown)(?: part)?)\b/i;
     const keyOnly = src.steps.length && src.steps.every(x => /^\s*(box \d+|the answer|answer)\s*[.:]?\s*[\d,.\s]*$/i.test(String(x.text || '')));   // "Box 1. The answer." (round 7)
     // Steps writes its own number line words only for runs whose words name what is not shown (off by default for the rest)
     const every = window.AWSAJ_LINEWORDS === true;   // tried for every run (round 8A): 15 of 39, worse than 18, the lessons' own reasoning was lost; so only where the words fail
