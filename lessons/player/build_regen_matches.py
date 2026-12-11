@@ -7,6 +7,7 @@ and writes ONE small data file for the player (no problem text):
 
   lessons/player/regen_matches.json
     {"v": 1, "lessons": {lessonId: [[part, n, type, params, hide], ...]}}
+    (a word problem tagged by hand in lessons/regen/banks/wp_tags.json gets the word-problem bank's type: wp_tagged)
     lessonId = the lesson def's id (= window.LESSON.id on the lesson page)
     part     = "prereq" | "ido" | "wedo" | "youdo" | "exit";  n = the problem's index in that list of the def
     params   = the engine params: grade, the wording's parameters and tier (the lesson problem's own size: coverage.py
@@ -117,7 +118,25 @@ def collect():
     k = [i for i, it in enumerate(out) if "key" in it[5] or "n" in it[5]]
     for i, Q in zip(k, cs.tiers_for([(out[i][4], out[i][5]) for i in k])):
         out[i] = out[i][:5] + (Q,) + out[i][6:]
-    return out, skipped
+    return wp_tagged(out), skipped
+
+
+def wp_tagged(out):
+    """the word-problem bank (L1, Tim 11 Dec): a word problem tagged BY HAND in lessons/regen/banks/wp_tags.json gets the
+    bank's type for its schema (wp_puttogether ...), its unknown and its band; the tag replaces any match the wording rules
+    made. No regex picks a bank type: an untagged problem never gets one (lessons/regen/wp_audit.py checks this)."""
+    tags = json.loads((REGEN / "banks" / "wp_tags.json").read_text(encoding="utf-8"))["tags"]
+    at = {(it[1], it[2], it[3]): i for i, it in enumerate(out)}
+    for key, tg in tags.items():
+        l, part, n = key.split("|")
+        g = "K" if l.startswith("K_") else l.split("_")[0]
+        row = (g, l, part, int(n), tg["type"], {"grade": g, "tier": tg["band"], "unknown": tg["unknown"]}, tg["q"])
+        i = at.get((l, part, int(n)))
+        if i is None:
+            out.append(row)
+        else:
+            out[i] = row
+    return out
 
 
 GCODE = {"PK4": "PK", "PK": "PK", "Kindergarten": "K", "KG": "K", "K": "K"}
@@ -395,7 +414,7 @@ def ladders(data, grades):
             fwd[k].append(nf["step"])
     anchors = {}
     for l, ms in data.items():
-        lst = sorted([m for m in ms if m[0] in PART_ORDER], key=lambda m: (PART_ORDER[m[0]], m[1]))
+        lst = sorted([m for m in ms if m[0] in PART_ORDER and not m[2].startswith("wp_")], key=lambda m: (PART_ORDER[m[0]], m[1]))
         anchors[l] = lst
 
     def from_step(k, kind):
@@ -425,7 +444,7 @@ def ladders(data, grades):
         for m in ms:
             if m[0] not in ("warm", "prereq"):
                 cnt[(m[3].get("grade"), m[2], l)] += 1
-    home = {}
+    home, wps = {}, {}
     for (g, t, l), c in sorted(cnt.items(), key=lambda kv: -kv[1]):
         home.setdefault((g, t), l)
     req = []
@@ -433,6 +452,9 @@ def ladders(data, grades):
         for m in ms:
             part, n, t, P = m[0], m[1], m[2], m[3]
             g = P.get("grade") or grades.get(l)
+            if t.startswith("wp_"):
+                wps[len(req) + len(wps)] = wp_ladder(t, P, g)
+                continue
             own = [dict(type=x[2], params=dict(x[3]), kind="pre", grade=g, std="",
                         label="Prerequisite: {label} (this lesson's Check)") for x in ms if x[0] == "prereq" and not (x[0] == part and x[1] == n)]
             # a warm-up or Check problem reviews an earlier skill: its ladder follows the lesson that teaches that skill
@@ -453,6 +475,8 @@ def ladders(data, grades):
             req.append(dict(type=t, params=P, grade=g, pre=own + chain, fallback=fb, enr=ahead, g6=g6, reason=rt, reasonParams=rp, reasonLabel=rl))
     res = subprocess.run(["node", "-e", LADDER_JS, str(REGEN)], input=json.dumps(req), capture_output=True, text=True, check=True)
     lads = json.loads(res.stdout)
+    for i in sorted(wps):
+        lads.insert(i, wps[i])
     specs, sid, out = [], {}, []
     for L in lads:
         if isinstance(L, str):
@@ -466,6 +490,31 @@ def ladders(data, grades):
             return sid[k]
         out.append({"p": [ref(c) for c in L["p"]], "c": L["c"], "a": L["a"], **({"g": L["g"]} if "g" in L else {}), "e": [ref(c) for c in L["e"]]})
     return out, specs
+
+
+WP_ORDER = ["K", "G1", "G2", "G3", "G4", "G5"]
+
+
+def wp_ladder(t, P, g):
+    """a word-problem bank match's ladder (the same shape as the node ladders): its own grade's bands 0, 1, 2 in the middle
+    (at = its tag's band); 2 Prerequisite levels from the same schema a grade below (hard, then medium; Equal groups below
+    Times as many in Grade 4, Put together below Compare in Grade 1); 2 Enrichment levels from the same schema a grade
+    above (easy, then medium; none above Grade 5). Every grade of every schema has bands 0, 1 and 2 (types/wp_solve.js)."""
+    style = json.loads((REGEN / "banks" / "wp_style.json").read_text(encoding="utf-8"))["schemas"]
+    i, u = WP_ORDER.index(g), P.get("unknown")
+    word = ["easy", "medium", "hard"]
+    lvl = lambda x, gr, b, kind: dict(type=x, params=dict({"grade": gr, "tier": b}, **({"unknown": u} if x == t and u else {})),
+                                      kind=kind, grade=gr, std="", label=("Prerequisite: " if kind == "pre" else "Enrichment: ")
+                                      + style[x]["schema"] + " word problem, " + word[b] + " (" + GNAME[gr] + ")")
+    pre, enr = [], []
+    if i > 0:
+        gb = WP_ORDER[i - 1]
+        x = t if gb in style[t]["grades"] else {"wp_timesmany": "wp_equalgroups", "wp_compare": "wp_puttogether"}.get(t)
+        if x and gb in style[x]["grades"]:
+            pre = [lvl(x, gb, b, "pre") for b in (1, 2)]
+    if i + 1 < len(WP_ORDER) and WP_ORDER[i + 1] in style[t]["grades"]:
+        enr = [lvl(t, WP_ORDER[i + 1], b, "enr") for b in (0, 1)]
+    return {"p": pre, "c": [0, 1, 2], "a": P["tier"], "e": enr}
 
 
 def nums(s):

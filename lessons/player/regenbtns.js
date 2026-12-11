@@ -54,7 +54,7 @@
   }
 
   /* ---------------------------------------------------------------- the engine: loaded on the first tap */
-  const ENGINE = ['pictures/objects.js', 'regen.js', 'banks/banks.js', 'types/truefalse.js', 'types/tiny.js', 'types/match.js', 'types/sort.js', 'types/estimate.js', 'types/story.js', 'types/check.js', 'types/pv.js', 'types/yesno.js'];
+  const ENGINE = ['pictures/objects.js', 'regen.js', 'banks/banks.js', 'types/truefalse.js', 'types/tiny.js', 'types/match.js', 'types/sort.js', 'types/estimate.js', 'types/story.js', 'types/check.js', 'types/pv.js', 'types/yesno.js', 'banks/wp_banks.js', 'types/wp.js'];
   const STRANDS = ['strands/addsub.js', 'strands/multdiv.js', 'strands/fractions.js', 'strands/grade6.js', 'strands/measure.js'];
   const loadScript = src => new Promise(res => { const s = document.createElement('script'); s.src = src; s.onload = () => res(true); s.onerror = () => res(false); document.head.appendChild(s); });
   let engineP = null;
@@ -261,7 +261,7 @@ html,body{margin:0;background:#eef1f5;font-family:Andika,sans-serif}
 </style></head><body><div class="rgpp-bar"><span>Practice page <small>${meta.level ? esc(meta.level) + ' · ' : ''}${esc(meta.title)} · ${esc(meta.sub)} · ${esc(meta.grade)} · version ${esc(pg.code)}. The key comes after the problems.</small></span><button type="button" onclick="window.print()">Print</button></div>
 <div class="rg-pages" id="pages" data-ladder-level="${Ld ? j + 1 : ''}" data-type="${esc(lvT)}">${V.pageHTML(pg, meta, false)}${V.pageHTML(pg, meta, true)}</div>
 <script src="regenview.js"><\/script><script>
-function fitAll(){var W=document.documentElement.clientWidth,H=innerHeight-110,s=Math.min(0.9,(W-60)/2/794,H/1123);if(W<900)s=Math.min(1,(W-40)/794);['pages','pagesFill'].forEach(function(id){document.getElementById(id).style.setProperty('--s',s.toFixed(3));});AwsajRegenView.fit(document);}
+function fitAll(){var W=document.documentElement.clientWidth,H=innerHeight-110,s=Math.min(0.9,(W-60)/2/794,H/1123);if(W<900)s=Math.min(1,(W-40)/794);['pages','pagesFill'].forEach(function(id){var e=document.getElementById(id);if(e)e.style.setProperty('--s',s.toFixed(3));});AwsajRegenView.fit(document);}
 [].forEach.call(document.querySelectorAll('.rgpp-ch'),function(b){b.onclick=function(){[].forEach.call(document.querySelectorAll('.rgpp-ch'),function(x){x.setAttribute('aria-pressed',String(x===b));document.getElementById(x.dataset.ch).hidden=x!==b;});fitAll();};});
 fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.ready.then(fitAll);setTimeout(fitAll,300);setTimeout(fitAll,1200);
 <\/script></body></html>`;
