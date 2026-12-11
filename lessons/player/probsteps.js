@@ -1901,6 +1901,7 @@
     if (v === 'choice') return drawChoice(p, st);
     if (v === 'b10' || v === 'b10pic') return drawB10(p, st);
     if (v === 'eq') return drawEq(p, st);
+    if (v === 'words') return p.html || '';   // steps in words only (the picture did not fit): the card's own picture, big, in its place
     return drawChips(p, st);
   }
   const partTitle = (p) => p && p.a != null && p.op ? `${fmt(p.a)} ${OPS[p.op]} ${fmt(p.b)}` : p && p.start != null && p.hops ? `${fmt(p.start)} ${p.op === '-' ? '−' : '+'} ${fmt(Math.abs((p.end != null ? p.end : p.ans) - p.start))}` : '';
@@ -1975,21 +1976,151 @@
     return [...c.querySelectorAll('.sbox, .jbox, .kd')].filter(b => !(b.parentElement && b.parentElement.closest('.sbox, .jbox, .kd')))
       .map(b => ({ an: b.dataset.an || '', cells: b.classList.contains('jbox') ? b.querySelectorAll(':scope > .jd').length : 0, html: b.classList.contains('jbox') ? b.outerHTML : '' }));
   }
-  // the steps the lesson guide gives for this problem ("How to do it")
-  function guideSteps(q, fr) {
+  // the steps the lesson guide gives for this problem ("How to do it"); fr: read with its fractions as shown; card: the
+  // problem ({el, tpl, ans}), to check they fit it. The reading chosen for a problem (S.reading) is kept, so the shown
+  // re-read (fr) gives the same steps.
+  function guideSteps(q, fr, card) {
     const cl = x => fr ? clean(unfrac(x)) : cleanRaw(x);
     const h = (GP[q] || {}).html || '', m = /<h4>How to do it<\/h4>\s*<ol>([\s\S]*?)<\/ol>/.exec(h);
     if (!m) {
       // "How to do it" written as one paragraph: "1. Ones first: ... 2. Tens: ... 3. Read the answers."
       // (or under "Teaching point": "1. Find the 100 counters: 4. 2. Find the 10 counters: 1. ...")
       const pm = /<h4>How to do it<\/h4>\s*<p>([\s\S]*?)<\/p>/.exec(h) || /<h4>Teaching point<\/h4>\s*<p>(1\.\s[\s\S]*?)<\/p>/.exec(h); if (!pm) return null;
-      const t = cl(pm[1]), at = []; let want = 1, r; const re = /(?:^|\s)(\d{1,2})\.\s+(?=\S)/g;
-      while ((r = re.exec(t))) if (+r[1] === want) { at.push([r.index + r[0].length, r.index]); want++; }
-      if (at.length < 2) return null;
-      return at.map(([a], i) => ({ text: t.slice(a, i + 1 < at.length ? at[i + 1][1] : t.length).trim(), change: '' })).filter(x => x.text);
+      const t = cl(pm[1]);
+      const split = re => { const at = []; let want = 1, r;
+        while ((r = re.exec(t))) if (+r[1] === want) { at.push([r.index + r[0].length, r.index]); want++; }
+        return at.length < 2 ? null : at.map(([a], i) => ({ text: t.slice(a, i + 1 < at.length ? at[i + 1][1] : t.length).trim(), change: '' })).filter(x => x.text); };
+      // a step number starts the paragraph or follows the end of a sentence: "= 5. 2. Tens" finds "2." (the older reading ate
+      // the space before it), "4 − 1 = 3. 3. Write 37." finds the second "3." (never the answer 3). Those steps only when they
+      // fit the card (a note often covers two problems: "Read the answers: 30 and 45" on the card 90 − 60 = 30); else, or
+      // when they are not there, the older reading (it stops at "= 5."), as before (S.dropped: the problems where the older
+      // reading's numbers do not fit the card either; kept as before, listed to review)
+      const NEW = /(?<=^|[.?!)”"’']\s+)(\d{1,2})\.(?=\s+\S)/g, OLD = /(?:^|\s)(\d{1,2})\.\s+(?=\S)/g;
+      if (S.reading[q]) return split(S.reading[q] === 'new' ? NEW : OLD);
+      const all = split(NEW);
+      const why = all && card ? guideMisfit(all, card) : '';
+      if (all && why !== 'numbers') { if (card) { S.guideNew.push(q); S.reading[q] = 'new'; if (why) S.unfitWhy[q] = why; } return all; }
+      if (all) { S.unfit.push(q); S.unfitWhy[q] = why; }
+      const old = split(OLD);
+      if (card) { S.reading[q] = 'old'; if (old && guideMisfit(old, card) === 'numbers') S.dropped.push(q); }
+      return old;
     }
-    const li = [...m[1].matchAll(/<li>([\s\S]*?)<\/li>/g)].map(x => cl(x[1])).filter(Boolean);
+    const li = [...m[1].matchAll(/<li>([\s\S]*?)<\/li>/g)].map(x => cl(x[1])).filter(Boolean).map((t, i) => t.replace(new RegExp('^' + (i + 1) + '\\.\\s+(?=\\S)'), ''));   // not its own list number again ("1. Step: ...")
     return li.length ? li.map(t => ({ text: t, change: '' })) : null;
+  }
+  // guide steps fit the card ('' when they do, else why not) when they work on the problem the Steps show, give only its
+  // answers, reach its whole answer and the Steps can draw it:
+  // - numbers (a note often covers two problems: "1. Ones first: 0 − 0 = 0 and 5 − 0 = 5. ... 3. Read the answers: 30 and
+  //   45." on the card 90 − 60 = 30). The card's numbers: its words, its answer boxes, the problem the Steps draw (on a card
+  //   with two: the one drawn, its parts' numbers); a digit of one of those, and that digit in tens, hundreds (4 gives 40,
+  //   400) count too. Each equation of the steps uses only those (or an earlier step's result: its own result then counts
+  //   too), and each number of the last step is one of them;
+  // - the whole answer: on a card with no answer boxes (the boxes fill on the last step) each number of the answer key (not
+  //   its notes in brackets; of a sum, its result) is in the last step or in the short answer the Steps write beside it ("Make a pair from each
+  //   column." never ends x: 0, 1, 2 · y: 0, 4, 8 · (0, 0), (1, 4), (2, 8));
+  // - the picture: never the place value chart for a problem with its own picture or with no tens and ones in its words
+  //   (the area of a shape, groups to count), never plain number chips for a problem with its own picture.
+  function guideMisfit(steps, card, picOnly) {
+    const node = card.tpl ? (() => { const d = document.createElement('div'); d.appendChild(card.tpl.content.cloneNode(true)); return d; })() : card.el;
+    const text = textOf(node, true), keys = boxesOf(node).map(b => b.an).filter(Boolean);
+    const ans = (card.ans || (card.el ? (card.el.querySelector('.answer') || {}).textContent || '' : '')).replace(/^\s*answer:\s*/i, '');
+    let shown = nums(ans), m = null;
+    try { const src = { prompt: text, answer: ans, steps, keys }; if (card.el) cardExtras(src, card.el); m = buildModel(src);
+      if (m && m.kind === 'parts') shown = [].concat(...m.parts.map(q => [q.a, q.b, q.c, q.r, q.ans, q.start, q.end].concat((q.hops || []).map(h => h.to)))).filter(x => typeof x === 'number'); } catch (e) { }
+    const svgT = card.el ? [...card.el.querySelectorAll('svg text')].filter(t => !t.closest('.pm, button')).map(t => t.textContent).join(' ') : '';   // the labels of its picture count too
+    const own = nums(text + ' ' + keys.join(' ') + ' ' + svgT).concat(shown);
+    const digits = new Set(own.join('').replace(/\D/g, '').split('').map(Number));
+    const fits = n => n == null || own.some(x => near(x, n)) || (Number.isInteger(n) && n >= 0 && digits.has(+String(n).replace(/0+$/, '') || 0) && /^\d0*$/.test(String(n)));
+    if (!picOnly) for (const s of steps) for (const e of equations(s.text)) { if (![e.a, e.b, e.c].every(fits)) return 'numbers'; if (e.r != null) own.push(e.r); }
+    const last = steps[steps.length - 1].text;
+    if (!picOnly && !nums(last).every(fits)) return 'numbers';
+    const key = ansCore(ans), lastN = nums(last).concat(key.length <= 40 ? nums(key) : []);
+    if (!picOnly && !keys.length && !nums(ansNums(ans)).every(n => lastN.some(x => near(x, n)))) return 'answer';
+    // with answer boxes, the boxes and the last step together must hold the whole answer ("60, 600, 6,000" with one box 60
+    // and a last step "Count the zeros." does not)
+    const boxN = nums(last + ' ' + keys.join(' '));
+    if (!picOnly && keys.length && !nums(ansNums(ans)).every(n => boxN.some(x => near(x, n)))) return 'answer';
+    const pic = !!(card.el && [...card.el.querySelectorAll('.wvis, .pvis, .cvis, .evis, .vis, svg, img')].some(e => !e.closest('.pm, button, .ps-layer, .badge, .wtag, .answer')));   // its own picture (not a menu icon)
+    const pvWords = /\b(tens?|ones|hundreds?|thousands?|place value|digits?|base[ -](?:10|ten)|rods?|flats?)\b/i.test(text + ' ' + steps.map(x => x.text).join(' '));
+    // a yes or no (true or false) answer must be said in the last step, not left at "Explain."
+    const yn = /^\s*(yes|no|true|false)\b/i.exec(ans);
+    if (!picOnly && yn && !new RegExp('\\b' + yn[1] + '\\b', 'i').test(last)) return 'answer';
+    if (m && ((m.kind === 'pv' && (pic || !pvWords)) || ((m.kind === 'chips' || m.kind === 'bar') && pic))) return 'picture';
+    // a tens and ones shift (× 10) only where the card or steps talk place value (not "Draw an array to show 3 × 10")
+    if (m && m.kind === 'parts' && !pvWords && m.parts.some(p => p && p.vis === 'shift')) return 'picture';
+    // a number line jump must be one the steps work out: its start and end in one of their equations (not "7 − 4 = 3"
+    // drawn for steps that work out 34 − 4 and 30 − 3)
+    const seqs = [].concat(...steps.map(s => equations(s.text)));
+    if (m && m.kind === 'parts' && seqs.length && m.parts.some(p => p && p.vis === 'hops' && !p.seq && !p.groups && !p.skip && p.start != null && p.end != null &&
+      !seqs.some(e => { const v = [e.a, e.b, e.c, e.r].filter(x => x != null); return v.some(x => near(x, p.start)) && v.some(x => near(x, p.end)); }))) return 'picture';
+    // every answer box the steps work out must be in the picture (not 8 + 2 drawn and 28 + 2 = 30 left out)
+    if (m && m.kind === 'parts' && keys.length) {
+      const drawn = [].concat(...m.parts.filter(Boolean).map(p => [p.a, p.b, p.r, p.ans, p.start, p.end, p.total, p.g, p.each].concat((p.hops || []).map(h => h.to)))).filter(x => typeof x === 'number');
+      const said = nums(last).concat(...seqs.map(e => e.r)).filter(x => x != null), given = nums(text);
+      if (nums(keys.join(' ')).some(k => said.some(x => near(x, k)) && !given.some(x => near(x, k)) && !drawn.some(x => near(x, k)))) return 'picture';
+    }
+    return '';
+  }
+  // a source fits the card ('' when it does, else 'numbers' or 'picture'): its steps work on the card's numbers (guideMisfit),
+  // its answer is the card's (the engine's "−3" for 67 + □ = 70 is not), its picture fits. A guide reading that already
+  // passed the check (S.reading 'new') or the older reading are checked the same way. The whole answer is not asked here:
+  // the last step gets it written beside it.
+  // the card's own picture, for steps in words only (no ids; it fills the picture's place)
+  function cardPicHTML(it) {
+    const pic = it.el && it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .wvis svg, .ymini svg, .vis svg, .pvis img, .cvis img, .evis img, .wvis img, :scope > svg, :scope > img');
+    if (!pic || pic.closest('.pm, button')) return '';
+    const c = pic.cloneNode(true); c.removeAttribute('id'); c.querySelectorAll('[id]').forEach(x => x.removeAttribute('id'));
+    c.classList.add('ps-ownpic'); c.removeAttribute('width'); c.removeAttribute('height');
+    c.setAttribute('style', 'width:100%;height:auto;max-height:100%;display:block;margin:auto');
+    return c.outerHTML;
+  }
+  function srcMisfit(src, card) {
+    const steps = src.steps.map(x => ({ text: String(x.text || x.do || '') + (x.change ? ' ' + x.change : '') }));
+    const node = card.tpl ? (() => { const d = document.createElement('div'); d.appendChild(card.tpl.content.cloneNode(true)); return d; })() : card.el;
+    const keys = nums(boxesOf(node).map(b => b.an).filter(Boolean).join(' ')), sa = nums(ansCore(src.answer));
+    // an answer that is not the card's (the engine's "−3" for 67 + □ = 70, 38 × 47 on the card 24 × 12)
+    if (src.from !== 'guide' && keys.length && sa.length && !keys.every(k => sa.some(x => near(x, k)))) return 'numbers';
+    const neg = x => /(^|[^\d\w])[-−]\s*\d/.test(String(x || ''));
+    if (src.from !== 'guide' && neg(ansCore(src.answer)) && !neg(keys.join(' ') + ' ' + (card.ans || '')) && !neg(textOf(node, true))) return 'numbers';
+    // another problem's numbers: the card's numbers are its words, the labels of its picture, its boxes and its answer key;
+    // a step's own working counts too (the result of an equation; the parts of a sum that gives a card number: "Add: 6 + 6"
+    // for 12 square units; a digit in tens or hundreds). The last step may name only those; a run where most numbers are
+    // foreign works on another problem. A strategy's own numbers ("Think 7 × 4 = 28. Double it.") are fine.
+    const svgT = card.el ? [...card.el.querySelectorAll('svg text')].filter(t => !t.closest('.pm, button')).map(t => t.textContent).join(' ') : '';
+    const ansK = card.ans || (card.el ? (card.el.querySelector('.answer') || {}).textContent || '' : '');
+    const own = nums(textOf(node, true) + ' ' + svgT + ' ' + keys.join(' ') + ' ' + ansK + ' ' + (src.from === 'guide' ? '' : ansCore(src.answer)));
+    const ok = x => own.some(y => near(x, y));
+    for (const s of steps) { for (const e of equations(s.text)) if (e.r != null) own.push(e.r);
+      for (const e of expressions(s.text)) { const v = e.a != null && e.b != null ? calc(e.a, e.op, e.b) : null; if (v != null && isFinite(v) && ok(v)) own.push(e.a, e.b); } }
+    const digits = new Set(own.join('').replace(/\D/g, '').split('').map(Number));
+    const fits = n => ok(n) || (Number.isInteger(n) && n >= 0 && /^\d0*$/.test(String(n)) && digits.has(+String(n).replace(/0+$/, '') || 0));
+    // counting out loud ("Count in tens: 10, 20, 30, 40", "Try 4: 4, 8, 12, 16, 20"): the numbers of a run with one step size
+    for (const s of steps) for (const run of s.text.match(/\d[\d,.]*(?:,\s+\d[\d,.]*){2,}/g) || []) {
+      const v = run.split(/,\s+/).map(x => +x.replace(/,/g, '')); if (v.every((x, i) => i < 2 || near(x - v[i - 1], v[1] - v[0]))) own.push(...v); }
+    // only strong signs of another problem hide the Steps (Tim, 11 Dec): small numbers (12 or less: counting the picture,
+    // a step's own count) never do; the last step gives a result ("= 45", "Write 45", ": 45") that is not the card's; or
+    // most of the bigger numbers of the run are not the card's
+    const big = n => Math.abs(n) > 12;
+    const all = [...new Set(nums(steps.map(s => s.text).join(' ')))].filter(big), bad = all.filter(n => !fits(n));
+    const lastT = steps[steps.length - 1].text, lastBad = [...lastT.matchAll(/(?:=|\bwrite\b|:)\s*(\d[\d,]*(?:\.\d+)?)/gi)].map(m => +m[1].replace(/,/g, '')).filter(n => big(n) && !fits(n));
+    if (lastBad.length || (bad.length >= 3 && bad.length * 3 > all.length * 2)) return 'numbers';
+    let pic = ''; try { pic = guideMisfit(steps, card, true); } catch (e) { }
+    return pic === 'picture' ? 'picture' : '';
+  }
+  // the answer key's answers: each part (between ·) after its last "=", without its notes in brackets ("60 − 40 = 20 · 80 − 30
+  // = 50" gives 20 · 50; "x: 0, 1, 2 · y: 0, 4, 8 · (0, 0), (1, 4), (2, 8)" all of it)
+  const ansNums = a => String(a || '').replace(/\([^)]*[A-Za-z][^)]*\)/g, ' ').split(/\s*·\s*/).map(x => /=/.test(x) && !/[<>]/.test(x) ? x.slice(x.lastIndexOf('=') + 1) : x).join(' · ');
+  // what the card's own picture gives the Steps (its grid, objects, split, rows and columns, tally, amount, choices)
+  function cardExtras(src, el) {
+    const v = el.querySelector('.wvis, .pvis, .cvis, .evis, .vis');
+    try { const g = gridOf(v || el); if (g) src.grid = g; } catch (e) { }
+    try { const pc = picOf(v); if (pc) src.pic = pc; } catch (e) { }
+    try { const sp = splitOf(v); if (sp) src.split = sp; } catch (e) { }
+    try { const rc = rcOf(v); if (rc) src.rc = rc; } catch (e) { }
+    try { const tl = tallyOf(v); if (tl) src.tally = tl; } catch (e) { }
+    try { const am = amountOf(v); if (am) src.amount = am; } catch (e) { }
+    src.choices = [...el.querySelectorAll('.sch, .spick')].map(e => e.textContent);
+    return src;
   }
 
   /* ---------------------------------------------------------------- the lesson's papers (warm-up, homework, exit) */
@@ -2118,7 +2249,7 @@
   }
 
   /* ---------------------------------------------------------------- each problem: its steps */
-  const S = { list: [], byQ: {}, open: null };
+  const S = { list: [], byQ: {}, open: null, unfit: [], unfitWhy: {}, guideNew: [], dropped: [], reading: {}, hidden: {}, skipped: {}, words: {} };   // hidden: no source fits (to fix); skipped: a source passed over; words: steps without a picture   // unfit: problems whose guide steps did not fit the card; reading: the guide reading chosen per problem
   // a problem with no steps of its own (no engine, paper or guide steps) that is a number sequence or base-ten pieces to count
   function ownSrc(it) {
     if (it.own !== undefined) return it.own ? Object.assign({}, it.own, { steps: it.own.steps.slice() }) : null;
@@ -2142,14 +2273,26 @@
     it.boxes = boxesOf(tnode);
     const ansNode = it.ansEl || (it.ans ? null : it.el.querySelector('.answer'));
     const ans = it.ans || (ansNode || {}).textContent || '', shownAns = ansNode ? textFr(ansNode) : ans;
-    let src = null;
-    if (it.m) { const p = await ownProblem(it.m, text).catch(() => null);
-      if (p) src = { from: 'engine', label: 'Steps', prompt: text, answer: String(p.answer || ''), steps: p.steps.map(s => stepOf(s)), type: it.m.type }; }
-    if (!src && it.paper) src = { from: 'paper', label: 'Steps', prompt: text, answer: String(it.paper.item.paper_answer || it.paper.item.answer || ''), steps: it.paper.steps, kind: it.paper.item.kind };
-    if (!src && it.guide) src = { from: 'guide', label: 'Steps', prompt: text, answer: ans.replace(/^\s*answer:\s*/i, ''), steps: it.guide, type: it.m ? it.m.type : '' };
+    // the sources in turn (engine, paper, guide, the problem itself); one whose steps do not fit the card (another problem's
+    // numbers, an answer that is not the card's) is skipped; when none fits the problem has no Steps and is listed to fix
+    // (S.hidden). One whose picture does not fit keeps its steps in words, with the card's own picture (Tim, 11 Dec: split)
+    const card = { el: it.el, tpl: it.tpl, ans };
+    const cands = [
+      async () => { if (!it.m) return null; const p = await ownProblem(it.m, text).catch(() => null);
+        return p ? { from: 'engine', label: 'Steps', prompt: text, answer: String(p.answer || ''), steps: p.steps.map(s => stepOf(s)), type: it.m.type } : null; },
+      async () => it.paper ? { from: 'paper', label: 'Steps', prompt: text, answer: String(it.paper.item.paper_answer || it.paper.item.answer || ''), steps: it.paper.steps, kind: it.paper.item.kind } : null,
+      async () => it.guide ? { from: 'guide', label: 'Steps', prompt: text, answer: ans.replace(/^\s*answer:\s*/i, ''), steps: it.guide, type: it.m ? it.m.type : '' } : null,
+      async () => ownSrc(it)];
+    let src = null, words = false; const skipped = [];
+    for (const c of cands) { const x = await c(); if (!x || !x.steps || !x.steps.length) continue;
+      const why = it.kind === 'sheet' ? '' : srcMisfit(x, card);
+      if (why === 'numbers') { skipped.push(x.from); continue; }
+      src = x; words = why === 'picture'; break; }
+    if (!src && skipped.length) { S.hidden[it.q] = skipped.join(', '); return null; }
+    if (src && skipped.length) S.skipped[it.q] = skipped.join(', ');
+    if (words) S.words[it.q] = src.from;
     // no steps of its own: the problem itself, when it is a sequence or base-ten pieces (never a worked example of another one)
-    if (!src) src = ownSrc(it);
-    if (!src && it.m) {
+    if (!src && it.m && !skipped.length) {
       try { const Rg = await window.AwsajRegen.engine(); const p = Rg.example(it.m.type, it.m.params, 'v1');
         src = { from: 'example', label: 'Worked example like this one', prompt: clean((p.prompt || '') + ' ' + String(p.frame || '').replace(/\[\]/g, ' □ ')), answer: String(p.answer || ''), steps: p.steps.map(s => stepOf(s)), type: it.m.type, example: true };
       } catch (e) { }
@@ -2161,15 +2304,9 @@
     const lastS = src.steps[src.steps.length - 1], ansT = ansCore(src.answer);
     if (lastS && ansT && ansT.length <= 40) { const an = nums(ansT), ln = nums(lastS.text + ' ' + lastS.change), signs = ansT.match(/[<>=]/g) || [];
       if (!an.every(x => ln.some(y => near(x, y))) || (signs.length && !an.length && !signs.every(g => (lastS.text + lastS.change).includes(g)))) lastS.change = lastS.change ? lastS.change + ' · ' + ansT : ansT; }
-    if (!src.example) { try { const g = gridOf(it.el.querySelector('.wvis, .pvis, .cvis, .evis, .vis') || it.el); if (g) src.grid = g; } catch (e) { }
-      try { const pc = picOf(it.el.querySelector('.wvis, .pvis, .cvis, .evis, .vis')); if (pc) src.pic = pc; } catch (e) { }
-      try { const sp = splitOf(it.el.querySelector('.wvis, .pvis, .cvis, .evis, .vis')); if (sp) src.split = sp; } catch (e) { }
-      try { const rc = rcOf(it.el.querySelector('.wvis, .pvis, .cvis, .evis, .vis')); if (rc) src.rc = rc; } catch (e) { }
-      try { const tl = tallyOf(it.el.querySelector('.wvis, .pvis, .cvis, .evis, .vis')); if (tl) src.tally = tl; } catch (e) { }
-      try { const am = amountOf(it.el.querySelector('.wvis, .pvis, .cvis, .evis, .vis')); if (am) src.amount = am; } catch (e) { }
-      src.choices = [...it.el.querySelectorAll('.sch, .spick')].map(e => e.textContent); }
+    if (!src.example) cardExtras(src, it.el);
     if (!src.example) src.keys = it.boxes.map(b => b.an).filter(Boolean);
-    const model = buildModel(src);
+    const model = words ? { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) } : buildModel(src);
     // a scripted model brings its own steps (the lesson's list is kept as src.lesson)
     if (model.script) { src.lesson = src.steps; src.steps = model.script.map(x => Object.assign(stepOf(x), { fill: x.fill || null, lit: x.lit || null })); if (!src.answer) src.answer = model.ans; }
     // Tim, 6 Dec: addition counts on from the larger number, even when the lesson's (or the engine's) own steps start
@@ -2302,9 +2439,11 @@
   }
   function soOf(data) {
     const src = data.src; if (src.example) return '';
-    const P = src.prompt || '', { q, box, unit, imp } = qParts(P);
+    const P = src.prompt || '', { q, box, unit, imp, sen } = qParts(P);
     const nb = (data.it.boxes || []).length || 1, vals = []; for (let i = 0; i < nb; i++) vals.push(String(ansVal(data, i) || '').trim());
     if (!vals.length || !vals[0]) return '';
+    // two questions and one answer ("Find how many now. Find how many are left."): which one it answers is not known
+    if (nb < 2 && sen.filter(x => /\?$/.test(x) || /^(find|work out)\b/i.test(x)).length > 1) return '';
     const L = src.steps[src.steps.length - 1] || {}, lt = (L.text || '') + ' ' + (L.change || '');
     if (/(^|[.!?]\s+)so\b/i.test(L.text || '')) return '';
     const v = vals[0], vu = unit && !/[A-Za-z]/.test(v) ? v + ' ' + unit : v;
@@ -2360,6 +2499,15 @@
     const el = PM.get(it.el, it.q, it.kind); it.cl = el;
     it.btn = PM.add(el, 'steps', () => open(it.q), { cls: 'ps-btn' });
   }
+  // a problem none of whose sources fits the card (S.hidden) loses its Steps button: each problem is worked out in the
+  // background, one at a time, after the lesson is ready (Tim, 11 Dec: never another problem's numbers on the screen)
+  function hideSteps(it) { it.hidden = true; try { PM.remove(it.cl, 'steps'); } catch (e) { } }
+  function pruneLater() {
+    let i = 0; const go = () => { const it = S.list[i++]; if (!it) { window.AwsajSteps.pruned = true; return; }
+      if (it.data || it.hidden) return setTimeout(go, 0);
+      resolve(it).then(d => { if (!d && S.hidden[it.q]) hideSteps(it); }, () => { }).then(() => setTimeout(go, 30)); };
+    setTimeout(go, 1200);
+  }
   // while the steps play in place, the layer follows the slide's size
   function sizeOwn() {
     if (S.open && S.open.mode === 'inplace') sizeLayer(S.open);
@@ -2382,7 +2530,7 @@
     if (wb) wb.classList.add('ps-wait');
     const data = await resolve(it).catch(e => { console.warn('probsteps', e); return null; });
     if (wb) wb.classList.remove('ps-wait');
-    if (!data) { try { P.nav.toast('No steps for this problem yet.'); } catch (e) { } return false; }
+    if (!data) { if (S.hidden[q]) hideSteps(it); try { P.nav.toast('No steps for this problem yet.'); } catch (e) { } return false; }
     if (S.open) close(true);
     const r = it.el.getBoundingClientRect();
     const small = r.width < SMALL_W || r.height < SMALL_H || it.kind === 'row';
@@ -2792,7 +2940,7 @@
     else if (frames().length || !(P.sheetPages && P.sheetPages().length)) return undefined;
     else { el = document.createElement('div'); el.innerHTML = String((GP[q] || {}).intro || ''); }      // a PDF page: the guide's words
     const R2 = window.AwsajRegen || { list: [] }, m = (R2.list || []).find(x => x.q === q) || null;
-    const paper = ownPaper(q) || (S.paperMap ? S.paperMap.get(normP(textOf(el, true))) || null : null), guide = guideSteps(q);
+    const paper = ownPaper(q) || (S.paperMap ? S.paperMap.get(normP(textOf(el, true))) || null : null), guide = guideSteps(q, false, { el, ans });
     return (SH.items[q] = m || paper || guide ? { q, el, kind: 'sheet', ans, tpl: null, m, guide, paper, sheet: true } : null);
   }
   function sheetList(qs0) {
@@ -2893,6 +3041,9 @@
     has: q => !!(S.byQ[q] || SH.items[q]), sheet: () => sheetList(),
     // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
+    hidden: () => Object.assign({}, S.hidden), skipped: () => Object.assign({}, S.skipped), words: () => Object.assign({}, S.words),
+    _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
+    unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
     _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _pic: el => picOf(el), _item: q => S.byQ[q], colors: C, ready: false
   };
@@ -2912,13 +3063,14 @@
       const pl = at[key]; if (!pl || !pl.el) return;
       const q = key.replace(/^prereq-/, 'pre-');
       const m = (R2.list || []).find(x => x.q === q && x.cl);
-      const it = { q, el: pl.el, kind: pl.kind, ans: pl.ans || '', ansEl: pl.ansEl || null, tpl: pl.tpl || null, m: m || null, guide: guideSteps(q), paper: ownPaper(q) };
+      const it = { q, el: pl.el, kind: pl.kind, ans: pl.ans || '', ansEl: pl.ansEl || null, tpl: pl.tpl || null, m: m || null, guide: guideSteps(q, false, pl), paper: ownPaper(q) };
       S.byQ[q] = it; S.list.push(it);
     });
     const finish = () => {
       S.list = S.list.filter(it => { if (it.m || it.guide || it.paper || ownSrc(it)) return true; delete S.byQ[it.q]; return false; });
       S.list.forEach(placeButton);
       window.AwsajSteps.ready = true;
+      pruneLater();
       try { window.dispatchEvent(new Event('probsteps:ready')); } catch (e) { }
       sizeOwn();
       const mo = new MutationObserver(() => setTimeout(() => { watch(); sizeOwn(); }, 30));
