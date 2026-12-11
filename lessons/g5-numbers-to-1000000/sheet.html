@@ -100,6 +100,16 @@ html, body { margin: 0; padding: 0; background: #fff; }
 .phead { flex: none; }
 .phead .hdr { display: flex; justify-content: space-between; align-items: flex-end; font-size: 10.5pt; margin-bottom: 1mm; }
 .phead .hdr span { display: inline-block; border-bottom: 1px solid #111; }
+/* the page number at the top right (S10, Tim 9 Dec): the last thing in the Name / Date line, placed absolutely so nothing
+   else moves; its right edge on the problems' right edge, its bottom on the Name / Date line; the Date moves left by its
+   width and a small gap. A student page's number is the blue circle (page_numbers.PN_CSS); an assessment keeps
+   "Page n of N" (and a hidden copy in the footer, .pn.pnslot, which keeps the footer's .pn rules, so the footer
+   is laid out exactly as before). */
+.phead .hdr { position: relative; }
+.phead .hdr > .pn { position: absolute; right: 0; bottom: 0; margin: 0; border: 0; white-space: nowrap; font: 7.5pt Andika, sans-serif; color: #777; }
+.phead .hdr > .hdate { margin-right: calc(14mm + 22px); }
+.phead .hdr > .hdate.hkid { margin-right: calc(11.5mm + 22px); }
+.pfoot .pnslot { visibility: hidden; }
 .pbody { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
 .pfoot { flex: none; display: flex; justify-content: space-between; font: 7.5pt Andika, sans-serif; color: #777; padding-top: 1.5mm; }
 .blk { flex: none; }
@@ -397,7 +407,7 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 /* the pages are planned here, so a break rule left in the sheet CSS (".p1 { page-break-after: always }" from the
    older sheet style) must not split a page: in WeasyPrint it would push the rest of the page onto a new sheet. */
 .blk, .blk * { break-before: auto !important; break-after: auto !important; break-inside: auto !important; }
-</style><style>/* kid page number (style B, Tim 6 Dec) */ .pfoot .pn.pnb { position: absolute; right: 0; bottom: -6mm; display: block; width: 11.5mm; height: 11.5mm; margin: 0; padding: 0; border-radius: 50%; background: #2b6cb0; color: #fff; font: 700 7.5mm/11.5mm Lexend, Arial, sans-serif; text-align: center; white-space: nowrap; letter-spacing: -0.02em; -webkit-print-color-adjust: exact; print-color-adjust: exact; }</style><style>@media screen { body { background: #888; } .page { background: #fff; margin: 6mm auto; position: relative; width: 210mm; height: 296.5mm; box-shadow: 0 1px 6px rgba(0,0,0,.4); } }</style><style>/* page number at the top right (S10, Tim 9 Dec) */ .phead .hdr { position: relative; } .phead .hdr > .pn { position: absolute; right: 0; bottom: 0; margin: 0; border: 0; white-space: nowrap; font: 7.5pt Andika, sans-serif; color: #777; } .phead .hdr > .hdate { margin-right: calc(14mm + 22px); } .phead .hdr > .hdate.hkid { margin-right: calc(11.5mm + 22px); } .pfoot .pnslot { visibility: hidden; } .phead .hdr > .pn.pnb { position: absolute; right: 0; bottom: -3px; display: block; width: 11.5mm; height: 11.5mm; margin: 0; padding: 0; border: 0; border-radius: 50%; background: #2b6cb0; color: #fff; font: 700 7.5mm/11.5mm Lexend, Arial, sans-serif; text-align: center; white-space: nowrap; letter-spacing: -0.02em; -webkit-print-color-adjust: exact; print-color-adjust: exact; }</style><style id="center-short">
+</style><style>/* kid page number (style B, Tim 6 Dec) */ .pfoot .pn.pnb, .phead .hdr > .pn.pnb { position: absolute; right: 0; bottom: -6mm; display: block; width: 11.5mm; height: 11.5mm; margin: 0; padding: 0; border: 0; border-radius: 50%; background: #2b6cb0; color: #fff; font: 700 7.5mm/11.5mm Lexend, Arial, sans-serif; text-align: center; white-space: nowrap; letter-spacing: -0.02em; -webkit-print-color-adjust: exact; print-color-adjust: exact; } /* S10, Tim 9 Dec: at the top right, its bottom on the Name / Date line */ .phead .hdr > .pn.pnb { bottom: -3px; }</style><style>@media screen { body { background: #888; } .page { background: #fff; margin: 6mm auto; position: relative; width: 210mm; height: 296.5mm; box-shadow: 0 1px 6px rgba(0,0,0,.4); } }</style><style id="center-short">
 /* center_short.py: short problems sit in the middle of their box */
 .row:not(.warmrow):not(.checkrow) > .cell:has(> .gapfill:last-child):not(:has(> .vis, > .drawbox, > .pw, > .gwrap, > .gridpad, > .wline, > .cgrid, > .mgrid, > svg, > .qh + .gapfill)) > .qh { order: -2; }
 .row:not(.warmrow):not(.checkrow) > .cell:has(> .gapfill:last-child):not(:has(> .vis, > .drawbox, > .pw, > .gwrap, > .gridpad, > .wline, > .cgrid, > .mgrid, > svg, > .qh + .gapfill))::before { content: ''; order: -1; flex: 1 1 0; min-height: 0; }

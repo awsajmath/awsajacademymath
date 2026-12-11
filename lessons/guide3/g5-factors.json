@@ -120,24 +120,42 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What are the factors of 12?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 2 and 8 · 2: 2 × 6, 3 × 4. Factors: 1, 2, 3, 4, 6, 12. · 3: 5, 15, 3, 30, 2 · 4: 1 × 40, 2 × 20, 4 × 10, 5 × 8. Factors: 1, 2, 4, 5, 8, 10, 20, 40. · 5: They are multiples of 10, not factors. The factors of 10 are 1, 2, 5 and 10.",
-    "mistake": "Lists 1, 2, 6, 12 for item 2: misses the pair 3 × 4."
+    "right": "2 and 8",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Are 20, 30 and 40 factors of 10?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 2 and 8 · 2: 2 × 6, 3 × 4. Factors: 1, 2, 3, 4, 6, 12. · 3: 5, 15, 3, 30, 2 · 4: 1 × 40, 2 × 20, 4 × 10, 5 × 8. Factors: 1, 2, 4, 5, 8, 10, 20, 40. · 5: They are multiples of 10, not factors. The factors of 10 are 1, 2, 5 and 10.",
-    "mistake": "Mixing up factors and multiples."
+    "right": "1 × 40, 2 × 20, 4 × 10, 5 × 8",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "They are multiples of 10, not factors",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Are 20, 30 and 40 factors of 10?",
+   "look_for": {
+    "right": "1: 2 and 8 · 2: 1 × 40, 2 × 20, 4 × 10, 5 × 8 · 3: They are multiples of 10, not factors",
+    "mistake": "Mixing up factors and multiples."
+   }
+  },
+  {
+   "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What are the factors of 32?",
    "look_for": {
@@ -146,7 +164,43 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "Yes. 4 is a factor of 12 because 4 × 3 = 12.",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "No. Factors are whole numbers. The factors of 15 are 1, 3, 5 and 15.",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "2 × 6, 3 × 4",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "5, 15, 3, 30, 2",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 23,
    "say": "Try to find a pair of numbers that makes 11.",
    "ask": "Is Amir right?",
    "look_for": {
@@ -155,7 +209,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 24,
    "say": "List the factors in pairs.",
    "ask": "Which number has more factors?",
    "look_for": {
@@ -164,7 +218,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 25,
    "say": "A number with only 2 factors is prime.",
    "ask": "What is Eva's number?",
    "look_for": {

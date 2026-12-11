@@ -30,14 +30,81 @@
 .ll-grid .wh.now{background:var(--yellow);color:#1A1614}
 .ll-grid .wh.t2{font-size:0}
 .ll-grid .lab{grid-column:1;font-size:13px;font-weight:700;color:var(--ink-3)}
-.ll-tick{height:8px;border-radius:3px;background:var(--line-2)}
-.ll-tick.u{background:var(--u-tick,#9FCFCB)}
+/* the at-a-glance strips are interactive (Tim, 5 Dec, SPED_ELL_DECISIONS "Interactive at-a-glance strips"): every square,
+   unit bar, other lesson box and assessment marker is a button, 50 px tall (45 px at the site's 0.9 zoom, >= 44), that opens its pop-up on a tap or click (never on
+   hover). The square you opened stays marked (taller, outlined) while its pop-up is open. */
+.ll-tick{position:relative;display:block;width:100%;height:50px;padding:0;margin:0;border:0;border-radius:6px;background:none;cursor:pointer;font:inherit;min-width:0}
+.ll-tick::before{content:"";position:absolute;left:0;right:0;top:50%;height:12px;margin-top:-6px;border-radius:3px;background:var(--line-2)}
+.ll-tick.u::before{background:var(--u-tick,#9FCFCB)}
+.ll-tick[aria-expanded="true"]::before{height:32px;margin-top:-16px;background:var(--u,var(--ink-3));box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--ink)}
+.ll-grid button:focus-visible,.pwg button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+button.ll-bar{border:0;font-family:inherit;text-align:left;cursor:pointer;min-height:50px;margin:0}
+.ll-bar[aria-expanded="true"]{box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--ink)}
 .ll-bar{background:var(--u,#0F7C7A);color:#fff;border-radius:10px;padding:6px 10px;font-size:17px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;align-self:stretch;display:flex;align-items:center}
 .ll-bar small{font-weight:500;font-size:14px;opacity:.9;margin-left:6px}
-.ll-dot{display:block;justify-self:center;font-size:12.5px;font-weight:700;border:1px dashed var(--ink-3);border-radius:999px;padding:1px 8px;color:var(--ink-2);background:var(--bg);white-space:nowrap}
-.ll-dot.sq{width:100%;height:14px;padding:0;border-radius:4px;font-size:0}
+.ll-dot{display:flex;align-items:center;justify-content:center;justify-self:center;min-height:50px;min-width:0;padding:0;margin:0;border:0;background:none;font:inherit;cursor:pointer}
+.ll-dot>span{display:block;font-size:12.5px;font-weight:700;border:1px dashed var(--ink-3);border-radius:999px;padding:1px 8px;color:var(--ink-2);background:var(--bg);white-space:nowrap}
+.ll-dot.sq{width:100%;justify-self:stretch}
+.ll-dot.sq>span{width:100%;height:14px;padding:0;border-radius:4px;font-size:0}
+.ll-dot[aria-expanded="true"]>span{border:2px solid var(--ink)}
+/* the assessments on the strip, in place: Strand and Pre at a unit's (or grade rung's) start, Post at its end, CCSS at the end of
+   the domain. The word on each marker says which (never color alone); the colors are the assessment cards' (violet, the unit's
+   color, red). Dark text on the light tints, light text on the dark tints (>= 4.5:1). */
+.ll-asr{display:flex;flex-wrap:wrap;gap:4px;align-items:center;min-width:0}
+.ll-asr .e{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.ll-asr .s{display:flex;gap:4px;flex-wrap:wrap}
+.ll-am{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:50px;min-width:44px;padding:0 9px;margin:0;border-radius:10px;border:2px solid var(--as-t,#0F7C7A);background:var(--as-t-bg,#E6F4F3);color:var(--as-ink,#1A1614);font:inherit;font-size:14px;font-weight:800;line-height:1.1;cursor:pointer;white-space:nowrap}
+.ll-am .sh{display:none}
+.ll-am.k-strand{border-color:var(--as-v,#6B4FBB);background:var(--as-v-bg,#F1EDFB)}
+.ll-am.k-pre{border-color:var(--u,var(--as-t,#0F7C7A));background:var(--u-bg,var(--as-t-bg,#E6F4F3))}
+.ll-am.k-post{border-color:var(--as-r,#B3261E);background:var(--as-r-bg,#FCEAE8)}
+.ll-am.k-post::before{content:"";width:9px;height:9px;background:currentColor;flex:none}
+.ll-am.k-ccss{border-color:var(--as-r,#B3261E);background:var(--as-r,#B3261E);color:#fff}
+.ll-am[aria-expanded="true"]{box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--ink)}
+/* the pop-up (the Intervention pop-up's frame, lessons/intervention/ladder.css .pwl-pop): one at a time, anchored to what was tapped */
+.pwl-pop.gl-pop{border-top-color:var(--u,#0F7C7A);z-index:9000}
+.pwl-pop.gl-pop.gl-k-strand{border-top-color:var(--as-v,#6B4FBB)}
+.pwl-pop.gl-pop.gl-k-post,.pwl-pop.gl-pop.gl-k-ccss{border-top-color:var(--as-r,#B3261E)}
+.gl-pop .gl-when{margin:8px 0 0;font-size:15px;font-weight:700;color:var(--ink-2,#4F473F)}
+.gl-pop .gl-note{margin:6px 0 0;font-size:14px;color:var(--ink-2,#4F473F)}
+.gl-pop .gl-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.gl-pop .gl-btns .ll-b,.gl-pop .ll-lb .ll-b{min-height:50px;padding:0 12px;font-size:15.5px}
+.gl-pop h3{margin:14px 0 6px;font:800 12px/1.3 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2,#4F473F)}
+.gl-pop .gl-ls{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.gl-pop .gl-ls li{display:flex;align-items:center;gap:6px}
+.gl-pop .gl-lt{flex:1;min-width:0;min-height:50px;text-align:left;border:1px solid var(--line,#E0D8CC);border-left:5px solid var(--u,#0F7C7A);border-radius:10px;background:var(--paper,#fff);color:var(--ink,#1A1614);font:inherit;font-size:14.5px;padding:4px 10px;cursor:pointer}
+.gl-pop .gl-lt.o{border-left-style:dashed;border-left-color:var(--ink-3,#6F6556)}
+.gl-pop .gl-lt small{display:block;font-size:12.5px;font-weight:700;color:var(--ink-2,#4F473F)}
+.gl-pop .gl-ls .ll-b{min-height:50px;padding:0 10px;font-size:14.5px}
+.gl-pop .as-strip{grid-template-columns:1fr;margin:8px 0 0}
+.gl-pop .gl-nav{display:flex;gap:8px;justify-content:space-between;margin-top:12px;padding-top:10px;border-top:1px solid var(--line,#E0D8CC)}
+.gl-pop .gl-nav button,.gl-pop .gl-go{min-height:50px;padding:0 14px;border-radius:10px;border:1px solid var(--line-2,#D6CDBD);background:var(--paper,#fff);color:var(--ink,#1A1614);font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.gl-pop .gl-nav button:disabled{opacity:.45;cursor:default}
+.gl-pop .gl-go{margin-top:10px}
+.gl-pop .ll-ls{min-height:0}
+/* the Intervention strip (lessons/intervention/pathway.js): the strand assessment, then one line per grade rung: its grade,
+   Pre, one numbered square per lesson in chain order, Post. Critical: filled; Connection: dashed; the rest: outlined. */
+.pwg{display:grid;gap:6px}
+.pwg-row{display:flex;align-items:flex-start;gap:6px;min-width:0}
+.pwg-start{align-items:center;flex-wrap:wrap}
+.pwg-start small{font-size:14px;color:var(--ink-2)}
+.pwg-lab{width:92px;flex:none;font-size:13px;font-weight:700;color:var(--ink-3)}
+.pwg-rung{flex:none;width:92px;min-height:50px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:2px 8px;margin:0;border-radius:10px;border:2px solid var(--u);background:var(--u-bg);color:var(--u-ink);font:inherit;cursor:pointer;text-align:left;line-height:1.1}
+.pwg-rung b{font-size:16px}.pwg-rung small{font-size:12px;font-weight:700}
+.pwg-rung[aria-expanded="true"]{box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--ink)}
+.pwg-ls{flex:1;min-width:0;display:flex;flex-wrap:wrap;gap:4px}
+.pwg-sq{width:34px;min-height:50px;padding:0;margin:0;border-radius:7px;border:2px solid var(--u);background:var(--paper);color:var(--ink);font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.pwg-sq.c{background:var(--u);color:#1A1614}
+.pwg-sq.x{border-style:dashed;background:var(--u-bg)}
+.pwg-sq.nb{border-color:var(--line-2);color:var(--ink-2);border-style:dotted}
+.pwg-sq[aria-expanded="true"]{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--ink)}
+.pwg-none{align-self:center;font-size:14px;color:var(--ink-2)}
+.pwl[data-view="crit"] .pwg-full,.pwl[data-view="full"] .pwg-crit{display:none}
+.pwl-map{margin:0 0 14px}
+.pwl-map .ll-key i.ll-sw{width:18px;height:18px}
 .ll-key{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;color:var(--ink-2);margin-top:10px}
 .ll-key span{display:inline-flex;align-items:center;gap:6px}
+.ll-key .ll-kp{margin:0;min-width:0}
 .ll-sw{width:22px;height:14px;border-radius:4px;display:inline-block;flex:none}
 .ll-tl{display:grid}
 .ll-wk{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px}
@@ -106,7 +173,9 @@
   .ll-grid .lab{display:none}
   .ll-grid .wh{font-size:11px}
   .ll-grid .wh.t1{font-size:0}
-  .ll-dot{width:100%;height:14px;padding:0;border-radius:4px;font-size:0}
+  .ll-dot{width:100%;justify-self:stretch}.ll-dot>span{width:100%;height:14px;padding:0;border-radius:4px;font-size:0}
+  .pwg-rung,.pwg-lab{width:64px}.pwg-sq{width:30px}
+  .ll-grid .ll-am{min-width:0;padding:0 5px;font-size:12.5px}.ll-grid .ll-am .lg{display:none}.ll-grid .ll-am .sh{display:inline}.ll-am.k-post::before{display:none}.ll-asr,.ll-asr .s,.ll-asr .e{gap:2px}
   .ll-bar{font-size:14px;padding:5px 6px;white-space:normal;display:block;line-height:1.15}
   .ll-bar small{display:block;margin:0;font-size:12px}
   .ll-wk{grid-template-columns:1fr;gap:4px}
@@ -140,3 +209,10 @@
 .ws-big{position:fixed;z-index:9700;padding:6px;pointer-events:none;overflow-y:auto;overscroll-behavior:contain;box-sizing:border-box;background:var(--paper,#fff);border:1px solid var(--line,#E5DED1);border-radius:10px;box-shadow:0 14px 40px rgba(26,22,20,.18);font-family:inherit}
 .ws-big img{display:block;width:100%;height:auto;border-radius:4px}
 .ws-bad{padding:30px 12px;font-size:11px;color:var(--ink-2,#3B322A);text-align:center;line-height:1.4}
+/* a unit's pre-assessment buttons in a pop-up take the unit's color, as on its unit card */
+.gl-pop[class*="ll-c"]{--as-t:var(--u)}
+.gl-pop[class*="ll-c"] .as-unit .as-when{color:var(--u-ink)}
+.gl-pop[class*="ll-c"] .as-unit .as-b.as-key,.gl-pop[class*="ll-c"] .as-unit .as-b.as-sl{color:var(--u-ink) !important}
+/* the pop-up's own targets: 50 px (45 px at the site's 0.9 zoom) */
+.gl-pop .pwl-x{width:50px;height:50px}
+.gl-pop .as-b{min-height:50px}

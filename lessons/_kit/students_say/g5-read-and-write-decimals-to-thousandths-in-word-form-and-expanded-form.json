@@ -19,14 +19,14 @@
   "8ed7d4df05": "1 place after the point / is *tenths*. | 0.7 is / [7 tenths].",
   "9d7382aee1": "3 places after the point / is *thousandths*. | 0.637 is / [637 thousandths].",
   "fc13387f99": "Each digit times / its *place value*. / The last place is thousandths. | The digits are [2], [1], [5]. / In words: / [six and two hundred fifteen thousandths].",
-  "515ee5b0cc": "Each digit times / its *place value*. / 0 tenths adds nothing. | 5 × 1 / + [9] × 1 hundredth / + [3] × 1 thousandth.",
   "6740269015": "The digit's *place* / gives its value. | 0.25 = [0.2] + [0.05].",
-  "81c0d4e6ab": "Each digit times / its *place value*. / The last place is thousandths. | [4] × 1 tenth, / [6] × 1 hundredth, / [2] × 1 thousandth.",
   "67f175e877": "*Hundredths* is / the 2nd place. / 0 holds the tenths. | Ali is [wrong]. / Five and six hundredths / is [5.06].",
   "76273708a8": "Each digit times / its *place value*. | [3] × 1 tenth, / [7] × 1 hundredth, / [5] × 1 thousandth.",
   "0834310bd1": "0 holds the tenths. / The last place / is *hundredths*. | 4.09 is / [four and nine hundredths].",
   "7dcc5d7660": "*And* means / the decimal point. / Thousandths is 3 places. | Nine and forty-two thousandths / is [9.042].",
   "4014eb6730": "0 hundredths / is worth *0*. | 8.502 = 8 + [0.5] / + [0.002].",
-  "4bfe8f6a27": "Each value goes / in its *place*. | 3 + 0.4 + 0.06 / = [3.46]."
+  "4bfe8f6a27": "Each value goes / in its *place*. | 3 + 0.4 + 0.06 / = [3.46].",
+  "e8568bd1b2": "Each digit times / its *place value*. / 0 tenths adds nothing. | 5 × 1 / + [9] × 1 hundredth / + [3] × 1 thousandth.",
+  "2d125c71b9": "Each digit times / its *place value*. / The last place is thousandths. | [4] × 1 tenth, / [6] × 1 hundredth, / [2] × 1 thousandth."
  }
 }

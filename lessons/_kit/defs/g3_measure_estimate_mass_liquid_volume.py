@@ -29,7 +29,7 @@ L = dict(
     ],
     warm_domains=["Add and subtract", "Area", "Perimeter", "Multiplication"],
     prereq=[
-        dict(q=f'Count in 100s.<p class="big">100, 200,</p><p class="big">{SBOX}</p>', a="300", slide="Count in 100s: 100, 200, ___"),
+        dict(q=f'Count in 100s.<p class="big">100, 200, {SBOX}</p>', a="300", slide="Count in 100s: 100, 200, ___"),
         dict(q=f'Find 50 more than 100.<p class="big">{SBOX}</p>', a="150", slide="Find 50 more than 100."),
         dict(q=f'Circle the heavier one.{row(lab(icon("apple", 70), "A"), lab(icon("melon", 70), "B"), gap=20)}{choices(["A", "B"])}', a="B (the melon)",
              slide="Which is heavier: A, the apple, or B, the melon?"),

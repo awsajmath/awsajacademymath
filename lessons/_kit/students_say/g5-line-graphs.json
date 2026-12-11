@@ -17,13 +17,13 @@
   "f6ba196b63": "Each row is / *one point*: day and km. / I join them in order. | (1, [8]), (2, [6]), (3, [7]), / (4, [9]), (5, [5]).",
   "01ccc0c842": "One square is *4 km*. / I go up from 1 hour. | After 1 hour, / the distance is [4] km.",
   "263fe7665d": "I go up / from *5 weeks*, / then across. | After 5 weeks, / the plant is [14] cm.",
-  "970f244b42": "The *key* tells me / which line. / Red is Doha. | In April, / Doha is [27]°C.",
   "9fb22a567a": "*Growth* is / the difference. / Week 4 take away week 1. | 9 − 4 = [5]. / It grew [5] cm.",
   "2c31d73461": "A *flat line* / means no change. | From 2 to 3 minutes / no water is lost. / I circle [b].",
   "c8183e93a8": "Each time and temp / is *one point*. / I join them in order. | [20], [24], [30], / [32], [28].",
   "13321bbab1": "One square is *4 km*. / I go up from 5 hours. | After 5 hours, / the distance is [16] km.",
-  "f22cacd01b": "I read *backwards*. / Find 11, across to blue, / then down. | London is 11°C / in [April]. / I circle [b].",
   "7add8d71bd": "One square is *4 km*, / not 1 km. | After 4 hours / it is [12] km.",
-  "a78c0042bd": "*How much colder* / means the difference. | Doha 22, London 8. / 22 − 8 = [14]. / London is [14]°C colder."
+  "d79cedd9de": "The *key* tells me / which line. / Red is Doha. | In April, / Doha is [30]°C.",
+  "f16b5c0721": "I read *backwards*. / Find 15, across to blue, / then down. | London is 15°C / in [April]. / I circle [b].",
+  "102599ee2f": "*How much colder* / means the difference. | Doha 25, London 10. / 25 − 10 = [15]. / London is [15]°C colder."
  }
 }

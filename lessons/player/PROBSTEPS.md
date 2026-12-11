@@ -29,7 +29,7 @@ Chosen from the problem's words, its answer and its steps' equations:
   (flats, rods, cubes) under one number below 1,000;
 - **equal groups** circled one by one with the count under each (times and divide facts up to 60);
 - **x 10 / 100 / 1,000**: the digits move left, the new 0 in red;
-- **bar model** (fractions, a fraction of an amount); **rounding** line (the two tens, halfway, the arrow);
+- **bar model** (fractions, a fraction of an amount); **rounding** (M14, mockup D, full screen: the number big with its place circled and the decider underlined, the rhyme "5 or more? Raise the score! 4 or less? Let it rest.", the Rounding mountain, You decide: Rest or Up, the place value chart where it rolls up or rests and every digit after it turns to 0, and the number line as the second check; 5 steps a number, 3 for each next number);
 - **counters** in rows of 10; **clock** (hour hand, then minute hand); **coins** lit one by one with the running total
   hopping along a number line (mockup C);
 - otherwise the problem's **numbers as boxes**, the ones the step uses lit, the answer box filled at the end.

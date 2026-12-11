@@ -16,6 +16,10 @@ DB = '<div class="drawbox"></div>'
 GP = '<div class="gridpad" style="--gc:9;--gr:6;--grs:6;--sqx:8mm"></div>'
 
 
+# picture fixes (G5): the "draw on the squares" problems show the squared paper on the slide and the sheet (the slide
+# was empty white), and the "draw a 7 cm line" problem shows the ruler.
+
+
 def sketch(A, B, base, fs=46):
     return tri(A, B, labels=(f"{A}°", f"{B}°", ""), sides={0: f"{base} cm"}, fs=fs)
 
@@ -47,7 +51,7 @@ L = dict(
         stem="First I draw the ___ cm side. Then I mark ___° at this end and ___° at the other end.",
     ),
     ido=[
-        dict(prompt="Draw a rectangle 6 squares long and 4 squares wide.", svg=None, work=True, multistep=True, a="A 6 by 4 rectangle on the squares; all corners are right angles.",
+        dict(prompt="Draw a rectangle 6 squares long and 4 squares wide.", svg=sqgrid(12, 8), work="", a="A 6 by 4 rectangle on the squares; all corners are right angles.",
              notes="Squared paper gives right angles for free. Count 6 squares along, 4 squares up, then join the corners."),
         dict(wide=True, prompt="Draw this triangle accurately. The base is 8 cm.", svg=sketch(30, 80, 8), work=DB, a="Base 8 cm; 30° at one end, 80° at the other.",
              notes="Ruler: 0 at the start, draw 8 cm. Protractor center on the left end, 0 on the line, mark 30°. Then the right end: mark 80°. Join to meet."),
@@ -55,7 +59,7 @@ L = dict(
              notes="The angles in a triangle sum to 180°, so the top angle should be 70°. If you measure about 70°, your drawing is accurate."),
     ],
     wedo=[
-        dict(prompt="Draw a right-angled triangle. The 2 short sides are 5 squares and 3 squares.", svg=None, work=True, multistep=True, a="A right triangle with sides 5 and 3 squares at the right angle."),
+        dict(prompt="Draw a right-angled triangle. The 2 short sides are 5 squares and 3 squares.", svg=sqgrid(12, 8), work="", a="A right triangle with sides 5 and 3 squares at the right angle."),
         dict(prompt="You draw this triangle. What do you draw first? Circle.", svg=sketch(50, 60, 6), work=mc(["the 50° angle", "the 6 cm base", "the 3rd side"]),
              a="b) the 6 cm base"),
         dict(wide=True, prompt="Draw a triangle. The base is 6 cm. The angles at the base are 50° and 60°.", svg=None, work=DB + fr("The 3rd angle is {B}°."), a="70"),
@@ -63,13 +67,13 @@ L = dict(
              a="False. 100 + 90 = 190. The angles in a triangle sum to 180°."),
     ],
     youdo=[
-        dict(stars=1, prompt="Draw a square with sides of 5 squares.", svg=None, work=True, multistep=True, a="A 5 by 5 square on the squares."),
-        dict(stars=1, prompt="Draw a right-angled triangle. The 2 short sides are 4 squares and 6 squares.", svg=None, work=True, multistep=True, a="A right triangle with sides 4 and 6 squares."),
-        dict(stars=1, wide=True, prompt="Draw a line 7 cm long. Draw an angle of 70° at one end.", svg=None, work=DB, a="A 7 cm line with a 70° angle at one end."),
+        dict(stars=1, prompt="Draw a square with sides of 5 squares.", svg=sqgrid(12, 8), work="", a="A 5 by 5 square on the squares."),
+        dict(stars=1, prompt="Draw a right-angled triangle. The 2 short sides are 4 squares and 6 squares.", svg=sqgrid(12, 8), work="", a="A right triangle with sides 4 and 6 squares."),
+        dict(stars=1, wide=True, prompt="Draw a line 7 cm long. Draw an angle of 70° at one end.", svg=ruler_mm(cm=10, ppc=46), work=DB, a="A 7 cm line with a 70° angle at one end."),
         dict(stars=2, wide=True, prompt="Draw a triangle. The base is 7 cm. The angles at the base are 40° and 60°. Measure the 3rd angle.", svg=None,
              work=DB + fr("The 3rd angle is {B}°."), a="80"),
         dict(stars=2, prompt="Which triangle can you draw? Circle.", work=mc(["angles 90° and 95°", "angles 60° and 60°", "angles 120° and 70°"]), a="b) 60° and 60°"),
-        dict(stars=2, prompt="Draw a rectangle. Its area is 12 squares. Its perimeter is 14 squares.", svg=None, work=True, multistep=True,
+        dict(stars=2, prompt="Draw a rectangle. Its area is 12 squares. Its perimeter is 14 squares.", svg=sqgrid(12, 8), work="",
              a="A 4 by 3 rectangle: 4 × 3 = 12 squares, 4 + 3 + 4 + 3 = 14."),
         dict(stars=3, wide=True, prompt="Draw an isosceles triangle. The base is 6 cm. Both base angles are 65°. Find the top angle.", svg=None,
              work=DB + fr("Top angle = {B}°"), multistep=False, a="50 (180 − 65 − 65)"),
