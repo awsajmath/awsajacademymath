@@ -12,6 +12,7 @@ Built:
   hidden ones counted last, the total in the answer box, and a Why that fits the shape ("a triangular prism has
   3 + 3 + 3 = 9 edges (3 on each triangle end and 3 joining them)"). Several boxes in one problem ("faces □ edges □
   vertices □", "A pentagon has □ sides. A triangle has □ sides.") count one after the other.
+- Word help on the last step (Ana, 11 Dec): what the name tells you, kid and ELL friendly ("Pent means five: five sides, five corners.", "Tri means three", "Semi means half", prisms and pyramids described in plain words).
 - probsteps.js: 4 small hooks (load the file, try the shape model first, draw it, use its Why).
 
 Scan (92 lessons that ask about edges, faces, vertices, corners or sides; 400 problems): 84 problems now use the

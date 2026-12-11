@@ -179,6 +179,31 @@
       .filter(x => x[1] >= 0).sort((a, b) => a[1] - b[1]).forEach(x => { if (!w.includes(x[0])) w.push(x[0]); });
     return w;
   }
+  // the name tells you about the shape (Ana, 11 Dec): short, kid and ELL friendly word help on the last step
+  const WORDHELP = {
+    'triangle': 'Tri means three: three sides, three corners.',
+    'quadrilateral': 'Quad means four: four sides.',
+    'square': 'All its sides are the same length and all its corners are square corners.',
+    'rectangle': 'All its corners are square corners.',
+    'rhombus': 'All its sides are the same length.',
+    'pentagon': 'Pent means five: five sides, five corners.',
+    'hexagon': 'Hex means six: six sides, six corners.',
+    'heptagon': 'Hept means seven: seven sides, seven corners.',
+    'octagon': 'Oct means eight, like an octopus with eight arms: eight sides, eight corners.',
+    'circle': 'A circle is round: one curved side, no corners.',
+    'semicircle': 'Semi means half: half a circle.',
+    'cube': 'Every face of a cube is a square, all the same size.',
+    'cuboid': 'A prism has 2 ends that match, joined by flat faces. This one is a box shape: its faces are rectangles.',
+    'triangular prism': 'A prism has 2 ends that match, joined by flat faces. Triangular means its ends are triangles.',
+    'pentagonal prism': 'A prism has 2 ends that match, joined by flat faces. Pentagonal means its ends are pentagons.',
+    'hexagonal prism': 'A prism has 2 ends that match, joined by flat faces. Hexagonal means its ends are hexagons.',
+    'square pyramid': 'A pyramid has a flat base and triangle faces that meet at one point at the top. This base is a square.',
+    'triangular pyramid': 'A pyramid has a flat base and triangle faces that meet at one point at the top. This base is a triangle.',
+    'pentagonal pyramid': 'A pyramid has a flat base and triangle faces that meet at one point at the top. This base is a pentagon.',
+    'cylinder': 'A cylinder has two circle faces joined by a curved surface, like a can.',
+    'cone': 'A cone has one circle face and a curved surface that comes to a point, like an ice cream cone.',
+    'sphere': 'A sphere is round all over, like a ball.'
+  };
   const SING = { edges: 'edge', faces: 'face', vertices: 'vertex', sides: 'side', corners: 'corner' };
   const WHAT = { edges: 'An edge is where 2 faces meet.', faces: 'A face is a flat side of the shape.', vertices: 'A vertex is a corner, where edges meet.',
     sides: 'A side is one line of the shape.', corners: 'A corner is where 2 sides meet.' };
@@ -248,10 +273,12 @@
       const intro = pairs.length > 1 && j > 0 && pairs[j - 1][0] === key ? `Now the ${Wd}. ${wt}` : `${wt} We count each ${one} of the ${nm} once.`;
       script.push({ text: intro, say: `${j && pairs[j - 1][0] === key ? '' : `This is ${a} ${nm}. `}${wt} We count each ${one} once.${anyHidden ? ' Dashed lines are at the back: we count them last.' : ''}`, ask: `Where is one ${one}? Point to it.`, lit: [] });
       views.push({ sg, n: 0 });
-      if (!K) { script.push({ text: `Look for ${one === 'vertex' ? 'vertices' : one + 's'}. There are none: 0.`, say: `We look for ${Wd}. The ${nm} has none. So it has 0 ${Wd}.`, fill: [j], lit: [0] }); views.push({ sg, n: 0, final: true }); continue; }
+      if (!K) { const wh0 = pairs.findIndex(p => p[0] === key) === j ? (WORDHELP[key] || '') : '';
+        script.push({ text: `Look for ${one === 'vertex' ? 'vertices' : one + 's'}. There are none: 0.${wh0 ? ' Word help: ' + wh0 : ''}`, say: `We look for ${Wd}. The ${nm} has none. So it has 0 ${Wd}.`, fill: [j], lit: [0] }); views.push({ sg, n: 0, final: true }); continue; }
       list.forEach((x, i) => { const first = i > 0 && x.hidden && !list[i - 1].hidden, lab = x.label ? ` (${x.label})` : '';
         script.push({ text: first ? `Now the hidden ${Wd} (dashed, at the back): ${i + 1}${lab}.` : `${i + 1}${lab}.`, say: first ? `Now the ${Wd} we cannot see. They are dashed. ${i + 1}.` : `${i + 1}.`, lit: [i + 1] }); views.push({ sg, n: i + 1 }); });
-      script.push({ text: `The ${nm} has ${K} ${K === 1 ? one : Wd}.`, say: `We counted ${K}. The ${nm} has ${K} ${K === 1 ? one : Wd}.`, fill: [j], lit: [K] }); views.push({ sg, n: K, final: true });
+      const wh = pairs.findIndex(p => p[0] === key) === j ? (WORDHELP[key] || '') : '';
+      script.push({ text: `The ${nm} has ${K} ${K === 1 ? one : Wd}.${wh ? ' Word help: ' + wh : ''}`, say: `We counted ${K}. The ${nm} has ${K} ${K === 1 ? one : Wd}.${wh ? ' ' + wh : ''}`, fill: [j], lit: [K] }); views.push({ sg, n: K, final: true });
     }
     const L = segs[segs.length - 1];
     return { kind: 'shape', vis: 'shape', segs, views, script, ans: keys.join(', '), why: 'Why? ' + (segs.length > 1 && segs.every(x => x.nm === segs[0].nm) ? segs.map(x => x.why).filter((w, i, a) => a.indexOf(w) === i).join(' ') : L.why) };
