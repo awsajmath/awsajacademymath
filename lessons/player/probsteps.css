@@ -278,3 +278,7 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 /* round 6: a boxed answer on a wrapped line never touches the box on the line above */
 .ps-note.ps-last .ps-w{line-height:1.6}
 .ps-r-res{display:inline-block;line-height:1.15;white-space:nowrap}
+/* round 6: the problem's own choices, apart, the answer ringed on the last step */
+.ps-chs{display:inline-flex;flex-wrap:wrap;gap:.45em;margin-left:.5em;vertical-align:middle}
+.ps-ch{display:inline-block;padding:.05em .55em;border:2px solid #9AA3AF;border-radius:999px;font-weight:700;line-height:1.3;white-space:nowrap}
+.ps-ch.ps-ch-on{border:.14em solid var(--res);color:var(--res);box-shadow:0 0 0 .12em #fff,0 0 0 .24em var(--res)}

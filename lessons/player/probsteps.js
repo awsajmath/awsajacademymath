@@ -2441,6 +2441,7 @@
     try { const tl = tallyOf(v); if (tl) src.tally = tl; } catch (e) { }
     try { const am = amountOf(v); if (am) src.amount = am; } catch (e) { }
     src.choices = [...el.querySelectorAll('.sch, .spick')].map(e => e.textContent);
+    src.chFrac = !!el.querySelector('.sch .sfrac, .spick .sfrac, .sch svg, .spick svg');
     return src;
   }
 
@@ -2725,12 +2726,15 @@
       else if (so && L) {
         // one clear last sentence (quality check, 11 Dec: "Write 17. So 8 − 1 = 7, 18 − 1 = 17. 7. 17."): a bare "Write 17."
         // gives way to the So sentence, and the key's echo goes when the So sentence holds every number of it
-        const sn = nums(so), has = t => nums(t).every(x => sn.some(y => near(x, y))), bare = /^(write|circle)\s+[\d,.\s]+\.?$/i.test(String(L.text || '').trim()) && has(L.text);
+        const sn = nums(so), has = t => nums(t).every(x => sn.some(y => near(x, y))), bare = /^(write|circle|say)\s+[\d,.\s]+\.?$/i.test(String(L.text || '').trim()) && has(L.text);
         // "Count back 1: 2. So 1 less than 3 is 2." / "46. So 40 + 6 = 46.": the bare answer before the So sentence goes (round 3)
         if (!bare && L.text) { const t0 = L.text; L.text = L.text.replace(/:\s*([\d,.]+(?:\s*[⁄\/]\s*\d+)?)\s*\.?\s*$/, (m, v) => has(v) ? '.' : m).replace(/(^|[.!?]\s+)([\d,.]+)\.\s*$/, (m, pre, v) => has(v) ? pre : m).trim();
           if (!L.text) L.text = ''; else if (L.text !== t0 && !/[.!?]$/.test(L.text)) L.text += '.'; }
         L.text = bare || !L.text ? so : L.text.replace(/\s*$/, '') + ' ' + so; if (L.say) L.say = bare ? so : L.say.replace(/\s*$/, '') + ' ' + so; L.so = so;
         const aT = ansShow(src.answer); if (aT && L.change && L.change.includes(aT) && nums(aT).length && has(aT) && !/\b(true|false|yes|no)\b/i.test(aT)) L.change = L.change.replace(' · ' + aT, '').replace(aT, '').trim(); } } catch (e) { }
+    // a number line run never says "track" or "box" for the line it shows (round 6)
+    try { if (it.data.model && it.data.model.kind === 'parts' && it.data.model.parts.some(p => p && p.vis === 'hops'))
+      src.steps.forEach(x => { ['text', 'say'].forEach(f => { if (x[f]) x[f] = x[f].replace(/\bnumber track\b/gi, 'number line').replace(/\bon the track\b/gi, 'on the number line').replace(/\b(\d+) box(es)?\b/gi, (m, n) => n + (n === '1' ? ' jump' : ' jumps')); }); }); } catch (e) { }
     // an improper fraction or mixed number answer: the last step shows it both ways (15/4 = 3 3/4; Tim, 10 Dec), after the
     // picture and the plan are made (they do not change)
     try { const both = src.example ? '' : bothWays(ansCore(src.answer)), L = src.steps[src.steps.length - 1];
@@ -2867,7 +2871,23 @@
     out.push(stepOf({ text: `${fmt(e.a)} + ${fmt(e.b)} = ${fmt(e.r)}.`, say: `${fmt(e.a)} + ${fmt(e.b)} is ${fmt(e.r)}.` }));
     return out;
   }
-  function goalOf(src) { return goalOf0(src) || (src.example ? 'We look at a worked example.' : 'We find the answer.'); }   // every run has a goal line (Tim, 6 Dec)
+  // a problem's own choices at the end of its line ("5 + 5 + 5 = □ 10 15 555", "Yes No"; round 6): the line without them,
+  // the choices, and which one is the answer
+  function chSplit(src) {
+    const ch = (src.choices || []).map(t => String(t).replace(/\s+/g, ' ').trim()).filter(Boolean); if (ch.length < 2 || ch.length > 6) return null; if (src.chFrac) return null;
+    const p = String(src.prompt || '').replace(/\s+/g, ' ').trim(), tail = ch.join(' '), i = p.lastIndexOf(tail); if (i < 0) return null;
+    const a = String(ansCore(src.answer || '') || (src.keys || [])[0] || '').toLowerCase().replace(/[.“”"']/g, '').trim(), norm = t => t.toLowerCase().replace(/^[a-f]\)\s*/, '').replace(/[.“”"']/g, '').trim();
+    let right = ch.findIndex(t => norm(t) === a); if (right < 0) { const h = ch.map((t, j) => [j, norm(t)]).filter(([, t]) => t && new RegExp('(^|\\s)' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[\\s.,])').test(a)); if (h.length === 1) right = h[0][0]; }
+    return { stem: p.slice(0, i).trim(), after: p.slice(i + tail.length).trim(), ch, right };
+  }
+  const noChoices = (src, cs) => Object.assign({}, src, { prompt: (cs.stem + ' ' + cs.after).trim() });
+  function goalOf(src) { const g = goalOf1(src); if (g !== 'We find the answer.') return g;
+    // round 6: never the empty "We find the answer." when the line has a number sentence or an order to follow
+    const P = clean(src.prompt || ''), e = /(\d[\d,.]*(?:\s*[+−\-×÷x*\/]\s*\d[\d,.]*)+)\s*=\s*(?:□|$)/.exec(P);
+    if (e) return 'We find: ' + e[1].trim() + ' = ?';
+    const m = /(?:^|[.!?]\s+)((?:write|find|work out|count|say|draw|show|make)\b[^.!?□]{3,60})[.!?]/i.exec(P);
+    return m ? 'We ' + lowF(m[1]).trim() + '.' : g; }
+  function goalOf1(src) { const cs = chSplit(src); if (cs) { const g = goalOf0(noChoices(src, cs)); return g ? (/\?$/.test(g) ? g : g.replace(/[.]?$/, '.')) + (cs.right >= 0 ? ' Then we circle it.' : '') : 'We find the answer and circle it.'; } return goalOf0(src) || (src.example ? 'We look at a worked example.' : 'We find the answer.'); }   // every run has a goal line (Tim, 6 Dec)
   function goalOf0(src) {
     if (src.example) return '';
     const P = src.prompt || '', { q, box, imp } = qParts(P);
@@ -2880,6 +2900,14 @@
     return box ? 'We find the missing number' + ((box.match(/□/g) || []).length > 1 ? 's.' : '.') : '';
   }
   function soOf(data) {
+    const cs = chSplit(data.src); if (!cs) return soOf0(data);
+    const so = soOf0(Object.assign({}, data, { src: noChoices(data.src, cs) })), r = cs.right >= 0 ? cs.ch[cs.right] : '';
+    const L = data.src.steps[data.src.steps.length - 1] || {};
+    if (/^(true|false|yes|no)$/i.test(r) && /^So it is (true|false)/.test(so || '')) return so;   // the verdict says it; the ring shows it
+    if (!r || (/\bcircle\b/i.test(L.text || '') && !/^\s*circle\s+[\w,.\s]+$/i.test(L.text || ''))) return so;   // a bare "Circle 15." gives way to the So sentence, which circles
+    return so && !/^So:/.test(so) ? so.replace(/[.]?$/, '.') + ' Circle ' + r + '.' : 'Circle ' + r + '.';   // never "So: is it a leap year? Yes. Circle Yes."
+  }
+  function soOf0(data) {
     const src = data.src; if (src.example) return '';
     const P = src.prompt || '', { q, box, unit, imp, sen } = qParts(P);
     const nb = (data.it.boxes || []).length || 1, vals = []; for (let i = 0; i < nb; i++) vals.push(String(ansVal(data, i) || '').trim());
@@ -3037,7 +3065,12 @@
     const given = nums(data.src.prompt);
     const qline = box.querySelector('.ps-q');
     let bi = 0; const boxes = data.src.example ? [] : (it.boxes || []);
-    qline.innerHTML = `<span class="ps-qt">${stackFr(noteHTML(data.src.prompt.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)).replace(/□/g, () => ansBox(boxes[bi], bi++, data))}</span>`;
+    const cs = data.src.example ? null : chSplit(data.src); st.cs = cs;
+    let qtext = cs ? (cs.stem + ' \u0001 ' + cs.after).trim() : data.src.prompt;   // \u0001: where the choices go
+    // a number sentence with nothing after its = ("10 + 10 + 10 ="; round 6): an answer box there, filled on the last step
+    if (!/□/.test(qtext) && !data.src.example && nums(ansCore(data.src.answer || '')).length === 1 && !/[⁄\/%]/.test(qtext + ' ' + (data.src.answer || '')) && /\d\s*[+−\-×÷*]\s*\d[\d\s+−\-×÷*]*=\s*$/.test(qtext.trim())) qtext = qtext.trim() + ' □';
+    qline.innerHTML = `<span class="ps-qt">${stackFr(noteHTML(qtext.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)).replace(/□/g, () => ansBox(boxes[bi], bi++, data))}</span>`;
+    if (cs) { const qt = qline.querySelector('.ps-qt'); qt.innerHTML = qt.innerHTML.replace('\u0001', `<span class="ps-chs">${cs.ch.map((t, j) => `<span class="ps-ch" data-i="${j}">${esc(t)}</span>`).join('')}</span>`); }
     st.boxes = [...qline.querySelectorAll('.ps-abox')].map(b => ({ el: b, empty: b.innerHTML }));
     // the problem's own picture beside the steps only when the steps draw another model of it (never a thumbnail: a number line,
     // a clock, the plane, a sequence or the picture itself are drawn big in the steps)
@@ -3109,6 +3142,7 @@
       } else if (!want && has) { b.el.innerHTML = b.empty; b.el.classList.remove('ps-filled'); }
       b.el.classList.toggle('ps-fill-now', want && at === k);
     });
+    if (st.cs && st.cs.right >= 0) { (st.box || document).querySelectorAll('.ps-q .ps-ch').forEach(c => c.classList.toggle('ps-ch-on', +c.dataset.i === st.cs.right && k >= M - 1)); }
     // the given numbers the step uses light up in the problem line too
     const s = steps[k] || {}, lit = s.lit ? s.lit : nums(s.text + ' ' + (s.change || ''));
     st.box.querySelectorAll('.ps-q .ps-r-given').forEach(e => { const v = +e.textContent.replace(/,/g, ''); e.classList.toggle('ps-lit', lit.some(x => near(x, v))); });
