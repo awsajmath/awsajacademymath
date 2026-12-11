@@ -34,7 +34,7 @@ const VIEW = () => {
   const html = svg ? svg.outerHTML : '';
   const sc = box.querySelector('.ps-scroll'), big = box.querySelector('.ps-big'), note = big && big.offsetParent ? big : box.querySelector('.ps-note.ps-now');   // the new look (Tim, 11 Dec): the step shows big beside the picture
   const sr = sc.getBoundingClientRect(), nr = note ? note.getBoundingClientRect() : null;
-  return { drawn, html, green: /#2E7D32/i.test(box.querySelector('.ps-parts').innerHTML), note: note ? note.textContent : '',
+  return { drawn, html, green: /#0D47A1/i.test(box.querySelector('.ps-parts').innerHTML), note: note ? note.textContent : '',
     inView: !!nr && nr.top >= sr.top - 2 && nr.bottom <= sr.bottom + 2, tall: sc.scrollHeight > sc.clientHeight + 4, fits: box.classList.contains('ps-new') && sc.scrollHeight <= sc.clientHeight + 4,
     tabs: box.querySelectorAll('.ps-tab').length, tabOn: box.querySelectorAll('.ps-tab.ps-on').length, st: window.AwsajSteps.state() };
 };
@@ -223,7 +223,7 @@ const VIEW = () => {
     if (!svg) return null; const q = c => [...svg.querySelectorAll(c)];
     return { pic: svg.classList.contains('ps-pic'), cnt: q('.ps-cnt').map(e => e.textContent), rings: q('.ps-ring').map(e => e.getAttribute('stroke')),
       chips: !!box.querySelector('.ps-chips, .ps-eq'), st: window.AwsajSteps.state() }; };
-  const RES = '#2E7D32', NOW = '#C98A00';
+  const RES = '#0D47A1', NOW = '#C98A00';
   for (const [slug, q, check] of [
     ['k-add-equal-groups', 'wedo-3', v => [v[0].cnt.join(',') === '1,2,3,4' && v[0].rings.length === 4, v[1].rings.filter(c => c === NOW).length === 1 && v[1].st.pic.acts[1] === 'ring 1']],
     ['k-1-less', 'warm-1', v => [v[1].rings.filter(c => c === NOW).length === 1, v[2].rings.filter(c => c === RES).length === 1 && v[2].st.pic.acts[2] === 'ring 1']],

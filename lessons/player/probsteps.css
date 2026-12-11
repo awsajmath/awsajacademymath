@@ -5,7 +5,7 @@
 @media print{.ps-layer,#pspop{display:none!important}}
 
 /* the steps view */
-.ps-layer{--psu:1;--psf:30px;--now:#C98A00;--nowfill:#FFE08A;--nowtext:#6E4300;--res:#2E7D32;--given:#1565C0;--carry:#D32F2F;--done:#5F6B7A;
+.ps-layer{--psu:1;--psf:30px;--now:#C98A00;--nowfill:#FFE08A;--nowtext:#6E4300;--res:#0D47A1;--given:#1565C0;--carry:#D32F2F;--done:#5F6B7A;
   box-sizing:border-box;display:flex;flex-direction:column;background:#fff;color:#111;font:400 var(--psf)/1.3 Andika,Lexend,sans-serif;text-align:left}
 .ps-layer.ps-inplace{position:absolute;inset:0;z-index:5;border:calc(4px * var(--psu)) solid var(--now);border-radius:12px;box-shadow:0 0 0 calc(3px * var(--psu)) rgba(201,138,0,.25)}
 section.ps-playing>.ps-layer.ps-inplace{top:0;left:0;right:0;bottom:0;border-radius:0}
@@ -104,7 +104,8 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
    it (green); the given number the step uses lights up */
 .ps-q .ps-abox{--js:1.25em;margin:0 .12em;vertical-align:middle}
 .ps-q .ps-abox .kd{visibility:visible;color:var(--res);font-weight:700}
-.ps-q .ps-abox.ps-filled{border-color:var(--res);background:#EAF5EA}
+.ps-q .ps-abox.ps-filled{border-color:var(--res);background:#fff}
+.ps-q .ps-abox.ps-filled .kd{font-weight:800}
 .ps-q .ps-abox.ps-fill-now{box-shadow:0 0 0 .14em var(--nowfill),0 0 0 .22em var(--now)}
 .ps-q .ps-abox>.jd.ps-wide{width:auto;min-width:var(--js);padding:0 .3em;box-sizing:border-box}
 .ps-q .ps-abox>.jd.ps-wide>.kd{position:static;height:var(--js);white-space:nowrap}

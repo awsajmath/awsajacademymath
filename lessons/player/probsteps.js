@@ -34,7 +34,7 @@
   const C = {
     given: '#1565C0',          // the numbers given in the problem (grid blue x): + underline
     now: '#C98A00', nowFill: '#FFE08A', nowText: '#6E4300',   // the step shown now: gold, thick, "now" marker
-    res: '#2E7D32',            // the running result and the answer: green, bold, boxed
+    res: '#0D47A1',            // the running result and the answer: bold blue, boxed, no fill (Tim, 11 Dec: "the answer box no shade but blue bold text")
     carry: '#D32F2F',          // carried / exchanged amounts (grid red y): small circled digit, "exchange" label
     done: '#5F6B7A',           // earlier steps: gray, thinner (text stays AA)
     line: '#222', soft: '#E9EDF3',
@@ -610,7 +610,7 @@
     let s = '';
     p.ch.forEach((t, i) => { const r = Math.floor(i / per), c = i % per, x = c * (cw + gx), y = r * (ch + gy) + 20;
       const isOut = v.out.includes(i), isRight = v.final && i === p.right, isNow = !v.final && i === v.now;
-      const stroke = isRight ? C.res : isNow ? C.now : isOut ? '#B0B7C3' : '#5F6B7A', fill = isRight ? '#E8F5E9' : isNow ? C.nowFill : '#fff';
+      const stroke = isRight ? C.res : isNow ? C.now : isOut ? '#B0B7C3' : '#5F6B7A', fill = isRight ? "#fff" : isNow ? C.nowFill : '#fff';
       s += `<rect x="${x}" y="${y}" width="${cw.toFixed(1)}" height="${ch}" rx="26" fill="${fill}" stroke="${stroke}" stroke-width="${isRight ? 10 : isNow ? 7 : 4}"${isNow || isRight ? ' class="ps-now"' : ''}/>`;
       s += T(x + cw / 2, y + ch / 2 + fs * 0.36, t, ` text-anchor="middle" font-size="${fs}" font-weight="700" fill="${isOut ? '#9AA3AF' : isRight ? C.res : '#222'}"`);
       if (isOut) s += `<path d="M${x + 16},${y + 16} L${(x + cw - 16).toFixed(1)},${y + ch - 16} M${(x + cw - 16).toFixed(1)},${y + 16} L${x + 16},${y + ch - 16}" stroke="${C.carry}" stroke-width="7" stroke-linecap="round" class="ps-out"/>`;
