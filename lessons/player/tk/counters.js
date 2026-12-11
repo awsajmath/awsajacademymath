@@ -39,6 +39,12 @@
   const word = c => c === 2 ? 'yellow' : 'red';
   const DOT = c => `<i class="wy-sh" style="--sw:${c};border-radius:50%"></i>`;
   const def = {
+    // a ÷ problem's counters open Share and group (tool audit merge, Tim 11 Dec): share the total between the plates
+    redirect(c, P) {
+      const ex = P && P.ex; if (!ex || ex.op !== '/' || !Object.keys(c).some(k => k !== 'k' && k !== 'label')) return null;
+      if (!(Number.isInteger(ex.a) && Number.isInteger(ex.b) && ex.a >= 1 && ex.a <= 120 && ex.b >= 1 && ex.b <= 20)) return null;
+      return { k: 'equalgroups', total: ex.a, groups: ex.b, each: '?' };
+    },
     key: 'counters', title: 'Counters', icon: '🔴', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-counters',
     winW: (ctx, AW) => Math.min(AW * 0.55, Math.max(640, geo(ctx.s).W * 0.8 + 60)),
     swatches: [['#e53935', 'Red'], ['#fdd835', 'Yellow']].concat(TK.util.COLORS.filter(c => !/E53935|FDD835/i.test(c[0]))),

@@ -155,13 +155,17 @@
       if (Q > 1) steps.push({ say: share ? `Keep sharing: ${SP('o', 1)} more on each plate.` : `Keep making groups of ${SP('o', D)}.`, run: X => { reset(X); all(X); } });
       if (R) steps.push({ say: share ? `${SP('g', R)} left. ${R} is less than ${D}.<br>We cannot share again.` : `${SP('g', R)} left. ${R} is less than ${D}.<br>Not enough for a group.`, run: X => { reset(X); all(X); } });
       const tail = R ? `<br>${SP('a', R)} left over.` : '', B = TK.EQ.b;
-      const end = TK.EQ.end(share ? `Check: ${D} × ${Q} = ${D * Q}${R ? `, and ${D * Q} + ${R} = ${N0}` : ''}.` : `Check: ${Q} × ${D} = ${Q * D}${R ? `, and ${Q * D} + ${R} = ${N0}` : ''}.`,
+      // Pre-K to grade 1 have not met ÷ yet: the sum is in words ("8 shared by 2")
+      const young = /^(PK|K|G?1)$/.test(String(TK.util.grade() || '').replace(/^GRADE\s*/, '')), dv = young ? (share ? ' shared by ' : ' in groups of ') : ' ÷ ';
+      const youngWhy = `Check: ${Q > 0 && (share ? D : Q) <= 6 ? Array(share ? D : Q).fill(share ? Q : D).join(' + ') : `${share ? D : Q} groups of ${share ? Q : D}`} = ${D * Q}${R ? `, and ${R} more make ${N0}` : ''}.`;
+      const end = TK.EQ.end(young ? youngWhy : share ? `Check: ${D} × ${Q} = ${D * Q}${R ? `, and ${D * Q} + ${R} = ${N0}` : ''}.` : `Check: ${Q} × ${D} = ${Q * D}${R ? `, and ${Q * D} + ${R} = ${N0}` : ''}.`,
         share ? `${N0} shared by ${D} is ${B(Q)} each${R ? `, ${B(R)} left` : ''}.` : `${B(Q)} groups of ${D} in ${N0}${R ? `, ${B(R)} left` : ''}.`,
         share ? 'Fair share, the same everywhere!' : 'Group by group, count them up!');
-      steps.push({ say: share ? `${SP('a', Q)} on each plate.${tail}<br>${N0} ÷ ${D} = ${SP('a', A)}.${end}` : `${SP('a', Q)} groups of ${D}.${tail}<br>${N0} ÷ ${D} = ${SP('a', A)}.${end}`,
+      steps.push({ say: share ? `${SP('a', Q)} on each plate.${tail}<br>${N0}${dv}${D} = ${SP('a', A)}.${end}` : `${SP('a', Q)} groups of ${D}.${tail}<br>${N0}${dv}${D} = ${SP('a', A)}.${end}`,
         run: X => { reset(X); all(X); X.dmHide = !share; X.dmA = true; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); } });
       if (steps.length < 2 || steps.length > 6) return null;
-      return { eq: done2 => `${E.g(N0)}${E.op('/')}${E.g(D)}${eqOp}${E.a(A, done2)}`, steps };
+      const yg = /^(PK|K|G?1)$/.test(String(TK.util.grade() || '').replace(/^GRADE\s*/, ''));
+      return { eq: done2 => `${E.g(N0)}${yg ? `<span class="eq-w">${share ? 'shared by' : 'in groups of'}</span>` : E.op('/')}${E.g(D)}${eqOp}${E.a(A, done2)}`, steps };
     },
     // Show steps: one group (or one sharing round) at a time, lit, with the running total; grouped when there are many;
     // the last step gives the answer

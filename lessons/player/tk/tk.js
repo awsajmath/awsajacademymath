@@ -1428,8 +1428,15 @@
     return null;
   }
   // open (or replace) the tool's window; with no cfg a second press closes it, like every player tool
+  function closeOther(key) { const d = DEFS[key], el = d && document.getElementById(d.winId || ('p-' + d.key)); if (el) closeWin(el, false); return !!el; }
   function openWin(key, cfgRaw) {
     const AP = window.AwsajPlayer, def = DEFS[key]; if (!AP || !AP.panel || !def) return null;
+    // merged tools (tool audit, Tim 11 Dec): a tool can hand a set-up to the tool that now does its job (Share mat and
+    // Counters for a ÷ problem -> Share and group). def.redirect(cfg, problem) -> { k, ...cfg } or null
+    if (def.redirect && !(cfgRaw && cfgRaw._noRedirect)) {
+      let to = null; try { to = def.redirect(norm(cfgRaw), probInfo()); } catch (e) { to = null; }
+      if (to && to.k && to.k !== key && DEFS[to.k]) { const o = closeOther(key); void o; return openWin(to.k, Object.assign({}, to, { _noRedirect: true })); }
+    }
     let cfg = norm(cfgRaw), has = Object.keys(cfg).length > 0, steps = null;
     const offer = real(cfg) ? cfg : null;      // the ★ chip's set-up: "Load this problem" loads it (when the problem data has none)
     const id = def.winId || ('p-' + def.key), old = document.getElementById(id);

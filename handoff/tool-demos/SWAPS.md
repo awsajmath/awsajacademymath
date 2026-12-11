@@ -44,3 +44,13 @@ Verdicts: swap = an existing tool does it today with the set-up in map.json; mod
 | flat | 1 | swap | base10 | Already a working chip (slide hundred flat). |
 
 Totals: swap 16 keys (1573 set-ups), mode 10 (693), new 6 (352).
+
+## Merges (tool audit, Tim 11 Dec): built tools that hand their set-up to the tool that now does the job
+Done in each tool's `def.redirect(cfg, problem)` (tk.js openWin), not in the SWAP map, because the old tools are built.
+
+| From | When | Opens | Set-up |
+|---|---|---|---|
+| sharemat | plain share or group of counters (no pictures, pairs, Fair or start) | equalgroups (Share and group) | share: total, groups, each "?"; group: total, each, groups "?" |
+| counters | the problem is a ÷ sum (a ≤ 120, b ≤ 20) and the chip has a set-up | equalgroups (Share and group) | total a, groups b, each "?" |
+
+Pictures, pairs and Fair keep opening sharemat (also titled Share and group) until the new tool has them.
