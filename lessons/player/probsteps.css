@@ -309,3 +309,6 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 /* many steps (6+): one tidy column of short rows, like a checklist (Tim 11 Dec: the two-column cards wrapped and spilled) */
 .ps-layer.ps-new.ps-all .ps-notes:has(> .ps-note:nth-child(6)){display:flex;flex-direction:column;gap:.18em;align-self:center}
 .ps-layer.ps-new.ps-all .ps-notes:has(> .ps-note:nth-child(6)) > .ps-note{font-size:calc(var(--psf) * .66);padding:.12em .5em;border-width:2px;border-radius:.4em;line-height:1.25}
+/* a number line is long and thin: it gets more of the width so it fills its side (Tim 11 Dec, "yes" to filling the space) */
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow):has(.ps-parts .ps-hops) .ps-scroll{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.ps-layer.ps-new.ps-all:has(.ps-parts .ps-hops) .ps-scroll{grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)}

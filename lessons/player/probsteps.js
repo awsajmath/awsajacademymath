@@ -1959,7 +1959,7 @@
     // the line over a context range (Tim, 6 Dec): 0 to 10, 0 to 20, or the surrounding ten, hundred or thousand, so the
     // numbers sit where they are in the number system; the jumps are drawn to scale inside it
     const R = nlRange(lo0, hi0, p), lo = R.lo, hi = R.hi;
-    const L0 = 50, R0 = 950, X = v => L0 + (v - lo) / (hi - lo) * (R0 - L0), Y = 150;
+    const L0 = 36, R0 = 964, X = v => L0 + (v - lo) / (hi - lo) * (R0 - L0), Y = 150;
     let s = svgOpen(H, 'ps-hops', 'number line');
     s += `<line x1="${L0 - 30}" y1="${Y}" x2="${R0 + 30}" y2="${Y}" stroke="${C.line}" stroke-width="4"/>`;
     const ctx = [];   // the context ticks and their small labels (a problem's own number gets its big label below)
@@ -1979,10 +1979,10 @@
       if (!tiny && same(i) && r1 - r0 >= 2) {
         const drawnNext = st.now.includes(i + 1) || st.done.includes(i + 1);
         if (i === r1 || !drawnNext) shown.add(h.to);
-        const col = isNow ? C.now : color, hh = Math.min(48, Math.abs(x2 - x1) * 0.75), d = x2 > x1 ? 1 : -1, top = Y - 4 - hh;
+        const col = isNow ? C.now : color, hh = Math.min(64, Math.abs(x2 - x1) * 0.9), d = x2 > x1 ? 1 : -1, top = Y - 4 - hh;
         s += `<path class="ps-hop${isNow ? ' ps-now' : ''}" d="M${x1 + d * 3} ${Y - 4} C${x1 + d * 6} ${top} ${x2 - d * 6} ${top} ${x2 - d * 1} ${Y - 7}" fill="none" stroke="${col}" stroke-width="${isNow ? 4.5 : 4}" stroke-linecap="round"/>`
           + `<path d="M${x2 - d * 10} ${Y - 17} L${x2 - d * 1} ${Y - 6} L${x2 + d * 3} ${Y - 19}" fill="none" stroke="${col}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`
-          + T(mx, top - 4, String(i - r0 + 1), ` text-anchor="middle" font-size="26" fill="${col}" font-weight="700" class="ps-cnt"`);
+          + T(mx, top - 6, String(i - r0 + 1), ` text-anchor="middle" font-size="34" fill="${col}" font-weight="700" class="ps-cnt"`);
         return; }
       if (!tiny || runEnd) shown.add(h.to);
       const col = isNow ? C.now : color, sw = isNow ? 6 : 5;
@@ -2012,14 +2012,14 @@
       let role = p.groups ? (v === p.start && st.showStart && st.startRole && st.startRole !== 'given' ? st.startRole : 'done') : v === p.start && st.showStart ? (st.startRole || 'given') : GIVEN.some(g => near(g, v)) && (p.blank === 'b' || !near(v, p.ans)) ? 'given' : 'done';
       if (st.lit.some(y => near(y, v))) role = role === 'given' ? 'givennow' : 'now';
       if (st.final && (p.blank === 'a' ? !hopIsAns(p) && near(v, p.ans) : !p.blank && near(v, lastTo))) role = 'res';
-      const px = (R0 - L0) / ((hi - lo) / R.tick), fs = px < 50 ? 26 : px < 80 ? 32 : 38, hw = (fmt(v).length * fs * 0.6 + (/^given/.test(role) ? 0 : 21)) / 2 + 4;   // tight ticks (0 to 20): a little smaller
+      const px = (R0 - L0) / ((hi - lo) / R.tick), fs = countRun ? 36 : px < 50 ? 26 : px < 80 ? 32 : 38, hw = (fmt(v).length * fs * 0.6 + (/^given/.test(role) ? 0 : 21)) / 2 + 4;   // tight ticks (0 to 20): a little smaller
       let row = 0; while (placed.some(([px, pw, r]) => r === row && Math.abs(px - x) < pw + hw)) row++;
       placed.push([x, hw, row]); const dy = row * 44 + base;
       s += `<line x1="${x}" y1="${Y - 14}" x2="${x}" y2="${Y + 14}" stroke="${C.line}" stroke-width="4"/>`;
-      s += tag(x, Y + (countRun && !dy ? 45 : 52) + dy, fmt(v), role, fs);
+      s += tag(x, Y + (countRun && !dy ? 45 : 52) + dy, fmt(v), role, countRun && role === 'res' ? 30 : fs);
     });
     // the context labels, small and grey, where no big label sits
-    const cfs = (R0 - L0) / ((hi - lo) / R.lab) >= 80 ? 32 : 24;
+    const cfs = (R0 - L0) / ((hi - lo) / R.lab) >= 80 ? 32 : countRun ? 32 : 24;   // a count run: big tick numbers, the picture fills its side (Tim 11 Dec)
     ctx.forEach(v => { const x = X(v), w = fmt(v).length * cfs * 0.55 / 2 + 2; if (dense ? placed.some(([px]) => Math.abs(px - x) < 1) : placed.some(([px, pw, r]) => r === 0 && Math.abs(px - x) < pw + w)) return;
       s += T(x, Y + 44, fmt(v), ` text-anchor="middle" font-size="${cfs}" fill="${C.done}" class="ps-ctxl"`); });
     // labels moved a row lower: the drawing grows to hold them
