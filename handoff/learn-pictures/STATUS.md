@@ -26,6 +26,5 @@ picture alone, most Learn slides miss the rule before and after. main's growLear
 the key words (down to about 0.5x on 40 of 186 slides). With the 0.75x words floor, a Learn slide with 3 key words,
 Arabic lines, a rule and a "Say it" line has no room for an 85% picture.
 
-## Question for Tim
-Keep the words floor (this branch: words readable, pictures a little smaller), or let Learn key words go under 0.75x
-so the picture can be bigger (main today)?
+## Decided
+Keep the 0.75x words floor for Learn key words (Ana, 11 Dec): words readable, pictures a little smaller than main's.
