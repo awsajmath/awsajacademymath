@@ -115,6 +115,16 @@
   }
 
   // the answer itself, without its working: "277 · 277 − 40 = 237 dirhams (...)" -> "237 dirhams"
+  // the answer written beside the last step: the whole key without its notes in brackets ("True. True (6 > 5). False (B is
+  // 5)." gives "True. True. False."; "2; 28 cm"; a pair "(2, 8)" stays), or each part's result ("40 + 20 = 60 · 60 − 30 = 30" gives "60 · 30"),
+  // as long as it is short; else its core (S17 fix 4)
+  function ansShow(a) {
+    const core = ansCore(a), whole = clean(a).replace(/^answer:\s*/i, '').replace(/\s*\((?!\s*-?[\d.]+\s*,\s*-?[\d.]+\s*\))[^)]*\)/g, '').replace(/\s+([.;])/g, '$1').replace(/\s+,(?!\s*\d)/g, ',').replace(/\s+/g, ' ').trim();
+    if (!/[·=<>]/.test(whole) && whole.length <= 40 && whole.length > core.length) return whole;
+    const parts = ansNums(whole).replace(/\s+/g, ' ').trim();
+    if (/·/.test(whole) && parts.length <= 60 && nums(parts).length > nums(core).length) return parts;
+    return core;
+  }
   function ansCore(a) {
     let t = clean(a).replace(/^answer:\s*/i, '').split(/\s*[(;]/)[0].trim();
     const seg = t.split(/\s*·\s*/); t = seg[seg.length - 1];
@@ -1999,9 +2009,12 @@
       if (S.reading[q]) return split(S.reading[q] === 'new' ? NEW : OLD);
       const all = split(NEW);
       const why = all && card ? guideMisfit(all, card) : '';
-      if (all && why !== 'numbers') { if (card) { S.guideNew.push(q); S.reading[q] = 'new'; if (why) S.unfitWhy[q] = why; } return all; }
+      if (all && !why) { if (card) { S.guideNew.push(q); S.reading[q] = 'new'; } return all; }
       if (all) { S.unfit.push(q); S.unfitWhy[q] = why; }
       const old = split(OLD);
+      // the new reading misses part of the answer or its picture, but the older one names numbers not on the card (it
+      // would hide the Steps): the new one (its answer is written beside its last step; a picture that does not fit goes)
+      if (all && why !== 'numbers' && card && (!old || guideMisfit(old, card) === 'numbers')) { S.guideNew.push(q); S.reading[q] = 'new'; return all; }
       if (card) { S.reading[q] = 'old'; if (old && guideMisfit(old, card) === 'numbers') S.dropped.push(q); }
       return old;
     }
@@ -2040,12 +2053,18 @@
     // and a last step "Count the zeros." does not)
     const boxN = nums(last + ' ' + keys.join(' '));
     if (!picOnly && keys.length && !nums(ansNums(ans)).every(n => boxN.some(x => near(x, n)))) return 'answer';
-    const pic = !!(card.el && [...card.el.querySelectorAll('.wvis, .pvis, .cvis, .evis, .vis, svg, img')].some(e => !e.closest('.pm, button, .ps-layer, .badge, .wtag, .answer')));   // its own picture (not a menu icon)
+    // its own picture (not a menu icon, not an svg that only writes numbers: "46  64" to compare)
+    const drawn = e => e.tagName !== 'svg' || !!e.querySelector('rect, circle, path, line, polygon, polyline, ellipse, use, image');
+    const pic = !!(card.el && [...card.el.querySelectorAll('.wvis, .pvis, .cvis, .evis, .vis, svg, img')].some(e => !e.closest('.pm, button, .ps-layer, .badge, .wtag, .answer') && (e.tagName === 'svg' || e.tagName === 'IMG' ? drawn(e) : [...e.querySelectorAll('svg, img')].some(drawn) || !e.querySelector('svg'))));   // its own picture (not a menu icon)
     const pvWords = /\b(tens?|ones|hundreds?|thousands?|place value|digits?|base[ -](?:10|ten)|rods?|flats?)\b/i.test(text + ' ' + steps.map(x => x.text).join(' '));
     // a yes or no (true or false) answer must be said in the last step, not left at "Explain."
     const yn = /^\s*(yes|no|true|false)\b/i.exec(ans);
     if (!picOnly && yn && !new RegExp('\\b' + yn[1] + '\\b', 'i').test(last)) return 'answer';
     if (m && ((m.kind === 'pv' && (pic || !pvWords)) || ((m.kind === 'chips' || m.kind === 'bar') && pic))) return 'picture';
+    // an area or perimeter (square units, cm²): never a number line, a tens and ones chart or a shift (Tim, 10 Dec: the
+    // area of a shape drawn as jumps); its own shape shows it
+    const areaW = /\b(area|perimeter|square units?|distance around)\b|²/i.test(text + ' ' + ans);
+    if (areaW && m && (m.kind === 'pv' || m.kind === 'chips' || (m.kind === 'parts' && m.parts.some(p => p && /^(hops|shift|pv)$/.test(p.vis))))) return 'picture';
     // a tens and ones shift (× 10) only where the card or steps talk place value (not "Draw an array to show 3 × 10")
     if (m && m.kind === 'parts' && !pvWords && m.parts.some(p => p && p.vis === 'shift')) return 'picture';
     // a number line jump must be one the steps work out: its start and end in one of their equations (not "7 − 4 = 3"
@@ -2093,7 +2112,9 @@
     for (const s of steps) { for (const e of equations(s.text)) if (e.r != null) own.push(e.r);
       for (const e of expressions(s.text)) { const v = e.a != null && e.b != null ? calc(e.a, e.op, e.b) : null; if (v != null && isFinite(v) && ok(v)) own.push(e.a, e.b); } }
     const digits = new Set(own.join('').replace(/\D/g, '').split('').map(Number));
-    const fits = n => ok(n) || (Number.isInteger(n) && n >= 0 && /^\d0*$/.test(String(n)) && digits.has(+String(n).replace(/0+$/, '') || 0));
+    // a number the card writes with a digit to fill ("6 □ 4" gives 604, 614)
+    const holes = [...textOf(node, true).matchAll(/(\d+)\s*□\s*(\d+)/g)].map(m => new RegExp('^' + m[1] + '\\d' + m[2] + '$'));
+    const fits = n => ok(n) || holes.some(r => r.test(String(n))) || (Number.isInteger(n) && n >= 0 && /^\d0*$/.test(String(n)) && digits.has(+String(n).replace(/0+$/, '') || 0));
     // counting out loud ("Count in tens: 10, 20, 30, 40", "Try 4: 4, 8, 12, 16, 20"): the numbers of a run with one step size
     for (const s of steps) for (const run of s.text.match(/\d[\d,.]*(?:,\s+\d[\d,.]*){2,}/g) || []) {
       const v = run.split(/,\s+/).map(x => +x.replace(/,/g, '')); if (v.every((x, i) => i < 2 || near(x - v[i - 1], v[1] - v[0]))) own.push(...v); }
@@ -2303,8 +2324,8 @@
     // the last step states the answer: when its words do not give it, the answer goes beside them
     // the whole key without its notes in brackets ("True. True (6 > 5). False (B is 5)." gives "True. True. False.", not
     // only "True. True"; "2; 28 cm" not only "2"; S17 fix 4)
-    const lastS = src.steps[src.steps.length - 1], ansT0 = ansCore(src.answer), whole = clean(src.answer).replace(/^answer:\s*/i, '').replace(/\s*\([^)]*\)/g, '').replace(/\s+([.,;])/g, '$1').replace(/\s+/g, ' ').trim(), ansT = !/[·=<>]/.test(whole) && whole.length <= 40 && whole.length > ansT0.length ? whole : ansT0;
-    if (lastS && ansT && ansT.length <= 40) { const an = nums(ansT), lt = lastS.text + ' ' + lastS.change, ln = nums(lt), signs = ansT.match(/[<>=]/g) || [];
+    const lastS = src.steps[src.steps.length - 1], ansT0 = ansCore(src.answer), ansT = ansShow(src.answer);
+    if (lastS && ansT && ansT.length <= 60) { const an = nums(ansT), lt = lastS.text + ' ' + lastS.change, ln = nums(lt), signs = ansT.match(/[<>=]/g) || [];
       // a word answer (true, false, yes, no), each one in order, must be said too
       const tf = (ansT.match(/\b(true|false|yes|no)\b/gi) || []).map(w => w.toLowerCase()), tfL = (lt.match(/\b(true|false|yes|no)\b/gi) || []).map(w => w.toLowerCase());
       if (!an.every(x => ln.some(y => near(x, y))) || (signs.length && !an.length && !signs.every(g => (lastS.text + lastS.change).includes(g))) || (tf.length && tf.join(' ') !== tfL.slice(-tf.length).join(' '))) lastS.change = lastS.change ? lastS.change + ' · ' + ansT : ansT; }
@@ -2339,9 +2360,9 @@
   function shown(it, src, text, ans, shownText, shownAns) {
     if (src.example) return;
     if (src.prompt === text) src.prompt = shownText;
-    const a0 = ansCore(src.answer);
+    const a0 = ansShow(src.answer);
     if (src.from === 'guide' || src.from === 'own') { const a = shownAns.replace(/^\s*answer:\s*/i, ''); if (src.answer === ans.replace(/^\s*answer:\s*/i, '')) src.answer = a; }
-    const a1 = ansCore(src.answer);
+    const a1 = ansShow(src.answer);
     if (src.from === 'guide' && !src.lesson) {
       const g = guideSteps(it.q, true);
       if (g && g.length === src.steps.length) g.forEach((x, i) => { src.steps[i].text = house(String(x.text || '').trim()); });
@@ -2562,6 +2583,18 @@
       `<div class="ps-ctl"><button type="button" class="ps-back" title="Back a step (←)">${icon('chevron-left')}<span>Back</span></button><span class="ps-of" aria-live="polite"></span>` +
       `<button type="button" class="ps-next" title="Next step (→)"><span>Next</span>${icon('chevron-right')}</button><button type="button" class="ps-over" title="Start over">${icon('rotate-ccw')}<span>Start over</span></button>` +
       (st.mode === 'inplace' ? `<button type="button" class="ps-x" title="Close (Esc)">${icon('x')}<span>Close</span></button>` : '') + `</div>`;
+    // the new look (Tim, 11 Dec): one big step at a time under the picture, big round arrows at its sides, dots; after the
+    // answer, Next shows all the steps beside the picture; a tapped step opens big again ("All steps" goes back). The Why
+    // prompt and the goal line stay in the Guide panel. .ps-say: the class echo on the last step (filled by the wording job)
+    box.classList.add('ps-new');
+    box.querySelectorAll('.ps-ctl .ps-back, .ps-ctl .ps-next').forEach(b => b.remove());
+    box.querySelector('.ps-parts').insertAdjacentHTML('afterend', `<div class="ps-stepnav"><button type="button" class="ps-arr ps-back" title="Back a step (←)" aria-label="Back a step">${icon('chevron-left')}</button>` +
+      `<div class="ps-big" aria-live="polite"></div><button type="button" class="ps-arr ps-next" title="Next step (→)" aria-label="Next step">${icon('chevron-right')}</button></div><div class="ps-dots" aria-hidden="true"></div>`);
+    box.querySelector('.ps-ctl').insertAdjacentHTML('afterbegin', `<button type="button" class="ps-allbtn" title="All steps">${icon('list')}<span>All steps</span></button>`);
+    box.insertAdjacentHTML('beforeend', '<div class="ps-say" hidden></div>');
+    st.view = 'step'; st.fromAll = false;
+    box.querySelector('.ps-allbtn').onclick = () => allSteps();
+    box.querySelector('.ps-notes').addEventListener('click', e => { const n = e.target.closest('.ps-note'); if (n && st.view === 'all') { st.view = 'step'; st.fromAll = true; show(st, +n.dataset.step); } });
     ['pointerdown', 'mousedown', 'touchstart', 'click', 'dblclick'].forEach(t => box.addEventListener(t, e => e.stopPropagation(), { passive: t !== 'click' }));
     box.querySelector('.ps-back').onclick = () => back();
     box.querySelector('.ps-next').onclick = () => next();
@@ -2792,15 +2825,17 @@
     const lines = (t, last) => String(t || '').split(/(?<=[.!?])\s+(?=(?:So\b|[A-Z][a-z]))/).map(x => `<span class="ps-l${last && /^So\b/.test(x) ? ' ps-so' : ''}">${stackFr(noteHTML(x, st.given, ansNums, last, true))}</span>`).join(' ');
     // the Why prompt: a pill on the last step (Tim, 6 Dec: "[Why?] Point to the 2 sixths in 1 third.")
     const whyH = data.src.why ? `<span class="ps-why"><b class="ps-pill">Why?</b> ${stackFr(esc(data.src.why.replace(/^Why\?\s*/, '')))}</span>` : '';
-    box.querySelector('.ps-notes').innerHTML = (data.src.goal ? `<li class="ps-goal">${stackFr(esc(data.src.goal))}</li>` : '') + data.src.steps.slice(0, k + 1).map((s, i) => {
+    const all = st.view === 'all';
+    box.querySelector('.ps-notes').innerHTML = (data.src.goal ? `<li class="ps-goal">${stackFr(esc(data.src.goal))}</li>` : '') + data.src.steps.slice(0, all ? M : k + 1).map((s, i) => {
       const last = i === M - 1;
       return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}${last && i === k ? whyH : ''}</span>${s.change ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
     }).join('');
     box.querySelectorAll('.ps-tab').forEach(t => { const p = +t.dataset.p; t.classList.toggle('ps-on', p === part); t.classList.toggle('ps-done', p < part); t.setAttribute('aria-selected', String(p === part)); });
     box.querySelector('.ps-of').textContent = `${pl.parts.length > 1 ? `Part ${Math.min(part + 1, pl.parts.length)} of ${pl.parts.length} · ` : ''}Step ${k + 1} of ${M}`;
     box.querySelector('.ps-back').disabled = k === 0;
-    box.querySelector('.ps-next').disabled = k === M - 1;
+    box.querySelector('.ps-next').disabled = k === M - 1 && st.fromAll;
     box.dataset.step = String(k + 1);
+    newLook(st, k, M);
     layoutSide(st);
     sizeInk(st);
     requestAnimationFrame(() => { layoutSide(st); sizeInk(st); into(st); });
@@ -2809,14 +2844,27 @@
   }
   // a wide steps view (Tim, 5 Dec, night: pictures fill the Steps area): the picture left, as big as the room, the notes in
   // a column on the right (they scroll there); a short or narrow view keeps one column that scrolls
+  function newLook(st, k, M) {
+    const box = st.box, all = st.view === 'all', last = k === M - 1;
+    box.classList.toggle('ps-all', all); box.classList.toggle('ps-atend', last);
+    box.querySelector('.ps-allbtn').hidden = !(st.fromAll && !all);
+    const now = box.querySelector('.ps-notes .ps-note.ps-now'), big = box.querySelector('.ps-big');
+    if (now && !all) { const c = now.cloneNode(true); c.querySelectorAll('.ps-why').forEach(x => x.remove()); c.classList.remove('ps-was'); big.innerHTML = ''; big.appendChild(c); }
+    if (all) box.querySelectorAll('.ps-note').forEach(n => { n.classList.remove('ps-was', 'ps-now'); n.setAttribute('role', 'button'); n.tabIndex = 0; n.title = 'See this step big'; });
+    box.querySelector('.ps-dots').innerHTML = M > 1 ? Array.from({ length: M }, (_, i) => `<i class="${i === k ? 'ps-on' : ''}"></i>`).join('') : '';
+    const say = box.querySelector('.ps-say'); if (say) say.hidden = !say.innerHTML.trim() || !(last || all);
+  }
+  function allSteps() { const st = S.open; if (!st) return state(); st.view = 'all'; st.fromAll = false; show(st, st.data.plan.M - 1); return state(); }
   function layoutSide(st) {
     if (!st || !st.box || !st.box.isConnected) return;
+    if (st.box.classList.contains('ps-new')) { st.box.classList.remove('ps-side'); const r = st.box.getBoundingClientRect(); st.box.classList.toggle('ps-narrow', r.width < r.height * 1.15); return; }   // the new look: side by side unless narrow
     const r = st.box.getBoundingClientRect(), k = stageScale(st.box) || 1, side = r.width > r.height * 1.2 && r.height / k > 420 && r.height > 330;
     if (st.box.classList.contains('ps-side') !== side) st.box.classList.toggle('ps-side', side);
   }
   // the current step's picture and note in view (smoothly)
   function into(st) {
     const sc = st.box.querySelector('.ps-scroll'); if (!sc) return;
+    if (st.box.classList.contains('ps-new')) return;   // one step at a time: nothing to scroll to
     if (st.box.classList.contains('ps-side')) {
       const nl = sc.querySelector('.ps-notes'), note = nl && nl.querySelector('.ps-note.ps-now'); if (!note) return;
       // no room for every step: the earlier steps become one-liners (the goal line and this step stay whole)
@@ -2861,9 +2909,14 @@
     else want = relBot - h + 4;                     // taller than the room: the note (and as much of the picture as fits)
     if (Math.abs(want - sc.scrollTop) > 1) sc.scrollTo({ top: Math.max(0, want), behavior: 'smooth' });
   }
-  function next() { if (S.open && S.open.k < S.open.data.plan.M - 1) show(S.open, S.open.k + 1); return state(); }
-  function back() { if (S.open && S.open.k > 0) show(S.open, S.open.k - 1); return state(); }
-  function startOver() { if (S.open) show(S.open, 0); return state(); }
+  function next() { const st = S.open; if (!st) return state(); const M = st.data.plan.M;
+    if (st.view === 'all') return state();
+    if (st.k < M - 1) show(st, st.k + 1); else if (!st.fromAll && st.box.classList.contains('ps-new')) { st.view = 'all'; show(st, M - 1); }   // after the answer: all the steps
+    return state(); }
+  function back() { const st = S.open; if (!st) return state();
+    if (st.view === 'all') { st.view = 'step'; show(st, st.data.plan.M - 1); return state(); }
+    if (st.k > 0) show(st, st.k - 1); return state(); }
+  function startOver() { const st = S.open; if (st) { st.view = 'step'; st.fromAll = false; show(st, 0); } return state(); }
   function close(quiet) {
     const st = S.open; if (!st) return false;
     S.open = null;
@@ -2884,7 +2937,7 @@
   function state() {
     const st = S.open; if (!st) return { open: false };
     const pl = st.data.plan, part = partOfStep(pl, st.k);
-    return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, mode: st.mode, source: st.data.src.from, why: st.data.src.why || '',
+    return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, mode: st.mode, view: st.view || 'step', source: st.data.src.from, why: st.data.src.why || '',
       visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text), goal: st.data.src.goal || '', lmodel: lessonModel() };
   }
   document.addEventListener('keydown', e => {

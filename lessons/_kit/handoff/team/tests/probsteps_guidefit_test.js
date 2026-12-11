@@ -59,6 +59,8 @@ const LAST = () => {
   const frT = e => { if (!e) return ''; const x = e.cloneNode(true); x.querySelectorAll('.sfrac').forEach(f => f.replaceWith(' ' + f.querySelector('.fn').textContent + '/' + f.querySelector('.fd').textContent + ' ')); return x.textContent; };
   const ansT = String(it.ans || frT(it.el.querySelector('.answer'))).replace(/^\s*answer:\s*/i, '');
   const ln = layer.querySelector('.ps-note.ps-last'), lc = ln ? ln.cloneNode(true) : null; if (lc) lc.querySelectorAll('.ps-why, .ps-n').forEach(x => x.remove());
+  // a stacked fraction read as n/d ("6 2/3", never "6 23")
+  if (lc) lc.querySelectorAll('.ps-fr').forEach(f => { const n = f.querySelector('.ps-fn'), d = f.querySelector('.ps-fd'); f.replaceWith(' ' + (n ? n.textContent : '') + '/' + (d ? d.textContent : '') + ' '); });
   const lastShown = lc ? [...lc.querySelectorAll('.ps-fr')].map(f => f.textContent).join(' ') + ' ' + [...lc.childNodes].map(e => e.textContent).join(' ') + ' ' + [...lc.querySelectorAll('.ps-w > *, .ps-c')].map(e => e.textContent).join(' ') : '';   // its parts apart ("count on 1." then "44", never 1.44)
   const ansRes = ansT.replace(/\([^)]*\)/g, ' ')   // its notes in brackets ("(6 > 5)") are not the answer (S17 fix 4)
     .split(/\s*·\s*/).map(x => /=/.test(x) && !/[<>]/.test(x) ? x.slice(x.lastIndexOf('=') + 1) : x).join(' · ');
@@ -110,7 +112,13 @@ const LAST = () => {
     if (slug === 'g1-add-and-subtract-10s') {
       const r = await p.evaluate(() => ({ unfit: window.AwsajSteps.unfit(), why: window.AwsajSteps.unfitWhy(), y3: (window.AwsajSteps._item('youdo-3') || {}).guide }));
       ok(['youdo-0', 'youdo-2'].every(q => r.unfit.includes(q)), `${slug}: the two-problem notes (You Do 1, 2: "Read the answers: 30 and 45") do not fit their cards (${r.unfit.join(', ')})`);
-      ok(r.why['youdo-3'] === 'answer' && !(r.y3 && /^Write both on the grid/.test(r.y3[r.y3.length - 1].text)), `${slug}: You Do 3 (answers 60 and 30; its guide's last step "Write both on the grid." names neither) does not take the guide steps (${r.why['youdo-3']})`);
+      // its guide's last step "Write both on the grid." names neither answer: the Steps either do not take it, or write both
+      // answers beside it (S17 fix 4)
+      let last3 = '';
+      if (r.y3 && /^Write both on the grid/.test(r.y3[r.y3.length - 1].text) && await p.evaluate(() => window.AwsajSteps.open('youdo-3'))) {
+        const M = (await p.evaluate(() => window.AwsajSteps.state())).total; for (let k = 1; k < M; k++) await p.evaluate(() => window.AwsajSteps.next()); await wait(300);
+        last3 = await p.evaluate(() => (document.querySelector('.ps-layer .ps-note.ps-last') || {}).textContent || ''); await p.evaluate(() => window.AwsajSteps.close()); }
+      ok(r.why['youdo-3'] === 'answer' && (!(r.y3 && /^Write both on the grid/.test(r.y3[r.y3.length - 1].text)) || (/\b60\b/.test(last3) && /\b30\b/.test(last3))), `${slug}: You Do 3 (answers 60 and 30; its guide's last step "Write both on the grid." names neither) does not take the guide steps, or shows both answers beside the last step (${r.why['youdo-3']}: ${last3})`);
       // two questions, one answer box ("Find how many now. Find how many are left."): no "So there are 30 now."
       if (await p.evaluate(() => window.AwsajSteps.open('youdo-3'))) { const M = (await p.evaluate(() => window.AwsajSteps.state())).total;
         for (let k = 1; k < M; k++) await p.evaluate(() => window.AwsajSteps.next());
@@ -131,7 +139,7 @@ const LAST = () => {
     const runOf = async q => { if (!await p.evaluate(q => window.AwsajSteps.open(q), q)) return null; const M = (await p.evaluate(() => window.AwsajSteps.state())).total;
       for (let k = 1; k < M; k++) await p.evaluate(() => window.AwsajSteps.next()); await wait(200);
       const r = await p.evaluate(async () => { const st = window.AwsajSteps.state(), g = await window.AwsajSteps.guide(st.problem);
-        return { st, q: document.querySelector('.ps-layer .ps-q').textContent, qFr: [...document.querySelectorAll('.ps-layer .ps-q .ps-fr')].map(f => f.textContent), lastFr: [...document.querySelectorAll('.ps-layer .ps-note.ps-last .ps-fr')].map(f => f.textContent), guide: JSON.stringify(g) }; });
+        return { st, q: document.querySelector('.ps-layer .ps-q').textContent, qFr: [...document.querySelectorAll('.ps-layer .ps-q .ps-fr')].map(f => f.textContent), lastFr: [...document.querySelectorAll('.ps-layer .ps-note.ps-last .ps-fr')].map(f => f.textContent), guide: JSON.stringify(g), last: (document.querySelector('.ps-layer .ps-note.ps-last') || {}).textContent || '' }; });
       await p.evaluate(() => window.AwsajSteps.close()); return r; };
     if (slug === 'g4-multiply-a-mixed-number-by-an-integer') { const r = await runOf('ido-2');
       ok(r && r.qFr.includes('14') && r.lastFr.includes('34') && !/334/.test(r.st.steps.join(' ')) && /3 3\/4/.test(r.guide) && !/334/.test(r.guide),
@@ -139,7 +147,7 @@ const LAST = () => {
     if (slug === 'g3-what-is-area' || slug === 'g1-order-objects-and-numbers') { const q = slug === 'g3-what-is-area' ? 'youdo-3' : 'youdo-0', r = await runOf(q);
       ok(!r || r.st.source !== 'guide' || r.st.visual !== 'pv', `${slug} ${q}: no tens and ones chart from the guide steps (${r && r.st.source} ${r && r.st.visual})`); }
     if (slug === 'g5-form-ordered-pairs-from-corresponding-terms') { const r = await runOf('youdo-2');
-      ok(!r || r.st.source !== 'guide' || /\(2, 8\)/.test(r.st.steps.join(' ')), `${slug} youdo-2: no guide run that stops before the pairs (${r && r.st.source}: ${r && r.st.steps.slice(-1)})`); }
+      ok(!r || r.st.source !== 'guide' || /\(2, 8\)/.test(r.st.steps.join(' ') + ' ' + r.last), `${slug} youdo-2: no guide run that stops before the pairs (${r && r.st.source}: ${r && r.last})`); }
     if (slug === 'g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10') { await runOf('youdo-4');
       const w = await p.evaluate(() => window.AwsajSteps.unfitWhy()['youdo-4']); ok(w === 'picture' || w === 'answer', `${slug} youdo-4: the guide steps (34 - 4, 30 - 3, last step "Tiny is wrong." for the answer "No") are not used with the number line of Tiny's 7 - 4 (${w})`); }
     if (/^g5-multiply-and-divide-decimals-by-powers-of-10/.test(slug)) { const r = await runOf('ido-0');
