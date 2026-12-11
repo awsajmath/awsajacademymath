@@ -2345,7 +2345,8 @@
     if (lastS && ansT && ansT.length <= 60) { const an = nums(ansT), lt = lastS.text + ' ' + lastS.change, ln = nums(lt), signs = ansT.match(/[<>=]/g) || [];
       // a word answer (true, false, yes, no), each one in order, must be said too
       const tf = (ansT.match(/\b(true|false|yes|no)\b/gi) || []).map(w => w.toLowerCase()), tfL = (lt.match(/\b(true|false|yes|no)\b/gi) || []).map(w => w.toLowerCase());
-      if (!an.every(x => ln.some(y => near(x, y))) || (signs.length && !an.length && !signs.every(g => (lastS.text + lastS.change).includes(g))) || (tf.length && tf.join(' ') !== tfL.slice(-tf.length).join(' '))) lastS.change = lastS.change ? lastS.change + ' · ' + ansT : ansT; }
+      const dg = t => String(t).replace(/^\s*(for example|e\.g\.)\s*/i, '').replace(/\D/g, ''), sameD = dg(ansT).length > 1 && dg(lt).includes(dg(ansT));   // fractions read two ways (8⁄14 and 814)
+      if ((!an.every(x => ln.some(y => near(x, y))) && !sameD) || (signs.length && !an.length && !signs.every(g => (lastS.text + lastS.change).includes(g))) || (tf.length && tf.join(' ') !== tfL.slice(-tf.length).join(' '))) lastS.change = lastS.change ? lastS.change + ' · ' + ansT : ansT; }
     if (!src.example) cardExtras(src, it.el);
     if (!src.example) src.keys = it.boxes.map(b => b.an).filter(Boolean);
     let model = words ? { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) } : buildModel(src);
@@ -2681,7 +2682,10 @@
     // a clock, the plane, a sequence or the picture itself are drawn big in the steps)
     const vis0 = data.model.kind === 'parts' ? (data.model.parts[0] || {}).vis : data.model.vis || data.model.kind, ownPic = !/^(chips|eq|count|groups|b10|pv|column|shift)$/.test(vis0 || '');
     if (!data.src.example && !ownPic) { const pic = it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .ymini svg, .pvis img, .cvis img, :scope > svg, :scope > img');
-      if (pic) { const c = pic.cloneNode(true), w = document.createElement('div'), pr = pic.getBoundingClientRect(); c.removeAttribute('id'); c.classList.add('ps-qpic'); w.className = 'ps-cardpic'; w.appendChild(c); qline.after(w);
+      // a column problem drawn in its own place value grid (H T O): the steps draw that same column big, so not twice
+      // (quality check, 11 Dec: the grid took the room and the column shrank)
+      if (pic && vis0 === 'column' && /^(Th\s*)?H\s*T\s*O|^T\s*O/.test(pic.textContent.replace(/\s+/g, ' ').trim())) { /* skip */ }
+      else if (pic) { const c = pic.cloneNode(true), w = document.createElement('div'), pr = pic.getBoundingClientRect(); c.removeAttribute('id'); c.classList.add('ps-qpic'); w.className = 'ps-cardpic'; w.appendChild(c); qline.after(w);
         // never smaller than on the card (a thumbnail): at least its size there, as far as the room allows
         if (pr.width) { const kk = st.mode === 'popup' ? 1 : stageScale(it.el) || 1; c.style.minWidth = `min(${Math.round(pr.width / kk)}px, 100%)`; c.style.minHeight = `min(${Math.round(pr.height / kk)}px, calc(var(--psf) * 9))`; } } }
     st.box = box; st.given = given;
