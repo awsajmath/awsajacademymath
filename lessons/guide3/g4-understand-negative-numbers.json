@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Find −10 and −1 on the number line.",
+   "say": "Find −5, −1 and 3 on the number line.",
    "ask": "Is Sam right?",
    "look_for": {
     "right": "−5 °C, −1 °C, 3 °C",

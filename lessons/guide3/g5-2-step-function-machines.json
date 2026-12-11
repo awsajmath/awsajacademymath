@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Do − 3 first, then ÷ 2.",
+   "say": "Do × 5 first, then + 2.",
    "ask": "What is 13 − 3?",
    "look_for": {
     "right": "10, then 12",
