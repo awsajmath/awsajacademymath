@@ -148,6 +148,23 @@ const solve = {
     }
     return { answer: [sym], score: [rank, p.picture ? 0 : 1] };
   },
+  fractions_numline_two(p, H) {
+    // each line: its ticks (equal intervals from 0 to 1) and the dot on one of them; both dots at the same place
+    const line = (name) => {
+      const g = H.part(p.picture, name), tk = ticks(g), dot = +/<circle data-dot="1" cx="([\d.]+)"/.exec(g)[1];
+      const gaps = tk.slice(1).map((x, i) => x - tk[i]); H.ok(gaps.every((x) => Math.abs(x - gaps[0]) < 0.03), 'fractions_numline_two: equal intervals');
+      const at = tk.findIndex((x) => Math.abs(x - dot) < 0.03), lab = texts(g).map((t) => t.t);
+      H.ok(at > 0 && at < tk.length - 1, 'fractions_numline_two: the dot sits on a tick between 0 and 1');
+      H.ok(lab.includes('0') && lab.includes('1'), 'fractions_numline_two: the line is labeled 0 and 1');
+      return { d: tk.length - 1, at, x: dot };
+    };
+    const a = line('lineA'), b = line('lineB');
+    H.ok(Math.abs(a.x - b.x) < 0.05, 'fractions_numline_two: the same point on both lines');
+    H.ok(a.at * b.d === b.at * a.d && a.d !== b.d, 'fractions_numline_two: two different equal fractions');
+    H.ok(p.prompt === 'Write the point two ways.', 'fractions_numline_two: the lesson wording');
+    const lo = Math.min(a.d, b.d), f = Math.max(a.d, b.d) / lo;
+    return { answer: [String(a.at), String(a.d), String(b.at), String(b.d)], score: [f, lo] };
+  },
   fractions_order(p) {
     const fr = p.frame.split(/,\s+/).map((s) => parseQ(s)), up = /smallest to greatest/.test(p.prompt);
     const s = fr.slice().sort((a, b) => (up ? 1 : -1) * (a[0] * b[1] - b[0] * a[1]));
