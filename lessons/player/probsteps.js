@@ -2495,9 +2495,12 @@
     const cands = [
       async () => { if (!it.m) return null; const p = await ownProblem(it.m, text).catch(() => null);
         return p ? { from: 'engine', label: 'Steps', prompt: text, answer: String(p.answer || ''), steps: p.steps.map(s => stepOf(s)), type: it.m.type } : null; },
-      async () => it.paper ? { from: 'paper', label: 'Steps', prompt: text, answer: String(it.paper.item.paper_answer || it.paper.item.answer || ''), steps: it.paper.steps, kind: it.paper.item.kind } : null,
+      // a paper whose steps are only answer keys ("Box 1.", "The answer."; round 4) teaches nothing: the guide's steps instead
+      async () => it.paper && !((it.paper.steps || []).length && it.paper.steps.every(x => /^\s*(box \d+|the answer|answer)\s*[.:]?\s*[\d,.\s]*$/i.test(String((x && (x.text || x)) || '')))) ? { from: 'paper', label: 'Steps', prompt: text, answer: String(it.paper.item.paper_answer || it.paper.item.answer || ''), steps: it.paper.steps, kind: it.paper.item.kind } : null,
       async () => it.guide ? { from: 'guide', label: 'Steps', prompt: text, answer: ans.replace(/^\s*answer:\s*/i, ''), steps: it.guide, type: it.m ? it.m.type : '' } : null,
-      async () => ownSrc(it)];
+      async () => ownSrc(it),
+      // the answer-key-only paper last, when nothing else gives steps (a plane problem that draws its own moves)
+      async () => it.paper && (it.paper.steps || []).length ? { from: 'paper', label: 'Steps', prompt: text, answer: String(it.paper.item.paper_answer || it.paper.item.answer || ''), steps: it.paper.steps, kind: it.paper.item.kind } : null];
     let src = null, words = false; const skipped = [];
     for (const c of cands) { const x = await c(); if (!x || !x.steps || !x.steps.length) continue;
       const why = it.kind === 'sheet' ? '' : srcMisfit(x, card);
@@ -2552,7 +2555,7 @@
     } } catch (e) { }
     // draw what the words say (quality check, 11 Dec): "Count on 9, 10, 11, 12" is four jumps of 1, not one +4; "Get to
     // 10" breaks a jump across the ten at 10 (8 + 7: +2 to 10, then +5)
-    try { if (!words && model && model.kind === 'parts' && !src.example) model.parts.forEach(p => { if (!p || p.vis !== 'hops' || p.seq || p.groups || p.skip || p.blank || !p.hops) return;
+    try { if (!words && model && model.kind === 'parts' && !src.example) model.parts.forEach(p => { if (!p || p.vis !== 'hops' || p.seq || p.groups || p.skip || !p.hops) return;   // a missing jump (40 + ? = 100) too: counted in tens (round 4)
       const txt = src.steps.map(x => x.text + ' ' + (x.change || '')).join(' \n '), runs = [];
       (txt.match(/\d+(?:\s*,\s*\d+){1,}/g) || []).forEach(r => runs.push(r.split(/\s*,\s*/).map(Number)));
       const out = [];
@@ -2567,7 +2570,18 @@
         if ((sg > 0 ? ten < h.to : ten > h.to) && new RegExp('\\b(?:get to|gets to|to make|make|makes|stop at|back to|down to|up to|jump to|to)\\s+(?:a\\s+|the\\s+)?(?:' + ten + (ten === 10 ? '|ten' : '') + ')\\b', 'i').test(txt) || new RegExp('\\b' + h.from + '\\s*[+−-]\\s*' + Math.abs(ten - h.from) + '\\s*=\\s*' + ten + '\\b').test(txt)) {
           out.push(Object.assign({}, h, { to: ten, size: Math.abs(ten - h.from) }), Object.assign({}, h, { from: ten, size: Math.abs(h.to - ten) })); return; }
         out.push(h); });
-      if (out.length !== p.hops.length) p.hops = out; }); } catch (e) { }
+      // counting in equal jumps the words name ("Jump back 5 times", "Count on in 5s", "count on in tens", "Count on from
+      // the part to the whole" between two tens): the jumps of that size, one by one (round 4)
+      const tot = out.length ? out[out.length - 1].to - out[0].from : 0, sg = Math.sign(tot), A0 = Math.abs(tot), st0 = out.length ? out[0].from : 0;
+      const same = out.every(h => Math.sign(h.to - h.from) === sg);
+      let d = null, m;
+      if ((m = /\bin (\d+)s\b/i.exec(txt))) d = +m[1];
+      else if ((m = /\bin (ones|twos|fives|tens|hundreds|thousands)\b/i.exec(txt))) d = { ones: 1, twos: 2, fives: 5, tens: 10, hundreds: 100, thousands: 1000 }[m[1].toLowerCase()];
+      else if ((m = /\b(?:jump|hop|count)(?:\s+(?:back|on|forward|up))?\s+(?:1,\s*)?(\d+)\s+times\b/i.exec(txt)) && +m[1] === A0) d = 1;
+      else if (/\bcount (?:on|up|back)\b/i.test(txt) && st0 % 10 === 0 && A0 % 10 === 0 && A0 >= 20 && A0 <= 100 && out.length === 1) d = 10;
+      if (d && same && A0 && A0 % d === 0 && A0 / d >= 2 && A0 / d <= 12 && !(out.length === A0 / d && out.every(h => Math.abs(h.to - h.from) === d))) {
+        const nh = []; for (let i = 0; i < A0 / d; i++) nh.push(Object.assign({}, out[0], { from: st0 + sg * d * i, to: st0 + sg * d * (i + 1), size: d }));
+        p.hops = nh; } else if (out.length !== p.hops.length) p.hops = out; }); } catch (e) { }
     // the picture's answer label says the whole answer too ("True. True. False.", not "True. True")
     if (model.kind === 'pic' && model.ans === ansT0 && ansT !== ansT0) model.ans = ansT;
     // a scripted model brings its own steps (the lesson's list is kept as src.lesson)
@@ -2582,7 +2596,9 @@
     try { src.why = whyOf(it.data); if (src.steps.some(x => /\bwhy\?/i.test(x.text || ''))) src.why = null;   // the lesson asks its own Why
       const L = src.steps[src.steps.length - 1]; if (src.why && L && !L.ask && !/\bwhy\?/i.test(L.text || '')) L.ask = src.why.replace(/^Why\? /, ''); } catch (e) { }
     try { src.goal = goalOf(src); const so = soOf(it.data), L = src.steps[src.steps.length - 1];
-      if (so && L) {
+      const flat = t => String(t || '').toLowerCase().replace(/^so\s+/, '').replace(/[^a-z0-9=+−×÷]+/g, ' ').trim();
+      if (so && L && flat(L.text).includes(flat(so))) { /* the last step already says it ("1 more than 14 is 15."; round 4) */ }
+      else if (so && L) {
         // one clear last sentence (quality check, 11 Dec: "Write 17. So 8 − 1 = 7, 18 − 1 = 17. 7. 17."): a bare "Write 17."
         // gives way to the So sentence, and the key's echo goes when the So sentence holds every number of it
         const sn = nums(so), has = t => nums(t).every(x => sn.some(y => near(x, y))), bare = /^(write|circle)\s+[\d,.\s]+\.?$/i.test(String(L.text || '').trim()) && has(L.text);
@@ -2663,6 +2679,7 @@
       if (p.seq) return W('one jump of the rule');
       if (p.skip || p.groups) return W('one jump of ' + fmt(p.hops[0].size || p.b));
       const sz = p.hops.every(h => h.size === p.hops[0].size) ? Math.abs(p.hops[0].size || 1) : 1, base = sz >= 10 && sz % 10 === 0 ? sz * 10 : 10;   // jumps of 10 make a hundred
+      if (p.hops.length > 1 && sz > 1 && sz < 10 && p.hops.every(h => Math.abs(h.size || 0) === sz)) return W('one jump of ' + fmt(sz));   // counting in 5s: one jump, not "the 50 we made"
       const mid = p.hops.slice(0, -1).find(h => h.to % base === 0 && h.to !== 0), all = src.steps.map(x => x.text + ' ' + (x.say || '')).join(' ');
       if (mid) return W('the ' + fmt(mid.to) + ' we made');
       const mk = /\b(?:make|makes|made|to) (\d+0)\b/.exec(all) || (/make (a )?ten\b/i.test(all) ? [0, '10'] : null);
