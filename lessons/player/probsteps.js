@@ -2858,7 +2858,9 @@
     // or boxes the number line does not show
     const OFF = /\b(counters?|dots?|cubes?|fingers?|apples?|bears?|stars?|beads?|dh|dirhams? coins?|cross(?:es)? out|in the box)\b/i;
     const keyOnly = src.steps.length && src.steps.every(x => /^\s*(box \d+|the answer|answer)\s*[.:]?\s*[\d,.\s]*$/i.test(String(x.text || '')));   // "Box 1. The answer." (round 7)
-    if (!keyOnly && (src.from === 'engine' ? !(e && (OFF.test(all) || /\b(stop at the ten|times)\b/i.test(all))) : !OFF.test(all))) return null;
+    // Steps writes its own number line words only for runs whose words name what is not shown (off by default for the rest)
+    const every = window.AWSAJ_LINEWORDS === true;   // tried for every run (round 8A): 15 of 39, worse than 18, the lessons' own reasoning was lost; so only where the words fail
+    if (!every && !keyOnly && (src.from === 'engine' ? !(e && (OFF.test(all) || /\b(stop at the ten|times)\b/i.test(all))) : !OFF.test(all))) return null;
     if (src.from !== 'engine' && p.hops.some(h => Math.sign(h.to - h.from) !== Math.sign(p.hops[0].to - p.hops[0].from))) return null;
     const S = p.start, R = p.hops[p.hops.length - 1].to, A = Math.abs(R - S), sg = Math.sign(R - S); if (!A) return null;
     const T = sg > 0 ? Math.ceil((S + 1) / 10) * 10 : Math.floor((S - 1) / 10) * 10, W = sg > 0 ? 'on' : 'back', O = sg > 0 ? '+' : '−';
