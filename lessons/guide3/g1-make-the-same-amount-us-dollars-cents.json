@@ -7,7 +7,7 @@
   {"n": 5, "say": "Tick each answer that matches.", "ask": "What goes with 10 to make 20?", "look_for": {"right": "5: 25 dh · 6: 25 dh · 7: 10", "mistake": "7: writes 30: adds 20 and 10, not finding the missing part."}},
   {"n": 6, "say": "Swap coins but keep the value.", "ask": "How many 5 dh coins are worth 25 dh?", "look_for": {"right": "5 coins. 5, 10, 15, 20, 25.", "mistake": "Says 1 coin, thinking all coins are the same."}},
   {"n": 7, "say": "Count the value of A, then the value of B.", "ask": "How much is in A?", "look_for": {"right": "A 60 dh, B 60 dh: the same", "mistake": "Says not the same because A has more coins."}},
-  {"n": 8, "say": "Count in 5s to 25.", "ask": "How many 5s make 25?", "look_for": {"right": "5", "mistake": "Writes 1: thinks 1 coin can only swap for 1 coin."}},
+  {"n": 8, "say": "Count in 5s to 25.", "ask": "How many 5s make 25?", "look_for": {"right": "5", "mistake": "Writes 1: thinks 1 coin can only exchange for 1 coin."}},
   {"n": 9, "say": "Count every set.", "ask": "How much is set A worth?", "look_for": {"right": "A", "mistake": "Circles B: thinks more coins is more money, but B is 25 dh."}},
   {"n": 10, "say": "Count in 5s to 10.", "ask": "How many 5s make 10?", "look_for": {"right": "2", "mistake": "Writes 5, using the digit."}},
   {"n": 11, "say": "Find what is still missing.", "ask": "How much more is needed?", "look_for": {"right": "25 dh", "mistake": "Writes 50 dh: copies the part, not the missing coin."}},

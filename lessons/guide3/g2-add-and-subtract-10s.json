@@ -7,7 +7,7 @@
   {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "How many tens does 342 have?", "look_for": {"right": "5: 4 · 6: 65 · 7: 4", "mistake": "Says 3 for 342: reads the hundreds digit, not the tens."}},
   {"n": 6, "say": "To add or subtract 10s, change only the tens digit.", "ask": "What stays the same when we add 10s?", "look_for": {"right": "The hundreds and the ones stay the same.", "mistake": "Changing the ones digit."}},
   {"n": 7, "say": "4 tens plus 2 tens is 6 tens.", "ask": "What is 342 + 20?", "look_for": {"right": "362", "mistake": "Writing 344: adding 2 ones."}},
-  {"n": 8, "say": "7 tens minus 3 tens is 4 tens.", "ask": "What is 275 − 30?", "look_for": {"right": "245", "mistake": "Writing 272: taking 3 ones."}},
+  {"n": 8, "say": "7 tens take away 3 tens is 4 tens.", "ask": "What is 275 − 30?", "look_for": {"right": "245", "mistake": "Writing 272: taking 3 ones."}},
   {"n": 9, "say": "Tiny says 153 − 50 = 13, so let's check the tens.", "ask": "What is 153 − 50?", "look_for": {"right": "No · 0 tens · 153 − 50 = 103", "mistake": "Agreeing with 13 and dropping the hundred."}},
   {"n": 10, "say": "Take away 6 tens, then circle increase or decrease.", "ask": "What is 687 − 60?", "look_for": {"right": "627 · decrease (by 6 tens)", "mistake": "Writing 681: taking 6 ones."}},
   {"n": 11, "say": "Add 9 tens, then circle increase or decrease.", "ask": "What is 504 + 90?", "look_for": {"right": "594 · increase (by 9 tens)", "mistake": "Writes 1,404: adds 9 hundreds, not 9 tens."}},

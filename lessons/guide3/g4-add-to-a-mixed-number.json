@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "Let's change 1/2 into quarters first.",
+   "say": "Let's change 1/2 into fourths first.",
    "ask": "How far does Sara run?",
    "look_for": {
     "right": "1/2 = 2/4; 2 2/4 + 1/4 = 2 3/4 km",

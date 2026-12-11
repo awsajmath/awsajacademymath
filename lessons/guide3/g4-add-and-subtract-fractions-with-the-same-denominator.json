@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Cross out 1 quarter and count the quarters left.",
+   "say": "Cross out 1 fourth and count the quarters left.",
    "ask": "What is 7/4 − 1/4?",
    "look_for": {
     "right": "7/4 − 1/4 = 6/4 = 1 2/4",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Count the quarters: the denominator stays 4.",
+   "say": "Count the fourths: the denominator stays 4.",
    "ask": "Is Tiny right that 3/4 + 3/4 = 6/8?",
    "look_for": {
     "right": "No. 3/4 + 3/4 = 6/4 = 1 2/4. The denominator stays 4. 6/8 is less than 1 whole.",

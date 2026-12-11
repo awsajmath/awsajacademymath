@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we multiply a 3-digit number by a 1-digit number.", "ask": "Which place do we multiply first?", "look_for": {"right": "The ones, then the tens, then the hundreds.", "mistake": "Writes each product side by side and does not exchange."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 305 − 128?", "look_for": {"right": "1: 177 · 2: 6 eighths · 3: 1,000 g · 4: 4 right angles", "mistake": "Writes 100 g in 1 kg: mixes up kilo with 100."}},
-  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How many eighths are in 3 quarters?", "look_for": {"right": "1: 177 · 2: 6 eighths · 3: 1,000 g · 4: 4 right angles", "mistake": "Writes 223 for 305 − 128: takes the small digit from the big one."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How many eighths are in 3 fourths?", "look_for": {"right": "1: 177 · 2: 6 eighths · 3: 1,000 g · 4: 4 right angles", "mistake": "Writes 223 for 305 − 128: takes the small digit from the big one."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "What is 34 × 3?", "look_for": {"right": "5: 102 · 6: 42 · 7: 1", "mistake": "Writes 912 for 34 × 3: does not exchange 12 ones."}},
   {"n": 5, "say": "Let's check what we know.", "ask": "How many hundreds are 10 tens?", "look_for": {"right": "5: 102 · 6: 42 · 7: 1", "mistake": "Writes 100 for 10 tens: gives the value, not the number of hundreds."}},
   {"n": 6, "say": "Multiply the ones, then the tens, then the hundreds, and exchange.", "ask": "When do we exchange?", "look_for": {"right": "When a place has 10 or more.", "mistake": "Writes 862 for 243 × 4: forgets to add the exchanged ten and hundred."}},

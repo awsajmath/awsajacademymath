@@ -22,10 +22,10 @@
   {
    "n": 3,
    "say": "Check each box and fix any mistake.",
-   "ask": "What is 3 quarters of 12?",
+   "ask": "What is 3 fourths of 12?",
    "look_for": {
     "right": "1: 7 · 2: 7 ninths · 3: 9 · 4: 369",
-    "mistake": "Writes 3: finds only 1 quarter of 12."
+    "mistake": "Writes 3: finds only 1 fourth of 12."
    }
   },
   {

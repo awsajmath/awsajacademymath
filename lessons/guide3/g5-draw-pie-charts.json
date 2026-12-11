@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Say each fact together.",
-   "ask": "How many degrees is a quarter of a pie chart?",
+   "ask": "How many degrees is a fourth of a pie chart?",
    "look_for": {
     "right": "360; 180; 90",
-    "mistake": "Says 25° for a quarter: thinks a full turn is 100°, not 360°."
+    "mistake": "Says 25° for a fourth: thinks a full turn is 100°, not 360°."
    }
   },
   {

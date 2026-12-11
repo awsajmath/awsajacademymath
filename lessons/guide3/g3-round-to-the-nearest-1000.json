@@ -1,8 +1,8 @@
 {"slug": "g3-round-to-the-nearest-1000",
  "slides": [
   {"n": 1, "say": "Today we round 4-digit numbers to the nearest 1,000.", "ask": "Which digit do we check?", "look_for": {"right": "The hundreds digit.", "mistake": "Checks the ones or tens digit."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 8 × 5?", "look_for": {"right": "1: 40 · 2: 200 dirhams · 3: 1 and 3 quarters · 4: 24", "mistake": "Writes 20 dirhams for QR 2: thinks QR 1 is 10 dh."}},
-  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How many wholes are in 7 quarters?", "look_for": {"right": "1: 40 · 2: 200 dirhams · 3: 1 and 3 quarters · 4: 24", "mistake": "Writes 9 for 2 × 3 × 4: adds the numbers."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 8 × 5?", "look_for": {"right": "1: 40 · 2: 200 dirhams · 3: 1 and 3 fourths · 4: 24", "mistake": "Writes 20 dirhams for QR 2: thinks QR 1 is 10 dh."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How many wholes are in 7 fourths?", "look_for": {"right": "1: 40 · 2: 200 dirhams · 3: 1 and 3 fourths · 4: 24", "mistake": "Writes 9 for 2 × 3 × 4: adds the numbers."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "What is 3,000 + 1,000?", "look_for": {"right": "5: 4,000 · 6: 600 · 7: 5,000", "mistake": "Writes 500 for problem 6: keeps the hundreds digit."}},
   {"n": 5, "say": "Let's check what we know.", "ask": "What is the next thousand after 4,000?", "look_for": {"right": "5: 4,000 · 6: 600 · 7: 5,000", "mistake": "Writes 4,900 for problem 7: counts on in hundreds."}},
   {"n": 6, "say": "Find the 2 thousands, then look at the hundreds digit.", "ask": "Which way do 5 to 9 hundreds go?", "look_for": {"right": "To the next thousand: 2,500 rounds to 3,000.", "mistake": "Sends 5 hundreds back to the thousand before."}},

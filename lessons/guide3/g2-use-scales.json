@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we find what each interval is worth and read a scale.", "ask": "What is an interval?", "look_for": {"right": "The gap between 2 marks.", "mistake": "Counts the marks, not the gaps."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 10 × 5?", "look_for": {"right": "1: 50 · 2: 8:20 · 3: 84 · 4: 3", "mistake": "Writes 15 for 10 × 5: adds."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is one quarter of 12?", "look_for": {"right": "1: 50 · 2: 8:20 · 3: 84 · 4: 3", "mistake": "Writes 8 for box 4: takes away 4."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is one fourth of 12?", "look_for": {"right": "1: 50 · 2: 8:20 · 3: 84 · 4: 3", "mistake": "Writes 8 for box 4: takes away 4."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "What is 100 ÷ 10?", "look_for": {"right": "5: 10 · 6: 80 · 7: 70", "mistake": "Writes 70 for 6: counts in 10s, not 20s."}},
   {"n": 5, "say": "Let's check 5, 6 and 7.", "ask": "What comes after 60 when we count in 20s?", "look_for": {"right": "5: 10 · 6: 80 · 7: 70", "mistake": "Writes 61 for 7: counts in 1s."}},
   {"n": 6, "say": "Count the gaps, then divide the end number by the gaps.", "ask": "If 100 has 10 gaps, what is each gap worth?", "look_for": {"right": "10, because 100 ÷ 10 = 10.", "mistake": "Counts 11 marks instead of 10 gaps."}},
