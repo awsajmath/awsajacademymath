@@ -69,7 +69,7 @@ L = dict(
              a="3 × 5 = 15, so 3 and 5 are factors of 15"),
         dict(stars=1, prompt="Fill the factor bug for 26.", svg=factor_bug("26", [(None, None)] * 2), a="1 × 26, 2 × 13. Factors: 1, 2, 13, 26"),
         dict(stars=1, prompt="Circle the factors of 35.", work=choices(["1", "3", "5", "7", "10", "35", "70"]), a="1, 5, 7 and 35"),
-        dict(stars=2, prompt="Find all the factors of 50.", work=lines(2) + LIST("Factors of 50:", 30), a="1, 2, 5, 10, 25, 50"),
+        dict(stars=2, prompt="Find all the factors of 50.", work=lines(2) + LIST("Factors of 50:", 30), a="1 × 50, 2 × 25, 5 × 10. Factors: 1, 2, 5, 10, 25, 50"),
         dict(stars=2, prompt="Is 7 a factor of 56? Explain.", work=yes_no() + f'<p class="frame">{SBOX} × {SBOX} = 56</p>', a="Yes: 7 × 8 = 56"),
         dict(stars=2, prompt="Which number has more factors, 44 or 49?", work=LIST("Factors of 44:", 26) + LIST("Factors of 49:", 26) + f'<p class="frame">{BOX} has more factors.</p>',
              a="44 (1, 2, 4, 11, 22, 44: 6 factors). 49 has 3 factors (1, 7, 49)"),
