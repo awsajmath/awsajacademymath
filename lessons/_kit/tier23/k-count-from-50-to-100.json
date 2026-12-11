@@ -1,0 +1,31 @@
+{
+ "slug": "k-count-from-50-to-100",
+ "lines": {
+  "bc4fadc408": "Smaller: count 1 row of 5 first, then count on 6, 7.",
+  "e762f4aeab": "Choice of 2: show only the square and a triangle. Ask, which has 4 sides?",
+  "38d676cb52": "Prerequisite first: 4 or 9, which is bigger? Then 14 or 19.",
+  "30c4db8a10": "Smaller: 10, 20 and the next first. Then 10, 20, 30 and the next.",
+  "e7f0a93381": "Smaller: 3, 4, 5 and the next first. Then 43, 44, 45 and the next.",
+  "d4ffe57f2f": "Pattern first: before 10 is 9, before 20 is 19. Then ask, before 40?",
+  "47b32bfb63": "Choice of 2: 16 or 60 only. Say 6 tens first.",
+  "69f3aa44f4": "Pattern first: say 1 to 10, then 51 to 60. Ask, what is the same?",
+  "be7d8dce09": "Smaller: count on from 48 to 50 first. Then on to 54.",
+  "ab0b847b17": "Smaller: 94 to 99 first. Then ask, what comes after 99?",
+  "0001e729f0": "Fewer: count forwards from 71 first. Then the 2 boxes before 70.",
+  "58eb7003da": "Give the first step: say 58 to 61 together. Student writes the next 3.",
+  "20f7e07be3": "Choice of 2: 17 or 70 only. Say 68, 69 together first.",
+  "016a32f5f9": "Fewer: 4 of the 8 numbers first. Ask for each, is it bigger than 71?",
+  "dc4f0a3e65": "Pattern first: after 9 is 10, after 19 is 20. Then ask, what comes after 89?",
+  "5faf6ee044": "Smaller: 75 back to 72 first. Then on to 70.",
+  "a2e1853d62": "Partly done: 53 is written. Student writes 54 and 55.",
+  "ece7f1dd49": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "fb3c674367": "Partly done: 82 is written. Student writes 81 and 80.",
+  "89fc645e48": "Smaller: 5, 6, 7, 8 first. Then 65, 66 and the gaps.",
+  "e5ba5c070d": "Fewer: fill 81, 82, 83 first. Then the box after 84.",
+  "40500c439d": "Smaller: 13 back to 10 first. Then 93 back to 90.",
+  "f628ec567c": "Fewer: 4 of the 8 numbers first. Ask for each, is it bigger than 57?",
+  "e68b3aa0a7": "Fewer: fill 1 row first. Say the row aloud, then fill its gaps.",
+  "b7c92ea67e": "Partly done: 78 and 79 are placed. Student orders 80 to 83.",
+  "6e2bf0a259": "Pattern first: after 59 is 60, after 69 is 70. Then ask, what comes after 79?"
+ }
+}

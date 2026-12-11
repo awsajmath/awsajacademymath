@@ -1,0 +1,31 @@
+{
+ "slug": "k-less-than-greater-than-equal-to",
+ "lines": {
+  "47dab0fb85": "Smaller: count 3 stars first, touching each once. Then 7.",
+  "c78447551d": "Choice of 2: show only the square and a triangle. Ask, which has 4 sides?",
+  "9ef49d28db": "Smaller: 5, 10, ? first. Then 5, 10, 15, ?",
+  "e2cd30074a": "Smaller: count back 3, 2, 1 first. Then 6, 5, 4, ?",
+  "c1cfc95c4d": "Smaller: towers of 1 and 4 first, a big difference. Then these towers.",
+  "b6a747949a": "Give the first step: 5 on top is said. Student counts on 1 more.",
+  "be77f65dcc": "Smaller: 1 or 3 first, which comes before? Then 4 or 7.",
+  "298c1368ea": "Prerequisite first: which tower is taller, 2 or 3? Then say the words, then add the sign.",
+  "d1a236576d": "Say it first: the class says 3 is taller. Then student says 2 is less than 3.",
+  "4a8a9922c5": "Choice of 2: same or not the same? Then say 4 is equal to 4.",
+  "7d5a5c5d39": "Partly done: the 1 cube is drawn. Student draws 3, then says which is taller.",
+  "b32cfcf453": "Choice of 2: greater than or less than? Point to the taller tower first.",
+  "f040d06af5": "Smaller: 1 and 3 counters first. Then 7 and 9. Ask, which has more?",
+  "0a9a275ddd": "Partly done: the 4 cubes are drawn. Student draws 3, then writes the sign.",
+  "b288c8881a": "Fewer: show 2 cards only, 6 > 1 and 5 < 2. Ask, which is true?",
+  "9c27758987": "Smaller: 2 and 1 first, say 2 is greater than 1. Then 5 and 3.",
+  "c4bd4a825e": "Smaller: 2 and 2 first. Ask, same or not? Then 6 and 6.",
+  "2453c4d6a3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0d8c2ed8e2": "Say it first: 4 is taller. Then student says 2 is less than 4 and writes the sign.",
+  "c60f000852": "Choice of 2: less than or greater than? Point to the taller tower first.",
+  "77b41f55be": "Prerequisite first: show 5 fingers and say five is 5. Then compare five and 5.",
+  "7a2cccac7e": "Fewer: do 0 and 3 only. Ask, which comes first when we count?",
+  "2120ad7786": "Say it first: 7 is taller than 4. Then ask, is 7 > 4 true?",
+  "203a5dcfd8": "Fewer: show 2 numbers only, 3 and 9. Ask, which is greater than 6?",
+  "72b6971af3": "Partly done: 1 tower of 2 is drawn. Student draws the same, then writes =.",
+  "1182174068": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

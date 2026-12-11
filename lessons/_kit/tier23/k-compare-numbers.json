@@ -1,0 +1,33 @@
+{
+ "slug": "k-compare-numbers",
+ "lines": {
+  "ec017e6b7c": "Smaller: count 4 balls first, then all 7. Say the last number again.",
+  "cc4267f419": "Choice of 2: show only the circle and a square. Ask, which is round?",
+  "5775d39d6f": "Smaller: 2 and 1 more first, then 3 and 1 more. Then 4 and 1 more.",
+  "0a5f5b09d5": "Smaller: find 11 first, 1 tick from 10. Then count on to the arrow.",
+  "7bdffda0cc": "Smaller: a tower of 3 first, then 6. Say the last number again.",
+  "ca441503f7": "Smaller: towers of 1 and 7 first. Ask, which has more? Then 3 and 7.",
+  "44d6476409": "Choice of 2: show only < and =. Ask, which is less than?",
+  "d1f8d753e6": "Say it first: teach only greater than and less than with hands. Then the 2 towers.",
+  "a379d54c37": "Prerequisite first: which tower is taller, 4 or 7? Then the sign.",
+  "597df3dd35": "Give the first step: 5 and 2 are written under the words. Student draws the sign.",
+  "29d44c02f0": "Choice of 2: = or <? Put the 2 towers side by side first.",
+  "a7317c21a3": "Point: student points to the greater number, 9, first. Then draws the open side facing 9.",
+  "1de2fed416": "Prerequisite first: compare 8 and 6 on the frames. Ask, which has more? Then the sign.",
+  "ad29c7160c": "Fewer: check only 8 > 4 and 3 > 6. Build each with cubes.",
+  "e0736dfd00": "Smaller: 1 car and 3 cars first. Match them. Then 3 and 5.",
+  "3c98103ebe": "Choice of 2: 3 or 6? Which is before 4 on the track?",
+  "7d67f2bfde": "Prerequisite first: which tower is taller, 5 or 9? Then the sign.",
+  "0f98831682": "Prerequisite first: which tower is taller, 8 or 3? Then the sign.",
+  "c96080b142": "Prerequisite first: which tower is taller, 2 or 6? Then the sign.",
+  "e5ed85a6b2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "abe07d6ddc": "Smaller: towers of 1 and 5 first. Ask, which has fewer? Then 4 and 5.",
+  "1970e9553e": "Choice of 2: = or >? Count each frame first.",
+  "d48a9630c9": "Act it out: show 6 cubes in one hand and an empty hand. Ask, which has more?",
+  "35e1270114": "Fewer: do 9 and 4 only. Put a counter on each number first.",
+  "65740e40f9": "Give the first step: 7 is written under the word seven. Student says the sign word.",
+  "c3123d064a": "Smaller: numbers less than 2 first (0 and 1). Then less than 5.",
+  "ea4a7e9679": "Fewer: do 9 is equal to ? only. Then the less than 2 one, with the track.",
+  "5f4ccda3d9": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

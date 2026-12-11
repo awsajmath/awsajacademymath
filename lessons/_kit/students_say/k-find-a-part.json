@@ -1,0 +1,25 @@
+{
+ "slug": "k-find-a-part",
+ "scripts": {
+  "7fdc1bfcdc": "I touch each apple *once*. / The last number is how many. | There are [7] apples.",
+  "b56ca430bf": "The ends *line up*. / The shortest / stops first. | The [bottom line] / is the shortest.",
+  "225a77a663": "Counting in 10s / adds *1 ten* each time. | 10, 20, / [30].",
+  "a4c29ea553": "A *triangle* has / 3 sides and 3 corners. | The triangle is / [the 3rd shape].",
+  "18752e2ab4": "2 and 2 *make 4*. | 2 and [2] make 4. / 2 + 2 = 4.",
+  "e279c9960b": "The *whole* is all of it, / both parts together. | 5 + 1 = [6].",
+  "7203c1cf1f": "The *whole* is / the parts together. | 4 + 4 = [8]. / The whole is [8].",
+  "33317f32b9": "I know the *whole* / and 1 part. / The bond gives the *other part*. | Whole means [all of it].",
+  "86fb907c5b": "The whole is 5. / I see 4. / The bond gives the *other part*. | 4 and [1] make 5. / 4 + 1 = 5.",
+  "db508bc039": "The whole is 10. / 1 part is 6. / I use the *bond to 10*. | 6 and [4] make 10. / 6 + 4 = 10.",
+  "18097d5eb7": "The whole is 10. / 3 are out. / I use the *bond to 10*. | 3 and [7] make 10. / 3 + 7 = 10.",
+  "6f64ef7269": "7 children is the *whole*. / 2 with glasses is a part. | 2 and [5] make 7. / [5] children.",
+  "8f36109eba": "6 is the *whole*. / 4 is a part. | 4 and [2] make 6. / Tiny's number is [2].",
+  "5654c0e608": "The whole is 8. / 5 are out. / The bond gives the *other part*. | 5 and [3] make 8. / [3] marbles.",
+  "70bb4d6a94": "8 crayons is the *whole*. / 6 red is a part. | 6 and [2] make 8. / [2] blue crayons.",
+  "3e0f8310fc": "The *whole* can go first. / The whole is 5. | 1 and [4] make 5. / 5 = [4] + 1.",
+  "05c3707646": "9 is the *whole*. / 2 is a part. / Kim's number is the other part. | 2 and [7] make 9. / Kim's number is [7].",
+  "4e0a204bcd": "5 is the *whole*. / 2 is a part. | 2 and [3] make 5. / 2 + 3 = 5.",
+  "8f7a473ccb": "9 is the *whole*. / 3 is a part. / I check 3 + 5. | 3 + 5 = 8, not 9. / It is [false]. / The other part is [6].",
+  "584b988454": "7 is the *whole*. / 3 is a part. | 3 and [4] make 7. / 3 + 4 = 7."
+ }
+}

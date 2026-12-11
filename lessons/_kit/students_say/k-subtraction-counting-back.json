@@ -1,0 +1,30 @@
+{
+ "slug": "k-subtraction-counting-back",
+ "scripts": {
+  "767a77f3c2": "I count the top row: 5. / Then I *count on*. | There are [9] dots.",
+  "ae659aef79": "*Double* means / the same again. | 5 and 5 / make [10].",
+  "a4c29ea553": "A triangle has / *3 sides*, 3 corners. | The triangle is / [the 2nd shape].",
+  "5a5f58b336": "Each mark is *10 more*. | 10, 20, 30, 40, 50, [60].",
+  "27b8accf13": "Counting back, / each number is *1 less*. | 9, 8, 7, [6].",
+  "2e2d7b1b45": "*1 less* is / the number just before. | 1 less than 5 / is [4].",
+  "a5530525aa": "*Subtract* means take away. | 8 take away 3 / is [5].",
+  "7d5c5c28e0": "*Subtract* means take away. / Each jump back / is 1 less. | Number line means / [numbers in order] / on a line.",
+  "c1d9e10164": "*Subtract* means take away. / Start at 9. / Jump back 4. | 8, 7, 6, [5]. / 9 − 4 = [5].",
+  "6017666f6a": "*Subtract* means take away. / Start at 8. / Jump back 5. | 7, 6, 5, 4, [3]. / 8 − 5 = [3].",
+  "a2a96e77a6": "*Subtract* means take away. / Start at 10. / Jump back 6. | 9, 8, 7, 6, 5, [4]. / 10 − 6 = [4].",
+  "81062df312": "*Subtract* means take away. / Start at 7. / Jump back 2. | 6, [5]. / 7 − 2 = [5].",
+  "de886ffb72": "*Subtract* means take away. / Start at 10. / Jump back 3. | 9, 8, [7]. / 10 − 3 = [7].",
+  "b723e23aef": "Do *not* count the start. / The first jump / lands on 7. | 7, 6, [5]. / 8 − 3 = [5]. / I circle [False].",
+  "a8e21095e8": "The *jumps* from 9 to 5 / are the part taken away. | 8, 7, 6, 5: [4] jumps. / 9 − [4] = 5.",
+  "773a4791d4": "*Subtract* means take away. / Start at 9. / Jump back 3. | 8, 7, [6]. / 9 − 3 = [6].",
+  "690f2c94d7": "*Subtract* means take away. / Start at 6. / Jump back 2. | 5, [4]. / 6 − 2 = [4].",
+  "75983b4fdc": "*Subtract* means take away. / Start at 7. / Jump back 4. | 6, 5, 4, [3]. / 7 − 4 = [3].",
+  "10d915477e": "*Subtract* means take away. / Start at 10. / Jump back 5. | 9, 8, 7, 6, [5]. / 10 − 5 = [5].",
+  "a0eddfe724": "*Subtract* means take away. / Start at 10. / Jump back 7. | 9, 8, 7, 6, 5, 4, [3]. / 10 − 7 = [3].",
+  "72c4c3e9e4": "The *jumps* from 8 to 4 / are the part taken away. | 7, 6, 5, 4: [4] jumps. / 8 − [4] = 4.",
+  "6822468d3f": "Start at 8. / *Count back* 5. | 7, 6, 5, 4, [3]. / 8 − 5 = [3].",
+  "d3bcb5be9b": "*Subtract* means take away. / Start at 9. / Jump back 5. | 8, 7, 6, 5, [4]. / 9 − 5 = [4].",
+  "1e17963083": "The *jumps* from 10 to 4 / are the part taken away. | [6] jumps. / 10 − [6] = 4.",
+  "0d0e25fd08": "3 fly away. / *Subtract* means take away. / Start at 8, jump back 3. | 7, 6, [5]. / 8 − 3 = [5] birds."
+ }
+}

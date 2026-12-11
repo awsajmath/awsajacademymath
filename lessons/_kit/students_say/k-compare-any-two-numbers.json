@@ -1,0 +1,30 @@
+{
+ "slug": "k-compare-any-two-numbers",
+ "scripts": {
+  "bdc552dcac": "The *last number* / tells how many. | There are [7] apples.",
+  "78e9eb25bb": "1 *less* / is the number before. | 1 less than 60 / is [59].",
+  "12a2564a63": "A triangle has / *3* straight sides. | The triangle is / [on the right].",
+  "0c26649e3a": "*Add* puts 2 parts / together. | 4 and 3 / make [7].",
+  "dc11aacb25": "Same tens, / so the *ones* tell. | 6 ones is more. / [36] is greater / than 34.",
+  "eaa564ba8d": "A rod is *1 ten*. / I count in 10s. | 10, 20, 30, 40, 50. / 5 tens is [50].",
+  "24ec1a991b": "The open side / faces the *greater* number. | 8 is [greater than] 3. / 8 [>] 3.",
+  "4826f008fe": "I compare / the *tens* first. | 2 tens, 5 tens. / 23 is [less than] 51.",
+  "19da41a8a1": "More *tens* / is greater. | 4 tens, 7 tens. / 40 is [less than] 70.",
+  "287dd1866e": "More *tens* / is greater. | 5 tens, 4 tens. / 55 is [greater than] 44.",
+  "d497db63af": "More *tens* / is greater. | 79 [<] 80. / 100 [>] 93.",
+  "5f9cb824fb": "More *tens* / is greater. | 1 ten, 4 tens. / 19 is [less than] 41.",
+  "2678e360e5": "I compare / the *tens* first. | 75 [<] 86. / 75 [>] 68.",
+  "42a29f3404": "I compare / the *tens* first. | 1 ten, 4 tens. / 19 [<] 41. / Tiny is [wrong].",
+  "ac982fce29": "More *tens* / is greater. | 5 tens, 2 tens. / 51 [>] 24. / I circle [b].",
+  "41e2783e8d": "More *tens* / is greater. | 3 tens, 6 tens. / 30 is [less than] 60.",
+  "15f2d6a279": "More *tens* / is greater. | 3 tens, 5 tens. / 37 is [less than] 52.",
+  "cfb193d4e8": "The digit's *place* / gives its value. | 2 tens, 6 tens. / [62] is greater / than 26.",
+  "174c0dac92": "I compare / the *tens* first. | 48 [<] 84. / 90 [>] 89.",
+  "c32030cb88": "I compare / the *tens* first. | 100 [>] 99. / 43 [>] 34.",
+  "084f5d4613": "More *tens* / is greater. | 9 tens [>] 2 tens. / 70 [<] 80.",
+  "6f8f6887e7": "Same tens? / Then the *ones* tell. | [54] and [47] / are greater than 45.",
+  "91b0278779": "The digit's *place* / gives its value. | 6 tens is more / than 5 tens. / [62] is greater than 50.",
+  "a2fb7628cc": "*Between* means / greater than 48 / and less than 61. | For example, / [50] is between.",
+  "83e8b06049": "More *tens* / is greater. | 6 tens, 5 tens. / 61 [>] 59."
+ }
+}

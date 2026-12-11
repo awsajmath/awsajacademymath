@@ -1,0 +1,29 @@
+{
+ "slug": "k-describe-position-forwards-and-backwards",
+ "lines": {
+  "aea9ce9908": "Smaller: count 3 dots first, then all 7.",
+  "c3a74651b1": "Choice of 2: point to the 2 right ends only. Ask, which one goes further?",
+  "ccd074e16c": "Prerequisite first: say 10 for the full frame. Then 10 and 1 more: 11. Then 13.",
+  "529c4278a8": "Smaller: 4 take away 1 first, then 7 take away 3.",
+  "ee799d49f9": "Point: raise the left hand first. Then point to the circle and say left.",
+  "2f3bef54d7": "Smaller: count 3 squares first, then all 6.",
+  "eee9b6c389": "Point: touch the front light first. Then follow the way it points.",
+  "a0c40deebe": "Act it out: walk 2 steps the way you face, then 1 step back. Say forwards, backwards.",
+  "92a755dee4": "Fewer: say forwards or backwards only. Then count the squares.",
+  "615a8a9eb8": "Prerequisite first: point to the front of the bus. Ask, is it moving that way? Then name it.",
+  "27ed2de879": "Prerequisite first: point to the front of the car. Ask, is it moving that way? Then name it.",
+  "028a4a677d": "Smaller: move 1 square forwards first. Then 3.",
+  "612cd3ea3d": "Smaller: move 1 square backwards first. Then 2.",
+  "f300658085": "Prerequisite first: point to the bus front and say forwards is that way. Then true or false.",
+  "3c2379d3d4": "Choice of 2: does it move the way the arrow points, yes or no? Yes means forwards.",
+  "3a6b07393f": "Choice of 2: does it move the way the arrow points, yes or no? No means backwards.",
+  "a690a327bf": "Give the first step: forwards is right, shown with a finger. Student counts 1, 2.",
+  "5081c6b7a6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8534aa5c78": "Smaller: count 1 hop first. Then hop to the dot: 1, 2, 3.",
+  "9e0b06735a": "Give the first step: backwards is right, shown with a finger. Student counts 1, 2, 3.",
+  "9be3f602a4": "Smaller: from square 6 count back 1 first: 5. Then count back 4.",
+  "dec610eb20": "Fewer: do the 4 forwards only and draw a dot. Then move 1 back.",
+  "27888bbf68": "Fewer: find the car's front only, then the bus's front. Ask, same way?",
+  "945bf9d5b4": "Smaller: move 1 square forwards first. Then 2."
+ }
+}

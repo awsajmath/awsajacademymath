@@ -1,0 +1,29 @@
+{
+ "slug": "k-compare-capacity",
+ "lines": {
+  "346a46f29e": "Smaller: count 4 dots first, then all 8. Say the last number again.",
+  "442cdb2d1b": "Prerequisite first: 1 more than 5, then 1 more than 6. Then 5 and 2 more.",
+  "5bb43a35ed": "Act it out: push one side of a real balance down. Ask, which side is heavier?",
+  "22daeed7a9": "Prerequisite first: 10 and 1 is 11, 10 and 2 is 12. Then 10 and 6.",
+  "10e4289eb1": "Act it out: fill a real cup to the top and one halfway. Ask, which is full?",
+  "3f42b76c09": "Prerequisite first: count 3 real cups as you pour each one. Then the picture.",
+  "d61ed6fda7": "Prerequisite first: build towers of 5 and 3. Ask, which is taller? Then the numbers.",
+  "6396354b9b": "Say it first: teach only full and holds more with 2 real containers. Then count cups.",
+  "9033494d56": "Prerequisite first: compare 5 and 3 alone. Then the cups.",
+  "86d1b46b02": "Act it out: fill a tall thin bottle and a wide bowl with one cup. Count each.",
+  "a579fd6f8c": "Prerequisite first: compare 6 and 3 alone. Then the cups.",
+  "b68ef3f35b": "Choice of 2: show 4 < 6 and 4 > 6. Ask, which opens to 6?",
+  "80515e6d3a": "Prerequisite first: compare 2 and 5 alone. Then the cups.",
+  "960d67fc24": "Choice of 2: show 2 cups the same and a cup and a spoon. Ask, which pair is the same unit?",
+  "f85c0f0b3c": "Prerequisite first: compare 5 and 2 alone. Then the cups.",
+  "89cd6083b3": "Prerequisite first: compare 6 and 3 alone. Then the cups.",
+  "396e7f102e": "Act it out: fill a wide bowl and a tall bottle with one cup. Count each.",
+  "1cce640770": "Pair it: match each cup of A to a cup of B with a line. Ask, any left over?",
+  "e79aae9328": "Choice of 2: show 3 < 6 and 3 > 6. Ask, which opens to 6?",
+  "9e98634fb1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8c919719df": "Fewer: compare A and B only first. Then add C.",
+  "8ea6492fd7": "Partly done: 2 cups are drawn under B. Student draws more until B matches A.",
+  "7506d697f1": "Act it out: fill a tall glass and a wide bowl with one cup. Count each, then check.",
+  "d1f079d9fc": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

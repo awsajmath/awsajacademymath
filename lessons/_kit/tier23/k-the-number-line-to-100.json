@@ -1,0 +1,31 @@
+{
+ "slug": "k-the-number-line-to-100",
+ "lines": {
+  "04ae6d8039": "Prerequisite first: 9 and 1 make 10, 8 and 2 make 10. Then 7 and 3.",
+  "2d585f23da": "Pair it: compare 8 and 2 first. Then 18 and 12. Ask, what is the same?",
+  "1188c79893": "Smaller: 5 and 1 more first. Then 5 and 2 more. Count on from 5.",
+  "a3f57056fb": "Say it first: echo 10, 20, 30, 40. Then 40, 50, 60, what next?",
+  "de6709cdeb": "Pattern first: 8, 9, 10, then 18, 19, 20. Then 68, 69, what next?",
+  "55ea12eef4": "Pattern first: after 9 is 10, after 19 is 20. Then after 79.",
+  "f6ec8591e2": "Smaller: 6, 7, ?, 9 first. Then 26, 27, ?, 29.",
+  "5dfec241fd": "Say it first: echo the 3 words while you point. Then find 50 on the line.",
+  "1f69b011fb": "Fewer: write only 84. Count on from 83.",
+  "0c29e8fa67": "Pattern first: 8, 9, 10, 11. Then 58, 59, 60, 61.",
+  "afb7247eac": "Prerequisite first: count 10, 20, 30, 40, 50 aloud. Then write one jump.",
+  "56d270dd38": "Give the first step: 63 and 65 are written. Student says only the number after 67.",
+  "e09c41f97e": "Fewer: do the first arrow only. Count on from 72: 73.",
+  "d300c497b3": "Say it first: count in 10s to 100 aloud. Then write 20 only.",
+  "65da7375b9": "Choice of 2: left or right? Say 21 is less than 50 first.",
+  "1d2bd1892b": "Choice of 2: cover one wrong arrow. Ask, which is close to 100?",
+  "ca364b7736": "Smaller: 0 to 5 first. Write 2, then the rest.",
+  "c113546c52": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "70da1a2f49": "Smaller: 0 to 10 first (2, 5, 9). Then 50 to 60.",
+  "7035c8dd13": "Fewer: write 92 and 93 only. Count on from 91.",
+  "82b5cac9b9": "Fewer: write 67 only. Count on from 66.",
+  "f7354585aa": "Partly done: 30 is written. Student says 40, 50 and writes 50.",
+  "0b1ffb6fdd": "Fewer: do the first arrow only. Count on from 70: 71, 72.",
+  "32286d8a80": "Fewer: place 92 only, close to 100. Then 28.",
+  "88d3eb1d01": "Choice of 2: left or right? Say 59 is more than 50 first.",
+  "f939624688": "Choice of 2: point to 50 first. Ask, is 39 less or more than 50?"
+ }
+}

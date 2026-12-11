@@ -1,0 +1,29 @@
+{
+ "slug": "k-compose-shapes-from-smaller-shapes",
+ "scripts": {
+  "264e8701b7": "*Take away* 1 / is 1 less. | 5 take away 1 / is [4].",
+  "065e63785d": "Both have *1 ten*. / The ones tell. / 4 is less than 9. | [14] is smaller / than 19.",
+  "d85b654935": "The starts line up. / The *shorter* line / stops first. | The [top line] / is shorter.",
+  "8be174dc0a": "A full ten frame / is *10*. / I count on 9. | 10 and 9 / is [19].",
+  "a65b8626f0": "A triangle has / *3 sides*. | The [2nd shape] / is the triangle.",
+  "59392154ff": "I trace each *side* once. | A rectangle has / [4] sides.",
+  "bc21c5ac1e": "*Same shape*, / same name. | The [2 triangles] / are the same.",
+  "5ac86e490b": "Small shapes *join* / side to side. / They make a larger shape. | Join means / sides are [touching].",
+  "6085768765": "I *join* the long sides. / No gap. / 4 equal sides, 4 corners. | A triangle and a triangle / make a [square].",
+  "ba5557ffe0": "The dashed lines / show the *pieces*. | I see [6] triangles.",
+  "047f7404aa": "I *join* 2 squares / side to side. / 2 long sides, 2 short. | A square and a square / make a [rectangle].",
+  "9fa720cd31": "The dashed lines / show the *pieces*. | 2 lines make / [3] squares.",
+  "cf8df8b23a": "Joined sides / go *inside*. / The outside has 3 sides. | 2 triangles make / a larger [triangle].",
+  "75aa99d3ee": "A *line* cuts the square / into 2 pieces. / Each piece has 3 sides. | I draw a line / [corner to corner].",
+  "bbe4046cfa": "I *join* the long sides. / 4 sides the same length. | 2 rectangles / make a [square].",
+  "2dd7246905": "The dashed line / shows the *pieces*. | I see [2] triangles.",
+  "ab2972e5ea": "The dashed lines / show the *pieces*. | I see [4] squares.",
+  "dcd7e4f034": "The dashed lines / show the *pieces*. / I count the middle one too. | I see [4] triangles.",
+  "cd6ddcb132": "A line down the *middle* / cuts the square / into 2 pieces. | I draw a line / [across the middle]. / I made 2 rectangles.",
+  "ffaeea05ce": "The dashed lines / show the *pieces*. / Top row, then bottom. | I see [4] squares.",
+  "e62eac3758": "I *join* the long sides. / 2 long sides, 2 short. | 2 triangles make / a [rectangle].",
+  "395ce2b113": "A triangle has *3 sides*. / The new shape has 4. | Tiny is [false]. / 2 squares make / a [rectangle].",
+  "a4f6322e0d": "Each square has / *2 triangles*. | 2 and 2 / make [4] triangles.",
+  "29f5a89f39": "I touch each *piece* once. | I see [4] squares."
+ }
+}

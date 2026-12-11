@@ -1,0 +1,29 @@
+{
+ "slug": "k-find-and-make-number-bonds-to-20",
+ "lines": {
+  "6dba716193": "Smaller: count 4 first, touching each once. Then 8.",
+  "07d8dda1b3": "Smaller: double 2 first (2 and 2 make 4). Then double 4.",
+  "346da2e21e": "Prerequisite first: 7 or 3, which is more? Then 17 or 13.",
+  "28523cf18e": "Choice of 2: show only the square and a triangle. Ask, which has 4 sides?",
+  "e3607f56f0": "Prerequisite first: 9 and 1, 8 and 2 make 10. Then 6 and ? make 10.",
+  "a1ced0251d": "Pattern first: 1 + 9, 2 + 8, 3 + 7 all make 10. Then say 2 + 8.",
+  "07fe36d896": "Smaller: 9 + 1, then 8 + 2, then 7 + 3.",
+  "fe30e309c3": "Prerequisite first: 6 + 4 = 10 on 1 frame. Then add a full ten: 16 + 4 = 20.",
+  "df995dad38": "Give the first step: 6 + 4 = 10 is written. Student adds a ten to say 16 + 4.",
+  "68f558aa4b": "Give the fact: 3 + 7 = 10 is written. Student finds 13 + ? = 20.",
+  "1827f617f7": "Prerequisite first: 5 + ? = 10. Then 15 + ? = 20.",
+  "6def339b50": "Give the fact: 8 + 2 = 10 is written. Student finds 18 + ? = 20.",
+  "7992dc3804": "Prerequisite first: 4 + 6 = 10, so 14 + 6 = 20. Then ask, is 14 + 16 = 20?",
+  "167a2f440e": "Pattern first: say 20 + 0, 19 + 1, 18 + 2. Ask, what changed? Then 17 + ?",
+  "9be92c1bb0": "Prerequisite first: 2 + 8 = 10. Then 12 + 8.",
+  "e5b508240e": "Give the first step: 5 + 5 = 10 is written. Student adds a ten: 5 + 15.",
+  "943356cea8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "62ac9ac4cd": "Prerequisite first: 7 + ? = 10. Then 17 + ? = 20.",
+  "caaf38a907": "Say it first: 1 ten and 1 ten make 2 tens. Then 10 + ? = 20.",
+  "b7d9a85a6a": "Give the fact: 6 + 4 = 10 is written. Student finds ? + 4 = 20.",
+  "57de49da7b": "Choice of 2: show only b and one wrong choice. Think 1 + 9 = 10 first.",
+  "d57723568f": "Fewer: check 2 of the 4, 10 + 10 and 13 + 6. Ask, which makes 20?",
+  "d42d3cf2e2": "Fewer: do 20 = 19 + ? only. Say: = means is the same as.",
+  "8e3faa8d07": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "k-sort-3d-shapes",
+ "lines": {
+  "427ba3d6b4": "Smaller: 2 and 1 first, then 4 and 1.",
+  "cc9713f5d8": "Smaller: count 3 bears first, then 6.",
+  "704bbf4da6": "Pattern first: count 1 to 9 aloud. Ask, which do we say later, 7 or 9?",
+  "aeee6bfbd8": "Choice of 2: the cube and a sphere. Ask, which has square faces?",
+  "e3bdf6f289": "Act it out: hold a real ball. Then find the shape that looks like it.",
+  "a66f95c062": "Act it out: feel a cube, then a can. Ask, which is curved?",
+  "bd64670446": "Choice of 2: show 1 red ball and the blue ball. Ask, which is different?",
+  "3327acc1e2": "Fewer: teach flat face with a box first. Then curved surface with a can.",
+  "f426249b23": "Choice of 2: 1 cuboid and the cylinder. Ask, which is curved?",
+  "55047c3876": "Fewer: sort A, the cube, and B only. Then C and D.",
+  "bb30add46b": "Act it out: roll a ball and a box first. Ask, which rolls? Then tick.",
+  "c98a937a2c": "Act it out: stack 2 boxes, then try 2 balls. Then tick.",
+  "c7be7fa5cd": "Choice of 2: ask, is each hoop one color? Then ask, one name?",
+  "849f6cff65": "Choice of 2: a cone and the sphere. Ask, which has a point?",
+  "70c72b8d18": "Choice of 2: 1 cylinder and the cone. Ask, which is different?",
+  "95f5e0e801": "Choice of 2: 1 sphere and the cube. Ask, which has flat faces?",
+  "22af882972": "Act it out: roll a ball and a box first. Ask, which rolls? Then tick.",
+  "dd28b4f960": "Act it out: stack 2 boxes, then try 2 balls. Then tick.",
+  "39b11881a0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e471442f35": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7ea6185145": "Fewer: sort A and B only. Then C and D.",
+  "92a18064d1": "Prerequisite first: roll the sphere and the cube aloud: curved, flat. Then circle the rule.",
+  "a7b9f5bc75": "Act it out: stand a real can up, put a cube on top. Ask, does it stay?",
+  "20aabd328b": "Fewer: sort A and B only. Ask, curved or flat?"
+ }
+}
