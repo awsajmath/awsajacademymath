@@ -60,7 +60,7 @@ Keep M10 and M11 together, and do M11 before L5. Show Tim mockups first for M19,
 - [ ] M3. K/PK recheck (pictures and warm-up fit after all the picture work).
 - [ ] M4. 35 G4 Guide lines.
 - [ ] M5. Guide section pins.
-- [ ] M1. Answer keys re-render (mostly machine time): `tests/key_plan_scan.py` finds 303 of 642 keys with the taller title and 172 with blocks off the student plan; run `assessment_space.py --pdf` on each (~20 s each).
+- [x] ~~M1. Answer keys re-render (mostly machine time): `tests/key_plan_scan.py` finds 303 of 642 keys with the taller title and 172 with blocks off the student plan; run `assessment_space.py --pdf` on each (~20 s each).~~ (merged 2bf04fa831, 11 Dec 2026: 632 keys re-printed, 0 taller titles, 0 off plan; strand-measurement left alone)
 - [ ] M8. The 1d-2 Learn slides job.
 - [ ] M13. Show where the missing number goes (Tim, 8 Dec). Picture: handoff/steps-style/sequence-missing-blank.png ("Fill in the box. 4,000, 5,000, 6,000," with the joined answer box on the next line: it is not clear which number goes in the box). Fix: put a blank line (or a small empty slot) in the sequence itself where the answer goes, for example "4,000, 5,000, 6,000, ____", and keep the joined digit boxes below for students to write it. Audit every problem where the answer box is not in the place of the missing number (sequences and counting patterns with a trailing comma, "Fill in the box" with no box in the text, number lines, missing numbers in the middle of a sequence, equations where the box sits on the next line): scan slides, papers and assessments in all grades, list them in handoff/missing-slot/LIST.md with counts per grade, fix at the source (generator/defs), re-render and re-check.
 - [ ] M6. Interactive strips.
