@@ -1,0 +1,134 @@
+{
+ "slug": "g4-equivalent-fractions-decimals-and-percentages",
+ "title": "Equivalent fractions, decimals and percentages",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "hundred_chart",
+  "pv_chart",
+  "fraction_pieces",
+  "counters",
+  "straws"
+ ],
+ "materials": [
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Color 1 fourth (25), 1 half (50) and 2 fifths (40) on 3 hundred squares.",
+   "sources": [
+    "Warm-up 3",
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "We Do (slide 10)",
+    "You Do (slide 11)",
+    "1 · ★",
+    "... 6 more"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hundred squares, 100% bars in fifths and fourths, fraction bars, a place value chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "fraction_pieces",
+   "item": "Fraction strips or pieces",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hundred squares, 100% bars in fifths and fourths, fraction bars, a place value chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 7 rows of 8 counters.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Make a square with 4 straws of 5 cm.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-equivalent-fractions-decimals-and-percentages/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-equivalent-fractions-decimals-and-percentages/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "decimalgrid",
+   "name": "Decimal grid"
+  },
+  {
+   "id": "fractionbar",
+   "name": "Fraction bars"
+  },
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "Hundred squares, 100% bars in fifths and fourths, fraction bars, a place value chart.",
+ "problems_scanned": 31
+}

@@ -1,0 +1,176 @@
+{
+ "slug": "pk-how-many-did-i-take-away",
+ "title": "How many did I take away",
+ "grade": "PK",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "ten_frames",
+  "number_track",
+  "string",
+  "shapes_3d",
+  "objects"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 10 counters in a ten frame: first.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build a tower of 6 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "We Do (slide 9)"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 9 counters in a real ten frame.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "number_track",
+   "item": "Number track",
+   "amount": "1 track per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Walk along a floor number track: 18, 19, 20.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay a long and a short ribbon side by side.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "shapes_3d",
+   "item": "3D shapes (solids)",
+   "amount": "6 per group of 3 or 4 (24 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 6,
+   "class_total": 24,
+   "type": "real",
+   "print_instead": "nets printed on card",
+   "used_in": "warm-up or check only",
+   "example": "Give a tin, a cone and a cube.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on each shell.",
+   "sources": [
+    "Check 6"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/pk-how-many-did-i-take-away/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/pk-how-many-did-i-take-away/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/pk-how-many-did-i-take-away/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "numbertrack",
+   "name": "Number track"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  }
+ ],
+ "support_line": "Act it live: hide some in your hand, show the rest, then open your hand to count what was taken.",
+ "problems_scanned": 25
+}

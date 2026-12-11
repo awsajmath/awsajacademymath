@@ -1,0 +1,173 @@
+{
+ "slug": "pk-continue-patterns-beyond-10-14-20",
+ "title": "Continue patterns beyond 10 (14-20)",
+ "grade": "PK",
+ "class_size": 10,
+ "manipulatives": [
+  "cubes",
+  "number_track",
+  "digit_cards",
+  "counters",
+  "base10_flats",
+  "ten_frames",
+  "shapes_3d"
+ ],
+ "materials": [
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build a tower of 14 cubes.",
+   "sources": [
+    "Warm-up 2",
+    "Check 5",
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "... 5 more"
+   ]
+  },
+  {
+   "id": "number_track",
+   "item": "Number track",
+   "amount": "1 track per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Stand on 16 on a floor number track.",
+   "sources": [
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 19)",
+    "You Do (slide 20)"
+   ]
+  },
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Peg number cards 14 to 18 on a washing line.",
+   "sources": [
+    "We Do (slide 13)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fill a ten frame with 10 counters.",
+   "sources": [
+    "Warm-up 3",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Feel the 2 flat circles on the tin.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fill a ten frame with 10 counters.",
+   "sources": [
+    "Warm-up 3",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "shapes_3d",
+   "item": "3D shapes (solids)",
+   "amount": "6 per group of 3 or 4 (24 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 6,
+   "class_total": 24,
+   "type": "real",
+   "print_instead": "nets printed on card",
+   "used_in": "warm-up or check only",
+   "example": "Hold a real tin, a cone and a cube.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/pk-continue-patterns-beyond-10-14-20/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/pk-continue-patterns-beyond-10-14-20/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/pk-continue-patterns-beyond-10-14-20/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "numbertrack",
+   "name": "Number track"
+  },
+  {
+   "id": "cube",
+   "name": "Unit cubes / cube towers"
+  },
+  {
+   "id": "bundles",
+   "name": "Tens and ones bundles"
+  },
+  {
+   "id": "tenframe",
+   "name": "Ten frame"
+  }
+ ],
+ "support_line": "Use a washing line with number cards 10 to 20 so a missing peg shows the gap before using towers.",
+ "problems_scanned": 28
+}

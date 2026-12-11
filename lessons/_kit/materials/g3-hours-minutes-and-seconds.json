@@ -1,0 +1,218 @@
+{
+ "slug": "g3-hours-minutes-and-seconds",
+ "title": "Hours, minutes and seconds",
+ "grade": "G3",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "base10_rods",
+  "base10_units",
+  "cubes",
+  "mult_chart",
+  "plates",
+  "clock",
+  "timer",
+  "straws"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 3 bags of 60 counters (or 3 cups with 6 ten rods each).",
+   "sources": [
+    "Warm-up 1",
+    "I Do (slide 7)",
+    "We Do (slide 10)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "Exit 1",
+    "You Do (slide 21)",
+    "You Do (slide 23)",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 3 bags of 60 counters (or 3 cups with 6 ten rods each).",
+   "sources": [
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "You Do (slide 15)",
+    "2 · ★★"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 6 groups of 6 tens with ten rods.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "50 cubes per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 3 hours as 3 bars of 60 cubes in tens: 180.",
+   "sources": [
+    "We Do (slide 11)"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "A timer, a geared clock, the conversion table strip, a multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "3 plates per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Make 3 bags of 60 counters (or 3 cups with 6 ten rods each).",
+   "sources": [
+    "I Do (slide 7)"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Set 4:35 on a geared clock.",
+   "sources": [
+    "Warm-up 2",
+    "Check 5",
+    "Check 7",
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "3 · ★★★",
+    "You Do (slide 19)",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "timer",
+   "item": "Sand timer or stopwatch",
+   "amount": "1 for the class",
+   "per": "class",
+   "per_amount": 1,
+   "class_total": 1,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Start a 1-minute timer.",
+   "sources": [
+    "We Do (slide 13)",
+    "You Do (slide 20)",
+    "You Do (slide 22)",
+    "You Do (slide 25)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Make the rectangle with straws: 6 cm, 4 cm, 6 cm, 4 cm.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g3-hours-minutes-and-seconds/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-hours-minutes-and-seconds/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "clock",
+   "name": "Clock"
+  },
+  {
+   "id": "convert",
+   "name": "Convert units"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "A timer, a geared clock, the conversion table strip, a multiplication chart.",
+ "problems_scanned": 36
+}

@@ -363,18 +363,20 @@ def set_top(h, top):
 def match_student(h, f):
     """a key takes its student page's plan: when the key's page body starts where its student page's does, each growing
     block gets the student block's height (same data-bi). (6 Dec: g1-addition-and-subtraction standard-post-key page 2
-    kept blocks 17 px taller than its body after the header moved.) Returns (html, blocks changed)."""
+    kept blocks 17 px taller than its body after the header moved.) Returns (html, blocks changed, on plan): on plan is
+    True when the key has a student page whose body starts where the key's does (then space() must not share room
+    between blocks, or the key's blocks drift off the student heights again: M1, 11 Dec)."""
     s = f[:-len('-key.html')] + '.html' if f.endswith('-key.html') else None
-    if not s or not os.path.exists(s): return h, 0
+    if not s or not os.path.exists(s): return h, 0, False
     sh = open(s, encoding='utf-8').read()
     a, b = PBODY.search(sh), PBODY.search(h)
-    if not a or not b or abs(float(a.group(2)) - float(b.group(2))) > 0.5: return h, 0
+    if not a or not b or abs(float(a.group(2)) - float(b.group(2))) > 0.5: return h, 0, False
     want = {bi: hh for hh, bi in GROW.findall(sh)}
     n = 0
     for hh, bi in GROW.findall(h):
         if bi in want and abs(float(want[bi]) - float(hh)) > 0.05:
             h = h.replace(f'<div style="height:{hh}px" data-bi="{bi}"', f'<div style="height:{want[bi]}px" data-bi="{bi}"', 1); n += 1
-    return h, n
+    return h, n, True
 
 
 # ------------------------------------------------------------------ 6. centre if there is room, else pack (Tim, 6 Dec)
@@ -528,7 +530,7 @@ def one(f, fc, hops=None, pdf=False, tops=None):
     page = strip_sizes(page)
     grew = 0
     if tops and f in tops: page, grew = set_top(page, tops[f])
-    page, matched = match_student(page, f)
+    page, matched, onplan = match_student(page, f)
     moved = []
     if need:
         force = None
@@ -541,10 +543,10 @@ def one(f, fc, hops=None, pdf=False, tops=None):
     sizes = RW._picture_sizes(doc0)
     if sizes: page = setsizes(page, sizes)
     sized = page
-    page, sp = space(sized, doc0, sizes)
+    page, sp = space(sized, doc0, sizes, share=not onplan)
     doc = render(page, base, fc)
     ov = overflow(doc)
-    if ov:                                            # the room shared over the page did not fit: spacers only
+    if ov and not onplan:                                            # the room shared over the page did not fit: spacers only
         page, sp = space(sized, doc0, sizes, share=False)
         doc = render(page, base, fc)
         ov = overflow(doc)

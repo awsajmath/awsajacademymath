@@ -1,0 +1,210 @@
+{
+ "slug": "g1-compose-and-recompose-shapes",
+ "title": "Compose and recompose shapes",
+ "grade": "G1",
+ "class_size": 10,
+ "manipulatives": [
+  "cubes",
+  "paper_to_fold",
+  "shapes_2d",
+  "counters",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "ten_frames",
+  "shapes_3d"
+ ],
+ "materials": [
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build the same shape with 5 real cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Check 7",
+    "I Do (slide 8)",
+    "We Do (slide 13)",
+    "You Do (slide 22)",
+    "You Do (slide 27)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut a paper circle in half along a fold.",
+   "sources": [
+    "I Do (slide 7)",
+    "We Do (slide 14)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "2 · ★",
+    "3 · ★★",
+    "Exit 1",
+    "You Do (slide 21)",
+    "... 3 more"
+   ]
+  },
+  {
+   "id": "shapes_2d",
+   "item": "2D shapes (pattern blocks, shape cut-outs)",
+   "amount": "2 shapes per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hold 2 trapezoid pattern blocks.",
+   "sources": [
+    "Check 6",
+    "We Do (slide 10)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 9 counters and 6 counters on two ten frames.",
+   "sources": [
+    "Warm-up 1",
+    "Check 6"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Feel the faces: the cube has 6 flat square faces.",
+   "sources": [
+    "Check 7"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay 5 rods: 50.",
+   "sources": [
+    "Warm-up 3",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay 4 rods and 7 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Check 7"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 9 counters and 6 counters on two ten frames.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "shapes_3d",
+   "item": "3D shapes (solids)",
+   "amount": "6 per group of 3 or 4 (24 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 6,
+   "class_total": 24,
+   "type": "real",
+   "print_instead": "nets printed on card",
+   "used_in": "warm-up or check only",
+   "example": "Hold a ball, a cube and a cone.",
+   "sources": [
+    "Check 7"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g1-compose-and-recompose-shapes/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g1-compose-and-recompose-shapes/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g1-compose-and-recompose-shapes/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "patternblocks",
+   "name": "Pattern blocks"
+  },
+  {
+   "id": "shapes2d",
+   "name": "2D shapes"
+  },
+  {
+   "id": "shapes3d",
+   "name": "3D shapes"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  }
+ ],
+ "support_line": "Paper pieces, pattern blocks, cubes. EE access: sort and match pieces of the same shape first.",
+ "problems_scanned": 38
+}
