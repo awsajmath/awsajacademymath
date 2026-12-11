@@ -83,14 +83,20 @@ const BANNED = /\btest\b|\bTA\b|—|colour|favourite|centre|metre|litre|grey|beh
 function checkProblem(mod, p, what) {
   const s = mod.solve[p.type](p, H);
   const strip = (a) => String(a).replace(/[,.]/g, '');
-  ok(JSON.stringify(s.answer.map(strip)) === JSON.stringify(p.answerParts), what + ': answer is correct');
+  if (p.line) ok(s.answer.length === 1 && s.answer[0] === p.answerParts[0], what + ': answer is correct');
+  else ok(JSON.stringify(s.answer.map(strip)) === JSON.stringify(p.answerParts), what + ': answer is correct');
   // a choice card (A True / B False, circle one): no digit boxes; the solver's own right choice must be the card's
   if (p.choices) {
     ok(p.boxes.length === 0 && p.answerDigits.length === 0, what + ': a choice card has no digit boxes');
     if (p.choices.style !== 'rows') ok(s.right === p.choices.right, what + ': exactly the one right choice');
+  } else if (p.line) {
+    // a writing line (regen.js lineAnswer): no boxes; the key lists every right way, and the solver reads each one back
+    ok(p.boxes.length === 0 && p.answerDigits.length === 0 && p.line.accept.length >= 1 && p.line.accept[0] === p.answer, what + ': a line answer has no boxes and starts with the usual way');
+    ok(new Set(p.line.accept).size === p.line.accept.length && p.key.answer === p.line.accept.join(' or '), what + ': the key lists every right way once');
+    ok(typeof s.value === 'function' && p.line.accept.every((a) => s.value(a)), what + ': every way the key lists is right');
   } else ok(p.answerDigits.length === p.boxes.length && p.boxes.length === p.answerParts.length, what + ': answerDigits matches boxes');
   // joined boxes: one space per digit, commas between spaces, decimal circles only for a point
-  if (!p.choices) p.answerParts.forEach((pt, i) => {
+  if (!p.choices && !p.line) p.answerParts.forEach((pt, i) => {
     const shown = String(s.answer[i] || ''), b = p.boxes[i];
     if (b.symbol) { ok(b.n === 1 && /^[<>=]$/.test(pt), what + ': symbol box'); return; }
     // an optional empty box: a part of spaces only, blank in the key too (meta.emptyOk; e.g. a G5 factor-pair row not needed)
@@ -104,6 +110,7 @@ function checkProblem(mod, p, what) {
   // no answer on the student page
   const text = R.studentText(p);
   if (p.choices) { /* the choices are on the page by design (regen.js leaks); the solver proves exactly one is right */ }
+  else if (p.line) ok(!p.line.accept.some((a) => text.replace(/\s+/g, ' ').toLowerCase().indexOf(a.toLowerCase()) >= 0), what + ': answer not on the student page');
   else if (mod.leak && mod.leak[p.type]) ok(!mod.leak[p.type](p, text, H), what + ': answer not on the student page');
   else if (p.boxes.some((b) => b.symbol)) ok(!/[<>=]/.test(p.frame), what + ': answer not on the student page');
   else if (p.leak === 'joined') ok(text.replace(/\s+/g, ' ').indexOf(p.answer) < 0, what + ': answer not on the student page');

@@ -1,0 +1,18 @@
+{
+ "strand": "statistics-data",
+ "about": "Coverage rules for Statistics and Data: the mean (stats_mean in lessons/regen/strands/measure.js). Built by measure_rules_build.py.",
+ "rules": [
+  {
+   "type": "stats_mean",
+   "grades": "G5",
+   "pattern": "^Find the mean of \\d+(?:, \\d+)* and \\d+\\. \\| (?:Mean = )?$",
+   "note": "Find the mean of 2, 6 and 4."
+  },
+  {
+   "type": "stats_mean",
+   "grades": "G5",
+   "pattern": "^The mean of (\\d+) numbers is \\d+\\. What is the total of the \\1 numbers\\? \\| Total =$",
+   "note": "the total from the mean"
+  }
+ ]
+}

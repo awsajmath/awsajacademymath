@@ -1184,6 +1184,8 @@
   function leaks(p) {
     var text = studentText(p), tk = tokens(text);
     if (p.choices) return false; // the choices are on the page by design; the checker proves exactly one is right
+    // a writing line (p.line): no right way to write the answer may be on the page
+    if (p.line) { var flat = text.replace(/\s+/g, ' ').toLowerCase(); return p.line.accept.some(function (a) { return flat.indexOf(String(a).toLowerCase()) >= 0; }); }
     if (p.boxes.some(function (b) { return b.symbol; })) return (p.frame || '').indexOf(p.answer) >= 0;
     // round: the picture's two end labels are the two candidates (data-cand), as on the lessons' number lines.
     // Exactly two may be shown and the answer must be one of them; everything else on the page is checked as usual.
@@ -1214,7 +1216,18 @@
     if (core.meta && core.meta.answerText) p.answer = String(core.meta.answerText);
     p.key = { answer: p.answer, parts: a.answerParts, mistake: core.mistake || '' };
     if (core.choices) choiceAnswer(p, core.choices);
+    else if (core.line) lineAnswer(p, core.line);
     return p;
+  }
+  // A writing line (Tim, 11 Dec, the answer-style ladder: Easier lettered choices, Same digit boxes with fixed words,
+  // Harder a line): core.line = [every right way to write the answer, the usual one first] ("quarter past 3",
+  // "15 minutes past 3", "3:15"). No digit boxes; the answer is the first way and the key lists them all.
+  function lineAnswer(p, accept) {
+    if (!accept || !accept.length) throw new Error('a line answer needs its right ways');
+    var a = accept.map(String);
+    p.line = { accept: a };
+    p.answer = a[0]; p.answerParts = [a[0]]; p.answerDigits = []; p.boxes = [];
+    p.key = { answer: a.join(' or '), parts: [a[0]], mistake: p.key.mistake };
   }
   // Lettered choices (DESIGN_RULES 2, option 5): blue letter circles A, B, C (D), one choice per line as a
   // list at the bottom of the card. core.choices = { items: [strings], right: index, why?: [the mistake each

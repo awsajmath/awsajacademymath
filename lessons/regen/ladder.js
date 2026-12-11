@@ -34,7 +34,7 @@
     return s;
   }
 
-  var SKIP = { grade: 1, story: 1, avoid: 1, form: 1, which: 1, tier: 1 };
+  var SKIP = { grade: 1, story: 1, avoid: 1, form: 1, which: 1, tier: 1, af: 1 };   // af: the answer form of a formLadder tier
   var CORE = {};
   // the tiers of the lesson's own kind whose problems keep the lesson problem's model (3 codes each)
   function core(type, params) {
@@ -49,7 +49,9 @@
       for (var s = 1; s <= 3 && good; s++) {
         try {
           var q = R.generate(type, Object.assign({}, P, { tier: i }), 'same', 'v' + s), k = measure(q);
-          if (i !== at && modelOf(q) !== model) good = false;
+          // a type whose tiers step through answer forms (def.formLadder: lettered choices, digit boxes, a writing line)
+          // keeps its model when only the answer form changes
+          if (i !== at && (R.TYPES[type].formLadder ? modelOf(q).split('+')[0] !== model.split('+')[0] : modelOf(q) !== model)) good = false;
           mx = Math.max(mx, k.max); dp = Math.max(dp, k.dp);
         } catch (e) { good = false; }
       }
@@ -58,7 +60,8 @@
     // easy to hard by size (the band of the biggest number, then decimal places), the type's own order within a band;
     // a level below the lesson's own that is bigger than the grade (and the lesson problem) is not an easier level: left out
     var b = function (i) { return band(size[i].max) * 10 + size[i].dp; };
-    tiers.sort(function (x, y) { return (b(x) - b(y)) || (x - y); });
+    // (def.formLadder: the type's own tier order is already easy to hard, form by form)
+    if (!R.TYPES[type].formLadder) tiers.sort(function (x, y) { return (b(x) - b(y)) || (x - y); });
     var r = rangeOf(P.grade), own = size[at] || { max: 0, dp: 0 };
     var ai = tiers.indexOf(at);
     tiers = tiers.filter(function (i, j) { return j >= ai || (size[i].max <= Math.max(r.max, own.max) && size[i].dp <= Math.max(r.dp, own.dp) && size[i].max <= Math.max(own.max, 10) * 10); });
