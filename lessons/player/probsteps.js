@@ -2057,7 +2057,7 @@
     if (m && m.kind === 'parts' && keys.length) {
       const drawn = [].concat(...m.parts.filter(Boolean).map(p => [p.a, p.b, p.r, p.ans, p.start, p.end, p.total, p.g, p.each].concat((p.hops || []).map(h => h.to)))).filter(x => typeof x === 'number');
       const said = nums(last).concat(...seqs.map(e => e.r)).filter(x => x != null), given = nums(text);
-      if (nums(keys.join(' ')).some(k => said.some(x => near(x, k)) && !given.some(x => near(x, k)) && !drawn.some(x => near(x, k)))) return 'picture';
+      if (nums(keys.join(' ')).some(k => said.some(x => near(x, k)) && !given.some(x => near(x, k)) && !drawn.some(x => near(x, k)))) return picOnly ? 'part' : 'picture';   // part of it drawn: kept (better than no picture)
     }
     return '';
   }
