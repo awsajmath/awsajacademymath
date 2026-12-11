@@ -1,0 +1,30 @@
+{
+ "slug": "g3-hours-minutes-and-seconds",
+ "scripts": {
+  "ceffb6a338": "6 × 7 is / 5 groups of 7 / and *1 more group*. | 5 × 7 = 35. / 35 + 7 = [42]. / So 6 × 7 = [42].",
+  "9f9fad274c": "The long hand / counts minutes / in *5s*. | 7 fives is [35]. / It is [4:35].",
+  "7efd8b53c4": "*Perimeter* is / the distance around. / I add all the sides. | 6 + 4 = 10. / 10 + 10 = [20]. / The perimeter is [20] cm.",
+  "e3ace08608": "10 ones make 1 ten. / 10 tens make *1 hundred*. | 6 + 5 = 11. / 5 + 7 + 1 = 13. / 456 + 275 = [731].",
+  "dc709f13a5": "The minute hand / goes around once / in *1 hour*. | 1 hour = [60] minutes.",
+  "69790d4442": "6 × 60 is / *10 times* 6 × 6. | 6 × 6 = 36. / So 6 × 60 = [360].",
+  "ee02f1f1c1": "The short hand / shows the *hour*. / The minute hand on 2 is 10. | It is [3:10].",
+  "3b180b8522": "Time goes up / in *60s*, not 10s. / 1 minute is 60 seconds. | 60 × 3 = [180]. / 3 minutes = [180] seconds.",
+  "595c3c1191": "1 minute is 60 seconds. / Big to small: / I *multiply*. | 60 × 3 = [180]. / 3 minutes = [180] seconds.",
+  "017b638735": "60 seconds is 1 minute. / Small to big: / I *divide*. | 360 ÷ 60 = [6]. / 360 seconds = [6] minutes.",
+  "8b7cb45e75": "I *jump* to 12:00 first. / Then I add the rest. | 11:49 + 11 = 12:00. / 52 − 11 = [41]. / 12:00 + 41 = [12:41].",
+  "3dc2bf8a14": "1 hour is 60 minutes. / Big to small: / I *multiply*. | 60 × 4 = [240]. / 4 hours = [240] minutes.",
+  "4a19bc26d2": "I change both / to *one unit*. / 3 hours = 180 minutes. | 200 is greater than 180. / [200 minutes] is longer.",
+  "7f765c8750": "I *jump* to 12:00 first. / Then I add the rest. | 11 + 41 = 52. / It is [12:41]. / Long hand just past [8].",
+  "aa0da5c6cd": "Time is *not* / in 10s. | 1 minute = [60] seconds, / not 100. / It is [false].",
+  "f2244662a5": "1 minute is 60 seconds. / Big to small: / I *multiply*. | 60 × 2 = [120]. / 2 minutes = [120] seconds.",
+  "fe9c363773": "Small to big: / I *divide* by 60. | 300 ÷ 60 = [5]. / 300 seconds = [5] minutes.",
+  "76ea85be35": "I *jump* to 10:00 first. / Then I add the rest. | 9:45 + 15 = 10:00. / 50 − 15 = [35]. / The end time is [10:35].",
+  "2cdd33b968": "1 minute is 60 seconds. / Big to small: / I *multiply*. | 60 × 4 = [240]. / 4 minutes = [240] seconds.",
+  "0f73c3ea02": "I change both / to *one unit*. / 360 seconds = 6 minutes. | 6 minutes is longer than 5. / I circle [360 seconds].",
+  "d0bfd1c3d3": "1 day is / *24 hours*. / Big to small: I multiply. | 24 × 3 = [72]. / 3 days = [72] hours.",
+  "c92876897a": "Seconds is *too short*. / Hours is too long. | Brushing teeth takes [2 minutes].",
+  "0241d3de11": "I change both / to *one unit*. / 4 minutes = 240 seconds. | 240 is less than 250. / 4 minutes [<] 250 seconds.",
+  "d52f30bde8": "1 hour is 60 minutes. / Big to small: / I *multiply*. | 60 × 2 = [120]. / I circle [c], 120 minutes.",
+  "ead7b8a511": "I change both / to *one unit*. / 2 minutes = 120 seconds. | 90 is less than 120. / 90 seconds is [shorter]. / Mo is [not right]."
+ }
+}

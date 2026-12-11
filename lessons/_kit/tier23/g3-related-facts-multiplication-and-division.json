@@ -1,0 +1,29 @@
+{
+ "slug": "g3-related-facts-multiplication-and-division",
+ "lines": {
+  "83006b82c9": "Give the first step: 5 × 6 = 30 is written. Student adds 2 more sixes.",
+  "919bf073b9": "Give the first step: 49 rounds to 50 and 32 rounds to 30 are written. Student adds 50 + 30.",
+  "75d15ec3b9": "Smaller: 2 rows of 6 first: 2 × 6 = 12. Then 4 rows of 6.",
+  "0530224b5a": "Give the first step: ones 5 + 8 = 13 is written, with the exchange. Student adds the tens and hundreds.",
+  "3e7a5e81a1": "Pattern first: 1 × 10 = 10, 2 × 10 = 20, 3 × 10 = 30. Then 4 × 10.",
+  "eb53414dee": "Prerequisite first: count in hundreds: 100, 200, 300. Ask, how many hundreds did we say?",
+  "edaab9b2d8": "Choice of 2: 15 or 150. Say it first: 10 tens is 100.",
+  "225fe29603": "Prerequisite first: 3 × 5 = 15 with ones. Then say it with tens: 3 × 5 tens.",
+  "6181105d27": "Fewer: do ones and tens only: 3 × 5 = 15, 3 × 5 tens = 15 tens. Then hundreds.",
+  "9cea773aeb": "Prerequisite first: 18 ÷ 3 = 6 with ones. Then say it with tens: 18 tens ÷ 3.",
+  "36a26f2669": "Give the first step: 4 × 6 tens = 24 tens is written. Student says 24 tens as a number.",
+  "5651a16d35": "Prerequisite first: say 360 is 36 tens. Then 36 tens ÷ 4 = 9 tens.",
+  "22c442e16f": "Prerequisite first: 12 ÷ 3 = 4, then 120 ÷ 3 = 40. Then ask, is 12 ÷ 30 the same?",
+  "d0cfe78057": "Give the fact: 7 × 3 = 21 is written. Student says 7 × 3 tens.",
+  "d28b2f3408": "Fewer: do 80 × 7 only. Say 8 × 7 = 56, so 56 tens.",
+  "7c6d476c37": "Prerequisite first: 21 ÷ 7 = 3 with ones. Then 21 tens ÷ 7.",
+  "524088ae30": "Fewer: check 2 cards only, 60 × 4 = 240 and 6 × 400 = 240. Say each with its unit.",
+  "67e22f5b83": "Prerequisite first: 9 × 7 = 63 and 7 × 9 = 63. Then say 9 × 7 hundreds.",
+  "b86d872a2d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "099bc50a36": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "755481d959": "Give the fact: 5 × 7 = 35 is written. Student says 35 hundreds as a number.",
+  "810cf075a7": "Fewer: do the first one only. Say both sides with units: 48 hundreds and 48 hundreds.",
+  "ee396228a3": "Give the first step: 3 × 400 = 1,200 toys is written. Student shares 1,200 into 6 boxes.",
+  "f9a43b0397": "Fewer: write 2 facts, 90 × 3 and 270 ÷ 3. Say 9 tens × 3 = 27 tens first."
+ }
+}

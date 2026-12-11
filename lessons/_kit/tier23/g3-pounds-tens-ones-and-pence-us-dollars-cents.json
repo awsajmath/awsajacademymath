@@ -1,0 +1,28 @@
+{
+ "slug": "g3-pounds-tens-ones-and-pence-us-dollars-cents",
+ "lines": {
+  "2b49e554bd": "Give the fact: 5 × 7 = 35 is written. Student adds 3 more 7s.",
+  "a584ec5826": "Prerequisite first: count the equal parts (8). Then count the shaded parts (3).",
+  "89f5262b64": "Smaller: a square with 2 cm sides first (2 + 2 + 2 + 2). Then 6 cm sides.",
+  "55eb67c602": "Prerequisite first: round 362 to the nearest 100. Then 4,362.",
+  "cfe69bc56f": "Pattern first: count 10 dh coins in 10s to 100. Then say 100 dh make QR 1.",
+  "26eb9471bb": "Fewer: count the full columns only (10, 20, 30). Then add the 4.",
+  "679c2052c2": "Prerequisite first: what is the 7 worth in 76? Then in 376.",
+  "9161895e56": "Smaller: QR 1 and 5 dh first. Then QR 4 and 54 dh.",
+  "c1e55f1d55": "Smaller: 1 hundred square and 4 small squares first (QR 1 and 4 dh). Then this one.",
+  "7b4c14f65f": "Fewer: count the coins only: 50, 75, 85, 86, 87. Then add the note.",
+  "a313c74bb8": "Point: student points to the 10 on one coin and the 1 on the other, then reads each amount.",
+  "49a5fdae44": "Partly done: QR 10 is in the riyals tens column. Student places the rest.",
+  "6445eace89": "Smaller: 21 dh = 20 dh + 1 dh first. Then 41 dh.",
+  "60808eb8c3": "Fewer: count the full columns only (50). Then add the 9.",
+  "cc0cd539a9": "Fewer: count the notes only (QR 6). Then the coins in 10s.",
+  "f015bce571": "Fewer: count the notes only (QR 11). Then the coins: 50, 60, 70.",
+  "b44c8e199a": "Choice of 2: a) QR 3 + 70 dh or b) QR 3 + 7 dh. Ask, is 7 dh 7 ones or 7 tens?",
+  "1ef8c5e2d5": "Fewer: check QR 2 + 50 dh and QR 25 only. Say QR 2 and 50 dh first.",
+  "4a1a69beb0": "Give the first step: Huda, QR 5 and 75 dh, is written. Student finds Ali, then adds.",
+  "55d728b2a1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cda0d6e555": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ed51b723fb": "Pair it: a 10 dh coin and a 1 dh coin. Ask, which is more? Then decide.",
+  "cd854a9e81": "Give the first step: 50 dh is drawn. Student finds 3 coins that make 60 dh."
+ }
+}

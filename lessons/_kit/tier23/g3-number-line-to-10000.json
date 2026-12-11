@@ -1,0 +1,30 @@
+{
+ "slug": "g3-number-line-to-10000",
+ "lines": {
+  "516b259f35": "Give the first step: 5 × 6 = 30 is written. Student adds 2 more 6s.",
+  "4b045eb1b4": "Smaller: 1 eighth and 2 eighths first. Ask, which has more parts?",
+  "99f6fdd022": "Choice of 2: 400 or 500? Point to 460 on a 400 to 500 line, then say which is closer.",
+  "e3f93c2d5c": "Fewer: count the 2 coins only (50, 75). Then add the QR 1 note.",
+  "e76a001beb": "Smaller: halfway between 0 and 10 first (5). Then 0 and 1,000.",
+  "a44989a41d": "Smaller: 10 ÷ 5 first (2). Then 10 hundreds ÷ 5.",
+  "1c6af2d582": "Smaller: a line with 2 gaps first. Ask, how many gaps? Then 5.",
+  "c744d4f9fa": "Smaller: a 0 to 10 line with 10 intervals first (1 each). Then 0 to 10,000.",
+  "742128e1a3": "Prerequisite first: 10 ÷ 10 = 1, so 10,000 ÷ 10 = 1,000. Then count on in 1,000s.",
+  "b3587102f0": "Smaller: halfway between 6 and 7 first (6 and a half). Then 6,000 and 7,000.",
+  "7f23ecc021": "Prerequisite first: 10 hundreds ÷ 5 = 2 hundreds. Then count on in 200s.",
+  "0a1b04d0b4": "Fewer: read 8,600 only. Count on in 200s from 8,000.",
+  "056dcdffa3": "Point: number each gap 1 to 5 above the line. Then 500 ÷ 5.",
+  "85707a3fce": "Fewer: place 3,000 only. Count 3 jumps from 0.",
+  "978d48248e": "Prerequisite first: half of 1,000 is 500. Then 3,000 + 500.",
+  "6c122e87de": "Give the first step: each interval is 1,000 is written. Student counts on to each arrow.",
+  "461e4d8af7": "Give the first step: each interval is 500 is written. Student counts on in 500s.",
+  "c3c11ac674": "Point: count the gaps in 5s together (20). Then ask, 10,000 ÷ 20?",
+  "59e6a3340f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5a1772f8e2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "abd227343c": "Give the first step: each interval is 100 is written. Student counts on from 1,000.",
+  "febcc2e3d7": "Say it first: count in 1,000s from 5,000 to 9,000 together. Then write.",
+  "ee753c1d35": "Smaller: 0 to 100 in 10 intervals first (10 each). Then 7,100 to 7,200.",
+  "66850e383e": "Give the first step: each interval is 200 is written. Student counts on from 2,200.",
+  "5ca12ee7ac": "Give the first step: the jump is 100 is written. Student writes 1 less and 1 more jump."
+ }
+}

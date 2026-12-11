@@ -1,0 +1,30 @@
+{
+ "slug": "g3-divide-a-number-by-1-and-itself",
+ "scripts": {
+  "5d05767cc7": "I add the *ones*, / then the tens. | 3 + 5 = 8. / 60 + 20 = 80. / 63 + 25 = [88].",
+  "9e91b2933f": "The parts are / the *same size*. / More parts is more. | [5 eighths] is greater / than 3 eighths.",
+  "5dcf391fb5": "Minute hand on 6 / is *30 minutes*. | The hour is [4]. / It is [4:30].",
+  "9270a06c68": "I count the *riyals* first, / then the dirhams. | 25 + 10 = [35] dh. / QR [1] and [35] dh.",
+  "dc118e9a88": "1 group of 8 / is 8. / × 1 *stays the same*. | 8 × 1 = [8].",
+  "f88bc838d4": "*Divide* asks: / how many groups of 2? | 6 in groups of 2 / is [3] groups. / 6 ÷ 2 = [3].",
+  "57d668a5e3": "*Divide undoes multiply*. | 3 × 4 = 12, / so 12 ÷ 4 = [3].",
+  "01584cd435": "÷ 1 *stays the same*. / A number ÷ itself / is *1*. | 4 ÷ 1 = [4]. / 4 ÷ 4 = [1]. / [1] group of 4 in 4.",
+  "74b6d179fe": "Divide by 1: / the number *stays the same*. | 1 group of [6]. / There are [6] ones in 6. / 6 ÷ 1 = [6].",
+  "a9387f9a3c": "3 apples, / 3 children: / *1 each*. | 3 ÷ 3 = [1]. / Each child gets [1] apple.",
+  "c1ba1e04dd": "One fact / gives a *fact family*. / Same 3 numbers. | 1 × 7 = [7]. / 7 ÷ [1] = 7. / 7 ÷ 7 = [1].",
+  "fef05de94c": "Divide by 1: / the number *stays the same*. | There are [8] ones in 8. / 8 ÷ 1 = [8].",
+  "eddf6cbab2": "A number ÷ *itself* / is 1. | I circle [5 ÷ 5] / and [12 ÷ 12]. / Both are [1].",
+  "397098ddc0": "*One step* / at a time. | 9 ÷ 1 = [9]. / 9 ÷ 3 = [3]. / It is [true].",
+  "c696c82dea": "÷ 1 *stays the same*. / A number ÷ itself / is *1*. | 4 ÷ 1 = [4]. / 4 ÷ 4 = [1]. / 4 is [greater] than 1.",
+  "a638fd7cb5": "1 cookie on each plate / is *groups of 1*. | 5 ÷ 1 = [5]. / There are [5] plates.",
+  "b043b1434e": "A number ÷ *itself* / is 1. | 11 ÷ 11 = [1]. / I circle [1].",
+  "c7445f7ad0": "Divide by 1: / the number *stays the same*. | 13 ÷ 1 = [13].",
+  "d6931c1325": "A number ÷ *itself* / is 1. | 8 ÷ 8 = [1]. / 9 ÷ 9 = [1]. / 8 ÷ 8 [=] 9 ÷ 9.",
+  "564e5ed69e": "*One step* / at a time. | 30 ÷ 1 = [30]. / 30 ÷ 6 = [5].",
+  "9056f68c63": "÷ 1 *stays the same*. / A number ÷ itself / is *1*. | 20 ÷ 1 = [20]. / 9 ÷ 9 = [1].",
+  "f044c21e0e": "The *whole* comes first. / Order matters / in division. | 5 ÷ 1 = [5]. / 1 ÷ 5 is not 5. / I circle [No].",
+  "8e1a12d164": "÷ 1 *stays the same*. / A number ÷ itself / is *1*. | [18] ÷ 1 = 18. / 15 ÷ [15] = 1.",
+  "175fabfd44": "1 card for each child / is *groups of 1*. | 16 ÷ 1 = [16]. / There are [16] children.",
+  "34539fb1fa": "The *whole* comes first. / The whole is 14 cards. | Noor has the [wrong order]. / 14 ÷ 1 = [14]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-add-up-to-two-4-digit-numbers-no-exchange",
+ "lines": {
+  "fbe65d2edf": "Prerequisite first: count in 4s to 24 on fingers. Then say 6 × 4.",
+  "9d5f089f97": "Smaller: read XI and XV first (11 and 15). Then IV, then XIV.",
+  "47e9e6980d": "Smaller: 45 − 2 first. Then 85 − 42.",
+  "bebc7ba1e8": "Smaller: 30 minutes after 4:00 first (4:30). Then after 4:15.",
+  "690ef2f699": "Smaller: 27 + 51 first. Then 327 + 251.",
+  "1fbf9bdebd": "Smaller: the 5 in 532 first. Then the 5 in 2,532.",
+  "2bbaf8325a": "Smaller: 6 + 1 and 6 + 2 first. Then 6 + 3.",
+  "3cb046e985": "Fewer: add the ones only, 1 one + 2 ones. Then the tens.",
+  "d0ed4038b9": "Smaller: 151 + 312 first. Then put the thousands back.",
+  "97c1446751": "Choice of 2: does the 8 go under the ones or the tens? Then add.",
+  "a39594f79a": "Smaller: 123 + 75 first. Then 3,123 + 3,075.",
+  "7f4148379b": "Fewer: add the ones and tens only (36). Then hundreds and thousands.",
+  "ef04c0c544": "Prerequisite first: 2 + 0 = 2. Then 4,122 + 2,605.",
+  "f679cc28b5": "Smaller: 702 + 25 first, ones under ones. Then 5,702 + 125.",
+  "954486e430": "Fewer: find the tens digit only: 3 + ? = 5.",
+  "1758b5bc33": "Smaller: 23 + 54 first. Then 1,423 + 2,354.",
+  "59e05909dc": "Smaller: 105 + 452 first. Then put the thousands back.",
+  "3631951992": "Partly done: 247 is lined up under 1,032. Student adds from the ones.",
+  "491ebda30d": "Fewer: do step 1 only, 1,323 + 230 = 1,553. Then give 1,323 + 1,553.",
+  "840f21f470": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1b1c78aa59": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6d9dfb89a4": "Fewer: count the ones and tens only. Then hundreds and thousands.",
+  "ca1fcf116d": "Smaller: 307 + 60 first. Then 3,007 + 560.",
+  "a2a48487fa": "Smaller: 550 + 302 first. Then 1,550 + 1,302.",
+  "8827c1f9ba": "Fewer: find the ones digit only: 7 + ? = 8."
+ }
+}

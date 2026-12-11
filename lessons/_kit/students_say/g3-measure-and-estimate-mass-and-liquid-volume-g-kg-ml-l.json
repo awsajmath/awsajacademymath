@@ -1,0 +1,30 @@
+{
+ "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+ "scripts": {
+  "c07c7822f0": "10 ones make 1 ten. / I *exchange* 10 ones. | 6 + 5 = [11]. / 3 + 4 + 1 = [8]. / 36 + 45 = [81].",
+  "b5ffb23d71": "*Area* is rows / times squares in a row. | 4 × 5 = [20]. / The area is [20] square cm.",
+  "3d55b861c7": "*Perimeter* is the distance / all the way around. / I add all 4 sides. | 6 + 2 = 8. / 8 + 8 = [16]. / The perimeter is [16] cm.",
+  "a4a37436e4": "9 is 1 less than 10. / 7 × 9 is 7 × 10 / *take away* 7. | 7 × 10 = 70. / 70 − 7 = [63]. / 7 × 9 = [63].",
+  "ac0b337dc5": "Each jump is / *1 hundred* more. | 100, 200, [300].",
+  "925d9d0638": "50 is *half* / of 100. | 100 + 50 = [150].",
+  "7030b72584": "*Heavier* means / more mass. | A melon is heavier / than an apple. / I circle [B].",
+  "8524ef5dd1": "A scale is / a *number line*. / I find what each line is worth. | A little liquid is [mL]. / A lot is [L].",
+  "0b934bf562": "Each long line / is *100 grams*. / I count to the pointer. | 100, 200, 300, 400. / It is [400] g.",
+  "4d2248f579": "Labels go up in 200s. / Each line is *100 mL*. / I look at the top. | 200, 400, 600. / It is [600] mL.",
+  "6f49c20155": "A *little* liquid is mL. / A *lot* is L. | A cup is [250 mL]. / A bucket is [10 L].",
+  "2b2b1378f0": "I count *kilograms* / to the pointer. | 1, 2, 3. / It is [3] kg.",
+  "2f76552489": "Halfway between 100s / is *50*. | Between 300 and 400 / is [350]. / It is [350] mL.",
+  "813acf5ca2": "*Light* things are grams. / *Heavy* things are kilograms. | A paper clip is [g]. / A bag of rice is [kg].",
+  "201dc09cab": "Both are in kg, / so I *add*. | 5 + 3 = [8]. / The total is [8] kg.",
+  "e0f8809218": "Each long line / is *100 grams*. / I count to the pointer. | 100, 200. / It is [200] g.",
+  "945d53137f": "Halfway between 100s / is *50*. | Between 700 and 800 / is [750]. / It is [750] g.",
+  "cd049d49f7": "Equal bags: I *multiply*. / Uses some: I *take away*. | 4 × 2 = [8] kg. / 8 − 3 = [5] kg. / [5] kg is left.",
+  "909c917a03": "Halfway between 100s / is *50*. | Between 400 and 500 / is [450]. / It is [450] g.",
+  "c607f45f49": "*Heavy* things / are kilograms. | A melon is heavy. / I circle [2 kg].",
+  "2eba1edefa": "Each line is *100 mL*. / I look at the top. | It is [800] mL.",
+  "8d5a7549e8": "I compare with / things I *know*. / A big bottle is about 1 L. | 100 L fills a bath. / I circle [1 L].",
+  "a659394246": "*Light* things are grams. / *Heavy* things are kilograms. | 3 g is 3 paper clips. / A bag is about [3 kg]. / It is [false].",
+  "f4a9f4da65": "Poured out is / a *part*. / What is left is the other part. | 900 − 350 = [550]. / [550] mL is left.",
+  "c46e8ee012": "*Divide* is sharing equally. | 20 ÷ 4 = [5]. / [5] L in each bucket."
+ }
+}

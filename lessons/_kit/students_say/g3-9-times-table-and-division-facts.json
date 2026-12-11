@@ -1,0 +1,30 @@
+{
+ "slug": "g3-9-times-table-and-division-facts",
+ "scripts": {
+  "240d92bc62": "6 *groups* of 5. / It is half of 6 × 10. | 5, 10, 15, 20, 25, 30. / 6 × 5 = [30].",
+  "999e70e4f1": "8 groups of 10 / is *8 tens*. | 8 × 10 = [80].",
+  "7e5efb0365": "QR 1 is 100 dh. / I add the *coins*. | 50 dh + 25 dh / is [75] dh. / QR 1 and [75] dh.",
+  "47386f1f31": "Each multiple of 6 / is *6 more*. | 18 + 6 = [24]. / 6, 12, 18, [24].",
+  "e4d9b3a09b": "4 groups of 10 / is *4 tens*. | 4 × 10 = [40].",
+  "455a25dce2": "9 is *1 less* than 10. / 3 × 10 = 30. | 30 − 3 = [27]. / 3 × 9 = [27].",
+  "f4e09144f1": "*Divide undoes multiply*. / 3 × 9 = 27. | 27 ÷ 9 = [3].",
+  "c0870faf33": "9 is *1 less* than 10. / I multiply by 10, / then take away 1 group. | 4 × 10 = 40. / 40 − 4 = [36]. / So 4 × 9 = [36].",
+  "ffe250fbac": "Add 9 is / add 10, *take away 1*. / Tens up 1, ones down 1. | 9, 18, 27, / [36], [45], [54].",
+  "9092ab2735": "9 is *1 less* than 10. / I take away 1 group of 4. | 4 × 10 = [40]. / 40 − 4 = [36]. / 4 × 9 = [36].",
+  "2821948118": "2 rows of 9 / gives *4 facts*. | Both × facts are [18]. / 18 ÷ 9 = [2]. / 18 ÷ 2 = [9].",
+  "6ad70cea23": "Add 9 is / add 10, *take away 1*. | 27 + 9 = [36]. / 45 + 9 = [54].",
+  "6c957f80aa": "9 is *1 less* than 10. / *Divide undoes multiply*. | 7 × 10 = [70]. / 70 − 7 = [63]. / 63 ÷ 9 = [7].",
+  "90b6395ed0": "9 is 3 × 3. / I *3 times* the 3s fact. | 4 × 3 = 12. / 12 + 12 + 12 = [36]. / 4 × 9 = [36].",
+  "b57c10712e": "A *multiple* of 9 / is in the 9s count. | I circle [27], [36] / and [72]. / 49 is not.",
+  "3cd03e009c": "9 is *1 less* than 10. / I multiply by 10, / then take away 1 group. | 10 × 9 = [90]. / 50 − 5 = 45. / 5 × 9 = [45].",
+  "db30921faf": "9 is *1 less* than 10. / I take away 1 group of 6. | 6 × 10 = [60]. / 60 − 6 = [54]. / 6 × 9 = [54].",
+  "c382184a2d": "First I *multiply*. / Then I take away 10. | 6 × 9 = [54]. / 54 − 10 = [44]. / [44] eggs are left.",
+  "f4677bda70": "*Divide undoes multiply*. / I count in 9s. | 8 × 9 = [72]. / 36 ÷ 9 = [4].",
+  "939813b42b": "9 is *1 less* than 10. / 3 × 10 = 30. | 30 − 3 = [27]. / 3 × 9 = [27].",
+  "49b594160a": "*Divide undoes multiply*. / I think of the 9s fact. | 18 ÷ 9 = [2]. / 45 ÷ 9 = [5].",
+  "1dad0b51bb": "I count in 9s. / Add 9 is / add 10, *take away 1*. | [9], 18, 27, / [36], 45, [54].",
+  "a9a99c087c": "*Divide undoes multiply*. | [9] × 9 = 81. / 72 ÷ [9] = 8.",
+  "677158cd3b": "I check *each fact* / with the 9s count. | 1 × 9 = 9: [true]. / 9 × 6 = 56: [false]. / 63 ÷ 9 = 7: [true].",
+  "a599703b36": "9 × 5 is / *1 group of 5 less* / than 10 × 5. | 10 × 5 = [50]. / 50 − 5 = [45]. / 9 × 5 = [45], not 50."
+ }
+}

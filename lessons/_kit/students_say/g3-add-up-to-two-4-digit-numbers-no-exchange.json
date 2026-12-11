@@ -1,0 +1,30 @@
+{
+ "slug": "g3-add-up-to-two-4-digit-numbers-no-exchange",
+ "scripts": {
+  "fbe65d2edf": "6 equal *groups* of 4. | 4, 8, 12, 16, 20, 24. / 6 × 4 = [24].",
+  "9d5f089f97": "X is 10. / I before V / is *1 less* than 5. | IV is [4]. / 10 + 4 = [14]. / XIV is [14].",
+  "47e9e6980d": "I subtract the *ones*, / then the tens. / No exchange. | 5 − 2 = 3, / 8 − 4 = 4. / 85 − 42 = [43].",
+  "bebc7ba1e8": "30 minutes is *half an hour*. / The minute hand goes half way. | 30 minutes after 4:15 / is [4:45].",
+  "690ef2f699": "*Ones under ones*, / tens under tens. / I start with the ones. | 327 + 251 = [578].",
+  "1fbf9bdebd": "The digit's *place* / gives its value. | Ones, tens, hundreds. / The 5 is in the [hundreds].",
+  "2bbaf8325a": "I start at 6 / and *count on* 3. | 7, 8, 9. / 6 + 3 = [9].",
+  "3cb046e985": "Ones join *ones*. / Tens join tens. / I start with the ones. | 1 one + 2 ones / = [3] ones.",
+  "d0ed4038b9": "Ones join *ones*. / Tens join tens. | 1 + 2 = 3 ones. / 2,151 + 4,312 = [6,463].",
+  "97c1446751": "358 has no thousands. / I line up / from the *ones*. | 5,231 + 358 = [5,589].",
+  "a39594f79a": "*In total* means add. / The 0 holds the place. | 3,123 + 3,075 = [6,198]. / He runs [6,198] m.",
+  "7f4148379b": "Counters and digits / *match* in every place. | 3,214 + 5,122 = [8,336].",
+  "ef04c0c544": "2 tens + 0 tens / is *2 tens*. | 4,122 + 2,605 = [6,727].",
+  "f679cc28b5": "*Ones under ones*. / The 5 goes / under the ones. | 5,702 + 125 = [5,827]. / Tiny is [not] correct.",
+  "954486e430": "I use the *total*. / What adds to make / each digit? | [4] + 5 = 9. / 3 + [2] = 5. / The digits are [4] and [2].",
+  "1758b5bc33": "*Ones under ones*. / I start with the ones. | 1,423 + 2,354 = [3,777].",
+  "59e05909dc": "0 tens + 5 tens / is *5 tens*. | 6,105 + 3,452 = [9,557].",
+  "3631951992": "247 has no thousands. / The 7 goes / under the *ones*. | 247 + 1,032 = [1,279].",
+  "491ebda30d": "*Two steps*: / Yusuf first, / then add both. | 1,323 + 230 = [1,553]. / 1,323 + 1,553 = [2,876]. / [2,876] points altogether.",
+  "840f21f470": "*Ones under ones*. / I start with the ones. | 4,135 + 2,614 = [6,749].",
+  "1b1c78aa59": "573 has no thousands. / I line up / from the *ones*. | 6,214 + 573 = [6,787].",
+  "6d9dfb89a4": "I count the counters / in *each place*. | [3] ones, [4] tens, / [7] hundreds, [3] thousands. / 2,312 + 1,431 = [3,743].",
+  "ca1fcf116d": "The 0s / *hold the places*. / 560 lines up from the ones. | 3,007 + 560 = [3,567].",
+  "a2a48487fa": "*More* books: I add. / I start with the ones. | 1,550 + 1,302 = [2,852]. / The school has [2,852] books.",
+  "8827c1f9ba": "I use the *total*. / What adds to make / each digit? | 7 + [1] = 8. / [1] + 8 = 9. / The digits are [1] and [1]."
+ }
+}

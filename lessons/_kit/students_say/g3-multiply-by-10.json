@@ -1,0 +1,30 @@
+{
+ "slug": "g3-multiply-by-10",
+ "scripts": {
+  "e111d94b02": "6 × 8 is / 5 × 8 and *1 more 8*. | 5 × 8 = 40. / 40 + 8 = [48]. / 6 × 8 = [48].",
+  "49a1311106": "I *exchange* 10 tens / for 1 hundred. | 7 + 5 = 12 tens. / 4 + 1 + 1 = [6]. / 472 + 156 = [628].",
+  "e158c4775c": "I count the *riyals* first, / then the dirhams. | 5 + 1 = [6] riyals. / 50 + 10 = [60] dirhams. / It is [QR 6 and 60 dh].",
+  "99ab6e3cf7": "The short hand / shows the *hour*. / I count the minutes in 5s. | The long hand is on 7: / [35] minutes. / It is [11:35].",
+  "37947f4649": "10 ones make / *1 ten*. | 10, 20, 30, 40, 50. / 5 tens = [50].",
+  "521a4cb56f": "Each step is / *1 more ten*. | 40, 50, [60].",
+  "2c3a463b1e": "The digit's *place* / gives its value. | The 4 is in the tens. / 4 tens is [40].",
+  "818e66c44a": "× 10: each digit moves / *1 place* to the left. / 10 ones make 1 ten. | Ones become [tens]. / Tens become [hundreds].",
+  "5119036211": "5 *groups* of 10. / 10 ones make 1 ten. | 5 tens is [50]. / 5 × 10 = [50].",
+  "65d89fdf53": "× 10: each digit moves / *1 place* to the left. / 0 holds the ones place. | 2 tens become 2 hundreds. / 3 ones become 3 tens. / 23 × 10 = [230].",
+  "f9b0aa7883": "40 is 4 *tens*. / 4 × 3 = 12. / 4 tens × 3 = 12 tens. | 12 tens is [120]. / 40 × 3 = [120].",
+  "c7672cc7e3": "7 *groups* of 10. | 10, 20, 30 ... 70. / 7 × 10 = [70].",
+  "5588586c72": "× 10: each digit moves / *1 place* to the left. | 3 tens become 3 hundreds. / 5 ones become 5 tens. / 35 × 10 = [350].",
+  "fbc22a994f": "70 is 7 *tens*. / 7 × 6 = 42. / 7 tens × 6 = 42 tens. | 42 tens is [420]. / 70 × 6 = [420].",
+  "6c486293df": "× 10 moves each digit / *1 place*, not 2. | 45 × 10 = [450]. / Tiny is [not] right. / I circle [No].",
+  "8c9ee8c2af": "A number × 10 / is that many *tens*. | 4 × 10 = [40]. / 10 × 6 = [60]. / 9 × 10 = [90].",
+  "417b739c09": "60 is 6 *tens*. / 6 × 5 = 30. / 6 tens × 5 = 30 tens. | 30 tens is [300]. / 60 × 5 = [300].",
+  "7fc44139a5": "6 *groups* of 30. / 6 × 3 = 18. / 6 × 3 tens = 18 tens. | 6 × 30 = [180]. / Sara runs [180] m.",
+  "fbd6682e15": "× 10: each digit moves / *1 place* to the left. / 0 holds the ones place. | 2 tens become 2 hundreds. / 6 ones become 6 tens. / 26 × 10 = [260].",
+  "7678a3754b": "50 is 5 *tens*. / 5 × 4 = 20. / 5 tens × 4 = 20 tens. | 20 tens is [200]. / 50 × 4 = [200].",
+  "ccd0a58736": "I use a *fact I know*. / 8 × 2 = 16. / 3 × 9 = 27. | 16 tens: 80 × 2 = [160]. / 27 tens: 30 × 9 = [270].",
+  "9060619564": "7 *groups* of 40. / 7 × 4 = 28. / 7 × 4 tens = 28 tens. | 7 × 40 = [280]. / Omar reads [280] pages.",
+  "1e687b61cc": "× 10: each digit moves / *1 place* to the left. | 3 tens become 3 hundreds. / 1 one becomes 1 ten. / 31 × 10 = [310].",
+  "834438f779": "To go back, / each digit moves / *1 place* to the right. | [14] × 10 = 140. / 10 × [67] = 670.",
+  "eaa7c5a3b2": "10 *times as far*. / Multiply, then *subtract* / to find how much farther. | 60 × 10 = [600] m. / 600 − 60 = [540] m. / Ben walks [540] m farther."
+ }
+}

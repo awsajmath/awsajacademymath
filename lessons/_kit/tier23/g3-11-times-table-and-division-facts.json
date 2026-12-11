@@ -1,0 +1,29 @@
+{
+ "slug": "g3-11-times-table-and-division-facts",
+ "lines": {
+  "6a3de5376d": "Prerequisite first: 1 × 10 = 10 and 2 × 10 = 20. Then 6 × 10.",
+  "793a5c5fa1": "Smaller: 20 + 2 first, then 60 + 6. Say tens, then ones.",
+  "e2b0cd7236": "Choice of 2: is 67 closer to 60 or 70? Point on a line from 60 to 70.",
+  "b50e7079ec": "Give the fact: 6 × 9 = 54 is written. Student says 54 ÷ 6.",
+  "da0e218800": "Pattern first: 10 × 1 = 10, 10 × 2 = 20, 10 × 3 = 30. Then 10 × 7.",
+  "c7baec0572": "Pattern first: 1 × 2 = 2, 1 × 5 = 5. Ask, what do you notice? Then 1 × 7.",
+  "0897c9a666": "Smaller: 22 = 20 + 2 first. Then 44.",
+  "921fec785f": "Smaller: 11 × 2 first: 10 × 2 = 20 and 1 × 2 = 2, so 22. Then 11 × 4.",
+  "b8d0af29cb": "Smaller: 11 × 2 first (20 + 2). Then 11 × 7.",
+  "ae68f5fc0d": "Smaller: 22 ÷ 11 first. Count 11, 22: 2 groups. Then 33 ÷ 11.",
+  "beaf633ea1": "Give the first step: 10 × 5 = 50 and 1 × 5 = 5 are written. Student adds.",
+  "7fcb0277b1": "Prerequisite first: 10 × 12 = 120. Then add 1 more 12.",
+  "4c72a0b1b6": "Fewer: do 66 ÷ 11 only. Count in 11s to 66 on fingers.",
+  "db54ad1b21": "Pattern first: say 11, 22, 33 ... 99. Then show 110. Ask, are the digits the same?",
+  "6b3150685f": "Give the first step: 10 × 3 = 30 is written. Student adds 1 more 3.",
+  "dfeb67bfb5": "Fewer: do 11 × ? = 77 only. Count in 11s to 77 and count the jumps.",
+  "848eb0c468": "Fewer: do step 1 only, 4 × 11 = 44. Then give 44 − 2.",
+  "210c17dcf7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "70a7190aa5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "efbc7fd34b": "Fewer: do 2 × 11 only (20 + 2). Then 6 × 11.",
+  "016917f00f": "Pattern first: 11, 22, 33. Ask, what changes each time? Then fill the track.",
+  "bfb915e2bb": "Fewer: check 22 and 45 only. Count in 11s: 11, 22, 33, 44, 55.",
+  "9d007a2acf": "Fewer: check 11 × 8 = 88 only. Say 80 + 8.",
+  "215baec0cb": "Give the first step: 10 × 11 = 110 is written. Student adds 1 more 11."
+ }
+}

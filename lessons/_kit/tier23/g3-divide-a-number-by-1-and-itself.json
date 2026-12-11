@@ -1,0 +1,30 @@
+{
+ "slug": "g3-divide-a-number-by-1-and-itself",
+ "lines": {
+  "5d05767cc7": "Give the first step: 3 + 5 = 8 is written. Student adds the tens.",
+  "9e91b2933f": "Smaller: 1 eighth or 2 eighths first. Ask, which has more parts?",
+  "5dcf391fb5": "Prerequisite first: show 4:00, then move the minute hand to 6. Say half past.",
+  "9270a06c68": "Fewer: count the 2 coins only first: 25 + 10. Then add the note.",
+  "dc118e9a88": "Pattern first: 2 × 1, 5 × 1, then 8 × 1. Ask, what do you notice?",
+  "f88bc838d4": "Smaller: 4 counters in groups of 2 first. Then 6.",
+  "57d668a5e3": "Give the fact: 3 × 4 = 12 is said aloud. Point to 12, 4 and 3.",
+  "01584cd435": "Act it out: 4 cubes into 1 cup, then 4 cubes into 4 cups. Say how many in each.",
+  "74b6d179fe": "Smaller: 3 ÷ 1 first. Then 6 ÷ 1.",
+  "a9387f9a3c": "Act it out: 3 students each take 1 apple. Then say 3 ÷ 3 = 1.",
+  "c1ba1e04dd": "Fewer: do 1 × 7 and 7 ÷ 7 only. Say: same 3 numbers.",
+  "fef05de94c": "Smaller: 3 ÷ 1 first. Then 8 ÷ 1.",
+  "eddf6cbab2": "Pattern first: 2 ÷ 2, 3 ÷ 3, 4 ÷ 4. Ask, what do you notice? Then circle.",
+  "397098ddc0": "Give the first step: 9 ÷ 1 = 9 is written. Student finds 9 ÷ 3.",
+  "c696c82dea": "Fewer: do 4 ÷ 1 only first. Then 4 ÷ 4, then compare.",
+  "a638fd7cb5": "Smaller: 3 cookies, 1 on each plate, first. Then 5.",
+  "b043b1434e": "Pattern first: 2 ÷ 2, 5 ÷ 5, then 11 ÷ 11.",
+  "c7445f7ad0": "Pattern first: 3 ÷ 1, 5 ÷ 1, then 13 ÷ 1.",
+  "d6931c1325": "Fewer: find 8 ÷ 8 only first. Then 9 ÷ 9, then compare.",
+  "564e5ed69e": "Give the first step: 30 ÷ 1 = 30 is written. Student finds 30 ÷ 6.",
+  "9056f68c63": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f044c21e0e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8e1a12d164": "Fewer: do ? ÷ 1 = 18 only. Say: divide by 1 stays the same.",
+  "175fabfd44": "Smaller: 4 cards, 1 for each child, first. Then 16.",
+  "34539fb1fa": "Choice of 2: 14 ÷ 1 or 1 ÷ 14? Ask, which number is the whole?"
+ }
+}

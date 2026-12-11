@@ -1,0 +1,30 @@
+{
+ "slug": "g3-subtract-from-whole-amounts",
+ "lines": {
+  "01a4d93175": "Prerequisite first: 11 − 6 = 5 alone. Then 81 − 46, exchange 1 ten.",
+  "657a14a3a0": "Smaller: 2 rows of 6 first (12). Then 3 rows of 6.",
+  "3e853f14c2": "Pair it: count the sides of a square (4) first. Then the pentagon.",
+  "d743b900b2": "Fewer: say the note only: QR 5. Then add the coin: 25 dh.",
+  "8635c2a1eb": "Smaller: 1 whole in halves first (2 halves). Then in fifths.",
+  "b9149ac00e": "Smaller: 4 eighths − 2 eighths first. Then 8 eighths − 2 eighths.",
+  "08ab53ecce": "Prerequisite first: 4 fourths make 1 whole. Then count 2 groups of 4 fourths.",
+  "255ed47775": "Smaller: 1 − 7 eighths first (1 eighth). Then 2 − 7 eighths.",
+  "7c5d539535": "Say it first: 1 whole is 10 tenths. Then take 3 tenths.",
+  "d5a3c18943": "Smaller: 1 − 3 fifths first (2 fifths). Then 2 − 3 fifths.",
+  "c58ff3d67d": "Give the split: 10 eighths is 1 whole and 2 eighths is written. Student takes each part from 2.",
+  "96cf5da0d1": "Say it first: 1 whole is 8 eighths. Then take 5 eighths.",
+  "d746cd8f3c": "Give the split: 5 thirds is 1 whole and 2 thirds is written. Student takes each part from 3.",
+  "43a8419f53": "Smaller: 1 − 2 fifths first (3 fifths). Then ask, is 3 − 2 fifths more than 1 or less than 1?",
+  "a4ff27414b": "Smaller: 1 − ? = 5 eighths first (3 eighths). Then 2 − ? = 1 and 5 eighths.",
+  "ecb9ae75d7": "Say it first: 1 = 3 thirds. Then take 2 thirds.",
+  "83bf27da6f": "Smaller: 1 − 2 thirds first (1 third). Then 2 − 2 thirds.",
+  "866e079fca": "Smaller: 1 − 5 sevenths first (2 sevenths). Then keep 3 wholes for 4 − 5 sevenths.",
+  "cfc581d8ec": "Give the first step: 2 and 1 fourth liters poured is written. Student finds 4 − 2 and 1 fourth.",
+  "49abd62e6c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "eb7266f6e9": "Smaller: 1 − 5 sevenths first (2 sevenths). Then 2 − 5 sevenths.",
+  "df21181812": "Give the split: 8 fifths is 1 whole and 3 fifths is written. Student takes each part from 3.",
+  "7ba8cf708d": "Smaller: 1 pie − 5 eighths first (3 eighths). Then 4 pies − 5 eighths.",
+  "02811c78dc": "Smaller: 1 − ? = 3 eighths first (5 eighths). Then 4 − ? = 3 and 3 eighths.",
+  "e0c2d18e60": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

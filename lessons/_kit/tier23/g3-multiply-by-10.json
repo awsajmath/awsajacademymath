@@ -1,0 +1,30 @@
+{
+ "slug": "g3-multiply-by-10",
+ "lines": {
+  "e111d94b02": "Give the first step: 5 × 8 = 40 is written. Student adds 1 more 8.",
+  "49a1311106": "Smaller: 72 + 56 first (12 tens, exchange). Then 472 + 156.",
+  "e158c4775c": "Fewer: count the notes only (QR 6). Then count the coins.",
+  "99ab6e3cf7": "Give the first step: the hour is 11 is written. Student counts the minutes in 5s.",
+  "37947f4649": "Smaller: 2 tens first (10, 20). Then 5 tens.",
+  "521a4cb56f": "Say it first: count in 10s to 30 together. Then 40, 50, ?",
+  "2c3a463b1e": "Smaller: the 4 in 42 first (4 tens). Then the 4 in 142.",
+  "818e66c44a": "Smaller: 2 × 10 first (2 ones become 2 tens). Then 23 × 10.",
+  "5119036211": "Smaller: 2 tens first (10, 20). Then 5 tens.",
+  "65d89fdf53": "Smaller: 3 × 10 first (3 ones become 3 tens). Then 23 × 10.",
+  "f9b0aa7883": "Give the fact: 4 × 3 = 12 is written. Student says 12 tens, then 120.",
+  "c7672cc7e3": "Smaller: 3 groups of 10 first (10, 20, 30). Then 7.",
+  "5588586c72": "Smaller: 5 × 10 first (5 ones become 5 tens). Then 35 × 10.",
+  "fbc22a994f": "Give the fact: 7 × 6 = 42 is written. Student says 42 tens, then 420.",
+  "6c486293df": "Prerequisite first: 5 × 10 = 50. Ask, how many places did the 5 move? Then 45 × 10.",
+  "8c9ee8c2af": "Fewer: do 4 × 10 only. Count in 10s on fingers.",
+  "417b739c09": "Give the fact: 6 × 5 = 30 is written. Student says 30 tens, then 300.",
+  "7fc44139a5": "Give the fact: 6 × 3 = 18 is written. Student says 18 tens, then 180 m.",
+  "fbd6682e15": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7678a3754b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ccd0a58736": "Fewer: do 80 × 2 only. Give the fact 8 × 2 = 16.",
+  "9060619564": "Give the fact: 7 × 4 = 28 is written. Student says 28 tens, then 280.",
+  "1e687b61cc": "Smaller: 1 × 10 first (1 one becomes 1 ten). Then 31 × 10.",
+  "834438f779": "Fewer: do ? × 10 = 140 only. Choice of 2: 14 or 140?",
+  "eaa7c5a3b2": "Fewer: find Ben's 60 × 10 only. Then ask, how much more than 60?"
+ }
+}

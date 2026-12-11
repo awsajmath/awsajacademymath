@@ -1,0 +1,30 @@
+{
+ "slug": "g3-perimeter-of-rectilinear-shapes",
+ "lines": {
+  "c4fa55912d": "Prerequisite first: double 8 = 16. Then double 16 = 32.",
+  "3201ae0ff2": "Smaller: 1 row of 5 first (5 squares). Then 2 rows of 5.",
+  "e9b5d9418e": "Give the fact: 4 × 7 = 28 is written. Student says 28 ÷ 4.",
+  "098ab660f4": "Pattern first: 50 rounds to 100, 150 rounds to 200. Then 750.",
+  "7225ea905b": "Give the first step: 6 + 3 = 9 is written. Student doubles 9.",
+  "a978b56310": "Smaller: count the sides of a rectangle first (4). Then the L shape.",
+  "b00637887a": "Give the first step: 8 + 3 = 11 is written. Student adds 5.",
+  "0725b8cb39": "Smaller: a rectangle first: 4 sides, 4 numbers. Then the 6-sided shape.",
+  "20564a3a49": "Partly done: each side is labeled with its length. Student adds the 6 numbers.",
+  "efbf51db06": "Partly done: 6 + 2 + 3 = 11 is written. Student adds the last 3 sides.",
+  "997d31032a": "Fewer: count the sides only first (8). Then add with the teacher, ticking each side.",
+  "888f9aab6d": "Partly done: each side is labeled (2, 2, 2, 2, 4, 4). Student adds.",
+  "fa33b42434": "Partly done: 8 + 3 + 3 = 14 is written. Student adds the last 3 sides.",
+  "067da71717": "Point: student points to each side as Tiny's numbers are read. Ask, which side has no number?",
+  "79179a9696": "Choice of 2: show only b) 16 cm and c) 18 cm. Student adds, then chooses.",
+  "d068abcfea": "Partly done: each side is labeled (3, 1, 1, 2, 4, 3). Student adds.",
+  "e09218a5ac": "Partly done: 7 + 3 + 4 = 14 is written. Student adds the last 3 sides.",
+  "a397b183d2": "Give the first step: the perimeter is 24 cm is written. Student does 24 − 21.",
+  "c02ded8b2f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "00ae93dddf": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ac9bd12b58": "Partly done: 5 + 2 + 3 = 10 is written. Student adds the last 3 sides.",
+  "b58043786b": "Smaller: count the sides of an L shape first (6). Then the T shape.",
+  "e3f2a3e5f4": "Fewer: look at A and C only. Ask, are all the corners right angles?",
+  "92d89dde1d": "Partly done: 4 + 2 + 2 = 8 is written. Student adds 3, 2 and 5.",
+  "e01758c992": "Give the fact: B is 14 cm is written. Student finds A, then compares."
+ }
+}

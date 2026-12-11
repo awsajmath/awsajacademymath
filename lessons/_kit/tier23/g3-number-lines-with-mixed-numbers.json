@@ -1,0 +1,31 @@
+{
+ "slug": "g3-number-lines-with-mixed-numbers",
+ "lines": {
+  "e7fcd6a610": "Give the first step: 5 × 6 = 30 is written. Student adds 2 more 6s.",
+  "ed1416ae5e": "Fewer: count the notes only (QR 2). Then count the coins.",
+  "34fb9a121f": "Smaller: a 0 to 1 line with 2 intervals first (halves). Then 6.",
+  "e4af217e3b": "Give the fact: 8 × 3 = 24 is written. Student says 24 tens, then 240.",
+  "8e0ebd3a13": "Say it first: count in 10s to 30 together, touching each mark.",
+  "57b618a3d9": "Prerequisite first: count in fifths from 0 to 1 together. Then go past 1.",
+  "ecb630253c": "Smaller: a 0 to 1 line with 2 intervals first (halves). Then 4.",
+  "9e8948e629": "Smaller: a 0 to 1 line with 2 intervals first (halves). Then 4.",
+  "92f8075545": "Act it out: walk a floor line from 4 to 6 in halves, saying each number.",
+  "d43869dacf": "Prerequisite first: a 0 to 1 line in 5 intervals is fifths. Then 3 to 4.",
+  "0a3a191096": "Give the first step: the whole before is 3 is written. Student hops 1 fourth.",
+  "ffab828d4b": "Prerequisite first: the midpoint is 4 eighths. Then ask, is 3 eighths less or more?",
+  "2acf5ae3bd": "Fewer: fill 1 to 2 only (1 and 1 third, 1 and 2 thirds).",
+  "eb38212697": "Fewer: read the first arrow only. Give the whole before: 6.",
+  "5dfec61714": "Fewer: place 5 and 3 fourths only. Start at 5, hop 3.",
+  "8ad9d51edb": "Smaller: 1 mark between 4 and 5 first. Ask, how many intervals? Then 3 marks.",
+  "88c5e1156b": "Say it first: count in fifths from 5 to 6 together. Then write.",
+  "db3a356c4b": "Fewer: read the first arrow only. Hop in eighths from 2.",
+  "513e7913cb": "Fewer: sort 4 and 1 fourth and 4 and 9 tenths only. Ask, more or less than half?",
+  "24e8af43d1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "87811655b4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "47763f08c5": "Fewer: fill 3 to 4 only. Count in fourths together.",
+  "4e4a938fbf": "Fewer: read the first arrow only. Give the whole before: 7.",
+  "0496047010": "Fewer: place 3 and 1 third only. Start at 3, hop 1.",
+  "5284da8c07": "Give the first step: point to 7 on the line. Student hops 2 fourths.",
+  "d12a39e2da": "Fewer: use the first line only. Ask, is 7 eighths near 4 or near 5?"
+ }
+}

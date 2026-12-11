@@ -1,0 +1,30 @@
+{
+ "slug": "g3-quadrilaterals",
+ "scripts": {
+  "24c1b41d91": "*Multiply* is equal groups. / 9 groups of 4. | 9 × 4 = [36].",
+  "bfa7fb3b68": "*Count on* to find the difference. / 650 to 700 is 50. / 700 to 1,000 is 300. | 50 + 300 = 350. / 1,000 dh − 650 dh / = [350] dh.",
+  "0920904b71": "A square has / 4 *equal sides*. | 4 × 5 cm = [20] cm.",
+  "17c4929ea5": "4,385 is between / 4,300 and 4,400. / The tens digit is 8: *round up*. | 4,385 rounds to [4,400].",
+  "2c38f7ed7f": "I touch and count / each *side*. | It has [5] sides.",
+  "69104a223b": "A *right angle* / is a square corner. | A rectangle has / [4] right angles.",
+  "7c5d8a0669": "3 straight sides / is a *triangle*. | It is a [triangle].",
+  "9f60dbb4e6": "*Quad* means 4. / A quadrilateral has / 4 straight sides. | *Parallel* lines / [never meet].",
+  "06208b2da0": "A *quadrilateral* is closed. / It has 4 straight sides. | A is [Yes]. / B is [No]. / C is [No].",
+  "b9b964b52c": "4 *right angles*, / sides not all equal. | It is a [rectangle].",
+  "be130b194b": "4 *equal sides*, / no right angles. | It is a [rhombus].",
+  "bf62235b22": "A *quadrilateral* has / 4 straight sides. | The quadrilaterals are / [A], [B], [D] and [F].",
+  "ac29f43840": "*Parallel* sides never meet. / 1 pair of parallel sides. | It is a [trapezoid].",
+  "91ddce309a": "A rectangle has / 4 *right angles*. / A square does too. | A square is / a special [rectangle]. / It is [True].",
+  "3abdd95e69": "An *attribute* is / something true about the shape. | It has [4] sides. / It has [4] right angles.",
+  "a0537a7f63": "4 equal sides / and 4 *right angles*. | It is a [square].",
+  "e0b6bbf1b9": "2 pairs of *parallel* sides, / no right angles. | It is a [parallelogram].",
+  "29e5336ee9": "A *right angle* / is a square corner. | It has [2] right angles.",
+  "a9f70efdcb": "I check for / *right angles* and *equal sides*. | I circle / [A], [C], [E] and [F].",
+  "a382a530cc": "A *quadrilateral* has / 4 straight sides. | For example, / a [square] and a [kite]; / a [triangle] and a [pentagon].",
+  "978982350c": "I check for / *right angles* and *equal sides*. | I circle [A] and [C].",
+  "8373d5652a": "4 *equal sides*, / no right angles. | I circle [b], / [rhombus].",
+  "94f2e9dc6d": "A *trapezoid* has / 1 pair of parallel sides. | It has [4] sides / and [1] pair / of parallel sides.",
+  "81074cd09f": "A square needs / 4 *right angles*. / This shape has none. | Tiny is [False]. / It is a [rhombus].",
+  "0314329b32": "4 *right angles*, / sides not all equal. | I circle [b], / [rectangle]."
+ }
+}

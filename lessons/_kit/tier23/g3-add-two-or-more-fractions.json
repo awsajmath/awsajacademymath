@@ -1,0 +1,30 @@
+{
+ "slug": "g3-add-two-or-more-fractions",
+ "lines": {
+  "dc5d308018": "Prerequisite first: double 4 is 8, double 8 is 16, double 16 is 32. That is 8 × 4.",
+  "c46b318ebc": "Smaller: QR 1 = 100 dh first. Then QR 2.",
+  "818a6b5a9f": "Partly done: the ones column is done (13, exchange 1 ten). Student does tens and hundreds.",
+  "6424e64bd2": "Point: point to each corner of the rectangle and count aloud.",
+  "5e17b40a20": "Say it first: count in fifths together, clapping. Then write the next 2.",
+  "4188a7bd4e": "Fewer: count the equal parts only. Then count the shaded parts.",
+  "7cef0aaa1d": "Prerequisite first: 5 fifths make 1 whole. Then ask, is 6 fifths more?",
+  "35518d761d": "Smaller: 1 seventh + 1 seventh first. Then 2 sevenths + 4 sevenths.",
+  "0dd0aaa11f": "Smaller: 1 seventh + 2 sevenths first. Then 2 sevenths + 4 sevenths.",
+  "cdaff2284f": "Fewer: add 4 eighths + 1 eighth first. Then add 2 more eighths.",
+  "68b7fc6056": "Prerequisite first: 5 fifths make 1 whole. Then 3 + 3 + 2 = 8 fifths.",
+  "e4654fd282": "Smaller: whole 3 ninths, part 1 ninth first. Then whole 6 ninths, part 2 ninths.",
+  "a69f610c76": "Choice of 2: is 6 fifths more or less than 1? Then say 5 fifths and 1 fifth.",
+  "aefa705e60": "Smaller: start at 4 ninths and count on 3 ninths first. Then count on 8.",
+  "7c2575d645": "Smaller: 1 tenth + 1 tenth first. Ask, are the parts still tenths?",
+  "66b26d2641": "Smaller: 1 fifth + 1 fifth first. Then 1 fifth + 2 fifths.",
+  "35af36f12e": "Fewer: add 4 elevenths + 4 elevenths first. Then add 6 more.",
+  "68d531595a": "Fewer: add 5 eighths + 3 eighths first (1 whole). Then add 7 eighths.",
+  "57e936d843": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "24b938ba3e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9502abbdba": "Smaller: 1 eighth + 1 eighth first. Then 3 eighths + 3 eighths.",
+  "bd113d24fa": "Smaller: 1 seventh + 1 seventh first. Then 2 sevenths + 2 sevenths.",
+  "9507768c43": "Give the first step: 4 fourths + ? fourths = 9 fourths is written. Student finds the 5.",
+  "d4fdb2d576": "Smaller: 1 fourth + 1 fourth first. Ask, are the parts still fourths?",
+  "03b327bd4c": "Prerequisite first: how many sevenths make 1 whole? How many make 2?"
+ }
+}

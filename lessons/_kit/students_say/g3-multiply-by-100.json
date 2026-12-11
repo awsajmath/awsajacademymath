@@ -1,0 +1,30 @@
+{
+ "slug": "g3-multiply-by-100",
+ "scripts": {
+  "24c26d8dd0": "9 is *1 less* than 10. / 10 groups of 6, / take away 1 group. | 10 × 6 = 60. / 60 − 6 = [54]. / 9 × 6 = [54].",
+  "56fcac0bee": "× 10: each digit moves / *1 place* to the left. / 0 holds the ones place. | 3 tens become 3 hundreds. / 4 ones become 4 tens. / 34 × 10 = [340].",
+  "45bdc9a88b": "I count the *riyals* first, / then the dirhams. | 5 + 5 = [10] riyals. / The coin is [50] dirhams. / It is [QR 10 and 50 dh].",
+  "733c389565": "The short hand / shows the *hour*. / I count the minutes in 5s. | The hour is [2]. / The minutes are [50]. / It is [2:50].",
+  "9867e2fa4f": "I count in *hundreds*. | 100, 200, 300, 400. / 4 hundreds = [400].",
+  "954e4e9be4": "10 tens make / *1 hundred*. | 10 × 10 = [100].",
+  "ae2d91b28c": "The digit's *place* / gives its value. | The 3 is in the hundreds. / 3 hundreds is [300].",
+  "3daa4ee2c1": "× 100 is × 10, / then × 10 again. / Each digit moves *2 places* left. | Ones become [hundreds]. / Tens become [thousands].",
+  "7286098450": "4 *groups* of 100. | 100, 200, 300, 400. / 4 × 100 = [400].",
+  "6b9c169a98": "× 100: each digit moves / *2 places* to the left. | 1 ten becomes 1 thousand. / 4 ones become 4 hundreds. / 14 × 100 = [1,400].",
+  "9e37b92619": "7 *groups* of 100. / Multiply turns around. | I circle [100 × 7] / and [7 × 100]. / There are [700] crayons.",
+  "4d4f059770": "Each time, the 5 moves / *1 place* to the left. | 5 × 1 = [5]. / 5 × 10 = [50]. / 5 × 100 = [500].",
+  "df17435479": "× 100: each digit moves / *2 places* to the left. | 2 tens become 2 thousands. / 9 ones become 9 hundreds. / 29 × 100 = [2,900].",
+  "3baf4e7abf": "6 *groups* of 100. | 100, 200 ... 600. / 6 × 100 = [600]. / Sara has [QR 600].",
+  "71462616cf": "I work out / *each side* first. | 45 × 100 = [4,500]. / 45 × 10 = [450]. / 4,500 [>] 450.",
+  "bae697397c": "A number × 100 / is that many *hundreds*. | 2 × 100 = [200]. / 100 × 8 = [800].",
+  "bddeefede9": "To go back, / each digit moves / *2 places* to the right. | [65] × 100 = 6,500. / 100 × [30] = 3,000.",
+  "4273b3e7ce": "I try *each* number. / The answer is / between 3,450 and 3,750. | 36 × 100 = [3,600]. / Her number is [36].",
+  "60e1667573": "× 100: each digit moves / *2 places* to the left. | 2 tens become 2 thousands. / 7 ones become 7 hundreds. / 27 × 100 = [2,700].",
+  "38878db69a": "I work out / *each side* first. | 60 × 100 = [6,000]. / 600 × 10 = [6,000]. / They are [equal]: [=].",
+  "a90b448c3e": "× 100: each digit moves / *2 places* to the left. | 3 tens become 3 thousands. / 2 ones become 2 hundreds. / 32 × 100 = [3,200].",
+  "46168dcd24": "8 *groups* of 100. | 8 × 100 = [800]. / There are [800] pencils.",
+  "e7e3830098": "Multiply *turns around*. / Both sides are 3,600. | 36 × 100 [=] 100 × 36.",
+  "524ea91a06": "A number × 100 / is that many *hundreds*. | 9 hundreds = [900]. / 12 hundreds = [1,200].",
+  "137432730a": "The digit's *place* / gives its value. | Eva: 17 hundreds = [1,700]. / Ron: 1,500 + 80 = [1,580]. / [Eva] is greater by [120]."
+ }
+}

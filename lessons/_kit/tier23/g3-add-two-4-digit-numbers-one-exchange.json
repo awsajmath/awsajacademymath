@@ -1,0 +1,30 @@
+{
+ "slug": "g3-add-two-4-digit-numbers-one-exchange",
+ "lines": {
+  "2b49e554bd": "Give the fact: 8 × 5 = 40 is written. Student adds 8 × 2 = 16.",
+  "40bdbe025c": "Fewer: count the coins only: 50, 75, 80 dh. Then say QR 1 and 80 dh.",
+  "d56fecbec6": "Prerequisite first: 1 half or 1 fourth, which is greater? Then 3 fifths and 3 eighths.",
+  "3f59da92a1": "Smaller: the 6 in 62 first (60). Then the 6 in 682.",
+  "bfa9d52c61": "Prerequisite first: 12 ones is 1 ten and 2 ones. Then 55 + 37.",
+  "5248ddc356": "Smaller: 15 ones first: 1 ten and 5 ones. Then 25 ones.",
+  "7163a8507c": "Say it first: count in tens to 100 on fingers. Count the fingers.",
+  "e51377e6f8": "Smaller: 16 + 5 first. Show the small 1 under the tens.",
+  "f2ac933309": "Prerequisite first: 50 + 50 = 100, so 5 tens + 5 tens = 1 hundred. Then 151 + 352.",
+  "b040180f0b": "Partly done: the ones column is done (11, exchange 1 ten). Student does tens and hundreds.",
+  "e4cedc2214": "Smaller: 46 + 36 first. Ask, where does the 1 ten go?",
+  "897a44d675": "Choice of 2: ones or tens? Add 5 + 6 first.",
+  "116a20b75c": "Smaller: 63 + 81 first (14 tens). Then 563 + 281.",
+  "e22ac508c2": "Smaller: 51 + 63 first. Then 351 + 263.",
+  "4118d484f3": "Give the first step: ones 10 and tens 7 are written. Student finds ? + 2 = 4.",
+  "68ad0363d3": "Partly done: the ones column is done (12, exchange 1 ten). Student does tens and hundreds.",
+  "4015830ba2": "Smaller: 64 + 73 first (13 tens). Then 264 + 173.",
+  "a1440437c7": "Partly done: 482 and 365 are lined up on the grid. Student adds each column.",
+  "143851b2ae": "Partly done: the ones column is done (14, exchange 1 ten). Student does tens and hundreds.",
+  "b614427dde": "Choice of 2: show only 365 + 273 and 315 + 421. Add the tens digits.",
+  "3c85f29240": "Partly done: the ones column is done (15, exchange 1 ten). Student finishes, then says true or false.",
+  "8025182881": "Fewer: do step 1 only, 215 + 130 = 345. Then give 215 + 345.",
+  "948c0e6976": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "feeddcc7b5": "Give the first step: ones 13 and tens 6 are written. Student finds ? + 5 = 7.",
+  "bfdeff6a7a": "Choice of 2: ones or tens? Add 5 + 3 first, then 6 + 7."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-hours-minutes-and-seconds",
+ "lines": {
+  "ceffb6a338": "Give the fact: 5 × 7 = 35 is written. Student adds 1 more 7.",
+  "9f9fad274c": "Smaller: read 4:05 and 4:10 first. Then count on in 5s to the 7.",
+  "7efd8b53c4": "Give the first step: all 4 sides are labeled 6, 4, 6, 4. Student adds.",
+  "e3ace08608": "Give the first step: the ones, 6 + 5 = 11, are done with the 1 ten exchanged. Student adds the tens, then hundreds.",
+  "dc709f13a5": "Pattern first: count in 5s around the clock to 30, then on to 60.",
+  "69790d4442": "Give the fact: 6 × 6 = 36 is written. Student says 36 tens.",
+  "ee02f1f1c1": "Smaller: read 3:05 first. Then count on 1 more 5 to the 2.",
+  "3b180b8522": "Act it out: count along with a 60-second timer. Then say 1 minute is 60 seconds, 2 minutes is 120.",
+  "595c3c1191": "Pattern first: 1 minute = 60, 2 minutes = 120. Then 3 minutes.",
+  "017b638735": "Pattern first: 60 seconds = 1 minute, 120 = 2 minutes. Then count in 60s to 360.",
+  "8b7cb45e75": "Give the first step: 11:49 to 12:00 is 11 minutes is written. Student adds the other 41.",
+  "3dc2bf8a14": "Pattern first: 1 hour = 60, 2 hours = 120. Then 4 hours.",
+  "4a19bc26d2": "Give the first step: 3 hours = 180 minutes is written. Student compares 180 and 200.",
+  "7f765c8750": "Give the first step: 11:49 + 52 minutes = 12:41 is written. Student draws only the hands.",
+  "aa0da5c6cd": "Choice of 2: 1 minute is 60 seconds or 100 seconds? Count with a timer first.",
+  "f2244662a5": "Prerequisite first: 1 minute = 60 seconds. Then 60 + 60 for 2 minutes.",
+  "fe9c363773": "Pattern first: 60, 120, 180 seconds is 1, 2, 3 minutes. Then go on to 300.",
+  "76ea85be35": "Give the first step: 9:45 to 10:00 is 15 minutes is written. Student adds the other 35.",
+  "2cdd33b968": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0f73c3ea02": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d0bfd1c3d3": "Prerequisite first: 24 + 24 = 48 for 2 days. Then add 24 more.",
+  "c92876897a": "Choice of 2: 2 seconds or 2 minutes? Act out brushing first.",
+  "0241d3de11": "Give the first step: 4 minutes = 240 seconds is written. Student compares 240 and 250.",
+  "d52f30bde8": "Choice of 2: show only c) 120 minutes and one wrong choice. Say 60 + 60 first.",
+  "ead7b8a511": "Give the first step: 2 minutes = 120 seconds is written. Student compares 90 and 120."
+ }
+}

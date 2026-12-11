@@ -1,0 +1,30 @@
+{
+ "slug": "g3-equivalent-lengths-kilometres-and-metres",
+ "scripts": {
+  "cbacceeb48": "8 × 6 is / 8 fives and *8 more*. | 8 × 5 = [40]. / 40 + 8 = [48]. / 8 × 6 = [48].",
+  "146927c7da": "*Area* counts the squares. / Rows times squares in a row. | 3 × 8 = [24]. / The area is [24] square cm.",
+  "5ea39db434": "*Divide undoes multiply*. | 4 × 9 = 36. / So 36 ÷ 4 = [9].",
+  "c07196b6a5": "10 tens make / *1 hundred*. | 5 tens + 7 tens / = [12] tens. / 450 + 270 = [720].",
+  "7a49c322e1": "*Multiply* is equal groups. / 4 groups of 100. | 4 × 100 = [400].",
+  "519481d4c3": "I count / in *1,000s*. | 1,000, 2,000, 3,000, / [4,000].",
+  "6adbe9c5dc": "The digit's *place* / gives its value. | 3 thousands, 4 hundreds / is [3,400].",
+  "90f01209a2": "1 *kilometer* is / 1,000 meters. / Only the *unit* changes. | 3 × 1,000 = [3,000]. / 3 km = [3,000] m.",
+  "39ae0ef451": "1 *kilometer* is / 1,000 meters. | 2 km = [2,000] m. / 3 km = [3,000] m.",
+  "0b6cc206db": "1 *kilometer* is / 1,000 meters. / km to m: *× 1,000*. | 5 × 1,000 = [5,000]. / 5 km = [5,000] m.",
+  "06e976a337": "1 *kilometer* is / 1,000 meters. / Then I add *the meters*. | 2 km = [2,000] m. / 2,000 + 400 = [2,400] m.",
+  "404085ac96": "km to m: *× 1,000*. / m to km: *÷ 1,000*. | 6 km = [6,000] m. / 2,000 m = [2] km.",
+  "fcc363f068": "km to m: *× 1,000*. / m to km: *÷ 1,000*. | 4 km = [4,000] m. / 8,000 m = [8] km.",
+  "1da1089648": "I find the *1,000s*. / The rest is meters. | 3,500 m = [3] km / [500] m.",
+  "07fc46ae97": "1 km is / 1,000 m. / I share into *4 equal parts*. | 1,000 ÷ 4 = [250]. / 1 part is [250] m.",
+  "6e4c20ddf6": "1 *kilometer* is / 1,000 meters. / km to m: *× 1,000*. | 3 km = [3,000] m.",
+  "9806164aa0": "1 *kilometer* is / 1,000 meters. / m to km: *÷ 1,000*. | 8,000 m = [8] km.",
+  "b6736c85f0": "1 *kilometer* is / 1,000 meters. | [False], [true], [true]. / 6 km is 6,000 m, / not 600 m.",
+  "e9bc87b98f": "I change to / the *same unit* first. | 1 km 200 m = [1,200] m. / 1,200 − 900 = [300]. / Noor runs [300] m farther.",
+  "eb99c07fda": "km to m: *× 1,000*. / m to km: *÷ 1,000*. | 7 km = [7,000] m. / 9,000 m = [9] km.",
+  "28d147602c": "I find the *1,000s*. / The rest is meters. | 6,450 m = [6] km / [450] m.",
+  "3f7b78a3fc": "1 *kilometer* is / 1,000 meters. / Then I add *the meters*. | 1,000 + 600 = [1,600]. / 1 km 600 m = [1,600] m.",
+  "31155bf7a9": "I find the *1,000s*. / The rest is meters. | 5,300 m = [5 km 300 m]. / I circle [c].",
+  "f9898e8231": "I change to / the *same unit* first. | 2 km = [2,000] m. / 2,500 m is greater. / The [Beach] is farther.",
+  "2922c27af9": "1 *kilometer* is / 1,000 meters. / Not 400 m. | 4 km 70 m = [4,070] m. / Tiny is [wrong]."
+ }
+}

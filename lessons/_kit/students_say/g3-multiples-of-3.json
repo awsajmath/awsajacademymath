@@ -1,0 +1,29 @@
+{
+ "slug": "g3-multiples-of-3",
+ "scripts": {
+  "6326e93afb": "I add the *tens*, / then the ones. / 11 ones is 1 ten, 1 one. | 60 + 20 = [80]. / 2 + 9 = [11]. / 80 + 11 = [91].",
+  "e1b1ee0320": "Ones under ones, / *tens under tens*. / No exchange here. | Ones [3], tens [4], / hundreds [3]. / 485 − 142 = [343].",
+  "f1539e691b": "I compare from / the *greatest place*. / The first different digit decides. | The hundreds are the same. / 8 tens > 6 tens. / [486] is greater.",
+  "a43cf51bad": "The short hand / shows the *hour*. / Long hand in 5s. | 5, 10, 15, 20, 25. / It is [4:25].",
+  "d2987aa545": "Each jump is / 1 more *group of 3*. | 3, 6, 9, [12]. / 9 + 3 = [12].",
+  "335f3277d1": "*Multiply* is equal groups. / 4 groups of 3. | 3, 6, 9, 12. / 4 × 3 = [12].",
+  "823a3dfa63": "*Divide undoes multiply*. / How many 3s make 12? | 3, 6, 9, 12: [4] jumps. / 12 ÷ 3 = [4].",
+  "e685eb1cbb": "A *multiple of 3* / is equal groups of 3, / none left over. | 4 groups of 3 / is [12]. / 12 is a multiple: [yes].",
+  "a41dcc5372": "Each group is 3. / I count in *3s*, / not in 1s. | 3, 6, 9, 12. / 4 × 3 = [12].",
+  "8866d57e50": "I *split* 19 / into 10 and 9. | 10 × 3 = [30]. / 9 × 3 = [27]. / 30 + 27 = [57].",
+  "cb72dab4a6": "Each jump is *+3*. / 1 more group of 3. | 12, [15], 18, / [21], [24].",
+  "1cae658b61": "Counting in 3s / lands on every *third* number. | 3, 6, 9, 12, 15, / 18, 21, 24, 27, 30. / I color [10] numbers.",
+  "20240d9e36": "*Divide undoes multiply*. / ? × 3 = 33. | 33 ÷ 3 = [11]. / 11 × 3 = 33. / Eva's number is [11].",
+  "c6ffe1929f": "*Multiply* is equal groups. / 5 weeks of QR 3. | 5 × 3 = [15]. / Hamad has QR [15].",
+  "79b8fe20cd": "*Multiply* is equal groups. / 7 groups of 3. | 3, 6, 9, 12, 15, 18, 21. / 7 × 3 = [21].",
+  "c477d38f31": "5 groups of 3 / and *1 more group* / is 6 groups of 3. | 15 + 3 = [18]. / I circle [c].",
+  "de85f0d165": "The last digit / does *not* tell. / I count in 3s. | 15, 18: no 16. / 16 is 5 threes, [1] left over. / Tiny is wrong: [No].",
+  "661062ee43": "4 groups of 3 / and *1 more group* / is 5 groups of 3. | 12 + 3 = [15]. / 5 × 3 = [15].",
+  "e2be35c931": "A *multiple of 3* / is equal groups of 3, / none left over. | 27 = [9] × 3. / 27 is a multiple: [Yes].",
+  "f9780d22d4": "Each box is / *3 more*. | 24 + 3 = [27]. / 30 + 3 = [33].",
+  "fa3f536a4c": "A *multiple of 3* / is equal groups of 3, / none left over. | I circle [9], [15] / and [18].",
+  "39237ab9b4": "I *split* 15 / into 10 and 5. | 10 × 3 = [30]. / 5 × 3 = [15]. / 30 + 15 = [45].",
+  "57d35c8b2b": "I work out / each one *myself*, / then compare. | 8 × 3 = 24: [true]. / 12 × 3 = 36: [true]. / 21 × 3 = 63: [false].",
+  "4402862eb7": "*3 times as tall* / is 3 groups of 7. / Taller is the difference. | 7 × 3 = [21] cm. / 21 − 7 = [14]. / [14] cm taller."
+ }
+}

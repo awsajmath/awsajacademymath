@@ -1,0 +1,30 @@
+{
+ "slug": "g3-convert-to-the-24-hour-clock",
+ "scripts": {
+  "dee78055d6": "7 × 8 is / 7 × 7 and *1 more 7*. | 7 × 7 = 49. / 49 + 7 = [56]. / So 7 × 8 = [56].",
+  "072f9511c7": "1 minute is / *60 seconds*. | 60 + 60 + 60 = [180]. / 3 minutes is [180] seconds.",
+  "1c5d446782": "*Same unit*, / add like numbers. | 300 + 400 = [700]. / 700 + 50 = [750]. / The total is [750] g.",
+  "d967974cf0": "13 ones is / 1 ten and 3 ones. / I *exchange*. | Ones [3], tens [6], hundreds [5]. / So 425 + 138 = [563].",
+  "decde91287": "*p.m.* means / after noon. | School ends after noon, / so [p.m.]",
+  "2f1b2b1cbe": "For p.m., / I *add 12*. | 12 + 8 = [20].",
+  "d2cb842e86": "I read the *hour hand*, / then count minutes in 5s. | 15 minutes past 4 / is [4:15].",
+  "355bf3cbcf": "After noon, / the 24-hour clock / *keeps counting*. | 8 + 12 = [20]. / 8:45 p.m. is [20:45].",
+  "7a9bc4ab5e": "a.m.: the *hour stays*. / I write 4 digits. | 8:45 a.m. is [08:45].",
+  "f4333b107b": "p.m.: I *add 12* / to the hour. / The minutes stay. | 8 + 12 = [20]. / 8:45 p.m. is [20:45].",
+  "16cc2f1c19": "*Midnight* starts the day / at 00:00. | 12:41 a.m. is [00:41].",
+  "e8268d80c7": "p.m.: I *add 12* / to the hour. / The minutes stay. | 3 + 12 = [15]. / 3:15 p.m. is [15:15].",
+  "83c53d8ef5": "a.m.: the *hour stays*. / I write 4 digits. | 7:05 a.m. is [07:05].",
+  "f9ba6e8c1b": "*Hours first*, / then minutes. / a.m.: the hour stays. | 10:22 a.m. is [10:22], / not 22:10. / Tiny is [false].",
+  "e2f4d7481a": "*Jump to* midnight first, / then the rest. | To midnight is [30] minutes. / 75 − 30 = [45]. / 12:45 a.m. is [00:45].",
+  "11aff33e13": "p.m.: I *add 12* / to the hour. | 4 + 12 = [16]. / 4:00 p.m. is [16:00].",
+  "0cad718ae6": "a.m.: the *hour stays*. / I write 4 digits. | 9:30 a.m. is [09:30].",
+  "993092467c": "Evening is p.m. / I *add 12*. | The clock shows [6:20]. / 6 + 12 = [18]. / It is [18:20].",
+  "09dd40f374": "p.m.: I *add 12* / to the hour. | 2 + 12 = [14]. / 2:35 p.m. is [14:35]. / I circle [c].",
+  "be9aee9f8c": "*Noon* is 12:00. / I do not add 12. | 12:15 p.m. is [12:15].",
+  "4ceb0fae27": "The day *starts* / at 00:00. | Midnight is [00:00], / not 24:00. / Mo is [false].",
+  "4d3a193c30": "*Add the hours*, / then the minutes. | 7:30 + 6 hours / is [13:30]. / 30 more minutes is [14:00].",
+  "40448a4c7f": "a.m.: the *hour stays*. / Only p.m. adds 12. | 8:00 a.m. is [08:00]. / I add 12 only for [p.m.]",
+  "f6010216b1": "p.m.: I *add 12* / to the hour. | 5 + 12 = [17]. / 5:50 p.m. is [17:50].",
+  "9a350ae764": "a.m.: the *hour stays*. / I write 4 digits. | 6:10 a.m. is [06:10]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-draw-2-d-shapes-on-a-grid",
+ "scripts": {
+  "d72ac11265": "× 4 is *double*, / then double again. | Double 8 is 16. / Double 16 is 32. / 8 × 4 = [32].",
+  "d3cf5c88bb": "I jump to / the *next o'clock* first. | 11:40 + 20 minutes / = 12:00. / Lunch ends at [12:10].",
+  "6b01444341": "QR 1 is *100 dh*. / I take away QR 1, / then 50 dh. | The change is / [QR 3 and 50 dh].",
+  "dd8ff8f677": "260 is between / 200 and 300. / 6 tens: I *round up*. | 260 rounds to [300].",
+  "c2543a5c51": "I go *across* first, / then up. | Across [3], up [5]. / P is at (3, 5).",
+  "ef24e60619": "I go *across* first, / then up. | B is at [(5, 2)].",
+  "2980b712a8": "A *vertex* is / a corner. | A triangle has / [3] vertices.",
+  "5c7c483b39": "I *plot* every vertex. / I *join* them in order. / I count the vertices. | A corner is / a [vertex].",
+  "9044355eb3": "I *join* the vertices / in order. | It has [4] vertices. / It is a [rectangle].",
+  "34123b4d66": "3 *vertices* / make a triangle. | It has [3] vertices. / It is a [triangle].",
+  "a0a7186502": "A rectangle has / *square corners*. / Opposite sides are equal. | D is under C, / level with A. / D is at [(5, 1)].",
+  "868e3e041f": "A *square* has / 4 equal sides. | Each side is / [2] squares. / It is a [square].",
+  "9da6729b64": "I count the *vertices* / to name the shape. | It has [4] vertices. / It is a [quadrilateral].",
+  "4451c98826": "A *square* has / 4 equal sides. / Each side is 3 squares. | D is above A, / level with C. / D is at [(2, 4)].",
+  "0ea3a6c573": "I join in order / *around* the shape. / Lines must not cross. | Tiny's lines cross. / It is [false]. / In order, it is a [square].",
+  "e15a2ec7f8": "Opposite sides / are *equal*. | It has [4] vertices. / It is a [rectangle].",
+  "6fbf569ab6": "A rectangle has / *square corners*. | D is under C, / level with A. / D is at [(6, 2)].",
+  "9d5fef0863": "A *square* has / 4 equal sides. / Each side is 2 squares. | Left: [(1, 1)] and [(1, 3)]. / Right: [(5, 1)] and [(5, 3)].",
+  "e2f85d977b": "3 *vertices* / make a triangle. | It has [3] vertices. / It is a [triangle].",
+  "21ee1ef6e3": "3 *vertices* / make a triangle. | It has [3] vertices. / It is a [triangle].",
+  "1506aa0c47": "I count the *vertices* / to name the shape. | It has [5] vertices. / It is a [pentagon].",
+  "39da44851c": "I go *across* first, / then up. | A is at [(1, 1)]. / B is at [(4, 1)]. / C is at [(1, 4)].",
+  "6f921a9497": "A *square* has / 4 equal sides. / Each side is 2 squares. | Up 2 from (1, 1). / The 4th vertex / is [a) (1, 3)].",
+  "ae7569c0d3": "A turned square / is still a *square*. | It has 4 equal sides / and 4 right angles. / Tiny is [false].",
+  "30166425cf": "A *square* has / 4 equal sides. / Each side is 2 squares. | Up: [(2, 5)] and [(4, 5)]. / Down: [(2, 1)] and [(4, 1)]."
+ }
+}

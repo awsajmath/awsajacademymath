@@ -1,0 +1,31 @@
+{
+ "slug": "g3-round-to-the-nearest-100",
+ "scripts": {
+  "a7d3d958c4": "*Divide undoes multiply*. / 9 × 4 = 36. | 36 ÷ 4 = [9].",
+  "362b50d7a2": "How many more / is the *difference*. / I count on from 9. | 9 to 14 is 5. / [5] more chose juice.",
+  "d0854d8aa3": "The *denominator* / is the parts in the whole. | 7 of 10 equal parts / is [7 tenths].",
+  "80261b95ed": "How much longer / is the *difference*. / I count on from 48. | 48 to 50 is 2. / 50 to 76 is 26. / The desk is [28] cm longer.",
+  "ca7ded7888": "270 has 2 hundreds. / The *next hundred* is 300. | 270 is between / 200 and [300].",
+  "615242a6bf": "Hundreds, tens, ones. / The *middle digit* is the tens. | The tens digit / in 384 is [8].",
+  "3a825a406d": "A *multiple of 100* / ends in 00. | It ends in [00].",
+  "15a6bf7f8c": "Halfway is *50*. / Tens digit 5 or more / goes to the next hundred. | 350 rounds to [400].",
+  "0ac18ebe6e": "130 is between / 100 and 200. / It is *closer* to 100. | 130 rounds to [100].",
+  "d6d49e8722": "270 is between / 200 and 300. / It is *closer* to 300. | 270 rounds to [300].",
+  "1b0d80f287": "The *tens digit* decides. / 3 tens is less than 5. | 138 rounds to [100].",
+  "930d8e59e8": "460 is between / 400 and 500. / It is *after halfway*. | 460 rounds to [500].",
+  "11efe95ba6": "384 is between / 300 and 400. / It is *closer* to 400. | 384 rounds to [400].",
+  "96aa7d0f19": "650 is *halfway*. / Halfway goes / to the next hundred. | 650 rounds to [700].",
+  "f0677d45f3": "31 is between 0 and 100. / It is *closer* to 0. | 31 rounds to [0].",
+  "7b7694d2c9": "520 does not end in 00. / 523 is *closer* to 500. | 523 rounds to [500]. / Tiny is [wrong].",
+  "092b7f33dc": "230 is between / 200 and 300. / It is *closer* to 200. | 230 rounds to [200].",
+  "af59dc7649": "580 is between / 500 and 600. / It is *closer* to 600. | 580 rounds to [600].",
+  "6b6edcfa7d": "750 is *halfway*. / Halfway goes / to the next hundred. | 750 rounds to [800].",
+  "2da7eafe0d": "713 is between / 700 and 800. / It is *closer* to 700. | 713 rounds to [700].",
+  "7fbb68210e": "44 is *closer* to 0. / 250 is halfway. | 44 rounds to [0]. / 250 rounds to [300].",
+  "029a365b80": "The *tens digit* decides. / 0 to 4 back, / 5 to 9 on. | 432 rounds to [400]. / 167 rounds to [200]. / 819 rounds to [800].",
+  "dedbc8a6ed": "95 is between 0 and 100. / 450 is *halfway*. | 95 rounds to [100]. / 450 rounds to [500]. / 909 rounds to [900].",
+  "49d669ee6d": "6 tens and 3 ones / is 63. / 63 is *after halfway*. | The number is [63]. / 63 rounds to [100].",
+  "27ca4d8a61": "350 to 449 / round to *400*. / 450 goes to 500. | The smallest is [350]. / The greatest is [449].",
+  "fcd302f40f": "*0 is a multiple* of 100. / 40 is closer to 0. | 40 rounds to [0]. / Omar is [not right]."
+ }
+}
