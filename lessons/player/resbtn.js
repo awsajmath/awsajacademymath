@@ -1,0 +1,97 @@
+/* Resources button (M20, Tim 11 Dec, option A; mockup /mnt/project-files/m-jobs/m19-21/round2/M20-A-*.png).
+   A blue "Resources" button with a paperclip, next to Print in the top bar. It opens the same items as the paperclip
+   on the pacing page, for this lesson:
+     White Rose: teach the lesson (video, guide, slides, PPT, lesson), pupil practice (sheet, display, answers,
+     true or false), assistant pre-teach; More practice (Twinkl search, MW4K sheets, IXL); For me (PD videos, standards).
+   The data is one small file per lesson, lessons/player/res/<slug>.json, made by lessons/_kit/build_lesson_res.js from
+   the pacing page's own data, so both places list the same files. It is fetched the first time the button is pressed.
+   Every link opens in a new tab. Loaded by nav.js. */
+(function () {
+  'use strict';
+  if (window.AwsajRes) return;
+  const HERE = (document.currentScript && document.currentScript.src) || '';
+  const DIR = HERE ? HERE.slice(0, HERE.lastIndexOf('/') + 1) : '../player/';
+  const slug = (location.pathname.match(/\/lessons\/([^/]+)\/(?:index\.html)?$/) || [])[1] || '';
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const LU = n => window.AwsajIcons ? window.AwsajIcons.svg(n, { cls: 'lu' }) : '';
+  const CSS = `
+#navbar .nb-res{background:#fff;color:#1f4e8c;border:2px solid #1f4e8c;margin-left:auto;margin-right:10px}
+#navbar .nb-res:hover{background:#eef4fc}#navbar .nb-res.on{background:#1f4e8c;color:#fff;border-color:#fff}
+@media (max-width:1100px){#navbar .nb-res .rl{display:none}#navbar .nb-res{padding:0 12px}}
+#navbar .nb-res ~ .nb-print,#navbar .nb-res ~ #stChip{margin-left:0}
+#navResBox{position:fixed;top:62px;right:16px;width:min(520px,calc(100vw - 24px));max-height:calc(100vh - 150px);overflow:auto;z-index:9700;
+ background:#fff;border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none;font:16px Lexend,'Segoe UI',sans-serif;color:#1a1614}
+#navResBox.open{display:block}
+#navResBox .rh{position:sticky;top:0;display:flex;align-items:center;gap:10px;background:#1c1a18;color:#fff;padding:14px 16px;font-weight:800;font-size:20px;border-radius:16px 16px 0 0}
+#navResBox .rh .lu{width:22px;height:22px}#navResBox .rx{margin-left:auto;width:44px;height:44px;border-radius:10px;border:0;background:#3a3633;color:#fff;font-size:22px;cursor:pointer}
+#navResBox .rb{padding:6px 16px 16px}#navResBox .rsub{color:#6b6157;font-size:13px;margin:8px 0 0}
+#navResBox .rg{margin-top:12px}#navResBox .rt{font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+#navResBox .rs{display:flex;flex-wrap:wrap;gap:7px}
+#navResBox .ra{display:inline-flex;align-items:center;gap:6px;min-height:44px;box-sizing:border-box;border:2px solid #cfd6e3;background:#f6f8fc;border-radius:10px;padding:6px 12px;font-weight:700;font-size:15px;color:#1a1614;text-decoration:none}
+#navResBox .ra:hover{border-color:#1f4e8c;background:#eef4fc}#navResBox .ra.star{background:#1565C0;border-color:#1565C0;color:#fff}
+#navResBox .ra small{font-weight:500;color:#6b6157;font-size:12.5px}
+#navResBox .rnote{border:2px dashed #cfd6e3;border-radius:10px;padding:8px 10px;font-size:14px;color:#4a4038;margin-top:8px}
+#navResBox .rws{display:none;margin-top:8px;flex-direction:column;gap:5px}#navResBox .rws.on{display:flex}
+#navResBox .rws a{font-size:14px;color:#1B5E20;text-decoration:none;border-left:4px solid #2E7D32;padding:4px 8px;background:#f1f8f1;border-radius:4px}
+#navResBox .rws .wl{font-size:12px;font-weight:800;color:#2E7D32;letter-spacing:.06em;margin-top:4px}`;
+  const GROUPS = [['teach', 'White Rose: teach the lesson', '#1565C0'], ['practise', 'White Rose: pupil practice', '#00838F'], ['ta', 'Assistant pre-teach', '#6A1B9A'], ['extra', 'White Rose: extra', '#8A7F6D']];
+  // shorter, plain names for the White Rose chips
+  const NICE = { '▶ VIDEO': '▶ Video', GUIDE: '★ Guide', SLIDES: 'Slides', PPT: 'PPT', LESSON: 'Lesson', SHEET: 'Sheet', DISPLAY: 'Display', ANSWERS: 'Answers', 'T/F': 'True or false', 'PRE-TEACH': 'Pre-teach', 'TA SHEET': 'TA sheet', 'TA ANS': 'TA answers' };
+  const nice = l => NICE[l] || (l.charAt(0) + l.slice(1).toLowerCase());
+  const a = (u, label, title, cls) => `<a class="ra${cls ? ' ' + cls : ''}" href="${esc(u)}" target="_blank" rel="noopener noreferrer" title="${esc(title || '')}">${label}</a>`;
+
+  function html(e) {
+    let h = '';
+    if (e.wrb) h += `<div class="rsub">${esc(e.wrb)}</div>`;
+    const by = {}; (e.wr || []).forEach(f => (by[f.g] = by[f.g] || []).push(f));
+    GROUPS.forEach(([g, t, c]) => { const xs = by[g]; if (!xs || !xs.length) return;
+      h += `<div class="rg"><div class="rt" style="color:${c}">${t}</div><div class="rs">${xs.map(f => a(f.u, esc(nice(f.l)), f.n, f.s ? 'star' : '')).join('')}</div></div>`; });
+    if (!(e.wr || []).length) h += `<div class="rnote">White Rose has no file for this lesson (it is a CCSS lesson made for this site). Use the practice links below.</div>`;
+    const ws = e.ws || {}, nws = (ws.c || []).length + (ws.p || []).length;
+    h += `<div class="rg"><div class="rt" style="color:#2E7D32">More practice</div><div class="rs">` +
+      a(e.tw, 'Twinkl', 'Search Twinkl for this lesson topic (school sign-in)') +
+      (nws ? `<button type="button" class="ra" data-ws>MW4K sheets <small>(${nws})</small></button>` : '') +
+      (e.ixl || []).slice(0, 3).map(x => a(x.u, 'IXL <small>' + esc(x.n.replace(/^Search IXL: /, 'search')) + '</small>', x.n)).join('') + `</div>` +
+      (nws ? `<div class="rws">${[['c', 'This skill'], ['p', 'Skills before this one']].map(([k, t]) => (ws[k] || []).length ? `<div class="wl">${t.toUpperCase()}</div>` + ws[k].map(s => `<a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">${esc(s.n)}</a>`).join('') : '').join('')}</div>` : '') + `</div>`;
+    const pd = e.pd || [], std = e.std || [];
+    if (pd.length || std.length) h += `<div class="rg"><div class="rt" style="color:#8A7F6D">For me</div><div class="rs">` +
+      pd.map(p => a(p.u, '▶ ' + esc(p.l.charAt(0) + p.l.slice(1).toLowerCase()), p.n)).join('') +
+      (std.length ? `<span class="ra" title="${esc(std.map(s => s.c + ': ' + s.t).join('\n'))}">Standards <small>${esc(std.map(s => s.c).join(', '))}</small></span>` : '') + `</div></div>`;
+    return h;
+  }
+
+  let data = null, box, btn;
+  function load() {
+    if (data) return Promise.resolve(data);
+    return fetch(DIR + 'res/' + encodeURIComponent(slug) + '.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => (data = d));
+  }
+  function close() { if (box) box.classList.remove('open'); if (btn) btn.classList.remove('on'); }
+  function open() {
+    box.innerHTML = `<div class="rh">${LU('paperclip')} Resources for this lesson<button type="button" class="rx" aria-label="Close">✕</button></div><div class="rb"><div class="rsub">Loading…</div></div>`;
+    box.classList.add('open'); btn.classList.add('on');
+    box.querySelector('.rx').onclick = close;
+    load().then(d => {
+      const b = box.querySelector('.rb'); if (!b) return;
+      b.innerHTML = d ? html(d) : '<div class="rnote">No resources were found for this lesson.</div>';
+      const w = b.querySelector('[data-ws]'); if (w) w.onclick = () => b.querySelector('.rws').classList.toggle('on');
+    });
+  }
+  function init() {
+    const pr = $('navPrint'); if (!pr || $('navRes') || !slug) return;
+    const st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
+    pr.insertAdjacentHTML('beforebegin', `<button id="navRes" class="nb nb-res" title="Resources: White Rose files, pre-teach, Twinkl, MW4K, IXL, PD videos" aria-haspopup="true"><span class="ni">${LU('paperclip')}</span><span class="rl">Resources</span></button>`);
+    document.body.insertAdjacentHTML('beforeend', '<div id="navResBox" class="navpop" role="dialog" aria-label="Resources"></div>');
+    btn = $('navRes'); box = $('navResBox');
+    btn.onclick = e => { e.stopPropagation(); if (box.classList.contains('open')) close(); else { if (window.AwsajNav && window.AwsajNav.closeAll) window.AwsajNav.closeAll(); open(); } };
+    pr.addEventListener('click', close);
+    const toc = $('navToc'); if (toc) toc.addEventListener('click', close);
+    document.addEventListener('pointerdown', e => { if (box.classList.contains('open') && !box.contains(e.target) && !btn.contains(e.target)) close(); }, true);
+    window.addEventListener('keydown', e => {
+      const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+      if (e.key === 'Escape' && box.classList.contains('open')) { e.stopImmediatePropagation(); close(); }
+    }, true);
+  }
+  window.AwsajRes = { open: () => { init(); if (box) open(); }, close, html };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
