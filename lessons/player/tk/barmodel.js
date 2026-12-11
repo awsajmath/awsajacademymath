@@ -97,6 +97,14 @@
   const PCS = ['o', 'g', 'p'];
   const near = (a, b) => fin(a) && fin(b) && Math.abs(a - b) < 1e-6 * Math.max(1, Math.abs(b));
   const rnd = v => Math.round(v * 1e6) / 1e6;
+  // a whole number as a plural word for the Class echo ("4 twelves"); null when it has none (then "4 groups of 125")
+  const ONES = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+  const TENS = { 20: 'twenty', 30: 'thirty', 40: 'forty', 50: 'fifty', 60: 'sixty', 70: 'seventy', 80: 'eighty', 90: 'ninety', 100: 'hundred', 1000: 'thousand' };
+  function plWord(n) {
+    if (!Number.isInteger(n) || n < 1) return null;
+    const w = n < 20 ? ONES[n] : TENS[n]; if (!w) return null;
+    return w === 'six' ? 'sixes' : /y$/.test(w) ? w.slice(0, -1) + 'ies' : w === 'twelve' ? 'twelves' : w + 's';
+  }
   function demo(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start); S0.rev = S0.rev || {}; S0.hid = S0.hid || {}; S0.st = S0.st || {};
@@ -231,13 +239,18 @@
     const un = S0.mode === 'share' ? 'share' : 'group', grp = `${N(gn)} ${gn === 1 ? un : un + 's'}`;
     const why = gn <= 5 ? `${Array(gn).fill(T(e.v)).join(' + ')} = ${SP('a', tn)}.` : `${grp} of ${U_(e.v)} make ${SP('a', tn, 1)}.`;
     const all = { 'e*': DM.o };
+    // the Class echo line (Tim, 11 Dec: "There are 4 twelves in 48"): short, the numbers bold blue
+    const pw = plWord(en), unitless = U_(e.v) === T(e.v) && U_(t.v) === T(t.v);
+    const B_ = x => `<b>${x}</b>`, many = pw && unitless ? `${B_(N(gn))} ${pw}` : `${B_(N(gn))} groups of ${B_(U_(e.v))}`;
+    const echo = x => `<span class="dm-echo"><span class="dm-echo-t">Class echo</span> ${x}</span>`;
+    const echoIn = echo(`There are ${many} in ${B_(U_(t.v))}.`), echoMake = echo(`${many.charAt(0).toUpperCase() + many.slice(1)} make ${B_(U_(t.v))}.`);
     if (t.q) {
       if (S0.mode !== 'equal' || !ansOk(tn)) return null;
       const steps = [
         { say: `One group is ${SP('o', e.v, 1)}.`, hi: hi('e0'), run: S => col(S, { e0: DM.o }) },
         { say: `${SP('y', N(gn))} equal groups of ${SP('o', e.v, 1)}.`, hi: '[data-p^="e"] > rect', run: S => col(S, all) },
         { say: `Find the total: ${N(gn)} × ${T(e.v)}.`, hi: hi('t'), run: S => col(S, all) },
-        { say: `${why}<br>So ${N(gn)} × ${T(e.v)} = ${SP('a', tn)}.`, hi: hi('t'), run: ansRun('t', S => col(S, all)) },
+        { say: `${why}<br>So ${N(gn)} × ${T(e.v)} = ${SP('a', tn)}.${echoMake}`, hi: hi('t'), run: ansRun('t', S => col(S, all)) },
       ];
       return { eq: EQS([N(gn), T(e.v)], '*', T(tn)), steps };
     }
@@ -245,9 +258,9 @@
       if (S0.mode !== 'share' || !ansOk(en)) return null;
       const steps = [
         { say: `The whole is ${SP('y', t.v, 1)}.`, hi: hi('t'), run: S => col(S, { t: DM.y }) },
-        { say: `Share it into ${SP('y', N(gn))} equal shares.`, hi: '[data-p^="e"] > rect', run: S => col(S, Object.assign({ t: DM.y }, all)) },
-        { say: `Find one share: ${T(t.v)} ÷ ${N(gn)}.`, hi: hi('e0'), run: S => col(S, Object.assign({ t: DM.y }, all)) },
-        { say: `${grp} of ${SP('a', en, 1)} make ${U_(t.v)}.<br>So ${T(t.v)} ÷ ${N(gn)} = ${SP('a', en)}.`, hi: '[data-p^="e"] > rect', run: ansRun('e', S => col(S, { t: DM.y })) },
+        { say: `Cut the bar into ${SP('y', N(gn))} equal ${un}s.<br>Each ${un} is the same.`, hi: '[data-p^="e"] > rect', run: S => col(S, Object.assign({ t: DM.y }, all)) },
+        { say: `Find one ${un}: ${T(t.v)} ÷ ${N(gn)}.`, hi: hi('e0'), run: S => col(S, Object.assign({ t: DM.y }, all)) },
+        { say: `${N(gn)} × ${SP('a', en, 1)} = ${U_(t.v)}.<br>So ${T(t.v)} ÷ ${N(gn)} = ${SP('a', en)}.${echoIn}`, hi: '[data-p^="e"] > rect', run: ansRun('e', S => col(S, { t: DM.y })) },
       ];
       return { eq: EQS([T(t.v), N(gn)], '/', T(en)), steps };
     }
@@ -256,7 +269,7 @@
       { say: `The whole is ${SP('y', t.v, 1)}.`, hi: hi('t'), run: S => col(S, { t: DM.y }) },
       { say: `One group is ${SP('o', e.v, 1)}.`, hi: hi('e0'), run: S => col(S, { t: DM.y, e0: DM.o }) },
       { say: `Fill the whole with groups of ${SP('o', e.v)}.`, hi: '[data-p^="e"] > rect', run: S => { S.gsh = true; col(S, Object.assign({ t: DM.y }, all)); } },
-      { say: `${SP('a', N(gn))} groups of ${U_(e.v)} make ${U_(t.v)}.<br>So ${T(t.v)} ÷ ${T(e.v)} = ${SP('a', N(gn))}.`, hi: '[data-p="g"]', run: ansRun('g', S => { S.gsh = true; col(S, Object.assign({ t: DM.y }, all)); }) },
+      { say: `${SP('a', N(gn))} groups of ${U_(e.v)} make ${U_(t.v)}.<br>So ${T(t.v)} ÷ ${T(e.v)} = ${SP('a', N(gn))}.${echoIn}`, hi: '[data-p="g"]', run: ansRun('g', S => { S.gsh = true; col(S, Object.assign({ t: DM.y }, all)); }) },
     ];
     return { eq: EQS([T(t.v), T(e.v)], '/', N(gn)), steps };
   }

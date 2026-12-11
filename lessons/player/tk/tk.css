@@ -632,3 +632,10 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .wyt .tf-ta { fill: var(--dm-blue, #1857b8); } .wyt .tf-to { fill: var(--dm-ob, #e07a1f); } .wyt .tf-tg { fill: var(--dm-gb, #1e8a4c); }
 .wyt .tf-bd { stroke-width: 3; } .wyt .tf-bdy { fill: var(--dm-y); stroke: var(--dm-yb); } .wyt .tf-bdo { fill: var(--dm-o); stroke: var(--dm-ob); } .wyt .tf-bdg { fill: var(--dm-g); stroke: var(--dm-gb); }
 .wyt .tf-bdt { fill: #1d2733; font-weight: 800; } .wyt .tf-bdl { stroke: #1d2733; stroke-width: 3; }
+/* Class echo line on a Show me answer step (Tim, 11 Dec: "There are 4 twelves in 48"): short, numbers bold blue */
+.dm-echo { display: block; margin-top: 8px; padding-top: 8px; border-top: 2px dashed #b9cfe9; font-weight: 700; }
+.dm-echo b { color: var(--dm-blue, #1857b8); font-weight: 900; }
+.dm-echo-t { display: inline-block; font-size: .62em; font-weight: 800; color: #fff; background: var(--dm-blue, #1857b8); border-radius: 999px; padding: 2px 10px; margin-right: 6px; vertical-align: 2px; }
+/* bar model Show me (redesign 2): the answer's parts outlined blue, like the answer box */
+.wyt.wy-dmon g[data-p]:has(> .atxt) > rect.bm-p { stroke: var(--dm-blue, #1857b8) !important; stroke-width: 4; }
+.wyt.wy-dmon g[data-p]:has(> .atxt) > rect.bm-p.wy-shi { filter: drop-shadow(0 0 6px rgba(24, 87, 184, .55)); }
