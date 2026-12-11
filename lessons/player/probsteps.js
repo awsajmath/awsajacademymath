@@ -127,6 +127,8 @@
   }
   function ansCore(a) {
     let t = clean(a).replace(/^answer:\s*/i, '').split(/\s*[(;]/)[0].trim();
+    // "Answer: 5. 3 + 5 = 8": the answer said first, then its number sentence (the 5, never the 8)
+    const lead = /^(\d[\d,]*(?:\.\d+)?(?:\s+[a-z]+)?)\.\s+[^=·]*\d[^=·]*=\s*[\d,.]+\s*[a-z]*\.?$/i.exec(t); if (lead) return lead[1];
     const seg = t.split(/\s*·\s*/); t = seg[seg.length - 1];
     if (/=/.test(t) && !/^[^=]*[<>]/.test(t)) t = t.slice(t.lastIndexOf('=') + 1).trim();
     return t;
@@ -1673,6 +1675,9 @@
     if (model.kind === 'plane') { const pe = evs.filter(e => !e.final);
       if (pe.some((e, i) => i && e.step <= pe[i - 1].step)) pe.forEach((e, i) => { e.step = Math.min(M - 1, Math.floor(i * Math.max(1, M - (M > pe.length ? 1 : 0)) / pe.length)); }); }
     if (model.kind === 'pic') evs.forEach(e => { if (!e.final) e.step = e.i; });       // the card's picture: one change per step
+    // a line rebuilt from the words: each jump on the step that says it, the start on the step that names it
+    parts.forEach((p, pi) => { if (p && p.vis === 'hops' && p.words) evs.forEach(e => { if (e.part !== pi) return;
+      if (e.what === 'hop') e.step = Math.min(M - 1, p.hops[e.hop].step); else if (e.what === 'start') e.step = Math.min(M - 1, p.startStep || 0); }); });
     return { model, parts, evs, ms, M };
   }
 
@@ -2275,6 +2280,61 @@
   // passed the check (S.reading 'new') or the older reading are checked the same way. The whole answer is not asked here:
   // the last step gets it written beside it.
   // the card's own picture, for steps in words only (no ids; it fills the picture's place)
+  // the number line rebuilt from the steps' own words (Tim, 11 Dec: "Strict check now, then rebuild"): each step's jump is
+  // read from what it says ("Start at 40.", "Jump back 3.", "Count on: 8, 9.", "40 + 20 = 60", "Jump back 1, 4 times.",
+  // "Add 3 tens.", "1 more than 14 is 15.") and drawn on that step; null when the words do not give a line
+  function hopsFromWords(src) {
+    const S = src.steps || []; if (!S.length || S.length > 12) return null;
+    const NW = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
+    let start = null, cur = null, startStep = 0; const hops = [];
+    const push = (to, k, size) => { if (cur == null || near(to, cur)) return false; hops.push({ from: cur, to, size: Math.abs(size != null ? size : to - cur), step: k }); cur = to; return true; };
+    const split = (to, k, d) => { const sg = Math.sign(to - cur), A = Math.abs(to - cur); if (d && A % d === 0 && A / d >= 2 && A / d <= 20) { for (let i = 0, n = A / d; i < n; i++) push(cur + sg * d, k, d); } else push(to, k); };
+    const BK = /\b(back|take|takes|subtract|subtracts|down|away|less|fewer|before)\b/;
+    for (let k = 0; k < S.length; k++) {
+      const t = normOps(String(S[k].text || '')).toLowerCase().replace(/(\d),(?=\d{3}\b)/g, '$1').replace(/\b(one|two|three|four|five|six|seven|eight|nine)\b/g, w => NW[w]);
+      if (/\d\s*\/\s*\d|\d\.\d/.test(t)) return null;   // fractions and decimals: not this builder
+      let m, did = false;
+      const d = (m = /\bin (\d+)s\b/.exec(t)) ? +m[1] : /\bin tens\b|\bjumps? of (?:10|ten)\b|\bone ten at a time\b/.test(t) ? 10 : /\bin hundreds\b/.test(t) ? 100 : /\bin ones\b|\bone at a time\b/.test(t) ? 1 : (m = /\b(?:jumps?|hops?) of (\d+)\b/.exec(t)) ? +m[1] : null;
+      // where the line starts
+      if ((m = /\b(?:start|begin|starting)\s+(?:at|on|from|with)\s+(?:the\s+(?:larger|bigger|greater|smaller|first|whole)\s+(?:number\s*)?,?\s*)?(\d+)\b/.exec(t)) || (m = /\b(?:find|put (?:your )?finger on|point to|mark)\s+(\d+)\b(?!\s*(?:more|less|jumps?|hops?|times|tens|ones))/.exec(t))) {
+        if (start == null || !hops.length) { start = cur = +m[1]; startStep = k; } }
+      // a count: "Count on: 8, 9." / "Count back 3: 9, 8, 7." / "Count in 10s: 20, 30, 40."
+      const run = /\bcount/.test(t) && (m = /(\d+(?:\s*,\s*\d+)+)/.exec(t.replace(/^.*?\bcount[^:]*?:\s*/, ' '))) ? nums(m[1]) : null;
+      if (run && run.length >= 2) { const dd = run[1] - run[0];
+        if (dd && run.every((x, i) => !i || near(x - run[i - 1], dd))) {
+          if (cur == null) { const fm = /\bfrom (\d+)/.exec(t); start = cur = fm ? +fm[1] : run[0]; startStep = k; }
+          if (!run.slice(near(run[0], cur) ? 1 : 0).every(x => (near(Math.abs(x - cur), Math.abs(dd)) && push(x, k, Math.abs(dd))))) return null;
+          did = true; } }
+      // an equation the step works: "40 + 20 = 60", "13 - 3 = 10"
+      if (!did && (m = /(\d+)\s*([+\-])\s*(\d+)\s*=\s*(\d+)/.exec(t))) { const a = +m[1], b = +m[3], c = +m[4], op = m[2];
+        if (near(op === '+' ? a + b : a - b, c)) {
+          if (cur == null) { start = cur = a; startStep = k; }
+          if (near(cur, a)) { split(c, k, d || (/\btens\b/.test(t) && b % 10 === 0 && b <= 90 ? null : null)); did = true; }
+          else if (op === '+' && near(cur, b)) { split(c, k, d); did = true; } } }
+      // "Jump to 10." / "Count on to 20."
+      if (!did && cur != null && (m = /\b(?:jump|hop|count on|count back|count up|go|move)\s+(?:back\s+|on\s+|forward\s+)?to\s+(\d+)\b/.exec(t))) { split(+m[1], k, d); did = true; }
+      // "Jump 3 times." / "Jump back 1, 4 times."
+      if (!did && cur != null && (m = /\b(?:jump|hop|count)(?:\s+(back|on|forward|up))?\s+(?:1,\s*)?(\d+)\s+times\b/.exec(t))) { const n = +m[2], sg = BK.test(m[1] || '') || /\bback\b/.test(t) ? -1 : 1, sz = d || 1;
+        if (n > 20) return null; for (let i = 0; i < n; i++) push(cur + sg * sz, k, sz); did = true; }
+      // "Draw 3 jumps back." / "Make 4 jumps of 5."
+      if (!did && cur != null && (m = /\b(\d+)\s+(?:jumps|hops)\s*(back|on|forward)?(?:\s+of\s+(\d+))?/.exec(t)) && /\b(draw|make|jump|do|take|hop)\b/.test(t)) { const n = +m[1], sz = +m[3] || d || 1, sg = /back/.test(m[2] || '') || BK.test(t) ? -1 : 1;
+        if (n > 20) return null; for (let i = 0; i < n; i++) push(cur + sg * sz, k, sz); did = true; }
+      // "Jump back 3.", "Count on 5.", "Add 3 tens.", "Take away 4."
+      if (!did && (m = /\b(jump|jumps|hop|hops|count on|count back|count up|count down|add|adds|take away|takes away|take|subtract|go back|go on|go forward|move)\s+(back|on|forward|up|down|away)?\s*(\d+)(\s+(?:tens|ones|hundreds|more|less))?\b(?!\s*(?:times|jumps|hops))(?:\s+(?:to|and land on|landing on|onto)\s+(\d+))?/.exec(t))) {
+        if (cur == null) return null;
+        const n = +m[3] * (/tens/.test(m[4] || '') ? 10 : /hundreds/.test(m[4] || '') ? 100 : 1), sg = BK.test(m[1] + ' ' + (m[2] || '') + ' ' + (m[4] || '')) ? -1 : 1, to = cur + sg * n;
+        if (m[5] && !near(+m[5], to)) return null;
+        split(to, k, d || (/tens/.test(m[4] || '') && /\b(?:jumps?|hops?|one at a time|in tens)\b/.test(t) ? 10 : null)); did = true; }
+      // "1 more than 14 is 15."
+      if (!did && (m = /\b(\d+)\s+(more|less)\s+than\s+(\d+)\s+is\s+(\d+)\b/.exec(t))) { const a = +m[3], r = +m[4];
+        if (near(m[2] === 'more' ? a + +m[1] : a - +m[1], r)) { if (cur == null) { start = cur = a; startStep = k; } if (near(cur, a)) { split(r, k, d); did = true; } } }
+      // "Land on 13." checks where we are
+      if ((m = /\b(?:land|lands|landed|stop|stops|end|ends)\s+(?:on|at)\s+(\d+)\b/.exec(t)) && cur != null && hops.length && !near(cur, +m[1])) {
+        if (did) return null; split(+m[1], k, d); }
+    }
+    if (start == null || !hops.length || hops.length > 20 || hops.some(h => !(h.size > 0))) return null;
+    return { vis: 'hops', start, startStep, hops, end: cur, ans: cur, op: hops[0].to > hops[0].from ? '+' : '-', words: true };
+  }
   // why a number line does not match its steps (strict check), or '' when it does
   function nlMisfit(data) {
     const { src, plan: P } = data, ms = P.ms, parts = P.parts, M = P.M;
@@ -2284,7 +2344,7 @@
     for (let pi = 0; pi < parts.length; pi++) { const p = parts[pi]; if (!p || p.vis !== 'hops') continue;
       const H = p.hops || []; if (!H.length) return 'no jumps';
       if (H.some(h => h.to === h.from || !(Math.abs(h.size || (h.to - h.from)) > 0))) return 'a jump of 0';
-      for (const e of P.evs.filter(e => e.part === pi && e.what === 'hop')) { const h = H[e.hop], m = ms[e.step], sz = Math.abs(h.to - h.from);
+      for (const e of P.evs.filter(e => e.part === pi && e.what === 'hop' && !p.words)) { const h = H[e.hop], m = ms[e.step], sz = Math.abs(h.to - h.from);
         const says = m.n.some(x => near(x, h.to)) || (m.n.some(x => near(x, sz)) && /\b(jump|jumps|hop|hops|count|counts|add|adds|take|takes|subtract|more|less|back|on|forward|times)\b/.test(m.t));
         if (!says) return `jump ${h.from} to ${h.to} on step ${e.step + 1}, whose words do not say it`;
         const bk = BACK.test(m.t), fw = FWD.test(m.t), dir = Math.sign(h.to - h.from);
@@ -2635,7 +2695,13 @@
     // the jump its step says, in the step's direction, every jump a step names is drawn, and the line lands on the answer;
     // otherwise the steps are shown in words (beside the card's own picture, if it has one)
     try { if (!window.AWSAJ_NLSTRICT_OFF && !model.script && model.kind === 'parts' && model.parts.some(p => p && p.vis === 'hops')) {
-      const bad = nlMisfit(it.data);
+      let bad = nlMisfit(it.data);
+      // rebuilt from the steps' own words: kept when it passes the same check
+      if (bad) { const wp = hopsFromWords(src);
+        if (wp) { const keyN = nums(src.keys && src.keys.length ? src.keys.join(' ') : ansNums(src.answer)), tot = Math.abs(wp.end - wp.start);
+          if (keyN.length === 1 && !near(keyN[0], wp.end) && near(keyN[0], tot)) { wp.blank = 'b'; wp.ans = tot; }   // the answer is the jump ("how many more")
+          const m2 = { kind: 'parts', parts: [wp] }, d2 = { src, model: m2, plan: plan(m2, src.steps), it };
+          if (!nlMisfit(d2) || (wp.blank === 'b' && /lands on/.test(nlMisfit(d2)))) { model = m2; it.data = d2; S.rebuilt = S.rebuilt || {}; S.rebuilt[it.q] = bad; bad = ''; } } }
       if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
     try { shown(it, src, text, ans, shownText, shownAns); } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
@@ -3171,7 +3237,7 @@
     const all = st.view === 'all';
     box.querySelector('.ps-notes').innerHTML = (data.src.goal ? `<li class="ps-goal">${stackFr(esc(data.src.goal))}</li>` : '') + data.src.steps.slice(0, all ? M : k + 1).map((s, i) => {
       const last = i === M - 1;
-      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}${last && i === k ? whyH : ''}</span>${s.change && (last || /[=+−×÷<>→]/.test(s.change) || /^[A-Z]/.test(s.change.trim())) ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
+      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}${last && i === k ? whyH : ''}</span>${s.change && ((last && nums(s.change).some(x => !nums(s.text).some(y => near(x, y)))) || /[=+−×÷<>→]/.test(s.change) || /^[A-Z]/.test(s.change.trim())) ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
     }).join('');
     box.querySelectorAll('.ps-tab').forEach(t => { const p = +t.dataset.p; t.classList.toggle('ps-on', p === part); t.classList.toggle('ps-done', p < part); t.setAttribute('aria-selected', String(p === part)); });
     box.querySelector('.ps-of').textContent = `${pl.parts.length > 1 ? `Part ${Math.min(part + 1, pl.parts.length)} of ${pl.parts.length} · ` : ''}Step ${k + 1} of ${M}`;
@@ -3465,7 +3531,7 @@
     has: q => !!(S.byQ[q] || SH.items[q]), sheet: () => sheetList(),
     // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
-    hidden: () => Object.assign({}, S.hidden), skipped: () => Object.assign({}, S.skipped), words: () => Object.assign({}, S.words),
+    hidden: () => Object.assign({}, S.hidden), skipped: () => Object.assign({}, S.skipped), words: () => Object.assign({}, S.words), rebuilt: () => Object.assign({}, S.rebuilt || {}),
     _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
