@@ -1,0 +1,30 @@
+{
+ "slug": "g1-add-across-a-10",
+ "scripts": {
+  "5a07415c6e": "6 and 4 *make 10*. | 6 + 4 = [10].",
+  "4da1f57cc6": "A rod is *1 ten*. / Count tens, then ones. | There are [15].",
+  "036490b5ed": "A rod is *1 ten*. / A cube is *1 one*. | [5] tens / and [2] ones.",
+  "deca261e2d": "Add *tens* like ones. / 4 + 3 = 7. | 4 tens + 3 tens / = [7] tens / = [70].",
+  "e1a3edbc44": "8 and 2 make *10*. | 8 needs [2] / to make 10.",
+  "7dbe9b4a76": "I *split* 5 / into 2 parts. | 5 is 4 / and [1].",
+  "63ead8d055": "*10 and* some ones / is a teen number. | 10 + 3 = [13].",
+  "8e3587ed1d": "*Make the ten* first. / Then add the rest. | 8 + 2 = [10]. / 10 + 4 = [14].",
+  "76781e4d54": "6 needs 4 / to *make the ten*. / 5 is 4 and 1. | 6 + 4 = 10. / 10 + 1 = [11].",
+  "50e4453943": "18 needs 2 / to *make 20*. / 7 is 2 and 5. | 18 + 2 = 20. / 20 + 5 = [25].",
+  "aa0ca6dc7a": "8 needs 2 / to *fill the frame*. / 4 is 2 and 2. | 8 + 2 = 10. / 10 + 2 = [12].",
+  "3c64e82d9b": "10 ones make / *1 new ten*. | 7 + 6 = 13. / So 27 + 6 = [33].",
+  "edf55a3ff8": "25 needs 5 / to *make 30*. / 7 is 5 and 2. | 25 + 5 = 30. / 30 + 2 = [32].",
+  "42dcd6d684": "78 needs 2 / to *make 80*. / 6 is 2 and 4. | 78 + 2 = 80. / 80 + 4 = [84].",
+  "42c9a3f63b": "16 needs 4 / to *make 20*. | 16 + 4 = [20]. / 16 + 5 = [21]. / 16 + 6 = [22].",
+  "97e0993d5a": "8 + 5 = 13. / *1 new ten* / and 3 ones. | 38 + 5 = [43].",
+  "997a6eeec9": "17 needs 3 / to *make 20*. / 5 is 3 and 2. | 17 + 5 = [22], not 21. / I circle [No].",
+  "874abb604e": "8 needs 2 / to *make the ten*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "b966a7de4f": "7 needs 3 / to *fill the frame*. / 5 is 3 and 2. | 7 + 3 = 10. / 10 + 2 = [12].",
+  "5f39e9cbb5": "*Is the same as* / means both sides / are equal. | 5 + 6 = 10 + [1]. / 8 + 7 = 10 + [5]. / 9 + 4 = 10 + [3].",
+  "3f03c38c7b": "76 needs 4 / to *make 80*. / 8 is 4 and 4. | 76 + 4 = 80. / 80 + 4 = [84].",
+  "bbd66d6e71": "18 needs 2 / to *make 20*. / 4 is 2 and 2. | 18 + 2 = 20. / 20 + 2 = [22].",
+  "d7607271a4": "47 needs 3 / to *make 50*. / 5 is 3 and 2. | 47 + 3 = 50. / 50 + 2 = [52].",
+  "acc8343414": "*Make the ten* first. / Then add the rest. | [21], [22], / [25], [23].",
+  "7735e2f7d9": "9 needs 1 / to *make the ten*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]."
+ }
+}

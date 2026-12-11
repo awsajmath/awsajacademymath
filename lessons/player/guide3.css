@@ -169,3 +169,9 @@ html.aplus[data-theme=dark] #guide .g3cvfb{background:#1b2433;color:#a5d6a7;bord
 #guide .g3-ss .st-n{color:#1565C0;font-weight:800}
 #guide .g3-ss .st-blank{display:inline-block;width:2.4em;border-bottom:3px solid #1565C0;margin:0 .15em;vertical-align:-.1em}
 #guide .g3-ss small{display:block;font-size:14px;color:#3b5578;margin-top:4px}
+#guide .g3-ss .st-key{font-weight:800}
+
+.g3-ss .st-cut{display:inline-block;width:3px;height:.8em;margin:0 .4em;border-radius:2px;background:#90CAF9;vertical-align:-.05em}
+.g3-ss .g3-ss-sw{display:flex;align-items:center;gap:8px;margin-top:8px;border:0;background:none;padding:0;font:600 13px system-ui,sans-serif;color:#1565C0;cursor:pointer}
+.g3-ss .g3-ss-sw i{width:30px;height:16px;border-radius:9px;background:#B0BEC5;position:relative}
+.g3-ss .g3-ss-sw i::after{content:'';position:absolute;left:2px;top:2px;width:12px;height:12px;border-radius:50%;background:#fff}

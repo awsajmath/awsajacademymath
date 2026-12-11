@@ -10,3 +10,18 @@ html.stems body.fill section.st > .fillarea{top:var(--st-top)!important;bottom:v
 #stemLayer .st-own{overflow:hidden;text-overflow:ellipsis}
 #stemLayer .st-n{color:#1565C0;font-weight:800}
 #stemLayer .st-blank{display:inline-block;width:2.4em;border-bottom:3px solid currentColor;margin:0 .15em;vertical-align:-.1em}
+#stemLayer .st-say.st-two{font-size:28px;line-height:1.22}
+#stemLayer .st-say b.st-key{font:inherit;font-weight:800;color:#0D2A4A;background:none;padding:0;letter-spacing:0;text-transform:none;border-radius:0}
+/* Students say (Tim, 11 Dec): the strip carries the answer, so the green answer banner stays off that slide */
+#stage section.st-has .answer{display:none!important}
+/* the PDF view's banner: the focused problem's script, large, over the PDF area on the side away from the problem */
+#stemBanner{position:fixed;z-index:60;display:flex;align-items:center;gap:18px;padding:12px 20px;box-sizing:border-box;background:#E3F0FD;border:3px solid #1565C0;border-radius:14px;font:500 28px/1.25 'Lexend','Nunito',system-ui,sans-serif;color:#0D2A4A;box-shadow:0 4px 14px rgba(0,0,0,.18);pointer-events:none}
+#stemBanner[hidden]{display:none}
+#stemBanner.sb-two{font-size:25px}
+#stemBanner>b{flex:none;font:800 15px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#1565C0;border-radius:8px;padding:7px 10px}
+#stemBanner .st-n{color:#1565C0;font-weight:800}
+#stemBanner b.st-key{font-weight:800}
+#stemBanner .st-blank{display:inline-block;width:2.2em;border-bottom:3px solid #1565C0;margin:0 .15em;vertical-align:-.1em}
+
+/* Class echo (Tim, 11 Dec): " / " in a script is a pause between echo chunks, shown as a small blue bar */
+#stemLayer .st-cut,#stemBanner .st-cut,.g3-ss .st-cut{display:inline-block;width:4px;height:.8em;margin:0 .45em;border-radius:2px;background:#90CAF9;vertical-align:-.05em}

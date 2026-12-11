@@ -14,8 +14,9 @@ Words:
      word itself ("Minus means take away", "say minus 3", “minus”, the minus sign) and in negative numbers lessons.
 
 Where: the teacher wording only, never the slides or papers students see:
-  - lessons/<slug>/index.html: the strings of window.LESSON.guideSlides (Guide D notes; the Steps, ELL, Tier 2-3 and
-    Concrete/visual lines come from here), text between tags only;
+  - lessons/<slug>/index.html: the teacher notes in window.LESSON: guideSlides (the slide notes; the Steps, ELL, Tier 2-3
+    and Concrete/visual lines come from here), guideProblems (the same notes for the PDF view), guide (the lesson parts)
+    and guideIntros; text between tags only;
   - lessons/guide3/<slug>.json: say, ask, look_for.right, look_for.mistake.
 Safe to run again: a changed line does not match again.
 """
@@ -116,19 +117,34 @@ def g3dump(g, old, raw):
     raise SystemExit('guide3 layout not known: ' + g['slug'])
 
 
+FIELDS = ('guideSlides', 'guideProblems', 'guide', 'guideIntros')     # the teacher notes in window.LESSON
+
+
+def fix_value(v, slug, state, log):
+    if isinstance(v, str): return fix_html(v, slug, state, log)
+    if isinstance(v, list): return [fix_value(x, slug, state, log) for x in v]
+    if isinstance(v, dict): return {k: (fix_value(x, slug, state, log) if k not in ('label', 'sec') else x) for k, x in v.items()}
+    return v
+
+
 def lesson(path, write, log):
     slug = path.split(os.sep)[-2]
     t = open(path, encoding='utf-8').read()
-    i = t.find('"guideSlides":')
-    if i < 0: return 0
-    j = i + len('"guideSlides":')
-    while t[j] == ' ': j += 1
-    v, end = DEC.raw_decode(t[j:])
-    if json.dumps(v, ensure_ascii=False) != t[j:j + end]:
-        log['skip', 'encoding'].append((slug, '', '')); return 0
-    state = {}
-    nv = [fix_html(s, slug, state, log) if isinstance(s, str) else s for s in v]
-    changed = nv != v
+    if '"guideSlides":' not in t: return 0
+    state = {}; changed = False
+    for name in FIELDS:
+        i = t.find('"%s":' % name)
+        if i < 0: continue
+        j = i + len(name) + 3
+        while t[j] == ' ': j += 1
+        v, end = DEC.raw_decode(t[j:])
+        if json.dumps(v, ensure_ascii=False) != t[j:j + end]:
+            log['skip', 'encoding'].append((slug, name, '')); continue
+        # the slide notes count the changes; the same lines in the other copies are changed without counting them again
+        st = state if name == 'guideSlides' else {}           # each copy says "fourth (quarter)" once
+        nv = fix_value(v, slug, st, log if name == 'guideSlides' else collections.defaultdict(list))
+        if nv != v:
+            changed = True; t = t[:j] + json.dumps(nv, ensure_ascii=False) + t[j + end:]
     g3p = os.path.join(ROOT, 'lessons', 'guide3', slug + '.json')
     g3c = False
     if os.path.exists(g3p):
@@ -144,7 +160,7 @@ def lesson(path, write, log):
         if g3c and write:
             open(g3p, 'w', encoding='utf-8').write(g3dump(g, g0, raw))
     if changed and write:
-        open(path, 'w', encoding='utf-8').write(t[:j] + json.dumps(nv, ensure_ascii=False) + t[j + end:])
+        open(path, 'w', encoding='utf-8').write(t)
     return int(changed) + int(g3c)
 
 

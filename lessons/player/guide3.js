@@ -344,8 +344,8 @@
     try { window.dispatchEvent(new Event('awsaj-class')); } catch (e) { }
   }
   // Show answer turned on or off (button, A key): the Students say card fills in or goes back to blanks
-  let ssAns = null;
-  const ssCheck = () => setTimeout(() => { const S = window.AwsajStems, a = !!(S && S.ansShown && S.ansShown()); if (a !== ssAns) { ssAns = a; if (ssShown || a) sched(); } }, 60);
+  let ssOn = true, ssAns = null;
+  const ssCheck = () => setTimeout(() => { const S = window.AwsajStems, a = !!(S && S.ansShown && S.ansShown()), o = !!(S && S.say && S.say()); if (a !== ssAns || o !== ssOn) { const so = o !== ssOn; ssAns = a; ssOn = o; if (so || ssShown || a) sched(); } }, 60);
   document.addEventListener('click', ssCheck, true); document.addEventListener('keyup', ssCheck);
   window.addEventListener('awsaj-class', () => sched());                   // Class setup (home page) or another tab changed it
   window.addEventListener('storage', e => { if (e.key === 'awsaj_class' || e.key === 'awsajPlayer:npSwitch' || e.key === KEY) sched(); });
@@ -524,11 +524,14 @@
     // stems.js), numbers bold blue; its answers stay blanks until Show answer. The ELL line under Supports then goes.
     ssShown = '';
     const SS = window.AwsajStems;
-    if (SS && SS.sayOf && (N().mode ? N().mode() : 'slides') === 'sheet' && groups().includes('ell')) {
+    // Class echo (Tim, 11 Dec): it is on the slide (strip) or over the PDF (banner) by default; turned off in Settings,
+    // it comes here instead, with a little switch to put it back on the slides
+    if (SS && SS.sayOf && SS.say && !SS.say()) {
       const q = SS.sayOf((supLines(h, 'ell')[0] || '').replace(/<[^>]+>/g, '')), shown = SS.ansShown(), sh = SS.sayHtml(q, shown);
       if (q) { ssShown = q;
-        html += `<div class="g3l g3-ss">${tag('Students say')}` + (sh ? `<p>${sh}</p>` : '') +
-          (!shown ? `<small>${sh ? 'Answers fill in with Show answer.' : 'Shows with Show answer.'}</small>` : '') + '</div>'; }
+        html += `<div class="g3l g3-ss">${tag('Class echo')}` + (sh ? `<p>${sh}</p>` : '') +
+          (!shown ? `<small>${sh ? 'Answers fill in with Show answer.' : 'Shows with Show answer.'}</small>` : '') +
+          `<button type="button" class="g3-ss-sw" role="switch" aria-checked="false" onclick="window.AwsajStems.toggleSay()"><i></i>Show on the slides</button></div>`; }
     }
     card.innerHTML = html; card.dataset.askFrom = L.askFrom; card.dataset.okFrom = L.okFrom;
     if (bar) { card.classList.add('g3hasst'); card.dataset.step = SG.k >= 0 ? String(SG.k + 1) : ''; card.dataset.stage = SG.stage >= 0 ? String(SG.stage + 1) : ''; card.classList.toggle('g3onstep', !!L.step); }
