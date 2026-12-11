@@ -263,7 +263,7 @@ add_support(L, {
     ],
     "wedo": [
         ADD2(41, 35),
-        ADD2(46, 23, say="“Altogether means add. 69 pencils.”", extra=[BARPW("?", [46, 23], "pencils")]),
+        ADD2(46, 23, say="“Put together: add. 69 pencils.”", extra=[BARPW("?", [46, 23], "pencils")]),
         S(["Build 11 and 36 with rods and cubes.", "Count: 47.", "Swap the 2 groups round. Count again: 47."], ["Draw 11 then 36 as sticks and dots.", "Draw 36 then 11. Same sticks, same dots."],
           "“The order does not matter. Same total.”", [BUN(11), BUN(36), COL("+", 11, 36), PW(47, [11, 36])]),
         S(["Build Mariam's 12.", "Build 13 more for Khalid: 12 + 13 = 25.", "Put both piles together: 12 + 25 = 37."], ["Draw 2 bars: Mariam 12, Khalid 12 and 13 more.", "Add the bars: 37."],
