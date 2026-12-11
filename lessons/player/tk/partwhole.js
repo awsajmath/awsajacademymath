@@ -171,6 +171,14 @@
     // that is not the answer, e.g. 8 + 4 "make the ten first" set up as 4 = 2 + 2)
     const key = (P.ans || []).filter(fin);
     if (plan && key.length && !plan.ans.every(x => key.some(y => near(x, y)))) return null;
+    if (plan) {
+      // "which number is the whole?" hides nothing on the tool: no "answer is hidden" toast (tk.js plan.hidden)
+      if (plan.kind === 'which') plan.hidden = false;
+      // Try it hint line (tk.js plan.hint): counters to 20, numbers past that
+      const small = D.V.every(x => x <= 20 && Number.isInteger(x));
+      plan.hint = small ? 'Drag counters into the parts. The whole counts them. Tap a circle to hide it.'
+        : 'Tap a circle to change its number or hide it.';
+    }
     return plan;
   }
   // every number given: "Which number is the whole?" (the words ask for the whole: not a "part-whole model"), or the answer
