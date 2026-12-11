@@ -118,7 +118,13 @@ def at_point(dirs, labels, R=170, right=(), fs=48, r=40):
             if labels[i]:
                 marks.append((O, ray(mid - 60, R), ray(mid + 60, R), labels[i], "none"))
             continue
-        marks.append((O, ray(a, R), ray(c, R), labels[i], "right" if i in right else "arc", r + (i % 3) * 16))
+        # picture fixes (G5): each angle has its own arc (a small gap at each ray, so the arcs do not join into one
+        # loop round the point) and its label sits just outside its own arc, not far from the point
+        rr = r + 8
+        hw = len(str(labels[i] or "")) * fs * 0.3
+        g = 0 if i in right else 9
+        marks.append((O, ray(a + g, R), ray(c - g, R), labels[i], "right" if i in right else "arc", rr,
+                      rr + fs * 0.75 + hw * 0.55))
     return fig(segs, marks, fs=fs, dots=[O])
 
 
@@ -300,7 +306,12 @@ def parts_at(dirs, labels, R=200, right=(), whole=None, whole_right=False, fs=48
     segs = [(O, ray(d, R)) for d in ds]
     marks = []
     for i in range(len(ds) - 1):
-        marks.append((O, ray(ds[i], R), ray(ds[i + 1], R), labels[i], "right" if i in right else "arc", r + (i % 2) * 16))
+        # picture fixes (G5): each label is held near its own arc; a narrow sliver's label sits just past the ray ends,
+        # between the 2 rays (it floated far above both rays before)
+        rr = r + (i % 2) * 16
+        hw = len(str(labels[i] or "")) * fs * 0.3
+        cap = min(rr + fs * 0.8 + hw * 0.6, R * 1.12) if (ds[i + 1] - ds[i]) >= 35 else R * 1.12
+        marks.append((O, ray(ds[i], R), ray(ds[i + 1], R), labels[i], "right" if i in right else "arc", rr, cap))
     if whole_right:
         marks.append((O, ray(ds[0], R), ray(ds[-1], R), None, "right", 34))
     if whole:

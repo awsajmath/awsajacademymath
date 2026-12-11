@@ -42,7 +42,7 @@ def plain(s):
     s = strip_svgs(s)
     # a stacked fraction with an answer box as numerator or denominator ("[ ]/100") goes to "box/100" text too, so the
     # slide stacks it again with the box in place (picture fixes G3, audit rows 240 and 248: "[ ] 100" read as 2 numbers)
-    _fx = r'\s*(<span class="box[^"]*"[^>]*></span>|\d+)\s*'
+    _fx = r'\s*(<span class="box[^"]*"[^>]*></span>|\d{1,3}(?:,\d{3})+|\d+)\s*'   # "1,000" too (picture fixes G5: "[ ] 1,000")
     s = re.sub(rf'<span class="sfrac(?: fbox)?"><span class="fn">{_fx}</span><span class="fd">{_fx}</span></span>',
                lambda m: f'{m.group(1)}/{m.group(2)}' if 'box' in m.group(0) else m.group(0), s)
     s = re.sub(r'<span class="box[^"]*"[^>]*></span>', _box_mark, s)
@@ -259,6 +259,10 @@ def key_words_text(L):
     """key_words as plain text for the player's guide panel (it shows text): "more than (>)", never "(&gt;)"."""
     return [dict(k, w=H.unescape(k["w"]), m=H.unescape(k["m"])) for k in key_words(L)]
 def mark_choices(s):
+    # a stacked fraction inside a choice ("a) 3/4") goes back to "n/d" text first, so the lazy match below does not stop
+    # at the fraction's own </span> (picture fixes G5, audit row 175: "a) 3 4 b) 75 100" read as whole numbers)
+    s = re.sub(r'<span class="mixw">(\d+)</span>\s*(?=<span class="sfrac)', r"\1 ", s or "")
+    s = re.sub(r'<span class="sfrac"><span class="fn">\s*(\d+)\s*</span><span class="fd">\s*([\d,]+)\s*</span></span>', r"\1/\2", s)
     s = re.sub(r'<span class="ch">(.*?)</span>', lambda m: _CH0 + re.sub(r"<[^>]+>", "", m.group(1)) + _CH1, s or "", flags=re.S)
     return re.sub(r'<span class="pick">(.*?)</span>', lambda m: _PK0 + re.sub(r"<[^>]+>", "", m.group(1)) + _PK1, s, flags=re.S)
 def lines_html(t):
@@ -616,7 +620,7 @@ def slide(sec, inner, notes="", answer=""):
     def _fb(m):
         n, d = m.group(1), m.group(2)
         return frac_html(SBOX if n.startswith('_') else n, SBOX if d.startswith('_') else d)
-    inner = re.sub(r"(?<![\w/])(_{3,}|\d+|\u27e6!?[\d,.:]+\u27e7)\s*/\s*(_{3,}|\d+|\u27e6!?[\d,.:]+\u27e7)(?![\w/])",
+    inner = re.sub(r"(?<![\w/])(_{3,}|\d+|\u27e6!?[\d,.:]+\u27e7)\s*/\s*(_{3,}|\d{1,3}(?:,\d{3})+(?![\d,])|\d+|\u27e6!?[\d,.:]+\u27e7)(?![\w/])",
                    lambda m: _fb(m) if '_' in m.group(0) or '\u27e6' in m.group(0) else m.group(0), inner)
     # answer spaces ("___") show as landscape boxes, like the sheet (Tim, Q4 change: width 1.5 x height)
     inner = re.sub(r"(?<![\w>])_{3,}(?![\w])", SBOX, inner) if "<style>" not in inner else re.sub(

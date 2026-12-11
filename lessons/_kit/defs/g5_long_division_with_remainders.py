@@ -26,6 +26,8 @@ WARM4 = [
        "A rectangle is 12 cm by 7 cm. Find the perimeter.", "Perimeter", "last term"),
 ]
 
+from defs._yb56 import big_pic  # noqa: E402  picture fixes (G5): the exit long-division grid prints large
+
 L = dict(
     id="G5_Long_division_with_remainders", warm_h=30, check_h=46,
     tools=["column", "counters", "multchart", "grid"],
@@ -85,7 +87,7 @@ L = dict(
              a="32 (1,571 − 3 = 1,568; 1,568 ÷ 49 = 32)", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Divide 834 ÷ 18. Use long division.", svg=ldiv(834, 18, show="none", rbox=True), a="46 r 6"),
+        dict(wide=True, prompt="Divide 834 ÷ 18. Use long division.", svg=big_pic(ldiv(834, 18, show="none", rbox=True), 5.5), a="46 r 6"),
         dict(wide=True, prompt="A baker has 500 cookies. 1 box holds 18 cookies. How many boxes are needed for all the cookies?",
              work=fr("{B} boxes"), multistep=True, a="28 boxes (500 ÷ 18 = 27 r 14: round up)"),
     ],
