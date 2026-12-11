@@ -1,0 +1,23 @@
+{
+ "slug": "pk-explore-own-pattern-rules",
+ "scripts": {
+  "99d22837d2": "I touch each finger / *once*. | 1, 2, 3, 4. / [4] fingers.",
+  "f1ca150ce7": "*Full* means / filled to the top. | I circle / [the middle cup].",
+  "a23892dad7": "*2 in each* box. / I count the boxes. | 1, 2, 3. / [3] groups of 2.",
+  "c2a296fee8": "At *night* it is dark. / I see the moon. | [The moon and stars] / is night.",
+  "dbca9e368d": "Fish, duck / *repeats*. | After fish, / the [duck] comes next.",
+  "044cb08544": "The *repeat* goes / again and again. | Flower, flower, leaf. / [The flower, flower, leaf card].",
+  "314c3ea8dc": "The *rule* is the part / that goes again. | To copy, / I do the rule / [again and again].",
+  "bd05b3e67d": "Stone, shell, / stone, shell. / The *rule* goes again. | The rule is / [stone, shell].",
+  "01e71167ce": "The *rule* tells / what comes next. | Stone, shell, stone. / Next we need / a [shell].",
+  "b9a811965e": "I copy the *rule* / in the same order. | Purple, red, green. / [Purple, red, green].",
+  "a74cfdf17f": "*Same rule*, / new things. / Same, same, different. | Shell, shell, stone. / [Red, red, blue].",
+  "e16a71dc4a": "I follow the *rule* / all the way around. | Red, yellow, red, yellow. / [6] more counters.",
+  "4f9ca2284a": "A pattern goes / *again and again*. | Shell, stone, shell, stone. / [The top line] / is a pattern.",
+  "a2a2282c78": "I copy the *rule* / again and again. | Shell, stone, / [shell, stone].",
+  "c55a027141": "I copy the *rule* / in the same order. | I color / [purple, red, green].",
+  "69dd6335b1": "I copy the *rule* / again and again. | Stone, shell, shell. / The rule is / [stone, shell, shell].",
+  "5675c58d26": "A pattern goes / *again and again*. | Cup, spoon, cup, spoon. / [The top line].",
+  "cd3315130a": "*Same rule*, / new things. / Same, same, different. | Shell, shell, stone. / [Red, red, blue], / like the shells."
+ }
+}

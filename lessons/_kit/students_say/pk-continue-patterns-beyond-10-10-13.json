@@ -1,0 +1,25 @@
+{
+ "slug": "pk-continue-patterns-beyond-10-10-13",
+ "scripts": {
+  "b3cb701d3a": "A *cube* has / flat square faces. | I circle / [the cube].",
+  "45fc76246c": "*Full* means / filled to the top. | I circle / [the full glass].",
+  "fe5a793d71": "A *pattern* / repeats. | Circle, triangle, / circle, triangle. / [The top strip].",
+  "f7e588b8f8": "A *double* is / the same on both sides. | [3] and [3]. / It is a double.",
+  "b81dc82a34": "The next number / is *1 more*. | 6, 7, 8, 9, / [10].",
+  "0623f35fe8": "The full frame / is *10*. | 10, I count on: / 11, 12. / [12].",
+  "44f99471e4": "*After* 10 / we say 11, 12, 13. | [12] comes / after 11.",
+  "22465c2df8": "*After* 10 / is 1 more. | [11] comes / after 10.",
+  "15fef441e1": "*After* 12 / is 1 more. | [13] comes / after 12.",
+  "5c220f2b3c": "Counting keeps going / in the *same order*. | 9, 10, 11. / [12] comes / after 11.",
+  "3a55de73c3": "The *next* number / is 1 more. | 9, 10, 11, 12. / [13] is / the next number.",
+  "a39baee4f6": "10 and 1, / 10 and 2, / 10 and 3. | 10 and 1 is [11]. / 10 and 2 is [12]. / 10 and 3 is [13].",
+  "ebe95a93de": "I *count on* / 1 for each dot. | From 10, roll 2. / 11, 12. / I land on [12].",
+  "96df55f006": "I *cannot skip* / a number. | 10, 11, [12], 13. / [12] is missing.",
+  "3183556514": "*After* 11 / is 1 more. | 9, 10, 11. / [12] comes / after 11.",
+  "12f7d0a641": "The *next* number / is 1 more. | 10, 11, 12. / [13] comes next.",
+  "29dc4a03d1": "I *count on* / from 10. | 10, 11, 12. / [13] comes / after 12.",
+  "9a6d308896": "*After* 10 / is 1 more. | 8, 9, 10. / [11] comes / after 10.",
+  "6b4f832a90": "Each number / is *1 more*. | 9, 10, [11], / 12, 13.",
+  "d94a2f68e6": "Each frame / has *1 more*. | 10 and 3 / is 13. / I draw [3]."
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "pk-replicate-and-build-scenes-and-constructions",
+ "scripts": {
+  "22ab3b0aba": "Touch each dot / *once*. | 1, 2, 3, 4, 5. / [5] dots.",
+  "a10094b9a2": "Same bottom. / *Taller* goes higher. | I circle / the tower of [5].",
+  "7ed87ec3ac": "*Equally* means / each gets the same. | [2] and [2]. / I circle / those 2 plates.",
+  "b5b631f0e4": "Apple, banana / *repeats*. | Apple, banana, apple. / Next is [banana].",
+  "1223624b11": "*Behind* means / at the back. / We see only part. | I circle the cat / [behind] the tree.",
+  "f7e153862b": "*Same* means / every block matches. | Red, blue, yellow. / I circle the [first] / and the [last] tower.",
+  "f0379836bf": "To *copy*, / put each thing / in the same place. | The car is / [in front of] / the house.",
+  "05908c4836": "Each thing / has a *place*. | The cat is / [behind] the tree.",
+  "fa8a051897": "A *copy* has / the same things / in the same places. | The car is / [in front of] / the house.",
+  "8bd946b2a3": "Same things, / a new place / is *different*. | The [car] is different. / It is [next to] the tree.",
+  "29be9e904e": "A *copy* puts it / in the same place. | The ball is / [under] the bench.",
+  "75c95631fc": "I copy / from the *bottom* up. | [Red] at the bottom, / then [blue], / then [yellow] at the top.",
+  "00e6553348": "A *copy* has / the same blocks / in the same places. | [Red] and [blue] / side by side. / The roof [on top].",
+  "481e845b72": "A *copy* has / things in the same places. | The ball is in front. / I circle / the [right] picture.",
+  "c7c2dead15": "A *copy* puts it / in the same place. | I draw the ball / [under] the table.",
+  "8227da5458": "*Behind* means / at the back. | The cat is / [behind] the tree.",
+  "3b09b0d800": "I copy / from the *bottom* up. | [Green] at the bottom, / [red] in the middle, / [blue] at the top.",
+  "ad9d93efdf": "Find the thing / in a *new place*. | The [cat] moved. / On the bench, / then [under] the bench."
+ }
+}
