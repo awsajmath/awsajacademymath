@@ -101,6 +101,10 @@
         const ord = [...used], rest = s.rows.filter(x => !used.has(x.id)), byId = id => s.rows.find(x => x.id === id);
         s.rows = rest.filter(x => x.d === 1).concat(ord.map(byId), rest.filter(x => x.d > 1));
         if (s.cmp && s.cmp.length < 2) s.cmp = null;
+        // an add problem (2/3 + 3/4): the fractions also go in the tray, end to end, so the sum can pass 1 whole and its
+        // "?" beside the tray is the answer (tool audit 11 Dec: the wall stopped at 1 whole)
+        if (all.add && !(Array.isArray(cfg.pieces) && cfg.pieces.length)) s.add = true;
+        if (s.add) all.fr.slice(0, 6).forEach(f => { for (let i = 0; i < f.n && s.tray.length < 60; i++) s.tray.push({ id: s.tid++, d: f.d }); });
       }
       const L = frac(cfg.line);
       if (L) { s.line = fv(L); s.lf = { n: L.n, d: L.d }; }
@@ -120,7 +124,7 @@
       const cmp = /\b(greater|greatest|less|least|smaller|smallest|larger|largest|bigger|biggest|compare|order|more|fewer|same|equal)\b|[<>]/i.test(t);
       const op = /[+−–]|\badd\b|\bsubtract\b|\bsum\b|\bdifference\b|\btake away\b/i.test(t);
       if (!cmp && !op) return null;
-      return { fr, cmp: cmp && !op };
+      return { fr, cmp: cmp && !op, add: op && /\+|\badd\b|\bsum\b/i.test(t) && !/[−–]|\bsubtract\b|\btake away\b|\bdifference\b/i.test(t) };
     },
     hasAnswer: ctx => !!(ctx.s.cmp && ctx.s.cmp.length > 1),
     // the strips that end at the line (not the 1 whole strip, unless the line is at a whole)
@@ -195,6 +199,15 @@
         const [a, b] = shd, va = shN(a) / a.d, vb = shN(b) / b.d, [x, y] = va >= vb ? [a, b] : [b, a];
         out.push({ say: Math.abs(va - vb) < EPS ? `The shading is the same length: ${shN(a)}/${a.d} = ${shN(b)}/${b.d}.` : `The longer shading is more: ${shN(x)}/${x.d} is more than ${shN(y)}/${y.d}.`, run: () => { }, hi: [on(a), on(b)] });
       }
+      // an add problem loaded from its fractions (s.add): one step per fraction in the common size (2/3 = 8/12), then the
+      // sum, past 1 whole as a mixed number (17/12 = 1 5/12), the sum's box lit
+      if (sm && s.add && sm.runs.length >= 2) {
+        const L = sm.d, mix = (n, d) => n >= d && n % d ? `${n}/${d} = ${Math.floor(n / d)} ${n % d}/${d}` : n % d ? `${n}/${d}` : `${n}/${d} = ${n / d}`;
+        let k = 0; const parts = sm.runs.map(r => { const ids = s.tray.slice(k, k += r.n).map(p => `[data-tp="${p.id}"] rect`); return { r, ids, m: r.n * L / r.d }; });
+        parts.forEach(({ r, ids, m }) => out.push({ say: r.d === L ? `${r.n}/${r.d} in the tray.` : `${r.n}/${r.d} is the same as ${m}/${L}.`, run: () => { }, hi: ids }));
+        out.push({ say: `${parts.map(x => x.m + '/' + L).join(' + ')} = ${mix(sm.n, L)}.`, run: S => { S.rev.sum = true; }, hi: parts.flatMap(x => x.ids) });
+        return out;
+      }
       if (sm) {
         const L = sm.d, rs = sm.runs.length <= 4 && s.tray.length <= 6 ? s.tray.map(p => ({ n: 1, d: p.d, ids: [p.id] })) : (() => { let k = 0; return sm.runs.map(r => ({ n: r.n, d: r.d, ids: s.tray.slice(k, k += r.n).map(p => p.id) })); })();
         let tot = 0;
@@ -242,7 +255,7 @@
         if (r.d > 1 && (atL || shN(r))) {
           g += `<g class="w2-q${shw ? ' on' : ''}" data-q="${q}"><rect x="${rx}" y="${y + 4}" width="${RO - 22}" height="${RH - 8}" rx="12"/>` + (shw ? W1.fracSVG(rx + (RO - 22) / 2, y + RH / 2, bn, r.d, Math.min(26 * F, RH * 0.42)) : T(rx + (RO - 22) / 2, y + RH / 2, '?', Math.min(30 * F, RH * 0.7), '')) + '</g>';
           const other = s.rows.filter(o => o !== r && o.d > 1 && shN(o));
-          if (!atL && s.line == null && !s.cmp && other.length === 1 && shw && ctx.shown('r' + other[0].id) && shN(r) / r.d > shN(other[0]) / other[0].d + EPS) g += T(rx + (RO - 22) / 2, y - 2, 'more', Math.min(18 * F, 30), 'fs-more');
+          if (!atL && s.line == null && !s.cmp && !s.add && other.length === 1 && shw && ctx.shown('r' + other[0].id) && shN(r) / r.d > shN(other[0]) / other[0].d + EPS) g += T(rx + (RO - 22) / 2, y - 2, 'more', Math.min(18 * F, 30), 'fs-more');
         }
         g += '</g>';
       });
