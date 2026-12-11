@@ -52,6 +52,7 @@ async function gen(ctx, p, keepOpen) {
     Object.entries(TW_SEC).forEach(([k, ss]) => { out.sec[k] = ss.reduce((n, s) => n + c(`.twdoc [data-sec="${s}"]`), 0); });
     Object.entries(TW_CLS).forEach(([k, s]) => { out.cls[k] = c('.twdoc ' + s); });
     ['warm', 'ido', 'wedo', 'youdo', 'exit', 'extra'].forEach(k => { out.st[k] = c(`[data-st="${k}"]`); });
+    document.querySelectorAll('[data-st^="mp_"]').forEach(e => { out.st[e.dataset.st] = (out.st[e.dataset.st] || 0) + 1; });
     out.st.nowrite = c('.st-nowrite'); out.st.visual = c('.st-visual'); out.tw = c('.twdoc');
     return out;
   }, [TW_SEC, TW_CLS]);
@@ -112,7 +113,7 @@ async function lessonLight(b, slug) {
     ok(base.st[k] > 0, `${slug}: st ${k} kept when on (${base.st[k]})`);
     await setBox(p, sel, false);
     const r = await gen(ctx, p);
-    ok(r.st[k] === 0, `${slug}: st ${k} removed when off`);
+    ok(!r.st[k], `${slug}: st ${k} removed when off`);
     await setBox(p, sel, true);
   }
   // presets

@@ -165,9 +165,10 @@
     ['extra', 'plus', 'Extra Practice', 'More problems for early finishers or another day'],
     ['twl', 'speech', 'Teacher wording: Lesson', 'Every problem, with the Concrete/visual access cards'],
     ['twx', 'speech', 'Teacher wording: Extra Practice', 'The Extra Practice problems'],
-    ['cards', 'hand', 'Cards and manipulatives', 'Answer cards and the concrete/visual pages']];
+    ['cards', 'hand', 'Cards and manipulatives', 'Answer cards and the concrete/visual pages'],
+    ['mats', 'list', 'Materials list', 'What to get ready, and how many']];
   const hasStudent = !!(L.sheet || L.sheetHtml);
-  const canPart = k => k === 'warm' || k === 'lesson' ? hasStudent : k === 'extra' ? !!(extraUrl || L.extraHtml) : k === 'twx' ? hasXpWords : k === 'cards' ? !!(L.cards || L.visual || L.visualHtml) : true;
+  const canPart = k => k === 'warm' || k === 'lesson' ? hasStudent : k === 'extra' ? !!(extraUrl || L.extraHtml) : k === 'twx' ? hasXpWords : k === 'cards' ? !!(L.cards || L.visual || L.visualHtml || (L.tools || []).length) : true;
   let pick = (() => { try { const v = JSON.parse(lsGet('printPick', 'null')); if (v && typeof v === 'object') return v; } catch (e) { } return { warm: true, lesson: true, extra: false, twl: false, twx: false }; })();
   if (pick.lesson || pick.warm) pick.warm = pick.lesson = true;   // M19: one Student sheet row (warm-up + lesson)
   const savePick = () => lsSet('printPick', JSON.stringify(pick));
@@ -224,8 +225,14 @@
      (pick.warm + pick.lesson); its Parts switch sections off. Cards and manipulatives (pick.cards): answer cards
      (no writing access) and the concrete/visual pages, printed on their own or with the rest. */
   const ddOpen = { stu: true, tea: false };
+  // printable manipulatives and the materials list (manip.js, loaded when the menu first opens)
+  let manipP = null; const MP = () => window.AwsajManip;
+  const loadManip = () => manipP || (manipP = new Promise(res => { if (MP()) return res(MP()); const sc = document.createElement('script');
+    sc.src = PLAYER_DIR + 'manip.js'; sc.onload = () => { res(MP()); if (printBox.classList.contains('open')) renderPrint(); }; sc.onerror = () => res(null); document.head.appendChild(sc); }));
+  const mpOn = id => st['mp_' + id] !== false;
   const rowOpen = {};
   function renderPrint() {
+    loadManip();
     const sheetMode = mode() === 'sheet';
     const open = (url, t) => url ? `<a class="npo" href="${esc(url)}" target="_blank" rel="noopener">${t} ${LU('external-link', 'lu-s')}</a>` : '';
     const chev = on => LU(on ? 'chevron-down' : 'chevron-right');
@@ -245,15 +252,19 @@
       // the builder (regenbtns.js): a new sheet from this lesson's problem types, each at its own level
       const RG = window.AwsajRegen;
       if (RG && RG.list && RG.list.length) h += `<button class="pm-build" data-build="1">${LU('sparkles')}<span><b>Build an Extra Practice sheet</b><small>Pick this lesson's problem types, easier or harder, new numbers</small></span>${LU('chevron-right', 'lu-s')}</button>`;
-      h += row('cards', 'hand', 'Cards and manipulatives', 'Answer cards' + (L.visual || L.visualHtml ? ', concrete and visual pages' : ''), 'Choose',
-        () => `<div class="pm-chips">${ST_SUP.filter(r => r[4]()).map(([k, , t]) => sw(k, k === 'nowrite' ? 'Answer cards' : 'Concrete and visual pages')).join('')}</div>`);
+      const mps = MP() ? MP().forLesson(L) : [];
+      h += row('cards', 'hand', 'Cards and manipulatives', [L.cards ? 'Answer cards' : '', mps.length ? mps.slice(0, 2).map(m => m.name.toLowerCase()).join(', ') : '', 'materials list'].filter(Boolean).join(', '), 'Choose',
+        () => `<div class="pm-chips">${ST_SUP.filter(r => r[4]()).map(([k, , t]) => sw(k, k === 'nowrite' ? 'Answer cards' : 'Concrete and visual pages')).join('')}` +
+          `<label class="pm-chip"><input type="checkbox" data-st="mp___list" ${mpOn('__list') ? 'checked' : ''}><span>Materials list</span></label></div>` +
+          (mps.length ? `<div class="pm-mh">Manipulatives for this lesson</div><div class="pm-mps">${mps.map(m => `<label class="pm-mp"><input type="checkbox" data-st="mp_${m.id}" ${mpOn(m.id) ? 'checked' : ''}><span class="pm-mpic">${MP().page(m.id, L)}</span><b>${esc(m.name)}</b><small>${esc(m.per)}</small></label>`).join('')}</div>` : ''));
     }
-    h += dd('tea', 'user', 'For the teacher', 'Teacher wording, with the answers');
+    h += dd('tea', 'user', 'For the teacher', 'Teacher wording, materials list');
     if (ddOpen.tea) {
       const lay = () => `<div class="twlay" role="group" aria-label="Teacher wording layout"><button data-l="cards" class="${twLayout === 'cards' ? 'on' : ''}"><b>${LU('layout-grid')} Cards</b><small>2 per row · portrait</small></button>` +
         `<button data-l="table" class="${twLayout === 'table' ? 'on' : ''}"><b>${LU('table-2')} Table</b><small>a row per problem · landscape</small></button></div>` + twOptsHtml(true);
       h += row('twl', 'speech', 'Teacher wording: lesson', 'Every problem, with the access cards', 'Cards / Table', lay);
       h += row('twx', 'speech', 'Teacher wording: Extra Practice', 'The Extra Practice problems', '', null);
+      h += row('mats', 'list', 'Materials list', 'What to get ready: manipulatives and how many', '', null);
     }
     const n = PPARTS.filter(([k]) => pick[k] && canPart(k)).length;
     h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print what is ticked<small>${n ? 'Opens in a new tab: print or save as PDF there' : 'Tick at least one row'}</small></button>`;
@@ -370,6 +381,10 @@
         else (await pdfPages(extraUrl)).forEach(src => { main += `<div class="imgpage" data-st="extra"><img src="${src}" alt=""></div>`; });
       }
       /* student pages switches: support versions appended at the end (only with student pages in the document) */
+      /* manipulatives and the materials list (manip.js) */
+      const M = (sel.cards || sel.mats) ? await loadManip() : null;
+      if (M && ((sel.cards && mpOn('__list')) || sel.mats)) { css += '\n' + M.CSS; main += '<div data-st="mp___list">' + M.listPage(L, [hasStudent ? ['Student sheet', '1 per student', 'Print > For students > Student sheet'] : null, L.cards ? ['Answer cards (no writing access)', '1 set per student who needs them', 'Print > Cards and manipulatives'] : null].filter(Boolean)) + '</div>'; }
+      if (M && sel.cards) { if (!css.includes('.mp-pg')) css += '\n' + M.CSS; M.forLesson(L).filter(m => mpOn(m.id)).forEach(m => { main += `<div class="mp-pg" data-st="mp_${m.id}">${M.page(m.id, L)}</div>`; }); }
       if (sel.cards && canPart('cards')) {
         if (stOn('nowrite') && L.cards) (await pdfPages(L.cards)).forEach(src => { main += `<div class="imgpage st-nowrite"><img src="${src}" alt="No writing answer cards"></div>`; });
         if (stOn('visual') && L.visualHtml) { const V = await loadSheetPages(L.visualHtml); if (!css.includes(V.css)) css += '\n' + V.css;
