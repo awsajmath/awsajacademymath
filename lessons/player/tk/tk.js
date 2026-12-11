@@ -328,6 +328,7 @@
     // (its fixed margins grow the room a little more than z: 20 px of slack)
     const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('dmstack', rw > 0 && rw < 860); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
     ctx.root.classList.toggle('slim', rw > 0 && rw < 760);
+    if (!v.say.hidden || ctx.root.classList.contains('wy-sayon')) sayPlace(ctx);
     if (aw <= 0) return;
     if (ctx.v.bar.clientWidth !== ctx._bw) { ctx._bw = ctx.v.bar.clientWidth; barRow(ctx); }
     if (side(ctx, aw, ah)) return;          // the header moved beside (or back over) the picture: fit runs again for the new room
@@ -383,7 +384,7 @@
   }
   const nCtl = ctx => ctx.v.vals.innerText.length + '.' + ctx.v.vals.querySelectorAll('button').length;   // which controls show
   // the height of everything under the picture: the step words, the note, the readings and buttons, the bottom bar
-  const ctrlH = ctx => ['say', 'note', 'bar'].reduce((a, k) => a + (ctx.v[k].offsetHeight || 0), ctx.v.vals.parentNode.offsetHeight || 0);
+  const ctrlH = ctx => (ctx.root.classList.contains('wy-sayon') ? ['note', 'bar'] : ['say', 'note', 'bar']).reduce((a, k) => a + (ctx.v[k].offsetHeight || 0), ctx.v.vals.parentNode.offsetHeight || 0);
   // the height (px) the tool would like for its picture at a readable size: its chrome + the picture
   function wantH(ctx) {
     const { v } = ctx; if (!ctx.root.isConnected) return 0;
@@ -395,7 +396,11 @@
   function ctxSize(ctx, W, H) { if (ctx.W !== W || ctx.H !== H) { ctx.W = W; ctx.H = H; } fit(ctx); }
   function toast(host, msg) {
     host.querySelectorAll('.wy-toast').forEach(t => t.remove());
-    const t = document.createElement('div'); t.className = 'wy-toast'; t.setAttribute('role', 'status'); t.textContent = msg; host.appendChild(t);
+    const t = document.createElement('div'); t.className = 'wy-toast'; t.setAttribute('role', 'status'); t.textContent = msg;
+    // in a window: the message sits in the title bar, beside the title, so it never covers the picture (tool audit fault 3)
+    const win = host.closest && host.closest('.wyp'), ph = win && win.querySelector('.ph');
+    if (ph) { ph.querySelectorAll('.wy-toast').forEach(x => x.remove()); t.classList.add('wy-toast-ph'); ph.appendChild(t); setTimeout(() => t.remove(), 2600); return; }
+    host.appendChild(t);
     // over the picture, never over the tool's bottom bar (Start again, Show answer) or its own buttons
     const bar = host.querySelector(':scope > .wy-bar'), top = host.querySelector(':scope > .wy-top');
     const say = host.querySelector(':scope > .wy-say:not([hidden])');
@@ -508,8 +513,27 @@
     const say = st && st.i > 0 ? st.list[st.i - 1].say : st && st.looped && st.i === 0 ? 'The problem' : '';
     v.say.hidden = !say || ctx.mode === 'show';
     v.say.innerHTML = say ? `<span class="wy-sn">${st.i ? `Step ${st.i} of ${n}` : 'Start'}</span><span class="wy-st">${fracText(say)}</span>` : '';
+    sayPlace(ctx);
     if (ctx.gearOn) paintGear(ctx);
     barRow(ctx);
+  }
+  /* the step words beside the picture, not under it (tool audit fault 4, 11 Dec): under the picture they took its height and
+     the model shrank to a thumbnail. Whenever that draws the picture bigger, the words stand in a card on the right of the
+     picture, like the Show me step card; a slim room, the A+ / tab column layout (wy-side) and Show me keep their own place. */
+  function sayPlace(ctx) {
+    const { v, root } = ctx, main = root.querySelector(':scope > .wy-main');
+    let side = !v.say.hidden && main && !root.classList.contains('wy-hasdm') && !root.classList.contains('wy-side') && !root.classList.contains('slim');
+    if (side) {
+      // beside only when that draws the picture at least as big as under it (a tall picture: beside; a wide strip: under)
+      const on = root.classList.contains('wy-sayon'), z = ctx.z || 1, M = main.clientWidth - 32;
+      const Hm = main.clientHeight + (on ? Math.max(64, v.say.scrollHeight ? 70 : 64) : 0) - HH(ctx) - 20;
+      const sayH = on ? 70 : (v.say.offsetHeight || 70), cardW = Math.min(330 * z, M * 0.38) + 16;
+      const wOf = (w, h) => (w > 0 && h > 0 ? Math.min(w, h * ctx.W / ctx.H) : 0);
+      side = ctx.W > 0 && ctx.H > 0 && wOf(M - cardW, Hm) >= wOf(M, Hm - (on ? 70 : sayH)) * (on ? 0.97 : 1.03);
+    }
+    if (side && v.say.parentNode !== main) main.appendChild(v.say);
+    else if (!side && v.say.parentNode !== root) root.insertBefore(v.say, v.note);
+    root.classList.toggle('wy-sayon', !!side);
   }
   // the bar keeps to one row: long words, else short words, else no icons on the left, else Feedback as its icon only,
   // else (a narrow tab) two rows
@@ -691,8 +715,8 @@
     LS.set(ctx.store + ':ld', { cfg: r.cfg, steps: r.steps || null });
     if (def.onReset) def.onReset(ctx);
     closePops(); replan(ctx, keep); ctx.draw();
-    // plan.hidden === false: the problem hides nothing on the tool (which number is the whole?), so no toast saying it does
-    if ((!ctx.dplan || ctx.mode !== 'show') && !(ctx.dplan && ctx.dplan.hidden === false)) ctx.toast('This problem is loaded. The answer is hidden.');
+    // no "This problem is loaded. The answer is hidden." toast (tool audit fault 3, Tim 11 Dec): it covered the picture and
+    // the first step, and a loaded tool is plain from its picture
   }
 
   /* ---------------- Show steps (Tim, 4 Dec): each tap shows the next step of how the answer is found, on the picture, with
@@ -1285,7 +1309,7 @@
   }
   // the window's natural height for a width: title bar + header + the picture at its own shape
   function naturalH(p, ctx, w) {
-    const ph = (p.querySelector('.ph') || {}).offsetHeight || 64, top = (ctx.v.vals.parentNode.offsetHeight || 80) + (ctx.v.bar.offsetHeight || 76) + (ctx.v.say.offsetHeight || 0), note = ctx.v.note.offsetHeight || 0;
+    const ph = (p.querySelector('.ph') || {}).offsetHeight || 64, top = (ctx.v.vals.parentNode.offsetHeight || 80) + (ctx.v.bar.offsetHeight || 76) + (ctx.root.classList.contains('wy-sayon') ? 0 : (ctx.v.say.offsetHeight || 0)), note = ctx.v.note.offsetHeight || 0;
     const picW = Math.max(100, w - 34);
     return Math.round(ph + top + note + 22 + HH(ctx) + picW * ctx.H / ctx.W);
   }
@@ -1295,7 +1319,9 @@
       p.style.width = keep.width; p.style.height = keep.height; p.style.left = keep.left; p.style.top = keep.top; keepOn(p); return;
     }
     const band = def.place === 'band';
-    let w = clamp(def.winW ? def.winW(ctx, AW) : (band ? Math.min(1400, AW) : Math.min(860, AW * 0.5)), 420, AW);
+    // wide by default (tool audit fault 5, 11 Dec): at half the screen the picture was a thumbnail and the buttons wrapped
+    let w = clamp(def.winW ? def.winW(ctx, AW) : (band ? Math.min(1400, AW) : Math.min(1120, AW * 0.7)), 420, AW);
+    if (!band && !def.small) w = Math.max(w, Math.min(AW, 900, AW * 0.62));   // never a thumbnail window (def.small: a timer, dice)
     p.style.width = Math.round(w) + 'px'; fit(ctx);
     let h = clamp(naturalH(p, ctx, w), 260, AH);
     const pr = problemRect(), MINH = Math.min(AH, band ? 380 : 420);
@@ -1305,8 +1331,10 @@
       const right = A.r - pr.right - 10, left = pr.left - A.l - 10, below = A.b - pr.bottom - 10, above = pr.top - A.t - 10;
       const ov = (xx, yy, ww, hh) => Math.max(0, Math.min(xx + ww, pr.right) - Math.max(xx, pr.left)) * Math.max(0, Math.min(yy + hh, pr.bottom) - Math.max(yy, pr.top));
       const opts = [];
-      if (!band && right >= 420) { const ww = Math.min(w, right), hh = clamp(naturalH(p, ctx, ww), 260, AH); opts.push([A.r - ww, A.t + Math.max(0, Math.min(pr.top - A.t, AH - hh)), ww, hh]); }
-      if (!band && left >= 420) { const ww = Math.min(w, left), hh = clamp(naturalH(p, ctx, ww), 260, AH); opts.push([A.l, A.t + Math.max(0, Math.min(pr.top - A.t, AH - hh)), ww, hh]); }
+      // beside the problem only when that leaves the tool most of its width (tool audit fault 5)
+      const side0 = Math.min(w, Math.max(600, w * 0.9));
+      if (!band && right >= side0) { const ww = Math.min(w, right), hh = clamp(naturalH(p, ctx, ww), 260, AH); opts.push([A.r - ww, A.t + Math.max(0, Math.min(pr.top - A.t, AH - hh)), ww, hh]); }
+      if (!band && left >= side0) { const ww = Math.min(w, left), hh = clamp(naturalH(p, ctx, ww), 260, AH); opts.push([A.l, A.t + Math.max(0, Math.min(pr.top - A.t, AH - hh)), ww, hh]); }
       if (below >= MINH) { const hh = Math.min(h, below); opts.push([A.r - w, A.b - hh, w, hh]); }
       if (above >= MINH) { const hh = Math.min(h, above); opts.push([A.r - w, A.t, w, hh]); }
       opts.push([x, y, w, h], [A.l, y, w, h], [x, band ? A.t : A.b - h, w, h], [A.l, band ? A.t : A.b - h, w, h]);

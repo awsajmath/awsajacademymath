@@ -615,3 +615,14 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .wyt.dmstack.wy-hasdm .wy-bar { gap: 6px; padding-left: 8px; padding-right: 8px; }
 .wyt.dmstack.wy-hasdm .wy-bar .wy-bl { gap: 6px; }
 .wyt.dmstack.wy-hasdm .wy-bar .wy-b, .wyt.dmstack.wy-hasdm .wy-bar .wy-eye { padding: 0 9px; gap: 5px; font-size: 15px; }
+
+/* ---- tool audit fault 4 (11 Dec): plain Steps words in a card beside the picture (tk.js sayPlace), like the Show me card */
+.wyt.wy-sayon > .wy-main { gap: 16px; align-items: flex-start; }
+.wyt.wy-sayon > .wy-main > .wy-say { order: 2; width: calc(330px * var(--z, 1)); max-width: 38%; flex-direction: column; align-items: flex-start; gap: 10px;
+  border: 0; border-left: 6px solid var(--accent); border-radius: 14px; padding: 16px 18px; min-height: 0; overflow-wrap: anywhere;
+  font-size: calc(25px * var(--z, 1)); line-height: 1.3; }
+.wyt.wy-sayon > .wy-main > .wy-say .wy-sn { font-size: 17px; }
+/* tool audit fault 3: a message sits in the window's title bar, never over the picture */
+.wyp > .ph { position: relative; }
+.wy-toast.wy-toast-ph { position: absolute; left: auto; right: 64px; top: 50%; bottom: auto; transform: translateY(-50%); font-size: 16px; padding: 8px 16px;
+  max-width: calc(100% - 300px); animation: none; }
