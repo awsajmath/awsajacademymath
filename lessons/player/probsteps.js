@@ -2901,8 +2901,14 @@
     keepColors(st);
     fillBoxes(st, k);
     const mg = MGC[st.it.q] || {};
-    wrap.innerHTML = mg[k] || h; st.shown = k;
+    const prevK = st.shown; wrap.innerHTML = mg[k] || h; st.shown = k;
     if (!mg[k]) fitPics(st, wrap, now);
+    // the jumps of this step play: a ball hops along each arc and bounces on landing (Tim, 11 Dec: "on all number line
+    // problems and tools"; the shared motion in lessons/player/tk/hop.js), only going forward, one jump after another
+    try { if (st.anim) { st.anim.stop(); st.anim = null; }
+      if (window.AwsajHop && !mg[k] && st.view !== 'all' && (prevK == null || k > prevK)) wrap.querySelectorAll('svg.ps-hops').forEach(sv => {
+        const hops = [...sv.querySelectorAll('path.ps-hop.ps-now')].map(p => ({ path: p, head: p.nextElementSibling && p.nextElementSibling.classList.contains('ps-ah') ? p.nextElementSibling : null }));
+        if (hops.length) st.anim = window.AwsajHop.play(sv, hops, {}); }); } catch (e) { }
     // the notes: earlier ones muted, this one marked (its numbers in their colors)
     const lines = (t, last) => String(t || '').split(/(?<=[.!?])\s+(?=(?:So\b|[A-Z][a-z]))/).map(x => `<span class="ps-l${last && /^So\b/.test(x) ? ' ps-so' : ''}">${stackFr(noteHTML(x, st.given, ansNums, last, true))}</span>`).join(' ');
     // the Why prompt: a pill on the last step (Tim, 6 Dec: "[Why?] Point to the 2 sixths in 1 third.")
