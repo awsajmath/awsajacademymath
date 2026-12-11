@@ -639,3 +639,7 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 /* bar model Show me (redesign 2): the answer's parts outlined blue, like the answer box */
 .wyt.wy-dmon g[data-p]:has(> .atxt) > rect.bm-p { stroke: var(--dm-blue, #1857b8) !important; stroke-width: 4; }
 .wyt.wy-dmon g[data-p]:has(> .atxt) > rect.bm-p.wy-shi { filter: drop-shadow(0 0 6px rgba(24, 87, 184, .55)); }
+.eq-w { padding: 0 8px; font-weight: 800; }
+/* place value chart Show me (redesign 3): the digits written under the places are the answer, so blue */
+.wyt.wy-dmon .pv-dig:not(.q) rect.pv-card { stroke: var(--dm-blue, #1857b8); stroke-width: 4; }
+.wyt.wy-dmon .pv-dig:not(.q) text { fill: var(--dm-blue, #1857b8); font-weight: 900; }

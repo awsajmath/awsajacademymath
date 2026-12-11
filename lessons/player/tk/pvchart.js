@@ -75,6 +75,26 @@
     return null;
   }
 
+  /* Show me, "what number is this?" (tool audit redesign 3, Tim 11 Dec): the problem's counters on the chart; one place a step,
+     biggest first: "3 tenths. Write 3 in the tenths place." (its digit box shows, blue); the last step reads the number. */
+  function readPlan(ctx, P) {
+    const S0 = JSON.parse(ctx.start); if (!S0 || S0.mode !== 'counters' || !Array.isArray(S0.cols)) return null;
+    const cols = S0.cols.slice(), c = p => (S0.n && S0.n[p]) || 0;
+    if (cols.length > 5 || cols.some(p => c(p) > 9) || !cols.some(p => c(p))) return null;
+    const val = milli({ cols, n: S0.n }) / 1000, ans = (P && P.ans) || [];
+    if (ans.length ? !ans.some(x => Math.abs(x - val) < 1e-9) : !/\b(write|what|which) (the |this )?number\b|as a (decimal|number)/i.test(String(P.text || ''))) return null;
+    const SP = (k, x) => `<span class="dm-${k}">${x}</span>`, E = TK.EQ, eqOp = '<span class="eq-op">=</span>';
+    const nm = (p, n) => n === 1 ? INFO(p)[5] : INFO(p)[2].toLowerCase(), place = p => INFO(p)[5];
+    // the places to say: from the biggest with counters down to the smallest column (a 0 between them is said too)
+    const top = cols.find(p => c(p)), use = cols.filter(p => p <= top && (p >= 0 || c(p) || cols.some(q => q < p && c(q))) || p === 0);
+    const txt = valueTxt({ cols, n: S0.n }), dimLead = cols.filter(p => p > top);
+    const steps = use.map(p => ({ say: `${SP('y', c(p))} ${nm(p, c(p))}.<br>Write ${c(p)} in the ${place(p)}s place.`,
+      hi: [`.pv-col[data-col="${p}"]`, `[data-dg="${p}"] rect`], run: S => { S.rev['d' + p] = true; dimLead.forEach(q => { S.rev['d' + q] = true; }); } }));
+    steps.push({ say: `${use.map(p => `${c(p)} ${nm(p, c(p))}`).join(', ')}.<br>The number is ${SP('a', txt)}.`, run: S => { cols.forEach(p => { S.rev['d' + p] = true; }); S.rev.n = true; S.dmA = 'n'; } });
+    if (steps.length < 2 || steps.length > 6) return null;
+    const giv = cols.filter(p => c(p)).map(p => `${E.g(c(p))}<span class="eq-w">${nm(p, c(p))}</span>`).join('<span class="eq-w">and</span>');
+    return { eq: done => `${giv}${eqOp}${E.a(txt, done)}`, steps };
+  }
   const def = {
     key: 'pvchart', aliases: ['pv100', 'pv10', 'pv1'], title: 'Place value chart', icon: '▥', place: 'band', kit: 'Counting', headH: 0, winId: 'p-pvchart', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW, 1400, ctx.s.cols.length * 170 + 120),
@@ -125,7 +145,9 @@
     // Show me (M18, the Part A demo look): a + b or a − b in counters, the problem's own numbers (whole numbers). Make a,
     // put in b (or break a bigger counter when a column has too few), exchange 10 for 1, take b away, read the answer (blue)
     demo(ctx, P) {
-      const ex = P && P.ex; if (!ex || (ex.op !== '+' && ex.op !== '-') || !ctx.start) return null;
+      const ex = P && P.ex; if (!ctx.start) return null;
+      if (!ex) return readPlan(ctx, P);
+      if (ex.op !== '+' && ex.op !== '-') return null;
       let { a, b, r } = ex; if (ex.miss === 'b' || b == null) return null;
       r = ex.op === '+' ? a + b : a - b;
       if (![a, b, r].every(v => Number.isInteger(v) && v >= 0 && v < 1e7) || !b) return null;
