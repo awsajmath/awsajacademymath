@@ -1,0 +1,29 @@
+{
+ "slug": "g5-mixed-questions-with-fractions",
+ "scripts": {
+  "699f843c7d": "*Divide undoes multiply*. / 9 times what is 63? | 9 × 7 = 63. / 63 ÷ 9 = [7].",
+  "dedfbbfa2d": "The parts *stay eighths*. / I count what is left. | 5 eighths take away 2 eighths / is [3] eighths.",
+  "7327fb17f8": "The rule is / *add 3* each time. | 13 + 3 = [16]. / The next term is [16].",
+  "f5b7d8d50b": "I compare the *tenths* first. / 0.7 is 0.70. | 7 tenths is greater / than 6 tenths. / 0.7 [>] 0.65.",
+  "38bcf9dc0a": "Same denominator: / I *add the numerators*. | 2 thirds + 2 thirds / = [4] thirds / = [1 and 1 third].",
+  "8aa765aa29": "3 *groups* of 2 thirds. / I multiply the numerator. | 3 × 2 thirds / = [6] thirds / = [2].",
+  "dc9f5d40dc": "I multiply / the *numerators* / and the *denominators*. | 1 × 3 = [3]. / 2 × 5 = [10]. / The answer is [3 tenths].",
+  "2106fb649a": "I choose the *operation* first. / Perimeter: add all the sides. / Area and of mean ×. | Perimeter: I [add]. / Long side + short side, / then I [double] it.",
+  "94bdeb7f83": "*Perimeter* is all around. / Long side + short side, / then double. | The 2 sides: / [3 and 9 tenths] m. / Perimeter: [7 and 4 fifths] m.",
+  "585e52844f": "*Brackets first*. / Then × before +. | First: 4 thirds × 3 = [4]. / Second: 2 thirds + 2 / = [2 and 2 thirds].",
+  "8b93e94371": "*Area* is / length × width. | 3 fourths × 2 thirds / = [6 twelfths] / = [1 half] m².",
+  "eec0b8ab80": "*of* means ×. / 1 and 1 half is 3 halves. | 1 half × 3 halves / = [3 fourths] cup.",
+  "edc8bc47e2": "*Brackets first*. / Then I divide. | 2 thirds + 2 thirds / = [4 thirds]. / 4 thirds ÷ 3 = [4 ninths].",
+  "d99e76d72e": "I fold in half / *3 times*. / Each fold halves the part. | Half of a half is [1 fourth]. / Half of that is [1 eighth]. / It is [True].",
+  "dc4e06cfc9": "I multiply / the *numerator*. / The parts stay fifths. | 3 × 2 fifths = [6] fifths. / 5 fifths make 1 whole. / So it is [1 and 1 fifth].",
+  "9a47643e47": "I share the *numerator*. / The parts stay fourths. | 3 ÷ 3 = 1. / 3 fourths ÷ 3 = [1 fourth].",
+  "5723309d43": "I multiply / the *numerators* / and the *denominators*. | 1 × 3 = [3]. / 2 × 5 = [10]. / The answer is [3 tenths].",
+  "9d9c016901": "*of* means ×. / 2 and 1 fourth / is 9 fourths. | 1 half × 9 fourths / = [9 eighths] / = [1 and 1 eighth] cups.",
+  "050198ff88": "*of* means ×. / The comic is part / of the time. | 3 fourths × 5 sixths / = [15 twenty-fourths] / = [5 eighths] of an hour.",
+  "c94962ae95": "There are *2 steps*. / of means ×. | 2 thirds of 24 = [16] boys. / 1 fourth of 16 = [4]. / [4] boys wear glasses.",
+  "03d8663104": "*Perimeter* is all around. / Long side + short side, / then double. | 1 and 1 half + 3 fourths / = [2 and 1 fourth]. / Double: [4 and 1 half] m.",
+  "40f245dbdd": "No brackets, / so *× before +*. | 2 thirds × 3 = [2]. / 2 thirds + 2 / = [2 and 2 thirds].",
+  "591c159ddb": "A square has / *4 equal sides*. | 3 fourths × 4 / = [12 fourths] = [3] m. / I circle [a].",
+  "8addda98df": "*× before +*, / unless there are brackets. / More equal parts means smaller parts. | Line 1 [False], / it is [2 and 2 thirds]. / Line 2 [True]. Line 3 [True]."
+ }
+}

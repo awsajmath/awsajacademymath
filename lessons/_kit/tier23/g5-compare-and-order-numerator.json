@@ -1,0 +1,30 @@
+{
+ "slug": "g5-compare-and-order-numerator",
+ "lines": {
+  "2b586698bf": "Give the split: 96 is 80 and 16 is written. Student does 80 ÷ 8 and 16 ÷ 8, then adds.",
+  "17d58e01ca": "Give the first step: 5 × 3 = 15 is written. Student does 15 + 2.",
+  "5e16f94f8b": "Smaller: 2, 5, 8, ? first. Ask, what do we add each time? Then 11 + 3.",
+  "0a6c0deb79": "Smaller: 3 tenths alone first (0.3). Then add 6 hundredths in the next place.",
+  "4f35049c6a": "Smaller: 3 sevenths and 4 sevenths first. Cover the denominators, compare 3 and 4.",
+  "8e699aab66": "Give the first step: × 2 arrows on top and bottom are drawn. Student does 3 × 2.",
+  "d6c87d156f": "Prerequisite first: half of 12 is 6, so 1 half is 6 twelfths. Then compare 7 twelfths.",
+  "e84567d19d": "Prerequisite first: 1 half and 1 fourth. Ask, which part is bigger? Then 4 ninths and 4 fifths.",
+  "daf60d94cf": "Prerequisite first: 1 ninth and 1 fifth. Ask, which part is bigger? Then 4 ninths and 4 fifths.",
+  "81c44469af": "Prerequisite first: 1 third and 1 seventh. Ask, which part is bigger? Then 2 thirds and 2 sevenths.",
+  "e08f0a0c75": "Give the first step: 3 sevenths = 6 fourteenths is written. Student compares 6 fourteenths and 6 elevenths.",
+  "4fa684c0e5": "Prerequisite first: 1 fifth and 1 eighth. Ask, which part is bigger? Then 3 fifths and 3 eighths.",
+  "b90959bcf0": "Fewer: order 2 ninths and 2 thirds only. Ask, which has bigger parts? Then place 2 fifths.",
+  "f99c6212c3": "Give the first step: 2 fifths = 4 tenths is written. Student compares 4 tenths and 4 ninths.",
+  "ac5c52a374": "Prerequisite first: 1 half and 1 fourth. Ask, which part is bigger? Then 1 fourth and 1 fifth.",
+  "3a6eeb617c": "Prerequisite first: 1 sixth and 1 eighth. Ask, which part is bigger? Then 5 sixths and 5 eighths.",
+  "1f0eb0d5f1": "Smaller: 1 tenth and 1 fourth first. Ask, which part is bigger? Then 3 tenths and 3 fourths.",
+  "951a4690f7": "Prerequisite first: 1 half and 1 third. Ask, which part is bigger? Then 1 seventh and 1 third.",
+  "bde4a8e9bf": "Fewer: order 4 fifths and 4 elevenths only. Ask, which has bigger parts? Then place 4 sevenths.",
+  "8a9a3fd8b9": "Give the first step: 2 thirds = 4 sixths is written. Student compares 4 sixths and 4 sevenths.",
+  "9787b7f932": "Give the first step: 3 eighths = 6 sixteenths is written. Student compares 6 sixteenths and 6 thirteenths.",
+  "9864c15fa4": "Fewer: do 5 sevenths only. Give the fact: half of 7 is 3 and a half. Ask, is 5 more?",
+  "e795606656": "Prerequisite first: compare 3 eighths and 1 fifth alone. Then add the 2 wholes.",
+  "99d6a0b85d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "653b5dc087": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g5-primes-to-100",
+ "lines": {
+  "2ea9aac646": "Give the fact: 8 × 5 = 40 is written. Student adds 1 more 8.",
+  "e0b519c878": "Give the first step: 9:50 + 10 minutes = 10:00 is written. Student adds 15 more.",
+  "23791600fe": "Choice of 2: show only 0.5 and 0.45. Write 0.5 as 0.50 first.",
+  "bd91adde75": "Smaller: 75 + 36 first (exchange 1 ten). Then 2,675 + 4,836.",
+  "e74dbc53e3": "Smaller: the factors of 4 first (1, 2, 4). Then 8.",
+  "ca320b05e1": "Pattern first: count in 3s to 12: 3, 6, 9, 12. Ask, do we land on 12?",
+  "ecd5b7ae1e": "Prerequisite first: say the 3 times table to 18. Then 5 + 1 = 6: is 6 in it?",
+  "03f23c3782": "Pair it: 7 makes 1 rectangle, 8 makes 2. Ask, which has exactly 2 factors?",
+  "85af8199a7": "Fewer: do 7 only (1 × 7). Then 8.",
+  "8d0a4d1904": "Fewer: do 2 only. Ask, how many factors does 2 have?",
+  "d8abd1e4b3": "Smaller: sieve 1 to 10 first (2, 3, 5, 7). Then to 30.",
+  "187eb0a523": "Smaller: test 5 first (prime). Then 9: can it make 3 rows of 3?",
+  "36df6ddbb6": "Prerequisite first: list the factors of 2. Then ask, is 2 odd or even?",
+  "d9ea7a17eb": "Give the split: 24 = 4 × 6 is written. Student splits 4 and 6.",
+  "3c4985e320": "Give the fact: 5 + 7 = 12 and 12 is in the 3s is written. Student finds 57 ÷ 3.",
+  "07f544fd91": "Fewer: test 2, 3 and 4 only. Count the factors of each.",
+  "8aeb0765b7": "Fewer: test 2 numbers only, 17 and one even number.",
+  "765b953f6a": "Fewer: write 2 primes and 2 composites. Give 2 and 4 as a start.",
+  "7177966258": "Give the fact: 8 + 7 = 15, and 15 is in the 3s is written. Student finds 87 ÷ 3.",
+  "da3cde4699": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ec096ab725": "Smaller: the factors of 5 first (1 and 5). Then 13.",
+  "ac3b0766d5": "Fewer: do 31 to 40 only. Cross out the evens first.",
+  "4b8b3fe88a": "Give the split: 45 = 9 × 5 is written. Student splits 9.",
+  "e02df5551d": "Fewer: find 1 pair. Give the primes to 30 and start with 7.",
+  "36f17dc65b": "Give the split: 30 = 2 × 15 is written. Student splits 15."
+ }
+}

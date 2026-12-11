@@ -1,0 +1,29 @@
+{
+ "slug": "g5-solve-problems-with-multiplication",
+ "scripts": {
+  "08009ee36b": "7 × 6 is / *5 sixes* and 2 sixes. | 30 + 12 = [42]. / 7 × 6 = [42].",
+  "49178f7980": "*Ones under ones*, / tens under tens. / 10 ones make 1 ten. | 4,508 + 2,795 / = [7,303].",
+  "87bce485fc": "Halfway is 3,750,000. / 3,748,215 is / *before halfway*. | It rounds down / to [3,700,000].",
+  "514b93cb9e": "I compare the *tenths*. / 7 tenths is greater / than 6 tenths. | 0.7 [>] 0.65. / 0.7 is [greater].",
+  "efff0fac65": "× 10 makes each digit / *10 times* greater. / 0 holds the ones. | 34 × 10 = [340].",
+  "d8ae223740": "× 100 makes each digit / *100 times* greater. | 6 × 100 = [600].",
+  "65550ec6dc": "A *factor pair* / multiplies to 28. | 4 × [7] = 28.",
+  "54d25dd47d": "12 is *10 and 2*. / The whole is / the sum of the parts. | 3,420 + 684 / = [4,104].",
+  "10e4e19207": "12 is *10 and 2*. / I multiply each part, / then add. | 342 × 10 = [3,420]. / 342 × 2 = [684]. / 3,420 + 684 = [4,104].",
+  "b80382e308": "99 is 1 less than 100. / I *adjust*: / take away 1 group. | 63 × 100 = [6,300]. / 6,300 − 63 = [6,237].",
+  "caf2c4cb16": "5 is *half of 10*. / I multiply by 10, / then halve. | 628 × 10 = [6,280]. / 6,280 ÷ 2 = [3,140].",
+  "fc4ef460a4": "16 = 8 × 2. / I use *factors*. | 2 × 6 = [12]. / 8 × 12 = [96].",
+  "8807338cd2": "19 is 1 less than 20. / I *adjust*: / take away 1 ticket. | 24 × 20 = QR [480]. / 480 − 24 = QR [456].",
+  "630216bcaa": "I check each way. / × 5 is / *× 10, then halve*. | [True], [true], [false]. / 45 × 99 = 4,500 − 45.",
+  "283ebc9cd2": "21 is *10 + 10 + 1*. / I multiply each part, / then add. | 514 × 10 = [5,140]. / 5,140 + 5,140 + 514 / = [10,794].",
+  "56886e4ed0": "5 is *half of 10*. / I multiply by 10, / then halve. | 86 × 10 = [860]. / 860 ÷ 2 = [430].",
+  "7442f9f7f0": "36 = 12 × 3. / I use *factors*. | 3 × 4 = [12]. / 12 × 12 = [144].",
+  "abeaba4165": "1,999 is 1 less than 2,000. / I *adjust*: / take away 1 riyal 3 times. | 2,000 × 3 = QR [6,000]. / 6,000 − 3 = QR [5,997].",
+  "f8c3746f74": "99 is 1 less than 100. / I *adjust*: / take away 1 group. | 53 × 100 = [5,300]. / 5,300 − 53 = [5,247].",
+  "09a6d0c720": "5 is *half of 10*. / I multiply by 10, / then halve. | 126 × 10 = [1,260]. / 1,260 ÷ 2 = [630].",
+  "281b392b2d": "99 is 1 less than 100. / I *adjust*: / take away 1 group. | 37 × 99 = [3,700 − 37]. / I circle [b].",
+  "cc52a3aa92": "6 = 2 × 3. / I use *factors*. | 44 × 2 = [88]. / 88 × 3 = [264] seats.",
+  "2bc151b0a2": "32 = 8 × 4. / 4 × 25 = *100*. | 32 × 25 = 8 × [100] / = [800].",
+  "683ea519e4": "1,010 is *1,000 and 10*. / I multiply each part, / then add. | 32 × 1,000 = [32,000]. / 32 × 10 = [320]. / [32,320] boxes."
+ }
+}

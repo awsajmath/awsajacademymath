@@ -1,0 +1,30 @@
+{
+ "slug": "g5-generate-two-sequences-using-two-different-rules",
+ "lines": {
+  "3771f01aac": "Prerequisite first: 6 × 10 = 60. Then take away one 6 for 6 × 9.",
+  "63e8e9d7c9": "Smaller: round 349 to the nearest hundred first (300). Then 5,349.",
+  "38e81d5334": "Give the first step: 1 fifth of 35 is 7 is written. Student finds 2 fifths.",
+  "72d233a9a9": "Smaller: 50 + 80 first (13 tens: exchange 10 tens for 1 hundred). Then the whole sum.",
+  "1e43bb5551": "Prerequisite first: count in 4s on fingers: 4, 8, 12. Ask, what comes next?",
+  "3fcc106d52": "Smaller: show only 5 and 10. Ask, what do I add to get from 5 to 10?",
+  "c3031a9b9a": "Act it out: make groups of 4 counters until there are 12. Count the groups.",
+  "0b8e99c28f": "Fewer: fill the Add 1 row only. Then compare one column: 2 and 1.",
+  "2f8039b355": "Prerequisite first: count in 3s on fingers: 3, 6, 9, 12. Then fill the row.",
+  "f0f7fc8537": "Fewer: fill the Add 3 row only first. Then the Add 6 row.",
+  "47e1882ccf": "Smaller: compare one column only: 3 and 6. Ask, double or half?",
+  "8f43906e01": "Fewer: fill the Add 2 row only first. Then the Add 4 row.",
+  "08c51b2ef4": "Fewer: fill the Add 1 row only first. Then the Add 5 row.",
+  "2b4d64b7d0": "Choice of 2: cover all but the 8 and 4 column. Ask, double or half?",
+  "0c29c5b319": "Fewer: do weeks 1 and 2 only. Ask, how many QR 2 make QR 6?",
+  "9831639ef6": "Prerequisite first: count in 5s on fingers: 5, 10, 15, 20. Then fill the row.",
+  "3469d10916": "Fewer: fill the Add 4 row first. Then 2 terms of Add 12; ask, 3 more or 3 times?",
+  "a4a856ae19": "Smaller: compare one column only: 5 and 10. Ask, double or half?",
+  "eb188f63a6": "Give the first step: A is add 6 is written. Student finds the B jump, then compares.",
+  "bd0486bfcc": "Prerequisite first: 7 to 14 is × 2. Then try 14 to 28. Then 2 × 35.",
+  "13df258cbb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "13e6df0e7f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5366492837": "Choice of 2: show only the 6 and 18 column. Ask, 3 more or 3 times?",
+  "f931c96762": "Act it out: draw 1 car with 4 dots, then 2 cars. Ask, how many wheels?",
+  "5ca85f4638": "Give the first step: 4 × 2 = 8, so B term 2 is 8, is written. Student finds the jump."
+ }
+}

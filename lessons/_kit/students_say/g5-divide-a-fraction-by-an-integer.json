@@ -1,0 +1,28 @@
+{
+ "slug": "g5-divide-a-fraction-by-an-integer",
+ "scripts": {
+  "e6177954db": "*Divide* undoes multiply. | 7 × 8 = 56, / so 56 ÷ 7 = [8].",
+  "462b479969": "3 groups of 2 fifths. / 5 fifths make *1 whole*. | 2 fifths × 3 = [6] fifths / = [1 and 1 fifth].",
+  "bc9c743c00": "I *multiply first*, / then I add. | 3 × 4 = [12]. / 12 + 2 = [14].",
+  "18220e1de1": "× 100 makes each digit / *100 times* as much. / Digits move 2 places left. | 4.7 × 100 = [470].",
+  "5093aa6739": "*Divide* is sharing equally. | 6 ÷ 3 = [2].",
+  "27c01c1a97": "I share the *parts*. / The parts stay sevenths. | 6 sevenths ÷ 2 / = [3] sevenths.",
+  "97ff51fa8a": "*Equal parts*. / 3 of 5 parts are shaded. | It is [3 fifths].",
+  "5db1dbba73": "I divide the *numerator*. / The *denominator* stays the same. | 6 sevenths ÷ 2 / = [3] sevenths.",
+  "d800be8688": "I share the parts. / The parts stay the same size. / The *denominator stays*. | 6 sevenths ÷ 2 / = [3] sevenths.",
+  "ae08506060": "1 part will not share. / I *split* every part into 3. / Now there are 27 parts. | 1 ninth ÷ 3 / = [1 twenty-seventh].",
+  "0c4e799f8b": "I share the parts. / The *denominator stays*. | 9 ÷ 3 = 3. / 9 tenths ÷ 3 / = [3] tenths.",
+  "f619f77057": "I divide the *numerator*. / The *denominator stays* 16. | 8 sixteenths ÷ 4 / = [2] sixteenths. / Tiny is [not right].",
+  "e724af0c46": "I *split* every fourth into 2. / Now there are 8 parts. | 1 fourth ÷ 2 / = [1 eighth].",
+  "588ce3ca11": "I share the parts. / The *denominator stays*. | 4 fifths ÷ 2 / = [2] fifths.",
+  "1eeb68690b": "1 will not share. / I *split* every part. | 1 fifth ÷ 2 = [1 tenth]. / 1 ninth ÷ 3 / = [1 twenty-seventh].",
+  "cc9eec05c3": "First I subtract. / Then I *share* into 3. | 8 − 2 = [6] tenths. / 6 tenths ÷ 3 = [2] tenths / of a liter in each cup.",
+  "df5e1be467": "I divide the *numerator*. / The denominator stays. | 6 sevenths ÷ 3 / = [2] sevenths.",
+  "e38f490c6b": "1 will not share. / I *split* every ninth into 3. | 1 ninth ÷ 3 / = [1 twenty-seventh].",
+  "791070e469": "I divide the *numerator*. / The denominator stays. | 6 ÷ 3 = 2. / 6 elevenths ÷ 3 / = [2] elevenths.",
+  "13841e19b7": "I divide the *numerator*. / The denominator stays. | 12 thirteenths ÷ 4 = [3] thirteenths. / 10 seventeenths ÷ 5 / = [2] seventeenths.",
+  "fde57884ca": "I divide the *numerator*. / The denominator stays 9. | 8 ninths ÷ 2 / = [4 ninths]. / I circle [a].",
+  "3dd995235e": "I divide the numerator, / or I *split* every part. | [True], [false], [true]. / 8 twelfths ÷ 4 / = [2 twelfths].",
+  "fb173b48f6": "5 will not share into 3. / I *split* every ninth into 3. / Now there are 27 parts. | 5 ninths ÷ 3 / = [5 twenty-sevenths] / of the pizza."
+ }
+}

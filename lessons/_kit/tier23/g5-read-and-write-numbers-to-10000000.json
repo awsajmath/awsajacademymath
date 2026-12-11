@@ -1,0 +1,32 @@
+{
+ "slug": "g5-read-and-write-numbers-to-10000000",
+ "lines": {
+  "f85f6f4414": "Give the split: 80 ÷ 4 = 20 and 16 ÷ 4 = 4 are written. Student adds them.",
+  "9beea40cb8": "Smaller: factors of 6 first (1, 2, 3, 6). Then 12.",
+  "b5eebcc998": "Prerequisite first: say 1 kg is 1,000 g. Then 2 kg.",
+  "da43bdbfb2": "Give the first step: 0.5 = 0.50 is written. Student compares 50 and 45 hundredths.",
+  "61b81217cd": "Smaller: 26 in words first (twenty-six). Then 326.",
+  "f55f543367": "Smaller: 4326 first (4,326). Then 4326509.",
+  "9e0f007e46": "Prerequisite first: the value of 2 in 2,000. Then in 2,046,143.",
+  "bf2098f757": "Smaller: read 250,341 first (thousand, then ones). Then 1,250,341.",
+  "0e84afdd60": "Smaller: 250,341 first (two parts). Then 1,250,341.",
+  "91d63fa34b": "Smaller: forty-six thousand alone first (46,000). Then the full number.",
+  "e1dd598a86": "Prerequisite first: say 256 alone. Then the whole number.",
+  "b5a788a12e": "Fewer: find the missing part 326,000 only. Then the words.",
+  "099b75c8a0": "Smaller: three hundred seventeen thousand alone (317,000). Then the full number.",
+  "8e9fad577b": "Prerequisite first: half of 10 is 5, half of 1,000 is 500. Then half a million.",
+  "2b165990a5": "Smaller: 10,005 first (ten thousand, five). Then 7,010,005.",
+  "d573470467": "Smaller: 615,307 first (two parts). Then 2,615,307.",
+  "302f061bfd": "Smaller: 408,190 first (two parts). Then 5,408,190.",
+  "c2ee433c73": "Smaller: 362,045 first (two parts). Then 7,362,045.",
+  "0dfc75cf24": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8524ef53e4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "697ef7202d": "Partly done: 4,200, is written. Student writes the last 3 digits for sixty.",
+  "d983d2c20f": "Smaller: 4,215 first (4,000 + 200 + 10 + 5). Then 3,704,215.",
+  "5a1d4ca147": "Choice of 2: show only a) and b). Ask, is thirteen thousand 130 or 013?",
+  "3377f3b13a": "Fewer: test 499,000 and 550,000 only. Compare each with 500,000.",
+  "d6ed8e33ad": "Smaller: 80,800 first (eighty thousand, eight hundred). Then 9,080,800.",
+  "4663edea04": "Prerequisite first: seventy thousand is 70,000. Then write it with 1 million.",
+  "c3d9d4a319": "Smaller: 505,000 alone first. Read 505 as one number, then say thousand."
+ }
+}

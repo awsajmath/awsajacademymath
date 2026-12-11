@@ -1,0 +1,29 @@
+{
+ "slug": "g5-introduction-to-the-ratio-symbol",
+ "scripts": {
+  "9b398d9697": "9 × 8 is / 1 group *less* than 10 × 8. | 10 × 8 = 80. / 80 − 8 = [72]. / So 9 × 8 = [72].",
+  "deb7f7f3cf": "The parts are fifths. / The *part size stays*. | 3 fifths + 1 fifth / = [4] fifths.",
+  "50fd38a316": "1 km is *1,000 m*. / 5 km is 5 groups / of 1,000 m. | 5 × 1,000 = [5,000]. / 5 km = [5,000] m.",
+  "f08f1b8cdc": "*Ones under ones*. / 10 in one place / make 1 of the next place. | 4,826 + 3,597 / = [8,423].",
+  "bec8cb0125": "I look in *1 ring*. / For every 1 yellow, / there are 2 red. | For every 1 yellow, / there are [2] red.",
+  "06dfa50d54": "*Times as many* / means I multiply. / 4 × 2 = 8. | 8 is [2] times / as many as 4.",
+  "dc50750e73": "A *common factor* / divides both numbers. | 3 × 2 = 6. / 3 × 3 = 9. / A common factor is [3].",
+  "6dd5adb9b2": "A *ratio* compares / 2 amounts. / *:* is read to. | For every 3 red, / there are 2 yellow. / The ratio is [3 : 2].",
+  "25f03cc905": "The *first amount named* / is written first. / *:* is read to. | red : yellow = [3 : 2]. / yellow : red = [2 : 3].",
+  "54bdcacba5": "Each amount / keeps its *place*. | carrots : apples : bananas / = [3 : 5 : 2].",
+  "543368a154": "*Circles first*, / then triangles. | circles : triangles / = [4 : 5].",
+  "844d82ee75": "Red goes up in 4s. / Blue goes up *in 5s*. | 4 : 5 = 8 : [10] / = 12 : [15].",
+  "a3f6e05443": "The *order* matters. / The first amount named / is written first. | red : yellow = 2 : 3. / yellow : red = 3 : 2. / It is [false].",
+  "1deb339cdc": "*Green first*, / then purple. | green : purple / = [2 : 6]. / I circle [b].",
+  "a018a151ce": "*Red first*, / then blue. | red : blue / = [5 : 3].",
+  "074184423e": "*Stars first*, / then circles. | stars : circles / = [2 : 7].",
+  "9df2d74738": "*Orange first*, / then green. | orange : green / = [1 : 4].",
+  "dae40dfa0c": "Each amount / keeps its *place*. | A : B : C / = [2 : 4 : 1].",
+  "0b7616af0f": "*:* is read to. / The order matters. / Multiply *both parts* the same. | 3 : 2 is 3 to 2: [true]. / red : blue = 6 : 4: [false]. / 4 : 5 = 8 : 10: [true].",
+  "44cc1f5c9e": "The *first amount named* / is written first. | red : yellow = [4 : 5]. / yellow : red = [5 : 4].",
+  "bc9c59e4ed": "The *order* matters. / The first amount named / is written first. | 4 : 1 is not 1 : 4. / It is [false].",
+  "7de6d5ffc0": "Boats go up *in 3s*. / Cars go up *in 4s*. | Boats: 3, 6, [9], [12]. / Cars: 4, [8], 12, [16].",
+  "4f018ce971": "I multiply *both parts* / by the same number. / The second is double the first. | 2 : 4 and 5 : 10. / I circle [a] and [c].",
+  "bfb9e170b1": "For every 3 red, / there are 5 blue. / I find the *groups*. | 15 ÷ 3 = [5] groups. / 5 × 5 = [25]. / There are [25] blue pens."
+ }
+}

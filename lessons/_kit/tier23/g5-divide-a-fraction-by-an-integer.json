@@ -1,0 +1,28 @@
+{
+ "slug": "g5-divide-a-fraction-by-an-integer",
+ "lines": {
+  "e6177954db": "Give the fact: 7 × 8 = 56 is written. Student says 56 ÷ 7.",
+  "462b479969": "Smaller: 1 fifth × 3 first, then 2 fifths × 3. Stop at 6 fifths.",
+  "bc9c743c00": "Give the first step: 3 × 4 = 12 is written. Student adds 2.",
+  "18220e1de1": "Smaller: 4.7 × 10 = 47 first, then × 10 again.",
+  "5093aa6739": "Smaller: 4 ÷ 2 first, then 6 ÷ 3.",
+  "27c01c1a97": "Prerequisite first: 6 ÷ 2 = 3. Then 6 sevenths ÷ 2.",
+  "97ff51fa8a": "Smaller: name 1 of 5 shaded first, then 3 of 5.",
+  "5db1dbba73": "Say it first: student points and says numerator, denominator. Then 6 sevenths ÷ 2.",
+  "d800be8688": "Prerequisite first: 6 ÷ 2 = 3. Then 6 sevenths ÷ 2.",
+  "ae08506060": "Smaller: 1 half ÷ 2 first (split each half: 1 fourth). Then 1 ninth ÷ 3.",
+  "0c4e799f8b": "Prerequisite first: 9 ÷ 3 = 3. Then 9 tenths ÷ 3.",
+  "f619f77057": "Prerequisite first: 8 ÷ 4 = 2. Then ask, did the parts change size?",
+  "e724af0c46": "Prerequisite first: fold a whole into 4, then each fourth in 2. Count 8 parts.",
+  "588ce3ca11": "Prerequisite first: 4 ÷ 2 = 2. Then 4 fifths ÷ 2.",
+  "1eeb68690b": "Fewer: do 1 fifth ÷ 2 only. Give the first step: 5 × 2 = 10 parts.",
+  "cc9eec05c3": "Give the first step: 6 tenths left is written. Student does 6 tenths ÷ 3.",
+  "df5e1be467": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e38f490c6b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "791070e469": "Prerequisite first: 6 ÷ 3 = 2. Then 6 elevenths ÷ 3.",
+  "13841e19b7": "Fewer: do 12 thirteenths ÷ 4 only. Give the fact: 12 ÷ 4 = 3.",
+  "fde57884ca": "Choice of 2: show only a) 4 ninths and 4 eighteenths. Do 8 ÷ 2 first.",
+  "3dd995235e": "Fewer: check 6 sevenths ÷ 3 = 2 sevenths only. Give the fact: 6 ÷ 3 = 2.",
+  "fb173b48f6": "Smaller: 1 ninth ÷ 3 first (1 twenty-seventh). Then 5 ninths ÷ 3."
+ }
+}

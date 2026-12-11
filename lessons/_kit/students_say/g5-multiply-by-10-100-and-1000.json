@@ -1,0 +1,30 @@
+{
+ "slug": "g5-multiply-by-10-100-and-1000",
+ "scripts": {
+  "590b188c86": "7 × 8 is / *double* 7 × 4. | 7 × 4 = 28. / 28 + 28 = [56]. / 7 × 8 = [56].",
+  "79b4d6ec07": "I jump to the / *next hour* first. | 7:45 to 8:00 is [15]. / 8:00 to 8:30 is [30]. / 15 + 30 = [45] minutes.",
+  "c3810d57f2": "Not enough in a place? / I *exchange* 1 / from the next place. | 6,203 − 2,875 = [3,328].",
+  "0b9c8fc326": "*Perimeter* is the distance / all the way around. | 9 + 4 = [13]. / 13 × 2 = [26]. / The perimeter is [26] cm.",
+  "2a9c23a2b0": "× 100: digits move / 2 places *left*. | 32 × 100 = [3,200]. / I circle [B].",
+  "a2bd0cd102": "The digit's place / gives its *value*. / 4 is in the tenths. | The 4 is worth [0.4], / [4 tenths]. / I circle [B].",
+  "22cd0064f0": "× 10: every digit moves / 1 place *left*. | 0.3 × 10 = [3]. / 3 is [10] times / the size of 0.3.",
+  "b7cb7dba27": "The digits move *left*. / The point stays still. | × 10: [1] place. / × 100: [2] places. / × 1,000: [3] places.",
+  "ded5070bec": "× 10 goes *up* 1 row. / × 100 goes up 2 rows. | 0.3 × 10 = [3]. / 0.5 × 100 = [50].",
+  "9f25bebae1": "× 100: every digit moves / 2 places *left*. | 3.12 × 100 = [312].",
+  "e873af8fd3": "× 1,000: digits move / 3 places *left*. / A 0 holds the ones. | 3.12 × 1,000 = [3,120].",
+  "7f0ebc26e4": "× 100: digits move / 2 places *left*. / A 0 holds the ones. | 2.3 × 100 = [230].",
+  "76e0919a56": "The digits *stay the same*. / Each time they move / 1 more place left. | [4.4], [44], / [440], [4,400].",
+  "a7656a2275": "× 200 is × 2, / then *× 100*. | 4.2 × 2 = [8.4]. / 8.4 × 100 = [840].",
+  "d96516ca58": "I find *both sides* first. | 7.2 × 10 × 10 = [720]. / 7.2 × 1,000 = [7,200]. / 720 is [less than] 7,200.",
+  "6af653f3e6": "× 10: every digit moves / 1 place *left*. | 5.7 × 10 = [57].",
+  "45a070f653": "× 100: digits move / 2 places *left*. | 3.6 × 100 = [360]. / I circle [b].",
+  "94415ebf7f": "× 100: digits move / 2 places *left*. | 0.86 × 100 = [86].",
+  "db3fa30af1": "I count the *places*. / 10 is 1, 100 is 2, / 1,000 is 3. | 26.53 × 10 = [265.3]. / 6.07 × 100 = [607]. / 0.382 × 1,000 = [382].",
+  "ed343475c3": "× 200 is × 2, / then *× 100*. / 28.600 is still 28.6. | 14.3 × 2 = [28.6]. / 28.6 × 100 = [2,860]. / Kim is [not correct].",
+  "5d65c6f6d4": "× 100: digits move / 2 places *left*. | 4.7 × 100 = [470]. / The digits move [2] places.",
+  "961ca37886": "× 1,000: digits move / 3 places *left*. | 0.629 × 1,000 = [629]. / The digits do [not] change.",
+  "ead9052f0d": "I count how many places / the digits *moved*. | 5.5 × [1,000] = 5,500. / 1.03 × 100 = [103]. / [3.044] × 10 = 30.44.",
+  "2c4fd99f3c": "× 10 three times / is the same as *× 1,000*. | [60.58], [605.8], [6,058]. / 6.058 × 1,000 = [6,058].",
+  "3267b90203": "I count the *places*, / then check. | [True], [false], [true]. / 0.4 × 100 = [40]."
+ }
+}

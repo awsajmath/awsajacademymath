@@ -1,0 +1,30 @@
+{
+ "slug": "g5-angles-in-polygons",
+ "scripts": {
+  "b86b111728": "12 is *10 and 2*. / I multiply each part. | 9 × 10 = 90. / 9 × 2 = 18. / 90 + 18 = [108].",
+  "87146aa5c0": "Angles in a triangle / *add to 180°*. / 50 + 60 = 110. | 180 − 110 = [70]. / The third angle is [70°].",
+  "ca056a1384": "1 kilogram / is *1,000 grams*. / 2 kg is 2,000 g. | 2,000 + 500 = [2,500]. / 2 kg 500 g = [2,500] g.",
+  "0d0d4d6a57": "Ones under ones. / 6 + 9 = 15. / I *exchange* 10 ones for 1 ten. | 1,456 + 2,789 = [4,245].",
+  "39985c7c30": "The 3 corners / make a *straight line*. | Angles in a triangle / add to [180°].",
+  "c8a3d2912e": "A quadrilateral is / *2 triangles*. | 2 × 180° = [360°].",
+  "4dcfc7027c": "180 is *100 and 80*. / I multiply each part. | 100 × 3 = 300. / 80 × 3 = 240. / 180 × 3 = [540].",
+  "62c0b7d1c2": "I split the polygon / into *triangles* / from 1 vertex. | 5 − 2 = [3] triangles. / 3 × 180° = [540°].",
+  "b8879cb2ce": "Lines from 1 vertex / make *triangles*. / Each triangle is 180°. | The pentagon makes [3] triangles. / 3 × 180° = [540°].",
+  "5f0cfe38d2": "Triangles = *sides − 2*. / Each triangle is 180°. | A hexagon has 6 sides. / 6 − 2 = [4] triangles. / 4 × 180° = [720°].",
+  "d32be53289": "*Regular* means / all angles are equal. / The 5 angles share 540°. | 540 ÷ 5 = [108]. / a = [108°].",
+  "2e6f403cd9": "Triangles = *sides − 2*. / Each triangle is 180°. | Heptagon: [5], 5 × 180° = [900°]. / Octagon: [6], 6 × 180° = [1,080°].",
+  "5a8a150105": "Lines from the center / add a *full turn*, 360°. / I draw lines from 1 vertex. | 5 − 2 = [3] triangles. / 3 × 180° = [540°]. / Tiny is [false].",
+  "d021e4bc92": "A pentagon's angles / *add to 540°*. | The 4 angles sum to [468]. / 540 − 468 = [72]. / p = [72°].",
+  "7913520c8c": "Triangles = *sides − 2*. / 6 − 2 = 4. | 4 × 180° = [720°]. / I circle [b].",
+  "340bc82b07": "Lines from 1 vertex / make *triangles*. / Triangles = sides − 2. | 6 − 2 = [4]. / The hexagon makes [4] triangles.",
+  "cbaabf4927": "Triangles = *sides − 2*. / *Regular*: all angles equal. | 8 × 180° = [1,440°]. / 1,440 ÷ 10 = [144]. / One angle is [144°].",
+  "47803c3ffb": "Angles around a point / *add to 360°*. / 90 + 60 + 60 = 210. | 360 − 210 = [150]. / x = [150°].",
+  "92078096c4": "Triangles = *sides − 2*. / Each triangle is 180°. | A octagon has 8 sides. / 8 − 2 = [6] triangles. / 6 × 180° = [1,080°].",
+  "67b442b901": "*Regular*: / the 8 angles are equal. / They share 1,080°. | 1,080 ÷ 8 = [135]. / a = [135°].",
+  "7a82873760": "Triangles = *sides − 2*. / Each triangle is 180°. | A heptagon has 7 sides. / 7 − 2 = [5] triangles. / 5 × 180° = [900°].",
+  "35dfc66f3e": "*Regular*: / the 6 angles are equal. / They share 720°. | 720 ÷ 6 = [120]. / y = [120°].",
+  "bda4bc4e16": "A hexagon's angles / *add to 720°*. | The 5 angles sum to [612°]. / 720 − 612 = [108]. / q = [108°].",
+  "3d6f482f1f": "A is *regular*: / its angles are equal. / B's angles are not equal. | I circle [a]. / 540 ÷ 5 = [108]. / a = [108°].",
+  "13a656f670": "Dani used sides × 180. / Triangles = *sides − 2*. | 10 − 2 = [8] triangles. / 8 × 180° = [1,440°], / not 1,800°."
+ }
+}
