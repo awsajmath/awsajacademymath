@@ -120,8 +120,8 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "4 quarters make 1 whole, so see how many quarters are left.",
+   "ask": "How many wholes and quarters are in 7/4?",
    "look_for": {
     "right": "1 3/4",
     "mistake": "Writes 7/4 = 1 3/7: changes the denominator."
@@ -129,47 +129,47 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the shaded fifths, then make wholes of 5 fifths.",
+   "ask": "How many wholes and fifths are shaded?",
    "look_for": {
     "right": "12/5 = 2 2/5",
-    "mistake": "Writes 7/4 = 1 3/7: changes the denominator."
+    "mistake": "Writes 2 2/12: changes the denominator to 12."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Shade 3 thirds in each bar until you have 8 thirds.",
+   "ask": "How many whole bars and thirds did you shade?",
    "look_for": {
     "right": "Shade 8 thirds: 2 full bars and 2 thirds. 8/3 = 2 2/3",
-    "mistake": "Writes 7/4 = 1 3/7: changes the denominator."
+    "mistake": "Writes 2 2/8: changes the denominator, but it stays 3."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Divide 10 by 3: the remainder is the thirds left over.",
+   "ask": "What is 10 ÷ 3?",
    "look_for": {
     "right": "10 ÷ 3 = 3 r 1, so 10/3 = 3 1/3",
-    "mistake": "Writes 7/4 = 1 3/7: changes the denominator."
+    "mistake": "Writes 3 r 1 and stops: does not write the 1 left over as 1/3."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Divide 27 by 4: the remainder is the quarters left over.",
+   "ask": "What is 27 ÷ 4?",
    "look_for": {
     "right": "27 ÷ 4 = 6 r 3, so 27/4 = 6 3/4",
-    "mistake": "Writes 7/4 = 1 3/7: changes the denominator."
+    "mistake": "Writes 6 3/27: uses 27 as the denominator, not 4."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Divide 43 by 4 to find the wholes.",
+   "ask": "How many wholes are in 43/4?",
    "look_for": {
     "right": "43 ÷ 4 = 10 r 3, so 43/4 = 10 3/4. Dexter moved the digits across. 4 3/4 is only 19/4.",
-    "mistake": "Writes 7/4 = 1 3/7: changes the denominator."
+    "mistake": "Agrees with Dexter: splits the digits 4 and 3 instead of dividing 43 by 4."
    }
   },
   {

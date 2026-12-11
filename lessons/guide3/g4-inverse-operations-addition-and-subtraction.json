@@ -120,29 +120,29 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "To check a subtraction, add the answer and the part you took away.",
+   "ask": "Which addition checks 4,096 − 2,356 = 1,740?",
    "look_for": {
     "right": "1,740 + 2,356",
-    "mistake": "Circles 4,096 + 2,356 for problem 1: adds the whole and a part."
+    "mistake": "Circles 4,096 + 2,356: adds the whole and a part."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Line up the ones, then add each column from the right.",
+   "ask": "What is 763 + 4,072?",
    "look_for": {
     "right": "4,835 (check: 4,835 − 763 = 4,072)",
-    "mistake": "Circles 4,096 + 2,356 for problem 1: adds the whole and a part."
+    "mistake": "Writes 4,735: does not exchange 13 tens for 1 hundred and 3 tens."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Alex's number plus 4,550 is 7,460, so subtract to find it.",
+   "ask": "What is Alex's number?",
    "look_for": {
     "right": "2,910",
-    "mistake": "Circles 4,096 + 2,356 for problem 1: adds the whole and a part."
+    "mistake": "Writes 12,010: adds 7,460 + 4,550 instead of subtracting."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "3,000 is the whole, and 1,200 and 1,800 are the parts.",
+   "ask": "What is 1,800 + 1,200?",
    "look_for": {
     "right": "3,000",
-    "mistake": "Circles 4,096 + 2,356 for problem 1: adds the whole and a part."
+    "mistake": "Writes 2,000: does not exchange 10 hundreds for 1 thousand."
    }
   },
   {

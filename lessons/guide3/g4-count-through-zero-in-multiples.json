@@ -120,29 +120,29 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count back 2 each time: from 2, the next jump lands on 0.",
+   "ask": "What comes after 0 when you count back in 2s?",
    "look_for": {
     "right": "0, −2, −4, −6",
-    "mistake": "Writes 6, 0, 6 for problem 2: counts up again after 0."
+    "mistake": "Writes 0, −1, −2: jumps 1, not 2, after 0."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The numbers go down by 6, so keep jumping back 6 past 0.",
+   "ask": "What comes after 0?",
    "look_for": {
     "right": "6, 0, −6",
-    "mistake": "Writes 6, 0, 6 for problem 2: counts up again after 0."
+    "mistake": "Writes 6, 0, 6: counts up again after 0."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "From 1, jump back 4 to land on −3.",
+   "ask": "What is 1 − 4?",
    "look_for": {
     "right": "−3, −7. 1 − 4 = −3: Tiny copied the positives (−1) instead of jumping 4.",
-    "mistake": "Writes 6, 0, 6 for problem 2: counts up again after 0."
+    "mistake": "Writes −1, −5 like Tiny: mirrors the positives instead of jumping 4."
    }
   },
   {

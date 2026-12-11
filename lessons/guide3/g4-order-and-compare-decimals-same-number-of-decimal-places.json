@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Count on in thousandths.",
-   "ask": "What is your answer?",
+   "ask": "What comes after 1.236 when you count in thousandths?",
    "look_for": {
     "right": "1.237, 1.238, 1.239 or 1.240",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Writes 1.2365: adds a fourth decimal place instead of counting in thousandths."
    }
   },
   {

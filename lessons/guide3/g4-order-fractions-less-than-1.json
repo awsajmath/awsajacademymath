@@ -120,47 +120,47 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "All are eighths, so compare the numerators: smallest first.",
+   "ask": "Which fraction is closest to 0?",
    "look_for": {
     "right": "3/8, 5/8, 7/8",
-    "mistake": "Writes 2/3, 2/5, 2/7 in problem 2: thinks a bigger bottom number makes a bigger fraction."
+    "mistake": "Writes 7/8, 5/8, 3/8: puts the greatest first, not ascending."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Same numerators: more parts means smaller parts.",
+   "ask": "Which shaded part is the shortest?",
    "look_for": {
     "right": "2/7, 2/5, 2/3",
-    "mistake": "Writes 2/3, 2/5, 2/7 in problem 2: thinks a bigger bottom number makes a bigger fraction."
+    "mistake": "Writes 2/3, 2/5, 2/7: thinks a bigger denominator makes a bigger fraction."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "All are ninths, so order them by the numerators.",
+   "ask": "Which fraction is the smallest?",
    "look_for": {
     "right": "1/9, 2/9, 4/9, 7/9",
-    "mistake": "Writes 2/3, 2/5, 2/7 in problem 2: thinks a bigger bottom number makes a bigger fraction."
+    "mistake": "Writes 4/9, 1/9, 7/9, 2/9: copies the cards in the given order."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Same numerators: fifths are the biggest parts, so 4/5 is greatest.",
+   "ask": "Which fraction is the greatest?",
    "look_for": {
     "right": "4/5, 4/7, 4/9, 4/11",
-    "mistake": "Writes 2/3, 2/5, 2/7 in problem 2: thinks a bigger bottom number makes a bigger fraction."
+    "mistake": "Writes 4/11 first: thinks 11ths are big because 11 is big."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Change 3/5 to 9/15, then find numerators bigger than 9 but still below 9/10.",
+   "ask": "Is 14/15 less than 9/10?",
    "look_for": {
     "right": "10/15, 11/15, 12/15, 13/15",
-    "mistake": "Writes 2/3, 2/5, 2/7 in problem 2: thinks a bigger bottom number makes a bigger fraction."
+    "mistake": "Includes 9/15: it equals 3/5, so it is not greater."
    }
   },
   {

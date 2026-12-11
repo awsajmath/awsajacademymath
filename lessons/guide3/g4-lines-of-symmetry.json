@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "A regular hexagon has lines through opposite corners and through opposite sides.",
+   "ask": "How many lines of symmetry does the hexagon have?",
    "look_for": {
     "right": "6",
-    "mistake": "Writes 3 for the hexagon in problem 4: counts only the lines through the corners."
+    "mistake": "Writes 3: draws only the lines through the corners."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Think of a kite: one fold makes the two halves match.",
+   "ask": "Where is the 1 line of symmetry on your shape?",
    "look_for": {
     "right": "1 vertical line",
-    "mistake": "Writes 3 for the hexagon in problem 4: counts only the lines through the corners."
+    "mistake": "Draws a square or rectangle: these have more than 1 line of symmetry."
    }
   },
   {
@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each square needs a partner the same number of rows below the line.",
+   "ask": "How many rows from the line is each shaded square?",
    "look_for": {
     "right": "the mirror image below the line (8 squares shaded)",
-    "mistake": "Writes 3 for the hexagon in problem 4: counts only the lines through the corners."
+    "mistake": "Shades the same squares again below the line: makes a copy, not a mirror image."
    }
   },
   {
    "n": 21,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "In this pentagon, each line goes from a corner to the middle of the opposite side.",
+   "ask": "How many lines of symmetry does the pentagon have?",
    "look_for": {
     "right": "d) 5",
-    "mistake": "Writes 3 for the hexagon in problem 4: counts only the lines through the corners."
+    "mistake": "Circles a) 1: finds only the line that goes straight up and down."
    }
   },
   {

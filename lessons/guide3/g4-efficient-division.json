@@ -120,47 +120,47 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "6 is 2 × 3, so halve 24, then divide by 3.",
+   "ask": "What is 24 ÷ 2?",
    "look_for": {
     "right": "4",
-    "mistake": "Splits the divisor with plus, not times."
+    "mistake": "Writes 12 as the answer: stops after halving and does not divide by 3."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find the pair that multiplies to make 8.",
+   "ask": "Which pair has a product of 8?",
    "look_for": {
     "right": "4",
-    "mistake": "Splits the divisor with plus, not times."
+    "mistake": "Picks ÷ 4, then ÷ 4 or ÷ 6, then ÷ 2: splits 8 with plus, not times."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "6 is 2 × 3, so halve 96, then divide by 3.",
+   "ask": "What is 48 ÷ 3?",
    "look_for": {
     "right": "48, then 16",
-    "mistake": "Splits the divisor with plus, not times."
+    "mistake": "Writes 48: stops after halving."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "8 is 2 × 4, so halve 216, then divide by 4.",
+   "ask": "What is 216 ÷ 2?",
    "look_for": {
     "right": "÷ 2 then ÷ 4: 108, then 27 (or halve three times: 108, 54, 27). 216 ÷ 8 = 27",
-    "mistake": "Splits the divisor with plus, not times."
+    "mistake": "Writes 108 or 54: halves once or twice, not 3 times."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Split 4 as 2 × 2 and 9 as 3 × 3.",
+   "ask": "What is 3,224 ÷ 2?",
    "look_for": {
     "right": "3,224 ÷ 4: halve twice: 1,612, then 806 · 567 ÷ 9: ÷ 3 twice: 189, then 63",
-    "mistake": "Splits the divisor with plus, not times."
+    "mistake": "Writes 86 for 3,224 ÷ 4: drops the 0 in 806."
    }
   },
   {

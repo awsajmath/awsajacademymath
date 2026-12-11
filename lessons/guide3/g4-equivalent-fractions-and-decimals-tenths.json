@@ -93,29 +93,29 @@
   },
   {
    "n": 11,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the shaded parts out of 10.",
+   "ask": "How many tenths are shaded?",
    "look_for": {
     "right": "5/10 and 0.5",
-    "mistake": "Mixes up tenths and hundredths: writes 0.05 for 5/10."
+    "mistake": "Writes 0.05 for 5/10: mixes up tenths and hundredths."
    }
   },
   {
    "n": 12,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The line starts at 2, so each small step is 1 tenth.",
+   "ask": "Which number is arrow A?",
    "look_for": {
     "right": "A = 2.3 = 2 3/10, B = 2.8 = 2 8/10",
-    "mistake": "Mixes up tenths and hundredths: writes 0.05 for 5/10."
+    "mistake": "Writes 0.3 for A: forgets the whole 2."
    }
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "10 pieces take away 3 pieces leaves 7 tenths of a meter.",
+   "ask": "How many pieces are left?",
    "look_for": {
     "right": "7/10 m = 0.7 m",
-    "mistake": "Mixes up tenths and hundredths: writes 0.05 for 5/10."
+    "mistake": "Writes 3/10: gives the part she used, not the part left."
    }
   },
   {

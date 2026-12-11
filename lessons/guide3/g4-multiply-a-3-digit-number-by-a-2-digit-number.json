@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Round first.",
-   "ask": "What is your answer?",
+   "say": "Round 181 to 200 and 24 to 20, then multiply.",
+   "ask": "What is the best estimate for 181 × 24?",
    "look_for": {
     "right": "b) 4,000 (200 × 20)",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Circles c) 40,000: puts one 0 too many in 200 × 20."
    }
   },
   {

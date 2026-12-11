@@ -138,29 +138,29 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The squares go up by 4 each step.",
+   "ask": "How many squares are added each step?",
    "look_for": {
     "right": "16",
-    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
+    "mistake": "Writes 13 or 14: adds the wrong amount, not 4."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find what is added each step, then keep adding 3.",
+   "ask": "How many squares are in step 5?",
    "look_for": {
     "right": "9, 12, 15",
-    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
+    "mistake": "Writes 9, 12, 14: does not add 3 every time."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Write each step: 4, then add 3 three times.",
+   "ask": "How many times do you add 3 to reach step 4?",
    "look_for": {
     "right": "b) 13 (4, 7, 10, 13)",
-    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
+    "mistake": "Picks c) 16: adds 3 four times to 4, not three times."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The pattern adds 3 squares each step.",
+   "ask": "What comes after 10?",
    "look_for": {
     "right": "b) 13",
-    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
+    "mistake": "Writes 12 or 14: adds 2 or 4, not 3."
    }
   },
   {

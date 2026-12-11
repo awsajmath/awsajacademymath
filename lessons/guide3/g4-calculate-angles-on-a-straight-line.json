@@ -120,38 +120,38 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Angles on a straight line add up to 180°.",
+   "ask": "What is 180° − 50°?",
    "look_for": {
     "right": "130",
-    "mistake": "Uses 360° instead of 180°."
+    "mistake": "Writes 310°: uses 360° instead of 180°."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Angles on a straight line add up to 180°.",
+   "ask": "What is 180° − 75°?",
    "look_for": {
     "right": "105",
-    "mistake": "Uses 360° instead of 180°."
+    "mistake": "Writes 285°: takes 75 from 360°, not 180°."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The right angle is 90°, so a and 25° make the other 90°.",
+   "ask": "What is 90° − 25°?",
    "look_for": {
     "right": "65",
-    "mistake": "Uses 360° instead of 180°."
+    "mistake": "Writes 155°: does 180 − 25 and forgets the right angle."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The big angle is 3 parts and the small angle is 1 part.",
+   "ask": "How many equal parts make 180°?",
    "look_for": {
     "right": "4 equal parts make 180°. 180 ÷ 4 = 45. The angles are 45° and 135°.",
-    "mistake": "Uses 360° instead of 180°."
+    "mistake": "Divides 180 by 3, not 4: forgets to count the small angle as 1 part."
    }
   },
   {

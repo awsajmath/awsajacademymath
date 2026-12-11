@@ -120,56 +120,56 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "3 × 3 = 9, so multiply the top by 3 too.",
+   "ask": "What do you multiply 3 by to get 9?",
    "look_for": {
     "right": "2/3 = 6/9",
-    "mistake": "Writes 2/3 = 8/9 for problem 1: adds 6 to the top and the bottom."
+    "mistake": "Writes 2/3 = 8/9: adds 6 to the top and the bottom."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "5 × 2 = 10, so multiply the top by 2 too.",
+   "ask": "What do you multiply 5 by to get 10?",
    "look_for": {
     "right": "4/5 = 8/10",
-    "mistake": "Writes 2/3 = 8/9 for problem 1: adds 6 to the top and the bottom."
+    "mistake": "Writes 4/5 = 9/10: adds 5 to the top and the bottom."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each fifth is 3 fifteenths, so 2 fifths is 6 fifteenths.",
+   "ask": "What do you multiply 5 by to get 15?",
    "look_for": {
     "right": "2/5 = 6/15",
-    "mistake": "Writes 2/3 = 8/9 for problem 1: adds 6 to the top and the bottom."
+    "mistake": "Writes 2/5 = 12/15: adds 10 to the top and the bottom."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "7 × 3 = 21, so multiply 4 by 3.",
+   "ask": "What is the missing top number?",
    "look_for": {
     "right": "× 3: 4/7 = 12/21",
-    "mistake": "Writes 2/3 = 8/9 for problem 1: adds 6 to the top and the bottom."
+    "mistake": "Writes 4/7 = 18/21: adds 14 to the top and the bottom."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find what the bottom was multiplied by, then do the same to the top.",
+   "ask": "What do you multiply 4 by to get 12?",
    "look_for": {
     "right": "4/5 = 12/15 and 7/9 = 21/27",
-    "mistake": "Writes 2/3 = 8/9 for problem 1: adds 6 to the top and the bottom."
+    "mistake": "Writes 4/5 = 12/13: adds 8 to the top and the bottom."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Simplify 6/9 to 2/3, then check which cards are equal to 2/3.",
+   "ask": "Is 8/11 equivalent to 6/9?",
    "look_for": {
     "right": "12/18 and 2/3",
-    "mistake": "Writes 2/3 = 8/9 for problem 1: adds 6 to the top and the bottom."
+    "mistake": "Circles 9/12 or 8/11: adds the same number to the top and bottom."
    }
   },
   {

@@ -120,47 +120,47 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Share each place by 2: thousands, hundreds, tens, then ones.",
+   "ask": "What is 4,628 ÷ 2?",
    "look_for": {
     "right": "2,314",
-    "mistake": "Writes 1,001 for problem 4: drops the remainders instead of exchanging them."
+    "mistake": "Writes 2,304: skips the tens, 2 tens ÷ 2 = 1 ten."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Divide each digit by 3, from the thousands to the ones.",
+   "ask": "What is 3,696 ÷ 3?",
    "look_for": {
     "right": "1,232",
-    "mistake": "Writes 1,001 for problem 4: drops the remainders instead of exchanging them."
+    "mistake": "Writes 1,032: puts 0 for 6 hundreds ÷ 3, which is 2 hundreds."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Divide each place by 4 and check the 0 in the hundreds.",
+   "ask": "Is 8,048 ÷ 4 = 2,012 true?",
    "look_for": {
     "right": "True: 8 ÷ 4 = 2, 0 ÷ 4 = 0, 4 ÷ 4 = 1, 8 ÷ 4 = 2",
-    "mistake": "Writes 1,001 for problem 4: drops the remainders instead of exchanging them."
+    "mistake": "Circles False: thinks 0 ÷ 4 cannot be done."
    }
   },
   {
    "n": 17,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "5 goes into 9 once with 4 left, so exchange 4 thousands for 40 hundreds.",
+   "ask": "What is 9,345 ÷ 5?",
    "look_for": {
     "right": "9 ÷ 5 = 1 r 4, 43 ÷ 5 = 8 r 3, 34 ÷ 5 = 6 r 4, 45",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Writes 1,001: drops the remainders instead of exchanging them."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "First find the boxes, 8,532 ÷ 9, then share them by 4 trucks.",
+   "ask": "How many boxes are there in all?",
    "look_for": {
     "right": "237 boxes on each truck",
-    "mistake": "Writes 1,001 for problem 4: drops the remainders instead of exchanging them."
+    "mistake": "Writes 948: stops after the first step and does not divide by 4."
    }
   },
   {

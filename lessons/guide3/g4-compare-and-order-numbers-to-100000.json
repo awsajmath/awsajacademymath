@@ -129,8 +129,8 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Compare from the left: the tens are the first digits that differ.",
+   "ask": "Which is greater, 45,312 or 45,321?",
    "look_for": {
     "right": "1: < · 2: < · 3: >",
     "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Compare from the left: the hundreds are the first digits that differ.",
+   "ask": "Which is greater, 96,121 or 96,211?",
    "look_for": {
     "right": "1: < · 2: < · 3: >",
-    "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
+    "mistake": "Writes >: compares the tens, 2 and 1, not the hundreds."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Compare from the left: the thousands are the first digits that differ.",
+   "ask": "Which is greater, 726,189 or 725,189?",
    "look_for": {
     "right": "1: < · 2: < · 3: >",
-    "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
+    "mistake": "Writes =: sees 189 in both and misses 6 thousands and 5 thousands."
    }
   },
   {

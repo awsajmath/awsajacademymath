@@ -129,47 +129,47 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "List the factors of each number, then put the shared ones in the middle.",
+   "ask": "Which factors do 8 and 14 share?",
    "look_for": {
     "right": "Factors of 8 only: 4, 8. Both: 1, 2. Factors of 14 only: 7, 14",
-    "mistake": "Forgets 1 as a common factor, or lists multiples."
+    "mistake": "Puts 4 in the middle: 4 is a factor of 8 but not of 14."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Check that the number divides both numbers with no remainder.",
+   "ask": "Is 2 a factor of 9?",
    "look_for": {
     "right": "True (3 × 7, 3 × 9), False (9 is odd), True (5 × 3, 5 × 8)",
-    "mistake": "Forgets 1 as a common factor, or lists multiples."
+    "mistake": "Circles True for 2: 2 is a factor of 12 but not of 9."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "List the factor pairs of 22 and of 33.",
+   "ask": "Which factors do 22 and 33 share?",
    "look_for": {
     "right": "1 and 11",
-    "mistake": "Forgets 1 as a common factor, or lists multiples."
+    "mistake": "Writes only 11: forgets that 1 is a common factor."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Check if each choice divides both 30 and 42.",
+   "ask": "Which number is a factor of both 30 and 42?",
    "look_for": {
     "right": "b) 6",
-    "mistake": "Forgets 1 as a common factor, or lists multiples."
+    "mistake": "Circles c) 7: 7 is a factor of 42 but not of 30."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "List the factors of 27 and 36, then find the greatest one in both.",
+   "ask": "What is the greatest common factor of 27 and 36?",
    "look_for": {
     "right": "9 (common factors 1, 3, 9)",
-    "mistake": "Forgets 1 as a common factor, or lists multiples."
+    "mistake": "Writes 3: stops at the first common factor after 1."
    }
   },
   {

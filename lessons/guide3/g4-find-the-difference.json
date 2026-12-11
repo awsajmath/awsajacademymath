@@ -120,29 +120,29 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the jumps from −3 up to 2 on the number line.",
+   "ask": "What is the difference between 2 and −3?",
    "look_for": {
     "right": "5",
-    "mistake": "Writes 1 for 2 and −3: subtracts 3 − 2."
+    "mistake": "Writes 6: counts the numbers from −3 to 2, not the jumps."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Jump from −4 to 0, then from 0 to 8.",
+   "ask": "What is the difference between 8 and −4?",
    "look_for": {
     "right": "12",
-    "mistake": "Writes 1 for 2 and −3: subtracts 3 − 2."
+    "mistake": "Writes 4: subtracts 8 − 4 instead of jumping across 0."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "−32 is 32 below 0 and 65 is 65 above 0, so add the jumps.",
+   "ask": "What is the difference between −32 and 65?",
    "look_for": {
     "right": "97",
-    "mistake": "Writes 1 for 2 and −3: subtracts 3 − 2."
+    "mistake": "Writes 33: subtracts 65 − 32 instead of adding the two jumps."
    }
   },
   {

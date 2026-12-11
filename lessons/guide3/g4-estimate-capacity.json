@@ -102,47 +102,47 @@
   },
   {
    "n": 12,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Half full is 300 mL, so full is 2 halves.",
+   "ask": "What is double 300 mL?",
    "look_for": {
     "right": "600 mL",
-    "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
+    "mistake": "Writes 300 mL: gives the volume, not the capacity."
    }
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The water level shows the volume; the full jug shows the capacity.",
+   "ask": "How much water is in the jug now?",
    "look_for": {
     "right": "600 mL",
-    "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
+    "mistake": "Writes 1,000 mL for the volume: mixes up volume and capacity."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Think of a real bucket: it holds many bottles of water.",
+   "ask": "Is 1 L enough to fill a bucket?",
    "look_for": {
     "right": "d) 10 L",
-    "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
+    "mistake": "Picks c) 1 L: a bucket holds about 10 bottles of 1 L."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "1 fourth is 250 mL, so 4 fourths is 4 × 250 mL.",
+   "ask": "What is 4 × 250 mL?",
    "look_for": {
     "right": "1,000 mL = 1 L",
-    "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
+    "mistake": "Writes 500 mL: doubles 250 mL, as if the tank were half full."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find the water in the 3 glasses, then take it from 1,000 mL.",
+   "ask": "How much water is in 3 glasses?",
    "look_for": {
     "right": "600 mL",
-    "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
+    "mistake": "Writes 600 mL as the answer: stops before taking it from 1,000 mL."
    }
   },
   {

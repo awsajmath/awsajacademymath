@@ -111,47 +111,47 @@
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each cube is 1 cm³, so count every cube.",
+   "ask": "How many cubes make the solid?",
    "look_for": {
     "right": "5 cm³",
-    "mistake": "5: writes 5 cm³: counts only the cubes it can see, not the hidden one."
+    "mistake": "Writes 5 with no unit: forgets that volume is in cm³."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count each cube once and write cm³.",
+   "ask": "What is the volume of the solid?",
    "look_for": {
     "right": "6 cm³",
-    "mistake": "5: writes 5 cm³: counts only the cubes it can see, not the hidden one."
+    "mistake": "Writes 5 or 7 cm³: misses a cube or counts one twice."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the cubes in each shape and look for 4.",
+   "ask": "Which shapes have 4 cubes?",
    "look_for": {
     "right": "5 cm³",
-    "mistake": "5: writes 5 cm³: counts only the cubes it can see, not the hidden one."
+    "mistake": "Circles C: does not count it, but C has 5 cubes."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count 1 layer of 6, then double it for 2 layers.",
+   "ask": "How many cubes are in each layer?",
    "look_for": {
     "right": "12 cm³ (2 layers of 6)",
-    "mistake": "5: writes 5 cm³: counts only the cubes it can see, not the hidden one."
+    "mistake": "Writes 6 cm³: counts only the top layer, not both layers."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count 4 on the bottom and 2 on top, with the hidden one.",
+   "ask": "How many cubes are on the bottom layer?",
    "look_for": {
     "right": "6 cm³",
-    "mistake": "5: writes 5 cm³: counts only the cubes it can see, not the hidden one."
+    "mistake": "Writes 5 cm³: counts only the cubes it can see, not the hidden one."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Start with a 2 by 2 square, then add 1 more layer.",
+   "ask": "How many cubes will your solid have?",
    "look_for": {
     "right": "Any solid of 8 cubes, e.g. a 2 by 2 by 2 cube.",
-    "mistake": "5: writes 5 cm³: counts only the cubes it can see, not the hidden one."
+    "mistake": "Draws 8 faces, not 8 cubes, or loses count of hidden cubes."
    }
   },
   {

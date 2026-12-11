@@ -111,29 +111,29 @@
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Share 28 into 4 equal parts to find 1/4.",
+   "ask": "What is 1/4 of 28?",
    "look_for": {
     "right": "7",
-    "mistake": "Picks a) 8 in problem 2: stops after 48 ÷ 6 and does not multiply by 5."
+    "mistake": "Writes 24: takes 4 away from 28 instead of sharing."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find 1 part with 48 ÷ 6, then multiply by 5.",
+   "ask": "What is 5/6 of 48?",
    "look_for": {
     "right": "b) 40 (48 ÷ 6 = 8, 8 × 5 = 40)",
-    "mistake": "Picks a) 8 in problem 2: stops after 48 ÷ 6 and does not multiply by 5."
+    "mistake": "Circles a) 8: stops at 1/6 and does not multiply by 5."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find both amounts before you compare them.",
+   "ask": "Which is greater: 2/3 of 30 or 4/5 of 20?",
    "look_for": {
     "right": "2/3 of 30 = 20 and 4/5 of 20 = 16, so 2/3 of 30 is greater.",
-    "mistake": "Picks a) 8 in problem 2: stops after 48 ÷ 6 and does not multiply by 5."
+    "mistake": "Picks 4/5 of 20 because 4/5 is bigger: forgets the wholes are different."
    }
   },
   {

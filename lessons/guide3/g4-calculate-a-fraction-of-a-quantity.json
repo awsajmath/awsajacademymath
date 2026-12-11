@@ -120,38 +120,38 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Share 18 into 3 equal groups.",
+   "ask": "What is 18 ÷ 3?",
    "look_for": {
     "right": "6",
-    "mistake": "Divides by the denominator but forgets to multiply by the numerator."
+    "mistake": "Writes 54: multiplies 18 by 3 instead of dividing."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find 1/4 of 24 first, then multiply by 3.",
+   "ask": "What is 3/4 of 24?",
    "look_for": {
     "right": "6",
-    "mistake": "Divides by the denominator but forgets to multiply by the numerator."
+    "mistake": "Writes 6: finds 1/4 but does not multiply by 3."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Divide 32 by 8, then multiply by 3.",
+   "ask": "How many students walk to school?",
    "look_for": {
     "right": "32 ÷ 8 = 4. 4 × 3 = 12 students.",
-    "mistake": "Divides by the denominator but forgets to multiply by the numerator."
+    "mistake": "Writes 4: finds 1/8 of 32 but does not multiply by 3."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find what Noor spends, then take it from QR 60.",
+   "ask": "How much money does Noor have left?",
    "look_for": {
     "right": "60 ÷ 3 = 20. Spent 2 × 20 = QR 40. Left: QR 20.",
-    "mistake": "Divides by the denominator but forgets to multiply by the numerator."
+    "mistake": "Writes QR 40: finds what Noor spends, not what is left."
    }
   },
   {

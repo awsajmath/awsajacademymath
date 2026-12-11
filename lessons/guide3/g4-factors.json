@@ -120,47 +120,47 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the rows and the columns of the array.",
+   "ask": "How many rows and how many columns?",
    "look_for": {
     "right": "3 × 5 = 15, so 3 and 5 are factors of 15",
-    "mistake": "Circles 70 in problem 3: mixes up factors and multiples."
+    "mistake": "Writes 3 × 5 = 8: adds the rows and columns."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find pairs that multiply to make 26, starting with 1.",
+   "ask": "Which 2 numbers multiply to make 26?",
    "look_for": {
     "right": "1 × 26, 2 × 13. Factors: 1, 2, 13, 26",
-    "mistake": "Circles 70 in problem 3: mixes up factors and multiples."
+    "mistake": "Misses 1 × 26: forgets that 1 and the number are always factors."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "A factor of 35 divides into 35 with nothing left.",
+   "ask": "Does 10 divide into 35 exactly?",
    "look_for": {
     "right": "1, 5, 7 and 35",
-    "mistake": "Circles 70 in problem 3: mixes up factors and multiples."
+    "mistake": "Circles 70: mixes up factors and multiples."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Check each number from 1 up to see if it divides 50 exactly.",
+   "ask": "What number goes with 2 to make 50?",
    "look_for": {
     "right": "1, 2, 5, 10, 25, 50",
-    "mistake": "Circles 70 in problem 3: mixes up factors and multiples."
+    "mistake": "Writes 1, 2, 5, 10, 50: forgets 25, the partner of 2."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "A number with exactly 2 factors has only 1 and itself.",
+   "ask": "What are the factors of 31?",
    "look_for": {
     "right": "31 or 37",
-    "mistake": "Circles 70 in problem 3: mixes up factors and multiples."
+    "mistake": "Writes 39: but 39 = 3 × 13, so it has 4 factors."
    }
   },
   {

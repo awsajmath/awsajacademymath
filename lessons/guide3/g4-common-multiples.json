@@ -120,29 +120,29 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count in 10s: every multiple of 10 is also a multiple of 5.",
+   "ask": "Which numbers are multiples of both 5 and 10?",
    "look_for": {
     "right": "10, 20 and 30",
-    "mistake": "Multiplies the two numbers and misses smaller common multiples."
+    "mistake": "Circles 5, 15 or 25: they are not multiples of 10."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count in 7s and circle the even numbers.",
+   "ask": "What are the first three common multiples of 2 and 7?",
    "look_for": {
     "right": "14, 28, 42",
-    "mistake": "Multiplies the two numbers and misses smaller common multiples."
+    "mistake": "Writes 14, 21, 28: lists multiples of 7 without checking for 2."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find the first common multiple of 3 and 10, then count on from 1 March.",
+   "ask": "What is the first common multiple of 3 and 10?",
    "look_for": {
     "right": "31 March (30 is the first common multiple of 3 and 10)",
-    "mistake": "Multiplies the two numbers and misses smaller common multiples."
+    "mistake": "Writes 30 March: lands 1 day early when counting on 30 days."
    }
   },
   {

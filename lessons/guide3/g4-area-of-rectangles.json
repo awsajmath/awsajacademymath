@@ -120,29 +120,29 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count the rows and columns, then multiply.",
+   "ask": "What is 3 × 4?",
    "look_for": {
     "right": "3 × 4 = 12. 12 square cm.",
-    "mistake": "Adds the length and the width instead of multiplying."
+    "mistake": "Writes 7: adds 3 + 4 instead of multiplying."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Multiply the length by the width.",
+   "ask": "What is 9 × 4?",
    "look_for": {
     "right": "9 × 4 = 36. 36 square m.",
-    "mistake": "Adds the length and the width instead of multiplying."
+    "mistake": "Writes 26: finds the perimeter, not the area."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find the area of A first, then think 9 × what = 36.",
+   "ask": "What is the width of B?",
    "look_for": {
     "right": "9 × 4 = 36. 36 square m.",
-    "mistake": "Adds the length and the width instead of multiplying."
+    "mistake": "Writes 27 cm: takes 9 from 36 instead of dividing."
    }
   },
   {
