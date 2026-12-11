@@ -120,33 +120,15 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 360 ÷ 30?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 36, 12. 360 ÷ 30 = 12 · 2: 25 (625 ÷ 5 = 125, 125 ÷ 5 = 25) · 3: QR 400 (7,200 ÷ 2 = 3,600, 3,600 ÷ 9 = 400); QR 1,200",
-    "mistake": "Writes 36 for 1: divides by 10 and forgets to divide by 3."
+    "right": "36, 12",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "How much is 1 laptop?",
-   "look_for": {
-    "right": "1: 36, 12. 360 ÷ 30 = 12 · 2: 25 (625 ÷ 5 = 125, 125 ÷ 5 = 25) · 3: QR 400 (7,200 ÷ 2 = 3,600, 3,600 ÷ 9 = 400); QR 1,200",
-    "mistake": "Divides 7,200 by 10, then by 8: splits 18 into 10 + 8."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 864 ÷ 24?",
-   "look_for": {
-    "right": "36 (÷ 4, then ÷ 6: 216, then 36)",
-    "mistake": "Divides by 20, then by 4: splits 24 into 20 + 4, not a factor pair."
-   }
-  },
-  {
-   "n": 17,
    "say": "Divide by 4, then by 6.",
    "ask": "What is 480 ÷ 24?",
    "look_for": {
@@ -155,7 +137,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 16,
    "say": "Divide by 10, then by 6.",
    "ask": "What is 240 ÷ 60?",
    "look_for": {
@@ -164,7 +146,16 @@
    }
   },
   {
-   "n": 19,
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "25",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
    "say": "Divide by 5, then by 3.",
    "ask": "What is 1,275 ÷ 15?",
    "look_for": {
@@ -173,7 +164,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 19,
    "say": "Check that each pair multiplies to 36.",
    "ask": "Which ways work?",
    "look_for": {
@@ -182,7 +173,34 @@
    }
   },
   {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "QR 400",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
    "n": 21,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How much is 1 laptop?",
+   "look_for": {
+    "right": "1: 36, 12 · 2: 120, 20 · 3: 24, 4 · 4: 25 · 5: 85 · 6: 3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4 · 7: QR 400",
+    "mistake": "Divides 7,200 by 10, then by 8: splits 18 into 10 + 8."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 864 ÷ 24?",
+   "look_for": {
+    "right": "36 (÷ 4, then ÷ 6: 216, then 36)",
+    "mistake": "Divides by 20, then by 4: splits 24 into 20 + 4, not a factor pair."
+   }
+  },
+  {
+   "n": 23,
    "say": "Check that each pair of numbers multiplies to 16.",
    "ask": "Who is correct?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Check if Tommy's numbers multiply to 15.",
    "ask": "Is Tommy correct?",
    "look_for": {

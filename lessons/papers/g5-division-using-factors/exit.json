@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Division using factors",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Division_using_factors-exit-1",
+   "n": 1,
+   "prompt": "Use factors.",
+   "kind": "text",
+   "answer_line": "864 ÷ 24 =",
+   "read_aloud": "Say: \"Use factors.\"",
+   "ccss": "5.NBT.B.6, 3.OA.B.5",
+   "source_lesson": {
+    "title": "Division using factors",
+    "url": "lessons/g5-division-using-factors/",
+    "problem": "Exit 1"
+   },
+   "answer": "36 (÷ 4, then ÷ 6: 216, then 36)",
+   "answer_full": "36 (÷ 4, then ÷ 6: 216, then 36)",
+   "work": "<p class=\"big\">864 ÷ 24 =</p>",
+   "teacher": {
+    "introduce": "In this problem we use factors.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Division_using_factors-exit-2",
+   "n": 2,
+   "prompt": "Tommy says: “To find 4,320 ÷ 15, I divide by 5, then by 10.” Is Tommy correct? Circle it.",
+   "kind": "text",
+   "answer_line": "a) Yes: 5 + 10 = 15 b) No: 15 = 3 × 5, so divide by 3, then by 5 c) No: divide by 15, then by 1",
+   "read_aloud": "Say: \"Tommy says: “To find 4,320 ÷ 15, I divide by 5, then by 10.” Is Tommy correct? Circle it.\"",
+   "ccss": "5.NBT.B.6, 3.OA.B.5",
+   "source_lesson": {
+    "title": "Division using factors",
+    "url": "lessons/g5-division-using-factors/",
+    "problem": "Exit 2"
+   },
+   "answer": "b) 15 = 3 × 5 (5 × 10 = 50). 4,320 ÷ 15 = 288",
+   "answer_full": "b) 15 = 3 × 5 (5 × 10 = 50). 4,320 ÷ 15 = 288",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) Yes: 5 + 10 = 15</span><span class=\"ch\">b) No: 15 = 3 × 5, so divide by 3, then by 5</span><span class=\"ch\">c) No: divide by 15, then by 1</span></p>",
+   "teacher": {
+    "introduce": "In this problem we check Tommy.",
+    "ell": "Read the choices aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

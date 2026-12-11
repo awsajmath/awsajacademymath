@@ -111,24 +111,51 @@
   },
   {
    "n": 13,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "Is a rhombus a parallelogram?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: quadrilateral, parallelogram, rhombus · 2: True: a rhombus has 2 pairs of parallel sides. · 3: 4 right angles · 4: False: a parallelogram does not always have right angles. · 5: A square has 4 right angles (and 2 pairs of parallel sides), so it is a rectangle.",
-    "mistake": "Circles square in 1: a rhombus has 4 equal sides but no right angles."
+    "right": "quadrilateral, parallelogram, rhombus",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 14,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Are all parallelograms rectangles?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: quadrilateral, parallelogram, rhombus · 2: True: a rhombus has 2 pairs of parallel sides. · 3: 4 right angles · 4: False: a parallelogram does not always have right angles. · 5: A square has 4 right angles (and 2 pairs of parallel sides), so it is a rectangle.",
-    "mistake": "Says true for 4: thinks any shape with 2 pairs of parallel sides is a rectangle."
+    "right": "True: a rhombus has 2 pairs of parallel sides.",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "False: a parallelogram does not always have right angles.",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "A square has 4 right angles",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Are all parallelograms rectangles?",
+   "look_for": {
+    "right": "1: quadrilateral, parallelogram, rhombus · 2: True: a rhombus has 2 pairs of parallel sides. · 3: False: a parallelogram does not always have right angles. · 4: A square has 4 right angles",
+    "mistake": "Says true for 4: thinks any shape with 2 pairs of parallel sides is a rectangle."
+   }
+  },
+  {
+   "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What are 3 different quadrilaterals?",
    "look_for": {
@@ -137,7 +164,25 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "Are all rectangles squares?",
+   "look_for": {
+    "right": "False: a rectangle does not always have 4 equal sides.",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "4 right angles",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
    "say": "Look for 2 pairs of parallel sides.",
    "ask": "Which shapes are parallelograms?",
    "look_for": {
@@ -146,7 +191,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "Think about what every rhombus has.",
    "ask": "Why is a square a rhombus?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Check the sides and the angles of this shape.",
    "ask": "Which names fit?",
    "look_for": {
@@ -164,7 +209,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 24,
    "say": "Read each clue and cross out the shapes that do not fit.",
    "ask": "What is the best name?",
    "look_for": {
@@ -173,12 +218,21 @@
    }
   },
   {
-   "n": 20,
+   "n": 25,
    "say": "Let's check what makes a shape a rhombus.",
    "ask": "Are all squares rhombuses?",
    "look_for": {
     "right": "True: a square has 4 equal sides.",
     "mistake": "Saying false because a square has right angles."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Now try this one on your own.",
+   "ask": "Which property do all parallelograms have?",
+   "look_for": {
+    "right": "2 pairs of parallel sides",
+    "mistake": "Guesses without looking at the picture."
    }
   }
  ]

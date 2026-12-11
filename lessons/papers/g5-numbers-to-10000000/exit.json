@@ -1,0 +1,72 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Numbers to 10,000,000",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Numbers_to_10000000-exit-1",
+   "n": 1,
+   "prompt": "Write the numeral: three million, twenty thousand, five hundred three.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write the numeral: three million, twenty thousand, five hundred three.\" Point to the picture.",
+   "ccss": "5.NBT.A.1, 4.NBT.A.2",
+   "source_lesson": {
+    "title": "Numbers to 10,000,000",
+    "url": "lessons/g5-numbers-to-10000000/",
+    "problem": "Exit 1"
+   },
+   "answer": "3,020,503",
+   "answer_full": "3,020,503",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 456 140\" width=\"456\" height=\"140\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"34\" fill=\"#cfe0f2\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"36.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"13.6\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Millions</text><rect x=\"68\" y=\"4\" width=\"192\" height=\"34\" fill=\"#cfe0f2\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"164.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Thousands</text><rect x=\"260\" y=\"4\" width=\"192\" height=\"34\" fill=\"#f6c9c4\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"356.0\" y=\"29.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Ones</text><rect x=\"4\" y=\"38\" width=\"64\" height=\"34\" fill=\"#d9e8f5\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"36.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"68\" y=\"38\" width=\"64\" height=\"34\" fill=\"#e8d6cf\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"100.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"132\" y=\"38\" width=\"64\" height=\"34\" fill=\"#e3d7f3\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"164.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"196\" y=\"38\" width=\"64\" height=\"34\" fill=\"#dceaf7\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"228.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"260\" y=\"38\" width=\"64\" height=\"34\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"292.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><rect x=\"324\" y=\"38\" width=\"64\" height=\"34\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"356.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"388\" y=\"38\" width=\"64\" height=\"34\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"420.0\" y=\"63.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"4\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"11.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"68\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"75.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"132\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"139.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"196\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"203.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"260\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"267.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"324\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"331.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/><rect x=\"388\" y=\"72\" width=\"64\" height=\"64\" fill=\"#fefefe\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"395.0\" y=\"79.0\" width=\"50.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\" data-cell=\"1\"/></svg>",
+   "inline_answer": true,
+   "teacher": {
+    "introduce": "In this problem we write a numeral.",
+    "say": "“Read it yourself. Write each group, then the commas.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: read a 6-digit number in 2 groups. Build 367,842 with counters: 367 thousand, 842."
+   }
+  },
+  {
+   "id": "G5_Numbers_to_10000000-exit-2",
+   "n": 2,
+   "prompt": "Write the value of the 4 in 2,741,906.",
+   "kind": "number",
+   "answer_line": "___",
+   "read_aloud": "Say: \"Write the value of the 4 in 2,741,906.\"",
+   "ccss": "5.NBT.A.1, 4.NBT.A.2",
+   "source_lesson": {
+    "title": "Numbers to 10,000,000",
+    "url": "lessons/g5-numbers-to-10000000/",
+    "problem": "Exit 2"
+   },
+   "answer": "40,000",
+   "answer_full": "40,000",
+   "work": "<p class=\"frame\"><span class=\"box\" data-aw=\"8\"></span></p>",
+   "boxes": 5,
+   "teacher": {
+    "introduce": "In this problem we find a value.",
+    "say": "“Read it yourself. Find the place first.”",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: the value of a digit. Build 415,208 with counters: the 4 is in the hundred thousands, so it is 400,000."
+   }
+  }
+ ]
+}

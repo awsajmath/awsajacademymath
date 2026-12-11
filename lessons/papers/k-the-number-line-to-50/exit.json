@@ -21,10 +21,10 @@
   {
    "id": "K_The_number_line_to_50-exit-1",
    "n": 1,
-   "prompt": "Complete the number line: 30, 31, ___, ___, ___, 35.",
+   "prompt": "Complete the number line from 30 to 35. Write the missing numbers.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Complete the number line: 30, 31, ___, ___, ___, 35.\" Point to the picture.",
+   "read_aloud": "Say: \"Complete the number line from 30 to 35. Write the missing numbers.\" Point to the picture.",
    "ccss": "K.CC.A.2, 1.NBT.A.1",
    "source_lesson": {
     "title": "The number line to 50",
@@ -46,10 +46,10 @@
   {
    "id": "K_The_number_line_to_50-exit-2",
    "n": 2,
-   "prompt": "A number line goes 0, 10, ___, ___, 40, 50. Fill the gaps. What does it go up in?",
+   "prompt": "Fill the gaps on the number line. What does it go up in?",
    "kind": "text",
-   "answer_line": "It goes up in ___ .",
-   "read_aloud": "Say: \"A number line goes 0, 10, ___, ___, 40, 50. Fill the gaps. What does it go up in?\" Point to the picture.",
+   "answer_line": "It goes up in ___.",
+   "read_aloud": "Say: \"Fill the gaps on the number line. What does it go up in?\" Point to the picture.",
    "ccss": "K.CC.A.2, 1.NBT.A.1",
    "source_lesson": {
     "title": "The number line to 50",

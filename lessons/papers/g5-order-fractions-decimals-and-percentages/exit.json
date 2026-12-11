@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Order fractions, decimals and percentages",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Order_fractions_decimals_and_percentages-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "4/5 ___ 85%",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "4.NF.A.2, 6.RP.A.3",
+   "source_lesson": {
+    "title": "Order fractions, decimals and percentages",
+    "url": "lessons/g5-order-fractions-decimals-and-percentages/",
+    "problem": "Exit 1"
+   },
+   "answer": "< (4 fifths = 80%)",
+   "answer_full": "< (4 fifths = 80%)",
+   "work": "<p class=\"big\">4/5 <span class=\"box\"></span> 85%</p>",
+   "teacher": {
+    "introduce": "In this problem we compare.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a 5-part bar."
+   }
+  },
+  {
+   "id": "G5_Order_fractions_decimals_and_percentages-exit-2",
+   "n": 2,
+   "prompt": "Order from smallest to greatest.",
+   "kind": "text",
+   "answer_line": "___ , ___ , ___ , ___",
+   "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture.",
+   "ccss": "4.NF.A.2, 6.RP.A.3",
+   "source_lesson": {
+    "title": "Order fractions, decimals and percentages",
+    "url": "lessons/g5-order-fractions-decimals-and-percentages/",
+    "problem": "Exit 2"
+   },
+   "answer": "13/100, 21%, 7/10, 0.9",
+   "answer_full": "13/100, 21%, 7/10, 0.9",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 534 82\" width=\"534\" height=\"82\"><rect x=\"4\" y=\"4\" width=\"118\" height=\"74\" rx=\"10\" fill=\"#fff6d6\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"63.0\" y=\"52.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">21%</text><rect x=\"140\" y=\"4\" width=\"118\" height=\"74\" rx=\"10\" fill=\"#fff6d6\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"199.0\" y=\"52.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0.9</text><rect x=\"276\" y=\"4\" width=\"118\" height=\"74\" rx=\"10\" fill=\"#fff6d6\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"335.0\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"25.6\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text><text x=\"335.0\" y=\"65.0\" font-family=\"Andika, sans-serif\" font-size=\"25.6\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text><line x1=\"315.1\" y1=\"43.0\" x2=\"354.9\" y2=\"43.0\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"412\" y=\"4\" width=\"118\" height=\"74\" rx=\"10\" fill=\"#fff6d6\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"471.0\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"25.6\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">13</text><text x=\"471.0\" y=\"65.0\" font-family=\"Andika, sans-serif\" font-size=\"25.6\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">100</text><line x1=\"443.2\" y1=\"43.0\" x2=\"498.8\" y2=\"43.0\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
+   "work": "<p class=\"big\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order 4 amounts.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a number line."
+   }
+  }
+ ]
+}

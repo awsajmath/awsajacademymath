@@ -32,7 +32,8 @@
     "We Do (slide 13)",
     "You Do (slide 15)",
     "2 · ★★",
-    "You Do (slide 23)"
+    "You Do (slide 19)",
+    "... 1 more"
    ]
   },
   {
@@ -48,7 +49,7 @@
    "example": "Make a tower of 56 cubes and 34 cubes: 1 cube is 10 stickers.",
    "sources": [
     "I Do (slide 9)",
-    "You Do (slide 20)"
+    "You Do (slide 21)"
    ]
   },
   {
@@ -63,7 +64,7 @@
    "used_in": "lesson",
    "example": "Make 837 with base 10 blocks on a place value mat.",
    "sources": [
-    "You Do (slide 21)",
+    "You Do (slide 22)",
     "Support line (Student sheet note)"
    ]
   },
@@ -109,7 +110,7 @@
    "used_in": "lesson",
    "example": "Make a tower of 56 cubes and 34 cubes: 1 cube is 10 stickers.",
    "sources": [
-    "You Do (slide 20)"
+    "You Do (slide 21)"
    ]
   },
   {
@@ -160,5 +161,5 @@
   }
  ],
  "support_line": "Base 10 blocks, place value chart, grid paper for the column method.",
- "problems_scanned": 34
+ "problems_scanned": 35
 }

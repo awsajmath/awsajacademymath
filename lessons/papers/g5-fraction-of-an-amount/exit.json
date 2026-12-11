@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Fraction of an amount",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Fraction_of_an_amount-exit-1",
+   "n": 1,
+   "prompt": "Find the answer.",
+   "kind": "text",
+   "answer_line": "3/5 of 200 =",
+   "read_aloud": "Say: \"Find the answer.\"",
+   "ccss": "5.NF.B.4",
+   "source_lesson": {
+    "title": "Fraction of an amount",
+    "url": "lessons/g5-fraction-of-an-amount/",
+    "problem": "Exit 1"
+   },
+   "answer": "120 (200 ÷ 5 = 40, 40 × 3 = 120)",
+   "answer_full": "120 (200 ÷ 5 = 40, 40 × 3 = 120)",
+   "work": "<p class=\"big\">3/5 of 200 =</p>",
+   "teacher": {
+    "introduce": "In this problem we find 3 fifths of 200.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Grid paper only."
+   }
+  },
+  {
+   "id": "G5_Fraction_of_an_amount-exit-2",
+   "n": 2,
+   "prompt": "Find 5/6 of 240 m. Use the bar.",
+   "kind": "number",
+   "answer_line": "___ m",
+   "read_aloud": "Say: \"Find 5/6 of 240 m. Use the bar.\" Point to the picture.",
+   "ccss": "5.NF.B.4",
+   "source_lesson": {
+    "title": "Fraction of an amount",
+    "url": "lessons/g5-fraction-of-an-amount/",
+    "problem": "Exit 2"
+   },
+   "answer": "200 m (240 ÷ 6 = 40, 40 × 5)",
+   "answer_full": "200 m (240 ÷ 6 = 40, 40 × 5)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 492 159\" width=\"492\" height=\"159\"><rect x=\"6.0\" y=\"79.0\" width=\"80.0\" height=\"74\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"12.0\" y=\"92.0\" width=\"68.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"86.0\" y=\"79.0\" width=\"80.0\" height=\"74\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"92.0\" y=\"92.0\" width=\"68.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"166.0\" y=\"79.0\" width=\"80.0\" height=\"74\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"172.0\" y=\"92.0\" width=\"68.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"246.0\" y=\"79.0\" width=\"80.0\" height=\"74\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"252.0\" y=\"92.0\" width=\"68.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"326.0\" y=\"79.0\" width=\"80.0\" height=\"74\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"332.0\" y=\"92.0\" width=\"68.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"406.0\" y=\"79.0\" width=\"80.0\" height=\"74\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"412.0\" y=\"92.0\" width=\"68.0\" height=\"48.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><path d=\"M6.0,75.0 Q6.0,67.0 18.0,67.0 L236.0,67.0 Q246.0,67.0 246.0,59.0 Q246.0,67.0 256.0,67.0 L474.0,67.0 Q486.0,67.0 486.0,75.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"246.0\" y=\"51.3\" font-family=\"Andika, sans-serif\" font-size=\"30.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">240 m</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> m</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we find 5 sixths of 240 m.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

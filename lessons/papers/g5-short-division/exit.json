@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Short division",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Short_division-exit-1",
+   "n": 1,
+   "prompt": "Find 6,252 ÷ 4. Use short division.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find 6,252 ÷ 4. Use short division.\" Point to the picture.",
+   "ccss": "5.NBT.B.6",
+   "source_lesson": {
+    "title": "Short division",
+    "url": "lessons/g5-short-division/",
+    "problem": "Exit 1"
+   },
+   "answer": "1,563",
+   "answer_full": "1,563",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 166\" width=\"330\" height=\"166\"><rect x=\"4.0\" y=\"32.0\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"4.0\" y=\"96.0\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"68.0\" y=\"32.0\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"68.0\" y=\"96.0\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"132.0\" y=\"32.0\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"132.0\" y=\"96.0\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"196.0\" y=\"32.0\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"196.0\" y=\"96.0\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"260.0\" y=\"32.0\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><rect x=\"260.0\" y=\"96.0\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.6\"/><text x=\"100.0\" y=\"24.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">Th</text><text x=\"164.0\" y=\"24.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">H</text><text x=\"228.0\" y=\"24.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">T</text><text x=\"292.0\" y=\"24.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">O</text><path d=\"M 68 156 L 68 96 L 324 96\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.5\"/><text x=\"36.0\" y=\"141.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"104.0\" y=\"141.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"168.0\" y=\"141.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"232.0\" y=\"141.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"296.0\" y=\"141.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text></svg>",
+   "inline_answer": true,
+   "teacher": {
+    "introduce": "In this problem we use short division.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Short_division-exit-2",
+   "n": 2,
+   "prompt": "349 guests come to a party. 8 guests sit at each table. How many tables do we need?",
+   "kind": "number",
+   "answer_line": "___ tables",
+   "read_aloud": "Say: \"349 guests come to a party. 8 guests sit at each table. How many tables do we need?\"",
+   "ccss": "5.NBT.B.6",
+   "source_lesson": {
+    "title": "Short division",
+    "url": "lessons/g5-short-division/",
+    "problem": "Exit 2"
+   },
+   "answer": "44 tables (349 ÷ 8 = 43 r 5, so 1 more table)",
+   "answer_full": "44 tables (349 ÷ 8 = 43 r 5, so 1 more table)",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> tables</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we read the remainder.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -29,11 +29,11 @@
     "We Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
     "1 · ★",
     "2 · ★★",
-    "Exit 1",
-    "You Do (slide 17)",
-    "... 2 more"
+    "... 4 more"
    ]
   },
   {
@@ -48,6 +48,7 @@
    "used_in": "lesson",
    "example": "Walk a string round: 40 + 25 + 40 + 25 = 130 cm.",
    "sources": [
+    "You Do (slide 16)",
     "3 · ★★★"
    ]
   },
@@ -67,7 +68,7 @@
     "I Do (slide 8)",
     "We Do (slide 11)",
     "Exit 2",
-    "You Do (slide 20)"
+    "You Do (slide 22)"
    ]
   },
   {

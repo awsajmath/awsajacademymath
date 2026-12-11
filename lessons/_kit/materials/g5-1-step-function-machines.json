@@ -32,9 +32,9 @@
     "Check 6",
     "Check 7",
     "We Do (slide 13)",
-    "You Do (slide 17)",
+    "You Do (slide 16)",
     "You Do (slide 18)",
-    "... 1 more"
+    "... 3 more"
    ]
   },
   {
@@ -54,10 +54,10 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "1 · ★",
-    "3 · ★★",
-    "Exit 1",
-    "... 2 more"
+    "You Do (slide 14)",
+    "You Do (slide 17)",
+    "You Do (slide 19)",
+    "... 5 more"
    ]
   },
   {
@@ -77,10 +77,10 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "1 · ★",
-    "3 · ★★",
-    "Exit 1",
-    "... 2 more"
+    "You Do (slide 14)",
+    "You Do (slide 17)",
+    "You Do (slide 19)",
+    "... 5 more"
    ]
   },
   {
@@ -101,9 +101,9 @@
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 12)",
-    "1 · ★",
-    "2 · ★",
-    "... 2 more"
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 6 more"
    ]
   },
   {
@@ -133,7 +133,8 @@
    "used_in": "lesson",
    "example": "Show 350 on a place value chart: 3 hundreds, 5 tens.",
    "sources": [
-    "You Do (slide 18)"
+    "You Do (slide 18)",
+    "5 · ★★"
    ]
   },
   {
@@ -198,5 +199,5 @@
   }
  ],
  "support_line": "A times table square on the table. Students may write the calculation under each machine.",
- "problems_scanned": 35
+ "problems_scanned": 38
 }
