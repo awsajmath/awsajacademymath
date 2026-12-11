@@ -507,7 +507,7 @@
       av.style.zoom = ''; const lim = 0.3 * slideRect(c).h, h = slideRect(av).h;
       if (h > lim) av.style.zoom = Math.max(0.35, lim / h).toFixed(3);
     }
-    a.style.top = a.style.bottom = a.style.left = '';
+    a.style.top = a.style.bottom = a.style.left = a.style.right = '';
     // the problem starts under the box's number badge and topic label (nothing on top of them; Tim, 5 Dec, night); a box
     // that takes the full row (short and wide) keeps its height: the problem starts right of the badge, under the label
     const cr = slideRect(c), low = r => Math.ceil(r.y + r.h - cr.y + 6);
@@ -523,8 +523,20 @@
     fillCellBox(a);                                      // centered in the whole box, like the warm-up (the picture beside the words when that makes it bigger)
     if (av) {                                            // only if it would touch the answer: keep clear of its band at the bottom
       const i = inkBox(a), r = slideRect(av);
-      if (i && i.x < r.x + r.w && i.x + i.w > r.x && i.y < r.y + r.h + 8 && i.y + i.h > r.y - 8) {
-        a.style.bottom = (Math.round(r.h) + (c.matches('.ccell') ? 56 : 30)) + 'px'; fillCellBox(a); }
+      const hits = (i, r) => i && i.x < r.x + r.w && i.x + i.w > r.x && i.y < r.y + r.h + 8 && i.y + i.h > r.y - 8;
+      if (hits(i, r)) {
+        // a band clear of the answer at the bottom; or, when the answer is short and sits in the bottom-right corner
+        // (warm-up answers: "= 7"), a column left of it, so the problem keeps the box's full height (M3, 11 Dec: K and
+        // PK answer boxes shrank their problem to a third). The layout with the bigger problem is kept.
+        const size = () => { const p = a.querySelector(':scope > .fillin > :is(' + FILL_PIC + ')'), b = inkBox(p || a); return b ? b.w * b.h : 0; };
+        a.style.bottom = (Math.round(r.h) + (c.matches('.ccell') ? 56 : 30)) + 'px'; fillCellBox(a);
+        const ai = inkBox(av) || r, cr2 = slideRect(c);
+        if (a.querySelector(':scope > .fillin > :is(' + FILL_PIC + ')') && ai.w < 0.35 * cr2.w && ai.x > cr2.x + 0.5 * cr2.w) {
+          const s1 = size(), keepB = a.style.bottom;
+          a.style.bottom = ''; a.style.right = Math.ceil(cr2.x + cr2.w - ai.x + 14) + 'px'; fillCellBox(a);
+          if (hits(inkBox(a), ai) || size() <= s1 * 1.05) { a.style.right = ''; a.style.bottom = keepB; fillCellBox(a); }
+        }
+      }
     }
   }
   // warm-up boxes (Tim, 5 Dec, night): a picture problem whose picture cannot fill its half box (a number line, a strip of
