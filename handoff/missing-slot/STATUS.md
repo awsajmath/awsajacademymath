@@ -9,7 +9,7 @@
 - 4 defs: the box moved into the sequence's own line (k_make_equal_groups_grouping, k_understand_20,
   g2_subtract_2digit_from_3digit, g3_measure_estimate_mass_liquid_volume).
 - Scan tools: lessons/_kit/handoff/team/tests/missing_slot_scan.py, missing_slot_browser.js. List: LIST.md, items.tsv.
-- Verified on a scratch re-render (not committed): all 119 K lessons' warm-up and homework papers, fluency/K.json,
+- Verified on a scratch re-render (not committed; kept at /tmp/m13-scratch on the build machine): all 119 K lessons' warm-up and homework papers, fluency/K.json,
   g1-10-more-10-less and g3-multiply-three-numbers papers.
 
 ## IMPORTANT before or with the merge
