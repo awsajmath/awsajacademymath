@@ -1,0 +1,31 @@
+{
+ "slug": "g3-count-beyond-1",
+ "lines": {
+  "bde6d803b1": "Give the first step: double 7 = 14 is written. Student doubles 14.",
+  "ea606f39af": "Smaller: 103 − 6 first, exchange through the 0 tens. Then 703 − 256.",
+  "cda91f2df4": "Fewer: count the 2 notes first, QR 2. Then add the 50 dh coin.",
+  "9f1ca13f73": "Choice of 2: triangle or quadrilateral? Count the 4 sides first.",
+  "a7c43ecf39": "Say it first: 1 fifth, 2 fifths together aloud. Then say the next one.",
+  "ebbffcc4f8": "Smaller: 2 halves = 1 first. Then 4 fourths.",
+  "f2981e0177": "Smaller: 1 of 3 parts shaded first, 1 third. Then 2 of 3.",
+  "84729a6b5c": "Smaller: 2 halves = 1 first. Then 4 fourths.",
+  "2855ced4c6": "Say it first: after 1 comes 1 and 1 half. Then count on to 2.",
+  "0977af9993": "Prerequisite first: count the jumps from 0 to 1, 5. Then count to the arrow.",
+  "af33ae6aa2": "Smaller: count in halves past 1 first, 1, 1 and 1 half, 2. Then fourths.",
+  "a3ba74ed97": "Prerequisite first: 4 sixths + 2 sixths = 6 sixths = 1. Then count on past 1.",
+  "d13196223b": "Smaller: count in halves past 1 first, 1, 1 and 1 half, 2. Then thirds.",
+  "2db3b0515f": "Give the first step: the step is 1 fifth is said. Student counts on from 1.",
+  "5eebc157a3": "Prerequisite first: 5 sixths + 1 sixth = 6 sixths = 1. Then check Tiny.",
+  "ccf28704c7": "Smaller: count back in halves first, 2, 1 and 1 half, 1. Then fourths.",
+  "246cf13395": "Fewer: fill the first 2 boxes, 1 and 1 fifth, 1 and 2 fifths. Then the rest.",
+  "cbf4c24d22": "Fewer: find the first gap only. Ask, what comes after 1 and 3 fifths?",
+  "08d8b050f8": "Give the first step: each jump is 2 eighths is said. Student counts on 2 jumps.",
+  "2dc6e6a57c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9bc42572c9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "fc077bef9d": "Prerequisite first: 9 tenths + 1 tenth = 1. Then keep the 1 and count on.",
+  "cca749316a": "Give the first step: the step is 1 sixth is said. Student counts on from 1.",
+  "7bd2dfe2de": "Choice of 2: show only 1 fourth and 1 and 1 fourth. Ask, which comes after 1?",
+  "c517106eb7": "Prerequisite first: 2 is 1 and 8 eighths. Then count back 1 eighth at a time.",
+  "303acc1903": "Prerequisite first: 1 and 1 fifth = 6 fifths. Then take away 2 fifths each time."
+ }
+}

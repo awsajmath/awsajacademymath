@@ -1,0 +1,30 @@
+{
+ "slug": "g4-add-decimals-with-different-numbers-of-decimal-places",
+ "lines": {
+  "82f811f326": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "1f278b862f": "Give the split: 0.5 is 0.2 and 0.3 is written. Student takes 0.2, then 0.3.",
+  "f83c7c5177": "Prerequisite first: 15 rounds to 20, halfway rounds up. Then 12.5.",
+  "9f0cd43a84": "Give the first step: all 4 sides are labeled 9 cm. Student adds 9 + 9 + 9 + 9.",
+  "fc398df5d6": "Choice of 2: yes or no? Build 2.5 and 2.50 with counters side by side first.",
+  "f28a4b29e5": "Fewer: add the hundredths only, 1 + 6. Then the tenths, then the ones.",
+  "db5e771868": "Prerequisite first: 10 ones make 1 ten. Then say 10 tenths make 1 one.",
+  "631d2a6dfc": "Say it first: student says 2.5 is the same as 2.50. Then lines up 2.50 under 3.16.",
+  "f7f97a54af": "Partly done: 1.40 is written with the 0. Student adds the hundredths, tenths, then ones.",
+  "54bea81976": "Partly done: 1.60 is written with the 0. Student adds the hundredths, tenths, then ones.",
+  "aaa21cb983": "Give the first step: 4.1 = 4.10 and the hundredths 5 are written. Student adds the tenths and exchanges.",
+  "3d011071e1": "Partly done: 1.60 is written with the 0. Student adds each place.",
+  "946a4d092d": "Prerequisite first: point to the 2 decimal points. Ask, are they in 1 column? Then add 13.80 + 1.95.",
+  "aadd2d2c84": "Partly done: 3.70 is written under 14.82. Student adds the hundredths, then the tenths and exchanges.",
+  "01fc282349": "Choice of 2: show only a) 5.66 and b) 3.41. Write 2.50 under 3.16 first.",
+  "11f56632f0": "Partly done: 2.40 is written under 3.45. Student adds each place.",
+  "3b87018d37": "Prerequisite first: student points to the empty hundredths place and writes 0. Then adds.",
+  "ea4ffc60cf": "Smaller: 0.59 + 1.73 first. Then the thousandths: 0.591 + 1.730.",
+  "f48e518a7b": "Fewer: order the 4 cards from greatest to least first. Then add the top 2.",
+  "ce627469d7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "33d907df77": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c2ba8e3fb3": "Partly done: 13.80 is written under 6.15. Student adds each place, then the ten.",
+  "0163396efd": "Fewer: add 3.200 + 1.840 first. Then add 0.931.",
+  "703e4d18f7": "Partly done: 72.50 is written under 103.64. Student adds each place.",
+  "e46b7426ee": "Give the first step: the ones, 4 + ? = 9, is done. Student finds the tens: ? + 1 = 3."
+ }
+}

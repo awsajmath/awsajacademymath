@@ -1,0 +1,32 @@
+{
+ "slug": "g3-round-to-the-nearest-100",
+ "lines": {
+  "a7d3d958c4": "Give the fact: 9 × 4 = 36 is written. Student says 36 ÷ 4.",
+  "362b50d7a2": "Smaller: juice 6, water 4 first: count on from 4 to 6. Then 9 to 14.",
+  "d0854d8aa3": "Smaller: 1 of 4 equal parts first (1 fourth). Then 7 of 10.",
+  "80261b95ed": "Give the first step: 48 to 50 is 2 is written. Student counts on from 50 to 76.",
+  "ca7ded7888": "Pattern first: count in hundreds: 100, 200, 300. Ask, which hundred comes after 270?",
+  "615242a6bf": "Choice of 2: 3 or 8. Write 384 in a place value chart first.",
+  "3a825a406d": "Pattern first: say 100, 200, 300, 400. Ask, how do they all end?",
+  "15a6bf7f8c": "Prerequisite first: count in hundreds to 1,000. Then find the 2 hundreds around 130 on the line.",
+  "0ac18ebe6e": "Choice of 2: 100 or 200. Count jumps of 10: 3 back, 7 on.",
+  "d6d49e8722": "Choice of 2: 200 or 300. Count jumps of 10: 7 back, 3 on.",
+  "1b0d80f287": "Choice of 2: 100 or 200. Cover the ones digit; ask, is 13 tens closer to 10 tens or 20 tens?",
+  "930d8e59e8": "Choice of 2: 400 or 500. Count jumps of 10: 6 back, 4 on.",
+  "11efe95ba6": "Give the first step: 300 and 400 are written. Student says if 384 is before or after 350.",
+  "96aa7d0f19": "Say it first: halfway goes to the next hundred. Pair it: 65 rounds to 70, so 650 rounds to 700.",
+  "f0677d45f3": "Choice of 2: 0 or 100. Prerequisite first: 0 is a multiple of 100.",
+  "7b7694d2c9": "Choice of 2: 500 or 600. Ask first, does 520 end in 00?",
+  "092b7f33dc": "Choice of 2: 200 or 300. Count jumps of 10: 3 back, 7 on.",
+  "af59dc7649": "Choice of 2: 500 or 600. Count jumps of 10: 8 back, 2 on.",
+  "6b6edcfa7d": "Say it first: halfway goes to the next hundred. Then 750.",
+  "2da7eafe0d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7fbb68210e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "029a365b80": "Fewer: do 432 only. Underline the tens digit, 3, first.",
+  "dedbc8a6ed": "Fewer: do 450 and 909 only. Say the 2 hundreds first.",
+  "49d669ee6d": "Give the first step: the number is 63 is written. Student says if 63 is before or after 50.",
+  "27ca4d8a61": "Fewer: find the smallest only. Ask, does 349 round to 400? Does 350?",
+  "fcd302f40f": "Prerequisite first: 31 rounds to 0. Then ask, can 40 round to 0?",
+  "dccaaaac18": "Smaller: desk 16 cm, mat 8 cm first: count on from 8 to 16. Then 48 to 76."
+ }
+}

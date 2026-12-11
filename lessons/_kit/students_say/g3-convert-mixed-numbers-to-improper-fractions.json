@@ -1,0 +1,31 @@
+{
+ "slug": "g3-convert-mixed-numbers-to-improper-fractions",
+ "scripts": {
+  "dc5d308018": "8 × 4 means / 8 *equal groups* of 4. | 8 × 4 = [32].",
+  "ead464a58e": "1 meter is / *100 centimeters*. | 1 m = [100] cm.",
+  "35457a26d3": "A *0 holds* / an empty place. | 4 thousands, 0 hundreds, / 6 tens, 2 ones / is [4,062].",
+  "c19374543c": "Ones under ones. / 2 hundreds take away 4? / I *exchange* 1 thousand. | Ones [1], tens [2], / hundreds [8], thousands [3]. / So 5,236 − 1,415 = [3,821].",
+  "8fa64c65f1": "The *denominator* tells / how many parts / make 1 whole. | [5] fifths fill 1 bar.",
+  "c4bc16c70a": "1 whole is *3 thirds*. / I count in 3s. | 9, 12, [15].",
+  "faa3128837": "A *mixed number* / is a whole number / and a fraction. | [1 and 3 fourths] / is the mixed number.",
+  "7cbe45de10": "A *mixed number* / is a whole number / and a fraction. | [1 and 3 fourths] / is the mixed number.",
+  "ddd94b7ab7": "The *amount stays* the same. / Only the name changes. | 1 whole is [4] fourths. / 4 fourths + 1 fourth / = [5] fourths.",
+  "50b8cf94ba": "*1 bar, 2 names*. / The amount stays the same. | 3 thirds + 2 thirds / = [5] thirds. / 1 and 2 thirds = [5] thirds.",
+  "f7668ac6aa": "Each whole is / *4 fourths*. | 2 wholes = [8] fourths. / 3 wholes = [12] fourths.",
+  "7dfb3f0368": "Each whole is *5 fifths*. / Then add the extra parts. / The denominator stays 5. | 3 × 5 = [15]. / 15 + 4 = [19]. / 3 and 4 fifths = [19] fifths.",
+  "3add8330c3": "Each whole is *6 sixths*. / Then add the extra parts. | 2 × 6 = [12]. / 12 + 3 = [15]. / 2 and 3 sixths = [15] sixths.",
+  "0d4e5bb4fd": "*Same point*, / 2 names. / 1 is 4 fourths. | 5, 6, [7] fourths. / 1 and 3 fourths = [7] fourths.",
+  "258f0d7ed7": "Each whole is *3 thirds*. / Then add the extra part. | 2 × 3 = [6]. / 6 + 1 = [7] thirds. / [Neither] is right.",
+  "0d08206cac": "Wholes × denominator, / then *add* the extra parts. | [16] sixths, [16] thirds, / [16] fifths. / It is [true].",
+  "0361350cd7": "The bars show / *2 names* / for 1 amount. | [2] full bars, [2] thirds more. / [2 and 2 thirds] = [8] thirds.",
+  "176f6477d4": "I find the *whole* on top, / then count on fourths. | 2 and 2 fourths = [10] fourths. / 3 and 3 fourths = [15] fourths.",
+  "6ca0f18f3b": "4 and 5 eighths / = 37 eighths. / 1 whole is *8 eighths*. | 4 and 4 eighths = [36] eighths. / 37 + 8 = [45]. / 5 and 5 eighths = [45] eighths.",
+  "25adb05c4f": "Each whole is *5 fifths*. / Then add the extra parts. | 2 × 5 = [10]. / 10 + 3 = [13]. / 2 and 3 fifths = [13] fifths.",
+  "a36bb89b5e": "A whole number / is *full bars*. / Whole × denominator. | [16] fourths, [16] halves, / [15] fifths, [30] sixths.",
+  "165d490106": "Each whole is *4 fourths*. / Then add the extra part. | 2 × 4 = [8]. / 8 + 1 = [9]. / 2 and 1 fourth = [9] fourths.",
+  "57dae606d5": "3 × 6 counts / the sixths in *3 wholes*. / + 1 adds the extra sixth. | 3 × 6 = [18]. / 18 + 1 = [19]. / 3 and 1 sixth = [19] sixths.",
+  "722572a3a6": "Each whole is *3 thirds*. / Then add the extra parts. | 5 × 3 = [15]. / 15 + 2 = [17]. / I circle [17 thirds].",
+  "42e473f1aa": "*Convert* both ends first. | 3 and 5 sevenths = [26] sevenths. / 5 and 2 sevenths = [37] sevenths. / [30] sevenths is between.",
+  "2ca60048dc": "Each whole is *4 fourths*. / Then add the extra part. | 3 × 4 = [12]. / 12 + 1 = [13]. / [No], it is [13] fourths."
+ }
+}

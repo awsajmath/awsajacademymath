@@ -1,0 +1,30 @@
+{
+ "slug": "g5-dual-bar-charts",
+ "scripts": {
+  "00c6c5a044": "*Divide* undoes multiply. | 6 × 8 = 48, / so 48 ÷ 6 = [8].",
+  "5de2991f89": "*Volume* counts the cubes. / 1 layer, then the layers. | 4 × 3 = [12]. / 12 × 2 = [24] cubic cm.",
+  "d31b0e3223": "*Volume* counts the cubes. / 1 layer, then the layers. | 6 × 4 = [24]. / 24 × 2 = [48] cubic cm.",
+  "b50b3e0f45": "I add each *place*. / 10 of one place / make 1 of the next. | 3,425 + 2,750 = [6,175].",
+  "e6c16c4e74": "The *scale* counts in 2s. / I read across from the bar. | [8] children chose apples.",
+  "f87d7ea249": "The *scale* counts in 2s. | 4, 6, [8].",
+  "c3606626e8": "How many more / means the *difference*. | 13 − 8 = [5].",
+  "63f2e3172b": "The *key* tells the colors. / The scale goes up in 2s. / Each light line is *1*. | Each light line / is worth [1].",
+  "c2ffa4b7c3": "Blue is *school lunch*. / Halfway between 12 and 14 / is 13. | The Tuesday blue bar / is [13].",
+  "8daf82345f": "Orange is *home lunch*. / I find the tallest orange bar. | Monday has the most, / [11].",
+  "4c8cc59d9e": "I read *both* bars. / How many more: subtract. | 13 − 7 = [6].",
+  "f85318f777": "The *scale* goes up in 200s. / Each light line is 100. | The February children bar / is [1,000].",
+  "e3a32db76c": "I read *both* March bars. / Then I subtract. | 700 − 500 = [200].",
+  "c501a03966": "The *scale* goes up in 200s. / Each light line is 100, / not 1. | Tiny is [false].",
+  "85f1d8aeb2": "The *scale* goes up in 2s. / 9 is halfway / between 8 and 10. | Bars to [6], [9], / [10] and [7].",
+  "228ca8d03a": "Blue is *Grade 4*. / I read across from the bar. | The football blue bar / is [14].",
+  "ae16327f27": "I read *both* bars. / How many more: subtract. | 10 − 6 = [4].",
+  "ab6f1427f7": "I *add* each pair, / then subtract. | 14 + 10 = [24]. / 10 + 6 = [16]. / 24 − 16 = [8] more.",
+  "3f81448eec": "Blue is *school lunch*. / I read across from the bar. | Thursday is [15] children.",
+  "6ff9da4d8f": "Orange is *Grade 5*. / I read across from the bar. | The basketball orange bar / is [12].",
+  "3c5d922607": "I read the *orange* bars only. / I find the tallest. | [Basketball] has the most, / 12.",
+  "c02cd65053": "I find each *difference*. / Which one is 3? | 9 − 6 = [3]. / I circle [d], running.",
+  "d372ad4e2a": "*In all* means add. | 6 + 9 = [15].",
+  "eeb579af4f": "Blue is Grade 4. / Orange is Grade 5. / I compare the *swimming* bars. | Grade 4 is [10]. / Grade 5 is [6]. / Grade [4] has more.",
+  "ba0b891593": "I read *both* April bars. / Then I subtract. | 900 − 600 = [300]."
+ }
+}

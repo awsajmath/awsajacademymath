@@ -1,0 +1,29 @@
+{
+ "slug": "k-count-in-2s",
+ "scripts": {
+  "5ce744d2ed": "5 and 5 *make 10*. | 5 + 5 = [10].",
+  "cca1a99ac8": "A full ten frame / is *10*. / 5 on top, 5 below. | It is [10].",
+  "b2424a675c": "The *tens* tell first. / 1 ten is less / than 3 tens. | [13] is smaller / than 31.",
+  "d631d5339c": "In *10s*, / each number is 1 more ten. | 10, 20, 30, [40].",
+  "621445c79c": "*Count on*: / 1 more each time. | 10, 11, 12, / [13].",
+  "365df3e887": "*2 more* is / 2 jumps forwards. | 2 more than 6 / is [8].",
+  "69246012e4": "A *pair* is 2. | 1 pair is [2] socks.",
+  "fbedc20a9e": "In *2s*, / each number is 2 more. / I count things 2 at a time. | Pair means / [2] things / that go together.",
+  "765d186503": "In *2s*, / each number is 2 more. | [2], [4], [6], / [8], [10].",
+  "cde5eb6e03": "1 *pair* is / 1 jump of 2. | 2, 4, 6, 8, 10. / There are [10] gloves.",
+  "dab1a7b8d9": "I count the *socks*, / not only the pairs. | [6] pairs. / 2, 4 ... 12. / [12] socks.",
+  "3ac60efdb6": "The 2s are / *every 2nd* number. | I skip 15. / I color [16], [18], [20].",
+  "4962dce55f": "Back in 2s: / *2 less* / each time. | 20, 18, [16], / 14, [12], 10.",
+  "ef79970575": "Back in 2s: / *2 less* / each time. | 2 less than 14 / is [12], not 13. / I circle [13].",
+  "11fe0dce9b": "Each face / is a *pair*. | 2, 4, 6, 8. / There are [8] eyes.",
+  "4b10102baf": "Each bike / has *2 wheels*. | 2, 4, 6, 8, 10. / There are [10] wheels.",
+  "646f2a1447": "In *2s*, / each number is 2 more. | 10, 12, [14], / 16, [18].",
+  "2806cd3cfe": "In *2s*, / each number is 2 more. | 8, 10, [12], [14], / 16, [18].",
+  "dce923397c": "Back in 2s: / *2 less* / each time. | 20, 18, / [16], [14].",
+  "3997d90a65": "In *2s*, / each number is 2 more. | 2, 4, [6], / 8, [10].",
+  "1d1645e5f5": "I count the *shoes*, / not only the pairs. | [8] pairs. / 2, 4 ... 16. / [16] shoes.",
+  "04d225d715": "Each jump / is *2*. | 2, 4, 6, [8], / 10, 12, [14].",
+  "7b42227c77": "Back in 2s: / *2 less* / each time. | 30, 28, / [26], [24], 22.",
+  "7ec8d364f6": "The 2s / *skip one number* / each time. | After 14 is [16], / not 15. / I circle [15]."
+ }
+}

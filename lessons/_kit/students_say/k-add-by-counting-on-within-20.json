@@ -1,0 +1,30 @@
+{
+ "slug": "k-add-by-counting-on-within-20",
+ "scripts": {
+  "27d60cc236": "The last number / tells *how many*. | There are [8] balls.",
+  "cd18960078": "*Take away* makes it less. | 5 take away 2 / is [3].",
+  "b359e72dea": "The empty boxes / show what *makes 10*. | 7 and [3] / make 10.",
+  "556064c9ae": "A *triangle* has / 3 sides and 3 corners. | The triangle is / [in the middle].",
+  "87101ff794": "The *next* number / is 1 more. | 4, 5, 6, [7].",
+  "44115517fa": "I *count on* from 6. / Each number is 1 more. | 6, 7, 8, [9].",
+  "a699ee924d": "The top row is 5. / I *count on* from 5. | 5, 6, 7. / There are [7].",
+  "6a66ad67fd": "I keep the first number / and *count on* the more. | 5, 6, 7, 8. / 5 + 3 = [8] in all.",
+  "68d7dd00a4": "I keep the 5 / and *count on* 3. | 6, 7, 8. / 5 + 3 = [8].",
+  "fb9b0b98e4": "Each jump / is *1 more*. | 5, 6, 7. / 4 + 3 = [7].",
+  "ee991dadc0": "I keep the 6 / and *count on* 3. | 7, 8, 9. / 6 + 3 = [9].",
+  "18fd81e722": "Each jump / is *1 more*. | 7, 8, 9, 10. / 6 + 4 = [10].",
+  "4f68b2a5f7": "One jump / for each *more*. | 4, 5, 6, 7. / 3 + 4 = [7].",
+  "f2c27633ad": "Start at 7 / for *fewer jumps*. | 2 + 7 = [9]. / [Kim] makes fewer jumps.",
+  "1da17df691": "The start number / is *not a jump*. | 6, 7, 8, 9. / 5 + 4 = [9]. / [Ron] is correct.",
+  "6bf671dac7": "I keep the 6 / and *count on* 2. | 7, 8. / 6 + 2 = [8].",
+  "52f551b92a": "One jump / for each *more*. | 5, 6, 7, 8. / 4 + 4 = [8].",
+  "f71ea3d703": "Each jump / is *1 more*. | 8, 9, 10. / 7 + 3 = [10].",
+  "5d3a63078e": "Each jump / is *1 more*. | 8, 9. / 7 + 2 = [9].",
+  "6e3ef2f7eb": "I keep the 5 / and *count on* 2. | 6, 7. / 5 + 2 = [7].",
+  "f89f9da089": "I *count on* 3 / from 6. | 7, 8, 9. / 6 + 3 = [9].",
+  "c5bd3ed848": "I start at / the *greater* number. | I start at [5]. / 2 + 5 = [7].",
+  "5bb6fb9ef5": "The start number / is *not a jump*. | 7, 8, 9. / 6 + 3 = [9]. / Ali is [not correct].",
+  "b375769cd8": "I *count the jumps* / from 5 to 8. | 6, 7, 8. / 5 + [3] = 8.",
+  "d773bd4634": "I start at / the *greater* number. | I start at [6]. / 2 + 6 = [8]."
+ }
+}

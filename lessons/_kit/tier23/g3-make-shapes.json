@@ -1,0 +1,29 @@
+{
+ "slug": "g3-make-shapes",
+ "lines": {
+  "7c559d069a": "Give the fact: 10 × 3 = 30. Student takes away 1 group of 3.",
+  "fafc83f3b7": "Give the split: 34 is 30 and 4 is written. Student multiplies each part by 2.",
+  "7b3fe9dbbc": "Prerequisite first: count in 5s to 40 on fingers. Then ask, how many 5s?",
+  "2bbc654872": "Smaller: 46 − 18 first (exchange 1 ten). Then 406 − 158.",
+  "6893ea02a4": "Smaller: 2 groups of 4 first (4, 8). Then 3 groups.",
+  "344f850ddf": "Point: student points to each row and says 4, 8, 12.",
+  "4e514036ab": "Prerequisite first: 6 + 6 = 12. Then say 2 groups of 6.",
+  "a10f6a97e8": "Act it out: make a shape with 6 square tiles, then move them into a new shape. Count again: still 6.",
+  "2523a3c094": "Smaller: make an area of 3 first (3 squares side to side). Then 5.",
+  "2d97990bb7": "Fewer: count shape A only. Then ask, is B more, less or the same?",
+  "9ff3a177e6": "Give the first step: 6 + ? = 11 is written. Student counts on from 6 to 11.",
+  "f9abce1d83": "Choice of 2: show 2 squares sharing a side and 2 squares touching at a corner. Ask, which is 1 shape?",
+  "c0a590fc84": "Fewer: count shapes a and b only. Then ask, which is 10?",
+  "83961b3d41": "Smaller: area of 4 first (a row of 4). Then add a row of 3.",
+  "ea885762ae": "Smaller: area of 3 first (a row of 3). Then add 3 more.",
+  "1e93b9448f": "Choice of 2: show only shape a and shape c. Count each.",
+  "759e092169": "Act it out: cut out Dora's shape and turn it. Lay it on Tommy's shape.",
+  "79c09f94e1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "45077897b4": "Give the first step: 4 + ? = 9 is written. Student counts on from 4 to 9.",
+  "d7ce4a928c": "Give the first step: rows 3, 4 and 1 are written. Student adds.",
+  "3fdbd699a2": "Fewer: draw 1 rectangle only. Give the first step: 2 rows, so 6 in each row.",
+  "e4f762e729": "Give the first step: the 3 by 3 box is drawn. Student shades the empty squares.",
+  "404f6a6a08": "Partly done: 3 rows of 3 tiles are laid out. Ask, is it a square? Is 9 odd?",
+  "b7d63ed475": "Smaller: area of 3 first (a row of 3). Then add 2 more."
+ }
+}

@@ -102,15 +102,60 @@
   },
   {
    "n": 12,
-   "say": "Turn to page 3, start at ★, and go as far as you can.",
-   "ask": "What pairs make a + b = 4?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 4, 3, 2, 1, 0 · 2: 12; 6; 4 (and 4 × 3, 6 × 2, 12 × 1) · 3: 7; 3 · 4: a), b) and d) · 5: True, False (9), True · 6: 5, 3, 1 (2 × 1 + 5 = 7; 2 × 2 + 3 = 7; 2 × 3 + 1 = 7)",
-    "mistake": "Leaves out a = 0 and a = 4 in 1: does not start at 0 and go in order."
+    "right": "4, 3, 2, 1, 0",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 13,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "a), b) and d)",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "True, False (9), True",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "5, 3, 1",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many pens and pencils can Sara buy?",
    "look_for": {
@@ -119,7 +164,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What pairs make a + b = 8?",
    "look_for": {
@@ -128,7 +173,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 20,
    "say": "3a means 3 times a.",
    "ask": "If a = 2, what is b?",
    "look_for": {
@@ -137,7 +182,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 21,
    "say": "Try a = 2 and b = 6.",
    "ask": "Is Tiny right?",
    "look_for": {

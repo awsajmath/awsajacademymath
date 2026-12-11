@@ -1,0 +1,29 @@
+{
+ "slug": "g2-subtract-fractions",
+ "lines": {
+  "0c558824fc": "Smaller: 2 groups of 5 first (10). Then count on in 5s to 6 groups.",
+  "93b15c65d5": "Choice of 2: show 32 and 320. Ask, which has 3 hundreds?",
+  "b7480319d4": "Smaller: count two 25s first (50). Then one more 25.",
+  "8c3a4ae5a8": "Pattern first: count in 5s to 30 together. Then on to 60.",
+  "b332cf7969": "Prerequisite first: 3 + 2 = 5. Then 3 sevenths + 2 sevenths.",
+  "023b7e2695": "Smaller: the difference between 5 and 3 first. Count on from 3.",
+  "366368b048": "Smaller: 1 of 2 parts shaded first. Then 4 of 6.",
+  "988abe56f2": "Prerequisite first: 5 − 3 = 2. Then 5 sevenths − 3 sevenths.",
+  "ce041868d8": "Prerequisite first: 5 − 3 = 2. Then say it in sevenths.",
+  "39dbd41e03": "Prerequisite first: 9 − 3 = 6. Then 9 tenths − 3 tenths.",
+  "1c053ff596": "Prerequisite first: 8 − 5 = 3. Then say it in ninths.",
+  "8cb0c41401": "Prerequisite first: 5 − 2 = 3. Then 5 sixths − 2 sixths.",
+  "4e8d78bf9a": "Prerequisite first: 7 − 2 = 5. Then say it in elevenths.",
+  "3e8e8fc7ab": "Choice of 2: 9 or 1. Check each: 9 − 4 and 1 − 4.",
+  "586e799490": "Prerequisite first: 3 − 1 = 2. Then say it in fifths.",
+  "715bb377ae": "Prerequisite first: 4 − 3 = 1. Then say it in fifths.",
+  "ad3e29357a": "Give the first step: the right side, 5 ninths, is written. Student finds 8 − ? = 5.",
+  "1631c7bbf1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e69779cf9b": "Prerequisite first: 6 − 1 = 5. Then say it in eighths.",
+  "66448efff4": "Prerequisite first: 6 − 2 = 4. Then 6 sevenths − 2 sevenths.",
+  "b791eae204": "Prerequisite first: 8 − 3 = 5. Then say it in elevenths.",
+  "ad6e8b7187": "Prerequisite first: 7 − 4 = 3. Then say it in eighths.",
+  "ba053f8ba2": "Prerequisite first: say 8 eighths make 1 whole. Then 8 eighths − 3 eighths.",
+  "5939ae1f62": "Prerequisite first: say 5 fifths make 1 whole. Then 5 fifths − 1 fifth."
+ }
+}

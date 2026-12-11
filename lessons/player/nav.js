@@ -849,6 +849,9 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   }
   $('navToc').onclick = e => { e.stopPropagation(); toggle('toc'); };
   $('navPrint').onclick = e => { e.stopPropagation(); toggle('print'); };
+  window.AwsajNav.closeAll = closeAll;
+  // Resources (M20, Tim 11 Dec): a button next to Print with this lesson's paperclip items (resbtn.js)
+  if (!window.AwsajRes) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'resbtn.js'; document.body.appendChild(sc); }
   const outside = e => { if (!tocBox.contains(e.target) && !printBox.contains(e.target) && !e.target.closest('#navbar')) closeAll(); };
   document.addEventListener('pointerdown', outside, true);
   window.addEventListener('keydown', e => {

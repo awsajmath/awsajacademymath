@@ -132,30 +132,21 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much did the plant grow?",
    "look_for": {
-    "right": "27",
+    "right": "30",
     "mistake": "Writing 9, the height at week 4."
    }
   },
   {
+   "n": 16,
    "say": "Read the heights at week 1 and week 4 on the graph.",
    "ask": "How much did the plant grow?",
    "look_for": {
     "right": "9 − 4 = 5 cm",
     "mistake": "Writes 9, the height at week 4."
-   },
-   "n": 16
-  },
-  {
-   "n": 17,
-   "say": "Look at how the line moves in each minute.",
-   "ask": "When does the tank stop losing water?",
-   "look_for": {
-    "right": "b) from 2 to 3 minutes",
-    "mistake": "Chooses a): thinks the line going down means the water stops."
    }
   },
   {
-   "n": 18,
+   "n": 17,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much did the plant grow?",
    "look_for": {
@@ -164,16 +155,16 @@
    }
   },
   {
-   "n": 19,
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much did the plant grow?",
    "look_for": {
-    "right": "1: 4 · 2: 14 · 3: 27 · 4: 9 − 4 = 5 · 5: b) from 2 to 3 minutes · 6: Points at 20, 24, 30, 32, 28 joined in order. x axis: Time. y axis: Temperature (°C).",
+    "right": "1: 4 · 2: 14 · 3: 30 · 4: 9 − 4 = 5 · 5: Points at 20, 24, 30, 32, 28 joined in order",
     "mistake": "Writing 9, the height at week 4."
    }
   },
   {
-   "n": 20,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "How far has the bike gone after 5 hours?",
    "look_for": {
@@ -182,12 +173,21 @@
    }
   },
   {
+   "n": 20,
+   "say": "Look at how the line moves in each minute.",
+   "ask": "When does the tank stop losing water?",
+   "look_for": {
+    "right": "b) from 2 to 3 minutes",
+    "mistake": "Chooses a): thinks the line going down means the water stops."
+   }
+  },
+  {
    "n": 21,
-   "say": "Follow the London line.",
-   "ask": "When is London 11°C?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "b) April",
-    "mistake": "Reading the Doha line."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Read both lines for March and subtract.",
    "ask": "How much colder is London?",
    "look_for": {
-    "right": "22 − 8 = 14",
+    "right": "25 − 10 = 15",
     "mistake": "Adding: 30."
    }
   }

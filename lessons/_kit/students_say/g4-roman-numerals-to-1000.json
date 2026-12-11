@@ -1,0 +1,29 @@
+{
+ "slug": "g4-roman-numerals-to-1000",
+ "scripts": {
+  "dfd3ce0f28": "7 × 8 is 5 eights / and *2 more* eights. | 40 + 16 = [56]. / 7 × 8 = [56].",
+  "8f088cb73c": "1 foot is / *12 inches*. | 2 × 12 = [24]. / 2 feet = [24] inches.",
+  "23afedbb42": "A *right angle* / is a square corner. | A right angle is [90°]. / I circle [b].",
+  "a678d11f2e": "I *exchange* 1 hundred / for 10 tens, / then 1 ten for 10 ones. | 15 − 7 = 8. / 605 − 287 = [318].",
+  "16fa1f015b": "X is 10. V is 5. / Smaller *after* larger: add. | 10 + 5 = [15]. / XV is [15].",
+  "aaf6562ebb": "The digit's *place* / gives its value. | 346 = [300] + [40] + 6.",
+  "2a1d7be8d1": "I is *before* X, / so I subtract. | 10 − 1 = [9]. / IX is [9].",
+  "1349d99188": "Each *symbol* has a value. / The order says / add or subtract. | C is before D, / so I subtract. / CD is [400].",
+  "d0aa454155": "Smaller *after* larger: add. / Smaller *before* larger: subtract. | DC: 500 + 100 = [600]. / CD: 500 − 100 = [400].",
+  "aefcb44620": "I *partition* first, / then write each part. / 974 = 900 + 70 + 4. | 900 = [CM]. / 70 = [LXX]. 4 = [IV]. / 974 = [CMLXXIV].",
+  "1e9c196977": "Smaller *after* larger: add. / Smaller *before* larger: subtract. | 100 + 100 + 50: / CCL = [250]. / XC: 100 − 10 = [90].",
+  "b587cc82a1": "I *partition* first, / then write each part. / 238 = 200 + 30 + 8. | 200 = [CC]. 30 = [XXX]. / 8 = [VIII]. / 238 = [CCXXXVIII].",
+  "914e58f21a": "I *partition* first, / then write each part. / 99 = 90 + 9. | 90 = [XC]. 9 = [IX]. / 99 = [XCIX]. / IC is [False].",
+  "d46bc15e4b": "I *partition* first, / then write each part. / 456 = 400 + 50 + 6. | 400 = [CD]. 50 = [L]. / 6 = [VI]. / 456 = [CDLVI].",
+  "f9fa9161bb": "Smaller *after* larger: add. / Smaller *before* larger: subtract. | XL = [40]. / LX = [60].",
+  "38ece3cacc": "C is *100*. / D is *500*. | 300 = [CCC]. / 500 = [D].",
+  "309c30064c": "Smaller *after* larger: add. / Smaller *before* larger: subtract. | DCC = [700]. / CM = [900].",
+  "9555c75b7b": "I *partition* first, / then write each part. / 400 + 40 + 4. | CD, XL, IV. / 444 = [CDXLIV]. / I circle [b].",
+  "25eb87b166": "Smaller *after* larger: add. / Smaller *before* larger: subtract. | CDL = 450: [True]. / LXX = 70: [True]. / MC = 1,100, so [False].",
+  "eccfe903cf": "I read each numeral, / then *subtract*. | CDLXV = [465]. CL = [150]. / 465 − 150 = [315] pages.",
+  "07e69dd780": "I *partition* first, / then write each part. / 683 = 600 + 80 + 3. | DC, LXXX, III. / 683 = [DCLXXXIII].",
+  "79dba19360": "Smaller *after* larger: add. / Smaller *before* larger: subtract. | DCX = [610]. / CDX = [410].",
+  "c9dc29aeaa": "Smaller *after* larger: add. / Smaller *before* larger: subtract. | CCXL = [240]. / CCLX = [260]. / 240 is [less] than 260.",
+  "73526482f6": "We never write / a symbol *4 times*. / X before L: subtract. | 50 − [10] = 40. / XL = [40]."
+ }
+}

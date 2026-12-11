@@ -1,0 +1,30 @@
+{
+ "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+ "lines": {
+  "a9bf839a14": "Give the fact: 5 × 9 = 45 is written. Student adds 1 more 9.",
+  "53f762d7f9": "Fewer: count part A only (2 by 2 by 2 = 8). Then part B.",
+  "8dcc69809c": "Give the first step: 60 + 70 = 130 is written. Student does 180 − 130.",
+  "16fb4c3159": "Smaller: 1 fifth of 30 first (30 ÷ 5 = 6). Then 2 fifths.",
+  "f24eba5d2b": "Point: student touches each square corner mark and counts aloud: 1, 2, 3, 4.",
+  "a575a4525e": "Fewer: look at B only. Count the pairs of arrows, then check A.",
+  "3da77d019b": "Point: student touches each side with a tick and counts aloud: 1, 2, 3, 4.",
+  "c6ff43cde7": "Prerequisite first: name 1 property for each shape (4 sides, parallel sides, right angles, equal sides). Then read the tree.",
+  "1883c04662": "Partly done: quadrilateral and square are ticked. Student checks the 3 middle names one by one.",
+  "1dfa00a5f0": "Choice of 2: show the cards rectangle and rhombus. Student places 1, then the other.",
+  "f2b9e162d4": "Partly done: quadrilateral is ticked. Student checks parallelogram, rhombus and square.",
+  "f517db1733": "Prerequisite first: say what makes a rectangle (4 right angles). Then point to the 4 corners of a square.",
+  "9efa885dd1": "Choice of 2: show a long rectangle and a square. Ask, are all 4 sides equal?",
+  "135ea3b6f8": "Choice of 2: show only 4 right angles and 2 pairs of parallel sides. Check the parallelogram's arrows.",
+  "bdfc9d8df3": "Fewer: check 3 names only: quadrilateral, rectangle, rhombus. Ask, does it have right angles?",
+  "e8f8b1b53b": "Prerequisite first: say what makes a parallelogram (2 pairs of parallel sides). Then point to the rhombus arrows.",
+  "fe0ecc02c2": "Act it out: turn a paper rectangle and count the square corners again.",
+  "5534ba384c": "Choice of 2: show a slanted parallelogram and a rectangle. Ask, does each have 4 right angles?",
+  "8bb07d6058": "Say it first: student says, a rectangle has 4 right angles. Then points to the square's corners.",
+  "c7e3a8514f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4588cc4118": "Fewer: check A, B and C only. Find 2 pairs of parallel sides.",
+  "d07c122ac2": "Choice of 2: show only the 2 cards. Ask, what makes a rhombus?",
+  "490c8a0499": "Partly done: quadrilateral is ticked. Student checks parallelogram, rectangle and rhombus.",
+  "0b9a0c0588": "Choice of 2: show only rhombus and square. Ask, does it have right angles?",
+  "58338c514f": "Prerequisite first: say what makes a rhombus (4 equal sides). Then point to the square's sides."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g4-order-and-compare-decimals-same-number-of-decimal-places",
+ "lines": {
+  "9d7daab141": "Give the fact: 7 × 9 = 63 is written. Student says 63 ÷ 7.",
+  "cab72b5e4d": "Pattern first: 9 tenths is 0.9, 9 hundredths is 0.09. Then 9 thousandths.",
+  "6c25a17071": "Smaller: 1 third of 6 first. Then 1 third of 18.",
+  "bca65806f9": "Give the split: 40 × 3 = 120 is written. Student does 6 × 3 and adds.",
+  "73a2b88f24": "Prerequisite first: compare the tens only, 2 and 4. Then write the sign.",
+  "a9bf6d5598": "Point: student points to the first digit after the point in 8.63.",
+  "d8a4084986": "Fewer: order 25 and 52 first. Then place 205.",
+  "7fba563141": "Act it out: put 0.712 and 0.199 in a chart. Student points to the tenths and says which is more.",
+  "68aa92501b": "Smaller: 0.7 and 0.1 first. Then 0.712 and 0.199.",
+  "681b5d3522": "Smaller: 814 and 816 first. Then 0.814 and 0.816.",
+  "e72aa918a9": "Give the first step: the tenths are shaded as the same. Student compares the hundredths.",
+  "97604c893e": "Fewer: order 0.538, 0.853 and 0.385 only. Then place 0.358.",
+  "712ba6303e": "Smaller: 0.2 and 0.3 first. Then 0.299 and 0.312.",
+  "ec6dfdc325": "Fewer: order A, B and C only. Then place D.",
+  "b73b7b3605": "Fewer: do 0.932 and 0.798 only. Compare the tenths.",
+  "42f8ed2aa8": "Fewer: do 0.026 and 0.206 only. Then 1.208 and 1.198.",
+  "c64e10841a": "Give the first step: 1.236, 1.237, 1.238 are said aloud. Student picks one less than 1.241.",
+  "8a83c6c024": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "550b2b2409": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "bb29268527": "Smaller: 0.45 and 0.40 first. Then 0.458 and 0.406.",
+  "19d188b7a4": "Fewer: do 0.4 and 0.40 only. Then 0.63 and 0.70.",
+  "8575087747": "Fewer: order 2.002, 2.214 and 2.212 only. Then place 1.985.",
+  "be14af0d44": "Choice of 2: 0.719 or 0.917 only. Compare the tenths.",
+  "1fdb77f05f": "Smaller: 0.56 and 0.55 first. Then 0.565 and 0.556."
+ }
+}

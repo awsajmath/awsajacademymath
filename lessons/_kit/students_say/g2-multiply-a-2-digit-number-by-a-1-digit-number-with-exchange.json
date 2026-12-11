@@ -1,0 +1,29 @@
+{
+ "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange",
+ "scripts": {
+  "1ce9fee77e": "45 needs 5 / to *make 50*. / 8 is 5 and 3. | 45 + 5 = 50. / 50 + 3 = [53].",
+  "1b6511e0b2": "The *0 holds* / the tens place. | 4 hundreds, 0 tens, 6 ones / is [406].",
+  "9eaa1c1c8c": "I start with / the *greatest* coin, / then count on. | 50, 75, 80. / There are [80] dirhams.",
+  "52b6dbf1b8": "The long hand on 6 / is *half past*. | It is [half past 2].",
+  "89d457e7a5": "*Multiply* is equal groups. / 4 groups of 3. | 3, 6, 9, 12. / 4 × 3 = [12].",
+  "1e68f15076": "30 is *3 tens*. | 4 × 3 tens / = [12] tens. / 4 × 30 = [120].",
+  "ca066e3fae": "I multiply the *ones* / and the *tens*, / then add. | 3 × 2 = [6]. / 20 × 2 = [40]. / 23 × 2 = [46].",
+  "33e75e4b46": "I *partition* 26 / into 20 and 6. / I *exchange* 10 ones for 1 ten. | 6 × 3 = [18]. / 20 × 3 = [60]. / 60 + 18 = [78].",
+  "b118a922bf": "24 is 20 and 4. / I multiply *each part* by 4. | 4 × 4 = [16]. / 20 × 4 = [80]. / 80 + 16 = [96] rolls.",
+  "ee1bba9af8": "18 ones: / I *exchange* 10 ones / for 1 ten. | 6 × 3 = [18]. / 20 × 3 = [60]. / 60 + 18 = [78].",
+  "c6978710ed": "20 ones / *exchange* for 2 tens. | 4 × 5 = [20]. / 4 × 10 = [40]. / 40 + 20 = [60].",
+  "043d75bb23": "One row is *one group*. / 5 rows of 32. | 5 × 30 = [150]. / 5 × 2 = [10]. / 32 × 5 = [160].",
+  "0befdd1bf9": "14 is 10 and 4. / I multiply *each part*, / then add. | 10 × 4 = [40]. / 4 × 4 = [16]. / 14 × 4 = [56].",
+  "7bf6284421": "I *add* the parts, / not side by side. / 15 ones is 1 ten, 5 ones. | 25 × 3 = [75], not 615. / I circle [No].",
+  "87ee51e3bc": "5 jars of 23 / is *5 groups* of 23. | 5 × 3 = [15]. / 5 × 20 = [100]. / 100 + 15 = [115] marbles.",
+  "def8718344": "I *partition* 17 / into 10 and 7. | 7 × 3 = [21]. / 10 × 3 = [30]. / 30 + 21 = [51].",
+  "8e2bb1e6d3": "2 ones × *what* / = 8 ones? | 2 × [4] = 8. / 20 × [4] = 80. / So 22 × [4] = 88.",
+  "139f6e1931": "I multiply *both parts*, / then add. | 7 × 3 = [21]. / 20 × 3 = [60]. / 27 × 3 = [81].",
+  "76c5e028ab": "I *exchange* in the ones / and in the tens. | 5 × 3 = [15]. / 40 × 3 = [120]. / 45 × 3 = [135].",
+  "8ddcf3a945": "12 ones: I *exchange* / 10 ones for 1 ten. | 3 × 4 = [12]. / 3 × 20 = [60]. / 60 + 12 = [72].",
+  "bfcca6d892": "12 tens make / *1 hundred* and 2 tens. | 4 × 5 = [20]. / 4 × 30 = [120]. / 120 + 20 = [140].",
+  "43ef1195a3": "I *exchange* in the ones / and in the tens. | 4 × 4 = [16]. / 30 × 4 = [120]. / 120 + 16 = [136].",
+  "fb640be292": "I *partition* 25 / into 20 and 5. | 5 × 5 = [25]. / 20 × 5 = [100]. / 100 + 25 = [125].",
+  "2c6d849cec": "I *partition*, / multiply, then add. | For example, / 12 × 5 = [60]."
+ }
+}

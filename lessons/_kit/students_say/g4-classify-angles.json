@@ -1,0 +1,28 @@
+{
+ "slug": "g4-classify-angles",
+ "scripts": {
+  "a27aa98bca": "4 × 25 is / 4 *equal groups* of 25. | 25, 50, 75, 100. / 4 × 25 = [100].",
+  "d2cc487892": "682 is between / 600 and 700. / It is *closer* to 700. | 682 rounds / to [700].",
+  "63a909b6b9": "3 tenths is 3 / of *10 equal parts*. | 3 tenths / is [0.3].",
+  "da7e55c5fc": "I *exchange* 1 ten / for 10 ones. | 16 − 9 = [7]. / 14 − 8 = [6]. / 756 − 389 = [367].",
+  "8342a503f4": "A *right angle* / is a quarter turn. | 360° ÷ 4 = [90°].",
+  "3cb43988f4": "2 right angles / make a *straight line*. | 90° + 90° = [180°].",
+  "d866ee1d58": "It fits inside / the *right angle*. | It is [less than] / a right angle.",
+  "95f2d1304c": "*Acute* is less than 90°. / *Obtuse* is between 90° and 180°. / *Reflex* is more than 180°. | Obtuse is greater than 90° / and [less than 180°].",
+  "676e2f33b4": "*Acute* is / less than 90°. | It is less than 90°, / so it is [acute].",
+  "c9487b8c65": "*Obtuse* is / between 90° and 180°. | It is more than 90° / and less than 180°. / It is [obtuse].",
+  "28fdb40646": "*Reflex* is / more than 180°. | It goes past / a straight line. / It is [reflex].",
+  "fbdbb6954c": "Line length does not / change the *angle*. | Both angles are [130°]. / Both are [obtuse]. / It is [false].",
+  "c385f232db": "I compare with *90°*, / then with *180°*. | A is [obtuse]. B is [right]. / C is [acute]. D is [reflex].",
+  "0ff0c3d4ff": "I compare with *90°*, / then with *180°*. | Acute: [12°] and [89°]. / Obtuse: [91°]. / Reflex: [199°].",
+  "0b7be76d2e": "*Acute* is / less than 90°. | I circle [A] / and [C].",
+  "d8aecebf99": "*Obtuse* is / between 90° and 180°. | [B] is obtuse.",
+  "6854572d87": "I compare with *90°*, / then with *180°*. | 45° is [acute]. / 120° is [obtuse]. / 300° is [reflex].",
+  "ded5a1c799": "A *right angle* / helps me draw. / Acute is less, obtuse is more. | For example [45°] acute, / [90°] right, / [135°] obtuse.",
+  "f9bb72cb60": "A triangle has / at least 2 *acute* angles. / A hexagon has obtuse angles. | 1. For example [a triangle]. / 2. For example [a hexagon].",
+  "b7a9012022": "*Obtuse* is / between 90° and 180°. | I circle [B], [D], / [F] and [H].",
+  "53fa4e1b4d": "I compare each corner / with a *right angle*. | A is [right]. B is [obtuse]. / C is [acute]. D is [right].",
+  "c2f77a0a2a": "*Obtuse* is / between 90° and 180°. | 85° is acute. 190° is reflex. / I circle [105°].",
+  "e2cb39de73": "3° less is 90°, / so it is *3° more* than 90°. | 90° + 3° = [93°]. / It is [obtuse]."
+ }
+}

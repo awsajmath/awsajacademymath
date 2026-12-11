@@ -1,0 +1,29 @@
+{
+ "slug": "k-find-a-quarter-of-an-object-or-a-shape",
+ "scripts": {
+  "af048d0e50": "4 and 4 is a *double*. | 4 + 4 = [8].",
+  "68aa9571be": "I line up the *starts*. / I look at the ends. | The [top] line / is longer.",
+  "a2894a0121": "15 comes *after* 12 / when we count. | [15] is greater / than 12.",
+  "abb69e8b8f": "Counting back is / *1 less* each time. | 18, 17, 16, / [15].",
+  "365bc69df3": "I touch each part *once*. | There are [4] / equal parts.",
+  "25248a50c8": "*Equal parts* are / the same size. | The middle part / is bigger. / I circle [No].",
+  "9bc1348dc3": "1 of 4 equal parts / is *1 fourth*. | 4 equal parts, / 1 colored. / I circle [Yes].",
+  "bbedd52fe2": "*1 fourth* is 1 / of 4 equal parts. | To show 1 fourth, / I color [1] / of the 4 equal parts.",
+  "7b78f3154c": "2 lines through the *middle* / make 4 equal parts. | 1 line [up and down], / 1 line [across].",
+  "6870a38b09": "The 4 strips are *equal*. / 1 strip is 1 fourth. | I color [1] / of the 4 strips.",
+  "50125c8312": "A pizza is a circle. / 2 lines through the *middle* / make fourths. | I see [4] / equal parts.",
+  "9dfe8da54f": "The 4 triangles are *equal*. / 1 triangle is 1 fourth. | I color [1] / of the 4 triangles.",
+  "4c246c0832": "*1 fourth* is only / 1 of the 4 parts. | Tiny colored [the whole]. / It is [false].",
+  "8464d466de": "The parts are *not equal*, / so it is not a fourth. | I circle [No]. / The parts are [not equal].",
+  "71cba3f4c8": "1 of 4 equal parts / is *1 fourth*. | I color [1] / of the 4 parts.",
+  "f053d314f7": "1 small square / is *1 fourth* / of the big square. | I color [1] / of the 4 parts.",
+  "ef3e92471a": "2 lines through the *middle* / make 4 equal parts. | I see [4] / equal parts.",
+  "dcf66c0f87": "*1 fourth* is 1 / of 4 equal parts. | A is not equal. / C shows a half. / I circle [B].",
+  "2b9af7e677": "4 *equal* strips / make fourths. | [3] lines make / [4] equal strips.",
+  "3607a6cdf8": "The middle triangle / is upside down, / but the *same size*. | I color [1] / of the 4 triangles.",
+  "4d4cdf44cd": "*1 fourth* is 1 / of 4 equal parts. | I make [4] equal parts. / I color [1].",
+  "cba7db3600": "1 of 4 equal parts / is *1 fourth*. | 4 equal parts, / 1 colored. / I circle [Yes].",
+  "1895209eab": "A fourth can *look different*. / It is still 1 / of 4 equal parts. | [4 squares] / or [4 triangles]. / I color [1] in each.",
+  "18f9822222": "4 parts, / but *not equal*, / is not a fourth. | Max is [false]. / The parts are [not equal]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-number-line-to-10000",
+ "scripts": {
+  "516b259f35": "7 × 6 is 5 × 6 / and *2 more 6s*. | 5 × 6 = 30. / 30 + 12 = [42]. / 7 × 6 = [42].",
+  "4b045eb1b4": "Same *equal parts*: / more parts is greater. | 5 eighths is [greater] / than 3 eighths. / I circle [5 eighths].",
+  "99f6fdd022": "460 is between / 400 and 500. / It is *closer* to 500. | 6 tens is past halfway. / 460 rounds to [500].",
+  "e3f93c2d5c": "I count the *riyals* first, / then the dirhams. | 50 + 25 = [75] dirhams. / It is [QR 1 and 75 dh].",
+  "e76a001beb": "The *midpoint* is halfway. / Half of 1,000 is 500. | Halfway between 0 and 1,000 / is [500].",
+  "a44989a41d": "*Divide* is sharing equally. / 1,000 is 10 hundreds. | 10 ÷ 5 = 2. / 1,000 ÷ 5 = [200].",
+  "1c6af2d582": "An *interval* is the gap / between two marks. / I count gaps, not marks. | There are [5] intervals.",
+  "c744d4f9fa": "An *interval* is the gap / between two marks. / Difference ÷ intervals. | That gives what each interval / is [worth].",
+  "742128e1a3": "The *difference* is 10,000. / There are 10 intervals. | 10,000 ÷ 10 = [1,000]. / [1,000], [2,000] ... [9,000].",
+  "b3587102f0": "Each *interval* is worth 1,000. / The arrow is halfway. | Halfway between / 6,000 and 7,000 / is [6,500].",
+  "7f23ecc021": "The *difference* is 1,000. / There are 5 intervals. | 1,000 ÷ 5 = [200] each. / [3,200], [3,400], / [3,600], [3,800].",
+  "0a1b04d0b4": "Each *interval* is worth 200. / The midpoint is halfway. | 8,600 is on a mark. / 8,100 is halfway to 8,200. / The arrows are [8,100] and [8,600].",
+  "056dcdffa3": "I count *intervals*, / not marks. / There are 5 intervals. | 500 ÷ 5 = [100] each. / Kim is [not] right. / [5,100], [5,200], [5,300], [5,400].",
+  "85707a3fce": "Each *interval* is worth 1,000. / I jump from 0. | 3,000 is [3] jumps. / 7,000 is [7] jumps.",
+  "978d48248e": "The *midpoint* is halfway. / The difference is 1,000. | 1,000 ÷ 2 = [500]. / 3,000 + 500 = [3,500].",
+  "6c122e87de": "The *difference* is 10,000. / There are 10 intervals. | 10,000 ÷ 10 = [1,000] each. / The arrows are [2,000] / and [8,000].",
+  "461e4d8af7": "The *difference* is 5,000. / There are 10 intervals. | 5,000 ÷ 10 = [500] each. / The arrows are [1,500] / and [3,500].",
+  "c3c11ac674": "I count *intervals*, / not marks. / There are 20 intervals. | 10,000 ÷ 20 = [500]. / It goes up in [500s]. / Annie is [not] correct.",
+  "59e6a3340f": "The *difference* is 5,000. / There are 5 intervals. | 5,000 ÷ 5 = [1,000] each. / The arrow is on [3,000].",
+  "5a1772f8e2": "The *midpoint* is halfway. / The difference is 1,000. | 1,000 ÷ 2 = [500]. / 2,000 + 500 = [2,500].",
+  "abd227343c": "The *difference* is 1,000. / There are 10 intervals. | 1,000 ÷ 10 = [100] each. / The arrow is on [1,600].",
+  "febcc2e3d7": "The *difference* is 5,000. / There are 5 intervals. | 5,000 ÷ 5 = [1,000] each. / [6,000], [7,000], / [8,000], [9,000].",
+  "ee753c1d35": "The *difference* is 100. / There are 10 intervals. | 100 ÷ 10 = [10] each. / The arrow is on [7,140].",
+  "66850e383e": "2,000 to 2,200: / each *interval* is worth 200. | 2,200, [2,400], / [2,600], [2,800], 3,000.",
+  "5ca12ee7ac": "*Equal* steps / on each side of 2,400. / I choose a jump of 100. | 2,400 − 100 = [2,300]. / 2,400 + 100 = [2,500]."
+ }
+}

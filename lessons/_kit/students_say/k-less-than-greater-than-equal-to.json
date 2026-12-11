@@ -1,0 +1,31 @@
+{
+ "slug": "k-less-than-greater-than-equal-to",
+ "scripts": {
+  "47dab0fb85": "The *last* number / I say is how many. | There are [7].",
+  "c78447551d": "A *square* has 4 sides, / all the same. | The square is / [in the middle].",
+  "9ef49d28db": "Counting in *5s* / adds 5 each time. | 5, 10, 15, [20].",
+  "e2cd30074a": "Counting back is / *1 less* each time. | 6, 5, 4, [3].",
+  "c1cfc95c4d": "The *taller* tower / has more. | I circle / [the 1st tower].",
+  "b6a747949a": "*1 more* is / the next number. | 5 and 1 more / is [6].",
+  "be77f65dcc": "4 comes *before* 7 / when we count. | [4] is less / than 7.",
+  "298c1368ea": "3 is taller, / so 3 is greater. / The sign *opens* to 3. | 2 is [less than] 3. / 2 [<] 3.",
+  "d1a236576d": "The *taller* tower / has more. | 2 is [less than] 3.",
+  "4a8a9922c5": "Same height / is *equal to*. | 4 is [equal to] 4.",
+  "7d5a5c5d39": "The *taller* tower / has more. | 1 is [less than] 3.",
+  "b32cfcf453": "4 is taller, / so 4 is *more*. | 4 is [greater than] 2.",
+  "f040d06af5": "9 has more, / so 7 is *less*. | 7 is [less than] 9.",
+  "0a9a275ddd": "The *taller* tower / has more. | 4 is [greater than] 3.",
+  "b288c8881a": "I check / *each card*. | 6 is [greater than] 1. / I circle [6 > 1].",
+  "9c27758987": "The *greater* number / has more. | 5 is [greater than] 3.",
+  "c4bd4a825e": "*Equal to* means / the same amount. | 6 is [equal to] 6.",
+  "2453c4d6a3": "The sign *opens* / to the greater number. | 4 is [equal to] 4. / 3 is [less than] 7.",
+  "0d8c2ed8e2": "4 is taller, / so 2 is *less*. | 2 is [less than] 4.",
+  "c60f000852": "4 is taller, / so 1 is *less*. | 1 is [less than] 4.",
+  "77b41f55be": "Five is 5. / *Equal* means / the same amount. | Five is [equal to] 5. / 8 is [greater than] 2.",
+  "7a2cccac7e": "Numbers *before* / are less. | 0 is [less than] 3. / 9 is [less than] 10.",
+  "2120ad7786": "7 is taller than 4, / so 7 is *greater*. | 7 is greater than 4. / It is [true].",
+  "203a5dcfd8": "Numbers *after* 6 / are greater. | [7] and [9] / are greater than 6.",
+  "72b6971af3": "Same height / is *equal to*. | 2 is [equal to] 2.",
+  "1182174068": "*Greater than* / is this sign: >. | 5 is greater than 2. / 5 [>] 2."
+ }
+}

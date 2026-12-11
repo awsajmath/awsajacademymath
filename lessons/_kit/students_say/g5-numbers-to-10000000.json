@@ -1,0 +1,32 @@
+{
+ "slug": "g5-numbers-to-10000000",
+ "scripts": {
+  "67476d2925": "I multiply *each place* by 3. / I exchange 10 for 1. | 245 × 3 = [735].",
+  "96a7cee439": "*Area* counts the squares inside. / Area = length × width. | 8 × 5 = [40]. / The area is [40] square meters.",
+  "69fb3459d6": "*Equal* fractions / cover the same amount. | [2 fourths] is equal / to 1 half.",
+  "29cc405d37": "100 dirhams make *QR 1*. / I add QR, then dirhams. | 4 + 2 = QR 6. / 75 + 50 = 125 dirhams. / The total is QR [7.25].",
+  "90b278e3dc": "The digit's place / gives its *value*. / The 4 is in the hundred thousands. | The 4 is worth [400,000].",
+  "458f5a2cba": "Each place is / *10 times* the place / to its right. | 10 hundred thousands / make 1 million. / The place is [millions].",
+  "9e6c25c596": "An empty place / still needs a *0*. | 3 hundred thousands, / 0 ten thousands. / The first 0 holds the [ten thousands].",
+  "1666edbad3": "10 hundred thousands / make *1 million*. / An empty place gets a 0. | The 0 in 2,080,201 / holds the [hundred thousands] place.",
+  "83ab4fb234": "I read millions, / then the *thousands group*, / then the ones group. | 2 millions, 080 thousands, / 201 ones. / The number is [2,080,201].",
+  "43f6ccce18": "I put a *comma* / after every 3 digits / from the right. | 842 is the ones group. / 367 is the thousands group. / The number is [367,842].",
+  "89eb8ab796": "I read millions, / then the *thousands group*, / then the ones group. | 4 millions, 317 thousands, / 052 ones. / The number is [4,317,052].",
+  "90cc92ab7c": "The digit's place / gives its *value*. / The 4 is in the hundred thousands. | The 4 is worth [400,000].",
+  "9204d91566": "I *partition*: / each digit times its place. / The 2 is in the hundred thousands. | The missing part is [200,000].",
+  "19bae9cb57": "I put a *comma* / after every 3 digits / from the right. | 053, then 104, then 4. / The number is [4,104,053].",
+  "3639a2211c": "1 million is / *10 hundred thousands*. / 5 million is 50. | 50 + 2 = [52] hundred thousands. / It is [true].",
+  "806eaf4acd": "I read millions, / then the *thousands group*, / then the ones group. | 3 millions, 125 thousands, / 406 ones. / The number is [3,125,406].",
+  "7246ece120": "I read millions, / then the *thousands group*, / then the ones group. | An empty place gets a 0. / The number is [5,203,617].",
+  "f219151153": "I read millions, / then the *thousands group*, / then the ones group. | An empty place gets a 0. / The number is [8,046,390].",
+  "88226f6be7": "I read millions, / then the *thousands group*, / then the ones group. | 3 millions, 020 thousands, / 503 ones. / The number is [3,020,503].",
+  "15565708f3": "The digit's place / gives its *value*. / The 4 is in the ten thousands. | The 4 is worth [40,000].",
+  "a509802a9d": "The digit's place / gives its *value*. / The 6 is in the millions. | The 6 is worth [6,000,000]. / I circle [d].",
+  "0d57b65928": "I put a *comma* / after every 3 digits / from the right. | 325, then 360, then 1. / The number is [1,360,325].",
+  "429c8f4c28": "One digit / in *each place*. / I start with the millions. | Millions: [1]. / Thousands: [2], [0], [4]. / Ones: [5], [1], [4].",
+  "623e0fde3c": "30,000 means a 3 / in the *ten thousands*. / That is 5th from the right. | [2,437,105], [5,031,284] / and [8,130,562].",
+  "fd0ebd8fe8": "I *partition*: / each digit times its place. | 6,040,300 = [6,000,000] / + 40,000 + [300].",
+  "589a62c2d2": "I *partition*: / each digit times its place. / A 0 makes no part. | [7,000,000] + [300,000] / + [5,000] + [60] + [2].",
+  "8e75148cc4": "An empty place / still needs a *0*. / The 0s hold the places. | Without the 0s, / the 2 is in the [wrong place]."
+ }
+}

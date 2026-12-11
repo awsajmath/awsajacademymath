@@ -4,7 +4,7 @@
 //   past the slide or its box, every Steps / Regenerate button inside its own problem box;
 // - the picture rule on named slides: the picture fills the height beside the words or the full width under them;
 // - warm-up: a picture problem that needs the width takes the full row (and is bigger for it);
-// - PK4 to G2 guide: the Concrete/visual card shows only its Concrete and Visual lines; "Full card" shows the rest.
+// - PK4 to G2 guide: the Concrete/visual section shows only its Concrete and Visual lines; the rest is in More help.
 //   node lessons/_kit/handoff/team/tests/slide_fit3_test.js PORT
 // Serve the repo root first: python3 -m http.server PORT
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
@@ -73,19 +73,19 @@ async function measure(p, i) {
     ok(!m.hits.some(x => x.check !== 'picture'), `warm-up full rows: nothing overlaps (${JSON.stringify(m.hits.filter(x => x.check !== 'picture')).slice(0, 200)})`);
     await ctx.close();
   }
-  // PK4 to G2: the Concrete/visual card shows its Concrete and Visual lines only; Full card shows the tools and Teacher words
+  // PK4 to G2: the Concrete/visual section shows its Concrete and Visual lines only; the tools and Teacher words are in More help
+  // (M5: the Guide panel has sections with "Always show" switches; Concrete/visual is on, in the Guide part, for PK4 to G2;
+  // the old card and its "Full card" button are gone)
   for (const slug of ['pk-compare-amounts', 'g2-flexible-partitioning-of-numbers-to-1000']) {
     const { ctx, p } = await open(b, slug, 1366, 768);
-    await p.evaluate(() => window.AwsajPlayer.show(1)); await wait(900);
-    const st = () => p.evaluate(() => { const d = document.querySelector('#guide details.gsupport.g3cv'); if (!d) return null;
-      const vis = e => !!(e.offsetWidth || e.offsetHeight);
-      const h5 = [...d.querySelectorAll(':scope > h5')].filter(vis).map(e => e.textContent.trim());
-      return { h5, tools: [...d.querySelectorAll('.gtools, .gstool')].filter(vis).length, btn: !!d.querySelector('.g3cvfb') }; });
-    const a = await st();
-    ok(a && a.h5.every(t => /^(Concrete|Visual)/i.test(t)) && a.h5.length >= 1 && a.tools === 0 && a.btn, `${slug}: the card shows only Concrete and Visual (${JSON.stringify(a)})`);
-    await p.click('#guide .g3cvfb'); await wait(300);
-    const c = await st();
-    ok(c && c.h5.length > a.h5.length || (c && c.tools > 0), `${slug}: Full card shows the rest (${JSON.stringify(c)})`);
+    await p.evaluate(() => { if (window.AwsajPlayer.guide) window.AwsajPlayer.guide(true); window.AwsajPlayer.show(1); }); await wait(900);
+    const a = await p.evaluate(() => { const vis = e => !!(e.offsetWidth || e.offsetHeight);
+      const d = document.querySelector('#guide .g3up .g3sec-cv'); if (!d || !vis(d)) return null;
+      const h5 = [...d.querySelectorAll('h5')].filter(vis).map(e => e.textContent.trim());
+      const mh = document.querySelector('#guide .g3mh'), inMh = k => !!(mh && [...mh.querySelectorAll('.g3sec-' + k)].some(vis));
+      return { h5, tools: [...d.querySelectorAll('.gtools, .gstool, .gtb')].filter(vis).length, say: /teacher words/i.test(d.innerText), mhTools: inMh('tools'), mhSay: inMh('say') }; });
+    ok(a && a.h5.length >= 1 && a.h5.every(t => /^(Concrete|Visual)/i.test(t)) && a.tools === 0 && !a.say, `${slug}: the Concrete/visual section in the Guide shows only Concrete and Visual (${JSON.stringify(a)})`);
+    ok(a && a.mhTools && a.mhSay, `${slug}: the rest (Tools, Teacher words) is in More help (${JSON.stringify(a)})`);
     await ctx.close();
   }
   await b.close();

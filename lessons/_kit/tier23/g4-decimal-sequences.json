@@ -1,0 +1,30 @@
+{
+ "slug": "g4-decimal-sequences",
+ "lines": {
+  "5a2c7d4da8": "Give the first step: 10 × 7 = 70 is written. Student takes away 1 seven.",
+  "00cdcae5f3": "Prerequisite first: count in 6s to 42 on fingers. Then find 42 in the choices.",
+  "e9c98eed62": "Smaller: 1 eighth and 2 eighths first. Ask, which has more parts? Then 3 and 5 eighths.",
+  "b7e10b0fed": "Give the fact: 8 × 9 = 72 is written. Student says 72 ÷ 8.",
+  "94fe2325c0": "Pattern first: 1, 2, 3, 4. Ask, what is the step? Then 3, 7, 11.",
+  "e29a40692c": "Prerequisite first: 9 tenths + 1 tenth = 1 one. Then 8.9 + 0.4.",
+  "fc26de62a3": "Smaller: 1 tenth = 10 hundredths first, then 2 tenths. Then 7 tenths.",
+  "fa2be95ccd": "Prerequisite first: step in whole numbers, 2, 4, 6, 8: add 2. Then 2.7, 2.9, 3.1.",
+  "d4ae403539": "Give the first step: the rule add 0.2 is written. Student adds 0.2 to 3.1.",
+  "f76a3caa25": "Prerequisite first: 10 tenths make 1 one. Then 8 tenths + 4 tenths = 12 tenths.",
+  "83af795172": "Smaller: whole numbers first: 74, 72, 70, next? Then 13.74, 13.72, 13.70.",
+  "09e3ca4ceb": "Smaller: whole numbers first: 12, 14, 16, next? Then 1.2, 1.4, 1.6.",
+  "240e496bc7": "Smaller: whole numbers first: 24, 21, 18, next? Then 2.4, 2.1, 1.8.",
+  "5ef7edc621": "Partly done: 10.2 is written as 10.20. Student finds the step from 10.20 to 10.32.",
+  "947ff9b662": "Prerequisite first: 0.9 + 0.1 = 1.0. Then 4.9 + 0.1. Ask, is Tiny right?",
+  "e1d9a71318": "Smaller: whole numbers first: 3, 5, 7, next two? Then 0.3, 0.5, 0.7.",
+  "b6c58fafd3": "Smaller: whole numbers first: 55, 54, 53, next? Then 5.5, 5.4, 5.3.",
+  "c1517124d3": "Prerequisite first: 0.9 + 0.2 = 1.1. Then 4.9 + 0.2.",
+  "da670bf5db": "Smaller: whole numbers first: 325, 330, 335. Ask, what is the step? Then the decimals.",
+  "9b2073e3b3": "Give the first step: each jump is 0.3 is written. Student fills 1.7, then 2.3.",
+  "2557127442": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cae157fb55": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8d737a780c": "Fewer: find the next 1 term only. Whole numbers first: 79, 76, 73, next?",
+  "ffbc15e7f7": "Fewer: find week 3 only. Give QR 3.00 + QR 1.50 as QR 3 + QR 1, then 50 dirhams.",
+  "0147328daf": "Fewer: find the 4th term only, 2.7 + 0.9. Then add 0.9 once more."
+ }
+}

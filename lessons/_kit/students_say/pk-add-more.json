@@ -1,0 +1,23 @@
+{
+ "slug": "pk-add-more",
+ "scripts": {
+  "61aeeb5372": "1 box is *empty*. / 10, then 1 less. | There are / [9] counters.",
+  "b8e99dc3b4": "The *taller* one / goes up higher. | The [green] tower / is taller.",
+  "ffcf2548fa": "A full ten frame / is *10*. | 10, 11, 12, 13. / [13] counters.",
+  "2992d97a7a": "*After* 20 / comes 21. | 18, 19, 20, / [21].",
+  "6aa48290f4": "Touch each one / *once*. | The last number / is [6].",
+  "beeac895eb": "*1 more* is / the next number. | 4 and 1 more / is [5].",
+  "4311b3aa03": "*Add* makes it more. | *Now* is how many / [after] we add.",
+  "6467febef1": "Keep the 5. / *Count on*. | 6, 7. / 5 and 2 more / is [7].",
+  "17cf3c486c": "The 6 stay. / *Count on* 3. | 7, 8, 9. / Now there are / [9] in all.",
+  "73b7685b0e": "Keep the 4. / *Count on* 4. | 5, 6, 7, 8. / 4 and 4 more / is [8].",
+  "a633774e9f": "8 and 2 / *make 10*. | 9, 10. / The ten frame / is [full].",
+  "3a3c33f8f1": "2 more get on. / *Add* makes it more. | 3, 4. / Now there are / [4] on the bus.",
+  "6611e328d5": "Keep the 3. / *Count on* 2. | 4, 5. / 3 and 2 more / is [5].",
+  "58af595734": "Keep the 5. / *Count on*. | 6, 7, 8. / [8] in all.",
+  "72ff8c6a75": "Keep the 7. / *Count on* 2. | 8, 9. / 7 and 2 more / is [9].",
+  "6e1efbe80b": "Keep the 4. / *Count on* 3. | 5, 6, 7. / 4 and 3 more / is [7].",
+  "c7915844d0": "Keep the 4. / *Count on* 2. | 5, 6. / Now there are / [6] apples.",
+  "c931840396": "Keep the 5. / *Count on* 4. | 6, 7, 8, 9. / 5 and 4 more / is [9]."
+ }
+}

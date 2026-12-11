@@ -1,0 +1,30 @@
+{
+ "slug": "g5-decimal-and-fraction-equivalents",
+ "scripts": {
+  "9e5fcb91b0": "*Divide undoes multiply*. / 8 × what is 72? | 8 × 9 = 72. / 72 ÷ 8 = [9].",
+  "232d67ea0a": "I jump to the *next hour* first. | 9:40 to 10:00: [20] minutes. / 10:00 to 10:15: [15]. / 20 + 15 = [35] minutes.",
+  "2667842569": "I *exchange* 1 from the next place / when a place is too small. | Ones: 18 − 9 = [9]. / 5,608 − 2,749 = [2,859].",
+  "d54f2258d1": "47,362 is between / 47,000 and 48,000. / It is before *halfway*, 47,500. | 47,362 rounds to [47,000].",
+  "e2d0f14f0b": "*Tenths* go in the first place / after the point. | 7 tenths = [0.7].",
+  "52de0805e9": "I multiply top and bottom / by the *same number*. | 5 × 2 = 10. / 2 × 2 = [4]. / 2 fifths = [4] tenths.",
+  "3ab8fd46f9": "1 half is *5 tenths*. | 1 half = [0.5].",
+  "184ae83742": "*Equivalent* means the same value, / written another way. | 2 fifths = [40] hundredths / = [0.4].",
+  "7958f51f88": "The whole is *10 equal parts*. / Each part is 1 tenth. | [7] parts are shaded. / 7 tenths = [0.7].",
+  "ddbd39fea7": "1 square is *1 hundredth*. / No full column: 0 tenths. | [9] squares are shaded. / 9 hundredths = [0.09].",
+  "c9d5a06506": "I make the *denominator 100*. / 5 × 20 = 100. | 2 × 20 = [40]. / 2 fifths = [40] hundredths / = [0.4].",
+  "b9429620a1": "I make the *denominator 100*. / 20 × 5 = 100. | 7 × 5 = [35]. / 7 twentieths = [35] hundredths / = [0.35].",
+  "70779844cd": "I *divide* top and bottom by 2. / 200 ÷ 2 = 100. | 146 ÷ 2 = [73]. / 73 hundredths = [0.73].",
+  "f05df8e8d5": "*Hundredths* go in the second place / after the point. | 3 hundredths = [0.03], not 0.3. / I circle [No].",
+  "557fd4ccfd": "A column is *1 tenth*. / 1 square is 1 hundredth. | 2 columns and 3 squares. / [23] hundredths = [0.23].",
+  "ab1c4db0bf": "Tenths: *1 place*. / Hundredths: *2 places*. | 3 tenths = [0.3]. / 9 hundredths = [0.09]. / 41 hundredths = [0.41].",
+  "c4bcad4337": "I make the *denominator 100*. / 5 × 20 and 25 × 4. | 3 fifths = [60] hundredths = [0.6]. / 11 twenty-fifths = [44] hundredths / = [0.44].",
+  "cccfae51bb": "I make the *denominator 100*. / 20 × 5 = 100. | 17 × 5 = [85]. / 85 hundredths = [0.85].",
+  "b3759a7115": "The last digit's *place* / gives the denominator. | 0.7 = [7 tenths]. / 0.07 = [7 hundredths].",
+  "afc1b80f4d": "0.75 is *75 hundredths*. / 4 × 25 = 100. | 3 fourths = [75] hundredths. / I circle [a)] and [b)].",
+  "82d32da97d": "I make each *denominator 100*, / then compare. | 1 fourth = 0.25: [true]. / 2 fifths = 0.4: [false]. / 94 two-hundredths = 0.47: [true].",
+  "c4d19e44a0": "I write 3 fifths / as a *decimal*. | 3 fifths = [60] hundredths = [0.6]. / 0.60 is greater than 0.58. / [3 fifths] is greater.",
+  "f6a557612b": "I make the *denominator 1,000*. / 8 × 125 = 1,000. | 1 × 125 = [125]. / 125 thousandths = [0.125].",
+  "f33499e161": "I make the *denominator 1,000*. / 8 × 125 = 1,000. | 3 × 125 = [375]. / 375 thousandths = [0.375].",
+  "5a3b7a5c1f": "I make the *denominator 1,000*. / 500 × 2 = 1,000. | 137 × 2 = [274]. / 274 thousandths = [0.274]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-short-division",
+ "lines": {
+  "032809b7ae": "Give the fact: 5 × 8 = 40 is written. Student adds 2 more eights.",
+  "7fe780d3e2": "Smaller: the value of the 6 in 682 first. Then in 4,682.",
+  "c426d2cefe": "Prerequisite first: 6 × 4 = 24. Then say it as tens: 24 tens.",
+  "5190cfb887": "Fewer: add QR 0.25 + QR 0.25 first (QR 0.50). Then the rest.",
+  "af3e3fc0b1": "Give the fact: 3 × 8 = 24 is written. Student says 24 ÷ 3.",
+  "4250291e2f": "Prerequisite first: say 10 ones make 1 ten. Then 10 tens make 1 hundred.",
+  "a469766714": "Give the first step: 90 ÷ 3 = 30 is written. Student does 3 ÷ 3.",
+  "b4c49a3c83": "Smaller: 46 ÷ 2 first (no exchange). Then 52 ÷ 2: say the exchange aloud.",
+  "5795e6dcb5": "Prerequisite first: 6 ÷ 3 and 9 ÷ 3. Then say them as tens and ones.",
+  "8b08aa7069": "Smaller: 42 ÷ 2 first (no exchange). Then 742 ÷ 2.",
+  "247ad6e673": "Smaller: 24 ÷ 6 first (4). Then 624 ÷ 6: ask, how many 6s in 2?",
+  "cf69bd8118": "Prerequisite first: 9 ÷ 3, 6 ÷ 3, 3 ÷ 3. Then put them together.",
+  "9270a05c1d": "Smaller: 36 ÷ 6 first (6). Then 756 ÷ 6.",
+  "3a5b955ea8": "Smaller: 16 ÷ 4 first (4). Then 296 ÷ 4: ask, how many 4s in 2?",
+  "ebac20e544": "Give the first step: 9 ÷ 4 = 2 r 1 is written. Student exchanges and goes on.",
+  "8cf946f7cd": "Prerequisite first: 6 ÷ 2, 4 ÷ 2, 8 ÷ 2. Then say them as hundreds, tens, ones.",
+  "c52b1ca6e9": "Smaller: 69 ÷ 3 first (no exchange). Then 78 ÷ 3.",
+  "95c44ede81": "Prerequisite first: 4 ÷ 4 and 8 ÷ 4. Then 484 ÷ 4.",
+  "523a5b4898": "Give the first step: 6 ÷ 4 = 1 r 2 is written. Student does 27 ÷ 4.",
+  "b58d802c7f": "Prerequisite first: check 26 × 3 = 78, not 618. Then ask, how many 3s in 1?",
+  "8963a4a4db": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "51bbba2809": "Smaller: 27 ÷ 9 first (3). Then 927 ÷ 9: ask, how many 9s in 2?",
+  "1f402a0d98": "Fewer: test 312 ÷ 3 and 525 ÷ 5 only.",
+  "5368f8ad70": "Act it out: count Noor and 4 friends on fingers: 5 people. Then 145 ÷ 5.",
+  "9e523123dc": "Give the first step: 0 is written in the hundreds and 55 tens is shown. Student does 55 ÷ 6."
+ }
+}

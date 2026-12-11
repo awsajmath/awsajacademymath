@@ -1,0 +1,23 @@
+{
+ "slug": "pk-identify-more-complex-patterns",
+ "scripts": {
+  "d7d9b36415": "Touch each dot / *once*. | 1, 2, 3, 4, 5, 6. / [6] dots.",
+  "d6819274c1": "*Flat* faces stack. / Round shapes roll. | The [cube] / stacks.",
+  "83cf097324": "The last number / is *how many*. | 1, 2, 3 ... 9. / [9] apples.",
+  "c9a51c6a40": "*Under* means / below. | The ball is under / in the [second] picture.",
+  "2b91e30200": "Red, blue / *repeats*. | Red, blue, red, blue, / [red].",
+  "e07935f5a7": "A *pattern* / has a part / that repeats. | The part is / [apple, banana].",
+  "31d89dd50d": "A *pattern* / has a part / that repeats. | The part / [that repeats].",
+  "4a59485ca9": "The part / can be *3 long*. | The part is / [clap, clap, stamp].",
+  "d8927ae60e": "A new part / is a *new pattern*. | The part is / [clap, stamp, stamp].",
+  "d6eece7ae9": "All *different* / can repeat too. | The part is / [head, jump, stamp].",
+  "546b8b4aeb": "The part / can be *4 long*. | The part is / [clap, clap, jump, jump].",
+  "7c8b4dabbf": "It starts and ends / the *same*. / Then it *repeats*. | [Stamp, clap, clap, stamp].",
+  "b0b1cf3a17": "The part ends / before the *fish* / comes again. | The part is / [fish, star, flower, duck].",
+  "399dcbfb37": "The part ends / before *duck, duck* / comes again. | The part is / [duck, duck, fish].",
+  "89c6a9ef5b": "Apple, banana, pear / *repeats*. | After banana / comes [pear].",
+  "7f394d89ad": "Clap, clap, stamp / *repeats*. | The part is / [clap, clap, stamp].",
+  "e486a66d49": "Ball, car, car / *repeats*. | After ball / comes [car].",
+  "5e6f31ad6b": "Star, star, flower / *repeats*. | The flower in place [8] / should be / a [star]."
+ }
+}

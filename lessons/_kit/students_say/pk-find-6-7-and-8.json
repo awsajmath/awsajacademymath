@@ -1,0 +1,27 @@
+{
+ "slug": "pk-find-6-7-and-8",
+ "scripts": {
+  "71b6994670": "Touch each dot / *once*. | 1, 2, 3, 4. / [4] dots.",
+  "ae18f342a1": "I *see* 3. / I see 2. | 3 and 2 / make [5].",
+  "7b6c8acf13": "At *night* / the sky is dark. | I see the moon. / It is [night].",
+  "0cff45537c": "*Under* means / below. | The cat is / [under] the table.",
+  "e78f58bf50": "Touch each duck / *once*. | 1, 2, 3, 4, 5. / [5] ducks.",
+  "a098b1ae32": "*5* means / 5 things. | I circle / the [5].",
+  "9ca82aff92": "The last number / is *how many*. | Touch and count. / It tells [how many].",
+  "17126b8a1a": "Touch each counter / *once*. | 1, 2, 3, 4, 5, / 6, 7, 8. / I can see [8].",
+  "1071897b63": "Different pictures / can be *the same* number. | 6 chicks, [6] dots. / [Yes], both are 6.",
+  "16f318b0b1": "The top row is 5. / *Count on*. | 5, 6, [7]. / I can see [7].",
+  "11f9e5c860": "1 hand is 5. / *Count on*. | 5, 6, [7]. / [7] fingers.",
+  "8d5192ddf2": "Move each pencil. / Count it *once*. | 1, 2, 3, 4, 5, / 6, 7, 8. / [8] pencils.",
+  "6d5ce5dc39": "Count the card. / *Match* the number. | Ten frame, [7]. / Dice, [6]. / Chicks, [8].",
+  "68e027b4fd": "Count out 6. / Then *stop*. | 1, 2, 3, 4, 5, [6]. / Here are [6].",
+  "7a029bedfa": "The top row is 5. / *Count on*. | 5, 6, [7]. / I circle [7].",
+  "b7420c1c69": "Touch each duck / *once*. | 1, 2, 3, 4, 5, / 6, 7, [8]. / I circle [8].",
+  "52ec7e5223": "Touch each apple / *once*. | 1, 2, 3, 4, 5, [6]. / I circle [6].",
+  "d9345eede7": "Count, then / *stop* at the number. | [6] dots. / I point to [6]. / I count out 8 cubes.",
+  "6e5f2788f6": "Touch each strawberry / *once*. | 1, 2, 3, 4, 5, [6]. / I circle [6].",
+  "b5614ecf60": "A full row is 5. / *Count on*. | 5, 6, 7, [8]. / The [bottom] ten frame.",
+  "8ee26d4c3f": "Count as I color. / *Stop* at 7. | 1, 2, 3, 4, 5, / 6, [7]. / I colored [7].",
+  "35af716bc2": "Count each card. / *Match* the number. | Dice, [6]. / Fingers, [7]. / Fish, [8]."
+ }
+}

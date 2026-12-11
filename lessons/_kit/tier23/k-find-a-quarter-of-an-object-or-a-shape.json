@@ -1,0 +1,29 @@
+{
+ "slug": "k-find-a-quarter-of-an-object-or-a-shape",
+ "lines": {
+  "af048d0e50": "Smaller: 2 + 2 first, then 4 + 4. Say: a double is 2 groups the same.",
+  "68aa9571be": "Point: line up the 2 starts with a finger, then point to the end that goes further.",
+  "a2894a0121": "Smaller: 2 or 5 first, which comes after? Then 12 or 15.",
+  "abb69e8b8f": "Smaller: count back 5, 4, 3 first, then say 2. Then 18, 17, 16, ?",
+  "365bc69df3": "Smaller: count 2 equal parts first, then 4.",
+  "25248a50c8": "Pair it: show 2 equal halves, then this shape. Ask, are all the parts the same size?",
+  "9bc1348dc3": "Give the first step: 4 parts, all equal, is said. Student checks if 1 part is colored.",
+  "bbedd52fe2": "Prerequisite first: a half is 1 of 2 equal parts. Then 4 equal parts, color 1.",
+  "7b78f3154c": "Give the first step: the up-and-down line is drawn. Student draws the line across.",
+  "6870a38b09": "Say it first: 4 equal parts, color 1. Then student colors 1 strip.",
+  "50125c8312": "Prerequisite first: split the pizza into 2 equal halves with 1 line. Then add the line across.",
+  "9dfe8da54f": "Smaller: color 1 of 2 equal triangles first. Then 1 of 4.",
+  "4c246c0832": "Pair it: show 1 part colored next to all 4 colored. Ask, which shows 1 fourth?",
+  "8464d466de": "Pair it: show 4 equal parts next to these 4 parts. Ask, which parts are the same size?",
+  "71cba3f4c8": "Give the first step: count the 4 equal parts together. Student colors 1.",
+  "f053d314f7": "Point: student points to 1 small square and says 1 of 4, then colors it.",
+  "ef3e92471a": "Give the first step: the up-and-down line is drawn. Student draws the line across.",
+  "dcf66c0f87": "Choice of 2: show only A and B. Ask, which has 4 equal parts?",
+  "2b9af7e677": "Smaller: split the bar into 2 equal parts first. Then split each part again: 4.",
+  "3607a6cdf8": "Partly done: the 4 triangles are outlined. Student says 4 equal parts, then colors 1.",
+  "4d4cdf44cd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cba7db3600": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1895209eab": "Fewer: show 1 fourth 1 way only, 2 lines up and across. Then try corner to corner.",
+  "18f9822222": "Pair it: show 4 equal parts next to Max's 4 parts. Ask, are Max's parts the same size?"
+ }
+}

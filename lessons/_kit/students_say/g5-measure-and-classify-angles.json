@@ -1,0 +1,30 @@
+{
+ "slug": "g5-measure-and-classify-angles",
+ "scripts": {
+  "8c97625490": "12 is 10 and 2. / I multiply *each part*. | 7 × 10 = 70. / 7 × 2 = 14. / 7 × 12 = [84].",
+  "e1327dbfcc": "*Volume* is the cubes / in 1 layer / times the layers. | 4 × 3 = [12]. / 12 × 2 = [24]. / The volume is [24] cm³.",
+  "403a537ebb": "1 *kilometer* is / 1,000 meters. | 3 × 1,000 = [3,000]. / 3 km = [3,000] m.",
+  "f423d2b2e6": "I look at the *hundreds*. / 3 is less than 5, / so I round down. | 7,350 is between / 7,000 and 8,000. / It rounds to [7,000].",
+  "5dd0e92c78": "A *right angle* / is a quarter turn. | A right angle is [90]°.",
+  "aa27d84012": "A *straight line* / is a half turn. / It is 2 right angles. | 90 + 90 = [180]. / A straight line is [180]°.",
+  "02a6fc4a2a": "I *count on* / from 146 to 180. | 146 + 4 = 150. / 150 + 30 = 180. / 180 − 146 = [34].",
+  "1d916385de": "*Acute* is less than 90°. / *Obtuse* is between 90° and 180°. / *Reflex* is more than 180°. | The center goes / [on the vertex]. / [0] is on one arm.",
+  "e62856d474": "I compare with / a *right angle*. | It is less / than a right angle. / It is [acute].",
+  "00a2ae55fe": "I read the scale / that *starts at 0*. | It is acute, / so not 145°. / It is [35]°.",
+  "f9e2af1dab": "A *full turn* is 360°. / Reflex is the rest / of the turn. | 360 − 140 = [220]. / The reflex angle is [220]°.",
+  "1e882e22bf": "*Obtuse* is greater / than a right angle, / so more than 90°. | I read from 0. / It is [125]°.",
+  "96dd86ea4f": "*Obtuse* is between / 90° and 180°. | [A] and [C] are obtuse. / D is 90°, / a right angle.",
+  "5f3352f167": "*Classify first*. / Acute is less than 90°. | It is acute, / so it is [40]°. / I circle [False].",
+  "84ffc2613b": "A right angle is / *exactly 90°*. | 91 is greater than 90. / 91° is [obtuse].",
+  "4b39e2fdd8": "I compare with / a *right angle*. | It is greater / than a right angle. / It is [obtuse].",
+  "eb48728522": "I read the scale / that *starts at 0*. | It is acute. / It is [60]°.",
+  "4553fe189b": "A right angle is / *exactly 90°*. | 89 is less than 90. / 89° is [acute].",
+  "af259e0272": "*Obtuse* is more / than 90°. | I read from 0. / It is [150]°.",
+  "f0a75a898f": "A *full turn* is 360°. / Reflex is the rest / of the turn. | 360 − 70 = [290]. / The reflex angle is [290]°.",
+  "f5665ff03c": "*Obtuse* is between / 90° and 180°. | 122° is [obtuse].",
+  "836c3d2c98": "I read the scale / that *starts at 0*. | It is acute, / so it is [40]°, / not 140°.",
+  "dbfc1f08b6": "*Acute* is less / than 90°. | [A] and [C] / are acute.",
+  "cbe5a12b91": "I put *0* on my line. / I mark 65°, / then I join. | It is a [65]° angle. / It is [acute].",
+  "07840d0f41": "*Classify first*. / An acute angle / cannot be 140°. | Acute is less than [90]°. / Mo read the wrong [scale]. / It is [40]°."
+ }
+}

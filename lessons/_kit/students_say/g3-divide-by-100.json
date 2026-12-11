@@ -1,0 +1,29 @@
+{
+ "slug": "g3-divide-by-100",
+ "scripts": {
+  "776c3bc317": "10 ones make *1 ten*. / I exchange in the ones. | 7 + 8 = [15]. / 47 + 38 = [85].",
+  "63bee036c1": "Not enough? / I *exchange* 1 / from the next column. | 5,000 − 1,250 / = [3,750].",
+  "135a4ef55a": "A *factor pair* / multiplies to make / the number. | 3 × 4 = [12]. / [3 and 4] is / a factor pair.",
+  "ffd9dd8a73": "I count each side / *once*. | A pentagon has / [5] sides.",
+  "9ac3f0c9d2": "10 hundreds make / *1 thousand*. | 1,000 = [10] hundreds.",
+  "bbc3666487": "÷ 10: every digit / moves *1 place right*. | 300 ÷ 10 = [30].",
+  "f949c6c451": "I count the *hundreds* / in 800. | 800 = [8] hundreds.",
+  "86dade0b3e": "÷ 100 asks: / how many *hundreds*? / Digits move 2 places right. | ÷ 100 is [÷ 10], / then [÷ 10] again. / 4,300 ÷ 100 = [43].",
+  "8a270c40e1": "÷ 100 asks: / how many *hundreds*? | There are [7] hundreds. / 700 ÷ 100 = [7].",
+  "0fb3569baa": "1 thousand is 10 hundreds. / I *exchange* each thousand. | 2 thousands = [20] hundreds. / 20 + 1 = [21] hundreds. / 2,100 ÷ 100 = [21].",
+  "66c0552dd9": "÷ 100: every digit / moves *2 places right*. | 4,300 ÷ 100 = [43].",
+  "5842cfd111": "Boxes of 100: / I count the *hundreds*. | 900 ÷ 100 = [9]. / [9] boxes.",
+  "78ac04faea": "QR 1 is *100 dirhams*. | 600 ÷ 100 = [6]. / Noor has QR [6].",
+  "5170c0ed1d": "Divide *undoes* multiply. | 1,600 ÷ 100 = [16]. / Tiny is [not right].",
+  "a44e0e176a": "I count the *hundreds* / in 500. | 500 ÷ 100 = [5].",
+  "9f7012e293": "8,000 is / 80 *hundreds*. | 8,000 ÷ 100 = [80]. / I circle [b].",
+  "e218691e10": "1 thousand is 10 hundreds. / I *exchange* the thousand. | 10 + 3 = [13] hundreds. / 1,300 ÷ 100 = [13].",
+  "6fd9934290": "÷ 100: every digit / moves *2 places right*. | 600 ÷ 100 = 6 is [true]. / 3,000 ÷ 100 = 30, so [false]. / 4,700 ÷ 100 = 47 is [true].",
+  "6c5acaca62": "7,000 is / 70 *hundreds*. | 7,000 ÷ 100 = [70], / not 700. / Ali is [not right].",
+  "80835d1d6b": "÷ 100: I count / the *hundreds*. | 2,300 ÷ 100 = [23].",
+  "c007e70d6a": "÷ 10 moves 1 place. / ÷ 100 moves *2 places*. | 600 ÷ 10 = [60]. / 600 ÷ 100 = [6].",
+  "8fa4e23f9c": "÷ 100: every digit / moves *2 places right*. | 2,500 ÷ 100 = [25].",
+  "b2f6501675": "Multiply *undoes* divide. / Divide undoes multiply. | 52 × 100 = [5,200]. / 1,800 ÷ 100 = [18].",
+  "043e739902": "1 gem is 100 points. / I *divide by 100*, / then add. | 4,300 ÷ 100 = [43]. / 800 ÷ 100 = [8]. / 43 + 8 = [51] gems."
+ }
+}

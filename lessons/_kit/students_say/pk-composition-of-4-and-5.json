@@ -1,0 +1,26 @@
+{
+ "slug": "pk-composition-of-4-and-5",
+ "scripts": {
+  "41c6875da3": "The next number / is *1 more*. | 1, 2, 3, / [4].",
+  "8991abdcd1": "A *triangle* / has 3 corners. | I color / [the 1st and 3rd] shapes.",
+  "069a5134ad": "*On* means / on top of. | The cat on the box / is [on the right].",
+  "89d75ca539": "*Empty* means / nothing inside. | I circle / [the empty cup].",
+  "4b096d4d19": "One touch, / *one number*. | 1, 2, 3, 4, 5. / [5] frogs.",
+  "f0d72c9d22": "I *see* 2 and 2. | 2 and 2 / make [4].",
+  "9271c0ad32": "The parts make / the *whole*. | 5 is made of / [2] parts.",
+  "9fecda68ff": "The log is a *part*. / The pool is a *part*. | [4] is a part. / [1] is a part. / The whole is [5].",
+  "6380909b2a": "Same whole, / *new parts*. | [3] is a part. / [2] is a part. / The whole is [5].",
+  "4e824d6cbe": "The whole is 5. / 2 is a *part*. | 1, 2, 3. / [3] are in the pool.",
+  "911da085af": "None is 0. / *0* is a part too. | [0] is a part. / [5] is a part.",
+  "f573fdc669": "5 frogs / is the *whole*. | [1] is a part. / [4] is a part.",
+  "02a15a06bc": "Now the *whole* / is 4. | [3] is a part. / [1] is a part.",
+  "ffd6750f87": "New parts, / the *same whole*. | [2] and [2], / [1] and [3], / [3] and [1] make 4.",
+  "081cb6d983": "The pool is / one *part*. | 1, 2, 3. / [3] are in the pool.",
+  "ad146b48f9": "The log is / one *part*. | 1, 2, 3, 4. / [4] are on the log.",
+  "9cc9e8fae9": "I know 2. / I *count on*: / 3, 4, 5. | [3] are in the pool. / The whole is 5.",
+  "6ddf7f1a4d": "The pool is / one *part*. | 1, 2. / [2] are in the pool.",
+  "89ae5af647": "2 are on the log. / I *count on*: 3, 4. | I draw [2] / in the pool. / 2 and 2 make 4.",
+  "59204731a2": "Each *color* / is a part. | [3] red, [2] yellow. / The whole is 5.",
+  "628a2d8981": "1 is a part. / I *count on*: / 2, 3, 4. | I draw [3] apples. / 1 and 3 / make 4."
+ }
+}

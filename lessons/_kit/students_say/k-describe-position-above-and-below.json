@@ -1,0 +1,29 @@
+{
+ "slug": "k-describe-position-above-and-below",
+ "scripts": {
+  "94f0bdb938": "The *last number* / tells how many. | There are [8] dots.",
+  "652c934359": "6 and 4 *make 10*. | 6 + 4 = [10].",
+  "ba95aa53bb": "A full ten frame / is *1 ten*. | 1 ten and 2 ones / is [12].",
+  "0b3c4f143f": "*Take away* makes it less. | 10 take away 3 / is [7].",
+  "25ebc8376e": "*Higher* means / further up. | The [red] balloon / is higher.",
+  "1a5f06e55f": "*Under* means / below something. | The cat is [under] / the table.",
+  "ee799d49f9": "I look at / which *side*. | The circle is / on the [left].",
+  "98da0f0d57": "*Above* and *below* / compare 2 things. / I say the other thing. | Above means [higher than]. / Below means [lower than].",
+  "5e30b9e745": "*Above* means / higher than. | The star is [above] / the square.",
+  "2f1a0336a0": "*Below* means / lower than. | The circle is [below] / the heart.",
+  "31e909b12b": "*Below* means / lower than. | Blue is [below] / red.",
+  "2bdd318869": "*Below* means / lower than. | The cup is [below] / the book.",
+  "b635dec7b0": "*Below* means lower. / *Behind* means at the back. | The cat is [below] / the table top.",
+  "49f04d6f8f": "*Below* means / lower than. | I draw a circle / [below] the square.",
+  "f6a8df7549": "*Above* means / higher than. | The triangle is [above] / the star.",
+  "e01bdbd56f": "*Below* means / lower than. | The apple is [below] / the cup.",
+  "360363f9c4": "*Top* is the highest. / *Bottom* is the lowest. | The [top] is red. / The [bottom] is blue.",
+  "c3c2b6fbd6": "*Above* means / higher than. | The heart is [above] / the star.",
+  "5789c825d3": "*Above* means / higher than. | Yellow is [above] / green.",
+  "7a66413705": "*Above* means / higher than. | I draw a star / [above] the circle.",
+  "34e44523aa": "*Above* means higher. / *Behind* means at the back. | The heart is [above] / the square.",
+  "02972cd8c9": "Green is *lower* / than red. | Green is [below] red, / not above. / Tiny is [false].",
+  "f437cc6023": "*Below* is under. / *Above* is over. | A circle [below] the star. / A heart [above] the star.",
+  "53530ab9cf": "*Below* means / lower than. | I draw a square / [below] the triangle."
+ }
+}

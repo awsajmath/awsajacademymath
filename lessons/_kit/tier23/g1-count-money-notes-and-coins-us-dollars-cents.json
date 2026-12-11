@@ -1,0 +1,29 @@
+{
+ "slug": "g1-count-money-notes-and-coins-us-dollars-cents",
+ "lines": {
+  "79de49c767": "Give the split: 6 is 1 and 5 is written. Student does 9 + 1, then 10 + 5.",
+  "4acfbae03f": "Choice of 2: show only 1 half and 1 fourth shapes. Ask, which has 2 equal parts?",
+  "c88482ad51": "Say it first: say 5, 10 with the teacher. Then student says 15, 20.",
+  "4dd9fbc025": "Prerequisite first: 6 − 1 = 5. Then say it as tens: 6 tens − 1 ten.",
+  "4718aca0c7": "Prerequisite first: 5 + 5 = 10, so 50 + 50 = 100. Then ask, how many 50 dh coins?",
+  "dc6172bf4b": "Give the fact: 100 dh make QR 1 is written. Student reads it and fills 100.",
+  "817debbd1d": "Say it first: say 25, 50 with the teacher. Then student says 75, 100.",
+  "b82c4a74e6": "Prerequisite first: 50 + 50 = 100. Then say 100 dh make QR 1.",
+  "8993d37be7": "Fewer: count the notes only (QR 6). Then add the 2 coins as QR 1.",
+  "e6c48f3634": "Give the first step: the 4 coins make QR 1 is written. Student counts QR 15, then 16.",
+  "84e87add0d": "Fewer: count the notes only: 10, 20. Then add the coins as QR 1.",
+  "5881d64d35": "Fewer: underline and count the notes only (QR 15). Then add QR 1.",
+  "74b3866788": "Choice of 2: show only b) QR 7 and c) QR 106. Count the notes first.",
+  "47aa3f1abf": "Prerequisite first: 25, 50, 75, 100 dh is QR 1. Then QR 10 + QR 1.",
+  "dda04b20fe": "Give the fact: 50 dh and 50 dh make QR 1. Student counts QR 5, then 6.",
+  "71f90efe81": "Give the first step: the 4 coins make QR 1 is written. Student counts on from QR 11.",
+  "bfe84ac920": "Fewer: do set A only (50 + 50). Ask, is it 100 dh?",
+  "d76f548164": "Smaller: QR 15 and 50 dh, 50 dh first (QR 16). Then add the 10 dh and 5 dh left.",
+  "c8e7eb4b2d": "Smaller: QR 10, 50 dh, 50 dh first (QR 11). Then the full list.",
+  "080e2367d8": "Fewer: count Sara only (QR 6). Then ask, does Omar have QR 6?",
+  "41d66dbc89": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c16191e96d": "Prerequisite first: 6 + 7 = 13 is 1 ten and 3 ones. Then add the tens.",
+  "ba73189afb": "Smaller: QR 10 and 2 coins of 50 dh first (QR 11). Then add QR 5.",
+  "a5396bebd3": "Smaller: QR 10, 50 dh, 50 dh first (QR 11). Then the full set."
+ }
+}

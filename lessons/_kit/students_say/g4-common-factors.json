@@ -1,0 +1,30 @@
+{
+ "slug": "g4-common-factors",
+ "scripts": {
+  "ad9233a8e4": "6 × 8 is 5 eights / and *1 more* 8. | 40 + 8 = [48]. / 6 × 8 = [48].",
+  "1cfad93a8e": "The digit's *place* / gives its value. | The 7 is in / the [hundreds] place. / Its value is [700].",
+  "899f6e84f9": "I *exchange* 1 ten / for 10 ones. | 14 − 7 = [7]. / 11 − 6 = [5]. / 524 − 267 = [257].",
+  "89be1486ca": "I count the *greatest* coins / first. | 0.75 + 0.10 = [0.85]. / 0.85 + 0.05 = [0.90]. / The total is QR [0.90].",
+  "9e83afe9ed": "*Factors* come in pairs. | 1 × 15 and 3 × 5. / The factors of 15 / are [1, 3, 5] and [15].",
+  "943f0c0974": "A *factor* divides / with no remainder. | 4 × 7 = 28. / 4 × 8 = 32. / 4 is [not] a factor of 30.",
+  "2b4ae4765c": "1 is a *factor* / of every number. | 1 × 13 = 13. / 1 [is] a factor of 13.",
+  "23fee3b1f0": "A *common factor* / is a factor / of both numbers. | 4 is a common factor / of 12 and [16].",
+  "4152d22eaf": "A *common factor* / is a factor / of both numbers. | The common factors / of 14 and 21 / are [1] and [7].",
+  "110f044b83": "The *middle* holds / factors of both. | Both: [1] and [3]. / 9 only: [9]. / 15 only: [5] and [15].",
+  "e308ca427f": "The *greatest common factor* / is the greatest / that divides both. | Common factors: [1, 2, 4, 8]. / The greatest is [8].",
+  "b13d19f1c4": "A *common factor* / is a factor / of both numbers. | 10: 1, 2, 5, 10. / 15: 1, 3, 5, 15. / The common factors are [1] and [5].",
+  "57a245be85": "The *middle* holds / factors of both. | Both: [1, 2, 3] and [6]. / 12 only: [4] and [12]. / 18 only: [9] and [18].",
+  "240443905c": "1 is a *common factor* / of every pair. | Only 1: [9 and 10] / and [7 and 11].",
+  "3ef08df501": "None left over / means a *common factor* / of 20 and 28. | Bags of [2] / or [4] work.",
+  "cd2e19db69": "A *common factor* / is a factor / of both numbers. | 6: 1, 2, 3, 6. / 15: 1, 3, 5, 15. / The common factors are [1] and [3].",
+  "5fafc4c9ed": "The *middle* holds / factors of both. | Both: [1] and [2]. / 8 only: [4] and [8]. / 14 only: [7] and [14].",
+  "6e2ae9573f": "A *common factor* / divides both numbers. | 3 for 21 and 27: [true]. / 2 for 9 and 12: [false]. / 5 for 15 and 40: [true].",
+  "791e2e0aef": "A *common factor* / is a factor / of both numbers. | 22: 1, 2, 11, 22. / 33: 1, 3, 11, 33. / The common factors are [1] and [11].",
+  "606fadbbf9": "I test each choice / on *both* numbers. | 6 × 5 = 30. / 6 × 7 = 42. / I circle [b], [6].",
+  "fbbceb7926": "The *greatest common factor* / is the greatest / that divides both. | Common factors: [1, 3, 9]. / The greatest is [9].",
+  "3caf627072": "The bag number divides / *32 and 40*. / I use the greatest common factor. | [8] bags. / 32 ÷ 8 = [4] dates. / 40 ÷ 8 = [5] apricots.",
+  "438690963c": "A *common factor* / is a factor / of both numbers. | The common factors / of 20 and 32 / are [1, 2] and [4].",
+  "c11f103409": "The *greatest common factor* / is the greatest / that divides both. | Common factors: [1, 2, 7, 14]. / The greatest is [14].",
+  "5e8bbf7550": "15 is a *factor* of 45. / So its factors / are factors of 45. | 15 × 3 = 45. / [1, 3, 5] and [15] / divide 45. I [agree]."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g4-multiply-by-10-100-and-1000",
+ "scripts": {
+  "1c80f8a3f6": "8 × 6 is / *double* 4 × 6. | 24 + 24 = [48]. / 8 × 6 = [48].",
+  "d9ec1697ca": "I compare from / the *greatest place*. / Hundreds: 5 is greater than 0. | [4,506] is greater / than 4,056.",
+  "2fa91fb5f7": "4,562 is between / 4,000 and 5,000. / It is *past halfway*, 4,500. | 4,562 rounds / to [5,000].",
+  "2c44067d45": "I start with / the *greatest* note. | 10, 15, 16, [17]. / The total is QR [17].",
+  "9907857657": "6 ones × 10 / = *6 tens*. | 6 × 10 = [60].",
+  "40311be3f8": "10 ones make *1 ten*. | 1 ten = [10] ones.",
+  "86ef716b43": "The digit's *place* / gives its value. | The 4 is in the [hundreds] place. / It is worth [400].",
+  "cfe979fd75": "× 10 makes it / *10 times greater*. / Every digit moves 1 place left. | × 10: [1] place. / × 100: [2] places. / × 1,000: [3] places.",
+  "2801438074": "× 100: every digit moves / *2 places* left. / 0s hold the tens and ones. | 34 × 100 = [3,400].",
+  "79d3f983bc": "× 10: every digit moves / *1 place* left. / A 0 holds the ones. | 37 × 10 = [370].",
+  "b23e2cd9e0": "× 10: every digit moves / *1 place* left. / A 0 holds the ones. | 145 × 10 = [1,450].",
+  "6e003e6b84": "× 1,000: the 6 moves / *3 places* left. / 0s hold hundreds, tens, ones. | 6 × 1,000 = [6,000].",
+  "27d9a797bd": "× 1,000 is / *3 places* left. / 3,800 is only 2 places. | 38 × 1,000 = [38,000]. / I circle [No].",
+  "01fda9b577": "The 2 moved from / tens to thousands: / *2 places* left. | 26 × [100] = 2,600.",
+  "573a28c60a": "× 10: every digit moves / *1 place* left. | 25 × 10 = [250].",
+  "ee3153eb40": "*1, 2, 3 places* left / for 10, 100, 1,000. | 7 × 10 = [70]. / 7 × 100 = [700]. / 7 × 1,000 = [7,000].",
+  "8887ea02cf": "× 100: every digit moves / *2 places* left. | 62 × 100 = [6,200].",
+  "466dc0c493": "*1, 2, 3 places* left / for 10, 100, 1,000. | 47 × 10 = [470]. / 47 × 100 = [4,700]. / 47 × 1,000 = [47,000].",
+  "cdf2490d14": "× 100: every digit moves / *2 places* left. | 58 × 100 = 5,800. / It is [True].",
+  "742e77fff2": "6,500 is *65 hundreds*, / or *650 tens*. | 65 × 100 = [6,500]. / 650 × 10 = [6,500]. / I circle [these 2].",
+  "0846894b89": "*1 m = 100 cm*, / so I multiply by 100. | 13 × 100 = [1,300]. / 13 m = [1,300] cm.",
+  "7c1ad6c8e4": "× 100: every digit moves / *2 places* left. | 45 × 100 = [4,500].",
+  "25e4dbbaf6": "× 1,000: the 8 moves / *3 places* left. / 0s hold hundreds, tens, ones. | 8 × 1,000 = [8,000]. / The 8 moves to the [thousands].",
+  "2bf73a0cc3": "*100 times as tall* / means × 100. | 15 × 100 = [1,500]. / The tree is [1,500] cm."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "g3-convert-mixed-numbers-to-improper-fractions",
+ "lines": {
+  "dc5d308018": "Prerequisite first: 4 × 4 = 16. Then double it for 8 × 4.",
+  "ead464a58e": "Pattern first: count in 10s to 100, 10, 20, 30. Then say 1 m = 100 cm.",
+  "35457a26d3": "Smaller: 4 hundreds, 0 tens, 6 ones first, 406. Then 4,062.",
+  "c19374543c": "Fewer: do the ones and tens first, 36 − 15 = 21. Then the hundreds with an exchange.",
+  "8fa64c65f1": "Pattern first: 2 halves, 3 thirds, 4 fourths make 1 whole. Then fifths.",
+  "c4bc16c70a": "Smaller: count in 3s to 9 first, 3, 6, 9. Then on to 15.",
+  "faa3128837": "Say it first: a mixed number has a whole number and a fraction. Then choose.",
+  "7cbe45de10": "Say it first: a mixed number has a whole number and a fraction. Then choose.",
+  "ddd94b7ab7": "Smaller: 1 and 1 half first, 2 halves + 1 half = 3 halves. Then 1 and 1 fourth.",
+  "50b8cf94ba": "Smaller: 1 and 1 third first, 3 thirds + 1 third = 4 thirds. Then 1 and 2 thirds.",
+  "f7668ac6aa": "Smaller: 1 whole = 4 fourths first. Then 2 wholes, then 3.",
+  "7dfb3f0368": "Give the first step: 3 × 5 = 15 fifths is written. Student adds 4.",
+  "3add8330c3": "Give the first step: 2 × 6 = 12 sixths is written. Student adds 3.",
+  "0d4e5bb4fd": "Prerequisite first: point to 1 and read 4 fourths below it. Then count on 3 fourths.",
+  "258f0d7ed7": "Give the first step: 2 wholes = 6 thirds is written. Student adds the extra third, then checks.",
+  "0d08206cac": "Fewer: check only 2 and 4 sixths, 2 × 6 + 4. Then 1 more.",
+  "0361350cd7": "Smaller: 1 and 2 thirds first, 5 thirds. Then 2 and 2 thirds.",
+  "176f6477d4": "Fewer: do 2 and 2 fourths only. Find 2 = 8 fourths, then count on 2.",
+  "6ca0f18f3b": "Pair it: 4 and 5 eighths and 4 and 4 eighths. Ask, how many eighths less?",
+  "25adb05c4f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a36bb89b5e": "Fewer: do 4 = ? fourths and 3 = ? fifths only. Multiply whole × denominator.",
+  "165d490106": "Give the first step: 2 × 4 = 8 fourths is written. Student adds 1.",
+  "57dae606d5": "Give the first step: 3 × 6 = 18 is written. Student adds the 1 extra sixth.",
+  "722572a3a6": "Give the first step: 5 × 3 = 15 thirds is written. Student adds 2, then circles.",
+  "42e473f1aa": "Give the first step: 26 sevenths and 37 sevenths are written. Student picks a number between.",
+  "2ca60048dc": "Give the first step: 3 wholes = 12 fourths is written. Student adds 1, then says yes or no."
+ }
+}

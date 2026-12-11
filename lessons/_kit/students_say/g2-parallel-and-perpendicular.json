@@ -1,0 +1,29 @@
+{
+ "slug": "g2-parallel-and-perpendicular",
+ "scripts": {
+  "0a0a3dbe59": "11 ones: I *exchange* / 10 ones for 1 ten. | 6 + 5 = [11]. / 3 + 2 + 1 = [6]. / 36 + 25 = [61].",
+  "80e96ae854": "I count *each side* once. | A pentagon has [5] sides.",
+  "17ce158fe2": "*Vertical* lines go / straight up and down. | Line [B] is vertical.",
+  "74363701a1": "The second hand / goes round *once*. | 1 minute = [60] seconds.",
+  "05e55d502b": "A *right angle* / is a square corner. | [B] is a right angle.",
+  "f401d7c63a": "Every corner of a rectangle / is a *square corner*. | A rectangle has / [4] right angles.",
+  "f9f35a71e0": "*Horizontal* lines go across. / Vertical lines go up and down. | The line is [horizontal].",
+  "a1bcec28f2": "*Parallel* lines are always / the same distance apart. / *Perpendicular* lines meet at a right angle. | Perpendicular lines / meet at a [right angle].",
+  "fd1a1e06f0": "*Parallel* lines are always / the same distance apart. / They never meet. | The lines are [parallel].",
+  "d0b10ab71d": "The gap gets smaller. / Longer lines would *meet*. | The lines are [not parallel].",
+  "2012d23aa8": "The lines meet / at a *square corner*. / Tilting does not change it. | The lines are [perpendicular].",
+  "1932f05d09": "I check the *gap* in each pair. / Length does not matter. | [A] and [C] are parallel.",
+  "77aa7fc661": "*Parallel* lines keep / the same gap. / 2 across, 3 up. | I draw a line: / [2] across, [3] up.",
+  "06a481bfc5": "I make the lines *longer*. / They meet at a right angle. | They are [perpendicular]. / Tiny is wrong: [No].",
+  "a3606f1ecf": "*Parallel* means / the same gap all the way. | [B] is parallel.",
+  "e59820eae7": "*Parallel*: the same gap. / *Perpendicular*: / meet at a right angle. | I draw [2 parallel lines] / and [2 perpendicular lines].",
+  "f3a53a74f2": "Parallel is about the *gap*, / not the length. | Same gap all the way, / so it is [false].",
+  "4defd14ac5": "I check the *gap*. / I check the *corner*. | A is [parallel]. / B is [perpendicular].",
+  "317460797d": "*Perpendicular* lines meet / at a right angle. | [B] is perpendicular.",
+  "9674c42356": "The line goes *straight across*. / A parallel line does too. | I draw a line / [straight across].",
+  "a348e7a42a": "2 *perpendicular* sides / make a right angle. | I circle [A], [C] and [E]. / I box the same shapes.",
+  "5698159e9e": "The line goes *up and down*. / A line straight across / meets it at a right angle. | I draw a line / [straight across] / to meet it.",
+  "c922dd5b92": "*Parallel* sides keep / the same gap. / Top and bottom, left and right. | [B] has 2 pairs. / It is a [rectangle].",
+  "8e300f2bef": "*Parallel*: the same gap, / never meet. / *Perpendicular*: a right angle. | I draw [2 parallel lines] / and [2 perpendicular lines]."
+ }
+}

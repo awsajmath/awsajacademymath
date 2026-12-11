@@ -1,0 +1,26 @@
+{
+ "slug": "pk-verbal-counting-patterns",
+ "scripts": {
+  "5ef9c3e341": "A full row / is *5*. | 5 and 1 more. / [6] counters.",
+  "f03a09e167": "At *night* / the sky is dark. | I circle / [the dark sky].",
+  "c79e7285f6": "*Empty* means / nothing inside. | I circle / [the empty jug].",
+  "b34e58eba3": "*10 and 6* / make 16. | 11, 12, 13, / 14, 15, 16. / I circle [16].",
+  "bb123a1c1a": "After 20 / we *keep counting*. | 18, 19, 20, / [21].",
+  "50408459ba": "After 9 / is *10*. | 6, 7, 8, 9, / [10].",
+  "91237c5aa0": "After 19 / is a *new ten*. | After 19, [20]. / After 29, [30].",
+  "d20988dc6c": "The *next number* / is 1 more. | After 10 / comes [11].",
+  "d0344f8f3f": "After 19 / is a *new ten*. | After 19 / comes [20].",
+  "4a254b94e2": "After 29 / is a *new ten*. | 26, 27, 28, 29, / [30].",
+  "5a44047c8a": "After a ten, / the *ones* start again. | After 30 / comes [31].",
+  "ab283408e0": "Numbers go / in the *same order*. | After 19 / comes [20].",
+  "a6f482912f": "The count / has a *pattern*. | 1, 2, 3. / 21, 22, 23. / The [same pattern].",
+  "a582efe20c": "*Count back*. / Each number / is 1 less. | 32, 31, 30, / [29], [28], / [27], [26].",
+  "77c9eed658": "After 39 / is a *new ten*. | 36, 37, 38, 39, / [40].",
+  "8152d47c52": "The next number / is *1 more*. | After 29 / comes [30].",
+  "6148d6f705": "The next number / is *1 more*. | After 30 / comes [31].",
+  "19c55e6d68": "After 19 and 29 / is a *new ten*. | After 19, [20]. / After 29, [30].",
+  "5d7ef10c2b": "*Before* means / 1 back. | Before 20 / comes [19].",
+  "82bdf9540f": "Numbers go / in the *same order*. | 21, 22, / [23].",
+  "c9894a653c": "The count / has a *pattern*. | 1, 2, 3, 4. / 21, 22, 23, / [24]."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "k-find-a-half-of-a-quantity",
+ "lines": {
+  "95e16f5555": "Smaller: count 3 cubes first, then all 6. Say the last number.",
+  "24b3f5027e": "Choice of 2: show only the rectangle and a triangle. Ask, which has 4 sides?",
+  "ccf2e91ca5": "Smaller: 3 or 6 first. Ask, which comes first? Then 13 or 16.",
+  "2399a044ec": "Smaller: double 2 on fingers first, then double 5.",
+  "b4aca41a60": "Smaller: count 3 stars first, then all 6.",
+  "25d3ceac8c": "Act it out: put 1 counter on each plate, then 1 more. Ask, the same?",
+  "00a7fd6d00": "Smaller: double 1 on fingers first, then double 3.",
+  "9d40d68670": "Act it out: share 2 apples onto 2 plates, 1 each. Say \"half of 2 is 1\". Then 6.",
+  "3873646e9d": "Smaller: half of 4 first, deal 1 to each plate. Then half of 8.",
+  "52696e5ac2": "Partly done: 1 crayon is circled. Student circles 1, leaves 1, until 3 are circled.",
+  "a96a6608ef": "Smaller: half of 2 first, color 1, leave 1. Then 4.",
+  "5355699c59": "Point: cover 1 row with a card. Student counts the row left.",
+  "383b5a22ab": "Prerequisite first: 2 is half of what? Double 2 is 4. Then 7.",
+  "59a14c274e": "Smaller: half of 2 first, 1 on each plate. Then 4.",
+  "7f334799ab": "Smaller: half of 4 first, color 1, leave 1. Then 6.",
+  "d25c4162ff": "Point: student touches and counts 1 plate only. Then checks the other.",
+  "ab33b8e8e9": "Choice of 2: show only a) 6 and one wrong answer. Cover 1 row first.",
+  "fb9a97e72e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "32f8a65973": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "91df8d780a": "Point: cover 1 row with a card. Student counts the row left.",
+  "0c08a67148": "Prerequisite first: double 5 on fingers is 10. Then ask, 5 is half of what?",
+  "137eae310a": "Act it out: share 8 counters onto 2 plates. Ask, how many on 1 plate?",
+  "af01d9bca9": "Prerequisite first: 3 is half of what? Double 3 is 6. Then 6."
+ }
+}

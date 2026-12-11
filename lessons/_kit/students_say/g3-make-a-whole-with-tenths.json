@@ -1,0 +1,29 @@
+{
+ "slug": "g3-make-a-whole-with-tenths",
+ "scripts": {
+  "ebb3681ccb": "The *difference* is / how far from 28 to 62. | 2, then 30, then 2. / 2 + 30 + 2 = [34]. / 62 − 28 = [34].",
+  "7708047ed4": "A *side* is / a straight edge. | I count [6] sides. / It is a [hexagon].",
+  "f1955821b6": "I count on / from the *greatest* note. | 5, 6, 7. / It is QR [7].",
+  "5332e1fce8": "An *array* is equal rows. / 3 rows of 6 / is 3 × 6. | 6, 12, 18. / 3 × 6 = [18].",
+  "8aee6f5803": "7 needs 3 / to *make 10*. | 7 + [3] = 10.",
+  "baaae7df52": "8 and 2 *make 10*. / So 8 tens and 2 tens / make 10 tens. | 80 + [20] = 100.",
+  "5080ff9e1d": "*10 tenths* / make 1 whole. | There are [10] equal parts. / [10] tenths make 1 whole.",
+  "bd84c070d7": "The bond to 10 / gives the *bond to 1*. / 10 tenths make 1 whole. | 7 + 3 = 10. / So 0.7 + [0.3] = 1.",
+  "d13a010970": "Same bond, / *different value*. / 10 tenths make 1 whole. | 7 + [3] = 10. / 0.7 + [0.3] = 1.",
+  "232257127a": "1 column is 1 *tenth*. / Shaded and not shaded / make 1 whole. | Shaded is [3] tenths, [0.3]. / Not shaded is [7] tenths, [0.7]. / 0.3 + 0.7 = 1.",
+  "f978d69c8b": "1 row of beads / is 1 *tenth*. | 3 + 7 = 10. / [3] tenths + [7] tenths / = 1 whole.",
+  "23afd23408": "*10 tenths* / make 1 whole. | 6 tenths + 4 tenths / = 10 tenths. / 0.6 + 0.4 = [1], not 0.10.",
+  "98e4958265": "The parts must make / *10 tenths*. / 0.1 is 1 tenth, 9 are left. | 4 + 1 + 5 = 10. / [0.4] + 0.1 + [0.5] = 1. / [0.2] + 0.1 + [0.7] = 1.",
+  "6e192fcf03": "1 column is 1 *tenth*. / Shaded and not shaded / make 1 whole. | Shaded is [0.2]. / Not shaded is [0.8]. / 0.2 + 0.8 = 1.",
+  "21f0b9d069": "8 needs 2 / to *make 10*. | 8 + 2 = 10. / So 0.8 + [0.2] = 1.",
+  "b2235c44fb": "The bond to 10 / gives the *bond to 1*. | 6 + 4 = 10. / [0.6] + 0.4 = 1. / [0.9] + 0.1 = 1.",
+  "2ef0854515": "The bond to 10 / gives the *bond to 1*. | 7 + 3 = 10. / [0.7] + 0.3 = 1. / Mo's number is [0.7].",
+  "4322d40d0d": "0.9 is *9 tenths*. / Decimal and fraction / are the same amount. | 0.1 + [0.9] = 1. / [1] tenth + [9] tenths / = 1 whole.",
+  "a4cd34611f": "1 column is 1 *tenth*. / Shaded and not shaded / make 1 whole. | Shaded is [0.4]. / Not shaded is [0.6].",
+  "f98056921a": "The bond to 10 / gives the *bond to 1*. | 0.5 + [0.5] = 1. / 0.9 + [0.1] = 1.",
+  "fa834c7c0b": "*10 tenths* / make 1 whole. | 3 tenths + [7] tenths = 1. / [4] tenths + 6 tenths = 1.",
+  "23801e3b02": "I read each part / as *tenths*. / Do they make 10 tenths? | 3 + 7 = 10: [yes]. / 8 + 2 = 10: [yes].",
+  "9b12c396d6": "I add the parts / I *know* first. | 0.2 + 0.2 = [0.4]. / 4 + 6 = 10. / The missing part is [0.6].",
+  "bda0cb7a90": "*10 tenths* / make 1 whole. | 9 tenths + 1 tenth / = 10 tenths. / 0.9 + 0.1 = [1], not 0.10."
+ }
+}

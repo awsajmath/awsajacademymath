@@ -111,24 +111,51 @@
   },
   {
    "n": 13,
-   "say": "Find the value of each 7.",
-   "ask": "How many times as much is 7,000 as 700?",
+   "say": "Let's finish this one together.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "7,000 · 700 · 10 (7,000 is 10 times 700)",
-    "mistake": "Saying 7,000 is 100 times 700."
+    "right": "7,000",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is each 5 worth?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 50 · 5 · 2: 400 · 3: b) 851.36 (the 5 is worth 50; 50 is 10 times 5) · 4: 4,613.82 (its 3 is worth 3; 3 is 10 times 0.3)",
-    "mistake": "Writes 5 for both 5s in 1: gives the digit, not its value."
+    "right": "50",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "400",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "29?",
+   "look_for": {
+    "right": "b) 851.36",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "31?",
+   "look_for": {
+    "right": "4,613.82",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "Which 3 is worth 10 times 0.3?",
    "look_for": {
@@ -137,25 +164,25 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 1/10 of 0.8?",
    "look_for": {
-    "right": "1: b) 3.08 (0.08 is 1/10 of 0.8) · 2: 10 (4 is 10 times 0.4)",
+    "right": "b) 3.08",
     "mistake": "Circles c) 618.5 in 1: its 8 is worth 8, 10 times 0.8, not 1/10."
    }
   },
   {
-   "n": 17,
-   "say": "Find the value of each 7.",
-   "ask": "How many times as much is 7,000 as 700?",
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "7,000 · 700 · 10 (7,000 is 10 times 700)",
-    "mistake": "Saying 7,000 is 100 times 700."
+    "right": "7,000",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "The 8s are worth 800 and 80.",
    "ask": "Is 800 10 times 80 or 1/10 of 80?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "The 3s are in the tenths and the hundredths.",
    "ask": "How many times as much is 0.3 as 0.03?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "1/10 of a number is 1 place to the right.",
    "ask": "What is 1/10 of 600?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "1/10 of a number is 1 place to the right.",
    "ask": "What is 1/10 of 0.5?",
    "look_for": {
@@ -191,7 +218,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 25,
    "say": "The 6 in 236.45 is worth 6.",
    "ask": "Which number has a 6 worth 0.6?",
    "look_for": {
@@ -200,12 +227,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 26,
    "say": "The tenths place is to the right of the ones.",
    "ask": "Is Sami right?",
    "look_for": {
     "right": "Sami is wrong. 7 is 10 times 0.7 (0.7 is 1/10 of 7).",
     "mistake": "Circles right: thinks the tenths place is to the left of the ones."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Guesses without looking at the picture."
    }
   }
  ]

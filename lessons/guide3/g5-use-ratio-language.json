@@ -120,15 +120,42 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "How many yellow for every 1 red?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: For every 1 red, there are 3 yellow. · 2: For every 5 blue, there are 2 green. For every 2 green, there are 5 blue. · 3: For every 2 purple, there is 1 green. · 4: 12 ÷ 3 = 4 groups, so 4 red cubes.",
-    "mistake": "Writing 36 for 4: multiplies 12 × 3."
+    "right": "For every 1 red, there are 3 yellow.",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "For every 5 blue, there are 2 green",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "For every 2 purple, there is 1 green.",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "12 ÷ 3 = 4 groups, so 4 red cubes.",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 10 ÷ 5 and 5 ÷ 5?",
    "look_for": {
@@ -137,7 +164,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 12 ÷ 3?",
    "look_for": {
@@ -146,16 +173,7 @@
    }
   },
   {
-   "n": 17,
-   "say": "Ring 1 triangle with its circles.",
-   "ask": "How many circles go with each triangle?",
-   "look_for": {
-    "right": "a) For every 1 triangle, there are 4 circles.",
-    "mistake": "Choosing c): swaps triangles and circles."
-   }
-  },
-  {
-   "n": 18,
+   "n": 20,
    "say": "Ring 1 star with 2 circles.",
    "ask": "How many circles go with each star?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "For every 1 red there are 3 green.",
    "ask": "How many green for 2 red?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Divide both amounts by 6.",
    "ask": "What is 12 ÷ 6?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Find the biggest number that divides 18 and 12.",
    "ask": "What is 18 ÷ 6 and 12 ÷ 6?",
    "look_for": {

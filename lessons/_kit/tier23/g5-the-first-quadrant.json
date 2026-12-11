@@ -1,0 +1,30 @@
+{
+ "slug": "g5-the-first-quadrant",
+ "lines": {
+  "321f167cb9": "Give the first step: 8 × 5 = 40 is written. Student does 8 × 2, then adds.",
+  "6c032287ef": "Fewer: test 42 and 58 only. Add the digits, then ask, is it in the 3s?",
+  "7e6e8530b1": "Smaller: 245 × 3 first (735). Then 1,245 × 3.",
+  "69b53ca0d4": "Point: point to each place after the point and say tenths, hundredths, thousandths. Stop on the 6.",
+  "c7bbda6cf4": "Point: put a finger on 0 and move 1 step at a time. Count each step.",
+  "eb014713bc": "Act it out: arm across for x, arm up for y. Then point to the axis.",
+  "51e33ffa92": "Say it first: across, then up. Then point to the first number in (5, 7).",
+  "6a37950a4b": "Act it out: walk across, then up, on a floor grid. Say across first, then up.",
+  "facde652e5": "Fewer: say across only first (2). Then go up.",
+  "458523268a": "Smaller: (0, 1) and (1, 0) first. Ask, how far across? How far up?",
+  "fe973e5e97": "Fewer: do A and B only. Say across, then up, for each.",
+  "6dbf72e2b7": "Point: trace the line from A to B. Ask, which number stays the same?",
+  "94af0c5dd2": "Partly done: the axes are labeled and A is plotted. Student plots B and C, then joins.",
+  "7b27c8099b": "Give the first step: x is 9 is written. Student finds y from the corner across.",
+  "de4927b1f9": "Fewer: do A only first. Say across, then up.",
+  "05621aa84f": "Fewer: plot P only first. Say across 3, up 8.",
+  "bbb0c17da5": "Smaller: (0, 1) and (1, 0) first. Ask, how far across? How far up?",
+  "80b69b4a06": "Partly done: the axes are labeled and numbered. Student plots A, then E.",
+  "4df3c937f8": "Give the first step: the side is 4 is written. Student goes 4 across from each corner.",
+  "bd10881f86": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2a0838dca9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "10e181ea91": "Pair it: plot (2, 5) and (5, 2). Ask, are they the same place?",
+  "0736e426bd": "Give the first step: the 3 points are plotted. Student draws 2 sides, then finds the 4th corner.",
+  "b11cee2499": "Point: trace the line from J to K. Ask, which number stays the same?",
+  "8bd64f9c24": "Fewer: find x only first (12). Then find y."
+ }
+}

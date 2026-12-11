@@ -1,0 +1,28 @@
+{
+ "slug": "k-hours-minutes-and-seconds",
+ "scripts": {
+  "8a572f5c7a": "I start at 4 / and *count on* 3. | 5, 6, 7. / 4 + 3 = [7].",
+  "acc6316d40": "Numbers go / in *order*. | 12, 13, 14, [15].",
+  "3a6e9528e9": "The long hand is at 12. / The *short hand* / tells the hour. | It is [3] o'clock.",
+  "6ae7bc64ab": "10 and some ones / is a *teen number*. | 1 ten and 4 ones / is [14].",
+  "233d944521": "*Morning* comes / before lunch. | I circle [breakfast].",
+  "6d71a42f6c": "Numbers go / in *order*. | 7, 8, 9, [10].",
+  "79792c0c3a": "The short hand is / the *hour hand*. | I circle / the [blue hand].",
+  "934399c6ff": "*Seconds*, minutes, hours / are different lengths / of time. | A second is [very short]. / An hour is [long].",
+  "d912a25742": "A clap is very quick. / Very quick is *seconds*. | A clap takes [seconds].",
+  "5ba968b15c": "An *hour* is much longer / than a minute. | [1 hour] is longer.",
+  "ff4135309c": "Long things / take *hours*. | We sleep for [hours].",
+  "132cd97075": "Short things / take *minutes*. | Brushing teeth takes / about 2 [minutes].",
+  "f21ddc8ff5": "An *hour* is longer / than a minute. | It is [false].",
+  "1bc4852a08": "*Less time* / is faster. | 9 is less than 12. / [Ali] was faster.",
+  "2bbf174b53": "Very quick things / take *seconds*. | A blink takes [seconds].",
+  "231cc06e57": "Long things / take *hours*. | A school day takes [hours].",
+  "058ba67f6b": "Short things / take *minutes*. | Lunch takes [minutes].",
+  "1def4c2c08": "A *minute* is longer / than a second. | [1 minute] is longer.",
+  "63deb2252b": "Very quick things / take *seconds*. | Washing hands takes / about 20 [seconds].",
+  "85b04920ec": "60 seconds / make *1 minute*. | It is [true].",
+  "ff9aac40e2": "The *s* means seconds. | The stopwatch shows / [12] seconds.",
+  "d08ab15f1e": "*Least time* / is fastest. | 9 seconds is the least. / [Sara] was fastest.",
+  "7ae3a2c4e3": "Very quick things / take *seconds*. | [Clap] and [jump] / take seconds."
+ }
+}

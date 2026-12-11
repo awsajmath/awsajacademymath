@@ -1,0 +1,29 @@
+{
+ "slug": "g1-10-more-10-less",
+ "lines": {
+  "3114a74457": "Give the split: 5 is 2 and 3 is written. Student does 12 − 2, then 10 − 3.",
+  "d3f1017987": "Say it first: count 3, 6, 9 together twice. Then ask, what is 3 more than 9?",
+  "b40ece2362": "Choice of 2: first compare a long and a very short pencil, lined up. Then this pair.",
+  "fd3a676ff7": "Give the split: 7 is 2 and 5 is written. Student makes 10, then adds 5.",
+  "bcb9ab72df": "Say it first: count 10, 20 together twice. Then ask, what comes next?",
+  "6b8436a4f5": "Smaller: 2 tens and 3 ones first. Say tens, then ones. Then 56.",
+  "ccbcb30aee": "Smaller: 1 less than 7 first, then 1 less than 17.",
+  "bc2e7a140e": "Prerequisite first: say 56 is 5 tens and 6 ones. Then 1 more ten, 1 less ten.",
+  "09fa67ebdf": "Smaller: 10 more than 12 first. Then 10 less and 10 more than 32.",
+  "57109a54eb": "Fewer: find only 10 more (down a row) first. Then 10 less.",
+  "6ac3b57cfa": "Smaller: 10 more than 9 first (add 1 rod). Then 29.",
+  "5fdfd78b3b": "Choice of 2: show 34 and 43. Ask, which is 10 more than 33?",
+  "db58a34978": "Fewer: do only the first 2 sentences (10 more and 10 less than 23). Leave the missing starts.",
+  "2ef8b5a5b1": "Fewer: do 15 dh and 22 dh only. Say 1 ten less for each.",
+  "db62a3886a": "Fewer: do the 24 row only. Find 10 more first, then 10 less.",
+  "daeae2f110": "Give the first step: the ones are written (5 and 2). Student does the tens only.",
+  "c3fc984a3d": "Fewer: find Kim only (10 more than 27). Then Jo.",
+  "8a72d03426": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5c0daa50f8": "Prerequisite first: say 45 is 4 tens and 5 ones. Then 1 ten less, 1 ten more.",
+  "e3155d2b29": "Smaller: 10 more than 7 first. Then 10 less and 10 more than 47.",
+  "e772cc5e14": "Fewer: find only the box after 16. Ask, what are the ones?",
+  "ed2267390a": "Choice of 2: show 40 and 46. Ask, which has 6 ones?",
+  "0737a2ae3c": "Give the first step: 56 and 66 are written. Student looks at the ones, then says true or false.",
+  "f145ebc9a5": "Fewer: do row 1 only. Give the middle number 48; student finds 10 more."
+ }
+}

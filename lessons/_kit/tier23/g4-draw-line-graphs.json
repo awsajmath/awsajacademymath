@@ -1,0 +1,29 @@
+{
+ "slug": "g4-draw-line-graphs",
+ "lines": {
+  "94215dcde9": "Give the split: 31 is 1 and 30 is written. Student does 79 + 1, then adds 30.",
+  "e7a0b31a10": "Smaller: 1 km = 1,000 m first. Then 3 km: 1,000 + 1,000 + 1,000.",
+  "4415a2f18c": "Give the first step: 125 + 5 = 130 is written. Student counts on to 180.",
+  "ede4f32c95": "Choice of 2: is 734 closer to 730 or 740? Point on a line from 730 to 740.",
+  "85ed48b3fd": "Pattern first: say 5, 10, 15 together. Then 20 and 25.",
+  "543606658e": "Smaller: plot (1, 2) first, finger across then up. Then (3, 4).",
+  "21f6fdc18a": "Point: cover all columns but 10 am. Student reads the number.",
+  "49a65ebe8f": "Choice of 2: point to the axis across and the axis up. Ask, where does time go?",
+  "2b4de0c7a0": "Fewer: plot weeks 3 and 4 only. Cover the other columns.",
+  "2b00de4502": "Choice of 2: 1s or 10s? Count 0 to 90 in 10s on fingers.",
+  "9113a23147": "Fewer: plot days 1 and 2 only. Then write the 2 titles.",
+  "456dc1d384": "Choice of 2: 10s or 100s? Count 0 to 80 in 10s.",
+  "db80963b36": "Point: touch the 50 line, then the 60 line. Ask, where is 51?",
+  "bb57158b85": "Fewer: do sentence 1 only. Point to the time axis on a graph.",
+  "27afb49db6": "Fewer: plot weeks 1 and 2 only. Cover the other columns.",
+  "936b321f44": "Choice of 2: trace across and up with a finger. Ask, where does time go?",
+  "dc844fb437": "Pattern first: 0, 20, 40. Ask, what is the jump? Then add 20.",
+  "7f8c00c28c": "Fewer: plot 8 am and 10 am only (24, 27). Count up in 2s from 20.",
+  "0f88d2993c": "Choice of 2: 10s or 100s? Count 0 to 900 in 100s.",
+  "6c3c2556bf": "Fewer: do step 1 only: number the axis 0, 5, 10 ... 50.",
+  "173cc1bcd2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "01ad7ddbdc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "836ef5067e": "Pattern first: say 0, 10, 20, 30, 40, 50. Ask, which one did Ali miss?",
+  "21d1ac5fe3": "Fewer: do hour 1 only, 50 − 10 = 40. Then count back in 10s."
+ }
+}

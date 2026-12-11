@@ -1,0 +1,30 @@
+{
+ "slug": "g3-patterns-on-the-multiplication-table",
+ "scripts": {
+  "b9ce423e3b": "7 groups of *0* / is nothing. | 7 × 0 = [0].",
+  "bb63858fb2": "3 *groups* of 6. / I count in 6s. | 6, 12, [18]. / 3 × 6 = [18].",
+  "e48ad11f03": "1 of 4 *equal parts* / is shaded. | It is [1 fourth].",
+  "0ea8c01db4": "13 ones is 1 ten, 3 ones. / I *exchange* 10 ones for 1 ten. | 6 + 7 = [13]. / 40 + 30 + 10 = [80]. / 46 + 37 = [83].",
+  "28b44aa8c2": "4 *more* than 12: / I count on 4. | 13, 14, 15, [16]. / 4 more than 12 is [16].",
+  "e3a14179f7": "*Even* numbers end in / 0, 2, 4, 6 or 8. | 14 ends in 4. / 14 is [even].",
+  "a1bc633be4": "3 *groups* of 5. | 5, 10, [15]. / 3 × 5 = [15].",
+  "6da1cddafe": "Each step down / adds *1 more group*. | Odd × odd is [odd]. / One even factor: / the product is [even].",
+  "7d85a26814": "Each step down / is *1 more group* of 5. | They go up by [5]. / They end in [5] or [0].",
+  "7fd861aabc": "4 is 2 twos. / The 4 column is *double* / the 2 column. | 2 × 3 = 6. / 4 × 3 = [12]. / 12 is double 6.",
+  "92346afacb": "An *even* factor / makes equal pairs. | Odd × odd = [odd]. / Even × odd = [even].",
+  "2f581a326d": "Each step down / *adds 3*. | 15 + 3 = [18]. / The numbers are / [18], [21] and [24].",
+  "d5c48e8752": "6 is *even*. / An even factor / makes the product even. | 6 × 7 = [42]. / It is [even].",
+  "b0b363c8be": "*Turned-around* facts / are the same array. | [6 × 2], [4 × 3] / and [3 × 4]. / I found [3] twelves.",
+  "2841573048": "10 is 2 fives. / 10 groups is *double* 5 groups. | 5 × 4 = 20. / 10 × 4 = [40], double. / I circle [Yes].",
+  "8aa66692e4": "Each step down / *adds 2*. | 4, [6], [8].",
+  "4c0c914e9d": "10 groups make / *whole tens*. | Every product / ends in [0].",
+  "38dc933d87": "*Add 9* is add 10, / then take away 1. | [45], [54], [63]. / The ones go [down] by 1.",
+  "d8b0cd6c82": "6 is 2 threes. / 6 groups is *double* 3 groups. | 3 × 4 = [12]. / 6 × 4 = [24]. / I circle [Yes].",
+  "ccdcb7268a": "Each step down / *adds 4*. | 12, [16], [20].",
+  "6d16c4859a": "8 is *even*. / An even factor / makes the product even. | 5 × 8 = [40]. / It is [even].",
+  "ab3e2c33cb": "Both factors odd: odd. / One *even* factor: even. | 3 × 7 is [odd]. / 4 × 7 is [even]. / 2 × 9 is [even].",
+  "87c3a05c84": "*Turned-around* facts / are the same array. | [8 × 3], [6 × 4] / and [4 × 6]. / I found [3] twenty-fours.",
+  "31db2bf188": "*Odd* × odd = odd. | 7 is [odd]. 9 is [odd]. / 7 × 9 = [63]. / The product is [odd].",
+  "9c87caedff": "An even number of fives / makes *tens*. | 10, 20, 30, 40. / It ends in [0]."
+ }
+}

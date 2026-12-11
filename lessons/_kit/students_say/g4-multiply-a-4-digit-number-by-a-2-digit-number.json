@@ -1,0 +1,30 @@
+{
+ "slug": "g4-multiply-a-4-digit-number-by-a-2-digit-number",
+ "scripts": {
+  "99547f79db": "9 × 7 is / 1 group of 7 / *less* than 10 × 7. | 70 − 7 = [63]. / 9 × 7 = [63].",
+  "e89eb25c3c": "I *split* 37 / into 30 and 7. | 30 × 4 = [120]. / 7 × 4 = [28]. / 37 × 4 = [148].",
+  "dee2ae3997": "47,382 is between / 47,000 and 48,000. / It is *before halfway*. | 47,382 rounds / to [47,000].",
+  "981b2c80fd": "The parts are *eighths*. / The denominator stays 8. | 3 eighths + 2 eighths / = [5] eighths.",
+  "409a8dd13d": "I multiply / each digit *by 2*. | 2,313 × 2 = [4,626].",
+  "e376c6edd2": "× 30 is *× 3*, / then *× 10*. | 2,313 × 3 = [6,939]. / 2,313 × 30 = [69,390].",
+  "734bd2b4eb": "2,313 is *about* 2,000. / 32 is *about* 30. | 2,000 × 30 = [60,000].",
+  "640bdc2c53": "I multiply by the *ones*, / then by the *tens*. / Then I add. | Line 2 starts / with a [0 placeholder] / because it is × [3 tens].",
+  "9c1b310040": "21 is 1 and 20. / I multiply by the *ones*, / then by the *tens*. | 2,342 × 1 = [2,342]. / 2,342 × 20 = [46,840]. / Add: [49,182].",
+  "1f8ada5948": "I *estimate* 60,000. / × 2 ones, then × 3 tens. | [4,626] + [69,390] / = [74,016].",
+  "548ba6b705": "4 × 3 = 12. / I *exchange* 10 ones / for 1 ten. | 6,324 × 3 = [18,972]. / 6,324 × 30 = [189,720]. / Add: [208,692].",
+  "3b14734eac": "I multiply by the *ones*, / then by the *tens*. | [3,142] + [62,840] / = [65,982].",
+  "fb54e38f17": "The 4 in 42 / is *4 tens*. / So it is × 40. | 2,541 × 40 = [101,640]. / I circle [False].",
+  "815a0555f9": "4,958 is *about* 5,000. / 26 is *about* 30. | 5,000 × 30 = [150,000]. / I circle [b].",
+  "f94b99797d": "I multiply by the *ones*, / then by the *tens*. | [29,748] + [99,160] / = [128,908].",
+  "f9b82ceb20": "I multiply by the *ones*, / then by the *tens*. | [6,396] + [21,320] / = [27,716].",
+  "e499162656": "I multiply by the *ones*, / then by the *tens*. | [6,408] + [32,040] / = [38,448].",
+  "7803f78eab": "× 20 is *× 2*, / then *× 10*. | 1,423 × 2 = [2,846]. / 1,423 × 20 = [28,460].",
+  "9d42cdef63": "I *estimate* 80,000. / × 4 ones, then × 2 tens. | [14,064] + [70,320] / = [84,384].",
+  "d36778251d": "I compare each product / *with 100,000*. | 4,000 × 30 = [120,000]. / 5,100 × 21 = [107,100]. / I circle [a] and [c].",
+  "10c1088cdb": "24 boxes, QR 1,250 *each*. / *Each* means I multiply. | 1,250 × 24 = [30,000]. / The school pays QR [30,000].",
+  "b938c4b4db": "I multiply, / then I *subtract* to compare. | A: [32,830] km. B: [29,760] km. / Plane [A] flies / [3,070] km farther.",
+  "125fa2fd26": "I multiply by the *ones*, / then by the *tens*. | [1,234] + [24,680] / = [25,914].",
+  "696394b335": "The 2 in 24 / is *2 tens*. / So it is × 20. | 5,402 × 20 = [108,040]. / Kim forgot the 0. / I circle [False].",
+  "d01fb356d9": "The 3 in 34 / is *3 tens*. / So it is × 30. | The mistake is [a]: / the [0 placeholder] is missing."
+ }
+}

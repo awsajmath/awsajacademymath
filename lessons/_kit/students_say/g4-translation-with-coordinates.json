@@ -1,0 +1,30 @@
+{
+ "slug": "g4-translation-with-coordinates",
+ "scripts": {
+  "5e0f79280f": "7 × 9 is / 7 × 10 *take away* 7. | 70 − 7 = [63]. / 7 × 9 = [63].",
+  "7094c49142": "100 cm make *1 m*. | 3 × 100 = [300]. / 3 m = [300] cm.",
+  "e842941c3b": "*Acute* is less / than a right angle, 90°. | 35° is less than 90°. / It is [acute].",
+  "d38c374975": "I multiply the *tens*, / then the *ones*. | 20 × 4 = [80]. / 3 × 4 = [12]. / 23 × 4 = [92].",
+  "fcc926e9a9": "*Across* first, / then *up*. | Across 4, up 3. / A is at [(4, 3)].",
+  "b7dcf0ee76": "A *translation* is a slide. / No turn, no flip. | A translation is a [slide].",
+  "68d087091e": "I count the *jumps*, / not the dots. | A to B is [4] squares.",
+  "cec2de90d4": "*Right* changes x. / *Up* changes y. | 5 squares right: / only [x] changes.",
+  "57fb94faa4": "*Right* changes x. / y stays the same. | 1 + 4 = [5]. / The new point is [(5, 4)].",
+  "b5d6a18e05": "*Right* changes x. / *Up* changes y. | 9 + 1 = [10]. / 6 + 2 = [8]. / The new point is [(10, 8)].",
+  "e50d510334": "*Every vertex* moves / 3 right and 5 up. | (1, 1) moves to [(4, 6)]. / The others are [(7, 6)], / [(7, 8)] and [(4, 8)].",
+  "a795d28097": "*Left* and *down* / make the numbers less. | 9 − 1 = [8]. / 6 − 2 = [4]. / The new point is [(8, 4)].",
+  "78e17ae723": "*Right* adds to x. / *Down* takes away from y. | 2 + 4 = [6]. / 7 − 3 = [4]. / The new point is [(6, 4)].",
+  "c31333a07b": "*Right* changes x, / not y. | 3 + 4 = [7]. / The new point is [(7, 2)]. / Tiny is [False].",
+  "35ca81e54c": "To *undo* a move, / do the opposite: / 5 left, 2 down. | 8 − 5 = [3]. / 9 − 2 = [7]. / It started at [(3, 7)].",
+  "86545db7c6": "*Right* changes x. / y stays the same. | 2 + 3 = [5]. / The new point is [(5, 3)].",
+  "14967e10e3": "*Down* changes y. / x stays the same. | 7 − 2 = [5]. / The new point is [(6, 5)].",
+  "f7447ab895": "*Every vertex* / moves 4 right. | [(5, 2)], [(7, 2)] / and [(5, 5)].",
+  "2abb7139d8": "*Left* takes away from x. / *Up* adds to y. | 4 − 2 = [2]. / 5 + 3 = [8]. / I circle [b], (2, 8).",
+  "9c7d4b7dd5": "*Right* adds to x. / *Down* takes away from y. | 15 + 10 = [25]. / 20 − 5 = [15]. / The new point is [(25, 15)].",
+  "54d14e8181": "x goes 2 to 6. / y goes 3 to 5. / I count the *change*. | A moves [4] right / and [2] up.",
+  "8a2db03c48": "*Add 3* to each x. / *Add 4* to each y. | [(5, 5)], [(9, 5)], / [(9, 8)] and [(5, 8)].",
+  "e29116699c": "*Right* changes x, / not y. | 3 + 5 = [8]. / The new point is [(8, 8)].",
+  "c7c1139784": "*Right* adds to x. / *Up* adds to y. | 5 + 2 = [7]. / 3 + 4 = [7]. / The new point is [(7, 7)].",
+  "f80876facc": "*Left* and *down* / make the numbers less. | 8 − 3 = [5]. / 6 − 5 = [1]. / The new point is [(5, 1)]."
+ }
+}

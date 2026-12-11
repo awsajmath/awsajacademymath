@@ -1,0 +1,31 @@
+{
+ "slug": "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+ "scripts": {
+  "4620d0886b": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "82870074e8": "A rod is *1 ten*. / Count tens, then ones. | [3] tens and [7] ones / is [37].",
+  "48222c6d63": "Start with the *biggest coin*. / Then count on. | 10, 20, 25, / [26] dirhams.",
+  "37352c0f9a": "Take away 5 / to *get to 10*. / 8 is 5 and 3. | 15 − 5 = 10. / 10 − 3 = [7].",
+  "b965c77679": "2 *equal parts*. / 1 part is shaded. | It is / [1 half].",
+  "dd74ebe60f": "4 *equal parts*. / 1 part is shaded. | It is / [1 fourth].",
+  "f290027499": "I count *all* the equal parts. / Then the shaded parts. | [4] equal parts. / [2] parts shaded.",
+  "d6a52733cd": "4 *equal parts*. / 1 part is shaded. | It is / [1 fourth].",
+  "40b1191dde": "Same whole. / 2 fourths fill / *1 half*. | 1 half is / the same amount as / [2 fourths].",
+  "775bfa2555": "Same whole. / 2 fourths cover / the *same amount* as 1 half. | 1 half is / the same amount as / [2 fourths].",
+  "563df77774": "2 fourths is / 2 of the 4 *equal parts*. | I color [2] parts. / It is the [same amount] / as 1 half.",
+  "fad5f97f87": "2 fourth groups / make *1 half* group. | 1 half of 8 is [4]. / 2 fourths of 8 is [4].",
+  "9ac8303376": "Same circle. / 1 half and 2 fourths / cover the *same amount*. | I circle [Yes].",
+  "8262a449ab": "4 *equal parts*. / 2 are shaded. / That is 2 fourths. | 2 fourths is / the same as [1 half].",
+  "3a69532a04": "16 in 4 *equal groups*. / Each group has 4. | 2 fourths of 16 / is 4 + 4 = [8].",
+  "4ce432104f": "More equal parts means / *smaller parts*. | 2 fourths is / the same as 1 half. / I circle [No].",
+  "b94acc968a": "1 half is 1 of 2 parts / or *2 of 4* parts. | I circle / [A], [B] and [D].",
+  "bccf9f698a": "1 half is 1 of / 2 *equal groups*. | 12 in 2 equal groups. / 1 half of 12 / is [6].",
+  "8df5fb8268": "2 fourths is / the *same amount* / as 1 half. | I color [1 part]. / That is 1 half.",
+  "74c19457f4": "Same whole. / 1 half and 2 fourths / are the *same amount*. | I color [1] of 2 / and [2] of 4. / They are the [same amount].",
+  "22d9900d91": "2 fourths is / 2 of the 4 *equal parts*. | I color / [2] parts.",
+  "1065f4b5c7": "Same size circles. / 1 half and 2 fourths / are the *same amount*. | I color [1] part / and [2] parts. / It is the [same amount].",
+  "c248d22402": "12 in 4 *equal groups*. / Each group has 3. | 2 fourths of 12 / is 3 + 3 = [6]. / Same as 1 half.",
+  "0a1f295e79": "8 in 4 *equal groups*. / Each group has 2. | 2 fourths of 8 / is 2 + 2 = [4] dirhams.",
+  "de6ceb3c2a": "20 in 4 *equal groups*. / 2 fourths is 1 half. | 1 half of 20 / is [10]. / 2 fourths of 20 is [10].",
+  "6bcc84a257": "2 fourths fill / *1 half*. | 1 half = / [2] fourths."
+ }
+}

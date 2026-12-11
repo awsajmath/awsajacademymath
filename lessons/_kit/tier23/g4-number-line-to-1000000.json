@@ -1,0 +1,32 @@
+{
+ "slug": "g4-number-line-to-1000000",
+ "lines": {
+  "8894f1f558": "Prerequisite first: 10 × 7 = 70. Then take away 1 seven for 9 × 7.",
+  "2e276cfc55": "Smaller: 100 more than 950 first (1,050). Then 100 more than 83,950.",
+  "79da07137e": "Smaller: 6 + 3 = 9 first, so 600 + 300 = 900. Then add the 50.",
+  "722079a157": "Pattern first: 4 × 8 = 32, 4 × 9 = 36. Then 36 ÷ 4.",
+  "5fc205956c": "Smaller: 100 ÷ 10 = 10 first. Then 100,000 ÷ 10.",
+  "08188c3e3e": "Prerequisite first: half of 10 is 5. Then half of 10 thousand.",
+  "d12d153488": "Pattern first: 1,000 ÷ 10 = 100, 10,000 ÷ 10 = 1,000. Then 1,000,000 ÷ 10.",
+  "91c7bc8673": "Smaller: a 0 to 10 line with 10 spaces first: each space is 1. Then 0 to 1,000,000.",
+  "38682c828a": "Prerequisite first: 10 ÷ 10 = 1, then 1,000,000 ÷ 10. Tally the spaces first.",
+  "bed1ae6ec6": "Give the first step: each interval is 20,000. Student counts up 3 spaces from 200,000.",
+  "ddd56120f1": "Give the first step: each interval is 2,000. Student counts up from 60,000.",
+  "0ceb044990": "Say it first: count in 50,000s to 300,000 aloud. Then touch each space to the arrow.",
+  "e1a47676ca": "Prerequisite first: 4 groups of 250 make 1,000. Then count up from 4,000 in 250s.",
+  "cef8bc2141": "Choice of 2: is the arrow near 30,000 or near 35,000? Find the midpoint first.",
+  "20eaaf8380": "Prerequisite first: count the spaces (5), not the marks. Then 1,000,000 ÷ 5 = 200,000.",
+  "e195b86a05": "Smaller: the midpoint of 0 and 100 first (50). Then of 400,000 and 500,000.",
+  "ac86511238": "Give the first step: each interval is 10,000. Student counts 7 spaces.",
+  "a06106ffc2": "Give the first step: each interval is 100,000. Student counts 4 spaces.",
+  "c655775ed8": "Give the first step: each interval is 10,000. Student counts 6 spaces from 300,000.",
+  "51b7a86117": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ba424972ab": "Fewer: label only mark 3 first. Give the step: each interval is 10,000.",
+  "e77c83dfc7": "Prerequisite first: 4 groups of 250,000 make 1,000,000. Then count 3 spaces.",
+  "aaf02c7fca": "Partly done: 500,000 and 600,000 are labeled. Student finds the midpoint between them.",
+  "66862fbaef": "Choice of 2: show only a) 220,000 and c) 280,000. Ask, which mark is the arrow near?",
+  "bb0d37deac": "Smaller: the midpoint of 0 and 1,000 first (500). Then of 1,000 and 2,000.",
+  "d0ccddc17f": "Fewer: 2 intervals of 20,000 first (40,000). Then count up for all 5.",
+  "a9178861a5": "Give the first step: each interval is 1,000. Student counts 3 spaces from 50,000."
+ }
+}

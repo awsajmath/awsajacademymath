@@ -1,0 +1,30 @@
+{
+ "slug": "g5-scale-drawing",
+ "lines": {
+  "135202aaf1": "Give the fact: 6 × 8 = 48 is written. Student says 48 ÷ 6.",
+  "90baf978ec": "Smaller: 3 × 3 = 9 first (3 rows of 3). Then 6 × 6.",
+  "4ebba7e6ee": "Give the first step: 180 − 60 = 120 is written. Student takes away 5.",
+  "3b73e80f6e": "Partly done: 1,000 × 4 = 4,000 and 200 × 4 = 800 are written. Student does 5 × 4 and adds.",
+  "b9929393c6": "Give the fact: 5 × 6 = 30 is written. Student says 30 ÷ 5.",
+  "eafe843859": "Point: student touches each square on the long side and says 1, 2, 3, 4.",
+  "f41a57f6da": "Prerequisite first: half of 14 = 7, half of 2 = 1. Then half of 15 = 7.5.",
+  "e92565a612": "Prerequisite first: count in 2s: 2, 4, 6, 8. Then say 4 squares is 8 m.",
+  "ddc2071b65": "Smaller: a 4 cm side first (4 ÷ 2 = 2 squares). Then 12 cm.",
+  "87695e429c": "Choice of 2: show only A and B. Ask, are both sides × 2?",
+  "ca8f709cd7": "Fewer: find the long side only (4 × 5 = 20 m). Then the short side.",
+  "ef833038b1": "Give the first step: 6 ÷ 3 = 2 squares is written. Student does 30 ÷ 3.",
+  "81bb6bc80d": "Prerequisite first: turn a cut-out A. Ask, is it the same shape? Then compare A and B.",
+  "0491c18024": "Fewer: do the 3 cm row only (12 ÷ 3 = 4). Then 4 cm.",
+  "4e69a5cc79": "Give the fact: 1 square is 4 m, 2 squares are 8 m. Student finds 5 squares.",
+  "4fc8199be4": "Smaller: 4 cm first (4 ÷ 2 = 2 squares). Then 10 cm.",
+  "4b7c2bec19": "Give the first step: 8 ÷ 4 = 2 squares is written. Student does 20 ÷ 4.",
+  "015dcacd25": "Give the first step: the perimeter is 26 squares. Student does 26 × 5.",
+  "e5c8f8a7bd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7f88bec3c1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1d77645388": "Smaller: a 10 cm side first (10 ÷ 5 = 2 squares). Then 15 cm.",
+  "02365da51d": "Smaller: 3 squares first (3 × 10 = 30 m). Then 6 squares.",
+  "85f159deeb": "Choice of 2: show only A, B and D. Ask, which has both sides × 2?",
+  "0d2152a328": "Prerequisite first: 1 square is 2 m, so half a square is 1 m. Then 3 m.",
+  "567303ce40": "Fewer: find the long side only (6 × 2 = 12 m). Then the short side."
+ }
+}

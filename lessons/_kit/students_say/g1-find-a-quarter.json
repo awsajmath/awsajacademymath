@@ -1,0 +1,30 @@
+{
+ "slug": "g1-find-a-quarter",
+ "scripts": {
+  "c912df3d37": "7 needs 3 / to *make 10*. / 7 is 3 and 4. | 7 + 3 = 10. / 10 + 4 = [14]. / Double 7 is [14].",
+  "5a821d4170": "The digit's *place* / gives its value. | 6 tens and 2 ones / is [62].",
+  "de5dbb3554": "A rod is *1 ten*. / Count the ten first. | 1 ten and 6 ones / is [16].",
+  "7b7cf43508": "Subtract *tens* / like ones. / 5 − 3 = 2. | 5 tens − 3 tens / = [2] tens / = [20].",
+  "c153103058": "*Half* is 1 of / 2 equal groups. | 4 and 4. / Half of 8 is [4].",
+  "b52d88d390": "4 equal parts, / 1 shaded, / is *1 fourth*. | I circle [yes].",
+  "81066cbc08": "I share / *one at a time*. | 2, 2, 2 and 2. / [2] on each plate.",
+  "124eb09276": "4 equal parts, / 1 shaded, / is *1 fourth*. | I circle [yes].",
+  "376a3935b8": "A *fourth* is 1 of / 4 equal groups. | 12 shared into 4 / is 3 each. / A fourth of 12 is [3].",
+  "6ac84709c5": "I *share* / into 4 equal groups. | 5 in each group. / A fourth of 20 is [5].",
+  "684e6d2b16": "4 equal rows. / 1 row is / a *fourth*. | 4 in each row. / A fourth of 16 is [4].",
+  "22493f33e7": "4 equal groups. / 1 plate is / a *fourth*. | 2 on each plate. / A fourth of 8 is [2].",
+  "1b41755186": "*Half of a half* / is a fourth. | Half of 12 is [6]. / Half of 6 is [3]. / A fourth of 12 is [3].",
+  "9dc39367ec": "4 is *half* of 8, / not a fourth. | A fourth of 8 is [2]. / I circle [False].",
+  "d7f0dc07ce": "4 *equal parts* / make 20. | 5, 10, 15, 20. / A fourth of 20 is [5].",
+  "927b576385": "4 equal groups. / 1 plate is / a *fourth*. | 1 on each plate. / A fourth of 4 is [1].",
+  "86777bd91d": "The bar has / 4 *equal parts*. | 2 in each part. / A fourth of 8 is [2].",
+  "e2e927ef73": "4 equal rows. / 1 row is / a *fourth*. | 3 in each row. / A fourth of 12 is [3].",
+  "64829e347e": "4 *equal parts* / make 16. | 4, 8, 12, 16. / A fourth of 16 is [4].",
+  "2f74591505": "A fourth is / *half of a half*. | A fourth of 8 is [2]. / Half of 16 is [8]. / A fourth of 16 is [4].",
+  "6e42d5374e": "1 part is 2. / All 4 parts / are *equal*. | 2, 4, 6, 8. / The number is [8].",
+  "b64dbffea5": "I *share* / into 4 equal groups. | 4 in each group. / A fourth of 16 is [4].",
+  "cad4def879": "4 equal parts, / 1 shaded, / is *1 fourth*. | I circle [A], / [one fourth].",
+  "29f2c411f8": "4 groups of 5 / *make 20*. | A fourth of 20 is 5. / [Mona] is right.",
+  "852d1a3d6e": "1 part is 3. / All 4 parts / are *equal*. | 3, 6, 9, 12. / The number is [12]."
+ }
+}

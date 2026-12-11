@@ -1,0 +1,30 @@
+{
+ "slug": "g4-subtract-from-a-mixed-number-breaking-the-whole",
+ "lines": {
+  "6283ac517e": "Give the fact: 5 × 8 = 40 is written. Student adds 2 more eights.",
+  "f96906054e": "Pattern first: count in 6s to 36 together. Then check 12 and 16 only.",
+  "67145695d3": "Fewer: 3:40 to 4:00 only (20 minutes). Then on to 4:15.",
+  "acf92a99f2": "Choice of 2: 6,000 or 7,000. Ask, is 6,482 before or after 6,500?",
+  "859c14e27a": "Act it out: fold a strip into 5 equal parts. Count the fifths.",
+  "4c1a2c261f": "Smaller: 1 = 3 thirds, then 2 = 6 thirds. Then 4 wholes.",
+  "5a74a8c4db": "Give the first step: 2 thirds = 4 sixths is written. Student subtracts 1 sixth.",
+  "e53de7d523": "Prerequisite first: 1 whole = 4 fourths. Then 2 and 1 fourth = 1 and 5 fourths.",
+  "36b2b4aa86": "Give the first step: 2 and 3 twelfths = 1 and 15 twelfths is written. Student does 15 − 5.",
+  "a7230f990b": "Give the first step: 2 and 2 tenths = 1 and 12 tenths is written. Student does 12 − 7.",
+  "632635abe8": "Smaller: 1 and 1 sixth − 5 sixths first (2 sixths). Then 3 and 1 sixth.",
+  "940e50efc8": "Give the first step: 2 thirds = 4 sixths is written. Student breaks a whole, then subtracts.",
+  "b7ce9fbe18": "Give the first step: 1 seventh = 2 fourteenths and 6 sevenths = 12 fourteenths are written. Ask, which is not enough?",
+  "9e6ed66751": "Give the first step: 4 and 2 sixths = 3 and 8 sixths is written. Student does 8 − 5.",
+  "504217b0d1": "Choice of 2: is 1 fifth enough to take 4 fifths? Yes or no. Then break a whole.",
+  "f313e98f1b": "Smaller: 1 and 1 third − 2 thirds first (2 thirds). Then 2 and 1 third.",
+  "de1015f000": "Give the first step: 5 and 1 tenth = 4 and 11 tenths is written. Student does 11 − 8.",
+  "5f150fc934": "Fewer: do step 1 only: 4 and 1 sixth − 5 sixths. Then step 2.",
+  "691aae3cd7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7cde6c1266": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1f9f81610c": "Smaller: 1 and 1 fourth − 3 fourths first (2 fourths). Then 3 and 1 fourth.",
+  "85e57ca85b": "Choice of 2: show only 3 and 4 fifths and 4 and 1 fifth. Ask, is 2 fifths enough to take 3 fifths?",
+  "22f34bc77a": "Give the first step: 4 fifths = 8 tenths is written. Student breaks a whole, then subtracts.",
+  "26a06a24f5": "Give the first step: 1 third = 3 ninths is written. Student breaks a whole, then subtracts.",
+  "3188f42c67": "Prerequisite first: ask, does taking away make it more or less? Then is 1 eighth enough to take 3 eighths?"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "g1-compare-number-sentences",
+ "scripts": {
+  "4620d0886b": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "012720f2a4": "I count the *tens*, / then the ones. | [3] tens / and [6] ones / is [36].",
+  "2e17834720": "*10 more*: / the tens digit / goes up 1. | 4 tens + 1 ten / = [5] tens. / 10 more than 47 is [57].",
+  "ca9dba418b": "A *square* / has 4 sides. | I circle / [the square].",
+  "10a63f926e": "The tens are the same. / I compare / the *ones*. | 8 is greater than 6. / [28] is greater.",
+  "3aedac74e6": "I add the *ones*, / then the tens. | 4 + 5 = [9]. / 1 + 2 = [3] tens. / 14 + 25 = [39].",
+  "cf874527e5": "*Equal* means / the same amount. | 40 + 5 = [45]. / I circle [Yes].",
+  "7df045039f": "I compare / the *whole side*, / not one number. | 3 + 6 is 9. / 7 + 1 is 8. / 9 is [greater than] 8.",
+  "ac1cb4845b": "The bar shows / the *whole side*. / The longer bar is greater. | 3 + 6 = [9]. / 7 + 1 = [8]. / 3 + 6 [>] 7 + 1.",
+  "52f9fdd25a": "14 is the same. / So the *other part* / decides. | 7 is less than 9. / 14 + 7 [<] 14 + 9.",
+  "63e1e2f206": "Different parts / can make / the *same whole*. | 5 + 4 = [9]. / 6 + 3 = [9]. / 5 + 4 [=] 6 + 3.",
+  "329e81a6c3": "I *take away* more, / so less is left. | 9 − 3 = [6]. / 9 − 4 = [5]. / 9 − 3 [>] 9 − 4.",
+  "32a477ed20": "Both start at 45. / I *take away* more, / so less is left. | 45 − 24 is less. / 45 − 11 [>] 45 − 24. / I circle [No].",
+  "d562ca6b2f": "*Add* makes it more. / *Take away* makes it less. | 14 − 5 = [9]. / 14 + 5 = [19]. / They are not equal: [No].",
+  "15f9435bca": "The bar shows / the *whole side*. / The longer bar is greater. | 4 + 3 = [7]. / 4 + 5 = [9]. / 4 + 3 [<] 4 + 5.",
+  "a46ade39f6": "22 is the same. / So the *other part* / decides. | 7 is greater than 4. / 7 + 22 [>] 4 + 22.",
+  "1d43487442": "*Equal* means / both sides / are the same amount. | 12 + 6 = [18]. / 17 is not 18. / It is [False].",
+  "6b1422b284": "*Add* makes it more. / *Take away* makes it less. | 38 + 12 = [50]. / 38 − 12 = [26]. / 50 is [greater than] 26.",
+  "54c435e971": "13 is the same. / So the *other part* / decides. | 5 is less than 9. / 13 + 5 [<] 13 + 9.",
+  "74b0511f3b": "*Equal* means / both sides / are the same amount. | 20 − 7 = [13]. / 8 + 5 = [13]. / It is [True].",
+  "bcbf7cc827": "One part is 1 less. / One part is 1 more. / The *whole stays* the same. | 30 + 4 = [34]. / 29 + 5 = [34]. / 30 + 4 [=] 29 + 5.",
+  "6295a8cd85": "I cross out, / then count *what is left*. | 10 − 5 = [5]. / 9 − 4 = [5]. / 10 − 5 [=] 9 − 4.",
+  "b774a42148": "Both start at 20. / I *take away* less, / so more is left. | 20 − 5 [>] 20 − 6.",
+  "a6ba984ceb": "*Equal* means / both sides / are the same amount. | 10 + 5 = [15]. / 16 is not 15. / It is [False].",
+  "394e8bf168": "*Equal* means / both sides / are the same amount. | 20 − 7 = [13]. / 8 + 5 = [13]. / It is [True].",
+  "33da7da2e6": "65 is the same. / So the *other part* / decides. | 17 is greater than 16. / 65 + 17 [>] 65 + 16. / [Sam] has more."
+ }
+}

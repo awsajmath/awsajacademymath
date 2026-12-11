@@ -1,0 +1,31 @@
+{
+ "slug": "g4-multiply-a-non-unit-fraction-by-an-integer",
+ "lines": {
+  "893c8f0e63": "Give the fact: 4 × 7 = 28. Student doubles it for 8 × 7.",
+  "00ba2d5a6c": "Choice of 2: 4,600 or 4,700? Give the halfway point, 4,650, first.",
+  "0a00039a9f": "Give the first step: 9:40 to 10:00 is 20 minutes is written. Student adds 10:00 to 10:15.",
+  "1831ae9bb2": "Smaller: is 7 prime? Find its factors first. Then try 2, 3 and 5 for 29.",
+  "54397e1270": "Smaller: 1 fifth × 2 first, then 1 fifth × 3. Count the fifths.",
+  "7141d43d7f": "Smaller: 2 + 2 is 2 lots of 2. Then 2 + 2 + 2.",
+  "cd03d820b6": "Prerequisite first: 7 sevenths = 1 whole. Then 8 sevenths is 1 whole and 1 more seventh.",
+  "87ba3590df": "Prerequisite first: 2 ninths + 2 ninths = 4 ninths. Then 3 lots: 2 ninths × 3.",
+  "20f2f32243": "Smaller: 2 ninths × 2 first (4 ninths). Then × 3.",
+  "42ac89542a": "Fewer: 2 jumps of 2 sevenths first (4 sevenths). Then 4 jumps.",
+  "649359ba41": "Give the first step: 5 × 6 = 30, so 30 sixths, is written. Student finds how many wholes.",
+  "bd3d058e51": "Smaller: 1 eighth × 2 first, then 3 eighths × 2.",
+  "7d274ab497": "Prerequisite first: 2 halves = 1 whole. Then 7 halves: count 2, 4, 6 halves and 1 more.",
+  "397a47d8f9": "Fewer: do only row 1. Ask, are the parts still fifths?",
+  "e1a6d79097": "Choice of 2: show only a) and b). Ask, does the denominator change?",
+  "03f129426d": "Smaller: 1 seventh × 3 first, then 2 sevenths × 3.",
+  "a16b34efbe": "Give the first step: 3 × 5 = 15, so 15 eighths, is written. Student makes a mixed number.",
+  "6b8d111a35": "Prerequisite first: 1 seventh × 3 = 3 sevenths. Ask, do the parts change size?",
+  "8ca9e26445": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "14868129b0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "598ed76ce3": "Choice of 2: 9 twelfths or 9 fourths? Ask, does the size of the parts change?",
+  "87583d0836": "Point: touch each 4 elevenths and count the lots: 1, 2. Then write × 2.",
+  "c723be424f": "Smaller: 1 tenth × 3 first, then 3 tenths × 3.",
+  "392b17767b": "Fewer: 2 jumps of 3 fifths first (6 fifths). Then 3 jumps.",
+  "00403340bb": "Smaller: 2 pots first: 3 fourths × 2 = 6 fourths. Then 5 pots.",
+  "45d267c0a5": "Fewer: do only the first one. Give the fact: ? × 3 = 12."
+ }
+}

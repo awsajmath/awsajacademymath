@@ -1,0 +1,30 @@
+{
+ "slug": "g3-add-fractions-and-mixed-numbers",
+ "scripts": {
+  "7ae06e772c": "I start with the *greatest* note, / then count on. | QR 5, 6, 7. / The total is QR [7].",
+  "97db7f5846": "7 *groups* of 6. / 5 × 6 = 30, / and 2 more 6s is 12. | 30 + 12 = [42]. / 7 × 6 = [42].",
+  "f24098c5ca": "I *exchange* 10 ones / for 1 ten, / and 10 tens for 1 hundred. | 356 + 248 = [604].",
+  "9c6be47f37": "First I *multiply*. / Then I take away 5. | 3 × 8 = [24]. / 24 − 5 = [19]. / [19] dates are left.",
+  "5a9b8b2334": "A *mixed number* is / a whole number and a fraction. | 3 and 2 fifths / is [3] and [2 fifths].",
+  "5d019592bb": "Same size parts: / I add *the parts*. / They are still fifths. | 2 fifths + 2 fifths / = [4] fifths.",
+  "ab4fa9fec0": "5 fifths make / *1 whole*. | 7 fifths = [1 and 2 fifths].",
+  "6929aee98b": "Keep the *whole*. / Add the fractions. / The denominator stays the same. | 1 and 2 sixths + 3 sixths / = [1 and 5 sixths].",
+  "c71452e15f": "1 whole and 2 fifths / sit *side by side*. | 1 + 2 fifths / = [1 and 2 fifths].",
+  "980b8c76d2": "Keep the *whole*. / Add the sevenths. | 3 + 3 = 6. / 1 and 3 sevenths + 3 sevenths / = [1 and 6 sevenths].",
+  "85479b7790": "2 more eighths / *make 3*. / 5 is 2 and 3. | 2 and 6 eighths + 5 eighths / = [3 and 3 eighths].",
+  "7dd1a4f2bc": "Keep the *3 wholes*. / Add the eighths. | 3 + 2 = 5. / 3 and 3 eighths + 2 eighths / = [3 and 5 eighths].",
+  "8c02c582c5": "Keep the *whole*. / 1 fifth + 3 fifths / = 4 fifths. | The total is / [1 and 4 fifths]. / I circle [a].",
+  "2fccdbb2e7": "1 and 4 sevenths / needs 3 sevenths / to *make 2*. | 6 is [3] and [3]. / The total is [2 and 3 sevenths].",
+  "c6b8ef1f39": "The 1 is *1 whole*, / not 1 ninth. | 4 + 2 = 6. / The total is [1 and 6 ninths]. / Whitney is [not] right.",
+  "182ed8b8f8": "Keep the *whole*. / Add the eighths. | 1 + 5 = 6. / The total is [1 and 6 eighths].",
+  "ceb694b056": "Keep the *whole*. / Add only the fractions. | [True], [false], [true]. / 3 + 1 sixth / is [3 and 1 sixth].",
+  "b22087b1f0": "2 wholes and 3 fourths / sit *side by side*. | 2 + 3 fourths / = [2 and 3 fourths].",
+  "48c6c201de": "10 tenths make *1 whole*. / 13 tenths is 1 and 3 tenths. | 5 and 13 tenths / is [6 and 3 tenths].",
+  "f65b0c7c97": "I add the *sixths* first. / 6 sixths make 1 whole. | [9] sixths = [1 and 3 sixths]. / 1 + 1 and 3 sixths / = [2 and 3 sixths] km.",
+  "8d3a42ed1d": "1 more fifth / *makes 2*. / 3 fifths is 1 and 2. | 1 and 4 fifths + 3 fifths / = [2 and 2 fifths].",
+  "a351a1b034": "Keep the *whole*. / Add the tenths. | 3 + 6 = 9. / 2 and 3 tenths + 6 tenths / = [2 and 9 tenths].",
+  "ae18a5e635": "Keep the 4. / 3 + 5 = 8 sixths. / 6 sixths make *1 whole*. | 8 sixths is [1 and 2 sixths]. / The total is [5 and 2 sixths]. / I circle [b].",
+  "e0eb4e9663": "I shade 2 *whole* bars. / Then 4 eighths and 3 more. | 4 + 3 = 7. / The total is [2 and 7 eighths].",
+  "bdc345f1df": "1 and 7 ninths / needs 2 ninths / to *make 2*. | 5 is [2] and [3]. / The total is [2 and 3 ninths]."
+ }
+}

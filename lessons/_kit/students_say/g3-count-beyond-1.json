@@ -1,0 +1,31 @@
+{
+ "slug": "g3-count-beyond-1",
+ "scripts": {
+  "bde6d803b1": "× 4 is / *double, then double* again. | Double 7 is [14]. / Double 14 is [28]. / 7 × 4 = [28].",
+  "ea606f39af": "No tens, so I / *exchange* 1 hundred, / then 1 ten. | Ones [7], tens [4], hundreds [4]. / So 703 − 256 = [447].",
+  "cda91f2df4": "Count the *notes* first, / then the coins. | QR 1, QR 2, / and 50 dh. / It is [QR 2 and 50 dh].",
+  "9f1ca13f73": "4 straight sides / is a *quadrilateral*. | It is a [quadrilateral].",
+  "a7c43ecf39": "Each step is / *1 fifth*. | 1 fifth, 2 fifths, / [3 fifths].",
+  "ebbffcc4f8": "All *4 fourths* / make 1 whole. | 4 fourths = [1].",
+  "f2981e0177": "3 *equal parts*, / 2 shaded. | It is [2 thirds].",
+  "84729a6b5c": "All *4 fourths* / make 1 whole. | 4 fourths = [1].",
+  "2855ced4c6": "After 1, / I *keep the 1* / and count the parts again. | 1 half, 1, / [1 and 1 half], [2].",
+  "0977af9993": "5 *equal steps* / from 0 to 1: fifths. | The arrow is [3] jumps. / It is [3 fifths].",
+  "af33ae6aa2": "After 1, / I *keep the 1* / and count the parts again. | [1 and 1 fourth], / [1 and 2 fourths], / [1 and 3 fourths].",
+  "a3ba74ed97": "Each jump is *2 sixths*. / 6 sixths make 1. | 1 and 2 sixths, / [1 and 4 sixths], [2].",
+  "d13196223b": "After 1, / I *keep the 1* / and count thirds again. | 1 third, 2 thirds, 1, / [1 and 1 third], / [1 and 2 thirds].",
+  "2db3b0515f": "5 steps make 1: / *fifths*. / I start at 1 and count on. | The arrow is at / [1 and 3 fifths].",
+  "5eebc157a3": "*6 sixths* make 1. / Tiny jumped over 2. | 1 and 5 sixths, [2], / then 2 and 1 sixth. / I circle [No].",
+  "ccf28704c7": "Counting back, / the *fraction part* / gets smaller. | 1 and 2 fourths, / [1 and 1 fourth], / [1].",
+  "246cf13395": "After 1, I *keep the 1*. / [1 and 1 fifth], / [1 and 2 fifths]. | [1 and 3 fifths], / [1 and 4 fifths], / then 2.",
+  "cbf4c24d22": "After 1 and 4 fifths / comes *2*. | [1 and 4 fifths], / then 2, / then [2 and 1 fifth].",
+  "08d8b050f8": "*8 eighths* make 1. / Find the jump first. | Each jump is [2 eighths]. / Then [2], / then [2 and 2 eighths].",
+  "2dc6e6a57c": "After 1, / I *keep the 1* / and count eighths again. | [1 and 1 eighth], / [1 and 2 eighths], / [1 and 3 eighths].",
+  "9bc42572c9": "Each jump is *3 sevenths*. / 7 sevenths make 1. | 1 and 4 sevenths, / then [2], / then [2 and 3 sevenths].",
+  "fc077bef9d": "*10 tenths* make 1. / Then I keep the 1. | 9 tenths, 1, / [1 and 1 tenth], / [1 and 2 tenths].",
+  "cca749316a": "6 steps make 1: / *sixths*. / I start at 1 and count on. | The arrow is at / [1 and 5 sixths].",
+  "7bd2dfe2de": "After 1, / I *keep the 1*. | After 1 comes / [1 and 1 fourth], / not 1 fourth.",
+  "c517106eb7": "Counting back, / the *fraction part* / gets smaller. | 2 and 1 eighth, 2, / [1 and 7 eighths], / [1 and 6 eighths].",
+  "303acc1903": "1 and 1 fifth / is *6 fifths*. / Each jump back is 2 fifths. | [4 fifths], [2 fifths], / [0]."
+ }
+}

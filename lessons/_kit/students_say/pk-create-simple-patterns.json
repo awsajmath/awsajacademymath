@@ -1,0 +1,22 @@
+{
+ "slug": "pk-create-simple-patterns",
+ "scripts": {
+  "567a946a0e": "I touch each dot / *once*. | 1, 2. / [2] dots.",
+  "02fa5510e4": "3 are teddies. / The ball is *different*. | [The ball] / is different.",
+  "b861c5359a": "*Big* takes up / more space. | [The big ball] / is on the left.",
+  "f097479c9f": "The *heavier* side / goes down. | [The brick] / is heavier.",
+  "0eebfdd462": "Star, ball, / star, ball. / After star comes *ball*. | [The ball] / comes next.",
+  "99dc506331": "I *copy* it / the same, / in the same order. | [Red, yellow, red, yellow].",
+  "92c6dd8c68": "A *pattern* goes / again and again. / A mistake breaks it. | I read it / to [check] it.",
+  "23537412fd": "I choose *2* fruits. / Again and again. | [Strawberry, banana], / again and again.",
+  "b4a5ffb0ee": "A pattern goes / *the same* each time. | Car, car is wrong. / [The 2nd car] is extra.",
+  "e77e3ae4d7": "I choose *2* actions. / Again and again. | [Clap, jump], / clap, jump.",
+  "996cc07894": "Flower, star, / flower, star. / Something is *missing*. | Flower, flower is wrong. / [A star] is missing.",
+  "70a9e9058b": "I choose *2* colors. / Again and again. | [Red, green], / red, green.",
+  "20914e4b54": "I use *2* colors. / Again and again. | [Red, blue], / red, blue.",
+  "20d2e14f3a": "Apple, banana, / apple, banana. / A *mistake* breaks it. | Banana, banana is wrong. / [The 2nd banana].",
+  "f4f9785b3e": "I use *2* colors. / Again and again. | [Red, blue], / red, blue.",
+  "c5913e4271": "I use *2* colors. / Again and again. | [Red, yellow], / red, yellow.",
+  "9a11f12566": "I draw *2* pictures. / Again and again. | [Circle, line], / circle, line."
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "pk-create-sorting-rules",
+ "scripts": {
+  "92bf6ab07c": "I look at the *color*. | [The blue car] / is on the left.",
+  "567a946a0e": "I touch each dot / *once*. | 1, 2. / [2] dots.",
+  "f0f62c54cd": "*The same* means / they match. | Teddy and teddy. / [The teddy] / on the right.",
+  "90ef6e06de": "I touch each finger / *once*. | 1, 2, 3, 4. / [4] fingers.",
+  "6a13b0f139": "I find what is / *the same* in all. | They are all [red].",
+  "dc687274f4": "I can sort / *another way*. | By [color], [size] / or [holes].",
+  "f609cf746b": "A *rule* tells / what belongs / in a group. | The one that does not fit / [does not belong].",
+  "1499017367": "Every button / is *the same* color. | My rule is: / all [red].",
+  "d11e62fcf5": "The colors are different. / The *holes* are the same. | My rule is: / all have [2 holes].",
+  "07bab1be10": "All in my set / are *yellow*. / Blue does not belong. | My rule is: / all [yellow].",
+  "ca2dc652a0": "The colors are different. / They are all *round*. | My rule is: / all [round].",
+  "6f4384eabc": "The *odd one out* / does not belong. | 3 are fruit. / [The car] is not fruit.",
+  "40aff819dc": "The rule is / all *square*. | [The square button] / can go in.",
+  "5bd5dbc6d7": "My *rule* must fit / every one. | My rule is: / all [pencils].",
+  "a6b3a35be2": "3 are ducks. / The *odd one out* / is not a duck. | [The ball] / does not belong.",
+  "a68589b174": "3 are cars. / The *odd one out* / is not a car. | [The apple] / does not belong.",
+  "ad003b71e0": "The *odd one out* / does not belong. | [The round button]. / My rule is: / all [stars].",
+  "ebdedcea2c": "The rule is / all *red*. | [The blue button] / does not belong.",
+  "81e8dd1eea": "The rule is / all *round*. | [The round button] / belongs.",
+  "ee2af2e3be": "The rule is / all have *4 holes*. / Color does not matter. | I draw a button / with [4] holes."
+ }
+}

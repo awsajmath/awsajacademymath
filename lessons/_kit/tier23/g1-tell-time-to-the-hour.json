@@ -1,0 +1,30 @@
+{
+ "slug": "g1-tell-time-to-the-hour",
+ "lines": {
+  "2cc125e2ff": "Smaller: 10 take away 1 first. Then 10 take away 4.",
+  "b8c328c7f2": "Prerequisite first: the short hand tells the hour. Student points to 7 first.",
+  "7ad77aa6f2": "Smaller: count back 20, 15, 10, 5 first. Then from 60.",
+  "f6bc09722e": "Give the first step: the long hand on 6 is drawn. Student draws the short hand.",
+  "b4801392c0": "Smaller: the minute hand on 2 first (10 minutes). Then on 4.",
+  "3397989e1b": "Choice of 2: is quarter to on 3 or on 9? Count back 5, 10, 15 from 12.",
+  "866a859819": "Smaller: count back 10, 5 first. Then from 20.",
+  "246f193613": "Say it first: student says past for the right side, to for the left side, with you.",
+  "d3176a311a": "Smaller: the minute hand on 11 first (5 minutes to). Then on 8.",
+  "653f0190d6": "Point: student points to 10, then counts back to 12: 5, 10.",
+  "4ad8946046": "Give the first step: the short hand is drawn. Student draws the long hand on 9.",
+  "0e350b6dd9": "Smaller: the minute hand on 10 first (10 minutes to). Then on 7.",
+  "51c210f067": "Point: student points to 11, then jumps to 12: 5 minutes.",
+  "6359a40227": "Choice of 2: show only b and c. Ask, what is the next hour?",
+  "a9460952ef": "Prerequisite first: ask, which number is the hour hand nearly at? Then count back.",
+  "65650fc00f": "Point: student points to 10, then counts back to 12: 5, 10.",
+  "78449a3f61": "Prerequisite first: ask, which number is the hour hand nearly at? Then say quarter to.",
+  "5b1a6600e0": "Give the first step: the long hand on 12 is drawn. Student draws the short hand on 7.",
+  "021c9e84e1": "Smaller: the minute hand on 10 first (10 minutes to). Then on 8.",
+  "4ab65756a6": "Fewer: check clocks A and B only. Ask, is the long hand on the left?",
+  "f361307c72": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ac19fbd2d6": "Smaller: the minute hand on 10 first (10 minutes to). Then on 7.",
+  "c1f32c7d84": "Give the first step: the short hand is drawn. Student draws the long hand on 10.",
+  "6ba1230c68": "Prerequisite first: count back from 12 to 11: 5 minutes. Then from 12 to 7.",
+  "2c05a742b2": "Give the first step: the short hand is drawn. Student draws the long hand on 9."
+ }
+}

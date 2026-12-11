@@ -1,0 +1,29 @@
+{
+ "slug": "g4-thousandths-on-a-place-value-chart",
+ "scripts": {
+  "df61ed2207": "7 × 8 is / 7 *groups* of 8. / 5 eights and 2 eights. | 40 + 16 = [56]. / 7 × 8 = [56].",
+  "cc61cb64e6": "No tenths, so / a *0* holds the place. | 3 hundredths / = [0.03].",
+  "33b3780da1": "1 *fifth* is 1 of / 5 equal parts. | 30 ÷ 5 = [6]. / 1 fifth of 30 is [6].",
+  "286795a7d1": "No tens, no ones. / I *exchange* 1 hundred, / then 1 ten. | 10 − 6 = [4]. / 400 − 136 = [264].",
+  "53a88567b8": "*One digit* / for each column. | 4 tenths, 2 hundredths / is [0.42].",
+  "a695c5a43d": "1 tenth is / *10 hundredths*. | 1 tenth / = [10] hundredths.",
+  "1ce359eec8": "The digit's *place* / gives its value. | The 7 in 3.07 / is worth [0.07].",
+  "b2c6739e55": "10 thousandths make / *1 hundredth*. / An empty column gets a 0. | 10 thousandths / = [1] hundredth.",
+  "b8d4ba3751": "*One digit* / for each column. / The point is after the ones. | 1 one, 2 tenths, / 4 hundredths, 6 thousandths / is [1.246].",
+  "7aecd583e5": "The column is *empty*, / so I write a 0. | 3 ones, 1 tenth, / 0 hundredths, 2 thousandths / is [3.102].",
+  "e0f41eda70": "10 thousandths make / *1 hundredth*. | 10 thousandths = [1] hundredth. / The number is [0.01].",
+  "f25e2a4709": "1 hundredth is / *10 thousandths*. | 0.016 = 0.01 + [0.006]. / 0.016 is [16] thousandths.",
+  "e0c86f4641": "45 thousandths is / 4 hundredths, *5 thousandths*. | 0.0045 is not right. [No]. / 45 thousandths is [0.045].",
+  "e7688e8e7a": "The digit's *place* / gives its value. | [5] tenths counters, / [0] hundredths counters, / [8] thousandths counters.",
+  "29bb189057": "*One digit* / for each column. | 2 tenths, 5 hundredths, / 3 thousandths / is [0.253].",
+  "1f3ae708f1": "The hundredths are *empty*, / so I write a 0. | 5 tenths, 7 thousandths / is [0.507].",
+  "7d56a6742b": "I *exchange* 1 hundredth / for 10 thousandths. | 0.235 = 0.2 + 0.03 + [0.005]. / 0.235 = 0.2 + [0.02] / + 0.015.",
+  "57b1f3d043": "The *greatest digit* / goes in the greatest place. | The greatest is [7.420]. / The least is [0.247].",
+  "39cc6ed223": "The hundredths are *empty*, / so I write a 0. | 6 tenths, 3 thousandths / is [0.603].",
+  "43d2278788": "I *exchange* 1 hundredth / for 10 thousandths. | 0.348 = 0.3 + [0.04] / + [0.008]. / Or 0.3 + 0.03 + [0.018].",
+  "624ef7e0cb": "*One digit* / in each column, / even a 0. | Ones [1], tenths [0], / hundredths [5], / thousandths [7].",
+  "f2aa943600": "Thousandths is the / *third place* after the point. | I circle [0.004], / [1.024] and [3.104].",
+  "886a5b5886": "The digit's *place* / gives its value. | In 0.006 it is [0.006]. / In 2.165 it is [0.06]. / In 6.34 it is [6].",
+  "55cd42bdf2": "4 tenths = / *400 thousandths*. | 0.4 = 0.400 is [True]. / 0.4 = 0.004 is [False]. / 0.004 is only 4 thousandths."
+ }
+}

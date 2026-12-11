@@ -1,0 +1,33 @@
+{
+ "slug": "g1-numbers-to-20",
+ "scripts": {
+  "a7331f21a7": "*Add* makes it more. / I count on from 4. | 4 + 3 = [7].",
+  "93f1f714d4": "The top row is *5*. / I count on. | 5 and 3 / is [8].",
+  "25a94e0bf1": "*1 more* is / the next number. | 1 more than 9 / is [10].",
+  "92fe657c9a": "*Greater* means more. / 9 comes after 6. | [9] is greater / than 6.",
+  "3e46781c60": "Each number is / *1 more*. | 5, 6, [7], 8, / [9], 10.",
+  "625de06273": "The number after / is *1 more*. | After 14 / comes [15].",
+  "274464daaf": "The word seven / *names* the number. | Seven is [7].",
+  "f85ba1c5f7": "10 and some ones / is a *teen number*. | 1 ten and [6] ones / is [16].",
+  "2ad580ea3c": "Each number is / *1 more*. | The answers are / [13], [15] and [18].",
+  "87998becc3": "A numeral and a word / *name the same* number. | [6] in words / is [six].",
+  "5a72eef8a4": "The full frame / is *1 ten*. / I count on the ones. | 10 + 8 = [18].",
+  "6061137e05": "The full frame / is *1 ten*. / 5 more ones. | 10 + 5 = [15].",
+  "246a35eb81": "A rod is *1 ten*. / A cube is 1 one. | 10 + 7 = [17].",
+  "32586db706": "The top row is *10*. / The bottom row is 9. | 10 + 9 = [19]. / I circle [nineteen].",
+  "bc6f97c7b4": "1 bundle is *1 ten*. / We say *seventeen*. | 1 ten and 7 ones / is [17]. / Tiny is [false].",
+  "dd8612bdcb": "Ones under ones, / tens under tens. / Add the *ones* first. | 0 + 4 = [4]. / 10 + 4 = [14].",
+  "49e946004e": "The full frame / is *1 ten*. | 1 ten and 3 ones / is [13].",
+  "52c58e4296": "The full frame / is *1 ten*. | 1 ten and 6 ones / is [16].",
+  "08d2084ca4": "The full frame / is *1 ten*. | 1 ten and 9 ones / is [19].",
+  "a57604fd51": "The full frame / is *1 ten*. | 10 + 1 = [11].",
+  "7d3c8db081": "Each number is / *1 more*. | The answers are / [9], [12], [13] / and [15].",
+  "3a03b9a263": "16 is 1 ten, 6 ones. / Take away the ones. / The *ten stays*. | 6 − 6 = [0]. / 16 − 6 = [10].",
+  "885ccd7b1d": "A rod is *1 ten*. / 5 ones more. | 10 + 5 = [15].",
+  "5c2f282df4": "14 is 1 ten / and 4 ones. / 41 is *4 tens* and 1 one. | [1 ten and 4 ones], / [fourteen], [10 + 4]. / Not 41.",
+  "0ae267a655": "A full ten frame / is *1 ten*. | 10 and 2 more / is [12].",
+  "deca0e94ce": "Each rod is *1 ten*. / I count in tens. | 10, [20]. / Tiny is [false].",
+  "3882621c74": "I add in *2 steps*. | 10 + 5 = [15]. / 15 + 3 = [18]. / Fatima has [18] dirhams.",
+  "39dfbeb914": "A *teen* number / is 1 ten and some ones. | Fifteen is [15]. / Eighteen is [18]."
+ }
+}

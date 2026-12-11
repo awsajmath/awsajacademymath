@@ -1,0 +1,31 @@
+{
+ "slug": "g4-subtract-fractions",
+ "scripts": {
+  "cfad7c0b2c": "9 groups of 6 / is 10 groups *take away 1 group*. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "43145dd2bb": "Nearest 10: / I check the *ones*. / 6 is 5 or more. | 2,486 rounds to [2,490].",
+  "32b3f3e922": "Same denominator: / the parts are the *same size*. | 3 fifths is [less than] / 4 fifths.",
+  "3cff0017ea": "0 − 4: I *exchange* / 1 hundred for 10 tens. | 10 − 4 = 6. / 506 − 245 = [261].",
+  "5a09a7611d": "Same denominator: / I subtract the *numerators*. / The denominator stays. | 7 tenths − 3 tenths / = [4] tenths.",
+  "b2ab52322a": "4 × 2 = 8. / I multiply *top and bottom* by 2. | 3 fourths = [6] eighths.",
+  "0de9cd7d43": "*Divide* undoes multiply. / 5 × 3 = 15. | 15 ÷ 5 = [3].",
+  "ed1d091fa6": "4 × 2 = 8. / I multiply *top and bottom* by 2. | 3 fourths = [6] eighths.",
+  "c754dbc288": "I take away parts / of the *same size*. / The denominator stays. | 3 fourths = 6 eighths. / 6 eighths − 3 eighths / = [3 eighths].",
+  "17dd81cb18": "8 is a multiple of 4. / I make the *same denominator*. / 3 fourths = 6 eighths. | 6 eighths − 3 eighths / = [3 eighths].",
+  "0236889c20": "15 is a multiple of 5. / I make the *same denominator*. / 1 fifth = 3 fifteenths. | 9 fifteenths − 3 fifteenths / = [6 fifteenths].",
+  "1ffed387d2": "10 is a multiple of 5. / I make the *same denominator*. / 1 fifth = 2 tenths. | 7 tenths − 2 tenths / = [5 tenths].",
+  "566333606a": "6 is a multiple of 3. / I make the *same denominator*. / 1 third = 2 sixths. | 5 sixths − 2 sixths / = [3 sixths].",
+  "86b0aa9977": "8 is a multiple of 4. / I make the *same denominator*. / 1 fourth = 2 eighths. | 7 eighths − 2 eighths / = [5 eighths].",
+  "4aac44f0af": "12 is a multiple of 3. / I make the *same denominator*. / 2 thirds = 8 twelfths. | 11 twelfths − 8 twelfths / = [3 twelfths].",
+  "09fbb3fcf1": "Tiny took away / tops and bottoms. / I make the *same denominator*. | 1 half = 3 sixths. / 5 sixths − 3 sixths / = [2 sixths]. I circle [No].",
+  "459b37d758": "6 is a multiple of 3. / I make the *same denominator*. / 2 thirds = 4 sixths. | 5 sixths − 4 sixths / = [1 sixth].",
+  "a9bfee68fb": "8 is a multiple of 4. / I make the *same denominator*. / 3 fourths = 6 eighths. | 7 eighths − 6 eighths / = [1 eighth].",
+  "1383cb81ee": "10 is a multiple of 5. / I make the *same denominator*. / 2 fifths = 4 tenths. | 9 tenths − 4 tenths / = [5 tenths].",
+  "5e45725d90": "20 is a multiple of 5. / I make the *same denominator*. / 4 fifths = 16 twentieths. | 16 twentieths − 3 twentieths / = [13 twentieths].",
+  "00f0299eca": "21 is a multiple of 7. / I make the *same denominator*. / 5 sevenths = 15 twenty-firsts. | 15 − 4 = 11. / The answer is [11 twenty-firsts]. / It is [false].",
+  "61ca0a616c": "*Further* means / find the difference. / 2 thirds = 6 ninths. | 7 ninths − 6 ninths / = [1 ninth]. / Jack walks [1 ninth] km further.",
+  "ef87b4218e": "6 is a multiple of 3. / I make the *same denominator*. / 1 third = 2 sixths. | 4 sixths − 2 sixths / = [2 sixths].",
+  "e7f95b1780": "Fifths and tenths are / *different sizes*. / 3 fifths = 6 tenths. | 6 tenths − 1 tenth / = [5 tenths], not 2 fifths.",
+  "3fca56df68": "I change each one / to *eighths*. / 1 half is 4 eighths. | I circle [3 fourths − 3 eighths], / [7 eighths − 1 half] / and [5 eighths − 1 fourth].",
+  "4d41f41aa5": "12 is a multiple of 4. / I make the *same denominator*. / 3 fourths = 9 twelfths. | 9 − 4 = 5. / The missing fraction / is [4 twelfths]."
+ }
+}

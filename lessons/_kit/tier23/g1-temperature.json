@@ -1,0 +1,30 @@
+{
+ "slug": "g1-temperature",
+ "lines": {
+  "d373dcb6e6": "Give the split: 6 is 2 and 4 is written. Student does 8 + 2, then 10 + 4.",
+  "6fcffa059d": "Smaller: half of 6 first, share 6 cubes on 2 plates. Then half of 14.",
+  "d6d5a79d07": "Smaller: 1 ten first: 10. Then 2 tens.",
+  "ee68023d4a": "Smaller: count 2, 4 first. Then 2, 4, 6, 8.",
+  "dcc55689b3": "Smaller: count 10, 20 first. Then 10, 20, 30, 40.",
+  "543d37ef1e": "Smaller: count 0, 2, 4 first. Then say what comes next.",
+  "5a1ad71a02": "Smaller: compare 20 and 10 first. Then 25 and 18.",
+  "83ede44923": "Say it first: student counts 0, 5, 10 up the marks with you. Then reads the line.",
+  "7d37ede39f": "Give the first step: each mark is 2 is written. Student counts up from 10.",
+  "b6aefedac5": "Smaller: read 30 first. Then 1 more mark: 35.",
+  "4f17bfab53": "Point: student points to 30 first. Then colors from the bottom.",
+  "cd40349a8d": "Smaller: read 60 first. Then 1 more mark: 70.",
+  "84aff70a79": "Give the first step: each mark is 2 is written. Student counts up from 30.",
+  "3c0c3cee10": "Choice of 2: cover the numbers. Ask, which red line is longer?",
+  "6e66214693": "Smaller: 2 °C warmer first: 12 + 2. Then 12 + 5.",
+  "dea153ffee": "Smaller: read 5 first. Then count 1 mark at a time: 6, 7.",
+  "e121d1e108": "Smaller: read 20 first. Then count on in 10s.",
+  "618def031e": "Give the first step: each mark is 2 is written. Student counts up from 10.",
+  "250bd6284a": "Smaller: how much warmer is 20 than 14? Then 32 than 14.",
+  "7d48338b47": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5dfb058215": "Smaller: read 40 first. Then count on in 10s.",
+  "6c118cc12a": "Point: student points to 40, then 1 more mark. Then colors.",
+  "e8f5cfa409": "Choice of 2: 25 °C or 9 °C. Which is colder?",
+  "9183f12a2f": "Smaller: point to the mark between 2 and 4 first: 3. Then between 18 and 20.",
+  "28e28b34d7": "Smaller: 1 °C colder first: 17 − 1. Then 17 − 3."
+ }
+}

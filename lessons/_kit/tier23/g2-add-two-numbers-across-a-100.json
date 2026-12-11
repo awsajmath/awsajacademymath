@@ -1,0 +1,30 @@
+{
+ "slug": "g2-add-two-numbers-across-a-100",
+ "lines": {
+  "6b9345d6be": "Prerequisite first: 9 + 4 = 13. Then say it in tens: 9 tens + 4 tens = 13 tens.",
+  "6c3e1bd2f9": "Prerequisite first: count in 5s to 30 on fingers. Then 6 groups of 5.",
+  "e6ee576788": "Point: touch each corner of a paper triangle and count aloud. Then say: a triangle has 3 vertices.",
+  "15350d85db": "Fewer: 2 coins only, 25 dh and 10 dh. Then add the 5 dh coin.",
+  "703bedde53": "Prerequisite first: 7 + 6 = 13. Then say it in tens.",
+  "b3ae7091da": "Smaller: 10 tens = ? hundred first. Then 13 tens.",
+  "8bdb7ffeca": "Prerequisite first: 6 + 8 = 14 is 1 ten and 4 ones. Then 156 + 128.",
+  "a169dd469c": "Prerequisite first: 10 ones make 1 ten. Then say: 10 tens make 1 hundred.",
+  "152c5186c8": "Prerequisite first: 4 + 7 = 11, so 4 tens + 7 tens = 11 tens. Then 243 + 172.",
+  "7123824810": "Prerequisite first: 7 + 6 = 13, so 13 tens is 1 hundred and 3 tens. Then 371 + 263.",
+  "774f1c9511": "Prerequisite first: 5 + 6 = 11, so 11 tens is 1 hundred and 1 ten. Then 254 + 162.",
+  "75a3983777": "Fewer: sort 2 only, 438 + 245 and 365 + 172. Add the ones, then the tens.",
+  "114ad7d039": "Fewer: do the ones column only: 7 + 5 = 12, exchange. Then the tens.",
+  "88a88bb48f": "Give the first step: the ones digit 1 is written. Student finds the tens digit: ? + 8 = 12.",
+  "e53d0ef57f": "Choice of 2: show 418 and 318. Ask, did Tiny add the new hundred?",
+  "2c5f71072d": "Give the first step: the ones, 1 + 6 = 7, are done. Student adds the tens and exchanges.",
+  "0e8c200fcb": "Prerequisite first: 8 + 7 = 15, so 15 tens is 1 hundred and 5 tens. Then 187 + 471.",
+  "5009c17d82": "Prerequisite first: 4 + 9 = 13, so 13 tens is 1 hundred and 3 tens. Then 248 + 390.",
+  "c1b99ce067": "Give the first step: the ones digit 6 is written. Student finds the tens digit: 6 + ? = 11.",
+  "17bc15dc73": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b6cda32f0c": "Prerequisite first: 9 + 4 = 13, so 13 tens is 1 hundred and 3 tens. Then 392 + 144.",
+  "db64fd44a9": "Fewer: do the tens column only: 4 + 5 + 1 = 10. Ask, is that an exchange?",
+  "5e01366de4": "Fewer: sort 2 only, 134 + 209 and 482 + 283. Add the ones, then the tens.",
+  "e0fa634604": "Fewer: do step 1 only, 277 + 114. Then give 391 and do step 2.",
+  "23e166a70c": "Fewer: do the tens column only: 4 + 5 + 1 = 10. Ask, is that an exchange?"
+ }
+}

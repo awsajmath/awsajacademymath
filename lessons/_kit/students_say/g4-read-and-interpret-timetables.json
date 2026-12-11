@@ -1,0 +1,30 @@
+{
+ "slug": "g4-read-and-interpret-timetables",
+ "scripts": {
+  "cc07ae1fb5": "7 × 6 is 5 sixes / and *2 more* sixes. | 30 + 12 = [42]. / 7 × 6 = [42].",
+  "cbd317f897": "A square has / 4 *equal sides*. | 4 × 9 = [36]. / The perimeter is [36] cm.",
+  "a97c4dd897": "Less than 90° / is *acute*. | 45° is [acute].",
+  "eb53d067eb": "*After 12:00*, / I take away 12. | 15 − 12 = [3]. / 15:40 is [3:40 p.m.]",
+  "c9fcb77a69": "1 hour is / *60 minutes*. | 1 hour = [60] minutes.",
+  "e9e45fff6a": "I *count on* / from 8:15 to 8:50. | It is [35] minutes.",
+  "2a53c7b6fe": "I find the *row*, / then read across. | At 09:40 / it is [Break].",
+  "b903c6d662": "One *column* is one bus. / I read down / to follow the bus. | The 12:30 bus / arrives at the Pool / at [13:03].",
+  "5a41ab6954": "One *column* is one bus. / I read down. | The 12:30 bus / arrives at the Pool / at [13:03].",
+  "3688cd1c11": "13:20 is before 13:55. / The *next bus* is later. | The next bus is [14:20]. / It arrives at [14:35].",
+  "ac6e4ee529": "I *count on* / to the o'clock first. | 14:37 to 15:00 is [23]. / 15:00 to 15:35 is [35]. / 23 + 35 = [58] minutes.",
+  "78a0aa3d78": "A *dash* means / no stop. | The [08:30] train / does not stop. / I circle [b].",
+  "c9d4b4420e": "I stay in / *one column* / and read down. | It arrives at the Museum / at [10:36].",
+  "2661d75fba": "I *jump* 1 hour, / then count the minutes. | 08:10 to 09:10: 1 hour. / 09:10 to 09:16: 6 min. / It takes [1 hour 6 minutes].",
+  "006743165c": "I *count on* / for each trip. | 08:30 train: [1 h 19 min]. / 09:30 train: [1 h 23 min]. / [False]: [4] minutes longer.",
+  "a993dc665a": "One *column* is one bus. / I read down. | It arrives at School / at [07:35].",
+  "cc950a6906": "One *column* is one bus. / I read down. | It is at the Market / at [07:05]. / I circle [b].",
+  "f97f6a1302": "I *count on* / from 07:20 to 07:55. | It takes [35] minutes.",
+  "be0ea58589": "She must *arrive* / by 07:40. / 07:55 is too late. | 07:35 is before 07:40. / The latest bus / is at [07:12].",
+  "d0e010b7a6": "I *jump* 1 hour, / then count the minutes. | 09:10 to 10:10: 1 hour. / 10:10 to 10:31 is 21. / It takes [1 h 21 min].",
+  "f997248f72": "One *column* is one bus. / I read down. | It arrives / at the Health center / at [14:20].",
+  "a4f23337e1": "I *count on* / from 10:22 to 10:53. | It takes [31] minutes.",
+  "c8ad731f4a": "A *dash* means / no stop. | 08:30 stops at the Museum: / [False]. / 09:10 arrives at 10:31: [True].",
+  "0181c0f1c6": "A *dash* means / no stop. / Fewer stops is faster. | It skips [2] stations. / 1 h 19 min, / not 1 h 23 min.",
+  "28475cd3a9": "I *jump* the hours, / then count the minutes. | 12:15 to 14:15: 2 hours. / 14:15 to 14:31 is 16. / It takes [2 h 16 min]."
+ }
+}

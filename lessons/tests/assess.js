@@ -33,8 +33,9 @@
     root = root || '';
     if (!P) P = Promise.all([
       fetch(root + T0 + 'index.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
-      fetch(root + 'lessons/intervention/intervention_units.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}))
-    ]).then(([T, IU]) => { paperDirs(T); return { T, IU }; });
+      fetch(root + 'lessons/intervention/intervention_units.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
+      fetch(root + T0 + 'forms-manifest.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}))
+    ]).then(([T, IU, F]) => { paperDirs(T); return { T, IU, F }; });
     return P;
   }
 
@@ -168,6 +169,24 @@
   const prePostSteps = (L, what, ccss) => { const f = pick(L);
     return [{ kind: 'unit', when: 'First day', what: 'Pre-assessment', html: f.pre ? btn(what + ' pre-assessment', f.pre) + keys([['Key', f.preKey]]) : '' },
       { kind: 'stop', when: 'Last day · STOP', what: 'Before the next unit', html: (f.post ? btn(what + ' post-assessment', f.post) + keys([['Key', f.postKey]]) : '') + (ccss || '') }]; };
+  /* Print and Google Form on the at-a-glance pop-ups (Tim, 5 Dec: assessments on the strips, "open, print, Google Form").
+     Print prints the paper without leaving the page (a hidden frame), or opens it when the browser will not.
+     The Google Form: the forms-manifest.json entry for this assessment; its live link once the manifest has one
+     (url), else "Google Form: coming". */
+  const printBtn = (label, h) => h ? `<button type="button" class="as-b as-key as-print" data-print-pdf="${esc(url(h))}">${esc(label)}</button>` : '';
+  function printPdf(u) {
+    const f = document.createElement('iframe'); f.style.cssText = 'position:fixed;right:0;bottom:0;width:1px;height:1px;border:0;opacity:0'; f.src = u;
+    f.onload = () => { try { f.contentWindow.focus(); f.contentWindow.print(); } catch (e) { window.open(u, '_blank'); } setTimeout(() => f.remove(), 60000); };
+    document.body.appendChild(f);
+  }
+  // q: {type: 'unit'|'rung'|'strand', unit, strand (name), grade, which (A|B)}
+  function formOf(F, q) {
+    return ((F && F.forms) || []).find(f => f.type === q.type && (!q.unit || f.unit === q.unit) && (!q.strand || String(f.strand || '').toLowerCase() === String(q.strand).toLowerCase()) &&
+      (!q.grade || f.grade === q.grade) && (!q.which || f.which === q.which)) || null;
+  }
+  const formBtn = (f, label) => { const u = f && (f.url || f.form_url);
+    return u ? `<a class="as-b as-form" href="${esc(u)}" target="_blank" rel="noreferrer" data-form="${esc(f.form)}">${esc(label || 'Google Form')}</a>`
+      : `<span class="as-b as-off" data-form-coming="${esc(f ? f.form : '')}">${esc(label || 'Google Form')}: coming</span>`; };
   const ccssBtn = (h, label) => h ? `<a class="as-b as-r" href="${esc(h)}" target="_blank" rel="noreferrer">${esc(label || 'CCSS assessment')}</a>` : '';
 
   // the checklist pop-up: anchored to its button (the site is shown inside a Google Site frame, so never fixed or centered)
@@ -200,6 +219,7 @@
     const k = e.target.closest && e.target.closest('.as-keys');   // one Keys menu open at a time
     document.querySelectorAll('.as-keys[open]').forEach(d => { if (d !== k) d.open = false; });
   });
+  document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-print-pdf]'); if (b) { e.preventDefault(); printPdf(b.dataset.printPdf); } });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && pop) { const b = popBtn; closePop(); if (b) b.focus(); } });
   // the stylesheet beside this script
   (function css() {
@@ -209,5 +229,5 @@
   })();
 
   window.AwsajAssess = { load, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
-    pick, strip, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, setPrefix: p => { PREFIX = p || ''; } };
+    pick, strip, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
 })();

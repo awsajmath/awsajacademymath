@@ -148,7 +148,7 @@ def _interior(P, i):
 
 
 def poly(angles=None, lens=None, pts=None, labels=None, s=180, fs=44, fill="#cfe0f5", ticks=(), par=(), diags=None,
-         vlabels=None, rot=0, arcs=True, write=False):
+         vlabels=None, rot=0, arcs=True, write=False, vdots=False):
     """a polygon drawn to its true angles, about s px per unit of length. angles + lens (see build) or pts (math
     coords). labels: one per vertex (number = degrees, letter / '?' = red unknown, None = no label).
     ticks: groups of side indexes with equal-length ticks [(0, 2), (1, 3)]; side i joins vertex i and i + 1.
@@ -204,6 +204,8 @@ def poly(angles=None, lens=None, pts=None, labels=None, s=180, fs=44, fill="#cfe
         if vlabels:
             x, y = Pp(a1 + d / 2 + 180, fs * 0.9)
             b += _t(x, y, vlabels[i], fs, INK)
+            if vdots and vlabels[i]:          # picture fixes (G5): a dot shows which corner the letter names
+                b += f'<circle cx="{ox:.1f}" cy="{oy:.1f}" r="8" fill="{INK}"/>'
     sides = [(Q[i], Q[(i + 1) % n]) for i in range(n)]
     for k, grp in enumerate(ticks):
         for i in grp:
@@ -238,7 +240,7 @@ def polys_row(pics, gap=40, fs=36, letters=True):
     return raw_row(pics, gap=gap, fs=fs, letters=letters)
 
 
-def square_tris(x_lab="x", fs=34, s=150):
+def square_tris(x_lab="x", fs=34, s=150, lr=64):
     """a square with an equilateral triangle on its right side and one under its bottom side; at the square's bottom
     right corner the angles are 90°, 60°, 60° and the gap x (150°)."""
     r3 = math.sqrt(3) / 2
@@ -269,6 +271,6 @@ def square_tris(x_lab="x", fs=34, s=150):
     u, v = P(90, q), P(180, q)
     b += f'<path d="M{u[0]:.1f},{u[1]:.1f} L{u[0] + v[0] - ox:.1f},{u[1] + v[1] - oy:.1f} L{v[0]:.1f},{v[1]:.1f}" fill="none" stroke="{ARC}" stroke-width="3"/>'
     for t, lab, col in ((60, "60°", INK), (210, "60°", INK), (135, "90°", INK), (315, x_lab, RED)):
-        x, y = P(t, 64 if t != 315 else 70)
+        x, y = P(t, lr if t != 315 else max(70, lr + 6))
         b += _t(x, y, lab, fs * (0.85 if col == INK else 1), col)
     return nc(svg._svg(round(Wd), round(Hd), b))

@@ -1,0 +1,28 @@
+{
+ "slug": "k-count-in-5s",
+ "lines": {
+  "e76f6f7865": "Smaller: 2, 4 and the next first. Then 2, 4, 6 and the next.",
+  "12a2564a63": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
+  "7728f599f8": "Prerequisite first: 7 or 3, which comes after? Then 17 or 13.",
+  "b08c903910": "Smaller: 10, 20 and the next first. Then 10, 20, 30 and the next.",
+  "afba5476c3": "Say it first: 1 hand is 5. Then touch each finger to check.",
+  "62b0f73b95": "Pattern first: say 1, 2, 3, then 10, 20, 30. Ask, what is the same?",
+  "1a3918dff5": "Prerequisite first: count the top row (5). Then count on the bottom row.",
+  "25042e4349": "Smaller: count 2 hands in 5s first (5, 10). Then 4 hands.",
+  "a9243cdcd6": "Smaller: 2 hands first (5, 10). Then hand 3.",
+  "7515b5708b": "Smaller: 1 row (5), then 2 rows (10). Then 3 rows.",
+  "fa2069b89c": "Fewer: fill 15 first. Then 25.",
+  "7523518302": "Say it first: 30, 25, 20 together. Then fill 10.",
+  "f8087b6227": "Pattern first: say 5, 10, 15, 20 together. Ask, does 21 belong?",
+  "f5293565bc": "Partly done: 10 is written. Student writes 15 and 20.",
+  "3a57aab082": "Say it first: 5, 10, 15 together. Then student writes 20 and 25.",
+  "88271b8e9d": "Smaller: 2 rows first (5, 10). Then all 5 rows.",
+  "3c372f1366": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "fcd740be31": "Smaller: 2 rings first (5, 10). Then all 3.",
+  "9b234034df": "Smaller: 20, 15, 10 first. Then from 50.",
+  "4b1412fd3b": "Choice of 2: 30 and one number not in the 5s. Say the 5s first.",
+  "b1cfa7d0fe": "Partly done: 5 and 10 are colored. Student keeps going to 30.",
+  "e11459cdc3": "Smaller: 3 hands first (5, 10, 15). Then all 5 hands.",
+  "be5ed4d7ff": "Smaller: 2 rings first (5, 10). Then all 4."
+ }
+}

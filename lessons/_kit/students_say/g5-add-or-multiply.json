@@ -1,0 +1,31 @@
+{
+ "slug": "g5-add-or-multiply",
+ "scripts": {
+  "c39957c995": "12 is *10 and 2*. / I multiply each part. | 10 × 6 = 60. / 2 × 6 = 12. / 60 + 12 = [72].",
+  "9ce71ff3ce": "I *divide* top and bottom / by the same number, 2. / Same amount, bigger parts. | 6 eighths = [3 fourths].",
+  "27d363183f": "I add *each place*. / I exchange 10 for 1 / in the next place. | 4,358 + 2,764 = [7,122].",
+  "5ce29eb2f7": "4,567,890 is between 4 and 5 million. / A 5 *rounds up* / to the next million. | It rounds to [5,000,000].",
+  "77c9045985": "I *divide* top and bottom / by the same number, 2. / Same amount, bigger parts. | 6 eighths = [3 fourths].",
+  "bfc0e9ebf7": "*Times the size* / means multiply. | 5 × 6 = 30. / 30 is [6] times / the size of 5.",
+  "0e91e8d307": "*Divide undoes multiply*. | The inverse of × 4 / is [÷ 4].",
+  "75fce76cda": "The step is *+ 4* / every time. | 12 + 4 = [16].",
+  "19dabe2f24": "One pair, *two links*: / how much more, / how many times the size. | 8 is [6] more than 2. / 8 is [4] times / the size of 2.",
+  "f959690be2": "Add finds / how much *more*. / Subtract undoes add. | 2 + 6 = 8. / 8 is [6] more than 2.",
+  "a5580fc4fd": "Multiply finds / how many *times the size*. / Divide undoes multiply. | 2 × 4 = 8. / 8 is [4] times / the size of 2.",
+  "0614cfbccd": "3 to 6 is / *+ 3* or *× 2*. | 6 + 3 = [9]. / 6 × 2 = [12].",
+  "d2d3214510": "One pair, *two links*. / 4 + 8 = 12. / 4 × 3 = 12. | 12 is [8] more than 4. / 12 is [3] times / the size of 4.",
+  "3e8b18fa28": "A rule uses / the *same step* again. / 4 + 12 is not a step. | 12 + 8 = [20]. / 12 × 3 = [36]. / I [disagree] with Tiny.",
+  "b318f35c8c": "Each bottom number / is *3 times* the top number. | 4 × 3 = [12]. / 6 × 3 = [18]. / 8 × 3 = [24].",
+  "3a21ffc961": "10 + 90 = 100. / 10 × 10 = 100. / 10 + 10 is not 100. | The [first 3] are true. / 100 is [not] 10 more than 10.",
+  "b0fc76fe9e": "Add finds / how much *more*. / 15 − 5 = 10. | 5 [+ 10] = 15. / 15 [− 10] = 5.",
+  "1004f510b7": "Multiply finds / how many *times the size*. / 3 fives make 15. | 5 [× 3] = 15. / 15 [÷ 3] = 5.",
+  "09a7a75284": "5 to 10 is / *+ 5* or *× 2*. | + 5: [15], [20]. / × 2: [20], [40].",
+  "09771f97b4": "*More than* means add. / *Times the size* means multiply. | 3 × 3 = 9: [true]. / 4 + 5 = 9, not 20. / It is [false].",
+  "0342bbcf8e": "One pair, *two links*. / 3 + 6 = 9. / 3 × 3 = 9. | 9 is [6] more than 3. / 9 is [3] times / the size of 3.",
+  "caac10113e": "I count the *copies* / of A in B. | 3 × 4 = 12. / B is [4] times / the size of A.",
+  "6627c4c56a": "Each bottom number / is *4 times* the top number. | 6 × 4 = [24]. / 9 × 4 = [36]. / 12 × 4 = [48].",
+  "46aee3f044": "6 × 4 = 24. / 24 is 4 *times the size* / of 6. | 24 − 6 = 18, not 4. / I circle [a].",
+  "5038244b55": "2 to 6 is / *+ 4* or *× 3*. | 6 + 4 = [10]. / 6 × 3 = [18]. / [Both] are right.",
+  "492d3dfcd9": "A rule uses the *same step* again. / 7 to 21 is / + 14 or × 3. | 21 + 14 = [35]. / 21 × 3 = [63]."
+ }
+}

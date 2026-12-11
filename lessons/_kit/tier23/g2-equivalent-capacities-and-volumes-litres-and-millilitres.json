@@ -1,0 +1,30 @@
+{
+ "slug": "g2-equivalent-capacities-and-volumes-litres-and-millilitres",
+ "lines": {
+  "b6a811ffac": "Give the split: 7 is 4 and 3 is written. Student makes 10, then adds 3.",
+  "fc19a51827": "Pattern first: count the steps in 100s from 1 kg: 100, 200, 300, 400. Then say 1 kg 400 g.",
+  "99ca2a0d8f": "Give the first step: 93 − 40 = 53 is written. Student does 53 − 3, then 50 − 5.",
+  "2f02e60e11": "Give the first step: the hour is 1. Student counts in 5s to the long hand: 35.",
+  "dba0b642c5": "Prerequisite first: 10 − 3 = 7. Then say it as tens: 10 tens − 3 tens.",
+  "91e3f5f595": "Say it first: the class says 1 L is 1,000 mL three times. Then fill the box.",
+  "20fca0ceb9": "Prerequisite first: half of 10 is 5, half of 1,000 is 500. Then halve 500.",
+  "6b9d7ac666": "Say it first: equivalent, liter, milliliter. Count the bottles in 200s to 1,000 together.",
+  "a57cf81119": "Prerequisite first: count in 2s to 10. Then in 200s to 1,000.",
+  "02edcbb7c2": "Prerequisite first: 75 + 25 = 100. Then 750 + 250 = 1,000.",
+  "a48d47dcd0": "Pattern first: 3 + 7 = 10, then 30 + 70 = 100. Then 300 + ? = 1,000.",
+  "c6d211935d": "Prerequisite first: 35 + 65 = 100. Then 350 + 650 = 1,000.",
+  "13ad0419a6": "Prerequisite first: half of 1,000 is 500. Then half of 500 is 250.",
+  "c728f36e30": "Fewer: check a) and b) only. Ask, does each pair make 1,000?",
+  "a8fbcb82bc": "Choice of 2: 1 L is 100 mL or 1,000 mL? Point to the jug and the cup.",
+  "5318137416": "Prerequisite first: 5 + 5 = 10, 50 + 50 = 100. Then 500 + 500.",
+  "68eba6d45a": "Pattern first: 6 + 4 = 10, then 60 + 40 = 100. Then 600 + ? = 1,000.",
+  "12964ca874": "Give the first step: 200 + 300 = 500 is written. Student does 1,000 − 500.",
+  "fe8807bd41": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "27c84c6aa5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "31a0f18ed4": "Prerequisite first: half of 10 is 5, half of 100 is 50. Then half of 1,000.",
+  "8382f32cf8": "Prerequisite first: 5 + 5 = 10. Then 500 + 500 = 1,000.",
+  "64a8a8d5d0": "Prerequisite first: 45 + 55 = 100. Then 450 + 550 = 1,000.",
+  "ac6fc8272a": "Fewer: check a) and b) only. Then c) and d).",
+  "944f27e475": "Give the first step: half of 1,000 is 500 is written. Student halves 500."
+ }
+}

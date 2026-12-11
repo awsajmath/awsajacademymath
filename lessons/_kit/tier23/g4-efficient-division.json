@@ -1,0 +1,30 @@
+{
+ "slug": "g4-efficient-division",
+ "lines": {
+  "f6835440bd": "Give the first step: 5 × 7 = 35 is written. Student adds 1 more seven.",
+  "6c5fbc8226": "Give the fact: 8 × 7 = 56 is written. Student says 56 ÷ 8.",
+  "d3fd733d7b": "Smaller: 8 and 80 first. Then 508 and 580 in a place value chart.",
+  "7c6db18780": "Fewer: add QR 0.50, QR 0.25 and QR 0.25 only (QR 1). Then add QR 0.20.",
+  "26515d6a3c": "Give the fact: 6 ÷ 3 = 2 is written. Ask, 6 tens ÷ 3 is how many tens?",
+  "e1daeceab8": "Choice of 2: 8 = 2 × 4 or 8 = 2 × 3?",
+  "183f93e1e3": "Smaller: 84 ÷ 4 first (21). Then 852 ÷ 4.",
+  "79413cefbe": "Prerequisite first: 2 × 4 = 8. Then 32 ÷ 2 = 16 and 16 ÷ 4.",
+  "c042e9573a": "Give the first step: 40 ÷ 2 = 20 is written. Student does 20 ÷ 4.",
+  "c4168b12be": "Give the first step: 138 ÷ 2 = 69 is written. Student does 69 ÷ 3.",
+  "227755b473": "Prerequisite first: 3 × 3 = 9, not 6. Then 6 = 2 × 3. Ask, is Tiny right?",
+  "e75dd4ca1a": "Give the first step: 36 ÷ 3 = 12 is written. Student does 12 ÷ 3.",
+  "b798af4dba": "Fewer: check Mo only, 168 ÷ 2 = 84 and 84 ÷ 4. Then Rosie.",
+  "fe1b27ded7": "Fewer: do 150 ÷ 5 only. Say 15 tens ÷ 5 = 3 tens.",
+  "c5d96495c4": "Smaller: halve 48 twice first (24, 12). Then 468.",
+  "44907e2e19": "Give the first step: 24 ÷ 2 = 12 is written. Student shares 12 into 3 rows.",
+  "24d18411ea": "Choice of 2: ÷ 2 then ÷ 4, or ÷ 6 then ÷ 2? Multiply each pair to check.",
+  "2abaf30459": "Give the first step: 96 ÷ 2 = 48 is written. Student does 48 ÷ 3.",
+  "5bc7667a2a": "Give the split: 8 = 2 × 4 is written. Student does 216 ÷ 2, then ÷ 4.",
+  "bed80dba9d": "Fewer: do 3,224 ÷ 4 only. Give the split: halve, then halve again.",
+  "fd883792bb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4fb0216dc3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0a12649120": "Give the first step: 342 ÷ 2 = 171 is written. Student does 171 ÷ 3.",
+  "615afe34d0": "Fewer: do 180 ÷ 3 only. Say 18 tens ÷ 3 = 6 tens.",
+  "e9afcbcb7d": "Fewer: test 2, 3 and 5 only. Ask, is 2,436 even? Does it end in 0 or 5?"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-find-the-whole",
+ "scripts": {
+  "edee670f4c": "10 sixes are 60. / 9 sixes are *1 six less*. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "10c3170d8d": "The minute hand goes / from 3 to 9: / *half way round*. | 3:15 to 3:45 / is [30] minutes.",
+  "4779c4e669": "10 ones make 1 ten. / I *exchange* when a place / has 10 or more. | 347 + 286 = [633].",
+  "5c667a4925": "A *factor* divides the number / with nothing left over. | 3 × 8 = 24. / [8] is a factor of 24.",
+  "0f6b533cbe": "*Multiply* is equal groups. / 6 groups of 5. | 6 × 5 = [30].",
+  "5b4a052134": "*Divide* is sharing equally. / 20 shared into 2 parts. | 20 ÷ 2 = [10].",
+  "97e85cebac": "1 fourth means / 4 *equal parts*. | 20 ÷ 4 = [5]. / 1 fourth of 20 is [5].",
+  "bc22e51e75": "1 fourth means / 4 *equal parts*. | 20 ÷ 4 = [5]. / 1 fourth of 20 is [5].",
+  "b6444c7fa1": "*Equal parts* are the same size. / Know 1 part, know them all. | 1 fourth is 5. / The whole is / 5 × 4 = [20].",
+  "71e84b83ab": "5 is *1 part*, / not the whole. / 4 parts of 5. | 5 × 4 = [20]. / The whole is [20].",
+  "32c96454d9": "2 fifths is 6. / I find *1 part* first. / Then 5 parts. | 6 ÷ 2 = [3]. / 3 × 5 = [15]. / The whole is [15].",
+  "99419e2e33": "1 third is 8, / so *every part* is 8. | 8 × 3 = [24]. / The whole is [24].",
+  "ab3c89debb": "3 fourths is 30. / I find *1 part* first. / Then 4 parts. | 30 ÷ 3 = [10]. / 10 × 4 = [40]. / The whole is [40].",
+  "ba583b67c6": "2 sevenths is 2 parts. / I divide by 2 / to find *1 part*. | 20 ÷ 2 = [10]. / 10 × 7 = [70]. / Ali is [wrong].",
+  "1ea3856e31": "2 thirds is 3,000 m. / I find *1 part* first. | 3,000 ÷ 2 = [1,500]. / 1,500 × 3 = [4,500]. / The race is [4,500] m.",
+  "4388915d58": "1 sixth is 5, / so *every part* is 5. | 5 × 6 = [30]. / The whole is [30].",
+  "75283d2e93": "2 thirds is 30. / I find *1 part* first. | 30 ÷ 2 = [15]. / 15 × 3 = [45]. / The whole is [45].",
+  "03d9ca448c": "1 eighth is 7, / so *every part* is 7. | 7 × 8 = [56]. / The whole is [56].",
+  "5e45efb828": "5 sixths is 45. / I find *1 part* first. / 9 is only 1 part. | 45 ÷ 5 = [9]. / 9 × 6 = [54]. / I circle [b) 54].",
+  "456517e69d": "I find *1 part*, / then multiply by / the denominator. | 4 × 5 = [20]: [true]. / 6 × 3 = [18]: [false]. / 3 × 4 = [12]: [true].",
+  "059a255d5b": "3 fourths drunk, / so *1 fourth* is left. / 1 fourth is 100 ml. | 100 × 4 = [400]. / The bottle had [400] ml.",
+  "3f559d786c": "More parts for 30 / means *smaller parts*. | A: 1 part [10], whole [40]. / B: 1 part [6], whole [36]. / [A] is greater.",
+  "1e073c2627": "1 fifth is 9, / so *every part* is 9. | 9 × 5 = [45]. / The whole is [45].",
+  "6e235e0404": "2 sevenths is 8. / I find *1 part* first. | 8 ÷ 2 = [4]. / 4 × 7 = [28]. / The whole is [28].",
+  "8242fde018": "2 fifths is QR 600. / I find *1 part* first. | 600 ÷ 2 = [300]. / 300 × 5 = QR [1,500]. / QR [900] is left."
+ }
+}
