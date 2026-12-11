@@ -92,7 +92,7 @@ def collect():
             seen.add(k)
             # the lesson problem's own level (coverage_strands.params_for: its wording and size; a CPV type in a strand's
             # rules reads its wording and number like the CPV lessons do)
-            out.append((r["grade"], r["lesson"], r["part"], r["n"], t, cs.params_for(t, r["text"], r["grade"]), r["text"]))
+            out.append((r["grade"], r["lesson"], r["part"], r["n"], t, cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ())), r["text"]))
     # the warm-up boxes of every lesson (Tim, 5 Dec, "Regenerate buttons everywhere"): matched like lesson problems
     wrows = warm_rows()
     witems = []
@@ -112,7 +112,7 @@ def collect():
             t = cs.classify(r["text"], r["grade"], nyet, rules)
             if t:
                 seen.add(k)
-                out.append((r["grade"], r["lesson"], "warm", r["n"], t, cs.params_for(t, r["text"], r["grade"]), r["text"]))
+                out.append((r["grade"], r["lesson"], "warm", r["n"], t, cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ())), r["text"]))
     # one node call sets every strand problem's tier
     k = [i for i, it in enumerate(out) if "key" in it[5] or "n" in it[5]]
     for i, Q in zip(k, cs.tiers_for([(out[i][4], out[i][5]) for i in k])):
@@ -141,10 +141,11 @@ def warm_rows():
             continue
         for i, w in enumerate(RH.warm4(L)):
             q = str(w.get("q") or "")
+            pic = cs.pic_numbers(" ".join(re.findall(r"<svg.*?</svg>", q, flags=re.S)))  # a picture-only box: its numbers
             q = re.sub(r"<svg.*?</svg>", "[PIC]", q, flags=re.S)
             cut = re.search(r"<(p|div)\b", q)
             head, rest = (q[:cut.start()], q[cut.start():]) if cut else ("", q)
-            out.append(dict(grade=grade, lesson=L["id"], part="warm", n=i, text=clean(head) + " | " + clean(rest), answer=html.unescape(str(w.get("a", "")))))
+            out.append(dict(grade=grade, lesson=L["id"], part="warm", n=i, text=clean(head) + " | " + clean(rest), answer=html.unescape(str(w.get("a", ""))), pic=pic))
     return out
 
 

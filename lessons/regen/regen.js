@@ -1139,7 +1139,8 @@
     return band(mx) + '|' + dp;
   }
   function sizeKey(p) {
-    var tk = [p.story, p.prompt, p.frame].join(' ').match(NUM_RX) || [];
+    // "Each big square is 1 whole." states the unit, not the problem's size: left out
+    var tk = [p.story, p.prompt, p.frame].join(' ').replace(/\b1 whole\b/g, ' ').match(NUM_RX) || [];
     return keyOf(tk.length ? tk : (String(p.answer).match(NUM_RX) || []));
   }
   function keyGap(a, b) { a = a.split('|'); b = b.split('|'); return Math.abs(a[0] - b[0]) + 2 * Math.abs(a[1] - b[1]); }

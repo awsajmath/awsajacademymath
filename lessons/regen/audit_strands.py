@@ -60,7 +60,7 @@ def audit(before=False):
         for r in rs:
             t = cs.classify(r["text"], r["grade"], nyet, rules)
             if t and t not in cpv.GRADES:
-                items.append((t, r, cs.params_for(t, r["text"], r["grade"])))
+                items.append((t, r, cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ()))))
     params = [dict(grade=r["grade"]) for t, r, P in items] if before else cs.tiers_for([(t, P) for t, r, P in items])
     req = [dict(type=t, params=Q, key=P["key"]) for (t, r, P), Q in zip(items, params)]
     out = json.loads(subprocess.run(["node", "-e", GEN_JS, str(HERE)], input=json.dumps(req), capture_output=True, text=True,

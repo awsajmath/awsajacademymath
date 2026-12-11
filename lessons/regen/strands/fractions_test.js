@@ -169,7 +169,8 @@ const solve = {
     const m = new RegExp('^' + FR + ' ([+−]) ' + FR + ' = \\[\\]$').exec(p.frame), x = parseQ(m[1]), op = m[2], y = parseQ(m[3]);
     const n = op === '+' ? x[0] * y[1] + y[0] * x[1] : x[0] * y[1] - y[0] * x[1], d = x[1] * y[1];
     H.ok(n > 0, 'fractions_addsub: positive answer');
-    const mix = x[2] || y[2], rel = x[1] === y[1] ? 0 : (x[1] % y[1] === 0 || y[1] % x[1] === 0) ? 1 : 2;
+    // tenths and hundredths (3/10 + 7/100): related denominators, with a 2-digit numerator to think in hundredths
+    const mix = x[2] || y[2], rel = x[1] === y[1] ? 0 : x[1] * y[1] === 1000 ? 1.5 : (x[1] % y[1] === 0 || y[1] % x[1] === 0) ? 1 : 2;
     let big;
     if (!mix) big = op === '+' ? (n > d ? 1 : 0) : (x[0] > x[1] ? 1 : 0);
     else { const fx = (x[0] % x[1]) / x[1], fy = (y[0] % y[1]) / y[1]; big = op === '+' ? (fx + fy >= 1 ? 1 : 0) : (fx < fy ? 1 : 0); }
@@ -281,7 +282,9 @@ const solve = {
     const a = dparse(m[1]), b = dparse(m[3]);
     let A = String(same(a[0], a, dp)), B = String(same(b[0], b, dp)); const L = Math.max(A.length, B.length); A = A.padStart(L, '0'); B = B.padStart(L, '0');
     let ex = 0; for (let i = L - 1; i >= 0; i--) if (sub ? +A[i] < +B[i] : +A[i] + +B[i] >= 10) ex = 1;
-    return { answer: [dfmt(u, dp)], score: [dp, a[1] !== b[1] ? 1 : 0, ex] };
+    // size first: a tens-and-ones whole part (23.42 − 1.06) or thousandths are a bigger problem than ones with hundredths
+    const size = (Math.max(Math.floor(a[0] / 10 ** a[1]), Math.floor(b[0] / 10 ** b[1])) >= 10 ? 1 : 0) + (dp === 3 ? 1 : 0);
+    return { answer: [dfmt(u, dp)], score: [size, dp, a[1] !== b[1] ? 1 : 0, ex] };
   },
   fractions_dec_complement(p) {
     const m = /^([\d.]+) \+ \[\] = (\d+)$/.exec(p.frame), x = dparse(m[1]), T = +m[2];

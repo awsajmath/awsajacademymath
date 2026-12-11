@@ -67,9 +67,12 @@ def strand_rows(strand_id):
                 if not isinstance(p, dict):
                     continue
                 t = _text(p.get("prompt")) + " | " + _text(p.get("work") or p.get("q"))
+                pic = pic_numbers(_text(p.get("svg")) + " " + " ".join(re.findall(r"<svg.*?</svg>", t, flags=re.S)))
                 t = re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)
                 t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
-                out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t))
+                ans = p.get("a")
+                out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t, answer="" if ans is None else html.unescape(_text(ans) if not isinstance(ans, (int, float)) else str(ans)),
+                                pic=pic))
     return out, skipped
 
 
@@ -217,9 +220,16 @@ def band(n):
     return 0 if n <= 5 else 1 if n <= 10 else 2 if n <= 20 else 3 if n <= 99 else 2 + len(str(int(n)))
 
 
+def pic_numbers(svg):
+    """the numbers a lesson problem's picture shows (its SVG text labels: 3/10, 0.96, 5 ...), for a problem whose words have
+    none ("What fraction is shaded?", a part-whole model)"""
+    labels = re.findall(r"<text\b[^>]*>(.*?)</text>", svg or "", flags=re.S)
+    return [x for lab in labels for x in NUM_RX.findall(html.unescape(re.sub(r"<[^>]+>", " ", lab)))]
+
+
 def size_key(text):
     """"band of the biggest number | most decimal places" of the lesson problem's numbers (regen.js sizeKey)"""
-    tk = NUM_RX.findall(text.replace("[PIC]", " "))
+    tk = NUM_RX.findall(re.sub(r"\b1 whole\b", " ", text.replace("[PIC]", " ")))  # "1 whole" is the unit, not the size
     if not tk:
         return None
     mx = max(float(x.replace(",", "")) for x in tk)
@@ -263,7 +273,7 @@ def wording_params(t, text):
         if t == "fractions_addsub" and len(fr) >= 2:
             P["mix"] = 1 if any(w for w, n, d in fr[:2]) else 0
             a, b = fr[0][2], fr[1][2]
-            P["rel"] = "same" if a == b else "related" if max(a, b) % min(a, b) == 0 else "any"
+            P["rel"] = "same" if a == b else "tenhund" if {a, b} == {10, 100} else "related" if max(a, b) % min(a, b) == 0 else "any"
     elif t in ("multdiv_fact", "multdiv_tens", "fractions_dec_muldiv"):
         m = re.search(r"\d\s*(×|÷)\s*\d", text)
         if m:
@@ -355,16 +365,40 @@ def card_params(t, lines):
     return P
 
 
-def params_for(t, text, grade):
-    """grade, the wording's parameters and key (the lesson problem's size; tiers_for turns it into params.tier)"""
+def params_for(t, text, grade, answer="", pic=()):
+    """grade, the wording's parameters and key (the lesson problem's size; tiers_for turns it into params.tier).
+    When the words have no numbers (they live in the picture: "What fraction is shaded?", a part-whole model, a column
+    sum drawn as an SVG), the size is read from the picture's numbers and the lesson's own answer, as CPV reads its
+    answer (coverage.key_number) and as regen.js sizeKey falls back to a generated problem's answer."""
     P = dict(grade=grade)
     if t in cpv.GRADES:  # a CPV type in a strand's rules (sequence, times10 ...) reads its wording like the CPV lessons do
         P.update(cpv.wording_params(t, text))
-        P["n"] = cpv.key_number(t, text, "")
+        P["n"] = cpv.key_number(t, text, "" if re.search(r"\d", text) else answer or "")  # the answer only when the words have no number
         return P
     P.update(wording_params(t, text))
-    P["key"] = size_key(text)
+    P["key"] = size_key(_size_text(t, text)) or size_key(" ".join(pic or ()) + " " + (answer or ""))
+    if t == "fractions_dec_shaded" and answer:
+        # the picture is the problem: its size is the answer's (a decimal, or a fraction when it asks for one), as
+        # regen.js sizeKey reads a generated picture problem's answer; the words' "1 hundredth", "/100" are not its size
+        toks = [x for x in NUM_RX.findall(re.sub(r"\(.*?\)", " ", answer))]
+        dec = [x for x in toks if "." in x]
+        frac = [x for x in re.findall(r"\d+/\d+", answer)]
+        k = size_key(" ".join(frac)) if P.get("as") == "fraction" and frac else size_key(" ".join(dec)) if dec else None
+        P["key"] = k or P["key"]
     return P
+
+
+# a whole-number fact or bond a decimal problem leans on ("I know 34 + 15 = 49. Use it to add. 0.34 + 0.15",
+# "75 + [] = 100. 0.75 + [] = 1", "13 × 2 = [], 1.3 × 0.2 = []"): a help, not the problem's size
+_WHOLE_SENTENCE = re.compile(r"(?<![\d.,])\d[\d,]*(?: [+−×÷] (?:\d[\d,]*(?![\d,]|\.\d))?)+ ?=(?: ?\d[\d,]*(?![\d,]|\.\d))?|\bbonds? to [\d,]+")
+
+
+def _size_text(t, text):
+    if t.startswith("fractions_dec_") and re.search(r"\d\.\d", text):
+        cut = _WHOLE_SENTENCE.sub(" ", text)
+        if re.search(r"\d", cut):
+            return cut
+    return text
 
 
 def tiers_for(items):

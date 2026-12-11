@@ -510,17 +510,18 @@
   function addSubTiers(P) {
     var big = (P.op || '+') === '+';
     return [{ mix: 0, rel: 'same', big: 0, pic: 1, simple: 1 }, { mix: 0, rel: 'same', big: 0, pic: 0, simple: 1 }, { mix: 0, rel: 'same', big: 1, pic: 0 },
-      { mix: 0, rel: 'related', big: 0, pic: 0, simple: 1 }, { mix: 0, rel: 'related', big: 1, pic: 0 }, { mix: 0, rel: 'any', big: 0, pic: 0 },
+      { mix: 0, rel: 'related', big: 0, pic: 0, simple: 1 }, { mix: 0, rel: 'related', big: 1, pic: 0 }, { mix: 0, rel: 'tenhund', big: 0, pic: 0 }, { mix: 0, rel: 'any', big: 0, pic: 0 },
       { mix: 1, rel: 'same', big: 0, pic: 0, simple: 1 }, { mix: 1, rel: 'same', big: 1, pic: 0 }, { mix: 1, rel: 'related', big: 2, pic: 0 }, { mix: 1, rel: 'any', big: 2, pic: 0 }].map(function (t) { t.isAdd = big; return t; });
   }
   function dens(r, rel) {
     if (rel === 'same') { var d = ri(r, 3, 12); return [d, d]; }
+    if (rel === 'tenhund') return r() < 0.5 ? [10, 100] : [100, 10]; // tenths and hundredths (3/10 + 7/100), 11 Dec
     if (rel === 'related') { var s = ri(r, 2, 6), m = ri(r, 2, 4); if (s * m > 20) m = 2; return r() < 0.5 ? [s, s * m] : [s * m, s]; }
     for (var t = 0; t < 100; t++) { var a = ri(r, 2, 8), b = ri(r, 2, 8); if (a !== b && a % b && b % a && lcm(a, b) <= 30) return [a, b]; }
     return [3, 4];
   }
   reg('fractions_addsub', {
-    label: 'Add and subtract fractions', grades: ['G4', 'G5'], defaults: { G4: 2, G5: 5 },
+    label: 'Add and subtract fractions', grades: ['G4', 'G5'], defaults: { G4: 2, G5: 6 },
     tiers: addSubTiers,
     pick: function (r, t, P) {
       var add = (P.op || '+') === '+';
@@ -925,13 +926,20 @@
   }
   reg('fractions_dec_addsub', {
     label: 'Add and subtract decimals', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 3, G5: 4 },
-    tiers: function () { return [{ dp: 1, diff: 0, ex: 0, simple: 1 }, { dp: 1, diff: 0, ex: 1 }, { dp: 2, diff: 0, ex: 0, simple: 1 }, { dp: 2, diff: 0, ex: 1 }, { dp: 2, diff: 1, ex: 0, simple: 1 }, { dp: 2, diff: 1, ex: 1 }]; },
+    // tiers 6 to 9 (the lessons' own sizes, 11 Dec): tens and ones with tenths (12.4 − 3.6) or hundredths (23.42 − 1.06,
+    // 14.82 + 3.7), and thousandths (0.591 + 1.73, 15.027 + 9.58); each with an exchange, after the ones-only tiers
+    tiers: function () {
+      return [{ dp: 1, diff: 0, ex: 0, simple: 1 }, { dp: 1, diff: 0, ex: 1 }, { dp: 2, diff: 0, ex: 0, simple: 1 }, { dp: 2, diff: 0, ex: 1 }, { dp: 2, diff: 1, ex: 0, simple: 1 }, { dp: 2, diff: 1, ex: 1 },
+        { dp: 1, diff: 0, ex: 1, tens: 1 }, { dp: 2, diff: 2, ex: 1, tens: 1 }, { dp: 3, diff: 1, ex: 1 }, { dp: 3, diff: 1, ex: 1, tens: 1 }];
+    },
     pick: function (r, t, P) {
       var add = (P.op || '+') === '+';
       for (var tries = 0; tries < 3000; tries++) {
-        var d1 = t.dp, d2 = t.diff ? 1 : t.dp, wmax = t.dp === 1 && !t.ex ? 0 : 9;
+        // diff 2: the same or a different number of decimal places (14.82 + 3.7 or 23.42 − 1.06)
+        var d1 = t.dp, d2 = t.diff === 2 ? ri(r, 1, t.dp) : t.diff ? (t.dp === 3 ? ri(r, 1, 2) : 1) : t.dp, wmax = t.dp === 1 && !t.ex ? 0 : 9;
         var x = rdec(r, 0, d1), y = rdec(r, 0, d2);
-        if (wmax) { x = String(ri(r, 0, wmax)) + x.slice(1); y = String(ri(r, 0, wmax)) + y.slice(1); }
+        if (t.tens) { x = String(ri(r, 10, 59)) + x.slice(1); y = String(ri(r, 0, 19)) + y.slice(1); }
+        else if (wmax) { x = String(ri(r, 0, wmax)) + x.slice(1); y = String(ri(r, 0, wmax)) + y.slice(1); }
         if (/0$/.test(x) || /0$/.test(y) || units(x, 3) === 0 || units(y, 3) === 0) continue;
         if (r() < 0.5 && t.diff) { var z = x; x = y; y = z; }
         if (!add && units(x, 3) <= units(y, 3)) { z = x; x = y; y = z; }
@@ -988,7 +996,8 @@
   reg('fractions_dec_muldiv', {
     label: 'Multiply and divide decimals', grades: ['G5'], defaults: { G5: 1 },
     tiers: function (P) {
-      if ((P.op || '×') === '÷') return [{ dp: 1, ex: 0, simple: 1 }, { dp: 2, ex: 0, simple: 1 }, { dp: 2, ex: 1 }];
+      // ÷ tier 2 (11 Dec): a 2-digit whole part with tenths and an exchange (13.2 ÷ 6, 25.6 ÷ 8), before hundredths with an exchange
+      if ((P.op || '×') === '÷') return [{ dp: 1, ex: 0, simple: 1 }, { dp: 2, ex: 0, simple: 1 }, { dp: 1, ex: 1, tens: 1 }, { dp: 2, ex: 1 }];
       return [{ kind: 'int', a: '0.d', ex: 0, simple: 1 }, { kind: 'int', a: '0.d', ex: 1, simple: 1 }, { kind: 'int', a: 'd.d' }, { kind: 'int', a: 'd.dd' }, { kind: 'dec', a: '0.d' }, { kind: 'dec', a: 'd.d' }];
     },
     pick: function (r, t, P) {
@@ -997,9 +1006,10 @@
         if (div) {
           var k = ri(r, 2, 9), qd = t.dp, Q = ri(r, Math.pow(10, qd - 1) + 1, 9 * Math.pow(10, qd)), A = Q * k;
           if (Q % 10 === 0 || A % 10 === 0) continue;
+          if (t.tens && (A < 100 || A > 999 || Math.floor(A / 100) >= k)) continue; // 13.2 ÷ 6: the tens digit is less than the divisor
           var digitwise = String(A).split('').every(function (c) { return +c % k === 0; });
           if (digitwise === !!t.ex) continue;
-          if (t.ex && dpOf(dstr(A, qd)) !== 2) continue;
+          if (t.ex && !t.tens && dpOf(dstr(A, qd)) !== 2) continue;
           return { a: dstr(A, qd), b: String(k), op: '÷' };
         }
         var a = t.a === '0.d' ? dstr(ri(r, 1, 9), 1) : t.a === 'd.d' ? dstr(ri(r, 11, 99), 1) : dstr(ri(r, 101, 999), 2);
@@ -1682,7 +1692,7 @@
   demo('fractions_improper_to_mixed', [{ label: 'G4, 23/6', params: { grade: 'G4', tier: 4 }, values: { w: 3, n: 5, d: 6, pic: 0 }, src: 'G4 Convert improper fractions to mixed numbers · I Do 2 (exact)' }]);
   demo('fractions_mixed_to_improper', [{ label: 'G4, 3 5/8', params: { grade: 'G4', tier: 4 }, values: { w: 3, n: 5, d: 8, pic: 0 }, src: 'G4 Convert mixed numbers to improper fractions · We Do 1 (exact)' }]);
   demo('fractions_addsub', [{ label: 'G4, 1/4 + 3/8', params: { grade: 'G4', op: '+', tier: 3 }, values: { w1: 0, n1: 1, d1: 4, w2: 0, n2: 3, d2: 8, op: '+', pic: 0, mix: 0 }, src: 'G4 Add fractions within 1 · We Do 1 (exact)' },
-    { label: 'G5, 5 3/4 − 1 3/8', params: { grade: 'G5', op: '−', tier: 8 }, values: { w1: 5, n1: 3, d1: 4, w2: 1, n2: 3, d2: 8, op: '−', pic: 0, mix: 1 }, src: 'G5 Subtract mixed numbers · I Do 1 (exact)' }]);
+    { label: 'G5, 5 3/4 − 1 3/8', params: { grade: 'G5', op: '−', tier: 9 }, values: { w1: 5, n1: 3, d1: 4, w2: 1, n2: 3, d2: 8, op: '−', pic: 0, mix: 1 }, src: 'G5 Subtract mixed numbers · I Do 1 (exact)' }]);
   demo('fractions_dec_round', [{ label: 'G4, round 3.72 to 1 decimal place', params: { grade: 'G4', tier: 3 }, values: { U: 372, from: 2, to: 1 }, src: 'G4 Round to 1 decimal place · I Do 1 (exact)' }]);
   demo('fractions_dec_compare', [{ label: 'G3, 3.42 and 3.27', params: { grade: 'G3', tier: 1 }, values: { x: '3.42', y: '3.27' }, src: 'G3 Compare decimals · I Do 2 (exact)' }]);
   demo('fractions_dec_addsub', [{ label: 'G4, 0.85 + 0.26', params: { grade: 'G4', op: '+', tier: 3 }, values: { x: '0.85', y: '0.26', op: '+' }, src: 'G4 Add decimals with the same number of decimal places · I Do 2 (exact)' }]);
