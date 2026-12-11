@@ -33,7 +33,7 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'fractionstrips', 'dotcards', 'hundred', 'decimalgrid', 'countingstick', 'arrowcards',
   'geoboard', 'clock', 'paperfold', 'coins', 'barbuilder', 'convert',
   'doublenumberline', 'objects', 'mixedfrac', 'compare', 'fractionlines', 'gridmap',
-  'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
+  'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'storymat', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
   'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
   'functionmachine', 'calendar', 'lineplot', 'timer'];
 // a problem for each tool (Show steps, screenshots)
@@ -62,7 +62,7 @@ const PROB = {
   rekenrek: {"k": "rekenrek", "beads": 20, "show": 13, "answer": 13},
   zoomline: {"k": "zoomline", "n": 437, "round": 100, "answer": 400},
   angle: {"k": "angle", "deg": 90, "split": 28, "hide": "b", "answer": 62},
-  fingers: {"k": "fingers", "n": 7, "hide": true, "answer": 7},
+  fingers: {"k": "fingers", "n": 7, "hide": true, "answer": 7}, storymat: { k: "storymat", scene: "pond", item: "frog", start: 2, change: 1, action: "join" },
   patternblocks: {"k": "patternblocks", "outline": "hexagon", "pieces": ["rhombus", "rhombus", "rhombus"], "hideCount": true, "answer": 3},
   shapes3d: {"k": "shapes3d", "shape": "cube", "ask": "faces", "answer": 6},
   datatable: {"k": "datatable", "title": "Favorite fruit", "cols": ["Girls", "Boys"], "rows": ["Apple", "Banana", "Grape"], "data": [[5, 3], [4, "?"], [2, 6]], "answers": [7]},

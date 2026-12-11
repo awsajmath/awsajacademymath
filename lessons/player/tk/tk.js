@@ -838,6 +838,7 @@
     if (ctx.mode === 'show' && !(ctx.stp && ctx.stp.demo)) ctx.mode = 'try';
     const show = !!p && ctx.mode === 'show', st = ctx.stp, n = show ? st.list.length : 0, i = show ? st.i : 0;
     ctx.root.classList.toggle('wy-dmon', show);
+    ctx.root.classList.toggle('wy-hasdm', !!p);
     v.mrow.hidden = !p; v.dm.hidden = !show;
     v.bar.hidden = show; ctx.v.vals.parentNode.hidden = show;
     if (!p) { v.mrow.innerHTML = ''; v.dm.innerHTML = ''; return; }
