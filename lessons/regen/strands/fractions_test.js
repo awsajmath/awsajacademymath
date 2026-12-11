@@ -273,7 +273,7 @@ const solve = {
     const rem = u % sh, down = (u - rem) / sh, up = rem * 2 >= sh, res = up ? down + 1 : down;
     const next = Math.floor(rem / (sh / 10)), kept = down % 10;
     const kind = up && kept === 9 ? 2 : next === 5 ? 1 : 0;
-    return { answer: [dfmt(res, to)], score: [from, to, kind] };
+    return { answer: [dfmt(res, to)], score: [from, to, kind, Math.floor(u / 10 ** from) >= 20 ? 1 : 0] };
   },
   fractions_dec_addsub(p) {
     const m = /^([\d.]+) ([+−]) ([\d.]+) = \[\]$/.exec(p.frame), sub = m[2] === '−';

@@ -890,10 +890,11 @@
   // ================================================================ 22. round decimals
   reg('fractions_dec_round', {
     label: 'Round decimals', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 3, G5: 3 },
-    tiers: function () { return [{ from: 1, to: 0, kind: 'clear', simple: 1 }, { from: 1, to: 0, kind: 'half' }, { from: 2, to: 0, kind: 'clear', simple: 1 }, { from: 2, to: 1, kind: 'clear', simple: 1 }, { from: 2, to: 1, kind: 'bridge' }, { from: 3, to: 2, kind: 'clear' }]; },
+    tiers: function () { return [{ from: 1, to: 0, kind: 'clear', simple: 1 }, { from: 1, to: 0, kind: 'half' }, { from: 2, to: 0, kind: 'clear', simple: 1 }, { from: 2, to: 1, kind: 'clear', simple: 1 }, { from: 2, to: 1, kind: 'bridge' }, { from: 3, to: 2, kind: 'clear' },
+      { from: 3, to: 2, kind: 'clear', big: 1 }]; }, // the last (11 Dec): a whole part 20 to 99 (22.745 to the nearest hundredth)
     pick: function (r, t) {
       for (var tries = 0; tries < 2000; tries++) {
-        var U = ri(r, Math.pow(10, t.from), 20 * Math.pow(10, t.from) - 1), sh = Math.pow(10, t.from - t.to), next = Math.floor(U / (sh / 10)) % 10, kept = Math.floor(U / sh) % 10;
+        var U = t.big ? ri(r, 20 * Math.pow(10, t.from), 100 * Math.pow(10, t.from) - 1) : ri(r, Math.pow(10, t.from), 20 * Math.pow(10, t.from) - 1), sh = Math.pow(10, t.from - t.to), next = Math.floor(U / (sh / 10)) % 10, kept = Math.floor(U / sh) % 10;
         if (U % 10 === 0 || U % sh === 0) continue;
         if (t.kind === 'clear' && (next === 5 || (kept === 9 && next >= 5))) continue;
         if (t.kind === 'half' && (next !== 5 || kept === 9 || U % (sh / 10) !== 0)) continue;
