@@ -225,3 +225,40 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new .ps-stepnav .ps-arr{position:relative;z-index:5}
 .ps-layer.ps-new .ps-ctl .ps-over,.ps-layer.ps-new .ps-ctl .ps-x,.ps-layer.ps-new .ps-head .ps-x,#pspop .ps-layer.ps-new .ps-head .ps-x{width:calc(50px * var(--psu));height:calc(50px * var(--psu));min-width:0;min-height:0;flex:none}
 .ps-layer.ps-new .ps-arr{width:max(calc(var(--psf) * 2.4), calc(54px * var(--psu)));height:max(calc(var(--psf) * 2.4), calc(54px * var(--psu)))}
+/* clearer look (Tim, 11 Dec, "build it, layout first"): the goal line at the top; a bigger picture; beside it Step 2 of 3
+   with a bar, the earlier steps small and gray, the step big (its short name as a title), Back and "Next step" together
+   under it; the last step a green So card with a check */
+.ps-layer.ps-new .ps-head{justify-content:space-between;align-items:center}
+.ps-layer.ps-new .ps-goalbar{display:inline-flex;align-items:center;gap:.35em;background:#EEF4FC;color:#1565C0;border-radius:999px;padding:.2em .8em;font-size:calc(var(--psf) * .72);font-weight:600;margin-left:calc(14px * var(--psu))}
+.ps-layer.ps-new .ps-goalbar b{font-weight:800}
+.ps-layer.ps-new .ps-gi{font-size:1.15em;line-height:1}
+.ps-layer.ps-new:not(.ps-all) .ps-scroll{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+.ps-layer.ps-new.ps-all .ps-scroll{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+.ps-layer.ps-new .ps-svg{max-height:calc(var(--psf) * 13)}
+.ps-layer.ps-new .ps-dots{display:none!important}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-stepnav{grid-template-columns:auto 1fr;grid-template-areas:"prog prog" "prev prev" "big big" "back next";row-gap:.5em;align-content:center}
+.ps-layer.ps-new .ps-prog{grid-area:prog;display:flex;align-items:center;gap:.6em;color:#1565C0;font-weight:800;font-size:calc(var(--psf) * .7)}
+.ps-layer.ps-new .ps-bar{display:inline-flex;gap:.3em}
+.ps-layer.ps-new .ps-bar i{display:block;width:2.2em;height:.4em;border-radius:.2em;background:#D5DEF0}
+.ps-layer.ps-new .ps-bar i.ps-on{background:#1565C0}
+.ps-layer.ps-new .ps-prev{grid-area:prev;list-style:none;margin:0;padding:0;color:#7A8494;font-size:calc(var(--psf) * .66);line-height:1.35}
+.ps-layer.ps-new .ps-prev:empty{display:none}
+.ps-layer.ps-new .ps-prev li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ps-layer.ps-new .ps-pn{display:inline-flex;align-items:center;justify-content:center;width:1.3em;height:1.3em;border-radius:50%;border:2px solid #A9B3C1;font-size:.8em;font-weight:800}
+.ps-layer.ps-new .ps-st{display:block;color:#1565C0;font-size:.6em;font-weight:800;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.15em}
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-note{border-left-width:.25em;border-radius:.4em;padding:.45em .7em}
+.ps-layer.ps-new:not(.ps-all) .ps-stepnav .ps-next{justify-self:start;width:auto;border-radius:999px;padding:0 .9em 0 1.1em;gap:.3em;font:800 calc(var(--psf) * .75) Lexend,Andika,sans-serif}
+.ps-layer.ps-new .ps-arr.ps-next .lu{width:1.1em;height:1.1em}
+.ps-layer.ps-new.ps-narrow .ps-nt{display:none}
+.ps-layer.ps-new.ps-narrow:not(.ps-all) .ps-stepnav .ps-next{border-radius:50%;padding:0}
+.ps-layer.ps-new.ps-narrow .ps-prog,.ps-layer.ps-new.ps-narrow .ps-prev{display:none}
+.ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-note{background:#EAF6EA;border:3px solid #2E7D32;border-left-width:.25em}
+.ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-n{background:#2E7D32}
+.ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-st{color:#2E7D32}
+.ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-w::after{content:" ✔";color:#2E7D32;font-weight:800}
+/* the step's words, then its math under them (never squeezed side by side) */
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-note{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:.5em;row-gap:.15em;align-items:start}
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-n{grid-row:1 / span 2;margin-top:.1em}
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-w,.ps-layer.ps-new:not(.ps-all) .ps-big .ps-c{grid-column:2;margin:0}
+.ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-w::after{content:none}
+.ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-note > :last-child::after{content:" ✔";color:#2E7D32;font-weight:800;font-size:.8em}

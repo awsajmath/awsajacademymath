@@ -2595,7 +2595,12 @@
     box.classList.add('ps-new');
     box.querySelectorAll('.ps-ctl .ps-back, .ps-ctl .ps-next').forEach(b => b.remove());
     box.querySelector('.ps-parts').insertAdjacentHTML('afterend', `<div class="ps-stepnav"><button type="button" class="ps-arr ps-back" title="Back a step (←)" aria-label="Back a step">${icon('chevron-left')}</button>` +
-      `<div class="ps-big" aria-live="polite"></div><button type="button" class="ps-arr ps-next" title="Next step (→)" aria-label="Next step">${icon('chevron-right')}</button></div><div class="ps-dots" aria-hidden="true"></div>`);
+      `<div class="ps-prog"></div><ol class="ps-prev" aria-hidden="true"></ol><div class="ps-big" aria-live="polite"></div><button type="button" class="ps-arr ps-next" title="Next step (→)" aria-label="Next step"><span class="ps-nt">Next step</span>${icon('chevron-right')}</button></div><div class="ps-dots" aria-hidden="true"></div>`);
+    // the goal line at the top (Tim, 11 Dec: every step has a purpose): "We find how many now." gives "Goal: find how many now"
+    let goal = String(data.src.goal || '').replace(/^\s*we\s+/i, '').replace(/[.\s]+$/, '').replace(/^find:\s*/i, 'find ');
+    if (/^find\b.*[?□].*=|^find\b.*=.*[?□]/i.test(goal)) goal = 'find the missing number';   // "find: 7 + ? = 10"
+    goal = goal.replace(/\?$/, '');
+    if (goal && !/^find the answer$/i.test(goal)) box.querySelector('.ps-head').insertAdjacentHTML('afterbegin', `<span class="ps-goalbar"><span class="ps-gi" aria-hidden="true">◎</span><b>Goal:</b> ${stackFr(esc(goal))}</span>`);
     box.querySelector('.ps-ctl').insertAdjacentHTML('afterbegin', `<button type="button" class="ps-allbtn" title="All steps">${icon('list')}<span>All steps</span></button>`);
     box.insertAdjacentHTML('beforeend', '<div class="ps-say" hidden></div>');
     st.view = 'step'; st.fromAll = false;
@@ -2855,10 +2860,27 @@
     box.classList.toggle('ps-all', all); box.classList.toggle('ps-atend', last);
     box.querySelector('.ps-allbtn').hidden = !(st.fromAll && !all);
     const now = box.querySelector('.ps-notes .ps-note.ps-now'), big = box.querySelector('.ps-big');
-    if (now && !all) { const c = now.cloneNode(true); c.querySelectorAll('.ps-why').forEach(x => x.remove()); c.classList.remove('ps-was'); big.innerHTML = ''; big.appendChild(c); }
+    if (now && !all) { const c = now.cloneNode(true); c.querySelectorAll('.ps-why').forEach(x => x.remove()); c.classList.remove('ps-was'); big.innerHTML = ''; big.appendChild(c); stepTitle(c); }
+    // Step 2 of 3 and a bar beside the step; the earlier steps small and gray above it (a short memory of the work)
+    const prog = box.querySelector('.ps-prog'); if (prog) prog.innerHTML = M > 1 ? `<span>Step ${k + 1} of ${M}</span><span class="ps-bar">${Array.from({ length: M }, (_, i) => `<i class="${i <= k ? 'ps-on' : ''}"></i>`).join('')}</span>` : '';
+    const prevL = box.querySelector('.ps-prev');
+    if (prevL) { const src = st.data.src.steps, from = Math.max(0, k - 3); prevL.innerHTML = all ? '' : src.slice(from, k).map((x, j) => `<li><span class="ps-pn">${from + j + 1}</span> ${stackFr(esc(clean([x.text, x.change].filter(Boolean).join(' '))))}</li>`).join(''); }
+    const nt = box.querySelector('.ps-stepnav .ps-nt'); if (nt) nt.textContent = last && !st.fromAll ? 'See all steps' : 'Next step';
     if (all) box.querySelectorAll('.ps-note').forEach(n => { n.classList.remove('ps-was', 'ps-now'); n.setAttribute('role', 'button'); n.tabIndex = 0; n.title = 'See this step big'; });
     box.querySelector('.ps-dots').innerHTML = M > 1 ? Array.from({ length: M }, (_, i) => `<i class="${i === k ? 'ps-on' : ''}"></i>`).join('') : '';
     const say = box.querySelector('.ps-say'); if (say) say.hidden = !say.innerHTML.trim() || !(last || all);
+  }
+  // a step's short name before its colon becomes its title ("Ones: 4." gives ONES over "4."; "A: 2 cm by 8 cm = 16." gives
+  // A over the math); a long one stays in the sentence
+  function stepTitle(note) {
+    const w = note.querySelector('.ps-w'); if (!w) return;
+    const tw = document.createTreeWalker(w, NodeFilter.SHOW_TEXT); let n, pre = '';
+    while ((n = tw.nextNode())) { const i = n.nodeValue.indexOf(':');
+      if (i < 0) { pre += n.nodeValue; if (pre.length > 26) return; continue; }
+      const t = (pre + n.nodeValue.slice(0, i)).trim();
+      if (!t || t.length > 26 || t.split(/\s+/).length > 4 || /\d.*\d/.test(t) || !/[A-Za-z]/.test(t) || pre) return;
+      n.nodeValue = n.nodeValue.slice(i + 1).replace(/^\s+/, '');
+      w.insertAdjacentHTML('afterbegin', `<span class="ps-st">${esc(t)}</span>`); return; }
   }
   function allSteps() { const st = S.open; if (!st) return state(); st.view = 'all'; st.fromAll = false; show(st, st.data.plan.M - 1); return state(); }
   function layoutSide(st) {
