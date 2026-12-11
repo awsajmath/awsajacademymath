@@ -17,6 +17,10 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
 
 (async () => {
   const b = await chromium.launch();
+  // the home's Today panels are empty on the school weekend (Friday, Saturday) and outside the pacing weeks, so every
+  // context sees a fixed school day (Thursday 10 Dec 2026, 9:00); timers still run
+  const nc = b.newContext.bind(b);
+  b.newContext = async (...o) => { const c = await nc(...o); await c.clock.setSystemTime(new Date('2026-12-10T09:00:00')); return c; };
   for (const [lay, bar] of [['aplus', 'simple'], ['classic', 'simple'], ['classic', 'full']]) {
     const tag = `${lay} bar=${bar}`;
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); const errs = [];

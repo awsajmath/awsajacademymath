@@ -88,14 +88,14 @@ const MEASURE = sel => {
       await p.evaluate(i => window.AwsajPlayer.nav.go(i), si); await wait(1300);
       const m = await p.evaluate(MEASURE, '#stage section.on .pm');
       m.filter(c => c.same).forEach(c => { n++;
-        if (c.min < 44) small.push(c.q + ' ' + c.min);
+        if (c.min < 20 || c.min > 26) small.push(c.q + ' ' + c.min);
         if (c.hit) cover.push(c.q + ' ' + c.hit);
         const w = info.want.find(x => x.q === c.q) || { hide: '' };
         if (c.easier === w.hide.includes('e') || c.harder === w.hide.includes('h')) rules.push(c.q);
       });
     }
     ok(n === info.want.length, `${tag}: every corner button measured on its slide (${n})`);
-    ok(!small.length, `${tag}: every button is at least 44 x 44 px on screen (${small.join(', ')})`);
+    ok(!small.length, `${tag}: every corner button is about 22 px on screen (Tim, 10 Dec, S2) (${small.join(', ')})`);
     ok(!cover.length, `${tag}: no corner button covers its problem's text, picture or answer box (${cover.join(', ')})`);
     ok(!rules.length, `${tag}: Easier only where the engine can make an easier problem, Harder likewise (${rules.join(', ')})`);
     if (SHOTS && g === 'g2') { await p.evaluate(() => window.AwsajPlayer.nav.go(3)); await wait(1300); await p.screenshot({ path: path.join(SHOTS, `7-regen-buttons-g2-slide-${lay}.png`) }); }
@@ -161,7 +161,7 @@ const MEASURE = sel => {
       ok(ws >= 0, `${tag}: the warm-up slide has problem buttons`);
       await p.evaluate(i => window.AwsajPlayer.nav.go(i), ws); await wait(1200);
       const wm = (await p.evaluate(MEASURE, '#stage section.on .w4grid .pm')).filter(c => c.same);
-      ok(wm.length === info.warmWant && wm.every(c => c.min >= 44 && !c.hit), `${tag}: warm-up buttons: 44 px or more, cover nothing (${wm.map(c => c.q + ':' + c.min + '/' + c.hit).join(' ')})`);
+      ok(wm.length === info.warmWant && wm.every(c => c.min >= 20 && c.min <= 26 && !c.hit), `${tag}: warm-up buttons: about 22 px (S2), cover nothing (${wm.map(c => c.q + ':' + c.min + '/' + c.hit).join(' ')})`);
       // the whole set: one gear button in the warm-up's header (Tim, 6 Dec, final design); it opens the set's buttons
       const gear = await p.evaluate(() => { const b = document.querySelector('#stage section.on .bar .rgw > .rgw-gear'); const r = b && b.getBoundingClientRect(); return b ? { min: Math.min(r.width, r.height), hidden: document.querySelector('#stage section.on .rgw-menu').hidden } : null; });
       ok(gear && gear.min >= 44 && gear.hidden, `${tag}: the warm-up header has the whole-set gear button, its menu closed (${JSON.stringify(gear)})`);
@@ -258,8 +258,8 @@ const MEASURE = sel => {
     // are 44 px or more, and a tap outside closes it
     ok(await p.evaluate(s => !document.querySelector(s).classList.contains('open') && getComputedStyle(document.querySelector(s + ' > .pm-g')).display === 'none', sel), `${tag}: the corner button starts closed`);
     await p.click(sel + ' > .pm-b'); await wait(300);
-    v = await p.evaluate(s => { const c = document.querySelector(s); return { open: c.classList.contains('open'), keys: [...c.querySelectorAll('.pm-g > [data-pm]')].map(b => b.dataset.pm), min: Math.min(...[...c.querySelectorAll('.pm-g > [data-pm]')].map(b => { const r = b.getBoundingClientRect(); return Math.min(r.width, r.height); })) }; }, sel);
-    ok(v.open && v.keys.includes('same') && v.keys.includes('practice') && !v.keys.includes('print') && v.keys.includes('feedback') && v.min >= 44, `${tag}: the corner button opens its group of buttons, each 44 px or more (${JSON.stringify(v)})`);
+    v = await p.evaluate(s => { const c = document.querySelector(s); return { open: c.classList.contains('open'), keys: [...c.querySelectorAll('.pm-g > [data-pm]')].filter(b => b.offsetWidth).map(b => b.dataset.pm), min: Math.min(...[...c.querySelectorAll('.pm-g > [data-pm]')].filter(b => b.offsetWidth).map(b => { const r = b.getBoundingClientRect(); return Math.min(r.width, r.height); })) }; }, sel);
+    ok(v.open && v.keys.includes('same') && v.keys.includes('practice') && !v.keys.includes('print') && !v.keys.includes('feedback') && v.min >= 44, `${tag}: the corner + opens its group of buttons, each 44 px or more; Feedback is the bubble beside it, not in the group (S2) (${JSON.stringify(v)})`);
     if (SHOTS && g === 'g2' && lay === 'aplus') await p.screenshot({ path: path.join(SHOTS, '7-corner-open-g2-slide.png') });
     const out = await p.evaluate(() => { const r = document.querySelector('#stage section.on .bar').getBoundingClientRect(); return [r.left + 20, r.top + r.height / 2]; });
     await p.mouse.click(out[0], out[1]); await wait(300);
@@ -283,7 +283,7 @@ const MEASURE = sel => {
     const sh = (await p.evaluate(MEASURE, '#sheet .pm')).filter(c => c.same);
     const onSheet = await p.evaluate(want => { const m = window.AwsajPlayer.sheetMap || []; return want.filter(w => m.some(x => x.q === w.q)).length; }, info.want);
     ok(sh.length > 0 && sh.length === onSheet, `${tag}: PDF view: Easier / Same / Harder in the corner button of each matched sheet problem (${sh.length} of ${onSheet})`);
-    ok(sh.every(c => c.min >= 44), `${tag}: PDF view: buttons 44 px or more (${sh.map(c => c.min).join(',')})`);
+    ok(sh.every(c => c.min >= 6), `${tag}: PDF view: corner buttons drawn, sized with the page (S2: 6 px or more) (${sh.map(c => c.min).join(',')})`);
     ok(sh.every(c => !c.hit), `${tag}: PDF view: no corner button covers its problem (${sh.filter(c => c.hit).map(c => c.q + ' ' + c.hit).join(', ')})`);
     if (SHOTS && g === 'g2') {
       await p.evaluate(() => { const m = (window.AwsajPlayer.sheetMap || []).find(x => x.q === 'pre-0'); if (m) window.AwsajPlayer.nav.sheet(m); }); await wait(1800);
